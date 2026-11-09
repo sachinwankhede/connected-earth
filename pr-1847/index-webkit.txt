@@ -1,0 +1,10 @@
+ok   webkit-home  (the start screen with the sheet)
+ok   webkit-search-results  (a search for "osprey": the result header and the list)
+skip map-mode: locator.click: Timeout 8000ms exceeded.
+skip places-regions: page.evaluate: TypeError: undefined is not an object (evaluating 'e[0]')
+ok   webkit-species-tab  (the Species tab: the most common species and the groups)
+ok   webkit-species-orders  (a group with several orders opened: the one row of order pills)
+ok   webkit-species-pick-first  (an order picked from a long row: it moves to the first place after the back pill and All, so it shows without sideways scrolling)
+skip species-more: page.waitForFunction: Timeout 60000ms exceeded.
+ok   webkit-place-sheet  (an opened place (Yellowstone))
+ok   webkit-journeys  (the Journeys tab)
