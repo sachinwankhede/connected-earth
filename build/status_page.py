@@ -109,7 +109,7 @@ def fixfirst(root, S, rows):
         {'what': 'Places removed by the cleanup', 'count': len(sr.get('places') or {}), 'have': 'to recreate', 'fix': 'add the places back with accurate rows', 'item': '#1132', 'who': 'job'},
     ] + [{'what': n + ' missing', 'count': ds[k]['missing'], 'have': '%d of %d have one' % (ds[k]['have'], ds[k]['items']), 'done': ds[k]['have'], 'total': ds[k]['items'], 'fix': 'the weekly job retries', 'item': '#887', 'who': 'job'} for k, n in (('Place pictures', 'Place pictures'), ('Species pictures', 'Species pictures'), ('Node pictures', 'Node pictures'), ('Outlines', 'Place outlines'), ('Stories', 'Place stories')) if k in ds and ds[k]['missing']]
     kinds = S['rows_by_kind']
-    stats = [{'label': 'Places', 'value': places}, {'label': 'Species rows', 'value': kinds.get('taxon', 0)}, {'label': 'Group rows', 'value': kinds.get('group', 0)}, {'label': 'Other rows (soil, sun, water...)', 'value': kinds.get('resource', 0)}, {'label': 'Place nodes', 'value': S['nodes']}]
+    stats = [{'label': 'Places', 'value': places}, {'label': 'Species rows', 'value': kinds.get('taxon', 0)}, {'label': 'Group rows', 'value': kinds.get('group', 0)}, {'label': 'Other rows (soil, sun, water...)', 'value': kinds.get('resource', 0)}, {'label': 'Place nodes', 'value': S['nodes']}, {'label': 'Accepted by design', 'value': len(accepted_list(root, rows))}]
     stats += [{'label': k, 'value': ds[k]['have'], 'of': ds[k]['items']} for k in ('Place pictures', 'Species pictures') if k in ds]
     return {'problems': problems, 'missing': missing, 'stats': stats}
 
