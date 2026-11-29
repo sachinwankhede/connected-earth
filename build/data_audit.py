@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """data_audit.py [--out DIR]: READ-ONLY, offline. The detail behind the data status table (#1061, #887): every place node, every species row, every row that shares a page, name or Latin name with another, and the counts.
-Writes to DIR (default audit/): nodes.csv, rows.csv, duplicates.csv, summary.json. It changes no data. A reader can sort nodes.csv by `outcome` to see what the cleanup still has to settle.
+Writes to DIR (default audit/, not committed): nodes.csv, rows.csv, duplicates.csv, summary.json. It changes no data. A reader can sort nodes.csv by `outcome` to see what the cleanup still has to settle.
   nodes.csv       one line per place node: place, node, species id, the name and page the node overrides with (empty = it follows its row), the row's own name, page, Latin name and kind,
                   and `outcome` (override_report.classify: repoint, new-row, nearest, ambiguous, place, cross-kind; empty = no override).
   rows.csv        one line per species row: id, kind, name, page, Latin name, trophic level, how many nodes and places use it, and a flag per problem (see FLAGS).
@@ -21,7 +21,6 @@ FLAGS = {
     'shared_name': 'another row of the same kind has the same name',
     'shared_latin': 'another taxon row has the same Latin name',
     'no_node': 'no place node uses the row',
-    'no_about': 'a taxon or group without a description (`about`)',
 }
 
 def norm(t): return OR.norm(t)
@@ -83,7 +82,6 @@ def audit(root=ROOT):
             'shared_name': bool(name) and len(by_name.get((kind, norm(name)), [])) > 1,
             'shared_latin': kind == 'taxon' and bool(r.get('latin')) and len(by_latin.get(norm(r['latin']), [])) > 1,
             'no_node': use[sid] == 0,
-            'no_about': kind in ('taxon', 'group') and not r.get('about'),
         }
         out_rows.append(dict({'id': sid, 'kind': kind, 'name': name, 'page': page, 'latin': r.get('latin') or '', 'tl': r.get('tl', ''), 'nodes': use[sid], 'places': len(places[sid]), 'source': r.get('src', '')},
                              **{k: int(v) for k, v in f.items()}))
