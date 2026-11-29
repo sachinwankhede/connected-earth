@@ -32,8 +32,12 @@ class Decide(unittest.TestCase):
         st = self.one(r, {'Arctogadus': ('Arctogadus', 'Q10')}, {}, None, {'Q10': 'Arctogadus'})
         self.assertEqual(st[1], 'wrongpage'); self.assertIn('Arctogadus', st[3])
         self.assertNotEqual(self.one(row('b', 'Bullsnake', 'Pituophis catenifer', 'Pituophis catenifer'), {'Pituophis catenifer': ('Pituophis catenifer', 'Q11')}, {'Q11': 'Pituophis catenifer'}, None, {'Q11': 'Pituophis catenifer'})[1], 'wrongpage')
-    def test_a_genus_page_a_synonym_and_a_subspecies_are_not_wrong_pages(self):
-        for latin, tax in (('Chamaebatiaria millefolium', 'Chamaebatiaria'), ('Capra hircus', 'Capra aegagrus hircus'), ('Myodes rufocanus', 'Craseomys rufocanus')):
+    def test_a_synonym_and_a_subspecies_are_not_wrong_pages_but_a_genus_page_is(self):
+        self.assertTrue(rowtitles.wrong_page(row('x', 'N', 'P', 'Chamaebatiaria millefolium'), 'Chamaebatiaria'))   # #1211: a species row on its genus page
+        self.assertTrue(rowtitles.on_genus(row('x', 'N', 'P', 'Chamaebatiaria millefolium'), 'Chamaebatiaria'))
+        self.assertFalse(rowtitles.on_genus(row('x', 'N', 'P', 'Capra hircus'), 'Capra aegagrus hircus'))
+        self.assertFalse(rowtitles.on_genus(row('x', 'N', 'P', 'Chamaebatiaria'), 'Chamaebatiaria'))   # a genus row
+        for latin, tax in (('Capra hircus', 'Capra aegagrus hircus'), ('Myodes rufocanus', 'Craseomys rufocanus')):
             self.assertFalse(rowtitles.wrong_page(row('x', 'N', 'P', latin), tax), latin)
         self.assertTrue(rowtitles.wrong_page(row('x', 'N', 'P', 'Boa imperator'), 'Boa constrictor'))
         self.assertTrue(rowtitles.wrong_page(row('x', 'N', 'P', 'Pantherophis alleghaniensis'), 'Pantherophis spiloides'))
@@ -115,6 +119,10 @@ class Decide(unittest.TestCase):
     def test_a_current_name_that_redirects_to_the_same_page_is_a_plain_rename(self):
         r = row('b', 'Cow', 'Bos taurus', 'Bos taurus'); pages = {'Bos taurus': ('redirect', 'Cattle', 'Q9'), 'Cow': ('redirect', 'Cattle', 'Q9')}
         self.assertEqual(self.one(r, pages)[1:3], ('change', 'Cattle'))
+    def test_an_own_article_that_is_the_genus_is_never_proposed_as_the_page_of_a_species_row(self):   # #1211
+        r = row('a', 'Lugworm', 'Arenicola marina', 'Arenicola marina'); r['sk'] = 'taxon'
+        res = self.one(r, {'Arenicola marina': ('redirect', 'Blow lugworm', 'Q1'), 'Lugworm': ('redirect', 'Arenicola', 'Q2')}, {'Q1': 'Blow lugworm'}, None, {'Q1': 'Arenicola marina', 'Q2': 'Arenicola'})
+        self.assertNotEqual(res[1], 'repoint'); self.assertEqual(res[1], 'specific'); self.assertIn('genus', res[3])
 
 class Scope(unittest.TestCase):
     def test_only_rows_a_node_names_differently_are_in_the_default_scope(self):
