@@ -95,12 +95,16 @@ def taxa_of(ids, get):
                 if isinstance(val, str) and val: out[k] = val; break
     return out
 
+def on_genus(row, taxon):
+    """True when the row is a species (two or more words in its Latin name) and the taxon (P225) is only its genus: a page broader than the species (#1211)."""
+    latin = (row.get('latin') or '').strip().lower(); t = (taxon or '').strip().lower()
+    return bool(latin and t and row.get('sk') == 'taxon' and len(latin.split()) >= 2 and len(t.split()) == 1 and t == latin.split()[0])
+
 def wrong_page(row, taxon):
-    """True when the row is a species (taxon row) and its page's item names a different taxon (P225) that is neither its Latin name, its genus alone, nor a synonym or subspecies with the same epithet."""
+    """True when the row is a species (taxon row) and its page's item names a different taxon (P225) that is neither its Latin name nor a synonym or subspecies with the same epithet. A species row on its genus page IS a wrong page (#1211)."""
     latin = (row.get('latin') or '').strip().lower(); t = (taxon or '').strip().lower()
     if not (latin and t and row.get('sk') == 'taxon' and len(latin.split()) >= 2) or t == latin: return False
     lw, tw = latin.split(), t.split()
-    if len(tw) == 1 and tw[0] == lw[0]: return False   # the page is the row's genus (a genus with one species): the page covers it
     if len(tw) >= 2 and tw[-1] == lw[1]: return False   # same epithet: a synonym, other genus or a subspecies of the same species
     return True
 
@@ -153,7 +157,8 @@ def decide(rows, get):
         page = found.get(r['wiki'])
         if o and page and o[0] != page[0]:
             t = otax.get(o[1])
-            if r.get('sk') != 'taxon' or not t: res.append((r, 'specific', o[0], "its own article, not the row's page %r (no taxon on the article: check by hand)" % page[0]))
+            if on_genus(r, t): res.append((r, 'specific', o[0], "its own article %r is the genus (%s), broader than the species: never a page for a species row; the name stays as a wider common name (R5e) unless changed by hand" % (o[0], t)))
+            elif r.get('sk') != 'taxon' or not t: res.append((r, 'specific', o[0], "its own article, not the row's page %r (no taxon on the article: check by hand)" % page[0]))
             elif not wrong_page(r, t): res.append((r, 'repoint', o[0], "the article %r is the row's own taxon (%s): point the row's page at it (now %r)" % (o[0], t, page[0])))
             else: res.append((r, 'newrow', o[0], "the article %r is another taxon (%s) than the row's page %r: a new row if it has a licensed picture" % (o[0], t, page[0])))
         else: res.append((r, st, n, s))
