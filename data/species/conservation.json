@@ -3803,10 +3803,6 @@
   "c": "LC",
   "q": "Q649306"
  },
- "herpestes-javanicus": {
-  "c": "LC",
-  "q": "Q600530"
- },
  "hesperia-comma": {
   "c": "LC",
   "q": "Q630602"
@@ -4567,10 +4563,6 @@
   "c": "LC",
   "q": "Q932186"
  },
- "lepus-victoriae": {
-  "c": "LC",
-  "q": "Q28171896"
- },
  "lespedeza-cuneata": {
   "c": "LC",
   "q": "Q5364126"
@@ -5330,10 +5322,6 @@
  "mugil-cephalus": {
   "c": "LC",
   "q": "Q234014"
- },
- "muntiacus-muntjak": {
-  "c": "LC",
-  "q": "Q533451"
  },
  "muntiacus-reevesi": {
   "c": "LC",
@@ -8830,10 +8818,6 @@
  "trichechus-senegalensis": {
   "c": "VU",
   "q": "Q387297"
- },
- "trichoglossus-haematodus": {
-  "c": "LC",
-  "q": "Q319545"
  },
  "trichosurus-vulpecula": {
   "c": "LC",

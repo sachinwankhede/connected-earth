@@ -45,6 +45,24 @@ def plan(root=ROOT):
         if species_norm(c['name']) in others: problems.append('%s -> %s: the name %r is already row %s' % (old, n, c['name'], others[species_norm(c['name'])]))
     return convert, skipped, problems
 
+def groups(root=ROOT):
+    """(convert, problems) for R4a (owner, 26 Nov): a group row named "<Genus> spp." whose page is that genus becomes the genus row: sk `taxon`, latin = the genus, sid = slug(genus), the page's common name kept, else the Latin genus name (R5). Nodes, diets and pictures follow as for a species row (apply)."""
+    ident = json.load(open(os.path.join(root, 'data', 'audit', 'identity.json'), encoding='utf-8'))
+    ranks = ident.get('ranks') or {}; tab = {r['sid']: r for r in species.table(root).values() if r.get('sid')}
+    convert, problems = {}, []
+    for sid, r in sorted(tab.items()):
+        m = re.match(r'^([A-Z][a-z]+) spp\.?$', (r.get('latin') or '').strip())
+        v = (ident.get('rows') or {}).get(sid)
+        if r.get('sk') != 'group' or not m or not v or ranks.get(v[1], v[1]) != 'genus' or (v[2] or '') != m.group(1): continue
+        page = (r.get('wiki') or '').replace('_', ' '); g = m.group(1)
+        name = g if page.lower() == g.lower() else re.sub(r'\s*\([^)]*\)\s*$', '', page).strip() or g
+        convert[sid] = {'sid': species.slug(g), 'latin': g, 'name': name, 'wiki': page or g, 'group': True}
+        if species.slug(g) in tab: problems.append('%s -> %s: a row %s already exists' % (sid, species.slug(g), species.slug(g)))
+    others = {species_norm(t.get('name')): s for s, t in tab.items() if s not in convert}
+    for old, c in convert.items():
+        if species_norm(c['name']) in others: problems.append('%s: the name %r is already row %s' % (old, c['name'], others[species_norm(c['name'])]))
+    return convert, problems
+
 def repoint(root=ROOT, write=False):
     """{sid: page} for the genus rows whose page is a species page (owner, 26 Nov): the page becomes the genus's own title. A row already on its genus title (the page itself redirects to a species) is left."""
     ident = json.load(open(os.path.join(root, 'data', 'audit', 'identity.json'), encoding='utf-8'))
@@ -93,6 +111,7 @@ def apply(root, convert):
         p = species.row_path(old, os.path.join(root, 'data', 'species', 'rows'))
         r = json.load(open(p, encoding='utf-8')); was = r.get('latin') or ''
         r['latin'], r['sid'], r['wiki'], r['name'] = c['latin'], c['sid'], c['wiki'], c['name']
+        if c.get('group'): r['sk'] = 'taxon'   # R4a: a group on one genus is the genus row
         if was and r.get('desc'): r['desc'] = r['desc'].replace('(%s)' % was, '(%s)' % c['latin'])
         os.remove(p); species.write_row(r, os.path.join(root, 'data', 'species', 'rows'))
         c['was'] = was
@@ -162,6 +181,15 @@ def record(root, convert, skipped):
         json.dump({'asOf': datetime.date.today().isoformat(), 'converted': dict(sorted(done.items())), 'skipped': dict(sorted(skipped.items()))}, h, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
 
 def main(argv):
+    if '--groups' in argv:
+        convert, problems = groups(ROOT)
+        for o, c in sorted(convert.items()): print('convert', o, '->', c['sid'], '|', c['name'], '|', c['wiki'])
+        for q in problems: print('COLLISION', q)
+        if problems: sys.exit(1)
+        if '--apply' in argv and convert:
+            apply(ROOT, convert); record(ROOT, convert, {})
+            subprocess.run([sys.executable, os.path.join(ROOT, 'build', 'species.py'), 'pack'], cwd=ROOT, check=True)
+        return
     if '--rename' in argv:
         out, skipped = latin_names(ROOT, '--apply' in argv)
         print('%d genus rows %s' % (len(out), 'renamed' if '--apply' in argv else 'to rename'))

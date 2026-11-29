@@ -1,1 +1,1 @@
-{"sid":"coregonus-migratorius","prey":{"comephorus-spp":{"ev":["a"],"k":"e"},"epischura-baikalensis":{"ev":["a"],"k":"e"},"aulacoseira":{"ev":["a"],"k":"e"},"macrohectopus":{"ev":["g","Coregonus migratorius","Macrohectopus branickii"],"k":"e"}}}
+{"sid":"coregonus-migratorius","prey":{"epischura-baikalensis":{"ev":["a"],"k":"e"},"aulacoseira":{"ev":["a"],"k":"e"},"macrohectopus":{"ev":["g","Coregonus migratorius","Macrohectopus branickii"],"k":"e"},"comephorus":{"ev":["a"],"k":"e"}}}

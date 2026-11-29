@@ -26330,20 +26330,6 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
-"herpestes-javanicus": {
-"at": "2026-11-04",
-"class": "Mammalia",
-"conf": 100,
-"family": "Herpestidae",
-"gname": "Herpestes javanicus (É.Geoffroy Saint-Hilaire, 1818)",
-"key": 2434271,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Carnivora",
-"phylum": "Chordata",
-"rank": "SPECIES",
-"src": "gbif"
-},
 "hesperia-comma": {
 "at": "2026-11-04",
 "class": "Insecta",
@@ -30847,20 +30833,6 @@
 "family": "Leporidae",
 "gname": "Lepus townsendii Bachman, 1839",
 "key": 2436705,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Lagomorpha",
-"phylum": "Chordata",
-"rank": "SPECIES",
-"src": "gbif"
-},
-"lepus-victoriae": {
-"at": "2026-11-04",
-"class": "Mammalia",
-"conf": 100,
-"family": "Leporidae",
-"gname": "Lepus victoriae Thomas, 1893",
-"key": 2436723,
 "kingdom": "Animalia",
 "match": "exact",
 "order": "Lagomorpha",
@@ -36124,20 +36096,6 @@
 "match": "exact",
 "order": "Decapoda",
 "phylum": "Arthropoda",
-"rank": "SPECIES",
-"src": "gbif"
-},
-"muntiacus-muntjak": {
-"at": "2026-11-04",
-"class": "Mammalia",
-"conf": 100,
-"family": "Cervidae",
-"gname": "Muntiacus muntjak (Zimmermann, 1780)",
-"key": 2440943,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Artiodactyla",
-"phylum": "Chordata",
 "rank": "SPECIES",
 "src": "gbif"
 },
@@ -52348,20 +52306,6 @@
 "rank": "FAMILY",
 "src": "gbif"
 },
-"sesuvium-revolutifolium": {
-"at": "2026-11-04",
-"class": "Magnoliopsida",
-"conf": 97,
-"family": "Aizoaceae",
-"gname": "Sesuvium revolutifolium Ortega",
-"key": 7849556,
-"kingdom": "Plantae",
-"match": "exact",
-"order": "Caryophyllales",
-"phylum": "Tracheophyta",
-"rank": "SPECIES",
-"src": "gbif"
-},
 "setaria-parviflora": {
 "at": "2026-11-04",
 "class": "Liliopsida",
@@ -57470,20 +57414,6 @@
 "match": "exact",
 "order": "Coleoptera",
 "phylum": "Arthropoda",
-"rank": "SPECIES",
-"src": "gbif"
-},
-"trichoglossus-haematodus": {
-"at": "2026-11-04",
-"class": "Aves",
-"conf": 100,
-"family": "Psittacidae",
-"gname": "Trichoglossus haematodus (Linnaeus, 1771)",
-"key": 2479686,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Psittaciformes",
-"phylum": "Chordata",
 "rank": "SPECIES",
 "src": "gbif"
 },

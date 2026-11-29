@@ -1,5 +1,10 @@
 {
  "about": "Decisions that stop the data status page from listing a row (owner, 26 Nov). names: row id -> reason; the row stays as it is. identity: views accepted by design.",
+ "groups": {
+  "geospiza-and-relatives": "a group named for a clade whose page is that clade (Geospizinae): correct as it is (R4a)",
+  "gymnothorax-spp": "a group of moray eels whose page Moray eel is the family: the name covers the family (R4a)",
+  "jaculus-and-relatives": "a group named for a clade whose page is that clade (Dipodidae): correct as it is (R4a)"
+ },
  "identity": [
   "group: role-based, stays",
   "group: keep (members go beyond the page taxon)"
@@ -25,6 +30,7 @@
   "dodecatheon-pulchellum": "synonym: the page is the same species under another scientific name (owner, 26 Nov)",
   "echinocactus-polycephalus": "synonym: the page is the same species under another scientific name (owner, 26 Nov)",
   "equus-africanus-somalicus": "synonym: the page is the same species under another scientific name (owner, 26 Nov)",
+  "equus-ferus": "the page is one of the species' own subspecies: the row stays (R5c)",
   "euphorbia-antisyphilitica": "the common name is already another row's name: the Latin name stays (R5a)",
   "gadus-chalcogrammus": "synonym: the page is the same species under another scientific name (owner, 26 Nov)",
   "hexastylis-arifolia": "synonym: the page is the same species under another scientific name (owner, 26 Nov)",
@@ -33,11 +39,13 @@
   "hypopitys-monotropa": "synonym: the page is the same species under another scientific name (owner, 26 Nov)",
   "iguana-iguana": "synonym: the page is the same species under another scientific name (owner, 26 Nov)",
   "ladeania-lanceolata": "synonym: the page is the same species under another scientific name (owner, 26 Nov)",
+  "macaca-fuscata": "the page is one of the species' own subspecies: the row stays (R5c)",
   "malacosoma-americana": "synonym: the page is the same species under another scientific name (owner, 26 Nov)",
   "malacosoma-californica": "synonym: the page is the same species under another scientific name (owner, 26 Nov)",
   "manduca-quinquemaculatus": "synonym: the page is the same species under another scientific name (owner, 26 Nov)",
   "melissodes-bimaculatus": "synonym: the page is the same species under another scientific name (owner, 26 Nov)",
   "nitrosalsola-vermiculata": "synonym: the page is the same species under another scientific name (owner, 26 Nov)",
+  "ovis-gmelini": "the page is one of the species' own subspecies: the row stays (R5c)",
   "panthea-virginarius": "synonym: the page is the same species under another scientific name (owner, 26 Nov)",
   "papilio-multicaudata": "synonym: the page is the same species under another scientific name (owner, 26 Nov)",
   "parnassius-apollo": "synonym: the page is the same species under another scientific name (owner, 26 Nov)",

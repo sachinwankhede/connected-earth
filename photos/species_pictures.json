@@ -1581,6 +1581,16 @@
 "u": "b/b1/Dentonshad1904.jpg/330px-Dentonshad1904.jpg",
 "wiki": "American shad"
 },
+"alouatta": {
+"a": "Rhododendrites",
+"f": "c6d468e1060b.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Mantled_howler_monkey_and_baby_%2881337%292.jpg",
+"page": "Howler_monkey",
+"u": "8/86/Mantled_howler_monkey_and_baby_%2881337%292.jpg/330px-Mantled_howler_monkey_and_baby_%2881337%292.jpg",
+"wiki": "Howler monkey"
+},
 "alouatta-caraya": {
 "a": "Ryan E. Poplin",
 "f": "247f91ad275d.webp",
@@ -1610,16 +1620,6 @@
 "page": "Mantled_howler",
 "u": "8/80/Panamanian_Male_Adult_Howler_Monkey.jpg/330px-Panamanian_Male_Adult_Howler_Monkey.jpg",
 "wiki": "Mantled howler"
-},
-"alouatta-spp": {
-"a": "Rhododendrites",
-"f": "c6d468e1060b.webp",
-"l": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"p": "https://commons.wikimedia.org/wiki/File:Mantled_howler_monkey_and_baby_%2881337%292.jpg",
-"page": "Howler_monkey",
-"u": "8/86/Mantled_howler_monkey_and_baby_%2881337%292.jpg/330px-Mantled_howler_monkey_and_baby_%2881337%292.jpg",
-"wiki": "Howler monkey"
 },
 "alternanthera-philoxeroides": {
 "a": "National Plant Data Center, Baton Rouge, LA 70874-4490 USA.",
@@ -13193,6 +13193,16 @@
 "u": "f/fd/Dasyochloa_pulchella.jpg/330px-Dasyochloa_pulchella.jpg",
 "wiki": "Dasyochloa pulchella"
 },
+"dasyprocta": {
+"a": "Chuck Homler, Focus On Wildlife",
+"f": "cfca927659e4.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Agouti_Tulum_Take_2.jpg",
+"page": "Agouti",
+"u": "3/36/Agouti_Tulum_Take_2.jpg/330px-Agouti_Tulum_Take_2.jpg",
+"wiki": "Agouti"
+},
 "dasyprocta-azarae": {
 "a": "Abujoy",
 "f": "6ad686e86cc0.webp",
@@ -13232,16 +13242,6 @@
 "page": "Central_American_agouti",
 "u": "d/d7/Central_American_agouti_%28Dasyprocta_punctata%29_Paz_de_las_Aves.jpg/330px-Central_American_agouti_%28Dasyprocta_punctata%29_Paz_de_las_Aves.jpg",
 "wiki": "Central American agouti"
-},
-"dasyprocta-spp": {
-"a": "Chuck Homler, Focus On Wildlife",
-"f": "cfca927659e4.webp",
-"l": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"p": "https://commons.wikimedia.org/wiki/File:Agouti_Tulum_Take_2.jpg",
-"page": "Agouti",
-"u": "3/36/Agouti_Tulum_Take_2.jpg/330px-Agouti_Tulum_Take_2.jpg",
-"wiki": "Agouti"
 },
 "dasypus-novemcinctus": {
 "a": "Aramburu Carlos",
@@ -19530,16 +19530,6 @@
 "u": "c/c6/Herpestes_ichneumon_%D0%95%D0%B3%D0%B8%D0%BF%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%B0%D0%BD%D0%B3%D1%83%D1%81%D1%82%2C_%D0%B8%D0%BB%D0%B8_%D1%84%D0%B0%D1%80%D0%B0%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0_%D0%BA%D1%80%D1%8B%D1%81%D0%B0%2C_%D0%B8%D0%BB%D0%B8_%D0%B8%D1%85%D0%BD%D0%B5%D0%B2%D0%BC%D0%BE%CC%81%D0%BD.jpg/330px-Herpestes_ichneumon_%D0%95%D0%B3%D0%B8%D0%BF%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%B0%D0%BD%D0%B3%D1%83%D1%81%D1%82%2C_%D0%B8%D0%BB%D0%B8_%D1%84%D0%B0%D1%80%D0%B0%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0_%D0%BA%D1%80%D1%8B%D1%81%D0%B0%2C_%D0%B8%D0%BB%D0%B8_%D0%B8%D1%85%D0%BD%D0%B5%D0%B2%D0%BC%D0%BE%CC%81%D0%BD.jpg",
 "wiki": "Egyptian mongoose"
 },
-"herpestes-javanicus": {
-"a": "Minakksi",
-"f": "8c3a4a3066e7.webp",
-"l": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"p": "https://commons.wikimedia.org/wiki/File:Astonished.jpg",
-"page": "Small_Indian_mongoose",
-"u": "7/71/Astonished.jpg/330px-Astonished.jpg",
-"wiki": "Small Indian mongoose"
-},
 "hesperia-comma": {
 "a": "Charles J. Sharp",
 "f": "7b5132f72d2b.webp",
@@ -22871,16 +22861,6 @@
 "page": "White-tailed_jackrabbit",
 "u": "6/68/White_tailed_jackrabbit_20140530.jpg/330px-White_tailed_jackrabbit_20140530.jpg",
 "wiki": "Lepus townsendii"
-},
-"lepus-victoriae": {
-"a": "Giles Laurent",
-"f": "6217ea841462.webp",
-"l": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"p": "https://commons.wikimedia.org/wiki/File:021_African_savanna_hare_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
-"page": "African_savanna_hare",
-"u": "d/d5/021_African_savanna_hare_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg/330px-021_African_savanna_hare_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
-"wiki": "African savanna hare"
 },
 "lerema-accius": {
 "a": "Judy Gallagher",
@@ -26787,16 +26767,6 @@
 "page": "Munida_gregaria",
 "u": "c/c7/Gregarious_squat_lobster_in_hand.jpg/330px-Gregarious_squat_lobster_in_hand.jpg",
 "wiki": "Munida gregaria"
-},
-"muntiacus-muntjak": {
-"a": "tontantravel",
-"f": "2621e356ab63.webp",
-"l": "CC BY-SA 2.0",
-"lu": "https://creativecommons.org/licenses/by-sa/2.0",
-"p": "https://commons.wikimedia.org/wiki/File:Northern_Red_Muntjac%2C_Muntiacus_vaginalis_in_Khao_Yai_national_park_%2824073673163%29.jpg",
-"page": "Northern_red_muntjac",
-"u": "6/6f/Northern_Red_Muntjac%2C_Muntiacus_vaginalis_in_Khao_Yai_national_park_%2824073673163%29.jpg/330px-Northern_Red_Muntjac%2C_Muntiacus_vaginalis_in_Khao_Yai_national_park_%2824073673163%29.jpg",
-"wiki": "Indian muntjac"
 },
 "muntiacus-reevesi": {
 "a": "Rufus46",
@@ -38468,7 +38438,7 @@
 "u": "4/44/Jelly_cc11.jpg/330px-Jelly_cc11.jpg",
 "wiki": "Jellyfish"
 },
-"sebastes-spp": {
+"sebastes": {
 "a": "V. O'Connell, Alaska Department of Fish and Game, Image ID: nur00516",
 "f": "34c4f6859501.webp",
 "l": "Public domain",
@@ -38750,16 +38720,6 @@
 "page": "Sesarmidae",
 "u": "3/32/Red_mangrove_crab_%28Neosarmatium_meinerti%29.jpg/330px-Red_mangrove_crab_%28Neosarmatium_meinerti%29.jpg",
 "wiki": "Sesarmidae"
-},
-"sesuvium-revolutifolium": {
-"a": "Forest & Kim Starr",
-"f": "98288a182d89.webp",
-"l": "CC BY 3.0",
-"lu": "https://creativecommons.org/licenses/by/3.0",
-"p": "https://commons.wikimedia.org/wiki/File:Starr_080602-5547_Sesuvium_portulacastrum.jpg",
-"page": "Sesuvium_portulacastrum",
-"u": "6/60/Starr_080602-5547_Sesuvium_portulacastrum.jpg/330px-Starr_080602-5547_Sesuvium_portulacastrum.jpg",
-"wiki": "Sesuvium revolutifolium"
 },
 "setaria-parviflora": {
 "a": "Forest & Kim Starr",
@@ -42487,16 +42447,6 @@
 "page": "Trichodes_ornatus",
 "u": "0/0e/Trichodes_ornatus%2C_U%2C_back%2C_Fossil_Butte_NM%2C_Wyoming_2012-10-16-15.20_%288095655020%29.jpg/330px-Trichodes_ornatus%2C_U%2C_back%2C_Fossil_Butte_NM%2C_Wyoming_2012-10-16-15.20_%288095655020%29.jpg",
 "wiki": "Trichodes ornatus"
-},
-"trichoglossus-haematodus": {
-"a": "Charles J. Sharp",
-"f": "ff197d538bc7.webp",
-"l": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"p": "https://commons.wikimedia.org/wiki/File:Rainbow_lorikeet_%28Trichoglossus_moluccanus_moluccanus%29_Sydney.jpg",
-"page": "Rainbow_lorikeet",
-"u": "a/ad/Rainbow_lorikeet_%28Trichoglossus_moluccanus_moluccanus%29_Sydney.jpg/330px-Rainbow_lorikeet_%28Trichoglossus_moluccanus_moluccanus%29_Sydney.jpg",
-"wiki": "Rainbow lorikeet"
 },
 "trichoptera": {
 "a": "Bruce Marlin",

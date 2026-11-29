@@ -94,3 +94,15 @@ with tempfile.TemporaryDirectory() as r:
     out, sk = RG.latin_names(r)
     assert 'gg' not in out and 'gg' in sk and 'common-name' in sk['gg'] and 'aa' in out, (out, sk)   # gg's page is "Common gg"
 print('ok rename common')
+
+# R4a: a group "<Genus> spp." on that genus's page becomes the genus row (sk taxon); the common name of the page is kept, else the Latin genus name; a collision stops it
+with tempfile.TemporaryDirectory() as r:
+    g = lambda sid, latin, name, wiki: {'sid': sid, 'latin': latin, 'name': name, 'wiki': wiki, 'sk': 'group', 'tl': 1, 'desc': 'd'}
+    for x in (g('qq-spp', 'Qq spp.', 'Quolls', 'Quoll'), g('zz-spp', 'Zz spp.', 'Zeds', 'Zz'), g('yy-spp', 'Yy spp.', 'Yys', 'Yy')):
+        w(r, 'data/species/rows/%s/%s.json' % (x['sid'][:2], x['sid']), x, indent=1)
+    w(r, 'data/species/rows/yy/yy.json', {'sid': 'yy', 'latin': 'Yy', 'name': 'Taken', 'wiki': 'Yy', 'sk': 'taxon', 'tl': 1, 'desc': 'd'}, indent=1)
+    w(r, 'data/audit/identity.json', {'ranks': {'R1': 'genus'}, 'rows': {'qq-spp': ['Q1', 'R1', 'Qq', 'group', ''], 'zz-spp': ['Q2', 'R1', 'Zz', 'group', ''], 'yy-spp': ['Q3', 'R1', 'Yy', 'group', '']}})
+    conv, probs = RG.groups(r)
+    assert conv['qq-spp'] == {'sid': 'qq', 'latin': 'Qq', 'name': 'Quoll', 'wiki': 'Quoll', 'group': True} and conv['zz-spp']['name'] == 'Zz', conv
+    assert probs == ['yy-spp -> yy: a row yy already exists'], probs
+print('groups ok')
