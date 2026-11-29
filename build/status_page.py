@@ -22,7 +22,7 @@ def accepted(root):
     """data/audit/accepted.json: {names: {row id: reason}, identity: [view names]}, the owner's decisions that stop a row or a group view being listed on the status page."""
     try: d = json.load(open(os.path.join(root, 'data', 'audit', 'accepted.json'), encoding='utf-8'))
     except (OSError, ValueError): d = {}
-    return {'names': d.get('names') or {}, 'identity': d.get('identity') or []}
+    return {'names': d.get('names') or {}, 'identity': d.get('identity') or [], 'groups': d.get('groups') or {}}
 
 VIEWS = ['shared item (one item, several rows)', 'group: role-based, stays', 'group: convert candidate (members all in the page taxon)', 'group: keep (members go beyond the page taxon)', 'group: needs a person (page is a higher rank)', 'group: no page or item', 'row without an item']
 
@@ -55,7 +55,7 @@ def identity(root, rows):
         if v[3] == 'group': out.append({'view': group_view(r, v, ranks), 'item': v[0], 'kinds': 'group', 'ids': k, 'names': r.get('name', ''), 'detail': '%s | %s | %s' % (ranks.get(v[1], ''), v[2], r.get('latin', ''))})
         elif not v[0]: out.append({'view': VIEWS[6], 'item': '', 'kinds': v[3], 'ids': k, 'names': r.get('name', ''), 'detail': v[4]})
     n = collections.Counter(x['view'] for x in out)
-    skip = set(accepted(root)['identity']); out = [o for o in out if o['view'] not in skip]; n = collections.Counter(o['view'] for o in out)
+    skip = set(accepted(root)['identity']); grp = accepted(root)['groups']; out = [o for o in out if o['view'] not in skip and o['ids'] not in grp]; n = collections.Counter(o['view'] for o in out)
     return {'asOf': d.get('asOf'), 'rowsChecked': len(R), 'views': [{'view': k, 'rows': n[k]} for k in VIEWS if n[k]], 'rows': out}
 
 def fixfirst(root, S, rows):
