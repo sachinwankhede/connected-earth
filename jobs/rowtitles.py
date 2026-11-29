@@ -138,6 +138,7 @@ def decide(rows, get):
                 elif cur and not is_scientific(cur, r): name, src = cur, 'no preferred common name on Wikipedia or Wikidata (%s): the current name is kept' % qid   # Wikidata's order is not evidence of a better name
                 elif cur and is_scientific(cur, r) and len((r.get('latin') or '').split()) == 1: name, src = cur, 'LATIN: the genus row already has its Latin genus name and the Wikipedia article is the Latin title (owner, 26 Nov); a Wikidata common name is not evidence'   # R5: stays, not proposed for a rename
                 elif names: name, src = cap(names[0]), 'first common name of %s' % qid
+                elif cur and is_scientific(cur, r): name, src = cur, 'LATIN: no English common name on Wikipedia or Wikidata (%s): the row keeps its Latin name (R5d)' % qid   # R5d: nothing better exists, so it is not a problem to fix
                 else: out.append((r, 'unresolved', None, 'the title %r and the Wikidata label %r are scientific names and Wikidata lists no English common name' % (title, lab.get(qid)))); continue
         else: name, src = re.sub(r'\s*\([^)]*\)$', '', title) or title, 'article title'   # "Nene (bird)": the bracket only tells pages apart, it is not part of the name
         same = name == r.get('name') or species.same_name(name, r.get('name'))
