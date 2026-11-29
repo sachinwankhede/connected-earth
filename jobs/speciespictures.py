@@ -134,7 +134,7 @@ def acquire(w, units, strategies=None, only='all', limit=0, max_bytes=25_000_000
         try:
             for u, r in find(reps):
                 sids = [x['sid'] for x in groups[u['title']]]; t = u['title']; s['tried'] += 1; tried_now[name].add(t); label = '%s (%s)' % (','.join(sids), t)
-                note = lambda why, status=None: [(w.miss(sid, status or 'notfree', 'wikipedia') if name == 'wikipedia' else w.note_tried(sid, name)) for sid in sids]
+                note = lambda why, status=None: [(w.miss(sid, status or 'notfree', 'wikipedia') if name == 'wikipedia' else w.note_tried(sid, name, now=today)) for sid in sids]
                 if r.kind == 'found':
                     entry, why = vet(r.entry)
                     if entry is None:
@@ -150,7 +150,7 @@ def acquire(w, units, strategies=None, only='all', limit=0, max_bytes=25_000_000
                     for sid in sids:
                         try: w.put(sid, entry, webp); kept.append(sid)
                         except ValueError as ex:   # the writer's own author rule: recorded like a refusal
-                            s['refused'] += 1; s['found'] -= 1; log('refused %s %s - %s' % (name, sid, ex)); w.note_tried(sid, name)
+                            s['refused'] += 1; s['found'] -= 1; log('refused %s %s - %s' % (name, sid, ex)); w.note_tried(sid, name, now=today)
                         pending += 1
                     need = tuple(k for k in ('medium', 'large') if kept and not (w.has_medium if k == 'medium' else w.has_large)(kept[0]))   # a writer that stores the 192 px picture itself has the medium copy already
                     if kept and need and copies is not None:   # the copies go into the same commit as the picture; one download for the title
@@ -161,12 +161,12 @@ def acquire(w, units, strategies=None, only='all', limit=0, max_bytes=25_000_000
                         spent += sum(len(b) for b in got.values()); s['copies'] += len(got) and 1
                         if got: log('copies %s %s %s' % (name, label, ', '.join('%s %d KB' % (k, round(len(b) / 1024)) for k, b in sorted(got.items()))))
                         if cwhy and not dry:
-                            for sid in kept: w.note_copy_tried(sid)   # the same 30-day hold as a source: not offered first in every run
+                            for sid in kept: w.note_copy_tried(sid, now=today)   # the same 30-day hold as a source: not offered first in every run
                         if cwhy: s['nocopy'] += 1; log('no %s copy %s %s - %s; the 192 px picture stays' % ('larger' if got else 'larger or 192 px', name, label, cwhy))
                 elif r.kind == 'miss':
                     s['miss'] += len(sids); s['refused_licence'] += len(sids) * (r.status == 'notfree'); log('no %s %s - %s' % (name, label, r.why))
                     if not dry:
-                        for sid in sids: (w.miss(sid, r.status, 'wikipedia') if name == 'wikipedia' else w.note_tried(sid, name))
+                        for sid in sids: (w.miss(sid, r.status, 'wikipedia') if name == 'wikipedia' else w.note_tried(sid, name, now=today))
                         pending += len(sids)
                 else: s['retry'] += 1; log('retry %s %s - %s' % (name, label, r.why))
                 if pending >= COMMIT_EVERY and not dry: w.commit(); pending = 0
@@ -192,7 +192,7 @@ def acquire(w, units, strategies=None, only='all', limit=0, max_bytes=25_000_000
                 if 'large' in got and 'large' in n: w.put_large(sid, got['large'])
             if got: s['made'] += 1; spent += sum(len(b) for b in got.values()); pending += len(sids); log('copies %s %s' % (','.join(sids), ', '.join('%s %d KB' % (k, round(len(b) / 1024)) for k, b in sorted(got.items()))))
             if cwhy:
-                for sid in sids: w.note_copy_tried(sid); pending += 1
+                for sid in sids: w.note_copy_tried(sid, now=today); pending += 1
             if cwhy: s['none'] += 1; log('no copy %s - %s; the 192 px picture stays' % (','.join(sids), cwhy))
             if pending >= COMMIT_EVERY: w.commit(); pending = 0
             if spent >= max_bytes: log('STOP: %d KB kept (the cap); the rest waits for the next run' % (spent // 1024)); halted = True; break

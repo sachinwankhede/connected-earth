@@ -104,10 +104,12 @@ class FailedCopiesAreHeldLikeASource(unittest.TestCase):
         go(0); self.assertEqual(len(asked), 1); self.assertEqual(list(sp.SpeciesPhotos(d).tried['s01']), ['copy'])
         go(5); self.assertEqual(len(asked), 1, 'held: not offered')
         go(5, again=True); self.assertEqual(len(asked), 2)
-        go(31); self.assertEqual(len(asked), 3)
+        go(31); self.assertEqual(len(asked), 2, 'the last try was on day 5: held until day 35')
+        go(36); self.assertEqual(len(asked), 3)
         w = sp.SpeciesPhotos(d); both = ('medium', 'large')   # `more` is built from copy_files: a held copy is not due until its hold has expired
         self.assertEqual(len(sj.copy_files(w, both, DAY + datetime.timedelta(days=5), False)), 0)
-        self.assertEqual(len(sj.copy_files(w, both, DAY + datetime.timedelta(days=40), False)), 1)
+        self.assertEqual(len(sj.copy_files(w, both, DAY + datetime.timedelta(days=40), False)), 0, 'tried again on day 36')
+        self.assertEqual(len(sj.copy_files(w, both, DAY + datetime.timedelta(days=67), False)), 1)
         self.assertEqual(len(sj.copy_files(w, both)), 1, 'no `today`: everything missing')
 
     def test_places_a_failed_larger_copy_is_noted_and_held(self):

@@ -143,7 +143,7 @@ def acquire(w, units, strategies=None, only='all', limit=0, max_bytes=25_000_000
                     entry, why = vet(r.entry)
                     if entry is None:
                         s['refused'] += 1; log('refused %s %s (%s) - %s' % (name, pid, u['title'], why))
-                        if not dry: (w.miss(pid, 'notfree', 'wikipedia', inputs=pr.place_inputs(u)) if name == 'wikipedia' else w.note_tried(pid, name)); pending += 1
+                        if not dry: (w.miss(pid, 'notfree', 'wikipedia', inputs=pr.place_inputs(u)) if name == 'wikipedia' else w.note_tried(pid, name, now=today)); pending += 1
                         continue
                     try: row = measure(dict(entry, wiki=u['title']), r.jpg)
                     except ValueError as ex: s['retry'] += 1; log('retry %s %s - unusable image data: %s' % (name, pid, ex)); continue
@@ -154,10 +154,10 @@ def acquire(w, units, strategies=None, only='all', limit=0, max_bytes=25_000_000
                         if large is not None:   # the pair goes into the same commit as the picture
                             webp, lwhy = large(row)
                             if webp: w.put_large(pid, webp); s['large'] += 1; spent += len(webp); log('larger copy %s %s %d KB' % (name, pid, round(len(webp) / 1024)))
-                            else: w.note_copy_tried(pid); s['nolarge'] += 1; log('no larger copy %s %s (%s) - %s; the small picture stays' % (name, pid, u['title'], lwhy))
+                            else: w.note_copy_tried(pid, now=today); s['nolarge'] += 1; log('no larger copy %s %s (%s) - %s; the small picture stays' % (name, pid, u['title'], lwhy))
                 elif r.kind == 'miss':
                     s['miss'] += 1; s['refused_licence'] += (r.status == 'notfree'); log('no %s %s (%s) - %s' % (name, pid, u['title'], r.why))
-                    if not dry: (w.miss(pid, r.status, 'wikipedia', inputs=pr.place_inputs(u)) if name == 'wikipedia' else w.note_tried(pid, name)); pending += 1
+                    if not dry: (w.miss(pid, r.status, 'wikipedia', inputs=pr.place_inputs(u)) if name == 'wikipedia' else w.note_tried(pid, name, now=today)); pending += 1
                 else: s['retry'] += 1; log('retry %s %s (%s) - %s' % (name, pid, u['title'], r.why))
                 if pending >= COMMIT_EVERY and not dry: w.commit(); pending = 0
                 if spent >= max_bytes: log('STOP: %d KB of pictures kept (the cap); the rest waits for the next run' % (spent // 1024)); halted = True; break
@@ -178,7 +178,7 @@ def acquire(w, units, strategies=None, only='all', limit=0, max_bytes=25_000_000
             if dry: log('would try a larger copy for %s' % pid); continue
             webp, lwhy = large(w.pics[pid])
             if webp: w.put_large(pid, webp); s['made'] += 1; spent += len(webp); pending += 1; log('larger copy large %s %d KB' % (pid, round(len(webp) / 1024)))
-            else: w.note_copy_tried(pid); pending += 1; s['none'] += 1; log('no larger copy large %s (%s) - %s; the small picture stays' % (pid, w.pics[pid].get('wiki', ''), lwhy))
+            else: w.note_copy_tried(pid, now=today); pending += 1; s['none'] += 1; log('no larger copy large %s (%s) - %s; the small picture stays' % (pid, w.pics[pid].get('wiki', ''), lwhy))
             if pending >= COMMIT_EVERY: w.commit(); pending = 0
             if spent >= max_bytes: log('STOP: %d KB kept (the cap); the rest waits for the next run' % (spent // 1024)); halted = True; break
             if late(): log('STOP: the time budget of %s minutes is spent; the rest waits for the next run' % minutes); halted = True; break
