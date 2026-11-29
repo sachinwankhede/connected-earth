@@ -24,6 +24,14 @@ def accepted(root):
     except (OSError, ValueError): d = {}
     return {'names': d.get('names') or {}, 'identity': d.get('identity') or [], 'groups': d.get('groups') or {}}
 
+def accepted_list(root, rows):
+    """Everything the owner accepted by design (data/audit/accepted.json), each with its reason: rows, group views and groups."""
+    a = accepted(root); by = {r['id']: r for r in rows}
+    out = [{'type': 'row', 'id': k, 'name': (by.get(k) or {}).get('name', ''), 'reason': v} for k, v in sorted(a['names'].items())]
+    out += [{'type': 'group', 'id': k, 'name': (by.get(k) or {}).get('name', ''), 'reason': v} for k, v in sorted(a['groups'].items())]
+    out += [{'type': 'identity view', 'id': v, 'name': '', 'reason': 'accepted by design: not listed on the identity check'} for v in a['identity']]
+    return out
+
 VIEWS = ['shared item (one item, several rows)', 'group: role-based, stays', 'group: convert candidate (members all in the page taxon)', 'group: keep (members go beyond the page taxon)', 'group: needs a person (page is a higher rank)', 'group: no page or item', 'row without an item']
 
 def group_view(r, v, ranks):
@@ -99,10 +107,9 @@ def fixfirst(root, S, rows):
     missing = [
         {'what': 'Places with no abiotic or no decomposer node', 'count': no_env, 'have': '%d of %d places' % (places - no_env, places), 'done': places - no_env, 'total': places, 'fix': 'add accurate nodes, then make the rule strict again', 'item': '#1138', 'who': 'me'},
         {'what': 'Places removed by the cleanup', 'count': len(sr.get('places') or {}), 'have': 'to recreate', 'fix': 'add the places back with accurate rows', 'item': '#1132', 'who': 'job'},
-        {'what': 'Species without an "about" text', 'count': fl['no_about'], 'have': '%d of %d have one' % (sp_rows - fl['no_about'], sp_rows), 'done': sp_rows - fl['no_about'], 'total': sp_rows, 'fix': 'write it', 'item': '#1061', 'who': 'job'},
     ] + [{'what': n + ' missing', 'count': ds[k]['missing'], 'have': '%d of %d have one' % (ds[k]['have'], ds[k]['items']), 'done': ds[k]['have'], 'total': ds[k]['items'], 'fix': 'the weekly job retries', 'item': '#887', 'who': 'job'} for k, n in (('Place pictures', 'Place pictures'), ('Species pictures', 'Species pictures'), ('Node pictures', 'Node pictures'), ('Outlines', 'Place outlines'), ('Stories', 'Place stories')) if k in ds and ds[k]['missing']]
     kinds = S['rows_by_kind']
-    stats = [{'label': 'Places', 'value': places}, {'label': 'Species and groups', 'value': sp_rows}, {'label': 'Other rows (soil, sun, water...)', 'value': sum(1 for r in rows) - sp_rows}, {'label': 'Place nodes', 'value': S['nodes']}]
+    stats = [{'label': 'Places', 'value': places}, {'label': 'Species rows', 'value': kinds.get('taxon', 0)}, {'label': 'Group rows', 'value': kinds.get('group', 0)}, {'label': 'Other rows (soil, sun, water...)', 'value': kinds.get('resource', 0)}, {'label': 'Place nodes', 'value': S['nodes']}]
     stats += [{'label': k, 'value': ds[k]['have'], 'of': ds[k]['items']} for k in ('Place pictures', 'Species pictures') if k in ds]
     return {'problems': problems, 'missing': missing, 'stats': stats}
 
@@ -114,7 +121,7 @@ def payload(root=ROOT):
         'identity': identity(root, rows),
         'totals': [{'metric': 'Species rows', 'value': S['rows']}, {'metric': 'Place nodes', 'value': S['nodes']},
                    {'metric': 'Nodes with own name or page', 'value': S['nodes_with_override']}, {'metric': 'Nodes on a missing row', 'value': S['nodes_pointing_at_a_missing_row']}],
-        'kinds': [{'kind': k, 'rows': v} for k, v in S['rows_by_kind'].items()],
+        'accepted': accepted_list(root, rows),
         'flags': [{'flag': k, 'meaning': S['flag_meaning'][k], 'rows': S['row_flags'][k]} for k in FLAGS],
         'outcomes': [{'outcome': k, 'nodes': v} for k, v in S['nodes_by_outcome'].items() if k != 'no override'],
         'dups': dups,

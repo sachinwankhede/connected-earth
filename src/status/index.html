@@ -41,7 +41,9 @@
 <div class="tiles" id="tiles" style="min-height:70px;margin-bottom:16px"></div>
 <div class="card"><h2 id="flags">Problems by row</h2><p class="sub">Rows with each problem flag (a row can have several).</p><div id="flagbars" style="min-height:120px"></div></div>
 <div class="card"><h2 id="outcomes">Overrides still to settle</h2><p class="sub">Nodes that keep their own name or page, by what the cleanup must do.</p><div id="outbars" style="min-height:100px"></div></div>
-<div class="card"><h2 id="kinds">Rows by kind</h2><div id="kindbars" style="min-height:70px"></div></div>
+<div class="card"><h2 id="acch">Accepted by design</h2><p class="sub">Checked and left as they are, with the reason (data/audit/accepted.json). They are not counted as bad data.</p>
+<div class="ctl"><span class="lab" id="acccount"></span></div>
+<div class="w"><table><thead><tr><th>type</th><th>id</th><th>name</th><th>reason</th></tr></thead><tbody id="accbody"></tbody></table></div></div>
 <div class="card" id="webcard" hidden><h2 id="webh">Name check against Wikipedia and Wikidata</h2><p class="sub" id="webnote"></p><div id="webbars"></div>
 <div class="ctl"><select id="websel" aria-label="Web status"></select><span class="lab" id="webcount"></span></div>
 <div class="w"><table><thead><tr><th>id</th><th>name now</th><th>page</th><th>status</th><th>proposed</th><th>why</th></tr></thead><tbody id="webbody"></tbody></table></div></div>
@@ -70,6 +72,7 @@ const webF=()=>A.web?A.web.rows.filter(r=>!W||r.status===W):[];
 function draw(){const a=rowsF(),o=ovF();body($('rowbody'),a,['id','kind','name','page','nodes','flags']);$('rowcount').textContent=N(a.length)+' rows'+(a.length>CAP?', first '+CAP+' shown (narrow with the search)':'');
  if(A.web){const w=webF();body($('webbody'),w,['id','name','page','status','proposed','why']);$('webcount').textContent=N(w.length)+' rows'+(w.length>CAP?', first '+CAP+' shown':'')}
  if(A.identity){const i=idF();body($('idbody'),i,['item','kinds','ids','names','detail']);$('idcount').textContent=N(i.length)+' entries'+(i.length>CAP?', first '+CAP+' shown':'')}
+ if(A.accepted){body($('accbody'),A.accepted,['type','id','name','reason']);$('acccount').textContent=N(A.accepted.length)+' accepted'+(A.accepted.length>CAP?', first '+CAP+' shown':'')}
  body($('ovbody'),o,['place','node','node_name','node_page','row_name','outcome','target_row']);$('ovcount').textContent=N(o.length)+' nodes'+(o.length>CAP?', first '+CAP+' shown':'')}
 function sel(h,all,list,key,set){h.replaceChildren(new Option(all,''),...list.map(r=>new Option(r[key])));h.onchange=()=>{set(h.value);draw()}}
 fetch('audit.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{A=d;
@@ -87,7 +90,7 @@ fetch('audit.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()
   const M=d.fixfirst.missing.filter(r=>r.count>0);$('misscard').hidden=false;$('missh').textContent='Missing data: '+M.length+' kinds';const ML=$('misslist');ML.replaceChildren();M.forEach(r=>ML.append(item(r,'miss',1)));
   const S=$('statlist');S.replaceChildren();f.stats.forEach(r=>{const c=document.createElement('div');c.className='card';const v=el('div',N(r.value)+(r.of?' of '+N(r.of):''));v.className='big';const l=el('div',r.label);l.className='lab';c.append(v,l);S.append(c)})}
  const t=$('tiles');t.replaceChildren();d.totals.forEach(r=>{const c=document.createElement('div');c.className='card';const v=el('div',N(r.value));v.className='big';const l=el('div',r.metric);l.className='lab';c.append(v,l);t.append(c)});
- bars($('flagbars'),d.flags,'flag','rows');bars($('outbars'),d.outcomes,'outcome','nodes');bars($('kindbars'),d.kinds,'kind','rows');
+ bars($('flagbars'),d.flags,'flag','rows');bars($('outbars'),d.outcomes,'outcome','nodes');
  const s=k=>+d.flags.find(x=>x.flag===k).rows;$('lead').textContent=d.fixfirst?(d.fixfirst.problems.reduce((a,r)=>a+r.count,0)?'Bad data is fixed first, then missing data is added. The working detail at the bottom is for whoever is doing the fixing.':'No bad data is known. Missing data is added next.'):'';
  sel($('flagsel'),'All flags',d.flags,'flag',v=>F=v);sel($('outsel'),'All outcomes',d.outcomes,'outcome',v=>O=v);$('q').oninput=draw;
  body($('dupbody'),d.dups,['what','kind','value','rows','nodes']);draw()}).catch(()=>{$('lead').textContent='The audit file did not load.'});

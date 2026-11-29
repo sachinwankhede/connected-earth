@@ -16,6 +16,9 @@ ids = set(re.findall(r"\$\('([a-z]+)'\)", html))
 have = set(re.findall(r'id="([a-z]+)"', html))
 assert ids <= have, 'the page script uses elements it does not have: %r' % sorted(ids - have)
 assert "fetch('audit.json'" in html
+assert 'kinds' not in a and 'no_about' not in a['flags'].__str__()
+assert len(a['accepted']) == len(SP.accepted(ROOT)['names']) + len(SP.accepted(ROOT)['groups']) + len(SP.accepted(ROOT)['identity']) and all(x['reason'] for x in a['accepted'])
+assert {'Species rows', 'Group rows'} <= {x['label'] for x in a['fixfirst']['stats']}
 print('status page ok')
 
 # the web name check (data/audit/rowtitles.json): absent before the first run, otherwise counts by status and only the rows whose name is not already right
