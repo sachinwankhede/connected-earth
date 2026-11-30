@@ -91,7 +91,7 @@ def override_errors(root, sp):
     return errs
 
 PAGE_SHARED_LIMIT = 0      # #1061 / docs/NODE-IDENTITY.md I3 and I4: counts today; a pull request may lower them (merge or retire rows) but never raise them. The add process refuses a row whose page another row or a place already holds, so these only go down.
-PAGE_PLACE_LIMIT = 1
+PAGE_PLACE_LIMIT = 0
 
 def page_errors(root, sp):
     """I3: a Wikipedia page is the article of one row. I4: no row's page is a place's own article (a place is never a row)."""
