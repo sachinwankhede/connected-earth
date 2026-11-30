@@ -112,18 +112,32 @@ def page_errors(root, sp):
     if len(held) > PAGE_PLACE_LIMIT: errs.append('species rows whose page is a place article: %d, over the limit of %d (I4): a place is never a node or a row. Pages: %s' % (len(held), PAGE_PLACE_LIMIT, ', '.join(held[:5])))
     return errs
 
+UNUSED_GRACE_DAYS = 14     # a row `data-addspecies` just added (its `at` date) may wait this long for a place (owner, 30 Nov); older rows, and rows with no `at`, may not.
 UNUSED_ROW_LIMIT = 0       # R10 (owner 24 Nov): a row no place uses is deleted. 0 today (30 Nov); a pull request may lower it, never raise it. Remove the row with data-deletespecies.
 
-def unused_row_errors(root, sp):
-    """R10: every row is used by at least one place node."""
+def unused_rows(root, sp, today=None):
+    """(overdue, waiting): rows no place uses. A row added in the last UNUSED_GRACE_DAYS days is waiting for a place; any other is overdue (R10). ([], []) in a tree with no places."""
+    import datetime
+    today = today or datetime.date.today()
+
     used = set(); full = os.path.join(root, 'data/places')
     for f in sorted(os.listdir(full)) if os.path.isdir(full) else []:
         if not f.endswith('.json') or f in ('links.json', 'order.json', 'species.json', 'bounds.json'): continue
         try: e = json.load(open(os.path.join(full, f)))
         except (OSError, ValueError): continue
         if isinstance(e, dict): used.update(n.get('sp') for n in e.get('nodes', []) if isinstance(n, dict))
-    if not used: return []   # no places in this tree (a fixture): nothing to judge by
-    un = sorted(s for s, r in sp.items() if r.get('sid') and s not in used)
+    if not used: return [], []   # no places in this tree (a fixture): nothing to judge by
+    over, wait = [], []
+    for s, r in sorted(sp.items()):
+        if not r.get('sid') or s in used: continue
+        try: age = (today - datetime.date.fromisoformat(str(r.get('at'))[:10])).days
+        except ValueError: age = None
+        (wait if age is not None and 0 <= age <= UNUSED_GRACE_DAYS else over).append(s)
+    return over, wait
+
+def unused_row_errors(root, sp, today=None):
+    """R10: every row is used by at least one place node, except a new row inside its waiting period."""
+    un = unused_rows(root, sp, today)[0]
     if len(un) > UNUSED_ROW_LIMIT: return ['rows no place uses: %d, over the limit of %d (R10): a row no place uses is deleted (data-deletespecies). First: %s' % (len(un), UNUSED_ROW_LIMIT, ', '.join(un[:5]))]
     return []
 
