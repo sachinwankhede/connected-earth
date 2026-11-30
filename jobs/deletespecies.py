@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""deleterow.py: remove rows through the row writer (lib/rows.py, #1214). No place is left pointing at a row that is gone: a row still used needs "replace_with" (a merge) or "remove_nodes"; the reason is recorded in data/audit/strictrows.json (D4).
-Usage: deleterow.py --rows '[{"sid": "x", "reason": "why", "replace_with": "y", "remove_nodes": false}, ...]' | --file rows.json  [--dry] [--out result.json]   (run from the repository root)
+"""deletespecies.py: remove species, group or resource rows through the row writer (lib/rows.py, #1214). No place is left pointing at a row that is gone: a row still used needs "replace_with" (a merge) or "remove_nodes"; the reason is recorded in data/audit/strictrows.json (D4).
+Usage: deletespecies.py --rows '[{"sid": "x", "reason": "why", "replace_with": "y", "remove_nodes": false}, ...]' | --file rows.json  [--dry] [--out result.json]   (run from the repository root)
 ALL OR NOTHING: every line is first checked as a dry run against the current rows; if any line is refused nothing is removed and the exit is 1. The lines then run in order, and a line refused while running (for example it needed a row an earlier line removed) also ends in exit 1, so the workflow opens no pull request.
 Exit 0 when every line is removed or merged, or a dry run found no problem; exit 1 otherwise."""
 import argparse, json, os, sys

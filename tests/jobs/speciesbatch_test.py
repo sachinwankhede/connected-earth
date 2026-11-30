@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""jobs/updaterow.py and jobs/deleterow.py (#1214): many rows in one run, through the row writer. Update applies the lines that pass and reports the refused ones; delete is all or nothing."""
+"""jobs/updatespecies.py and jobs/deletespecies.py (#1214): many rows in one run, through the row writer. Update applies the lines that pass and reports the refused ones; delete is all or nothing."""
 import json, os, sys, tempfile, unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 for d in ('build', 'jobs', 'lib', 'tests/jobs'): sys.path.insert(0, os.path.join(ROOT, d))
-import rows_test as RT, updaterow as U, deleterow as D
+import rows_test as RT, updatespecies as U, deletespecies as D
 
 
 class Base(unittest.TestCase):

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""updaterow.py: change fields of existing rows through the row writer (lib/rows.py, #1214). Every data rule is checked at that one door; a refused change writes nothing for that row and is recorded in data/ledger/rows.json.
-Usage: updaterow.py --changes '[{"sid": "canis-lupus", "set": {"name": "Gray wolf"}}, ...]' | --file changes.json  [--dry] [--out result.json]   (run from the repository root)
+"""updatespecies.py: change fields of existing species, group or resource rows through the row writer (lib/rows.py, #1214). Every data rule is checked at that one door; a refused change writes nothing for that row and is recorded in data/ledger/rows.json.
+Usage: updatespecies.py --changes '[{"sid": "canis-lupus", "set": {"name": "Gray wolf"}}, ...]' | --file changes.json  [--dry] [--out result.json]   (run from the repository root)
 Many rows in one run: the lines that pass are applied and the refused ones are reported with the reason (one bad line does not block the others). Only the fields in rows.EDITABLE can change (not `sid`, R12).
 Exit 0 when at least one line was applied or nothing needed changing, or a dry run; exit 1 when every line was refused or the input is wrong."""
 import argparse, json, os, sys
