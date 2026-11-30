@@ -13,7 +13,7 @@ def web(root, rows):
     path = os.path.join(root, 'data', 'audit', 'rowtitles.json')
     if not os.path.exists(path): return None
     d = json.load(open(path, encoding='utf-8')); by = {r['id']: r for r in rows}; res = d.get('rows') or {}
-    names = {'same': 'name already right', 'change': 'would be renamed', 'latin': 'genus row: Latin genus name', 'repoint': 'own article, same species (repoint the page)', 'newrow': 'own article, other species (new row)', 'specific': 'own article, check by hand', 'wrongpage': 'wrong page (repoint)', 'unresolved': 'cannot be settled'}
+    names = {'same': 'name already right', 'change': 'would be renamed', 'latin': 'genus row: Latin genus name', 'repoint': 'own article, same species (repoint the page)', 'newrow': 'own article, other species (new row)', 'wrongname': 'name is another species (rename the row)', 'specific': 'own article, check by hand', 'wrongpage': 'wrong page (repoint)', 'unresolved': 'cannot be settled'}
     acc = accepted(root)['names']; count = collections.Counter(v[0] for k, v in res.items() if k not in acc)   # a row the owner accepted is not listed (data/audit/accepted.json)
     return {'asOf': d.get('asOf'), 'status': [{'status': names[k], 'rows': count[k]} for k in names if count[k]],
             'rows': [{'id': k, 'name': (by.get(k) or {}).get('name', ''), 'page': (by.get(k) or {}).get('page', ''), 'status': names.get(v[0], v[0]), 'proposed': v[1], 'why': v[2]} for k, v in sorted(res.items()) if v[0] != 'same' and k not in acc]}
@@ -91,7 +91,9 @@ def fixfirst(root, S, rows):
     doubts = sum(r['doubts'] for r in ds.values()); oc = S.get('nodes_by_outcome') or {}
     sp_rows = sum(1 for r in rows if r['kind'] in ('taxon', 'group'))
     # who: job = a data job fixes it, me = Claude fixes it in a pull request, you = needs the owner's decision
+    wn = web(root, rows); wrongname = [r for r in ((wn or {}).get('rows') or []) if r['status'] in ('name is another species (rename the row)', 'own article, other species (new row)')]   # a name that is another species' article: wrong data, not a missing row (#1061)
     problems = [
+        {'what': 'Rows named for another species', 'count': len(wrongname), 'example': ', '.join('%s (%s)' % (r['name'], r['id']) for r in wrongname[:2]) or 'none', 'fix': "rename to the row's own page, move the places that mean the other species to a row of its own (add it if it has a licensed picture)", 'item': '#1061', 'who': 'me'},
         {'what': 'Two rows with the same name', 'count': fl['shared_name'], 'example': ex('shared_name'), 'fix': 'rename one to its own page title', 'item': '#1142', 'who': 'me'},
         {'what': 'Row name does not match its own Wikipedia page', 'count': fl['name_breaks_rule'], 'example': ex('name_breaks_rule'), 'fix': 'rename to the page title, or delete the row', 'item': '#1061', 'who': 'me'},
         {'what': 'Row name not yet checked on the web', 'count': fl['name_unchecked'], 'example': ex('name_unchecked'), 'fix': 'apply the name the web check found, or run the web check', 'item': '#1061', 'who': 'me'},

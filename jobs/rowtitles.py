@@ -160,17 +160,17 @@ def decide(rows, get):
             if on_genus(r, t): res.append((r, 'specific', o[0], "its own article %r is the genus (%s), broader than the species: never a page for a species row; the name stays as a wider common name (R5e) unless changed by hand" % (o[0], t)))
             elif r.get('sk') != 'taxon' or not t: res.append((r, 'specific', o[0], "its own article, not the row's page %r (no taxon on the article: check by hand)" % page[0]))
             elif not wrong_page(r, t): res.append((r, 'repoint', o[0], "the article %r is the row's own taxon (%s): point the row's page at it (now %r)" % (o[0], t, page[0])))
-            else: res.append((r, 'newrow', o[0], "the article %r is another taxon (%s) than the row's page %r: a new row if it has a licensed picture" % (o[0], t, page[0])))
+            else: res.append((r, 'wrongname', page[0], "the name is the article %r, which is another taxon (%s) than the row's own page %r: the row is wrongly named, rename it to %r (the other taxon may need a row of its own if it has a licensed picture)" % (o[0], t, page[0], page[0])))   # #1061, 30 Nov: wrong data, not a missing row
         else: res.append((r, st, n, s))
     return res
 
 def report(res):
     ch = [x for x in res if x[1] == 'change']; un = [x for x in res if x[1] == 'unresolved']; same = [x for x in res if x[1] == 'same']; sp = [x for x in res if x[1] == 'specific']; wp = [x for x in res if x[1] == 'wrongpage']
-    lines = ['rows looked at: %d; name already right: %d; would change: %d; own article, same taxon (repoint): %d; own article, other taxon (new row): %d; own article, check by hand: %d; wrong page (repoint): %d; cannot be settled: %d' % (len(res), len(same), len(ch), len([x for x in res if x[1] == 'repoint']), len([x for x in res if x[1] == 'newrow']), len(sp), len(wp), len(un)), '', 'WOULD CHANGE (row | now | proposed | from)']
+    lines = ['rows looked at: %d; name already right: %d; would change: %d; own article, same taxon (repoint): %d; name is another taxon article (rename): %d; own article, check by hand: %d; wrong page (repoint): %d; cannot be settled: %d' % (len(res), len(same), len(ch), len([x for x in res if x[1] == 'repoint']), len([x for x in res if x[1] == 'wrongname']), len(sp), len(wp), len(un)), '', 'WOULD CHANGE (row | now | proposed | from)']
     lines += ['%s | %s | %s | %s' % (r['sid'], r.get('name'), n, s) for r, _, n, s in ch]
-    rp = [x for x in res if x[1] == 'repoint']; nr = [x for x in res if x[1] == 'newrow']
+    rp = [x for x in res if x[1] == 'repoint']; nr = [x for x in res if x[1] == 'wrongname']
     lines += ['', 'REPOINT: the name is an article of the row\'s own taxon (row | now | its article | note)'] + ['%s | %s | %s | %s' % (r['sid'], r.get('name'), n, s) for r, _, n, s in rp]
-    lines += ['', 'NEW ROW: the name is an article of another taxon (row | now | its article | note)'] + ['%s | %s | %s | %s' % (r['sid'], r.get('name'), n, s) for r, _, n, s in nr]
+    lines += ['', 'WRONG NAME: the name is an article of another taxon; rename to the row\'s own page (row | now | its page | note)'] + ['%s | %s | %s | %s' % (r['sid'], r.get('name'), n, s) for r, _, n, s in nr]
     lines += ['', 'OWN ARTICLE, CHECK BY HAND (row | now | its article | note)'] + ['%s | %s | %s | %s' % (r['sid'], r.get('name'), n, s) for r, _, n, s in sp]
     lines += ['', 'WRONG PAGE: repoint (row | now | why)'] + ['%s | %s | %s' % (r['sid'], r.get('name'), s) for r, _, _, s in wp]
     lines += ['', 'CANNOT BE SETTLED (row | now | why)'] + ['%s | %s | %s' % (r['sid'], r.get('name'), s) for r, _, _, s in un]
