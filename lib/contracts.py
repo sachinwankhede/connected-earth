@@ -23,3 +23,7 @@ WHY_WORDS = _C['matters']['words']; WHY_CHARS = tuple(_C['matters']['chars'])
 LEDGER_HOLD_DAYS = _C['ledgerHoldDays']   # a refused candidate (species, place or journey) is tried again this long after its date (docs/ADD-SPECIES.md, the refusal ledger)
 SPECIES_REQUIRED = {k: tuple(v) for k, v in _C['species']['required'].items()}   # per kind of row (taxon, group, resource): the steps that must be found before the row is added
 SPECIES_OPTIONAL = tuple(_C['species']['optional'])   # run and recorded, never a reason to refuse
+
+PLACE_REQUIRED = tuple(_C['place']['required'])   # the steps a place needs before it is added (identity always runs first; docs/ADD-PLACE.md)
+PLACE_MIN_NODES = _C['place']['minNodes']   # a food web smaller than this is refused: `web`
+PLACE_SAME_NAME_KM = _C['place']['sameNameKm']; PLACE_NEAR_KM = _C['place']['nearKm']   # duplicate distances (lib/places.py identify)

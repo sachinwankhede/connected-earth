@@ -1,0 +1,204 @@
+#!/usr/bin/env python3
+"""places.py: the one place a place is looked up, created, changed and removed (docs/ADD-PLACE.md; owner decisions 18 and 30 Nov, #1214).
+
+Layers: a place asks the species process (lib/species_rows.py) for the row of every organism and never creates a row; this module is the only code that writes a place file.
+
+  identify(cand)   who a candidate is, before anything is written, against ALL places: the same Wikipedia article (the place's `imgwiki`), the same distinctive name within
+                   contracts.PLACE_SAME_NAME_KM, or a point within PLACE_NEAR_KM that shares a distinctive word. A doubt is a refusal that names the other place; `override=True`
+                   skips the two distance rules (two parks 3 km apart with similar names exist), never the article rule.
+  new_id(cand)     the id: `<prefix><slug of the name>`; a clash with a different place gets a number, never an overwrite and never a silent skip.
+  check_place(p)   the problems a place as it would be written has (empty = ok): id, name, point, outline-free fields, food web size, every node's `sp` an existing row, no node with
+                   its own name or page (docs/NODE-IDENTITY.md).
+  ensure(cand, gather, ...)  add a place whole or not at all. `gather(cand, pid)` (jobs/addplace.py in production, fakes in the tests) runs every step but identity without writing and returns
+                   (steps, place, commit): steps {species, web, outline, picture, article: {result, detail}}, the place file's content, and commit(), which writes what belongs to it (outline,
+                   picture, food-web records). Every required step is run and recorded; if one is missing the candidate is refused and written to the ledger (data/ledger/place.json).
+  update(pid, changes)   change fields of a place; the place as it would be afterwards is checked before the file is written.
+  delete(pid)      remove a place, refused while a journey ends in it; the file, its order entry, outline and picture records go together.
+
+Every result has the one shape of the other add calls: {kind, op, status: added|exists|refused|updated|unchanged|removed|kept, id, dry, steps, reason, errors}."""
+import datetime, json, math, os, re, sys
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
+for _d in ('lib', 'build', 'jobs'): sys.path.insert(0, os.path.join(ROOT, _d))
+import contracts, rows as rowwriter
+from creation_ledger import Ledger
+from place_photos import _write_json
+
+KIND = 'place'
+ID_RE = re.compile(r'^[a-z0-9]+$')
+STOP = set('national state park forest recreation area historic site natural preserve conservation the of and lake reservoir reservior wildlife management fort reservation'.split())
+LISTS = (('photos', 'places', 'places.json'), ('photos', 'places', 'missing.json'), ('photos', 'places_large.json'), ('photos', 'places_tried.json'),
+         ('data', 'outline_records.json'), ('data', 'outline_missing.json'), ('data', 'place_inputs.json'))   # every list that has a line per place
+EDITABLE = ('name', 'short', 'place', 'lat', 'lon', 'side', 'country', 'states', 'kind', 'blurb', 'tip', 'sources', 'notes', 'imgwiki', 'icon', 'tier', 'stage', 'park', 'level', 'nodes', 'raw', 'ev')   # not `id`
+
+
+def _norm(t): return re.sub(r'[\s_]+', ' ', str(t or '')).strip().lower()
+def toks(name): return {w for w in re.findall(r'[a-z]+', str(name or '').lower().replace("'s", 's')) if w not in STOP and len(w) > 2}
+def slug(name): return re.sub(r'[^a-z0-9]', '', re.sub(r' (State )?(Park|Recreation Area|Historic Site|Natural Area)$', '', name or '', flags=re.I).lower())[:16]
+def km(a, b, c, d):
+    p = math.pi / 180; x = math.sin((c - a) * p / 2) ** 2 + math.cos(a * p) * math.cos(c * p) * math.sin((d - b) * p / 2) ** 2
+    return 12742 * math.asin(math.sqrt(x))
+
+
+def _res(op, status, pid=None, dry=False, steps=None, reason=None, errors=None):
+    return {'kind': KIND, 'op': op, 'status': status, 'id': pid, 'dry': dry, 'steps': steps or {}, 'reason': reason, 'errors': errors or []}
+
+
+class Places:
+    def __init__(self, root='.'):
+        self.root = root; self.dir = os.path.join(root, 'data', 'places'); self.tab = rowwriter.Rows(root).tab
+        self.places = {}
+        for f in sorted(os.listdir(self.dir)) if os.path.isdir(self.dir) else []:
+            if not f.endswith('.json'): continue
+            try: e = json.load(open(os.path.join(self.dir, f), encoding='utf-8'))
+            except (OSError, ValueError): continue
+            if isinstance(e, dict): self.places[f[:-5]] = e
+        self._index()
+
+    def _index(self):
+        self.by_article = {}
+        for pid, e in self.places.items():
+            if e.get('imgwiki'): self.by_article.setdefault(_norm(e['imgwiki']), []).append(pid)
+
+    def path(self, pid): return os.path.join(self.dir, pid + '.json')
+
+    # --- identity
+    def identify(self, cand, override=False):
+        """{'status': 'new'|'exists'|'conflict', 'id', 'ids', 'by'}."""
+        art = sorted(self.by_article.get(_norm(cand.get('wiki')), [])) if cand.get('wiki') else []
+        if len(art) == 1 and not (cand.get('id') and cand['id'] != art[0] and cand['id'] in self.places):
+            return {'status': 'exists', 'id': art[0], 'ids': art, 'by': 'article'}
+        if len(art) > 1: return {'status': 'conflict', 'id': None, 'ids': art, 'by': 'article (held by more than one place)'}
+        if cand.get('id') in self.places and not override:
+            return {'status': 'conflict', 'id': None, 'ids': [cand['id']], 'by': 'id (another place has it)'}
+        hits = {}
+        if not override and cand.get('lat') is not None and cand.get('lon') is not None:
+            ct = toks(cand.get('name'))
+            for pid, e in self.places.items():
+                if e.get('lat') is None or e.get('lon') is None: continue
+                d = km(cand['lat'], cand['lon'], e['lat'], e['lon']); et = toks(e.get('name'))
+                if d <= contracts.PLACE_SAME_NAME_KM and ct and et and len(ct & et) / len(ct | et) > 0.5: hits[pid] = 'same name within %d km' % contracts.PLACE_SAME_NAME_KM
+                elif d <= contracts.PLACE_NEAR_KM and ct & et: hits.setdefault(pid, 'within %d km and shares a word' % contracts.PLACE_NEAR_KM)
+        if hits: return {'status': 'conflict', 'id': None, 'ids': sorted(hits), 'by': '; '.join(sorted(set(hits.values())))}
+        return {'status': 'new', 'id': None, 'ids': [], 'by': None}
+
+    def new_id(self, cand):
+        base = cand.get('id') or (cand.get('prefix', '') + slug(cand.get('name'))).lower()
+        if not base: return None
+        if cand.get('id') or base not in self.places: return base
+        n = 2
+        while '%s%d' % (base, n) in self.places: n += 1
+        return '%s%d' % (base, n)
+
+    # --- checks
+    def check_place(self, p):
+        """Problems with a place as it would be written (empty = ok)."""
+        errs = []
+        pid = p.get('id') or ''
+        if not ID_RE.match(pid): errs.append('id %r is not lowercase letters and digits' % pid)
+        for k in ('name', 'short', 'kind'):
+            if not p.get(k): errs.append('no %s' % k)
+        if not isinstance(p.get('lat'), (int, float)) or not isinstance(p.get('lon'), (int, float)) or not (-90 <= p['lat'] <= 90 and -180 <= p['lon'] <= 180): errs.append('the point is not a latitude and longitude')
+        if not p.get('imgwiki'): errs.append('no Wikipedia article (imgwiki)')
+        nodes = p.get('nodes') or []
+        if len(nodes) < contracts.PLACE_MIN_NODES: errs.append('food web too small: %d nodes, at least %d' % (len(nodes), contracts.PLACE_MIN_NODES))
+        ids = [n.get('id') for n in nodes]
+        if len(set(ids)) != len(ids): errs.append('two nodes share an id')
+        for n in nodes:
+            if not n.get('sp'): errs.append('node %s has no species row (sp)' % n.get('id'))
+            elif n['sp'] not in self.tab: errs.append('node %s: %s is not a species row' % (n.get('id'), n['sp']))
+            if n.get('name') or n.get('wiki'): errs.append('node %s has its own name or page: a node is its row (docs/NODE-IDENTITY.md)' % n.get('id'))
+        known = set(ids)
+        for a, b in ((r[0], r[1]) for r in (p.get('raw') or []) if len(r) >= 2):
+            if a not in known or b not in known: errs.append('link %s -> %s names a node the place does not have' % (a, b))
+        return errs
+
+    # --- add
+    def ensure(self, cand, gather, ledger=None, now=None, dry=False, override=False):
+        """Add a place whole or not at all. `cand` = {name, lat, lon, wiki, prefix?, id?, ...}. Returns the result shape of the module docstring."""
+        day = now or datetime.date.today(); key = cand.get('wiki') or cand.get('name')
+        ident = self.identify(cand, override)
+        if ident['status'] == 'exists':
+            return _res('add', 'exists', ident['id'], dry, {'identity': {'result': 'found', 'detail': 'place %s (same %s)' % (ident['id'], ident['by'])}})
+        if ident['status'] == 'conflict':
+            steps = {'identity': {'result': 'missing', 'detail': 'conflict with %s (%s)' % (', '.join(ident['ids']), ident['by'])}}
+            self._refuse(ledger, key, steps, 'duplicate', day, dry)
+            return _res('add', 'refused', None, dry, steps, 'duplicate')
+        pid = self.new_id(cand)
+        if not pid or not ID_RE.match(pid):
+            steps = {'identity': {'result': 'missing', 'detail': 'no usable id for %r' % cand.get('name')}}
+            self._refuse(ledger, key, steps, 'id', day, dry)
+            return _res('add', 'refused', None, dry, steps, 'id')
+        steps, place, commit = gather(cand, pid)
+        steps = {'identity': {'result': 'found', 'detail': 'new'}, 'id': {'result': 'found', 'detail': pid}, **steps}
+        failed = [s for s in contracts.PLACE_REQUIRED if steps.get(s, {}).get('result') != 'found']
+        if failed:
+            self._refuse(ledger, key, steps, failed[0], day, dry)
+            return _res('add', 'refused', None, dry, steps, failed[0])
+        place = dict(place or {}); place['id'] = pid
+        errs = self.check_place(place)
+        if errs:
+            steps['place'] = {'result': 'missing', 'detail': '; '.join(errs)}
+            self._refuse(ledger, key, steps, 'place', day, dry)
+            return _res('add', 'refused', None, dry, steps, 'place', errs)
+        if not dry:
+            commit(); self._write(pid, place)
+            if ledger is not None: ledger.clear(key); ledger.commit()
+        return _res('add', 'added', pid, dry, steps)
+
+    def _write(self, pid, place):
+        """The place file: written last, after the files that belong to it, atomically."""
+        os.makedirs(self.dir, exist_ok=True)
+        tmp = self.path(pid) + '.tmp'
+        with open(tmp, 'w', encoding='utf-8') as f: json.dump(place, f, ensure_ascii=False)
+        os.replace(tmp, self.path(pid))
+        self.places[pid] = place; self._index()
+
+    @staticmethod
+    def _refuse(ledger, key, steps, reason, day, dry):
+        if ledger is not None and not dry: ledger.record(key, steps, reason, day); ledger.commit()
+
+    # --- update
+    def update(self, pid, changes, dry=False):
+        if pid not in self.places: return _res('update', 'refused', pid, dry, reason='no such place', errors=['no place %r' % pid])
+        bad = [k for k in changes if k not in EDITABLE]
+        if bad: return _res('update', 'refused', pid, dry, reason='field', errors=['%s cannot be changed (the id never changes)' % ', '.join(bad)])
+        new = dict(self.places[pid]); new.update(changes)
+        if new == self.places[pid]: return _res('update', 'unchanged', pid, dry)
+        errs = self.check_place(new)
+        art = _norm(new.get('imgwiki'))
+        other = sorted(x for x in self.by_article.get(art, []) if x != pid)
+        if other: errs.append('the article %r is already the article of %s' % (new.get('imgwiki'), ', '.join(other)))
+        if errs: return _res('update', 'refused', pid, dry, reason='place', errors=errs)
+        if not dry: self._write(pid, new)
+        return _res('update', 'updated', pid, dry)
+
+    # --- delete
+    def journeys_ending_in(self, pid):
+        d = os.path.join(self.root, 'data', 'journeys'); out = []
+        for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
+            if not f.endswith('.json') or f in ('config.json', 'links.json', 'pilot-order.json'): continue
+            try: j = json.load(open(os.path.join(d, f), encoding='utf-8'))
+            except (OSError, ValueError): continue
+            if isinstance(j, dict) and any(e.get('eco') == pid for e in j.get('ends') or []): out.append(j.get('id') or f[:-5])
+        return out
+
+    def delete(self, pid, reason='', dry=False):
+        if pid not in self.places: return _res('delete', 'refused', pid, dry, reason='no such place', errors=['no place %r' % pid])
+        if not reason: return _res('delete', 'refused', pid, dry, reason='reason', errors=['a delete needs a reason'])
+        js = self.journeys_ending_in(pid)
+        if js: return _res('delete', 'kept', pid, dry, reason='journey', errors=['journeys end in this place: %s (change them first)' % ', '.join(js)])
+        if dry: return _res('delete', 'removed', pid, dry)
+        os.remove(self.path(pid)); self.places.pop(pid); self._index()
+        for rel in (('data', 'outlines', pid + '.json'), ('photos', 'places', pid + '.jpg'), ('photos', 'places-lg', pid + '.webp')):
+            p = os.path.join(self.root, *rel)
+            if os.path.exists(p): os.remove(p)
+        od = os.path.join(self.root, 'data', 'order')
+        for f in sorted(os.listdir(od)) if os.path.isdir(od) else []:
+            p = os.path.join(od, f); ids = json.load(open(p))
+            if pid in ids: json.dump([i for i in ids if i != pid], open(p, 'w'))
+        for rel in LISTS:
+            p = os.path.join(self.root, *rel)
+            if os.path.exists(p):
+                d = json.load(open(p))
+                if isinstance(d, dict) and pid in d: d.pop(pid); _write_json(p, d)   # the lists' own writer and format
+        return _res('delete', 'removed', pid, dry)

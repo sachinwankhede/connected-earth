@@ -1,0 +1,38 @@
+#!/usr/bin/env python3
+"""updateplaces.py: change fields of existing places through the place writer (lib/places.py, #1214). The place as it would be afterwards is checked at that one door; a refused change writes nothing for that row and is recorded in data/ledger/rows.json.
+Usage: updateplaces.py --changes '[{"id": "akdenali", "set": {"blurb": "..."}}, ...]' | --file changes.json  [--dry] [--out result.json]   (run from the repository root)
+Many places in one run: the lines that pass are applied and the refused ones are reported with the reason (one bad line does not block the others). Only the fields in places.EDITABLE can change (never the id).
+Exit 0 when at least one line was applied or nothing needed changing, or a dry run; exit 1 when every line was refused or the input is wrong."""
+import argparse, json, os, sys
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
+for d in ('lib', 'build', 'jobs'): sys.path.insert(0, os.path.join(ROOT, d))
+import places as PL
+
+
+def parse(text):
+    items = json.loads(text)
+    if not isinstance(items, list) or not items: raise ValueError('give a non-empty JSON list of {"id", "set"}')
+    for i in items:
+        if not isinstance(i, dict) or not i.get('id') or not isinstance(i.get('set'), dict) or not i['set']: raise ValueError('each line needs "id" and a non-empty "set" object: %r' % (i,))
+    return items
+
+
+def run(root, items, dry=False):
+    w = PL.Places(root)
+    return [w.update(i['id'], i['set'], dry=dry) for i in items]
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(); ap.add_argument('--changes'); ap.add_argument('--file'); ap.add_argument('--dry', action='store_true'); ap.add_argument('--out')
+    a = ap.parse_args(argv)
+    try: items = parse(open(a.file).read() if a.file else a.changes or '')
+    except ValueError as ex: print('input error: %s' % ex); return 1
+    res = run('.', items, a.dry)
+    for r in res: print(json.dumps(r, ensure_ascii=False))
+    n = {}; [n.__setitem__(r['status'], n.get(r['status'], 0) + 1) for r in res]
+    print('summary: %s' % ', '.join('%d %s' % (v, k) for k, v in sorted(n.items())))
+    if a.out: json.dump(res, open(a.out, 'w'), ensure_ascii=False)
+    return 1 if n.get('refused', 0) == len(res) else 0
+
+
+if __name__ == '__main__': sys.exit(main())

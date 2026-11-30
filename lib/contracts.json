@@ -46,5 +46,6 @@
       "conservation"
     ],
     "_note": "docs/ADD-SPECIES.md: the steps a species row needs before it is added (identity always runs first and stops the candidate). Conservation is never required."
-  }
+  },
+ "place": {"required": ["species", "web", "outline", "picture", "article"], "minNodes": 10, "sameNameKm": 8, "nearKm": 5, "_note": "docs/ADD-PLACE.md sections 2 and 9 (owner, 30 Nov): every step is required, picture included; a place with no Wikipedia article is refused. Identity always runs first."}
 }
