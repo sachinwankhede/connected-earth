@@ -91,7 +91,7 @@ def override_errors(root, sp):
     return errs
 
 PAGE_SHARED_LIMIT = 0      # #1061 / docs/NODE-IDENTITY.md I3 and I4: counts today; a pull request may lower them (merge or retire rows) but never raise them. The add process refuses a row whose page another row or a place already holds, so these only go down.
-PAGE_PLACE_LIMIT = 8
+PAGE_PLACE_LIMIT = 1
 
 def page_errors(root, sp):
     """I3: a Wikipedia page is the article of one row. I4: no row's page is a place's own article (a place is never a row)."""
@@ -106,7 +106,7 @@ def page_errors(root, sp):
         if not f.endswith('.json') or f in ('links.json', 'order.json', 'species.json', 'bounds.json'): continue
         try: e = json.load(open(os.path.join(full, f)))
         except (OSError, ValueError): continue
-        if isinstance(e, dict): places.update(n(e[k]) for k in ('name', 'imgwiki') if e.get(k))
+        if isinstance(e, dict): places.add(n(e['name'])) if e.get('name') else None   # the place's own name only: its picture field (imgwiki) may name a species or a lake's page the place borrows a picture from (owner, 30 Nov)
     held = sorted(p for p in pg if p in places); errs = []
     if len(shared) > PAGE_SHARED_LIMIT: errs.append('Wikipedia pages held by more than one species row: %d, over the limit of %d (I3): one page, one row; add through the add process, which refuses a page that is taken. Newest: %s' % (len(shared), PAGE_SHARED_LIMIT, ', '.join(shared[:5])))
     if len(held) > PAGE_PLACE_LIMIT: errs.append('species rows whose page is a place article: %d, over the limit of %d (I4): a place is never a node or a row. Pages: %s' % (len(held), PAGE_PLACE_LIMIT, ', '.join(held[:5])))
