@@ -144,6 +144,16 @@ class PageIdentity(unittest.TestCase):
             v.PAGE_SHARED_LIMIT = v.PAGE_PLACE_LIMIT = 0; self.assertEqual(len(v.page_errors(d, sp)), 2)
         finally: v.PAGE_SHARED_LIMIT, v.PAGE_PLACE_LIMIT = old
 
+class UnusedRows(unittest.TestCase):
+    def test_r10_a_row_no_place_uses_fails_the_gate(self):
+        import validate_data as v
+        d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'data/places'))
+        json.dump({'id': 'x', 'nodes': [{'id': 'n', 'sp': 'a'}]}, open(os.path.join(d, 'data/places/x.json'), 'w'))
+        self.assertEqual(v.unused_row_errors(d, {'a': {'sid': 'a'}}), [])
+        errs = v.unused_row_errors(d, {'a': {'sid': 'a'}, 'lonely': {'sid': 'lonely'}})
+        self.assertEqual(len(errs), 1); self.assertIn('lonely', errs[0])
+        self.assertEqual(v.unused_row_errors(tempfile.mkdtemp(), {'a': {'sid': 'a'}}), [])   # a tree with no places judges nothing
+
 class JourneyEnds(unittest.TestCase):
     def test_a_journey_may_not_end_at_a_local_place(self):
         with tempfile.TemporaryDirectory() as r:

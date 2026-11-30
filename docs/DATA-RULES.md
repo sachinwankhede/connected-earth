@@ -8,7 +8,7 @@ Part of #1061, #1023 and #1211. Written after the bad-data cleanup of 22 to 26 N
 
 | # | Rule | Source | Enforced now | Gap |
 |---|---|---|---|---|
-| R1 | A row maps to one Wikipedia page, and a page maps to one row per kind. | owner 18 Nov | writer refuses it at add and update (`lib/rows.py`); audit (shared_page flag) | Not yet a `gate` error for a row written by hand. |
+| R1 | A row maps to one Wikipedia page, and a page maps to one row per kind. | owner 18 Nov | writer refuses it at add and update (`lib/rows.py`); gate (`PAGE_SHARED_LIMIT` 0, 30 Nov); audit (shared_page flag) | |
 | R2 | A row exists only if its page is a separate article (not a redirect, disambiguation, section or missing page). | owner 18 Nov | audit | Nothing refuses it at creation. |
 | R3 | The page must be about the row: a species row on that taxon's page; a resource row on the concept (Stream, Tide), not on a named place or another kind of thing (Limpopo River for "Rivers", Oxisol for "Poor acidic soils"). A named feature may have its own row only when the row is named for it. | owner 18 and 24 Nov; reading confirmed 26 Nov: refuse a resource row only when its name and page disagree ("Rivers" on Limpopo River); "Upper Sûre Lake" on Upper Sûre Lake stays | audit (partly) | The "page is about the name" check is by hand today. |
 | R4 | A species row's page is not a genus, family or other higher rank, and a genus row is not on a species page (sorghum). | owner 24 and 26 Nov | audit | Species-on-genus is not flagged (#1211); the `repoint` status proposes the opposite. |
@@ -23,7 +23,7 @@ Part of #1061, #1023 and #1211. Written after the bad-data cleanup of 22 to 26 N
 | R7 | Subspecies, breeds and populations may have a row of their own if they have a separate article and a licensed picture; the description says what it is a form of. | owner 18 Nov | none | |
 | R8 | A new row arrives complete: picture, summary, taxonomy entry. A missing licensed picture means no row, and the node uses the nearest existing row. A conservation status is optional. | owner 18 Nov | writer (a summary is required) and `data-addspecies` (picture, taxonomy) | `build/species.py pack` can still create a bare row until it asks the species process (#1214). |
 | R9 | A row is of one kind: resource rows live in `data/nodes/rows/` with `cat` abiotic or decomp; species and group rows in `data/species/rows/`. | #976 | gate | |
-| R10 | A row a place uses is not deleted; a row no place uses is deleted. | owner 24 Nov | writer (a delete of a used row is refused; an unused row is removed); audit (no_node) | Not a `gate` error for an unused row. |
+| R10 | A row a place uses is not deleted; a row no place uses is deleted. | owner 24 Nov | writer (a delete of a used row is refused; an unused row is removed); gate (`UNUSED_ROW_LIMIT` 0, 30 Nov); audit (no_node) | |
 | R11 | A synonym is not kept as a second row: two rows on one Wikidata item are merged into one (Dalibarda into Rubus). Wikipedia merges articles after the fact, so this is re-checked. | owner 23 Nov | audit | The re-check has no schedule. |
 | R12 | Row ids are frozen once written; the id derives from the Latin name, with `-2` on a clash. | #276 | gate (build) | |
 

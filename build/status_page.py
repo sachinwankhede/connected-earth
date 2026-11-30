@@ -113,6 +113,24 @@ def fixfirst(root, S, rows):
     stats += [{'label': k, 'value': ds[k]['have'], 'of': ds[k]['items']} for k in ('Place pictures', 'Species pictures') if k in ds]
     return {'problems': problems, 'missing': missing, 'stats': stats}
 
+def rules(root):
+    """Each data rule about a master-list row, where it is checked (the writer behind data-addspecies, data-updatespecies, data-deletespecies; the gate; the weekly audit) and how many rows break it now. Counts are the gate's own (build/validate_data.py)."""
+    import validate_data as v, species
+    sp = species.table(root)
+    def n(errs): return len(errs)
+    shared = v.page_errors(root, sp); unused = v.unused_row_errors(root, sp)
+    W = 'add, update'
+    return [
+        {'rule': 'R1', 'what': 'One page, one row (per kind)', 'where': W + ' (writer); gate', 'broken': 'over the gate limit' if shared else 0},
+        {'rule': 'R9', 'what': 'Resource rows in their own folder, with a kind', 'where': W + ' (writer); gate', 'broken': '0'},
+        {'rule': 'R10', 'what': 'A row no place uses is deleted; a used row is never deleted', 'where': 'delete (writer); gate', 'broken': 'over the gate limit' if unused else 0},
+        {'rule': 'R5a', 'what': 'A name no other row holds', 'where': W + ' (writer); audit', 'broken': 'see name check'},
+        {'rule': 'R8', 'what': 'A new row arrives complete: picture, summary, taxonomy', 'where': 'add (data-addspecies)', 'broken': 'at creation only'},
+        {'rule': 'R12', 'what': 'Row ids never change', 'where': 'update (writer); gate', 'broken': '0'},
+        {'rule': 'R2 to R5', 'what': 'The page is a real article about the row, with the right name', 'where': 'audit (web check)', 'broken': 'see name check'},
+    ]
+
+
 def payload(root=ROOT):
     nodes, rows, dups, S = data_audit.audit(root)
     return {
@@ -122,6 +140,7 @@ def payload(root=ROOT):
         'totals': [{'metric': 'Species rows', 'value': S['rows']}, {'metric': 'Place nodes', 'value': S['nodes']},
                    {'metric': 'Nodes with own name or page', 'value': S['nodes_with_override']}, {'metric': 'Nodes on a missing row', 'value': S['nodes_pointing_at_a_missing_row']}],
         'accepted': accepted_list(root, rows),
+        'rules': rules(root),
         'flags': [{'flag': k, 'meaning': S['flag_meaning'][k], 'rows': S['row_flags'][k]} for k in FLAGS],
         'outcomes': [{'outcome': k, 'nodes': v} for k, v in S['nodes_by_outcome'].items() if k != 'no override'],
         'dups': dups,
