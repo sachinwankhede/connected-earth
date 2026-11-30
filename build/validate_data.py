@@ -90,8 +90,8 @@ def override_errors(root, sp):
     if wikis > WIKI_OVERRIDE_LIMIT: errs.append('place nodes with a wiki page of their own: %d, over the limit of %d (#887 step 7): change the species row, or point the node at the right species (sp). Never create a species row only to hold a spelling or regional name (one species has one row; #1038).' % (wikis, WIKI_OVERRIDE_LIMIT))
     return errs
 
-PAGE_SHARED_LIMIT = 151      # #1061 / docs/NODE-IDENTITY.md I3 and I4: counts today; a pull request may lower them (merge or retire rows) but never raise them. The add process refuses a row whose page another row or a place already holds, so these only go down.
-PAGE_PLACE_LIMIT = 27
+PAGE_SHARED_LIMIT = 0      # #1061 / docs/NODE-IDENTITY.md I3 and I4: counts today; a pull request may lower them (merge or retire rows) but never raise them. The add process refuses a row whose page another row or a place already holds, so these only go down.
+PAGE_PLACE_LIMIT = 8
 
 def page_errors(root, sp):
     """I3: a Wikipedia page is the article of one row. I4: no row's page is a place's own article (a place is never a row)."""
@@ -111,6 +111,35 @@ def page_errors(root, sp):
     if len(shared) > PAGE_SHARED_LIMIT: errs.append('Wikipedia pages held by more than one species row: %d, over the limit of %d (I3): one page, one row; add through the add process, which refuses a page that is taken. Newest: %s' % (len(shared), PAGE_SHARED_LIMIT, ', '.join(shared[:5])))
     if len(held) > PAGE_PLACE_LIMIT: errs.append('species rows whose page is a place article: %d, over the limit of %d (I4): a place is never a node or a row. Pages: %s' % (len(held), PAGE_PLACE_LIMIT, ', '.join(held[:5])))
     return errs
+
+UNUSED_GRACE_DAYS = 14     # a row `data-addspecies` just added (its `at` date) may wait this long for a place (owner, 30 Nov); older rows, and rows with no `at`, may not.
+UNUSED_ROW_LIMIT = 0       # R10 (owner 24 Nov): a row no place uses is deleted. 0 today (30 Nov); a pull request may lower it, never raise it. Remove the row with data-deletespecies.
+
+def unused_rows(root, sp, today=None):
+    """(overdue, waiting): rows no place uses. A row added in the last UNUSED_GRACE_DAYS days is waiting for a place; any other is overdue (R10). ([], []) in a tree with no places."""
+    import datetime
+    today = today or datetime.date.today()
+
+    used = set(); full = os.path.join(root, 'data/places')
+    for f in sorted(os.listdir(full)) if os.path.isdir(full) else []:
+        if not f.endswith('.json') or f in ('links.json', 'order.json', 'species.json', 'bounds.json'): continue
+        try: e = json.load(open(os.path.join(full, f)))
+        except (OSError, ValueError): continue
+        if isinstance(e, dict): used.update(n.get('sp') for n in e.get('nodes', []) if isinstance(n, dict))
+    if not used: return [], []   # no places in this tree (a fixture): nothing to judge by
+    over, wait = [], []
+    for s, r in sorted(sp.items()):
+        if not r.get('sid') or s in used: continue
+        try: age = (today - datetime.date.fromisoformat(str(r.get('at'))[:10])).days
+        except ValueError: age = None
+        (wait if age is not None and 0 <= age <= UNUSED_GRACE_DAYS else over).append(s)
+    return over, wait
+
+def unused_row_errors(root, sp, today=None):
+    """R10: every row is used by at least one place node, except a new row inside its waiting period."""
+    un = unused_rows(root, sp, today)[0]
+    if len(un) > UNUSED_ROW_LIMIT: return ['rows no place uses: %d, over the limit of %d (R10): a row no place uses is deleted (data-deletespecies). First: %s' % (len(un), UNUSED_ROW_LIMIT, ', '.join(un[:5]))]
+    return []
 
 def check(root):
     errs = []; warns = []
@@ -141,6 +170,7 @@ def check(root):
         for k, v in sp.items(): shape(v, 'species-row', 'species %r' % k, errs)
     errs += override_errors(root, sp)
     errs += page_errors(root, sp)
+    errs += unused_row_errors(root, sp)
     sids = [v.get('sid') for v in sp.values()]
     if sp and (None in sids or len(set(sids)) != len(sids)): errs.append('species: every row needs its own sid (stable id)')
     for k, v in sp.items():   # #1013: the build writes the id of a species node, a file name and a link from the stored sid, and the app and the tests treat it as the slug of the Latin name; that holds for every taxon and group today, so it is enforced here. A resource row (rain, soil: not a species) may carry a `-2` suffix when two names slug alike.
