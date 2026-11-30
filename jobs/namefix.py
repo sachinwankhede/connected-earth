@@ -82,18 +82,14 @@ def shared(root=ROOT, with_delete=False):
             elif with_delete: gone[s] = 'it shares the name %s with a row that has a better claim to it, and its own page is not its scientific name' % r.get('name')
     return (out, gone) if with_delete else out
 
-def rename(root, ren, dry=False):
-    done = []
+def rename(root, ren, dry=False, refused=None):
+    """Rename rows {sid: new name} through the row writer (lib/rows.py): a name another row of the kind holds is refused (R5a), never taken. Returns [(sid, old, new)] done; `refused`, when given, gets (sid, new, why) for each refusal."""
+    import rows
+    w = rows.Rows(root); done = []
     for sid, new in sorted(ren.items()):
-        p = os.path.join(root, 'data', 'species', 'rows', sid[:2], sid + '.json')
-        if not os.path.exists(p): continue
-        text = open(p, encoding='utf-8').read(); d = json.loads(text); old = d.get('name')
-        if old == new: continue
-        done.append((sid, old, new))
-        if dry: continue
-        d['name'] = new
-        out = json.dumps(d, ensure_ascii=False, indent=1 if text.startswith('{\n ') else None, separators=None if text.startswith('{\n ') else (',', ':'))
-        open(p, 'w', encoding='utf-8').write(out + ('\n' if text.endswith('\n') else ''))
+        old = (w.tab.get(sid) or {}).get('name'); res = w.update(sid, {'name': new}, dry=dry)
+        if res['status'] == 'updated': done.append((sid, old, new))
+        elif res['status'] == 'refused' and refused is not None and not (res['reason'] == 'shape' and sid not in w.tab): refused.append((sid, new, '; '.join(res['errors'])))
     return done
 
 def titles(root=ROOT):
@@ -116,8 +112,9 @@ def main(argv):
     if '--shared' in argv: ren = shared(ROOT); argv = [a for a in argv if a != '--list'] + ['--rename']
     if '--leftovers' in argv: ren = leftovers(ROOT)[0]; argv = [a for a in argv if a != '--list'] + ['--rename']
     if '--rename' in argv:
-        done = rename(ROOT, ren, dry); print('%d rows %s' % (len(done), 'to rename' if dry else 'renamed'))
+        refused = []; done = rename(ROOT, ren, dry, refused); print('%d rows %s, %d refused' % (len(done), 'to rename' if dry else 'renamed', len(refused)))
         for sid, old, new in done: print('rename', sid, '|', old, '->', new)
+        for sid, new, why in refused: print('REFUSED', sid, '|', new, '|', why)
     else:
         print('%d to rename, %d to remove' % (len(ren), len(dele)))
         for s, n in sorted(ren.items()): print('rename', s, '->', n)

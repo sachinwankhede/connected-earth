@@ -26,18 +26,11 @@ REPAGE = {'deep-cold-lakes': 'Lake', 'lagoon-water': 'Lagoon', 'lakes-and-rivers
           'poor-acidic-soils': 'Soil pH', 'reef-water': 'Seawater', 'rain-and-snowmelt': 'Snowmelt', 'rainwater-depressions-rawdat': 'Rain', 'seasonal-floodwater': 'Flood', 'sunlight': 'Sunlight'}
 
 def repage(root, sids, dry=True):
-    import glob, json
-    done = []
-    for f in glob.glob(os.path.join(root, 'data', '*', 'rows', '**', '*.json'), recursive=True):
-        s = os.path.basename(f)[:-5]
-        if s in sids and s in REPAGE:
-            def fn(o, s=s):
-                if o.get('wiki') == REPAGE[s]: return False
-                o['wiki'] = REPAGE[s]; return True
-            if dry:
-                import json as j; 
-                if j.load(open(f, encoding='utf-8')).get('wiki') != REPAGE[s]: done.append(s)
-            elif strictrows.edit(f, fn): done.append(s)
+    """Give the kept rows a concept page, through the row writer (lib/rows.py): a page another row already has is refused (R1) and the row is not listed."""
+    import rows
+    w = rows.Rows(root); done = []
+    for s in sorted(sids):
+        if s in REPAGE and s in w.tab and w.tab[s].get('wiki') != REPAGE[s] and w.update(s, {'wiki': REPAGE[s]}, dry=dry)['status'] == 'updated': done.append(s)
     return sorted(done)
 
 def run(root=ROOT, dry=True):

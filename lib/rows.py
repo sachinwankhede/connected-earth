@@ -1,0 +1,179 @@
+#!/usr/bin/env python3
+"""rows.py: the row writer, the lowest layer that touches a row file (#1214, docs/DATA-RULES.md section 8). Three operations on a row (taxon, group or resource), each checked before anything is written:
+
+  add(row)                       a whole row, or a refusal. Called by the species process (lib/species_rows.py) only.
+  update(sid, changes)           change fields of an existing row (a rename, a convert, a page or picture field). The row as it would be afterwards is checked.
+  delete(sid, ...)               remove a row. A row a place still uses is never left dangling: give `replace_with` (a merge: the places point at that row) or `remove_nodes=True`
+                                 (the row goes with its nodes, the places stay valid: jobs/strictrows.py), else the delete is refused.
+
+Layers (owner, 30 Nov): a place or a journey never calls this; it asks the species process for the row of a page. The species process calls add. The cleanup operations (rename, convert, merge, remove) call update and delete.
+Every result has the one shape {kind: 'row', op, status, id, dry, errors, reason}; status is added | updated | unchanged | removed | merged | kept | refused. A refusal is written to the ledger when one is given
+(data/ledger/rows.json, key "<op>:<id>", reason = the code of the first rule broken), so the list of refusals shows which rule jobs run into.
+
+What it enforces (DATA-RULES.md): R1 one row per page per kind; a page is one row across kinds and never a place (I3, I4); R5a no name another row of the kind holds, an accent or gray/grey is the same name;
+R8 a summary; R9 the folder follows the kind (resource rows in data/nodes/rows, species and group rows in data/species/rows) and a resource row has `cat` abiotic or decomp; R12 an id never changes;
+R4a a group row may become a taxon row and nothing else changes kind; D1 to D4 on delete (via jobs/strictrows.py). What needs the web (R2 a separate article, R3 the page is about the row, R4 the rank of the page, R5 the title,
+R7 a licensed picture) is looked up by the species process before it calls add, and re-checked weekly by the audit. An update checks only what it changes, so a row that was wrong before stays editable (a fix is never blocked by an old fault)."""
+import json, os, re, sys
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
+for _d in ('lib', 'build'): sys.path.insert(0, os.path.join(ROOT, _d))
+import species
+from place_photos import _write_json
+
+KINDS = ('taxon', 'group', 'resource')
+REQUIRED = ('latin', 'name', 'tl', 'wiki', 'desc', 'ic', 'sid', 'sk')
+ROW_FIELDS = REQUIRED + ('cat', 'badge', 'about', 'src', 'at')
+EDITABLE = ('latin', 'name', 'tl', 'wiki', 'desc', 'ic', 'sk', 'cat', 'badge', 'about', 'src', 'at')   # not `sid`: R12
+ID_RE = re.compile(r'^[a-z0-9]+(-[a-z0-9]+)*$')
+SKIP = ('links.json', 'order.json', 'species.json', 'bounds.json')
+
+
+def _norm(t): return re.sub(r'[\s_]+', ' ', str(t or '')).strip().lower()
+
+
+def rows_dir(root, sk): return os.path.join(root, 'data', 'nodes' if sk == 'resource' else 'species', 'rows')
+
+
+class Rows:
+    def __init__(self, root='.', ledger=None):
+        self.root = root; self.ledger = ledger; self.reload()
+
+    def reload(self):
+        self.tab = {r['sid']: r for r in species.table(self.root).values() if r.get('sid')}; self._places = None
+
+    # ---- lookups ----
+    def place_pages(self):
+        """{normalised page: [place ids]}: the name and the picture article of every place. A place is never a row (docs/NODE-IDENTITY.md I4)."""
+        if self._places is None:
+            self._places = {}; d = os.path.join(self.root, 'data', 'places')
+            for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
+                if not f.endswith('.json') or f in SKIP: continue
+                try: e = json.load(open(os.path.join(d, f), encoding='utf-8'))
+                except (OSError, ValueError): continue
+                if not isinstance(e, dict): continue
+                for k in ('name', 'imgwiki'):
+                    if e.get(k): self._places.setdefault(_norm(e[k]), set()).add(e.get('id') or f[:-5])
+        return self._places
+
+    def users(self, sid):
+        """{place id: number of nodes} of the place nodes that name this row."""
+        import strictrows
+        out = {}
+        for f in strictrows.place_files(self.root):
+            try: e = json.load(open(f, encoding='utf-8'))
+            except (OSError, ValueError): continue
+            if not isinstance(e, dict): continue
+            n = sum(1 for x in e.get('nodes') or [] if x.get('sp') == sid)
+            if n: out[e.get('id') or os.path.basename(f)[:-5]] = n
+        return out
+
+    # ---- the rules ----
+    def check(self, new, old=None):
+        """[(code, text)]: the rules the row `new` breaks. `old` is the row as it is now (an update), None for an add. An update checks only the fields it changes."""
+        errs = []; add = lambda code, text: errs.append((code, text))
+        changed = set(new) if old is None else {k for k in set(new) | set(old) if new.get(k) != old.get(k)}
+        sk = new.get('sk')
+        if old is None:
+            for f in REQUIRED:
+                if f not in new: add('shape', 'no %s' % f)
+            extra = set(new) - set(ROW_FIELDS)
+            if extra: add('shape', 'fields the row schema refuses: %s' % ', '.join(sorted(extra)))
+            if new.get('sid') in self.tab: add('shape', 'sid %r is already a row' % new.get('sid'))
+            if not ID_RE.match(new.get('sid') or ''): add('shape', 'sid %r is not an id' % new.get('sid'))
+        elif new.get('sid') != old.get('sid'): add('R12', 'an id never changes (%r to %r)' % (old.get('sid'), new.get('sid')))
+        if sk not in KINDS: add('kind', 'sk %r is not one of %s' % (sk, ', '.join(KINDS)))
+        if old is not None and 'sk' in changed and not (old.get('sk') == 'group' and sk == 'taxon'): add('kind', 'a row cannot change kind (%s to %s); only a group may become a taxon row (R4a)' % (old.get('sk'), sk))
+        if old is None or changed & {'sk', 'cat', 'latin'}:
+            if sk == 'resource' and new.get('cat') not in ('abiotic', 'decomp'): add('R9', 'a resource row needs cat abiotic or decomp')
+            if sk in ('taxon', 'group') and (new.get('cat') or not new.get('latin')): add('R9', 'a taxon or group row needs a Latin name and no cat')
+        if old is None and sk in ('taxon', 'group') and new.get('sid') != species.slug(new.get('latin') or ''): add('R12', 'sid %r is not the slug of the Latin name' % new.get('sid'))
+        if (old is None or 'about' in changed) and not new.get('about'): add('R8', 'no summary (about)')
+        if (old is None or 'name' in changed) and not new.get('name'): add('R5', 'a row needs a name')
+        elif old is None or 'name' in changed:
+            for s, r in self.tab.items():
+                if s != new.get('sid') and r.get('sk') == sk and (r.get('name') == new['name'] or species.same_name(r.get('name'), new['name'])):
+                    add('R5a', 'the name %r is already the name of row %s (an accent or gray/grey is the same name)' % (new['name'], s)); break
+        if (old is None or 'wiki' in changed) and new.get('wiki'):
+            page = _norm(new['wiki'])
+            for s, r in self.tab.items():
+                if s != new.get('sid') and _norm(r.get('wiki')) == page:
+                    if r.get('sk') == sk: add('R1', 'row %s already has the page %r (one page, one row)' % (s, new['wiki']))
+                    else: add('I3', 'the page %r is the page of row %s, a row of another kind' % (new['wiki'], s))
+                    break
+            pl = sorted(self.place_pages().get(page, ()))
+            if pl: add('I4', 'the page %r is the article of place %s: a place is never a row' % (new['wiki'], ', '.join(pl)))
+        elif old is None: add('R1', 'a row needs a Wikipedia page (wiki)')
+        if old is not None:
+            bad = sorted(k for k in changed if k not in EDITABLE and k != 'sid')
+            if bad: add('shape', 'fields an update may not set: %s' % ', '.join(bad))
+        return errs
+
+    # ---- the operations ----
+    def _result(self, op, status, sid, dry, errs=(), reason=None, **more):
+        return {'kind': 'row', 'op': op, 'status': status, 'id': sid, 'dry': dry, 'errors': [t for _, t in errs], 'reason': reason or (errs[0][0] if errs else None), **more}
+
+    def _refuse(self, op, sid, errs, dry):
+        res = self._result(op, 'refused', sid, dry, errs)
+        if self.ledger is not None and not dry:
+            self.ledger.record('%s:%s' % (op, sid), {'check': {'result': 'missing', 'detail': '; '.join(t for _, t in errs)}}, errs[0][0]); self.ledger.commit()
+        return res
+
+    def add(self, row, dry=False):
+        """Write a whole new row, or refuse with the rules it breaks. The files a row needs (picture, taxonomy, summary) are written by the caller before this, the row last."""
+        errs = self.check(row)
+        if errs: return self._refuse('add', row.get('sid'), errs, dry)
+        if not dry:
+            _write_json(species.row_path(row['sid'], rows_dir(self.root, row['sk'])), row, indent=1)
+            self.tab[row['sid']] = row; self._places = None
+        return self._result('add', 'added', row['sid'], dry)
+
+    def update(self, sid, changes, dry=False):
+        """Change fields of the row `sid`. The file keeps its style (indented or compact) so a rename is a one-line diff."""
+        old = self.tab.get(sid)
+        if old is None: return self._refuse('update', sid, [('shape', 'no row %r' % sid)], dry)
+        new = {**old, **changes}
+        if new == old: return self._result('update', 'unchanged', sid, dry)
+        errs = self.check(new, old)
+        if errs: return self._refuse('update', sid, errs, dry)
+        if not dry:
+            p = species.row_path(sid, rows_dir(self.root, old.get('sk')))
+            text = open(p, encoding='utf-8').read(); indented = text.startswith('{\n ')
+            if old.get('sk') != new.get('sk') and rows_dir(self.root, old.get('sk')) != rows_dir(self.root, new.get('sk')): raise AssertionError('a kind change cannot move a row between folders')
+            out = json.dumps(new, ensure_ascii=False, indent=1 if indented else None, separators=None if indented else (',', ':'))
+            open(p, 'w', encoding='utf-8').write(out + ('\n' if text.endswith('\n') else ''))
+            self.tab[sid] = new; self._places = None
+        return self._result('update', 'updated', sid, dry, changed=sorted(k for k in changes if changes[k] != old.get(k)))
+
+    def delete(self, sid, reason, replace_with=None, remove_nodes=False, batch='rows', dry=False):
+        """Remove the row `sid`. No place is left pointing at a row that is gone (DATA-RULES D1 to D4):
+        - in use and `replace_with` given: a merge; the nodes point at that row (jobs/mergerows.py), then the row goes;
+        - in use and `remove_nodes`: the row goes with its nodes, the places stay valid, a node a journey ends at is kept (jobs/strictrows.py);
+        - in use and neither: refused, naming the places;
+        - not in use: removed with its diet, taxonomy, conservation, picture and audit records (jobs/strictrows.py).
+        `reason` is recorded in data/audit/strictrows.json (D4)."""
+        import mergerows, strictrows
+        if sid not in self.tab: return self._refuse('delete', sid, [('shape', 'no row %r' % sid)], dry)
+        if not reason: return self._refuse('delete', sid, [('D4', 'a removal needs a reason (it is recorded)')], dry)
+        used = self.users(sid)
+        if replace_with is not None:
+            w = self.tab.get(replace_with); errs = []
+            if w is None: errs.append(('shape', 'the replacement %r is not a row' % replace_with))
+            elif replace_with == sid: errs.append(('shape', 'a row cannot replace itself'))
+            elif (w.get('sk') == 'resource') != (self.tab[sid].get('sk') == 'resource'): errs.append(('kind', 'a resource row and a species row cannot replace one another'))
+            if errs: return self._refuse('delete', sid, errs, dry)
+            if dry: return self._result('delete', 'merged', sid, dry, replaced_by=replace_with, places=sorted(used))
+            if used: mergerows.merge(self.root, {sid: replace_with}, True)   # moves the nodes, then removes the row and records it ("one row for one page")
+            else:
+                text = 'merged into %s: %s' % (replace_with, reason)
+                removed, kept = strictrows.apply(self.root, {sid}, False, {sid: text})
+                if removed: strictrows.record(self.root, batch, removed, {sid: text}, kept)
+            self.reload()
+            return self._result('delete', 'merged' if sid not in self.tab else 'kept', sid, dry, replaced_by=replace_with, places=sorted(used))
+        if used and not remove_nodes:
+            return self._refuse('delete', sid, [('D2', 'row %s is still used by %d node(s) in %s: give replace_with, or remove_nodes' % (sid, sum(used.values()), ', '.join(sorted(used)))) ], dry)
+        removed, kept = strictrows.apply(self.root, {sid}, dry, {sid: reason})
+        if not dry:
+            if removed: strictrows.record(self.root, batch, removed, {sid: reason}, kept)
+            self.reload()
+        if sid in kept: return self._result('delete', 'kept', sid, dry, reason=kept[sid])
+        return self._result('delete', 'removed', sid, dry, places=sorted(used))
