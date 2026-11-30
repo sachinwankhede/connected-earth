@@ -50,19 +50,20 @@ class PackAndSplit(unittest.TestCase):
         json.dump(old, open(species.TABLE, 'w')); species.split()
         self.assertFalse(os.path.exists(species.TABLE))
         self.assertEqual(species.table(), {v['sid']: {**v, 'src': 'legacy'} for v in old.values()})
-    def test_pack_leaves_an_existing_row_alone_and_adds_a_new_one(self):
+    def test_pack_leaves_an_existing_row_alone_and_never_creates_one(self):   # #1214: a row is made whole by the species process, never by pack
         species.write_row(row('A b', 'a-b', name='Old name', src='legacy'))
-        json.dump({'id': 'p', 'nodes': [self.node('n1', 'A b', 'Changed by a vote'), self.node('n2', 'E f', 'New one')]}, open(self.place, 'w'))
-        os.environ['SPECIES_SRC'] = 'test-job'
-        try: species.pack()
-        finally: del os.environ['SPECIES_SRC']
+        json.dump({'id': 'p', 'nodes': [self.node('n1', 'A b', 'Changed by a vote')]}, open(self.place, 'w'))
+        species.pack()
         tab = species.by_name()
         self.assertEqual(tab['a b']['name'], 'Old name')                       # never re-voted
-        self.assertEqual(tab['e f']['name'], 'New one'); self.assertEqual(tab['e f']['src'], 'test-job'); self.assertRegex(tab['e f']['at'], r'^\d{4}-\d\d-\d\d$')
         slim = json.load(open(self.place))['nodes']
         self.assertEqual(slim[0]['name'], 'Changed by a vote')                  # the place keeps what differs from the row
         before = json.dumps(tab, sort_keys=True); species.pack()
         self.assertEqual(json.dumps(species.by_name(), sort_keys=True), before)  # safe to repeat
+        json.dump({'id': 'p', 'nodes': [self.node('n1', 'A b', 'Changed by a vote'), self.node('n2', 'E f', 'New one')]}, open(self.place, 'w'))
+        with self.assertRaises(SystemExit) as ex: species.pack()
+        self.assertIn('data-addspecies', str(ex.exception)); self.assertIn('e f', str(ex.exception))
+        self.assertNotIn('e f', species.by_name())                              # nothing was written
     def test_a_node_that_names_its_row_is_counted_under_that_row_whatever_name_it_holds(self):
         # #1088: a node without a Latin name was matched by its name, so dropping or changing that name made pack add a duplicate row
         os.makedirs(species.ROWS, exist_ok=True)

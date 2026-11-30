@@ -130,10 +130,11 @@ def pack():
         if old.get(k, {}).get('about'): row['about'] = old[k]['about']
         new[k] = row
     if rows_mode:
-        # The row files are the source of truth: an existing row is never rewritten by a vote. Only a species without a row gets one (marked with who made it and when).
-        src = os.environ.get('SPECIES_SRC', 'manual'); today = datetime.date.today().isoformat()
-        added = {k: {**row, 'src': src, 'at': today} for k, row in new.items() if k not in old}
-        new = {k: (old[k] if k in old else added[k]) for k in new}
+        # The row files are the source of truth: an existing row is never rewritten by a vote, and pack never creates one.
+        missing = sorted(k for k in new if k not in old)
+        if missing:   # #1214: pack never creates a row. A row is made whole by the species process (data-addspecies: picture, summary, taxonomy; R8), then pack runs again.
+            sys.exit('pack: %d species named by a place have no row, and pack no longer creates rows (#1214). Add them with data-addspecies (docs/ADD-SPECIES.md), or use a species that has a row: %s' % (len(missing), ', '.join(missing[:12]) + (' ...' if len(missing) > 12 else '')))
+        new = {k: old[k] for k in new}
     assign(new, old)
     for p, e in ecos.items():
         slim = []
@@ -149,10 +150,7 @@ def pack():
         if own_ev[p] is None: e.pop('ev', None)
         else: e['ev'] = own_ev[p]
         json.dump(e, open(p, 'w'), ensure_ascii=False)
-    if rows_mode:
-        for k, r in new.items():
-            if k not in old: write_row(r)
-    else: json.dump(new, open(TABLE, 'w'), indent=1, ensure_ascii=False)
+    if not rows_mode: json.dump(new, open(TABLE, 'w'), indent=1, ensure_ascii=False)
     print(len(new), 'species rows;', sum(len(e['nodes']) for e in ecos.values()), 'place entries')
     sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'lib')); import place_inputs   # #887 step 5b: the food web of each place is recorded after every pack, so a web that changed without a pack fails the validator
     print('food web records: %d written' % len(place_inputs.stamp(ROOT)))
