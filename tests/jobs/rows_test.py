@@ -168,4 +168,12 @@ class Delete(Base):
         self.assertEqual(self.rows.delete('canis-latrans', 'x', replace_with='canis-lupus', dry=True)['status'], 'merged'); self.assertTrue(self.exists('data/species/rows/ca/canis-latrans.json'))
 
 
+class Standalone(Base):
+    def test_the_writer_runs_with_only_lib_on_the_path(self):   # a job imports rows from lib/ alone; delete must find its helpers itself
+        import subprocess
+        code = "import sys; sys.path.insert(0, %r); import rows; r = rows.Rows(%r); print(r.delete('canis-lupus', 'x', dry=True)['status'])" % (os.path.join(ROOT, 'lib'), self.d)
+        out = subprocess.run([sys.executable, '-I', '-c', code], capture_output=True, text=True)
+        self.assertEqual(out.stdout.strip(), 'removed', out.stderr)
+
+
 if __name__ == '__main__': unittest.main()

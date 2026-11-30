@@ -16,7 +16,7 @@ R4a a group row may become a taxon row and nothing else changes kind; D1 to D4 o
 R7 a licensed picture) is looked up by the species process before it calls add, and re-checked weekly by the audit. An update checks only what it changes, so a row that was wrong before stays editable (a fix is never blocked by an old fault)."""
 import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
-for _d in ('lib', 'build'): sys.path.insert(0, os.path.join(ROOT, _d))
+for _d in ('lib', 'build', 'jobs'): sys.path.insert(0, os.path.join(ROOT, _d))
 import species
 from place_photos import _write_json
 
