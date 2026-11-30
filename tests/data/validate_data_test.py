@@ -144,6 +144,18 @@ class PageIdentity(unittest.TestCase):
             v.PAGE_SHARED_LIMIT = v.PAGE_PLACE_LIMIT = 0; self.assertEqual(len(v.page_errors(d, sp)), 2)
         finally: v.PAGE_SHARED_LIMIT, v.PAGE_PLACE_LIMIT = old
 
+class PlacePictureIsNotItsArticle(unittest.TestCase):
+    def test_a_row_on_the_page_a_place_takes_its_picture_from_is_not_a_place_article(self):   # I4: the place's name only
+        import validate_data as v
+        d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'data/places'))
+        json.dump({'id': 'x', 'name': 'Issyk-Kul Biosphere Reserve', 'imgwiki': 'Issyk-Kul'}, open(os.path.join(d, 'data/places/x.json'), 'w'))
+        old = v.PAGE_PLACE_LIMIT
+        try:
+            v.PAGE_PLACE_LIMIT = 0
+            self.assertEqual(v.page_errors(d, {'a': {'sid': 'a', 'wiki': 'Issyk-Kul'}}), [])
+            self.assertEqual(len(v.page_errors(d, {'a': {'sid': 'a', 'wiki': 'Issyk-Kul Biosphere Reserve'}})), 1)
+        finally: v.PAGE_PLACE_LIMIT = old
+
 class UnusedRows(unittest.TestCase):
     def test_r10_a_row_no_place_uses_fails_the_gate(self):
         import validate_data as v
