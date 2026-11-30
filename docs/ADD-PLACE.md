@@ -72,7 +72,7 @@ Same record shape as species (`{key, steps: {name: found|missing|skipped, detail
 
 ## 9. Decisions
 - Decided (owner, 18 Nov): complete creation in one go; a place depends on species, never the reverse; one ledger writer and shape for all kinds, one file per kind (recommended, species side).
-- Open: which steps are required for a place (picture, article, outline); the duplicate distances (8 km, 5 km); whether a place with no article is refused; whether `data-state` is rewritten to call the new script or kept alongside.
+- Decided (owner, 30 Nov): **every step of section 2 is required**, the picture included: a place with no licensed picture is refused (`no licensed picture`), so section 2's "first run can relax picture and article" does not apply. A place with no Wikipedia article is refused (`no article`). The duplicate distances stay at 8 km (same name) and 5 km (point and a shared distinctive word). `data-state` and `data-states` are rewritten to call the new writer; `build/state.py` only supplies candidates (PAD-US seeds), so there is one place-creation path.
 
 ## 10. Keeping it general
 The steps, rules and ledger mention no state and no particular park. A new kind of place (a marine area, a city park) is a new entry in `lib/contracts.py`, not new code; a new source of candidates is a new input, not a new step.
