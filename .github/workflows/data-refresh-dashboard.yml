@@ -3,7 +3,7 @@ name: data-refresh-dashboard
 # jobs/identity.py (data/audit/identity.json: the Wikidata item of every row's page) and jobs/rowtitles.py --all (data/audit/rowtitles.json: what each row should be called),
 # then prints the counts of jobs/identitycheck.py (rows on a page of the wrong rank) into the pull request. One pull request, only those two files. It changes no row.
 # Everything else on /status/ (counts of pictures, outlines, orphan node entries, food webs) is read from the checkout when the page is built at deploy and needs no job here;
-# data/audit/strictrows.json is written only by data-strictrows when rows are removed. Hosts: en.wikipedia.org and www.wikidata.org, already in lib/allowed_sources.json (through lib/wm.py).
+# data/audit/strictrows.json is written when rows are removed (data-deleterow). Hosts: en.wikipedia.org and www.wikidata.org, already in lib/allowed_sources.json (through lib/wm.py).
 # Weekly (Wednesday 04:23 UTC, away from the Saturday picture run and the Monday read-only audit) and by hand. Nothing starts while another identity, row-name or strict-rows pull request is open.
 on:
   schedule:

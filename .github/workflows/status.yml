@@ -15,7 +15,6 @@ on:
   workflow_run:
     workflows:
       - checks
-      - data-about
       - data-after-promote
       - data-diets
       - data-journeyresearch
@@ -31,7 +30,6 @@ on:
       - data-states
       - data-sync
       - data-syncall
-      - data-taxonomy
       - data-worldparks
     types: [requested, completed]
 permissions:
