@@ -2820,6 +2820,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"anas-carolinensis": {
+"at": "2026-11-30",
+"class": "Aves",
+"conf": 100,
+"family": "Anatidae",
+"gname": "Anas carolinensis J.F.Gmelin, 1789",
+"key": 2498125,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Anseriformes",
+"phylum": "Chordata",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "anas-crecca": {
 "at": "2026-11-04",
 "class": "Aves",
@@ -47249,6 +47263,20 @@
 "match": "exact",
 "order": "Lepidoptera",
 "phylum": "Arthropoda",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"pyrocephalus-obscurus": {
+"at": "2026-11-30",
+"class": "Aves",
+"conf": 100,
+"family": "Tyrannidae",
+"gname": "Pyrocephalus obscurus Gould, 1839",
+"key": 8959307,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Passeriformes",
+"phylum": "Chordata",
 "rank": "SPECIES",
 "src": "gbif"
 },
