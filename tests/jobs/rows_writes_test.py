@@ -7,7 +7,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 ALLOWED = {
     'lib/rows.py': 'the row writer itself',
     'jobs/strictrows.py': 'the engine behind Rows.delete: removes a row with its nodes, diet, taxonomy and picture records (D1 to D4); called through the writer',
-    'build/species.py': 'defines write_row; `pack` still creates rows from the Latin names of a place file and normalises ids. Next: pack asks the species process for a row instead (#1214)',
+    'build/species.py': 'defines write_row (used by `about` and the legacy `split`); `pack` no longer creates rows: a species with no row stops it with a pointer to data-addspecies (#1214)',
     'jobs/rowtogenus.py': 'apply() converts a species or group row into a genus row with a NEW id (a delete and an add in one); a one-off, to be retired with its audit record (#1218)',
 }
 PATTERN = re.compile(r'write_row\(|species\.row_path\(|rows_dir\(')
