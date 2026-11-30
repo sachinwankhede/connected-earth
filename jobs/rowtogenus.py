@@ -72,9 +72,12 @@ def repoint(root=ROOT, write=False):
         r = tab[sid]
         if not reason.startswith('genus row') or r.get('sk') != 'taxon' or (r.get('wiki') or '').lower() == (latin or '').lower(): continue
         out[sid] = latin
-        if write:
-            p = species.row_path(sid, os.path.join(root, 'data', 'species', 'rows')); o = json.load(open(p, encoding='utf-8')); o['wiki'] = latin
-            species.write_row(o, os.path.join(root, 'data', 'species', 'rows'))
+    if write:
+        import rows
+        w = rows.Rows(root)
+        for sid, page in out.items():
+            res = w.update(sid, {'wiki': page})
+            if res['status'] == 'refused': out[sid] = 'REFUSED: ' + '; '.join(res['errors'])   # the writer refuses a page another row has (R1)
     return out
 
 def latin_names(root=ROOT, write=False):
@@ -92,10 +95,11 @@ def latin_names(root=ROOT, write=False):
         if species_norm(new) in taken: skipped[sid] = 'the name %r is already a row' % new; continue
         taken.add(species_norm(new)); out[sid] = [r.get('name'), new]
         if write:
-            p = species.row_path(sid, os.path.join(root, 'data', 'species', 'rows')); o = json.load(open(p, encoding='utf-8')); old = o.get('name') or ''
-            o['name'] = new
-            if old and (o.get('desc') or '').startswith(old): o['desc'] = new + o['desc'][len(old):]
-            species.write_row(o, os.path.join(root, 'data', 'species', 'rows'))
+            import rows
+            old = r.get('name') or ''; ch = {'name': new}
+            if old and (r.get('desc') or '').startswith(old): ch['desc'] = new + r['desc'][len(old):]
+            res = rows.Rows(root).update(sid, ch)
+            if res['status'] == 'refused': skipped[sid] = '; '.join(res['errors']); del out[sid]; continue
     if write:
         def audit(o):
             for sid in out: o['rows'][sid] = ['same', out[sid][1], '']
