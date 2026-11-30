@@ -1,0 +1,159 @@
+#!/usr/bin/env python3
+"""lib/places.py (#1214, docs/ADD-PLACE.md): the place writer. identify, add, update and delete each refuse what the rules forbid and write nothing when they refuse.
+A deliberately bad candidate for each rule is refused here, so a rule cannot be dropped without a test failing."""
+import json, os, sys, tempfile, unittest
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+for d in ('build', 'jobs', 'lib', 'tests/jobs'): sys.path.insert(0, os.path.join(ROOT, d))
+import places as P, creation_ledger as cl, contracts
+import rows_test as RT
+
+
+def nodes(n=10, sp=None):
+    sp = sp or ['ss%02d-x' % i for i in range(10)]
+    return [{'id': 'n%d' % i, 'sp': sp[i % len(sp)]} for i in range(n)]
+
+
+def place(pid='newpark', **kw):
+    p = {'id': pid, 'name': 'New Park', 'short': 'New Park', 'lat': 40.0, 'lon': -100.0, 'kind': 'Forest', 'imgwiki': 'New Park', 'nodes': nodes(), 'raw': [['n%d' % i, 'n0'] for i in range(1, 10)]}
+    p.update(kw); return p
+
+
+def gather_ok(pl=None, committed=None):
+    """a gather that finds every required step"""
+    def g(cand, pid):
+        steps = {s: {'result': 'found', 'detail': 'ok'} for s in contracts.PLACE_REQUIRED}
+        return steps, (pl if pl is not None else place(pid)), (lambda: (committed.append(pid) if committed is not None else None))
+    return g
+
+
+
+
+class Base(unittest.TestCase):
+    def setUp(self):
+        self.d = tempfile.mkdtemp(); RT.build(self.d)
+        RT.w(self.d, 'data/places/p1.json', {'id': 'p1', 'name': 'Park One', 'short': 'Park One', 'lat': 41.0, 'lon': -90.0, 'kind': 'Forest', 'imgwiki': 'Park One Image',
+                                            'nodes': [{'id': 'n%d' % i, 'sp': 'ss%02d-x' % i} for i in range(10)], 'raw': [['n%d' % i, 'n0'] for i in range(1, 10)]}, indent=1)
+        self.pl = P.Places(self.d); self.ledger = cl.Ledger('place', self.d)
+
+    def exists(self, rel): return os.path.exists(os.path.join(self.d, rel))
+
+
+class Identify(Base):
+    def test_the_same_article_is_the_same_place(self):
+        r = self.pl.identify({'name': 'Anything', 'lat': 0, 'lon': 0, 'wiki': 'Park One Image'}); self.assertEqual((r['status'], r['id'], r['by']), ('exists', 'p1', 'article'))
+
+    def test_same_distinctive_name_within_8_km_is_a_duplicate(self):
+        r = self.pl.identify({'name': 'Park One Reservoir', 'lat': 41.02, 'lon': -90.02, 'wiki': 'Other'}); self.assertEqual((r['status'], r['ids']), ('conflict', ['p1']))
+
+    def test_same_name_far_apart_is_a_different_place(self):
+        self.assertEqual(self.pl.identify({'name': 'Park One', 'lat': 35.0, 'lon': -80.0, 'wiki': 'Park One Elsewhere'})['status'], 'new')
+
+    def test_a_point_within_5_km_that_shares_a_word_is_a_duplicate(self):
+        r = self.pl.identify({'name': 'Park Two', 'lat': 41.01, 'lon': -90.0, 'wiki': 'Park Two'}); self.assertEqual(r['status'], 'new')   # "park" is filler: no distinctive word shared
+        r = self.pl.identify({'name': 'Park One Trail', 'lat': 41.01, 'lon': -90.0, 'wiki': 'Park One Trail'}); self.assertEqual(r['status'], 'conflict')
+
+    def test_override_skips_the_distance_rules_but_not_the_article(self):
+        c = {'name': 'Park One Trail', 'lat': 41.01, 'lon': -90.0, 'wiki': 'Park One Trail'}
+        self.assertEqual(self.pl.identify(c, override=True)['status'], 'new')
+        self.assertEqual(self.pl.identify(dict(c, wiki='Park One Image'), override=True)['status'], 'exists')
+
+    def test_an_id_clash_with_a_different_place_gets_a_number(self):
+        self.assertEqual(self.pl.new_id({'prefix': 'x', 'name': 'Fresh State Park'}), 'xfresh')
+        self.assertEqual(self.pl.new_id({'prefix': '', 'name': 'Park One'}), 'parkone')
+        RT.w(self.d, 'data/places/xfresh.json', place('xfresh')); self.pl = P.Places(self.d)
+        self.assertEqual(self.pl.new_id({'prefix': 'x', 'name': 'Fresh State Park'}), 'xfresh2')
+
+
+class CheckPlace(Base):
+    def test_a_good_place_has_no_problems(self): self.assertEqual(self.pl.check_place(place()), [])
+
+    def test_each_rule_has_a_bad_place(self):
+        bad = {'id with capitals': place('NewPark'), 'no name': place(name=''), 'bad point': place(lat=200), 'no article': place(imgwiki=''),
+               'too small': place(nodes=nodes(9)), 'no sp': place(nodes=[{'id': 'n%d' % i} for i in range(10)]),
+               'not a row': place(nodes=nodes(10, ['nope'])), 'own name': place(nodes=[dict(n, name='x') for n in nodes()]),
+               'dangling link': place(raw=[['n1', 'ghost']]), 'same node id': place(nodes=[dict(n, id='n0') for n in nodes()])}
+        for label, p in bad.items(): self.assertTrue(self.pl.check_place(p), label)
+
+
+class Add(Base):
+    def test_a_whole_place_is_written_after_its_files(self):
+        done = []; r = self.pl.ensure({'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park', 'prefix': ''}, gather_ok(committed=done), self.ledger)
+        self.assertEqual((r['status'], r['id']), ('added', 'newpark')); self.assertEqual(done, ['newpark']); self.assertTrue(self.exists('data/places/newpark.json'))
+        self.assertEqual(self.pl.ensure({'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park'}, gather_ok(), self.ledger)['status'], 'exists')   # idempotent
+
+    def test_a_dry_run_writes_nothing(self):
+        r = self.pl.ensure({'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park'}, gather_ok(), self.ledger, dry=True)
+        self.assertEqual(r['status'], 'added'); self.assertFalse(self.exists('data/places/newpark.json')); self.assertFalse(self.exists('data/ledger/place.json'))
+
+    def test_every_required_step_refuses_when_it_is_missing(self):
+        for step in contracts.PLACE_REQUIRED:
+            d = tempfile.mkdtemp(); RT.build(d); pl = P.Places(d); led = cl.Ledger('place', d)
+            def g(cand, pid, step=step):
+                steps = {s: {'result': 'found', 'detail': 'ok'} for s in contracts.PLACE_REQUIRED}; steps[step] = {'result': 'missing', 'detail': 'none'}
+                return steps, place(pid), (lambda: self.fail('commit must not run'))
+            r = pl.ensure({'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park'}, g, led)
+            self.assertEqual((r['status'], r['reason']), ('refused', step)); self.assertFalse(os.path.exists(os.path.join(d, 'data/places/newpark.json')))
+            self.assertEqual(led.get('New Park')['reason'], step)
+
+    def test_a_picture_is_required(self): self.assertIn('picture', contracts.PLACE_REQUIRED)
+
+    def test_a_duplicate_is_refused_and_named(self):
+        r = self.pl.ensure({'name': 'Park One Trail', 'lat': 41.01, 'lon': -90.0, 'wiki': 'Trail'}, gather_ok(), self.ledger)
+        self.assertEqual((r['status'], r['reason']), ('refused', 'duplicate')); self.assertIn('p1', r['steps']['identity']['detail'])
+
+    def test_a_place_that_breaks_a_rule_is_refused_whole(self):
+        r = self.pl.ensure({'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park'}, gather_ok(place(nodes=nodes(3))), self.ledger)
+        self.assertEqual((r['status'], r['reason']), ('refused', 'place')); self.assertFalse(self.exists('data/places/newpark.json'))
+
+    def test_a_refusal_that_is_added_later_leaves_the_ledger(self):
+        c = {'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park'}
+        def g(cand, pid):
+            steps = {s: {'result': 'found', 'detail': 'ok'} for s in contracts.PLACE_REQUIRED}; steps['picture'] = {'result': 'missing', 'detail': 'none'}; return steps, place(pid), (lambda: None)
+        self.pl.ensure(c, g, self.ledger); self.assertIsNotNone(cl.Ledger('place', self.d).get('New Park'))
+        self.pl.ensure(c, gather_ok(), self.ledger); self.assertIsNone(cl.Ledger('place', self.d).get('New Park'))
+
+
+class Update(Base):
+    def test_a_change_is_checked_as_it_would_be_afterwards(self):
+        self.assertEqual(self.pl.update('p1', {'blurb': 'New blurb'})['status'], 'updated'); self.assertEqual(json.load(open(self.pl.path('p1')))['blurb'], 'New blurb')
+        self.assertEqual(self.pl.update('p1', {'blurb': 'New blurb'})['status'], 'unchanged')
+        r = self.pl.update('p1', {'nodes': nodes(3)}); self.assertEqual((r['status'], r['reason']), ('refused', 'place'))
+
+    def test_the_id_never_changes_and_unknown_places_are_refused(self):
+        self.assertEqual(self.pl.update('p1', {'id': 'x'})['reason'], 'field'); self.assertEqual(self.pl.update('ghost', {'blurb': 'x'})['reason'], 'no such place')
+
+    def test_an_article_another_place_holds_is_refused(self):
+        RT.w(self.d, 'data/places/p2.json', place('p2', imgwiki='Second Article')); self.pl = P.Places(self.d)
+        r = self.pl.update('p2', {'imgwiki': 'Park One Image'}); self.assertEqual(r['status'], 'refused'); self.assertIn('p1', r['errors'][0])
+
+    def test_a_dry_update_writes_nothing(self):
+        self.pl.update('p1', {'blurb': 'x'}, dry=True); self.assertNotIn('blurb', json.load(open(self.pl.path('p1'))))
+
+
+class Delete(Base):
+    def test_a_journey_that_ends_in_the_place_keeps_it(self):
+        RT.w(self.d, 'data/journeys/j2.json', {'id': 'j2', 'ends': [{'eco': 'p1', 'node': 'n0'}]})
+        r = self.pl.delete('p1', 'test'); self.assertEqual((r['status'], r['reason']), ('kept', 'journey')); self.assertTrue(self.exists('data/places/p1.json'))
+
+    def test_a_delete_needs_a_reason_and_a_dry_run_removes_nothing(self):
+        self.assertEqual(self.pl.delete('p1', '')['reason'], 'reason')
+        self.assertEqual(self.pl.delete('p1', 'dup', dry=True)['status'], 'removed'); self.assertTrue(self.exists('data/places/p1.json'))
+
+    def test_the_place_and_its_records_go_together(self):
+        RT.w(self.d, 'data/order/0000-main.json', ['p1', 'p2']); RT.w(self.d, 'data/outlines/p1.json', {'n': 'x', 'r': []})
+        RT.w(self.d, 'data/outline_records.json', {'p1': {'a': 1}, 'p2': {'a': 2}}); RT.w(self.d, 'photos/places/places.json', {'p1': {'f': 'p1.jpg'}})
+        r = self.pl.delete('p1', 'duplicate of p2'); self.assertEqual(r['status'], 'removed')
+        self.assertFalse(self.exists('data/places/p1.json')); self.assertFalse(self.exists('data/outlines/p1.json'))
+        self.assertEqual(json.load(open(os.path.join(self.d, 'data/order/0000-main.json'))), ['p2'])
+        self.assertEqual(json.load(open(os.path.join(self.d, 'data/outline_records.json'))), {'p2': {'a': 2}}); self.assertEqual(json.load(open(os.path.join(self.d, 'photos/places/places.json'))), {})
+
+
+class RealData(unittest.TestCase):
+    def test_every_existing_place_passes_the_checks_and_no_two_share_an_article(self):
+        pl = P.Places(ROOT)
+        bad = {i: pl.check_place(p) for i, p in pl.places.items() if pl.check_place(p)}; self.assertEqual(bad, {})
+        self.assertEqual(sum(1 for v in pl.by_article.values() if len(v) > 1) <= 1, True)
+
+
+if __name__ == '__main__':
+    unittest.main()

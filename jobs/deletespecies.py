@@ -25,7 +25,7 @@ def call(w, i, dry): return w.delete(i['sid'], i.get('reason', ''), replace_with
 def run(root, items, dry=False):
     w = R.Rows(root, creation_ledger.Ledger('rows', root))
     pre = [call(w, i, True) for i in items]
-    if any(r['status'] == 'refused' for r in pre) or dry: return pre
+    if any(r['status'] in ('refused', 'kept') for r in pre) or dry: return pre
     return [call(w, i, False) for i in items]
 
 

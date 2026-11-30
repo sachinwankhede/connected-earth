@@ -156,6 +156,37 @@ class PlacePictureIsNotItsArticle(unittest.TestCase):
             self.assertEqual(len(v.page_errors(d, {'a': {'sid': 'a', 'wiki': 'Issyk-Kul Biosphere Reserve'}})), 1)
         finally: v.PAGE_PLACE_LIMIT = old
 
+class PlaceRules(unittest.TestCase):
+    """P1 the id is the file name; P3 no two places are the same place (the same rules lib/places.py refuses at add)."""
+    def tree(self, places):
+        import validate_data as v
+        d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'data/places'))
+        for f, e in places.items(): json.dump(e, open(os.path.join(d, 'data/places/%s.json' % f), 'w'))
+        return v, d
+
+    def test_a_place_whose_id_is_not_its_file_name_fails(self):
+        v, d = self.tree({'a': {'id': 'b', 'name': 'Alpha Park', 'lat': 1, 'lon': 1}})
+        self.assertEqual(len(v.place_errors(d)), 1); self.assertIn('id', v.place_errors(d)[0])
+
+    def test_two_places_that_are_one_place_are_counted_and_over_the_limit_fail(self):
+        v, d = self.tree({'a': {'id': 'a', 'name': 'Cutler Bend State Park', 'lat': 40.0, 'lon': -90.0}, 'b': {'id': 'b', 'name': 'Cutler Bend Reservoir', 'lat': 40.01, 'lon': -90.01},
+                          'c': {'id': 'c', 'name': 'Cutler Bend State Park', 'lat': 30.0, 'lon': -80.0}})
+        self.assertEqual(v.place_pairs(d), [('a', 'b')])   # the same name far away is another place
+        old = v.PLACE_DUPLICATE_LIMIT
+        try:
+            v.PLACE_DUPLICATE_LIMIT = 0; self.assertEqual(len(v.place_errors(d)), 1)
+            v.PLACE_DUPLICATE_LIMIT = 1; self.assertEqual(v.place_errors(d), [])
+        finally: v.PLACE_DUPLICATE_LIMIT = old
+
+    def test_filler_words_alone_do_not_make_two_places_one(self):
+        v, d = self.tree({'a': {'id': 'a', 'name': 'Fort Alpha State Park', 'lat': 40.0, 'lon': -90.0}, 'b': {'id': 'b', 'name': 'Fort Beta State Park', 'lat': 40.01, 'lon': -90.0}})
+        self.assertEqual(v.place_pairs(d), [])
+
+    def test_the_data_in_the_repository_is_within_the_limits(self):
+        import validate_data as v
+        root = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
+        self.assertEqual(v.place_errors(root), [])
+
 class UnusedRows(unittest.TestCase):
     def test_r10_a_row_no_place_uses_fails_the_gate(self):
         import validate_data as v

@@ -38,6 +38,39 @@ def shared_imgwiki(root):
             if isinstance(t, str) and t: by.setdefault(t, []).append(f[:-5])
     return {t: ids for t, ids in by.items() if len(ids) > 1}
 
+# docs/ADD-PLACE.md section 3 (#1214, owner 30 Nov): a place's `id` is its file name, and no two places are the same place (the same name within the duplicate distance, or a point within the near distance that shares a distinctive word: lib/places.py identify).
+# PLACE_DUPLICATE_LIMIT holds the pairs that exist today (six, listed by the test); a pull request may lower it (merge or retire a place) but never raise it. The add process (lib/places.py) refuses a new duplicate.
+PLACE_DUPLICATE_LIMIT = 6
+
+def place_pairs(root):
+    """[(id, id)] of places that are the same place by lib/places.py's rules, sorted."""
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'lib'))
+    import contracts, places
+    full = os.path.join(root, 'data/places'); es = []
+    for f in sorted(os.listdir(full)) if os.path.isdir(full) else []:
+        if not f.endswith('.json'): continue
+        try: e = json.load(open(os.path.join(full, f)))
+        except (OSError, ValueError): continue
+        if isinstance(e, dict) and isinstance(e.get('lat'), (int, float)) and isinstance(e.get('lon'), (int, float)): es.append((f[:-5], e['name'] if isinstance(e.get('name'), str) else '', e['lat'], e['lon'], places.toks(e.get('name'))))
+    es.sort(key=lambda t: t[2]); out = []; reach = max(contracts.PLACE_SAME_NAME_KM, contracts.PLACE_NEAR_KM) / 111.0 + 0.01
+    for i, a in enumerate(es):
+        for b in es[i + 1:]:
+            if b[2] - a[2] > reach: break
+            d = places.km(a[2], a[3], b[2], b[3]); x, y = a[4], b[4]
+            if (d <= contracts.PLACE_SAME_NAME_KM and x and y and len(x & y) / len(x | y) > 0.5) or (d <= contracts.PLACE_NEAR_KM and x & y): out.append(tuple(sorted((a[0], b[0]))))
+    return sorted(out)
+
+def place_errors(root):
+    errs = []; full = os.path.join(root, 'data/places')
+    for f in sorted(os.listdir(full)) if os.path.isdir(full) else []:
+        if not f.endswith('.json'): continue
+        try: e = json.load(open(os.path.join(full, f)))
+        except (OSError, ValueError): continue
+        if isinstance(e, dict) and 'id' in e and e['id'] != f[:-5]: errs.append('place file %s: its id is %r; the id is the file name (P1, docs/ADD-PLACE.md)' % (f, e.get('id')))
+    pairs = place_pairs(root)
+    if len(pairs) > PLACE_DUPLICATE_LIMIT: errs.append('places that are the same place: %d pairs, over the limit of %d (P3): add places through lib/places.py, which refuses a duplicate. Pairs: %s' % (len(pairs), PLACE_DUPLICATE_LIMIT, ', '.join('%s/%s' % p for p in pairs[:5])))
+    return errs
+
 def place_ids(root):
     ids = set()
     full = os.path.join(root, 'data/places')
@@ -171,6 +204,7 @@ def check(root):
     errs += override_errors(root, sp)
     errs += page_errors(root, sp)
     errs += unused_row_errors(root, sp)
+    errs += place_errors(root)
     sids = [v.get('sid') for v in sp.values()]
     if sp and (None in sids or len(set(sids)) != len(sids)): errs.append('species: every row needs its own sid (stable id)')
     for k, v in sp.items():   # #1013: the build writes the id of a species node, a file name and a link from the stored sid, and the app and the tests treat it as the slug of the Latin name; that holds for every taxon and group today, so it is enforced here. A resource row (rain, soil: not a species) may carry a `-2` suffix when two names slug alike.

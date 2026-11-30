@@ -122,6 +122,7 @@ def rules(root):
     def n(errs): return len(errs)
     shared = v.page_errors(root, sp); unused = v.unused_row_errors(root, sp); waiting = v.unused_rows(root, sp)[1]
     W = 'add, update'
+    pe = v.place_errors(root)
     return [
         {'rule': 'R1', 'what': 'One page, one row (per kind)', 'where': W + ' (writer); gate', 'broken': 'over the gate limit' if shared else 0},
         {'rule': 'R9', 'what': 'Resource rows in their own folder, with a kind', 'where': W + ' (writer); gate', 'broken': '0'},
@@ -129,6 +130,9 @@ def rules(root):
         {'rule': 'R5a', 'what': 'A name no other row holds', 'where': W + ' (writer); audit', 'broken': 'see name check'},
         {'rule': 'R8', 'what': 'A new row arrives complete: picture, summary, taxonomy', 'where': 'add (data-addspecies)', 'broken': 'at creation only'},
         {'rule': 'R12', 'what': 'Row ids never change', 'where': 'update (writer); gate', 'broken': '0'},
+        {'rule': 'P1', 'what': 'A place\'s id is its file name', 'where': 'add, update, delete place (lib/places.py); gate', 'broken': str(sum(1 for e in pe if e.startswith('place file')))},
+        {'rule': 'P3', 'what': 'No two places are the same place (same name within 8 km, or within 5 km sharing a distinctive word)', 'where': 'add place (lib/places.py); gate (%d pairs held, can only go down)' % v.PLACE_DUPLICATE_LIMIT, 'broken': '%d pairs' % len(v.place_pairs(root))},
+        {'rule': 'P4', 'what': 'A new place needs its article, outline, picture, enough species and a food web of at least %d nodes' % __import__('contracts').PLACE_MIN_NODES, 'where': 'add place (lib/places.py)', 'broken': 'at creation only'},
         {'rule': 'R2 to R5', 'what': 'The page is a real article about the row, with the right name', 'where': 'audit (web check)', 'broken': 'see name check'},
     ]
 
