@@ -2834,20 +2834,6 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
-"anas-crecca": {
-"at": "2026-11-04",
-"class": "Aves",
-"conf": 100,
-"family": "Anatidae",
-"gname": "Anas crecca Linnaeus, 1758",
-"key": 8214667,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Anseriformes",
-"phylum": "Chordata",
-"rank": "SPECIES",
-"src": "gbif"
-},
 "anas-platyrhynchos": {
 "at": "2026-11-04",
 "class": "Aves",
@@ -47280,20 +47266,6 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
-"pyrocephalus-rubinus": {
-"at": "2026-11-04",
-"class": "Aves",
-"conf": 100,
-"family": "Tyrannidae",
-"gname": "Pyrocephalus rubinus (Boddaert, 1783)",
-"key": 2483647,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Passeriformes",
-"phylum": "Chordata",
-"rank": "SPECIES",
-"src": "gbif"
-},
 "pyrrharctia-isabella": {
 "at": "2026-11-04",
 "class": "Insecta",
@@ -52453,20 +52425,6 @@
 "family": "Parulidae",
 "gname": "Setophaga pensylvanica (Linnaeus, 1766)",
 "key": 6092942,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Passeriformes",
-"phylum": "Chordata",
-"rank": "SPECIES",
-"src": "gbif"
-},
-"setophaga-petechia": {
-"at": "2026-11-04",
-"class": "Aves",
-"conf": 100,
-"family": "Parulidae",
-"gname": "Setophaga petechia (Linnaeus, 1766)",
-"key": 7341834,
 "kingdom": "Animalia",
 "match": "exact",
 "order": "Passeriformes",
