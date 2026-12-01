@@ -84,6 +84,14 @@ class Story(PT.Base):
         step = self.run_step([{'answer': {'story': 'The story.', 'matters': 'Why.'}, 'model': 'w'}, {'answer': {'verdict': 'flag', 'problems': ['a claim the text does not support']}, 'model': 'j'}])[2]
         self.assertEqual(step['result'], 'missing'); self.assertIn('judge flagged', step['detail']); self.assertIn('The story.', step['detail'])
 
+    def test_the_story_step_leaves_the_place_as_it_was(self):
+        import copy, llm, gemini_stories as g
+        from unittest import mock
+        place = self.place(); before = copy.deepcopy(place)
+        with mock.patch.object(llm, 'complete', return_value={'error': 'busy'}), mock.patch.object(g, 'check', return_value=None), mock.patch('research.build', side_effect=lambda e, pid: 'text'):
+            A.story_step(place, species.table(self.d), 'k', False, 'ilbrandnew')
+        self.assertEqual(place, before)   # the live run of 1 Dec refused Kankakee because the joined nodes (names, no sp) were left on the place
+
     def test_a_draft_the_judge_passes_is_found(self):
         entry, text, step = self.run_step([{'answer': {'story': 'The story.', 'matters': 'Why.'}, 'model': 'w'}, {'answer': {'verdict': 'ok', 'problems': []}, 'model': 'j'}])
         self.assertEqual((step['result'], entry['story'], entry['matters'], text), ('found', 'The story.', 'Why.', 'research text'))
