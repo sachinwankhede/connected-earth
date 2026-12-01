@@ -74,6 +74,7 @@ Part of #1061, #1023 and #1211. Written after the bad-data cleanup of 22 to 26 N
 | D2 | A removal keeps every place valid after it: 10 species, every node linked, an abiotic and a decomposer node, the journey ends. A node left without links is kept and relinked, never silently dropped (the palm, welwitschia and fire nodes were lost to this). | #1142 | writer (`Rows.delete` goes through `strictrows.apply`) and its test; `tests/jobs/rows_writes_test.py` fails when another file writes a row | `build/species.py pack` and `rowtogenus.apply` are the two known exceptions. |
 | D3 | A removal also removes the row's diet records, taxonomy, conservation and picture entries, its audit entries and its node pictures. | #1061 | `validate_data` fails on leftovers | The orphan node picture cleanup is a separate job. |
 | D4 | A removal is recorded in `data/audit/strictrows.json` with its reason. | #1061 | gate | |
+| D6 | A link whose consumer is an obligate scavenger (family Cathartidae; genera Gyps, Aegypius, Necrosyrtes, Gypaetus, Torgos, Trigonoceps, Sarcogyps; `lib/contracts.json`) is scavenged (`s`), never eaten. Facultative scavengers (bears, wolves, foxes, corvids) are never changed. | owner 1 Dec (#1270) | add and update place (`lib/places.py` refuses); gate (`OBLIGATE_EATEN_LIMIT` = 0, can only go down); dashboard row | |
 
 ## 7. Process (how data and code are changed)
 

@@ -102,6 +102,21 @@ def species_sid_errors(spw, sids):
             if not f.endswith('.webp'): errs.append('%s/%s is not a .webp picture (nothing writes it)' % ('/'.join(parts), f))
     return errs
 
+OBLIGATE_EATEN_LIMIT = 0    # D6: eaten (kind e) links whose consumer is an obligate scavenger (lib/contracts.json obligateScavengers). 0 since the data-diets pull request of 1 Dec (#1273); a pull request may lower it, never raise it
+def obligate_eaten(root):
+    """D6: the eaten (kind e) links whose consumer is an obligate scavenger (lib/contracts.json obligateScavengers), as [(place file, prey sp, consumer sp)]."""
+    sys.path.insert(0, os.path.join(os.path.dirname(HERE), 'lib')); import contracts
+    tax = load(root, 'data', 'species', 'taxonomy.json') or {}; out = []; full = os.path.join(root, 'data/places')
+    for f in sorted(os.listdir(full)) if os.path.isdir(full) else []:
+        if not f.endswith('.json') or f in ('links.json', 'order.json', 'species.json', 'bounds.json'): continue
+        try: e = json.load(open(os.path.join(full, f)))
+        except (OSError, ValueError): continue
+        if not isinstance(e, dict): continue
+        sp = {n.get('id'): n.get('sp') for n in (e.get('nodes') or [])}
+        for r in e.get('raw') or []:
+            if len(r) >= 2 and (len(r) < 3 or r[2] != 's') and contracts.obligate_scavenger(tax.get(sp.get(r[1]))): out.append((f, sp.get(r[0]), sp.get(r[1])))
+    return out
+
 NAME_OVERRIDE_LIMIT = 0    # #887 step 7: a place node names its species by id and keeps a `name` or `wiki` of its own only when it differs from the species row. These are the counts left after
 WIKI_OVERRIDE_LIMIT = 0    # jobs/cleanoverrides.py dropped the case-and-punctuation-only names (17 Nov); a pull request may lower them (edit the number) but never raise them: a change of name or page belongs in the species row.
 
@@ -123,6 +138,8 @@ def override_errors(root, sp):
             if 'wiki' in n: wikis += 1
     if names > NAME_OVERRIDE_LIMIT: errs.append('place nodes with a name of their own: %d, over the limit of %d (#887 step 7): change the species row, or point the node at the right species (sp); a different concept (Decomposers, Soil microbes) is a group row of its own. Never create a species row only to hold a spelling or regional name (one species has one row; #1038).' % (names, NAME_OVERRIDE_LIMIT))
     if wikis > WIKI_OVERRIDE_LIMIT: errs.append('place nodes with a wiki page of their own: %d, over the limit of %d (#887 step 7): change the species row, or point the node at the right species (sp). Never create a species row only to hold a spelling or regional name (one species has one row; #1038).' % (wikis, WIKI_OVERRIDE_LIMIT))
+    eaten = len(obligate_eaten(root))
+    if eaten > OBLIGATE_EATEN_LIMIT: errs.append('%d eaten link(s) have an obligate scavenger as consumer, over the limit of %d (D6): such a link is scavenged (kind s); python3 jobs/diets_resolve.py fixes them' % (eaten, OBLIGATE_EATEN_LIMIT))
     return errs
 
 PAGE_SHARED_LIMIT = 0      # #1061 / docs/NODE-IDENTITY.md I3 and I4: counts today; a pull request may lower them (merge or retire rows) but never raise them. The add process refuses a row whose page another row or a place already holds, so these only go down.

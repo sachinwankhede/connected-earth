@@ -133,6 +133,7 @@ def rules(root):
         {'rule': 'P1', 'what': 'A place\'s id is its file name', 'where': 'add, update, delete place (lib/places.py); gate', 'broken': str(sum(1 for e in pe if '(P1' in e))},
         {'rule': 'P2', 'what': 'A place id is lowercase letters and digits and starts with a letter', 'where': 'add place (lib/places.py); gate', 'broken': str(sum(1 for e in pe if '(P2' in e))},
         {'rule': 'N6', 'what': 'A node picture entry exists only for a concept some place shows', 'where': 'gate (limit %d, can only go down)' % v.NODE_ORPHAN_LIMIT, 'broken': 'see audit'},
+        {'rule': 'D6', 'what': 'A link whose consumer is an obligate scavenger (a vulture) is scavenged, never eaten', 'where': 'add, update place (lib/places.py); gate (limit %d)' % v.OBLIGATE_EATEN_LIMIT, 'broken': str(len(v.obligate_eaten(root)))},
         {'rule': 'Q2', 'what': 'The validator never passes a run that checked nothing', 'where': 'build/validate.py; gate', 'broken': '0'},
         {'rule': 'P3', 'what': 'No two places are the same place (same name within 8 km, or within 5 km sharing a distinctive word)', 'where': 'add place (lib/places.py); gate (%d pairs held, can only go down)' % v.PLACE_DUPLICATE_LIMIT, 'broken': '%d pairs' % len(v.place_pairs(root))},
         {'rule': 'P4', 'what': 'A new place needs its article, outline, picture, enough species and a food web of at least %d nodes' % __import__('contracts').PLACE_MIN_NODES, 'where': 'add place (lib/places.py)', 'broken': 'at creation only'},

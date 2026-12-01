@@ -110,7 +110,17 @@ class Places:
         known = set(ids)
         for a, b in ((r[0], r[1]) for r in (p.get('raw') or []) if len(r) >= 2):
             if a not in known or b not in known: errs.append('link %s -> %s names a node the place does not have' % (a, b))
+        sp = {n.get('id'): n.get('sp') for n in nodes}
+        for r in (p.get('raw') or []):   # D6: an obligate scavenger only scavenges
+            if len(r) >= 2 and (len(r) < 3 or r[2] != 's') and contracts.obligate_scavenger(self._tax().get(sp.get(r[1]))):
+                errs.append('link %s -> %s: %s is an obligate scavenger, so the link is scavenged (kind s), not eaten (D6)' % (r[0], r[1], sp.get(r[1])))
         return errs
+
+    def _tax(self):
+        if not hasattr(self, '_taxo'):
+            try: self._taxo = json.load(open(os.path.join(self.root, 'data', 'species', 'taxonomy.json'), encoding='utf-8'))
+            except (OSError, ValueError): self._taxo = {}
+        return self._taxo
 
     # --- add
     def ensure(self, cand, gather, ledger=None, now=None, dry=False, override=False):

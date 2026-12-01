@@ -304,4 +304,23 @@ class SchemasAndCrossFileRules(unittest.TestCase):
             put(r, 'data/places/a.json', {'imgwiki': 'A'}); put(r, 'data/places/b.json', {'imgwiki': 'B'})
             self.assertEqual([x for x in check(r)[1] if 'imgwiki' in x], [])
 
+class ObligateScavenger(unittest.TestCase):
+    """D6: a link whose consumer is an obligate scavenger must be scavenged; the number of eaten ones may not grow past the limit."""
+    def tree(self, r, link):
+        sp = {'cathartes aura': {'latin': 'Cathartes aura', 'name': 'Turkey Vulture', 'tl': 3, 'wiki': 'Cathartes aura', 'desc': 'd', 'ic': 'x', 'sid': 'cathartes-aura', 'sk': 'taxon'},
+              'odocoileus virginianus': {'latin': 'Odocoileus virginianus', 'name': 'Deer', 'tl': 2, 'wiki': 'Odocoileus virginianus', 'desc': 'd', 'ic': 'x', 'sid': 'odocoileus-virginianus', 'sk': 'taxon'}}
+        put(r, 'data/species/species.json', sp)
+        put(r, 'data/species/taxonomy.json', {'cathartes-aura': {'family': 'Cathartidae', 'gname': 'Cathartes aura (Linnaeus, 1758)', 'class': 'Aves', 'order': 'Cathartiformes', 'kingdom': 'Animalia', 'phylum': 'Chordata', 'rank': 'SPECIES', 'key': 1, 'conf': 100, 'match': 'exact', 'src': 'gbif', 'at': '2026-12-01'}})
+        put(r, 'data/places/p.json', {'id': 'p', 'nodes': [{'id': 'deer', 'sp': 'odocoileus-virginianus'}, {'id': 'vul', 'sp': 'cathartes-aura'}], 'raw': [link]})
+    def errors(self, link, limit):
+        import validate_data
+        old = validate_data.OBLIGATE_EATEN_LIMIT; validate_data.OBLIGATE_EATEN_LIMIT = limit
+        try:
+            with tempfile.TemporaryDirectory() as r:
+                self.tree(r, link); return [e for e in check(r)[0] if 'D6' in e]
+        finally: validate_data.OBLIGATE_EATEN_LIMIT = old
+    def test_an_eaten_link_to_a_vulture_is_over_a_limit_of_zero(self): self.assertEqual(len(self.errors(['deer', 'vul'], 0)), 1)
+    def test_a_scavenged_link_is_fine(self): self.assertEqual(self.errors(['deer', 'vul', 's'], 0), [])
+    def test_the_limit_lets_todays_links_through(self): self.assertEqual(self.errors(['deer', 'vul'], 1), [])
+
 if __name__ == '__main__': unittest.main()
