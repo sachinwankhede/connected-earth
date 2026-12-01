@@ -18,6 +18,9 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 150
+    outputs:
+      total: ${{ steps.count.outputs.total }}
+      detail: ${{ steps.count.outputs.detail }}
     steps:
       - uses: actions/checkout@v5
         with: { ref: main }
@@ -34,6 +37,20 @@ jobs:
       - name: Row names (Wikipedia and Wikidata)
         if: steps.open.outputs.n == '0'
         run: python3 jobs/rowtitles.py --all --json data/audit/rowtitles.json | tee rowtitles.txt | head -3
+      - name: Count the open data problems (the status page's "fix first" list, #1214)
+        id: count
+        if: steps.open.outputs.n == '0'
+        run: |
+          python3 - > problems.txt <<'PY'
+          import sys; sys.path[:0] = ['build', 'lib']
+          import status_page as sp
+          ps = sp.payload('.')['fixfirst']['problems']
+          print(sum(p['count'] for p in ps))
+          for p in ps:
+              if p['count']: print('- %s: %d (for example %s). Fix: %s (%s)' % (p['what'], p['count'], p['example'], p['fix'], p['item']))
+          PY
+          echo "total=$(head -1 problems.txt)" >> "$GITHUB_OUTPUT"
+          { echo 'detail<<DETAIL_END'; tail -n +2 problems.txt; echo 'DETAIL_END'; } >> "$GITHUB_OUTPUT"
       - name: Commit and open the pull request
         if: steps.open.outputs.n == '0'
         env:
@@ -61,3 +78,34 @@ jobs:
           for r in $(gh api "repos/${GITHUB_REPOSITORY}/actions/runs?head_sha=${SHA}&event=pull_request" --jq '.workflow_runs[]|select(.conclusion=="action_required")|.id'); do
             if gh api -X POST "repos/${GITHUB_REPOSITORY}/actions/runs/${r}/approve" >/dev/null; then echo "approved run ${r}"; else echo "approving run ${r} was refused"; fi
           done
+  alert:
+    # The weekly drift check (#1214, owner 26 Nov: weekly; open an issue only when the count is above zero): one issue "Data audit: problems to fix", its body the current list, opened when the count is above zero, closed when it is back to zero.
+    needs: refresh
+    if: ${{ always() && needs.refresh.result == 'success' && needs.refresh.outputs.total != '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+      TOTAL: ${{ needs.refresh.outputs.total }}
+      DETAIL: ${{ needs.refresh.outputs.detail }}
+    steps:
+      - name: Open, update or close the issue
+        run: |
+          open=$(gh api "repos/$REPO/issues?state=open&labels=theme:data&per_page=100" --jq '[.[] | select(.title == "Data audit: problems to fix")][0].number // empty')
+          echo "total: $TOTAL"
+          if [ "$TOTAL" -gt 0 ]; then
+            body="The weekly data audit ($RUN_URL) found $TOTAL problems (the status page's fix-first list):
+
+          $DETAIL
+
+          This issue closes by itself when the count is back to zero."
+            if [ -n "$open" ]; then gh api -X PATCH "repos/$REPO/issues/$open" -f body="$body" >/dev/null
+            else gh api "repos/$REPO/issues" -f title="Data audit: problems to fix" -f 'labels[]=theme:data' -f 'labels[]=status:ready' -f body="$body" >/dev/null; fi
+          elif [ -n "$open" ]; then
+            gh api "repos/$REPO/issues/$open/comments" -f body="The weekly audit found no problems ($RUN_URL). Closing." >/dev/null
+            gh api -X PATCH "repos/$REPO/issues/$open" -f state=closed -f state_reason=completed >/dev/null
+          fi
