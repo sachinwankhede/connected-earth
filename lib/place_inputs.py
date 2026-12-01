@@ -5,12 +5,12 @@ One sidecar, `data/place_inputs.json`, keyed by place id, written only here (lik
   web    the food web as the place file holds it: `nodes` (hash of the sorted node id and species id pairs), `links` (hash of the sorted eating links), `n` and `l` (their counts), `at` (when it was stamped).
          stamp() is called by `build/species.py pack` at the end, so a place whose nodes or links changed without pack having run (a hand edit, a job that skipped it) no longer matches its record: check() fails.
   story  the research text the story and "why it matters" were written from: `research` (hash of research/<id>.md on the `research` branch), `at`, and `baseline` true when the hash is of the text as it was
-         when the record was made for an older story (jobs/stampstories.py), not of the text the model read. Written by jobs/promote_stories.py for new stories.
-A place with a story and no `story` record is a warning until every older story has its baseline, then an error (STORY_RECORD_IS_ERROR)."""
+         when the record was made for an older story (stamped once, 17 Nov), not of the text the model read. Written by jobs/promote_stories.py for new stories.
+A place with a story and no `story` record is an error once the count is above STORY_RECORD_LIMIT (a ratchet: the 342 older stories stay allowed, a new one without a record fails the gate, P6); under the limit it is a warning that the count can come down."""
 import datetime, hashlib, json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 FILE = ('data', 'place_inputs.json'); SKIP = ('links.json', 'order.json', 'species.json', 'bounds.json')
-STORY_RECORD_IS_ERROR = False
+STORY_RECORD_LIMIT = 342   # P6: places with a story and no record of the research text it came from. 342 today (1 Dec; the older stories predate the record and the research branch cannot be hashed here); a pull request may lower it (by stamping a place), never raise it. A new place made by jobs/addplace.py always has its record, so a new place without one fails the gate.
 
 
 def digest(obj):
@@ -89,7 +89,8 @@ class PlaceInputs:
         nostory = []
         for pid, e in places(self.root):
             if e.get('story') and not (self.recs.get(pid) or {}).get('story'): nostory.append(pid)
-        if nostory: (errs if STORY_RECORD_IS_ERROR else warns).append('%d place(s) have a story and no record of the research text it came from, first %s (jobs/stampstories.py)' % (len(nostory), ', '.join(nostory[:5])))
+        if len(nostory) > STORY_RECORD_LIMIT: errs.append('%d place(s) have a story and no record of the research text it came from, over the limit of %d (P6): add places through jobs/addplace.py, which records it. First: %s' % (len(nostory), STORY_RECORD_LIMIT, ', '.join(nostory[:5])))
+        elif nostory: warns.append('%d place(s) have a story and no record of the research text it came from (limit %d, P6), first %s' % (len(nostory), STORY_RECORD_LIMIT, ', '.join(nostory[:5])))
         return errs, warns
 
 

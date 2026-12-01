@@ -36,6 +36,16 @@ class T(unittest.TestCase):
         self.assertEqual(pi.PlaceInputs(r).check(), ([], [])); self.assertEqual(pi.text_hash('research text'), pi.text_hash(' research text\n'))
         self.assertTrue(pi.PlaceInputs(r).recs['p']['story']['baseline'])
 
+    def test_a_story_with_no_record_fails_once_over_the_limit(self):
+        # P6 (a ratchet): the older stories without a record stay allowed up to the limit; one more fails the gate, and stamping one brings the count down
+        r = tree({'p': place({'story': 'A story.'}), 'q': place({'story': 'Another.'})}); pi.stamp(r)
+        old = pi.STORY_RECORD_LIMIT
+        try:
+            pi.STORY_RECORD_LIMIT = 2; errs, warns = pi.PlaceInputs(r).check(); self.assertEqual(errs, []); self.assertEqual(len(warns), 1)
+            pi.STORY_RECORD_LIMIT = 1; errs, _ = pi.PlaceInputs(r).check(); self.assertEqual(len(errs), 1); self.assertIn('P6', errs[0]); self.assertIn('over the limit of 1', errs[0])
+            x = pi.PlaceInputs(r); x.set_story('p', 'text'); x.commit(); self.assertEqual(pi.PlaceInputs(r).check()[0], [])
+        finally: pi.STORY_RECORD_LIMIT = old
+
     def test_a_place_that_is_gone_leaves_no_record(self):
         r = tree({'p': place(), 'q': place()}); pi.stamp(r); os.remove(os.path.join(r, 'data', 'places', 'q.json')); pi.stamp(r); self.assertEqual(sorted(pi.PlaceInputs(r).recs), ['p'])
 
