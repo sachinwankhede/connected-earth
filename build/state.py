@@ -1,15 +1,12 @@
 #!/usr/bin/env python3
-"""state.py: build a batch of state parks for one US state, start to finish.
+"""state.py: the park list of one US state, as candidates for the place writer (docs/ADD-PLACE.md). It creates nothing.
 
-  python3 build/state.py IL --top 25              seed + draft + generate + add to the pilot + checks + report
-  python3 build/state.py IL --top 25 --scratch    same, but only in a scratch folder (nothing added to the repo)
-  python3 build/state.py IL --report              just re-run the promotion check for that state's places
+  python3 build/state.py IL --top 25 [--out candidates.json]    the largest state parks of Illinois that are not already places, as a JSON list for data-addplaces
 
-Steps (each one resumes where it stopped): 1 seed the park list from PAD-US (largest state parks first), 2 species near each
-park (GBIF) and who eats whom (GloBI), 3 common names, 4 generate the places, 5 add to data/places as pilot places (stage pilot), 6 shared species
-table, 7 outlines, 8 promotion check. Photos and Wikipedia lines come from jobs/fetch_all.sh (slow, run separately).
-Promotion to main is a separate step: python3 build/promote.py --local (or ids)."""
-import json, os, re, subprocess, sys, urllib.parse, urllib.request
+Reads PAD-US (largest state parks first, clubs and federal refuges dropped, near-duplicates dropped) and removes every park the place writer would call an existing place or a duplicate
+(lib/places.py identify), so the list is parks that can be new. Adding them is jobs/addplace.py (workflow data-addplaces: its `state` and `top` inputs call this). Until 1 Dec 2026 this file also
+built and wrote the places itself (workflows data-state and data-states); that path had no identity check, no required picture, outline, article or story, and is gone."""
+import json, os, re, sys, urllib.parse, urllib.request
 import os as _os, sys as _sys; _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), 'lib')); import fetch   # every download goes through the allowed-sources guard (lib/fetch.py)
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'build')); sys.path.insert(0, os.path.join(ROOT, 'jobs'))
@@ -17,9 +14,15 @@ B = "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Fee_Manag
 STATES = dict(AL='Alabama', AK='Alaska', AZ='Arizona', AR='Arkansas', CA='California', CO='Colorado', CT='Connecticut', DE='Delaware', FL='Florida', GA='Georgia', HI='Hawaii', ID='Idaho', IL='Illinois', IN='Indiana', IA='Iowa', KS='Kansas', KY='Kentucky', LA='Louisiana', ME='Maine', MD='Maryland', MA='Massachusetts', MI='Michigan', MN='Minnesota', MS='Mississippi', MO='Missouri', MT='Montana', NE='Nebraska', NV='Nevada', NH='New Hampshire', NJ='New Jersey', NM='New Mexico', NY='New York', NC='North Carolina', ND='North Dakota', OH='Ohio', OK='Oklahoma', OR='Oregon', PA='Pennsylvania', RI='Rhode Island', SC='South Carolina', SD='South Dakota', TN='Tennessee', TX='Texas', UT='Utah', VT='Vermont', VA='Virginia', WA='Washington', WV='West Virginia', WI='Wisconsin', WY='Wyoming')
 
 def get(p):
+    """One PAD-US query. An answer with an `error` (the service limits calls per minute: 429, 'Retry after 60 sec') is waited out and asked again, never read as an empty list."""
+    import time
+    err = RuntimeError('PAD-US gave no answer')
     for t in range(5):
-        try: return json.load(fetch.urlopen(B + '?' + urllib.parse.urlencode(dict(p, f='json')), timeout=180))
-        except Exception as e: err = e
+        try:
+            j = json.load(fetch.urlopen(B + '?' + urllib.parse.urlencode(dict(p, f='json')), timeout=180))
+            if not (isinstance(j, dict) and 'error' in j): return j
+            err = RuntimeError('PAD-US error: %s' % str(j['error'])[:200]); time.sleep(65)
+        except Exception as e: err = e; time.sleep(5)
     raise err
 
 def slug(name): return re.sub(r'[^a-z0-9]', '', re.sub(r' (State )?(Park|Recreation Area|Historic Site|Natural Area)$', '', name, flags=re.I).lower())[:16]
@@ -37,6 +40,7 @@ def seed(st, top):
             a = f['attributes']; r = rows.setdefault(a['Unit_Nm'], dict(acres=0, mgr=a['Mang_Name'])); r['acres'] += a['GIS_Acres'] or 0
         if not d.get('exceededTransferLimit'): break
         off += 1000
+    if not rows: raise RuntimeError('PAD-US lists no state parks for %s' % st)   # an empty state is a failed query here, not a state with no parks
     NOT_PARKS = re.compile(r'golf|country club|tennis|racquet|wildlife refuge|\bNWR\b|cemetery|speedway|fairground', re.I)   # PAD-US lists some clubs and federal refuges as state parks
     for n in [n for n in rows if NOT_PARKS.search(n)]: print('skipped (not a state park):', n); del rows[n]
     names = sorted(rows, key=lambda n: -rows[n]['acres'])[:top + 6]      # a few extra: duplicates are dropped below, then the list is cut to `top`
@@ -56,49 +60,23 @@ def seed(st, top):
     for a, b in dropped: print('dropped duplicate', a, '(same place as %s)' % b)
     return kept[:top]
 
-def run(cmd, env):
-    print('$', ' '.join(cmd), flush=True)
-    r = subprocess.run(cmd, cwd=ROOT, env=dict(os.environ, **env))
-    if r.returncode: sys.exit('step failed: ' + ' '.join(cmd))
+def candidates(st, top, root=ROOT):
+    """The `top` largest parks of state `st` that the place writer would not refuse as existing or duplicate, as addplace candidates {name, state, lat, lon, kind, radius}."""
+    sys.path.insert(0, os.path.join(root, 'lib')); import places
+    w = places.Places(root); out = []
+    for p in seed(st, top * 3):   # an existing park is taken out below, so look further down the list than `top`
+        c = dict(name=p['name'], state=st, lat=p['lat'], lon=p['lon'], kind=p['kind'], radius=p['radius'])
+        ident = w.identify(c, False)
+        if ident['status'] != 'new': print('skipped (%s): %s' % (ident['status'], p['name'])); continue
+        out.append(c)
+        if len(out) >= top: break
+    return out
 
-if __name__ == '__main__':
-    a = sys.argv[1:]; st = a[0].upper(); top = int(a[a.index('--top') + 1]) if '--top' in a else 25
-    if st not in STATES: sys.exit('unknown state ' + st)
-    scratch = '--scratch' in a
-    work = os.path.join(ROOT, 'jobs', 'work', st) if not scratch else os.path.join(os.environ.get('SCRATCH', '/tmp'), 'state_' + st)
-    os.makedirs(work, exist_ok=True); env = {'WORK': work}
-    if '--report' not in a:
-        pp = os.path.join(work, 'parks.json')
-        if not os.path.exists(pp):
-            ps = seed(st, top); json.dump([{k: v for k, v in p.items() if v is not None} for p in ps], open(pp, 'w'), indent=1); print(len(ps), 'parks seeded')
-        run(['python3', 'jobs/draft.py', 'all'], env)
-        run(['python3', 'jobs/autogen.py'], env)                       # first pass (Latin names where no common name yet)
-        run(['python3', 'jobs/names.py', '--from-data', os.path.join(work, 'out')], env)
-        run(['python3', 'jobs/autogen.py'], env)                       # second pass with common names
-        outs = [f for f in os.listdir(os.path.join(work, 'out')) if f.endswith('.json')]
-        print(len(outs), 'places generated in', work)
-        if scratch: sys.exit(0)
-        import journeydata; NEW = journeydata.order_is_new(ROOT); newids = []
-        PO = os.path.join(ROOT, 'data', 'journeys', 'pilot-order.json'); order = [] if NEW else json.load(open(PO))
-        for f in sorted(outs):
-            e = json.load(open(os.path.join(work, 'out', f))); e['park'] = True; e['level'] = 'local'
-            old = os.path.join(ROOT, 'data', 'places', f)
-            if os.path.exists(old) and json.load(open(old)).get('stage') != 'pilot': continue   # already on the main app: never overwrite
-            e['stage'] = 'pilot'
-            json.dump(e, open(old, 'w'), ensure_ascii=False)
-            if e['id'] not in order: order.append(e['id'])
-            newids.append(e['id'])
-        if NEW: print('order file:', journeydata.add_segment(ROOT, newids, 'state-' + st))   # a new file in data/order/: never an existing one
-        else: json.dump(order, open(PO, 'w'))
-        run(['python3', 'jobs/wikinames.py', st], {})                   # real Wikipedia names and source links (needs the web)
-        run(['python3', 'build/species.py', 'pack'], {})
-        run(['python3', 'jobs/bounds.py'], {})
-    import promote_check as pc, species
-    ids = [f[:-5] for f in os.listdir(os.path.join(ROOT, 'data', 'places')) if f.startswith(st.lower()) and f.endswith('.json')]
-    ids = [i for i in ids if json.load(open(os.path.join(ROOT, 'data', 'places', i + '.json'))).get('stage') == 'pilot']
-    ok = 0; held = []
-    for i in sorted(ids):
-        r = pc.check(species.load(os.path.join(ROOT, 'data', 'places', i + '.json')))
-        if r['pass_']: ok += 1
-        else: held.append((r['name'], r['why']))
-    print('%d places for %s: %d pass the promotion floors; %d held: %s' % (len(ids), st, ok, len(held), held))
+def main(argv):
+    if not argv or argv[0].upper() not in STATES: sys.exit('usage: state.py <two-letter state> [--top N] [--out file]; unknown state %r' % (argv[0] if argv else ''))
+    st = argv[0].upper(); top = int(argv[argv.index('--top') + 1]) if '--top' in argv else 25
+    cs = candidates(st, top)
+    if '--out' in argv: json.dump(cs, open(argv[argv.index('--out') + 1], 'w'), ensure_ascii=False)
+    print('%d candidate parks for %s' % (len(cs), st)); return 0 if cs else 1
+
+if __name__ == '__main__': sys.exit(main(sys.argv[1:]))

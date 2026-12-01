@@ -1,0 +1,25 @@
+name: readonly-statecandidates
+# Read only (CLAUDE.md "Read-only workflows"): lists the largest state parks of a state that are not places yet, as the JSON that data-addplaces takes in its `candidates` input.
+# It adds nothing and writes nothing: build/state.py reads PAD-US and the place files and prints. Copy the JSON line from the run summary into data-addplaces (a live run adds at most 25).
+on:
+  workflow_dispatch:
+    inputs:
+      state: { description: "Two-letter state code", required: true }
+      top: { description: "How many parks", default: "25" }
+permissions:
+  contents: read
+concurrency: readonly-statecandidates
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - name: List the candidates
+        env:
+          STATE: ${{ github.event.inputs.state }}
+          TOP: ${{ github.event.inputs.top || '25' }}
+        run: |
+          python3 build/state.py "$STATE" --top "$TOP" --out /tmp/candidates.json | tee /tmp/state.log
+          { echo "### Candidates for $STATE"; echo; echo 'Paste this into data-addplaces (candidates):'; echo; echo '```'; cat /tmp/candidates.json; echo; echo '```'; echo; echo '```'; cat /tmp/state.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
