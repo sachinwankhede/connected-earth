@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the location, reservoir size, bird species count, and the role of the Audubon Society.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Chatfield State Park is located in Douglas and Jefferson counties of Colorado, United States. The park centers on Chatfield Reservoir, which has a 1,423 acre surface area lake. Over three hundred bird species and a variety of mammals roam the park.",
+ "matters": "The park hosts over three hundred bird species, both migrant and resident, that frequent the area. The Audubon Society of Greater Denver operates a nature education center here with an emphasis on children and families.",
+ "id": "cochatfield",
+ "name": "Chatfield State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2087,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2133,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2087
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-01T18:11:45+00:00"
+}

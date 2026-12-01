@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-431 accepted by the checks, 22 rejected. Nothing here is in a place file yet. Read one page at a time:
+454 accepted by the checks, 24 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to Gulf State Park
 - [REVIEW-02.md](REVIEW-02.md): Joe Wheeler State Park to De Gray State Park
@@ -16,19 +16,21 @@
 - [REVIEW-12.md](REVIEW-12.md): Chattahoochee Bend State Park to Providence Canyon Outdoor Recreation Area
 - [REVIEW-13.md](REVIEW-13.md): Reed Bingham State Park to Mauna Kea State Recreation Area
 - [REVIEW-14.md](REVIEW-14.md): Nā Pali Coast State Park to Honey Creek State Park
-- [REVIEW-15.md](REVIEW-15.md): Lake Ahquabi State Park to Current River State Park
-- [REVIEW-16.md](REVIEW-16.md): Edward "ted" and Pat Jones-confluence Point State Park to Urban St. Louis
-- [REVIEW-17.md](REVIEW-17.md): Agate Fossil Beds National Monument to Delaware Water Gap National Recreation Area
-- [REVIEW-18.md](REVIEW-18.md): Devils Tower National Monument to Lake Roosevelt National Recreation Area
-- [REVIEW-19.md](REVIEW-19.md): Lava Beds National Monument to Wupatki National Monument
-- [REVIEW-20.md](REVIEW-20.md): Cocos Island National Park to Ogasawara Islands
-- [REVIEW-21.md](REVIEW-21.md): El Pinacate and Gran Desierto de Altar Biosphere Reserve to Whale Sanctuary of El Vizcaíno
-- [REVIEW-22.md](REVIEW-22.md): Western Caucasus to Ulu Temburong National Park
-- [REVIEW-23.md](REVIEW-23.md): Pirin National Park to Falkland Islands: Saunders Island and surrounding sea
-- [REVIEW-24.md](REVIEW-24.md): Colo-i-Suva Forest Reserve to The Burren
-- [REVIEW-25.md](REVIEW-25.md): Hula Valley (Hula Nature Reserve and Agamon Hula) to Curonian Spit
-- [REVIEW-26.md](REVIEW-26.md): Müllerthal and Upper Sûre forests to Nyungwe Forest National Park
-- [REVIEW-27.md](REVIEW-27.md): Farasan Islands Marine Reserve to Nino Konis Santana National Park
-- [REVIEW-28.md](REVIEW-28.md): Fazao-Malfakassa National Park to Cape Cod National Seashore
-- [REVIEW-29.md](REVIEW-29.md): Pascagoula River to South Luangwa National Park
-- [REVIEW-rejected.md](REVIEW-rejected.md): 22 drafts the checks refused
+- [REVIEW-15.md](REVIEW-15.md): Lake Ahquabi State Park to Eagle Island State Park
+- [REVIEW-16.md](REVIEW-16.md): Farragut State Park to Adeline Jay Geo-Karis Illinois Beach State Park
+- [REVIEW-17.md](REVIEW-17.md): Buffalo Rock State Park to Hawn State Park
+- [REVIEW-18.md](REVIEW-18.md): Knob Noster State Park to Cape Lookout National Seashore
+- [REVIEW-19.md](REVIEW-19.md): Cedar Breaks National Monument to Fredericksburg and Spot. National Military Park
+- [REVIEW-20.md](REVIEW-20.md): Gateway National Recreation Area to Point Reyes National Seashore
+- [REVIEW-21.md](REVIEW-21.md): Saint Croix National Scenic Riverway to Swiss Alps Jungfrau-Aletsch
+- [REVIEW-22.md](REVIEW-22.md): Laponian Area to Central Sikhote-Alin
+- [REVIEW-23.md](REVIEW-23.md): Socotra Archipelago to Karavasta Lagoon (Divjaka-Karavasta National Park)
+- [REVIEW-24.md](REVIEW-24.md): Khosrov Forest State Reserve to Sumava National Park
+- [REVIEW-25.md](REVIEW-25.md): Lake Abbe to Northeast Greenland National Park
+- [REVIEW-26.md](REVIEW-26.md): Mount Nimba Strict Nature Reserve to Sharr Mountains National Park
+- [REVIEW-27.md](REVIEW-27.md): Bubiyan Island and Kuwait Bay to Cross River National Park
+- [REVIEW-28.md](REVIEW-28.md): Ras al Jinz Turtle Reserve and Arabian Sea coast to Marovo Lagoon
+- [REVIEW-29.md](REVIEW-29.md): Lag Badana National Park (Bush-Bush) to Cabo Polonio National Park
+- [REVIEW-30.md](REVIEW-30.md): Mobile-Tensaw River Delta to Narragansett Bay and Block Island
+- [REVIEW-31.md](REVIEW-31.md): Green Mountain National Forest to South Luangwa National Park
+- [REVIEW-rejected.md](REVIEW-rejected.md): 24 drafts the checks refused

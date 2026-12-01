@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the Wikipedia source text regarding the park's location, history, management, and fish species.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Elkhead State Park is located in Moffat and Routt counties in northwest Colorado, near Craig. Constructed in 1974, the park surrounds and includes the 900 surface acre Elkhead Reservoir, which dams Elkhead Creek draining the Elkhead Mountains to the north.",
+ "matters": "The park is managed as a complex out of the Yampa River State Park office and is stocked with primarily warmwater fish species, including largemouth bass, black crappie, and bluegill.",
+ "id": "coelkhead",
+ "name": "Elkhead State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1436,
+  "candidatesTokenCount": 52,
+  "totalTokenCount": 1488,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1436
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-01T18:15:16+00:00"
+}

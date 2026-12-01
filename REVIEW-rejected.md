@@ -78,6 +78,18 @@ Story: Waimea Canyon State Park encompasses 1,866 acres on the western side of K
 
 Why: The canyon provides a wilderness area with numerous hiking trails and was formed by the erosion of the Waimea River alongside the catastrophic collapse of the volcano that created Kauai.
 
+## Glade Creek State Park (`idgladecreek`) - story has 74 characters (the place check needs 120 to 620)
+
+Story: Glade Creek State Park is a lakes and wetlands area located in Idaho, USA.
+
+Why: The park provides a habitat for various recorded species including the red fox, American robin, and scrub pine.
+
+## Lake Walcott State Park (`idlakewalcott`) - matters has 68 characters (the place check needs 80 to 520)
+
+Story: Lake Walcott State Park covers 65 acres on the western shore of Lake Walcott in Idaho, United States. It is a public recreation area located near the Minidoka Dam east of Acequia. The state park encompasses an impoundment of the Snake River.
+
+Why: The Minidoka National Wildlife Refuge adjoins the park and the lake.
+
 ## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`) - story has 70 words (limit 60)
 
 Story: Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in southernmost Haida Gwaii, 130 kilometres off the mainland of British Columbia, Canada. It protects an archipelago of 138 islands, with close to 90% of the land being forested. The area ranges from deep fjords to rugged mountains and is cooperatively managed by the Council of the Haida Nation and the Government of Canada.

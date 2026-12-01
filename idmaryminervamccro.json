@@ -1,0 +1,21 @@
+{
+ "story": "Mary Minerva McCroskey State Park covers 5,300 acres in northern Idaho. It occupies the rocky slopes of Skyline Ridge on Mineral Mountain, stretching along a ridge in Latah and Benewah Counties.",
+ "matters": "The park provides excellent habitat for an assortment of wildlife, including deer, moose, and black bears. It sits in a transitional zone between the Palouse prairie and the Rocky Mountains.",
+ "id": "idmaryminervamccro",
+ "name": "Mary Minerva McCroskey State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-2",
+ "tokens": {
+  "promptTokenCount": 2209,
+  "candidatesTokenCount": 90,
+  "totalTokenCount": 2299,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2209
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-01T17:49:13+00:00"
+}

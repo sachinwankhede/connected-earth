@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate to the source material and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Cherry Creek State Park is located in Colorado, United States. It consists of a natural prairie and wetland environment with an 880-acre reservoir at its center.",
+ "matters": "More than 40 mammal species roam through the park, including white-tailed deer and coyote.",
+ "id": "cocherrycreek",
+ "name": "Cherry Creek State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1576,
+  "candidatesTokenCount": 41,
+  "totalTokenCount": 1617,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1576
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-01T18:12:11+00:00"
+}

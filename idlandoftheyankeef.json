@@ -1,0 +1,21 @@
+{
+ "story": "Land of the Yankee Fork State Park is a history-oriented public recreation area covering 521 acres in Custer County, Idaho, United States. Created in 1990, the park interprets Idaho's frontier mining history and includes the ghost towns Bayhorse, Bonanza, and Custer.",
+ "matters": "The park is operated by the Idaho Department of Parks and Recreation in cooperation with the United States Forest Service.",
+ "id": "idlandoftheyankeef",
+ "name": "Land of the Yankee Fork State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-2",
+ "tokens": {
+  "promptTokenCount": 1488,
+  "candidatesTokenCount": 100,
+  "totalTokenCount": 1588,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1488
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-01T17:48:41+00:00"
+}

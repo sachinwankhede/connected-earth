@@ -1,0 +1,21 @@
+{
+ "story": "Dworshak State Park is a public recreation area covering 850 acres along the western shore of Dworshak Reservoir in Idaho, United States. The park comprises three units and provides opportunities for boating, fishing, camping, swimming, water-skiing, and hiking.",
+ "matters": "Animals that inhabit this state park include deer, kokanee, osprey, black crappie, bass, trout, and bald eagles.",
+ "id": "iddworshak",
+ "name": "Dworshak State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-2",
+ "tokens": {
+  "promptTokenCount": 1456,
+  "candidatesTokenCount": 94,
+  "totalTokenCount": 1550,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1456
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-01T17:46:35+00:00"
+}

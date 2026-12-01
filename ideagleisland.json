@@ -1,0 +1,21 @@
+{
+ "story": "Eagle Island State Park is a public recreation area located in Idaho, USA. It covers 545 acres and is bordered by the north and south channels of the Boise River.",
+ "matters": "The park provides a natural public recreation area featuring lakes and wetlands on the outskirts of the city of Eagle.",
+ "id": "ideagleisland",
+ "name": "Eagle Island State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-2",
+ "tokens": {
+  "promptTokenCount": 1574,
+  "candidatesTokenCount": 67,
+  "totalTokenCount": 1641,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1574
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-01T17:46:51+00:00"
+}

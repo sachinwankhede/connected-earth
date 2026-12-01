@@ -1,0 +1,21 @@
+{
+ "story": "Pikes Peak State Park is a forest in Iowa, United States, covering nearly a thousand acres in Clayton County. It features a 500-foot bluff overlooking the Upper Mississippi River opposite the confluence of the Wisconsin River.",
+ "matters": "It is part of a larger complex of parks, reserves, and refuges which will be connected by the Northeast Iowa Legacy Trail System.",
+ "id": "iapikespeak",
+ "name": "Pikes Peak State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-2",
+ "tokens": {
+  "promptTokenCount": 1705,
+  "candidatesTokenCount": 83,
+  "totalTokenCount": 1788,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1705
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-01T17:45:16+00:00"
+}

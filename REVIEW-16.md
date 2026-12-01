@@ -1,92 +1,92 @@
 # REVIEW-16.md
 
-## Edward "ted" and Pat Jones-confluence Point State Park (`moedwardtedandp`)
+## Farragut State Park (`idfarragut`)
 
-**Story** (15 words): Edward "ted" and Pat Jones-confluence Point State Park is a forest located in Missouri, USA.
+**Story** (39 words): Farragut State Park is a public recreation area in northern Idaho at the southern tip of Lake Pend Oreille in the Coeur d'Alene Mountains. The 4,000-acre state park was formerly the Farragut Naval Training Station during World War II.
 
-**Why it matters** (28 words): The park is in Missouri, USA, where state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+**Why it matters** (20 words): The residential animals of this state park include bass, trout, white-tailed deer, moose, elk, mountain goat, cougar, and black bear.
 
-## Elephant Rocks State Park (`moelephantrocks`)
+## Hells Gate State Park (`idhellsgate`)
 
-**Story** (46 words): Elephant Rocks State Park is a geologic reserve in the Saint Francois Mountains in the U.S. state of Missouri. It features large granite boulders formed 1.4 billion years ago that resemble a train of pink circus elephants. The land was donated to the state in 1967.
+**Story** (44 words): Hells Gate State Park is located in Idaho, USA, on the southern edge of Lewiston at the Snake River's downstream entrance to Hells Canyon. Covering 960 acres, it sits at the lowest elevation of any Idaho state park at 733 feet above sea level.
 
-**Why it matters** (24 words): The park preserves a unique outcropping of Precambrian granite and includes an abandoned quarry. It is managed by the Missouri Department of Natural Resources.
+**Why it matters** (36 words): The public recreation area was created by the U.S. Army Corps of Engineers to mitigate the construction of the Lower Granite Dam, and the Idaho Department of Parks and Recreation began leasing the site in 1973.
 
-## Finger Lakes State Park (`mofingerlakes`)
+## Henrys Lake State Park (`idhenryslake`)
 
-**Story** (59 words): Finger Lakes State Park is an unusual public recreation area in Boone County near the city of Columbia, Missouri, because the site was reclaimed after having been strip mined for coal. It consists of 1,138 acres and is adjacent to the Rocky Fork Lakes Conservation Area. The park features many hills and gullies crossed by trails for off-road vehicles.
+**Story** (36 words): Henrys Lake State Park is a public recreation area located on the south shore of Henrys Lake in Fremont County, Idaho, U.S. Occupying 585 acres, the park is home to moose, swans, pelicans, and cutthroat trout.
 
-**Why it matters** (31 words): The park is one of two state parks in Missouri used for off-road vehicles. Its history is connected to mining, and it demonstrates the conversion of strip-mined land to recreational use.
+**Why it matters** (21 words): The park provides a natural habitat for various wildlife including moose, pronghorn, swans, pelicans, waterfowl, sandhill cranes, cutthroat trout, and cutbow.
 
-## Grand Gulf State Park (`mograndgulf`)
+## Heyburn State Park (`idheyburn`)
 
-**Story** (11 words): Grand Gulf State Park is a forest located in Missouri, USA.
+**Story** (54 words): Heyburn State Park in Idaho, USA, was founded in 1908 and is the oldest state or provincial park in the Pacific Northwest. It covers 5,744 acres of land and 2,332 acres of water on three lakes: Benewah, Chatcolet, and Hidden. Ponderosa pines, some over 400 years old, grow on mountain sides overlooking grassy hills.
 
-**Why it matters** (12 words): The park is part of the state parks system of Missouri, USA.
+**Why it matters** (29 words): The park is home to a variety of habitats, including marshy lake margins and wooded mountains. It connects to the larger Lake Coeur d'Alene and the Saint Joe River.
 
-## Ha Ha Tonka State Park (`mohahatonka`)
+## Land of the Yankee Fork State Park (`idlandoftheyankeef`)
 
-**Story** (28 words): Ha Ha Tonka State Park is located in Missouri, USA. It features the ruins of an early 20th-century stone mansion modeled after European castles of the 16th century.
+**Story** (41 words): Land of the Yankee Fork State Park is a history-oriented public recreation area covering 521 acres in Custer County, Idaho, United States. Created in 1990, the park interprets Idaho's frontier mining history and includes the ghost towns Bayhorse, Bonanza, and Custer.
 
-**Why it matters** (25 words): The park features caves, sinkholes, and bluffs overlooking the lake, serving as a prominent example of karst topography shaped by the dissolution of soluble bedrock.
+**Why it matters** (20 words): The park is operated by the Idaho Department of Parks and Recreation in cooperation with the United States Forest Service.
 
-## Harry S Truman State Park (`moharrystruman`)
+## Lucky Peak State Park (`idluckypeak`)
 
-**Story** (26 words): Harry S Truman State Park occupies 1,440 acres on a peninsula on Truman Lake in Missouri, USA. The park is a public recreation area near Warsaw.
+**Story** (44 words): Lucky Peak State Park is a public recreation area covering a total of 240 acres in Ada County, Idaho, near Boise. Created in 1956, the park features units with a sandy beach, boat ramps, and picnicking along Lucky Peak Lake and the Boise River.
 
-**Why it matters** (9 words): Truman Lake is an impoundment of the Osage River.
+**Why it matters** (17 words): The park provides a public recreation area and is home to the Lucky Peak Dam Zeolite Occurrence.
 
-## Hawn State Park (`mohawn`)
+## Mary Minerva McCroskey State Park (`idmaryminervamccro`)
 
-**Story** (43 words): Hawn State Park is a forest located in Missouri, USA. The nearly 5,000 acres include three state-designated natural areas: Pickle Creek, LaMotte Sandstone Barrens, and Botkins Pine Woods. The first 1500 acres were willed to the state in 1952 by Helen Coffer Hawn.
+**Story** (31 words): Mary Minerva McCroskey State Park covers 5,300 acres in northern Idaho. It occupies the rocky slopes of Skyline Ridge on Mineral Mountain, stretching along a ridge in Latah and Benewah Counties.
 
-**Why it matters** (25 words): The park includes three state-designated natural areas: Pickle Creek, LaMotte Sandstone Barrens, and Botkins Pine Woods. Orchid Valley is also considered part of the park.
+**Why it matters** (30 words): The park provides excellent habitat for an assortment of wildlife, including deer, moose, and black bears. It sits in a transitional zone between the Palouse prairie and the Rocky Mountains.
 
-## Knob Noster State Park (`moknobnoster`)
+## Massacre Rocks State Park (`idmassacrerocks`)
 
-**Story** (44 words): Pin Oak Slough Natural Area is a four-acre section of Knob Noster State Park in Missouri, United States. It is a wet-mesic forest and shrub swamp located in a former oxbow slough of Clearfork Creek. Water pools there during spring to form vernal pools.
+**Story** (38 words): Massacre Rocks State Park is located along the Snake River and Rock Creek in Idaho, United States. The park features boulders deposited approximately 14,500 years ago during the Bonneville Flood. It is home to wildlife including the coyote.
 
-**Why it matters** (25 words): The area shelters the rare pale green orchid. Trees growing in the natural area include pin oak, swamp white oak, bur oak, and silver maple.
+**Why it matters** (19 words): The park provides a habitat for residential mammals and various birds, and features remnants of the original Oregon Trail.
 
-## Lake of The Ozarks State Park (`molakeoftheozarks`)
+## Old Mission State Park (`idoldmission`)
 
-**Story** (33 words): Lake of The Ozarks State Park is a forest located in Missouri, USA. It is part of the system administered by the Division of State Parks of the Missouri Department of Natural Resources.
+**Story** (49 words): Old Mission State Park is located in Idaho, USA, in the western United States. Built in 1850 through 1853, the park preserves the Mission of the Sacred Heart, which is the oldest standing building in Idaho. The surrounding property contains two cemeteries, a nature trail, and a visitors center.
 
-**Why it matters** (20 words): The park belongs to the state parks system of Missouri, which includes a total of 93 parks and historic sites.
+**Why it matters** (28 words): The park preserves a National Historic Landmark in Idaho. The surrounding property features a nature trail that connects visitors to the heritage and natural setting of the area.
 
-## Lewis and Clark State Park (`molewisandclark`)
+## Ponderosa State Park (`idponderosa`)
 
-**Story** (12 words): Lewis and Clark State Park is a forest located in Missouri, USA.
+**Story** (31 words): Ponderosa State Park is a public recreation area occupying a peninsula in Payette Lake in Idaho, United States. The park covers 1,515 acres and includes a second unit called North Beach.
 
-**Why it matters** (27 words): In the U.S. state of Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+**Why it matters** (20 words): The park provides a home for wildlife watching and is also the location of the University of Idaho Field Campus.
 
-## Long Branch State Park (`molongbranch`)
+## Round Lake State Park (`idroundlake`)
 
-**Story** (53 words): Long Branch State Park occupies 1,828 acres adjacent to the Long Branch Reservoir in Macon County, Missouri. Created in 1983, the public recreation area consists of three units located some two miles west of Macon. The large public acreage surrounding the lake provides opportunities for viewing white-tailed deer, wild turkey, and migratory waterfowl.
+**Story** (37 words): Round Lake State Park covers 142 acres in Idaho, USA, surrounding a 55-acre lake formed from glacial activity in the Pleistocene. The park is home to black bear, moose, grizzly bear, waterfowl, beaver, various songbirds, and deer.
 
-**Why it matters** (19 words): The park provides opportunities for viewing white-tailed deer, wild turkey, and migratory waterfowl in the U.S. state of Missouri.
+**Why it matters** (20 words): This state park provides a home for wildlife such as black bear, moose, grizzly bear, waterfowl, beaver, songbirds, and deer.
 
-## Morris State Park (`momorris`)
+## Thousand Springs State Park (`idthousandsprings`)
 
-**Story** (29 words): Morris State Park is a public recreation area consisting of 161 acres in Dunklin County, Missouri. It was donated to the state in 1999 by businessman Jim D. Morris.
+**Story** (47 words): Thousand Springs State Park is in Idaho, USA, and consists of multiple units created in 2005. It features lakes and wetlands, including Billingsley Creek, Malad Gorge, Niagara Springs, and Ritter Island. The Earl M. Hardy Box Canyon Springs Nature Preserve contains the eleventh-largest spring in North America.
 
-**Why it matters** (19 words): The state park preserves a section of Crowley's Ridge, a unique geologic feature of southeast Missouri and northeast Arkansas.
+**Why it matters** (32 words): The park includes a nature preservation area and units that protect local habitats. Rock pigeons, red-tailed hawks, and golden eagles nest in Malad Gorge, while yellow-bellied marmots live on the canyon floor.
 
-## Ozark Forest and Streams (`ozarks`)
+## Three Island Crossing State Park (`idthreeislandcross`)
 
-**Story** (54 words): The Ozark National Scenic Riverways covers 80,000 acres in the Ozarks of southern Missouri in the U.S. Created by an Act of Congress in 1964 and formally dedicated in 1971, the park protects the Current and Jacks Fork rivers. It is home to many caves, resident feral horses, and abundant animal and plant species.
+**Story** (43 words): Three Island Crossing State Park is located in Glenns Ferry, Idaho, United States, and interprets a ford of the Snake River on the Oregon Trail. Opened as a state park in 1971, the area features camping, cabins, disk golf, and a visitors center.
 
-**Why it matters** (34 words): The park protects the Current and Jacks Fork rivers and contains the United States' largest concentration of first magnitude springs in dolomite rock. It provides a protected habitat for abundant animal and plant species.
+**Why it matters** (15 words): Residential animals of this state park feature deer, waterfowl, fox, swans, songbirds, pelicans, and eagles.
 
-## Missouri Tallgrass Prairie (`prairie`)
+## Winchester Lake State Park (`idwinchesterlake`)
 
-**Story** (25 words): Missouri Tallgrass Prairie is located in Missouri, USA, at coordinates 37.5, -94.6. This grassland supports species such as bluestem, bison, deer, and the greater prairie-chicken.
+**Story** (48 words): Winchester Lake State Park covers 418 acres on the southern edge of Winchester in Lewis County, Idaho, United States. The state park surrounds 104-acre Winchester Lake at the base of the Craig Mountains. Common wildlife includes white-tailed deer, Canada geese, muskrats, bald eagles, Columbian ground squirrels, and raccoons.
 
-**Why it matters** (25 words): The tallgrass prairie ecosystem is home to diverse species like milkweed, voles, and badgers. Very little of the original tallgrass prairie remains across North America.
+**Why it matters** (26 words): The park provides a natural habitat where animals such as white-tailed deer, Canada geese, muskrats, bald eagles, Columbian ground squirrels, and raccoons live near Winchester Lake.
 
-## Urban St. Louis (`stlurban`)
+## Adeline Jay Geo-Karis Illinois Beach State Park (`iladelinejaygeokar`)
 
-**Story** (58 words): Urban St. Louis is located in Missouri, USA, with coordinates 38.63, -90.25. It is home to Forest Park, a public park in western St. Louis covering 1,326 acres that opened in 1876. The park features meadows, trees, ponds, lakes, and freshwater streams, and has restored prairie and wetlands areas that attract a greater variety of birds and wildlife.
+**Story** (41 words): Adeline Jay Geo-Karis Illinois Beach State Park spans 4,160 acres along Lake Michigan in northeast Illinois. It includes six miles of shoreline, dune areas, wetlands, prairie, and black oak savanna. The park was created starting in 1948 and renamed in 2010.
 
-**Why it matters** (32 words): The park's restored natural habitats reduce flooding and attract an increased variety of birds and wildlife. These habitats provide homes for many species, including urban coyotes, peregrine falcons, Cooper's hawks, and raccoons.
+**Why it matters** (27 words): Together with lands to the north, it forms the Chiwaukee Prairie Illinois Beach Lake Plain, which is an internationally recognized wetland of importance under the Ramsar Convention.
 

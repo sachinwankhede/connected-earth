@@ -1,0 +1,21 @@
+{
+ "story": "Lucky Peak State Park is a public recreation area covering a total of 240 acres in Ada County, Idaho, near Boise. Created in 1956, the park features units with a sandy beach, boat ramps, and picnicking along Lucky Peak Lake and the Boise River.",
+ "matters": "The park provides a public recreation area and is home to the Lucky Peak Dam Zeolite Occurrence.",
+ "id": "idluckypeak",
+ "name": "Lucky Peak State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-2",
+ "tokens": {
+  "promptTokenCount": 1864,
+  "candidatesTokenCount": 89,
+  "totalTokenCount": 1953,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1864
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-01T17:48:57+00:00"
+}

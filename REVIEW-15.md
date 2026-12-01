@@ -48,45 +48,45 @@
 
 **Why it matters** (22 words): The park offers a 3-mile trail around the lake and features forest and prairie landscapes with amenities for fishing, boating, and camping.
 
-## Mississippi River Floodplain (`mississippi`)
+## Pikes Peak State Park (`iapikespeak`)
 
-**Story** (35 words): The Mississippi River Floodplain is located in the St. Louis region, across Missouri and Illinois. It features lakes and wetlands along the river corridor. Wildlife found here include the canvasback duck, white-tailed deer, and muskrat.
+**Story** (36 words): Pikes Peak State Park is a forest in Iowa, United States, covering nearly a thousand acres in Clayton County. It features a 500-foot bluff overlooking the Upper Mississippi River opposite the confluence of the Wisconsin River.
 
-**Why it matters** (28 words): The area is an important element of the Mississippi Flyway, which is a bird migration route used by about 40% of all North American migrating waterfowl and shorebirds.
+**Why it matters** (23 words): It is part of a larger complex of parks, reserves, and refuges which will be connected by the Northeast Iowa Legacy Trail System.
 
-## Bennett Spring State Park (`mobennettspring`)
+## Stone State Park (`iastone`)
 
-**Story** (41 words): Bennett Spring State Park is a public recreation area in Missouri, USA, located in Bennett Springs. Centered on a spring that flows into the Niangua River, the park offers trout fishing for rainbow and brown trout, camping, hiking trails, and canoeing.
+**Story** (48 words): Stone State Park is a forest located in Iowa, United States, in the bluffs and ravines adjacent to the Big Sioux River. It consists of almost 1,600 acres in Woodbury and Plymouth Counties, overlooking the South Dakota-Iowa border. Wild turkey and white-tailed deer are found in the park.
 
-**Why it matters** (23 words): The park is centered on a natural spring that averages 100 million gallons of daily flow and supplies water to a fish hatchery.
+**Why it matters** (28 words): The park is near the northernmost extent of the Loess Hills and features a transition from clay bluffs and prairie to sedimentary rock hills and bur oak forest.
 
-## Big Lake State Park (`mobiglake`)
+## Waubonsie State Park (`iawaubonsie`)
 
-**Story** (33 words): Big Lake State Park is located in northwest Missouri, United States. Established in 1932, the 407-acre state park sits at the northern end of Big Lake, which is the state's largest oxbow lake.
+**Story** (38 words): Waubonsie State Park is located in the Loess Hills region of Iowa, United States. The park features deep, steep-sided and very narrow ridge tops and harbors plants like the yucca which are normally found in more arid climates.
 
-**Why it matters** (16 words): The public recreation area provides space for activities such as boating, camping, picnicking, fishing, and swimming.
+**Why it matters** (33 words): The park is located in the unique Loess Hills, a landform found only along the Missouri River in Iowa and Missouri, and is a site on the Lewis and Clark National Historic Trail.
 
-## Big Sugar Creek State Park (`mobigsugarcreek`)
+## Bruneau Dunes State Park (`idbruneaudunes`)
 
-**Story** (39 words): Big Sugar Creek State Park is a public recreation area encompassing more than 2,000 acres in southwest Missouri, United States. Established in 1992, the park features a three-mile-long trail for hiking and includes the Elk River Breaks Natural Area.
+**Story** (42 words): Bruneau Dunes State Park is located in Owyhee County in southwestern Idaho. It encompasses 4,800 acres and features North America's tallest single-structured sand dune, which stands approximately 470 feet high. The basin has acted as a natural trap for over 12,000 years.
 
-**Why it matters** (23 words): The park matters because it was established to preserve part of the Elk River water system, which Big Sugar Creek is part of.
+**Why it matters** (24 words): The state park includes desert, dune, prairie, lake, and marsh habitat. Desert wildlife, including coyotes, is prominent along with birds of prey and waterfowl.
 
-## Castlewood State Park (`mocastlewood`)
+## Castle Rocks State Park (`idcastlerocks`)
 
-**Story** (47 words): Castlewood State Park is a public recreation area and Missouri state park occupying 1,818 acres that straddles the Meramec River in St. Louis County, Missouri. Established in 1974, the park offers fishing, boating, and more than 26 miles of trails for hiking, mountain biking, and equestrian use.
+**Story** (51 words): Castle Rocks State Park is a public recreation area encompassing 1,692 acres in Cassia County, Idaho, United States. It is located in Big Cove at the base of Cache Peak in the Albion Mountains. The park is home to moose, cougar, coyote, mule deer, sage grouse, pinyon jay, and Virginia's warbler.
 
-**Why it matters** (23 words): The park acreage on the south side of the river is accessed from Lone Elk County Park and includes the World Bird Sanctuary.
+**Why it matters** (24 words): It is next to the Albion Division of Sawtooth National Forest and about 1.5 miles from the border of City of Rocks National Reserve.
 
-## Cuivre River State Park (`mocuivreriver`)
+## Dworshak State Park (`iddworshak`)
 
-**Story** (52 words): Cuivre River State Park covers more than 6,400 acres northeast of the city of Troy in the Lincoln Hills region of northeastern Missouri, United States. Its rugged landscapes range from native grasslands and savannas to limestone bluffs overlooking forested hills. The park began as a federal recreation demonstration area in the 1930s.
+**Story** (38 words): Dworshak State Park is a public recreation area covering 850 acres along the western shore of Dworshak Reservoir in Idaho, United States. The park comprises three units and provides opportunities for boating, fishing, camping, swimming, water-skiing, and hiking.
 
-**Why it matters** (32 words): It encompasses the Lincoln Hills Natural Area and two designated wild areas named Big Sugar Creek and Northwoods. The park offers an extensive system of hiking trails plus swimming and camping facilities.
+**Why it matters** (17 words): Animals that inhabit this state park include deer, kokanee, osprey, black crappie, bass, trout, and bald eagles.
 
-## Current River State Park (`mocurrentriver`)
+## Eagle Island State Park (`ideagleisland`)
 
-**Story** (38 words): Current River State Park is a public recreation area occupying 839 acres along the Current River in Shannon County, Missouri. The park consists of land and buildings originally developed as the Alton Club in the 1930s and 1940s.
+**Story** (30 words): Eagle Island State Park is a public recreation area located in Idaho, USA. It covers 545 acres and is bordered by the north and south channels of the Boise River.
 
-**Why it matters** (18 words): Rustic buildings associated with the Alton Club were added to the National Register of Historic Places in 2005.
+**Why it matters** (20 words): The park provides a natural public recreation area featuring lakes and wetlands on the outskirts of the city of Eagle.
 

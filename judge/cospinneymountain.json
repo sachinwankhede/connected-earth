@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Spinney Mountain State Park is a Colorado state park in Park County, United States, centering on the Spinney Mountain Reservoir built in 1981. The park takes its name from nearby Spinney Mountain.",
+ "matters": "The reservoir provides the majority of the water supply for the City of Aurora, Colorado, and offers great fishing for rainbow trout and northern pike.",
+ "id": "cospinneymountain",
+ "name": "Spinney Mountain State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1355,
+  "candidatesTokenCount": 38,
+  "totalTokenCount": 1393,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1355
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-01T18:19:31+00:00"
+}

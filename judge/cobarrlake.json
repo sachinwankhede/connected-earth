@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Barr Lake State Park covers 2,715 acres in Colorado, USA, and was established in 1977. Numerous bald eagles spend the winter at the park and one pair nests every year.",
+ "matters": "Over 350 bird species have been observed at the park, which is popular with birders and features a southern half that serves as a wildlife refuge.",
+ "id": "cobarrlake",
+ "name": "Barr Lake State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1899,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1944,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1899
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-01T18:04:44+00:00"
+}

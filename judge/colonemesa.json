@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the Wikipedia source section of the research file.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lone Mesa State Park is a closed-access forest park in Colorado located 23 miles north of Dolores. It is currently undergoing development and planning and is restricted to hunting, volunteer and educational programs.",
+ "matters": "Several local endemic species have been located or described in the park including Physaria puvinata Gutierrezia elegens and Pakera mancosana.",
+ "id": "colonemesa",
+ "name": "Lone Mesa State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1526,
+  "candidatesTokenCount": 41,
+  "totalTokenCount": 1567,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1526
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-01T18:17:55+00:00"
+}

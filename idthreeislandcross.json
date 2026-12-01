@@ -1,0 +1,21 @@
+{
+ "story": "Three Island Crossing State Park is located in Glenns Ferry, Idaho, United States, and interprets a ford of the Snake River on the Oregon Trail. Opened as a state park in 1971, the area features camping, cabins, disk golf, and a visitors center.",
+ "matters": "Residential animals of this state park feature deer, waterfowl, fox, swans, songbirds, pelicans, and eagles.",
+ "id": "idthreeislandcross",
+ "name": "Three Island Crossing State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-2",
+ "tokens": {
+  "promptTokenCount": 1697,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 1794,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1697
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-01T17:50:48+00:00"
+}

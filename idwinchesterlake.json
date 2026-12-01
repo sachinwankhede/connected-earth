@@ -1,0 +1,21 @@
+{
+ "story": "Winchester Lake State Park covers 418 acres on the southern edge of Winchester in Lewis County, Idaho, United States. The state park surrounds 104-acre Winchester Lake at the base of the Craig Mountains. Common wildlife includes white-tailed deer, Canada geese, muskrats, bald eagles, Columbian ground squirrels, and raccoons.",
+ "matters": "The park provides a natural habitat where animals such as white-tailed deer, Canada geese, muskrats, bald eagles, Columbian ground squirrels, and raccoons live near Winchester Lake.",
+ "id": "idwinchesterlake",
+ "name": "Winchester Lake State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-2",
+ "tokens": {
+  "promptTokenCount": 1835,
+  "candidatesTokenCount": 127,
+  "totalTokenCount": 1962,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1835
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-01T17:51:04+00:00"
+}

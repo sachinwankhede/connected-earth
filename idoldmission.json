@@ -1,0 +1,21 @@
+{
+ "story": "Old Mission State Park is located in Idaho, USA, in the western United States. Built in 1850 through 1853, the park preserves the Mission of the Sacred Heart, which is the oldest standing building in Idaho. The surrounding property contains two cemeteries, a nature trail, and a visitors center.",
+ "matters": "The park preserves a National Historic Landmark in Idaho. The surrounding property features a nature trail that connects visitors to the heritage and natural setting of the area.",
+ "id": "idoldmission",
+ "name": "Old Mission State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-2",
+ "tokens": {
+  "promptTokenCount": 2166,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 2272,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2166
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-01T17:49:45+00:00"
+}

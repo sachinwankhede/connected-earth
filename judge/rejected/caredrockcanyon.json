@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "Red Rock Canyon State Park is a forest"
+ ],
+ "reason": "The source text identifies the park as a forest, but Red Rock Canyon State Park in California is a desert park, making the description factually misleading for a nature atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Red Rock Canyon State Park is a forest located in California, USA, specifically in Kern County, California. It shelters species such as the oneseedjuniper and elk.",
+ "matters": "The park provides a habitat for recorded species within the USA and belongs to a wider region with various canyons and parks.",
+ "id": "caredrockcanyon",
+ "name": "Red Rock Canyon State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1594,
+  "candidatesTokenCount": 73,
+  "totalTokenCount": 1667,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1594
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-01T17:54:23+00:00",
+ "rejected": "Red Rock Canyon State Park is a forest"
+}

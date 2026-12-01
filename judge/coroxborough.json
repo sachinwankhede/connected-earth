@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source document regarding the park's size, establishment date, location, geological features, flora, fauna, and trail connections.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Roxborough State Park covers 3,339 acres in Douglas County, Colorado, and was established in 1975. It is known for dramatic red sandstone formations and forests of ponderosa pine and Douglas fir that support wildlife like black bear and elk.",
+ "matters": "It is recognized as a National Natural Landmark because of its ecological systems and geological formations. The park also connects to the Douglas County trail system, Pike National Forest, and Waterton Canyon trails.",
+ "id": "coroxborough",
+ "name": "Roxborough State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2162,
+  "candidatesTokenCount": 59,
+  "totalTokenCount": 2221,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2162
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-01T18:19:14+00:00"
+}

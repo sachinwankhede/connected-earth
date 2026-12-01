@@ -1,0 +1,21 @@
+{
+ "story": "Ponderosa State Park is a public recreation area occupying a peninsula in Payette Lake in Idaho, United States. The park covers 1,515 acres and includes a second unit called North Beach.",
+ "matters": "The park provides a home for wildlife watching and is also the location of the University of Idaho Field Campus.",
+ "id": "idponderosa",
+ "name": "Ponderosa State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-2",
+ "tokens": {
+  "promptTokenCount": 1469,
+  "candidatesTokenCount": 73,
+  "totalTokenCount": 1542,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1469
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-01T17:50:00+00:00"
+}

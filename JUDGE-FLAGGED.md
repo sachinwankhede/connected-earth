@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-69 passed, 12 flagged. Read only these; the judge flags or passes and never edits.
+93 passed, 13 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -121,4 +121,14 @@ Judge: The source text identifies the park as a California State Park located in
 Story: Pacheco State Park is a forest located in California, USA, containing 6,890 acres in the Diablo Range. It is known for its vistas of the Central Valley and the Santa Clara Valley, and features impressive displays of colorful wildflowers in spring.
 
 Why: Wildlife in the park includes tule elk, deer, bobcat, coyote, fox, golden eagles, and several varieties of hawks. Park land is also used for cattle grazing during the winter and spring.
+
+## Red Rock Canyon State Park (`caredrockcanyon`)
+
+Problems: Red Rock Canyon State Park is a forest
+
+Judge: The source text identifies the park as a forest, but Red Rock Canyon State Park in California is a desert park, making the description factually misleading for a nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Red Rock Canyon State Park is a forest located in California, USA, specifically in Kern County, California. It shelters species such as the oneseedjuniper and elk.
+
+Why: The park provides a habitat for recorded species within the USA and belongs to a wider region with various canyons and parks.
 
