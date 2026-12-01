@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""#977 step 5b: an outline record stores the place point and name it was built for; a moved or renamed place is stale; jobs/stampoutlines.py gives older records their baseline."""
+"""#977 step 5b: an outline record stores the place point and name it was built for; a moved or renamed place is stale; every record has its inputs (the job that writes an outline stores them)."""
 import json, os, sys, tempfile, unittest
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, os.path.join(ROOT, 'jobs')); sys.path.insert(0, os.path.join(ROOT, 'lib'))
-import stampoutlines, outline_records as orc
+import outline_records as orc
 
 def tree(with_inputs):
     root = tempfile.mkdtemp()
@@ -18,11 +18,8 @@ class T(unittest.TestCase):
         r, _ = tree(True); rec = orc.OutlineRecords(r)
         self.assertEqual(rec.recs['a']['inputs'], {'lat': 40.0, 'lon': -100.0, 'name': 'Alpha Park'}); self.assertEqual(rec.check(), []); self.assertEqual(rec.stale(), [])
 
-    def test_a_record_without_inputs_is_an_error_until_stamped(self):
+    def test_a_record_without_inputs_is_an_error(self):
         r, _ = tree(False); self.assertTrue(any('inputs' in e for e in orc.OutlineRecords(r).check()))
-        self.assertEqual(stampoutlines.main(r, dry=True), ['a']); self.assertTrue(any('inputs' in e for e in orc.OutlineRecords(r).check()))
-        self.assertEqual(stampoutlines.main(r), ['a']); rec = orc.OutlineRecords(r)
-        self.assertEqual(rec.check(), []); self.assertEqual(rec.stale(), []); self.assertEqual(stampoutlines.main(r), [])
 
     def test_moved_or_renamed_place_is_stale_a_nudge_is_not(self):
         r, p = tree(True); pf = os.path.join(r, 'data', 'places', 'a.json')

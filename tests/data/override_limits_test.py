@@ -2,7 +2,7 @@
 import json, os, sys, tempfile, unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(ROOT, 'build')); sys.path.insert(0, os.path.join(ROOT, 'jobs'))
-import species, validate_data, cleanoverrides
+import species, validate_data
 
 SP = {'corvus-corax': {'sid': 'corvus-corax', 'latin': 'Corvus corax', 'name': 'Common raven', 'wiki': 'Common raven'}}
 
@@ -37,11 +37,5 @@ class Overrides(unittest.TestCase):
                 place(r, [{'id': 'a', 'sp': 'corvus-corax', 'name': 'Northern raven', 'wiki': 'Raven'}])
                 self.assertEqual(len(validate_data.override_errors(r, SP)), 2)
         finally: validate_data.NAME_OVERRIDE_LIMIT, validate_data.WIKI_OVERRIDE_LIMIT = old
-
-    def test_the_job_drops_only_noise(self):
-        by = {'corvus-corax': SP['corvus-corax']}
-        e = {'nodes': [{'id': 'a', 'sp': 'corvus-corax', 'name': 'Common Raven'}, {'id': 'b', 'sp': 'corvus-corax', 'name': 'Northern raven'}]}
-        self.assertEqual(cleanoverrides.clean(e, by), 1)
-        self.assertNotIn('name', e['nodes'][0]); self.assertEqual(e['nodes'][1]['name'], 'Northern raven')
 
 if __name__ == '__main__': unittest.main()

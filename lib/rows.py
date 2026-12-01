@@ -34,6 +34,47 @@ def _norm(t): return re.sub(r'[\s_]+', ' ', str(t or '')).strip().lower()
 def rows_dir(root, sk): return os.path.join(root, 'data', 'nodes' if sk == 'resource' else 'species', 'rows')
 
 
+
+def merge_nodes(root, pairs, write=True):
+    """One row, one page (#1061): the nodes of each loser row point at the winner. A place that has both keeps the winner's node and the loser's edges move to it; a node with no text of its own keeps the loser's text as its `desc`; then the loser row goes with its records (strictrows). Returns {loser: number of nodes moved or dropped}."""
+    import strictrows
+    tab = {r['sid']: r for r in species.table(root).values() if r.get('sid')}
+    pairs = {l: w for l, w in pairs.items() if l in tab and w in tab}; done = {l: 0 for l in pairs}
+    jn = strictrows.journey_nodes(root)
+    for f in strictrows.place_files(root):
+        try: e = json.load(open(f, encoding='utf-8'))
+        except ValueError: continue
+        if not isinstance(e, dict) or not any(n.get('sp') in pairs for n in e.get('nodes') or []): continue
+        def fix(e):
+            nodes = e['nodes']; remap = {}
+            for n in list(nodes):
+                l = n.get('sp')
+                if l not in pairs: continue
+                w = pairs[l]; has = next((m for m in nodes if m.get('sp') == w), None); done[l] += 1
+                if has is not None and (e.get('id'), n['id']) not in jn: remap[n['id']] = has['id']; nodes.remove(n)
+                else:
+                    if not n.get('desc') and tab[l].get('desc'): n['desc'] = tab[l]['desc']
+                    n['sp'] = w
+            if remap:
+                seen = []; raw = []
+                for r in e.get('raw') or []:
+                    r = [remap.get(x, x) if i < 2 else x for i, x in enumerate(r)]
+                    if r[0] == r[1] or r in seen: continue
+                    seen.append(r); raw.append(r)
+                e['raw'] = raw
+                if (e.get('tip') or {}).get('id') in remap: e['tip']['id'] = remap[e['tip']['id']]
+                if e.get('ev'):
+                    ev = {}
+                    for k, v in e['ev'].items(): ev.setdefault('>'.join(remap.get(x, x) for x in k.split('>')), v)
+                    e['ev'] = ev
+            return True
+        if write: strictrows.edit(f, fix)
+    if write:
+        removed, kept = strictrows.apply(root, set(pairs), False, {l: 'merged into %s: one row for one page' % w for l, w in pairs.items()})
+        if removed: strictrows.record(root, 'rows.merge', removed, {l: 'merged into %s: one row for one page' % w for l, w in pairs.items()}, kept)
+    return done
+
+
 class Rows:
     def __init__(self, root='.', ledger=None):
         self.root = root; self.ledger = ledger; self.reload()
@@ -146,12 +187,12 @@ class Rows:
 
     def delete(self, sid, reason, replace_with=None, remove_nodes=False, batch='rows', dry=False):
         """Remove the row `sid`. No place is left pointing at a row that is gone (DATA-RULES D1 to D4):
-        - in use and `replace_with` given: a merge; the nodes point at that row (jobs/mergerows.py), then the row goes;
+        - in use and `replace_with` given: a merge; the nodes point at that row (merge_nodes below), then the row goes;
         - in use and `remove_nodes`: the row goes with its nodes, the places stay valid, a node a journey ends at is kept (jobs/strictrows.py);
         - in use and neither: refused, naming the places;
         - not in use: removed with its diet, taxonomy, conservation, picture and audit records (jobs/strictrows.py).
         `reason` is recorded in data/audit/strictrows.json (D4)."""
-        import mergerows, strictrows
+        import strictrows
         if sid not in self.tab: return self._refuse('delete', sid, [('shape', 'no row %r' % sid)], dry)
         if not reason: return self._refuse('delete', sid, [('D4', 'a removal needs a reason (it is recorded)')], dry)
         used = self.users(sid)
@@ -162,7 +203,7 @@ class Rows:
             elif (w.get('sk') == 'resource') != (self.tab[sid].get('sk') == 'resource'): errs.append(('kind', 'a resource row and a species row cannot replace one another'))
             if errs: return self._refuse('delete', sid, errs, dry)
             if dry: return self._result('delete', 'merged', sid, dry, replaced_by=replace_with, places=sorted(used))
-            if used: mergerows.merge(self.root, {sid: replace_with}, True)   # moves the nodes, then removes the row and records it ("one row for one page")
+            if used: merge_nodes(self.root, {sid: replace_with}, True)   # moves the nodes, then removes the row and records it ("one row for one page")
             else:
                 text = 'merged into %s: %s' % (replace_with, reason)
                 removed, kept = strictrows.apply(self.root, {sid}, False, {sid: text})

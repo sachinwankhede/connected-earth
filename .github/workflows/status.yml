@@ -15,7 +15,6 @@ on:
   workflow_run:
     workflows:
       - checks
-      - data-diets
       - data-journeyresearch
       - data-journeys
       - data-outlines

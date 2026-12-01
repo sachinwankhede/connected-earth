@@ -147,3 +147,4 @@ Date: 1 Dec 2026. Counts: 41 workflows, 66 scripts under `jobs/`. Owner 1 Dec: k
 ## Progress
 
 - Retire PR 1 (1 Dec): 11 workflows, 14 scripts (fetch_all.sh and 13 `.py`) and their tests. `mergerows` stays (`lib/rows.py` imports it), `cleanoverrides` and `stampoutlines` stay (tests use them): fold them into the writers, then retire.
+- Retire PR 2 (1 Dec, owner: "Retire data-diets. Also fold the 3"): `data-diets.yml` and `diets_resolve.py` (D6 is enforced by the writer and the gate; the 74 links are fixed), `mergerows.py` (its merge is now `merge_nodes` in `lib/rows.py`, used by the row delete with a replacement), `cleanoverrides.py` and `stampoutlines.py` (their jobs are done; the gate holds the limits). #1270 closed.
