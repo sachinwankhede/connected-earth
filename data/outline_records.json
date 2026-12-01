@@ -3520,6 +3520,18 @@
 "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
 "source": "padus"
 },
+"ilkankakeeriver": {
+"built": "2026-12-01T03:22:05.484039+00:00",
+"checkedAt": "2026-12-01T03:22:05.484039+00:00",
+"inputs": {
+"lat": 41.17,
+"lon": -87.99,
+"name": "Kankakee River State Park"
+},
+"licence": "Public domain (US Geological Survey)",
+"licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+"source": "padus"
+},
 "illakemurphysboro": {
 "built": "2026-11-16T09:42:09.818415+00:00",
 "checkedAt": "2026-11-16T09:42:09.818415+00:00",
