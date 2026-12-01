@@ -31,7 +31,7 @@ Date: 1 Dec 2026. Counts: 41 workflows, 66 scripts under `jobs/`. Owner 1 Dec: k
 - `perf-ab.yml`: branch speed comparison before merging app changes
 - `perf.yml`: live-site timings, scheduled
 - `readonly-placecandidates.yml`: the one candidate finder (a state or countries; identify only, read-only; owner 1 Dec)
-- `real-data-nightly.yml`: browser checks on the real data, scheduled
+- `nightly-build-check.yml` (was real-data-nightly): request and size budgets on the real build, every night; a failure opens one issue
 - `screenshots.yml` (was screens.yml): phone screenshots on every PR
 - `status.yml`: project status, 2,500 runs
 

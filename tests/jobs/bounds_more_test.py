@@ -14,6 +14,27 @@ def put(root, rel, obj):
     with open(p, 'w') as f: json.dump(obj, f)
 
 
+class OutlineForTests(unittest.TestCase):
+    """#1286: outline_for gives one place's outline (Wikidata first, then OpenStreetMap), for data-addplaces outside the US."""
+    def setUp(self):
+        self._w, self._c, self._o = bm.wikidata, bm.from_commons, bm.from_osm
+        bm.from_commons = lambda f: [RING]
+    def tearDown(self): bm.wikidata, bm.from_commons, bm.from_osm = self._w, self._c, self._o
+    E = {'id': 'xp', 'name': 'P National Park', 'lat': 0.05, 'lon': 0.05}
+    def test_wikidata_first(self):
+        bm.wikidata = lambda e: ('Q1', 'File.map'); bm.from_osm = lambda e, q: (_ for _ in ()).throw(AssertionError('not asked'))
+        packed, src, page = bm.outline_for(self.E)
+        self.assertTrue(packed); self.assertEqual(src, 'wikidata'); self.assertEqual(page, 'https://www.wikidata.org/wiki/Q1')
+    def test_osm_when_wikidata_has_none_and_nothing_when_neither(self):
+        bm.wikidata = lambda e: (None, None); bm.from_osm = lambda e, q: ([RING], 'https://osm/x')
+        self.assertEqual(bm.outline_for(self.E)[1:], ('osm', 'https://osm/x'))
+        bm.from_osm = lambda e, q: (None, None)
+        self.assertEqual(bm.outline_for(self.E), (None, None, None))
+    def test_an_outline_far_from_the_place_is_dropped(self):
+        bm.wikidata = lambda e: ('Q1', 'File.map')
+        self.assertEqual(bm.outline_for(dict(self.E, lat=50.0, lon=50.0)), (None, None, None))
+
+
 class AcquireTests(unittest.TestCase):
     def setUp(self):
         self.root = tempfile.mkdtemp(); self.calls = []

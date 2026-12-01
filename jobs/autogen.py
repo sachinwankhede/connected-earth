@@ -162,11 +162,14 @@ def emit(d):
     top=max(sel,key=lambda c:deg[c['latin']]); tid,tnm=ids[top['latin']]
     nm_top=[n['name'] for n in nodes if n['id']==tid][0]
     counts=dict(species=len(sel),edges=len(E),tl={t:len(rows[t]) for t in rows},family_level=sum(1 for v in E.values() if v=='gf'),species_level=sum(1 for v in E.values() if v=='g'),genus_level=sum(1 for v in E.values() if v=='gg'))
-    out=dict(id=p['id'],name=p['name'],short=p['short'],place=', '.join(p['states'])+', USA',lat=p['lat'],lon=p['lon'],side='r',country=geoids.country_id('United States of America'),states=[geoids.state_id(x) for x in p['states']],kind=p['kind'],
+    if p.get('country'): where = (p['region'] + ', ' if p.get('region') else '') + p['country']; cid = geoids.country_id(p['country'])   # a park outside the US (#1286): a country name, no US state
+    else: where = ', '.join(p['states']) + ', USA'; cid = geoids.country_id('United States of America')
+    out=dict(id=p['id'],name=p['name'],short=p['short'],place=where,lat=p['lat'],lon=p['lon'],side='r',country=cid,kind=p['kind'],
         blurb='Species recorded near the park, linked by recorded feeding.',tip=dict(id=tid,title='Remove '+nm_top,text='Set '+nm_top+' to -100% and see which species are affected.'),
         sources=[dict(title='Wikipedia: '+p['name'],url='https://en.wikipedia.org/wiki/'+p['name'].replace(' ','_')),dict(title='GBIF: species occurrence records',url='https://www.gbif.org/'),dict(title='GloBI: Global Biotic Interactions',url='https://www.globalbioticinteractions.org/')],
         notes='Built automatically, not checked by a person. The species are the most often recorded in GBIF within about %s km of the park location (%s). Feeding links are only those with a GloBI record: for the species itself, its genus or, for plants and insects, its family. Library: %s.'%(p['radius'],'location from PAD-US boundary',', '.join(['%s %d'%(k,v) for k,v in counts['tl'].items()]) and 'automatic'),
         imgwiki=re.sub(r'^Dr\. |^Edward "Ted" and Pat ','',p['name']),icon='trout' if p['kind']=='Lakes & wetlands' else 'grass' if p['kind']=='Grassland' else 'aspen',tier='overview',auto=True,nodes=nodes,raw=raw,ev=ev)
+    if not p.get('country'): out['states'] = [geoids.state_id(x) for x in p['states']]
     return out,dict(id=p['id'],**counts)
 if __name__=='__main__':
     rep=[]
