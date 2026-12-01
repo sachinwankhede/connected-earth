@@ -136,6 +136,11 @@ class Places:
             return _res('add', 'refused', None, dry, steps, failed[0])
         place = dict(place or {}); place['id'] = pid
         errs = self.check_place(place)
+        held = sorted(self.by_article.get(_norm(place.get('imgwiki')), []))   # the article is found by the gather, so the duplicate test on it happens here, before anything is written
+        if held:
+            steps['identity'] = {'result': 'missing', 'detail': 'conflict with %s (article %r is theirs)' % (', '.join(held), place.get('imgwiki'))}
+            self._refuse(ledger, key, steps, 'duplicate', day, dry)
+            return _res('add', 'refused', None, dry, steps, 'duplicate')
         if errs:
             steps['place'] = {'result': 'missing', 'detail': '; '.join(errs)}
             self._refuse(ledger, key, steps, 'place', day, dry)
