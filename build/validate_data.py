@@ -118,7 +118,7 @@ def obligate_eaten(root):
     return out
 
 NAME_OVERRIDE_LIMIT = 0    # #887 step 7: a place node names its species by id and keeps a `name` or `wiki` of its own only when it differs from the species row. These are the counts left after
-WIKI_OVERRIDE_LIMIT = 0    # jobs/cleanoverrides.py dropped the case-and-punctuation-only names (17 Nov); a pull request may lower them (edit the number) but never raise them: a change of name or page belongs in the species row.
+WIKI_OVERRIDE_LIMIT = 0    # the case-and-punctuation-only names were dropped (17 Nov); a pull request may lower them (edit the number) but never raise them: a change of name or page belongs in the species row.
 
 def override_errors(root, sp):
     """A place node must not repeat the row's name in other capitals, and the number of nodes with a name or wiki of their own must not grow."""
@@ -134,12 +134,12 @@ def override_errors(root, sp):
             if not row: continue
             if 'name' in n:
                 names += 1
-                if species.same_name(n['name'], row.get('name')): errs.append('data/places/%s: node %s has name %r, the species row says %r (same name; drop it: python3 jobs/cleanoverrides.py)' % (f, n.get('id'), n['name'], row.get('name')))
+                if species.same_name(n['name'], row.get('name')): errs.append('data/places/%s: node %s has name %r, the species row says %r (same name; drop the name the node holds itself: update the place through lib/places.py)' % (f, n.get('id'), n['name'], row.get('name')))
             if 'wiki' in n: wikis += 1
     if names > NAME_OVERRIDE_LIMIT: errs.append('place nodes with a name of their own: %d, over the limit of %d (#887 step 7): change the species row, or point the node at the right species (sp); a different concept (Decomposers, Soil microbes) is a group row of its own. Never create a species row only to hold a spelling or regional name (one species has one row; #1038).' % (names, NAME_OVERRIDE_LIMIT))
     if wikis > WIKI_OVERRIDE_LIMIT: errs.append('place nodes with a wiki page of their own: %d, over the limit of %d (#887 step 7): change the species row, or point the node at the right species (sp). Never create a species row only to hold a spelling or regional name (one species has one row; #1038).' % (wikis, WIKI_OVERRIDE_LIMIT))
     eaten = len(obligate_eaten(root))
-    if eaten > OBLIGATE_EATEN_LIMIT: errs.append('%d eaten link(s) have an obligate scavenger as consumer, over the limit of %d (D6): such a link is scavenged (kind s); python3 jobs/diets_resolve.py fixes them' % (eaten, OBLIGATE_EATEN_LIMIT))
+    if eaten > OBLIGATE_EATEN_LIMIT: errs.append('%d eaten link(s) have an obligate scavenger as consumer, over the limit of %d (D6): such a link is scavenged (kind s); change the link to scavenged through the place writer (lib/places.py update)' % (eaten, OBLIGATE_EATEN_LIMIT))
     return errs
 
 PAGE_SHARED_LIMIT = 0      # #1061 / docs/NODE-IDENTITY.md I3 and I4: counts today; a pull request may lower them (merge or retire rows) but never raise them. The add process refuses a row whose page another row or a place already holds, so these only go down.
