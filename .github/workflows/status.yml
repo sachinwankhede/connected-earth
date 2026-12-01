@@ -20,7 +20,7 @@ on:
       - data-outlines
       - data-pictures
       - data-promote
-      - data-research
+      - data-gemini-stories
       - data-worldparks
     types: [requested, completed]
 permissions:

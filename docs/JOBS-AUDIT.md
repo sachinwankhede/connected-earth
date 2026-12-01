@@ -18,17 +18,13 @@ Date: 1 Dec 2026. Counts: 41 workflows, 66 scripts under `jobs/`. Owner 1 Dec: k
 - `data-addspecies.yml`: the species add writer
 - `data-deleteplaces.yml`: the place delete writer
 - `data-deletespecies.yml`: the species delete writer
-- `data-gemini-stories.yml`: owner 1 Dec: keep for now
-- `data-gemini-task.yml`: the writer and judge runner for stories
+- `data-gemini-stories.yml`: the one story workflow (guard, research, writer, judge, batch PR; owner 1 Dec)
 - `data-journeyresearch.yml`: owner 1 Dec: keep with journeys
 - `data-journeys.yml`: owner 1 Dec: keep; journeys will get add, update, delete writers like places and species
 - `data-outlines.yml`: weekly outline retry
 - `data-pictures.yml`: the one picture job for every kind, scheduled
 - `data-promote.yml`: (owner 1 Dec: keep; later route its `stage` change through `lib/places.py` so one writer changes a place) pilot to main promotion; no run in 30 days only because nothing was promoted
 - `data-refresh-dashboard.yml`: the one dashboard refresh (runs identity and row titles itself), scheduled
-- `data-research.yml`: research text for stories (make it call-only: data-story-run calls it)
-- `data-story-batch.yml`: one story pull request (make it call-only)
-- `data-story-run.yml`: the one button for the story pipeline
 - `data-updateplaces.yml`: the place update writer
 - `data-updatespecies.yml`: the species update writer
 - `pages.yml`: publishes the site
@@ -148,3 +144,4 @@ Date: 1 Dec 2026. Counts: 41 workflows, 66 scripts under `jobs/`. Owner 1 Dec: k
 
 - Retire PR 1 (1 Dec): 11 workflows, 14 scripts (fetch_all.sh and 13 `.py`) and their tests. `mergerows` stays (`lib/rows.py` imports it), `cleanoverrides` and `stampoutlines` stay (tests use them): fold them into the writers, then retire.
 - Retire PR 2 (1 Dec, owner: "Retire data-diets. Also fold the 3"): `data-diets.yml` and `diets_resolve.py` (D6 is enforced by the writer and the gate; the 74 links are fixed), `mergerows.py` (its merge is now `merge_nodes` in `lib/rows.py`, used by the row delete with a replacement), `cleanoverrides.py` and `stampoutlines.py` (their jobs are done; the gate holds the limits). #1270 closed.
+- Story workflow (1 Dec, owner: one end-to-end workflow named data-gemini-stories): `data-story-run`, `data-story-batch`, `data-research` and `data-gemini-task` are folded into it as jobs; `jobs/ai_task.py` and `jobs/story_batch.py` are unchanged.

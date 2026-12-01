@@ -1,28 +1,85 @@
 name: data-gemini-stories
-# Manual only (#196, #747). Drafts the story and "why it matters" line with the Gemini API for places that have research (branch `research`) and no story yet.
-# Free-tier friendly: `limit` places per run (0 = every place left, at most 150 in the script), one request every 15 s, and if the quota runs out the script stops cleanly.
-# Nothing is lost: every draft is written to its own file the moment it is checked, and the "Save the drafts" step runs even if the draft step failed or stopped,
-# committing the drafts to the branch `gemini-stories` (REVIEW.md there is the index and REVIEW-01.md, REVIEW-02.md ... hold 15 drafts each for the owner to read). The next run resumes where this one stopped.
-# No place file is changed and no pull request is opened: the owner approves drafts first, and a later step promotes them.
-# GEMINI_API_KEY goes to the one step that calls the API (never the whole job). Runs from main only.
+# The ONE workflow for stories (#1218, #779; owner 1 Dec: "a single end to end workflow for stories", named data-gemini-stories). Manual only, from main only, never on pull_request.
+# It replaces data-story-run, data-story-batch, data-research (place research) and data-gemini-task, and the older data-gemini-stories (writer only), which this file takes over.
+# Jobs, in order: guard (inputs, and no story batch pull request open) -> research (only when `research` > 0: next:N places with no research, saved on the `research` branch) -> drafts (the writer, then the judge, both through
+# jobs/ai_task.py, one worktree of the branch `gemini-stories`) -> batch (ONE pull request of about `n` judge-passed stories; skipped when `batch` is no). Never merges.
+# GEMINI_API_KEY goes only to the two steps that call the API (writer, judge), never to a whole job (rule 4). Caps are unchanged: `n` places per step (at most 50 here), one request every 15 s through lib/llm.py and its model chain,
+# a clean stop when every model is out of quota, every draft written the moment it is checked, and the "Save the drafts" step runs even after a stop or a failure so the next run resumes.
+# A step that fails stops the run (drafts already saved stay on gemini-stories). The throttle: nothing starts while a data/story-batch-* pull request is open, so the owner's review pace is the speed limit.
 on:
   workflow_dispatch:
     inputs:
-      limit: { description: "Places to draft in this run (the first run: 15; 0 = every place left, at most 150)", default: "15" }
-      model: { description: "Models in the order to try, comma separated; when one is out of quota or stays busy the next takes over. Free-tier requests a day: gemini-3.5-flash-lite 500, gemini-3.1-flash-lite 500, gemini-3.8-flash 20", default: "gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-3.8-flash" }
+      n: { description: "Places to draft and judge, and stories in the batch (about 25: what one spot check covers; at most 50)", default: "25" }
+      research: { description: "Places to research first (next:N places with no research; 0 = skip when enough researched places have no story yet)", default: "25" }
+      model: { description: "Models in the order to try, comma separated (empty = each task's own list: the writer uses all three, the judge skips the writer's first). Free-tier requests a day: gemini-3.5-flash-lite 500, gemini-3.1-flash-lite 500, gemini-3.8-flash 20", default: "" }
       again: { description: "yes = also ask again for places whose draft the checks rejected", default: "no" }
+      batch: { description: "yes = open the pull request at the end; no = stop after the judge (a trial run: the drafts stay on gemini-stories)", default: "yes" }
 permissions:
-  contents: write
-concurrency: data-gemini
+  contents: read
+concurrency: data-gemini-stories
 jobs:
-  stories:
+  guard:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 5
+    permissions:
+      pull-requests: read
     env:
-      LIMIT: ${{ github.event.inputs.limit || '15' }}
-      AGAIN: ${{ github.event.inputs.again || 'no' }}
-      GEMINI_MODEL: ${{ github.event.inputs.model || 'gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-3.8-flash' }}
+      GH_TOKEN: ${{ github.token }}
+      N: ${{ inputs.n }}
+      R: ${{ inputs.research }}
+    steps:
+      - name: Check the inputs and that no story batch pull request is open
+        run: |
+          case "$N" in ''|*[!0-9]*) echo "n must be a number"; exit 2;; esac
+          case "$R" in ''|*[!0-9]*) echo "research must be a number"; exit 2;; esac
+          [ "$N" -ge 1 ] && [ "$N" -le 50 ] || { echo "n must be 1 to 50"; exit 2; }
+          [ "$R" -le 100 ] || { echo "research must be 0 to 100"; exit 2; }
+          OPEN=$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --json number,headRefName --jq '[.[]|select(.headRefName|startswith("data/story-batch-"))|.number]|join(" ")')
+          [ -z "$OPEN" ] || { echo "A story batch pull request is still open (#$OPEN): merge or close it first."; exit 1; }
+
+  research:
+    needs: guard
+    if: inputs.research != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    permissions:
+      contents: write
+    concurrency: data-research   # the same group as the journey research jobs: they write the same `research` branch
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - name: Gather
+        run: |
+          git fetch -q origin research:refs/remotes/origin/research || true
+          python3 jobs/researchlist.py "next:${{ inputs.research }}"
+      - name: Save on the research branch
+        run: |
+          git config user.name "connected-earth-bot"; git config user.email "actions@users.noreply.github.com"
+          cp -r research /tmp/research_new; cp research.ids /tmp/research_ids
+          if git ls-remote --exit-code --heads origin research >/dev/null 2>&1; then
+            git fetch origin research && git checkout -f -B research origin/research
+          else
+            git checkout -f -B research
+          fi
+          mkdir -p research && cp /tmp/research_new/* research/
+          git add research
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -m "Research files: $(cat /tmp/research_ids 2>/dev/null | cut -c1-120)"
+          git push origin research
+
+  drafts:
+    needs: [guard, research]
+    if: ${{ !failure() && !cancelled() }}   # research is skipped when its input is 0, and a skipped ancestor would skip this job too (#882)
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    permissions:
+      contents: write
+    concurrency: data-gemini
+    env:
+      LIMIT: ${{ inputs.n }}
+      AGAIN: ${{ inputs.again }}
+      GEMINI_MODEL: ${{ inputs.model }}
     steps:
       - uses: actions/checkout@v5
         with: { ref: main, persist-credentials: false }
@@ -38,12 +95,16 @@ jobs:
             git worktree add --detach drafts-out FETCH_HEAD
           else
             git worktree add --detach drafts-out
-            (cd drafts-out && git checkout -q --orphan gemini-stories && git rm -rfq . && echo "# Gemini story drafts (#196). REVIEW.md lists every draft." > README.md)
+            (cd drafts-out && git checkout -q --orphan gemini-stories && git rm -rfq . && echo "# Gemini story drafts. REVIEW.md lists every draft." > README.md)
           fi
-      - name: Draft the stories (capped, resumable)
+      - name: Write the stories (capped, resumable)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python3 jobs/gemini_stories.py research-src drafts-out "$LIMIT" $([ "$AGAIN" = "yes" ] && echo --again)
+        run: python3 jobs/ai_task.py stories research-src drafts-out "$LIMIT" $([ "$AGAIN" = "yes" ] && echo --again)
+      - name: Judge the drafts (a second model flags or passes)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 jobs/ai_task.py judge research-src drafts-out "$LIMIT"
       - name: Save the drafts (also after a stop or a failure)
         if: always()
         env:
@@ -53,6 +114,48 @@ jobs:
           git config user.name "connected-earth-bot"; git config user.email "actions@users.noreply.github.com"
           git add -A
           if git diff --cached --quiet; then echo "nothing new to save"; exit 0; fi
-          git commit -q -m "Story drafts: $(ls *.json 2>/dev/null | wc -l) accepted, $(ls rejected/*.json 2>/dev/null | wc -l) rejected"
+          git commit -q -m "stories: $(ls *.json 2>/dev/null | wc -l) drafts, $(ls rejected/*.json 2>/dev/null | wc -l) rejected, $(ls judge/*.json 2>/dev/null | wc -l) judged ok, $(ls judge/rejected/*.json 2>/dev/null | wc -l) flagged"
           git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/gemini-stories
-          { echo "### Story drafts"; echo; echo "Branch \`gemini-stories\`, file REVIEW.md. $(ls *.json 2>/dev/null | wc -l) accepted, $(ls rejected/*.json 2>/dev/null | wc -l) rejected so far."; } >> "$GITHUB_STEP_SUMMARY"
+          { echo "### Story drafts"; echo; echo "Branch \`gemini-stories\`, files REVIEW.md and JUDGE-FLAGGED.md. $(ls *.json 2>/dev/null | wc -l) accepted, $(ls rejected/*.json 2>/dev/null | wc -l) rejected so far."; } >> "$GITHUB_STEP_SUMMARY"
+
+  batch:
+    needs: [guard, drafts]
+    if: ${{ !failure() && !cancelled() && inputs.batch == 'yes' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+    concurrency: data-story-batch
+    env:
+      N: ${{ inputs.n }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - uses: actions/checkout@v5
+        with: { ref: gemini-stories, path: drafts-src, persist-credentials: false }
+      - name: Build the batch
+        run: |
+          case "$N" in ''|*[!0-9]*) echo "n must be a number"; exit 2;; esac
+          [ "$N" -ge 1 ] && [ "$N" -le 50 ] || { echo "n must be 1 to 50"; exit 2; }
+          python3 jobs/story_batch.py drafts-src --data data/places --n "$N" --body body.md || { rc=$?; [ "$rc" = 3 ] && { echo "Nothing qualifies: no judge-passed draft for a place without a story."; echo "NOTHING=1" >> "$GITHUB_ENV"; exit 0; }; exit $rc; }
+          python3 build/validate.py $(ls data/places/*.json) | tee validate.log
+          ! grep -q "ERROR" validate.log
+      - name: Commit and open the pull request
+        if: env.NOTHING != '1'
+        run: |
+          COUNT=$(git diff --name-only -- data/places | wc -l)
+          BR="data/story-batch-${GITHUB_RUN_ID}"
+          git config user.name "connected-earth-bot"; git config user.email "actions@users.noreply.github.com"
+          git checkout -B "$BR"
+          git add -- data/places
+          git commit -m "Stories: $COUNT places from the judged Gemini drafts (#779)"
+          git push -f origin "$BR"
+          gh pr create --base main --head "$BR" --title "Stories for $COUNT places (judged Gemini drafts, #779)" --body-file body.md
+          # Approve the held pull_request run of this branch (github-actions[bot] pull requests are held as action_required; tested on data-refresh-dashboard 1 Dec, #1218)
+          SHA="$(git rev-parse HEAD)"; sleep 20
+          for r in $(gh api "repos/${GITHUB_REPOSITORY}/actions/runs?head_sha=${SHA}&event=pull_request" --jq '.workflow_runs[]|select(.conclusion=="action_required")|.id'); do
+            if gh api -X POST "repos/${GITHUB_REPOSITORY}/actions/runs/${r}/approve" >/dev/null; then echo "approved run ${r}"; else echo "approving run ${r} was refused"; fi
+          done

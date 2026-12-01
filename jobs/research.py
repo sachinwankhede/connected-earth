@@ -2,7 +2,7 @@
 """research.py <place id>: gather the source material for one place into research/<id>.md (for writing and checking its story and links).
 Version 1 contents: Wikipedia text of the place's article(s), the place's own data (species, current story), and what GloBI records
 say about each feeding link. Every item names its source and the date it was retrieved. Capped at about 40 KB.
-Run by the data-research workflow (open internet); set RESEARCH_OFFLINE=1 to skip the web calls when testing the layout."""
+Run by the data-gemini-stories workflow (research job) (open internet); set RESEARCH_OFFLINE=1 to skip the web calls when testing the layout."""
 import datetime, json, os, re, sys, urllib.parse
 here = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(here)
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'lib'))
