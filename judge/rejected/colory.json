@@ -1,0 +1,26 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "flagged by a person after the judge passed it",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lory State Park is a forest located west of the city of Fort Collins, Colorado, and west of Horsetooth Reservoir. It features mountain biking, hiking, horseback riding, and rock climbing.",
+ "matters": "The park provides a natural habitat for species such as the mule deer, black bear, and abert's squirrel.",
+ "id": "colory",
+ "name": "Lory State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1369,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 1417,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1369
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-01T18:18:11+00:00",
+ "rejected": "spot check (Claude, 1 Dec): the story calls a state park \"a forest\" (the place's Kind label leaked into the sentence); the judge flagged the same wording on capacheco and caredrockcanyon"
+}
