@@ -130,7 +130,8 @@ class Places:
             return _res('add', 'refused', None, dry, steps, 'id')
         steps, place, commit = gather(cand, pid)
         steps = {'identity': {'result': 'found', 'detail': 'new'}, 'id': {'result': 'found', 'detail': pid}, **steps}
-        failed = [s for s in contracts.PLACE_REQUIRED if steps.get(s, {}).get('result') != 'found']
+        ok = ('found', 'dry') if dry else ('found',)   # 'dry': a step that needs a paid call (the story) is not made in a dry run, and is not a failure there
+        failed = [s for s in contracts.PLACE_REQUIRED if steps.get(s, {}).get('result') not in ok]
         if failed:
             self._refuse(ledger, key, steps, failed[0], day, dry)
             return _res('add', 'refused', None, dry, steps, failed[0])

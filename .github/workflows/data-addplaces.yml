@@ -1,6 +1,6 @@
 name: data-addplaces
 # By hand only (#1214, part of #1218; docs/ADD-PLACE.md). Adds places through jobs/addplace.py and the place writer (lib/places.py): a candidate is added whole or refused with every step recorded in data/ledger/place.json. dry = yes (the default) looks everything up and writes nothing.
-# Needs no secret: only GITHUB_TOKEN. Downloads go through lib/fetch.py (hosts listed in lib/allowed_sources.json).
+# Secrets: GITHUB_TOKEN, and GEMINI_API_KEY for the story step only (owner decision 1 Dec, CLAUDE.md ground rule 4): passed to the one step that runs jobs/addplace.py, only on a live run (dry = no), runs from main, never on pull_request; a live run adds at most 25 places (jobs/addplace.py MAX_LIVE), two Gemini calls each, 15 s apart. Downloads go through lib/fetch.py (hosts listed in lib/allowed_sources.json).
 on:
   workflow_dispatch:
     inputs:
@@ -13,6 +13,7 @@ permissions:
 concurrency: data-places
 jobs:
   run:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 150
     env:
@@ -23,6 +24,8 @@ jobs:
         with: { ref: main }
       - run: pip install pillow jsonschema
       - name: Run
+        env:
+          GEMINI_API_KEY: ${{ github.event.inputs.dry == 'no' && secrets.GEMINI_API_KEY || '' }}
         run: |
           set +e
           ARGS=(--candidates "$CANDIDATES")
