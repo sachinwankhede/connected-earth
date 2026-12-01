@@ -26,6 +26,7 @@
     ]
   },
   "ledgerHoldDays": 30,
+  "obligateScavengers": {"families": ["Cathartidae"], "genera": ["Gyps", "Aegypius", "Necrosyrtes", "Gypaetus", "Torgos", "Trigonoceps", "Sarcogyps"], "_note": "D6 (owner, 1 Dec): a species that lives on carrion cannot be eaten-by-kind e: every link to it as consumer is scavenged (s). Taken from the taxonomy (family or genus), so no new attribute on the species row. Facultative scavengers (bears, wolves, foxes, corvids, ...) are not listed and are never changed. Neophron and Gypohierax are left out on purpose (they also take eggs, small prey or fruit)."},
   "species": {
     "required": {
       "taxon": [

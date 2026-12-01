@@ -1,10 +1,10 @@
 name: data-diets
-# Manual only (#399). Makes the kind of each eating link (eaten or scavenged) the majority one in every place, with jobs/diets_resolve.py, and opens ONE data pull request
+# Manual only (#399). D6 (owner 1 Dec): makes every link whose consumer is an obligate scavenger (lib/contracts.json obligateScavengers) scavenged; with a min it also makes the kind of each eating link the majority one, with jobs/diets_resolve.py, and opens ONE data pull request
 # with the list of what changed and what was left alone. Never merges. Evidence levels are not touched.
 on:
   workflow_dispatch:
     inputs:
-      min: { description: "Smallest share of places the majority kind must have (0 to 1)", default: "0.9" }
+      min: { description: "Blank = only D6 (obligate scavengers: every link scavenged). A number (0 to 1) also applies the majority kind where that share of places agree; facultative scavengers change only then", default: "" }
 permissions:
   contents: write
   pull-requests: write
@@ -21,7 +21,7 @@ jobs:
         with: { node-version: 22, cache: npm }
       - run: npm ci
       - name: Make the kind the same in every place
-        run: python3 jobs/diets_resolve.py --min "${{ github.event.inputs.min }}" --report /tmp/diets.md
+        run: M="${{ github.event.inputs.min }}"; python3 jobs/diets_resolve.py ${M:+--min "$M"} --report /tmp/diets.md
       - name: Checks
         run: |
           [ -n "$(git status --porcelain)" ] || exit 0
