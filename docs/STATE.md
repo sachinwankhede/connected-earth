@@ -330,3 +330,4 @@ Done 10 Nov: #591 (#596); #303 and #558 were already done and closed; #406 step 
 - 1 Dec (#1286): `readonly-placecandidates` country mode now prints the same paste-ready JSON line for `data-addplaces` as state mode (first 25).
 - 1 Dec (#1218, owner: yes): CLAUDE.md "Data jobs and workflows" gets the rule that a new job or workflow names its owner and why it is not an operation of the writer, and that one-off cleanups are removed in the PR that finishes them (owner-merged).
 - 1 Dec (#1214): `data-refresh-dashboard` (weekly, Wednesday) now opens one issue 'Data audit: problems to fix' (theme:data, status:ready) when the dashboard's problem count is above zero, updates it on repeats and closes it when the count is back to 0. The count today is 1 (a node picture no place shows). Owner-merged (`.github/**`).
+- 1 Dec (#1214 closed): the journeys writer (add, update, delete) is its own item #1293 (status:idea, needs the owner's go-ahead on the design).
