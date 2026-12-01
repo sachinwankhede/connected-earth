@@ -1,10 +1,10 @@
-name: screens
+name: screenshots
 # Screenshots of key screens at a phone size for every pull request that changes the app (#566). Informational: it never blocks a merge and is not part of `gate`.
 # It builds the pages, takes the pictures with tests/screens/screens.mjs, keeps them on the `screens` branch (one folder per pull request, one commit holding everything,
 # so the branch does not grow) and comments the pictures on the pull request. Chromium here is desktop Chromium at a phone size; a second set is taken in Playwright's WebKit with an iPhone profile (#598). Neither is a real iPhone: that check stays the last step.
 on:
   pull_request:
-    paths: ['src/**', 'build/**', 'tests/screens/**', 'tests/app/helper.mjs', 'package*.json', '.github/workflows/screens.yml']
+    paths: ['src/**', 'build/**', 'tests/screens/**', 'tests/app/helper.mjs', 'package*.json', '.github/workflows/screenshots.yml']
   workflow_dispatch:
     inputs:
       ref: { description: 'Branch to take the pictures of (no comment is made; the pictures go to the screens branch under ref-<name>)', required: true }
