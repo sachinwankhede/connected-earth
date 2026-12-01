@@ -13,6 +13,15 @@ class Input(unittest.TestCase):
             with self.assertRaises(ValueError): A.parse(bad)
         self.assertEqual(len(A.parse('[{"name": "x", "state": "IL", "lat": 1, "lon": 1}]')), 1)
 
+    def test_a_candidate_outside_the_us_takes_a_country_instead_of_a_state(self):
+        self.assertEqual(len(A.parse('[{"name": "Indio Maiz Biological Reserve", "country": "Nicaragua", "lat": 11.08, "lon": -84.1}]')), 1)
+        with self.assertRaises(ValueError): A.parse('[{"name": "x", "lat": 1, "lon": 1}]')
+
+    def test_where_of_names_a_state_or_a_country_and_none_when_unknown(self):
+        self.assertEqual(A.where_of({'state': 'IL'}), 'Illinois')
+        self.assertEqual(A.where_of({'country': 'Nicaragua'}), 'Nicaragua')
+        self.assertIsNone(A.where_of({'country': 'Atlantis'})); self.assertIsNone(A.where_of({'state': 'ZZ'}))
+
 
 class Nodes(PT.Base):
     def test_a_node_with_no_row_is_left_out_with_its_links(self):
@@ -28,6 +37,10 @@ class Nodes(PT.Base):
         steps, place, commit = A.gather_for(self.d)({'name': 'X Park', 'state': 'ZZ', 'lat': 1, 'lon': 1}, 'zzx')
         self.assertEqual(steps['web']['result'], 'missing'); self.assertIsNone(place)
         self.assertTrue(all(steps[s]['result'] == 'skipped' for s in ('species', 'article', 'outline', 'picture')))
+
+    def test_an_unknown_country_is_a_missing_step_not_a_crash(self):
+        steps, place, commit = A.gather_for(self.d)({'name': 'X Park', 'country': 'Atlantis', 'lat': 1, 'lon': 1}, 'xxpark')
+        self.assertEqual(steps['web']['result'], 'missing'); self.assertIn('unknown country', steps['web']['detail']); self.assertIsNone(place)
 
 
 class Run(PT.Base):
