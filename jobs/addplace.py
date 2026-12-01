@@ -10,6 +10,7 @@ A candidate is a place and nothing about its species. Identity runs first (a dup
   article  the place's own Wikipedia article (jobs/wikinames.py: the title must name a park, lie within 25 km and be close to the name); no article, no place
   outline  the boundary (jobs/bounds.py, PAD-US)
   picture  a licensed place picture (jobs/placepictures.py sources, lib/place_sources.py), looked for in a scratch folder
+  story    the story and why-it-matters, written by the model from the research text (jobs/research.py build) and read by a second model (jobs/ai_task.py Judge); refused when rejected or flagged; the research hash goes to data/place_inputs.json. Needs GEMINI_API_KEY; a dry run makes no call.
 The writer refuses the candidate unless every required step was found, and writes nothing then (the refusal and every step go to data/ledger/place.json). When all passed, commit() writes the picture, the
 outline and its record and the order entry, and the writer writes the place file last. Nothing is written in a dry run. After a live run the workflow runs `pack` (food-web records) and the validator.
 Exit 0 when at least one place was added (or a dry run found nothing wrong), 1 when every candidate was refused or the input is wrong."""
@@ -88,7 +89,32 @@ def picture_step(place, scratch):
     return entry, open(os.path.join(scratch, 'photos', 'places', entry['f']), 'rb').read(), None
 
 
-def gather_for(root):
+MAX_LIVE = 25   # a live run adds at most this many places (a batch the owner can read in one sitting; also the cap on Gemini calls: two per place, 15 s apart)
+
+
+def story_step(place, tab, key, dry, pid, log=lambda *a: None):
+    """The story and why-it-matters: written by the model from the research text, then read by a second model against the same text (the stories and judge tasks of jobs/ai_task.py).
+    Returns (entry or None, research text, step). A draft the checks reject or the judge flags is refused; nothing is edited by hand. A dry run makes no call (result 'dry')."""
+    if dry: return None, None, {'result': 'dry', 'detail': 'dry run: no story is written (no Gemini call)'}
+    if not key: return None, None, {'result': 'missing', 'detail': 'GEMINI_API_KEY is not set'}
+    import research, llm, ai_task, gemini_stories as g
+    text = research.build(species.join(place, tab), pid)
+    where = place.get('place') or ', '.join(place.get('states') or []) or ''
+    prov = llm.get('gemini')
+    r = llm.complete(prov, llm.chain_for(prov, ','.join(g.MODELS)), g.SYSTEM, 'PLACE: %s (%s; %s)\n\nSOURCE TEXT:\n%s' % (place['name'], where, place.get('kind') or '', text[:g.RESEARCH_CHARS]), g.SCHEMA, key, 0.2, g.MAX_OUT, log=log)
+    if 'error' in r: return None, text, {'result': 'missing', 'detail': 'the writer model gave no draft: %s' % r['error']}
+    why = g.check(r['answer'], text)
+    if why: return None, text, {'result': 'missing', 'detail': 'draft rejected by the checks: %s' % why}
+    story, matters = r['answer']['story'].strip(), r['answer']['matters'].strip()
+    j = ai_task.Judge(); j.texts = {}
+    jr = llm.complete(prov, llm.chain_for(prov, ','.join(j.models)), j.system, 'PLACE: %s\n\nSTORY: %s\n\nWHY IT MATTERS: %s\n\nSOURCE TEXT:\n%s' % (place['name'], story, matters, text[:30000]), j.schema, key, 0, j.max_out, log=log)
+    if 'error' in jr: return None, text, {'result': 'missing', 'detail': 'the judge model gave no verdict: %s' % jr['error']}
+    flag = j.check(jr['answer'], text, None)
+    if flag: return None, text, {'result': 'missing', 'detail': 'the judge flagged the draft: %s | story: %s | why: %s' % (flag, story, matters)}
+    return {'story': story, 'matters': matters, 'writer': r['model'], 'judge': jr['model']}, text, {'result': 'found', 'detail': 'story by %s, passed by %s | story: %s | why: %s' % (r['model'], jr['model'], story, matters)}   # the text goes into the pull request body for the spot check
+
+
+def gather_for(root, key='', dry=False):
     tab = species.table(root)
 
     def gather(cand, pid):
@@ -118,7 +144,10 @@ def gather_for(root):
             steps['outline'] = {'result': 'found', 'detail': '%s, %d rings' % (o[0], len(o[1]))} if o else {'result': 'missing', 'detail': 'no PAD-US unit matches the name' if o is None else why}
             entry, jpg, pwhy = picture_step(place, scratch)
             steps['picture'] = {'result': 'found', 'detail': '%s | %s' % (entry.get('l', ''), entry.get('a', ''))} if entry else {'result': 'missing', 'detail': pwhy}
-            held = {'entry': entry, 'jpg': jpg, 'outline': o}
+            if all(steps[k]['result'] == 'found' for k in ('species', 'article', 'outline', 'picture')): sty, rtext, steps['story'] = story_step(place, tab, key, dry, pid)
+            else: sty, rtext = None, None; steps['story'] = {'result': 'skipped', 'detail': 'an earlier step failed (no paid call is made for a place that is refused anyway)'}
+            if sty: place.update(story=sty['story'], matters=sty['matters'])
+            held = {'entry': entry, 'jpg': jpg, 'outline': o, 'research': rtext if sty else None}
 
             def commit():
                 import place_photos as pp, outline_records as orc, journeydata
@@ -128,6 +157,8 @@ def gather_for(root):
                     f = os.path.join(root, 'data', 'outlines', pid + '.json'); os.makedirs(os.path.dirname(f), exist_ok=True)
                     json.dump({'n': held['outline'][0], 'r': held['outline'][1]}, open(f, 'w'), separators=(',', ':'), ensure_ascii=False)
                     rec = orc.OutlineRecords(root); rec.record(pid, 'padus', inputs=orc.outline_inputs(place)); rec.commit()
+                if held['research']:
+                    import place_inputs; pi = place_inputs.PlaceInputs(root); pi.set_story(pid, held['research']); pi.commit()   # the research text the story was written from (docs/DATA-RULES.md)
                 journeydata.add_segment(root, [pid], 'addplace')
             return steps, place, commit
         finally:
@@ -135,8 +166,8 @@ def gather_for(root):
     return gather
 
 
-def run_all(root, items, dry=False, gather=None):
-    w = PL.Places(root); ledger = creation_ledger.Ledger('place', root); gather = gather or gather_for(root)
+def run_all(root, items, dry=False, gather=None, key=None):
+    w = PL.Places(root); ledger = creation_ledger.Ledger('place', root); gather = gather or gather_for(root, os.environ.get('GEMINI_API_KEY', '') if key is None else key, dry)
     return [w.ensure(dict(c, wiki=c.get('wiki'), prefix=c.get('prefix', str(c['state']).lower())), gather, ledger, dry=dry) for c in items]
 
 
@@ -145,6 +176,7 @@ def main(argv=None):
     a = ap.parse_args(argv)
     try: items = parse(open(a.file).read() if a.file else a.candidates or '')
     except ValueError as ex: print('input error: %s' % ex); return 1
+    if not a.dry and len(items) > MAX_LIVE: print('input error: a live run adds at most %d places (got %d)' % (MAX_LIVE, len(items))); return 1
     res = run_all('.', items, a.dry)
     for r in res: print(json.dumps(r, ensure_ascii=False))
     n = {}; [n.__setitem__(r['status'], n.get(r['status'], 0) + 1) for r in res]

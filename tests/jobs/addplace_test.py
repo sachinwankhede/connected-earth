@@ -52,4 +52,46 @@ class Run(PT.Base):
         self.assertEqual((res[0]['status'], res[0]['id']), ('added', 'ilbrandnew'))
 
 
+class Story(PT.Base):
+    """The story step: written by one model, read by another, refused when rejected or flagged; a dry run makes no call."""
+    def place(self): return {'name': 'Brand New State Park', 'kind': 'Forest', 'states': ['Illinois'], 'nodes': [{'id': 'a', 'sp': 'ss00-x', 'xh': 0.1}], 'raw': [], 'ev': {}}
+
+    def run_step(self, answers, key='k', dry=False, check=None):
+        import llm, gemini_stories as g
+        from unittest import mock
+        seq = list(answers)
+        with mock.patch.object(llm, 'complete', side_effect=lambda *a, **k: seq.pop(0)), mock.patch.object(g, 'check', return_value=check), mock.patch('research.build', return_value='research text'):
+            return A.story_step(self.place(), species.table(self.d), key, dry, 'ilbrandnew')
+
+    def test_a_dry_run_makes_no_call_and_is_not_a_failure(self):
+        entry, text, step = self.run_step([], dry=True)
+        self.assertEqual((entry, step['result']), (None, 'dry'))
+        res = A.run_all(self.d, [{'name': 'Brand New State Park', 'state': 'IL', 'lat': 10.0, 'lon': 10.0}], dry=True, gather=lambda c, pid: ({**{s: {'result': 'found', 'detail': 'ok'} for s in contracts.PLACE_REQUIRED}, 'story': step}, PT.place(pid, imgwiki='Brand New Article'), lambda: None))
+        self.assertEqual(res[0]['status'], 'added')   # in a live run the same 'dry' step would refuse (see the next test)
+
+    def test_a_live_run_refuses_a_place_without_a_passing_story(self):
+        res = A.run_all(self.d, [{'name': 'Brand New State Park', 'state': 'IL', 'lat': 10.0, 'lon': 10.0}], gather=lambda c, pid: ({**{s: {'result': 'found', 'detail': 'ok'} for s in contracts.PLACE_REQUIRED}, 'story': {'result': 'missing', 'detail': 'flagged'}}, PT.place(pid, imgwiki='Brand New Article'), lambda: self.fail('commit must not run')))
+        self.assertEqual((res[0]['status'], res[0]['reason']), ('refused', 'story'))
+
+    def test_no_key_is_a_missing_step(self):
+        self.assertEqual(self.run_step([], key='')[2]['result'], 'missing')
+
+    def test_a_draft_the_checks_reject_is_refused(self):
+        step = self.run_step([{'answer': {'story': 's', 'matters': 'm'}, 'model': 'w'}], check='a number is not in the source')[2]
+        self.assertEqual(step['result'], 'missing'); self.assertIn('rejected by the checks', step['detail'])
+
+    def test_a_draft_the_judge_flags_is_refused_with_the_draft_in_the_detail(self):
+        step = self.run_step([{'answer': {'story': 'The story.', 'matters': 'Why.'}, 'model': 'w'}, {'answer': {'verdict': 'flag', 'problems': ['a claim the text does not support']}, 'model': 'j'}])[2]
+        self.assertEqual(step['result'], 'missing'); self.assertIn('judge flagged', step['detail']); self.assertIn('The story.', step['detail'])
+
+    def test_a_draft_the_judge_passes_is_found(self):
+        entry, text, step = self.run_step([{'answer': {'story': 'The story.', 'matters': 'Why.'}, 'model': 'w'}, {'answer': {'verdict': 'ok', 'problems': []}, 'model': 'j'}])
+        self.assertEqual((step['result'], entry['story'], entry['matters'], text), ('found', 'The story.', 'Why.', 'research text'))
+
+    def test_a_live_run_is_capped(self):
+        import io, contextlib
+        items = json.dumps([{'name': 'P%d' % i, 'state': 'IL', 'lat': 1, 'lon': 1} for i in range(A.MAX_LIVE + 1)]); f = os.path.join(self.d, 'c.json'); open(f, 'w').write(items)
+        with contextlib.redirect_stdout(io.StringIO()): self.assertEqual(A.main(['--file', f]), 1)
+
+
 if __name__ == '__main__': unittest.main()

@@ -45,8 +45,9 @@ def species_line(sp):
     """The species of a place as 'Common name (Latin name)', comma separated; a node without a name falls back to its id."""
     return ', '.join('%s (%s)' % (n.get('name') or n['id'], n.get('latin') or n.get('sp') or '') for n in sp)
 
-def main(pid):
-    e = load(pid); nodes = {n['id']: n for n in e['nodes']}; ev = e.get('ev') or {}
+def build(e, pid):
+    """The research text of one joined place (as load() returns it). main() writes it to research/<id>.md; the add-place job builds it before the place file exists."""
+    nodes = {n['id']: n for n in e['nodes']}; ev = e.get('ev') or {}
     name = lambda i: (nodes.get(i) or {}).get('name') or i
     out = ['# Research file: %s (%s)\n' % (e['name'], pid), 'Retrieved %s. Each section names its source. Nothing here is verified beyond what the source says.\n' % TODAY]
     out += ['## 1. Where the place is', '%s. Coordinates %s, %s. Kind: %s.\n' % (e.get('place'), e.get('lat'), e.get('lon'), e.get('kind'))]
@@ -79,6 +80,10 @@ def main(pid):
     out += ['### Links with no GloBI record (be careful with these)', '\n'.join('- ' + g for g in gaps) or '(none)', '']
     txt = '\n'.join(out)
     if len(txt) > CAP: txt = txt[:CAP] + '\n[...file capped]'
+    return txt
+
+def main(pid):
+    txt = build(load(pid), pid)
     os.makedirs(os.path.join(ROOT, 'research'), exist_ok=True)
     p = os.path.join(ROOT, 'research', pid + '.md'); open(p, 'w').write(txt + '\n'); print('wrote', p, len(txt), 'bytes')
 
