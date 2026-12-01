@@ -178,6 +178,23 @@ class PlaceRules(unittest.TestCase):
             v.PLACE_DUPLICATE_LIMIT = 1; self.assertEqual(v.place_errors(d), [])
         finally: v.PLACE_DUPLICATE_LIMIT = old
 
+    def test_a_place_id_with_capitals_or_a_dash_fails_p2(self):
+        v, d = self.tree({'Bad-Id': {'id': 'Bad-Id', 'name': 'Alpha Park', 'lat': 1, 'lon': 1}, 'ok1': {'id': 'ok1', 'name': 'Beta Park', 'lat': 50, 'lon': 50}})
+        errs = v.place_errors(d); self.assertEqual(len(errs), 1); self.assertIn('P2', errs[0])
+
+    def test_node_orphan_limit_exists_and_is_not_raised_n6(self):
+        import validate_data as v
+        self.assertLessEqual(v.NODE_ORPHAN_LIMIT, 1)   # 1 Dec: lake-titicaca; a pull request may lower it, never raise it
+
+    def test_an_empty_validate_run_fails_q2(self):
+        import subprocess
+        root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+        d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'data', 'places'))
+        for n in ('build', 'lib', 'src'): os.symlink(os.path.join(root, n), os.path.join(d, n))
+        os.symlink(os.path.join(root, 'data', 'geo'), os.path.join(d, 'data', 'geo'))
+        r = subprocess.run([sys.executable, os.path.join(d, 'build', 'validate.py')], capture_output=True, text=True)
+        self.assertEqual(r.returncode, 1); self.assertIn('no place files', r.stdout)   # no arguments and no places: a run that checked nothing is not a pass
+
     def test_filler_words_alone_do_not_make_two_places_one(self):
         v, d = self.tree({'a': {'id': 'a', 'name': 'Fort Alpha State Park', 'lat': 40.0, 'lon': -90.0}, 'b': {'id': 'b', 'name': 'Fort Beta State Park', 'lat': 40.01, 'lon': -90.0}})
         self.assertEqual(v.place_pairs(d), [])

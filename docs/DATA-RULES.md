@@ -37,14 +37,14 @@ Part of #1061, #1023 and #1211. Written after the bad-data cleanup of 22 to 26 N
 | N3 | Every node is linked to at least one other node. | validator | gate | |
 | N4 | Node ids and names are unique inside a place. | validator | gate | |
 | N5 | Resource nodes: a place has at least one abiotic and one decomposer node. | #1138, owner 24 Nov | gate | |
-| N6 | A node picture entry exists only for a concept some node shows. | #1183 | audit (orphans) | `NodePhotos.check()` does not list orphans. |
+| N6 | A node picture entry exists only for a concept some node shows. | #1183 | gate (limit 1, 1 Dec) | An orphan count over the limit fails `gate`; the limit can only go down. 1 today (`lake-titicaca`). |
 
 ## 3. Places
 
 | # | Rule | Source | Enforced now | Gap |
 |---|---|---|---|---|
 | P1 | 10 to 34 species nodes. | validator | gate | |
-| P2 | File name = id; id is lowercase letters and digits; country and state are ids from `geo.json`. | validator | gate | Two units with the same short id clash silently (`state.py`). |
+| P2 | File name = id; id is lowercase letters and digits; country and state are ids from `geo.json`. | validator | gate | Id format is a gate error since 1 Dec (the name-clash half is the place writer's identity step). |
 | P3 | 1 to 8 sources with title and https URL; a story is required when `matters` is set; tier and side are valid. | validator | gate | |
 | P4 | The food web matches its stamped record (`place_inputs`). | validator | gate | |
 | P5 | No place twice under two ids (sdponca and neponca). | DATA-PLAN lesson 6 | none | |
@@ -80,7 +80,7 @@ Part of #1061, #1023 and #1211. Written after the bad-data cleanup of 22 to 26 N
 | # | Rule | Source | Enforced now | Gap |
 |---|---|---|---|---|
 | Q1 | Data by jobs and pull requests; agents do not hand-edit data folders. | CLAUDE.md | convention | |
-| Q2 | Run `build/validate.py` with the place files, as CI does; with no arguments it checks nothing. | 26 Nov | none | Make the no-argument run fail or check all. |
+| Q2 | Run `build/validate.py` with the place files, as CI does; with no arguments it checks nothing. | 26 Nov | gate (1 Dec) | No arguments checks every place file; no place files at all fails. |
 | Q3 | A test does not depend on a real limit or on real data (fixtures, or it sets its own limits). | CLAUDE.md rule 9 | convention | |
 | Q4 | A test that stubs with `page.route` blocks the service worker. | #1078 | convention | Audit the other stubbing tests. |
 | Q5 | Combine related changes in one pull request when they use the same checks. | owner 26 Nov | convention | |

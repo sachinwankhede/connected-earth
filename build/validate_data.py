@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """validate_data.py [root]: format checks for the data files that are not places (places have build/validate.py).
 Species table, journeys, outlines, species pictures (by species id). Prints one line per problem and exits 1 if there is any."""
-import json, os, sys
+import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 DIRTY_AUTHOR_IS_ERROR = True   # the cleanauthors data merged on 15 Nov (#930), so the validator fails a place picture whose author is not in the stored form (lib/author_clean.py)
 OUTSIDE_IS_ERROR = True   # a place's own point more than 5 km outside its own outline (#977; lib/outline_check.py) fails a data pull request (#1004: the 22 places were fixed by jobs/fixoutlinepoints.py, 17 Nov)
@@ -41,6 +41,7 @@ def shared_imgwiki(root):
 # docs/ADD-PLACE.md section 3 (#1214, owner 30 Nov): a place's `id` is its file name, and no two places are the same place (the same name within the duplicate distance, or a point within the near distance that shares a distinctive word: lib/places.py identify).
 # PLACE_DUPLICATE_LIMIT holds the pairs that exist today (six, listed by the test); a pull request may lower it (merge or retire a place) but never raise it. The add process (lib/places.py) refuses a new duplicate.
 PLACE_DUPLICATE_LIMIT = 6
+NODE_ORPHAN_LIMIT = 1      # N6: an entry in photos/node_*.json for a concept no place shows. 1 today (1 Dec: lake-titicaca); a pull request may lower it, never raise it
 
 def place_pairs(root):
     """[(id, id)] of places that are the same place by lib/places.py's rules, sorted."""
@@ -66,6 +67,7 @@ def place_errors(root):
         if not f.endswith('.json'): continue
         try: e = json.load(open(os.path.join(full, f)))
         except (OSError, ValueError): continue
+        if not re.fullmatch(r'[a-z][a-z0-9]*', f[:-5]) and f not in ('order.json', 'links.json'): errs.append('place file %s: an id is lowercase letters and digits and starts with a letter (P2)' % f)
         if isinstance(e, dict) and 'id' in e and e['id'] != f[:-5]: errs.append('place file %s: its id is %r; the id is the file name (P1, docs/ADD-PLACE.md)' % (f, e.get('id')))
     pairs = place_pairs(root)
     if len(pairs) > PLACE_DUPLICATE_LIMIT: errs.append('places that are the same place: %d pairs, over the limit of %d (P3): add places through lib/places.py, which refuses a duplicate. Pairs: %s' % (len(pairs), PLACE_DUPLICATE_LIMIT, ', '.join('%s/%s' % p for p in pairs[:5])))
@@ -262,7 +264,8 @@ def check(root):
     npw = node_photos.NodePhotos(root); errs += npw.check()
     try: concept_ids = node_photos.concepts(root)
     except SystemExit: concept_ids = None   # a node names a species row that is not there: that is reported above, and the orphan list waits for it
-    orphan = npw.orphans(concept_ids) if concept_ids is not None else []   # a picture, miss or ledger entry for a concept no place shows any more: a warning that lists them (nothing is deleted; #1183)
+    orphan = npw.orphans(concept_ids) if concept_ids is not None else []
+    if len(orphan) > NODE_ORPHAN_LIMIT: errs.append('photos/node_*.json: %d entr(ies) name a concept no place shows, over the limit of %d (N6): remove them with their writer (lib/node_photos.py remove)' % (len(orphan), NODE_ORPHAN_LIMIT))   # a picture, miss or ledger entry for a concept no place shows any more: a warning that lists them (nothing is deleted; #1183)
     if orphan: warns.append('photos/node_*.json: %d entr(ies) name a concept no place shows (%d pictures, %d missing, %d tried), first %s' % (len(orphan), sum(1 for n, _ in orphan if n == 'node_pictures.json'), sum(1 for n, _ in orphan if n == 'node_missing.json'), sum(1 for n, _ in orphan if n == 'node_tried.json'), ', '.join('%s:%s' % x for x in orphan[:5])))
     import outline_check; far = outline_check.outside(root, 5.0)   # a point far outside its own outline means a wrong point or the wrong outline (#977, docs/DATA-AUDIT.md)
     if far: (errs if OUTSIDE_IS_ERROR else warns).append('%d place point(s) lie more than 5 km outside their own outline, first %s' % (len(far), ', '.join('%s (%s km)' % (pid, d) for d, pid in far[:5])))
