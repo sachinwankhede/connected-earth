@@ -62,7 +62,13 @@ jobs:
         run: python3 build/pages_payload.py
       - name: Size budget
         run: python3 build/budget.py
-      - run: npx playwright install --with-deps chromium
+      - name: "Install the browser (retried: the apt mirror times out now and then, #1281)"
+        run: |
+          for i in 1 2 3; do
+            npx playwright install --with-deps chromium && exit 0
+            echo "browser install failed (attempt $i of 3)"; sleep $((i * 20))
+          done
+          exit 1
       - name: Browser tests
         run: |
           set +e
@@ -170,8 +176,14 @@ jobs:
       - name: Size budget
         if: ${{ !cancelled() }}   # keep going: a failed data check must not skip the browser install the real-data tests below need (#881)
         run: python3 build/budget.py
-      - run: npx playwright install --with-deps chromium
+      - name: "Install the browser (retried: the apt mirror times out now and then, #1281)"
         if: ${{ !cancelled() }}
+        run: |
+          for i in 1 2 3; do
+            npx playwright install --with-deps chromium && exit 0
+            echo "browser install failed (attempt $i of 3)"; sleep $((i * 20))
+          done
+          exit 1
       - name: One smoke test (the fixture build opens; the real-data smoke test runs in the next step)
         if: ${{ !cancelled() }}
         run: node --test --test-timeout=300000 tests/app/smoke.test.mjs
