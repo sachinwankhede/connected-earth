@@ -11,12 +11,11 @@ Date: 1 Dec 2026. Counts: 41 workflows, 66 scripts under `jobs/`. Owner 1 Dec: k
 
 ## Workflows
 
-### keep (27)
+### keep (26)
 
 - `ci.yml`: the checks; 2,050 runs in 30 days
 - `data-addplaces.yml`: the place add writer
 - `data-addspecies.yml`: the species add writer
-- `data-after-promote.yml`: starts pictures for newly promoted parks. It fires on every pull request (865 runs in 30 days) to look at the branch name; narrow its trigger so it does not
 - `data-deleteplaces.yml`: the place delete writer
 - `data-deletespecies.yml`: the species delete writer
 - `data-gemini-stories.yml`: owner 1 Dec: keep for now
@@ -25,7 +24,7 @@ Date: 1 Dec 2026. Counts: 41 workflows, 66 scripts under `jobs/`. Owner 1 Dec: k
 - `data-journeys.yml`: owner 1 Dec: keep; journeys will get add, update, delete writers like places and species
 - `data-outlines.yml`: weekly outline retry
 - `data-pictures.yml`: the one picture job for every kind, scheduled
-- `data-promote.yml`: pilot to main promotion; no run in 30 days only because nothing was promoted
+- `data-promote.yml`: (owner 1 Dec: keep; later route its `stage` change through `lib/places.py` so one writer changes a place) pilot to main promotion; no run in 30 days only because nothing was promoted
 - `data-refresh-dashboard.yml`: the one dashboard refresh (runs identity and row titles itself), scheduled
 - `data-research.yml`: research text for stories (make it call-only: data-story-run calls it)
 - `data-story-batch.yml`: one story pull request (make it call-only)
@@ -46,8 +45,9 @@ Date: 1 Dec 2026. Counts: 41 workflows, 66 scripts under `jobs/`. Owner 1 Dec: k
 - `data-fixcoords.yml`: a place-update operation plus the gate rule on points outside their outline
 - `data-regenplaces.yml`: a "rebuild the web" operation of the place writer (update)
 
-### retire (10)
+### retire (11)
 
+- `data-after-promote.yml`: only chains data-pictures after a promote PR merges, and fires on every PR (865 runs in 30 days). Add already gathers a picture and the scheduled data-pictures picks up any gap
 - `data-cleanwikis.yml`: a one-off cleanup (#1038), last run 17 Nov
 - `data-gemini-trial.yml`: a five-row API trial, done
 - `data-identity.yml`: duplicate of data-refresh-dashboard, which runs identity.py
