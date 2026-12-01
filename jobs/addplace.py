@@ -70,7 +70,8 @@ def resolve_nodes(place, tab):
 
 
 def article_step(place, full):
-    import wikinames
+    import wikinames, wm
+    wikinames.wm = wm
     pg, note = wikinames.choose(place['name'], full, place['lat'], place['lon'], wikinames.lookup(place['name'], full))
     if not pg: return None, note
     return pg, note
