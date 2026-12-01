@@ -4177,6 +4177,22 @@
 "width": 330,
 "wiki": "Illini State Park"
 },
+"ilkankakeeriver": {
+"a": "Jim Roberts",
+"checkedAt": "2026-12-01T03:21:17.299517+00:00",
+"f": "ilkankakeeriver.jpg",
+"fetchedAt": "2026-12-01T03:21:17.299517+00:00",
+"height": 184,
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"mt": "image/jpeg",
+"p": "https://commons.wikimedia.org/wiki/File:Windrose_Site-Kankakee_River_State_Park.jpg",
+"reviewStatus": "approved",
+"sha256": "0bac1041e2b9d3d0e6d91996487cf9972d889809a169748e8dab73a191384a54",
+"w": "https://en.wikipedia.org/wiki/Kankakee_River_State_Park",
+"width": 330,
+"wiki": "Kankakee River State Park"
+},
 "illakemurphysboro": {
 "a": "hammer from so. illinois u.s.a.",
 "checkedAt": "2026-11-01T00:35:53.296847+00:00",
