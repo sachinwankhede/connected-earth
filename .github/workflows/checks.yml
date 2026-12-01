@@ -62,7 +62,7 @@ jobs:
         run: python3 build/pages_payload.py
       - name: Size budget
         run: python3 build/budget.py
-      - name: Install the browser (retried, because the apt mirror times out now and then, #1281)
+      - name: "Install the browser (retried: the apt mirror times out now and then, #1281)"
         run: |
           for i in 1 2 3; do
             npx playwright install --with-deps chromium && exit 0
@@ -176,7 +176,7 @@ jobs:
       - name: Size budget
         if: ${{ !cancelled() }}   # keep going: a failed data check must not skip the browser install the real-data tests below need (#881)
         run: python3 build/budget.py
-      - name: Install the browser (retried, because the apt mirror times out now and then, #1281)
+      - name: "Install the browser (retried: the apt mirror times out now and then, #1281)"
         if: ${{ !cancelled() }}
         run: |
           for i in 1 2 3; do
