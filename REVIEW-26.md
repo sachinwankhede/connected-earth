@@ -1,5 +1,35 @@
 # REVIEW-26.md
 
+## Müllerthal and Upper Sûre forests (`xluxembourg`)
+
+**Story** (42 words): The Mullerthal region is located in the east of Luxembourg and is dominated by craggy terrain, thick forests, caves, and small streams. The Upper Sûre Lake is a large reservoir in north-western Luxembourg created by the Esch-sur-Sûre Dam built in the 1950s.
+
+**Why it matters** (34 words): The region around the reservoir forms the Upper Sûre Natural Park, and the surrounding valley has been designated as a Ramsar site since 2004. The lake has a very high level of water quality.
+
+## Lake Ohrid Region (`xmacedonia`)
+
+**Story** (29 words): Lake Ohrid straddles the mountainous border between North Macedonia and Albania. It is one of Europe's deepest and oldest lakes, containing clear water and more than 200 endemic species.
+
+**Why it matters** (23 words): It has a unique aquatic ecosystem of worldwide importance. The lake shelters numerous endemic species, including the Ohrid trout and the Dalmatian pelican.
+
+## Codru Nature Reserve (Codrii) (`xmoldova`)
+
+**Story** (40 words): Codru Nature Reserve is a scientific reserve located in Străşeni District, Moldova. Established in 1971, it encompasses 5,177 hectares of protected forest ecosystem. The reserve is situated in the central part of Moldova and includes the Condriȓa forest reserve area.
+
+**Why it matters** (26 words): The Codru Reserve is the single known Moldovan location for the gastropod species Bulgarica cana and protects part of the forest ecosystem of the Codri area.
+
+## Hukaung Valley Tiger Reserve (`xmyanmar`)
+
+**Story** (33 words): Hukaung Valley Tiger Reserve is a protected area in northern Myanmar, covering 17,373.57 square kilometers in the Hukawng Valley. Established in 2004 and extended in 2010, it harbours evergreen and mixed deciduous forests.
+
+**Why it matters** (24 words): The valley is known as a habitat of tigers and the extremely rare leaf muntjac, also called the phet-gyi, dwarf deer or leaf deer.
+
+## Lagoons of New Caledonia: Reef Diversity and Associated Ecosystems (`xnewcal`)
+
+**Story** (38 words): The Lagoons of New Caledonia are located in New Caledonia in the South Pacific. The New Caledonian barrier reef surrounds Grande Terre and reaches a length of 1,500 kilometres. The reef encloses a lagoon of 24,000 square kilometres.
+
+**Why it matters** (32 words): The reef has great species diversity with a high level of endemism, hosting the third-largest population of endangered dugongs on Earth and serving as an important nesting site for green sea turtles.
+
 ## Indio Maiz Biological Reserve (`xnicaragua`)
 
 **Story** (52 words): Indio Maiz Biological Reserve covers about 3,180 square kilometers on the southeastern corner of Nicaragua bordering the San Juan River and Costa Rica. It is one of the largest protected lowland forest systems in Central America and is rich in biodiversity, providing a home for jaguars, Baird's tapirs, and great green macaws.
@@ -59,34 +89,4 @@
 **Story** (46 words): Nyungwe Forest National Park is located in southwestern Rwanda, covering approximately 1,019 square kilometres of rainforest, bamboo, grassland, swamps, and bogs. Established in 2004, it reaches a maximum altitude of 3,000 metres at Mount Bigugu. It is widely considered the best preserved montane rainforest in Africa.
 
 **Why it matters** (37 words): The park is a priority for conservation in Africa, containing 13 primate species and a high number of restricted-range species found only in the Albertine Rift montane forests ecoregion. It shelters colonies of chimpanzees and Angola colobus.
-
-## Farasan Islands Marine Reserve (`xsaudi`)
-
-**Story** (51 words): The Farasan Islands Marine Reserve spans 1050 km² in the southeastern Red Sea within Saudi Arabia, featuring nearly 200 coral islands and islets. It is home to the Arabian gazelle and hosts migratory birds in winter. Oceanic animals such as dugongs and sea turtles also live in the warm shallow sea.
-
-**Why it matters** (24 words): The reserve shelters vulnerable and endangered species like dugongs and green and hawksbill sea turtles, and protects the Arabian gazelle in its natural habitat.
-
-## Djoudj National Bird Sanctuary (`xsenegal`)
-
-**Story** (42 words): Djoudj National Bird Sanctuary lies on the southeast bank of the Senegal River in Senegal. Covering an area of 16,000 hectares, it is the world's 3rd largest ornithological reserve. It provides wetland habitats for large populations of pelicans, flamingos, crocodiles, and manatees.
-
-**Why it matters** (28 words): It is a World Heritage Site that serves as a very popular wintering site for migrating birds crossing the Sahara, including aquatic warblers and millions of other birds.
-
-## Đerdap National Park (`xserbia`)
-
-**Story** (34 words): Đerdap National Park stretches along the right bank of the Danube River in Serbia. Established in 1974, the forest park spans 63,786.5 hectares and features the long Đerdap gorge, mountainous terrain, caves, and springs.
-
-**Why it matters** (26 words): The heavily forested area is rich in animal life and provides a protected habitat for diverse plant species and rare wildlife such as the Eurasian lynx.
-
-## Gola Rainforest National Park (`xsierra`)
-
-**Story** (31 words): Gola Rainforest National Park protects Sierra Leone's largest tract of rainforest, covering 71,070 ha in the east of the country. It is home to western chimpanzees, pygmy hippopotamuses, and forest elephants.
-
-**Why it matters** (32 words): The park forms part of the Upper Guinea Forest, a biodiversity hotspot that stretches from Guinea to Togo. It is designated as a World Heritage Site as part of the Gola-Tiwai complex.
-
-## Korean Demilitarized Zone (`xskorea`)
-
-**Story** (37 words): The Korean Demilitarized Zone is a strip of land running across the Korean Peninsula in South Korea. Established in 1953, it is 250 kilometers long and about 4 kilometers wide, serving as a heavily militarized border barrier.
-
-**Why it matters** (22 words): A population of the long-tailed goral, an endangered species classified as South Korean natural monument 217, exists in the Korean Demilitarized Zone.
 

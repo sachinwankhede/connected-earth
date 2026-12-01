@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Montaña de Oro State Park is located in California, USA, in Central Coastal California. It consists of 8,000 acres of cliffs, shoreline, sandy beaches, dunes, coastal plains, streams, canyons, and hills, including Valencia Peak.",
+ "matters": "The park features marine protected areas offshore from the Morro Bay area that help conserve ocean wildlife and marine ecosystems.",
+ "id": "camontaadeoro",
+ "name": "Montaña de Oro State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2151,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2196,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2151
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-01T15:07:50+00:00"
+}

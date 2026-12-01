@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Mount San Jacinto State Park is in California, USA, in the San Jacinto Mountains. It encompasses the weathered granite summit of Mount San Jacinto, which reaches 10,834 feet above sea level.",
+ "matters": "Part of the natural area is old-growth forest recognized by the Old-Growth Forest Network. A majority of the park is within the Santa Rosa and San Jacinto Mountains National Monument.",
+ "id": "camountsanjacinto",
+ "name": "Mount San Jacinto State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1898,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 1944,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1898
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-01T15:11:36+00:00"
+}

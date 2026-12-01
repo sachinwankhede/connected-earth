@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-426 accepted by the checks, 22 rejected. Nothing here is in a place file yet. Read one page at a time:
+431 accepted by the checks, 22 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to Gulf State Park
 - [REVIEW-02.md](REVIEW-02.md): Joe Wheeler State Park to De Gray State Park
@@ -16,19 +16,19 @@
 - [REVIEW-12.md](REVIEW-12.md): Chattahoochee Bend State Park to Providence Canyon Outdoor Recreation Area
 - [REVIEW-13.md](REVIEW-13.md): Reed Bingham State Park to Mauna Kea State Recreation Area
 - [REVIEW-14.md](REVIEW-14.md): Nā Pali Coast State Park to Honey Creek State Park
-- [REVIEW-15.md](REVIEW-15.md): Lake Ahquabi State Park to Ha Ha Tonka State Park
-- [REVIEW-16.md](REVIEW-16.md): Harry S Truman State Park to Canaveral National Seashore
-- [REVIEW-17.md](REVIEW-17.md): Cape Hatteras National Seashore to Florissant Fossil Beds National Monument
-- [REVIEW-18.md](REVIEW-18.md): Fort Pulaski National Monument to Padre Island National Seashore
-- [REVIEW-19.md](REVIEW-19.md): Pictured Rocks National Lakeshore to Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site
-- [REVIEW-20.md](REVIEW-20.md): Iguazú National Park to Shiretoko
-- [REVIEW-21.md](REVIEW-21.md): Sian Ka'an Biosphere Reserve to Yasuní National Park
-- [REVIEW-22.md](REVIEW-22.md): Band-e Amir National Park to Zapata Swamp
-- [REVIEW-23.md](REVIEW-23.md): Troodos Mountains to Mole National Park
-- [REVIEW-24.md](REVIEW-24.md): Vikos-Aoös National Park to Korgalzhyn State Nature Reserve (Tengiz-Korgalzhyn Lakes)
-- [REVIEW-25.md](REVIEW-25.md): Kerguelen Islands (French Southern Lands reserve) to Lagoons of New Caledonia: Reef Diversity and Associated Ecosystems
-- [REVIEW-26.md](REVIEW-26.md): Indio Maiz Biological Reserve to Korean Demilitarized Zone
-- [REVIEW-27.md](REVIEW-27.md): Triglav National Park to Marawah Marine Biosphere Reserve
-- [REVIEW-28.md](REVIEW-28.md): Cairngorms National Park to Joseph H. Williams Tallgrass Prairie Preserve
-- [REVIEW-29.md](REVIEW-29.md): Allegheny National Forest to South Luangwa National Park
+- [REVIEW-15.md](REVIEW-15.md): Lake Ahquabi State Park to Current River State Park
+- [REVIEW-16.md](REVIEW-16.md): Edward "ted" and Pat Jones-confluence Point State Park to Urban St. Louis
+- [REVIEW-17.md](REVIEW-17.md): Agate Fossil Beds National Monument to Delaware Water Gap National Recreation Area
+- [REVIEW-18.md](REVIEW-18.md): Devils Tower National Monument to Lake Roosevelt National Recreation Area
+- [REVIEW-19.md](REVIEW-19.md): Lava Beds National Monument to Wupatki National Monument
+- [REVIEW-20.md](REVIEW-20.md): Cocos Island National Park to Ogasawara Islands
+- [REVIEW-21.md](REVIEW-21.md): El Pinacate and Gran Desierto de Altar Biosphere Reserve to Whale Sanctuary of El Vizcaíno
+- [REVIEW-22.md](REVIEW-22.md): Western Caucasus to Ulu Temburong National Park
+- [REVIEW-23.md](REVIEW-23.md): Pirin National Park to Falkland Islands: Saunders Island and surrounding sea
+- [REVIEW-24.md](REVIEW-24.md): Colo-i-Suva Forest Reserve to The Burren
+- [REVIEW-25.md](REVIEW-25.md): Hula Valley (Hula Nature Reserve and Agamon Hula) to Curonian Spit
+- [REVIEW-26.md](REVIEW-26.md): Müllerthal and Upper Sûre forests to Nyungwe Forest National Park
+- [REVIEW-27.md](REVIEW-27.md): Farasan Islands Marine Reserve to Nino Konis Santana National Park
+- [REVIEW-28.md](REVIEW-28.md): Fazao-Malfakassa National Park to Cape Cod National Seashore
+- [REVIEW-29.md](REVIEW-29.md): Pascagoula River to South Luangwa National Park
 - [REVIEW-rejected.md](REVIEW-rejected.md): 22 drafts the checks refused

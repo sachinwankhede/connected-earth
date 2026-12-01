@@ -1,0 +1,21 @@
+{
+ "story": "Lake of Three Fires State Park is a state park in Taylor County, Iowa, United States, covering 1,155 acres. Established in 1935, it is centered on an 85-acre lake and features camping facilities, six cabins, and ten miles of multi-use trails.",
+ "matters": "The park is named for a Potawatomi group that once lived there. Fish species in the lake include bluegill, bullhead, and crappie.",
+ "id": "ialakeofthreefires",
+ "name": "Lake of Three Fires State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-2",
+ "tokens": {
+  "promptTokenCount": 1440,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 1546,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1440
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-01T15:04:15+00:00"
+}

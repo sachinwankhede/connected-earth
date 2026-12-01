@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the Wikipedia section of the source text and are written in a clear, age-appropriate manner.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Mount Tamalpais State Park is located in Marin County, California, and features the 2,571 feet Mount Tamalpais. The mountain covers around 25,000 acres of mostly redwood and oak forests.",
+ "matters": "The park has about 60 miles of hiking trails connected to a larger, 200-mile network of trails in neighboring public lands. Muir Woods National Monument is surrounded by the state park.",
+ "id": "camounttamalpais",
+ "name": "Mount Tamalpais State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1960,
+  "candidatesTokenCount": 43,
+  "totalTokenCount": 2003,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1960
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-01T15:13:53+00:00"
+}

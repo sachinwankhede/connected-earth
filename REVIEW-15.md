@@ -18,6 +18,36 @@
 
 **Why it matters** (24 words): The park is a popular fishing site where the rare spotted bass can be found in the lake, alongside muskellunge, walleye, and channel catfish.
 
+## Lake Manawa State Park (`ialakemanawa`)
+
+**Story** (31 words): Lake Manawa State Park is located in Council Bluffs, Iowa. It is based around Lake Manawa, which was created by Missouri River flooding during the late 1800s in southwest Council Bluffs.
+
+**Why it matters** (22 words): The park features a paved trail that connects to the Western Trails Center, Council Bluffs trail system, and the Wabash Trace trail.
+
+## Lake of Three Fires State Park (`ialakeofthreefires`)
+
+**Story** (41 words): Lake of Three Fires State Park is a state park in Taylor County, Iowa, United States, covering 1,155 acres. Established in 1935, it is centered on an 85-acre lake and features camping facilities, six cabins, and ten miles of multi-use trails.
+
+**Why it matters** (22 words): The park is named for a Potawatomi group that once lived there. Fish species in the lake include bluegill, bullhead, and crappie.
+
+## Lake Wapello State Park (`ialakewapello`)
+
+**Story** (36 words): Lake Wapello State Park is located in Davis County in the U.S. state of Iowa, west of the town of Drakesville. The park focuses on recreational use of Lake Wapello, which is a 289-acre natural lake.
+
+**Why it matters** (17 words): The park contains Lake Wapello and features several hiking trails, including a 6.6-mile trail circumnavigating the lake.
+
+## Ledges State Park (`ialedges`)
+
+**Story** (44 words): Ledges State Park is located in Boone County, Iowa, United States, designated in 1924 as one of the first state parks. It features a sandstone gorge carved by Pea's Creek, a tributary of the Des Moines River, with bluffs up to 100 feet high.
+
+**Why it matters** (31 words): The park played an important role in the reintroduction of white-tailed deer across Iowa following the species's decline and extirpation from most parts of the state by the early 20th century.
+
+## Nine Eagles State Park (`ianineeagles`)
+
+**Story** (37 words): Nine Eagles State Park covers 1,100 acres in Decatur County, Iowa, United States, near Davis City. Located within a hilly area, it includes a 64-acre lake and 9 miles of hiking trails through forest and prairie landscapes.
+
+**Why it matters** (22 words): The park offers a 3-mile trail around the lake and features forest and prairie landscapes with amenities for fishing, boating, and camping.
+
 ## Mississippi River Floodplain (`mississippi`)
 
 **Story** (35 words): The Mississippi River Floodplain is located in the St. Louis region, across Missouri and Illinois. It features lakes and wetlands along the river corridor. Wildlife found here include the canvasback duck, white-tailed deer, and muskrat.
@@ -59,34 +89,4 @@
 **Story** (38 words): Current River State Park is a public recreation area occupying 839 acres along the Current River in Shannon County, Missouri. The park consists of land and buildings originally developed as the Alton Club in the 1930s and 1940s.
 
 **Why it matters** (18 words): Rustic buildings associated with the Alton Club were added to the National Register of Historic Places in 2005.
-
-## Edward "ted" and Pat Jones-confluence Point State Park (`moedwardtedandp`)
-
-**Story** (15 words): Edward "ted" and Pat Jones-confluence Point State Park is a forest located in Missouri, USA.
-
-**Why it matters** (28 words): The park is in Missouri, USA, where state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
-
-## Elephant Rocks State Park (`moelephantrocks`)
-
-**Story** (46 words): Elephant Rocks State Park is a geologic reserve in the Saint Francois Mountains in the U.S. state of Missouri. It features large granite boulders formed 1.4 billion years ago that resemble a train of pink circus elephants. The land was donated to the state in 1967.
-
-**Why it matters** (24 words): The park preserves a unique outcropping of Precambrian granite and includes an abandoned quarry. It is managed by the Missouri Department of Natural Resources.
-
-## Finger Lakes State Park (`mofingerlakes`)
-
-**Story** (59 words): Finger Lakes State Park is an unusual public recreation area in Boone County near the city of Columbia, Missouri, because the site was reclaimed after having been strip mined for coal. It consists of 1,138 acres and is adjacent to the Rocky Fork Lakes Conservation Area. The park features many hills and gullies crossed by trails for off-road vehicles.
-
-**Why it matters** (31 words): The park is one of two state parks in Missouri used for off-road vehicles. Its history is connected to mining, and it demonstrates the conversion of strip-mined land to recreational use.
-
-## Grand Gulf State Park (`mograndgulf`)
-
-**Story** (11 words): Grand Gulf State Park is a forest located in Missouri, USA.
-
-**Why it matters** (12 words): The park is part of the state parks system of Missouri, USA.
-
-## Ha Ha Tonka State Park (`mohahatonka`)
-
-**Story** (28 words): Ha Ha Tonka State Park is located in Missouri, USA. It features the ruins of an early 20th-century stone mansion modeled after European castles of the 16th century.
-
-**Why it matters** (25 words): The park features caves, sinkholes, and bluffs overlooking the lake, serving as a prominent example of karst topography shaped by the dissolution of soluble bedrock.
 

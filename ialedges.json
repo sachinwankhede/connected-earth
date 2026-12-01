@@ -1,0 +1,21 @@
+{
+ "story": "Ledges State Park is located in Boone County, Iowa, United States, designated in 1924 as one of the first state parks. It features a sandstone gorge carved by Pea's Creek, a tributary of the Des Moines River, with bluffs up to 100 feet high.",
+ "matters": "The park played an important role in the reintroduction of white-tailed deer across Iowa following the species's decline and extirpation from most parts of the state by the early 20th century.",
+ "id": "ialedges",
+ "name": "Ledges State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-2",
+ "tokens": {
+  "promptTokenCount": 2212,
+  "candidatesTokenCount": 114,
+  "totalTokenCount": 2326,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2212
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-01T15:04:47+00:00"
+}

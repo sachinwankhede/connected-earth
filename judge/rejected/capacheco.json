@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "Pacheco State Park is a forest"
+ ],
+ "reason": "The source text identifies the park as a California State Park located in the Diablo Range, but it does not classify the park itself as a forest.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Pacheco State Park is a forest located in California, USA, containing 6,890 acres in the Diablo Range. It is known for its vistas of the Central Valley and the Santa Clara Valley, and features impressive displays of colorful wildflowers in spring.",
+ "matters": "Wildlife in the park includes tule elk, deer, bobcat, coyote, fox, golden eagles, and several varieties of hawks. Park land is also used for cattle grazing during the winter and spring.",
+ "id": "capacheco",
+ "name": "Pacheco State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2009,
+  "candidatesTokenCount": 68,
+  "totalTokenCount": 2077,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2009
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-01T15:14:09+00:00",
+ "rejected": "Pacheco State Park is a forest"
+}

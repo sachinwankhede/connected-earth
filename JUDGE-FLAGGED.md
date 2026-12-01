@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-65 passed, 11 flagged. Read only these; the judge flags or passes and never edits.
+69 passed, 12 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -111,4 +111,14 @@ Judge: The name used in the text is outdated according to the provided source te
 Story: Yuma Quartermaster Depot State Historic Park is an Arizona state park in the city of Yuma, Arizona, US. The park includes five buildings left over from the quartermaster depot days. The Yuma Quartermaster Depot was an important quartermaster depot during the 1870s.
 
 Why: Goods were shipped up the Colorado River from the Gulf of California and stored at Yuma for distribution to the desert frontier forts in the Southwestern United States territories.
+
+## Pacheco State Park (`capacheco`)
+
+Problems: Pacheco State Park is a forest
+
+Judge: The source text identifies the park as a California State Park located in the Diablo Range, but it does not classify the park itself as a forest. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Pacheco State Park is a forest located in California, USA, containing 6,890 acres in the Diablo Range. It is known for its vistas of the Central Valley and the Santa Clara Valley, and features impressive displays of colorful wildflowers in spring.
+
+Why: Wildlife in the park includes tule elk, deer, bobcat, coyote, fox, golden eagles, and several varieties of hawks. Park land is also used for cattle grazing during the winter and spring.
 
