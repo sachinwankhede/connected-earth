@@ -3,7 +3,7 @@
   spec = id1,id2,...        those places
   spec = next:N[:prefix]    the next N places in data/ that have no story yet and no research file on the `research` branch,
                             optionally only ids starting with a prefix (wh = World Heritage, np = national parks)
-Prints the ids it did. Needs the web (run by the data-research workflow)."""
+Prints the ids it did. Needs the web (run by the data-gemini-stories workflow (research job))."""
 import json, os, subprocess, sys
 here = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(here)
 sys.path.insert(0, here); import research
