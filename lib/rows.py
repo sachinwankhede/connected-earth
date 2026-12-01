@@ -4,7 +4,7 @@
   add(row)                       a whole row, or a refusal. Called by the species process (lib/species_rows.py) only.
   update(sid, changes)           change fields of an existing row (a rename, a convert, a page or picture field). The row as it would be afterwards is checked.
   delete(sid, ...)               remove a row. A row a place still uses is never left dangling: give `replace_with` (a merge: the places point at that row) or `remove_nodes=True`
-                                 (the row goes with its nodes, the places stay valid: jobs/strictrows.py), else the delete is refused.
+                                 (the row goes with its nodes, the places stay valid: lib/strictrows.py), else the delete is refused.
 
 Layers (owner, 30 Nov): a place or a journey never calls this; it asks the species process for the row of a page. The species process calls add. The cleanup operations (rename, convert, merge, remove) call update and delete.
 Every result has the one shape {kind: 'row', op, status, id, dry, errors, reason}; status is added | updated | unchanged | removed | merged | kept | refused. A refusal is written to the ledger when one is given
@@ -12,7 +12,7 @@ Every result has the one shape {kind: 'row', op, status, id, dry, errors, reason
 
 What it enforces (DATA-RULES.md): R1 one row per page per kind; a page is one row across kinds and never a place (I3, I4); R5a no name another row of the kind holds, an accent or gray/grey is the same name;
 R8 a summary; R9 the folder follows the kind (resource rows in data/nodes/rows, species and group rows in data/species/rows) and a resource row has `cat` abiotic or decomp; R12 an id never changes;
-R4a a group row may become a taxon row and nothing else changes kind; D1 to D4 on delete (via jobs/strictrows.py). What needs the web (R2 a separate article, R3 the page is about the row, R4 the rank of the page, R5 the title,
+R4a a group row may become a taxon row and nothing else changes kind; D1 to D4 on delete (via lib/strictrows.py). What needs the web (R2 a separate article, R3 the page is about the row, R4 the rank of the page, R5 the title,
 R7 a licensed picture) is looked up by the species process before it calls add, and re-checked weekly by the audit. An update checks only what it changes, so a row that was wrong before stays editable (a fix is never blocked by an old fault)."""
 import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
@@ -188,9 +188,9 @@ class Rows:
     def delete(self, sid, reason, replace_with=None, remove_nodes=False, batch='rows', dry=False):
         """Remove the row `sid`. No place is left pointing at a row that is gone (DATA-RULES D1 to D4):
         - in use and `replace_with` given: a merge; the nodes point at that row (merge_nodes below), then the row goes;
-        - in use and `remove_nodes`: the row goes with its nodes, the places stay valid, a node a journey ends at is kept (jobs/strictrows.py);
+        - in use and `remove_nodes`: the row goes with its nodes, the places stay valid, a node a journey ends at is kept (lib/strictrows.py);
         - in use and neither: refused, naming the places;
-        - not in use: removed with its diet, taxonomy, conservation, picture and audit records (jobs/strictrows.py).
+        - not in use: removed with its diet, taxonomy, conservation, picture and audit records (lib/strictrows.py).
         `reason` is recorded in data/audit/strictrows.json (D4)."""
         import strictrows
         if sid not in self.tab: return self._refuse('delete', sid, [('shape', 'no row %r' % sid)], dry)

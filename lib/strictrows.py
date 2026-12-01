@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """strictrows.py (#1061, owner 23 Nov: "delete all bad/conflicting data... no data is better than bad data"): remove species rows whose page is not about exactly that thing,
 with everything that depends on them, in batches. Reads data/audit/identity.json (jobs/identity.py); no network.
-  python3 jobs/strictrows.py --batch nopage [--dry]     # rows whose page has no Wikidata item (missing, disambiguation, section redirect, no page)
+  python3 lib/strictrows.py --batch nopage [--dry]     # rows whose page has no Wikidata item (missing, disambiguation, section redirect, no page)
 Removing a row removes: its row file; the nodes of every place that name it (and the edge records `raw`/`ev` that name those nodes); its diet file and its entries in other diet files;
 its taxonomy, conservation and picture entries (through lib/species_photos.py). A row whose node is the end of a journey is KEPT and listed (a journey is not edited here).
 It writes data/audit/strictrows.json = {asOf, removed:{sid:[batch, reason]}, kept:{sid:reason}} so the status page and the validator know what was removed and why. It never touches a row it was not asked for."""
@@ -51,11 +51,7 @@ def batch_unused(ident, root=ROOT):
         for n in (e.get('nodes') or []) if isinstance(e, dict) else []:
             if n.get('sp'): use.add(n['sp'])
     return {s: 'no place uses it' for s in sorted(tab) if s not in use}
-def batch_badname(ident, root=ROOT):
-    """Rows whose name and page disagree on what the row is and that cannot be renamed safely (jobs/namefix.py): removed, not renamed (owner, 24 Nov, #1061)."""
-    import namefix
-    return namefix.all_deletes(root)
-BATCHES = {'nopage': batch_nopage, 'shared': batch_shared, 'all': batch_all, 'unused': batch_unused, 'badname': batch_badname}
+BATCHES = {'nopage': batch_nopage, 'shared': batch_shared, 'all': batch_all, 'unused': batch_unused}
 
 def dump_like(path, obj, text):
     """Write obj in the layout `text` (the file as it was) has; the first of a few common layouts that reproduces the old text from the old object is used."""
