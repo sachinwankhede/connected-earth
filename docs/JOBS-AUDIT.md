@@ -13,7 +13,7 @@ Date: 1 Dec 2026. Counts: 41 workflows, 66 scripts under `jobs/`. Owner 1 Dec: k
 
 ### keep (26)
 
-- `ci.yml`: the checks; 2,050 runs in 30 days
+- `checks.yml` (was ci.yml): the checks; 2,050 runs in 30 days
 - `data-addplaces.yml`: the place add writer
 - `data-addspecies.yml`: the species add writer
 - `data-deleteplaces.yml`: the place delete writer
@@ -27,13 +27,13 @@ Date: 1 Dec 2026. Counts: 41 workflows, 66 scripts under `jobs/`. Owner 1 Dec: k
 - `data-refresh-dashboard.yml`: the one dashboard refresh (runs identity and row titles itself), scheduled
 - `data-updateplaces.yml`: the place update writer
 - `data-updatespecies.yml`: the species update writer
-- `pages.yml`: publishes the site
+- `deploy.yml` (was pages.yml): publishes the site
 - `perf-ab.yml`: branch speed comparison before merging app changes
 - `perf.yml`: live-site timings, scheduled
 - `readonly-authorlookup.yml`: read-only picture author report
 - `readonly-statecandidates.yml`: lists a state's new candidate parks (read-only)
 - `real-data-nightly.yml`: browser checks on the real data, scheduled
-- `screens.yml`: phone screenshots on every PR
+- `screenshots.yml` (was screens.yml): phone screenshots on every PR
 - `status.yml`: project status, 2,500 runs
 
 ### fold (2)

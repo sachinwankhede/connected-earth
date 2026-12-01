@@ -183,7 +183,7 @@ class RunTests(unittest.TestCase):
 
 
 class GeminiApiTests(unittest.TestCase):
-    """The shared calling module lib/gemini_api.py (#772). Kept in this file because it is already listed in ci.yml (owner-merged)."""
+    """The shared calling module lib/gemini_api.py (#772). Kept in this file because it is already listed in checks.yml (owner-merged)."""
     def test_chain_hands_over_resets_busy_and_stops_when_all_are_out(self):
         import gemini_api as api
         c = api.Chain('a, b', ('a', 'b', 'c'))
@@ -217,7 +217,7 @@ class GeminiApiTests(unittest.TestCase):
 
 
 class LlmInterfaceTests(unittest.TestCase):
-    """lib/llm.py (#779 step a), the provider interface over gemini_api. Kept in this file because it is already listed in ci.yml (owner-merged)."""
+    """lib/llm.py (#779 step a), the provider interface over gemini_api. Kept in this file because it is already listed in checks.yml (owner-merged)."""
     class Fake:
         def __init__(self, script): self.script = list(script); self.seen = []; self.models = ('a', 'b')
         def generate(self, model, system, text, schema, key, temperature=0, max_out=600, **kw):
@@ -265,7 +265,7 @@ class LlmInterfaceTests(unittest.TestCase):
 
 
 class AiTaskRunnerTests(unittest.TestCase):
-    """jobs/ai_task.py (#779 step a), the generic runner. Kept in this file because it is already listed in ci.yml (owner-merged)."""
+    """jobs/ai_task.py (#779 step a), the generic runner. Kept in this file because it is already listed in checks.yml (owner-merged)."""
     def setUp(self):
         sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "..", "lib"))
         import ai_task, llm
@@ -314,7 +314,7 @@ class AiTaskRunnerTests(unittest.TestCase):
 
 
 class JudgeTaskTests(unittest.TestCase):
-    """The judge task in jobs/ai_task.py (#779 step b). Kept in this file because it is already listed in ci.yml (owner-merged)."""
+    """The judge task in jobs/ai_task.py (#779 step b). Kept in this file because it is already listed in checks.yml (owner-merged)."""
     def setUp(self):
         sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "..", "lib"))
         import ai_task, llm
@@ -355,7 +355,7 @@ class JudgeTaskTests(unittest.TestCase):
 
 
 class StoryBatchTests(unittest.TestCase):
-    """jobs/story_batch.py (#779 step c). Kept in this file because it is already listed in ci.yml (owner-merged)."""
+    """jobs/story_batch.py (#779 step c). Kept in this file because it is already listed in checks.yml (owner-merged)."""
     def setUp(self):
         import story_batch; self.sb = story_batch
         self.d = tempfile.mkdtemp(); self.dr = os.path.join(self.d, 'drafts'); self.da = os.path.join(self.d, 'places'); os.makedirs(self.da); os.makedirs(os.path.join(self.dr, 'judge', 'rejected')); os.makedirs(os.path.join(self.dr, 'rejected'))
