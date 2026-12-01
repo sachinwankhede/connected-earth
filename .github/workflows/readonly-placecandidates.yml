@@ -29,5 +29,13 @@ jobs:
             { echo "### State candidates for $WHERE"; echo; echo 'Paste this into data-addplaces (candidates):'; echo; echo '```'; cat /tmp/candidates.json; echo; echo '```'; echo; echo '```'; cat /tmp/found.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
           else
             python3 jobs/worldparks.py "$WHERE" "$DIVISOR" "${TOP:-40}" > /tmp/report.md
-            { echo "### Country candidates for $WHERE"; echo; cat /tmp/report.md; } >> "$GITHUB_STEP_SUMMARY"
+            python3 - > /tmp/candidates.json <<'PY'
+          import json, urllib.parse
+          d = json.load(open('jobs/reports/worldparks.json')); out = []
+          for country, v in d.items():
+              for c in v.get('new', []):
+                  out.append({'name': c['name'], 'country': country, 'lat': c['lat'], 'lon': c['lon'], 'wiki': urllib.parse.unquote(c['art'].rsplit('/', 1)[-1]).replace('_', ' ')})
+          print(json.dumps(out[:25], ensure_ascii=False))
+          PY
+            { echo "### Country candidates for $WHERE"; echo; echo 'Paste this into data-addplaces (candidates; the first 25, the most a live run adds):'; echo; echo '```'; cat /tmp/candidates.json; echo '```'; echo; cat /tmp/report.md; } >> "$GITHUB_STEP_SUMMARY"
           fi
