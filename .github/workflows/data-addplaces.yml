@@ -4,7 +4,7 @@ name: data-addplaces
 on:
   workflow_dispatch:
     inputs:
-      candidates: { required: true, description: "JSON list, one per place (from readonly-statecandidates for a state): [{\"name\": \"Moraine Hills State Park\", \"state\": \"IL\", \"lat\": 42.3, \"lon\": -88.2, \"kind\": \"Lakes & wetlands\", \"radius\": 6}]" }
+      candidates: { required: true, description: "JSON list, one per place (from readonly-placecandidates for a state): [{\"name\": \"Moraine Hills State Park\", \"state\": \"IL\", \"lat\": 42.3, \"lon\": -88.2, \"kind\": \"Lakes & wetlands\", \"radius\": 6}]" }
       dry: { description: "yes = only report, write nothing and open no pull request", default: "yes" }
 permissions:
   contents: write
