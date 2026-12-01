@@ -110,7 +110,7 @@ def wrong_page(row, taxon):
 
 _CONV = None
 def converted_genera():
-    """{sid} of the genus rows jobs/rowtogenus.py made from a species row (data/audit/rowtogenus.json): the only genus rows the Latin-name rule applies to."""
+    """{sid} of the genus rows the retired jobs/rowtogenus.py made from a species row (data/audit/rowtogenus.json): the only genus rows the Latin-name rule applies to."""
     global _CONV
     if _CONV is None:
         try: _CONV = {v[0] for v in json.load(open(os.path.join(ROOT, 'data', 'audit', 'rowtogenus.json'), encoding='utf-8')).get('converted', {}).values()}

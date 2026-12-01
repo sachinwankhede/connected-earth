@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """mergerows.py (#1061, owner 26 Nov: "complete all bad data items"): merge rows that sit on one Wikipedia page. The loser's nodes point at the winner (a place that has both keeps the winner's node, and the loser's edges move to it);
-a node that had no text of its own keeps the loser's text as its own `desc`; then the loser row goes (jobs/strictrows.apply). One row, one page.
+a node that had no text of its own keeps the loser's text as its own `desc`; then the loser row goes (lib/strictrows.apply). One row, one page.
   python3 jobs/mergerows.py [--apply]"""
 import json, os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

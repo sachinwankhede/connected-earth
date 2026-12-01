@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""jobs/strictrows.py: removing a row takes its node, its edge records, its diet file and entries, and its taxonomy entry; a row whose node ends a journey is kept; the layout of each file is kept."""
+"""lib/strictrows.py: removing a row takes its node, its edge records, its diet file and entries, and its taxonomy entry; a row whose node ends a journey is kept; the layout of each file is kept."""
 import json, os, sys, tempfile
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 for d in ('build', 'jobs', 'lib'): sys.path.insert(0, os.path.join(ROOT, d))
