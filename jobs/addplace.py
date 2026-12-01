@@ -26,7 +26,7 @@ def parse(text):
     items = json.loads(text)
     if not isinstance(items, list) or not items: raise ValueError('give a non-empty JSON list of candidates')
     for c in items:
-        if not isinstance(c, dict) or not c.get('name') or c.get('lat') is None or c.get('lon') is None or not c.get('state'): raise ValueError('each candidate needs name, state (two letters), lat and lon: %r' % (c,))
+        if not isinstance(c, dict) or not c.get('name') or c.get('lat') is None or c.get('lon') is None or not (c.get('state') or c.get('country')): raise ValueError('each candidate needs name, lat, lon and a state (two letters, US) or a country (English name, as in data/geo/geo.json): %r' % (c,))
     return items
 
 
@@ -36,6 +36,14 @@ def state_name(code):
     return STATES.get(str(code).upper())
 
 
+def where_of(cand):
+    """The full name of where the candidate is: a US state's name (candidate `state`), or the country's name (candidate `country`, an English name known to data/geo/geo.json; #1286). None when unknown."""
+    if cand.get('state'): return state_name(cand['state'])
+    import geoids
+    name = str(cand.get('country') or '').strip(); cid = geoids.country_id(name)
+    return geoids.country_name(cid) if str(cid).isdigit() else None
+
+
 def run(cmd, env, cwd=ROOT):
     r = subprocess.run(cmd, cwd=cwd, env=dict(os.environ, **env), capture_output=True, text=True)
     return r.returncode, (r.stdout + r.stderr)[-400:]
@@ -43,7 +51,9 @@ def run(cmd, env, cwd=ROOT):
 
 def build_web(cand, pid, full, work):
     """The generated place (jobs/autogen.py output) for one candidate, or (None, why)."""
-    park = dict(id=pid, name=cand['name'], short=cand['name'][:20], states=[full], kind=cand.get('kind') or 'Forest', lat=cand['lat'], lon=cand['lon'], radius=cand.get('radius', 6.0))
+    park = dict(id=pid, name=cand['name'], short=cand['name'][:20], kind=cand.get('kind') or 'Forest', lat=cand['lat'], lon=cand['lon'], radius=cand.get('radius', 6.0))
+    if cand.get('state'): park['states'] = [full]
+    else: park['country'] = full; park['region'] = cand.get('region') or ''
     os.makedirs(os.path.join(work, 'out'), exist_ok=True); json.dump([park], open(os.path.join(work, 'parks.json'), 'w')); env = {'WORK': work}
     for cmd in (['python3', 'jobs/draft.py', 'all'], ['python3', 'jobs/autogen.py'], ['python3', 'jobs/names.py', '--from-data', os.path.join(work, 'out')], ['python3', 'jobs/autogen.py']):
         rc, tail = run(cmd, env)
@@ -119,10 +129,10 @@ def gather_for(root, key='', dry=False):
     tab = species.table(root)
 
     def gather(cand, pid):
-        full = state_name(cand['state']); steps = {}
+        full = where_of(cand); steps = {}; us = bool(cand.get('state'))
         skip = lambda *names: steps.update({n: {'result': 'skipped', 'detail': 'an earlier step failed'} for n in names})
         if not full:
-            steps['web'] = {'result': 'missing', 'detail': 'unknown state %r' % cand['state']}; skip('species', 'article', 'outline', 'picture'); return steps, None, lambda: None
+            steps['web'] = {'result': 'missing', 'detail': 'unknown %s %r' % ('state' if us else 'country', cand.get('state') or cand.get('country'))}; skip('species', 'article', 'outline', 'picture'); return steps, None, lambda: None
         scratch = tempfile.mkdtemp(prefix='addplace-')
         try:
             place, why = build_web(cand, pid, full, scratch)
@@ -139,16 +149,25 @@ def gather_for(root, key='', dry=False):
                     if s.get('title', '').startswith('Wikipedia:'): s['title'] = 'Wikipedia: ' + title; s['url'] = wikinames.wurl(pg['title'])
                 steps['article'] = {'result': 'found', 'detail': pg['title']}
             else: steps['article'] = {'result': 'missing', 'detail': note}; skip('outline', 'picture'); return steps, place, lambda: None
-            import bounds
-            try: o = bounds.outline_for(place)
-            except Exception as ex: o = None; why = str(ex)[:120]
-            steps['outline'] = {'result': 'found', 'detail': '%s, %d rings' % (o[0], len(o[1]))} if o else {'result': 'missing', 'detail': 'no PAD-US unit matches the name' if o is None else why}
+            osrc = None; opage = None
+            if us:
+                import bounds
+                try: o = bounds.outline_for(place)
+                except Exception as ex: o = None; why = str(ex)[:120]
+                osrc = 'padus'; nowhy = 'no PAD-US unit matches the name' if o is None else why
+            else:
+                import bounds_more
+                try:
+                    packed, osrc, opage = bounds_more.outline_for(place); o = (place['name'], packed) if packed else None
+                except Exception as ex: o = None; nowhy = str(ex)[:120]
+                else: nowhy = 'no boundary on Wikidata or OpenStreetMap matches the name near the point'
+            steps['outline'] = {'result': 'found', 'detail': '%s, %d rings (%s)' % (o[0], len(o[1]), osrc)} if o else {'result': 'missing', 'detail': nowhy}
             entry, jpg, pwhy = picture_step(place, scratch)
             steps['picture'] = {'result': 'found', 'detail': '%s | %s' % (entry.get('l', ''), entry.get('a', ''))} if entry else {'result': 'missing', 'detail': pwhy}
             if all(steps[k]['result'] == 'found' for k in ('species', 'article', 'outline', 'picture')): sty, rtext, steps['story'] = story_step(place, tab, key, dry, pid)
             else: sty, rtext = None, None; steps['story'] = {'result': 'skipped', 'detail': 'an earlier step failed (no paid call is made for a place that is refused anyway)'}
             if sty: place.update(story=sty['story'], matters=sty['matters'])
-            held = {'entry': entry, 'jpg': jpg, 'outline': o, 'research': rtext if sty else None}
+            held = {'entry': entry, 'jpg': jpg, 'outline': o, 'research': rtext if sty else None, 'osrc': osrc, 'opage': opage}
 
             def commit():
                 import place_photos as pp, outline_records as orc, journeydata
@@ -156,8 +175,8 @@ def gather_for(root, key='', dry=False):
                     w = pp.PlacePhotos(root); w.put(pid, held['entry'], held['jpg']); w.commit()
                 if held['outline']:
                     f = os.path.join(root, 'data', 'outlines', pid + '.json'); os.makedirs(os.path.dirname(f), exist_ok=True)
-                    json.dump({'n': held['outline'][0], 'r': held['outline'][1]}, open(f, 'w'), separators=(',', ':'), ensure_ascii=False)
-                    rec = orc.OutlineRecords(root); rec.record(pid, 'padus', inputs=orc.outline_inputs(place)); rec.commit()
+                    json.dump(dict({'n': held['outline'][0], 'r': held['outline'][1]}, **({} if held['osrc'] == 'padus' else {'s': held['osrc']})), open(f, 'w'), separators=(',', ':'), ensure_ascii=False)
+                    rec = orc.OutlineRecords(root); rec.record(pid, held['osrc'], page=held['opage'], inputs=orc.outline_inputs(place)); rec.commit()
                 if held['research']:
                     import place_inputs; pi = place_inputs.PlaceInputs(root); pi.set_story(pid, held['research']); pi.commit()   # the research text the story was written from (docs/DATA-RULES.md)
                 journeydata.add_segment(root, [pid], 'addplace')
@@ -169,7 +188,7 @@ def gather_for(root, key='', dry=False):
 
 def run_all(root, items, dry=False, gather=None, key=None):
     w = PL.Places(root); ledger = creation_ledger.Ledger('place', root); gather = gather or gather_for(root, os.environ.get('GEMINI_API_KEY', '') if key is None else key, dry)
-    return [w.ensure(dict(c, wiki=c.get('wiki'), prefix=c.get('prefix', str(c['state']).lower())), gather, ledger, dry=dry) for c in items]
+    return [w.ensure(dict(c, wiki=c.get('wiki'), prefix=c.get('prefix', str(c['state']).lower() if c.get('state') else 'x')), gather, ledger, dry=dry) for c in items]
 
 
 def main(argv=None):

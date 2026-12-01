@@ -101,6 +101,19 @@ def places(root=ROOT):
         if not f.endswith('.json') or f in ('links.json', 'order.json', 'species.json', 'bounds.json'): continue
         e = json.load(open(os.path.join(d, f)))
         if e.get('park') and e.get('lat') is not None and e.get('name'): yield e
+def outline_for(e):
+    """The outline of one place from the two open sources, in order (Wikidata P3896, then OpenStreetMap): -> (packed rings, source, page) or (None, None, None) (#1286: data-addplaces uses it for a place outside the US)."""
+    rings = None; src = None; page = None
+    try:
+        qid, shape = wikidata(e)
+        if shape:
+            rings = from_commons(shape); src = 'wikidata'; page = 'https://www.wikidata.org/wiki/' + qid
+        if not rings:
+            rings, page = from_osm(e, qid); src = 'osm'
+    except Exception as ex: print('ERR', e['id'], ex, flush=True)
+    if rings and not plausible(e, rings): print('far from the place, dropped', e['id'], e['name'], src, flush=True); rings = None
+    packed = pack(rings) if rings else []
+    return (packed, src, page) if packed else (None, None, None)
 def run(want=(), root=ROOT, now=None):
     """Find the outline of every park without one (the places named in `want` when given), write the file and its credit record, record a miss for the rest. Returns (got, missing places)."""
     out = os.path.join(root, 'data', 'outlines'); os.makedirs(out, exist_ok=True); got = 0; missing = []
@@ -109,16 +122,7 @@ def run(want=(), root=ROOT, now=None):
         f = os.path.join(out, e['id'] + '.json')
         if (want and e['id'] not in want) or os.path.exists(f): continue
         if not want and photo_registry.cache_active(rec.miss_.get(e['id']), now, inputs=photo_registry.place_inputs(e)): missing.append(e); continue   # tried lately: not again before its delay is over
-        rings = None; src = None; page = None
-        try:
-            qid, shape = wikidata(e)
-            if shape:
-                rings = from_commons(shape); src = 'wikidata'; page = 'https://www.wikidata.org/wiki/' + qid
-            if not rings:
-                rings, page = from_osm(e, qid); src = 'osm'
-        except Exception as ex: print('ERR', e['id'], ex, flush=True)
-        if rings and not plausible(e, rings): print('far from the place, dropped', e['id'], e['name'], src, flush=True); rings = None
-        packed = pack(rings) if rings else []
+        packed, src, page = outline_for(e)
         if not packed: missing.append(e); rec.miss(e['id'], 'none', now=now, inputs=photo_registry.place_inputs(e)); print('none', e['id'], e['name'], flush=True); continue
         json.dump({'n': e['name'], 'r': packed, 's': src}, open(f, 'w'), separators=(',', ':'), ensure_ascii=False); got += 1
         rec.record(e['id'], src, page=page, now=now, inputs=outline_records.outline_inputs(e))
