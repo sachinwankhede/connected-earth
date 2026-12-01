@@ -15,18 +15,13 @@ on:
   workflow_run:
     workflows:
       - checks
-      - data-after-promote
       - data-diets
       - data-journeyresearch
       - data-journeys
-      - data-names
       - data-outlines
       - data-pictures
       - data-promote
-      - data-regen
       - data-research
-      - data-sync
-      - data-syncall
       - data-worldparks
     types: [requested, completed]
 permissions:
