@@ -5,10 +5,10 @@ import bounds
 
 
 class Guard(unittest.TestCase):
-    def test_download_guard_is_not_shadowed_by_fetch_function(self):
-        # bounds.fetch(place) is a function; the download guard must stay reachable as a module (it was shadowed, so every PAD-US query failed silently)
-        self.assertTrue(hasattr(bounds._guard, 'urlopen'))
-        self.assertTrue(callable(bounds.fetch))
+    def test_download_guard_is_not_shadowed(self):
+        # a function named fetch once replaced the guard module, so every PAD-US query failed silently
+        self.assertTrue(hasattr(bounds.fetch, 'urlopen'))
+        self.assertTrue(callable(bounds.outline_for))
 
 
 if __name__ == '__main__': unittest.main()

@@ -113,7 +113,7 @@ def gather_for(root):
                 steps['article'] = {'result': 'found', 'detail': pg['title']}
             else: steps['article'] = {'result': 'missing', 'detail': note}; skip('outline', 'picture'); return steps, place, lambda: None
             import bounds
-            try: o = bounds.fetch(place)
+            try: o = bounds.outline_for(place)
             except Exception as ex: o = None; why = str(ex)[:120]
             steps['outline'] = {'result': 'found', 'detail': '%s, %d rings' % (o[0], len(o[1]))} if o else {'result': 'missing', 'detail': 'no PAD-US unit matches the name' if o is None else why}
             entry, jpg, pwhy = picture_step(place, scratch)

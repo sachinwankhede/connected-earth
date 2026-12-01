@@ -5,7 +5,7 @@ simplify and write one file per place, data/outlines/<place id>.json = {"n": uni
 lists rounded to 4 decimals (the app fetches a park's file when the park opens; no file = no outline).
 Resumable: places that already have a file are skipped.  Usage: bounds.py [id ...]"""
 import json,os,re,sys,time,urllib.request,urllib.parse
-import os as _os, sys as _sys; _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), 'lib')); import fetch as _guard   # every download goes through the allowed-sources guard (lib/fetch.py)
+import os as _os, sys as _sys; _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), 'lib')); import fetch   # every download goes through the allowed-sources guard (lib/fetch.py)
 here=os.path.dirname(os.path.abspath(__file__)); ROOT=os.path.dirname(here)
 sys.path.insert(0,os.path.join(ROOT,'build')); import species, geoids
 sys.path.insert(0,os.path.join(ROOT,'lib')); import outline_check as oc
@@ -21,7 +21,7 @@ def get(p, empty_ok=False):
     err = RuntimeError('PAD-US gave no answer'); empties = 0
     for t in range(6):
         try:
-            j = json.load(_guard.urlopen(B+'?'+urllib.parse.urlencode(p),timeout=120))
+            j = json.load(fetch.urlopen(B+'?'+urllib.parse.urlencode(p),timeout=120))
             if j.get('features'): return j
             empties += 1; err = RuntimeError('PAD-US gave no features')
             if empty_ok and 'features' in j and empties >= 3: return j
@@ -33,7 +33,7 @@ def places():
     for p in species.files():
         e=json.load(open(p))
         if geoids.country_name(e.get('country'))=='United States of America' and e.get('park') and e.get('lat') is not None: yield e
-def fetch(e):
+def outline_for(e):
     big=e.get('level')!='local'
     off=0.01 if big else 0.0006
     p=dict(geometry='%s,%s'%(e['lon'],e['lat']),geometryType='esriGeometryPoint',inSR='4326',spatialRel='esriSpatialRelIntersects',distance=40000 if big else 4000,units='esriSRUnit_Meter',
@@ -75,7 +75,7 @@ if __name__=='__main__':
         if want and e['id'] not in want: continue
         if os.path.exists(path(e['id'])): continue
         if on_missing_list(e['id']): print('skip',e['id'],'(on the missing list)'); continue
-        try: r=fetch(e)
+        try: r=outline_for(e)
         except Exception as ex: print('ERR',e['id'],ex); continue
         if not r: miss.append(e['id']); print('none',e['id'],e['name'],flush=True); continue
         json.dump({'n':r[0],'r':r[1]},open(path(e['id']),'w'),separators=(',',':'),ensure_ascii=False); have+=1
