@@ -74,7 +74,10 @@ def check(path):
     return errs,warn
 if __name__=='__main__':
     bad=0
-    for p in sys.argv[1:]:
+    import glob
+    paths=sys.argv[1:] or sorted(glob.glob(os.path.join(ROOT,'data','places','*.json')))   # Q2: no arguments checks every place file instead of nothing
+    if not paths: print('ERROR no place files to check'); sys.exit(1)   # a run that checked nothing is a failure, never a pass
+    for p in paths:
         errs,warn=check(p)
         print(p, 'OK' if not errs else 'ERRORS')
         for x in errs: print('  ERROR',x)
