@@ -143,3 +143,7 @@ Date: 1 Dec 2026. Counts: 41 workflows, 66 scripts under `jobs/`. Owner 1 Dec: k
 
 - `addabiotic.py`
 - `worldparks.py`
+
+## Progress
+
+- Retire PR 1 (1 Dec): 11 workflows, 14 scripts (fetch_all.sh and 13 `.py`) and their tests. `mergerows` stays (`lib/rows.py` imports it), `cleanoverrides` and `stampoutlines` stay (tests use them): fold them into the writers, then retire.
