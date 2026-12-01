@@ -66,6 +66,7 @@ Most of this repo is data, not code. Never read, cat, grep -r or list whole data
 - Prefer a fresh session per topic. Update `docs/STATE.md` before ending one.
 
 ## Data jobs and workflows
+- **A new job or workflow needs an owner and a reason (owner decision 1 Dec, #1218).** Before adding one, the pull request names who owns what it writes (one writer per kind, #1214) and why it is not an operation of that writer or a check in the gate. A one-off cleanup or repair job is removed in the pull request that finishes it, not kept. Candidate finding, adding and stories each have one workflow (`readonly-placecandidates`, `data-addplaces`, `data-gemini-stories`); extend those instead of adding a second.
 - Discuss the design before building a workflow or scheduled job. Run one job by hand first to judge quality and timing before choosing a schedule or order.
 - Heavy web pulls run as GitHub Actions jobs, not from the sandbox. Trigger them and leave them in the background; work on other things meanwhile. Dispatch jobs that share a concurrency group one at a time (a pending run is replaced by the next).
 - Jobs never merge on their own; they open one pull request. The agent merges data pull requests once `gate` is green (the owner's workflow approval `action_required` serves as standing approval).
