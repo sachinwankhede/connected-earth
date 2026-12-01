@@ -30,7 +30,6 @@ Date: 1 Dec 2026. Counts: 41 workflows, 66 scripts under `jobs/`. Owner 1 Dec: k
 - `deploy.yml` (was pages.yml): publishes the site
 - `perf-ab.yml`: branch speed comparison before merging app changes
 - `perf.yml`: live-site timings, scheduled
-- `readonly-authorlookup.yml`: read-only picture author report
 - `readonly-statecandidates.yml`: lists a state's new candidate parks (read-only)
 - `real-data-nightly.yml`: browser checks on the real data, scheduled
 - `screenshots.yml` (was screens.yml): phone screenshots on every PR
@@ -145,3 +144,4 @@ Date: 1 Dec 2026. Counts: 41 workflows, 66 scripts under `jobs/`. Owner 1 Dec: k
 - Retire PR 1 (1 Dec): 11 workflows, 14 scripts (fetch_all.sh and 13 `.py`) and their tests. `mergerows` stays (`lib/rows.py` imports it), `cleanoverrides` and `stampoutlines` stay (tests use them): fold them into the writers, then retire.
 - Retire PR 2 (1 Dec, owner: "Retire data-diets. Also fold the 3"): `data-diets.yml` and `diets_resolve.py` (D6 is enforced by the writer and the gate; the 74 links are fixed), `mergerows.py` (its merge is now `merge_nodes` in `lib/rows.py`, used by the row delete with a replacement), `cleanoverrides.py` and `stampoutlines.py` (their jobs are done; the gate holds the limits). #1270 closed.
 - Story workflow (1 Dec, owner: one end-to-end workflow named data-gemini-stories): `data-story-run`, `data-story-batch`, `data-research` and `data-gemini-task` are folded into it as jobs; `jobs/ai_task.py` and `jobs/story_batch.py` are unchanged.
+- Retire PR 3 (1 Dec, owner: yes): `readonly-scavengers.yml` (answered #1270, closed) and `readonly-authorlookup.yml` (one run, 15 Nov, #887). `jobs/authorlookup.py` stays: `placepictures.py` and its test use it. `readonly-statecandidates.yml` stays (the candidate lister for data-addplaces).
