@@ -1,0 +1,157 @@
+#!/usr/bin/env python3
+"""addplace.py: add places through the place writer (lib/places.py, docs/ADD-PLACE.md, #1214). Run from the repository root.
+
+Usage: addplace.py --candidates '[{"name": "Moraine Hills State Park", "state": "IL", "lat": 42.3, "lon": -88.2, "kind": "Lakes & wetlands", "radius": 6, "prefix": "il"}, ...]' | --file c.json  [--dry] [--out result.json]
+
+A candidate is a place and nothing about its species. Identity runs first (a duplicate stops the candidate before any download). For each new candidate `gather` runs every step and records it:
+  web      the species recorded near the point (GBIF) and who eats whom (GloBI), built by jobs/draft.py and jobs/autogen.py in a scratch folder, with common names (jobs/names.py)
+  species  every node's organism is the row of the master list (by Latin name or name); a node whose species has no row is LEFT OUT (add the species with data-addspecies first, then run again); the place keeps
+           only the nodes that have a row and must still have at least contracts.PLACE_MIN_NODES of them
+  article  the place's own Wikipedia article (jobs/wikinames.py: the title must name a park, lie within 25 km and be close to the name); no article, no place
+  outline  the boundary (jobs/bounds.py, PAD-US)
+  picture  a licensed place picture (jobs/placepictures.py sources, lib/place_sources.py), looked for in a scratch folder
+The writer refuses the candidate unless every required step was found, and writes nothing then (the refusal and every step go to data/ledger/place.json). When all passed, commit() writes the picture, the
+outline and its record and the order entry, and the writer writes the place file last. Nothing is written in a dry run. After a live run the workflow runs `pack` (food-web records) and the validator.
+Exit 0 when at least one place was added (or a dry run found nothing wrong), 1 when every candidate was refused or the input is wrong."""
+import argparse, json, os, shutil, subprocess, sys, tempfile
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
+for d in ('lib', 'build', 'jobs'): sys.path.insert(0, os.path.join(ROOT, d))
+import contracts, places as PL, creation_ledger, species
+
+STATES = {}
+
+
+def parse(text):
+    items = json.loads(text)
+    if not isinstance(items, list) or not items: raise ValueError('give a non-empty JSON list of candidates')
+    for c in items:
+        if not isinstance(c, dict) or not c.get('name') or c.get('lat') is None or c.get('lon') is None or not c.get('state'): raise ValueError('each candidate needs name, state (two letters), lat and lon: %r' % (c,))
+    return items
+
+
+def state_name(code):
+    if not STATES:
+        import state; STATES.update(state.STATES)
+    return STATES.get(str(code).upper())
+
+
+def run(cmd, env, cwd=ROOT):
+    r = subprocess.run(cmd, cwd=cwd, env=dict(os.environ, **env), capture_output=True, text=True)
+    return r.returncode, (r.stdout + r.stderr)[-400:]
+
+
+def build_web(cand, pid, full, work):
+    """The generated place (jobs/autogen.py output) for one candidate, or (None, why)."""
+    park = dict(id=pid, name=cand['name'], short=cand['name'][:20], states=[full], kind=cand.get('kind') or 'Forest', lat=cand['lat'], lon=cand['lon'], radius=cand.get('radius', 6.0))
+    os.makedirs(os.path.join(work, 'out'), exist_ok=True); json.dump([park], open(os.path.join(work, 'parks.json'), 'w')); env = {'WORK': work}
+    for cmd in (['python3', 'jobs/draft.py', 'all'], ['python3', 'jobs/autogen.py'], ['python3', 'jobs/names.py', '--from-data', os.path.join(work, 'out')], ['python3', 'jobs/autogen.py']):
+        rc, tail = run(cmd, env)
+        if rc: return None, '%s failed: %s' % (' '.join(cmd[1:3]), tail.strip().replace('\n', ' ')[-200:])
+    f = os.path.join(work, 'out', pid + '.json')
+    if not os.path.exists(f):
+        try: why = [r.get('skipped') for r in json.load(open(os.path.join(work, 'report.json'))) if r.get('id') == pid][0]
+        except Exception: why = 'no food web was built'
+        return None, why or 'no food web was built'
+    return json.load(open(f)), None
+
+
+def resolve_nodes(place, tab):
+    """Point every node at its row (by Latin name, or by name for a resource); a node with no row is left out with its links. Returns (nodes, raw, ev, left_out names)."""
+    byname = {species.name_key(r): r for r in tab.values()}; slim = []; out = []; gone = set()
+    for n in place['nodes']:
+        row = byname.get((n.get('latin') or n['name']).lower())
+        if not row: out.append(n.get('latin') or n['name']); gone.add(n['id']); continue
+        s = {'id': n['id'], 'sp': row['sid'], 'xh': n['xh']}
+        if n.get('desc') and n['desc'] != row.get('desc'): s['desc'] = n['desc']
+        slim.append(s)
+    raw = [r for r in place['raw'] if r[0] not in gone and r[1] not in gone]
+    ev = {k: v for k, v in place.get('ev', {}).items() if not (set(k.split('>')) & gone)}
+    return slim, raw, ev, out
+
+
+def article_step(place, full):
+    import wikinames
+    pg, note = wikinames.choose(place['name'], full, place['lat'], place['lon'], wikinames.lookup(place['name'], full))
+    if not pg: return None, note
+    return pg, note
+
+
+def picture_step(place, scratch):
+    """Look for a licensed picture in a scratch folder; returns (entry, jpg bytes, why)."""
+    import place_photos as pp, placepictures as pic
+    w = pp.PlacePhotos(scratch)
+    unit = dict(id=place['id'], title=place['imgwiki'], name=place['name'], short=place.get('short') or '', lat=place['lat'], lon=place['lon'], place=place.get('place') or '', region=place.get('place') or '', country='')
+    pic.acquire(w, [unit], dry=False, large=None, log=lambda *a, **k: None)
+    if not w.has(place['id']): return None, None, 'no source had a licensed picture with a named author'
+    entry = w.pics[place['id']]
+    return entry, open(os.path.join(scratch, 'photos', 'places', entry['f']), 'rb').read(), None
+
+
+def gather_for(root):
+    tab = species.table(root)
+
+    def gather(cand, pid):
+        full = state_name(cand['state']); steps = {}
+        skip = lambda *names: steps.update({n: {'result': 'skipped', 'detail': 'an earlier step failed'} for n in names})
+        if not full:
+            steps['web'] = {'result': 'missing', 'detail': 'unknown state %r' % cand['state']}; skip('species', 'article', 'outline', 'picture'); return steps, None, lambda: None
+        scratch = tempfile.mkdtemp(prefix='addplace-')
+        try:
+            place, why = build_web(cand, pid, full, scratch)
+            if not place: steps['web'] = {'result': 'missing', 'detail': why}; skip('species', 'article', 'outline', 'picture'); return steps, None, lambda: None
+            steps['web'] = {'result': 'found', 'detail': '%d nodes built' % len(place['nodes'])}
+            nodes, raw, ev, out = resolve_nodes(place, tab)
+            steps['species'] = {'result': 'found' if len(nodes) >= contracts.PLACE_MIN_NODES else 'missing', 'detail': '%d nodes have a row; left out (no row, add with data-addspecies): %s' % (len(nodes), ', '.join(out) or 'none')}
+            place.update(nodes=nodes, raw=raw, ev=ev, park=True, level='local', stage='pilot')
+            pg, note = article_step(place, full)
+            if pg:
+                import wikinames
+                title = wikinames.base(pg['title']); place['name'] = title; place['short'] = wikinames.short(title); place['imgwiki'] = title
+                for s in place.get('sources', []):
+                    if s.get('title', '').startswith('Wikipedia:'): s['title'] = 'Wikipedia: ' + title; s['url'] = wikinames.wurl(pg['title'])
+                steps['article'] = {'result': 'found', 'detail': pg['title']}
+            else: steps['article'] = {'result': 'missing', 'detail': note}; skip('outline', 'picture'); return steps, place, lambda: None
+            import bounds
+            try: o = bounds.fetch(place)
+            except Exception as ex: o = None; why = str(ex)[:120]
+            steps['outline'] = {'result': 'found', 'detail': '%s, %d rings' % (o[0], len(o[1]))} if o else {'result': 'missing', 'detail': 'no PAD-US unit matches the name' if o is None else why}
+            entry, jpg, pwhy = picture_step(place, scratch)
+            steps['picture'] = {'result': 'found', 'detail': '%s | %s' % (entry.get('l', ''), entry.get('a', ''))} if entry else {'result': 'missing', 'detail': pwhy}
+            held = {'entry': entry, 'jpg': jpg, 'outline': o}
+
+            def commit():
+                import place_photos as pp, outline_records as orc, journeydata
+                if held['entry']:
+                    w = pp.PlacePhotos(root); w.put(pid, held['entry'], held['jpg']); w.commit()
+                if held['outline']:
+                    f = os.path.join(root, 'data', 'outlines', pid + '.json'); os.makedirs(os.path.dirname(f), exist_ok=True)
+                    json.dump({'n': held['outline'][0], 'r': held['outline'][1]}, open(f, 'w'), separators=(',', ':'), ensure_ascii=False)
+                    rec = orc.OutlineRecords(root); rec.record(pid, 'padus', inputs=orc.outline_inputs(place)); rec.commit()
+                journeydata.add_segment(root, [pid], 'addplace')
+            return steps, place, commit
+        finally:
+            shutil.rmtree(scratch, ignore_errors=True)
+    return gather
+
+
+def run_all(root, items, dry=False, gather=None):
+    w = PL.Places(root); ledger = creation_ledger.Ledger('place', root); gather = gather or gather_for(root)
+    return [w.ensure(dict(c, wiki=c.get('wiki'), prefix=c.get('prefix', str(c['state']).lower())), gather, ledger, dry=dry) for c in items]
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(); ap.add_argument('--candidates'); ap.add_argument('--file'); ap.add_argument('--dry', action='store_true'); ap.add_argument('--out')
+    a = ap.parse_args(argv)
+    try: items = parse(open(a.file).read() if a.file else a.candidates or '')
+    except ValueError as ex: print('input error: %s' % ex); return 1
+    res = run_all('.', items, a.dry)
+    for r in res: print(json.dumps(r, ensure_ascii=False))
+    n = {}; [n.__setitem__(r['status'], n.get(r['status'], 0) + 1) for r in res]
+    print('summary: %s%s' % (', '.join('%d %s' % (v, k) for k, v in sorted(n.items())), ' (dry run: nothing written)' if a.dry else ''))
+    refused = {}; [refused.__setitem__(r['reason'], refused.get(r['reason'], 0) + 1) for r in res if r['status'] == 'refused']
+    if refused: print('refused by reason: %s' % ', '.join('%s %d' % kv for kv in sorted(refused.items())))
+    if a.out: json.dump(res, open(a.out, 'w'), ensure_ascii=False)
+    return 1 if n.get('refused', 0) == len(res) else 0
+
+
+if __name__ == '__main__': sys.exit(main())
