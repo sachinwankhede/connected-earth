@@ -98,7 +98,8 @@ def story_step(place, tab, key, dry, pid, log=lambda *a: None):
     if dry: return None, None, {'result': 'dry', 'detail': 'dry run: no story is written (no Gemini call)'}
     if not key: return None, None, {'result': 'missing', 'detail': 'GEMINI_API_KEY is not set'}
     import research, llm, ai_task, gemini_stories as g
-    text = research.build(species.join(place, tab), pid)
+    import copy
+    text = research.build(species.join(copy.deepcopy(place), tab), pid)   # join assigns the joined nodes back onto the dict it is given; the place being added must keep its slim nodes
     where = place.get('place') or ', '.join(place.get('states') or []) or ''
     prov = llm.get('gemini')
     r = llm.complete(prov, llm.chain_for(prov, ','.join(g.MODELS)), g.SYSTEM, 'PLACE: %s (%s; %s)\n\nSOURCE TEXT:\n%s' % (place['name'], where, place.get('kind') or '', text[:g.RESEARCH_CHARS]), g.SCHEMA, key, 0.2, g.MAX_OUT, log=log)
