@@ -27,3 +27,12 @@ SPECIES_OPTIONAL = tuple(_C['species']['optional'])   # run and recorded, never 
 PLACE_REQUIRED = tuple(_C['place']['required'])   # the steps a place needs before it is added (identity always runs first; docs/ADD-PLACE.md)
 PLACE_MIN_NODES = _C['place']['minNodes']   # a food web smaller than this is refused: `web`
 PLACE_SAME_NAME_KM = _C['place']['sameNameKm']; PLACE_NEAR_KM = _C['place']['nearKm']   # duplicate distances (lib/places.py identify)
+
+OBLIGATE_FAMILIES = frozenset(_C['obligateScavengers']['families']); OBLIGATE_GENERA = frozenset(_C['obligateScavengers']['genera'])   # D6: a consumer that lives on carrion only scavenges
+
+
+def obligate_scavenger(tx):
+    """True for a taxonomy entry (data/species/taxonomy.json) of an obligate scavenger: its family or genus is in lib/contracts.json obligateScavengers."""
+    if not isinstance(tx, dict): return False
+    genus = (tx.get('gname') or '').split(' ')[0]
+    return tx.get('family') in OBLIGATE_FAMILIES or genus in OBLIGATE_GENERA
