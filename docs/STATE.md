@@ -324,3 +324,4 @@ Done 10 Nov: #591 (#596); #303 and #558 were already done and closed; #406 step 
 
 - 1 Dec (#1218, owner: yes to clearer names): workflow files renamed to match what they do: ci.yml -> checks.yml, pages.yml -> deploy.yml, screens.yml -> screenshots.yml (display names `checks` and `deploy` and the `gate` job unchanged; `screens` is now `screenshots`). Older lines above keep the old file names.
 - 1 Dec (#1218, owner: yes): removed the two one-off read-only workflows `readonly-scavengers` and `readonly-authorlookup`; `readonly-statecandidates` stays.
+- 1 Dec (#1218, owner: "a single job for new place candidates ... only to identify"): `readonly-placecandidates` is the one candidate finder (US state code or countries, read-only, run summary); `data-worldparks` removed; `readonly-statecandidates` renamed. Adding stays `data-addplaces`.

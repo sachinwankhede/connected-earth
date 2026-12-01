@@ -1,0 +1,33 @@
+name: readonly-placecandidates
+# Read only (CLAUDE.md "Read-only workflows"): the ONE job that finds new place candidates, and only finds them (owner, 1 Dec: "a single job for new place candidates ... only to identify; we already have a job for addition"). Adding is data-addplaces.
+# `where` is a two-letter US state code (the largest state parks that are not places yet, from build/state.py: PAD-US and the place files) or English country names, comma separated, or `all` (national parks outside the US, ranked, from jobs/worldparks.py: Wikidata and Wikipedia).
+# It adds nothing and writes nothing: no commit, no pull request, no secret. The result is in the run summary. For a state, copy the JSON line into data-addplaces (candidates; a live run adds at most 25). It replaces data-worldparks (which opened a report pull request) and readonly-statecandidates.
+on:
+  workflow_dispatch:
+    inputs:
+      where: { description: "A US state code (IL), or English country names comma separated, or all (every country except the US)", required: true }
+      top: { description: "Most candidates: for a state, how many parks (default 25); for countries, the most for any one country (default 40)", default: "" }
+      divisor: { description: "Countries only: quota = sqrt(land km2) / divisor (bigger = fewer parks)", default: "70" }
+permissions:
+  contents: read
+concurrency: readonly-placecandidates
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - name: List the candidates
+        env:
+          WHERE: ${{ github.event.inputs.where }}
+          TOP: ${{ github.event.inputs.top }}
+          DIVISOR: ${{ github.event.inputs.divisor || '70' }}
+        run: |
+          if printf '%s' "$WHERE" | grep -Eq '^[A-Za-z]{2}$'; then
+            python3 build/state.py "$WHERE" --top "${TOP:-25}" --out /tmp/candidates.json | tee /tmp/found.log
+            { echo "### State candidates for $WHERE"; echo; echo 'Paste this into data-addplaces (candidates):'; echo; echo '```'; cat /tmp/candidates.json; echo; echo '```'; echo; echo '```'; cat /tmp/found.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          else
+            python3 jobs/worldparks.py "$WHERE" "$DIVISOR" "${TOP:-40}" > /tmp/report.md
+            { echo "### Country candidates for $WHERE"; echo; cat /tmp/report.md; } >> "$GITHUB_STEP_SUMMARY"
+          fi
