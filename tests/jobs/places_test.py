@@ -65,6 +65,13 @@ class Identify(Base):
 
 
 class CheckPlace(Base):
+    def test_d6_an_eaten_link_to_an_obligate_scavenger_is_refused(self):   # owner 1 Dec: a vulture only scavenges
+        RT.w(self.d, 'data/species/taxonomy.json', {'ss01-x': {'family': 'Cathartidae', 'gname': 'Cathartes aura'}}); self.pl = P.Places(self.d)
+        eaten = place(raw=[['n0', 'n1']]); scav = place(raw=[['n0', 'n1', 's']])
+        self.assertTrue(any('D6' in e for e in self.pl.check_place(eaten))); self.assertEqual(self.pl.check_place(scav), [])
+        RT.w(self.d, 'data/species/taxonomy.json', {'ss01-x': {'family': 'Canidae', 'gname': 'Canis latrans'}}); self.pl = P.Places(self.d)
+        self.assertEqual(self.pl.check_place(eaten), [], 'a facultative scavenger may be eaten-kind')
+
     def test_a_good_place_has_no_problems(self): self.assertEqual(self.pl.check_place(place()), [])
 
     def test_each_rule_has_a_bad_place(self):
