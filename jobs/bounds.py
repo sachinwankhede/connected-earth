@@ -33,7 +33,7 @@ def places():
     for p in species.files():
         e=json.load(open(p))
         if geoids.country_name(e.get('country'))=='United States of America' and e.get('park') and e.get('lat') is not None: yield e
-def fetch(e):
+def outline_for(e):
     big=e.get('level')!='local'
     off=0.01 if big else 0.0006
     p=dict(geometry='%s,%s'%(e['lon'],e['lat']),geometryType='esriGeometryPoint',inSR='4326',spatialRel='esriSpatialRelIntersects',distance=40000 if big else 4000,units='esriSRUnit_Meter',
@@ -75,7 +75,7 @@ if __name__=='__main__':
         if want and e['id'] not in want: continue
         if os.path.exists(path(e['id'])): continue
         if on_missing_list(e['id']): print('skip',e['id'],'(on the missing list)'); continue
-        try: r=fetch(e)
+        try: r=outline_for(e)
         except Exception as ex: print('ERR',e['id'],ex); continue
         if not r: miss.append(e['id']); print('none',e['id'],e['name'],flush=True); continue
         json.dump({'n':r[0],'r':r[1]},open(path(e['id']),'w'),separators=(',',':'),ensure_ascii=False); have+=1
