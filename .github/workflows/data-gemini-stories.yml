@@ -1,5 +1,6 @@
 name: data-gemini-stories
-# The ONE workflow for stories (#1218, #779; owner 1 Dec: "a single end to end workflow for stories", named data-gemini-stories). Manual only, from main only, never on pull_request.
+# The ONE workflow for stories (#1218, #779; owner 1 Dec: "a single end to end workflow for stories", named data-gemini-stories). By hand and, since 2 Dec (owner: "schedule it for every 1 hr ... it is ok that we have some miss runs", CLAUDE.md rule 4, third exception), hourly at minute 19. From main only, never on pull_request.
+# A scheduled run has no inputs, so every input has a default below (25 places, 25 researched first, no retry of rejected drafts, batch yes). While a data/story-batch-* pull request is open a scheduled run stops at the guard and does nothing (a by-hand run still fails there); a scheduled batch needs at least 10 judge-passed stories, so the pull request is worth a spot check. A run that finds nothing to do, or that hits the quota, ends quietly: a missed hour is fine and nothing alerts.
 # It replaces data-story-run, data-story-batch, data-research (place research) and data-gemini-task, and the older data-gemini-stories (writer only), which this file takes over.
 # Jobs, in order: guard (inputs, and no story batch pull request open) -> research (only when `research` > 0: next:N places with no research, saved on the `research` branch) -> drafts (the writer, then the judge, both through
 # jobs/ai_task.py, one worktree of the branch `gemini-stories`) -> batch (ONE pull request of about `n` judge-passed stories; skipped when `batch` is no). Never merges.
@@ -7,6 +8,8 @@ name: data-gemini-stories
 # a clean stop when every model is out of quota, every draft written the moment it is checked, and the "Save the drafts" step runs even after a stop or a failure so the next run resumes.
 # A step that fails stops the run (drafts already saved stay on gemini-stories). The throttle: nothing starts while a data/story-batch-* pull request is open, so the owner's review pace is the speed limit.
 on:
+  schedule:
+    - cron: '19 * * * *'
   workflow_dispatch:
     inputs:
       n: { description: "Places to draft and judge, and stories in the batch (about 25: what one spot check covers; at most 50)", default: "25" }
@@ -24,23 +27,31 @@ jobs:
     timeout-minutes: 5
     permissions:
       pull-requests: read
+    outputs:
+      go: ${{ steps.check.outputs.go }}
     env:
       GH_TOKEN: ${{ github.token }}
-      N: ${{ inputs.n }}
-      R: ${{ inputs.research }}
+      N: ${{ inputs.n || '25' }}
+      R: ${{ inputs.research || '25' }}
+      SCHEDULED: ${{ github.event_name == 'schedule' }}
     steps:
       - name: Check the inputs and that no story batch pull request is open
+        id: check
         run: |
           case "$N" in ''|*[!0-9]*) echo "n must be a number"; exit 2;; esac
           case "$R" in ''|*[!0-9]*) echo "research must be a number"; exit 2;; esac
           [ "$N" -ge 1 ] && [ "$N" -le 50 ] || { echo "n must be 1 to 50"; exit 2; }
           [ "$R" -le 100 ] || { echo "research must be 0 to 100"; exit 2; }
           OPEN=$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --json number,headRefName --jq '[.[]|select(.headRefName|startswith("data/story-batch-"))|.number]|join(" ")')
-          [ -z "$OPEN" ] || { echo "A story batch pull request is still open (#$OPEN): merge or close it first."; exit 1; }
+          if [ -n "$OPEN" ]; then
+            [ "$SCHEDULED" = "true" ] && { echo "A story batch pull request is open (#$OPEN): the scheduled run does nothing until it is merged or closed."; echo "go=no" >> "$GITHUB_OUTPUT"; exit 0; }
+            echo "A story batch pull request is still open (#$OPEN): merge or close it first."; exit 1
+          fi
+          echo "go=yes" >> "$GITHUB_OUTPUT"
 
   research:
     needs: guard
-    if: inputs.research != '0'
+    if: ${{ needs.guard.outputs.go == 'yes' && (inputs.research || '25') != '0' }}
     runs-on: ubuntu-latest
     timeout-minutes: 180
     permissions:
@@ -52,7 +63,7 @@ jobs:
       - name: Gather
         run: |
           git fetch -q origin research:refs/remotes/origin/research || true
-          python3 jobs/researchlist.py "next:${{ inputs.research }}"
+          python3 jobs/researchlist.py "next:${{ inputs.research || '25' }}"
       - name: Save on the research branch
         run: |
           git config user.name "connected-earth-bot"; git config user.email "actions@users.noreply.github.com"
@@ -70,16 +81,16 @@ jobs:
 
   drafts:
     needs: [guard, research]
-    if: ${{ !failure() && !cancelled() }}   # research is skipped when its input is 0, and a skipped ancestor would skip this job too (#882)
+    if: ${{ !failure() && !cancelled() && needs.guard.outputs.go == 'yes' }}   # research is skipped when its input is 0, and a skipped ancestor would skip this job too (#882)
     runs-on: ubuntu-latest
     timeout-minutes: 300
     permissions:
       contents: write
     concurrency: data-gemini
     env:
-      LIMIT: ${{ inputs.n }}
-      AGAIN: ${{ inputs.again }}
-      GEMINI_MODEL: ${{ inputs.model }}
+      LIMIT: ${{ inputs.n || '25' }}
+      AGAIN: ${{ inputs.again || 'no' }}
+      GEMINI_MODEL: ${{ inputs.model || '' }}
     steps:
       - uses: actions/checkout@v5
         with: { ref: main, persist-credentials: false }
@@ -120,7 +131,7 @@ jobs:
 
   batch:
     needs: [guard, drafts]
-    if: ${{ !failure() && !cancelled() && inputs.batch == 'yes' }}
+    if: ${{ !failure() && !cancelled() && needs.guard.outputs.go == 'yes' && (inputs.batch || 'yes') == 'yes' }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:
@@ -129,7 +140,8 @@ jobs:
       actions: write
     concurrency: data-story-batch
     env:
-      N: ${{ inputs.n }}
+      N: ${{ inputs.n || '25' }}
+      MIN: ${{ github.event_name == 'schedule' && '10' || '1' }}   # a scheduled batch needs enough judge-passed stories for the 10-item spot check
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v5
@@ -140,7 +152,7 @@ jobs:
         run: |
           case "$N" in ''|*[!0-9]*) echo "n must be a number"; exit 2;; esac
           [ "$N" -ge 1 ] && [ "$N" -le 50 ] || { echo "n must be 1 to 50"; exit 2; }
-          python3 jobs/story_batch.py drafts-src --data data/places --n "$N" --body body.md || { rc=$?; [ "$rc" = 3 ] && { echo "Nothing qualifies: no judge-passed draft for a place without a story."; echo "NOTHING=1" >> "$GITHUB_ENV"; exit 0; }; exit $rc; }
+          python3 jobs/story_batch.py drafts-src --data data/places --n "$N" --min "$MIN" --body body.md || { rc=$?; [ "$rc" = 3 ] && { echo "Nothing qualifies: no judge-passed draft for a place without a story."; echo "NOTHING=1" >> "$GITHUB_ENV"; exit 0; }; exit $rc; }
           python3 build/validate.py $(ls data/places/*.json) | tee validate.log
           ! grep -q "ERROR" validate.log
       - name: Commit and open the pull request
