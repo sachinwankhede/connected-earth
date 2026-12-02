@@ -384,6 +384,15 @@ class StoryBatchTests(unittest.TestCase):
         self.draft('a', 'ok'); self.put(os.path.join(self.dr, 'judge', 'rejected', 'a.json'), {'id': 'a', 'rejected': 'x'})
         self.assertEqual(self.sb.select(self.dr, self.da, 5)[0], [])
 
+    def test_main_records_who_wrote_and_passed_each_story_but_no_research_text(self):
+        # #1301: a story enters with {at, writer, judge}; the gate fails a new story without it. Only when the tree has data/place_inputs.json (the real one does).
+        import io, contextlib
+        root = os.path.join(self.d, 'tree'); self.da = os.path.join(root, 'data', 'places'); os.makedirs(self.da); self.put(os.path.join(root, 'data', 'place_inputs.json'), {})
+        self.draft('a', 'ok'); body = os.path.join(self.d, 'body.md')
+        with mock.patch.object(sys, 'argv', ['x', self.dr, '--data', self.da, '--n', '5', '--body', body]), contextlib.redirect_stdout(io.StringIO()): self.sb.main()
+        st = json.load(open(os.path.join(root, 'data', 'place_inputs.json')))['a']['story']
+        self.assertEqual((st['writer'], st['judge']), ('w', 'j')); self.assertIn('at', st); self.assertNotIn('research', st)
+
     def test_the_spot_check_is_ten_evenly_spaced_items_or_all_when_fewer(self):
         mk = lambda n: [{'id': 'p%02d' % i} for i in range(n)]
         self.assertEqual(len(self.sb.spot_ids(mk(25))), 10); self.assertEqual(self.sb.spot_ids(mk(25))[0], 'p00'); self.assertEqual(len(set(self.sb.spot_ids(mk(25)))), 10); self.assertEqual(len(self.sb.spot_ids(mk(4))), 4)

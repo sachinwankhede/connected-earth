@@ -69,7 +69,14 @@ def main():
         done, skipped = promote_stories.promote(tmp, data)
     finally: shutil.rmtree(tmp, ignore_errors=True)
     if skipped: print('skipped by promote:', skipped)
-    chosen = [d for d in chosen if d['id'] in done]; open(out, 'w', encoding='utf-8').write(body(chosen, flagged, c))
+    chosen = [d for d in chosen if d['id'] in done]
+    root = os.path.dirname(os.path.dirname(os.path.abspath(data)))
+    if os.path.exists(os.path.join(root, 'data', 'place_inputs.json')):   # #1301: a story enters with its provenance record (writer, judge, date); the gate fails a new story without one
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'lib')); import place_inputs
+        pi = place_inputs.PlaceInputs(root)
+        for d in chosen: pi.set_story(d['id'], d.get('model') or 'unknown', (d.get('judge') or {}).get('model') or 'unknown')
+        pi.commit()
+    open(out, 'w', encoding='utf-8').write(body(chosen, flagged, c))
     print('%d stories written into %s; body in %s' % (len(done), data, out))
 
 if __name__ == '__main__': main()

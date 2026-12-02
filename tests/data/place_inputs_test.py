@@ -32,9 +32,11 @@ class T(unittest.TestCase):
     def test_record_for_no_place_and_missing_story_record(self):
         r = tree({'p': place({'story': 'A story.'})}); pi.stamp(r); x = pi.PlaceInputs(r); x.recs['gone'] = {'web': {}}; x.commit()
         errs, warns = pi.PlaceInputs(r).check(); self.assertTrue(any('gone' in e for e in errs)); self.assertTrue(any('story' in w for w in warns))
-        x = pi.PlaceInputs(r); x.recs.pop('gone'); x.set_story('p', 'research text\r\n', baseline=True); x.commit()
-        self.assertEqual(pi.PlaceInputs(r).check(), ([], [])); self.assertEqual(pi.text_hash('research text'), pi.text_hash(' research text\n'))
-        self.assertTrue(pi.PlaceInputs(r).recs['p']['story']['baseline'])
+        x = pi.PlaceInputs(r); x.recs.pop('gone'); x.set_story('p', 'w', 'j'); x.commit()
+        self.assertEqual(pi.PlaceInputs(r).check(), ([], []))
+        st = pi.PlaceInputs(r).recs['p']['story']; self.assertEqual((st['writer'], st['judge']), ('w', 'j')); self.assertNotIn('research', st)   # no research text or hash is kept (#1301)
+        x = pi.PlaceInputs(r); x.recs['p']['story'] = {'at': 'd', 'writer': 'w'}; x.commit(); self.assertTrue(any('incomplete' in e for e in pi.PlaceInputs(r).check()[0]))   # a record needs at, writer and judge
+        x = pi.PlaceInputs(r); x.recs['p']['story'] = {'at': 'd', 'research': 'h'}; x.commit(); self.assertEqual(pi.PlaceInputs(r).check()[0], [])   # the one older record with a hash stays valid
 
     def test_a_story_with_no_record_fails_once_over_the_limit(self):
         # P6 (a ratchet): the older stories without a record stay allowed up to the limit; one more fails the gate, and stamping one brings the count down
@@ -43,7 +45,7 @@ class T(unittest.TestCase):
         try:
             pi.STORY_RECORD_LIMIT = 2; errs, warns = pi.PlaceInputs(r).check(); self.assertEqual(errs, []); self.assertEqual(len(warns), 1)
             pi.STORY_RECORD_LIMIT = 1; errs, _ = pi.PlaceInputs(r).check(); self.assertEqual(len(errs), 1); self.assertIn('P6', errs[0]); self.assertIn('over the limit of 1', errs[0])
-            x = pi.PlaceInputs(r); x.set_story('p', 'text'); x.commit(); self.assertEqual(pi.PlaceInputs(r).check()[0], [])
+            x = pi.PlaceInputs(r); x.set_story('p', 'w', 'j'); x.commit(); self.assertEqual(pi.PlaceInputs(r).check()[0], [])
         finally: pi.STORY_RECORD_LIMIT = old
 
     def test_a_place_that_is_gone_leaves_no_record(self):

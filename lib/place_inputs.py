@@ -4,9 +4,9 @@
 One sidecar, `data/place_inputs.json`, keyed by place id, written only here (like data/outline_records.json): {id: {"web": {...}, "story": {...}}}.
   web    the food web as the place file holds it: `nodes` (hash of the sorted node id and species id pairs), `links` (hash of the sorted eating links), `n` and `l` (their counts), `at` (when it was stamped).
          stamp() is called by `build/species.py pack` at the end, so a place whose nodes or links changed without pack having run (a hand edit, a job that skipped it) no longer matches its record: check() fails.
-  story  the research text the story and "why it matters" were written from: `research` (hash of research/<id>.md on the `research` branch), `at`, and `baseline` true when the hash is of the text as it was
-         when the record was made for an older story (stamped once, 17 Nov), not of the text the model read. Written by jobs/promote_stories.py for new stories.
-A place with a story and no `story` record is an error once the count is above STORY_RECORD_LIMIT (a ratchet: the 342 older stories stay allowed, a new one without a record fails the gate, P6); under the limit it is a warning that the count can come down."""
+  story  how the story and "why it matters" were made (#1301, owner 2 Dec: no research text is kept, and a hash of it proved little): `at` (the date), `writer` and `judge` (the models; the judge passed the draft against its research text).
+         It is written by jobs/addplace.py and jobs/story_batch.py, the only two ways a story enters, so a story with no record did not go through the pipeline. One older record holds `research` (a hash) instead and stays valid.
+A place with a story and no `story` record is an error once the count is above STORY_RECORD_LIMIT (a ratchet: the 342 stories from before the pipeline stay allowed, a new one without a record fails the gate, P6); under the limit it is a warning that the count can come down."""
 import datetime, hashlib, json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 FILE = ('data', 'place_inputs.json'); SKIP = ('links.json', 'order.json', 'species.json', 'bounds.json')
@@ -16,11 +16,6 @@ STORY_RECORD_LIMIT = 342   # P6: places with a story and no record of the resear
 def digest(obj):
     """A short stable hash of any JSON value."""
     return hashlib.sha256(json.dumps(obj, sort_keys=True, ensure_ascii=False, separators=(',', ':')).encode('utf-8')).hexdigest()[:12]
-
-
-def text_hash(s):
-    """A short hash of a text (the research text a story was written from), line ends and outer space ignored."""
-    return hashlib.sha256('\n'.join((s or '').replace('\r\n', '\n').strip().split('\n')).encode('utf-8')).hexdigest()[:12]
 
 
 def web_inputs(place):
@@ -56,8 +51,9 @@ class PlaceInputs:
         for pid in [i for i in self.recs if i not in seen]: self.recs.pop(pid)   # a place that no longer exists leaves no record
         return changed
 
-    def set_story(self, pid, research_text, baseline=False, now=None):
-        self.recs.setdefault(pid, {})['story'] = dict({'research': text_hash(research_text), 'at': (now or datetime.date.today()).isoformat()}, **({'baseline': True} if baseline else {}))
+    def set_story(self, pid, writer, judge, now=None):
+        """Record that a story was written by `writer` and passed by `judge` (model names). The research text is not kept."""
+        self.recs.setdefault(pid, {})['story'] = {'at': (now or datetime.date.today()).isoformat(), 'writer': writer, 'judge': judge}
 
     def commit(self):
         p = os.path.join(self.root, *FILE); os.makedirs(os.path.dirname(p), exist_ok=True)
@@ -85,12 +81,12 @@ class PlaceInputs:
             w = r.get('web')
             if w is not None and not {'nodes', 'links', 'n', 'l', 'at'} <= set(w): errs.append('%s: web record is incomplete' % pid)
             s = r.get('story')
-            if s is not None and not {'research', 'at'} <= set(s): errs.append('%s: story record is incomplete' % pid)
+            if s is not None and not ('at' in s and ({'writer', 'judge'} <= set(s) or 'research' in s)): errs.append('%s: story record is incomplete (needs at, writer and judge)' % pid)
         nostory = []
         for pid, e in places(self.root):
             if e.get('story') and not (self.recs.get(pid) or {}).get('story'): nostory.append(pid)
-        if len(nostory) > STORY_RECORD_LIMIT: errs.append('%d place(s) have a story and no record of the research text it came from, over the limit of %d (P6): add places through jobs/addplace.py, which records it. First: %s' % (len(nostory), STORY_RECORD_LIMIT, ', '.join(nostory[:5])))
-        elif nostory: warns.append('%d place(s) have a story and no record of the research text it came from (limit %d, P6), first %s' % (len(nostory), STORY_RECORD_LIMIT, ', '.join(nostory[:5])))
+        if len(nostory) > STORY_RECORD_LIMIT: errs.append('%d place(s) have a story and no record of how it was made, over the limit of %d (P6): stories enter only through jobs/addplace.py or jobs/story_batch.py, which record it. First: %s' % (len(nostory), STORY_RECORD_LIMIT, ', '.join(nostory[:5])))
+        elif nostory: warns.append('%d place(s) have a story and no record of how it was made (limit %d, P6), first %s' % (len(nostory), STORY_RECORD_LIMIT, ', '.join(nostory[:5])))
         return errs, warns
 
 
