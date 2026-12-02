@@ -48,7 +48,7 @@ Part of #1061, #1023 and #1211. Written after the bad-data cleanup of 22 to 26 N
 | P3 | 1 to 8 sources with title and https URL; a story is required when `matters` is set; tier and side are valid. | validator | gate | |
 | P4 | The food web matches its stamped record (`place_inputs`). | validator | gate | |
 | P5 | No place twice under two ids (sdponca and neponca). | DATA-PLAN lesson 6 | gate (a ratchet, `PLACE_DUPLICATE_LIMIT` = 6 pairs today; may be lowered, never raised) and the place writer refuses a new duplicate | The six old pairs stay until each is merged or retired. |
-| P6 | A place is created complete (outline, picture or a recorded reason, a story with its research record) behind admission rules. | owner 18 Nov | `jobs/addplace.py` refuses a place unless every step is found and records the research text; gate (a ratchet, `STORY_RECORD_LIMIT` = 342 in `lib/place_inputs.py`) fails a place that has a story and no record once the count rises | 342 older stories predate the record (a warning); the count comes down only by stamping them. |
+| P6 | A place is created complete (outline, picture or a recorded reason, a story with its provenance record) behind admission rules. | owner 18 Nov, 2 Dec | `jobs/addplace.py` refuses a place unless every step is found; a story enters only through `jobs/addplace.py` or `jobs/story_batch.py`, which record `{at, writer, judge}` in `data/place_inputs.json` (no research text or hash is kept, owner 2 Dec); gate (a ratchet, `STORY_RECORD_LIMIT` = 342 in `lib/place_inputs.py`) fails a story with no record once the count rises | 342 stories from before the pipeline have no record (a warning); the count comes down only by recording them (#1301). |
 
 ## 4. Journeys
 

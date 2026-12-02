@@ -167,7 +167,7 @@ def gather_for(root, key='', dry=False):
             if all(steps[k]['result'] == 'found' for k in ('species', 'article', 'outline', 'picture')): sty, rtext, steps['story'] = story_step(place, tab, key, dry, pid)
             else: sty, rtext = None, None; steps['story'] = {'result': 'skipped', 'detail': 'an earlier step failed (no paid call is made for a place that is refused anyway)'}
             if sty: place.update(story=sty['story'], matters=sty['matters'])
-            held = {'entry': entry, 'jpg': jpg, 'outline': o, 'research': rtext if sty else None, 'osrc': osrc, 'opage': opage}
+            held = {'entry': entry, 'jpg': jpg, 'outline': o, 'story_by': (sty['writer'], sty['judge']) if sty else None, 'osrc': osrc, 'opage': opage}
 
             def commit():
                 import place_photos as pp, outline_records as orc, journeydata
@@ -177,8 +177,8 @@ def gather_for(root, key='', dry=False):
                     f = os.path.join(root, 'data', 'outlines', pid + '.json'); os.makedirs(os.path.dirname(f), exist_ok=True)
                     json.dump(dict({'n': held['outline'][0], 'r': held['outline'][1]}, **({} if held['osrc'] == 'padus' else {'s': held['osrc']})), open(f, 'w'), separators=(',', ':'), ensure_ascii=False)
                     rec = orc.OutlineRecords(root); rec.record(pid, held['osrc'], page=held['opage'], inputs=orc.outline_inputs(place)); rec.commit()
-                if held['research']:
-                    import place_inputs; pi = place_inputs.PlaceInputs(root); pi.set_story(pid, held['research']); pi.commit()   # the research text the story was written from (docs/DATA-RULES.md)
+                if held['story_by']:
+                    import place_inputs; pi = place_inputs.PlaceInputs(root); pi.set_story(pid, *held['story_by']); pi.commit()   # which models wrote and passed the story; the research text is not kept (#1301)
                 journeydata.add_segment(root, [pid], 'addplace')
             return steps, place, commit
         finally:
