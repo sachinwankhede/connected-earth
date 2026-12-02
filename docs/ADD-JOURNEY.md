@@ -68,6 +68,8 @@ The move of today's 19 files is mechanical and lossless: `ends` becomes two stop
 
 `.github/workflows/data-addjourney.yml` (owner-merged): `workflow_dispatch` with the draft path, `dry` (default yes); `GITHUB_TOKEN` only; one data pull request listing the sources, licences, refusals and the spot check. A dry run checks everything and writes nothing.
 
+**Update and delete have their own workflows (owner, 2 Dec), as for places and species:** `data-updatejourney.yml` (a changed draft or a field change for an existing id, same checks, same pull request shape) and `data-deletejourney.yml` (an id; refuses while another file or the order list still names it, and removes the file, its order entry and its ledger row together). Each is `workflow_dispatch`, `dry` default yes, `GITHUB_TOKEN` only, owner-merged under `.github/**`, and calls the one writer in `lib/journeys.py` (add, update, delete); nothing else writes a journey file. The owner of what they write is that writer; the reason for three workflows is that none exists today and the three operations have different refusals (CLAUDE.md, "A new job or workflow needs an owner and a reason").
+
 ## 7. The ledger
 Same shape as species and places, one file for journeys, one writer. Counted by step, it shows what blocks most journeys (for example `species mismatch`, `no licensed picture`).
 
@@ -92,19 +94,20 @@ A journey is a connection that exists in nature, so a missing journey is a conne
 3. Build reads both shapes and hands the app `stops` and `legs`; the validator checks the network rules. With the app change in the same release (the build output and its reader must agree): the map draws one arc per leg, a node's cross-link lists the other stops, credits and panels read the stops. A UX change: `perf-ab`, tests on a pair and on a three-stop journey.
 4. `lib/journeys.py` (create, check, ledger) with tests, nothing calling it; then `jobs/addjourney.py` with fakes and `--dry`; then the species id on the 17 species journeys.
 5. The one-off move of today's files to stops and legs (section 5).
-6. `data-addjourney.yml`; a dry run on one draft. The coverage report of section 8 can come any time after step 2.
+6. `data-addjourney.yml`, `data-updatejourney.yml` and `data-deletejourney.yml` (owner-merged, one pull request each); a dry run of each on one draft or id. The coverage report of section 8 can come any time after step 2.
 
 ## 11. Decisions
 - Decided (owner, 18 Nov): complete creation in one go; one ledger writer and shape for all kinds, one file per kind (recommended, species side).
 - Decided (owner, 22 Nov): a journey is not limited to a pair of ends; it has stops and legs. Food webs are connected by movement of organisms and flows of matter; a shared species is not a connection.
-- Open (owner, 22 Nov: parked in #1082, to be answered before any journey work starts):
-  - whether a cover picture is required;
-  - whether the 17 species journeys get a species id before the process exists;
-  - whether a leg carries its own season sentence (`when`) or the journey's one `when` is enough;
-  - whether `osprey`/`chesosprey` and the two green turtle files become one journey each (a decision per case);
-  - whether a flow node must be a resource node, and whether a flow may start at a point outside any place (the app reads such a flow; no file has one: drop that branch or model it);
-  - whether the build and the app change in one pull request (recommended) or the build first with the app reading both shapes;
-  - which source of movement evidence the coverage report may use (section 8).
+- Decided (owner, 2 Dec; answers to the seven questions parked in #1082, recorded on #1080):
+  - a journey or its species must have a picture (the build falls back to the species picture; a journey with neither is refused);
+  - the 17 species journeys get a species id before the process exists;
+  - a leg may carry its own season sentence (`when`) and falls back to the journey's;
+  - `osprey` and `chesosprey` become one journey (id `osprey`, three stops, two legs ending at the Amazon, a `when` per leg); `greenturtleA` and `greenturtleB` stay two for now;
+  - a flow node must be a resource node, and a flow may not start at a point outside any place (that branch in the app is dropped);
+  - the build and the app change in one pull request;
+  - the coverage report uses only hosts already in `lib/allowed_sources.json`;
+  - journeys have add, update and delete workflows (section 6).
 
 ## 12. Keeping it general
 Steps, rules and ledger mention no species, no place and no route. A new kind of journey is a new entry in `lib/contracts.py` (which checks apply to its stops), not new code.
