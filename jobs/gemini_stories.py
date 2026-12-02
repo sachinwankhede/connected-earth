@@ -20,7 +20,7 @@ MODELS = ('gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-3.8-flash') 
 MODEL = os.environ.get('GEMINI_MODEL') or MODELS[0]   # one model, or several separated by commas: tried in that order, the next one takes over when a model is out of quota or stays busy
 URL = api.URL
 MAX_ROWS = 150; PAGE = 15; MAX_OUT = 600; GAP = api.GAP; MAX_WAIT = api.MAX_WAIT; RESEARCH_CHARS = 30000
-PROMPT_VERSION = 'stories-2'
+PROMPT_VERSION = 'stories-3'
 STORY_WORDS = contracts.STORY_WORDS; WHY_WORDS = contracts.WHY_WORDS
 STORY_CHARS = contracts.STORY_CHARS; WHY_CHARS = contracts.WHY_CHARS   # the place check in build/validate.py refuses anything outside these, so a draft outside them can never go in a batch (#779, 14 Nov)
 SYSTEM = ('You write two short texts about a protected natural place for a children-friendly nature atlas. Use ONLY facts stated in the SOURCE TEXT: no outside knowledge, no guesses. '
@@ -43,8 +43,13 @@ def capwords(s):
         out |= {t for t in toks[1:] if t[0].isupper()}
     return out
 
-def check(draft, source):
-    """None when the draft is usable, else the reason."""
+def strip_kind(source):
+    """The research text without its `Kind: X.` label: the label is for the app, not a fact about the place, and the writer copied it into sentences (#1311)."""
+    return re.sub(r' Kind: [^.\n]*\.', '', source)
+
+def check(draft, source, kind=''):
+    """None when the draft is usable, else the reason. `kind` is the place's Kind label: a draft that uses it when the Wikipedia text does not is refused."""
+    source = strip_kind(source)
     st, wy = draft.get('story', '').strip(), draft.get('matters', '').strip()
     if not st or not wy: return 'story or matters is empty'
     if words(st) > STORY_WORDS: return 'story has %d words (limit %d)' % (words(st), STORY_WORDS)
@@ -55,6 +60,7 @@ def check(draft, source):
     if bad: return 'numbers not in the research text: ' + ', '.join(bad)
     low = source.lower(); miss = sorted(w for w in capwords(st + ' ' + wy) if w.lower() not in low)
     if miss: return 'names not in the research text: ' + ', '.join(miss[:8])
+    if kind and kind.lower() in (st + ' ' + wy).lower() and kind.lower() not in low: return 'states the Kind label (%s), which the Wikipedia text does not say' % kind
     return None
 
 def todo(research_dir, out_dir, again, data_dir=None):
@@ -72,7 +78,7 @@ def todo(research_dir, out_dir, again, data_dir=None):
     return ids
 
 def ask(name, where, kind, source, key, model=None):
-    body = api.request_body(SYSTEM, 'PLACE: %s (%s; %s)\n\nSOURCE TEXT:\n%s' % (name, where, kind, source[:RESEARCH_CHARS]), SCHEMA, temperature=0.2, max_out=MAX_OUT)
+    body = api.request_body(SYSTEM, 'PLACE: %s (%s)\n\nSOURCE TEXT:\n%s' % (name, where, strip_kind(source)[:RESEARCH_CHARS]), SCHEMA, temperature=0.2, max_out=MAX_OUT)
     r = api.generate(model or MODEL.split(',')[0].strip(), body, key)   # retry, 429 and busy handling are in lib/gemini_api.py
     return dict(draft=r['answer'], tokens=r['tokens']) if 'answer' in r else r
 
@@ -126,7 +132,7 @@ def main():
         chain.busy_row = 0; last = time.time(); used = chain.current
         if 'error' in r: print(pid, 'error:', r['error'], r.get('detail', '')); continue
         t = r['tokens']; tin += t.get('promptTokenCount', 0); tout += t.get('candidatesTokenCount', 0)
-        why = check(r['draft'], source)
+        why = check(r['draft'], source, kind)
         rec = dict(id=pid, name=name, story=r['draft'].get('story', '').strip(), matters=r['draft'].get('matters', '').strip(), model=used, prompt=PROMPT_VERSION,
                    tokens=t, at=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'))
         if why: rec['rejected'] = why; write(os.path.join(out_dir, 'rejected', pid + '.json'), rec); rej += 1
