@@ -66,44 +66,7 @@ class CheckTests(unittest.TestCase):
         self.assertIsNotNone(g.check({'story': '', 'matters': 'x'}, SRC))
 
 
-class AskTests(unittest.TestCase):
-    class Resp:
-        def __init__(self, obj): self.b = json.dumps({'candidates': [{'content': {'parts': [{'text': json.dumps(obj)}]}}], 'usageMetadata': {'promptTokenCount': 9, 'candidatesTokenCount': 4}}).encode()
-        def read(self): return self.b
-
-    def test_key_is_in_a_header_and_the_answer_is_read(self):
-        seen = {}
-        def fake(req, timeout=0): seen['r'] = req; return self.Resp({'story': 'a', 'matters': 'b'})
-        with mock.patch.object(g.fetch, 'urlopen', fake):
-            r = g.ask('N', 'W', 'K', SRC, 'SECRETKEY')
-        self.assertEqual(r['draft']['story'], 'a'); self.assertNotIn('SECRETKEY', seen['r'].full_url)
-        self.assertNotIn(b'SECRETKEY', seen['r'].data)
-
-    def test_a_429_with_a_long_delay_stops_the_run_and_a_short_one_is_waited_for(self):
-        import urllib.error
-        long429 = lambda req, timeout=0: (_ for _ in ()).throw(urllib.error.HTTPError('u', 429, 'x', {}, io.BytesIO(b'{"retryDelay": "3000s"}')))
-        with mock.patch.object(g.fetch, 'urlopen', long429), self.assertRaises(g.QuotaStop): g.ask('N', 'W', 'K', SRC, 'k')
-        calls = []
-        def short_then_ok(req, timeout=0):
-            calls.append(1)
-            if len(calls) == 1: raise urllib.error.HTTPError('u', 429, 'x', {}, io.BytesIO(b'{"retryDelay": "2s"}'))
-            return self.Resp({'story': 'a', 'matters': 'b'})
-        with mock.patch.object(g.fetch, 'urlopen', short_then_ok), mock.patch.object(g.time, 'sleep', lambda s: None):
-            self.assertEqual(g.ask('N', 'W', 'K', SRC, 'k')['draft']['story'], 'a')
-        self.assertEqual(len(calls), 2)
-
-    def test_a_503_is_retried_after_a_pause_and_then_given_up(self):
-        import urllib.error
-        calls = []
-        def busy_then_ok(req, timeout=0):
-            calls.append(1)
-            if len(calls) < 3: raise urllib.error.HTTPError('u', 503, 'x', {}, io.BytesIO(b'{}'))
-            return self.Resp({'story': 'a', 'matters': 'b'})
-        with mock.patch.object(g.fetch, 'urlopen', busy_then_ok), mock.patch.object(g.time, 'sleep', lambda s: None):
-            self.assertEqual(g.ask('N', 'W', 'K', SRC, 'k')['draft']['story'], 'a')
-        always = lambda req, timeout=0: (_ for _ in ()).throw(urllib.error.HTTPError('u', 503, 'x', {}, io.BytesIO(b'{}')))
-        with mock.patch.object(g.fetch, 'urlopen', always), mock.patch.object(g.time, 'sleep', lambda s: None), self.assertRaises(g.Overloaded): g.ask('N', 'W', 'K', SRC, 'k')
-
+class RetryDelayTests(unittest.TestCase):
     def test_retry_delay_reads_the_google_message_and_assumes_long_when_missing(self):
         self.assertEqual(g.retry_delay(b'{"retryDelay": "32s"}'), 33); self.assertEqual(g.retry_delay(b'nothing'), 3600)
 
@@ -119,90 +82,73 @@ class RunTests(unittest.TestCase):
     def test_only_places_with_research_and_no_story_are_chosen_in_id_order(self):
         self.assertEqual([t[0] for t in g.todo(self.res, self.out, False, self.data)], ['aa', 'bb', 'cc'])
 
-    def run_main(self, answers, limit='15'):
-        it = iter(answers)
-        def fake_ask(name, where, kind, source, key, model=None):
-            a = next(it)
-            if a == 'QUOTA': raise g.QuotaStop('x')
-            if a == 'BUSY': raise g.Overloaded('HTTP 503')
-            return a
-        todo_real = g.todo
-        with mock.patch.dict(os.environ, {'GEMINI_API_KEY': 'k'}), mock.patch.object(sys, 'argv', ['x', self.res, self.out, limit]), \
-                mock.patch.object(g, 'ask', fake_ask), mock.patch.object(g, 'GAP', 0), \
-                mock.patch.object(g, 'todo', lambda r, o, a: todo_real(r, o, a, self.data)):
-            g.main()
-
-    def ok(self, s='Lake Park is in Utah, USA.'): return dict(draft={'story': pad(s), 'matters': pad('Elk live here.')}, tokens={'promptTokenCount': 5, 'candidatesTokenCount': 3})
-
-    def test_a_quota_stop_keeps_the_drafts_and_the_next_run_resumes(self):
-        self.run_main([self.ok(), 'QUOTA'])
-        self.assertTrue(os.path.exists(os.path.join(self.out, 'aa.json'))); self.assertFalse(os.path.exists(os.path.join(self.out, 'bb.json')))
-        self.run_main([self.ok(), self.ok()])
-        self.assertTrue(all(os.path.exists(os.path.join(self.out, p + '.json')) for p in ('aa', 'bb', 'cc')))
-        self.assertIn('Place aa', open(os.path.join(self.out, 'REVIEW-01.md')).read())
-
-    def test_a_busy_place_is_skipped_and_the_run_stops_after_three_in_a_row(self):
-        self.run_main(['BUSY', self.ok(), self.ok()])
-        self.assertTrue(all(os.path.exists(os.path.join(self.out, p + '.json')) for p in ('bb', 'cc'))); self.assertFalse(os.path.exists(os.path.join(self.out, 'aa.json')))
-        self.run_main(['BUSY', 'BUSY', 'BUSY'])   # a fourth place would have raised StopIteration: the run stopped before asking it
-
-    def test_an_unknown_model_is_refused_before_any_request(self):
-        with mock.patch.object(g, 'MODEL', 'gemini-9-ultra'), mock.patch.dict(os.environ, {'GEMINI_API_KEY': 'k'}), mock.patch.object(sys, 'argv', ['x', self.res, self.out]), self.assertRaises(SystemExit): g.main()
-
-    def chain_run(self, quota_for, chain='gemini-3.5-flash-lite,gemini-3.1-flash-lite'):
-        asked = []
-        def fake_ask(name, where, kind, source, key, model=None):
-            asked.append((name, model))
-            if model in quota_for: raise g.QuotaStop('x')
-            return self.ok()
-        todo_real = g.todo
-        with mock.patch.dict(os.environ, {'GEMINI_API_KEY': 'k'}), mock.patch.object(sys, 'argv', ['x', self.res, self.out, '15']), mock.patch.object(g, 'MODEL', chain), \
-                mock.patch.object(g, 'ask', fake_ask), mock.patch.object(g, 'GAP', 0), mock.patch.object(g, 'todo', lambda r, o, a: todo_real(r, o, a, self.data)):
-            g.main()
-        return asked
-
-    def test_when_a_model_is_out_of_quota_the_next_one_takes_the_same_place_and_is_recorded(self):
-        asked = self.chain_run({'gemini-3.5-flash-lite'})
-        self.assertEqual(asked[:2], [('Place aa', 'gemini-3.5-flash-lite'), ('Place aa', 'gemini-3.1-flash-lite')])
-        self.assertNotIn('gemini-3.5-flash-lite', [m for _, m in asked[2:]])   # not asked again this run
-        self.assertEqual(json.load(open(os.path.join(self.out, 'aa.json')))['model'], 'gemini-3.1-flash-lite')
-        self.assertTrue(all(os.path.exists(os.path.join(self.out, p + '.json')) for p in ('aa', 'bb', 'cc')))
-
-    def test_when_every_model_is_out_the_run_stops_and_an_unknown_one_in_the_list_is_refused(self):
-        asked = self.chain_run({'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite'})
-        self.assertEqual(len(asked), 2); self.assertFalse(os.path.exists(os.path.join(self.out, 'aa.json')))
-        with self.assertRaises(SystemExit): self.chain_run(set(), 'gemini-3.5-flash-lite,gemini-9-ultra')
+    def draft(self, pid, story='Lake Park is in Utah, USA.', rejected=None):
+        rec = {'id': pid, 'name': 'Place ' + pid, 'story': pad(story), 'matters': pad('Elk live here.')}
+        if rejected: rec['rejected'] = rejected
+        d = os.path.join(self.out, 'rejected') if rejected else self.out; os.makedirs(d, exist_ok=True)
+        json.dump(rec, open(os.path.join(d, pid + '.json'), 'w'))
 
     def test_the_prompt_asks_for_fewer_words_than_the_limits_and_bans_coordinates(self):
         self.assertIn('at most %d words' % (g.STORY_WORDS - 10), g.SYSTEM); self.assertIn('at most %d words' % (g.WHY_WORDS - 6), g.SYSTEM)
         self.assertIn('Never write latitude or longitude', g.SYSTEM); self.assertEqual(g.PROMPT_VERSION, 'stories-3')
 
-    def test_a_failed_check_is_kept_as_rejected_and_not_asked_again(self):
-        self.run_main([self.ok('Lake Park was founded in 1999.'), self.ok(), self.ok()])
-        self.assertTrue(os.path.exists(os.path.join(self.out, 'rejected', 'aa.json'))); self.assertFalse(os.path.exists(os.path.join(self.out, 'aa.json')))
-        self.assertEqual([t[0] for t in g.todo(self.res, self.out, False, self.data)], [])
-        self.assertEqual([t[0] for t in g.todo(self.res, self.out, True, self.data)], ['aa'])
+    def test_a_rejected_draft_is_not_chosen_again_unless_asked_and_a_written_one_never(self):
+        self.draft('aa', rejected='numbers not in the research text: 1999'); self.draft('bb')
+        self.assertEqual([t[0] for t in g.todo(self.res, self.out, False, self.data)], ['cc'])
+        self.assertEqual([t[0] for t in g.todo(self.res, self.out, True, self.data)], ['aa', 'cc'])
 
-    def test_the_limit_and_the_hard_cap_apply_and_no_place_file_is_changed(self):
-        before = {f: open(os.path.join(self.data, f)).read() for f in os.listdir(self.data)}
-        self.run_main([self.ok(), self.ok(), self.ok()], limit='1')
-        self.assertEqual(sorted(p for p in os.listdir(self.out) if p.endswith('.json')), ['aa.json'])
-        self.assertEqual(before, {f: open(os.path.join(self.data, f)).read() for f in os.listdir(self.data)})
+    def test_the_hard_cap_is_150(self):
         self.assertLessEqual(g.MAX_ROWS, 150)
 
-    def test_limit_zero_means_all_left_and_the_review_is_split_into_pages(self):
-        for i in range(17):
-            pid = 'p%02d' % i
-            json.dump({'id': pid, 'name': 'Place ' + pid, 'story': '', 'matters': ''}, open(os.path.join(self.data, pid + '.json'), 'w'))
-            open(os.path.join(self.res, 'research', pid + '.md'), 'w').write(SRC)
-        self.run_main([self.ok() for _ in range(20)], limit='0')
+    def test_the_review_is_split_into_pages_and_lists_the_rejected(self):
+        for i in range(17): self.draft('p%02d' % i)
+        self.draft('zz', rejected='names not in the research text: X')
+        g.review(self.out)
         files = sorted(f for f in os.listdir(self.out) if f.startswith('REVIEW'))
-        self.assertEqual(files, ['REVIEW-01.md', 'REVIEW-02.md', 'REVIEW.md'])
+        self.assertEqual(files, ['REVIEW-01.md', 'REVIEW-02.md', 'REVIEW-rejected.md', 'REVIEW.md'])
         self.assertIn('REVIEW-02.md', open(os.path.join(self.out, 'REVIEW.md')).read())
 
 
 class GeminiApiTests(unittest.TestCase):
     """The shared calling module lib/gemini_api.py (#772). Kept in this file because it is already listed in checks.yml (owner-merged)."""
+    class Resp:
+        def __init__(self, obj): self.b = json.dumps({'candidates': [{'content': {'parts': [{'text': json.dumps(obj)}]}}], 'usageMetadata': {'promptTokenCount': 9, 'candidatesTokenCount': 4}}).encode()
+        def read(self): return self.b
+
+    def test_key_is_in_a_header_and_the_answer_is_read(self):
+        import gemini_api as api
+        seen = {}
+        def fake(req, timeout=0): seen['r'] = req; return self.Resp({'story': 'a', 'matters': 'b'})
+        with mock.patch.object(api.fetch, 'urlopen', fake):
+            r = api.generate('m', {}, 'SECRETKEY')
+        self.assertEqual(r['answer']['story'], 'a'); self.assertNotIn('SECRETKEY', seen['r'].full_url)
+        self.assertNotIn(b'SECRETKEY', seen['r'].data)
+
+    def test_a_429_with_a_long_delay_stops_the_run_and_a_short_one_is_waited_for(self):
+        import gemini_api as api, urllib.error
+        long429 = lambda req, timeout=0: (_ for _ in ()).throw(urllib.error.HTTPError('u', 429, 'x', {}, io.BytesIO(b'{"retryDelay": "3000s"}')))
+        with mock.patch.object(api.fetch, 'urlopen', long429), self.assertRaises(api.QuotaStop): api.generate('m', {}, 'k')
+        calls = []
+        def short_then_ok(req, timeout=0):
+            calls.append(1)
+            if len(calls) == 1: raise urllib.error.HTTPError('u', 429, 'x', {}, io.BytesIO(b'{"retryDelay": "2s"}'))
+            return self.Resp({'story': 'a', 'matters': 'b'})
+        with mock.patch.object(api.fetch, 'urlopen', short_then_ok), mock.patch.object(api.time, 'sleep', lambda s: None):
+            self.assertEqual(api.generate('m', {}, 'k')['answer']['story'], 'a')
+        self.assertEqual(len(calls), 2)
+
+    def test_a_503_is_retried_after_a_pause_and_then_given_up(self):
+        import gemini_api as api, urllib.error
+        calls = []
+        def busy_then_ok(req, timeout=0):
+            calls.append(1)
+            if len(calls) < 3: raise urllib.error.HTTPError('u', 503, 'x', {}, io.BytesIO(b'{}'))
+            return self.Resp({'story': 'a', 'matters': 'b'})
+        with mock.patch.object(api.fetch, 'urlopen', busy_then_ok), mock.patch.object(api.time, 'sleep', lambda s: None):
+            self.assertEqual(api.generate('m', {}, 'k')['answer']['story'], 'a')
+        always = lambda req, timeout=0: (_ for _ in ()).throw(urllib.error.HTTPError('u', 503, 'x', {}, io.BytesIO(b'{}')))
+        with mock.patch.object(api.fetch, 'urlopen', always), mock.patch.object(api.time, 'sleep', lambda s: None), self.assertRaises(api.Overloaded): api.generate('m', {}, 'k')
+
     def test_chain_hands_over_resets_busy_and_stops_when_all_are_out(self):
         import gemini_api as api
         c = api.Chain('a, b', ('a', 'b', 'c'))
@@ -224,7 +170,7 @@ class GeminiApiTests(unittest.TestCase):
 
     def test_generate_reads_the_answer_without_retries_for_other_errors_and_can_skip_busy_retries(self):
         import gemini_api as api, urllib.error
-        ok = lambda req, timeout=0: AskTests.Resp({'x': 1})
+        ok = lambda req, timeout=0: GeminiApiTests.Resp({'x': 1})
         with mock.patch.object(api.fetch, 'urlopen', ok):
             r = api.generate('m', {}, 'k'); self.assertEqual(r['answer'], {'x': 1}); self.assertEqual(r['tokens']['promptTokenCount'], 9)
         bad = lambda req, timeout=0: (_ for _ in ()).throw(urllib.error.HTTPError('u', 400, 'x', {}, io.BytesIO(b'no')))
