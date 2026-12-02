@@ -19,6 +19,8 @@ def tables():
         _G['c_cont'] = {c['name']: c['cont'] for c in geo['countries']}
         _G['s_name'] = {s['id']: s['name'] for s in geo['states']}
         _G['s_id'] = {s['name']: s['id'] for s in geo['states']}
+        _G['t_name'] = {t['id']: t['name'] for t in geo['continents']}   # continents (#1016): UN M49 region codes
+        _G['t_id'] = {t['name']: t['id'] for t in geo['continents']}
     return _G
 
 
@@ -29,9 +31,13 @@ def state_id(x): return tables()['s_id'].get(x, x)
 def continent_of(country): return tables()['c_cont'].get(country_name(country))
 
 
+def continent_name(x): return tables()['t_name'].get(x, x)
+def continent_id(x): return tables()['t_id'].get(x, x)
+
+
 def is_id(x, kind):
     t = tables()
-    return x in t['c_name' if kind == 'country' else 's_name']
+    return x in t['t_name' if kind == 'continent' else 'c_name' if kind == 'country' else 's_name']
 
 
 def name_form(e):
