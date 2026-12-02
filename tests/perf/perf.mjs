@@ -258,6 +258,18 @@ async function navigationMeasurements(browser, name) {
   return { place, web };
 }
 
+// wait until the page has been quiet (no resource finished arriving) for `quiet` ms, at most `max` ms: the background download of the local places, the pictures and the other quiet-time loads then no longer fall inside the first tap, which made every `tap:` request and KB row differ between runs of the same code (#1015, item 3)
+async function quiet(p, quietMs = 1500, max = 20000) {
+  await p.evaluate(([quietMs, max]) => new Promise((done) => {
+    const t0 = performance.now();
+    const tick = () => {
+      const last = performance.getEntriesByType('resource').reduce((a, x) => Math.max(a, x.responseEnd || 0), 0);
+      if (performance.now() - last >= quietMs || performance.now() - t0 >= max) done(); else setTimeout(tick, 100);
+    };
+    tick();
+  }), [quietMs, max]);
+}
+
 // one tap: click an element in the page, wait for the second frame after it, and add up the long tasks in the next second
 async function tap(p, sel, opts = {}) {
   return p.evaluate(async ([sel, opts]) => {
@@ -353,6 +365,7 @@ async function oneRun(browser, name) {
   // taps
   const T = {};
   const put = (k, v) => { T[k] = v; };
+  await quiet(p);   // the taps below count only what the tap itself starts
   put('filter on', await tap(p, '#kinds .chip'));
   put('filter off', await tap(p, '#kinds .chip.on'));
   put('state parks on', await tap(p, '#locbtn'));
