@@ -81,6 +81,13 @@ class MissingStatusSchemaTests(unittest.TestCase):
         schema = json.load(open(os.path.join(os.path.dirname(__file__), "..", "..", "build", "schemas", "photo-missing.schema.json")))
         self.assertEqual(set(schema["additionalProperties"]["properties"]["status"]["enum"]), set(photo_registry.PERMANENT))
 
+    def test_place_credit_pages_may_be_on_inaturalist(self):
+        """iNaturalist place pictures (#675) credit a photo page on www.inaturalist.org; the validator must accept it and still refuse other hosts."""
+        ok = photo_registry.safe_https("https://www.inaturalist.org/photos/123", photo_registry.PLACE_CREDIT_HOSTS)
+        bad = photo_registry.safe_https("https://example.com/photos/123", photo_registry.PLACE_CREDIT_HOSTS)
+        self.assertTrue(ok)
+        self.assertFalse(bad)
+
 
 if __name__ == "__main__":
     unittest.main()
