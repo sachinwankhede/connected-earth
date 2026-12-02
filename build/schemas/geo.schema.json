@@ -3,11 +3,34 @@
   "title": "data/geo/geo.json: country and state outlines",
   "type": "object",
   "required": [
+    "continents",
     "countries",
     "states"
   ],
   "additionalProperties": false,
   "properties": {
+    "continents": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[0-9]{3}$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
     "countries": {
       "type": "array",
       "items": {
@@ -16,6 +39,7 @@
           "id",
           "name",
           "cont",
+          "ci",
           "g"
         ],
         "properties": {
@@ -52,6 +76,10 @@
           },
           "cont": {
             "type": "string"
+          },
+          "ci": {
+            "type": "string",
+            "pattern": "^[0-9]{3}$"
           }
         },
         "additionalProperties": false

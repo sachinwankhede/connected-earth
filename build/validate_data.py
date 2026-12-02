@@ -372,6 +372,11 @@ def check(root):
         for kind in ('countries', 'states'):
             ids = [f.get('id') for f in geo.get(kind, []) if isinstance(f, dict)]
             for i in sorted({i for i in ids if ids.count(i) > 1}, key=str): errs.append('data/geo/geo.json %s: id %r is repeated' % (kind, i))
+        ids = [f.get('id') for f in geo.get('continents', []) if isinstance(f, dict)]
+        for i in sorted({i for i in ids if ids.count(i) > 1}, key=str): errs.append('data/geo/geo.json continents: id %r is repeated' % i)
+        by_id = {f.get('id'): f.get('name') for f in geo.get('continents', []) if isinstance(f, dict)}
+        for c in geo.get('countries', []):   # #1016: a country's continent id must be one of the continents and say the same continent as its name
+            if isinstance(c, dict) and by_id.get(c.get('ci')) != c.get('cont'): errs.append('data/geo/geo.json country %s: ci %r is not the continent %r' % (c.get('id'), c.get('ci'), c.get('cont')))
     land = load(root, 'data', 'geo', 'land.json')
     if land is not None: shape(land, 'land', 'data/geo/land.json', errs)
     dup = shared_imgwiki(root)

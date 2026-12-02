@@ -27,6 +27,16 @@ def test_round_trip():
         assert geoids.country_name(geoids.country_id(n)) == n
     assert geoids.state_name(geoids.state_id('Alabama')) == 'Alabama' and geoids.state_id('Alabama') == '01'
 
+def test_continent_ids():
+    """#1016: every country has the id of its continent in `ci`, the continent table agrees, and the ids round-trip."""
+    import json
+    geo = json.load(open(os.path.join(ROOT, 'data', 'geo', 'geo.json')))
+    t = {c['id']: c['name'] for c in geo['continents']}
+    assert len(t) == 7 and all(len(i) == 3 and i.isdigit() for i in t), t
+    assert all(t[c['ci']] == c['cont'] for c in geo['countries']), 'ci and cont name the same continent'
+    for i, n in t.items(): assert geoids.continent_id(n) == i and geoids.continent_name(i) == n
+    assert geoids.continent_id('Atlantis') == 'Atlantis' and geoids.is_id('003', 'continent') and not geoids.is_id('North America', 'continent')
+
 if __name__ == '__main__':
     for k, f in sorted(globals().items()):
         if k.startswith('test_'): f(); print('ok', k)
