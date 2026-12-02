@@ -4,7 +4,7 @@ jobs/placepictures.py decides the order, the holds, the author rule and the writ
 `find_<name>(todo)` that takes the places to try and yields (place, Res), plus one line in SOURCES: (name, find, which places it applies to, retry days; None = the missing record's own expiry).
 To add a source, write its function here and add its line to SOURCES (and a stub for its network in tests/jobs/place_sources_test.py, which holds every source to the same contract:
 a found Res carries a row with author, licence, licence link and file page, and a downloaded picture; placepictures then refuses a CC BY / BY-SA row with no author, whatever the source).
-The rules below were the five old jobs' own functions (jobs/photos.py, commonsplacephotos.py, commonsnearby.py, commonscategory.py, openverseplaces.py); they were MOVED here unchanged and those job
+The rules below were the five old jobs' own functions (jobs/photos.py, commonsplacephotos.py, commonsnearby.py, commonscategory.py, openverseplaces.py); inaturalist is new (#675); they were MOVED here unchanged and those job
 files import them back, so their own tests still hold. Network goes through lib/wm.py (hosts listed in lib/allowed_sources.json, enforced by lib/fetch.py); no host is added."""
 import collections, datetime, glob, io, json, os, re, shutil, sys, tempfile, unicodedata, urllib.parse
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
@@ -300,10 +300,81 @@ def find_openverse(todo):
         if hit: yield u, Res('found', openverse_entry(u['id'], hit[1], hit[2], hit[3], hit[0], now_iso()), hit[4], note='https://openverse.org/image/' + hit[0])
         else: yield u, Res('miss', why='%d usable photos of %d results' % (len(cands), len(res)))
 
+
+# --- iNaturalist: research-grade observations inside the place (#675, owner 2 Dec: "we can use iNaturalist for places")
+# iNaturalist has no pictures of places, only of organisms: look up its own place of this name, check it is where the place is, then take the best-voted research-grade observation photo
+# seen inside it (CC0, CC BY or CC BY-SA, the observer named, from the open-data bucket only). The risk the other sources taught us is a match by name alone (Crawford State Park, Shell Mound Park),
+# so a place is accepted only when its NAME matches and its LOCATION is near the place (centre within INAT_KM, or the point inside its box). No match, no picture.
+INAT_PLACES = 'https://api.inaturalist.org/v1/places/autocomplete'
+INAT_OBS = 'https://api.inaturalist.org/v1/observations'
+INAT_KM = 40; INAT_PAD = 0.05; INAT_TRY = 4
+def _km(a, b, c, d):
+    import math
+    p = math.pi / 180; x = math.sin((c - a) * p / 2) ** 2 + math.cos(a * p) * math.cos(c * p) * math.sin((d - b) * p / 2) ** 2
+    return 12742 * math.asin(math.sqrt(x))
+def inat_place_id(results, names, lat, lon):
+    """Id of the iNaturalist place whose name is exactly one of `names` (accents, case and punctuation ignored) and that lies where the place is, else None. The nearest of several wins."""
+    want = {o.norm(n) for n in names if n}; best = None
+    for r in results or []:
+        rid = r.get('id')
+        if not isinstance(rid, int) or o.norm(r.get('name')) not in want: continue
+        try: la, lo = (float(x) for x in str(r.get('location') or '').split(','))
+        except ValueError: continue
+        d = _km(lat, lon, la, lo)
+        try:
+            ring = r['bounding_box_geojson']['coordinates'][0]; xs = [c[0] for c in ring]; ys = [c[1] for c in ring]
+            inside = min(xs) - INAT_PAD <= lon <= max(xs) + INAT_PAD and min(ys) - INAT_PAD <= lat <= max(ys) + INAT_PAD
+        except (KeyError, IndexError, TypeError, ValueError): inside = False
+        if d > INAT_KM and not inside: continue
+        if best is None or d < best[0]: best = (d, rid)
+    return best[1] if best else None
+def inat_candidates(results, limit=INAT_TRY):
+    """[(photo id, medium link, observer, short licence, licence link, observation id, taxon name)] from observation results, only what may be used: an open licence, a named observer, the bucket address of that photo,
+    not a person, not an obscured or private location."""
+    import species_sources as ss
+    out = []
+    for ob in results or []:
+        t = ob.get('taxon') or {}; tn = t.get('name') or ''
+        if not tn or tn.lower() == 'homo sapiens' or t.get('iconic_taxon_name') == 'Human' or ob.get('obscured') or ob.get('geoprivacy') or ob.get('taxon_geoprivacy'): continue
+        u = ob.get('user') or {}; au = ' '.join(str(u.get('name') or u.get('login') or '').split())
+        if not au or au.lower() in ('unknown', 'anonymous', 'n/a', 'none') or not isinstance(ob.get('id'), int): continue
+        for ph_ in ob.get('photos') or []:
+            lic = ss.INAT_LICENCES.get((ph_.get('license_code') or '').lower().strip()); pid = ph_.get('id')
+            if not lic or not isinstance(pid, int) or ph_.get('flags'): continue
+            out.append((pid, '%s%d/medium.jpg' % (ss.INAT_BUCKET, pid), au, lic[0], lic[1], ob['id'], tn))
+            if len(out) >= limit: return out
+            break   # one photo of an observation is enough
+    return out
+def inat_lookup(u):
+    """(iNaturalist place id or None, [candidates]) for one place: two requests when the place is found, one when not."""
+    pid = inat_place_id((wm.get(INAT_PLACES + '?' + urllib.parse.urlencode({'q': u['short'] or u['name'], 'per_page': 15})) or {}).get('results'), [u['name'], u['short']], u['lat'], u['lon'])
+    if pid is None: return None, []
+    q = urllib.parse.urlencode({'place_id': pid, 'quality_grade': 'research', 'photos': 'true', 'photo_license': 'cc0,cc-by,cc-by-sa', 'order_by': 'votes', 'order': 'desc', 'per_page': 20, 'geoprivacy': 'open'})
+    return pid, inat_candidates((wm.get(INAT_OBS + '?' + q) or {}).get('results'))
+def inat_entry(place_id, observer, lic, lu, photo_id, obs_id, now):
+    return dict(f=place_id + '.jpg', a=observer, l=lic, lu=lu, p='https://www.inaturalist.org/photos/%d' % photo_id, w='https://www.inaturalist.org/observations/%d' % obs_id, s='iNaturalist', checkedAt=now, fetchedAt=now)
+def find_inaturalist(todo):
+    fails = 0
+    for u in todo:
+        hit = None
+        try:
+            ipid, cands = inat_lookup(u); fails = 0
+            why = 'no iNaturalist place of that name near the point' if ipid is None else '%d usable photos in iNaturalist place %d' % (len(cands), ipid)
+            for pid, url, au, lic, lu, obs, tn in cands:
+                jpg = to_jpeg(wm.get(url, raw=True, tries=2))
+                if jpg: hit = (pid, au, lic, lu, obs, tn, jpg); break
+        except RuntimeError as ex:
+            fails += 1; yield u, Res('retry', why='request failed: %s' % ex)
+            if fails >= 3: raise
+            continue
+        if hit: yield u, Res('found', inat_entry(u['id'], hit[1], hit[2], hit[3], hit[0], hit[4], now_iso()), hit[6], note='https://www.inaturalist.org/observations/%d (%s)' % (hit[4], hit[5]))
+        else: yield u, Res('miss', why=why)
+
 def _missing(w, u): return w.is_missing(u['id'])
 # (name, source, which places it applies to, retry days; None = the missing record's own expiry). The order is the order they are tried in.
 SOURCES = [('wikipedia', find_wikipedia, lambda w, u: True, None),
            ('commons', find_commons, _missing, RETRY_DAYS),
            ('nearby', find_nearby, lambda w, u: _missing(w, u) and u['lat'] is not None and u['lon'] is not None, RETRY_DAYS),
            ('category', find_category, _missing, RETRY_DAYS),
-           ('openverse', find_openverse, lambda w, u: _missing(w, u) and bool(state_of_place(u['place'])), RETRY_DAYS)]
+           ('openverse', find_openverse, lambda w, u: _missing(w, u) and bool(state_of_place(u['place'])), RETRY_DAYS),
+           ('inaturalist', find_inaturalist, lambda w, u: _missing(w, u) and u['lat'] is not None and u['lon'] is not None, RETRY_DAYS)]

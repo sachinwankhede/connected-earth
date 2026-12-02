@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """placepictures.py: the ONE job that finds a picture for a place that has none (docs/DATA-PLAN.md, step 4; #887).
-Usage: placepictures.py [--strategy all|wikipedia|commons|nearby|category|openverse|large] [--limit N] [--max-mb N] [--minutes N] [--repair-limit N] [--again] [--dry]   (run from the repository root)
+Usage: placepictures.py [--strategy all|wikipedia|commons|nearby|category|openverse|inaturalist|large] [--limit N] [--max-mb N] [--minutes N] [--repair-limit N] [--again] [--dry]   (run from the repository root)
 
 It replaces the five acquire jobs for place pictures (jobs/photos.py, commonsplacephotos.py, commonsnearby.py, commonscategory.py, openverseplaces.py), which each wrote the files and lists in their own way. Here the five
 SOURCES are strategies tried in this order, and a place stops at the first one that gives an accepted picture:
@@ -9,6 +9,7 @@ SOURCES are strategies tried in this order, and a place stops at the first one t
   nearby     Commons files geotagged within 1.5 km whose name shares a distinctive word with the place (place_sources.match)
   category   the place's own Commons category (place_sources.good_category, choose: other-state and other-country files are refused, #891)
   openverse  US places only: an Openverse photograph that names the place and the state, with a named creator (place_sources.openverse_candidates)
+  inaturalist  (#675) iNaturalist's own place of this name, checked to lie near the point; then its best-voted research-grade observation photo inside it (CC0, CC BY, CC BY-SA, the observer named, open-data bucket only; place_sources.inat_candidates). The picture is of an organism seen there, and the credit names iNaturalist
 The per-source rules live in lib/place_sources.py (one function per source, moved there from the old jobs unchanged): this file decides only the order, the holds, the author rule and the writing.
 
 The larger copy (400 px WebP, the full-width hero of the place page, #727) is made HERE too, right after a picture is accepted and in the SAME commit (PlacePhotos.put, then put_large), so a picture never lands without its pair when
@@ -31,7 +32,7 @@ sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(ROOT, 'lib'))
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'lib'))
 import runbudget, wm, place_photos as pp, photo_registry as pr
 import author_lookup as al, author_repair as ar
-from place_sources import Res, Vetted, now_iso, SOURCES, find_wikipedia, find_commons, find_nearby, find_category, find_openverse   # noqa: F401 (re-exported: the tests and callers use pj.Res, pj.Vetted, pj.find_*)
+from place_sources import Res, Vetted, now_iso, SOURCES, find_wikipedia, find_commons, find_nearby, find_category, find_openverse, find_inaturalist   # noqa: F401 (re-exported: the tests and callers use pj.Res, pj.Vetted, pj.find_*)
 
 COMMIT_EVERY = 25
 COMMONS_THUMBS = 'https://upload.wikimedia.org/wikipedia/commons/thumb/'; LARGE_SIZE = 400; LARGE_QUALITY = 70
