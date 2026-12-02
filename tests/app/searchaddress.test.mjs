@@ -79,11 +79,11 @@ for (const [name, size] of Object.entries(H.SIZES)) {
     assert.ok((await names(p)).length > 0, 'the list is filtered');
     assert.deepEqual(t.errors, []); await b.close();
 
-    b = await H.launch(); t = await H.open(b, H.FMAIN, size, { hash: '#stub&s=yellowstone&r=continent:North%20America' }); p = t.page;
+    b = await H.launch(); t = await H.open(b, H.FMAIN, size, { hash: '#stub&s=yellowstone&r=continent:003' }); p = t.page;
     await answered(p, 'yellowstone');
     s = await state(p);
     assert.equal(s.box, 'yellowstone', 'the search and the region together');
-    assert.match(s.hash, /(^|&)s=yellowstone&r=continent:North America$/, 'both stay in the address');
+    assert.match(s.hash, /(^|&)s=yellowstone&r=continent:003$/, 'both stay in the address');
     assert.deepEqual(t.errors, []); await b.close();
 
     b = await H.launch(); t = await H.open(b, H.FMAIN, size, { hash: '#stub' }); p = t.page;
@@ -97,10 +97,10 @@ for (const [name, size] of Object.entries(H.SIZES)) {
     await p.route(/openfreemap|arcgis|amazonaws|wikipedia|wikimedia|fonts|cdnjs/, (r) => r.abort());
     let hold = true; await p.route(/api\/search/, async (r) => { while (hold) await new Promise((x) => setTimeout(x, 100)); r.continue(); });   // the index answers only when the test lets it: the address is read in the gap
     await p.addInitScript(() => { window.__w = []; const o = history.replaceState.bind(history); history.replaceState = function (st, t, u) { window.__w.push(String(u).split('#')[1] || ''); return o(st, t, u); }; });   // every address the page writes
-    await p.goto((await H.urlFor(H.FMAIN)) + '#stub&s=yellowstone&r=continent:North%20America');
+    await p.goto((await H.urlFor(H.FMAIN)) + '#stub&s=yellowstone&r=continent:003');
     await p.waitForFunction(() => window.__M && window.__M.map && window.__w.length > 0, null, { timeout: 60000 });
     const early = await p.evaluate(() => window.__w.slice());
-    assert.ok(early.every((u) => !/%25/.test(u) && /r=continent:North%20America$/.test(u)), 'the address is not encoded twice while the search waits: ' + early.join(' | '));
+    assert.ok(early.every((u) => !/%25/.test(u) && /r=continent:003$/.test(u)), 'the address is not encoded twice while the search waits: ' + early.join(' | '));
     hold = false; await answered(p, 'yellowstone');
     await b.close();
   });

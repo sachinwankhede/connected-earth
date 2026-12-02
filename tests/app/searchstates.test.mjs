@@ -78,7 +78,7 @@ for (const [name, size] of Object.entries(H.SIZES)) {
   });
 
   test(`${name}: inside a region the line keeps the query`, async () => {
-    const b = await H.launch(); const t = await H.open(b, H.FMAIN, size, { hash: '#stub&s=yellow&r=continent:North%20America' }); const p = t.page;
+    const b = await H.launch(); const t = await H.open(b, H.FMAIN, size, { hash: '#stub&s=yellow&r=continent:003' }); const p = t.page;
     await answered(p, 'yellow');
     assert.match(await stats(p), /“yellow” in North America/);
     assert.deepEqual(t.errors, []); await b.close();

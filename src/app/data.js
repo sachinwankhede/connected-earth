@@ -149,7 +149,7 @@
      number of shared species and up to 3 of their names. */
   var TIESD = { f: {}, d: {}, lw: false };
   function slugOf(t) { return t.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, ""); }
-  function tieRegion(e) { return e.level === "local" ? slugOf(e.countries.indexOf("United States of America") >= 0 && e.states && e.states.length ? e.states[0] : e.conts[0]) : "world"; }
+  function tieRegion(e) { return e.level === "local" ? slugOf(e.countries.indexOf(US) >= 0 && e.states && e.states.length ? sn(e.states[0]) : kn(e.conts[0])) : "world"; }
   function loadTies(k) {
     if (!TIESD.f[k]) TIESD.f[k] = Data.ties(k).then(function (d) {
       TIESD.d[k] = d; refreshArcs(); if (M.peekId) fillPeekTies(M.peekId); return true;

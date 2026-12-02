@@ -1,11 +1,16 @@
   /* ---------- Map view ---------- */
-  var US = "United States of America";
+  var US = "840";   /* region ids (#1016): a country is its UN M49 code, a continent its M49 code, a US state its FIPS code; the names are read from GEO for display only */
   var view = { level: "world", cont: null, country: null, state: null };
   var M = window.__M = { P: {} };
-  var CONT_BOX = { "Africa": [-20, -36, 52, 38], "Asia": [26, -11, 165, 72], "Europe": [-25, 34, 45, 72], "North America": [-170, 7, -52, 75], "South America": [-82, -56, -34, 13], "Oceania": [110, -48, 180, 0], "Antarctica": [-180, -90, 180, -62] };
-  var COUNTRY_BOX = {}; COUNTRY_BOX[US] = [-125, 24, -66.5, 49.5]; COUNTRY_BOX["Canada"] = [-141, 41, -52, 83];
+  var CONT_BOX = { "002": [-20, -36, 52, 38], "142": [26, -11, 165, 72], "150": [-25, 34, 45, 72], "003": [-170, 7, -52, 75], "005": [-82, -56, -34, 13], "009": [110, -48, 180, 0], "010": [-180, -90, 180, -62] };   /* Africa, Asia, Europe, North America, South America, Oceania, Antarctica */
+  var COUNTRY_BOX = {}; COUNTRY_BOX[US] = [-125, 24, -66.5, 49.5]; COUNTRY_BOX["124"] = [-141, 41, -52, 83];   /* Canada */
   var SHORTNAME = {}; SHORTNAME[US] = "United States";
-  function nm(s) { return SHORTNAME[s] || s; }
+  var KN = {}, CN = {}, SN = {};
+  GEO.continents.forEach(function (c) { KN[c.id] = c.name; }); GEO.countries.forEach(function (c) { CN[c.id] = c.name; }); GEO.states.forEach(function (s) { SN[s.id] = s.name; });
+  function nm(id) { return SHORTNAME[id] || CN[id] || id; }   /* a country's name to show */
+  function kn(id) { return KN[id] || id; }   /* a continent's */
+  function sn(id) { return SN[id] || id; }   /* a US state's */
+  function nameOf(lvl, id) { return lvl === "continent" ? kn(id) : lvl === "state" ? sn(id) : nm(id); }
   var KC = { "Forest": "#2f7d4f", "Grassland": "#b8902c", "Desert": "#d0702f", "Lakes & wetlands": "#3b6fd0", "Coast & ocean": "#139aa3", "Polar & mountain": "#8a6fc0", "Urban": "#c0457a" };
   var KC_BASE = Object.assign({}, KC);
   // brighter set for the dark satellite imagery; chips and map dots always use the same set
@@ -55,15 +60,15 @@
     view.focus = null; M.tieId = null; M.peekId = null; var pk0 = document.getElementById("peek"); if (pk0) pk0.hidden = true; spanHi(null);
     if (level === "world") view = { level: "world", cont: null, country: null, state: null };
     else if (level === "continent") view = { level: "continent", cont: a, country: null, state: null };
-    else if (level === "country") { view = { level: "country", cont: M.countryBy[a].cont, country: a, state: null }; if (a === US) ensureStates(); }
-    else { view = { level: "state", cont: "North America", country: US, state: a }; ensureStates(); }
+    else if (level === "country") { view = { level: "country", cont: M.countryBy[a].ci, country: a, state: null }; if (a === US) ensureStates(); }
+    else { view = { level: "state", cont: "003", country: US, state: a }; ensureStates(); }
     renderView(true);
   }
   function crumbHTML() {
     var parts = [{ t: "World", l: "world" }];
-    if (view.cont) parts.push({ t: view.cont, l: "continent", a: view.cont });
+    if (view.cont) parts.push({ t: kn(view.cont), l: "continent", a: view.cont });
     if (view.country) parts.push({ t: nm(view.country), l: "country", a: view.country });
-    if (view.state) parts.push({ t: view.state, l: "state", a: view.state });
+    if (view.state) parts.push({ t: sn(view.state), l: "state", a: view.state });
     return parts.map(function (p, i) {
       var last = i === parts.length - 1;
       return (i ? '<span class="sep" aria-hidden="true">›</span>' : "") +
@@ -102,7 +107,7 @@
   function scanKeys(lvl) {
     var keys = [];
     if (lvl === "continent") ECOS.filter(pass).forEach(function (e) { e.conts.forEach(function (c) { if (keys.indexOf(c) < 0) keys.push(c); }); });
-    else if (lvl === "country") ECOS.filter(inRegion).forEach(function (e) { e.countries.forEach(function (c) { if (keys.indexOf(c) < 0 && M.countryBy[c] && M.countryBy[c].cont === view.cont) keys.push(c); }); });
+    else if (lvl === "country") ECOS.filter(inRegion).forEach(function (e) { e.countries.forEach(function (c) { if (keys.indexOf(c) < 0 && M.countryBy[c] && M.countryBy[c].ci === view.cont) keys.push(c); }); });
     else ECOS.filter(inRegion).forEach(function (e) { (e.states || []).forEach(function (s) { if (keys.indexOf(s) < 0) keys.push(s); }); });
     return keys;
   }
@@ -112,7 +117,7 @@
     Object.keys(CNT.regions).forEach(function (r) {
       if (r.indexOf(pre) !== 0) return;
       var k = r.slice(2);
-      if (lvl === "country" && !(M.countryBy[k] && M.countryBy[k].cont === view.cont)) return;
+      if (lvl === "country" && !(M.countryBy[k] && M.countryBy[k].ci === view.cont)) return;
       var n = fileCount(lvl, k); if (n === null) { answered = false; return; }
       if (n > 0) keys.push(k);
     });
@@ -159,8 +164,8 @@
     if (M.tab === "species") return "";   /* the Species tab fills this row with its groups */
     var lead = "";
     if (M.tab !== "journeys" && view.level !== "world") {   /* one row of pills (#568): "‹ parent" and "All <region> N" lead the regions; the sheet's trail line shows only while the sheet is collapsed */
-      var up0 = ["world", "", "World"], up = view.level === "continent" ? up0 : view.level === "country" ? (oneCont() ? up0 : ["continent", view.cont, view.cont]) : ["country", view.country, nm(view.country)];
-      lead = '<span class="leadg"><button type="button" class="chip" data-go="' + up[0] + '" data-a="' + String(up[1]).replace(/"/g, "&quot;") + '">\u2039 ' + up[2] + '</button><button type="button" class="chip on" aria-pressed="true">All ' + (view.state || (view.country && nm(view.country)) || view.cont) + " <b>" + (M.nPlaces == null ? "" : M.nPlaces) + "</b></button></span>";
+      var up0 = ["world", "", "World"], up = view.level === "continent" ? up0 : view.level === "country" ? (oneCont() ? up0 : ["continent", view.cont, kn(view.cont)]) : ["country", view.country, nm(view.country)];
+      lead = '<span class="leadg"><button type="button" class="chip" data-go="' + up[0] + '" data-a="' + String(up[1]).replace(/"/g, "&quot;") + '">\u2039 ' + up[2] + '</button><button type="button" class="chip on" aria-pressed="true">All ' + ((view.state && sn(view.state)) || (view.country && nm(view.country)) || kn(view.cont)) + " <b>" + (M.nPlaces == null ? "" : M.nPlaces) + "</b></button></span>";
     }
     if (M.tab === "journeys") {
       var jk = [];
@@ -169,7 +174,7 @@
       if (FL.q) jk = jk.filter(jn);
       if (FL.q && !jk.length) return "";
       jk.sort(function (a, b) { return jn(b) - jn(a) || (a < b ? -1 : 1); });
-      return '<span class="lbl">Continent</span>' + M.capPills(pillH({ a: { "data-jc": "" }, t: "All" }, !M.jcont), jk.map(function (k) { return { k: k, a: { "data-jc": k }, t: nm(k), n: jn(k) }; }), M.jcont || null, 1, { a: { "data-jc": "" }, t: "All", on: !M.jcont });
+      return '<span class="lbl">Continent</span>' + M.capPills(pillH({ a: { "data-jc": "" }, t: "All" }, !M.jcont), jk.map(function (k) { return { k: k, a: { "data-jc": k }, t: kn(k), n: jn(k) }; }), M.jcont || null, 1, { a: { "data-jc": "" }, t: "All", on: !M.jcont });
     }
     if (view.level === "world") { lvl = "continent"; lab = "Browse by continent"; }
     else if (view.level === "continent") { lvl = "country"; lab = "Countries"; }
@@ -186,13 +191,13 @@
     if (keys.length < 2) return lead;
     keys.sort();
     function count(k) { var f = fileCount(lvl, k); return f !== null ? f : scanCount(lvl, k); }
-    keys.sort(function (a, b) { return count(b) - count(a) || (nm(a) < nm(b) ? -1 : 1); });
-    return lead + '<span class="lbl">' + lab + "</span>" + M.capPills("", keys.map(function (k) { return { k: k, a: { "data-go": lvl, "data-a": k }, t: nm(k), n: count(k) }; }), null, lead ? 2 : 0);
+    keys.sort(function (a, b) { return count(b) - count(a) || (nameOf(lvl, a) < nameOf(lvl, b) ? -1 : 1); });
+    return lead + '<span class="lbl">' + lab + "</span>" + M.capPills("", keys.map(function (k) { return { k: k, a: { "data-go": lvl, "data-a": k }, t: nameOf(lvl, k), n: count(k) }; }), null, lead ? 2 : 0);
   }
   function spanText(e) {
     var p = [];
     if (e.countries.length > 1) p.push(e.countries.map(nm).join(" · "));
-    if ((e.states || []).length > 1) p.push(e.states.join(" · "));
+    if ((e.states || []).length > 1) p.push(e.states.map(sn).join(" · "));
     return p.length ? "Spans " + p.join(" — ") : "";
   }
   function dimChips() {

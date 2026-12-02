@@ -67,7 +67,7 @@
     em.hidden = !!FL.q || list.length > 0;
     document.getElementById("crumbs").innerHTML = crumbHTML(); M.nPlaces = shown;
     if (M.tab !== "species") { document.getElementById("regions").innerHTML = chipsHTML(); kfade(); }   /* the Species tab owns this row: a redraw of the places list (Back, return to the app, local places loaded) must not blank its pills (#592) */
-    var region = view.state || (view.country && nm(view.country)) || view.cont;
+    var region = (view.state && sn(view.state)) || (view.country && nm(view.country)) || kn(view.cont);
     if (el.webview.hidden) {
       var mt = FL.q ? list.length + (list.length === 1 ? " place matches " : " places match ") + "“" + FL.q + "”" + (view.level === "world" ? "" : " in " + region) : view.level === "world"
         ? ""   /* the home view shows the pitch below; the places-and-species count that used to be computed here was always replaced by it */
@@ -93,7 +93,7 @@
       M.nPlaces = shown; if (M.mapN) M.mapN();
       var cnt = shown + (shown === 1 ? " place" : " places"); sr.classList.toggle("home", view.level === "world" && !FL.q); sr.classList.toggle("q", !!FL.q);
       var anc = [];
-      if (par) { anc.push(["world", "", "World"]); if (view.level !== "continent") anc.push(["continent", view.cont, view.cont]); if (view.level === "state") anc.push(["country", view.country, nm(view.country)]); }
+      if (par) { anc.push(["world", "", "World"]); if (view.level !== "continent") anc.push(["continent", view.cont, kn(view.cont)]); if (view.level === "state") anc.push(["country", view.country, nm(view.country)]); }
       sr.classList.toggle("trail", par); sr.classList.toggle("deep", anc.length >= 3);
       sr.innerHTML = (par ? '<span class="strl">' + anc.map(function (x) { return '<button type="button" class="sbk" data-go="' + x[0] + '" data-a="' + String(x[1]).replace(/"/g, "&quot;") + '">' + x[2] + '</button><span class="sep" aria-hidden="true">\u203a</span>'; }).join("") + "</span>" : "") + '<span class="stt">' + (par ? region : "Connected Earth") + '</span><span class="scnt">' + cnt + "</span>";
     }
@@ -111,7 +111,7 @@
     if (!el.webview.hidden) return part("e=" + el.eco.value);
     if (!document.getElementById("peek").hidden && M.peekId) return part("p=" + M.peekId);
     if (M.pendingPeek) return part("p=" + M.pendingPeek);   /* the place the address names is waiting for the map style: the address keeps it, so a reload in that moment still opens it (#994) */
-    if (view.level === "continent") return part("r=continent:" + view.cont);
+    if (view.level === "continent") return part("r=continent:" + view.cont);   /* ids since #1016: r=continent:003, r=country:840, r=state:01; an old address with a name opens the world */
     if (view.level === "country") return part("r=country:" + view.country);
     if (view.level === "state") return part("r=state:" + view.state);
     return part("");
@@ -146,7 +146,7 @@
     else if ((m = /(?:^|&)r=(\w+):(.+)$/.exec(h))) {
       if (m[1] === "continent" && CONT_BOX[m[2]]) go("continent", m[2]);
       else if (m[1] === "country" && M.countryBy[m[2]]) go("country", m[2]);
-      else if (m[1] === "state") { var sn = m[2]; ensureStates().then(function () { if (M.stateBy[sn]) go("state", sn); }); }
+      else if (m[1] === "state") { var sid = m[2]; ensureStates().then(function () { if (M.stateBy[sid]) go("state", sid); }); }
     }
     else if (typeof h0 !== "string" && (M.pid || M.sid) && !/(?:^|&)(?:pg|sp|e|p|j)=/.test(h)) showMap();   /* Back from a place that was opened from a search: the address has no place any more */
     M.fromHash = false;
@@ -231,11 +231,11 @@
       if (f.length) { showJourney(f[0].properties.id); return; }
       if (flagMode()) { var nb = m.queryRenderedFeatures([[ev.point.x - 22, ev.point.y - 22], [ev.point.x + 22, ev.point.y + 22]], { layers: ["atl-n-pt"] }); if (nb.length) { m.easeTo({ center: ev.lngLat, zoom: Math.min(m.getZoom() + 1.4, 3.6), duration: reduce ? 0 : 500 }); return; } }
       f = hit(ev, ["atl-s-fill", "atl-c-fill"], 0);
-      if (f.length && f[0].layer.id === "atl-s-fill" && view.level === "country") { go("state", f[0].properties.name); return; }
+      if (f.length && f[0].layer.id === "atl-s-fill" && view.level === "country") { go("state", f[0].properties.id); return; }
       if (f.length && f[0].layer.id === "atl-c-fill") {
         var p = f[0].properties;
         if (view.level === "world") go("continent", p.cont);
-        else if (view.level === "continent" && p.cont === view.cont) go("country", p.name);
+        else if (view.level === "continent" && p.cont === view.cont) go("country", p.id);
       }
     });
     m.on("mousemove", function (ev) {

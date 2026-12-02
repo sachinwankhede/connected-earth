@@ -20,7 +20,7 @@
     pr.fitExtent([[10, 10], [W - 10, H - 10]], { type: "MultiPoint", coordinates: cv.concat(corners) });
     var gp = d3.geoPath(pr), en = jEnds(c), hot = {};
     en.forEach(function (x) { (x.e.countries || []).forEach(function (n) { hot[n] = 1; }); });
-    var land = GJ_C.features.map(function (f) { var d = gp(f); return d ? '<path class="jl' + (hot[f.properties.name] ? " hot" : "") + '" d="' + d + '"/>' : ""; }).join("");
+    var land = GJ_C.features.map(function (f) { var d = gp(f); return d ? '<path class="jl' + (hot[f.properties.id] ? " hot" : "") + '" d="' + d + '"/>' : ""; }).join("");
     var coast = gp(GJ_C) || "", grat = gp(d3.geoGraticule10()) || "";
     // satellite tiles sit on top of the plain map; any tile that fails to load leaves the plain map showing through
     var sc = pr.scale(), kx = sc * Math.PI / 180, cx = pr([mid, 0])[0], tz = Math.max(0, Math.min(8, Math.round(Math.log(2 * Math.PI * sc / 256) / Math.LN2))), tn = Math.pow(2, tz), tiles = "";

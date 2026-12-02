@@ -5,7 +5,7 @@
   M.mode = "satellite"; M.tilt = false; M.needFit = true; M.styleReady = false; M.stub = M.stubUrl = /[#&?]stub/.test(location.href); M.fails = {}; M.retries = 0;
   function cssv(n, d) { var v = getComputedStyle(document.documentElement).getPropertyValue(n).trim(); return v || d; }
   M.countryBy = {}; M.stateBy = {};
-  GEO.countries.forEach(function (c) { M.countryBy[c.name] = c; });
+  GEO.countries.forEach(function (c) { M.countryBy[c.id] = c; });
   /* make every ring continuous across the antimeridian (and close polar rings) so polygons don't streak across the map */
   function unwrapRing(r) {
     var o = [], off = 0, prev = null;
@@ -18,15 +18,15 @@
     if (g.type === "Polygon") return { type: "Polygon", coordinates: g.coordinates.map(unwrapRing) };
     return { type: "MultiPolygon", coordinates: g.coordinates.map(function (poly) { return poly.map(unwrapRing); }) };
   }
-  var GJ_C = { type: "FeatureCollection", features: GEO.countries.map(function (c) { return { type: "Feature", properties: { name: c.name, cont: c.cont }, geometry: unwrapGeom(c.g) }; }) };
+  var GJ_C = { type: "FeatureCollection", features: GEO.countries.map(function (c) { return { type: "Feature", properties: { id: c.id, cont: c.ci }, geometry: unwrapGeom(c.g) }; }) };
   var GJ_S = { type: "FeatureCollection", features: [] };
   /* the US state outlines are their own file (geo-states.json), fetched in the quiet time after the map, or at once when a state is asked for */
   M.statesP = null;
   function ensureStates() {
     if (M.statesP) return M.statesP;
     M.statesP = Data.states().then(function (st) {
-      st.forEach(function (x) { M.stateBy[x.name] = x; });
-      GJ_S.features = st.map(function (x) { return { type: "Feature", properties: { name: x.name }, geometry: unwrapGeom(x.g) }; });
+      st.forEach(function (x) { M.stateBy[x.id] = x; });
+      GJ_S.features = st.map(function (x) { return { type: "Feature", properties: { id: x.id }, geometry: unwrapGeom(x.g) }; });
       var src = M.map && M.styleReady && M.map.getSource("atl-s"); if (src) src.setData(GJ_S);
       if (view.level === "state") renderView(true);
       return true;
@@ -158,8 +158,8 @@
     m.addLayer({ id: "atl-c-fill", type: "fill", source: "atl-c", paint: { "fill-color": "rgba(0,0,0,0)", "fill-opacity": ["interpolate", ["linear"], ["zoom"], 0, 0.72, 3.5, 0.55, 5.5, 0.2, 7, 0.08] } }, B);
     m.addLayer({ id: "atl-s-fill", type: "fill", source: "atl-s", layout: { visibility: "none" }, paint: { "fill-color": "rgba(0,0,0,0)", "fill-opacity": 0.5 } }, B);
     m.addLayer({ id: "atl-s-line", type: "line", source: "atl-s", layout: { visibility: "none" }, paint: { "line-color": ink, "line-opacity": 0.35, "line-width": 0.8 } }, B);
-    m.addLayer({ id: "atl-c-hi", type: "fill", source: "atl-c", filter: ["==", ["get", "name"], "__none__"], paint: { "fill-color": acc, "fill-opacity": 0.4 } }, B);
-    m.addLayer({ id: "atl-s-hi", type: "fill", source: "atl-s", filter: ["==", ["get", "name"], "__none__"], layout: { visibility: "none" }, paint: { "fill-color": acc, "fill-opacity": 0.4 } }, B);
+    m.addLayer({ id: "atl-c-hi", type: "fill", source: "atl-c", filter: ["==", ["get", "id"], "__none__"], paint: { "fill-color": acc, "fill-opacity": 0.4 } }, B);
+    m.addLayer({ id: "atl-s-hi", type: "fill", source: "atl-s", filter: ["==", ["get", "id"], "__none__"], layout: { visibility: "none" }, paint: { "fill-color": acc, "fill-opacity": 0.4 } }, B);
     if (m.getSource("openmaptiles")) {
       var nf = ["==", ["get", "name"], "__none__"];
       m.addLayer({ id: "atl-park-fill", type: "fill", source: "openmaptiles", "source-layer": "park", filter: nf, paint: { "fill-color": acc, "fill-opacity": 0.28 } }, B);
@@ -167,8 +167,8 @@
     }
     m.addLayer({ id: "atl-bound-fill", type: "fill", source: "atl-bound", paint: { "fill-color": acc, "fill-opacity": 0.2 } }, B);
     m.addLayer({ id: "atl-bound-line", type: "line", source: "atl-bound", layout: { "line-join": "round" }, paint: { "line-color": acc, "line-width": 2.4 } }, B);
-    m.addLayer({ id: "atl-c-out", type: "fill", source: "atl-c", filter: ["==", ["get", "name"], "__none__"], paint: { "fill-color": surf, "fill-opacity": 0.5 } }, B);
-    m.addLayer({ id: "atl-s-out", type: "fill", source: "atl-s", filter: ["==", ["get", "name"], "__none__"], layout: { visibility: "none" }, paint: { "fill-color": surf, "fill-opacity": 0.5 } }, B);
+    m.addLayer({ id: "atl-c-out", type: "fill", source: "atl-c", filter: ["==", ["get", "id"], "__none__"], paint: { "fill-color": surf, "fill-opacity": 0.5 } }, B);
+    m.addLayer({ id: "atl-s-out", type: "fill", source: "atl-s", filter: ["==", ["get", "id"], "__none__"], layout: { visibility: "none" }, paint: { "fill-color": surf, "fill-opacity": 0.5 } }, B);
     m.addLayer({ id: "atl-src", type: "circle", source: "atl-src", paint: { "circle-radius": 4, "circle-color": surf, "circle-stroke-color": acc, "circle-stroke-width": 2 } });
     m.addLayer({ id: "atl-src-lb", type: "symbol", source: "atl-src", layout: { "text-field": ["get", "name"], "text-font": ["Noto Sans Italic"], "text-size": 11, "text-anchor": "left", "text-offset": [0.9, 0], "text-optional": true }, paint: { "text-color": ink, "text-halo-color": surf, "text-halo-width": 1.4 } });
     m.addLayer({ id: "atl-tie", type: "line", source: "atl-tie", layout: { "line-cap": "round" }, paint: { "line-color": acc, "line-width": 2.2, "line-dasharray": [0.1, 2.2], "line-opacity": 0.9 } });
@@ -245,12 +245,12 @@
   }
   function applyView() {
     var m = M.map, US_ = view.country === US && (view.level === "country" || view.level === "state");
-    var F0 = ["==", ["get", "name"], "__none__"];
+    var F0 = ["==", ["get", "id"], "__none__"];
     function vis(id, on) { if (m.getLayer(id)) m.setLayoutProperty(id, "visibility", on ? "visible" : "none"); }
     vis("atl-s-fill", US_); vis("atl-s-line", US_); vis("atl-s-hi", US_); vis("atl-s-out", view.level === "state");
     vis("atl-c-fill", !US_); vis("atl-src", view.level === "world"); vis("atl-src-lb", view.level === "world");
-    m.setFilter("atl-c-out", view.level === "continent" ? ["!=", ["get", "cont"], view.cont] : view.level === "country" ? ["!=", ["get", "name"], view.country] : view.level === "state" ? ["!=", ["get", "name"], US] : F0);
-    m.setFilter("atl-s-out", view.level === "state" ? ["!=", ["get", "name"], view.state] : F0);
+    m.setFilter("atl-c-out", view.level === "continent" ? ["!=", ["get", "cont"], view.cont] : view.level === "country" ? ["!=", ["get", "id"], view.country] : view.level === "state" ? ["!=", ["get", "id"], US] : F0);
+    m.setFilter("atl-s-out", view.level === "state" ? ["!=", ["get", "id"], view.state] : F0);
   }
   function shade() {
     var m = M.map; if (!m || !m.getLayer("atl-c-fill")) return;
@@ -261,10 +261,10 @@
     var m = M.map; if (!m || !M.styleReady || !m.getLayer("atl-c-hi")) return;
     var multi = e && e.countries.length > 1;
     var cn = e && (multi || view.level !== "world") && view.level !== "state" ? e.countries : [];
-    var sn = e && view.level !== "world" ? (e.states || []) : [];
+    var sts = e && view.level !== "world" ? (e.states || []) : [];
     var col = e ? KC[e.kind] : "#000";
-    m.setFilter("atl-c-hi", ["in", ["get", "name"], ["literal", cn]]); m.setPaintProperty("atl-c-hi", "fill-color", col);
-    m.setFilter("atl-s-hi", ["in", ["get", "name"], ["literal", sn]]); m.setPaintProperty("atl-s-hi", "fill-color", col);
+    m.setFilter("atl-c-hi", ["in", ["get", "id"], ["literal", cn]]); m.setPaintProperty("atl-c-hi", "fill-color", col);
+    m.setFilter("atl-s-hi", ["in", ["get", "id"], ["literal", sts]]); m.setPaintProperty("atl-s-hi", "fill-color", col);
   }
   function curve(a, b) {
     var dx = b[0] - a[0]; if (dx > 180) b = [b[0] - 360, b[1]]; else if (dx < -180) b = [b[0] + 360, b[1]];
