@@ -89,7 +89,7 @@ When one is added (each needs the owner's approval first, because `CLAUDE.md` gr
 ## Where things are
 
 - Shared code: `lib/gemini_api.py`.
-- Jobs: `jobs/gemini_stories.py` (stories), `jobs/gemini_batch.py` (trial), `jobs/promote_stories.py` (copies approved drafts into place files).
+- Jobs: `jobs/ai_task.py` (the one runner for stories and the judge), `jobs/gemini_stories.py` (the story rules only: prompt, schema, checks, review pages, #1316), `jobs/gemini_batch.py` (trial), `jobs/promote_stories.py` (copies approved drafts into place files).
 - Workflows: `data-gemini-stories`, `data-gemini-trial`.
 - Tests: `tests/jobs/gemini_stories_test.py`, `tests/jobs/gemini_batch_test.py`, `tests/jobs/promote_stories_test.py`.
 - Drafts: branch `gemini-stories` (`REVIEW.md` and `REVIEW-NN.md` index them). Research text: branch `research`.

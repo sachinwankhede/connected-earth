@@ -1,15 +1,7 @@
 #!/usr/bin/env python3
-"""gemini_stories.py: draft the story and the "why it matters" line for places that have research but no story (#196, #747), with the Gemini API.
-Usage: gemini_stories.py <research dir> <out dir> [limit] [--again]
-  <research dir>  a checkout of the `research` branch (files research/<id>.md: the source text for each place)
-  <out dir>       a checkout of the `gemini-stories` branch: one file per place, written the moment its answer is checked, so nothing is lost if the run stops
-Places chosen: data/places/<id>.json with no `story` and no `matters`, a research file, no draft yet (a rejected draft is not asked again unless --again).
-Free-tier friendly: one request at a time, at least GAP seconds apart; on a 429 it waits as long as Google says (up to MAX_WAIT) and tries again once, and if that fails too
-it STOPS cleanly (exit 0) with a message: the drafts written so far stay, and the next run carries on where this one stopped. `limit` places per run (default 15; 0 = every place left; never more than MAX_ROWS). A big run is safe because it is resumable and stops cleanly on a quota stop.
-The draft is only a draft: it is written to <out dir>/<id>.json (accepted) or <out dir>/rejected/<id>.json (a check failed, with the reason) and to no place file. The owner reads
-the drafts; a later step promotes the approved ones into the place files. Checks: story at most 60 words, why at most 40, every number in the draft appears in the research text, no
-capitalised word in the draft that the research text lacks (names are not invented).
-The key is read from GEMINI_API_KEY, sent only in a header and never printed or written."""
+"""gemini_stories.py: the story rules shared by the story steps (#196, #747, #1316): the prompt (SYSTEM, SCHEMA, PROMPT_VERSION), the checks on a draft (check), the places still to draft (todo), the review pages (review) and the limits.
+It is not a runner: `jobs/ai_task.py stories` (called by the `data-gemini-stories` workflow) asks the model and writes the drafts. A draft is written to <out dir>/<id>.json (accepted) or <out dir>/rejected/<id>.json (a check failed, with the reason) and to no place file.
+Checks: story at most 60 words, why at most 40, every number in the draft appears in the research text, no capitalised word the research text lacks (names are not invented), and the place's Kind label is not stated as a fact (#1311)."""
 import sys, os, re, json, time, glob, datetime
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(ROOT, 'lib')); sys.path.insert(0, HERE)
@@ -77,15 +69,6 @@ def todo(research_dir, out_dir, again, data_dir=None):
         ids.append((pid, e.get('name', pid), e.get('country') or e.get('place') or '', e.get('kind', '')))
     return ids
 
-def ask(name, where, kind, source, key, model=None):
-    body = api.request_body(SYSTEM, 'PLACE: %s (%s)\n\nSOURCE TEXT:\n%s' % (name, where, strip_kind(source)[:RESEARCH_CHARS]), SCHEMA, temperature=0.2, max_out=MAX_OUT)
-    r = api.generate(model or MODEL.split(',')[0].strip(), body, key)   # retry, 429 and busy handling are in lib/gemini_api.py
-    return dict(draft=r['answer'], tokens=r['tokens']) if 'answer' in r else r
-
-def write(path, obj):
-    os.makedirs(os.path.dirname(path), exist_ok=True); tmp = path + '.tmp'
-    json.dump(obj, open(tmp, 'w'), ensure_ascii=False, indent=1); os.replace(tmp, path)   # written whole, then moved into place
-
 def review(out_dir):
     """REVIEW.md (the index) and REVIEW-01.md, REVIEW-02.md ... with PAGE drafts each, so the owner reads one sitting at a time; REVIEW-rejected.md lists the drafts the checks refused with the reason."""
     for f in glob.glob(os.path.join(out_dir, 'REVIEW*.md')): os.remove(f)
@@ -103,43 +86,3 @@ def review(out_dir):
         out = ['# Rejected by the checks', '']
         for r in rej: out += ['## %s (`%s`) - %s' % (r['name'], r['id'], r['rejected']), '', 'Story: %s' % r['story'], '', 'Why: %s' % r['matters'], '']
         put('REVIEW-rejected.md', out)
-
-def main():
-    args = [a for a in sys.argv[1:] if not a.startswith('--')]; again = '--again' in sys.argv
-    if len(args) < 2: print(__doc__); sys.exit(2)
-    research_dir, out_dir = args[0], args[1]; limit = int(args[2]) if len(args) > 2 else 15
-    limit = min(limit or MAX_ROWS, MAX_ROWS)   # 0 = all left, capped
-    try: chain = api.Chain(MODEL, MODELS)
-    except ValueError as e: print(e); sys.exit(2)
-    key = os.environ.get('GEMINI_API_KEY', '')
-    if not key: print('GEMINI_API_KEY is not set'); sys.exit(2)
-    todo_ids = todo(research_dir, out_dir, again); print(len(todo_ids), 'places without a draft;', 'drafting', min(limit, len(todo_ids)), flush=True)
-    ok = rej = tin = tout = 0; last = 0.0
-    for pid, name, where, kind in todo_ids[:limit]:
-        if chain.exhausted: break
-        source = open(os.path.join(research_dir, 'research', pid + '.md'), encoding='utf-8').read()
-        r = None
-        while not chain.exhausted and r is None:
-            wait = last + GAP - time.time()
-            if wait > 0: time.sleep(wait)
-            try: r = ask(name, where, kind, source, key, chain.current)
-            except QuotaStop as e: print(chain.out('quota used up, %s' % e), flush=True); last = time.time()
-            except Overloaded as e:
-                chain.busy_row += 1; print(pid, 'busy on', chain.current + ':', e, flush=True); last = time.time()
-                if chain.busy_row >= MAX_BUSY_IN_A_ROW: print(chain.out('busy for %d places in a row' % chain.busy_row), flush=True)
-                else: break   # skip this place for now; it is asked again on the next run
-        if r is None: continue
-        chain.busy_row = 0; last = time.time(); used = chain.current
-        if 'error' in r: print(pid, 'error:', r['error'], r.get('detail', '')); continue
-        t = r['tokens']; tin += t.get('promptTokenCount', 0); tout += t.get('candidatesTokenCount', 0)
-        why = check(r['draft'], source, kind)
-        rec = dict(id=pid, name=name, story=r['draft'].get('story', '').strip(), matters=r['draft'].get('matters', '').strip(), model=used, prompt=PROMPT_VERSION,
-                   tokens=t, at=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'))
-        if why: rec['rejected'] = why; write(os.path.join(out_dir, 'rejected', pid + '.json'), rec); rej += 1
-        else: write(os.path.join(out_dir, pid + '.json'), rec); ok += 1
-        print(pid, '->', 'REJECTED: ' + why if why else 'ok (%d + %d words)' % (words(rec['story']), words(rec['matters'])), flush=True)
-    if chain.exhausted: print('STOP: every model is out (%s). Drafts so far are kept; run again later.' % ', '.join(chain.out_of))
-    review(out_dir)
-    print('accepted', ok, '| rejected', rej, '| prompt tokens', tin, '| output tokens', tout)
-
-if __name__ == '__main__': main()
