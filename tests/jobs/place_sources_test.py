@@ -46,7 +46,10 @@ def stub_openverse(author):
     r = {'id': OV_ID, 'title': 'Alpha Gorge Maine', 'tags': [], 'license': 'by-sa', 'license_version': '4.0', 'creator': author, 'provider': 'flickr'}
     return [mock.patch.object(ps, 'openverse_search', lambda name, state='': [r])]
 
-WORLDS = {'wikipedia': stub_wikipedia, 'commons': stub_commons, 'nearby': stub_nearby, 'category': stub_category, 'openverse': stub_openverse}
+def stub_inaturalist(author):
+    return [mock.patch.object(ps, 'inat_lookup', lambda u: (321, [(777, 'https://inaturalist-open-data.s3.amazonaws.com/photos/777/medium.jpg', author, 'CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0', 888, 'Ursus americanus')]))]
+
+WORLDS = {'wikipedia': stub_wikipedia, 'commons': stub_commons, 'nearby': stub_nearby, 'category': stub_category, 'openverse': stub_openverse, 'inaturalist': stub_inaturalist}
 
 class World:
     """The stubbed network of one source: every download answers with PICTURE; Commons is asked for no author."""
@@ -69,7 +72,7 @@ class ContractTests(unittest.TestCase):
         return pj.acquire(self.w, [dict(UNIT)], [source(name)], log=self.log.append)
 
     def test_every_registered_source_has_a_stub(self):
-        self.assertEqual([s[0] for s in ps.SOURCES], ['wikipedia', 'commons', 'nearby', 'category', 'openverse'], 'the order they are tried in')
+        self.assertEqual([s[0] for s in ps.SOURCES], ['wikipedia', 'commons', 'nearby', 'category', 'openverse', 'inaturalist'], 'the order they are tried in')
         self.assertEqual(sorted(s[0] for s in ps.SOURCES), sorted(WORLDS), 'a source without a stub in WORLDS is not held to the contract')
         for name, find, applies, days in ps.SOURCES: self.assertTrue(callable(find) and callable(applies) and (days is None or days > 0), name)
         self.assertIs(pj.STRATEGIES, ps.SOURCES, 'placepictures runs exactly the registered sources')
@@ -126,3 +129,33 @@ class ContractTests(unittest.TestCase):
         with self.assertRaises(ValueError): self.w.note_tried('aa', 'commons')
 
 if __name__ == '__main__': unittest.main()
+
+
+class INaturalistTests(unittest.TestCase):
+    """The identity check and the candidate filter of the iNaturalist source (pure functions; the network is not touched)."""
+    BOX = {'coordinates': [[[-90.2, 44.8], [-89.8, 44.8], [-89.8, 45.2], [-90.2, 45.2], [-90.2, 44.8]]]}
+    def pl(self, i, name, loc, box=None): return {'id': i, 'name': name, 'location': loc, 'bounding_box_geojson': box}
+
+    def test_a_place_is_accepted_only_by_name_and_location(self):
+        f = lambda rs: ps.inat_place_id(rs, ['Alpha Gorge State Park', 'Alpha Gorge'], 45.0, -90.0)
+        self.assertEqual(f([self.pl(1, 'Alpha Gorge State Park', '45.01,-90.02')]), 1)
+        self.assertEqual(f([self.pl(1, 'Alpha Gorge', '45.01,-90.02')]), 1, 'the short name counts')
+        self.assertIsNone(f([self.pl(2, 'Alpha Gorge State Park', '48.5,-95.0')]), 'same name, another state: refused (Crawford, Shell Mound)')
+        self.assertIsNone(f([self.pl(3, 'Alpha Gorge State Park Annex', '45.0,-90.0')]), 'a different name is not a match')
+        self.assertEqual(f([self.pl(4, 'Alpha Gorge', '46.0,-90.0', self.BOX)]), 4, 'the centre is far but the point is inside its box')
+        self.assertEqual(f([self.pl(5, 'Alpha Gorge', '45.3,-90.0'), self.pl(6, 'Alpha Gorge', '45.02,-90.0')]), 6, 'the nearest of two wins')
+        self.assertIsNone(f([self.pl(7, 'Alpha Gorge', 'nonsense')])); self.assertIsNone(f([]))
+
+    def ob(self, **k):
+        d = {'id': 9, 'taxon': {'name': 'Ursus americanus', 'iconic_taxon_name': 'Mammalia'}, 'user': {'login': 'jdoe', 'name': 'Jane Doe'}, 'photos': [{'id': 5, 'license_code': 'cc-by'}]}
+        d.update(k); return d
+
+    def test_only_open_named_public_photos_of_organisms_are_candidates(self):
+        c = ps.inat_candidates([self.ob()])
+        self.assertEqual(c, [(5, 'https://inaturalist-open-data.s3.amazonaws.com/photos/5/medium.jpg', 'Jane Doe', 'CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0', 9, 'Ursus americanus')])
+        self.assertEqual(ps.inat_candidates([self.ob(user={'login': 'jdoe'})])[0][2], 'jdoe', 'the login names the observer when there is no name')
+        for bad in (self.ob(photos=[{'id': 5, 'license_code': 'cc-by-nc'}]), self.ob(photos=[{'id': 5, 'license_code': None}]), self.ob(photos=[{'id': 5, 'license_code': 'cc-by', 'flags': [1]}]),
+                    self.ob(user={}), self.ob(user={'login': 'Unknown'}), self.ob(taxon={'name': 'Homo sapiens'}), self.ob(taxon={'name': 'Homo sapiens sapiens', 'iconic_taxon_name': 'Human'}),
+                    self.ob(taxon={}), self.ob(obscured=True), self.ob(geoprivacy='obscured'), self.ob(taxon_geoprivacy='obscured')):
+            self.assertEqual(ps.inat_candidates([bad]), [], bad)
+        self.assertEqual(len(ps.inat_candidates([self.ob(id=i) for i in range(1, 9)])), ps.INAT_TRY, 'at most INAT_TRY candidates')
