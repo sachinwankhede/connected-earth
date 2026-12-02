@@ -95,6 +95,23 @@
 "width": 330,
 "wiki": "Point Bridget State Park"
 },
+"akshuyakisland": {
+"a": "Daniel Kennedy",
+"checkedAt": "2026-12-02T04:20:52.879752+00:00",
+"f": "akshuyakisland.jpg",
+"fetchedAt": "2026-12-02T04:20:52.879752+00:00",
+"height": 248,
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"mt": "image/jpeg",
+"p": "https://www.inaturalist.org/photos/152989730",
+"reviewStatus": "approved",
+"s": "iNaturalist",
+"sha256": "86a86e9d898e4925d18e8ef75c2a8d5d0f178f7809d07a6cacfe564872cbcb5a",
+"w": "https://www.inaturalist.org/observations/92400495",
+"width": 330,
+"wiki": "Shuyak Island State Park"
+},
 "aktotembightstateh": {
 "a": "roger4336",
 "checkedAt": "2026-11-25T21:42:52.784537+00:00",
@@ -2191,6 +2208,23 @@
 "width": 330,
 "wiki": "Alapocas Run State Park"
 },
+"deangolanecknature": {
+"a": "Elizabeth Green",
+"checkedAt": "2026-12-02T04:21:34.870700+00:00",
+"f": "deangolanecknature.jpg",
+"fetchedAt": "2026-12-02T04:21:34.870700+00:00",
+"height": 220,
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"mt": "image/jpeg",
+"p": "https://www.inaturalist.org/photos/516406001",
+"reviewStatus": "approved",
+"s": "iNaturalist",
+"sha256": "3aab25ef6508057b66b683ce7cdc71f1ae25d552cc0d3db1e9f8bfeb5b495a28",
+"w": "https://www.inaturalist.org/observations/287209592",
+"width": 330,
+"wiki": "Angola Neck Nature Preserve"
+},
 "deauburnheights": {
 "a": "Ethelred unraed",
 "checkedAt": "2026-11-12T23:42:15.675583+00:00",
@@ -2767,6 +2801,23 @@
 "width": 330,
 "wiki": "Black Rock Mountain State Park"
 },
+"gachattahoocheeben": {
+"a": "Jacob Malcom",
+"checkedAt": "2026-12-02T04:22:00.892103+00:00",
+"f": "gachattahoocheeben.jpg",
+"fetchedAt": "2026-12-02T04:22:00.892103+00:00",
+"height": 440,
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"mt": "image/jpeg",
+"p": "https://www.inaturalist.org/photos/364644911",
+"reviewStatus": "approved",
+"s": "iNaturalist",
+"sha256": "025449d81fbe4da65141c569d66c1f3974e6d5aba99034ab9133c89da2693dd5",
+"w": "https://www.inaturalist.org/observations/206180662",
+"width": 330,
+"wiki": "Chattahoochee Bend State Park"
+},
 "gacloudlandcanyon": {
 "a": "Ronmacal at English Wikipedia",
 "checkedAt": "2026-11-01T00:35:53.296847+00:00",
@@ -2782,6 +2833,23 @@
 "w": "https://en.wikipedia.org/wiki/Cloudland_Canyon_State_Park",
 "width": 330,
 "wiki": "Cloudland Canyon State Park"
+},
+"gadoncarter": {
+"a": "K. Krewer",
+"checkedAt": "2026-12-02T04:22:06.872589+00:00",
+"f": "gadoncarter.jpg",
+"fetchedAt": "2026-12-02T04:22:06.872589+00:00",
+"height": 440,
+"l": "CC0 1.0",
+"lu": "https://creativecommons.org/publicdomain/zero/1.0",
+"mt": "image/jpeg",
+"p": "https://www.inaturalist.org/photos/670632045",
+"reviewStatus": "approved",
+"s": "iNaturalist",
+"sha256": "acd3e0c10f88f1781144fcea6a10c57815930a7379e9f1bef593202ec6dac651",
+"w": "https://www.inaturalist.org/observations/367239360",
+"width": 330,
+"wiki": "Don Carter State Park"
 },
 "gafdroosevelt": {
 "a": "Thomsonmg2000",
@@ -2958,6 +3026,23 @@
 "w": "https://en.wikipedia.org/wiki/Little_Ocmulgee_State_Park",
 "width": 330,
 "wiki": "Little Ocmulgee State Park"
+},
+"gamistletoe": {
+"a": "Anthony A Simmons",
+"checkedAt": "2026-12-02T04:22:18.852068+00:00",
+"f": "gamistletoe.jpg",
+"fetchedAt": "2026-12-02T04:22:18.852068+00:00",
+"height": 330,
+"l": "CC0 1.0",
+"lu": "https://creativecommons.org/publicdomain/zero/1.0",
+"mt": "image/jpeg",
+"p": "https://www.inaturalist.org/photos/563114320",
+"reviewStatus": "approved",
+"s": "iNaturalist",
+"sha256": "1fe2f5178dc6135f064fffbc973dd56ece475c021b1824b417f45f8c63bc3bf1",
+"w": "https://www.inaturalist.org/observations/311918351",
+"width": 330,
+"wiki": "Mistletoe State Park"
 },
 "gapanolamountain": {
 "a": "Jflo23",
@@ -3871,6 +3956,23 @@
 "width": 330,
 "wiki": "Lake Cascade State Park"
 },
+"idlakewalcott": {
+"a": "Amelia Tauber",
+"checkedAt": "2026-12-02T04:22:50.885424+00:00",
+"f": "idlakewalcott.jpg",
+"fetchedAt": "2026-12-02T04:22:50.885424+00:00",
+"height": 440,
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"mt": "image/jpeg",
+"p": "https://www.inaturalist.org/photos/154091951",
+"reviewStatus": "approved",
+"s": "iNaturalist",
+"sha256": "ba126005aacfa793705bab9cbf81cac3ead9dea55ff2451351a5b872ef2d6c93",
+"w": "https://www.inaturalist.org/observations/93011882",
+"width": 330,
+"wiki": "Lake Walcott State Park"
+},
 "idlandoftheyankeef": {
 "a": "Jerry Willis from Tomé, NM, United States of America",
 "checkedAt": "2026-11-01T00:35:53.296847+00:00",
@@ -4625,6 +4727,23 @@
 "width": 330,
 "wiki": "Cedar Bluff State Park"
 },
+"kscrawfordstatepar": {
+"a": "Alex",
+"checkedAt": "2026-12-02T04:23:22.835308+00:00",
+"f": "kscrawfordstatepar.jpg",
+"fetchedAt": "2026-12-02T04:23:22.835308+00:00",
+"height": 303,
+"l": "CC0 1.0",
+"lu": "https://creativecommons.org/publicdomain/zero/1.0",
+"mt": "image/jpeg",
+"p": "https://www.inaturalist.org/photos/591798263",
+"reviewStatus": "approved",
+"s": "iNaturalist",
+"sha256": "fe190db0d7e5185b15e7ad428f2229fead9ddc677d1373eca385d06eb723d30e",
+"w": "https://www.inaturalist.org/observations/326728128",
+"width": 330,
+"wiki": "Crawford State Park Lake"
+},
 "kseldorado": {
 "a": "Jstuby at English Wikipedia",
 "checkedAt": "2026-11-01T00:35:53.296847+00:00",
@@ -4672,6 +4791,23 @@
 "w": "https://en.wikipedia.org/wiki/Kanopolis_State_Park",
 "width": 330,
 "wiki": "Kanopolis State Park"
+},
+"kskawriver": {
+"a": "Robert Hoard",
+"checkedAt": "2026-12-02T04:23:38.843085+00:00",
+"f": "kskawriver.jpg",
+"fetchedAt": "2026-12-02T04:23:38.843085+00:00",
+"height": 500,
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"mt": "image/jpeg",
+"p": "https://www.inaturalist.org/photos/629344829",
+"reviewStatus": "approved",
+"s": "iNaturalist",
+"sha256": "d75780778a1959dbf02d54800bdee091db176df04b7307007dca35ec319bc6d5",
+"w": "https://www.inaturalist.org/observations/345342995",
+"width": 231,
+"wiki": "Kaw River State Park"
 },
 "ksmeade": {
 "a": "Bernardgeorgeh",
@@ -5941,6 +6077,40 @@
 "width": 330,
 "wiki": "Wye Island Nrma"
 },
+"meappalachiantrail": {
+"a": "Christine Young",
+"checkedAt": "2026-12-02T04:24:32.852494+00:00",
+"f": "meappalachiantrail.jpg",
+"fetchedAt": "2026-12-02T04:24:32.852494+00:00",
+"height": 248,
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"mt": "image/jpeg",
+"p": "https://www.inaturalist.org/photos/98010356",
+"reviewStatus": "approved",
+"s": "iNaturalist",
+"sha256": "1f9b62ea27b735a93708328259ca7500f679ef7c3e9f934a28bce30b99c12089",
+"w": "https://www.inaturalist.org/observations/61261328",
+"width": 330,
+"wiki": "Appalachian Trail Corridor"
+},
+"mearoostook": {
+"a": "Jade",
+"checkedAt": "2026-12-02T04:24:38.828900+00:00",
+"f": "mearoostook.jpg",
+"fetchedAt": "2026-12-02T04:24:38.828900+00:00",
+"height": 440,
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"mt": "image/jpeg",
+"p": "https://www.inaturalist.org/photos/702150119",
+"reviewStatus": "approved",
+"s": "iNaturalist",
+"sha256": "1f133596f2a3523354bb83e481ea6ef3232475f3dd32c4bd1eaa5d545dfa126b",
+"w": "https://www.inaturalist.org/observations/383621327",
+"width": 330,
+"wiki": "Aroostook State Park"
+},
 "mebaxter": {
 "a": "TJ aka Teej at English Wikipedia",
 "checkedAt": "2026-11-01T00:35:53.296847+00:00",
@@ -6148,6 +6318,23 @@
 "w": "https://en.wikipedia.org/wiki/Cheboygan_State_Park",
 "width": 330,
 "wiki": "Cheboygan State Park"
+},
+"micraiglake": {
+"a": "inthecave",
+"checkedAt": "2026-12-02T04:24:56.844426+00:00",
+"f": "micraiglake.jpg",
+"fetchedAt": "2026-12-02T04:24:56.844426+00:00",
+"height": 440,
+"l": "CC0 1.0",
+"lu": "https://creativecommons.org/publicdomain/zero/1.0",
+"mt": "image/jpeg",
+"p": "https://www.inaturalist.org/photos/725753264",
+"reviewStatus": "approved",
+"s": "iNaturalist",
+"sha256": "94753d41bdad5f4f1beb11d7344900ba6dcbb17708994325ff7fab76d5dd5b5f",
+"w": "https://www.inaturalist.org/observations/395789352",
+"width": 330,
+"wiki": "Craig Lake State Park"
 },
 "mifishermansisland": {
 "a": "Notorious4life",
@@ -7350,6 +7537,23 @@
 "width": 330,
 "wiki": "Onondaga Cave State Park"
 },
+"moozarkcavefish": {
+"a": "Nathan Aaron",
+"checkedAt": "2026-12-02T04:25:08.871987+00:00",
+"f": "moozarkcavefish.jpg",
+"fetchedAt": "2026-12-02T04:25:08.871987+00:00",
+"height": 440,
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"mt": "image/jpeg",
+"p": "https://www.inaturalist.org/photos/330873264",
+"reviewStatus": "approved",
+"s": "iNaturalist",
+"sha256": "98efc5138f2f78b5d7468342b9d518003b448acccc96d0d066e30a4adfcddf3e",
+"w": "https://www.inaturalist.org/observations/188957878",
+"width": 330,
+"wiki": "Ozark Cavefish National Wildlife Refuge"
+},
 "mopershing": {
 "a": "mostateparks",
 "checkedAt": "2026-11-01T00:35:53.296847+00:00",
@@ -8424,6 +8628,23 @@
 "width": 330,
 "wiki": "Pettigrew State Park"
 },
+"ncpilotmountain": {
+"a": "Douglas Goldman",
+"checkedAt": "2026-12-02T04:25:48.886196+00:00",
+"f": "ncpilotmountain.jpg",
+"fetchedAt": "2026-12-02T04:25:48.886196+00:00",
+"height": 221,
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"mt": "image/jpeg",
+"p": "https://www.inaturalist.org/photos/408339977",
+"reviewStatus": "approved",
+"s": "iNaturalist",
+"sha256": "cf6a19c5e9748a5a74f3bf9bf99fce2869b2f3b62cef70865a7406b933313ab0",
+"w": "https://www.inaturalist.org/observations/230071243",
+"width": 330,
+"wiki": "Pilot Mountain State Park"
+},
 "ncravenrock": {
 "a": "Sarah and Jason",
 "checkedAt": "2026-11-01T00:35:53.296847+00:00",
@@ -8487,6 +8708,23 @@
 "w": "https://en.wikipedia.org/wiki/William_B._Umstead_State_Park",
 "width": 330,
 "wiki": "William B. Umstead State Park"
+},
+"ncyellowmountain": {
+"a": "Jeff Niznik",
+"checkedAt": "2026-12-02T04:25:54.854050+00:00",
+"f": "ncyellowmountain.jpg",
+"fetchedAt": "2026-12-02T04:25:54.854050+00:00",
+"height": 330,
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"mt": "image/jpeg",
+"p": "https://www.inaturalist.org/photos/758569168",
+"reviewStatus": "approved",
+"s": "iNaturalist",
+"sha256": "f939bb30d7c87c39554b225bac37d603b1ef78750649036f404c73edba03d09d",
+"w": "https://www.inaturalist.org/observations/412274919",
+"width": 330,
+"wiki": "Yellow Mountain State Natural Area"
 },
 "ndbeaverlake": {
 "a": "David Becker",
@@ -9530,6 +9768,23 @@
 "w": "https://en.wikipedia.org/wiki/Heron_Lake_%28New_Mexico%29",
 "width": 330,
 "wiki": "Heron Lake State Park"
+},
+"nmleasburgdam": {
+"a": "Daniel Atha",
+"checkedAt": "2026-12-02T04:26:24.890215+00:00",
+"f": "nmleasburgdam.jpg",
+"fetchedAt": "2026-12-02T04:26:24.890215+00:00",
+"height": 440,
+"l": "CC0 1.0",
+"lu": "https://creativecommons.org/publicdomain/zero/1.0",
+"mt": "image/jpeg",
+"p": "https://www.inaturalist.org/photos/686837746",
+"reviewStatus": "approved",
+"s": "iNaturalist",
+"sha256": "0b7c36cd1cd0574f63a0d0fbea5515b17c5584b1233a331a1b9c6e926449677d",
+"w": "https://www.inaturalist.org/observations/375690680",
+"width": 330,
+"wiki": "Leasburg Dam State Park"
 },
 "nmnavajolake": {
 "a": "Larry D. Moore",
@@ -12156,6 +12411,23 @@
 "width": 330,
 "wiki": "Caesars Head State Park"
 },
+"sccheraw": {
+"a": "Douglas Goldman",
+"checkedAt": "2026-12-02T04:27:42.877656+00:00",
+"f": "sccheraw.jpg",
+"fetchedAt": "2026-12-02T04:27:42.877656+00:00",
+"height": 493,
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"mt": "image/jpeg",
+"p": "https://www.inaturalist.org/photos/80977792",
+"reviewStatus": "approved",
+"s": "iNaturalist",
+"sha256": "4c88b3071e33a727377e7af5bd5d359bb209e498144ce717bc4eaa02863b1177",
+"w": "https://www.inaturalist.org/observations/50979951",
+"width": 330,
+"wiki": "Cheraw State Park"
+},
 "sccroft": {
 "a": "John Foxe",
 "checkedAt": "2026-11-01T00:35:53.296847+00:00",
@@ -12396,6 +12668,23 @@
 "width": 330,
 "wiki": "Custer State Park"
 },
+"sdhartfordbeach": {
+"a": "Owen McElroy",
+"checkedAt": "2026-12-02T04:28:02.909444+00:00",
+"f": "sdhartfordbeach.jpg",
+"fetchedAt": "2026-12-02T04:28:02.909444+00:00",
+"height": 440,
+"l": "CC0 1.0",
+"lu": "https://creativecommons.org/publicdomain/zero/1.0",
+"mt": "image/jpeg",
+"p": "https://www.inaturalist.org/photos/535103487",
+"reviewStatus": "approved",
+"s": "iNaturalist",
+"sha256": "38cb808957dcd620d7817c1a7a3a2ec84b1fbc95b7ee7b5e03679e7257338ecb",
+"w": "https://www.inaturalist.org/observations/297137016",
+"width": 330,
+"wiki": "Hartford Beach"
+},
 "serengeti": {
 "a": "Bjørn Christian Tørrissen",
 "checkedAt": "2026-11-12T22:25:19.275351+00:00",
@@ -12604,6 +12893,23 @@
 "width": 330,
 "wiki": "Frozen Head"
 },
+"tnhenryhorton": {
+"a": "Shelby Lyn Sanders",
+"checkedAt": "2026-12-02T04:28:12.874020+00:00",
+"f": "tnhenryhorton.jpg",
+"fetchedAt": "2026-12-02T04:28:12.874020+00:00",
+"height": 440,
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"mt": "image/jpeg",
+"p": "https://www.inaturalist.org/photos/174092955",
+"reviewStatus": "approved",
+"s": "iNaturalist",
+"sha256": "6d5e970d2daba0fcd5d0cf31b77990f051d3147f0425da172e0113e8ecdf5067",
+"w": "https://www.inaturalist.org/observations/103940226",
+"width": 330,
+"wiki": "Henry Horton"
+},
 "tnlonghunter": {
 "a": "Brian Stansberry (photographer)",
 "checkedAt": "2026-11-13T05:19:07.751307+00:00",
@@ -12699,6 +13005,23 @@
 "w": "https://en.wikipedia.org/wiki/Panther_Creek",
 "width": 330,
 "wiki": "Panther Creek"
+},
+"tnpickett": {
+"a": "Ben Gruhot",
+"checkedAt": "2026-12-02T04:28:30.875814+00:00",
+"f": "tnpickett.jpg",
+"fetchedAt": "2026-12-02T04:28:30.875814+00:00",
+"height": 185,
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"mt": "image/jpeg",
+"p": "https://www.inaturalist.org/photos/531030189",
+"reviewStatus": "approved",
+"s": "iNaturalist",
+"sha256": "b04dd73c46ac40d6ff1b7925dd5c7bc1e70912de9f6e6680cc0f75bd160fa93a",
+"w": "https://www.inaturalist.org/observations/294999744",
+"width": 330,
+"wiki": "Pickett"
 },
 "tnpickwicklanding": {
 "a": "Kbh3rd",
@@ -13339,6 +13662,23 @@
 "w": "https://en.wikipedia.org/wiki/Bear_River_Migratory_Bird_Refuge",
 "width": 330,
 "wiki": "Bear River Migratory Bird Refuge"
+},
+"usbeltramiwildlifemanage": {
+"a": "Meghan Cassidy",
+"checkedAt": "2026-12-02T04:28:42.824828+00:00",
+"f": "usbeltramiwildlifemanage.jpg",
+"fetchedAt": "2026-12-02T04:28:42.824828+00:00",
+"height": 264,
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"mt": "image/jpeg",
+"p": "https://www.inaturalist.org/photos/714206168",
+"reviewStatus": "approved",
+"s": "iNaturalist",
+"sha256": "c95a8447cb5eeead92d332ff692509da0c828f0e7d026d5670abe5c0124cba40",
+"w": "https://www.inaturalist.org/observations/389879239",
+"width": 330,
+"wiki": "Beltrami Wildlife Management Area"
 },
 "usbentonlakenationalwild": {
 "a": "USFWS Mountain-Prairie",
@@ -16831,6 +17171,23 @@
 "width": 330,
 "wiki": "Emerald Lake State Park"
 },
+"vtgreenriverreserv": {
+"a": "Jason Hill",
+"checkedAt": "2026-12-02T04:29:18.830761+00:00",
+"f": "vtgreenriverreserv.jpg",
+"fetchedAt": "2026-12-02T04:29:18.830761+00:00",
+"height": 248,
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"mt": "image/jpeg",
+"p": "https://www.inaturalist.org/photos/20846122",
+"reviewStatus": "approved",
+"s": "iNaturalist",
+"sha256": "fdf660b60e4e01f790909386abf25d8042cc931f8edeec26214354bb137d278f",
+"w": "https://www.inaturalist.org/observations/14081452",
+"width": 330,
+"wiki": "Green River Reservoir State Park"
+},
 "vtjamaica": {
 "a": "Shannon McGee from Huntsville, USA",
 "checkedAt": "2026-11-01T00:35:53.296847+00:00",
@@ -16894,6 +17251,23 @@
 "w": "https://en.wikipedia.org/wiki/Niquette_Bay_State_Park",
 "width": 330,
 "wiki": "Niquette Bay State Park"
+},
+"vtperryholbrookmem": {
+"a": "Erik E",
+"checkedAt": "2026-12-02T04:29:42.890513+00:00",
+"f": "vtperryholbrookmem.jpg",
+"fetchedAt": "2026-12-02T04:29:42.890513+00:00",
+"height": 440,
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"mt": "image/jpeg",
+"p": "https://www.inaturalist.org/photos/696716885",
+"reviewStatus": "approved",
+"s": "iNaturalist",
+"sha256": "103e03ffa66d52a7f645653277c8ffe0097f03bb1c34c1b42b409bacb93cdf5f",
+"w": "https://www.inaturalist.org/observations/380808413",
+"width": 330,
+"wiki": "Perry Holbrook Memorial State Park"
 },
 "vtsentinelrock": {
 "a": "User:Magicpiano",
@@ -17375,6 +17749,23 @@
 "width": 330,
 "wiki": "Calakmul Biosphere Reserve"
 },
+"whcamargue": {
+"a": "Julien Tchilinguirian",
+"checkedAt": "2026-12-02T04:29:56.853686+00:00",
+"f": "whcamargue.jpg",
+"fetchedAt": "2026-12-02T04:29:56.853686+00:00",
+"height": 220,
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"mt": "image/jpeg",
+"p": "https://www.inaturalist.org/photos/744905943",
+"reviewStatus": "approved",
+"s": "iNaturalist",
+"sha256": "4014ac384aaae7b90a2b098a8e18d3b9714c1862edd2fe87a888ad9d02259920",
+"w": "https://www.inaturalist.org/observations/405541878",
+"width": 330,
+"wiki": "Camargue"
+},
 "whcanaima": {
 "a": "Paolo Costa Baldi",
 "checkedAt": "2026-11-01T00:35:53.296847+00:00",
@@ -17534,6 +17925,23 @@
 "w": "https://en.wikipedia.org/wiki/Corcovado_National_Park",
 "width": 330,
 "wiki": "Corcovado National Park"
+},
+"whdanube": {
+"a": "Philipp Hoenle",
+"checkedAt": "2026-12-02T04:30:04.831868+00:00",
+"f": "whdanube.jpg",
+"fetchedAt": "2026-12-02T04:30:04.831868+00:00",
+"height": 495,
+"l": "CC0 1.0",
+"lu": "https://creativecommons.org/publicdomain/zero/1.0",
+"mt": "image/jpeg",
+"p": "https://www.inaturalist.org/photos/125953206",
+"reviewStatus": "approved",
+"s": "iNaturalist",
+"sha256": "e0196796d151660bd99aecc57d6dd26dde4d602499fed30f82205144c1d33efd",
+"w": "https://www.inaturalist.org/observations/77020181",
+"width": 330,
+"wiki": "Danube Delta"
 },
 "whdarien": {
 "a": "Mdf",
@@ -18367,6 +18775,23 @@
 "width": 330,
 "wiki": "Sinharaja Forest Reserve"
 },
+"whsocotra": {
+"a": "Arabella Willing",
+"checkedAt": "2026-12-02T04:30:12.917120+00:00",
+"f": "whsocotra.jpg",
+"fetchedAt": "2026-12-02T04:30:12.917120+00:00",
+"height": 495,
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"mt": "image/jpeg",
+"p": "https://www.inaturalist.org/photos/344424965",
+"reviewStatus": "approved",
+"s": "iNaturalist",
+"sha256": "cc2c39757768f24e01ff14b328ca2f2f57d3ae79d148095801bc1b3a41b2f338",
+"w": "https://www.inaturalist.org/observations/195733921",
+"width": 330,
+"wiki": "Socotra"
+},
 "whsvalbard": {
 "a": "MODIS Land Rapid Response Team, NASA GSFC",
 "checkedAt": "2026-11-25T21:42:38.374190+00:00",
@@ -18783,6 +19208,23 @@
 "width": 330,
 "wiki": "Buckhorn State Park"
 },
+"wichippewamoraine": {
+"a": "aarongunnar",
+"checkedAt": "2026-12-02T04:30:22.896546+00:00",
+"f": "wichippewamoraine.jpg",
+"fetchedAt": "2026-12-02T04:30:22.896546+00:00",
+"height": 209,
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"mt": "image/jpeg",
+"p": "https://www.inaturalist.org/photos/711099",
+"reviewStatus": "approved",
+"s": "iNaturalist",
+"sha256": "cd759c9d2cb4249c98323e91809b1c07af2e04a0653c97d9308b441d628a0f1f",
+"w": "https://www.inaturalist.org/observations/557857",
+"width": 330,
+"wiki": "Chippewa Moraine State Recreation Area"
+},
 "wicopperfalls": {
 "a": "U.S. Fish and Wildlife Service - Midwest Region",
 "checkedAt": "2026-11-01T00:35:53.296847+00:00",
@@ -18990,6 +19432,23 @@
 "w": "https://en.wikipedia.org/wiki/Richard_Bong_Recreation_Area",
 "width": 330,
 "wiki": "Richard Bong Recreation Area"
+},
+"wisaukprairie": {
+"a": "Eric Schmidt",
+"checkedAt": "2026-12-02T04:30:34.863158+00:00",
+"f": "wisaukprairie.jpg",
+"fetchedAt": "2026-12-02T04:30:34.863158+00:00",
+"height": 248,
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"mt": "image/jpeg",
+"p": "https://www.inaturalist.org/photos/613819644",
+"reviewStatus": "approved",
+"s": "iNaturalist",
+"sha256": "a00ef493c284ddbcb36f8a1358792bf19712e4693b486795957a88723482c72d",
+"w": "https://www.inaturalist.org/observations/337632573",
+"width": 330,
+"wiki": "Sauk Prairie State Recreation Area"
 },
 "wiwildcatmountain": {
 "a": "Dandog77",
