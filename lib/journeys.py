@@ -5,10 +5,13 @@ A journey is a small network: `stops` (a place id and a node id in that place's 
 `dir` is `both` or `ab`; `when` is an optional season sentence). Today's files are the smallest case: `ends` (two stops, one `both` leg) or
 `from`/`to` (two stops, one `ab` leg). `network()` hands every caller one shape; `check()` returns the reasons a journey is refused.
 
-This is step 4 of the order of work: the model and its rules, with tests, called by nothing yet. The add, update and delete operations and the
-ledger come next in this module; nothing else writes a journey file.
+`Journeys` is the one writer of a journey file: add, update and delete (each with `dry`), the refusal ledger (data/ledger/journey.json) through
+lib/creation_ledger.py, `pos` given by the writer and never typed. Nothing else writes a journey file. Called by nothing yet; the workflows come later.
+Every result has the shape of the other writers: {kind, op, status: added|exists|refused|updated|unchanged|removed|kept, id, dry, steps, reason, errors}.
 """
-import re
+import json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from creation_ledger import Ledger
 
 TYPES = ('species', 'flow')
 DIRS = ('both', 'ab')
@@ -78,3 +81,113 @@ def check(j, node_of, file_id=None):
     elif stops and not errs and not _connected(len(stops), legs): errs.append('every stop is in a leg and the legs form one network')
     if typ == 'flow' and any(l.get('dir') == 'both' for l in legs if isinstance(l, dict)): errs.append('a flow goes one way: its legs are ab')
     return errs
+
+
+KIND = 'journey'
+NOT_JOURNEYS = ('config.json', 'links.json', 'pilot-order.json')
+EDITABLE = ('title', 'type', 'species', 'stops', 'legs', 'text', 'imgwiki', 'when', 'matters', 'sources', 'go', 'mark')   # not `id`, not `pos`
+
+
+def _res(op, status, jid=None, dry=False, steps=None, reason=None, errors=None):
+    return {'kind': KIND, 'op': op, 'status': status, 'id': jid, 'dry': dry, 'steps': steps or {}, 'reason': reason, 'errors': errors or []}
+
+
+def _shape(j):
+    """The journey as the writer stores it: stops and legs, never ends or from/to."""
+    stops, legs = network(j)
+    out = {k: v for k, v in j.items() if k not in ('ends', 'from', 'to')}
+    out['stops'], out['legs'] = stops, legs
+    return out
+
+
+class Journeys:
+    def __init__(self, root='.'):
+        self.root = root; self.dir = os.path.join(root, 'data', 'journeys'); self.items = {}
+        for f in sorted(os.listdir(self.dir)) if os.path.isdir(self.dir) else []:
+            if not f.endswith('.json') or f in NOT_JOURNEYS: continue
+            try: j = json.load(open(os.path.join(self.dir, f), encoding='utf-8'))
+            except (OSError, ValueError): continue
+            if isinstance(j, dict): self.items[f[:-5]] = j
+
+    def path(self, jid): return os.path.join(self.dir, jid + '.json')
+
+    def node_of(self, eco, node):
+        """The node `node` of place `eco`, or None when the place or the node is not there."""
+        try: p = json.load(open(os.path.join(self.root, 'data', 'places', eco + '.json'), encoding='utf-8'))
+        except (OSError, ValueError, TypeError): return None
+        return next((n for n in p.get('nodes') or [] if isinstance(n, dict) and n.get('id') == node), None)
+
+    def _level_errors(self, stops):
+        errs = []
+        for s in stops:
+            if not isinstance(s, dict) or not isinstance(s.get('eco'), str): continue
+            try: p = json.load(open(os.path.join(self.root, 'data', 'places', s['eco'] + '.json'), encoding='utf-8'))
+            except (OSError, ValueError): continue
+            if p.get('level') == 'local': errs.append('place %s is local: a journey does not stop there' % s['eco'])
+        return errs
+
+    @staticmethod
+    def _key(j):
+        stops, _ = network(j)
+        return (j.get('type'), j.get('species'), frozenset((s.get('eco'), s.get('node')) for s in stops if isinstance(s, dict)))
+
+    def _problems(self, j, file_id, skip=None):
+        """(errors, overlaps): why the journey is refused, and the journeys of the same species that share a stop (a person decides)."""
+        errs = check(j, self.node_of, file_id=file_id)
+        stops, _ = network(j)
+        errs += self._level_errors(stops)
+        if not [s for s in j.get('sources') or [] if isinstance(s, dict) and s.get('u')]: errs.append('a journey has at least one source')
+        k = self._key(j)
+        errs += ['duplicate of %s' % o for o, x in sorted(self.items.items()) if o != skip and self._key(x) == k]
+        mine = {(s.get('eco'), s.get('node')) for s in stops if isinstance(s, dict)}
+        over = sorted(o for o, x in self.items.items() if o != skip and x.get('type') == j.get('type') and x.get('species') == j.get('species') and j.get('species')
+                      and mine & {(s.get('eco'), s.get('node')) for s in network(x)[0]})
+        return errs, over
+
+    def _next_pos(self): return max([x['pos'] for x in self.items.values() if isinstance(x.get('pos'), int)] or [0]) + 1
+
+    def _write(self, jid, j):
+        os.makedirs(self.dir, exist_ok=True)
+        tmp = self.path(jid) + '.tmp'
+        with open(tmp, 'w', encoding='utf-8') as f: json.dump(j, f, ensure_ascii=False, indent=1)
+        os.replace(tmp, self.path(jid)); self.items[jid] = j
+
+    def add(self, draft, ledger=None, now=None, dry=False):
+        if not isinstance(draft, dict): return _res('add', 'refused', None, dry, reason='draft', errors=['a draft is an object'])
+        jid = draft.get('id')
+        if jid in self.items: return _res('add', 'exists', jid, dry)
+        j = _shape(draft); j.pop('pos', None)
+        errs, over = self._problems(j, jid)
+        steps = {'network': {'result': 'missing' if errs else 'found', 'detail': '; '.join(errs) or None}}
+        if over: steps['overlap'] = {'result': 'found', 'detail': 'overlaps ' + ', '.join(over)}
+        if errs:
+            if ledger is not None and not dry and isinstance(jid, str) and jid: ledger.record(jid, steps, errs[0], now); ledger.commit()
+            return _res('add', 'refused', jid, dry, steps, errs[0], errs)
+        if not dry:
+            self._write(jid, {'pos': self._next_pos(), **j})
+            if ledger is not None: ledger.clear(jid); ledger.commit()
+        return _res('add', 'added', jid, dry, steps)
+
+    def update(self, jid, changes, dry=False):
+        if jid not in self.items: return _res('update', 'refused', jid, dry, reason='no such journey', errors=['no journey %r' % jid])
+        bad = [k for k in changes if k not in EDITABLE]
+        if bad: return _res('update', 'refused', jid, dry, reason='field', errors=['%s cannot be changed (the id and pos never change)' % ', '.join(bad)])
+        new = _shape(self.items[jid]); new.update(changes)
+        if 'stops' in changes and 'legs' not in changes: return _res('update', 'refused', jid, dry, reason='journey', errors=['change stops and legs together'])
+        if new == self.items[jid]: return _res('update', 'unchanged', jid, dry)
+        errs, over = self._problems(new, jid, skip=jid)
+        if errs: return _res('update', 'refused', jid, dry, reason='journey', errors=errs)
+        if not dry: self._write(jid, new)
+        return _res('update', 'updated', jid, dry)
+
+    def delete(self, jid, reason='', ledger=None, dry=False):
+        if jid not in self.items: return _res('delete', 'refused', jid, dry, reason='no such journey', errors=['no journey %r' % jid])
+        if not reason: return _res('delete', 'refused', jid, dry, reason='reason', errors=['a delete needs a reason'])
+        try: links = json.load(open(os.path.join(self.dir, 'links.json'), encoding='utf-8'))
+        except (OSError, ValueError): links = {}
+        if isinstance(links, dict) and jid in (links.get('order') or []):
+            return _res('delete', 'kept', jid, dry, reason='list', errors=['links.json still lists %s (change the list first)' % jid])
+        if not dry:
+            os.remove(self.path(jid)); self.items.pop(jid)
+            if ledger is not None: ledger.clear(jid); ledger.commit()
+        return _res('delete', 'removed', jid, dry)

@@ -1,12 +1,17 @@
 #!/usr/bin/env python3
 """lib/journeys.py (#1080): the network of a journey in either shape, and the rules that refuse one."""
 import copy
+import datetime
+import json
 import os
+import shutil
 import sys
+import tempfile
 import unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "..", "lib"))
 import journeys
+from creation_ledger import Ledger
 
 NODES = {
     'p1': {'osprey': {'sp': 'S1'}, 'soil': {'cat': 'resource'}},
@@ -111,6 +116,101 @@ class CheckTests(unittest.TestCase):
         self.assertEqual(self.errs(pair, file_id='altiplano'), [])
         flow = {'id': 'dust', 'type': 'flow', 'from': {'eco': 'p1', 'node': 'soil'}, 'to': {'eco': 'p2', 'node': 'soil'}}
         self.assertEqual(self.errs(flow), [])
+
+
+SRC = [{'t': 'Wikipedia: Osprey', 'u': 'https://en.wikipedia.org/wiki/Osprey'}]
+
+
+class WriterTests(unittest.TestCase):
+    def setUp(self):
+        self.root = tempfile.mkdtemp()
+        os.makedirs(os.path.join(self.root, 'data', 'places')); os.makedirs(os.path.join(self.root, 'data', 'journeys'))
+        for eco, nodes in NODES.items():
+            nl = [dict(v, id=k) for k, v in nodes.items()]
+            json.dump({'id': eco, 'nodes': nl}, open(os.path.join(self.root, 'data', 'places', eco + '.json'), 'w'))
+        self.w = journeys.Journeys(self.root)
+        self.day = datetime.date(2026, 12, 2)
+
+    def tearDown(self): shutil.rmtree(self.root)
+
+    def draft(self, **kw):
+        d = species(); d['sources'] = SRC; d.update(kw); return d
+
+    def test_add_writes_one_file_with_the_next_pos_and_a_second_add_exists(self):
+        r = self.w.add(self.draft()); self.assertEqual((r['status'], r['id']), ('added', 'osprey'))
+        self.assertEqual(json.load(open(self.w.path('osprey')))['pos'], 1)
+        self.assertEqual(self.w.add(self.draft())['status'], 'exists')
+        self.assertEqual(journeys.Journeys(self.root).items['osprey']['pos'], 1)
+
+    def test_a_typed_pos_is_ignored_and_ends_are_stored_as_stops(self):
+        d = self.draft(pos=99); self.w.add(d)
+        self.assertEqual(self.w.items['osprey']['pos'], 1)
+        pair = {'id': 'pair', 'type': 'species', 'species': 'S1', 'sources': SRC, 'ends': [{'eco': 'p1', 'node': 'osprey'}, {'eco': 'p3', 'node': 'osprey'}]}
+        self.assertEqual(self.w.add(pair)['status'], 'added')
+        j = self.w.items['pair']; self.assertEqual((j['pos'], 'ends' in j, len(j['stops']), j['legs'][0]['dir']), (2, False, 2, 'both'))
+
+    def test_dry_writes_nothing(self):
+        self.assertEqual(self.w.add(self.draft(), dry=True)['status'], 'added')
+        self.assertFalse(os.path.exists(self.w.path('osprey')))
+
+    def test_a_refusal_names_the_reason_and_goes_to_the_ledger(self):
+        led = Ledger('journey', self.root)
+        r = self.w.add(self.draft(sources=[]), ledger=led, now=self.day)
+        self.assertEqual((r['status'], r['reason']), ('refused', 'a journey has at least one source'))
+        self.assertFalse(os.path.exists(self.w.path('osprey')))
+        self.assertEqual(Ledger('journey', self.root).get('osprey')['reason'], r['reason'])
+        self.w.add(self.draft(), ledger=led, now=self.day)
+        self.assertIsNone(Ledger('journey', self.root).get('osprey'))
+
+    def test_a_dry_refusal_is_not_written_to_the_ledger(self):
+        led = Ledger('journey', self.root); self.w.add(self.draft(sources=[]), ledger=led, dry=True)
+        self.assertFalse(os.path.exists(led.path))
+
+    def test_a_duplicate_is_refused_and_an_overlap_is_reported(self):
+        self.w.add(self.draft())
+        r = self.w.add(self.draft(id='again')); self.assertIn('duplicate of osprey', r['errors'])
+        two = self.draft(id='second'); two['stops'] = two['stops'][:2]; two['legs'] = [{'a': 0, 'b': 1, 'dir': 'both'}]
+        r = self.w.add(two); self.assertEqual(r['status'], 'added'); self.assertIn('overlaps osprey', r['steps']['overlap']['detail'])
+
+    def test_a_local_place_is_refused(self):
+        pl = os.path.join(self.root, 'data', 'places', 'p3.json'); d = json.load(open(pl)); d['level'] = 'local'; json.dump(d, open(pl, 'w'))
+        self.assertTrue(any('local' in e for e in self.w.add(self.draft())['errors']))
+
+    def test_update_checks_the_journey_as_it_would_be(self):
+        self.w.add(self.draft())
+        self.assertEqual(self.w.update('osprey', {'text': 'New.'})['status'], 'updated')
+        self.assertEqual(self.w.items['osprey']['text'], 'New.')
+        self.assertEqual(self.w.update('osprey', {'text': 'New.'})['status'], 'unchanged')
+        self.assertEqual(self.w.update('osprey', {'id': 'x'})['reason'], 'field')
+        self.assertEqual(self.w.update('osprey', {'pos': 5})['reason'], 'field')
+        self.assertEqual(self.w.update('osprey', {'stops': []})['status'], 'refused')
+        r = self.w.update('osprey', {'species': 'S9'}); self.assertEqual(r['status'], 'refused')
+        self.assertEqual(self.w.items['osprey']['species'], 'S1')
+        self.assertEqual(self.w.update('nope', {'text': 'x'})['reason'], 'no such journey')
+
+    def test_update_does_not_count_the_journey_as_its_own_duplicate_and_dry_writes_nothing(self):
+        self.w.add(self.draft())
+        self.assertEqual(self.w.update('osprey', {'text': 'Z.'}, dry=True)['status'], 'updated')
+        self.assertNotIn('text', self.w.items['osprey'])
+
+    def test_a_pair_is_rewritten_as_stops_when_updated(self):
+        pair = {'id': 'pair', 'type': 'species', 'species': 'S1', 'sources': SRC, 'ends': [{'eco': 'p1', 'node': 'osprey'}, {'eco': 'p3', 'node': 'osprey'}]}
+        json.dump(pair, open(self.w.path('pair'), 'w')); w = journeys.Journeys(self.root)
+        self.assertEqual(w.update('pair', {'text': 'Hi.'})['status'], 'updated')
+        j = json.load(open(w.path('pair'))); self.assertEqual((len(j['stops']), len(j['legs']), 'ends' in j), (2, 1, False))
+
+    def test_delete_needs_a_reason_and_removes_the_file_and_its_ledger_row(self):
+        led = Ledger('journey', self.root); self.w.add(self.draft(sources=[]), ledger=led, now=self.day); self.w.add(self.draft())
+        self.assertEqual(self.w.delete('osprey')['reason'], 'reason')
+        self.assertEqual(self.w.delete('osprey', 'wrong', dry=True)['status'], 'removed'); self.assertTrue(os.path.exists(self.w.path('osprey')))
+        led.rows['osprey'] = {'reason': 'x'}
+        self.assertEqual(self.w.delete('osprey', 'wrong', ledger=led)['status'], 'removed')
+        self.assertFalse(os.path.exists(self.w.path('osprey'))); self.assertIsNone(Ledger('journey', self.root).get('osprey'))
+
+    def test_delete_is_kept_while_a_list_names_it(self):
+        self.w.add(self.draft()); json.dump({'order': ['osprey']}, open(os.path.join(self.root, 'data', 'journeys', 'links.json'), 'w'))
+        r = self.w.delete('osprey', 'wrong'); self.assertEqual(r['status'], 'kept'); self.assertTrue(os.path.exists(self.w.path('osprey')))
+        self.assertEqual(self.w.delete('nope', 'x')['reason'], 'no such journey')
 
 
 if __name__ == '__main__':
