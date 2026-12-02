@@ -1,7 +1,7 @@
 {
  "verdict": "ok",
  "problems": [],
- "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "reason": "flagged by a person after the judge passed it",
  "writer_model": "gemini-3.5-flash-lite",
  "story": "Hopeville Pond State Park is located in Connecticut, USA, on Hopeville Pond in Griswold. A portion of the state park occupies the site of the lost village of Hopeville. The park features a forest and offers trails for hiking and biking, plus camping, fishing, swimming, and boating.",
  "matters": "The park includes Hopeville Pond, an impoundment of the Pachaug River. The Mohegan people historically constructed stone weirs to harvest fish from the river.",
@@ -21,5 +21,6 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-02T12:40:16+00:00"
+ "at": "2026-12-02T12:40:16+00:00",
+ "rejected": "spot check (Claude, 2 Dec): the place's Kind label leaked into the story (\"is a forest located in...\" for a state park or a place that is not a forest)"
 }

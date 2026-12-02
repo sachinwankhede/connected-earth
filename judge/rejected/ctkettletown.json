@@ -1,7 +1,7 @@
 {
  "verdict": "ok",
  "problems": [],
- "reason": "The provided texts accurately reflect the information found in the Wikipedia source text and are written in a tone appropriate for children.",
+ "reason": "flagged by a person after the judge passed it",
  "writer_model": "gemini-3.5-flash-lite",
  "story": "Kettletown State Park is a forest and public recreation area in Connecticut, USA, located on the eastern shore of the Housatonic River's Lake Zoar in the towns of Oxford and Southbury.",
  "matters": "The state park is managed by the Connecticut Department of Energy and Environmental Protection and provides a space for activities like camping, hiking, picnicking, and fishing.",
@@ -21,5 +21,6 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-02T12:41:22+00:00"
+ "at": "2026-12-02T12:41:22+00:00",
+ "rejected": "spot check (Claude, 2 Dec): the place's Kind label leaked into the story (\"is a forest located in...\" for a state park or a place that is not a forest)"
 }
