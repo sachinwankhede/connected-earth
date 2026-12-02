@@ -160,8 +160,9 @@ def split_regions(light):
     for e in index:
         mem.setdefault((tuple(e['conts']), tuple(e['countries']), tuple(e.get('states') or [])), len(mem))
     groups = [[list(c), list(k), list(st)] for c, k, st in mem]
+    gids = [[[geoids.country_id(x) for x in k], [geoids.state_id(x) for x in st]] for c, k, st in mem]   # #1016: the same groups by id (countries, states), one entry per group of `g`; continents have no id
     def pos(rows):
-        return {'kinds': kinds, 'g': groups, 'p': [[e['id'], e['short'], e['lat'], e['lon'], kinds.index(e['kind']), (1 if e.get('auto') else 0) | (2 if e.get('park') else 0),
+        return {'kinds': kinds, 'g': groups, 'gi': gids, 'p': [[e['id'], e['short'], e['lat'], e['lon'], kinds.index(e['kind']), (1 if e.get('auto') else 0) | (2 if e.get('park') else 0),
                                                     mem[(tuple(e['conts']), tuple(e['countries']), tuple(e.get('states') or []))], region_key(e) if e.get('level') == 'local' else 'world'] for e in rows]}
     world = [e for e, l in zip(index, loc) if not l]
     files['positions.json'] = pos(world)
@@ -184,8 +185,8 @@ def split_regions(light):
         l = int(l)
         add('w', e, l)
         for c in e['conts']: add('c:' + c, e, l)
-        for c in e['countries']: add('k:' + c, e, l)
-        for c in e.get('states') or []: add('s:' + c, e, l)
+        for c in e['countries']: add('k:' + c, e, l); add('ki:' + geoids.country_id(c), e, l)   # by name (the app today) and by id (#1016; the names go when the app reads ids)
+        for c in e.get('states') or []: add('s:' + c, e, l); add('si:' + geoids.state_id(c), e, l)
     for r in regions.values(): r['s'] = sorted(r['s'])
     locs = [e for e, l in zip(index, loc) if l]   # all the local places together: what the app fetches in one go when it needs them all (before it loads one region at a time)
     files['index-local.json'] = locs

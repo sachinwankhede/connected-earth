@@ -4,6 +4,7 @@ import json, os, sys, itertools
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(ROOT, 'build'))
 import build as B
+import geoids
 
 def check(pilot, folder):
     links, ecos = B.load_places(pilot)
@@ -33,6 +34,18 @@ def check(pilot, folder):
     # the page order is kept inside each file
     order = {e['id']: k for k, e in enumerate(index)}
     for name, rows, _ in parts: assert [order[e['id']] for e in rows] == sorted(order[e['id']] for e in rows), name + ' keeps page order'
+    # #1016: regions by id. `gi` holds the countries and states of each group of `g` as ids from geo.json; the counts carry the same regions under `ki:<id>` and `si:<id>`
+    for fn in ('positions.json', 'positions-local.json'):
+        g, gi = files[fn]['g'], files[fn]['gi']
+        assert len(g) == len(gi), fn + ': one id entry per group'
+        for (c, k, st), (ki, si) in zip(g, gi):
+            assert ki == [geoids.country_id(x) for x in k] and si == [geoids.state_id(x) for x in st], fn
+            assert all(geoids.is_id(x, 'country') for x in ki) and all(geoids.is_id(x, 'state') for x in si), fn + ': every id is in geo.json'
+    regs = files['counts.json']['regions']
+    for name in [n for n in regs if n[:2] in ('k:', 's:')]:
+        kind = 'country' if name[0] == 'k' else 'state'
+        rid = ('ki:' if kind == 'country' else 'si:') + (geoids.country_id if kind == 'country' else geoids.state_id)(name[2:])
+        assert regs[rid] == regs[name], name + ': the id entry equals the name entry'
     # positions
     kinds = files['positions.json']['kinds']
     for fn, want in (('positions.json', [e for e in index if e.get('level') != 'local']), ('positions-local.json', [e for e in index if e.get('level') == 'local'])):
@@ -47,9 +60,11 @@ def check(pilot, folder):
     def members(name):
         if name == 'w': return index
         t, v = name.split(':', 1)
+        if t in ('ki', 'si'): t, v = t[0], (geoids.country_name if t == 'ki' else geoids.state_name)(v)   # by id: the members are those of the name
         f = {'c': 'conts', 'k': 'countries', 's': 'states'}[t]
         return [e for e in index if v in (e.get(f) or [])]
     names = {'w'} | {'c:' + c for e in index for c in e['conts']} | {'k:' + c for e in index for c in e['countries']} | {'s:' + c for e in index for c in e.get('states') or []}
+    names |= {'ki:' + geoids.country_id(c) for e in index for c in e['countries']} | {'si:' + geoids.state_id(c) for e in index for c in e.get('states') or []}   # #1016: the same regions by id
     assert set(regions) == names, 'one entry per region'
     for name, r in regions.items():
         m = members(name)
