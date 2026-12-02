@@ -18,7 +18,7 @@ def check(pilot, sfx):
         c = cards[e['id']]
         assert 'id' not in c, e['id'] + ': id is only in the index'
         assert not (set(i) & set(c)) - {'id'}, e['id'] + ': a field is in both files'
-        assert {**i, **c} == B.shipped(e), e['id'] + ': index + cards is not the light place'
+        assert {**i, **c} == B.region_ids(B.shipped(e)), e['id'] + ': index + cards is not the light place (regions as ids, #1016)'
         assert not any(f in i or f in c for f in B.NOT_SHIPPED), e['id'] + ': a not-shipped field is in the files'
         assert 'nl' not in c['idx'], e['id'] + ': idx.nl is in the cards'
     return len(light)

@@ -192,7 +192,7 @@ test('phone: tabs come first in the open sheet; the title row only appears for a
   await t.page.click('#regions .leadg .chip >> nth=0'); await H.pause(t.page, 900);
   assert.equal(await t.page.evaluate(() => !!document.querySelector('#regions .leadg')), false, 'the back pill goes up to the world: no lead pills there');
   await t.page.evaluate(() => window.__M.setSheet('min')); await H.pause(t.page, 500);
-  await t.page.evaluate(() => window.__M.go('continent', 'Africa')); await H.pause(t.page, 900);
+  await t.page.evaluate(() => window.__M.go('continent', '002')); await H.pause(t.page, 900);
   assert.equal(await rowVis(), true, 'collapsed, the trail row (back, name, count) shows');
   assert.deepEqual(t.errors, []);
   await b.close();
@@ -372,9 +372,9 @@ for (const [name, size] of Object.entries(H.SIZES)) {
     await H.pause(t.page, 600);
     if (name === 'phone') { await t.page.click('#speek'); await H.pause(t.page, 600); }
     const trail = () => t.page.evaluate(() => { const r = document.getElementById('srow'); return { btns: [...r.querySelectorAll('.sbk')].map((x) => x.textContent), cur: r.querySelector('.stt').textContent, vis: r.offsetParent !== null }; });
-    await t.page.evaluate(() => window.__M.go ? window.__M.go('state', 'Missouri') : null);
+    await t.page.evaluate(() => window.__M.go ? window.__M.go('state', '29') : null);
     const viaHash = await t.page.evaluate(() => !!window.__M.go);
-    if (!viaHash) { await t.page.goto((await H.urlFor(H.FMAIN)) + '#stub&r=state:Missouri'); await H.pause(t.page, 1200); if (name === 'phone') { await t.page.click('#speek').catch(() => {}); } }
+    if (!viaHash) { await t.page.goto((await H.urlFor(H.FMAIN)) + '#stub&r=state:29'); await H.pause(t.page, 1200); if (name === 'phone') { await t.page.click('#speek').catch(() => {}); } }
     await H.pause(t.page, 800);
     const s1 = await trail();
     assert.deepEqual(s1.btns, ['World', 'North America', 'United States'], 'full trail above the current state');

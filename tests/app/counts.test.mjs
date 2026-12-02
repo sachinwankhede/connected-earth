@@ -42,10 +42,10 @@ for (const [buildName, base] of [['main', H.FMAIN], ['pilot', H.FPILOT]]) descri
     await t.page.click('[data-kind]'); await H.pause(t.page, 800);
     await lists('continents, one kind');
     await t.page.click('[data-kind]'); await H.pause(t.page, 500);
-    await t.page.click('[data-go="continent"][data-a="North America"]'); await H.pause(t.page, 1500);
+    await t.page.click('[data-go="continent"][data-a="003"]'); await H.pause(t.page, 1500);
     assert.ok(await chips('country') > 0, 'country chips in North America');
     await lists('countries of North America');
-    const us = '[data-go="country"][data-a="United States of America"]';
+    const us = '[data-go="country"][data-a="840"]';
     if (await t.page.$(us)) {
       await t.page.click(us); await H.pause(t.page, 1500);
       assert.ok(await chips('state') > 1, 'state chips in the United States');

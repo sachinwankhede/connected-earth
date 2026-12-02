@@ -149,8 +149,8 @@ for (const [name, size] of Object.entries(H.SIZES)) {
     const b = await H.launch(); const t = await H.open(b, H.FMAIN, size, { hash: '#stub' }); const p = t.page;
     await p.waitForFunction(() => window.__M && window.__M.map, null, { timeout: 60000 });
     await p.evaluate(() => { if (window.__M.setSheet) window.__M.setSheet('half'); });
-    await p.waitForSelector('[data-go="continent"][data-a="North America"]', { state: 'attached', timeout: 60000 });
-    await p.evaluate(() => document.querySelector('[data-go="continent"][data-a="North America"]').click()); await H.pause(p, 1500);
+    await p.waitForSelector('[data-go="continent"][data-a="003"]', { state: 'attached', timeout: 60000 });
+    await p.evaluate(() => document.querySelector('[data-go="continent"][data-a="003"]').click()); await H.pause(p, 1500);
     const was = await p.evaluate(() => document.getElementById('srow').textContent.trim());
     assert.match(was, /North America/, 'the region is on the Places tab: ' + was);
     await p.click('[data-tab="species"]:visible');

@@ -6,7 +6,7 @@ import * as H from './helper.mjs';
 
 await H.fixtureBuild();   // the fixture build (#787): a change to the real data cannot reach this file
 
-const CONTINENTS = ['Africa', 'Asia', 'Europe', 'North America', 'South America', 'Oceania'];
+const CONTINENTS = ['002', '142', '150', '003', '005', '009'];   // region ids (#1016): Africa, Asia, Europe, North America, South America, Oceania
 
 for (const [name, size] of Object.entries(H.SIZES)) {
   test(`${name}: each continent is framed above the minimum zoom (#520)`, async () => {
@@ -36,7 +36,7 @@ test('phone: tapping Asia never zooms out below where it started on the way (#52
   await H.pause(p, 1000);
   const lo = await p.evaluate(async () => {
     const m = window.__M.map; window.__M.go('world', ''); await new Promise((r) => setTimeout(r, 1500));
-    let low = 99; const start = m.getZoom(); window.__M.go('continent', 'Asia');
+    let low = 99; const start = m.getZoom(); window.__M.go('continent', '142');
     for (let i = 0; i < 20; i++) { await new Promise((r) => setTimeout(r, 100)); low = Math.min(low, m.getZoom()); }
     return { low, start };
   });
