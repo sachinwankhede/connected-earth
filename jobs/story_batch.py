@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """story_batch.py: turn the judged story drafts into ONE batch for a data pull request (#779 step c).
-Usage: story_batch.py <drafts dir> [--data data/places] [--n 25] [--body batch-body.md]
+Usage: story_batch.py <drafts dir> [--data data/places] [--n 25] [--min 1] [--body batch-body.md]   (--min: exit 3, nothing written, when fewer judge-passed drafts qualify; the hourly run uses 10)
   <drafts dir>  a checkout of the `gemini-stories` branch (the writer's <id>.json, the judge's judge/<id>.json and judge/rejected/<id>.json)
 What goes in the batch: the first N drafts (id order) that the judge PASSED (judge/<id>.json exists, no judge/rejected/<id>.json), whose place file exists and has no story yet. A draft the judge flagged, one
 the judge has not read yet, and one the checks rejected stay out and are only counted and listed in the pull request body. The chosen stories are written into the place files with promote_stories.promote (the
@@ -62,7 +62,8 @@ def main():
     opt = lambda k, d: a[a.index(k) + 1] if k in a else d
     data, n, out = opt('--data', 'data/places'), int(opt('--n', '25')), opt('--body', 'batch-body.md')
     chosen, flagged, c = select(a[0], data, n); print(json.dumps(c))
-    if not chosen: print('nothing qualifies'); sys.exit(3)
+    minimum = int(opt('--min', '1'))
+    if len(chosen) < max(1, minimum): print('nothing qualifies' if not chosen else 'only %d qualify, fewer than --min %d' % (len(chosen), minimum)); sys.exit(3)
     tmp = tempfile.mkdtemp()
     try:
         for d in chosen: json.dump({k: d[k] for k in ('id', 'story', 'matters')}, open(os.path.join(tmp, d['id'] + '.json'), 'w'), ensure_ascii=False)

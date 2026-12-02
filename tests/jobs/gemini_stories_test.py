@@ -393,6 +393,16 @@ class StoryBatchTests(unittest.TestCase):
         st = json.load(open(os.path.join(root, 'data', 'place_inputs.json')))['a']['story']
         self.assertEqual((st['writer'], st['judge']), ('w', 'j')); self.assertIn('at', st); self.assertNotIn('research', st)
 
+    def test_min_exits_3_and_writes_nothing_when_fewer_drafts_qualify(self):
+        # the hourly run passes --min 10: a pull request of two stories is not worth a spot check, so the drafts wait on the branch for the next run
+        import io, contextlib
+        self.draft('a', 'ok'); body = os.path.join(self.d, 'body.md')
+        with mock.patch.object(sys, 'argv', ['x', self.dr, '--data', self.da, '--min', '2', '--body', body]), contextlib.redirect_stdout(io.StringIO()), self.assertRaises(SystemExit) as e: self.sb.main()
+        self.assertEqual(e.exception.code, 3); self.assertNotIn('story', json.load(open(os.path.join(self.da, 'a.json')))); self.assertFalse(os.path.exists(body))
+        self.draft('b', 'ok')
+        with mock.patch.object(sys, 'argv', ['x', self.dr, '--data', self.da, '--min', '2', '--body', body]), contextlib.redirect_stdout(io.StringIO()): self.sb.main()
+        self.assertIn('story', json.load(open(os.path.join(self.da, 'a.json')))); self.assertIn('story', json.load(open(os.path.join(self.da, 'b.json'))))
+
     def test_the_spot_check_is_ten_evenly_spaced_items_or_all_when_fewer(self):
         mk = lambda n: [{'id': 'p%02d' % i} for i in range(n)]
         self.assertEqual(len(self.sb.spot_ids(mk(25))), 10); self.assertEqual(self.sb.spot_ids(mk(25))[0], 'p00'); self.assertEqual(len(set(self.sb.spot_ids(mk(25)))), 10); self.assertEqual(len(self.sb.spot_ids(mk(4))), 4)
