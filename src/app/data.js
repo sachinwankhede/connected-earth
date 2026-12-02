@@ -164,13 +164,12 @@
     return out.map(function (r) { return typeof r === "string" ? { eco: r, spp: null } : { eco: r[0], spp: r[2], n: r[1] }; });
   }
   var XL = {};
-  CROSS.forEach(function (c) {
-    if (c.type === "species") {
-      [0, 1].forEach(function (i) { var a = c.ends[i], b = c.ends[1 - i]; (XL[a.eco] = XL[a.eco] || {})[a.node] = { link: c, other: b }; });
-    } else if (c.from) {
-      (XL[c.to.eco] = XL[c.to.eco] || {})[c.to.node] = { link: c, other: c.from, dir: "in" };
-      (XL[c.from.eco] = XL[c.from.eco] || {})[c.from.node] = { link: c, other: c.to, dir: "out" };
-    } else { (XL[c.to.eco] = XL[c.to.eco] || {})[c.to.node] = { link: c, other: null }; }
+  CROSS.forEach(function (c) {   /* a node's link: the first leg of the journey that reaches it names the other end (a journey may have more than two stops, #1080) */
+    function put(s, o, dir) { var m = XL[s.eco] = XL[s.eco] || {}; if (m[s.node] && m[s.node].link === c) return; m[s.node] = dir ? { link: c, other: o, dir: dir } : { link: c, other: o }; }
+    c.legs.forEach(function (l) {
+      var a = c.stops[l.a], b = c.stops[l.b];
+      if (c.type === "species") { put(a, b); put(b, a); } else { put(b, a, "in"); put(a, b, "out"); }
+    });
   });
   var EDITS = {};
   var KIND = { s: "scav", r: "res", d: "det" };

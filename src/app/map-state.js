@@ -14,10 +14,11 @@
       tiesFor(id).filter(function (t) { return inRegion(ECO_BY[t.eco]); }).slice(0, 8).forEach(function (t) { var o = ECO_BY[t.eco]; ties.push({ type: "Feature", properties: {}, geometry: { type: "LineString", coordinates: curve(a, [o.lon, o.lat]) } }); });
       if (!M.soft) CROSS.forEach(function (c) {
         if (!ecoEnds(c).some(function (en) { return en.eco === id; })) return;
-        var ab = arcEnds(c), cv = curve(ab[0], ab[1]);
-        arcs.push({ type: "Feature", properties: { id: c.id, type: c.type, act: actOf(c) ? 1 : 0 }, geometry: { type: "LineString", coordinates: cv } });
-        al.push({ type: "Feature", properties: { k: "mid", title: c.title }, geometry: { type: "Point", coordinates: cv[20] } });
-        if (c.type === "flow") al.push({ type: "Feature", properties: { k: "end" }, geometry: { type: "Point", coordinates: cv[40] } });
+        arcLegs(c).forEach(function (cv, li) {
+          arcs.push({ type: "Feature", properties: { id: c.id, type: c.type, act: actOf(c) ? 1 : 0 }, geometry: { type: "LineString", coordinates: cv } });
+          if (li === 0) al.push({ type: "Feature", properties: { k: "mid", title: c.title }, geometry: { type: "Point", coordinates: cv[20] } });
+          if (c.type === "flow") al.push({ type: "Feature", properties: { k: "end" }, geometry: { type: "Point", coordinates: cv[40] } });
+        });
       });
     }
     function fc(f) { return { type: "FeatureCollection", features: f }; }

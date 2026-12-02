@@ -19,7 +19,7 @@ Every result has the one shape of the other add calls: {kind, op, status: added|
 import datetime, json, math, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 for _d in ('lib', 'build', 'jobs'): sys.path.insert(0, os.path.join(ROOT, _d))
-import contracts, rows as rowwriter
+import contracts, rows as rowwriter, journeys
 from creation_ledger import Ledger
 from place_photos import _write_json
 
@@ -195,7 +195,7 @@ class Places:
             if not f.endswith('.json') or f in ('config.json', 'links.json', 'pilot-order.json'): continue
             try: j = json.load(open(os.path.join(d, f), encoding='utf-8'))
             except (OSError, ValueError): continue
-            if isinstance(j, dict) and any(e.get('eco') == pid for e in j.get('ends') or []): out.append(j.get('id') or f[:-5])
+            if isinstance(j, dict) and any(e.get('eco') == pid for e in journeys.network(j)[0]): out.append(j.get('id') or f[:-5])
         return out
 
     def delete(self, pid, reason='', dry=False):

@@ -2,6 +2,8 @@
 """validate_data.py [root]: format checks for the data files that are not places (places have build/validate.py).
 Species table, journeys, outlines, species pictures (by species id). Prints one line per problem and exits 1 if there is any."""
 import json, os, re, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'lib'))
+import journeys as journeys_lib   # the one reader of a journey in either shape (#1080)
 HERE = os.path.dirname(os.path.abspath(__file__))
 DIRTY_AUTHOR_IS_ERROR = True   # the cleanauthors data merged on 15 Nov (#930), so the validator fails a place picture whose author is not in the stored form (lib/author_clean.py)
 OUTSIDE_IS_ERROR = True   # a place's own point more than 5 km outside its own outline (#977; lib/outline_check.py) fails a data pull request (#1004: the 22 places were fixed by jobs/fixoutlinepoints.py, 17 Nov)
@@ -252,7 +254,7 @@ def check(root):
             cid = c.get('id')
             if not cid or cid in seen: errs.append('journeys: missing or repeated id %r' % cid)
             seen.add(cid)
-            for en in list(c.get('ends') or []) + [c.get('from'), c.get('to')]:
+            for en in journeys_lib.network(c)[0]:
                 if isinstance(en, dict) and en.get('eco') not in ids: errs.append('journey %r: place %r has no file' % (cid, en.get('eco')))
                 elif isinstance(en, dict) and en.get('eco') in locs: errs.append('journey %r: place %r is local; its entry may not be loaded when the journey is drawn (the app reads ECO_BY[eco].conts)' % (cid, en.get('eco')))
         if journeydata.journeys_are_new(root): shape(json.load(open(os.path.join(root, 'data', 'journeys', 'config.json'))), 'journey-config', 'journeys/config.json', errs)

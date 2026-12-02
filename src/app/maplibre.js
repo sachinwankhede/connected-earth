@@ -274,14 +274,10 @@
     for (var i = 0; i <= 40; i++) { var t = i / 40, u = 1 - t; out.push([u * u * a[0] + 2 * u * t * cx + t * t * b[0], Math.max(-84, Math.min(84, u * u * a[1] + 2 * u * t * cy + t * t * b[1]))]); }
     return out;
   }
-  function arcEnds(c) {
-    var A, B;
-    if (c.type === "species") { A = ECO_BY[c.ends[0].eco]; B = ECO_BY[c.ends[1].eco]; return [[A.lon, A.lat], [B.lon, B.lat]]; }
-    if (c.from) A = [ECO_BY[c.from.eco].lon, ECO_BY[c.from.eco].lat]; else A = [SRC[c.src].lon, SRC[c.src].lat];
-    B = [ECO_BY[c.to.eco].lon, ECO_BY[c.to.eco].lat];
-    return [A, B];
-  }
-  function actOf(c) { return c.type === "species" ? c.ends.some(function (en) { return (EDITS[en.eco] || {})[en.node]; }) : !!(c.from && (EDITS[c.from.eco] || {})[c.from.node]); }
+  function stopAt(c, i) { var e = ECO_BY[c.stops[i].eco]; return [e.lon, e.lat]; }
+  function arcLegs(c) { return c.legs.map(function (l) { return curve(stopAt(c, l.a), stopAt(c, l.b)); }); }   /* one curve per leg, from a to b (#1080) */
+  function flowSources(c) { return c.stops.filter(function (s, i) { return !c.legs.some(function (l) { return l.b === i && l.dir === "ab"; }); }); }   /* the stops no one-way leg ends at */
+  function actOf(c) { return (c.type === "species" ? c.stops : flowSources(c)).some(function (en) { return (EDITS[en.eco] || {})[en.node]; }); }
   /* outline the real park or reserve the basemap draws under the selected ecosystem */
   /* real park outlines (US: PAD-US, simplified): one small file per park, fetched when that park opens (no file = no outline) */
   var EMPTY_FC = { type: "FeatureCollection", features: [] };

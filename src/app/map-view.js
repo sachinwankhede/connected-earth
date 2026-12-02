@@ -36,7 +36,7 @@
     if (view.level === "country") return e.countries.indexOf(view.country) >= 0;
     return (e.states || []).indexOf(view.state) >= 0;
   }
-  function ecoEnds(c) { return (c.type === "species" ? c.ends : [c.from, c.to]).filter(Boolean); }
+  function ecoEnds(c) { return c.stops; }   /* the places a journey stops at: the build gives every journey `stops` and `legs` (#1080) */
   function lonlatBox(b) {
     var x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
     for (var i = 0; i <= 8; i++) for (var j = 0; j <= 8; j++) {

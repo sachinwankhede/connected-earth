@@ -19,7 +19,7 @@ sp = {'l': 'A b', 'n': 'N', 'tl': 2, 'ic': 'hopper'}
 assert run({'species/a-b.json': dict(sp, ea=good, eb=[], rl=good)})[0] == 0
 code, out = run({'species/a-b.json': dict(sp, ea=[['Deer', 5, 0]])}); assert code == 1 and 'a-b.json' in out, out
 
-J = {'couple': 0.5, 'src': {}, 'cross': [{'id': 'osprey', 'type': 'species', 'title': 'Osprey', 'text': 't', 'ends': [{'eco': 'yellowstone', 'node': 'osprey'}]}]}
+J = {'couple': 0.5, 'src': {}, 'cross': [{'id': 'osprey', 'type': 'species', 'title': 'Osprey', 'text': 't', 'stops': [{'eco': 'yellowstone', 'node': 'osprey'}], 'legs': []}]}
 place = {'nodes': [{'id': 'osprey', 'latin': 'Pandion haliaetus', 'sid': 'pandion-haliaetus'}]}
 assert run({'journeys/main.json': J, 'yellowstone.json': place})[0] == 0
 code, out = run({'journeys/main.json': J, 'yellowstone.json': {'nodes': [{'id': 'other'}]}}); assert code == 1 and 'osprey' in out and 'yellowstone/osprey' in out, out
