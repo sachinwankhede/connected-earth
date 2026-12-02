@@ -1,0 +1,22 @@
+{
+ "story": "Nauvoo State Park is an Illinois state park on 148 acres in Hancock County, Illinois, United States near the banks of the Mississippi River. It contains a 13-acre manmade lake named Lake Horton, the Rheinberger House Museum, and Illinois' oldest vineyard.",
+ "matters": "Lake Horton is stocked with largemouth bass, channel catfish, and bluegill. Native animals include deer, skunks, opossum, and raccoon.",
+ "id": "ilnauvoo",
+ "name": "Nauvoo State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-2",
+ "tokens": {
+  "promptTokenCount": 1752,
+  "candidatesTokenCount": 100,
+  "totalTokenCount": 1852,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1752
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-02T12:11:40+00:00",
+ "rejected": "names not in the research text: Illinois'"
+}

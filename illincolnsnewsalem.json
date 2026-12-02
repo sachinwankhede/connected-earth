@@ -1,0 +1,21 @@
+{
+ "story": "Lincoln's New Salem State Historic Site covers 700 acres in Illinois and includes extensive woodlands. It is a reconstruction of the former village of New Salem, where Abraham Lincoln lived from 1831 to 1837.",
+ "matters": "The site commemorates Illinois' frontier history and Lincoln's residency, and was added to the National Register of Historic Places under the name Lincoln's New Salem Village.",
+ "id": "illincolnsnewsalem",
+ "name": "Lincoln's New Salem State Historic Site",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-2",
+ "tokens": {
+  "promptTokenCount": 3027,
+  "candidatesTokenCount": 93,
+  "totalTokenCount": 3120,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3027
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-02T12:10:36+00:00"
+}

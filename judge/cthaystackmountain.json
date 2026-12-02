@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a clear, appropriate tone for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Haystack Mountain State Park is a forest located in Connecticut, USA, featuring a stone observation tower built in 1929 at the summit of 1,680-foot Haystack Mountain. The park is a public recreation area in Norfolk, Connecticut, offering hiking, picnicking, and cross-country skiing.",
+ "matters": "The park provides views of three states and Long Island Sound from its observation tower. The land and tower were donated by Ellen Battell Stoeckel.",
+ "id": "cthaystackmountain",
+ "name": "Haystack Mountain State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1807,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 1855,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1807
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-02T12:36:39+00:00"
+}

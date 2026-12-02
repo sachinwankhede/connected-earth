@@ -1,0 +1,21 @@
+{
+ "story": "Clifty Falls State Park is named for the waterfalls on Clifty Creek in Indiana, United States. It covers 1,416 acres in Jefferson County and features a canyon where the sun only shines during midday.",
+ "matters": "The park features Clifty Creek, Little Clifty Creek, and a canyon with waterfalls including Big Clifty Falls and Little Clifty Falls.",
+ "id": "incliftyfalls",
+ "name": "Clifty Falls State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-2",
+ "tokens": {
+  "promptTokenCount": 1743,
+  "candidatesTokenCount": 82,
+  "totalTokenCount": 1825,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1743
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-02T12:13:17+00:00"
+}

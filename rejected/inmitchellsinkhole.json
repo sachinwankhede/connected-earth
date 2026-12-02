@@ -1,0 +1,22 @@
+{
+ "story": "Mitchell Sinkhole Plain Nature Preserve is a grassland located in Indiana, USA.",
+ "matters": "The region is home to various species such as chinkapinoak, tuliptree, and the eastern graysqu.",
+ "id": "inmitchellsinkhole",
+ "name": "Mitchell Sinkhole Plain Nature Preserve",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-2",
+ "tokens": {
+  "promptTokenCount": 1358,
+  "candidatesTokenCount": 51,
+  "totalTokenCount": 1409,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1358
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-02T12:14:20+00:00",
+ "rejected": "story has 79 characters (the place check needs 120 to 620)"
+}

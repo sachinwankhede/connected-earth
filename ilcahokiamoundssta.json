@@ -1,0 +1,21 @@
+{
+ "story": "Cahokia Mounds State Historical Site is a forest located in Illinois, USA. It is home to animals such as the whitetaileddee and the groundhog.",
+ "matters": "The site records species in the area and forms part of the region's environment.",
+ "id": "ilcahokiamoundssta",
+ "name": "Cahokia Mounds State Historical Site",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-2",
+ "tokens": {
+  "promptTokenCount": 1514,
+  "candidatesTokenCount": 66,
+  "totalTokenCount": 1580,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1514
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-02T12:07:50+00:00"
+}

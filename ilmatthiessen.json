@@ -1,0 +1,21 @@
+{
+ "story": "Matthiessen State Park is a forest located in Illinois, United States. Originally an estate that hosted a private park known as Deer Park, it covers 1,938 acres and features canyons eroded by a stream.",
+ "matters": "The cool and damp canyons provide an ideal habitat for many species of mosses, liverworts, and ferns.",
+ "id": "ilmatthiessen",
+ "name": "Matthiessen State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-2",
+ "tokens": {
+  "promptTokenCount": 1785,
+  "candidatesTokenCount": 78,
+  "totalTokenCount": 1863,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1785
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-02T12:11:08+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the park's location, size, features, and wildlife, and the language is appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Rocky Neck State Park is a public recreation area encompassing 710 acres on Long Island Sound in the town of East Lyme, Connecticut, United States. The park features a white sand beach and small boardwalk, tidal river, and a broad salt marsh.",
+ "matters": "The park provides a natural habitat for wildlife including the bobcat, white-tailed deer, and great egret. Visitors can explore hiking trails leading to a salt marsh, Baker's Cave, and Shipyard.",
+ "id": "ctrockyneck",
+ "name": "Rocky Neck State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2319,
+  "candidatesTokenCount": 57,
+  "totalTokenCount": 2376,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2319
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-02T12:49:34+00:00"
+}

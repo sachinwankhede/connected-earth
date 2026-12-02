@@ -1,0 +1,21 @@
+{
+ "story": "Frank Holten State Recreation Area is an urban Illinois state park covering 1,080 acres in unincorporated Centreville Township, United States. It contains two lakes, Whispering Willow Lake and Grand Marais Lake, totaling more than 200 acres of water and 5 miles of shoreline.",
+ "matters": "The park preserves the historic name Grand Marais, which translates from French as large swamp or great marsh.",
+ "id": "ilfrankholten",
+ "name": "Frank Holten State Recreation Area",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-2",
+ "tokens": {
+  "promptTokenCount": 1802,
+  "candidatesTokenCount": 92,
+  "totalTokenCount": 1894,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1802
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-02T12:09:33+00:00"
+}

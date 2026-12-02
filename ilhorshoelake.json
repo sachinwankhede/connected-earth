@@ -1,0 +1,21 @@
+{
+ "story": "Horseshoe Lake State Park is located in Madison County, Illinois, United States. It covers approximately 2,960 acres and surrounds a large horseshoe-shaped lake called Horseshoe Lake, which is the second largest natural lake in Illinois.",
+ "matters": "The park has connections to Madison County Transit's Schoolhouse Trail, which connects to over 85 miles of bike trail in Madison County and a trail leading to downtown St. Louis.",
+ "id": "ilhorshoelake",
+ "name": "Horseshoe Lake State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-2",
+ "tokens": {
+  "promptTokenCount": 1649,
+  "candidatesTokenCount": 103,
+  "totalTokenCount": 1752,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1649
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-02T12:09:49+00:00"
+}

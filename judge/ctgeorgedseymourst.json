@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The information provided in the story and why it matters sections is supported by the source text and is appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "George D. Seymour State Park Scenic Reserve is a forest located in Connecticut, USA.",
+ "matters": "The area supports a variety of species including red maple, pitch pine, and whitetailed deer.",
+ "id": "ctgeorgedseymourst",
+ "name": "George D. Seymour State Park Scenic Reserve",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1296,
+  "candidatesTokenCount": 39,
+  "totalTokenCount": 1335,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1296
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-02T12:30:47+00:00"
+}

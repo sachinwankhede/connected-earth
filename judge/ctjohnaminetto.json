@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the Wikipedia source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "John A. Minetto State Park is a public recreation area encompassing 715 acres in Connecticut, USA. It is managed by the Connecticut Department of Energy and Environmental Protection and offers facilities for picnicking, fishing, and cross-country skiing.",
+ "matters": "The park is part of a flood control project initiated by the U.S. Army Corps of Engineers following the completion of the Hall Meadow Brook Dam in 1962.",
+ "id": "ctjohnaminetto",
+ "name": "John A. Minetto State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1563,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 1611,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1563
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-02T12:40:49+00:00"
+}

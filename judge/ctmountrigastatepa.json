@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate to the provided source text and appropriate for the target audience.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Mount Riga State Park is an undeveloped public recreation area located in the town of Salisbury, Connecticut, USA. The state park offers opportunities for hiking and bow hunting.",
+ "matters": "The Undermountain Trail connects to the northernmost section of the Appalachian Trail in Connecticut from the trail head at Mount Riga State Park's parking lot on Connecticut Route 41.",
+ "id": "ctmountrigastatepa",
+ "name": "Mount Riga State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1438,
+  "candidatesTokenCount": 32,
+  "totalTokenCount": 1470,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1438
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-02T12:46:32+00:00"
+}

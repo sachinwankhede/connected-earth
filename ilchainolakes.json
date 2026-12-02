@@ -1,0 +1,21 @@
+{
+ "story": "Chain O'Lakes State Park is a 2,793-acre Illinois state park located in the United States. It sits at the inlet of the Fox River into the Chain O'Lakes in Lake and McHenry counties, within the suburban wildlife of Chicago, Illinois.",
+ "matters": "It is one of the centerpieces of the proposed Hackmatack National Wildlife Refuge.",
+ "id": "ilchainolakes",
+ "name": "Chain O'Lakes State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-2",
+ "tokens": {
+  "promptTokenCount": 1760,
+  "candidatesTokenCount": 91,
+  "totalTokenCount": 1851,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1760
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-02T12:08:27+00:00"
+}

@@ -1,0 +1,22 @@
+{
+ "story": "Illini State Park is a forest covering 510 acres in LaSalle County, Illinois, United States. It entered into the state park system in 1934 and was dedicated in 1935.",
+ "matters": "The park is located in Illinois, USA.",
+ "id": "ilillini",
+ "name": "Illini State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-2",
+ "tokens": {
+  "promptTokenCount": 1543,
+  "candidatesTokenCount": 64,
+  "totalTokenCount": 1607,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1543
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-02T12:10:05+00:00",
+ "rejected": "matters has 37 characters (the place check needs 80 to 520)"
+}

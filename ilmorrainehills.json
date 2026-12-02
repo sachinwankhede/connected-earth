@@ -1,0 +1,21 @@
+{
+ "story": "Moraine Hills State Park is an Illinois state park covering 2,200 acres in McHenry County, United States. Opened to the public in October 1976, it surrounds Lake Defiance and includes land near the Fox River.",
+ "matters": "The park provides a natural area in Illinois where various local species and the decomposer community are recorded.",
+ "id": "ilmorrainehills",
+ "name": "Moraine Hills State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-2",
+ "tokens": {
+  "promptTokenCount": 1513,
+  "candidatesTokenCount": 81,
+  "totalTokenCount": 1594,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1513
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-02T12:11:24+00:00"
+}

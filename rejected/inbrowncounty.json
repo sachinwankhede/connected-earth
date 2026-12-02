@@ -1,0 +1,22 @@
+{
+ "story": "Brown County State Park is located in Indiana, United States, and covers 15,776 acres. It is the largest of 24 state parks in Indiana and is known for its scenic views of the hills of southern Indiana, its wide variety of trees, and its rustic atmosphere.",
+ "matters": "The park contains nature preserves that provide protection from development. Ogle Hollow Nature Preserve contains the rare yellowwood tree, while the Ten O'Clock Line Nature Preserve is the home of deep forest species like the red bat, timber rattlesnake, and broad-winged hawk.",
+ "id": "inbrowncounty",
+ "name": "Brown County State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-2",
+ "tokens": {
+  "promptTokenCount": 3740,
+  "candidatesTokenCount": 124,
+  "totalTokenCount": 3864,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3740
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-02T12:12:45+00:00",
+ "rejected": "matters has 42 words (limit 40)"
+}

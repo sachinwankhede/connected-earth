@@ -1,0 +1,21 @@
+{
+ "story": "Lincoln State Park is located in southern Indiana in Spencer County. Established in 1932, the park encompasses 1,747 acres and includes two lakes, campgrounds, and the Sarah Lincoln Woods Nature Preserve.",
+ "matters": "The park provides access to many sites important to Abraham Lincoln during his childhood, including the gravesite of his mother Nancy Hanks Lincoln.",
+ "id": "inlincoln",
+ "name": "Lincoln State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-2",
+ "tokens": {
+  "promptTokenCount": 2842,
+  "candidatesTokenCount": 81,
+  "totalTokenCount": 2923,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2842
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-02T12:13:49+00:00"
+}

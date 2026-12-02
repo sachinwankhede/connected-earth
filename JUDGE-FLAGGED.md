@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-93 passed, 13 flagged. Read only these; the judge flags or passes and never edits.
+116 passed, 18 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -131,4 +131,54 @@ Judge: The source text identifies the park as a forest, but Red Rock Canyon Stat
 Story: Red Rock Canyon State Park is a forest located in California, USA, specifically in Kern County, California. It shelters species such as the oneseedjuniper and elk.
 
 Why: The park provides a habitat for recorded species within the USA and belongs to a wider region with various canyons and parks.
+
+## Golden Gate Canyon State Park (`cogoldengatecanyon`)
+
+Problems: spot check (Claude, 1 Dec): the story calls a state park "a forest" (the place's Kind label leaked into the sentence); the judge flagged the same wording on capacheco and caredrockcanyon
+
+Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Golden Gate Canyon State Park is a forest in Colorado established in 1960. It covers 12,119 acres in Gilpin and Jefferson counties northwest of Golden and features 42 miles of hiking trails.
+
+Why: The park shelters wetland and riparian plant communities along Ralston, Nott and Deer creeks. Forested areas contain ponderosa pine, Rocky Mountain juniper, Douglas fir and aspen, alongside wildlife such as mule deer and black bear.
+
+## Lory State Park (`colory`)
+
+Problems: spot check (Claude, 1 Dec): the story calls a state park "a forest" (the place's Kind label leaked into the sentence); the judge flagged the same wording on capacheco and caredrockcanyon
+
+Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Lory State Park is a forest located west of the city of Fort Collins, Colorado, and west of Horsetooth Reservoir. It features mountain biking, hiking, horseback riding, and rock climbing.
+
+Why: The park provides a natural habitat for species such as the mule deer, black bear, and abert's squirrel.
+
+## Mueller State Park (`comueller`)
+
+Problems: spot check (Claude, 1 Dec): the story calls a state park "a forest" (the place's Kind label leaked into the sentence); the judge flagged the same wording on capacheco and caredrockcanyon
+
+Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Mueller State Park is a forest located in Colorado, USA, encompassing 5,112 acres of land outside Divide, west of Colorado Springs. The park offers 55 miles of trails.
+
+Why: Mueller is a diverse home to a variety of animals including elk, black bear, eagles, hawks, and bighorn sheep.
+
+## Air Line State Park Trail (`ctairlinestatepark`)
+
+Problems: The southern section is recognized as a national recreation trail.
+
+Judge: The source text states that the United States Department of the Interior recognized the southern section of the trail as a national recreation trail in 2002, but the text implies it is currently recognized as such without mentioning the specific designation date or context, and the claim is slightly inaccurate as the source specifies the southern section was recognized in 2002. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Air Line State Park Trail is a linear state park and rail trail located in Connecticut. It is divided into sections designated South, North, and the Thompson addition. The trail features the Rapallo Viaduct and the Lyman Viaduct.
+
+Why: The North section of the trail is part of the East Coast Greenway, which will stretch from Florida to Maine. The southern section is recognized as a national recreation trail.
+
+## Mashamoquet Brook State Park (`ctmashamoquetbrook`)
+
+Problems: The phrase 'wolf slaying' is potentially frightening for a children's nature atlas.
+
+Judge: While the historical fact is supported by the source, the description of a 'wolf slaying' is graphic and unsuitable for a children's audience. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Mashamoquet Brook State Park is a forest located in Connecticut, USA, in the town of Pomfret. It covers a size of over 900 acres. Notable features include the Wolf Den national historic site, the Brayton Grist Mill, and the Table Rock and Indian Chair natural stone formations.
+
+Why: The park includes a hemlock-lined gorge of Mashamoquet Brook and the Wolf Den, which is the site of Israel Putnam's legendary wolf slaying.
 

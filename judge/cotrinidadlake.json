@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Trinidad Lake State Park is a state park located in Colorado, USA, protecting Trinidad Lake, a dammed reservoir. The park features hiking trails, camping and boating opportunities, and historical attractions such as coal mining ruins at Cokedale.",
+ "matters": "A portion of the mountain route of the Santa Fe Trail runs through the park, and an exposure of the Cretaceous–Paleogene boundary is visible in the southern part.",
+ "id": "cotrinidadlake",
+ "name": "Trinidad Lake State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1578,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 1624,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1578
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-02T12:18:32+00:00"
+}

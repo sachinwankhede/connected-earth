@@ -1,0 +1,21 @@
+{
+ "story": "Charlestown State Park covers 5,100 acres in Clark County, Indiana, in the United States. Opened in 1996, it is the third largest state park in Indiana and sits on the banks of the Ohio River.",
+ "matters": "The park features scenic trails overlooking Fourteen Mile Creek, which is noted for being one of the oldest unglaciated stream valleys in the state.",
+ "id": "incharlestown",
+ "name": "Charlestown State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-2",
+ "tokens": {
+  "promptTokenCount": 2117,
+  "candidatesTokenCount": 89,
+  "totalTokenCount": 2206,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2117
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-02T12:13:01+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Cave-in-Rock State Park covers 204 acres in Hardin County, Illinois, in the United States. The main feature is a historic riverside cave worn into the limestone bluffs of the Ohio River by wind, water, and earthquakes. Native Americans used the cave for thousands of years, and outlaws later hid there.",
+ "matters": "The park provides public access to the Ohio River for camping and hiking, including hikes to the historic cave. It has been a recognized landmark of river tourism since the 1810s.",
+ "id": "ilcaveinrock",
+ "name": "Cave-in-Rock State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-2",
+ "tokens": {
+  "promptTokenCount": 2969,
+  "candidatesTokenCount": 122,
+  "totalTokenCount": 3091,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2969
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-02T12:08:06+00:00"
+}

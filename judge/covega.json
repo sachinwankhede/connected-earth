@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Vega State Park is an 1,823-acre Colorado state park located in Mesa County. Established in 1967, it features Vega Reservoir and is situated at the northeast edge of Grand Mesa National Forest in Western Colorado. The park supports mule deer, elk, marmots, and trout.",
+ "matters": "The park sits on the northeastern edge of Grand Mesa and provides a wetland and lake habitat that supports numerous species of trout, birds, and mammals. Uphill areas include aspen forests and mountain shrublands.",
+ "id": "covega",
+ "name": "Vega State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2568,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2613,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2568
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-02T12:24:35+00:00"
+}

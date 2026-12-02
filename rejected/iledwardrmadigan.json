@@ -1,0 +1,22 @@
+{
+ "story": "Edward R. Madigan State Fish and Wildlife Area is a 974-acre conservation area located in the United States state of Illinois, south of Lincoln. Founded in 1971, it features a 2.5-mile section of Salt Creek and wooded trails.",
+ "matters": "The conservation area contains groves of white oak and hickory typical of central Illinois, and its bottomlands hold one of the state's largest American sycamore trees.",
+ "id": "iledwardrmadigan",
+ "name": "Edward R. Madigan State Fish and Wildlife Area",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-2",
+ "tokens": {
+  "promptTokenCount": 1866,
+  "candidatesTokenCount": 100,
+  "totalTokenCount": 1966,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1866
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-02T12:08:59+00:00",
+ "rejected": "names not in the research text: States, United"
+}

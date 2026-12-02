@@ -1,0 +1,21 @@
+{
+ "story": "Fort Benjamin Harrison State Park is located in Lawrence, Indiana, United States, and features one of the largest hardwood forests in central Indiana. Fall Creek runs inside the park. Wildlife such as deer and turtles can be seen there.",
+ "matters": "The park provides a natural forest habitat in central Indiana and includes a connection to the Fall Creek Greenway.",
+ "id": "infortbenjaminharr",
+ "name": "Fort Benjamin Harrison State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-2",
+ "tokens": {
+  "promptTokenCount": 2561,
+  "candidatesTokenCount": 81,
+  "totalTokenCount": 2642,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2561
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-02T12:13:33+00:00"
+}

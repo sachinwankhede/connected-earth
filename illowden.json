@@ -1,0 +1,21 @@
+{
+ "story": "Lowden State Park covers 207 acres in Ogle County, Illinois, United States. Founded in 1945, the park features scenic views of the Rock River beneath the bluffs and is home to The Eternal Indian, a statue by Lorado Taft.",
+ "matters": "The park provides a natural forest habitat featuring trees in the hollows, ravines, and lowlands near the river, along with trails winding through the natural features.",
+ "id": "illowden",
+ "name": "Lowden State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-2",
+ "tokens": {
+  "promptTokenCount": 2764,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 2870,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2764
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-02T12:10:52+00:00"
+}

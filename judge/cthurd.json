@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Hurd State Park is a forest located on the east bank of the Connecticut River in the town of East Hampton, Connecticut. Named for the Hurd family who arrived in 1710, the state purchased the first 150 acres in 1914. It is a public recreation area offering hiking, picnicking, and mountain biking.",
+ "matters": "The park lies adjacent to George Dudley Seymour State Park and is one of four Connecticut state parks that offer primitive camping for boaters on the Connecticut River.",
+ "id": "cthurd",
+ "name": "Hurd State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1620,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 1666,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1620
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-02T12:40:33+00:00"
+}

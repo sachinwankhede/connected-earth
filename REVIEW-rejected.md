@@ -90,6 +90,54 @@ Story: Lake Walcott State Park covers 65 acres on the western shore of Lake Walc
 
 Why: The Minidoka National Wildlife Refuge adjoins the park and the lake.
 
+## Delabar State Park (`ildelabar`) - matters has 46 characters (the place check needs 80 to 520)
+
+Story: Delabar State Park is an Illinois state park on 89 acres in Henderson County, Illinois, United States. The park officially opened in 1960 and was named after the two brothers, Roy and Jack Delabar, who donated the site in 1959.
+
+Why: The park is a forest located in Illinois, USA.
+
+## Edward R. Madigan State Fish and Wildlife Area (`iledwardrmadigan`) - names not in the research text: States, United
+
+Story: Edward R. Madigan State Fish and Wildlife Area is a 974-acre conservation area located in the United States state of Illinois, south of Lincoln. Founded in 1971, it features a 2.5-mile section of Salt Creek and wooded trails.
+
+Why: The conservation area contains groves of white oak and hickory typical of central Illinois, and its bottomlands hold one of the state's largest American sycamore trees.
+
+## Fox Ridge State Park (`ilfoxridge`) - matters has 79 characters (the place check needs 80 to 520)
+
+Story: Fox Ridge State Park is a forest located in Illinois, United States. It covers 2,064 acres in Coles County, Illinois, and ownership was taken over by the State of Illinois in the 1930s.
+
+Why: The park is home to species such as whitetaileddee, raccoon, and turkeyvulture.
+
+## Illini State Park (`ilillini`) - matters has 37 characters (the place check needs 80 to 520)
+
+Story: Illini State Park is a forest covering 510 acres in LaSalle County, Illinois, United States. It entered into the state park system in 1934 and was dedicated in 1935.
+
+Why: The park is located in Illinois, USA.
+
+## Lake Murphysboro State Park (`illakemurphysboro`) - numbers not in the research text: 1022
+
+Story: Lake Murphysboro State Park is an Illinois state park on 1022 acres in Jackson County, United States. The famous 2015 video was filmed in the lake right before the dam drop to the Big Muddy River.
+
+Why: The park provides a habitat for various species including the whitetaileddee and easterncottont.
+
+## Nauvoo State Park (`ilnauvoo`) - names not in the research text: Illinois'
+
+Story: Nauvoo State Park is an Illinois state park on 148 acres in Hancock County, Illinois, United States near the banks of the Mississippi River. It contains a 13-acre manmade lake named Lake Horton, the Rheinberger House Museum, and Illinois' oldest vineyard.
+
+Why: Lake Horton is stocked with largemouth bass, channel catfish, and bluegill. Native animals include deer, skunks, opossum, and raccoon.
+
+## Brown County State Park (`inbrowncounty`) - matters has 42 words (limit 40)
+
+Story: Brown County State Park is located in Indiana, United States, and covers 15,776 acres. It is the largest of 24 state parks in Indiana and is known for its scenic views of the hills of southern Indiana, its wide variety of trees, and its rustic atmosphere.
+
+Why: The park contains nature preserves that provide protection from development. Ogle Hollow Nature Preserve contains the rare yellowwood tree, while the Ten O'Clock Line Nature Preserve is the home of deep forest species like the red bat, timber rattlesnake, and broad-winged hawk.
+
+## Mitchell Sinkhole Plain Nature Preserve (`inmitchellsinkhole`) - story has 79 characters (the place check needs 120 to 620)
+
+Story: Mitchell Sinkhole Plain Nature Preserve is a grassland located in Indiana, USA.
+
+Why: The region is home to various species such as chinkapinoak, tuliptree, and the eastern graysqu.
+
 ## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`) - story has 70 words (limit 60)
 
 Story: Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in southernmost Haida Gwaii, 130 kilometres off the mainland of British Columbia, Canada. It protects an archipelago of 138 islands, with close to 90% of the land being forested. The area ranges from deep fjords to rugged mountains and is cooperatively managed by the Council of the Haida Nation and the Government of Canada.

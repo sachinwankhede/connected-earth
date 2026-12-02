@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The southern section is recognized as a national recreation trail."
+ ],
+ "reason": "The source text states that the United States Department of the Interior recognized the southern section of the trail as a national recreation trail in 2002, but the text implies it is currently recognized as such without mentioning the specific designation date or context, and the claim is slightly inaccurate as the source specifies the southern section was recognized in 2002.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Air Line State Park Trail is a linear state park and rail trail located in Connecticut. It is divided into sections designated South, North, and the Thompson addition. The trail features the Rapallo Viaduct and the Lyman Viaduct.",
+ "matters": "The North section of the trail is part of the East Coast Greenway, which will stretch from Florida to Maine. The southern section is recognized as a national recreation trail.",
+ "id": "ctairlinestatepark",
+ "name": "Air Line State Park Trail",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3500,
+  "candidatesTokenCount": 113,
+  "totalTokenCount": 3613,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3500
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-02T12:24:51+00:00",
+ "rejected": "The southern section is recognized as a national recreation trail."
+}

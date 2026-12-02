@@ -6,87 +6,87 @@
 
 **Why it matters** (35 words): The park provides a home and viewing opportunities for many animals, including three American bison, bald eagles, and white-tailed deer. Its trails and sandstone bluffs connect visitors to the natural landscape of the Illinois River.
 
-## Mississippi River Floodplain (`mississippi`)
+## Cahokia Mounds State Historical Site (`ilcahokiamoundssta`)
 
-**Story** (35 words): The Mississippi River Floodplain is located in the St. Louis region, across Missouri and Illinois. It features lakes and wetlands along the river corridor. Wildlife found here include the canvasback duck, white-tailed deer, and muskrat.
+**Story** (24 words): Cahokia Mounds State Historical Site is a forest located in Illinois, USA. It is home to animals such as the whitetaileddee and the groundhog.
 
-**Why it matters** (28 words): The area is an important element of the Mississippi Flyway, which is a bird migration route used by about 40% of all North American migrating waterfowl and shorebirds.
+**Why it matters** (14 words): The site records species in the area and forms part of the region's environment.
 
-## Bennett Spring State Park (`mobennettspring`)
+## Cave-in-Rock State Park (`ilcaveinrock`)
 
-**Story** (41 words): Bennett Spring State Park is a public recreation area in Missouri, USA, located in Bennett Springs. Centered on a spring that flows into the Niangua River, the park offers trout fishing for rainbow and brown trout, camping, hiking trails, and canoeing.
+**Story** (50 words): Cave-in-Rock State Park covers 204 acres in Hardin County, Illinois, in the United States. The main feature is a historic riverside cave worn into the limestone bluffs of the Ohio River by wind, water, and earthquakes. Native Americans used the cave for thousands of years, and outlaws later hid there.
 
-**Why it matters** (23 words): The park is centered on a natural spring that averages 100 million gallons of daily flow and supplies water to a fish hatchery.
+**Why it matters** (31 words): The park provides public access to the Ohio River for camping and hiking, including hikes to the historic cave. It has been a recognized landmark of river tourism since the 1810s.
 
-## Big Lake State Park (`mobiglake`)
+## Chain O'Lakes State Park (`ilchainolakes`)
 
-**Story** (33 words): Big Lake State Park is located in northwest Missouri, United States. Established in 1932, the 407-acre state park sits at the northern end of Big Lake, which is the state's largest oxbow lake.
+**Story** (40 words): Chain O'Lakes State Park is a 2,793-acre Illinois state park located in the United States. It sits at the inlet of the Fox River into the Chain O'Lakes in Lake and McHenry counties, within the suburban wildlife of Chicago, Illinois.
 
-**Why it matters** (16 words): The public recreation area provides space for activities such as boating, camping, picnicking, fishing, and swimming.
+**Why it matters** (13 words): It is one of the centerpieces of the proposed Hackmatack National Wildlife Refuge.
 
-## Big Sugar Creek State Park (`mobigsugarcreek`)
+## Frank Holten State Recreation Area (`ilfrankholten`)
 
-**Story** (39 words): Big Sugar Creek State Park is a public recreation area encompassing more than 2,000 acres in southwest Missouri, United States. Established in 1992, the park features a three-mile-long trail for hiking and includes the Elk River Breaks Natural Area.
+**Story** (43 words): Frank Holten State Recreation Area is an urban Illinois state park covering 1,080 acres in unincorporated Centreville Township, United States. It contains two lakes, Whispering Willow Lake and Grand Marais Lake, totaling more than 200 acres of water and 5 miles of shoreline.
 
-**Why it matters** (23 words): The park matters because it was established to preserve part of the Elk River water system, which Big Sugar Creek is part of.
+**Why it matters** (18 words): The park preserves the historic name Grand Marais, which translates from French as large swamp or great marsh.
 
-## Castlewood State Park (`mocastlewood`)
+## Horseshoe Lake State Park (`ilhorshoelake`)
 
-**Story** (47 words): Castlewood State Park is a public recreation area and Missouri state park occupying 1,818 acres that straddles the Meramec River in St. Louis County, Missouri. Established in 1974, the park offers fishing, boating, and more than 26 miles of trails for hiking, mountain biking, and equestrian use.
+**Story** (35 words): Horseshoe Lake State Park is located in Madison County, Illinois, United States. It covers approximately 2,960 acres and surrounds a large horseshoe-shaped lake called Horseshoe Lake, which is the second largest natural lake in Illinois.
 
-**Why it matters** (23 words): The park acreage on the south side of the river is accessed from Lone Elk County Park and includes the World Bird Sanctuary.
+**Why it matters** (30 words): The park has connections to Madison County Transit's Schoolhouse Trail, which connects to over 85 miles of bike trail in Madison County and a trail leading to downtown St. Louis.
 
-## Cuivre River State Park (`mocuivreriver`)
+## Lincoln's New Salem State Historic Site (`illincolnsnewsalem`)
 
-**Story** (52 words): Cuivre River State Park covers more than 6,400 acres northeast of the city of Troy in the Lincoln Hills region of northeastern Missouri, United States. Its rugged landscapes range from native grasslands and savannas to limestone bluffs overlooking forested hills. The park began as a federal recreation demonstration area in the 1930s.
+**Story** (34 words): Lincoln's New Salem State Historic Site covers 700 acres in Illinois and includes extensive woodlands. It is a reconstruction of the former village of New Salem, where Abraham Lincoln lived from 1831 to 1837.
 
-**Why it matters** (32 words): It encompasses the Lincoln Hills Natural Area and two designated wild areas named Big Sugar Creek and Northwoods. The park offers an extensive system of hiking trails plus swimming and camping facilities.
+**Why it matters** (26 words): The site commemorates Illinois' frontier history and Lincoln's residency, and was added to the National Register of Historic Places under the name Lincoln's New Salem Village.
 
-## Current River State Park (`mocurrentriver`)
+## Lowden State Park (`illowden`)
 
-**Story** (38 words): Current River State Park is a public recreation area occupying 839 acres along the Current River in Shannon County, Missouri. The park consists of land and buildings originally developed as the Alton Club in the 1930s and 1940s.
+**Story** (39 words): Lowden State Park covers 207 acres in Ogle County, Illinois, United States. Founded in 1945, the park features scenic views of the Rock River beneath the bluffs and is home to The Eternal Indian, a statue by Lorado Taft.
 
-**Why it matters** (18 words): Rustic buildings associated with the Alton Club were added to the National Register of Historic Places in 2005.
+**Why it matters** (26 words): The park provides a natural forest habitat featuring trees in the hollows, ravines, and lowlands near the river, along with trails winding through the natural features.
 
-## Edward "ted" and Pat Jones-confluence Point State Park (`moedwardtedandp`)
+## Matthiessen State Park (`ilmatthiessen`)
 
-**Story** (15 words): Edward "ted" and Pat Jones-confluence Point State Park is a forest located in Missouri, USA.
+**Story** (34 words): Matthiessen State Park is a forest located in Illinois, United States. Originally an estate that hosted a private park known as Deer Park, it covers 1,938 acres and features canyons eroded by a stream.
 
-**Why it matters** (28 words): The park is in Missouri, USA, where state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+**Why it matters** (17 words): The cool and damp canyons provide an ideal habitat for many species of mosses, liverworts, and ferns.
 
-## Elephant Rocks State Park (`moelephantrocks`)
+## Moraine Hills State Park (`ilmorrainehills`)
 
-**Story** (46 words): Elephant Rocks State Park is a geologic reserve in the Saint Francois Mountains in the U.S. state of Missouri. It features large granite boulders formed 1.4 billion years ago that resemble a train of pink circus elephants. The land was donated to the state in 1967.
+**Story** (35 words): Moraine Hills State Park is an Illinois state park covering 2,200 acres in McHenry County, United States. Opened to the public in October 1976, it surrounds Lake Defiance and includes land near the Fox River.
 
-**Why it matters** (24 words): The park preserves a unique outcropping of Precambrian granite and includes an abandoned quarry. It is managed by the Missouri Department of Natural Resources.
+**Why it matters** (18 words): The park provides a natural area in Illinois where various local species and the decomposer community are recorded.
 
-## Finger Lakes State Park (`mofingerlakes`)
+## Pyramid State Recreation Area (`ilpyramid`)
 
-**Story** (59 words): Finger Lakes State Park is an unusual public recreation area in Boone County near the city of Columbia, Missouri, because the site was reclaimed after having been strip mined for coal. It consists of 1,138 acres and is adjacent to the Rocky Fork Lakes Conservation Area. The park features many hills and gullies crossed by trails for off-road vehicles.
+**Story** (48 words): Pyramid State Recreation Area is the largest state recreation area in Illinois, containing 19,701 acres in Perry County. It is almost entirely made up of land that was strip mined for coal. The park features 24 separate lakes and bodies of water, along with 16.5 miles of trails.
 
-**Why it matters** (31 words): The park is one of two state parks in Missouri used for off-road vehicles. Its history is connected to mining, and it demonstrates the conversion of strip-mined land to recreational use.
+**Why it matters** (31 words): The Audubon Society has listed the recreation area as an Important Bird Area of Illinois because of its extensive grasslands and its service as a territory for wetland birds and owls.
 
-## Grand Gulf State Park (`mograndgulf`)
+## Rock Cut State Park (`ilrockcut`)
 
-**Story** (11 words): Grand Gulf State Park is a forest located in Missouri, USA.
+**Story** (46 words): Rock Cut State Park is a state park of the U.S. state of Illinois located in Winnebago County. It covers 3,254 acres and envelops Pierce Lake and Olson Lake. Wildlife and plants grow abundantly due to the plentiful supply of water and moisture throughout the park.
 
-**Why it matters** (12 words): The park is part of the state parks system of Missouri, USA.
+**Why it matters** (26 words): Rock Cut State Park has one of the largest and few remaining grassland and wildflower prairies left. Waterfowl, hawks, and other birds can be frequently spotted.
 
-## Ha Ha Tonka State Park (`mohahatonka`)
+## Siloam Springs State Park (`ilsiloamsprings`)
 
-**Story** (28 words): Ha Ha Tonka State Park is located in Missouri, USA. It features the ruins of an early 20th-century stone mansion modeled after European castles of the 16th century.
+**Story** (44 words): Siloam Springs State Park is an Illinois state park on 3,323 acres in Adams and Brown counties, Illinois, United States. It features flatlands, forested gullies, steep wooded valleys, ridge tops, and scenic crests, and is home to deer, wild turkeys, squirrels, rabbits, and raccoons.
 
-**Why it matters** (25 words): The park features caves, sinkholes, and bluffs overlooking the lake, serving as a prominent example of karst topography shaped by the dissolution of soluble bedrock.
+**Why it matters** (26 words): The park provides a natural home for several species native to Illinois and contains deciduous woodlands consisting of white oak, red oak, and shagbark hickory timber.
 
-## Harry S Truman State Park (`moharrystruman`)
+## Charlestown State Park (`incharlestown`)
 
-**Story** (26 words): Harry S Truman State Park occupies 1,440 acres on a peninsula on Truman Lake in Missouri, USA. The park is a public recreation area near Warsaw.
+**Story** (35 words): Charlestown State Park covers 5,100 acres in Clark County, Indiana, in the United States. Opened in 1996, it is the third largest state park in Indiana and sits on the banks of the Ohio River.
 
-**Why it matters** (9 words): Truman Lake is an impoundment of the Osage River.
+**Why it matters** (24 words): The park features scenic trails overlooking Fourteen Mile Creek, which is noted for being one of the oldest unglaciated stream valleys in the state.
 
-## Hawn State Park (`mohawn`)
+## Clifty Falls State Park (`incliftyfalls`)
 
-**Story** (43 words): Hawn State Park is a forest located in Missouri, USA. The nearly 5,000 acres include three state-designated natural areas: Pickle Creek, LaMotte Sandstone Barrens, and Botkins Pine Woods. The first 1500 acres were willed to the state in 1952 by Helen Coffer Hawn.
+**Story** (34 words): Clifty Falls State Park is named for the waterfalls on Clifty Creek in Indiana, United States. It covers 1,416 acres in Jefferson County and features a canyon where the sun only shines during midday.
 
-**Why it matters** (25 words): The park includes three state-designated natural areas: Pickle Creek, LaMotte Sandstone Barrens, and Botkins Pine Woods. Orchid Valley is also considered part of the park.
+**Why it matters** (21 words): The park features Clifty Creek, Little Clifty Creek, and a canyon with waterfalls including Big Clifty Falls and Little Clifty Falls.
 

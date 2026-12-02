@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The phrase 'wolf slaying' is potentially frightening for a children's nature atlas."
+ ],
+ "reason": "While the historical fact is supported by the source, the description of a 'wolf slaying' is graphic and unsuitable for a children's audience.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Mashamoquet Brook State Park is a forest located in Connecticut, USA, in the town of Pomfret. It covers a size of over 900 acres. Notable features include the Wolf Den national historic site, the Brayton Grist Mill, and the Table Rock and Indian Chair natural stone formations.",
+ "matters": "The park includes a hemlock-lined gorge of Mashamoquet Brook and the Wolf Den, which is the site of Israel Putnam's legendary wolf slaying.",
+ "id": "ctmashamoquetbrook",
+ "name": "Mashamoquet Brook State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1548,
+  "candidatesTokenCount": 76,
+  "totalTokenCount": 1624,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1548
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-02T12:41:58+00:00",
+ "rejected": "The phrase 'wolf slaying' is potentially frightening for a children's nature atlas."
+}
