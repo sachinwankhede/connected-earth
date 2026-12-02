@@ -16,6 +16,18 @@ SRC = 'Lake Park is in Utah, USA. It covers 7,927 km2 and is 1,500 m high. Elk a
 
 
 class CheckTests(unittest.TestCase):
+    def test_the_stories_task_hides_and_checks_the_kind_label(self):
+        import ai_task
+        d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'research')); os.makedirs(os.path.join(d, 'places'))
+        open(os.path.join(d, 'research', 'x.md'), 'w').write(SRC + ' Kind: Forest.')
+        json.dump({'id': 'x', 'name': 'Lake Park', 'country': 'USA', 'kind': 'Forest'}, open(os.path.join(d, 'places', 'x.json'), 'w'))
+        t = ai_task.Stories(); orig = g.todo
+        g.todo = lambda i, o, a, data_dir=None: orig(i, o, a, os.path.join(d, 'places'))
+        try: items = t.items(d, os.path.join(d, 'out'), False)
+        finally: g.todo = orig
+        self.assertNotIn('Forest', items[0].text)
+        self.assertIn('Kind label', t.check({'story': pad('Lake Park is a forest in Utah, USA.'), 'matters': pad('Elk live here.')}, items[0].source, items[0]))
+
     def test_the_kind_label_is_not_a_fact(self):
         src = SRC + ' Kind: Forest.'
         self.assertNotIn('Kind:', g.strip_kind(src))
