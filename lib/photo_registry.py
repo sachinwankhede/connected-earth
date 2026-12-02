@@ -15,7 +15,7 @@ import contracts
 PERMANENT = set(contracts.PERMANENT_STATUSES)   # lib/contracts.json. notfree: the picture exists but its licence is outside the rule (#421); wrongpage: the Wikipedia page is a disambiguation page or names another state (#767)
 ALLOWED_IMAGE_HOSTS = {"upload.wikimedia.org", "thumb.wikimedia.org"}
 CREDIT_PAGE_HOSTS = {"commons.wikimedia.org", "www.gbif.org", "openverse.org", "www.inaturalist.org"}   # where a species picture's credit page may be (GBIF from #511); place pictures stay on Commons
-PLACE_CREDIT_HOSTS = {"commons.wikimedia.org", "openverse.org"}   # where a place picture's credit page may be (Openverse from #768)
+PLACE_CREDIT_HOSTS = {"commons.wikimedia.org", "openverse.org", "www.inaturalist.org"}   # where a place picture's credit page may be (Openverse from #768, iNaturalist from #675)
 ALLOWED_LICENSE_HOSTS = {"creativecommons.org", "www.gnu.org", "artlibre.org", "www.flickr.com", "web.archive.org", "www.kogl.or.kr"}
 
 
@@ -202,7 +202,7 @@ def validate():
         if row.get("lu") and not safe_https(row["lu"]):
             errors.append(f"{title}: license URL must be HTTPS")
         if not safe_https(row.get("p"), PLACE_CREDIT_HOSTS):
-            errors.append(f"{title}: invalid source page (Commons or Openverse)")
+            errors.append(f"{title}: invalid source page (Commons, Openverse or iNaturalist)")
         if row.get("reviewStatus") == "approved":
             if not row.get("a") or row["a"].lower() == "unknown author" or not row.get("l") or row["l"].lower().startswith("see "):
                 errors.append(f"{title}: approved photo is missing explicit author or license metadata")
