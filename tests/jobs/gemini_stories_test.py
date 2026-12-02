@@ -16,6 +16,25 @@ SRC = 'Lake Park is in Utah, USA. It covers 7,927 km2 and is 1,500 m high. Elk a
 
 
 class CheckTests(unittest.TestCase):
+    def test_the_stories_task_hides_and_checks_the_kind_label(self):
+        import ai_task
+        d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'research')); os.makedirs(os.path.join(d, 'places'))
+        open(os.path.join(d, 'research', 'x.md'), 'w').write(SRC + ' Kind: Forest.')
+        json.dump({'id': 'x', 'name': 'Lake Park', 'country': 'USA', 'kind': 'Forest'}, open(os.path.join(d, 'places', 'x.json'), 'w'))
+        t = ai_task.Stories(); orig = g.todo
+        g.todo = lambda i, o, a, data_dir=None: orig(i, o, a, os.path.join(d, 'places'))
+        try: items = t.items(d, os.path.join(d, 'out'), False)
+        finally: g.todo = orig
+        self.assertNotIn('Forest', items[0].text)
+        self.assertIn('Kind label', t.check({'story': pad('Lake Park is a forest in Utah, USA.'), 'matters': pad('Elk live here.')}, items[0].source, items[0]))
+
+    def test_the_kind_label_is_not_a_fact(self):
+        src = SRC + ' Kind: Forest.'
+        self.assertNotIn('Kind:', g.strip_kind(src))
+        self.assertIn('Kind label', g.check({'story': pad('Lake Park is a forest in Utah, USA.'), 'matters': pad('Elk live here.')}, src, 'Forest'))
+        self.assertIsNone(g.check({'story': pad('Lake Park is in Utah, USA.'), 'matters': pad('Elk live here.')}, src, 'Forest'))
+        self.assertIsNone(g.check({'story': pad('Lake Park is a forest in Utah, USA.'), 'matters': pad('Elk live here.')}, SRC + ' The forest is old.', 'Forest'))
+
     def test_a_draft_with_only_source_facts_passes(self):
         self.assertIsNone(g.check({'story': pad('Lake Park is in Utah, USA and covers 7,927 km2.'), 'matters': pad('Elk and Moose live here.')}, SRC))
 
@@ -156,7 +175,7 @@ class RunTests(unittest.TestCase):
 
     def test_the_prompt_asks_for_fewer_words_than_the_limits_and_bans_coordinates(self):
         self.assertIn('at most %d words' % (g.STORY_WORDS - 10), g.SYSTEM); self.assertIn('at most %d words' % (g.WHY_WORDS - 6), g.SYSTEM)
-        self.assertIn('Never write latitude or longitude', g.SYSTEM); self.assertEqual(g.PROMPT_VERSION, 'stories-2')
+        self.assertIn('Never write latitude or longitude', g.SYSTEM); self.assertEqual(g.PROMPT_VERSION, 'stories-3')
 
     def test_a_failed_check_is_kept_as_rejected_and_not_asked_again(self):
         self.run_main([self.ok('Lake Park was founded in 1999.'), self.ok(), self.ok()])
