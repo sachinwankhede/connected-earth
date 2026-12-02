@@ -62,12 +62,12 @@ class Stories(Task):
         import gemini_stories as g; self.g = g; self.models = g.MODELS
         self.system, self.schema, self.prompt_version, self.max_out = g.SYSTEM, g.SCHEMA, g.PROMPT_VERSION, g.MAX_OUT
     def items(self, in_dir, out_dir, again):
-        out = []
+        out = []; self.kinds = {}   # the Kind label by place, kept out of the saved record
         for pid, name, where, kind in self.g.todo(in_dir, out_dir, again):
             src = open(os.path.join(in_dir, 'research', pid + '.md'), encoding='utf-8').read()
-            out.append(Item(pid, name, 'PLACE: %s (%s; %s)\n\nSOURCE TEXT:\n%s' % (name, where, kind, src[:self.g.RESEARCH_CHARS]), src))
+            out.append(Item(pid, name, 'PLACE: %s (%s)\n\nSOURCE TEXT:\n%s' % (name, where, self.g.strip_kind(src)[:self.g.RESEARCH_CHARS]), src)); self.kinds[pid] = kind   # the Kind label is for the app, not a fact the writer may use (#1311)
         return out
-    def check(self, answer, source, item=None): return self.g.check(answer, source)
+    def check(self, answer, source, item=None): return self.g.check(answer, source, getattr(self, 'kinds', {}).get(item.id if item else None, ''))
     def review(self, out_dir): self.g.review(out_dir)
 
 JUDGE_SYSTEM = ('You are a careful reviewer for a children-friendly nature atlas. You get a SOURCE TEXT about a protected place and two short texts written from it: STORY and WHY IT MATTERS. You never rewrite them. '
