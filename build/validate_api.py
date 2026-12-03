@@ -18,7 +18,7 @@ SCHEMAS = {
     'places/main/cards-*.json': dict(type='object', additionalProperties=dict(type='object', required=['name', 'place', 'blurb', 'idx'], properties=dict(name=S(), place=S(), blurb=S(), idx=dict(type='object')), **{'not': dict(required=['imgwiki'])})),
     'species/*.json': dict(type='object', required=['l', 'n', 'tl', 'ic'], properties=dict(l=S(), n=S(), tl=I, ic=S(), ea=SROWS, eb=SROWS, rl=SROWS)),
     'species-tab/top.json': SROWS, 'species-tab/g-*.json': SROWS, 'species-tab-pilot/top.json': SROWS, 'species-tab-pilot/g-*.json': SROWS,
-    'journeys/main.json': dict(type='object', required=['couple', 'src', 'cross'], properties=dict(couple=dict(type='number'), src=dict(type='object'), cross=dict(type='array', items=dict(type='object', required=['id', 'type', 'title', 'text'], properties=dict(id=S(), type=S(), title=S(), text=S()))))),
+    'journeys/main.json': dict(type='object', required=['couple', 'cross'], properties=dict(couple=dict(type='number'), cross=dict(type='array', items=dict(type='object', required=['id', 'type', 'title', 'text'], properties=dict(id=S(), type=S(), title=S(), text=S()))))),
 }
 def nodes_missing_ids(d):
     """The ids of the nodes of one place file that lack their id: a species node (a Latin name, no cat) needs `sid`, a concept node (cat and a wiki title) needs `nid` (#1008). The app works out no id from a name, so a node without one has no picture or link."""

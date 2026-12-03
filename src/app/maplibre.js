@@ -145,7 +145,6 @@
     var dimT = null; m.on("moveend", function () { clearTimeout(dimT); dimT = setTimeout(dimChips, 330); });
     m.on("zoomend", function () { var hi = m.getZoom() >= 3.5; if (hi !== !!M.hiZ) { M.hiZ = hi; if (!m.getSource("atl-e")) return; setEco(); } });
     ["atl-t", "atl-tie", "atl-arc", "atl-al"].forEach(function (id) { m.addSource(id, { type: "geojson", data: EMPTY }); });
-    m.addSource("atl-src", { type: "geojson", data: { type: "FeatureCollection", features: Object.keys(SRC).map(function (k) { return { type: "Feature", properties: { name: SRC[k].name }, geometry: { type: "Point", coordinates: [SRC[k].lon, SRC[k].lat] } }; }) } });
     if (M.tilt) {
       m.addSource("atl-dem", { type: "raster-dem", tiles: DEM_TILES, encoding: "terrarium", tileSize: 256, maxzoom: 14, attribution: "Terrain: Mapzen, AWS Open Data" });
     }
@@ -169,8 +168,6 @@
     m.addLayer({ id: "atl-bound-line", type: "line", source: "atl-bound", layout: { "line-join": "round" }, paint: { "line-color": acc, "line-width": 2.4 } }, B);
     m.addLayer({ id: "atl-c-out", type: "fill", source: "atl-c", filter: ["==", ["get", "id"], "__none__"], paint: { "fill-color": surf, "fill-opacity": 0.5 } }, B);
     m.addLayer({ id: "atl-s-out", type: "fill", source: "atl-s", filter: ["==", ["get", "id"], "__none__"], layout: { visibility: "none" }, paint: { "fill-color": surf, "fill-opacity": 0.5 } }, B);
-    m.addLayer({ id: "atl-src", type: "circle", source: "atl-src", paint: { "circle-radius": 4, "circle-color": surf, "circle-stroke-color": acc, "circle-stroke-width": 2 } });
-    m.addLayer({ id: "atl-src-lb", type: "symbol", source: "atl-src", layout: { "text-field": ["get", "name"], "text-font": ["Noto Sans Italic"], "text-size": 11, "text-anchor": "left", "text-offset": [0.9, 0], "text-optional": true }, paint: { "text-color": ink, "text-halo-color": surf, "text-halo-width": 1.4 } });
     m.addLayer({ id: "atl-tie", type: "line", source: "atl-tie", layout: { "line-cap": "round" }, paint: { "line-color": acc, "line-width": 2.2, "line-dasharray": [0.1, 2.2], "line-opacity": 0.9 } });
     m.addLayer({ id: "atl-arc-hit", type: "line", source: "atl-arc", paint: { "line-color": "#000", "line-opacity": 0, "line-width": 16 } });
     m.addLayer({ id: "atl-arc", type: "line", source: "atl-arc", filter: ["==", ["get", "type"], "species"], layout: { "line-cap": "round" }, paint: { "line-color": ["case", ["==", ["get", "act"], 1], "#d0702f", acc], "line-width": 3 } });
@@ -248,7 +245,7 @@
     var F0 = ["==", ["get", "id"], "__none__"];
     function vis(id, on) { if (m.getLayer(id)) m.setLayoutProperty(id, "visibility", on ? "visible" : "none"); }
     vis("atl-s-fill", US_); vis("atl-s-line", US_); vis("atl-s-hi", US_); vis("atl-s-out", view.level === "state");
-    vis("atl-c-fill", !US_); vis("atl-src", view.level === "world"); vis("atl-src-lb", view.level === "world");
+    vis("atl-c-fill", !US_);
     m.setFilter("atl-c-out", view.level === "continent" ? ["!=", ["get", "cont"], view.cont] : view.level === "country" ? ["!=", ["get", "id"], view.country] : view.level === "state" ? ["!=", ["get", "id"], US] : F0);
     m.setFilter("atl-s-out", view.level === "state" ? ["!=", ["get", "id"], view.state] : F0);
   }

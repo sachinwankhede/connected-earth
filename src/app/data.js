@@ -140,7 +140,6 @@
     });
   }
   var COUPLE = DATA.couple;
-  var SRC = DATA.src;
   var CROSS = DATA.cross;
   var ECO_BY = {};
   ECOS.forEach(function (e) { ECO_BY[e.id] = e; });

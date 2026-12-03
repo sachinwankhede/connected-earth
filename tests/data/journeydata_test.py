@@ -46,7 +46,7 @@ class BuiltShape(unittest.TestCase):
     A, B, C = {'eco': 'a', 'node': 'x'}, {'eco': 'b', 'node': 'x'}, {'eco': 'c', 'node': 'x'}
     def test_each_shape_comes_out_as_stops_and_legs(self):
         with tempfile.TemporaryDirectory() as r:
-            put(r, 'data/journeys/config.json', {'couple': 0.5, 'src': {}})
+            put(r, 'data/journeys/config.json', {'couple': 0.5})
             put(r, 'data/journeys/pair.json', {'pos': 1, 'id': 'pair', 'type': 'species', 'ends': [self.A, self.B]})
             put(r, 'data/journeys/flow.json', {'pos': 2, 'id': 'flow', 'type': 'flow', 'from': self.A, 'to': self.B})
             put(r, 'data/journeys/net.json', {'pos': 3, 'id': 'net', 'type': 'species', 'stops': [self.A, self.B, self.C], 'legs': [{'a': 0, 'b': 2, 'dir': 'both'}, {'a': 1, 'b': 2, 'dir': 'both', 'when': 'Spring.'}]})
@@ -59,7 +59,7 @@ class BuiltShape(unittest.TestCase):
             for k in ('ends', 'from', 'to', 'pos'): self.assertNotIn(k, c)
     def test_the_raw_files_are_not_changed(self):
         with tempfile.TemporaryDirectory() as r:
-            put(r, 'data/journeys/config.json', {'couple': 0.5, 'src': {}})
+            put(r, 'data/journeys/config.json', {'couple': 0.5})
             put(r, 'data/journeys/pair.json', {'pos': 1, 'id': 'pair', 'type': 'species', 'ends': [self.A, self.B]})
             self.assertIn('ends', dict(J.raw_journeys(r))['journey file pair.json'])
 

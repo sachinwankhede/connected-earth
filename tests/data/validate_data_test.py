@@ -296,7 +296,7 @@ class SchemasAndCrossFileRules(unittest.TestCase):
             put(r, 'data/journeys/config.json', {'couple': 'half'})
             put(r, 'data/journeys/f.json', {'pos': 0, 'id': 'f', 'type': 'flow', 'title': 'F', 'text': 't', 'to': {'eco': 'p', 'node': 'n'}})
             errs, _ = check(r); text = ' | '.join(errs)
-            for want in ("'from' is a required property", "'src' is a required property", "'half' is not of type 'number'"):
+            for want in ("'from' is a required property", "'half' is not of type 'number'"):
                 self.assertIn(want, text)
     def shared_tree(self, r):
         put(r, 'data/places/a.json', {'imgwiki': 'Same'}); put(r, 'data/places/b.json', {'imgwiki': 'Same'})
