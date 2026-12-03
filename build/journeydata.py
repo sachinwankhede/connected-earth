@@ -83,7 +83,7 @@ def raw_journeys(root=None):
 
 def config(root=None):
     src = _load(_p(root, 'data', 'journeys', 'config.json' if journeys_are_new(root) else 'links.json'))
-    return {'couple': src.get('couple'), 'src': src.get('src')}
+    return {'couple': src.get('couple')}
 
 def links(root=None):
     """The old links.json shape, for readers that want one object: {couple, src, cross, order (main ids)}."""
@@ -109,7 +109,7 @@ def split(root=None):
     json.dump(pilot, open(os.path.join(order_dir(root), '0001-pilot.json'), 'w'))
     for n, c in enumerate(lk.get('cross', [])):
         json.dump({'pos': n, **c}, open(_p(root, 'data', 'journeys', c['id'] + '.json'), 'w'), indent=1, ensure_ascii=False)
-    json.dump({'couple': lk.get('couple'), 'src': lk.get('src')}, open(_p(root, 'data', 'journeys', 'config.json'), 'w'), indent=1, ensure_ascii=False)
+    json.dump({'couple': lk.get('couple')}, open(_p(root, 'data', 'journeys', 'config.json'), 'w'), indent=1, ensure_ascii=False)
     os.remove(lp)
     if os.path.exists(pp): os.remove(pp)
     print(len(lk['order']), 'main ids,', len(pilot), 'pilot ids,', len(lk.get('cross', [])), 'journeys written; links.json and pilot-order.json removed')

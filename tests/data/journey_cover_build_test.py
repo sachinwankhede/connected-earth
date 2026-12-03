@@ -25,7 +25,7 @@ class CoverTests(unittest.TestCase):
             out = B.journey_cover_pictures(journey_pics.load(r), LINKS)
             self.assertEqual(out['jpic'], {'osprey': ['osprey.webp', 'Osprey_page']}); self.assertEqual(out['jpicl'], ['osprey'])
             self.assertEqual(out['jpicm'], {'osprey': {'a': 'A', 'l': 'CC BY 4.0', 'lu': 'https://creativecommons.org/licenses/by/4.0'}})   # https credit links, no bookkeeping fields
-            w(r, 'data/journeys/config.json', {'couple': 1, 'src': {}})
+            w(r, 'data/journeys/config.json', {'couple': 1})
             for j in ('osprey', 'dust'): w(r, 'data/journeys/%s.json' % j, {'pos': 0, 'id': j, 'type': 'flow'})
             self.assertIn('| Journey cover pictures | 1/2 |', journey_cover_row(r))
 

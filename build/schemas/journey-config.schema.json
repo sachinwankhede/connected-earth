@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Journey settings: data/journeys/config.json (#277)",
   "type": "object",
-  "required": ["couple", "src"],
+  "required": ["couple"],
   "additionalProperties": false,
-  "properties": {"couple": {"type": "number"}, "src": {"type": "object"}}
+  "properties": {"couple": {"type": "number"}}
 }

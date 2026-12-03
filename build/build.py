@@ -695,7 +695,7 @@ def build(pilot, out_path, write=False, places=False):
     pictures.update(journey_cover_pictures(journey_pics.load(paths.DATA_ROOT), links))   # additive: the covers by journey id, only once photos/journey_pictures.json exists (lib/journey_pics.py)
     if write: write_webs(webs, about, pictures)
     if places: clear_old_places_files(); write_regions(light, pilot); write_search(light, spt, sidx, qs, pilot, pics); ov = species_overlap(ecos); write_species_places(ov[2], pilot); write_species_tab(ov[2], common, groupof, pics, pilot, orderof, latin={k: l for l, _, k in spt}); write_ties(light, ov[1], pilot)
-    data = json.dumps({'couple': links['couple'], 'src': links['src'], 'cross': links['cross']},
+    data = json.dumps({'couple': links['couple'], 'cross': links['cross']},
                       separators=(',', ':'), ensure_ascii=False).replace('</', '<\\/')
     if places: write_journeys(data, pilot)
     # big data goes in as JSON.parse("...") rather than a JavaScript object literal: the browser parses JSON text about twice as fast
