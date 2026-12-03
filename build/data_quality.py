@@ -53,9 +53,7 @@ def cross_link_endpoints(root, links, ids):
 
     total = unresolved = 0
     for cross_link in links["cross"]:
-        endpoints = cross_link.get("ends") or [
-            endpoint for endpoint in (cross_link.get("from"), cross_link.get("to")) if endpoint
-        ]
+        endpoints = cross_link.get("stops") or []
         for endpoint in endpoints:
             total += 1
             if endpoint.get("node") not in nodes_by_place.get(endpoint.get("eco"), ()):

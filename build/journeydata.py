@@ -12,6 +12,8 @@ New layout (when data/order/ and data/journeys/config.json exist):
 import json, os, sys, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import paths
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'lib'))
+import journeys as journey_model   # the one reader of a journey in either shape (#1080)
 ROOT = paths.DATA_ROOT   # data/ lives here; the repository unless CE_DATA_ROOT is set (#787)
 
 def _p(root, *a): return os.path.join(root or ROOT, *a)
@@ -58,12 +60,19 @@ def order_problems(root=None):
         if f.endswith('.json') and f[:-5] not in seen: errs.append('order: place %r is in no file in data/order/' % f[:-5])
     return errs
 
+def built(c):
+    """A journey as the page reads it: `stops` and `legs`, whichever shape the file has (`ends`, `from`/`to` or `stops`/`legs`); every other field is kept (#1080)."""
+    stops, legs = journey_model.network(c)
+    out = {k: v for k, v in c.items() if k not in ('ends', 'from', 'to', 'stops', 'legs')}
+    out['stops'], out['legs'] = stops, legs
+    return out
+
 def journeys(root=None):
-    if not journeys_are_new(root): return list(_load(_p(root, 'data', 'journeys', 'links.json')).get('cross', []))
+    if not journeys_are_new(root): return [built(c) for c in _load(_p(root, 'data', 'journeys', 'links.json')).get('cross', [])]
     d = _p(root, 'data', 'journeys'); rows = []
     for f in os.listdir(d):
         if f.endswith('.json') and f != 'config.json':
-            c = _load(os.path.join(d, f)); rows.append((c.pop('pos', 0), c.get('id', f[:-5]), c))
+            c = _load(os.path.join(d, f)); rows.append((c.pop('pos', 0), c.get('id', f[:-5]), built(c)))
     return [c for _, _, c in sorted(rows, key=lambda r: (r[0], r[1]))]
 
 def raw_journeys(root=None):

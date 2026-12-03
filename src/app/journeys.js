@@ -1,7 +1,7 @@
   /* the journey page: opens from a journey card, a route on the map, or a linked food web */
   var JV = document.getElementById("jview");
   function jbyId(id) { return CROSS.filter(function (c) { return c.id === id; })[0]; }
-  function jEnds(c) { return ecoEnds(c).map(function (x, i) { return { eco: x.eco, node: x.node, e: ECO_BY[x.eco], flowLabel: c.type === "flow" ? (i === 0 ? "Carried from" : "Carried to") : "" }; }); }
+  function jEnds(c) { return ecoEnds(c).map(function (x, i) { return { eco: x.eco, node: x.node, e: ECO_BY[x.eco], flowLabel: c.type === "flow" ? (c.legs.some(function (l) { return l.b === i && l.dir === "ab"; }) ? "Carried to" : "Carried from") : "" }; }); }
   function jRelated(c) {
     var mine = jEnds(c).map(function (x) { return x.eco; });
     return CROSS.filter(function (o) { return o !== c; }).map(function (o) {
@@ -10,10 +10,10 @@
     }).sort(function (a, b) { return b.score - a.score; }).slice(0, 3).map(function (r) { return r.o; });
   }
   function jRouteSVG(c) {
-    var W = Math.max(300, Math.min(720, (JV.clientWidth || 640) - (JV.clientWidth < 740 ? 0 : 0))), H = Math.round(W < 500 ? W * 0.9 : W * 0.5), ab = arcEnds(c), cv = curve(ab[0], ab[1]);
-    var mid = (cv[0][0] + cv[cv.length - 1][0]) / 2;
+    var W = Math.max(300, Math.min(720, (JV.clientWidth || 640) - (JV.clientWidth < 740 ? 0 : 0))), H = Math.round(W < 500 ? W * 0.9 : W * 0.5), lc = arcLegs(c), cv = [].concat.apply([], lc);   /* one curve per leg (#1080) */
     var lons = cv.map(function (q) { return q[0]; }), lats = cv.map(function (q) { return q[1]; });
     var x0 = Math.min.apply(null, lons), x1 = Math.max.apply(null, lons), y0 = Math.min.apply(null, lats), y1 = Math.max.apply(null, lats);
+    var mid = lc.length === 1 ? (cv[0][0] + cv[cv.length - 1][0]) / 2 : (x0 + x1) / 2;
     var mx = Math.max(9, (x1 - x0) * 0.22), my = Math.max(7, (y1 - y0) * 0.32);
     var corners = [[x0 - mx, Math.max(-84, y0 - my)], [x1 + mx, Math.max(-84, y0 - my)], [x0 - mx, Math.min(84, y1 + my)], [x1 + mx, Math.min(84, y1 + my)]];
     var pr = d3.geoMercator().rotate([-mid, 0]);
@@ -32,12 +32,17 @@
       var tx = cx + ((ti / tn * 360 - 180) - mid) * kx, yA = pr([mid, mlat(tj)])[1], yB = pr([mid, mlat(tj + 1)])[1];
       tiles += '<image class="jt" href="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/' + tz + "/" + tj + "/" + (((ti % tn) + tn) % tn) + '" x="' + tx.toFixed(1) + '" y="' + yA.toFixed(1) + '" width="' + (360 / tn * kx + 0.8).toFixed(1) + '" height="' + (yB - yA + 0.8).toFixed(1) + '" preserveAspectRatio="none" opacity="0"/>';
     }
-    var pts = cv.map(function (q) { return pr(q); }), d = "M" + pts.map(function (q) { return q[0].toFixed(1) + " " + q[1].toFixed(1); }).join("L");
+    var lp = lc.map(function (l) { return l.map(function (q) { return pr(q); }); }), pts = [].concat.apply([], lp), sp = c.stops.map(function (x, i) { return pr(stopAt(c, i)); });
+    var d = lp.map(function (l) { return "M" + l.map(function (q) { return q[0].toFixed(1) + " " + q[1].toFixed(1); }).join("L"); }).join("");
+    var trail = [], tend = -1;   /* the dot's walk: each leg from a to b, a two-way leg turned round when it starts where the last one ended */
+    c.legs.forEach(function (l, i) { var back = l.dir === "both" && tend === l.b && tend !== l.a, seg = back ? lp[i].slice().reverse() : lp[i]; trail = trail.concat(seg); tend = back ? l.a : l.b; });
     function lab(q, name) { var right = q[0] > W * 0.62, below = q[1] < 36; return '<text x="' + (q[0] + (right ? -12 : 12)).toFixed(1) + '" y="' + (q[1] + (below ? 24 : -11)).toFixed(1) + '" text-anchor="' + (right ? "end" : "start") + '">' + escH(name) + "</text>"; }
-    var A = pts[0], B = pts[pts.length - 1], flow = c.type === "flow", q = pts[pts.length - 4], ang = Math.atan2(B[1] - q[1], B[0] - q[0]) * 180 / Math.PI;
-    var head = flow ? '<path class="jhead" transform="translate(' + B[0].toFixed(1) + " " + B[1].toFixed(1) + ") rotate(" + ang.toFixed(1) + ')" d="M-2 -9 L14 0 L-2 9 Z"/>' : "";
+    var A = trail[0], flow = c.type === "flow";
+    var head = flow ? lp.map(function (l) { var B = l[l.length - 1], q = l[l.length - 4], ang = Math.atan2(B[1] - q[1], B[0] - q[0]) * 180 / Math.PI; return '<path class="jhead" transform="translate(' + B[0].toFixed(1) + " " + B[1].toFixed(1) + ") rotate(" + ang.toFixed(1) + ')" d="M-2 -9 L14 0 L-2 9 Z"/>'; }).join("") : "";
+    var sink = function (i) { return c.legs.some(function (l) { return l.b === i && l.dir === "ab"; }); };
+    var dots = sp.map(function (q, i) { return flow && sink(i) ? "" : '<circle class="jpt' + (flow ? " src" : "") + '" cx="' + q[0].toFixed(1) + '" cy="' + q[1].toFixed(1) + '" r="7"/>'; }).join(""), labs = sp.map(function (q, i) { return lab(q, en[i].e.short); }).join("");
     var dl = Math.min.apply(null, pts.map(function (q) { return Math.hypot(Math.max(0, 10 - q[0], q[0] - 170), Math.max(0, H - 50 - q[1], q[1] - (H - 10))); })), dr = Math.min.apply(null, pts.map(function (q) { return Math.hypot(Math.max(0, W - 170 - q[0], q[0] - (W - 10)), Math.max(0, H - 50 - q[1], q[1] - (H - 10))); }));
-    return { pts: pts, right: dr > dl, tiles: tiles, html: '<svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="Route from ' + escH(en[0].e.short) + " to " + escH(en[en.length - 1].e.short) + '"><defs><linearGradient id="jsea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--sea-a)"/><stop offset="1" style="stop-color:var(--sea-b)"/></linearGradient><radialGradient id="jvig" cx=".5" cy=".5" r=".78"><stop offset=".62" stop-color="#0a1e2e" stop-opacity="0"/><stop offset="1" stop-color="#0a1e2e" stop-opacity=".2"/></radialGradient></defs><rect width="' + W + '" height="' + H + '" fill="url(#jsea)"/><path class="jgrat" d="' + grat + '"/><path class="jcoast" d="' + coast + '"/>' + land + '<g class="jtiles"></g><rect width="' + W + '" height="' + H + '" fill="url(#jvig)" pointer-events="none"/>' + '<path class="jglow" d="' + d + '"/><path class="jarc" d="' + d + '"/>' + head + '<circle class="jpt' + (flow ? " src" : "") + '" cx="' + A[0].toFixed(1) + '" cy="' + A[1].toFixed(1) + '" r="7"/>' + (flow ? "" : '<circle class="jpt" cx="' + B[0].toFixed(1) + '" cy="' + B[1].toFixed(1) + '" r="7"/>') + lab(A, en[0].e.short) + lab(B, en[en.length - 1].e.short) + '<circle class="jfd" id="jdot" cx="' + A[0].toFixed(1) + '" cy="' + A[1].toFixed(1) + '" r="13"/><text class="jemo" id="jemo" x="' + A[0].toFixed(1) + '" y="' + (A[1] + 1).toFixed(1) + '">' + (c.mark || "") + "</text></svg>" };
+    return { pts: trail, right: dr > dl, tiles: tiles, html: '<svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="Route from ' + escH(en[0].e.short) + " to " + escH(en[en.length - 1].e.short) + '"><defs><linearGradient id="jsea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--sea-a)"/><stop offset="1" style="stop-color:var(--sea-b)"/></linearGradient><radialGradient id="jvig" cx=".5" cy=".5" r=".78"><stop offset=".62" stop-color="#0a1e2e" stop-opacity="0"/><stop offset="1" stop-color="#0a1e2e" stop-opacity=".2"/></radialGradient></defs><rect width="' + W + '" height="' + H + '" fill="url(#jsea)"/><path class="jgrat" d="' + grat + '"/><path class="jcoast" d="' + coast + '"/>' + land + '<g class="jtiles"></g><rect width="' + W + '" height="' + H + '" fill="url(#jvig)" pointer-events="none"/>' + '<path class="jglow" d="' + d + '"/><path class="jarc" d="' + d + '"/>' + head + dots + labs + '<circle class="jfd" id="jdot" cx="' + A[0].toFixed(1) + '" cy="' + A[1].toFixed(1) + '" r="13"/><text class="jemo" id="jemo" x="' + A[0].toFixed(1) + '" y="' + (A[1] + 1).toFixed(1) + '">' + (c.mark || "") + "</text></svg>" };
   }
   function jPlace(t) { t = String(t).replace(/\s*\([^)]*\)/g, ""); return t.length > 44 ? t.split(",")[0] : t; }
   function jHTML(c, rt) {

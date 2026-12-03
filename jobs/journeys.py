@@ -51,7 +51,7 @@ def covered(places, links):
     by = {e['id']: {n['id']: n.get('sp') for n in e['nodes']} for e in places}
     out = {}
     for j in links['cross']:
-        for end in j.get('ends', []):
+        for end in (j.get('stops') or j.get('ends') or []):
             sp = by.get(end.get('eco'), {}).get(end.get('node'))
             if sp: out.setdefault(sp, j.get('title') or j.get('id'))
     return out

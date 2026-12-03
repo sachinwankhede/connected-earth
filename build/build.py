@@ -618,8 +618,7 @@ def check(ecos, links, tpl, geo):
         if not e.get('sources'): print('note: no sources for', e['id'])
     byid = {e['id']: {n['id'] for n in e['nodes']} for e in ecos}
     for c in links['cross']:
-        ends = c.get('ends') or [x for x in (c.get('from'), c.get('to')) if x]
-        for x in ends:
+        for x in c['stops']:
             if x['node'] not in byid.get(x['eco'], ()): errs.append('cross %s bad end %s' % (c['id'], x))
     return errs
 

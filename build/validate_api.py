@@ -32,7 +32,7 @@ def journey_ends_missing(root):
     f = os.path.join(root, 'journeys', 'main.json'); bad = []; cache = {}
     if not os.path.exists(f): return bad
     for c in json.load(open(f, encoding='utf-8')).get('cross') or []:
-        for en in list(c.get('ends') or []) + [c.get('from'), c.get('to')]:
+        for en in c.get('stops') or []:
             if not isinstance(en, dict): continue
             eco = en.get('eco'); p = os.path.join(root, '%s.json' % eco)
             if eco not in cache: cache[eco] = {n.get('id') for n in json.load(open(p, encoding='utf-8')).get('nodes', [])} if os.path.exists(p) else None
