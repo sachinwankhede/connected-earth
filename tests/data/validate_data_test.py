@@ -178,6 +178,16 @@ class PlaceRules(unittest.TestCase):
             v.PLACE_DUPLICATE_LIMIT = 1; self.assertEqual(v.place_errors(d), [])
         finally: v.PLACE_DUPLICATE_LIMIT = old
 
+    def test_a_main_place_that_misses_the_admission_rules_is_counted_and_over_the_limit_fails_p7(self):
+        thin = {'id': 'a', 'name': 'Alpha Park', 'lat': 1, 'lon': 1, 'nodes': [{'id': 'n%d' % i, 'tl': 2} for i in range(3)], 'raw': [['n0', 'n1']], 'ev': {}}
+        v, d = self.tree({'a': thin, 'b': dict(thin, id='b', name='Beta Park', lat=50, lon=50, stage='pilot')})   # a pilot place is not counted: promotion holds it
+        self.assertEqual([i for i, _ in v.place_admission(d)], ['a'])
+        old = v.PLACE_ADMISSION_LIMIT
+        try:
+            v.PLACE_ADMISSION_LIMIT = 0; self.assertTrue(any('P7' in e for e in v.place_errors(d)))
+            v.PLACE_ADMISSION_LIMIT = 1; self.assertEqual([e for e in v.place_errors(d) if 'P7' in e], [])
+        finally: v.PLACE_ADMISSION_LIMIT = old
+
     def test_a_place_id_with_capitals_or_a_dash_fails_p2(self):
         v, d = self.tree({'Bad-Id': {'id': 'Bad-Id', 'name': 'Alpha Park', 'lat': 1, 'lon': 1}, 'ok1': {'id': 'ok1', 'name': 'Beta Park', 'lat': 50, 'lon': 50}})
         errs = v.place_errors(d); self.assertEqual(len(errs), 1); self.assertIn('P2', errs[0])

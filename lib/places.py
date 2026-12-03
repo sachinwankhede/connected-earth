@@ -12,6 +12,7 @@ Layers: a place asks the species process (lib/species_rows.py) for the row of ev
   ensure(cand, gather, ...)  add a place whole or not at all. `gather(cand, pid)` (jobs/addplace.py in production, fakes in the tests) runs every step but identity without writing and returns
                    (steps, place, commit): steps {species, web, outline, picture, article: {result, detail}}, the place file's content, and commit(), which writes what belongs to it (outline,
                    picture, food-web records). Every required step is run and recorded; if one is missing the candidate is refused and written to the ledger (data/ledger/place.json).
+  admission(p)     the rules for being on the main app (floors, family-level cap, link evidence; lib/admission.py): an add must meet them, an update must not add a problem.
   update(pid, changes)   change fields of a place; the place as it would be afterwards is checked before the file is written.
   delete(pid)      remove a place, refused while a journey ends in it; the file, its order entry, outline and picture records go together.
 
@@ -19,7 +20,7 @@ Every result has the one shape of the other add calls: {kind, op, status: added|
 import datetime, json, math, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 for _d in ('lib', 'build', 'jobs'): sys.path.insert(0, os.path.join(ROOT, _d))
-import contracts, rows as rowwriter, journeys
+import admission, contracts, rows as rowwriter, journeys
 from creation_ledger import Ledger
 from place_photos import _write_json
 
@@ -116,6 +117,15 @@ class Places:
                 errs.append('link %s -> %s: %s is an obligate scavenger, so the link is scavenged (kind s), not eaten (D6)' % (r[0], r[1], sp.get(r[1])))
         return errs
 
+    def admission(self, p):
+        """What keeps a place off the main app (docs/PROMOTION.md, DATA-RULES P7): the floors, the family-level cap, a record behind every link. `lib/admission.py` is the one function.
+        The place is first joined with the shared tables, as the build reads it (a node's trophic level from its row, the evidence the table holds beyond the place's own `ev`)."""
+        import species
+        if not hasattr(self, '_stab'): self._stab = species.table(self.root)
+        try: full = species.join(json.loads(json.dumps(p)), self._stab)
+        except (KeyError, TypeError, ValueError, SystemExit): full = p   # a place with a node that has no row is refused by check_place; here it only means the join cannot run
+        return admission.problems(full, lambda n: n.get('tl') or 0)
+
     def _tax(self):
         if not hasattr(self, '_taxo'):
             try: self._taxo = json.load(open(os.path.join(self.root, 'data', 'species', 'taxonomy.json'), encoding='utf-8'))
@@ -156,6 +166,12 @@ class Places:
             steps['place'] = {'result': 'missing', 'detail': '; '.join(errs)}
             self._refuse(ledger, key, steps, 'place', day, dry)
             return _res('add', 'refused', None, dry, steps, 'place', errs)
+        adm = self.admission(place)
+        if adm:
+            steps['admission'] = {'result': 'missing', 'detail': '; '.join(adm)}
+            self._refuse(ledger, key, steps, 'admission', day, dry)
+            return _res('add', 'refused', None, dry, steps, 'admission', adm)
+        steps['admission'] = {'result': 'found', 'detail': 'floors, family-level cap and link evidence met'}
         if not dry:
             commit(); self._write(pid, place)
             if ledger is not None: ledger.clear(key); ledger.commit()
@@ -185,6 +201,8 @@ class Places:
         other = sorted(x for x in self.by_article.get(art, []) if x != pid)
         if other: errs.append('the article %r is already the article of %s' % (new.get('imgwiki'), ', '.join(other)))
         if errs: return _res('update', 'refused', pid, dry, reason='place', errors=errs)
+        before = set(self.admission(self.places[pid])); worse = [w for w in self.admission(new) if w not in before]   # a place that already falls short may be edited, never made worse (DATA-RULES P7)
+        if worse: return _res('update', 'refused', pid, dry, reason='admission', errors=worse)
         if not dry: self._write(pid, new)
         return _res('update', 'updated', pid, dry)
 

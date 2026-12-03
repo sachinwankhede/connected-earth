@@ -15,6 +15,8 @@ Passing batches are merged without asking; each batch is one commit so it can be
 
 `python3 build/promote_check.py [ids...]` prints which places pass.
 
+Since 3 Dec 2026 rules 2 (link records), 4 (family-level cap) and 5 (floors) are DATA-RULES P7, implemented once in `lib/admission.py` and enforced at add and update by `lib/places.py` (the numbers are in `lib/contracts.json`); `promote_check.py` calls the same function. Rule 1 (where the species come from), rule 3 (the spot check) and rule 7 (photo) are not part of it.
+
 ## Shared species table
 `data/species/rows/<first two letters of sid>/<sid>.json` is one file per species (the table is read as `species.table()`, key = lowercase Latin name; #276): usual name, wiki page, icon, description, trophic level, category, badge.
 Place files keep only each species' id, position and whatever differs from its row. To fix a name, photo page or icon for every place, edit the row.

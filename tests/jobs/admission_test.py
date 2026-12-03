@@ -1,0 +1,45 @@
+#!/usr/bin/env python3
+"""lib/admission.py (DATA-RULES P7, docs/PROMOTION.md): the floors, the family-level cap and the record behind every link, in one function with no files."""
+import os, sys, unittest
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, os.path.join(ROOT, 'lib'))
+import admission, contracts
+
+
+def web(species=12, plants=5, links=15, fam=0, notes=''):
+    nodes = [{'id': 'n%d' % i, 'tl': 1 if i < plants else 2} for i in range(species)] + [{'id': 'sun', 'tl': 0}]
+    raw = [['n%d' % (i % species), 'n%d' % ((i + 1) % species)] for i in range(links)] + [['sun', 'n0', 'r']]
+    ev = {'%s>%s' % (r[0], r[1]): ['gf' if i < fam else 'gs'] for i, r in enumerate(raw[:links])}
+    return {'nodes': nodes, 'raw': raw, 'ev': ev, 'notes': notes}
+
+
+TL = lambda n: n['tl']
+
+
+class Rules(unittest.TestCase):
+    def test_the_floors_come_from_the_contract(self):
+        self.assertEqual(contracts.PLACE_FLOORS, {'official': (8, 3, 10), 'other': (12, 5, 15)}); self.assertEqual(contracts.PLACE_FAMILY_MAX, 0.6)
+
+    def test_a_place_on_the_floors_has_no_problems(self): self.assertEqual(admission.problems(web(), TL), [])
+
+    def test_one_below_each_floor_is_a_problem(self):
+        self.assertEqual(admission.problems(web(species=11), TL), ['species 11<12'])
+        self.assertEqual(admission.problems(web(plants=4), TL), ['plants 4<5'])
+        self.assertEqual(admission.problems(web(links=14), TL), ['links 14<15'])
+
+    def test_an_official_checklist_lowers_the_floors(self):
+        self.assertEqual(admission.problems(web(species=8, plants=3, links=10, notes='Species from the official NPS checklist.'), TL), [])
+        self.assertTrue(admission.problems(web(species=8, plants=3, links=10), TL))
+
+    def test_the_family_cap_is_60_percent_and_60_passes(self):
+        self.assertEqual(admission.problems(web(species=24, links=20, fam=12), TL), [])
+        self.assertEqual(admission.problems(web(species=24, links=20, fam=13), TL), ['family-level links 65%>60%'])
+
+    def test_resource_links_are_not_feeding_links_and_need_no_record(self):
+        self.assertEqual(admission.counts(web(), TL)[2], 15)
+
+    def test_a_link_with_no_record_is_a_problem(self):
+        w = web(species=16); del w['ev']['n0>n1']; self.assertEqual(admission.problems(w, TL), ['1 links without evidence'])
+
+
+if __name__ == '__main__': unittest.main()
