@@ -8,13 +8,18 @@ import places as P, creation_ledger as cl, contracts
 import rows_test as RT
 
 
-def nodes(n=10, sp=None):
+def nodes(n=14, sp=None):
     sp = sp or ['ss%02d-x' % i for i in range(10)]
     return [{'id': 'n%d' % i, 'sp': sp[i % len(sp)]} for i in range(n)]
 
 
+LINKS = [['n%d' % i, 'n%d' % (i + 1)] for i in range(13)] + [['n0', 'n13'], ['n1', 'n13'], ['n2', 'n13']]   # 16 feeding links
+
+
 def place(pid='newpark', **kw):
-    p = {'id': pid, 'name': 'New Park', 'short': 'New Park', 'lat': 40.0, 'lon': -100.0, 'kind': 'Forest', 'imgwiki': 'New Park', 'nodes': nodes(), 'raw': [['n%d' % i, 'n0'] for i in range(1, 10)]}
+    """a place that meets DATA-RULES P7: 14 nodes (ss00 to ss04 are plants, so 9 nodes are producers), 16 links, each with a record that is not family-level"""
+    p = {'id': pid, 'name': 'New Park', 'short': 'New Park', 'lat': 40.0, 'lon': -100.0, 'kind': 'Forest', 'imgwiki': 'New Park', 'nodes': nodes(), 'raw': [list(r) for r in LINKS],
+         'ev': {'%s>%s' % (a, b): ['gs'] for a, b in LINKS}}
     p.update(kw); return p
 
 
@@ -31,6 +36,7 @@ def gather_ok(pl=None, committed=None):
 class Base(unittest.TestCase):
     def setUp(self):
         self.d = tempfile.mkdtemp(); RT.build(self.d)
+        for i in range(5): RT.w(self.d, 'data/species/rows/ss/ss%02d-x.json' % i, RT.row('ss%02d-x' % i, 'Species %d' % i, 'Species page %d' % i, latin='Specius n%d' % i, tl=1), indent=1)   # five plants
         RT.w(self.d, 'data/places/p1.json', {'id': 'p1', 'name': 'Park One', 'short': 'Park One', 'lat': 41.0, 'lon': -90.0, 'kind': 'Forest', 'imgwiki': 'Park One Image',
                                             'nodes': [{'id': 'n%d' % i, 'sp': 'ss%02d-x' % i} for i in range(10)], 'raw': [['n%d' % i, 'n0'] for i in range(1, 10)]}, indent=1)
         self.pl = P.Places(self.d); self.ledger = cl.Ledger('place', self.d)
@@ -160,6 +166,44 @@ class RealData(unittest.TestCase):
         pl = P.Places(ROOT)
         bad = {i: pl.check_place(p) for i, p in pl.places.items() if pl.check_place(p)}; self.assertEqual(bad, {})
         self.assertEqual(sum(1 for v in pl.by_article.values() if len(v) > 1) <= 1, True)
+
+
+class Admission(Base):
+    """DATA-RULES P7: a place is added only when it meets the floors, the family-level cap and has a record behind every link; an update never adds a problem."""
+    CAND = {'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park'}
+
+    def refused(self, pl):
+        r = self.pl.ensure(self.CAND, gather_ok(pl), self.ledger)
+        self.assertEqual((r['status'], r['reason']), ('refused', 'admission'), r)
+        self.assertFalse(self.exists('data/places/newpark.json')); self.assertEqual(cl.Ledger('place', self.d).get('New Park')['reason'], 'admission')
+        return r
+
+    def test_too_few_links_species_or_plants_is_refused_and_recorded(self):
+        r = self.refused(place(raw=[list(x) for x in LINKS[:5]], ev={'%s>%s' % (a, b): ['gs'] for a, b in LINKS[:5]}))
+        self.assertTrue(any(e.startswith('links 5<15') for e in r['errors']), r['errors'])
+        r = self.refused(place(nodes=[dict(n, sp='ss05-x') for n in nodes()]))
+        self.assertTrue(any(e.startswith('plants 0<5') for e in r['errors']), r['errors'])
+
+    def test_a_place_mostly_on_family_level_records_is_refused(self):
+        ev = {'%s>%s' % (a, b): ['gf' if i < 11 else 'gs'] for i, (a, b) in enumerate(LINKS)}   # 11 of 16 = 69%
+        self.assertTrue(any('family-level' in e for e in self.refused(place(ev=ev))['errors']))
+        ev = {'%s>%s' % (a, b): ['gf' if i < 9 else 'gs'] for i, (a, b) in enumerate(LINKS)}   # 9 of 16 = 56%
+        self.assertEqual(self.pl.ensure(self.CAND, gather_ok(place(ev=ev)), self.ledger, dry=True)['status'], 'added')
+
+    def test_a_link_with_no_record_is_refused(self):
+        self.assertTrue(any('without evidence' in e for e in self.refused(place(ev={}))['errors']))
+
+    def test_a_place_that_already_falls_short_may_be_edited_but_not_made_worse(self):
+        self.assertEqual(self.pl.update('p1', {'blurb': 'x'})['status'], 'updated')   # p1 has 10 species, 9 links and no records: held, not blocked
+        r = self.pl.update('p1', {'raw': [['n1', 'n0']]}); self.assertEqual((r['status'], r['reason']), ('refused', 'admission'))
+        self.assertEqual(json.load(open(self.pl.path('p1')))['raw'][0], ['n1', 'n0']); self.assertEqual(len(json.load(open(self.pl.path('p1')))['raw']), 9)
+        ev = {'n%d>n0' % i: ['gs'] for i in range(1, 10)}
+        self.assertEqual(self.pl.update('p1', {'ev': ev})['status'], 'updated')   # fixing one of its problems is fine
+
+    def test_an_update_that_breaks_a_good_place_is_refused(self):
+        RT.w(self.d, 'data/places/p3.json', place('p3', imgwiki='Third Article')); self.pl = P.Places(self.d)
+        self.assertEqual(self.pl.admission(self.pl.places['p3']), [])
+        r = self.pl.update('p3', {'ev': {}}); self.assertEqual((r['status'], r['reason']), ('refused', 'admission'))
 
 
 if __name__ == '__main__':
