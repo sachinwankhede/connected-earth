@@ -53,6 +53,19 @@ def join(eco, tab, root=None):
     return eco
 
 
+def set_entries(root, entries):
+    """The one door for changing existing table entries: {(prey sid, consumer sid): entry} replaces those entries (the pair must already be in the table). Returns how many were written."""
+    by = collections.defaultdict(dict); t = table(root)
+    for (a, b), e in entries.items():
+        if (a, b) not in t: raise KeyError('%s>%s is not in the table' % (a, b))
+        by[b][a] = e
+    for b, prey in by.items():
+        p = path_of(b, root); o = json.load(open(p)); o['prey'].update(prey); o['prey'] = dict(sorted(o['prey'].items()))
+        json.dump(o, open(p, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    _cache.pop(dir_of(root), None)
+    return sum(len(v) for v in by.values())
+
+
 def place_files(root):
     d = os.path.join(root, 'data', 'places')
     return [os.path.join(d, f) for f in sorted(os.listdir(d)) if f.endswith('.json') and f not in ('links.json', 'order.json', 'species.json', 'bounds.json')]
