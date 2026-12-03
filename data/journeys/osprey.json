@@ -3,14 +3,18 @@
  "id": "osprey",
  "type": "species",
  "title": "Osprey",
- "text": "Ospreys that nest on Yellowstone's rivers and lakes fly south each autumn, and many winter on rivers in South America, including the Amazon basin. The same birds depend on fish in both places.",
+ "text": "Ospreys that nest on Yellowstone's rivers and lakes, or around the Chesapeake Bay, fly south each autumn, and many winter on rivers in South America, including the Amazon basin. They return in spring. The same birds depend on fish in every one of these places.",
  "imgwiki": "Osprey",
- "when": "Leaves Yellowstone in late summer and autumn and returns in spring.",
+ "when": "Leave their nesting waters in late summer and autumn and return in spring.",
  "matters": "Ospreys eat almost only fish, so they need clean, fish-rich water at both ends of the trip. Harm to either end hurts the same birds.",
  "sources": [
   {
    "t": "Wikipedia: Osprey",
    "u": "https://en.wikipedia.org/wiki/Osprey"
+  },
+  {
+   "t": "Wikipedia: Chesapeake Bay",
+   "u": "https://en.wikipedia.org/wiki/Chesapeake_Bay"
   }
  ],
  "go": "Fly the route",
@@ -21,6 +25,10 @@
    "node": "osprey"
   },
   {
+   "eco": "chesapeake",
+   "node": "osprey"
+  },
+  {
    "eco": "amazon",
    "node": "osprey"
   }
@@ -28,8 +36,15 @@
  "legs": [
   {
    "a": 0,
-   "b": 1,
-   "dir": "both"
+   "b": 2,
+   "dir": "both",
+   "when": "Leaves Yellowstone in late summer and autumn and returns in spring."
+  },
+  {
+   "a": 1,
+   "b": 2,
+   "dir": "both",
+   "when": "Leave the bay in autumn and return in spring."
   }
  ],
  "species": "pandion-haliaetus"
