@@ -1,0 +1,27 @@
+name: readonly-evidencesample
+# Read only (CLAUDE.md "Read-only workflows"; #1326). Re-asks GloBI about a sample of the stored evidence entries (data/diets) with jobs/evidencesample.py and reports, per stored code, whether GloBI has a record at species level, at genus level only, or none. It answers whether the `a` entries ("no GloBI record") mean "GloBI has nothing" or "nobody asked". It writes nothing: no commit, no pull request, no secret; the result is in the run summary.
+# Requests go through lib/fetch.py (host api.globalbioticinteractions.org is in lib/allowed_sources.json), one a second, at most 1,500 a run. The defaults ask about 200 `a` entries and 20 of each other code (about 900 requests, 20 to 30 minutes).
+on:
+  workflow_dispatch:
+    inputs:
+      n_a: { description: "How many `a` entries to ask about", default: "200" }
+      n_other: { description: "How many entries of each other code (g, gg, gf, ga) as a control", default: "20" }
+      seed: { description: "Sampling seed (a different seed gives a different sample)", default: "1" }
+permissions:
+  contents: read
+concurrency: readonly-evidencesample
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - name: Re-ask GloBI
+        env:
+          N_A: ${{ github.event.inputs.n_a || '200' }}
+          N_OTHER: ${{ github.event.inputs.n_other || '20' }}
+          SEED: ${{ github.event.inputs.seed || '1' }}
+        run: |
+          python3 jobs/evidencesample.py --n-a "$N_A" --n-other "$N_OTHER" --seed "$SEED" --out /tmp/result.json | tee /tmp/report.md
+          { echo '### GloBI re-ask of stored evidence entries'; echo; cat /tmp/report.md; } >> "$GITHUB_STEP_SUMMARY"
