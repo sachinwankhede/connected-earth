@@ -3,16 +3,6 @@
  "id": "osprey",
  "type": "species",
  "title": "Osprey",
- "ends": [
-  {
-   "eco": "yellowstone",
-   "node": "osprey"
-  },
-  {
-   "eco": "amazon",
-   "node": "osprey"
-  }
- ],
  "text": "Ospreys that nest on Yellowstone's rivers and lakes fly south each autumn, and many winter on rivers in South America, including the Amazon basin. The same birds depend on fish in both places.",
  "imgwiki": "Osprey",
  "when": "Leaves Yellowstone in late summer and autumn and returns in spring.",
@@ -24,5 +14,23 @@
   }
  ],
  "go": "Fly the route",
- "mark": "🦅"
+ "mark": "🦅",
+ "stops": [
+  {
+   "eco": "yellowstone",
+   "node": "osprey"
+  },
+  {
+   "eco": "amazon",
+   "node": "osprey"
+  }
+ ],
+ "legs": [
+  {
+   "a": 0,
+   "b": 1,
+   "dir": "both"
+  }
+ ],
+ "species": "pandion-haliaetus"
 }

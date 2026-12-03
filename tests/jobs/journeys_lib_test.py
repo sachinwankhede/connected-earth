@@ -149,6 +149,13 @@ class WriterTests(unittest.TestCase):
         self.assertEqual(self.w.add(pair)['status'], 'added')
         j = self.w.items['pair']; self.assertEqual((j['pos'], 'ends' in j, len(j['stops']), j['legs'][0]['dir']), (2, False, 2, 'both'))
 
+    def test_an_existing_id_with_capitals_can_be_updated_but_not_added(self):
+        d = self.draft(id='Osprey')
+        self.assertEqual(self.w.add(d)['status'], 'refused')
+        j = journeys._shape(species()); j['id'] = 'Osprey'; j['sources'] = SRC; j['pos'] = 0
+        self.w._write('Osprey', j)
+        self.assertEqual(self.w.update('Osprey', {'matters': 'x'})['status'], 'updated')
+
     def test_dry_writes_nothing(self):
         self.assertEqual(self.w.add(self.draft(), dry=True)['status'], 'added')
         self.assertFalse(os.path.exists(self.w.path('osprey')))

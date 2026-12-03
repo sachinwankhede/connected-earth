@@ -3,16 +3,6 @@
  "id": "greenturtleB",
  "type": "species",
  "title": "Green sea turtle (Caribbean)",
- "ends": [
-  {
-   "eco": "npbiscayne",
-   "node": "greenturtle"
-  },
-  {
-   "eco": "npvirginislands",
-   "node": "greenturtle"
-  }
- ],
  "text": "Green turtles tagged in Florida have been tracked to feeding grounds across the Caribbean, where seagrass beds such as those in the Virgin Islands support them.",
  "imgwiki": "Green sea turtle",
  "when": "Adults nest in summer and travel between feeding and nesting sites; hatchlings go to sea.",
@@ -24,5 +14,23 @@
   }
  ],
  "go": "Swim the route",
- "mark": "🐢"
+ "mark": "🐢",
+ "stops": [
+  {
+   "eco": "npbiscayne",
+   "node": "greenturtle"
+  },
+  {
+   "eco": "npvirginislands",
+   "node": "greenturtle"
+  }
+ ],
+ "legs": [
+  {
+   "a": 0,
+   "b": 1,
+   "dir": "both"
+  }
+ ],
+ "species": "chelonia-mydas"
 }

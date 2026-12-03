@@ -3,16 +3,6 @@
  "id": "caribouwest",
  "type": "species",
  "title": "Western Arctic caribou",
- "ends": [
-  {
-   "eco": "npkobukvalley",
-   "node": "caribou"
-  },
-  {
-   "eco": "npgatesarctic",
-   "node": "caribou"
-  }
- ],
  "text": "The Western Arctic caribou herd migrates across northern Alaska and passes through both Kobuk Valley and Gates of the Arctic. Its river crossings in autumn are a major event at Kobuk.",
  "imgwiki": "Caribou",
  "when": "Move north in spring to calve and south again before winter; river crossings at Kobuk peak in autumn.",
@@ -28,5 +18,23 @@
   }
  ],
  "go": "Follow the herd",
- "mark": "🦌"
+ "mark": "🦌",
+ "stops": [
+  {
+   "eco": "npkobukvalley",
+   "node": "caribou"
+  },
+  {
+   "eco": "npgatesarctic",
+   "node": "caribou"
+  }
+ ],
+ "legs": [
+  {
+   "a": 0,
+   "b": 1,
+   "dir": "both"
+  }
+ ],
+ "species": "rangifer-tarandus"
 }

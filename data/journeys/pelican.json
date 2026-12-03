@@ -3,16 +3,6 @@
  "id": "pelican",
  "type": "species",
  "title": "American white pelican",
- "ends": [
-  {
-   "eco": "mississippi",
-   "node": "pelican"
-  },
-  {
-   "eco": "gulf",
-   "node": "pelican"
-  }
- ],
  "text": "American white pelicans nest on lakes across interior North America and winter on the Gulf coast. Wikipedia also says they follow the Mississippi River north as far as St. Paul in winter.",
  "imgwiki": "American white pelican",
  "when": "Nest on inland lakes in spring and summer; spend the winter on the Gulf coast.",
@@ -24,5 +14,23 @@
   }
  ],
  "go": "Fly the route",
- "mark": "🐦"
+ "mark": "🐦",
+ "stops": [
+  {
+   "eco": "mississippi",
+   "node": "pelican"
+  },
+  {
+   "eco": "gulf",
+   "node": "pelican"
+  }
+ ],
+ "legs": [
+  {
+   "a": 0,
+   "b": 1,
+   "dir": "both"
+  }
+ ],
+ "species": "pelecanus-erythrorhynchos"
 }
