@@ -3,16 +3,6 @@
  "id": "chesosprey",
  "type": "species",
  "title": "Osprey (Chesapeake)",
- "ends": [
-  {
-   "eco": "chesapeake",
-   "node": "osprey"
-  },
-  {
-   "eco": "amazon",
-   "node": "osprey"
-  }
- ],
  "text": "Ospreys that breed around the Chesapeake Bay head south each autumn, and many winter in northern South America, including the Amazon basin. They return in spring to the same bay.",
  "imgwiki": "Osprey",
  "when": "Leave the bay in autumn and return in spring.",
@@ -28,5 +18,23 @@
   }
  ],
  "go": "Fly the route",
- "mark": "🦅"
+ "mark": "🦅",
+ "stops": [
+  {
+   "eco": "chesapeake",
+   "node": "osprey"
+  },
+  {
+   "eco": "amazon",
+   "node": "osprey"
+  }
+ ],
+ "legs": [
+  {
+   "a": 0,
+   "b": 1,
+   "dir": "both"
+  }
+ ],
+ "species": "pandion-haliaetus"
 }

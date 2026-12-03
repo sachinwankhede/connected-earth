@@ -3,16 +3,6 @@
  "id": "arcticfox",
  "type": "species",
  "title": "The Arctic fox that walked to Canada",
- "ends": [
-  {
-   "eco": "whsvalbard",
-   "node": "fox"
-  },
-  {
-   "eco": "arctic",
-   "node": "arcticfox"
-  }
- ],
  "text": "In 2019 a young female Arctic fox, fitted with a GPS tracker on Svalbard, walked to Greenland in 21 days and carried on to Ellesmere Island in Canada: about 3,500 km in 76 days. Foxes in Canada also travel from the Canadian archipelago to Greenland, and foxes in years with few lemmings are more likely to make trips over sea ice.",
  "imgwiki": "Arctic fox",
  "when": "The 2019 fox set out from Svalbard in March.",
@@ -28,5 +18,23 @@
   }
  ],
  "go": "Follow the fox",
- "mark": "🦊"
+ "mark": "🦊",
+ "stops": [
+  {
+   "eco": "whsvalbard",
+   "node": "fox"
+  },
+  {
+   "eco": "arctic",
+   "node": "arcticfox"
+  }
+ ],
+ "legs": [
+  {
+   "a": 0,
+   "b": 1,
+   "dir": "both"
+  }
+ ],
+ "species": "vulpes-lagopus"
 }

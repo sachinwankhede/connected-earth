@@ -3,16 +3,6 @@
  "id": "flamingo",
  "type": "species",
  "title": "Greater flamingo",
- "ends": [
-  {
-   "eco": "whcamargue",
-   "node": "flamingo"
-  },
-  {
-   "eco": "whdonana",
-   "node": "flamingo"
-  }
- ],
  "text": "Greater flamingos ringed in the Camargue are regularly seen in Doñana and other western Mediterranean wetlands. The birds move between them as water levels change.",
  "imgwiki": "Greater flamingo",
  "when": "Move between wetlands through the year as water levels rise and fall.",
@@ -32,5 +22,23 @@
   }
  ],
  "go": "Fly the route",
- "mark": "🦩"
+ "mark": "🦩",
+ "stops": [
+  {
+   "eco": "whcamargue",
+   "node": "flamingo"
+  },
+  {
+   "eco": "whdonana",
+   "node": "flamingo"
+  }
+ ],
+ "legs": [
+  {
+   "a": 0,
+   "b": 1,
+   "dir": "both"
+  }
+ ],
+ "species": "phoenicopterus-roseus"
 }

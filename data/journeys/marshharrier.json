@@ -3,16 +3,6 @@
  "id": "marshharrier",
  "type": "species",
  "title": "Western marsh harrier",
- "ends": [
-  {
-   "eco": "whhortobagy",
-   "node": "harrier"
-  },
-  {
-   "eco": "xsenegal",
-   "node": "harrier"
-  }
- ],
  "text": "Western marsh harriers breed across Europe, and most populations migrate. Many winter in the Sahel and the Nile basin, others in Arabia and the Indian subcontinent. Birds from wetlands like Hortobágy in Hungary may winter in the Sahel, where Djoudj in Senegal lies.",
  "imgwiki": "Western marsh harrier",
  "when": "Migratory birds spend winter in warmer regions and return to breed in Europe.",
@@ -24,5 +14,23 @@
   }
  ],
  "go": "Fly the route",
- "mark": "🦅"
+ "mark": "🦅",
+ "stops": [
+  {
+   "eco": "whhortobagy",
+   "node": "harrier"
+  },
+  {
+   "eco": "xsenegal",
+   "node": "harrier"
+  }
+ ],
+ "legs": [
+  {
+   "a": 0,
+   "b": 1,
+   "dir": "both"
+  }
+ ],
+ "species": "circus-aeruginosus"
 }

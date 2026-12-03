@@ -3,16 +3,6 @@
  "id": "sockeye",
  "type": "species",
  "title": "Pacific sockeye",
- "ends": [
-  {
-   "eco": "npkatmai",
-   "node": "sock"
-  },
-  {
-   "eco": "whkamchatka",
-   "node": "sockeye"
-  }
- ],
  "text": "Sockeye salmon from Alaska's Bristol Bay rivers and from Kamchatka share the North Pacific while at sea. Each run then returns to its own river and feeds bears, eagles and forests.",
  "imgwiki": "Sockeye salmon",
  "when": "Spend a few years at sea, then adults return to their home rivers in summer to spawn.",
@@ -28,5 +18,23 @@
   }
  ],
  "go": "Swim the route",
- "mark": "🐟"
+ "mark": "🐟",
+ "stops": [
+  {
+   "eco": "npkatmai",
+   "node": "sock"
+  },
+  {
+   "eco": "whkamchatka",
+   "node": "sockeye"
+  }
+ ],
+ "legs": [
+  {
+   "a": 0,
+   "b": 1,
+   "dir": "both"
+  }
+ ],
+ "species": "oncorhynchus-nerka"
 }

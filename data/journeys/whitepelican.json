@@ -3,16 +3,6 @@
  "id": "whitepelican",
  "type": "species",
  "title": "Great white pelican",
- "ends": [
-  {
-   "eco": "whdanube",
-   "node": "wpelican"
-  },
-  {
-   "eco": "xisrael",
-   "node": "pelican"
-  }
- ],
  "text": "More than half of Eurasia's great white pelicans breed in the Danube Delta. Many western birds probably stop over in Israel on their autumn migration, as at the Hula Valley. The full routes are only partly known.",
  "imgwiki": "Great white pelican",
  "when": "They reach the Danube in late March or early April and leave after breeding, between September and late November.",
@@ -24,5 +14,23 @@
   }
  ],
  "go": "Fly the route",
- "mark": "🐦"
+ "mark": "🐦",
+ "stops": [
+  {
+   "eco": "whdanube",
+   "node": "wpelican"
+  },
+  {
+   "eco": "xisrael",
+   "node": "pelican"
+  }
+ ],
+ "legs": [
+  {
+   "a": 0,
+   "b": 1,
+   "dir": "both"
+  }
+ ],
+ "species": "pelecanus-onocrotalus"
 }

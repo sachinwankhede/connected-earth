@@ -15,14 +15,17 @@
     "go": {"type": "string"},
     "mark": {"type": "string"},
     "imgwiki": {"type": "string"},
+    "species": {"type": "string", "pattern": "^[a-z0-9-]+$", "description": "species id of a species journey (#1080)"},
+    "stops": {"type": "array", "items": {"$ref": "#/$defs/end"}},
+    "legs": {"type": "array", "items": {"type": "object", "required": ["a", "b"], "properties": {"a": {"type": "integer", "minimum": 0}, "b": {"type": "integer", "minimum": 0}, "dir": {"enum": ["both", "ab"]}, "when": {"type": "string"}}}},
     "ends": {"type": "array", "items": {"$ref": "#/$defs/end"}},
     "from": {"$ref": "#/$defs/end"},
     "to": {"$ref": "#/$defs/end"},
     "sources": {"type": "array", "items": {"type": "object", "required": ["t", "u"], "additionalProperties": false, "properties": {"t": {"type": "string", "minLength": 1}, "u": {"type": "string", "pattern": "^https://"}}}}
   },
   "allOf": [
-    {"if": {"properties": {"type": {"const": "species"}}}, "then": {"required": ["ends"]}},
-    {"if": {"properties": {"type": {"const": "flow"}}}, "then": {"required": ["from", "to"]}}
+    {"if": {"properties": {"type": {"const": "species"}}}, "then": {"if": {"required": ["stops"]}, "then": {"required": ["legs"]}, "else": {"required": ["ends"]}}},
+    {"if": {"properties": {"type": {"const": "flow"}}}, "then": {"if": {"required": ["stops"]}, "then": {"required": ["legs"]}, "else": {"required": ["from", "to"]}}}
   ],
   "$defs": {"end": {"type": "object", "required": ["eco", "node"], "properties": {"eco": {"type": "string"}, "node": {"type": "string"}}}}
 }

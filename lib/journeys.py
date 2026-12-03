@@ -176,6 +176,7 @@ class Journeys:
         if 'stops' in changes and 'legs' not in changes: return _res('update', 'refused', jid, dry, reason='journey', errors=['change stops and legs together'])
         if new == self.items[jid]: return _res('update', 'unchanged', jid, dry)
         errs, over = self._problems(new, jid, skip=jid)
+        errs = [e for e in errs if not e.startswith('id must be lowercase')]   # an id that exists keeps its name (greenturtleA, greenturtleB); only a new id follows the rule
         if errs: return _res('update', 'refused', jid, dry, reason='journey', errors=errs)
         if not dry: self._write(jid, new)
         return _res('update', 'updated', jid, dry)

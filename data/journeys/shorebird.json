@@ -3,16 +3,6 @@
  "id": "shorebird",
  "type": "species",
  "title": "Ruddy turnstone",
- "ends": [
-  {
-   "eco": "arctic",
-   "node": "shorebird"
-  },
-  {
-   "eco": "reef",
-   "node": "shorebird"
-  }
- ],
  "text": "Shorebirds such as ruddy turnstones breed on Arctic tundra and winter on coasts as far south as Australia, including reef flats. Losing winter feeding grounds hurts the Arctic breeding population.",
  "imgwiki": "Ruddy turnstone",
  "when": "Breed on the Arctic tundra in summer, then travel south for the northern winter.",
@@ -28,5 +18,23 @@
   }
  ],
  "go": "Fly the route",
- "mark": "🐦"
+ "mark": "🐦",
+ "stops": [
+  {
+   "eco": "arctic",
+   "node": "shorebird"
+  },
+  {
+   "eco": "reef",
+   "node": "shorebird"
+  }
+ ],
+ "legs": [
+  {
+   "a": 0,
+   "b": 1,
+   "dir": "both"
+  }
+ ],
+ "species": "arenaria-interpres"
 }

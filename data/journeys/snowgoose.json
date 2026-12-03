@@ -3,16 +3,6 @@
  "id": "snowgoose",
  "type": "species",
  "title": "Snow goose",
- "ends": [
-  {
-   "eco": "arctic",
-   "node": "goose"
-  },
-  {
-   "eco": "xusde",
-   "node": "snowgoose"
-  }
- ],
  "text": "Snow geese nest north of the treeline. Greater snow geese fly the Atlantic Flyway to winter on the Atlantic coastal plain, around places like Delaware Bay. Spring flights can cover more than 3,000 miles back to the tundra.",
  "imgwiki": "Snow goose",
  "when": "They nest from late May to mid-August and spend more than half the year travelling between nesting and wintering areas.",
@@ -24,5 +14,23 @@
   }
  ],
  "go": "Fly the route",
- "mark": "🐦"
+ "mark": "🐦",
+ "stops": [
+  {
+   "eco": "arctic",
+   "node": "goose"
+  },
+  {
+   "eco": "xusde",
+   "node": "snowgoose"
+  }
+ ],
+ "legs": [
+  {
+   "a": 0,
+   "b": 1,
+   "dir": "both"
+  }
+ ],
+ "species": "anser-caerulescens"
 }

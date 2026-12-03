@@ -3,16 +3,6 @@
  "id": "prairiegulf",
  "type": "species",
  "title": "Prairie wetlands to the Gulf Coast",
- "ends": [
-  {
-   "eco": "usagassiznationalwildlif",
-   "node": "redwingedblack"
-  },
-  {
-   "eco": "usgulfislandsnationalsea",
-   "node": "redwingedblack"
-  }
- ],
  "text": "Red-winged blackbirds that breed in northern marshes like Agassiz in Minnesota move south for the winter, to the southern United States. Mallards and Canada geese make similar trips, wintering in the southern United States and northern Mexico. Not every bird goes: in mild climates some Canada geese now stay all year.",
  "imgwiki": "Red-winged blackbird",
  "when": "Northern birds go south for the winter and return north to breed.",
@@ -32,5 +22,23 @@
   }
  ],
  "go": "Fly the route",
- "mark": "🐦"
+ "mark": "🐦",
+ "stops": [
+  {
+   "eco": "usagassiznationalwildlif",
+   "node": "redwingedblack"
+  },
+  {
+   "eco": "usgulfislandsnationalsea",
+   "node": "redwingedblack"
+  }
+ ],
+ "legs": [
+  {
+   "a": 0,
+   "b": 1,
+   "dir": "both"
+  }
+ ],
+ "species": "agelaius-phoeniceus"
 }
