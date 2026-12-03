@@ -1,5 +1,5 @@
 name: data-gemini-stories
-# The ONE workflow for stories (#1218, #779; owner 1 Dec: "a single end to end workflow for stories", named data-gemini-stories). By hand and, since 2 Dec (owner: "schedule it for every 1 hr ... it is ok that we have some miss runs", CLAUDE.md rule 4, third exception), hourly at minute 19. From main only, never on pull_request.
+# The ONE workflow for stories (#1218, #779; owner 1 Dec: "a single end to end workflow for stories", named data-gemini-stories). By hand and, since 2 Dec (owner: "schedule it for every 1 hr ... it is ok that we have some miss runs", CLAUDE.md rule 4, third exception), hourly at minute 37 (moved from 19 on 3 Dec: no scheduled run had fired in 30 hours). From main only, never on pull_request.
 # A scheduled run has no inputs, so every input has a default below (25 places, 25 researched first, no retry of rejected drafts, batch yes). While a data/story-batch-* pull request is open a scheduled run stops at the guard and does nothing (a by-hand run still fails there); a scheduled batch needs at least 10 judge-passed stories, so the pull request is worth a spot check. A run that finds nothing to do, or that hits the quota, ends quietly: a missed hour is fine and nothing alerts.
 # It replaces data-story-run, data-story-batch, data-research (place research) and data-gemini-task, and the older data-gemini-stories (writer only), which this file takes over.
 # Jobs, in order: guard (inputs, and no story batch pull request open) -> research (only when `research` > 0: next:N places with no research, saved on the `research` branch) -> drafts (the writer, then the judge, both through
@@ -9,7 +9,7 @@ name: data-gemini-stories
 # A step that fails stops the run (drafts already saved stay on gemini-stories). The throttle: nothing starts while a data/story-batch-* pull request is open, so the owner's review pace is the speed limit.
 on:
   schedule:
-    - cron: '19 * * * *'
+    - cron: '37 * * * *'
   workflow_dispatch:
     inputs:
       n: { description: "Places to draft and judge, and stories in the batch (about 25: what one spot check covers; at most 50)", default: "25" }
