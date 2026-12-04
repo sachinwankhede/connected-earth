@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """evidence_report.py: how well the feeding links of every place are backed, by evidence level (read only; #1326, owner decision pending on rules 2 and 4).
 
-An evidence entry is [code, eater name, food name]: g = a GloBI record for exactly these species, gg = found at genus level, gf = family level, ga = added from a record, a = no GloBI record
+An evidence entry is [code, eater name, food name]: g = a GloBI record for exactly these species, gg = found at genus level, gf = family level, ga = added from a record, w = a Wikipedia sentence names the prey (#1342), a = no GloBI record
 (general ecology); a link with no entry has none (jobs/research.py). This report only counts: it changes no rule and writes nothing.
 Usage: python3 build/evidence_report.py [--weak gf,a] [--max 60] [--json]   (run from the repository root)
   --weak  the codes that count as weak (default gf,a: a family-level record, or no GloBI record; a link with no entry at all is always weak)   --max  the largest share of weak links a place may have, in percent (default 60)
@@ -11,7 +11,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 sys.path[:0] = [os.path.join(ROOT, 'lib'), HERE]
 import species, admission
 
-CODES = ('g', 'gg', 'ga', 'gf', 'a', 'none')
+CODES = ('g', 'gg', 'ga', 'w', 'gf', 'a', 'none')
 
 
 def classify(place):
@@ -32,7 +32,7 @@ def level(entry): return (entry or ['none'])[0] if (entry or ['none'])[0] in COD
 
 def names_mismatch(place, prey, eater, entry):
     """True when the entry names two species and they are not the two species of the link (an `a` entry names none)."""
-    if not entry or len(entry) < 3: return False
+    if not entry or len(entry) < 3 or entry[0] == 'w': return False   # a `w` entry names the article title and the matched name, not two GloBI species
     latin = {n['id']: n.get('latin') for n in place.get('nodes') or []}
     return (entry[1], entry[2]) != (latin.get(eater), latin.get(prey))
 
