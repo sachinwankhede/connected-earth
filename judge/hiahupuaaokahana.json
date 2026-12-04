@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Ahupuaʻa O Kahana State Park is located on the windward side of Oʻahu between Kaʻaʻawa and Punaluʻu in the state of Hawaii, stretching from the sea to the tip of Puʻu Pauao at 2670 feet. It is Hawaii's only public ahupuaʻa and features a tropical climate.",
+ "matters": "The park supports a wide variety of birds and fish, including endangered species such as the Hawaiian coot and Hawaiian gallinule. Its main purpose is to embrace and teach Hawaiian culture.",
+ "id": "hiahupuaaokahana",
+ "name": "Ahupuaʻa O Kahana State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2352,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2397,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2352
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T22:55:03+00:00"
+}

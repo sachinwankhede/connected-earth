@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the park's history, size, and the marine preserve, and the language is appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Old Kona Airport State Recreation Area is a park built on the site of an old landing strip just north of Kailua in Hawaii, USA. The facilities span 103.7 acres of the old airport. A marine preserve was created off shore in 1992.",
+ "matters": "A marine preserve was created off shore in 1992, featuring a day use boat mooring near Shark Rock.",
+ "id": "hioldkonaairport",
+ "name": "Old Kona Airport State Recreation Area",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3253,
+  "candidatesTokenCount": 57,
+  "totalTokenCount": 3310,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3253
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T22:57:57+00:00"
+}

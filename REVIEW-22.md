@@ -1,92 +1,92 @@
 # REVIEW-22.md
 
-## Hawn State Park (`mohawn`)
+## Callahan State Park (`macallahan`)
 
-**Story** (43 words): Hawn State Park is a forest located in Missouri, USA. The nearly 5,000 acres include three state-designated natural areas: Pickle Creek, LaMotte Sandstone Barrens, and Botkins Pine Woods. The first 1500 acres were willed to the state in 1952 by Helen Coffer Hawn.
+**Story** (33 words): Callahan State Park is a public recreation area covering 958 acres mostly in Framingham and Marlborough, Massachusetts. The park opened in 1970 and is home to a wide variety of trees and wildlife.
 
-**Why it matters** (25 words): The park includes three state-designated natural areas: Pickle Creek, LaMotte Sandstone Barrens, and Botkins Pine Woods. Orchid Valley is also considered part of the park.
+**Why it matters** (23 words): The Bay Circuit Trail crosses through the park, which has 7 miles of trails for hiking, mountain biking, cross-country skiing, and horseback riding.
 
-## Knob Noster State Park (`moknobnoster`)
+## Charles River Reservation (`macharlesriverrese`)
 
-**Story** (44 words): Pin Oak Slough Natural Area is a four-acre section of Knob Noster State Park in Missouri, United States. It is a wet-mesic forest and shrub swamp located in a former oxbow slough of Clearfork Creek. Water pools there during spring to form vernal pools.
+**Story** (43 words): Charles River Reservation is a 17-mile-long urban preserve and public recreation area located along the banks of the Charles River in Boston, Cambridge, Watertown, and Newton, Massachusetts. The reservation features the Charles River Dam, the Charles River Basin, and John F. Kennedy Park.
 
-**Why it matters** (25 words): The area shelters the rare pale green orchid. Trees growing in the natural area include pin oak, swamp white oak, bur oak, and silver maple.
+**Why it matters** (35 words): The Charles River Basin is a wildlife habitat for hundreds of animal and plant species that play a role in the ecology of the region. The middle basin forms a critical oasis for migrating birds.
 
-## Lake of The Ozarks State Park (`molakeoftheozarks`)
+## Cochituate State Park (`macochituate`)
 
-**Story** (33 words): Lake of The Ozarks State Park is a forest located in Missouri, USA. It is part of the system administered by the Division of State Parks of the Missouri Department of Natural Resources.
+**Story** (33 words): Cochituate State Park is a Massachusetts day-use state park located on Lake Cochituate in the town of Natick. The park encompasses three sections of Lake Cochituate called the North, Middle and South lakes.
 
-**Why it matters** (20 words): The park belongs to the state parks system of Missouri, which includes a total of 93 parks and historic sites.
+**Why it matters** (18 words): The park offers activities and amenities such as motor boating, sailing, canoeing, kayaking, windsurfing, fishing, picnicking, and swimming.
 
-## Lewis and Clark State Park (`molewisandclark`)
+## Connecticut River Greenway State Park (`maconnecticutriver`)
 
-**Story** (12 words): Lewis and Clark State Park is a forest located in Missouri, USA.
+**Story** (46 words): Connecticut River Greenway State Park consists of separate state land holdings along the Connecticut River in the Pioneer Valley of western Massachusetts. Most of the parcels were acquired over a period of 20 years beginning around 1986. The state park includes 12 miles of protected shoreline.
 
-**Why it matters** (27 words): In the U.S. state of Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+**Why it matters** (35 words): The state park includes critical wildlife and plant habitat and is intertwined with other protected land including farmland under state-held agricultural preservation restrictions, municipal and conservation land trust holdings, and state and national wildlife refuges.
 
-## Long Branch State Park (`molongbranch`)
+## Cutler Park Reservation (`macutlerparkreserv`)
 
-**Story** (53 words): Long Branch State Park occupies 1,828 acres adjacent to the Long Branch Reservoir in Macon County, Missouri. Created in 1983, the public recreation area consists of three units located some two miles west of Macon. The large public acreage surrounding the lake provides opportunities for viewing white-tailed deer, wild turkey, and migratory waterfowl.
+**Story** (38 words): Cutler Park Reservation is a state-owned nature preserve and public recreation area in Needham, Massachusetts. Covering 772 acres, the state park features the largest remaining freshwater marsh on the middle Charles River and over 100 species of birds.
 
-**Why it matters** (19 words): The park provides opportunities for viewing white-tailed deer, wild turkey, and migratory waterfowl in the U.S. state of Missouri.
+**Why it matters** (33 words): The park contains the largest remaining freshwater marsh on the middle Charles River and is part of a plan by the Town of Needham to connect 18 public areas by 35 proposed trails.
 
-## Morris State Park (`momorris`)
+## Hopkinton State Park (`mahopkinton`)
 
-**Story** (29 words): Morris State Park is a public recreation area consisting of 161 acres in Dunklin County, Missouri. It was donated to the state in 1999 by businessman Jim D. Morris.
+**Story** (39 words): Hopkinton State Park is a Massachusetts state park located in the towns of Hopkinton and Ashland. The park was created in 1947 after the Hopkinton Reservoir was removed from service as a water source for the Greater Boston area.
 
-**Why it matters** (19 words): The state park preserves a section of Crowley's Ridge, a unique geologic feature of southeast Missouri and northeast Arkansas.
+**Why it matters** (19 words): The park features a dam and spillway that were listed on the National Register of Historic Places in 1990.
 
-## Ozark Forest and Streams (`ozarks`)
+## Horseneck Beach State Reservation (`mahorseneckbeachst`)
 
-**Story** (54 words): The Ozark National Scenic Riverways covers 80,000 acres in the Ozarks of southern Missouri in the U.S. Created by an Act of Congress in 1964 and formally dedicated in 1971, the park protects the Current and Jacks Fork rivers. It is home to many caves, resident feral horses, and abundant animal and plant species.
+**Story** (28 words): Horseneck Beach State Reservation covers more than 800 acres on the Atlantic Ocean in Massachusetts. It features a peninsula with barrier beach, marshland, and a protected estuary habitat.
 
-**Why it matters** (34 words): The park protects the Current and Jacks Fork rivers and contains the United States' largest concentration of first magnitude springs in dolomite rock. It provides a protected habitat for abundant animal and plant species.
+**Why it matters** (14 words): The reservation includes Gooseberry Neck, which is a barrier island connected by a causeway.
 
-## Missouri Tallgrass Prairie (`prairie`)
+## J. A. Skinner State Park (`majaskinner`)
 
-**Story** (25 words): Missouri Tallgrass Prairie is located in Missouri, USA, at coordinates 37.5, -94.6. This grassland supports species such as bluestem, bison, deer, and the greater prairie-chicken.
+**Story** (46 words): Joseph Allen Skinner State Park is a public recreation area located in the Connecticut River Valley of western Massachusetts. The state park surrounds Mount Holyoke, the westernmost peak of the Mount Holyoke Range. At the summit stands the historic Prospect House hotel, which opened in 1851.
 
-**Why it matters** (25 words): The tallgrass prairie ecosystem is home to diverse species like milkweed, voles, and badgers. Very little of the original tallgrass prairie remains across North America.
+**Why it matters** (27 words): The park offers over 40 miles of trails, including an 11-mile stretch of the Metacomet-Monadnock Trail. It is managed by the Massachusetts Department of Conservation and Recreation.
 
-## Urban St. Louis (`stlurban`)
+## Medfield Charles River State Reservation (`mamedfieldcharlesr`)
 
-**Story** (58 words): Urban St. Louis is located in Missouri, USA, with coordinates 38.63, -90.25. It is home to Forest Park, a public park in western St. Louis covering 1,326 acres that opened in 1876. The park features meadows, trees, ponds, lakes, and freshwater streams, and has restored prairie and wetlands areas that attract a greater variety of birds and wildlife.
+**Story** (23 words): Medfield Charles River State Reservation is located in Massachusetts, USA. It is a place where species like the americanbeaver and coyote are found.
 
-**Why it matters** (32 words): The park's restored natural habitats reduce flooding and attract an increased variety of birds and wildlife. These habitats provide homes for many species, including urban coyotes, peregrine falcons, Cooper's hawks, and raccoons.
+**Why it matters** (18 words): It is home to recorded species within about 1.5 km of the park location, including plants and animals.
 
-## Agate Fossil Beds National Monument (`usagatefossilbedsnationa`)
+## Middlesex Fells Reservation (`mamiddlesexfellsre`)
 
-**Story** (35 words): Agate Fossil Beds National Monument is a U.S. National Monument near Harrison, Nebraska, featuring a valley of the Niobrara River. Authorized on June 5, 1965, and established on June 14, 1997, it preserves grass-covered plains.
+**Story** (33 words): Middlesex Fells Reservation is a state park covering more than 2,200 acres in Massachusetts, United States. Initiated in 1891, the public recreation area surrounds multiple reservoirs and features over 100 miles of trails.
 
-**Why it matters** (20 words): The site is best known for a large number of well-preserved Miocene fossils found on Carnegie Hill and University Hill.
+**Why it matters** (32 words): The park surrounds reservoirs that are part of the water supply system for the town of Winchester and metropolitan Boston's waterworks. Fells Connector Parkways connect the park to the Mystic River Reservation.
 
-## Assateague Island National Seashore (`usassateagueislandnation`)
+## Moore State Park (`mamoore`)
 
-**Story** (48 words): Assateague Island National Seashore is located on the East Coast along the Atlantic Ocean in Maryland and Virginia. It encompasses a 37-mile-long barrier island and 41,346 acres of land and water. The island is shaped by stormy seas and gentle winds along the coast of the Delmarva Peninsula.
+**Story** (36 words): Moore State Park is a 737-acre public recreation area located in the town of Paxton, Massachusetts, United States. Features of the state park include historical building foundations, a restored sawmill, Eames Pond, waterfalls and mill chutes.
 
-**Why it matters** (37 words): Assateague Island is the largest natural barrier island ecosystem in the Middle Atlantic states region that remains predominantly unaffected by human development. The park aims to preserve and protect unique coastal resources and the natural ecosystem conditions.
+**Why it matters** (33 words): In 2003, park staff working with the American Chestnut Foundation created a large plantation of experimentally bred chestnut trees as part of efforts to return blight-resistant American chestnut trees to the United States.
 
-## Bandelier National Monument (`usbandeliernationalmonum`)
+## Mount Greylock State Reservation (`mamountgreylocksta`)
 
-**Story** (34 words): Bandelier National Monument covers 33,677 acres in New Mexico, USA, near Los Alamos. The monument preserves the homes and territory of the Ancestral Puebloans and features deep canyons, mesas, and over 70% wilderness area.
+**Story** (42 words): Mount Greylock State Reservation is located in Massachusetts, USA. Created in 1898, it covers some 12,000 acres and includes Mount Greylock, the highest point in the state. Black bears and many other animals live in this public recreation and nature preservation area.
 
-**Why it matters** (22 words): The monument protects a diverse and scenic landscape with a wide range of life zones and wildlife habitats, including the Jemez Mountains.
+**Why it matters** (22 words): The park is Massachusetts' first public land created for forest preservation. It includes an 11.5-mile section of the Appalachian National Scenic Trail.
 
-## Bighorn Canyon National Recreation Area (`usbighorncanyonnationalr`)
+## Mississippi River Floodplain (`mississippi`)
 
-**Story** (42 words): Bighorn Canyon National Recreation Area spans 120,296.22 acres, straddling the border between Wyoming and Montana. Established on October 15, 1966, the area features Bighorn Lake, which extends 71 miles through Wyoming and Montana, with 55 miles lying within the national recreation area.
+**Story** (35 words): The Mississippi River Floodplain is located in the St. Louis region, across Missouri and Illinois. It features lakes and wetlands along the river corridor. Wildlife found here include the canvasback duck, white-tailed deer, and muskrat.
 
-**Why it matters** (31 words): Nearly one-quarter of the Pryor Mountains Wild Horse Range lies within the Bighorn Canyon National Recreation Area. About one third of the park unit is located on the Crow Indian Reservation.
+**Why it matters** (28 words): The area is an important element of the Mississippi Flyway, which is a bird migration route used by about 40% of all North American migrating waterfowl and shorebirds.
 
-## Canaveral National Seashore (`uscanaveralnationalseash`)
+## Bennett Spring State Park (`mobennettspring`)
 
-**Story** (41 words): Canaveral National Seashore is located on a barrier island between New Smyrna Beach and Titusville, Florida, in Volusia and Brevard Counties. Created on January 3, 1975, the park occupies 57,662 acres and features 24 miles of beaches, dunes, and mangrove wetlands.
+**Story** (41 words): Bennett Spring State Park is a public recreation area in Missouri, USA, located in Bennett Springs. Centered on a spring that flows into the Niangua River, the park offers trout fishing for rainbow and brown trout, camping, hiking trails, and canoeing.
 
-**Why it matters** (29 words): The park is home to more than 1,000 plant species and 310 bird species. It also represents the longest expanse of undeveloped land along the East Coast of Florida.
+**Why it matters** (23 words): The park is centered on a natural spring that averages 100 million gallons of daily flow and supplies water to a fish hatchery.
 
-## Cape Hatteras National Seashore (`uscapehatterasnationalse`)
+## Big Lake State Park (`mobiglake`)
 
-**Story** (42 words): Cape Hatteras National Seashore is the first national seashore, stretching over 70 miles of barrier islands from Bodie Island to Ocracoke Island in North Carolina. Congress authorized the park on August 17, 1937, and it was officially established on January 12, 1953.
+**Story** (33 words): Big Lake State Park is located in northwest Missouri, United States. Established in 1932, the 407-acre state park sits at the northern end of Big Lake, which is the state's largest oxbow lake.
 
-**Why it matters** (28 words): The islands provide a variety of habitats and serve as a valuable wintering area for migrating waterfowl. The beaches also provide nesting grounds for shorebirds and sea turtles.
+**Why it matters** (16 words): The public recreation area provides space for activities such as boating, camping, picnicking, fishing, and swimming.
 

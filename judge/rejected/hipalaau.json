@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The term \"phallic rock formation\" is inappropriate for a children-friendly nature atlas."
+ ],
+ "reason": "The text includes sexually explicit terminology that is unsuitable for a children's audience.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Palaau State Park is the sole state park on the Hawaiian island of Molokai, located in Hawaii, USA. It offers a panoramic view of the Kalaupapa settlement and its historical leper colony. Amenities include campsites, a picnic shelter, and a hiking trail leading to a distinctive phallic rock formation.",
+ "matters": "The forest park is a habitat for various recorded species, including the Koa tree and native Ohelo, as well as several bird and insect species.",
+ "id": "hipalaau",
+ "name": "Palaʻau State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2022,
+  "candidatesTokenCount": 64,
+  "totalTokenCount": 2086,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2022
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T22:58:13+00:00",
+ "rejected": "The term \"phallic rock formation\" is inappropriate for a children-friendly nature atlas."
+}

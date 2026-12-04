@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Tallulah Gorge State Park is a 2,689-acre state park located in Georgia, USA, along the county line between Rabun and Habersham Counties. The park surrounds Tallulah Gorge, a 1,000-foot deep gorge formed by the Tallulah River, featuring six waterfalls known as the Tallulah Falls.",
+ "matters": "The park surrounds Tallulah Gorge, which is formed by the action of the Tallulah River running along the floor of the gorge.",
+ "id": "gatallulahgorge",
+ "name": "Tallulah Gorge State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1730,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1775,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1730
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T22:53:58+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Blue Hills Reservation is a 7,000-acre state park located in Norfolk County, Massachusetts, United States. It sits approximately ten miles south of downtown Boston and features diverse ecology including marshes, swamps, and an Atlantic white cedar bog. Sailors named the area for the bluish hue of its mountains.",
+ "matters": "The reservation shelters endangered species in Massachusetts, such as the timber rattlesnake and copperhead snake. It also serves as one of the largest parcels of undeveloped conservation land within the Greater Boston metropolitan area.",
+ "id": "mabluehillsreserva",
+ "name": "Blue Hills Reservation",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2269,
+  "candidatesTokenCount": 117,
+  "totalTokenCount": 2386,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2269
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T22:48:17+00:00"
+}

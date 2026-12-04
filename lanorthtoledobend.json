@@ -1,0 +1,21 @@
+{
+ "story": "North Toledo Bend State Park is over 900 acres in size and located in Louisiana, USA, west of the town of Zwolle. It is one of two Louisiana State Parks located on the shores of Toledo Bend Reservoir.",
+ "matters": "Boating is especially popular on Toledo Bend, and guests often use a boat launch to fish in the nationally acclaimed reservoir.",
+ "id": "lanorthtoledobend",
+ "name": "North Toledo Bend State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1462,
+  "candidatesTokenCount": 80,
+  "totalTokenCount": 1542,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1462
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T22:44:14+00:00"
+}

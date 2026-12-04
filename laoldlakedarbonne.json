@@ -1,0 +1,21 @@
+{
+ "story": "Old Lake D'arbonne State Park is located in Louisiana, USA. Species found in the park include catbrier, easternpersimm, bayberry, trumpethoneysu, japanesehoneys, chittamwood, carolinachicka, gulffritillary, carpenterbee, whitetaileddee, americancrow, easternbluebir, carolinawren, and greenanole.",
+ "matters": "The park supports a variety of recorded species and interacts with the surrounding environment through soil, sunlight, rainfall, and decomposer communities.",
+ "id": "laoldlakedarbonne",
+ "name": "Old Lake D'arbonne State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1225,
+  "candidatesTokenCount": 117,
+  "totalTokenCount": 1342,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1225
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T22:44:32+00:00"
+}

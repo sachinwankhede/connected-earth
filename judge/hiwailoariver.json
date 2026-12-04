@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for a general audience, including children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Wailoa River State Recreation Area is a 131.9-acre park in Hilo on Hawaiȩi Island in Hawaii. It was developed as a buffer zone following the devastating 1960 tsunami. The park features the Wailoa River, which flows from Waiākea Pond to the Pacific Ocean.",
+ "matters": "The 131.9-acre park is administered by the Hawaiȩi Department of Land and Natural Resources and acts as a green belt and buffer zone to absorb future tsunamis.",
+ "id": "hiwailoariver",
+ "name": "Wailoa River State Recreation Area",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2746,
+  "candidatesTokenCount": 50,
+  "totalTokenCount": 2796,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2746
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T22:59:49+00:00"
+}

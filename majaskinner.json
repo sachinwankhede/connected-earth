@@ -1,0 +1,21 @@
+{
+ "story": "Joseph Allen Skinner State Park is a public recreation area located in the Connecticut River Valley of western Massachusetts. The state park surrounds Mount Holyoke, the westernmost peak of the Mount Holyoke Range. At the summit stands the historic Prospect House hotel, which opened in 1851.",
+ "matters": "The park offers over 40 miles of trails, including an 11-mile stretch of the Metacomet-Monadnock Trail. It is managed by the Massachusetts Department of Conservation and Recreation.",
+ "id": "majaskinner",
+ "name": "J. A. Skinner State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2709,
+  "candidatesTokenCount": 110,
+  "totalTokenCount": 2819,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2709
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T22:51:01+00:00"
+}

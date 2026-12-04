@@ -1,0 +1,21 @@
+{
+ "story": "South Toledo Bend State Park is a state park located in Louisiana, USA. The land was acquired in 1979 and spans 1,000 acres on the shores of Toledo Bend Reservoir. Visitors can hike the 1.5-mile Hippie Point Hiking Trail or watch wildlife in the area.",
+ "matters": "The park is a nesting ground for the bald eagle, which feeds on freshwater fish found in the reservoir.",
+ "id": "lasouthtoledobend",
+ "name": "South Toledo Bend State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1876,
+  "candidatesTokenCount": 102,
+  "totalTokenCount": 1978,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1876
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T22:45:44+00:00"
+}

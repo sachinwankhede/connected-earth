@@ -12,81 +12,81 @@
 
 **Why it matters** (26 words): The park is located adjacent to the Atchafalaya Basin and features an interpretive center providing information specific to the plants and animals found in the park.
 
-## Mississippi River Floodplain (`mississippi`)
+## New Lake D'arbonne State Park (`lanewlakedarbonne`)
 
-**Story** (35 words): The Mississippi River Floodplain is located in the St. Louis region, across Missouri and Illinois. It features lakes and wetlands along the river corridor. Wildlife found here include the canvasback duck, white-tailed deer, and muskrat.
+**Story** (32 words): New Lake D'arbonne State Park is located in Louisiana, USA. Species recorded near the location include americanholly, whiteoak, fragrantsumac, poisonivy, americanbeauty, yellowpassionf, tuftedtitmouse, carolinachicka, northerncardin, coypu, easterngraysqu, americancrow, pinewarbler, carolinawren, and raccoon.
 
-**Why it matters** (28 words): The area is an important element of the Mississippi Flyway, which is a bird migration route used by about 40% of all North American migrating waterfowl and shorebirds.
+**Why it matters** (16 words): The location supports a variety of species along with sunlight, rainfall, soil, and a decomposer community.
 
-## Bennett Spring State Park (`mobennettspring`)
+## North Toledo Bend State Park (`lanorthtoledobend`)
 
-**Story** (41 words): Bennett Spring State Park is a public recreation area in Missouri, USA, located in Bennett Springs. Centered on a spring that flows into the Niangua River, the park offers trout fishing for rainbow and brown trout, camping, hiking trails, and canoeing.
+**Story** (38 words): North Toledo Bend State Park is over 900 acres in size and located in Louisiana, USA, west of the town of Zwolle. It is one of two Louisiana State Parks located on the shores of Toledo Bend Reservoir.
 
-**Why it matters** (23 words): The park is centered on a natural spring that averages 100 million gallons of daily flow and supplies water to a fish hatchery.
+**Why it matters** (21 words): Boating is especially popular on Toledo Bend, and guests often use a boat launch to fish in the nationally acclaimed reservoir.
 
-## Big Lake State Park (`mobiglake`)
+## Old Lake D'arbonne State Park (`laoldlakedarbonne`)
 
-**Story** (33 words): Big Lake State Park is located in northwest Missouri, United States. Established in 1932, the 407-acre state park sits at the northern end of Big Lake, which is the state's largest oxbow lake.
+**Story** (31 words): Old Lake D'arbonne State Park is located in Louisiana, USA. Species found in the park include catbrier, easternpersimm, bayberry, trumpethoneysu, japanesehoneys, chittamwood, carolinachicka, gulffritillary, carpenterbee, whitetaileddee, americancrow, easternbluebir, carolinawren, and greenanole.
 
-**Why it matters** (16 words): The public recreation area provides space for activities such as boating, camping, picnicking, fishing, and swimming.
+**Why it matters** (21 words): The park supports a variety of recorded species and interacts with the surrounding environment through soil, sunlight, rainfall, and decomposer communities.
 
-## Big Sugar Creek State Park (`mobigsugarcreek`)
+## Palmetto Island State Park (`lapalmettoisland`)
 
-**Story** (39 words): Big Sugar Creek State Park is a public recreation area encompassing more than 2,000 acres in southwest Missouri, United States. Established in 1992, the park features a three-mile-long trail for hiking and includes the Elk River Breaks Natural Area.
+**Story** (48 words): Palmetto Island State Park is located in Louisiana, USA, south of Abbeville in Vermilion Parish. The state park covers 1,299 acres and is a recent addition to the Louisiana State Park system. It features an abundance of palmettos forming a dense understory in the coastal bottomland hardwood forest.
 
-**Why it matters** (23 words): The park matters because it was established to preserve part of the Elk River water system, which Big Sugar Creek is part of.
+**Why it matters** (22 words): The park provides interior lagoons that allow visitors to observe native animal and plant life, including a new population of Iris nelsonii.
 
-## Castlewood State Park (`mocastlewood`)
+## Saint Bernrd State Park District 1 (`lasaintbernrdstate`)
 
-**Story** (47 words): Castlewood State Park is a public recreation area and Missouri state park occupying 1,818 acres that straddles the Meramec River in St. Louis County, Missouri. Established in 1974, the park offers fishing, boating, and more than 26 miles of trails for hiking, mountain biking, and equestrian use.
+**Story** (22 words): Saint Bernrd State Park District 1 is located in Louisiana, USA. It features species such as poisonivy, perennialragwe, ashleafmaple, americanpokewe, and wateroak.
 
-**Why it matters** (23 words): The park acreage on the south side of the river is accessed from Lone Elk County Park and includes the World Bird Sanctuary.
+**Why it matters** (14 words): It supports a local network of plants and animals including the northerncardin and carolinachicka.
 
-## Cuivre River State Park (`mocuivreriver`)
+## Sam Houston Jones State Park (`lasamhoustonjoness`)
 
-**Story** (52 words): Cuivre River State Park covers more than 6,400 acres northeast of the city of Troy in the Lincoln Hills region of northeastern Missouri, United States. Its rugged landscapes range from native grasslands and savannas to limestone bluffs overlooking forested hills. The park began as a federal recreation demonstration area in the 1930s.
+**Story** (27 words): Sam Houston Jones State Park is in southwestern Louisiana near Lake Charles. It covers 1,087 acres of woodlands, lakes, and rivers where many bald cypress trees grow.
 
-**Why it matters** (32 words): It encompasses the Lincoln Hills Natural Area and two designated wild areas named Big Sugar Creek and Northwoods. The park offers an extensive system of hiking trails plus swimming and camping facilities.
+**Why it matters** (25 words): The site is located in the Central Migratory Flyway and hosts an abundance of wildlife, including deer, squirrels, bobcats, alligators, otters, and diverse bird life.
 
-## Current River State Park (`mocurrentriver`)
+## South Toledo Bend State Park (`lasouthtoledobend`)
 
-**Story** (38 words): Current River State Park is a public recreation area occupying 839 acres along the Current River in Shannon County, Missouri. The park consists of land and buildings originally developed as the Alton Club in the 1930s and 1940s.
+**Story** (45 words): South Toledo Bend State Park is a state park located in Louisiana, USA. The land was acquired in 1979 and spans 1,000 acres on the shores of Toledo Bend Reservoir. Visitors can hike the 1.5-mile Hippie Point Hiking Trail or watch wildlife in the area.
 
-**Why it matters** (18 words): Rustic buildings associated with the Alton Club were added to the National Register of Historic Places in 2005.
+**Why it matters** (19 words): The park is a nesting ground for the bald eagle, which feeds on freshwater fish found in the reservoir.
 
-## Edward "ted" and Pat Jones-confluence Point State Park (`moedwardtedandp`)
+## State Capitol Park (`lastatecapitol`)
 
-**Story** (15 words): Edward "ted" and Pat Jones-confluence Point State Park is a forest located in Missouri, USA.
+**Story** (22 words): State Capitol Park is located in Louisiana, USA. It is home to species such as white clover, virginian juniper, and southern dewberry.
 
-**Why it matters** (28 words): The park is in Missouri, USA, where state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+**Why it matters** (15 words): The park supports various living species recorded within about 1.5 km of the park location.
 
-## Elephant Rocks State Park (`moelephantrocks`)
+## Tickfaw State Park (`latickfaw`)
 
-**Story** (46 words): Elephant Rocks State Park is a geologic reserve in the Saint Francois Mountains in the U.S. state of Missouri. It features large granite boulders formed 1.4 billion years ago that resemble a train of pink circus elephants. The land was donated to the state in 1967.
+**Story** (27 words): Tickfaw State Park is located in Louisiana, United States, and opened in May 1999. It covers 1,200 acres and features four different ecosystems with trails and boardwalks.
 
-**Why it matters** (24 words): The park preserves a unique outcropping of Precambrian granite and includes an abandoned quarry. It is managed by the Missouri Department of Natural Resources.
+**Why it matters** (35 words): Tickfaw State Park is recognized as one of 110 sites on the Louisiana Natural Areas Registry for its outstanding natural characteristics. Its rich natural habitat provides a home for various birds, fish, reptiles and mammals.
 
-## Finger Lakes State Park (`mofingerlakes`)
+## Acushnet Cedar Swamp State Reservation (`maacushnetcedarswa`)
 
-**Story** (59 words): Finger Lakes State Park is an unusual public recreation area in Boone County near the city of Columbia, Missouri, because the site was reclaimed after having been strip mined for coal. It consists of 1,138 acres and is adjacent to the Rocky Fork Lakes Conservation Area. The park features many hills and gullies crossed by trails for off-road vehicles.
+**Story** (24 words): Acushnet Cedar Swamp State Reservation is located in Massachusetts, USA. It features species such as pitch pine, white oak, american holly, and orange balsam.
 
-**Why it matters** (31 words): The park is one of two state parks in Missouri used for off-road vehicles. Its history is connected to mining, and it demonstrates the conversion of strip-mined land to recreational use.
+**Why it matters** (18 words): Recorded species within the area include pitch pine, white oak, bittersweet, american holly, orange balsam, and cape gooseberry.
 
-## Grand Gulf State Park (`mograndgulf`)
+## Blackstone River and Canal Heritage State Park (`mablackstonerivera`)
 
-**Story** (11 words): Grand Gulf State Park is a forest located in Missouri, USA.
+**Story** (39 words): The Blackstone River and Canal Heritage State Park is located in Massachusetts, USA, and covers 1,000 acres. The state park recalls the role of canals in transporting goods and features trails used by the Nipmuc people of central Massachusetts.
 
-**Why it matters** (12 words): The park is part of the state parks system of Missouri, USA.
+**Why it matters** (29 words): The park is the midpoint of the Blackstone River Valley National Heritage Corridor of the National Park System, in the region where the industrial revolution was born in America.
 
-## Ha Ha Tonka State Park (`mohahatonka`)
+## Blue Hills Reservation (`mabluehillsreserva`)
 
-**Story** (28 words): Ha Ha Tonka State Park is located in Missouri, USA. It features the ruins of an early 20th-century stone mansion modeled after European castles of the 16th century.
+**Story** (48 words): Blue Hills Reservation is a 7,000-acre state park located in Norfolk County, Massachusetts, United States. It sits approximately ten miles south of downtown Boston and features diverse ecology including marshes, swamps, and an Atlantic white cedar bog. Sailors named the area for the bluish hue of its mountains.
 
-**Why it matters** (25 words): The park features caves, sinkholes, and bluffs overlooking the lake, serving as a prominent example of karst topography shaped by the dissolution of soluble bedrock.
+**Why it matters** (34 words): The reservation shelters endangered species in Massachusetts, such as the timber rattlesnake and copperhead snake. It also serves as one of the largest parcels of undeveloped conservation land within the Greater Boston metropolitan area.
 
-## Harry S Truman State Park (`moharrystruman`)
+## Boston Harbor Islands National and State Park (`mabostonharborisla`)
 
-**Story** (26 words): Harry S Truman State Park occupies 1,440 acres on a peninsula on Truman Lake in Missouri, USA. The park is a public recreation area near Warsaw.
+**Story** (48 words): Boston Harbor Islands National and State Park is situated among the islands of Boston Harbor, Massachusetts. Established on November 12, 1996, the park is made up of 34 islands and peninsulas. It contains an extensive array of habitats, including intertidal and subtidal zones, rocky beaches, and coastal bluffs.
 
-**Why it matters** (9 words): Truman Lake is an impoundment of the Osage River.
+**Why it matters** (33 words): Because of the park's abundance of healthy habitat for shorebirds, the park was designated a Massachusetts Important Bird Area. The park surveys bird species as indicators for the ecological health of the park.
 

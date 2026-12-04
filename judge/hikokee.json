@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Koke'e State Park includes 4,345 acres of mountainous terrain in Hawaii, United States. The park features native vegetation, native forest birds, and scenic cliffside views on a plateau.",
+ "matters": "The park provides a home for native forest birds and native vegetation within its mesic and wet forests.",
+ "id": "hikokee",
+ "name": "Koke'e State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3496,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3541,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3496
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T22:56:08+00:00"
+}

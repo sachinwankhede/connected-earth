@@ -1,0 +1,21 @@
+{
+ "story": "Medfield Charles River State Reservation is located in Massachusetts, USA. It is a place where species like the americanbeaver and coyote are found.",
+ "matters": "It is home to recorded species within about 1.5 km of the park location, including plants and animals.",
+ "id": "mamedfieldcharlesr",
+ "name": "Medfield Charles River State Reservation",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1470,
+  "candidatesTokenCount": 62,
+  "totalTokenCount": 1532,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1470
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T22:51:21+00:00"
+}

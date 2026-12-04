@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source document regarding the location, size, and facilities of the island.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Sand Island State Recreation Area is a small island located in Honolulu, Hawaii, USA. The land area of the island is 203.78 ha, lying at the entrance to Honolulu Harbor.",
+ "matters": "The island features lakes and wetlands and is home to a state recreation area alongside a U.S. Coast Guard base and industrial facilities.",
+ "id": "hisandisland",
+ "name": "Sand Island State Recreation Area",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2365,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 2413,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2365
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T22:58:45+00:00"
+}

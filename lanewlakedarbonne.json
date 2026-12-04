@@ -1,0 +1,21 @@
+{
+ "story": "New Lake D'arbonne State Park is located in Louisiana, USA. Species recorded near the location include americanholly, whiteoak, fragrantsumac, poisonivy, americanbeauty, yellowpassionf, tuftedtitmouse, carolinachicka, northerncardin, coypu, easterngraysqu, americancrow, pinewarbler, carolinawren, and raccoon.",
+ "matters": "The location supports a variety of species along with sunlight, rainfall, soil, and a decomposer community.",
+ "id": "lanewlakedarbonne",
+ "name": "New Lake D'arbonne State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1371,
+  "candidatesTokenCount": 113,
+  "totalTokenCount": 1484,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1371
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T22:43:55+00:00"
+}

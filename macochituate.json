@@ -1,0 +1,21 @@
+{
+ "story": "Cochituate State Park is a Massachusetts day-use state park located on Lake Cochituate in the town of Natick. The park encompasses three sections of Lake Cochituate called the North, Middle and South lakes.",
+ "matters": "The park offers activities and amenities such as motor boating, sailing, canoeing, kayaking, windsurfing, fishing, picnicking, and swimming.",
+ "id": "macochituate",
+ "name": "Cochituate State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1688,
+  "candidatesTokenCount": 85,
+  "totalTokenCount": 1773,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1688
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T22:49:35+00:00"
+}

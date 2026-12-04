@@ -1,0 +1,21 @@
+{
+ "story": "Acushnet Cedar Swamp State Reservation is located in Massachusetts, USA. It features species such as pitch pine, white oak, american holly, and orange balsam.",
+ "matters": "Recorded species within the area include pitch pine, white oak, bittersweet, american holly, orange balsam, and cape gooseberry.",
+ "id": "maacushnetcedarswa",
+ "name": "Acushnet Cedar Swamp State Reservation",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1168,
+  "candidatesTokenCount": 73,
+  "totalTokenCount": 1241,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1168
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T22:47:13+00:00"
+}

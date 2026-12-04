@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the species and interactions listed in the provided source data.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Wahiawa Freshwater State Recreation Area is a forest located in Hawaii, USA. It is home to many species such as the wild boar and the Japanese white-eye.",
+ "matters": "The park supports various interactions between species, such as the Gulf Fritillary eating wild passion fruit and being preyed on by the green anole.",
+ "id": "hiwahiawafreshwate",
+ "name": "Wahiawa Freshwater State Recreation Area",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1934,
+  "candidatesTokenCount": 39,
+  "totalTokenCount": 1973,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1934
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T22:59:18+00:00"
+}

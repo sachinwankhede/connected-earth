@@ -1,0 +1,21 @@
+{
+ "story": "Mount Greylock State Reservation is located in Massachusetts, USA. Created in 1898, it covers some 12,000 acres and includes Mount Greylock, the highest point in the state. Black bears and many other animals live in this public recreation and nature preservation area.",
+ "matters": "The park is Massachusetts' first public land created for forest preservation. It includes an 11.5-mile section of the Appalachian National Scenic Trail.",
+ "id": "mamountgreylocksta",
+ "name": "Mount Greylock State Reservation",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2011,
+  "candidatesTokenCount": 109,
+  "totalTokenCount": 2120,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2011
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T22:52:48+00:00"
+}

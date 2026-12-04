@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the location and the mythological properties of the pahapaha plant.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Polihale State Park is a remote wild beach on the western side of the Hawaiian island of Kauaʻi. It is the most western publicly accessible area in Hawaii. A sea lettuce called pahapaha grows in the waters near Polihale.",
+ "matters": "A wreath made from pahapaha from Polihale can fade and dry out, but when soaked in water, it will revive to its original freshness.",
+ "id": "hipolihale",
+ "name": "Polihale State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3191,
+  "candidatesTokenCount": 49,
+  "totalTokenCount": 3240,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3191
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T22:58:29+00:00"
+}

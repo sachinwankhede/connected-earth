@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The species names 'whitetaileddee', 'northerncardin', and 'carolinachicka' are truncated or misspelled versions of the actual species names listed in the source text."
+ ],
+ "reason": "The texts contain truncated and misspelled species names that do not match the scientific or common names provided in the source text.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Providence Canyon Outdoor Recreation Area is a forest located in Georgia, USA. It is home to many plants and animals, including the whiteoak, whitetaileddee, and raccoon.",
+ "matters": "This forest shelters various species like the northerncardin and carolinachicka, contributing to the local ecosystem in Georgia, USA.",
+ "id": "gaprovidencecanyon",
+ "name": "Providence Canyon Outdoor Recreation Area",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1357,
+  "candidatesTokenCount": 89,
+  "totalTokenCount": 1446,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1357
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T22:52:53+00:00",
+ "rejected": "The species names 'whitetaileddee', 'northerncardin', and 'carolinachicka' are truncated or misspelled versions of the actual species names listed in the source text."
+}

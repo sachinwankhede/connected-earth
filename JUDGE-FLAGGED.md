@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-147 passed, 40 flagged. Read only these; the judge flags or passes and never edits.
+167 passed, 45 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -401,4 +401,54 @@ Judge: The date provided in the STORY text contradicts the date explicitly menti
 Story: Fort Yargo State Park is an 1,816-acre U.S. state park located in Winder, Georgia, situated between Athens and Atlanta. The park features a 260-acre lake with a public beach and a log fort built in 1793.
 
 Why: The park hosts Camp Will-A-Way, an accessible camp designed for individuals with developmental disabilities, in partnership with Camp Twin Lakes.
+
+## Providence Canyon Outdoor Recreation Area (`gaprovidencecanyon`)
+
+Problems: The species names 'whitetaileddee', 'northerncardin', and 'carolinachicka' are truncated or misspelled versions of the actual species names listed in the source text.
+
+Judge: The texts contain truncated and misspelled species names that do not match the scientific or common names provided in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Providence Canyon Outdoor Recreation Area is a forest located in Georgia, USA. It is home to many plants and animals, including the whiteoak, whitetaileddee, and raccoon.
+
+Why: This forest shelters various species like the northerncardin and carolinachicka, contributing to the local ecosystem in Georgia, USA.
+
+## Standing Boy Creek State Park (`gastandingboycreek`)
+
+Problems: The source text lists the species as 'northerncardin', but the story uses 'northern cardinal'.
+
+Judge: The text contains a minor naming discrepancy compared to the provided source data. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Standing Boy Creek State Park is located in Georgia, USA, and features lakes and wetlands. It is home to various species including slendervervain, catbrier, and northern cardinal.
+
+Why: The park provides a habitat for multiple recorded species, contributing to the local ecosystem and biodiversity in Georgia.
+
+## Kaena Point State Park (`hikaenapoint`)
+
+Problems: Kaena Point State Park is a forest
+
+Judge: The source text identifies the location as a park, but it is a coastal area known for its dunes and rocky shoreline, not a forest. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Kaena Point State Park is a forest located in Hawaii, USA. It is home to plants such as yellowilima and bayhops.
+
+Why: It supports a variety of species including birds and insects found within the region.
+
+## Lydgate State Park (`hilydgate`)
+
+Problems: Lydgate State Park is a forest; the feral cat that preys on the House mouse and the Wild boar
+
+Judge: The source text identifies the park as a location but does not define it as a forest, and the description of predation is too graphic for a children's nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Lydgate State Park is a forest located in Hawaii, USA. It is home to species such as the Zebra Dove, the Gold dust day gecko, and the House mouse.
+
+Why: It supports various wildlife species within its ecosystem, including the feral cat that preys on the House mouse and the Wild boar.
+
+## Palaʻau State Park (`hipalaau`)
+
+Problems: The term "phallic rock formation" is inappropriate for a children-friendly nature atlas.
+
+Judge: The text includes sexually explicit terminology that is unsuitable for a children's audience. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Palaau State Park is the sole state park on the Hawaiian island of Molokai, located in Hawaii, USA. It offers a panoramic view of the Kalaupapa settlement and its historical leper colony. Amenities include campsites, a picnic shelter, and a hiking trail leading to a distinctive phallic rock formation.
+
+Why: The forest park is a habitat for various recorded species, including the Koa tree and native Ohelo, as well as several bird and insect species.
 

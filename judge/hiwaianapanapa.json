@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Waiʻanapanapa State Park is a 122-acre state park in Hana, on the island of Maui, in Hawaii. Its natural features include coastal mesic forests, seabird colonies, lava tubes, and anchialine pools.",
+ "matters": "The anchialine tide pools at the park turn red several times a year due to the arrival of shrimp species like Halocaridina rubra and Metabetaeus lohena.",
+ "id": "hiwaianapanapa",
+ "name": "Waiʻanapanapa State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2583,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2628,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2583
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T22:59:33+00:00"
+}

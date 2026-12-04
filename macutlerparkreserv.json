@@ -1,0 +1,21 @@
+{
+ "story": "Cutler Park Reservation is a state-owned nature preserve and public recreation area in Needham, Massachusetts. Covering 772 acres, the state park features the largest remaining freshwater marsh on the middle Charles River and over 100 species of birds.",
+ "matters": "The park contains the largest remaining freshwater marsh on the middle Charles River and is part of a plan by the Town of Needham to connect 18 public areas by 35 proposed trails.",
+ "id": "macutlerparkreserv",
+ "name": "Cutler Park Reservation",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2424,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 2530,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2424
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T22:50:10+00:00"
+}

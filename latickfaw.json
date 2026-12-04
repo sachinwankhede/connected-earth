@@ -1,0 +1,21 @@
+{
+ "story": "Tickfaw State Park is located in Louisiana, United States, and opened in May 1999. It covers 1,200 acres and features four different ecosystems with trails and boardwalks.",
+ "matters": "Tickfaw State Park is recognized as one of 110 sites on the Louisiana Natural Areas Registry for its outstanding natural characteristics. Its rich natural habitat provides a home for various birds, fish, reptiles and mammals.",
+ "id": "latickfaw",
+ "name": "Tickfaw State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1743,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 1840,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1743
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T22:46:55+00:00"
+}

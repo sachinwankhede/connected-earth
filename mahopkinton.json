@@ -1,0 +1,21 @@
+{
+ "story": "Hopkinton State Park is a Massachusetts state park located in the towns of Hopkinton and Ashland. The park was created in 1947 after the Hopkinton Reservoir was removed from service as a water source for the Greater Boston area.",
+ "matters": "The park features a dam and spillway that were listed on the National Register of Historic Places in 1990.",
+ "id": "mahopkinton",
+ "name": "Hopkinton State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2050,
+  "candidatesTokenCount": 92,
+  "totalTokenCount": 2142,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2050
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T22:50:28+00:00"
+}

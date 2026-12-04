@@ -1,0 +1,21 @@
+{
+ "story": "Moore State Park is a 737-acre public recreation area located in the town of Paxton, Massachusetts, United States. Features of the state park include historical building foundations, a restored sawmill, Eames Pond, waterfalls and mill chutes.",
+ "matters": "In 2003, park staff working with the American Chestnut Foundation created a large plantation of experimentally bred chestnut trees as part of efforts to return blight-resistant American chestnut trees to the United States.",
+ "id": "mamoore",
+ "name": "Moore State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1734,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 1840,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1734
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T22:51:59+00:00"
+}

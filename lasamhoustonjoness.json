@@ -1,0 +1,21 @@
+{
+ "story": "Sam Houston Jones State Park is in southwestern Louisiana near Lake Charles. It covers 1,087 acres of woodlands, lakes, and rivers where many bald cypress trees grow.",
+ "matters": "The site is located in the Central Migratory Flyway and hosts an abundance of wildlife, including deer, squirrels, bobcats, alligators, otters, and diverse bird life.",
+ "id": "lasamhoustonjoness",
+ "name": "Sam Houston Jones State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1884,
+  "candidatesTokenCount": 90,
+  "totalTokenCount": 1974,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1884
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T22:45:26+00:00"
+}

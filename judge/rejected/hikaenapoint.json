@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "Kaena Point State Park is a forest"
+ ],
+ "reason": "The source text identifies the location as a park, but it is a coastal area known for its dunes and rocky shoreline, not a forest.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Kaena Point State Park is a forest located in Hawaii, USA. It is home to plants such as yellowilima and bayhops.",
+ "matters": "It supports a variety of species including birds and insects found within the region.",
+ "id": "hikaenapoint",
+ "name": "Kaena Point State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1383,
+  "candidatesTokenCount": 67,
+  "totalTokenCount": 1450,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1383
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T22:55:36+00:00",
+ "rejected": "Kaena Point State Park is a forest"
+}
