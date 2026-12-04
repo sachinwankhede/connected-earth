@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The species names 'whitetaileddee' and 'redfox' are misspelled and do not match the standard English names provided in the source list."
+ ],
+ "reason": "The text contains typos in the species names that make them look unprofessional and incorrect for a nature atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Auburn Heights is a forest located in Delaware, USA. It is home to various species such as the whitetaileddee and the redfox.",
+ "matters": "The park hosts a variety of plants and animals, supporting a local community of species.",
+ "id": "deauburnheights",
+ "name": "Auburn Heights",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1619,
+  "candidatesTokenCount": 79,
+  "totalTokenCount": 1698,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1619
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T02:15:44+00:00",
+ "rejected": "The species names 'whitetaileddee' and 'redfox' are misspelled and do not match the standard English names provided in the source list."
+}

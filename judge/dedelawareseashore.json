@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Delaware Seashore State Park covers 2,722 acres in Delaware, United States, near Dewey Beach. Created in 1965, it is bounded by the Atlantic Ocean, Rehoboth Bay, and Indian River Bay. It features a nature trail on Burton's Island offering views of salt marshes.",
+ "matters": "The park provides a habitat for various plants and animals, including loblolly pine, american holly, and white-tailed deer. Its salt marshes and bay islands form a coastal ecosystem connected to the Atlantic Ocean and inland bays.",
+ "id": "dedelawareseashore",
+ "name": "Delaware Seashore State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1917,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1962,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1917
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T02:16:52+00:00"
+}

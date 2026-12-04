@@ -1,92 +1,92 @@
 # REVIEW-19.md
 
-## Harry S Truman State Park (`moharrystruman`)
+## Crawford State Park (`kscrawfordstatepar`)
 
-**Story** (26 words): Harry S Truman State Park occupies 1,440 acres on a peninsula on Truman Lake in Missouri, USA. The park is a public recreation area near Warsaw.
+**Story** (39 words): Crawford State Park is located in Kansas, United States. The 500-acre park resides on a 150-acre lake built by the Civilian Conservation Corps in the 1930s. Located on the edge of the Ozarks, the park features numerous redbud trees.
 
-**Why it matters** (9 words): Truman Lake is an impoundment of the Osage River.
+**Why it matters** (27 words): Crawford State Park is known as a fishing destination for channel catfish, crappie, and striped bass. An interpretive trail connects the park with the Farlington Fish Hatchery.
 
-## Hawn State Park (`mohawn`)
+## El Dorado State Park (`kseldorado`)
 
-**Story** (43 words): Hawn State Park is a forest located in Missouri, USA. The nearly 5,000 acres include three state-designated natural areas: Pickle Creek, LaMotte Sandstone Barrens, and Botkins Pine Woods. The first 1500 acres were willed to the state in 1952 by Helen Coffer Hawn.
+**Story** (39 words): El Dorado State Park is located in Butler County, Kansas, United States, just north of El Dorado. The park sits in the scenic Flint Hills along the eastern and western shores of El Dorado Reservoir and contains 1,100 campsites.
 
-**Why it matters** (25 words): The park includes three state-designated natural areas: Pickle Creek, LaMotte Sandstone Barrens, and Botkins Pine Woods. Orchid Valley is also considered part of the park.
+**Why it matters** (20 words): Crappie, largemouth bass, walleye, channel catfish, and flathead fishing are good in the area, offering visitors a range of choices.
 
-## Knob Noster State Park (`moknobnoster`)
+## Elk City State Park (`kselkcity`)
 
-**Story** (44 words): Pin Oak Slough Natural Area is a four-acre section of Knob Noster State Park in Missouri, United States. It is a wet-mesic forest and shrub swamp located in a former oxbow slough of Clearfork Creek. Water pools there during spring to form vernal pools.
+**Story** (48 words): Elk City State Park is located in Montgomery County, Kansas, United States, west of Independence. The 857-acre park is adjacent to the Elk City Reservoir and the Elk City Wildlife Area. Visitors can hike trails such as the Green Thumb Nature Trail and the Table Mound Hiking Trail.
 
-**Why it matters** (25 words): The area shelters the rare pale green orchid. Trees growing in the natural area include pin oak, swamp white oak, bur oak, and silver maple.
+**Why it matters** (30 words): The park is adjacent to the 4,500-acre Elk City Reservoir and the 12,000-acre Elk City Wildlife Area. The wildlife area offers a chance to view white-tailed deer and other animals.
 
-## Lake of The Ozarks State Park (`molakeoftheozarks`)
+## Fall River State Park (`ksfallriver`)
 
-**Story** (33 words): Lake of The Ozarks State Park is a forest located in Missouri, USA. It is part of the system administered by the Division of State Parks of the Missouri Department of Natural Resources.
+**Story** (39 words): Fall River State Park is an 1,107-acre public recreation area located in Greenwood County, Kansas, United States, southwest of the city of Toronto. Near the Flint Hills, the park features six hiking trails and the 2,450-acre Fall River Lake.
 
-**Why it matters** (20 words): The park belongs to the state parks system of Missouri, which includes a total of 93 parks and historic sites.
+**Why it matters** (16 words): The park provides a public area for activities such as camping, picnicking, swimming, boating, and waterskiing.
 
-## Lewis and Clark State Park (`molewisandclark`)
+## Glen Elder State Park (`ksglenelder`)
 
-**Story** (12 words): Lewis and Clark State Park is a forest located in Missouri, USA.
+**Story** (55 words): Glen Elder State Park is located on the north shore of Waconda Lake in north-central Kansas in the Smoky Hills region of the Great Plains. The park sits on the reservoir, which was formed after the construction of Glen Elder Dam. It features a visitor center, hiking trails, swimming beaches, and the Waconda Heritage Village.
 
-**Why it matters** (27 words): In the U.S. state of Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+**Why it matters** (29 words): The reservoir and surrounding land provide habitats for fish species like walleye and channel catfish, game animals such as deer and turkeys, and visiting bald eagles and golden eagles.
 
-## Long Branch State Park (`molongbranch`)
+## Kanopolis State Park (`kskanopolis`)
 
-**Story** (53 words): Long Branch State Park occupies 1,828 acres adjacent to the Long Branch Reservoir in Macon County, Missouri. Created in 1983, the public recreation area consists of three units located some two miles west of Macon. The large public acreage surrounding the lake provides opportunities for viewing white-tailed deer, wild turkey, and migratory waterfowl.
+**Story** (36 words): Kanopolis State Park is located in the Smoky Hills region of the U.S. state of Kansas. Established in 1958, the park contains a reservoir, desert plants such as yucca, a prairie dog town, and sandstone canyons.
 
-**Why it matters** (19 words): The park provides opportunities for viewing white-tailed deer, wild turkey, and migratory waterfowl in the U.S. state of Missouri.
+**Why it matters** (27 words): The park includes a wildlife area of rolling hills, bluffs and woods. Game includes pheasant, quail, prairie chickens, deer, beaver, wild turkey, squirrels, rabbits, coyotes and waterfowl.
 
-## Morris State Park (`momorris`)
+## Kaw River State Park (`kskawriver`)
 
-**Story** (29 words): Morris State Park is a public recreation area consisting of 161 acres in Dunklin County, Missouri. It was donated to the state in 1999 by businessman Jim D. Morris.
+**Story** (31 words): Kaw River State Park is a state park in Topeka, Kansas, USA, covering 76 acres. The property was donated to the state in 2005 and officially opened on September 4, 2010.
 
-**Why it matters** (19 words): The state park preserves a section of Crowley's Ridge, a unique geologic feature of southeast Missouri and northeast Arkansas.
+**Why it matters** (21 words): The park is the only urban type state park in Kansas and lies adjacent to the Kansas River and MacLennan Park.
 
-## Ozark Forest and Streams (`ozarks`)
+## Meade State Park (`ksmeade`)
 
-**Story** (54 words): The Ozark National Scenic Riverways covers 80,000 acres in the Ozarks of southern Missouri in the U.S. Created by an Act of Congress in 1964 and formally dedicated in 1971, the park protects the Current and Jacks Fork rivers. It is home to many caves, resident feral horses, and abundant animal and plant species.
+**Story** (44 words): Meade State Park is a state park located southwest of the city of Meade in Meade County, Kansas, United States. The park features an 80-acre lake that contains bluegill, channel cat, and largemouth bass, alongside a 440-acre campsite and wildlife area with hiking trails.
 
-**Why it matters** (34 words): The park protects the Current and Jacks Fork rivers and contains the United States' largest concentration of first magnitude springs in dolomite rock. It provides a protected habitat for abundant animal and plant species.
+**Why it matters** (24 words): The lake allows year-round fishing, and the wildlife area provides a habitat for various recorded species including the mourning dove, deermouse, and American robin.
 
-## Missouri Tallgrass Prairie (`prairie`)
+## Perry State Park (`ksperry`)
 
-**Story** (25 words): Missouri Tallgrass Prairie is located in Missouri, USA, at coordinates 37.5, -94.6. This grassland supports species such as bluestem, bison, deer, and the greater prairie-chicken.
+**Story** (35 words): Perry State Park is a state park located in Jefferson County, near Ozawkie, Kansas, United States. Authorized by the state legislature in 1967, it features camping, a beach, hiking, and a fishing and boating area.
 
-**Why it matters** (25 words): The tallgrass prairie ecosystem is home to diverse species like milkweed, voles, and badgers. Very little of the original tallgrass prairie remains across North America.
+**Why it matters** (32 words): The park is located 20 miles northeast of Topeka and was brought to fruition in 1968 through an agreement between the Kansas Parks and Resources and the U.S. Army Corps of Engineers.
 
-## Urban St. Louis (`stlurban`)
+## Pomona State Park (`kspomona`)
 
-**Story** (58 words): Urban St. Louis is located in Missouri, USA, with coordinates 38.63, -90.25. It is home to Forest Park, a public park in western St. Louis covering 1,326 acres that opened in 1876. The park features meadows, trees, ponds, lakes, and freshwater streams, and has restored prairie and wetlands areas that attract a greater variety of birds and wildlife.
+**Story** (36 words): Pomona State Park is located on the south shore of Pomona Lake in Osage County, Kansas, United States. Previously called Vassar State Park, it offers facilities for swimming, hiking, and picnicking across a dozen different campgrounds.
 
-**Why it matters** (32 words): The park's restored natural habitats reduce flooding and attract an increased variety of birds and wildlife. These habitats provide homes for many species, including urban coyotes, peregrine falcons, Cooper's hawks, and raccoons.
+**Why it matters** (14 words): The Flint Hills Trail, a 91-mile-long hiking and bicycling trail, passes near the park.
 
-## Agate Fossil Beds National Monument (`usagatefossilbedsnationa`)
+## Prairie Dog State Park (`ksprairiedog`)
 
-**Story** (35 words): Agate Fossil Beds National Monument is a U.S. National Monument near Harrison, Nebraska, featuring a valley of the Niobrara River. Authorized on June 5, 1965, and established on June 14, 1997, it preserves grass-covered plains.
+**Story** (31 words): Prairie Dog State Park is located in Kansas, United States. Established in 1967, the 1,100-acre park holds a thriving colony of about 300 prairie dogs that were introduced in the 1980s.
 
-**Why it matters** (20 words): The site is best known for a large number of well-preserved Miocene fossils found on Carnegie Hill and University Hill.
+**Why it matters** (28 words): The park is named after the creek that feeds into the Keith Sebelius Reservoir and features historical structures including an 1890s adobe house and an 1886 school house.
 
-## Assateague Island National Seashore (`usassateagueislandnation`)
+## Scott State Park (`ksscott`)
 
-**Story** (48 words): Assateague Island National Seashore is located on the East Coast along the Atlantic Ocean in Maryland and Virginia. It encompasses a 37-mile-long barrier island and 41,346 acres of land and water. The island is shaped by stormy seas and gentle winds along the coast of the Delmarva Peninsula.
+**Story** (37 words): Lake Scott State Park is a 1,020-acre Kansas state park in Scott County, United States, established in 1928. It surrounds a spring-fed freshwater lake and is home to El Cuartelejo, the only known Indian pueblo in Kansas.
 
-**Why it matters** (37 words): Assateague Island is the largest natural barrier island ecosystem in the Middle Atlantic states region that remains predominantly unaffected by human development. The park aims to preserve and protect unique coastal resources and the natural ecosystem conditions.
+**Why it matters** (31 words): The site holds the ruined Taos Pueblo, which was built in 1664 by Indians escaping Spanish colonial rule in New Mexico. The foundations were reconstructed and designated a National Historic Landmark.
 
-## Bandelier National Monument (`usbandeliernationalmonum`)
+## Mississippi River Floodplain (`mississippi`)
 
-**Story** (34 words): Bandelier National Monument covers 33,677 acres in New Mexico, USA, near Los Alamos. The monument preserves the homes and territory of the Ancestral Puebloans and features deep canyons, mesas, and over 70% wilderness area.
+**Story** (35 words): The Mississippi River Floodplain is located in the St. Louis region, across Missouri and Illinois. It features lakes and wetlands along the river corridor. Wildlife found here include the canvasback duck, white-tailed deer, and muskrat.
 
-**Why it matters** (22 words): The monument protects a diverse and scenic landscape with a wide range of life zones and wildlife habitats, including the Jemez Mountains.
+**Why it matters** (28 words): The area is an important element of the Mississippi Flyway, which is a bird migration route used by about 40% of all North American migrating waterfowl and shorebirds.
 
-## Bighorn Canyon National Recreation Area (`usbighorncanyonnationalr`)
+## Bennett Spring State Park (`mobennettspring`)
 
-**Story** (42 words): Bighorn Canyon National Recreation Area spans 120,296.22 acres, straddling the border between Wyoming and Montana. Established on October 15, 1966, the area features Bighorn Lake, which extends 71 miles through Wyoming and Montana, with 55 miles lying within the national recreation area.
+**Story** (41 words): Bennett Spring State Park is a public recreation area in Missouri, USA, located in Bennett Springs. Centered on a spring that flows into the Niangua River, the park offers trout fishing for rainbow and brown trout, camping, hiking trails, and canoeing.
 
-**Why it matters** (31 words): Nearly one-quarter of the Pryor Mountains Wild Horse Range lies within the Bighorn Canyon National Recreation Area. About one third of the park unit is located on the Crow Indian Reservation.
+**Why it matters** (23 words): The park is centered on a natural spring that averages 100 million gallons of daily flow and supplies water to a fish hatchery.
 
-## Canaveral National Seashore (`uscanaveralnationalseash`)
+## Big Lake State Park (`mobiglake`)
 
-**Story** (41 words): Canaveral National Seashore is located on a barrier island between New Smyrna Beach and Titusville, Florida, in Volusia and Brevard Counties. Created on January 3, 1975, the park occupies 57,662 acres and features 24 miles of beaches, dunes, and mangrove wetlands.
+**Story** (33 words): Big Lake State Park is located in northwest Missouri, United States. Established in 1932, the 407-acre state park sits at the northern end of Big Lake, which is the state's largest oxbow lake.
 
-**Why it matters** (29 words): The park is home to more than 1,000 plant species and 310 bird species. It also represents the longest expanse of undeveloped land along the East Coast of Florida.
+**Why it matters** (16 words): The public recreation area provides space for activities such as boating, camping, picnicking, fishing, and swimming.
 

@@ -138,6 +138,12 @@ Story: Mitchell Sinkhole Plain Nature Preserve is a grassland located in Indiana
 
 Why: The region is home to various species such as chinkapinoak, tuliptree, and the eastern graysqu.
 
+## Shakamak Prairie Nature Preserve (`inshakamakprairien`) - names not in the research text: Biodiversity, Facility, Information
+
+Story: Shakamak Prairie Nature Preserve is located in Indiana, USA. It is a natural place in the app where species like the white-tailed deer, eastern cottontail, and fox squirrel live.
+
+Why: It serves as a habitat area recorded in the Global Biodiversity Information Facility database.
+
 ## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`) - story has 70 words (limit 60)
 
 Story: Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in southernmost Haida Gwaii, 130 kilometres off the mainland of British Columbia, Canada. It protects an archipelago of 138 islands, with close to 90% of the land being forested. The area ranges from deep fjords to rugged mountains and is cooperatively managed by the Council of the Haida Nation and the Government of Canada.

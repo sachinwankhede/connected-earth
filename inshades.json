@@ -1,0 +1,21 @@
+{
+ "story": "Shades State Park is located in Indiana, United States, and features steep sandstone cliffs formed when Indiana was covered by ocean hundreds of millions of years ago. Sugar Creek runs through the park. Visitors can canoe and view the small, convex Silver Cascade waterfall.",
+ "matters": "The park shares similar features with Turkey Run State Park, including steep ravines, slate and sandstone valleys, and small waterfalls. It also includes the Pine Hills Nature Preserve, which protects deep canyons formed by Indian Creek.",
+ "id": "inshades",
+ "name": "Shades State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-3",
+ "tokens": {
+  "promptTokenCount": 1737,
+  "candidatesTokenCount": 104,
+  "totalTokenCount": 1841,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1737
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T02:08:03+00:00"
+}

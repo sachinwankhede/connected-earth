@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-116 passed, 18 flagged. Read only these; the judge flags or passes and never edits.
+125 passed, 34 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -162,6 +162,16 @@ Story: Mueller State Park is a forest located in Colorado, USA, encompassing 5,1
 
 Why: Mueller is a diverse home to a variety of animals including elk, black bear, eagles, hawks, and bighorn sheep.
 
+## State Forest State Park (`costateforest`)
+
+Problems: spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest)
+
+Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: State Forest State Park is a forest located in Colorado, United States, established in 1970 in the Medicine Bow Range of the Rocky Mountains. The 70,838-acre park features wildlife including moose, bighorn sheep, black bear, mule deer, and elk.
+
+Why: North Park is considered the moose viewing capital of Colorado, with over 600 moose to be observed year-round.
+
 ## Air Line State Park Trail (`ctairlinestatepark`)
 
 Problems: The southern section is recognized as a national recreation trail.
@@ -171,6 +181,66 @@ Judge: The source text states that the United States Department of the Interior 
 Story: Air Line State Park Trail is a linear state park and rail trail located in Connecticut. It is divided into sections designated South, North, and the Thompson addition. The trail features the Rapallo Viaduct and the Lyman Viaduct.
 
 Why: The North section of the trail is part of the East Coast Greenway, which will stretch from Florida to Maine. The southern section is recognized as a national recreation trail.
+
+## Black Rock State Park (`ctblackrock`)
+
+Problems: spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest)
+
+Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Black Rock State Park is a forest covering 444 acres in the town of Watertown, Connecticut, originating in 1926. It is known for its large rock face called Black Rock, which offers views of Thomaston, Watertown, and portions of Waterbury.
+
+Why: The park adjoins Mattatuck State Forest and is crossed by the Mattatuck Trail, offering scenic views of the Naugatuck Valley.
+
+## Burr Pond State Park (`ctburrpond`)
+
+Problems: spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest)
+
+Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Burr Pond State Park is a forest and public recreation area covering 438 acres in the town of Torrington, Connecticut. It surrounds Burr Pond, an 85-acre man-made body of water created in 1851.
+
+Why: The park is adjacent to Paugnut State Forest. A trail across Paugnut State Forest connects the park with Sunnybrook State Park.
+
+## Haystack Mountain State Park (`cthaystackmountain`)
+
+Problems: spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest)
+
+Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Haystack Mountain State Park is a forest located in Connecticut, USA, featuring a stone observation tower built in 1929 at the summit of 1,680-foot Haystack Mountain. The park is a public recreation area in Norfolk, Connecticut, offering hiking, picnicking, and cross-country skiing.
+
+Why: The park provides views of three states and Long Island Sound from its observation tower. The land and tower were donated by Ellen Battell Stoeckel.
+
+## Hopeville Pond State Park (`cthopevillepond`)
+
+Problems: spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest)
+
+Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Hopeville Pond State Park is located in Connecticut, USA, on Hopeville Pond in Griswold. A portion of the state park occupies the site of the lost village of Hopeville. The park features a forest and offers trails for hiking and biking, plus camping, fishing, swimming, and boating.
+
+Why: The park includes Hopeville Pond, an impoundment of the Pachaug River. The Mohegan people historically constructed stone weirs to harvest fish from the river.
+
+## Hurd State Park (`cthurd`)
+
+Problems: spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest)
+
+Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Hurd State Park is a forest located on the east bank of the Connecticut River in the town of East Hampton, Connecticut. Named for the Hurd family who arrived in 1710, the state purchased the first 150 acres in 1914. It is a public recreation area offering hiking, picnicking, and mountain biking.
+
+Why: The park lies adjacent to George Dudley Seymour State Park and is one of four Connecticut state parks that offer primitive camping for boaters on the Connecticut River.
+
+## Kettletown State Park (`ctkettletown`)
+
+Problems: spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest)
+
+Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Kettletown State Park is a forest and public recreation area in Connecticut, USA, located on the eastern shore of the Housatonic River's Lake Zoar in the towns of Oxford and Southbury.
+
+Why: The state park is managed by the Connecticut Department of Energy and Environmental Protection and provides a space for activities like camping, hiking, picnicking, and fishing.
 
 ## Mashamoquet Brook State Park (`ctmashamoquetbrook`)
 
@@ -182,82 +252,11 @@ Story: Mashamoquet Brook State Park is a forest located in Connecticut, USA, in 
 
 Why: The park includes a hemlock-lined gorge of Mashamoquet Brook and the Wolf Den, which is the site of Israel Putnam's legendary wolf slaying.
 
-
-## State Forest State Park (`costateforest`)
-
-Problems: ['spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest)']
-
-Judge: spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest) (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: State Forest State Park is a forest located in Colorado, United States, established in 1970 in the Medicine Bow Range of the Rocky Mountains. The 70,838-acre park features wildlife including moose, bighorn sheep, black bear, mule deer, and elk.
-
-Why: North Park is considered the moose viewing capital of Colorado, with over 600 moose to be observed year-round.
-
-## Black Rock State Park (`ctblackrock`)
-
-Problems: ['spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest)']
-
-Judge: spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest) (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Black Rock State Park is a forest covering 444 acres in the town of Watertown, Connecticut, originating in 1926. It is known for its large rock face called Black Rock, which offers views of Thomaston, Watertown, and portions of Waterbury.
-
-Why: The park adjoins Mattatuck State Forest and is crossed by the Mattatuck Trail, offering scenic views of the Naugatuck Valley.
-
-## Burr Pond State Park (`ctburrpond`)
-
-Problems: ['spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest)']
-
-Judge: spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest) (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Burr Pond State Park is a forest and public recreation area covering 438 acres in the town of Torrington, Connecticut. It surrounds Burr Pond, an 85-acre man-made body of water created in 1851.
-
-Why: The park is adjacent to Paugnut State Forest. A trail across Paugnut State Forest connects the park with Sunnybrook State Park.
-
-## Haystack Mountain State Park (`cthaystackmountain`)
-
-Problems: ['spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest)']
-
-Judge: spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest) (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Haystack Mountain State Park is a forest located in Connecticut, USA, featuring a stone observation tower built in 1929 at the summit of 1,680-foot Haystack Mountain. The park is a public recreation area in Norfolk, Connecticut, offering hiking, picnicking, and cross-country skiing.
-
-Why: The park provides views of three states and Long Island Sound from its observation tower. The land and tower were donated by Ellen Battell Stoeckel.
-
-## Hopeville Pond State Park (`cthopevillepond`)
-
-Problems: ['spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest)']
-
-Judge: spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest) (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Hopeville Pond State Park is located in Connecticut, USA, on Hopeville Pond in Griswold. A portion of the state park occupies the site of the lost village of Hopeville. The park features a forest and offers trails for hiking and biking, plus camping, fishing, swimming, and boating.
-
-Why: The park includes Hopeville Pond, an impoundment of the Pachaug River. The Mohegan people historically constructed stone weirs to harvest fish from the river.
-
-## Hurd State Park (`cthurd`)
-
-Problems: ['spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest)']
-
-Judge: spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest) (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Hurd State Park is a forest located on the east bank of the Connecticut River in the town of East Hampton, Connecticut. Named for the Hurd family who arrived in 1710, the state purchased the first 150 acres in 1914. It is a public recreation area offering hiking, picnicking, and mountain biking.
-
-Why: The park lies adjacent to George Dudley Seymour State Park and is one of four Connecticut state parks that offer primitive camping for boaters on the Connecticut River.
-
-## Kettletown State Park (`ctkettletown`)
-
-Problems: ['spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest)']
-
-Judge: spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest) (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Kettletown State Park is a forest and public recreation area in Connecticut, USA, located on the eastern shore of the Housatonic River's Lake Zoar in the towns of Oxford and Southbury.
-
-Why: The state park is managed by the Connecticut Department of Energy and Environmental Protection and provides a space for activities like camping, hiking, picnicking, and fishing.
-
 ## Old Furnace State Park (`ctoldfurnace`)
 
-Problems: ['spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest)']
+Problems: spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest)
 
-Judge: spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest) (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
 Story: Old Furnace State Park is a forest located in the town of Killingly, Connecticut, USA. Established in 1909 and transferred to the state in 1918, it covers 367 acres at an elevation of 390 feet. The park is adjacent to Ross Pond State Park and features man-made ponds, streams, wetlands, and a second growth forest.
 
@@ -265,9 +264,9 @@ Why: Since the end of the industrial era, the trees have come back to form a sec
 
 ## Sleeping Giant State Park (`ctsleepinggiant`)
 
-Problems: ['spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest)']
+Problems: spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest)
 
-Judge: spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest) (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
 Story: Sleeping Giant State Park is a forest located in Connecticut, USA. It is named for its resemblance to a slumbering human figure and features a rugged traprock mountain. The park spans 1,500 acres and offers expansive clifftop vistas.
 
@@ -275,10 +274,71 @@ Why: The park is part of the narrow, linear Metacomet Ridge. It hosts unusual mi
 
 ## Angola Neck Nature Preserve (`deangolanecknature`)
 
-Problems: ['spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest)']
+Problems: spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest)
 
-Judge: spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest) (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
 Story: Angola Neck Nature Preserve is a forest located in Delaware, USA. It is home to animals such as the red fox and the white-tailed deer.
 
 Why: The preserve shelters various species like the northern cardinal and the eastern gray squirrel within its forest ecosystem.
+
+## Auburn Heights (`deauburnheights`)
+
+Problems: The species names 'whitetaileddee' and 'redfox' are misspelled and do not match the standard English names provided in the source list.
+
+Judge: The text contains typos in the species names that make them look unprofessional and incorrect for a nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Auburn Heights is a forest located in Delaware, USA. It is home to various species such as the whitetaileddee and the redfox.
+
+Why: The park hosts a variety of plants and animals, supporting a local community of species.
+
+## Fenwick Island State Park (`defenwickisland`)
+
+Problems: The text claims the park offers habitats associated with lakes.
+
+Judge: The source text identifies the park's environment as coastal/marine (Atlantic Ocean and Little Assawoman Bay) and does not support the claim that it contains lake habitats. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Fenwick Island State Park covers 375 acres in Sussex County, Delaware, United States. Established in 1966, it is located on a narrow strip of land between the Atlantic Ocean and Little Assawoman Bay and remains largely undeveloped due to constantly shifting dunes.
+
+Why: The park borders both the Atlantic Ocean and Little Assawoman Bay, offering habitats associated with lakes and wetlands and supporting local wildlife species.
+
+## Killens Pond State Park (`dekillenspond`)
+
+Problems: The name 'Murderkill River' is potentially frightening or unsuited for a children's nature atlas.
+
+Judge: While the name is historically accurate, it is inappropriate for a children's publication due to the inclusion of the word 'murder'. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Killens Pond State Park is a forest in Delaware, USA, located in Kent County. It surrounds a pond known as Killens Pond along the Murderkill River and opened to the public in 1965.
+
+Why: The park surrounds a 75-acre pond and the Murderkill River, offering trails and habitat for common game fish.
+
+## Thompson Island Nature Preserve (`dethompsonislandna`)
+
+Problems: whitetaileddee; redfox; lunamoth
+
+Judge: The species names are written as single words without spaces, which is incorrect and confusing for children. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Thompson Island Nature Preserve is in Delaware, USA, and features lakes and wetlands. Species found in the area include the whitetaileddee, redfox, and lunamoth.
+
+Why: The park hosts recorded species such as birds, mammals, and plants within about 1.5 km of the location.
+
+## Bald Point State Park (`flbaldpoint`)
+
+Problems: The text describes the park as a 'forest', but the source text identifies it as a 'Florida State Park' and does not classify it as a forest.
+
+Judge: The description of the park as a forest is not supported by the source text, which defines it as a state park with various habitats. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Bald Point State Park is a forest located in Florida, USA. As of 2006, the park included approximately 4,860 acres. It features beaches and wildlife viewing.
+
+Why: Human activity in the Big Bend coastal region stretches back over 12,000 years, and thirty-one archaeological sites are recorded within or partially within the Bald Point Tract.
+
+## Econfina River State Park (`fleconfinariver`)
+
+Problems: The text states the park contains 2,000 ha (5,000 acres) of pine flatwoods, but the source text says the park covers 3,377 acres in total.
+
+Judge: The acreage mentioned in the 'Why it matters' section contradicts the total park size provided in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Econfina River State Park is a Florida State Park covering 3,377 acres located on the Gulf of Mexico at the mouth of the Econfina River in the United States.
+
+Why: The park contains pine flatwoods, oak and palm forests, and broad expanses of salt marsh dotted with pine islands.
+

@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text states the park contains 2,000 ha (5,000 acres) of pine flatwoods, but the source text says the park covers 3,377 acres in total."
+ ],
+ "reason": "The acreage mentioned in the 'Why it matters' section contradicts the total park size provided in the source text.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Econfina River State Park is a Florida State Park covering 3,377 acres located on the Gulf of Mexico at the mouth of the Econfina River in the United States.",
+ "matters": "The park contains pine flatwoods, oak and palm forests, and broad expanses of salt marsh dotted with pine islands.",
+ "id": "fleconfinariver",
+ "name": "Econfina River State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1434,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 1531,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1434
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T02:22:10+00:00",
+ "rejected": "The text states the park contains 2,000 ha (5,000 acres) of pine flatwoods, but the source text says the park covers 3,377 acres in total."
+}

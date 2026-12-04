@@ -1,0 +1,21 @@
+{
+ "story": "Ouabache State Park is located in Indiana, USA, near Bluffton, Indiana. The Wabash River runs through the park. It was originally the Wells County State Forest and Game Preserve formed in the early 1930s before becoming a state park in 1983.",
+ "matters": "The park was known as the Greatest Wildlife Laboratory in the U.S. because it was once the greatest producer of chicks of pheasants and quails in the United States.",
+ "id": "inouabache",
+ "name": "Ouabache State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-3",
+ "tokens": {
+  "promptTokenCount": 1645,
+  "candidatesTokenCount": 111,
+  "totalTokenCount": 1756,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1645
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T02:06:50+00:00"
+}

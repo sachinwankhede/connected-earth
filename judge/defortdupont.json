@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate based on the provided source and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Fort DuPont State Park is located in Delaware, USA. It became Delaware's 13th state park in 1992 after a portion of Fort DuPont was redesignated. The fort was originally named in honor of Rear Admiral Samuel Francis Du Pont.",
+ "matters": "The site includes the Fort DuPont Historic District and was listed in the National Register of Historic Places. It connects to the history of the Delaware River and the water approach to Philadelphia.",
+ "id": "defortdupont",
+ "name": "Fort DuPont State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3517,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 3559,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3517
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T02:18:00+00:00"
+}

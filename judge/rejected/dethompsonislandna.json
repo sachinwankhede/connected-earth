@@ -1,0 +1,30 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "whitetaileddee",
+  "redfox",
+  "lunamoth"
+ ],
+ "reason": "The species names are written as single words without spaces, which is incorrect and confusing for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Thompson Island Nature Preserve is in Delaware, USA, and features lakes and wetlands. Species found in the area include the whitetaileddee, redfox, and lunamoth.",
+ "matters": "The park hosts recorded species such as birds, mammals, and plants within about 1.5 km of the location.",
+ "id": "dethompsonislandna",
+ "name": "Thompson Island Nature Preserve",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1312,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 1360,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1312
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T02:19:13+00:00",
+ "rejected": "whitetaileddee; redfox; lunamoth"
+}

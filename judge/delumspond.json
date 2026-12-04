@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lums Pond State Park is a forest located near Bear, New Castle County, Delaware in the United States. It surrounds Lums Pond, which is the largest freshwater pond in Delaware. The park covers 1,790 acres and opened to the public in 1963.",
+ "matters": "The park surrounds Lums Pond, an impoundment built by the Chesapeake and Delaware Canal on St. Georges Creek. The pond supplies water and serves as a freshwater fishery.",
+ "id": "delumspond",
+ "name": "Lums Pond State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1854,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1899,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1854
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T02:18:57+00:00"
+}

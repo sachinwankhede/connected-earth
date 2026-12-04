@@ -1,0 +1,21 @@
+{
+ "story": "Pomona State Park is located on the south shore of Pomona Lake in Osage County, Kansas, United States. Previously called Vassar State Park, it offers facilities for swimming, hiking, and picnicking across a dozen different campgrounds.",
+ "matters": "The Flint Hills Trail, a 91-mile-long hiking and bicycling trail, passes near the park.",
+ "id": "kspomona",
+ "name": "Pomona State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-3",
+ "tokens": {
+  "promptTokenCount": 1507,
+  "candidatesTokenCount": 83,
+  "totalTokenCount": 1590,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1507
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T02:15:02+00:00"
+}

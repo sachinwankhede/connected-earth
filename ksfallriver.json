@@ -1,0 +1,21 @@
+{
+ "story": "Fall River State Park is an 1,107-acre public recreation area located in Greenwood County, Kansas, United States, southwest of the city of Toronto. Near the Flint Hills, the park features six hiking trails and the 2,450-acre Fall River Lake.",
+ "matters": "The park provides a public area for activities such as camping, picnicking, swimming, boating, and waterskiing.",
+ "id": "ksfallriver",
+ "name": "Fall River State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-3",
+ "tokens": {
+  "promptTokenCount": 1361,
+  "candidatesTokenCount": 94,
+  "totalTokenCount": 1455,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1361
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T02:13:10+00:00"
+}

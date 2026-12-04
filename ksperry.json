@@ -1,0 +1,21 @@
+{
+ "story": "Perry State Park is a state park located in Jefferson County, near Ozawkie, Kansas, United States. Authorized by the state legislature in 1967, it features camping, a beach, hiking, and a fishing and boating area.",
+ "matters": "The park is located 20 miles northeast of Topeka and was brought to fruition in 1968 through an agreement between the Kansas Parks and Resources and the U.S. Army Corps of Engineers.",
+ "id": "ksperry",
+ "name": "Perry State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-3",
+ "tokens": {
+  "promptTokenCount": 1312,
+  "candidatesTokenCount": 102,
+  "totalTokenCount": 1414,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1312
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T02:14:46+00:00"
+}

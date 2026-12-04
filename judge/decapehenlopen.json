@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately summarize information from the provided source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Cape Henlopen State Park covers 5,450 acres on Cape Henlopen in Sussex County, Delaware, United States. William Penn made the beaches one of the first public lands in 1682. The park is home to endangered shorebirds and horseshoe crabs.",
+ "matters": "The park is a stop on Delaware's Coastal Heritage Greenway and serves as the eastern terminus of the American Discovery Trail, connecting it to other regions.",
+ "id": "decapehenlopen",
+ "name": "Cape Henlopen State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2616,
+  "candidatesTokenCount": 44,
+  "totalTokenCount": 2660,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2616
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T02:16:18+00:00"
+}

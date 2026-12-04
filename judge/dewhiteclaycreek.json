@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the park's size, history, and ecological designation, and the language is appropriate for a children's nature atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "White Clay Creek State Park covers over 3,000 acres in Delaware along White Clay Creek in New Castle County. Established in 1968, the park offers 40 miles of trails for hiking and mountain biking and preserves historic structures and a nature center.",
+ "matters": "The park is part of the Northeastern coastal forests ecoregion. White Clay Creek is federally protected as part of the National Park Service's National Wild and Scenic Rivers System.",
+ "id": "dewhiteclaycreek",
+ "name": "White Clay Creek State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2675,
+  "candidatesTokenCount": 61,
+  "totalTokenCount": 2736,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2675
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T02:19:30+00:00"
+}

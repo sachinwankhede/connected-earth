@@ -1,0 +1,21 @@
+{
+ "story": "Elk City State Park is located in Montgomery County, Kansas, United States, west of Independence. The 857-acre park is adjacent to the Elk City Reservoir and the Elk City Wildlife Area. Visitors can hike trails such as the Green Thumb Nature Trail and the Table Mound Hiking Trail.",
+ "matters": "The park is adjacent to the 4,500-acre Elk City Reservoir and the 12,000-acre Elk City Wildlife Area. The wildlife area offers a chance to view white-tailed deer and other animals.",
+ "id": "kselkcity",
+ "name": "Elk City State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-3",
+ "tokens": {
+  "promptTokenCount": 1673,
+  "candidatesTokenCount": 125,
+  "totalTokenCount": 1798,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1673
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T02:12:54+00:00"
+}

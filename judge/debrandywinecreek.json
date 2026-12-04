@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Brandywine Creek State Park is a public recreation area located in Delaware, USA, along the Brandywine Creek. Established in 1965, it contains nature preserves like Tulip Tree Woods, Freshwater Marsh, and Flint Woods.",
+ "matters": "The park's forests are part of the Northeastern coastal forests ecoregion. Flint Woods is home to species of rare song birds and an old-growth forest.",
+ "id": "debrandywinecreek",
+ "name": "Brandywine Creek State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2681,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2727,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2681
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T02:16:00+00:00"
+}

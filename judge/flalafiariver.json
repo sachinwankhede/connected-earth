@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Alafia River State Park is a Florida State Park located in central Florida in Hillsborough County. It features lakes and wetlands, and has been the center of leisure activities since the early 1880s.",
+ "matters": "The park provides a habitat for various plants and animals and offers a protected natural space in Florida.",
+ "id": "flalafiariver",
+ "name": "Alafia River State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1765,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1810,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1765
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T02:19:46+00:00"
+}

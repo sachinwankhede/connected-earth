@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Dunns Creek State Park is a Florida State Park in Florida, USA, covering a 6,302-acre property. It provides outflow from Crescent Lake to the St Johns River and features a history of Native American burial mounds.",
+ "matters": "Together with the Dunns Creek Conservation Area, it provides large floodplain areas and water storage to protect the shoreline on Dunns Creek.",
+ "id": "fldunnscreek",
+ "name": "Dunns Creek State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1563,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 1609,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1563
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T02:21:54+00:00"
+}

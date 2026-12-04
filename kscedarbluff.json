@@ -1,0 +1,21 @@
+{
+ "story": "Cedar Bluff State Park is located in Kansas, United States, and covers 850 acres. It features juniper-lined limestone bluffs and is divided into two areas straddling the Cedar Bluff Reservoir.",
+ "matters": "The park includes the Bluffton Area and the Page Creek Area, providing public recreation and natural habitats in Trego County.",
+ "id": "kscedarbluff",
+ "name": "Cedar Bluff State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-3",
+ "tokens": {
+  "promptTokenCount": 1707,
+  "candidatesTokenCount": 75,
+  "totalTokenCount": 1782,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1707
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T02:09:39+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Hillsborough River State Park is located in Florida, USA, covering over 1,369 hectares or 3,383 acres. Created in 1938, it is one of the eight original Florida State Parks and features a swiftly flowing section of the Hillsborough River with small rapids.",
+ "matters": "The park is cleaved into two halves by the Hillsborough River, which is a blackwater river and one of the few rivers in Florida to have a system of rapids.",
+ "id": "flhillsboroughrive",
+ "name": "Hillsborough River State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2115,
+  "candidatesTokenCount": 38,
+  "totalTokenCount": 2153,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2115
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T02:24:01+00:00"
+}

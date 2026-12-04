@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text describes the park as a 'forest', but the source text identifies it as a 'Florida State Park' and does not classify it as a forest."
+ ],
+ "reason": "The description of the park as a forest is not supported by the source text, which defines it as a state park with various habitats.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Bald Point State Park is a forest located in Florida, USA. As of 2006, the park included approximately 4,860 acres. It features beaches and wildlife viewing.",
+ "matters": "Human activity in the Big Bend coastal region stretches back over 12,000 years, and thirty-one archaeological sites are recorded within or partially within the Bald Point Tract.",
+ "id": "flbaldpoint",
+ "name": "Bald Point State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2089,
+  "candidatesTokenCount": 89,
+  "totalTokenCount": 2178,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2089
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T02:21:05+00:00",
+ "rejected": "The text describes the park as a 'forest', but the source text identifies it as a 'Florida State Park' and does not classify it as a forest."
+}

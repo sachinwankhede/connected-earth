@@ -1,0 +1,21 @@
+{
+ "story": "Summit Lake State Park is located near New Castle in east-central Indiana, USA. The park covers 2,680 acres, including an 800-acre lake, and became Indiana's 19th state park in 1988.",
+ "matters": "The park is a mix of woodlands, old fields, wetlands, and prairie restoration areas that provide a wide range of flora and fauna, including more than 100 species of birds.",
+ "id": "insummitlake",
+ "name": "Summit Lake State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-3",
+ "tokens": {
+  "promptTokenCount": 1783,
+  "candidatesTokenCount": 104,
+  "totalTokenCount": 1887,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1783
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T02:08:40+00:00"
+}

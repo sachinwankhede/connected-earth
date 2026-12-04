@@ -1,0 +1,21 @@
+{
+ "story": "Meade State Park is a state park located southwest of the city of Meade in Meade County, Kansas, United States. The park features an 80-acre lake that contains bluegill, channel cat, and largemouth bass, alongside a 440-acre campsite and wildlife area with hiking trails.",
+ "matters": "The lake allows year-round fishing, and the wildlife area provides a habitat for various recorded species including the mourning dove, deermouse, and American robin.",
+ "id": "ksmeade",
+ "name": "Meade State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-3",
+ "tokens": {
+  "promptTokenCount": 1354,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 1460,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1354
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T02:14:26+00:00"
+}

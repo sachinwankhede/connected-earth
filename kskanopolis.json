@@ -1,0 +1,21 @@
+{
+ "story": "Kanopolis State Park is located in the Smoky Hills region of the U.S. state of Kansas. Established in 1958, the park contains a reservoir, desert plants such as yucca, a prairie dog town, and sandstone canyons.",
+ "matters": "The park includes a wildlife area of rolling hills, bluffs and woods. Game includes pheasant, quail, prairie chickens, deer, beaver, wild turkey, squirrels, rabbits, coyotes and waterfowl.",
+ "id": "kskanopolis",
+ "name": "Kanopolis State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-3",
+ "tokens": {
+  "promptTokenCount": 1431,
+  "candidatesTokenCount": 102,
+  "totalTokenCount": 1533,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1431
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T02:13:50+00:00"
+}

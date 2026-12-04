@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Fort Delaware State Park is a 248-acre Delaware state park on Pea Patch Island in the Delaware River. Established in 1951, it features a historic Civil War fort and a migratory bird rookery.",
+ "matters": "The island provides a significant wetlands stop for migratory birds along the Atlantic Flyway, including herons, egrets, and ibises.",
+ "id": "defortdelaware",
+ "name": "Fort Delaware State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2937,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2982,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2937
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T02:17:44+00:00"
+}

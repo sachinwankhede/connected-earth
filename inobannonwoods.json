@@ -1,0 +1,21 @@
+{
+ "story": "O'Bannon Woods State Park covers two thousand acres in the state of Indiana, located thirty-two miles west of Louisville, Kentucky. Its main attraction is Wyandotte Caves, which contain over nine miles of caverns and one of the world's largest underground mountains.",
+ "matters": "The Blue River runs through the park, and the Indiana DNR lists it as one of their seven hidden jewels.",
+ "id": "inobannonwoods",
+ "name": "O'Bannon Woods State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-3",
+ "tokens": {
+  "promptTokenCount": 1612,
+  "candidatesTokenCount": 94,
+  "totalTokenCount": 1706,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1612
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T02:06:31+00:00"
+}

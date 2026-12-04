@@ -1,0 +1,21 @@
+{
+ "story": "Pokagon State Park is an Indiana state park located in the northeastern part of the state. Created in 1925, the 1,260-acre park features rolling terrain created by the Wisconsin Glacier, wetlands, and the Potawatomi Nature Preserve.",
+ "matters": "The park shelters various wildlife including beavers, coyotes, foxes, amphibians, reptiles, and numerous bird species. It is bordered by Lake James and Snow Lake.",
+ "id": "inpokagon",
+ "name": "Pokagon State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-3",
+ "tokens": {
+  "promptTokenCount": 2906,
+  "candidatesTokenCount": 104,
+  "totalTokenCount": 3010,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2906
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T02:07:10+00:00"
+}

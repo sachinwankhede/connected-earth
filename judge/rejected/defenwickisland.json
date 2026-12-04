@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the park offers habitats associated with lakes."
+ ],
+ "reason": "The source text identifies the park's environment as coastal/marine (Atlantic Ocean and Little Assawoman Bay) and does not support the claim that it contains lake habitats.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Fenwick Island State Park covers 375 acres in Sussex County, Delaware, United States. Established in 1966, it is located on a narrow strip of land between the Atlantic Ocean and Little Assawoman Bay and remains largely undeveloped due to constantly shifting dunes.",
+ "matters": "The park borders both the Atlantic Ocean and Little Assawoman Bay, offering habitats associated with lakes and wetlands and supporting local wildlife species.",
+ "id": "defenwickisland",
+ "name": "Fenwick Island State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1916,
+  "candidatesTokenCount": 76,
+  "totalTokenCount": 1992,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1916
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T02:17:08+00:00",
+ "rejected": "The text claims the park offers habitats associated with lakes."
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Edward Ball Wakulla Springs State Park is a 6,000 acre wildlife sanctuary located in Wakulla County, Florida, south of Tallahassee. It contains Wakulla Springs, which is one of the world's largest and deepest first-order freshwater springs.",
+ "matters": "The park is an exit point of the Floridan Aquifer and gives rise to the Wakulla River, which flows several miles to the south where it empties into the Gulf of Mexico.",
+ "id": "fledwardballwakull",
+ "name": "Edward Ball Wakulla Springs State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2014,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2060,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2014
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T02:22:26+00:00"
+}

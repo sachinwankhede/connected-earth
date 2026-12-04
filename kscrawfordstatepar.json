@@ -1,0 +1,21 @@
+{
+ "story": "Crawford State Park is located in Kansas, United States. The 500-acre park resides on a 150-acre lake built by the Civilian Conservation Corps in the 1930s. Located on the edge of the Ozarks, the park features numerous redbud trees.",
+ "matters": "Crawford State Park is known as a fishing destination for channel catfish, crappie, and striped bass. An interpretive trail connects the park with the Farlington Fish Hatchery.",
+ "id": "kscrawfordstatepar",
+ "name": "Crawford State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-3",
+ "tokens": {
+  "promptTokenCount": 1469,
+  "candidatesTokenCount": 114,
+  "totalTokenCount": 1583,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1469
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T02:12:16+00:00"
+}

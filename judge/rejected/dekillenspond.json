@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The name 'Murderkill River' is potentially frightening or unsuited for a children's nature atlas."
+ ],
+ "reason": "While the name is historically accurate, it is inappropriate for a children's publication due to the inclusion of the word 'murder'.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Killens Pond State Park is a forest in Delaware, USA, located in Kent County. It surrounds a pond known as Killens Pond along the Murderkill River and opened to the public in 1965.",
+ "matters": "The park surrounds a 75-acre pond and the Murderkill River, offering trails and habitat for common game fish.",
+ "id": "dekillenspond",
+ "name": "Killens Pond State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1922,
+  "candidatesTokenCount": 77,
+  "totalTokenCount": 1999,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1922
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T02:18:34+00:00",
+ "rejected": "The name 'Murderkill River' is potentially frightening or unsuited for a children's nature atlas."
+}
