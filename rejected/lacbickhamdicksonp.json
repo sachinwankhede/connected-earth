@@ -1,0 +1,22 @@
+{
+ "story": "C. Bickham Dickson Park is located in Louisiana, USA.",
+ "matters": "The park hosts species records such as whitetaileddee and bobcat.",
+ "id": "lacbickhamdicksonp",
+ "name": "C. Bickham Dickson Park - In Bossier Ph.",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1920,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 1957,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1920
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T14:19:02+00:00",
+ "rejected": "story has 53 characters (the place check needs 120 to 620)"
+}

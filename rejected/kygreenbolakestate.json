@@ -1,0 +1,22 @@
+{
+ "story": "Greenbo Lake State Resort Park is located in the northeastern part of Kentucky, USA, close to the town of Greenup. It is centered on the 300-acre Greenbo Lake and features over 25 miles of hiking, biking and horseback trails. The park includes a 36-room lodge and a 63-site campground.",
+ "matters": "The source text does not state why the place matters for nature.",
+ "id": "kygreenbolakestate",
+ "name": "Greenbo Lake State Resort Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1577,
+  "candidatesTokenCount": 102,
+  "totalTokenCount": 1679,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1577
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T14:15:34+00:00",
+ "rejected": "matters has 64 characters (the place check needs 80 to 520)"
+}

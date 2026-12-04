@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the Wikipedia source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Little Ocmulgee State Park is a forest covering 1,360 acres in Georgia, USA, located north of McRae-Helena on the Little Ocmulgee River. It features a 256-acre lake and a 2.6-mile long Oak Ridge Trail.",
+ "matters": "The park allows visitors to see native wildlife and plants along the Oak Ridge Trail.",
+ "id": "galittleocmulgee",
+ "name": "Little Ocmulgee State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1665,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 1713,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1665
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T14:36:21+00:00"
+}

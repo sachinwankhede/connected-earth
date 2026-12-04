@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in an appropriate tone for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "General Coffee State Park is a 1,511-acre Georgia state park located near Douglas. The park is named after General John E. Coffee and features cypress swamps through which the Seventeen Mile River winds.",
+ "matters": "The park is host to many rare and endangered species, especially in the cypress swamps.",
+ "id": "gageneralcoffee",
+ "name": "General Coffee State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1486,
+  "candidatesTokenCount": 38,
+  "totalTokenCount": 1524,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1486
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T14:30:41+00:00"
+}

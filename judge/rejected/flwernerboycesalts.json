@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text states the park is on the Atlantic coastal plain."
+ ],
+ "reason": "The park is located on the Gulf of Mexico, which is part of the Gulf Coastal Plain, not the Atlantic coastal plain.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Werner-Boyce Salt Springs State Park is a Florida state park located in Pasco County, Florida near Port Richey, Florida, along the Gulf of Mexico on the Atlantic coastal plain. The park is named, in part, for a 98 meters deep saltwater spring in the park.",
+ "matters": "The park's wildlife include gray foxes, gopher tortoises, alligators, and West Indian manatees, as well as about 150 species of bird.",
+ "id": "flwernerboycesalts",
+ "name": "Werner-Boyce Salt Springs State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1656,
+  "candidatesTokenCount": 67,
+  "totalTokenCount": 1723,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1656
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T14:25:48+00:00",
+ "rejected": "The text states the park is on the Atlantic coastal plain."
+}

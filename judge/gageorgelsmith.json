@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the Wikipedia source section of the research file.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "George L. Smith State Park is a 1,634-acre Georgia state park located in Emanuel County. Its location on a 412-acre mill pond dotted with many cypress trees makes it a destination for anglers and canoeists. Rare birds in residence include the great blue heron and the white ibis.",
+ "matters": "The park includes nature trails that pass through a bird sanctuary and a tortoise habitat, and features educational materials on the 15 Mile Creek watershed and estuary.",
+ "id": "gageorgelsmith",
+ "name": "George L. Smith State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1984,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 2026,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1984
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T14:31:08+00:00"
+}

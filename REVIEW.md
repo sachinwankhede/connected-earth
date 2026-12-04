@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-495 accepted by the checks, 33 rejected. Nothing here is in a place file yet. Read one page at a time:
+515 accepted by the checks, 38 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to Gulf State Park
 - [REVIEW-02.md](REVIEW-02.md): Joe Wheeler State Park to De Gray State Park
@@ -20,19 +20,21 @@
 - [REVIEW-16.md](REVIEW-16.md): Farragut State Park to Adeline Jay Geo-Karis Illinois Beach State Park
 - [REVIEW-17.md](REVIEW-17.md): Buffalo Rock State Park to Clifty Falls State Park
 - [REVIEW-18.md](REVIEW-18.md): Fort Benjamin Harrison State Park to Cheney State Park
-- [REVIEW-19.md](REVIEW-19.md): Crawford State Park to Big Lake State Park
-- [REVIEW-20.md](REVIEW-20.md): Big Sugar Creek State Park to Long Branch State Park
-- [REVIEW-21.md](REVIEW-21.md): Morris State Park to Chiricahua National Monument
-- [REVIEW-22.md](REVIEW-22.md): Colorado National Monument to Hagerman Fossil Beds National Monument
-- [REVIEW-23.md](REVIEW-23.md): John Day Fossil Beds National Monument to Sleeping Bear Dunes National Lakeshore
-- [REVIEW-24.md](REVIEW-24.md): Tonto National Monument to Manú National Park
-- [REVIEW-25.md](REVIEW-25.md): Monarch Butterfly Biosphere Reserve to Torres del Paine National Park
-- [REVIEW-26.md](REVIEW-26.md): Eduardo Avaroa Andean Fauna National Reserve to Exuma Cays Land and Sea Park
-- [REVIEW-27.md](REVIEW-27.md): Hautes Fagnes (High Fens) to Monte Alén National Park
-- [REVIEW-28.md](REVIEW-28.md): Dahlak Archipelago to Pic Macaya National Park
-- [REVIEW-29.md](REVIEW-29.md): Río Plátano Biosphere Reserve to Gauja National Park
-- [REVIEW-30.md](REVIEW-30.md): Al Shouf Cedar Nature Reserve to Varirata National Park and the Owen Stanley foothills
-- [REVIEW-31.md](REVIEW-31.md): Peneda-Gerês National Park to Central Suriname Nature Reserve
-- [REVIEW-32.md](REVIEW-32.md): Syrian Steppe and Palmyra to Delaware Bay and Bombay Hook
-- [REVIEW-33.md](REVIEW-33.md): Okefenokee National Wildlife Refuge to South Luangwa National Park
-- [REVIEW-rejected.md](REVIEW-rejected.md): 33 drafts the checks refused
+- [REVIEW-19.md](REVIEW-19.md): Crawford State Park to Big Bone Lick State Park
+- [REVIEW-20.md](REVIEW-20.md): Blue Licks Battlefield State Resort Park to Lake Bruin State Park
+- [REVIEW-21.md](REVIEW-21.md): Lake Claiborne State Park to Harry S Truman State Park
+- [REVIEW-22.md](REVIEW-22.md): Hawn State Park to Cape Hatteras National Seashore
+- [REVIEW-23.md](REVIEW-23.md): Cape Lookout National Seashore to Fort Pulaski National Monument
+- [REVIEW-24.md](REVIEW-24.md): Fredericksburg and Spot. National Military Park to Pictured Rocks National Lakeshore
+- [REVIEW-25.md](REVIEW-25.md): Point Reyes National Seashore to Iguazú National Park
+- [REVIEW-26.md](REVIEW-26.md): Swiss Alps Jungfrau-Aletsch to Sian Ka'an Biosphere Reserve
+- [REVIEW-27.md](REVIEW-27.md): Central Sikhote-Alin to Band-e Amir National Park
+- [REVIEW-28.md](REVIEW-28.md): Karavasta Lagoon (Divjaka-Karavasta National Park) to Troodos Mountains
+- [REVIEW-29.md](REVIEW-29.md): Sumava National Park to Vikos-Aoös National Park
+- [REVIEW-30.md](REVIEW-30.md): Northeast Greenland National Park to Kerguelen Islands (French Southern Lands reserve)
+- [REVIEW-31.md](REVIEW-31.md): Sharr Mountains National Park to Indio Maiz Biological Reserve
+- [REVIEW-32.md](REVIEW-32.md): Cross River National Park to Triglav National Park
+- [REVIEW-33.md](REVIEW-33.md): Marovo Lagoon to Cairngorms National Park
+- [REVIEW-34.md](REVIEW-34.md): Cabo Polonio National Park to Allegheny National Forest
+- [REVIEW-35.md](REVIEW-35.md): Narragansett Bay and Block Island to South Luangwa National Park
+- [REVIEW-rejected.md](REVIEW-rejected.md): 38 drafts the checks refused

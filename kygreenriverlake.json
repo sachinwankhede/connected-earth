@@ -1,0 +1,21 @@
+{
+ "story": "Green River Lake State Park is located in Taylor County, Kentucky, four miles south of Campbellsville. Opened in 1969, the park encompasses 1,331 acres and features Green River Lake.",
+ "matters": "The park provides a public recreation area with a major lake feature that is populated with bass, bluegill, catfish, crappie, walleye, and muskie.",
+ "id": "kygreenriverlake",
+ "name": "Green River Lake State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1515,
+  "candidatesTokenCount": 94,
+  "totalTokenCount": 1609,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1515
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T14:15:58+00:00"
+}

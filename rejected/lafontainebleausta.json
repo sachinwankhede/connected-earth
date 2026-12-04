@@ -1,0 +1,22 @@
+{
+ "story": "Fontainebleau State Park is located in St. Tammany Parish, Louisiana, on the north shore of Lake Pontchartrain. The park is 2,800 acres in size and was once the site of a sugar cane plantation and brickyard. It is surrounded on three sides by water.",
+ "matters": "The park has a multitude of habitats for birds.",
+ "id": "lafontainebleausta",
+ "name": "Fontainebleau State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2304,
+  "candidatesTokenCount": 87,
+  "totalTokenCount": 2391,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2304
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T14:20:51+00:00",
+ "rejected": "matters has 47 characters (the place check needs 80 to 520)"
+}

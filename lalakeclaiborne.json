@@ -1,0 +1,21 @@
+{
+ "story": "Lake Claiborne State Park is a recreation site located in northwestern Louisiana, USA. Opened in 1974, the site is 643 acres in size and provides access to scenic Lake Claiborne.",
+ "matters": "The park provides access to scenic Lake Claiborne, which is a 6,400-acre man-made water body formed by damming Bayou D'Arbonne.",
+ "id": "lalakeclaiborne",
+ "name": "Lake Claiborne State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1811,
+  "candidatesTokenCount": 92,
+  "totalTokenCount": 1903,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1811
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T14:22:26+00:00"
+}

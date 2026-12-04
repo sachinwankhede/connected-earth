@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in an appropriate tone for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Kolomoki Mounds State Park is located in southwest Georgia, near the Chattahoochee River. Covering approximately three hundred acres, it contains one of the largest and earliest Woodland period earthwork mound complexes in the Southeastern United States. The eight visible mounds were built between 350 and 950 CE.",
+ "matters": "The park is an important archaeological site preserving ancient Native American burial mounds, a ceremonial plaza, and Georgia's oldest great temple mound. Designated as a National Historic Landmark in 1964, it protects significant pieces of North American history.",
+ "id": "gakolomokimounds",
+ "name": "Kolomoki Mounds State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2532,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2577,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2532
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T14:36:03+00:00"
+}

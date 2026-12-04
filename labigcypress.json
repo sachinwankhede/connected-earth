@@ -1,0 +1,21 @@
+{
+ "story": "Big Cypress State Park is located in Louisiana, USA. It features species such as the northern cardinal, Carolina chickadee, and American crow.",
+ "matters": "It shelters a variety of local plant and animal species recorded within its area.",
+ "id": "labigcypress",
+ "name": "Big Cypress State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1170,
+  "candidatesTokenCount": 59,
+  "totalTokenCount": 1229,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1170
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T14:18:31+00:00"
+}

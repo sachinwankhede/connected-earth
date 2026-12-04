@@ -1,0 +1,21 @@
+{
+ "story": "Jenny Wiley State Resort Park covers 2,871 acres in Kentucky, USA, featuring Dewey Lake as its centerpiece. Founded on January 1, 1954, it was named for pioneer woman Virginia Jenny Wiley. The area lies in a moist Appalachian environment.",
+ "matters": "The park preserves a moist Appalachian environment that includes Dewey Lake and a trail marking the path Wiley took to escape.",
+ "id": "kyjennywileystater",
+ "name": "Jenny Wiley State Resort Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1915,
+  "candidatesTokenCount": 88,
+  "totalTokenCount": 2003,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1915
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T14:16:15+00:00"
+}

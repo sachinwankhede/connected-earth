@@ -1,0 +1,21 @@
+{
+ "story": "Big Bone Lick State Park is located at Big Bone in Boone County, Kentucky. The name of the park comes from the Pleistocene megafauna fossils found there, including mammoths drawn to the location by a salt lick.",
+ "matters": "The site holds historical significance with fossil deposits of giant creatures like mammoths and mastodons, and it preserves evidence of ancient animal activity and human habitation.",
+ "id": "kybigbonelick",
+ "name": "Big Bone Lick State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3596,
+  "candidatesTokenCount": 86,
+  "totalTokenCount": 3682,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3596
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T14:14:14+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Black Rock Mountain State Park covers 1,743 acres in Rabun County, Georgia, in the Blue Ridge Mountains. Established in 1952, it is the state's highest state park and features sheer cliffs of dark-colored biotite gneiss, four peaks over 3,000 feet, and Black Rock Lake.",
+ "matters": "The park provides hiking trails through forests and mountain streams that connect to the Eastern Continental Divide and flow into the Chattooga River. It shelters diverse plant-filled coves and offers vistas extending into the Great Smoky Mountains National Park.",
+ "id": "gablackrockmountai",
+ "name": "Black Rock Mountain State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2962,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3007,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2962
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T14:26:19+00:00"
+}

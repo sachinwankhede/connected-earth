@@ -1,0 +1,21 @@
+{
+ "story": "Kentucky Dam Village State Resort Park is a public recreation area located on the northern shore of Kentucky Lake in Marshall County, Kentucky, United States. The state park features a convention center, 18-hole golf course, and lighted runway for light aircraft.",
+ "matters": "The park provides a public recreation area featuring a convention center, an 18-hole golf course, and a lighted runway for light aircraft.",
+ "id": "kykentuckydamvilla",
+ "name": "Kentucky Dam Village State Resort Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1475,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 1572,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1475
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T14:16:59+00:00"
+}

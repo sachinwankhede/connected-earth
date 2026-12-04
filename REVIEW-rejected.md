@@ -144,6 +144,36 @@ Story: Shakamak Prairie Nature Preserve is located in Indiana, USA. It is a natu
 
 Why: It serves as a habitat area recorded in the Global Biodiversity Information Facility database.
 
+## Dale Hollow Lake State Park (`kydalehollowlakest`) - matters has 79 characters (the place check needs 80 to 520)
+
+Story: Dale Hollow Lake State Park is a Kentucky state park located on the Frogue Peninsula on the northern shore of Dale Hollow Reservoir in Clinton and Cumberland counties. The park comprises 3,400 acres, and the lake comprises 27,600 acres.
+
+Why: The park and lake span across Clinton and Cumberland counties in Kentucky, USA.
+
+## Greenbo Lake State Resort Park (`kygreenbolakestate`) - matters has 64 characters (the place check needs 80 to 520)
+
+Story: Greenbo Lake State Resort Park is located in the northeastern part of Kentucky, USA, close to the town of Greenup. It is centered on the 300-acre Greenbo Lake and features over 25 miles of hiking, biking and horseback trails. The park includes a 36-room lodge and a 63-site campground.
+
+Why: The source text does not state why the place matters for nature.
+
+## Lake Cumberland State Resort Park (`kylakecumberlandst`) - matters has 49 characters (the place check needs 80 to 520)
+
+Story: Lake Cumberland State Resort Park is a public recreation area located in Kentucky, United States. The state park encompasses 3,117 acres.
+
+Why: The major feature of the area is Lake Cumberland.
+
+## C. Bickham Dickson Park - In Bossier Ph. (`lacbickhamdicksonp`) - story has 53 characters (the place check needs 120 to 620)
+
+Story: C. Bickham Dickson Park is located in Louisiana, USA.
+
+Why: The park hosts species records such as whitetaileddee and bobcat.
+
+## Fontainebleau State Park (`lafontainebleausta`) - matters has 47 characters (the place check needs 80 to 520)
+
+Story: Fontainebleau State Park is located in St. Tammany Parish, Louisiana, on the north shore of Lake Pontchartrain. The park is 2,800 acres in size and was once the site of a sugar cane plantation and brickyard. It is surrounded on three sides by water.
+
+Why: The park has a multitude of habitats for birds.
+
 ## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`) - story has 70 words (limit 60)
 
 Story: Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in southernmost Haida Gwaii, 130 kilometres off the mainland of British Columbia, Canada. It protects an archipelago of 138 islands, with close to 90% of the land being forested. The area ranges from deep fjords to rugged mountains and is cooperatively managed by the Council of the Haida Nation and the Government of Canada.

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in an appropriate tone for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Georgia Veterans State Park covers 1,308 acres on Lake Blackshear in Crisp County, west of Cordele, Georgia, and was established on December 4, 1946. It is a memorial to U.S. Veterans that features a museum with aircraft, vehicles, weapons, uniforms and other memorabilia.",
+ "matters": "The park provides a forest habitat in Georgia, USA, where species like the whitetailed deer and northern cardinal live near Lake Blackshear.",
+ "id": "gageorgiaveterans",
+ "name": "Georgia Veterans State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1639,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1684,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1639
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T14:33:06+00:00"
+}

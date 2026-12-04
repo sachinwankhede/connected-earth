@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-125 passed, 34 flagged. Read only these; the judge flags or passes and never edits.
+147 passed, 40 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -302,6 +302,16 @@ Story: Fenwick Island State Park covers 375 acres in Sussex County, Delaware, Un
 
 Why: The park borders both the Atlantic Ocean and Little Assawoman Bay, offering habitats associated with lakes and wetlands and supporting local wildlife species.
 
+## Fork Branch Nature Preserve (`deforkbranchnature`)
+
+Problems: spot check (Claude, 4 Dec): the place's Kind label leaked into the story ("is a forest" for a state park or a place that is not a forest); the current check refuses it, so the draft predates the fix
+
+Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Fork Branch Nature Preserve is a forest located in Delaware, USA. It is home to plants and animals such as the american beech, willow oak, american beaver, and white-tailed deer.
+
+Why: The preserve shelters various species that interact within its forest ecosystem.
+
 ## Killens Pond State Park (`dekillenspond`)
 
 Problems: The name 'Murderkill River' is potentially frightening or unsuited for a children's nature atlas.
@@ -311,6 +321,16 @@ Judge: While the name is historically accurate, it is inappropriate for a childr
 Story: Killens Pond State Park is a forest in Delaware, USA, located in Kent County. It surrounds a pond known as Killens Pond along the Murderkill River and opened to the public in 1965.
 
 Why: The park surrounds a 75-acre pond and the Murderkill River, offering trails and habitat for common game fish.
+
+## Lums Pond State Park (`delumspond`)
+
+Problems: spot check (Claude, 4 Dec): the place's Kind label leaked into the story ("is a forest" for a state park or a place that is not a forest); the current check refuses it, so the draft predates the fix
+
+Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Lums Pond State Park is a forest located near Bear, New Castle County, Delaware in the United States. It surrounds Lums Pond, which is the largest freshwater pond in Delaware. The park covers 1,790 acres and opened to the public in 1963.
+
+Why: The park surrounds Lums Pond, an impoundment built by the Chesapeake and Delaware Canal on St. Georges Creek. The pond supplies water and serves as a freshwater fishery.
 
 ## Thompson Island Nature Preserve (`dethompsonislandna`)
 
@@ -344,12 +364,41 @@ Why: The park contains pine flatwoods, oak and palm forests, and broad expanses 
 
 ## Faver-Dykes State Park (`flfaverdykes`)
 
-- spot check (Claude, 4 Dec): the place's Kind label leaked into the story ("is a forest" for a state park or a place that is not a forest); the current check refuses it, so the draft predates the fix
+Problems: spot check (Claude, 4 Dec): the place's Kind label leaked into the story ("is a forest" for a state park or a place that is not a forest); the current check refuses it, so the draft predates the fix
 
-## Fork Branch Nature Preserve (`deforkbranchnature`)
+Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-- spot check (Claude, 4 Dec): the place's Kind label leaked into the story ("is a forest" for a state park or a place that is not a forest); the current check refuses it, so the draft predates the fix
+Story: Faver-Dykes State Park is a Florida State Park located in Florida, USA, bordering Pellicer Creek. The park is a forest where activities include fishing, picnicking, boating, canoeing, camping, and wildlife viewing.
 
-## Lums Pond State Park (`delumspond`)
+Why: The park provides a home for various wildlife, including white-tailed deer, bobcats, river otters, and many birds such as bald eagles, falcons, hawks, egrets, wood storks, white ibis, wild turkeys, and herons.
 
-- spot check (Claude, 4 Dec): the place's Kind label leaked into the story ("is a forest" for a state park or a place that is not a forest); the current check refuses it, so the draft predates the fix
+## Wekiwa Springs State Park (`flwekiwasprings`)
+
+Problems: The source text does not mention the Wekiwa hydrobe or the Wekiwa siltsnail.
+
+Judge: The WHY IT MATTERS text includes information about specific snail species that is not present in the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Wekiwa Springs State Park is a 7,000-acre park in Apopka, Florida, located north of Orlando. It contains the head water of the Wekiva River and features a natural spring with crystal clear water and a year-round temperature of 72 °F.
+
+Why: The park shelters rare wildlife, including the Wekiwa hydrobe and the Wekiwa siltsnail, which are endemic to Wekiwa Springs and described as critically imperiled.
+
+## Werner-Boyce Salt Springs State Park (`flwernerboycesalts`)
+
+Problems: The text states the park is on the Atlantic coastal plain.
+
+Judge: The park is located on the Gulf of Mexico, which is part of the Gulf Coastal Plain, not the Atlantic coastal plain. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Werner-Boyce Salt Springs State Park is a Florida state park located in Pasco County, Florida near Port Richey, Florida, along the Gulf of Mexico on the Atlantic coastal plain. The park is named, in part, for a 98 meters deep saltwater spring in the park.
+
+Why: The park's wildlife include gray foxes, gopher tortoises, alligators, and West Indian manatees, as well as about 150 species of bird.
+
+## Fort Yargo State Park (`gafortyargo`)
+
+Problems: The text states the fort was built in 1793, while the source text states it was built in 1792.
+
+Judge: The date provided in the STORY text contradicts the date explicitly mentioned in the SOURCE TEXT. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Fort Yargo State Park is an 1,816-acre U.S. state park located in Winder, Georgia, situated between Athens and Atlanta. The park features a 260-acre lake with a public beach and a log fort built in 1793.
+
+Why: The park hosts Camp Will-A-Way, an accessible camp designed for individuals with developmental disabilities, in partnership with Camp Twin Lakes.
+

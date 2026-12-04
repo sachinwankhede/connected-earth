@@ -1,0 +1,21 @@
+{
+ "story": "Lake Fausse Pointe State Park is located in Iberia Parish, Louisiana and St. Martin Parish, Louisiana, USA. The park is 6,000 acres in size and was once the home of the Chitimacha Indians. It is home to a number of wild animal species, including whitetail deer, raccoons, black bears, armadillos, alligators, and bobcats.",
+ "matters": "The park is located adjacent to the Atchafalaya Basin and features an interpretive center providing information specific to the plants and animals found in the park.",
+ "id": "lalakefaussepointe",
+ "name": "Lake Fausse Pointe State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2886,
+  "candidatesTokenCount": 123,
+  "totalTokenCount": 3009,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2886
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T14:22:44+00:00"
+}

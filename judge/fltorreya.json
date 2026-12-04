@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Torreya State Park is a 13,735 acres Florida State Park located north of S.R 12 on the Apalachicola River, in northwestern Florida. It has one of the most variable terrains of any in Florida, featuring river swamps, high pinelands, extensive ravines, and high bluffs along the river.",
+ "matters": "It is named for the Florida Nutmeg trees, a rare species of Torreya tree endemic to the local east bank of the Apalachicola River's limestone bluffs, and serves as a home for endangered species like the few-flowered croomia.",
+ "id": "fltorreya",
+ "name": "Torreya State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2511,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2556,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2511
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T14:24:45+00:00"
+}

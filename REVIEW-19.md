@@ -72,21 +72,21 @@
 
 **Why it matters** (31 words): The site holds the ruined Taos Pueblo, which was built in 1664 by Indians escaping Spanish colonial rule in New Mexico. The foundations were reconstructed and designated a National Historic Landmark.
 
-## Mississippi River Floodplain (`mississippi`)
+## Tuttle Creek State Parks (`kstuttlecreekstate`)
 
-**Story** (35 words): The Mississippi River Floodplain is located in the St. Louis region, across Missouri and Illinois. It features lakes and wetlands along the river corridor. Wildlife found here include the canvasback duck, white-tailed deer, and muskrat.
+**Story** (23 words): Tuttle Creek State Parks are located in Kansas, USA. Species recorded near the park location include chinkapinoak, fragrantsumac, ozarkheartleaf, butterflymilkw, crownvetch, and indiangrass.
 
-**Why it matters** (28 words): The area is an important element of the Mississippi Flyway, which is a bird migration route used by about 40% of all North American migrating waterfowl and shorebirds.
+**Why it matters** (21 words): Recorded species at Tuttle Creek State Parks include birds and plants such as the northern cardinal, black-capped chickadee, and tufted titmouse.
 
-## Bennett Spring State Park (`mobennettspring`)
+## Barren River Lake State Resort Park (`kybarrenriverlakes`)
 
-**Story** (41 words): Bennett Spring State Park is a public recreation area in Missouri, USA, located in Bennett Springs. Centered on a spring that flows into the Niangua River, the park offers trout fishing for rainbow and brown trout, camping, hiking trails, and canoeing.
+**Story** (46 words): Barren River Lake State Resort Park covers 1,053 acres in Barren County, Kentucky, and extends into parts of Allen County and Monroe County. Dedicated in 1965, the park features Barren River Lake, an artificial lake created with the building of a 146-foot-high dam begun in 1960.
 
-**Why it matters** (23 words): The park is centered on a natural spring that averages 100 million gallons of daily flow and supplies water to a fish hatchery.
+**Why it matters** (26 words): Fishing is a major attraction at this park, and the lake contains several species of fish including crappie, smallmouth bass, white bass, and big channel catfish.
 
-## Big Lake State Park (`mobiglake`)
+## Big Bone Lick State Park (`kybigbonelick`)
 
-**Story** (33 words): Big Lake State Park is located in northwest Missouri, United States. Established in 1932, the 407-acre state park sits at the northern end of Big Lake, which is the state's largest oxbow lake.
+**Story** (37 words): Big Bone Lick State Park is located at Big Bone in Boone County, Kentucky. The name of the park comes from the Pleistocene megafauna fossils found there, including mammoths drawn to the location by a salt lick.
 
-**Why it matters** (16 words): The public recreation area provides space for activities such as boating, camping, picnicking, fishing, and swimming.
+**Why it matters** (26 words): The site holds historical significance with fossil deposits of giant creatures like mammoths and mastodons, and it preserves evidence of ancient animal activity and human habitation.
 

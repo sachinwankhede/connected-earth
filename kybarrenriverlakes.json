@@ -1,0 +1,21 @@
+{
+ "story": "Barren River Lake State Resort Park covers 1,053 acres in Barren County, Kentucky, and extends into parts of Allen County and Monroe County. Dedicated in 1965, the park features Barren River Lake, an artificial lake created with the building of a 146-foot-high dam begun in 1960.",
+ "matters": "Fishing is a major attraction at this park, and the lake contains several species of fish including crappie, smallmouth bass, white bass, and big channel catfish.",
+ "id": "kybarrenriverlakes",
+ "name": "Barren River Lake State Resort Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1779,
+  "candidatesTokenCount": 119,
+  "totalTokenCount": 1898,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1779
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T14:13:52+00:00"
+}

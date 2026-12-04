@@ -1,0 +1,21 @@
+{
+ "story": "John James Audubon State Park is located in Henderson, Kentucky, just south of the Ohio River. Spanning approximately 700 acres, it consists primarily of hilly forests with old-growth trees and a museum displaying original Audubon art.",
+ "matters": "Most of the park has been dedicated as a state nature preserve by the Office of Kentucky Nature Preserves. It shelters native plants and animals and provides programs focused on conservation.",
+ "id": "kyjohnjamesaudubon",
+ "name": "John James Audubon State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2634,
+  "candidatesTokenCount": 91,
+  "totalTokenCount": 2725,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2634
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T14:16:40+00:00"
+}

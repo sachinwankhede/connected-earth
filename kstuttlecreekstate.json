@@ -1,0 +1,21 @@
+{
+ "story": "Tuttle Creek State Parks are located in Kansas, USA. Species recorded near the park location include chinkapinoak, fragrantsumac, ozarkheartleaf, butterflymilkw, crownvetch, and indiangrass.",
+ "matters": "Recorded species at Tuttle Creek State Parks include birds and plants such as the northern cardinal, black-capped chickadee, and tufted titmouse.",
+ "id": "kstuttlecreekstate",
+ "name": "Tuttle Creek State Parks",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1486,
+  "candidatesTokenCount": 86,
+  "totalTokenCount": 1572,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1486
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T14:13:31+00:00"
+}

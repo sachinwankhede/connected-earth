@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Fort Mountain State Park is a forest in Georgia, USA, that covers 3,712 acres and was founded in 1938. It is named for an ancient 885-foot-long rock wall located on the peak. The park features a mixture of hardwood and pine forests, waterfalls, and a mountain lake.",
+ "matters": "Situated in the Chattahoochee National Forest, the park provides a protected habitat for diverse wildlife such as black bears and white-tailed deer. Its forests and trails support a local decomposer community, plants, and various animal species.",
+ "id": "gafortmountain",
+ "name": "Fort Mountain State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2082,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2127,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2082
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T14:27:39+00:00"
+}

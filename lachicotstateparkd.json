@@ -1,0 +1,21 @@
+{
+ "story": "Chicot State Park is located near Ville Platte in South Central Louisiana. Added to the Louisiana State Park system in 1939, this wildlife reserve features rolling hills surrounding Lake Chicot. It is home to wild animals such as whitetail deer, raccoons, coyotes, and bobcats.",
+ "matters": "The park includes the Louisiana State Arboretum State Preservation Area and its waters provide a habitat for largemouth bass, crappie, bluegill, and red-ear sunfish.",
+ "id": "lachicotstateparkd",
+ "name": "Chicot State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2018,
+  "candidatesTokenCount": 108,
+  "totalTokenCount": 2126,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2018
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T14:20:08+00:00"
+}

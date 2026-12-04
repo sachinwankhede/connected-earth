@@ -1,92 +1,92 @@
 # REVIEW-20.md
 
-## Big Sugar Creek State Park (`mobigsugarcreek`)
+## Blue Licks Battlefield State Resort Park (`kybluelicksbattlef`)
 
-**Story** (39 words): Big Sugar Creek State Park is a public recreation area encompassing more than 2,000 acres in southwest Missouri, United States. Established in 1992, the park features a three-mile-long trail for hiking and includes the Elk River Breaks Natural Area.
+**Story** (41 words): Blue Licks Battlefield State Resort Park is located near Mount Olivet, Kentucky in Robertson and Nicholas counties. The park encompasses 148 acres and features a nature preserve containing a cedar glade. Animals formerly gathered here to lick salt deposits from springs.
 
-**Why it matters** (23 words): The park matters because it was established to preserve part of the Elk River water system, which Big Sugar Creek is part of.
+**Why it matters** (34 words): The park features a nature preserve that is home to the federally endangered Short's goldenrod and the state threatened Great Plains Ladies'-tresses. The area once welcomed large numbers of herbivores like bison and elk.
 
-## Castlewood State Park (`mocastlewood`)
+## Green River Lake State Park (`kygreenriverlake`)
 
-**Story** (47 words): Castlewood State Park is a public recreation area and Missouri state park occupying 1,818 acres that straddles the Meramec River in St. Louis County, Missouri. Established in 1974, the park offers fishing, boating, and more than 26 miles of trails for hiking, mountain biking, and equestrian use.
+**Story** (29 words): Green River Lake State Park is located in Taylor County, Kentucky, four miles south of Campbellsville. Opened in 1969, the park encompasses 1,331 acres and features Green River Lake.
 
-**Why it matters** (23 words): The park acreage on the south side of the river is accessed from Lone Elk County Park and includes the World Bird Sanctuary.
+**Why it matters** (23 words): The park provides a public recreation area with a major lake feature that is populated with bass, bluegill, catfish, crappie, walleye, and muskie.
 
-## Cuivre River State Park (`mocuivreriver`)
+## Jenny Wiley State Resort Park (`kyjennywileystater`)
 
-**Story** (52 words): Cuivre River State Park covers more than 6,400 acres northeast of the city of Troy in the Lincoln Hills region of northeastern Missouri, United States. Its rugged landscapes range from native grasslands and savannas to limestone bluffs overlooking forested hills. The park began as a federal recreation demonstration area in the 1930s.
+**Story** (39 words): Jenny Wiley State Resort Park covers 2,871 acres in Kentucky, USA, featuring Dewey Lake as its centerpiece. Founded on January 1, 1954, it was named for pioneer woman Virginia Jenny Wiley. The area lies in a moist Appalachian environment.
 
-**Why it matters** (32 words): It encompasses the Lincoln Hills Natural Area and two designated wild areas named Big Sugar Creek and Northwoods. The park offers an extensive system of hiking trails plus swimming and camping facilities.
+**Why it matters** (21 words): The park preserves a moist Appalachian environment that includes Dewey Lake and a trail marking the path Wiley took to escape.
 
-## Current River State Park (`mocurrentriver`)
+## John James Audubon State Park (`kyjohnjamesaudubon`)
 
-**Story** (38 words): Current River State Park is a public recreation area occupying 839 acres along the Current River in Shannon County, Missouri. The park consists of land and buildings originally developed as the Alton Club in the 1930s and 1940s.
+**Story** (36 words): John James Audubon State Park is located in Henderson, Kentucky, just south of the Ohio River. Spanning approximately 700 acres, it consists primarily of hilly forests with old-growth trees and a museum displaying original Audubon art.
 
-**Why it matters** (18 words): Rustic buildings associated with the Alton Club were added to the National Register of Historic Places in 2005.
+**Why it matters** (31 words): Most of the park has been dedicated as a state nature preserve by the Office of Kentucky Nature Preserves. It shelters native plants and animals and provides programs focused on conservation.
 
-## Edward "ted" and Pat Jones-confluence Point State Park (`moedwardtedandp`)
+## Kentucky Dam Village State Resort Park (`kykentuckydamvilla`)
 
-**Story** (15 words): Edward "ted" and Pat Jones-confluence Point State Park is a forest located in Missouri, USA.
+**Story** (41 words): Kentucky Dam Village State Resort Park is a public recreation area located on the northern shore of Kentucky Lake in Marshall County, Kentucky, United States. The state park features a convention center, 18-hole golf course, and lighted runway for light aircraft.
 
-**Why it matters** (28 words): The park is in Missouri, USA, where state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+**Why it matters** (22 words): The park provides a public recreation area featuring a convention center, an 18-hole golf course, and a lighted runway for light aircraft.
 
-## Elephant Rocks State Park (`moelephantrocks`)
+## Pine Mountain State Resort Park (`kypinemountainstat`)
 
-**Story** (46 words): Elephant Rocks State Park is a geologic reserve in the Saint Francois Mountains in the U.S. state of Missouri. It features large granite boulders formed 1.4 billion years ago that resemble a train of pink circus elephants. The land was donated to the state in 1967.
+**Story** (31 words): Pine Mountain State Resort Park is located in southeastern Kentucky, United States, on part of the Pine Mountain ridge in the Appalachians. Opened in 1924, it is Kentucky's first state park.
 
-**Why it matters** (24 words): The park preserves a unique outcropping of Precambrian granite and includes an abandoned quarry. It is managed by the Missouri Department of Natural Resources.
+**Why it matters** (19 words): A portion of the park is legally dedicated as a nature preserve by the Office of Kentucky Nature Preserves.
 
-## Finger Lakes State Park (`mofingerlakes`)
+## Taylorsville Lake State Park (`kytaylorsvillelake`)
 
-**Story** (59 words): Finger Lakes State Park is an unusual public recreation area in Boone County near the city of Columbia, Missouri, because the site was reclaimed after having been strip mined for coal. It consists of 1,138 acres and is adjacent to the Rocky Fork Lakes Conservation Area. The park features many hills and gullies crossed by trails for off-road vehicles.
+**Story** (34 words): Taylorsville Lake State Park is a public recreation area encompassing more than 1,650 acres in Spencer County, Kentucky. Its major feature is Taylorsville Lake, which extends into parts of Anderson County and Nelson County.
 
-**Why it matters** (31 words): The park is one of two state parks in Missouri used for off-road vehicles. Its history is connected to mining, and it demonstrates the conversion of strip-mined land to recreational use.
+**Why it matters** (26 words): Fishing is the main attraction because Taylorsville Lake is the most heavily stocked lake in the Commonwealth of Kentucky, known for its bluegill, bass, and crappie.
 
-## Grand Gulf State Park (`mograndgulf`)
+## Bayou Segnette State Park (`labayousegnette`)
 
-**Story** (11 words): Grand Gulf State Park is a forest located in Missouri, USA.
+**Story** (45 words): Bayou Segnette State Park is located in Louisiana, USA, in Westwego, Jefferson Parish, southwest of New Orleans, on the west bank of the Mississippi River. Not far from the urban center of New Orleans, it features access to two types of wetlands, swamp and marsh.
 
-**Why it matters** (12 words): The park is part of the state parks system of Missouri, USA.
+**Why it matters** (22 words): Saltwater intrusion coming into the canals from the Gulf of Mexico created the marsh, forming a remarkable habitat for plant and wildlife.
 
-## Ha Ha Tonka State Park (`mohahatonka`)
+## Big Cypress State Park (`labigcypress`)
 
-**Story** (28 words): Ha Ha Tonka State Park is located in Missouri, USA. It features the ruins of an early 20th-century stone mansion modeled after European castles of the 16th century.
+**Story** (22 words): Big Cypress State Park is located in Louisiana, USA. It features species such as the northern cardinal, Carolina chickadee, and American crow.
 
-**Why it matters** (25 words): The park features caves, sinkholes, and bluffs overlooking the lake, serving as a prominent example of karst topography shaped by the dissolution of soluble bedrock.
+**Why it matters** (14 words): It shelters a variety of local plant and animal species recorded within its area.
 
-## Harry S Truman State Park (`moharrystruman`)
+## Bogue Chitto State Park (`laboguechitto`)
 
-**Story** (26 words): Harry S Truman State Park occupies 1,440 acres on a peninsula on Truman Lake in Missouri, USA. The park is a public recreation area near Warsaw.
+**Story** (41 words): Bogue Chitto State Park is a Louisiana state park in Washington Parish. It is 1,786 acres in size and opened to the public on August 28, 2010. The site features a gorge known as Fricke's Cave, which contains delicate sandstone formations.
 
-**Why it matters** (9 words): Truman Lake is an impoundment of the Osage River.
+**Why it matters** (15 words): The state park contains small streams, cypress-tupelo swamps, and both upland and bottomland hardwood forests.
 
-## Hawn State Park (`mohawn`)
+## Chemin-A-Haut State Park (`lacheminahaut`)
 
-**Story** (43 words): Hawn State Park is a forest located in Missouri, USA. The nearly 5,000 acres include three state-designated natural areas: Pickle Creek, LaMotte Sandstone Barrens, and Botkins Pine Woods. The first 1500 acres were willed to the state in 1952 by Helen Coffer Hawn.
+**Story** (39 words): Chemin-A-Haut State Park is a 503-acre site located in northern Morehouse Parish, Louisiana. Much of the park is on a high bluff overlooking winding Bayou Bartholomew. Chemin-A-Haut was one of the earliest additions to the Louisiana State Park system.
 
-**Why it matters** (25 words): The park includes three state-designated natural areas: Pickle Creek, LaMotte Sandstone Barrens, and Botkins Pine Woods. Orchid Valley is also considered part of the park.
+**Why it matters** (33 words): Bayou Bartholomew contains over 115 fish species, one of the highest counts of any stream in North America. The Nature Conservancy in Louisiana acquired the 247-acre DeBlieux tract to add to the park.
 
-## Knob Noster State Park (`moknobnoster`)
+## Chicot State Park (`lachicotstateparkd`)
 
-**Story** (44 words): Pin Oak Slough Natural Area is a four-acre section of Knob Noster State Park in Missouri, United States. It is a wet-mesic forest and shrub swamp located in a former oxbow slough of Clearfork Creek. Water pools there during spring to form vernal pools.
+**Story** (44 words): Chicot State Park is located near Ville Platte in South Central Louisiana. Added to the Louisiana State Park system in 1939, this wildlife reserve features rolling hills surrounding Lake Chicot. It is home to wild animals such as whitetail deer, raccoons, coyotes, and bobcats.
 
-**Why it matters** (25 words): The area shelters the rare pale green orchid. Trees growing in the natural area include pin oak, swamp white oak, bur oak, and silver maple.
+**Why it matters** (24 words): The park includes the Louisiana State Arboretum State Preservation Area and its waters provide a habitat for largemouth bass, crappie, bluegill, and red-ear sunfish.
 
-## Lake of The Ozarks State Park (`molakeoftheozarks`)
+## Fairview-Riverside State Park (`lafairviewriversid`)
 
-**Story** (33 words): Lake of The Ozarks State Park is a forest located in Missouri, USA. It is part of the system administered by the Division of State Parks of the Missouri Department of Natural Resources.
+**Story** (37 words): Fairview-Riverside State Park is located in Louisiana, United States, 2 miles east of Madisonville. Its 99 acres are set along the banks of the Tchefuncte River. Within the park is the Otis House Museum, built in 1885.
 
-**Why it matters** (20 words): The park belongs to the state parks system of Missouri, which includes a total of 93 parks and historic sites.
+**Why it matters** (32 words): The park provides 100 campsites, a short nature trail, and a boardwalk that reveals forested wetlands along the Tchefuncte River. Visitors go to Fairview-Riverside to camp and for water sports and fishing.
 
-## Lewis and Clark State Park (`molewisandclark`)
+## Lake Bistineau State Park (`lalakebistineau`)
 
-**Story** (12 words): Lewis and Clark State Park is a forest located in Missouri, USA.
+**Story** (38 words): Lake Bistineau State Park is located in Doyline in Webster Parish, in the U.S. state of Louisiana. Opened in 1938, it is one of twenty-two state parks in Louisiana. The park offers over 10 miles of hiking trails.
 
-**Why it matters** (27 words): In the U.S. state of Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+**Why it matters** (21 words): Lake Bistineau was created by a flood after a log jam in 1800, and construction on a dam began in 1935.
 
-## Long Branch State Park (`molongbranch`)
+## Lake Bruin State Park (`lalakebruin`)
 
-**Story** (53 words): Long Branch State Park occupies 1,828 acres adjacent to the Long Branch Reservoir in Macon County, Missouri. Created in 1983, the public recreation area consists of three units located some two miles west of Macon. The large public acreage surrounding the lake provides opportunities for viewing white-tailed deer, wild turkey, and migratory waterfowl.
+**Story** (53 words): Lake Bruin State Park is a state park located in Louisiana on the shore of Lake Bruin. The park was initially a fish hatchery operated from 1928 until 1956 before joining the State Parks System. Baldcypress is the major tree in the park, which is home to many species of birds and fish.
 
-**Why it matters** (19 words): The park provides opportunities for viewing white-tailed deer, wild turkey, and migratory waterfowl in the U.S. state of Missouri.
+**Why it matters** (27 words): Lake Bruin was originally part of the Mississippi River before it changed its course, and the park now provides habitats for local birds, fish, and baldcypress trees.
 

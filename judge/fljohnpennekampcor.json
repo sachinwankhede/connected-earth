@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, well-written, and appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "John Pennekamp Coral Reef State Park is located on Key Largo in Florida and was the first underwater park in the United States. It opened in 1963 and includes around 70 square nautical miles of adjacent Atlantic Ocean waters. The primary attractions are the coral reefs and associated marine life.",
+ "matters": "The Florida Keys are among the only living coral reef formations in the continental United States. The park helps protect these reefs from damage and preserves their marine life.",
+ "id": "fljohnpennekampcor",
+ "name": "John Pennekamp Coral Reef State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2643,
+  "candidatesTokenCount": 38,
+  "totalTokenCount": 2681,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2643
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T14:22:58+00:00"
+}

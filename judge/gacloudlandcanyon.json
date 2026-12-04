@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Cloudland Canyon State Park covers 3,485 acres on the western edge of Lookout Mountain in Georgia, USA. The canyon is more than 1,000 feet deep and features rugged geology, waterfalls, and steep sandstone bluffs.",
+ "matters": "The park's diverse forests and streams provide a protected habitat for native trees, flowers, and animals such as the black bear and whitetailed deer.",
+ "id": "gacloudlandcanyon",
+ "name": "Cloudland Canyon State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3176,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3221,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3176
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T14:26:51+00:00"
+}

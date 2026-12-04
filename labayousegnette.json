@@ -1,0 +1,21 @@
+{
+ "story": "Bayou Segnette State Park is located in Louisiana, USA, in Westwego, Jefferson Parish, southwest of New Orleans, on the west bank of the Mississippi River. Not far from the urban center of New Orleans, it features access to two types of wetlands, swamp and marsh.",
+ "matters": "Saltwater intrusion coming into the canals from the Gulf of Mexico created the marsh, forming a remarkable habitat for plant and wildlife.",
+ "id": "labayousegnette",
+ "name": "Bayou Segnette State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1759,
+  "candidatesTokenCount": 92,
+  "totalTokenCount": 1851,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1759
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T14:18:15+00:00"
+}
