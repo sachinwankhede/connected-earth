@@ -1,1 +1,1 @@
-{"sid":"capreolus-pygargus","prey":{"betula-ermanii":{"ev":["a"],"k":"e"},"carex-atrata":{"ev":["a"],"k":"e"},"pinus-sibirica":{"ev":["a"],"k":"e"},"stipa":{"ev":["a"],"k":"e"}}}
+{"sid":"capreolus-pygargus","prey":{"betula-ermanii":{"ev":["gg","Capreolus","Betula"],"k":"e","src":"globi-recheck","at":"2026-12-04"},"carex-atrata":{"ev":["gg","Capreolus","Carex"],"k":"e","src":"globi-recheck","at":"2026-12-04"},"pinus-sibirica":{"ev":["gg","Capreolus","Pinus"],"k":"e","src":"globi-recheck","at":"2026-12-04"},"stipa":{"ev":["a"],"k":"e","src":"globi-asked","at":"2026-12-04"}}}

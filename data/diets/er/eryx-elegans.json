@@ -1,1 +1,1 @@
-{"sid":"eryx-elegans","prey":{"alticola-argentatus":{"ev":["a"],"k":"e"},"cricetulus-migratorius":{"ev":["a"],"k":"e"},"paralaudakia-himalayana":{"ev":["a"],"k":"e"}}}
+{"sid":"eryx-elegans","prey":{"alticola-argentatus":{"ev":["a"],"k":"e","src":"globi-asked","at":"2026-12-04"},"cricetulus-migratorius":{"ev":["gg","Eryx","Cricetulus"],"k":"e","src":"globi-recheck","at":"2026-12-04"},"paralaudakia-himalayana":{"ev":["gg","Eryx","Paralaudakia"],"k":"e","src":"globi-recheck","at":"2026-12-04"}}}
