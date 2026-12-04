@@ -67,6 +67,7 @@ def build(e, pid):
         label = '%s -> %s' % (name(s), name(t))
         if not x: gaps.append(label + ' (no evidence entry)'); continue
         code, eater, food = x[0], x[1] if len(x) > 1 else None, x[2] if len(x) > 2 else None
+        if code == 'w': rows.append('| %s | w | Wikipedia article %s | not a GloBI link |' % (label, eater)); continue
         if code == 'a' or not eater: gaps.append(label + ' (no GloBI record found; from general ecology)'); continue
         if n >= MAX_LINKS: gaps.append(label + ' (not queried this run)'); continue
         n += 1; res = globi(eater, food)
