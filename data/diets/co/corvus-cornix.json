@@ -1,1 +1,1 @@
-{"sid":"corvus-cornix","prey":{"apodemus-flavicollis":{"ev":["a"],"k":"e"},"cervus-elaphus":{"ev":["a"],"k":"s"},"rupicapra-rupicapra":{"ev":["a"],"k":"s"},"sus-scrofa":{"ev":["a"],"k":"s"}}}
+{"sid":"corvus-cornix","prey":{"apodemus-flavicollis":{"ev":["gg","Corvus","Apodemus"],"k":"e","src":"globi-recheck","at":"2026-12-04"},"cervus-elaphus":{"ev":["a"],"k":"s","src":"globi-asked","at":"2026-12-04"},"rupicapra-rupicapra":{"ev":["a"],"k":"s","src":"globi-asked","at":"2026-12-04"},"sus-scrofa":{"ev":["a"],"k":"s","src":"globi-asked","at":"2026-12-04"}}}

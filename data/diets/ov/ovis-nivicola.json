@@ -1,1 +1,1 @@
-{"sid":"ovis-nivicola","prey":{"chamaenerion-angustifolium":{"ev":["a"],"k":"e"},"salix-polaris":{"ev":["a"],"k":"e"},"vaccinium-uliginosum":{"ev":["a"],"k":"e"}}}
+{"sid":"ovis-nivicola","prey":{"chamaenerion-angustifolium":{"ev":["gg","Ovis","Chamaenerion"],"k":"e","src":"globi-recheck","at":"2026-12-04"},"salix-polaris":{"ev":["gg","Ovis","Salix"],"k":"e","src":"globi-recheck","at":"2026-12-04"},"vaccinium-uliginosum":{"ev":["gg","Ovis","Vaccinium"],"k":"e","src":"globi-recheck","at":"2026-12-04"}}}

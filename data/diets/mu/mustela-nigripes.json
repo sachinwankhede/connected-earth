@@ -1,1 +1,1 @@
-{"sid":"mustela-nigripes","prey":{"cynomys-ludovicianus":{"ev":["gg","Mustela nigripes","Cynomys ludovicianus"],"k":"e"},"peromyscus-maniculatus":{"ev":["a"],"k":"e"},"sylvilagus-audubonii":{"ev":["a"],"k":"e"}}}
+{"sid":"mustela-nigripes","prey":{"cynomys-ludovicianus":{"ev":["gg","Mustela nigripes","Cynomys ludovicianus"],"k":"e"},"peromyscus-maniculatus":{"ev":["gg","Mustela","Peromyscus"],"k":"e","src":"globi-recheck","at":"2026-12-04"},"sylvilagus-audubonii":{"ev":["gg","Mustela","Sylvilagus"],"k":"e","src":"globi-recheck","at":"2026-12-04"}}}

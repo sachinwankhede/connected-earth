@@ -1,1 +1,1 @@
-{"sid":"grus-japonensis","prey":{"apodemus-agrarius":{"ev":["a"],"k":"e"},"elaphe-dione":{"ev":["a"],"k":"e"},"oryza-sativa":{"ev":["a"],"k":"e"},"phragmites":{"ev":["a"],"k":"e"}}}
+{"sid":"grus-japonensis","prey":{"apodemus-agrarius":{"ev":["gg","Grus","Apodemus"],"k":"e","src":"globi-recheck","at":"2026-12-04"},"elaphe-dione":{"ev":["gg","Grus","Elaphe"],"k":"e","src":"globi-recheck","at":"2026-12-04"},"oryza-sativa":{"ev":["gg","Grus","Oryza"],"k":"e","src":"globi-recheck","at":"2026-12-04"},"phragmites":{"ev":["a"],"k":"e","src":"globi-asked","at":"2026-12-04"}}}

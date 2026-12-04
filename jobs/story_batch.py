@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """story_batch.py: turn the judged story drafts into ONE batch for a data pull request (#779 step c).
-Usage: story_batch.py <drafts dir> [--data data/places] [--n 25] [--min 1] [--body batch-body.md]   (--min: exit 3, nothing written, when fewer judge-passed drafts qualify; the hourly run uses 10)
+Usage: story_batch.py <drafts dir> [--data data/places] [--n 25] [--min 1] [--body batch-body.md] [--research <research checkout>]   (--research: check every draft again against the current rules; --min: exit 3, nothing written, when fewer judge-passed drafts qualify; the hourly run uses 10)
   <drafts dir>  a checkout of the `gemini-stories` branch (the writer's <id>.json, the judge's judge/<id>.json and judge/rejected/<id>.json)
 What goes in the batch: the first N drafts (id order) that the judge PASSED (judge/<id>.json exists, no judge/rejected/<id>.json), whose place file exists and has no story yet. A draft the judge flagged, one
 the judge has not read yet, and one the checks rejected stay out and are only counted and listed in the pull request body. The chosen stories are written into the place files with promote_stories.promote (the
@@ -17,11 +17,13 @@ def load(d, sub=''):
         if 'id' in x: out[x['id']] = x
     return out
 
-def select(drafts_dir, data_dir, n):
-    """-> (chosen drafts in id order, flagged {id: record}, counts). A draft counts as passed only when the judge's pass file exists and its flag file does not."""
+def select(drafts_dir, data_dir, n, research_dir=None):
+    """-> (chosen drafts in id order, flagged {id: record}, counts). A draft counts as passed only when the judge's pass file exists and its flag file does not.
+    With `research_dir` (a checkout of the `research` branch) every draft is checked again against the CURRENT rules (gemini_stories.check, with the place's Kind label) before it can be chosen: a draft written before a rule
+    existed never ships (4 Dec: three drafts that leaked the Kind label were judged and passed before the #1315 fix). A draft with no research text to check against is left out too."""
     drafts = {i: d for i, d in load(drafts_dir).items() if 'story' in d and 'matters' in d}
     passed, flagged = load(drafts_dir, 'judge'), load(drafts_dir, os.path.join('judge', 'rejected'))
-    rejected = load(drafts_dir, 'rejected'); chosen = []; has_story = missing = short = 0
+    rejected = load(drafts_dir, 'rejected'); chosen = []; has_story = missing = short = stale = 0; stale_why = {}
     for pid in sorted(drafts):
         if pid not in passed or pid in flagged: continue
         f = os.path.join(data_dir, pid + '.json')
@@ -30,9 +32,14 @@ def select(drafts_dir, data_dir, n):
         if p.get('story') or p.get('matters'): has_story += 1; continue
         sc, wc = gemini_stories.STORY_CHARS, gemini_stories.WHY_CHARS
         if not (sc[0] <= len(drafts[pid]['story']) <= sc[1] and wc[0] <= len(drafts[pid]['matters']) <= wc[1]): short += 1; continue   # the place check would refuse it and fail the whole batch (14 Nov: two thin drafts did)
+        if research_dir is not None:
+            rf = os.path.join(research_dir, pid + '.md')
+            if not os.path.exists(rf): stale += 1; stale_why[pid] = 'no research text to check against'; continue
+            with open(rf, encoding='utf-8') as h: why = gemini_stories.check(drafts[pid], h.read(), p.get('kind', ''))
+            if why: stale += 1; stale_why[pid] = why; continue
         chosen.append(dict(drafts[pid], judge=passed[pid]))
     unjudged = sorted(i for i in drafts if i not in passed and i not in flagged)
-    return chosen[:n], flagged, dict(drafts=len(drafts), passed=len(passed), flagged=len(flagged), rejected=len(rejected), unjudged=len(unjudged), qualified=len(chosen), has_story=has_story, missing_place=missing, short=short)
+    return chosen[:n], flagged, dict(drafts=len(drafts), passed=len(passed), flagged=len(flagged), rejected=len(rejected), unjudged=len(unjudged), qualified=len(chosen), has_story=has_story, missing_place=missing, short=short, stale=stale, stale_why=stale_why)
 
 def spot_ids(chosen, k=10):
     """k evenly spaced items (all of them when there are fewer)."""
@@ -44,7 +51,7 @@ def words(s): return len(s.split())
 def body(chosen, flagged, c):
     models = sorted({d.get('model', '') for d in chosen if d.get('model')}); jmodels = sorted({d['judge'].get('model', '') for d in chosen if d['judge'].get('model')})
     L = ['Part of #779 (story pipeline). Merging this pull request is the approval of these stories: the diff is the review.', '',
-         '**%d stories** are in this batch (of %d that qualify). %d drafts so far: %d judge-passed, %d flagged by the judge (not here), %d rejected by the checks, %d not judged yet.' % (len(chosen), c['qualified'], c['drafts'], c['passed'], c['flagged'], c['rejected'], c['unjudged']) + (' %d judge-passed drafts were left out because they are too short for the place check (story under %d or why under %d characters); they stay on `gemini-stories`.' % (c['short'], gemini_stories.STORY_CHARS[0], gemini_stories.WHY_CHARS[0]) if c.get('short') else ''), '',
+         '**%d stories** are in this batch (of %d that qualify). %d drafts so far: %d judge-passed, %d flagged by the judge (not here), %d rejected by the checks, %d not judged yet.' % (len(chosen), c['qualified'], c['drafts'], c['passed'], c['flagged'], c['rejected'], c['unjudged']) + (' %d judge-passed drafts were left out because they are too short for the place check (story under %d or why under %d characters); they stay on `gemini-stories`.' % (c['short'], gemini_stories.STORY_CHARS[0], gemini_stories.WHY_CHARS[0]) if c.get('short') else '') + (' %d judge-passed drafts were left out because the current checks refuse them (a rule written after the draft): %s.' % (c['stale'], '; '.join('`%s` (%s)' % kv for kv in sorted(c['stale_why'].items()))) if c.get('stale') else ''), '',
          '## Sources and licences',
          'Each story and "why it matters" line was drafted by Gemini (%s) from the place\'s research text on the `research` branch (Wikipedia text, CC BY-SA 4.0, and the other hosts in `lib/allowed_sources.json`), and only from it: the checks refuse a number or a name that is not in that text, a story over 60 words and a why line over 40. A second model (%s) then read each story against the same text and passed it; the ones it flagged are not in this pull request. The judge and the writer share the research text, so an error in the source passes both.' % (', '.join(models) or 'n/a', ', '.join(jmodels) or 'n/a'), '',
          '## In this batch', '', '| place | id | story words | why words | writer | judge |', '|---|---|---|---|---|---|']
@@ -61,7 +68,8 @@ def main():
     if not a or a[0].startswith('--'): print(__doc__); sys.exit(2)
     opt = lambda k, d: a[a.index(k) + 1] if k in a else d
     data, n, out = opt('--data', 'data/places'), int(opt('--n', '25')), opt('--body', 'batch-body.md')
-    chosen, flagged, c = select(a[0], data, n); print(json.dumps(c))
+    chosen, flagged, c = select(a[0], data, n, opt('--research', None)); print(json.dumps({k: v for k, v in c.items() if k != 'stale_why'}))
+    for k, v in sorted(c['stale_why'].items()): print('left out (current checks):', k, '-', v)
     minimum = int(opt('--min', '1'))
     if len(chosen) < max(1, minimum): print('nothing qualifies' if not chosen else 'only %d qualify, fewer than --min %d' % (len(chosen), minimum)); sys.exit(3)
     tmp = tempfile.mkdtemp()

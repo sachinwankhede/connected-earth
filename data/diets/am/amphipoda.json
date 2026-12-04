@@ -1,1 +1,1 @@
-{"sid":"amphipoda","prey":{"zostera-marina":{"ev":["a"],"k":"e"},"macrocystis":{"ev":["a"],"k":"e"}}}
+{"sid":"amphipoda","prey":{"macrocystis":{"ev":["gg","Amphipoda","Macrocystis"],"k":"e","src":"globi-recheck","at":"2026-12-04"},"zostera-marina":{"ev":["gg","Amphipoda","Zostera"],"k":"e","src":"globi-recheck","at":"2026-12-04"}}}

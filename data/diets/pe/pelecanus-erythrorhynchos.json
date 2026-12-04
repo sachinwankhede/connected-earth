@@ -1,1 +1,1 @@
-{"sid":"pelecanus-erythrorhynchos","prey":{"anchoa-mitchilli":{"ev":["a"],"k":"e"},"brevoortia-patronus":{"ev":["a"],"k":"e"},"dorosoma-cepedianum":{"ev":["a"],"k":"e"}}}
+{"sid":"pelecanus-erythrorhynchos","prey":{"anchoa-mitchilli":{"ev":["gg","Pelecanus","Anchoa"],"k":"e","src":"globi-recheck","at":"2026-12-04"},"brevoortia-patronus":{"ev":["gg","Pelecanus","Brevoortia"],"k":"e","src":"globi-recheck","at":"2026-12-04"},"dorosoma-cepedianum":{"ev":["a"],"k":"e","src":"globi-asked","at":"2026-12-04"}}}

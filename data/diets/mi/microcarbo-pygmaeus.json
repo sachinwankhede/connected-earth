@@ -1,1 +1,1 @@
-{"sid":"microcarbo-pygmaeus","prey":{"cyprinus-carpio":{"ev":["a"],"k":"e"},"mugil-cephalus":{"ev":["a"],"k":"e"},"pelophylax-ridibundus":{"ev":["g","Microcarbo pygmaeus","Pelophylax ridibundus"],"k":"e"}}}
+{"sid":"microcarbo-pygmaeus","prey":{"cyprinus-carpio":{"ev":["gg","Microcarbo","Cyprinus"],"k":"e","src":"globi-recheck","at":"2026-12-04"},"mugil-cephalus":{"ev":["a"],"k":"e","src":"globi-asked","at":"2026-12-04"},"pelophylax-ridibundus":{"ev":["g","Microcarbo pygmaeus","Pelophylax ridibundus"],"k":"e"}}}
