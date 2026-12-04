@@ -90,7 +90,7 @@ class RunTests(unittest.TestCase):
 
     def test_the_prompt_asks_for_fewer_words_than_the_limits_and_bans_coordinates(self):
         self.assertIn('at most %d words' % (g.STORY_WORDS - 10), g.SYSTEM); self.assertIn('at most %d words' % (g.WHY_WORDS - 6), g.SYSTEM)
-        self.assertIn('Never write latitude or longitude', g.SYSTEM); self.assertEqual(g.PROMPT_VERSION, 'stories-3')
+        self.assertIn('Never write latitude or longitude', g.SYSTEM); self.assertEqual(g.PROMPT_VERSION, 'stories-4'); self.assertIn('category word', g.SYSTEM)
 
     def test_a_rejected_draft_is_not_chosen_again_unless_asked_and_a_written_one_never(self):
         self.draft('aa', rejected='numbers not in the research text: 1999'); self.draft('bb')
@@ -344,6 +344,19 @@ class StoryBatchTests(unittest.TestCase):
         chosen, flagged, c = self.sb.select(self.dr, self.da, 5)
         self.assertEqual([x['id'] for x in chosen], ['a']); self.assertEqual((c['qualified'], c['short']), (1, 2))
         self.assertIn('2 judge-passed drafts were left out', self.sb.body(chosen, flagged, c))
+
+    def test_a_draft_written_before_a_rule_is_checked_again_against_the_research_text_and_its_kind(self):
+        self.draft('a', 'ok'); self.draft('b', 'ok'); self.draft('c', 'ok')
+        rd = os.path.join(self.d, 'research'); os.makedirs(rd)
+        for pid, kind in (('a', 'Forest'), ('b', 'Forest')):
+            self.put(os.path.join(self.da, pid + '.json'), {'id': pid, 'name': pid, 'kind': kind})
+        for pid in ('a', 'b'): open(os.path.join(rd, pid + '.md'), 'w').write('Park text. ' * 5)
+        with mock.patch.object(self.sb.gemini_stories, 'check', side_effect=lambda d, src, kind: 'states the Kind label (Forest), which the Wikipedia text does not say' if d['id'] == 'b' else None):
+            chosen, flagged, c = self.sb.select(self.dr, self.da, 5, rd)
+        self.assertEqual([x['id'] for x in chosen], ['a'])   # b is refused by the current check, c has no research text
+        self.assertEqual((c['stale'], sorted(c['stale_why'])), (2, ['b', 'c']))
+        self.assertIn('2 judge-passed drafts were left out because the current checks refuse them', self.sb.body(chosen, flagged, c))
+        self.assertEqual(len(self.sb.select(self.dr, self.da, 5)[0]), 3)   # without --research nothing changes
 
     def test_a_pass_file_does_not_count_when_a_flag_file_also_exists(self):
         self.draft('a', 'ok'); self.put(os.path.join(self.dr, 'judge', 'rejected', 'a.json'), {'id': 'a', 'rejected': 'x'})
