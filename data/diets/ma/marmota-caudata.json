@@ -1,1 +1,1 @@
-{"sid":"marmota-caudata","prey":{"carex":{"ev":["a"],"k":"e"},"leymus":{"ev":["a"],"k":"e"},"oxytropis":{"ev":["a"],"k":"e"}}}
+{"sid":"marmota-caudata","prey":{"carex":{"ev":["gg","Marmota","Carex"],"k":"e","src":"globi-recheck","at":"2026-12-04"},"leymus":{"ev":["a"],"k":"e","src":"globi-asked","at":"2026-12-04"},"oxytropis":{"ev":["gg","Marmota","Oxytropis"],"k":"e","src":"globi-recheck","at":"2026-12-04"}}}

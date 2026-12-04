@@ -1,1 +1,1 @@
-{"sid":"peromyscus-melanotis","prey":{"danaus-plexippus":{"ev":["a"],"k":"e"},"pinus":{"ev":["a"],"k":"e"},"quercus":{"ev":["a"],"k":"e"}}}
+{"sid":"peromyscus-melanotis","prey":{"danaus-plexippus":{"ev":["a"],"k":"e","src":"globi-asked","at":"2026-12-04"},"pinus":{"ev":["gg","Peromyscus","Pinus"],"k":"e","src":"globi-recheck","at":"2026-12-04"},"quercus":{"ev":["a"],"k":"e","src":"globi-asked","at":"2026-12-04"}}}
