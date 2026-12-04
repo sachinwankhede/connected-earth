@@ -12,11 +12,11 @@ MODELS = ('gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-3.8-flash') 
 MODEL = os.environ.get('GEMINI_MODEL') or MODELS[0]   # one model, or several separated by commas: tried in that order, the next one takes over when a model is out of quota or stays busy
 URL = api.URL
 MAX_ROWS = 150; PAGE = 15; MAX_OUT = 600; GAP = api.GAP; MAX_WAIT = api.MAX_WAIT; RESEARCH_CHARS = 30000
-PROMPT_VERSION = 'stories-3'
+PROMPT_VERSION = 'stories-4'
 STORY_WORDS = contracts.STORY_WORDS; WHY_WORDS = contracts.WHY_WORDS
 STORY_CHARS = contracts.STORY_CHARS; WHY_CHARS = contracts.WHY_CHARS   # the place check in build/validate.py refuses anything outside these, so a draft outside them can never go in a batch (#779, 14 Nov)
 SYSTEM = ('You write two short texts about a protected natural place for a children-friendly nature atlas. Use ONLY facts stated in the SOURCE TEXT: no outside knowledge, no guesses. '
-          'Every number, name, date and place name you write must appear in the source text. If the source does not support a fact, leave it out. Plain sentences, no marketing words, no lists, no bold. Never write latitude or longitude coordinates; say the region or country instead, and open with what makes the place special.\n'
+          'Every number, name, date and place name you write must appear in the source text. If the source does not support a fact, leave it out. Do not describe the place with a category word such as forest, preserve, wetland, lake or reserve unless the SOURCE TEXT itself calls this place that; say what the text says it is (for example a state park). Plain sentences, no marketing words, no lists, no bold. Never write latitude or longitude coordinates; say the region or country instead, and open with what makes the place special.\n'
           '"story": 2 to 3 sentences, at most %d words: where the place is, how big or how old, and what lives or is special there.\n'
           '"matters": 1 to 2 sentences, at most %d words: why the place matters for nature (a species it shelters, a larger ecosystem it belongs to, a connection to other places).\n'
           'Examples of the style (do not copy their facts):\n'
