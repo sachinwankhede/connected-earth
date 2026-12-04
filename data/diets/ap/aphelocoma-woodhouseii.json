@@ -1,1 +1,1 @@
-{"sid":"aphelocoma-woodhouseii","prey":{"lupinus-argenteus":{"ev":["gf","Aphelocoma woodhouseii","Lupinus argenteus"],"k":"e"},"quercus-gambelii":{"ev":["a"],"k":"e"},"thamnosma-montana":{"ev":["gf","Aphelocoma woodhouseii","Thamnosma montana"],"k":"e"}}}
+{"sid":"aphelocoma-woodhouseii","prey":{"lupinus-argenteus":{"ev":["gf","Aphelocoma woodhouseii","Lupinus argenteus"],"k":"e"},"quercus-gambelii":{"ev":["gg","Aphelocoma","Quercus"],"k":"e","src":"globi-recheck","at":"2026-12-04"},"thamnosma-montana":{"ev":["gf","Aphelocoma woodhouseii","Thamnosma montana"],"k":"e"}}}

@@ -1,1 +1,1 @@
-{"sid":"bubo-blakistoni","prey":{"apodemus-speciosus":{"ev":["a"],"k":"e"},"myodes-rufocanus":{"ev":["a"],"k":"e"},"oncorhynchus-gorbuscha":{"ev":["a"],"k":"e"}}}
+{"sid":"bubo-blakistoni","prey":{"apodemus-speciosus":{"ev":["gg","Bubo","Apodemus"],"k":"e","src":"globi-recheck","at":"2026-12-04"},"myodes-rufocanus":{"ev":["gg","Bubo","Myodes"],"k":"e","src":"globi-recheck","at":"2026-12-04"},"oncorhynchus-gorbuscha":{"ev":["gg","Bubo","Oncorhynchus"],"k":"e","src":"globi-recheck","at":"2026-12-04"}}}
