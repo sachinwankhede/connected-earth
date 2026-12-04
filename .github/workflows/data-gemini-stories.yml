@@ -148,11 +148,13 @@ jobs:
         with: { ref: main }
       - uses: actions/checkout@v5
         with: { ref: gemini-stories, path: drafts-src, persist-credentials: false }
+      - uses: actions/checkout@v5   # the research text, so the batch checks every draft again against the current rules (#779, 4 Dec)
+        with: { ref: research, path: research-src, persist-credentials: false }
       - name: Build the batch
         run: |
           case "$N" in ''|*[!0-9]*) echo "n must be a number"; exit 2;; esac
           [ "$N" -ge 1 ] && [ "$N" -le 50 ] || { echo "n must be 1 to 50"; exit 2; }
-          python3 jobs/story_batch.py drafts-src --data data/places --n "$N" --min "$MIN" --body body.md || { rc=$?; [ "$rc" = 3 ] && { echo "Nothing qualifies: no judge-passed draft for a place without a story."; echo "NOTHING=1" >> "$GITHUB_ENV"; exit 0; }; exit $rc; }
+          python3 jobs/story_batch.py drafts-src --data data/places --n "$N" --min "$MIN" --research research-src --body body.md || { rc=$?; [ "$rc" = 3 ] && { echo "Nothing qualifies: no judge-passed draft for a place without a story."; echo "NOTHING=1" >> "$GITHUB_ENV"; exit 0; }; exit $rc; }
           python3 build/validate.py $(ls data/places/*.json) | tee validate.log
           ! grep -q "ERROR" validate.log
       - name: Commit and open the pull request
