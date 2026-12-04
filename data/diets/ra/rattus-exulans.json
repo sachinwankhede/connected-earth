@@ -1,1 +1,1 @@
-{"sid":"rattus-exulans","prey":{"artocarpus-altilis":{"ev":["a"],"k":"e"},"ficus":{"ev":["a"],"k":"e"},"ischaemum":{"ev":["a"],"k":"e"}}}
+{"sid":"rattus-exulans","prey":{"artocarpus-altilis":{"ev":["gg","Rattus","Artocarpus"],"k":"e","src":"globi-recheck","at":"2026-12-04"},"ficus":{"ev":["gg","Rattus","Ficus"],"k":"e","src":"globi-recheck","at":"2026-12-04"},"ischaemum":{"ev":["a"],"k":"e","src":"globi-asked","at":"2026-12-04"}}}

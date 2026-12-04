@@ -1,1 +1,1 @@
-{"sid":"papio-hamadryas","prey":{"cenchrus-ciliaris":{"ev":["a"],"k":"e"},"schistocerca-gregaria":{"ev":["a"],"k":"e"},"vachellia-tortilis":{"ev":["a"],"k":"e"}}}
+{"sid":"papio-hamadryas","prey":{"cenchrus-ciliaris":{"ev":["gg","Papio","Cenchrus"],"k":"e","src":"globi-recheck","at":"2026-12-04"},"schistocerca-gregaria":{"ev":["a"],"k":"e","src":"globi-asked","at":"2026-12-04"},"vachellia-tortilis":{"ev":["gg","Papio","Vachellia"],"k":"e","src":"globi-recheck","at":"2026-12-04"}}}

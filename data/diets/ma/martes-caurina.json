@@ -1,1 +1,1 @@
-{"sid":"martes-caurina","prey":{"callospermophilus-lateralis":{"ev":["g","Martes caurina","Callospermophilus lateralis"],"k":"e"},"peromyscus-maniculatus":{"ev":["a"],"k":"e"},"tamiasciurus-douglasii":{"ev":["a"],"k":"e"}}}
+{"sid":"martes-caurina","prey":{"callospermophilus-lateralis":{"ev":["g","Martes caurina","Callospermophilus lateralis"],"k":"e"},"peromyscus-maniculatus":{"ev":["gg","Martes","Peromyscus"],"k":"e","src":"globi-recheck","at":"2026-12-04"},"tamiasciurus-douglasii":{"ev":["gg","Martes","Tamiasciurus"],"k":"e","src":"globi-recheck","at":"2026-12-04"}}}
