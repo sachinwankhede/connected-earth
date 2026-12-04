@@ -1,0 +1,26 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "flagged by a person after the judge passed it",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Fork Branch Nature Preserve is a forest located in Delaware, USA. It is home to plants and animals such as the american beech, willow oak, american beaver, and white-tailed deer.",
+ "matters": "The preserve shelters various species that interact within its forest ecosystem.",
+ "id": "deforkbranchnature",
+ "name": "Fork Branch Nature Preserve",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1365,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 1413,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1365
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T02:17:27+00:00",
+ "rejected": "spot check (Claude, 4 Dec): the place's Kind label leaked into the story (\"is a forest\" for a state park or a place that is not a forest); the current check refuses it, so the draft predates the fix"
+}

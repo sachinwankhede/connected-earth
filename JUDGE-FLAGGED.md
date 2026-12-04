@@ -342,3 +342,14 @@ Story: Econfina River State Park is a Florida State Park covering 3,377 acres lo
 
 Why: The park contains pine flatwoods, oak and palm forests, and broad expanses of salt marsh dotted with pine islands.
 
+## Faver-Dykes State Park (`flfaverdykes`)
+
+- spot check (Claude, 4 Dec): the place's Kind label leaked into the story ("is a forest" for a state park or a place that is not a forest); the current check refuses it, so the draft predates the fix
+
+## Fork Branch Nature Preserve (`deforkbranchnature`)
+
+- spot check (Claude, 4 Dec): the place's Kind label leaked into the story ("is a forest" for a state park or a place that is not a forest); the current check refuses it, so the draft predates the fix
+
+## Lums Pond State Park (`delumspond`)
+
+- spot check (Claude, 4 Dec): the place's Kind label leaked into the story ("is a forest" for a state park or a place that is not a forest); the current check refuses it, so the draft predates the fix

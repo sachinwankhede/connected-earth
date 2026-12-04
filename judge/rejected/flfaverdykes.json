@@ -1,0 +1,26 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "flagged by a person after the judge passed it",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Faver-Dykes State Park is a Florida State Park located in Florida, USA, bordering Pellicer Creek. The park is a forest where activities include fishing, picnicking, boating, canoeing, camping, and wildlife viewing.",
+ "matters": "The park provides a home for various wildlife, including white-tailed deer, bobcats, river otters, and many birds such as bald eagles, falcons, hawks, egrets, wood storks, white ibis, wild turkeys, and herons.",
+ "id": "flfaverdykes",
+ "name": "Faver-Dykes State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1578,
+  "candidatesTokenCount": 49,
+  "totalTokenCount": 1627,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1578
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T02:23:27+00:00",
+ "rejected": "spot check (Claude, 4 Dec): the place's Kind label leaked into the story (\"is a forest\" for a state park or a place that is not a forest); the current check refuses it, so the draft predates the fix"
+}
