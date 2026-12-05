@@ -32,6 +32,6 @@ class ReaderTests(unittest.TestCase):
         self.assertEqual(jpics.check(d, ids={'ospray', 'dust'}), [])
 
     def test_the_real_journey_ids_are_the_data_files(self):
-        ids = jpics.journey_ids(os.path.join(HERE, '..', '..')); self.assertEqual(len(ids), len(set(ids))); self.assertIn('osprey', ids)
+        ids = jpics.journey_ids(os.path.join(HERE, '..', '..')); self.assertEqual(len(ids), len(set(ids))); self.assertIn('monarch', ids)
 
 if __name__ == '__main__': unittest.main()
