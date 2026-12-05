@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Heyburn State Park in Idaho, USA, was founded in 1908 and is the oldest state or provincial park in the Pacific Northwest. It covers 5,744 acres of land and 2,332 acres of water on three lakes: Benewah, Chatcolet, and Hidden. Ponderosa pines, some over 400 years old, grow on mountain sides overlooking grassy hills.",
+ "matters": "The park is home to a variety of habitats, including marshy lake margins and wooded mountains. It connects to the larger Lake Coeur d'Alene and the Saint Joe River.",
+ "id": "idheyburn",
+ "name": "Heyburn State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2637,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2682,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2637
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T04:36:24+00:00"
+}

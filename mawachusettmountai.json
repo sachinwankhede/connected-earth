@@ -1,0 +1,21 @@
+{
+ "story": "Wachusett Mountain State Reservation is a protected area encompassing 3,000 acres around the summit of Mount Wachusett in Massachusetts. Views from the top include Mount Monadnock and Boston.",
+ "matters": "The section of the Midstate Trail traversing the summit of the mountain is one of the only remaining old-growth forests in Massachusetts.",
+ "id": "mawachusettmountai",
+ "name": "Wachusett Mountain State Reservation",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2004,
+  "candidatesTokenCount": 78,
+  "totalTokenCount": 2082,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2004
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T04:23:31+00:00"
+}

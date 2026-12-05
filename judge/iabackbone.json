@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Backbone State Park is Iowa's oldest state park, dedicated in 1920 in the USA. It measures 2,001 acres and is heavily forested, mainly in species of oak and maple, featuring a steep ridge of bedrock carved by the Maquoketa River.",
+ "matters": "The park is part of the Driftless Area, remaining unglaciated during the last Ice Age with ancient dolomite formations and active springs, caves, sinkholes, and karsts.",
+ "id": "iabackbone",
+ "name": "Backbone State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3466,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3511,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3466
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T04:29:43+00:00"
+}

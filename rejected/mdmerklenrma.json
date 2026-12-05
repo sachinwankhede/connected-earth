@@ -1,0 +1,22 @@
+{
+ "story": "Merkle Nrma is located in Maryland, USA. It is home to species such as the whitetaileddee, groundhog, and redfox.",
+ "matters": "It supports a variety of wildlife recorded in GBIF within about 1.5 km of the park location.",
+ "id": "mdmerklenrma",
+ "name": "Merkle Nrma",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1531,
+  "candidatesTokenCount": 68,
+  "totalTokenCount": 1599,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1531
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T04:27:17+00:00",
+ "rejected": "story has 113 characters (the place check needs 120 to 620)"
+}

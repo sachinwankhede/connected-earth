@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Bruneau Dunes State Park is located in Owyhee County in southwestern Idaho. It encompasses 4,800 acres and features North America's tallest single-structured sand dune, which stands approximately 470 feet high. The basin has acted as a natural trap for over 12,000 years.",
+ "matters": "The state park includes desert, dune, prairie, lake, and marsh habitat. Desert wildlife, including coyotes, is prominent along with birds of prey and waterfowl.",
+ "id": "idbruneaudunes",
+ "name": "Bruneau Dunes State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1944,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 1990,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1944
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T04:34:20+00:00"
+}

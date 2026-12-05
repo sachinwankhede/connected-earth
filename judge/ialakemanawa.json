@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate based on the provided source and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lake Manawa State Park is located in Council Bluffs, Iowa. It is based around Lake Manawa, which was created by Missouri River flooding during the late 1800s in southwest Council Bluffs.",
+ "matters": "The park features a paved trail that connects to the Western Trails Center, Council Bluffs trail system, and the Wabash Trace trail.",
+ "id": "ialakemanawa",
+ "name": "Lake Manawa State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3576,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 3618,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3576
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T04:32:08+00:00"
+}

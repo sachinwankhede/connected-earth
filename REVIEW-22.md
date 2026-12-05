@@ -72,21 +72,21 @@
 
 **Why it matters** (22 words): The park is Massachusetts' first public land created for forest preservation. It includes an 11.5-mile section of the Appalachian National Scenic Trail.
 
-## Mississippi River Floodplain (`mississippi`)
+## Mount Holyoke Range State Park (`mamountholyokerang`)
 
-**Story** (35 words): The Mississippi River Floodplain is located in the St. Louis region, across Missouri and Illinois. It features lakes and wetlands along the river corridor. Wildlife found here include the canvasback duck, white-tailed deer, and muskrat.
+**Story** (40 words): Mount Holyoke Range State Park is a state-owned, public recreation area in the Pioneer Valley region of Massachusetts. The state park encompasses the eastern half of the Holyoke Range. The state had been acquiring land in the area since 1940.
 
-**Why it matters** (28 words): The area is an important element of the Mississippi Flyway, which is a bird migration route used by about 40% of all North American migrating waterfowl and shorebirds.
+**Why it matters** (37 words): The state park grew out of a long-standing desire by the public and the Commonwealth to protect the range, and the state made focused efforts starting in 1975 to acquire land or easements to create the park.
 
-## Bennett Spring State Park (`mobennettspring`)
+## Mount Tom State Reservation (`mamounttomstateres`)
 
-**Story** (41 words): Bennett Spring State Park is a public recreation area in Missouri, USA, located in Bennett Springs. Centered on a spring that flows into the Niangua River, the park offers trout fishing for rainbow and brown trout, camping, hiking trails, and canoeing.
+**Story** (40 words): Mount Tom State Reservation is located in the Connecticut River Valley region of Massachusetts, just north of the city of Springfield. It encompasses the Mount Tom Range. The reservation is noted for its high cliffs, rugged scenery, and biological diversity.
 
-**Why it matters** (23 words): The park is centered on a natural spring that averages 100 million gallons of daily flow and supplies water to a fish hatchery.
+**Why it matters** (20 words): The 180 km Metacomet-Monadnock Trail passes through the reservation. It is also a popular place to observe seasonal raptor migrations.
 
-## Big Lake State Park (`mobiglake`)
+## Nickerson State Park (`manickerson`)
 
-**Story** (33 words): Big Lake State Park is located in northwest Missouri, United States. Established in 1932, the 407-acre state park sits at the northern end of Big Lake, which is the state's largest oxbow lake.
+**Story** (48 words): Nickerson State Park is a public recreation area of more than 1,900 acres located on Cape Cod in Brewster, Massachusetts, United States. The park was donated in 1934 by Addie Nickerson and became the Commonwealth's first state park. Its sandy soil and scrub pines surround many kettle ponds.
 
-**Why it matters** (16 words): The public recreation area provides space for activities such as boating, camping, picnicking, fishing, and swimming.
+**Why it matters** (30 words): The bicycle trails bring riders to white pine stands, spruce stands, a cedar swamp, pond views, and woodlands. Trout are stocked yearly in Cliff, Flax, Little Cliff, and Higgins ponds.
 

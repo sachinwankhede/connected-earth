@@ -174,6 +174,48 @@ Story: Fontainebleau State Park is located in St. Tammany Parish, Louisiana, on 
 
 Why: The park has a multitude of habitats for birds.
 
+## Wells State Park (`mawells`) - story has 110 characters (the place check needs 120 to 620)
+
+Story: Wells State Park is located in Massachusetts, USA. It is listed as a state park in Massachusetts and Michigan.
+
+Why: The park includes records for species such as the coyote, whitetaileddee, and canadagoose.
+
+## Greenbrier Sp (`mdgreenbriersp`) - story has 91 characters (the place check needs 120 to 620)
+
+Story: Greenbrier Sp is located in Maryland, USA. It is home to whitetaileddee and easternchipmun.
+
+Why: The park hosts the whitetaileddee and easternchipmun.
+
+## Merkle Nrma (`mdmerklenrma`) - story has 113 characters (the place check needs 120 to 620)
+
+Story: Merkle Nrma is located in Maryland, USA. It is home to species such as the whitetaileddee, groundhog, and redfox.
+
+Why: It supports a variety of wildlife recorded in GBIF within about 1.5 km of the park location.
+
+## Morgan Run Nea (`mdmorganrunnea`) - story has 115 characters (the place check needs 120 to 620)
+
+Story: Morgan Run Nea is located in Maryland, USA. Animals such as the whitetaileddee and easterncottont live in the park.
+
+Why: The park provides a location where species like the whitetaileddee and easterncottont are recorded within about 1.5 km of the park location.
+
+## North Point State Park (`mdnorthpoint`) - matters has 67 characters (the place check needs 80 to 520)
+
+Story: North Point State Park is a Maryland state park located on the Chesapeake Bay in Edgemere, Baltimore County, Maryland. The park includes the site of the former Bay Shore Park.
+
+Why: Black Marsh, a state wildlands area, makes up half the park's area.
+
+## Rocks Sp (`mdrockssp`) - matters has 77 characters (the place check needs 80 to 520)
+
+Story: Rocks Sp is located in Maryland, USA. It features species such as chestnutoak, whiteoak, redmaple, arrowwood, and americanbeaver.
+
+Why: It hosts species occurrence records within about 1.5 km of the park location.
+
+## Soldiers Delight Nea (`mdsoldiersdelightn`) - story has 49 characters (the place check needs 120 to 620)
+
+Story: Soldiers Delight Nea is located in Maryland, USA.
+
+Why: The park location is associated with GBIF species occurrence records.
+
 ## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`) - story has 70 words (limit 60)
 
 Story: Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in southernmost Haida Gwaii, 130 kilometres off the mainland of British Columbia, Canada. It protects an archipelago of 138 islands, with close to 90% of the land being forested. The area ranges from deep fjords to rugged mountains and is cooperatively managed by the Council of the Haida Nation and the Government of Canada.

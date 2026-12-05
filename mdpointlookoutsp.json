@@ -1,0 +1,21 @@
+{
+ "story": "Point Lookout State Park is a Maryland state park occupying the southernmost tip of a peninsula formed by the confluence of the Chesapeake Bay and the Potomac River in St. Mary's County, Maryland. The park preserves the Point Lookout Light, which was built in 1830, and the site of an American Civil War prisoner of war camp.",
+ "matters": "The park preserves historical remains from the American Civil War, including a mass grave of Confederate prisoners of war and the Point Lookout Light.",
+ "id": "mdpointlookoutsp",
+ "name": "Point Lookout State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3110,
+  "candidatesTokenCount": 111,
+  "totalTokenCount": 3221,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3110
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T04:28:27+00:00"
+}

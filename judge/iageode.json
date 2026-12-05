@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Geode State Park is a forest located in Iowa, USA. It covers 1,640 acres and features Lake Geode, which was built in 1950. The park is named for Iowa's state rock, the geode.",
+ "matters": "The park provides a natural area along the Skunk River where animals like white-tailed deer and northern cardinals can be found.",
+ "id": "iageode",
+ "name": "Geode State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2033,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2078,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2033
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T04:30:21+00:00"
+}

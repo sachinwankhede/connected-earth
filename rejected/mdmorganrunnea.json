@@ -1,0 +1,22 @@
+{
+ "story": "Morgan Run Nea is located in Maryland, USA. Animals such as the whitetaileddee and easterncottont live in the park.",
+ "matters": "The park provides a location where species like the whitetaileddee and easterncottont are recorded within about 1.5 km of the park location.",
+ "id": "mdmorganrunnea",
+ "name": "Morgan Run Nea",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1736,
+  "candidatesTokenCount": 67,
+  "totalTokenCount": 1803,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1736
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T04:27:33+00:00",
+ "rejected": "story has 115 characters (the place check needs 120 to 620)"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the Wikipedia source text regarding the park's size, location, and amenities.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Nine Eagles State Park covers 1,100 acres in Decatur County, Iowa, United States, near Davis City. Located within a hilly area, it includes a 64-acre lake and 9 miles of hiking trails through forest and prairie landscapes.",
+ "matters": "The park offers a 3-mile trail around the lake and features forest and prairie landscapes with amenities for fishing, boating, and camping.",
+ "id": "ianineeagles",
+ "name": "Nine Eagles State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1429,
+  "candidatesTokenCount": 49,
+  "totalTokenCount": 1478,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1429
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T04:33:16+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Mount Tom State Reservation is located in the Connecticut River Valley region of Massachusetts, just north of the city of Springfield. It encompasses the Mount Tom Range. The reservation is noted for its high cliffs, rugged scenery, and biological diversity.",
+ "matters": "The 180 km Metacomet-Monadnock Trail passes through the reservation. It is also a popular place to observe seasonal raptor migrations.",
+ "id": "mamounttomstateres",
+ "name": "Mount Tom State Reservation",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1750,
+  "candidatesTokenCount": 94,
+  "totalTokenCount": 1844,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1750
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T04:22:19+00:00"
+}

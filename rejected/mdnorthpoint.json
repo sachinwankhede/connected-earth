@@ -1,0 +1,22 @@
+{
+ "story": "North Point State Park is a Maryland state park located on the Chesapeake Bay in Edgemere, Baltimore County, Maryland. The park includes the site of the former Bay Shore Park.",
+ "matters": "Black Marsh, a state wildlands area, makes up half the park's area.",
+ "id": "mdnorthpoint",
+ "name": "North Point State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2398,
+  "candidatesTokenCount": 70,
+  "totalTokenCount": 2468,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2398
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T04:27:51+00:00",
+ "rejected": "matters has 67 characters (the place check needs 80 to 520)"
+}

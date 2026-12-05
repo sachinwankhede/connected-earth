@@ -1,0 +1,21 @@
+{
+ "story": "Mount Holyoke Range State Park is a state-owned, public recreation area in the Pioneer Valley region of Massachusetts. The state park encompasses the eastern half of the Holyoke Range. The state had been acquiring land in the area since 1940.",
+ "matters": "The state park grew out of a long-standing desire by the public and the Commonwealth to protect the range, and the state made focused efforts starting in 1975 to acquire land or easements to create the park.",
+ "id": "mamountholyokerang",
+ "name": "Mount Holyoke Range State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2081,
+  "candidatesTokenCount": 107,
+  "totalTokenCount": 2188,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2081
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T04:22:02+00:00"
+}

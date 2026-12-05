@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-167 passed, 45 flagged. Read only these; the judge flags or passes and never edits.
+189 passed, 48 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -451,4 +451,34 @@ Judge: The text includes sexually explicit terminology that is unsuitable for a 
 Story: Palaau State Park is the sole state park on the Hawaiian island of Molokai, located in Hawaii, USA. It offers a panoramic view of the Kalaupapa settlement and its historical leper colony. Amenities include campsites, a picnic shelter, and a hiking trail leading to a distinctive phallic rock formation.
 
 Why: The forest park is a habitat for various recorded species, including the Koa tree and native Ohelo, as well as several bird and insect species.
+
+## Honey Creek State Park (`iahoneycreek`)
+
+Problems: The source text states the park is in Iowa, USA, while the story claims it is in Oklahoma.
+
+Judge: The location of the park is factually incorrect based on the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Honey Creek State Park is a 30-acre Oklahoma state park located on Grand Lake, near the city of Grove in Delaware County. It provides access to Grand Lake for fishing and boating.
+
+Why: The park provides a habitat where species like the Monarch butterfly interact with plants such as Missouri ironweed and Button Eryngo.
+
+## Lake Macbride State Park (`ialakemacbride`)
+
+Problems: On September 22, 2026, a 5th-grade student and his teacher drowned in Lake Macbride
+
+Judge: The source text contains a tragic event involving the death of a student and teacher, which is inappropriate for a children-friendly nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Lake Macbride State Park covers 2,180 acres in Johnson County, Iowa, USA, near the city of Solon. The park is centered on Lake Macbride and features 7 miles of hiking and multi-use trails that travel through forests and restored prairie.
+
+Why: The park is a popular fishing site where the rare spotted bass can be found in the lake, alongside muskellunge, walleye, and channel catfish.
+
+## Lake Wapello State Park (`ialakewapello`)
+
+Problems: The text claims Lake Wapello is a 'natural lake' while the source text does not explicitly confirm this and Wikipedia often describes such park lakes as man-made reservoirs.
+
+Judge: The source text provided does not contain information confirming the lake is natural, and describing it as such may be factually incorrect based on typical state park lake origins. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Lake Wapello State Park is located in Davis County in the U.S. state of Iowa, west of the town of Drakesville. The park focuses on recreational use of Lake Wapello, which is a 289-acre natural lake.
+
+Why: The park contains Lake Wapello and features several hiking trails, including a 6.6-mile trail circumnavigating the lake.
 

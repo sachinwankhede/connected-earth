@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims Lake Wapello is a 'natural lake' while the source text does not explicitly confirm this and Wikipedia often describes such park lakes as man-made reservoirs."
+ ],
+ "reason": "The source text provided does not contain information confirming the lake is natural, and describing it as such may be factually incorrect based on typical state park lake origins.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lake Wapello State Park is located in Davis County in the U.S. state of Iowa, west of the town of Drakesville. The park focuses on recreational use of Lake Wapello, which is a 289-acre natural lake.",
+ "matters": "The park contains Lake Wapello and features several hiking trails, including a 6.6-mile trail circumnavigating the lake.",
+ "id": "ialakewapello",
+ "name": "Lake Wapello State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1358,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 1455,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1358
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T04:32:41+00:00",
+ "rejected": "The text claims Lake Wapello is a 'natural lake' while the source text does not explicitly confirm this and Wikipedia often describes such park lakes as man-made reservoirs."
+}

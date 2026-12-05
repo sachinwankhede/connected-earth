@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The information provided in the story and the importance section is supported by the Wikipedia source text provided in the research file.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Henrys Lake State Park is a public recreation area located on the south shore of Henrys Lake in Fremont County, Idaho, U.S. Occupying 585 acres, the park is home to moose, swans, pelicans, and cutthroat trout.",
+ "matters": "The park provides a natural habitat for various wildlife including moose, pronghorn, swans, pelicans, waterfowl, sandhill cranes, cutthroat trout, and cutbow.",
+ "id": "idhenryslake",
+ "name": "Henrys Lake State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1561,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 1609,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1561
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T04:36:06+00:00"
+}

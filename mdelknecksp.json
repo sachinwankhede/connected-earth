@@ -1,0 +1,21 @@
+{
+ "story": "Elk Neck Sp is located in Maryland, USA. It is a place where species such as the bald eagle, white-tailed deer, and American beaver are found.",
+ "matters": "It supports a variety of wildlife recorded within the park location in Maryland, USA.",
+ "id": "mdelknecksp",
+ "name": "Elk Neck Sp",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1648,
+  "candidatesTokenCount": 66,
+  "totalTokenCount": 1714,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1648
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T04:24:54+00:00"
+}

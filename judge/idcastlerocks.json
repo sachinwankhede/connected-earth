@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate according to the provided Wikipedia source and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Castle Rocks State Park is a public recreation area encompassing 1,692 acres in Cassia County, Idaho, United States. It is located in Big Cove at the base of Cache Peak in the Albion Mountains. The park is home to moose, cougar, coyote, mule deer, sage grouse, pinyon jay, and Virginia's warbler.",
+ "matters": "It is next to the Albion Division of Sawtooth National Forest and about 1.5 miles from the border of City of Rocks National Reserve.",
+ "id": "idcastlerocks",
+ "name": "Castle Rocks State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1676,
+  "candidatesTokenCount": 44,
+  "totalTokenCount": 1720,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1676
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T04:34:42+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the Wikipedia section of the source text.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Green Valley State Park is located in Union County, Iowa, in the United States, featuring Green Valley Lake and land around it. Dedicated as a state park on September 20, 1953, it has nearly 10 miles of hiking trails passing through wetlands, woodlands, and prairie remnants.",
+ "matters": "The park protects a natural area near Green Valley Lake with flora and fauna including shrubs, wildflowers, muskrats, deer, beavers, and various birds. It is also situated near the Mormon Trail.",
+ "id": "iagreenvalley",
+ "name": "Green Valley State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2370,
+  "candidatesTokenCount": 41,
+  "totalTokenCount": 2411,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2370
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T04:30:39+00:00"
+}

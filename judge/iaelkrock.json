@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Elk Rock State Park is a public recreation area in Marion County, Iowa, United States, situated on both upstream banks of Red Rock Reservoir. Native American inhabitation dates back five thousand years. The park comprises its main area and the smaller Mile Long Bridge area.",
+ "matters": "Red Rock serves as a stopping point for migratory birds and other waterfowl. Two hundred species of birds have been seen here.",
+ "id": "iaelkrock",
+ "name": "Elk Rock State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2285,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2331,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2285
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T04:30:02+00:00"
+}

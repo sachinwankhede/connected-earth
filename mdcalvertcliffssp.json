@@ -1,0 +1,21 @@
+{
+ "story": "Calvert Cliffs State Park is a Maryland state park in Lusby, Calvert County, Maryland. It protects a portion of the cliffs that extend for 24 miles along the eastern flank of the Calvert Peninsula on the west side of the Chesapeake Bay. The state park is known for the abundance of mainly Middle Miocene sub-epoch fossils found on the shoreline.",
+ "matters": "The park provides a good record of the Middle Miocene Climate Transition and documents a minor mass extinction event known as the Middle Miocene disruption. It contains the type locality site of the Early to Middle Miocene Calvert Formation.",
+ "id": "mdcalvertcliffssp",
+ "name": "Calvert Cliffs State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2313,
+  "candidatesTokenCount": 122,
+  "totalTokenCount": 2435,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2313
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T04:24:19+00:00"
+}
