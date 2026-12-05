@@ -49,9 +49,25 @@ def run(cmd, env, cwd=ROOT):
     return r.returncode, (r.stdout + r.stderr)[-400:]
 
 
-def build_web(cand, pid, full, work):
+def early_outline(cand, us):
+    """The park outline looked up from the candidate's own name and point, before the species are drawn (rule 1, #1326: sightings inside the outline and up to 2 km around it), or None
+    (the web then uses the circle and its notes say so). The same lookups as the outline step below; a failure is not an error here."""
+    stub = dict(name=cand['name'], short=cand['name'][:20], lat=cand['lat'], lon=cand['lon'], level='local')
+    try:
+        if us:
+            import bounds
+            o = bounds.outline_for(dict(stub, states=[cand.get('state')]))
+            return o[1] if o else None
+        import bounds_more
+        packed = bounds_more.outline_for(dict(stub, country=cand.get('country')))[0]
+        return packed or None
+    except Exception: return None
+
+
+def build_web(cand, pid, full, work, outline=None):
     """The generated place (jobs/autogen.py output) for one candidate, or (None, why)."""
     park = dict(id=pid, name=cand['name'], short=cand['name'][:20], kind=cand.get('kind') or 'Forest', lat=cand['lat'], lon=cand['lon'], radius=cand.get('radius', 6.0))
+    if outline: park['outline'] = outline
     if cand.get('state'): park['states'] = [full]
     else: park['country'] = full; park['region'] = cand.get('region') or ''
     os.makedirs(os.path.join(work, 'out'), exist_ok=True); json.dump([park], open(os.path.join(work, 'parks.json'), 'w')); env = {'WORK': work}
@@ -135,7 +151,7 @@ def gather_for(root, key='', dry=False):
             steps['web'] = {'result': 'missing', 'detail': 'unknown %s %r' % ('state' if us else 'country', cand.get('state') or cand.get('country'))}; skip('species', 'article', 'outline', 'picture'); return steps, None, lambda: None
         scratch = tempfile.mkdtemp(prefix='addplace-')
         try:
-            place, why = build_web(cand, pid, full, scratch)
+            place, why = build_web(cand, pid, full, scratch, early_outline(cand, us))
             if not place: steps['web'] = {'result': 'missing', 'detail': why}; skip('species', 'article', 'outline', 'picture'); return steps, None, lambda: None
             steps['web'] = {'result': 'found', 'detail': '%d nodes built' % len(place['nodes'])}
             nodes, raw, ev, out = resolve_nodes(place, tab)

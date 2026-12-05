@@ -1,0 +1,49 @@
+#!/usr/bin/env python3
+"""lib/outlinegeom.py and jobs/draft.py search_area (rule 1, #1326): the outline widened by the margin, and the circle when there is no usable outline.
+The widening needs the shapely package; without it those tests are skipped and the fallback test still runs (the job-scripts check does not install it)."""
+import os, sys, unittest
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+for d in ('jobs', 'lib'): sys.path.insert(0, os.path.join(ROOT, d))
+import outlinegeom as G
+
+SQUARE = [[-100.0, 40.0, -99.99, 40.0, -99.99, 40.01, -100.0, 40.01, -100.0, 40.0]]   # about 0.85 km by 1.1 km
+
+
+def bbox(w):
+    nums = [float(x) for pair in w[w.index('(') :].replace('(', ' ').replace(')', ' ').split(',') for x in pair.split()]
+    xs, ys = nums[0::2], nums[1::2]; return min(xs), min(ys), max(xs), max(ys)
+
+
+@unittest.skipIf(G.Polygon is None, 'shapely is not installed')
+class Widen(unittest.TestCase):
+    def test_the_margin_widens_the_outline_by_about_that_many_km(self):
+        x0, y0, x1, y1 = bbox(G.search_wkt(SQUARE, 0))
+        X0, Y0, X1, Y1 = bbox(G.search_wkt(SQUARE, 2.0))
+        self.assertAlmostEqual((y0 - Y0) * 110.57, 2.0, delta=0.15)
+        self.assertGreater(X1 - X0, x1 - x0)
+
+    def test_no_ring_or_a_ring_too_short_is_none(self):
+        self.assertIsNone(G.search_wkt([])); self.assertIsNone(G.search_wkt(None)); self.assertIsNone(G.search_wkt([[1, 2, 3, 4]]))
+
+    def test_a_result_too_long_for_a_request_is_none(self):
+        self.assertIsNone(G.search_wkt(SQUARE, 2.0, max_chars=20))
+
+    def test_a_ring_that_crosses_itself_is_repaired_not_refused(self):
+        bow = [[-100.0, 40.0, -99.99, 40.01, -99.99, 40.0, -100.0, 40.01, -100.0, 40.0]]
+        self.assertTrue((G.search_wkt(bow, 2.0) or '').startswith(('POLYGON', 'MULTIPOLYGON')))
+
+
+class Fallback(unittest.TestCase):
+    def test_a_park_with_no_outline_uses_the_circle(self):
+        import draft
+        self.assertEqual(draft.search_area({'id': 'x', 'lat': 40, 'lon': -100, 'radius': 6}), (None, 'circle'))
+        self.assertEqual(draft.search_area({'id': 'x', 'outline': [], 'radius': 6}), (None, 'circle'))
+
+    @unittest.skipIf(G.Polygon is None, 'shapely is not installed')
+    def test_a_park_with_an_outline_uses_it(self):
+        import draft
+        w, how = draft.search_area({'id': 'x', 'outline': SQUARE, 'radius': 6})
+        self.assertEqual(how, 'outline'); self.assertTrue(w.startswith('POLYGON'))
+
+
+if __name__ == '__main__': unittest.main()
