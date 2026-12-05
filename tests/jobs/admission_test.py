@@ -18,13 +18,13 @@ TL = lambda n: n['tl']
 
 class Rules(unittest.TestCase):
     def test_the_floors_come_from_the_contract(self):
-        self.assertEqual(contracts.PLACE_FLOORS, {'official': (8, 3, 10), 'other': (12, 5, 15)}); self.assertEqual(contracts.PLACE_FAMILY_MAX, 0.6)
+        self.assertEqual(contracts.PLACE_FLOORS, {'official': (8, 3, 10), 'other': (12, 3, 15)}); self.assertEqual(contracts.PLACE_FAMILY_MAX, 0.6)
 
     def test_a_place_on_the_floors_has_no_problems(self): self.assertEqual(admission.problems(web(), TL), [])
 
     def test_one_below_each_floor_is_a_problem(self):
         self.assertEqual(admission.problems(web(species=11), TL), ['species 11<12'])
-        self.assertEqual(admission.problems(web(plants=4), TL), ['plants 4<5'])
+        self.assertEqual(admission.problems(web(plants=2), TL), ['plants 2<3'])
         self.assertEqual(admission.problems(web(links=14), TL), ['links 14<15'])
 
     def test_an_official_checklist_lowers_the_floors(self):
