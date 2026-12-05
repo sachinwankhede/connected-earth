@@ -1,7 +1,6 @@
 """wikidiet.py: the one definition of a Wikipedia-backed eating link (code `w`; #1342, #1326).
 A link "consumer eats prey" is backed when the consumer's English Wikipedia article has a sentence that names the prey node exactly (its Latin name or its common name, whole words, a plural s allowed)
-together with an eating word, and the sentence is not about being eaten and not negated. A group word that is not the node's own name never matches. Used by jobs/wikievidence.py (the trial), jobs/evidenceupgrade.py
-(the repair of old links) and jobs/autogen.py (new places), so they cannot drift apart. Wikipedia text is CC BY-SA 4.0: a sentence is shown for review, never stored; a link stores the article title and the matched name.
+together with an eating word, and the sentence is not about being eaten and not negated. A group word that is not the node's own name never matches. Used by jobs/autogen.py for new places. Wikipedia text is CC BY-SA 4.0: a sentence is shown for review, never stored; a link stores the article title and the matched name.
 Requests go through lib/wm.py (host en.wikipedia.org, listed in lib/allowed_sources.json)."""
 import re, urllib.parse
 
