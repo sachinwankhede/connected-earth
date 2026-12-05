@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Adeline Jay Geo-Karis Illinois Beach State Park spans 4,160 acres along Lake Michigan in northeast Illinois. It includes six miles of shoreline, dune areas, wetlands, prairie, and black oak savanna. The park was created starting in 1948 and renamed in 2010.",
+ "matters": "Together with lands to the north, it forms the Chiwaukee Prairie Illinois Beach Lake Plain, which is an internationally recognized wetland of importance under the Ramsar Convention.",
+ "id": "iladelinejaygeokar",
+ "name": "Adeline Jay Geo-Karis Illinois Beach State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2248,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2294,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2248
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T14:22:22+00:00"
+}

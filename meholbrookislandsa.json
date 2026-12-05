@@ -1,0 +1,21 @@
+{
+ "story": "Holbrook Island Sanctuary State Park is located in Maine, USA. Established in 1971, it occupies 1,345 acres on Penobscot Bay in the town of Brooksville. The site includes upland forest and meadows, wetland marshes and ponds, and rocky mainland shores in addition to off-shore Holbrook Island.",
+ "matters": "The park has been maintained in its original state with minimal modern improvements. It features a variety of coastal habitats traversed by old trails for hiking and cross-country skiing.",
+ "id": "meholbrookislandsa",
+ "name": "Holbrook Island Sanctuary State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1693,
+  "candidatesTokenCount": 112,
+  "totalTokenCount": 1805,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1693
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T14:17:17+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Aroostook State Park is located in Maine, USA, and was formed in 1938 as the first of Maine's state parks. The 898 acres encompass Quaggy Jo Mountain and sit adjacent to Echo Lake.",
+ "matters": "The park provides a home for black bear and moose, while its forest contains a mix of hardwood trees and cold-tolerant softwoods typical of northern Maine.",
+ "id": "mearoostook",
+ "name": "Aroostook State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1961,
+  "candidatesTokenCount": 91,
+  "totalTokenCount": 2052,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1961
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T14:15:35+00:00"
+}

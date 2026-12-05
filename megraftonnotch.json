@@ -1,0 +1,21 @@
+{
+ "story": "Grafton Notch State Park is located in Maine, USA, and occupies 3,129 acres surrounding Grafton Notch, the mountain pass between Old Speck Mountain and Baldpate Mountain. Mammalian species such as black bear, moose, fox, bobcat, coyote, fisher, and white-tailed deer roam on the hiking trails.",
+ "matters": "The park is abutted by the eastern and western sections of the Mahoosuc Public Reserved Land and features mountain scenery including waterfalls and a rugged stretch of the Appalachian Trail.",
+ "id": "megraftonnotch",
+ "name": "Grafton Notch State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2229,
+  "candidatesTokenCount": 119,
+  "totalTokenCount": 2348,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2229
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T14:16:59+00:00"
+}

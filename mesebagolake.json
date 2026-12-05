@@ -1,0 +1,21 @@
+{
+ "story": "Sebago Lake State Park covers 1,342 acres on the north shore of Sebago Lake in Cumberland County, Maine, USA. It opened in 1938 as one of Maine's original five state parks. The park is divided by the Songo River.",
+ "matters": "It is a public recreation area managed by the Maine Department of Agriculture, Conservation and Forestry.",
+ "id": "mesebagolake",
+ "name": "Sebago Lake State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1891,
+  "candidatesTokenCount": 86,
+  "totalTokenCount": 1977,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1891
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T14:19:27+00:00"
+}

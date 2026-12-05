@@ -1,0 +1,22 @@
+{
+ "story": "Wye Island Nrma is located in Maryland, USA. It is home to species such as the whitetaileddee and whiteoak.",
+ "matters": "It supports a local ecosystem that includes the whitetaileddee and other recorded species in the area.",
+ "id": "mdwyeislandnrma",
+ "name": "Wye Island Nrma",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1701,
+  "candidatesTokenCount": 62,
+  "totalTokenCount": 1763,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1701
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T14:14:30+00:00",
+ "rejected": "story has 107 characters (the place check needs 120 to 620)"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Androscoggin Riverlands State Park is located in Maine, USA. It is a state park where species such as the eastern chipmunks and raccoons live.",
+ "matters": "The park provides a natural habitat where various species including birds and plants are recorded.",
+ "id": "meandroscogginrive",
+ "name": "Androscoggin Riverlands State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1433,
+  "candidatesTokenCount": 60,
+  "totalTokenCount": 1493,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1433
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T14:15:19+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Peaks-Kenny State Park is a seasonal public recreation area in Maine, USA, covering 813 acres on the south shore of Sebec Lake. The land was donated in 1964 by Francis J. Peaks.",
+ "matters": "The state park grounds include a white sand beach at South Cove, 56 campsites, a picnic area, hiking trails, and canoe and kayak rentals.",
+ "id": "mepeakskenny",
+ "name": "Peaks-Kenny State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1495,
+  "candidatesTokenCount": 88,
+  "totalTokenCount": 1583,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1495
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T14:18:22+00:00"
+}

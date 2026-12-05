@@ -216,6 +216,36 @@ Story: Soldiers Delight Nea is located in Maryland, USA.
 
 Why: The park location is associated with GBIF species occurrence records.
 
+## Tuckahoe Sp (`mdtuckahoesp`) - story has 40 characters (the place check needs 120 to 620)
+
+Story: Tuckahoe Sp is located in Maryland, USA.
+
+Why: It is home to species such as poisonivy, americanholly, asianbitterswe, americanbeech, sweetgum, and pacificmistlet.
+
+## Wolf Den Run Sp (`mdwolfdenrunsp`) - matters has 79 characters (the place check needs 80 to 520)
+
+Story: Wolf Den Run Sp is located in Maryland, USA. It is a place where species such as blackraspberry, arrowwood, redberriedelde, carolinarose, indianroot, redoak, scarlettanager, indigobunting, hawthornandren, rosymaplemoth, whitetaileddee, redeyedvireo, americanrobin, and turkeyvulture are recorded.
+
+Why: It records species occurrence records within about 1.5 km of the park location.
+
+## Wye Island Nrma (`mdwyeislandnrma`) - story has 107 characters (the place check needs 120 to 620)
+
+Story: Wye Island Nrma is located in Maryland, USA. It is home to species such as the whitetaileddee and whiteoak.
+
+Why: It supports a local ecosystem that includes the whitetaileddee and other recorded species in the area.
+
+## Allagash Wilderness Waterway State Park (`meallagashwilderne`) - matters has 71 characters (the place check needs 80 to 520)
+
+Story: Allagash Wilderness Waterway State Park extends from Aroostook County, Maine into Piscataquis County, Maine. It is a 92.5-mile-long protected area consisting of a ribbon of lakes, ponds, rivers, and streams of the Maine North Woods that includes much of the Allagash River.
+
+Why: It includes lakes, ponds, rivers, and streams of the Maine North Woods.
+
+## Rangeley Lake State Park (`merangeleylake`) - matters has 69 characters (the place check needs 80 to 520)
+
+Story: Rangeley Lake State Park is a public recreation area covering 870 acres on the southern shore of Rangeley Lake in Maine, USA. Created in 1960, it is managed by the Maine Department of Agriculture, Conservation and Forestry.
+
+Why: The lake houses landlocked salmon and brook trout in its 6,000 acres.
+
 ## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`) - story has 70 words (limit 60)
 
 Story: Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in southernmost Haida Gwaii, 130 kilometres off the mainland of British Columbia, Canada. It protects an archipelago of 138 islands, with close to 90% of the land being forested. The area ranges from deep fjords to rugged mountains and is cooperatively managed by the Council of the Haida Nation and the Government of Canada.

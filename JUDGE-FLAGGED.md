@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-189 passed, 48 flagged. Read only these; the judge flags or passes and never edits.
+213 passed, 49 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -481,4 +481,14 @@ Judge: The source text provided does not contain information confirming the lake
 Story: Lake Wapello State Park is located in Davis County in the U.S. state of Iowa, west of the town of Drakesville. The park focuses on recreational use of Lake Wapello, which is a 289-acre natural lake.
 
 Why: The park contains Lake Wapello and features several hiking trails, including a 6.6-mile trail circumnavigating the lake.
+
+## Cahokia Mounds State Historical Site (`ilcahokiamoundssta`)
+
+Problems: Cahokia Mounds State Historical Site is a forest
+
+Judge: The source text identifies the site as a historical site, not a forest, and describing it as a forest is factually incorrect. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Cahokia Mounds State Historical Site is a forest located in Illinois, USA. It is home to animals such as the whitetaileddee and the groundhog.
+
+Why: The site records species in the area and forms part of the region's environment.
 

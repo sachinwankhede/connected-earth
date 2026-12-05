@@ -1,0 +1,21 @@
+{
+ "story": "Mount Blue State Park covers 7,489 acres in Maine, USA. The public recreation area includes acreage on the west shore of Webb Lake as well as Mount Blue and other peaks. The park is home to mammalian species including moose, squirrels, white-tailed deer, foxes, black bears and coyotes.",
+ "matters": "The park is connected by road with the 10,555-acre Tumbledown Public Lands, and both are managed by the Maine Department of Agriculture, Conservation and Forestry.",
+ "id": "memountblue",
+ "name": "Mount Blue State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2043,
+  "candidatesTokenCount": 118,
+  "totalTokenCount": 2161,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2043
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T14:17:49+00:00"
+}

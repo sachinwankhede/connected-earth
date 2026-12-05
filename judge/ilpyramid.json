@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Pyramid State Recreation Area is the largest state recreation area in Illinois, containing 19,701 acres in Perry County. It is almost entirely made up of land that was strip mined for coal. The park features 24 separate lakes and bodies of water, along with 16.5 miles of trails.",
+ "matters": "The Audubon Society has listed the recreation area as an Important Bird Area of Illinois because of its extensive grasslands and its service as a territory for wetland birds and owls.",
+ "id": "ilpyramid",
+ "name": "Pyramid State Recreation Area",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2215,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2261,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2215
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T14:25:52+00:00"
+}

@@ -1,92 +1,92 @@
 # REVIEW-24.md
 
-## Mississippi River Floodplain (`mississippi`)
+## South Mountain State Park (`mdsouthmountain`)
 
-**Story** (35 words): The Mississippi River Floodplain is located in the St. Louis region, across Missouri and Illinois. It features lakes and wetlands along the river corridor. Wildlife found here include the canvasback duck, white-tailed deer, and muskrat.
+**Story** (39 words): South Mountain State Park is a Maryland state park that runs for nearly the entire length of South Mountain through Washington and Frederick counties in Maryland. Maryland's 40-mile section of the Appalachian Trail traverses the length of the park.
 
-**Why it matters** (28 words): The area is an important element of the Mississippi Flyway, which is a bird migration route used by about 40% of all North American migrating waterfowl and shorebirds.
+**Why it matters** (39 words): The park is contiguous with several other national, state and local parks on the mountain, including the Chesapeake and Ohio Canal National Historical Park, Gathland State Park, Washington Monument State Park, Greenbrier State Park and Pen Mar County Park.
 
-## Bennett Spring State Park (`mobennettspring`)
+## South Mountain State Park (`mdsouthmountainsb`)
 
-**Story** (41 words): Bennett Spring State Park is a public recreation area in Missouri, USA, located in Bennett Springs. Centered on a spring that flows into the Niangua River, the park offers trout fishing for rainbow and brown trout, camping, hiking trails, and canoeing.
+**Story** (34 words): South Mountain State Park runs for nearly the entire length of South Mountain through Washington and Frederick counties in Maryland, USA. A forty-mile section of the Appalachian Trail traverses the length of the park.
 
-**Why it matters** (23 words): The park is centered on a natural spring that averages 100 million gallons of daily flow and supplies water to a fish hatchery.
+**Why it matters** (39 words): The park is contiguous with several other national, state and local parks on the mountain, including the Chesapeake and Ohio Canal National Historical Park, Gathland State Park, Washington Monument State Park, Greenbrier State Park and Pen Mar County Park.
 
-## Big Lake State Park (`mobiglake`)
+## Woodmont Nrma (`mdwoodmontnrma`)
 
-**Story** (33 words): Big Lake State Park is located in northwest Missouri, United States. Established in 1932, the 407-acre state park sits at the northern end of Big Lake, which is the state's largest oxbow lake.
+**Story** (36 words): Woodmont Nrma is located in Maryland, USA. Species recorded within about 1.8 km of the park location include the birdfootviolet, redmaple, fragrantsumac, arrowwood, americanaspen, falsesolomonss, northerncardin, tuftedtitmouse, easterntowhee, indigobunting, spurredceratin, whitetaileddee, foxsquirrel, redeyedvireo, carolinawren, and easternratsnak.
 
-**Why it matters** (16 words): The public recreation area provides space for activities such as boating, camping, picnicking, fishing, and swimming.
+**Why it matters** (14 words): The park supports a recorded variety of species and living organisms within Maryland, USA.
 
-## Big Sugar Creek State Park (`mobigsugarcreek`)
+## Youghiogheny Wild River Nea (`mdyoughioghenywild`)
 
-**Story** (39 words): Big Sugar Creek State Park is a public recreation area encompassing more than 2,000 acres in southwest Missouri, United States. Established in 1992, the park features a three-mile-long trail for hiking and includes the Elk River Breaks Natural Area.
+**Story** (25 words): Youghiogheny Wild River Nea is located in Maryland, USA. It is a place where species such as the black bear and timber rattlesnake are recorded.
 
-**Why it matters** (23 words): The park matters because it was established to preserve part of the Elk River water system, which Big Sugar Creek is part of.
+**Why it matters** (19 words): It supports a local wildlife and plant community including white-tailed deer, monarch butterflies, and song sparrows within the region.
 
-## Castlewood State Park (`mocastlewood`)
+## Androscoggin Riverlands State Park (`meandroscogginrive`)
 
-**Story** (47 words): Castlewood State Park is a public recreation area and Missouri state park occupying 1,818 acres that straddles the Meramec River in St. Louis County, Missouri. Established in 1974, the park offers fishing, boating, and more than 26 miles of trails for hiking, mountain biking, and equestrian use.
+**Story** (24 words): Androscoggin Riverlands State Park is located in Maine, USA. It is a state park where species such as the eastern chipmunks and raccoons live.
 
-**Why it matters** (23 words): The park acreage on the south side of the river is accessed from Lone Elk County Park and includes the World Bird Sanctuary.
+**Why it matters** (15 words): The park provides a natural habitat where various species including birds and plants are recorded.
 
-## Cuivre River State Park (`mocuivreriver`)
+## Aroostook State Park (`mearoostook`)
 
-**Story** (52 words): Cuivre River State Park covers more than 6,400 acres northeast of the city of Troy in the Lincoln Hills region of northeastern Missouri, United States. Its rugged landscapes range from native grasslands and savannas to limestone bluffs overlooking forested hills. The park began as a federal recreation demonstration area in the 1930s.
+**Story** (33 words): Aroostook State Park is located in Maine, USA, and was formed in 1938 as the first of Maine's state parks. The 898 acres encompass Quaggy Jo Mountain and sit adjacent to Echo Lake.
 
-**Why it matters** (32 words): It encompasses the Lincoln Hills Natural Area and two designated wild areas named Big Sugar Creek and Northwoods. The park offers an extensive system of hiking trails plus swimming and camping facilities.
+**Why it matters** (26 words): The park provides a home for black bear and moose, while its forest contains a mix of hardwood trees and cold-tolerant softwoods typical of northern Maine.
 
-## Current River State Park (`mocurrentriver`)
+## Baxter State Park (`mebaxter`)
 
-**Story** (38 words): Current River State Park is a public recreation area occupying 839 acres along the Current River in Shannon County, Missouri. The park consists of land and buildings originally developed as the Alton Club in the 1930s and 1940s.
+**Story** (52 words): Baxter State Park is a large wilderness area permanently preserved as a state park in north-central Maine, United States. Accumulated by park donor Percival P. Baxter through land purchases between 1931 and 1962, the park now spans over 200,000 acres in size. It is home to the state's highest peak, Mount Katahdin.
 
-**Why it matters** (18 words): Rustic buildings associated with the Alton Club were added to the National Register of Historic Places in 2005.
+**Why it matters** (30 words): The park features a diverse population of wildlife, including the moose, the black bear, and the white-tailed deer. Its climate lies within the Northern Forest Region of the American continent.
 
-## Edward "ted" and Pat Jones-confluence Point State Park (`moedwardtedandp`)
+## Baxter State Park (`mebaxterstateparks`)
 
-**Story** (15 words): Edward "ted" and Pat Jones-confluence Point State Park is a forest located in Missouri, USA.
+**Story** (46 words): Baxter State Park is a large wilderness area in the North Maine Woods region of north-central Maine, United States, covering over 200,000 acres. It was established through donations by Percival P. Baxter between 1931 and 1962 and is home to Mount Katahdin, the state's highest peak.
 
-**Why it matters** (28 words): The park is in Missouri, USA, where state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+**Why it matters** (36 words): The many marshes and bogs of the park serve as habitats for animals such as beaver, muskrats, river otters, and raccoons, while wooded areas support a diverse wildlife population including moose, black bears, and white-tailed deer.
 
-## Elephant Rocks State Park (`moelephantrocks`)
+## Bradbury Mountain State Park (`mebradburymountain`)
 
-**Story** (46 words): Elephant Rocks State Park is a geologic reserve in the Saint Francois Mountains in the U.S. state of Missouri. It features large granite boulders formed 1.4 billion years ago that resemble a train of pink circus elephants. The land was donated to the state in 1967.
+**Story** (37 words): Bradbury Mountain State Park is located in Maine, USA, in the town of Pownal, Cumberland County. Created in the 1940s, the park covers 730 acres and features a small hill that offers panoramic views from its summit.
 
-**Why it matters** (24 words): The park preserves a unique outcropping of Precambrian granite and includes an abandoned quarry. It is managed by the Missouri Department of Natural Resources.
+**Why it matters** (28 words): The park provides a public recreation area managed by the Department of Agriculture, Conservation and Forestry, with multi-use trails used for hiking, snowmobiling, horseback riding, and mountain biking.
 
-## Finger Lakes State Park (`mofingerlakes`)
+## Camden Hills State Park (`mecamdenhills`)
 
-**Story** (59 words): Finger Lakes State Park is an unusual public recreation area in Boone County near the city of Columbia, Missouri, because the site was reclaimed after having been strip mined for coal. It consists of 1,138 acres and is adjacent to the Rocky Fork Lakes Conservation Area. The park features many hills and gullies crossed by trails for off-road vehicles.
+**Story** (42 words): Camden Hills State Park is a 5,710-acre public recreation area overlooking Penobscot Bay in the town of Camden, Maine. Developed during the 1930s by the Civilian Conservation Corps, the park features multi-use trails to Mount Battie and the tallest peak, Mount Megunticook.
 
-**Why it matters** (31 words): The park is one of two state parks in Missouri used for off-road vehicles. Its history is connected to mining, and it demonstrates the conversion of strip-mined land to recreational use.
+**Why it matters** (22 words): The park provides trails for hiking, horseback riding, mountain biking, cross-country skiing, snowmobiling, and snowshoeing, and includes ocean access and scenic locales.
 
-## Grand Gulf State Park (`mograndgulf`)
+## Grafton Notch State Park (`megraftonnotch`)
 
-**Story** (11 words): Grand Gulf State Park is a forest located in Missouri, USA.
+**Story** (45 words): Grafton Notch State Park is located in Maine, USA, and occupies 3,129 acres surrounding Grafton Notch, the mountain pass between Old Speck Mountain and Baldpate Mountain. Mammalian species such as black bear, moose, fox, bobcat, coyote, fisher, and white-tailed deer roam on the hiking trails.
 
-**Why it matters** (12 words): The park is part of the state parks system of Missouri, USA.
+**Why it matters** (30 words): The park is abutted by the eastern and western sections of the Mahoosuc Public Reserved Land and features mountain scenery including waterfalls and a rugged stretch of the Appalachian Trail.
 
-## Ha Ha Tonka State Park (`mohahatonka`)
+## Holbrook Island Sanctuary State Park (`meholbrookislandsa`)
 
-**Story** (28 words): Ha Ha Tonka State Park is located in Missouri, USA. It features the ruins of an early 20th-century stone mansion modeled after European castles of the 16th century.
+**Story** (46 words): Holbrook Island Sanctuary State Park is located in Maine, USA. Established in 1971, it occupies 1,345 acres on Penobscot Bay in the town of Brooksville. The site includes upland forest and meadows, wetland marshes and ponds, and rocky mainland shores in addition to off-shore Holbrook Island.
 
-**Why it matters** (25 words): The park features caves, sinkholes, and bluffs overlooking the lake, serving as a prominent example of karst topography shaped by the dissolution of soluble bedrock.
+**Why it matters** (29 words): The park has been maintained in its original state with minimal modern improvements. It features a variety of coastal habitats traversed by old trails for hiking and cross-country skiing.
 
-## Harry S Truman State Park (`moharrystruman`)
+## Lily Bay State Park (`melilybay`)
 
-**Story** (26 words): Harry S Truman State Park occupies 1,440 acres on a peninsula on Truman Lake in Missouri, USA. The park is a public recreation area near Warsaw.
+**Story** (31 words): Lily Bay State Park occupies 924 acres in Maine, USA, on the shores of Moosehead Lake. Established in 1961, the state park was named for the wild lilies near its shores.
 
-**Why it matters** (9 words): Truman Lake is an impoundment of the Osage River.
+**Why it matters** (15 words): The park is located on Moosehead Lake, which is the largest lake in New England.
 
-## Hawn State Park (`mohawn`)
+## Mount Blue State Park (`memountblue`)
 
-**Story** (43 words): Hawn State Park is a forest located in Missouri, USA. The nearly 5,000 acres include three state-designated natural areas: Pickle Creek, LaMotte Sandstone Barrens, and Botkins Pine Woods. The first 1500 acres were willed to the state in 1952 by Helen Coffer Hawn.
+**Story** (48 words): Mount Blue State Park covers 7,489 acres in Maine, USA. The public recreation area includes acreage on the west shore of Webb Lake as well as Mount Blue and other peaks. The park is home to mammalian species including moose, squirrels, white-tailed deer, foxes, black bears and coyotes.
 
-**Why it matters** (25 words): The park includes three state-designated natural areas: Pickle Creek, LaMotte Sandstone Barrens, and Botkins Pine Woods. Orchid Valley is also considered part of the park.
+**Why it matters** (25 words): The park is connected by road with the 10,555-acre Tumbledown Public Lands, and both are managed by the Maine Department of Agriculture, Conservation and Forestry.
 
-## Knob Noster State Park (`moknobnoster`)
+## Mount Kineo State Park (`memountkineo`)
 
-**Story** (44 words): Pin Oak Slough Natural Area is a four-acre section of Knob Noster State Park in Missouri, United States. It is a wet-mesic forest and shrub swamp located in a former oxbow slough of Clearfork Creek. Water pools there during spring to form vernal pools.
+**Story** (22 words): Mount Kineo State Park is located in Maine, USA. Animals such as the americanbeaver, Moose, and Peregrine Falcon live within the park.
 
-**Why it matters** (25 words): The area shelters the rare pale green orchid. Trees growing in the natural area include pin oak, swamp white oak, bur oak, and silver maple.
+**Why it matters** (16 words): The park provides a habitat for various recorded species including the americanbeaver, Moose, and Peregrine Falcon.
 

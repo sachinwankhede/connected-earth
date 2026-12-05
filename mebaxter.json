@@ -1,0 +1,21 @@
+{
+ "story": "Baxter State Park is a large wilderness area permanently preserved as a state park in north-central Maine, United States. Accumulated by park donor Percival P. Baxter through land purchases between 1931 and 1962, the park now spans over 200,000 acres in size. It is home to the state's highest peak, Mount Katahdin.",
+ "matters": "The park features a diverse population of wildlife, including the moose, the black bear, and the white-tailed deer. Its climate lies within the Northern Forest Region of the American continent.",
+ "id": "mebaxter",
+ "name": "Baxter State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3712,
+  "candidatesTokenCount": 134,
+  "totalTokenCount": 3846,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3712
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T14:15:53+00:00"
+}

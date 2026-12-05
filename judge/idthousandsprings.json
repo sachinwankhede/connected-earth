@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Thousand Springs State Park is in Idaho, USA, and consists of multiple units created in 2005. It features lakes and wetlands, including Billingsley Creek, Malad Gorge, Niagara Springs, and Ritter Island. The Earl M. Hardy Box Canyon Springs Nature Preserve contains the eleventh-largest spring in North America.",
+ "matters": "The park includes a nature preservation area and units that protect local habitats. Rock pigeons, red-tailed hawks, and golden eagles nest in Malad Gorge, while yellow-bellied marmots live on the canyon floor.",
+ "id": "idthousandsprings",
+ "name": "Thousand Springs State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1950,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1995,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1950
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T14:21:31+00:00"
+}

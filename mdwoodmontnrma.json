@@ -1,0 +1,21 @@
+{
+ "story": "Woodmont Nrma is located in Maryland, USA. Species recorded within about 1.8 km of the park location include the birdfootviolet, redmaple, fragrantsumac, arrowwood, americanaspen, falsesolomonss, northerncardin, tuftedtitmouse, easterntowhee, indigobunting, spurredceratin, whitetaileddee, foxsquirrel, redeyedvireo, carolinawren, and easternratsnak.",
+ "matters": "The park supports a recorded variety of species and living organisms within Maryland, USA.",
+ "id": "mdwoodmontnrma",
+ "name": "Woodmont Nrma",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1396,
+  "candidatesTokenCount": 122,
+  "totalTokenCount": 1518,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1396
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T14:14:14+00:00"
+}

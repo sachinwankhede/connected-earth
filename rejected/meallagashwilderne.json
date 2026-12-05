@@ -1,0 +1,22 @@
+{
+ "story": "Allagash Wilderness Waterway State Park extends from Aroostook County, Maine into Piscataquis County, Maine. It is a 92.5-mile-long protected area consisting of a ribbon of lakes, ponds, rivers, and streams of the Maine North Woods that includes much of the Allagash River.",
+ "matters": "It includes lakes, ponds, rivers, and streams of the Maine North Woods.",
+ "id": "meallagashwilderne",
+ "name": "Allagash Wilderness Waterway State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1931,
+  "candidatesTokenCount": 92,
+  "totalTokenCount": 2023,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1931
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T14:15:03+00:00",
+ "rejected": "matters has 71 characters (the place check needs 80 to 520)"
+}

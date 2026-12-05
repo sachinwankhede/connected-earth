@@ -1,0 +1,22 @@
+{
+ "story": "Wolf Den Run Sp is located in Maryland, USA. It is a place where species such as blackraspberry, arrowwood, redberriedelde, carolinarose, indianroot, redoak, scarlettanager, indigobunting, hawthornandren, rosymaplemoth, whitetaileddee, redeyedvireo, americanrobin, and turkeyvulture are recorded.",
+ "matters": "It records species occurrence records within about 1.5 km of the park location.",
+ "id": "mdwolfdenrunsp",
+ "name": "Wolf Den Run Sp",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1367,
+  "candidatesTokenCount": 112,
+  "totalTokenCount": 1479,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1367
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T14:13:57+00:00",
+ "rejected": "matters has 79 characters (the place check needs 80 to 520)"
+}

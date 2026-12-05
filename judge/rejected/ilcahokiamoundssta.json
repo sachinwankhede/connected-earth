@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "Cahokia Mounds State Historical Site is a forest"
+ ],
+ "reason": "The source text identifies the site as a historical site, not a forest, and describing it as a forest is factually incorrect.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Cahokia Mounds State Historical Site is a forest located in Illinois, USA. It is home to animals such as the whitetaileddee and the groundhog.",
+ "matters": "The site records species in the area and forms part of the region's environment.",
+ "id": "ilcahokiamoundssta",
+ "name": "Cahokia Mounds State Historical Site",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1470,
+  "candidatesTokenCount": 68,
+  "totalTokenCount": 1538,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1470
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T14:22:55+00:00",
+ "rejected": "Cahokia Mounds State Historical Site is a forest"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Rock Cut State Park is a state park of the U.S. state of Illinois located in Winnebago County. It covers 3,254 acres and envelops Pierce Lake and Olson Lake. Wildlife and plants grow abundantly due to the plentiful supply of water and moisture throughout the park.",
+ "matters": "Rock Cut State Park has one of the largest and few remaining grassland and wildflower prairies left. Waterfowl, hawks, and other birds can be frequently spotted.",
+ "id": "ilrockcut",
+ "name": "Rock Cut State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2402,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2448,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2402
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T14:26:08+00:00"
+}

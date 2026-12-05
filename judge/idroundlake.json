@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the Wikipedia section of the source text.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Round Lake State Park covers 142 acres in Idaho, USA, surrounding a 55-acre lake formed from glacial activity in the Pleistocene. The park is home to black bear, moose, grizzly bear, waterfowl, beaver, various songbirds, and deer.",
+ "matters": "This state park provides a home for wildlife such as black bear, moose, grizzly bear, waterfowl, beaver, songbirds, and deer.",
+ "id": "idroundlake",
+ "name": "Round Lake State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1578,
+  "candidatesTokenCount": 32,
+  "totalTokenCount": 1610,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1578
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T14:21:15+00:00"
+}

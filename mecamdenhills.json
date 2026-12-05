@@ -1,0 +1,21 @@
+{
+ "story": "Camden Hills State Park is a 5,710-acre public recreation area overlooking Penobscot Bay in the town of Camden, Maine. Developed during the 1930s by the Civilian Conservation Corps, the park features multi-use trails to Mount Battie and the tallest peak, Mount Megunticook.",
+ "matters": "The park provides trails for hiking, horseback riding, mountain biking, cross-country skiing, snowmobiling, and snowshoeing, and includes ocean access and scenic locales.",
+ "id": "mecamdenhills",
+ "name": "Camden Hills State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2090,
+  "candidatesTokenCount": 119,
+  "totalTokenCount": 2209,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2090
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T14:16:43+00:00"
+}

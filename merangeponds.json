@@ -1,0 +1,21 @@
+{
+ "story": "Range Ponds State Park is a public recreation area wrapping around the eastern end of Lower Range Pond in the town of Poland in Androscoggin County, Maine. Created in 1965 after the State Park and Recreation Commission acquired over 500 acres of land, it features mature pine and hardwood forests.",
+ "matters": "The three Range Ponds are connected by narrow necks and flow into Range Brook, eventually reaching the Little Androscoggin River. The ponds support native populations of chain pickerel, white perch, and smallmouth bass.",
+ "id": "merangeponds",
+ "name": "Range Ponds State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1967,
+  "candidatesTokenCount": 125,
+  "totalTokenCount": 2092,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1967
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T14:18:54+00:00"
+}

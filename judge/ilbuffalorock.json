@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the park's size, location, features, and wildlife, and the language is appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Buffalo Rock State Park is an Illinois state park on 298 acres in LaSalle County, Illinois, United States. Its sandstone bluffs were carved by the Illinois River, and the park features the Effigy Tumuli art exhibit with five earth art animal sculptures.",
+ "matters": "The park provides a home and viewing opportunities for many animals, including three American bison, bald eagles, and white-tailed deer. Its trails and sandstone bluffs connect visitors to the natural landscape of the Illinois River.",
+ "id": "ilbuffalorock",
+ "name": "Buffalo Rock State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2652,
+  "candidatesTokenCount": 57,
+  "totalTokenCount": 2709,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2652
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T14:22:39+00:00"
+}

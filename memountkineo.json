@@ -1,0 +1,21 @@
+{
+ "story": "Mount Kineo State Park is located in Maine, USA. Animals such as the americanbeaver, Moose, and Peregrine Falcon live within the park.",
+ "matters": "The park provides a habitat for various recorded species including the americanbeaver, Moose, and Peregrine Falcon.",
+ "id": "memountkineo",
+ "name": "Mount Kineo State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1567,
+  "candidatesTokenCount": 66,
+  "totalTokenCount": 1633,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1567
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T14:18:05+00:00"
+}

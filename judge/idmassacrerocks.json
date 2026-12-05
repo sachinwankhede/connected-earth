@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate to the source material and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Massacre Rocks State Park is located along the Snake River and Rock Creek in Idaho, United States. The park features boulders deposited approximately 14,500 years ago during the Bonneville Flood. It is home to wildlife including the coyote.",
+ "matters": "The park provides a habitat for residential mammals and various birds, and features remnants of the original Oregon Trail.",
+ "id": "idmassacrerocks",
+ "name": "Massacre Rocks State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1959,
+  "candidatesTokenCount": 41,
+  "totalTokenCount": 2000,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1959
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T14:20:26+00:00"
+}

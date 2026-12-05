@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the park's location, size, geography, and wildlife, and the language is appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Siloam Springs State Park is an Illinois state park on 3,323 acres in Adams and Brown counties, Illinois, United States. It features flatlands, forested gullies, steep wooded valleys, ridge tops, and scenic crests, and is home to deer, wild turkeys, squirrels, rabbits, and raccoons.",
+ "matters": "The park provides a natural home for several species native to Illinois and contains deciduous woodlands consisting of white oak, red oak, and shagbark hickory timber.",
+ "id": "ilsiloamsprings",
+ "name": "Siloam Springs State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2450,
+  "candidatesTokenCount": 57,
+  "totalTokenCount": 2507,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2450
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T14:26:24+00:00"
+}

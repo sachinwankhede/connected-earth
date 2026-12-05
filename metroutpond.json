@@ -1,0 +1,21 @@
+{
+ "story": "Trout Pond is located near Wardensville in Hardy County, West Virginia, USA, and is the state's only natural lake. It was created by a sinkhole that filled with water from mountain streams running off Long Mountain.",
+ "matters": "The small lake is situated in the Trout Pond Recreation Area of the George Washington National Forest and has long been stocked with trout.",
+ "id": "metroutpond",
+ "name": "Trout Pond",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1823,
+  "candidatesTokenCount": 82,
+  "totalTokenCount": 1905,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1823
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T14:19:44+00:00"
+}
