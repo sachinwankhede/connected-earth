@@ -341,6 +341,12 @@
 "expiresAt": "2027-05-24T03:37:21.453061+00:00",
 "status": "notfree"
 },
+"peromyscus-keeni": {
+"attempts": 1,
+"checkedAt": "2026-11-15T14:23:29.593837+00:00",
+"expiresAt": "2027-05-14T14:23:29.593837+00:00",
+"status": "nophoto"
+},
 "physaria-filiformis": {
 "attempts": 1,
 "checkedAt": "2026-11-25T03:37:21.453087+00:00",
