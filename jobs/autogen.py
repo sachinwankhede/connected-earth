@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """autogen.py : drafts/<id>.json -> out/<id>.json in the app's ecosystem schema (automatic, no hand curation)."""
 import json,os,re,sys,collections
+sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','lib'))
+import wikidiet
 sys.path.insert(0,os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),'build')); import geoids
 here=os.path.dirname(os.path.abspath(__file__)); work=os.environ.get('WORK') or here; os.makedirs(os.path.join(work,'out'),exist_ok=True)
 # ---- layer rules (by taxonomy) ----
@@ -55,7 +57,8 @@ def plausible(c,s):
     if s['g'] in ('Mammals','Birds') and c['g']=='Mammals' and c.get('order') not in ('Carnivora','Didelphimorphia','Soricomorpha','Eulipotyphla'): return False
     if s['g']=='Mammals' and c['g'] in ('Amphibians','Fish','Insects'): return False
     return True
-def build(d):
+def build(d,wiki=None):
+    # wiki: None, or a function consumer latin name -> (article title, article text) or None; when given, a link GloBI has no record for is also kept when the consumer's Wikipedia article names the prey node (code w, lib/wikidiet.py, #1342)
     p=d['park']; cand=[]
     for g,L in d['groups'].items():
         for s in L:
@@ -93,7 +96,7 @@ def build(d):
         for c in sel:
             if c['tl']<2: continue
             T=set(t.lower() for t in d['eats'].get(c['latin'],[]) or [])
-            if not T: continue
+            if not T and not wiki: continue
             for s in sel:
                 if s is c or s['tl']>=c['tl'] and not (c['tl']==4 and s['tl']==3 and False): continue
                 if not plausible(c,s): continue
@@ -101,6 +104,9 @@ def build(d):
                 if s['latin'].lower() in T: lv='g'
                 elif s['g']=='Plants' and s['genus'] and s['genus'].lower() in T: lv='gg'
                 elif s['g']=='Plants' and s['family'] and s['family'].lower() in T: lv='gf'
+                if not lv and wiki:
+                    art=wiki(c['latin'])
+                    if art and art[1] and wikidiet.match(art[1],wikidiet.names_of({'latin':s['latin'],'name':s.get('common')})): lv='w'
                 if lv: E[(s['latin'],c['latin'])]=lv
         return E
     sel=[c for tl in (1,2,3,4) for c in chosen[tl]]
@@ -115,15 +121,15 @@ def build(d):
     linked={a for a,b in E}|{b for a,b in E}
     sel=[c for c in sel if c['tl']==1 or c['latin'] in linked]
     E=mk_edges(sel)
-    rank={'g':0,'gg':1,'gf':2}; byfood=collections.defaultdict(list)
+    rank={'g':0,'gg':1,'w':1,'gf':2}; byfood=collections.defaultdict(list)
     for (a,b),lv in E.items(): byfood[a].append((rank[lv],b))
     for a,L in byfood.items():
         if len(L)>8:
             for _,b in sorted(L)[8:]:
                 if sum(1 for (x,y) in E if y==b)>1: del E[(a,b)]
     return p,sel,E
-def emit(d):
-    p,sel,E=build(d)
+def emit(d,wiki=None):
+    p,sel,E=build(d,wiki)
     if sum(1 for c in sel if c['tl']==1)<3 or len(sel)<10: return None,{'id':p['id'],'skipped':'only %d species / %d plants after filtering'%(len(sel),sum(1 for c in sel if c['tl']==1))}
     ids={}; used=set()
     for c in sel:
@@ -161,7 +167,7 @@ def emit(d):
     for a,b in E: deg[a]+=1; deg[b]+=1
     top=max(sel,key=lambda c:deg[c['latin']]); tid,tnm=ids[top['latin']]
     nm_top=[n['name'] for n in nodes if n['id']==tid][0]
-    counts=dict(species=len(sel),edges=len(E),tl={t:len(rows[t]) for t in rows},family_level=sum(1 for v in E.values() if v=='gf'),species_level=sum(1 for v in E.values() if v=='g'),genus_level=sum(1 for v in E.values() if v=='gg'))
+    counts=dict(wiki_level=sum(1 for v in E.values() if v=='w'),species=len(sel),edges=len(E),tl={t:len(rows[t]) for t in rows},family_level=sum(1 for v in E.values() if v=='gf'),species_level=sum(1 for v in E.values() if v=='g'),genus_level=sum(1 for v in E.values() if v=='gg'))
     if p.get('country'): where = (p['region'] + ', ' if p.get('region') else '') + p['country']; cid = geoids.country_id(p['country'])   # a park outside the US (#1286): a country name, no US state
     else: where = ', '.join(p['states']) + ', USA'; cid = geoids.country_id('United States of America')
     out=dict(id=p['id'],name=p['name'],short=p['short'],place=where,lat=p['lat'],lon=p['lon'],side='r',country=cid,kind=p['kind'],
@@ -171,11 +177,17 @@ def emit(d):
         imgwiki=re.sub(r'^Dr\. |^Edward "Ted" and Pat ','',p['name']),icon='trout' if p['kind']=='Lakes & wetlands' else 'grass' if p['kind']=='Grassland' else 'aspen',tier='overview',auto=True,nodes=nodes,raw=raw,ev=ev)
     if not p.get('country'): out['states'] = [geoids.state_id(x) for x in p['states']]
     return out,dict(id=p['id'],**counts)
+def wiki_source():
+    """The Wikipedia lookup for build(): on when WIKIDIET=1 (default off until the with/without comparison of #1342 is accepted)."""
+    if os.environ.get('WIKIDIET','0')!='1': return None
+    import wm
+    cache={}
+    return lambda latin: wikidiet.article(latin,cache,wm.get)
 if __name__=='__main__':
-    rep=[]
+    rep=[]; WK=wiki_source()
     for f in sorted(os.listdir(os.path.join(work,'drafts'))):
         d=json.load(open(os.path.join(work,'drafts',f)))
-        out,r=emit(d); rep.append(r)
+        out,r=emit(d,WK); rep.append(r)
         if out: json.dump(out,open(os.path.join(work,'out',out['id']+'.json'),'w'),ensure_ascii=False)
     json.dump(rep,open(os.path.join(work,'report.json'),'w'),indent=1)
     ok=[r for r in rep if 'skipped' not in r]; print(len(rep),'parks;',len(ok),'built;',[r for r in rep if 'skipped' in r])
