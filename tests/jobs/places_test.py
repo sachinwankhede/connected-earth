@@ -182,7 +182,7 @@ class Admission(Base):
         r = self.refused(place(raw=[list(x) for x in LINKS[:5]], ev={'%s>%s' % (a, b): ['gs'] for a, b in LINKS[:5]}))
         self.assertTrue(any(e.startswith('links 5<15') for e in r['errors']), r['errors'])
         r = self.refused(place(nodes=[dict(n, sp='ss05-x') for n in nodes()]))
-        self.assertTrue(any(e.startswith('plants 0<5') for e in r['errors']), r['errors'])
+        self.assertTrue(any(e.startswith('plants 0<3') for e in r['errors']), r['errors'])
 
     def test_a_place_mostly_on_family_level_records_is_refused(self):
         ev = {'%s>%s' % (a, b): ['gf' if i < 11 else 'gs'] for i, (a, b) in enumerate(LINKS)}   # 11 of 16 = 69%

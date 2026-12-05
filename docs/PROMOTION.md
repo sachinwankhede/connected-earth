@@ -6,7 +6,7 @@ Agreed rule (Oct 2026). Places are drafted in `data/places/` with `"stage": "pil
 2. **Links.** Every feeding link has a GloBI record at species, genus or family level, shown in the place's evidence list. Nothing obviously wrong.
 3. **Spot check.** 10 random links from the batch are checked against published sources. More than one obviously wrong means the batch does not ship (wrong ones are fixed either way). Every data pull request lists its sources and licences in the pull request body, accompanied by the 10-item spot check results.
 4. **Family-level links.** No more than 60% of a place's links may rest only on a family-level GloBI record (the eater is recorded eating the plant's family, not that species); such places stay in the pilot.
-5. **Floors.** With an official list: at least 8 species, 3 plants, 10 links. Without one: at least 12 species, 5 plants, 15 links.
+5. **Floors.** With an official list: at least 8 species, 3 plants, 10 links. Without one: at least 12 species, 3 plants, 15 links. (Owner, 5 Dec 2026, #1326: 3 plants in both cases; of 1,271 main places 239 had fewer than 5 and 37 fewer than 3, the sampled ones compact hand-built webs with 3 or 4 sensible producers.)
 6. **Checks.** `build/validate.py` reports no errors and the test suite passes.
 7. **Photo.** A stored photo with a credit line, or the plain icon when Wikipedia has none.
 
