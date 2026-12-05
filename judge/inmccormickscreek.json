@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "McCormick's Creek State Park is located in Indiana, USA, and is the oldest state park in the U.S. state of Indiana. It features McCormick's Creek Falls, a canyon, a small cave, and sinkhole formations.",
+ "matters": "The park includes the Wolf Cave Nature Preserve and features towering stands of second-growth Midwestern hardwoods.",
+ "id": "inmccormickscreek",
+ "name": "McCormick's Creek State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2058,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2104,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2058
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T22:33:49+00:00"
+}

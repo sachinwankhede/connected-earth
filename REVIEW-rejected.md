@@ -246,6 +246,12 @@ Story: Rangeley Lake State Park is a public recreation area covering 870 acres o
 
 Why: The lake houses landlocked salmon and brook trout in its 6,000 acres.
 
+## Fisherman's Island State Park (`mifishermansisland`) - story has 65 words (limit 60)
+
+Story: Fisherman's Island State Park is a public recreation area of 2,678 acres sitting on six miles of Lake Michigan shoreline southwest of Charlevoix, Michigan. It is named for a small piece of land, Fisherman Island, located some 900 feet from the mainland. The interior terrain consists largely of rolling dunes covered with maple, birch and aspen broken up by bogs of cedar and black spruce.
+
+Why: The park features rolling dunes and bogs of cedar and black spruce, and is operated by the Michigan Department of Natural Resources.
+
 ## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`) - story has 70 words (limit 60)
 
 Story: Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in southernmost Haida Gwaii, 130 kilometres off the mainland of British Columbia, Canada. It protects an archipelago of 138 islands, with close to 90% of the land being forested. The area ranges from deep fjords to rugged mountains and is cooperatively managed by the Council of the Haida Nation and the Government of Canada.

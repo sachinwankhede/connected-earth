@@ -1,0 +1,21 @@
+{
+ "story": "River Bend Township Park is located in Michigan, USA. Species such as the whitetaileddee and americanbeaver are recorded near the park location.",
+ "matters": "The species are the most often recorded in GBIF within about 1.5 km of the park location.",
+ "id": "miriverbendtownshi",
+ "name": "River Bend Township Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1792,
+  "candidatesTokenCount": 67,
+  "totalTokenCount": 1859,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1792
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T22:30:02+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Thompson's Harbor State Park is a remote and largely undeveloped public recreation area covering 5,109 acres in Presque Isle County, Michigan. It features seven point five miles of pristine shoreline, limestone cobble beaches, deep sand dunes, and a varying terrain of second growth forest. The park was designated a Michigan dark sky preserve in 2016.",
+ "matters": "The park's flora and fauna include a large population of dwarf lake iris as well as more than one hundred bird species, coyotes, deer, and black bear.",
+ "id": "mithompsonsharbor",
+ "name": "Thompson's Harbor State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1456,
+  "candidatesTokenCount": 125,
+  "totalTokenCount": 1581,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1456
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T22:31:55+00:00"
+}

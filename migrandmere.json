@@ -1,0 +1,21 @@
+{
+ "story": "Grand Mere State Park is located in the U.S. state of Michigan. Designated a National Natural Landmark in 1968, the 1,100-acre park has three geologically ancient inland lakes left behind by receding glaciers during the last ice age.",
+ "matters": "The dunes protecting the park create a relatively cool environment that supports plants not normally seen in southern Michigan, some of which are classified as rare, threatened or endangered.",
+ "id": "migrandmere",
+ "name": "Grand Mere State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1749,
+  "candidatesTokenCount": 98,
+  "totalTokenCount": 1847,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1749
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T22:27:38+00:00"
+}

@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-578 accepted by the checks, 50 rejected. Nothing here is in a place file yet. Read one page at a time:
+602 accepted by the checks, 51 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to Gulf State Park
 - [REVIEW-02.md](REVIEW-02.md): Joe Wheeler State Park to De Gray State Park
@@ -26,19 +26,21 @@
 - [REVIEW-22.md](REVIEW-22.md): Callahan State Park to Nickerson State Park
 - [REVIEW-23.md](REVIEW-23.md): Salisbury Beach State Reservation to Rosaryville State Park
 - [REVIEW-24.md](REVIEW-24.md): South Mountain State Park to Mount Kineo State Park
-- [REVIEW-25.md](REVIEW-25.md): Peaks-Kenny State Park to Finger Lakes State Park
-- [REVIEW-26.md](REVIEW-26.md): Grand Gulf State Park to Bandelier National Monument
-- [REVIEW-27.md](REVIEW-27.md): Bighorn Canyon National Recreation Area to Effigy Mounds National Monument
-- [REVIEW-28.md](REVIEW-28.md): El Malpais National Monument to Natural Bridges National Monument
-- [REVIEW-29.md](REVIEW-29.md): Organ Pipe Cactus National Monument to Darién National Park
-- [REVIEW-30.md](REVIEW-30.md): Gros Morne National Park to Putorana Plateau
-- [REVIEW-31.md](REVIEW-31.md): Pyrénées - Mont Perdu to Natural System of Wrangel Island Reserve
-- [REVIEW-32.md](REVIEW-32.md): Yakushima to Kibira National Park
-- [REVIEW-33.md](REVIEW-33.md): Tonlé Sap Biosphere Reserve to River Gambia National Park
-- [REVIEW-34.md](REVIEW-34.md): Kolkheti National Park to Blue and John Crow Mountains National Park
-- [REVIEW-35.md](REVIEW-35.md): Dana Biosphere Reserve to Codru Nature Reserve (Codrii)
-- [REVIEW-36.md](REVIEW-36.md): Hukaung Valley Tiger Reserve to Đerdap National Park
-- [REVIEW-37.md](REVIEW-37.md): Gola Rainforest National Park to Kaçkar Mountains National Park
-- [REVIEW-38.md](REVIEW-38.md): Repetek Biosphere Reserve to White Mountain National Forest
-- [REVIEW-39.md](REVIEW-39.md): Adirondack Park to South Luangwa National Park
-- [REVIEW-rejected.md](REVIEW-rejected.md): 50 drafts the checks refused
+- [REVIEW-25.md](REVIEW-25.md): Peaks-Kenny State Park to Negwegon State Park
+- [REVIEW-26.md](REVIEW-26.md): Porcupine Mountains Wilderness State Park to Bear Head Lake State Park
+- [REVIEW-27.md](REVIEW-27.md): Bennett Spring State Park to Lake of The Ozarks State Park
+- [REVIEW-28.md](REVIEW-28.md): Lewis and Clark State Park to Chattahoochee River National Recreation Area
+- [REVIEW-29.md](REVIEW-29.md): Chickasaw National Recreation Area to George Washington Memorial Parkway
+- [REVIEW-30.md](REVIEW-30.md): Gulf Islands National Seashore to Santa Monica Mountains National Recreation Area
+- [REVIEW-31.md](REVIEW-31.md): Scotts Bluff National Monument to Lord Howe Island Group
+- [REVIEW-32.md](REVIEW-32.md): Lorentz National Park to Tasmanian Wilderness World Heritage Area
+- [REVIEW-33.md](REVIEW-33.md): Tikal National Park to Hohe Tauern National Park
+- [REVIEW-34.md](REVIEW-34.md): Hirkan National Park to Los Haitises National Park
+- [REVIEW-35.md](REVIEW-35.md): El Imposible National Park to Bijagós Archipelago Biosphere Reserve
+- [REVIEW-36.md](REVIEW-36.md): Iwokrama Forest to Issyk-Kul Biosphere Reserve
+- [REVIEW-37.md](REVIEW-37.md): Nam Et-Phou Louey National Protected Area to Deosai National Park
+- [REVIEW-38.md](REVIEW-38.md): Judean Desert and Wadi Qelt to Daallo Forest
+- [REVIEW-39.md](REVIEW-39.md): The Sudd (Ramsar wetland) to Connecticut River Estuary
+- [REVIEW-40.md](REVIEW-40.md): Rock Creek Park to Nuratau-Kyzylkum Biosphere Reserve
+- [REVIEW-41.md](REVIEW-41.md): Espiritu Santo Highland Forest to South Luangwa National Park
+- [REVIEW-rejected.md](REVIEW-rejected.md): 51 drafts the checks refused

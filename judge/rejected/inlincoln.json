@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text states the gravesite of Nancy Hanks Lincoln is in the park, but the source says it is in the adjacent Lincoln Boyhood National Memorial."
+ ],
+ "reason": "The text incorrectly claims the gravesite of Nancy Hanks Lincoln is within the park, contradicting the source text which specifies it is in the adjacent National Memorial.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lincoln State Park is located in southern Indiana in Spencer County. Established in 1932, the park encompasses 1,747 acres and includes two lakes, campgrounds, and the Sarah Lincoln Woods Nature Preserve.",
+ "matters": "The park provides access to many sites important to Abraham Lincoln during his childhood, including the gravesite of his mother Nancy Hanks Lincoln.",
+ "id": "inlincoln",
+ "name": "Lincoln State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2820,
+  "candidatesTokenCount": 90,
+  "totalTokenCount": 2910,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2820
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T22:33:33+00:00",
+ "rejected": "The text states the gravesite of Nancy Hanks Lincoln is in the park, but the source says it is in the adjacent Lincoln Boyhood National Memorial."
+}

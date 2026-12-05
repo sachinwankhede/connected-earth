@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Kaw River State Park is a state park in Topeka, Kansas, USA, covering 76 acres. The property was donated to the state in 2005 and officially opened on September 4, 2010.",
+ "matters": "The park is the only urban type state park in Kansas and lies adjacent to the Kansas River and MacLennan Park.",
+ "id": "kskawriver",
+ "name": "Kaw River State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1735,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 1781,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1735
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T22:38:59+00:00"
+}

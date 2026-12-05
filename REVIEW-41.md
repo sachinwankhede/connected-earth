@@ -1,0 +1,14 @@
+# REVIEW-41.md
+
+## Espiritu Santo Highland Forest (`xvanuatu`)
+
+**Story** (42 words): Espiritu Santo Highland Forest is located in Vanuatu. The island of Espiritu Santo has an area of 3,955.5 square kilometres and is part of the nation and archipelago of Vanuatu. Animals found here include the Pacific imperial pigeon and the swamp harrier.
+
+**Why it matters** (24 words): The forest provides a home for various native birds and species found across the Pacific region, contributing to the rich biodiversity of the island.
+
+## South Luangwa National Park (`xzambia`)
+
+**Story** (47 words): South Luangwa National Park covers 9,050 km2 in eastern Zambia. Founded as a game reserve in 1938 and becoming a national park in 1972, it sits in the valley of the meandering Luangwa River. The park supports over 400 bird species and more than 60 mammal species.
+
+**Why it matters** (26 words): The park spans woodland savannah eco-regions and includes the Nsefu Sector, supporting stable populations of lions, spotted hyenas, African wild dogs, and high densities of leopards.
+

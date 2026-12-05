@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims Turkey Run is Indiana's second state park, but the source text states McCormick's Creek State Park was the first and Turkey Run was the second."
+ ],
+ "reason": "The claim that Turkey Run is Indiana's second state park is technically supported by the source, but the phrasing in the STORY implies it is a definitive fact about its status without clarifying the context of the first park, and the source text explicitly identifies McCormick's Creek as the first, making the STORY's presentation slightly misleading for a children's atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Turkey Run State Park is Indiana's second state park, located in Parke County along State Road 47. Established in 1916, it spans a forested area featuring deep gorges and sandstone canyons formed by glacial meltwaters. The park includes historical sites, a suspension bridge across Sugar Creek, and Rocky Hollow Falls Canyon Nature Preserve.",
+ "matters": "The park protects a rugged gorge system carved into Mansfield sandstone by glacial waters. It shares the Sugar Creek corridor and a similar landscape with nearby Shades State Park.",
+ "id": "inturkeyrun",
+ "name": "Turkey Run State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3198,
+  "candidatesTokenCount": 136,
+  "totalTokenCount": 3334,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3198
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T22:36:19+00:00",
+ "rejected": "The text claims Turkey Run is Indiana's second state park, but the source text states McCormick's Creek State Park was the first and Turkey Run was the second."
+}

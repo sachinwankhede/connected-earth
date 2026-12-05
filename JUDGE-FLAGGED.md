@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-213 passed, 49 flagged. Read only these; the judge flags or passes and never edits.
+235 passed, 52 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -491,4 +491,34 @@ Judge: The source text identifies the site as a historical site, not a forest, a
 Story: Cahokia Mounds State Historical Site is a forest located in Illinois, USA. It is home to animals such as the whitetaileddee and the groundhog.
 
 Why: The site records species in the area and forms part of the region's environment.
+
+## Lincoln State Park (`inlincoln`)
+
+Problems: The text states the gravesite of Nancy Hanks Lincoln is in the park, but the source says it is in the adjacent Lincoln Boyhood National Memorial.
+
+Judge: The text incorrectly claims the gravesite of Nancy Hanks Lincoln is within the park, contradicting the source text which specifies it is in the adjacent National Memorial. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Lincoln State Park is located in southern Indiana in Spencer County. Established in 1932, the park encompasses 1,747 acres and includes two lakes, campgrounds, and the Sarah Lincoln Woods Nature Preserve.
+
+Why: The park provides access to many sites important to Abraham Lincoln during his childhood, including the gravesite of his mother Nancy Hanks Lincoln.
+
+## Mounds State Park (`inmounds`)
+
+Problems: The text states there are ten ceremonial earthworks, but the source text says there are 11 total (seven enclosures and four additional earthworks).
+
+Judge: The count of earthworks provided in the text contradicts the specific breakdown provided in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Mounds State Park is located near Anderson, Indiana. Archaeological surveys show that people have used the land for about 10,000 years. The park features ten ceremonial earthworks built by the prehistoric Adena culture and later used by the Hopewell culture.
+
+Why: The earthworks serve as a dedicated site of Native American heritage, featuring ancient ceremonial enclosures and mounds built as a dedication to the Sun God and Earth Mother.
+
+## Turkey Run State Park (`inturkeyrun`)
+
+Problems: The text claims Turkey Run is Indiana's second state park, but the source text states McCormick's Creek State Park was the first and Turkey Run was the second.
+
+Judge: The claim that Turkey Run is Indiana's second state park is technically supported by the source, but the phrasing in the STORY implies it is a definitive fact about its status without clarifying the context of the first park, and the source text explicitly identifies McCormick's Creek as the first, making the STORY's presentation slightly misleading for a children's atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Turkey Run State Park is Indiana's second state park, located in Parke County along State Road 47. Established in 1916, it spans a forested area featuring deep gorges and sandstone canyons formed by glacial meltwaters. The park includes historical sites, a suspension bridge across Sugar Creek, and Rocky Hollow Falls Canyon Nature Preserve.
+
+Why: The park protects a rugged gorge system carved into Mansfield sandstone by glacial waters. It shares the Sugar Creek corridor and a similar landscape with nearby Shades State Park.
 

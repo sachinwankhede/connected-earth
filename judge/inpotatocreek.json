@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the park's location, habitats, and its designation as an important bird area.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Potato Creek State Park is located in the north-central part of Indiana, USA. The park includes Worster Lake, old fields, mature woodlands, restored prairies, and diverse restored wetlands. Native resident birds and migratory birds visit the area.",
+ "matters": "In 2006, the area was internationally designated as an important bird area because of the migratory and native resident birds it supports.",
+ "id": "inpotatocreek",
+ "name": "Potato Creek State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1888,
+  "candidatesTokenCount": 53,
+  "totalTokenCount": 1941,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1888
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T22:35:12+00:00"
+}

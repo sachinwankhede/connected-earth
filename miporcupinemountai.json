@@ -1,0 +1,21 @@
+{
+ "story": "The Porcupine Mountains span the northwestern Upper Peninsula of Michigan, near Lake Superior. At two billion years old, they are part of one of the oldest mountain chains in the world. The area is home to white-tailed deer, black bears, moose, and gray wolves.",
+ "matters": "Porcupine Mountains Wilderness State Park was established in 1945 to protect the area's large stand of old-growth forest. It contains the most extensive stand of old growth northern hardwood forest in North America west of the Adirondack Mountains.",
+ "id": "miporcupinemountai",
+ "name": "Porcupine Mountains Wilderness State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2618,
+  "candidatesTokenCount": 115,
+  "totalTokenCount": 2733,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2618
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T22:29:46+00:00"
+}

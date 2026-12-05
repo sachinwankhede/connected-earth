@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Cheney State Park is a state park of Kansas in the United States, completed in 1964. Located in Kingman and Reno counties, it comprises 1,913 acres and straddles the 6,800-acre Cheney Reservoir.",
+ "matters": "The adjacent 5,200-acre Cheney Wildlife Area provides opportunities for wildlife watching, nature photography, and hunting, featuring a refuge set aside for migratory waterfowl.",
+ "id": "kscheney",
+ "name": "Cheney State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1976,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2021,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1976
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T22:37:07+00:00"
+}

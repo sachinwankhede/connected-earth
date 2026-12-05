@@ -1,0 +1,21 @@
+{
+ "story": "Kal-Haven Trail Sesq. State Park is located in Michigan, USA. It features species such as swamp milkweed, poison sumac, American hemp, spotted cranesbill, buttonwillow, and pale bridewort.",
+ "matters": "The park provides habitat recorded in GBIF for various species including birds and plants.",
+ "id": "mikalhaventrailses",
+ "name": "Kal-Haven Trail Sesq. State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1361,
+  "candidatesTokenCount": 72,
+  "totalTokenCount": 1433,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1361
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T22:28:26+00:00"
+}

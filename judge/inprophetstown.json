@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Prophetstown State Park is located in Indiana, USA. Established in 2004, the park commemorates a Native American village founded in 1808 by Shawnee leaders Tecumseh and his brother Tenskwatawa. It features an open-air museum and a 1920s-era farmstead.",
+ "matters": "The park provides a living history of a Native American village and a 1920s farmstead, offering insight into the historical and cultural significance of the region.",
+ "id": "inprophetstown",
+ "name": "Prophetstown State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2074,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2120,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2074
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T22:35:31+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "P. J. Hoffmaster State Park is a public recreation area located in Michigan, USA. Established in 1963, the 1,200 acres of land include three miles of sand beach on the shores of Lake Michigan.",
+ "matters": "The park features a sand dune ecosystem and provides a habitat for migrating songbirds and migrating raptors.",
+ "id": "mihoffmasterstatep",
+ "name": "Hoffmaster State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2173,
+  "candidatesTokenCount": 80,
+  "totalTokenCount": 2253,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2173
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T22:28:10+00:00"
+}

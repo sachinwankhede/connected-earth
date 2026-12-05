@@ -1,0 +1,21 @@
+{
+ "story": "Bear Head Lake State Park is a state park of Minnesota, United States, established in 1961 in Saint Louis County. It covers about 5,540 acres and entirely surrounds Bear Head Lake and three other fishing lakes, providing ready access to outdoor recreation in the Boundary Waters region.",
+ "matters": "Surrounded by lightly populated forestland, the park supports a fuller range of species than many parks ringed by human development, including large mammals such as moose, black bears, and timber wolves.",
+ "id": "mnbearheadlake",
+ "name": "Bear Head Lake State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3829,
+  "candidatesTokenCount": 116,
+  "totalTokenCount": 3945,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3829
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T22:33:15+00:00"
+}

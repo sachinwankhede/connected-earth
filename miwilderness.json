@@ -1,0 +1,21 @@
+{
+ "story": "Wilderness State Park covers 12,800 acres in Northern Michigan, bordering Lake Michigan. It features 26 miles of shoreline, diverse forested dune and swale complexes, wetlands, camping areas, and hiking trails.",
+ "matters": "The state park's cobble beach areas provide an excellent habitat for the federally endangered piping plover, and it supports animals that are part of the northern Great Lakes ecosystem.",
+ "id": "miwilderness",
+ "name": "Wilderness State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1941,
+  "candidatesTokenCount": 92,
+  "totalTokenCount": 2033,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1941
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T22:32:43+00:00"
+}

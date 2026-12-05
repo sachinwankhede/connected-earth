@@ -1,0 +1,21 @@
+{
+ "story": "Mackinac National Park was a United States national park that existed from 1875 to 1895 on Mackinac Island in northern Michigan. It covered 1,044 acres and was created in response to the growing popularity of the island as a summer resort.",
+ "matters": "It was the second U.S. national park after Yellowstone National Park. In 1895, it was turned over to the state of Michigan and became Mackinac Island State Park.",
+ "id": "mimackinac",
+ "name": "Mackinac National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2078,
+  "candidatesTokenCount": 113,
+  "totalTokenCount": 2191,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2078
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T22:29:14+00:00"
+}

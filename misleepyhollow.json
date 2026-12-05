@@ -1,0 +1,21 @@
+{
+ "story": "Sleepy Hollow State Park is a public recreation area covering 2,678 acres in Clinton County, Michigan. Created in the late 1960s and opened in 1976, the park centers on man-made Lake Ovid.",
+ "matters": "More than 228 bird species have been recorded in the park. Migrating waterfowl, shorebirds and passerines are drawn to Lake Ovid.",
+ "id": "misleepyhollow",
+ "name": "Sleepy Hollow State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1887,
+  "candidatesTokenCount": 95,
+  "totalTokenCount": 1982,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1887
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T22:31:06+00:00"
+}

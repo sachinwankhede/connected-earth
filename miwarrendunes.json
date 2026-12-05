@@ -1,0 +1,21 @@
+{
+ "story": "Warren Dunes State Park is a public recreation area located along the eastern shore of Lake Michigan in Berrien County, Michigan. It covers 1,500 acres and features large sand dunes including Tower Hill, which stands 240 feet above Lake Michigan.",
+ "matters": "The dunes and beach area were preserved by a local businessman, Edward K. Warren, as a conservation measure. In 1930, the area became a Michigan state park.",
+ "id": "miwarrendunes",
+ "name": "Warren Dunes State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1960,
+  "candidatesTokenCount": 100,
+  "totalTokenCount": 2060,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1960
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T22:32:11+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Versailles State Park is an Indiana state park near the town of Versailles in Ripley County, Indiana, USA. The land was given by the National Park Service in 1943. It features Versailles Lake, which was formed in 1954 when a dam was built across Laughery Creek.",
+ "matters": "It is a recreation area with fishing and boating on Versailles Lake and Laughery Creek. A covered bridge, the Busching Bridge, crosses the creek.",
+ "id": "inversailles",
+ "name": "Versailles State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1848,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 1894,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1848
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T22:36:36+00:00"
+}

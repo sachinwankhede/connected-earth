@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "El Dorado State Park is located in Butler County, Kansas, United States, just north of El Dorado. The park sits in the scenic Flint Hills along the eastern and western shores of El Dorado Reservoir and contains 1,100 campsites.",
+ "matters": "Crappie, largemouth bass, walleye, channel catfish, and flathead fishing are good in the area, offering visitors a range of choices.",
+ "id": "kseldorado",
+ "name": "El Dorado State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1714,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1759,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1714
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T22:37:39+00:00"
+}

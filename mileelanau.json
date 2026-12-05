@@ -1,0 +1,21 @@
+{
+ "story": "Leelanau State Park is a public recreation area covering 1,550 acres on the Leelanau Peninsula in Leelanau County, Michigan. The state park encompasses the tip of the peninsula and is the home of the Grand Traverse Lighthouse.",
+ "matters": "The park offers 8.5 miles of hiking and skiing trails, picnicking, playground, cabins, and rustic camping in Michigan, USA.",
+ "id": "mileelanau",
+ "name": "Leelanau State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1757,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 1854,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1757
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T22:28:42+00:00"
+}

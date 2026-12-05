@@ -1,0 +1,21 @@
+{
+ "story": "Silver Lake State Park is a state park located in Michigan, USA. It is one of several parks of that name in the United States.",
+ "matters": "The park is associated with species such as the American beaver, the white-tailed deer, and the monarch butterfly.",
+ "id": "misilverlake",
+ "name": "Silver Lake State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1588,
+  "candidatesTokenCount": 67,
+  "totalTokenCount": 1655,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1588
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T22:30:50+00:00"
+}
