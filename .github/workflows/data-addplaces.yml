@@ -22,7 +22,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with: { ref: main }
-      - run: pip install pillow jsonschema
+      - run: pip install pillow jsonschema shapely==2.2.0
       - name: Run
         env:
           GEMINI_API_KEY: ${{ github.event.inputs.dry == 'no' && secrets.GEMINI_API_KEY || '' }}
