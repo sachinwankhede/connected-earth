@@ -65,6 +65,7 @@ class Upgrade(unittest.TestCase):
         self.assertIn('Matched sentences', U.render(out)); self.assertIn('common voles', U.render(out))
         again = U.run(r, 100, nothing, today='2026-12-03', get=fake_wiki)
         self.assertEqual(again['wiki']['asked'], 0)                     # nothing is asked twice
+        self.assertEqual(U.todo(r), [])                                 # and an entry Wikipedia was asked about is not sent back to GloBI
 
     def test_gg_is_recoded_to_g_only_when_both_nodes_are_above_species_level(self):
         r = tree()

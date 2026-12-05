@@ -15,7 +15,7 @@ import species, diets, evidencesample as E, wikidiet
 
 def todo(root):
     """[(eater sid, prey sid)] of `a` entries nobody has re-asked yet, in a fixed order."""
-    return sorted((eater, prey) for (prey, eater), e in diets.table(root).items() if (e.get('ev') or ['?'])[0] == 'a' and not str(e.get('src', '')).startswith('globi-'))
+    return sorted((eater, prey) for (prey, eater), e in diets.table(root).items() if (e.get('ev') or ['?'])[0] == 'a' and not str(e.get('src', '')).startswith(('globi-', 'wiki')))   # an entry Wikipedia was asked about is not sent back to GloBI (it would reset the mark and be asked twice)
 
 
 def todo_wiki(root):
