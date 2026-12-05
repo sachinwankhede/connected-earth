@@ -195,10 +195,21 @@ class Admission(Base):
 
     def test_a_place_that_already_falls_short_may_be_edited_but_not_made_worse(self):
         self.assertEqual(self.pl.update('p1', {'blurb': 'x'})['status'], 'updated')   # p1 has 10 species, 9 links and no records: held, not blocked
-        r = self.pl.update('p1', {'raw': [['n1', 'n0']]}); self.assertEqual((r['status'], r['reason']), ('refused', 'admission'))
-        self.assertEqual(json.load(open(self.pl.path('p1')))['raw'][0], ['n1', 'n0']); self.assertEqual(len(json.load(open(self.pl.path('p1')))['raw']), 9)
+        r = self.pl.update('p1', {'raw': json.load(open(self.pl.path('p1')))['raw'] + [['n8', 'n2']]}); self.assertEqual((r['status'], r['reason']), ('refused', 'admission'))   # one more link with no record: worse
+        self.assertEqual(len(json.load(open(self.pl.path('p1')))['raw']), 9)
         ev = {'n%d>n0' % i: ['gs'] for i in range(1, 10)}
         self.assertEqual(self.pl.update('p1', {'ev': ev})['status'], 'updated')   # fixing one of its problems is fine
+
+    def test_removing_links_that_have_no_source_is_allowed_even_below_the_floor(self):
+        r = self.pl.update('p1', {'raw': [['n1', 'n0']]}); self.assertEqual(r['status'], 'updated')   # p1: 9 links, none with a record; dropping 8 of them leaves 1 link, below the floor, and that is not "worse" (#1326)
+        self.assertEqual(len(json.load(open(self.pl.path('p1')))['raw']), 1)
+
+    def test_a_node_left_with_no_link_may_be_dropped_with_its_unsourced_links_but_a_linked_one_may_not(self):
+        old = json.load(open(self.pl.path('p1'))); keep = [n for n in old['nodes'] if n['id'] in ('n0', 'n1')]
+        new = dict(old, raw=[['n1', 'n0']], nodes=keep)
+        self.assertTrue(self.pl._only_drops_unsourced_links(old, new))                      # the other eight have no link left
+        self.assertFalse(self.pl._only_drops_unsourced_links(old, dict(new, nodes=keep[:1])))   # n1 still has a link
+        self.assertFalse(self.pl._only_drops_unsourced_links(old, dict(old)))               # nothing removed
 
     def test_an_update_that_breaks_a_good_place_is_refused(self):
         RT.w(self.d, 'data/places/p3.json', place('p3', imgwiki='Third Article')); self.pl = P.Places(self.d)

@@ -189,6 +189,23 @@ class Places:
     def _refuse(ledger, key, steps, reason, day, dry):
         if ledger is not None and not dry: ledger.record(key, steps, reason, day); ledger.commit()
 
+    def _only_drops_unsourced_links(self, old, new):
+        """True when the change only removes (1) feeding links that had no evidence (no `ev` entry, or code `a`) and (2) nodes that have no link left at all, and changes nothing else about the web."""
+        ro = [tuple(r[:2]) for r in old.get('raw') or []]; rn = {tuple(r[:2]) for r in new.get('raw') or []}
+        gone = [k for k in ro if k not in rn]
+        on = {n['id']: n for n in old.get('nodes') or []}; nn = {n['id']: n for n in new.get('nodes') or []}
+        dropped = [i for i in on if i not in nn]
+        if not gone and not dropped: return False
+        if any(nn.get(i) != on[i] for i in nn) or any(i not in on for i in nn): return False
+        touched = {x for r in new.get('raw') or [] for x in r[:2]}
+        if any(i in touched for i in dropped): return False               # a dropped node must have no link left
+        if len(rn) != len(set(ro)) - len(set(gone)): return False
+        import species
+        if not hasattr(self, '_stab'): self._stab = species.table(self.root)
+        try: ev = species.join(json.loads(json.dumps(old)), self._stab).get('ev') or {}   # the evidence as the build reads it: the place's own plus the shared table's
+        except (KeyError, TypeError, ValueError, SystemExit): return False
+        return all('%s>%s' % k not in ev or (ev['%s>%s' % k] or [''])[0] == 'a' for k in gone)
+
     # --- update
     def update(self, pid, changes, dry=False):
         if pid not in self.places: return _res('update', 'refused', pid, dry, reason='no such place', errors=['no place %r' % pid])
@@ -201,7 +218,10 @@ class Places:
         other = sorted(x for x in self.by_article.get(art, []) if x != pid)
         if other: errs.append('the article %r is already the article of %s' % (new.get('imgwiki'), ', '.join(other)))
         if errs: return _res('update', 'refused', pid, dry, reason='place', errors=errs)
-        before = set(self.admission(self.places[pid])); worse = [w for w in self.admission(new) if w not in before]   # a place that already falls short may be edited, never made worse (DATA-RULES P7)
+        before = set(self.admission(self.places[pid])); worse = [w for w in self.admission(new) if w not in before]
+        if worse and self._only_drops_unsourced_links(self.places[pid], new):   # removing links that had no source is never "making it worse" (#1326): the floor it then misses is the place's own gap to repair, and fewer unsourced links is not a new problem
+            kind = lambda w: 'unsourced' if w.endswith('without evidence') else w.split(' ')[0]
+            seen = {kind(w) for w in before} | {'links', 'family-level', 'species', 'plants'}; worse = [w for w in worse if kind(w) not in seen]
         if worse: return _res('update', 'refused', pid, dry, reason='admission', errors=worse)
         if not dry: self._write(pid, new)
         return _res('update', 'updated', pid, dry)

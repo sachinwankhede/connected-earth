@@ -1,14 +1,4 @@
 {
-"altiplano": {
-"a": "David F. Belmonte",
-"f": "altiplano.webp",
-"l": "CC BY 4.0",
-"lu": "https://creativecommons.org/licenses/by/4.0",
-"p": "https://commons.wikimedia.org/wiki/File:Chilean_Flamingo%2C_Poza_La_Arenilla%2C_El_Callao_imported_from_iNaturalist_photo_517735784.jpg",
-"page": "Chilean_flamingo",
-"u": "3/3f/Chilean_Flamingo%2C_Poza_La_Arenilla%2C_El_Callao_imported_from_iNaturalist_photo_517735784.jpg/330px-Chilean_Flamingo%2C_Poza_La_Arenilla%2C_El_Callao_imported_from_iNaturalist_photo_517735784.jpg",
-"wiki": "Chilean flamingo"
-},
 "arcticfox": {
 "a": "Jonatan Pie",
 "f": "arcticfox.webp",
@@ -110,16 +100,6 @@
 "u": "c/c7/Aquatic_Dead_Zones.jpg/330px-Aquatic_Dead_Zones.jpg",
 "wiki": "Gulf of Mexico dead zone"
 },
-"osprey": {
-"a": "Chuck Homler / Focus On Wildlife",
-"f": "osprey.webp",
-"l": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"p": "https://commons.wikimedia.org/wiki/File:Osprey_Perched_Snag_Heislerville.jpg",
-"page": "Osprey",
-"u": "a/a0/Osprey_Perched_Snag_Heislerville.jpg/330px-Osprey_Perched_Snag_Heislerville.jpg",
-"wiki": "Osprey"
-},
 "pelican": {
 "a": "Manjith Kainickara",
 "f": "pelican.webp",
@@ -140,16 +120,6 @@
 "src": "wikidata-p18",
 "u": "6/60/Agelaius_phoeniceus_0110_taxo.jpg/330px-Agelaius_phoeniceus_0110_taxo.jpg",
 "wiki": "Red-winged blackbird"
-},
-"shorebird": {
-"a": "Chuck Homler d/b/a Focus On Wildlife",
-"f": "shorebird.webp",
-"l": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"p": "https://commons.wikimedia.org/wiki/File:Ruddy_turnstone_%28Arenaria_interpres%29_Breeding_Plumage_Heislerville_WMA%2C_Cumberland_County%2C_New_Jersey%2C_USA.jpg",
-"page": "Ruddy_turnstone",
-"u": "2/2b/Ruddy_turnstone_%28Arenaria_interpres%29_Breeding_Plumage_Heislerville_WMA%2C_Cumberland_County%2C_New_Jersey%2C_USA.jpg/330px-Ruddy_turnstone_%28Arenaria_interpres%29_Breeding_Plumage_Heislerville_WMA%2C_Cumberland_County%2C_New_Jersey%2C_USA.jpg",
-"wiki": "Ruddy turnstone"
 },
 "snowgoose": {
 "a": "Rhododendrites",

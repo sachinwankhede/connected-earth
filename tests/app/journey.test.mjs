@@ -51,10 +51,10 @@ for (const [name, size] of Object.entries(H.SIZES)) {
     const { b, p, errors } = await startWithPhotos();   // the list holds a picture under the title 'Osprey' and no journey row
     if (name === 'phone') { await p.click('#speek'); await H.pause(p, 500); }
     await p.click('[data-tab="journeys"]:visible');
-    await p.waitForSelector('#xi-osprey');
+    await p.waitForSelector('#xi-knot');
     await H.pause(p, 1500);
     assert.equal(await p.locator('#xcards .jcard img[src*="/photos/"]').count(), 0, 'no journey card borrows a title picture');
-    for (const id of ['osprey', 'dust', 'nutrients', 'monarch', 'prairiegulf']) {
+    for (const id of ['knot', 'dust', 'nutrients', 'monarch', 'prairiegulf']) {
       await p.evaluate((journey) => window.__M.showJourney(journey), id);
       const fallback = await p.evaluate(() => ({ photo: !!document.querySelector('#jp-main img'), icon: !!document.querySelector('#jp-main svg') }));
       assert.deepEqual(fallback, { photo: false, icon: true }, id + ' has no row of its own and keeps its icon');
@@ -64,15 +64,15 @@ for (const [name, size] of Object.entries(H.SIZES)) {
 
   test(`${name}: a journey with its own picture row (jpic) shows it by id with its own credit; one without keeps the icon`, async () => {
     const jc = { a: 'Jo Journey', l: 'CC BY 4.0', lu: 'https://creativecommons.org/licenses/by/4.0/', p: 'https://commons.wikimedia.org/wiki/File:Own.jpg' };
-    const { b, p, errors, url } = await startWithPhotos('#stub', { jpic: { osprey: ['osprey.webp', 'Osprey'] }, jpicm: { osprey: jc } });
+    const { b, p, errors, url } = await startWithPhotos('#stub', { jpic: { knot: ['knot.webp', 'Osprey'] }, jpicm: { knot: jc } });
     if (name === 'phone') { await p.click('#speek'); await H.pause(p, 500); }
     await p.click('[data-tab="journeys"]:visible');
-    await p.waitForSelector('#xi-osprey img[loading="lazy"]');
-    assert.ok((await p.locator('#xi-osprey img').getAttribute('src')).endsWith('/photos/journeys/osprey.webp'), 'the card uses the journey\'s own picture');
-    await p.goto(url + '#stub&j=osprey');
+    await p.waitForSelector('#xi-knot img[loading="lazy"]');
+    assert.ok((await p.locator('#xi-knot img').getAttribute('src')).endsWith('/photos/journeys/knot.webp'), 'the card uses the journey\'s own picture');
+    await p.goto(url + '#stub&j=knot');
     await p.waitForSelector('#jview #jp-main img[loading="lazy"]');
     const hero = await p.evaluate(() => ({ src: document.querySelector('#jp-main img')?.getAttribute('src'), credit: document.getElementById('jcredit')?.textContent || '', own: [...document.querySelectorAll('#jcredit a')].some((a) => a.href === 'https://commons.wikimedia.org/wiki/File:Own.jpg') }));
-    assert.ok(hero.src.endsWith('/photos/journeys/osprey.webp'), 'the cover is the journey\'s own picture: ' + hero.src);
+    assert.ok(hero.src.endsWith('/photos/journeys/knot.webp'), 'the cover is the journey\'s own picture: ' + hero.src);
     assert.ok(hero.credit.includes('Photo: Jo Journey') && hero.own, 'its credit is the journey row\'s: ' + hero.credit);
     assert.ok(!hero.credit.includes('Photo: Wikipedia'), 'the title picture is no longer the cover credit');
     await p.evaluate(() => window.__M.showJourney('dust')); await H.pause(p, 300);
@@ -110,7 +110,7 @@ for (const [name, size] of Object.entries(H.SIZES)) {
 
   test(`${name}: Fly the route moves the dot along the arc and a round trip ends where it began`, async () => {
     const { b, p, errors } = await start();
-    await p.evaluate(() => window.__M.showJourney('osprey')); await H.pause(p, 300);
+    await p.evaluate(() => window.__M.showJourney('knot')); await H.pause(p, 300);
     const at = () => p.evaluate(() => { const d = document.getElementById('jdot'); return [+d.getAttribute('cx'), +d.getAttribute('cy')]; });
     const a0 = await at();
     await p.click('#jfly');
@@ -129,14 +129,14 @@ for (const [name, size] of Object.entries(H.SIZES)) {
     const { b, p, errors } = await start();
     const PNG = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR4nGNgYPj/HwADAgH/9v0BNgAAAABJRU5ErkJggg==', 'base64');
     // blocked (the default in tests): plain map, no satellite look
-    for (const id of ['knot', 'dust', 'osprey']) {
+    for (const id of ['knot', 'dust', 'pelican']) {
       await p.evaluate((i) => window.__M.showJourney(i), id); await H.pause(p, 500);
       const r = await p.evaluate(() => ({ sat: !!document.querySelector('.jmap.sat'), land: document.querySelectorAll('.jmap .jl').length, tiles: document.querySelectorAll('.jmap .jt').length }));
       assert.equal(r.sat, false, id + ' plain'); assert.ok(r.land > 100, id + ' land drawn');
     }
     // available: tiles cover the map, labels stay, the credit shows
     await p.route(/arcgisonline/, (r) => r.fulfill({ status: 200, contentType: 'image/png', body: PNG }));
-    for (const id of ['knot', 'dust', 'osprey', 'sockeye', 'greenturtleA']) {
+    for (const id of ['knot', 'dust', 'pelican', 'sockeye', 'greenturtleA']) {
       await p.evaluate((i) => window.__M.showJourney(i), id); await H.pause(p, 1200);
       const r = await p.evaluate(() => { const m = document.querySelector('.jmap'); const svg = m.querySelector('svg').getBoundingClientRect(); return { sat: m.classList.contains('sat'), tiles: m.querySelectorAll('.jt').length, shown: [...m.querySelectorAll('.jt')].filter((t) => t.getAttribute('opacity') === '1').length, attr: getComputedStyle(m.querySelector('.jattr')).display, labels: m.querySelectorAll('text:not(.jemo)').length, over: document.documentElement.scrollWidth - document.documentElement.clientWidth }; });
       assert.equal(r.sat, true, id + ' satellite'); assert.ok(r.tiles >= 1 && r.tiles <= 36 && r.shown === r.tiles, id + ' tiles ' + JSON.stringify(r)); assert.equal(r.attr, 'block'); assert.equal(r.labels, 2); assert.ok(r.over <= 0);
@@ -185,7 +185,7 @@ for (const [name, size] of Object.entries(H.SIZES)) {
     assert.equal(await p.evaluate(() => window.__M.tab), 'journeys');
     assert.equal(await p.evaluate(() => /-j=|j=/.test(location.hash)), false, 'hash cleared');
     // a place's own food web links to its journey
-    await p.evaluate(() => window.__M.showJourney('osprey')); await H.pause(p, 300);
+    await p.evaluate(() => window.__M.showJourney('knot')); await H.pause(p, 300);
     await p.click('#jview [data-jopen] >> nth=0'); await H.pause(p, 1500);
     const link = await p.evaluate(() => { const x = document.querySelector('#panel [data-journey], [data-journey]'); return x ? x.getAttribute('data-journey') : null; });
     if (link) { await p.evaluate(() => document.querySelector('[data-journey]').click()); await H.pause(p, 400); assert.equal((await shown(p)).page, true); }

@@ -16,6 +16,15 @@ def web(species=12, plants=5, links=15, fam=0, notes=''):
 TL = lambda n: n['tl']
 
 
+class Sources(unittest.TestCase):
+    def test_a_link_with_code_a_or_no_entry_is_unsourced_and_w_is_a_source(self):
+        p = web(); keys = list(p['ev'])
+        p['ev'][keys[3]] = ['a']; del p['ev'][keys[4]]; p['ev'][keys[5]] = ['w', 'Title', 'Prey']
+        self.assertIn('2 links without evidence', admission.problems(p, TL))
+        p['ev'][keys[3]] = ['g']; p['ev'][keys[4]] = ['g']
+        self.assertEqual(admission.problems(p, TL), [])
+
+
 class Rules(unittest.TestCase):
     def test_the_floors_come_from_the_contract(self):
         self.assertEqual(contracts.PLACE_FLOORS, {'official': (8, 3, 10), 'other': (12, 3, 15)}); self.assertEqual(contracts.PLACE_FAMILY_MAX, 0.6)

@@ -17,14 +17,14 @@ def official_list(place):
 
 
 def counts(place, tl_of):
-    """(species, plants, feeding links, family-level links, links with no evidence)."""
+    """(species, plants, feeding links, family-level links, links with no evidence). Code `a` (general ecology, no GloBI or Wikipedia record) is no evidence: owner, 5 Dec 2026, "no data is better than bad data" (#1326)."""
     nodes = place.get('nodes') or []
     sp = [n for n in nodes if (tl_of(n) or 0) > 0]; pl = [n for n in sp if tl_of(n) == 1]
     ev = place.get('ev') or {}
     links = [r for r in place.get('raw') or [] if len(r) >= 2 and r[0] not in NOT_FEEDING and r[1] != 'decomp' and (len(r) == 2 or r[2] == 's')]
     key = lambda r: '%s>%s' % (r[0], r[1])
     fam = sum(1 for r in links if (ev.get(key(r)) or [''])[0] == 'gf')
-    return len(sp), len(pl), len(links), fam, sum(1 for r in links if key(r) not in ev)
+    return len(sp), len(pl), len(links), fam, sum(1 for r in links if key(r) not in ev or (ev[key(r)] or [''])[0] == 'a')
 
 
 def problems(place, tl_of):
