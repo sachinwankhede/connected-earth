@@ -25,6 +25,13 @@ LIM={'Mammals':20,'Birds':34,'Reptiles':10,'Amphibians':8,'Fish':14,'Insects':18
 def circ(lat,lon,rad):
     pts=[(lon+rad/(111.32*math.cos(math.radians(lat)))*math.cos(2*math.pi*i/16), lat+rad/110.57*math.sin(2*math.pi*i/16)) for i in range(16)]; pts.append(pts[0])
     return 'POLYGON(('+','.join('%.4f %.4f'%p for p in pts)+'))'
+def search_area(p):
+    """(WKT, how) for one point of the park: the outline widened by the margin when the park has one (rule 1, #1326), else the circle. p['speciesArea'] records which."""
+    if p.get('outline'):
+        import outlinegeom
+        w=outlinegeom.search_wkt(p['outline'],p.get('margin',2.0))
+        if w: return w,'outline'
+    return None,'circle'
 def sp(k):
     def f():
         t=getu('https://api.gbif.org/v1/species/%s'%k)
@@ -45,12 +52,14 @@ def eats(n):
         return sorted(names)
     return n,cached('eats'+n,f)
 def run(p):
+    area_wkt,how=search_area(p)
+    p=dict(p,speciesArea=how); rings=p.pop('outline',None)
     out={'id':p['id'],'park':p,'groups':{}}
     pts=p.get('points') or [[p['lon'],p['lat']]]
     def facet(g):
         tot={}
         for (lo,la) in pts:
-            wkt=circ(la,lo,p['radius'])
+            wkt=area_wkt or circ(la,lo,p['radius'])
             u='https://api.gbif.org/v1/occurrence/search?limit=0&hasCoordinate=true&occurrenceStatus=PRESENT&taxonKey=%d&geometry=%s&facet=speciesKey&facetLimit=%d'%(G[g],urllib.parse.quote(wkt),LIM[g])
             key='facet%s%s'%(p['id'],g) if len(pts)==1 else 'facet%s%s%.4f%.4f'%(p['id'],g,lo,la)
             t=cached(key,lambda:getu(u) and json.loads(getu(u)))
