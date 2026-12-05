@@ -143,12 +143,6 @@
 "expiresAt": "2027-05-24T03:37:21.452703+00:00",
 "status": "notfree"
 },
-"emoia-concolor": {
-"attempts": 1,
-"checkedAt": "2026-11-15T14:23:29.593591+00:00",
-"expiresAt": "2027-05-14T14:23:29.593591+00:00",
-"status": "nophoto"
-},
 "engraulis-mordax": {
 "attempts": 1,
 "checkedAt": "2026-11-25T03:37:21.452718+00:00",
@@ -209,12 +203,6 @@
 "expiresAt": "2027-05-14T14:23:29.593665+00:00",
 "status": "nophoto"
 },
-"hyperacrius-fertilis": {
-"attempts": 1,
-"checkedAt": "2026-11-25T03:37:21.452877+00:00",
-"expiresAt": "2027-05-24T03:37:21.452877+00:00",
-"status": "notfree"
-},
 "ilex-ambigua": {
 "attempts": 1,
 "checkedAt": "2026-11-15T14:23:29.593680+00:00",
@@ -233,22 +221,10 @@
 "expiresAt": "2027-05-14T14:23:29.593710+00:00",
 "status": "nophoto"
 },
-"linaria-johannis": {
-"attempts": 1,
-"checkedAt": "2026-11-15T14:23:29.593730+00:00",
-"expiresAt": "2027-05-14T14:23:29.593730+00:00",
-"status": "nophoto"
-},
 "macroglossus-minimus": {
 "attempts": 1,
 "checkedAt": "2026-11-25T03:37:21.452948+00:00",
 "expiresAt": "2027-05-24T03:37:21.452948+00:00",
-"status": "notfree"
-},
-"macrotermes": {
-"attempts": 1,
-"checkedAt": "2026-11-25T03:37:21.452956+00:00",
-"expiresAt": "2027-05-24T03:37:21.452956+00:00",
 "status": "notfree"
 },
 "mallomys-rothschildi": {
@@ -280,18 +256,6 @@
 "checkedAt": "2026-11-25T03:37:21.452991+00:00",
 "expiresAt": "2027-05-24T03:37:21.452991+00:00",
 "status": "notfree"
-},
-"nepenthes-rajah": {
-"attempts": 1,
-"checkedAt": "2026-11-25T03:37:21.453008+00:00",
-"expiresAt": "2027-05-24T03:37:21.453008+00:00",
-"status": "notfree"
-},
-"ochotona-coreana": {
-"attempts": 1,
-"checkedAt": "2026-11-15T14:23:29.593791+00:00",
-"expiresAt": "2027-05-14T14:23:29.593791+00:00",
-"status": "nophoto"
 },
 "ochotona-thibetana": {
 "attempts": 1,

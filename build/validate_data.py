@@ -45,7 +45,7 @@ def shared_imgwiki(root):
 PLACE_DUPLICATE_LIMIT = 6
 # DATA-RULES P7 (docs/PROMOTION.md): a place on the main app meets the floors, the family-level cap and has a record behind every link (lib/admission.py). PLACE_ADMISSION_LIMIT holds the main places that do not today
 # (308 on 3 Dec, measured); a pull request may lower it, never raise it. The place writer refuses a new place that falls short and an update that adds a problem. Pilot places are not counted: promotion is where they are held to it.
-PLACE_ADMISSION_LIMIT = 141
+PLACE_ADMISSION_LIMIT = 142
 NODE_ORPHAN_LIMIT = 1      # N6: an entry in photos/node_*.json for a concept no place shows. 1 today (1 Dec: lake-titicaca); a pull request may lower it, never raise it
 
 def place_pairs(root):

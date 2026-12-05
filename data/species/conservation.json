@@ -199,10 +199,6 @@
   "c": "LC",
   "q": "Q150691"
  },
- "aethopyga-temminckii": {
-  "c": "LC",
-  "q": "Q73833"
- },
  "aetobatus-narinari": {
   "c": "EN",
   "q": "Q655565"
@@ -615,10 +611,6 @@
   "c": "EN",
   "q": "Q179359"
  },
- "aquila-rapax": {
-  "c": "VU",
-  "q": "Q374141"
- },
  "aquila-verreauxii": {
   "c": "LC",
   "q": "Q747827"
@@ -927,10 +919,6 @@
   "c": "VU",
   "q": "Q179020"
  },
- "balearica-pavonina": {
-  "c": "VU",
-  "q": "Q379761"
- },
  "barringtonia-acutangula": {
   "c": "LC",
   "q": "Q2248481"
@@ -1018,10 +1006,6 @@
  "boa-imperator": {
   "c": "LC",
   "q": "Q58741252"
- },
- "bolbometopon-muricatum": {
-  "c": "VU",
-  "q": "Q2343773"
  },
  "bolboschoenus-maritimus": {
   "c": "LC",
@@ -1347,10 +1331,6 @@
   "c": "LC",
   "q": "Q833963"
  },
- "buteogallus-meridionalis": {
-  "c": "LC",
-  "q": "Q600791"
- },
  "butomus-umbellatus": {
   "c": "LC",
   "q": "Q18461"
@@ -1402,10 +1382,6 @@
  "callosciurus-finlaysonii": {
   "c": "LC",
   "q": "Q2086835"
- },
- "callosciurus-prevostii": {
-  "c": "LC",
-  "q": "Q13426343"
  },
  "callospermophilus-lateralis": {
   "c": "LC",
@@ -1527,10 +1503,6 @@
   "c": "LC",
   "q": "Q501491"
  },
- "capricornis-sumatraensis": {
-  "c": "VU",
-  "q": "Q431337"
- },
  "capricornis-swinhoei": {
   "c": "LC",
   "q": "Q715983"
@@ -1554,10 +1526,6 @@
  "caranx-ignobilis": {
   "c": "LC",
   "q": "Q1994256"
- },
- "carcharhinus-amblyrhynchos": {
-  "c": "EN",
-  "q": "Q163523"
  },
  "carcharhinus-galapagensis": {
   "c": "LC",
@@ -1819,10 +1787,6 @@
   "c": "LC",
   "q": "Q2715047"
  },
- "centronyx-henslowii": {
-  "c": "LC",
-  "q": "Q28812523"
- },
  "cephalanthus-occidentalis": {
   "c": "LC",
   "q": "Q4992358"
@@ -1907,10 +1871,6 @@
   "c": "LC",
   "q": "Q2674031"
  },
- "cerdocyon-thous": {
-  "c": "LC",
-  "q": "Q321376"
- },
  "cereus-hildmannianus": {
   "c": "LC",
   "q": "Q6653247"
@@ -1967,10 +1927,6 @@
   "c": "LC",
   "q": "Q5069346"
  },
- "chamaeleo-monachus": {
-  "c": "NT",
-  "q": "Q2948052"
- },
  "channa-micropeltes": {
   "c": "LC",
   "q": "Q628790"
@@ -2023,21 +1979,9 @@
   "c": "LC",
   "q": "Q942728"
  },
- "chloephaga-hybrida": {
-  "c": "LC",
-  "q": "Q368251"
- },
- "chloephaga-melanoptera": {
-  "c": "LC",
-  "q": "Q490327"
- },
  "chloephaga-picta": {
   "c": "LC",
   "q": "Q129036"
- },
- "chlorocebus-sabaeus": {
-  "c": "LC",
-  "q": "Q857996"
  },
  "chlorodrepanis-flava": {
   "c": "NT",
@@ -2063,10 +2007,6 @@
   "c": "NT",
   "q": "Q184389"
  },
- "chunga-burmeisteri": {
-  "c": "LC",
-  "q": "Q933531"
- },
  "ciconia-ciconia": {
   "c": "LC",
   "q": "Q25352"
@@ -2082,10 +2022,6 @@
  "cinnyris-chalybeus": {
   "c": "LC",
   "q": "Q283677"
- },
- "cinnyris-regius": {
-  "c": "LC",
-  "q": "Q2668527"
  },
  "circaetus-gallicus": {
   "c": "LC",
@@ -2171,10 +2107,6 @@
   "c": "LC",
   "q": "Q512840"
  },
- "columba-janthina": {
-  "c": "LC",
-  "q": "Q495139"
- },
  "columba-livia": {
   "c": "LC",
   "q": "Q42326"
@@ -2194,10 +2126,6 @@
  "conocarpus-erectus": {
   "c": "LC",
   "q": "Q2520560"
- },
- "conraua-goliath": {
-  "c": "EN",
-  "q": "Q739887"
  },
  "contopus-virens": {
   "c": "LC",
@@ -2226,10 +2154,6 @@
  "coreopsis-rosea": {
   "c": "NT",
   "q": "Q4232933"
- },
- "cornufer-vitiensis": {
-  "c": "NT",
-  "q": "Q28058835"
  },
  "cornus-alternifolia": {
   "c": "LC",
@@ -2271,10 +2195,6 @@
   "c": "LC",
   "q": "Q164130"
  },
- "corvus-albicollis": {
-  "c": "LC",
-  "q": "Q907903"
- },
  "corvus-brachyrhynchos": {
   "c": "LC",
   "q": "Q267735"
@@ -2290,10 +2210,6 @@
  "corvus-crassirostris": {
   "c": "LC",
   "q": "Q181561"
- },
- "corvus-cryptoleucus": {
-  "c": "LC",
-  "q": "Q997604"
  },
  "corvus-macrorhynchos": {
   "c": "LC",
@@ -2403,25 +2319,13 @@
   "c": "LC",
   "q": "Q182599"
  },
- "crocodylus-rhombifer": {
-  "c": "CR",
-  "q": "Q242102"
- },
  "crocodylus-siamensis": {
   "c": "CR",
   "q": "Q208277"
  },
- "crocothemis-servilia": {
-  "c": "LC",
-  "q": "Q643655"
- },
  "crocuta-crocuta": {
   "c": "LC",
   "q": "Q178089"
- },
- "crossarchus-obscurus": {
-  "c": "LC",
-  "q": "Q947671"
  },
  "crotalus-adamanteus": {
   "c": "LC",
@@ -2511,10 +2415,6 @@
   "c": "LC",
   "q": "Q309958"
  },
- "cylindropuntia-echinocarpa": {
-  "c": "LC",
-  "q": "Q149437"
- },
  "cylindropuntia-imbricata": {
   "c": "LC",
   "q": "Q311066"
@@ -2578,10 +2478,6 @@
  "cypripedium-reginae": {
   "c": "LC",
   "q": "Q977605"
- },
- "cypseloides-senex": {
-  "c": "LC",
-  "q": "Q1089138"
  },
  "dacelo-leachii": {
   "c": "LC",
@@ -2654,10 +2550,6 @@
  "dendrelaphis-punctulatus": {
   "c": "LC",
   "q": "Q942734"
- },
- "dendroaspis-jamesoni": {
-  "c": "LC",
-  "q": "Q1681355"
  },
  "dendrobates-leucomelas": {
   "c": "LC",
@@ -2819,10 +2711,6 @@
   "c": "NT",
   "q": "Q194313"
  },
- "dorcopsis-luctuosa": {
-  "c": "VU",
-  "q": "Q209620"
- },
  "dorcopsis-muelleri": {
   "c": "LC",
   "q": "Q209618"
@@ -2955,10 +2843,6 @@
   "c": "LC",
   "q": "Q392570"
  },
- "egretta-sacra": {
-  "c": "LC",
-  "q": "Q392232"
- },
  "eidolon-helvum": {
   "c": "NT",
   "q": "Q33108"
@@ -3018,10 +2902,6 @@
  "eleutherodactylus-coqui": {
   "c": "LC",
   "q": "Q616638"
- },
- "emoia-concolor": {
-  "c": "NT",
-  "q": "Q3053079"
  },
  "emoia-cyanura": {
   "c": "LC",
@@ -3191,10 +3071,6 @@
   "c": "LC",
   "q": "Q7213073"
  },
- "eudocimus-ruber": {
-  "c": "LC",
-  "q": "Q467996"
- },
  "eudorcas-thomsonii": {
   "c": "LC",
   "q": "Q271705"
@@ -3343,10 +3219,6 @@
   "c": "LC",
   "q": "Q714180"
  },
- "foulehaio-procerior": {
-  "c": "LC",
-  "q": "Q20745782"
- },
  "frangula-alnus": {
   "c": "LC",
   "q": "Q146136"
@@ -3427,14 +3299,6 @@
   "c": "LC",
   "q": "Q18847"
  },
- "gallirallus-sylvestris": {
-  "c": "EN",
-  "q": "Q687294"
- },
- "gallus-gallus": {
-  "c": "LC",
-  "q": "Q184774"
- },
  "gambelia-wislizenii": {
   "c": "LC",
   "q": "Q2703595"
@@ -3454,10 +3318,6 @@
  "gavia-immer": {
   "c": "LC",
   "q": "Q190342"
- },
- "gavialis-gangeticus": {
-  "c": "CR",
-  "q": "Q17134"
  },
  "gazella-arabica": {
   "c": "VU",
@@ -3494,10 +3354,6 @@
  "geocapromys-brownii": {
   "c": "EN",
   "q": "Q673224"
- },
- "geocapromys-ingrahami": {
-  "c": "CR",
-  "q": "Q788595"
  },
  "geococcyx-californianus": {
   "c": "LC",
@@ -3867,10 +3723,6 @@
   "c": "LC",
   "q": "Q307787"
  },
- "hipposideros-cervinus": {
-  "c": "LC",
-  "q": "Q2165812"
- },
  "hippotragus-equinus": {
   "c": "LC",
   "q": "Q471785"
@@ -3882,10 +3734,6 @@
  "holbrookia-maculata": {
   "c": "LC",
   "q": "Q3022372"
- },
- "holcosus-undulatus": {
-  "c": "LC",
-  "q": "Q1749661"
  },
  "hordeum-jubatum": {
   "c": "LC",
@@ -3947,10 +3795,6 @@
   "c": "EN",
   "q": "Q420499"
  },
- "hyperacrius-fertilis": {
-  "c": "NT",
-  "q": "Q306977"
- },
  "hypericum-revolutum": {
   "c": "LC",
   "q": "Q3144139"
@@ -3966,10 +3810,6 @@
  "hypophthalmichthys-molitrix": {
   "c": "NT",
   "q": "Q76115"
- },
- "hypsiprymnodon-moschatus": {
-  "c": "LC",
-  "q": "Q652159"
  },
  "hystrix-indica": {
   "c": "LC",
@@ -4239,10 +4079,6 @@
   "c": "LC",
   "q": "Q1769116"
  },
- "kinyongia-tavetana": {
-  "c": "NT",
-  "q": "Q232867"
- },
  "kobus-ellipsiprymnus": {
   "c": "LC",
   "q": "Q623434"
@@ -4379,10 +4215,6 @@
   "c": "LC",
   "q": "Q1127687"
  },
- "larus-fuscus": {
-  "c": "LC",
-  "q": "Q27160"
- },
  "larus-glaucescens": {
   "c": "LC",
   "q": "Q768140"
@@ -4402,10 +4234,6 @@
  "larus-occidentalis": {
   "c": "LC",
   "q": "Q630829"
- },
- "larus-pacificus": {
-  "c": "LC",
-  "q": "Q619065"
  },
  "larus-smithsonianus": {
   "c": "LC",
@@ -4611,10 +4439,6 @@
   "c": "VU",
   "q": "Q1133152"
  },
- "linaria-johannis": {
-  "c": "NT",
-  "q": "Q27075855"
- },
  "lindera-benzoin": {
   "c": "LC",
   "q": "Q3024124"
@@ -4686,14 +4510,6 @@
  "lophodytes-cucullatus": {
   "c": "LC",
   "q": "Q241349"
- },
- "lophophorus-impejanus": {
-  "c": "LC",
-  "q": "Q742818"
- },
- "lophura-leucomelanos": {
-  "c": "LC",
-  "q": "Q840349"
  },
  "loxia-curvirostra": {
   "c": "LC",
@@ -4955,10 +4771,6 @@
   "c": "LC",
   "q": "Q1888299"
  },
- "mandrillus-leucophaeus": {
-  "c": "EN",
-  "q": "Q221434"
- },
  "mandrillus-sphinx": {
   "c": "VU",
   "q": "Q189868"
@@ -5047,10 +4859,6 @@
   "c": "LC",
   "q": "Q156106"
  },
- "megapodius-reinwardt": {
-  "c": "LC",
-  "q": "Q1047217"
- },
  "megaptera-novaeangliae": {
   "c": "LC",
   "q": "Q132905"
@@ -5123,10 +4931,6 @@
   "c": "LC",
   "q": "Q3180746"
  },
- "melursus-ursinus": {
-  "c": "VU",
-  "q": "Q145016"
- },
  "mentha-arvensis": {
   "c": "LC",
   "q": "Q160585"
@@ -5150,10 +4954,6 @@
  "merops-ornatus": {
   "c": "LC",
   "q": "Q833979"
- },
- "merops-pusillus": {
-  "c": "LC",
-  "q": "Q244368"
  },
  "merops-viridis": {
   "c": "LC",
@@ -5182,10 +4982,6 @@
  "micropogonias-undulatus": {
   "c": "LC",
   "q": "Q756981"
- },
- "micropotamogale-lamottei": {
-  "c": "VU",
-  "q": "Q243994"
  },
  "micropterus-dolomieu": {
   "c": "LC",
@@ -5279,10 +5075,6 @@
   "c": "LC",
   "q": "Q320665"
  },
- "momotus-lessonii": {
-  "c": "LC",
-  "q": "Q3325204"
- },
  "monachus-monachus": {
   "c": "VU",
   "q": "Q208549"
@@ -5371,14 +5163,6 @@
   "c": "LC",
   "q": "Q631805"
  },
- "myiagra-vanikorensis": {
-  "c": "LC",
-  "q": "Q728465"
- },
- "myiarchus-barbirostris": {
-  "c": "LC",
-  "q": "Q225071"
- },
  "myiarchus-crinitus": {
   "c": "LC",
   "q": "Q1052057"
@@ -5426,10 +5210,6 @@
  "myrmecophaga-tridactyla": {
   "c": "VU",
   "q": "Q203033"
- },
- "naemorhedus-caudatus": {
-  "c": "VU",
-  "q": "Q842374"
  },
  "naja-arabica": {
   "c": "LC",
@@ -5527,17 +5307,9 @@
   "c": "LC",
   "q": "Q1765064"
  },
- "neotomodon-alstoni": {
-  "c": "LC",
-  "q": "Q605420"
- },
  "neotragus-pygmaeus": {
   "c": "LC",
   "q": "Q726275"
- },
- "nepenthes-rajah": {
-  "c": "EN",
-  "q": "Q132973"
  },
  "nerodia-erythrogaster": {
   "c": "LC",
@@ -5550,10 +5322,6 @@
  "nestor-notabilis": {
   "c": "EN",
   "q": "Q193337"
- },
- "nicrophorus-americanus": {
-  "c": "CR",
-  "q": "Q7030592"
  },
  "nilgiritragus-hylocrius": {
   "c": "EN",
@@ -6175,10 +5943,6 @@
   "c": "LC",
   "q": "Q199427"
  },
- "pelecanus-rufescens": {
-  "c": "LC",
-  "q": "Q527830"
- },
  "pelophylax-ridibundus": {
   "c": "LC",
   "q": "Q319393"
@@ -6319,10 +6083,6 @@
   "c": "NT",
   "q": "Q916843"
  },
- "phaneroptera-nana": {
-  "c": "LC",
-  "q": "Q743071"
- },
  "phasianus-colchicus": {
   "c": "LC",
   "q": "Q25432"
@@ -6338,10 +6098,6 @@
  "pheucticus-melanocephalus": {
   "c": "LC",
   "q": "Q998547"
- },
- "phigys-solitarius": {
-  "c": "LC",
-  "q": "Q920157"
  },
  "philantomba-maxwellii": {
   "c": "LC",
@@ -6470,10 +6226,6 @@
  "pimenta-racemosa": {
   "c": "LC",
   "q": "Q812057"
- },
- "pinaroloxias-inornata": {
-  "c": "LC",
-  "q": "Q549398"
  },
  "pinus-albicaulis": {
   "c": "EN",
@@ -6743,10 +6495,6 @@
   "c": "LC",
   "q": "Q1641251"
  },
- "podoces-panderi": {
-  "c": "LC",
-  "q": "Q1591593"
- },
  "poecile-atricapillus": {
   "c": "LC",
   "q": "Q282687"
@@ -6851,10 +6599,6 @@
   "c": "LC",
   "q": "Q469576"
  },
- "porcula-salvania": {
-  "c": "EN",
-  "q": "Q244447"
- },
  "porphyrio-hochstetteri": {
   "c": "EN",
   "q": "Q212302"
@@ -6899,10 +6643,6 @@
   "c": "VU",
   "q": "Q1345391"
  },
- "priodontes-maximus": {
-  "c": "VU",
-  "q": "Q755719"
- },
  "prionailurus-bengalensis": {
   "c": "LC",
   "q": "Q42627"
@@ -6910,10 +6650,6 @@
  "prionailurus-viverrinus": {
   "c": "VU",
   "q": "Q190674"
- },
- "pristurus-sokotranus": {
-  "c": "LC",
-  "q": "Q3404225"
  },
  "procambarus-alleni": {
   "c": "LC",
@@ -6943,17 +6679,9 @@
   "c": "LC",
   "q": "Q1768762"
  },
- "promerops-cafer": {
-  "c": "LC",
-  "q": "Q1002569"
- },
  "propithecus-verreauxi": {
   "c": "CR",
   "q": "Q913789"
- },
- "prosopeia-personata": {
-  "c": "NT",
-  "q": "Q1194263"
  },
  "prosopis-glandulosa": {
   "c": "LC",
@@ -7063,10 +6791,6 @@
   "c": "LC",
   "q": "Q934975"
  },
- "pseudaspis-cana": {
-  "c": "LC",
-  "q": "Q1911149"
- },
  "pseudois-nayaur": {
   "c": "LC",
   "q": "Q465019"
@@ -7074,10 +6798,6 @@
  "pseudopus-apodus": {
   "c": "LC",
   "q": "Q41669"
- },
- "pseudorca-crassidens": {
-  "c": "NT",
-  "q": "Q208132"
  },
  "pseudoryx-nghetinhensis": {
   "c": "CR",
@@ -7182,10 +6902,6 @@
  "pycnopodia-helianthoides": {
   "c": "CR",
   "q": "Q1857023"
- },
- "pygathrix-nemaeus": {
-  "c": "CR",
-  "q": "Q838944"
  },
  "pygoscelis-adeliae": {
   "c": "LC",
@@ -7527,10 +7243,6 @@
   "c": "LC",
   "q": "Q469992"
  },
- "recurvirostra-andina": {
-  "c": "LC",
-  "q": "Q1267696"
- },
  "redunca-redunca": {
   "c": "LC",
   "q": "Q548442"
@@ -7595,10 +7307,6 @@
   "c": "EN",
   "q": "Q756080"
  },
- "rhipidura-albiscapa": {
-  "c": "LC",
-  "q": "Q2225293"
- },
  "rhizophora-apiculata": {
   "c": "LC",
   "q": "Q920906"
@@ -7659,10 +7367,6 @@
   "c": "LC",
   "q": "Q7321561"
  },
- "rhynchonycteris-naso": {
-  "c": "LC",
-  "q": "Q605774"
- },
  "rhynchospora-colorata": {
   "c": "LC",
   "q": "Q7321724"
@@ -7722,10 +7426,6 @@
  "rubus-pubescens": {
   "c": "LC",
   "q": "Q3441629"
- },
- "rucervus-duvaucelii": {
-  "c": "VU",
-  "q": "Q506308"
  },
  "rupicapra-pyrenaica": {
   "c": "LC",
@@ -8211,10 +7911,6 @@
   "c": "EN",
   "q": "Q3017051"
  },
- "sousa-teuszii": {
-  "c": "CR",
-  "q": "Q1192406"
- },
  "sparisoma-viride": {
   "c": "LC",
   "q": "Q2700140"
@@ -8331,10 +8027,6 @@
   "c": "LC",
   "q": "Q3556295"
  },
- "staphida-everetti": {
-  "c": "LC",
-  "q": "Q109563481"
- },
  "staphylea-trifolia": {
   "c": "LC",
   "q": "Q3496910"
@@ -8427,10 +8119,6 @@
   "c": "LC",
   "q": "Q602084"
  },
- "sula-leucogaster": {
-  "c": "LC",
-  "q": "Q320193"
- },
  "sula-sula": {
   "c": "LC",
   "q": "Q217122"
@@ -8438,10 +8126,6 @@
  "suncus-etruscus": {
   "c": "LC",
   "q": "Q369889"
- },
- "sundasciurus-jentinki": {
-  "c": "LC",
-  "q": "Q1768179"
  },
  "sus-scrofa": {
   "c": "LC",
@@ -8587,10 +8271,6 @@
   "c": "EN",
   "q": "Q726387"
  },
- "teratoscincus-scincus": {
-  "c": "LC",
-  "q": "Q734033"
- },
  "terminalia-catappa": {
   "c": "LC",
   "q": "Q271179"
@@ -8610,14 +8290,6 @@
  "thalassarche-melanophris": {
   "c": "LC",
   "q": "Q602598"
- },
- "thalasseus-bengalensis": {
-  "c": "LC",
-  "q": "Q18839"
- },
- "thalasseus-bergii": {
-  "c": "LC",
-  "q": "Q18866"
  },
  "thalassia-testudinum": {
   "c": "LC",
@@ -8667,10 +8339,6 @@
   "c": "LC",
   "q": "Q209291"
  },
- "thylogale-stigmatica": {
-  "c": "LC",
-  "q": "Q209594"
- },
  "thymelicus-lineola": {
   "c": "LC",
   "q": "Q778932"
@@ -8690,18 +8358,6 @@
  "todus-mexicanus": {
   "c": "LC",
   "q": "Q960512"
- },
- "todus-todus": {
-  "c": "LC",
-  "q": "Q742309"
- },
- "tolypeutes-matacus": {
-  "c": "NT",
-  "q": "Q75070"
- },
- "tor-putitora": {
-  "c": "EN",
-  "q": "Q2741221"
  },
  "torreya-taxifolia": {
   "c": "CR",
