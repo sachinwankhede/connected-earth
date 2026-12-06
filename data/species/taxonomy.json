@@ -6095,20 +6095,6 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
-"ateles-paniscus": {
-"at": "2026-11-04",
-"class": "Mammalia",
-"conf": 100,
-"family": "Atelidae",
-"gname": "Ateles paniscus (Linnaeus, 1758)",
-"key": 2436645,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Primates",
-"phylum": "Chordata",
-"rank": "SPECIES",
-"src": "gbif"
-},
 "athene-cunicularia": {
 "at": "2026-11-04",
 "class": "Aves",
@@ -15239,19 +15225,6 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
-"coregonus-migratorius": {
-"at": "2026-11-04",
-"conf": 100,
-"family": "Salmonidae",
-"gname": "Coregonus migratorius (Georgi, 1775)",
-"key": 2350989,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Salmoniformes",
-"phylum": "Chordata",
-"rank": "SPECIES",
-"src": "gbif"
-},
 "coreopsis-rosea": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -17513,20 +17486,6 @@
 "family": "Dendrobatidae",
 "gname": "Dendrobates leucomelas Steindachner, 1864",
 "key": 5218028,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Anura",
-"phylum": "Chordata",
-"rank": "SPECIES",
-"src": "gbif"
-},
-"dendrobates-tinctorius": {
-"at": "2026-11-04",
-"class": "Amphibia",
-"conf": 99,
-"family": "Dendrobatidae",
-"gname": "Dendrobates tinctorius (Cuvier, 1797)",
-"key": 9724339,
 "kingdom": "Animalia",
 "match": "exact",
 "order": "Anura",
@@ -20293,20 +20252,6 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
-"epischura-baikalensis": {
-"at": "2026-11-04",
-"class": "Copepoda",
-"conf": 100,
-"family": "Temoridae",
-"gname": "Epischura baikalensis Sars G.O., 1900",
-"key": 4333155,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Calanoida",
-"phylum": "Arthropoda",
-"rank": "SPECIES",
-"src": "gbif"
-},
 "epomophorus-gambianus": {
 "at": "2026-11-04",
 "class": "Mammalia",
@@ -22200,20 +22145,6 @@
 "match": "exact",
 "order": "Lepidoptera",
 "phylum": "Arthropoda",
-"rank": "SPECIES",
-"src": "gbif"
-},
-"excoecaria-agallocha": {
-"at": "2026-11-04",
-"class": "Magnoliopsida",
-"conf": 99,
-"family": "Euphorbiaceae",
-"gname": "Excoecaria agallocha L.",
-"key": 3071702,
-"kingdom": "Plantae",
-"match": "exact",
-"order": "Malpighiales",
-"phylum": "Tracheophyta",
 "rank": "SPECIES",
 "src": "gbif"
 },
@@ -24687,20 +24618,6 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
-"haliaeetus-leucogaster": {
-"at": "2026-11-04",
-"class": "Aves",
-"conf": 100,
-"family": "Accipitridae",
-"gname": "Haliaeetus leucogaster (Gmelin, 1788)",
-"key": 2480455,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Accipitriformes",
-"phylum": "Chordata",
-"rank": "SPECIES",
-"src": "gbif"
-},
 "haliaeetus-pelagicus": {
 "at": "2026-11-04",
 "class": "Aves",
@@ -25704,20 +25621,6 @@
 "kingdom": "Plantae",
 "match": "exact",
 "order": "Apiales",
-"phylum": "Tracheophyta",
-"rank": "SPECIES",
-"src": "gbif"
-},
-"heritiera-fomes": {
-"at": "2026-11-04",
-"class": "Magnoliopsida",
-"conf": 98,
-"family": "Malvaceae",
-"gname": "Heritiera fomes Banks",
-"key": 11005100,
-"kingdom": "Plantae",
-"match": "exact",
-"order": "Malvales",
 "phylum": "Tracheophyta",
 "rank": "SPECIES",
 "src": "gbif"
@@ -31422,20 +31325,6 @@
 "order": "Proboscidea",
 "phylum": "Chordata",
 "rank": "SPECIES",
-"src": "gbif"
-},
-"lubomirskiidae": {
-"at": "2026-11-04",
-"class": "Demospongiae",
-"conf": 96,
-"family": "Lubomirskiidae",
-"gname": "Lubomirskiidae",
-"key": 3910,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Spongillida",
-"phylum": "Porifera",
-"rank": "FAMILY",
 "src": "gbif"
 },
 "luciobarbus-subquincunciatus": {
@@ -37732,20 +37621,6 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
-"orcaella-brevirostris": {
-"at": "2026-11-04",
-"class": "Mammalia",
-"conf": 99,
-"family": "Delphinidae",
-"gname": "Orcaella brevirostris (Owen, 1866)",
-"key": 2440460,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Cetacea",
-"phylum": "Chordata",
-"rank": "SPECIES",
-"src": "gbif"
-},
 "orcinus-orca": {
 "at": "2026-11-04",
 "class": "Mammalia",
@@ -43100,20 +42975,6 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
-"platanista-gangetica": {
-"at": "2026-11-04",
-"class": "Mammalia",
-"conf": 99,
-"family": "Platanistidae",
-"gname": "Platanista gangetica (Lebeck, 1801)",
-"key": 2440764,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Cetacea",
-"phylum": "Chordata",
-"rank": "SPECIES",
-"src": "gbif"
-},
 "platanthera-ciliaris": {
 "at": "2026-11-04",
 "class": "Liliopsida",
@@ -44574,20 +44435,6 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
-"prionailurus-viverrinus": {
-"at": "2026-11-04",
-"class": "Mammalia",
-"conf": 100,
-"family": "Felidae",
-"gname": "Prionailurus viverrinus (Bennett, 1833)",
-"key": 2434899,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Carnivora",
-"phylum": "Chordata",
-"rank": "SPECIES",
-"src": "gbif"
-},
 "prionyx-atratus": {
 "at": "2026-11-04",
 "class": "Insecta",
@@ -45805,20 +45652,6 @@
 "family": "Phocidae",
 "gname": "Pusa hispida (Schreber, 1775)",
 "key": 5219369,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Carnivora",
-"phylum": "Chordata",
-"rank": "SPECIES",
-"src": "gbif"
-},
-"pusa-sibirica": {
-"at": "2026-11-04",
-"class": "Mammalia",
-"conf": 100,
-"family": "Phocidae",
-"gname": "Pusa sibirica (Gmelin, 1788)",
-"key": 5219368,
 "kingdom": "Animalia",
 "match": "exact",
 "order": "Carnivora",
@@ -49900,20 +49733,6 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
-"sapajus-apella": {
-"at": "2026-11-04",
-"class": "Mammalia",
-"conf": 100,
-"family": "Cebidae",
-"gname": "Sapajus apella (Linnaeus, 1758)",
-"key": 7477334,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Primates",
-"phylum": "Chordata",
-"rank": "SPECIES",
-"src": "gbif"
-},
 "sapajus-nigritus": {
 "at": "2026-11-04",
 "class": "Mammalia",
@@ -49938,20 +49757,6 @@
 "kingdom": "Animalia",
 "match": "exact",
 "order": "Dasyuromorphia",
-"phylum": "Chordata",
-"rank": "SPECIES",
-"src": "gbif"
-},
-"sarcoramphus-papa": {
-"at": "2026-11-04",
-"class": "Aves",
-"conf": 100,
-"family": "Cathartidae",
-"gname": "Sarcoramphus papa (Linnaeus, 1758)",
-"key": 2481923,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Accipitriformes",
 "phylum": "Chordata",
 "rank": "SPECIES",
 "src": "gbif"
@@ -54722,19 +54527,6 @@
 "order": "Afrosoricida",
 "phylum": "Chordata",
 "rank": "FAMILY",
-"src": "gbif"
-},
-"tenualosa-ilisha": {
-"at": "2026-11-04",
-"conf": 100,
-"family": "Clupeidae",
-"gname": "Tenualosa ilisha (Hamilton, 1822)",
-"key": 2413382,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Clupeiformes",
-"phylum": "Chordata",
-"rank": "SPECIES",
 "src": "gbif"
 },
 "tephrosia-virginiana": {

@@ -1120,22 +1120,6 @@
 "width": 330,
 "wiki": "Yuma Quartermaster Depot State Historic Park"
 },
-"baikal": {
-"a": "Jacques Descloitres, MODIS Land Rapid Response Team, NASA/GSFC",
-"checkedAt": "2026-11-01T00:35:53.296847+00:00",
-"f": "baikal.jpg",
-"fetchedAt": null,
-"height": 427,
-"l": "Public domain",
-"lu": "",
-"mt": "image/jpeg",
-"p": "https://commons.wikimedia.org/wiki/File:Baikal.A2001296.0420.250m-NASA.jpg",
-"reviewStatus": "approved",
-"sha256": "873e92413f539385c5523f2618819bd57509f13f21fa793d09aa576eecf41ee9",
-"w": "https://en.wikipedia.org/wiki/Lake_Baikal",
-"width": 330,
-"wiki": "Lake Baikal"
-},
 "boreal": {
 "a": "Mark Baldwin-Smith",
 "checkedAt": "2026-11-01T00:35:53.296847+00:00",
@@ -12733,22 +12717,6 @@
 "width": 330,
 "wiki": "Forest Park (St. Louis)"
 },
-"sundarbans": {
-"a": "Shihabur Rahman",
-"checkedAt": "2026-11-01T00:35:53.296847+00:00",
-"f": "sundarbans.jpg",
-"fetchedAt": null,
-"height": 220,
-"l": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"mt": "image/jpeg",
-"p": "https://commons.wikimedia.org/wiki/File:Save_the_sundarbans_20.jpg",
-"reviewStatus": "approved",
-"sha256": "9ea89201ad46d2fc82ab2811e90bb345c91e3fc6efc70b7d2aab841d53f1daf8",
-"w": "https://en.wikipedia.org/wiki/Sundarbans",
-"width": 330,
-"wiki": "Sundarbans"
-},
 "tnbighillpond": {
 "a": "Fredlyfish4",
 "checkedAt": "2026-11-12T23:42:59.589051+00:00",
@@ -21225,22 +21193,6 @@
 "w": "https://en.wikipedia.org/wiki/Sudd",
 "width": 330,
 "wiki": "Sudd"
-},
-"xsuriname": {
-"a": "David Evers",
-"checkedAt": "2026-11-01T00:35:53.296847+00:00",
-"f": "xsuriname.jpg",
-"fetchedAt": null,
-"height": 221,
-"l": "CC BY 2.0",
-"lu": "https://creativecommons.org/licenses/by/2.0",
-"mt": "image/jpeg",
-"p": "https://commons.wikimedia.org/wiki/File:Amazon_jungle_from_above.jpg",
-"reviewStatus": "approved",
-"sha256": "73e9383a8691c83d03d33c432355c4a69328c5ec7ffc43202e5018ad626afd4d",
-"w": "https://en.wikipedia.org/wiki/Central_Suriname_Nature_Reserve",
-"width": 330,
-"wiki": "Central Suriname Nature Reserve"
 },
 "xsyria": {
 "a": "Bernard Gagnon",
