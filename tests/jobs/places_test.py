@@ -181,7 +181,7 @@ class RealData(unittest.TestCase):
 
 
 class Admission(Base):
-    """DATA-RULES P7: a place is added only when it meets the floors, the family-level cap and has a record behind every link; an update never adds a problem."""
+    """DATA-RULES P7: a place is added only when it meets the floors and has a record behind every link; an update never adds a problem."""
     CAND = {'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park'}
 
     def refused(self, pl):
@@ -196,10 +196,8 @@ class Admission(Base):
         r = self.refused(place(nodes=[dict(n, sp='ss05-x') for n in nodes()]))
         self.assertTrue(any(e.startswith('plants 0<3') for e in r['errors']), r['errors'])
 
-    def test_a_place_mostly_on_family_level_records_is_refused(self):
-        ev = {'%s>%s' % (a, b): ['gf' if i < 11 else 'gs'] for i, (a, b) in enumerate(LINKS)}   # 11 of 16 = 69%
-        self.assertTrue(any('family-level' in e for e in self.refused(place(ev=ev))['errors']))
-        ev = {'%s>%s' % (a, b): ['gf' if i < 9 else 'gs'] for i, (a, b) in enumerate(LINKS)}   # 9 of 16 = 56%
+    def test_a_place_mostly_on_family_level_records_is_added(self):   # owner 6 Dec 2026: Rule 4 removed
+        ev = {'%s>%s' % (a, b): ['gf' if i < 11 else 'gs'] for i, (a, b) in enumerate(LINKS)}
         self.assertEqual(self.pl.ensure(self.CAND, gather_ok(place(ev=ev)), self.ledger, dry=True)['status'], 'added')
 
     def test_a_link_with_no_record_is_refused(self):
@@ -231,13 +229,13 @@ class Admission(Base):
 
 class Improved(unittest.TestCase):
     """A problem the place already had, only smaller, is progress and not a new problem (#1326): a top-up that takes a place from 8 to 9 links is not refused."""
-    before = ['links 8<15', 'plants 0<3', 'family-level links 70%>60%', '5 links without evidence']
+    before = ['links 8<15', 'plants 0<3', '5 links without evidence']
 
     def test_a_smaller_problem_of_the_same_kind_is_progress(self):
-        for w in ('links 9<15', 'plants 0<3', 'family-level links 65%>60%', '4 links without evidence'): self.assertTrue(P._improved(w, self.before), w)
+        for w in ('links 9<15', 'plants 0<3', '4 links without evidence'): self.assertTrue(P._improved(w, self.before), w)
 
     def test_a_bigger_or_new_problem_is_not(self):
-        for w in ('links 7<15', 'family-level links 75%>60%', '6 links without evidence', 'species 9<12'): self.assertFalse(P._improved(w, self.before), w)
+        for w in ('links 7<15', '6 links without evidence', 'species 9<12'): self.assertFalse(P._improved(w, self.before), w)
 
 
 if __name__ == '__main__':

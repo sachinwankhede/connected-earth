@@ -116,9 +116,9 @@ def fixfirst(root, S, rows):
     return {'problems': problems, 'missing': missing, 'stats': stats}
 
 def place_rule_counts(root):
-    """How many places break each place rule of docs/PROMOTION.md (owner 6 Dec 2026: the rules apply to every place, pilot included): {'places': n, 'pilot': n, 'unsourced': n, 'family': n, 'floors': n, 'any': n, 'no_outline': n}, counted with lib/admission.py as the gate does."""
+    """How many places break each place rule of docs/PROMOTION.md (owner 6 Dec 2026: the rules apply to every place, pilot included): {'places': n, 'pilot': n, 'unsourced': n, 'floors': n, 'any': n, 'no_outline': n}, counted with lib/admission.py as the gate does."""
     import admission, species
-    tab = species.table(root); full = os.path.join(root, 'data', 'places'); c = dict(places=0, pilot=0, unsourced=0, family=0, floors=0, any=0, no_outline=0)
+    tab = species.table(root); full = os.path.join(root, 'data', 'places'); c = dict(places=0, pilot=0, unsourced=0, floors=0, any=0, no_outline=0)
     for f in sorted(os.listdir(full)):
         if not f.endswith('.json'): continue
         try: e = json.load(open(os.path.join(full, f), encoding='utf-8'))
@@ -129,7 +129,7 @@ def place_rule_counts(root):
         try: w = admission.problems(species.join(e, tab), lambda n: n.get('tl') or 0)
         except (KeyError, TypeError, ValueError, SystemExit): continue
         if w: c['any'] += 1
-        c['unsourced'] += any('without evidence' in x for x in w); c['family'] += any(x.startswith('family-level') for x in w)
+        c['unsourced'] += any('without evidence' in x for x in w)
         c['floors'] += any(x.split(' ')[0] in ('species', 'plants', 'links') for x in w)
     return c
 
@@ -145,7 +145,6 @@ def rules(root):
     return [
         {'rule': 'Place rule 1', 'what': 'Species from an official list, or sightings inside the park outline and up to 2 km around it', 'where': 'add place (jobs/draft.py); not checked on existing places', 'broken': 'not measured; %d of %d places have no outline' % (pc['no_outline'], pc['places'])},
         {'rule': 'Place rule 2', 'what': 'A source behind every feeding link (GloBI, or a Wikipedia sentence)', 'where': 'add, update place (lib/places.py); ' + lim, 'broken': '%d places' % pc['unsourced']},
-        {'rule': 'Place rule 4', 'what': 'No more than 60% of a place\'s links rest only on a family-level record', 'where': 'add, update place (lib/places.py); ' + lim, 'broken': '%d places' % pc['family']},
         {'rule': 'Place rule 5', 'what': 'Floors: species, 3 plants and links (8 and 10, or 12 and 15 without an official list)', 'where': 'add, update place (lib/places.py); ' + lim, 'broken': '%d places' % pc['floors']},
         {'rule': 'Place rules, all', 'what': 'Every place, pilot included, meets the place rules (owner 6 Dec 2026)', 'where': 'gate', 'broken': '%d of %d places (%d in pilot)' % (pc['any'], pc['places'], pc['pilot'])},
         {'rule': 'R1', 'what': 'One page, one row (per kind)', 'where': W + ' (writer); gate', 'broken': 'over the gate limit' if shared else 0},

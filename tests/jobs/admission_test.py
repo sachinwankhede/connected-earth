@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""lib/admission.py (DATA-RULES P7, docs/PROMOTION.md): the floors, the family-level cap and the record behind every link, in one function with no files."""
+"""lib/admission.py (DATA-RULES P7, docs/PROMOTION.md): the floors and the record behind every link, in one function with no files."""
 import os, sys, unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(ROOT, 'lib'))
@@ -27,7 +27,7 @@ class Sources(unittest.TestCase):
 
 class Rules(unittest.TestCase):
     def test_the_floors_come_from_the_contract(self):
-        self.assertEqual(contracts.PLACE_FLOORS, {'official': (8, 3, 10), 'other': (12, 3, 15)}); self.assertEqual(contracts.PLACE_FAMILY_MAX, 0.6)
+        self.assertEqual(contracts.PLACE_FLOORS, {'official': (8, 3, 10), 'other': (12, 3, 15)})
 
     def test_a_place_on_the_floors_has_no_problems(self): self.assertEqual(admission.problems(web(), TL), [])
 
@@ -40,9 +40,8 @@ class Rules(unittest.TestCase):
         self.assertEqual(admission.problems(web(species=8, plants=3, links=10, notes='Species from the official NPS checklist.'), TL), [])
         self.assertTrue(admission.problems(web(species=8, plants=3, links=10), TL))
 
-    def test_the_family_cap_is_60_percent_and_60_passes(self):
-        self.assertEqual(admission.problems(web(species=24, links=20, fam=12), TL), [])
-        self.assertEqual(admission.problems(web(species=24, links=20, fam=13), TL), ['family-level links 65%>60%'])
+    def test_family_level_links_are_not_a_problem(self):   # owner 6 Dec 2026: Rule 4 removed; the evidence code gf stays on the link
+        self.assertEqual(admission.problems(web(species=24, links=20, fam=20), TL), [])
 
     def test_resource_links_are_not_feeding_links_and_need_no_record(self):
         self.assertEqual(admission.counts(web(), TL)[2], 15)

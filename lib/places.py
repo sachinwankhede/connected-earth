@@ -12,7 +12,7 @@ Layers: a place asks the species process (lib/species_rows.py) for the row of ev
   ensure(cand, gather, ...)  add a place whole or not at all. `gather(cand, pid)` (jobs/addplace.py in production, fakes in the tests) runs every step but identity without writing and returns
                    (steps, place, commit): steps {species, web, outline, picture, article: {result, detail}}, the place file's content, and commit(), which writes what belongs to it (outline,
                    picture, food-web records). Every required step is run and recorded; if one is missing the candidate is refused and written to the ledger (data/ledger/place.json).
-  admission(p)     the rules for being on the main app (floors, family-level cap, link evidence; lib/admission.py): an add must meet them, an update must not add a problem.
+  admission(p)     the rules for being on the main app (floors, link evidence; lib/admission.py): an add must meet them, an update must not add a problem.
   update(pid, changes)   change fields of a place; the place as it would be afterwards is checked before the file is written.
   delete(pid)      remove a place, refused while a journey ends in it; the file, its order entry, outline and picture records go together.
 
@@ -48,10 +48,10 @@ def _res(op, status, pid=None, dry=False, steps=None, reason=None, errors=None):
 def _improved(w, before):
     """True when problem `w` is one the place already had, only smaller: `links 9<15` after `links 8<15` is progress, not a new problem (#1326). The text of a problem carries its numbers, so the exact string is not the test."""
     import re
-    m = re.match(r'^(\d+) (links without evidence)$', w) or re.match(r'^(species|plants|links|family-level links) (\d+)(?:%)?([<>])', w)
+    m = re.match(r'^(\d+) (links without evidence)$', w) or re.match(r'^(species|plants|links) (\d+)(?:%)?([<>])', w)
     if not m: return False
     for b in before:
-        n = re.match(r'^(\d+) (links without evidence)$', b) or re.match(r'^(species|plants|links|family-level links) (\d+)(?:%)?([<>])', b)
+        n = re.match(r'^(\d+) (links without evidence)$', b) or re.match(r'^(species|plants|links) (\d+)(?:%)?([<>])', b)
         if not n: continue
         if w.endswith('links without evidence'):
             if b.endswith('links without evidence') and int(m.group(1)) <= int(n.group(1)): return True
@@ -140,7 +140,7 @@ class Places:
         return errs
 
     def admission(self, p):
-        """What keeps a place off the main app (docs/PROMOTION.md, DATA-RULES P7): the floors, the family-level cap, a record behind every link. `lib/admission.py` is the one function.
+        """What keeps a place off the main app (docs/PROMOTION.md, DATA-RULES P7): the floors, a record behind every link. `lib/admission.py` is the one function.
         The place is first joined with the shared tables, as the build reads it (a node's trophic level from its row, the evidence the table holds beyond the place's own `ev`)."""
         import species
         if not hasattr(self, '_stab'): self._stab = species.table(self.root)
@@ -193,7 +193,7 @@ class Places:
             steps['admission'] = {'result': 'missing', 'detail': '; '.join(adm)}
             self._refuse(ledger, key, steps, 'admission', day, dry)
             return _res('add', 'refused', None, dry, steps, 'admission', adm)
-        steps['admission'] = {'result': 'found', 'detail': 'floors, family-level cap and link evidence met'}
+        steps['admission'] = {'result': 'found', 'detail': 'floors and link evidence met'}
         if not dry:
             commit(); self._write(pid, place)
             if ledger is not None: ledger.clear(key); ledger.commit()
@@ -243,7 +243,7 @@ class Places:
         before = set(self.admission(self.places[pid])); worse = [w for w in self.admission(new) if w not in before and not _improved(w, before)]
         if worse and self._only_drops_unsourced_links(self.places[pid], new):   # removing links that had no source is never "making it worse" (#1326): the floor it then misses is the place's own gap to repair, and fewer unsourced links is not a new problem
             kind = lambda w: 'unsourced' if w.endswith('without evidence') else w.split(' ')[0]
-            seen = {kind(w) for w in before} | {'links', 'family-level', 'species', 'plants'}; worse = [w for w in worse if kind(w) not in seen]
+            seen = {kind(w) for w in before} | {'links', 'species', 'plants'}; worse = [w for w in worse if kind(w) not in seen]
         if worse: return _res('update', 'refused', pid, dry, reason='admission', errors=worse)
         if not dry: self._write(pid, new)
         return _res('update', 'updated', pid, dry)

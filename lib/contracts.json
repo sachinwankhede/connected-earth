@@ -48,5 +48,5 @@
     ],
     "_note": "docs/ADD-SPECIES.md: the steps a species row needs before it is added (identity always runs first and stops the candidate). Conservation is never required."
   },
- "place": {"required": ["species", "web", "outline", "picture", "article", "story"], "minNodes": 10, "floors": {"official": {"species": 8, "plants": 3, "links": 10}, "other": {"species": 12, "plants": 3, "links": 15}}, "familyMax": 0.6, "sameNameKm": 8, "nearKm": 5, "_note": "docs/ADD-PLACE.md sections 2 and 9 (owner, 30 Nov; story added 1 Dec: written by the model, passed by the judge model, refused when flagged): every step is required, picture included; a place with no Wikipedia article is refused. Identity always runs first."}
+ "place": {"required": ["species", "web", "outline", "picture", "article", "story"], "minNodes": 10, "floors": {"official": {"species": 8, "plants": 3, "links": 10}, "other": {"species": 12, "plants": 3, "links": 15}}, "sameNameKm": 8, "nearKm": 5, "_note": "docs/ADD-PLACE.md sections 2 and 9 (owner, 30 Nov; story added 1 Dec: written by the model, passed by the judge model, refused when flagged): every step is required, picture included; a place with no Wikipedia article is refused. Identity always runs first."}
 }

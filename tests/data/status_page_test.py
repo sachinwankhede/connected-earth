@@ -68,6 +68,6 @@ print('problems and missing ok')
 pc = SP.place_rule_counts(ROOT)
 assert pc['any'] <= pc['places'] and pc['pilot'] <= pc['places']
 rr = {x['rule']: x for x in SP.rules(ROOT)}
-assert {'Place rule 1', 'Place rule 2', 'Place rule 4', 'Place rule 5', 'Place rules, all'} <= set(rr)
-assert '%%' not in rr['Place rule 4']['what'] and str(pc['any']) in rr['Place rules, all']['broken']
+assert {'Place rule 1', 'Place rule 2', 'Place rule 5', 'Place rules, all'} <= set(rr)
+assert 'Place rule 4' not in rr and str(pc['any']) in rr['Place rules, all']['broken']
 print('place rule rows ok')
