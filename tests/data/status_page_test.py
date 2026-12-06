@@ -63,3 +63,11 @@ assert any(x['what'] == 'Node picture entries no place shows' and isinstance(x['
 assert all(x['who'] in ('me', 'job', 'you') for x in P + M) and a['fixfirst']['stats'] and all(isinstance(x['value'], int) for x in a['fixfirst']['stats'])
 assert "$('fixlist')" in html and "$('misslist')" in html and "$('statlist')" in html and 'd.fixfirst.problems' in html and 'd.fixfirst.missing' in html
 print('problems and missing ok')
+
+# the rules card shows the place-rule counts for every place (pilot included)
+pc = SP.place_rule_counts(ROOT)
+assert pc['any'] <= pc['places'] and pc['pilot'] <= pc['places']
+rr = {x['rule']: x for x in SP.rules(ROOT)}
+assert {'Place rule 1', 'Place rule 2', 'Place rule 4', 'Place rule 5', 'Place rules, all'} <= set(rr)
+assert '%%' not in rr['Place rule 4']['what'] and str(pc['any']) in rr['Place rules, all']['broken']
+print('place rule rows ok')
