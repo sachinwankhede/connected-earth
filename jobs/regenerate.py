@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""topup.py: give a place on main the sourced species and feeding links it lacks (#1326, owner: no data is better than bad data). One operation of the place writer (lib/places.py): `merge` is the pure step, the web is built by jobs/addplace.py `build_web`.
+"""regenerate.py: look for new data for places that already exist and make them better (#1326; owner 6 Dec: "regenerate .. looks for new data for existing place and makes it better, follows all rules"). One operation of the place writer (lib/places.py): `merge` is the pure step, the web is built by jobs/addplace.py `build_web` with today's rules (species from the outline plus 2 km, GloBI and Wikipedia links).
 For a place that misses a P7 floor, the species recorded in its area (jobs/draft.py: outline plus 2 km, else the circle) and who eats whom (GloBI, Wikipedia `w`) are built in a scratch folder like a new place. `merge` then adds only what the place does not have: a species with a row of the master list and at least one eating link that carries evidence, with that link and its evidence, and for a plant the link from the sun. Nothing without a source, nothing removed, no node left without a link; the writer refuses the result if admission gets worse.
-Usage: topup.py --ids "madagascar|labigcypress" [--dry] [--out result.json]   (run from the repository root)"""
+Usage: regenerate.py --ids "madagascar|labigcypress" [--dry] [--out result.json]   (run from the repository root)"""
 import json, os
 
 
@@ -58,7 +58,7 @@ def run(root, ids, dry=False, build=None):
         extra, full = where(p)
         if not full: out.append({'id': pid, 'status': 'refused', 'reason': 'unknown state or country'}); continue
         o = os.path.join(root, 'data', 'outlines', pid + '.json'); rings = json.load(open(o)).get('r') if os.path.exists(o) else None
-        cand = dict(name=p['name'], lat=p['lat'], lon=p['lon'], kind=p.get('kind'), **extra); work = tempfile.mkdtemp(prefix='topup-')
+        cand = dict(name=p['name'], lat=p['lat'], lon=p['lon'], kind=p.get('kind'), **extra); work = tempfile.mkdtemp(prefix='regenerate-')
         try: gen, why = build(cand, pid, full, work, rings)
         finally: shutil.rmtree(work, ignore_errors=True)
         if not gen: out.append({'id': pid, 'status': 'refused', 'reason': 'web: %s' % why}); continue

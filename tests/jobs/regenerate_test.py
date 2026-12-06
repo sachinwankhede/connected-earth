@@ -1,6 +1,6 @@
 import os, sys, unittest
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'jobs'))
-import topup as T
+import regenerate as T
 
 ROWS = {'sunlight': 'sunlight', 'oak': 'quercus', 'deer': 'cervus', 'wolf': 'canis', 'moss': 'bryum', 'fox': 'vulpes'}
 PLACE = {'nodes': [{'id': 'sun', 'sp': 'sunlight', 'xh': .1}, {'id': 'oak', 'sp': 'quercus', 'xh': .3}, {'id': 'deer', 'sp': 'cervus', 'xh': .6}],
