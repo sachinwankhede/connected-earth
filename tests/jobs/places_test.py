@@ -217,5 +217,16 @@ class Admission(Base):
         r = self.pl.update('p3', {'ev': {}}); self.assertEqual((r['status'], r['reason']), ('refused', 'admission'))
 
 
+class Improved(unittest.TestCase):
+    """A problem the place already had, only smaller, is progress and not a new problem (#1326): a top-up that takes a place from 8 to 9 links is not refused."""
+    before = ['links 8<15', 'plants 0<3', 'family-level links 70%>60%', '5 links without evidence']
+
+    def test_a_smaller_problem_of_the_same_kind_is_progress(self):
+        for w in ('links 9<15', 'plants 0<3', 'family-level links 65%>60%', '4 links without evidence'): self.assertTrue(P._improved(w, self.before), w)
+
+    def test_a_bigger_or_new_problem_is_not(self):
+        for w in ('links 7<15', 'family-level links 75%>60%', '6 links without evidence', 'species 9<12'): self.assertFalse(P._improved(w, self.before), w)
+
+
 if __name__ == '__main__':
     unittest.main()
