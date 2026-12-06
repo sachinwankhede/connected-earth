@@ -39,6 +39,14 @@ class Merge(unittest.TestCase):
         linked = {x for e in r for x in e[:2]}
         self.assertTrue(all(i in linked for i in added))
 
+    def test_a_rain_or_soil_node_the_place_lacks_comes_with_the_link_that_needs_it(self):
+        rows = dict(ROWS, rain='rain')
+        g = gen(); g['nodes'].append({'id': 'rain', 'name': 'Rain', 'xh': .05}); g['raw'].append(['rain', 'moss', 'r'])
+        n, r, ev, added = T.merge(PLACE, g, rows)
+        ids = {x['id'] for x in n}
+        self.assertIn('rain', ids); self.assertIn(['rain', 'moss', 'r'], r)
+        self.assertTrue(all(e[0] in ids and e[1] in ids for e in r), 'every link names a node the place has')
+
 
 class Where(unittest.TestCase):
     def test_a_state_code_becomes_its_name_and_an_unknown_place_is_refused(self):
