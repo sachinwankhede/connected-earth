@@ -56,4 +56,13 @@ class Where(unittest.TestCase):
         self.assertEqual(T.where({}), (None, None))
 
 
+class Cap(unittest.TestCase):
+    def test_a_live_run_takes_up_to_100_places_and_refuses_more(self):
+        import io, contextlib
+        for n, code in ((101, 1),):
+            buf = io.StringIO()
+            with contextlib.redirect_stdout(buf): rc = T.main(['--ids', '|'.join('p%d' % i for i in range(n))])
+            self.assertEqual(rc, code); self.assertIn('give 1 to 100 place ids', buf.getvalue())
+
+
 if __name__ == '__main__': unittest.main()

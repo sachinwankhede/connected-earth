@@ -32,7 +32,7 @@ def merge(place, gen, rows):
     return nodes, raw, ev, sorted(cand[g]['id'] for g in cand if g in keep)
 
 
-MAX_LIVE = 25
+MAX_LIVE = 100   # a live run writes at most this many places (a run of 25 takes about 6 minutes; owner 6 Dec asked for one run over the places that fail a rule, not many small ones)
 
 
 def where(p):
