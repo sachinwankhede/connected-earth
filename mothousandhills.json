@@ -1,0 +1,21 @@
+{
+ "story": "Thousand Hills State Park is a public recreation area covering over 3,000 acres in Missouri, USA. The state park features Native American petroglyphs and a lake with fishing, swimming and boating.",
+ "matters": "The park protects a series of Native American rock carvings that are listed on the National Register of Historic Places and estimated to date back at least 1,500 years.",
+ "id": "mothousandhills",
+ "name": "Thousand Hills State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3490,
+  "candidatesTokenCount": 95,
+  "totalTokenCount": 3585,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3490
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T13:00:47+00:00"
+}

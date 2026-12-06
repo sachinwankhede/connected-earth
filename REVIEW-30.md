@@ -1,92 +1,92 @@
 # REVIEW-30.md
 
-## Assateague Island National Seashore (`usassateagueislandnation`)
+## Route 66 State Park (`moroute66`)
 
-**Story** (48 words): Assateague Island National Seashore is located on the East Coast along the Atlantic Ocean in Maryland and Virginia. It encompasses a 37-mile-long barrier island and 41,346 acres of land and water. The island is shaped by stormy seas and gentle winds along the coast of the Delmarva Peninsula.
+**Story** (48 words): Route 66 State Park is a public recreation area encompassing 424 acres on the Meramec River at the site of the former town of Times Beach, Missouri. Fields of wild grass and brush now grow where homes of evacuated residents formerly stood, and deserted streets line the park.
 
-**Why it matters** (37 words): Assateague Island is the largest natural barrier island ecosystem in the Middle Atlantic states region that remains predominantly unaffected by human development. The park aims to preserve and protect unique coastal resources and the natural ecosystem conditions.
+**Why it matters** (33 words): In the U.S. state of Missouri, state parks are administered by the Division of State Parks of the Missouri Department of Natural Resources, which manages a total of 93 parks and historic sites.
 
-## Bandelier National Monument (`usbandeliernationalmonum`)
+## Sam A. Baker State Park (`mosamabaker`)
 
-**Story** (34 words): Bandelier National Monument covers 33,677 acres in New Mexico, USA, near Los Alamos. The monument preserves the homes and territory of the Ancestral Puebloans and features deep canyons, mesas, and over 70% wilderness area.
+**Story** (50 words): Sam A. Baker State Park is a public recreation area encompassing 5,323 acres in the Saint Francois Mountains region of the Missouri Ozarks. Acquired in 1926, the state park is named for Missouri governor Sam Aaron Baker. It offers fishing, canoeing, swimming, camping, and trails for hiking and horseback riding.
 
-**Why it matters** (22 words): The monument protects a diverse and scenic landscape with a wide range of life zones and wildlife habitats, including the Jemez Mountains.
+**Why it matters** (29 words): The park provides views of the 4,420-acre Mudlick Mountain Wild Area and the 1,370-acre Mudlick Natural Area. It also offers access to the St. Francis River and Big Creek.
 
-## Bighorn Canyon National Recreation Area (`usbighorncanyonnationalr`)
+## Stockton State Park (`mostockton`)
 
-**Story** (42 words): Bighorn Canyon National Recreation Area spans 120,296.22 acres, straddling the border between Wyoming and Montana. Established on October 15, 1966, the area features Bighorn Lake, which extends 71 miles through Wyoming and Montana, with 55 miles lying within the national recreation area.
+**Story** (42 words): Stockton State Park is a public recreation area covering 2,176 acres in Missouri, USA. It occupies a peninsula on the shore of Stockton Lake, which was created in 1969. Species living in the area include the bald eagle and eastern gray squirrel.
 
-**Why it matters** (31 words): Nearly one-quarter of the Pryor Mountains Wild Horse Range lies within the Bighorn Canyon National Recreation Area. About one third of the park unit is located on the Crow Indian Reservation.
+**Why it matters** (30 words): The park provides recreation on a peninsula situated between the Big Sac and Little Sac arms of Stockton Lake. The lake itself was formed when the Sac River was dammed.
 
-## Canaveral National Seashore (`uscanaveralnationalseash`)
+## Table Rock State Park (`motablerock`)
 
-**Story** (41 words): Canaveral National Seashore is located on a barrier island between New Smyrna Beach and Titusville, Florida, in Volusia and Brevard Counties. Created on January 3, 1975, the park occupies 57,662 acres and features 24 miles of beaches, dunes, and mangrove wetlands.
+**Story** (32 words): Table Rock State Park is located in Missouri, USA. In the U.S. state of Missouri, state parks are administered by the Division of State Parks ofلاع the Missouri Department of Natural Resources.
 
-**Why it matters** (29 words): The park is home to more than 1,000 plant species and 310 bird species. It also represents the longest expanse of undeveloped land along the East Coast of Florida.
+**Why it matters** (16 words): The parks system in Missouri includes approximately 3,500 campsites, 194 cabins, and 1,000 miles of trails.
 
-## Cape Hatteras National Seashore (`uscapehatterasnationalse`)
+## Thousand Hills State Park (`mothousandhills`)
 
-**Story** (42 words): Cape Hatteras National Seashore is the first national seashore, stretching over 70 miles of barrier islands from Bodie Island to Ocracoke Island in North Carolina. Congress authorized the park on August 17, 1937, and it was officially established on January 12, 1953.
+**Story** (31 words): Thousand Hills State Park is a public recreation area covering over 3,000 acres in Missouri, USA. The state park features Native American petroglyphs and a lake with fishing, swimming and boating.
 
-**Why it matters** (28 words): The islands provide a variety of habitats and serve as a valuable wintering area for migrating waterfowl. The beaches also provide nesting grounds for shorebirds and sea turtles.
+**Why it matters** (29 words): The park protects a series of Native American rock carvings that are listed on the National Register of Historic Places and estimated to date back at least 1,500 years.
 
-## Cape Lookout National Seashore (`uscapelookoutnationalsea`)
+## Trail of Tears State Park (`motrailoftears`)
 
-**Story** (37 words): Cape Lookout National Seashore preserves a 56-mile long section of the Southern Outer Banks of North Carolina, United States. Three undeveloped barrier islands make up the seashore, which includes Shackleford's wild horses and the Cape Lookout Lighthouse.
+**Story** (35 words): Trail of Tears State Park stands as a memorial in Cape Girardeau County, Missouri. It covers 3,415 acres bordering the Mississippi River. The state park features exhibits about the Trail of Tears and local wildlife.
 
-**Why it matters** (28 words): The seashore was designated the Carolinian-South Atlantic Biosphere Reserve on June 16, 1986. It is authorized as a national seashore and named a North Carolina Natural Heritage Area.
+**Why it matters** (24 words): The state park serves as a public recreation area and memorial to those Cherokee Native Americans who died on the Cherokee Trail of Tears.
 
-## Cedar Breaks National Monument (`uscedarbreaksnationalmon`)
+## Wakonda State Park (`mowakonda`)
 
-**Story** (48 words): Cedar Breaks National Monument is a natural amphitheater located in Utah, USA, near Cedar City. Established in 1933, the monument stretches across 3 miles with a depth of over 2,000 feet. It features high-altitude forests, subalpine meadows, and bristlecone pines that can be more than 1600 years old.
+**Story** (34 words): Wakonda State Park is a public recreation area covering 1,054 acres near La Grange in Lewis County, Missouri. Established in 1960, the park features water recreation on six small lakes created by open-pit mining.
 
-**Why it matters** (32 words): The monument area forms the headwaters of Mammoth Creek, a tributary of the Sevier River. It covers the west side of the Markagunt Plateau, sharing geological connections with nearby Zion National Park.
+**Why it matters** (19 words): The park occupies one of the few remaining sand prairie areas found along the central and northern Mississippi River.
 
-## Chattahoochee River National Recreation Area (`uschattahoocheerivernati`)
+## Washington State Park (`mowashington`)
 
-**Story** (47 words): Chattahoochee River National Recreation Area preserves a series of sites between Atlanta and Lake Sidney Lanier along the Chattahoochee River in Georgia, U.S. Established on August 15, 1978, by President Jimmy Carter, the 48-mile stretch of the river affords public recreation opportunities and access to historic sites.
+**Story** (39 words): Washington State Park covers 2,157 acres in Washington County in the central eastern part of Missouri, on the eastern edge of the Ozarks. It is noted for its Native American rock carvings and finely crafted stonework from the 1930s.
 
-**Why it matters** (26 words): The Chattahoochee River is one of Georgia's premier trout streams and was designated as the Chattahoochee River Water Trail to increase access to water-based outdoor recreation.
+**Why it matters** (29 words): The park preserves petroglyphs believed to have been made around 1000 to 1600 CE by prehistoric Native Americans, making up almost 75 percent of the known petroglyphs in Missouri.
 
-## Chickasaw National Recreation Area (`uschickasawnationalrecre`)
+## Weston Bend State Park (`mowestonbend`)
 
-**Story** (40 words): Chickasaw National Recreation Area is located in south-central Oklahoma in the foothills of the Arbuckle Mountains near Sulphur in Murray County. It covers 9,888.83 acres, with water covering 2,409 acres. The park preserves partially forested hills, springs, streams, and lakes.
+**Story** (44 words): Weston Bend State Park is a public recreation area covering 1,133 acres on the east bank of the Missouri River in Platte County, Missouri. The topography of the entire park is hilly and forested, featuring scenic river views, trails, picnicking facilities, and a campground.
 
-**Why it matters** (22 words): The park preserves natural fresh and mineral springs that were originally protected to prevent developers from turning them into a private resort.
+**Why it matters** (29 words): The park preserves a portion of the Missouri River landscape where historical tobacco farming once took place, leaving behind a surviving tobacco barn that is now an enclosed shelter.
 
-## Chiricahua National Monument (`uschiricahuanationalmonu`)
+## George P. Cossar State Park (`msgeorgepcossar`)
 
-**Story** (44 words): Chiricahua National Park is located in the Chiricahua Mountains of southeastern Arizona. Originally established as Chiricahua National Monument on April 18, 1924, it preserves extensive hoodoos, balancing rocks, and the Faraway Ranch. Just over 85% of the park is protected as the Chiricahua Wilderness.
+**Story** (35 words): George P. Cossar State Park is a public recreation area in Mississippi. It opened in 1966 as Yocona Ridge State Park and was renamed in 1979. It is located on the shores of Enid Lake.
 
-**Why it matters** (36 words): The park preserves the remains of an immense volcanic eruption that shook the region about 27 million years ago. It protects towering rock spires and balanced rocks while featuring ecosystems of meadows, forests, and rock formations.
+**Why it matters** (18 words): Enid Lake features boating, waterskiing, and fishing. The world record crappie was caught in Enid Lake in 1954.
 
-## Colorado National Monument (`uscoloradonationalmonume`)
+## Great River Road State Park (`msgreatriverroad`)
 
-**Story** (31 words): Colorado National Monument is a National Park Service unit near Grand Junction, Colorado, covering 20,500 acres. Sheer-walled canyons cut deep into sandstone and granite-gneiss-schist rock formations in this high desert area.
+**Story** (48 words): Great River Road State Park is a public recreation area located in Mississippi, USA. It is situated off Mississippi Highway 1 in the southwest corner of the city of Rosedale. The day-use state park features boating and fishing on 25-acre Perry Martin Lake, picnicking facilities, and a playground.
 
-**Why it matters** (24 words): The park sits on a large area of high desert in Western Colorado and hosts a wide range of wildlife, including desert bighorn sheep.
+**Why it matters** (25 words): The park is a public recreation area managed by the city of Rosedale. It features 25-acre Perry Martin Lake, which provides boating and fishing activities.
 
-## Craters of the Moon National Monument (`uscratersofthemoonnation`)
+## Holmes County State Park (`msholmescounty`)
 
-**Story** (41 words): Craters of the Moon National Monument and Preserve is located in central Idaho in the USA. It features three major lava fields and about 400 square miles of sagebrush steppe grasslands. The area includes volcanic cones, lava tubes, and basaltic lava.
+**Story** (37 words): Holmes County State Park is a public recreation area in Mississippi, USA, located six miles southwest of Durant. Development was begun in 1935 by the CCC. The state park features two lakes, English Lake and Odum Lake.
 
-**Why it matters** (32 words): The monument is part of the Snake River Plain volcanic province and the Lava Beds of Idaho. It belongs to a landscape where older lava fields support drought-resistant plants such as sagebrush.
+**Why it matters** (19 words): The park is significant for its 1930s rustic style architecture, with buildings designed to integrate with the natural landscape.
 
-## Cumberland Island National Seashore (`uscumberlandislandnation`)
+## Hugh White State Park (`mshughwhite`)
 
-**Story** (36 words): Cumberland Island National Seashore preserves most of Cumberland Island in Camden County, Georgia, the largest of Georgia's Golden Isles. The seashore features beaches and dunes, marshes, and freshwater lakes. It includes the 9,886-acre Cumberland Island Wilderness.
+**Story** (34 words): Hugh White State Park is a public recreation area located off Mississippi Highway 8, five miles east of Grenada in Mississippi, USA. It is named after Hugh L. White, a former governor of Mississippi.
 
-**Why it matters** (29 words): The park contains at least 23 distinct ecological communities, making it the largest and most biodiverse of Georgia's barrier islands with a dense diversity of coastal flora and fauna.
+**Why it matters** (11 words): The park features boating, waterskiing, and fishing on 64,000-acre Grenada Lake.
 
-## Delaware Water Gap National Recreation Area (`usdelawarewatergapnation`)
+## John W. Kyle State Park (`msjohnwkyle`)
 
-**Story** (49 words): The Delaware Water Gap National Recreation Area is a 70,000-acre national recreation area administered by the National Park Service in northwest New Jersey and northeast Pennsylvania. It features the Delaware Water Gap, a mountain pass where the river cuts between Blue Mountain and Kittatinny Mountain, and includes numerous waterfalls.
+**Story** (29 words): John W. Kyle State Park is a public recreation area in Mississippi, USA. It is located on Sardis Reservoir, east of Sardis, and is named after John W. Kyle.
 
-**Why it matters** (26 words): The park includes Worthington State Forest and a section of the long-distance Appalachian Trail, and preserves historical sites from early Dutch settlement and the Minisink region.
+**Why it matters** (25 words): The park features boating and fishing on 98,000-acre Sardis Reservoir, alongside 200 campsites, 20 cabins, a visitors center, a picnic area, and a golf course.
 
-## Devils Tower National Monument (`usdevilstowernationalmon`)
+## Lake Lincoln State Park (`mslakelincoln`)
 
-**Story** (43 words): Devils Tower National Monument is located in northeastern Wyoming, USA, and covers an area of 1,347 acres. Established in 1906, it was the first United States national monument. The massive igneous rock formation rises above the Belle Fourche River in the Black Hills.
+**Story** (31 words): Lake Lincoln State Park is a state park in the U.S. state of Mississippi, located southeast of Wesson. It features 550-acre Lake Lincoln where visitors can boat, swim, waterski, and fish.
 
-**Why it matters** (28 words): The monument protects a unique geological feature surrounded by sedimentary rocks and forests that serve as a habitat for various plants and animals like mule deer and pronghorn.
+**Why it matters** (16 words): The park provides a nature trail, picnic areas, and overnight camping facilities for visitors in Mississippi.
 

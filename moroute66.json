@@ -1,0 +1,21 @@
+{
+ "story": "Route 66 State Park is a public recreation area encompassing 424 acres on the Meramec River at the site of the former town of Times Beach, Missouri. Fields of wild grass and brush now grow where homes of evacuated residents formerly stood, and deserted streets line the park.",
+ "matters": "In the U.S. state of Missouri, state parks are administered by the Division of State Parks of the Missouri Department of Natural Resources, which manages a total of 93 parks and historic sites.",
+ "id": "moroute66",
+ "name": "Route 66 State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3250,
+  "candidatesTokenCount": 116,
+  "totalTokenCount": 3366,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3250
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T12:58:56+00:00"
+}

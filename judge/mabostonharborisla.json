@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, age-appropriate, and supported by the provided source material.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Boston Harbor Islands National and State Park is situated among the islands of Boston Harbor, Massachusetts. Established on November 12, 1996, the park is made up of 34 islands and peninsulas. It contains an extensive array of habitats, including intertidal and subtidal zones, rocky beaches, and coastal bluffs.",
+ "matters": "Because of the park's abundance of healthy habitat for shorebirds, the park was designated a Massachusetts Important Bird Area. The park surveys bird species as indicators for the ecological health of the park.",
+ "id": "mabostonharborisla",
+ "name": "Boston Harbor Islands National and State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5172,
+  "candidatesTokenCount": 33,
+  "totalTokenCount": 5205,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5172
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T13:07:19+00:00"
+}

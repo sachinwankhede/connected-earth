@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Callahan State Park is a public recreation area covering 958 acres mostly in Framingham and Marlborough, Massachusetts. The park opened in 1970 and is home to a wide variety of trees and wildlife.",
+ "matters": "The Bay Circuit Trail crosses through the park, which has 7 miles of trails for hiking, mountain biking, cross-country skiing, and horseback riding.",
+ "id": "macallahan",
+ "name": "Callahan State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1998,
+  "candidatesTokenCount": 38,
+  "totalTokenCount": 2036,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1998
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T13:07:36+00:00"
+}

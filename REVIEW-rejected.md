@@ -264,6 +264,18 @@ Story: Zippel Bay State Park is a state park located in Lake of the Woods County
 
 Why: The bay is one of four known breeding areas for the rare piping plover, which is nearing extinction in the Great Lakes region of North America. Additionally, sandhill cranes nest on the northern side of Zippel Bay.
 
+## Saint Joe State Park (`mosaintjoe`) - story has 107 characters (the place check needs 120 to 620)
+
+Story: Saint Joe State Park is located in Missouri, USA. Species such as the Elk and White-tailed deer live there.
+
+Why: It belongs to the state parks system in Missouri, which is administered by the Division of State Parks of the Missouri Department of Natural Resources.
+
+## Clarkco State Park (`msclarkco`) - names not in the research text: States, United
+
+Story: Clarkco State Park is a public recreation area located in the United States state of Mississippi. It features a sixty five acre lake and offers boating, waterskiing, fishing, and nature trails.
+
+Why: The state park provides a public recreation area with a visitors center, campsites, camper cabins, and a picnic area.
+
 ## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`) - story has 70 words (limit 60)
 
 Story: Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in southernmost Haida Gwaii, 130 kilometres off the mainland of British Columbia, Canada. It protects an archipelago of 138 islands, with close to 90% of the land being forested. The area ranges from deep fjords to rugged mountains and is cooperatively managed by the Council of the Haida Nation and the Government of Canada.

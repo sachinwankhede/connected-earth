@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Blackstone River and Canal Heritage State Park is located in Massachusetts, USA, and covers 1,000 acres. The state park recalls the role of canals in transporting goods and features trails used by the Nipmuc people of central Massachusetts.",
+ "matters": "The park is the midpoint of the Blackstone River Valley National Heritage Corridor of the National Park System, in the region where the industrial revolution was born in America.",
+ "id": "mablackstonerivera",
+ "name": "Blackstone River and Canal Heritage State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2284,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2329,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2284
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T13:06:46+00:00"
+}

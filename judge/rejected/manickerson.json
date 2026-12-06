@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The park was donated in 1934 by Addie Nickerson"
+ ],
+ "reason": "The source text states Addie Nickerson donated the land, but it does not support the claim that she was the sole donor or that the park was the Commonwealth's first state park.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Nickerson State Park is a public recreation area of more than 1,900 acres located on Cape Cod in Brewster, Massachusetts, United States. The park was donated in 1934 by Addie Nickerson and became the Commonwealth's first state park. Its sandy soil and scrub pines surround many kettle ponds.",
+ "matters": "The bicycle trails bring riders to white pine stands, spruce stands, a cedar swamp, pond views, and woodlands. Trout are stocked yearly in Cliff, Flax, Little Cliff, and Higgins ponds.",
+ "id": "manickerson",
+ "name": "Nickerson State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1919,
+  "candidatesTokenCount": 70,
+  "totalTokenCount": 1989,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1919
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T13:11:39+00:00",
+ "rejected": "The park was donated in 1934 by Addie Nickerson"
+}

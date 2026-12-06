@@ -1,0 +1,21 @@
+{
+ "story": "George P. Cossar State Park is a public recreation area in Mississippi. It opened in 1966 as Yocona Ridge State Park and was renamed in 1979. It is located on the shores of Enid Lake.",
+ "matters": "Enid Lake features boating, waterskiing, and fishing. The world record crappie was caught in Enid Lake in 1954.",
+ "id": "msgeorgepcossar",
+ "name": "George P. Cossar State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1389,
+  "candidatesTokenCount": 99,
+  "totalTokenCount": 1488,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1389
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T13:02:25+00:00"
+}

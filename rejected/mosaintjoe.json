@@ -1,0 +1,22 @@
+{
+ "story": "Saint Joe State Park is located in Missouri, USA. Species such as the Elk and White-tailed deer live there.",
+ "matters": "It belongs to the state parks system in Missouri, which is administered by the Division of State Parks of the Missouri Department of Natural Resources.",
+ "id": "mosaintjoe",
+ "name": "Saint Joe State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1750,
+  "candidatesTokenCount": 67,
+  "totalTokenCount": 1817,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1750
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T12:59:12+00:00",
+ "rejected": "story has 107 characters (the place check needs 120 to 620)"
+}

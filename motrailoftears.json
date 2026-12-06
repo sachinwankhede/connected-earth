@@ -1,0 +1,21 @@
+{
+ "story": "Trail of Tears State Park stands as a memorial in Cape Girardeau County, Missouri. It covers 3,415 acres bordering the Mississippi River. The state park features exhibits about the Trail of Tears and local wildlife.",
+ "matters": "The state park serves as a public recreation area and memorial to those Cherokee Native Americans who died on the Cherokee Trail of Tears.",
+ "id": "motrailoftears",
+ "name": "Trail of Tears State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2099,
+  "candidatesTokenCount": 86,
+  "totalTokenCount": 2185,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2099
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T13:01:04+00:00"
+}

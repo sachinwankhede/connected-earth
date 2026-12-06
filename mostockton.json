@@ -1,0 +1,21 @@
+{
+ "story": "Stockton State Park is a public recreation area covering 2,176 acres in Missouri, USA. It occupies a peninsula on the shore of Stockton Lake, which was created in 1969. Species living in the area include the bald eagle and eastern gray squirrel.",
+ "matters": "The park provides recreation on a peninsula situated between the Big Sac and Little Sac arms of Stockton Lake. The lake itself was formed when the Sac River was dammed.",
+ "id": "mostockton",
+ "name": "Stockton State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2038,
+  "candidatesTokenCount": 100,
+  "totalTokenCount": 2138,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2038
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T12:59:44+00:00"
+}

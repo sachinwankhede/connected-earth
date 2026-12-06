@@ -1,0 +1,21 @@
+{
+ "story": "Lake Lincoln State Park is a state park in the U.S. state of Mississippi, located southeast of Wesson. It features 550-acre Lake Lincoln where visitors can boat, swim, waterski, and fish.",
+ "matters": "The park provides a nature trail, picnic areas, and overnight camping facilities for visitors in Mississippi.",
+ "id": "mslakelincoln",
+ "name": "Lake Lincoln State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1379,
+  "candidatesTokenCount": 76,
+  "totalTokenCount": 1455,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1379
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T13:03:46+00:00"
+}

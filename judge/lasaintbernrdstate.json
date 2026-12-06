@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the species list provided in the source data and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Saint Bernrd State Park District 1 is located in Louisiana, USA. It features species such as poisonivy, perennialragwe, ashleafmaple, americanpokewe, and wateroak.",
+ "matters": "It supports a local network of plants and animals including the northerncardin and carolinachicka.",
+ "id": "lasaintbernrdstate",
+ "name": "Saint Bernrd State Park District 1",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1394,
+  "candidatesTokenCount": 38,
+  "totalTokenCount": 1432,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1394
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T13:05:08+00:00"
+}

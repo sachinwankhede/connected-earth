@@ -1,0 +1,21 @@
+{
+ "story": "Leroy Percy State Park is located in Mississippi, USA, west of Hollandale. It is the state's oldest state park, and construction began in 1934. Its natural beauty includes cypress trees, ancient oaks, and artesian springs.",
+ "matters": "Alligators can be viewed in Alligator Lake. Visitors can enjoy boating, fishing, hunting, and a nature trail.",
+ "id": "msleroypercy",
+ "name": "Leroy Percy State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1405,
+  "candidatesTokenCount": 92,
+  "totalTokenCount": 1497,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1405
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T13:04:51+00:00"
+}

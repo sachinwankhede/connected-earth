@@ -1,0 +1,21 @@
+{
+ "story": "Robertsville State Park is a public recreation area bordering the Meramec River in unincorporated Robertsville in Franklin County, Missouri. The state park covers 1,225 acres and includes a boat launch, campground, playground, picnic shelters, and hiking trails.",
+ "matters": "The land was once owned by Edward James Roberts, who moved to the area at age 14 in 1831.",
+ "id": "morobertsville",
+ "name": "Robertsville State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2895,
+  "candidatesTokenCount": 90,
+  "totalTokenCount": 2985,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2895
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T12:58:40+00:00"
+}

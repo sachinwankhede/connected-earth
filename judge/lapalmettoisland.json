@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Palmetto Island State Park is located in Louisiana, USA, south of Abbeville in Vermilion Parish. The state park covers 1,299 acres and is a recent addition to the Louisiana State Park system. It features an abundance of palmettos forming a dense understory in the coastal bottomland hardwood forest.",
+ "matters": "The park provides interior lagoons that allow visitors to observe native animal and plant life, including a new population of Iris nelsonii.",
+ "id": "lapalmettoisland",
+ "name": "Palmetto Island State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1847,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 1893,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1847
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T13:04:52+00:00"
+}

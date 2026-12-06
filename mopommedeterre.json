@@ -1,0 +1,21 @@
+{
+ "story": "Pomme de Terre State Park is a public recreation area located on Pomme de Terre Lake in Hickory County in Missouri, USA. It consists of 734.44 acres and features a marina, campgrounds, swimming beaches, and hiking trails.",
+ "matters": "The park is located in Missouri, USA and is part of a state parks system that includes thousands of campsites, cabins, and miles of trails.",
+ "id": "mopommedeterre",
+ "name": "Pomme de Terre State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1843,
+  "candidatesTokenCount": 90,
+  "totalTokenCount": 1933,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1843
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T12:57:51+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "LeFleur's Bluff State Park is a public recreation area located on the banks of the Pearl River within the city limits of Jackson, Mississippi. The state park is home to a 50-acre lake, the Mississippi Museum of Natural Science, and the Mississippi Children's Museum.",
+ "matters": "The Mississippi Museum of Natural Science features aquariums, habitat exhibits, and nature trails featuring the flora and fauna of Mississippi, including twenty-one outdoor nature exhibits managed by the museum within the park.",
+ "id": "mslefleursbluff",
+ "name": "LeFleur's Bluff State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2567,
+  "candidatesTokenCount": 114,
+  "totalTokenCount": 2681,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2567
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T13:04:18+00:00"
+}

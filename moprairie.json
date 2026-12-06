@@ -1,0 +1,21 @@
+{
+ "story": "Prairie State Park is located in Barton County, Missouri, encompassing nearly 4,000 acres of grasslands and woodlands. Captive wild bison and elk roam the park, with the bison herd containing about 100 individuals as of spring 2021.",
+ "matters": "The state park preserves much of the few remaining acres of tallgrass prairie in the state. It is in the central forest-grasslands transition ecoregion of the temperate grasslands, savannas and shrublands biome.",
+ "id": "moprairie",
+ "name": "Prairie State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3133,
+  "candidatesTokenCount": 110,
+  "totalTokenCount": 3243,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3133
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T12:58:07+00:00"
+}

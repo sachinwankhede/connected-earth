@@ -1,0 +1,22 @@
+{
+ "story": "Clarkco State Park is a public recreation area located in the United States state of Mississippi. It features a sixty five acre lake and offers boating, waterskiing, fishing, and nature trails.",
+ "matters": "The state park provides a public recreation area with a visitors center, campsites, camper cabins, and a picnic area.",
+ "id": "msclarkco",
+ "name": "Clarkco State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1360,
+  "candidatesTokenCount": 72,
+  "totalTokenCount": 1432,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1360
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T13:02:08+00:00",
+ "rejected": "names not in the research text: States, United"
+}

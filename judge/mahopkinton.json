@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts are accurate, child-friendly, and fully supported by the source text.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Hopkinton State Park is a Massachusetts state park located in the towns of Hopkinton and Ashland. The park was created in 1947 after the Hopkinton Reservoir was removed from service as a water source for the Greater Boston area.",
+ "matters": "The park features a dam and spillway that were listed on the National Register of Historic Places in 1990.",
+ "id": "mahopkinton",
+ "name": "Hopkinton State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1995,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 2037,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1995
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T13:08:57+00:00"
+}

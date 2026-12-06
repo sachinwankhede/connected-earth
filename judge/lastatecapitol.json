@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the location and species data provided in the source text.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "State Capitol Park is located in Louisiana, USA. It is home to species such as white clover, virginian juniper, and southern dewberry.",
+ "matters": "The park supports various living species recorded within about 1.5 km of the park location.",
+ "id": "lastatecapitol",
+ "name": "State Capitol Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1538,
+  "candidatesTokenCount": 39,
+  "totalTokenCount": 1577,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1538
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T13:05:58+00:00"
+}

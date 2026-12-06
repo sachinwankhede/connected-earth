@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-254 passed, 58 flagged. Read only these; the judge flags or passes and never edits.
+278 passed, 59 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -581,4 +581,14 @@ Judge: The text uses truncated, non-standard names for several species, which is
 Story: Old Lake D'arbonne State Park is located in Louisiana, USA. Species found in the park include catbrier, easternpersimm, bayberry, trumpethoneysu, japanesehoneys, chittamwood, carolinachicka, gulffritillary, carpenterbee, whitetaileddee, americancrow, easternbluebir, carolinawren, and greenanole.
 
 Why: The park supports a variety of recorded species and interacts with the surrounding environment through soil, sunlight, rainfall, and decomposer communities.
+
+## Nickerson State Park (`manickerson`)
+
+Problems: The park was donated in 1934 by Addie Nickerson
+
+Judge: The source text states Addie Nickerson donated the land, but it does not support the claim that she was the sole donor or that the park was the Commonwealth's first state park. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Nickerson State Park is a public recreation area of more than 1,900 acres located on Cape Cod in Brewster, Massachusetts, United States. The park was donated in 1934 by Addie Nickerson and became the Commonwealth's first state park. Its sandy soil and scrub pines surround many kettle ponds.
+
+Why: The bicycle trails bring riders to white pine stands, spruce stands, a cedar swamp, pond views, and woodlands. Trout are stocked yearly in Cliff, Flax, Little Cliff, and Higgins ponds.
 

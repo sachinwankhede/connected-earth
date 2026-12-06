@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-625 accepted by the checks, 53 rejected. Nothing here is in a place file yet. Read one page at a time:
+648 accepted by the checks, 55 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to Gulf State Park
 - [REVIEW-02.md](REVIEW-02.md): Joe Wheeler State Park to De Gray State Park
@@ -30,18 +30,20 @@
 - [REVIEW-26.md](REVIEW-26.md): Porcupine Mountains Wilderness State Park to Bear Head Lake State Park
 - [REVIEW-27.md](REVIEW-27.md): Cascade River State Park to Scenic State Park
 - [REVIEW-28.md](REVIEW-28.md): Sibley State Park to Ha Ha Tonka State Park
-- [REVIEW-29.md](REVIEW-29.md): Harry S Truman State Park to Agate Fossil Beds National Monument
-- [REVIEW-30.md](REVIEW-30.md): Assateague Island National Seashore to Devils Tower National Monument
-- [REVIEW-31.md](REVIEW-31.md): Dinosaur National Monument to Lava Beds National Monument
-- [REVIEW-32.md](REVIEW-32.md): Montezuma Castle National Monument to Cocos Island National Park
-- [REVIEW-33.md](REVIEW-33.md): Corcovado National Park to El Pinacate and Gran Desierto de Altar Biosphere Reserve
-- [REVIEW-34.md](REVIEW-34.md): Plitvice Lakes National Park to Western Caucasus
-- [REVIEW-35.md](REVIEW-35.md): Wood Buffalo National Park to Pirin National Park
-- [REVIEW-36.md](REVIEW-36.md): W National Park and Arly (Burkina Faso) to Colo-i-Suva Forest Reserve
-- [REVIEW-37.md](REVIEW-37.md): Oulanka National Park to Hula Valley (Hula Nature Reserve and Agamon Hula)
-- [REVIEW-38.md](REVIEW-38.md): Gran Paradiso National Park to Müllerthal and Upper Sûre forests
-- [REVIEW-39.md](REVIEW-39.md): Lake Ohrid Region to Farasan Islands Marine Reserve
-- [REVIEW-40.md](REVIEW-40.md): Djoudj National Bird Sanctuary to Fazao-Malfakassa National Park
-- [REVIEW-41.md](REVIEW-41.md): Caroni Swamp to Pascagoula River
-- [REVIEW-42.md](REVIEW-42.md): Platte River sandhill crane migration (central Platte valley) to South Luangwa National Park
-- [REVIEW-rejected.md](REVIEW-rejected.md): 53 drafts the checks refused
+- [REVIEW-29.md](REVIEW-29.md): Harry S Truman State Park to Robertsville State Park
+- [REVIEW-30.md](REVIEW-30.md): Route 66 State Park to Lake Lincoln State Park
+- [REVIEW-31.md](REVIEW-31.md): Lake Lowndes State Park to Cedar Breaks National Monument
+- [REVIEW-32.md](REVIEW-32.md): Chattahoochee River National Recreation Area to Gateway National Recreation Area
+- [REVIEW-33.md](REVIEW-33.md): George Washington Memorial Parkway to Saint Croix National Scenic Riverway
+- [REVIEW-34.md](REVIEW-34.md): Santa Monica Mountains National Recreation Area to Laponian Area
+- [REVIEW-35.md](REVIEW-35.md): Lord Howe Island Group to Socotra Archipelago
+- [REVIEW-36.md](REVIEW-36.md): Tasmanian Wilderness World Heritage Area to Khosrov Forest State Reserve
+- [REVIEW-37.md](REVIEW-37.md): Hohe Tauern National Park to Lake Abbe
+- [REVIEW-38.md](REVIEW-38.md): Los Haitises National Park to Mount Nimba Strict Nature Reserve
+- [REVIEW-39.md](REVIEW-39.md): Bijagós Archipelago Biosphere Reserve to Bubiyan Island and Kuwait Bay
+- [REVIEW-40.md](REVIEW-40.md): Issyk-Kul Biosphere Reserve to Ras al Jinz Turtle Reserve and Arabian Sea coast
+- [REVIEW-41.md](REVIEW-41.md): Deosai National Park to Lag Badana National Park (Bush-Bush)
+- [REVIEW-42.md](REVIEW-42.md): Daallo Forest to Mobile-Tensaw River Delta
+- [REVIEW-43.md](REVIEW-43.md): Connecticut River Estuary to Green Mountain National Forest
+- [REVIEW-44.md](REVIEW-44.md): Nuratau-Kyzylkum Biosphere Reserve to South Luangwa National Park
+- [REVIEW-rejected.md](REVIEW-rejected.md): 55 drafts the checks refused

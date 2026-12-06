@@ -1,0 +1,21 @@
+{
+ "story": "Lake Lowndes State Park is a public recreation area located in Mississippi, USA. It features 150-acre Lowndes Lake and seven miles of hiking and equestrian trails.",
+ "matters": "The state park provides a public recreation area with boating, waterskiing, fishing, campsites, and cabins.",
+ "id": "mslakelowndes",
+ "name": "Lake Lowndes State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1348,
+  "candidatesTokenCount": 68,
+  "totalTokenCount": 1416,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1348
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T13:04:02+00:00"
+}

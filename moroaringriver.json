@@ -1,0 +1,21 @@
+{
+ "story": "Roaring River State Park is a public recreation area covering 4,294 acres in Barry County, Missouri. The original park was acquired in 1923 after Thomas Mark \"Doc\" Sayman purchased and turned over land to the state.",
+ "matters": "The state park offers trout fishing on the Roaring River, hiking on seven different trails, and the seasonally open Ozark Chinquapin Nature Center.",
+ "id": "moroaringriver",
+ "name": "Roaring River State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2907,
+  "candidatesTokenCount": 92,
+  "totalTokenCount": 2999,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2907
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T12:58:24+00:00"
+}
