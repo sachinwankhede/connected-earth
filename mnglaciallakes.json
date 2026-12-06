@@ -1,0 +1,21 @@
+{
+ "story": "Glacial Lakes State Park is located in Minnesota, USA, and was founded in 1963. It features many glacial landforms and covers rolling prairie in the Leaf Mountains. Signalness Lake is the largest body of water in the park.",
+ "matters": "The park preserves some of the remaining rolling prairie that previously covered much of the state. It also sits in a transition zone between western prairie and eastern hardwood forest.",
+ "id": "mnglaciallakes",
+ "name": "Glacial Lakes State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1897,
+  "candidatesTokenCount": 92,
+  "totalTokenCount": 1989,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1897
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T03:55:27+00:00"
+}

@@ -1,0 +1,22 @@
+{
+ "story": "Tettegouche State Park is a Minnesota state park on the north shore of Lake Superior in the United States. Covering 9,346 acres, it contains six inland lakes and four waterfalls. Wildlife seen here includes the white-tail deer, beaver, and black bear.",
+ "matters": "The park is bordered to the north by the Finland State Forest and shares the Red Dot motorized trail with it. Peregrine falcons nest in the cliffs along Lake Superior.",
+ "id": "mntettegouche",
+ "name": "Tettegouche State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2271,
+  "candidatesTokenCount": 108,
+  "totalTokenCount": 2379,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2271
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T03:58:54+00:00",
+ "rejected": "names not in the research text: States, United"
+}

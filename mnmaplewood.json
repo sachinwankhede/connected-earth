@@ -1,0 +1,21 @@
+{
+ "story": "Maplewood State Park is a state park in Minnesota, United States, located in Otter Tail County in the Leaf Mountains. Established in 1965, the park encompasses 9,250 acres and is known for its hardwood trees providing a display of fall colors.",
+ "matters": "The state park preserves a pre-contact habitation site occupied in two different periods within a forest and prairie transition zone.",
+ "id": "mnmaplewood",
+ "name": "Maplewood State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1628,
+  "candidatesTokenCount": 89,
+  "totalTokenCount": 1717,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1628
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T03:57:18+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lake Bistineau State Park is located in Doyline in Webster Parish, in the U.S. state of Louisiana. Opened in 1938, it is one of twenty-two state parks in Louisiana. The park offers over 10 miles of hiking trails.",
+ "matters": "Lake Bistineau was created by a flood after a log jam in 1800, and construction on a dam began in 1935.",
+ "id": "lalakebistineau",
+ "name": "Lake Bistineau State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1602,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 1648,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1602
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T04:05:34+00:00"
+}

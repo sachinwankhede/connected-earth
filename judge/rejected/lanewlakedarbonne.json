@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The list of species includes non-biological items like sunlight, rainfall, soil, and a decomposer community."
+ ],
+ "reason": "The text incorrectly categorizes environmental factors and ecological processes as species.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "New Lake D'arbonne State Park is located in Louisiana, USA. Species recorded near the location include americanholly, whiteoak, fragrantsumac, poisonivy, americanbeauty, yellowpassionf, tuftedtitmouse, carolinachicka, northerncardin, coypu, easterngraysqu, americancrow, pinewarbler, carolinawren, and raccoon.",
+ "matters": "The location supports a variety of species along with sunlight, rainfall, soil, and a decomposer community.",
+ "id": "lanewlakedarbonne",
+ "name": "New Lake D'arbonne State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1345,
+  "candidatesTokenCount": 51,
+  "totalTokenCount": 1396,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1345
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T04:06:37+00:00",
+ "rejected": "The list of species includes non-biological items like sunlight, rainfall, soil, and a decomposer community."
+}

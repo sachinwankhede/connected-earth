@@ -1,0 +1,21 @@
+{
+ "story": "Itasca State Park is located in Minnesota, United States, and contains the headwaters of the Mississippi River. Established on April 20, 1891, it is Minnesota's first state park and spans 32,690 acres. Some of the red pine trees in the park are over 200 years old.",
+ "matters": "Three terrestrial biomes intersect in the region to provide a habitat for numerous animals and vegetation. The area includes some of the finest remaining stands of virgin red pine, spruce-balsam fir, and maple-basswood-aspen forest.",
+ "id": "mnitasca",
+ "name": "Itasca State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3664,
+  "candidatesTokenCount": 137,
+  "totalTokenCount": 3801,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3664
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T03:55:59+00:00"
+}

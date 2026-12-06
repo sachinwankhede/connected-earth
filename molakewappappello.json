@@ -1,0 +1,21 @@
+{
+ "story": "Lake Wappappello State Park is located in Missouri, USA. It is part of the state parks and state historic sites in Missouri.",
+ "matters": "In the U.S. state of Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.",
+ "id": "molakewappappello",
+ "name": "Lake Wappappello State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1507,
+  "candidatesTokenCount": 70,
+  "totalTokenCount": 1577,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1507
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T03:59:57+00:00"
+}

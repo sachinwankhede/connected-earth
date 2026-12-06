@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Chemin-A-Haut State Park is a 503-acre site located in northern Morehouse Parish, Louisiana. Much of the park is on a high bluff overlooking winding Bayou Bartholomew. Chemin-A-Haut was one of the earliest additions to the Louisiana State Park system.",
+ "matters": "Bayou Bartholomew contains over 115 fish species, one of the highest counts of any stream in North America. The Nature Conservancy in Louisiana acquired the 247-acre DeBlieux tract to add to the park.",
+ "id": "lacheminahaut",
+ "name": "Chemin-A-Haut State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1775,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 1821,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1775
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T04:04:45+00:00"
+}

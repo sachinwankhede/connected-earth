@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The information provided in the story and why it matters sections is supported by the source text and is appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Big Cypress State Park is located in Louisiana, USA. It features species such as the northern cardinal, Carolina chickadee, and American crow.",
+ "matters": "It shelters a variety of local plant and animal species recorded within its area.",
+ "id": "labigcypress",
+ "name": "Big Cypress State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1082,
+  "candidatesTokenCount": 39,
+  "totalTokenCount": 1121,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1082
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T04:04:14+00:00"
+}

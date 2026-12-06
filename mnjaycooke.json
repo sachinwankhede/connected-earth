@@ -1,0 +1,21 @@
+{
+ "story": "Jay Cooke State Park is a state park of Minnesota, United States, protecting the lower reaches of the Saint Louis River. The park reaches a size of 8,818 acres and celebrates its 100-year anniversary. It features a rocky gorge and historic Civilian Conservation Corps structures.",
+ "matters": "The park protects the lower reaches of the Saint Louis River, which was a vital link connecting the Mississippi waterways to the west with the Great Lakes to the east.",
+ "id": "mnjaycooke",
+ "name": "Jay Cooke State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3398,
+  "candidatesTokenCount": 108,
+  "totalTokenCount": 3506,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3398
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T03:56:15+00:00"
+}

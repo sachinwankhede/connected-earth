@@ -1,0 +1,21 @@
+{
+ "story": "George H. Crosby Manitou State Park is located in Minnesota, US. It covers 3,320 acres of land donated by George H. Crosby in 1955. The park is situated on the Manitou River and was intentionally left largely undeveloped.",
+ "matters": "The park contains many undisturbed miles of fir, cedar, spruce, and northern hardwoods. It was the first backpacking campground in the state of Minnesota.",
+ "id": "mngeorgehcrosbyman",
+ "name": "George H. Crosby Manitou State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1621,
+  "candidatesTokenCount": 94,
+  "totalTokenCount": 1715,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1621
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T03:55:11+00:00"
+}

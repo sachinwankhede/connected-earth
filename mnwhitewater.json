@@ -1,0 +1,21 @@
+{
+ "story": "Whitewater State Park is located in Minnesota, United States, in Winona County in the southeastern blufflands area of the state. The 2,700-acre park preserves a stretch of the Whitewater River surrounded by rocky bluffs. It features scenic overlooks and trout fishing.",
+ "matters": "The park is located where the Rochester Plateau Subsection and the Blufflands Subsection meet, both of which are part of the Paleozoic Plateau section of the Eastern Broadleaf Forest Province.",
+ "id": "mnwhitewater",
+ "name": "Whitewater State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1886,
+  "candidatesTokenCount": 109,
+  "totalTokenCount": 1995,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1886
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T03:59:09+00:00"
+}

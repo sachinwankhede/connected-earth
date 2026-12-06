@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the historical and ecological information provided in the source text and are written in an appropriate tone for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lake Bruin State Park is a state park located in Louisiana on the shore of Lake Bruin. The park was initially a fish hatchery operated from 1928 until 1956 before joining the State Parks System. Baldcypress is the major tree in the park, which is home to many species of birds and fish.",
+ "matters": "Lake Bruin was originally part of the Mississippi River before it changed its course, and the park now provides habitats for local birds, fish, and baldcypress trees.",
+ "id": "lalakebruin",
+ "name": "Lake Bruin State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1509,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 1557,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1509
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T04:05:49+00:00"
+}

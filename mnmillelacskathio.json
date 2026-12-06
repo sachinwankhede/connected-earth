@@ -1,0 +1,21 @@
+{
+ "story": "Mille Lacs Kathio State Park is a Minnesota state park on Mille Lacs Lake. The park preserves habitation sites and mound groups that document Dakota Indian culture and Ojibwe-Dakota relationships.",
+ "matters": "The park contains 19 identified archaeological sites, making it one of the most significant archaeological collections in Minnesota.",
+ "id": "mnmillelacskathio",
+ "name": "Mille Lacs Kathio State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2002,
+  "candidatesTokenCount": 79,
+  "totalTokenCount": 2081,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2002
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T03:57:34+00:00"
+}

@@ -252,6 +252,18 @@ Story: Fisherman's Island State Park is a public recreation area of 2,678 acres 
 
 Why: The park features rolling dunes and bogs of cedar and black spruce, and is operated by the Michigan Department of Natural Resources.
 
+## Tettegouche State Park (`mntettegouche`) - names not in the research text: States, United
+
+Story: Tettegouche State Park is a Minnesota state park on the north shore of Lake Superior in the United States. Covering 9,346 acres, it contains six inland lakes and four waterfalls. Wildlife seen here includes the white-tail deer, beaver, and black bear.
+
+Why: The park is bordered to the north by the Finland State Forest and shares the Red Dot motorized trail with it. Peregrine falcons nest in the cliffs along Lake Superior.
+
+## Zippel Bay State Park (`mnzippelbay`) - story has 67 words (limit 60)
+
+Story: Zippel Bay State Park is a state park located in Lake of the Woods County, Minnesota in the United States. Established in 1959, the park sits on the white sand beach shoreline of the Lake of the Woods near the border with Canada. It is home to jack pine, birch and quaking aspen trees, and provides habitats for various wildlife including western moose and American black bears.
+
+Why: The bay is one of four known breeding areas for the rare piping plover, which is nearing extinction in the Great Lakes region of North America. Additionally, sandhill cranes nest on the northern side of Zippel Bay.
+
 ## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`) - story has 70 words (limit 60)
 
 Story: Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in southernmost Haida Gwaii, 130 kilometres off the mainland of British Columbia, Canada. It protects an archipelago of 138 islands, with close to 90% of the land being forested. The area ranges from deep fjords to rugged mountains and is cooperatively managed by the Council of the Haida Nation and the Government of Canada.

@@ -1,0 +1,21 @@
+{
+ "story": "Scenic State Park is a Minnesota state park near Bigfork in Itasca County. Established in 1921, it encompasses 3,936 acres of virgin pine forests that surround Sandwick Lake and Coon Lake. The Ojibwe tribe had previously used the area for hunting.",
+ "matters": "The park includes virgin pine forests that surround Sandwick Lake and Coon Lake, and also encompasses portions of Lake of the Isles, Tell Lake, Cedar Lake, and Pine Lake.",
+ "id": "mnscenic",
+ "name": "Scenic State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1852,
+  "candidatesTokenCount": 104,
+  "totalTokenCount": 1956,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1852
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T03:58:06+00:00"
+}

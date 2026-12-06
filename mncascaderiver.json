@@ -1,0 +1,21 @@
+{
+ "story": "Cascade River State Park is a state park located near the northeastern tip of Minnesota, US. It sits in a rocky and rugged location where the Cascade River descends to meet Lake Superior, and it features many different types of wildlife including various birds and mammals.",
+ "matters": "The site is connected to the Superior Hiking Trail and was originally named Cascade River State Wayside before being listed on the National Register of Historic Places.",
+ "id": "mncascaderiver",
+ "name": "Cascade River State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1668,
+  "candidatesTokenCount": 95,
+  "totalTokenCount": 1763,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1668
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T03:54:24+00:00"
+}

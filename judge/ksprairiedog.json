@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the park's history, size, and features.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Prairie Dog State Park is located in Kansas, United States. Established in 1967, the 1,100-acre park holds a thriving colony of about 300 prairie dogs that were introduced in the 1980s.",
+ "matters": "The park is named after the creek that feeds into the Keith Sebelius Reservoir and features historical structures including an 1890s adobe house and an 1886 school house.",
+ "id": "ksprairiedog",
+ "name": "Prairie Dog State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1553,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 1601,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1553
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T04:00:46+00:00"
+}

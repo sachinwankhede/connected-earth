@@ -1,0 +1,21 @@
+{
+ "story": "Savanna Portage State Park is located in Minnesota, USA, and was established in 1961. The park spans 14,000 acres or 15,818 acres and preserves the historic Savanna Portage trail. It features peat bogs, marshes, lakes, and rolling hills.",
+ "matters": "The park preserves a historic 6-mile canoe portage used for centuries by Native Americans, explorers, and fur traders to connect the Mississippi River and Lake Superior watersheds. Its wetlands and forests shelter land animals and birds.",
+ "id": "mnsavannaportage",
+ "name": "Savanna Portage State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3323,
+  "candidatesTokenCount": 119,
+  "totalTokenCount": 3442,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3323
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T03:57:50+00:00"
+}

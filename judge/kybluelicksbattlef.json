@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the park's location, size, history, and the presence of specific plant species.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Blue Licks Battlefield State Resort Park is located near Mount Olivet, Kentucky in Robertson and Nicholas counties. The park encompasses 148 acres and features a nature preserve containing a cedar glade. Animals formerly gathered here to lick salt deposits from springs.",
+ "matters": "The park features a nature preserve that is home to the federally endangered Short's goldenrod and the state threatened Great Plains Ladies'-tresses. The area once welcomed large numbers of herbivores like bison and elk.",
+ "id": "kybluelicksbattlef",
+ "name": "Blue Licks Battlefield State Resort Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2468,
+  "candidatesTokenCount": 54,
+  "totalTokenCount": 2522,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2468
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T04:02:06+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Wild River State Park is a state park of Minnesota, United States, curving along 18 miles of the St. Croix River. Authorized in 1973, it is a mix of second-growth forest and meadow with scattered wetlands. Prevalent mammals include beaver, raccoon, river otter, fox, coyote, squirrel, mink, and white-tailed deer.",
+ "matters": "The park serves as a north-south continuous corridor along the St. Croix River, which is used as a migration route for many birds. It also contains habitats such as oak savanna and prairie areas.",
+ "id": "mnwildriver",
+ "name": "Wild River State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3466,
+  "candidatesTokenCount": 131,
+  "totalTokenCount": 3597,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3466
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T03:59:25+00:00"
+}

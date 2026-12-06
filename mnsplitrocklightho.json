@@ -1,0 +1,21 @@
+{
+ "story": "Split Rock Lighthouse State Park is a state park of Minnesota on the North Shore of Lake Superior. It is 2,200-acre and best known for the picturesque Split Rock Lighthouse built in 1910.",
+ "matters": "The park provides a home for wildlife including white-tailed deer, moose, black bears, and peregrine falcons that nest on the lakeside cliffs.",
+ "id": "mnsplitrocklightho",
+ "name": "Split Rock Lighthouse State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3598,
+  "candidatesTokenCount": 86,
+  "totalTokenCount": 3684,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3598
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T03:58:38+00:00"
+}

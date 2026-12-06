@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-235 passed, 52 flagged. Read only these; the judge flags or passes and never edits.
+254 passed, 58 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -521,4 +521,64 @@ Judge: The claim that Turkey Run is Indiana's second state park is technically s
 Story: Turkey Run State Park is Indiana's second state park, located in Parke County along State Road 47. Established in 1916, it spans a forested area featuring deep gorges and sandstone canyons formed by glacial meltwaters. The park includes historical sites, a suspension bridge across Sugar Creek, and Rocky Hollow Falls Canyon Nature Preserve.
 
 Why: The park protects a rugged gorge system carved into Mansfield sandstone by glacial waters. It shares the Sugar Creek corridor and a similar landscape with nearby Shades State Park.
+
+## Scott State Park (`ksscott`)
+
+Problems: The text claims the site holds the 'ruined Taos Pueblo', but the source states the site is the location of the 'El Cuartelejo' ruins, which were built by Taos Indians.
+
+Judge: The text incorrectly identifies the site as the 'Taos Pueblo' itself, rather than a pueblo built by Taos people, which is a confusing and inaccurate representation of the historical site. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Lake Scott State Park is a 1,020-acre Kansas state park in Scott County, United States, established in 1928. It surrounds a spring-fed freshwater lake and is home to El Cuartelejo, the only known Indian pueblo in Kansas.
+
+Why: The site holds the ruined Taos Pueblo, which was built in 1664 by Indians escaping Spanish colonial rule in New Mexico. The foundations were reconstructed and designated a National Historic Landmark.
+
+## Tuttle Creek State Parks (`kstuttlecreekstate`)
+
+Problems: The species names 'butterflymilkw', 'northerncardin', 'blackcappedchi', and 'tuftedtitmouse' are truncated or incomplete versions of the actual species names listed in the source text.
+
+Judge: The texts contain truncated species names that do not match the full names provided in the source data, which is confusing for the reader. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Tuttle Creek State Parks are located in Kansas, USA. Species recorded near the park location include chinkapinoak, fragrantsumac, ozarkheartleaf, butterflymilkw, crownvetch, and indiangrass.
+
+Why: Recorded species at Tuttle Creek State Parks include birds and plants such as the northern cardinal, black-capped chickadee, and tufted titmouse.
+
+## Jenny Wiley State Resort Park (`kyjennywileystater`)
+
+Problems: The texts mention a trail marking the path Wiley took to escape.
+
+Judge: The source text describes the Jenny Wiley Trail as marking the path she took to escape her captors, which involves graphic historical violence unsuitable for a children's nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Jenny Wiley State Resort Park covers 2,871 acres in Kentucky, USA, featuring Dewey Lake as its centerpiece. Founded on January 1, 1954, it was named for pioneer woman Virginia Jenny Wiley. The area lies in a moist Appalachian environment.
+
+Why: The park preserves a moist Appalachian environment that includes Dewey Lake and a trail marking the path Wiley took to escape.
+
+## Pine Mountain State Resort Park (`kypinemountainstat`)
+
+Problems: Opened in 1924
+
+Judge: The source text states the park was established in 1926, contradicting the 1924 date provided in the story. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Pine Mountain State Resort Park is located in southeastern Kentucky, United States, on part of the Pine Mountain ridge in the Appalachians. Opened in 1924, it is Kentucky's first state park.
+
+Why: A portion of the park is legally dedicated as a nature preserve by the Office of Kentucky Nature Preserves.
+
+## New Lake D'arbonne State Park (`lanewlakedarbonne`)
+
+Problems: The list of species includes non-biological items like sunlight, rainfall, soil, and a decomposer community.
+
+Judge: The text incorrectly categorizes environmental factors and ecological processes as species. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: New Lake D'arbonne State Park is located in Louisiana, USA. Species recorded near the location include americanholly, whiteoak, fragrantsumac, poisonivy, americanbeauty, yellowpassionf, tuftedtitmouse, carolinachicka, northerncardin, coypu, easterngraysqu, americancrow, pinewarbler, carolinawren, and raccoon.
+
+Why: The location supports a variety of species along with sunlight, rainfall, soil, and a decomposer community.
+
+## Old Lake D'arbonne State Park (`laoldlakedarbonne`)
+
+Problems: The species names 'easternpersimm', 'trumpethoneysu', 'japanesehoneys', 'carolinachicka', 'whitetaileddee', 'easternbluebir', and 'carolinawren' are truncated and not the standard common names for these species.
+
+Judge: The text uses truncated, non-standard names for several species, which is confusing and inaccurate for a nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Old Lake D'arbonne State Park is located in Louisiana, USA. Species found in the park include catbrier, easternpersimm, bayberry, trumpethoneysu, japanesehoneys, chittamwood, carolinachicka, gulffritillary, carpenterbee, whitetaileddee, americancrow, easternbluebir, carolinawren, and greenanole.
+
+Why: The park supports a variety of recorded species and interacts with the surrounding environment through soil, sunlight, rainfall, and decomposer communities.
 

@@ -1,0 +1,21 @@
+{
+ "story": "Lake Vermilion-Soudan Underground Mine State Park is located in Minnesota, USA, on the south shore of Lake Vermilion in the Vermilion Range. It sits at the site of Minnesota's oldest, deepest, and richest iron mine, which was donated to the State of Minnesota in 1965.",
+ "matters": "The site has been designated a U.S. National Historic Landmark and includes the Stuntz Bay Boathouse Historic District.",
+ "id": "mnlakevermilionsou",
+ "name": "Lake Vermilion-Soudan Underground Mine State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2606,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 2712,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2606
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T03:57:03+00:00"
+}

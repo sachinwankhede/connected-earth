@@ -1,0 +1,21 @@
+{
+ "story": "Sibley State Park is a Minnesota state park near New London on the shores of Andrew Lake. Stone structures in the park were constructed between 1935 and 1938 by the Civilian Conservation Corps.",
+ "matters": "The park is home to mammalian species including white-tailed deer, red and gray foxes, coyote, raccoon, chipmunk, red and gray squirrels, mink, striped skunk, badger, and woodchuck.",
+ "id": "mnsibley",
+ "name": "Sibley State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1724,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 1821,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1724
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T03:58:22+00:00"
+}

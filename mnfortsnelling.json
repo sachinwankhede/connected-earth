@@ -1,0 +1,21 @@
+{
+ "story": "Fort Snelling State Park is a state park in Minnesota, USA, located at the confluence of the Mississippi and Minnesota rivers. Opened in 1962, the bulk of the park preserves the bottomland forest, rivers, and backwater lakes below the river bluffs. Abundant wildlife includes white-tailed deer, fox, woodchuck, badger, skunk, turkey, and coyote.",
+ "matters": "Both the state park and historic fort structure are part of the Mississippi National River and Recreation Area, a National Park Service site. Trails connect the park to the Minnesota Valley National Wildlife Refuge, Minnehaha Park, and regional trail systems.",
+ "id": "mnfortsnelling",
+ "name": "Fort Snelling State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3842,
+  "candidatesTokenCount": 137,
+  "totalTokenCount": 3979,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3842
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T03:54:56+00:00"
+}

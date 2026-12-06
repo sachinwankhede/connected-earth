@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The species names 'easternpersimm', 'trumpethoneysu', 'japanesehoneys', 'carolinachicka', 'whitetaileddee', 'easternbluebir', and 'carolinawren' are truncated and not the standard common names for these species."
+ ],
+ "reason": "The text uses truncated, non-standard names for several species, which is confusing and inaccurate for a nature atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Old Lake D'arbonne State Park is located in Louisiana, USA. Species found in the park include catbrier, easternpersimm, bayberry, trumpethoneysu, japanesehoneys, chittamwood, carolinachicka, gulffritillary, carpenterbee, whitetaileddee, americancrow, easternbluebir, carolinawren, and greenanole.",
+ "matters": "The park supports a variety of recorded species and interacts with the surrounding environment through soil, sunlight, rainfall, and decomposer communities.",
+ "id": "laoldlakedarbonne",
+ "name": "Old Lake D'arbonne State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1203,
+  "candidatesTokenCount": 108,
+  "totalTokenCount": 1311,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1203
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T04:07:09+00:00",
+ "rejected": "The species names 'easternpersimm', 'trumpethoneysu', 'japanesehoneys', 'carolinachicka', 'whitetaileddee', 'easternbluebir', and 'carolinawren' are truncated and not the standard common names for these species."
+}
