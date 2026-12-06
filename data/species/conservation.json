@@ -555,10 +555,6 @@
   "c": "LC",
   "q": "Q848772"
  },
- "aplodinotus-grunniens": {
-  "c": "LC",
-  "q": "Q1961720"
- },
  "apodemus-agrarius": {
   "c": "LC",
   "q": "Q631822"
@@ -3807,10 +3803,6 @@
   "c": "CR",
   "q": "Q912350"
  },
- "hypophthalmichthys-molitrix": {
-  "c": "NT",
-  "q": "Q76115"
- },
  "hystrix-indica": {
   "c": "LC",
   "q": "Q741524"
@@ -5487,10 +5479,6 @@
   "c": "LC",
   "q": "Q1769900"
  },
- "onychoprion-fuscatus": {
-  "c": "LC",
-  "q": "Q28482"
- },
  "opheodrys-aestivus": {
   "c": "LC",
   "q": "Q426062"
@@ -6911,10 +6899,6 @@
   "c": "LC",
   "q": "Q213021"
  },
- "pylodictis-olivaris": {
-  "c": "LC",
-  "q": "Q1426212"
- },
  "pyrrhocorax-graculus": {
   "c": "LC",
   "q": "Q191386"
@@ -7542,10 +7526,6 @@
  "salix-lutea": {
   "c": "LC",
   "q": "Q7404908"
- },
- "salix-nigra": {
-  "c": "LC",
-  "q": "Q469220"
  },
  "salix-planifolia": {
   "c": "LC",
