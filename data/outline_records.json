@@ -8611,18 +8611,6 @@
 "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
 "source": "padus"
 },
-"npdrytortugas": {
-"built": "2026-11-16T09:42:09.819319+00:00",
-"checkedAt": "2026-11-16T09:42:09.819319+00:00",
-"inputs": {
-"lat": 24.63,
-"lon": -82.87,
-"name": "Dry Tortugas National Park"
-},
-"licence": "Public domain (US Geological Survey)",
-"licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
-"source": "padus"
-},
 "npgatesarctic": {
 "built": "2026-11-16T09:42:09.819321+00:00",
 "checkedAt": "2026-11-16T09:42:09.819321+00:00",
