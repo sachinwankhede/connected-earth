@@ -13,6 +13,15 @@ def gen(**kw):
     g.update(kw); return g
 
 
+class Missing(unittest.TestCase):
+    def test_a_species_with_a_sourced_link_and_no_row_is_reported(self):
+        rows = {k: v for k, v in ROWS.items() if k != 'wolf'}
+        m = T.missing(PLACE, gen(), rows)
+        self.assertEqual([x['name'] for x in m], ['Wolf']); self.assertIsNone(m[0]['tl'])
+
+    def test_nothing_is_reported_when_every_species_has_a_row(self): self.assertEqual(T.missing(PLACE, gen(), ROWS), [])
+
+
 class Merge(unittest.TestCase):
     def test_adds_a_species_with_a_sourced_link_and_its_sun_link(self):
         n, r, ev, added = T.merge(PLACE, gen(), ROWS)

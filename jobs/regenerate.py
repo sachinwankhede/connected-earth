@@ -32,6 +32,24 @@ def merge(place, gen, rows):
     return nodes, raw, ev, sorted(cand[g]['id'] for g in cand if g in keep)
 
 
+def missing(place, gen, rows):
+    """Species the generated web has, with an eating link that carries evidence to a species the place has, but no row in the master list: what `merge` has to skip (owner 6 Dec: add the species first, through the species writer, then regenerate again). [{latin, name, tl}]: tl is 1 for a plant (it has a sun link), 2 when it eats only plants, else None (the species writer needs a person or a rule for it)."""
+    have = {n['sp'] for n in place['nodes']}; gev = gen.get('ev') or {}; names = {n['id']: n for n in gen['nodes']}
+    sid = lambda n: rows.get((n.get('latin') or n['name']).lower())
+    plants = {r[1] for r in gen['raw'] if len(r) == 3 and r[2] == 'r' and r[0] in names and names[r[0]].get('name', '').lower() == 'sunlight'} | {r[1] for r in gen['raw'] if len(r) == 3 and r[2] == 'r'}
+    eats = {}
+    for r in gen['raw']:
+        if len(r) == 2 and '%s>%s' % (r[0], r[1]) in gev: eats.setdefault(r[0], set()).add(r[1])
+    out = {}
+    for a, preys in eats.items():
+        for b in preys:
+            for x, y in ((a, b), (b, a)):
+                if x in names and y in names and not sid(names[x]) and sid(names[y]) in have and (names[x].get('latin') or names[x]['name']) and x not in out:
+                    n = names[x]; tl = 1 if x in plants else (2 if eats.get(x) and eats[x] <= plants else None)
+                    out[x] = {'latin': n.get('latin') or n['name'], 'name': n['name'], 'tl': tl}
+    return sorted(out.values(), key=lambda m: m['latin'])
+
+
 MAX_LIVE = 100   # a live run writes at most this many places (a run of 25 takes about 6 minutes; owner 6 Dec asked for one run over the places that fail a rule, not many small ones)
 
 
@@ -63,10 +81,11 @@ def run(root, ids, dry=False, build=None):
         try: gen, why = build(cand, pid, full, work, rings)
         finally: shutil.rmtree(work, ignore_errors=True)
         if not gen: out.append({'id': pid, 'status': 'refused', 'reason': 'web: %s' % why}); continue
-        nodes, raw, ev, added = merge(p, gen, rows)
+        nodes, raw, ev, added = merge(p, gen, rows); miss = missing(p, gen, rows)
+        if not added and miss: out.append({'id': pid, 'status': 'unchanged', 'reason': 'no new species with a sourced link', 'missing': miss}); continue
         if not added: out.append({'id': pid, 'status': 'unchanged', 'reason': 'no new species with a sourced link'}); continue
         r = w.update(pid, {'nodes': nodes, 'raw': raw, 'ev': ev}, dry=dry)
-        out.append({'id': pid, 'status': r['status'], 'added': added, 'reason': r.get('reason'), 'errors': r.get('errors')})
+        out.append({'id': pid, 'status': r['status'], 'added': added, 'reason': r.get('reason'), 'errors': r.get('errors'), **({'missing': miss} if miss else {})})
     return out
 
 
