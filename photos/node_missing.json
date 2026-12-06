@@ -17,12 +17,6 @@
 "expiresAt": "2026-12-25T21:38:26.085623+00:00",
 "status": "nophoto"
 },
-"cay": {
-"attempts": 2,
-"checkedAt": "2026-11-25T21:38:29.928632+00:00",
-"expiresAt": "2026-12-25T21:38:29.928632+00:00",
-"status": "notfree"
-},
 "continental-climate": {
 "attempts": 2,
 "checkedAt": "2026-11-25T21:38:29.928680+00:00",
