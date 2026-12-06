@@ -44,8 +44,9 @@ def shared_imgwiki(root):
 # PLACE_DUPLICATE_LIMIT holds the pairs that exist today (six, listed by the test); a pull request may lower it (merge or retire a place) but never raise it. The add process (lib/places.py) refuses a new duplicate.
 PLACE_DUPLICATE_LIMIT = 6
 # DATA-RULES P7 (docs/PROMOTION.md): every place, pilot included (owner 6 Dec 2026: the place rules are rules of the data, not only of a promotion), meets the floors, the family-level cap and has a source behind every link (lib/admission.py). PLACE_ADMISSION_LIMIT holds the places that do not today
-# (306 on 6 Dec, measured: 139 on main, 167 in pilot); a pull request may lower it, never raise it. The place writer refuses a new place that falls short and an update that adds a problem.
-PLACE_ADMISSION_LIMIT = 306
+# (306 on 6 Dec morning, 228 after the cleanup and regenerate batches; lowered by each pull request that fixes places); a pull request may lower it, never raise it. The place writer refuses a new place that falls short and an update that adds a problem.
+PLACE_ADMISSION_LIMIT = 228
+PLACE_UNSOURCED_LIMIT = 0   # place rule 2 on its own (owner 6 Dec: no data is better than bad data): no place has a feeding link without a record (code `a` or no entry), measured 0 places on 6 Dec; never raise it. Without it a hand edit could add unsourced links while the combined limit above still held
 NODE_ORPHAN_LIMIT = 1      # N6: an entry in photos/node_*.json for a concept no place shows. 1 today (1 Dec: lake-titicaca); a pull request may lower it, never raise it
 
 def place_pairs(root):
@@ -93,6 +94,8 @@ def place_errors(root):
         if isinstance(e, dict) and 'id' in e and e['id'] != f[:-5]: errs.append('place file %s: its id is %r; the id is the file name (P1, docs/ADD-PLACE.md)' % (f, e.get('id')))
     short = place_admission(root)
     if len(short) > PLACE_ADMISSION_LIMIT: errs.append('places that miss the floors, the family-level cap or the link records: %d, over the limit of %d (P7): a place is added through lib/places.py, which refuses one. First: %s' % (len(short), PLACE_ADMISSION_LIMIT, ', '.join('%s (%s)' % (i, w[0]) for i, w in short[:5])))
+    unsourced = [i for i, w in short if any(x.endswith('links without evidence') for x in w)]
+    if len(unsourced) > PLACE_UNSOURCED_LIMIT: errs.append('places with a feeding link that has no record: %d, over the limit of %d (P7, place rule 2): a link needs a GloBI record or a Wikipedia sentence; the place writer refuses one without. First: %s' % (len(unsourced), PLACE_UNSOURCED_LIMIT, ', '.join(unsourced[:5])))
     pairs = place_pairs(root)
     if len(pairs) > PLACE_DUPLICATE_LIMIT: errs.append('places that are the same place: %d pairs, over the limit of %d (P3): add places through lib/places.py, which refuses a duplicate. Pairs: %s' % (len(pairs), PLACE_DUPLICATE_LIMIT, ', '.join('%s/%s' % p for p in pairs[:5])))
     return errs

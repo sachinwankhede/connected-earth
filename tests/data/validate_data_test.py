@@ -182,11 +182,12 @@ class PlaceRules(unittest.TestCase):
         thin = {'id': 'a', 'name': 'Alpha Park', 'lat': 1, 'lon': 1, 'nodes': [{'id': 'n%d' % i, 'tl': 2} for i in range(3)], 'raw': [['n0', 'n1']], 'ev': {}}
         v, d = self.tree({'a': thin, 'b': dict(thin, id='b', name='Beta Park', lat=50, lon=50, stage='pilot')})   # a pilot place is counted too (owner 6 Dec: the rules are for all places)
         self.assertEqual([i for i, _ in v.place_admission(d)], ['a', 'b'])
-        old = v.PLACE_ADMISSION_LIMIT
+        old, old_u = v.PLACE_ADMISSION_LIMIT, v.PLACE_UNSOURCED_LIMIT
         try:
-            v.PLACE_ADMISSION_LIMIT = 0; self.assertTrue(any('P7' in e for e in v.place_errors(d)))
-            v.PLACE_ADMISSION_LIMIT = 2; self.assertEqual([e for e in v.place_errors(d) if 'P7' in e], [])
-        finally: v.PLACE_ADMISSION_LIMIT = old
+            v.PLACE_ADMISSION_LIMIT = 0; self.assertTrue(any('miss the floors' in e for e in v.place_errors(d)))
+            v.PLACE_ADMISSION_LIMIT = 2; v.PLACE_UNSOURCED_LIMIT = 2; self.assertEqual([e for e in v.place_errors(d) if 'P7' in e], [])
+            v.PLACE_UNSOURCED_LIMIT = 0; self.assertTrue(any('no record' in e and 'place rule 2' in e for e in v.place_errors(d)))   # place rule 2 on its own: both thin places have a link with no evidence
+        finally: v.PLACE_ADMISSION_LIMIT, v.PLACE_UNSOURCED_LIMIT = old, old_u
 
     def test_a_place_id_with_capitals_or_a_dash_fails_p2(self):
         v, d = self.tree({'Bad-Id': {'id': 'Bad-Id', 'name': 'Alpha Park', 'lat': 1, 'lon': 1}, 'ok1': {'id': 'ok1', 'name': 'Beta Park', 'lat': 50, 'lon': 50}})
