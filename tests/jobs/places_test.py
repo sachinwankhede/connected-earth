@@ -169,9 +169,8 @@ class Delete(Base):
         import deleteplaces as DP
         RT.w(self.d, 'data/places/p2.json', {'id': 'p2', 'name': 'Park Two', 'short': 'Park Two', 'lat': 42.0, 'lon': -91.0, 'kind': 'Forest', 'imgwiki': 'Park Two Image', 'nodes': [{'id': 'n%d' % i, 'sp': 'ss%02d-x' % i} for i in range(3)], 'raw': [['n1', 'n0'], ['n2', 'n0']]}, indent=1)   # another place keeps ss00 to ss02
         self.assertTrue(self.exists('data/species/rows/ss/ss03-x.json'))
-        res = DP.run(self.d, [{'id': 'p1', 'reason': 'test'}])
-        self.assertEqual(res[0]['status'], 'removed'); self.assertEqual(res[-1]['kind'], 'cleanup')
-        self.assertIn('ss03-x', res[-1]['rows']); self.assertFalse(self.exists('data/species/rows/ss/ss03-x.json'))
+        res = DP.run(self.d, [{'id': 'p1', 'reason': 'test'}]); self.assertEqual([r['status'] for r in res], ['removed'])
+        out = DP.cleanup(self.d, 'only p1 used it'); self.assertIn('ss03-x', out['rows']); self.assertFalse(self.exists('data/species/rows/ss/ss03-x.json'))
 
 
 class RealData(unittest.TestCase):

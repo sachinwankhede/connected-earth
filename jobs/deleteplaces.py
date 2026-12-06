@@ -46,9 +46,7 @@ def run(root, items, dry=False):
     w = PL.Places(root)
     pre = [call(w, i, True) for i in items]
     if any(r['status'] in ('refused', 'kept') for r in pre) or dry: return pre
-    res = [call(w, i, False) for i in items]
-    res.append(dict(kind='cleanup', op='delete', status='removed', id='-', **cleanup(root, 'only the deleted places %s used it (#1383)' % ', '.join(i['id'] for i in items))))
-    return res
+    return [call(w, i, False) for i in items]
 
 
 def main(argv=None):
@@ -58,6 +56,8 @@ def main(argv=None):
     except ValueError as ex: print('input error: %s' % ex); return 1
     res = run('.', items, a.dry)
     for r in res: print(json.dumps(r, ensure_ascii=False))
+    if not a.dry and res and all(r['status'] == 'removed' for r in res):   # what only these places used goes with them (#1383)
+        print(json.dumps(dict(kind='cleanup', **cleanup('.', 'only the deleted places %s used it (#1383)' % ', '.join(i['id'] for i in items))), ensure_ascii=False))
     bad = [r for r in res if r['status'] in ('refused', 'kept')]
     print('summary: %d line(s), %d problem(s)%s' % (len(res), len(bad), '; nothing was removed' if bad and not a.dry else ''))
     if a.out: json.dump(res, open(a.out, 'w'), ensure_ascii=False)
