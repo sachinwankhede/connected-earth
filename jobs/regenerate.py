@@ -24,8 +24,9 @@ def merge(place, gen, rows):
         eat.append(r); seen.add((gmap[a], gmap[b])); keep |= {x for x in (a, b) if x in cand}
     raw = [list(r) for r in place['raw']] + [[gmap[r[0]], gmap[r[1]]] for r in eat]
     ev = dict(place.get('ev') or {}); ev.update({'%s>%s' % (gmap[r[0]], gmap[r[1]]): gev['%s>%s' % (r[0], r[1])] for r in eat})
-    for r in gen['raw']:   # the sun and decomposer links of a kept node
+    for r in gen['raw']:   # the sun, rain, soil and decomposer links of a kept node; the other end joins when the place has no such node yet
         if len(r) == 3 and r[2] in ('r', 'd') and r[0] in gmap and r[1] in gmap and (r[0] in keep or r[1] in keep) and (gmap[r[0]], gmap[r[1]]) not in seen:
+            keep |= {x for x in (r[0], r[1]) if x in cand}
             raw.append([gmap[r[0]], gmap[r[1]], r[2]]); seen.add((gmap[r[0]], gmap[r[1]]))
     nodes = [dict(n) for n in place['nodes']] + [cand[g] for g in cand if g in keep]
     return nodes, raw, ev, sorted(cand[g]['id'] for g in cand if g in keep)
