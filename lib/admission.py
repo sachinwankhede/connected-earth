@@ -3,7 +3,7 @@
 
 `problems(place, tl_of)` returns the list of what is wrong (empty = it meets them). `tl_of(node)` is the trophic level of a node (0 resource, 1 plant, 2 and up animals): the
 caller knows where it comes from (a node's own `tl`, or its species row). Used by lib/places.py (add and update), build/promote_check.py (the promotion report) and the validator,
-so the three cannot drift apart. Floors and the family-level cap are in lib/contracts.json."""
+so the three cannot drift apart. Floors are in lib/contracts.json."""
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import contracts
@@ -34,6 +34,5 @@ def problems(place, tl_of):
     if ns < fl[0]: why.append('species %d<%d' % (ns, fl[0]))
     if npl < fl[1]: why.append('plants %d<%d' % (npl, fl[1]))
     if nl < fl[2]: why.append('links %d<%d' % (nl, fl[2]))
-    if nl and fam / nl > contracts.PLACE_FAMILY_MAX: why.append('family-level links %d%%>%d%%' % (round(100 * fam / nl), round(100 * contracts.PLACE_FAMILY_MAX)))
     if noev: why.append('%d links without evidence' % noev)
     return why

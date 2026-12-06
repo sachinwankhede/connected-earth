@@ -27,7 +27,6 @@ SPECIES_OPTIONAL = tuple(_C['species']['optional'])   # run and recorded, never 
 PLACE_REQUIRED = tuple(_C['place']['required'])   # the steps a place needs before it is added (identity always runs first; docs/ADD-PLACE.md)
 PLACE_MIN_NODES = _C['place']['minNodes']   # a food web smaller than this is refused: `web`
 PLACE_FLOORS = {k: (v['species'], v['plants'], v['links']) for k, v in _C['place']['floors'].items()}   # (species, plants, links) a place needs, with an official list (`official`) or without (`other`) (docs/PROMOTION.md, DATA-RULES P7)
-PLACE_FAMILY_MAX = _C['place']['familyMax']   # at most this share of a place's links may rest only on a family-level record
 PLACE_SAME_NAME_KM = _C['place']['sameNameKm']; PLACE_NEAR_KM = _C['place']['nearKm']   # duplicate distances (lib/places.py identify)
 
 OBLIGATE_FAMILIES = frozenset(_C['obligateScavengers']['families']); OBLIGATE_GENERA = frozenset(_C['obligateScavengers']['genera'])   # D6: a consumer that lives on carrion only scavenges

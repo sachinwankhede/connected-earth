@@ -7,7 +7,7 @@ Agreed rule (Oct 2026). Places are drafted in `data/places/` with `"stage": "pil
 1. **Species.** They come from an official list for that place (for example NPSpecies), or from sightings inside the park outline when no official list exists.
 2. **Links.** Every feeding link has a source at species, genus or family level, shown in the place's evidence list: a GloBI record, or a sentence of the consumer's Wikipedia article that names the prey (code `w`). A link with no source (code `a`, or no entry) is not allowed (owner, 5 Dec 2026, #1326: "no data is better than bad data"); the 2,202 such links in 306 places were deleted on that date.
 3. **Spot check.** 10 random links from the batch are checked against published sources. More than one obviously wrong means the batch does not ship (wrong ones are fixed either way). Every data pull request lists its sources and licences in the pull request body, accompanied by the 10-item spot check results.
-4. **Family-level links.** No more than 60% of a place's links may rest only on a family-level GloBI record (the eater is recorded eating the plant's family, not that species); such places stay in the pilot.
+4. **(Removed 6 Dec 2026.)** There is no cap on family-level links. Owner: "I want it removed": a species eats another species in its family wherever it lives, so a family-level record says nothing against the place. The link keeps its evidence code `gf`; rule 2 still needs a record behind every link.
 5. **Floors.** With an official list: at least 8 species, 3 plants, 10 links. Without one: at least 12 species, 3 plants, 15 links. (Owner, 5 Dec 2026, #1326: 3 plants in both cases; of 1,271 main places 239 had fewer than 5 and 37 fewer than 3, the sampled ones compact hand-built webs with 3 or 4 sensible producers.)
 6. **Checks.** `build/validate.py` reports no errors and the test suite passes.
 7. **Photo.** A stored photo with a credit line, or the plain icon when Wikipedia has none.
@@ -17,7 +17,7 @@ Passing batches are merged without asking; each batch is one commit so it can be
 
 `python3 build/promote_check.py [ids...]` prints which places pass.
 
-Since 3 Dec 2026 rules 2 (link records), 4 (family-level cap) and 5 (floors) are DATA-RULES P7, implemented once in `lib/admission.py` and enforced at add and update by `lib/places.py` (the numbers are in `lib/contracts.json`); `promote_check.py` calls the same function. Rule 1 (where the species come from), rule 3 (the spot check) and rule 7 (photo) are not part of it.
+Since 3 Dec 2026 rules 2 (link records) and 5 (floors) are DATA-RULES P7, implemented once in `lib/admission.py` and enforced at add and update by `lib/places.py` (the numbers are in `lib/contracts.json`); `promote_check.py` calls the same function. Rule 1 (where the species come from), rule 3 (the spot check) and rule 7 (photo) are not part of it.
 
 ## Shared species table
 `data/species/rows/<first two letters of sid>/<sid>.json` is one file per species (the table is read as `species.table()`, key = lowercase Latin name; #276): usual name, wiki page, icon, description, trophic level, category, badge.
