@@ -1,5 +1,7 @@
 # Moving a place from the pilot to the main app
 
+**These rules apply to every place, pilot included (owner, 6 Dec 2026: "promotion rules are not needed only for promotion; we decided to make them applicable for all places").** A pilot place is not exempt: `build/validate_data.py` counts the places that miss them (`PLACE_ADMISSION_LIMIT`, 306 on 6 Dec: 139 on main, 167 in pilot) and the count only goes down. Promotion is the step that moves a place that already meets them to the main app.
+
 Agreed rule (Oct 2026). Places are drafted in `data/places/` with `"stage": "pilot"` (shown in the pilot). A place becomes main (its `stage` is dropped and it joins the main list; it keeps its position in `data/order/`) when all of these hold:
 
 1. **Species.** They come from an official list for that place (for example NPSpecies), or from sightings inside the park outline when no official list exists.
