@@ -43,9 +43,9 @@ def shared_imgwiki(root):
 # docs/ADD-PLACE.md section 3 (#1214, owner 30 Nov): a place's `id` is its file name, and no two places are the same place (the same name within the duplicate distance, or a point within the near distance that shares a distinctive word: lib/places.py identify).
 # PLACE_DUPLICATE_LIMIT holds the pairs that exist today (six, listed by the test); a pull request may lower it (merge or retire a place) but never raise it. The add process (lib/places.py) refuses a new duplicate.
 PLACE_DUPLICATE_LIMIT = 6
-# DATA-RULES P7 (docs/PROMOTION.md): a place on the main app meets the floors, the family-level cap and has a record behind every link (lib/admission.py). PLACE_ADMISSION_LIMIT holds the main places that do not today
-# (308 on 3 Dec, measured); a pull request may lower it, never raise it. The place writer refuses a new place that falls short and an update that adds a problem. Pilot places are not counted: promotion is where they are held to it.
-PLACE_ADMISSION_LIMIT = 139
+# DATA-RULES P7 (docs/PROMOTION.md): every place, pilot included (owner 6 Dec 2026: the place rules are rules of the data, not only of a promotion), meets the floors, the family-level cap and has a source behind every link (lib/admission.py). PLACE_ADMISSION_LIMIT holds the places that do not today
+# (306 on 6 Dec, measured: 139 on main, 167 in pilot); a pull request may lower it, never raise it. The place writer refuses a new place that falls short and an update that adds a problem.
+PLACE_ADMISSION_LIMIT = 306
 NODE_ORPHAN_LIMIT = 1      # N6: an entry in photos/node_*.json for a concept no place shows. 1 today (1 Dec: lake-titicaca); a pull request may lower it, never raise it
 
 def place_pairs(root):
@@ -67,7 +67,7 @@ def place_pairs(root):
     return sorted(out)
 
 def place_admission(root):
-    """[(id, problems)] of the places on main (no `stage`) that miss the rules of lib/admission.py, sorted by id."""
+    """[(id, problems)] of every place, pilot included (owner 6 Dec 2026: the place rules apply to all places, not only to a place being promoted), that miss the rules of lib/admission.py, sorted by id."""
     here = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(os.path.dirname(here), 'lib')); sys.path.insert(0, here)
     import admission, species
     tab = species.table(root)
@@ -76,7 +76,7 @@ def place_admission(root):
         if not f.endswith('.json'): continue
         try: e = json.load(open(os.path.join(full, f)))
         except (OSError, ValueError): continue
-        if isinstance(e, dict) and e.get('stage') != 'pilot' and e.get('nodes'):
+        if isinstance(e, dict) and e.get('nodes'):
             try: e = species.join(e, tab)   # as the build reads it: trophic levels from the rows, the shared evidence
             except (KeyError, TypeError, ValueError, SystemExit): continue
             w = admission.problems(e, lambda n: n.get('tl') or 0)
@@ -92,7 +92,7 @@ def place_errors(root):
         if not re.fullmatch(r'[a-z][a-z0-9]*', f[:-5]) and f not in ('order.json', 'links.json'): errs.append('place file %s: an id is lowercase letters and digits and starts with a letter (P2)' % f)
         if isinstance(e, dict) and 'id' in e and e['id'] != f[:-5]: errs.append('place file %s: its id is %r; the id is the file name (P1, docs/ADD-PLACE.md)' % (f, e.get('id')))
     short = place_admission(root)
-    if len(short) > PLACE_ADMISSION_LIMIT: errs.append('main places that miss the floors, the family-level cap or the link records: %d, over the limit of %d (P7): a place is added through lib/places.py, which refuses one. First: %s' % (len(short), PLACE_ADMISSION_LIMIT, ', '.join('%s (%s)' % (i, w[0]) for i, w in short[:5])))
+    if len(short) > PLACE_ADMISSION_LIMIT: errs.append('places that miss the floors, the family-level cap or the link records: %d, over the limit of %d (P7): a place is added through lib/places.py, which refuses one. First: %s' % (len(short), PLACE_ADMISSION_LIMIT, ', '.join('%s (%s)' % (i, w[0]) for i, w in short[:5])))
     pairs = place_pairs(root)
     if len(pairs) > PLACE_DUPLICATE_LIMIT: errs.append('places that are the same place: %d pairs, over the limit of %d (P3): add places through lib/places.py, which refuses a duplicate. Pairs: %s' % (len(pairs), PLACE_DUPLICATE_LIMIT, ', '.join('%s/%s' % p for p in pairs[:5])))
     return errs
