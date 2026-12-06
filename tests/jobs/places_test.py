@@ -165,6 +165,13 @@ class Delete(Base):
         self.assertEqual(json.load(open(os.path.join(self.d, 'data/order/0000-main.json'))), ['p2'])
         self.assertEqual(json.load(open(os.path.join(self.d, 'data/outline_records.json'))), {'p2': {'a': 2}}); self.assertEqual(json.load(open(os.path.join(self.d, 'photos/places/places.json'))), {})
 
+    def test_1383_the_species_rows_only_the_deleted_place_used_go_with_it(self):
+        import deleteplaces as DP
+        RT.w(self.d, 'data/places/p2.json', {'id': 'p2', 'name': 'Park Two', 'short': 'Park Two', 'lat': 42.0, 'lon': -91.0, 'kind': 'Forest', 'imgwiki': 'Park Two Image', 'nodes': [{'id': 'n%d' % i, 'sp': 'ss%02d-x' % i} for i in range(3)], 'raw': [['n1', 'n0'], ['n2', 'n0']]}, indent=1)   # another place keeps ss00 to ss02
+        self.assertTrue(self.exists('data/species/rows/ss/ss03-x.json'))
+        res = DP.run(self.d, [{'id': 'p1', 'reason': 'test'}]); self.assertEqual([r['status'] for r in res], ['removed'])
+        out = DP.cleanup(self.d, 'only p1 used it'); self.assertIn('ss03-x', out['rows']); self.assertFalse(self.exists('data/species/rows/ss/ss03-x.json'))
+
 
 class RealData(unittest.TestCase):
     def test_every_existing_place_passes_the_checks_and_no_two_share_an_article(self):
