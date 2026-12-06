@@ -6545,22 +6545,6 @@
 "width": 330,
 "wiki": "South Higgins Lake State Park"
 },
-"mississippi": {
-"a": "Royalbroil",
-"checkedAt": "2026-11-01T00:35:53.296847+00:00",
-"f": "mississippi.jpg",
-"fetchedAt": null,
-"height": 220,
-"l": "CC BY-SA 3.0",
-"lu": "https://creativecommons.org/licenses/by-sa/3.0",
-"mt": "image/jpeg",
-"p": "https://commons.wikimedia.org/wiki/File:UpperMississippiRiverNationalWildlifeFishRefugePanorama.jpg",
-"reviewStatus": "approved",
-"sha256": "b78691e76ddc4dcc77c3b5641eb71f955777dd83487d17ec3d90b63dd6fd28aa",
-"w": "https://en.wikipedia.org/wiki/Upper_Mississippi_River_National_Wildlife_and_Fish_Refuge",
-"width": 330,
-"wiki": "Upper Mississippi River National Wildlife and Fish Refuge"
-},
 "mitahquamenonfalls": {
 "a": "Dawn Endico from Menlo Park, California",
 "checkedAt": "2026-11-01T00:35:53.296847+00:00",
@@ -10137,22 +10121,6 @@
 "w": "https://en.wikipedia.org/wiki/Denali_National_Park_and_Preserve",
 "width": 330,
 "wiki": "Denali National Park and Preserve"
-},
-"npdrytortugas": {
-"a": "U.S. National Park Service",
-"checkedAt": "2026-11-01T00:35:53.296847+00:00",
-"f": "npdrytortugas.jpg",
-"fetchedAt": null,
-"height": 219,
-"l": "Public domain",
-"lu": "",
-"mt": "image/jpeg",
-"p": "https://commons.wikimedia.org/wiki/File:Fort-Jefferson_Dry-Tortugas.jpg",
-"reviewStatus": "approved",
-"sha256": "c15ce64b6359c9308e961741b5bd8d15c19018956d16da699f908d0440ca5789",
-"w": "https://en.wikipedia.org/wiki/Dry_Tortugas_National_Park",
-"width": 330,
-"wiki": "Dry Tortugas National Park"
 },
 "npgatesarctic": {
 "a": "Sean Tevebaugh, National Park Service",

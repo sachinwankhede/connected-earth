@@ -87,6 +87,11 @@ class CheckPlace(Base):
                'dangling link': place(raw=[['n1', 'ghost']]), 'same node id': place(nodes=[dict(n, id='n0') for n in nodes()])}
         for label, p in bad.items(): self.assertTrue(self.pl.check_place(p), label)
 
+    def test_1378_the_species_count_must_be_in_the_validators_range(self):   # build/validate.py: 10 to 34 nodes that are not resources; the writer refuses what the gate would
+        errs = self.pl.check_place(place(nodes=nodes(35)))
+        self.assertTrue(any('species count 35 outside 10-34' in e for e in errs), errs)
+        self.assertFalse(any('species count' in e for e in self.pl.check_place(place())))
+
 
 class Add(Base):
     def test_a_whole_place_is_written_after_its_files(self):
@@ -159,6 +164,13 @@ class Delete(Base):
         self.assertFalse(self.exists('data/places/p1.json')); self.assertFalse(self.exists('data/outlines/p1.json'))
         self.assertEqual(json.load(open(os.path.join(self.d, 'data/order/0000-main.json'))), ['p2'])
         self.assertEqual(json.load(open(os.path.join(self.d, 'data/outline_records.json'))), {'p2': {'a': 2}}); self.assertEqual(json.load(open(os.path.join(self.d, 'photos/places/places.json'))), {})
+
+    def test_1383_the_species_rows_only_the_deleted_place_used_go_with_it(self):
+        import deleteplaces as DP
+        RT.w(self.d, 'data/places/p2.json', {'id': 'p2', 'name': 'Park Two', 'short': 'Park Two', 'lat': 42.0, 'lon': -91.0, 'kind': 'Forest', 'imgwiki': 'Park Two Image', 'nodes': [{'id': 'n%d' % i, 'sp': 'ss%02d-x' % i} for i in range(3)], 'raw': [['n1', 'n0'], ['n2', 'n0']]}, indent=1)   # another place keeps ss00 to ss02
+        self.assertTrue(self.exists('data/species/rows/ss/ss03-x.json'))
+        res = DP.run(self.d, [{'id': 'p1', 'reason': 'test'}]); self.assertEqual([r['status'] for r in res], ['removed'])
+        out = DP.cleanup(self.d, 'only p1 used it'); self.assertIn('ss03-x', out['rows']); self.assertFalse(self.exists('data/species/rows/ss/ss03-x.json'))
 
 
 class RealData(unittest.TestCase):

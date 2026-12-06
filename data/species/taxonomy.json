@@ -3833,19 +3833,6 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
-"aplodinotus-grunniens": {
-"at": "2026-11-04",
-"conf": 100,
-"family": "Sciaenidae",
-"gname": "Aplodinotus grunniens Rafinesque, 1819",
-"key": 2400265,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Perciformes",
-"phylum": "Chordata",
-"rank": "SPECIES",
-"src": "gbif"
-},
 "apocynum-androsaemifolium": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -26836,19 +26823,6 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
-"hypophthalmichthys-molitrix": {
-"at": "2026-11-04",
-"conf": 100,
-"family": "Cyprinidae",
-"gname": "Hypophthalmichthys molitrix (Valenciennes, 1844)",
-"key": 2362473,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Cypriniformes",
-"phylum": "Chordata",
-"rank": "SPECIES",
-"src": "gbif"
-},
 "hypopitys-monotropa": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -37453,20 +37427,6 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
-"onychoprion-fuscatus": {
-"at": "2026-11-04",
-"class": "Aves",
-"conf": 100,
-"family": "Laridae",
-"gname": "Onychoprion fuscatus (Linnaeus, 1766)",
-"key": 5789284,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Charadriiformes",
-"phylum": "Chordata",
-"rank": "SPECIES",
-"src": "gbif"
-},
 "opheodrys-aestivus": {
 "at": "2026-11-04",
 "class": "Squamata",
@@ -45838,19 +45798,6 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
-"pylodictis-olivaris": {
-"at": "2026-11-04",
-"conf": 100,
-"family": "Ictaluridae",
-"gname": "Pylodictis olivaris (Rafinesque, 1818)",
-"key": 2341077,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Siluriformes",
-"phylum": "Chordata",
-"rank": "SPECIES",
-"src": "gbif"
-},
 "pyrisitia-lisa": {
 "at": "2026-11-04",
 "class": "Insecta",
@@ -49422,20 +49369,6 @@
 "family": "Salicaceae",
 "gname": "Salix lutea Nutt.",
 "key": 5372535,
-"kingdom": "Plantae",
-"match": "exact",
-"order": "Malpighiales",
-"phylum": "Tracheophyta",
-"rank": "SPECIES",
-"src": "gbif"
-},
-"salix-nigra": {
-"at": "2026-11-04",
-"class": "Magnoliopsida",
-"conf": 99,
-"family": "Salicaceae",
-"gname": "Salix nigra Marshall",
-"key": 5372854,
 "kingdom": "Plantae",
 "match": "exact",
 "order": "Malpighiales",
@@ -56907,20 +56840,6 @@
 "order": "Poales",
 "phylum": "Tracheophyta",
 "rank": "SPECIES",
-"src": "gbif"
-},
-"unionidae": {
-"at": "2026-11-04",
-"class": "Bivalvia",
-"conf": 96,
-"family": "Unionidae",
-"gname": "Unionidae",
-"key": 3461,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Unionida",
-"phylum": "Mollusca",
-"rank": "FAMILY",
 "src": "gbif"
 },
 "urbanus-proteus": {
