@@ -87,6 +87,11 @@ class CheckPlace(Base):
                'dangling link': place(raw=[['n1', 'ghost']]), 'same node id': place(nodes=[dict(n, id='n0') for n in nodes()])}
         for label, p in bad.items(): self.assertTrue(self.pl.check_place(p), label)
 
+    def test_1378_the_species_count_must_be_in_the_validators_range(self):   # build/validate.py: 10 to 34 nodes that are not resources; the writer refuses what the gate would
+        errs = self.pl.check_place(place(nodes=nodes(35)))
+        self.assertTrue(any('species count 35 outside 10-34' in e for e in errs), errs)
+        self.assertFalse(any('species count' in e for e in self.pl.check_place(place())))
+
 
 class Add(Base):
     def test_a_whole_place_is_written_after_its_files(self):

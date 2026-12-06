@@ -120,6 +120,12 @@ class Places:
         if len(nodes) < contracts.PLACE_MIN_NODES: errs.append('food web too small: %d nodes, at least %d' % (len(nodes), contracts.PLACE_MIN_NODES))
         ids = [n.get('id') for n in nodes]
         if len(set(ids)) != len(ids): errs.append('two nodes share an id')
+        try:
+            import species
+            if not hasattr(self, '_stab'): self._stab = species.table(self.root)
+            nsp = sum(1 for n in species.join(json.loads(json.dumps(p)), self._stab).get('nodes') or [] if not n.get('cat'))
+            if not 10 <= nsp <= 34: errs.append('species count %d outside 10-34 (build/validate.py)' % nsp)   # the validator's range (#1378): a change that leaves it is refused here, not by the gate
+        except (KeyError, TypeError, ValueError, SystemExit): pass   # a node without a row is reported above
         for n in nodes:
             if not n.get('sp'): errs.append('node %s has no species row (sp)' % n.get('id'))
             elif n['sp'] not in self.tab: errs.append('node %s: %s is not a species row' % (n.get('id'), n['sp']))
