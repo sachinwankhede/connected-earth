@@ -1,0 +1,86 @@
+#!/usr/bin/env python3
+"""topup.py: give a place on main the sourced species and feeding links it lacks (#1326, owner: no data is better than bad data). One operation of the place writer (lib/places.py): `merge` is the pure step, the web is built by jobs/addplace.py `build_web`.
+For a place that misses a P7 floor, the species recorded in its area (jobs/draft.py: outline plus 2 km, else the circle) and who eats whom (GloBI, Wikipedia `w`) are built in a scratch folder like a new place. `merge` then adds only what the place does not have: a species with a row of the master list and at least one eating link that carries evidence, with that link and its evidence, and for a plant the link from the sun. Nothing without a source, nothing removed, no node left without a link; the writer refuses the result if admission gets worse.
+Usage: topup.py --ids "madagascar|labigcypress" [--dry] [--out result.json]   (run from the repository root)"""
+import json, os
+
+
+def merge(place, gen, rows):
+    """(nodes, raw, ev, added ids): `place` plus what `gen` (a generated place) has that `place` lacks. `rows` maps a lower-case Latin or common name to a species sid. `place` is not changed.
+    A generated node is the place's own node when it names the same species, else a candidate; a candidate is added only when an eating link with evidence ties it to the web, with the sun and decomposer links it brings."""
+    local = {n['sp']: n['id'] for n in place['nodes']}; ids = set(local.values()); cand = {}; gmap = {}
+    for n in gen['nodes']:
+        sid = rows.get((n.get('latin') or n['name']).lower())
+        if not sid: continue
+        if sid in local: gmap[n['id']] = local[sid]; continue
+        nid = n['id']; k = 2
+        while nid in ids: nid = '%s%d' % (n['id'], k); k += 1
+        ids.add(nid); cand[n['id']] = {'id': nid, 'sp': sid, 'xh': n['xh']}; gmap[n['id']] = nid
+    seen = {tuple(r[:2]) for r in place['raw']}; gev = gen.get('ev') or {}; eat = []; keep = set()
+    for r in gen['raw']:
+        a, b = r[0], r[1]
+        if a not in gmap or b not in gmap or len(r) != 2 or '%s>%s' % (a, b) not in gev or (gmap[a], gmap[b]) in seen: continue
+        if a not in cand and b not in cand: continue
+        eat.append(r); seen.add((gmap[a], gmap[b])); keep |= {x for x in (a, b) if x in cand}
+    raw = [list(r) for r in place['raw']] + [[gmap[r[0]], gmap[r[1]]] for r in eat]
+    ev = dict(place.get('ev') or {}); ev.update({'%s>%s' % (gmap[r[0]], gmap[r[1]]): gev['%s>%s' % (r[0], r[1])] for r in eat})
+    for r in gen['raw']:   # the sun and decomposer links of a kept node
+        if len(r) == 3 and r[2] in ('r', 'd') and r[0] in gmap and r[1] in gmap and (r[0] in keep or r[1] in keep) and (gmap[r[0]], gmap[r[1]]) not in seen:
+            raw.append([gmap[r[0]], gmap[r[1]], r[2]]); seen.add((gmap[r[0]], gmap[r[1]]))
+    nodes = [dict(n) for n in place['nodes']] + [cand[g] for g in cand if g in keep]
+    return nodes, raw, ev, sorted(cand[g]['id'] for g in cand if g in keep)
+
+
+MAX_LIVE = 25
+
+
+def where(p):
+    """(candidate extras, full name of where the place is) for a stored place: a US state name, or the country's name; (None, None) when unknown."""
+    import geoids
+    if p.get('states'):
+        full = geoids.state_name(str(p['states'][0]))
+        return ({'state': full}, full) if full and full != str(p['states'][0]) else (None, None)
+    name = geoids.country_name(str(p.get('country') or ''))
+    return ({'country': name}, name) if name and not str(name).isdigit() else (None, None)
+
+
+def run(root, ids, dry=False, build=None):
+    """One result per id from the place writer: the place with the sourced species and links it lacked, or why nothing was added. `build(cand, pid, full, work, outline)` is addplace.build_web unless a test passes another."""
+    import sys, tempfile, shutil
+    here = os.path.dirname(os.path.abspath(__file__)); [sys.path.insert(0, os.path.join(os.path.dirname(here), d)) for d in ('lib', 'build', 'jobs')]
+    import places as PL, species
+    if build is None:
+        import addplace; build = addplace.build_web
+    w = PL.Places(root); rows = {species.name_key(r): r['sid'] for r in species.table(root).values()}; out = []
+    for pid in ids:
+        p = w.places.get(pid) if hasattr(w, 'places') else None
+        if not p: out.append({'id': pid, 'status': 'refused', 'reason': 'no such place'}); continue
+        extra, full = where(p)
+        if not full: out.append({'id': pid, 'status': 'refused', 'reason': 'unknown state or country'}); continue
+        o = os.path.join(root, 'data', 'outlines', pid + '.json'); rings = json.load(open(o)).get('r') if os.path.exists(o) else None
+        cand = dict(name=p['name'], lat=p['lat'], lon=p['lon'], kind=p.get('kind'), **extra); work = tempfile.mkdtemp(prefix='topup-')
+        try: gen, why = build(cand, pid, full, work, rings)
+        finally: shutil.rmtree(work, ignore_errors=True)
+        if not gen: out.append({'id': pid, 'status': 'refused', 'reason': 'web: %s' % why}); continue
+        nodes, raw, ev, added = merge(p, gen, rows)
+        if not added: out.append({'id': pid, 'status': 'unchanged', 'reason': 'no new species with a sourced link'}); continue
+        r = w.update(pid, {'nodes': nodes, 'raw': raw, 'ev': ev}, dry=dry)
+        out.append({'id': pid, 'status': r['status'], 'added': added, 'reason': r.get('reason'), 'errors': r.get('errors')})
+    return out
+
+
+def main(argv=None):
+    import argparse
+    ap = argparse.ArgumentParser(); ap.add_argument('--ids', required=True); ap.add_argument('--dry', action='store_true'); ap.add_argument('--out')
+    a = ap.parse_args(argv); ids = [i for i in a.ids.split('|') if i]
+    if not ids or (not a.dry and len(ids) > MAX_LIVE): print('input error: give 1 to %d place ids' % MAX_LIVE); return 1
+    res = run('.', ids, a.dry)
+    for r in res: print(json.dumps(r, ensure_ascii=False))
+    n = {}; [n.__setitem__(r['status'], n.get(r['status'], 0) + 1) for r in res]
+    print('summary: %s%s' % (', '.join('%d %s' % (v, k) for k, v in sorted(n.items())), ' (dry run: nothing written)' if a.dry else ''))
+    if a.out: json.dump(res, open(a.out, 'w'), ensure_ascii=False)
+    return 0 if any(r['status'] in ('updated', 'unchanged') for r in res) or a.dry else 1
+
+
+if __name__ == '__main__':
+    import sys; sys.exit(main())

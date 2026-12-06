@@ -1,0 +1,51 @@
+import os, sys, unittest
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'jobs'))
+import topup as T
+
+ROWS = {'sunlight': 'sunlight', 'oak': 'quercus', 'deer': 'cervus', 'wolf': 'canis', 'moss': 'bryum', 'fox': 'vulpes'}
+PLACE = {'nodes': [{'id': 'sun', 'sp': 'sunlight', 'xh': .1}, {'id': 'oak', 'sp': 'quercus', 'xh': .3}, {'id': 'deer', 'sp': 'cervus', 'xh': .6}],
+         'raw': [['sun', 'oak', 'r'], ['oak', 'deer']], 'ev': {'oak>deer': ['g', 'x', 'y']}}
+
+
+def gen(**kw):
+    g = {'nodes': [{'id': 'sun', 'name': 'Sunlight', 'xh': .1}, {'id': 'oak', 'name': 'Oak', 'xh': .3}, {'id': 'deer', 'name': 'Deer', 'xh': .6}, {'id': 'wolf', 'name': 'Wolf', 'xh': .8}, {'id': 'moss', 'name': 'Moss', 'xh': .2}],
+         'raw': [['sun', 'moss', 'r'], ['moss', 'deer'], ['deer', 'wolf']], 'ev': {'moss>deer': ['g', 'a', 'b'], 'deer>wolf': ['w', 'c', 'd']}}
+    g.update(kw); return g
+
+
+class Merge(unittest.TestCase):
+    def test_adds_a_species_with_a_sourced_link_and_its_sun_link(self):
+        n, r, ev, added = T.merge(PLACE, gen(), ROWS)
+        self.assertEqual(added, ['moss', 'wolf'])
+        self.assertIn(['moss', 'deer'], r); self.assertIn(['deer', 'wolf'], r); self.assertIn(['sun', 'moss', 'r'], r)
+        self.assertIn('moss>deer', ev); self.assertIn('deer>wolf', ev); self.assertEqual(ev['oak>deer'], ['g', 'x', 'y'])
+
+    def test_a_link_with_no_evidence_adds_nothing(self):
+        n, r, ev, added = T.merge(PLACE, gen(ev={}), ROWS)
+        self.assertEqual((added, r, len(n)), ([], PLACE['raw'], 3))
+
+    def test_a_species_with_no_row_is_left_out(self):
+        n, r, ev, added = T.merge(PLACE, gen(), {k: v for k, v in ROWS.items() if k != 'wolf'})
+        self.assertEqual(added, ['moss']); self.assertNotIn(['deer', 'wolf'], r)
+
+    def test_a_clashing_id_gets_a_new_one_and_the_place_is_not_changed(self):
+        before = repr(PLACE)
+        g = gen(); g['nodes'][4]['id'] = 'oak'; g['nodes'][1]['id'] = 'oak0'; g['raw'] = [['oak', 'deer']]
+        n, r, ev, added = T.merge(PLACE, g, ROWS)
+        self.assertEqual(repr(PLACE), before); self.assertEqual(added, [])
+
+    def test_every_added_node_has_a_link(self):
+        n, r, ev, added = T.merge(PLACE, gen(), ROWS)
+        linked = {x for e in r for x in e[:2]}
+        self.assertTrue(all(i in linked for i in added))
+
+
+class Where(unittest.TestCase):
+    def test_a_state_code_becomes_its_name_and_an_unknown_place_is_refused(self):
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'lib')); sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'build'))
+        self.assertEqual(T.where({'states': ['02']}), ({'state': 'Alaska'}, 'Alaska'))
+        self.assertEqual(T.where({'country': '450'})[1], 'Madagascar')
+        self.assertEqual(T.where({}), (None, None))
+
+
+if __name__ == '__main__': unittest.main()

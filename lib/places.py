@@ -44,6 +44,22 @@ def _res(op, status, pid=None, dry=False, steps=None, reason=None, errors=None):
     return {'kind': KIND, 'op': op, 'status': status, 'id': pid, 'dry': dry, 'steps': steps or {}, 'reason': reason, 'errors': errors or []}
 
 
+
+def _improved(w, before):
+    """True when problem `w` is one the place already had, only smaller: `links 9<15` after `links 8<15` is progress, not a new problem (#1326). The text of a problem carries its numbers, so the exact string is not the test."""
+    import re
+    m = re.match(r'^(\d+) (links without evidence)$', w) or re.match(r'^(species|plants|links|family-level links) (\d+)(?:%)?([<>])', w)
+    if not m: return False
+    for b in before:
+        n = re.match(r'^(\d+) (links without evidence)$', b) or re.match(r'^(species|plants|links|family-level links) (\d+)(?:%)?([<>])', b)
+        if not n: continue
+        if w.endswith('links without evidence'):
+            if b.endswith('links without evidence') and int(m.group(1)) <= int(n.group(1)): return True
+        elif m.group(1) == n.group(1) and b.split(' ')[0:1] == w.split(' ')[0:1]:
+            x, y = int(m.group(2)), int(n.group(2))
+            if (m.group(3) == '<' and x >= y) or (m.group(3) == '>' and x <= y): return True
+    return False
+
 class Places:
     def __init__(self, root='.'):
         self.root = root; self.dir = os.path.join(root, 'data', 'places'); self.tab = rowwriter.Rows(root).tab
@@ -218,7 +234,7 @@ class Places:
         other = sorted(x for x in self.by_article.get(art, []) if x != pid)
         if other: errs.append('the article %r is already the article of %s' % (new.get('imgwiki'), ', '.join(other)))
         if errs: return _res('update', 'refused', pid, dry, reason='place', errors=errs)
-        before = set(self.admission(self.places[pid])); worse = [w for w in self.admission(new) if w not in before]
+        before = set(self.admission(self.places[pid])); worse = [w for w in self.admission(new) if w not in before and not _improved(w, before)]
         if worse and self._only_drops_unsourced_links(self.places[pid], new):   # removing links that had no source is never "making it worse" (#1326): the floor it then misses is the place's own gap to repair, and fewer unsourced links is not a new problem
             kind = lambda w: 'unsourced' if w.endswith('without evidence') else w.split(' ')[0]
             seen = {kind(w) for w in before} | {'links', 'family-level', 'species', 'plants'}; worse = [w for w in worse if kind(w) not in seen]
