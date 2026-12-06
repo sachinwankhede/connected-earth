@@ -811,10 +811,6 @@
   "c": "EN",
   "q": "Q388032"
  },
- "ateles-paniscus": {
-  "c": "VU",
-  "q": "Q781191"
- },
  "athene-cunicularia": {
   "c": "LC",
   "q": "Q467068"
@@ -2551,10 +2547,6 @@
   "c": "LC",
   "q": "Q615690"
  },
- "dendrobates-tinctorius": {
-  "c": "LC",
-  "q": "Q1478869"
- },
  "dendrocitta-cinerascens": {
   "c": "LC",
   "q": "Q766640"
@@ -2959,10 +2951,6 @@
   "c": "CR",
   "q": "Q943193"
  },
- "epischura-baikalensis": {
-  "c": "VU",
-  "q": "Q2666277"
- },
  "epomophorus-gambianus": {
   "c": "LC",
   "q": "Q304118"
@@ -3126,10 +3114,6 @@
  "eutropis-multifasciata": {
   "c": "LC",
   "q": "Q581692"
- },
- "excoecaria-agallocha": {
-  "c": "LC",
-  "q": "Q5419710"
  },
  "fagus-grandifolia": {
   "c": "LC",
@@ -3511,10 +3495,6 @@
   "c": "LC",
   "q": "Q127216"
  },
- "haliaeetus-leucogaster": {
-  "c": "LC",
-  "q": "Q45974"
- },
  "haliaeetus-pelagicus": {
   "c": "VU",
   "q": "Q269896"
@@ -3646,10 +3626,6 @@
  "heracleum-maximum": {
   "c": "LC",
   "q": "Q2896924"
- },
- "heritiera-fomes": {
-  "c": "EN",
-  "q": "Q5739222"
  },
  "herpestes-ichneumon": {
   "c": "LC",
@@ -5523,10 +5499,6 @@
   "c": "LC",
   "q": "Q149371"
  },
- "orcaella-brevirostris": {
-  "c": "EN",
-  "q": "Q273331"
- },
  "orconectes-pellucidus": {
   "c": "LC",
   "q": "Q4486223"
@@ -6419,10 +6391,6 @@
   "c": "LC",
   "q": "Q171360"
  },
- "platanista-gangetica": {
-  "c": "EN",
-  "q": "Q210872"
- },
  "platanthera-clavellata": {
   "c": "LC",
   "q": "Q5660525"
@@ -6634,10 +6602,6 @@
  "prionailurus-bengalensis": {
   "c": "LC",
   "q": "Q42627"
- },
- "prionailurus-viverrinus": {
-  "c": "VU",
-  "q": "Q190674"
  },
  "procambarus-alleni": {
   "c": "LC",
@@ -6870,10 +6834,6 @@
  "pusa-hispida": {
   "c": "LC",
   "q": "Q203208"
- },
- "pusa-sibirica": {
-  "c": "LC",
-  "q": "Q4535"
  },
  "pycnonotus-barbatus": {
   "c": "LC",
@@ -7567,10 +7527,6 @@
   "c": "LC",
   "q": "Q1462862"
  },
- "sapajus-apella": {
-  "c": "LC",
-  "q": "Q18324712"
- },
  "sapajus-nigritus": {
   "c": "NT",
   "q": "Q24170509"
@@ -7578,10 +7534,6 @@
  "sarcophilus-harrisii": {
   "c": "EN",
   "q": "Q134964"
- },
- "sarcoramphus-papa": {
-  "c": "LC",
-  "q": "Q192705"
  },
  "sardinella-aurita": {
   "c": "LC",
@@ -8242,10 +8194,6 @@
  "telmatobius-culeus": {
   "c": "EN",
   "q": "Q1628083"
- },
- "tenualosa-ilisha": {
-  "c": "LC",
-  "q": "Q1709642"
  },
  "terathopius-ecaudatus": {
   "c": "EN",
