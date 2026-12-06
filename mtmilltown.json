@@ -1,0 +1,21 @@
+{
+ "story": "Milltown State Park is located in Montana, USA, at the confluence of the Clark Fork River and the Blackfoot River. Opened in 2018, the state park encompasses 635 acres.",
+ "matters": "The park opened after the removal of the Milltown Dam and the remediation of the Milltown Reservoir Superfund Site.",
+ "id": "mtmilltown",
+ "name": "Milltown State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1642,
+  "candidatesTokenCount": 76,
+  "totalTokenCount": 1718,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1642
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T21:24:01+00:00"
+}

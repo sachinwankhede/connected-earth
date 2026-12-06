@@ -1,0 +1,22 @@
+{
+ "story": "Flathead Lake/Wild Horse Island State Park is located in Montana, USA. It is a state park where animals such as mule deer, bald eagles, and black bears live.",
+ "matters": "It shelters various species including the bald eagle and the black bear.",
+ "id": "mtflatheadlakewild",
+ "name": "Flathead Lake/Wild Horse Island State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1460,
+  "candidatesTokenCount": 59,
+  "totalTokenCount": 1519,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1460
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T21:22:42+00:00",
+ "rejected": "matters has 72 characters (the place check needs 80 to 520)"
+}

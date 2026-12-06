@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Salisbury Beach State Reservation is a public recreation area on the Atlantic Ocean in the town of Salisbury, Massachusetts. The land was acquired for use as a state park in 1931. It features a 3.8-mile-long beach on the Atlantic Ocean.",
+ "matters": "Notable wildlife includes harbor seals, which are often found on Badgers Rocks in the Merrimack River in the fall and winter.",
+ "id": "masalisburybeachst",
+ "name": "Salisbury Beach State Reservation",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1957,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2003,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1957
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T21:25:21+00:00"
+}

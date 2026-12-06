@@ -1,0 +1,21 @@
+{
+ "story": "Fish Creek State Park is a public recreation area covering 5,603 acres twelve miles west of Alberton, Montana. It is the second largest state park in Montana and is home to Montana's largest ponderosa pine.",
+ "matters": "The state acquired the park site from The Nature Conservancy in 2010. The property had been part of a large purchase for conservation and use by the public.",
+ "id": "mtfishcreek",
+ "name": "Fish Creek State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1624,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 1721,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1624
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T21:22:10+00:00"
+}

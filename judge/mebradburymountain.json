@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Bradbury Mountain State Park is located in Maine, USA, in the town of Pownal, Cumberland County. Created in the 1940s, the park covers 730 acres and features a small hill that offers panoramic views from its summit.",
+ "matters": "The park provides a public recreation area managed by the Department of Agriculture, Conservation and Forestry, with multi-use trails used for hiking, snowmobiling, horseback riding, and mountain biking.",
+ "id": "mebradburymountain",
+ "name": "Bradbury Mountain State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1797,
+  "candidatesTokenCount": 38,
+  "totalTokenCount": 1835,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1797
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T21:31:24+00:00"
+}

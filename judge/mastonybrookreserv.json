@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Stony Brook Reservation is a woodland park in Boston and Dedham, Massachusetts. Established in 1894, it is part of the state park system of Massachusetts and contains the headwaters of Stony Brook. Park elevations range from Mother Brook to Bellevue Hill.",
+ "matters": "The park is a unit of the Metropolitan Park System of Greater Boston and was one of the five original reservations created by the Metropolitan Park Commission.",
+ "id": "mastonybrookreserv",
+ "name": "Stony Brook Reservation",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2100,
+  "candidatesTokenCount": 38,
+  "totalTokenCount": 2138,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2100
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T21:25:37+00:00"
+}

@@ -1,0 +1,22 @@
+{
+ "story": "Bald Head Island State Natural Area is located in North Carolina, USA. Animals living there include the coyote and the whitetaileddee.",
+ "matters": "Species such as the coyote and the whitetaileddee are found within the area.",
+ "id": "ncbaldheadisland",
+ "name": "Bald Head Island State Natural Area",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1428,
+  "candidatesTokenCount": 52,
+  "totalTokenCount": 1480,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1428
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T21:25:05+00:00",
+ "rejected": "matters has 76 characters (the place check needs 80 to 520)"
+}

@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The list of species includes 'sun', 'rain', 'soil', and 'decomp' which are not species."
+ ],
+ "reason": "The text incorrectly identifies non-biological environmental factors as species.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Woodmont Nrma is located in Maryland, USA. Species recorded within about 1.8 km of the park location include the birdfootviolet, redmaple, fragrantsumac, arrowwood, americanaspen, falsesolomonss, northerncardin, tuftedtitmouse, easterntowhee, indigobunting, spurredceratin, whitetaileddee, foxsquirrel, redeyedvireo, carolinawren, and easternratsnak.",
+ "matters": "The park supports a recorded variety of species and living organisms within Maryland, USA.",
+ "id": "mdwoodmontnrma",
+ "name": "Woodmont Nrma",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1377,
+  "candidatesTokenCount": 51,
+  "totalTokenCount": 1428,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1377
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T21:29:49+00:00",
+ "rejected": "The list of species includes 'sun', 'rain', 'soil', and 'decomp' which are not species."
+}

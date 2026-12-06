@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The species names 'floweringdogwo', 'weymouthpine', and 'japanesewinebe' are truncated and unsuited for a children's atlas."
+ ],
+ "reason": "The text uses truncated, non-standard species names that are confusing and inappropriate for a children's publication.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Rocky Gap Sp is located in Maryland, USA. Species recorded within about 1.7 km of the park location include the chestnutoak, hickorypine, floweringdogwo, weymouthpine, whiteoak, canadagoose, mallard, songsparrow, and americanbeaver.",
+ "matters": "The species are the most often recorded in GBIF within about 1.7 km of the park location.",
+ "id": "mdrockygapsp",
+ "name": "Rocky Gap Sp",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1609,
+  "candidatesTokenCount": 73,
+  "totalTokenCount": 1682,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1609
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T21:28:47+00:00",
+ "rejected": "The species names 'floweringdogwo', 'weymouthpine', and 'japanesewinebe' are truncated and unsuited for a children's atlas."
+}

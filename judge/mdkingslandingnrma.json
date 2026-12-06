@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The information provided in the texts is accurately supported by the species list in the source document.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Kings Landing Nrma is located in Maryland, USA. It features recorded species such as american holly, sweetgum, and flowering dogwood.",
+ "matters": "Species recorded in the area include northern cardinal, tufted titmouse, and whitetailed deer.",
+ "id": "mdkingslandingnrma",
+ "name": "Kings Landing Nrma",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1333,
+  "candidatesTokenCount": 34,
+  "totalTokenCount": 1367,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1333
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T21:28:00+00:00"
+}

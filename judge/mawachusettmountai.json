@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Wachusett Mountain State Reservation is a protected area encompassing 3,000 acres around the summit of Mount Wachusett in Massachusetts. Views from the top include Mount Monadnock and Boston.",
+ "matters": "The section of the Midstate Trail traversing the summit of the mountain is one of the only remaining old-growth forests in Massachusetts.",
+ "id": "mawachusettmountai",
+ "name": "Wachusett Mountain State Reservation",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1940,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1985,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1940
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T21:25:53+00:00"
+}

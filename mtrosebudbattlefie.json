@@ -1,0 +1,21 @@
+{
+ "story": "Rosebud Battlefield State Park is located in Big Horn County, Montana, preserving a large portion of the battlefield of the Battle of the Rosebud fought on June 17, 1876. The National Historic Landmark sits in a rural setting of rolling prairie and ridges where Rosebud Creek meanders.",
+ "matters": "The site preserves a turning point in the Great Sioux War of 1876 and is also known by the Northern Cheyenne name The Battle Where the Girl Saved Her Brother.",
+ "id": "mtrosebudbattlefie",
+ "name": "Rosebud Battlefield State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1915,
+  "candidatesTokenCount": 107,
+  "totalTokenCount": 2022,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1915
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T21:24:49+00:00"
+}

@@ -276,6 +276,24 @@ Story: Clarkco State Park is a public recreation area located in the United Stat
 
 Why: The state park provides a public recreation area with a visitors center, campsites, camper cabins, and a picnic area.
 
+## Natchez State Park (`msnatchez`) - matters has 68 characters (the place check needs 80 to 520)
+
+Story: Natchez State Park is a public recreation area in Mississippi. Located near Stanton, the park features boating and fishing on Natchez Lake.
+
+Why: The state record largemouth bass was caught in Natchez Lake in 1992.
+
+## Flathead Lake/Wild Horse Island State Park (`mtflatheadlakewild`) - matters has 72 characters (the place check needs 80 to 520)
+
+Story: Flathead Lake/Wild Horse Island State Park is located in Montana, USA. It is a state park where animals such as mule deer, bald eagles, and black bears live.
+
+Why: It shelters various species including the bald eagle and the black bear.
+
+## Bald Head Island State Natural Area (`ncbaldheadisland`) - matters has 76 characters (the place check needs 80 to 520)
+
+Story: Bald Head Island State Natural Area is located in North Carolina, USA. Animals living there include the coyote and the whitetaileddee.
+
+Why: Species such as the coyote and the whitetaileddee are found within the area.
+
 ## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`) - story has 70 words (limit 60)
 
 Story: Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in southernmost Haida Gwaii, 130 kilometres off the mainland of British Columbia, Canada. It protects an archipelago of 138 islands, with close to 90% of the land being forested. The area ranges from deep fjords to rugged mountains and is cooperatively managed by the Council of the Haida Nation and the Government of Canada.

@@ -1,0 +1,21 @@
+{
+ "story": "Wall Doxey State Park is a public recreation area located in Mississippi, USA. Built in the 1930s by the Civilian Conservation Corps, the state park is centered on Spring Lake. It features cypresses and dense vegetation in the shallows of the spring-fed lake.",
+ "matters": "The park is one of the original state parks built in Mississippi and provides a public recreation area featuring a nature trail and lake fishing.",
+ "id": "mswalldoxey",
+ "name": "Wall Doxey State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1645,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 1742,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1645
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T21:21:06+00:00"
+}

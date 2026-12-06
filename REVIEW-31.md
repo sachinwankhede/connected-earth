@@ -24,69 +24,69 @@
 
 **Why it matters** (17 words): Alligators can be viewed in Alligator Lake. Visitors can enjoy boating, fishing, hunting, and a nature trail.
 
-## Ozark Forest and Streams (`ozarks`)
+## Paul B. Johnson State Park (`mspaulbjohnson`)
 
-**Story** (54 words): The Ozark National Scenic Riverways covers 80,000 acres in the Ozarks of southern Missouri in the U.S. Created by an Act of Congress in 1964 and formally dedicated in 1971, the park protects the Current and Jacks Fork rivers. It is home to many caves, resident feral horses, and abundant animal and plant species.
+**Story** (30 words): Paul B. Johnson State Park is a public recreation area located in Mississippi, USA. Situated on rolling hills with southern yellow pines, oaks, and flowering dogwoods, it features Geiger Lake.
 
-**Why it matters** (34 words): The park protects the Current and Jacks Fork rivers and contains the United States' largest concentration of first magnitude springs in dolomite rock. It provides a protected habitat for abundant animal and plant species.
+**Why it matters** (24 words): The park provides a 225-acre lake stocked with largemouth bass, bluegill, shellcracker, crappie, and channel catfish, and offers various recreational activities and camping facilities.
 
-## Missouri Tallgrass Prairie (`prairie`)
+## Percy Quin State Park (`mspercyquinn`)
 
-**Story** (25 words): Missouri Tallgrass Prairie is located in Missouri, USA, at coordinates 37.5, -94.6. This grassland supports species such as bluestem, bison, deer, and the greater prairie-chicken.
+**Story** (38 words): Percy Quin State Park is located in Mississippi, USA. Work on the state park began in 1935 as one of the nine original state parks built in Mississippi by the Civilian Conservation Corps, and it surrounds Lake Tangipahoa.
 
-**Why it matters** (25 words): The tallgrass prairie ecosystem is home to diverse species like milkweed, voles, and badgers. Very little of the original tallgrass prairie remains across North America.
+**Why it matters** (14 words): The park surrounds 490-acre Lake Tangipahoa, which is an impoundment of the Tangipahoa River.
 
-## Urban St. Louis (`stlurban`)
+## Roosevelt State Park (`msroosevelt`)
 
-**Story** (58 words): Urban St. Louis is located in Missouri, USA, with coordinates 38.63, -90.25. It is home to Forest Park, a public park in western St. Louis covering 1,326 acres that opened in 1876. The park features meadows, trees, ponds, lakes, and freshwater streams, and has restored prairie and wetlands areas that attract a greater variety of birds and wildlife.
+**Story** (30 words): Roosevelt State Park is located in Mississippi, USA. Built by the Civilian Conservation Corps in the 1930s, the park surrounds Shadow Lake at the western edge of Bienville National Forest.
 
-**Why it matters** (32 words): The park's restored natural habitats reduce flooding and attract an increased variety of birds and wildlife. These habitats provide homes for many species, including urban coyotes, peregrine falcons, Cooper's hawks, and raccoons.
+**Why it matters** (24 words): The park surrounds 150-acre Shadow Lake at the western edge of Bienville National Forest and features a scenic overlook with views of the forest.
 
-## Agate Fossil Beds National Monument (`usagatefossilbedsnationa`)
+## Shepard State Park (`msshepard`)
 
-**Story** (35 words): Agate Fossil Beds National Monument is a U.S. National Monument near Harrison, Nebraska, featuring a valley of the Niobrara River. Authorized on June 5, 1965, and established on June 14, 1997, it preserves grass-covered plains.
+**Story** (43 words): Shepard State Park is a public recreation area located in Mississippi, USA, off U.S. Highway 90 on the south side of the city of Gautier. The park features boating and fishing on the Singing River, tent camping, and 8 miles of nature trails.
 
-**Why it matters** (20 words): The site is best known for a large number of well-preserved Miocene fossils found on Carnegie Hill and University Hill.
+**Why it matters** (14 words): The city of Gautier has had responsibility for the state park's management since 2013.
 
-## Assateague Island National Seashore (`usassateagueislandnation`)
+## Tishomingo State Park (`mstishomingo`)
 
-**Story** (48 words): Assateague Island National Seashore is located on the East Coast along the Atlantic Ocean in Maryland and Virginia. It encompasses a 37-mile-long barrier island and 41,346 acres of land and water. The island is shaped by stormy seas and gentle winds along the coast of the Delmarva Peninsula.
+**Story** (42 words): Tishomingo State Park is located in Mississippi, USA, within the foothills of the Appalachian Mountains. Opened to the public in May 1939, it features Bear Creek Canyon, massive sandstone outcroppings, and rugged scenery representing the southwestern extremity of the Southern Appalachian Plateau.
 
-**Why it matters** (37 words): Assateague Island is the largest natural barrier island ecosystem in the Middle Atlantic states region that remains predominantly unaffected by human development. The park aims to preserve and protect unique coastal resources and the natural ecosystem conditions.
+**Why it matters** (22 words): The park pays tribute to Chief Tishomingo and features archaeological evidence of Paleo Indians who produced tools from local chert and limestone.
 
-## Bandelier National Monument (`usbandeliernationalmonum`)
+## Tombigbee State Park (`mstombigbee`)
 
-**Story** (34 words): Bandelier National Monument covers 33,677 acres in New Mexico, USA, near Los Alamos. The monument preserves the homes and territory of the Ancestral Puebloans and features deep canyons, mesas, and over 70% wilderness area.
+**Story** (41 words): Tombigbee State Park is located in Mississippi, USA. Built in the 1930s by the Civilian Conservation Corps, it was among the first state parks built in Mississippi. The state park surrounds Lake Lee and is named for the nearby Tombigbee River.
 
-**Why it matters** (22 words): The monument protects a diverse and scenic landscape with a wide range of life zones and wildlife habitats, including the Jemez Mountains.
+**Why it matters** (33 words): The state park features lake fishing, campsites, cabins, a cottage, a picnicking area, and two disc golf courses. The Tombigbee State Park Historic District was named to the National Register of Historic Places.
 
-## Bighorn Canyon National Recreation Area (`usbighorncanyonnationalr`)
+## Trace State Park (`mstrace`)
 
-**Story** (42 words): Bighorn Canyon National Recreation Area spans 120,296.22 acres, straddling the border between Wyoming and Montana. Established on October 15, 1966, the area features Bighorn Lake, which extends 71 miles through Wyoming and Montana, with 55 miles lying within the national recreation area.
+**Story** (33 words): Trace State Park is located in Mississippi, USA. It surrounds 565-acre Trace Lake and is named for the nearby Natchez Trace trail. Davy Crockett once lived within the area bounded by the park.
 
-**Why it matters** (31 words): Nearly one-quarter of the Pryor Mountains Wild Horse Range lies within the Bighorn Canyon National Recreation Area. About one third of the park unit is located on the Crow Indian Reservation.
+**Why it matters** (21 words): The public recreation area features a nature trail and wildlife such as the tufted titmouse, white-tailed deer, and eastern gray squirrel.
 
-## Canaveral National Seashore (`uscanaveralnationalseash`)
+## Wall Doxey State Park (`mswalldoxey`)
 
-**Story** (41 words): Canaveral National Seashore is located on a barrier island between New Smyrna Beach and Titusville, Florida, in Volusia and Brevard Counties. Created on January 3, 1975, the park occupies 57,662 acres and features 24 miles of beaches, dunes, and mangrove wetlands.
+**Story** (43 words): Wall Doxey State Park is a public recreation area located in Mississippi, USA. Built in the 1930s by the Civilian Conservation Corps, the state park is centered on Spring Lake. It features cypresses and dense vegetation in the shallows of the spring-fed lake.
 
-**Why it matters** (29 words): The park is home to more than 1,000 plant species and 310 bird species. It also represents the longest expanse of undeveloped land along the East Coast of Florida.
+**Why it matters** (25 words): The park is one of the original state parks built in Mississippi and provides a public recreation area featuring a nature trail and lake fishing.
 
-## Cape Hatteras National Seashore (`uscapehatterasnationalse`)
+## Bannack State Park (`mtbannack`)
 
-**Story** (42 words): Cape Hatteras National Seashore is the first national seashore, stretching over 70 miles of barrier islands from Bodie Island to Ocracoke Island in North Carolina. Congress authorized the park on August 17, 1937, and it was officially established on January 12, 1953.
+**Story** (34 words): Bannack State Park is located in Beaverhead County, Montana, United States, on Grasshopper Creek. Founded in 1862, the site is a ghost town and a National Historic Landmark managed by the state of Montana.
 
-**Why it matters** (28 words): The islands provide a variety of habitats and serve as a valuable wintering area for migrating waterfowl. The beaches also provide nesting grounds for shorebirds and sea turtles.
+**Why it matters** (26 words): Sixty historic log, brick, and frame structures remain standing at the site, where volunteers work in conjunction with the state to preserve the fabled ghost town.
 
-## Cape Lookout National Seashore (`uscapelookoutnationalsea`)
+## Cooney State Park (`mtcooney`)
 
-**Story** (37 words): Cape Lookout National Seashore preserves a 56-mile long section of the Southern Outer Banks of North Carolina, United States. Three undeveloped barrier islands make up the seashore, which includes Shackleford's wild horses and the Cape Lookout Lighthouse.
+**Story** (29 words): Cooney State Park is a public recreation area located in Carbon County, Montana, USA. It occupies 309 acres on three sides of Cooney Reservoir, which was completed in 1937.
 
-**Why it matters** (28 words): The seashore was designated the Carolinian-South Atlantic Biosphere Reserve on June 16, 1986. It is authorized as a national seashore and named a North Carolina Natural Heritage Area.
+**Why it matters** (21 words): The park borders a 1,078-acre impoundment of Red Lodge Creek and provides public space for boating, fishing, swimming, picnicking, and camping.
 
-## Cedar Breaks National Monument (`uscedarbreaksnationalmon`)
+## First Peoples Buffalo Jump State Park (`mtfirstpeoplesbuff`)
 
-**Story** (48 words): Cedar Breaks National Monument is a natural amphitheater located in Utah, USA, near Cedar City. Established in 1933, the monument stretches across 3 miles with a depth of over 2,000 feet. It features high-altitude forests, subalpine meadows, and bristlecone pines that can be more than 1600 years old.
+**Story** (55 words): First Peoples Buffalo Jump State Park covers 1,481 acres in Cascade County, Montana, in the United States. It contains the Ulm Pishkun, a historic buffalo jump utilized by the Native American tribes of North America. The site features a cliff face that is approximately 1 mile long and was used to drive American bison over.
 
-**Why it matters** (32 words): The monument area forms the headwaters of Mammoth Creek, a tributary of the Sevier River. It covers the west side of the Markagunt Plateau, sharing geological connections with nearby Zion National Park.
+**Why it matters** (30 words): The park is one of only three protected buffalo jumps in Montana and is a National Historic Landmark that preserves the history of communal bison hunting by Native American tribes.
 

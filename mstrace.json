@@ -1,0 +1,21 @@
+{
+ "story": "Trace State Park is located in Mississippi, USA. It surrounds 565-acre Trace Lake and is named for the nearby Natchez Trace trail. Davy Crockett once lived within the area bounded by the park.",
+ "matters": "The public recreation area features a nature trail and wildlife such as the tufted titmouse, white-tailed deer, and eastern gray squirrel.",
+ "id": "mstrace",
+ "name": "Trace State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1350,
+  "candidatesTokenCount": 82,
+  "totalTokenCount": 1432,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1350
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T21:20:50+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Percy Quin State Park is located in Mississippi, USA. Work on the state park began in 1935 as one of the nine original state parks built in Mississippi by the Civilian Conservation Corps, and it surrounds Lake Tangipahoa.",
+ "matters": "The park surrounds 490-acre Lake Tangipahoa, which is an impoundment of the Tangipahoa River.",
+ "id": "mspercyquinn",
+ "name": "Percy Quin State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1571,
+  "candidatesTokenCount": 88,
+  "totalTokenCount": 1659,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1571
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T21:19:31+00:00"
+}

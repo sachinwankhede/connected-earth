@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-278 passed, 59 flagged. Read only these; the judge flags or passes and never edits.
+295 passed, 67 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -591,4 +591,84 @@ Judge: The source text states Addie Nickerson donated the land, but it does not 
 Story: Nickerson State Park is a public recreation area of more than 1,900 acres located on Cape Cod in Brewster, Massachusetts, United States. The park was donated in 1934 by Addie Nickerson and became the Commonwealth's first state park. Its sandy soil and scrub pines surround many kettle ponds.
 
 Why: The bicycle trails bring riders to white pine stands, spruce stands, a cedar swamp, pond views, and woodlands. Trout are stocked yearly in Cliff, Flax, Little Cliff, and Higgins ponds.
+
+## Calvert Cliffs State Park (`mdcalvertcliffssp`)
+
+Problems: The text claims the cliffs extend for 24 miles, while the source text states they extend for 25 miles.
+
+Judge: The distance mentioned in the text contradicts the specific measurement provided in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Calvert Cliffs State Park is a Maryland state park in Lusby, Calvert County, Maryland. It protects a portion of the cliffs that extend for 24 miles along the eastern flank of the Calvert Peninsula on the west side of the Chesapeake Bay. The state park is known for the abundance of mainly Middle Miocene sub-epoch fossils found on the shoreline.
+
+Why: The park provides a good record of the Middle Miocene Climate Transition and documents a minor mass extinction event known as the Middle Miocene disruption. It contains the type locality site of the Early to Middle Miocene Calvert Formation.
+
+## Gunpowder Falls State Park (`mdgunpowderfalls`)
+
+Problems: near-duplicate of the draft for mdgunpowderfallssp
+
+Judge: The texts accurately reflect the information provided in the source text regarding the park's establishment date, size, location, and natural features. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Gunpowder Falls State Park is a Maryland state park established in 1959, covering 15,088 acres across northeastern Baltimore County and western Harford County, Maryland. Its natural features range from tidal marshes to rugged interior slopes along stream valleys.
+
+Why: The park was established to protect the Gunpowder River and the Big and Little Gunpowder Falls, sheltering natural features that span tidal marshes to rugged interior slopes.
+
+## Gunpowder Falls State Park (`mdgunpowderfallssp`)
+
+Problems: near-duplicate of the draft for mdgunpowderfalls
+
+Judge: The texts accurately reflect the information provided in the source text regarding the park's establishment date, size, location, and purpose. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Gunpowder Falls State Park is a Maryland state park established in 1959 covering 15,088 acres in northeastern Baltimore County and western Harford County, Maryland. Its natural features range from tidal marshes to rugged interior slopes, and it comprises six non-contiguous areas.
+
+Why: The park was established to protect the Gunpowder River and the Big and Little Gunpowder Falls, and is managed by the Maryland Department of Natural Resources.
+
+## Rocky Gap Sp (`mdrockygapsp`)
+
+Problems: The species names 'floweringdogwo', 'weymouthpine', and 'japanesewinebe' are truncated and unsuited for a children's atlas.
+
+Judge: The text uses truncated, non-standard species names that are confusing and inappropriate for a children's publication. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Rocky Gap Sp is located in Maryland, USA. Species recorded within about 1.7 km of the park location include the chestnutoak, hickorypine, floweringdogwo, weymouthpine, whiteoak, canadagoose, mallard, songsparrow, and americanbeaver.
+
+Why: The species are the most often recorded in GBIF within about 1.7 km of the park location.
+
+## Rosaryville State Park (`mdrosaryvillesp`)
+
+Problems: The text states the park was established in 1976, but the source indicates the state purchased the property in 1973 and the park was established on the site in 1976 by the Maryland Department of Natural Resources following a deed from the Duvalls.
+
+Judge: The text provides an incomplete and slightly inaccurate timeline regarding the establishment of the park compared to the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Rosaryville State Park is a Maryland state park with historical features located in Rosaryville, Prince George's County, Maryland. The park includes the restored Mount Airy Mansion and offers hiking, biking, and equestrian trails for day-use.
+
+Why: The State of Maryland purchased Mt. Airy in 1973 to add it to Rosaryville State Park, which was established on the site in 1976.
+
+## South Mountain State Park (`mdsouthmountain`)
+
+Problems: near-duplicate of the draft for mdsouthmountainsb
+
+Judge: The provided texts accurately reflect the information found in the source text and are written in a clear, appropriate tone for children. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: South Mountain State Park is a Maryland state park that runs for nearly the entire length of South Mountain through Washington and Frederick counties in Maryland. Maryland's 40-mile section of the Appalachian Trail traverses the length of the park.
+
+Why: The park is contiguous with several other national, state and local parks on the mountain, including the Chesapeake and Ohio Canal National Historical Park, Gathland State Park, Washington Monument State Park, Greenbrier State Park and Pen Mar County Park.
+
+## South Mountain State Park (`mdsouthmountainsb`)
+
+Problems: A forty-mile section of the Appalachian Trail traverses the length of the park.; near-duplicate of the draft for mdsouthmountain
+
+Judge: The source text states that Maryland's 40-mile section of the Appalachian Trail traverses the length of the park, but it does not state that the entire 40-mile section is contained within the park itself. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: South Mountain State Park runs for nearly the entire length of South Mountain through Washington and Frederick counties in Maryland, USA. A forty-mile section of the Appalachian Trail traverses the length of the park.
+
+Why: The park is contiguous with several other national, state and local parks on the mountain, including the Chesapeake and Ohio Canal National Historical Park, Gathland State Park, Washington Monument State Park, Greenbrier State Park and Pen Mar County Park.
+
+## Woodmont Nrma (`mdwoodmontnrma`)
+
+Problems: The list of species includes 'sun', 'rain', 'soil', and 'decomp' which are not species.
+
+Judge: The text incorrectly identifies non-biological environmental factors as species. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Woodmont Nrma is located in Maryland, USA. Species recorded within about 1.8 km of the park location include the birdfootviolet, redmaple, fragrantsumac, arrowwood, americanaspen, falsesolomonss, northerncardin, tuftedtitmouse, easterntowhee, indigobunting, spurredceratin, whitetaileddee, foxsquirrel, redeyedvireo, carolinawren, and easternratsnak.
+
+Why: The park supports a recorded variety of species and living organisms within Maryland, USA.
 

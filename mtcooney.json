@@ -1,0 +1,21 @@
+{
+ "story": "Cooney State Park is a public recreation area located in Carbon County, Montana, USA. It occupies 309 acres on three sides of Cooney Reservoir, which was completed in 1937.",
+ "matters": "The park borders a 1,078-acre impoundment of Red Lodge Creek and provides public space for boating, fishing, swimming, picnicking, and camping.",
+ "id": "mtcooney",
+ "name": "Cooney State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1429,
+  "candidatesTokenCount": 90,
+  "totalTokenCount": 1519,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1429
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T21:21:38+00:00"
+}

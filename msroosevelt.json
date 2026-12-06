@@ -1,0 +1,21 @@
+{
+ "story": "Roosevelt State Park is located in Mississippi, USA. Built by the Civilian Conservation Corps in the 1930s, the park surrounds Shadow Lake at the western edge of Bienville National Forest.",
+ "matters": "The park surrounds 150-acre Shadow Lake at the western edge of Bienville National Forest and features a scenic overlook with views of the forest.",
+ "id": "msroosevelt",
+ "name": "Roosevelt State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1485,
+  "candidatesTokenCount": 82,
+  "totalTokenCount": 1567,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1485
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T21:19:46+00:00"
+}

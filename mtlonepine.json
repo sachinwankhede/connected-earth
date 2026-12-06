@@ -1,0 +1,21 @@
+{
+ "story": "Lone Pine State Park is a day-use state park covering 270 acres on the southwest side of Kalispell, Montana, United States. The original 162 acres were donated in 1941 by Ernest and Hazel White. It includes 7.5 miles of trails for hiking, mountain biking, snowshoeing, and horseback riding.",
+ "matters": "The Whites stipulated that the land be developed for public use and to teach an appreciation for the benefits of conservation.",
+ "id": "mtlonepine",
+ "name": "Lone Pine State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1641,
+  "candidatesTokenCount": 113,
+  "totalTokenCount": 1754,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1641
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T21:23:13+00:00"
+}

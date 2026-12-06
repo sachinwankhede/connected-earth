@@ -1,0 +1,21 @@
+{
+ "story": "Shepard State Park is a public recreation area located in Mississippi, USA, off U.S. Highway 90 on the south side of the city of Gautier. The park features boating and fishing on the Singing River, tent camping, and 8 miles of nature trails.",
+ "matters": "The city of Gautier has had responsibility for the state park's management since 2013.",
+ "id": "msshepard",
+ "name": "Shepard State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1732,
+  "candidatesTokenCount": 89,
+  "totalTokenCount": 1821,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1732
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T21:20:02+00:00"
+}

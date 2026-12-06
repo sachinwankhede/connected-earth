@@ -1,0 +1,21 @@
+{
+ "story": "Paul B. Johnson State Park is a public recreation area located in Mississippi, USA. Situated on rolling hills with southern yellow pines, oaks, and flowering dogwoods, it features Geiger Lake.",
+ "matters": "The park provides a 225-acre lake stocked with largemouth bass, bluegill, shellcracker, crappie, and channel catfish, and offers various recreational activities and camping facilities.",
+ "id": "mspaulbjohnson",
+ "name": "Paul B. Johnson State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1435,
+  "candidatesTokenCount": 89,
+  "totalTokenCount": 1524,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1435
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T21:19:15+00:00"
+}

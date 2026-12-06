@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, supported by the source, and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Patapsco Valley State Park is a Maryland state park extending along 32 miles of the Patapsco River south and west of the city of Baltimore, Maryland. Established in 1907, it encompasses over 14,000 acres of land, making it Maryland's largest state park.",
+ "matters": "The park was established to protect the valley's forest and water resources. Civilian Conservation Corps workers performed tree plantings for erosion control and silt management around the dam.",
+ "id": "mdpatapscovalleysp",
+ "name": "Patapsco Valley State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3257,
+  "candidatesTokenCount": 43,
+  "totalTokenCount": 3300,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3257
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T21:28:15+00:00"
+}

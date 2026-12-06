@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the cliffs extend for 24 miles, while the source text states they extend for 25 miles."
+ ],
+ "reason": "The distance mentioned in the text contradicts the specific measurement provided in the source text.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Calvert Cliffs State Park is a Maryland state park in Lusby, Calvert County, Maryland. It protects a portion of the cliffs that extend for 24 miles along the eastern flank of the Calvert Peninsula on the west side of the Chesapeake Bay. The state park is known for the abundance of mainly Middle Miocene sub-epoch fossils found on the shoreline.",
+ "matters": "The park provides a good record of the Middle Miocene Climate Transition and documents a minor mass extinction event known as the Middle Miocene disruption. It contains the type locality site of the Early to Middle Miocene Calvert Formation.",
+ "id": "mdcalvertcliffssp",
+ "name": "Calvert Cliffs State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2293,
+  "candidatesTokenCount": 71,
+  "totalTokenCount": 2364,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2293
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T21:26:24+00:00",
+ "rejected": "The text claims the cliffs extend for 24 miles, while the source text states they extend for 25 miles."
+}

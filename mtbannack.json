@@ -1,0 +1,21 @@
+{
+ "story": "Bannack State Park is located in Beaverhead County, Montana, United States, on Grasshopper Creek. Founded in 1862, the site is a ghost town and a National Historic Landmark managed by the state of Montana.",
+ "matters": "Sixty historic log, brick, and frame structures remain standing at the site, where volunteers work in conjunction with the state to preserve the fabled ghost town.",
+ "id": "mtbannack",
+ "name": "Bannack State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2831,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 2928,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2831
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T21:21:22+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text regarding the park's size, history, and composition.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Hart-Miller Island State Park covers a 244-acre public recreation area located at the mouth of Back River in Essex, Maryland. The state park consists of Hart-Miller Island, a man-made landfill linking two natural Chesapeake Bay islands, Hart and Miller, and also includes Hawk Cove and Pleasure Island.",
+ "matters": "The state park includes a total land surface of 1,100 acres acquired by the state in the late 1970s, featuring a dike built joining Hart and Miller islands in 1983.",
+ "id": "mdhartmillerisland",
+ "name": "Hart-Miller Island State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1919,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 1967,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1919
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T21:27:44+00:00"
+}

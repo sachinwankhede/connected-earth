@@ -1,0 +1,21 @@
+{
+ "story": "Giant Springs State Park is located in Montana, USA, near Great Falls. It features Giant Springs, a large first-magnitude spring that serves as the headwaters of the Roe River. The park was established in the mid-1970s as a Montana State Park.",
+ "matters": "The spring is formed by an opening in a part of the vast Madison aquifer, which underlies five United States states and three Canadian provinces. Some of the spring discharge is used for a trout hatchery.",
+ "id": "mtgiantsprings",
+ "name": "Giant Springs State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1884,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 1990,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1884
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T21:22:58+00:00"
+}

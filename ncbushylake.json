@@ -1,0 +1,21 @@
+{
+ "story": "Bushy Lake State Natural Area is located in North Carolina, USA. Animals that live there include the black bear and the cottonmouth.",
+ "matters": "It is home to recorded species such as the black bear and cottonmouth within the park location.",
+ "id": "ncbushylake",
+ "name": "Bushy Lake State Natural Area",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1512,
+  "candidatesTokenCount": 56,
+  "totalTokenCount": 1568,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1512
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T21:25:20+00:00"
+}

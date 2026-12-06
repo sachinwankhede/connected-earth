@@ -1,0 +1,21 @@
+{
+ "story": "Makoshika State Park is a nature preserve and public recreation area located in Montana, USA. Covering more than 11,000 acres, it is the largest of Montana's state parks and contains badlands with dinosaur fossils and rock from the Hell Creek Formation.",
+ "matters": "Turkey vultures, prairie falcons, and golden eagles make their home in the park. Dinosaur fossils discovered here include Triceratops and Thescelosaurus.",
+ "id": "mtmakoshika",
+ "name": "Makoshika State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1783,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 1880,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1783
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T21:23:45+00:00"
+}

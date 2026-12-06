@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Baxter State Park is a large wilderness area in the North Maine Woods region of north-central Maine, United States, covering over 200,000 acres. It was established through donations by Percival P. Baxter between 1931 and 1962 and is home to Mount Katahdin, the state's highest peak.",
+ "matters": "The many marshes and bogs of the park serve as habitats for animals such as beaver, muskrats, river otters, and raccoons, while wooded areas support a diverse wildlife population including moose, black bears, and white-tailed deer.",
+ "id": "mebaxterstateparks",
+ "name": "Baxter State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3827,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 3864,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3827
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T21:31:08+00:00"
+}

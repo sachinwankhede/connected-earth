@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the species listed in the source data and are appropriate for a children's nature atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Deep Creek Lake Nrma is located in Maryland, USA. Animals such as the black bear, timber rattlesnake, and mallard live here.",
+ "matters": "The park supports a local species community including the black bear and whitetailed deer.",
+ "id": "mddeepcreeklakenrm",
+ "name": "Deep Creek Lake Nrma",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1719,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 1765,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1719
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T21:26:40+00:00"
+}
