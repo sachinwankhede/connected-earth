@@ -28,7 +28,7 @@
   "tried": "2026-12-07"
  },
  "Anthoxanthum nivale": {
-  "attempts": 1,
+  "attempts": 2,
   "hold_until": "2027-01-06",
   "reason": "picture",
   "steps": {
@@ -55,8 +55,64 @@
   },
   "tried": "2026-12-07"
  },
- "Astragalus vogelii": {
+ "Antidesma tomentosum": {
   "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: item has no usable P18; gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Antidesma tomentosum is a species of plant in the family Phyllanthaceae. It is n",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Antidesma tomentosum Blume",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Ardisia cornudentata": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "summary",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "openverse (CC BY 2.0, papilioshih)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Ardisia cornudentata Mez",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Astragalus vogelii": {
+  "attempts": 2,
   "hold_until": "2027-01-06",
   "reason": "picture",
   "steps": {
@@ -195,8 +251,36 @@
   },
   "tried": "2026-12-07"
  },
- "Clinopodium simense": {
+ "Cissus kouandeensis": {
   "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Cissus kouandeensis A.Chev.",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Clinopodium simense": {
+  "attempts": 2,
   "hold_until": "2027-01-06",
   "reason": "picture",
   "steps": {
@@ -224,7 +308,7 @@
   "tried": "2026-12-07"
  },
  "Crossopetalum uragoga": {
-  "attempts": 1,
+  "attempts": 2,
   "hold_until": "2027-01-06",
   "reason": "summary",
   "steps": {
@@ -251,8 +335,176 @@
   },
   "tried": "2026-12-07"
  },
- "Geranium arabicum": {
+ "Cumulopuntia glomerata": {
   "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: no taxon of that name",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Cumulopuntia glomerata (Pfeiff.) Hoxey",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Dichapetalum heudelotii": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Dichapetalum heudelotii (Planch. ex Oliv.) Baill.",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Dichapetalum rudatisii": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: no taxon of that name",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Dichapetalum rudatisii Engl.",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Festuca kashmiriana": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Festuca kashmiriana Stapf",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Ficus subulata": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Ficus subulata Blume",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Ficus sumatrana": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: refused (any licence with no author); commons: file Tab 10 Vol 3 Annales Musei Botanici Lugduno-Batavi.jpg: licence '', type 'image/jpeg', link https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tab_10_Vol_3_Annales_Musei_Botanici_Lugduno-Batavi.jpg/330px-Tab_10_Vol_3_Annales_Musei_Botanici_Lugduno-Batavi.jpg?utm_source=commons.wikimedia.org&utm_campaign=i; gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Ficus sumatrana is an Asian species of fig tree in the family Moraceae. Its nati",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Ficus sumatrana (Miq.) Miq.",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Geranium arabicum": {
+  "attempts": 2,
   "hold_until": "2027-01-06",
   "reason": "picture",
   "steps": {
@@ -280,7 +532,7 @@
   "tried": "2026-12-07"
  },
  "Guarea glabra": {
-  "attempts": 1,
+  "attempts": 2,
   "hold_until": "2027-01-06",
   "reason": "picture",
   "steps": {
@@ -363,8 +615,92 @@
   },
   "tried": "2026-11-25"
  },
- "Kniphofia foliosa": {
+ "Ischaemum timorense": {
   "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Ischaemum timorense Kunth",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Jacobaea tibetica": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Jacobaea tibetica (Hook.fil.) B.Nord.",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Jalmenus inous": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: refused (any licence with no author); commons: file Jalmenus inous (ento-csiro-au).jpg: licence '', type 'image/jpeg', link https://upload.wikimedia.org/wikipedia/commons/b/b6/Jalmenus_inous_%28ento-csiro-au%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled; gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Jalmenus inous, the Inous blue or varied hairstreak, is a butterfly of the famil",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Jalmenus inous (Hewitson, 1865)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Kniphofia foliosa": {
+  "attempts": 2,
   "hold_until": "2027-01-06",
   "reason": "summary",
   "steps": {
@@ -392,7 +728,7 @@
   "tried": "2026-12-07"
  },
  "Koeleria spicata": {
-  "attempts": 1,
+  "attempts": 2,
   "hold_until": "2027-01-06",
   "reason": "summary",
   "steps": {
@@ -414,6 +750,62 @@
    },
    "taxonomy": {
     "detail": "exact Koeleria spicata (L.) Barberá, Quintanar, Soreng & P.M.Peterson",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Maesa perlaria": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "summary",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "openverse (CC BY-SA 2.0, Dr. Alexey Yakovlev)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Maesa perlaria (Lour.) Merr.",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Mallotus sphaerocarpus": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: no taxon of that name",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Mallotus sphaerocarpus (Miq.) Müll.Arg.",
     "result": "found"
    }
   },
@@ -448,7 +840,7 @@
   "tried": "2026-12-07"
  },
  "Palicourea pubescens": {
-  "attempts": 1,
+  "attempts": 2,
   "hold_until": "2027-01-06",
   "reason": "summary",
   "steps": {
@@ -475,8 +867,36 @@
   },
   "tried": "2026-12-07"
  },
- "Paullinia cururu": {
+ "Panicum trichoides": {
   "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 1 usable photos; 411379352 too small or not an image",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Panicum trichoides Sw.",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Paullinia cururu": {
+  "attempts": 2,
   "hold_until": "2027-01-06",
   "reason": "picture",
   "steps": {
@@ -504,7 +924,7 @@
   "tried": "2026-12-07"
  },
  "Poa macrocalyx": {
-  "attempts": 1,
+  "attempts": 2,
   "hold_until": "2027-01-06",
   "reason": "picture",
   "steps": {
@@ -560,7 +980,7 @@
   "tried": "2026-12-07"
  },
  "Pseudolycaena damo": {
-  "attempts": 1,
+  "attempts": 2,
   "hold_until": "2027-01-06",
   "reason": "picture",
   "steps": {
@@ -587,8 +1007,36 @@
   },
   "tried": "2026-12-07"
  },
- "Psychotria horizontalis": {
+ "Psychotria calva": {
   "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Psychotria calva Hiern",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Psychotria horizontalis": {
+  "attempts": 2,
   "hold_until": "2027-01-06",
   "reason": "picture",
   "steps": {
@@ -615,7 +1063,35 @@
   },
   "tried": "2026-12-07"
  },
- "Silene abyssinica": {
+ "Psychotria vogeliana": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Psychotria vogeliana Benth.",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Rhododendron rubropilosum": {
   "attempts": 1,
   "hold_until": "2027-01-06",
   "reason": "picture",
@@ -637,7 +1113,119 @@
     "result": "missing"
    },
    "taxonomy": {
+    "detail": "exact Rhododendron rubropilosum Hayata",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Silene abyssinica": {
+  "attempts": 2,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
     "detail": "exact Silene abyssinica (Hochst.) H.Neumayer",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Silene petersonii": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "summary",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "inaturalist (CC BY 4.0, Will Pearce)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Silene petersonii Maguire",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Solanum macrocarpon": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: refused (any licence with no author); commons: file Solanum macrocarpon HabitusFruits BotGardBln0906a.JPG: licence '', type 'image/jpeg', link https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Solanum_macrocarpon_HabitusFruits_BotGardBln0906a.JPG/330px-Solanum_macrocarpon_HabitusFruits_BotGardBln0906a.JPG?utm_source=commons.wikimedia.org&utm_campaign=ima; gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Solanum macrocarpon otherwise known as the African eggplant (Yoruba: Igba): añar",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Solanum macrocarpon L.",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Solanum stoloniferum": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "summary",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "inaturalist (CC BY 4.0, Alex Abair)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Solanum stoloniferum Schltdl. & C.D.Bouché",
     "result": "found"
    }
   },
@@ -671,6 +1259,34 @@
   },
   "tried": "2026-12-07"
  },
+ "Stipa bomanii": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: no taxon of that name",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Stipa bomanii Hauman",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
  "Syzygium monospermum": {
   "attempts": 1,
   "hold_until": "2027-01-06",
@@ -694,6 +1310,34 @@
    },
    "taxonomy": {
     "detail": "exact Syzygium monospermum Craven",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Uapaca togoensis": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Uapaca togoensis Pax",
     "result": "found"
    }
   },
