@@ -19408,6 +19408,20 @@
 "rank": "GENUS",
 "src": "gbif"
 },
+"echinochloa-colona": {
+"at": "2026-12-07",
+"class": "Liliopsida",
+"conf": 96,
+"family": "Poaceae",
+"gname": "Echinochloa colonum (L.) Link",
+"key": 6431411,
+"kingdom": "Plantae",
+"match": "fuzzy",
+"order": "Poales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "echium-vulgare": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -32038,6 +32052,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"lysimachia-arvensis": {
+"at": "2026-12-07",
+"class": "Magnoliopsida",
+"conf": 99,
+"family": "Primulaceae",
+"gname": "Lysimachia arvensis (L.) U.Manns & Anderb.",
+"key": 8184903,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Ericales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "lysimachia-borealis": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -40991,6 +41019,20 @@
 "match": "exact",
 "order": "Petromyzontiformes",
 "phylum": "Chordata",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"petunia-axillaris": {
+"at": "2026-12-07",
+"class": "Magnoliopsida",
+"conf": 99,
+"family": "Solanaceae",
+"gname": "Petunia axillaris (Lam.) Britton, Sterns & Poggenb.",
+"key": 2928863,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Solanales",
+"phylum": "Tracheophyta",
 "rank": "SPECIES",
 "src": "gbif"
 },
@@ -57794,6 +57836,20 @@
 "kingdom": "Animalia",
 "match": "exact",
 "phylum": "Chordata",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"varronia-curassavica": {
+"at": "2026-12-07",
+"class": "Magnoliopsida",
+"conf": 97,
+"family": "Cordiaceae",
+"gname": "Varronia curassavica Jacq.",
+"key": 4060951,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Boraginales",
+"phylum": "Tracheophyta",
 "rank": "SPECIES",
 "src": "gbif"
 },
