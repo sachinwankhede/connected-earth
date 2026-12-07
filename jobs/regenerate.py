@@ -37,16 +37,16 @@ def missing(place, gen, rows):
     have = {n['sp'] for n in place['nodes']}; gev = gen.get('ev') or {}; names = {n['id']: n for n in gen['nodes']}
     sid = lambda n: rows.get((n.get('latin') or n['name']).lower())
     plants = {r[1] for r in gen['raw'] if len(r) == 3 and r[2] == 'r' and r[0] in names and names[r[0]].get('name', '').lower() == 'sunlight'} | {r[1] for r in gen['raw'] if len(r) == 3 and r[2] == 'r'}
-    eats = {}
+    diet = {}   # eater -> the species it eats (a raw link is [eaten, eater])
     for r in gen['raw']:
-        if len(r) == 2 and '%s>%s' % (r[0], r[1]) in gev: eats.setdefault(r[0], set()).add(r[1])
+        if len(r) == 2 and '%s>%s' % (r[0], r[1]) in gev: diet.setdefault(r[1], set()).add(r[0])
     out = {}
-    for a, preys in eats.items():
-        for b in preys:
-            for x, y in ((a, b), (b, a)):
-                if x in names and y in names and not sid(names[x]) and sid(names[y]) in have and (names[x].get('latin') or names[x]['name']) and x not in out:
-                    n = names[x]; tl = 1 if x in plants else (2 if eats.get(x) and eats[x] <= plants else None)
-                    out[x] = {'latin': n.get('latin') or n['name'], 'name': n['name'], 'tl': tl}
+    for r in gen['raw']:
+        if len(r) != 2 or '%s>%s' % (r[0], r[1]) not in gev: continue
+        for x, y in ((r[0], r[1]), (r[1], r[0])):
+            if x in names and y in names and not sid(names[x]) and sid(names[y]) in have and (names[x].get('latin') or names[x]['name']) and x not in out:
+                n = names[x]; tl = 1 if x in plants else (2 if diet.get(x) and diet[x] <= plants else None)
+                out[x] = {'latin': n.get('latin') or n['name'], 'name': n['name'], 'tl': tl}
     return sorted(out.values(), key=lambda m: m['latin'])
 
 

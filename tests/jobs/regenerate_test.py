@@ -19,6 +19,11 @@ class Missing(unittest.TestCase):
         m = T.missing(PLACE, gen(), rows)
         self.assertEqual([x['name'] for x in m], ['Wolf']); self.assertIsNone(m[0]['tl'])
 
+    def test_a_missing_eater_of_plants_only_is_level_2(self):   # a raw link is [eaten, eater]
+        g = gen(); g['nodes'].append({'id': 'rabbit', 'name': 'Rabbit', 'xh': .5}); g['raw'] += [['sun', 'oak', 'r'], ['oak', 'rabbit']]; g['ev']['oak>rabbit'] = ['g', 'a', 'b']
+        m = {x['name']: x['tl'] for x in T.missing(PLACE, g, ROWS)}
+        self.assertEqual(m['Rabbit'], 2)
+
     def test_nothing_is_reported_when_every_species_has_a_row(self): self.assertEqual(T.missing(PLACE, gen(), ROWS), [])
 
 
