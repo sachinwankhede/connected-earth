@@ -935,6 +935,10 @@
   "c": "LC",
   "q": "Q1758032"
  },
+ "belenois-aurota": {
+  "c": "LC",
+  "q": "Q2005632"
+ },
  "bertholletia-excelsa": {
   "c": "VU",
   "q": "Q81671"
@@ -2503,6 +2507,10 @@
   "c": "LC",
   "q": "Q1009881"
  },
+ "danaus-chrysippus": {
+  "c": "LC",
+  "q": "Q2663244"
+ },
  "danaus-gilippus": {
   "c": "LC",
   "q": "Q310836"
@@ -3055,6 +3063,10 @@
   "c": "LC",
   "q": "Q5396418"
  },
+ "erythrocebus-patas": {
+  "c": "NT",
+  "q": "Q504496"
+ },
  "eryx-elegans": {
   "c": "LC",
   "q": "Q3004698"
@@ -3398,6 +3410,10 @@
  "gleditsia-triacanthos": {
   "c": "LC",
   "q": "Q157650"
+ },
+ "glossophaga-commissarisi": {
+  "c": "LC",
+  "q": "Q137600"
  },
  "glyceria-striata": {
   "c": "LC",
@@ -3803,6 +3819,10 @@
   "c": "CR",
   "q": "Q912350"
  },
+ "hypsiprymnodon-moschatus": {
+  "c": "LC",
+  "q": "Q652159"
+ },
  "hystrix-indica": {
   "c": "LC",
   "q": "Q741524"
@@ -3942,6 +3962,10 @@
  "jabiru-mycteria": {
   "c": "LC",
   "q": "Q17970"
+ },
+ "jaculus-jaculus": {
+  "c": "LC",
+  "q": "Q920382"
  },
  "jatropha-dioica": {
   "c": "LC",
@@ -6755,6 +6779,10 @@
   "c": "LC",
   "q": "Q2716439"
  },
+ "psammomys-obesus": {
+  "c": "LC",
+  "q": "Q1409213"
+ },
  "psammophis-lineolatus": {
   "c": "LC",
   "q": "Q2631273"
@@ -6850,6 +6878,10 @@
  "ptilinopus-greyi": {
   "c": "LC",
   "q": "Q1263328"
+ },
+ "ptilinopus-magnificus": {
+  "c": "LC",
+  "q": "Q239801"
  },
  "ptyas-mucosa": {
   "c": "LC",
@@ -8298,6 +8330,10 @@
  "thylogale-billardierii": {
   "c": "LC",
   "q": "Q209291"
+ },
+ "thylogale-stigmatica": {
+  "c": "LC",
+  "q": "Q209594"
  },
  "thymelicus-lineola": {
   "c": "LC",
