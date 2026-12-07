@@ -28,6 +28,15 @@ class Widen(unittest.TestCase):
     def test_a_result_too_long_for_a_request_is_none(self):
         self.assertIsNone(G.search_wkt(SQUARE, 2.0, max_chars=20))
 
+    def test_the_request_url_stays_under_the_gbif_limit_for_a_detailed_outline(self):
+        import math, random, urllib.parse
+        random.seed(1); r = []
+        for i in range(4000):
+            a = 2 * math.pi * i / 4000; d = 0.4 + random.uniform(-0.03, 0.03); r += [-123.7 + d * math.cos(a), 47.8 + d * math.sin(a)]
+        r += r[:2]; w = G.search_wkt([r], 2.0)
+        self.assertTrue(w); url = 'https://api.gbif.org/v1/occurrence/search?limit=0&hasCoordinate=true&occurrenceStatus=PRESENT&taxonKey=359&geometry=%s&facet=speciesKey&facetLimit=20' % urllib.parse.quote(w)
+        self.assertLess(len(url), 8000)   # GBIF answers 400 to a URL over about 8,190 characters (Olympic National Park returned no species)
+
     def test_a_ring_that_crosses_itself_is_repaired_not_refused(self):
         bow = [[-100.0, 40.0, -99.99, 40.01, -99.99, 40.0, -100.0, 40.01, -100.0, 40.0]]
         self.assertTrue((G.search_wkt(bow, 2.0) or '').startswith(('POLYGON', 'MULTIPOLYGON')))

@@ -3,7 +3,7 @@
 
 `search_wkt(rings, margin_km)` returns a WKT polygon for the outline widened by the margin, or None when it cannot be used (no shapely, no usable ring, a result too long for a GBIF
 request) so the caller falls back to the circle and records that. Rings are the outline file's own format: a flat [lon, lat, lon, lat, ...] list per ring. Needs the `shapely` package
-(a 100-outline sample and all 1,387 outlines buffer to a valid shape with it; a plain-Python buffer failed on a third of them). Shapes are simplified until the WKT fits `max_chars`."""
+(a 100-outline sample and all 1,387 outlines buffer to a valid shape with it; a plain-Python buffer failed on a third of them). Shapes are simplified until the WKT fits `max_chars`: 5,000, because the request carries the WKT URL-encoded (about 1.34 times longer) and GBIF answers 400 to a URL over about 8,190 characters; at 7,000 an outline of 5,900 to 7,000 characters made the species search return nothing (Olympic National Park, 7 Dec)."""
 import math
 
 KM_LAT = 110.57
@@ -17,7 +17,7 @@ except ImportError:   # the caller falls back to the circle
     Polygon = None
 
 
-def search_wkt(rings, margin_km=2.0, max_chars=7000):
+def search_wkt(rings, margin_km=2.0, max_chars=5000):
     if Polygon is None: return None
     rings = [r for r in (rings or []) if r and len(r) >= 8]
     if not rings: return None
