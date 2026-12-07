@@ -5200,6 +5200,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"artibeus-toltecus": {
+"at": "2026-12-07",
+"class": "Mammalia",
+"conf": 100,
+"family": "Phyllostomidae",
+"gname": "Artibeus toltecus (Saussure, 1860)",
+"key": 2433260,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Chiroptera",
+"phylum": "Chordata",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "artocarpus-altilis": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -6949,6 +6963,20 @@
 "family": "Papilionidae",
 "gname": "Battus philenor (Linnaeus, 1771)",
 "key": 5141342,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Lepidoptera",
+"phylum": "Arthropoda",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"belenois-aurota": {
+"at": "2026-12-07",
+"class": "Insecta",
+"conf": 100,
+"family": "Pieridae",
+"gname": "Belenois aurota (Fabricius, 1793)",
+"key": 1919181,
 "kingdom": "Animalia",
 "match": "exact",
 "order": "Lepidoptera",
@@ -12490,6 +12518,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"cepora-nerissa": {
+"at": "2026-12-07",
+"class": "Insecta",
+"conf": 100,
+"family": "Pieridae",
+"gname": "Cepora nerissa (Fabricius, 1775)",
+"key": 1919741,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Lepidoptera",
+"phylum": "Arthropoda",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "cepphus-columba": {
 "at": "2026-11-04",
 "class": "Aves",
@@ -17160,6 +17202,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"danaus-chrysippus": {
+"at": "2026-12-07",
+"class": "Insecta",
+"conf": 100,
+"family": "Nymphalidae",
+"gname": "Danaus chrysippus (Linnaeus, 1758)",
+"key": 7642610,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Lepidoptera",
+"phylum": "Arthropoda",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "danaus-gilippus": {
 "at": "2026-11-04",
 "class": "Insecta",
@@ -21300,6 +21356,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"erythrocebus-patas": {
+"at": "2026-12-07",
+"class": "Mammalia",
+"conf": 100,
+"family": "Cercopithecidae",
+"gname": "Erythrocebus patas (Schreber, 1774)",
+"key": 2436548,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Primates",
+"phylum": "Chordata",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "erythronium-albidum": {
 "at": "2026-11-04",
 "class": "Liliopsida",
@@ -24117,6 +24187,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"glossophaga-commissarisi": {
+"at": "2026-12-07",
+"class": "Mammalia",
+"conf": 100,
+"family": "Phyllostomidae",
+"gname": "Glossophaga commissarisi Gardner, 1962",
+"key": 2433193,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Chiroptera",
+"phylum": "Chordata",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "glyceria-striata": {
 "at": "2026-11-04",
 "class": "Liliopsida",
@@ -26697,6 +26781,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"hyles-livornica": {
+"at": "2026-12-07",
+"class": "Insecta",
+"conf": 100,
+"family": "Sphingidae",
+"gname": "Hyles livornica Esper, 1780",
+"key": 1862765,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Lepidoptera",
+"phylum": "Arthropoda",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "hylobates-funereus": {
 "at": "2026-11-04",
 "class": "Mammalia",
@@ -27016,6 +27114,20 @@
 "match": "exact",
 "order": "Asparagales",
 "phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"hypsiprymnodon-moschatus": {
+"at": "2026-12-07",
+"class": "Mammalia",
+"conf": 100,
+"family": "Hypsiprymnodontidae",
+"gname": "Hypsiprymnodon moschatus Ramsay, 1876",
+"key": 2440014,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Diprotodontia",
+"phylum": "Chordata",
 "rank": "SPECIES",
 "src": "gbif"
 },
@@ -27863,6 +27975,20 @@
 "match": "exact",
 "order": "Asterales",
 "phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"jaculus-jaculus": {
+"at": "2026-12-07",
+"class": "Mammalia",
+"conf": 100,
+"family": "Dipodidae",
+"gname": "Jaculus jaculus (Linnaeus, 1758)",
+"key": 5219895,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Rodentia",
+"phylum": "Chordata",
 "rank": "SPECIES",
 "src": "gbif"
 },
@@ -45343,6 +45469,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"psammomys-obesus": {
+"at": "2026-12-07",
+"class": "Mammalia",
+"conf": 100,
+"family": "Muridae",
+"gname": "Psammomys obesus Cretzschmar, 1828",
+"key": 5219747,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Rodentia",
+"phylum": "Chordata",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "psammophis-lineolatus": {
 "at": "2026-11-04",
 "class": "Squamata",
@@ -45779,6 +45919,20 @@
 "family": "Columbidae",
 "gname": "Ptilinopus greyi Bonaparte, 1857",
 "key": 2495589,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Columbiformes",
+"phylum": "Chordata",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"ptilinopus-magnificus": {
+"at": "2026-12-07",
+"class": "Aves",
+"conf": 100,
+"family": "Columbidae",
+"gname": "Ptilinopus magnificus (Temminck, 1821)",
+"key": 2495643,
 "kingdom": "Animalia",
 "match": "exact",
 "order": "Columbiformes",
@@ -48352,6 +48506,20 @@
 "match": "exact",
 "order": "Podicipediformes",
 "phylum": "Chordata",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"romalea-microptera": {
+"at": "2026-12-07",
+"class": "Insecta",
+"conf": 100,
+"family": "Romaleidae",
+"gname": "Romalea microptera (Palisot de Beauvois, 1817)",
+"key": 1714599,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Orthoptera",
+"phylum": "Arthropoda",
 "rank": "SPECIES",
 "src": "gbif"
 },
@@ -55290,6 +55458,20 @@
 "family": "Macropodidae",
 "gname": "Thylogale billardierii (Desmarest, 1822)",
 "key": 2440162,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Diprotodontia",
+"phylum": "Chordata",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"thylogale-stigmatica": {
+"at": "2026-12-07",
+"class": "Mammalia",
+"conf": 100,
+"family": "Macropodidae",
+"gname": "Thylogale stigmatica (Gould, 1860)",
+"key": 2440164,
 "kingdom": "Animalia",
 "match": "exact",
 "order": "Diprotodontia",
