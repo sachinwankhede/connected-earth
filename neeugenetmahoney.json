@@ -1,0 +1,21 @@
+{
+ "story": "Eugene T. Mahoney State Park is a public recreation area located on the Platte River in Nebraska, USA, near Ashland. Opened in 1991, the park features a 70-foot observation tower overlooking the Platte River Valley.",
+ "matters": "The park provides habitat and feeding interactions for species such as the Northern Cardinal, American Robin, and Eastern cottontail.",
+ "id": "neeugenetmahoney",
+ "name": "Eugene T. Mahoney State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3137,
+  "candidatesTokenCount": 83,
+  "totalTokenCount": 3220,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3137
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T14:33:28+00:00"
+}

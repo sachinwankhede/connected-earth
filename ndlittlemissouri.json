@@ -1,0 +1,21 @@
+{
+ "story": "Little Missouri State Park is a public recreation area covering over 6,000 acres in North Dakota, USA. Much of the state park consists of badlands terrain that is accessible by trail.",
+ "matters": "The park offers more than 45 miles of trails and campgrounds for hiking and equestrian use.",
+ "id": "ndlittlemissouri",
+ "name": "Little Missouri State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1848,
+  "candidatesTokenCount": 69,
+  "totalTokenCount": 1917,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1848
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T14:29:32+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Platte River State Park is a public recreation area encompassing 453 acres on the southern bluffs of the Platte River two miles west of Louisville, Nebraska. Created on August 13, 1982, the state park has a relatively steep, rolling topography with much of it forested.",
+ "matters": "The state park is part of the Platte River Valley, where improvements have been announced to upgrade visitor experiences at four public recreation areas.",
+ "id": "neplatteriver",
+ "name": "Platte River State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2856,
+  "candidatesTokenCount": 98,
+  "totalTokenCount": 2954,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2856
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T14:35:26+00:00"
+}

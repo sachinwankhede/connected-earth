@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-691 accepted by the checks, 62 rejected. Nothing here is in a place file yet. Read one page at a time:
+713 accepted by the checks, 63 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to Gulf State Park
 - [REVIEW-02.md](REVIEW-02.md): Joe Wheeler State Park to De Gray State Park
@@ -35,18 +35,19 @@
 - [REVIEW-31.md](REVIEW-31.md): Lake Lowndes State Park to First Peoples Buffalo Jump State Park
 - [REVIEW-32.md](REVIEW-32.md): Fish Creek State Park to Dismal Swamp State Park
 - [REVIEW-33.md](REVIEW-33.md): Elk Knob State Park to William B. Umstead State Park
-- [REVIEW-34.md](REVIEW-34.md): Cross Ranch State Park to Chickasaw National Recreation Area
-- [REVIEW-35.md](REVIEW-35.md): Chiricahua National Monument to Gulf Islands National Seashore
-- [REVIEW-36.md](REVIEW-36.md): Hagerman Fossil Beds National Monument to Scotts Bluff National Monument
-- [REVIEW-37.md](REVIEW-37.md): Sleeping Bear Dunes National Lakeshore to Lorentz National Park
-- [REVIEW-38.md](REVIEW-38.md): Manú National Park to Tikal National Park
-- [REVIEW-39.md](REVIEW-39.md): Torres del Paine National Park to Hirkan National Park
-- [REVIEW-40.md](REVIEW-40.md): Exuma Cays Land and Sea Park to El Imposible National Park
-- [REVIEW-41.md](REVIEW-41.md): Monte Alén National Park to Iwokrama Forest
-- [REVIEW-42.md](REVIEW-42.md): Pic Macaya National Park to Nam Et-Phou Louey National Protected Area
-- [REVIEW-43.md](REVIEW-43.md): Gauja National Park to Judean Desert and Wadi Qelt
-- [REVIEW-44.md](REVIEW-44.md): Varirata National Park and the Owen Stanley foothills to The Sudd (Ramsar wetland)
-- [REVIEW-45.md](REVIEW-45.md): Central Suriname Nature Reserve to Rock Creek Park
-- [REVIEW-46.md](REVIEW-46.md): Delaware Bay and Bombay Hook to Espiritu Santo Highland Forest
-- [REVIEW-47.md](REVIEW-47.md): South Luangwa National Park to South Luangwa National Park
-- [REVIEW-rejected.md](REVIEW-rejected.md): 62 drafts the checks refused
+- [REVIEW-34.md](REVIEW-34.md): Cross Ranch State Park to Cathedral Ledge State Park
+- [REVIEW-35.md](REVIEW-35.md): Crawford Notch State Park to Bandelier National Monument
+- [REVIEW-36.md](REVIEW-36.md): Bighorn Canyon National Recreation Area to Effigy Mounds National Monument
+- [REVIEW-37.md](REVIEW-37.md): El Malpais National Monument to Natural Bridges National Monument
+- [REVIEW-38.md](REVIEW-38.md): Organ Pipe Cactus National Monument to Darién National Park
+- [REVIEW-39.md](REVIEW-39.md): Gros Morne National Park to Putorana Plateau
+- [REVIEW-40.md](REVIEW-40.md): Pyrénées - Mont Perdu to Natural System of Wrangel Island Reserve
+- [REVIEW-41.md](REVIEW-41.md): Yakushima to Kibira National Park
+- [REVIEW-42.md](REVIEW-42.md): Tonlé Sap Biosphere Reserve to River Gambia National Park
+- [REVIEW-43.md](REVIEW-43.md): Kolkheti National Park to Blue and John Crow Mountains National Park
+- [REVIEW-44.md](REVIEW-44.md): Dana Biosphere Reserve to Codru Nature Reserve (Codrii)
+- [REVIEW-45.md](REVIEW-45.md): Hukaung Valley Tiger Reserve to Đerdap National Park
+- [REVIEW-46.md](REVIEW-46.md): Gola Rainforest National Park to Kaçkar Mountains National Park
+- [REVIEW-47.md](REVIEW-47.md): Repetek Biosphere Reserve to White Mountain National Forest
+- [REVIEW-48.md](REVIEW-48.md): Adirondack Park to South Luangwa National Park
+- [REVIEW-rejected.md](REVIEW-rejected.md): 63 drafts the checks refused

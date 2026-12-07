@@ -1,0 +1,21 @@
+{
+ "story": "Turtle River State Park is a public recreation area occupying 775 acres on the Turtle River, two miles north of the community of Arvilla in Grand Forks County, North Dakota. Established in 1934, the state park saw development by the Civilian Conservation Corps.",
+ "matters": "The park provides a public recreation area where activities include camping, cross-country skiing, fishing, hiking, and mountain biking.",
+ "id": "ndturtleriver",
+ "name": "Turtle River State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2175,
+  "candidatesTokenCount": 91,
+  "totalTokenCount": 2266,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2175
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T14:32:02+00:00"
+}

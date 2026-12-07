@@ -1,0 +1,21 @@
+{
+ "story": "Greenfield State Park is a public recreation area covering 400 acres in Greenfield, New Hampshire, USA. The park features ponds, bogs, and a forest that extends to the shore of undeveloped Otter Lake.",
+ "matters": "The park provides a natural habitat supporting various species such as the Black-capped Chickadee, Mallard, and American red squirrel.",
+ "id": "nhgreenfield",
+ "name": "Greenfield State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2377,
+  "candidatesTokenCount": 86,
+  "totalTokenCount": 2463,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2377
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T14:44:03+00:00"
+}

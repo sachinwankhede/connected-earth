@@ -1,0 +1,21 @@
+{
+ "story": "Indian Cave State Park is a public recreation and historic preservation area covering nearly 3,400 acres along the Missouri River in southeast Nebraska. The state park preserves a cave with prehistoric petroglyphs as well as the partially reconstructed village of St. Deroin established in 1853.",
+ "matters": "The state park preserves a cave with prehistoric petroglyphs that are believed to be several thousand years old. It also includes part of the former Nemaha Half-Breed Reservation.",
+ "id": "neindiancave",
+ "name": "Indian Cave State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2897,
+  "candidatesTokenCount": 108,
+  "totalTokenCount": 3005,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2897
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T14:34:04+00:00"
+}

@@ -1,0 +1,22 @@
+{
+ "story": "Fort Robinson State Park is located in the Pine Ridge region of northwest Nebraska and covers 22,000 acres. It is a public recreation and historic preservation area that includes the former U.S. Army fort established in the 19th century.",
+ "matters": "The park preserves historic military sites and buildings while serving as a home to various local plant and animal species such as the pronghorn, little brown bat, and bull pine.",
+ "id": "nefortrobinson",
+ "name": "Fort Robinson State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3729,
+  "candidatesTokenCount": 103,
+  "totalTokenCount": 3832,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3729
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T14:33:48+00:00",
+ "rejected": "numbers not in the research text: 19"
+}

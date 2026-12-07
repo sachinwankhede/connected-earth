@@ -1,0 +1,21 @@
+{
+ "story": "Niobrara State Park is located in the northeast corner of Nebraska at the confluence of the Missouri and Niobrara rivers. The present-day site opened in 1987 after the purchase of 1,231 acres of higher land. White-tailed deer and wild turkeys roam the park by day.",
+ "matters": "The park includes the Niobrara River Bridge, a decommissioned railroad bridge listed on the National Register of Historic Places.",
+ "id": "neniobrara",
+ "name": "Niobrara State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2313,
+  "candidatesTokenCount": 102,
+  "totalTokenCount": 2415,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2313
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T14:34:20+00:00"
+}

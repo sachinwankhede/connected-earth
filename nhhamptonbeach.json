@@ -1,0 +1,21 @@
+{
+ "story": "Hampton Beach State Park is a 50-acre state park in the community of Hampton Beach, New Hampshire, United States. It is located on the southeastern edge of New Hampshire on a peninsula where the Hampton River meets the Atlantic Ocean.",
+ "matters": "The park features a large beach and provides a setting where species such as the Monarch butterfly eat plants like Groundsel tree and White Clover.",
+ "id": "nhhamptonbeach",
+ "name": "Hampton Beach State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2461,
+  "candidatesTokenCount": 92,
+  "totalTokenCount": 2553,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2461
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T14:44:24+00:00"
+}

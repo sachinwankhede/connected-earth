@@ -1,0 +1,21 @@
+{
+ "story": "Chadron State Park is a public recreation area located in Nebraska, USA, in the northwestern portion of the state. Opened in 1921, it is Nebraska's oldest state park. The park includes a portion of the Pine Ridge escarpment and Chadron Creek.",
+ "matters": "The park is wooded with ponderosa pine throughout and cottonwood trees near the creek and lagoon. It includes a portion of the Pine Ridge escarpment and provides habitat for various species.",
+ "id": "nechadron",
+ "name": "Chadron State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3116,
+  "candidatesTokenCount": 104,
+  "totalTokenCount": 3220,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T14:32:18+00:00"
+}

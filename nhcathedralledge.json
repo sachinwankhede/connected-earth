@@ -1,0 +1,21 @@
+{
+ "story": "Cathedral Ledge State Park is located in New Hampshire, USA. Species found in the park include the striped maple, pitch pine, and black-capped chickadee.",
+ "matters": "The park hosts recorded interactions between species such as the black-capped chickadee and the eastern white pine.",
+ "id": "nhcathedralledge",
+ "name": "Cathedral Ledge State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1840,
+  "candidatesTokenCount": 71,
+  "totalTokenCount": 1911,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1840
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T14:42:02+00:00"
+}

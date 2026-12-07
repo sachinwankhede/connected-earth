@@ -1,0 +1,21 @@
+{
+ "story": "Ponca State Park is a public recreation area located on the banks of the Missouri River in northeastern Nebraska, USA. Created in 1934, its approximately 2,100 acres are situated among high bluffs and steep, forested hills adjacent to the Missouri National Recreational River.",
+ "matters": "The park is noted for its biodiversity, where eastern woodland flowers grow among prairie plants. It is also known for concentrations of waterfowl that congregate during spring and fall migrations, along with wintering bald eagles.",
+ "id": "neponca",
+ "name": "Ponca State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2967,
+  "candidatesTokenCount": 115,
+  "totalTokenCount": 3082,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2967
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T14:35:42+00:00"
+}

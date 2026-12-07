@@ -1,0 +1,21 @@
+{
+ "story": "Dixville Notch State Park is a park in northern New Hampshire, United States. It encompasses 127 acres in Dixville Township where New Hampshire State Route 26 passes through a mountain gap. The park features a scenic gorge, waterfalls on two mountain brooks, and hiking trails.",
+ "matters": "The notch itself forms the boundary between the Connecticut River and Androscoggin River watersheds. It features a short steep-walled gorge that separates Dixville Peak and Cave Mountain.",
+ "id": "nhdixvillenotch",
+ "name": "Dixville Notch State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2757,
+  "candidatesTokenCount": 109,
+  "totalTokenCount": 2866,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2757
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T14:42:53+00:00"
+}

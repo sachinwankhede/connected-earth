@@ -1,0 +1,21 @@
+{
+ "story": "Crawford Notch State Park is located on U.S. Highway 302, in northern New Hampshire, between Bretton Woods and Bartlett. The 5,775-acre park occupies the center of Crawford Notch, a major pass through the White Mountains. Hiking trails in the park lead to popular destinations such as Ripley Falls and Arethusa Falls.",
+ "matters": "The park includes the Willey House historical site and the Dry River Campground with 36 sites.",
+ "id": "nhcrawfordnotch",
+ "name": "Crawford Notch State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2630,
+  "candidatesTokenCount": 109,
+  "totalTokenCount": 2739,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2630
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T14:42:18+00:00"
+}

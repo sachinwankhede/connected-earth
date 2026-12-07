@@ -1,0 +1,21 @@
+{
+ "story": "Echo Lake State Park is a public recreation area in North Conway, New Hampshire, that features 15.7-acre Echo Lake and two rock ledges with scenic views, Cathedral Ledge and White Horse Ledge. In 1899 and 1900, the ledges were purchased and later deeded to the State of New Hampshire.",
+ "matters": "In 1943, the Society for the Protection of New Hampshire Forests joined with the state to raise funds to buy Echo Lake, protecting it from commercial development.",
+ "id": "nhecholake",
+ "name": "Echo Lake State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2042,
+  "candidatesTokenCount": 118,
+  "totalTokenCount": 2160,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2042
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T14:43:09+00:00"
+}

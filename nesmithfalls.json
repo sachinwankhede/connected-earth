@@ -1,0 +1,21 @@
+{
+ "story": "Smith Falls State Park covers 250 acres in Nebraska, USA, and features the highest waterfall in the state at 63 feet. The narrow canyon provides a cool, sheltered microclimate that is home to paper birch and a grove of aspens.",
+ "matters": "The cool canyons along the Niobrara River shelter boreal forest trees that survived from the ice age climate when the glaciers retreated. Warming temperatures now threaten the continued survival of these trees.",
+ "id": "nesmithfalls",
+ "name": "Smith Falls State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2416,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 2522,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2416
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T14:41:45+00:00"
+}

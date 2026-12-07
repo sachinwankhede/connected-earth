@@ -318,6 +318,12 @@ Story: Beaver Lake State Park is a public recreation area in Logan County, North
 
 Why: The park honors the early settlers who lived on the shores of Beaver Lake and features a stone monument memorializing work done by laborers in the 1930s.
 
+## Fort Robinson State Park (`nefortrobinson`) - numbers not in the research text: 19
+
+Story: Fort Robinson State Park is located in the Pine Ridge region of northwest Nebraska and covers 22,000 acres. It is a public recreation and historic preservation area that includes the former U.S. Army fort established in the 19th century.
+
+Why: The park preserves historic military sites and buildings while serving as a home to various local plant and animal species such as the pronghorn, little brown bat, and bull pine.
+
 ## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`) - story has 70 words (limit 60)
 
 Story: Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in southernmost Haida Gwaii, 130 kilometres off the mainland of British Columbia, Canada. It protects an archipelago of 138 islands, with close to 90% of the land being forested. The area ranges from deep fjords to rugged mountains and is cooperatively managed by the Council of the Haida Nation and the Government of Canada.

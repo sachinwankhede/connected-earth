@@ -1,0 +1,21 @@
+{
+ "story": "Manchester-Portsmouth RR Bed is located in New Hampshire, USA. It is a place where species like the Cardinalflower, Common Milkweed, and Black-capped Chickadee are found.",
+ "matters": "It matters because it hosts recorded species interactions, such as the Common Eastern Bumble Bee eating the Narrow-leaf Mountain-mint.",
+ "id": "nhmanchesterportsm",
+ "name": "Manchester-Portsmouth RR Bed",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1719,
+  "candidatesTokenCount": 73,
+  "totalTokenCount": 1792,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1719
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T14:44:56+00:00"
+}
