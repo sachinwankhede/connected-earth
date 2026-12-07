@@ -1,0 +1,21 @@
+{
+ "story": "Carvers Creek State Park is a North Carolina state park covering 4,530 acres in the Sandhills region of the United States. Located north of Fayetteville in Cumberland County, it covers lands around Carvers Creek and is divided into Long Valley Farm and the Sandhills Property.",
+ "matters": "The park covers lands around Carvers Creek, which is a tributary of the Cape Fear River, and it borders Fort Bragg.",
+ "id": "nccarverscreek",
+ "name": "Carvers Creek State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2540,
+  "candidatesTokenCount": 98,
+  "totalTokenCount": 2638,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2540
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T03:10:27+00:00"
+}

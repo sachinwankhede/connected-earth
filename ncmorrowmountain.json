@@ -1,0 +1,21 @@
+{
+ "story": "Morrow Mountain State Park is a state park in Stanly County, North Carolina, U.S., located within the Uwharrie Mountains. Development began in the 1930s, and the park opened to the public in the summer of 1939. It is named for James McKnight Morrow, who donated land to the State.",
+ "matters": "The park contains the Yadkin-Pee Dee River, one of central North Carolina's largest river systems. It also preserves ancient volcanic rocks and regional history.",
+ "id": "ncmorrowmountain",
+ "name": "Morrow Mountain State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3511,
+  "candidatesTokenCount": 123,
+  "totalTokenCount": 3634,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3511
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T03:14:09+00:00"
+}

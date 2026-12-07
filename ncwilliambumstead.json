@@ -1,0 +1,21 @@
+{
+ "story": "William B. Umstead State Park is a North Carolina state park in the United States. It covers 5,442 acres nestled between the expanding cities of Raleigh, Cary, and Durham. Part of the East Coast Greenway runs through the park.",
+ "matters": "The park is part of the Southeastern mixed forests ecoregion. It contains the Piedmont Beech Natural Area, which is a National Natural Landmark that protects a mixed mesophytic forest and maturing stands of beech trees.",
+ "id": "ncwilliambumstead",
+ "name": "William B. Umstead State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2990,
+  "candidatesTokenCount": 109,
+  "totalTokenCount": 3099,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2990
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T03:15:45+00:00"
+}

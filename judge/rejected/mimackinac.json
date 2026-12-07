@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "It covered 1,044 acres"
+ ],
+ "reason": "The source text specifies that the national park covered 821 acres, while the fort retained 103 acres, making the 1,044 figure inaccurate for the park itself.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Mackinac National Park was a United States national park that existed from 1875 to 1895 on Mackinac Island in northern Michigan. It covered 1,044 acres and was created in response to the growing popularity of the island as a summer resort.",
+ "matters": "It was the second U.S. national park after Yellowstone National Park. In 1895, it was turned over to the state of Michigan and became Mackinac Island State Park.",
+ "id": "mimackinac",
+ "name": "Mackinac National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2044,
+  "candidatesTokenCount": 80,
+  "totalTokenCount": 2124,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2044
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T03:26:39+00:00",
+ "rejected": "It covered 1,044 acres"
+}

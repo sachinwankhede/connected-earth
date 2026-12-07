@@ -1,0 +1,21 @@
+{
+ "story": "Hanging Rock State Park is a 9,011-acre North Carolina state park located in Stokes County in the United States. Established in 1936, the park features scenic ridges, waterfalls, and Moore's Knob, which is the highest point in the Sauratown Mountain Range.",
+ "matters": "Due to its unique location, the park is home to flora more commonly found in the westernmost part of the state, as well as the rare Wehrle's salamander and nesting peregrine falcons.",
+ "id": "nchangingrock",
+ "name": "Hanging Rock State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2730,
+  "candidatesTokenCount": 114,
+  "totalTokenCount": 2844,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2730
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T03:12:34+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Hartwick Pines State Park is located in Crawford County near Grayling on the Lower Peninsula of Michigan, USA, and covers 9,335 acres. It protects an old-growth forest of white pines and red pines estimated to be between 350 and 375 years old.",
+ "matters": "The old growth area resembles the appearance of all Northern Michigan prior to the logging era. The state park also includes the Hartwick Pines Logging Museum, which contains artifacts of the lumber boom years.",
+ "id": "mihartwickpines",
+ "name": "Hartwick Pines State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2602,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2647,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2602
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T03:22:49+00:00"
+}

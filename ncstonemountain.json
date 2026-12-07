@@ -1,0 +1,21 @@
+{
+ "story": "Stone Mountain State Park is a 14,353-acre North Carolina state park in North Carolina, USA. Its centerpiece is Stone Mountain, a dome of exposed granite rising sharply over 600 feet above the surrounding terrain. The mountain is known for its barren sides and distinctive brown-gray color.",
+ "matters": "Because the mountain is the best example of a monadnock in massive granite in North Carolina, it was designated a National Natural Landmark in May 1974.",
+ "id": "ncstonemountain",
+ "name": "Stone Mountain State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1996,
+  "candidatesTokenCount": 108,
+  "totalTokenCount": 2104,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1996
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T03:15:29+00:00"
+}

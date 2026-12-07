@@ -1,0 +1,21 @@
+{
+ "story": "Lumber River State Park is located in North Carolina's Coastal Plain. Established in 1989, it covers 13,659 acres along a 115-mile stretch of the Lumber River. The area provides a habitat for plants and animals such as the American alligator, white-tailed deer, American black bear, beavers, and northern river otters.",
+ "matters": "The park is along the Lumber River, which is the only blackwater river in North Carolina to be designated as a National Wild and Scenic River by the United States Department of the Interior.",
+ "id": "nclumberriver",
+ "name": "Lumber River State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2374,
+  "candidatesTokenCount": 133,
+  "totalTokenCount": 2507,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2374
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T03:13:37+00:00"
+}

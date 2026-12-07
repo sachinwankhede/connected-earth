@@ -1,0 +1,21 @@
+{
+ "story": "Lake James State Park is a North Carolina state park located in Burke and McDowell counties, North Carolina in the United States near Nebo, North Carolina. Started in 1987, it covers 3,743 acres and borders 6,510-acre Lake James.",
+ "matters": "The further conservation, preservation, and protection of the park is formally supported by the Friends of Lake James State Park.",
+ "id": "nclakejames",
+ "name": "Lake James State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1816,
+  "candidatesTokenCount": 99,
+  "totalTokenCount": 1915,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1816
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T03:12:50+00:00"
+}

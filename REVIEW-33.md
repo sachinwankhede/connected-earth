@@ -1,92 +1,92 @@
 # REVIEW-33.md
 
-## Assateague Island National Seashore (`usassateagueislandnation`)
+## Elk Knob State Park (`ncelkknob`)
 
-**Story** (48 words): Assateague Island National Seashore is located on the East Coast along the Atlantic Ocean in Maryland and Virginia. It encompasses a 37-mile-long barrier island and 41,346 acres of land and water. The island is shaped by stormy seas and gentle winds along the coast of the Delmarva Peninsula.
+**Story** (46 words): Elk Knob State Park covers 4,423 acres in Watauga County, North Carolina, in the United States. Opened in 2003, it protects Elk Knob, the third highest peak in Watauga County. The park provides a habitat for the American black bear, bobcat, white-tailed deer, and wild turkeys.
 
-**Why it matters** (37 words): Assateague Island is the largest natural barrier island ecosystem in the Middle Atlantic states region that remains predominantly unaffected by human development. The park aims to preserve and protect unique coastal resources and the natural ecosystem conditions.
+**Why it matters** (38 words): It is home to the headwaters of the North Fork New River, a tributary of the New River, one of the oldest rivers in the world. The location atop an amphibolite peak supports rare plants and diverse species.
 
-## Bandelier National Monument (`usbandeliernationalmonum`)
+## Eno River State Park (`ncenoriver`)
 
-**Story** (34 words): Bandelier National Monument covers 33,677 acres in New Mexico, USA, near Los Alamos. The monument preserves the homes and territory of the Ancestral Puebloans and features deep canyons, mesas, and over 70% wilderness area.
+**Story** (40 words): Eno River State Park covers 4,319 acres of Durham and Orange Counties in North Carolina, USA. Together with an adjoining city park, it preserves over 14 miles of the Eno River. It features hiking trails, canoe launches, and historic structures.
 
-**Why it matters** (22 words): The monument protects a diverse and scenic landscape with a wide range of life zones and wildlife habitats, including the Jemez Mountains.
+**Why it matters** (29 words): Efforts to protect the area started after a reservoir was proposed in the river valley. The state approved the park in 1973 to preserve the river and surrounding lands.
 
-## Bighorn Canyon National Recreation Area (`usbighorncanyonnationalr`)
+## Gorges State Park (`ncgorges`)
 
-**Story** (42 words): Bighorn Canyon National Recreation Area spans 120,296.22 acres, straddling the border between Wyoming and Montana. Established on October 15, 1966, the area features Bighorn Lake, which extends 71 miles through Wyoming and Montana, with 55 miles lying within the national recreation area.
+**Story** (40 words): Gorges State Park is a North Carolina state park in Transylvania County, North Carolina in the United States. It is a 7,709-acre state park that stands as a second growth forest and is home to black bear and white-tailed deer.
 
-**Why it matters** (31 words): Nearly one-quarter of the Pryor Mountains Wild Horse Range lies within the Bighorn Canyon National Recreation Area. About one third of the park unit is located on the Crow Indian Reservation.
+**Why it matters** (31 words): Along with other conservation lands, it is part of a conservation corridor stretching along the NC/SC state line and provides the principal access to the Horsepasture River on adjoining public lands.
 
-## Canaveral National Seashore (`uscanaveralnationalseash`)
+## Hanging Rock State Park (`nchangingrock`)
 
-**Story** (41 words): Canaveral National Seashore is located on a barrier island between New Smyrna Beach and Titusville, Florida, in Volusia and Brevard Counties. Created on January 3, 1975, the park occupies 57,662 acres and features 24 miles of beaches, dunes, and mangrove wetlands.
+**Story** (41 words): Hanging Rock State Park is a 9,011-acre North Carolina state park located in Stokes County in the United States. Established in 1936, the park features scenic ridges, waterfalls, and Moore's Knob, which is the highest point in the Sauratown Mountain Range.
 
-**Why it matters** (29 words): The park is home to more than 1,000 plant species and 310 bird species. It also represents the longest expanse of undeveloped land along the East Coast of Florida.
+**Why it matters** (32 words): Due to its unique location, the park is home to flora more commonly found in the westernmost part of the state, as well as the rare Wehrle's salamander and nesting peregrine falcons.
 
-## Cape Hatteras National Seashore (`uscapehatterasnationalse`)
+## Lake James State Park (`nclakejames`)
 
-**Story** (42 words): Cape Hatteras National Seashore is the first national seashore, stretching over 70 miles of barrier islands from Bodie Island to Ocracoke Island in North Carolina. Congress authorized the park on August 17, 1937, and it was officially established on January 12, 1953.
+**Story** (38 words): Lake James State Park is a North Carolina state park located in Burke and McDowell counties, North Carolina in the United States near Nebo, North Carolina. Started in 1987, it covers 3,743 acres and borders 6,510-acre Lake James.
 
-**Why it matters** (28 words): The islands provide a variety of habitats and serve as a valuable wintering area for migrating waterfowl. The beaches also provide nesting grounds for shorebirds and sea turtles.
+**Why it matters** (20 words): The further conservation, preservation, and protection of the park is formally supported by the Friends of Lake James State Park.
 
-## Cape Lookout National Seashore (`uscapelookoutnationalsea`)
+## Lake Phelps State Lake (`nclakephelpsstatel`)
 
-**Story** (37 words): Cape Lookout National Seashore preserves a 56-mile long section of the Southern Outer Banks of North Carolina, United States. Three undeveloped barrier islands make up the seashore, which includes Shackleford's wild horses and the Cape Lookout Lighthouse.
+**Story** (24 words): Lake Phelps State Lake is located in North Carolina, USA. Animals recorded near the park location include the black bear and the timber rattlesnake.
 
-**Why it matters** (28 words): The seashore was designated the Carolinian-South Atlantic Biosphere Reserve on June 16, 1986. It is authorized as a national seashore and named a North Carolina Natural Heritage Area.
+**Why it matters** (17 words): The park provides a habitat for various species recorded within about 4.0 km of the park location.
 
-## Cedar Breaks National Monument (`uscedarbreaksnationalmon`)
+## Lake Waccamaw State Park (`nclakewaccamaw`)
 
-**Story** (48 words): Cedar Breaks National Monument is a natural amphitheater located in Utah, USA, near Cedar City. Established in 1933, the monument stretches across 3 miles with a depth of over 2,000 feet. It features high-altitude forests, subalpine meadows, and bristlecone pines that can be more than 1600 years old.
+**Story** (34 words): Lake Waccamaw State Park is a North Carolina state park located in Columbus County, United States, near the town of Lake Waccamaw. It covers 2,398-acre along the shores of Lake Waccamaw, a Carolina bay.
 
-**Why it matters** (32 words): The monument area forms the headwaters of Mammoth Creek, a tributary of the Sevier River. It covers the west side of the Markagunt Plateau, sharing geological connections with nearby Zion National Park.
+**Why it matters** (28 words): The U.S. Geological Survey has interpreted the Carolina Bays as relict thermokarst lakes that formed several thousands of years ago when the climate was colder, drier, and windier.
 
-## Chattahoochee River National Recreation Area (`uschattahoocheerivernati`)
+## Lumber River State Park (`nclumberriver`)
 
-**Story** (47 words): Chattahoochee River National Recreation Area preserves a series of sites between Atlanta and Lake Sidney Lanier along the Chattahoochee River in Georgia, U.S. Established on August 15, 1978, by President Jimmy Carter, the 48-mile stretch of the river affords public recreation opportunities and access to historic sites.
+**Story** (50 words): Lumber River State Park is located in North Carolina's Coastal Plain. Established in 1989, it covers 13,659 acres along a 115-mile stretch of the Lumber River. The area provides a habitat for plants and animals such as the American alligator, white-tailed deer, American black bear, beavers, and northern river otters.
 
-**Why it matters** (26 words): The Chattahoochee River is one of Georgia's premier trout streams and was designated as the Chattahoochee River Water Trail to increase access to water-based outdoor recreation.
+**Why it matters** (34 words): The park is along the Lumber River, which is the only blackwater river in North Carolina to be designated as a National Wild and Scenic River by the United States Department of the Interior.
 
-## Chickasaw National Recreation Area (`uschickasawnationalrecre`)
+## Medoc Mountain State Park (`ncmedocmountain`)
 
-**Story** (40 words): Chickasaw National Recreation Area is located in south-central Oklahoma in the foothills of the Arbuckle Mountains near Sulphur in Murray County. It covers 9,888.83 acres, with water covering 2,409 acres. The park preserves partially forested hills, springs, streams, and lakes.
+**Story** (43 words): Medoc Mountain State Park is a 3,893-acre North Carolina state park in Halifax County. It includes the 325-foot peak Medoc Mountain, which is the core of what was once a mighty range of mountains formed by volcanic action about 350 million years ago.
 
-**Why it matters** (22 words): The park preserves natural fresh and mineral springs that were originally protected to prevent developers from turning them into a private resort.
+**Why it matters** (39 words): The park sits near the fall line where the hard rocks of the foothills give way to the softer rocks of the coastal plain, and its high ridge and creek slopes are the only local areas not extensively cultivated.
 
-## Chiricahua National Monument (`uschiricahuanationalmonu`)
+## Morrow Mountain State Park (`ncmorrowmountain`)
 
-**Story** (44 words): Chiricahua National Park is located in the Chiricahua Mountains of southeastern Arizona. Originally established as Chiricahua National Monument on April 18, 1924, it preserves extensive hoodoos, balancing rocks, and the Faraway Ranch. Just over 85% of the park is protected as the Chiricahua Wilderness.
+**Story** (49 words): Morrow Mountain State Park is a state park in Stanly County, North Carolina, U.S., located within the Uwharrie Mountains. Development began in the 1930s, and the park opened to the public in the summer of 1939. It is named for James McKnight Morrow, who donated land to the State.
 
-**Why it matters** (36 words): The park preserves the remains of an immense volcanic eruption that shook the region about 27 million years ago. It protects towering rock spires and balanced rocks while featuring ecosystems of meadows, forests, and rock formations.
+**Why it matters** (24 words): The park contains the Yadkin-Pee Dee River, one of central North Carolina's largest river systems. It also preserves ancient volcanic rocks and regional history.
 
-## Colorado National Monument (`uscoloradonationalmonume`)
+## Pettigrew State Park (`ncpettigrew`)
 
-**Story** (31 words): Colorado National Monument is a National Park Service unit near Grand Junction, Colorado, covering 20,500 acres. Sheer-walled canyons cut deep into sandstone and granite-gneiss-schist rock formations in this high desert area.
+**Story** (44 words): Pettigrew State Park is a North Carolina State Park in Tyrrell and Washington counties, United States. Covering 5,951 acres around Lake Phelps and the Scuppernong River, it surrounds one of the oldest lakes in the eastern United States and features an abundance of wildlife.
 
-**Why it matters** (24 words): The park sits on a large area of high desert in Western Colorado and hosts a wide range of wildlife, including desert bighorn sheep.
+**Why it matters** (34 words): Lake Phelps is a primary wintering location for several types of waterfowl, including Canada geese and Tundra swans. The park also shelters woodland creatures commonly found along the east coast of the United States.
 
-## Craters of the Moon National Monument (`uscratersofthemoonnation`)
+## Raven Rock State Park (`ncravenrock`)
 
-**Story** (41 words): Craters of the Moon National Monument and Preserve is located in central Idaho in the USA. It features three major lava fields and about 400 square miles of sagebrush steppe grasslands. The area includes volcanic cones, lava tubes, and basaltic lava.
+**Story** (44 words): Raven Rock State Park is a North Carolina state park located in the United States along the banks of the Cape Fear River. It features an immense crystalline structure called Raven Rock that rises to 150 feet and stretches for more than a mile.
 
-**Why it matters** (32 words): The monument is part of the Snake River Plain volcanic province and the Lava Beds of Idaho. It belongs to a landscape where older lava fields support drought-resistant plants such as sagebrush.
+**Why it matters** (35 words): The underlying rocks of the area were formed more than 400 million years ago by intense heat and pressure, and the park sits along the fall line where foothills give way to the coastal plain.
 
-## Cumberland Island National Seashore (`uscumberlandislandnation`)
+## South Mountains State Park (`ncsouthmountains`)
 
-**Story** (36 words): Cumberland Island National Seashore preserves most of Cumberland Island in Camden County, Georgia, the largest of Georgia's Golden Isles. The seashore features beaches and dunes, marshes, and freshwater lakes. It includes the 9,886-acre Cumberland Island Wilderness.
+**Story** (35 words): South Mountains State Park covers 20,949 acres in North Carolina, United States, near Connellys Springs. It includes part of the South Mountains, which are the highest peaks in the foothills of the Blue Ridge Mountains.
 
-**Why it matters** (29 words): The park contains at least 23 distinct ecological communities, making it the largest and most biodiverse of Georgia's barrier islands with a dense diversity of coastal flora and fauna.
+**Why it matters** (27 words): The steep, rugged mountains encompass 100,000 acres in Burke, Cleveland and Rutherford counties. Water winding through the park to the Catawba River cuts deep into the terrain.
 
-## Delaware Water Gap National Recreation Area (`usdelawarewatergapnation`)
+## Stone Mountain State Park (`ncstonemountain`)
 
-**Story** (49 words): The Delaware Water Gap National Recreation Area is a 70,000-acre national recreation area administered by the National Park Service in northwest New Jersey and northeast Pennsylvania. It features the Delaware Water Gap, a mountain pass where the river cuts between Blue Mountain and Kittatinny Mountain, and includes numerous waterfalls.
+**Story** (46 words): Stone Mountain State Park is a 14,353-acre North Carolina state park in North Carolina, USA. Its centerpiece is Stone Mountain, a dome of exposed granite rising sharply over 600 feet above the surrounding terrain. The mountain is known for its barren sides and distinctive brown-gray color.
 
-**Why it matters** (26 words): The park includes Worthington State Forest and a section of the long-distance Appalachian Trail, and preserves historical sites from early Dutch settlement and the Minisink region.
+**Why it matters** (26 words): Because the mountain is the best example of a monadnock in massive granite in North Carolina, it was designated a National Natural Landmark in May 1974.
 
-## Devils Tower National Monument (`usdevilstowernationalmon`)
+## William B. Umstead State Park (`ncwilliambumstead`)
 
-**Story** (43 words): Devils Tower National Monument is located in northeastern Wyoming, USA, and covers an area of 1,347 acres. Established in 1906, it was the first United States national monument. The massive igneous rock formation rises above the Belle Fourche River in the Black Hills.
+**Story** (39 words): William B. Umstead State Park is a North Carolina state park in the United States. It covers 5,442 acres nestled between the expanding cities of Raleigh, Cary, and Durham. Part of the East Coast Greenway runs through the park.
 
-**Why it matters** (28 words): The monument protects a unique geological feature surrounded by sedimentary rocks and forests that serve as a habitat for various plants and animals like mule deer and pronghorn.
+**Why it matters** (35 words): The park is part of the Southeastern mixed forests ecoregion. It contains the Piedmont Beech Natural Area, which is a National Natural Landmark that protects a mixed mesophytic forest and maturing stands of beech trees.
 

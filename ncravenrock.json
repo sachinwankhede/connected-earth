@@ -1,0 +1,21 @@
+{
+ "story": "Raven Rock State Park is a North Carolina state park located in the United States along the banks of the Cape Fear River. It features an immense crystalline structure called Raven Rock that rises to 150 feet and stretches for more than a mile.",
+ "matters": "The underlying rocks of the area were formed more than 400 million years ago by intense heat and pressure, and the park sits along the fall line where foothills give way to the coastal plain.",
+ "id": "ncravenrock",
+ "name": "Raven Rock State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2331,
+  "candidatesTokenCount": 99,
+  "totalTokenCount": 2430,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2331
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T03:14:57+00:00"
+}

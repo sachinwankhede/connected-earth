@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The location 'Maine, USA' in the source text contradicts the location 'West Virginia, USA' in the provided texts."
+ ],
+ "reason": "The source text explicitly identifies the location as Maine, USA, which contradicts the information provided in the story and why it matters texts.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Trout Pond is located near Wardensville in Hardy County, West Virginia, USA, and is the state's only natural lake. It was created by a sinkhole that filled with water from mountain streams running off Long Mountain.",
+ "matters": "The small lake is situated in the Trout Pond Recreation Area of the George Washington National Forest and has long been stocked with trout.",
+ "id": "metroutpond",
+ "name": "Trout Pond",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1763,
+  "candidatesTokenCount": 81,
+  "totalTokenCount": 1844,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1763
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T03:19:16+00:00",
+ "rejected": "The location 'Maine, USA' in the source text contradicts the location 'West Virginia, USA' in the provided texts."
+}

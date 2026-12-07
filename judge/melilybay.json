@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lily Bay State Park occupies 924 acres in Maine, USA, on the shores of Moosehead Lake. Established in 1961, the state park was named for the wild lilies near its shores.",
+ "matters": "The park is located on Moosehead Lake, which is the largest lake in New England.",
+ "id": "melilybay",
+ "name": "Lily Bay State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1697,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 1743,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1697
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T03:17:25+00:00"
+}

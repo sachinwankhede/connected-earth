@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The species names whitetaileddee and americanbeaver are truncated and not standard common names."
+ ],
+ "reason": "The species names are presented in a truncated, non-standard format that is confusing for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "River Bend Township Park is located in Michigan, USA. Species such as the whitetaileddee and americanbeaver are recorded near the park location.",
+ "matters": "The species are the most often recorded in GBIF within about 1.5 km of the park location.",
+ "id": "miriverbendtownshi",
+ "name": "River Bend Township Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1714,
+  "candidatesTokenCount": 53,
+  "totalTokenCount": 1767,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1714
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T03:27:27+00:00",
+ "rejected": "The species names whitetaileddee and americanbeaver are truncated and not standard common names."
+}

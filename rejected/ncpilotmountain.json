@@ -1,0 +1,22 @@
+{
+ "story": "Pilot Mountain State Park is a North Carolina state park located in Surry and Yadkin Counties in the United States. It covers thousands of acres and includes the distinctive peak of Pilot Mountain, which was known to the Saura tribe as Jomeokee. The area features a family camping area and forests of chestnut oak, Table Mountain pine, and pitch pine trees.",
+ "matters": "The ecology of Pilot Mountain State Park is similar to the ecology of the Blue Ridge Mountains located west of Surry County. Wildlife in the park consists of animals typical to an eastern woodland environment.",
+ "id": "ncpilotmountain",
+ "name": "Pilot Mountain State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2587,
+  "candidatesTokenCount": 126,
+  "totalTokenCount": 2713,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2587
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T03:14:41+00:00",
+ "rejected": "story has 61 words (limit 60)"
+}

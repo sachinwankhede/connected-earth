@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Ludington State Park occupies 4,800 acres in Michigan, USA, between Lake Michigan and Hamlin Lake. Established in 1927, the state park features the 112-foot-high Big Sable Point Lighthouse, which dates from 1876. It is crossed by the Big Sable River.",
+ "matters": "The state park encompasses multiple ecosystems including sand dune, forest, wetlands, and marshlands. It contains the southern 2,820 acres of the Big Sable Dunes complex, while the Nordhouse Dunes Wilderness preserves the northern half.",
+ "id": "miludington",
+ "name": "Ludington State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2135,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2181,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2135
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T03:26:24+00:00"
+}

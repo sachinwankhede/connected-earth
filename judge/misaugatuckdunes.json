@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Saugatuck Dunes State Park covers 1,000 acres in Michigan, USA, on the shore of Lake Michigan between Saugatuck and Holland. It features 200-foot-high sand dunes covered with trees and grass, and 14 miles of hiking trails.",
+ "matters": "The site was once part of the estate of inventor Dorr E. Felt and includes the Felt Mansion, which was built in 1928 and is undergoing restoration.",
+ "id": "misaugatuckdunes",
+ "name": "Saugatuck Dunes State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1733,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 1779,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1733
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T03:27:43+00:00"
+}

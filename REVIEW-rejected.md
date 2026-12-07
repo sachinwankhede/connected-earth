@@ -294,6 +294,30 @@ Story: Bald Head Island State Natural Area is located in North Carolina, USA. An
 
 Why: Species such as the coyote and the whitetaileddee are found within the area.
 
+## Chowan Swamp State Natural Area (`ncchowanswamp`) - story has 66 characters (the place check needs 120 to 620)
+
+Story: Chowan Swamp State Natural Area is located in North Carolina, USA.
+
+Why: Species recorded in GBIF within the park location include the silkycornel, redmaple, and americanbeaver.
+
+## Pilot Mountain State Park (`ncpilotmountain`) - story has 61 words (limit 60)
+
+Story: Pilot Mountain State Park is a North Carolina state park located in Surry and Yadkin Counties in the United States. It covers thousands of acres and includes the distinctive peak of Pilot Mountain, which was known to the Saura tribe as Jomeokee. The area features a family camping area and forests of chestnut oak, Table Mountain pine, and pitch pine trees.
+
+Why: The ecology of Pilot Mountain State Park is similar to the ecology of the Blue Ridge Mountains located west of Surry County. Wildlife in the park consists of animals typical to an eastern woodland environment.
+
+## Yellow Mountain State Natural Area (`ncyellowmountain`) - story has 69 characters (the place check needs 120 to 620)
+
+Story: Yellow Mountain State Natural Area is located in North Carolina, USA.
+
+Why: The park's location contains recorded species occurrences in GBIF.
+
+## Beaver Lake State Park (`ndbeaverlake`) - numbers not in the research text: 1930
+
+Story: Beaver Lake State Park is a public recreation area in Logan County, North Dakota, occupying 273 acres of land on the western shore of Beaver Lake. It was dedicated in July 1932 to honor early settlers.
+
+Why: The park honors the early settlers who lived on the shores of Beaver Lake and features a stone monument memorializing work done by laborers in the 1930s.
+
 ## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`) - story has 70 words (limit 60)
 
 Story: Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in southernmost Haida Gwaii, 130 kilometres off the mainland of British Columbia, Canada. It protects an archipelago of 138 islands, with close to 90% of the land being forested. The area ranges from deep fjords to rugged mountains and is cooperatively managed by the Council of the Haida Nation and the Government of Canada.

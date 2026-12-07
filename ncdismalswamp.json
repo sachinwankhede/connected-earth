@@ -1,0 +1,21 @@
+{
+ "story": "Dismal Swamp State Park is a North Carolina state park located in Camden County, North Carolina, on the North Carolina/Virginia border. Created in 1974 and opened in 2008, it covers 14,432 acres of protected land. Blackberry and blueberry patches line the trails, attracting American black bears.",
+ "matters": "The park provides a habitat for several rare species, including white cedars that support nesting black-throated green warblers and Hessel's hairstreak butterflies.",
+ "id": "ncdismalswamp",
+ "name": "Dismal Swamp State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2808,
+  "candidatesTokenCount": 115,
+  "totalTokenCount": 2923,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2808
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T03:11:30+00:00"
+}

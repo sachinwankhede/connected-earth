@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Algonac State Park is located in Michigan, USA. Established in 1937, it covers 1,550 acres along the St. Clair River and features lake plain prairies and savannas.",
+ "matters": "The park is home to 22 species of plants, birds and butterflies classified by the state as endangered, threatened, or of special concern.",
+ "id": "mialgonac",
+ "name": "Algonac State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1870,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1915,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1870
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T03:19:32+00:00"
+}

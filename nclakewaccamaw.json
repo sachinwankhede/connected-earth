@@ -1,0 +1,21 @@
+{
+ "story": "Lake Waccamaw State Park is a North Carolina state park located in Columbus County, United States, near the town of Lake Waccamaw. It covers 2,398-acre along the shores of Lake Waccamaw, a Carolina bay.",
+ "matters": "The U.S. Geological Survey has interpreted the Carolina Bays as relict thermokarst lakes that formed several thousands of years ago when the climate was colder, drier, and windier.",
+ "id": "nclakewaccamaw",
+ "name": "Lake Waccamaw State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1354,
+  "candidatesTokenCount": 100,
+  "totalTokenCount": 1454,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1354
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T03:13:21+00:00"
+}

@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-670 accepted by the checks, 58 rejected. Nothing here is in a place file yet. Read one page at a time:
+691 accepted by the checks, 62 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to Gulf State Park
 - [REVIEW-02.md](REVIEW-02.md): Joe Wheeler State Park to De Gray State Park
@@ -33,18 +33,20 @@
 - [REVIEW-29.md](REVIEW-29.md): Harry S Truman State Park to Robertsville State Park
 - [REVIEW-30.md](REVIEW-30.md): Route 66 State Park to Lake Lincoln State Park
 - [REVIEW-31.md](REVIEW-31.md): Lake Lowndes State Park to First Peoples Buffalo Jump State Park
-- [REVIEW-32.md](REVIEW-32.md): Fish Creek State Park to Agate Fossil Beds National Monument
-- [REVIEW-33.md](REVIEW-33.md): Assateague Island National Seashore to Devils Tower National Monument
-- [REVIEW-34.md](REVIEW-34.md): Dinosaur National Monument to Lava Beds National Monument
-- [REVIEW-35.md](REVIEW-35.md): Montezuma Castle National Monument to Cocos Island National Park
-- [REVIEW-36.md](REVIEW-36.md): Corcovado National Park to El Pinacate and Gran Desierto de Altar Biosphere Reserve
-- [REVIEW-37.md](REVIEW-37.md): Plitvice Lakes National Park to Western Caucasus
-- [REVIEW-38.md](REVIEW-38.md): Wood Buffalo National Park to Pirin National Park
-- [REVIEW-39.md](REVIEW-39.md): W National Park and Arly (Burkina Faso) to Colo-i-Suva Forest Reserve
-- [REVIEW-40.md](REVIEW-40.md): Oulanka National Park to Hula Valley (Hula Nature Reserve and Agamon Hula)
-- [REVIEW-41.md](REVIEW-41.md): Gran Paradiso National Park to Müllerthal and Upper Sûre forests
-- [REVIEW-42.md](REVIEW-42.md): Lake Ohrid Region to Farasan Islands Marine Reserve
-- [REVIEW-43.md](REVIEW-43.md): Djoudj National Bird Sanctuary to Fazao-Malfakassa National Park
-- [REVIEW-44.md](REVIEW-44.md): Caroni Swamp to Pascagoula River
-- [REVIEW-45.md](REVIEW-45.md): Platte River sandhill crane migration (central Platte valley) to South Luangwa National Park
-- [REVIEW-rejected.md](REVIEW-rejected.md): 58 drafts the checks refused
+- [REVIEW-32.md](REVIEW-32.md): Fish Creek State Park to Dismal Swamp State Park
+- [REVIEW-33.md](REVIEW-33.md): Elk Knob State Park to William B. Umstead State Park
+- [REVIEW-34.md](REVIEW-34.md): Cross Ranch State Park to Chickasaw National Recreation Area
+- [REVIEW-35.md](REVIEW-35.md): Chiricahua National Monument to Gulf Islands National Seashore
+- [REVIEW-36.md](REVIEW-36.md): Hagerman Fossil Beds National Monument to Scotts Bluff National Monument
+- [REVIEW-37.md](REVIEW-37.md): Sleeping Bear Dunes National Lakeshore to Lorentz National Park
+- [REVIEW-38.md](REVIEW-38.md): Manú National Park to Tikal National Park
+- [REVIEW-39.md](REVIEW-39.md): Torres del Paine National Park to Hirkan National Park
+- [REVIEW-40.md](REVIEW-40.md): Exuma Cays Land and Sea Park to El Imposible National Park
+- [REVIEW-41.md](REVIEW-41.md): Monte Alén National Park to Iwokrama Forest
+- [REVIEW-42.md](REVIEW-42.md): Pic Macaya National Park to Nam Et-Phou Louey National Protected Area
+- [REVIEW-43.md](REVIEW-43.md): Gauja National Park to Judean Desert and Wadi Qelt
+- [REVIEW-44.md](REVIEW-44.md): Varirata National Park and the Owen Stanley foothills to The Sudd (Ramsar wetland)
+- [REVIEW-45.md](REVIEW-45.md): Central Suriname Nature Reserve to Rock Creek Park
+- [REVIEW-46.md](REVIEW-46.md): Delaware Bay and Bombay Hook to Espiritu Santo Highland Forest
+- [REVIEW-47.md](REVIEW-47.md): South Luangwa National Park to South Luangwa National Park
+- [REVIEW-rejected.md](REVIEW-rejected.md): 62 drafts the checks refused

@@ -1,0 +1,21 @@
+{
+ "story": "Fort Abraham Lincoln State Park is a North Dakota state park located 7 miles south of Mandan, United States. The park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House.",
+ "matters": "President Theodore Roosevelt signed the deed to the original fort's land over to the state as Fort Abraham Lincoln State Park in 1907.",
+ "id": "ndfortabrahamlinco",
+ "name": "Fort Abraham Lincoln State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4207,
+  "candidatesTokenCount": 90,
+  "totalTokenCount": 4297,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4207
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T03:16:48+00:00"
+}

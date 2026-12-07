@@ -1,0 +1,22 @@
+{
+ "story": "Chowan Swamp State Natural Area is located in North Carolina, USA.",
+ "matters": "Species recorded in GBIF within the park location include the silkycornel, redmaple, and americanbeaver.",
+ "id": "ncchowanswamp",
+ "name": "Chowan Swamp State Natural Area",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1440,
+  "candidatesTokenCount": 54,
+  "totalTokenCount": 1494,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1440
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T03:10:59+00:00",
+ "rejected": "story has 66 characters (the place check needs 120 to 620)"
+}

@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-295 passed, 67 flagged. Read only these; the judge flags or passes and never edits.
+314 passed, 73 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -671,4 +671,64 @@ Judge: The text incorrectly identifies non-biological environmental factors as s
 Story: Woodmont Nrma is located in Maryland, USA. Species recorded within about 1.8 km of the park location include the birdfootviolet, redmaple, fragrantsumac, arrowwood, americanaspen, falsesolomonss, northerncardin, tuftedtitmouse, easterntowhee, indigobunting, spurredceratin, whitetaileddee, foxsquirrel, redeyedvireo, carolinawren, and easternratsnak.
 
 Why: The park supports a recorded variety of species and living organisms within Maryland, USA.
+
+## Trout Pond (`metroutpond`)
+
+Problems: The location 'Maine, USA' in the source text contradicts the location 'West Virginia, USA' in the provided texts.
+
+Judge: The source text explicitly identifies the location as Maine, USA, which contradicts the information provided in the story and why it matters texts. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Trout Pond is located near Wardensville in Hardy County, West Virginia, USA, and is the state's only natural lake. It was created by a sinkhole that filled with water from mountain streams running off Long Mountain.
+
+Why: The small lake is situated in the Trout Pond Recreation Area of the George Washington National Forest and has long been stocked with trout.
+
+## Kal-Haven Trail Sesq. State Park (`mikalhaventrailses`)
+
+Problems: poison sumac
+
+Judge: Including poison sumac in a list for children is inappropriate as it is a toxic plant that causes severe skin irritation. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Kal-Haven Trail Sesq. State Park is located in Michigan, USA. It features species such as swamp milkweed, poison sumac, American hemp, spotted cranesbill, buttonwillow, and pale bridewort.
+
+Why: The park provides habitat recorded in GBIF for various species including birds and plants.
+
+## Mackinac National Park (`mimackinac`)
+
+Problems: It covered 1,044 acres
+
+Judge: The source text specifies that the national park covered 821 acres, while the fort retained 103 acres, making the 1,044 figure inaccurate for the park itself. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Mackinac National Park was a United States national park that existed from 1875 to 1895 on Mackinac Island in northern Michigan. It covered 1,044 acres and was created in response to the growing popularity of the island as a summer resort.
+
+Why: It was the second U.S. national park after Yellowstone National Park. In 1895, it was turned over to the state of Michigan and became Mackinac Island State Park.
+
+## Negwegon State Park (`minegwegon`)
+
+Problems: The text states the park covers 4,118 acres of Lake Huron, but the source states the park's 4,118 acres are on land and occupy the southern tip of Thunder Bay.
+
+Judge: The text incorrectly implies the park is underwater or consists of the lake itself, rather than being a park located on the shore of the lake. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Negwegon State Park is an undeveloped public recreation area covering 4,118 acres of Lake Huron in Michigan, USA. The state park includes lowland areas with small ridges, mature pine forest, open meadows, and a long sand beach.
+
+Why: In 2016, Negwegon State Park, Thompson's Harbor State Park, and Rockport State Park were designated as Michigan dark sky preserves.
+
+## River Bend Township Park (`miriverbendtownshi`)
+
+Problems: The species names whitetaileddee and americanbeaver are truncated and not standard common names.
+
+Judge: The species names are presented in a truncated, non-standard format that is confusing for children. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: River Bend Township Park is located in Michigan, USA. Species such as the whitetaileddee and americanbeaver are recorded near the park location.
+
+Why: The species are the most often recorded in GBIF within about 1.5 km of the park location.
+
+## Seven Lakes State Park (`misevenlakes`)
+
+Problems: create a large lake from seven small lakes
+
+Judge: The source text states that the dam was built to create one large lake (Decoup Lake) from seven small lakes, but the text implies the current park still consists of seven small lakes, which is inaccurate. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Seven Lakes State Park is a public recreation area covering 1,434 acres in Oakland County, Michigan. It features 230 acres of water in six named lakes, including Big Seven Lake.
+
+Why: The state park sits in the Flint River watershed, where a dam was built on Swartz Creek to create a large lake from seven small lakes.
 
