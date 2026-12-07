@@ -32962,20 +32962,6 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
-"macronus-gularis": {
-"at": "2026-12-07",
-"class": "Aves",
-"conf": 100,
-"family": "Timaliidae",
-"gname": "Macronus gularis (Horsfield, 1822)",
-"key": 6100835,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Passeriformes",
-"phylum": "Chordata",
-"rank": "SPECIES",
-"src": "gbif"
-},
 "macropus-agilis": {
 "at": "2026-11-04",
 "class": "Mammalia",
@@ -46429,20 +46415,6 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
-"pycnonotus-goiavier": {
-"at": "2026-12-07",
-"class": "Aves",
-"conf": 100,
-"family": "Pycnonotidae",
-"gname": "Pycnonotus goiavier (Scopoli, 1786)",
-"key": 2486144,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Passeriformes",
-"phylum": "Chordata",
-"rank": "SPECIES",
-"src": "gbif"
-},
 "pycnonotus-jocosus": {
 "at": "2026-11-04",
 "class": "Aves",
@@ -52887,20 +52859,6 @@
 "family": "Soricidae",
 "gname": "Sorex araneus Linnaeus, 1758",
 "key": 8316400,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Soricomorpha",
-"phylum": "Chordata",
-"rank": "SPECIES",
-"src": "gbif"
-},
-"sorex-trowbridgii": {
-"at": "2026-12-07",
-"class": "Mammalia",
-"conf": 100,
-"family": "Soricidae",
-"gname": "Sorex trowbridgii Baird, 1857",
-"key": 2435936,
 "kingdom": "Animalia",
 "match": "exact",
 "order": "Soricomorpha",
