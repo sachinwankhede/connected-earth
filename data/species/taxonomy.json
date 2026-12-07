@@ -307,6 +307,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"acacia-longifolia": {
+"at": "2026-12-07",
+"class": "Magnoliopsida",
+"conf": 97,
+"family": "Fabaceae",
+"gname": "Acacia longifolia (Andrews) Willd.",
+"key": 2978730,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Fabales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "acalymma-vittatum": {
 "at": "2026-11-04",
 "class": "Insecta",
@@ -1442,6 +1456,20 @@
 "kingdom": "Animalia",
 "match": "exact",
 "phylum": "Chordata",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"aglaia-elliptica": {
+"at": "2026-12-07",
+"class": "Magnoliopsida",
+"conf": 99,
+"family": "Meliaceae",
+"gname": "Aglaia elliptica (C.DC.) Blume",
+"key": 7271396,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Sapindales",
+"phylum": "Tracheophyta",
 "rank": "SPECIES",
 "src": "gbif"
 },
@@ -4169,6 +4197,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"arabis-alpina": {
+"at": "2026-12-07",
+"class": "Magnoliopsida",
+"conf": 97,
+"family": "Brassicaceae",
+"gname": "Arabis alpina L.",
+"key": 5375020,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Brassicales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "aralia-elata": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -6592,6 +6634,20 @@
 "kingdom": "Plantae",
 "match": "exact",
 "order": "Apiales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"baccaurea-ramiflora": {
+"at": "2026-12-07",
+"class": "Magnoliopsida",
+"conf": 99,
+"family": "Phyllanthaceae",
+"gname": "Baccaurea ramiflora Lour.",
+"key": 3082142,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Malpighiales",
 "phylum": "Tracheophyta",
 "rank": "SPECIES",
 "src": "gbif"
@@ -9750,6 +9806,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"canarium-hirsutum": {
+"at": "2026-12-07",
+"class": "Magnoliopsida",
+"conf": 99,
+"family": "Burseraceae",
+"gname": "Canarium hirsutum Willd.",
+"key": 5636248,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Sapindales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "canbya-aurea": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -11620,6 +11690,20 @@
 "order": "Fagales",
 "phylum": "Tracheophyta",
 "rank": "GENUS",
+"src": "gbif"
+},
+"castilleja-ambigua": {
+"at": "2026-12-07",
+"class": "Magnoliopsida",
+"conf": 97,
+"family": "Orobanchaceae",
+"gname": "Castilleja ambigua Hook. & Arn.",
+"key": 3170605,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Lamiales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
 "src": "gbif"
 },
 "castilleja-chromosa": {
@@ -14629,6 +14713,20 @@
 "match": "exact",
 "order": "Passeriformes",
 "phylum": "Chordata",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"coffea-benghalensis": {
+"at": "2026-12-07",
+"class": "Magnoliopsida",
+"conf": 97,
+"family": "Rubiaceae",
+"gname": "Coffea benghalensis B.Heyne ex Roth",
+"key": 12179811,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Gentianales",
+"phylum": "Tracheophyta",
 "rank": "SPECIES",
 "src": "gbif"
 },
@@ -19966,6 +20064,34 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"endiandra-cooperana": {
+"at": "2026-12-07",
+"class": "Magnoliopsida",
+"conf": 99,
+"family": "Lauraceae",
+"gname": "Endiandra cooperana B.Hyland",
+"key": 4178635,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Laurales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"endiandra-microneura": {
+"at": "2026-12-07",
+"class": "Magnoliopsida",
+"conf": 99,
+"family": "Lauraceae",
+"gname": "Endiandra microneura C.T.White",
+"key": 4177723,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Laurales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "enemion-biternatum": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -23275,6 +23401,20 @@
 "order": "Amphipoda",
 "phylum": "Arthropoda",
 "rank": "GENUS",
+"src": "gbif"
+},
+"garcinia-celebica": {
+"at": "2026-12-07",
+"class": "Magnoliopsida",
+"conf": 97,
+"family": "Clusiaceae",
+"gname": "Garcinia celebica L.",
+"key": 8200518,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Malpighiales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
 "src": "gbif"
 },
 "garrulus-glandarius": {
@@ -28341,6 +28481,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"knema-glauca": {
+"at": "2026-12-07",
+"class": "Magnoliopsida",
+"conf": 97,
+"family": "Myristicaceae",
+"gname": "Knema glauca (Blume) Warb.",
+"key": 7333675,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Magnoliales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "kobus-ellipsiprymnus": {
 "at": "2026-11-04",
 "class": "Mammalia",
@@ -30106,6 +30260,20 @@
 "match": "exact",
 "order": "Perciformes",
 "phylum": "Chordata",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"leucaena-leucocephala": {
+"at": "2026-12-07",
+"class": "Magnoliopsida",
+"conf": 97,
+"family": "Fabaceae",
+"gname": "Leucaena leucocephala (Lam.) de Wit",
+"key": 2970418,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Fabales",
+"phylum": "Tracheophyta",
 "rank": "SPECIES",
 "src": "gbif"
 },
@@ -33378,6 +33546,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"meconopsis-horridula": {
+"at": "2026-12-07",
+"class": "Magnoliopsida",
+"conf": 98,
+"family": "Papaveraceae",
+"gname": "Meconopsis horridula Hook.fil. & Thomson",
+"key": 8239441,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Ranunculales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "medicago-lupulina": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -34994,6 +35176,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"morinda-citrifolia": {
+"at": "2026-12-07",
+"class": "Magnoliopsida",
+"conf": 99,
+"family": "Rubiaceae",
+"gname": "Morinda citrifolia L.",
+"key": 5339879,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Gentianales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "morone-saxatilis": {
 "at": "2026-11-04",
 "conf": 100,
@@ -35169,6 +35365,20 @@
 "kingdom": "Plantae",
 "match": "exact",
 "order": "Malvales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"murraya-koenigii": {
+"at": "2026-12-07",
+"class": "Magnoliopsida",
+"conf": 99,
+"family": "Rutaceae",
+"gname": "Murraya koenigii (L.) Spreng.",
+"key": 5421333,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Sapindales",
 "phylum": "Tracheophyta",
 "rank": "SPECIES",
 "src": "gbif"
@@ -41691,6 +41901,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"phragmites-australis": {
+"at": "2026-12-07",
+"class": "Liliopsida",
+"conf": 97,
+"family": "Poaceae",
+"gname": "Phragmites australis (Cav.) Trin. ex Steud.",
+"key": 5290149,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Poales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "phrynosoma-platyrhinos": {
 "at": "2026-11-04",
 "class": "Squamata",
@@ -44447,6 +44671,20 @@
 "order": "Ericales",
 "phylum": "Tracheophyta",
 "rank": "GENUS",
+"src": "gbif"
+},
+"primula-wollastonii": {
+"at": "2026-12-07",
+"class": "Magnoliopsida",
+"conf": 99,
+"family": "Primulaceae",
+"gname": "Primula wollastonii Balf.fil.",
+"key": 5640955,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Ericales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
 "src": "gbif"
 },
 "pringlea-antiscorbutica": {
@@ -48984,6 +49222,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"ryparosa-kurrangii": {
+"at": "2026-12-07",
+"class": "Magnoliopsida",
+"conf": 99,
+"family": "Achariaceae",
+"gname": "Ryparosa kurrangii B.L.Webber",
+"key": 3880375,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Malpighiales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "sabal-minor": {
 "at": "2026-11-04",
 "class": "Liliopsida",
@@ -52962,6 +53214,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"sporobolus-foliosus": {
+"at": "2026-12-07",
+"class": "Liliopsida",
+"conf": 99,
+"family": "Poaceae",
+"gname": "Sporobolus foliosus (Trin.) P.M.Peterson & Saarela",
+"key": 9382743,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Poales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "sporobolus-pyramidalis": {
 "at": "2026-11-04",
 "class": "Liliopsida",
@@ -53493,6 +53759,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"struthiopteris-spicant": {
+"at": "2026-12-07",
+"class": "Polypodiopsida",
+"conf": 99,
+"family": "Blechnaceae",
+"gname": "Struthiopteris spicant (L.) Weiss",
+"key": 5275365,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Polypodiales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "strymon-melinus": {
 "at": "2026-11-04",
 "class": "Insecta",
@@ -53644,6 +53924,20 @@
 "match": "exact",
 "order": "Suliformes",
 "phylum": "Chordata",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"sumbaviopsis-albicans": {
+"at": "2026-12-07",
+"class": "Magnoliopsida",
+"conf": 99,
+"family": "Euphorbiaceae",
+"gname": "Sumbaviopsis albicans (Blume) J.J.Sm.",
+"key": 3055880,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Malpighiales",
+"phylum": "Tracheophyta",
 "rank": "SPECIES",
 "src": "gbif"
 },
@@ -54123,6 +54417,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"syzygium-glenum": {
+"at": "2026-12-07",
+"class": "Magnoliopsida",
+"conf": 99,
+"family": "Myrtaceae",
+"gname": "Syzygium glenum Craven",
+"key": 3182146,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Myrtales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "syzygium-malaccense": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -54133,6 +54441,20 @@
 "kingdom": "Plantae",
 "match": "exact",
 "order": "Myrtales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"tabernaemontana-divaricata": {
+"at": "2026-12-07",
+"class": "Magnoliopsida",
+"conf": 97,
+"family": "Apocynaceae",
+"gname": "Tabernaemontana divaricata (L.) R.Br. ex Roem. & Schult.",
+"key": 3169625,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Gentianales",
 "phylum": "Tracheophyta",
 "rank": "SPECIES",
 "src": "gbif"
@@ -58837,6 +59159,20 @@
 "family": "Lamiaceae",
 "gname": "Vitex rotundifolia L.f.",
 "key": 2925558,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Lamiales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"vitex-trifolia": {
+"at": "2026-12-07",
+"class": "Magnoliopsida",
+"conf": 99,
+"family": "Lamiaceae",
+"gname": "Vitex trifolia L.",
+"key": 2925561,
 "kingdom": "Plantae",
 "match": "exact",
 "order": "Lamiales",

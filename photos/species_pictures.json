@@ -231,6 +231,16 @@
 "u": "f/f3/Acacia_ligulata_flowers_and_leaves.jpg/330px-Acacia_ligulata_flowers_and_leaves.jpg",
 "wiki": "Acacia ligulata"
 },
+"acacia-longifolia": {
+"a": "josh jackson",
+"f": "605232f749d5.webp",
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Acacia-longifolia-branch.jpg",
+"page": "Acacia_longifolia",
+"u": "6/60/Acacia-longifolia-branch.jpg/330px-Acacia-longifolia-branch.jpg",
+"wiki": "Acacia longifolia"
+},
 "acalymma-vittatum": {
 "a": "Scott Bauer, USDA Agricultural Research Service",
 "f": "8f3414a036dd.webp",
@@ -1120,6 +1130,16 @@
 "page": "Agkistrodon_piscivorus",
 "u": "f/fe/Agkistrodon_piscivorus_piscivorus_CDC.png/330px-Agkistrodon_piscivorus_piscivorus_CDC.png",
 "wiki": "Agkistrodon piscivorus"
+},
+"aglaia-elliptica": {
+"a": "filibot.web",
+"f": "592791cad939.webp",
+"l": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Aglaia_elliptica_%28A_robinsonii%2C_ST%29_A44689_%287989678952%29.jpg",
+"page": "Aglaia_elliptica",
+"u": "1/1d/Aglaia_elliptica_%28A_robinsonii%2C_ST%29_A44689_%287989678952%29.jpg/330px-Aglaia_elliptica_%28A_robinsonii%2C_ST%29_A44689_%287989678952%29.jpg",
+"wiki": "Aglaia elliptica"
 },
 "aglais-io": {
 "a": "Charles J. Sharp",
@@ -3133,6 +3153,18 @@
 "u": "4/47/Scarlet_macaw_%28Ara_macao_cyanopterus%29_Copan.jpg/330px-Scarlet_macaw_%28Ara_macao_cyanopterus%29_Copan.jpg",
 "wiki": "Scarlet macaw"
 },
+"arabis-alpina": {
+"a": "Donald Davesne",
+"f": "70a8a3f24d04.webp",
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"p": "https://www.inaturalist.org/photos/153030474",
+"page": "Arabis_alpina",
+"s": "iNaturalist",
+"src": "inaturalist",
+"u": "inaturalist/153030474",
+"wiki": "Arabis alpina"
+},
 "aralia-elata": {
 "a": "‘Uncle Carl’ (カールおじさん).",
 "f": "2ac1600073f2.webp",
@@ -4926,6 +4958,16 @@
 "page": "Baccaurea",
 "u": "8/8d/Kepundung.JPG/330px-Kepundung.JPG",
 "wiki": "Baccaurea"
+},
+"baccaurea-ramiflora": {
+"a": "Phuong Tran",
+"f": "c3436cbceed7.webp",
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Baccaurea_ramiflora%2C_Burmese_Grape.jpg",
+"page": "Baccaurea_ramiflora",
+"u": "f/f4/Baccaurea_ramiflora%2C_Burmese_Grape.jpg/330px-Baccaurea_ramiflora%2C_Burmese_Grape.jpg",
+"wiki": "Baccaurea ramiflora"
 },
 "baccharis-glutinosa": {
 "a": "Gordon Leppig & Andrea J. Pickart",
@@ -7352,6 +7394,16 @@
 "u": "a/a3/Cactus_Wren_Sandia_Mountains.jpg/330px-Cactus_Wren_Sandia_Mountains.jpg",
 "wiki": "Campylorhynchus brunneicapillus"
 },
+"canarium-hirsutum": {
+"a": "R.Rahasia",
+"f": "7dee99e4189c.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Canarium_hirsutum.JPG",
+"page": "Canarium_hirsutum",
+"u": "3/3c/Canarium_hirsutum.JPG/330px-Canarium_hirsutum.JPG",
+"wiki": "Canarium hirsutum"
+},
 "canbya-aurea": {
 "a": "Janel Johnson",
 "f": "d710036e43db.webp",
@@ -8650,6 +8702,16 @@
 "page": "Castanopsis",
 "u": "7/73/Castanopsis_sieboldii2.jpg/330px-Castanopsis_sieboldii2.jpg",
 "wiki": "Castanopsis"
+},
+"castilleja-ambigua": {
+"a": "Eric Hunt",
+"f": "6b7b1abe8069.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Castilleja_ambigua.jpg",
+"page": "Castilleja_ambigua",
+"u": "8/81/Castilleja_ambigua.jpg/330px-Castilleja_ambigua.jpg",
+"wiki": "Castilleja ambigua"
 },
 "castilleja-chromosa": {
 "a": "Jim Morefield from Nevada, USA",
@@ -10876,6 +10938,16 @@
 "page": "Bananaquit",
 "u": "b/b5/Bananaquits.jpg/330px-Bananaquits.jpg",
 "wiki": "Bananaquit"
+},
+"coffea-benghalensis": {
+"a": "Rohit Naniwadekar",
+"f": "c57fc6d6a9e5.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Coffea_benghalensis_P1140577_02.jpg",
+"page": "Coffea_benghalensis",
+"u": "9/91/Coffea_benghalensis_P1140577_02.jpg/330px-Coffea_benghalensis_P1140577_02.jpg",
+"wiki": "Coffea benghalensis"
 },
 "colaptes-auratus": {
 "a": "Rhododendrites",
@@ -14834,6 +14906,26 @@
 "u": "7/73/Encelia_virginensis_9.jpg/330px-Encelia_virginensis_9.jpg",
 "wiki": "Encelia virginensis"
 },
+"endiandra-cooperana": {
+"a": "Centre for National Biodiversity Research",
+"f": "a0baad8e751d.webp",
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Endiandra_cooperana_botanical_illustration.jpg",
+"page": "Endiandra_cooperana",
+"u": "7/72/Endiandra_cooperana_botanical_illustration.jpg/330px-Endiandra_cooperana_botanical_illustration.jpg",
+"wiki": "Endiandra cooperana"
+},
+"endiandra-microneura": {
+"a": "Centre for National Biodiversity Research",
+"f": "2a3db8b8f4b8.webp",
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Endiandra_microneura_botanical_sketch.jpg",
+"page": "Endiandra_microneura",
+"u": "4/49/Endiandra_microneura_botanical_sketch.jpg/330px-Endiandra_microneura_botanical_sketch.jpg",
+"wiki": "Endiandra microneura"
+},
 "enemion-biternatum": {
 "a": "Eric Hunt",
 "f": "d404c461530f.webp",
@@ -17247,6 +17339,17 @@
 "page": "Garberia",
 "u": "3/30/Garberia_heterophylla_-_Flamingo_Villas_-_November_2025.jpg/330px-Garberia_heterophylla_-_Flamingo_Villas_-_November_2025.jpg",
 "wiki": "Garberia heterophylla"
+},
+"garcinia-celebica": {
+"a": "Descourtilz, J. Theodore.; Descourtilz, M. E.; Pichard.",
+"f": "8789579c3e78.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Flore_m%C3%A9dicale_des_Antilles%2C_ou%2C_Trait%C3%A9_des_plantes_usuelles_%288261826542%29.jpg",
+"page": "Garcinia_celebica",
+"src": "wikidata-p18",
+"u": "4/43/Flore_m%C3%A9dicale_des_Antilles%2C_ou%2C_Trait%C3%A9_des_plantes_usuelles_%288261826542%29.jpg/330px-Flore_m%C3%A9dicale_des_Antilles%2C_ou%2C_Trait%C3%A9_des_plantes_usuelles_%288261826542%29.jpg",
+"wiki": "Garcinia celebica"
 },
 "garrulus-glandarius": {
 "a": "Luc Viatour",
@@ -21020,6 +21123,16 @@
 "u": "6/6c/Kerodon_rupestris.jpg/330px-Kerodon_rupestris.jpg",
 "wiki": "Kerodon rupestris"
 },
+"knema-glauca": {
+"a": "Arckenhausen.; Blume, Karl Ludwig; Henry, Aimé; Henry, AimeÌ; Payen.; Sulpke, C. G.",
+"f": "94fb38114a2c.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Rumphia%2C_sive%2C_Commentationes_botanic%C3%A6%C2%A6_imprimis_de_plantis_Indi%C3%A6%C2%A6_Orientalis_%288329512701%29.jpg",
+"page": "Knema",
+"u": "f/fe/Rumphia%2C_sive%2C_Commentationes_botanic%C3%A6%C2%A6_imprimis_de_plantis_Indi%C3%A6%C2%A6_Orientalis_%288329512701%29.jpg/330px-Rumphia%2C_sive%2C_Commentationes_botanic%C3%A6%C2%A6_imprimis_de_plantis_Indi%C3%A6%C2%A6_Orientalis_%288329512701%29.jpg",
+"wiki": "Knema glauca"
+},
 "kobus-ellipsiprymnus": {
 "a": "Giles Laurent",
 "f": "e208abc7bba0.webp",
@@ -22315,6 +22428,16 @@
 "page": "Lethrinus_nebulosus",
 "u": "d/d7/Lethrinus_nebulosus_287497294_%28cropped%29.jpg/330px-Lethrinus_nebulosus_287497294_%28cropped%29.jpg",
 "wiki": "Spangled emperor"
+},
+"leucaena-leucocephala": {
+"a": "O Tupinólogo",
+"f": "ad2f761ff7ff.webp",
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Leucena_%28Leucaena_leucocephala%29_em_Bag%C3%A9%2C_RS%2C_Brasil_-_55223237062.jpg",
+"page": "Leucaena_leucocephala",
+"u": "9/90/Leucena_%28Leucaena_leucocephala%29_em_Bag%C3%A9%2C_RS%2C_Brasil_-_55223237062.jpg/330px-Leucena_%28Leucaena_leucocephala%29_em_Bag%C3%A9%2C_RS%2C_Brasil_-_55223237062.jpg",
+"wiki": "Leucaena leucocephala"
 },
 "leucanthemum-vulgare": {
 "a": "Photo by and (c)2008 Derek Ramsey (Ram-Man).  Co-attribution must be given to the Chanticleer Garden.",
@@ -24774,6 +24897,16 @@
 "u": "4/42/Central_American_red_brocket_deer_%28male%29_5.jpg/330px-Central_American_red_brocket_deer_%28male%29_5.jpg",
 "wiki": "Central American red brocket"
 },
+"meconopsis-horridula": {
+"a": "Missbge",
+"f": "52774cde38a7.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Meconopsis_horridula.JPG",
+"page": "Meconopsis_horridula",
+"u": "9/9e/Meconopsis_horridula.JPG/330px-Meconopsis_horridula.JPG",
+"wiki": "Meconopsis horridula"
+},
 "medeola": {
 "a": "Jomegat",
 "f": "d92618628532.webp",
@@ -25952,6 +26085,16 @@
 "u": "c/c2/Starr_031108-0155_Morella_cerifera.jpg/330px-Starr_031108-0155_Morella_cerifera.jpg",
 "wiki": "Morella cerifera"
 },
+"morinda-citrifolia": {
+"a": "Wilfredo Rodríguez (Wilfredor)",
+"f": "ca1aae59bb94.webp",
+"l": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"p": "https://commons.wikimedia.org/wiki/File:Noni_fruit_%28Morinda_citrifolia%29.jpg",
+"page": "Morinda_citrifolia",
+"u": "a/ac/Noni_fruit_%28Morinda_citrifolia%29.jpg/330px-Noni_fruit_%28Morinda_citrifolia%29.jpg",
+"wiki": "Morinda citrifolia"
+},
 "morone-saxatilis": {
 "a": "D Ross Robertson",
 "f": "7d78d8e2fec7.webp",
@@ -26091,6 +26234,16 @@
 "page": "Muntingia",
 "u": "c/c1/Singapur_cherry_%28Muntingia_calabura%29_in_Hyderabad%2C_AP_W_IMG_9597.jpg/330px-Singapur_cherry_%28Muntingia_calabura%29_in_Hyderabad%2C_AP_W_IMG_9597.jpg",
 "wiki": "Muntingia calabura"
+},
+"murraya-koenigii": {
+"a": "Rantingsteve at English Wikipedia",
+"f": "ea8fa47e5b7a.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Curry_Trees.jpg",
+"page": "Curry_tree",
+"u": "a/ad/Curry_Trees.jpg/330px-Curry_Trees.jpg",
+"wiki": "Murraya koenigii"
 },
 "mus-musculoides": {
 "a": "AleXXw",
@@ -30877,6 +31030,16 @@
 "u": "5/5d/Common_Reed_%28Phragmites_australis%29_%288131458951%29.jpg/330px-Common_Reed_%28Phragmites_australis%29_%288131458951%29.jpg",
 "wiki": "Phragmites"
 },
+"phragmites-australis": {
+"a": "W.carter",
+"f": "d19ea71b0d74.webp",
+"l": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"p": "https://commons.wikimedia.org/wiki/File:Reed_panicle_at_Brodalen_1.jpg",
+"page": "Phragmites_australis",
+"u": "c/cc/Reed_panicle_at_Brodalen_1.jpg/330px-Reed_panicle_at_Brodalen_1.jpg",
+"wiki": "Phragmites australis"
+},
 "phrynosoma-platyrhinos": {
 "a": "Churnice",
 "f": "da49bc26fe8e.webp",
@@ -32910,6 +33073,16 @@
 "page": "Primula",
 "u": "a/ad/Prole%C4%87no_cve%C4%87e_3.JPG/330px-Prole%C4%87no_cve%C4%87e_3.JPG",
 "wiki": "Primula"
+},
+"primula-wollastonii": {
+"a": "Woudloper",
+"f": "86b6ab6a082f.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Whf_blue_17.jpg",
+"page": "Primula_wollastonii",
+"u": "a/a3/Whf_blue_17.jpg/330px-Whf_blue_17.jpg",
+"wiki": "Primula wollastonii"
 },
 "prionailurus-bengalensis": {
 "a": "Abujoy",
@@ -36221,6 +36394,16 @@
 "u": "d/dd/Rutilus_rutilus_by_Algirdas_cropped.jpg/330px-Rutilus_rutilus_by_Algirdas_cropped.jpg",
 "wiki": "Common roach"
 },
+"ryparosa-kurrangii": {
+"a": "Christopher Mitchell",
+"f": "daa74e80ed9c.webp",
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Ryparosa_kurrangii_306668560.jpg",
+"page": "Ryparosa_kurrangii",
+"u": "c/c4/Ryparosa_kurrangii_306668560.jpg/330px-Ryparosa_kurrangii_306668560.jpg",
+"wiki": "Ryparosa kurrangii"
+},
 "sabal-minor": {
 "a": "Famartin",
 "f": "634b0f8c7c28.webp",
@@ -39174,6 +39357,16 @@
 "u": "inaturalist/216354754",
 "wiki": "Sporobolus alterniflorus"
 },
+"sporobolus-foliosus": {
+"a": "Pacific Southwest Region U.S. Fish and Wildlife Service",
+"f": "07a5624703e5.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Spartina_foliosa.jpg",
+"page": "Sporobolus_foliosus",
+"u": "1/11/Spartina_foliosa.jpg/330px-Spartina_foliosa.jpg",
+"wiki": "Sporobolus foliosus"
+},
 "sporobolus-pyramidalis": {
 "a": "Harry Rose from South West Rocks, Australia",
 "f": "40dd08b3d409.webp",
@@ -39574,6 +39767,16 @@
 "u": "6/6b/Strophostyles_helvola_-_Amberique_Bean.jpg/330px-Strophostyles_helvola_-_Amberique_Bean.jpg",
 "wiki": "Strophostyles helvola"
 },
+"struthiopteris-spicant": {
+"a": "Hans Hillewaert",
+"f": "c743bc5f136c.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Blechnum_spicant_%28fertile_and_sterile_fronts%29.jpg",
+"page": "Struthiopteris_spicant",
+"u": "1/1e/Blechnum_spicant_%28fertile_and_sterile_fronts%29.jpg/330px-Blechnum_spicant_%28fertile_and_sterile_fronts%29.jpg",
+"wiki": "Struthiopteris spicant"
+},
 "strymon-melinus": {
 "a": "TheMilkMan13",
 "f": "7528653a32a2.webp",
@@ -39673,6 +39876,16 @@
 "page": "Red-footed_booby",
 "u": "4/45/Sula_sula_by_Gregg_Yan_01.jpg/330px-Sula_sula_by_Gregg_Yan_01.jpg",
 "wiki": "Red-footed booby"
+},
+"sumbaviopsis-albicans": {
+"a": "Raffi Kojian",
+"f": "84be9c7929d1.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Gardenology.org-IMG_8248_qsbg11mar.jpg",
+"page": "Sumbaviopsis",
+"u": "c/c0/Gardenology.org-IMG_8248_qsbg11mar.jpg/330px-Gardenology.org-IMG_8248_qsbg11mar.jpg",
+"wiki": "Sumbaviopsis albicans"
 },
 "suncus-etruscus": {
 "a": "Trebol-a",
@@ -40028,6 +40241,16 @@
 "u": "openverse/da8d40f2-166c-42fc-a1ec-683f6a3ec423",
 "wiki": "Syzygium cumini"
 },
+"syzygium-glenum": {
+"a": "Poyt448, Peter Woodard",
+"f": "a29d725ede61.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Syzygium_glenum_raintrees.jpg",
+"page": "Syzygium_glenum",
+"u": "a/a6/Syzygium_glenum_raintrees.jpg/330px-Syzygium_glenum_raintrees.jpg",
+"wiki": "Syzygium glenum"
+},
 "syzygium-malaccense": {
 "a": "Crisco 1492",
 "f": "afb889f0cd12.webp",
@@ -40037,6 +40260,16 @@
 "page": "Syzygium_malaccense",
 "u": "9/9e/Syzygium_malaccense%2C_Mangunharjo_Orchard%2C_Dlingo%2C_Yogyakarta.jpg/330px-Syzygium_malaccense%2C_Mangunharjo_Orchard%2C_Dlingo%2C_Yogyakarta.jpg",
 "wiki": "Syzygium malaccense"
+},
+"tabernaemontana-divaricata": {
+"a": "SKsiddhartthan",
+"f": "6bd80708197d.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Crape_Jasmine.jpg",
+"page": "Tabernaemontana_divaricata",
+"u": "d/da/Crape_Jasmine.jpg/330px-Crape_Jasmine.jpg",
+"wiki": "Tabernaemontana divaricata"
 },
 "tachyoryctes-macrocephalus": {
 "a": "JanWiki2020",
@@ -43433,6 +43666,16 @@
 "page": "Vitex_rotundifolia",
 "u": "d/dc/Vitex_trifolia_subsp._litoralis_03.jpg/330px-Vitex_trifolia_subsp._litoralis_03.jpg",
 "wiki": "Vitex rotundifolia"
+},
+"vitex-trifolia": {
+"a": "Vinayaraj",
+"f": "856ca4eee05d.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Vitex_trifolia_at_Kavvaayi_%286%29.jpg",
+"page": "Vitex_trifolia",
+"u": "a/a6/Vitex_trifolia_at_Kavvaayi_%286%29.jpg/330px-Vitex_trifolia_at_Kavvaayi_%286%29.jpg",
+"wiki": "Vitex trifolia"
 },
 "vitis-acerifolia": {
 "a": "Catherine C. Galley",
