@@ -67,6 +67,10 @@
   "c": "LC",
   "q": "Q978642"
  },
+ "acacia-longifolia": {
+  "c": "LC",
+  "q": "Q2701053"
+ },
  "acanthodactylus-boskianus": {
   "c": "LC",
   "q": "Q2822535"
@@ -246,6 +250,10 @@
  "agkistrodon-piscivorus": {
   "c": "LC",
   "q": "Q905354"
+ },
+ "aglaia-elliptica": {
+  "c": "LC",
+  "q": "Q4692773"
  },
  "agrostis-stolonifera": {
   "c": "LC",
@@ -875,6 +883,10 @@
   "c": "LC",
   "q": "Q551995"
  },
+ "baccaurea-ramiflora": {
+  "c": "LC",
+  "q": "Q2993711"
+ },
  "baccharis-halimifolia": {
   "c": "LC",
   "q": "Q948018"
@@ -1426,6 +1438,10 @@
  "campylorhynchus-brunneicapillus": {
   "c": "LC",
   "q": "Q969006"
+ },
+ "canarium-hirsutum": {
+  "c": "LC",
+  "q": "Q15541007"
  },
  "candoia-bibroni": {
   "c": "LC",
@@ -2074,6 +2090,10 @@
  "coereba-flaveola": {
   "c": "LC",
   "q": "Q228125"
+ },
+ "coffea-benghalensis": {
+  "c": "LC",
+  "q": "Q12650710"
  },
  "colaptes-auratus": {
   "c": "LC",
@@ -6115,6 +6135,10 @@
   "c": "LC",
   "q": "Q26755"
  },
+ "phragmites-australis": {
+  "c": "LC",
+  "q": "Q28557"
+ },
  "phrynosoma-platyrhinos": {
   "c": "LC",
   "q": "Q3381754"
@@ -8130,6 +8154,10 @@
  "syzygium-malaccense": {
   "c": "LC",
   "q": "Q31936"
+ },
+ "tabernaemontana-divaricata": {
+  "c": "LC",
+  "q": "Q45150"
  },
  "tachyoryctes-macrocephalus": {
   "c": "EN",

@@ -1,4 +1,340 @@
 {
+ "Aglaia odoratissima": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: item has no usable P18; gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Aglaia odoratissima is a species of plant in the family Meliaceae.",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Aglaia odoratissima Blume",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Anthoxanthum nivale": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Anthoxanthum nivale K.Schum.",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Astragalus vogelii": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: item has no usable P18; gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: no taxon of that name",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Podlechiella is a genus of flowering plants in the pea family, Fabaceae.",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Astragalus vogelii (Webb) Bornm.",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Baccaurea javanica": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Baccaurea javanica (Blume) Müll.Arg.",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Boeberastrum anthemidifolium": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Boeberastrum anthemidifolium (Benth.) Rydb.",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Carex gracilenta": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Carex gracilenta Boott ex Boeckeler",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Carex nakaoana": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: item has no usable P18; gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Carex nakaoana is a perennial sedge of the Cyperaceae family that is native to N",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Carex nakaoana T.Koyama",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Clinopodium simense": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Clinopodium simense (Benth.) Kuntze",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Crossopetalum uragoga": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "summary",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "inaturalist (CC BY 4.0, Neptalí Ramírez Marcial)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Crossopetalum uragoga (Jacq.) Kuntze",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Geranium arabicum": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Geranium arabicum Forssk.",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Guarea glabra": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Guarea glabra Vahl",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Guettarda platypoda": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "summary",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "inaturalist (CC BY-SA 4.0, vitordematos12)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Guettarda platypoda DC.",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
  "Iberian wolf": {
   "attempts": 1,
   "hold_until": "2027-02-23",
@@ -27,6 +363,258 @@
   },
   "tried": "2026-11-25"
  },
+ "Kniphofia foliosa": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "summary",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "inaturalist (CC BY 4.0, Rafael Medina)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Kniphofia foliosa Hochst.",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Koeleria spicata": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "summary",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "inaturalist (CC BY 4.0, Jim Morefield)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Koeleria spicata (L.) Barberá, Quintanar, Soreng & P.M.Peterson",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Ophioglossum crotalophoroides": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "summary",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "openverse (CC BY 2.0, sonnia hill)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Ophioglossum crotalophoroides Walter",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Palicourea pubescens": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "summary",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "inaturalist (CC BY 4.0, Neptalí Ramírez Marcial)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Palicourea pubescens (Sw.) Borhidi",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Paullinia cururu": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Paullinia cururu L.",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Poa macrocalyx": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Poa macrocalyx Trautv. & C.A.Mey.",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Primula concinna": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Primula concinna G.Watt",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Psychotria horizontalis": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Psychotria horizontalis Sw.",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Silene abyssinica": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Silene abyssinica (Hochst.) H.Neumayer",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
  "Sporobolus robustus": {
   "attempts": 1,
   "hold_until": "2027-01-06",
@@ -50,6 +638,34 @@
    },
    "taxonomy": {
     "detail": "exact Sporobolus robustus Kunth",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "Syzygium monospermum": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: refused (any licence with no author); commons: file Syzygium monospermum ALA3.jpg: licence '', type 'image/jpeg', link https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Syzygium_monospermum_ALA3.jpg/330px-Syzygium_monospermum_ALA3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail; gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Syzygium monospermum, known commonly as the Daintree satinash, is a species of f",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Syzygium monospermum Craven",
     "result": "found"
    }
   },
