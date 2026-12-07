@@ -71,6 +71,10 @@
   "c": "LC",
   "q": "Q2701053"
  },
+ "acacia-tetragonophylla": {
+  "c": "LC",
+  "q": "Q311703"
+ },
  "acanthodactylus-boskianus": {
   "c": "LC",
   "q": "Q2822535"
@@ -543,6 +547,10 @@
   "c": "LC",
   "q": "Q191683"
  },
+ "antidesma-montanum": {
+  "c": "LC",
+  "q": "Q11044855"
+ },
  "antidorcas-marsupialis": {
   "c": "LC",
   "q": "Q213084"
@@ -794,6 +802,10 @@
  "astragalus-crassicarpus": {
   "c": "LC",
   "q": "Q289308"
+ },
+ "astragalus-lentiginosus": {
+  "c": "LC",
+  "q": "Q2868518"
  },
  "astragalus-miser": {
   "c": "LC",
@@ -1214,6 +1226,10 @@
  "branta-sandvicensis": {
   "c": "NT",
   "q": "Q687695"
+ },
+ "brassica-elongata": {
+  "c": "LC",
+  "q": "Q162271"
  },
  "brevoortia-patronus": {
   "c": "LC",
@@ -2611,6 +2627,10 @@
   "c": "LC",
   "q": "Q5256765"
  },
+ "dendrosenecio-keniensis": {
+  "c": "LC",
+  "q": "Q2011905"
+ },
  "dendrosenecio-keniodendron": {
   "c": "LC",
   "q": "Q1957585"
@@ -2955,6 +2975,10 @@
   "c": "LC",
   "q": "Q2384131"
  },
+ "entada-africana": {
+  "c": "LC",
+  "q": "Q15472828"
+ },
  "eolophus-roseicapilla": {
   "c": "LC",
   "q": "Q1253755"
@@ -3238,6 +3262,10 @@
  "frangula-alnus": {
   "c": "LC",
   "q": "Q146136"
+ },
+ "frangula-californica": {
+  "c": "LC",
+  "q": "Q15539781"
  },
  "frangula-caroliniana": {
   "c": "LC",
@@ -3694,6 +3722,10 @@
  "heterohyrax-brucei": {
   "c": "LC",
   "q": "Q186942"
+ },
+ "heteromeles-arbutifolia": {
+  "c": "LC",
+  "q": "Q21546397"
  },
  "heteromys-desmarestianus": {
   "c": "LC",
@@ -6903,6 +6935,10 @@
   "c": "LC",
   "q": "Q509455"
  },
+ "pycnonotus-goiavier": {
+  "c": "LC",
+  "q": "Q221486"
+ },
  "pycnonotus-jocosus": {
   "c": "LC",
   "q": "Q501063"
@@ -7030,6 +7066,10 @@
  "quercus-georgiana": {
   "c": "EN",
   "q": "Q3815753"
+ },
+ "quercus-glauca": {
+  "c": "LC",
+  "q": "Q714124"
  },
  "quercus-grisea": {
   "c": "LC",
@@ -7898,6 +7938,10 @@
  "sorex-araneus": {
   "c": "LC",
   "q": "Q591450"
+ },
+ "sorex-trowbridgii": {
+  "c": "LC",
+  "q": "Q1767462"
  },
  "sousa-plumbea": {
   "c": "EN",
