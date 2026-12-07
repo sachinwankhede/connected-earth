@@ -26,5 +26,33 @@
    }
   },
   "tried": "2026-11-25"
+ },
+ "Sporobolus robustus": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Sporobolus robustus Kunth",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
  }
 }
