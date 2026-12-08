@@ -10,7 +10,7 @@ def kind(name):
     """'refuge', 'forest' or 'park' when a unit's name says so, else None. The outline jobs drop these words when they compare names, so a Forest and a Refuge of one name would look alike
     (#1004: an Arapaho National Forest outline stood for the Arapaho National Wildlife Refuge, a Sequoia National Forest one for the National Park)."""
     n = (name or '').lower()
-    return 'refuge' if 'refuge' in n or 'nwr' in n else 'forest' if 'forest' in n else 'park' if 'park' in n else None
+    return 'refuge' if 'refuge' in n or 'nwr' in n else 'park' if 'national park' in n else 'forest' if 'forest' in n else 'park' if 'park' in n else None   # "National Park" first: in Nyungwe Forest National Park and Petrified Forest National Park the forest is part of the name (8 Dec)
 
 NOT_A_PARK = {'trail', 'rail', 'wma', 'management', 'other', 'byway', 'corridor'}   # words of a unit that is not the park itself (#977: a Rail Trail for a National Seashore, a Wildlife Management Area for a State Park, PAD-US "Other")
 

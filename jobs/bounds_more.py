@@ -74,23 +74,49 @@ def osm_page(x):
     """Where the matched OpenStreetMap object can be looked at (a reference on the record, never fetched)."""
     t = (x.get('osm_type') or '')[:1].upper()
     return 'https://nominatim.openstreetmap.org/ui/details.html?osmtype=%s&osmid=%s' % (t, x['osm_id']) if t and x.get('osm_id') else None
+TYPE_WORDS = {'national', 'state', 'park', 'parks', 'forest', 'reserve', 'biosphere', 'marine', 'wildlife', 'nature', 'sanctuary', 'archipelago', 'atoll', 'island', 'islands', 'the', 'of', 'and', 'del', 'de', 'la'}
+def short_name(name):
+    """The name without its kind words and anything in brackets ("Nyungwe Forest National Park" -> "Nyungwe"): OpenStreetMap names a park its own way, and its search wants every word to match."""
+    words = re.findall(r"[^\s,():]+", re.sub(r'\([^)]*\)', ' ', name))
+    return ' '.join(w for w in words if w.lower() not in TYPE_WORDS)
+def osm_queries(e):
+    """[(query, near_only)]: the full name and country first; then the short name with the country; then the short name alone, only inside a box of about 1.5 degrees around the place's point (8 Dec: 19 of 27 misses had 0 results for the full name)."""
+    country = geoids.country_name(e.get('country') or ''); qs = [(e['name'] + ', ' + country, False)]; sh = short_name(e['name'])
+    if sh and sh.lower() != e['name'].lower(): qs += [(sh + ', ' + country, False), (sh, True)]
+    return qs
+def box(rings):
+    xs = [x for r in rings for x, y in r]; ys = [y for r in rings for x, y in r]
+    return (min(xs), min(ys), max(xs), max(ys)) if xs else None
+def inside(e, rings, margin_km):
+    """The place's point lies inside the box of the outline, widened by margin_km."""
+    b = box(rings)
+    if not b: return False
+    dy = margin_km / 110.57; dx = margin_km / (111.32 * max(math.cos(math.radians(e['lat'])), 0.05))
+    return b[0] - dx <= e['lon'] <= b[2] + dx and b[1] - dy <= e['lat'] <= b[3] + dy
 def from_osm(e, qid):
-    q = e['name'] + ', ' + geoids.country_name(e.get('country') or '')
-    r = json.loads(get('https://nominatim.openstreetmap.org/search?format=jsonv2&polygon_geojson=1&polygon_threshold=0.0005&extratags=1&limit=6&q=' + urllib.parse.quote(q)))
-    time.sleep(1.1)
-    want = toks(e['name']); best = None
-    WHY.append('osm: %d result(s) for %r' % (len(r), q))
-    for x in r:
-        g = x.get('geojson') or {}
-        nm = x.get('name', '') or x.get('display_name', '').split(',')[0]
-        if g.get('type') not in ('Polygon', 'MultiPolygon'): WHY.append('%s: %s, not a polygon' % (nm[:40], g.get('type'))); continue
-        if qid and (x.get('extratags') or {}).get('wikidata') == qid: return rings_of(g), osm_page(x)
-        d_km = km(e['lat'], e['lon'], float(x['lat']), float(x['lon'])); near = d_km < 30
-        t = toks(x.get('name', '') or x.get('display_name', '').split(',')[0])
-        WHY.append('%s: %s/%s, %.0f km away, name match %.2f%s' % (nm[:40], x.get('category'), x.get('type'), d_km, len(want & t) / len(want | t) if (want | t) else 0, ', refused by the kind rule' if oc.refuses(e['name'], nm) else ''))
-        if oc.refuses(e['name'], x.get('name', '') or x.get('display_name', '').split(',')[0]): continue   # same rule as PAD-US (#977)
-        if near and want and len(want & t) / len(want | t) >= 0.5 and x.get('category') in ('boundary', 'leisure', 'landuse', 'natural') and best is None: best = (rings_of(g), osm_page(x))
-    return best or (None, None)
+    want = toks(e['name'])
+    for q, near_only in osm_queries(e):
+        url = 'https://nominatim.openstreetmap.org/search?format=jsonv2&polygon_geojson=1&polygon_threshold=0.0005&extratags=1&limit=8&q=' + urllib.parse.quote(q)
+        if near_only: url += '&bounded=1&viewbox=%.4f,%.4f,%.4f,%.4f' % (e['lon'] - 1.5, e['lat'] + 1.5, e['lon'] + 1.5, e['lat'] - 1.5)
+        r = json.loads(get(url)); time.sleep(1.1)
+        WHY.append('osm: %d result(s) for %r%s' % (len(r), q, ' near the point' if near_only else ''))
+        best = None
+        for x in r:
+            g = x.get('geojson') or {}; nm = x.get('name', '') or x.get('display_name', '').split(',')[0]
+            if g.get('type') not in ('Polygon', 'MultiPolygon'): WHY.append('%s: %s, not a polygon' % (nm[:40], g.get('type'))); continue
+            rings = rings_of(g)
+            if qid and (x.get('extratags') or {}).get('wikidata') == qid: return rings, osm_page(x)
+            d_km = km(e['lat'], e['lon'], float(x['lat']), float(x['lon'])); t = toks(nm); both = len(want & t)
+            jac = both / len(want | t) if (want | t) else 0; cont = both / len(want) if want else 0
+            refused = bool(oc.refuses(e['name'], nm)); kind_ok = x.get('category') in ('boundary', 'leisure', 'landuse', 'natural')
+            # the name must match and the outline must be where the place is: the centre within 30 km, or the point inside the outline's box (a big park's centre is far from a point on its edge);
+            # a looser name (a translation, a missing word) is accepted only when the point is inside the box within 5 km and two words agree
+            near = d_km < 30 or inside(e, rings, 30); tight = inside(e, rings, 5)
+            ok = not refused and kind_ok and ((near and jac >= 0.5) or (tight and cont >= 0.66 and both >= 2))
+            WHY.append('%s: %s/%s, %.0f km away%s, name match %.2f%s%s' % (nm[:40], x.get('category'), x.get('type'), d_km, ', point inside its box' if inside(e, rings, 0) else '', jac, ', refused by the kind rule' if refused else '', '' if ok else ' -> no'))
+            if ok and best is None: best = (rings, osm_page(x))
+        if best: return best
+    return None, None
 def plausible(e, rings):
     # the outline must be about where the place is: the centre of its box within max(30, 0.6 x its width) km of the place's point
     xs = [x for r in rings for x, y in r]; ys = [y for r in rings for x, y in r]

@@ -44,3 +44,5 @@ def test_refuses_a_unit_that_is_not_the_place():
     assert not oc.refuses('Loess Hills State Forest', 'Loess Hills State Forest') and not oc.refuses('Mill Bluff State Park', 'Mill Bluff State Park-Iansr')
     assert not oc.refuses('Appalachian Trail Corridor', 'Appalachian National Scenic Trail Corridor')   # the place's own name says trail and corridor
     assert not oc.refuses('Loess Hills', 'Loess Hills State Forest')   # no kind on the place: the name decides
+    assert not oc.refuses('Nyungwe Forest National Park', 'Nyungwe National Park') and oc.kind('Petrified Forest National Park') == 'park'   # the forest is part of the name (8 Dec)
+    assert oc.refuses('Sequoia National Park', 'Sequoia National Forest') and oc.kind('Arapaho National Forest') == 'forest'

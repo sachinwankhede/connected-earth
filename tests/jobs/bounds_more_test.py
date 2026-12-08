@@ -101,4 +101,51 @@ class MissReason(unittest.TestCase):
         self.assertIn('0 result(s)', self._miss([]))
 
 
+def poly(x0, y0, x1, y1):
+    return {'type': 'Polygon', 'coordinates': [[[x0, y0], [x0, y1], [x1, y1], [x1, y0], [x0, y0]]]}
+
+
+class OsmLookup(unittest.TestCase):
+    """8 Dec 2026: 19 of 27 misses had 0 results for the full name; Defensores del Chaco and Fernando de Noronha were found and refused by the distance and name rules; Taman Negara matched parks in Borneo."""
+    def setUp(self):
+        self._g, self._w, self._s = bm.get, bm.wikidata, bm.time.sleep
+        bm.time.sleep = lambda *_: None; bm.wikidata = lambda e: (None, None)
+
+    def tearDown(self): bm.get, bm.wikidata, bm.time.sleep = self._g, self._w, self._s
+
+    def _find(self, e, answers):
+        import urllib.parse; urls = []
+        def get(url, *a, **k):
+            urls.append(url); q = urllib.parse.unquote(url.split('&q=')[1].split('&')[0])
+            return json.dumps(answers.get(q, []))
+        bm.get = get
+        return bm.from_osm(e, None), urls
+
+    def test_the_short_name_is_tried_when_the_full_name_finds_nothing(self):
+        e = {'id': 'x', 'name': 'Nyungwe Forest National Park', 'lat': -2.5, 'lon': 29.2, 'country': '646'}
+        res, urls = self._find(e, {'Nyungwe, Rwanda': [{'name': 'Nyungwe National Park', 'lat': '-2.5', 'lon': '29.2', 'category': 'boundary', 'type': 'national_park', 'geojson': poly(29.0, -2.7, 29.4, -2.3)}]})
+        self.assertTrue(res[0]); self.assertEqual(len(urls), 2); self.assertIn('Nyungwe%2C%20Rwanda', urls[1])
+
+    def test_a_big_park_whose_centre_is_far_from_the_point_is_accepted_when_the_point_is_inside_it(self):
+        e = {'id': 'x', 'name': 'Defensores del Chaco National Park', 'lat': -20.0, 'lon': -60.0, 'country': '600'}
+        res, _ = self._find(e, {'Defensores del Chaco National Park, Paraguay': [{'name': 'Parque Nacional Defensores del Chaco', 'lat': '-20.9', 'lon': '-60.0', 'category': 'leisure', 'type': 'nature_reserve', 'geojson': poly(-61.0, -21.8, -59.0, -19.9)}]})
+        self.assertTrue(res[0])
+
+    def test_a_translated_name_is_accepted_only_when_two_words_agree_and_the_point_is_inside(self):
+        e = {'id': 'x', 'name': 'Fernando de Noronha Archipelago', 'lat': -3.85, 'lon': -32.42, 'country': '076'}
+        good = {'name': 'Parque Nacional Marinho de Fernando de Noronha', 'lat': '-3.85', 'lon': '-32.4', 'category': 'leisure', 'type': 'nature_reserve', 'geojson': poly(-32.5, -3.9, -32.3, -3.8)}
+        self.assertTrue(self._find(e, {'Fernando de Noronha Archipelago, Brazil': [good]})[0][0])
+        other = dict(good, name='Parque Marinho do Atol', geojson=poly(-32.5, -3.9, -32.3, -3.8))
+        self.assertFalse(self._find(e, {'Fernando de Noronha Archipelago, Brazil': [other]})[0][0])
+
+    def test_a_park_of_the_same_name_a_thousand_km_away_is_not_taken(self):
+        e = {'id': 'x', 'name': 'Taman Negara National Park', 'lat': 4.7, 'lon': 102.4, 'country': '458'}
+        far = {'name': 'Taman Negara Bako', 'lat': '1.7', 'lon': '110.4', 'category': 'boundary', 'type': 'national_park', 'geojson': poly(110.3, 1.6, 110.5, 1.8)}
+        self.assertFalse(self._find(e, {'Taman Negara National Park, Malaysia': [far], 'Taman Negara': [far]})[0][0])
+
+    def test_the_last_query_is_limited_to_a_box_around_the_point(self):
+        e = {'id': 'x', 'name': 'Nyungwe Forest National Park', 'lat': -2.5, 'lon': 29.2, 'country': '646'}
+        _, urls = self._find(e, {}); self.assertNotIn('bounded=1', urls[0]); self.assertNotIn('bounded=1', urls[1]); self.assertIn('bounded=1&viewbox=27.7000,-1.0000,30.7000,-4.0000', urls[2])
+
+
 if __name__ == '__main__': unittest.main()
