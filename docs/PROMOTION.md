@@ -1,6 +1,9 @@
 # Moving a place from the pilot to the main app
 
-**These rules apply to every place, pilot included (owner, 6 Dec 2026: "promotion rules are not needed only for promotion; we decided to make them applicable for all places").** A pilot place is not exempt: `build/validate_data.py` counts the places that miss them (`PLACE_ADMISSION_LIMIT`, 306 on 6 Dec: 139 on main, 167 in pilot) and the count only goes down. Promotion is the step that moves a place that already meets them to the main app.
+**Two kinds of rule (owner, 8 Dec 2026: "bad data rules and missing data rules").**
+- **Bad data is never allowed, in main or in pilot:** a feeding link with no record behind it (rule 2, code `a` or no entry), a wrong link found by the spot check (rule 3), a species from outside the place's area or list (rule 1), the same place twice (P5), a story that did not go through the pipeline (P6), and a failing validator or test (rule 6). `build/validate_data.py` counts these for every place, pilot included, and the place writer refuses them.
+- **Missing data is allowed in pilot and required for main:** the floors of rule 5 (species, plants, links) and the photo of rule 7 (the plain icon is allowed when Wikipedia has none). A place that is not finished stays `stage: pilot`; when the missing part is gathered it moves to main (the place writer refuses a change to main while a floor is missed). A place on main that falls below a floor goes back to pilot.
+- **Earlier decision (6 Dec: "applicable for all places") still holds for bad data;** it no longer applies to the floors for a pilot place.
 
 Agreed rule (Oct 2026). Places are drafted in `data/places/` with `"stage": "pilot"` (shown in the pilot). A place becomes main (its `stage` is dropped and it joins the main list; it keeps its position in `data/order/`) when all of these hold:
 

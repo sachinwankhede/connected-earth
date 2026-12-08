@@ -27,12 +27,23 @@ def counts(place, tl_of):
     return len(sp), len(pl), len(links), fam, sum(1 for r in links if key(r) not in ev or (ev[key(r)] or [''])[0] == 'a')
 
 
-def problems(place, tl_of):
-    ns, npl, nl, fam, noev = counts(place, tl_of)
+def bad(place, tl_of):
+    """BAD data: wrong or unsupported, never allowed in main or in pilot (owner 8 Dec 2026): a feeding link with no record behind it."""
+    noev = counts(place, tl_of)[4]
+    return ['%d links without evidence' % noev] if noev else []
+
+
+def missing(place, tl_of):
+    """MISSING data: the place is not finished. Allowed in pilot, required for main (owner 8 Dec 2026): the floors for species, plants and links."""
+    ns, npl, nl = counts(place, tl_of)[:3]
     fl = contracts.PLACE_FLOORS['official' if official_list(place) else 'other']
     why = []
     if ns < fl[0]: why.append('species %d<%d' % (ns, fl[0]))
     if npl < fl[1]: why.append('plants %d<%d' % (npl, fl[1]))
     if nl < fl[2]: why.append('links %d<%d' % (nl, fl[2]))
-    if noev: why.append('%d links without evidence' % noev)
     return why
+
+
+def problems(place, tl_of, pilot=False):
+    """What is wrong with a place: a pilot place only has to be free of bad data; a main place also has to have no missing data."""
+    return missing(place, tl_of) + bad(place, tl_of) if not pilot else bad(place, tl_of)

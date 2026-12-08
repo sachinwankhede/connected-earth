@@ -50,4 +50,11 @@ class Rules(unittest.TestCase):
         w = web(species=16); del w['ev']['n0>n1']; self.assertEqual(admission.problems(w, TL), ['1 links without evidence'])
 
 
+
+class Kinds(unittest.TestCase):
+    def test_bad_and_missing_are_separate_and_pilot_only_needs_no_bad_data(self):
+        w = web(species=5, plants=3); self.assertEqual(admission.missing(w, TL), ['species 5<12']); self.assertEqual(admission.bad(w, TL), [])
+        self.assertEqual(admission.problems(w, TL, pilot=True), [])   # missing data is allowed in pilot
+        w['ev'].clear(); self.assertEqual(admission.problems(w, TL, pilot=True), ['15 links without evidence'])   # bad data never
+
 if __name__ == '__main__': unittest.main()

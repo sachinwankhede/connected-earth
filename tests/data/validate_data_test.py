@@ -178,6 +178,11 @@ class PlaceRules(unittest.TestCase):
             v.PLACE_DUPLICATE_LIMIT = 1; self.assertEqual(v.place_errors(d), [])
         finally: v.PLACE_DUPLICATE_LIMIT = old
 
+    def test_a_thin_pilot_place_is_missing_data_and_not_counted_but_a_pilot_place_with_a_link_with_no_record_is(self):
+        thin = {'id': 'a', 'name': 'Alpha Park', 'lat': 1, 'lon': 1, 'stage': 'pilot', 'nodes': [{'id': 'n%d' % i, 'tl': 2} for i in range(3)], 'raw': [['n0', 'n1']], 'ev': {'n0>n1': ['g', 'x', 'y']}}
+        v, d = self.tree({'a': thin, 'b': dict(thin, id='b', name='Beta Park', lat=50, lon=50, ev={}), 'c': dict(thin, id='c', name='Gamma Park', lat=80, lon=80, stage='main')})
+        self.assertEqual([i for i, _ in v.place_admission(d)], ['b', 'c'])   # a: pilot, short, every link sourced (allowed); b: pilot with a link that has no record (bad data); c: main and short
+
     def test_any_place_pilot_included_that_misses_the_admission_rules_is_counted_and_over_the_limit_fails_p7(self):
         thin = {'id': 'a', 'name': 'Alpha Park', 'lat': 1, 'lon': 1, 'nodes': [{'id': 'n%d' % i, 'tl': 2} for i in range(3)], 'raw': [['n0', 'n1']], 'ev': {}}
         v, d = self.tree({'a': thin, 'b': dict(thin, id='b', name='Beta Park', lat=50, lon=50, stage='pilot')})   # a pilot place is counted too (owner 6 Dec: the rules are for all places)
