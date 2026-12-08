@@ -127,3 +127,14 @@ class AreaRadius(unittest.TestCase):
         self.assertEqual([r['radius']['km'] for r in res if r['id'] == no_outline], [8.0])
         res = T.run(root, [no_outline], dry=True, build=build, radii={no_outline: 'auto'}, area_of=lambda p: 90000.0)
         self.assertEqual(res[0]['status'], 'refused'); self.assertIn('radius', res[0]['reason'])
+
+
+class Promote(unittest.TestCase):
+    class W:
+        def __init__(self, bad): self.bad = bad
+        def admission(self, p): return self.bad if p.get('stage') == 'main' else []
+    def test_a_pilot_place_that_now_has_everything_moves_to_main_and_one_that_does_not_stays(self):
+        ch = {'nodes': [1]}
+        self.assertEqual(T.promote(self.W([]), {'stage': 'pilot'}, ch), {'nodes': [1], 'stage': 'main'})
+        self.assertEqual(T.promote(self.W(['species 5<12']), {'stage': 'pilot'}, ch), ch)
+        self.assertEqual(T.promote(self.W([]), {}, ch), ch)          # a main place stays as it is
