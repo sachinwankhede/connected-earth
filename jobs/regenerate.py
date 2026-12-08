@@ -92,6 +92,13 @@ def wikidata_area(p):
     return None
 
 
+def promote(w, place, changes):
+    """`changes` plus `stage: main` when the place is pilot and, with the changes, has no missing data (the floors) and no bad data: the missing part is gathered, so it moves to main (owner 8 Dec 2026). The place writer checks it again."""
+    if place.get('stage') != 'pilot': return changes
+    if w.admission(dict(place, **changes, stage='main')): return changes
+    return dict(changes, stage='main')
+
+
 def run(root, ids, dry=False, build=None, radii=None, area_of=None):
     """One result per id from the place writer: the place with the sourced species and links it lacked, or why nothing was added. `build(cand, pid, full, work, outline)` is addplace.build_web unless a test passes another. `radii` maps a place id to a search radius in km, or to 'auto' (the radius of the circle with the place's area, `radius_from_area`; `area_of(place)` gives the km2, Wikidata by default), used only when the place has no outline (the circle is the fallback of rule 1; a place with an outline is searched by its outline)."""
     import sys, tempfile, shutil
@@ -123,8 +130,9 @@ def run(root, ids, dry=False, build=None, radii=None, area_of=None):
         nodes, raw, ev, added = merge(p, gen, rows); miss = missing(p, gen, rows)
         if not added and miss: out.append({'id': pid, 'status': 'unchanged', 'reason': 'no new species with a sourced link', 'missing': miss}); continue
         if not added: out.append({'id': pid, 'status': 'unchanged', 'reason': 'no new species with a sourced link'}); continue
-        r = w.update(pid, {'nodes': nodes, 'raw': raw, 'ev': ev}, dry=dry)
-        out.append({'id': pid, 'status': r['status'], 'added': added, 'reason': r.get('reason'), 'errors': r.get('errors'), **({'missing': miss} if miss else {})})
+        changes = promote(w, p, {'nodes': nodes, 'raw': raw, 'ev': ev})
+        r = w.update(pid, changes, dry=dry)
+        out.append({'id': pid, 'status': r['status'], 'added': added, **({'promoted': True} if changes.get('stage') == 'main' else {}), 'reason': r.get('reason'), 'errors': r.get('errors'), **({'missing': miss} if miss else {})})
     for r in out:
         if r['id'] in infos: r['radius'] = infos[r['id']]
     return out
