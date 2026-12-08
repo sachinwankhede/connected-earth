@@ -103,3 +103,27 @@ class Radius(unittest.TestCase):
 
 
 if __name__ == '__main__': unittest.main()
+
+
+class AreaRadius(unittest.TestCase):
+    def test_radius_from_area(self):
+        self.assertEqual(T.radius_from_area(314.16)[0], 10.0)
+        self.assertEqual(T.radius_from_area(1)[0], 1.0)   # never under 1 km
+        self.assertEqual(T.radius_from_area(None)[0], T.DEFAULT_KM)   # no area: the default
+        self.assertEqual(T.radius_from_area(0)[0], T.DEFAULT_KM)
+        km, why = T.radius_from_area(100000); self.assertIsNone(km); self.assertIn('over 50', why)
+
+    def test_auto_reaches_the_build_only_for_a_place_with_no_outline_and_a_big_place_is_refused(self):
+        root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+        names = sorted(f[:-5] for f in os.listdir(os.path.join(root, 'data/places')) if f.endswith('.json'))
+        has = lambda i: os.path.exists(os.path.join(root, 'data/outlines', i + '.json'))
+        without = [i for i in names if not has(i)]; withit = [i for i in names if has(i)]
+        if not without or not withit: self.skipTest('no place of one kind in this checkout')
+        no_outline, with_outline = without[0], withit[0]
+        seen = {}
+        def build(cand, pid, full, work, outline): seen[pid] = cand.get('radius'); return None, 'stub'
+        res = T.run(root, [no_outline, with_outline], dry=True, build=build, radii={no_outline: 'auto', with_outline: 'auto'}, area_of=lambda p: 200.0)
+        self.assertEqual(seen[no_outline], 8.0); self.assertIsNone(seen[with_outline])
+        self.assertEqual([r['radius']['km'] for r in res if r['id'] == no_outline], [8.0])
+        res = T.run(root, [no_outline], dry=True, build=build, radii={no_outline: 'auto'}, area_of=lambda p: 90000.0)
+        self.assertEqual(res[0]['status'], 'refused'); self.assertIn('radius', res[0]['reason'])

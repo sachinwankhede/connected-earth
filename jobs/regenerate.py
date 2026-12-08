@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """regenerate.py: look for new data for places that already exist and make them better (#1326; owner 6 Dec: "regenerate .. looks for new data for existing place and makes it better, follows all rules"). One operation of the place writer (lib/places.py): `merge` is the pure step, the web is built by jobs/addplace.py `build_web` with today's rules (species from the outline plus 2 km, GloBI and Wikipedia links).
 For a place that misses a P7 floor, the species recorded in its area (jobs/draft.py: outline plus 2 km, else the circle) and who eats whom (GloBI, Wikipedia `w`) are built in a scratch folder like a new place. `merge` then adds only what the place does not have: a species with a row of the master list and at least one eating link that carries evidence, with that link and its evidence, and for a plant the link from the sun. Nothing without a source, nothing removed, no node left without a link; the writer refuses the result if admission gets worse.
-Usage: regenerate.py --ids "madagascar|labigcypress" (`id:km` gives a search radius for a place with no outline) [--dry] [--out result.json]   (run from the repository root)"""
+Usage: regenerate.py --ids "madagascar|labigcypress" (`id:km` gives a search radius for a place with no outline; `id:auto` takes it from the place's area on Wikidata, 6 km when none is on record, none when over 50 km) [--dry] [--out result.json]   (run from the repository root)"""
 import json, os
 
 
@@ -62,13 +62,44 @@ def where(p):
     return ({'country': name}, name) if name and not str(name).isdigit() else (None, None)
 
 
-def run(root, ids, dry=False, build=None, radii=None):
-    """One result per id from the place writer: the place with the sourced species and links it lacked, or why nothing was added. `build(cand, pid, full, work, outline)` is addplace.build_web unless a test passes another. `radii` maps a place id to a search radius in km, used only when the place has no outline (the circle is the fallback of rule 1; a place with an outline is searched by its outline)."""
+DEFAULT_KM = 6.0   # the search radius when a place has no outline and no area on record (the circle default of jobs/addplace.py)
+AUTO_CAP_KM = 50.0   # a place whose equal-area circle is wider than this is not searched by a circle (owner 8 Dec: start with places of about 50 km radius or less)
+UNIT_KM2 = {'Q712226': 1.0, 'Q35852': 0.01, 'Q25343': 1e-6}   # Wikidata units: square kilometre, hectare, square metre
+
+
+def radius_from_area(area_km2, default=DEFAULT_KM, cap=AUTO_CAP_KM):
+    """(km, why) for a place with no outline: the radius of the circle with the place's area (owner 8 Dec: decide the radius from the estimated area; a default when no area is on record). km is None for a place too large for a circle."""
+    import math
+    if not area_km2 or area_km2 <= 0: return default, 'no area on record: the default of %g km' % default
+    r = max(1.0, round(math.sqrt(area_km2 / math.pi), 1))
+    if r > cap: return None, 'area %g km2 gives a radius of %g km, over %g km: not searched by a circle' % (area_km2, r, cap)
+    return r, 'area %g km2 gives a radius of %g km' % (area_km2, r)
+
+
+def wikidata_area(p):
+    """The area in km2 on the Wikidata item of a place's Wikipedia page (P2046), or None. Runs on GitHub (the sandbox cannot reach Wikidata)."""
+    import json as _json, re, urllib.parse
+    import bounds_more as bm
+    qid, _ = bm.wikidata(p)
+    if not qid: return None
+    j = _json.loads(bm.get('https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims&ids=' + urllib.parse.quote(qid)))
+    for c in ((j.get('entities') or {}).get(qid) or {}).get('claims', {}).get('P2046', []):
+        v = (c.get('mainsnak') or {}).get('datavalue', {}).get('value') or {}
+        unit = (v.get('unit') or '').rsplit('/', 1)[-1]
+        if unit in UNIT_KM2:
+            try: return float(v['amount']) * UNIT_KM2[unit]
+            except (KeyError, ValueError): pass
+    return None
+
+
+def run(root, ids, dry=False, build=None, radii=None, area_of=None):
+    """One result per id from the place writer: the place with the sourced species and links it lacked, or why nothing was added. `build(cand, pid, full, work, outline)` is addplace.build_web unless a test passes another. `radii` maps a place id to a search radius in km, or to 'auto' (the radius of the circle with the place's area, `radius_from_area`; `area_of(place)` gives the km2, Wikidata by default), used only when the place has no outline (the circle is the fallback of rule 1; a place with an outline is searched by its outline)."""
     import sys, tempfile, shutil
     here = os.path.dirname(os.path.abspath(__file__)); [sys.path.insert(0, os.path.join(os.path.dirname(here), d)) for d in ('lib', 'build', 'jobs')]
     import places as PL, species
     if build is None:
         import addplace; build = addplace.build_web
+    infos = {}
     w = PL.Places(root); rows = {species.name_key(r): r['sid'] for r in species.table(root).values()}; out = []
     for pid in ids:
         p = w.places.get(pid) if hasattr(w, 'places') else None
@@ -77,7 +108,14 @@ def run(root, ids, dry=False, build=None, radii=None):
         if not full: out.append({'id': pid, 'status': 'refused', 'reason': 'unknown state or country'}); continue
         o = os.path.join(root, 'data', 'outlines', pid + '.json'); rings = json.load(open(o)).get('r') if os.path.exists(o) else None
         cand = dict(name=p['name'], lat=p['lat'], lon=p['lon'], kind=p.get('kind'), **extra)
-        if not rings and (radii or {}).get(pid): cand['radius'] = radii[pid]
+        want = (radii or {}).get(pid)
+        if not rings and want == 'auto':
+            try: area = (area_of or wikidata_area)(p)
+            except Exception as ex: area = None; print('area lookup failed for %s: %s' % (pid, ex))
+            km, why = radius_from_area(area); infos[pid] = {'km': km, 'why': why}
+            if km is None: out.append({'id': pid, 'status': 'refused', 'reason': 'radius: ' + why}); continue
+            cand['radius'] = km
+        elif not rings and want: cand['radius'] = want
         work = tempfile.mkdtemp(prefix='regenerate-')
         try: gen, why = build(cand, pid, full, work, rings)
         finally: shutil.rmtree(work, ignore_errors=True)
@@ -87,6 +125,8 @@ def run(root, ids, dry=False, build=None, radii=None):
         if not added: out.append({'id': pid, 'status': 'unchanged', 'reason': 'no new species with a sourced link'}); continue
         r = w.update(pid, {'nodes': nodes, 'raw': raw, 'ev': ev}, dry=dry)
         out.append({'id': pid, 'status': r['status'], 'added': added, 'reason': r.get('reason'), 'errors': r.get('errors'), **({'missing': miss} if miss else {})})
+    for r in out:
+        if r['id'] in infos: r['radius'] = infos[r['id']]
     return out
 
 
@@ -96,6 +136,7 @@ def main(argv=None):
     a = ap.parse_args(argv); ids = []; radii = {}
     for t in [i for i in a.ids.split('|') if i]:   # `id` or `id:km`
         i, _, km = t.partition(':'); ids.append(i)
+        if km == 'auto': radii[i] = 'auto'; continue
         if km:
             try: radii[i] = float(km)
             except ValueError: print('input error: %r is not a radius in km' % km); return 1
