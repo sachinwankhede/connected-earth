@@ -11,10 +11,19 @@ HERB = re.compile(r'\b(herbivor\w*|folivor\w*|frugivor\w*|granivor\w*|nectarivor
 HERB_ORDERS = {'Lepidoptera', 'Orthoptera', 'Columbiformes', 'Lagomorpha', 'Rodentia', 'Proboscidea', 'Diprotodontia', 'Hyracoidea', 'Sirenia', 'Artiodactyla', 'Perissodactyla'}
 
 
+# An omnivore's level follows its group (the convention of the master list: primates, fruit bats, boars and Peromyscus are 2; raccoons, foxes and ravens are 3). A group not listed is left to a person; bears (4) are never derived from 'omnivore'.
+OMNI_ORDERS = {'Primates': 2, 'Chiroptera': 2, 'Artiodactyla': 2, 'Rodentia': 2, 'Lagomorpha': 2, 'Columbiformes': 2, 'Galliformes': 2, 'Carnivora': 3}
+OMNI_FAMILIES = {'Corvidae': 3, 'Procyonidae': 3, 'Canidae': 3, 'Mustelidae': 3}
+
+
 def level(text, tax=None):
     text = text or ''; tax = tax or {}
     if tax.get('kingdom') == 'Plantae': return 1, 'a plant'
-    if OMNI.search(text): return None, 'the page says omnivore: the level is a choice (the master list sets primates, fruit bats and boars at 2, raccoons and foxes at 3)'
+    if OMNI.search(text) and not APEX.search(text):
+        if tax.get('family') in OMNI_FAMILIES: return OMNI_FAMILIES[tax['family']], 'an omnivore of the family %s (the master list puts it at %d)' % (tax['family'], OMNI_FAMILIES[tax['family']])
+        if tax.get('family') == 'Ursidae': return None, 'a bear: the master list sets bears at 4 by hand'
+        if tax.get('order') in OMNI_ORDERS: return OMNI_ORDERS[tax['order']], 'an omnivore of the order %s (the master list puts it at %d)' % (tax['order'], OMNI_ORDERS[tax['order']])
+        return None, 'the page says omnivore and its group is not in the table'
     if APEX.search(text): return 4, 'the page names it an apex predator'
     if CARN.search(text): return 3, 'the page says it eats animals'
     if HERB.search(text): return 2, 'the page says it eats plants'
