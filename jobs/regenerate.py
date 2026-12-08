@@ -33,7 +33,7 @@ def merge(place, gen, rows):
 
 
 def missing(place, gen, rows):
-    """Species the generated web has, with an eating link that carries evidence to a species the place has, but no row in the master list: what `merge` has to skip (owner 6 Dec: add the species first, through the species writer, then regenerate again). [{latin, name, tl}]: tl is 1 for a plant (it has a sun link), else None (an animal's level is not guessed from its plant links; the species writer needs a person or a rule for it)."""
+    """Species the generated web has, with an eating link that carries evidence to a species the place has, but no row in the master list: what `merge` has to skip (owner 6 Dec: add the species first, through the species writer, then regenerate again). [{latin, name, tl}]: tl is 1 for a plant (it has a sun link), else None (the species writer, jobs/addspecies.py, works out an animal's level from its page and order: lib/trophic.py)."""
     have = {n['sp'] for n in place['nodes']}; gev = gen.get('ev') or {}; names = {n['id']: n for n in gen['nodes']}
     sid = lambda n: rows.get((n.get('latin') or n['name']).lower())
     plants = {r[1] for r in gen['raw'] if len(r) == 3 and r[2] == 'r' and r[0] in names and names[r[0]].get('name', '').lower() == 'sunlight'} | {r[1] for r in gen['raw'] if len(r) == 3 and r[2] == 'r'}

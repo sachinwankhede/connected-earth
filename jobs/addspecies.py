@@ -129,7 +129,12 @@ def make_gather(src, root, now=None):
         if kind == 'taxon':
             cons, why = src.conservation(cand['latin']); steps['conservation'] = {'result': 'found', 'detail': cons['c']} if cons else {'result': 'missing', 'detail': why}
         else: steps['conservation'] = {'result': 'skipped', 'detail': 'taxon rows only'}
-        row = build_row(cand, sid, text, now) if text else None
+        if kind == 'taxon' and cand.get('tl') is None:   # no level given: the species writer works it out (lib/trophic.py)
+            import trophic
+            tl, why = trophic.level(text, tax); steps['trophic'] = {'result': 'found' if tl else 'missing', 'detail': '%s (%s)' % (tl, why) if tl else why}
+            if tl: cand = dict(cand, tl=tl)
+        elif kind == 'taxon': steps['trophic'] = {'result': 'found', 'detail': '%s (given)' % cand['tl']}
+        row = build_row(cand, sid, text, now) if text and (kind != 'taxon' or cand.get('tl')) else None
 
         def commit():
             """Files first (the row is written by the caller, last)."""
@@ -161,7 +166,7 @@ def normalise(c):
     if not c['wiki']: raise ValueError('a candidate needs a wiki title')
     if k not in species_rows.KINDS: raise ValueError('%r: kind must be one of %s' % (c['wiki'], species_rows.KINDS))
     if k == 'group' and not c.get('latin'): c['latin'] = c['wiki']
-    if k == 'taxon' and 'tl' not in c: raise ValueError('%r: a taxon needs its trophic level (tl 1 to 4)' % c['wiki'])
+    if c.get('tl') is not None and c['tl'] not in (1, 2, 3, 4) and k == 'taxon': raise ValueError('%r: the trophic level is 1 to 4' % c['wiki'])
     return c
 
 
