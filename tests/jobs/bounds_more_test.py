@@ -74,4 +74,31 @@ class AcquireTests(unittest.TestCase):
         bm.run(root=self.root, now=NOW); self.assertEqual(orc.OutlineRecords(self.root).recs['wd']['source'], 'padus')
 
 
+class MissReason(unittest.TestCase):
+    """8 Dec 2026: 27 places came back "none" with nothing in the log saying why; a miss now prints what each source returned."""
+    E = {'id': 'xnyu', 'name': 'Nyungwe Forest National Park', 'lat': -2.5, 'lon': 29.2, 'country': '646', 'sources': [{'url': 'https://en.wikipedia.org/wiki/Nyungwe_Forest', 'title': 'Wikipedia: Nyungwe'}]}
+
+    def setUp(self):
+        self._g, self._w, self._s = bm.get, bm.wikidata, bm.time.sleep
+        bm.time.sleep = lambda *_: None
+
+    def tearDown(self): bm.get, bm.wikidata, bm.time.sleep = self._g, self._w, self._s
+
+    def _miss(self, osm):
+        import io, contextlib
+        bm.wikidata = lambda e: ('Q42', None); bm.get = lambda url, *a, **k: json.dumps(osm)
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf): r = bm.outline_for(self.E)
+        self.assertEqual(r, (None, None, None)); return buf.getvalue()
+
+    def test_a_miss_names_each_source_and_each_candidate(self):
+        out = self._miss([{'name': 'Nyungwe', 'lat': '-2.5', 'lon': '29.2', 'category': 'place', 'type': 'locality', 'geojson': {'type': 'Point'}},
+                          {'name': 'Nyungwe National Park', 'lat': '-2.5', 'lon': '29.3', 'category': 'boundary', 'type': 'national_park', 'geojson': {'type': 'Polygon', 'coordinates': []}}])
+        self.assertIn('no outline why xnyu', out); self.assertIn('item Q42, map boundary no', out); self.assertIn('2 result(s)', out)
+        self.assertIn('Nyungwe: Point, not a polygon', out); self.assertIn('boundary/national_park', out)
+
+    def test_no_results_is_said(self):
+        self.assertIn('0 result(s)', self._miss([]))
+
+
 if __name__ == '__main__': unittest.main()
