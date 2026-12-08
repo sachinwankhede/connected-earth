@@ -45,7 +45,7 @@ def shared_imgwiki(root):
 PLACE_DUPLICATE_LIMIT = 6
 # DATA-RULES P7 (docs/PROMOTION.md): every place, pilot included (owner 6 Dec 2026: the place rules are rules of the data, not only of a promotion), meets the floors and has a source behind every link (lib/admission.py). PLACE_ADMISSION_LIMIT holds the places that do not today
 # (306 on 6 Dec morning, 207 after the cleanup and regenerate batches, 176 once the family-level cap was removed (owner 6 Dec), 99 after the four regenerate runs on the 176 places that missed a floor (#1395 to #1398), 97 after #1399, 87 after species were added first and regenerate ran again (#1403 to #1407); lowered by each pull request that fixes places); a pull request may lower it, never raise it. The place writer refuses a new place that falls short and an update that adds a problem.
-PLACE_ADMISSION_LIMIT = 58   # 8 Dec (owner): a pilot place may miss the floors (missing data), so the three pilot places left the count: 61 to 58; the move of the other 55 places that miss the floors to pilot brings it to 3 (Arctic, Sahara, Banc d'Arguin: journeys end there)
+PLACE_ADMISSION_LIMIT = 3   # 8 Dec (owner): 55 places that missed a floor moved to pilot (#1432); left on main: arctic, sahara, wharguin (journeys end or pass there). 61 to 58 to 3
 PLACE_UNSOURCED_LIMIT = 0   # place rule 2 on its own (owner 6 Dec: no data is better than bad data): no place has a feeding link without a record (code `a` or no entry), measured 0 places on 6 Dec; never raise it. Without it a hand edit could add unsourced links while the combined limit above still held
 NODE_ORPHAN_LIMIT = 1      # N6: an entry in photos/node_*.json for a concept no place shows. 1 today (1 Dec: lake-titicaca); a pull request may lower it, never raise it
 
