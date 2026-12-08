@@ -14629,6 +14629,19 @@
 "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
 "source": "padus"
 },
+"whaldabra": {
+"built": "2026-12-08T03:15:57.943721+00:00",
+"checkedAt": "2026-12-08T03:15:57.943721+00:00",
+"inputs": {
+"lat": -9.4,
+"lon": 46.4,
+"name": "Aldabra Atoll"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=13904477",
+"source": "osm"
+},
 "wharguin": {
 "built": "2026-11-16T09:42:09.820355+00:00",
 "checkedAt": "2026-11-16T09:42:09.820355+00:00",
@@ -14723,6 +14736,19 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"source": "osm"
+},
+"whcocos": {
+"built": "2026-12-08T03:15:57.943721+00:00",
+"checkedAt": "2026-12-08T03:15:57.943721+00:00",
+"inputs": {
+"lat": 5.53,
+"lon": -87.06,
+"name": "Cocos Island National Park"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=5725329",
 "source": "osm"
 },
 "whcomoe": {
@@ -15037,6 +15063,19 @@
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
 "source": "osm"
 },
+"whnoronha": {
+"built": "2026-12-08T03:15:57.943721+00:00",
+"checkedAt": "2026-12-08T03:15:57.943721+00:00",
+"inputs": {
+"lat": -3.85,
+"lon": -32.4,
+"name": "Fernando de Noronha Archipelago"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=13934492",
+"source": "osm"
+},
 "whokavango": {
 "built": "2026-11-16T09:42:09.820434+00:00",
 "checkedAt": "2026-11-16T09:42:09.820434+00:00",
@@ -15145,6 +15184,19 @@
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
 "source": "osm"
 },
+"whsocotra": {
+"built": "2026-12-08T03:15:57.943721+00:00",
+"checkedAt": "2026-12-08T03:15:57.943721+00:00",
+"inputs": {
+"lat": 12.5,
+"lon": 54.0,
+"name": "Socotra Archipelago"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=1577075",
+"source": "osm"
+},
 "whsvalbard": {
 "built": "2026-11-16T09:42:09.820452+00:00",
 "checkedAt": "2026-11-16T09:42:09.820452+00:00",
@@ -15156,6 +15208,19 @@
 "licence": "CC0 1.0",
 "licence link": "https://creativecommons.org/publicdomain/zero/1.0/",
 "source": "wikidata"
+},
+"whtamannegara": {
+"built": "2026-12-08T03:15:57.943721+00:00",
+"checkedAt": "2026-12-08T03:15:57.943721+00:00",
+"inputs": {
+"lat": 4.7,
+"lon": 102.4,
+"name": "Taman Negara National Park"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=2790347",
+"source": "osm"
 },
 "whtikal": {
 "built": "2026-11-16T09:42:09.820454+00:00",
@@ -16057,6 +16122,19 @@
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
 "source": "osm"
 },
+"xcambodia": {
+"built": "2026-12-08T03:15:57.943721+00:00",
+"checkedAt": "2026-12-08T03:15:57.943721+00:00",
+"inputs": {
+"lat": 12.9,
+"lon": 104.1,
+"name": "Tonlé Sap Biosphere Reserve"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=5638825",
+"source": "osm"
+},
 "xcuba": {
 "built": "2026-11-16T09:42:09.820619+00:00",
 "checkedAt": "2026-11-16T09:42:09.820619+00:00",
@@ -16079,6 +16157,32 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"source": "osm"
+},
+"xdomrep": {
+"built": "2026-12-08T03:15:57.943721+00:00",
+"checkedAt": "2026-12-08T03:15:57.943721+00:00",
+"inputs": {
+"lat": 19.0,
+"lon": -69.6,
+"name": "Los Haitises National Park"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=10078757",
+"source": "osm"
+},
+"xelsalvador": {
+"built": "2026-12-08T03:15:57.943721+00:00",
+"checkedAt": "2026-12-08T03:15:57.943721+00:00",
+"inputs": {
+"lat": 13.84,
+"lon": -89.96,
+"name": "El Imposible National Park"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=W&osmid=1084146558",
 "source": "osm"
 },
 "xeritrea": {
@@ -16211,6 +16315,32 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"source": "osm"
+},
+"xguineabissau": {
+"built": "2026-12-08T03:15:57.943721+00:00",
+"checkedAt": "2026-12-08T03:15:57.943721+00:00",
+"inputs": {
+"lat": 11.3,
+"lon": -16.0,
+"name": "Bijagós Archipelago Biosphere Reserve"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=8081327",
+"source": "osm"
+},
+"xguyana": {
+"built": "2026-12-08T03:15:57.943721+00:00",
+"checkedAt": "2026-12-08T03:15:57.943721+00:00",
+"inputs": {
+"lat": 4.7,
+"lon": -58.9,
+"name": "Iwokrama Forest"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=16813621",
 "source": "osm"
 },
 "xhonduras": {
@@ -16369,6 +16499,19 @@
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
 "source": "osm"
 },
+"xparaguay": {
+"built": "2026-12-08T03:15:57.943721+00:00",
+"checkedAt": "2026-12-08T03:15:57.943721+00:00",
+"inputs": {
+"lat": -20.0,
+"lon": -61.0,
+"name": "Defensores del Chaco National Park"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=13362178",
+"source": "osm"
+},
 "xportugal": {
 "built": "2026-11-16T09:42:09.820686+00:00",
 "checkedAt": "2026-11-16T09:42:09.820686+00:00",
@@ -16391,6 +16534,19 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"source": "osm"
+},
+"xrwanda": {
+"built": "2026-12-08T03:15:57.943721+00:00",
+"checkedAt": "2026-12-08T03:15:57.943721+00:00",
+"inputs": {
+"lat": -2.5,
+"lon": 29.2,
+"name": "Nyungwe Forest National Park"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=1707121",
 "source": "osm"
 },
 "xsenegal": {
