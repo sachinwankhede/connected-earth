@@ -10923,6 +10923,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"carex-deasyi": {
+"at": "2026-12-08",
+"class": "Liliopsida",
+"conf": 99,
+"family": "Cyperaceae",
+"gname": "Carex deasyi (C.B.Clarke) O.Yano & S.R.Zhang",
+"key": 9568738,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Poales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "carex-debilis": {
 "at": "2026-11-04",
 "class": "Liliopsida",
@@ -20881,6 +20895,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"eremophila-glabra": {
+"at": "2026-12-08",
+"class": "Magnoliopsida",
+"conf": 99,
+"family": "Scrophulariaceae",
+"gname": "Eremophila glabra (R.Br.) Ostenf.",
+"key": 6034547,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Lamiales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "erethizon-dorsatum": {
 "at": "2026-11-04",
 "class": "Mammalia",
@@ -21715,6 +21743,20 @@
 "match": "exact",
 "order": "Cetacea",
 "phylum": "Chordata",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"eucalyptus-globulus": {
+"at": "2026-12-08",
+"class": "Magnoliopsida",
+"conf": 99,
+"family": "Myrtaceae",
+"gname": "Eucalyptus globulus Labill.",
+"key": 3176787,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Myrtales",
+"phylum": "Tracheophyta",
 "rank": "SPECIES",
 "src": "gbif"
 },
@@ -37391,6 +37433,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"ochotona-roylii": {
+"at": "2026-12-08",
+"class": "Mammalia",
+"conf": 99,
+"family": "Ochotonidae",
+"gname": "Ochotona roylii (Ogilby, 1839)",
+"key": 2436952,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Lagomorpha",
+"phylum": "Chordata",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "ochotona-thibetana": {
 "at": "2026-11-04",
 "class": "Mammalia",
@@ -46234,6 +46290,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"ptilotus-obovatus": {
+"at": "2026-12-08",
+"class": "Magnoliopsida",
+"conf": 99,
+"family": "Amaranthaceae",
+"gname": "Ptilotus obovatus (Gaudich.) F.Muell.",
+"key": 7323691,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Caryophyllales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "ptyas-mucosa": {
 "at": "2026-11-04",
 "class": "Squamata",
@@ -54123,6 +54193,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"streptopelia-semitorquata": {
+"at": "2026-12-08",
+"class": "Aves",
+"conf": 99,
+"family": "Columbidae",
+"gname": "Streptopelia semitorquata (Rüppell, 1837)",
+"key": 2495707,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Columbiformes",
+"phylum": "Chordata",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "strix-aluco": {
 "at": "2026-11-04",
 "class": "Aves",
@@ -58486,6 +58570,20 @@
 "family": "Nymphalidae",
 "gname": "Vanessa cardui (Linnaeus, 1758)",
 "key": 4299368,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Lepidoptera",
+"phylum": "Arthropoda",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"vanessa-carye": {
+"at": "2026-12-08",
+"class": "Insecta",
+"conf": 99,
+"family": "Nymphalidae",
+"gname": "Vanessa carye (Hübner, 1812)",
+"key": 9396180,
 "kingdom": "Animalia",
 "match": "exact",
 "order": "Lepidoptera",

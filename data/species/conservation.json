@@ -3111,6 +3111,10 @@
   "c": "LC",
   "q": "Q244410"
  },
+ "eucalyptus-globulus": {
+  "c": "LC",
+  "q": "Q159528"
+ },
  "eucalyptus-tetrodonta": {
   "c": "LC",
   "q": "Q7213073"
@@ -5474,6 +5478,10 @@
  "ochotona-princeps": {
   "c": "LC",
   "q": "Q469908"
+ },
+ "ochotona-roylii": {
+  "c": "LC",
+  "q": "Q1762352"
  },
  "ochotona-thibetana": {
   "c": "LC",
@@ -8106,6 +8114,10 @@
  "streptopelia-decaocto": {
   "c": "LC",
   "q": "Q54696"
+ },
+ "streptopelia-semitorquata": {
+  "c": "LC",
+  "q": "Q1072609"
  },
  "strix-aluco": {
   "c": "LC",
