@@ -28,8 +28,8 @@
   "tried": "2026-12-07"
  },
  "Anthoxanthum nivale": {
-  "attempts": 2,
-  "hold_until": "2027-01-06",
+  "attempts": 3,
+  "hold_until": "2027-01-07",
   "reason": "picture",
   "steps": {
    "conservation": {
@@ -51,13 +51,17 @@
    "taxonomy": {
     "detail": "exact Anthoxanthum nivale K.Schum.",
     "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
    }
   },
-  "tried": "2026-12-07"
+  "tried": "2026-12-08"
  },
  "Antidesma tomentosum": {
-  "attempts": 1,
-  "hold_until": "2027-01-06",
+  "attempts": 2,
+  "hold_until": "2027-01-07",
   "reason": "picture",
   "steps": {
    "conservation": {
@@ -79,13 +83,17 @@
    "taxonomy": {
     "detail": "exact Antidesma tomentosum Blume",
     "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
    }
   },
-  "tried": "2026-12-07"
+  "tried": "2026-12-08"
  },
  "Ardisia cornudentata": {
-  "attempts": 1,
-  "hold_until": "2027-01-06",
+  "attempts": 2,
+  "hold_until": "2027-01-07",
   "reason": "summary",
   "steps": {
    "conservation": {
@@ -107,13 +115,17 @@
    "taxonomy": {
     "detail": "exact Ardisia cornudentata Mez",
     "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
    }
   },
-  "tried": "2026-12-07"
+  "tried": "2026-12-08"
  },
  "Astragalus vogelii": {
-  "attempts": 2,
-  "hold_until": "2027-01-06",
+  "attempts": 3,
+  "hold_until": "2027-01-07",
   "reason": "picture",
   "steps": {
    "conservation": {
@@ -135,9 +147,13 @@
    "taxonomy": {
     "detail": "exact Astragalus vogelii (Webb) Bornm.",
     "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
    }
   },
-  "tried": "2026-12-07"
+  "tried": "2026-12-08"
  },
  "Baccaurea javanica": {
   "attempts": 1,
@@ -195,6 +211,38 @@
   },
   "tried": "2026-12-07"
  },
+ "Bombus funebris": {
+  "attempts": 1,
+  "hold_until": "2027-01-07",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 4.0, Peterwchen)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "Bombus funebris, the mourning bee, is a species of bumblebee found in South Amer",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Bombus funebris Smith, 1854",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-08"
+ },
  "Carex gracilenta": {
   "attempts": 1,
   "hold_until": "2027-01-06",
@@ -251,9 +299,73 @@
   },
   "tried": "2026-12-07"
  },
- "Cissus kouandeensis": {
+ "Carex pseudofoetida": {
   "attempts": 1,
-  "hold_until": "2027-01-06",
+  "hold_until": "2027-01-07",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Carex pseudofoetida Kük.",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-08"
+ },
+ "Cerastium cerastioides": {
+  "attempts": 1,
+  "hold_until": "2027-01-07",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: no taxon of that name",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Cerastium cerastioides (L.) Britton",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-08"
+ },
+ "Cissus kouandeensis": {
+  "attempts": 2,
+  "hold_until": "2027-01-07",
   "reason": "picture",
   "steps": {
    "conservation": {
@@ -275,13 +387,17 @@
    "taxonomy": {
     "detail": "exact Cissus kouandeensis A.Chev.",
     "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
    }
   },
-  "tried": "2026-12-07"
+  "tried": "2026-12-08"
  },
  "Clinopodium simense": {
-  "attempts": 2,
-  "hold_until": "2027-01-06",
+  "attempts": 3,
+  "hold_until": "2027-01-07",
   "reason": "picture",
   "steps": {
    "conservation": {
@@ -303,13 +419,17 @@
    "taxonomy": {
     "detail": "exact Clinopodium simense (Benth.) Kuntze",
     "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
    }
   },
-  "tried": "2026-12-07"
+  "tried": "2026-12-08"
  },
  "Crossopetalum uragoga": {
-  "attempts": 2,
-  "hold_until": "2027-01-06",
+  "attempts": 3,
+  "hold_until": "2027-01-07",
   "reason": "summary",
   "steps": {
    "conservation": {
@@ -331,9 +451,13 @@
    "taxonomy": {
     "detail": "exact Crossopetalum uragoga (Jacq.) Kuntze",
     "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
    }
   },
-  "tried": "2026-12-07"
+  "tried": "2026-12-08"
  },
  "Cumulopuntia glomerata": {
   "attempts": 1,
@@ -364,8 +488,8 @@
   "tried": "2026-12-07"
  },
  "Dichapetalum heudelotii": {
-  "attempts": 1,
-  "hold_until": "2027-01-06",
+  "attempts": 2,
+  "hold_until": "2027-01-07",
   "reason": "picture",
   "steps": {
    "conservation": {
@@ -387,13 +511,17 @@
    "taxonomy": {
     "detail": "exact Dichapetalum heudelotii (Planch. ex Oliv.) Baill.",
     "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
    }
   },
-  "tried": "2026-12-07"
+  "tried": "2026-12-08"
  },
  "Dichapetalum rudatisii": {
-  "attempts": 1,
-  "hold_until": "2027-01-06",
+  "attempts": 2,
+  "hold_until": "2027-01-07",
   "reason": "picture",
   "steps": {
    "conservation": {
@@ -415,13 +543,49 @@
    "taxonomy": {
     "detail": "exact Dichapetalum rudatisii Engl.",
     "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
    }
   },
-  "tried": "2026-12-07"
+  "tried": "2026-12-08"
+ },
+ "Euphorbia drummondii": {
+  "attempts": 1,
+  "hold_until": "2027-01-07",
+  "reason": "summary",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "inaturalist (CC BY 4.0, Kym Nicolson)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Euphorbia drummondii Boiss.",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-08"
  },
  "Festuca kashmiriana": {
-  "attempts": 1,
-  "hold_until": "2027-01-06",
+  "attempts": 2,
+  "hold_until": "2027-01-07",
   "reason": "picture",
   "steps": {
    "conservation": {
@@ -443,13 +607,17 @@
    "taxonomy": {
     "detail": "exact Festuca kashmiriana Stapf",
     "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
    }
   },
-  "tried": "2026-12-07"
+  "tried": "2026-12-08"
  },
  "Ficus subulata": {
-  "attempts": 1,
-  "hold_until": "2027-01-06",
+  "attempts": 2,
+  "hold_until": "2027-01-07",
   "reason": "picture",
   "steps": {
    "conservation": {
@@ -471,13 +639,17 @@
    "taxonomy": {
     "detail": "exact Ficus subulata Blume",
     "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
    }
   },
-  "tried": "2026-12-07"
+  "tried": "2026-12-08"
  },
  "Ficus sumatrana": {
-  "attempts": 1,
-  "hold_until": "2027-01-06",
+  "attempts": 2,
+  "hold_until": "2027-01-07",
   "reason": "picture",
   "steps": {
    "conservation": {
@@ -499,13 +671,17 @@
    "taxonomy": {
     "detail": "exact Ficus sumatrana (Miq.) Miq.",
     "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
    }
   },
-  "tried": "2026-12-07"
+  "tried": "2026-12-08"
  },
  "Geranium arabicum": {
-  "attempts": 2,
-  "hold_until": "2027-01-06",
+  "attempts": 3,
+  "hold_until": "2027-01-07",
   "reason": "picture",
   "steps": {
    "conservation": {
@@ -527,13 +703,17 @@
    "taxonomy": {
     "detail": "exact Geranium arabicum Forssk.",
     "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
    }
   },
-  "tried": "2026-12-07"
+  "tried": "2026-12-08"
  },
  "Guarea glabra": {
-  "attempts": 2,
-  "hold_until": "2027-01-06",
+  "attempts": 3,
+  "hold_until": "2027-01-07",
   "reason": "picture",
   "steps": {
    "conservation": {
@@ -555,9 +735,13 @@
    "taxonomy": {
     "detail": "exact Guarea glabra Vahl",
     "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
    }
   },
-  "tried": "2026-12-07"
+  "tried": "2026-12-08"
  },
  "Guettarda platypoda": {
   "attempts": 1,
@@ -616,8 +800,8 @@
   "tried": "2026-11-25"
  },
  "Ischaemum timorense": {
-  "attempts": 1,
-  "hold_until": "2027-01-06",
+  "attempts": 2,
+  "hold_until": "2027-01-07",
   "reason": "picture",
   "steps": {
    "conservation": {
@@ -639,13 +823,17 @@
    "taxonomy": {
     "detail": "exact Ischaemum timorense Kunth",
     "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
    }
   },
-  "tried": "2026-12-07"
+  "tried": "2026-12-08"
  },
  "Jacobaea tibetica": {
-  "attempts": 1,
-  "hold_until": "2027-01-06",
+  "attempts": 2,
+  "hold_until": "2027-01-07",
   "reason": "picture",
   "steps": {
    "conservation": {
@@ -667,13 +855,17 @@
    "taxonomy": {
     "detail": "exact Jacobaea tibetica (Hook.fil.) B.Nord.",
     "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
    }
   },
-  "tried": "2026-12-07"
+  "tried": "2026-12-08"
  },
  "Jalmenus inous": {
-  "attempts": 1,
-  "hold_until": "2027-01-06",
+  "attempts": 2,
+  "hold_until": "2027-01-07",
   "reason": "picture",
   "steps": {
    "conservation": {
@@ -695,13 +887,17 @@
    "taxonomy": {
     "detail": "exact Jalmenus inous (Hewitson, 1865)",
     "result": "found"
+   },
+   "trophic": {
+    "detail": "2 (its order (Lepidoptera) eats plants as a rule)",
+    "result": "found"
    }
   },
-  "tried": "2026-12-07"
+  "tried": "2026-12-08"
  },
  "Kniphofia foliosa": {
-  "attempts": 2,
-  "hold_until": "2027-01-06",
+  "attempts": 3,
+  "hold_until": "2027-01-07",
   "reason": "summary",
   "steps": {
    "conservation": {
@@ -723,13 +919,17 @@
    "taxonomy": {
     "detail": "exact Kniphofia foliosa Hochst.",
     "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
    }
   },
-  "tried": "2026-12-07"
+  "tried": "2026-12-08"
  },
  "Koeleria spicata": {
-  "attempts": 2,
-  "hold_until": "2027-01-06",
+  "attempts": 3,
+  "hold_until": "2027-01-07",
   "reason": "summary",
   "steps": {
    "conservation": {
@@ -751,13 +951,49 @@
    "taxonomy": {
     "detail": "exact Koeleria spicata (L.) Barberá, Quintanar, Soreng & P.M.Peterson",
     "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
    }
   },
-  "tried": "2026-12-07"
+  "tried": "2026-12-08"
+ },
+ "Macronus gularis": {
+  "attempts": 1,
+  "hold_until": "2027-01-07",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 3.0, JJ Harrison)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "The pin-striped tit-babbler, also known as the yellow-breasted babbler, is a spe",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Macronus gularis (Horsfield, 1822)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-08"
  },
  "Maesa perlaria": {
-  "attempts": 1,
-  "hold_until": "2027-01-06",
+  "attempts": 2,
+  "hold_until": "2027-01-07",
   "reason": "summary",
   "steps": {
    "conservation": {
@@ -779,13 +1015,17 @@
    "taxonomy": {
     "detail": "exact Maesa perlaria (Lour.) Merr.",
     "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
    }
   },
-  "tried": "2026-12-07"
+  "tried": "2026-12-08"
  },
  "Mallotus sphaerocarpus": {
-  "attempts": 1,
-  "hold_until": "2027-01-06",
+  "attempts": 2,
+  "hold_until": "2027-01-07",
   "reason": "picture",
   "steps": {
    "conservation": {
@@ -807,9 +1047,13 @@
    "taxonomy": {
     "detail": "exact Mallotus sphaerocarpus (Miq.) Müll.Arg.",
     "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
    }
   },
-  "tried": "2026-12-07"
+  "tried": "2026-12-08"
  },
  "Ophioglossum crotalophoroides": {
   "attempts": 1,
@@ -840,8 +1084,8 @@
   "tried": "2026-12-07"
  },
  "Palicourea pubescens": {
-  "attempts": 2,
-  "hold_until": "2027-01-06",
+  "attempts": 3,
+  "hold_until": "2027-01-07",
   "reason": "summary",
   "steps": {
    "conservation": {
@@ -863,9 +1107,13 @@
    "taxonomy": {
     "detail": "exact Palicourea pubescens (Sw.) Borhidi",
     "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
    }
   },
-  "tried": "2026-12-07"
+  "tried": "2026-12-08"
  },
  "Panicum trichoides": {
   "attempts": 1,
@@ -895,9 +1143,41 @@
   },
   "tried": "2026-12-07"
  },
+ "Passiflora mandonii": {
+  "attempts": 1,
+  "hold_until": "2027-01-07",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Passiflora mandonii (Mast.) Killip",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-08"
+ },
  "Paullinia cururu": {
-  "attempts": 2,
-  "hold_until": "2027-01-06",
+  "attempts": 3,
+  "hold_until": "2027-01-07",
   "reason": "picture",
   "steps": {
    "conservation": {
@@ -919,13 +1199,17 @@
    "taxonomy": {
     "detail": "exact Paullinia cururu L.",
     "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
    }
   },
-  "tried": "2026-12-07"
+  "tried": "2026-12-08"
  },
  "Poa macrocalyx": {
-  "attempts": 2,
-  "hold_until": "2027-01-06",
+  "attempts": 3,
+  "hold_until": "2027-01-07",
   "reason": "picture",
   "steps": {
    "conservation": {
@@ -947,9 +1231,13 @@
    "taxonomy": {
     "detail": "exact Poa macrocalyx Trautv. & C.A.Mey.",
     "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
    }
   },
-  "tried": "2026-12-07"
+  "tried": "2026-12-08"
  },
  "Primula concinna": {
   "attempts": 1,
@@ -980,8 +1268,8 @@
   "tried": "2026-12-07"
  },
  "Pseudolycaena damo": {
-  "attempts": 2,
-  "hold_until": "2027-01-06",
+  "attempts": 3,
+  "hold_until": "2027-01-07",
   "reason": "picture",
   "steps": {
    "conservation": {
@@ -1003,13 +1291,17 @@
    "taxonomy": {
     "detail": "exact Pseudolycaena damo",
     "result": "found"
+   },
+   "trophic": {
+    "detail": "2 (its order (Lepidoptera) eats plants as a rule)",
+    "result": "found"
    }
   },
-  "tried": "2026-12-07"
+  "tried": "2026-12-08"
  },
  "Psychotria calva": {
-  "attempts": 1,
-  "hold_until": "2027-01-06",
+  "attempts": 2,
+  "hold_until": "2027-01-07",
   "reason": "picture",
   "steps": {
    "conservation": {
@@ -1031,13 +1323,17 @@
    "taxonomy": {
     "detail": "exact Psychotria calva Hiern",
     "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
    }
   },
-  "tried": "2026-12-07"
+  "tried": "2026-12-08"
  },
  "Psychotria horizontalis": {
-  "attempts": 2,
-  "hold_until": "2027-01-06",
+  "attempts": 3,
+  "hold_until": "2027-01-07",
   "reason": "picture",
   "steps": {
    "conservation": {
@@ -1059,13 +1355,17 @@
    "taxonomy": {
     "detail": "exact Psychotria horizontalis Sw.",
     "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
    }
   },
-  "tried": "2026-12-07"
+  "tried": "2026-12-08"
  },
  "Psychotria vogeliana": {
-  "attempts": 1,
-  "hold_until": "2027-01-06",
+  "attempts": 2,
+  "hold_until": "2027-01-07",
   "reason": "picture",
   "steps": {
    "conservation": {
@@ -1087,13 +1387,49 @@
    "taxonomy": {
     "detail": "exact Psychotria vogeliana Benth.",
     "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
    }
   },
-  "tried": "2026-12-07"
+  "tried": "2026-12-08"
+ },
+ "Pycnonotus goiavier": {
+  "attempts": 1,
+  "hold_until": "2027-01-07",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC0, DexDroid29)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "The yellow-vented bulbul, or eastern yellow-vented bulbul, is a member of the bu",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Pycnonotus goiavier (Scopoli, 1786)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-08"
  },
  "Rhododendron rubropilosum": {
-  "attempts": 1,
-  "hold_until": "2027-01-06",
+  "attempts": 2,
+  "hold_until": "2027-01-07",
   "reason": "picture",
   "steps": {
    "conservation": {
@@ -1115,13 +1451,17 @@
    "taxonomy": {
     "detail": "exact Rhododendron rubropilosum Hayata",
     "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
    }
   },
-  "tried": "2026-12-07"
+  "tried": "2026-12-08"
  },
  "Silene abyssinica": {
-  "attempts": 2,
-  "hold_until": "2027-01-06",
+  "attempts": 3,
+  "hold_until": "2027-01-07",
   "reason": "picture",
   "steps": {
    "conservation": {
@@ -1143,9 +1483,13 @@
    "taxonomy": {
     "detail": "exact Silene abyssinica (Hochst.) H.Neumayer",
     "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
    }
   },
-  "tried": "2026-12-07"
+  "tried": "2026-12-08"
  },
  "Silene petersonii": {
   "attempts": 1,
@@ -1175,9 +1519,73 @@
   },
   "tried": "2026-12-07"
  },
- "Solanum macrocarpon": {
+ "Solanum acaule": {
   "attempts": 1,
-  "hold_until": "2027-01-06",
+  "hold_until": "2027-01-07",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: item has no usable P18; gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Solanum acaule is a species of wild potato in the family Solanaceae, native to P",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Solanum acaule Bitter",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-08"
+ },
+ "Solanum candolleanum": {
+  "attempts": 1,
+  "hold_until": "2027-01-07",
+  "reason": "summary",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "inaturalist (CC0 1.0, Alfredo F. Fuentes Claros)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Solanum candolleanum Berthault",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-08"
+ },
+ "Solanum macrocarpon": {
+  "attempts": 2,
+  "hold_until": "2027-01-07",
   "reason": "picture",
   "steps": {
    "conservation": {
@@ -1199,9 +1607,13 @@
    "taxonomy": {
     "detail": "exact Solanum macrocarpon L.",
     "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
    }
   },
-  "tried": "2026-12-07"
+  "tried": "2026-12-08"
  },
  "Solanum stoloniferum": {
   "attempts": 1,
@@ -1316,8 +1728,8 @@
   "tried": "2026-12-07"
  },
  "Uapaca togoensis": {
-  "attempts": 1,
-  "hold_until": "2027-01-06",
+  "attempts": 2,
+  "hold_until": "2027-01-07",
   "reason": "picture",
   "steps": {
    "conservation": {
@@ -1339,8 +1751,12 @@
    "taxonomy": {
     "detail": "exact Uapaca togoensis Pax",
     "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
    }
   },
-  "tried": "2026-12-07"
+  "tried": "2026-12-08"
  }
 }
