@@ -33,10 +33,9 @@ def merge(place, gen, rows):
 
 
 def missing(place, gen, rows):
-    """Species the generated web has, with an eating link that carries evidence to a species the place has, but no row in the master list: what `merge` has to skip (owner 6 Dec: add the species first, through the species writer, then regenerate again). [{latin, name, tl}]: tl is 1 for a plant (it has a sun link), else None (the species writer, jobs/addspecies.py, works out an animal's level from its page and order: lib/trophic.py)."""
+    """Species the generated web has, with an eating link that carries evidence to a species the place has, but no row in the master list: what `merge` has to skip (owner 6 Dec: add the species first, through the species writer, then regenerate again). [{latin, name}]: no level (the species writer, jobs/addspecies.py, works it out from the page and the order: lib/trophic.py)."""
     have = {n['sp'] for n in place['nodes']}; gev = gen.get('ev') or {}; names = {n['id']: n for n in gen['nodes']}
     sid = lambda n: rows.get((n.get('latin') or n['name']).lower())
-    plants = {r[1] for r in gen['raw'] if len(r) == 3 and r[2] == 'r' and r[0] in names and names[r[0]].get('name', '').lower() == 'sunlight'} | {r[1] for r in gen['raw'] if len(r) == 3 and r[2] == 'r'}
     diet = {}   # eater -> the species it eats (a raw link is [eaten, eater])
     for r in gen['raw']:
         if len(r) == 2 and '%s>%s' % (r[0], r[1]) in gev: diet.setdefault(r[1], set()).add(r[0])
@@ -45,8 +44,8 @@ def missing(place, gen, rows):
         if len(r) != 2 or '%s>%s' % (r[0], r[1]) not in gev: continue
         for x, y in ((r[0], r[1]), (r[1], r[0])):
             if x in names and y in names and not sid(names[x]) and sid(names[y]) in have and (names[x].get('latin') or names[x]['name']) and x not in out:
-                n = names[x]; tl = 1 if x in plants else None   # an animal has no level from here: its links in this web are only the ones a record was found for, so having only plant links does not make it a plant-eater (7 Dec: a shrew, a tit-babbler and a bulbul were given 2); a person or a rule sets it
-                out[x] = {'latin': n.get('latin') or n['name'], 'name': n['name'], 'tl': tl}
+                n = names[x]   # no level: the species writer (jobs/addspecies.py, lib/trophic.py) works it out for every species, plants and animals alike (owner 8 Dec). An animal has no level from here: its links in this web are only the ones a record was found for, so having only plant links does not make it a plant-eater (7 Dec: a shrew, a tit-babbler and a bulbul were given 2); a person or a rule sets it
+                out[x] = {'latin': n.get('latin') or n['name'], 'name': n['name']}
     return sorted(out.values(), key=lambda m: m['latin'])
 
 

@@ -17,12 +17,12 @@ class Missing(unittest.TestCase):
     def test_a_species_with_a_sourced_link_and_no_row_is_reported(self):
         rows = {k: v for k, v in ROWS.items() if k != 'wolf'}
         m = T.missing(PLACE, gen(), rows)
-        self.assertEqual([x['name'] for x in m], ['Wolf']); self.assertIsNone(m[0]['tl'])
+        self.assertEqual([x['name'] for x in m], ['Wolf']); self.assertNotIn('tl', m[0])
 
     def test_a_missing_eater_of_plants_only_gets_no_level(self):   # a raw link is [eaten, eater]; only plant links in the web does not make an animal a plant-eater (a shrew, 7 Dec)
         g = gen(); g['nodes'].append({'id': 'rabbit', 'name': 'Rabbit', 'xh': .5}); g['raw'] += [['sun', 'oak', 'r'], ['oak', 'rabbit']]; g['ev']['oak>rabbit'] = ['g', 'a', 'b']
-        m = {x['name']: x['tl'] for x in T.missing(PLACE, g, ROWS)}
-        self.assertIsNone(m['Rabbit'])
+        m = {x['name']: x for x in T.missing(PLACE, g, ROWS)}
+        self.assertNotIn('tl', m['Rabbit'])
 
     def test_nothing_is_reported_when_every_species_has_a_row(self): self.assertEqual(T.missing(PLACE, gen(), ROWS), [])
 
