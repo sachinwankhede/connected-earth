@@ -79,12 +79,15 @@ def from_osm(e, qid):
     r = json.loads(get('https://nominatim.openstreetmap.org/search?format=jsonv2&polygon_geojson=1&polygon_threshold=0.0005&extratags=1&limit=6&q=' + urllib.parse.quote(q)))
     time.sleep(1.1)
     want = toks(e['name']); best = None
+    WHY.append('osm: %d result(s) for %r' % (len(r), q))
     for x in r:
         g = x.get('geojson') or {}
-        if g.get('type') not in ('Polygon', 'MultiPolygon'): continue
+        nm = x.get('name', '') or x.get('display_name', '').split(',')[0]
+        if g.get('type') not in ('Polygon', 'MultiPolygon'): WHY.append('%s: %s, not a polygon' % (nm[:40], g.get('type'))); continue
         if qid and (x.get('extratags') or {}).get('wikidata') == qid: return rings_of(g), osm_page(x)
-        near = km(e['lat'], e['lon'], float(x['lat']), float(x['lon'])) < 30
+        d_km = km(e['lat'], e['lon'], float(x['lat']), float(x['lon'])); near = d_km < 30
         t = toks(x.get('name', '') or x.get('display_name', '').split(',')[0])
+        WHY.append('%s: %s/%s, %.0f km away, name match %.2f%s' % (nm[:40], x.get('category'), x.get('type'), d_km, len(want & t) / len(want | t) if (want | t) else 0, ', refused by the kind rule' if oc.refuses(e['name'], nm) else ''))
         if oc.refuses(e['name'], x.get('name', '') or x.get('display_name', '').split(',')[0]): continue   # same rule as PAD-US (#977)
         if near and want and len(want & t) / len(want | t) >= 0.5 and x.get('category') in ('boundary', 'leisure', 'landuse', 'natural') and best is None: best = (rings_of(g), osm_page(x))
     return best or (None, None)
@@ -101,11 +104,12 @@ def places(root=ROOT):
         if not f.endswith('.json') or f in ('links.json', 'order.json', 'species.json', 'bounds.json'): continue
         e = json.load(open(os.path.join(d, f)))
         if e.get('park') and e.get('lat') is not None and e.get('name'): yield e
+WHY = []   # why the last lookup found nothing: one short entry per source or candidate (a miss prints them; 8 Dec: 27 places came back 'none' with no reason in the log)
 def outline_for(e):
     """The outline of one place from the two open sources, in order (Wikidata P3896, then OpenStreetMap): -> (packed rings, source, page) or (None, None, None) (#1286: data-addplaces uses it for a place outside the US)."""
-    rings = None; src = None; page = None
+    rings = None; src = None; page = None; del WHY[:]
     try:
-        qid, shape = wikidata(e)
+        qid, shape = wikidata(e); WHY.append('wikidata: %s' % ('no Wikipedia source on the place' if qid is None and shape is None and not any('en.wikipedia.org/wiki/' in x.get('url', '') for x in e.get('sources', [])) else 'item %s, map boundary %s' % (qid, 'yes' if shape else 'no')))
         if shape:
             rings = from_commons(shape); src = 'wikidata'; page = 'https://www.wikidata.org/wiki/' + qid
         if not rings:
@@ -113,6 +117,7 @@ def outline_for(e):
     except Exception as ex: print('ERR', e['id'], ex, flush=True)
     if rings and not plausible(e, rings): print('far from the place, dropped', e['id'], e['name'], src, flush=True); rings = None
     packed = pack(rings) if rings else []
+    if not packed: print('no outline why', e['id'], ' | '.join(WHY) or 'no entries', flush=True)
     return (packed, src, page) if packed else (None, None, None)
 def run(want=(), root=ROOT, now=None):
     """Find the outline of every park without one (the places named in `want` when given), write the file and its credit record, record a miss for the rest. Returns (got, missing places)."""
