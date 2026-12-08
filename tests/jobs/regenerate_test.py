@@ -79,4 +79,27 @@ class Cap(unittest.TestCase):
             self.assertEqual(rc, code); self.assertIn('give 1 to 100 place ids', buf.getvalue())
 
 
+class Radius(unittest.TestCase):
+    def _main(self, ids):
+        import io, contextlib
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf): rc = T.main(['--ids', ids, '--dry'])
+        return rc, buf.getvalue()
+
+    def test_a_radius_that_is_not_a_number_or_out_of_range_is_refused(self):
+        for ids in ('a:x', 'a:0', 'a:-5', 'a:1001'):
+            rc, out = self._main(ids); self.assertEqual(rc, 1, ids); self.assertIn('input error', out)
+
+    def test_the_radius_reaches_the_build_only_for_a_place_with_no_outline(self):
+        root = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
+        no_outline, with_outline = 'whaldabra', 'whkilimanjaro'   # a place without and one with a file in data/outlines
+        if not (os.path.exists(os.path.join(root, 'data/places', no_outline + '.json')) and os.path.exists(os.path.join(root, 'data/places', with_outline + '.json'))): self.skipTest('places not in this checkout')
+        has = lambda i: os.path.exists(os.path.join(root, 'data/outlines', i + '.json'))
+        if has(no_outline) or not has(with_outline): self.skipTest('outline files changed')
+        seen = {}
+        def build(cand, pid, full, work, outline): seen[pid] = (cand.get('radius'), bool(outline)); return None, 'stub'
+        T.run(root, [no_outline, with_outline], dry=True, build=build, radii={no_outline: 40, with_outline: 40})
+        self.assertEqual(seen[no_outline], (40, False)); self.assertEqual(seen[with_outline], (None, True))
+
+
 if __name__ == '__main__': unittest.main()
