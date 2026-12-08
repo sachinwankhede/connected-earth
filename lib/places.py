@@ -12,7 +12,7 @@ Layers: a place asks the species process (lib/species_rows.py) for the row of ev
   ensure(cand, gather, ...)  add a place whole or not at all. `gather(cand, pid)` (jobs/addplace.py in production, fakes in the tests) runs every step but identity without writing and returns
                    (steps, place, commit): steps {species, web, outline, picture, article: {result, detail}}, the place file's content, and commit(), which writes what belongs to it (outline,
                    picture, food-web records). Every required step is run and recorded; if one is missing the candidate is refused and written to the ledger (data/ledger/place.json).
-  admission(p)     the rules for being on the main app (floors, link evidence; lib/admission.py): an add must meet them, an update must not add a problem.
+  admission(p)     bad data (a link with no record) is refused for every place; missing data (the floors) only for a place that is not pilot, so a pilot place may be short and a change to stage main must meet the floors (lib/admission.py; owner 8 Dec): an add must meet them, an update must not add a problem.
   update(pid, changes)   change fields of a place; the place as it would be afterwards is checked before the file is written.
   delete(pid)      remove a place, refused while a journey ends in it; the file, its order entry, outline and picture records go together.
 
@@ -146,7 +146,7 @@ class Places:
         if not hasattr(self, '_stab'): self._stab = species.table(self.root)
         try: full = species.join(json.loads(json.dumps(p)), self._stab)
         except (KeyError, TypeError, ValueError, SystemExit): full = p   # a place with a node that has no row is refused by check_place; here it only means the join cannot run
-        return admission.problems(full, lambda n: n.get('tl') or 0)
+        return admission.problems(full, lambda n: n.get('tl') or 0, pilot=full.get('stage') == 'pilot')   # bad data is refused everywhere; the floors only for a place that is not pilot (owner 8 Dec)
 
     def _tax(self):
         if not hasattr(self, '_taxo'):

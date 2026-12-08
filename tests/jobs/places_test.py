@@ -226,6 +226,14 @@ class Admission(Base):
         self.assertEqual(self.pl.admission(self.pl.places['p3']), [])
         r = self.pl.update('p3', {'ev': {}}); self.assertEqual((r['status'], r['reason']), ('refused', 'admission'))
 
+    def test_a_short_place_may_be_pilot_but_may_not_become_main_and_moving_to_pilot_is_allowed(self):   # owner 8 Dec: missing data is allowed in pilot, required for main; bad data never
+        pl = self.pl; ids = sorted(pl.places)
+        short = next((i for i in ids if pl.admission(pl.places[i])), None)
+        if short is None: self.skipTest('no short place in the fixture')
+        r = pl.update(short, {'stage': 'pilot'}); self.assertEqual(r['status'], 'updated', r)      # main to pilot: fine
+        self.assertEqual([w for w in pl.admission(pl.places[short]) if 'without evidence' not in w], [])   # as pilot it only has to be free of bad data
+        r = pl.update(short, {'stage': 'main'}); self.assertEqual((r['status'], r['reason']), ('refused', 'admission'))   # pilot to main while short
+
 
 class Improved(unittest.TestCase):
     """A problem the place already had, only smaller, is progress and not a new problem (#1326): a top-up that takes a place from 8 to 9 links is not refused."""
