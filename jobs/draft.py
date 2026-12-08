@@ -21,7 +21,7 @@ def cached(key,fn):
         t='%s.%d.%d.tmp'%(p,os.getpid(),__import__('threading').get_ident()); json.dump(v,open(t,'w')); os.replace(t,p)   # written whole, then moved into place
     return v
 G={'Mammals':359,'Birds':212,'Reptiles':11592253,'Amphibians':131,'Fish':204,'Insects':216,'Plants':7707728}
-LIM={'Mammals':20,'Birds':34,'Reptiles':10,'Amphibians':8,'Fish':14,'Insects':18,'Plants':30}
+LIM={'Mammals':40,'Birds':68,'Reptiles':20,'Amphibians':16,'Fish':28,'Insects':36,'Plants':60}
 def circ(lat,lon,rad):
     pts=[(lon+rad/(111.32*math.cos(math.radians(lat)))*math.cos(2*math.pi*i/16), lat+rad/110.57*math.sin(2*math.pi*i/16)) for i in range(16)]; pts.append(pts[0])
     return 'POLYGON(('+','.join('%.4f %.4f'%p for p in pts)+'))'
