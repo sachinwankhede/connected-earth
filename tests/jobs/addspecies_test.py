@@ -58,7 +58,7 @@ class Job(unittest.TestCase):
         self.assertEqual([s for s, _ in f.asked], ['picture', 'taxonomy', 'summary', 'conservation'])   # every step ran
         self.assertEqual(files(d), ['data/ledger/species.json'])
         rec = cl.Ledger('species', d).get('Eastern coyote')
-        self.assertEqual({k: v['result'] for k, v in rec['steps'].items()}, {'identity': 'found', 'picture': 'missing', 'taxonomy': 'missing', 'summary': 'found', 'conservation': 'found'})
+        self.assertEqual({k: v['result'] for k, v in rec['steps'].items()}, {'identity': 'found', 'picture': 'missing', 'taxonomy': 'missing', 'summary': 'found', 'trophic': 'found', 'conservation': 'found'})
         self.assertIn('gbif: refused', rec['steps']['picture']['detail'])   # the ledger says which source refused and why: the priority list for the next source
 
     def test_no_summary_refuses_and_no_conservation_does_not(self):
@@ -90,7 +90,7 @@ class Job(unittest.TestCase):
         self.assertEqual((res, bool(stopped), files(d)), ([], True, []))
 
     def test_one_bad_candidate_does_not_block_the_others_and_limit_counts_candidates(self):
-        d = tree(); res, _ = A.run([{'wiki': 'x', 'kind': 'thing'}, {'wiki': 'y', 'kind': 'taxon'}, TAXON], Fake(), d, dry=True, now=DAY, log=lambda *a: None)
+        d = tree(); res, _ = A.run([{'wiki': 'x', 'kind': 'thing'}, {'wiki': 'y', 'kind': 'taxon', 'tl': 9}, TAXON], Fake(), d, dry=True, now=DAY, log=lambda *a: None)
         self.assertEqual([r['status'] for r in res], ['refused', 'refused', 'added']); self.assertIn('kind must be', res[0]['reason']); self.assertIn('trophic level', res[1]['reason'])
         self.assertEqual(len(A.run([TAXON, dict(TAXON, wiki='B', latin='B b')], Fake(), tree(), dry=True, limit=1, log=lambda *a: None)[0]), 1)
 
@@ -181,3 +181,19 @@ class LatinFromPage(unittest.TestCase):
         self.assertEqual(res[0]['wiki'], 'Eastern coyote')
 
 if __name__ == '__main__': unittest.main()
+
+
+class Trophic(unittest.TestCase):
+    """A taxon with no level gets one from its page and order (lib/trophic.py), or is refused with the step 'trophic'."""
+    def test_a_butterfly_with_no_level_is_added_at_2_and_a_bird_page_that_says_nothing_is_refused(self):
+        class Bf(Fake):
+            def taxonomy(self, cand): return ({'kingdom': 'Animalia', 'rank': 'SPECIES', 'key': 5, 'match': 'exact', 'gname': 'x', 'src': 'gbif', 'at': '2026-11-22', 'order': 'Lepidoptera'}, '')
+            def summary(self, title): return ('A butterfly in the family Lycaenidae.', 'A butterfly in the family Lycaenidae.', '')
+        d = tree(); c = {'wiki': 'Pseudolycaena damo', 'kind': 'taxon', 'latin': 'Pseudolycaena damo'}
+        res, _ = A.run([c], Bf(), d, dry=False, now=DAY, log=lambda *a: None)
+        self.assertEqual(res[0]['status'], 'added'); self.assertEqual(res[0]['steps']['trophic']['result'], 'found')
+        class Bird(Bf):
+            def taxonomy(self, cand): return ({'kingdom': 'Animalia', 'rank': 'SPECIES', 'key': 6, 'match': 'exact', 'gname': 'x', 'src': 'gbif', 'at': '2026-11-22', 'order': 'Passeriformes'}, '')
+            def summary(self, title): return ('A small bird.', 'A small bird in a long enough sentence.', '')
+        d = tree(); res, _ = A.run([{'wiki': 'Some tit', 'kind': 'taxon', 'latin': 'Parus minor x'}], Bird(), d, dry=False, now=DAY, log=lambda *a: None)
+        self.assertEqual((res[0]['status'], res[0]['reason']), ('refused', 'trophic'))

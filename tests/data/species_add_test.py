@@ -13,7 +13,7 @@ def row(latin, name, wiki, sk='taxon', **kw):
 def good(cand, sid):
     """a gather that finds everything and writes nothing until commit() is called"""
     wrote = []
-    steps = {s: {'result': 'found', 'detail': 'fake'} for s in ('picture', 'taxonomy', 'summary', 'conservation')}
+    steps = {s: {'result': 'found', 'detail': 'fake'} for s in ('picture', 'taxonomy', 'summary', 'trophic', 'conservation')}
     return steps, row(cand['latin'], cand['name'], cand['wiki'], sk=cand['kind']), lambda: wrote.append(sid)
 
 class Base(unittest.TestCase):
