@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """regenerate.py: look for new data for places that already exist and make them better (#1326; owner 6 Dec: "regenerate .. looks for new data for existing place and makes it better, follows all rules"). One operation of the place writer (lib/places.py): `merge` is the pure step, the web is built by jobs/addplace.py `build_web` with today's rules (species from the outline plus 2 km, GloBI and Wikipedia links).
 For a place that misses a P7 floor, the species recorded in its area (jobs/draft.py: outline plus 2 km, else the circle) and who eats whom (GloBI, Wikipedia `w`) are built in a scratch folder like a new place. `merge` then adds only what the place does not have: a species with a row of the master list and at least one eating link that carries evidence, with that link and its evidence, and for a plant the link from the sun. Nothing without a source, nothing removed, no node left without a link; the writer refuses the result if admission gets worse.
-Usage: regenerate.py --ids "madagascar|labigcypress" [--dry] [--out result.json]   (run from the repository root)"""
+Usage: regenerate.py --ids "madagascar|labigcypress" (`id:km` gives a search radius for a place with no outline) [--dry] [--out result.json]   (run from the repository root)"""
 import json, os
 
 
@@ -63,8 +63,8 @@ def where(p):
     return ({'country': name}, name) if name and not str(name).isdigit() else (None, None)
 
 
-def run(root, ids, dry=False, build=None):
-    """One result per id from the place writer: the place with the sourced species and links it lacked, or why nothing was added. `build(cand, pid, full, work, outline)` is addplace.build_web unless a test passes another."""
+def run(root, ids, dry=False, build=None, radii=None):
+    """One result per id from the place writer: the place with the sourced species and links it lacked, or why nothing was added. `build(cand, pid, full, work, outline)` is addplace.build_web unless a test passes another. `radii` maps a place id to a search radius in km, used only when the place has no outline (the circle is the fallback of rule 1; a place with an outline is searched by its outline)."""
     import sys, tempfile, shutil
     here = os.path.dirname(os.path.abspath(__file__)); [sys.path.insert(0, os.path.join(os.path.dirname(here), d)) for d in ('lib', 'build', 'jobs')]
     import places as PL, species
@@ -77,7 +77,9 @@ def run(root, ids, dry=False, build=None):
         extra, full = where(p)
         if not full: out.append({'id': pid, 'status': 'refused', 'reason': 'unknown state or country'}); continue
         o = os.path.join(root, 'data', 'outlines', pid + '.json'); rings = json.load(open(o)).get('r') if os.path.exists(o) else None
-        cand = dict(name=p['name'], lat=p['lat'], lon=p['lon'], kind=p.get('kind'), **extra); work = tempfile.mkdtemp(prefix='regenerate-')
+        cand = dict(name=p['name'], lat=p['lat'], lon=p['lon'], kind=p.get('kind'), **extra)
+        if not rings and (radii or {}).get(pid): cand['radius'] = radii[pid]
+        work = tempfile.mkdtemp(prefix='regenerate-')
         try: gen, why = build(cand, pid, full, work, rings)
         finally: shutil.rmtree(work, ignore_errors=True)
         if not gen: out.append({'id': pid, 'status': 'refused', 'reason': 'web: %s' % why}); continue
@@ -92,9 +94,15 @@ def run(root, ids, dry=False, build=None):
 def main(argv=None):
     import argparse
     ap = argparse.ArgumentParser(); ap.add_argument('--ids', required=True); ap.add_argument('--dry', action='store_true'); ap.add_argument('--out')
-    a = ap.parse_args(argv); ids = [i for i in a.ids.split('|') if i]
+    a = ap.parse_args(argv); ids = []; radii = {}
+    for t in [i for i in a.ids.split('|') if i]:   # `id` or `id:km`
+        i, _, km = t.partition(':'); ids.append(i)
+        if km:
+            try: radii[i] = float(km)
+            except ValueError: print('input error: %r is not a radius in km' % km); return 1
+            if not 0 < radii[i] <= 1000: print('input error: the radius of %s is %s km; give 1 to 1000' % (i, km)); return 1
     if not ids or (not a.dry and len(ids) > MAX_LIVE): print('input error: give 1 to %d place ids' % MAX_LIVE); return 1
-    res = run('.', ids, a.dry)
+    res = run('.', ids, a.dry, radii=radii)
     for r in res: print(json.dumps(r, ensure_ascii=False))
     n = {}; [n.__setitem__(r['status'], n.get(r['status'], 0) + 1) for r in res]
     print('summary: %s%s' % (', '.join('%d %s' % (v, k) for k, v in sorted(n.items())), ' (dry run: nothing written)' if a.dry else ''))
