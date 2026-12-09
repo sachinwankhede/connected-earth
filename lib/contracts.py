@@ -25,6 +25,7 @@ SPECIES_REQUIRED = {k: tuple(v) for k, v in _C['species']['required'].items()}  
 SPECIES_OPTIONAL = tuple(_C['species']['optional'])   # run and recorded, never a reason to refuse
 
 PLACE_REQUIRED = tuple(_C['place']['required'])   # the steps a place needs before it is added (identity always runs first; docs/ADD-PLACE.md)
+PLACE_PILOT_MIN_NODES = _C['place']['pilotMinNodes']; PLACE_PILOT_MIN_SPECIES = _C['place']['pilotMinSpecies']   # a pilot place may be unfinished (owner 9 Dec: missing data is allowed in pilot), but it must still be a food web: an abiotic and a decomposer node and at least one plant and one animal
 PLACE_MIN_NODES = _C['place']['minNodes']   # a food web smaller than this is refused: `web`
 PLACE_FLOORS = {k: (v['species'], v['plants'], v['links']) for k, v in _C['place']['floors'].items()}   # (species, plants, links) a place needs, with an official list (`official`) or without (`other`) (docs/PROMOTION.md, DATA-RULES P7)
 PLACE_SAME_NAME_KM = _C['place']['sameNameKm']; PLACE_NEAR_KM = _C['place']['nearKm']   # duplicate distances (lib/places.py identify)

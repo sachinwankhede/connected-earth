@@ -6,7 +6,7 @@ Usage: addplace.py --candidates '[{"name": "Moraine Hills State Park", "state": 
 A candidate is a place and nothing about its species. Identity runs first (a duplicate stops the candidate before any download). For each new candidate `gather` runs every step and records it:
   web      the species recorded near the point (GBIF) and who eats whom (GloBI), built by jobs/draft.py and jobs/autogen.py in a scratch folder, with common names (jobs/names.py)
   species  every node's organism is the row of the master list (by Latin name or name); a node whose species has no row is LEFT OUT (add the species with data-addspecies first, then run again); the place keeps
-           only the nodes that have a row and must still have at least contracts.PLACE_MIN_NODES of them
+           only the nodes that have a row and must still have at least contracts.PLACE_PILOT_MIN_NODES of them (a new place is pilot)
   article  the place's own Wikipedia article (jobs/wikinames.py: the title must name a park, lie within 25 km and be close to the name); no article, no place
   outline  the boundary (jobs/bounds.py, PAD-US)
   picture  a licensed place picture (jobs/placepictures.py sources, lib/place_sources.py), looked for in a scratch folder
@@ -156,7 +156,7 @@ def gather_for(root, key='', dry=False):
             if not place: steps['web'] = {'result': 'missing', 'detail': why}; skip('species', 'article', 'outline', 'picture'); return steps, None, lambda: None
             steps['web'] = {'result': 'found', 'detail': '%d nodes built' % len(place['nodes'])}
             nodes, raw, ev, out = resolve_nodes(place, tab)
-            steps['species'] = {'result': 'found' if len(nodes) >= contracts.PLACE_MIN_NODES else 'missing', 'detail': '%d nodes have a row; left out (no row, add with data-addspecies): %s' % (len(nodes), ', '.join(out) or 'none')}
+            steps['species'] = {'result': 'found' if len(nodes) >= contracts.PLACE_PILOT_MIN_NODES else 'missing', 'detail': '%d nodes have a row; left out (no row, add with data-addspecies): %s' % (len(nodes), ', '.join(out) or 'none')}
             place.update(nodes=nodes, raw=raw, ev=ev, park=True, level='local', stage='pilot')
             pg, note = article_step(place, full, cand.get('wiki'))
             if pg:

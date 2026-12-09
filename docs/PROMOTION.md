@@ -42,3 +42,5 @@ Known limit: species are sightings within a circle around each park point, not s
 2. Nutrient flows by hand: salmon into forests, whale falls, seabird guano, river silt to deltas, Saharan dust.
 3. Each journey written from cited sources, one sentence per place (`jobs/journeyresearch.py` gathers the source material).
 4. Review in batches of about 20.
+
+**Pilot minimum (owner 9 Dec, #1366).** A pilot place may be an unfinished food web: missing data is allowed in pilot. It must still be a food web: at least 4 nodes, an abiotic and a decomposer node, at least 2 species with one plant and one animal, and every link sourced. Below that it is refused everywhere (the writer, the validator, `addplace`). A main place keeps the full minimum (10 to 34 species and the floors above). The upper limit of 34 species applies to both. The numbers are `pilotMinNodes` and `pilotMinSpecies` in `lib/contracts.json`.
