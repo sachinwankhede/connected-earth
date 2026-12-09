@@ -27,6 +27,12 @@ def counts(place, tl_of):
     return len(sp), len(pl), len(links), fam, sum(1 for r in links if key(r) not in ev or (ev[key(r)] or [''])[0] == 'a')
 
 
+def implausible_link(eaten, eater):
+    """Why a link joining these two species (taxonomy rows) cannot be right, or None (#1410, owner 9 Dec: bad data is never allowed): a whale, dolphin or porpoise (order Cetacea) does not eat a land plant. Sirenians are left out: they graze seagrass and mangrove. Narrow on purpose: it fires only where the taxonomy settles it."""
+    if (eater or {}).get('order') == 'Cetacea' and (eaten or {}).get('kingdom') == 'Plantae': return 'a cetacean does not eat a plant'
+    return None
+
+
 def bad(place, tl_of):
     """BAD data: wrong or unsupported, never allowed in main or in pilot (owner 8 Dec 2026): a feeding link with no record behind it."""
     noev = counts(place, tl_of)[4]

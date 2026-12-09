@@ -134,6 +134,9 @@ class Places:
         for a, b in ((r[0], r[1]) for r in (p.get('raw') or []) if len(r) >= 2):
             if a not in known or b not in known: errs.append('link %s -> %s names a node the place does not have' % (a, b))
         sp = {n.get('id'): n.get('sp') for n in nodes}
+        for r in (p.get('raw') or []):   # #1410: a link the taxonomy shows cannot be right
+            why = len(r) >= 2 and admission.implausible_link(self._tax().get(sp.get(r[0])), self._tax().get(sp.get(r[1])))
+            if why: errs.append('link %s -> %s: %s' % (r[0], r[1], why))
         for r in (p.get('raw') or []):   # D6: an obligate scavenger only scavenges
             if len(r) >= 2 and (len(r) < 3 or r[2] != 's') and contracts.obligate_scavenger(self._tax().get(sp.get(r[1]))):
                 errs.append('link %s -> %s: %s is an obligate scavenger, so the link is scavenged (kind s), not eaten (D6)' % (r[0], r[1], sp.get(r[1])))

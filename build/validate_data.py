@@ -84,6 +84,24 @@ def place_admission(root):
             if w: out.append((f[:-5], w))
     return out
 
+def implausible_links(root):
+    """['place: eaten -> eater: why'] for links the taxonomy shows cannot be right (#1410, lib/admission.implausible_link); none are allowed, in main or pilot."""
+    here = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(os.path.dirname(here), 'lib'))
+    import admission
+    try: tax = json.load(open(os.path.join(root, 'data', 'species', 'taxonomy.json'), encoding='utf-8'))
+    except (OSError, ValueError): return []
+    out = []; full = os.path.join(root, 'data/places')
+    for f in sorted(os.listdir(full)) if os.path.isdir(full) else []:
+        if not f.endswith('.json'): continue
+        try: e = json.load(open(os.path.join(full, f)))
+        except (OSError, ValueError): continue
+        if not isinstance(e, dict) or not e.get('nodes'): continue
+        sp = {n.get('id'): n.get('sp') for n in e['nodes'] if isinstance(n, dict)}
+        for r in e.get('raw') or []:
+            why = len(r) >= 2 and admission.implausible_link(tax.get(sp.get(r[0])), tax.get(sp.get(r[1])))
+            if why: out.append('%s: %s -> %s (%s -> %s): %s' % (f[:-5], r[0], r[1], sp.get(r[0]), sp.get(r[1]), why))
+    return out
+
 def place_errors(root):
     errs = []; full = os.path.join(root, 'data/places')
     for f in sorted(os.listdir(full)) if os.path.isdir(full) else []:
@@ -96,6 +114,8 @@ def place_errors(root):
     if len(short) > PLACE_ADMISSION_LIMIT: errs.append('places that miss the floors or the link records: %d, over the limit of %d (P7): a place is added through lib/places.py, which refuses one. First: %s' % (len(short), PLACE_ADMISSION_LIMIT, ', '.join('%s (%s)' % (i, w[0]) for i, w in short[:5])))
     unsourced = [i for i, w in short if any(x.endswith('links without evidence') for x in w)]
     if len(unsourced) > PLACE_UNSOURCED_LIMIT: errs.append('places with a feeding link that has no record: %d, over the limit of %d (P7, place rule 2): a link needs a GloBI record or a Wikipedia sentence; the place writer refuses one without. First: %s' % (len(unsourced), PLACE_UNSOURCED_LIMIT, ', '.join(unsourced[:5])))
+    bad_links = implausible_links(root)
+    if bad_links: errs.append('%d link(s) the taxonomy shows cannot be right (#1410), none are allowed: %s' % (len(bad_links), '; '.join(bad_links[:5])))
     pairs = place_pairs(root)
     if len(pairs) > PLACE_DUPLICATE_LIMIT: errs.append('places that are the same place: %d pairs, over the limit of %d (P3): add places through lib/places.py, which refuses a duplicate. Pairs: %s' % (len(pairs), PLACE_DUPLICATE_LIMIT, ', '.join('%s/%s' % p for p in pairs[:5])))
     return errs
