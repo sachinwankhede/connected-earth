@@ -19,7 +19,7 @@ def parse(text):
 
 def run(root, items, dry=False):
     w = PL.Places(root)
-    return [w.update(i['id'], i['set'], dry=dry) for i in items]
+    return [w.update(i['id'], i['set'], dry=dry, area=i.get('area')) for i in items]
 
 
 def main(argv=None):
