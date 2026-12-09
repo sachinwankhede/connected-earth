@@ -140,6 +140,18 @@ class Promote(unittest.TestCase):
         self.assertEqual(T.promote(self.W([]), {}, ch), ch)          # a main place stays as it is
 
 
+class PromoteWithoutChange(unittest.TestCase):
+    def test_a_ready_pilot_place_moves_to_main_even_when_regenerate_finds_nothing_new(self):   # owner 9 Dec
+        import json as J, sys
+        root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+        sys.path.insert(0, os.path.join(root, 'lib')); sys.path.insert(0, os.path.join(root, 'build'))
+        import places as PL
+        w = PL.Places(root); pid = next((i for i, e in w.places.items() if e.get('stage') == 'pilot' and not w.admission(dict(e, stage='main')) and e.get('nodes')), None)
+        if not pid: self.skipTest('no ready pilot place')
+        out = T.run(root, [pid], dry=True, build=lambda *a, **k: ({'nodes': [], 'raw': [], 'ev': {}}, None), evidence=lambda *a, **k: ({}, []))
+        self.assertEqual((out[0]['status'], out[0].get('promoted')), ('updated', True), out[0])
+
+
 class Evidence(unittest.TestCase):
     def test_gbif_evidence_records_an_occurrence_and_lists_species_without_one(self):   # #1456
         import json as J, re
