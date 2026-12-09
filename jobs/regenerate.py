@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """regenerate.py: look for new data for places that already exist and make them better (#1326; owner 6 Dec: "regenerate .. looks for new data for existing place and makes it better, follows all rules"). One operation of the place writer (lib/places.py): `merge` is the pure step, the web is built by jobs/addplace.py `build_web` with today's rules (species from the outline plus 2 km, GloBI and Wikipedia links).
 For a place that misses a P7 floor, the species recorded in its area (jobs/draft.py: outline plus 2 km, else the circle) and who eats whom (GloBI, Wikipedia `w`) are built in a scratch folder like a new place. `merge` then adds only what the place does not have: a species with a row of the master list and at least one eating link that carries evidence, with that link and its evidence, and for a plant the link from the sun. Nothing without a source, nothing removed, no node left without a link; the writer refuses the result if admission gets worse.
+Shared steps (owner 9 Dec, #1456: regenerate reuses, never copies): the search shape is `search_shape` (over jobs/draft.py), a species in a shape is `gbif_record`, the list of a place's species is `lib/place_inputs.species_of`; a new mode calls these.
 Usage: regenerate.py --ids "madagascar|labigcypress" (`id:km` gives a search radius for a place with no outline; `id:check` reports the species of a place with no sighting inside its outline plus 2 km (Rule 1, nothing written); `id:auto` takes it from the place's area on Wikidata, 6 km when none is on record, none when over 50 km) [--dry] [--out result.json]   (run from the repository root)"""
-import json, os
+import json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 
 def merge(place, gen, rows):
@@ -118,7 +120,7 @@ def rule1_check(place, rings, root, getj=None):
     """Rule 1 for a stored place (owner 9 Dec, #1440): which of its species (species-rank rows with a GBIF key) have no sighting inside the outline plus 2 km. An official-list place is not checked (its species come from the list). {'checked': n, 'outside': [latin], 'why': str|None}."""
     import outlinegeom, species as _sp
     if (place.get('notes') or '').lower().count('official') and 'checklist' in (place.get('notes') or '').lower(): return {'checked': 0, 'outside': [], 'why': 'official list'}
-    wkt = outlinegeom.search_wkt(rings)
+    wkt = search_shape(place, rings)[0] if rings else None
     if not wkt: return {'checked': 0, 'outside': [], 'why': 'the outline gives no search shape'}
     getj = getj or _gbif_json
     tab = _sp.table(root); tax = json.load(open(os.path.join(root, 'data', 'species', 'taxonomy.json')))
@@ -133,21 +135,31 @@ def rule1_check(place, rings, root, getj=None):
     for latin, k in mine:
         if k in keys: continue
         if truncated:   # the facet was cut off: ask for this species alone
-            d = getj('https://api.gbif.org/v1/occurrence/search?limit=0&hasCoordinate=true&occurrenceStatus=PRESENT&taxonKey=%d&geometry=%s' % (k, urllib.parse.quote(wkt)))
-            if d is None or d.get('count', 0) > 0: continue
+            n = gbif_record(k, wkt, getj)[0]
+            if n is None or n > 0: continue
         out.append(latin)
     far = []   # outside even within 25 km of the outline: the real suspects; the others have only no sighting recorded close to it (GBIF coverage of a small park is thin)
     if out:
-        wide = outlinegeom.search_wkt(rings, margin_km=25.0)
+        wide = search_shape(place, rings, margin=25.0)[0]
         wk = species_keys_in_area(wide, getj)[0] if wide else set()
-        far = [l for l, k in mine if l in out and k not in wk and (getj('https://api.gbif.org/v1/occurrence/search?limit=0&hasCoordinate=true&occurrenceStatus=PRESENT&taxonKey=%d&geometry=%s' % (k, urllib.parse.quote(wide))) or {}).get('count', 0) == 0]
+        far = [l for l, k in mine if l in out and k not in wk and (gbif_record(k, wide, getj)[0] or 0) == 0]
     return {'checked': len(mine), 'outside': out, 'far': far, 'why': None}
 
 
-def _circle_wkt(lat, lon, km=6.0, n=24):
-    import math
-    kx = 111.32 * math.cos(math.radians(lat)); pts = [(lon + km * math.cos(2 * math.pi * i / n) / kx, lat + km * math.sin(2 * math.pi * i / n) / 111.32) for i in range(n)]
-    pts.append(pts[0]); return 'POLYGON((%s))' % ','.join('%.5f %.5f' % q for q in pts)
+def search_shape(place, rings, km=6.0, margin=2.0):
+    """(WKT, label) of where a species counts as recorded in a place: the outline plus `margin` km, else a circle of `km` round the point. One definition for the build (jobs/draft.py), Rule 1 and the evidence (#1456)."""
+    import draft
+    wkt, how = draft.search_area({'outline': rings, 'margin': margin})
+    return (wkt, 'outline') if wkt else (draft.circ(place['lat'], place['lon'], km), 'circle%g' % km)
+
+
+def gbif_record(key, wkt, getj=None):
+    """(number of records, ID of the first) of a species (GBIF taxon key) inside `wkt`; None for the count when GBIF did not answer. The one species query of this module."""
+    import urllib.parse
+    d = (getj or _gbif_json)('https://api.gbif.org/v1/occurrence/search?limit=1&hasCoordinate=true&occurrenceStatus=PRESENT&taxonKey=%d&geometry=%s' % (int(key), urllib.parse.quote(wkt)))
+    if d is None: return None, None
+    r = d.get('results') or []
+    return d.get('count', len(r)), (r[0].get('key') if r else None)
 
 
 def _sp_rows(root):
@@ -157,10 +169,9 @@ def _sp_rows(root):
 
 def gbif_evidence(place, rings, root, getj=None, km=6.0, have=None):
     """A GBIF record for each species of the place that has no area evidence yet (#1456): `gbif:<taxon key>:<shape>:<occurrence ID>`, verifiable at gbif.org/occurrence/<ID>. The shape is the outline plus 2 km (`outline`) or a circle round the point (`circle<km>`). Species rank only. Returns ({species row: evidence}, [latin of species with no record in the shape]); a species without a record is not removed, only listed."""
-    import outlinegeom, species as _sp, place_inputs, urllib.parse
+    import species as _sp, place_inputs
     getj = getj or _gbif_json
-    wkt, shape = (outlinegeom.search_wkt(rings), 'outline') if rings else (None, None)
-    if not wkt: wkt, shape = _circle_wkt(place['lat'], place['lon'], km), 'circle%g' % km
+    wkt, shape = search_shape(place, rings, km)
     tab = _sp.table(root); tax = json.load(open(os.path.join(root, 'data', 'species', 'taxonomy.json')))
     have = have if have is not None else ((place_inputs.PlaceInputs(root).recs.get(place['id']) or {}).get('area') or {})
     got, none = {}, []
@@ -168,10 +179,9 @@ def gbif_evidence(place, rings, root, getj=None, km=6.0, have=None):
         if sid in have: continue
         t = tax.get(sid) or {}
         if t.get('rank') != 'SPECIES' or not t.get('key'): continue
-        d = getj('https://api.gbif.org/v1/occurrence/search?limit=1&hasCoordinate=true&occurrenceStatus=PRESENT&taxonKey=%d&geometry=%s' % (int(t['key']), urllib.parse.quote(wkt)))
-        res = (d or {}).get('results') or []
-        if res and res[0].get('key'): got[sid] = 'gbif:%d:%s:%s' % (int(t['key']), shape, res[0]['key'])
-        elif d is not None: none.append((tab.get(sid) or {}).get('latin') or sid)
+        n, occ = gbif_record(t['key'], wkt, getj)
+        if occ: got[sid] = 'gbif:%d:%s:%s' % (int(t['key']), shape, occ)
+        elif n is not None: none.append((tab.get(sid) or {}).get('latin') or sid)
     return got, none
 
 

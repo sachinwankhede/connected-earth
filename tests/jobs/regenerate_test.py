@@ -158,7 +158,7 @@ class Evidence(unittest.TestCase):
         have = dict(got); g2, n2 = T.gbif_evidence(place, rings, root, getj=getj, have=have); self.assertEqual(len(g2) + len(have), len(got) + 1)   # species with evidence are not asked again; the one with no record is
 
     def test_a_place_without_an_outline_uses_a_circle(self):
-        w = T._circle_wkt(10.0, 20.0, 6.0); self.assertTrue(w.startswith('POLYGON((')); self.assertEqual(w.split(',')[0].split('((')[1].count(' '), 1)
+        w, how = T.search_shape({'lat': 10.0, 'lon': 20.0}, None, 6.0); self.assertEqual(how, 'circle6'); self.assertTrue(w.startswith('POLYGON((')); self.assertEqual(w.split(',')[0].split('((')[1].count(' '), 1)
 
 
 class Rule1(unittest.TestCase):
