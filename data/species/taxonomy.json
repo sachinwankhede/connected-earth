@@ -15492,6 +15492,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"cordia-sebestena": {
+"at": "2026-12-09",
+"class": "Magnoliopsida",
+"conf": 97,
+"family": "Cordiaceae",
+"gname": "Cordia sebestena L.",
+"key": 5341289,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Boraginales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "cordia-subcordata": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -21865,6 +21879,20 @@
 "family": "Tortricidae",
 "gname": "Eugnosta erigeronana (Riley, 1881)",
 "key": 10134865,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Lepidoptera",
+"phylum": "Arthropoda",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"eumaeus-atala": {
+"at": "2026-12-09",
+"class": "Insecta",
+"conf": 100,
+"family": "Lycaenidae",
+"gname": "Eumaeus atala (Poey, 1832)",
+"key": 5139909,
 "kingdom": "Animalia",
 "match": "exact",
 "order": "Lepidoptera",
@@ -30404,6 +30432,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"leptotes-cassius": {
+"at": "2026-12-09",
+"class": "Insecta",
+"conf": 100,
+"family": "Lycaenidae",
+"gname": "Leptotes cassius (Cramer, 1775)",
+"key": 5140033,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Lepidoptera",
+"phylum": "Arthropoda",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "leptotes-marina": {
 "at": "2026-11-04",
 "class": "Insecta",
@@ -38258,6 +38300,20 @@
 "family": "Cactaceae",
 "gname": "Opuntia rufida Engelm.",
 "key": 5384037,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Caryophyllales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"opuntia-stricta": {
+"at": "2026-12-09",
+"class": "Magnoliopsida",
+"conf": 99,
+"family": "Cactaceae",
+"gname": "Opuntia stricta (Haw.) Haw.",
+"key": 5384075,
 "kingdom": "Plantae",
 "match": "exact",
 "order": "Caryophyllales",
