@@ -24801,6 +24801,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"guatteria-punctata": {
+"at": "2026-12-09",
+"class": "Magnoliopsida",
+"conf": 99,
+"family": "Annonaceae",
+"gname": "Guatteria punctata (Aubl.) R.A.Howard",
+"key": 3155772,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Magnoliales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "guazuma-ulmifolia": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -34971,6 +34985,20 @@
 "rank": "GENUS",
 "src": "gbif"
 },
+"miconia-ciliata": {
+"at": "2026-12-09",
+"class": "Magnoliopsida",
+"conf": 97,
+"family": "Melastomataceae",
+"gname": "Miconia ciliata (Rich.) DC.",
+"key": 3869924,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Myrtales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "micranthes-petiolaris": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -43405,6 +43433,20 @@
 "family": "Passerellidae",
 "gname": "Pipilo maculatus Swainson, 1827",
 "key": 9709230,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Passeriformes",
+"phylum": "Chordata",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"pipra-pipra": {
+"at": "2026-12-09",
+"class": "Aves",
+"conf": 100,
+"family": "Pipridae",
+"gname": "Pipra pipra (Linnaeus, 1758)",
+"key": 2487639,
 "kingdom": "Animalia",
 "match": "exact",
 "order": "Passeriformes",
@@ -54403,6 +54445,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"sturnira-tildae": {
+"at": "2026-12-09",
+"class": "Mammalia",
+"conf": 100,
+"family": "Phyllostomidae",
+"gname": "Sturnira tildae de la Torre, 1959",
+"key": 2433334,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Chiroptera",
+"phylum": "Chordata",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "sturnus-vulgaris": {
 "at": "2026-11-04",
 "class": "Aves",
@@ -55646,6 +55702,20 @@
 "match": "exact",
 "order": "Ranunculales",
 "phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"thalurania-furcata": {
+"at": "2026-12-09",
+"class": "Aves",
+"conf": 100,
+"family": "Trochilidae",
+"gname": "Thalurania furcata (J.F.Gmelin, 1788)",
+"key": 2476533,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Apodiformes",
+"phylum": "Chordata",
 "rank": "SPECIES",
 "src": "gbif"
 },
