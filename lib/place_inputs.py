@@ -31,6 +31,12 @@ def species_of(place, tab=None):
     return sorted({n.get('sp') for n in (place.get('nodes') or []) if isinstance(n, dict) and n.get('sp') and (tab is None or (tab.get(n['sp']) or {}).get('sk', 'taxon') == 'taxon')})
 
 
+def _gbif_ok(v):
+    """`gbif:<taxon key>:<shape>:<occurrence ID>`: the occurrence ID makes it verifiable at gbif.org/occurrence/<ID> (#1456)."""
+    import re
+    return bool(re.fullmatch(r'gbif:\d+:(outline|circle[0-9.]+):\d+', v))
+
+
 def _tab(root):
     try:
         import rows
@@ -93,6 +99,8 @@ class PlaceInputs:
         errs, warns = [], []
         if not os.path.exists(os.path.join(self.root, *FILE)): return errs, warns   # nothing to check before the file exists
         ids = {pid for pid, _ in places(self.root)}
+        try: tax = json.load(open(os.path.join(self.root, 'data', 'species', 'taxonomy.json'), encoding='utf-8'))
+        except (OSError, ValueError): tax = {}
         for pid, why in self.stale_webs(): errs.append('%s: food web %s since its record in data/place_inputs.json (run: python3 build/species.py pack)' % (pid, why))
         for pid, r in sorted(self.recs.items()):
             if pid not in ids: errs.append('data/place_inputs.json: %s is not a place' % pid); continue
@@ -101,7 +109,9 @@ class PlaceInputs:
             sp = r.get('species')
             if sp is not None and not isinstance(sp, list): errs.append('%s: species baseline is not a list' % pid)
             a = r.get('area')
-            if a is not None and not (isinstance(a, dict) and all(isinstance(v, str) and (v in ('gbif', 'search') or v.startswith('https://en.wikipedia.org/')) for v in a.values())): errs.append('%s: area evidence is not gbif, search or an en.wikipedia.org address' % pid)
+            if a is not None and not (isinstance(a, dict) and all(isinstance(v, str) and (v in ('gbif', 'search') or v.startswith('https://en.wikipedia.org/') or _gbif_ok(v)) for v in a.values())): errs.append('%s: area evidence is not gbif, search or an en.wikipedia.org address' % pid)
+            for x, v in sorted((a or {}).items()) if isinstance(a, dict) else []:   # a stored GBIF record names the species' own taxon key (#1456)
+                if isinstance(v, str) and v.startswith('gbif:') and _gbif_ok(v) and str((tax.get(x) or {}).get('key')) != v.split(':')[1]: errs.append('%s: GBIF evidence for %s names taxon %s, not the species\' own key' % (pid, x, v.split(':')[1]))
             s = r.get('story')
             if s is not None and not ('at' in s and ({'writer', 'judge'} <= set(s) or 'research' in s)): errs.append('%s: story record is incomplete (needs at, writer and judge)' % pid)
         tab = _tab(self.root)

@@ -144,6 +144,37 @@ def rule1_check(place, rings, root, getj=None):
     return {'checked': len(mine), 'outside': out, 'far': far, 'why': None}
 
 
+def _circle_wkt(lat, lon, km=6.0, n=24):
+    import math
+    kx = 111.32 * math.cos(math.radians(lat)); pts = [(lon + km * math.cos(2 * math.pi * i / n) / kx, lat + km * math.sin(2 * math.pi * i / n) / 111.32) for i in range(n)]
+    pts.append(pts[0]); return 'POLYGON((%s))' % ','.join('%.5f %.5f' % q for q in pts)
+
+
+def _sp_rows(root):
+    import place_inputs
+    return place_inputs._tab(root)
+
+
+def gbif_evidence(place, rings, root, getj=None, km=6.0, have=None):
+    """A GBIF record for each species of the place that has no area evidence yet (#1456): `gbif:<taxon key>:<shape>:<occurrence ID>`, verifiable at gbif.org/occurrence/<ID>. The shape is the outline plus 2 km (`outline`) or a circle round the point (`circle<km>`). Species rank only. Returns ({species row: evidence}, [latin of species with no record in the shape]); a species without a record is not removed, only listed."""
+    import outlinegeom, species as _sp, place_inputs, urllib.parse
+    getj = getj or _gbif_json
+    wkt, shape = (outlinegeom.search_wkt(rings), 'outline') if rings else (None, None)
+    if not wkt: wkt, shape = _circle_wkt(place['lat'], place['lon'], km), 'circle%g' % km
+    tab = _sp.table(root); tax = json.load(open(os.path.join(root, 'data', 'species', 'taxonomy.json')))
+    have = have if have is not None else ((place_inputs.PlaceInputs(root).recs.get(place['id']) or {}).get('area') or {})
+    got, none = {}, []
+    for sid in place_inputs.species_of(place, _sp_rows(root)):
+        if sid in have: continue
+        t = tax.get(sid) or {}
+        if t.get('rank') != 'SPECIES' or not t.get('key'): continue
+        d = getj('https://api.gbif.org/v1/occurrence/search?limit=1&hasCoordinate=true&occurrenceStatus=PRESENT&taxonKey=%d&geometry=%s' % (int(t['key']), urllib.parse.quote(wkt)))
+        res = (d or {}).get('results') or []
+        if res and res[0].get('key'): got[sid] = 'gbif:%d:%s:%s' % (int(t['key']), shape, res[0]['key'])
+        elif d is not None: none.append((tab.get(sid) or {}).get('latin') or sid)
+    return got, none
+
+
 def _wiki_text(title, getj=None):
     """The plain text of an English Wikipedia page (redirects followed), '' when there is none; through lib/fetch via bounds_more.get."""
     import urllib.parse, json as _json
@@ -176,14 +207,14 @@ def wiki_evidence(place, species, getj=None):
     return out
 
 
-def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None):
+def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, evidence=None):
     """One result per id from the place writer: the place with the sourced species and links it lacked, or why nothing was added. `build(cand, pid, full, work, outline)` is addplace.build_web unless a test passes another. `radii` maps a place id to a search radius in km, or to 'auto' (the radius of the circle with the place's area, `radius_from_area`; `area_of(place)` gives the km2, Wikidata by default), used only when the place has no outline (the circle is the fallback of rule 1; a place with an outline is searched by its outline)."""
     import sys, tempfile, shutil
     here = os.path.dirname(os.path.abspath(__file__)); [sys.path.insert(0, os.path.join(os.path.dirname(here), d)) for d in ('lib', 'build', 'jobs')]
     import places as PL, species
     if build is None:
         import addplace; build = addplace.build_web
-    infos = {}
+    infos = {}; evs = {}
     w = PL.Places(root); rows = {species.name_key(r): r['sid'] for r in species.table(root).values()}; out = []
     for pid in ids:
         p = w.places.get(pid) if hasattr(w, 'places') else None
@@ -199,6 +230,12 @@ def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None):
             rr = json.load(open(os.path.join(root, 'data', 'outlines', pid + '.json'))).get('r') if os.path.exists(os.path.join(root, 'data', 'outlines', pid + '.json')) else None
             if not rr: out.append({'id': pid, 'status': 'refused', 'reason': 'no outline to check against'}); continue
             c = (check or rule1_check)(p, rr, root); out.append(dict(id=pid, status='checked', stage=p.get('stage', 'main'), **c)); continue
+        try:   # #1456: whenever regenerate runs it records GBIF evidence for the species the place has no evidence for
+            ge, gnone = (evidence or gbif_evidence)(p, rings, root, km=(want if isinstance(want, float) else 6.0))
+            if ge and not dry:
+                import place_inputs; pi = place_inputs.PlaceInputs(root); pi.add_area(pid, ge); pi.commit()
+            evs[pid] = {'recorded': len(ge), 'no_record': gnone}
+        except Exception as ex: evs[pid] = {'error': str(ex)}
         if not rings and want == 'auto':
             try: area = (area_of or wikidata_area)(p)
             except Exception as ex: area = None; print('area lookup failed for %s: %s' % (pid, ex))
@@ -218,6 +255,7 @@ def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None):
         out.append({'id': pid, 'status': r['status'], 'added': added, **({'promoted': True} if changes.get('stage') == 'main' else {}), 'reason': r.get('reason'), 'errors': r.get('errors'), **({'missing': miss} if miss else {})})
     for r in out:
         if r['id'] in infos: r['radius'] = infos[r['id']]
+        if r['id'] in evs: r['evidence'] = evs[r['id']]
     return out
 
 

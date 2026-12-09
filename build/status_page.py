@@ -92,6 +92,18 @@ def fixfirst(root, S, rows):
     sp_rows = sum(1 for r in rows if r['kind'] in ('taxon', 'group'))
     # who: job = a data job fixes it, me = Claude fixes it in a pull request, you = needs the owner's decision
     wn = web(root, rows); wrongname = [r for r in ((wn or {}).get('rows') or []) if r['status'] in ('name is another species (rename the row)', 'own article, other species (new row)')]   # a name that is another species' article: wrong data, not a missing row (#1061)
+    ev_old = ev_new = 0; ev_ex = []
+    try:
+        import place_inputs
+        tab = place_inputs._tab(root); pi = place_inputs.PlaceInputs(root)
+        for pid, e in place_inputs.places(root):
+            r = pi.recs.get(pid) or {}
+            if not isinstance(r.get('species'), list): continue
+            area = r.get('area') or {}; cur = place_inputs.species_of(e, tab)
+            ev_old += len([x for x in cur if x in r['species'] and x not in area])
+            bad = [x for x in cur if x not in r['species'] and x not in area]; ev_new += len(bad); ev_ex += ['%s:%s' % (pid, x) for x in bad[:2]]
+    except Exception: pass
+    ev_ex = ev_ex[:2]
     problems = [
         {'what': 'Rows named for another species', 'count': len(wrongname), 'example': ', '.join('%s (%s)' % (r['name'], r['id']) for r in wrongname[:2]) or 'none', 'fix': "rename to the row's own page, move the places that mean the other species to a row of its own (add it if it has a licensed picture)", 'item': '#1061', 'who': 'me'},
         {'what': 'Two rows with the same name', 'count': fl['shared_name'], 'example': ex('shared_name'), 'fix': 'rename one to its own page title', 'item': '#1142', 'who': 'me'},
@@ -104,6 +116,8 @@ def fixfirst(root, S, rows):
         {'what': 'Place nodes whose page may be the wrong kind of thing', 'count': oc.get('cross-kind', 0) + oc.get('new-row', 0), 'example': 'e.g. a sponge page on a bacteria row; some are only another valid name', 'fix': 'check each: make a row, point at an existing row, or drop the page', 'item': '#1061', 'who': 'me'},
         {'what': 'Node picture entries no place shows', 'count': len(orphans), 'example': ', '.join('%s:%s' % x for x in orphans[:2]) or 'none', 'fix': 'delete through the node writer (lib/node_photos.py, a data pull request)', 'item': '#1183', 'who': 'job'},
         {'what': 'Rows on a Wikipedia page of the wrong rank', 'count': len(wrongrank), 'example': ', '.join('%s (%s)' % (v[1], v[0]) for v in list(wrongrank.values())[:2]) or 'none', 'fix': 'owner reviews the list (jobs/identitycheck.py), then strictrows removes what is approved', 'item': '#1142', 'who': 'you'},
+        {'what': 'Species with no record that they occur in the place', 'count': ev_old, 'example': 'a species a place had before the evidence rule (#1453)', 'fix': 'whenever regenerate runs on a place it records a GBIF record for each (#1456); species GBIF has no record of are listed in the run', 'item': '#1456', 'who': 'job'},
+        {'what': 'Species added with no evidence', 'count': ev_new, 'example': ', '.join(ev_ex) or 'none', 'fix': 'add through lib/places.py with area evidence (the gate refuses it)', 'item': '#1453', 'who': 'me'},
         {'what': 'Pictures credited to an unknown author', 'count': doubts, 'example': 'places, species and nodes', 'fix': 'find the author or remove the picture (licence doubt)', 'item': '#887', 'who': 'you'},
     ]
     missing = [

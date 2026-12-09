@@ -33,6 +33,12 @@ class T(unittest.TestCase):
         x = pi.PlaceInputs(r); x.add_area('p', {'sc': 'gbif'}); x.commit(); self.assertEqual(pi.PlaceInputs(r).check()[0], [])
         x = pi.PlaceInputs(r); x.add_area('p', {'sc': 'a blog'}); x.commit(); self.assertTrue(any('evidence is not' in e for e in pi.PlaceInputs(r).check()[0]))
 
+    def test_gbif_evidence_needs_an_occurrence_id(self):   # #1456
+        r = tree({'p': place()}); pi.stamp(r); os.makedirs(os.path.join(r, 'data', 'species')); json.dump({'sa': {'rank': 'SPECIES', 'key': 5}}, open(os.path.join(r, 'data', 'species', 'taxonomy.json'), 'w'))
+        x = pi.PlaceInputs(r); x.add_area('p', {'sa': 'gbif:6:outline:123'}); x.commit(); self.assertTrue(any('own key' in e for e in pi.PlaceInputs(r).check()[0]))
+        x = pi.PlaceInputs(r); x.add_area('p', {'sa': 'gbif:5:outline:123'}); x.commit(); self.assertEqual(pi.PlaceInputs(r).check()[0], [])
+        x = pi.PlaceInputs(r); x.add_area('p', {'sa': 'gbif:5:outline:'}); x.commit(); self.assertTrue(any('evidence is not' in e for e in pi.PlaceInputs(r).check()[0]))
+
     def test_a_place_with_no_baseline_is_not_checked(self):
         r = tree({'p': place()}); x = pi.PlaceInputs(r); x.recs['p'] = {'web': pi.web_inputs(place()) | {'at': 'd'}}; x.commit()
         self.assertEqual(pi.PlaceInputs(r).check()[0], [])
