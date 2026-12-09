@@ -96,9 +96,10 @@ def resolve_nodes(place, tab):
     return slim, raw, ev, out
 
 
-def article_step(place, full):
+def article_step(place, full, wiki=None):
     import wikinames, wm
     wikinames.wm = wm
+    if wiki: return wikinames.explicit(wiki, full, place['lat'], place['lon'])
     pg, note = wikinames.choose(place['name'], full, place['lat'], place['lon'], wikinames.lookup(place['name'], full))
     if not pg: return None, note
     return pg, note
@@ -157,7 +158,7 @@ def gather_for(root, key='', dry=False):
             nodes, raw, ev, out = resolve_nodes(place, tab)
             steps['species'] = {'result': 'found' if len(nodes) >= contracts.PLACE_MIN_NODES else 'missing', 'detail': '%d nodes have a row; left out (no row, add with data-addspecies): %s' % (len(nodes), ', '.join(out) or 'none')}
             place.update(nodes=nodes, raw=raw, ev=ev, park=True, level='local', stage='pilot')
-            pg, note = article_step(place, full)
+            pg, note = article_step(place, full, cand.get('wiki'))
             if pg:
                 import wikinames
                 title = wikinames.base(pg['title']); place['name'] = title; place['short'] = wikinames.short(title); place['imgwiki'] = title

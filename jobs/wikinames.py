@@ -74,6 +74,16 @@ def lookup(name, state):
     LAST.update(search=len(pages), listed=len(lst), listpages=len(extra))
     return pages + extra
 
+def explicit(title, full, lat, lon, max_km=500):
+    """A page named by the candidate itself (`wiki`, #1380): it must exist, name the state or country in its title or opening, and (when it has coordinates) lie within `max_km` of the point. The park-word and name-similarity rules are for pages found by search; a title given by hand skips them, because a lake, a reserve or a World Heritage site has no park word. Returns (page, note) or (None, why)."""
+    pages = _pages('titles=' + urllib.parse.quote(title), True)
+    if not pages: return None, 'the page %r does not exist' % title
+    pg = pages[0]
+    if full.lower() not in (pg['title'] + ' ' + (pg.get('extract') or '')).lower(): return None, 'the page %r does not name %s' % (pg['title'], full)
+    c = pg.get('coords')
+    if c and km(lat, lon, c[0], c[1]) > max_km: return None, 'the page %r lies %d km from the point' % (pg['title'], km(lat, lon, c[0], c[1]))
+    return pg, 'title given by the candidate'
+
 def short(n): return re.sub(r' (State )?(Park|Recreation Area)$', '', n)[:20]
 def wurl(t): return 'https://en.wikipedia.org/wiki/' + urllib.parse.quote(t.replace(' ', '_'), safe="_(),'")
 

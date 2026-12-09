@@ -23,6 +23,24 @@ class Input(unittest.TestCase):
         self.assertIsNone(A.where_of({'country': 'Atlantis'})); self.assertIsNone(A.where_of({'state': 'ZZ'}))
 
 
+class ExplicitArticle(unittest.TestCase):   # #1380: a title given by the candidate
+    def setUp(self):
+        import wikinames; self.W = wikinames; self.old = wikinames._pages
+    def tearDown(self): self.W._pages = self.old
+    def test_a_given_title_skips_the_park_word_rule_but_must_name_the_country_and_be_near(self):
+        pg = dict(title='Lake Baikal', extract='Lake Baikal is a rift lake in Russia.', coords=[53.5, 108.0])
+        self.W._pages = lambda q, r=False: [pg]
+        self.assertEqual(self.W.explicit('Lake Baikal', 'Russia', 53.5, 108.0)[0]['title'], 'Lake Baikal')
+        self.assertIn('does not name', self.W.explicit('Lake Baikal', 'Suriname', 53.5, 108.0)[1])
+        self.assertIn('km from the point', self.W.explicit('Lake Baikal', 'Russia', 3.7, -56.2)[1])
+        self.W._pages = lambda q, r=False: []
+        self.assertIn('does not exist', self.W.explicit('Nope', 'Russia', 0, 0)[1])
+    def test_article_step_uses_the_given_title_and_searches_otherwise(self):
+        self.W._pages = lambda q, r=False: [dict(title='Central Suriname Nature Reserve', extract='In Suriname.', coords=None)]
+        pl = dict(name='x', lat=3.7, lon=-56.2)
+        self.assertEqual(A.article_step(pl, 'Suriname', 'Central Suriname Nature Reserve')[0]['title'], 'Central Suriname Nature Reserve')
+
+
 class Nodes(PT.Base):
     def test_a_node_with_no_row_is_left_out_with_its_links(self):
         tab = species.table(self.d)
