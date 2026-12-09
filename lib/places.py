@@ -238,6 +238,13 @@ class Places:
         ev = area if isinstance(area, dict) else {}
         return ['%s: no evidence that it occurs in the area (give area: {"%s": "gbif" or an en.wikipedia.org address})' % (x, x) for x in added if not str(ev.get(x) or '').startswith(self.AREA_SOURCES)]
 
+    def _record_area(self, place, area, old_sp):
+        """Write the evidence for the species just added to data/place_inputs.json (#1453)."""
+        added = sorted({n.get('sp') for n in (place.get('nodes') or []) if n.get('sp')} - old_sp)
+        if not added: return
+        import place_inputs
+        pi = place_inputs.PlaceInputs(self.root); pi.add_area(place['id'], {x: ('search' if area == 'search' else area[x]) for x in added}); pi.commit()
+
     def update(self, pid, changes, dry=False, area=None):
         if pid not in self.places: return _res('update', 'refused', pid, dry, reason='no such place', errors=['no place %r' % pid])
         bad = [k for k in changes if k not in EDITABLE]
@@ -249,6 +256,7 @@ class Places:
         other = sorted(x for x in self.by_article.get(art, []) if x != pid)
         if other: errs.append('the article %r is already the article of %s' % (new.get('imgwiki'), ', '.join(other)))
         if errs: return _res('update', 'refused', pid, dry, reason='place', errors=errs)
+        old_sp = {n.get('sp') for n in (self.places[pid].get('nodes') or [])}
         errs = self._area_problems(self.places[pid], new, area)
         if errs: return _res('update', 'refused', pid, dry, reason='area', errors=errs)
         before = set(self.admission(self.places[pid])); worse = [w for w in self.admission(new) if w not in before and not _improved(w, before)]
@@ -256,7 +264,8 @@ class Places:
             kind = lambda w: 'unsourced' if w.endswith('without evidence') else w.split(' ')[0]
             seen = {kind(w) for w in before} | {'links', 'species', 'plants'}; worse = [w for w in worse if kind(w) not in seen]
         if worse: return _res('update', 'refused', pid, dry, reason='admission', errors=worse)
-        if not dry: self._write(pid, new)
+        if not dry:
+            self._write(pid, new); self._record_area(self.places[pid], area, old_sp)
         return _res('update', 'updated', pid, dry)
 
     # --- delete

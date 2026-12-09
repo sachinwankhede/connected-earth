@@ -25,6 +25,18 @@ class T(unittest.TestCase):
         json.dump(place(extra={'nodes': [{'id': 'a', 'sp': 'sa'}, {'id': 'c', 'sp': 'sc'}]}), open(os.path.join(r, 'data', 'places', 'p.json'), 'w'))
         self.assertIn('nodes changed', pi.PlaceInputs(r).check()[0][0])
 
+    def test_a_species_added_after_the_baseline_needs_area_evidence(self):   # Rule 1 (#1453)
+        r = tree({'p': place()}); pi.stamp(r); self.assertEqual(pi.PlaceInputs(r).recs['p']['species'], ['sa', 'sb'])
+        json.dump(place(extra={'nodes': [{'id': 'a', 'sp': 'sa'}, {'id': 'b', 'sp': 'sb'}, {'id': 'c', 'sp': 'sc'}]}), open(os.path.join(r, 'data', 'places', 'p.json'), 'w')); pi.stamp(r)
+        self.assertEqual(pi.PlaceInputs(r).recs['p']['species'], ['sa', 'sb'])   # the baseline does not move
+        errs = pi.PlaceInputs(r).check()[0]; self.assertEqual(len(errs), 1); self.assertIn('sc', errs[0])
+        x = pi.PlaceInputs(r); x.add_area('p', {'sc': 'gbif'}); x.commit(); self.assertEqual(pi.PlaceInputs(r).check()[0], [])
+        x = pi.PlaceInputs(r); x.add_area('p', {'sc': 'a blog'}); x.commit(); self.assertTrue(any('evidence is not' in e for e in pi.PlaceInputs(r).check()[0]))
+
+    def test_a_place_with_no_baseline_is_not_checked(self):
+        r = tree({'p': place()}); x = pi.PlaceInputs(r); x.recs['p'] = {'web': pi.web_inputs(place()) | {'at': 'd'}}; x.commit()
+        self.assertEqual(pi.PlaceInputs(r).check()[0], [])
+
     def test_order_does_not_matter_and_other_fields_do_not_count(self):
         a = place(); b = place(extra={'story': 'new words', 'name': 'x'}); b['nodes'].reverse()
         self.assertEqual(pi.web_inputs(a), pi.web_inputs(b))
