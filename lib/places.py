@@ -236,10 +236,19 @@ class Places:
 
     def _area_problems(self, old, new, area):
         """Species a change adds to a place need evidence that they occur in its area (#1450, Rule 1). `area` is 'search' (the species came from a search of the area, as regenerate does) or {species row: evidence}, the evidence being 'gbif' (a sighting within 25 km, `regenerate id:check` `far`) or an English Wikipedia address that says it. Returns the problems, empty when every added species has some."""
-        added = sorted({n.get('sp') for n in (new.get('nodes') or []) if n.get('sp')} - {n.get('sp') for n in (old.get('nodes') or [])})
+        import place_inputs
+        added = sorted(set(place_inputs.species_of(new, self.tab)) - set(place_inputs.species_of(old, self.tab)))
         if not added or area == 'search': return []
         ev = area if isinstance(area, dict) else {}
         return ['%s: no evidence that it occurs in the area (give area: {"%s": "gbif" or an en.wikipedia.org address})' % (x, x) for x in added if not str(ev.get(x) or '').startswith(self.AREA_SOURCES)]
+
+    def _record_area(self, place, area, old_sp):
+        """Write the evidence for the species just added to data/place_inputs.json (#1453)."""
+        import place_inputs
+        added = sorted(set(place_inputs.species_of(place, self.tab)) - old_sp)
+        if not added: return
+        import place_inputs
+        pi = place_inputs.PlaceInputs(self.root); pi.add_area(place['id'], {x: ('search' if area == 'search' else area[x]) for x in added}); pi.commit()
 
     def update(self, pid, changes, dry=False, area=None):
         if pid not in self.places: return _res('update', 'refused', pid, dry, reason='no such place', errors=['no place %r' % pid])
@@ -252,6 +261,7 @@ class Places:
         other = sorted(x for x in self.by_article.get(art, []) if x != pid)
         if other: errs.append('the article %r is already the article of %s' % (new.get('imgwiki'), ', '.join(other)))
         if errs: return _res('update', 'refused', pid, dry, reason='place', errors=errs)
+        import place_inputs; old_sp = set(place_inputs.species_of(self.places[pid], self.tab))
         errs = self._area_problems(self.places[pid], new, area)
         if errs: return _res('update', 'refused', pid, dry, reason='area', errors=errs)
         before = set(self.admission(self.places[pid])); worse = [w for w in self.admission(new) if w not in before and not _improved(w, before)]
@@ -259,7 +269,8 @@ class Places:
             kind = lambda w: 'unsourced' if w.endswith('without evidence') else w.split(' ')[0]
             seen = {kind(w) for w in before} | {'links', 'species', 'plants'}; worse = [w for w in worse if kind(w) not in seen]
         if worse: return _res('update', 'refused', pid, dry, reason='admission', errors=worse)
-        if not dry: self._write(pid, new)
+        if not dry:
+            self._write(pid, new); self._record_area(self.places[pid], area, old_sp)
         return _res('update', 'updated', pid, dry)
 
     # --- delete

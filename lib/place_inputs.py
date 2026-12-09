@@ -4,6 +4,7 @@
 One sidecar, `data/place_inputs.json`, keyed by place id, written only here (like data/outline_records.json): {id: {"web": {...}, "story": {...}}}.
   web    the food web as the place file holds it: `nodes` (hash of the sorted node id and species id pairs), `links` (hash of the sorted eating links), `n` and `l` (their counts), `at` (when it was stamped).
          stamp() is called by `build/species.py pack` at the end, so a place whose nodes or links changed without pack having run (a hand edit, a job that skipped it) no longer matches its record: check() fails.
+  species the species rows the place had when it was first stamped (the baseline, #1453) and `area`, {species row: evidence} for each species added since (`gbif`, an en.wikipedia.org address or `search`, written by lib/places.py `update`): a species that is in a place, not in its baseline and without evidence fails the gate (Rule 1). A place with no `species` yet is not checked; the first pack after this change stamps every place.
   story  how the story and "why it matters" were made (#1301, owner 2 Dec: no research text is kept, and a hash of it proved little): `at` (the date), `writer` and `judge` (the models; the judge passed the draft against its research text).
          It is written by jobs/addplace.py and jobs/story_batch.py, the only two ways a story enters, so a story with no record did not go through the pipeline. One older record holds `research` (a hash) instead and stays valid.
 A place with a story and no `story` record is an error once the count is above STORY_RECORD_LIMIT (a ratchet: the 342 stories from before the pipeline stay allowed, a new one without a record fails the gate, P6); under the limit it is a warning that the count can come down."""
@@ -25,6 +26,18 @@ def web_inputs(place):
     return {'nodes': digest(nodes), 'links': digest(links), 'n': len(nodes), 'l': len(links)}
 
 
+def species_of(place, tab=None):
+    """The species rows a place's nodes name, sorted; with `tab` (the row table by id, lib/rows.py) only taxa count: a resource node (sunlight, rainfall, a decomposer community) is not a species and needs no evidence of occurring in the area."""
+    return sorted({n.get('sp') for n in (place.get('nodes') or []) if isinstance(n, dict) and n.get('sp') and (tab is None or (tab.get(n['sp']) or {}).get('sk', 'taxon') == 'taxon')})
+
+
+def _tab(root):
+    try:
+        import rows
+        return rows.Rows(root).tab
+    except Exception: return None
+
+
 def places(root):
     d = os.path.join(root, 'data', 'places')
     for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
@@ -44,12 +57,17 @@ class PlaceInputs:
 
     def stamp_webs(self, now=None):
         """Record the web of every place whose nodes or links differ from the record (or have none); returns the ids changed. The date is when it changed, not when pack last ran."""
-        today = (now or datetime.date.today()).isoformat(); changed = []; seen = set()
+        today = (now or datetime.date.today()).isoformat(); changed = []; seen = set(); tab = _tab(self.root)
         for pid, e in places(self.root):
             seen.add(pid); w = web_inputs(e); old = (self.recs.get(pid) or {}).get('web') or {}
             if {k: old.get(k) for k in w} != w: self.recs.setdefault(pid, {})['web'] = dict(w, at=today); changed.append(pid)
+            if 'species' not in (self.recs.get(pid) or {}): self.recs.setdefault(pid, {})['species'] = species_of(e, tab); changed.append(pid) if pid not in changed else None   # the baseline (#1453): the species a place already has need no evidence
         for pid in [i for i in self.recs if i not in seen]: self.recs.pop(pid)   # a place that no longer exists leaves no record
         return changed
+
+    def add_area(self, pid, evidence):
+        """Record the evidence that species added to a place occur in its area: {species row: 'gbif' | an en.wikipedia.org address | 'search'} (#1453)."""
+        self.recs.setdefault(pid, {}).setdefault('area', {}).update(evidence)
 
     def set_story(self, pid, writer, judge, now=None):
         """Record that a story was written by `writer` and passed by `judge` (model names). The research text is not kept."""
@@ -80,8 +98,18 @@ class PlaceInputs:
             if pid not in ids: errs.append('data/place_inputs.json: %s is not a place' % pid); continue
             w = r.get('web')
             if w is not None and not {'nodes', 'links', 'n', 'l', 'at'} <= set(w): errs.append('%s: web record is incomplete' % pid)
+            sp = r.get('species')
+            if sp is not None and not isinstance(sp, list): errs.append('%s: species baseline is not a list' % pid)
+            a = r.get('area')
+            if a is not None and not (isinstance(a, dict) and all(isinstance(v, str) and (v in ('gbif', 'search') or v.startswith('https://en.wikipedia.org/')) for v in a.values())): errs.append('%s: area evidence is not gbif, search or an en.wikipedia.org address' % pid)
             s = r.get('story')
             if s is not None and not ('at' in s and ({'writer', 'judge'} <= set(s) or 'research' in s)): errs.append('%s: story record is incomplete (needs at, writer and judge)' % pid)
+        tab = _tab(self.root)
+        for pid, e in places(self.root):   # Rule 1 (#1453): a species added since the baseline needs area evidence
+            r = self.recs.get(pid) or {}
+            if not isinstance(r.get('species'), list): continue
+            new = [x for x in species_of(e, tab) if x not in r['species'] and x not in (r.get('area') or {})]
+            if new: errs.append('%s: species %s added with no evidence that they occur in the area (Rule 1, #1453): add them through lib/places.py with area evidence' % (pid, ', '.join(new[:5])))
         nostory = []
         for pid, e in places(self.root):
             if e.get('story') and not (self.recs.get(pid) or {}).get('story'): nostory.append(pid)
