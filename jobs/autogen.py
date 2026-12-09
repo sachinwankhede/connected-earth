@@ -2,7 +2,7 @@
 """autogen.py : drafts/<id>.json -> out/<id>.json in the app's ecosystem schema (automatic, no hand curation)."""
 import json,os,re,sys,collections
 sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','lib'))
-import wikidiet
+import wikidiet, contracts
 sys.path.insert(0,os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),'build')); import geoids
 here=os.path.dirname(os.path.abspath(__file__)); work=os.environ.get('WORK') or here; os.makedirs(os.path.join(work,'out'),exist_ok=True)
 # ---- layer rules (by taxonomy) ----
@@ -130,7 +130,7 @@ def build(d,wiki=None):
     return p,sel,E
 def emit(d,wiki=None):
     p,sel,E=build(d,wiki)
-    if sum(1 for c in sel if c['tl']==1)<3 or len(sel)<10: return None,{'id':p['id'],'skipped':('search failed: %d request(s) failed (first: %s); this is not a place with no species. '%(d['failed'],d.get('failed_first','?')) if d.get('failed') else '')+'only %d species / %d plants after filtering'%(len(sel),sum(1 for c in sel if c['tl']==1))}
+    if sum(1 for c in sel if c['tl']==1)<1 or len(sel)<contracts.PLACE_PILOT_MIN_SPECIES: return None,{'id':p['id'],'skipped':('search failed: %d request(s) failed (first: %s); this is not a place with no species. '%(d['failed'],d.get('failed_first','?')) if d.get('failed') else '')+'only %d species / %d plants after filtering'%(len(sel),sum(1 for c in sel if c['tl']==1))}
     ids={}; used=set()
     for c in sel:
         nm=NAMES.get(c['latin']) or (clean(d['npscommon'][c['latin'].lower()]) if d.get('npscommon',{}).get(c['latin'].lower()) else None) or (clean(c['common']) if c['common'] else None) or _N.get(c['latin'])

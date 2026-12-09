@@ -93,6 +93,14 @@ class CheckPlace(Base):
         self.assertFalse(any('species count' in e for e in self.pl.check_place(place())))
 
 
+    def test_a_pilot_place_may_be_small_but_a_main_place_may_not(self):   # owner 9 Dec: missing data is allowed in pilot
+        small = nodes(4)
+        self.assertEqual([e for e in self.pl.check_place(place(nodes=small, raw=[['n0', 'n1']], stage='pilot')) if 'too small' in e or 'species count' in e], [])
+        self.assertTrue(any('too small' in e for e in self.pl.check_place(place(nodes=small, raw=[['n0', 'n1']]))))
+        self.assertTrue(any('too small' in e for e in self.pl.check_place(place(nodes=nodes(3), raw=[['n0', 'n1']], stage='pilot'))))   # below the pilot minimum
+        self.assertTrue(any('outside 2-34' in e for e in self.pl.check_place(place(nodes=nodes(35), stage='pilot'))))   # the upper limit stays
+
+
 class Add(Base):
     def test_a_whole_place_is_written_after_its_files(self):
         done = []; r = self.pl.ensure({'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park', 'prefix': ''}, gather_ok(committed=done), self.ledger)

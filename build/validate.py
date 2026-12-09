@@ -42,7 +42,9 @@ def check(path):
     names=[n['name'] for n in e['nodes']]
     if len(names)!=len(set(names)): errs.append('duplicate node names')
     sp=[n for n in e['nodes'] if not n.get('cat')]
-    if not 10<=len(sp)<=34: errs.append('species count %d outside 10-34'%len(sp))
+    pilot=e.get('stage','main')=='pilot'; lo=contracts.PLACE_PILOT_MIN_SPECIES if pilot else 10   # a pilot place may be unfinished (owner 9 Dec) but is still a food web
+    if not lo<=len(sp)<=34: errs.append('species count %d outside %d-34'%(len(sp),lo))
+    if pilot and len(sp)>=lo and not (any(n.get('tl')==1 for n in sp) and any((n.get('tl') or 0)>=2 for n in sp)): warn.append('a pilot place without a plant or without an animal is missing data (needed for main)')
     cats={n.get('cat') for n in e['nodes']}
     if 'abiotic' not in cats or 'decomp' not in cats: errs.append('need an abiotic and a decomp node (#1138)')
     for n in e['nodes']:
