@@ -150,6 +150,30 @@ class Rule1(unittest.TestCase):
         out = T.run(root, [pid], dry=True, radii={pid: 'check'}, check=lambda p, r, rt: {'checked': 3, 'outside': ['Canis lupus'], 'why': None})
         self.assertEqual((out[0]['status'], out[0]['outside'], out[0]['checked']), ('checked', ['Canis lupus'], 3))
 
+    def test_far_lists_only_species_missing_within_25_km(self):
+        import json as J
+        root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+        names = sorted(f[:-5] for f in os.listdir(os.path.join(root, 'data/places')) if f.endswith('.json'))
+        pid = next((i for i in names if os.path.exists(os.path.join(root, 'data/outlines', i + '.json'))), None)
+        if not pid: self.skipTest('no place with an outline')
+        place = J.load(open(os.path.join(root, 'data/places', pid + '.json')))
+        rings = J.load(open(os.path.join(root, 'data/outlines', pid + '.json')))['r']
+        calls = []
+        def getj(u):   # narrow facet: nothing recorded; wide facet: nothing either; per-species: nothing
+            calls.append(u); return {'facets': [{'counts': []}], 'count': 0}
+        r = T.rule1_check(place, rings, root, getj=getj)
+        self.assertEqual(r['outside'], r['far'])
+        def getj2(u):   # the wide facet (second facet call) holds every species
+            calls.append(u)
+            if 'facet=speciesKey' in u:
+                n = sum('facet=speciesKey' in c for c in calls)
+                if n >= 2:
+                    tax = J.load(open(os.path.join(root, 'data', 'species', 'taxonomy.json')))
+                    return {'facets': [{'counts': [{'name': str(t['key']), 'count': 1} for t in tax.values() if t.get('key')]}]}
+            return {'facets': [{'counts': []}], 'count': 0}
+        calls.clear(); r = T.rule1_check(place, rings, root, getj=getj2)
+        self.assertEqual(r['far'], [])
+
     def test_facet_reading(self):
         keys, trunc, ok = T.species_keys_in_area('POLYGON((0 0,1 0,1 1,0 0))', getj=lambda u: {'facets': [{'counts': [{'name': '5', 'count': 2}, {'name': '9', 'count': 1}]}]}, limit=2000)
         self.assertEqual((keys, trunc, ok), ({5, 9}, False, True))

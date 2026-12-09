@@ -136,7 +136,12 @@ def rule1_check(place, rings, root, getj=None):
             d = getj('https://api.gbif.org/v1/occurrence/search?limit=0&hasCoordinate=true&occurrenceStatus=PRESENT&taxonKey=%d&geometry=%s' % (k, urllib.parse.quote(wkt)))
             if d is None or d.get('count', 0) > 0: continue
         out.append(latin)
-    return {'checked': len(mine), 'outside': out, 'why': None}
+    far = []   # outside even within 25 km of the outline: the real suspects; the others have only no sighting recorded close to it (GBIF coverage of a small park is thin)
+    if out:
+        wide = outlinegeom.search_wkt(rings, margin_km=25.0)
+        wk = species_keys_in_area(wide, getj)[0] if wide else set()
+        far = [l for l, k in mine if l in out and k not in wk and (getj('https://api.gbif.org/v1/occurrence/search?limit=0&hasCoordinate=true&occurrenceStatus=PRESENT&taxonKey=%d&geometry=%s' % (k, urllib.parse.quote(wide))) or {}).get('count', 0) == 0]
+    return {'checked': len(mine), 'outside': out, 'far': far, 'why': None}
 
 
 def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None):
