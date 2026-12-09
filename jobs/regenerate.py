@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """regenerate.py: look for new data for places that already exist and make them better (#1326; owner 6 Dec: "regenerate .. looks for new data for existing place and makes it better, follows all rules"). One operation of the place writer (lib/places.py): `merge` is the pure step, the web is built by jobs/addplace.py `build_web` with today's rules (species from the outline plus 2 km, GloBI and Wikipedia links).
 For a place that misses a P7 floor, the species recorded in its area (jobs/draft.py: outline plus 2 km, else the circle) and who eats whom (GloBI, Wikipedia `w`) are built in a scratch folder like a new place. `merge` then adds only what the place does not have: a species with a row of the master list and at least one eating link that carries evidence, with that link and its evidence, and for a plant the link from the sun. Nothing without a source, nothing removed, no node left without a link; the writer refuses the result if admission gets worse.
-Usage: regenerate.py --ids "madagascar|labigcypress" (`id:km` gives a search radius for a place with no outline; `id:auto` takes it from the place's area on Wikidata, 6 km when none is on record, none when over 50 km) [--dry] [--out result.json]   (run from the repository root)"""
+Usage: regenerate.py --ids "madagascar|labigcypress" (`id:km` gives a search radius for a place with no outline; `id:check` reports the species of a place with no sighting inside its outline plus 2 km (Rule 1, nothing written); `id:auto` takes it from the place's area on Wikidata, 6 km when none is on record, none when over 50 km) [--dry] [--out result.json]   (run from the repository root)"""
 import json, os
 
 
@@ -99,7 +99,47 @@ def promote(w, place, changes):
     return dict(changes, stage='main')
 
 
-def run(root, ids, dry=False, build=None, radii=None, area_of=None):
+def species_keys_in_area(wkt, getj=None, limit=2000):
+    """(set of GBIF speciesKey recorded inside `wkt`, truncated?) from one facet query."""
+    import urllib.parse, json as _json
+    getj = getj or _gbif_json
+    d = getj('https://api.gbif.org/v1/occurrence/search?limit=0&hasCoordinate=true&occurrenceStatus=PRESENT&geometry=%s&facet=speciesKey&facetLimit=%d' % (urllib.parse.quote(wkt), limit))
+    counts = (((d or {}).get('facets') or [{}])[0]).get('counts', [])
+    return {int(c['name']) for c in counts}, len(counts) >= limit, d is not None
+
+
+def _gbif_json(url):
+    import json as _json, bounds_more as bm
+    try: return _json.loads(bm.get(url))
+    except Exception: return None
+
+
+def rule1_check(place, rings, root, getj=None):
+    """Rule 1 for a stored place (owner 9 Dec, #1440): which of its species (species-rank rows with a GBIF key) have no sighting inside the outline plus 2 km. An official-list place is not checked (its species come from the list). {'checked': n, 'outside': [latin], 'why': str|None}."""
+    import outlinegeom, species as _sp
+    if (place.get('notes') or '').lower().count('official') and 'checklist' in (place.get('notes') or '').lower(): return {'checked': 0, 'outside': [], 'why': 'official list'}
+    wkt = outlinegeom.search_wkt(rings)
+    if not wkt: return {'checked': 0, 'outside': [], 'why': 'the outline gives no search shape'}
+    getj = getj or _gbif_json
+    tab = _sp.table(root); tax = json.load(open(os.path.join(root, 'data', 'species', 'taxonomy.json')))
+    mine = []
+    for n in place['nodes']:
+        r = tab.get(n.get('sp')) or {}; t = tax.get(n.get('sp')) or {}
+        if t.get('rank') == 'SPECIES' and t.get('key') and (r.get('tl') or 0) > 0: mine.append((r.get('latin') or n['sp'], int(t['key'])))
+    keys, truncated, ok = species_keys_in_area(wkt, getj)
+    if not ok: return {'checked': 0, 'outside': [], 'why': 'GBIF did not answer'}
+    import urllib.parse
+    out = []
+    for latin, k in mine:
+        if k in keys: continue
+        if truncated:   # the facet was cut off: ask for this species alone
+            d = getj('https://api.gbif.org/v1/occurrence/search?limit=0&hasCoordinate=true&occurrenceStatus=PRESENT&taxonKey=%d&geometry=%s' % (k, urllib.parse.quote(wkt)))
+            if d is None or d.get('count', 0) > 0: continue
+        out.append(latin)
+    return {'checked': len(mine), 'outside': out, 'why': None}
+
+
+def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None):
     """One result per id from the place writer: the place with the sourced species and links it lacked, or why nothing was added. `build(cand, pid, full, work, outline)` is addplace.build_web unless a test passes another. `radii` maps a place id to a search radius in km, or to 'auto' (the radius of the circle with the place's area, `radius_from_area`; `area_of(place)` gives the km2, Wikidata by default), used only when the place has no outline (the circle is the fallback of rule 1; a place with an outline is searched by its outline)."""
     import sys, tempfile, shutil
     here = os.path.dirname(os.path.abspath(__file__)); [sys.path.insert(0, os.path.join(os.path.dirname(here), d)) for d in ('lib', 'build', 'jobs')]
@@ -116,6 +156,10 @@ def run(root, ids, dry=False, build=None, radii=None, area_of=None):
         o = os.path.join(root, 'data', 'outlines', pid + '.json'); rings = json.load(open(o)).get('r') if os.path.exists(o) else None
         cand = dict(name=p['name'], lat=p['lat'], lon=p['lon'], kind=p.get('kind'), **extra)
         want = (radii or {}).get(pid)
+        if want == 'check':   # `id:check`: Rule 1 for what is stored, nothing is built or written
+            rr = json.load(open(os.path.join(root, 'data', 'outlines', pid + '.json'))).get('r') if os.path.exists(os.path.join(root, 'data', 'outlines', pid + '.json')) else None
+            if not rr: out.append({'id': pid, 'status': 'refused', 'reason': 'no outline to check against'}); continue
+            c = (check or rule1_check)(p, rr, root); out.append(dict(id=pid, status='checked', stage=p.get('stage', 'main'), **c)); continue
         if not rings and want == 'auto':
             try: area = (area_of or wikidata_area)(p)
             except Exception as ex: area = None; print('area lookup failed for %s: %s' % (pid, ex))
@@ -144,7 +188,7 @@ def main(argv=None):
     a = ap.parse_args(argv); ids = []; radii = {}
     for t in [i for i in a.ids.split('|') if i]:   # `id` or `id:km`
         i, _, km = t.partition(':'); ids.append(i)
-        if km == 'auto': radii[i] = 'auto'; continue
+        if km in ('auto', 'check'): radii[i] = km; continue
         if km:
             try: radii[i] = float(km)
             except ValueError: print('input error: %r is not a radius in km' % km); return 1
@@ -155,7 +199,7 @@ def main(argv=None):
     n = {}; [n.__setitem__(r['status'], n.get(r['status'], 0) + 1) for r in res]
     print('summary: %s%s' % (', '.join('%d %s' % (v, k) for k, v in sorted(n.items())), ' (dry run: nothing written)' if a.dry else ''))
     if a.out: json.dump(res, open(a.out, 'w'), ensure_ascii=False)
-    return 0 if any(r['status'] in ('updated', 'unchanged') for r in res) or a.dry else 1
+    return 0 if any(r['status'] in ('updated', 'unchanged', 'checked') for r in res) or a.dry else 1
 
 
 if __name__ == '__main__':
