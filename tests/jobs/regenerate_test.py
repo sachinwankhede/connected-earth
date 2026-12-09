@@ -138,3 +138,19 @@ class Promote(unittest.TestCase):
         self.assertEqual(T.promote(self.W([]), {'stage': 'pilot'}, ch), {'nodes': [1], 'stage': 'main'})
         self.assertEqual(T.promote(self.W(['species 5<12']), {'stage': 'pilot'}, ch), ch)
         self.assertEqual(T.promote(self.W([]), {}, ch), ch)          # a main place stays as it is
+
+
+class Rule1(unittest.TestCase):
+    def test_check_lists_species_with_no_sighting_in_the_area(self):
+        import tempfile
+        root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+        names = sorted(f[:-5] for f in os.listdir(os.path.join(root, 'data/places')) if f.endswith('.json'))
+        pid = next((i for i in names if os.path.exists(os.path.join(root, 'data/outlines', i + '.json'))), None)
+        if not pid: self.skipTest('no place with an outline')
+        out = T.run(root, [pid], dry=True, radii={pid: 'check'}, check=lambda p, r, rt: {'checked': 3, 'outside': ['Canis lupus'], 'why': None})
+        self.assertEqual((out[0]['status'], out[0]['outside'], out[0]['checked']), ('checked', ['Canis lupus'], 3))
+
+    def test_facet_reading(self):
+        keys, trunc, ok = T.species_keys_in_area('POLYGON((0 0,1 0,1 1,0 0))', getj=lambda u: {'facets': [{'counts': [{'name': '5', 'count': 2}, {'name': '9', 'count': 1}]}]}, limit=2000)
+        self.assertEqual((keys, trunc, ok), ({5, 9}, False, True))
+        self.assertEqual(T.species_keys_in_area('x', getj=lambda u: None)[2], False)
