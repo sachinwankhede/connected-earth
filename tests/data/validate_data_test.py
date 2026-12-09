@@ -164,6 +164,12 @@ class PlaceRules(unittest.TestCase):
         for f, e in places.items(): json.dump(e, open(os.path.join(d, 'data/places/%s.json' % f), 'w'))
         return v, d
 
+    def test_a_link_the_taxonomy_shows_cannot_be_right_fails(self):
+        v, d = self.tree({'a': {'id': 'a', 'name': 'Alpha Park', 'lat': 1, 'lon': 1, 'nodes': [{'id': 'rose', 'sp': 'rosa'}, {'id': 'dolphin', 'sp': 'tursiops'}, {'id': 'fish', 'sp': 'clupea'}], 'raw': [['rose', 'dolphin'], ['fish', 'dolphin']]}})
+        os.makedirs(os.path.join(d, 'data/species'))
+        json.dump({'rosa': {'kingdom': 'Plantae'}, 'tursiops': {'order': 'Cetacea', 'kingdom': 'Animalia'}, 'clupea': {'kingdom': 'Animalia'}}, open(os.path.join(d, 'data/species/taxonomy.json'), 'w'))
+        out = v.implausible_links(d); self.assertEqual(len(out), 1); self.assertIn('a: rose -> dolphin', out[0])
+
     def test_a_place_whose_id_is_not_its_file_name_fails(self):
         v, d = self.tree({'a': {'id': 'b', 'name': 'Alpha Park', 'lat': 1, 'lon': 1}})
         self.assertEqual(len(v.place_errors(d)), 1); self.assertIn('id', v.place_errors(d)[0])

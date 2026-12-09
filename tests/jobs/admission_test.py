@@ -57,4 +57,15 @@ class Kinds(unittest.TestCase):
         self.assertEqual(admission.problems(w, TL, pilot=True), [])   # missing data is allowed in pilot
         w['ev'].clear(); self.assertEqual(admission.problems(w, TL, pilot=True), ['15 links without evidence'])   # bad data never
 
+
+
+class Implausible(unittest.TestCase):
+    def test_a_cetacean_does_not_eat_a_plant(self):
+        self.assertIsNotNone(admission.implausible_link({'kingdom': 'Plantae', 'class': 'Magnoliopsida'}, {'order': 'Cetacea'}))
+        self.assertIsNone(admission.implausible_link({'kingdom': 'Plantae'}, {'order': 'Sirenia'}))   # a dugong grazes seagrass
+        self.assertIsNone(admission.implausible_link({'kingdom': 'Animalia'}, {'order': 'Cetacea'}))
+        self.assertIsNone(admission.implausible_link(None, None))
+
+
+
 if __name__ == '__main__': unittest.main()
