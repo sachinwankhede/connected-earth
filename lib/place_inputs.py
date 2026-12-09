@@ -26,9 +26,16 @@ def web_inputs(place):
     return {'nodes': digest(nodes), 'links': digest(links), 'n': len(nodes), 'l': len(links)}
 
 
-def species_of(place):
-    """The species rows a place's nodes name, sorted."""
-    return sorted({n.get('sp') for n in (place.get('nodes') or []) if isinstance(n, dict) and n.get('sp')})
+def species_of(place, tab=None):
+    """The species rows a place's nodes name, sorted; with `tab` (the row table by id, lib/rows.py) only taxa count: a resource node (sunlight, rainfall, a decomposer community) is not a species and needs no evidence of occurring in the area."""
+    return sorted({n.get('sp') for n in (place.get('nodes') or []) if isinstance(n, dict) and n.get('sp') and (tab is None or (tab.get(n['sp']) or {}).get('sk', 'taxon') == 'taxon')})
+
+
+def _tab(root):
+    try:
+        import rows
+        return rows.Rows(root).tab
+    except Exception: return None
 
 
 def places(root):
@@ -50,11 +57,11 @@ class PlaceInputs:
 
     def stamp_webs(self, now=None):
         """Record the web of every place whose nodes or links differ from the record (or have none); returns the ids changed. The date is when it changed, not when pack last ran."""
-        today = (now or datetime.date.today()).isoformat(); changed = []; seen = set()
+        today = (now or datetime.date.today()).isoformat(); changed = []; seen = set(); tab = _tab(self.root)
         for pid, e in places(self.root):
             seen.add(pid); w = web_inputs(e); old = (self.recs.get(pid) or {}).get('web') or {}
             if {k: old.get(k) for k in w} != w: self.recs.setdefault(pid, {})['web'] = dict(w, at=today); changed.append(pid)
-            if 'species' not in (self.recs.get(pid) or {}): self.recs.setdefault(pid, {})['species'] = species_of(e); changed.append(pid) if pid not in changed else None   # the baseline (#1453): the species a place already has need no evidence
+            if 'species' not in (self.recs.get(pid) or {}): self.recs.setdefault(pid, {})['species'] = species_of(e, tab); changed.append(pid) if pid not in changed else None   # the baseline (#1453): the species a place already has need no evidence
         for pid in [i for i in self.recs if i not in seen]: self.recs.pop(pid)   # a place that no longer exists leaves no record
         return changed
 
@@ -97,10 +104,11 @@ class PlaceInputs:
             if a is not None and not (isinstance(a, dict) and all(isinstance(v, str) and (v in ('gbif', 'search') or v.startswith('https://en.wikipedia.org/')) for v in a.values())): errs.append('%s: area evidence is not gbif, search or an en.wikipedia.org address' % pid)
             s = r.get('story')
             if s is not None and not ('at' in s and ({'writer', 'judge'} <= set(s) or 'research' in s)): errs.append('%s: story record is incomplete (needs at, writer and judge)' % pid)
+        tab = _tab(self.root)
         for pid, e in places(self.root):   # Rule 1 (#1453): a species added since the baseline needs area evidence
             r = self.recs.get(pid) or {}
             if not isinstance(r.get('species'), list): continue
-            new = [x for x in species_of(e) if x not in r['species'] and x not in (r.get('area') or {})]
+            new = [x for x in species_of(e, tab) if x not in r['species'] and x not in (r.get('area') or {})]
             if new: errs.append('%s: species %s added with no evidence that they occur in the area (Rule 1, #1453): add them through lib/places.py with area evidence' % (pid, ', '.join(new[:5])))
         nostory = []
         for pid, e in places(self.root):
