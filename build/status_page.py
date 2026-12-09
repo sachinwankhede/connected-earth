@@ -124,10 +124,35 @@ def fixfirst(root, S, rows):
         {'what': 'Places with no abiotic or no decomposer node', 'count': no_env, 'have': '%d of %d places' % (places - no_env, places), 'done': places - no_env, 'total': places, 'fix': 'add accurate nodes, then make the rule strict again', 'item': '#1138', 'who': 'me'},
         {'what': 'Places removed by the cleanup', 'count': len(sr.get('places') or {}), 'have': 'to recreate', 'fix': 'add the places back with accurate rows', 'item': '#1132', 'who': 'job'},
     ] + [{'what': n + ' missing', 'count': ds[k]['missing'], 'have': '%d of %d have one' % (ds[k]['have'], ds[k]['items']), 'done': ds[k]['have'], 'total': ds[k]['items'], 'fix': 'the weekly job retries', 'item': '#887', 'who': 'job'} for k, n in (('Place pictures', 'Place pictures'), ('Species pictures', 'Species pictures'), ('Node pictures', 'Node pictures'), ('Outlines', 'Place outlines'), ('Stories', 'Place stories')) if k in ds and ds[k]['missing']]
+    pm = pilot_missing(root)
+    for k, what in (('species', 'species'), ('plants', 'plants'), ('links', 'eating links'), ('photo', 'a picture')):
+        if pm[k]: missing.append({'what': 'Pilot places short of %s for main' % what, 'count': pm[k], 'have': '%d of %d pilot places have enough' % (pm['pilot'] - pm[k], pm['pilot']), 'done': pm['pilot'] - pm[k], 'total': pm['pilot'], 'fix': 'regenerate adds what has a sourced link and moves a place to main when it has everything', 'item': '#1443', 'who': 'job'})
     kinds = S['rows_by_kind']
-    stats = [{'label': 'Places', 'value': places}, {'label': 'Species rows', 'value': kinds.get('taxon', 0)}, {'label': 'Group rows', 'value': kinds.get('group', 0)}, {'label': 'Other rows (soil, sun, water...)', 'value': kinds.get('resource', 0)}, {'label': 'Place nodes', 'value': S['nodes']}, {'label': 'Accepted by design', 'value': len(accepted_list(root, rows))}]
+    stats = [{'label': 'Places', 'value': places}, {'label': 'Species rows', 'value': kinds.get('taxon', 0)}, {'label': 'Group rows', 'value': kinds.get('group', 0)}, {'label': 'Other rows (soil, sun, water...)', 'value': kinds.get('resource', 0)}, {'label': 'Place nodes', 'value': S['nodes']}, {'label': 'Places on main', 'value': pm['main']}, {'label': 'Places in pilot', 'value': pm['pilot'], 'of': pm['main'] + pm['pilot']}, {'label': 'Pilot places ready for main', 'value': pm['ready'], 'of': pm['pilot']}, {'label': 'Accepted by design', 'value': len(accepted_list(root, rows))}]
     stats += [{'label': k, 'value': ds[k]['have'], 'of': ds[k]['items']} for k in ('Place pictures', 'Species pictures') if k in ds]
     return {'problems': problems, 'missing': missing, 'stats': stats}
+
+def pilot_missing(root):
+    """What the pilot places still lack for main (owner 9 Dec: "we should know what is missing for pilot places"): {'pilot': n, 'main': n, 'species': n, 'plants': n, 'links': n, 'photo': n, 'ready': n}, a place counted once per thing it lacks and in `ready` when it lacks none. The floors are lib/admission.py's `missing`, as the gate and `regenerate` use them; the photo is the list of photos/places/places.json."""
+    import admission, species
+    tab = species.table(root); full = os.path.join(root, 'data', 'places'); c = dict(pilot=0, main=0, species=0, plants=0, links=0, photo=0, ready=0)
+    pj = os.path.join(root, 'photos', 'places', 'places.json')
+    try: man = json.load(open(pj, encoding='utf-8')) if os.path.exists(pj) else {}
+    except (OSError, ValueError): man = {}
+    for f in sorted(os.listdir(full)):
+        if not f.endswith('.json'): continue
+        try: e = json.load(open(os.path.join(full, f), encoding='utf-8'))
+        except (OSError, ValueError): continue
+        if not isinstance(e, dict) or not e.get('nodes'): continue
+        if e.get('stage') != 'pilot': c['main'] += 1; continue
+        c['pilot'] += 1
+        try: w = admission.missing(species.join(e, tab), lambda n: n.get('tl') or 0)
+        except (KeyError, TypeError, ValueError, SystemExit): continue
+        ph = e.get('id') in man or e.get('imgwiki') in man
+        for k in ('species', 'plants', 'links'): c[k] += any(x.startswith(k) for x in w)
+        c['photo'] += not ph; c['ready'] += not w and ph
+    return c
+
 
 def place_rule_counts(root):
     """How many places break each place rule of docs/PROMOTION.md (owner 6 Dec 2026: the rules apply to every place, pilot included): {'places': n, 'pilot': n, 'unsourced': n, 'floors': n, 'any': n, 'no_outline': n}, counted with lib/admission.py as the gate does."""
