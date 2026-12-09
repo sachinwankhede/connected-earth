@@ -258,8 +258,12 @@ def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, 
         finally: shutil.rmtree(work, ignore_errors=True)
         if not gen: out.append({'id': pid, 'status': 'refused', 'reason': 'web: %s' % why}); continue
         nodes, raw, ev, added = merge(p, gen, rows); miss = missing(p, gen, rows)
-        if not added and miss: out.append({'id': pid, 'status': 'unchanged', 'reason': 'no new species with a sourced link', 'missing': miss}); continue
-        if not added: out.append({'id': pid, 'status': 'unchanged', 'reason': 'no new species with a sourced link'}); continue
+        if not added:   # nothing new to add: a pilot place that already has everything for main still moves (owner 9 Dec); the writer checks it again
+            moved = promote(w, p, {})
+            if moved.get('stage') == 'main':
+                r = w.update(pid, moved, dry=dry)
+                out.append({'id': pid, 'status': r['status'], 'added': [], 'promoted': r['status'] in ('updated',) or dry, 'reason': r.get('reason'), 'errors': r.get('errors')}); continue
+            out.append(dict({'id': pid, 'status': 'unchanged', 'reason': 'no new species with a sourced link'}, **({'missing': miss} if miss else {}))); continue
         changes = promote(w, p, {'nodes': nodes, 'raw': raw, 'ev': ev})
         r = w.update(pid, changes, dry=dry, area='search')
         out.append({'id': pid, 'status': r['status'], 'added': added, **({'promoted': True} if changes.get('stage') == 'main' else {}), 'reason': r.get('reason'), 'errors': r.get('errors'), **({'missing': miss} if miss else {})})
