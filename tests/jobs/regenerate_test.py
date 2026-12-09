@@ -174,6 +174,18 @@ class Rule1(unittest.TestCase):
         calls.clear(); r = T.rule1_check(place, rings, root, getj=getj2)
         self.assertEqual(r['far'], [])
 
+    def test_wiki_evidence_keeps_the_sentences_that_name_the_place(self):
+        pages = {'Panthera leo': 'The lion lives in Africa. It is found in Mole National Park in Ghana. It hunts at dusk.', 'Mole National Park': 'Mole is in Ghana. Panthera leo is recorded there.'}
+        def getj(u):
+            import urllib.parse
+            t = urllib.parse.unquote(u.split('titles=')[1])
+            return {'query': {'pages': {'1': {'extract': pages.get(t, '')}}}}
+        place = {'name': 'Mole National Park', 'place': 'Ghana', 'imgwiki': 'Mole National Park'}
+        r = T.wiki_evidence(place, ['Panthera leo', 'Nothing here'], getj=getj)
+        self.assertEqual(r['Panthera leo']['range'], ['It is found in Mole National Park in Ghana.'])
+        self.assertEqual(r['Panthera leo']['place_page'], ['Panthera leo is recorded there.'])
+        self.assertEqual(r['Nothing here'], {'page': False, 'range': [], 'place_page': []})
+
     def test_facet_reading(self):
         keys, trunc, ok = T.species_keys_in_area('POLYGON((0 0,1 0,1 1,0 0))', getj=lambda u: {'facets': [{'counts': [{'name': '5', 'count': 2}, {'name': '9', 'count': 1}]}]}, limit=2000)
         self.assertEqual((keys, trunc, ok), ({5, 9}, False, True))

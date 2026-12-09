@@ -144,6 +144,38 @@ def rule1_check(place, rings, root, getj=None):
     return {'checked': len(mine), 'outside': out, 'far': far, 'why': None}
 
 
+def _wiki_text(title, getj=None):
+    """The plain text of an English Wikipedia page (redirects followed), '' when there is none; through lib/fetch via bounds_more.get."""
+    import urllib.parse, json as _json
+    getj = getj or _gbif_json
+    d = getj('https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=' + urllib.parse.quote(title))
+    pages = ((d or {}).get('query') or {}).get('pages') or {}
+    return ' '.join((p.get('extract') or '') for p in pages.values())
+
+
+def _sentences(text, words, limit=3, size=300):
+    import re
+    out = []
+    for sent in re.split(r'(?<=[.!?])\s+|\n+', text):
+        low = sent.lower()
+        if any(w and w.lower() in low for w in words) and sent.strip(): out.append(sent.strip()[:size])
+        if len(out) >= limit: break
+    return out
+
+
+def wiki_evidence(place, species, getj=None):
+    """What English Wikipedia says about each species at this place (#1440): the sentences of the species page that name the place, its state or its country, and the sentences of the place page that name the species. Read by the agent, who decides present, absent or unclear; nothing is written. {latin: {'range': [...], 'place_page': [...], 'page': bool}}."""
+    import re
+    terms = [place.get('name', '')] + [t.strip() for t in re.split(r'[,()]', place.get('place') or '') if len(t.strip()) > 2]
+    terms = [t for t in terms if t.lower() not in ('usa', 'united states')] + (['United States'] if 'USA' in (place.get('place') or '') else [])
+    ptext = _wiki_text(place.get('imgwiki') or place.get('name', ''), getj)
+    out = {}
+    for latin in species:
+        text = _wiki_text(latin, getj)
+        out[latin] = {'page': bool(text), 'range': _sentences(text, terms), 'place_page': _sentences(ptext, [latin])}
+    return out
+
+
 def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None):
     """One result per id from the place writer: the place with the sourced species and links it lacked, or why nothing was added. `build(cand, pid, full, work, outline)` is addplace.build_web unless a test passes another. `radii` maps a place id to a search radius in km, or to 'auto' (the radius of the circle with the place's area, `radius_from_area`; `area_of(place)` gives the km2, Wikidata by default), used only when the place has no outline (the circle is the fallback of rule 1; a place with an outline is searched by its outline)."""
     import sys, tempfile, shutil
@@ -161,6 +193,8 @@ def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None):
         o = os.path.join(root, 'data', 'outlines', pid + '.json'); rings = json.load(open(o)).get('r') if os.path.exists(o) else None
         cand = dict(name=p['name'], lat=p['lat'], lon=p['lon'], kind=p.get('kind'), **extra)
         want = (radii or {}).get(pid)
+        if isinstance(want, tuple) and want[0] == 'wiki':   # `id:wiki=Latin name,Latin name`: what Wikipedia says about those species at this place, nothing is written
+            out.append(dict(id=pid, status='checked', stage=p.get('stage', 'main'), wiki=wiki_evidence(p, want[1]))); continue
         if want == 'check':   # `id:check`: Rule 1 for what is stored, nothing is built or written
             rr = json.load(open(os.path.join(root, 'data', 'outlines', pid + '.json'))).get('r') if os.path.exists(os.path.join(root, 'data', 'outlines', pid + '.json')) else None
             if not rr: out.append({'id': pid, 'status': 'refused', 'reason': 'no outline to check against'}); continue
@@ -194,6 +228,7 @@ def main(argv=None):
     for t in [i for i in a.ids.split('|') if i]:   # `id` or `id:km`
         i, _, km = t.partition(':'); ids.append(i)
         if km in ('auto', 'check'): radii[i] = km; continue
+        if km.startswith('wiki='): radii[i] = ('wiki', [x.strip() for x in km[5:].split(',') if x.strip()]); continue
         if km:
             try: radii[i] = float(km)
             except ValueError: print('input error: %r is not a radius in km' % km); return 1
