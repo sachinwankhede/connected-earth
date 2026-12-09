@@ -98,7 +98,7 @@ class Radius(unittest.TestCase):
         if has(no_outline) or not has(with_outline): self.skipTest('outline files changed')
         seen = {}
         def build(cand, pid, full, work, outline): seen[pid] = (cand.get('radius'), bool(outline)); return None, 'stub'
-        T.run(root, [no_outline, with_outline], dry=True, build=build, radii={no_outline: 40, with_outline: 40})
+        T.run(root, [no_outline, with_outline], dry=True, build=build, radii={no_outline: 40, with_outline: 40}, evidence=lambda *a, **k: ({}, []))
         self.assertEqual(seen[no_outline], (40, False)); self.assertEqual(seen[with_outline], (None, True))
 
 
@@ -122,10 +122,10 @@ class AreaRadius(unittest.TestCase):
         no_outline, with_outline = without[0], withit[0]
         seen = {}
         def build(cand, pid, full, work, outline): seen[pid] = cand.get('radius'); return None, 'stub'
-        res = T.run(root, [no_outline, with_outline], dry=True, build=build, radii={no_outline: 'auto', with_outline: 'auto'}, area_of=lambda p: 200.0)
+        res = T.run(root, [no_outline, with_outline], dry=True, build=build, radii={no_outline: 'auto', with_outline: 'auto'}, evidence=lambda *a, **k: ({}, []), area_of=lambda p: 200.0)
         self.assertEqual(seen[no_outline], 8.0); self.assertIsNone(seen[with_outline])
         self.assertEqual([r['radius']['km'] for r in res if r['id'] == no_outline], [8.0])
-        res = T.run(root, [no_outline], dry=True, build=build, radii={no_outline: 'auto'}, area_of=lambda p: 90000.0)
+        res = T.run(root, [no_outline], dry=True, build=build, radii={no_outline: 'auto'}, evidence=lambda *a, **k: ({}, []), area_of=lambda p: 90000.0)
         self.assertEqual(res[0]['status'], 'refused'); self.assertIn('radius', res[0]['reason'])
 
 
@@ -138,6 +138,27 @@ class Promote(unittest.TestCase):
         self.assertEqual(T.promote(self.W([]), {'stage': 'pilot'}, ch), {'nodes': [1], 'stage': 'main'})
         self.assertEqual(T.promote(self.W(['species 5<12']), {'stage': 'pilot'}, ch), ch)
         self.assertEqual(T.promote(self.W([]), {}, ch), ch)          # a main place stays as it is
+
+
+class Evidence(unittest.TestCase):
+    def test_gbif_evidence_records_an_occurrence_and_lists_species_without_one(self):   # #1456
+        import json as J, re
+        root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+        names = sorted(f[:-5] for f in os.listdir(os.path.join(root, 'data/places')) if f.endswith('.json'))
+        pid = next((i for i in names if os.path.exists(os.path.join(root, 'data/outlines', i + '.json'))), None)
+        if not pid: self.skipTest('no place with an outline')
+        place = J.load(open(os.path.join(root, 'data/places', pid + '.json'))); rings = J.load(open(os.path.join(root, 'data/outlines', pid + '.json')))['r']
+        seen = []
+        def getj(url):
+            k = int(re.search(r'taxonKey=(\d+)', url).group(1)); seen.append(k)
+            return {'results': []} if len(seen) == 1 else {'results': [{'key': 1000 + len(seen)}]}
+        got, none = T.gbif_evidence(place, rings, root, getj=getj, have={})
+        self.assertEqual(len(none), 1); self.assertTrue(got)
+        self.assertTrue(all(re.fullmatch(r'gbif:\d+:outline:\d+', v) for v in got.values()))
+        have = dict(got); g2, n2 = T.gbif_evidence(place, rings, root, getj=getj, have=have); self.assertEqual(len(g2) + len(have), len(got) + 1)   # species with evidence are not asked again; the one with no record is
+
+    def test_a_place_without_an_outline_uses_a_circle(self):
+        w, how = T.search_shape({'lat': 10.0, 'lon': 20.0}, None, 6.0); self.assertEqual(how, 'circle6'); self.assertTrue(w.startswith('POLYGON((')); self.assertEqual(w.split(',')[0].split('((')[1].count(' '), 1)
 
 
 class Rule1(unittest.TestCase):
