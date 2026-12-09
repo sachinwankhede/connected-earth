@@ -1223,18 +1223,6 @@
 },
 "status": "nophoto"
 },
-"nhpisgahstateparkc": {
-"attempts": 2,
-"checkedAt": "2026-11-17T16:10:53.566269+00:00",
-"expiresAt": "2027-05-16T16:10:53.566269+00:00",
-"inputs": {
-"lat": 42.8302,
-"lon": -72.4562,
-"name": "Pisgah State Park",
-"title": "Pisgah State Park - Critria 1 lands"
-},
-"status": "nophoto"
-},
 "nhwhitelake": {
 "attempts": 2,
 "checkedAt": "2026-11-17T16:10:57.446788+00:00",
@@ -1772,18 +1760,6 @@
 "lon": -104.275,
 "name": "Carlsbad Wildife Refuge",
 "title": "Carlsbad Wildife Refuge"
-},
-"status": "nophoto"
-},
-"uscheneywildlifearea": {
-"attempts": 2,
-"checkedAt": "2026-11-17T16:12:37.698347+00:00",
-"expiresAt": "2027-05-16T16:12:37.698347+00:00",
-"inputs": {
-"lat": 37.772,
-"lon": -97.845,
-"name": "Cheney Wildlife Area",
-"title": "Cheney Wildlife Area"
 },
 "status": "nophoto"
 },

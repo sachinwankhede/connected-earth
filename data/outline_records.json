@@ -3724,18 +3724,6 @@
 "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
 "source": "padus"
 },
-"inindianadunes": {
-"built": "2026-11-16T09:42:09.818448+00:00",
-"checkedAt": "2026-11-16T09:42:09.818448+00:00",
-"inputs": {
-"lat": 41.6532,
-"lon": -87.0539,
-"name": "Indiana Dunes National Park"
-},
-"licence": "Public domain (US Geological Survey)",
-"licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
-"source": "padus"
-},
 "inlincoln": {
 "built": "2026-11-16T09:42:09.818451+00:00",
 "checkedAt": "2026-11-16T09:42:09.818451+00:00",
@@ -7818,18 +7806,6 @@
 "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
 "source": "padus"
 },
-"nhpisgahstateparkc": {
-"built": "2026-11-16T09:42:09.819176+00:00",
-"checkedAt": "2026-11-16T09:42:09.819176+00:00",
-"inputs": {
-"lat": 42.8302,
-"lon": -72.4562,
-"name": "Pisgah State Park"
-},
-"licence": "Public domain (US Geological Survey)",
-"licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
-"source": "padus"
-},
 "nhrhododendron": {
 "built": "2026-11-16T09:42:09.819178+00:00",
 "checkedAt": "2026-11-16T09:42:09.819178+00:00",
@@ -11170,18 +11146,6 @@
 "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
 "source": "padus"
 },
-"txlakesomervillest": {
-"built": "2026-11-16T09:42:09.819773+00:00",
-"checkedAt": "2026-11-16T09:42:09.819773+00:00",
-"inputs": {
-"lat": 30.2856,
-"lon": -96.717,
-"name": "Lake Somerville State Park and Trailway"
-},
-"licence": "Public domain (US Geological Survey)",
-"licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
-"source": "padus"
-},
 "txlakesomervilletr": {
 "built": "2026-11-16T09:42:09.819775+00:00",
 "checkedAt": "2026-11-16T09:42:09.819775+00:00",
@@ -11755,18 +11719,6 @@
 "lat": 40.3765,
 "lon": -89.9955,
 "name": "Chautauqua National Wildlife Refuge"
-},
-"licence": "Public domain (US Geological Survey)",
-"licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
-"source": "padus"
-},
-"uscheneywildlifearea": {
-"built": "2026-11-16T09:42:09.819869+00:00",
-"checkedAt": "2026-11-16T09:42:09.819869+00:00",
-"inputs": {
-"lat": 37.772,
-"lon": -97.845,
-"name": "Cheney Wildlife Area"
 },
 "licence": "Public domain (US Geological Survey)",
 "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
@@ -13411,18 +13363,6 @@
 "lat": 36.402,
 "lon": -115.354,
 "name": "Tule Springs Fossil Beds National Monument"
-},
-"licence": "Public domain (US Geological Survey)",
-"licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
-"source": "padus"
-},
-"usumbagognationalwildlif": {
-"built": "2026-11-16T09:42:09.820152+00:00",
-"checkedAt": "2026-11-16T09:42:09.820152+00:00",
-"inputs": {
-"lat": 44.789,
-"lon": -71.0885,
-"name": "Umbagog National Wildlife Refuge"
 },
 "licence": "Public domain (US Geological Survey)",
 "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
