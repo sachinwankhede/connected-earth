@@ -42,10 +42,10 @@ def shared_imgwiki(root):
 
 # docs/ADD-PLACE.md section 3 (#1214, owner 30 Nov): a place's `id` is its file name, and no two places are the same place (the same name within the duplicate distance, or a point within the near distance that shares a distinctive word: lib/places.py identify).
 # PLACE_DUPLICATE_LIMIT holds the pairs that exist today (six, listed by the test); a pull request may lower it (merge or retire a place) but never raise it. The add process (lib/places.py) refuses a new duplicate.
-PLACE_DUPLICATE_LIMIT = 6
+PLACE_DUPLICATE_LIMIT = 0
 # DATA-RULES P7 (docs/PROMOTION.md): every place, pilot included (owner 6 Dec 2026: the place rules are rules of the data, not only of a promotion), meets the floors and has a source behind every link (lib/admission.py). PLACE_ADMISSION_LIMIT holds the places that do not today
 # (306 on 6 Dec morning, 207 after the cleanup and regenerate batches, 176 once the family-level cap was removed (owner 6 Dec), 99 after the four regenerate runs on the 176 places that missed a floor (#1395 to #1398), 97 after #1399, 87 after species were added first and regenerate ran again (#1403 to #1407); lowered by each pull request that fixes places); a pull request may lower it, never raise it. The place writer refuses a new place that falls short and an update that adds a problem.
-PLACE_ADMISSION_LIMIT = 3   # 8 Dec (owner): 55 places that missed a floor moved to pilot (#1432); left on main: arctic, sahara, wharguin (journeys end or pass there). 61 to 58 to 3
+PLACE_ADMISSION_LIMIT = 0   # 9 Dec (owner): 58 places that missed a floor are in pilot (#1432, #1435); none on main (#1326)
 PLACE_UNSOURCED_LIMIT = 0   # place rule 2 on its own (owner 6 Dec: no data is better than bad data): no place has a feeding link without a record (code `a` or no entry), measured 0 places on 6 Dec; never raise it. Without it a hand edit could add unsourced links while the combined limit above still held
 NODE_ORPHAN_LIMIT = 1      # N6: an entry in photos/node_*.json for a concept no place shows. 1 today (1 Dec: lake-titicaca); a pull request may lower it, never raise it
 
