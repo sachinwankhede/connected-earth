@@ -214,7 +214,7 @@ def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None):
         if not added and miss: out.append({'id': pid, 'status': 'unchanged', 'reason': 'no new species with a sourced link', 'missing': miss}); continue
         if not added: out.append({'id': pid, 'status': 'unchanged', 'reason': 'no new species with a sourced link'}); continue
         changes = promote(w, p, {'nodes': nodes, 'raw': raw, 'ev': ev})
-        r = w.update(pid, changes, dry=dry)
+        r = w.update(pid, changes, dry=dry, area='search')
         out.append({'id': pid, 'status': r['status'], 'added': added, **({'promoted': True} if changes.get('stage') == 'main' else {}), 'reason': r.get('reason'), 'errors': r.get('errors'), **({'missing': miss} if miss else {})})
     for r in out:
         if r['id'] in infos: r['radius'] = infos[r['id']]
