@@ -28524,20 +28524,6 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
-"juncus-pelocarpus": {
-"at": "2026-11-04",
-"class": "Liliopsida",
-"conf": 98,
-"family": "Juncaceae",
-"gname": "Juncus pelocarpus E.Mey.",
-"key": 2701823,
-"kingdom": "Plantae",
-"match": "exact",
-"order": "Poales",
-"phylum": "Tracheophyta",
-"rank": "SPECIES",
-"src": "gbif"
-},
 "juncus-torreyi": {
 "at": "2026-11-04",
 "class": "Liliopsida",
@@ -32416,20 +32402,6 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
-"lycopus-uniflorus": {
-"at": "2026-11-04",
-"class": "Magnoliopsida",
-"conf": 99,
-"family": "Lamiaceae",
-"gname": "Lycopus uniflorus Michx.",
-"key": 5341480,
-"kingdom": "Plantae",
-"match": "exact",
-"order": "Lamiales",
-"phylum": "Tracheophyta",
-"rank": "SPECIES",
-"src": "gbif"
-},
 "lycoris-radiata": {
 "at": "2026-11-04",
 "class": "Liliopsida",
@@ -34773,20 +34745,6 @@
 "match": "exact",
 "order": "Carnivora",
 "phylum": "Chordata",
-"rank": "SPECIES",
-"src": "gbif"
-},
-"mercenaria-mercenaria": {
-"at": "2026-11-04",
-"class": "Bivalvia",
-"conf": 100,
-"family": "Veneridae",
-"gname": "Mercenaria mercenaria (Linnaeus, 1758)",
-"key": 2287668,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Venerida",
-"phylum": "Mollusca",
 "rank": "SPECIES",
 "src": "gbif"
 },
@@ -56467,20 +56425,6 @@
 "match": "exact",
 "order": "Carnivora",
 "phylum": "Chordata",
-"rank": "SPECIES",
-"src": "gbif"
-},
-"triadenum-fraseri": {
-"at": "2026-11-04",
-"class": "Magnoliopsida",
-"conf": 97,
-"family": "Hypericaceae",
-"gname": "Triadenum fraseri (Spach) Gleason",
-"key": 3189588,
-"kingdom": "Plantae",
-"match": "exact",
-"order": "Malpighiales",
-"phylum": "Tracheophyta",
 "rank": "SPECIES",
 "src": "gbif"
 },

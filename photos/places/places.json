@@ -4471,22 +4471,6 @@
 "width": 330,
 "wiki": "Fort Benjamin Harrison State Park"
 },
-"inindianadunes": {
-"a": "JoeyBLS",
-"checkedAt": "2026-11-01T00:35:53.296847+00:00",
-"f": "inindianadunes.jpg",
-"fetchedAt": null,
-"height": 220,
-"l": "CC BY-SA 2.5",
-"lu": "https://creativecommons.org/licenses/by-sa/2.5",
-"mt": "image/jpeg",
-"p": "https://commons.wikimedia.org/wiki/File:IndianaDunesBathHouse.jpg",
-"reviewStatus": "approved",
-"sha256": "3eb2f65448151f4808c9513aab948f14c95b6f467ef3580c1635235d746d8e81",
-"w": "https://en.wikipedia.org/wiki/Indiana_Dunes_State_Park",
-"width": 330,
-"wiki": "Indiana Dunes State Park"
-},
 "inlincoln": {
 "a": "Cool10191",
 "checkedAt": "2026-11-01T00:35:53.296847+00:00",
@@ -13215,22 +13199,6 @@
 "width": 330,
 "wiki": "Lake Mineral Wells State Park"
 },
-"txlakesomervillest": {
-"a": "Larry D. Moore",
-"checkedAt": "2026-11-13T05:18:17.727279+00:00",
-"f": "txlakesomervillest.jpg",
-"fetchedAt": "2026-11-13T05:18:17.727279+00:00",
-"height": 220,
-"l": "CC BY 4.0",
-"lu": "https://creativecommons.org/licenses/by/4.0",
-"mt": "image/jpeg",
-"p": "https://commons.wikimedia.org/wiki/File:Beautyberries_Lake_Somerville_SP_Texas_2023.jpg",
-"reviewStatus": "approved",
-"sha256": "f6b6f231b8e3ad7c88b5d5c14b143f9fbf06d4dd898f96dac57fcece18198364",
-"w": "https://en.wikipedia.org/wiki/Lake_Somerville_State_Park_-_Nails_Creek_Unit",
-"width": 330,
-"wiki": "Lake Somerville State Park - Nails Creek Unit"
-},
 "txmonahanssandhill": {
 "a": "Wing-Chi Poon",
 "checkedAt": "2026-11-01T00:35:53.296847+00:00",
@@ -16064,22 +16032,6 @@
 "w": "https://en.wikipedia.org/wiki/Tule_Springs_Fossil_Beds_National_Monument",
 "width": 330,
 "wiki": "Tule Springs Fossil Beds National Monument"
-},
-"usumbagognationalwildlif": {
-"a": "U.S. Fish and Wildlife Service Headquarters",
-"checkedAt": "2026-11-01T00:35:53.296847+00:00",
-"f": "usumbagognationalwildlif.jpg",
-"fetchedAt": null,
-"height": 205,
-"l": "Public domain",
-"lu": "",
-"mt": "image/jpeg",
-"p": "https://commons.wikimedia.org/wiki/File:Lake_Umbagog_National_Wildlife_Refuge%2C_ME_%285626757865%29.jpg",
-"reviewStatus": "approved",
-"sha256": "9a2740c476ef738a3c9d2f077ae545608e0c95f3d338c7795b091f787998f458",
-"w": "https://en.wikipedia.org/wiki/Umbagog_National_Wildlife_Refuge",
-"width": 330,
-"wiki": "Umbagog National Wildlife Refuge"
 },
 "usuppermississippirivern": {
 "a": "USFWSmidwest",
@@ -21609,22 +21561,6 @@
 "w": "https://en.wikipedia.org/wiki/Allegheny_National_Forest",
 "width": 330,
 "wiki": "Allegheny National Forest"
-},
-"xusri": {
-"a": "charliekwalker",
-"checkedAt": "2026-11-12T22:24:49.305380+00:00",
-"f": "xusri.jpg",
-"fetchedAt": "2026-11-12T22:24:49.305380+00:00",
-"height": 220,
-"l": "CC BY 2.0",
-"lu": "https://creativecommons.org/licenses/by/2.0",
-"mt": "image/jpeg",
-"p": "https://commons.wikimedia.org/wiki/File:Bridge_and_Narragansett_Bay.jpg",
-"reviewStatus": "approved",
-"sha256": "646490386de3a38702f7373ffa951cb4efad8c55a5944b18d82f9f50a241650e",
-"w": "https://en.wikipedia.org/wiki/Narragansett_Bay",
-"width": 330,
-"wiki": "Narragansett Bay"
 },
 "xusvt": {
 "a": "David Brossard",
