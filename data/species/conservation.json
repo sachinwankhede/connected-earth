@@ -3495,6 +3495,10 @@
   "c": "VU",
   "q": "Q232906"
  },
+ "guatteria-punctata": {
+  "c": "LC",
+  "q": "Q15361361"
+ },
  "guazuma-ulmifolia": {
   "c": "LC",
   "q": "Q3281935"
@@ -5022,6 +5026,10 @@
  "metroxylon-sagu": {
   "c": "LC",
   "q": "Q164088"
+ },
+ "miconia-ciliata": {
+  "c": "LC",
+  "q": "Q15393948"
  },
  "microcarbo-pygmaeus": {
   "c": "LC",
@@ -8151,6 +8159,10 @@
   "c": "LC",
   "q": "Q1368136"
  },
+ "sturnira-tildae": {
+  "c": "LC",
+  "q": "Q1832152"
+ },
  "sturnus-vulgaris": {
   "c": "LC",
   "q": "Q25469"
@@ -8338,6 +8350,10 @@
  "thalassodendron-ciliatum": {
   "c": "LC",
   "q": "Q15301624"
+ },
+ "thalurania-furcata": {
+  "c": "LC",
+  "q": "Q581590"
  },
  "thamnophis-sirtalis": {
   "c": "LC",

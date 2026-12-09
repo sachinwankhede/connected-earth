@@ -1055,6 +1055,134 @@
   },
   "tried": "2026-12-08"
  },
+ "Miconia dodecandra": {
+  "attempts": 1,
+  "hold_until": "2027-01-08",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Miconia dodecandra (Desr.) Cogn.",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-09"
+ },
+ "Myrcia neomontana": {
+  "attempts": 1,
+  "hold_until": "2027-01-08",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Myrcia neomontana E.Lucas & C.E.Wilson",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-09"
+ },
+ "Myrcia pistrinalis": {
+  "attempts": 1,
+  "hold_until": "2027-01-08",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: no taxon of that name",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Myrcia pistrinalis Mc Vaugh",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-09"
+ },
+ "Ocotea leucoxylon": {
+  "attempts": 1,
+  "hold_until": "2027-01-08",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Ocotea leucoxylon (Sw.) Mez",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-09"
+ },
  "Ophioglossum crotalophoroides": {
   "attempts": 1,
   "hold_until": "2027-01-06",
