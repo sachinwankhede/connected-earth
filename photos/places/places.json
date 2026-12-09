@@ -2497,6 +2497,22 @@
 "width": 330,
 "wiki": "Colt Creek State Park"
 },
+"fldrytortugasnatio": {
+"a": "U.S. National Park Service",
+"checkedAt": "2026-12-09T09:32:00.220571+00:00",
+"f": "fldrytortugasnatio.jpg",
+"fetchedAt": "2026-12-09T09:32:00.220571+00:00",
+"height": 219,
+"l": "Public domain",
+"lu": "",
+"mt": "image/jpeg",
+"p": "https://commons.wikimedia.org/wiki/File:Fort-Jefferson_Dry-Tortugas.jpg",
+"reviewStatus": "approved",
+"sha256": "c15ce64b6359c9308e961741b5bd8d15c19018956d16da699f908d0440ca5789",
+"w": "https://en.wikipedia.org/wiki/Dry_Tortugas_National_Park",
+"width": 330,
+"wiki": "Dry Tortugas National Park"
+},
 "fldunnscreek": {
 "a": "Ebyabe",
 "checkedAt": "2026-11-01T00:35:53.296847+00:00",
