@@ -1,0 +1,42 @@
+{
+ "Florewood State Park": {
+  "attempts": 1,
+  "hold_until": "2027-01-09",
+  "reason": "picture",
+  "steps": {
+   "article": {
+    "detail": "Florewood State Park",
+    "result": "found"
+   },
+   "id": {
+    "detail": "msflorewoodriverpl",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "Florewood River Plantation State Park, 1 rings (padus)",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no source had a licensed picture with a named author",
+    "result": "missing"
+   },
+   "species": {
+    "detail": "12 nodes have a row; left out (no row, add with data-addspecies): Carex corrugata, Rhynchospora corniculata, Mimosa strigillosa, Quercus acutissima",
+    "result": "found"
+   },
+   "story": {
+    "detail": "an earlier step failed (no paid call is made for a place that is refused anyway)",
+    "result": "skipped"
+   },
+   "web": {
+    "detail": "16 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-10"
+ }
+}
