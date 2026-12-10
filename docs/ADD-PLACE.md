@@ -30,7 +30,7 @@ A candidate is `{source (PAD-US unit id, Wikidata id or a Wikipedia title), name
 | 4 Species | Every node's organism resolves to a species row that is available, by id (`ensure(title)` of the species process). A node whose species is refused uses the nearest available species, or is left out; this choice belongs to this process. A web with fewer than the minimum number of nodes is refused. | Refuse: `web too small`. |
 | 5 Food web | `jobs/autogen.py` builds the web with `sp` set on every node from the start. `pack()` no longer matches by name. | Refuse: `no web`. |
 | 6 Outline | `jobs/bounds.py`. | Refuse: `no outline`. |
-| 7 Picture | Place picture sources as in `lib/place_photos.py` (licences of #421, named author). | Refuse: `no licensed picture`. |
+| 7 Picture | Place picture sources as in `lib/place_photos.py` (licences of #421, named author). | A missing picture does not refuse the place (owner, 10 Dec): it is added to pilot without one and the step is recorded as missing; a picture is required for main. |
 | 8 Name and wiki | `jobs/wikinames.py`: name and Wikipedia source from the matched article; a place with no article is refused. | Refuse: `no article`. |
 | 9 Commit | The file, the order entry, the outline, the picture and the food-web records are written together; files first, lists last, as `lib/place_photos.py` does. | The whole candidate is dropped. |
 
