@@ -38,7 +38,7 @@ Part of #1023 and #887. Written proposal only, no code. Owner go-ahead 17 Nov. R
 
 ### 1.2 Species
 
-**Who creates one.** Exactly one code path creates a species row: `build/species.py pack()`. It runs in `data-state`, `data-states`, `data-promote`, `data-regen`, `data-regenplaces`, `data-names`, `data-outlines`, `data-about`, `data-diets`, `jobs/fetch_all.sh`, `jobs/syncstep.sh` and `ci.yml`. It reads every place's full nodes, votes on the shared fields (`SHARED`), and for any lowercase Latin name (or name when there is no Latin) with no existing row writes `data/species/rows/<xx>/<sid>.json` (`data/nodes/rows/` for a resource), marked `src` (from `SPECIES_SRC`, default `manual`) and `at`. An existing row is never rewritten by the vote.
+**Who creates one.** Exactly one code path creates a species row: `build/species.py pack()`. It runs in `data-state`, `data-states`, `data-regen`, `data-regenplaces`, `data-names`, `data-outlines`, `data-about`, `data-diets`, `jobs/fetch_all.sh`, `jobs/syncstep.sh` and `ci.yml`. It reads every place's full nodes, votes on the shared fields (`SHARED`), and for any lowercase Latin name (or name when there is no Latin) with no existing row writes `data/species/rows/<xx>/<sid>.json` (`data/nodes/rows/` for a resource), marked `src` (from `SPECIES_SRC`, default `manual`) and `at`. An existing row is never rewritten by the vote.
 
 **The id.** `species.assign()`: `slug(latin)` (name when no Latin), `-N` on a clash, stored once and frozen. `sk` (taxon, group, resource) comes from `kind_of()`, a regex on the name (`GROUP`) or the presence of `cat`. Today there are 5,072 rows, no repeated lowercase Latin name and no `-N` suffix.
 

@@ -10,7 +10,7 @@ import fnmatch, sys
 
 QUIET = ['docs/*', '*.md', '.github/workflows/data-*.yml', '.github/workflows/status.yml', '.github/workflows/readonly-*.yml', '.github/branches-to-delete.txt',
          'jobs/state_queue.txt', 'jobs/names.json', 'jobs/reports/*', 'jobs/nps/*', 'jobs/work/*']
-JOBS = ['jobs/*.py', 'jobs/*.sh', 'lib/*', 'tests/jobs/*', 'build/state.py', 'build/promote.py', 'build/promote_check.py', 'build/ci_changes.py', 'build/live_check.py']
+JOBS = ['jobs/*.py', 'jobs/*.sh', 'lib/*', 'tests/jobs/*', 'build/state.py', 'build/promote_check.py', 'build/ci_changes.py', 'build/live_check.py']
 DATA = ['data/*', 'photos/*', 'tests/data/*', 'build/data_quality.py', 'build/schemas/*', 'lib/*',   # a writer in lib/ or a schema change runs the data validation and data tests too (#887): a record shape and its written contract must change together
          '.github/workflows/checks.yml', '.github/workflows/deploy.yml']
 
