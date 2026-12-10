@@ -51,6 +51,12 @@ Multiple AI agents (Claude and Gemini) collaborate on this repository concurrent
 - **Session Continuity:** Always read `docs/STATE.md` at the start of a session and update it with decisions, numbers, and PR status before ending.
 - **Commit Attribution:** Keep the trailer your tool adds. Claude uses `Co-Authored-By: Claude <model> <noreply@anthropic.com>`.
 
+## Keep going (owner decision 10 Dec)
+- **Do not stop to report or to ask what the rules already allow.** When a step waits on a check or a run, set a timed check-in and do the next independent piece of work. Dispatch independent runs together; those that share a concurrency group go one at a time.
+- Ask the owner only for a real decision (the stop conditions in rule 7, an owner-merged file, a new source or host). Do not ask permission for a dry run, a merge the tier policy allows, or opening an item.
+- After a batch finishes, post one summary line on its item, update the label and close it if it is done, in the same step as the merge. Message the owner only when something needs a decision or has failed.
+- Check an item's text against the data before writing it, and re-read the item list after creating an issue (a failed command can still have created it).
+
 ## Items and status
 - **The item is the outcome; a pull request is the means.** Every piece of work is one GitHub issue (title = the outcome) with a theme label (`theme:latency`, `theme:data`, `theme:photos`, `theme:process`) and, while open, exactly one status label: `status:idea` (not decided; needs the owner's go-ahead), `status:ready` (decided; the agent can start), `status:doing` (always with an `agent:` label, which is the lock) or `status:waiting-owner` (the body's `What I need from you` line names the owner action). Closed = done. `bash jobs/status.sh` must show an empty "LABEL PROBLEMS" section before a session ends. The body holds the goal, decisions and numbers.
 - Every pull request says `Part of #N` or `Closes #N` in its body. When a PR merges or a job finishes, update the item (label, body, close it) in the same turn. Open a new item when a new topic comes up in conversation, not only when a PR is opened.
