@@ -128,6 +128,22 @@
 "width": 330,
 "wiki": "Totem Bight State Historical Park"
 },
+"akwoodtikchik": {
+"a": "mazaletel from Anchorage, USA",
+"checkedAt": "2026-12-10T12:41:56.421648+00:00",
+"f": "akwoodtikchik.jpg",
+"fetchedAt": "2026-12-10T12:41:56.421648+00:00",
+"height": 247,
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"mt": "image/jpeg",
+"p": "https://commons.wikimedia.org/wiki/File:Wood-Tikchik_State_Park.jpg",
+"reviewStatus": "approved",
+"sha256": "00b5f8518ffa8bf9efe7fb73921240af859dc642b848bc9376b642ed37602e46",
+"w": "https://en.wikipedia.org/wiki/Wood-Tikchik_State_Park",
+"width": 330,
+"wiki": "Wood-Tikchik State Park"
+},
 "albattleshipmemori": {
 "a": "Ben Jacobson (Kranar Drogin)",
 "checkedAt": "2026-11-01T00:35:53.296847+00:00",
@@ -9754,6 +9770,22 @@
 "width": 330,
 "wiki": "Leasburg Dam State Park"
 },
+"nmlincolnnationalf": {
+"a": "Dsw3131",
+"checkedAt": "2026-12-10T12:55:01.134613+00:00",
+"f": "nmlincolnnationalf.jpg",
+"fetchedAt": "2026-12-10T12:55:01.134613+00:00",
+"height": 247,
+"l": "Public domain",
+"lu": "",
+"mt": "image/jpeg",
+"p": "https://commons.wikimedia.org/wiki/File:Lincoln_National_Forest_along_Crest_Trail-Terrain.jpg",
+"reviewStatus": "approved",
+"sha256": "320cc16b7d61e16603bf78b82d804e8a09712d20a86a290c989433ee0e11a0d2",
+"w": "https://en.wikipedia.org/wiki/Lincoln_National_Forest",
+"width": 330,
+"wiki": "Lincoln National Forest"
+},
 "nmnavajolake": {
 "a": "Larry D. Moore",
 "checkedAt": "2026-11-01T00:35:53.296847+00:00",
@@ -12587,6 +12619,22 @@
 "w": "https://en.wikipedia.org/wiki/Sesquicentennial_State_Park",
 "width": 330,
 "wiki": "Sesquicentennial State Park"
+},
+"scwaccamawnational": {
+"a": "Myrtle Beach TheDigitel",
+"checkedAt": "2026-12-10T12:47:48.129554+00:00",
+"f": "scwaccamawnational.jpg",
+"fetchedAt": "2026-12-10T12:47:48.129554+00:00",
+"height": 246,
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"mt": "image/jpeg",
+"p": "https://commons.wikimedia.org/wiki/File:Waccamaw_National_Wildlife_Refuge.jpg",
+"reviewStatus": "approved",
+"sha256": "4477cac63b11bfe401faed6837b8c9091e41d3fc1a1d1005b73f5601fc267751",
+"w": "https://en.wikipedia.org/wiki/Waccamaw_National_Wildlife_Refuge",
+"width": 330,
+"wiki": "Waccamaw National Wildlife Refuge"
 },
 "scwoodsbay": {
 "a": "Hunter Desportes",
@@ -19898,6 +19946,22 @@
 "width": 330,
 "wiki": "Names Hill"
 },
+"wyseminoereservoir": {
+"a": "mypubliclands",
+"checkedAt": "2026-12-10T13:02:15.211641+00:00",
+"f": "wyseminoereservoir.jpg",
+"fetchedAt": "2026-12-10T13:02:15.211641+00:00",
+"height": 220,
+"l": "Public domain",
+"lu": "",
+"mt": "image/jpeg",
+"p": "https://commons.wikimedia.org/wiki/File:-mypubliclandsroadtrip_2016-_Take_the_Backroads%2C_Seminoe-Alcova_Backcountry_Byway_%2828214694865%29.jpg",
+"reviewStatus": "approved",
+"sha256": "6f7943d43be74861acd3fff5fffe33e74dd5a03fd25320da907e02653b29cce4",
+"w": "https://en.wikipedia.org/wiki/Seminoe_State_Park",
+"width": 330,
+"wiki": "Seminoe State Park"
+},
 "wysinkscanyon": {
 "a": "Jonmikel & Kat from Lander, WY",
 "checkedAt": "2026-11-13T00:41:38.318901+00:00",
@@ -20153,6 +20217,22 @@
 "w": "https://en.wikipedia.org/wiki/Tonle_Sap",
 "width": 330,
 "wiki": "Tonlé Sap"
+},
+"xcentralsurinamen": {
+"a": "David Evers",
+"checkedAt": "2026-12-10T12:36:06.370351+00:00",
+"f": "xcentralsurinamen.jpg",
+"fetchedAt": "2026-12-10T12:36:06.370351+00:00",
+"height": 221,
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"mt": "image/jpeg",
+"p": "https://commons.wikimedia.org/wiki/File:Amazon_jungle_from_above.jpg",
+"reviewStatus": "approved",
+"sha256": "73e9383a8691c83d03d33c432355c4a69328c5ec7ffc43202e5018ad626afd4d",
+"w": "https://en.wikipedia.org/wiki/Central_Suriname_Nature_Reserve",
+"width": 330,
+"wiki": "Central Suriname Nature Reserve"
 },
 "xcuba": {
 "a": "NASA",
@@ -20682,6 +20762,22 @@
 "width": 330,
 "wiki": "Issyk-Kul"
 },
+"xlakebaikal": {
+"a": "Jacques Descloitres, MODIS Land Rapid Response Team, NASA/GSFC",
+"checkedAt": "2026-12-10T12:29:59.486580+00:00",
+"f": "xlakebaikal.jpg",
+"fetchedAt": "2026-12-10T12:29:59.486580+00:00",
+"height": 427,
+"l": "Public domain",
+"lu": "",
+"mt": "image/jpeg",
+"p": "https://commons.wikimedia.org/wiki/File:Baikal.A2001296.0420.250m-NASA.jpg",
+"reviewStatus": "approved",
+"sha256": "873e92413f539385c5523f2618819bd57509f13f21fa793d09aa576eecf41ee9",
+"w": "https://en.wikipedia.org/wiki/Lake_Baikal",
+"width": 330,
+"wiki": "Lake Baikal"
+},
 "xlatvia": {
 "a": "Gatis Pāvils",
 "checkedAt": "2026-11-01T00:35:53.296847+00:00",
@@ -21161,6 +21257,22 @@
 "w": "https://en.wikipedia.org/wiki/Sudd",
 "width": 330,
 "wiki": "Sudd"
+},
+"xsundarbansmangro": {
+"a": "Shihabur Rahman",
+"checkedAt": "2026-12-10T12:24:16.171462+00:00",
+"f": "xsundarbansmangro.jpg",
+"fetchedAt": "2026-12-10T12:24:16.171462+00:00",
+"height": 220,
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"mt": "image/jpeg",
+"p": "https://commons.wikimedia.org/wiki/File:Save_the_sundarbans_20.jpg",
+"reviewStatus": "approved",
+"sha256": "9ea89201ad46d2fc82ab2811e90bb345c91e3fc6efc70b7d2aab841d53f1daf8",
+"w": "https://en.wikipedia.org/wiki/Sundarbans",
+"width": 330,
+"wiki": "Sundarbans"
 },
 "xsyria": {
 "a": "Bernard Gagnon",
