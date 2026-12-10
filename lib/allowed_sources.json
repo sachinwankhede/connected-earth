@@ -102,6 +102,14 @@
       "allowed_licences": [
         "Licence metadata"
       ]
+    },
+    "Dryad": {
+      "hosts": [
+        "datadryad.org"
+      ],
+      "allowed_licences": [
+        "CC0"
+      ]
     }
   },
   "hosts": [
@@ -112,6 +120,7 @@
     "commons.wikimedia.org",
     "connected-earth-5ps.pages.dev",
     "creativecommons.org",
+    "datadryad.org",
     "en.wikipedia.org",
     "generativelanguage.googleapis.com",
     "github.com",
