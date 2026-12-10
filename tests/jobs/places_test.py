@@ -80,6 +80,12 @@ class CheckPlace(Base):
 
     def test_a_good_place_has_no_problems(self): self.assertEqual(self.pl.check_place(place()), [])
 
+    def test_a_tip_must_name_a_node_of_the_place(self):
+        ok = place(); ok['tip'] = {'id': ok['nodes'][0]['id'], 'title': 't', 'text': 'x'}
+        self.assertEqual(self.pl.check_place(ok), [])
+        bad = place(); bad['tip'] = {'id': 'not-a-node', 'title': 't', 'text': 'x'}
+        self.assertTrue(any('tip.id not a node' in e for e in self.pl.check_place(bad)))
+
     def test_each_rule_has_a_bad_place(self):
         bad = {'id with capitals': place('NewPark'), 'no name': place(name=''), 'bad point': place(lat=200), 'no article': place(imgwiki=''),
                'too small': place(nodes=nodes(9)), 'no sp': place(nodes=[{'id': 'n%d' % i} for i in range(10)]),

@@ -158,6 +158,7 @@ def gather_for(root, key='', dry=False):
             nodes, raw, ev, out = resolve_nodes(place, tab)
             steps['species'] = {'result': 'found' if len(nodes) >= contracts.PLACE_PILOT_MIN_NODES else 'missing', 'detail': '%d nodes have a row; left out (no row, add with data-addspecies): %s' % (len(nodes), ', '.join(out) or 'none')}
             place.update(nodes=nodes, raw=raw, ev=ev, park=True, level='local', stage='pilot')
+            if (place.get('tip') or {}).get('id') not in {n.get('id') for n in nodes}: place.pop('tip', None)   # the opening tip names a node; one left out for want of a row takes the tip with it (the tip is optional, build/validate.py)
             pg, note = article_step(place, full, cand.get('wiki'))
             if pg:
                 import wikinames
