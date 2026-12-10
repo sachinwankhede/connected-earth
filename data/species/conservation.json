@@ -559,10 +559,6 @@
   "c": "LC",
   "q": "Q187943"
  },
- "antilocapra-americana-sonoriensis": {
-  "c": "EN",
-  "q": "Q2165837"
- },
  "antrozous-pallidus": {
   "c": "LC",
   "q": "Q301105"
@@ -2934,10 +2930,6 @@
  "elephas-maximus": {
   "c": "EN",
   "q": "Q133006"
- },
- "elephas-maximus-sumatranus": {
-  "c": "CR",
-  "q": "Q1926485"
  },
  "eleusine-indica": {
   "c": "LC",

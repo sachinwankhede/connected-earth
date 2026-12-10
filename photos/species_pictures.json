@@ -2818,16 +2818,6 @@
 "u": "a/a3/Antilocapra_americana.jpg/330px-Antilocapra_americana.jpg",
 "wiki": "Antilocapra americana"
 },
-"antilocapra-americana-sonoriensis": {
-"a": "USFWS",
-"f": "6e139a363ae0.webp",
-"l": "Public domain",
-"lu": "",
-"p": "https://commons.wikimedia.org/wiki/File:Usfws-sonoran-pronghorn-large.jpg",
-"page": "Sonoran_pronghorn",
-"u": "0/06/Usfws-sonoran-pronghorn-large.jpg/330px-Usfws-sonoran-pronghorn-large.jpg",
-"wiki": "Sonoran pronghorn"
-},
 "antrozous-pallidus": {
 "a": "USGS",
 "f": "b95cff407f97.webp",
@@ -14896,16 +14886,6 @@
 "u": "9/98/Elephas_maximus_%28Bandipur%29.jpg/330px-Elephas_maximus_%28Bandipur%29.jpg",
 "wiki": "Indian elephant"
 },
-"elephas-maximus-sumatranus": {
-"a": "Léodras",
-"f": "6f0c9373c928.webp",
-"l": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"p": "https://commons.wikimedia.org/wiki/File:Elephant_Sumatra_ProfilG.jpg",
-"page": "Sumatran_elephant",
-"u": "c/c1/Elephant_Sumatra_ProfilG.jpg/330px-Elephant_Sumatra_ProfilG.jpg",
-"wiki": "Sumatran elephant"
-},
 "eleusine-indica": {
 "a": "Tauʻolunga",
 "f": "8202987ea86a.webp",
@@ -21672,16 +21652,6 @@
 "page": "Rock_ptarmigan",
 "u": "4/46/Rock_ptarmigan_%28Lagopus_muta_islandorum%29_female_breeding_Botnsvatn.jpg/330px-Rock_ptarmigan_%28Lagopus_muta_islandorum%29_female_breeding_Botnsvatn.jpg",
 "wiki": "Rock ptarmigan"
-},
-"lagopus-scotica": {
-"a": "MPF",
-"f": "7931239ea668.webp",
-"l": "CC BY-SA 3.0",
-"lu": "https://creativecommons.org/licenses/by-sa/3.0",
-"p": "https://commons.wikimedia.org/wiki/File:2014-04-21_Lagopus_lagopus_scotica%2C_Hawsen_Burn_1.jpg",
-"page": "Red_grouse",
-"u": "f/fc/2014-04-21_Lagopus_lagopus_scotica%2C_Hawsen_Burn_1.jpg/330px-2014-04-21_Lagopus_lagopus_scotica%2C_Hawsen_Burn_1.jpg",
-"wiki": "Red grouse"
 },
 "lagostrophus-fasciatus": {
 "a": "John Gould",
