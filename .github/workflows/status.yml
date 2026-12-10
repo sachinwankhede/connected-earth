@@ -19,7 +19,6 @@ on:
       - data-journeys
       - data-outlines
       - data-pictures
-      - data-promote
       - data-gemini-stories
     types: [requested, completed]
 permissions:
