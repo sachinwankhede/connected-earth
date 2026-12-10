@@ -1,92 +1,92 @@
 # REVIEW-30.md
 
-## Route 66 State Park (`moroute66`)
+## Graham Cave State Park (`mograhamcave`)
 
-**Story** (48 words): Route 66 State Park is a public recreation area encompassing 424 acres on the Meramec River at the site of the former town of Times Beach, Missouri. Fields of wild grass and brush now grow where homes of evacuated residents formerly stood, and deserted streets line the park.
+**Story** (52 words): Graham Cave State Park is a public recreation area consisting of 386 acres located in the U.S. state of Missouri in Montgomery County. The park includes the 82-acre Graham Cave Glades Natural Area which protects sandstone and dolomite glades. Its namesake cave has an entrance 120 feet wide and 60 feet high.
 
-**Why it matters** (33 words): In the U.S. state of Missouri, state parks are administered by the Division of State Parks of the Missouri Department of Natural Resources, which manages a total of 93 parks and historic sites.
+**Why it matters** (35 words): The park protects an historically important Pre-Columbian archaeological site dating back to as early as 10,000 years ago. It was the first archaeological site in the United States to be designated a National Historical Landmark.
 
-## Sam A. Baker State Park (`mosamabaker`)
+## Grand Gulf State Park (`mograndgulf`)
 
-**Story** (50 words): Sam A. Baker State Park is a public recreation area encompassing 5,323 acres in the Saint Francois Mountains region of the Missouri Ozarks. Acquired in 1926, the state park is named for Missouri governor Sam Aaron Baker. It offers fishing, canoeing, swimming, camping, and trails for hiking and horseback riding.
+**Story** (11 words): Grand Gulf State Park is a forest located in Missouri, USA.
 
-**Why it matters** (29 words): The park provides views of the 4,420-acre Mudlick Mountain Wild Area and the 1,370-acre Mudlick Natural Area. It also offers access to the St. Francis River and Big Creek.
+**Why it matters** (12 words): The park is part of the state parks system of Missouri, USA.
 
-## Stockton State Park (`mostockton`)
+## Great River National Wildlife Refuge (`mogreatriver`)
 
-**Story** (42 words): Stockton State Park is a public recreation area covering 2,176 acres in Missouri, USA. It occupies a peninsula on the shore of Stockton Lake, which was created in 1969. Species living in the area include the bald eagle and eastern gray squirrel.
+**Story** (41 words): The Great River National Wildlife Refuge protects approximately 11,600 acres along 120 miles of the Mississippi River, stretching north of St. Louis, Missouri. Three separate units are located in the floodplain, on both the Illinois and Missouri sides of the river.
 
-**Why it matters** (30 words): The park provides recreation on a peninsula situated between the Big Sac and Little Sac arms of Stockton Lake. The lake itself was formed when the Sac River was dammed.
+**Why it matters** (34 words): In 1998, the refuge was designated as a globally Important Bird Area, due to its value to shorebirds, songbirds, and waterfowl. Its proximity to St. Louis provides excellent educational opportunities to a large population.
 
-## Table Rock State Park (`motablerock`)
+## Ha Ha Tonka State Park (`mohahatonka`)
 
-**Story** (32 words): Table Rock State Park is located in Missouri, USA. In the U.S. state of Missouri, state parks are administered by the Division of State Parks ofلاع the Missouri Department of Natural Resources.
+**Story** (28 words): Ha Ha Tonka State Park is located in Missouri, USA. It features the ruins of an early 20th-century stone mansion modeled after European castles of the 16th century.
 
-**Why it matters** (16 words): The parks system in Missouri includes approximately 3,500 campsites, 194 cabins, and 1,000 miles of trails.
+**Why it matters** (25 words): The park features caves, sinkholes, and bluffs overlooking the lake, serving as a prominent example of karst topography shaped by the dissolution of soluble bedrock.
 
-## Thousand Hills State Park (`mothousandhills`)
+## Harry S Truman State Park (`moharrystruman`)
 
-**Story** (31 words): Thousand Hills State Park is a public recreation area covering over 3,000 acres in Missouri, USA. The state park features Native American petroglyphs and a lake with fishing, swimming and boating.
+**Story** (26 words): Harry S Truman State Park occupies 1,440 acres on a peninsula on Truman Lake in Missouri, USA. The park is a public recreation area near Warsaw.
 
-**Why it matters** (29 words): The park protects a series of Native American rock carvings that are listed on the National Register of Historic Places and estimated to date back at least 1,500 years.
+**Why it matters** (9 words): Truman Lake is an impoundment of the Osage River.
 
-## Trail of Tears State Park (`motrailoftears`)
+## Hawn State Park (`mohawn`)
 
-**Story** (35 words): Trail of Tears State Park stands as a memorial in Cape Girardeau County, Missouri. It covers 3,415 acres bordering the Mississippi River. The state park features exhibits about the Trail of Tears and local wildlife.
+**Story** (43 words): Hawn State Park is a forest located in Missouri, USA. The nearly 5,000 acres include three state-designated natural areas: Pickle Creek, LaMotte Sandstone Barrens, and Botkins Pine Woods. The first 1500 acres were willed to the state in 1952 by Helen Coffer Hawn.
 
-**Why it matters** (24 words): The state park serves as a public recreation area and memorial to those Cherokee Native Americans who died on the Cherokee Trail of Tears.
+**Why it matters** (25 words): The park includes three state-designated natural areas: Pickle Creek, LaMotte Sandstone Barrens, and Botkins Pine Woods. Orchid Valley is also considered part of the park.
 
-## Wakonda State Park (`mowakonda`)
+## Johnson's Shut-Ins State Park (`mojohnsonsshutins`)
 
-**Story** (34 words): Wakonda State Park is a public recreation area covering 1,054 acres near La Grange in Lewis County, Missouri. Established in 1960, the park features water recreation on six small lakes created by open-pit mining.
+**Story** (35 words): Johnson's Shut-Ins State Park covers 9,432 acres on the East Fork Black River in Reynolds County, Missouri. The state park features shut-ins where the river cascades over smooth-worn igneous rock, creating a natural water park.
 
-**Why it matters** (19 words): The park occupies one of the few remaining sand prairie areas found along the central and northern Mississippi River.
+**Why it matters** (32 words): The park is jointly administered with adjoining Taum Sauk Mountain State Park. Together, the two parks cover more than sixteen thousand acres in the St. Francois Mountains region of the Missouri Ozarks.
 
-## Washington State Park (`mowashington`)
+## Knob Noster State Park (`moknobnoster`)
 
-**Story** (39 words): Washington State Park covers 2,157 acres in Washington County in the central eastern part of Missouri, on the eastern edge of the Ozarks. It is noted for its Native American rock carvings and finely crafted stonework from the 1930s.
+**Story** (44 words): Pin Oak Slough Natural Area is a four-acre section of Knob Noster State Park in Missouri, United States. It is a wet-mesic forest and shrub swamp located in a former oxbow slough of Clearfork Creek. Water pools there during spring to form vernal pools.
 
-**Why it matters** (29 words): The park preserves petroglyphs believed to have been made around 1000 to 1600 CE by prehistoric Native Americans, making up almost 75 percent of the known petroglyphs in Missouri.
+**Why it matters** (25 words): The area shelters the rare pale green orchid. Trees growing in the natural area include pin oak, swamp white oak, bur oak, and silver maple.
 
-## Weston Bend State Park (`mowestonbend`)
+## Lake of The Ozarks State Park (`molakeoftheozarks`)
 
-**Story** (44 words): Weston Bend State Park is a public recreation area covering 1,133 acres on the east bank of the Missouri River in Platte County, Missouri. The topography of the entire park is hilly and forested, featuring scenic river views, trails, picnicking facilities, and a campground.
+**Story** (33 words): Lake of The Ozarks State Park is a forest located in Missouri, USA. It is part of the system administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
-**Why it matters** (29 words): The park preserves a portion of the Missouri River landscape where historical tobacco farming once took place, leaving behind a surviving tobacco barn that is now an enclosed shelter.
+**Why it matters** (20 words): The park belongs to the state parks system of Missouri, which includes a total of 93 parks and historic sites.
 
-## George P. Cossar State Park (`msgeorgepcossar`)
+## Lake Wappappello State Park (`molakewappappello`)
 
-**Story** (35 words): George P. Cossar State Park is a public recreation area in Mississippi. It opened in 1966 as Yocona Ridge State Park and was renamed in 1979. It is located on the shores of Enid Lake.
+**Story** (22 words): Lake Wappappello State Park is located in Missouri, USA. It is part of the state parks and state historic sites in Missouri.
 
-**Why it matters** (18 words): Enid Lake features boating, waterskiing, and fishing. The world record crappie was caught in Enid Lake in 1954.
+**Why it matters** (27 words): In the U.S. state of Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
-## Great River Road State Park (`msgreatriverroad`)
+## Lewis and Clark State Park (`molewisandclark`)
 
-**Story** (48 words): Great River Road State Park is a public recreation area located in Mississippi, USA. It is situated off Mississippi Highway 1 in the southwest corner of the city of Rosedale. The day-use state park features boating and fishing on 25-acre Perry Martin Lake, picnicking facilities, and a playground.
+**Story** (12 words): Lewis and Clark State Park is a forest located in Missouri, USA.
 
-**Why it matters** (25 words): The park is a public recreation area managed by the city of Rosedale. It features 25-acre Perry Martin Lake, which provides boating and fishing activities.
+**Why it matters** (27 words): In the U.S. state of Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
-## Holmes County State Park (`msholmescounty`)
+## Long Branch State Park (`molongbranch`)
 
-**Story** (37 words): Holmes County State Park is a public recreation area in Mississippi, USA, located six miles southwest of Durant. Development was begun in 1935 by the CCC. The state park features two lakes, English Lake and Odum Lake.
+**Story** (53 words): Long Branch State Park occupies 1,828 acres adjacent to the Long Branch Reservoir in Macon County, Missouri. Created in 1983, the public recreation area consists of three units located some two miles west of Macon. The large public acreage surrounding the lake provides opportunities for viewing white-tailed deer, wild turkey, and migratory waterfowl.
 
-**Why it matters** (19 words): The park is significant for its 1930s rustic style architecture, with buildings designed to integrate with the natural landscape.
+**Why it matters** (19 words): The park provides opportunities for viewing white-tailed deer, wild turkey, and migratory waterfowl in the U.S. state of Missouri.
 
-## Hugh White State Park (`mshughwhite`)
+## Meramec State Park (`momeramec`)
 
-**Story** (34 words): Hugh White State Park is a public recreation area located off Mississippi Highway 8, five miles east of Grenada in Mississippi, USA. It is named after Hugh L. White, a former governor of Mississippi.
+**Story** (37 words): Meramec State Park is a public recreation area located near Sullivan, Missouri, along the Meramec River. Acquired by the state in 1927, the park features diverse ecosystems such as hardwood forests and glades, alongside over 40 caves.
 
-**Why it matters** (11 words): The park features boating, waterskiing, and fishing on 64,000-acre Grenada Lake.
+**Why it matters** (33 words): The park borders the Meramec Conservation Area. It was once threatened by a dam project that would have permanently flooded much of the area and imperiled many species, including the endangered Indiana bat.
 
-## John W. Kyle State Park (`msjohnwkyle`)
+## Middle Mississippi River National Wildlife Refuge (`momiddlemississippi`)
 
-**Story** (29 words): John W. Kyle State Park is a public recreation area in Mississippi, USA. It is located on Sardis Reservoir, east of Sardis, and is named after John W. Kyle.
+**Story** (38 words): The Middle Mississippi River National Wildlife Refuge is located on the Mississippi River downstream from St. Louis, Missouri, and was established in May 2000. It consists of three parcels of Mississippi River bottomland, nearly all of it wetland.
 
-**Why it matters** (25 words): The park features boating and fishing on 98,000-acre Sardis Reservoir, alongside 200 campsites, 20 cabins, a visitors center, a picnic area, and a golf course.
+**Why it matters** (30 words): This refuge was created in response to the Great Flood of 1993, and the Fish and Wildlife Service plans to slowly return the parcels to the status of semi-natural bottomlands.
 
-## Lake Lincoln State Park (`mslakelincoln`)
+## Morris State Park (`momorris`)
 
-**Story** (31 words): Lake Lincoln State Park is a state park in the U.S. state of Mississippi, located southeast of Wesson. It features 550-acre Lake Lincoln where visitors can boat, swim, waterski, and fish.
+**Story** (29 words): Morris State Park is a public recreation area consisting of 161 acres in Dunklin County, Missouri. It was donated to the state in 1999 by businessman Jim D. Morris.
 
-**Why it matters** (16 words): The park provides a nature trail, picnic areas, and overnight camping facilities for visitors in Mississippi.
+**Why it matters** (19 words): The state park preserves a section of Crowley's Ridge, a unique geologic feature of southeast Missouri and northeast Arkansas.
 

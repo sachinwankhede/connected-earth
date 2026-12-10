@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the Wikipedia source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Prairie Rose State Park is a state park in Shelby County, Iowa, United States, located near the city of Harlan. Established in 1962, the 422-acre park surrounds the 218-acre Prairie Rose Lake, a manmade reservoir created in the 1950s.",
+ "matters": "Fish living in the lake include bass, bluegill, channel catfish, and crappie, while a spillway holds other kinds of fish like carp and gar.",
+ "id": "iaprairierose",
+ "name": "Prairie Rose State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1720,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 1768,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1720
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-10T06:38:32+00:00"
+}

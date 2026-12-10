@@ -1,92 +1,92 @@
 # REVIEW-31.md
 
-## Lake Lowndes State Park (`mslakelowndes`)
+## Onondaga Cave State Park (`moonondagacave`)
 
-**Story** (26 words): Lake Lowndes State Park is a public recreation area located in Mississippi, USA. It features 150-acre Lowndes Lake and seven miles of hiking and equestrian trails.
+**Story** (40 words): Onondaga Cave State Park is a Missouri state park located on the Meramec River approximately 5 miles southeast of the village of Leasburg. The park was established in 1982. Park activities include cave tours, camping, fishing, hiking, picnicking, and swimming.
 
-**Why it matters** (15 words): The state park provides a public recreation area with boating, waterskiing, fishing, campsites, and cabins.
+**Why it matters** (28 words): The park features a cave system whose name was chosen in 1904 and named for an Iroquois tribe, with the translation of Onondaga meaning People of the Mountain.
 
-## LeFleur's Bluff State Park (`mslefleursbluff`)
+## Ozark Cavefish National Wildlife Refuge (`moozarkcavefish`)
 
-**Story** (44 words): LeFleur's Bluff State Park is a public recreation area located on the banks of the Pearl River within the city limits of Jackson, Mississippi. The state park is home to a 50-acre lake, the Mississippi Museum of Natural Science, and the Mississippi Children's Museum.
+**Story** (38 words): The Ozark Cavefish National Wildlife Refuge is a 40-acre National Wildlife Refuge located in Lawrence County, Missouri, west of Springfield. The United States Fish and Wildlife Service acquired the land in 1991 to protect the endangered Ozark cavefish.
 
-**Why it matters** (32 words): The Mississippi Museum of Natural Science features aquariums, habitat exhibits, and nature trails featuring the flora and fauna of Mississippi, including twenty-one outdoor nature exhibits managed by the museum within the park.
+**Why it matters** (19 words): The refuge is home to the endangered Ozark cavefish, and Turnback Cave provides habitat for the endangered gray bat.
 
-## Legion Lake State Park (`mslegionlake`)
+## Pershing State Park (`mopershing`)
 
-**Story** (23 words): Legion Lake State Park is located in Mississippi, USA. It is home to species such as the coyote, eastern redbud, and tufted titmouse.
+**Story** (48 words): Pershing State Park is a public recreation area covering more than 5,000 acres in Linn County, Missouri, USA. The state park features meandering Locust Creek with its wet prairie, marshes, and bottomland forests, and it includes two burial mounds estimated to be between 1,000 and 2,000 years old.
 
-**Why it matters** (17 words): The park provides a habitat for various recorded species including plants, birds, and insects in Mississippi, USA.
+**Why it matters** (30 words): The trail area has been designated an Important Bird Area by the National Audubon Society, and the Locust Creek Riparian Trail links the park to the Fountain Grove Conservation Area.
 
-## Leroy Percy State Park (`msleroypercy`)
+## Pilot Knob National Wildlife Refuge (`mopilotknob`)
 
-**Story** (35 words): Leroy Percy State Park is located in Mississippi, USA, west of Hollandale. It is the state's oldest state park, and construction began in 1934. Its natural beauty includes cypress trees, ancient oaks, and artesian springs.
+**Story** (42 words): Pilot Knob National Wildlife Refuge covers the 90-acre summit of Pilot Knob in Missouri, USA. The mountain features a large deposit of iron ore in its upper regions. The summit is home for nearly one-third of the world population of Indiana bats.
 
-**Why it matters** (17 words): Alligators can be viewed in Alligator Lake. Visitors can enjoy boating, fishing, hunting, and a nature trail.
+**Why it matters** (32 words): The refuge matters because the bats hibernate in the abandoned mine workings left from 19th-century mining. The land is closed to the public to protect the habitat for the endangered Indiana bat.
 
-## Paul B. Johnson State Park (`mspaulbjohnson`)
+## Pomme de Terre State Park (`mopommedeterre`)
 
-**Story** (30 words): Paul B. Johnson State Park is a public recreation area located in Mississippi, USA. Situated on rolling hills with southern yellow pines, oaks, and flowering dogwoods, it features Geiger Lake.
+**Story** (37 words): Pomme de Terre State Park is a public recreation area located on Pomme de Terre Lake in Hickory County in Missouri, USA. It consists of 734.44 acres and features a marina, campgrounds, swimming beaches, and hiking trails.
 
-**Why it matters** (24 words): The park provides a 225-acre lake stocked with largemouth bass, bluegill, shellcracker, crappie, and channel catfish, and offers various recreational activities and camping facilities.
+**Why it matters** (25 words): The park is located in Missouri, USA and is part of a state parks system that includes thousands of campsites, cabins, and miles of trails.
 
-## Percy Quin State Park (`mspercyquinn`)
+## Prairie State Park (`moprairie`)
 
-**Story** (38 words): Percy Quin State Park is located in Mississippi, USA. Work on the state park began in 1935 as one of the nine original state parks built in Mississippi by the Civilian Conservation Corps, and it surrounds Lake Tangipahoa.
+**Story** (37 words): Prairie State Park is located in Barton County, Missouri, encompassing nearly 4,000 acres of grasslands and woodlands. Captive wild bison and elk roam the park, with the bison herd containing about 100 individuals as of spring 2021.
 
-**Why it matters** (14 words): The park surrounds 490-acre Lake Tangipahoa, which is an impoundment of the Tangipahoa River.
+**Why it matters** (32 words): The state park preserves much of the few remaining acres of tallgrass prairie in the state. It is in the central forest-grasslands transition ecoregion of the temperate grasslands, savannas and shrublands biome.
 
-## Roosevelt State Park (`msroosevelt`)
+## Roaring River State Park (`moroaringriver`)
 
-**Story** (30 words): Roosevelt State Park is located in Mississippi, USA. Built by the Civilian Conservation Corps in the 1930s, the park surrounds Shadow Lake at the western edge of Bienville National Forest.
+**Story** (36 words): Roaring River State Park is a public recreation area covering 4,294 acres in Barry County, Missouri. The original park was acquired in 1923 after Thomas Mark "Doc" Sayman purchased and turned over land to the state.
 
-**Why it matters** (24 words): The park surrounds 150-acre Shadow Lake at the western edge of Bienville National Forest and features a scenic overlook with views of the forest.
+**Why it matters** (23 words): The state park offers trout fishing on the Roaring River, hiking on seven different trails, and the seasonally open Ozark Chinquapin Nature Center.
 
-## Shepard State Park (`msshepard`)
+## Robertsville State Park (`morobertsville`)
 
-**Story** (43 words): Shepard State Park is a public recreation area located in Mississippi, USA, off U.S. Highway 90 on the south side of the city of Gautier. The park features boating and fishing on the Singing River, tent camping, and 8 miles of nature trails.
+**Story** (37 words): Robertsville State Park is a public recreation area bordering the Meramec River in unincorporated Robertsville in Franklin County, Missouri. The state park covers 1,225 acres and includes a boat launch, campground, playground, picnic shelters, and hiking trails.
 
-**Why it matters** (14 words): The city of Gautier has had responsibility for the state park's management since 2013.
+**Why it matters** (19 words): The land was once owned by Edward James Roberts, who moved to the area at age 14 in 1831.
 
-## Tishomingo State Park (`mstishomingo`)
+## Rock Bridge Memorial State Park (`morockbridgememori`)
 
-**Story** (42 words): Tishomingo State Park is located in Mississippi, USA, within the foothills of the Appalachian Mountains. Opened to the public in May 1939, it features Bear Creek Canyon, massive sandstone outcroppings, and rugged scenery representing the southwestern extremity of the Southern Appalachian Plateau.
+**Story** (44 words): Rock Bridge Memorial State Park is a geological preserve and public recreation area located in Boone County, Missouri. Opened in 1967, the 2,273-acre state park is home to 12 caves and features karst landforms including sinkholes, an underground stream, and a natural rock bridge.
 
-**Why it matters** (22 words): The park pays tribute to Chief Tishomingo and features archaeological evidence of Paleo Indians who produced tools from local chert and limestone.
+**Why it matters** (18 words): The park is the only known home of Kenkia glandulosa, a flatworm commonly known as the pink planarian.
 
-## Tombigbee State Park (`mstombigbee`)
+## Route 66 State Park (`moroute66`)
 
-**Story** (41 words): Tombigbee State Park is located in Mississippi, USA. Built in the 1930s by the Civilian Conservation Corps, it was among the first state parks built in Mississippi. The state park surrounds Lake Lee and is named for the nearby Tombigbee River.
+**Story** (48 words): Route 66 State Park is a public recreation area encompassing 424 acres on the Meramec River at the site of the former town of Times Beach, Missouri. Fields of wild grass and brush now grow where homes of evacuated residents formerly stood, and deserted streets line the park.
 
-**Why it matters** (33 words): The state park features lake fishing, campsites, cabins, a cottage, a picnicking area, and two disc golf courses. The Tombigbee State Park Historic District was named to the National Register of Historic Places.
+**Why it matters** (33 words): In the U.S. state of Missouri, state parks are administered by the Division of State Parks of the Missouri Department of Natural Resources, which manages a total of 93 parks and historic sites.
 
-## Trace State Park (`mstrace`)
+## Saint Francois State Park (`mosaintfrancois`)
 
-**Story** (33 words): Trace State Park is located in Mississippi, USA. It surrounds 565-acre Trace Lake and is named for the nearby Natchez Trace trail. Davy Crockett once lived within the area bounded by the park.
+**Story** (24 words): Saint Francois State Park is located in Missouri, USA. It is part of the Missouri state parks system in the U.S. state of Missouri.
 
-**Why it matters** (21 words): The public recreation area features a nature trail and wildlife such as the tufted titmouse, white-tailed deer, and eastern gray squirrel.
+**Why it matters** (16 words): It is administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
-## Wall Doxey State Park (`mswalldoxey`)
+## Sam A. Baker State Park (`mosamabaker`)
 
-**Story** (43 words): Wall Doxey State Park is a public recreation area located in Mississippi, USA. Built in the 1930s by the Civilian Conservation Corps, the state park is centered on Spring Lake. It features cypresses and dense vegetation in the shallows of the spring-fed lake.
+**Story** (50 words): Sam A. Baker State Park is a public recreation area encompassing 5,323 acres in the Saint Francois Mountains region of the Missouri Ozarks. Acquired in 1926, the state park is named for Missouri governor Sam Aaron Baker. It offers fishing, canoeing, swimming, camping, and trails for hiking and horseback riding.
 
-**Why it matters** (25 words): The park is one of the original state parks built in Mississippi and provides a public recreation area featuring a nature trail and lake fishing.
+**Why it matters** (29 words): The park provides views of the 4,420-acre Mudlick Mountain Wild Area and the 1,370-acre Mudlick Natural Area. It also offers access to the St. Francis River and Big Creek.
 
-## Bannack State Park (`mtbannack`)
+## Stockton State Park (`mostockton`)
 
-**Story** (34 words): Bannack State Park is located in Beaverhead County, Montana, United States, on Grasshopper Creek. Founded in 1862, the site is a ghost town and a National Historic Landmark managed by the state of Montana.
+**Story** (42 words): Stockton State Park is a public recreation area covering 2,176 acres in Missouri, USA. It occupies a peninsula on the shore of Stockton Lake, which was created in 1969. Species living in the area include the bald eagle and eastern gray squirrel.
 
-**Why it matters** (26 words): Sixty historic log, brick, and frame structures remain standing at the site, where volunteers work in conjunction with the state to preserve the fabled ghost town.
+**Why it matters** (30 words): The park provides recreation on a peninsula situated between the Big Sac and Little Sac arms of Stockton Lake. The lake itself was formed when the Sac River was dammed.
 
-## Cooney State Park (`mtcooney`)
+## Table Rock State Park (`motablerock`)
 
-**Story** (29 words): Cooney State Park is a public recreation area located in Carbon County, Montana, USA. It occupies 309 acres on three sides of Cooney Reservoir, which was completed in 1937.
+**Story** (32 words): Table Rock State Park is located in Missouri, USA. In the U.S. state of Missouri, state parks are administered by the Division of State Parks ofلاع the Missouri Department of Natural Resources.
 
-**Why it matters** (21 words): The park borders a 1,078-acre impoundment of Red Lodge Creek and provides public space for boating, fishing, swimming, picnicking, and camping.
+**Why it matters** (16 words): The parks system in Missouri includes approximately 3,500 campsites, 194 cabins, and 1,000 miles of trails.
 
-## First Peoples Buffalo Jump State Park (`mtfirstpeoplesbuff`)
+## Thousand Hills State Park (`mothousandhills`)
 
-**Story** (55 words): First Peoples Buffalo Jump State Park covers 1,481 acres in Cascade County, Montana, in the United States. It contains the Ulm Pishkun, a historic buffalo jump utilized by the Native American tribes of North America. The site features a cliff face that is approximately 1 mile long and was used to drive American bison over.
+**Story** (31 words): Thousand Hills State Park is a public recreation area covering over 3,000 acres in Missouri, USA. The state park features Native American petroglyphs and a lake with fishing, swimming and boating.
 
-**Why it matters** (30 words): The park is one of only three protected buffalo jumps in Montana and is a National Historic Landmark that preserves the history of communal bison hunting by Native American tribes.
+**Why it matters** (29 words): The park protects a series of Native American rock carvings that are listed on the National Register of Historic Places and estimated to date back at least 1,500 years.
 

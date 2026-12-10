@@ -1,0 +1,21 @@
+{
+ "story": "The Great River National Wildlife Refuge protects approximately 11,600 acres along 120 miles of the Mississippi River, stretching north of St. Louis, Missouri. Three separate units are located in the floodplain, on both the Illinois and Missouri sides of the river.",
+ "matters": "In 1998, the refuge was designated as a globally Important Bird Area, due to its value to shorebirds, songbirds, and waterfowl. Its proximity to St. Louis provides excellent educational opportunities to a large population.",
+ "id": "mogreatriver",
+ "name": "Great River National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3410,
+  "candidatesTokenCount": 113,
+  "totalTokenCount": 3523,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3410
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-10T06:32:38+00:00"
+}

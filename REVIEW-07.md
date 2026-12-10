@@ -1,5 +1,23 @@
 # REVIEW-07.md
 
+## Barr Lake State Park (`cobarrlake`)
+
+**Story** (30 words): Barr Lake State Park covers 2,715 acres in Colorado, USA, and was established in 1977. Numerous bald eagles spend the winter at the park and one pair nests every year.
+
+**Why it matters** (26 words): Over 350 bird species have been observed at the park, which is popular with birders and features a southern half that serves as a wildlife refuge.
+
+## Castlewood Canyon State Park (`cocastlewoodcanyon`)
+
+**Story** (37 words): Castlewood Canyon State Park is a Colorado state park near Franktown, encompassing 2,136 acres within the northernmost extension of the Black Forest. It contains the remains of the historic Castlewood Canyon Dam and the Cherry Creek Bridge.
+
+**Why it matters** (25 words): The park is on the edge of the Palmer Divide, where more moisture falls to water the Black Forest and support a nature preservation area.
+
+## Chatfield State Park (`cochatfield`)
+
+**Story** (41 words): Chatfield State Park is located in Douglas and Jefferson counties of Colorado, United States. The park centers on Chatfield Reservoir, which has a 1,423 acre surface area lake. Over three hundred bird species and a variety of mammals roam the park.
+
+**Why it matters** (35 words): The park hosts over three hundred bird species, both migrant and resident, that frequent the area. The Audubon Society of Greater Denver operates a nature education center here with an emphasis on children and families.
+
 ## Cherry Creek State Park (`cocherrycreek`)
 
 **Story** (26 words): Cherry Creek State Park is located in Colorado, United States. It consists of a natural prairie and wetland environment with an 880-acre reservoir at its center.
@@ -54,6 +72,12 @@
 
 **Why it matters** (29 words): The park provides a home for rare wildlife species like the river otter, bald eagle, and white pelican. Many migratory and resident birds are also known in this area.
 
+## Paonia State Park (`copaonia`)
+
+**Story** (51 words): Paonia State Park is a Colorado State Park located in Gunnison County east of Paonia, Colorado. Established in 1964, the 1,857-acre park lies in a canyon surrounding Paonia Reservoir on Muddy Creek. Visitors can see geologic formations from the Cretaceous and Paleocene periods along with fossilized palm fronds and leaf imprints.
+
+**Why it matters** (25 words): The park uplands contain gambel oak shrublands along with mixed conifer and aspen forests. Commonly seen wildlife include mule deer, elk, cottontail rabbit, and marmot.
+
 ## Ridgway State Park (`coridgway`)
 
 **Story** (39 words): Ridgway State Park is located in Ouray County, Colorado, United States. Its nature and hiking trails feature great views of the Cimarron Range of the San Juan Mountains. The wildlife consists of deer, mountain lions, coyotes, rabbits, and elk.
@@ -65,28 +89,4 @@
 **Story** (39 words): Roxborough State Park covers 3,339 acres in Douglas County, Colorado, and was established in 1975. It is known for dramatic red sandstone formations and forests of ponderosa pine and Douglas fir that support wildlife like black bear and elk.
 
 **Why it matters** (33 words): It is recognized as a National Natural Landmark because of its ecological systems and geological formations. The park also connects to the Douglas County trail system, Pike National Forest, and Waterton Canyon trails.
-
-## Spinney Mountain State Park (`cospinneymountain`)
-
-**Story** (32 words): Spinney Mountain State Park is a Colorado state park in Park County, United States, centering on the Spinney Mountain Reservoir built in 1981. The park takes its name from nearby Spinney Mountain.
-
-**Why it matters** (25 words): The reservoir provides the majority of the water supply for the City of Aurora, Colorado, and offers great fishing for rainbow trout and northern pike.
-
-## State Forest State Park (`costateforest`)
-
-**Story** (39 words): State Forest State Park is a forest located in Colorado, United States, established in 1970 in the Medicine Bow Range of the Rocky Mountains. The 70,838-acre park features wildlife including moose, bighorn sheep, black bear, mule deer, and elk.
-
-**Why it matters** (18 words): North Park is considered the moose viewing capital of Colorado, with over 600 moose to be observed year-round.
-
-## Staunton State Park (`costaunton`)
-
-**Story** (41 words): Staunton State Park features dramatic rock outcroppings, several streams and a waterfall in Colorado, USA. Opened on May 18, 2013, the 3,908-acre park was created out of a gift by Frances H. Staunton to be preserved as a natural wilderness-type park.
-
-**Why it matters** (23 words): The park preserves Colorado's beautiful mountain forest and meadow region for public benefit and is listed on the National Register of Historic Places.
-
-## Trinidad Lake State Park (`cotrinidadlake`)
-
-**Story** (37 words): Trinidad Lake State Park is a state park located in Colorado, USA, protecting Trinidad Lake, a dammed reservoir. The park features hiking trails, camping and boating opportunities, and historical attractions such as coal mining ruins at Cokedale.
-
-**Why it matters** (28 words): A portion of the mountain route of the Santa Fe Trail runs through the park, and an exposure of the Cretaceous–Paleogene boundary is visible in the southern part.
 

@@ -1,5 +1,29 @@
 # REVIEW-10.md
 
+## Cape Henlopen State Park (`decapehenlopen`)
+
+**Story** (39 words): Cape Henlopen State Park covers 5,450 acres on Cape Henlopen in Sussex County, Delaware, United States. William Penn made the beaches one of the first public lands in 1682. The park is home to endangered shorebirds and horseshoe crabs.
+
+**Why it matters** (26 words): The park is a stop on Delaware's Coastal Heritage Greenway and serves as the eastern terminus of the American Discovery Trail, connecting it to other regions.
+
+## Cedar Creek Nature Preserve (`decedarcreeknature`)
+
+**Story** (28 words): Cedar Creek Nature Preserve features lakes and wetlands located in Delaware, USA. It is home to various species such as the Bald Eagle, the eastern cottontail, and pickerelweed.
+
+**Why it matters** (23 words): The preserve supports recorded species occurrences including the Bald Eagle, which is sheltered within this region of lakes and wetlands in Delaware, USA.
+
+## Delaware Seashore State Park (`dedelawareseashore`)
+
+**Story** (43 words): Delaware Seashore State Park covers 2,722 acres in Delaware, United States, near Dewey Beach. Created in 1965, it is bounded by the Atlantic Ocean, Rehoboth Bay, and Indian River Bay. It features a nature trail on Burton's Island offering views of salt marshes.
+
+**Why it matters** (36 words): The park provides a habitat for various plants and animals, including loblolly pine, american holly, and white-tailed deer. Its salt marshes and bay islands form a coastal ecosystem connected to the Atlantic Ocean and inland bays.
+
+## Fenwick Island State Park (`defenwickisland`)
+
+**Story** (42 words): Fenwick Island State Park covers 375 acres in Sussex County, Delaware, United States. Established in 1966, it is located on a narrow strip of land between the Atlantic Ocean and Little Assawoman Bay and remains largely undeveloped due to constantly shifting dunes.
+
+**Why it matters** (23 words): The park borders both the Atlantic Ocean and Little Assawoman Bay, offering habitats associated with lakes and wetlands and supporting local wildlife species.
+
 ## Fork Branch Nature Preserve (`deforkbranchnature`)
 
 **Story** (30 words): Fork Branch Nature Preserve is a forest located in Delaware, USA. It is home to plants and animals such as the american beech, willow oak, american beaver, and white-tailed deer.
@@ -65,28 +89,4 @@
 **Story** (46 words): Blue Spring State Park is a Florida state park located west of Orange City, Florida, in the United States. The spring in the park is the largest on the St. Johns River. Due to its warm temperature, the spring attracts many Florida manatees during the winter.
 
 **Why it matters** (21 words): The park provides a winter refuge for Florida manatees, whose protection was aided by the Florida Manatee Sanctuary Act of 1978.
-
-## Bulow Creek State Park (`flbulowcreek`)
-
-**Story** (42 words): Bulow Creek State Park is a Florida State Park located in the USA, next to the Atlantic Ocean. It contains the Fairchild Oak, which is over four centuries old and is among the largest of its kind in the southern United States.
-
-**Why it matters** (28 words): The park contains one of the largest stands of southern live oak remaining on the east coast of Florida. Its wildlife includes white-tailed deer, barred owls, and raccoons.
-
-## Dunns Creek State Park (`fldunnscreek`)
-
-**Story** (36 words): Dunns Creek State Park is a Florida State Park in Florida, USA, covering a 6,302-acre property. It provides outflow from Crescent Lake to the St Johns River and features a history of Native American burial mounds.
-
-**Why it matters** (22 words): Together with the Dunns Creek Conservation Area, it provides large floodplain areas and water storage to protect the shoreline on Dunns Creek.
-
-## Econfina River State Park (`fleconfinariver`)
-
-**Story** (29 words): Econfina River State Park is a Florida State Park covering 3,377 acres located on the Gulf of Mexico at the mouth of the Econfina River in the United States.
-
-**Why it matters** (19 words): The park contains pine flatwoods, oak and palm forests, and broad expanses of salt marsh dotted with pine islands.
-
-## Edward Ball Wakulla Springs State Park (`fledwardballwakull`)
-
-**Story** (36 words): Edward Ball Wakulla Springs State Park is a 6,000 acre wildlife sanctuary located in Wakulla County, Florida, south of Tallahassee. It contains Wakulla Springs, which is one of the world's largest and deepest first-order freshwater springs.
-
-**Why it matters** (32 words): The park is an exit point of the Floridan Aquifer and gives rise to the Wakulla River, which flows several miles to the south where it empties into the Gulf of Mexico.
 

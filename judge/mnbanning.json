@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate based on the provided source and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Banning State Park is a state park in Pine County, Minnesota, United States, stretched along 10 miles of the Kettle River. The park features 1.5 miles of churning rapids, dramatic sandstone rock formations, large potholes carved by the river, and Robinson Ice Cave.",
+ "matters": "Robinson Ice Cave is gated to protect the little brown bats, big brown bats, and Keen's myotis bats that hibernate in it.",
+ "id": "mnbanning",
+ "name": "Banning State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2557,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 2599,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2557
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-10T06:44:09+00:00"
+}

@@ -1,5 +1,77 @@
 # REVIEW-26.md
 
+## Sebago Lake State Park (`mesebagolake`)
+
+**Story** (39 words): Sebago Lake State Park covers 1,342 acres on the north shore of Sebago Lake in Cumberland County, Maine, USA. It opened in 1938 as one of Maine's original five state parks. The park is divided by the Songo River.
+
+**Why it matters** (16 words): It is a public recreation area managed by the Maine Department of Agriculture, Conservation and Forestry.
+
+## Trout Pond (`metroutpond`)
+
+**Story** (36 words): Trout Pond is located near Wardensville in Hardy County, West Virginia, USA, and is the state's only natural lake. It was created by a sinkhole that filled with water from mountain streams running off Long Mountain.
+
+**Why it matters** (24 words): The small lake is situated in the Trout Pond Recreation Area of the George Washington National Forest and has long been stocked with trout.
+
+## Algonac State Park (`mialgonac`)
+
+**Story** (27 words): Algonac State Park is located in Michigan, USA. Established in 1937, it covers 1,550 acres along the St. Clair River and features lake plain prairies and savannas.
+
+**Why it matters** (23 words): The park is home to 22 species of plants, birds and butterflies classified by the state as endangered, threatened, or of special concern.
+
+## Craig Lake State Park (`micraiglake`)
+
+**Story** (39 words): Craig Lake State Park is a remote public recreation area covering 9,732 acres in Baraga County in the Upper Peninsula of the state of Michigan. The state park features several lakes that are accessible only by foot or paddling.
+
+**Why it matters** (21 words): Nearby protected areas include McCormick Wilderness and two areas owned by The Nature Conservancy: Wilderness Lakes Reserve and Slate River Timberlands.
+
+## Grand Mere State Park (`migrandmere`)
+
+**Story** (38 words): Grand Mere State Park is located in the U.S. state of Michigan. Designated a National Natural Landmark in 1968, the 1,100-acre park has three geologically ancient inland lakes left behind by receding glaciers during the last ice age.
+
+**Why it matters** (29 words): The dunes protecting the park create a relatively cool environment that supports plants not normally seen in southern Michigan, some of which are classified as rare, threatened or endangered.
+
+## Hartwick Pines State Park (`mihartwickpines`)
+
+**Story** (42 words): Hartwick Pines State Park is located in Crawford County near Grayling on the Lower Peninsula of Michigan, USA, and covers 9,335 acres. It protects an old-growth forest of white pines and red pines estimated to be between 350 and 375 years old.
+
+**Why it matters** (34 words): The old growth area resembles the appearance of all Northern Michigan prior to the logging era. The state park also includes the Hartwick Pines Logging Museum, which contains artifacts of the lumber boom years.
+
+## Hoffmaster State Park (`mihoffmasterstatep`)
+
+**Story** (34 words): P. J. Hoffmaster State Park is a public recreation area located in Michigan, USA. Established in 1963, the 1,200 acres of land include three miles of sand beach on the shores of Lake Michigan.
+
+**Why it matters** (17 words): The park features a sand dune ecosystem and provides a habitat for migrating songbirds and migrating raptors.
+
+## Kal-Haven Trail Sesq. State Park (`mikalhaventrailses`)
+
+**Story** (27 words): Kal-Haven Trail Sesq. State Park is located in Michigan, USA. It features species such as swamp milkweed, poison sumac, American hemp, spotted cranesbill, buttonwillow, and pale bridewort.
+
+**Why it matters** (14 words): The park provides habitat recorded in GBIF for various species including birds and plants.
+
+## Leelanau State Park (`mileelanau`)
+
+**Story** (37 words): Leelanau State Park is a public recreation area covering 1,550 acres on the Leelanau Peninsula in Leelanau County, Michigan. The state park encompasses the tip of the peninsula and is the home of the Grand Traverse Lighthouse.
+
+**Why it matters** (19 words): The park offers 8.5 miles of hiking and skiing trails, picnicking, playground, cabins, and rustic camping in Michigan, USA.
+
+## Ludington State Park (`miludington`)
+
+**Story** (40 words): Ludington State Park occupies 4,800 acres in Michigan, USA, between Lake Michigan and Hamlin Lake. Established in 1927, the state park features the 112-foot-high Big Sable Point Lighthouse, which dates from 1876. It is crossed by the Big Sable River.
+
+**Why it matters** (34 words): The state park encompasses multiple ecosystems including sand dune, forest, wetlands, and marshlands. It contains the southern 2,820 acres of the Big Sable Dunes complex, while the Nordhouse Dunes Wilderness preserves the northern half.
+
+## Mackinac National Park (`mimackinac`)
+
+**Story** (41 words): Mackinac National Park was a United States national park that existed from 1875 to 1895 on Mackinac Island in northern Michigan. It covered 1,044 acres and was created in response to the growing popularity of the island as a summer resort.
+
+**Why it matters** (28 words): It was the second U.S. national park after Yellowstone National Park. In 1895, it was turned over to the state of Michigan and became Mackinac Island State Park.
+
+## Negwegon State Park (`minegwegon`)
+
+**Story** (37 words): Negwegon State Park is an undeveloped public recreation area covering 4,118 acres of Lake Huron in Michigan, USA. The state park includes lowland areas with small ridges, mature pine forest, open meadows, and a long sand beach.
+
+**Why it matters** (20 words): In 2016, Negwegon State Park, Thompson's Harbor State Park, and Rockport State Park were designated as Michigan dark sky preserves.
+
 ## Porcupine Mountains Wilderness State Park (`miporcupinemountai`)
 
 **Story** (44 words): The Porcupine Mountains span the northwestern Upper Peninsula of Michigan, near Lake Superior. At two billion years old, they are part of one of the oldest mountain chains in the world. The area is home to white-tailed deer, black bears, moose, and gray wolves.
@@ -17,76 +89,4 @@
 **Story** (36 words): Saugatuck Dunes State Park covers 1,000 acres in Michigan, USA, on the shore of Lake Michigan between Saugatuck and Holland. It features 200-foot-high sand dunes covered with trees and grass, and 14 miles of hiking trails.
 
 **Why it matters** (27 words): The site was once part of the estate of inventor Dorr E. Felt and includes the Felt Mansion, which was built in 1928 and is undergoing restoration.
-
-## Seven Lakes State Park (`misevenlakes`)
-
-**Story** (30 words): Seven Lakes State Park is a public recreation area covering 1,434 acres in Oakland County, Michigan. It features 230 acres of water in six named lakes, including Big Seven Lake.
-
-**Why it matters** (26 words): The state park sits in the Flint River watershed, where a dam was built on Swartz Creek to create a large lake from seven small lakes.
-
-## Silver Lake State Park (`misilverlake`)
-
-**Story** (25 words): Silver Lake State Park is a state park located in Michigan, USA. It is one of several parks of that name in the United States.
-
-**Why it matters** (18 words): The park is associated with species such as the American beaver, the white-tailed deer, and the monarch butterfly.
-
-## Sleepy Hollow State Park (`misleepyhollow`)
-
-**Story** (32 words): Sleepy Hollow State Park is a public recreation area covering 2,678 acres in Clinton County, Michigan. Created in the late 1960s and opened in 1976, the park centers on man-made Lake Ovid.
-
-**Why it matters** (21 words): More than 228 bird species have been recorded in the park. Migrating waterfowl, shorebirds and passerines are drawn to Lake Ovid.
-
-## South Higgins Lake State Park (`misouthhigginslake`)
-
-**Story** (37 words): South Higgins Lake State Park is a public recreation area covering 1,364 acres in Michigan, USA. Opened in 1927, it features a mixed pine, oak and maple forest surrounding Marl Lake and portions of the Cut River.
-
-**Why it matters** (30 words): The park occupies one mile of shoreline on Higgins Lake and entirely surrounds Marl Lake, offering habitat for bird species that include nesting bald eagles, migratory loons, kingfisher and turkey.
-
-## Mississippi River Floodplain (`mississippi`)
-
-**Story** (35 words): The Mississippi River Floodplain is located in the St. Louis region, across Missouri and Illinois. It features lakes and wetlands along the river corridor. Wildlife found here include the canvasback duck, white-tailed deer, and muskrat.
-
-**Why it matters** (28 words): The area is an important element of the Mississippi Flyway, which is a bird migration route used by about 40% of all North American migrating waterfowl and shorebirds.
-
-## Tahquamenon Falls State Park (`mitahquamenonfalls`)
-
-**Story** (45 words): Tahquamenon Falls State Park is a 46,179-acre public recreation area in Michigan, USA. It follows the Tahquamenon River as it passes over the Tahquamenon Falls and drains into Whitefish Bay, Lake Superior. The upper falls are also called Rootbeer Falls because of their golden-brown color.
-
-**Why it matters** (35 words): The park's upper falls are the second most voluminous vertical waterfall east of the Mississippi River, after only Niagara Falls. Cedar swamps drain into the river, and the North Country Trail passes through the park.
-
-## Thompson's Harbor State Park (`mithompsonsharbor`)
-
-**Story** (55 words): Thompson's Harbor State Park is a remote and largely undeveloped public recreation area covering 5,109 acres in Presque Isle County, Michigan. It features seven point five miles of pristine shoreline, limestone cobble beaches, deep sand dunes, and a varying terrain of second growth forest. The park was designated a Michigan dark sky preserve in 2016.
-
-**Why it matters** (27 words): The park's flora and fauna include a large population of dwarf lake iris as well as more than one hundred bird species, coyotes, deer, and black bear.
-
-## Warren Dunes State Park (`miwarrendunes`)
-
-**Story** (40 words): Warren Dunes State Park is a public recreation area located along the eastern shore of Lake Michigan in Berrien County, Michigan. It covers 1,500 acres and features large sand dunes including Tower Hill, which stands 240 feet above Lake Michigan.
-
-**Why it matters** (27 words): The dunes and beach area were preserved by a local businessman, Edward K. Warren, as a conservation measure. In 1930, the area became a Michigan state park.
-
-## White Pine Trail State Park (`miwhitepinetrail`)
-
-**Story** (43 words): Fred Meijer White Pine Trail State Park is a 92-mile long linear state park located in the U.S. state of Michigan, extending from northern Grand Rapids to Cadillac. The park lies on a path graded for the former Grand Rapids and Indiana Railroad.
-
-**Why it matters** (28 words): The trail is connected to other trail systems in the state, including the Kent Trails system, the Musketawa Trail, and the Pere Marquette State Trail in Reed City.
-
-## Wilderness State Park (`miwilderness`)
-
-**Story** (30 words): Wilderness State Park covers 12,800 acres in Northern Michigan, bordering Lake Michigan. It features 26 miles of shoreline, diverse forested dune and swale complexes, wetlands, camping areas, and hiking trails.
-
-**Why it matters** (29 words): The state park's cobble beach areas provide an excellent habitat for the federally endangered piping plover, and it supports animals that are part of the northern Great Lakes ecosystem.
-
-## Banning State Park (`mnbanning`)
-
-**Story** (43 words): Banning State Park is a state park in Pine County, Minnesota, United States, stretched along 10 miles of the Kettle River. The park features 1.5 miles of churning rapids, dramatic sandstone rock formations, large potholes carved by the river, and Robinson Ice Cave.
-
-**Why it matters** (22 words): Robinson Ice Cave is gated to protect the little brown bats, big brown bats, and Keen's myotis bats that hibernate in it.
-
-## Bear Head Lake State Park (`mnbearheadlake`)
-
-**Story** (47 words): Bear Head Lake State Park is a state park of Minnesota, United States, established in 1961 in Saint Louis County. It covers about 5,540 acres and entirely surrounds Bear Head Lake and three other fishing lakes, providing ready access to outdoor recreation in the Boundary Waters region.
-
-**Why it matters** (31 words): Surrounded by lightly populated forestland, the park supports a fuller range of species than many parks ringed by human development, including large mammals such as moose, black bears, and timber wolves.
 

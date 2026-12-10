@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the park's name, length, location, and connections to other trail systems.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Fred Meijer White Pine Trail State Park is a 92-mile long linear state park located in the U.S. state of Michigan, extending from northern Grand Rapids to Cadillac. The park lies on a path graded for the former Grand Rapids and Indiana Railroad.",
+ "matters": "The trail is connected to other trail systems in the state, including the Kent Trails system, the Musketawa Trail, and the Pere Marquette State Trail in Reed City.",
+ "id": "miwhitepinetrail",
+ "name": "White Pine Trail State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2036,
+  "candidatesTokenCount": 53,
+  "totalTokenCount": 2089,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2036
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-10T06:43:36+00:00"
+}

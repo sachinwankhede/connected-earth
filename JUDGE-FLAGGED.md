@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-315 passed, 73 flagged. Read only these; the judge flags or passes and never edits.
+339 passed, 74 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -731,4 +731,14 @@ Judge: The source text states that the dam was built to create one large lake (D
 Story: Seven Lakes State Park is a public recreation area covering 1,434 acres in Oakland County, Michigan. It features 230 acres of water in six named lakes, including Big Seven Lake.
 
 Why: The state park sits in the Flint River watershed, where a dam was built on Swartz Creek to create a large lake from seven small lakes.
+
+## Mississippi River Floodplain (`mississippi`)
+
+Problems: The text claims the Mississippi River Floodplain is located in the St. Louis region, across Missouri and Illinois, but the source text describes the Upper Mississippi River National Wildlife and Fish Refuge as running from Wabasha, Minnesota, to Rock Island, Illinois.
+
+Judge: The story incorrectly defines the geographic scope of the floodplain based on the provided source text, which focuses on the Upper Mississippi River region. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: The Mississippi River Floodplain is located in the St. Louis region, across Missouri and Illinois. It features lakes and wetlands along the river corridor. Wildlife found here include the canvasback duck, white-tailed deer, and muskrat.
+
+Why: The area is an important element of the Mississippi Flyway, which is a bird migration route used by about 40% of all North American migrating waterfowl and shorebirds.
 

@@ -1,0 +1,21 @@
+{
+ "story": "Crowder State Park is a public recreation area of 1,912 acres located in Missouri, USA, near Trenton in Grundy County. It surrounds 18-acre Crowder Lake and is named after Maj. General Enoch H. Crowder.",
+ "matters": "The area is administered by the Division of State Parks of the Missouri Department of Natural Resources as part of a system managing parks and historic sites across Missouri.",
+ "id": "mocrowder",
+ "name": "Crowder State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2456,
+  "candidatesTokenCount": 99,
+  "totalTokenCount": 2555,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2456
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-10T06:31:51+00:00"
+}

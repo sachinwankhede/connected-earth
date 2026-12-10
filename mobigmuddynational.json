@@ -1,0 +1,21 @@
+{
+ "story": "The Big Muddy National Fish and Wildlife Refuge is located in Missouri, USA. Established in 1994, it has grown to over 16,700 acres spread out as individual units along the Missouri River between Kansas City and St. Louis. These acres allow the Missouri River to enter its floodplain.",
+ "matters": "The acres of habitat benefit floodplain-dependent fish and wildlife species. Management has created side channels, cut down levees, and allowed floodplain vegetation to return.",
+ "id": "mobigmuddynational",
+ "name": "Big Muddy National Fish and Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3736,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 3842,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3736
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-10T06:31:19+00:00"
+}

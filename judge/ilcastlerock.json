@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Castle Rock State Park is a state park in Illinois, United States. One of two parks by this name in the United States, it is home to various plants and animals such as the Eastern white pine and white-tailed deer.",
+ "matters": "It supports many recorded species like the Black-capped Chickadee and white-tailed deer, which interact with plants like the Eastern white pine within the United States.",
+ "id": "ilcastlerock",
+ "name": "Castle Rock State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2956,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3001,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2956
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-10T06:40:15+00:00"
+}

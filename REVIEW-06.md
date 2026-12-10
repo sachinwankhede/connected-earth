@@ -1,5 +1,23 @@
 # REVIEW-06.md
 
+## Malibu Creek State Park (`camalibucreek`)
+
+**Story** (39 words): Malibu Creek State Park preserves the Malibu Creek canyon in the Santa Monica Mountains of California. Established in 1974 and opened in 1976, the 8,215-acre park spans across nature preserves and includes the site of a village called Talepop.
+
+**Why it matters** (27 words): The park is a component of the Santa Monica Mountains National Recreation Area, connecting public parkland and linking to the region's long history of native Chumash inhabitants.
+
+## Mendocino Headlands State Park (`camendocinoheadlan`)
+
+**Story** (39 words): Mendocino Headlands State Park is located in California, USA, and began operation in 1974. It consists of undeveloped seaside bluffs, islets, two beaches, and the Big River Unit. The park features rocky bluffs overlooking the Pacific Ocean surrounding Mendocino.
+
+**Why it matters** (33 words): The park includes the longest undeveloped estuary in Northern California and wetlands. The hiking path on the north bank of the river leads from the Big River Unit to Mendocino Woodlands State Park.
+
+## Montaña de Oro State Park (`camontaadeoro`)
+
+**Story** (34 words): Montaña de Oro State Park is located in California, USA, in Central Coastal California. It consists of 8,000 acres of cliffs, shoreline, sandy beaches, dunes, coastal plains, streams, canyons, and hills, including Valencia Peak.
+
+**Why it matters** (20 words): The park features marine protected areas offshore from the Morro Bay area that help conserve ocean wildlife and marine ecosystems.
+
 ## Mount Diablo State Park (`camountdiablo`)
 
 **Story** (27 words): Mount Diablo State Park is located in California, USA, within the eastern San Francisco Bay Area. The forest covers about 20,000 acres around an isolated upthrust peak.
@@ -71,22 +89,4 @@
 **Story** (45 words): Wilder Ranch State Park is a California State Park on the Pacific Ocean coast north of Santa Cruz, California. The park totals 7,000 acres and extends from the shore to the town of Felton. Many ranch buildings have been restored for use as a museum.
 
 **Why it matters** (25 words): Natural Bridges State Marine Reserve is a marine protected area along the coast of the park that helps conserve ocean tidal-zone wildlife and marine ecosystems.
-
-## Barr Lake State Park (`cobarrlake`)
-
-**Story** (30 words): Barr Lake State Park covers 2,715 acres in Colorado, USA, and was established in 1977. Numerous bald eagles spend the winter at the park and one pair nests every year.
-
-**Why it matters** (26 words): Over 350 bird species have been observed at the park, which is popular with birders and features a southern half that serves as a wildlife refuge.
-
-## Castlewood Canyon State Park (`cocastlewoodcanyon`)
-
-**Story** (37 words): Castlewood Canyon State Park is a Colorado state park near Franktown, encompassing 2,136 acres within the northernmost extension of the Black Forest. It contains the remains of the historic Castlewood Canyon Dam and the Cherry Creek Bridge.
-
-**Why it matters** (25 words): The park is on the edge of the Palmer Divide, where more moisture falls to water the Black Forest and support a nature preservation area.
-
-## Chatfield State Park (`cochatfield`)
-
-**Story** (41 words): Chatfield State Park is located in Douglas and Jefferson counties of Colorado, United States. The park centers on Chatfield Reservoir, which has a 1,423 acre surface area lake. Over three hundred bird species and a variety of mammals roam the park.
-
-**Why it matters** (35 words): The park hosts over three hundred bird species, both migrant and resident, that frequent the area. The Audubon Society of Greater Denver operates a nature education center here with an emphasis on children and families.
 

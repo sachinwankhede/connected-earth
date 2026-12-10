@@ -1,5 +1,35 @@
 # REVIEW-15.md
 
+## Elk Rock State Park (`iaelkrock`)
+
+**Story** (45 words): Elk Rock State Park is a public recreation area in Marion County, Iowa, United States, situated on both upstream banks of Red Rock Reservoir. Native American inhabitation dates back five thousand years. The park comprises its main area and the smaller Mile Long Bridge area.
+
+**Why it matters** (22 words): Red Rock serves as a stopping point for migratory birds and other waterfowl. Two hundred species of birds have been seen here.
+
+## Geode State Park (`iageode`)
+
+**Story** (33 words): Geode State Park is a forest located in Iowa, USA. It covers 1,640 acres and features Lake Geode, which was built in 1950. The park is named for Iowa's state rock, the geode.
+
+**Why it matters** (21 words): The park provides a natural area along the Skunk River where animals like white-tailed deer and northern cardinals can be found.
+
+## Green Valley State Park (`iagreenvalley`)
+
+**Story** (46 words): Green Valley State Park is located in Union County, Iowa, in the United States, featuring Green Valley Lake and land around it. Dedicated as a state park on September 20, 1953, it has nearly 10 miles of hiking trails passing through wetlands, woodlands, and prairie remnants.
+
+**Why it matters** (31 words): The park protects a natural area near Green Valley Lake with flora and fauna including shrubs, wildflowers, muskrats, deer, beavers, and various birds. It is also situated near the Mormon Trail.
+
+## Honey Creek State Park (`iahoneycreek`)
+
+**Story** (32 words): Honey Creek State Park is a 30-acre Oklahoma state park located on Grand Lake, near the city of Grove in Delaware County. It provides access to Grand Lake for fishing and boating.
+
+**Why it matters** (21 words): The park provides a habitat where species like the Monarch butterfly interact with plants such as Missouri ironweed and Button Eryngo.
+
+## Lacey-Keosauqua State Park (`ialaceykeosauqua`)
+
+**Story** (47 words): Lacey-Keosauqua State Park is a 1,653-acre public recreation area located along the Des Moines River in Van Buren County, Iowa, United States. The land was acquired in 1920 and dedicated as a park the following year. It features a 30-acre lake, historic sites, and nineteen burial mounds.
+
+**Why it matters** (23 words): Part of Shimek State Forest is adjacent to the park. The area includes river bluffs and valleys with hiking trails and natural features.
+
 ## Lake Ahquabi State Park (`ialakeahquabi`)
 
 **Story** (40 words): Lake Ahquabi State Park is located in Warren County, Iowa, United States, and features a 115-acre reservoir. Ahquabi means resting place in the Fox language. The park is six miles south of Indianola and 22 miles south of Des Moines.
@@ -54,39 +84,9 @@
 
 **Why it matters** (23 words): It is part of a larger complex of parks, reserves, and refuges which will be connected by the Northeast Iowa Legacy Trail System.
 
-## Stone State Park (`iastone`)
+## Prairie Rose State Park (`iaprairierose`)
 
-**Story** (48 words): Stone State Park is a forest located in Iowa, United States, in the bluffs and ravines adjacent to the Big Sioux River. It consists of almost 1,600 acres in Woodbury and Plymouth Counties, overlooking the South Dakota-Iowa border. Wild turkey and white-tailed deer are found in the park.
+**Story** (39 words): Prairie Rose State Park is a state park in Shelby County, Iowa, United States, located near the city of Harlan. Established in 1962, the 422-acre park surrounds the 218-acre Prairie Rose Lake, a manmade reservoir created in the 1950s.
 
-**Why it matters** (28 words): The park is near the northernmost extent of the Loess Hills and features a transition from clay bluffs and prairie to sedimentary rock hills and bur oak forest.
-
-## Waubonsie State Park (`iawaubonsie`)
-
-**Story** (38 words): Waubonsie State Park is located in the Loess Hills region of Iowa, United States. The park features deep, steep-sided and very narrow ridge tops and harbors plants like the yucca which are normally found in more arid climates.
-
-**Why it matters** (33 words): The park is located in the unique Loess Hills, a landform found only along the Missouri River in Iowa and Missouri, and is a site on the Lewis and Clark National Historic Trail.
-
-## Bruneau Dunes State Park (`idbruneaudunes`)
-
-**Story** (42 words): Bruneau Dunes State Park is located in Owyhee County in southwestern Idaho. It encompasses 4,800 acres and features North America's tallest single-structured sand dune, which stands approximately 470 feet high. The basin has acted as a natural trap for over 12,000 years.
-
-**Why it matters** (24 words): The state park includes desert, dune, prairie, lake, and marsh habitat. Desert wildlife, including coyotes, is prominent along with birds of prey and waterfowl.
-
-## Castle Rocks State Park (`idcastlerocks`)
-
-**Story** (51 words): Castle Rocks State Park is a public recreation area encompassing 1,692 acres in Cassia County, Idaho, United States. It is located in Big Cove at the base of Cache Peak in the Albion Mountains. The park is home to moose, cougar, coyote, mule deer, sage grouse, pinyon jay, and Virginia's warbler.
-
-**Why it matters** (24 words): It is next to the Albion Division of Sawtooth National Forest and about 1.5 miles from the border of City of Rocks National Reserve.
-
-## Dworshak State Park (`iddworshak`)
-
-**Story** (38 words): Dworshak State Park is a public recreation area covering 850 acres along the western shore of Dworshak Reservoir in Idaho, United States. The park comprises three units and provides opportunities for boating, fishing, camping, swimming, water-skiing, and hiking.
-
-**Why it matters** (17 words): Animals that inhabit this state park include deer, kokanee, osprey, black crappie, bass, trout, and bald eagles.
-
-## Eagle Island State Park (`ideagleisland`)
-
-**Story** (30 words): Eagle Island State Park is a public recreation area located in Idaho, USA. It covers 545 acres and is bordered by the north and south channels of the Boise River.
-
-**Why it matters** (20 words): The park provides a natural public recreation area featuring lakes and wetlands on the outskirts of the city of Eagle.
+**Why it matters** (24 words): Fish living in the lake include bass, bluegill, channel catfish, and crappie, while a spillway holds other kinds of fish like carp and gar.
 

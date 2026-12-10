@@ -1,0 +1,21 @@
+{
+ "story": "Lacey-Keosauqua State Park is a 1,653-acre public recreation area located along the Des Moines River in Van Buren County, Iowa, United States. The land was acquired in 1920 and dedicated as a park the following year. It features a 30-acre lake, historic sites, and nineteen burial mounds.",
+ "matters": "Part of Shimek State Forest is adjacent to the park. The area includes river bluffs and valleys with hiking trails and natural features.",
+ "id": "ialaceykeosauqua",
+ "name": "Lacey-Keosauqua State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3312,
+  "candidatesTokenCount": 112,
+  "totalTokenCount": 3424,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3312
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-10T06:28:26+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Clarence Cannon National Wildlife Refuge is located in the floodplain of the Mississippi River, adjacent to Pool No. 25 in Pike County, Missouri. The area covers 3,750 acres.",
+ "matters": "The refuge's diversity of habitats supports waterfowl, wading birds, shorebirds, and songbirds. Although it is protected by a levee, the refuge provides flood storage in periods of high water.",
+ "id": "moclarencecannon",
+ "name": "Clarence Cannon National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3870,
+  "candidatesTokenCount": 91,
+  "totalTokenCount": 3961,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3870
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-10T06:31:35+00:00"
+}

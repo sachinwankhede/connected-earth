@@ -1,92 +1,92 @@
 # REVIEW-35.md
 
-## Crawford Notch State Park (`nhcrawfordnotch`)
+## Lake Phelps State Lake (`nclakephelpsstatel`)
 
-**Story** (51 words): Crawford Notch State Park is located on U.S. Highway 302, in northern New Hampshire, between Bretton Woods and Bartlett. The 5,775-acre park occupies the center of Crawford Notch, a major pass through the White Mountains. Hiking trails in the park lead to popular destinations such as Ripley Falls and Arethusa Falls.
+**Story** (24 words): Lake Phelps State Lake is located in North Carolina, USA. Animals recorded near the park location include the black bear and the timber rattlesnake.
 
-**Why it matters** (16 words): The park includes the Willey House historical site and the Dry River Campground with 36 sites.
+**Why it matters** (17 words): The park provides a habitat for various species recorded within about 4.0 km of the park location.
 
-## Dixville Notch State Park (`nhdixvillenotch`)
+## Lake Waccamaw State Park (`nclakewaccamaw`)
 
-**Story** (45 words): Dixville Notch State Park is a park in northern New Hampshire, United States. It encompasses 127 acres in Dixville Township where New Hampshire State Route 26 passes through a mountain gap. The park features a scenic gorge, waterfalls on two mountain brooks, and hiking trails.
+**Story** (34 words): Lake Waccamaw State Park is a North Carolina state park located in Columbus County, United States, near the town of Lake Waccamaw. It covers 2,398-acre along the shores of Lake Waccamaw, a Carolina bay.
 
-**Why it matters** (27 words): The notch itself forms the boundary between the Connecticut River and Androscoggin River watersheds. It features a short steep-walled gorge that separates Dixville Peak and Cave Mountain.
+**Why it matters** (28 words): The U.S. Geological Survey has interpreted the Carolina Bays as relict thermokarst lakes that formed several thousands of years ago when the climate was colder, drier, and windier.
 
-## Echo Lake State Park (`nhecholake`)
+## Lumber River State Park (`nclumberriver`)
 
-**Story** (49 words): Echo Lake State Park is a public recreation area in North Conway, New Hampshire, that features 15.7-acre Echo Lake and two rock ledges with scenic views, Cathedral Ledge and White Horse Ledge. In 1899 and 1900, the ledges were purchased and later deeded to the State of New Hampshire.
+**Story** (50 words): Lumber River State Park is located in North Carolina's Coastal Plain. Established in 1989, it covers 13,659 acres along a 115-mile stretch of the Lumber River. The area provides a habitat for plants and animals such as the American alligator, white-tailed deer, American black bear, beavers, and northern river otters.
 
-**Why it matters** (27 words): In 1943, the Society for the Protection of New Hampshire Forests joined with the state to raise funds to buy Echo Lake, protecting it from commercial development.
+**Why it matters** (34 words): The park is along the Lumber River, which is the only blackwater river in North Carolina to be designated as a National Wild and Scenic River by the United States Department of the Interior.
 
-## Forest Lake State Park (`nhforestlake`)
+## Medoc Mountain State Park (`ncmedocmountain`)
 
-**Story** (36 words): Forest Lake State Park is a 397-acre state park located in Dalton, New Hampshire. It offers a 200-foot sandy beach on the shore of Forest Lake. Visitors can enjoy swimming, picnicking, mountain biking, fishing, and boating.
+**Story** (43 words): Medoc Mountain State Park is a 3,893-acre North Carolina state park in Halifax County. It includes the 325-foot peak Medoc Mountain, which is the core of what was once a mighty range of mountains formed by volcanic action about 350 million years ago.
 
-**Why it matters** (29 words): The park provides a home for various animals including the Ruffed Grouse, Snowshoe hare, and American black bear that find food sources such as Canadian Bunchberry within the area.
+**Why it matters** (39 words): The park sits near the fall line where the hard rocks of the foothills give way to the softer rocks of the coastal plain, and its high ridge and creek slopes are the only local areas not extensively cultivated.
 
-## Franconia Notch State Park (`nhfranconianotch`)
+## Morrow Mountain State Park (`ncmorrowmountain`)
 
-**Story** (53 words): Franconia Notch State Park is a public recreation area and nature preserve in New Hampshire, United States. It straddles eight miles of Interstate 93 as it passes through a mountain pass between the Kinsman Range and Franconia Range in the White Mountains. Eagle Cliffs are named for the eagles that sometimes roost there.
+**Story** (49 words): Morrow Mountain State Park is a state park in Stanly County, North Carolina, U.S., located within the Uwharrie Mountains. Development began in the 1930s, and the park opened to the public in the summer of 1939. It is named for James McKnight Morrow, who donated land to the State.
 
-**Why it matters** (25 words): The park features Eagle Cliffs where eagles sometimes roost, and it connects to nearby mountain trails including the Franconia Ridge Trail and the Appalachian Trail.
+**Why it matters** (24 words): The park contains the Yadkin-Pee Dee River, one of central North Carolina's largest river systems. It also preserves ancient volcanic rocks and regional history.
 
-## Greenfield State Park (`nhgreenfield`)
+## Pettigrew State Park (`ncpettigrew`)
 
-**Story** (33 words): Greenfield State Park is a public recreation area covering 400 acres in Greenfield, New Hampshire, USA. The park features ponds, bogs, and a forest that extends to the shore of undeveloped Otter Lake.
+**Story** (44 words): Pettigrew State Park is a North Carolina State Park in Tyrrell and Washington counties, United States. Covering 5,951 acres around Lake Phelps and the Scuppernong River, it surrounds one of the oldest lakes in the eastern United States and features an abundance of wildlife.
 
-**Why it matters** (19 words): The park provides a natural habitat supporting various species such as the Black-capped Chickadee, Mallard, and American red squirrel.
+**Why it matters** (34 words): Lake Phelps is a primary wintering location for several types of waterfowl, including Canada geese and Tundra swans. The park also shelters woodland creatures commonly found along the east coast of the United States.
 
-## Hampton Beach State Park (`nhhamptonbeach`)
+## Raven Rock State Park (`ncravenrock`)
 
-**Story** (40 words): Hampton Beach State Park is a 50-acre state park in the community of Hampton Beach, New Hampshire, United States. It is located on the southeastern edge of New Hampshire on a peninsula where the Hampton River meets the Atlantic Ocean.
+**Story** (44 words): Raven Rock State Park is a North Carolina state park located in the United States along the banks of the Cape Fear River. It features an immense crystalline structure called Raven Rock that rises to 150 feet and stretches for more than a mile.
 
-**Why it matters** (25 words): The park features a large beach and provides a setting where species such as the Monarch butterfly eat plants like Groundsel tree and White Clover.
+**Why it matters** (35 words): The underlying rocks of the area were formed more than 400 million years ago by intense heat and pressure, and the park sits along the fall line where foothills give way to the coastal plain.
 
-## Jericho Mountain State Park (`nhjerichomountain`)
+## South Mountains State Park (`ncsouthmountains`)
 
-**Story** (54 words): Jericho Mountain State Park is located in the White Mountains in Berlin, New Hampshire, United States. Created in 2005, the park was formed with the acquisition of two properties including a city park centered on Jericho Lake and a private property to the south. It offers trail riding, camping, swimming, fishing, canoeing, and picnicking.
+**Story** (35 words): South Mountains State Park covers 20,949 acres in North Carolina, United States, near Connellys Springs. It includes part of the South Mountains, which are the highest peaks in the foothills of the Blue Ridge Mountains.
 
-**Why it matters** (22 words): The park contains fifty to sixty miles of ATV trails and is the only major state-owned ATV riding area in New Hampshire.
+**Why it matters** (27 words): The steep, rugged mountains encompass 100,000 acres in Burke, Cleveland and Rutherford counties. Water winding through the park to the Catawba River cuts deep into the terrain.
 
-## Manchester-Portsmouth RR Bed (`nhmanchesterportsm`)
+## Stone Mountain State Park (`ncstonemountain`)
 
-**Story** (25 words): Manchester-Portsmouth RR Bed is located in New Hampshire, USA. It is a place where species like the Cardinalflower, Common Milkweed, and Black-capped Chickadee are found.
+**Story** (46 words): Stone Mountain State Park is a 14,353-acre North Carolina state park in North Carolina, USA. Its centerpiece is Stone Mountain, a dome of exposed granite rising sharply over 600 feet above the surrounding terrain. The mountain is known for its barren sides and distinctive brown-gray color.
 
-**Why it matters** (19 words): It matters because it hosts recorded species interactions, such as the Common Eastern Bumble Bee eating the Narrow-leaf Mountain-mint.
+**Why it matters** (26 words): Because the mountain is the best example of a monadnock in massive granite in North Carolina, it was designated a National Natural Landmark in May 1974.
 
-## Ozark Forest and Streams (`ozarks`)
+## William B. Umstead State Park (`ncwilliambumstead`)
 
-**Story** (54 words): The Ozark National Scenic Riverways covers 80,000 acres in the Ozarks of southern Missouri in the U.S. Created by an Act of Congress in 1964 and formally dedicated in 1971, the park protects the Current and Jacks Fork rivers. It is home to many caves, resident feral horses, and abundant animal and plant species.
+**Story** (39 words): William B. Umstead State Park is a North Carolina state park in the United States. It covers 5,442 acres nestled between the expanding cities of Raleigh, Cary, and Durham. Part of the East Coast Greenway runs through the park.
 
-**Why it matters** (34 words): The park protects the Current and Jacks Fork rivers and contains the United States' largest concentration of first magnitude springs in dolomite rock. It provides a protected habitat for abundant animal and plant species.
+**Why it matters** (35 words): The park is part of the Southeastern mixed forests ecoregion. It contains the Piedmont Beech Natural Area, which is a National Natural Landmark that protects a mixed mesophytic forest and maturing stands of beech trees.
 
-## Missouri Tallgrass Prairie (`prairie`)
+## Cross Ranch State Park (`ndcrossranch`)
 
-**Story** (25 words): Missouri Tallgrass Prairie is located in Missouri, USA, at coordinates 37.5, -94.6. This grassland supports species such as bluestem, bison, deer, and the greater prairie-chicken.
+**Story** (49 words): Cross Ranch State Park is a public recreation area covering 569 acres on the west bank of the Missouri River in Oliver County, North Dakota. The state park and nature preserve provide 16 miles of trails for hiking and cross-country skiing, and offer kayaking, canoeing, cabins, yurts, and campsites.
 
-**Why it matters** (25 words): The tallgrass prairie ecosystem is home to diverse species like milkweed, voles, and badgers. Very little of the original tallgrass prairie remains across North America.
+**Why it matters** (40 words): The Nature Conservancy's Cross Ranch Nature Preserve lies adjacent to the state park and features a roaming herd of more than 200 adult bison. The land was part of an 11,000-acre ranch owned in the late 1800s by A.G. Gaines.
 
-## Urban St. Louis (`stlurban`)
+## Fort Abraham Lincoln State Park (`ndfortabrahamlinco`)
 
-**Story** (58 words): Urban St. Louis is located in Missouri, USA, with coordinates 38.63, -90.25. It is home to Forest Park, a public park in western St. Louis covering 1,326 acres that opened in 1876. The park features meadows, trees, ponds, lakes, and freshwater streams, and has restored prairie and wetlands areas that attract a greater variety of birds and wildlife.
+**Story** (38 words): Fort Abraham Lincoln State Park is a North Dakota state park located 7 miles south of Mandan, United States. The park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House.
 
-**Why it matters** (32 words): The park's restored natural habitats reduce flooding and attract an increased variety of birds and wildlife. These habitats provide homes for many species, including urban coyotes, peregrine falcons, Cooper's hawks, and raccoons.
+**Why it matters** (23 words): President Theodore Roosevelt signed the deed to the original fort's land over to the state as Fort Abraham Lincoln State Park in 1907.
 
-## Agate Fossil Beds National Monument (`usagatefossilbedsnationa`)
+## Fort Ransom State Park (`ndfortransom`)
 
-**Story** (35 words): Agate Fossil Beds National Monument is a U.S. National Monument near Harrison, Nebraska, featuring a valley of the Niobrara River. Authorized on June 5, 1965, and established on June 14, 1997, it preserves grass-covered plains.
+**Story** (35 words): Fort Ransom State Park is a public recreation area located in North Dakota, USA, within the Sheyenne River Valley. The state park preserves two homesteader farms called the Bjone House and the Andrew Sunne farm.
 
-**Why it matters** (20 words): The site is best known for a large number of well-preserved Miocene fossils found on Carnegie Hill and University Hill.
+**Why it matters** (28 words): The park features a visitors center that interprets the lives of the area's nineteenth-century sodbusters and the Mound Builders who lived here from 5000 to 8000 years ago.
 
-## Assateague Island National Seashore (`usassateagueislandnation`)
+## Little Missouri State Park (`ndlittlemissouri`)
 
-**Story** (48 words): Assateague Island National Seashore is located on the East Coast along the Atlantic Ocean in Maryland and Virginia. It encompasses a 37-mile-long barrier island and 41,346 acres of land and water. The island is shaped by stormy seas and gentle winds along the coast of the Delmarva Peninsula.
+**Story** (31 words): Little Missouri State Park is a public recreation area covering over 6,000 acres in North Dakota, USA. Much of the state park consists of badlands terrain that is accessible by trail.
 
-**Why it matters** (37 words): Assateague Island is the largest natural barrier island ecosystem in the Middle Atlantic states region that remains predominantly unaffected by human development. The park aims to preserve and protect unique coastal resources and the natural ecosystem conditions.
+**Why it matters** (16 words): The park offers more than 45 miles of trails and campgrounds for hiking and equestrian use.
 
-## Bandelier National Monument (`usbandeliernationalmonum`)
+## Myron Atkinson Park (`ndmyronatkinson`)
 
-**Story** (34 words): Bandelier National Monument covers 33,677 acres in New Mexico, USA, near Los Alamos. The monument preserves the homes and territory of the Ancestral Puebloans and features deep canyons, mesas, and over 70% wilderness area.
+**Story** (25 words): Myron Atkinson Park is located in North Dakota, USA. It is home to living species such as the House Sparrow, Black-capped Chickadee, and Fox squirrel.
 
-**Why it matters** (22 words): The monument protects a diverse and scenic landscape with a wide range of life zones and wildlife habitats, including the Jemez Mountains.
+**Why it matters** (15 words): The park shelters various wildlife species and plants, including the Common sunflower and Ashly goldenrod.
 

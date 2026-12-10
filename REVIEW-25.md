@@ -1,5 +1,77 @@
 # REVIEW-25.md
 
+## Youghiogheny Wild River Nea (`mdyoughioghenywild`)
+
+**Story** (25 words): Youghiogheny Wild River Nea is located in Maryland, USA. It is a place where species such as the black bear and timber rattlesnake are recorded.
+
+**Why it matters** (19 words): It supports a local wildlife and plant community including white-tailed deer, monarch butterflies, and song sparrows within the region.
+
+## Androscoggin Riverlands State Park (`meandroscogginrive`)
+
+**Story** (24 words): Androscoggin Riverlands State Park is located in Maine, USA. It is a state park where species such as the eastern chipmunks and raccoons live.
+
+**Why it matters** (15 words): The park provides a natural habitat where various species including birds and plants are recorded.
+
+## Aroostook State Park (`mearoostook`)
+
+**Story** (33 words): Aroostook State Park is located in Maine, USA, and was formed in 1938 as the first of Maine's state parks. The 898 acres encompass Quaggy Jo Mountain and sit adjacent to Echo Lake.
+
+**Why it matters** (26 words): The park provides a home for black bear and moose, while its forest contains a mix of hardwood trees and cold-tolerant softwoods typical of northern Maine.
+
+## Baxter State Park (`mebaxter`)
+
+**Story** (52 words): Baxter State Park is a large wilderness area permanently preserved as a state park in north-central Maine, United States. Accumulated by park donor Percival P. Baxter through land purchases between 1931 and 1962, the park now spans over 200,000 acres in size. It is home to the state's highest peak, Mount Katahdin.
+
+**Why it matters** (30 words): The park features a diverse population of wildlife, including the moose, the black bear, and the white-tailed deer. Its climate lies within the Northern Forest Region of the American continent.
+
+## Baxter State Park (`mebaxterstateparks`)
+
+**Story** (46 words): Baxter State Park is a large wilderness area in the North Maine Woods region of north-central Maine, United States, covering over 200,000 acres. It was established through donations by Percival P. Baxter between 1931 and 1962 and is home to Mount Katahdin, the state's highest peak.
+
+**Why it matters** (36 words): The many marshes and bogs of the park serve as habitats for animals such as beaver, muskrats, river otters, and raccoons, while wooded areas support a diverse wildlife population including moose, black bears, and white-tailed deer.
+
+## Bradbury Mountain State Park (`mebradburymountain`)
+
+**Story** (37 words): Bradbury Mountain State Park is located in Maine, USA, in the town of Pownal, Cumberland County. Created in the 1940s, the park covers 730 acres and features a small hill that offers panoramic views from its summit.
+
+**Why it matters** (28 words): The park provides a public recreation area managed by the Department of Agriculture, Conservation and Forestry, with multi-use trails used for hiking, snowmobiling, horseback riding, and mountain biking.
+
+## Camden Hills State Park (`mecamdenhills`)
+
+**Story** (42 words): Camden Hills State Park is a 5,710-acre public recreation area overlooking Penobscot Bay in the town of Camden, Maine. Developed during the 1930s by the Civilian Conservation Corps, the park features multi-use trails to Mount Battie and the tallest peak, Mount Megunticook.
+
+**Why it matters** (22 words): The park provides trails for hiking, horseback riding, mountain biking, cross-country skiing, snowmobiling, and snowshoeing, and includes ocean access and scenic locales.
+
+## Grafton Notch State Park (`megraftonnotch`)
+
+**Story** (45 words): Grafton Notch State Park is located in Maine, USA, and occupies 3,129 acres surrounding Grafton Notch, the mountain pass between Old Speck Mountain and Baldpate Mountain. Mammalian species such as black bear, moose, fox, bobcat, coyote, fisher, and white-tailed deer roam on the hiking trails.
+
+**Why it matters** (30 words): The park is abutted by the eastern and western sections of the Mahoosuc Public Reserved Land and features mountain scenery including waterfalls and a rugged stretch of the Appalachian Trail.
+
+## Holbrook Island Sanctuary State Park (`meholbrookislandsa`)
+
+**Story** (46 words): Holbrook Island Sanctuary State Park is located in Maine, USA. Established in 1971, it occupies 1,345 acres on Penobscot Bay in the town of Brooksville. The site includes upland forest and meadows, wetland marshes and ponds, and rocky mainland shores in addition to off-shore Holbrook Island.
+
+**Why it matters** (29 words): The park has been maintained in its original state with minimal modern improvements. It features a variety of coastal habitats traversed by old trails for hiking and cross-country skiing.
+
+## Lily Bay State Park (`melilybay`)
+
+**Story** (31 words): Lily Bay State Park occupies 924 acres in Maine, USA, on the shores of Moosehead Lake. Established in 1961, the state park was named for the wild lilies near its shores.
+
+**Why it matters** (15 words): The park is located on Moosehead Lake, which is the largest lake in New England.
+
+## Mount Blue State Park (`memountblue`)
+
+**Story** (48 words): Mount Blue State Park covers 7,489 acres in Maine, USA. The public recreation area includes acreage on the west shore of Webb Lake as well as Mount Blue and other peaks. The park is home to mammalian species including moose, squirrels, white-tailed deer, foxes, black bears and coyotes.
+
+**Why it matters** (25 words): The park is connected by road with the 10,555-acre Tumbledown Public Lands, and both are managed by the Maine Department of Agriculture, Conservation and Forestry.
+
+## Mount Kineo State Park (`memountkineo`)
+
+**Story** (22 words): Mount Kineo State Park is located in Maine, USA. Animals such as the americanbeaver, Moose, and Peregrine Falcon live within the park.
+
+**Why it matters** (16 words): The park provides a habitat for various recorded species including the americanbeaver, Moose, and Peregrine Falcon.
+
 ## Peaks-Kenny State Park (`mepeakskenny`)
 
 **Story** (32 words): Peaks-Kenny State Park is a seasonal public recreation area in Maine, USA, covering 813 acres on the south shore of Sebec Lake. The land was donated in 1964 by Francis J. Peaks.
@@ -17,76 +89,4 @@
 **Story** (41 words): Reid State Park is a public recreation area located on Georgetown Island in Sagadahoc County, Maine, United States. The park covers 770 acres overlooking the Atlantic Ocean and features sandy beaches, sand dunes, rocky tidepools, salt marshes, and a tidal lagoon.
 
 **Why it matters** (13 words): The beaches provide essential nesting areas for endangered least terns and piping plovers.
-
-## Sebago Lake State Park (`mesebagolake`)
-
-**Story** (39 words): Sebago Lake State Park covers 1,342 acres on the north shore of Sebago Lake in Cumberland County, Maine, USA. It opened in 1938 as one of Maine's original five state parks. The park is divided by the Songo River.
-
-**Why it matters** (16 words): It is a public recreation area managed by the Maine Department of Agriculture, Conservation and Forestry.
-
-## Trout Pond (`metroutpond`)
-
-**Story** (36 words): Trout Pond is located near Wardensville in Hardy County, West Virginia, USA, and is the state's only natural lake. It was created by a sinkhole that filled with water from mountain streams running off Long Mountain.
-
-**Why it matters** (24 words): The small lake is situated in the Trout Pond Recreation Area of the George Washington National Forest and has long been stocked with trout.
-
-## Algonac State Park (`mialgonac`)
-
-**Story** (27 words): Algonac State Park is located in Michigan, USA. Established in 1937, it covers 1,550 acres along the St. Clair River and features lake plain prairies and savannas.
-
-**Why it matters** (23 words): The park is home to 22 species of plants, birds and butterflies classified by the state as endangered, threatened, or of special concern.
-
-## Craig Lake State Park (`micraiglake`)
-
-**Story** (39 words): Craig Lake State Park is a remote public recreation area covering 9,732 acres in Baraga County in the Upper Peninsula of the state of Michigan. The state park features several lakes that are accessible only by foot or paddling.
-
-**Why it matters** (21 words): Nearby protected areas include McCormick Wilderness and two areas owned by The Nature Conservancy: Wilderness Lakes Reserve and Slate River Timberlands.
-
-## Grand Mere State Park (`migrandmere`)
-
-**Story** (38 words): Grand Mere State Park is located in the U.S. state of Michigan. Designated a National Natural Landmark in 1968, the 1,100-acre park has three geologically ancient inland lakes left behind by receding glaciers during the last ice age.
-
-**Why it matters** (29 words): The dunes protecting the park create a relatively cool environment that supports plants not normally seen in southern Michigan, some of which are classified as rare, threatened or endangered.
-
-## Hartwick Pines State Park (`mihartwickpines`)
-
-**Story** (42 words): Hartwick Pines State Park is located in Crawford County near Grayling on the Lower Peninsula of Michigan, USA, and covers 9,335 acres. It protects an old-growth forest of white pines and red pines estimated to be between 350 and 375 years old.
-
-**Why it matters** (34 words): The old growth area resembles the appearance of all Northern Michigan prior to the logging era. The state park also includes the Hartwick Pines Logging Museum, which contains artifacts of the lumber boom years.
-
-## Hoffmaster State Park (`mihoffmasterstatep`)
-
-**Story** (34 words): P. J. Hoffmaster State Park is a public recreation area located in Michigan, USA. Established in 1963, the 1,200 acres of land include three miles of sand beach on the shores of Lake Michigan.
-
-**Why it matters** (17 words): The park features a sand dune ecosystem and provides a habitat for migrating songbirds and migrating raptors.
-
-## Kal-Haven Trail Sesq. State Park (`mikalhaventrailses`)
-
-**Story** (27 words): Kal-Haven Trail Sesq. State Park is located in Michigan, USA. It features species such as swamp milkweed, poison sumac, American hemp, spotted cranesbill, buttonwillow, and pale bridewort.
-
-**Why it matters** (14 words): The park provides habitat recorded in GBIF for various species including birds and plants.
-
-## Leelanau State Park (`mileelanau`)
-
-**Story** (37 words): Leelanau State Park is a public recreation area covering 1,550 acres on the Leelanau Peninsula in Leelanau County, Michigan. The state park encompasses the tip of the peninsula and is the home of the Grand Traverse Lighthouse.
-
-**Why it matters** (19 words): The park offers 8.5 miles of hiking and skiing trails, picnicking, playground, cabins, and rustic camping in Michigan, USA.
-
-## Ludington State Park (`miludington`)
-
-**Story** (40 words): Ludington State Park occupies 4,800 acres in Michigan, USA, between Lake Michigan and Hamlin Lake. Established in 1927, the state park features the 112-foot-high Big Sable Point Lighthouse, which dates from 1876. It is crossed by the Big Sable River.
-
-**Why it matters** (34 words): The state park encompasses multiple ecosystems including sand dune, forest, wetlands, and marshlands. It contains the southern 2,820 acres of the Big Sable Dunes complex, while the Nordhouse Dunes Wilderness preserves the northern half.
-
-## Mackinac National Park (`mimackinac`)
-
-**Story** (41 words): Mackinac National Park was a United States national park that existed from 1875 to 1895 on Mackinac Island in northern Michigan. It covered 1,044 acres and was created in response to the growing popularity of the island as a summer resort.
-
-**Why it matters** (28 words): It was the second U.S. national park after Yellowstone National Park. In 1895, it was turned over to the state of Michigan and became Mackinac Island State Park.
-
-## Negwegon State Park (`minegwegon`)
-
-**Story** (37 words): Negwegon State Park is an undeveloped public recreation area covering 4,118 acres of Lake Huron in Michigan, USA. The state park includes lowland areas with small ridges, mature pine forest, open meadows, and a long sand beach.
-
-**Why it matters** (20 words): In 2016, Negwegon State Park, Thompson's Harbor State Park, and Rockport State Park were designated as Michigan dark sky preserves.
 

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Tahquamenon Falls State Park is a 46,179-acre public recreation area in Michigan, USA. It follows the Tahquamenon River as it passes over the Tahquamenon Falls and drains into Whitefish Bay, Lake Superior. The upper falls are also called Rootbeer Falls because of their golden-brown color.",
+ "matters": "The park's upper falls are the second most voluminous vertical waterfall east of the Mississippi River, after only Niagara Falls. Cedar swamps drain into the river, and the North Country Trail passes through the park.",
+ "id": "mitahquamenonfalls",
+ "name": "Tahquamenon Falls State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2209,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2254,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2209
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-10T06:42:33+00:00"
+}

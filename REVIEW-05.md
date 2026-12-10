@@ -1,5 +1,23 @@
 # REVIEW-05.md
 
+## Sonoita Creek Natural Area (`azsonoitacreek`)
+
+**Story** (16 words): Sonoita Creek Natural Area is located in Arizona, USA. It is classified as lakes and wetlands.
+
+**Why it matters** (7 words): The area supports species recorded in GBIF.
+
+## Tombstone Courthouse State Historic Park (`aztombstonecourtho`)
+
+**Story** (36 words): Tombstone Courthouse State Historic Park preserves the original Cochise County courthouse in Arizona. The two-story Victorian building was constructed in 1882 in the shape of a cross. It is the oldest courthouse still standing in Arizona.
+
+**Why it matters** (19 words): The park operates as a historical museum featuring exhibits and thousands of artifacts that tell of Tombstone's colorful past.
+
+## Tubac Presidio State Historic Park (`aztubacpresidiosta`)
+
+**Story** (34 words): Tubac Presidio State Historic Park is located in Tubac, Arizona, United States. It preserves the ruins of the Presidio San Ignacio de Tubac and is the first park in the Arizona state park system.
+
+**Why it matters** (27 words): The park presents a timeline of European settlement in this Southern Arizona town and contains an underground archeology exhibit displaying the excavated foundations of the Tubac Presidio.
+
 ## Verde River Greenway State Natural Area (`azverderivergreenw`)
 
 **Story** (44 words): Verde River Greenway State Natural Area encompasses 480 acres in Arizona, USA. It is part of the Arizona State Parks system and protects a critical reach of the Verde River and its associated riparian zone between Clarkdale and the Bridgeport State Route 89A Bridge.
@@ -71,22 +89,4 @@
 **Story** (39 words): Jedediah Smith Redwoods State Park preserves old-growth redwoods along the Smith River in California, United States. Established in 1929, the park covers 42.2 square kilometres and includes groves of ancient trees as well as the world's largest coast redwood.
 
 **Why it matters** (31 words): The park preserves a spawning and migration route for fish in the Smith River, which is the last major undammed river in California and supports species like rainbow trout and salmon.
-
-## Malibu Creek State Park (`camalibucreek`)
-
-**Story** (39 words): Malibu Creek State Park preserves the Malibu Creek canyon in the Santa Monica Mountains of California. Established in 1974 and opened in 1976, the 8,215-acre park spans across nature preserves and includes the site of a village called Talepop.
-
-**Why it matters** (27 words): The park is a component of the Santa Monica Mountains National Recreation Area, connecting public parkland and linking to the region's long history of native Chumash inhabitants.
-
-## Mendocino Headlands State Park (`camendocinoheadlan`)
-
-**Story** (39 words): Mendocino Headlands State Park is located in California, USA, and began operation in 1974. It consists of undeveloped seaside bluffs, islets, two beaches, and the Big River Unit. The park features rocky bluffs overlooking the Pacific Ocean surrounding Mendocino.
-
-**Why it matters** (33 words): The park includes the longest undeveloped estuary in Northern California and wetlands. The hiking path on the north bank of the river leads from the Big River Unit to Mendocino Woodlands State Park.
-
-## Montaña de Oro State Park (`camontaadeoro`)
-
-**Story** (34 words): Montaña de Oro State Park is located in California, USA, in Central Coastal California. It consists of 8,000 acres of cliffs, shoreline, sandy beaches, dunes, coastal plains, streams, canyons, and hills, including Valencia Peak.
-
-**Why it matters** (20 words): The park features marine protected areas offshore from the Morro Bay area that help conserve ocean wildlife and marine ecosystems.
 

@@ -1,5 +1,29 @@
 # REVIEW-08.md
 
+## Spinney Mountain State Park (`cospinneymountain`)
+
+**Story** (32 words): Spinney Mountain State Park is a Colorado state park in Park County, United States, centering on the Spinney Mountain Reservoir built in 1981. The park takes its name from nearby Spinney Mountain.
+
+**Why it matters** (25 words): The reservoir provides the majority of the water supply for the City of Aurora, Colorado, and offers great fishing for rainbow trout and northern pike.
+
+## State Forest State Park (`costateforest`)
+
+**Story** (39 words): State Forest State Park is a forest located in Colorado, United States, established in 1970 in the Medicine Bow Range of the Rocky Mountains. The 70,838-acre park features wildlife including moose, bighorn sheep, black bear, mule deer, and elk.
+
+**Why it matters** (18 words): North Park is considered the moose viewing capital of Colorado, with over 600 moose to be observed year-round.
+
+## Staunton State Park (`costaunton`)
+
+**Story** (41 words): Staunton State Park features dramatic rock outcroppings, several streams and a waterfall in Colorado, USA. Opened on May 18, 2013, the 3,908-acre park was created out of a gift by Frances H. Staunton to be preserved as a natural wilderness-type park.
+
+**Why it matters** (23 words): The park preserves Colorado's beautiful mountain forest and meadow region for public benefit and is listed on the National Register of Historic Places.
+
+## Trinidad Lake State Park (`cotrinidadlake`)
+
+**Story** (37 words): Trinidad Lake State Park is a state park located in Colorado, USA, protecting Trinidad Lake, a dammed reservoir. The park features hiking trails, camping and boating opportunities, and historical attractions such as coal mining ruins at Cokedale.
+
+**Why it matters** (28 words): A portion of the mountain route of the Santa Fe Trail runs through the park, and an exposure of the Cretaceous–Paleogene boundary is visible in the southern part.
+
 ## Vega State Park (`covega`)
 
 **Story** (44 words): Vega State Park is an 1,823-acre Colorado state park located in Mesa County. Established in 1967, it features Vega Reservoir and is situated at the northeast edge of Grand Mesa National Forest in Western Colorado. The park supports mule deer, elk, marmots, and trout.
@@ -65,28 +89,4 @@
 **Story** (37 words): John A. Minetto State Park is a public recreation area encompassing 715 acres in Connecticut, USA. It is managed by the Connecticut Department of Energy and Environmental Protection and offers facilities for picnicking, fishing, and cross-country skiing.
 
 **Why it matters** (28 words): The park is part of a flood control project initiated by the U.S. Army Corps of Engineers following the completion of the Hall Meadow Brook Dam in 1962.
-
-## Kent Falls State Park (`ctkentfalls`)
-
-**Story** (43 words): Kent Falls State Park is located in the town of Kent, Connecticut, within the Litchfield Hills region of the southern Berkshires. Established as a state park in 1919, it is home to a series of waterfalls on Falls Brook that drop 250 feet.
-
-**Why it matters** (21 words): The park features a tributary of the Housatonic River and encompasses 200 acres of land given by philanthropist Alain C. White.
-
-## Kettletown State Park (`ctkettletown`)
-
-**Story** (31 words): Kettletown State Park is a forest and public recreation area in Connecticut, USA, located on the eastern shore of the Housatonic River's Lake Zoar in the towns of Oxford and Southbury.
-
-**Why it matters** (26 words): The state park is managed by the Connecticut Department of Energy and Environmental Protection and provides a space for activities like camping, hiking, picnicking, and fishing.
-
-## Macedonia Brook State Park (`ctmacedoniabrook`)
-
-**Story** (54 words): Macedonia Brook State Park is a public recreation area covering 2,302 acres in the town of Kent, Connecticut, United States. The park features a 51-site campground and the blue-blazed Macedonia Ridge Trail, which crosses Cobble Mountain and other peaks. Its first 1,552 acres were a gift made in 1918 by the White Memorial Foundation.
-
-**Why it matters** (23 words): The park provides a natural forest area in Connecticut, USA, where visitors can camp, picnic, fish, and hike across peaks like Cobble Mountain.
-
-## Mashamoquet Brook State Park (`ctmashamoquetbrook`)
-
-**Story** (47 words): Mashamoquet Brook State Park is a forest located in Connecticut, USA, in the town of Pomfret. It covers a size of over 900 acres. Notable features include the Wolf Den national historic site, the Brayton Grist Mill, and the Table Rock and Indian Chair natural stone formations.
-
-**Why it matters** (23 words): The park includes a hemlock-lined gorge of Mashamoquet Brook and the Wolf Den, which is the site of Israel Putnam's legendary wolf slaying.
 

@@ -1,0 +1,21 @@
+{
+ "story": "The Middle Mississippi River National Wildlife Refuge is located on the Mississippi River downstream from St. Louis, Missouri, and was established in May 2000. It consists of three parcels of Mississippi River bottomland, nearly all of it wetland.",
+ "matters": "This refuge was created in response to the Great Flood of 1993, and the Fish and Wildlife Service plans to slowly return the parcels to the status of semi-natural bottomlands.",
+ "id": "momiddlemississippi",
+ "name": "Middle Mississippi River National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2793,
+  "candidatesTokenCount": 104,
+  "totalTokenCount": 2897,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2793
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-10T06:33:10+00:00"
+}

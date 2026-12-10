@@ -1,5 +1,17 @@
 # REVIEW-03.md
 
+## Daisy State Park (`ardaisy`)
+
+**Story** (39 words): Daisy State Park is a 276-acre Arkansas state park located in Pike County in the United States. It sits at the foothills of the Ouachita Mountains and features Lake Greeson, which is a 7,000-acre fishing lake constructed in 1950.
+
+**Why it matters** (14 words): The park is surrounded by timberlands and is located near the Ouachita National Forest.
+
+## De Gray State Park (`ardegray`)
+
+**Story** (28 words): De Gray State Park is situated in the Ouachita Mountains in Arkansas, in the United States. The 984-acre state park was created in 1974 and features DeGray Lake.
+
+**Why it matters** (14 words): The park features the 13,800-acre DeGray Lake, situated in Clark and Hot Spring counties.
+
 ## Devil's Den State Park (`ardevilsden`)
 
 **Story** (40 words): Devil's Den State Park covers 2,200 acres in the United States, located in the Lee Creek Valley of the Boston Mountains in Arkansas. It protects the largest sandstone crevice area in the country, featuring caves, bluffs, and a CCC-built lake.
@@ -77,16 +89,4 @@
 **Story** (40 words): Pinnacle Mountain State Park is a 2,356-acre state park located in Pulaski County, Arkansas just outside of Little Rock. The main attraction is Pinnacle Mountain, an iconic landmark surrounded by the bottomlands of the Big Maumelle and Little Maumelle rivers.
 
 **Why it matters** (29 words): The park preserves 2,356 acres set aside for various purposes including environmental education, outdoor recreation, and preservation, and connects to nearby areas like Lake Maumelle and the Ouachita Trail.
-
-## Toltec Mounds Archeological State Park (`artoltecmoundsarch`)
-
-**Story** (33 words): Toltec Mounds Archeological State Park is an archaeological site located in Arkansas, USA. It protects an 18-mound complex with the tallest surviving prehistoric mounds in Arkansas, situated on the banks of Mound Lake.
-
-**Why it matters** (26 words): The site is designated as a National Historic Landmark and was occupied from the 7th to the 11th century by indigenous ancestors of regional Native Americans.
-
-## Village Creek State Park (`arvillagecreek`)
-
-**Story** (25 words): Village Creek State Park includes lakes and wetlands in Arkansas, USA. It is one of two state parks in the United States with this name.
-
-**Why it matters** (14 words): The park provides a habitat for various species including the cardinalflower, tuftedtitmouse, and northerncardin.
 

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Springbrook State Park is a state park in Guthrie County, Iowa, United States, designated in 1926. It features a 17-acre spring-fed lake and timber-covered rolling hills along the Middle Raccoon River. Wildlife such as deer, red-tailed hawks, and bald eagles are often found here.",
+ "matters": "Located between the Des Moines River Valley and the Raccoon River Valley, the park connects to Big Creek State Park and Ledges State Park via the 160-mile Central Iowa Bike Route.",
+ "id": "iaspringbrook",
+ "name": "Springbrook State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3556,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3601,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3556
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-10T06:39:43+00:00"
+}

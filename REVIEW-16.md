@@ -1,5 +1,59 @@
 # REVIEW-16.md
 
+## Rock Creek State Park (`iarockcreek`)
+
+**Story** (41 words): Rock Creek State Park is a state park in Jasper County, Iowa, United States, located near the city of Kellogg. Dedicated in 1952, the 1,697-acre park includes a 602-acre lake, picnic grounds, camping grounds, and trails for horseback riding and hiking.
+
+**Why it matters** (23 words): The park's proximity to Grinnell as well as a connecting bike path make the park a popular destination for students at Grinnell College.
+
+## Springbrook State Park (`iaspringbrook`)
+
+**Story** (44 words): Springbrook State Park is a state park in Guthrie County, Iowa, United States, designated in 1926. It features a 17-acre spring-fed lake and timber-covered rolling hills along the Middle Raccoon River. Wildlife such as deer, red-tailed hawks, and bald eagles are often found here.
+
+**Why it matters** (31 words): Located between the Des Moines River Valley and the Raccoon River Valley, the park connects to Big Creek State Park and Ledges State Park via the 160-mile Central Iowa Bike Route.
+
+## Stone State Park (`iastone`)
+
+**Story** (48 words): Stone State Park is a forest located in Iowa, United States, in the bluffs and ravines adjacent to the Big Sioux River. It consists of almost 1,600 acres in Woodbury and Plymouth Counties, overlooking the South Dakota-Iowa border. Wild turkey and white-tailed deer are found in the park.
+
+**Why it matters** (28 words): The park is near the northernmost extent of the Loess Hills and features a transition from clay bluffs and prairie to sedimentary rock hills and bur oak forest.
+
+## Viking Lake State Park (`iavikinglake`)
+
+**Story** (45 words): Viking Lake State Park is a state park located in Montgomery County, Iowa, United States, near the city of Stanton. It covers 1,000 acres and is centered on the eponymous Viking Lake. Animals that live within the park include white-tailed deer, beavers, turkeys, and ducks.
+
+**Why it matters** (28 words): The park is home to a variety of wild plants and animals, and the lake is a popular fishing site that holds bluegill, largemouth bass, and redear sunfish.
+
+## Waubonsie State Park (`iawaubonsie`)
+
+**Story** (38 words): Waubonsie State Park is located in the Loess Hills region of Iowa, United States. The park features deep, steep-sided and very narrow ridge tops and harbors plants like the yucca which are normally found in more arid climates.
+
+**Why it matters** (33 words): The park is located in the unique Loess Hills, a landform found only along the Missouri River in Iowa and Missouri, and is a site on the Lewis and Clark National Historic Trail.
+
+## Bruneau Dunes State Park (`idbruneaudunes`)
+
+**Story** (42 words): Bruneau Dunes State Park is located in Owyhee County in southwestern Idaho. It encompasses 4,800 acres and features North America's tallest single-structured sand dune, which stands approximately 470 feet high. The basin has acted as a natural trap for over 12,000 years.
+
+**Why it matters** (24 words): The state park includes desert, dune, prairie, lake, and marsh habitat. Desert wildlife, including coyotes, is prominent along with birds of prey and waterfowl.
+
+## Castle Rocks State Park (`idcastlerocks`)
+
+**Story** (51 words): Castle Rocks State Park is a public recreation area encompassing 1,692 acres in Cassia County, Idaho, United States. It is located in Big Cove at the base of Cache Peak in the Albion Mountains. The park is home to moose, cougar, coyote, mule deer, sage grouse, pinyon jay, and Virginia's warbler.
+
+**Why it matters** (24 words): It is next to the Albion Division of Sawtooth National Forest and about 1.5 miles from the border of City of Rocks National Reserve.
+
+## Dworshak State Park (`iddworshak`)
+
+**Story** (38 words): Dworshak State Park is a public recreation area covering 850 acres along the western shore of Dworshak Reservoir in Idaho, United States. The park comprises three units and provides opportunities for boating, fishing, camping, swimming, water-skiing, and hiking.
+
+**Why it matters** (17 words): Animals that inhabit this state park include deer, kokanee, osprey, black crappie, bass, trout, and bald eagles.
+
+## Eagle Island State Park (`ideagleisland`)
+
+**Story** (30 words): Eagle Island State Park is a public recreation area located in Idaho, USA. It covers 545 acres and is bordered by the north and south channels of the Boise River.
+
+**Why it matters** (20 words): The park provides a natural public recreation area featuring lakes and wetlands on the outskirts of the city of Eagle.
+
 ## Farragut State Park (`idfarragut`)
 
 **Story** (39 words): Farragut State Park is a public recreation area in northern Idaho at the southern tip of Lake Pend Oreille in the Coeur d'Alene Mountains. The 4,000-acre state park was formerly the Farragut Naval Training Station during World War II.
@@ -35,58 +89,4 @@
 **Story** (44 words): Lucky Peak State Park is a public recreation area covering a total of 240 acres in Ada County, Idaho, near Boise. Created in 1956, the park features units with a sandy beach, boat ramps, and picnicking along Lucky Peak Lake and the Boise River.
 
 **Why it matters** (17 words): The park provides a public recreation area and is home to the Lucky Peak Dam Zeolite Occurrence.
-
-## Mary Minerva McCroskey State Park (`idmaryminervamccro`)
-
-**Story** (31 words): Mary Minerva McCroskey State Park covers 5,300 acres in northern Idaho. It occupies the rocky slopes of Skyline Ridge on Mineral Mountain, stretching along a ridge in Latah and Benewah Counties.
-
-**Why it matters** (30 words): The park provides excellent habitat for an assortment of wildlife, including deer, moose, and black bears. It sits in a transitional zone between the Palouse prairie and the Rocky Mountains.
-
-## Massacre Rocks State Park (`idmassacrerocks`)
-
-**Story** (38 words): Massacre Rocks State Park is located along the Snake River and Rock Creek in Idaho, United States. The park features boulders deposited approximately 14,500 years ago during the Bonneville Flood. It is home to wildlife including the coyote.
-
-**Why it matters** (19 words): The park provides a habitat for residential mammals and various birds, and features remnants of the original Oregon Trail.
-
-## Old Mission State Park (`idoldmission`)
-
-**Story** (49 words): Old Mission State Park is located in Idaho, USA, in the western United States. Built in 1850 through 1853, the park preserves the Mission of the Sacred Heart, which is the oldest standing building in Idaho. The surrounding property contains two cemeteries, a nature trail, and a visitors center.
-
-**Why it matters** (28 words): The park preserves a National Historic Landmark in Idaho. The surrounding property features a nature trail that connects visitors to the heritage and natural setting of the area.
-
-## Ponderosa State Park (`idponderosa`)
-
-**Story** (31 words): Ponderosa State Park is a public recreation area occupying a peninsula in Payette Lake in Idaho, United States. The park covers 1,515 acres and includes a second unit called North Beach.
-
-**Why it matters** (20 words): The park provides a home for wildlife watching and is also the location of the University of Idaho Field Campus.
-
-## Round Lake State Park (`idroundlake`)
-
-**Story** (37 words): Round Lake State Park covers 142 acres in Idaho, USA, surrounding a 55-acre lake formed from glacial activity in the Pleistocene. The park is home to black bear, moose, grizzly bear, waterfowl, beaver, various songbirds, and deer.
-
-**Why it matters** (20 words): This state park provides a home for wildlife such as black bear, moose, grizzly bear, waterfowl, beaver, songbirds, and deer.
-
-## Thousand Springs State Park (`idthousandsprings`)
-
-**Story** (47 words): Thousand Springs State Park is in Idaho, USA, and consists of multiple units created in 2005. It features lakes and wetlands, including Billingsley Creek, Malad Gorge, Niagara Springs, and Ritter Island. The Earl M. Hardy Box Canyon Springs Nature Preserve contains the eleventh-largest spring in North America.
-
-**Why it matters** (32 words): The park includes a nature preservation area and units that protect local habitats. Rock pigeons, red-tailed hawks, and golden eagles nest in Malad Gorge, while yellow-bellied marmots live on the canyon floor.
-
-## Three Island Crossing State Park (`idthreeislandcross`)
-
-**Story** (43 words): Three Island Crossing State Park is located in Glenns Ferry, Idaho, United States, and interprets a ford of the Snake River on the Oregon Trail. Opened as a state park in 1971, the area features camping, cabins, disk golf, and a visitors center.
-
-**Why it matters** (15 words): Residential animals of this state park feature deer, waterfowl, fox, swans, songbirds, pelicans, and eagles.
-
-## Winchester Lake State Park (`idwinchesterlake`)
-
-**Story** (48 words): Winchester Lake State Park covers 418 acres on the southern edge of Winchester in Lewis County, Idaho, United States. The state park surrounds 104-acre Winchester Lake at the base of the Craig Mountains. Common wildlife includes white-tailed deer, Canada geese, muskrats, bald eagles, Columbian ground squirrels, and raccoons.
-
-**Why it matters** (26 words): The park provides a natural habitat where animals such as white-tailed deer, Canada geese, muskrats, bald eagles, Columbian ground squirrels, and raccoons live near Winchester Lake.
-
-## Adeline Jay Geo-Karis Illinois Beach State Park (`iladelinejaygeokar`)
-
-**Story** (41 words): Adeline Jay Geo-Karis Illinois Beach State Park spans 4,160 acres along Lake Michigan in northeast Illinois. It includes six miles of shoreline, dune areas, wetlands, prairie, and black oak savanna. The park was created starting in 1948 and renamed in 2010.
-
-**Why it matters** (27 words): Together with lands to the north, it forms the Chiwaukee Prairie Illinois Beach Lake Plain, which is an internationally recognized wetland of importance under the Ramsar Convention.
 

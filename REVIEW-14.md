@@ -1,5 +1,29 @@
 # REVIEW-14.md
 
+## Koke'e State Park (`hikokee`)
+
+**Story** (28 words): Koke'e State Park includes 4,345 acres of mountainous terrain in Hawaii, United States. The park features native vegetation, native forest birds, and scenic cliffside views on a plateau.
+
+**Why it matters** (18 words): The park provides a home for native forest birds and native vegetation within its mesic and wet forests.
+
+## Lydgate State Park (`hilydgate`)
+
+**Story** (29 words): Lydgate State Park is a forest located in Hawaii, USA. It is home to species such as the Zebra Dove, the Gold dust day gecko, and the House mouse.
+
+**Why it matters** (22 words): It supports various wildlife species within its ecosystem, including the feral cat that preys on the House mouse and the Wild boar.
+
+## Malaekahana State Recreation Area (`himalaekahana`)
+
+**Story** (25 words): Malaekahana State Recreation Area is a forest located in Hawaii, USA. It is home to species such as the Zebra Dove and the Yellow `Ilima.
+
+**Why it matters** (14 words): It supports various species including birds and insects that interact within the forest environment.
+
+## Mauna Kea State Recreation Area (`himaunakea`)
+
+**Story** (31 words): Mauna Kea State Recreation Area covers 20.5 acres at the southern base of Mauna Kea in Hawaii. The park features dry shrublands that get cold at night due to the elevation.
+
+**Why it matters** (10 words): Wild pigs and sheep can be hunted in the area.
+
 ## Nā Pali Coast State Park (`hinapalicoast`)
 
 **Story** (36 words): Nā Pali Coast State Park is a 6,175-acre state park located in Hawaii on the northwest side of Kauaɵi. Formed five million years ago, it features cliffs rising up to 4,000 feet above the Pacific Ocean.
@@ -65,28 +89,4 @@
 **Story** (40 words): Backbone State Park is Iowa's oldest state park, dedicated in 1920 in the USA. It measures 2,001 acres and is heavily forested, mainly in species of oak and maple, featuring a steep ridge of bedrock carved by the Maquoketa River.
 
 **Why it matters** (26 words): The park is part of the Driftless Area, remaining unglaciated during the last Ice Age with ancient dolomite formations and active springs, caves, sinkholes, and karsts.
-
-## Elk Rock State Park (`iaelkrock`)
-
-**Story** (45 words): Elk Rock State Park is a public recreation area in Marion County, Iowa, United States, situated on both upstream banks of Red Rock Reservoir. Native American inhabitation dates back five thousand years. The park comprises its main area and the smaller Mile Long Bridge area.
-
-**Why it matters** (22 words): Red Rock serves as a stopping point for migratory birds and other waterfowl. Two hundred species of birds have been seen here.
-
-## Geode State Park (`iageode`)
-
-**Story** (33 words): Geode State Park is a forest located in Iowa, USA. It covers 1,640 acres and features Lake Geode, which was built in 1950. The park is named for Iowa's state rock, the geode.
-
-**Why it matters** (21 words): The park provides a natural area along the Skunk River where animals like white-tailed deer and northern cardinals can be found.
-
-## Green Valley State Park (`iagreenvalley`)
-
-**Story** (46 words): Green Valley State Park is located in Union County, Iowa, in the United States, featuring Green Valley Lake and land around it. Dedicated as a state park on September 20, 1953, it has nearly 10 miles of hiking trails passing through wetlands, woodlands, and prairie remnants.
-
-**Why it matters** (31 words): The park protects a natural area near Green Valley Lake with flora and fauna including shrubs, wildflowers, muskrats, deer, beavers, and various birds. It is also situated near the Mormon Trail.
-
-## Honey Creek State Park (`iahoneycreek`)
-
-**Story** (32 words): Honey Creek State Park is a 30-acre Oklahoma state park located on Grand Lake, near the city of Grove in Delaware County. It provides access to Grand Lake for fishing and boating.
-
-**Why it matters** (21 words): The park provides a habitat where species like the Monarch butterfly interact with plants such as Missouri ironweed and Button Eryngo.
 

@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the Mississippi River Floodplain is located in the St. Louis region, across Missouri and Illinois, but the source text describes the Upper Mississippi River National Wildlife and Fish Refuge as running from Wabasha, Minnesota, to Rock Island, Illinois."
+ ],
+ "reason": "The story incorrectly defines the geographic scope of the floodplain based on the provided source text, which focuses on the Upper Mississippi River region.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Mississippi River Floodplain is located in the St. Louis region, across Missouri and Illinois. It features lakes and wetlands along the river corridor. Wildlife found here include the canvasback duck, white-tailed deer, and muskrat.",
+ "matters": "The area is an important element of the Mississippi Flyway, which is a bird migration route used by about 40% of all North American migrating waterfowl and shorebirds.",
+ "id": "mississippi",
+ "name": "Mississippi River Floodplain",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5431,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 5537,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5431
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-10T06:42:04+00:00",
+ "rejected": "The text claims the Mississippi River Floodplain is located in the St. Louis region, across Missouri and Illinois, but the source text describes the Upper Mississippi River National Wildlife and Fish Refuge as running from Wabasha, Minnesota, to Rock Island, Illinois."
+}

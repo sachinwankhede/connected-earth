@@ -1,0 +1,21 @@
+{
+ "story": "Carter Caves State Resort Park is located in Carter County, Kentucky, United States, along Tygarts Creek. It is formed by Carter Caves and nearby Cascade Caves, and features a 45-acre lake along with numerous natural bridges and hiking trails.",
+ "matters": "Bat Cave and Cascade Caverns State Nature Preserves were dedicated within the park for the protection of the endangered Indiana bat, mountain maple, and Canada yew.",
+ "id": "kycartercavesstate",
+ "name": "Carter Caves State Resort Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2799,
+  "candidatesTokenCount": 94,
+  "totalTokenCount": 2893,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2799
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-10T06:30:47+00:00"
+}

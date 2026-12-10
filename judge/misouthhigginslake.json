@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the Wikipedia source text regarding the park's size, history, geography, and wildlife.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "South Higgins Lake State Park is a public recreation area covering 1,364 acres in Michigan, USA. Opened in 1927, it features a mixed pine, oak and maple forest surrounding Marl Lake and portions of the Cut River.",
+ "matters": "The park occupies one mile of shoreline on Higgins Lake and entirely surrounds Marl Lake, offering habitat for bird species that include nesting bald eagles, migratory loons, kingfisher and turkey.",
+ "id": "misouthhigginslake",
+ "name": "South Higgins Lake State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1775,
+  "candidatesTokenCount": 51,
+  "totalTokenCount": 1826,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1775
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-10T06:41:36+00:00"
+}

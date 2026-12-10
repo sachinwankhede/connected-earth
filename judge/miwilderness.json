@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the Wikipedia source section regarding the park's size, features, and the presence of the piping plover.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Wilderness State Park covers 12,800 acres in Northern Michigan, bordering Lake Michigan. It features 26 miles of shoreline, diverse forested dune and swale complexes, wetlands, camping areas, and hiking trails.",
+ "matters": "The state park's cobble beach areas provide an excellent habitat for the federally endangered piping plover, and it supports animals that are part of the northern Great Lakes ecosystem.",
+ "id": "miwilderness",
+ "name": "Wilderness State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1891,
+  "candidatesTokenCount": 54,
+  "totalTokenCount": 1945,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1891
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-10T06:43:53+00:00"
+}

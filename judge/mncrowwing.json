@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Crow Wing State Park is a state park of Minnesota, United States, located at the confluence of the Mississippi and Crow Wing Rivers. Authorized in 1959, the area lies on an outwash plain and features oak forest, red, white, and jack pine, aspen, prairie, and wetland openings.",
+ "matters": "The park is home to wildlife species such as coyote, white-tailed deer, eagle, beaver, hawk, muskrat, waterfowl, fox, and various songbirds. It also interprets the site of Old Crow Wing.",
+ "id": "mncrowwing",
+ "name": "Crow Wing State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2492,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2537,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2492
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-10T06:46:14+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Rock Creek State Park is a state park in Jasper County, Iowa, United States, located near the city of Kellogg. Dedicated in 1952, the 1,697-acre park includes a 602-acre lake, picnic grounds, camping grounds, and trails for horseback riding and hiking.",
+ "matters": "The park's proximity to Grinnell as well as a connecting bike path make the park a popular destination for students at Grinnell College.",
+ "id": "iarockcreek",
+ "name": "Rock Creek State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2473,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 2579,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2473
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-10T06:28:58+00:00"
+}

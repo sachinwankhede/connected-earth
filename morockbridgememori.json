@@ -1,0 +1,21 @@
+{
+ "story": "Rock Bridge Memorial State Park is a geological preserve and public recreation area located in Boone County, Missouri. Opened in 1967, the 2,273-acre state park is home to 12 caves and features karst landforms including sinkholes, an underground stream, and a natural rock bridge.",
+ "matters": "The park is the only known home of Kenkia glandulosa, a flatworm commonly known as the pink planarian.",
+ "id": "morockbridgememori",
+ "name": "Rock Bridge Memorial State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2568,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 2674,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2568
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-10T06:33:57+00:00"
+}

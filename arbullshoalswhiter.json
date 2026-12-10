@@ -1,0 +1,21 @@
+{
+ "story": "Bull Shoals-White River State Park is a 732-acre Arkansas state park in Baxter and Marion Counties, Arkansas in the United States. It entered the system in 1955 after the United States Army Corps of Engineers built Bull Shoals Dam on the White River. The park runs along the shoreline of Bull Shoals Lake and the White River.",
+ "matters": "The park contains one of the nation's best trout-fishing streams. Rainbow trout and brown trout of record size have been caught in Bull Shoals Lake, which is Arkansas's largest lake.",
+ "id": "arbullshoalswhiter",
+ "name": "Bull Shoals-White River State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3470,
+  "candidatesTokenCount": 125,
+  "totalTokenCount": 3595,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3470
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-10T06:27:23+00:00"
+}

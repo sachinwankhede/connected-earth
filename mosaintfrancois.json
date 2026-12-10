@@ -1,0 +1,21 @@
+{
+ "story": "Saint Francois State Park is located in Missouri, USA. It is part of the Missouri state parks system in the U.S. state of Missouri.",
+ "matters": "It is administered by the Division of State Parks of the Missouri Department of Natural Resources.",
+ "id": "mosaintfrancois",
+ "name": "Saint Francois State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2140,
+  "candidatesTokenCount": 57,
+  "totalTokenCount": 2197,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2140
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-10T06:34:13+00:00"
+}

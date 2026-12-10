@@ -1,0 +1,21 @@
+{
+ "story": "Cane Creek State Park is a 2,053-acre Arkansas state park in Lincoln County, Arkansas in the United States. Straddling the Gulf Coastal Plain and the Mississippi Delta, the park includes Cane Creek Lake, a wooded lake which borders Bayou Bartholomew.",
+ "matters": "The park features several unique geological formations as a result of the Gulf Coast Plain meeting the Delta.",
+ "id": "arcanecreek",
+ "name": "Cane Creek State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2352,
+  "candidatesTokenCount": 83,
+  "totalTokenCount": 2435,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2352
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-10T06:27:39+00:00"
+}

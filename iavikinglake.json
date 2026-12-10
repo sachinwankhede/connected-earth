@@ -1,0 +1,21 @@
+{
+ "story": "Viking Lake State Park is a state park located in Montgomery County, Iowa, United States, near the city of Stanton. It covers 1,000 acres and is centered on the eponymous Viking Lake. Animals that live within the park include white-tailed deer, beavers, turkeys, and ducks.",
+ "matters": "The park is home to a variety of wild plants and animals, and the lake is a popular fishing site that holds bluegill, largemouth bass, and redear sunfish.",
+ "id": "iavikinglake",
+ "name": "Viking Lake State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1865,
+  "candidatesTokenCount": 110,
+  "totalTokenCount": 1975,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1865
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-10T06:29:29+00:00"
+}

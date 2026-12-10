@@ -66,6 +66,18 @@
 
 **Why it matters** (27 words): The park includes Lake Martin, a 41,000-acre reservoir on the Tallapoosa River, and features a trail system that was designated as a National Recreation Trail in 2011.
 
+## Bull Shoals-White River State Park (`arbullshoalswhiter`)
+
+**Story** (57 words): Bull Shoals-White River State Park is a 732-acre Arkansas state park in Baxter and Marion Counties, Arkansas in the United States. It entered the system in 1955 after the United States Army Corps of Engineers built Bull Shoals Dam on the White River. The park runs along the shoreline of Bull Shoals Lake and the White River.
+
+**Why it matters** (30 words): The park contains one of the nation's best trout-fishing streams. Rainbow trout and brown trout of record size have been caught in Bull Shoals Lake, which is Arkansas's largest lake.
+
+## Cane Creek State Park (`arcanecreek`)
+
+**Story** (40 words): Cane Creek State Park is a 2,053-acre Arkansas state park in Lincoln County, Arkansas in the United States. Straddling the Gulf Coastal Plain and the Mississippi Delta, the park includes Cane Creek Lake, a wooded lake which borders Bayou Bartholomew.
+
+**Why it matters** (18 words): The park features several unique geological formations as a result of the Gulf Coast Plain meeting the Delta.
+
 ## Crater of Diamonds State Park (`arcraterofdiamonds`)
 
 **Story** (45 words): Crater of Diamonds State Park is a 911-acre Arkansas state park in Pike County, Arkansas, in the United States. It features a 37.5-acre plowed field which is one of the few diamond-bearing sites accessible to the public. Diamonds have been discovered here continuously since 1906.
@@ -77,16 +89,4 @@
 **Story** (38 words): Crowley's Ridge State Park is a forest park covering 291 acres in Greene County, Arkansas in the United States atop Crowley's Ridge. Located on the former homesite of pioneer Benjamin Crowley, it became a state park in 1933.
 
 **Why it matters** (25 words): The park contains many excellent examples of the work done by the Civilian Conservation Corps in the 1930s and is bisected by Crowley's Ridge Parkway.
-
-## Daisy State Park (`ardaisy`)
-
-**Story** (39 words): Daisy State Park is a 276-acre Arkansas state park located in Pike County in the United States. It sits at the foothills of the Ouachita Mountains and features Lake Greeson, which is a 7,000-acre fishing lake constructed in 1950.
-
-**Why it matters** (14 words): The park is surrounded by timberlands and is located near the Ouachita National Forest.
-
-## De Gray State Park (`ardegray`)
-
-**Story** (28 words): De Gray State Park is situated in the Ouachita Mountains in Arkansas, in the United States. The 984-acre state park was created in 1974 and features DeGray Lake.
-
-**Why it matters** (14 words): The park features the 13,800-acre DeGray Lake, situated in Clark and Hot Spring counties.
 

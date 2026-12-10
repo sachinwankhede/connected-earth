@@ -1,92 +1,92 @@
 # REVIEW-32.md
 
-## Fish Creek State Park (`mtfishcreek`)
+## Trail of Tears State Park (`motrailoftears`)
 
-**Story** (35 words): Fish Creek State Park is a public recreation area covering 5,603 acres twelve miles west of Alberton, Montana. It is the second largest state park in Montana and is home to Montana's largest ponderosa pine.
+**Story** (35 words): Trail of Tears State Park stands as a memorial in Cape Girardeau County, Missouri. It covers 3,415 acres bordering the Mississippi River. The state park features exhibits about the Trail of Tears and local wildlife.
 
-**Why it matters** (28 words): The state acquired the park site from The Nature Conservancy in 2010. The property had been part of a large purchase for conservation and use by the public.
+**Why it matters** (24 words): The state park serves as a public recreation area and memorial to those Cherokee Native Americans who died on the Cherokee Trail of Tears.
 
-## Flathead Lake/Big Arm State Park (`mtflatheadlakebiga`)
+## Wakonda State Park (`mowakonda`)
 
-**Story** (25 words): Flathead Lake/Big Arm State Park is located in Montana, USA. It is a place where black bear, American red squirrel, and bullpine can be found.
+**Story** (34 words): Wakonda State Park is a public recreation area covering 1,054 acres near La Grange in Lewis County, Missouri. Established in 1960, the park features water recreation on six small lakes created by open-pit mining.
 
-**Why it matters** (16 words): The park provides a habitat for various species, including the black bear and American red squirrel.
+**Why it matters** (19 words): The park occupies one of the few remaining sand prairie areas found along the central and northern Mississippi River.
 
-## Giant Springs State Park (`mtgiantsprings`)
+## Washington State Park (`mowashington`)
 
-**Story** (41 words): Giant Springs State Park is located in Montana, USA, near Great Falls. It features Giant Springs, a large first-magnitude spring that serves as the headwaters of the Roe River. The park was established in the mid-1970s as a Montana State Park.
+**Story** (39 words): Washington State Park covers 2,157 acres in Washington County in the central eastern part of Missouri, on the eastern edge of the Ozarks. It is noted for its Native American rock carvings and finely crafted stonework from the 1930s.
 
-**Why it matters** (36 words): The spring is formed by an opening in a part of the vast Madison aquifer, which underlies five United States states and three Canadian provinces. Some of the spring discharge is used for a trout hatchery.
+**Why it matters** (29 words): The park preserves petroglyphs believed to have been made around 1000 to 1600 CE by prehistoric Native Americans, making up almost 75 percent of the known petroglyphs in Missouri.
 
-## Lone Pine State Park (`mtlonepine`)
+## Weston Bend State Park (`mowestonbend`)
 
-**Story** (48 words): Lone Pine State Park is a day-use state park covering 270 acres on the southwest side of Kalispell, Montana, United States. The original 162 acres were donated in 1941 by Ernest and Hazel White. It includes 7.5 miles of trails for hiking, mountain biking, snowshoeing, and horseback riding.
+**Story** (44 words): Weston Bend State Park is a public recreation area covering 1,133 acres on the east bank of the Missouri River in Platte County, Missouri. The topography of the entire park is hilly and forested, featuring scenic river views, trails, picnicking facilities, and a campground.
 
-**Why it matters** (21 words): The Whites stipulated that the land be developed for public use and to teach an appreciation for the benefits of conservation.
+**Why it matters** (29 words): The park preserves a portion of the Missouri River landscape where historical tobacco farming once took place, leaving behind a surviving tobacco barn that is now an enclosed shelter.
 
-## Madison Buffalo Jump State Park (`mtmadisonbuffaloju`)
+## George P. Cossar State Park (`msgeorgepcossar`)
 
-**Story** (48 words): Madison Buffalo Jump State Park is a Montana state park located in the United States, spanning 638 acres. The park preserves a canyon cliff used by Native Americans as a buffalo jump for approximately 2000 years. Main geographic features remain largely unchanged since the days of the jumps.
+**Story** (35 words): George P. Cossar State Park is a public recreation area in Mississippi. It opened in 1966 as Yocona Ridge State Park and was renamed in 1979. It is located on the shores of Enid Lake.
 
-**Why it matters** (31 words): Archaeologists have found tons of bison bones buried at the base of the cliffs and uncovered the remains of tipi villages. The buffalo jump was used by numerous Native American tribes.
+**Why it matters** (18 words): Enid Lake features boating, waterskiing, and fishing. The world record crappie was caught in Enid Lake in 1954.
 
-## Makoshika State Park (`mtmakoshika`)
+## Great River Road State Park (`msgreatriverroad`)
 
-**Story** (41 words): Makoshika State Park is a nature preserve and public recreation area located in Montana, USA. Covering more than 11,000 acres, it is the largest of Montana's state parks and contains badlands with dinosaur fossils and rock from the Hell Creek Formation.
+**Story** (48 words): Great River Road State Park is a public recreation area located in Mississippi, USA. It is situated off Mississippi Highway 1 in the southwest corner of the city of Rosedale. The day-use state park features boating and fishing on 25-acre Perry Martin Lake, picnicking facilities, and a playground.
 
-**Why it matters** (21 words): Turkey vultures, prairie falcons, and golden eagles make their home in the park. Dinosaur fossils discovered here include Triceratops and Thescelosaurus.
+**Why it matters** (25 words): The park is a public recreation area managed by the city of Rosedale. It features 25-acre Perry Martin Lake, which provides boating and fishing activities.
 
-## Milltown State Park (`mtmilltown`)
+## Holmes County State Park (`msholmescounty`)
 
-**Story** (29 words): Milltown State Park is located in Montana, USA, at the confluence of the Clark Fork River and the Blackfoot River. Opened in 2018, the state park encompasses 635 acres.
+**Story** (37 words): Holmes County State Park is a public recreation area in Mississippi, USA, located six miles southwest of Durant. Development was begun in 1935 by the CCC. The state park features two lakes, English Lake and Odum Lake.
 
-**Why it matters** (19 words): The park opened after the removal of the Milltown Dam and the remediation of the Milltown Reservoir Superfund Site.
+**Why it matters** (19 words): The park is significant for its 1930s rustic style architecture, with buildings designed to integrate with the natural landscape.
 
-## Missouri Headwaters State Park (`mtmissouriheadwate`)
+## Hugh White State Park (`mshughwhite`)
 
-**Story** (45 words): Missouri Headwaters State Park is located in Montana, USA, at the site of the official start of the Missouri River. Occupying 535 acres, the state park includes the Three Forks of the Missouri National Historic Landmark where the Lewis and Clark Expedition camped in 1805.
+**Story** (34 words): Hugh White State Park is a public recreation area located off Mississippi Highway 8, five miles east of Grenada in Mississippi, USA. It is named after Hugh L. White, a former governor of Mississippi.
 
-**Why it matters** (28 words): The site is significant as the location where the Lewis and Clark Expedition encamped and named the streams after the President and cabinet members, sparking long-standing geographical debate.
+**Why it matters** (11 words): The park features boating, waterskiing, and fishing on 64,000-acre Grenada Lake.
 
-## Pirogue Island State Park (`mtpirogueisland`)
+## John W. Kyle State Park (`msjohnwkyle`)
 
-**Story** (35 words): Pirogue Island State Park is a public recreation area on an island in the Yellowstone River, two miles north of Miles City, Montana, USA. The 269-acre state park features 2.8 miles of designated hiking trails.
+**Story** (29 words): John W. Kyle State Park is a public recreation area in Mississippi, USA. It is located on Sardis Reservoir, east of Sardis, and is named after John W. Kyle.
 
-**Why it matters** (15 words): Wildlife viewing, fishing for sauger, river floating, and Montana moss agate hunting are popular activities.
+**Why it matters** (25 words): The park features boating and fishing on 98,000-acre Sardis Reservoir, alongside 200 campsites, 20 cabins, a visitors center, a picnic area, and a golf course.
 
-## Rosebud Battlefield State Park (`mtrosebudbattlefie`)
+## Lake Lincoln State Park (`mslakelincoln`)
 
-**Story** (47 words): Rosebud Battlefield State Park is located in Big Horn County, Montana, preserving a large portion of the battlefield of the Battle of the Rosebud fought on June 17, 1876. The National Historic Landmark sits in a rural setting of rolling prairie and ridges where Rosebud Creek meanders.
+**Story** (31 words): Lake Lincoln State Park is a state park in the U.S. state of Mississippi, located southeast of Wesson. It features 550-acre Lake Lincoln where visitors can boat, swim, waterski, and fish.
 
-**Why it matters** (30 words): The site preserves a turning point in the Great Sioux War of 1876 and is also known by the Northern Cheyenne name The Battle Where the Girl Saved Her Brother.
+**Why it matters** (16 words): The park provides a nature trail, picnic areas, and overnight camping facilities for visitors in Mississippi.
 
-## Bushy Lake State Natural Area (`ncbushylake`)
+## Lake Lowndes State Park (`mslakelowndes`)
 
-**Story** (22 words): Bushy Lake State Natural Area is located in North Carolina, USA. Animals that live there include the black bear and the cottonmouth.
+**Story** (26 words): Lake Lowndes State Park is a public recreation area located in Mississippi, USA. It features 150-acre Lowndes Lake and seven miles of hiking and equestrian trails.
 
-**Why it matters** (17 words): It is home to recorded species such as the black bear and cottonmouth within the park location.
+**Why it matters** (15 words): The state park provides a public recreation area with boating, waterskiing, fishing, campsites, and cabins.
 
-## Carvers Creek State Park (`nccarverscreek`)
+## LeFleur's Bluff State Park (`mslefleursbluff`)
 
-**Story** (45 words): Carvers Creek State Park is a North Carolina state park covering 4,530 acres in the Sandhills region of the United States. Located north of Fayetteville in Cumberland County, it covers lands around Carvers Creek and is divided into Long Valley Farm and the Sandhills Property.
+**Story** (44 words): LeFleur's Bluff State Park is a public recreation area located on the banks of the Pearl River within the city limits of Jackson, Mississippi. The state park is home to a 50-acre lake, the Mississippi Museum of Natural Science, and the Mississippi Children's Museum.
 
-**Why it matters** (21 words): The park covers lands around Carvers Creek, which is a tributary of the Cape Fear River, and it borders Fort Bragg.
+**Why it matters** (32 words): The Mississippi Museum of Natural Science features aquariums, habitat exhibits, and nature trails featuring the flora and fauna of Mississippi, including twenty-one outdoor nature exhibits managed by the museum within the park.
 
-## Chimney Rock State Park (`ncchimneyrock`)
+## Legion Lake State Park (`mslegionlake`)
 
-**Story** (42 words): Chimney Rock State Park is a North Carolina state park located in Chimney Rock, Rutherford County, North Carolina in the United States. The park covers 8,014 acres and features a 315-foot gneiss monolith named Chimney Rock, a 404-foot waterfall, and hiking trails.
+**Story** (23 words): Legion Lake State Park is located in Mississippi, USA. It is home to species such as the coyote, eastern redbud, and tufted titmouse.
 
-**Why it matters** (27 words): The area provides habitat for rare flowers, diverse forest communities, endangered bats and salamanders, unique cave-dwelling invertebrates, and birds such as peregrine falcons and migratory neotropical species.
+**Why it matters** (17 words): The park provides a habitat for various recorded species including plants, birds, and insects in Mississippi, USA.
 
-## Crowders Mountain State Park (`nccrowdersmountain`)
+## Leroy Percy State Park (`msleroypercy`)
 
-**Story** (41 words): Crowders Mountain State Park is a 5,217-acre North Carolina state park in Gaston County. It includes the peaks of Crowder's Mountain and The Pinnacle, which are protected due to significant natural communities, plants and animals, intrinsic beauty, and unique recreational opportunities.
+**Story** (35 words): Leroy Percy State Park is located in Mississippi, USA, west of Hollandale. It is the state's oldest state park, and construction began in 1934. Its natural beauty includes cypress trees, ancient oaks, and artesian springs.
 
-**Why it matters** (24 words): In the year 2000, additional land officially connected the park with Kings Mountain State Park and Kings Mountain National Military Park in South Carolina.
+**Why it matters** (17 words): Alligators can be viewed in Alligator Lake. Visitors can enjoy boating, fishing, hunting, and a nature trail.
 
-## Dismal Swamp State Park (`ncdismalswamp`)
+## Paul B. Johnson State Park (`mspaulbjohnson`)
 
-**Story** (46 words): Dismal Swamp State Park is a North Carolina state park located in Camden County, North Carolina, on the North Carolina/Virginia border. Created in 1974 and opened in 2008, it covers 14,432 acres of protected land. Blackberry and blueberry patches line the trails, attracting American black bears.
+**Story** (30 words): Paul B. Johnson State Park is a public recreation area located in Mississippi, USA. Situated on rolling hills with southern yellow pines, oaks, and flowering dogwoods, it features Geiger Lake.
 
-**Why it matters** (22 words): The park provides a habitat for several rare species, including white cedars that support nesting black-throated green warblers and Hessel's hairstreak butterflies.
+**Why it matters** (24 words): The park provides a 225-acre lake stocked with largemouth bass, bluegill, shellcracker, crappie, and channel catfish, and offers various recreational activities and camping facilities.
 

@@ -1,0 +1,21 @@
+{
+ "story": "Silver Springs State Fish and Wildlife Area is an Illinois state park on 1,350 acres in Kendall County, Illinois, United States. Established in the late 1960s, the park is named for the natural spring within its boundaries and features four distinct bodies of water including the Fox River.",
+ "matters": "The park includes areas of native prairie restoration and deciduous forests and wetlands that are populated with species of mammals, birds, and insects.",
+ "id": "ilsilversprings",
+ "name": "Silver Springs State Fish and Wildlife Area",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4871,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 4977,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4871
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-10T06:30:01+00:00"
+}

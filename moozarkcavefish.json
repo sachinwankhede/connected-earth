@@ -1,0 +1,21 @@
+{
+ "story": "The Ozark Cavefish National Wildlife Refuge is a 40-acre National Wildlife Refuge located in Lawrence County, Missouri, west of Springfield. The United States Fish and Wildlife Service acquired the land in 1991 to protect the endangered Ozark cavefish.",
+ "matters": "The refuge is home to the endangered Ozark cavefish, and Turnback Cave provides habitat for the endangered gray bat.",
+ "id": "moozarkcavefish",
+ "name": "Ozark Cavefish National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2678,
+  "candidatesTokenCount": 88,
+  "totalTokenCount": 2766,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2678
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-10T06:33:26+00:00"
+}

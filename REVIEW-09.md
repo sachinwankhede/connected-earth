@@ -1,5 +1,29 @@
 # REVIEW-09.md
 
+## Kent Falls State Park (`ctkentfalls`)
+
+**Story** (43 words): Kent Falls State Park is located in the town of Kent, Connecticut, within the Litchfield Hills region of the southern Berkshires. Established as a state park in 1919, it is home to a series of waterfalls on Falls Brook that drop 250 feet.
+
+**Why it matters** (21 words): The park features a tributary of the Housatonic River and encompasses 200 acres of land given by philanthropist Alain C. White.
+
+## Kettletown State Park (`ctkettletown`)
+
+**Story** (31 words): Kettletown State Park is a forest and public recreation area in Connecticut, USA, located on the eastern shore of the Housatonic River's Lake Zoar in the towns of Oxford and Southbury.
+
+**Why it matters** (26 words): The state park is managed by the Connecticut Department of Energy and Environmental Protection and provides a space for activities like camping, hiking, picnicking, and fishing.
+
+## Macedonia Brook State Park (`ctmacedoniabrook`)
+
+**Story** (54 words): Macedonia Brook State Park is a public recreation area covering 2,302 acres in the town of Kent, Connecticut, United States. The park features a 51-site campground and the blue-blazed Macedonia Ridge Trail, which crosses Cobble Mountain and other peaks. Its first 1,552 acres were a gift made in 1918 by the White Memorial Foundation.
+
+**Why it matters** (23 words): The park provides a natural forest area in Connecticut, USA, where visitors can camp, picnic, fish, and hike across peaks like Cobble Mountain.
+
+## Mashamoquet Brook State Park (`ctmashamoquetbrook`)
+
+**Story** (47 words): Mashamoquet Brook State Park is a forest located in Connecticut, USA, in the town of Pomfret. It covers a size of over 900 acres. Notable features include the Wolf Den national historic site, the Brayton Grist Mill, and the Table Rock and Indian Chair natural stone formations.
+
+**Why it matters** (23 words): The park includes a hemlock-lined gorge of Mashamoquet Brook and the Wolf Den, which is the site of Israel Putnam's legendary wolf slaying.
+
 ## Mooween State Park (`ctmooween`)
 
 **Story** (56 words): Mooween State Park is a public recreation area covering 577 acres in the town of Lebanon, Connecticut. The park offers hiking and mountain biking plus fishing and boating on 127-acre Red Cedar Lake. The grounds were the home of a summer camp for boys from 1921 through 1960 before the state purchased the site in 1989.
@@ -65,28 +89,4 @@
 **Story** (33 words): Brandywine Creek State Park is a public recreation area located in Delaware, USA, along the Brandywine Creek. Established in 1965, it contains nature preserves like Tulip Tree Woods, Freshwater Marsh, and Flint Woods.
 
 **Why it matters** (25 words): The park's forests are part of the Northeastern coastal forests ecoregion. Flint Woods is home to species of rare song birds and an old-growth forest.
-
-## Cape Henlopen State Park (`decapehenlopen`)
-
-**Story** (39 words): Cape Henlopen State Park covers 5,450 acres on Cape Henlopen in Sussex County, Delaware, United States. William Penn made the beaches one of the first public lands in 1682. The park is home to endangered shorebirds and horseshoe crabs.
-
-**Why it matters** (26 words): The park is a stop on Delaware's Coastal Heritage Greenway and serves as the eastern terminus of the American Discovery Trail, connecting it to other regions.
-
-## Cedar Creek Nature Preserve (`decedarcreeknature`)
-
-**Story** (28 words): Cedar Creek Nature Preserve features lakes and wetlands located in Delaware, USA. It is home to various species such as the Bald Eagle, the eastern cottontail, and pickerelweed.
-
-**Why it matters** (23 words): The preserve supports recorded species occurrences including the Bald Eagle, which is sheltered within this region of lakes and wetlands in Delaware, USA.
-
-## Delaware Seashore State Park (`dedelawareseashore`)
-
-**Story** (43 words): Delaware Seashore State Park covers 2,722 acres in Delaware, United States, near Dewey Beach. Created in 1965, it is bounded by the Atlantic Ocean, Rehoboth Bay, and Indian River Bay. It features a nature trail on Burton's Island offering views of salt marshes.
-
-**Why it matters** (36 words): The park provides a habitat for various plants and animals, including loblolly pine, american holly, and white-tailed deer. Its salt marshes and bay islands form a coastal ecosystem connected to the Atlantic Ocean and inland bays.
-
-## Fenwick Island State Park (`defenwickisland`)
-
-**Story** (42 words): Fenwick Island State Park covers 375 acres in Sussex County, Delaware, United States. Established in 1966, it is located on a narrow strip of land between the Atlantic Ocean and Little Assawoman Bay and remains largely undeveloped due to constantly shifting dunes.
-
-**Why it matters** (23 words): The park borders both the Atlantic Ocean and Little Assawoman Bay, offering habitats associated with lakes and wetlands and supporting local wildlife species.
 

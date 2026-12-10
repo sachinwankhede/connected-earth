@@ -1,0 +1,21 @@
+{
+ "story": "Withrow Springs State Park is a 786-acre public recreation area with campgrounds and hiking trails located five miles north of Huntsville, Arkansas. It serves as a put-in for float trips on War Eagle Creek.",
+ "matters": "It is located in Arkansas, USA, and serves as a public recreation area featuring campgrounds and hiking trails.",
+ "id": "arwithrowsprings",
+ "name": "Withrow Springs State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2387,
+  "candidatesTokenCount": 82,
+  "totalTokenCount": 2469,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2387
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-10T06:27:54+00:00"
+}

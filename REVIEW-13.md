@@ -1,5 +1,29 @@
 # REVIEW-13.md
 
+## Kolomoki Mounds State Park (`gakolomokimounds`)
+
+**Story** (47 words): Kolomoki Mounds State Park is located in southwest Georgia, near the Chattahoochee River. Covering approximately three hundred acres, it contains one of the largest and earliest Woodland period earthwork mound complexes in the Southeastern United States. The eight visible mounds were built between 350 and 950 CE.
+
+**Why it matters** (38 words): The park is an important archaeological site preserving ancient Native American burial mounds, a ceremonial plaza, and Georgia's oldest great temple mound. Designated as a National Historic Landmark in 1964, it protects significant pieces of North American history.
+
+## Little Ocmulgee State Park (`galittleocmulgee`)
+
+**Story** (34 words): Little Ocmulgee State Park is a forest covering 1,360 acres in Georgia, USA, located north of McRae-Helena on the Little Ocmulgee River. It features a 256-acre lake and a 2.6-mile long Oak Ridge Trail.
+
+**Why it matters** (15 words): The park allows visitors to see native wildlife and plants along the Oak Ridge Trail.
+
+## Mistletoe State Park (`gamistletoe`)
+
+**Story** (31 words): Mistletoe State Park is a 1,972 acre Georgia state park located northwest of Augusta, Georgia on the southern shore of Lake Strom Thurmond. The park gets its name from Mistletoe Corners.
+
+**Why it matters** (18 words): Its strategic location on the lake makes it one of the finest bass fishing spots in the nation.
+
+## Providence Canyon Outdoor Recreation Area (`gaprovidencecanyon`)
+
+**Story** (26 words): Providence Canyon Outdoor Recreation Area is a forest located in Georgia, USA. It is home to many plants and animals, including the whiteoak, whitetaileddee, and raccoon.
+
+**Why it matters** (18 words): This forest shelters various species like the northerncardin and carolinachicka, contributing to the local ecosystem in Georgia, USA.
+
 ## Reed Bingham State Park (`gareedbingham`)
 
 **Story** (46 words): Reed Bingham State Park is a 1,613 acre Georgia state park located in Colquitt County and Cook County. The park surrounds a 375-acre lake and features a 3.5 mile long Coastal Plains Nature Trail going through a baldcypress swamp, a pitcher plant bog, and sandhill area.
@@ -65,28 +89,4 @@
 **Story** (39 words): Keaīwa Heiau State Recreation Area is a forest located on Oʻahu, Hawaiʻi, featuring the ruins of a 16th-century stone temple. The recreation area includes camping facilities and a trail where native ohia lehua and koa trees may be viewed.
 
 **Why it matters** (30 words): The site contains abundant medicinal herbs that were used as an ancient herbal clinic by kahuna for healing medicine. Visitors still leave temple offerings here hoping to experience medicinal benefits.
-
-## Koke'e State Park (`hikokee`)
-
-**Story** (28 words): Koke'e State Park includes 4,345 acres of mountainous terrain in Hawaii, United States. The park features native vegetation, native forest birds, and scenic cliffside views on a plateau.
-
-**Why it matters** (18 words): The park provides a home for native forest birds and native vegetation within its mesic and wet forests.
-
-## Lydgate State Park (`hilydgate`)
-
-**Story** (29 words): Lydgate State Park is a forest located in Hawaii, USA. It is home to species such as the Zebra Dove, the Gold dust day gecko, and the House mouse.
-
-**Why it matters** (22 words): It supports various wildlife species within its ecosystem, including the feral cat that preys on the House mouse and the Wild boar.
-
-## Malaekahana State Recreation Area (`himalaekahana`)
-
-**Story** (25 words): Malaekahana State Recreation Area is a forest located in Hawaii, USA. It is home to species such as the Zebra Dove and the Yellow `Ilima.
-
-**Why it matters** (14 words): It supports various species including birds and insects that interact within the forest environment.
-
-## Mauna Kea State Recreation Area (`himaunakea`)
-
-**Story** (31 words): Mauna Kea State Recreation Area covers 20.5 acres at the southern base of Mauna Kea in Hawaii. The park features dry shrublands that get cold at night due to the elevation.
-
-**Why it matters** (10 words): Wild pigs and sheep can be hunted in the area.
 
