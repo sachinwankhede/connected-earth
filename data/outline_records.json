@@ -95,6 +95,18 @@
 "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
 "source": "padus"
 },
+"akwoodtikchik": {
+"built": "2026-12-10T12:47:15.449881+00:00",
+"checkedAt": "2026-12-10T12:47:15.449881+00:00",
+"inputs": {
+"lat": 59.9599,
+"lon": -158.7288,
+"name": "Wood-Tikchik State Park"
+},
+"licence": "Public domain (US Geological Survey)",
+"licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+"source": "padus"
+},
 "albattleshipmemori": {
 "built": "2026-11-16T09:42:09.817812+00:00",
 "checkedAt": "2026-11-16T09:42:09.817812+00:00",
@@ -174,6 +186,18 @@
 "lat": 32.5506,
 "lon": -85.4882,
 "name": "Chewacla State Park"
+},
+"licence": "Public domain (US Geological Survey)",
+"licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+"source": "padus"
+},
+"alchickasaw": {
+"built": "2026-12-10T13:08:09.783879+00:00",
+"checkedAt": "2026-12-10T13:08:09.783879+00:00",
+"inputs": {
+"lat": 32.3613,
+"lon": -87.785,
+"name": "Chickasaw State Park"
 },
 "licence": "Public domain (US Geological Survey)",
 "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
@@ -6618,6 +6642,18 @@
 "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
 "source": "padus"
 },
+"msflorewoodriverpl": {
+"built": "2026-12-10T13:01:56.146024+00:00",
+"checkedAt": "2026-12-10T13:01:56.146024+00:00",
+"inputs": {
+"lat": 33.5257,
+"lon": -90.2487,
+"name": "Florewood State Park"
+},
+"licence": "Public domain (US Geological Survey)",
+"licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+"source": "padus"
+},
 "msgeorgepcossar": {
 "built": "2026-11-16T09:42:09.818969+00:00",
 "checkedAt": "2026-11-16T09:42:09.818969+00:00",
@@ -8305,6 +8341,18 @@
 "lat": 32.4956,
 "lon": -106.9224,
 "name": "Leasburg Dam State Park"
+},
+"licence": "Public domain (US Geological Survey)",
+"licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+"source": "padus"
+},
+"nmlincolnnationalf": {
+"built": "2026-12-10T13:01:32.118907+00:00",
+"checkedAt": "2026-12-10T13:01:32.118907+00:00",
+"inputs": {
+"lat": 32.303,
+"lon": -104.8815,
+"name": "Lincoln National Forest"
 },
 "licence": "Public domain (US Geological Survey)",
 "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
@@ -10733,6 +10781,18 @@
 "lat": 34.0861,
 "lon": -80.9051,
 "name": "Sesquicentennial State Park"
+},
+"licence": "Public domain (US Geological Survey)",
+"licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+"source": "padus"
+},
+"scwaccamawnational": {
+"built": "2026-12-10T12:54:38.647575+00:00",
+"checkedAt": "2026-12-10T12:54:38.647575+00:00",
+"inputs": {
+"lat": 33.626,
+"lon": -79.1415,
+"name": "Waccamaw National Wildlife Refuge"
 },
 "licence": "Public domain (US Geological Survey)",
 "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
@@ -15978,6 +16038,18 @@
 "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
 "source": "padus"
 },
+"wyseminoereservoir": {
+"built": "2026-12-10T13:07:33.499840+00:00",
+"checkedAt": "2026-12-10T13:07:33.499840+00:00",
+"inputs": {
+"lat": 42.0448,
+"lon": -106.8476,
+"name": "Seminoe State Park"
+},
+"licence": "Public domain (US Geological Survey)",
+"licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+"source": "padus"
+},
 "wysinkscanyon": {
 "built": "2026-11-16T09:42:09.820603+00:00",
 "checkedAt": "2026-11-16T09:42:09.820603+00:00",
@@ -16085,6 +16157,19 @@
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
 "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=5638825",
+"source": "osm"
+},
+"xcentralsurinamen": {
+"built": "2026-12-10T12:41:25.810790+00:00",
+"checkedAt": "2026-12-10T12:41:25.810790+00:00",
+"inputs": {
+"lat": 3.7,
+"lon": -56.2,
+"name": "Central Suriname Nature Reserve"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=7146620",
 "source": "osm"
 },
 "xcuba": {
@@ -16355,6 +16440,19 @@
 "licence link": "https://creativecommons.org/publicdomain/zero/1.0/",
 "source": "wikidata"
 },
+"xlakebaikal": {
+"built": "2026-12-10T12:35:28.140075+00:00",
+"checkedAt": "2026-12-10T12:35:28.140075+00:00",
+"inputs": {
+"lat": 53.5,
+"lon": 108.0,
+"name": "Lake Baikal"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=555716",
+"source": "osm"
+},
 "xlatvia": {
 "built": "2026-11-16T09:42:09.820655+00:00",
 "checkedAt": "2026-11-16T09:42:09.820655+00:00",
@@ -16547,6 +16645,19 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"source": "osm"
+},
+"xsundarbansmangro": {
+"built": "2026-12-10T12:29:36.942002+00:00",
+"checkedAt": "2026-12-10T12:29:36.942002+00:00",
+"inputs": {
+"lat": 21.9,
+"lon": 89.2,
+"name": "Sundarbans"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=14937802",
 "source": "osm"
 },
 "xtaiwan": {
