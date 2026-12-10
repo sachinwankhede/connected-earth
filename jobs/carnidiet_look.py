@@ -1,0 +1,45 @@
+#!/usr/bin/env python3
+"""carnidiet_look.py: a read-only look at CarniDIET 1.0 (Dryad, CC0 by Dryad's terms; #1439). Writes nothing to the repository.
+Downloads the CSV through lib/fetch.py (datadryad.org) and prints: the columns, the number of records, how many name a prey species, how many consumer and prey species match species rows of ours, and the first records.
+Usage: carnidiet_look.py [--file local.csv]   (run from the repository root)"""
+import argparse, csv, io, os, sys
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
+for d in ('lib', 'build'): sys.path.insert(0, os.path.join(ROOT, d))
+URL = 'https://datadryad.org/downloads/file_stream/616554'   # CarniDIET_1.0.csv
+
+
+def latin_set(root):
+    import species
+    return {(r.get('latin') or '').strip().lower() for r in species.table(root).values() if r.get('latin')}
+
+
+def summarise(text, ours):
+    """The numbers the owner needs to decide whether a writer is worth building. A column counts as naming a prey species when its name has 'prey' and 'species' (or 'taxon') in it."""
+    rows = list(csv.DictReader(io.StringIO(text)))
+    cols = list(rows[0].keys()) if rows else []
+    low = {c: c.lower() for c in cols}
+    prey_cols = [c for c in cols if 'prey' in low[c] and ('species' in low[c] or 'taxon' in low[c] or 'latin' in low[c])]
+    cons_cols = [c for c in cols if ('predator' in low[c] or 'consumer' in low[c] or 'carnivore' in low[c]) and ('species' in low[c] or 'name' in low[c] or 'latin' in low[c])]
+    norm = lambda v: (v or '').strip().lower().replace('_', ' ')
+    named = [r for r in rows if any(norm(r.get(c)) for c in prey_cols)]
+    consumers = {norm(r.get(c)) for r in rows for c in cons_cols if norm(r.get(c))}
+    preys = {norm(r.get(c)) for r in named for c in prey_cols if norm(r.get(c))}
+    return {'records': len(rows), 'columns': cols, 'prey_columns': prey_cols, 'consumer_columns': cons_cols, 'records_naming_prey': len(named),
+            'consumers': len(consumers), 'consumers_in_ours': len(consumers & ours), 'prey_species': len(preys), 'prey_in_ours': len(preys & ours),
+            'sample': rows[:3]}
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(); ap.add_argument('--file'); a = ap.parse_args(argv)
+    if a.file: text = open(a.file, encoding='utf-8', errors='replace').read()
+    else:
+        import fetch
+        text = fetch.fetch_bytes(URL, timeout=180).decode('utf-8', errors='replace')
+    s = summarise(text, latin_set(ROOT))
+    for k in ('records', 'records_naming_prey', 'consumers', 'consumers_in_ours', 'prey_species', 'prey_in_ours'): print('%-22s %s' % (k, s[k]))
+    print('columns:', ', '.join(s['columns'])); print('prey columns:', s['prey_columns']); print('consumer columns:', s['consumer_columns'])
+    for r in s['sample']: print('sample:', dict(list(r.items())[:12]))
+    return 0
+
+
+if __name__ == '__main__': sys.exit(main())
