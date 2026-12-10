@@ -5,7 +5,7 @@ Usage: carnidiet_look.py [--file local.csv]   (run from the repository root)"""
 import argparse, csv, io, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 for d in ('lib', 'build'): sys.path.insert(0, os.path.join(ROOT, d))
-URL = 'https://datadryad.org/downloads/file_stream/616554'   # CarniDIET_1.0.csv
+URL = 'https://datadryad.org/api/v2/files/616554/download'   # CarniDIET_1.0.csv (the file_stream address returned 403, 10 Dec)
 
 
 def latin_set(root):
