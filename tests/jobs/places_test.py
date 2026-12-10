@@ -80,6 +80,12 @@ class CheckPlace(Base):
 
     def test_a_good_place_has_no_problems(self): self.assertEqual(self.pl.check_place(place()), [])
 
+    def test_a_tip_must_name_a_node_of_the_place(self):
+        ok = place(); ok['tip'] = {'id': ok['nodes'][0]['id'], 'title': 't', 'text': 'x'}
+        self.assertEqual(self.pl.check_place(ok), [])
+        bad = place(); bad['tip'] = {'id': 'not-a-node', 'title': 't', 'text': 'x'}
+        self.assertTrue(any('tip.id not a node' in e for e in self.pl.check_place(bad)))
+
     def test_each_rule_has_a_bad_place(self):
         bad = {'id with capitals': place('NewPark'), 'no name': place(name=''), 'bad point': place(lat=200), 'no article': place(imgwiki=''),
                'too small': place(nodes=nodes(9)), 'no sp': place(nodes=[{'id': 'n%d' % i} for i in range(10)]),
@@ -121,7 +127,7 @@ class Add(Base):
             self.assertEqual((r['status'], r['reason']), ('refused', step)); self.assertFalse(os.path.exists(os.path.join(d, 'data/places/newpark.json')))
             self.assertEqual(led.get('New Park')['reason'], step)
 
-    def test_a_picture_is_required(self): self.assertIn('picture', contracts.PLACE_REQUIRED)
+    def test_a_picture_is_not_required_to_add_a_place_to_pilot(self): self.assertNotIn('picture', contracts.PLACE_REQUIRED)   # owner 10 Dec: a missing picture is missing data, allowed in pilot and required for main (build/promote_check.py)
 
     def test_a_duplicate_is_refused_and_named(self):
         r = self.pl.ensure({'name': 'Park One Trail', 'lat': 41.01, 'lon': -90.0, 'wiki': 'Trail'}, gather_ok(), self.ledger)
@@ -134,7 +140,7 @@ class Add(Base):
     def test_a_refusal_that_is_added_later_leaves_the_ledger(self):
         c = {'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park'}
         def g(cand, pid):
-            steps = {s: {'result': 'found', 'detail': 'ok'} for s in contracts.PLACE_REQUIRED}; steps['picture'] = {'result': 'missing', 'detail': 'none'}; return steps, place(pid), (lambda: None)
+            steps = {s: {'result': 'found', 'detail': 'ok'} for s in contracts.PLACE_REQUIRED}; steps['outline'] = {'result': 'missing', 'detail': 'none'}; return steps, place(pid), (lambda: None)
         self.pl.ensure(c, g, self.ledger); self.assertIsNotNone(cl.Ledger('place', self.d).get('New Park'))
         self.pl.ensure(c, gather_ok(), self.ledger); self.assertIsNone(cl.Ledger('place', self.d).get('New Park'))
 

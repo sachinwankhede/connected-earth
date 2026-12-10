@@ -121,6 +121,7 @@ class Places:
         if len(nodes) < lo_nodes: errs.append('food web too small: %d nodes, at least %d' % (len(nodes), lo_nodes))
         ids = [n.get('id') for n in nodes]
         if len(set(ids)) != len(ids): errs.append('two nodes share an id')
+        if p.get('tip') and (p['tip'].get('id') not in set(ids)): errs.append('tip.id not a node')   # the validator's rule (build/validate.py), kept at the one door
         try:
             import species
             if not hasattr(self, '_stab'): self._stab = species.table(self.root)
