@@ -3749,20 +3749,6 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
-"antilocapra-americana-sonoriensis": {
-"at": "2026-11-25",
-"class": "Mammalia",
-"conf": 100,
-"family": "Antilocapridae",
-"gname": "Antilocapra americana sonoriensis Goldman, 1945",
-"key": 6165142,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Artiodactyla",
-"phylum": "Chordata",
-"rank": "SUBSPECIES",
-"src": "gbif"
-},
 "antrozous-pallidus": {
 "at": "2026-11-04",
 "class": "Mammalia",
@@ -20065,20 +20051,6 @@
 "rank": "SUBSPECIES",
 "src": "gbif"
 },
-"elephas-maximus-sumatranus": {
-"at": "2026-11-25",
-"class": "Mammalia",
-"conf": 100,
-"family": "Elephantidae",
-"gname": "Elephas maximus sumatranus Temminck, 1847",
-"key": 5219463,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Proboscidea",
-"phylum": "Chordata",
-"rank": "SUBSPECIES",
-"src": "gbif"
-},
 "eleusine-indica": {
 "at": "2026-11-04",
 "class": "Liliopsida",
@@ -29245,20 +29217,6 @@
 "key": 5227679,
 "kingdom": "Animalia",
 "match": "exact",
-"order": "Galliformes",
-"phylum": "Chordata",
-"rank": "SPECIES",
-"src": "gbif"
-},
-"lagopus-scotica": {
-"at": "2026-11-25",
-"class": "Aves",
-"conf": 97,
-"family": "Phasianidae",
-"gname": "Lagopus scoticus (Latham)",
-"key": 8189518,
-"kingdom": "Animalia",
-"match": "fuzzy",
 "order": "Galliformes",
 "phylum": "Chordata",
 "rank": "SPECIES",
