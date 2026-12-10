@@ -100,9 +100,9 @@ class Story(PT.Base):
         res = A.run_all(self.d, [{'name': 'Brand New State Park', 'state': 'IL', 'lat': 10.0, 'lon': 10.0}], dry=True, gather=lambda c, pid: ({**{s: {'result': 'found', 'detail': 'ok'} for s in contracts.PLACE_REQUIRED}, 'story': step}, PT.place(pid, imgwiki='Brand New Article'), lambda: None))
         self.assertEqual(res[0]['status'], 'added')   # in a live run the same 'dry' step would refuse (see the next test)
 
-    def test_a_live_run_refuses_a_place_without_a_passing_story(self):
-        res = A.run_all(self.d, [{'name': 'Brand New State Park', 'state': 'IL', 'lat': 10.0, 'lon': 10.0}], gather=lambda c, pid: ({**{s: {'result': 'found', 'detail': 'ok'} for s in contracts.PLACE_REQUIRED}, 'story': {'result': 'missing', 'detail': 'flagged'}}, PT.place(pid, imgwiki='Brand New Article'), lambda: self.fail('commit must not run')))
-        self.assertEqual((res[0]['status'], res[0]['reason']), ('refused', 'story'))
+    def test_a_live_run_adds_a_place_without_a_passing_story(self):
+        res = A.run_all(self.d, [{'name': 'Brand New State Park', 'state': 'IL', 'lat': 10.0, 'lon': 10.0}], gather=lambda c, pid: ({**{s: {'result': 'found', 'detail': 'ok'} for s in contracts.PLACE_REQUIRED}, 'story': {'result': 'missing', 'detail': 'flagged'}}, PT.place(pid, imgwiki='Brand New Article'), lambda: None))
+        self.assertEqual(res[0]['status'], 'added')   # owner 10 Dec: no story is missing data, not bad data
 
     def test_no_key_is_a_missing_step(self):
         self.assertEqual(self.run_step([], key='')[2]['result'], 'missing')
