@@ -41,6 +41,12 @@ class Widen(unittest.TestCase):
         bow = [[-100.0, 40.0, -99.99, 40.01, -99.99, 40.0, -100.0, 40.01, -100.0, 40.0]]
         self.assertTrue((G.search_wkt(bow, 2.0) or '').startswith(('POLYGON', 'MULTIPOLYGON')))
 
+    def test_a_sliver_ring_that_rounds_to_too_few_points_is_dropped(self):   # GBIF answers 400 "too few distinct points" to it (Buffalo Gap, 11 Dec)
+        w = 'MULTIPOLYGON (((-100.0 40.0, -99.99 40.0, -99.99 40.01, -100.0 40.0)), ((-99.0 40.0, -99.0 40.0, -99.0 40.0, -99.0 40.0)))'
+        c = G._clean(w)
+        self.assertEqual(c.count('('), c.count(')')); self.assertTrue(c.startswith('POLYGON'))
+        self.assertIsNone(G._clean('POLYGON ((-99.0 40.0, -99.0 40.0, -99.0 40.0, -99.0 40.0))'))
+
 
 class Fallback(unittest.TestCase):
     def test_a_park_with_no_outline_uses_the_circle(self):
