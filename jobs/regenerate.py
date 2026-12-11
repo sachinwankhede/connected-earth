@@ -68,7 +68,7 @@ def missing(place, gen, rows):
     return sorted(out.values(), key=lambda m: m['latin'])
 
 
-MAX_LIVE = 100   # a live run writes at most this many places (a run of 25 takes about 6 minutes; owner 6 Dec asked for one run over the places that fail a rule, not many small ones)
+MAX_LIVE = 300   # ids a live run accepts; a run stops at its time budget (`--minutes`) and lists the places it did not reach, so the limit is time, not a count (owner 11 Dec: "the limit should be what max possible"; a place takes about 50 seconds)
 
 
 def where(p):
@@ -234,7 +234,7 @@ def wiki_evidence(place, species, getj=None):
     return out
 
 
-def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, evidence=None, cd_pairs=None):
+def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, evidence=None, cd_pairs=None, budget=None, left=None):
     """One result per id from the place writer: the place with the sourced species and links it lacked, or why nothing was added. `build(cand, pid, full, work, outline)` is addplace.build_web unless a test passes another. `radii` maps a place id to a search radius in km, or to 'auto' (the radius of the circle with the place's area, `radius_from_area`; `area_of(place)` gives the km2, Wikidata by default), used only when the place has no outline (the circle is the fallback of rule 1; a place with an outline is searched by its outline)."""
     import sys, tempfile, shutil
     here = os.path.dirname(os.path.abspath(__file__)); [sys.path.insert(0, os.path.join(os.path.dirname(here), d)) for d in ('lib', 'build', 'jobs')]
@@ -243,7 +243,10 @@ def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, 
         import addplace; build = addplace.build_web
     infos = {}; evs = {}
     tab = species.table(root); w = PL.Places(root); rows = {species.name_key(r): r['sid'] for r in tab.values()}; out = []
-    for pid in ids:
+    for k, pid in enumerate(ids):
+        if budget is not None and out and budget.late():   # time is up: stop at a place boundary, keep what is done, list the rest (at least one place is always tried)
+            if left is not None: left.extend(ids[k:])
+            break
         p = w.places.get(pid) if hasattr(w, 'places') else None
         if not p: out.append({'id': pid, 'status': 'refused', 'reason': 'no such place'}); continue
         extra, full = where(p)
@@ -296,7 +299,7 @@ def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, 
 
 def main(argv=None):
     import argparse
-    ap = argparse.ArgumentParser(); ap.add_argument('--ids', required=True); ap.add_argument('--dry', action='store_true'); ap.add_argument('--out')
+    ap = argparse.ArgumentParser(); ap.add_argument('--ids', required=True); ap.add_argument('--dry', action='store_true'); ap.add_argument('--out'); ap.add_argument('--minutes', type=float, default=25)   # time budget; the workflow timeout is the safety net
     a = ap.parse_args(argv); ids = []; radii = {}
     for t in [i for i in a.ids.split('|') if i]:   # `id` or `id:km`
         i, _, km = t.partition(':'); ids.append(i)
@@ -307,10 +310,13 @@ def main(argv=None):
             except ValueError: print('input error: %r is not a radius in km' % km); return 1
             if not 0 < radii[i] <= 1000: print('input error: the radius of %s is %s km; give 1 to 1000' % (i, km)); return 1
     if not ids or (not a.dry and len(ids) > MAX_LIVE): print('input error: give 1 to %d place ids' % MAX_LIVE); return 1
-    res = run('.', ids, a.dry, radii=radii)
+    import sys; sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'lib')); import runbudget
+    left = []; res = run('.', ids, a.dry, radii=radii, budget=runbudget.Budget(a.minutes), left=left)
     for r in res: print(json.dumps(r, ensure_ascii=False))
     n = {}; [n.__setitem__(r['status'], n.get(r['status'], 0) + 1) for r in res]
     print('summary: %s%s' % (', '.join('%d %s' % (v, k) for k, v in sorted(n.items())), ' (dry run: nothing written)' if a.dry else ''))
+    if left: print('stopped at the time budget; not run: %s' % '|'.join(left))
+    print(runbudget.more_line(len(left)))
     if a.out: json.dump(res, open(a.out, 'w'), ensure_ascii=False)
     return 0 if any(r['status'] in ('updated', 'unchanged', 'checked') for r in res) or a.dry else 1
 
