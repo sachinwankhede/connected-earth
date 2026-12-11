@@ -70,14 +70,14 @@ class Run(PT.Base):
 
     def test_the_article_found_by_the_gather_is_checked_against_every_place(self):
         def g(cand, pid):
-            steps = {s: {'result': 'found', 'detail': 'ok'} for s in contracts.PLACE_REQUIRED}
+            steps = {s: {'result': 'found', 'detail': 'ok'} for s in tuple(contracts.PLACE_REQUIRED) + ('picture',)}
             return steps, PT.place(pid, imgwiki='Park One Image', name='Elsewhere Place', short='Elsewhere'), (lambda: self.fail('commit must not run'))
         res = A.run_all(self.d, [{'name': 'Far Away Park', 'state': 'IL', 'lat': 10.0, 'lon': 10.0}], gather=g)
         self.assertEqual((res[0]['status'], res[0]['reason']), ('refused', 'duplicate')); self.assertIn('p1', res[0]['steps']['identity']['detail'])
 
     def test_the_state_prefix_makes_the_id(self):
         def g(cand, pid):
-            steps = {s: {'result': 'found', 'detail': 'ok'} for s in contracts.PLACE_REQUIRED}
+            steps = {s: {'result': 'found', 'detail': 'ok'} for s in tuple(contracts.PLACE_REQUIRED) + ('picture',)}
             return steps, PT.place(pid, imgwiki='Brand New Article'), (lambda: None)
         res = A.run_all(self.d, [{'name': 'Brand New State Park', 'state': 'IL', 'lat': 10.0, 'lon': 10.0}], dry=True, gather=g)
         self.assertEqual((res[0]['status'], res[0]['id']), ('added', 'ilbrandnew'))
@@ -97,11 +97,11 @@ class Story(PT.Base):
     def test_a_dry_run_makes_no_call_and_is_not_a_failure(self):
         entry, text, step = self.run_step([], dry=True)
         self.assertEqual((entry, step['result']), (None, 'dry'))
-        res = A.run_all(self.d, [{'name': 'Brand New State Park', 'state': 'IL', 'lat': 10.0, 'lon': 10.0}], dry=True, gather=lambda c, pid: ({**{s: {'result': 'found', 'detail': 'ok'} for s in contracts.PLACE_REQUIRED}, 'story': step}, PT.place(pid, imgwiki='Brand New Article'), lambda: None))
+        res = A.run_all(self.d, [{'name': 'Brand New State Park', 'state': 'IL', 'lat': 10.0, 'lon': 10.0}], dry=True, gather=lambda c, pid: ({**{s: {'result': 'found', 'detail': 'ok'} for s in tuple(contracts.PLACE_REQUIRED) + ('picture',)}, 'story': step}, PT.place(pid, imgwiki='Brand New Article'), lambda: None))
         self.assertEqual(res[0]['status'], 'added')   # in a live run the same 'dry' step would refuse (see the next test)
 
     def test_a_live_run_adds_a_place_without_a_passing_story(self):
-        res = A.run_all(self.d, [{'name': 'Brand New State Park', 'state': 'IL', 'lat': 10.0, 'lon': 10.0}], gather=lambda c, pid: ({**{s: {'result': 'found', 'detail': 'ok'} for s in contracts.PLACE_REQUIRED}, 'story': {'result': 'missing', 'detail': 'flagged'}}, PT.place(pid, imgwiki='Brand New Article'), lambda: None))
+        res = A.run_all(self.d, [{'name': 'Brand New State Park', 'state': 'IL', 'lat': 10.0, 'lon': 10.0}], gather=lambda c, pid: ({**{s: {'result': 'found', 'detail': 'ok'} for s in tuple(contracts.PLACE_REQUIRED) + ('picture',)}, 'story': {'result': 'missing', 'detail': 'flagged'}}, PT.place(pid, imgwiki='Brand New Article'), lambda: None))
         self.assertEqual(res[0]['status'], 'added')   # owner 10 Dec: no story is missing data, not bad data
 
     def test_no_key_is_a_missing_step(self):
