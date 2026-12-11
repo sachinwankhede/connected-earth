@@ -144,14 +144,15 @@ class Places:
                 errs.append('link %s -> %s: %s is an obligate scavenger, so the link is scavenged (kind s), not eaten (D6)' % (r[0], r[1], sp.get(r[1])))
         return errs
 
-    def admission(self, p):
+    def admission(self, p, has_picture=None):
         """What keeps a place off the main app (docs/PROMOTION.md, DATA-RULES P7): the floors, a record behind every link. `lib/admission.py` is the one function.
         The place is first joined with the shared tables, as the build reads it (a node's trophic level from its row, the evidence the table holds beyond the place's own `ev`)."""
         import species
         if not hasattr(self, '_stab'): self._stab = species.table(self.root)
         try: full = species.join(json.loads(json.dumps(p)), self._stab)
         except (KeyError, TypeError, ValueError, SystemExit): full = p   # a place with a node that has no row is refused by check_place; here it only means the join cannot run
-        return admission.problems(full, lambda n: n.get('tl') or 0, pilot=full.get('stage') == 'pilot')   # bad data is refused everywhere; the floors only for a place that is not pilot (owner 8 Dec)
+        if has_picture is None: has_picture = admission.pictured(full, self.root)   # a stored picture is a floor for main (owner 11 Dec, #1524); the plain icon no longer counts
+        return admission.problems(full, lambda n: n.get('tl') or 0, pilot=full.get('stage') == 'pilot', has_picture=has_picture)   # bad data is refused everywhere; the floors only for a place that is not pilot (owner 8 Dec)
 
     def _tax(self):
         if not hasattr(self, '_taxo'):
@@ -193,7 +194,7 @@ class Places:
             steps['place'] = {'result': 'missing', 'detail': '; '.join(errs)}
             self._refuse(ledger, key, steps, 'place', day, dry)
             return _res('add', 'refused', None, dry, steps, 'place', errs)
-        adm = self.admission(place)
+        adm = self.admission(place, has_picture=(steps.get('picture') or {}).get('result') == 'found')   # an add writes its picture with the place (commit), so its step result stands for it
         if adm:
             steps['admission'] = {'result': 'missing', 'detail': '; '.join(adm)}
             self._refuse(ledger, key, steps, 'admission', day, dry)

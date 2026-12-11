@@ -39,17 +39,27 @@ def bad(place, tl_of):
     return ['%d links without evidence' % noev] if noev else []
 
 
-def missing(place, tl_of):
-    """MISSING data: the place is not finished. Allowed in pilot, required for main (owner 8 Dec 2026): the floors for species, plants and links."""
+def pictured(place, root):
+    """True when the place has a stored picture (photos/places/places.json, keyed by place id or, in the old shape, by its Wikipedia title); owner 11 Dec 2026 (#1524): the plain icon no longer counts for main."""
+    import json
+    try: man = json.load(open(os.path.join(root, 'photos', 'places', 'places.json')))
+    except (OSError, ValueError): return False
+    return place.get('id') in man or (place.get('imgwiki') or '\0') in man
+
+
+def missing(place, tl_of, has_picture=None):
+    """MISSING data: the place is not finished. Allowed in pilot, required for main (owner 8 Dec 2026): the floors for species, plants and links, and (owner 11 Dec 2026, #1524) a stored picture.
+    `has_picture` is None when the caller does not know (no check), else True or False."""
     ns, npl, nl = counts(place, tl_of)[:3]
     fl = contracts.PLACE_FLOORS['official' if official_list(place) else 'other']
     why = []
     if ns < fl[0]: why.append('species %d<%d' % (ns, fl[0]))
     if npl < fl[1]: why.append('plants %d<%d' % (npl, fl[1]))
     if nl < fl[2]: why.append('links %d<%d' % (nl, fl[2]))
+    if has_picture is False: why.append('no stored picture')
     return why
 
 
-def problems(place, tl_of, pilot=False):
+def problems(place, tl_of, pilot=False, has_picture=None):
     """What is wrong with a place: a pilot place only has to be free of bad data; a main place also has to have no missing data."""
-    return missing(place, tl_of) + bad(place, tl_of) if not pilot else bad(place, tl_of)
+    return missing(place, tl_of, has_picture) + bad(place, tl_of) if not pilot else bad(place, tl_of)

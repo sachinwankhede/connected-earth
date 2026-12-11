@@ -80,7 +80,7 @@ def place_admission(root):
         if isinstance(e, dict) and e.get('nodes'):
             try: e = species.join(e, tab)   # as the build reads it: trophic levels from the rows, the shared evidence
             except (KeyError, TypeError, ValueError, SystemExit): continue
-            w = admission.problems(e, lambda n: n.get('tl') or 0, pilot=e.get('stage') == 'pilot')   # a pilot place only has to be free of bad data (owner 8 Dec: missing data is allowed in pilot)
+            w = admission.problems(e, lambda n: n.get('tl') or 0, pilot=e.get('stage') == 'pilot', has_picture=admission.pictured(e, root))   # a pilot place only has to be free of bad data (owner 8 Dec: missing data is allowed in pilot)
             if w: out.append((f[:-5], w))
     return out
 

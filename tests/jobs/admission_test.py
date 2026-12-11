@@ -59,6 +59,23 @@ class Kinds(unittest.TestCase):
 
 
 
+class Picture(unittest.TestCase):
+    def test_a_stored_picture_is_a_floor_for_main_only(self):
+        w = web()
+        self.assertEqual(admission.problems(w, TL), [])   # the caller does not know: no check
+        self.assertEqual(admission.problems(w, TL, has_picture=True), [])
+        self.assertEqual(admission.problems(w, TL, has_picture=False), ['no stored picture'])
+        self.assertEqual(admission.problems(w, TL, pilot=True, has_picture=False), [])   # missing data is allowed in pilot
+
+    def test_pictured_reads_the_list_by_id_or_by_article(self):
+        import json, tempfile
+        d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'photos', 'places'))
+        self.assertFalse(admission.pictured({'id': 'a'}, d))   # no list: no picture
+        json.dump({'a': {}, 'Title': {}}, open(os.path.join(d, 'photos', 'places', 'places.json'), 'w'))
+        self.assertTrue(admission.pictured({'id': 'a'}, d)); self.assertTrue(admission.pictured({'id': 'b', 'imgwiki': 'Title'}, d))
+        self.assertFalse(admission.pictured({'id': 'b', 'imgwiki': 'Other'}, d)); self.assertFalse(admission.pictured({'id': 'b'}, d))
+
+
 class Implausible(unittest.TestCase):
     def test_a_cetacean_does_not_eat_a_plant(self):
         self.assertIsNotNone(admission.implausible_link({'kingdom': 'Plantae', 'class': 'Magnoliopsida'}, {'order': 'Cetacea'}))

@@ -26,7 +26,7 @@ def place(pid='newpark', **kw):
 def gather_ok(pl=None, committed=None):
     """a gather that finds every required step"""
     def g(cand, pid):
-        steps = {s: {'result': 'found', 'detail': 'ok'} for s in contracts.PLACE_REQUIRED}
+        steps = {s: {'result': 'found', 'detail': 'ok'} for s in tuple(contracts.PLACE_REQUIRED) + ('picture',)}   # a picture is not required (pilot) but a main place needs one (#1524)
         return steps, (pl if pl is not None else place(pid)), (lambda: (committed.append(pid) if committed is not None else None))
     return g
 
@@ -248,9 +248,16 @@ class Admission(Base):
         self.assertFalse(self.pl._only_drops_unsourced_links(old, dict(old)))               # nothing removed
 
     def test_an_update_that_breaks_a_good_place_is_refused(self):
-        RT.w(self.d, 'data/places/p3.json', place('p3', imgwiki='Third Article')); self.pl = P.Places(self.d)
+        RT.w(self.d, 'data/places/p3.json', place('p3', imgwiki='Third Article')); RT.w(self.d, 'photos/places/places.json', {'p3': {'f': 'p3.jpg'}}); self.pl = P.Places(self.d)
         self.assertEqual(self.pl.admission(self.pl.places['p3']), [])
         r = self.pl.update('p3', {'ev': {}}); self.assertEqual((r['status'], r['reason']), ('refused', 'admission'))
+
+    def test_a_place_without_a_stored_picture_may_be_pilot_but_may_not_be_main(self):   # owner 11 Dec, #1524: the plain icon no longer counts for main
+        RT.w(self.d, 'data/places/p4.json', place('p4', imgwiki='Fourth Article', stage='pilot')); self.pl = P.Places(self.d)
+        self.assertEqual(self.pl.admission(self.pl.places['p4']), [])   # pilot: missing data is allowed
+        r = self.pl.update('p4', {'stage': None}); self.assertEqual((r['status'], r['reason']), ('refused', 'admission')); self.assertIn('no stored picture', ' '.join(r['errors']))
+        RT.w(self.d, 'photos/places/places.json', {'p4': {'f': 'p4.jpg'}}); self.pl = P.Places(self.d)
+        self.assertEqual(self.pl.update('p4', {'stage': None}, dry=True)['status'], 'updated')
 
     def test_a_short_place_may_be_pilot_but_may_not_become_main_and_moving_to_pilot_is_allowed(self):   # owner 8 Dec: missing data is allowed in pilot, required for main; bad data never
         pl = self.pl; ids = sorted(pl.places)
