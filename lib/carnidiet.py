@@ -20,12 +20,23 @@ def pairs(text):
     return out
 
 
+def _disk():
+    import tempfile
+    return os.environ.get('CARNIDIET_CACHE') or os.path.join(tempfile.gettempdir(), 'carnidiet-pairs.json')
+
+
 def load():
-    """The pairs of the whole file, fetched once; {} when the file cannot be read."""
+    """The pairs of the whole file, fetched once per run (kept in a temporary file, because the place builder runs in a new process for each place); {} when the file cannot be read."""
     if 'p' not in _cache:
+        import json
+        f = _disk()
         try:
-            import fetch
-            _cache['p'] = pairs(fetch.fetch_bytes(URL, timeout=300).decode('utf-8', errors='replace'))
+            if os.path.exists(f):
+                _cache['p'] = {c: set(v) for c, v in json.load(open(f)).items()}
+            else:
+                import fetch
+                _cache['p'] = pairs(fetch.fetch_bytes(URL, timeout=300).decode('utf-8', errors='replace'))
+                if _cache['p']: json.dump({c: sorted(v) for c, v in _cache['p'].items()}, open(f + '.tmp', 'w')); os.replace(f + '.tmp', f)
         except Exception as ex:
             print('carnidiet: not available (%s)' % ex, flush=True); _cache['p'] = {}
     return _cache['p']
