@@ -240,6 +240,16 @@ def wiki_evidence(place, species, getj=None):
     return out
 
 
+def evidence_only(place, rings, root, dry=False, evidence=None, km=6.0):
+    """`id:evidence` (#1456, owner 11 Dec): record a GBIF record for each species of the place that has no real evidence, and replace `search` (a claim with no record to check) by one; nothing else is written. A species GBIF has no record of keeps what it had and is listed in `no_record`."""
+    import place_inputs
+    pi = place_inputs.PlaceInputs(root); have = dict((pi.recs.get(place['id']) or {}).get('area') or {})   # a copy: add_area changes the record
+    real = {k: v for k, v in have.items() if v not in ('search', 'gbif')}
+    ge, none = (evidence or gbif_evidence)(place, rings, root, km=km, have=real)
+    if ge and not dry: pi.add_area(place['id'], ge); pi.commit()
+    return {'id': place['id'], 'status': 'recorded', 'recorded': len(ge), 'replaced': sum(1 for k in ge if have.get(k) in ('search', 'gbif')), 'no_record': none}
+
+
 def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, evidence=None, cd_pairs=None, budget=None, left=None):
     """One result per id from the place writer: the place with the sourced species and links it lacked, or why nothing was added. `build(cand, pid, full, work, outline)` is addplace.build_web unless a test passes another. `radii` maps a place id to a search radius in km, or to 'auto' (the radius of the circle with the place's area, `radius_from_area`; `area_of(place)` gives the km2, Wikidata by default), used only when the place has no outline (the circle is the fallback of rule 1; a place with an outline is searched by its outline)."""
     import sys, tempfile, shutil
@@ -262,6 +272,8 @@ def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, 
         want = (radii or {}).get(pid)
         if isinstance(want, tuple) and want[0] == 'wiki':   # `id:wiki=Latin name,Latin name`: what Wikipedia says about those species at this place, nothing is written
             out.append(dict(id=pid, status='checked', stage=p.get('stage', 'main'), wiki=wiki_evidence(p, want[1]))); continue
+        if want == 'evidence':   # `id:evidence`: only the area evidence is recorded (no species, no link, no stage change)
+            out.append(evidence_only(p, rings, root, dry, evidence)); continue
         if want == 'check':   # `id:check`: Rule 1 for what is stored, nothing is built or written
             rr = json.load(open(os.path.join(root, 'data', 'outlines', pid + '.json'))).get('r') if os.path.exists(os.path.join(root, 'data', 'outlines', pid + '.json')) else None
             if not rr: out.append({'id': pid, 'status': 'refused', 'reason': 'no outline to check against'}); continue
@@ -296,6 +308,9 @@ def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, 
             out.append(dict({'id': pid, 'status': 'unchanged', 'reason': 'no new species with a sourced link'}, **({'missing': miss} if miss else {}))); continue
         changes = promote(w, p, {'nodes': nodes, 'raw': raw, 'ev': ev})
         r = w.update(pid, changes, dry=dry, area='search')
+        if r['status'] == 'updated' and added and not dry:   # the species just added carry `search`: give them a GBIF record now (a species with none keeps `search` and is listed)
+            try: evs.setdefault(pid, {})['upgraded'] = evidence_only(dict(p, nodes=nodes), rings, root, dry, evidence)['recorded']
+            except Exception as ex: evs.setdefault(pid, {})['upgrade_error'] = str(ex)
         out.append({'id': pid, 'status': r['status'], 'added': added, **({'cd_links': len(cd_raw)} if cd_raw else {}), **({'promoted': True} if changes.get('stage') == 'main' else {}), 'reason': r.get('reason'), 'errors': r.get('errors'), **({'missing': miss} if miss else {})})
     for r in out:
         if r['id'] in infos: r['radius'] = infos[r['id']]
@@ -309,7 +324,7 @@ def main(argv=None):
     a = ap.parse_args(argv); ids = []; radii = {}
     for t in [i for i in a.ids.split('|') if i]:   # `id` or `id:km`
         i, _, km = t.partition(':'); ids.append(i)
-        if km in ('auto', 'check'): radii[i] = km; continue
+        if km in ('auto', 'check', 'evidence'): radii[i] = km; continue
         if km.startswith('wiki='): radii[i] = ('wiki', [x.strip() for x in km[5:].split(',') if x.strip()]); continue
         if km:
             try: radii[i] = float(km)
@@ -324,7 +339,7 @@ def main(argv=None):
     if left: print('stopped at the time budget; not run: %s' % '|'.join(left))
     print(runbudget.more_line(len(left)))
     if a.out: json.dump(res, open(a.out, 'w'), ensure_ascii=False)
-    return 0 if any(r['status'] in ('updated', 'unchanged', 'checked') for r in res) or a.dry else 1
+    return 0 if any(r['status'] in ('updated', 'unchanged', 'checked', 'recorded') for r in res) or a.dry else 1
 
 
 if __name__ == '__main__':
