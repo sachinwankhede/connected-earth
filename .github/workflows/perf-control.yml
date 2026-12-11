@@ -1,0 +1,19 @@
+name: perf-control
+# Weekly control for perf-ab (#1015, owner 11 Dec: "do 6 and 7"). Starts perf-ab with main as both sides (9 runs, place opens timed), so the run summary of perf-ab shows how many flags the noise alone gives. 10 such samples on 11 Dec gave 0 false first-view flags and 0 false timing flags; a flag in a later control run means the thresholds need a look. It builds and measures nothing itself and writes nothing: its only permission beyond reading is to start the perf-ab run.
+on:
+  schedule:
+    - cron: '17 3 * * 0'   # Sundays, 03:17 UTC
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: write   # to start perf-ab
+concurrency: perf-control
+jobs:
+  control:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Start perf-ab, main against main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run perf-ab.yml --repo "$GITHUB_REPOSITORY" --ref main -f ref_b=main -f ref_a=main -f runs=9 -f nav=1
