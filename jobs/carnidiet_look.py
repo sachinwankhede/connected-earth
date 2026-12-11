@@ -13,7 +13,17 @@ def latin_set(root):
     return {(r.get('latin') or '').strip().lower() for r in species.table(root).values() if r.get('latin')}
 
 
-def summarise(text, ours):
+def sid_map(root):
+    import species
+    return {(r.get('latin') or '').strip().lower(): r['sid'] for r in species.table(root).values() if r.get('latin')}
+
+
+def have_pairs(root):
+    import diets
+    return set(diets.table(root))   # {(prey sid, consumer sid)}
+
+
+def summarise(text, ours, sid_of=None, have=None):
     """The numbers the owner needs to decide whether a writer is worth building. A column counts as naming a prey species when its name has 'prey' and 'species' (or 'taxon') in it."""
     rows = list(csv.DictReader(io.StringIO(text)))
     cols = list(rows[0].keys()) if rows else []
@@ -24,7 +34,15 @@ def summarise(text, ours):
     named = [r for r in rows if any(norm(r.get(c)) not in ('', 'na') and ' ' in norm(r.get(c)) for c in prey_cols)]   # a binomial, not a genus or an NA
     consumers = {norm(r.get(c)) for r in rows for c in cons_cols if norm(r.get(c))}
     preys = {norm(r.get(c)) for r in named for c in prey_cols if norm(r.get(c))}
-    return {'records': len(rows), 'columns': cols, 'prey_columns': prey_cols, 'consumer_columns': cons_cols, 'records_naming_prey': len(named),
+    pairs = set()
+    if sid_of:
+        for r in named:
+            for c in cons_cols:
+                for q in prey_cols:
+                    a, b = sid_of.get(norm(r.get(c))), sid_of.get(norm(r.get(q)))
+                    if a and b and a != b: pairs.add((b, a))
+    extra = {'pairs_both_ours': len(pairs), 'pairs_new': len(pairs - (have or set()))} if sid_of else {}
+    return {**extra, 'records': len(rows), 'columns': cols, 'prey_columns': prey_cols, 'consumer_columns': cons_cols, 'records_naming_prey': len(named),
             'consumers': len(consumers), 'consumers_in_ours': len(consumers & ours), 'prey_species': len(preys), 'prey_in_ours': len(preys & ours),
             'sample': rows[:3]}
 
@@ -35,8 +53,8 @@ def main(argv=None):
     else:
         import fetch
         text = fetch.fetch_bytes(URL, timeout=180).decode('utf-8', errors='replace')
-    s = summarise(text, latin_set(ROOT))
-    for k in ('records', 'records_naming_prey', 'consumers', 'consumers_in_ours', 'prey_species', 'prey_in_ours'): print('%-22s %s' % (k, s[k]))
+    sm = sid_map(ROOT); s = summarise(text, set(sm), sm, have_pairs(ROOT))
+    for k in ('records', 'records_naming_prey', 'consumers', 'consumers_in_ours', 'prey_species', 'prey_in_ours', 'pairs_both_ours', 'pairs_new'): print('%-22s %s' % (k, s[k]))
     print('columns:', ', '.join(s['columns'])); print('prey columns:', s['prey_columns']); print('consumer columns:', s['consumer_columns'])
     for r in s['sample']: print('sample:', dict(list(r.items())[:12]))
     return 0

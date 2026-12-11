@@ -15,5 +15,12 @@ class Look(unittest.TestCase):
         s = C.summarise('scientificNameCarni,Share_small_mammals\nCanis lupus,0.4\n', {'canis lupus'})
         self.assertEqual((s['records_naming_prey'], s['prey_species']), (0, 0))
 
+    def test_it_counts_pairs_where_both_species_are_ours_and_not_yet_held(self):
+        sid = {'canis lupus': 'canis-lupus', 'cervus elaphus': 'cervus-elaphus', 'lepus europaeus': 'lepus-europaeus'}
+        s = C.summarise(CSV, set(sid), sid, {('cervus-elaphus', 'canis-lupus')})
+        self.assertEqual((s['pairs_both_ours'], s['pairs_new']), (1, 0))
+        s = C.summarise(CSV, set(sid), sid, set())
+        self.assertEqual((s['pairs_both_ours'], s['pairs_new']), (1, 1))
+
 
 if __name__ == '__main__': unittest.main()
