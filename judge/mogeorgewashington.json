@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in an appropriate tone for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "George Washington Carver National Monument is located in Newton County, Missouri, United States. Founded on July 14, 1943, by Franklin Delano Roosevelt, the 240-acre park preserves the boyhood home of George Washington Carver. His boyhood home consists of rolling hills, woodlands, and prairies.",
+ "matters": "The site is dedicated to George Washington Carver and includes his preserved childhood home, the 1881 Moses Carver house, and the Carver cemetery. It was the first national monument dedicated to an African American and first to a non-president.",
+ "id": "mogeorgewashington",
+ "name": "George Washington Carver National Monument",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2161,
+  "candidatesTokenCount": 38,
+  "totalTokenCount": 2199,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2161
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T13:24:24+00:00"
+}

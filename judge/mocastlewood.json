@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately summarize the location, size, and recreational offerings of the park based on the provided source material.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Castlewood State Park is a public recreation area and Missouri state park occupying 1,818 acres that straddles the Meramec River in St. Louis County, Missouri. Established in 1974, the park offers fishing, boating, and more than 26 miles of trails for hiking, mountain biking, and equestrian use.",
+ "matters": "The park acreage on the south side of the river is accessed from Lone Elk County Park and includes the World Bird Sanctuary.",
+ "id": "mocastlewood",
+ "name": "Castlewood State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2699,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2745,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2699
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T13:19:47+00:00"
+}

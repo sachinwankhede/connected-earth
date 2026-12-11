@@ -1,0 +1,21 @@
+{
+ "story": "Pawtuckaway State Park is a 5,500-acre preserve in New Hampshire, United States, named for Pawtuckaway Lake and the Pawtuckaway Mountains. It features ancient volcanic ring dikes dating from 130 to 110 million years ago and extends from the west shore of the lake to the west side of the mountains.",
+ "matters": "The park lies within the Northeastern coastal forests ecoregion. Its level is managed for recreational and environmental uses.",
+ "id": "nhpawtuckaway",
+ "name": "Pawtuckaway State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3200,
+  "candidatesTokenCount": 110,
+  "totalTokenCount": 3310,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3200
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T13:03:18+00:00"
+}

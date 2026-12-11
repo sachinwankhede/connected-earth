@@ -1,0 +1,21 @@
+{
+ "story": "Sunapee State Park is located in New Hampshire, USA. It is home to species such as the eastern white pine, Canadian Bunchberry, Hobblebush, American beech, Striped maple, and Red maple.",
+ "matters": "The park hosts recorded occurrences of wildlife including the Black-capped Chickadee, Song Sparrow, Mallard, Wood Duck, American Crow, Blue Jay, Gray fox, and Red fox.",
+ "id": "nhsunapee",
+ "name": "Sunapee State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1862,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 1959,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1862
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T13:05:13+00:00"
+}

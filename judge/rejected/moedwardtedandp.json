@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the park is a forest."
+ ],
+ "reason": "The source text identifies the park as a confluence point and lists it as a state park, but does not define it as a forest.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Edward \"ted\" and Pat Jones-confluence Point State Park is a forest located in Missouri, USA.",
+ "matters": "The park is in Missouri, USA, where state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.",
+ "id": "moedwardtedandp",
+ "name": "Edward \"ted\" and Pat Jones-confluence Point State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1790,
+  "candidatesTokenCount": 66,
+  "totalTokenCount": 1856,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1790
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T13:21:20+00:00",
+ "rejected": "The text claims the park is a forest."
+}

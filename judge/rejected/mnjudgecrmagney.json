@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the Brule River disappears into a pothole, but the source text clarifies that this is a popular misunderstanding and the water actually rejoins the river downstream."
+ ],
+ "reason": "The story presents a debunked geological mystery as a factual description of the waterfall's behavior, which is misleading.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Judge C. R. Magney State Park is a state park in the U.S. state of Minnesota, on Lake Superior's North Shore. It is best known for the Devil's Kettle, an unusual waterfall and rock formation in which half of the Brule River disappears into a pothole.",
+ "matters": "The park supports a wide variety of flora and fauna, including large mammals like white-tailed deer, moose, black bears, red foxes, and timber wolves in its remote northern section.",
+ "id": "mnjudgecrmagney",
+ "name": "Judge C. R. Magney State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3207,
+  "candidatesTokenCount": 88,
+  "totalTokenCount": 3295,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3207
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T13:15:27+00:00",
+ "rejected": "The text claims the Brule River disappears into a pothole, but the source text clarifies that this is a popular misunderstanding and the water actually rejoins the river downstream."
+}

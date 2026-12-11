@@ -1,0 +1,21 @@
+{
+ "story": "Buck Mountain is located in New Jersey, USA. It is home to species such as the Northern Cardinal, Tufted Titmouse, Baltimore Oriole, Groundhog, and Yellow ratsnake.",
+ "matters": "The area supports various interacting species, including the Yellow ratsnake which preys on the Northern Cardinal.",
+ "id": "njbuckmountain",
+ "name": "Buck Mountain",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2453,
+  "candidatesTokenCount": 68,
+  "totalTokenCount": 2521,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2453
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T13:07:33+00:00"
+}

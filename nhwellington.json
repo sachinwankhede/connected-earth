@@ -1,0 +1,21 @@
+{
+ "story": "Wellington State Park is a public recreation area located on the southwest shore of Newfound Lake in New Hampshire, USA. Elizabeth R. Wellington turned over the land to the state in 1931.",
+ "matters": "The park features the largest freshwater swimming beach in the New Hampshire state park system and offers activities like hiking.",
+ "id": "nhwellington",
+ "name": "Wellington State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1670,
+  "candidatesTokenCount": 73,
+  "totalTokenCount": 1743,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1670
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T13:05:50+00:00"
+}

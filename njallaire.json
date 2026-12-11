@@ -1,0 +1,21 @@
+{
+ "story": "Allaire State Park is located in Monmouth County, New Jersey, United States, and is part of the New Jersey Coastal Heritage Trail Route. The park is known for its restored 19th century ironworks, Allaire Village, on the park premises, and also hosts the Pine Creek Railroad. The Manasquan River flows eastward through the park.",
+ "matters": "The park is located in the coastal plain geographic region of New Jersey and is an example of podzolic soils, which are high in iron particle content and are fairly acidic.",
+ "id": "njallaire",
+ "name": "Allaire State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3262,
+  "candidatesTokenCount": 116,
+  "totalTokenCount": 3378,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3262
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T13:06:25+00:00"
+}

@@ -78,15 +78,15 @@
 
 **Why it matters** (20 words): The mountain is home to the Pack Monadnock Raptor Observatory, which draws regional birdwatchers who observe the autumn hawk migration.
 
-## Ozark Forest and Streams (`ozarks`)
+## Northwood Meadows State Park (`nhnorthwoodmeadows`)
 
-**Story** (54 words): The Ozark National Scenic Riverways covers 80,000 acres in the Ozarks of southern Missouri in the U.S. Created by an Act of Congress in 1964 and formally dedicated in 1971, the park protects the Current and Jacks Fork rivers. It is home to many caves, resident feral horses, and abundant animal and plant species.
+**Story** (33 words): Northwood Meadows State Park covers 674.5 acres in the town of Northwood, New Hampshire. The state purchased the land in 1990. The wooded park features a vast wetlands area containing Burtt Wildlife Pond.
 
-**Why it matters** (34 words): The park protects the Current and Jacks Fork rivers and contains the United States' largest concentration of first magnitude springs in dolomite rock. It provides a protected habitat for abundant animal and plant species.
+**Why it matters** (26 words): The park abuts the Forest Peters Wildlife Management Area. It includes a pond created by a dammed brook where animals like the North American beaver live.
 
-## Missouri Tallgrass Prairie (`prairie`)
+## Pawtuckaway State Park (`nhpawtuckaway`)
 
-**Story** (25 words): Missouri Tallgrass Prairie is located in Missouri, USA, at coordinates 37.5, -94.6. This grassland supports species such as bluestem, bison, deer, and the greater prairie-chicken.
+**Story** (50 words): Pawtuckaway State Park is a 5,500-acre preserve in New Hampshire, United States, named for Pawtuckaway Lake and the Pawtuckaway Mountains. It features ancient volcanic ring dikes dating from 130 to 110 million years ago and extends from the west shore of the lake to the west side of the mountains.
 
-**Why it matters** (25 words): The tallgrass prairie ecosystem is home to diverse species like milkweed, voles, and badgers. Very little of the original tallgrass prairie remains across North America.
+**Why it matters** (18 words): The park lies within the Northeastern coastal forests ecoregion. Its level is managed for recreational and environmental uses.
 

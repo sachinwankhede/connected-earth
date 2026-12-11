@@ -1,0 +1,21 @@
+{
+ "story": "Northwood Meadows State Park covers 674.5 acres in the town of Northwood, New Hampshire. The state purchased the land in 1990. The wooded park features a vast wetlands area containing Burtt Wildlife Pond.",
+ "matters": "The park abuts the Forest Peters Wildlife Management Area. It includes a pond created by a dammed brook where animals like the North American beaver live.",
+ "id": "nhnorthwoodmeadows",
+ "name": "Northwood Meadows State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2175,
+  "candidatesTokenCount": 89,
+  "totalTokenCount": 2264,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2175
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T13:03:02+00:00"
+}

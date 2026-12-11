@@ -1,0 +1,21 @@
+{
+ "story": "Liberty State Park is a 1,212 acres state park in the U.S. state of New Jersey, located on Upper New York Bay in Jersey City opposite Liberty Island and Ellis Island. The park opened in 1976 and is the largest urban park in the state.",
+ "matters": "Communipaw Cove is part of the state nature preserve in the park and is one of the few remaining tidal salt marshes along the Hudson River estuary.",
+ "id": "njliberty",
+ "name": "Liberty State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3736,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 3842,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3736
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T13:11:49+00:00"
+}

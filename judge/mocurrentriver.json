@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Current River State Park is a public recreation area occupying 839 acres along the Current River in Shannon County, Missouri. The park consists of land and buildings originally developed as the Alton Club in the 1930s and 1940s.",
+ "matters": "Rustic buildings associated with the Alton Club were added to the National Register of Historic Places in 2005.",
+ "id": "mocurrentriver",
+ "name": "Current River State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1491,
+  "candidatesTokenCount": 38,
+  "totalTokenCount": 1529,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1491
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T13:21:04+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Cheesequake State Park is a 1,610-acre state park located in Old Bridge, Middlesex County, New Jersey, in the United States. Opened in June 1940, the park features lowlands of freshwater and saltwater marsh, a tidal estuary, hills of Northeastern hardwood forest, open fields, a white cedar swamp, and an isolated section of the New Jersey Pine Barrens.",
+ "matters": "The park is part of the New Jersey Coastal Heritage Trail Route. It includes a small parcel of Atlantic coastal pine barrens consisting of pine forest in sandy soil.",
+ "id": "njcheesequake",
+ "name": "Cheesequake State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2236,
+  "candidatesTokenCount": 126,
+  "totalTokenCount": 2362,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2236
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T13:07:49+00:00"
+}

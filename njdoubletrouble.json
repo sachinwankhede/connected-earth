@@ -1,0 +1,21 @@
+{
+ "story": "Double Trouble State Park is located in Berkeley and Lacey Townships in Ocean County, in the U.S. state of New Jersey. The park was once a company town that grew around a cranberry farm and packing plant. It features fourteen restored historic structures and a wilderness area.",
+ "matters": "The park's wilderness is part of the Pine Barrens ecosystem. Cedar Creek runs through the area, providing the water needed for cranberry culture and serving as a source of water for wildlife.",
+ "id": "njdoubletrouble",
+ "name": "Double Trouble State Park, New Jersey",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2858,
+  "candidatesTokenCount": 103,
+  "totalTokenCount": 2961,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2858
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T13:09:25+00:00"
+}

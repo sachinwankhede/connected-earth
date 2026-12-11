@@ -1,0 +1,21 @@
+{
+ "story": "High Point State Park sits in the Skylands Region of northwestern New Jersey, United States, covering 15,413 acres. The highest point in the state of New Jersey sits in the northern reaches of the park at elevation 1,803 feet. Dedicated as a park in 1923, the land was donated by Colonel Anthony R. and Susie Dryden Kuser.",
+ "matters": "The Appalachian Trail follows a rocky ridge through the park to the south and drops off the ridge through hemlock gorges to the north. Visitors can use trails for hiking and cross-country skiing and areas for camping and fishing.",
+ "id": "njhighpoint",
+ "name": "High Point State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2417,
+  "candidatesTokenCount": 135,
+  "totalTokenCount": 2552,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2417
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T13:10:28+00:00"
+}

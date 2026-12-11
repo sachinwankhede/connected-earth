@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-361 passed, 77 flagged. Read only these; the judge flags or passes and never edits.
+383 passed, 80 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -771,4 +771,34 @@ Judge: The story incorrectly defines the geographic scope of the floodplain base
 Story: The Mississippi River Floodplain is located in the St. Louis region, across Missouri and Illinois. It features lakes and wetlands along the river corridor. Wildlife found here include the canvasback duck, white-tailed deer, and muskrat.
 
 Why: The area is an important element of the Mississippi Flyway, which is a bird migration route used by about 40% of all North American migrating waterfowl and shorebirds.
+
+## Judge C. R. Magney State Park (`mnjudgecrmagney`)
+
+Problems: The text claims the Brule River disappears into a pothole, but the source text clarifies that this is a popular misunderstanding and the water actually rejoins the river downstream.
+
+Judge: The story presents a debunked geological mystery as a factual description of the waterfall's behavior, which is misleading. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Judge C. R. Magney State Park is a state park in the U.S. state of Minnesota, on Lake Superior's North Shore. It is best known for the Devil's Kettle, an unusual waterfall and rock formation in which half of the Brule River disappears into a pothole.
+
+Why: The park supports a wide variety of flora and fauna, including large mammals like white-tailed deer, moose, black bears, red foxes, and timber wolves in its remote northern section.
+
+## Scenic State Park (`mnscenic`)
+
+Problems: The WHY IT MATTERS text omits the virgin pine forests' context and lists lakes not mentioned in the STORY.
+
+Judge: The WHY IT MATTERS text is inconsistent with the STORY and fails to explain why the park matters, instead providing a redundant list of geographical features. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Scenic State Park is a Minnesota state park near Bigfork in Itasca County. Established in 1921, it encompasses 3,936 acres of virgin pine forests that surround Sandwick Lake and Coon Lake. The Ojibwe tribe had previously used the area for hunting.
+
+Why: The park includes virgin pine forests that surround Sandwick Lake and Coon Lake, and also encompasses portions of Lake of the Isles, Tell Lake, Cedar Lake, and Pine Lake.
+
+## Edward "ted" and Pat Jones-confluence Point State Park (`moedwardtedandp`)
+
+Problems: The text claims the park is a forest.
+
+Judge: The source text identifies the park as a confluence point and lists it as a state park, but does not define it as a forest. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Edward "ted" and Pat Jones-confluence Point State Park is a forest located in Missouri, USA.
+
+Why: The park is in Missouri, USA, where state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
 

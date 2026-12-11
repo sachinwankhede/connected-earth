@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Cuivre River State Park covers more than 6,400 acres northeast of the city of Troy in the Lincoln Hills region of northeastern Missouri, United States. Its rugged landscapes range from native grasslands and savannas to limestone bluffs overlooking forested hills. The park began as a federal recreation demonstration area in the 1930s.",
+ "matters": "It encompasses the Lincoln Hills Natural Area and two designated wild areas named Big Sugar Creek and Northwoods. The park offers an extensive system of hiking trails plus swimming and camping facilities.",
+ "id": "mocuivreriver",
+ "name": "Cuivre River State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2215,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2261,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2215
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T13:20:45+00:00"
+}

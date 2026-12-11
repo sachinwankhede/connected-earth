@@ -1,0 +1,21 @@
+{
+ "story": "Kittatinny Valley State Park is located in New Jersey, USA, and features glacial lakes, limestone outcroppings, former railroads, and a small airport. Lake Aeroflex and Gardner's Pond form part of the headwaters of the Pequest River. The park is home to wildlife such as whitetail deer, wild turkeys, songbirds, beavers, muskrats, and squirrels.",
+ "matters": "The park includes Lake Aeroflex and Gardner's Pond, which form part of the headwaters of the Pequest River. The Sussex Branch Trail also crosses through Allamuchy Mountain State Park.",
+ "id": "njkittatinnyvalley",
+ "name": "Kittatinny Valley State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3501,
+  "candidatesTokenCount": 140,
+  "totalTokenCount": 3641,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3501
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T13:11:30+00:00"
+}

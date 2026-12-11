@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text regarding the park's location, features, and the spring's flow rate and connection to the fish hatchery.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Bennett Spring State Park is a public recreation area in Missouri, USA, located in Bennett Springs. Centered on a spring that flows into the Niangua River, the park offers trout fishing for rainbow and brown trout, camping, hiking trails, and canoeing.",
+ "matters": "The park is centered on a natural spring that averages 100 million gallons of daily flow and supplies water to a fish hatchery.",
+ "id": "mobennettspring",
+ "name": "Bennett Spring State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2096,
+  "candidatesTokenCount": 59,
+  "totalTokenCount": 2155,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2096
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T13:18:41+00:00"
+}

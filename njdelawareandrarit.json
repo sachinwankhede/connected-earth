@@ -1,0 +1,21 @@
+{
+ "story": "Delaware and Raritan Canal State Park is a New Jersey state park along the Delaware and Raritan Canal. In 1974, most of the canal system was declared a New Jersey state park. It features a graded natural-surface trail along the side of the canal.",
+ "matters": "It is a greenway through one of the most heavily populated parts of the world, connecting with the trails in Pennsylvania's Delaware Canal State Park by way of five bridges that cross the Delaware River.",
+ "id": "njdelawareandrarit",
+ "name": "Delaware and Raritan Canal State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2181,
+  "candidatesTokenCount": 113,
+  "totalTokenCount": 2294,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2181
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T13:08:38+00:00"
+}

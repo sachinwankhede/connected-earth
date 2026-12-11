@@ -1,0 +1,21 @@
+{
+ "story": "Pisgah State Park is a public recreation area located in New Hampshire, USA. It is the largest state park in New Hampshire, covering 13,300 acres with seven ponds, four highland ridges, and numerous wetlands. The park contains a complete watershed north of the Ashuelot River and an old-growth forest.",
+ "matters": "The park contains a complete watershed north of the Ashuelot River and a parcel of old-growth forest.",
+ "id": "nhpisgah",
+ "name": "Pisgah State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2079,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 2185,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2079
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T13:04:36+00:00"
+}

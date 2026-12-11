@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lake Bronson State Park is a state park located in the northwestern corner of Minnesota. The park features a reservoir created in 1937 and represents a transition between prairie and forest.",
+ "matters": "The park supports a variety of wildlife within its transition area between prairie and forest.",
+ "id": "mnlakebronson",
+ "name": "Lake Bronson State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2047,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2093,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2047
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T13:15:43+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Hacklebarney State Park is located in the U.S. state of New Jersey. The park has 978 acres and features the Black River running through the middle of it. Wildlife living within the park includes the black bear, fox, woodchuck, deer, and squirrels.",
+ "matters": "The park shelters many endangered plants including the American ginseng, leatherwood, and Virginia pennywort. Other parks in the Black River region include the Black River Wildlife Management Area and the Black River County Park.",
+ "id": "njhacklebarney",
+ "name": "Hacklebarney State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3401,
+  "candidatesTokenCount": 109,
+  "totalTokenCount": 3510,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3401
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T13:10:11+00:00"
+}

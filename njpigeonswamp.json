@@ -1,0 +1,21 @@
+{
+ "story": "Pigeon Swamp State Park is a 1,078-acre New Jersey state park in South Brunswick. It is an undeveloped park featuring open ponds, uplands hardwood forests, and an inner coastal plain lowland deciduous hardwood forest. At one time, it was a major nesting site for passenger pigeons.",
+ "matters": "The park was declared a National Natural Landmark in December 1976. It is located in the Lawrence Brook watershed.",
+ "id": "njpigeonswamp",
+ "name": "Pigeon Swamp State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2381,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 2478,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2381
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T13:15:26+00:00"
+}

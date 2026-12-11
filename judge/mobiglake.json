@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Big Lake State Park is located in northwest Missouri, United States. Established in 1932, the 407-acre state park sits at the northern end of Big Lake, which is the state's largest oxbow lake.",
+ "matters": "The public recreation area provides space for activities such as boating, camping, picnicking, fishing, and swimming.",
+ "id": "mobiglake",
+ "name": "Big Lake State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1687,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 1733,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1687
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T13:18:58+00:00"
+}

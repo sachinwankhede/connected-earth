@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts are accurate based on the source material and written in a neutral, appropriate tone for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Dr. Edmund A. Babler Memorial State Park is located in Missouri, USA. In the U.S. state of Missouri, state parks are administered by the Division of State Parks of the Missouri Department of Natural Resources.",
+ "matters": "As of 2026, the division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.",
+ "id": "mobabler",
+ "name": "Dr. Edmund A. Babler Memorial State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2675,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2720,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2675
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T13:18:25+00:00"
+}

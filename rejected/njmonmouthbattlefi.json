@@ -1,0 +1,22 @@
+{
+ "story": "Monmouth Battlefield State Park is an 1,818-acre New Jersey state park located on the border of Manalapan and Freehold Township in Monmouth County, United States. It preserves the ground where the Battle of Monmouth was fought during the American Revolutionary War on June 28, 1778. The park features a rural eighteenth-century landscape with farmland, orchards, hedgerows, woods and wetlands.",
+ "matters": "The park preserves a historic site designated as a National Historic Landmark in 1961 and added to the National Register of Historic Places in 1966 for its significance in military history. Surviving colonial-era structures include the Sutfin Farmhouse, the Rhea-Applegate House, and the Craig House.",
+ "id": "njmonmouthbattlefi",
+ "name": "Monmouth Battlefield State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3491,
+  "candidatesTokenCount": 169,
+  "totalTokenCount": 3660,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3491
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T13:14:54+00:00",
+ "rejected": "matters has 45 words (limit 40)"
+}

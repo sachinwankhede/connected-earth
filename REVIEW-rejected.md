@@ -330,6 +330,18 @@ Story: Fort Robinson State Park is located in the Pine Ridge region of northwest
 
 Why: The park preserves historic military sites and buildings while serving as a home to various local plant and animal species such as the pronghorn, little brown bat, and bull pine.
 
+## Monadnock State Park (`nhmonadnock`) - matters has 68 characters (the place check needs 80 to 520)
+
+Story: Monadnock State Park in Jaffrey, New Hampshire, United States, is a 1,017-acre state park located on and around 3,165-foot Mount Monadnock. In 1987, Mount Monadnock was designated a National Natural Landmark.
+
+Why: The park is surrounded by thousands of acres of protected highlands.
+
+## Monmouth Battlefield State Park (`njmonmouthbattlefi`) - matters has 45 words (limit 40)
+
+Story: Monmouth Battlefield State Park is an 1,818-acre New Jersey state park located on the border of Manalapan and Freehold Township in Monmouth County, United States. It preserves the ground where the Battle of Monmouth was fought during the American Revolutionary War on June 28, 1778. The park features a rural eighteenth-century landscape with farmland, orchards, hedgerows, woods and wetlands.
+
+Why: The park preserves a historic site designated as a National Historic Landmark in 1961 and added to the National Register of Historic Places in 1966 for its significance in military history. Surviving colonial-era structures include the Sutfin Farmhouse, the Rhea-Applegate House, and the Craig House.
+
 ## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`) - story has 70 words (limit 60)
 
 Story: Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in southernmost Haida Gwaii, 130 kilometres off the mainland of British Columbia, Canada. It protects an archipelago of 138 islands, with close to 90% of the land being forested. The area ranges from deep fjords to rugged mountains and is cooperatively managed by the Council of the Haida Nation and the Government of Canada.
