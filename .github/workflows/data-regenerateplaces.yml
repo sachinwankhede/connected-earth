@@ -4,7 +4,7 @@ name: data-regenerateplaces
 on:
   workflow_dispatch:
     inputs:
-      ids: { description: "Place ids separated by | (at most 25), for example madagascar|labigcypress", required: true }
+      ids: { description: "Place ids separated by | (as many as fit in 50 minutes; the run lists the ones it did not reach), for example madagascar|labigcypress", required: true }
       dry: { description: "yes = only report, write nothing and open no pull request", default: "yes" }
 permissions:
   contents: write
@@ -14,7 +14,7 @@ concurrency: data-places
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60   # safety net; the job stops itself at --minutes 50 (#1443)
     env:
       DRY: ${{ github.event.inputs.dry }}
       IDS: ${{ github.event.inputs.ids }}
@@ -25,7 +25,7 @@ jobs:
       - name: Run
         run: |
           set +e
-          ARGS=(--ids "$IDS")
+          ARGS=(--ids "$IDS" --minutes 50)
           [ "$DRY" = "no" ] || ARGS+=(--dry)
 
           python3 jobs/regenerate.py "${ARGS[@]}" --out result.json | tee run.log
