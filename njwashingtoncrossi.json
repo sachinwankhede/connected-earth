@@ -1,0 +1,21 @@
+{
+ "story": "Washington Crossing State Park covers 3,575 acres in New Jersey, USA. Its natural area consists of 140 acres of mixed hardwood forests and fields that offer locations for hiking, picnics, nature walks and cross-country skiing.",
+ "matters": "The park area, together with Washington Crossing Historic Park on the Pennsylvania side, comprise the Washington's Crossing National Historic Landmark.",
+ "id": "njwashingtoncrossi",
+ "name": "Washington Crossing State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2889,
+  "candidatesTokenCount": 85,
+  "totalTokenCount": 2974,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2889
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T21:29:52+00:00"
+}

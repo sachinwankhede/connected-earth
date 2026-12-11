@@ -342,6 +342,18 @@ Story: Monmouth Battlefield State Park is an 1,818-acre New Jersey state park lo
 
 Why: The park preserves a historic site designated as a National Historic Landmark in 1961 and added to the National Register of Historic Places in 1966 for its significance in military history. Surviving colonial-era structures include the Sutfin Farmhouse, the Rhea-Applegate House, and the Craig House.
 
+## Troy Meadows State Park (`njtroymeadows`) - matters has 71 characters (the place check needs 80 to 520)
+
+Story: Troy Meadows State Park is located in New Jersey, USA. It is a place where black bear, red fox, raccoon, and eastern chipmunks live.
+
+Why: The park supports various species including the black bear and red fox.
+
+## Hyde Memorial State Park (`nmhydememorial`) - matters has 72 characters (the place check needs 80 to 520)
+
+Story: Hyde Memorial State Park is a state park of New Mexico, United States, located 8 miles northeast of Santa Fe in the Sangre de Cristo Mountains. Summertime activities include hiking and camping, and the park is popular for tubing on the snow-covered hillsides in the winter.
+
+Why: The park was listed on the National Register of Historic Places in 2021.
+
 ## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`) - story has 70 words (limit 60)
 
 Story: Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in southernmost Haida Gwaii, 130 kilometres off the mainland of British Columbia, Canada. It protects an archipelago of 138 islands, with close to 90% of the land being forested. The area ranges from deep fjords to rugged mountains and is cooperatively managed by the Council of the Haida Nation and the Government of Canada.

@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-383 passed, 80 flagged. Read only these; the judge flags or passes and never edits.
+406 passed, 82 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -801,4 +801,24 @@ Judge: The source text identifies the park as a confluence point and lists it as
 Story: Edward "ted" and Pat Jones-confluence Point State Park is a forest located in Missouri, USA.
 
 Why: The park is in Missouri, USA, where state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+
+## Lake Wappappello State Park (`molakewappappello`)
+
+Problems: near-duplicate of the draft for molewisandclark
+
+Judge: The texts accurately reflect the information provided in the source text regarding the location and administration of the park. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Lake Wappappello State Park is located in Missouri, USA. It is part of the state parks and state historic sites in Missouri.
+
+Why: In the U.S. state of Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+
+## Lewis and Clark State Park (`molewisandclark`)
+
+Problems: near-duplicate of the draft for molakewappappello
+
+Judge: The texts accurately reflect the location and administrative context provided in the source material. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Lewis and Clark State Park is a forest located in Missouri, USA.
+
+Why: In the U.S. state of Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
 

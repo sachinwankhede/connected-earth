@@ -1,92 +1,92 @@
 # REVIEW-41.md
 
-## Cape Lookout National Seashore (`uscapelookoutnationalsea`)
+## Caballo Lake State Park (`nmcaballolake`)
 
-**Story** (37 words): Cape Lookout National Seashore preserves a 56-mile long section of the Southern Outer Banks of North Carolina, United States. Three undeveloped barrier islands make up the seashore, which includes Shackleford's wild horses and the Cape Lookout Lighthouse.
+**Story** (35 words): Caballo Lake State Park is a state park of New Mexico, United States, located on the Rio Grande. Caballo Lake was created in the 1930s when the Caballo Dam was built across the Rio Grande.
 
-**Why it matters** (28 words): The seashore was designated the Carolinian-South Atlantic Biosphere Reserve on June 16, 1986. It is authorized as a national seashore and named a North Carolina Natural Heritage Area.
+**Why it matters** (15 words): The primary attraction of the lake is fishing, with bass and walleye fishing most popular.
 
-## Cedar Breaks National Monument (`uscedarbreaksnationalmon`)
+## Cimarron Canyon State Park (`nmcimarroncanyon`)
 
-**Story** (48 words): Cedar Breaks National Monument is a natural amphitheater located in Utah, USA, near Cedar City. Established in 1933, the monument stretches across 3 miles with a depth of over 2,000 feet. It features high-altitude forests, subalpine meadows, and bristlecone pines that can be more than 1600 years old.
+**Story** (53 words): Cimarron Canyon State Park is a state park in New Mexico, United States, located 3 miles east of Eagle Nest in the Colin Neblett Wildlife Area. The park extends for 8 miles along the Cimarron Canyon between Tolby Creek and Ute Park, where the Palisades Sill forms spectacular cliffs above the Cimarron River.
 
-**Why it matters** (32 words): The monument area forms the headwaters of Mammoth Creek, a tributary of the Sevier River. It covers the west side of the Markagunt Plateau, sharing geological connections with nearby Zion National Park.
+**Why it matters** (19 words): The park is popular for trout fishing in the Cimarron River and its tributaries Clear Creek and Tolby Creek.
 
-## Chattahoochee River National Recreation Area (`uschattahoocheerivernati`)
+## City of Rocks State Park (`nmcityofrocks`)
 
-**Story** (47 words): Chattahoochee River National Recreation Area preserves a series of sites between Atlanta and Lake Sidney Lanier along the Chattahoochee River in Georgia, U.S. Established on August 15, 1978, by President Jimmy Carter, the 48-mile stretch of the river affords public recreation opportunities and access to historic sites.
+**Story** (46 words): City of Rocks State Park is a state park in New Mexico, consisting of large sculptured rock formations in the shape of pinnacles or boulders rising as high as 40 feet. The bedrock forming the park was created 34.9 million years ago by a volcanic eruption.
 
-**Why it matters** (26 words): The Chattahoochee River is one of Georgia's premier trout streams and was designated as the Chattahoochee River Water Trail to increase access to water-based outdoor recreation.
+**Why it matters** (30 words): The park itself is situated within the Chihuahuan Desert, whose land boasts diverse vegetation including over 10 species of cacti, and it is home to a wide range of wildlife.
 
-## Chickasaw National Recreation Area (`uschickasawnationalrecre`)
+## Conchas Lake State Park (`nmconchaslake`)
 
-**Story** (40 words): Chickasaw National Recreation Area is located in south-central Oklahoma in the foothills of the Arbuckle Mountains near Sulphur in Murray County. It covers 9,888.83 acres, with water covering 2,409 acres. The park preserves partially forested hills, springs, streams, and lakes.
+**Story** (32 words): Conchas Lake State Park is located in northeastern New Mexico. Adjacent to a 25-mile long reservoir on the Canadian River, the state park is divided into two separate areas, north and south.
 
-**Why it matters** (22 words): The park preserves natural fresh and mineral springs that were originally protected to prevent developers from turning them into a private resort.
+**Why it matters** (17 words): The area provides a habitat for various animals such as mule deer, Canada geese, and red-tailed hawks.
 
-## Chiricahua National Monument (`uschiricahuanationalmonu`)
+## Eagle Nest Lake State Park (`nmeaglenestlake`)
 
-**Story** (44 words): Chiricahua National Park is located in the Chiricahua Mountains of southeastern Arizona. Originally established as Chiricahua National Monument on April 18, 1924, it preserves extensive hoodoos, balancing rocks, and the Faraway Ranch. Just over 85% of the park is protected as the Chiricahua Wilderness.
+**Story** (37 words): Eagle Nest Lake State Park is a state park in New Mexico, United States, established on July 3, 2004. Its main attraction is a 2,400-acre lake situated in a glacial valley on the slopes of Wheeler Peak.
 
-**Why it matters** (36 words): The park preserves the remains of an immense volcanic eruption that shook the region about 27 million years ago. It protects towering rock spires and balanced rocks while featuring ecosystems of meadows, forests, and rock formations.
+**Why it matters** (31 words): The surrounding mountains are rich in wildlife such as elk, deer, turkeys and bears. The lake is home to several species of fish including rainbow trout, brown trout, and kokanee salmon.
 
-## Colorado National Monument (`uscoloradonationalmonume`)
+## Elephant Butte Lake State Park (`nmelephantbuttelak`)
 
-**Story** (31 words): Colorado National Monument is a National Park Service unit near Grand Junction, Colorado, covering 20,500 acres. Sheer-walled canyons cut deep into sandstone and granite-gneiss-schist rock formations in this high desert area.
+**Story** (52 words): Elephant Butte Lake State Park is a state park of New Mexico, United States, located along the shore of Elephant Butte Reservoir in Sierra County. The park is the largest state park in New Mexico and surrounds the state's largest reservoir. A stegomastodon fossil was discovered at the park in June 2014.
 
-**Why it matters** (24 words): The park sits on a large area of high desert in Western Colorado and hosts a wide range of wildlife, including desert bighorn sheep.
+**Why it matters** (26 words): The 36,000-acre reservoir was created in 1916 across the Rio Grande and the dam serves as a way to ease flooding, control irrigation and provide electricity.
 
-## Craters of the Moon National Monument (`uscratersofthemoonnation`)
+## Leasburg Dam State Park (`nmleasburgdam`)
 
-**Story** (41 words): Craters of the Moon National Monument and Preserve is located in central Idaho in the USA. It features three major lava fields and about 400 square miles of sagebrush steppe grasslands. The area includes volcanic cones, lava tubes, and basaltic lava.
+**Story** (51 words): Leasburg Dam State Park is a state park of New Mexico, United States, located on the Rio Grande north of Las Cruces. The dam was completed in 1908 to divert water into canals for nearby farms in the Mesilla Valley. It provides opportunities for camping, hiking, picnicking, swimming, and wildlife viewing.
 
-**Why it matters** (32 words): The monument is part of the Snake River Plain volcanic province and the Lava Beds of Idaho. It belongs to a landscape where older lava fields support drought-resistant plants such as sagebrush.
+**Why it matters** (25 words): Early settlers used the area as a passage to El Camino Real and the Jornada del Muerto. Nearby is the historic Fort Selden State Monument.
 
-## Cumberland Island National Seashore (`uscumberlandislandnation`)
+## Living Desert State Park (`nmlivingdesert`)
 
-**Story** (36 words): Cumberland Island National Seashore preserves most of Cumberland Island in Camden County, Georgia, the largest of Georgia's Golden Isles. The seashore features beaches and dunes, marshes, and freshwater lakes. It includes the 9,886-acre Cumberland Island Wilderness.
+**Story** (25 words): Living Desert State Park is located in New Mexico, USA. It is home to various species such as the vine-cactus, cowtongue cactus, and white-tailed deer.
 
-**Why it matters** (29 words): The park contains at least 23 distinct ecological communities, making it the largest and most biodiverse of Georgia's barrier islands with a dense diversity of coastal flora and fauna.
+**Why it matters** (18 words): The park shelters diverse species including the turkey vulture and bobcat, forming a local ecosystem within New Mexico.
 
-## Delaware Water Gap National Recreation Area (`usdelawarewatergapnation`)
+## Navajo Lake State Park (`nmnavajolake`)
 
-**Story** (49 words): The Delaware Water Gap National Recreation Area is a 70,000-acre national recreation area administered by the National Park Service in northwest New Jersey and northeast Pennsylvania. It features the Delaware Water Gap, a mountain pass where the river cuts between Blue Mountain and Kittatinny Mountain, and includes numerous waterfalls.
+**Story** (45 words): Navajo Lake State Park is located in northwestern New Mexico, USA, in San Juan County and Rio Arriba County. The park includes portions of a 15,600-acre reservoir that is over 25 miles long and was formed by the completion of the Navajo Dam in 1962.
 
-**Why it matters** (26 words): The park includes Worthington State Forest and a section of the long-distance Appalachian Trail, and preserves historical sites from early Dutch settlement and the Minisink region.
+**Why it matters** (29 words): The park is part of the Colorado River Storage Project, which manages the upper reaches of the San Juan River and stores and releases water used locally for irrigation.
 
-## Devils Tower National Monument (`usdevilstowernationalmon`)
+## Percha Dam State Park (`nmperchadam`)
 
-**Story** (43 words): Devils Tower National Monument is located in northeastern Wyoming, USA, and covers an area of 1,347 acres. Established in 1906, it was the first United States national monument. The massive igneous rock formation rises above the Belle Fourche River in the Black Hills.
+**Story** (44 words): Percha Dam State Park is a state park of New Mexico, United States, encompassing 80 acres on the Rio Grande south of Truth or Consequences. The dam raises the elevation of the Rio Grande slightly to allow irrigation of the chile pepper crop downstream.
 
-**Why it matters** (28 words): The monument protects a unique geological feature surrounded by sedimentary rocks and forests that serve as a habitat for various plants and animals like mule deer and pronghorn.
+**Why it matters** (19 words): The park is popular for fishing, rafting, kayaking, and bird watching, especially during the spring and autumn migration seasons.
 
-## Dinosaur National Monument (`usdinosaurnationalmonume`)
+## Santa Rosa Lake State Park (`nmsantarosalake`)
 
-**Story** (42 words): Dinosaur National Monument covers 210,844 acres in Colorado and Utah, encompassing the river canyons of the Green and Yampa. It was proclaimed a national monument in 1915 to protect its famous Dinosaur Quarry and contains over 800 paleontological sites with dinosaur fossils.
+**Story** (32 words): Santa Rosa Lake State Park opened in 1981 in Guadalupe County, New Mexico. It features the large 3,800-acre Santa Rosa Reservoir. Juniper and pinyon are the dominant trees species in the park.
 
-**Why it matters** (27 words): The park preserves a wealth of natural history, including rock layers from the Jurassic Period containing ancient animal remains and sites used by the prehistoric Fremont culture.
+**Why it matters** (21 words): The park features the large Santa Rosa Reservoir that is home to various fish species including largemouth bass, catfish and walleye.
 
-## Effigy Mounds National Monument (`useffigymoundsnationalmo`)
+## Sugarite Canyon State Park (`nmsugaritecanyon`)
 
-**Story** (32 words): Effigy Mounds National Monument covers 2,526 acres in northeastern Iowa. It preserves more than 200 prehistoric mounds built by pre-Columbian Mound Builder cultures. Some of these effigy mounds are shaped like animals.
+**Story** (60 words): Sugarite Canyon State Park is a state park of New Mexico, United States, covering 3,600 acres at the border of the Rocky Mountains and the Great Plains. Established in 1985, it features a historic early-20th century coal-mining camp, steep-sided mesas, and two artificial lakes. Wildlife species living in the park include mule deer, black bear, mountain lion, turkeys, and elk.
 
-**Why it matters** (28 words): The monument is located in the Driftless Area, a region that escaped glaciation during the last ice age. It is adjacent to several wildlife refuges and state forests.
+**Why it matters** (35 words): Adjoining Sugarite Canyon State Park on the north in Colorado are two State Wildlife Areas, Lake Dorothey and James M. John, which provide protected habitats for wildlife and offer opportunities for hunting and butterfly counts.
 
-## El Malpais National Monument (`uselmalpaisnationalmonum`)
+## Villanueva State Park (`nmvillanueva`)
 
-**Story** (42 words): El Malpais National Monument is located in western New Mexico, in the Southwestern United States. It became a National Monument in 1987. The park features an extremely barren and dramatic volcanic field with lava flows, cinder cones, lava tubes, and ice caves.
+**Story** (51 words): Villanueva State Park is a state park of New Mexico, United States, located on the banks of the Pecos River. Established in 1967, the park features red and yellow sandstone cliffs, cottonwood trees, and other native plants. The park sits in the shift from The Rocky Mountains and The Great Plains.
 
-**Why it matters** (36 words): The lava flows and associated lava-tubes provide a unique and critical roosting habitat for bats. These underground structures offer stable temperatures, protection, and proximity to limited water resources, making them essential hibernacula for diverse bat species.
+**Why it matters** (27 words): The park offers hiking trails with historical markers and camping and picnicking sites. Visitors on the lookout trails of Villanueva State Park can view the Pecos River.
 
-## Florissant Fossil Beds National Monument (`usflorissantfossilbedsna`)
+## Big Bend of the Colorado State Recreation Area (`nvbigbendofthecolo`)
 
-**Story** (42 words): Florissant Fossil Beds National Monument is located in Colorado, USA. Established in 1969, the monument preserves a 34 million year old Eocene lake environment. It features an estimated 30 preserved redwood stumps that are among the largest petrified stumps in the world.
+**Story** (58 words): Big Bend of the Colorado State Recreation Area is a 2,100-acre public recreation area located in Laughlin, an unincorporated township in Clark County, Nevada. Established in 1991, the park sits on the west bank of the Colorado River and features two miles of shoreline and riparian areas, with the majority of its land consisting of canyons and washes.
 
-**Why it matters** (24 words): The site matters because it protects paper shales holding exceptionally preserved insect and plant fossils, offering a detailed record of ancient geology and history.
+**Why it matters** (25 words): The public recreation area provides habitat along the Lower Colorado River Valley, supporting two miles of shoreline and riparian areas alongside its canyons and washes.
 
-## Fort Pulaski National Monument (`usfortpulaskinationalmon`)
+## Ozark Forest and Streams (`ozarks`)
 
-**Story** (43 words): Fort Pulaski National Monument is located on Cockspur Island between Savannah and Tybee Island, Georgia. President Calvin Coolidge declared Fort Pulaski a National Monument on October 15, 1924, and the site includes most of Cockspur Island and all of the adjacent McQueens Island.
+**Story** (54 words): The Ozark National Scenic Riverways covers 80,000 acres in the Ozarks of southern Missouri in the U.S. Created by an Act of Congress in 1964 and formally dedicated in 1971, the park protects the Current and Jacks Fork rivers. It is home to many caves, resident feral horses, and abundant animal and plant species.
 
-**Why it matters** (31 words): The national monument preserves Fort Pulaski, where the Union Army successfully tested rifled cannons in 1862, rendering brick fortifications obsolete. It was also made a final destination on the Underground Railroad.
+**Why it matters** (34 words): The park protects the Current and Jacks Fork rivers and contains the United States' largest concentration of first magnitude springs in dolomite rock. It provides a protected habitat for abundant animal and plant species.
 

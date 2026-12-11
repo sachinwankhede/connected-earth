@@ -1,0 +1,21 @@
+{
+ "story": "Navajo Lake State Park is located in northwestern New Mexico, USA, in San Juan County and Rio Arriba County. The park includes portions of a 15,600-acre reservoir that is over 25 miles long and was formed by the completion of the Navajo Dam in 1962.",
+ "matters": "The park is part of the Colorado River Storage Project, which manages the upper reaches of the San Juan River and stores and releases water used locally for irrigation.",
+ "id": "nmnavajolake",
+ "name": "Navajo Lake State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2169,
+  "candidatesTokenCount": 112,
+  "totalTokenCount": 2281,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2169
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T21:33:19+00:00"
+}

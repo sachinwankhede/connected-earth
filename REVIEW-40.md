@@ -36,57 +36,57 @@
 
 **Why it matters** (19 words): The park was declared a National Natural Landmark in December 1976. It is located in the Lawrence Brook watershed.
 
-## Ozark Forest and Streams (`ozarks`)
+## Rancocas State Park (`njrancocas`)
 
-**Story** (54 words): The Ozark National Scenic Riverways covers 80,000 acres in the Ozarks of southern Missouri in the U.S. Created by an Act of Congress in 1964 and formally dedicated in 1971, the park protects the Current and Jacks Fork rivers. It is home to many caves, resident feral horses, and abundant animal and plant species.
+**Story** (38 words): Rancocas State Park covers 1,252 acres in Burlington County, New Jersey, United States. Established in 1965, it is located near the confluence of the South and North branches of the Rancocas Creek and an extensive freshwater tidal marsh.
 
-**Why it matters** (34 words): The park protects the Current and Jacks Fork rivers and contains the United States' largest concentration of first magnitude springs in dolomite rock. It provides a protected habitat for abundant animal and plant species.
+**Why it matters** (16 words): The protected area is overseen and operated by the New Jersey Division of Parks and Forestry.
 
-## Missouri Tallgrass Prairie (`prairie`)
+## Ringwood State Park (`njringwood`)
 
-**Story** (25 words): Missouri Tallgrass Prairie is located in Missouri, USA, at coordinates 37.5, -94.6. This grassland supports species such as bluestem, bison, deer, and the greater prairie-chicken.
+**Story** (46 words): Ringwood State Park is a 4,444 acres state park in Passaic County in northeastern New Jersey, USA. Located in the heart of the Ramapo Mountains in Ringwood, it contains the historic Ringwood Manor, the Shepherd Lake Recreation Area, and the New Jersey Botanical Garden at Skylands.
 
-**Why it matters** (25 words): The tallgrass prairie ecosystem is home to diverse species like milkweed, voles, and badgers. Very little of the original tallgrass prairie remains across North America.
+**Why it matters** (20 words): Its forests are part of the Northeastern coastal forests ecoregion and provide habitats for various trees, evergreens, shrubs, and wildlife.
 
-## Urban St. Louis (`stlurban`)
+## Six Mile Run Reservoir Site (`njsixmilerunreserv`)
 
-**Story** (58 words): Urban St. Louis is located in Missouri, USA, with coordinates 38.63, -90.25. It is home to Forest Park, a public park in western St. Louis covering 1,326 acres that opened in 1876. The park features meadows, trees, ponds, lakes, and freshwater streams, and has restored prairie and wetlands areas that attract a greater variety of birds and wildlife.
+**Story** (41 words): The Six Mile Run Reservoir Site is located in Franklin Township, Somerset County, New Jersey, United States, and is part of the Delaware and Raritan Canal State Park. It covers 3,037 acres and is adjacent to the Delaware and Raritan Canal.
 
-**Why it matters** (32 words): The park's restored natural habitats reduce flooding and attract an increased variety of birds and wildlife. These habitats provide homes for many species, including urban coyotes, peregrine falcons, Cooper's hawks, and raccoons.
+**Why it matters** (25 words): Because part of the land was taken out of cultivation, old field succession has yielded trees and foliage that are unique among state park lands.
 
-## Agate Fossil Beds National Monument (`usagatefossilbedsnationa`)
+## Swartswood State Park (`njswartswood`)
 
-**Story** (35 words): Agate Fossil Beds National Monument is a U.S. National Monument near Harrison, Nebraska, featuring a valley of the Niobrara River. Authorized on June 5, 1965, and established on June 14, 1997, it preserves grass-covered plains.
+**Story** (42 words): Swartswood State Park is a protected area located in Sussex County, New Jersey, in the United States. Established in 1915, it is the first state park established by the state of New Jersey. Its main feature is Swartswood Lake, a glacial lake.
 
-**Why it matters** (20 words): The site is best known for a large number of well-preserved Miocene fossils found on Carnegie Hill and University Hill.
+**Why it matters** (35 words): The park and its bodies of water are located within the watershed of the Paulins Kill, a tributary of the Delaware River. Recent purchases have connected the park with the Trout Brook Wildlife Management Area.
 
-## Assateague Island National Seashore (`usassateagueislandnation`)
+## Voorhees State Park (`njvoorhees`)
 
-**Story** (48 words): Assateague Island National Seashore is located on the East Coast along the Atlantic Ocean in Maryland and Virginia. It encompasses a 37-mile-long barrier island and 41,346 acres of land and water. The island is shaped by stormy seas and gentle winds along the coast of the Delmarva Peninsula.
+**Story** (43 words): Voorhees State Park is located in Lebanon Township in the U.S. state of New Jersey and covers 1,400 acres. It began in 1929 when a former governor donated his farm, and it later served as a Civilian Conservation Corps camp in the 1930s.
 
-**Why it matters** (37 words): Assateague Island is the largest natural barrier island ecosystem in the Middle Atlantic states region that remains predominantly unaffected by human development. The park aims to preserve and protect unique coastal resources and the natural ecosystem conditions.
+**Why it matters** (24 words): The state park offers views of Spruce Run Reservoir and Round Valley Reservoir and features the Paul Robinson Observatory, which provides public sky-watch programs.
 
-## Bandelier National Monument (`usbandeliernationalmonum`)
+## Washington Crossing State Park (`njwashingtoncrossi`)
 
-**Story** (34 words): Bandelier National Monument covers 33,677 acres in New Mexico, USA, near Los Alamos. The monument preserves the homes and territory of the Ancestral Puebloans and features deep canyons, mesas, and over 70% wilderness area.
+**Story** (35 words): Washington Crossing State Park covers 3,575 acres in New Jersey, USA. Its natural area consists of 140 acres of mixed hardwood forests and fields that offer locations for hiking, picnics, nature walks and cross-country skiing.
 
-**Why it matters** (22 words): The monument protects a diverse and scenic landscape with a wide range of life zones and wildlife habitats, including the Jemez Mountains.
+**Why it matters** (20 words): The park area, together with Washington Crossing Historic Park on the Pennsylvania side, comprise the Washington's Crossing National Historic Landmark.
 
-## Bighorn Canyon National Recreation Area (`usbighorncanyonnationalr`)
+## Wawayanda State Park (`njwawayanda`)
 
-**Story** (42 words): Bighorn Canyon National Recreation Area spans 120,296.22 acres, straddling the border between Wyoming and Montana. Established on October 15, 1966, the area features Bighorn Lake, which extends 71 miles through Wyoming and Montana, with 55 miles lying within the national recreation area.
+**Story** (36 words): Wawayanda State Park is a 34,350-acre state park located in northern New Jersey. It features 60 miles of hiking trails, including a 20 miles stretch of the Appalachian Trail, and includes Wawayanda Mountain and Wawayanda Lake.
 
-**Why it matters** (31 words): Nearly one-quarter of the Pryor Mountains Wild Horse Range lies within the Bighorn Canyon National Recreation Area. About one third of the park unit is located on the Crow Indian Reservation.
+**Why it matters** (25 words): The park is part of the Northeastern coastal forests ecoregion and is home to the red-shouldered hawk, the barred owl and the great blue heron.
 
-## Canaveral National Seashore (`uscanaveralnationalseash`)
+## Bottomless Lakes State Park (`nmbottomlesslakes`)
 
-**Story** (41 words): Canaveral National Seashore is located on a barrier island between New Smyrna Beach and Titusville, Florida, in Volusia and Brevard Counties. Created on January 3, 1975, the park occupies 57,662 acres and features 24 miles of beaches, dunes, and mangrove wetlands.
+**Story** (41 words): Bottomless Lakes State Park is a state park in New Mexico, established in 1933 as the first state park in New Mexico. It takes its name from nine small, deep lakes located along the eastern escarpment of the Pecos River valley.
 
-**Why it matters** (29 words): The park is home to more than 1,000 plant species and 310 bird species. It also represents the longest expanse of undeveloped land along the East Coast of Florida.
+**Why it matters** (24 words): Four endangered species can be found in the park, including the Pecos pupfish, the Rainwater killifish, the cricket frog, and the Eastern Barking Frog.
 
-## Cape Hatteras National Seashore (`uscapehatterasnationalse`)
+## Brantley Lake State Park (`nmbrantleylake`)
 
-**Story** (42 words): Cape Hatteras National Seashore is the first national seashore, stretching over 70 miles of barrier islands from Bodie Island to Ocracoke Island in North Carolina. Congress authorized the park on August 17, 1937, and it was officially established on January 12, 1953.
+**Story** (41 words): Brantley Lake State Park is a state park of New Mexico, United States, located north of Carlsbad. The park takes its name from Brantley Lake, a man-made reservoir created when Brantley Dam was built across the Pecos River in the 1980s.
 
-**Why it matters** (28 words): The islands provide a variety of habitats and serve as a valuable wintering area for migrating waterfowl. The beaches also provide nesting grounds for shorebirds and sea turtles.
+**Why it matters** (29 words): The lake is the southernmost lake in New Mexico and has a surface area that varies due to the inconsistent flow of the Pecos River and the arid climate.
 

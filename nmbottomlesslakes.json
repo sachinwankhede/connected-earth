@@ -1,0 +1,21 @@
+{
+ "story": "Bottomless Lakes State Park is a state park in New Mexico, established in 1933 as the first state park in New Mexico. It takes its name from nine small, deep lakes located along the eastern escarpment of the Pecos River valley.",
+ "matters": "Four endangered species can be found in the park, including the Pecos pupfish, the Rainwater killifish, the cricket frog, and the Eastern Barking Frog.",
+ "id": "nmbottomlesslakes",
+ "name": "Bottomless Lakes State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2697,
+  "candidatesTokenCount": 98,
+  "totalTokenCount": 2795,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2697
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T21:30:24+00:00"
+}

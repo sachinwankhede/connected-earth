@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the Wikipedia source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Harry S Truman State Park occupies 1,440 acres on a peninsula on Truman Lake in Missouri, USA. The park is a public recreation area near Warsaw.",
+ "matters": "Truman Lake is an impoundment of the Osage River.",
+ "id": "moharrystruman",
+ "name": "Harry S Truman State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1510,
+  "candidatesTokenCount": 39,
+  "totalTokenCount": 1549,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1510
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T21:35:45+00:00"
+}

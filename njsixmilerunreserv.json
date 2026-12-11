@@ -1,0 +1,21 @@
+{
+ "story": "The Six Mile Run Reservoir Site is located in Franklin Township, Somerset County, New Jersey, United States, and is part of the Delaware and Raritan Canal State Park. It covers 3,037 acres and is adjacent to the Delaware and Raritan Canal.",
+ "matters": "Because part of the land was taken out of cultivation, old field succession has yielded trees and foliage that are unique among state park lands.",
+ "id": "njsixmilerunreserv",
+ "name": "Six Mile Run Reservoir Site",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2298,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 2395,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2298
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T21:28:49+00:00"
+}

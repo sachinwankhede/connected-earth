@@ -1,0 +1,21 @@
+{
+ "story": "Santa Rosa Lake State Park opened in 1981 in Guadalupe County, New Mexico. It features the large 3,800-acre Santa Rosa Reservoir. Juniper and pinyon are the dominant trees species in the park.",
+ "matters": "The park features the large Santa Rosa Reservoir that is home to various fish species including largemouth bass, catfish and walleye.",
+ "id": "nmsantarosalake",
+ "name": "Santa Rosa Lake State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1958,
+  "candidatesTokenCount": 85,
+  "totalTokenCount": 2043,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1958
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T21:33:51+00:00"
+}

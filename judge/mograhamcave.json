@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Graham Cave State Park is a public recreation area consisting of 386 acres located in the U.S. state of Missouri in Montgomery County. The park includes the 82-acre Graham Cave Glades Natural Area which protects sandstone and dolomite glades. Its namesake cave has an entrance 120 feet wide and 60 feet high.",
+ "matters": "The park protects an historically important Pre-Columbian archaeological site dating back to as early as 10,000 years ago. It was the first archaeological site in the United States to be designated a National Historical Landmark.",
+ "id": "mograhamcave",
+ "name": "Graham Cave State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3258,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3303,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3258
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T21:34:40+00:00"
+}

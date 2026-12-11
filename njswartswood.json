@@ -1,0 +1,21 @@
+{
+ "story": "Swartswood State Park is a protected area located in Sussex County, New Jersey, in the United States. Established in 1915, it is the first state park established by the state of New Jersey. Its main feature is Swartswood Lake, a glacial lake.",
+ "matters": "The park and its bodies of water are located within the watershed of the Paulins Kill, a tributary of the Delaware River. Recent purchases have connected the park with the Trout Brook Wildlife Management Area.",
+ "id": "njswartswood",
+ "name": "Swartswood State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3895,
+  "candidatesTokenCount": 112,
+  "totalTokenCount": 4007,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3895
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T21:29:05+00:00"
+}

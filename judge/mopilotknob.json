@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the refuge's location, history, and purpose for the Indiana bat.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Pilot Knob National Wildlife Refuge covers the 90-acre summit of Pilot Knob in Missouri, USA. The mountain features a large deposit of iron ore in its upper regions. The summit is home for nearly one-third of the world population of Indiana bats.",
+ "matters": "The refuge matters because the bats hibernate in the abandoned mine workings left from 19th-century mining. The land is closed to the public to protect the habitat for the endangered Indiana bat.",
+ "id": "mopilotknob",
+ "name": "Pilot Knob National Wildlife Refuge",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3843,
+  "candidatesTokenCount": 51,
+  "totalTokenCount": 3894,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3843
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T21:39:31+00:00"
+}

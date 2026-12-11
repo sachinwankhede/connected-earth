@@ -1,0 +1,21 @@
+{
+ "story": "Living Desert State Park is located in New Mexico, USA. It is home to various species such as the vine-cactus, cowtongue cactus, and white-tailed deer.",
+ "matters": "The park shelters diverse species including the turkey vulture and bobcat, forming a local ecosystem within New Mexico.",
+ "id": "nmlivingdesert",
+ "name": "Living Desert State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2720,
+  "candidatesTokenCount": 67,
+  "totalTokenCount": 2787,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2720
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T21:33:03+00:00"
+}

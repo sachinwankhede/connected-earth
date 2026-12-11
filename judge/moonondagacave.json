@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Onondaga Cave State Park is a Missouri state park located on the Meramec River approximately 5 miles southeast of the village of Leasburg. The park was established in 1982. Park activities include cave tours, camping, fishing, hiking, picnicking, and swimming.",
+ "matters": "The park features a cave system whose name was chosen in 1904 and named for an Iroquois tribe, with the translation of Onondaga meaning People of the Mountain.",
+ "id": "moonondagacave",
+ "name": "Onondaga Cave State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4215,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 4260,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4215
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T21:38:43+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Sugarite Canyon State Park is a state park of New Mexico, United States, covering 3,600 acres at the border of the Rocky Mountains and the Great Plains. Established in 1985, it features a historic early-20th century coal-mining camp, steep-sided mesas, and two artificial lakes. Wildlife species living in the park include mule deer, black bear, mountain lion, turkeys, and elk.",
+ "matters": "Adjoining Sugarite Canyon State Park on the north in Colorado are two State Wildlife Areas, Lake Dorothey and James M. John, which provide protected habitats for wildlife and offer opportunities for hunting and butterfly counts.",
+ "id": "nmsugaritecanyon",
+ "name": "Sugarite Canyon State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3183,
+  "candidatesTokenCount": 142,
+  "totalTokenCount": 3325,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3183
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T21:34:07+00:00"
+}

@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-785 accepted by the checks, 66 rejected. Nothing here is in a place file yet. Read one page at a time:
+808 accepted by the checks, 68 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to Frank Jackson State Park
 - [REVIEW-02.md](REVIEW-02.md): Gulf State Park to Crater of Diamonds State Park
@@ -41,18 +41,19 @@
 - [REVIEW-37.md](REVIEW-37.md): William B. Umstead State Park to Platte River State Park
 - [REVIEW-38.md](REVIEW-38.md): Ponca State Park to Pawtuckaway State Park
 - [REVIEW-39.md](REVIEW-39.md): Pillsbury State Park to High Point State Park
-- [REVIEW-40.md](REVIEW-40.md): Island Beach State Park to Cape Hatteras National Seashore
-- [REVIEW-41.md](REVIEW-41.md): Cape Lookout National Seashore to Fort Pulaski National Monument
-- [REVIEW-42.md](REVIEW-42.md): Fredericksburg and Spot. National Military Park to Pictured Rocks National Lakeshore
-- [REVIEW-43.md](REVIEW-43.md): Point Reyes National Seashore to Iguazú National Park
-- [REVIEW-44.md](REVIEW-44.md): Swiss Alps Jungfrau-Aletsch to Sian Ka'an Biosphere Reserve
-- [REVIEW-45.md](REVIEW-45.md): Central Sikhote-Alin to Band-e Amir National Park
-- [REVIEW-46.md](REVIEW-46.md): Karavasta Lagoon (Divjaka-Karavasta National Park) to Troodos Mountains
-- [REVIEW-47.md](REVIEW-47.md): Sumava National Park to Vikos-Aoös National Park
-- [REVIEW-48.md](REVIEW-48.md): Northeast Greenland National Park to Kerguelen Islands (French Southern Lands reserve)
-- [REVIEW-49.md](REVIEW-49.md): Sharr Mountains National Park to Indio Maiz Biological Reserve
-- [REVIEW-50.md](REVIEW-50.md): Cross River National Park to Triglav National Park
-- [REVIEW-51.md](REVIEW-51.md): Marovo Lagoon to Cairngorms National Park
-- [REVIEW-52.md](REVIEW-52.md): Cabo Polonio National Park to Allegheny National Forest
-- [REVIEW-53.md](REVIEW-53.md): Narragansett Bay and Block Island to South Luangwa National Park
-- [REVIEW-rejected.md](REVIEW-rejected.md): 66 drafts the checks refused
+- [REVIEW-40.md](REVIEW-40.md): Island Beach State Park to Brantley Lake State Park
+- [REVIEW-41.md](REVIEW-41.md): Caballo Lake State Park to Ozark Forest and Streams
+- [REVIEW-42.md](REVIEW-42.md): Missouri Tallgrass Prairie to Craters of the Moon National Monument
+- [REVIEW-43.md](REVIEW-43.md): Cumberland Island National Seashore to Katahdin Woods and Waters National Monument
+- [REVIEW-44.md](REVIEW-44.md): Lake Meredith National Recreation Area to Tule Springs Fossil Beds National Monument
+- [REVIEW-45.md](REVIEW-45.md): Whiskeytown-Shasta-Trinity National Recreation Area to Nahanni National Park Reserve
+- [REVIEW-46.md](REVIEW-46.md): Fernando de Noronha Archipelago to Península Valdés
+- [REVIEW-47.md](REVIEW-47.md): Vatnajökull National Park to Pendjari National Park
+- [REVIEW-48.md](REVIEW-48.md): Sutjeska National Park to Soomaa National Park
+- [REVIEW-49.md](REVIEW-49.md): Hlane Royal National Park to Hyrcanian Forests
+- [REVIEW-50.md](REVIEW-50.md): Ahwar of Southern Iraq (Mesopotamian Marshes) to Sehlabathebe National Park
+- [REVIEW-51.md](REVIEW-51.md): Sapo National Park to El Yunque National Forest
+- [REVIEW-52.md](REVIEW-52.md): Al Reem Biosphere Reserve to Yushan National Park
+- [REVIEW-53.md](REVIEW-53.md): Tajik National Park (Mountains of the Pamirs) to Loess Hills
+- [REVIEW-54.md](REVIEW-54.md): Konza Prairie and the Flint Hills to South Luangwa National Park
+- [REVIEW-rejected.md](REVIEW-rejected.md): 68 drafts the checks refused

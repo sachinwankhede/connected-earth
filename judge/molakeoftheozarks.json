@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the park's location, administration, and the total number of sites in the Missouri state park system.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lake of The Ozarks State Park is a forest located in Missouri, USA. It is part of the system administered by the Division of State Parks of the Missouri Department of Natural Resources.",
+ "matters": "The park belongs to the state parks system of Missouri, which includes a total of 93 parks and historic sites.",
+ "id": "molakeoftheozarks",
+ "name": "Lake of The Ozarks State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1831,
+  "candidatesTokenCount": 49,
+  "totalTokenCount": 1880,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1831
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T21:36:48+00:00"
+}

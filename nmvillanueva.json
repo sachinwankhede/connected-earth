@@ -1,0 +1,21 @@
+{
+ "story": "Villanueva State Park is a state park of New Mexico, United States, located on the banks of the Pecos River. Established in 1967, the park features red and yellow sandstone cliffs, cottonwood trees, and other native plants. The park sits in the shift from The Rocky Mountains and The Great Plains.",
+ "matters": "The park offers hiking trails with historical markers and camping and picnicking sites. Visitors on the lookout trails of Villanueva State Park can view the Pecos River.",
+ "id": "nmvillanueva",
+ "name": "Villanueva State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2336,
+  "candidatesTokenCount": 115,
+  "totalTokenCount": 2451,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2336
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T21:34:23+00:00"
+}

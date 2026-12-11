@@ -1,0 +1,21 @@
+{
+ "story": "Ringwood State Park is a 4,444 acres state park in Passaic County in northeastern New Jersey, USA. Located in the heart of the Ramapo Mountains in Ringwood, it contains the historic Ringwood Manor, the Shepherd Lake Recreation Area, and the New Jersey Botanical Garden at Skylands.",
+ "matters": "Its forests are part of the Northeastern coastal forests ecoregion and provide habitats for various trees, evergreens, shrubs, and wildlife.",
+ "id": "njringwood",
+ "name": "Ringwood State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3112,
+  "candidatesTokenCount": 107,
+  "totalTokenCount": 3219,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3112
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T21:28:33+00:00"
+}

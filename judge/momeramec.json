@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Meramec State Park is a public recreation area located near Sullivan, Missouri, along the Meramec River. Acquired by the state in 1927, the park features diverse ecosystems such as hardwood forests and glades, alongside over 40 caves.",
+ "matters": "The park borders the Meramec Conservation Area. It was once threatened by a dam project that would have permanently flooded much of the area and imperiled many species, including the endangered Indiana bat.",
+ "id": "momeramec",
+ "name": "Meramec State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2093,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2139,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2093
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T21:37:56+00:00"
+}

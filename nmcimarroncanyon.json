@@ -1,0 +1,21 @@
+{
+ "story": "Cimarron Canyon State Park is a state park in New Mexico, United States, located 3 miles east of Eagle Nest in the Colin Neblett Wildlife Area. The park extends for 8 miles along the Cimarron Canyon between Tolby Creek and Ute Park, where the Palisades Sill forms spectacular cliffs above the Cimarron River.",
+ "matters": "The park is popular for trout fishing in the Cimarron River and its tributaries Clear Creek and Tolby Creek.",
+ "id": "nmcimarroncanyon",
+ "name": "Cimarron Canyon State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2515,
+  "candidatesTokenCount": 109,
+  "totalTokenCount": 2624,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2515
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T21:31:12+00:00"
+}

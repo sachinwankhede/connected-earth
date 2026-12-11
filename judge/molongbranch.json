@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the park's size, location, history, and wildlife, and the language is appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Long Branch State Park occupies 1,828 acres adjacent to the Long Branch Reservoir in Macon County, Missouri. Created in 1983, the public recreation area consists of three units located some two miles west of Macon. The large public acreage surrounding the lake provides opportunities for viewing white-tailed deer, wild turkey, and migratory waterfowl.",
+ "matters": "The park provides opportunities for viewing white-tailed deer, wild turkey, and migratory waterfowl in the U.S. state of Missouri.",
+ "id": "molongbranch",
+ "name": "Long Branch State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2180,
+  "candidatesTokenCount": 49,
+  "totalTokenCount": 2229,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2180
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T21:37:40+00:00"
+}

@@ -1,0 +1,22 @@
+{
+ "story": "Troy Meadows State Park is located in New Jersey, USA. It is a place where black bear, red fox, raccoon, and eastern chipmunks live.",
+ "matters": "The park supports various species including the black bear and red fox.",
+ "id": "njtroymeadows",
+ "name": "Troy Meadows State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1719,
+  "candidatesTokenCount": 61,
+  "totalTokenCount": 1780,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1719
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T21:29:21+00:00",
+ "rejected": "matters has 71 characters (the place check needs 80 to 520)"
+}

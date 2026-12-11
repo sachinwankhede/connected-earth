@@ -1,0 +1,26 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the location and administrative context provided in the source material.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lewis and Clark State Park is a forest located in Missouri, USA.",
+ "matters": "In the U.S. state of Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.",
+ "id": "molewisandclark",
+ "name": "Lewis and Clark State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1652,
+  "candidatesTokenCount": 39,
+  "totalTokenCount": 1691,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1652
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T21:37:24+00:00",
+ "rejected": "near-duplicate of the draft for molakewappappello"
+}

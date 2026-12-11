@@ -1,0 +1,22 @@
+{
+ "story": "Hyde Memorial State Park is a state park of New Mexico, United States, located 8 miles northeast of Santa Fe in the Sangre de Cristo Mountains. Summertime activities include hiking and camping, and the park is popular for tubing on the snow-covered hillsides in the winter.",
+ "matters": "The park was listed on the National Register of Historic Places in 2021.",
+ "id": "nmhydememorial",
+ "name": "Hyde Memorial State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2313,
+  "candidatesTokenCount": 92,
+  "totalTokenCount": 2405,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2313
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T21:32:31+00:00",
+ "rejected": "matters has 72 characters (the place check needs 80 to 520)"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Johnson's Shut-Ins State Park covers 9,432 acres on the East Fork Black River in Reynolds County, Missouri. The state park features shut-ins where the river cascades over smooth-worn igneous rock, creating a natural water park.",
+ "matters": "The park is jointly administered with adjoining Taum Sauk Mountain State Park. Together, the two parks cover more than sixteen thousand acres in the St. Francois Mountains region of the Missouri Ozarks.",
+ "id": "mojohnsonsshutins",
+ "name": "Johnson's Shut-Ins State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3444,
+  "candidatesTokenCount": 38,
+  "totalTokenCount": 3482,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3444
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T21:36:17+00:00"
+}

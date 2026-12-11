@@ -1,0 +1,21 @@
+{
+ "story": "Eagle Nest Lake State Park is a state park in New Mexico, United States, established on July 3, 2004. Its main attraction is a 2,400-acre lake situated in a glacial valley on the slopes of Wheeler Peak.",
+ "matters": "The surrounding mountains are rich in wildlife such as elk, deer, turkeys and bears. The lake is home to several species of fish including rainbow trout, brown trout, and kokanee salmon.",
+ "id": "nmeaglenestlake",
+ "name": "Eagle Nest Lake State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2582,
+  "candidatesTokenCount": 102,
+  "totalTokenCount": 2684,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2582
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T21:32:00+00:00"
+}

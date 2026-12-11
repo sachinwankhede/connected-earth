@@ -1,0 +1,21 @@
+{
+ "story": "Conchas Lake State Park is located in northeastern New Mexico. Adjacent to a 25-mile long reservoir on the Canadian River, the state park is divided into two separate areas, north and south.",
+ "matters": "The area provides a habitat for various animals such as mule deer, Canada geese, and red-tailed hawks.",
+ "id": "nmconchaslake",
+ "name": "Conchas Lake State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2620,
+  "candidatesTokenCount": 73,
+  "totalTokenCount": 2693,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2620
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T21:31:44+00:00"
+}
