@@ -96,12 +96,14 @@ def build(d,wiki=None):
         for c in sel:
             if c['tl']<2: continue
             T=set(t.lower() for t in d['eats'].get(c['latin'],[]) or [])
-            if not T and not wiki: continue
+            CD=set(t.lower() for t in (d.get('eats_cd') or {}).get(c['latin'],[]) or [])   # CarniDIET 1.0 (code cd, #1439)
+            if not T and not CD and not wiki: continue
             for s in sel:
                 if s is c or s['tl']>=c['tl'] and not (c['tl']==4 and s['tl']==3 and False): continue
                 if not plausible(c,s): continue
                 lv=None
                 if s['latin'].lower() in T: lv='g'
+                elif s['latin'].lower() in CD: lv='cd'
                 elif s['g']=='Plants' and s['genus'] and s['genus'].lower() in T: lv='gg'
                 elif s['g']=='Plants' and s['family'] and s['family'].lower() in T: lv='gf'
                 if not lv and wiki:
@@ -121,7 +123,7 @@ def build(d,wiki=None):
     linked={a for a,b in E}|{b for a,b in E}
     sel=[c for c in sel if c['tl']==1 or c['latin'] in linked]
     E=mk_edges(sel)
-    rank={'g':0,'gg':1,'w':1,'gf':2}; byfood=collections.defaultdict(list)
+    rank={'g':0,'cd':1,'gg':1,'w':1,'gf':2}; byfood=collections.defaultdict(list)
     for (a,b),lv in E.items(): byfood[a].append((rank[lv],b))
     for a,L in byfood.items():
         if len(L)>8:
