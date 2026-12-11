@@ -29,5 +29,11 @@ class Links(unittest.TestCase):
     def test_no_carnidiet_data_changes_nothing(self):
         _, sel, E = A.build(W.park()); self.assertEqual(E, {})
 
+    def test_a_cetacean_does_not_eat_a_plant_even_with_a_glob_record(self):
+        d = W.park(); d['groups']['Mammals'] = [dict(W.row('Phocoena phocoena', 'Phocoena', 'Phocoenidae', 'Mammals', 50, order='Artiodactyla'))]
+        d['eats'] = {'Phocoena phocoena': ['Plantus a1']}
+        _, sel, E = A.build(d)
+        self.assertEqual([k for k in E if k[1] == 'Phocoena phocoena'], [])
+
 
 if __name__ == '__main__': unittest.main()

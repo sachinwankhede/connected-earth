@@ -50,7 +50,9 @@ ROLE={1:'a plant that turns sunlight into food',2:'eats plants or other primary 
 RAPTOR={'Accipitriformes','Strigiformes','Falconiformes','Cathartiformes'}
 ABSENT={'Canis lupus'}
 NAMES={'Danaus plexippus':'Monarch butterfly','Cervus elaphus':'Elk','Cervus canadensis':'Elk','Sus scrofa':'Feral pig','Asimina triloba':'Pawpaw','Trillium recurvatum':'Prairie trillium','Perilla frutescens':'Perilla (beefsteak mint)','Rhus aromatica':'Fragrant sumac','Phlox divaricata':'Wild blue phlox','Claytonia virginica':'Spring beauty','Tephrosia virginiana':"Goat's rue",'Sambucus canadensis':'American elderberry','Staphylea trifolia':'American bladdernut','Branta canadensis':'Canada goose','Mertensia virginica':'Virginia bluebells','Podophyllum peltatum':'Mayapple'}
+CETACEAN={'Phocoenidae','Delphinidae','Balaenidae','Balaenopteridae','Eschrichtiidae','Ziphiidae','Physeteridae','Kogiidae','Monodontidae','Platanistidae','Iniidae','Pontoporiidae','Lipotidae','Neobalaenidae'}
 def plausible(c,s):
+    if s['g']=='Plants' and (c.get('order')=='Cetacea' or c.get('family') in CETACEAN): return False   # a whale, dolphin or porpoise does not eat a land plant (#1410; the place writer refuses it too, so the build must not make it: Ebey's Landing, 11 Dec)
     if c['latin'].split()[0] in ('Nerodia','Thamnophis') and s['g'] in ('Mammals','Birds'): return False
     # eater c, food s: block records that are biologically implausible (size / diet)
     if s['g'] in ('Mammals','Birds') and c['g']=='Birds' and c.get('order') not in RAPTOR: return False
