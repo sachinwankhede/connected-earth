@@ -34,6 +34,23 @@ def merge(place, gen, rows):
     return nodes, raw, ev, sorted(cand[g]['id'] for g in cand if g in keep)
 
 
+def cd_links(place, tab, pairs):
+    """([new raw links], {link key: evidence}) between nodes `place` already has that CarniDIET 1.0 backs (code `cd`, #1439; `merge` skips a link whose two ends are both the place's own nodes, so these are found here). `tab` is the species table {sid: row}, `pairs` {consumer Latin name: {prey Latin names}} (lib/carnidiet.py, lower case). A link is [eaten id, eater id]; the evidence is [cd, eater Latin name, eaten Latin name] like GloBI's `g`: [cd, consumer, prey]. Only an animal eating something of a lower trophic level; the place writer still refuses an implausible link."""
+    by = {}
+    for n in place['nodes']:
+        r = tab.get(n.get('sp')) or {}; lat = (r.get('latin') or '').strip().lower()
+        if lat: by[lat] = (n['id'], r.get('tl') or 0, r.get('latin'))
+    have = {tuple(r[:2]) for r in place['raw']}; raw = []; ev = {}
+    for c, (cid, ctl, clat) in sorted(by.items()):
+        if ctl < 2: continue
+        for q in sorted(pairs.get(c, ())):
+            if q not in by: continue
+            pid, ptl, plat = by[q]
+            if pid == cid or ptl >= ctl or (pid, cid) in have: continue
+            raw.append([pid, cid]); have.add((pid, cid)); ev['%s>%s' % (pid, cid)] = ['cd', clat, plat]
+    return raw, ev
+
+
 def missing(place, gen, rows):
     """Species the generated web has, with an eating link that carries evidence to a species the place has, but no row in the master list: what `merge` has to skip (owner 6 Dec: add the species first, through the species writer, then regenerate again). [{latin, name}]: no level (the species writer, jobs/addspecies.py, works it out from the page and the order: lib/trophic.py)."""
     have = {n['sp'] for n in place['nodes']}; gev = gen.get('ev') or {}; names = {n['id']: n for n in gen['nodes']}
@@ -217,7 +234,7 @@ def wiki_evidence(place, species, getj=None):
     return out
 
 
-def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, evidence=None):
+def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, evidence=None, cd_pairs=None):
     """One result per id from the place writer: the place with the sourced species and links it lacked, or why nothing was added. `build(cand, pid, full, work, outline)` is addplace.build_web unless a test passes another. `radii` maps a place id to a search radius in km, or to 'auto' (the radius of the circle with the place's area, `radius_from_area`; `area_of(place)` gives the km2, Wikidata by default), used only when the place has no outline (the circle is the fallback of rule 1; a place with an outline is searched by its outline)."""
     import sys, tempfile, shutil
     here = os.path.dirname(os.path.abspath(__file__)); [sys.path.insert(0, os.path.join(os.path.dirname(here), d)) for d in ('lib', 'build', 'jobs')]
@@ -225,7 +242,7 @@ def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, 
     if build is None:
         import addplace; build = addplace.build_web
     infos = {}; evs = {}
-    w = PL.Places(root); rows = {species.name_key(r): r['sid'] for r in species.table(root).values()}; out = []
+    tab = species.table(root); w = PL.Places(root); rows = {species.name_key(r): r['sid'] for r in tab.values()}; out = []
     for pid in ids:
         p = w.places.get(pid) if hasattr(w, 'places') else None
         if not p: out.append({'id': pid, 'status': 'refused', 'reason': 'no such place'}); continue
@@ -258,7 +275,11 @@ def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, 
         finally: shutil.rmtree(work, ignore_errors=True)
         if not gen: out.append({'id': pid, 'status': 'refused', 'reason': 'web: %s' % why}); continue
         nodes, raw, ev, added = merge(p, gen, rows); miss = missing(p, gen, rows)
-        if not added:   # nothing new to add: a pilot place that already has everything for main still moves (owner 9 Dec); the writer checks it again
+        if cd_pairs is None:
+            import carnidiet; cd_pairs = carnidiet.load()
+        cd_raw, cd_ev = cd_links(dict(p, nodes=nodes, raw=raw), tab, cd_pairs)   # CarniDIET links between nodes the place has (#1439)
+        raw = raw + cd_raw; ev = dict(ev, **cd_ev)
+        if not added and not cd_raw:   # nothing new to add: a pilot place that already has everything for main still moves (owner 9 Dec); the writer checks it again
             moved = promote(w, p, {})
             if moved.get('stage') == 'main':
                 r = w.update(pid, moved, dry=dry)
@@ -266,7 +287,7 @@ def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, 
             out.append(dict({'id': pid, 'status': 'unchanged', 'reason': 'no new species with a sourced link'}, **({'missing': miss} if miss else {}))); continue
         changes = promote(w, p, {'nodes': nodes, 'raw': raw, 'ev': ev})
         r = w.update(pid, changes, dry=dry, area='search')
-        out.append({'id': pid, 'status': r['status'], 'added': added, **({'promoted': True} if changes.get('stage') == 'main' else {}), 'reason': r.get('reason'), 'errors': r.get('errors'), **({'missing': miss} if miss else {})})
+        out.append({'id': pid, 'status': r['status'], 'added': added, **({'cd_links': len(cd_raw)} if cd_raw else {}), **({'promoted': True} if changes.get('stage') == 'main' else {}), 'reason': r.get('reason'), 'errors': r.get('errors'), **({'missing': miss} if miss else {})})
     for r in out:
         if r['id'] in infos: r['radius'] = infos[r['id']]
         if r['id'] in evs: r['evidence'] = evs[r['id']]

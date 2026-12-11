@@ -1,5 +1,5 @@
 """carnidiet.py: eating links from CarniDIET 1.0 (Middleton et al. 2021; CC0; Zenodo record 6363484, the copy of Dryad doi 10.5061/dryad.2v6wwpzmr; #1439, owner 11 Dec).
-One record says a named carnivore species was found eating a named prey species (scat, stomach or tissue studies). A link built from it has evidence code `cd`: [cd, prey Latin name, consumer Latin name],
+One record says a named carnivore species was found eating a named prey species (scat, stomach or tissue studies). A link built from it has evidence code `cd`: [cd, consumer Latin name, prey Latin name],
 like the GloBI code `g`. Only a record whose prey is a full species name (two or more words, not NA) counts; a genus or a group never makes a link.
 The file (25 MB) is fetched once per process through lib/fetch.py (host zenodo.org, listed in lib/allowed_sources.json); a failed download means no `cd` links, never an error in the caller."""
 import csv, io, os, sys
