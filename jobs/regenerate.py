@@ -7,7 +7,7 @@ import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 
-def merge(place, gen, rows):
+def merge(place, gen, rows, cap=34):
     """(nodes, raw, ev, added ids): `place` plus what `gen` (a generated place) has that `place` lacks. `rows` maps a lower-case Latin or common name to a species sid. `place` is not changed.
     A generated node is the place's own node when it names the same species, else a candidate; a candidate is added only when an eating link with evidence ties it to the web, with the sun and decomposer links it brings."""
     local = {n['sp']: n['id'] for n in place['nodes']}; ids = set(local.values()); cand = {}; gmap = {}
@@ -31,6 +31,12 @@ def merge(place, gen, rows):
             keep |= {x for x in (r[0], r[1]) if x in cand}
             raw.append([gmap[r[0]], gmap[r[1]], r[2]]); seen.add((gmap[r[0]], gmap[r[1]]))
     nodes = [dict(n) for n in place['nodes']] + [cand[g] for g in cand if g in keep]
+    have = sum(1 for n in place['nodes'] if not n.get('cat'))
+    kept = [g['id'] for g in gen['nodes'] if g['id'] in cand and g['id'] in keep]
+    if cap and have + len(kept) > cap:   # a place holds at most `cap` species (build/validate.py): take the first ones the builder ranked and merge again with only those
+        room = max(0, cap - have); allow = set(kept[:room])
+        slim = dict(gen, nodes=[n for n in gen['nodes'] if n['id'] in allow or n['id'] not in cand])
+        return merge(place, slim, rows, cap=None)
     return nodes, raw, ev, sorted(cand[g]['id'] for g in cand if g in keep)
 
 
