@@ -5396,20 +5396,6 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
-"ascia-monuste": {
-"at": "2026-12-07",
-"class": "Insecta",
-"conf": 100,
-"family": "Pieridae",
-"gname": "Ascia monuste (Linnaeus, 1764)",
-"key": 5137540,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Lepidoptera",
-"phylum": "Arthropoda",
-"rank": "SPECIES",
-"src": "gbif"
-},
 "asclepias": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -26296,20 +26282,6 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
-"heteromeles-arbutifolia": {
-"at": "2026-12-07",
-"class": "Magnoliopsida",
-"conf": 98,
-"family": "Rosaceae",
-"gname": "Heteromeles arbutifolia (Lindl.) M.Roem.",
-"key": 5370154,
-"kingdom": "Plantae",
-"match": "exact",
-"order": "Rosales",
-"phylum": "Tracheophyta",
-"rank": "SPECIES",
-"src": "gbif"
-},
 "heteromys-desmarestianus": {
 "at": "2026-11-04",
 "class": "Mammalia",
@@ -28898,20 +28870,6 @@
 "match": "exact",
 "order": "Rodentia",
 "phylum": "Chordata",
-"rank": "SPECIES",
-"src": "gbif"
-},
-"knema-glauca": {
-"at": "2026-12-07",
-"class": "Magnoliopsida",
-"conf": 97,
-"family": "Myristicaceae",
-"gname": "Knema glauca (Blume) Warb.",
-"key": 7333675,
-"kingdom": "Plantae",
-"match": "exact",
-"order": "Magnoliales",
-"phylum": "Tracheophyta",
 "rank": "SPECIES",
 "src": "gbif"
 },
@@ -48873,20 +48831,6 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
-"romalea-microptera": {
-"at": "2026-12-07",
-"class": "Insecta",
-"conf": 100,
-"family": "Romaleidae",
-"gname": "Romalea microptera (Palisot de Beauvois, 1817)",
-"key": 1714599,
-"kingdom": "Animalia",
-"match": "exact",
-"order": "Orthoptera",
-"phylum": "Arthropoda",
-"rank": "SPECIES",
-"src": "gbif"
-},
 "rosa-acicularis": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -54498,20 +54442,6 @@
 "match": "exact",
 "order": "Suliformes",
 "phylum": "Chordata",
-"rank": "SPECIES",
-"src": "gbif"
-},
-"sumbaviopsis-albicans": {
-"at": "2026-12-07",
-"class": "Magnoliopsida",
-"conf": 99,
-"family": "Euphorbiaceae",
-"gname": "Sumbaviopsis albicans (Blume) J.J.Sm.",
-"key": 3055880,
-"kingdom": "Plantae",
-"match": "exact",
-"order": "Malpighiales",
-"phylum": "Tracheophyta",
 "rank": "SPECIES",
 "src": "gbif"
 },
