@@ -18,6 +18,13 @@ class Pairs(unittest.TestCase):
         try: self.assertEqual(C.eats(['Canis lupus', 'Ursus arctos']), {'Canis lupus': ['cervus elaphus']})
         finally: C._cache.clear()
 
+    def test_the_pairs_are_read_from_the_temporary_file_when_it_exists(self):
+        import json, tempfile
+        f = os.path.join(tempfile.mkdtemp(), 'c.json'); json.dump({'canis lupus': ['cervus elaphus']}, open(f, 'w'))
+        os.environ['CARNIDIET_CACHE'] = f; C._cache.clear()
+        try: self.assertEqual(C.load(), {'canis lupus': {'cervus elaphus'}})   # no download: the host is not reachable in a test
+        finally: os.environ.pop('CARNIDIET_CACHE'); C._cache.clear()
+
 
 class Links(unittest.TestCase):
     def test_a_carnidiet_record_makes_a_cd_link_and_globi_wins(self):
