@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the park's size, location, features, and its historical connection to the 1996 Summer Olympics.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Richard B. Russell State Park is a state park covering 2,508 acres in Elbert County, Georgia, located on the shore of Richard B. Russell Lake. The state park features the Arrowhead Golf Course, picnic shelters, cottages, and a swimming beach.",
+ "matters": "The park contributed to the 1996 Summer Olympics by developing a training facility at Lake Russell for athletes from several countries.",
+ "id": "garichardbrussell",
+ "name": "Richard B. Russell State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2303,
+  "candidatesTokenCount": 60,
+  "totalTokenCount": 2363,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2303
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T00:10:51+00:00"
+}

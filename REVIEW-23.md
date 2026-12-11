@@ -1,92 +1,92 @@
 # REVIEW-23.md
 
-## Connecticut River Greenway State Park (`maconnecticutriver`)
+## North Toledo Bend State Park (`lanorthtoledobend`)
 
-**Story** (46 words): Connecticut River Greenway State Park consists of separate state land holdings along the Connecticut River in the Pioneer Valley of western Massachusetts. Most of the parcels were acquired over a period of 20 years beginning around 1986. The state park includes 12 miles of protected shoreline.
+**Story** (38 words): North Toledo Bend State Park is over 900 acres in size and located in Louisiana, USA, west of the town of Zwolle. It is one of two Louisiana State Parks located on the shores of Toledo Bend Reservoir.
 
-**Why it matters** (35 words): The state park includes critical wildlife and plant habitat and is intertwined with other protected land including farmland under state-held agricultural preservation restrictions, municipal and conservation land trust holdings, and state and national wildlife refuges.
+**Why it matters** (21 words): Boating is especially popular on Toledo Bend, and guests often use a boat launch to fish in the nationally acclaimed reservoir.
 
-## Cutler Park Reservation (`macutlerparkreserv`)
+## Old Lake D'arbonne State Park (`laoldlakedarbonne`)
 
-**Story** (38 words): Cutler Park Reservation is a state-owned nature preserve and public recreation area in Needham, Massachusetts. Covering 772 acres, the state park features the largest remaining freshwater marsh on the middle Charles River and over 100 species of birds.
+**Story** (31 words): Old Lake D'arbonne State Park is located in Louisiana, USA. Species found in the park include catbrier, easternpersimm, bayberry, trumpethoneysu, japanesehoneys, chittamwood, carolinachicka, gulffritillary, carpenterbee, whitetaileddee, americancrow, easternbluebir, carolinawren, and greenanole.
 
-**Why it matters** (33 words): The park contains the largest remaining freshwater marsh on the middle Charles River and is part of a plan by the Town of Needham to connect 18 public areas by 35 proposed trails.
+**Why it matters** (21 words): The park supports a variety of recorded species and interacts with the surrounding environment through soil, sunlight, rainfall, and decomposer communities.
 
-## Hopkinton State Park (`mahopkinton`)
+## Palmetto Island State Park (`lapalmettoisland`)
 
-**Story** (39 words): Hopkinton State Park is a Massachusetts state park located in the towns of Hopkinton and Ashland. The park was created in 1947 after the Hopkinton Reservoir was removed from service as a water source for the Greater Boston area.
+**Story** (48 words): Palmetto Island State Park is located in Louisiana, USA, south of Abbeville in Vermilion Parish. The state park covers 1,299 acres and is a recent addition to the Louisiana State Park system. It features an abundance of palmettos forming a dense understory in the coastal bottomland hardwood forest.
 
-**Why it matters** (19 words): The park features a dam and spillway that were listed on the National Register of Historic Places in 1990.
+**Why it matters** (22 words): The park provides interior lagoons that allow visitors to observe native animal and plant life, including a new population of Iris nelsonii.
 
-## Horseneck Beach State Reservation (`mahorseneckbeachst`)
+## Saint Bernrd State Park District 1 (`lasaintbernrdstate`)
 
-**Story** (28 words): Horseneck Beach State Reservation covers more than 800 acres on the Atlantic Ocean in Massachusetts. It features a peninsula with barrier beach, marshland, and a protected estuary habitat.
+**Story** (22 words): Saint Bernrd State Park District 1 is located in Louisiana, USA. It features species such as poisonivy, perennialragwe, ashleafmaple, americanpokewe, and wateroak.
 
-**Why it matters** (14 words): The reservation includes Gooseberry Neck, which is a barrier island connected by a causeway.
+**Why it matters** (14 words): It supports a local network of plants and animals including the northerncardin and carolinachicka.
 
-## J. A. Skinner State Park (`majaskinner`)
+## Sam Houston Jones State Park (`lasamhoustonjoness`)
 
-**Story** (46 words): Joseph Allen Skinner State Park is a public recreation area located in the Connecticut River Valley of western Massachusetts. The state park surrounds Mount Holyoke, the westernmost peak of the Mount Holyoke Range. At the summit stands the historic Prospect House hotel, which opened in 1851.
+**Story** (27 words): Sam Houston Jones State Park is in southwestern Louisiana near Lake Charles. It covers 1,087 acres of woodlands, lakes, and rivers where many bald cypress trees grow.
 
-**Why it matters** (27 words): The park offers over 40 miles of trails, including an 11-mile stretch of the Metacomet-Monadnock Trail. It is managed by the Massachusetts Department of Conservation and Recreation.
+**Why it matters** (25 words): The site is located in the Central Migratory Flyway and hosts an abundance of wildlife, including deer, squirrels, bobcats, alligators, otters, and diverse bird life.
 
-## Medfield Charles River State Reservation (`mamedfieldcharlesr`)
+## South Toledo Bend State Park (`lasouthtoledobend`)
 
-**Story** (23 words): Medfield Charles River State Reservation is located in Massachusetts, USA. It is a place where species like the americanbeaver and coyote are found.
+**Story** (45 words): South Toledo Bend State Park is a state park located in Louisiana, USA. The land was acquired in 1979 and spans 1,000 acres on the shores of Toledo Bend Reservoir. Visitors can hike the 1.5-mile Hippie Point Hiking Trail or watch wildlife in the area.
 
-**Why it matters** (18 words): It is home to recorded species within about 1.5 km of the park location, including plants and animals.
+**Why it matters** (19 words): The park is a nesting ground for the bald eagle, which feeds on freshwater fish found in the reservoir.
 
-## Middlesex Fells Reservation (`mamiddlesexfellsre`)
+## State Capitol Park (`lastatecapitol`)
 
-**Story** (33 words): Middlesex Fells Reservation is a state park covering more than 2,200 acres in Massachusetts, United States. Initiated in 1891, the public recreation area surrounds multiple reservoirs and features over 100 miles of trails.
+**Story** (22 words): State Capitol Park is located in Louisiana, USA. It is home to species such as white clover, virginian juniper, and southern dewberry.
 
-**Why it matters** (32 words): The park surrounds reservoirs that are part of the water supply system for the town of Winchester and metropolitan Boston's waterworks. Fells Connector Parkways connect the park to the Mystic River Reservation.
+**Why it matters** (15 words): The park supports various living species recorded within about 1.5 km of the park location.
 
-## Moore State Park (`mamoore`)
+## Tickfaw State Park (`latickfaw`)
 
-**Story** (36 words): Moore State Park is a 737-acre public recreation area located in the town of Paxton, Massachusetts, United States. Features of the state park include historical building foundations, a restored sawmill, Eames Pond, waterfalls and mill chutes.
+**Story** (27 words): Tickfaw State Park is located in Louisiana, United States, and opened in May 1999. It covers 1,200 acres and features four different ecosystems with trails and boardwalks.
 
-**Why it matters** (33 words): In 2003, park staff working with the American Chestnut Foundation created a large plantation of experimentally bred chestnut trees as part of efforts to return blight-resistant American chestnut trees to the United States.
+**Why it matters** (35 words): Tickfaw State Park is recognized as one of 110 sites on the Louisiana Natural Areas Registry for its outstanding natural characteristics. Its rich natural habitat provides a home for various birds, fish, reptiles and mammals.
 
-## Mount Greylock State Reservation (`mamountgreylocksta`)
+## Acushnet Cedar Swamp State Reservation (`maacushnetcedarswa`)
 
-**Story** (42 words): Mount Greylock State Reservation is located in Massachusetts, USA. Created in 1898, it covers some 12,000 acres and includes Mount Greylock, the highest point in the state. Black bears and many other animals live in this public recreation and nature preservation area.
+**Story** (24 words): Acushnet Cedar Swamp State Reservation is located in Massachusetts, USA. It features species such as pitch pine, white oak, american holly, and orange balsam.
 
-**Why it matters** (22 words): The park is Massachusetts' first public land created for forest preservation. It includes an 11.5-mile section of the Appalachian National Scenic Trail.
+**Why it matters** (18 words): Recorded species within the area include pitch pine, white oak, bittersweet, american holly, orange balsam, and cape gooseberry.
 
-## Mount Holyoke Range State Park (`mamountholyokerang`)
+## Blackstone River and Canal Heritage State Park (`mablackstonerivera`)
 
-**Story** (40 words): Mount Holyoke Range State Park is a state-owned, public recreation area in the Pioneer Valley region of Massachusetts. The state park encompasses the eastern half of the Holyoke Range. The state had been acquiring land in the area since 1940.
+**Story** (39 words): The Blackstone River and Canal Heritage State Park is located in Massachusetts, USA, and covers 1,000 acres. The state park recalls the role of canals in transporting goods and features trails used by the Nipmuc people of central Massachusetts.
 
-**Why it matters** (37 words): The state park grew out of a long-standing desire by the public and the Commonwealth to protect the range, and the state made focused efforts starting in 1975 to acquire land or easements to create the park.
+**Why it matters** (29 words): The park is the midpoint of the Blackstone River Valley National Heritage Corridor of the National Park System, in the region where the industrial revolution was born in America.
 
-## Mount Tom State Reservation (`mamounttomstateres`)
+## Blue Hills Reservation (`mabluehillsreserva`)
 
-**Story** (40 words): Mount Tom State Reservation is located in the Connecticut River Valley region of Massachusetts, just north of the city of Springfield. It encompasses the Mount Tom Range. The reservation is noted for its high cliffs, rugged scenery, and biological diversity.
+**Story** (48 words): Blue Hills Reservation is a 7,000-acre state park located in Norfolk County, Massachusetts, United States. It sits approximately ten miles south of downtown Boston and features diverse ecology including marshes, swamps, and an Atlantic white cedar bog. Sailors named the area for the bluish hue of its mountains.
 
-**Why it matters** (20 words): The 180 km Metacomet-Monadnock Trail passes through the reservation. It is also a popular place to observe seasonal raptor migrations.
+**Why it matters** (34 words): The reservation shelters endangered species in Massachusetts, such as the timber rattlesnake and copperhead snake. It also serves as one of the largest parcels of undeveloped conservation land within the Greater Boston metropolitan area.
 
-## Nickerson State Park (`manickerson`)
+## Boston Harbor Islands National and State Park (`mabostonharborisla`)
 
-**Story** (48 words): Nickerson State Park is a public recreation area of more than 1,900 acres located on Cape Cod in Brewster, Massachusetts, United States. The park was donated in 1934 by Addie Nickerson and became the Commonwealth's first state park. Its sandy soil and scrub pines surround many kettle ponds.
+**Story** (48 words): Boston Harbor Islands National and State Park is situated among the islands of Boston Harbor, Massachusetts. Established on November 12, 1996, the park is made up of 34 islands and peninsulas. It contains an extensive array of habitats, including intertidal and subtidal zones, rocky beaches, and coastal bluffs.
 
-**Why it matters** (30 words): The bicycle trails bring riders to white pine stands, spruce stands, a cedar swamp, pond views, and woodlands. Trout are stocked yearly in Cliff, Flax, Little Cliff, and Higgins ponds.
+**Why it matters** (33 words): Because of the park's abundance of healthy habitat for shorebirds, the park was designated a Massachusetts Important Bird Area. The park surveys bird species as indicators for the ecological health of the park.
 
-## Salisbury Beach State Reservation (`masalisburybeachst`)
+## Callahan State Park (`macallahan`)
 
-**Story** (40 words): Salisbury Beach State Reservation is a public recreation area on the Atlantic Ocean in the town of Salisbury, Massachusetts. The land was acquired for use as a state park in 1931. It features a 3.8-mile-long beach on the Atlantic Ocean.
+**Story** (33 words): Callahan State Park is a public recreation area covering 958 acres mostly in Framingham and Marlborough, Massachusetts. The park opened in 1970 and is home to a wide variety of trees and wildlife.
 
-**Why it matters** (21 words): Notable wildlife includes harbor seals, which are often found on Badgers Rocks in the Merrimack River in the fall and winter.
+**Why it matters** (23 words): The Bay Circuit Trail crosses through the park, which has 7 miles of trails for hiking, mountain biking, cross-country skiing, and horseback riding.
 
-## Stony Brook Reservation (`mastonybrookreserv`)
+## Charles River Reservation (`macharlesriverrese`)
 
-**Story** (41 words): Stony Brook Reservation is a woodland park in Boston and Dedham, Massachusetts. Established in 1894, it is part of the state park system of Massachusetts and contains the headwaters of Stony Brook. Park elevations range from Mother Brook to Bellevue Hill.
+**Story** (43 words): Charles River Reservation is a 17-mile-long urban preserve and public recreation area located along the banks of the Charles River in Boston, Cambridge, Watertown, and Newton, Massachusetts. The reservation features the Charles River Dam, the Charles River Basin, and John F. Kennedy Park.
 
-**Why it matters** (27 words): The park is a unit of the Metropolitan Park System of Greater Boston and was one of the five original reservations created by the Metropolitan Park Commission.
+**Why it matters** (35 words): The Charles River Basin is a wildlife habitat for hundreds of animal and plant species that play a role in the ecology of the region. The middle basin forms a critical oasis for migrating birds.
 
-## Wachusett Mountain State Reservation (`mawachusettmountai`)
+## Cochituate State Park (`macochituate`)
 
-**Story** (28 words): Wachusett Mountain State Reservation is a protected area encompassing 3,000 acres around the summit of Mount Wachusett in Massachusetts. Views from the top include Mount Monadnock and Boston.
+**Story** (33 words): Cochituate State Park is a Massachusetts day-use state park located on Lake Cochituate in the town of Natick. The park encompasses three sections of Lake Cochituate called the North, Middle and South lakes.
 
-**Why it matters** (22 words): The section of the Midstate Trail traversing the summit of the mountain is one of the only remaining old-growth forests in Massachusetts.
+**Why it matters** (18 words): The park offers activities and amenities such as motor boating, sailing, canoeing, kayaking, windsurfing, fishing, picnicking, and swimming.
 

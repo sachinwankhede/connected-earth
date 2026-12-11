@@ -1,5 +1,11 @@
 # REVIEW-02.md
 
+## Gulf State Park (`algulf`)
+
+**Story** (35 words): Gulf State Park is a public recreation area located on the Gulf of Mexico in Alabama, USA. Covering 6,150 acres, the park encompasses beaches, marshland, boggy tea-colored streams, pine forests, and three spring-fed, fresh-water lakes.
+
+**Why it matters** (28 words): The park provides habitats for various local species such as the white-tailed deer, bobcat, and osprey, while offering protected natural spaces along the coast of southern Baldwin County.
+
 ## Joe Wheeler State Park (`aljoewheeler`)
 
 **Story** (34 words): Joe Wheeler State Park is a forest located in northwest Alabama on Wheeler Lake, an impoundment of the Tennessee River. Established in 1949, the park contains 2,550 acres of land and adjoins Wheeler Dam.
@@ -83,10 +89,4 @@
 **Story** (45 words): Crater of Diamonds State Park is a 911-acre Arkansas state park in Pike County, Arkansas, in the United States. It features a 37.5-acre plowed field which is one of the few diamond-bearing sites accessible to the public. Diamonds have been discovered here continuously since 1906.
 
 **Why it matters** (29 words): The park is situated over an eroded lamproite volcanic pipe where visitors can hunt for diamonds and other semi-precious gems. Over 75,000 diamonds have been found in the crater.
-
-## Crowley's Ridge State Park (`arcrowleysridge`)
-
-**Story** (38 words): Crowley's Ridge State Park is a forest park covering 291 acres in Greene County, Arkansas in the United States atop Crowley's Ridge. Located on the former homesite of pioneer Benjamin Crowley, it became a state park in 1933.
-
-**Why it matters** (25 words): The park contains many excellent examples of the work done by the Civilian Conservation Corps in the 1930s and is bisected by Crowley's Ridge Parkway.
 

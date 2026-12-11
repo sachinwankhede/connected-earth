@@ -1,0 +1,21 @@
+{
+ "story": "Roper Lake State Park is a public recreation area of Arizona, United States, surrounding 32-acre Roper Lake. Originally developed as a private recreation area in the 1960s, it became state-owned in 1969 and opened to the public in 1975.",
+ "matters": "The park is surrounded by the sky island Pinaleño Mountains range, which include Mount Graham, and is located at the Gila River and Valley.",
+ "id": "azroperlake",
+ "name": "Roper Lake State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1805,
+  "candidatesTokenCount": 110,
+  "totalTokenCount": 1915,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1805
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T00:01:43+00:00"
+}

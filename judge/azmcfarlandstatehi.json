@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source document regarding the location, history, and purpose of the park.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "McFarland State Historic Park is located in downtown Florence, Arizona. The park consists of a preserved courthouse and other buildings dating to the Arizona Territory period, with the original structure built in 1878.",
+ "matters": "It commemorates Ernest McFarland, who was successively a US Senator, Governor of Arizona, and Chief Justice of the Arizona Supreme Court.",
+ "id": "azmcfarlandstatehi",
+ "name": "McFarland State Historic Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2039,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 2087,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2039
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T00:09:44+00:00"
+}

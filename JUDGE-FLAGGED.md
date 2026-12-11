@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-339 passed, 74 flagged. Read only these; the judge flags or passes and never edits.
+361 passed, 77 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -482,6 +482,16 @@ Story: Lake Wapello State Park is located in Davis County in the U.S. state of I
 
 Why: The park contains Lake Wapello and features several hiking trails, including a 6.6-mile trail circumnavigating the lake.
 
+## Harriman State Park (`idharriman`)
+
+Problems: The text claims the park is situated on the 11,000-acre Harriman Wildlife Refuge, but the source text states it is situated on the 11,000-acre Harriman State Park (which is the park itself, not a separate refuge).
+
+Judge: The text incorrectly identifies the park as being located on a 'Harriman Wildlife Refuge', whereas the source text clarifies that the park itself is the 11,000-acre area. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Harriman State Park is a public recreation area situated on the 11,000-acre Harriman Wildlife Refuge in eastern Idaho, United States. It serves as a habitat for various wildlife, including elk, moose, sandhill cranes, trumpeter swans, and the occasional black or grizzly bear. Henrys Fork, a fly-fishing stream of note, winds through park meadows for eight miles.
+
+Why: Two-thirds of the trumpeter swans that winter in the contiguous United States spend the season in Harriman State Park. The state park is located within the Henry's Fork Caldera, which is part of the Greater Yellowstone Ecosystem.
+
 ## Cahokia Mounds State Historical Site (`ilcahokiamoundssta`)
 
 Problems: Cahokia Mounds State Historical Site is a forest
@@ -551,6 +561,26 @@ Judge: The source text describes the Jenny Wiley Trail as marking the path she t
 Story: Jenny Wiley State Resort Park covers 2,871 acres in Kentucky, USA, featuring Dewey Lake as its centerpiece. Founded on January 1, 1954, it was named for pioneer woman Virginia Jenny Wiley. The area lies in a moist Appalachian environment.
 
 Why: The park preserves a moist Appalachian environment that includes Dewey Lake and a trail marking the path Wiley took to escape.
+
+## Natural Bridge State Resort Park (`kynaturalbridgesta`)
+
+Problems: The text states the bats were recorded in 1981, but the source says they were found in the 1950s.
+
+Judge: The date provided in the text for the first recording of the Virginia big-eared bats contradicts the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Natural Bridge State Resort Park is a public recreation area located in Kentucky, USA, featuring a natural sandstone arch spanning 78 feet. Founded in 1895, the approximately 2,300-acre state park includes unique rock formations and over 20 miles of trails.
+
+Why: In 1981, land within the state park was dedicated into the nature preserves system to protect ecological communities and rare species habitat, including providing a home where the first federally endangered Virginia big-eared bats in Kentucky were recorded.
+
+## Perryville Battlefield State Historic Site (`kyperryvillebattle`)
+
+Problems: The text mentions that many Confederate soldiers were buried at the site, but the source text states that all identified U.S. casualties were transferred to Camp Nelson National Cemetery and the Confederate cemetery remnants are minimal.
+
+Judge: The text implies a large, active burial site for soldiers which is misleading given the historical context provided in the source text regarding the removal and current state of the graves. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Perryville Battlefield State Historic Site is a park near Perryville, Kentucky. The site became part of the Kentucky State Park System in 1936. An interpretive museum is located near the site where many Confederate soldiers killed in the Battle of Perryville were buried.
+
+Why: About 2,500 acres at Perryville were recognized as a National Historic Landmark in 1960. The park continues to expand with purchases of parcels by the Office of Kentucky Nature Preserves Kentucky Heritage Land Conservation Fund and the American Battlefield Trust.
 
 ## Pine Mountain State Resort Park (`kypinemountainstat`)
 

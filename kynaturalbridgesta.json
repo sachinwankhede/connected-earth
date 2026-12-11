@@ -1,0 +1,21 @@
+{
+ "story": "Natural Bridge State Resort Park is a public recreation area located in Kentucky, USA, featuring a natural sandstone arch spanning 78 feet. Founded in 1895, the approximately 2,300-acre state park includes unique rock formations and over 20 miles of trails.",
+ "matters": "In 1981, land within the state park was dedicated into the nature preserves system to protect ecological communities and rare species habitat, including providing a home where the first federally endangered Virginia big-eared bats in Kentucky were recorded.",
+ "id": "kynaturalbridgesta",
+ "name": "Natural Bridge State Resort Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2737,
+  "candidatesTokenCount": 123,
+  "totalTokenCount": 2860,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2737
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T00:05:40+00:00"
+}

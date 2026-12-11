@@ -1,5 +1,29 @@
 # REVIEW-07.md
 
+## Sonoma Coast State Park (`casonomacoast`)
+
+**Story** (36 words): Sonoma Coast State Park is located in California, USA, running for approximately 17 miles to Bodega Head. The park features sandy beaches, rocky shoreline, sea stacks, and a marine terrace with upland California coastal prairie habitat.
+
+**Why it matters** (33 words): The park conserves marine ecosystems and ocean and freshwater wildlife through marine protected areas. It is connected to the adjacent Ocean Song preserve, which expands the protected area for wildlife and natural vegetation.
+
+## The Forest of Nisene Marks State Park (`catheforestofnisen`)
+
+**Story** (46 words): The Forest of Nisene Marks State Park is located in California, United States, protecting a secondary forest across 10,223 acres of variable terrain. Four-fifths of the park is covered in dense redwood forest, rising from sea level to steep coastal mountains of more than 2,600 feet.
+
+**Why it matters** (27 words): The park protects a secondary forest in the watershed of Aptos Creek and Soquel Creek within the Santa Cruz Mountains, featuring an ancient grove of redwood trees.
+
+## Topanga State Park (`catopanga`)
+
+**Story** (46 words): Topanga State Park is located in the Santa Monica Mountains within Los Angeles County, California. Covering 11,000 acres, it is considered the largest park located in the limits of a city. The park features sedimentary sandstone rock formations, coastal sage scrub, and montane chaparral and woodlands.
+
+**Why it matters** (29 words): The park is part of the Santa Monica Mountains National Recreation Area and is home to over eighty mammal species as well as many migratory and resident bird species.
+
+## Wilder Ranch State Park (`cawilderranch`)
+
+**Story** (45 words): Wilder Ranch State Park is a California State Park on the Pacific Ocean coast north of Santa Cruz, California. The park totals 7,000 acres and extends from the shore to the town of Felton. Many ranch buildings have been restored for use as a museum.
+
+**Why it matters** (25 words): Natural Bridges State Marine Reserve is a marine protected area along the coast of the park that helps conserve ocean tidal-zone wildlife and marine ecosystems.
+
 ## Barr Lake State Park (`cobarrlake`)
 
 **Story** (30 words): Barr Lake State Park covers 2,715 acres in Colorado, USA, and was established in 1977. Numerous bald eagles spend the winter at the park and one pair nests every year.
@@ -65,28 +89,4 @@
 **Story** (28 words): Mueller State Park is a forest located in Colorado, USA, encompassing 5,112 acres of land outside Divide, west of Colorado Springs. The park offers 55 miles of trails.
 
 **Why it matters** (19 words): Mueller is a diverse home to a variety of animals including elk, black bear, eagles, hawks, and bighorn sheep.
-
-## Navajo State Park (`conavajo`)
-
-**Story** (44 words): Navajo State Park is a state park of Colorado, USA, on the north shore of Navajo Lake. Its area is 15,000 acres, and it has 150 miles of shoreline in two states. The park features pinyon-juniper woodland, sagebrush shrubland and western slope grassland communities.
-
-**Why it matters** (29 words): The park provides a home for rare wildlife species like the river otter, bald eagle, and white pelican. Many migratory and resident birds are also known in this area.
-
-## Paonia State Park (`copaonia`)
-
-**Story** (51 words): Paonia State Park is a Colorado State Park located in Gunnison County east of Paonia, Colorado. Established in 1964, the 1,857-acre park lies in a canyon surrounding Paonia Reservoir on Muddy Creek. Visitors can see geologic formations from the Cretaceous and Paleocene periods along with fossilized palm fronds and leaf imprints.
-
-**Why it matters** (25 words): The park uplands contain gambel oak shrublands along with mixed conifer and aspen forests. Commonly seen wildlife include mule deer, elk, cottontail rabbit, and marmot.
-
-## Ridgway State Park (`coridgway`)
-
-**Story** (39 words): Ridgway State Park is located in Ouray County, Colorado, United States. Its nature and hiking trails feature great views of the Cimarron Range of the San Juan Mountains. The wildlife consists of deer, mountain lions, coyotes, rabbits, and elk.
-
-**Why it matters** (20 words): The park features a variety of animal life and wildlife. Brown, rainbow, and cutthroat trout are commonly caught at Pa-co-chu-puk.
-
-## Roxborough State Park (`coroxborough`)
-
-**Story** (39 words): Roxborough State Park covers 3,339 acres in Douglas County, Colorado, and was established in 1975. It is known for dramatic red sandstone formations and forests of ponderosa pine and Douglas fir that support wildlife like black bear and elk.
-
-**Why it matters** (33 words): It is recognized as a National Natural Landmark because of its ecological systems and geological formations. The park also connects to the Douglas County trail system, Pike National Forest, and Waterton Canyon trails.
 

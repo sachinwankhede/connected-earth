@@ -1,0 +1,21 @@
+{
+ "story": "Lake Cascade State Park is a public recreation area in Valley County, Idaho, United States. It consists of multiple units totaling 500 acres around Lake Cascade, which covers 27,000 acres. The state park is home to waterfowl, deer, rainbow trout, raccoon, eagles, black bear, owls, fox, songbirds, badger, coho salmon, elk, cougar, hawks, smallmouth bass, perch, and skunk.",
+ "matters": "The state park surrounds Lake Cascade, which is an impoundment of the North Fork of the Payette River.",
+ "id": "idlakecascade",
+ "name": "Lake Cascade State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3298,
+  "candidatesTokenCount": 127,
+  "totalTokenCount": 3425,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3298
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T00:04:06+00:00"
+}

@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text states the bats were recorded in 1981, but the source says they were found in the 1950s."
+ ],
+ "reason": "The date provided in the text for the first recording of the Virginia big-eared bats contradicts the source text.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Natural Bridge State Resort Park is a public recreation area located in Kentucky, USA, featuring a natural sandstone arch spanning 78 feet. Founded in 1895, the approximately 2,300-acre state park includes unique rock formations and over 20 miles of trails.",
+ "matters": "In 1981, land within the state park was dedicated into the nature preserves system to protect ecological communities and rare species habitat, including providing a home where the first federally endangered Virginia big-eared bats in Kentucky were recorded.",
+ "id": "kynaturalbridgesta",
+ "name": "Natural Bridge State Resort Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2713,
+  "candidatesTokenCount": 82,
+  "totalTokenCount": 2795,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2713
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T00:13:27+00:00",
+ "rejected": "The text states the bats were recorded in 1981, but the source says they were found in the 1950s."
+}

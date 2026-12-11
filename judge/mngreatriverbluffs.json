@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Great River Bluffs State Park is located in Minnesota, United States, on the Mississippi River southeast of Winona. The 1,350-acre park preserves steep-sided bluffs rising 500 feet above the river and narrow valleys. It supports rare and fragile plant communities including goat prairies and northern white cedar.",
+ "matters": "The park preserves steep-sided bluffs and narrow valleys that support rare and fragile plant communities. Two of the bluffs receive further protection under the Minnesota Scientific and Natural Areas program.",
+ "id": "mngreatriverbluffs",
+ "name": "Great River Bluffs State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2859,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2904,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2859
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T00:16:18+00:00"
+}

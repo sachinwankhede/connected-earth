@@ -42,6 +42,12 @@
 
 **Why it matters** (39 words): The historic site comprises 8.5 acres of the park and was added to the National Register of Historic Places on October 27, 1970. The Civilian Conservation Corps project placed 15 totem poles, most of them replicas of 19th-century poles.
 
+## Battleship Memorial Park (`albattleshipmemori`)
+
+**Story** (51 words): Battleship Memorial Park is a military history park and museum on the western shore of Mobile Bay in Mobile, Alabama. The park was listed on the Alabama Register of Landmarks and Heritage on October 28, 1977. Its notable aircraft and museum ships include the battleship USS Alabama and submarine USS Drum.
+
+**Why it matters** (33 words): The park houses historic museum ships and aircraft, and includes memorials for the Korean War and Vietnam War. Living history crew drills are held six times a year by World War II reenactors.
+
 ## Bladon Springs State Park (`albladonsprings`)
 
 **Story** (33 words): Bladon Springs State Park is located in Choctaw County, Alabama, on the site of four mineral springs. It is a public recreation area and a stop on the Alabama Black Belt Birding Trail.
@@ -83,10 +89,4 @@
 **Story** (30 words): Frank Jackson State Park is a forest area in Alabama, USA, that covers 2,050 acres. It wraps around Lake Frank Jackson in the city of Opp and opened in 1970.
 
 **Why it matters** (14 words): The park features Lake Frank Jackson, which is an impoundment of Lightwood Knot Creek.
-
-## Gulf State Park (`algulf`)
-
-**Story** (35 words): Gulf State Park is a public recreation area located on the Gulf of Mexico in Alabama, USA. Covering 6,150 acres, the park encompasses beaches, marshland, boggy tea-colored streams, pine forests, and three spring-fed, fresh-water lakes.
-
-**Why it matters** (28 words): The park provides habitats for various local species such as the white-tailed deer, bobcat, and osprey, while offering protected natural spaces along the coast of southern Baldwin County.
 

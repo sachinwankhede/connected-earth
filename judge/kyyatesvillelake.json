@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Yatesville Lake State Park in Kentucky occupies a peninsula on Yatesville Lake, an impoundment of Blaine Creek in the eastern part of the commonwealth. The park features an 18-hole golf course, boating, fishing and swimming, campsites, and hiking trails.",
+ "matters": "Yatesville Lake covers 2,300 acres and has three islands. Animals like the Northern Cardinal and Eastern black kingsnake live in the area.",
+ "id": "kyyatesvillelake",
+ "name": "Yatesville Lake State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2334,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 2371,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2334
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T00:14:06+00:00"
+}

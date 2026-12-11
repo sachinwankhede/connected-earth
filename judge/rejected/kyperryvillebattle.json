@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text mentions that many Confederate soldiers were buried at the site, but the source text states that all identified U.S. casualties were transferred to Camp Nelson National Cemetery and the Confederate cemetery remnants are minimal."
+ ],
+ "reason": "The text implies a large, active burial site for soldiers which is misleading given the historical context provided in the source text regarding the removal and current state of the graves.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Perryville Battlefield State Historic Site is a park near Perryville, Kentucky. The site became part of the Kentucky State Park System in 1936. An interpretive museum is located near the site where many Confederate soldiers killed in the Battle of Perryville were buried.",
+ "matters": "About 2,500 acres at Perryville were recognized as a National Historic Landmark in 1960. The park continues to expand with purchases of parcels by the Office of Kentucky Nature Preserves Kentucky Heritage Land Conservation Fund and the American Battlefield Trust.",
+ "id": "kyperryvillebattle",
+ "name": "Perryville Battlefield State Historic Site",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4220,
+  "candidatesTokenCount": 104,
+  "totalTokenCount": 4324,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4220
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T00:13:46+00:00",
+ "rejected": "The text mentions that many Confederate soldiers were buried at the site, but the source text states that all identified U.S. casualties were transferred to Camp Nelson National Cemetery and the Confederate cemetery remnants are minimal."
+}

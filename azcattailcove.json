@@ -1,0 +1,21 @@
+{
+ "story": "Cattail Cove State Park is a state park of Arizona, United States, on the shore of Lake Havasu. The park is located on Arizona State Route 95 in far southern Mohave County.",
+ "matters": "The park is public land managed by the Arizona State Parks, and available to the public for recreational purposes.",
+ "id": "azcattailcove",
+ "name": "Cattail Cove State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2144,
+  "candidatesTokenCount": 80,
+  "totalTokenCount": 2224,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2144
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T00:01:11+00:00"
+}

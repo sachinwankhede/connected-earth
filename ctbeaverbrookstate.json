@@ -1,0 +1,21 @@
+{
+ "story": "Beaver Brook State Park is an undeveloped public recreation area covering 401 acres in Connecticut. The state park encompasses Bibbins Pond and features Beaver Brook running through the area. It was acquired in the 1950s using funds bequeathed by George Dudley Seymour.",
+ "matters": "The park provides a habitat for various species such as trout, bobcats, and white-footed mice. It includes Bibbins Pond, which offers fishing and a seasonal boat launch.",
+ "id": "ctbeaverbrookstate",
+ "name": "Beaver Brook State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2557,
+  "candidatesTokenCount": 107,
+  "totalTokenCount": 2664,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2557
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T00:01:59+00:00"
+}

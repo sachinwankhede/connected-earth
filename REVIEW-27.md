@@ -1,92 +1,92 @@
 # REVIEW-27.md
 
-## Seven Lakes State Park (`misevenlakes`)
+## Peaks-Kenny State Park (`mepeakskenny`)
 
-**Story** (30 words): Seven Lakes State Park is a public recreation area covering 1,434 acres in Oakland County, Michigan. It features 230 acres of water in six named lakes, including Big Seven Lake.
+**Story** (32 words): Peaks-Kenny State Park is a seasonal public recreation area in Maine, USA, covering 813 acres on the south shore of Sebec Lake. The land was donated in 1964 by Francis J. Peaks.
 
-**Why it matters** (26 words): The state park sits in the Flint River watershed, where a dam was built on Swartz Creek to create a large lake from seven small lakes.
+**Why it matters** (24 words): The state park grounds include a white sand beach at South Cove, 56 campsites, a picnic area, hiking trails, and canoe and kayak rentals.
 
-## Silver Lake State Park (`misilverlake`)
+## Range Ponds State Park (`merangeponds`)
 
-**Story** (25 words): Silver Lake State Park is a state park located in Michigan, USA. It is one of several parks of that name in the United States.
+**Story** (50 words): Range Ponds State Park is a public recreation area wrapping around the eastern end of Lower Range Pond in the town of Poland in Androscoggin County, Maine. Created in 1965 after the State Park and Recreation Commission acquired over 500 acres of land, it features mature pine and hardwood forests.
 
-**Why it matters** (18 words): The park is associated with species such as the American beaver, the white-tailed deer, and the monarch butterfly.
+**Why it matters** (33 words): The three Range Ponds are connected by narrow necks and flow into Range Brook, eventually reaching the Little Androscoggin River. The ponds support native populations of chain pickerel, white perch, and smallmouth bass.
 
-## Sleepy Hollow State Park (`misleepyhollow`)
+## Reid State Park (`mereid`)
 
-**Story** (32 words): Sleepy Hollow State Park is a public recreation area covering 2,678 acres in Clinton County, Michigan. Created in the late 1960s and opened in 1976, the park centers on man-made Lake Ovid.
+**Story** (41 words): Reid State Park is a public recreation area located on Georgetown Island in Sagadahoc County, Maine, United States. The park covers 770 acres overlooking the Atlantic Ocean and features sandy beaches, sand dunes, rocky tidepools, salt marshes, and a tidal lagoon.
 
-**Why it matters** (21 words): More than 228 bird species have been recorded in the park. Migrating waterfowl, shorebirds and passerines are drawn to Lake Ovid.
+**Why it matters** (13 words): The beaches provide essential nesting areas for endangered least terns and piping plovers.
 
-## South Higgins Lake State Park (`misouthhigginslake`)
+## Sebago Lake State Park (`mesebagolake`)
 
-**Story** (37 words): South Higgins Lake State Park is a public recreation area covering 1,364 acres in Michigan, USA. Opened in 1927, it features a mixed pine, oak and maple forest surrounding Marl Lake and portions of the Cut River.
+**Story** (39 words): Sebago Lake State Park covers 1,342 acres on the north shore of Sebago Lake in Cumberland County, Maine, USA. It opened in 1938 as one of Maine's original five state parks. The park is divided by the Songo River.
 
-**Why it matters** (30 words): The park occupies one mile of shoreline on Higgins Lake and entirely surrounds Marl Lake, offering habitat for bird species that include nesting bald eagles, migratory loons, kingfisher and turkey.
+**Why it matters** (16 words): It is a public recreation area managed by the Maine Department of Agriculture, Conservation and Forestry.
 
-## Mississippi River Floodplain (`mississippi`)
+## Trout Pond (`metroutpond`)
 
-**Story** (35 words): The Mississippi River Floodplain is located in the St. Louis region, across Missouri and Illinois. It features lakes and wetlands along the river corridor. Wildlife found here include the canvasback duck, white-tailed deer, and muskrat.
+**Story** (36 words): Trout Pond is located near Wardensville in Hardy County, West Virginia, USA, and is the state's only natural lake. It was created by a sinkhole that filled with water from mountain streams running off Long Mountain.
 
-**Why it matters** (28 words): The area is an important element of the Mississippi Flyway, which is a bird migration route used by about 40% of all North American migrating waterfowl and shorebirds.
+**Why it matters** (24 words): The small lake is situated in the Trout Pond Recreation Area of the George Washington National Forest and has long been stocked with trout.
 
-## Tahquamenon Falls State Park (`mitahquamenonfalls`)
+## Algonac State Park (`mialgonac`)
 
-**Story** (45 words): Tahquamenon Falls State Park is a 46,179-acre public recreation area in Michigan, USA. It follows the Tahquamenon River as it passes over the Tahquamenon Falls and drains into Whitefish Bay, Lake Superior. The upper falls are also called Rootbeer Falls because of their golden-brown color.
+**Story** (27 words): Algonac State Park is located in Michigan, USA. Established in 1937, it covers 1,550 acres along the St. Clair River and features lake plain prairies and savannas.
 
-**Why it matters** (35 words): The park's upper falls are the second most voluminous vertical waterfall east of the Mississippi River, after only Niagara Falls. Cedar swamps drain into the river, and the North Country Trail passes through the park.
+**Why it matters** (23 words): The park is home to 22 species of plants, birds and butterflies classified by the state as endangered, threatened, or of special concern.
 
-## Thompson's Harbor State Park (`mithompsonsharbor`)
+## Cheboygan State Park (`micheboygan`)
 
-**Story** (55 words): Thompson's Harbor State Park is a remote and largely undeveloped public recreation area covering 5,109 acres in Presque Isle County, Michigan. It features seven point five miles of pristine shoreline, limestone cobble beaches, deep sand dunes, and a varying terrain of second growth forest. The park was designated a Michigan dark sky preserve in 2016.
+**Story** (36 words): Cheboygan State Park is a 1,250-acre public recreation area in Michigan, United States, on Lake Huron. Officially created in 1960, the state park features nearly four miles of shoreline, forest trails, and views of historic lighthouses.
 
-**Why it matters** (27 words): The park's flora and fauna include a large population of dwarf lake iris as well as more than one hundred bird species, coyotes, deer, and black bear.
+**Why it matters** (24 words): The park provides habitat and food sources for various wildlife species, including the snowshoe hare, which eats local plants like balsam fir and tamarack.
 
-## Warren Dunes State Park (`miwarrendunes`)
+## Craig Lake State Park (`micraiglake`)
 
-**Story** (40 words): Warren Dunes State Park is a public recreation area located along the eastern shore of Lake Michigan in Berrien County, Michigan. It covers 1,500 acres and features large sand dunes including Tower Hill, which stands 240 feet above Lake Michigan.
+**Story** (39 words): Craig Lake State Park is a remote public recreation area covering 9,732 acres in Baraga County in the Upper Peninsula of the state of Michigan. The state park features several lakes that are accessible only by foot or paddling.
 
-**Why it matters** (27 words): The dunes and beach area were preserved by a local businessman, Edward K. Warren, as a conservation measure. In 1930, the area became a Michigan state park.
+**Why it matters** (21 words): Nearby protected areas include McCormick Wilderness and two areas owned by The Nature Conservancy: Wilderness Lakes Reserve and Slate River Timberlands.
 
-## White Pine Trail State Park (`miwhitepinetrail`)
+## Grand Mere State Park (`migrandmere`)
 
-**Story** (43 words): Fred Meijer White Pine Trail State Park is a 92-mile long linear state park located in the U.S. state of Michigan, extending from northern Grand Rapids to Cadillac. The park lies on a path graded for the former Grand Rapids and Indiana Railroad.
+**Story** (38 words): Grand Mere State Park is located in the U.S. state of Michigan. Designated a National Natural Landmark in 1968, the 1,100-acre park has three geologically ancient inland lakes left behind by receding glaciers during the last ice age.
 
-**Why it matters** (28 words): The trail is connected to other trail systems in the state, including the Kent Trails system, the Musketawa Trail, and the Pere Marquette State Trail in Reed City.
+**Why it matters** (29 words): The dunes protecting the park create a relatively cool environment that supports plants not normally seen in southern Michigan, some of which are classified as rare, threatened or endangered.
 
-## Wilderness State Park (`miwilderness`)
+## Hartwick Pines State Park (`mihartwickpines`)
 
-**Story** (30 words): Wilderness State Park covers 12,800 acres in Northern Michigan, bordering Lake Michigan. It features 26 miles of shoreline, diverse forested dune and swale complexes, wetlands, camping areas, and hiking trails.
+**Story** (42 words): Hartwick Pines State Park is located in Crawford County near Grayling on the Lower Peninsula of Michigan, USA, and covers 9,335 acres. It protects an old-growth forest of white pines and red pines estimated to be between 350 and 375 years old.
 
-**Why it matters** (29 words): The state park's cobble beach areas provide an excellent habitat for the federally endangered piping plover, and it supports animals that are part of the northern Great Lakes ecosystem.
+**Why it matters** (34 words): The old growth area resembles the appearance of all Northern Michigan prior to the logging era. The state park also includes the Hartwick Pines Logging Museum, which contains artifacts of the lumber boom years.
 
-## Banning State Park (`mnbanning`)
+## Hoffmaster State Park (`mihoffmasterstatep`)
 
-**Story** (43 words): Banning State Park is a state park in Pine County, Minnesota, United States, stretched along 10 miles of the Kettle River. The park features 1.5 miles of churning rapids, dramatic sandstone rock formations, large potholes carved by the river, and Robinson Ice Cave.
+**Story** (34 words): P. J. Hoffmaster State Park is a public recreation area located in Michigan, USA. Established in 1963, the 1,200 acres of land include three miles of sand beach on the shores of Lake Michigan.
 
-**Why it matters** (22 words): Robinson Ice Cave is gated to protect the little brown bats, big brown bats, and Keen's myotis bats that hibernate in it.
+**Why it matters** (17 words): The park features a sand dune ecosystem and provides a habitat for migrating songbirds and migrating raptors.
 
-## Bear Head Lake State Park (`mnbearheadlake`)
+## Kal-Haven Trail Sesq. State Park (`mikalhaventrailses`)
 
-**Story** (47 words): Bear Head Lake State Park is a state park of Minnesota, United States, established in 1961 in Saint Louis County. It covers about 5,540 acres and entirely surrounds Bear Head Lake and three other fishing lakes, providing ready access to outdoor recreation in the Boundary Waters region.
+**Story** (27 words): Kal-Haven Trail Sesq. State Park is located in Michigan, USA. It features species such as swamp milkweed, poison sumac, American hemp, spotted cranesbill, buttonwillow, and pale bridewort.
 
-**Why it matters** (31 words): Surrounded by lightly populated forestland, the park supports a fuller range of species than many parks ringed by human development, including large mammals such as moose, black bears, and timber wolves.
+**Why it matters** (14 words): The park provides habitat recorded in GBIF for various species including birds and plants.
 
-## Cascade River State Park (`mncascaderiver`)
+## Leelanau State Park (`mileelanau`)
 
-**Story** (46 words): Cascade River State Park is a state park located near the northeastern tip of Minnesota, US. It sits in a rocky and rugged location where the Cascade River descends to meet Lake Superior, and it features many different types of wildlife including various birds and mammals.
+**Story** (37 words): Leelanau State Park is a public recreation area covering 1,550 acres on the Leelanau Peninsula in Leelanau County, Michigan. The state park encompasses the tip of the peninsula and is the home of the Grand Traverse Lighthouse.
 
-**Why it matters** (27 words): The site is connected to the Superior Hiking Trail and was originally named Cascade River State Wayside before being listed on the National Register of Historic Places.
+**Why it matters** (19 words): The park offers 8.5 miles of hiking and skiing trails, picnicking, playground, cabins, and rustic camping in Michigan, USA.
 
-## Crow Wing State Park (`mncrowwing`)
+## Ludington State Park (`miludington`)
 
-**Story** (47 words): Crow Wing State Park is a state park of Minnesota, United States, located at the confluence of the Mississippi and Crow Wing Rivers. Authorized in 1959, the area lies on an outwash plain and features oak forest, red, white, and jack pine, aspen, prairie, and wetland openings.
+**Story** (40 words): Ludington State Park occupies 4,800 acres in Michigan, USA, between Lake Michigan and Hamlin Lake. Established in 1927, the state park features the 112-foot-high Big Sable Point Lighthouse, which dates from 1876. It is crossed by the Big Sable River.
 
-**Why it matters** (30 words): The park is home to wildlife species such as coyote, white-tailed deer, eagle, beaver, hawk, muskrat, waterfowl, fox, and various songbirds. It also interprets the site of Old Crow Wing.
+**Why it matters** (34 words): The state park encompasses multiple ecosystems including sand dune, forest, wetlands, and marshlands. It contains the southern 2,820 acres of the Big Sable Dunes complex, while the Nordhouse Dunes Wilderness preserves the northern half.
 
-## Fort Snelling State Park (`mnfortsnelling`)
+## Mackinac National Park (`mimackinac`)
 
-**Story** (53 words): Fort Snelling State Park is a state park in Minnesota, USA, located at the confluence of the Mississippi and Minnesota rivers. Opened in 1962, the bulk of the park preserves the bottomland forest, rivers, and backwater lakes below the river bluffs. Abundant wildlife includes white-tailed deer, fox, woodchuck, badger, skunk, turkey, and coyote.
+**Story** (41 words): Mackinac National Park was a United States national park that existed from 1875 to 1895 on Mackinac Island in northern Michigan. It covered 1,044 acres and was created in response to the growing popularity of the island as a summer resort.
 
-**Why it matters** (40 words): Both the state park and historic fort structure are part of the Mississippi National River and Recreation Area, a National Park Service site. Trails connect the park to the Minnesota Valley National Wildlife Refuge, Minnehaha Park, and regional trail systems.
+**Why it matters** (28 words): It was the second U.S. national park after Yellowstone National Park. In 1895, it was turned over to the state of Michigan and became Mackinac Island State Park.
 

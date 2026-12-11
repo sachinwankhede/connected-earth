@@ -1,0 +1,21 @@
+{
+ "story": "Yatesville Lake State Park in Kentucky occupies a peninsula on Yatesville Lake, an impoundment of Blaine Creek in the eastern part of the commonwealth. The park features an 18-hole golf course, boating, fishing and swimming, campsites, and hiking trails.",
+ "matters": "Yatesville Lake covers 2,300 acres and has three islands. Animals like the Northern Cardinal and Eastern black kingsnake live in the area.",
+ "id": "kyyatesvillelake",
+ "name": "Yatesville Lake State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2378,
+  "candidatesTokenCount": 103,
+  "totalTokenCount": 2481,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2378
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T00:06:12+00:00"
+}

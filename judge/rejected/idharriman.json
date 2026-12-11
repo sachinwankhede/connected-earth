@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the park is situated on the 11,000-acre Harriman Wildlife Refuge, but the source text states it is situated on the 11,000-acre Harriman State Park (which is the park itself, not a separate refuge)."
+ ],
+ "reason": "The text incorrectly identifies the park as being located on a 'Harriman Wildlife Refuge', whereas the source text clarifies that the park itself is the 11,000-acre area.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Harriman State Park is a public recreation area situated on the 11,000-acre Harriman Wildlife Refuge in eastern Idaho, United States. It serves as a habitat for various wildlife, including elk, moose, sandhill cranes, trumpeter swans, and the occasional black or grizzly bear. Henrys Fork, a fly-fishing stream of note, winds through park meadows for eight miles.",
+ "matters": "Two-thirds of the trumpeter swans that winter in the contiguous United States spend the season in Harriman State Park. The state park is located within the Henry's Fork Caldera, which is part of the Greater Yellowstone Ecosystem.",
+ "id": "idharriman",
+ "name": "Harriman State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3471,
+  "candidatesTokenCount": 128,
+  "totalTokenCount": 3599,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3471
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T00:11:42+00:00",
+ "rejected": "The text claims the park is situated on the 11,000-acre Harriman Wildlife Refuge, but the source text states it is situated on the 11,000-acre Harriman State Park (which is the park itself, not a separate refuge)."
+}

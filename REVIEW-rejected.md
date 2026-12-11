@@ -252,6 +252,12 @@ Story: Fisherman's Island State Park is a public recreation area of 2,678 acres 
 
 Why: The park features rolling dunes and bogs of cedar and black spruce, and is operated by the Michigan Department of Natural Resources.
 
+## Forestville Mystery Cave State Park (`mnforestvillemyste`) - matters has 44 words (limit 40)
+
+Story: Forestville Mystery Cave State Park is a state park in Minnesota. It occupies approximately 3,170 acres and contains Mystery Cave, the state's longest cave, which features stalactites, stalagmites, and underground pools. Below ground, the cave has over 13 miles of passages in two rock layers.
+
+Why: The park is in the Driftless Area, noted for its karst topography, which includes sinkholes and caves. It contains a range of wildlife, from relatively rare species such as glacial snails and timber rattlesnakes to common species and at least 175 species of birds.
+
 ## Tettegouche State Park (`mntettegouche`) - names not in the research text: States, United
 
 Story: Tettegouche State Park is a Minnesota state park on the north shore of Lake Superior in the United States. Covering 9,346 acres, it contains six inland lakes and four waterfalls. Wildlife seen here includes the white-tail deer, beaver, and black bear.

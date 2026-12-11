@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for a general audience, including children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Sacred Falls State Park is located in Hauʻula on the North Shore of the Hawaiian island of Oʻahu. Traditionally named Kaliuwaʻa, the closed state park encompasses Kaluanui gulch and the waterfalls at its end.",
+ "matters": "The park is associated with much Hawaiian lore, including the story of the demigod Kamapuaʻa. The steep and narrow canyon environment and weathered volcanic rock create long-term landslide hazards.",
+ "id": "hisacredfalls",
+ "name": "Sacred Falls State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3886,
+  "candidatesTokenCount": 50,
+  "totalTokenCount": 3936,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3886
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T00:11:21+00:00"
+}

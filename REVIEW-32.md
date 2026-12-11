@@ -1,92 +1,92 @@
 # REVIEW-32.md
 
-## Trail of Tears State Park (`motrailoftears`)
+## Lake Wappappello State Park (`molakewappappello`)
 
-**Story** (35 words): Trail of Tears State Park stands as a memorial in Cape Girardeau County, Missouri. It covers 3,415 acres bordering the Mississippi River. The state park features exhibits about the Trail of Tears and local wildlife.
+**Story** (22 words): Lake Wappappello State Park is located in Missouri, USA. It is part of the state parks and state historic sites in Missouri.
 
-**Why it matters** (24 words): The state park serves as a public recreation area and memorial to those Cherokee Native Americans who died on the Cherokee Trail of Tears.
+**Why it matters** (27 words): In the U.S. state of Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
-## Wakonda State Park (`mowakonda`)
+## Lewis and Clark State Park (`molewisandclark`)
 
-**Story** (34 words): Wakonda State Park is a public recreation area covering 1,054 acres near La Grange in Lewis County, Missouri. Established in 1960, the park features water recreation on six small lakes created by open-pit mining.
+**Story** (12 words): Lewis and Clark State Park is a forest located in Missouri, USA.
 
-**Why it matters** (19 words): The park occupies one of the few remaining sand prairie areas found along the central and northern Mississippi River.
+**Why it matters** (27 words): In the U.S. state of Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
-## Washington State Park (`mowashington`)
+## Long Branch State Park (`molongbranch`)
 
-**Story** (39 words): Washington State Park covers 2,157 acres in Washington County in the central eastern part of Missouri, on the eastern edge of the Ozarks. It is noted for its Native American rock carvings and finely crafted stonework from the 1930s.
+**Story** (53 words): Long Branch State Park occupies 1,828 acres adjacent to the Long Branch Reservoir in Macon County, Missouri. Created in 1983, the public recreation area consists of three units located some two miles west of Macon. The large public acreage surrounding the lake provides opportunities for viewing white-tailed deer, wild turkey, and migratory waterfowl.
 
-**Why it matters** (29 words): The park preserves petroglyphs believed to have been made around 1000 to 1600 CE by prehistoric Native Americans, making up almost 75 percent of the known petroglyphs in Missouri.
+**Why it matters** (19 words): The park provides opportunities for viewing white-tailed deer, wild turkey, and migratory waterfowl in the U.S. state of Missouri.
 
-## Weston Bend State Park (`mowestonbend`)
+## Meramec State Park (`momeramec`)
 
-**Story** (44 words): Weston Bend State Park is a public recreation area covering 1,133 acres on the east bank of the Missouri River in Platte County, Missouri. The topography of the entire park is hilly and forested, featuring scenic river views, trails, picnicking facilities, and a campground.
+**Story** (37 words): Meramec State Park is a public recreation area located near Sullivan, Missouri, along the Meramec River. Acquired by the state in 1927, the park features diverse ecosystems such as hardwood forests and glades, alongside over 40 caves.
 
-**Why it matters** (29 words): The park preserves a portion of the Missouri River landscape where historical tobacco farming once took place, leaving behind a surviving tobacco barn that is now an enclosed shelter.
+**Why it matters** (33 words): The park borders the Meramec Conservation Area. It was once threatened by a dam project that would have permanently flooded much of the area and imperiled many species, including the endangered Indiana bat.
 
-## George P. Cossar State Park (`msgeorgepcossar`)
+## Middle Mississippi River National Wildlife Refuge (`momiddlemississippi`)
 
-**Story** (35 words): George P. Cossar State Park is a public recreation area in Mississippi. It opened in 1966 as Yocona Ridge State Park and was renamed in 1979. It is located on the shores of Enid Lake.
+**Story** (38 words): The Middle Mississippi River National Wildlife Refuge is located on the Mississippi River downstream from St. Louis, Missouri, and was established in May 2000. It consists of three parcels of Mississippi River bottomland, nearly all of it wetland.
 
-**Why it matters** (18 words): Enid Lake features boating, waterskiing, and fishing. The world record crappie was caught in Enid Lake in 1954.
+**Why it matters** (30 words): This refuge was created in response to the Great Flood of 1993, and the Fish and Wildlife Service plans to slowly return the parcels to the status of semi-natural bottomlands.
 
-## Great River Road State Park (`msgreatriverroad`)
+## Morris State Park (`momorris`)
 
-**Story** (48 words): Great River Road State Park is a public recreation area located in Mississippi, USA. It is situated off Mississippi Highway 1 in the southwest corner of the city of Rosedale. The day-use state park features boating and fishing on 25-acre Perry Martin Lake, picnicking facilities, and a playground.
+**Story** (29 words): Morris State Park is a public recreation area consisting of 161 acres in Dunklin County, Missouri. It was donated to the state in 1999 by businessman Jim D. Morris.
 
-**Why it matters** (25 words): The park is a public recreation area managed by the city of Rosedale. It features 25-acre Perry Martin Lake, which provides boating and fishing activities.
+**Why it matters** (19 words): The state park preserves a section of Crowley's Ridge, a unique geologic feature of southeast Missouri and northeast Arkansas.
 
-## Holmes County State Park (`msholmescounty`)
+## Onondaga Cave State Park (`moonondagacave`)
 
-**Story** (37 words): Holmes County State Park is a public recreation area in Mississippi, USA, located six miles southwest of Durant. Development was begun in 1935 by the CCC. The state park features two lakes, English Lake and Odum Lake.
+**Story** (40 words): Onondaga Cave State Park is a Missouri state park located on the Meramec River approximately 5 miles southeast of the village of Leasburg. The park was established in 1982. Park activities include cave tours, camping, fishing, hiking, picnicking, and swimming.
 
-**Why it matters** (19 words): The park is significant for its 1930s rustic style architecture, with buildings designed to integrate with the natural landscape.
+**Why it matters** (28 words): The park features a cave system whose name was chosen in 1904 and named for an Iroquois tribe, with the translation of Onondaga meaning People of the Mountain.
 
-## Hugh White State Park (`mshughwhite`)
+## Ozark Cavefish National Wildlife Refuge (`moozarkcavefish`)
 
-**Story** (34 words): Hugh White State Park is a public recreation area located off Mississippi Highway 8, five miles east of Grenada in Mississippi, USA. It is named after Hugh L. White, a former governor of Mississippi.
+**Story** (38 words): The Ozark Cavefish National Wildlife Refuge is a 40-acre National Wildlife Refuge located in Lawrence County, Missouri, west of Springfield. The United States Fish and Wildlife Service acquired the land in 1991 to protect the endangered Ozark cavefish.
 
-**Why it matters** (11 words): The park features boating, waterskiing, and fishing on 64,000-acre Grenada Lake.
+**Why it matters** (19 words): The refuge is home to the endangered Ozark cavefish, and Turnback Cave provides habitat for the endangered gray bat.
 
-## John W. Kyle State Park (`msjohnwkyle`)
+## Pershing State Park (`mopershing`)
 
-**Story** (29 words): John W. Kyle State Park is a public recreation area in Mississippi, USA. It is located on Sardis Reservoir, east of Sardis, and is named after John W. Kyle.
+**Story** (48 words): Pershing State Park is a public recreation area covering more than 5,000 acres in Linn County, Missouri, USA. The state park features meandering Locust Creek with its wet prairie, marshes, and bottomland forests, and it includes two burial mounds estimated to be between 1,000 and 2,000 years old.
 
-**Why it matters** (25 words): The park features boating and fishing on 98,000-acre Sardis Reservoir, alongside 200 campsites, 20 cabins, a visitors center, a picnic area, and a golf course.
+**Why it matters** (30 words): The trail area has been designated an Important Bird Area by the National Audubon Society, and the Locust Creek Riparian Trail links the park to the Fountain Grove Conservation Area.
 
-## Lake Lincoln State Park (`mslakelincoln`)
+## Pilot Knob National Wildlife Refuge (`mopilotknob`)
 
-**Story** (31 words): Lake Lincoln State Park is a state park in the U.S. state of Mississippi, located southeast of Wesson. It features 550-acre Lake Lincoln where visitors can boat, swim, waterski, and fish.
+**Story** (42 words): Pilot Knob National Wildlife Refuge covers the 90-acre summit of Pilot Knob in Missouri, USA. The mountain features a large deposit of iron ore in its upper regions. The summit is home for nearly one-third of the world population of Indiana bats.
 
-**Why it matters** (16 words): The park provides a nature trail, picnic areas, and overnight camping facilities for visitors in Mississippi.
+**Why it matters** (32 words): The refuge matters because the bats hibernate in the abandoned mine workings left from 19th-century mining. The land is closed to the public to protect the habitat for the endangered Indiana bat.
 
-## Lake Lowndes State Park (`mslakelowndes`)
+## Pomme de Terre State Park (`mopommedeterre`)
 
-**Story** (26 words): Lake Lowndes State Park is a public recreation area located in Mississippi, USA. It features 150-acre Lowndes Lake and seven miles of hiking and equestrian trails.
+**Story** (37 words): Pomme de Terre State Park is a public recreation area located on Pomme de Terre Lake in Hickory County in Missouri, USA. It consists of 734.44 acres and features a marina, campgrounds, swimming beaches, and hiking trails.
 
-**Why it matters** (15 words): The state park provides a public recreation area with boating, waterskiing, fishing, campsites, and cabins.
+**Why it matters** (25 words): The park is located in Missouri, USA and is part of a state parks system that includes thousands of campsites, cabins, and miles of trails.
 
-## LeFleur's Bluff State Park (`mslefleursbluff`)
+## Prairie State Park (`moprairie`)
 
-**Story** (44 words): LeFleur's Bluff State Park is a public recreation area located on the banks of the Pearl River within the city limits of Jackson, Mississippi. The state park is home to a 50-acre lake, the Mississippi Museum of Natural Science, and the Mississippi Children's Museum.
+**Story** (37 words): Prairie State Park is located in Barton County, Missouri, encompassing nearly 4,000 acres of grasslands and woodlands. Captive wild bison and elk roam the park, with the bison herd containing about 100 individuals as of spring 2021.
 
-**Why it matters** (32 words): The Mississippi Museum of Natural Science features aquariums, habitat exhibits, and nature trails featuring the flora and fauna of Mississippi, including twenty-one outdoor nature exhibits managed by the museum within the park.
+**Why it matters** (32 words): The state park preserves much of the few remaining acres of tallgrass prairie in the state. It is in the central forest-grasslands transition ecoregion of the temperate grasslands, savannas and shrublands biome.
 
-## Legion Lake State Park (`mslegionlake`)
+## Roaring River State Park (`moroaringriver`)
 
-**Story** (23 words): Legion Lake State Park is located in Mississippi, USA. It is home to species such as the coyote, eastern redbud, and tufted titmouse.
+**Story** (36 words): Roaring River State Park is a public recreation area covering 4,294 acres in Barry County, Missouri. The original park was acquired in 1923 after Thomas Mark "Doc" Sayman purchased and turned over land to the state.
 
-**Why it matters** (17 words): The park provides a habitat for various recorded species including plants, birds, and insects in Mississippi, USA.
+**Why it matters** (23 words): The state park offers trout fishing on the Roaring River, hiking on seven different trails, and the seasonally open Ozark Chinquapin Nature Center.
 
-## Leroy Percy State Park (`msleroypercy`)
+## Robertsville State Park (`morobertsville`)
 
-**Story** (35 words): Leroy Percy State Park is located in Mississippi, USA, west of Hollandale. It is the state's oldest state park, and construction began in 1934. Its natural beauty includes cypress trees, ancient oaks, and artesian springs.
+**Story** (37 words): Robertsville State Park is a public recreation area bordering the Meramec River in unincorporated Robertsville in Franklin County, Missouri. The state park covers 1,225 acres and includes a boat launch, campground, playground, picnic shelters, and hiking trails.
 
-**Why it matters** (17 words): Alligators can be viewed in Alligator Lake. Visitors can enjoy boating, fishing, hunting, and a nature trail.
+**Why it matters** (19 words): The land was once owned by Edward James Roberts, who moved to the area at age 14 in 1831.
 
-## Paul B. Johnson State Park (`mspaulbjohnson`)
+## Rock Bridge Memorial State Park (`morockbridgememori`)
 
-**Story** (30 words): Paul B. Johnson State Park is a public recreation area located in Mississippi, USA. Situated on rolling hills with southern yellow pines, oaks, and flowering dogwoods, it features Geiger Lake.
+**Story** (44 words): Rock Bridge Memorial State Park is a geological preserve and public recreation area located in Boone County, Missouri. Opened in 1967, the 2,273-acre state park is home to 12 caves and features karst landforms including sinkholes, an underground stream, and a natural rock bridge.
 
-**Why it matters** (24 words): The park provides a 225-acre lake stocked with largemouth bass, bluegill, shellcracker, crappie, and channel catfish, and offers various recreational activities and camping facilities.
+**Why it matters** (18 words): The park is the only known home of Kenkia glandulosa, a flatworm commonly known as the pink planarian.
 

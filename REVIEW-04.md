@@ -1,5 +1,11 @@
 # REVIEW-04.md
 
+## Pinnacle Mountain State Park (`arpinnaclemountain`)
+
+**Story** (40 words): Pinnacle Mountain State Park is a 2,356-acre state park located in Pulaski County, Arkansas just outside of Little Rock. The main attraction is Pinnacle Mountain, an iconic landmark surrounded by the bottomlands of the Big Maumelle and Little Maumelle rivers.
+
+**Why it matters** (29 words): The park preserves 2,356 acres set aside for various purposes including environmental education, outdoor recreation, and preservation, and connects to nearby areas like Lake Maumelle and the Ouachita Trail.
+
 ## Toltec Mounds Archeological State Park (`artoltecmoundsarch`)
 
 **Story** (33 words): Toltec Mounds Archeological State Park is an archaeological site located in Arkansas, USA. It protects an 18-mound complex with the tallest surviving prehistoric mounds in Arkansas, situated on the banks of Mound Lake.
@@ -17,6 +23,12 @@
 **Story** (34 words): Withrow Springs State Park is a 786-acre public recreation area with campgrounds and hiking trails located five miles north of Huntsville, Arkansas. It serves as a put-in for float trips on War Eagle Creek.
 
 **Why it matters** (18 words): It is located in Arkansas, USA, and serves as a public recreation area featuring campgrounds and hiking trails.
+
+## Cattail Cove State Park (`azcattailcove`)
+
+**Story** (32 words): Cattail Cove State Park is a state park of Arizona, United States, on the shore of Lake Havasu. The park is located on Arizona State Route 95 in far southern Mohave County.
+
+**Why it matters** (19 words): The park is public land managed by the Arizona State Parks, and available to the public for recreational purposes.
 
 ## Dead Horse Ranch State Park (`azdeadhorseranch`)
 
@@ -54,6 +66,12 @@
 
 **Why it matters** (16 words): The Arroyo-Camino Interpretive Garden displays local desert flora, while Windsor Beach includes picnic tables and grills.
 
+## McFarland State Historic Park (`azmcfarlandstatehi`)
+
+**Story** (33 words): McFarland State Historic Park is located in downtown Florence, Arizona. The park consists of a preserved courthouse and other buildings dating to the Arizona Territory period, with the original structure built in 1878.
+
+**Why it matters** (21 words): It commemorates Ernest McFarland, who was successively a US Senator, Governor of Arizona, and Chief Justice of the Arizona Supreme Court.
+
 ## Oracle State Park (`azoracle`)
 
 **Story** (45 words): Oracle State Park preserves 3,948 acres in Arizona, United States, in the northeastern foothills of the Santa Catalina Mountains. It serves as a wildlife refuge and features more than 15 miles of hiking trails. Animals such as ringtails, cougars, and mule deer inhabit the park.
@@ -71,22 +89,4 @@
 **Story** (42 words): Picacho Peak State Park is located in Arizona, USA. Its summit rises to 3,374 feet above mean sea level. The park features an unspoiled Sonoran Desert setting and is celebrated for wildflowers that appear mid-February to early April following good winter rain.
 
 **Why it matters** (27 words): The park provides an unspoiled Sonoran Desert setting with trails aided by cables and catwalks that form some of the few via ferrata in the United States.
-
-## Red Rock State Park (`azredrock`)
-
-**Story** (31 words): Red Rock State Park covers 286 acres of Arizona, featuring a red sandstone canyon near Sedona. The park includes a stretch of Oak Creek and serves as an environmental education facility.
-
-**Why it matters** (33 words): The rich riparian zone along the creek supports a diverse array of species, including rare native fish and the threatened Sonora mud turtle. Lower Oak Creek has been designated an Important Bird Area.
-
-## Riordan Mansion State Historic Park (`azriordanmansionst`)
-
-**Story** (37 words): Riordan Mansion State Historic Park is located in Flagstaff, Arizona, USA, and covers 5 acres of forest. It preserves a thirteen thousand square foot duplex mansion built in 1904 by lumber baron brothers Timothy and Michael Riordan.
-
-**Why it matters** (22 words): The park preserves the historic duplex home of lumber barons who played a role in the development of Flagstaff and northern Arizona.
-
-## Slide Rock State Park (`azsliderock`)
-
-**Story** (47 words): Slide Rock State Park is located in Oak Creek Canyon in Arizona, United States. It takes its name from a natural water slide formed by the slippery bed of Oak Creek. The park is located on Coconino National Forest land and contains a 43-acre working apple farm.
-
-**Why it matters** (32 words): The park contains the Pendley Homestead Historic District, which is one of the few homesteads still preserved in Oak Creek Canyon. Red rock formations typical of the region also surround the park.
 

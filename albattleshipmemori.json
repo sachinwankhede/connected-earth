@@ -1,0 +1,21 @@
+{
+ "story": "Battleship Memorial Park is a military history park and museum on the western shore of Mobile Bay in Mobile, Alabama. The park was listed on the Alabama Register of Landmarks and Heritage on October 28, 1977. Its notable aircraft and museum ships include the battleship USS Alabama and submarine USS Drum.",
+ "matters": "The park houses historic museum ships and aircraft, and includes memorials for the Korean War and Vietnam War. Living history crew drills are held six times a year by World War II reenactors.",
+ "id": "albattleshipmemori",
+ "name": "Battleship Memorial Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2374,
+  "candidatesTokenCount": 117,
+  "totalTokenCount": 2491,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2374
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T00:00:55+00:00"
+}

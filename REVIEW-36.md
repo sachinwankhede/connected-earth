@@ -1,92 +1,92 @@
 # REVIEW-36.md
 
-## Pioneer State Library Park (`ndpioneerstatelibr`)
+## Dismal Swamp State Park (`ncdismalswamp`)
 
-**Story** (25 words): Pioneer State Library Park is located in North Dakota, USA. It is home to various species including the American Robin, House Sparrow, and Fox squirrel.
+**Story** (46 words): Dismal Swamp State Park is a North Carolina state park located in Camden County, North Carolina, on the North Carolina/Virginia border. Created in 1974 and opened in 2008, it covers 14,432 acres of protected land. Blackberry and blueberry patches line the trails, attracting American black bears.
 
-**Why it matters** (22 words): The park supports local wildlife interactions, such as the Black-capped Chickadee eating Common sunflower and the Hunt Bumble Bee eating Spear Thistle.
+**Why it matters** (22 words): The park provides a habitat for several rare species, including white cedars that support nesting black-throated green warblers and Hessel's hairstreak butterflies.
 
-## Turtle River State Park (`ndturtleriver`)
+## Elk Knob State Park (`ncelkknob`)
 
-**Story** (43 words): Turtle River State Park is a public recreation area occupying 775 acres on the Turtle River, two miles north of the community of Arvilla in Grand Forks County, North Dakota. Established in 1934, the state park saw development by the Civilian Conservation Corps.
+**Story** (46 words): Elk Knob State Park covers 4,423 acres in Watauga County, North Carolina, in the United States. Opened in 2003, it protects Elk Knob, the third highest peak in Watauga County. The park provides a habitat for the American black bear, bobcat, white-tailed deer, and wild turkeys.
 
-**Why it matters** (18 words): The park provides a public recreation area where activities include camping, cross-country skiing, fishing, hiking, and mountain biking.
+**Why it matters** (38 words): It is home to the headwaters of the North Fork New River, a tributary of the New River, one of the oldest rivers in the world. The location atop an amphibolite peak supports rare plants and diverse species.
 
-## Chadron State Park (`nechadron`)
+## Eno River State Park (`ncenoriver`)
 
-**Story** (41 words): Chadron State Park is a public recreation area located in Nebraska, USA, in the northwestern portion of the state. Opened in 1921, it is Nebraska's oldest state park. The park includes a portion of the Pine Ridge escarpment and Chadron Creek.
+**Story** (40 words): Eno River State Park covers 4,319 acres of Durham and Orange Counties in North Carolina, USA. Together with an adjoining city park, it preserves over 14 miles of the Eno River. It features hiking trails, canoe launches, and historic structures.
 
-**Why it matters** (31 words): The park is wooded with ponderosa pine throughout and cottonwood trees near the creek and lagoon. It includes a portion of the Pine Ridge escarpment and provides habitat for various species.
+**Why it matters** (29 words): Efforts to protect the area started after a reservoir was proposed in the river valley. The state approved the park in 1973 to preserve the river and surrounding lands.
 
-## Eugene T. Mahoney State Park (`neeugenetmahoney`)
+## Gorges State Park (`ncgorges`)
 
-**Story** (35 words): Eugene T. Mahoney State Park is a public recreation area located on the Platte River in Nebraska, USA, near Ashland. Opened in 1991, the park features a 70-foot observation tower overlooking the Platte River Valley.
+**Story** (40 words): Gorges State Park is a North Carolina state park in Transylvania County, North Carolina in the United States. It is a 7,709-acre state park that stands as a second growth forest and is home to black bear and white-tailed deer.
 
-**Why it matters** (19 words): The park provides habitat and feeding interactions for species such as the Northern Cardinal, American Robin, and Eastern cottontail.
+**Why it matters** (31 words): Along with other conservation lands, it is part of a conservation corridor stretching along the NC/SC state line and provides the principal access to the Horsepasture River on adjoining public lands.
 
-## Indian Cave State Park (`neindiancave`)
+## Hanging Rock State Park (`nchangingrock`)
 
-**Story** (45 words): Indian Cave State Park is a public recreation and historic preservation area covering nearly 3,400 acres along the Missouri River in southeast Nebraska. The state park preserves a cave with prehistoric petroglyphs as well as the partially reconstructed village of St. Deroin established in 1853.
+**Story** (41 words): Hanging Rock State Park is a 9,011-acre North Carolina state park located in Stokes County in the United States. Established in 1936, the park features scenic ridges, waterfalls, and Moore's Knob, which is the highest point in the Sauratown Mountain Range.
 
-**Why it matters** (28 words): The state park preserves a cave with prehistoric petroglyphs that are believed to be several thousand years old. It also includes part of the former Nemaha Half-Breed Reservation.
+**Why it matters** (32 words): Due to its unique location, the park is home to flora more commonly found in the westernmost part of the state, as well as the rare Wehrle's salamander and nesting peregrine falcons.
 
-## Niobrara State Park (`neniobrara`)
+## Lake James State Park (`nclakejames`)
 
-**Story** (45 words): Niobrara State Park is located in the northeast corner of Nebraska at the confluence of the Missouri and Niobrara rivers. The present-day site opened in 1987 after the purchase of 1,231 acres of higher land. White-tailed deer and wild turkeys roam the park by day.
+**Story** (38 words): Lake James State Park is a North Carolina state park located in Burke and McDowell counties, North Carolina in the United States near Nebo, North Carolina. Started in 1987, it covers 3,743 acres and borders 6,510-acre Lake James.
 
-**Why it matters** (19 words): The park includes the Niobrara River Bridge, a decommissioned railroad bridge listed on the National Register of Historic Places.
+**Why it matters** (20 words): The further conservation, preservation, and protection of the park is formally supported by the Friends of Lake James State Park.
 
-## Platte River State Park (`neplatteriver`)
+## Lake Phelps State Lake (`nclakephelpsstatel`)
 
-**Story** (45 words): Platte River State Park is a public recreation area encompassing 453 acres on the southern bluffs of the Platte River two miles west of Louisville, Nebraska. Created on August 13, 1982, the state park has a relatively steep, rolling topography with much of it forested.
+**Story** (24 words): Lake Phelps State Lake is located in North Carolina, USA. Animals recorded near the park location include the black bear and the timber rattlesnake.
 
-**Why it matters** (24 words): The state park is part of the Platte River Valley, where improvements have been announced to upgrade visitor experiences at four public recreation areas.
+**Why it matters** (17 words): The park provides a habitat for various species recorded within about 4.0 km of the park location.
 
-## Ponca State Park (`neponca`)
+## Lake Waccamaw State Park (`nclakewaccamaw`)
 
-**Story** (43 words): Ponca State Park is a public recreation area located on the banks of the Missouri River in northeastern Nebraska, USA. Created in 1934, its approximately 2,100 acres are situated among high bluffs and steep, forested hills adjacent to the Missouri National Recreational River.
+**Story** (34 words): Lake Waccamaw State Park is a North Carolina state park located in Columbus County, United States, near the town of Lake Waccamaw. It covers 2,398-acre along the shores of Lake Waccamaw, a Carolina bay.
 
-**Why it matters** (35 words): The park is noted for its biodiversity, where eastern woodland flowers grow among prairie plants. It is also known for concentrations of waterfowl that congregate during spring and fall migrations, along with wintering bald eagles.
+**Why it matters** (28 words): The U.S. Geological Survey has interpreted the Carolina Bays as relict thermokarst lakes that formed several thousands of years ago when the climate was colder, drier, and windier.
 
-## Smith Falls State Park (`nesmithfalls`)
+## Lumber River State Park (`nclumberriver`)
 
-**Story** (40 words): Smith Falls State Park covers 250 acres in Nebraska, USA, and features the highest waterfall in the state at 63 feet. The narrow canyon provides a cool, sheltered microclimate that is home to paper birch and a grove of aspens.
+**Story** (50 words): Lumber River State Park is located in North Carolina's Coastal Plain. Established in 1989, it covers 13,659 acres along a 115-mile stretch of the Lumber River. The area provides a habitat for plants and animals such as the American alligator, white-tailed deer, American black bear, beavers, and northern river otters.
 
-**Why it matters** (32 words): The cool canyons along the Niobrara River shelter boreal forest trees that survived from the ice age climate when the glaciers retreated. Warming temperatures now threaten the continued survival of these trees.
+**Why it matters** (34 words): The park is along the Lumber River, which is the only blackwater river in North Carolina to be designated as a National Wild and Scenic River by the United States Department of the Interior.
 
-## Cathedral Ledge State Park (`nhcathedralledge`)
+## Medoc Mountain State Park (`ncmedocmountain`)
 
-**Story** (24 words): Cathedral Ledge State Park is located in New Hampshire, USA. Species found in the park include the striped maple, pitch pine, and black-capped chickadee.
+**Story** (43 words): Medoc Mountain State Park is a 3,893-acre North Carolina state park in Halifax County. It includes the 325-foot peak Medoc Mountain, which is the core of what was once a mighty range of mountains formed by volcanic action about 350 million years ago.
 
-**Why it matters** (17 words): The park hosts recorded interactions between species such as the black-capped chickadee and the eastern white pine.
+**Why it matters** (39 words): The park sits near the fall line where the hard rocks of the foothills give way to the softer rocks of the coastal plain, and its high ridge and creek slopes are the only local areas not extensively cultivated.
 
-## Crawford Notch State Park (`nhcrawfordnotch`)
+## Morrow Mountain State Park (`ncmorrowmountain`)
 
-**Story** (51 words): Crawford Notch State Park is located on U.S. Highway 302, in northern New Hampshire, between Bretton Woods and Bartlett. The 5,775-acre park occupies the center of Crawford Notch, a major pass through the White Mountains. Hiking trails in the park lead to popular destinations such as Ripley Falls and Arethusa Falls.
+**Story** (49 words): Morrow Mountain State Park is a state park in Stanly County, North Carolina, U.S., located within the Uwharrie Mountains. Development began in the 1930s, and the park opened to the public in the summer of 1939. It is named for James McKnight Morrow, who donated land to the State.
 
-**Why it matters** (16 words): The park includes the Willey House historical site and the Dry River Campground with 36 sites.
+**Why it matters** (24 words): The park contains the Yadkin-Pee Dee River, one of central North Carolina's largest river systems. It also preserves ancient volcanic rocks and regional history.
 
-## Dixville Notch State Park (`nhdixvillenotch`)
+## Pettigrew State Park (`ncpettigrew`)
 
-**Story** (45 words): Dixville Notch State Park is a park in northern New Hampshire, United States. It encompasses 127 acres in Dixville Township where New Hampshire State Route 26 passes through a mountain gap. The park features a scenic gorge, waterfalls on two mountain brooks, and hiking trails.
+**Story** (44 words): Pettigrew State Park is a North Carolina State Park in Tyrrell and Washington counties, United States. Covering 5,951 acres around Lake Phelps and the Scuppernong River, it surrounds one of the oldest lakes in the eastern United States and features an abundance of wildlife.
 
-**Why it matters** (27 words): The notch itself forms the boundary between the Connecticut River and Androscoggin River watersheds. It features a short steep-walled gorge that separates Dixville Peak and Cave Mountain.
+**Why it matters** (34 words): Lake Phelps is a primary wintering location for several types of waterfowl, including Canada geese and Tundra swans. The park also shelters woodland creatures commonly found along the east coast of the United States.
 
-## Echo Lake State Park (`nhecholake`)
+## Raven Rock State Park (`ncravenrock`)
 
-**Story** (49 words): Echo Lake State Park is a public recreation area in North Conway, New Hampshire, that features 15.7-acre Echo Lake and two rock ledges with scenic views, Cathedral Ledge and White Horse Ledge. In 1899 and 1900, the ledges were purchased and later deeded to the State of New Hampshire.
+**Story** (44 words): Raven Rock State Park is a North Carolina state park located in the United States along the banks of the Cape Fear River. It features an immense crystalline structure called Raven Rock that rises to 150 feet and stretches for more than a mile.
 
-**Why it matters** (27 words): In 1943, the Society for the Protection of New Hampshire Forests joined with the state to raise funds to buy Echo Lake, protecting it from commercial development.
+**Why it matters** (35 words): The underlying rocks of the area were formed more than 400 million years ago by intense heat and pressure, and the park sits along the fall line where foothills give way to the coastal plain.
 
-## Forest Lake State Park (`nhforestlake`)
+## South Mountains State Park (`ncsouthmountains`)
 
-**Story** (36 words): Forest Lake State Park is a 397-acre state park located in Dalton, New Hampshire. It offers a 200-foot sandy beach on the shore of Forest Lake. Visitors can enjoy swimming, picnicking, mountain biking, fishing, and boating.
+**Story** (35 words): South Mountains State Park covers 20,949 acres in North Carolina, United States, near Connellys Springs. It includes part of the South Mountains, which are the highest peaks in the foothills of the Blue Ridge Mountains.
 
-**Why it matters** (29 words): The park provides a home for various animals including the Ruffed Grouse, Snowshoe hare, and American black bear that find food sources such as Canadian Bunchberry within the area.
+**Why it matters** (27 words): The steep, rugged mountains encompass 100,000 acres in Burke, Cleveland and Rutherford counties. Water winding through the park to the Catawba River cuts deep into the terrain.
 
-## Franconia Notch State Park (`nhfranconianotch`)
+## Stone Mountain State Park (`ncstonemountain`)
 
-**Story** (53 words): Franconia Notch State Park is a public recreation area and nature preserve in New Hampshire, United States. It straddles eight miles of Interstate 93 as it passes through a mountain pass between the Kinsman Range and Franconia Range in the White Mountains. Eagle Cliffs are named for the eagles that sometimes roost there.
+**Story** (46 words): Stone Mountain State Park is a 14,353-acre North Carolina state park in North Carolina, USA. Its centerpiece is Stone Mountain, a dome of exposed granite rising sharply over 600 feet above the surrounding terrain. The mountain is known for its barren sides and distinctive brown-gray color.
 
-**Why it matters** (25 words): The park features Eagle Cliffs where eagles sometimes roost, and it connects to nearby mountain trails including the Franconia Ridge Trail and the Appalachian Trail.
+**Why it matters** (26 words): Because the mountain is the best example of a monadnock in massive granite in North Carolina, it was designated a National Natural Landmark in May 1974.
 

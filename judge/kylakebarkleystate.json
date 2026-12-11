@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, child-friendly, and fully supported by the provided source text.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lake Barkley State Resort Park is a public recreation area on the eastern shore of Lake Barkley in Trigg County, Kentucky, United States. It sits five miles west of Cadiz.",
+ "matters": "The state park is one of three Kentucky parks near Land Between the Lakes, which is an isthmus between Kentucky Lake and Lake Barkley.",
+ "id": "kylakebarkleystate",
+ "name": "Lake Barkley State Resort Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2614,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 2656,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2614
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T00:13:07+00:00"
+}

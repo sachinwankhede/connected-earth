@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Van Riper State Park is a public recreation area located in the Upper Peninsula of the U.S. state of Michigan, covering 1,100 acres. The state park features frontage along Lake Michigamme and the Peshekee River, and is named after Dr. Paul Van Riper.",
+ "matters": "The state park provides habitat for numerous species such as the Moose, American black bear, and North American beaver, supporting a local network of wildlife.",
+ "id": "mivanriper",
+ "name": "Van Riper State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3278,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3323,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3278
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T00:15:30+00:00"
+}

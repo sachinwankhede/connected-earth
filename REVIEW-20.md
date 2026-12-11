@@ -1,5 +1,65 @@
 # REVIEW-20.md
 
+## Shades State Park (`inshades`)
+
+**Story** (44 words): Shades State Park is located in Indiana, United States, and features steep sandstone cliffs formed when Indiana was covered by ocean hundreds of millions of years ago. Sugar Creek runs through the park. Visitors can canoe and view the small, convex Silver Cascade waterfall.
+
+**Why it matters** (36 words): The park shares similar features with Turkey Run State Park, including steep ravines, slate and sandstone valleys, and small waterfalls. It also includes the Pine Hills Nature Preserve, which protects deep canyons formed by Indian Creek.
+
+## Summit Lake State Park (`insummitlake`)
+
+**Story** (30 words): Summit Lake State Park is located near New Castle in east-central Indiana, USA. The park covers 2,680 acres, including an 800-acre lake, and became Indiana's 19th state park in 1988.
+
+**Why it matters** (30 words): The park is a mix of woodlands, old fields, wetlands, and prairie restoration areas that provide a wide range of flora and fauna, including more than 100 species of birds.
+
+## Turkey Run State Park (`inturkeyrun`)
+
+**Story** (53 words): Turkey Run State Park is Indiana's second state park, located in Parke County along State Road 47. Established in 1916, it spans a forested area featuring deep gorges and sandstone canyons formed by glacial meltwaters. The park includes historical sites, a suspension bridge across Sugar Creek, and Rocky Hollow Falls Canyon Nature Preserve.
+
+**Why it matters** (29 words): The park protects a rugged gorge system carved into Mansfield sandstone by glacial waters. It shares the Sugar Creek corridor and a similar landscape with nearby Shades State Park.
+
+## Versailles State Park (`inversailles`)
+
+**Story** (46 words): Versailles State Park is an Indiana state park near the town of Versailles in Ripley County, Indiana, USA. The land was given by the National Park Service in 1943. It features Versailles Lake, which was formed in 1954 when a dam was built across Laughery Creek.
+
+**Why it matters** (24 words): It is a recreation area with fishing and boating on Versailles Lake and Laughery Creek. A covered bridge, the Busching Bridge, crosses the creek.
+
+## Cedar Bluff State Park (`kscedarbluff`)
+
+**Story** (30 words): Cedar Bluff State Park is located in Kansas, United States, and covers 850 acres. It features juniper-lined limestone bluffs and is divided into two areas straddling the Cedar Bluff Reservoir.
+
+**Why it matters** (20 words): The park includes the Bluffton Area and the Page Creek Area, providing public recreation and natural habitats in Trego County.
+
+## Cheney State Park (`kscheney`)
+
+**Story** (32 words): Cheney State Park is a state park of Kansas in the United States, completed in 1964. Located in Kingman and Reno counties, it comprises 1,913 acres and straddles the 6,800-acre Cheney Reservoir.
+
+**Why it matters** (23 words): The adjacent 5,200-acre Cheney Wildlife Area provides opportunities for wildlife watching, nature photography, and hunting, featuring a refuge set aside for migratory waterfowl.
+
+## Crawford State Park (`kscrawfordstatepar`)
+
+**Story** (39 words): Crawford State Park is located in Kansas, United States. The 500-acre park resides on a 150-acre lake built by the Civilian Conservation Corps in the 1930s. Located on the edge of the Ozarks, the park features numerous redbud trees.
+
+**Why it matters** (27 words): Crawford State Park is known as a fishing destination for channel catfish, crappie, and striped bass. An interpretive trail connects the park with the Farlington Fish Hatchery.
+
+## El Dorado State Park (`kseldorado`)
+
+**Story** (39 words): El Dorado State Park is located in Butler County, Kansas, United States, just north of El Dorado. The park sits in the scenic Flint Hills along the eastern and western shores of El Dorado Reservoir and contains 1,100 campsites.
+
+**Why it matters** (20 words): Crappie, largemouth bass, walleye, channel catfish, and flathead fishing are good in the area, offering visitors a range of choices.
+
+## Elk City State Park (`kselkcity`)
+
+**Story** (48 words): Elk City State Park is located in Montgomery County, Kansas, United States, west of Independence. The 857-acre park is adjacent to the Elk City Reservoir and the Elk City Wildlife Area. Visitors can hike trails such as the Green Thumb Nature Trail and the Table Mound Hiking Trail.
+
+**Why it matters** (30 words): The park is adjacent to the 4,500-acre Elk City Reservoir and the 12,000-acre Elk City Wildlife Area. The wildlife area offers a chance to view white-tailed deer and other animals.
+
+## Fall River State Park (`ksfallriver`)
+
+**Story** (39 words): Fall River State Park is an 1,107-acre public recreation area located in Greenwood County, Kansas, United States, southwest of the city of Toronto. Near the Flint Hills, the park features six hiking trails and the 2,450-acre Fall River Lake.
+
+**Why it matters** (16 words): The park provides a public area for activities such as camping, picnicking, swimming, boating, and waterskiing.
+
 ## Glen Elder State Park (`ksglenelder`)
 
 **Story** (55 words): Glen Elder State Park is located on the north shore of Waconda Lake in north-central Kansas in the Smoky Hills region of the Great Plains. The park sits on the reservoir, which was formed after the construction of Glen Elder Dam. It features a visitor center, hiking trails, swimming beaches, and the Waconda Heritage Village.
@@ -29,64 +89,4 @@
 **Story** (35 words): Perry State Park is a state park located in Jefferson County, near Ozawkie, Kansas, United States. Authorized by the state legislature in 1967, it features camping, a beach, hiking, and a fishing and boating area.
 
 **Why it matters** (32 words): The park is located 20 miles northeast of Topeka and was brought to fruition in 1968 through an agreement between the Kansas Parks and Resources and the U.S. Army Corps of Engineers.
-
-## Pomona State Park (`kspomona`)
-
-**Story** (36 words): Pomona State Park is located on the south shore of Pomona Lake in Osage County, Kansas, United States. Previously called Vassar State Park, it offers facilities for swimming, hiking, and picnicking across a dozen different campgrounds.
-
-**Why it matters** (14 words): The Flint Hills Trail, a 91-mile-long hiking and bicycling trail, passes near the park.
-
-## Prairie Dog State Park (`ksprairiedog`)
-
-**Story** (31 words): Prairie Dog State Park is located in Kansas, United States. Established in 1967, the 1,100-acre park holds a thriving colony of about 300 prairie dogs that were introduced in the 1980s.
-
-**Why it matters** (28 words): The park is named after the creek that feeds into the Keith Sebelius Reservoir and features historical structures including an 1890s adobe house and an 1886 school house.
-
-## Scott State Park (`ksscott`)
-
-**Story** (37 words): Lake Scott State Park is a 1,020-acre Kansas state park in Scott County, United States, established in 1928. It surrounds a spring-fed freshwater lake and is home to El Cuartelejo, the only known Indian pueblo in Kansas.
-
-**Why it matters** (31 words): The site holds the ruined Taos Pueblo, which was built in 1664 by Indians escaping Spanish colonial rule in New Mexico. The foundations were reconstructed and designated a National Historic Landmark.
-
-## Tuttle Creek State Parks (`kstuttlecreekstate`)
-
-**Story** (23 words): Tuttle Creek State Parks are located in Kansas, USA. Species recorded near the park location include chinkapinoak, fragrantsumac, ozarkheartleaf, butterflymilkw, crownvetch, and indiangrass.
-
-**Why it matters** (21 words): Recorded species at Tuttle Creek State Parks include birds and plants such as the northern cardinal, black-capped chickadee, and tufted titmouse.
-
-## Barren River Lake State Resort Park (`kybarrenriverlakes`)
-
-**Story** (46 words): Barren River Lake State Resort Park covers 1,053 acres in Barren County, Kentucky, and extends into parts of Allen County and Monroe County. Dedicated in 1965, the park features Barren River Lake, an artificial lake created with the building of a 146-foot-high dam begun in 1960.
-
-**Why it matters** (26 words): Fishing is a major attraction at this park, and the lake contains several species of fish including crappie, smallmouth bass, white bass, and big channel catfish.
-
-## Big Bone Lick State Park (`kybigbonelick`)
-
-**Story** (37 words): Big Bone Lick State Park is located at Big Bone in Boone County, Kentucky. The name of the park comes from the Pleistocene megafauna fossils found there, including mammoths drawn to the location by a salt lick.
-
-**Why it matters** (26 words): The site holds historical significance with fossil deposits of giant creatures like mammoths and mastodons, and it preserves evidence of ancient animal activity and human habitation.
-
-## Blue Licks Battlefield State Resort Park (`kybluelicksbattlef`)
-
-**Story** (41 words): Blue Licks Battlefield State Resort Park is located near Mount Olivet, Kentucky in Robertson and Nicholas counties. The park encompasses 148 acres and features a nature preserve containing a cedar glade. Animals formerly gathered here to lick salt deposits from springs.
-
-**Why it matters** (34 words): The park features a nature preserve that is home to the federally endangered Short's goldenrod and the state threatened Great Plains Ladies'-tresses. The area once welcomed large numbers of herbivores like bison and elk.
-
-## Carter Caves State Resort Park (`kycartercavesstate`)
-
-**Story** (39 words): Carter Caves State Resort Park is located in Carter County, Kentucky, United States, along Tygarts Creek. It is formed by Carter Caves and nearby Cascade Caves, and features a 45-acre lake along with numerous natural bridges and hiking trails.
-
-**Why it matters** (26 words): Bat Cave and Cascade Caverns State Nature Preserves were dedicated within the park for the protection of the endangered Indiana bat, mountain maple, and Canada yew.
-
-## Green River Lake State Park (`kygreenriverlake`)
-
-**Story** (29 words): Green River Lake State Park is located in Taylor County, Kentucky, four miles south of Campbellsville. Opened in 1969, the park encompasses 1,331 acres and features Green River Lake.
-
-**Why it matters** (23 words): The park provides a public recreation area with a major lake feature that is populated with bass, bluegill, catfish, crappie, walleye, and muskie.
-
-## Jenny Wiley State Resort Park (`kyjennywileystater`)
-
-**Story** (39 words): Jenny Wiley State Resort Park covers 2,871 acres in Kentucky, USA, featuring Dewey Lake as its centerpiece. Founded on January 1, 1954, it was named for pioneer woman Virginia Jenny Wiley. The area lies in a moist Appalachian environment.
-
-**Why it matters** (21 words): The park preserves a moist Appalachian environment that includes Dewey Lake and a trail marking the path Wiley took to escape.
 

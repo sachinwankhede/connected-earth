@@ -1,92 +1,92 @@
 # REVIEW-34.md
 
-## Makoshika State Park (`mtmakoshika`)
+## Lake Lincoln State Park (`mslakelincoln`)
 
-**Story** (41 words): Makoshika State Park is a nature preserve and public recreation area located in Montana, USA. Covering more than 11,000 acres, it is the largest of Montana's state parks and contains badlands with dinosaur fossils and rock from the Hell Creek Formation.
+**Story** (31 words): Lake Lincoln State Park is a state park in the U.S. state of Mississippi, located southeast of Wesson. It features 550-acre Lake Lincoln where visitors can boat, swim, waterski, and fish.
 
-**Why it matters** (21 words): Turkey vultures, prairie falcons, and golden eagles make their home in the park. Dinosaur fossils discovered here include Triceratops and Thescelosaurus.
+**Why it matters** (16 words): The park provides a nature trail, picnic areas, and overnight camping facilities for visitors in Mississippi.
 
-## Milltown State Park (`mtmilltown`)
+## Lake Lowndes State Park (`mslakelowndes`)
 
-**Story** (29 words): Milltown State Park is located in Montana, USA, at the confluence of the Clark Fork River and the Blackfoot River. Opened in 2018, the state park encompasses 635 acres.
+**Story** (26 words): Lake Lowndes State Park is a public recreation area located in Mississippi, USA. It features 150-acre Lowndes Lake and seven miles of hiking and equestrian trails.
 
-**Why it matters** (19 words): The park opened after the removal of the Milltown Dam and the remediation of the Milltown Reservoir Superfund Site.
+**Why it matters** (15 words): The state park provides a public recreation area with boating, waterskiing, fishing, campsites, and cabins.
 
-## Missouri Headwaters State Park (`mtmissouriheadwate`)
+## LeFleur's Bluff State Park (`mslefleursbluff`)
 
-**Story** (45 words): Missouri Headwaters State Park is located in Montana, USA, at the site of the official start of the Missouri River. Occupying 535 acres, the state park includes the Three Forks of the Missouri National Historic Landmark where the Lewis and Clark Expedition camped in 1805.
+**Story** (44 words): LeFleur's Bluff State Park is a public recreation area located on the banks of the Pearl River within the city limits of Jackson, Mississippi. The state park is home to a 50-acre lake, the Mississippi Museum of Natural Science, and the Mississippi Children's Museum.
 
-**Why it matters** (28 words): The site is significant as the location where the Lewis and Clark Expedition encamped and named the streams after the President and cabinet members, sparking long-standing geographical debate.
+**Why it matters** (32 words): The Mississippi Museum of Natural Science features aquariums, habitat exhibits, and nature trails featuring the flora and fauna of Mississippi, including twenty-one outdoor nature exhibits managed by the museum within the park.
 
-## Pirogue Island State Park (`mtpirogueisland`)
+## Legion Lake State Park (`mslegionlake`)
 
-**Story** (35 words): Pirogue Island State Park is a public recreation area on an island in the Yellowstone River, two miles north of Miles City, Montana, USA. The 269-acre state park features 2.8 miles of designated hiking trails.
+**Story** (23 words): Legion Lake State Park is located in Mississippi, USA. It is home to species such as the coyote, eastern redbud, and tufted titmouse.
 
-**Why it matters** (15 words): Wildlife viewing, fishing for sauger, river floating, and Montana moss agate hunting are popular activities.
+**Why it matters** (17 words): The park provides a habitat for various recorded species including plants, birds, and insects in Mississippi, USA.
 
-## Rosebud Battlefield State Park (`mtrosebudbattlefie`)
+## Leroy Percy State Park (`msleroypercy`)
 
-**Story** (47 words): Rosebud Battlefield State Park is located in Big Horn County, Montana, preserving a large portion of the battlefield of the Battle of the Rosebud fought on June 17, 1876. The National Historic Landmark sits in a rural setting of rolling prairie and ridges where Rosebud Creek meanders.
+**Story** (35 words): Leroy Percy State Park is located in Mississippi, USA, west of Hollandale. It is the state's oldest state park, and construction began in 1934. Its natural beauty includes cypress trees, ancient oaks, and artesian springs.
 
-**Why it matters** (30 words): The site preserves a turning point in the Great Sioux War of 1876 and is also known by the Northern Cheyenne name The Battle Where the Girl Saved Her Brother.
+**Why it matters** (17 words): Alligators can be viewed in Alligator Lake. Visitors can enjoy boating, fishing, hunting, and a nature trail.
 
-## Bushy Lake State Natural Area (`ncbushylake`)
+## Paul B. Johnson State Park (`mspaulbjohnson`)
 
-**Story** (22 words): Bushy Lake State Natural Area is located in North Carolina, USA. Animals that live there include the black bear and the cottonmouth.
+**Story** (30 words): Paul B. Johnson State Park is a public recreation area located in Mississippi, USA. Situated on rolling hills with southern yellow pines, oaks, and flowering dogwoods, it features Geiger Lake.
 
-**Why it matters** (17 words): It is home to recorded species such as the black bear and cottonmouth within the park location.
+**Why it matters** (24 words): The park provides a 225-acre lake stocked with largemouth bass, bluegill, shellcracker, crappie, and channel catfish, and offers various recreational activities and camping facilities.
 
-## Carvers Creek State Park (`nccarverscreek`)
+## Percy Quin State Park (`mspercyquinn`)
 
-**Story** (45 words): Carvers Creek State Park is a North Carolina state park covering 4,530 acres in the Sandhills region of the United States. Located north of Fayetteville in Cumberland County, it covers lands around Carvers Creek and is divided into Long Valley Farm and the Sandhills Property.
+**Story** (38 words): Percy Quin State Park is located in Mississippi, USA. Work on the state park began in 1935 as one of the nine original state parks built in Mississippi by the Civilian Conservation Corps, and it surrounds Lake Tangipahoa.
 
-**Why it matters** (21 words): The park covers lands around Carvers Creek, which is a tributary of the Cape Fear River, and it borders Fort Bragg.
+**Why it matters** (14 words): The park surrounds 490-acre Lake Tangipahoa, which is an impoundment of the Tangipahoa River.
 
-## Chimney Rock State Park (`ncchimneyrock`)
+## Roosevelt State Park (`msroosevelt`)
 
-**Story** (42 words): Chimney Rock State Park is a North Carolina state park located in Chimney Rock, Rutherford County, North Carolina in the United States. The park covers 8,014 acres and features a 315-foot gneiss monolith named Chimney Rock, a 404-foot waterfall, and hiking trails.
+**Story** (30 words): Roosevelt State Park is located in Mississippi, USA. Built by the Civilian Conservation Corps in the 1930s, the park surrounds Shadow Lake at the western edge of Bienville National Forest.
 
-**Why it matters** (27 words): The area provides habitat for rare flowers, diverse forest communities, endangered bats and salamanders, unique cave-dwelling invertebrates, and birds such as peregrine falcons and migratory neotropical species.
+**Why it matters** (24 words): The park surrounds 150-acre Shadow Lake at the western edge of Bienville National Forest and features a scenic overlook with views of the forest.
 
-## Crowders Mountain State Park (`nccrowdersmountain`)
+## Shepard State Park (`msshepard`)
 
-**Story** (41 words): Crowders Mountain State Park is a 5,217-acre North Carolina state park in Gaston County. It includes the peaks of Crowder's Mountain and The Pinnacle, which are protected due to significant natural communities, plants and animals, intrinsic beauty, and unique recreational opportunities.
+**Story** (43 words): Shepard State Park is a public recreation area located in Mississippi, USA, off U.S. Highway 90 on the south side of the city of Gautier. The park features boating and fishing on the Singing River, tent camping, and 8 miles of nature trails.
 
-**Why it matters** (24 words): In the year 2000, additional land officially connected the park with Kings Mountain State Park and Kings Mountain National Military Park in South Carolina.
+**Why it matters** (14 words): The city of Gautier has had responsibility for the state park's management since 2013.
 
-## Dismal Swamp State Park (`ncdismalswamp`)
+## Tishomingo State Park (`mstishomingo`)
 
-**Story** (46 words): Dismal Swamp State Park is a North Carolina state park located in Camden County, North Carolina, on the North Carolina/Virginia border. Created in 1974 and opened in 2008, it covers 14,432 acres of protected land. Blackberry and blueberry patches line the trails, attracting American black bears.
+**Story** (42 words): Tishomingo State Park is located in Mississippi, USA, within the foothills of the Appalachian Mountains. Opened to the public in May 1939, it features Bear Creek Canyon, massive sandstone outcroppings, and rugged scenery representing the southwestern extremity of the Southern Appalachian Plateau.
 
-**Why it matters** (22 words): The park provides a habitat for several rare species, including white cedars that support nesting black-throated green warblers and Hessel's hairstreak butterflies.
+**Why it matters** (22 words): The park pays tribute to Chief Tishomingo and features archaeological evidence of Paleo Indians who produced tools from local chert and limestone.
 
-## Elk Knob State Park (`ncelkknob`)
+## Tombigbee State Park (`mstombigbee`)
 
-**Story** (46 words): Elk Knob State Park covers 4,423 acres in Watauga County, North Carolina, in the United States. Opened in 2003, it protects Elk Knob, the third highest peak in Watauga County. The park provides a habitat for the American black bear, bobcat, white-tailed deer, and wild turkeys.
+**Story** (41 words): Tombigbee State Park is located in Mississippi, USA. Built in the 1930s by the Civilian Conservation Corps, it was among the first state parks built in Mississippi. The state park surrounds Lake Lee and is named for the nearby Tombigbee River.
 
-**Why it matters** (38 words): It is home to the headwaters of the North Fork New River, a tributary of the New River, one of the oldest rivers in the world. The location atop an amphibolite peak supports rare plants and diverse species.
+**Why it matters** (33 words): The state park features lake fishing, campsites, cabins, a cottage, a picnicking area, and two disc golf courses. The Tombigbee State Park Historic District was named to the National Register of Historic Places.
 
-## Eno River State Park (`ncenoriver`)
+## Trace State Park (`mstrace`)
 
-**Story** (40 words): Eno River State Park covers 4,319 acres of Durham and Orange Counties in North Carolina, USA. Together with an adjoining city park, it preserves over 14 miles of the Eno River. It features hiking trails, canoe launches, and historic structures.
+**Story** (33 words): Trace State Park is located in Mississippi, USA. It surrounds 565-acre Trace Lake and is named for the nearby Natchez Trace trail. Davy Crockett once lived within the area bounded by the park.
 
-**Why it matters** (29 words): Efforts to protect the area started after a reservoir was proposed in the river valley. The state approved the park in 1973 to preserve the river and surrounding lands.
+**Why it matters** (21 words): The public recreation area features a nature trail and wildlife such as the tufted titmouse, white-tailed deer, and eastern gray squirrel.
 
-## Gorges State Park (`ncgorges`)
+## Wall Doxey State Park (`mswalldoxey`)
 
-**Story** (40 words): Gorges State Park is a North Carolina state park in Transylvania County, North Carolina in the United States. It is a 7,709-acre state park that stands as a second growth forest and is home to black bear and white-tailed deer.
+**Story** (43 words): Wall Doxey State Park is a public recreation area located in Mississippi, USA. Built in the 1930s by the Civilian Conservation Corps, the state park is centered on Spring Lake. It features cypresses and dense vegetation in the shallows of the spring-fed lake.
 
-**Why it matters** (31 words): Along with other conservation lands, it is part of a conservation corridor stretching along the NC/SC state line and provides the principal access to the Horsepasture River on adjoining public lands.
+**Why it matters** (25 words): The park is one of the original state parks built in Mississippi and provides a public recreation area featuring a nature trail and lake fishing.
 
-## Hanging Rock State Park (`nchangingrock`)
+## Bannack State Park (`mtbannack`)
 
-**Story** (41 words): Hanging Rock State Park is a 9,011-acre North Carolina state park located in Stokes County in the United States. Established in 1936, the park features scenic ridges, waterfalls, and Moore's Knob, which is the highest point in the Sauratown Mountain Range.
+**Story** (34 words): Bannack State Park is located in Beaverhead County, Montana, United States, on Grasshopper Creek. Founded in 1862, the site is a ghost town and a National Historic Landmark managed by the state of Montana.
 
-**Why it matters** (32 words): Due to its unique location, the park is home to flora more commonly found in the westernmost part of the state, as well as the rare Wehrle's salamander and nesting peregrine falcons.
+**Why it matters** (26 words): Sixty historic log, brick, and frame structures remain standing at the site, where volunteers work in conjunction with the state to preserve the fabled ghost town.
 
-## Lake James State Park (`nclakejames`)
+## Cooney State Park (`mtcooney`)
 
-**Story** (38 words): Lake James State Park is a North Carolina state park located in Burke and McDowell counties, North Carolina in the United States near Nebo, North Carolina. Started in 1987, it covers 3,743 acres and borders 6,510-acre Lake James.
+**Story** (29 words): Cooney State Park is a public recreation area located in Carbon County, Montana, USA. It occupies 309 acres on three sides of Cooney Reservoir, which was completed in 1937.
 
-**Why it matters** (20 words): The further conservation, preservation, and protection of the park is formally supported by the Friends of Lake James State Park.
+**Why it matters** (21 words): The park borders a 1,078-acre impoundment of Red Lodge Creek and provides public space for boating, fishing, swimming, picnicking, and camping.
 

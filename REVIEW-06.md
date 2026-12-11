@@ -1,5 +1,29 @@
 # REVIEW-06.md
 
+## Del Norte Coast Redwoods State Park (`cadelnortecoastred`)
+
+**Story** (40 words): Del Norte Coast Redwoods State Park is a forest located in California, United States. Originally established in 1925, the park is now 126.5 km2 and includes miles of wild Pacific coastline. It is about half old-growth forest of coast redwoods.
+
+**Why it matters** (24 words): The park is a component of the Redwood National and State Parks. It was designated part of the California Coast Ranges International Biosphere Reserve.
+
+## Henry W. Coe State Park (`cahenrywcoe`)
+
+**Story** (36 words): Henry W. Coe State Park is located in California, United States, preserving a vast tract of the Diablo Range. Established in 1959, it contains over 87,000 acres, making it the largest state park in northern California.
+
+**Why it matters** (24 words): The park protects part of the California interior chaparral and woodlands ecoregion. Large parts of the park are covered in chaparral and oak woodlands.
+
+## Humboldt Redwoods State Park (`cahumboldtredwoods`)
+
+**Story** (50 words): Humboldt Redwoods State Park is located in California, United States, and contains Rockefeller Forest, the world's largest remaining contiguous old-growth forest of coast redwoods. Established in 1921, the park has grown to cover 51,651 acres and is home to towering coast redwoods that grow to over 300 feet in height.
+
+**Why it matters** (36 words): The park is part of the Northern California coastal forests ecoregion and contains old-growth redwoods recognized by the Old-Growth Forest Network. It preserves rare old-growth ecosystems where only five percent of old coastal redwood forests remain.
+
+## Jedediah Smith Redwoods State Park (`cajedediahsmithred`)
+
+**Story** (39 words): Jedediah Smith Redwoods State Park preserves old-growth redwoods along the Smith River in California, United States. Established in 1929, the park covers 42.2 square kilometres and includes groves of ancient trees as well as the world's largest coast redwood.
+
+**Why it matters** (31 words): The park preserves a spawning and migration route for fish in the Smith River, which is the last major undammed river in California and supports species like rainbow trout and salmon.
+
 ## Malibu Creek State Park (`camalibucreek`)
 
 **Story** (39 words): Malibu Creek State Park preserves the Malibu Creek canyon in the Santa Monica Mountains of California. Established in 1974 and opened in 1976, the 8,215-acre park spans across nature preserves and includes the site of a village called Talepop.
@@ -65,28 +89,4 @@
 **Story** (34 words): Silver Strand State Beach is located in California, USA, in San Diego County. It features a coastline trimmed with silver shells and is a popular recreational destination for camping, fishing, swimming, surfing, and volleyball.
 
 **Why it matters** (19 words): Together with the Point Loma peninsula, Silver Strand shelters and defines San Diego Bay, connecting Coronado with Imperial Beach.
-
-## Sonoma Coast State Park (`casonomacoast`)
-
-**Story** (36 words): Sonoma Coast State Park is located in California, USA, running for approximately 17 miles to Bodega Head. The park features sandy beaches, rocky shoreline, sea stacks, and a marine terrace with upland California coastal prairie habitat.
-
-**Why it matters** (33 words): The park conserves marine ecosystems and ocean and freshwater wildlife through marine protected areas. It is connected to the adjacent Ocean Song preserve, which expands the protected area for wildlife and natural vegetation.
-
-## The Forest of Nisene Marks State Park (`catheforestofnisen`)
-
-**Story** (46 words): The Forest of Nisene Marks State Park is located in California, United States, protecting a secondary forest across 10,223 acres of variable terrain. Four-fifths of the park is covered in dense redwood forest, rising from sea level to steep coastal mountains of more than 2,600 feet.
-
-**Why it matters** (27 words): The park protects a secondary forest in the watershed of Aptos Creek and Soquel Creek within the Santa Cruz Mountains, featuring an ancient grove of redwood trees.
-
-## Topanga State Park (`catopanga`)
-
-**Story** (46 words): Topanga State Park is located in the Santa Monica Mountains within Los Angeles County, California. Covering 11,000 acres, it is considered the largest park located in the limits of a city. The park features sedimentary sandstone rock formations, coastal sage scrub, and montane chaparral and woodlands.
-
-**Why it matters** (29 words): The park is part of the Santa Monica Mountains National Recreation Area and is home to over eighty mammal species as well as many migratory and resident bird species.
-
-## Wilder Ranch State Park (`cawilderranch`)
-
-**Story** (45 words): Wilder Ranch State Park is a California State Park on the Pacific Ocean coast north of Santa Cruz, California. The park totals 7,000 acres and extends from the shore to the town of Felton. Many ranch buildings have been restored for use as a museum.
-
-**Why it matters** (25 words): Natural Bridges State Marine Reserve is a marine protected area along the coast of the park that helps conserve ocean tidal-zone wildlife and marine ecosystems.
 

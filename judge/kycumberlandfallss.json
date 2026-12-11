@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Cumberland Falls State Resort Park is located in Kentucky, USA, just southwest of Corbin, and is contained entirely within the Daniel Boone National Forest. The park encompasses 1,657 acres and features the 68-foot-tall Cumberland Falls, where a moonbow can frequently be seen on nights with a full moon.",
+ "matters": "The park is contained entirely within the Daniel Boone National Forest, and the forest in the park is a dedicated State Nature Preserve. The section of the Cumberland River that includes the falls was designated a Kentucky Wild River.",
+ "id": "kycumberlandfallss",
+ "name": "Cumberland Falls State Resort Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2866,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2912,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2866
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T00:12:46+00:00"
+}

@@ -1,5 +1,47 @@
 # REVIEW-16.md
 
+## Lake Manawa State Park (`ialakemanawa`)
+
+**Story** (31 words): Lake Manawa State Park is located in Council Bluffs, Iowa. It is based around Lake Manawa, which was created by Missouri River flooding during the late 1800s in southwest Council Bluffs.
+
+**Why it matters** (22 words): The park features a paved trail that connects to the Western Trails Center, Council Bluffs trail system, and the Wabash Trace trail.
+
+## Lake of Three Fires State Park (`ialakeofthreefires`)
+
+**Story** (41 words): Lake of Three Fires State Park is a state park in Taylor County, Iowa, United States, covering 1,155 acres. Established in 1935, it is centered on an 85-acre lake and features camping facilities, six cabins, and ten miles of multi-use trails.
+
+**Why it matters** (22 words): The park is named for a Potawatomi group that once lived there. Fish species in the lake include bluegill, bullhead, and crappie.
+
+## Lake Wapello State Park (`ialakewapello`)
+
+**Story** (36 words): Lake Wapello State Park is located in Davis County in the U.S. state of Iowa, west of the town of Drakesville. The park focuses on recreational use of Lake Wapello, which is a 289-acre natural lake.
+
+**Why it matters** (17 words): The park contains Lake Wapello and features several hiking trails, including a 6.6-mile trail circumnavigating the lake.
+
+## Ledges State Park (`ialedges`)
+
+**Story** (44 words): Ledges State Park is located in Boone County, Iowa, United States, designated in 1924 as one of the first state parks. It features a sandstone gorge carved by Pea's Creek, a tributary of the Des Moines River, with bluffs up to 100 feet high.
+
+**Why it matters** (31 words): The park played an important role in the reintroduction of white-tailed deer across Iowa following the species's decline and extirpation from most parts of the state by the early 20th century.
+
+## Nine Eagles State Park (`ianineeagles`)
+
+**Story** (37 words): Nine Eagles State Park covers 1,100 acres in Decatur County, Iowa, United States, near Davis City. Located within a hilly area, it includes a 64-acre lake and 9 miles of hiking trails through forest and prairie landscapes.
+
+**Why it matters** (22 words): The park offers a 3-mile trail around the lake and features forest and prairie landscapes with amenities for fishing, boating, and camping.
+
+## Pikes Peak State Park (`iapikespeak`)
+
+**Story** (36 words): Pikes Peak State Park is a forest in Iowa, United States, covering nearly a thousand acres in Clayton County. It features a 500-foot bluff overlooking the Upper Mississippi River opposite the confluence of the Wisconsin River.
+
+**Why it matters** (23 words): It is part of a larger complex of parks, reserves, and refuges which will be connected by the Northeast Iowa Legacy Trail System.
+
+## Prairie Rose State Park (`iaprairierose`)
+
+**Story** (39 words): Prairie Rose State Park is a state park in Shelby County, Iowa, United States, located near the city of Harlan. Established in 1962, the 422-acre park surrounds the 218-acre Prairie Rose Lake, a manmade reservoir created in the 1950s.
+
+**Why it matters** (24 words): Fish living in the lake include bass, bluegill, channel catfish, and crappie, while a spillway holds other kinds of fish like carp and gar.
+
 ## Rock Creek State Park (`iarockcreek`)
 
 **Story** (41 words): Rock Creek State Park is a state park in Jasper County, Iowa, United States, located near the city of Kellogg. Dedicated in 1952, the 1,697-acre park includes a 602-acre lake, picnic grounds, camping grounds, and trails for horseback riding and hiking.
@@ -47,46 +89,4 @@
 **Story** (38 words): Dworshak State Park is a public recreation area covering 850 acres along the western shore of Dworshak Reservoir in Idaho, United States. The park comprises three units and provides opportunities for boating, fishing, camping, swimming, water-skiing, and hiking.
 
 **Why it matters** (17 words): Animals that inhabit this state park include deer, kokanee, osprey, black crappie, bass, trout, and bald eagles.
-
-## Eagle Island State Park (`ideagleisland`)
-
-**Story** (30 words): Eagle Island State Park is a public recreation area located in Idaho, USA. It covers 545 acres and is bordered by the north and south channels of the Boise River.
-
-**Why it matters** (20 words): The park provides a natural public recreation area featuring lakes and wetlands on the outskirts of the city of Eagle.
-
-## Farragut State Park (`idfarragut`)
-
-**Story** (39 words): Farragut State Park is a public recreation area in northern Idaho at the southern tip of Lake Pend Oreille in the Coeur d'Alene Mountains. The 4,000-acre state park was formerly the Farragut Naval Training Station during World War II.
-
-**Why it matters** (20 words): The residential animals of this state park include bass, trout, white-tailed deer, moose, elk, mountain goat, cougar, and black bear.
-
-## Hells Gate State Park (`idhellsgate`)
-
-**Story** (44 words): Hells Gate State Park is located in Idaho, USA, on the southern edge of Lewiston at the Snake River's downstream entrance to Hells Canyon. Covering 960 acres, it sits at the lowest elevation of any Idaho state park at 733 feet above sea level.
-
-**Why it matters** (36 words): The public recreation area was created by the U.S. Army Corps of Engineers to mitigate the construction of the Lower Granite Dam, and the Idaho Department of Parks and Recreation began leasing the site in 1973.
-
-## Henrys Lake State Park (`idhenryslake`)
-
-**Story** (36 words): Henrys Lake State Park is a public recreation area located on the south shore of Henrys Lake in Fremont County, Idaho, U.S. Occupying 585 acres, the park is home to moose, swans, pelicans, and cutthroat trout.
-
-**Why it matters** (21 words): The park provides a natural habitat for various wildlife including moose, pronghorn, swans, pelicans, waterfowl, sandhill cranes, cutthroat trout, and cutbow.
-
-## Heyburn State Park (`idheyburn`)
-
-**Story** (54 words): Heyburn State Park in Idaho, USA, was founded in 1908 and is the oldest state or provincial park in the Pacific Northwest. It covers 5,744 acres of land and 2,332 acres of water on three lakes: Benewah, Chatcolet, and Hidden. Ponderosa pines, some over 400 years old, grow on mountain sides overlooking grassy hills.
-
-**Why it matters** (29 words): The park is home to a variety of habitats, including marshy lake margins and wooded mountains. It connects to the larger Lake Coeur d'Alene and the Saint Joe River.
-
-## Land of the Yankee Fork State Park (`idlandoftheyankeef`)
-
-**Story** (41 words): Land of the Yankee Fork State Park is a history-oriented public recreation area covering 521 acres in Custer County, Idaho, United States. Created in 1990, the park interprets Idaho's frontier mining history and includes the ghost towns Bayhorse, Bonanza, and Custer.
-
-**Why it matters** (20 words): The park is operated by the Idaho Department of Parks and Recreation in cooperation with the United States Forest Service.
-
-## Lucky Peak State Park (`idluckypeak`)
-
-**Story** (44 words): Lucky Peak State Park is a public recreation area covering a total of 240 acres in Ada County, Idaho, near Boise. Created in 1956, the park features units with a sandy beach, boat ramps, and picnicking along Lucky Peak Lake and the Boise River.
-
-**Why it matters** (17 words): The park provides a public recreation area and is home to the Lucky Peak Dam Zeolite Occurrence.
 

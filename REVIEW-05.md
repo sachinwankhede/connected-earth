@@ -1,5 +1,29 @@
 # REVIEW-05.md
 
+## Red Rock State Park (`azredrock`)
+
+**Story** (31 words): Red Rock State Park covers 286 acres of Arizona, featuring a red sandstone canyon near Sedona. The park includes a stretch of Oak Creek and serves as an environmental education facility.
+
+**Why it matters** (33 words): The rich riparian zone along the creek supports a diverse array of species, including rare native fish and the threatened Sonora mud turtle. Lower Oak Creek has been designated an Important Bird Area.
+
+## Riordan Mansion State Historic Park (`azriordanmansionst`)
+
+**Story** (37 words): Riordan Mansion State Historic Park is located in Flagstaff, Arizona, USA, and covers 5 acres of forest. It preserves a thirteen thousand square foot duplex mansion built in 1904 by lumber baron brothers Timothy and Michael Riordan.
+
+**Why it matters** (22 words): The park preserves the historic duplex home of lumber barons who played a role in the development of Flagstaff and northern Arizona.
+
+## Roper Lake State Park (`azroperlake`)
+
+**Story** (39 words): Roper Lake State Park is a public recreation area of Arizona, United States, surrounding 32-acre Roper Lake. Originally developed as a private recreation area in the 1960s, it became state-owned in 1969 and opened to the public in 1975.
+
+**Why it matters** (24 words): The park is surrounded by the sky island Pinaleño Mountains range, which include Mount Graham, and is located at the Gila River and Valley.
+
+## Slide Rock State Park (`azsliderock`)
+
+**Story** (47 words): Slide Rock State Park is located in Oak Creek Canyon in Arizona, United States. It takes its name from a natural water slide formed by the slippery bed of Oak Creek. The park is located on Coconino National Forest land and contains a 43-acre working apple farm.
+
+**Why it matters** (32 words): The park contains the Pendley Homestead Historic District, which is one of the few homesteads still preserved in Oak Creek Canyon. Red rock formations typical of the region also surround the park.
+
 ## Sonoita Creek Natural Area (`azsonoitacreek`)
 
 **Story** (16 words): Sonoita Creek Natural Area is located in Arizona, USA. It is classified as lakes and wetlands.
@@ -65,28 +89,4 @@
 **Story** (38 words): Cuyamaca Rancho State Park covers 26,000 acres of pine, fir, and oak forests in inland San Diego County, California, United States. It features meadows, creeks, streams, and Cuyamaca Peak, which is the second-highest point in San Diego County.
 
 **Why it matters** (25 words): The park is situated near the southernmost reaches of the Cleveland National Forest, as well as the Cuyamaca and Laguna Mountains of the Peninsular Ranges.
-
-## Del Norte Coast Redwoods State Park (`cadelnortecoastred`)
-
-**Story** (40 words): Del Norte Coast Redwoods State Park is a forest located in California, United States. Originally established in 1925, the park is now 126.5 km2 and includes miles of wild Pacific coastline. It is about half old-growth forest of coast redwoods.
-
-**Why it matters** (24 words): The park is a component of the Redwood National and State Parks. It was designated part of the California Coast Ranges International Biosphere Reserve.
-
-## Henry W. Coe State Park (`cahenrywcoe`)
-
-**Story** (36 words): Henry W. Coe State Park is located in California, United States, preserving a vast tract of the Diablo Range. Established in 1959, it contains over 87,000 acres, making it the largest state park in northern California.
-
-**Why it matters** (24 words): The park protects part of the California interior chaparral and woodlands ecoregion. Large parts of the park are covered in chaparral and oak woodlands.
-
-## Humboldt Redwoods State Park (`cahumboldtredwoods`)
-
-**Story** (50 words): Humboldt Redwoods State Park is located in California, United States, and contains Rockefeller Forest, the world's largest remaining contiguous old-growth forest of coast redwoods. Established in 1921, the park has grown to cover 51,651 acres and is home to towering coast redwoods that grow to over 300 feet in height.
-
-**Why it matters** (36 words): The park is part of the Northern California coastal forests ecoregion and contains old-growth redwoods recognized by the Old-Growth Forest Network. It preserves rare old-growth ecosystems where only five percent of old coastal redwood forests remain.
-
-## Jedediah Smith Redwoods State Park (`cajedediahsmithred`)
-
-**Story** (39 words): Jedediah Smith Redwoods State Park preserves old-growth redwoods along the Smith River in California, United States. Established in 1929, the park covers 42.2 square kilometres and includes groves of ancient trees as well as the world's largest coast redwood.
-
-**Why it matters** (31 words): The park preserves a spawning and migration route for fish in the Smith River, which is the last major undammed river in California and supports species like rainbow trout and salmon.
 

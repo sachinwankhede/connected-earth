@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate based on the provided source material and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Cheboygan State Park is a 1,250-acre public recreation area in Michigan, United States, on Lake Huron. Officially created in 1960, the state park features nearly four miles of shoreline, forest trails, and views of historic lighthouses.",
+ "matters": "The park provides habitat and food sources for various wildlife species, including the snowshoe hare, which eats local plants like balsam fir and tamarack.",
+ "id": "micheboygan",
+ "name": "Cheboygan State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3500,
+  "candidatesTokenCount": 43,
+  "totalTokenCount": 3543,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3500
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T00:15:15+00:00"
+}

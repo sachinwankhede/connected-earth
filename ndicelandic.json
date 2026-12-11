@@ -1,0 +1,21 @@
+{
+ "story": "Icelandic State Park is a public recreation area encompassing more than 900 acres in North Dakota, USA. Established in 1964, the park sits on the north shore of Lake Renwick and features the Gunlogson State Nature Preserve.",
+ "matters": "The Gunlogson State Nature Preserve is an arboretum and nature preserve dominated by mature elm and basswood along both banks of the Tongue River.",
+ "id": "ndicelandic",
+ "name": "Icelandic State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2529,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 2626,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2529
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T00:08:20+00:00"
+}

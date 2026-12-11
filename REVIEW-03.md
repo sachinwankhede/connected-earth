@@ -1,5 +1,11 @@
 # REVIEW-03.md
 
+## Crowley's Ridge State Park (`arcrowleysridge`)
+
+**Story** (38 words): Crowley's Ridge State Park is a forest park covering 291 acres in Greene County, Arkansas in the United States atop Crowley's Ridge. Located on the former homesite of pioneer Benjamin Crowley, it became a state park in 1933.
+
+**Why it matters** (25 words): The park contains many excellent examples of the work done by the Civilian Conservation Corps in the 1930s and is bisected by Crowley's Ridge Parkway.
+
 ## Daisy State Park (`ardaisy`)
 
 **Story** (39 words): Daisy State Park is a 276-acre Arkansas state park located in Pike County in the United States. It sits at the foothills of the Ouachita Mountains and features Lake Greeson, which is a 7,000-acre fishing lake constructed in 1950.
@@ -83,10 +89,4 @@
 **Story** (49 words): Petit Jean State Park is a 3,471-acre park located in Conway County, Arkansas, on top of Petit Jean Mountain next to the Arkansas River. The park features a deep forested canyon with a 95-foot waterfall created by Cedar Creek, alongside historic log and stone structures built during the 1930s.
 
 **Why it matters** (27 words): The park is situated in the area between the Ouachita Mountains and the Ozark Plateaus, featuring geological and archaeological resources and providing habitat for native wildlife species.
-
-## Pinnacle Mountain State Park (`arpinnaclemountain`)
-
-**Story** (40 words): Pinnacle Mountain State Park is a 2,356-acre state park located in Pulaski County, Arkansas just outside of Little Rock. The main attraction is Pinnacle Mountain, an iconic landmark surrounded by the bottomlands of the Big Maumelle and Little Maumelle rivers.
-
-**Why it matters** (29 words): The park preserves 2,356 acres set aside for various purposes including environmental education, outdoor recreation, and preservation, and connects to nearby areas like Lake Maumelle and the Ouachita Trail.
 

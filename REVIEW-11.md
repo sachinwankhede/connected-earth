@@ -1,5 +1,35 @@
 # REVIEW-11.md
 
+## Thompson Island Nature Preserve (`dethompsonislandna`)
+
+**Story** (24 words): Thompson Island Nature Preserve is in Delaware, USA, and features lakes and wetlands. Species found in the area include the whitetaileddee, redfox, and lunamoth.
+
+**Why it matters** (18 words): The park hosts recorded species such as birds, mammals, and plants within about 1.5 km of the location.
+
+## White Clay Creek State Park (`dewhiteclaycreek`)
+
+**Story** (42 words): White Clay Creek State Park covers over 3,000 acres in Delaware along White Clay Creek in New Castle County. Established in 1968, the park offers 40 miles of trails for hiking and mountain biking and preserves historic structures and a nature center.
+
+**Why it matters** (29 words): The park is part of the Northeastern coastal forests ecoregion. White Clay Creek is federally protected as part of the National Park Service's National Wild and Scenic Rivers System.
+
+## Alafia River State Park (`flalafiariver`)
+
+**Story** (33 words): Alafia River State Park is a Florida State Park located in central Florida in Hillsborough County. It features lakes and wetlands, and has been the center of leisure activities since the early 1880s.
+
+**Why it matters** (18 words): The park provides a habitat for various plants and animals and offers a protected natural space in Florida.
+
+## Bald Point State Park (`flbaldpoint`)
+
+**Story** (26 words): Bald Point State Park is a forest located in Florida, USA. As of 2006, the park included approximately 4,860 acres. It features beaches and wildlife viewing.
+
+**Why it matters** (27 words): Human activity in the Big Bend coastal region stretches back over 12,000 years, and thirty-one archaeological sites are recorded within or partially within the Bald Point Tract.
+
+## Blue Spring State Park (`flbluespring`)
+
+**Story** (46 words): Blue Spring State Park is a Florida state park located west of Orange City, Florida, in the United States. The spring in the park is the largest on the St. Johns River. Due to its warm temperature, the spring attracts many Florida manatees during the winter.
+
+**Why it matters** (21 words): The park provides a winter refuge for Florida manatees, whose protection was aided by the Florida Manatee Sanctuary Act of 1978.
+
 ## Bulow Creek State Park (`flbulowcreek`)
 
 **Story** (42 words): Bulow Creek State Park is a Florida State Park located in the USA, next to the Atlantic Ocean. It contains the Fairchild Oak, which is over four centuries old and is among the largest of its kind in the southern United States.
@@ -59,34 +89,4 @@
 **Story** (39 words): Jonathan Dickinson State Park is located in Martin County, Florida, between Hobe Sound and Tequesta. The park opened as a state park in 1950 and includes natural habitats such as sand pine scrub, pine flatwoods, mangroves, and river swamps.
 
 **Why it matters** (33 words): The park is home to many significant and endangered species, including barking tree frogs, pine woods tree frogs, and Florida scrub jays. Its wetlands have more species of amphibians than the Everglades do.
-
-## Lake Kissimmee State Park (`fllakekissimmee`)
-
-**Story** (60 words): Lake Kissimmee State Park covers a 5,930-acre Florida State Park located north of State Road 60, fifteen miles east of Lake Wales. It contains floodplain, forest, prairie, hammock, flatwoods and Lakes Kissimmee, Tiger, and Rosalie. The park is home to two hundred species of birds and fifty species of plants and animals that are threatened, of special concern, or endangered.
-
-**Why it matters** (30 words): The park is home to fifty species of plants and animals that are either threatened, of special concern, or endangered, and provides access to more than 30,000 acres of lakes.
-
-## Manatee Springs State Park (`flmanateesprings`)
-
-**Story** (53 words): Manatee Springs State Park is a Florida State Park located in Florida, USA, featuring swamps, hardwood wetlands, sinkhole ponds, and a first magnitude spring that flows into the Suwannee River. Life here dates back at least 9,000 years, beginning with the Timucuan Indians, and the area includes extensive mapped caves and cypress trees.
-
-**Why it matters** (29 words): The park provides a warm haven for West Indian Manatees, offering a clear spring with a constant temperature where they can feed, rest, calve, and shelter during the winter.
-
-## Myakka River State Park (`flmyakkariver`)
-
-**Story** (48 words): Myakka River State Park is one of the state's largest and oldest parks, located in Florida, USA. It consists of 37,000 acres and is named after the Myakka River, Florida's first Wild and Scenic River. The park is noted for its wildlife, including rare birds and American alligators.
-
-**Why it matters** (34 words): The park is in the southeastern conifer forests ecoregion and features diverse plant communities, wetlands, marshes, and floodplains. It supports a wide variety of native flora and fauna, including fish, amphibians, reptiles, and mammals.
-
-## St. Marks River Preserve State Park (`flstmarksriverpres`)
-
-**Story** (27 words): St. Marks River Preserve State Park is located in Florida, USA. It features lakes and wetlands. Species found there include the black bear, wild turkey, and raccoon.
-
-**Why it matters** (19 words): The park shelters various wildlife and plant species, including the black bear and wild turkey, within its wetland ecosystem.
-
-## Torreya State Park (`fltorreya`)
-
-**Story** (47 words): Torreya State Park is a 13,735 acres Florida State Park located north of S.R 12 on the Apalachicola River, in northwestern Florida. It has one of the most variable terrains of any in Florida, featuring river swamps, high pinelands, extensive ravines, and high bluffs along the river.
-
-**Why it matters** (38 words): It is named for the Florida Nutmeg trees, a rare species of Torreya tree endemic to the local east bank of the Apalachicola River's limestone bluffs, and serves as a home for endangered species like the few-flowered croomia.
 

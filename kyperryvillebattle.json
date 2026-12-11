@@ -1,0 +1,21 @@
+{
+ "story": "Perryville Battlefield State Historic Site is a park near Perryville, Kentucky. The site became part of the Kentucky State Park System in 1936. An interpretive museum is located near the site where many Confederate soldiers killed in the Battle of Perryville were buried.",
+ "matters": "About 2,500 acres at Perryville were recognized as a National Historic Landmark in 1960. The park continues to expand with purchases of parcels by the Office of Kentucky Nature Preserves Kentucky Heritage Land Conservation Fund and the American Battlefield Trust.",
+ "id": "kyperryvillebattle",
+ "name": "Perryville Battlefield State Historic Site",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4244,
+  "candidatesTokenCount": 117,
+  "totalTokenCount": 4361,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4244
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T00:05:56+00:00"
+}

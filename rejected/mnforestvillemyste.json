@@ -1,0 +1,22 @@
+{
+ "story": "Forestville Mystery Cave State Park is a state park in Minnesota. It occupies approximately 3,170 acres and contains Mystery Cave, the state's longest cave, which features stalactites, stalagmites, and underground pools. Below ground, the cave has over 13 miles of passages in two rock layers.",
+ "matters": "The park is in the Driftless Area, noted for its karst topography, which includes sinkholes and caves. It contains a range of wildlife, from relatively rare species such as glacial snails and timber rattlesnakes to common species and at least 175 species of birds.",
+ "id": "mnforestvillemyste",
+ "name": "Forestville Mystery Cave State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3025,
+  "candidatesTokenCount": 133,
+  "totalTokenCount": 3158,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3025
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T00:07:47+00:00",
+ "rejected": "matters has 44 words (limit 40)"
+}

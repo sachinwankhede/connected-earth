@@ -1,92 +1,92 @@
 # REVIEW-25.md
 
-## Youghiogheny Wild River Nea (`mdyoughioghenywild`)
+## Wachusett Mountain State Reservation (`mawachusettmountai`)
 
-**Story** (25 words): Youghiogheny Wild River Nea is located in Maryland, USA. It is a place where species such as the black bear and timber rattlesnake are recorded.
+**Story** (28 words): Wachusett Mountain State Reservation is a protected area encompassing 3,000 acres around the summit of Mount Wachusett in Massachusetts. Views from the top include Mount Monadnock and Boston.
 
-**Why it matters** (19 words): It supports a local wildlife and plant community including white-tailed deer, monarch butterflies, and song sparrows within the region.
+**Why it matters** (22 words): The section of the Midstate Trail traversing the summit of the mountain is one of the only remaining old-growth forests in Massachusetts.
 
-## Androscoggin Riverlands State Park (`meandroscogginrive`)
+## Wompatuck State Park (`mawompatuck`)
 
-**Story** (24 words): Androscoggin Riverlands State Park is located in Maine, USA. It is a state park where species such as the eastern chipmunks and raccoons live.
+**Story** (34 words): Wompatuck State Park is located in Massachusetts, in the United States. It is a public recreation area of about 3,500 acres in size and is noted for free spring water at Mt. Blue Spring.
 
-**Why it matters** (15 words): The park provides a natural habitat where various species including birds and plants are recorded.
+**Why it matters** (21 words): The park is managed by the Massachusetts Department of Conservation and Recreation which protects forests of the northeastern coastal forests ecoregion.
 
-## Aroostook State Park (`mearoostook`)
+## Calvert Cliffs State Park (`mdcalvertcliffssp`)
 
-**Story** (33 words): Aroostook State Park is located in Maine, USA, and was formed in 1938 as the first of Maine's state parks. The 898 acres encompass Quaggy Jo Mountain and sit adjacent to Echo Lake.
+**Story** (60 words): Calvert Cliffs State Park is a Maryland state park in Lusby, Calvert County, Maryland. It protects a portion of the cliffs that extend for 24 miles along the eastern flank of the Calvert Peninsula on the west side of the Chesapeake Bay. The state park is known for the abundance of mainly Middle Miocene sub-epoch fossils found on the shoreline.
 
-**Why it matters** (26 words): The park provides a home for black bear and moose, while its forest contains a mix of hardwood trees and cold-tolerant softwoods typical of northern Maine.
+**Why it matters** (39 words): The park provides a good record of the Middle Miocene Climate Transition and documents a minor mass extinction event known as the Middle Miocene disruption. It contains the type locality site of the Early to Middle Miocene Calvert Formation.
 
-## Baxter State Park (`mebaxter`)
+## Deep Creek Lake Nrma (`mddeepcreeklakenrm`)
 
-**Story** (52 words): Baxter State Park is a large wilderness area permanently preserved as a state park in north-central Maine, United States. Accumulated by park donor Percival P. Baxter through land purchases between 1931 and 1962, the park now spans over 200,000 acres in size. It is home to the state's highest peak, Mount Katahdin.
+**Story** (21 words): Deep Creek Lake Nrma is located in Maryland, USA. Animals such as the black bear, timber rattlesnake, and mallard live here.
 
-**Why it matters** (30 words): The park features a diverse population of wildlife, including the moose, the black bear, and the white-tailed deer. Its climate lies within the Northern Forest Region of the American continent.
+**Why it matters** (14 words): The park supports a local species community including the black bear and whitetailed deer.
 
-## Baxter State Park (`mebaxterstateparks`)
+## Elk Neck Sp (`mdelknecksp`)
 
-**Story** (46 words): Baxter State Park is a large wilderness area in the North Maine Woods region of north-central Maine, United States, covering over 200,000 acres. It was established through donations by Percival P. Baxter between 1931 and 1962 and is home to Mount Katahdin, the state's highest peak.
+**Story** (26 words): Elk Neck Sp is located in Maryland, USA. It is a place where species such as the bald eagle, white-tailed deer, and American beaver are found.
 
-**Why it matters** (36 words): The many marshes and bogs of the park serve as habitats for animals such as beaver, muskrats, river otters, and raccoons, while wooded areas support a diverse wildlife population including moose, black bears, and white-tailed deer.
+**Why it matters** (14 words): It supports a variety of wildlife recorded within the park location in Maryland, USA.
 
-## Bradbury Mountain State Park (`mebradburymountain`)
+## Gunpowder Falls State Park (`mdgunpowderfalls`)
 
-**Story** (37 words): Bradbury Mountain State Park is located in Maine, USA, in the town of Pownal, Cumberland County. Created in the 1940s, the park covers 730 acres and features a small hill that offers panoramic views from its summit.
+**Story** (38 words): Gunpowder Falls State Park is a Maryland state park established in 1959, covering 15,088 acres across northeastern Baltimore County and western Harford County, Maryland. Its natural features range from tidal marshes to rugged interior slopes along stream valleys.
 
-**Why it matters** (28 words): The park provides a public recreation area managed by the Department of Agriculture, Conservation and Forestry, with multi-use trails used for hiking, snowmobiling, horseback riding, and mountain biking.
+**Why it matters** (27 words): The park was established to protect the Gunpowder River and the Big and Little Gunpowder Falls, sheltering natural features that span tidal marshes to rugged interior slopes.
 
-## Camden Hills State Park (`mecamdenhills`)
+## Gunpowder Falls State Park (`mdgunpowderfallssp`)
 
-**Story** (42 words): Camden Hills State Park is a 5,710-acre public recreation area overlooking Penobscot Bay in the town of Camden, Maine. Developed during the 1930s by the Civilian Conservation Corps, the park features multi-use trails to Mount Battie and the tallest peak, Mount Megunticook.
+**Story** (41 words): Gunpowder Falls State Park is a Maryland state park established in 1959 covering 15,088 acres in northeastern Baltimore County and western Harford County, Maryland. Its natural features range from tidal marshes to rugged interior slopes, and it comprises six non-contiguous areas.
 
-**Why it matters** (22 words): The park provides trails for hiking, horseback riding, mountain biking, cross-country skiing, snowmobiling, and snowshoeing, and includes ocean access and scenic locales.
+**Why it matters** (26 words): The park was established to protect the Gunpowder River and the Big and Little Gunpowder Falls, and is managed by the Maryland Department of Natural Resources.
 
-## Grafton Notch State Park (`megraftonnotch`)
+## Hart-Miller Island State Park (`mdhartmillerisland`)
 
-**Story** (45 words): Grafton Notch State Park is located in Maine, USA, and occupies 3,129 acres surrounding Grafton Notch, the mountain pass between Old Speck Mountain and Baldpate Mountain. Mammalian species such as black bear, moose, fox, bobcat, coyote, fisher, and white-tailed deer roam on the hiking trails.
+**Story** (47 words): Hart-Miller Island State Park covers a 244-acre public recreation area located at the mouth of Back River in Essex, Maryland. The state park consists of Hart-Miller Island, a man-made landfill linking two natural Chesapeake Bay islands, Hart and Miller, and also includes Hawk Cove and Pleasure Island.
 
-**Why it matters** (30 words): The park is abutted by the eastern and western sections of the Mahoosuc Public Reserved Land and features mountain scenery including waterfalls and a rugged stretch of the Appalachian Trail.
+**Why it matters** (30 words): The state park includes a total land surface of 1,100 acres acquired by the state in the late 1970s, featuring a dike built joining Hart and Miller islands in 1983.
 
-## Holbrook Island Sanctuary State Park (`meholbrookislandsa`)
+## Kings Landing Nrma (`mdkingslandingnrma`)
 
-**Story** (46 words): Holbrook Island Sanctuary State Park is located in Maine, USA. Established in 1971, it occupies 1,345 acres on Penobscot Bay in the town of Brooksville. The site includes upland forest and meadows, wetland marshes and ponds, and rocky mainland shores in addition to off-shore Holbrook Island.
+**Story** (20 words): Kings Landing Nrma is located in Maryland, USA. It features recorded species such as american holly, sweetgum, and flowering dogwood.
 
-**Why it matters** (29 words): The park has been maintained in its original state with minimal modern improvements. It features a variety of coastal habitats traversed by old trails for hiking and cross-country skiing.
+**Why it matters** (13 words): Species recorded in the area include northern cardinal, tufted titmouse, and whitetailed deer.
 
-## Lily Bay State Park (`melilybay`)
+## Patapsco Valley State Park (`mdpatapscovalleysp`)
 
-**Story** (31 words): Lily Bay State Park occupies 924 acres in Maine, USA, on the shores of Moosehead Lake. Established in 1961, the state park was named for the wild lilies near its shores.
+**Story** (42 words): Patapsco Valley State Park is a Maryland state park extending along 32 miles of the Patapsco River south and west of the city of Baltimore, Maryland. Established in 1907, it encompasses over 14,000 acres of land, making it Maryland's largest state park.
 
-**Why it matters** (15 words): The park is located on Moosehead Lake, which is the largest lake in New England.
+**Why it matters** (28 words): The park was established to protect the valley's forest and water resources. Civilian Conservation Corps workers performed tree plantings for erosion control and silt management around the dam.
 
-## Mount Blue State Park (`memountblue`)
+## Point Lookout State Park (`mdpointlookoutsp`)
 
-**Story** (48 words): Mount Blue State Park covers 7,489 acres in Maine, USA. The public recreation area includes acreage on the west shore of Webb Lake as well as Mount Blue and other peaks. The park is home to mammalian species including moose, squirrels, white-tailed deer, foxes, black bears and coyotes.
+**Story** (57 words): Point Lookout State Park is a Maryland state park occupying the southernmost tip of a peninsula formed by the confluence of the Chesapeake Bay and the Potomac River in St. Mary's County, Maryland. The park preserves the Point Lookout Light, which was built in 1830, and the site of an American Civil War prisoner of war camp.
 
-**Why it matters** (25 words): The park is connected by road with the 10,555-acre Tumbledown Public Lands, and both are managed by the Maine Department of Agriculture, Conservation and Forestry.
+**Why it matters** (24 words): The park preserves historical remains from the American Civil War, including a mass grave of Confederate prisoners of war and the Point Lookout Light.
 
-## Mount Kineo State Park (`memountkineo`)
+## Rocky Gap Sp (`mdrockygapsp`)
 
-**Story** (22 words): Mount Kineo State Park is located in Maine, USA. Animals such as the americanbeaver, Moose, and Peregrine Falcon live within the park.
+**Story** (30 words): Rocky Gap Sp is located in Maryland, USA. Species recorded within about 1.7 km of the park location include the chestnutoak, hickorypine, floweringdogwo, weymouthpine, whiteoak, canadagoose, mallard, songsparrow, and americanbeaver.
 
-**Why it matters** (16 words): The park provides a habitat for various recorded species including the americanbeaver, Moose, and Peregrine Falcon.
+**Why it matters** (17 words): The species are the most often recorded in GBIF within about 1.7 km of the park location.
 
-## Peaks-Kenny State Park (`mepeakskenny`)
+## Rosaryville State Park (`mdrosaryvillesp`)
 
-**Story** (32 words): Peaks-Kenny State Park is a seasonal public recreation area in Maine, USA, covering 813 acres on the south shore of Sebec Lake. The land was donated in 1964 by Francis J. Peaks.
+**Story** (35 words): Rosaryville State Park is a Maryland state park with historical features located in Rosaryville, Prince George's County, Maryland. The park includes the restored Mount Airy Mansion and offers hiking, biking, and equestrian trails for day-use.
 
-**Why it matters** (24 words): The state park grounds include a white sand beach at South Cove, 56 campsites, a picnic area, hiking trails, and canoe and kayak rentals.
+**Why it matters** (24 words): The State of Maryland purchased Mt. Airy in 1973 to add it to Rosaryville State Park, which was established on the site in 1976.
 
-## Range Ponds State Park (`merangeponds`)
+## South Mountain State Park (`mdsouthmountain`)
 
-**Story** (50 words): Range Ponds State Park is a public recreation area wrapping around the eastern end of Lower Range Pond in the town of Poland in Androscoggin County, Maine. Created in 1965 after the State Park and Recreation Commission acquired over 500 acres of land, it features mature pine and hardwood forests.
+**Story** (39 words): South Mountain State Park is a Maryland state park that runs for nearly the entire length of South Mountain through Washington and Frederick counties in Maryland. Maryland's 40-mile section of the Appalachian Trail traverses the length of the park.
 
-**Why it matters** (33 words): The three Range Ponds are connected by narrow necks and flow into Range Brook, eventually reaching the Little Androscoggin River. The ponds support native populations of chain pickerel, white perch, and smallmouth bass.
+**Why it matters** (39 words): The park is contiguous with several other national, state and local parks on the mountain, including the Chesapeake and Ohio Canal National Historical Park, Gathland State Park, Washington Monument State Park, Greenbrier State Park and Pen Mar County Park.
 
-## Reid State Park (`mereid`)
+## South Mountain State Park (`mdsouthmountainsb`)
 
-**Story** (41 words): Reid State Park is a public recreation area located on Georgetown Island in Sagadahoc County, Maine, United States. The park covers 770 acres overlooking the Atlantic Ocean and features sandy beaches, sand dunes, rocky tidepools, salt marshes, and a tidal lagoon.
+**Story** (34 words): South Mountain State Park runs for nearly the entire length of South Mountain through Washington and Frederick counties in Maryland, USA. A forty-mile section of the Appalachian Trail traverses the length of the park.
 
-**Why it matters** (13 words): The beaches provide essential nesting areas for endangered least terns and piping plovers.
+**Why it matters** (39 words): The park is contiguous with several other national, state and local parks on the mountain, including the Chesapeake and Ohio Canal National Historical Park, Gathland State Park, Washington Monument State Park, Greenbrier State Park and Pen Mar County Park.
 

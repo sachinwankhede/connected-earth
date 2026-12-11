@@ -1,0 +1,21 @@
+{
+ "story": "The Appalachian Trail Corridor is located in Maine, USA. Animals that live in this place include the American red squirrel, Moose, Snowshoe hare, North American beaver, and American black bear.",
+ "matters": "This place matters because it supports a network of interacting wildlife species, such as the American black bear which preys on the Moose and Snowshoe hare.",
+ "id": "meappalachiantrail",
+ "name": "Appalachian Trail Corridor",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2566,
+  "candidatesTokenCount": 84,
+  "totalTokenCount": 2650,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2566
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T00:06:59+00:00"
+}

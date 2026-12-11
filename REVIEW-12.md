@@ -1,5 +1,35 @@
 # REVIEW-12.md
 
+## Lake Kissimmee State Park (`fllakekissimmee`)
+
+**Story** (60 words): Lake Kissimmee State Park covers a 5,930-acre Florida State Park located north of State Road 60, fifteen miles east of Lake Wales. It contains floodplain, forest, prairie, hammock, flatwoods and Lakes Kissimmee, Tiger, and Rosalie. The park is home to two hundred species of birds and fifty species of plants and animals that are threatened, of special concern, or endangered.
+
+**Why it matters** (30 words): The park is home to fifty species of plants and animals that are either threatened, of special concern, or endangered, and provides access to more than 30,000 acres of lakes.
+
+## Manatee Springs State Park (`flmanateesprings`)
+
+**Story** (53 words): Manatee Springs State Park is a Florida State Park located in Florida, USA, featuring swamps, hardwood wetlands, sinkhole ponds, and a first magnitude spring that flows into the Suwannee River. Life here dates back at least 9,000 years, beginning with the Timucuan Indians, and the area includes extensive mapped caves and cypress trees.
+
+**Why it matters** (29 words): The park provides a warm haven for West Indian Manatees, offering a clear spring with a constant temperature where they can feed, rest, calve, and shelter during the winter.
+
+## Myakka River State Park (`flmyakkariver`)
+
+**Story** (48 words): Myakka River State Park is one of the state's largest and oldest parks, located in Florida, USA. It consists of 37,000 acres and is named after the Myakka River, Florida's first Wild and Scenic River. The park is noted for its wildlife, including rare birds and American alligators.
+
+**Why it matters** (34 words): The park is in the southeastern conifer forests ecoregion and features diverse plant communities, wetlands, marshes, and floodplains. It supports a wide variety of native flora and fauna, including fish, amphibians, reptiles, and mammals.
+
+## St. Marks River Preserve State Park (`flstmarksriverpres`)
+
+**Story** (27 words): St. Marks River Preserve State Park is located in Florida, USA. It features lakes and wetlands. Species found there include the black bear, wild turkey, and raccoon.
+
+**Why it matters** (19 words): The park shelters various wildlife and plant species, including the black bear and wild turkey, within its wetland ecosystem.
+
+## Torreya State Park (`fltorreya`)
+
+**Story** (47 words): Torreya State Park is a 13,735 acres Florida State Park located north of S.R 12 on the Apalachicola River, in northwestern Florida. It has one of the most variable terrains of any in Florida, featuring river swamps, high pinelands, extensive ravines, and high bluffs along the river.
+
+**Why it matters** (38 words): It is named for the Florida Nutmeg trees, a rare species of Torreya tree endemic to the local east bank of the Apalachicola River's limestone bluffs, and serves as a home for endangered species like the few-flowered croomia.
+
 ## Wekiwa Springs State Park (`flwekiwasprings`)
 
 **Story** (40 words): Wekiwa Springs State Park is a 7,000-acre park in Apopka, Florida, located north of Orlando. It contains the head water of the Wekiva River and features a natural spring with crystal clear water and a year-round temperature of 72 °F.
@@ -59,34 +89,4 @@
 **Story** (36 words): Fort Yargo State Park is an 1,816-acre U.S. state park located in Winder, Georgia, situated between Athens and Atlanta. The park features a 260-acre lake with a public beach and a log fort built in 1793.
 
 **Why it matters** (20 words): The park hosts Camp Will-A-Way, an accessible camp designed for individuals with developmental disabilities, in partnership with Camp Twin Lakes.
-
-## General Coffee State Park (`gageneralcoffee`)
-
-**Story** (33 words): General Coffee State Park is a 1,511-acre Georgia state park located near Douglas. The park is named after General John E. Coffee and features cypress swamps through which the Seventeen Mile River winds.
-
-**Why it matters** (15 words): The park is host to many rare and endangered species, especially in the cypress swamps.
-
-## George L. Smith State Park (`gageorgelsmith`)
-
-**Story** (48 words): George L. Smith State Park is a 1,634-acre Georgia state park located in Emanuel County. Its location on a 412-acre mill pond dotted with many cypress trees makes it a destination for anglers and canoeists. Rare birds in residence include the great blue heron and the white ibis.
-
-**Why it matters** (27 words): The park includes nature trails that pass through a bird sanctuary and a tortoise habitat, and features educational materials on the 15 Mile Creek watershed and estuary.
-
-## Georgia Veterans State Park (`gageorgiaveterans`)
-
-**Story** (43 words): Georgia Veterans State Park covers 1,308 acres on Lake Blackshear in Crisp County, west of Cordele, Georgia, and was established on December 4, 1946. It is a memorial to U.S. Veterans that features a museum with aircraft, vehicles, weapons, uniforms and other memorabilia.
-
-**Why it matters** (22 words): The park provides a forest habitat in Georgia, USA, where species like the whitetailed deer and northern cardinal live near Lake Blackshear.
-
-## Hard Labor Creek State Park (`gahardlaborcreek`)
-
-**Story** (39 words): Hard Labor Creek State Park is a 5,804 acre Georgia state park located between Bostwick and Rutledge. It features lakes and wetlands, including Lake Rutledge and Lake Brantley, which were built by the Civilian Conservation Corps in the 1930s.
-
-**Why it matters** (31 words): The park is named after Hard Labor Creek, a small stream that cuts through the area, and serves as a public space with a golf course, group camps, and an observatory.
-
-## Jekyll Island State Park (`gajekyllisland`)
-
-**Story** (27 words): Jekyll Island State Park is located in Georgia, USA, featuring lakes and wetlands. It is home to many recorded species including the bobcat, raccoon, whitetaileddee, and liveoak.
-
-**Why it matters** (19 words): It supports a diverse community of animals and plants like the northerncardin, carolinachicka, and greenanole within the Georgia ecosystem.
 

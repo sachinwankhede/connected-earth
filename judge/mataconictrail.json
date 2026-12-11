@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the species list provided in the source data for the specified location.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Taconic Trail State Park is located in Massachusetts, USA. It is home to many species such as the American black bear, Red Spruce, and Eastern hemlock.",
+ "matters": "The park provides a natural habitat recorded in the region for wildlife like the white-footed mouse, Eastern chipmunk, and various bird species.",
+ "id": "mataconictrail",
+ "name": "Taconic Trail State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2294,
+  "candidatesTokenCount": 41,
+  "totalTokenCount": 2335,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2294
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T00:14:23+00:00"
+}

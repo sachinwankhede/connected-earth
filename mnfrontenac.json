@@ -1,0 +1,21 @@
+{
+ "story": "Frontenac State Park is a state park of Minnesota, United States, on the Mississippi River. The centerpiece of the park is a steep limestone bluff overlooking Lake Pepin. The park is notable both for its history and for its birdwatching opportunities.",
+ "matters": "The park is located on the Mississippi Flyway and has been known for birdwatching since 1900, with 260 bird species sighted.",
+ "id": "mnfrontenac",
+ "name": "Frontenac State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4850,
+  "candidatesTokenCount": 92,
+  "totalTokenCount": 4942,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4850
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T00:08:03+00:00"
+}

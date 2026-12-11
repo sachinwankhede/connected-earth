@@ -1,0 +1,21 @@
+{
+ "story": "Lake Metigoshe State Park covers some 1,500 acres on the shores of Lake Metigoshe in the Turtle Mountains, North Dakota. Formally established on February 17, 1937, the park was developed by workers with the WPA beginning in 1934. The name Lake Metigoshe derives from an Ojibwe phrase meaning clearwater lake of scrub-oaks.",
+ "matters": "The state park lies adjacent to the southwest corner of the much larger Turtle Mountain Provincial Park in Manitoba. It also features the Turtle Mountain Outdoor Learning Center, which offers ecology, conservation, and outdoor recreation programs.",
+ "id": "ndlakemetigoshe",
+ "name": "Lake Metigoshe State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2499,
+  "candidatesTokenCount": 138,
+  "totalTokenCount": 2637,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2499
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T00:08:36+00:00"
+}

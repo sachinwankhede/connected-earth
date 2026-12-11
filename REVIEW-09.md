@@ -1,5 +1,35 @@
 # REVIEW-09.md
 
+## George D. Seymour State Park Scenic Reserve (`ctgeorgedseymourst`)
+
+**Story** (14 words): George D. Seymour State Park Scenic Reserve is a forest located in Connecticut, USA.
+
+**Why it matters** (15 words): The area supports a variety of species including red maple, pitch pine, and whitetailed deer.
+
+## Haystack Mountain State Park (`cthaystackmountain`)
+
+**Story** (42 words): Haystack Mountain State Park is a forest located in Connecticut, USA, featuring a stone observation tower built in 1929 at the summit of 1,680-foot Haystack Mountain. The park is a public recreation area in Norfolk, Connecticut, offering hiking, picnicking, and cross-country skiing.
+
+**Why it matters** (25 words): The park provides views of three states and Long Island Sound from its observation tower. The land and tower were donated by Ellen Battell Stoeckel.
+
+## Hopeville Pond State Park (`cthopevillepond`)
+
+**Story** (47 words): Hopeville Pond State Park is located in Connecticut, USA, on Hopeville Pond in Griswold. A portion of the state park occupies the site of the lost village of Hopeville. The park features a forest and offers trails for hiking and biking, plus camping, fishing, swimming, and boating.
+
+**Why it matters** (24 words): The park includes Hopeville Pond, an impoundment of the Pachaug River. The Mohegan people historically constructed stone weirs to harvest fish from the river.
+
+## Hurd State Park (`cthurd`)
+
+**Story** (52 words): Hurd State Park is a forest located on the east bank of the Connecticut River in the town of East Hampton, Connecticut. Named for the Hurd family who arrived in 1710, the state purchased the first 150 acres in 1914. It is a public recreation area offering hiking, picnicking, and mountain biking.
+
+**Why it matters** (28 words): The park lies adjacent to George Dudley Seymour State Park and is one of four Connecticut state parks that offer primitive camping for boaters on the Connecticut River.
+
+## John A. Minetto State Park (`ctjohnaminetto`)
+
+**Story** (37 words): John A. Minetto State Park is a public recreation area encompassing 715 acres in Connecticut, USA. It is managed by the Connecticut Department of Energy and Environmental Protection and offers facilities for picnicking, fishing, and cross-country skiing.
+
+**Why it matters** (28 words): The park is part of a flood control project initiated by the U.S. Army Corps of Engineers following the completion of the Hall Meadow Brook Dam in 1962.
+
 ## Kent Falls State Park (`ctkentfalls`)
 
 **Story** (43 words): Kent Falls State Park is located in the town of Kent, Connecticut, within the Litchfield Hills region of the southern Berkshires. Established as a state park in 1919, it is home to a series of waterfalls on Falls Brook that drop 250 feet.
@@ -59,34 +89,4 @@
 **Story** (38 words): Sleeping Giant State Park is a forest located in Connecticut, USA. It is named for its resemblance to a slumbering human figure and features a rugged traprock mountain. The park spans 1,500 acres and offers expansive clifftop vistas.
 
 **Why it matters** (27 words): The park is part of the narrow, linear Metacomet Ridge. It hosts unusual microclimates that support several plant and animal species that are state-listed or globally rare.
-
-## Wooster Mountain State Park (`ctwoostermountains`)
-
-**Story** (40 words): Wooster Mountain State Park covers 444 acres within the city limits of Danbury, Connecticut, USA. Established in 1920 as Connecticut's 23rd state park, it is an undeveloped public recreation area managed by the Connecticut Department of Energy and Environmental Protection.
-
-**Why it matters** (31 words): The park is crossed by the Ives Trail and is suitable for hiking and hunting. Its name marks the mountain mass over which General David Wooster pursued British troops in 1777.
-
-## Alapocas Run State Park (`dealapocasrun`)
-
-**Story** (41 words): Alapocas Run State Park is located in Wilmington, Delaware, United States, along Brandywine Creek and its Alapocas Run tributary. Officially dedicated in 2002, the park features mature woodland, hiking and biking trails, and a rock climbing wall in an old quarry.
-
-**Why it matters** (28 words): The park provides passive recreation and the preservation of the natural environment, featuring natural areas such as the Alapocas Woods Trail where mature pawpaw trees can be seen.
-
-## Angola Neck Nature Preserve (`deangolanecknature`)
-
-**Story** (25 words): Angola Neck Nature Preserve is a forest located in Delaware, USA. It is home to animals such as the red fox and the white-tailed deer.
-
-**Why it matters** (18 words): The preserve shelters various species like the northern cardinal and the eastern gray squirrel within its forest ecosystem.
-
-## Auburn Heights (`deauburnheights`)
-
-**Story** (22 words): Auburn Heights is a forest located in Delaware, USA. It is home to various species such as the whitetaileddee and the redfox.
-
-**Why it matters** (15 words): The park hosts a variety of plants and animals, supporting a local community of species.
-
-## Brandywine Creek State Park (`debrandywinecreek`)
-
-**Story** (33 words): Brandywine Creek State Park is a public recreation area located in Delaware, USA, along the Brandywine Creek. Established in 1965, it contains nature preserves like Tulip Tree Woods, Freshwater Marsh, and Flint Woods.
-
-**Why it matters** (25 words): The park's forests are part of the Northeastern coastal forests ecoregion. Flint Woods is home to species of rare song birds and an old-growth forest.
 

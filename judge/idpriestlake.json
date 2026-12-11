@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Priest Lake State Park is a public recreation area in Bonner County, Idaho, United States. It covers 755 acres in the Selkirk Mountains about 30 miles from the Canada–United States border. The state park consists of three units near the southern, eastern and northern shores of Priest Lake.",
+ "matters": "The park provides a public recreation area consisting of three units near the southern, eastern and northern shores of Priest Lake.",
+ "id": "idpriestlake",
+ "name": "Priest Lake State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2022,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2068,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2022
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T00:12:25+00:00"
+}

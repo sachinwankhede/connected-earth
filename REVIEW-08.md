@@ -1,5 +1,29 @@
 # REVIEW-08.md
 
+## Navajo State Park (`conavajo`)
+
+**Story** (44 words): Navajo State Park is a state park of Colorado, USA, on the north shore of Navajo Lake. Its area is 15,000 acres, and it has 150 miles of shoreline in two states. The park features pinyon-juniper woodland, sagebrush shrubland and western slope grassland communities.
+
+**Why it matters** (29 words): The park provides a home for rare wildlife species like the river otter, bald eagle, and white pelican. Many migratory and resident birds are also known in this area.
+
+## Paonia State Park (`copaonia`)
+
+**Story** (51 words): Paonia State Park is a Colorado State Park located in Gunnison County east of Paonia, Colorado. Established in 1964, the 1,857-acre park lies in a canyon surrounding Paonia Reservoir on Muddy Creek. Visitors can see geologic formations from the Cretaceous and Paleocene periods along with fossilized palm fronds and leaf imprints.
+
+**Why it matters** (25 words): The park uplands contain gambel oak shrublands along with mixed conifer and aspen forests. Commonly seen wildlife include mule deer, elk, cottontail rabbit, and marmot.
+
+## Ridgway State Park (`coridgway`)
+
+**Story** (39 words): Ridgway State Park is located in Ouray County, Colorado, United States. Its nature and hiking trails feature great views of the Cimarron Range of the San Juan Mountains. The wildlife consists of deer, mountain lions, coyotes, rabbits, and elk.
+
+**Why it matters** (20 words): The park features a variety of animal life and wildlife. Brown, rainbow, and cutthroat trout are commonly caught at Pa-co-chu-puk.
+
+## Roxborough State Park (`coroxborough`)
+
+**Story** (39 words): Roxborough State Park covers 3,339 acres in Douglas County, Colorado, and was established in 1975. It is known for dramatic red sandstone formations and forests of ponderosa pine and Douglas fir that support wildlife like black bear and elk.
+
+**Why it matters** (33 words): It is recognized as a National Natural Landmark because of its ecological systems and geological formations. The park also connects to the Douglas County trail system, Pike National Forest, and Waterton Canyon trails.
+
 ## Spinney Mountain State Park (`cospinneymountain`)
 
 **Story** (32 words): Spinney Mountain State Park is a Colorado state park in Park County, United States, centering on the Spinney Mountain Reservoir built in 1981. The park takes its name from nearby Spinney Mountain.
@@ -36,6 +60,12 @@
 
 **Why it matters** (30 words): The North section of the trail is part of the East Coast Greenway, which will stretch from Florida to Maine. The southern section is recognized as a national recreation trail.
 
+## Beaver Brook State Park (`ctbeaverbrookstate`)
+
+**Story** (42 words): Beaver Brook State Park is an undeveloped public recreation area covering 401 acres in Connecticut. The state park encompasses Bibbins Pond and features Beaver Brook running through the area. It was acquired in the 1950s using funds bequeathed by George Dudley Seymour.
+
+**Why it matters** (27 words): The park provides a habitat for various species such as trout, bobcats, and white-footed mice. It includes Bibbins Pond, which offers fishing and a seasonal boat launch.
+
 ## Black Rock State Park (`ctblackrock`)
 
 **Story** (40 words): Black Rock State Park is a forest covering 444 acres in the town of Watertown, Connecticut, originating in 1926. It is known for its large rock face called Black Rock, which offers views of Thomaston, Watertown, and portions of Waterbury.
@@ -59,34 +89,4 @@
 **Story** (51 words): Devil's Hopyard State Park is a 1,000-acre public recreation area located in the town of East Haddam, Connecticut, at the Eightmile River's Chapman Falls. The park features Chapman Falls dropping more than 60 feet over a series of steps in a Scotland schist stone formation, and includes the Vista Point cliff.
 
 **Why it matters** (29 words): The park is located at the Eightmile River's Chapman Falls and includes a forest habitat. It was acquired by the state for use as a state park in 1919.
-
-## George D. Seymour State Park Scenic Reserve (`ctgeorgedseymourst`)
-
-**Story** (14 words): George D. Seymour State Park Scenic Reserve is a forest located in Connecticut, USA.
-
-**Why it matters** (15 words): The area supports a variety of species including red maple, pitch pine, and whitetailed deer.
-
-## Haystack Mountain State Park (`cthaystackmountain`)
-
-**Story** (42 words): Haystack Mountain State Park is a forest located in Connecticut, USA, featuring a stone observation tower built in 1929 at the summit of 1,680-foot Haystack Mountain. The park is a public recreation area in Norfolk, Connecticut, offering hiking, picnicking, and cross-country skiing.
-
-**Why it matters** (25 words): The park provides views of three states and Long Island Sound from its observation tower. The land and tower were donated by Ellen Battell Stoeckel.
-
-## Hopeville Pond State Park (`cthopevillepond`)
-
-**Story** (47 words): Hopeville Pond State Park is located in Connecticut, USA, on Hopeville Pond in Griswold. A portion of the state park occupies the site of the lost village of Hopeville. The park features a forest and offers trails for hiking and biking, plus camping, fishing, swimming, and boating.
-
-**Why it matters** (24 words): The park includes Hopeville Pond, an impoundment of the Pachaug River. The Mohegan people historically constructed stone weirs to harvest fish from the river.
-
-## Hurd State Park (`cthurd`)
-
-**Story** (52 words): Hurd State Park is a forest located on the east bank of the Connecticut River in the town of East Hampton, Connecticut. Named for the Hurd family who arrived in 1710, the state purchased the first 150 acres in 1914. It is a public recreation area offering hiking, picnicking, and mountain biking.
-
-**Why it matters** (28 words): The park lies adjacent to George Dudley Seymour State Park and is one of four Connecticut state parks that offer primitive camping for boaters on the Connecticut River.
-
-## John A. Minetto State Park (`ctjohnaminetto`)
-
-**Story** (37 words): John A. Minetto State Park is a public recreation area encompassing 715 acres in Connecticut, USA. It is managed by the Connecticut Department of Energy and Environmental Protection and offers facilities for picnicking, fishing, and cross-country skiing.
-
-**Why it matters** (28 words): The park is part of a flood control project initiated by the U.S. Army Corps of Engineers following the completion of the Hall Meadow Brook Dam in 1962.
 

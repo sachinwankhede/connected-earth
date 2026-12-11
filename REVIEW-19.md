@@ -1,5 +1,65 @@
 # REVIEW-19.md
 
+## Pyramid State Recreation Area (`ilpyramid`)
+
+**Story** (48 words): Pyramid State Recreation Area is the largest state recreation area in Illinois, containing 19,701 acres in Perry County. It is almost entirely made up of land that was strip mined for coal. The park features 24 separate lakes and bodies of water, along with 16.5 miles of trails.
+
+**Why it matters** (31 words): The Audubon Society has listed the recreation area as an Important Bird Area of Illinois because of its extensive grasslands and its service as a territory for wetland birds and owls.
+
+## Rock Cut State Park (`ilrockcut`)
+
+**Story** (46 words): Rock Cut State Park is a state park of the U.S. state of Illinois located in Winnebago County. It covers 3,254 acres and envelops Pierce Lake and Olson Lake. Wildlife and plants grow abundantly due to the plentiful supply of water and moisture throughout the park.
+
+**Why it matters** (26 words): Rock Cut State Park has one of the largest and few remaining grassland and wildflower prairies left. Waterfowl, hawks, and other birds can be frequently spotted.
+
+## Siloam Springs State Park (`ilsiloamsprings`)
+
+**Story** (44 words): Siloam Springs State Park is an Illinois state park on 3,323 acres in Adams and Brown counties, Illinois, United States. It features flatlands, forested gullies, steep wooded valleys, ridge tops, and scenic crests, and is home to deer, wild turkeys, squirrels, rabbits, and raccoons.
+
+**Why it matters** (26 words): The park provides a natural home for several species native to Illinois and contains deciduous woodlands consisting of white oak, red oak, and shagbark hickory timber.
+
+## Silver Springs State Fish and Wildlife Area (`ilsilversprings`)
+
+**Story** (48 words): Silver Springs State Fish and Wildlife Area is an Illinois state park on 1,350 acres in Kendall County, Illinois, United States. Established in the late 1960s, the park is named for the natural spring within its boundaries and features four distinct bodies of water including the Fox River.
+
+**Why it matters** (23 words): The park includes areas of native prairie restoration and deciduous forests and wetlands that are populated with species of mammals, birds, and insects.
+
+## Charlestown State Park (`incharlestown`)
+
+**Story** (35 words): Charlestown State Park covers 5,100 acres in Clark County, Indiana, in the United States. Opened in 1996, it is the third largest state park in Indiana and sits on the banks of the Ohio River.
+
+**Why it matters** (24 words): The park features scenic trails overlooking Fourteen Mile Creek, which is noted for being one of the oldest unglaciated stream valleys in the state.
+
+## Clifty Falls State Park (`incliftyfalls`)
+
+**Story** (34 words): Clifty Falls State Park is named for the waterfalls on Clifty Creek in Indiana, United States. It covers 1,416 acres in Jefferson County and features a canyon where the sun only shines during midday.
+
+**Why it matters** (21 words): The park features Clifty Creek, Little Clifty Creek, and a canyon with waterfalls including Big Clifty Falls and Little Clifty Falls.
+
+## Fort Benjamin Harrison State Park (`infortbenjaminharr`)
+
+**Story** (39 words): Fort Benjamin Harrison State Park is located in Lawrence, Indiana, United States, and features one of the largest hardwood forests in central Indiana. Fall Creek runs inside the park. Wildlife such as deer and turtles can be seen there.
+
+**Why it matters** (19 words): The park provides a natural forest habitat in central Indiana and includes a connection to the Fall Creek Greenway.
+
+## Lincoln State Park (`inlincoln`)
+
+**Story** (31 words): Lincoln State Park is located in southern Indiana in Spencer County. Established in 1932, the park encompasses 1,747 acres and includes two lakes, campgrounds, and the Sarah Lincoln Woods Nature Preserve.
+
+**Why it matters** (23 words): The park provides access to many sites important to Abraham Lincoln during his childhood, including the gravesite of his mother Nancy Hanks Lincoln.
+
+## McCormick's Creek State Park (`inmccormickscreek`)
+
+**Story** (34 words): McCormick's Creek State Park is located in Indiana, USA, and is the oldest state park in the U.S. state of Indiana. It features McCormick's Creek Falls, a canyon, a small cave, and sinkhole formations.
+
+**Why it matters** (16 words): The park includes the Wolf Cave Nature Preserve and features towering stands of second-growth Midwestern hardwoods.
+
+## Mounds State Park (`inmounds`)
+
+**Story** (40 words): Mounds State Park is located near Anderson, Indiana. Archaeological surveys show that people have used the land for about 10,000 years. The park features ten ceremonial earthworks built by the prehistoric Adena culture and later used by the Hopewell culture.
+
+**Why it matters** (28 words): The earthworks serve as a dedicated site of Native American heritage, featuring ancient ceremonial enclosures and mounds built as a dedication to the Sun God and Earth Mother.
+
 ## O'Bannon Woods State Park (`inobannonwoods`)
 
 **Story** (41 words): O'Bannon Woods State Park covers two thousand acres in the state of Indiana, located thirty-two miles west of Louisville, Kentucky. Its main attraction is Wyandotte Caves, which contain over nine miles of caverns and one of the world's largest underground mountains.
@@ -29,64 +89,4 @@
 **Story** (38 words): Prophetstown State Park is located in Indiana, USA. Established in 2004, the park commemorates a Native American village founded in 1808 by Shawnee leaders Tecumseh and his brother Tenskwatawa. It features an open-air museum and a 1920s-era farmstead.
 
 **Why it matters** (26 words): The park provides a living history of a Native American village and a 1920s farmstead, offering insight into the historical and cultural significance of the region.
-
-## Shades State Park (`inshades`)
-
-**Story** (44 words): Shades State Park is located in Indiana, United States, and features steep sandstone cliffs formed when Indiana was covered by ocean hundreds of millions of years ago. Sugar Creek runs through the park. Visitors can canoe and view the small, convex Silver Cascade waterfall.
-
-**Why it matters** (36 words): The park shares similar features with Turkey Run State Park, including steep ravines, slate and sandstone valleys, and small waterfalls. It also includes the Pine Hills Nature Preserve, which protects deep canyons formed by Indian Creek.
-
-## Summit Lake State Park (`insummitlake`)
-
-**Story** (30 words): Summit Lake State Park is located near New Castle in east-central Indiana, USA. The park covers 2,680 acres, including an 800-acre lake, and became Indiana's 19th state park in 1988.
-
-**Why it matters** (30 words): The park is a mix of woodlands, old fields, wetlands, and prairie restoration areas that provide a wide range of flora and fauna, including more than 100 species of birds.
-
-## Turkey Run State Park (`inturkeyrun`)
-
-**Story** (53 words): Turkey Run State Park is Indiana's second state park, located in Parke County along State Road 47. Established in 1916, it spans a forested area featuring deep gorges and sandstone canyons formed by glacial meltwaters. The park includes historical sites, a suspension bridge across Sugar Creek, and Rocky Hollow Falls Canyon Nature Preserve.
-
-**Why it matters** (29 words): The park protects a rugged gorge system carved into Mansfield sandstone by glacial waters. It shares the Sugar Creek corridor and a similar landscape with nearby Shades State Park.
-
-## Versailles State Park (`inversailles`)
-
-**Story** (46 words): Versailles State Park is an Indiana state park near the town of Versailles in Ripley County, Indiana, USA. The land was given by the National Park Service in 1943. It features Versailles Lake, which was formed in 1954 when a dam was built across Laughery Creek.
-
-**Why it matters** (24 words): It is a recreation area with fishing and boating on Versailles Lake and Laughery Creek. A covered bridge, the Busching Bridge, crosses the creek.
-
-## Cedar Bluff State Park (`kscedarbluff`)
-
-**Story** (30 words): Cedar Bluff State Park is located in Kansas, United States, and covers 850 acres. It features juniper-lined limestone bluffs and is divided into two areas straddling the Cedar Bluff Reservoir.
-
-**Why it matters** (20 words): The park includes the Bluffton Area and the Page Creek Area, providing public recreation and natural habitats in Trego County.
-
-## Cheney State Park (`kscheney`)
-
-**Story** (32 words): Cheney State Park is a state park of Kansas in the United States, completed in 1964. Located in Kingman and Reno counties, it comprises 1,913 acres and straddles the 6,800-acre Cheney Reservoir.
-
-**Why it matters** (23 words): The adjacent 5,200-acre Cheney Wildlife Area provides opportunities for wildlife watching, nature photography, and hunting, featuring a refuge set aside for migratory waterfowl.
-
-## Crawford State Park (`kscrawfordstatepar`)
-
-**Story** (39 words): Crawford State Park is located in Kansas, United States. The 500-acre park resides on a 150-acre lake built by the Civilian Conservation Corps in the 1930s. Located on the edge of the Ozarks, the park features numerous redbud trees.
-
-**Why it matters** (27 words): Crawford State Park is known as a fishing destination for channel catfish, crappie, and striped bass. An interpretive trail connects the park with the Farlington Fish Hatchery.
-
-## El Dorado State Park (`kseldorado`)
-
-**Story** (39 words): El Dorado State Park is located in Butler County, Kansas, United States, just north of El Dorado. The park sits in the scenic Flint Hills along the eastern and western shores of El Dorado Reservoir and contains 1,100 campsites.
-
-**Why it matters** (20 words): Crappie, largemouth bass, walleye, channel catfish, and flathead fishing are good in the area, offering visitors a range of choices.
-
-## Elk City State Park (`kselkcity`)
-
-**Story** (48 words): Elk City State Park is located in Montgomery County, Kansas, United States, west of Independence. The 857-acre park is adjacent to the Elk City Reservoir and the Elk City Wildlife Area. Visitors can hike trails such as the Green Thumb Nature Trail and the Table Mound Hiking Trail.
-
-**Why it matters** (30 words): The park is adjacent to the 4,500-acre Elk City Reservoir and the 12,000-acre Elk City Wildlife Area. The wildlife area offers a chance to view white-tailed deer and other animals.
-
-## Fall River State Park (`ksfallriver`)
-
-**Story** (39 words): Fall River State Park is an 1,107-acre public recreation area located in Greenwood County, Kansas, United States, southwest of the city of Toronto. Near the Flint Hills, the park features six hiking trails and the 2,450-acre Fall River Lake.
-
-**Why it matters** (16 words): The park provides a public area for activities such as camping, picnicking, swimming, boating, and waterskiing.
 

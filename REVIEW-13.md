@@ -1,5 +1,35 @@
 # REVIEW-13.md
 
+## General Coffee State Park (`gageneralcoffee`)
+
+**Story** (33 words): General Coffee State Park is a 1,511-acre Georgia state park located near Douglas. The park is named after General John E. Coffee and features cypress swamps through which the Seventeen Mile River winds.
+
+**Why it matters** (15 words): The park is host to many rare and endangered species, especially in the cypress swamps.
+
+## George L. Smith State Park (`gageorgelsmith`)
+
+**Story** (48 words): George L. Smith State Park is a 1,634-acre Georgia state park located in Emanuel County. Its location on a 412-acre mill pond dotted with many cypress trees makes it a destination for anglers and canoeists. Rare birds in residence include the great blue heron and the white ibis.
+
+**Why it matters** (27 words): The park includes nature trails that pass through a bird sanctuary and a tortoise habitat, and features educational materials on the 15 Mile Creek watershed and estuary.
+
+## Georgia Veterans State Park (`gageorgiaveterans`)
+
+**Story** (43 words): Georgia Veterans State Park covers 1,308 acres on Lake Blackshear in Crisp County, west of Cordele, Georgia, and was established on December 4, 1946. It is a memorial to U.S. Veterans that features a museum with aircraft, vehicles, weapons, uniforms and other memorabilia.
+
+**Why it matters** (22 words): The park provides a forest habitat in Georgia, USA, where species like the whitetailed deer and northern cardinal live near Lake Blackshear.
+
+## Hard Labor Creek State Park (`gahardlaborcreek`)
+
+**Story** (39 words): Hard Labor Creek State Park is a 5,804 acre Georgia state park located between Bostwick and Rutledge. It features lakes and wetlands, including Lake Rutledge and Lake Brantley, which were built by the Civilian Conservation Corps in the 1930s.
+
+**Why it matters** (31 words): The park is named after Hard Labor Creek, a small stream that cuts through the area, and serves as a public space with a golf course, group camps, and an observatory.
+
+## Jekyll Island State Park (`gajekyllisland`)
+
+**Story** (27 words): Jekyll Island State Park is located in Georgia, USA, featuring lakes and wetlands. It is home to many recorded species including the bobcat, raccoon, whitetaileddee, and liveoak.
+
+**Why it matters** (19 words): It supports a diverse community of animals and plants like the northerncardin, carolinachicka, and greenanole within the Georgia ecosystem.
+
 ## Kolomoki Mounds State Park (`gakolomokimounds`)
 
 **Story** (47 words): Kolomoki Mounds State Park is located in southwest Georgia, near the Chattahoochee River. Covering approximately three hundred acres, it contains one of the largest and earliest Woodland period earthwork mound complexes in the Southeastern United States. The eight visible mounds were built between 350 and 950 CE.
@@ -30,6 +60,12 @@
 
 **Why it matters** (14 words): The park contains many animals, including the threatened gopher tortoise and the indigo snake.
 
+## Richard B. Russell State Park (`garichardbrussell`)
+
+**Story** (40 words): Richard B. Russell State Park is a state park covering 2,508 acres in Elbert County, Georgia, located on the shore of Richard B. Russell Lake. The state park features the Arrowhead Golf Course, picnic shelters, cottages, and a swimming beach.
+
+**Why it matters** (21 words): The park contributed to the 1996 Summer Olympics by developing a training facility at Lake Russell for athletes from several countries.
+
 ## Standing Boy Creek State Park (`gastandingboycreek`)
 
 **Story** (27 words): Standing Boy Creek State Park is located in Georgia, USA, and features lakes and wetlands. It is home to various species including slendervervain, catbrier, and northern cardinal.
@@ -53,40 +89,4 @@
 **Story** (43 words): Unicoi State Park is a 1,050-acre forest established in 1954 in Georgia, USA, located in the northeastern portion of the state. Its centerpiece is Unicoi Lake on Smith Creek, and the park is especially popular in October when the autumn leaves change colors.
 
 **Why it matters** (25 words): The park provides a habitat for various animals such as the black bear, white-tailed deer, and gray fox, while offering access to Anna Ruby Falls.
-
-## Watson Mill Bridge State Park (`gawatsonmillbridge`)
-
-**Story** (41 words): Watson Mill Bridge State Park is a forest park located in Georgia, USA, near Comer and Carlton on the South Fork of the Broad River. It covers 1,018 acres and features the longest original-site covered bridge in Georgia, built in 1885.
-
-**Why it matters** (23 words): The park includes a scenic nature trail and a hiking and riding trail that winds through thick forests and along the river edge.
-
-## Northern Gulf of Mexico (`gulf`)
-
-**Story** (42 words): Gulf Islands National Seashore preserves natural and historic resources along the Gulf of Mexico barrier islands of Florida, Alabama, and Mississippi. The protected regions include mainland areas and parts of seven islands. The barrier islands started forming 4500 to 5400 years ago.
-
-**Why it matters** (23 words): The seashore includes the 4,080 acres Gulf Islands Wilderness, offering special protection to parts of Petit Bois Island and Horn Island in Mississippi.
-
-## Ahupuaʻa O Kahana State Park (`hiahupuaaokahana`)
-
-**Story** (46 words): Ahupuaʻa O Kahana State Park is located on the windward side of Oʻahu between Kaʻaʻawa and Punaluʻu in the state of Hawaii, stretching from the sea to the tip of Puʻu Pauao at 2670 feet. It is Hawaii's only public ahupuaʻa and features a tropical climate.
-
-**Why it matters** (31 words): The park supports a wide variety of birds and fish, including endangered species such as the Hawaiian coot and Hawaiian gallinule. Its main purpose is to embrace and teach Hawaiian culture.
-
-## Heeia Kea Valley Nature Park (undevel) (`hiheeiakeavalleyna`)
-
-**Story** (12 words): Heeia Kea Valley Nature Park is a forest located in Hawaii, USA.
-
-**Why it matters** (8 words): The park provides a home for various species.
-
-## Kaena Point State Park (`hikaenapoint`)
-
-**Story** (21 words): Kaena Point State Park is a forest located in Hawaii, USA. It is home to plants such as yellowilima and bayhops.
-
-**Why it matters** (14 words): It supports a variety of species including birds and insects found within the region.
-
-## Keaīwa Heiau State Recreation Area (`hikeaiwaheiau`)
-
-**Story** (39 words): Keaīwa Heiau State Recreation Area is a forest located on Oʻahu, Hawaiʻi, featuring the ruins of a 16th-century stone temple. The recreation area includes camping facilities and a trail where native ohia lehua and koa trees may be viewed.
-
-**Why it matters** (30 words): The site contains abundant medicinal herbs that were used as an ancient herbal clinic by kahuna for healing medicine. Visitors still leave temple offerings here hoping to experience medicinal benefits.
 

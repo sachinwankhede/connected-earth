@@ -1,5 +1,35 @@
 # REVIEW-10.md
 
+## Wooster Mountain State Park (`ctwoostermountains`)
+
+**Story** (40 words): Wooster Mountain State Park covers 444 acres within the city limits of Danbury, Connecticut, USA. Established in 1920 as Connecticut's 23rd state park, it is an undeveloped public recreation area managed by the Connecticut Department of Energy and Environmental Protection.
+
+**Why it matters** (31 words): The park is crossed by the Ives Trail and is suitable for hiking and hunting. Its name marks the mountain mass over which General David Wooster pursued British troops in 1777.
+
+## Alapocas Run State Park (`dealapocasrun`)
+
+**Story** (41 words): Alapocas Run State Park is located in Wilmington, Delaware, United States, along Brandywine Creek and its Alapocas Run tributary. Officially dedicated in 2002, the park features mature woodland, hiking and biking trails, and a rock climbing wall in an old quarry.
+
+**Why it matters** (28 words): The park provides passive recreation and the preservation of the natural environment, featuring natural areas such as the Alapocas Woods Trail where mature pawpaw trees can be seen.
+
+## Angola Neck Nature Preserve (`deangolanecknature`)
+
+**Story** (25 words): Angola Neck Nature Preserve is a forest located in Delaware, USA. It is home to animals such as the red fox and the white-tailed deer.
+
+**Why it matters** (18 words): The preserve shelters various species like the northern cardinal and the eastern gray squirrel within its forest ecosystem.
+
+## Auburn Heights (`deauburnheights`)
+
+**Story** (22 words): Auburn Heights is a forest located in Delaware, USA. It is home to various species such as the whitetaileddee and the redfox.
+
+**Why it matters** (15 words): The park hosts a variety of plants and animals, supporting a local community of species.
+
+## Brandywine Creek State Park (`debrandywinecreek`)
+
+**Story** (33 words): Brandywine Creek State Park is a public recreation area located in Delaware, USA, along the Brandywine Creek. Established in 1965, it contains nature preserves like Tulip Tree Woods, Freshwater Marsh, and Flint Woods.
+
+**Why it matters** (25 words): The park's forests are part of the Northeastern coastal forests ecoregion. Flint Woods is home to species of rare song birds and an old-growth forest.
+
 ## Cape Henlopen State Park (`decapehenlopen`)
 
 **Story** (39 words): Cape Henlopen State Park covers 5,450 acres on Cape Henlopen in Sussex County, Delaware, United States. William Penn made the beaches one of the first public lands in 1682. The park is home to endangered shorebirds and horseshoe crabs.
@@ -59,34 +89,4 @@
 **Story** (42 words): Lums Pond State Park is a forest located near Bear, New Castle County, Delaware in the United States. It surrounds Lums Pond, which is the largest freshwater pond in Delaware. The park covers 1,790 acres and opened to the public in 1963.
 
 **Why it matters** (28 words): The park surrounds Lums Pond, an impoundment built by the Chesapeake and Delaware Canal on St. Georges Creek. The pond supplies water and serves as a freshwater fishery.
-
-## Thompson Island Nature Preserve (`dethompsonislandna`)
-
-**Story** (24 words): Thompson Island Nature Preserve is in Delaware, USA, and features lakes and wetlands. Species found in the area include the whitetaileddee, redfox, and lunamoth.
-
-**Why it matters** (18 words): The park hosts recorded species such as birds, mammals, and plants within about 1.5 km of the location.
-
-## White Clay Creek State Park (`dewhiteclaycreek`)
-
-**Story** (42 words): White Clay Creek State Park covers over 3,000 acres in Delaware along White Clay Creek in New Castle County. Established in 1968, the park offers 40 miles of trails for hiking and mountain biking and preserves historic structures and a nature center.
-
-**Why it matters** (29 words): The park is part of the Northeastern coastal forests ecoregion. White Clay Creek is federally protected as part of the National Park Service's National Wild and Scenic Rivers System.
-
-## Alafia River State Park (`flalafiariver`)
-
-**Story** (33 words): Alafia River State Park is a Florida State Park located in central Florida in Hillsborough County. It features lakes and wetlands, and has been the center of leisure activities since the early 1880s.
-
-**Why it matters** (18 words): The park provides a habitat for various plants and animals and offers a protected natural space in Florida.
-
-## Bald Point State Park (`flbaldpoint`)
-
-**Story** (26 words): Bald Point State Park is a forest located in Florida, USA. As of 2006, the park included approximately 4,860 acres. It features beaches and wildlife viewing.
-
-**Why it matters** (27 words): Human activity in the Big Bend coastal region stretches back over 12,000 years, and thirty-one archaeological sites are recorded within or partially within the Bald Point Tract.
-
-## Blue Spring State Park (`flbluespring`)
-
-**Story** (46 words): Blue Spring State Park is a Florida state park located west of Orange City, Florida, in the United States. The spring in the park is the largest on the St. Johns River. Due to its warm temperature, the spring attracts many Florida manatees during the winter.
-
-**Why it matters** (21 words): The park provides a winter refuge for Florida manatees, whose protection was aided by the Florida Manatee Sanctuary Act of 1978.
 

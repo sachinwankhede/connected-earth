@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, supported by the source, and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Frontenac State Park is a state park of Minnesota, United States, on the Mississippi River. The centerpiece of the park is a steep limestone bluff overlooking Lake Pepin. The park is notable both for its history and for its birdwatching opportunities.",
+ "matters": "The park is located on the Mississippi Flyway and has been known for birdwatching since 1900, with 260 bird species sighted.",
+ "id": "mnfrontenac",
+ "name": "Frontenac State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4801,
+  "candidatesTokenCount": 43,
+  "totalTokenCount": 4844,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4801
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-11T00:15:46+00:00"
+}
