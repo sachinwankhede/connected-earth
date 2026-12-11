@@ -2,7 +2,7 @@
 
 **Two kinds of rule (owner, 8 Dec 2026: "bad data rules and missing data rules").**
 - **Bad data is never allowed, in main or in pilot:** a feeding link with no record behind it (rule 2, code `a` or no entry), a wrong link found by the spot check (rule 3), a species from outside the place's area or list (rule 1), the same place twice (P5), a story that did not go through the pipeline (P6), and a failing validator or test (rule 6). `build/validate_data.py` counts these for every place, pilot included, and the place writer refuses them.
-- **Missing data is allowed in pilot and required for main:** the floors of rule 5 (species, plants, links) and the photo of rule 7 (the plain icon is allowed when Wikipedia has none). A place that is not finished stays `stage: pilot`; when the missing part is gathered it moves to main (the place writer refuses a change to main while a floor is missed). A place on main that falls below a floor goes back to pilot.
+- **Missing data is allowed in pilot and required for main:** the floors of rule 5 (species, plants, links) and the stored photo of rule 7 (the plain icon no longer counts: owner 11 Dec 2026, #1524). A place that is not finished stays `stage: pilot`; when the missing part is gathered it moves to main (the place writer refuses a change to main while a floor is missed). A place on main that falls below a floor goes back to pilot.
 - **Earlier decision (6 Dec: "applicable for all places") still holds for bad data;** it no longer applies to the floors for a pilot place.
 
 Agreed rule (Oct 2026). Places are drafted in `data/places/` with `"stage": "pilot"` (shown in the pilot). A place becomes main (its `stage` is dropped and it joins the main list; it keeps its position in `data/order/`) when all of these hold:
@@ -13,7 +13,7 @@ Agreed rule (Oct 2026). Places are drafted in `data/places/` with `"stage": "pil
 4. **(Removed 6 Dec 2026.)** There is no cap on family-level links. Owner: "I want it removed": a species eats another species in its family wherever it lives, so a family-level record says nothing against the place. The link keeps its evidence code `gf`; rule 2 still needs a record behind every link.
 5. **Floors.** With an official list: at least 8 species, 3 plants, 10 links. Without one: at least 12 species, 3 plants, 15 links. (Owner, 5 Dec 2026, #1326: 3 plants in both cases; of 1,271 main places 239 had fewer than 5 and 37 fewer than 3, the sampled ones compact hand-built webs with 3 or 4 sensible producers.)
 6. **Checks.** `build/validate.py` reports no errors and the test suite passes.
-7. **Photo.** A stored photo with a credit line, or the plain icon when Wikipedia has none.
+7. **Photo.** A stored photo with a credit line. The plain icon no longer counts (owner 11 Dec 2026, #1524: "We can work on ways to find pictures and move to main"); the writer, the gate and `build/promote_check.py` check `photos/places/places.json` through `admission.pictured`. A place without one stays in, or goes back to, pilot.
 
 All places on main look alike (no visible tiers); the evidence list carries the detail.
 Passing batches are merged without asking; each batch is one commit so it can be reverted. Failing places stay in the pilot.

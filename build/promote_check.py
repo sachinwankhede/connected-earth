@@ -6,7 +6,7 @@ ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 man=json.load(open(os.path.join(ROOT,'photos/places/places.json'))) if os.path.exists(os.path.join(ROOT,'photos/places/places.json')) else {}
 sys.path.insert(0,os.path.join(ROOT,'lib')); import admission   # the rules are one function (DATA-RULES P7), shared with the place writer and the validator
 def check(e):
-    ns,npl,nl,_,_=admission.counts(e,lambda n:n['tl']); why=admission.problems(e,lambda n:n['tl']); official=admission.official_list(e)
+    ns,npl,nl,_,_=admission.counts(e,lambda n:n['tl']); why=admission.problems(e,lambda n:n['tl'],has_picture=admission.pictured(e,ROOT)); official=admission.official_list(e)
     sp,pl,links=range(ns),range(npl),range(nl)
     ph='stored' if (e.get('id') in man or e.get('imgwiki') in man) else ('icon/live' )   # the picture list is keyed by place id (new shape, #887) or by Wikipedia title (old shape)
     return dict(id=e['id'],name=e['name'],official=official,species=ns,plants=npl,links=nl,photo=ph,pass_=not why,why=why)
