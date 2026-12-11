@@ -98,7 +98,7 @@ class Radius(unittest.TestCase):
         if has(no_outline) or not has(with_outline): self.skipTest('outline files changed')
         seen = {}
         def build(cand, pid, full, work, outline): seen[pid] = (cand.get('radius'), bool(outline)); return None, 'stub'
-        T.run(root, [no_outline, with_outline], dry=True, build=build, radii={no_outline: 40, with_outline: 40}, evidence=lambda *a, **k: ({}, []))
+        T.run(root, [no_outline, with_outline], dry=True, build=build, radii={no_outline: 40, with_outline: 40}, evidence=lambda *a, **k: ({}, []), cd_pairs={})
         self.assertEqual(seen[no_outline], (40, False)); self.assertEqual(seen[with_outline], (None, True))
 
 
@@ -122,10 +122,10 @@ class AreaRadius(unittest.TestCase):
         no_outline, with_outline = without[0], withit[0]
         seen = {}
         def build(cand, pid, full, work, outline): seen[pid] = cand.get('radius'); return None, 'stub'
-        res = T.run(root, [no_outline, with_outline], dry=True, build=build, radii={no_outline: 'auto', with_outline: 'auto'}, evidence=lambda *a, **k: ({}, []), area_of=lambda p: 200.0)
+        res = T.run(root, [no_outline, with_outline], dry=True, build=build, radii={no_outline: 'auto', with_outline: 'auto'}, evidence=lambda *a, **k: ({}, []), cd_pairs={}, area_of=lambda p: 200.0)
         self.assertEqual(seen[no_outline], 8.0); self.assertIsNone(seen[with_outline])
         self.assertEqual([r['radius']['km'] for r in res if r['id'] == no_outline], [8.0])
-        res = T.run(root, [no_outline], dry=True, build=build, radii={no_outline: 'auto'}, evidence=lambda *a, **k: ({}, []), area_of=lambda p: 90000.0)
+        res = T.run(root, [no_outline], dry=True, build=build, radii={no_outline: 'auto'}, evidence=lambda *a, **k: ({}, []), cd_pairs={}, area_of=lambda p: 90000.0)
         self.assertEqual(res[0]['status'], 'refused'); self.assertIn('radius', res[0]['reason'])
 
 
@@ -148,7 +148,7 @@ class PromoteWithoutChange(unittest.TestCase):
         import places as PL
         w = PL.Places(root); pid = next((i for i, e in w.places.items() if e.get('stage') == 'pilot' and not w.admission(dict(e, stage='main')) and e.get('nodes')), None)
         if not pid: self.skipTest('no ready pilot place')
-        out = T.run(root, [pid], dry=True, build=lambda *a, **k: ({'nodes': [], 'raw': [], 'ev': {}}, None), evidence=lambda *a, **k: ({}, []))
+        out = T.run(root, [pid], dry=True, build=lambda *a, **k: ({'nodes': [], 'raw': [], 'ev': {}}, None), evidence=lambda *a, **k: ({}, []), cd_pairs={})
         self.assertEqual((out[0]['status'], out[0].get('promoted')), ('updated', True), out[0])
 
 
