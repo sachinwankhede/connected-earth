@@ -18,10 +18,10 @@ def summarise(text, ours):
     rows = list(csv.DictReader(io.StringIO(text)))
     cols = list(rows[0].keys()) if rows else []
     low = {c: c.lower() for c in cols}
-    prey_cols = [c for c in cols if 'prey' in low[c] and ('species' in low[c] or 'taxon' in low[c] or 'latin' in low[c])]
-    cons_cols = [c for c in cols if ('predator' in low[c] or 'consumer' in low[c] or 'carnivore' in low[c]) and ('species' in low[c] or 'name' in low[c] or 'latin' in low[c])]
+    prey_cols = [c for c in cols if low[c] == 'scientificnameprey'] or [c for c in cols if 'prey' in low[c] and ('scientific' in low[c] or 'latin' in low[c])]
+    cons_cols = [c for c in cols if low[c] == 'scientificnamecarni'] or [c for c in cols if ('predator' in low[c] or 'consumer' in low[c] or 'carni' in low[c]) and ('scientific' in low[c] or 'latin' in low[c])]
     norm = lambda v: (v or '').strip().lower().replace('_', ' ')
-    named = [r for r in rows if any(norm(r.get(c)) for c in prey_cols)]
+    named = [r for r in rows if any(norm(r.get(c)) not in ('', 'na') and ' ' in norm(r.get(c)) for c in prey_cols)]   # a binomial, not a genus or an NA
     consumers = {norm(r.get(c)) for r in rows for c in cons_cols if norm(r.get(c))}
     preys = {norm(r.get(c)) for r in named for c in prey_cols if norm(r.get(c))}
     return {'records': len(rows), 'columns': cols, 'prey_columns': prey_cols, 'consumer_columns': cons_cols, 'records_naming_prey': len(named),
