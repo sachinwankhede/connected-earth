@@ -18,6 +18,20 @@ except ImportError:   # the caller falls back to the circle
     Polygon = None
 
 
+def _clean(w):
+    """`w` (a rounded WKT) without its degenerate rings: the shape read back, rings of fewer than 3 distinct points removed, written again. None when nothing is left."""
+    g = _wkt.loads(w)
+    parts = list(g.geoms) if hasattr(g, 'geoms') else [g]
+    keep = []
+    for p in parts:
+        if p.geom_type != 'Polygon' or len({tuple(c) for c in p.exterior.coords}) < 3: continue
+        holes = [h for h in p.interiors if len({tuple(c) for c in h.coords}) >= 3]
+        keep.append(Polygon(p.exterior.coords, holes))
+    if not keep: return None
+    from shapely.geometry import MultiPolygon
+    return _wkt.dumps(keep[0] if len(keep) == 1 else MultiPolygon(keep), rounding_precision=4)
+
+
 def search_wkt(rings, margin_km=2.0, max_chars=3200):
     if Polygon is None: return None
     rings = [r for r in (rings or []) if r and len(r) >= 8]
@@ -35,5 +49,6 @@ def search_wkt(rings, margin_km=2.0, max_chars=3200):
         if s.is_empty or not s.is_valid: continue
         s = _scale(s, xfact=1 / kx, yfact=1 / KM_LAT, origin=(0, 0))   # km back to degrees
         w = _wkt.dumps(s, rounding_precision=4)
-        if len(_quote(w)) <= max_chars: return w
+        w = _clean(w)   # rounding to 4 decimals can collapse a sliver ring to fewer than 3 distinct points, which GBIF answers with 400 (Buffalo Gap, 11 Dec)
+        if w and len(_quote(w)) <= max_chars: return w
     return None
