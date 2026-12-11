@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """carnidiet_look.py: a read-only look at CarniDIET 1.0 (Dryad, CC0 by Dryad's terms; #1439). Writes nothing to the repository.
-Downloads the CSV through lib/fetch.py (datadryad.org) and prints: the columns, the number of records, how many name a prey species, how many consumer and prey species match species rows of ours, and the first records.
+Downloads the CSV through lib/fetch.py (zenodo.org) and prints: the columns, the number of records, how many name a prey species, how many consumer and prey species match species rows of ours, and the first records.
 Usage: carnidiet_look.py [--file local.csv]   (run from the repository root)"""
 import argparse, csv, io, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 for d in ('lib', 'build'): sys.path.insert(0, os.path.join(ROOT, d))
-URL = 'https://datadryad.org/api/v2/files/616554/download'   # CarniDIET_1.0.csv (the file_stream address returned 403, 10 Dec)
+URL = 'https://zenodo.org/records/6363484/files/CarniDIET_1.0.csv?download=1'   # CarniDIET_1.0.csv, CC0 (Zenodo copy of the Dryad dataset; Dryad refuses anonymous downloads: 403 and 401, 10 Dec)
 
 
 def latin_set(root):
