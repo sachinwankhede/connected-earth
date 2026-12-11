@@ -2,7 +2,7 @@
 """draft.py <id>|all : species near each park (GBIF) + what each animal eats (GloBI), cached. Writes drafts/<id>.json"""
 import sys,json,math,subprocess,urllib.parse,os,csv,io,hashlib
 from concurrent.futures import ThreadPoolExecutor
-import os as _os, sys as _sys; _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), 'lib')); import fetch   # every download goes through the allowed-sources guard (lib/fetch.py)
+import os as _os, sys as _sys; _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), 'lib')); import fetch, carnidiet   # every download goes through the allowed-sources guard (lib/fetch.py)
 here=os.environ.get('WORK') or os.path.dirname(os.path.abspath(__file__))  # work dir holds cache/ drafts/ parks.json
 UA = {'User-Agent': 'ConnectedEarth/1.0 (+https://connected-earth-5ps.pages.dev/)'}   # GloBI answers 403 to Python's default User-Agent (14 Nov, #863); the live site is the contact
 def getu(u, errs=None):
@@ -81,6 +81,7 @@ def run(p):
                 out['groups'][g].append(dict(latin=i['name'],common=i['common'],family=i['family'],order=i['order'],cls=i['cls'],genus=i['genus'],records=c)); allsp.append(i['name'])
     cons=[x['latin'] for g in ('Mammals','Birds','Reptiles','Amphibians','Fish','Insects') for x in out['groups'][g]]
     with ThreadPoolExecutor(6) as ex: out['eats']=dict(ex.map(lambda n:eats(n,fails),cons))
+    out['eats_cd']=carnidiet.eats(cons)   # CarniDIET 1.0 prey of those consumers (code cd, #1439); {} when the file is not available
     if fails: out['failed']=len(fails); out['failed_first']=fails[0]; print('%s: %d request(s) failed, first: %s'%(p['id'],len(fails),fails[0]),flush=True)
     json.dump(out,open(os.path.join(here,'drafts',p['id']+'.json'),'w'),ensure_ascii=False)
     return p['id'],{g:len(v) for g,v in out['groups'].items()}

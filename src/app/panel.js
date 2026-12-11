@@ -142,13 +142,13 @@
     if (n.wiki) list.push({ title: "Wikipedia: " + n.wiki, url: "https://en.wikipedia.org/wiki/" + encodeURIComponent(n.wiki.replace(/ /g, "_")) });
     return list;
   }
-  var EVT = { g: "Recorded in GloBI", gg: "GloBI has records for this genus", gf: "GloBI has records for this family", ga: "Added from a GloBI record", w: "A Wikipedia article says this", a: "From the ecosystem sources and general ecology (no GloBI record found)" };
+  var EVT = { g: "Recorded in GloBI", gg: "GloBI has records for this genus", gf: "GloBI has records for this family", ga: "Added from a GloBI record", w: "A Wikipedia article says this", cd: "A CarniDIET 1.0 diet record says this", a: "From the ecosystem sources and general ecology (no GloBI record found)" };
   function evHTML(ins, outs) {
     var ev = ECO.ev || {}, rows = [];
     ins.concat(outs).forEach(function (e) {
       if (e.kind !== "eats" && e.kind !== "scav") return;
       var x = ev[e.s + ">" + e.t]; if (!x) return;
-      var link = x[0] === "w" ? (x[1] ? ' <a href="https://en.wikipedia.org/wiki/' + encodeURIComponent(x[1].replace(/ /g, "_")) + '" target="_blank" rel="noopener noreferrer">view article</a>' : "") : x[1] ? ' <a href="https://api.globalbioticinteractions.org/interaction?sourceTaxon=' + encodeURIComponent(x[1]) + "&targetTaxon=" + encodeURIComponent(x[2]) + '&interactionType=eats&type=json.v2" target="_blank" rel="noopener noreferrer">view records</a>' : "";
+      var link = x[0] === "w" ? (x[1] ? ' <a href="https://en.wikipedia.org/wiki/' + encodeURIComponent(x[1].replace(/ /g, "_")) + '" target="_blank" rel="noopener noreferrer">view article</a>' : "") : x[0] === "cd" ? ' <a href="https://zenodo.org/records/6363484" target="_blank" rel="noopener noreferrer">view the dataset</a>' : x[1] ? ' <a href="https://api.globalbioticinteractions.org/interaction?sourceTaxon=' + encodeURIComponent(x[1]) + "&targetTaxon=" + encodeURIComponent(x[2]) + '&interactionType=eats&type=json.v2" target="_blank" rel="noopener noreferrer">view records</a>' : "";
       rows.push("<li><b>" + BY[e.s].name + " &rarr; " + BY[e.t].name + "</b><br>" + (EVT[x[0]] || "Source recorded") + link + "</li>");
     });
     return rows.length ? '<details class="evd"><summary>Evidence for feeding links (' + rows.length + ")</summary><ul>" + rows.join("") + "</ul></details>" : "";

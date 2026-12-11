@@ -11,7 +11,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 sys.path[:0] = [os.path.join(ROOT, 'lib'), HERE]
 import species, admission
 
-CODES = ('g', 'gg', 'ga', 'w', 'gf', 'a', 'none')
+CODES = ('g', 'gg', 'ga', 'w', 'cd', 'gf', 'a', 'none')
 
 
 def classify(place):

@@ -12,7 +12,7 @@ sys.path[:0] = [os.path.join(ROOT, 'lib'), os.path.join(ROOT, 'build'), HERE]
 import fetch, species, diets
 
 UA = 'ConnectedEarth/1.0 (https://connected-earth-5ps.pages.dev/; data job)'
-CODES = ('a', 'g', 'gg', 'gf', 'ga')
+CODES = ('a', 'g', 'gg', 'cd', 'gf', 'ga')
 
 
 def species_name(latin):
