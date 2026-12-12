@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """#976: the writer for the pictures of non-species nodes (lib/node_photos.py)."""
-import os, sys, tempfile, unittest, datetime
+import os, sys, tempfile, unittest, unittest.mock, datetime
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', '..', 'lib'))
 import node_photos as np
 
@@ -48,6 +48,15 @@ class WriterTests(unittest.TestCase):
         with open(os.path.join(self.root, 'photos', 'nodes', 'stray.webp'), 'wb') as f: f.write(b'1')
         r = np.NodePhotos(self.root); self.assertEqual(len(r.check()), 2)
         r.repair(); self.assertEqual(np.NodePhotos(self.root).check(), [])
+
+
+class ConceptsTests(unittest.TestCase):
+    def test_a_pilot_resource_row_counts_as_a_concept_though_no_place_shows_it(self):
+        root = tempfile.mkdtemp(); os.makedirs(os.path.join(root, 'data', 'places'))
+        sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', '..', 'build')); import species
+        tab = {'clay-lick': {'sid': 'clay-lick', 'sk': 'resource', 'wiki': 'Clay lick', 'stage': 'pilot'}, 'rain': {'sid': 'rain', 'sk': 'resource', 'wiki': 'Rain'}, 'ibis': {'sid': 'ibis', 'sk': 'taxon', 'wiki': 'Ibis', 'stage': 'pilot'}}
+        with unittest.mock.patch.object(species, 'table', return_value=tab):
+            self.assertEqual(np.concepts(root), {'clay-lick': 'Clay lick'})   # the unused ordinary row and the pilot species add none
 
 
 if __name__ == '__main__': unittest.main()

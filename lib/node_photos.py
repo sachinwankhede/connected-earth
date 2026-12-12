@@ -34,6 +34,8 @@ def concepts(root='.'):
         if not isinstance(eco, dict) or not isinstance(eco.get('nodes'), list): continue   # not a place file (or a damaged one: the validator says so)
         for n in species.join(eco, tab)['nodes']:
             if n.get('cat') and n.get('wiki'): out.setdefault(node_id(n['wiki']), n['wiki'])
+    for r in tab.values():   # a pilot resource row (owner 12 Dec, #1443: a pilot row may be used by no place) keeps its picture and is looked up like any node, so N6 does not call its picture an orphan
+        if r.get('stage') == 'pilot' and r.get('sk') == 'resource' and r.get('wiki'): out.setdefault(node_id(r['wiki']), r['wiki'])
     return out
 
 
