@@ -59,7 +59,8 @@
 <div class="ctl"><select id="outsel" aria-label="Outcome"></select><span class="lab" id="ovcount"></span></div>
 <div class="w"><table><thead><tr><th>place</th><th>node</th><th>node name</th><th>node page</th><th>row name</th><th>outcome</th><th>target</th></tr></thead><tbody id="ovbody"></tbody></table></div></div>
 </details>
-<p class="sub">Read from the data in main each time the site is deployed (build/data_audit.py). Web checks (page titles, Wikidata) are in the readonly-data-audit run summary, not here.</p>
+<p class="sub" id="builtat"></p>
+<p class="sub">Read from the data on main and its pilot places when the site was last deployed (build/data_audit.py). Web checks (page titles, Wikidata) are in the readonly-data-audit run summary, not here.</p>
 </main>
 <script>
 const N=n=>Number(n).toLocaleString('en-US'),CAP=150;let A=null,F='',O='',W='',I='';
@@ -89,11 +90,12 @@ fetch('audit.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()
   $('fixh').textContent=bad.length?'Bad data on main: '+N(bad.reduce((a,r)=>a+r.count,0))+' items to fix':'Bad data on main: none';
   if(!bad.length){const a=el('div','All checks are clear.');a.className='allok';L.append(a)}bad.forEach(r=>L.append(item(r,'bad')));
   $('fixph').hidden=false;$('fixph').textContent=badP.length?'Bad data in pilot: '+N(badP.reduce((a,r)=>a+r.count,0))+' items to fix':'Bad data in pilot: none';badP.forEach(r=>LP.append(item(r,'bad')));
-  const cl=$('fixclear');cl.hidden=!ok.length;cl.replaceChildren(Object.assign(el('summary','✓ '+ok.length+' checks are clear'),{}),el('div',ok.map(r=>r.what).join(' · ')));
-  const MM=d.fixfirst.missing.filter(r=>r.count>0),M=MM.filter(r=>r.stage!=='pilot'),PM=MM.filter(r=>r.stage==='pilot');$('misscard').hidden=false;$('missh2').textContent='Missing: '+M.length+' kinds';const ML=$('misslist');ML.replaceChildren();M.forEach(r=>ML.append(item(r,'miss',1)));$('pilh2').textContent='What pilot places still lack for main: '+PM.length+' kinds';const PL=$('pilotlist');PL.replaceChildren();PM.forEach(r=>PL.append(item(r,'miss',1)));
+  const cl=$('fixclear');cl.hidden=!ok.length;cl.replaceChildren(Object.assign(el('summary','✓ '+ok.length+' kinds of bad data checked, none found (main and pilot)'),{}),el('div',ok.map(r=>r.what).join(' · ')));
+  const MM=d.fixfirst.missing.filter(r=>r.count>0),M=MM.filter(r=>r.stage!=='pilot'),PM=MM.filter(r=>r.stage==='pilot');$('misscard').hidden=false;$('missh2').textContent='Missing: '+M.length+' kinds of data';const ML=$('misslist');ML.replaceChildren();M.forEach(r=>ML.append(item(r,'miss',1)));$('pilh2').textContent='What pilot places still lack for main: '+PM.length+' kinds of data. A place can lack several, so the "short of" lines overlap';const PL=$('pilotlist');PL.replaceChildren();PM.forEach(r=>PL.append(item(r,'miss',1)));
   const tile=r=>{const c=document.createElement('div');c.className='card';const v=el('div',N(r.value)+(r.of?' of '+N(r.of):''));v.className='big';const l=el('div',r.label);l.className='lab';c.append(v,l);return c};const S=$('statlist'),PS=$('pilotstats');S.replaceChildren();PS.replaceChildren();f.stats.forEach(r=>(r.stage==='pilot'?PS:S).append(tile(r)))}
  const t=$('tiles');t.replaceChildren();d.totals.forEach(r=>{const c=document.createElement('div');c.className='card';const v=el('div',N(r.value));v.className='big';const l=el('div',r.metric);l.className='lab';c.append(v,l);t.append(c)});
  bars($('flagbars'),d.flags,'flag','rows');bars($('outbars'),d.outcomes,'outcome','nodes');
+ $('builtat').textContent=d.builtAt?'Counts as of '+d.builtAt+(d.commit?' (commit '+d.commit+'). The web and identity checks below show their own dates.':'.'):'';
  const s=k=>+d.flags.find(x=>x.flag===k).rows;$('lead').textContent=d.fixfirst?(d.fixfirst.problems.reduce((a,r)=>a+r.count,0)?'Bad data is fixed first, then missing data is added. The working detail at the bottom is for whoever is doing the fixing.':'No bad data is known. Missing data is added next.'):'';
  sel($('flagsel'),'All flags',d.flags,'flag',v=>F=v);sel($('outsel'),'All outcomes',d.outcomes,'outcome',v=>O=v);$('q').oninput=draw;
  body($('dupbody'),d.dups,['what','kind','value','rows','nodes']);draw()}).catch(()=>{$('lead').textContent='The audit file did not load.'});

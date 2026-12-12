@@ -447,3 +447,4 @@ Done 10 Nov: #591 (#596); #303 and #558 were already done and closed; #406 step 
 - 12 Dec: screenshots workflow skips the dashboard files (status page, data_status, data_audit, src/status); owner-merged (.github).
 - 12 Dec: screens-dashboard workflow (pictures of /status/ at desktop and phone width on dashboard PRs, owner-merged, informational).
 - 12 Dec (owner: dashboard sections confusing): the picture line is "Species and group pictures" and the row tile "Species and group rows" (4,445 each side, so they match); labels inside the Main section no longer repeat "main".
+- 12 Dec (#1581, dashboard review): pilot tiles count species and group rows only (265 and 264 now one number), the duplicate pilot picture tile and the "Pilot" prefix inside the Pilot section are gone, "short of" lines say they overlap, the species-picture fix text says refused pictures are held 30 days, and the page shows when its counts were built and from which commit.
