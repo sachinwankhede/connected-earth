@@ -8,5 +8,6 @@
  "about": "Diporeia is a North American genus of freshwater amphipod that was formerly a dominant form of zooplankton in the Great Lakes.",
  "sid": "diporeia",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }
