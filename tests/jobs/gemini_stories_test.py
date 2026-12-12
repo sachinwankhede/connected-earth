@@ -371,12 +371,12 @@ class StoryBatchTests(unittest.TestCase):
         self.assertEqual(self.sb.select(self.dr, self.da, 5)[0], [])
 
     def test_main_records_who_wrote_and_passed_each_story_but_no_research_text(self):
-        # #1301: a story enters with {at, writer, judge}; the gate fails a new story without it. Only when the tree has data/place_inputs.json (the real one does).
+        # #1301: a story enters with {at, writer, judge}; the gate fails a new story without it. Only when the tree has data/place_inputs/ (the real one does).
         import io, contextlib
-        root = os.path.join(self.d, 'tree'); self.da = os.path.join(root, 'data', 'places'); os.makedirs(self.da); self.put(os.path.join(root, 'data', 'place_inputs.json'), {})
+        root = os.path.join(self.d, 'tree'); self.da = os.path.join(root, 'data', 'places'); os.makedirs(self.da); os.makedirs(os.path.join(root, 'data', 'place_inputs'))
         self.draft('a', 'ok'); body = os.path.join(self.d, 'body.md')
         with mock.patch.object(sys, 'argv', ['x', self.dr, '--data', self.da, '--n', '5', '--body', body]), contextlib.redirect_stdout(io.StringIO()): self.sb.main()
-        st = json.load(open(os.path.join(root, 'data', 'place_inputs.json')))['a']['story']
+        st = json.load(open(os.path.join(root, 'data', 'place_inputs', 'a.json')))['story']
         self.assertEqual((st['writer'], st['judge']), ('w', 'j')); self.assertIn('at', st); self.assertNotIn('research', st)
 
     def test_min_exits_3_and_writes_nothing_when_fewer_drafts_qualify(self):

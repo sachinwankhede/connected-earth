@@ -46,7 +46,7 @@ jobs:
         run: |
           git config user.name "connected-earth-bot"; git config user.email "actions@users.noreply.github.com"
           git checkout -B "data/addplace-${GITHUB_RUN_ID}"
-          python3 build/species.py pack   # keeps data/place_inputs.json in step with the changed nodes
+          python3 build/species.py pack   # keeps data/place_inputs/ in step with the changed nodes
           git add -A photos data
           if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
           git commit -m "Places: addplace"

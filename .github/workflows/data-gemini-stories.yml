@@ -164,7 +164,7 @@ jobs:
           BR="data/story-batch-${GITHUB_RUN_ID}"
           git config user.name "connected-earth-bot"; git config user.email "actions@users.noreply.github.com"
           git checkout -B "$BR"
-          git add -- data/places data/place_inputs.json   # the story records (#1301) are written by jobs/story_batch.py; without them the gate fails the batch (P6)
+          git add -- data/places data/place_inputs   # the story records (#1301) are written by jobs/story_batch.py; without them the gate fails the batch (P6)
           git commit -m "Stories: $COUNT places from the judged Gemini drafts (#779)"
           git push -f origin "$BR"
           gh pr create --base main --head "$BR" --title "Stories for $COUNT places (judged Gemini drafts, #779)" --body-file body.md
