@@ -1,0 +1,21 @@
+{
+ "story": "Great Seal State Park is a state park located north of Chillicothe in Ross County, Ohio, covering 1,682 acres of hilly, forested terrain in the Scioto River valley. Its landscape inspired the design of the Great Seal of the State of Ohio.",
+ "matters": "The park includes the COVID-19 Pandemic Memorial Grove, which opened in 2021 as a memorial to both the victims and survivors of the COVID-19 pandemic and features 15 native trees.",
+ "id": "ohgreatseal",
+ "name": "Great Seal State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1817,
+  "candidatesTokenCount": 109,
+  "totalTokenCount": 1926,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1817
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T13:32:03+00:00"
+}

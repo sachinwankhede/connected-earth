@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate based on the provided source material and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Gorges State Park is a North Carolina state park in Transylvania County, North Carolina in the United States. It is a 7,709-acre state park that stands as a second growth forest and is home to black bear and white-tailed deer.",
+ "matters": "Along with other conservation lands, it is part of a conservation corridor stretching along the NC/SC state line and provides the principal access to the Horsepasture River on adjoining public lands.",
+ "id": "ncgorges",
+ "name": "Gorges State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2599,
+  "candidatesTokenCount": 43,
+  "totalTokenCount": 2642,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2599
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T13:41:57+00:00"
+}

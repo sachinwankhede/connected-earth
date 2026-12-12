@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Chimney Rock State Park is a North Carolina state park located in Chimney Rock, Rutherford County, North Carolina in the United States. The park covers 8,014 acres and features a 315-foot gneiss monolith named Chimney Rock, a 404-foot waterfall, and hiking trails.",
+ "matters": "The area provides habitat for rare flowers, diverse forest communities, endangered bats and salamanders, unique cave-dwelling invertebrates, and birds such as peregrine falcons and migratory neotropical species.",
+ "id": "ncchimneyrock",
+ "name": "Chimney Rock State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3575,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3620,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3575
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T13:40:38+00:00"
+}

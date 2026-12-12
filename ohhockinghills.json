@@ -1,0 +1,21 @@
+{
+ "story": "Hocking Hills State Park is located in Hocking County, Ohio, United States, and adjoins the Hocking State Forest. The park features over 25 miles of hiking trails, rock formations, waterfalls, and recess caves across six main areas.",
+ "matters": "The park includes areas like Ash Cave, Cantwell Cliffs, Cedar Falls, Old Man's Cave, Rock House, and Whispering Cave. It provides protected habitats for native plants and animals while preserving significant geological formations eroded from sandstone.",
+ "id": "ohhockinghills",
+ "name": "Hocking Hills State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3322,
+  "candidatesTokenCount": 108,
+  "totalTokenCount": 3430,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3322
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T13:32:19+00:00"
+}

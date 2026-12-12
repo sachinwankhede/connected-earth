@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the Wikipedia source section of the research file.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Pirogue Island State Park is a public recreation area on an island in the Yellowstone River, two miles north of Miles City, Montana, USA. The 269-acre state park features 2.8 miles of designated hiking trails.",
+ "matters": "Wildlife viewing, fishing for sauger, river floating, and Montana moss agate hunting are popular activities.",
+ "id": "mtpirogueisland",
+ "name": "Pirogue Island State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1355,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 1397,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1355
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T13:39:25+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Foss State Park is a 1,749-acre Oklahoma state park located on Foss Lake, in southwestern Custer County, Oklahoma, near the city of Foss. Recreational activities include hiking, biking, horseback riding, fishing, boating, swimming and camping.",
+ "matters": "The park offers recreational activities and is one of 22 state parks implementing entrance fees to help fund a backlog of deferred maintenance and park improvements.",
+ "id": "okfoss",
+ "name": "Foss State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2199,
+  "candidatesTokenCount": 99,
+  "totalTokenCount": 2298,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2199
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T13:35:30+00:00"
+}

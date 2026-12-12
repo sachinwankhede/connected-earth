@@ -1,0 +1,21 @@
+{
+ "story": "Sampson State Park is a state park located in Seneca County, New York, on the east shore of Seneca Lake. The 2,070-acre state park is situated on the site of the former Sampson Naval Training Station and Sampson Air Force Base.",
+ "matters": "The park provides a home for wildlife and plant species such as the Virginian Juniper, American beech, and Bur oak, while preserving the history of a former military training site.",
+ "id": "nysampson",
+ "name": "Sampson State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2381,
+  "candidatesTokenCount": 99,
+  "totalTokenCount": 2480,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2381
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T13:29:40+00:00"
+}

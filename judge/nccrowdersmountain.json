@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Crowders Mountain State Park is a 5,217-acre North Carolina state park in Gaston County. It includes the peaks of Crowder's Mountain and The Pinnacle, which are protected due to significant natural communities, plants and animals, intrinsic beauty, and unique recreational opportunities.",
+ "matters": "In the year 2000, additional land officially connected the park with Kings Mountain State Park and Kings Mountain National Military Park in South Carolina.",
+ "id": "nccrowdersmountain",
+ "name": "Crowders Mountain State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2868,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2913,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2868
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T13:40:53+00:00"
+}

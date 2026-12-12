@@ -1,0 +1,21 @@
+{
+ "story": "Maumee Bay State Park is a public recreation area located in Ohio, United States. It covers 1,336 acres on the shores of Lake Erie. The site was acquired by the state in 1974 and became a state park in 1975.",
+ "matters": "Major features of the state park include a nature center and a two-mile-long interpretive boardwalk.",
+ "id": "ohmaumeebay",
+ "name": "Maumee Bay State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1698,
+  "candidatesTokenCount": 95,
+  "totalTokenCount": 1793,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1698
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T13:33:22+00:00"
+}

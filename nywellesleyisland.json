@@ -1,0 +1,21 @@
+{
+ "story": "Wellesley Island State Park is a state park located on Wellesley Island in the St. Lawrence River in New York, USA. It covers 2,636 acres and has the largest camping complex in the Thousand Islands region.",
+ "matters": "The park includes the Minna Anthony Common Nature Center and features hiking trails that overlook Eel Bay, providing a home for diverse plants and animals.",
+ "id": "nywellesleyisland",
+ "name": "Wellesley Island State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2278,
+  "candidatesTokenCount": 91,
+  "totalTokenCount": 2369,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2278
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T13:30:28+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Alum Creek State Park is an Ohio state park in Delaware County, Ohio, in the United States. Alum Creek Lake was constructed from 1970 to 1974. The park is home to many species of plants and animals that cannot live on the surrounding farmland.",
+ "matters": "The park provides a habitat for white-tail deer, groundhogs, fox squirrels, and rabbits. It is surrounded by farmlands and new housing developments.",
+ "id": "ohalumcreek",
+ "name": "Alum Creek State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2859,
+  "candidatesTokenCount": 102,
+  "totalTokenCount": 2961,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2859
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T13:30:43+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, age-appropriate, and supported by the provided source material.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "First Peoples Buffalo Jump State Park covers 1,481 acres in Cascade County, Montana, in the United States. It contains the Ulm Pishkun, a historic buffalo jump utilized by the Native American tribes of North America. The site features a cliff face that is approximately 1 mile long and was used to drive American bison over.",
+ "matters": "The park is one of only three protected buffalo jumps in Montana and is a National Historic Landmark that preserves the history of communal bison hunting by Native American tribes.",
+ "id": "mtfirstpeoplesbuff",
+ "name": "First Peoples Buffalo Jump State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3400,
+  "candidatesTokenCount": 41,
+  "totalTokenCount": 3441,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3400
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T13:36:52+00:00"
+}

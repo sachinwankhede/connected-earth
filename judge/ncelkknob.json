@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in an appropriate tone for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Elk Knob State Park covers 4,423 acres in Watauga County, North Carolina, in the United States. Opened in 2003, it protects Elk Knob, the third highest peak in Watauga County. The park provides a habitat for the American black bear, bobcat, white-tailed deer, and wild turkeys.",
+ "matters": "It is home to the headwaters of the North Fork New River, a tributary of the New River, one of the oldest rivers in the world. The location atop an amphibolite peak supports rare plants and diverse species.",
+ "id": "ncelkknob",
+ "name": "Elk Knob State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2310,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2355,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2310
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T13:41:26+00:00"
+}

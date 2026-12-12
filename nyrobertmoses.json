@@ -1,0 +1,21 @@
+{
+ "story": "Robert Moses State Park is a state park in southern Suffolk County, New York, covering 875 acres on the western end of Fire Island. Established in 1908, it is the oldest state park on Long Island and is known for its five miles of beaches on the Atlantic Ocean.",
+ "matters": "The park facilitates access to the Fire Island National Seashore immediately to the east and is set among native trees and beach vegetation where animals like the white-tailed deer live.",
+ "id": "nyrobertmoses",
+ "name": "Robert Moses State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3976,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 4082,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3976
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T13:29:24+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and use language appropriate for a general audience.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Madison Buffalo Jump State Park is a Montana state park located in the United States, spanning 638 acres. The park preserves a canyon cliff used by Native Americans as a buffalo jump for approximately 2000 years. Main geographic features remain largely unchanged since the days of the jumps.",
+ "matters": "Archaeologists have found tons of bison bones buried at the base of the cliffs and uncovered the remains of tipi villages. The buffalo jump was used by numerous Native American tribes.",
+ "id": "mtmadisonbuffaloju",
+ "name": "Madison Buffalo Jump State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1805,
+  "candidatesTokenCount": 44,
+  "totalTokenCount": 1849,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1805
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T13:38:15+00:00"
+}

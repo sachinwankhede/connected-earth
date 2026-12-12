@@ -1,0 +1,21 @@
+{
+ "story": "East Harbor State Park is located in Ohio, USA, on the shores of Lake Erie. The public recreation area includes beach, campground, marina, and wetland wildlife preserve areas.",
+ "matters": "The state park features a thin stretch of sand beach separating Middle Harbor from the lake and offers ten miles of multi-use trails.",
+ "id": "oheastharbor",
+ "name": "East Harbor State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1448,
+  "candidatesTokenCount": 71,
+  "totalTokenCount": 1519,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1448
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T13:31:47+00:00"
+}

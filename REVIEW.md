@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-829 accepted by the checks, 72 rejected. Nothing here is in a place file yet. Read one page at a time:
+852 accepted by the checks, 74 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to Frank Jackson State Park
 - [REVIEW-02.md](REVIEW-02.md): Gulf State Park to Crater of Diamonds State Park
@@ -44,18 +44,19 @@
 - [REVIEW-40.md](REVIEW-40.md): Island Beach State Park to Brantley Lake State Park
 - [REVIEW-41.md](REVIEW-41.md): Caballo Lake State Park to Cathedral Gorge State Park
 - [REVIEW-42.md](REVIEW-42.md): Cave Lake State Park to Heckscher State Park
-- [REVIEW-43.md](REVIEW-43.md): Highland Lakes State Park to Cape Lookout National Seashore
-- [REVIEW-44.md](REVIEW-44.md): Cedar Breaks National Monument to Fredericksburg and Spot. National Military Park
-- [REVIEW-45.md](REVIEW-45.md): Gateway National Recreation Area to Point Reyes National Seashore
-- [REVIEW-46.md](REVIEW-46.md): Saint Croix National Scenic Riverway to Swiss Alps Jungfrau-Aletsch
-- [REVIEW-47.md](REVIEW-47.md): Laponian Area to Central Sikhote-Alin
-- [REVIEW-48.md](REVIEW-48.md): Socotra Archipelago to Karavasta Lagoon (Divjaka-Karavasta National Park)
-- [REVIEW-49.md](REVIEW-49.md): Khosrov Forest State Reserve to Sumava National Park
-- [REVIEW-50.md](REVIEW-50.md): Lake Abbe to Northeast Greenland National Park
-- [REVIEW-51.md](REVIEW-51.md): Mount Nimba Strict Nature Reserve to Sharr Mountains National Park
-- [REVIEW-52.md](REVIEW-52.md): Bubiyan Island and Kuwait Bay to Cross River National Park
-- [REVIEW-53.md](REVIEW-53.md): Ras al Jinz Turtle Reserve and Arabian Sea coast to Marovo Lagoon
-- [REVIEW-54.md](REVIEW-54.md): Lag Badana National Park (Bush-Bush) to Cabo Polonio National Park
-- [REVIEW-55.md](REVIEW-55.md): Mobile-Tensaw River Delta to Narragansett Bay and Block Island
-- [REVIEW-56.md](REVIEW-56.md): Green Mountain National Forest to South Luangwa National Park
-- [REVIEW-rejected.md](REVIEW-rejected.md): 72 drafts the checks refused
+- [REVIEW-43.md](REVIEW-43.md): Highland Lakes State Park to Hocking Hills State Park
+- [REVIEW-44.md](REVIEW-44.md): Hueston Woods State Park to Missouri Tallgrass Prairie
+- [REVIEW-45.md](REVIEW-45.md): Urban St. Louis to Cumberland Island National Seashore
+- [REVIEW-46.md](REVIEW-46.md): Delaware Water Gap National Recreation Area to Lake Meredith National Recreation Area
+- [REVIEW-47.md](REVIEW-47.md): Lake Roosevelt National Recreation Area to Whiskeytown-Shasta-Trinity National Recreation Area
+- [REVIEW-48.md](REVIEW-48.md): Wupatki National Monument to Fernando de Noronha Archipelago
+- [REVIEW-49.md](REVIEW-49.md): Ogasawara Islands to Vatnajökull National Park
+- [REVIEW-50.md](REVIEW-50.md): Whale Sanctuary of El Vizcaíno to Sutjeska National Park
+- [REVIEW-51.md](REVIEW-51.md): Ulu Temburong National Park to Hlane Royal National Park
+- [REVIEW-52.md](REVIEW-52.md): Falkland Islands: Saunders Island and surrounding sea to Ahwar of Southern Iraq (Mesopotamian Marshes)
+- [REVIEW-53.md](REVIEW-53.md): The Burren to Sapo National Park
+- [REVIEW-54.md](REVIEW-54.md): Curonian Spit to Al Reem Biosphere Reserve
+- [REVIEW-55.md](REVIEW-55.md): Nyungwe Forest National Park to Tajik National Park (Mountains of the Pamirs)
+- [REVIEW-56.md](REVIEW-56.md): Nino Konis Santana National Park to Konza Prairie and the Flint Hills
+- [REVIEW-57.md](REVIEW-57.md): Cape Cod National Seashore to South Luangwa National Park
+- [REVIEW-rejected.md](REVIEW-rejected.md): 74 drafts the checks refused

@@ -1,0 +1,21 @@
+{
+ "story": "Sycamore State Park is a 2,384-acre protected woodlands and public recreation park located in Ohio, United States. Dedicated as a state park in November 1979, it holds a ceremonial mound built by the Adena Native Americans who resided in Ohio around 800 B.C. to 700 A.D.",
+ "matters": "The park is situated along Wolf Creek, which is a tributary of the Miami River in Montgomery County, Ohio, and it features fertile soil that attracted early settlers.",
+ "id": "ohsycamore",
+ "name": "Sycamore State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1717,
+  "candidatesTokenCount": 116,
+  "totalTokenCount": 1833,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1717
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T13:34:10+00:00"
+}

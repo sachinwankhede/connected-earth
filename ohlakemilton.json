@@ -1,0 +1,21 @@
+{
+ "story": "Lake Milton State Park is in Lake Milton, Ohio, and covers 1,700 acres. The state park features a lake formed by a dam and offers boating, swimming, fishing, and a storybook trail that opened in 2022.",
+ "matters": "The park provides a natural area in Ohio, USA, where visitors can enjoy bird watching and outdoor activities.",
+ "id": "ohlakemilton",
+ "name": "Lake Milton State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1375,
+  "candidatesTokenCount": 90,
+  "totalTokenCount": 1465,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1375
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T13:33:06+00:00"
+}

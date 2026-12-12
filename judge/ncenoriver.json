@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the park's size, location, history, and purpose, and the language is appropriate for a children's atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Eno River State Park covers 4,319 acres of Durham and Orange Counties in North Carolina, USA. Together with an adjoining city park, it preserves over 14 miles of the Eno River. It features hiking trails, canoe launches, and historic structures.",
+ "matters": "Efforts to protect the area started after a reservoir was proposed in the river valley. The state approved the park in 1973 to preserve the river and surrounding lands.",
+ "id": "ncenoriver",
+ "name": "Eno River State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2971,
+  "candidatesTokenCount": 61,
+  "totalTokenCount": 3032,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2971
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T13:41:42+00:00"
+}

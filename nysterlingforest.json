@@ -1,0 +1,21 @@
+{
+ "story": "Sterling Forest State Park covers 22,180 acres in the Ramapo Mountains in Orange County, New York. Established in 1998, the state park features lakes, reservoirs, and an eastern hardwood forest habitat.",
+ "matters": "The park's forest habitat is important for the survival of several species, including timber rattlesnakes, black bear, fox, raptors, songbirds, and rare invertebrates and plants.",
+ "id": "nysterlingforest",
+ "name": "Sterling Forest State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3938,
+  "candidatesTokenCount": 102,
+  "totalTokenCount": 4040,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3938
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T13:30:12+00:00"
+}

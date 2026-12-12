@@ -1,0 +1,21 @@
+{
+ "story": "Burr Oak State Park is a public recreation area in Ohio, USA, dedicated in 1952. The park covers 2,593 acres and is centered at Burr Oak Lake, which has an area of 664 acres. It is named for the burr oak tree.",
+ "matters": "The park borders the Wayne National Forest and the Sunday Creek State Wildlife Area.",
+ "id": "ohburroak",
+ "name": "Burr Oak State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1599,
+  "candidatesTokenCount": 87,
+  "totalTokenCount": 1686,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1599
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T13:31:15+00:00"
+}

@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-430 passed, 83 flagged. Read only these; the judge flags or passes and never edits.
+454 passed, 84 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -831,4 +831,14 @@ Judge: The provided texts accurately reflect the location and administrative inf
 Story: Saint Francois State Park is located in Missouri, USA. It is part of the Missouri state parks system in the U.S. state of Missouri.
 
 Why: It is administered by the Division of State Parks of the Missouri Department of Natural Resources.
+
+## Missouri Headwaters State Park (`mtmissouriheadwate`)
+
+Problems: The text states the park occupies 535 acres, while the source text specifies the park size is 532 acres.
+
+Judge: The acreage provided in the text contradicts the specific measurement given in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Missouri Headwaters State Park is located in Montana, USA, at the site of the official start of the Missouri River. Occupying 535 acres, the state park includes the Three Forks of the Missouri National Historic Landmark where the Lewis and Clark Expedition camped in 1805.
+
+Why: The site is significant as the location where the Lewis and Clark Expedition encamped and named the streams after the President and cabinet members, sparking long-standing geographical debate.
 

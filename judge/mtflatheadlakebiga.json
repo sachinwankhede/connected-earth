@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The information provided in the texts is supported by the species list in the source document.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Flathead Lake/Big Arm State Park is located in Montana, USA. It is a place where black bear, American red squirrel, and bullpine can be found.",
+ "matters": "The park provides a habitat for various species, including the black bear and American red squirrel.",
+ "id": "mtflatheadlakebiga",
+ "name": "Flathead Lake/Big Arm State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1390,
+  "candidatesTokenCount": 33,
+  "totalTokenCount": 1423,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1390
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T13:37:26+00:00"
+}

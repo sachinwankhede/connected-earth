@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text states the park occupies 535 acres, while the source text specifies the park size is 532 acres."
+ ],
+ "reason": "The acreage provided in the text contradicts the specific measurement given in the source text.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Missouri Headwaters State Park is located in Montana, USA, at the site of the official start of the Missouri River. Occupying 535 acres, the state park includes the Three Forks of the Missouri National Historic Landmark where the Lewis and Clark Expedition camped in 1805.",
+ "matters": "The site is significant as the location where the Lewis and Clark Expedition encamped and named the streams after the President and cabinet members, sparking long-standing geographical debate.",
+ "id": "mtmissouriheadwate",
+ "name": "Missouri Headwaters State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2372,
+  "candidatesTokenCount": 73,
+  "totalTokenCount": 2445,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2372
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T13:39:08+00:00",
+ "rejected": "The text states the park occupies 535 acres, while the source text specifies the park size is 532 acres."
+}

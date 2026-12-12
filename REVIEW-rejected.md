@@ -378,6 +378,18 @@ Story: Moreau Lake State Park is a 6,250-acre state park located in Saratoga Cou
 
 Why: The state park is located near the Hudson River.
 
+## Schunnemunk State Park (`nyschunnemunk`) - story has 51 characters (the place check needs 120 to 620)
+
+Story: Schunnemunk State Park is located in New York, USA.
+
+Why: Schunnemunk State Park is located in New York, USA.
+
+## Buck Creek State Park (`ohbuckcreek`) - matters has 42 words (limit 40)
+
+Story: Buck Creek State Park is a public recreation area in Clark County, Ohio, in the United States, covering 4,016 acres. Its main feature is the C. J. Brown Reservoir, a flood control reservoir created on Buck Creek. The park is located in an area of moraines built as glaciers receded over 12,000 years ago.
+
+Why: The park provides a natural prairie environment and protects bogs and fens that are home to rare and unusual plant species, including round-leaved sundew. It is also home to the spotted turtle, which is endangered in Ohio, and many migrating waterfowl species.
+
 ## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`) - story has 70 words (limit 60)
 
 Story: Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in southernmost Haida Gwaii, 130 kilometres off the mainland of British Columbia, Canada. It protects an archipelago of 138 islands, with close to 90% of the land being forested. The area ranges from deep fjords to rugged mountains and is cooperatively managed by the Council of the Haida Nation and the Government of Canada.

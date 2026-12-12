@@ -1,0 +1,22 @@
+{
+ "story": "Schunnemunk State Park is located in New York, USA.",
+ "matters": "Schunnemunk State Park is located in New York, USA.",
+ "id": "nyschunnemunk",
+ "name": "Schunnemunk State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1910,
+  "candidatesTokenCount": 44,
+  "totalTokenCount": 1954,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1910
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T13:29:56+00:00",
+ "rejected": "story has 51 characters (the place check needs 120 to 620)"
+}

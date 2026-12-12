@@ -1,0 +1,21 @@
+{
+ "story": "West Branch State Park is located in Ohio, USA, east of Ravenna on the west branch of the Mahoning River. The public recreation area opened in 1966 and encompasses land and water.",
+ "matters": "The Michael J. Kirwan Reservoir was developed for recreation, water supply, flood control, and fish and wildlife management.",
+ "id": "ohwestbranch",
+ "name": "West Branch State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1950,
+  "candidatesTokenCount": 81,
+  "totalTokenCount": 2031,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1950
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T13:34:26+00:00"
+}

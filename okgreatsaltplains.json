@@ -1,0 +1,21 @@
+{
+ "story": "Great Salt Plains State Park is an 840-acre Oklahoma state park located in Alfalfa County, Oklahoma. The Great Salt Plains cover an area of 11,000 acres and are covered with a layer of salt deposited long ago by an inland sea.",
+ "matters": "The park sits adjacent to the Great Salt Plains National Wildlife Refuge, which is the only spot in the world where crystal enthusiasts can dig for hourglass selenite.",
+ "id": "okgreatsaltplains",
+ "name": "Great Salt Plains State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2402,
+  "candidatesTokenCount": 103,
+  "totalTokenCount": 2505,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2402
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T13:35:46+00:00"
+}
