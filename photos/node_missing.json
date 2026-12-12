@@ -1,110 +1,86 @@
 {
 "alkali-soil": {
-"attempts": 1,
-"checkedAt": "2026-11-25T03:37:21.601224+00:00",
-"expiresAt": "2027-05-24T03:37:21.601224+00:00",
+"attempts": 2,
+"checkedAt": "2026-12-12T13:01:36.599793+00:00",
+"expiresAt": "2027-01-11T13:01:36.599793+00:00",
 "status": "notfree"
 },
 "antarctic-convergence": {
-"attempts": 2,
-"checkedAt": "2026-11-25T21:38:26.085599+00:00",
-"expiresAt": "2026-12-25T21:38:26.085599+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-12T13:01:36.599863+00:00",
+"expiresAt": "2027-01-11T13:01:36.599863+00:00",
 "status": "nophoto"
 },
 "aquifer": {
-"attempts": 2,
-"checkedAt": "2026-11-25T21:38:26.085623+00:00",
-"expiresAt": "2026-12-25T21:38:26.085623+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-12T13:01:36.599884+00:00",
+"expiresAt": "2027-01-11T13:01:36.599884+00:00",
 "status": "nophoto"
 },
 "continental-climate": {
-"attempts": 2,
-"checkedAt": "2026-11-25T21:38:29.928680+00:00",
-"expiresAt": "2026-12-25T21:38:29.928680+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-12T13:01:36.599897+00:00",
+"expiresAt": "2027-01-11T13:01:36.599897+00:00",
 "status": "nophoto"
 },
 "falkland-current": {
-"attempts": 1,
-"checkedAt": "2026-11-25T03:37:21.601271+00:00",
-"expiresAt": "2027-05-24T03:37:21.601271+00:00",
+"attempts": 2,
+"checkedAt": "2026-12-12T13:01:40.599528+00:00",
+"expiresAt": "2027-01-11T13:01:40.599528+00:00",
 "status": "notfree"
 },
 "hypolimnion": {
-"attempts": 2,
-"checkedAt": "2026-11-25T21:38:37.851706+00:00",
-"expiresAt": "2026-12-25T21:38:37.851706+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-12T13:01:40.599577+00:00",
+"expiresAt": "2027-01-11T13:01:40.599577+00:00",
 "status": "nophoto"
 },
 "mediterranean-climate": {
-"attempts": 2,
-"checkedAt": "2026-11-25T21:38:37.851725+00:00",
-"expiresAt": "2026-12-25T21:38:37.851725+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-12T13:01:40.599592+00:00",
+"expiresAt": "2027-01-11T13:01:40.599592+00:00",
 "status": "nophoto"
 },
 "nutrient": {
-"attempts": 2,
-"checkedAt": "2026-11-25T21:38:37.851735+00:00",
-"expiresAt": "2026-12-25T21:38:37.851735+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-12T13:01:40.599600+00:00",
+"expiresAt": "2027-01-11T13:01:40.599600+00:00",
 "status": "nophoto"
 },
 "oceanic-climate": {
-"attempts": 2,
-"checkedAt": "2026-11-25T21:38:37.851745+00:00",
-"expiresAt": "2026-12-25T21:38:37.851745+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-12T13:01:40.599608+00:00",
+"expiresAt": "2027-01-11T13:01:40.599608+00:00",
 "status": "nophoto"
 },
 "orographic-lift": {
-"attempts": 1,
-"checkedAt": "2026-11-25T03:37:21.601293+00:00",
-"expiresAt": "2027-05-24T03:37:21.601293+00:00",
-"status": "notfree"
-},
-"ramganga-river": {
 "attempts": 2,
-"checkedAt": "2026-11-25T21:38:39.935818+00:00",
-"expiresAt": "2026-12-25T21:38:39.935818+00:00",
-"status": "nophoto"
+"checkedAt": "2026-12-12T13:01:44.589575+00:00",
+"expiresAt": "2027-01-11T13:01:44.589575+00:00",
+"status": "notfree"
 },
 "red-sea": {
-"attempts": 1,
-"checkedAt": "2026-11-25T03:37:21.601303+00:00",
-"expiresAt": "2027-05-24T03:37:21.601303+00:00",
-"status": "notfree"
+"attempts": 2,
+"checkedAt": "2026-12-12T13:01:44.589642+00:00",
+"expiresAt": "2027-01-11T13:01:44.589642+00:00",
+"status": "nophoto"
 },
 "soil-ph": {
-"attempts": 1,
-"checkedAt": "2026-11-28T11:39:01.398618+00:00",
-"expiresAt": "2026-12-28T11:39:01.398618+00:00",
+"attempts": 2,
+"checkedAt": "2026-12-12T13:01:44.589681+00:00",
+"expiresAt": "2027-01-11T13:01:44.589681+00:00",
 "status": "nophoto"
 },
 "subarctic-climate": {
-"attempts": 2,
-"checkedAt": "2026-11-25T21:38:41.935144+00:00",
-"expiresAt": "2026-12-25T21:38:41.935144+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-12T13:01:44.589692+00:00",
+"expiresAt": "2027-01-11T13:01:44.589692+00:00",
 "status": "nophoto"
-},
-"swamp": {
-"attempts": 1,
-"checkedAt": "2026-11-25T03:37:21.601308+00:00",
-"expiresAt": "2027-05-24T03:37:21.601308+00:00",
-"status": "notfree"
 },
 "troodos-ophiolite": {
-"attempts": 2,
-"checkedAt": "2026-11-25T21:38:41.935154+00:00",
-"expiresAt": "2026-12-25T21:38:41.935154+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-12T13:01:48.617834+00:00",
+"expiresAt": "2027-01-11T13:01:48.617834+00:00",
 "status": "nophoto"
-},
-"vatnaj-kull": {
-"attempts": 1,
-"checkedAt": "2026-11-25T03:37:21.601318+00:00",
-"expiresAt": "2027-05-24T03:37:21.601318+00:00",
-"status": "notfree"
-},
-"vernal-pool": {
-"attempts": 1,
-"checkedAt": "2026-11-25T03:37:21.601323+00:00",
-"expiresAt": "2027-05-24T03:37:21.601323+00:00",
-"status": "notfree"
 }
 }

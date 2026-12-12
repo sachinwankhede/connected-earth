@@ -33,7 +33,8 @@ def select(drafts_dir, data_dir, n, research_dir=None):
         sc, wc = gemini_stories.STORY_CHARS, gemini_stories.WHY_CHARS
         if not (sc[0] <= len(drafts[pid]['story']) <= sc[1] and wc[0] <= len(drafts[pid]['matters']) <= wc[1]): short += 1; continue   # the place check would refuse it and fail the whole batch (14 Nov: two thin drafts did)
         if research_dir is not None:
-            rf = os.path.join(research_dir, pid + '.md')
+            rf = os.path.join(research_dir, 'research', pid + '.md')   # the research branch keeps its texts in research/ (jobs/ai_task.py reads the same path); #1340 looked one folder up and left every draft out
+            if not os.path.exists(rf): rf = os.path.join(research_dir, pid + '.md')
             if not os.path.exists(rf): stale += 1; stale_why[pid] = 'no research text to check against'; continue
             with open(rf, encoding='utf-8') as h: why = gemini_stories.check(drafts[pid], h.read(), p.get('kind', ''))
             if why: stale += 1; stale_why[pid] = why; continue
