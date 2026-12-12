@@ -4,7 +4,7 @@ name: screenshots
 # so the branch does not grow) and comments the pictures on the pull request. Chromium here is desktop Chromium at a phone size; a second set is taken in Playwright's WebKit with an iPhone profile (#598). Neither is a real iPhone: that check stays the last step.
 on:
   pull_request:
-    paths: ['src/**', 'build/**', 'tests/screens/**', 'tests/app/helper.mjs', 'package*.json', '.github/workflows/screenshots.yml']
+    paths: ['src/**', 'build/**', 'tests/screens/**', 'tests/app/helper.mjs', 'package*.json', '.github/workflows/screenshots.yml', '!src/status/**', '!build/status_page.py', '!build/data_status.py', '!build/data_audit.py']
   workflow_dispatch:
     inputs:
       ref: { description: 'Branch to take the pictures of (no comment is made; the pictures go to the screens branch under ref-<name>)', required: true }
