@@ -12,7 +12,8 @@ QUIET = ['docs/*', '*.md', '.github/workflows/data-*.yml', '.github/workflows/st
          'jobs/state_queue.txt', 'jobs/names.json', 'jobs/reports/*', 'jobs/nps/*', 'jobs/work/*']
 JOBS = ['jobs/*.py', 'jobs/*.sh', 'lib/*', 'tests/jobs/*', 'build/state.py', 'build/promote_check.py', 'build/ci_changes.py', 'build/live_check.py']
 DATA = ['data/*', 'photos/*', 'tests/data/*', 'build/data_quality.py', 'build/schemas/*', 'lib/*',   # a writer in lib/ or a schema change runs the data validation and data tests too (#887): a record shape and its written contract must change together
-         '.github/workflows/checks.yml', '.github/workflows/deploy.yml']
+        'build/status_page.py', 'build/data_status.py', 'build/data_audit.py', 'src/status/*',   # the data status page is built from the data and holds no app code: the data tests cover it (owner, 12 Dec)
+        '.github/workflows/checks.yml', '.github/workflows/deploy.yml']
 
 def match(path, patterns):
     return any(fnmatch.fnmatch(path, p) for p in patterns)
