@@ -11,6 +11,8 @@ class ToPilot(PT.Base):
     def setUp(self):
         super().setUp()
         RT.w(self.d, 'data/places/p5.json', PT.place('p5', imgwiki='Fifth Article', nodes=PT.nodes(14, ['ss%02d-x' % i for i in range(5)] * 3), raw=[], ev={}))
+        sp5 = ['ss%02d-x' % i for i in range(5)] * 3
+        RT.w(self.d, 'data/places/p1.json', PT.place('p1', imgwiki='First Article', nodes=PT.nodes(14, sp5)))   # a chain of links, not a star: no node hangs on the species that leaves alone
         RT.w(self.d, 'photos/places/places.json', {'p5': {'f': 'p5.jpg'}, 'p1': {'f': 'p1.jpg'}})
 
     def test_a_species_set_to_pilot_leaves_the_main_places_and_the_row_is_marked(self):
@@ -29,6 +31,24 @@ class ToPilot(PT.Base):
     def test_without_remove_nodes_only_the_row_changes(self):
         U.run(self.d, [{'sid': 'ss00-x', 'set': {'stage': 'pilot'}}], dry=False)
         self.assertTrue([n for n in P.Places(self.d).places['p5']['nodes'] if n['sp'] == 'ss00-x'])   # the gate, not this job, reports a main place that still uses it
+
+    def test_a_node_left_with_no_link_leaves_too(self):
+        e = PT.place('p6', imgwiki='Sixth Article', nodes=PT.nodes(14, ['ss%02d-x' % i for i in range(5)] * 3)); ids = [n['id'] for n in e['nodes']]
+        gone = next(n['id'] for n in e['nodes'] if n['sp'] == 'ss00-x'); other = 'n13'
+        e['raw'] = [[gone, other]] + [[a, b] for a, b in PT.LINKS if other not in (a, b) and gone not in (a, b)]   # n13 is linked only to a node of the species that leaves
+        e['ev'] = {'%s>%s' % (a, b): ['gs'] for a, b in e['raw']}
+        RT.w(self.d, 'data/places/p6.json', e); RT.w(self.d, 'photos/places/places.json', {'p5': {'f': 'p5.jpg'}, 'p1': {'f': 'p1.jpg'}, 'p6': {'f': 'p6.jpg'}})
+        res = U.run(self.d, [{'sid': 'ss00-x', 'set': {'stage': 'pilot'}, 'remove_nodes': True}], dry=False)
+        self.assertNotEqual(res[0]['status'], 'refused', res[0])
+        out = P.Places(self.d).places['p6']; linked = {x for r in out['raw'] for x in r[:2]}
+        self.assertNotIn(other, [n['id'] for n in out['nodes']])
+        self.assertEqual([n['id'] for n in out['nodes'] if n['id'] not in linked], [])   # N3 holds
+
+    def test_a_place_whose_whole_web_hangs_on_the_species_refuses_the_line_and_is_not_left_with_unlinked_nodes(self):
+        e = PT.place('p7', imgwiki='Seventh Article', nodes=PT.nodes(10)); e['raw'] = [['n%d' % i, 'n0'] for i in range(1, 10)]; e['ev'] = {'n%d>n0' % i: ['gs'] for i in range(1, 10)}
+        RT.w(self.d, 'data/places/p7.json', e); RT.w(self.d, 'photos/places/places.json', {'p5': {'f': 'p5.jpg'}, 'p1': {'f': 'p1.jpg'}, 'p7': {'f': 'p7.jpg'}})
+        res = U.run(self.d, [{'sid': 'ss00-x', 'set': {'stage': 'pilot'}, 'remove_nodes': True}], dry=False)
+        self.assertEqual(res[0]['status'], 'refused'); self.assertEqual(len(P.Places(self.d).places['p7']['nodes']), 10)
 
 
 if __name__ == '__main__': unittest.main()

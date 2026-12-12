@@ -28,7 +28,14 @@ def leave_main_places(root, sid, dry):
         drop = {n['id'] for n in e.get('nodes') or [] if n.get('sp') == sid}
         if not drop: continue
         if (e.get('tip') or {}).get('id') in drop: return out, 'the tip of %s is this species: it cannot leave the place' % pid
-        ch = {'nodes': [n for n in e['nodes'] if n['id'] not in drop], 'raw': [r for r in e.get('raw') or [] if r[0] not in drop and r[1] not in drop],
+        raw = [r for r in e.get('raw') or [] if r[0] not in drop and r[1] not in drop]
+        was = {x for r in e.get('raw') or [] for x in r[:2]}   # a node that had no link before is not this job's to judge
+        while True:   # a node whose only links were to the dropped ones is left with none (N3: every node is linked), so it goes too: a consumer whose only recorded food left, a resource that only fed the dropped plant
+            linked = {x for r in raw for x in r[:2]}; lone = {n['id'] for n in e['nodes'] if n['id'] not in drop and n['id'] in was and n['id'] not in linked}
+            if not lone: break
+            drop |= lone; raw = [r for r in raw if r[0] not in drop and r[1] not in drop]
+        if (e.get('tip') or {}).get('id') in drop: return out, 'the tip of %s would be left with no link: it cannot stay in the place' % pid
+        ch = {'nodes': [n for n in e['nodes'] if n['id'] not in drop], 'raw': raw,
               'ev': {k: v for k, v in (e.get('ev') or {}).items() if k.split('>')[0] not in drop and k.split('>')[-1] not in drop}}
         r = pl.update(pid, ch, dry=dry); pilot = False
         if r['status'] == 'refused' and r.get('reason') in ('admission', 'place'):   # it would fall below a floor on main: it goes back to pilot
