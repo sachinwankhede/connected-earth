@@ -8,5 +8,6 @@
  "about": "The Californian anchovy or northern anchovy is a species of anchovy found in the Eastern Pacific Ocean, ranging from Mexico to British Columbia.",
  "sid": "engraulis-mordax",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }
