@@ -137,8 +137,7 @@ def fixfirst(root, S, rows, nodes=None):
         for r in problems: r['stage'] = st
         return problems
     problems = stage_problems('main') + stage_problems('pilot')
-    missing = [
-        {'what': 'Places removed by the cleanup', 'count': len(sr.get('places') or {}), 'have': 'not added back yet', 'fix': 'add the places back with accurate rows', 'item': '#1132', 'who': 'job'},
+    missing = [   # the places the cleanup removed are not missing data on a main place: they are candidates for data-addplaces (owner, 12 Dec), not a dashboard line
     ] + [{'what': n + ' missing', 'count': ds[k]['missing'], 'have': '%d of %d have one' % (ds[k]['have'], ds[k]['items']), 'done': ds[k]['have'], 'total': ds[k]['items'], 'fix': ('the weekly job retries' if k == 'Place pictures' else 'the picture job found none it may use: refused pictures (licence or no named author) are held 30 days, then it tries again'), 'item': '#887', 'who': 'job'} for k, n in (('Place pictures', 'Place pictures'), ('Species and group pictures', 'Species and group pictures')) if k in ds and ds[k]['missing']]
     # outlines, stories and node pictures are counted per stage (owner, 12 Dec): main places and pilot places apart, so no number mixes the two
     import outline_records, node_photos
