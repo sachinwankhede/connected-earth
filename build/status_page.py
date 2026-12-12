@@ -138,8 +138,8 @@ def fixfirst(root, S, rows, nodes=None):
         return problems
     problems = stage_problems('main') + stage_problems('pilot')
     missing = [
-        {'what': 'Places removed by the cleanup', 'count': len(sr.get('places') or {}), 'have': 'to recreate', 'fix': 'add the places back with accurate rows', 'item': '#1132', 'who': 'job'},
-    ] + [{'what': n + ' missing', 'count': ds[k]['missing'], 'have': '%d of %d have one' % (ds[k]['have'], ds[k]['items']), 'done': ds[k]['have'], 'total': ds[k]['items'], 'fix': 'the weekly job retries', 'item': '#887', 'who': 'job'} for k, n in (('Place pictures', 'Place pictures'), ('Species pictures', 'Species pictures')) if k in ds and ds[k]['missing']]
+        {'what': 'Places removed by the cleanup', 'count': len(sr.get('places') or {}), 'have': 'not added back yet', 'fix': 'add the places back with accurate rows', 'item': '#1132', 'who': 'job'},
+    ] + [{'what': n + ' missing', 'count': ds[k]['missing'], 'have': '%d of %d have one' % (ds[k]['have'], ds[k]['items']), 'done': ds[k]['have'], 'total': ds[k]['items'], 'fix': ('the weekly job retries' if k == 'Place pictures' else 'the picture job found none it may use: refused pictures (licence or no named author) are held 30 days, then it tries again'), 'item': '#887', 'who': 'job'} for k, n in (('Place pictures', 'Place pictures'), ('Species and group pictures', 'Species and group pictures')) if k in ds and ds[k]['missing']]
     # outlines, stories and node pictures are counted per stage (owner, 12 Dec): main places and pilot places apart, so no number mixes the two
     import outline_records, node_photos
     ow = outline_records.OutlineRecords(root); npics = node_photos.NodePhotos(root).pics
@@ -154,23 +154,22 @@ def fixfirst(root, S, rows, nodes=None):
         if r.get('stage') == 'pilot' and r.get('sk') == 'resource' and r.get('wiki'): concept_ids['pilot'].add(node_photos.node_id(r['wiki']))
     concept_ids['pilot'] -= concept_ids['main']   # a node concept a main place shows is main's
     for st in ('main', 'pilot'):
-        pre = '' if st == 'main' else 'Pilot '
+        pre = ''   # the section already says main or pilot (owner, 12 Dec)
         tot = len(ps[st]); no_o = sum(1 for i in ps[st] if i in ow.miss_); no_s = sum(1 for i in ps[st] if not story_of.get(i)); no_n = sum(1 for c in concept_ids[st] if c not in npics)
         missing += [dict(what=pre + w, count=c, have='%d of %d have one' % (n - c, n), done=n - c, total=n, fix=f, item='#887', who='job', stage=st) for w, c, n, f in (
             ('place outlines missing', no_o, tot, 'the weekly job retries'), ('place stories missing', no_s, tot, 'the story pipeline writes a batch every hour'), ('node pictures missing', no_n, len(concept_ids[st]), 'the weekly job retries')) if c]
-        if no_env_s[st]: missing.append({'what': pre + 'places with no abiotic or no decomposer node', 'count': no_env_s[st], 'have': '%d of %d places' % (tot - no_env_s[st], tot), 'done': tot - no_env_s[st], 'total': tot, 'fix': 'add accurate nodes (regenerate adds a sunlight node to a place with plants)', 'item': '#1138', 'who': 'job', 'stage': st})
+        if no_env_s[st]: missing.append({'what': 'Places with no abiotic or no decomposer node', 'count': no_env_s[st], 'have': '%d of %d places' % (tot - no_env_s[st], tot), 'done': tot - no_env_s[st], 'total': tot, 'fix': 'add accurate nodes (regenerate adds a sunlight node to a place with plants)', 'item': '#1138', 'who': 'job', 'stage': st})
     pm = pilot_missing(root)
     for k, what in (('species', 'species'), ('plants', 'plants'), ('links', 'eating links'), ('photo', 'a picture')):
-        if pm[k]: missing.append({'what': 'Pilot places short of %s for main' % what, 'count': pm[k], 'have': '%d of %d pilot places have enough' % (pm['pilot'] - pm[k], pm['pilot']), 'done': pm['pilot'] - pm[k], 'total': pm['pilot'], 'fix': 'regenerate adds what has a sourced link and moves a place to main when it has everything', 'item': '#1443', 'who': 'job', 'stage': 'pilot'})
+        if pm[k]: missing.append({'what': 'Places short of %s for main' % what, 'count': pm[k], 'have': '%d of %d pilot places have enough' % (pm['pilot'] - pm[k], pm['pilot']), 'done': pm['pilot'] - pm[k], 'total': pm['pilot'], 'fix': 'regenerate adds what has a sourced link and moves a place to main when it has everything', 'item': '#1443', 'who': 'job', 'stage': 'pilot'})
     for r in missing: r.setdefault('stage', 'main')   # the dashboard shows main and pilot apart (owner 12 Dec): an item is about one stage
-    pilot_rows = sum(1 for r in species.table(root).values() if r.get('stage') == 'pilot')
     import species_photos as _sph; _pics = _sph.SpeciesPhotos(root).pics; _pt = [k for k, r in species.table(root).items() if r.get('stage') == 'pilot' and r.get('sk', 'taxon') in ('taxon', 'group')]; pilot_nopic = sum(1 for k in _pt if k not in _pics)   # pilot rows need no picture (owner, 12 Dec)
     kinds = collections.Counter(r.get('sk') for r in species.table(root).values() if r.get('stage') != 'pilot')   # main only: the pilot rows are counted in the pilot section (owner, 12 Dec)
     main_nodes = sum(1 for n in (nodes or []) if stage_of.get(n['place']) != 'pilot')
-    stats = [{'label': 'Species rows', 'value': kinds.get('taxon', 0)}, {'label': 'Group rows', 'value': kinds.get('group', 0)}, {'label': 'Other rows (soil, sun, water...)', 'value': kinds.get('resource', 0)}, {'label': 'Place nodes (main places)', 'value': main_nodes}, {'label': 'Places on main', 'value': pm['main']}, {'label': 'Places in pilot', 'value': pm['pilot'], 'of': pm['main'] + pm['pilot']}, {'label': 'Pilot places ready for main', 'value': pm['ready'], 'of': pm['pilot']}, {'label': 'Accepted by design', 'value': len(accepted_list(root, rows))}]
-    stats += [{'label': k, 'value': ds[k]['have'], 'of': ds[k]['items']} for k in ('Place pictures', 'Species pictures') if k in ds]
-    for r in stats: r['stage'] = 'pilot' if r['label'] in ('Places in pilot', 'Pilot places ready for main') else 'main'
-    stats += [{'label': 'Pilot species rows (a place may not need them)', 'value': pilot_rows, 'stage': 'pilot'}, {'label': 'Pilot species without a stored picture', 'value': pilot_nopic, 'of': len(_pt), 'stage': 'pilot'}, {'label': 'Pilot places without a stored picture', 'value': pm['photo'], 'of': pm['pilot'], 'stage': 'pilot'}]
+    stats = [{'label': 'Species and group rows', 'value': kinds.get('taxon', 0) + kinds.get('group', 0)}, {'label': 'Other rows (soil, sun, water...)', 'value': kinds.get('resource', 0)}, {'label': 'Place nodes', 'value': main_nodes}, {'label': 'Places', 'value': pm['main']}, {'label': 'Places in pilot', 'value': pm['pilot']}, {'label': 'Places ready for main', 'value': pm['ready'], 'of': pm['pilot']}, {'label': 'Accepted by design', 'value': len(accepted_list(root, rows))}]
+    stats += [{'label': k, 'value': ds[k]['have'], 'of': ds[k]['items']} for k in ('Place pictures', 'Species and group pictures') if k in ds]
+    for r in stats: r['stage'] = 'pilot' if r['label'] in ('Places in pilot', 'Places ready for main') else 'main'
+    stats += [{'label': 'Species and group rows (a place may not need them)', 'value': len(_pt), 'stage': 'pilot'}, {'label': 'Species and group rows with a stored picture', 'value': len(_pt) - pilot_nopic, 'of': len(_pt), 'stage': 'pilot'}]
     return {'problems': problems, 'missing': missing, 'stats': stats}
 
 def pilot_missing(root):
@@ -254,7 +253,11 @@ def payload(root=ROOT):
             try: _st[f[:-5]] = json.load(open(os.path.join(root, 'data', 'places', f), encoding='utf-8')).get('stage')
             except (OSError, ValueError): pass
     main_nodes_l = [n for n in nodes if _st.get(n['place']) != 'pilot']
+    import datetime, subprocess
+    try: sha = subprocess.run(['git', '-C', root, 'rev-parse', '--short', 'HEAD'], capture_output=True, text=True, timeout=10).stdout.strip()
+    except Exception: sha = ''
     return {
+        'builtAt': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M UTC'), 'commit': sha,
         'fixfirst': fixfirst(root, S, rows, nodes),
         'web': web(root, rows),
         'identity': identity(root, rows),
