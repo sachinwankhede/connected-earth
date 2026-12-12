@@ -72,14 +72,15 @@ def fixfirst(root, S, rows, nodes=None):
     # A pilot row that no place uses is not bad data (owner, 12 Dec): it is left out of every count below and of the flag totals.
     _pil = {k for k, r in species.table(root).items() if r.get('stage') == 'pilot'}; hide = {r['id'] for r in rows if r['id'] in _pil and not r['nodes']}
     rows = [r for r in rows if r['id'] not in hide]
-    d = os.path.join(root, 'data', 'places'); no_env = 0; places = 0; stage_of = {}
+    d = os.path.join(root, 'data', 'places'); no_env = 0; places = 0; stage_of = {}; no_env_s = {'main': 0, 'pilot': 0}; story_of = {}
     for f in sorted(os.listdir(d)):
         if not f.endswith('.json') or f in data_audit.SKIP: continue
         try: e = species.load(os.path.join(d, f))
         except Exception: continue
         if not isinstance(e, dict) or 'nodes' not in e: continue
         places += 1; stage_of[f[:-5]] = e.get('stage'); cats = {n.get('cat') for n in e['nodes']}
-        if 'abiotic' not in cats or 'decomp' not in cats: no_env += 1
+        story_of[f[:-5]] = bool(e.get('story'))
+        if 'abiotic' not in cats or 'decomp' not in cats: no_env += 1; no_env_s['pilot' if e.get('stage') == 'pilot' else 'main'] += 1
     sp = os.path.join(root, 'data', 'audit', 'strictrows.json'); sr = json.load(open(sp, encoding='utf-8')) if os.path.exists(sp) else {}
     ids = {r['id'] for r in rows}
     journey = sorted(k for k, v in (sr.get('kept') or {}).items() if 'journey ends' in v and k in ids)   # a row merged or removed since is no longer a problem
@@ -137,9 +138,27 @@ def fixfirst(root, S, rows, nodes=None):
         return problems
     problems = stage_problems('main') + stage_problems('pilot')
     missing = [
-        {'what': 'Places with no abiotic or no decomposer node', 'count': no_env, 'have': '%d of %d places' % (places - no_env, places), 'done': places - no_env, 'total': places, 'fix': 'add accurate nodes, then make the rule strict again', 'item': '#1138', 'who': 'me'},
         {'what': 'Places removed by the cleanup', 'count': len(sr.get('places') or {}), 'have': 'to recreate', 'fix': 'add the places back with accurate rows', 'item': '#1132', 'who': 'job'},
-    ] + [{'what': n + ' missing', 'count': ds[k]['missing'], 'have': '%d of %d have one' % (ds[k]['have'], ds[k]['items']), 'done': ds[k]['have'], 'total': ds[k]['items'], 'fix': 'the weekly job retries', 'item': '#887', 'who': 'job'} for k, n in (('Place pictures', 'Place pictures'), ('Species pictures', 'Species pictures'), ('Node pictures', 'Node pictures'), ('Outlines', 'Place outlines'), ('Stories', 'Place stories')) if k in ds and ds[k]['missing']]
+    ] + [{'what': n + ' missing', 'count': ds[k]['missing'], 'have': '%d of %d have one' % (ds[k]['have'], ds[k]['items']), 'done': ds[k]['have'], 'total': ds[k]['items'], 'fix': 'the weekly job retries', 'item': '#887', 'who': 'job'} for k, n in (('Place pictures', 'Place pictures'), ('Species pictures', 'Species pictures')) if k in ds and ds[k]['missing']]
+    # outlines, stories and node pictures are counted per stage (owner, 12 Dec): main places and pilot places apart, so no number mixes the two
+    import outline_records, node_photos
+    ow = outline_records.OutlineRecords(root); npics = node_photos.NodePhotos(root).pics
+    ps = {st: [i for i, x in stage_of.items() if (x == 'pilot') == (st == 'pilot')] for st in ('main', 'pilot')}
+    concept_ids = {'main': set(), 'pilot': set()}; _tab = species.table(root)
+    for i, x in stage_of.items():
+        try: eco = json.load(open(os.path.join(d, i + '.json'), encoding='utf-8'))
+        except (OSError, ValueError): continue
+        for nd in species.join(eco, _tab)['nodes']:
+            if nd.get('cat') and nd.get('wiki'): concept_ids['pilot' if x == 'pilot' else 'main'].add(node_photos.node_id(nd['wiki']))
+    for r in _tab.values():
+        if r.get('stage') == 'pilot' and r.get('sk') == 'resource' and r.get('wiki'): concept_ids['pilot'].add(node_photos.node_id(r['wiki']))
+    concept_ids['pilot'] -= concept_ids['main']   # a node concept a main place shows is main's
+    for st in ('main', 'pilot'):
+        pre = '' if st == 'main' else 'Pilot '
+        tot = len(ps[st]); no_o = sum(1 for i in ps[st] if i in ow.miss_); no_s = sum(1 for i in ps[st] if not story_of.get(i)); no_n = sum(1 for c in concept_ids[st] if c not in npics)
+        missing += [dict(what=pre + w, count=c, have='%d of %d have one' % (n - c, n), done=n - c, total=n, fix=f, item='#887', who='job', stage=st) for w, c, n, f in (
+            ('place outlines missing', no_o, tot, 'the weekly job retries'), ('place stories missing', no_s, tot, 'the story pipeline writes a batch every hour'), ('node pictures missing', no_n, len(concept_ids[st]), 'the weekly job retries')) if c]
+        if no_env_s[st]: missing.append({'what': pre + 'places with no abiotic or no decomposer node', 'count': no_env_s[st], 'have': '%d of %d places' % (tot - no_env_s[st], tot), 'done': tot - no_env_s[st], 'total': tot, 'fix': 'add accurate nodes (regenerate adds a sunlight node to a place with plants)', 'item': '#1138', 'who': 'job', 'stage': st})
     pm = pilot_missing(root)
     for k, what in (('species', 'species'), ('plants', 'plants'), ('links', 'eating links'), ('photo', 'a picture')):
         if pm[k]: missing.append({'what': 'Pilot places short of %s for main' % what, 'count': pm[k], 'have': '%d of %d pilot places have enough' % (pm['pilot'] - pm[k], pm['pilot']), 'done': pm['pilot'] - pm[k], 'total': pm['pilot'], 'fix': 'regenerate adds what has a sourced link and moves a place to main when it has everything', 'item': '#1443', 'who': 'job', 'stage': 'pilot'})
@@ -148,7 +167,7 @@ def fixfirst(root, S, rows, nodes=None):
     import species_photos as _sph; _pics = _sph.SpeciesPhotos(root).pics; _pt = [k for k, r in species.table(root).items() if r.get('stage') == 'pilot' and r.get('sk', 'taxon') in ('taxon', 'group')]; pilot_nopic = sum(1 for k in _pt if k not in _pics)   # pilot rows need no picture (owner, 12 Dec)
     kinds = collections.Counter(r.get('sk') for r in species.table(root).values() if r.get('stage') != 'pilot')   # main only: the pilot rows are counted in the pilot section (owner, 12 Dec)
     main_nodes = sum(1 for n in (nodes or []) if stage_of.get(n['place']) != 'pilot')
-    stats = [{'label': 'Places, main and pilot', 'value': places}, {'label': 'Species rows', 'value': kinds.get('taxon', 0)}, {'label': 'Group rows', 'value': kinds.get('group', 0)}, {'label': 'Other rows (soil, sun, water...)', 'value': kinds.get('resource', 0)}, {'label': 'Place nodes (main places)', 'value': main_nodes}, {'label': 'Places on main', 'value': pm['main']}, {'label': 'Places in pilot', 'value': pm['pilot'], 'of': pm['main'] + pm['pilot']}, {'label': 'Pilot places ready for main', 'value': pm['ready'], 'of': pm['pilot']}, {'label': 'Accepted by design', 'value': len(accepted_list(root, rows))}]
+    stats = [{'label': 'Species rows', 'value': kinds.get('taxon', 0)}, {'label': 'Group rows', 'value': kinds.get('group', 0)}, {'label': 'Other rows (soil, sun, water...)', 'value': kinds.get('resource', 0)}, {'label': 'Place nodes (main places)', 'value': main_nodes}, {'label': 'Places on main', 'value': pm['main']}, {'label': 'Places in pilot', 'value': pm['pilot'], 'of': pm['main'] + pm['pilot']}, {'label': 'Pilot places ready for main', 'value': pm['ready'], 'of': pm['pilot']}, {'label': 'Accepted by design', 'value': len(accepted_list(root, rows))}]
     stats += [{'label': k, 'value': ds[k]['have'], 'of': ds[k]['items']} for k in ('Place pictures', 'Species pictures') if k in ds]
     for r in stats: r['stage'] = 'pilot' if r['label'] in ('Places in pilot', 'Pilot places ready for main') else 'main'
     stats += [{'label': 'Pilot species rows (a place may not need them)', 'value': pilot_rows, 'stage': 'pilot'}, {'label': 'Pilot species without a stored picture', 'value': pilot_nopic, 'of': len(_pt), 'stage': 'pilot'}, {'label': 'Pilot places without a stored picture', 'value': pm['photo'], 'of': pm['pilot'], 'stage': 'pilot'}]
@@ -227,19 +246,27 @@ def rules(root):
 
 def payload(root=ROOT):
     nodes, rows, dups, S = data_audit.audit(root)
+    import species as _s; _pl = {k for k, r in _s.table(root).items() if r.get('stage') == 'pilot'}
+    main_rows = [r for r in rows if r['id'] not in _pl]   # the audit tables below describe main only; pilot rows are counted in the pilot section (owner, 12 Dec)
+    _st = {}
+    for f in os.listdir(os.path.join(root, 'data', 'places')):
+        if f.endswith('.json') and f not in data_audit.SKIP:
+            try: _st[f[:-5]] = json.load(open(os.path.join(root, 'data', 'places', f), encoding='utf-8')).get('stage')
+            except (OSError, ValueError): pass
+    main_nodes_l = [n for n in nodes if _st.get(n['place']) != 'pilot']
     return {
         'fixfirst': fixfirst(root, S, rows, nodes),
         'web': web(root, rows),
         'identity': identity(root, rows),
-        'totals': [{'metric': 'Species rows', 'value': S['rows']}, {'metric': 'Place nodes', 'value': S['nodes']},
-                   {'metric': 'Nodes with own name or page', 'value': S['nodes_with_override']}, {'metric': 'Nodes on a missing row', 'value': S['nodes_pointing_at_a_missing_row']}],
+        'totals': [{'metric': 'Main rows', 'value': len(main_rows)}, {'metric': 'Nodes of main places', 'value': len(main_nodes_l)},
+                   {'metric': 'Main nodes with own name or page', 'value': sum(1 for n in main_nodes_l if n['node_name'] or n['node_page'])}, {'metric': 'Main nodes on a missing row', 'value': sum(1 for n in main_nodes_l if n['row_kind'] == 'MISSING ROW')}],
         'accepted': accepted_list(root, rows),
         'rules': rules(root),
-        'flags': [{'flag': k, 'meaning': S['flag_meaning'][k], 'rows': S['row_flags'][k]} for k in FLAGS],
-        'outcomes': [{'outcome': k, 'nodes': v} for k, v in S['nodes_by_outcome'].items() if k != 'no override'],
+        'flags': [{'flag': k, 'meaning': S['flag_meaning'][k], 'rows': sum(r[k] for r in main_rows)} for k in FLAGS],
+        'outcomes': [{'outcome': k, 'nodes': v} for k, v in collections.Counter(n['outcome'] or 'no override' for n in main_nodes_l).items() if k != 'no override'],
         'dups': dups,
-        'overrides': [{k: n[k] for k in ('place', 'node', 'sp', 'node_name', 'node_page', 'row_name', 'row_page', 'row_kind', 'outcome', 'target_row')} for n in nodes if n['outcome']],
-        'rows': [{'id': r['id'], 'kind': r['kind'], 'name': r['name'], 'page': r['page'], 'nodes': r['nodes'], 'places': r['places'], 'flags': ' '.join(f for f in FLAGS if r[f])} for r in rows if any(r[f] for f in FLAGS)],
+        'overrides': [{k: n[k] for k in ('place', 'node', 'sp', 'node_name', 'node_page', 'row_name', 'row_page', 'row_kind', 'outcome', 'target_row')} for n in main_nodes_l if n['outcome']],
+        'rows': [{'id': r['id'], 'kind': r['kind'], 'name': r['name'], 'page': r['page'], 'nodes': r['nodes'], 'places': r['places'], 'flags': ' '.join(f for f in FLAGS if r[f])} for r in main_rows if any(r[f] for f in FLAGS)],
     }
 
 def write(dest, root=ROOT):
