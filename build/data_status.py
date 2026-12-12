@@ -18,6 +18,10 @@ def place_ids(root):
     d = os.path.join(root, 'data', 'places'); skip = ('links.json', 'order.json', 'species.json', 'bounds.json')
     return [f[:-5] for f in sorted(os.listdir(d)) if f.endswith('.json') and f not in skip] if os.path.isdir(d) else []
 
+def _stage(root, pid):
+    try: return json.load(open(os.path.join(root, 'data', 'places', pid + '.json'))).get('stage')
+    except (OSError, ValueError): return None
+
 def row(name, items, have, missing=0, invalid=0, due_=0, doubts=0, fix=None):
     notes = []
     if invalid: notes.append('%d invalid: %s' % (invalid, (fix or {}).get('invalid', 'see the validator')))
@@ -32,7 +36,10 @@ def rows(root=ROOT):
         except Exception as e: out.append(dict(row(name, 0, 0), verdict='attention', notes=['could not be read: %s' % e]))
     import place_photos, species_photos, journey_photos, node_photos, outline_records, place_inputs
     def pp():
-        w = place_photos.PlacePhotos(root); return row('Place pictures', len(places), len(w.pics), len(w.miss_), len(w.check()), due(w.miss_), unknown(w.pics), {'invalid': 'lib/place_photos.py check', 'due': 'data-pictures'})
+        w = place_photos.PlacePhotos(root)
+        main = [i for i in places if _stage(root, i) != 'pilot']   # a stored picture is a floor for main (owner 11 Dec, #1524); the pilot places that lack one are counted in the pilot section (build/status_page.py pilot_missing)
+        have = sum(1 for i in main if i in w.pics)
+        return row('Place pictures', len(main), have, len(main) - have, len(w.check()), due(w.miss_), unknown(w.pics), {'invalid': 'lib/place_photos.py check', 'due': 'data-pictures'})
     def sp():
         import species; w = species_photos.SpeciesPhotos(root); n = len(species.table(root)); return row('Species pictures', n, len(w.pics), len(w.miss_), len(w.check()), due(w.miss_), unknown(w.pics), {'due': 'the species picture jobs'})
     def jp():
