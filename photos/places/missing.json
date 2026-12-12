@@ -1,4 +1,16 @@
 {
+"alchickasaw": {
+"attempts": 1,
+"checkedAt": "2026-12-12T18:00:23.099310+00:00",
+"expiresAt": "2027-01-11T18:00:23.099310+00:00",
+"inputs": {
+"lat": 32.3613,
+"lon": -87.785,
+"name": "Chickasaw State Park",
+"title": "Chickasaw State Park"
+},
+"status": "nophoto"
+},
 "alfrankjackson": {
 "attempts": 2,
 "checkedAt": "2026-11-17T16:06:29.477481+00:00",
@@ -1004,6 +1016,18 @@
 "lon": -90.5051,
 "name": "Saint Joe State Park",
 "title": "Saint Joe State Park"
+},
+"status": "nophoto"
+},
+"msflorewoodriverpl": {
+"attempts": 1,
+"checkedAt": "2026-12-12T18:00:25.322463+00:00",
+"expiresAt": "2027-01-11T18:00:25.322463+00:00",
+"inputs": {
+"lat": 33.5257,
+"lon": -90.2487,
+"name": "Florewood State Park",
+"title": "Florewood State Park"
 },
 "status": "nophoto"
 },

@@ -17,6 +17,12 @@
 "expiresAt": "2027-01-11T11:33:56.305193+00:00",
 "status": "nophoto"
 },
+"anolis-townsendi": {
+"attempts": 1,
+"checkedAt": "2026-12-12T18:01:15.989767+00:00",
+"expiresAt": "2027-01-11T18:01:15.989767+00:00",
+"status": "nophoto"
+},
 "asclepias-purpurascens": {
 "attempts": 2,
 "checkedAt": "2026-12-12T11:34:04.322472+00:00",
@@ -143,6 +149,12 @@
 "expiresAt": "2027-01-11T11:35:00.324311+00:00",
 "status": "notfree"
 },
+"hyperacrius-fertilis": {
+"attempts": 1,
+"checkedAt": "2026-12-12T18:01:15.989815+00:00",
+"expiresAt": "2027-01-11T18:01:15.989815+00:00",
+"status": "nophoto"
+},
 "ilex-ambigua": {
 "attempts": 2,
 "checkedAt": "2026-12-12T11:35:04.308620+00:00",
@@ -161,6 +173,18 @@
 "expiresAt": "2027-01-11T11:35:08.327275+00:00",
 "status": "nophoto"
 },
+"linaria-johannis": {
+"attempts": 1,
+"checkedAt": "2026-12-12T18:01:15.989833+00:00",
+"expiresAt": "2027-01-11T18:01:15.989833+00:00",
+"status": "nophoto"
+},
+"macrotermes": {
+"attempts": 1,
+"checkedAt": "2026-12-12T18:01:20.055979+00:00",
+"expiresAt": "2027-01-11T18:01:20.055979+00:00",
+"status": "notfree"
+},
 "mallomys-rothschildi": {
 "attempts": 2,
 "checkedAt": "2026-12-12T11:35:12.300153+00:00",
@@ -171,6 +195,18 @@
 "attempts": 2,
 "checkedAt": "2026-12-12T11:35:16.393791+00:00",
 "expiresAt": "2027-01-11T11:35:16.393791+00:00",
+"status": "nophoto"
+},
+"nepenthes-rajah": {
+"attempts": 1,
+"checkedAt": "2026-12-12T18:01:24.023992+00:00",
+"expiresAt": "2027-01-11T18:01:24.023992+00:00",
+"status": "notfree"
+},
+"ochotona-coreana": {
+"attempts": 1,
+"checkedAt": "2026-12-12T18:01:24.024044+00:00",
+"expiresAt": "2027-01-11T18:01:24.024044+00:00",
 "status": "nophoto"
 },
 "ochotona-thibetana": {
