@@ -69,4 +69,17 @@ class T(unittest.TestCase):
     def test_a_place_that_is_gone_leaves_no_record(self):
         r = tree({'p': place(), 'q': place()}); pi.stamp(r); os.remove(os.path.join(r, 'data', 'places', 'q.json')); pi.stamp(r); self.assertEqual(sorted(pi.PlaceInputs(r).recs), ['p'])
 
+    def test_one_file_per_place_and_only_changed_places_are_written(self):   # #1562: two branches that change different places never clash
+        r = tree({'p': place(), 'q': place()}); pi.stamp(r); d = os.path.join(r, 'data', 'place_inputs')
+        self.assertEqual(sorted(os.listdir(d)), ['p.json', 'q.json']); self.assertFalse(os.path.exists(os.path.join(r, 'data', 'place_inputs.json')))
+        q = open(os.path.join(d, 'q.json')).read(); os.utime(os.path.join(d, 'q.json'), (1, 1))
+        x = pi.PlaceInputs(r); x.add_area('p', {'sa': 'gbif'}); x.commit()
+        self.assertEqual(json.load(open(os.path.join(d, 'p.json')))['area'], {'sa': 'gbif'}); self.assertEqual(os.stat(os.path.join(d, 'q.json')).st_mtime, 1); self.assertEqual(open(os.path.join(d, 'q.json')).read(), q)
+
+    def test_split_moves_the_old_file_into_one_file_per_place(self):
+        r = tree({'p': place()}); pi.stamp(r); recs = pi.PlaceInputs(r).recs
+        import shutil; shutil.rmtree(os.path.join(r, 'data', 'place_inputs')); json.dump(recs, open(os.path.join(r, 'data', 'place_inputs.json'), 'w'))
+        self.assertEqual(pi.split(r), 1); self.assertFalse(os.path.exists(os.path.join(r, 'data', 'place_inputs.json')))
+        self.assertEqual(pi.PlaceInputs(r).recs, recs); self.assertEqual(pi.split(r), 0)
+
 if __name__ == '__main__': unittest.main()

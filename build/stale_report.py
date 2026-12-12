@@ -30,8 +30,8 @@ def report():
     if files - set(recs): notes.append('%d outline files have no record (e.g. %s)' % (len(files - set(recs)), sorted(files - set(recs))[0]))
     if set(recs) - files: notes.append('%d outline records have no file (e.g. %s)' % (len(set(recs) - files), sorted(set(recs) - files)[0]))
     if set(recs) - set(ps): notes.append('%d outline records name no place (e.g. %s)' % (len(set(recs) - set(ps)), sorted(set(recs) - set(ps))[0]))
-    # stories and food webs: recorded in data/place_inputs.json (lib/place_inputs.py): a web by the hash of its nodes and links, a story by the hash of the research text it came from
-    pi = load('data', 'place_inputs.json') or {}
+    # stories and food webs: recorded in data/place_inputs/ (lib/place_inputs.py): a web by the hash of its nodes and links, a story by the hash of the research text it came from
+    sys.path.insert(0, os.path.join(ROOT, 'lib')); import place_inputs; pi = place_inputs.PlaceInputs(ROOT).recs
     stories = [i for i, e in ps.items() if e.get('story')]
     with_src = sum(1 for i in stories if isinstance((pi.get(i) or {}).get('story'), dict))
     rows.append(('stories', len(stories), with_src, 'record has `story` (hash of the research text)'))

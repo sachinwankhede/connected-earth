@@ -28,7 +28,7 @@ KIND = 'place'
 ID_RE = re.compile(r'^[a-z0-9]+$')
 STOP = set('national state park forest recreation area historic site natural preserve conservation the of and lake reservoir reservior wildlife management fort reservation'.split())
 LISTS = (('photos', 'places', 'places.json'), ('photos', 'places', 'missing.json'), ('photos', 'places_large.json'), ('photos', 'places_tried.json'),
-         ('data', 'outline_records.json'), ('data', 'outline_missing.json'), ('data', 'place_inputs.json'))   # every list that has a line per place
+         ('data', 'outline_records.json'), ('data', 'outline_missing.json'))   # every list that has a line per place (a place's inputs are one file each, lib/place_inputs.py)
 EDITABLE = ('name', 'short', 'place', 'lat', 'lon', 'side', 'country', 'states', 'kind', 'blurb', 'tip', 'sources', 'notes', 'imgwiki', 'icon', 'tier', 'stage', 'park', 'level', 'nodes', 'raw', 'ev')   # not `id`
 
 
@@ -249,7 +249,7 @@ class Places:
         return ['%s: no evidence that it occurs in the area (give area: {"%s": "gbif" or an en.wikipedia.org address})' % (x, x) for x in added if not str(ev.get(x) or '').startswith(self.AREA_SOURCES)]
 
     def _record_area(self, place, area, old_sp):
-        """Write the evidence for the species just added to data/place_inputs.json (#1453)."""
+        """Write the evidence for the species just added to data/place_inputs/<id>.json (#1453)."""
         import place_inputs
         added = sorted(set(place_inputs.species_of(place, self.tab)) - old_sp)
         if not added: return
@@ -308,4 +308,6 @@ class Places:
             if os.path.exists(p):
                 d = json.load(open(p))
                 if isinstance(d, dict) and pid in d: d.pop(pid); _write_json(p, d)   # the lists' own writer and format
+        import place_inputs; pi = place_inputs.PlaceInputs(self.root)
+        if pid in pi.recs: pi.recs.pop(pid); pi.commit()
         return _res('delete', 'removed', pid, dry)

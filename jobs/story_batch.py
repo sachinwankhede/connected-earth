@@ -81,7 +81,7 @@ def main():
     if skipped: print('skipped by promote:', skipped)
     chosen = [d for d in chosen if d['id'] in done]
     root = os.path.dirname(os.path.dirname(os.path.abspath(data)))
-    if os.path.exists(os.path.join(root, 'data', 'place_inputs.json')):   # #1301: a story enters with its provenance record (writer, judge, date); the gate fails a new story without one
+    if os.path.isdir(os.path.join(root, 'data', 'place_inputs')):   # #1301: a story enters with its provenance record (writer, judge, date); the gate fails a new story without one
         sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'lib')); import place_inputs
         pi = place_inputs.PlaceInputs(root)
         for d in chosen: pi.set_story(d['id'], d.get('model') or 'unknown', (d.get('judge') or {}).get('model') or 'unknown')

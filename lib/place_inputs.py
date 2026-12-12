@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """place_inputs.py: what a place's derived data was built from (#887 step 5b; docs/DATA-PLAN.md principle 4 "derived data records its inputs").
 
-One sidecar, `data/place_inputs.json`, keyed by place id, written only here (like data/outline_records.json): {id: {"web": {...}, "story": {...}}}.
+One record per place, `data/place_inputs/<place id>.json`, written only here (one file each since #1562, so two data branches that change different places never clash; before that one file `data/place_inputs.json`): {"web": {...}, "story": {...}, ...}.
   web    the food web as the place file holds it: `nodes` (hash of the sorted node id and species id pairs), `links` (hash of the sorted eating links), `n` and `l` (their counts), `at` (when it was stamped).
          stamp() is called by `build/species.py pack` at the end, so a place whose nodes or links changed without pack having run (a hand edit, a job that skipped it) no longer matches its record: check() fails.
   species the species rows the place had when it was first stamped (the baseline, #1453) and `area`, {species row: evidence} for each species added since (`gbif`, an en.wikipedia.org address or `search`, written by lib/places.py `update`): a species that is in a place, not in its baseline and without evidence fails the gate (Rule 1). A place with no `species` yet is not checked; the first pack after this change stamps every place.
@@ -10,7 +10,8 @@ One sidecar, `data/place_inputs.json`, keyed by place id, written only here (lik
 A place with a story and no `story` record is an error once the count is above STORY_RECORD_LIMIT (a ratchet: the 342 stories from before the pipeline stay allowed, a new one without a record fails the gate, P6); under the limit it is a warning that the count can come down."""
 import datetime, hashlib, json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
-FILE = ('data', 'place_inputs.json'); SKIP = ('links.json', 'order.json', 'species.json', 'bounds.json')
+FILE = ('data', 'place_inputs.json')   # the old single file; only `split` reads it
+DIR = ('data', 'place_inputs'); SKIP = ('links.json', 'order.json', 'species.json', 'bounds.json')
 STORY_RECORD_LIMIT = 342   # P6: places with a story and no record of the research text it came from. 342 today (1 Dec; the older stories predate the record and the research branch cannot be hashed here); a pull request may lower it (by stamping a place), never raise it. A new place made by jobs/addplace.py always has its record, so a new place without one fails the gate.
 
 
@@ -56,10 +57,16 @@ def places(root):
 
 class PlaceInputs:
     def __init__(self, root=ROOT):
-        self.root = root; p = os.path.join(root, *FILE)
-        try:
-            with open(p, encoding='utf-8') as h: self.recs = json.load(h)
-        except (OSError, ValueError): self.recs = {}
+        self.root = root; d = os.path.join(root, *DIR); self.recs = {}
+        for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
+            if not f.endswith('.json'): continue
+            try:
+                with open(os.path.join(d, f), encoding='utf-8') as h: self.recs[f[:-5]] = json.load(h)
+            except (OSError, ValueError): continue
+        self._saved = {k: self._text(v) for k, v in self.recs.items()}   # what each file holds now, so commit writes only the places that changed
+
+    @staticmethod
+    def _text(rec): return json.dumps(rec, ensure_ascii=False, sort_keys=True, separators=(',', ':')) + '\n'
 
     def stamp_webs(self, now=None):
         """Record the web of every place whose nodes or links differ from the record (or have none); returns the ids changed. The date is when it changed, not when pack last ran."""
@@ -80,9 +87,16 @@ class PlaceInputs:
         self.recs.setdefault(pid, {})['story'] = {'at': (now or datetime.date.today()).isoformat(), 'writer': writer, 'judge': judge}
 
     def commit(self):
-        p = os.path.join(self.root, *FILE); os.makedirs(os.path.dirname(p), exist_ok=True)
-        with open(p, 'w', encoding='utf-8') as h:
-            h.write('{\n' + ',\n'.join(json.dumps(k, ensure_ascii=False) + ':' + json.dumps(self.recs[k], ensure_ascii=False, sort_keys=True, separators=(',', ':')) for k in sorted(self.recs)) + '\n}\n')
+        d = os.path.join(self.root, *DIR); os.makedirs(d, exist_ok=True)
+        for k in sorted(self.recs):
+            t = self._text(self.recs[k])
+            if self._saved.get(k) != t:
+                with open(os.path.join(d, k + '.json'), 'w', encoding='utf-8') as h: h.write(t)
+                self._saved[k] = t
+        for k in [k for k in self._saved if k not in self.recs]:   # a place that no longer has a record
+            try: os.remove(os.path.join(d, k + '.json'))
+            except OSError: pass
+            self._saved.pop(k)
 
     def stale_webs(self):
         """(place id, why) for each place whose food web no longer matches its record; 'no record' when it has none. Sorted."""
@@ -97,13 +111,13 @@ class PlaceInputs:
     def check(self):
         """(errors, warnings). Errors: a food web that no longer matches its record, a record that is not a web or story record, a record for no place. Warnings: a story with no story record yet."""
         errs, warns = [], []
-        if not os.path.exists(os.path.join(self.root, *FILE)): return errs, warns   # nothing to check before the file exists
+        if not os.path.isdir(os.path.join(self.root, *DIR)): return errs, warns   # nothing to check before the records exist
         ids = {pid for pid, _ in places(self.root)}
         try: tax = json.load(open(os.path.join(self.root, 'data', 'species', 'taxonomy.json'), encoding='utf-8'))
         except (OSError, ValueError): tax = {}
-        for pid, why in self.stale_webs(): errs.append('%s: food web %s since its record in data/place_inputs.json (run: python3 build/species.py pack)' % (pid, why))
+        for pid, why in self.stale_webs(): errs.append('%s: food web %s since its record in data/place_inputs/ (run: python3 build/species.py pack)' % (pid, why))
         for pid, r in sorted(self.recs.items()):
-            if pid not in ids: errs.append('data/place_inputs.json: %s is not a place' % pid); continue
+            if pid not in ids: errs.append('data/place_inputs/%s.json: not a place' % pid); continue
             w = r.get('web')
             if w is not None and not {'nodes', 'links', 'n', 'l', 'at'} <= set(w): errs.append('%s: web record is incomplete' % pid)
             sp = r.get('species')
@@ -130,12 +144,22 @@ class PlaceInputs:
 
 def stamp(root=ROOT):
     r = PlaceInputs(root); before = json.dumps(r.recs, sort_keys=True); changed = r.stamp_webs()
-    if json.dumps(r.recs, sort_keys=True) != before or not os.path.exists(os.path.join(root, *FILE)): r.commit()
+    if json.dumps(r.recs, sort_keys=True) != before or not os.path.isdir(os.path.join(root, *DIR)): r.commit()
     return changed
+
+
+def split(root=ROOT):
+    """One-off (#1562): write data/place_inputs/<id>.json from the old data/place_inputs.json, then remove it. Does nothing when the old file is not there."""
+    p = os.path.join(root, *FILE)
+    if not os.path.exists(p): return 0
+    with open(p, encoding='utf-8') as h: old = json.load(h)
+    r = PlaceInputs(root); r.recs = dict(old); r.commit(); os.remove(p)
+    return len(old)
 
 
 if __name__ == '__main__':
     cmd = sys.argv[1] if len(sys.argv) > 1 else 'check'
-    if cmd == 'stamp': print('%d food web record(s) written' % len(stamp()))
+    if cmd == 'split': print('%d record(s) written, data/place_inputs.json removed' % split())
+    elif cmd == 'stamp': print('%d food web record(s) written' % len(stamp()))
     else:
         e, w = PlaceInputs().check(); print('\n'.join(['error ' + x for x in e] + ['warn  ' + x for x in w]) or 'ok'); sys.exit(1 if e else 0)
