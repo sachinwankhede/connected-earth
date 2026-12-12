@@ -1,0 +1,60 @@
+name: screens-dashboard
+# Pictures of the data status page (/status/) for every pull request that changes it, so a reviewer (and the agent, which cannot open the live page) can see what the owner sees (#1574).
+# Owner: the dashboard (build/status_page.py). Why not a `gate` check: a picture needs someone to look; it is informational and never blocks a merge. Same pattern as `screens`: pictures go to the
+# `screens` branch under status-pr-<n>/ and one comment on the pull request. Not for the app screens (see screenshots.yml).
+on:
+  pull_request:
+    paths: ['src/status/**', 'build/status_page.py', 'build/data_status.py', 'build/data_audit.py', 'tests/screens/status.mjs', '.github/workflows/screens-dashboard.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: screens-dashboard-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+jobs:
+  shots:
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22, cache: npm }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Build the status page and take the pictures
+        run: |
+          python3 build/status_page.py status-out
+          node tests/screens/status.mjs status-out screens-out
+        env:
+          CI: "1"
+      - name: Keep them on the screens branch and comment
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+          SHA: ${{ github.event.pull_request.head.sha }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -e
+          W="$PWD"; mkdir ../keep && cd ../keep && git init -q
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git"
+          D="status-pr-${PR:-manual}"
+          for try in 1 2 3 4 5 6; do
+            if git fetch -q --depth=1 origin screens 2>/dev/null; then git checkout -q -f -B screens FETCH_HEAD; lease="--force-with-lease=screens:$(git rev-parse FETCH_HEAD)"; else git checkout -q --orphan screens 2>/dev/null || true; git rm -rq --cached . 2>/dev/null || true; lease="--force-with-lease=screens:"; fi
+            rm -rf "$D"; mkdir -p "$D"; cp "$W"/screens-out/*.png "$D/" 2>/dev/null || true; cp "$W/screens-out/index.txt" "$D/index.txt"
+            git add -A; git commit -q --amend --no-edit 2>/dev/null || git commit -q -m "screens"
+            if git push -q $lease origin HEAD:screens; then break; fi
+            [ "$try" = 6 ] && exit 1; sleep $((try * 3))
+          done
+          [ -z "$PR" ] && exit 0
+          body="<!-- screens-dashboard-comment -->"$'\n'"### Dashboard at desktop and phone width (commit ${SHA:0:7})"$'\n\n'
+          for n in status-desktop status-phone; do body+="**${n}**"$'\n'"![${n}](https://github.com/${REPO}/blob/screens/${D}/${n}.png?raw=true)"$'\n\n'; done
+          skips=$(grep '^skip' "$D/index.txt" || true)
+          [ -n "$skips" ] && body+="**Skipped:**"$'\n'"\`\`\`"$'\n'"${skips}"$'\n'"\`\`\`"$'\n\n'
+          body+="Built from this branch's data. Pictures are on the \`screens\` branch."
+          id=$(gh api "repos/${REPO}/issues/${PR}/comments" --paginate --jq '.[] | select(.body | startswith("<!-- screens-dashboard-comment -->")) | .id' | head -1)
+          if [ -n "$id" ]; then gh api -X PATCH "repos/${REPO}/issues/comments/${id}" -f body="$body" >/dev/null; else gh api -X POST "repos/${REPO}/issues/${PR}/comments" -f body="$body" >/dev/null; fi
