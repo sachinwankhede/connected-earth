@@ -212,7 +212,7 @@ def page_errors(root, sp):
     return errs
 
 UNUSED_GRACE_DAYS = 14     # a row `data-addspecies` just added (its `at` date) may wait this long for a place (owner, 30 Nov); older rows, and rows with no `at`, may not.
-UNUSED_ROW_LIMIT = 0       # R10 (owner 24 Nov): a row no place uses is deleted. 0 today (30 Nov); a pull request may lower it, never raise it. Remove the row with data-deletespecies.
+UNUSED_ROW_LIMIT = 0       # R10 (owner 24 Nov; changed 12 Dec, #1443): a row no place uses moves to pilot (`stage: pilot`), it is not deleted; only bad data is deleted. 0 today (30 Nov); a pull request may lower it, never raise it.
 
 def unused_rows(root, sp, today=None):
     """(overdue, waiting): rows no place uses. A row added in the last UNUSED_GRACE_DAYS days is waiting for a place; any other is overdue (R10). ([], []) in a tree with no places."""
@@ -251,7 +251,7 @@ def pilot_row_errors(root, sp):
 def unused_row_errors(root, sp, today=None):
     """R10: every row is used by at least one place node, except a new row inside its waiting period."""
     un = unused_rows(root, sp, today)[0]
-    if len(un) > UNUSED_ROW_LIMIT: return ['rows no place uses: %d, over the limit of %d (R10): a row no place uses is deleted (data-deletespecies). First: %s' % (len(un), UNUSED_ROW_LIMIT, ', '.join(un[:5]))]
+    if len(un) > UNUSED_ROW_LIMIT: return ['rows no place uses: %d, over the limit of %d (R10): a row no place uses is not deleted: it moves to pilot (data-updatespecies, set stage pilot; owner 12 Dec, #1443); only a row with bad data is deleted (data-deletespecies). First: %s' % (len(un), UNUSED_ROW_LIMIT, ', '.join(un[:5]))]
     return []
 
 def check(root):
