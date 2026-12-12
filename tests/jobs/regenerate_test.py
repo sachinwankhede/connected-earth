@@ -139,6 +139,16 @@ class Promote(unittest.TestCase):
         self.assertEqual(T.promote(self.W(['species 5<12']), {'stage': 'pilot'}, ch), ch)
         self.assertEqual(T.promote(self.W([]), {}, ch), ch)          # a main place stays as it is
 
+    def test_a_pilot_place_moves_to_main_by_skipping_its_pilot_species(self):   # owner 12 Dec (#1443)
+        class W2(self.W):
+            tab = {'a': {}, 'b': {}, 'p': {'stage': 'pilot'}}
+            def admission(self, p): return [] if p.get('stage') == 'main' and not any(n['sp'] == 'p' for n in p['nodes']) else (['pilot species rows'] if p.get('stage') == 'main' else [])
+        pl = {'stage': 'pilot', 'nodes': [{'id': 'n1', 'sp': 'a'}, {'id': 'n2', 'sp': 'b'}, {'id': 'n3', 'sp': 'p'}], 'raw': [['n1', 'n2'], ['n3', 'n1'], ['n2', 'n3']], 'ev': {'n1>n2': ['g'], 'n3>n1': ['g'], 'n2>n3': ['g']}}
+        out = T.promote(W2([]), pl, {})
+        self.assertEqual(out['stage'], 'main'); self.assertEqual([n['id'] for n in out['nodes']], ['n1', 'n2']); self.assertEqual(out['raw'], [['n1', 'n2']]); self.assertEqual(out['ev'], {'n1>n2': ['g']})
+        out2 = T.promote(W2([]), dict(pl, tip={'id': 'n3'}), {})   # the tip is a pilot species: it cannot be skipped
+        self.assertNotIn('stage', out2)
+
 
 class PromoteWithoutChange(unittest.TestCase):
     def test_a_ready_pilot_place_moves_to_main_even_when_regenerate_finds_nothing_new(self):   # owner 9 Dec

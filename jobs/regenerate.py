@@ -120,7 +120,13 @@ def wikidata_area(p):
 def promote(w, place, changes):
     """`changes` plus `stage: main` when the place is pilot and, with the changes, has no missing data (the floors) and no bad data: the missing part is gathered, so it moves to main (owner 8 Dec 2026). The place writer checks it again."""
     if place.get('stage') != 'pilot': return changes
-    if w.admission(dict(place, **changes, stage='main')): return changes
+    full = dict(place, **changes)
+    pil = {n['id'] for n in full.get('nodes') or [] if isinstance(n, dict) and (getattr(w, 'tab', {}).get(n.get('sp')) or {}).get('stage') == 'pilot'}
+    if pil and (full.get('tip') or {}).get('id') not in pil:   # owner 12 Dec (#1443): a pilot place may move to main by skipping its pilot species (a row without its picture), with their links; the floors are then checked without them
+        keep = {'nodes': [n for n in full['nodes'] if n['id'] not in pil], 'raw': [r for r in full.get('raw') or [] if r[0] not in pil and r[1] not in pil]}
+        keep['ev'] = {k: v for k, v in (full.get('ev') or {}).items() if k.split('>')[0] not in pil and k.split('>')[-1] not in pil}
+        if not w.admission(dict(full, **keep, stage='main')): return dict(changes, **keep, stage='main')
+    if w.admission(dict(full, stage='main')): return changes
     return dict(changes, stage='main')
 
 
