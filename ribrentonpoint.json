@@ -1,0 +1,21 @@
+{
+ "story": "Brenton Point State Park offers wide vistas of the Atlantic Ocean where it meets Narragansett Bay in Newport, Rhode Island. Occupying 89 acres at the southwestern tip of Aquidneck Island, the public recreation area was dedicated as a state park in 1974. Visitors can enjoy hiking paths and the annual Newport Kite Festival.",
+ "matters": "The park provides a home for various plants and animals, including the Monarch butterfly which eats Seaside goldenrod. It also features a stone observation tower used to view the forest and ocean.",
+ "id": "ribrentonpoint",
+ "name": "Brenton Point State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3118,
+  "candidatesTokenCount": 123,
+  "totalTokenCount": 3241,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3118
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T18:23:37+00:00"
+}

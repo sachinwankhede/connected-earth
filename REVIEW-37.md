@@ -66,6 +66,12 @@
 
 **Why it matters** (36 words): The state park lies adjacent to the southwest corner of the much larger Turtle Mountain Provincial Park in Manitoba. It also features the Turtle Mountain Outdoor Learning Center, which offers ecology, conservation, and outdoor recreation programs.
 
+## Lake Sakakawea State Park (`ndlakesakakawea`)
+
+**Story** (48 words): Lake Sakakawea State Park is a public recreation area occupying 739 acres on the southern shore of Lake Sakakawea in Mercer County, North Dakota, United States. The park was originally developed by the U.S. Army Corps of Engineers as Garrison Lake State Park before being renamed in 1973.
+
+**Why it matters** (17 words): The park offers hiking trails that include the western terminus of the North Country National Scenic Trail.
+
 ## Little Missouri State Park (`ndlittlemissouri`)
 
 **Story** (31 words): Little Missouri State Park is a public recreation area covering over 6,000 acres in North Dakota, USA. Much of the state park consists of badlands terrain that is accessible by trail.
@@ -83,10 +89,4 @@
 **Story** (25 words): Pioneer State Library Park is located in North Dakota, USA. It is home to various species including the American Robin, House Sparrow, and Fox squirrel.
 
 **Why it matters** (22 words): The park supports local wildlife interactions, such as the Black-capped Chickadee eating Common sunflower and the Hunt Bumble Bee eating Spear Thistle.
-
-## Turtle River State Park (`ndturtleriver`)
-
-**Story** (43 words): Turtle River State Park is a public recreation area occupying 775 acres on the Turtle River, two miles north of the community of Arvilla in Grand Forks County, North Dakota. Established in 1934, the state park saw development by the Civilian Conservation Corps.
-
-**Why it matters** (18 words): The park provides a public recreation area where activities include camping, cross-country skiing, fishing, hiking, and mountain biking.
 

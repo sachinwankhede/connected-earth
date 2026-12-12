@@ -1,5 +1,11 @@
 # REVIEW-40.md
 
+## Buck Mountain (`njbuckmountain`)
+
+**Story** (26 words): Buck Mountain is located in New Jersey, USA. It is home to species such as the Northern Cardinal, Tufted Titmouse, Baltimore Oriole, Groundhog, and Yellow ratsnake.
+
+**Why it matters** (16 words): The area supports various interacting species, including the Yellow ratsnake which preys on the Northern Cardinal.
+
 ## Cheesequake State Park (`njcheesequake`)
 
 **Story** (57 words): Cheesequake State Park is a 1,610-acre state park located in Old Bridge, Middlesex County, New Jersey, in the United States. Opened in June 1940, the park features lowlands of freshwater and saltwater marsh, a tidal estuary, hills of Northeastern hardwood forest, open fields, a white cedar swamp, and an isolated section of the New Jersey Pine Barrens.
@@ -83,10 +89,4 @@
 **Story** (41 words): The Six Mile Run Reservoir Site is located in Franklin Township, Somerset County, New Jersey, United States, and is part of the Delaware and Raritan Canal State Park. It covers 3,037 acres and is adjacent to the Delaware and Raritan Canal.
 
 **Why it matters** (25 words): Because part of the land was taken out of cultivation, old field succession has yielded trees and foliage that are unique among state park lands.
-
-## Swartswood State Park (`njswartswood`)
-
-**Story** (42 words): Swartswood State Park is a protected area located in Sussex County, New Jersey, in the United States. Established in 1915, it is the first state park established by the state of New Jersey. Its main feature is Swartswood Lake, a glacial lake.
-
-**Why it matters** (35 words): The park and its bodies of water are located within the watershed of the Paulins Kill, a tributary of the Delaware River. Recent purchases have connected the park with the Trout Brook Wildlife Management Area.
 

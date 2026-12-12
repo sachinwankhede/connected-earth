@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-499 passed, 89 flagged. Read only these; the judge flags or passes and never edits.
+521 passed, 92 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -512,6 +512,26 @@ Story: Lake Wapello State Park is located in Davis County in the U.S. state of I
 
 Why: The park contains Lake Wapello and features several hiking trails, including a 6.6-mile trail circumnavigating the lake.
 
+## Pikes Peak State Park (`iapikespeak`)
+
+Problems: Spot check: the story calls a state park a forest (kind-label leak, "is a forest").
+
+Judge: The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Pikes Peak State Park is a forest in Iowa, United States, covering nearly a thousand acres in Clayton County. It features a 500-foot bluff overlooking the Upper Mississippi River opposite the confluence of the Wisconsin River.
+
+Why: It is part of a larger complex of parks, reserves, and refuges which will be connected by the Northeast Iowa Legacy Trail System.
+
+## Stone State Park (`iastone`)
+
+Problems: Spot check: the story calls a state park a forest (kind-label leak, "is a forest").
+
+Judge: The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Stone State Park is a forest located in Iowa, United States, in the bluffs and ravines adjacent to the Big Sioux River. It consists of almost 1,600 acres in Woodbury and Plymouth Counties, overlooking the South Dakota-Iowa border. Wild turkey and white-tailed deer are found in the park.
+
+Why: The park is near the northernmost extent of the Loess Hills and features a transition from clay bluffs and prairie to sedimentary rock hills and bur oak forest.
+
 ## Harriman State Park (`idharriman`)
 
 Problems: The text claims the park is situated on the 11,000-acre Harriman Wildlife Refuge, but the source text states it is situated on the 11,000-acre Harriman State Park (which is the park itself, not a separate refuge).
@@ -891,4 +911,14 @@ Judge: The phrasing 'eating the Narrow-leaf Mountain-mint' implies the bee consu
 Story: Manchester-Portsmouth RR Bed is located in New Hampshire, USA. It is a place where species like the Cardinalflower, Common Milkweed, and Black-capped Chickadee are found.
 
 Why: It matters because it hosts recorded species interactions, such as the Common Eastern Bumble Bee eating the Narrow-leaf Mountain-mint.
+
+## Buck Mountain (`njbuckmountain`)
+
+Problems: The text claims Buck Mountain is in New Jersey, but the provided Wikipedia source lists many locations for Buck Mountain and none of them are in New Jersey.
+
+Judge: The location of the place is not supported by the provided source text, which lists several Buck Mountains but none in New Jersey. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Buck Mountain is located in New Jersey, USA. It is home to species such as the Northern Cardinal, Tufted Titmouse, Baltimore Oriole, Groundhog, and Yellow ratsnake.
+
+Why: The area supports various interacting species, including the Yellow ratsnake which preys on the Northern Cardinal.
 

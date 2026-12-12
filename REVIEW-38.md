@@ -1,5 +1,11 @@
 # REVIEW-38.md
 
+## Turtle River State Park (`ndturtleriver`)
+
+**Story** (43 words): Turtle River State Park is a public recreation area occupying 775 acres on the Turtle River, two miles north of the community of Arvilla in Grand Forks County, North Dakota. Established in 1934, the state park saw development by the Civilian Conservation Corps.
+
+**Why it matters** (18 words): The park provides a public recreation area where activities include camping, cross-country skiing, fishing, hiking, and mountain biking.
+
 ## Chadron State Park (`nechadron`)
 
 **Story** (41 words): Chadron State Park is a public recreation area located in Nebraska, USA, in the northwestern portion of the state. Opened in 1921, it is Nebraska's oldest state park. The park includes a portion of the Pine Ridge escarpment and Chadron Creek.
@@ -83,10 +89,4 @@
 **Story** (33 words): Greenfield State Park is a public recreation area covering 400 acres in Greenfield, New Hampshire, USA. The park features ponds, bogs, and a forest that extends to the shore of undeveloped Otter Lake.
 
 **Why it matters** (19 words): The park provides a natural habitat supporting various species such as the Black-capped Chickadee, Mallard, and American red squirrel.
-
-## Hampton Beach State Park (`nhhamptonbeach`)
-
-**Story** (40 words): Hampton Beach State Park is a 50-acre state park in the community of Hampton Beach, New Hampshire, United States. It is located on the southeastern edge of New Hampshire on a peninsula where the Hampton River meets the Atlantic Ocean.
-
-**Why it matters** (25 words): The park features a large beach and provides a setting where species such as the Monarch butterfly eat plants like Groundsel tree and White Clover.
 

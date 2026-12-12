@@ -1,0 +1,21 @@
+{
+ "story": "The East Bay Bikepath is located in Rhode Island, USA. Species found within about 1.5 km of the location include the Song Sparrow, Northern Cardinal, White-tailed deer, and Raccoon.",
+ "matters": "It supports various species recorded in GBIF within about 1.5 km of the location, with feeding interactions documented in Global Biotic Interactions.",
+ "id": "rieastbaybikepath",
+ "name": "East Bay Bikepath",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2627,
+  "candidatesTokenCount": 82,
+  "totalTokenCount": 2709,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2627
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T18:24:24+00:00"
+}

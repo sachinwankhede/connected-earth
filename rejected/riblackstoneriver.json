@@ -1,0 +1,22 @@
+{
+ "story": "The Blackstone River in the United States flows through Massachusetts and Rhode Island. It is 48 mi long and drains into the Seeknok River at Pawtucket, Rhode Island. In pre-colonial and colonial times, the river used to be plentiful with salmon and lamprey.",
+ "matters": "The river drains into the Seeknok River at Pawtucket, Rhode Island. Together with the Woonasquatucket River to the south, it was designated an American Heritage River in 1998.",
+ "id": "riblackstoneriver",
+ "name": "Blackstone River",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3197,
+  "candidatesTokenCount": 115,
+  "totalTokenCount": 3312,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3197
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T18:23:05+00:00",
+ "rejected": "names not in the research text: Seeknok"
+}

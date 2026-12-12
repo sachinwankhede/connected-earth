@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Rancocas State Park covers 1,252 acres in Burlington County, New Jersey, United States. Established in 1965, it is located near the confluence of the South and North branches of the Rancocas Creek and an extensive freshwater tidal marsh.",
+ "matters": "The protected area is overseen and operated by the New Jersey Division of Parks and Forestry.",
+ "id": "njrancocas",
+ "name": "Rancocas State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2622,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2668,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2622
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T18:30:57+00:00"
+}

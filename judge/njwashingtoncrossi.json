@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Washington Crossing State Park covers 3,575 acres in New Jersey, USA. Its natural area consists of 140 acres of mixed hardwood forests and fields that offer locations for hiking, picnics, nature walks and cross-country skiing.",
+ "matters": "The park area, together with Washington Crossing Historic Park on the Pennsylvania side, comprise the Washington's Crossing National Historic Landmark.",
+ "id": "njwashingtoncrossi",
+ "name": "Washington Crossing State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2833,
+  "candidatesTokenCount": 38,
+  "totalTokenCount": 2871,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2833
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T18:32:19+00:00"
+}

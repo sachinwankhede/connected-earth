@@ -1,0 +1,21 @@
+{
+ "story": "Queens Forth Historic Site is located in Rhode Island, USA. Species found here include the Tufted Titmouse, Northern Cardinal, and Black-capped Chickadee.",
+ "matters": "The site provides habitat where species such as the Tufted Titmouse and Northern Cardinal interact with plants like Asian Bittersweet and Sassafras.",
+ "id": "riqueensforth",
+ "name": "Queens Forth Historic Site",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2310,
+  "candidatesTokenCount": 78,
+  "totalTokenCount": 2388,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2310
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T18:25:43+00:00"
+}

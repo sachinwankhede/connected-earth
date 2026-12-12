@@ -1,0 +1,21 @@
+{
+ "story": "John L. Curran Fishing Area is located in Rhode Island, USA. Species such as the Monarch butterfly, Song Sparrow, and American Robin are recorded near the location.",
+ "matters": "The area supports various species occurrences including the Monarch butterfly, which eats plants like Common Milkweed and White Clover.",
+ "id": "rijohnlcurranfishi",
+ "name": "John L. Curran Fishing Area",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2454,
+  "candidatesTokenCount": 65,
+  "totalTokenCount": 2519,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2454
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T18:25:12+00:00"
+}

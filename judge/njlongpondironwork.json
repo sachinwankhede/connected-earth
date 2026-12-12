@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Long Pond Ironworks State Park is located in the community of Hewitt, in West Milford, New Jersey, United States, covering an area of 145 acres. The park is known for its old stone walls, furnaces, and other remnants of a once industrious ironworking community that sits next to the swiftly flowing Wanaque River.",
+ "matters": "The ironworks were founded in 1766 by Peter Hasenclever and produced iron for the Continental Army, the American forces in the War of 1812, and the Union Army during the Civil War.",
+ "id": "njlongpondironwork",
+ "name": "Long Pond Ironworks State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3171,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3216,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3171
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T18:30:06+00:00"
+}

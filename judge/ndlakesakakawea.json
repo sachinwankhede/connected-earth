@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lake Sakakawea State Park is a public recreation area occupying 739 acres on the southern shore of Lake Sakakawea in Mercer County, North Dakota, United States. The park was originally developed by the U.S. Army Corps of Engineers as Garrison Lake State Park before being renamed in 1973.",
+ "matters": "The park offers hiking trails that include the western terminus of the North Country National Scenic Trail.",
+ "id": "ndlakesakakawea",
+ "name": "Lake Sakakawea State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3660,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3705,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3660
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T18:26:32+00:00"
+}

@@ -1,5 +1,35 @@
 # REVIEW-45.md
 
+## Mosquito Creek State Park (`ohmosquitocreek`)
+
+**Story** (24 words): Mosquito Creek State Park is located in Ohio, USA. It is home to many recorded species including the Canada goose, Mallard, and White-tailed deer.
+
+**Why it matters** (19 words): The park provides a habitat for various wildlife species such as the North American beaver and the Fox squirrel.
+
+## Rocky Fork State Park (`ohrockyfork`)
+
+**Story** (41 words): Rocky Fork State Park is a public recreation area located in Highland County, Ohio, United States. Its central feature is 2,080-acre Rocky Fork Lake and its 31 miles of shoreline. The lake was added to the state park system in 1950.
+
+**Why it matters** (25 words): Two significant archaeological sites dating from the Hopewellian period are located in the park, the Rocky Fork Park Group and the Rocky Fork Park Site.
+
+## Salt Fork State Park (`ohsaltfork`)
+
+**Story** (51 words): Salt Fork State Park is the largest state park in Ohio, USA, encompassing 17,229 acres of land and 2,952 acres of water. Located six miles north of Lore City in Guernsey County, the public recreation area features the Kennedy Stone House, which is listed on the National Register of Historic Places.
+
+**Why it matters** (28 words): The park is managed by the Ohio Department of Natural Resources Division of Parks and Watercraft. It provides a nature center, trails, fishing, and habitats for local wildlife.
+
+## Shawnee State Park (`ohshawnee`)
+
+**Story** (27 words): Shawnee State Park is a state park located in Ohio, USA. It is home to many species including the white-tailed deer, eastern gray squirrel, and American robin.
+
+**Why it matters** (23 words): The park provides habitat for numerous recorded species that interact within the ecosystem, such as white-tailed deer eating red maple and eastern hemlock.
+
+## Stonelick State Park (`ohstonelick`)
+
+**Story** (42 words): Stonelick State Park is located in Wayne Township, Clermont County, Ohio, United States. The state park covers 1,058 acres of land and 200 acres of water. The land for the park was acquired in 1948, and a dam was completed in 1950.
+
+**Why it matters** (24 words): The lake was dredged in the 1990s to restore the contamination levels of the lake to those that are safe for wildlife and swimming.
+
 ## Sycamore State Park (`ohsycamore`)
 
 **Story** (46 words): Sycamore State Park is a 2,384-acre protected woodlands and public recreation park located in Ohio, United States. Dedicated as a state park in November 1979, it holds a ceremonial mound built by the Adena Native Americans who resided in Ohio around 800 B.C. to 700 A.D.
@@ -59,34 +89,4 @@
 **Story** (52 words): Lake Eufaula State Park is a 2,853-acre Oklahoma state park located in McIntosh County, Oklahoma on Lake Eufaula. Created in 1965, the park was formerly known as Fountainhead State Park before changing its name in 2002. It features a swimming area with a beach, boat ramps, and the Deep Fork Nature Center.
 
 **Why it matters** (23 words): The park provides a home for various local wildlife species recorded within the area, such as the Northern Cardinal and the Tufted Titmouse.
-
-## Lake Murray State Resort Park (`oklakemurraystater`)
-
-**Story** (38 words): Lake Murray State Resort Park is located in Oklahoma, USA. It is home to various plants and animals such as the Virginian Juniper, Blackjack oak, Post Oak, Eastern Persimmon, White-tailed deer, Fox squirrel, North American beaver, and Raccoon.
-
-**Why it matters** (25 words): The area supports diverse species including the Carolina Chickadee, Northern Cardinal, Tufted Titmouse, American Crow, Turkey vulture, Striped skunk, Nine-banded armadillo, and Convergent lady beetle.
-
-## Lake Thunderbird State Park (`oklakethunderbird`)
-
-**Story** (35 words): Lake Thunderbird State Park is an Oklahoma state park located in Cleveland County, Oklahoma. It is a 1,874-acre park providing recreational access to Lake Thunderbird. The area offers a variety of water-based and land-based activities.
-
-**Why it matters** (20 words): The park falls within the bald eagle winter migration corridor, where bald eagles are present roughly from December through February.
-
-## Little Sahara State Park (`oklittlesahara`)
-
-**Story** (47 words): Little Sahara State Park is located in northwest Oklahoma, south of Waynoka. Also called Waynoka Dunes, it was founded in the early 1950s and offers over 1,600 acres of rideable sand dunes. The vast dunes formed over time from terrace deposits, which are remnants of prehistoric times.
-
-**Why it matters** (15 words): The dunes formed from terrace deposits when the Cimarron River flowed over the entire area.
-
-## McGee Creek State Park (`okmcgeecreek`)
-
-**Story** (34 words): McGee Creek State Park is a state park in southern Oklahoma on the south side of McGee Creek Reservoir. The park is approximately 2,600 acres and features bear and deer among the animals present.
-
-**Why it matters** (25 words): McGee Creek Natural Scenic Recreation Area is connected to McGee Creek State Park, and both are a part of the McGee Creek Wildlife Management Area.
-
-## Okmulgee/dripping State Park (`okokmulgeedripping`)
-
-**Story** (24 words): Okmulgee/dripping State Park is located in Oklahoma, USA. It is home to species such as the Fragrant sumac, Eastern Persimmon, White-tailed deer, and Raccoon.
-
-**Why it matters** (27 words): Species at Okmulgee/dripping State Park interact within local food webs, with records showing animals like the Carolina Chickadee eating Eastern Persimmon and the White-tailed deer eating Virginia-creeper.
 

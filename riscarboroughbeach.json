@@ -1,0 +1,21 @@
+{
+ "story": "Scarborough Beach is located in Rhode Island, United States. It is a place where species such as the Rugosa Rose, Song Sparrow, and Harp seal are found.",
+ "matters": "The location supports various animals and plants, including the Eastern cottontail, Groundhog, and White-tailed deer.",
+ "id": "riscarboroughbeach",
+ "name": "Scarborough Beach",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1869,
+  "candidatesTokenCount": 74,
+  "totalTokenCount": 1943,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1869
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T18:26:31+00:00"
+}

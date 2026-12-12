@@ -1,0 +1,22 @@
+{
+ "story": "Block Island is an island of the Outer Lands coastal archipelago in New England, located in the United States. About 40 percent of the island is set aside for conservation, and much of the northwestern tip is an undeveloped natural area.",
+ "matters": "The northwestern tip of the island serves as a resting stop for birds along the Atlantic flyway. The Nature Conservancy also includes Block Island on its list of The Last Great Places.",
+ "id": "riblockisland",
+ "name": "Block Island",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4222,
+  "candidatesTokenCount": 92,
+  "totalTokenCount": 4314,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4222
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T18:23:21+00:00",
+ "rejected": "names not in the research text: States, United"
+}

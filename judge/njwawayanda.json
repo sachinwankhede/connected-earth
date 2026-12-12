@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The information provided in the texts is accurately supported by the Wikipedia section of the source text and is written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Wawayanda State Park is a 34,350-acre state park located in northern New Jersey. It features 60 miles of hiking trails, including a 20 miles stretch of the Appalachian Trail, and includes Wawayanda Mountain and Wawayanda Lake.",
+ "matters": "The park is part of the Northeastern coastal forests ecoregion and is home to the red-shouldered hawk, the barred owl and the great blue heron.",
+ "id": "njwawayanda",
+ "name": "Wawayanda State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2145,
+  "candidatesTokenCount": 51,
+  "totalTokenCount": 2196,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2145
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T18:32:36+00:00"
+}

@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-897 accepted by the checks, 79 rejected. Nothing here is in a place file yet. Read one page at a time:
+917 accepted by the checks, 84 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to Frank Jackson State Park
 - [REVIEW-02.md](REVIEW-02.md): Gulf State Park to Crater of Diamonds State Park
@@ -38,28 +38,30 @@
 - [REVIEW-34.md](REVIEW-34.md): John W. Kyle State Park to Bannack State Park
 - [REVIEW-35.md](REVIEW-35.md): Cooney State Park to Rosebud Battlefield State Park
 - [REVIEW-36.md](REVIEW-36.md): Bushy Lake State Natural Area to Morrow Mountain State Park
-- [REVIEW-37.md](REVIEW-37.md): Mount Mitchell State Park to Turtle River State Park
-- [REVIEW-38.md](REVIEW-38.md): Chadron State Park to Hampton Beach State Park
-- [REVIEW-39.md](REVIEW-39.md): Jericho Mountain State Park to Buck Mountain
-- [REVIEW-40.md](REVIEW-40.md): Cheesequake State Park to Swartswood State Park
-- [REVIEW-41.md](REVIEW-41.md): Voorhees State Park to Percha Dam State Park
-- [REVIEW-42.md](REVIEW-42.md): Santa Rosa Lake State Park to Clarence Fahnestock Memorial State Park
-- [REVIEW-43.md](REVIEW-43.md): Gilgo State Park to Alum Creek State Park
-- [REVIEW-44.md](REVIEW-44.md): Burr Oak State Park to Stonelick State Park
-- [REVIEW-45.md](REVIEW-45.md): Sycamore State Park to Okmulgee/dripping State Park
-- [REVIEW-46.md](REVIEW-46.md): Osage Hills State Park to Codorus State Park
-- [REVIEW-47.md](REVIEW-47.md): Elk State Park to Missouri Tallgrass Prairie
-- [REVIEW-48.md](REVIEW-48.md): Urban St. Louis to Cumberland Island National Seashore
-- [REVIEW-49.md](REVIEW-49.md): Delaware Water Gap National Recreation Area to Lake Meredith National Recreation Area
-- [REVIEW-50.md](REVIEW-50.md): Lake Roosevelt National Recreation Area to Whiskeytown-Shasta-Trinity National Recreation Area
-- [REVIEW-51.md](REVIEW-51.md): Wupatki National Monument to Fernando de Noronha Archipelago
-- [REVIEW-52.md](REVIEW-52.md): Ogasawara Islands to Vatnajökull National Park
-- [REVIEW-53.md](REVIEW-53.md): Whale Sanctuary of El Vizcaíno to Sutjeska National Park
-- [REVIEW-54.md](REVIEW-54.md): Ulu Temburong National Park to Hlane Royal National Park
-- [REVIEW-55.md](REVIEW-55.md): Falkland Islands: Saunders Island and surrounding sea to Ahwar of Southern Iraq (Mesopotamian Marshes)
-- [REVIEW-56.md](REVIEW-56.md): The Burren to Sapo National Park
-- [REVIEW-57.md](REVIEW-57.md): Curonian Spit to Al Reem Biosphere Reserve
-- [REVIEW-58.md](REVIEW-58.md): Nyungwe Forest National Park to Tajik National Park (Mountains of the Pamirs)
-- [REVIEW-59.md](REVIEW-59.md): Nino Konis Santana National Park to Konza Prairie and the Flint Hills
-- [REVIEW-60.md](REVIEW-60.md): Cape Cod National Seashore to South Luangwa National Park
-- [REVIEW-rejected.md](REVIEW-rejected.md): 79 drafts the checks refused
+- [REVIEW-37.md](REVIEW-37.md): Mount Mitchell State Park to Pioneer State Library Park
+- [REVIEW-38.md](REVIEW-38.md): Turtle River State Park to Greenfield State Park
+- [REVIEW-39.md](REVIEW-39.md): Hampton Beach State Park to Allamuchy Mountain State Park
+- [REVIEW-40.md](REVIEW-40.md): Buck Mountain to Six Mile Run Reservoir Site
+- [REVIEW-41.md](REVIEW-41.md): Swartswood State Park to Leasburg Dam State Park
+- [REVIEW-42.md](REVIEW-42.md): Living Desert State Park to Washoe Lake State Park
+- [REVIEW-43.md](REVIEW-43.md): Whitewater Park At Rock to Montauk Point State Park
+- [REVIEW-44.md](REVIEW-44.md): Robert Moses State Park to Maumee Bay State Park
+- [REVIEW-45.md](REVIEW-45.md): Mosquito Creek State Park to Lake Eufaula State Park
+- [REVIEW-46.md](REVIEW-46.md): Lake Murray State Resort Park to Ozark Forest and Streams
+- [REVIEW-47.md](REVIEW-47.md): Bald Eagle State Park to Ohiopyle State Park
+- [REVIEW-48.md](REVIEW-48.md): Oil Creek State Park to John L. Curran Fishing Area
+- [REVIEW-49.md](REVIEW-49.md): Misquamicut State Beach to Chattahoochee River National Recreation Area
+- [REVIEW-50.md](REVIEW-50.md): Chickasaw National Recreation Area to George Washington Memorial Parkway
+- [REVIEW-51.md](REVIEW-51.md): Gulf Islands National Seashore to Santa Monica Mountains National Recreation Area
+- [REVIEW-52.md](REVIEW-52.md): Scotts Bluff National Monument to Lord Howe Island Group
+- [REVIEW-53.md](REVIEW-53.md): Lorentz National Park to Tasmanian Wilderness World Heritage Area
+- [REVIEW-54.md](REVIEW-54.md): Tikal National Park to Hohe Tauern National Park
+- [REVIEW-55.md](REVIEW-55.md): Hirkan National Park to Los Haitises National Park
+- [REVIEW-56.md](REVIEW-56.md): El Imposible National Park to Bijagós Archipelago Biosphere Reserve
+- [REVIEW-57.md](REVIEW-57.md): Iwokrama Forest to Issyk-Kul Biosphere Reserve
+- [REVIEW-58.md](REVIEW-58.md): Nam Et-Phou Louey National Protected Area to Deosai National Park
+- [REVIEW-59.md](REVIEW-59.md): Judean Desert and Wadi Qelt to Daallo Forest
+- [REVIEW-60.md](REVIEW-60.md): The Sudd (Ramsar wetland) to Connecticut River Estuary
+- [REVIEW-61.md](REVIEW-61.md): Rock Creek Park to Nuratau-Kyzylkum Biosphere Reserve
+- [REVIEW-62.md](REVIEW-62.md): Espiritu Santo Highland Forest to South Luangwa National Park
+- [REVIEW-rejected.md](REVIEW-rejected.md): 84 drafts the checks refused

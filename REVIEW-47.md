@@ -1,5 +1,35 @@
 # REVIEW-47.md
 
+## Bald Eagle State Park (`pabaldeagle`)
+
+**Story** (45 words): Bald Eagle State Park covers 5,900 acres in Pennsylvania, USA, and includes the 1,730-acre Foster Joseph Sayers Reservoir. The park sits where the Allegheny Plateau and the Ridge and Valley area meet. It provides homes for animals like white-tailed deer, wild turkeys, and song sparrows.
+
+**Why it matters** (33 words): The park preserves a mix of forest and field habitats that support local wildlife, including game species and various birds. It also protects the ecosystem surrounding the reservoir built along Bald Eagle Creek.
+
+## Beltzville State Park (`pabeltzville`)
+
+**Story** (40 words): Beltzville State Park is a Pennsylvania state park in Carbon County, Pennsylvania in the United States. Opened in 1972, the 3,002-acre park was developed around Beltzville Dam on Pohopoco Creek. It features Beltzville Lake and 15 miles of hiking trails.
+
+**Why it matters** (31 words): Beltzville Lake is a popular fishing destination where anglers can catch striped bass, trout, and other fish. The park also permits hunting for common game species like white-tailed deer and rabbits.
+
+## Blue Knob State Park (`pablueknob`)
+
+**Story** (44 words): Blue Knob State Park is a 6,128-acre Pennsylvania state park in Bedford County, Pennsylvania. It is named for Blue Knob, the second highest mountain in Pennsylvania. The park features hiking trails, wildlife, and the Mountain View Trail where scrub oak and striped maple grow.
+
+**Why it matters** (32 words): Hunting is permitted on about 5,000 acres of the park, and the park is next to Pennsylvania State Game Land 26. The most common game species are turkey, squirrels and white-tailed deer.
+
+## Bucktail State Park Natural Area (`pabucktail`)
+
+**Story** (45 words): Bucktail State Park Natural Area is a 16,433-acre Pennsylvania state park in Cameron and Clinton Counties in the United States. Officially designated in 1933, the park runs along Sinnemahoning Creek and the West Branch Susquehanna River and is primarily dedicated to wildlife viewing, especially elk.
+
+**Why it matters** (30 words): The river valley serves as a natural passageway for plants and animals, acting as an ideal gathering point because valleys tend to be warmer and wetter than the surrounding mountains.
+
+## Codorus State Park (`pacodorus`)
+
+**Story** (34 words): Codorus State Park covers 3,500 acres in southwestern York County, Pennsylvania. The park was created around Lake Marburg, an artificial lake covering 1,275 acres, and is named for Codorus Creek, which forms the lake.
+
+**Why it matters** (30 words): The park provides a home for wildlife such as white-tailed deer, eastern gray squirrels, and northern cardinals, and offers a public space for fishing, boating, and hiking along the lakeshore.
+
 ## Elk State Park (`paelk`)
 
 **Story** (36 words): Elk State Park is a Pennsylvania state park in Jones Township, Elk County and Sergeant Township, McKean County, covering 3,192 acres. Inside the park sits East Branch Clarion River Lake, a man-made lake covering 1,160 acres.
@@ -59,34 +89,4 @@
 **Story** (52 words): Ohiopyle State Park is a Pennsylvania state park situated on 20,500 acres between Chestnut Ridge and Laurel Hill in Fayette County, United States. The focal point is the more than 14 miles of the Youghiogheny River gorge that passes through the park. Opened to the public in 1965, it features several waterfalls.
 
 **Why it matters** (23 words): The park lies in the Appalachian mixed mesophytic forests ecoregion. It contains Ferncliff Peninsula, which is a 100-acre peninsula in the Youghiogheny River.
-
-## Oil Creek State Park (`paoilcreek`)
-
-**Story** (41 words): Oil Creek State Park is a Pennsylvania state park on 6,250 acres in Venango County, Pennsylvania in the United States. It follows Oil Creek between Titusville and Oil City, and contains cold water fishery creeks and a diverse second growth forest.
-
-**Why it matters** (35 words): The park is a wild area with a thriving wildlife population and crystal clean streams. It is adjacent to Drake Well Museum, the site of the first successful commercial oil well in the United States.
-
-## Prince Gallitzin State Park (`paprincegallitzin`)
-
-**Story** (41 words): Prince Gallitzin State Park is a 6,467-acre Pennsylvania state park located in Cambria County of West Central Pennsylvania in the United States. The park is home to Glendale Lake, a 1,635-acre man-made lake. Visitors can enjoy camping, hiking, swimming, and boating.
-
-**Why it matters** (29 words): The park provides a home for various wildlife and bird species, including white-tailed deer, wild turkeys, and red squirrels that live in habitats of beech, hemlock, and maple trees.
-
-## Pymatuning State Park (`papymatuning`)
-
-**Story** (41 words): Pymatuning State Park is a Pennsylvania state park covering 21,122 acres in Crawford County, Pennsylvania, in the United States. It contains the 17,088-acre Pymatuning Lake and is home to a wide variety of wildlife including bald eagles, white-tailed deer, and waterfowl.
-
-**Why it matters** (33 words): The park provides a protected gameland area where colonies of 20,000 Canada geese and many more ducks winter each year. It is also home to the University of Pittsburgh's Pymatuning Laboratory of Ecology.
-
-## Raccoon Creek State Park (`paraccooncreek`)
-
-**Story** (47 words): Raccoon Creek State Park is a 7,572-acre Pennsylvania state park on Raccoon Creek in Beaver County, Pennsylvania in the United States. Established in the 1930s, it is one of the largest state parks in Pennsylvania and includes large tracts of undeveloped land alongside a 314-acre Wildflower Reserve.
-
-**Why it matters** (32 words): The park lies within the Appalachian mixed mesophytic forests ecoregion. Its Wildflower Reserve contains one of the most diverse stands of wildflowers in western Pennsylvania, with over 700 species of plants identified.
-
-## Missouri Tallgrass Prairie (`prairie`)
-
-**Story** (25 words): Missouri Tallgrass Prairie is located in Missouri, USA, at coordinates 37.5, -94.6. This grassland supports species such as bluestem, bison, deer, and the greater prairie-chicken.
-
-**Why it matters** (25 words): The tallgrass prairie ecosystem is home to diverse species like milkweed, voles, and badgers. Very little of the original tallgrass prairie remains across North America.
 

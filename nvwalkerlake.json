@@ -1,0 +1,21 @@
+{
+ "story": "Walker Lake State Recreation Area was a recreation area of Nevada, United States, located on the south west shore of Walker Lake. The area was previously protected as a Nevada State Park featuring a boat launch and picnic tables. Currently, the Bureau of Land Management manages three campgrounds along the western shore as the Walker Lake Recreation Area.",
+ "matters": "It is situated within the Great Basin, and located north of the town of Hawthorne, on U.S. Route 95 in Nevada.",
+ "id": "nvwalkerlake",
+ "name": "Walker Lake State Recreation Area",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1923,
+  "candidatesTokenCount": 103,
+  "totalTokenCount": 2026,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1923
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T18:21:46+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Voorhees State Park is located in Lebanon Township in the U.S. state of New Jersey and covers 1,400 acres. It began in 1929 when a former governor donated his farm, and it later served as a Civilian Conservation Corps camp in the 1930s.",
+ "matters": "The state park offers views of Spruce Run Reservoir and Round Valley Reservoir and features the Paul Robinson Observatory, which provides public sky-watch programs.",
+ "id": "njvoorhees",
+ "name": "Voorhees State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2858,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2903,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2858
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T18:32:01+00:00"
+}

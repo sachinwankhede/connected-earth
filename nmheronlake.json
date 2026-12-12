@@ -1,0 +1,21 @@
+{
+ "story": "Heron Lake State Park is located on the southern shore of Heron Lake in New Mexico, USA. A hiking trail crosses the Rio Chama Gorge via a pedestrian suspension bridge and runs to the grounds of El Vado Lake State Park.",
+ "matters": "The park is located near a reservoir that is part of the San Juan–Chama Project, connecting the San Juan River in Colorado to the Rio Chama and the Rio Grande watershed.",
+ "id": "nmheronlake",
+ "name": "Heron Lake State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2127,
+  "candidatesTokenCount": 98,
+  "totalTokenCount": 2225,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2127
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T18:20:58+00:00"
+}

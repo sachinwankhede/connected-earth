@@ -1,0 +1,21 @@
+{
+ "story": "Ricketts Glen State Park covers 13,193 acres in Pennsylvania, USA, extending across Luzerne, Columbia, and Sullivan counties. It is a National Natural Landmark known for its old-growth forest and 24 named waterfalls along Kitchen Creek.",
+ "matters": "The park is home to a wide variety of plants and animals, and was named an Important Bird Area by the Pennsylvania Audubon Society and an Important Mammal Area.",
+ "id": "parickettsglenn",
+ "name": "Ricketts Glen State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4505,
+  "candidatesTokenCount": 95,
+  "totalTokenCount": 4600,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4505
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T18:22:02+00:00"
+}

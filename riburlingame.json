@@ -1,0 +1,21 @@
+{
+ "story": "Burlingame State Park is a public recreation area located in the town of Charlestown, Rhode Island. Covering 3,100 acres, it features Watchaug Pond and opened as a campground in 1934. Mammals observed at the park include deer, rabbits, muskrat, mink, foxes, otters, and weasels.",
+ "matters": "Up to 80 bird species nest in the park, and many more pass through during migration season. The campground's area abuts the Burlingame Management Area and Kimball Wildlife Sanctuary.",
+ "id": "riburlingame",
+ "name": "Burlingame State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2918,
+  "candidatesTokenCount": 122,
+  "totalTokenCount": 3040,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2918
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T18:23:53+00:00"
+}

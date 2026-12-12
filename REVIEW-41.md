@@ -1,5 +1,11 @@
 # REVIEW-41.md
 
+## Swartswood State Park (`njswartswood`)
+
+**Story** (42 words): Swartswood State Park is a protected area located in Sussex County, New Jersey, in the United States. Established in 1915, it is the first state park established by the state of New Jersey. Its main feature is Swartswood Lake, a glacial lake.
+
+**Why it matters** (35 words): The park and its bodies of water are located within the watershed of the Paulins Kill, a tributary of the Delaware River. Recent purchases have connected the park with the Trout Brook Wildlife Management Area.
+
 ## Voorhees State Park (`njvoorhees`)
 
 **Story** (43 words): Voorhees State Park is located in Lebanon Township in the U.S. state of New Jersey and covers 1,400 acres. It began in 1929 when a former governor donated his farm, and it later served as a Civilian Conservation Corps camp in the 1930s.
@@ -17,6 +23,12 @@
 **Story** (36 words): Wawayanda State Park is a 34,350-acre state park located in northern New Jersey. It features 60 miles of hiking trails, including a 20 miles stretch of the Appalachian Trail, and includes Wawayanda Mountain and Wawayanda Lake.
 
 **Why it matters** (25 words): The park is part of the Northeastern coastal forests ecoregion and is home to the red-shouldered hawk, the barred owl and the great blue heron.
+
+## Bluewater Lake State Park (`nmbluewaterlake`)
+
+**Story** (42 words): Bluewater Lake State Park is located in Prewitt, New Mexico, United States, in the Zuni Mountains. The state park encompasses approximately 3,000 acres, and the lake has a surface area of approximately 1,200 acres. It is popular for fishing and bird watching.
+
+**Why it matters** (29 words): The park is home or a migration stop for 68 different species of birds, and the lake is stocked with rainbow trout, cutthroat trout, tiger muskie and channel catfish.
 
 ## Bottomless Lakes State Park (`nmbottomlesslakes`)
 
@@ -66,27 +78,15 @@
 
 **Why it matters** (26 words): The 36,000-acre reservoir was created in 1916 across the Rio Grande and the dam serves as a way to ease flooding, control irrigation and provide electricity.
 
+## Heron Lake State Park (`nmheronlake`)
+
+**Story** (41 words): Heron Lake State Park is located on the southern shore of Heron Lake in New Mexico, USA. A hiking trail crosses the Rio Chama Gorge via a pedestrian suspension bridge and runs to the grounds of El Vado Lake State Park.
+
+**Why it matters** (31 words): The park is located near a reservoir that is part of the San Juan–Chama Project, connecting the San Juan River in Colorado to the Rio Chama and the Rio Grande watershed.
+
 ## Leasburg Dam State Park (`nmleasburgdam`)
 
 **Story** (51 words): Leasburg Dam State Park is a state park of New Mexico, United States, located on the Rio Grande north of Las Cruces. The dam was completed in 1908 to divert water into canals for nearby farms in the Mesilla Valley. It provides opportunities for camping, hiking, picnicking, swimming, and wildlife viewing.
 
 **Why it matters** (25 words): Early settlers used the area as a passage to El Camino Real and the Jornada del Muerto. Nearby is the historic Fort Selden State Monument.
-
-## Living Desert State Park (`nmlivingdesert`)
-
-**Story** (25 words): Living Desert State Park is located in New Mexico, USA. It is home to various species such as the vine-cactus, cowtongue cactus, and white-tailed deer.
-
-**Why it matters** (18 words): The park shelters diverse species including the turkey vulture and bobcat, forming a local ecosystem within New Mexico.
-
-## Navajo Lake State Park (`nmnavajolake`)
-
-**Story** (45 words): Navajo Lake State Park is located in northwestern New Mexico, USA, in San Juan County and Rio Arriba County. The park includes portions of a 15,600-acre reservoir that is over 25 miles long and was formed by the completion of the Navajo Dam in 1962.
-
-**Why it matters** (29 words): The park is part of the Colorado River Storage Project, which manages the upper reaches of the San Juan River and stores and releases water used locally for irrigation.
-
-## Percha Dam State Park (`nmperchadam`)
-
-**Story** (44 words): Percha Dam State Park is a state park of New Mexico, United States, encompassing 80 acres on the Rio Grande south of Truth or Consequences. The dam raises the elevation of the Rio Grande slightly to allow irrigation of the chile pepper crop downstream.
-
-**Why it matters** (19 words): The park is popular for fishing, rafting, kayaking, and bird watching, especially during the spring and autumn migration seasons.
 

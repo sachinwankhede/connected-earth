@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Parvin State Park is a state park located in the southwestern part of New Jersey, situated around Parvin Lake on the edge of the Pine Barrens. In 1796, Lemuel Parvin settled in the area and dammed the Muddy Run stream to create Parvin Lake. The park includes pine forests, hardwood forests, and swamps.",
+ "matters": "The park is in an area of transition between the Pine Barrens and hardwood forest, making its ecology unusually diverse. The endangered swamp pink grows in the park.",
+ "id": "njparvin",
+ "name": "Parvin State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3381,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3426,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3381
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T18:30:22+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Allamuchy Mountain State Park is located in Allamuchy Township and Byram Township in the Allamuchy Mountain region of New Jersey. The 2,440 acres of mixed oak and hardwood forests and maintained fields of this natural area display various stages of succession and are situated on the Musconetcong River.",
+ "matters": "The park is in the Northeastern coastal forests ecoregion. It contains parts of the Rutherfurd-Stuyvesant Estate and Waterloo Village, which has exhibits from a 400-year-old Lenape Native American village to the Morris Canal.",
+ "id": "njallamuchymountai",
+ "name": "Allamuchy Mountain State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2205,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2250,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2205
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T18:27:20+00:00"
+}

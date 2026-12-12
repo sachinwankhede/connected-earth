@@ -1,0 +1,21 @@
+{
+ "story": "Sayles Finishing is located in Rhode Island, USA. Species found in the park include the American Robin, Song Sparrow, Black-capped Chickadee, Canada goose, and Blue Jay.",
+ "matters": "The park supports various species such as the Black-capped Chickadee eating Asian Bittersweet, and the Canada goose eating White Clover.",
+ "id": "risaylesfinishing",
+ "name": "Sayles Finishing",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2244,
+  "candidatesTokenCount": 74,
+  "totalTokenCount": 2318,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2244
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T18:26:15+00:00"
+}

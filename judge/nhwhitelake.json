@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts are accurate, child-friendly, and fully supported by the source text.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "White Lake State Park is a public recreation area in Tamworth, New Hampshire, in the United States. It covers 902.7 acres and surrounds White Lake, which is a typical glacial lake. The park is open year-round.",
+ "matters": "The park's 72-acre stand of pitch pine trees was designated a National Natural Landmark in 1980. It is accessible by a walking trail that also passes a series of kettle bogs.",
+ "id": "nhwhitelake",
+ "name": "White Lake State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2703,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 2745,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2703
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T18:26:47+00:00"
+}

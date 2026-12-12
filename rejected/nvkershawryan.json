@@ -1,0 +1,22 @@
+{
+ "story": "Kershaw–Ryan State Park is a public recreation area covering 265 acres (107 ha) at the northern end of Rainbow Canyon in Nevada, USA. It sits two miles (3.2 km) south of the town of Caliente, in an area homesteaded in 1873. The Civilian Conservation Corps developed visitor amenities there in 1934, and it was officially established as one of Nevada's first four state parks the following year.",
+ "matters": "The park offers camping, picnicking, and a group-use area, and features hiking trails such as the Canyon Overlook Trail and Rattlesnake Loop. It connects to the history of the region through early settlers and the Meadow Valley Wash Ranch.",
+ "id": "nvkershawryan",
+ "name": "Kershaw–Ryan State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3759,
+  "candidatesTokenCount": 166,
+  "totalTokenCount": 3925,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3759
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T18:21:30+00:00",
+ "rejected": "story has 67 words (limit 60)"
+}

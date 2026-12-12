@@ -1,0 +1,21 @@
+{
+ "story": "Bluewater Lake State Park is located in Prewitt, New Mexico, United States, in the Zuni Mountains. The state park encompasses approximately 3,000 acres, and the lake has a surface area of approximately 1,200 acres. It is popular for fishing and bird watching.",
+ "matters": "The park is home or a migration stop for 68 different species of birds, and the lake is stocked with rainbow trout, cutthroat trout, tiger muskie and channel catfish.",
+ "id": "nmbluewaterlake",
+ "name": "Bluewater Lake State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2723,
+  "candidatesTokenCount": 110,
+  "totalTokenCount": 2833,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2723
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T18:20:42+00:00"
+}

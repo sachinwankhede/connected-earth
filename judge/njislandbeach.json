@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Island Beach State Park is a New Jersey state park located on the Barnegat Peninsula in Ocean County, United States. It is the largest reserve of undeveloped barrier island in New Jersey. The park features a primary dune, a narrow maritime forest, tidal marshes, creeks, ponds, and open water.",
+ "matters": "The park includes the Sedge Island Marine Conservation Zone, which is home to blue crabs, herons, and other marine birds. It also provides osprey nests and bird blinds for bird watching.",
+ "id": "njislandbeach",
+ "name": "Island Beach State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3830,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3875,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3830
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T18:29:15+00:00"
+}

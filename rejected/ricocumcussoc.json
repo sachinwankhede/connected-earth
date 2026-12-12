@@ -1,0 +1,22 @@
+{
+ "story": "Cocumcussoc is located in Rhode Island, USA. It is a park location.",
+ "matters": "It hosts species such as the Northern Cardinal, Song Sparrow, and Eastern gray squirrel.",
+ "id": "ricocumcussoc",
+ "name": "Cocumcussoc",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1986,
+  "candidatesTokenCount": 51,
+  "totalTokenCount": 2037,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1986
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T18:24:08+00:00",
+ "rejected": "story has 67 characters (the place check needs 120 to 620)"
+}

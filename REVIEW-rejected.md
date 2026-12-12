@@ -342,6 +342,12 @@ Story: Monadnock State Park in Jaffrey, New Hampshire, United States, is a 1,017
 
 Why: The park is surrounded by thousands of acres of protected highlands.
 
+## Umbagog National Wildlife Refuge (`nhumbagog`) - story has 77 words (limit 60)
+
+Story: Umbagog National Wildlife Refuge protects over 25,650 acres of wetland and forested upland habitat along Umbagog Lake in Coös County, New Hampshire, and Oxford County, Maine. Situated at the southern range of the boreal forests and the northern range of the deciduous forests, it is a transition zone providing homes to species of both habitat types. The diversity of exceptional habitats provides excellent breeding and foraging areas for migratory birds, endangered species, resident wildlife, and rare plants.
+
+Why: The refuge is situated at the southern range of the boreal forests and the northern range of the deciduous forests, providing a transition zone with homes to species of both habitat types. It also includes parts of the wetlands at Harper's Meadow designated as a Floating Island National Natural Landmark.
+
 ## Monmouth Battlefield State Park (`njmonmouthbattlefi`) - matters has 45 words (limit 40)
 
 Story: Monmouth Battlefield State Park is an 1,818-acre New Jersey state park located on the border of Manalapan and Freehold Township in Monmouth County, United States. It preserves the ground where the Battle of Monmouth was fought during the American Revolutionary War on June 28, 1778. The park features a rural eighteenth-century landscape with farmland, orchards, hedgerows, woods and wetlands.
@@ -359,6 +365,12 @@ Why: The park supports various species including the black bear and red fox.
 Story: Hyde Memorial State Park is a state park of New Mexico, United States, located 8 miles northeast of Santa Fe in the Sangre de Cristo Mountains. Summertime activities include hiking and camping, and the park is popular for tubing on the snow-covered hillsides in the winter.
 
 Why: The park was listed on the National Register of Historic Places in 2021.
+
+## Kershaw–Ryan State Park (`nvkershawryan`) - story has 67 words (limit 60)
+
+Story: Kershaw–Ryan State Park is a public recreation area covering 265 acres (107 ha) at the northern end of Rainbow Canyon in Nevada, USA. It sits two miles (3.2 km) south of the town of Caliente, in an area homesteaded in 1873. The Civilian Conservation Corps developed visitor amenities there in 1934, and it was officially established as one of Nevada's first four state parks the following year.
+
+Why: The park offers camping, picnicking, and a group-use area, and features hiking trails such as the Canyon Overlook Trail and Rattlesnake Loop. It connects to the history of the region through early settlers and the Meadow Valley Wash Ranch.
 
 ## Lake Tahoe–Nevada State Park (`nvlaketahoenevada`) - matters has 44 words (limit 40)
 
@@ -419,6 +431,24 @@ Why: The lake is a stop for migrating waterfowl and serves as a warm water fishe
 Story: Maurice K. Goddard State Park is a 2,856-acre Pennsylvania state park located in Mercer County, Pennsylvania. Opened in 1972, it features wildlife, waterways, and public recreational facilities. The park was built around Lake Wilhelm, a reservoir created by a dam completed in 1971.
 
 Why: The park provides a resource for people and wildlife, with Lake Wilhelm serving as a warm water fishery that is home to many species of fish and amphibians. Hunters may gain access to nearby state game lands by entering through the park.
+
+## Blackstone River (`riblackstoneriver`) - names not in the research text: Seeknok
+
+Story: The Blackstone River in the United States flows through Massachusetts and Rhode Island. It is 48 mi long and drains into the Seeknok River at Pawtucket, Rhode Island. In pre-colonial and colonial times, the river used to be plentiful with salmon and lamprey.
+
+Why: The river drains into the Seeknok River at Pawtucket, Rhode Island. Together with the Woonasquatucket River to the south, it was designated an American Heritage River in 1998.
+
+## Block Island (`riblockisland`) - names not in the research text: States, United
+
+Story: Block Island is an island of the Outer Lands coastal archipelago in New England, located in the United States. About 40 percent of the island is set aside for conservation, and much of the northwestern tip is an undeveloped natural area.
+
+Why: The northwestern tip of the island serves as a resting stop for birds along the Atlantic flyway. The Nature Conservancy also includes Block Island on its list of The Last Great Places.
+
+## Cocumcussoc (`ricocumcussoc`) - story has 67 characters (the place check needs 120 to 620)
+
+Story: Cocumcussoc is located in Rhode Island, USA. It is a park location.
+
+Why: It hosts species such as the Northern Cardinal, Song Sparrow, and Eastern gray squirrel.
 
 ## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`) - story has 70 words (limit 60)
 

@@ -1,0 +1,21 @@
+{
+ "story": "Sumner Lake State Park is located in De Baca County, New Mexico, United States, on the eastern plains near Fort Sumner. It features a large reservoir on the Pecos River created in 1939 by the Sumner Dam. One-seed juniper, honey mesquite, and spiny cholla dominate the landscape.",
+ "matters": "The park is home to the Sandia hairstreak, which is New Mexico's state butterfly. About 50 other species of butterflies have been identified in the park, and the reservoir is home to various fish species.",
+ "id": "nmsumnerlake",
+ "name": "Sumner Lake State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3380,
+  "candidatesTokenCount": 121,
+  "totalTokenCount": 3501,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3380
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T18:21:14+00:00"
+}

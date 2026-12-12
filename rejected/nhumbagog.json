@@ -1,0 +1,22 @@
+{
+ "story": "Umbagog National Wildlife Refuge protects over 25,650 acres of wetland and forested upland habitat along Umbagog Lake in Coös County, New Hampshire, and Oxford County, Maine. Situated at the southern range of the boreal forests and the northern range of the deciduous forests, it is a transition zone providing homes to species of both habitat types. The diversity of exceptional habitats provides excellent breeding and foraging areas for migratory birds, endangered species, resident wildlife, and rare plants.",
+ "matters": "The refuge is situated at the southern range of the boreal forests and the northern range of the deciduous forests, providing a transition zone with homes to species of both habitat types. It also includes parts of the wetlands at Harper's Meadow designated as a Floating Island National Natural Landmark.",
+ "id": "nhumbagog",
+ "name": "Umbagog National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3343,
+  "candidatesTokenCount": 169,
+  "totalTokenCount": 3512,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3343
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T18:20:26+00:00",
+ "rejected": "story has 77 words (limit 60)"
+}

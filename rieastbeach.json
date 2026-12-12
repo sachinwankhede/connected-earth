@@ -1,0 +1,21 @@
+{
+ "story": "East Beach State Beach is a recreation area located in Rhode Island, United States. It features coastal areas with species such as the Rugosa Rose and Virginian Juniper.",
+ "matters": "The park provides habitat and feeding interactions for species like the Common Eastern Bumble Bee and the Black-capped Chickadee.",
+ "id": "rieastbeach",
+ "name": "East Beach",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1931,
+  "candidatesTokenCount": 66,
+  "totalTokenCount": 1997,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1931
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T18:24:40+00:00"
+}
