@@ -28,7 +28,7 @@ jobs:
       - name: Build the status page and take the pictures
         run: |
           python3 build/status_page.py status-out
-          node tests/screens/status.mjs status-out screens-out
+          node tests/screens/status.mjs status-out/status screens-out
         env:
           CI: "1"
       - name: Keep them on the screens branch and comment
