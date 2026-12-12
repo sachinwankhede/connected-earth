@@ -1,8 +1,4 @@
 {
- "verdict": "ok",
- "problems": [],
- "reason": "The texts accurately reflect the information provided in the source text regarding the history, features, and cultural significance of the site in a manner appropriate for children.",
- "writer_model": "gemini-3.5-flash-lite",
  "story": "Keaīwa Heiau State Recreation Area is a forest located on Oʻahu, Hawaiʻi, featuring the ruins of a 16th-century stone temple. The recreation area includes camping facilities and a trail where native ohia lehua and koa trees may be viewed.",
  "matters": "The site contains abundant medicinal herbs that were used as an ancient herbal clinic by kahuna for healing medicine. Visitors still leave temple offerings here hoping to experience medicinal benefits.",
  "id": "hikeaiwaheiau",
@@ -21,5 +17,8 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-04T22:55:52+00:00"
+ "at": "2026-12-04T22:55:52+00:00",
+ "writer_model": "gemini-3.5-flash-lite",
+ "rejected": "spot check (Claude, 12 Dec): the Kind label (Forest) leaks into the story (\"is a forest\")",
+ "reason": "spot check (Claude, 12 Dec): the Kind label (Forest) leaks into the story (\"is a forest\")"
 }
