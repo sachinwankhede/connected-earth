@@ -358,6 +358,14 @@ class StoryBatchTests(unittest.TestCase):
         self.assertIn('2 judge-passed drafts were left out because the current checks refuse them', self.sb.body(chosen, flagged, c))
         self.assertEqual(len(self.sb.select(self.dr, self.da, 5)[0]), 3)   # without --research nothing changes
 
+    def test_the_research_branch_layout_is_read_as_the_drafts_step_reads_it(self):
+        # the workflow checks the research branch out as a folder whose texts are in research/<id>.md (jobs/ai_task.py reads that path); the batch step looked one folder up and left every draft out
+        self.draft('a', 'ok'); self.put(os.path.join(self.da, 'a.json'), {'id': 'a', 'name': 'a', 'kind': 'Forest'})
+        co = os.path.join(self.d, 'research-src'); os.makedirs(os.path.join(co, 'research')); open(os.path.join(co, 'research', 'a.md'), 'w').write('Park text. ' * 5)
+        with mock.patch.object(self.sb.gemini_stories, 'check', return_value=None):
+            chosen, flagged, c = self.sb.select(self.dr, self.da, 5, co)
+        self.assertEqual(([x['id'] for x in chosen], c['stale']), (['a'], 0))
+
     def test_a_pass_file_does_not_count_when_a_flag_file_also_exists(self):
         self.draft('a', 'ok'); self.put(os.path.join(self.dr, 'judge', 'rejected', 'a.json'), {'id': 'a', 'rejected': 'x'})
         self.assertEqual(self.sb.select(self.dr, self.da, 5)[0], [])
