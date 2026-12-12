@@ -62,6 +62,10 @@ assert any(x['what'] == 'Rows on a Wikipedia page of the wrong rank' and isinsta
 assert any(x['what'] == 'Node picture entries no place shows' and isinstance(x['count'], int) for x in P)   # orphan node entries are on the Fix first card (#1183)
 assert all(x['who'] in ('me', 'job', 'you') for x in P + M) and a['fixfirst']['stats'] and all(isinstance(x['value'], int) for x in a['fixfirst']['stats'])
 assert "$('fixlist')" in html and "$('misslist')" in html and "$('statlist')" in html and 'd.fixfirst.problems' in html and 'd.fixfirst.missing' in html
+# a pilot row that no place uses is not bad data (owner, 12 Dec): the "Rows no place uses" count leaves it out
+import species as _sp
+_unused = sum(1 for r in rows if r['no_node'] and (_sp.table(ROOT).get(r['id']) or {}).get('stage') != 'pilot')
+assert next(x['count'] for x in P if x['what'] == 'Rows no place uses') == _unused
 print('problems and missing ok')
 
 # the rules card shows the place-rule counts for every place (pilot included)
