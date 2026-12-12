@@ -28,7 +28,7 @@ def journey_ids(root='.'):
     """The journey ids: the files in data/journeys/ (build/journeydata.py)."""
     sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'build'))
     import journeydata as jd
-    return sorted(c.get('id') for c in jd.journeys(root))
+    return sorted(c.get('id') for c in jd.journeys(root, pilot=True))
 
 
 def check(root='.', ids=None):
