@@ -1,0 +1,21 @@
+{
+ "story": "Finn Rock Park is located in Oregon, USA. Species such as the North American beaver and mule deer have been recorded here.",
+ "matters": "Recorded species at this location include the Vosnesensky Bumble Bee, which eats Red Clover and Common Snowberry.",
+ "id": "orfinnrock",
+ "name": "Finn Rock Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2235,
+  "candidatesTokenCount": 63,
+  "totalTokenCount": 2298,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2235
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T15:08:23+00:00"
+}

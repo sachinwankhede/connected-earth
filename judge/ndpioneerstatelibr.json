@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The information provided in the texts is supported by the source data and is appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Pioneer State Library Park is located in North Dakota, USA. It is home to various species including the American Robin, House Sparrow, and Fox squirrel.",
+ "matters": "The park supports local wildlife interactions, such as the Black-capped Chickadee eating Common sunflower and the Hunt Bumble Bee eating Spear Thistle.",
+ "id": "ndpioneerstatelibr",
+ "name": "Pioneer State Library Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2663,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 2705,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2663
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T15:16:54+00:00"
+}

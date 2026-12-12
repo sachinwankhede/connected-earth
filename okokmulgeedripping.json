@@ -1,0 +1,21 @@
+{
+ "story": "Okmulgee/dripping State Park is located in Oklahoma, USA. It is home to species such as the Fragrant sumac, Eastern Persimmon, White-tailed deer, and Raccoon.",
+ "matters": "Species at Okmulgee/dripping State Park interact within local food webs, with records showing animals like the Carolina Chickadee eating Eastern Persimmon and the White-tailed deer eating Virginia-creeper.",
+ "id": "okokmulgeedripping",
+ "name": "Okmulgee/dripping State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2503,
+  "candidatesTokenCount": 94,
+  "totalTokenCount": 2597,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2503
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T15:06:17+00:00"
+}

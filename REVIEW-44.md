@@ -78,15 +78,15 @@
 
 **Why it matters** (28 words): The park sits adjacent to the Great Salt Plains National Wildlife Refuge, which is the only spot in the world where crystal enthusiasts can dig for hourglass selenite.
 
-## Ozark Forest and Streams (`ozarks`)
+## Hochatown State Park (`okhochatown`)
 
-**Story** (54 words): The Ozark National Scenic Riverways covers 80,000 acres in the Ozarks of southern Missouri in the U.S. Created by an Act of Congress in 1964 and formally dedicated in 1971, the park protects the Current and Jacks Fork rivers. It is home to many caves, resident feral horses, and abundant animal and plant species.
+**Story** (55 words): Hochatown State Park is located in far-southeastern Oklahoma, north of the city of Broken Bow. It was originally part of Beavers Bend State Park, became its own park in 1966, and was combined back into Beavers Bend State Park in 2017. The area is a popular destination for camping and boating on Broken Bow Lake.
 
-**Why it matters** (34 words): The park protects the Current and Jacks Fork rivers and contains the United States' largest concentration of first magnitude springs in dolomite rock. It provides a protected habitat for abundant animal and plant species.
+**Why it matters** (21 words): The park provides accommodations, recreation amenities, and facilities focused on meeting the needs of visitors wishing to enjoy Broken Bow Lake.
 
-## Missouri Tallgrass Prairie (`prairie`)
+## Hugo Lake State Park (`okhugolake`)
 
-**Story** (25 words): Missouri Tallgrass Prairie is located in Missouri, USA, at coordinates 37.5, -94.6. This grassland supports species such as bluestem, bison, deer, and the greater prairie-chicken.
+**Story** (27 words): Hugo Lake State Park is located in Oklahoma, USA, and currently covers 289 acres. The park offers cabins, hiking trails, and a 56-slip marina on Hugo Lake.
 
-**Why it matters** (25 words): The tallgrass prairie ecosystem is home to diverse species like milkweed, voles, and badgers. Very little of the original tallgrass prairie remains across North America.
+**Why it matters** (32 words): Areas at the lake administered by the Oklahoma Department of Wildlife Conservation and managed by the US Army Corps of Engineers are home to white tail deer, waterfowl, mink, fox, and beaver.
 

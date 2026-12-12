@@ -1,92 +1,92 @@
 # REVIEW-45.md
 
-## Urban St. Louis (`stlurban`)
+## Lake Eufaula State Park (`oklakeeufula`)
 
-**Story** (58 words): Urban St. Louis is located in Missouri, USA, with coordinates 38.63, -90.25. It is home to Forest Park, a public park in western St. Louis covering 1,326 acres that opened in 1876. The park features meadows, trees, ponds, lakes, and freshwater streams, and has restored prairie and wetlands areas that attract a greater variety of birds and wildlife.
+**Story** (52 words): Lake Eufaula State Park is a 2,853-acre Oklahoma state park located in McIntosh County, Oklahoma on Lake Eufaula. Created in 1965, the park was formerly known as Fountainhead State Park before changing its name in 2002. It features a swimming area with a beach, boat ramps, and the Deep Fork Nature Center.
 
-**Why it matters** (32 words): The park's restored natural habitats reduce flooding and attract an increased variety of birds and wildlife. These habitats provide homes for many species, including urban coyotes, peregrine falcons, Cooper's hawks, and raccoons.
+**Why it matters** (23 words): The park provides a home for various local wildlife species recorded within the area, such as the Northern Cardinal and the Tufted Titmouse.
 
-## Agate Fossil Beds National Monument (`usagatefossilbedsnationa`)
+## Lake Murray State Resort Park (`oklakemurraystater`)
 
-**Story** (35 words): Agate Fossil Beds National Monument is a U.S. National Monument near Harrison, Nebraska, featuring a valley of the Niobrara River. Authorized on June 5, 1965, and established on June 14, 1997, it preserves grass-covered plains.
+**Story** (38 words): Lake Murray State Resort Park is located in Oklahoma, USA. It is home to various plants and animals such as the Virginian Juniper, Blackjack oak, Post Oak, Eastern Persimmon, White-tailed deer, Fox squirrel, North American beaver, and Raccoon.
 
-**Why it matters** (20 words): The site is best known for a large number of well-preserved Miocene fossils found on Carnegie Hill and University Hill.
+**Why it matters** (25 words): The area supports diverse species including the Carolina Chickadee, Northern Cardinal, Tufted Titmouse, American Crow, Turkey vulture, Striped skunk, Nine-banded armadillo, and Convergent lady beetle.
 
-## Assateague Island National Seashore (`usassateagueislandnation`)
+## Lake Thunderbird State Park (`oklakethunderbird`)
 
-**Story** (48 words): Assateague Island National Seashore is located on the East Coast along the Atlantic Ocean in Maryland and Virginia. It encompasses a 37-mile-long barrier island and 41,346 acres of land and water. The island is shaped by stormy seas and gentle winds along the coast of the Delmarva Peninsula.
+**Story** (35 words): Lake Thunderbird State Park is an Oklahoma state park located in Cleveland County, Oklahoma. It is a 1,874-acre park providing recreational access to Lake Thunderbird. The area offers a variety of water-based and land-based activities.
 
-**Why it matters** (37 words): Assateague Island is the largest natural barrier island ecosystem in the Middle Atlantic states region that remains predominantly unaffected by human development. The park aims to preserve and protect unique coastal resources and the natural ecosystem conditions.
+**Why it matters** (20 words): The park falls within the bald eagle winter migration corridor, where bald eagles are present roughly from December through February.
 
-## Bandelier National Monument (`usbandeliernationalmonum`)
+## Little Sahara State Park (`oklittlesahara`)
 
-**Story** (34 words): Bandelier National Monument covers 33,677 acres in New Mexico, USA, near Los Alamos. The monument preserves the homes and territory of the Ancestral Puebloans and features deep canyons, mesas, and over 70% wilderness area.
+**Story** (47 words): Little Sahara State Park is located in northwest Oklahoma, south of Waynoka. Also called Waynoka Dunes, it was founded in the early 1950s and offers over 1,600 acres of rideable sand dunes. The vast dunes formed over time from terrace deposits, which are remnants of prehistoric times.
 
-**Why it matters** (22 words): The monument protects a diverse and scenic landscape with a wide range of life zones and wildlife habitats, including the Jemez Mountains.
+**Why it matters** (15 words): The dunes formed from terrace deposits when the Cimarron River flowed over the entire area.
 
-## Bighorn Canyon National Recreation Area (`usbighorncanyonnationalr`)
+## McGee Creek State Park (`okmcgeecreek`)
 
-**Story** (42 words): Bighorn Canyon National Recreation Area spans 120,296.22 acres, straddling the border between Wyoming and Montana. Established on October 15, 1966, the area features Bighorn Lake, which extends 71 miles through Wyoming and Montana, with 55 miles lying within the national recreation area.
+**Story** (34 words): McGee Creek State Park is a state park in southern Oklahoma on the south side of McGee Creek Reservoir. The park is approximately 2,600 acres and features bear and deer among the animals present.
 
-**Why it matters** (31 words): Nearly one-quarter of the Pryor Mountains Wild Horse Range lies within the Bighorn Canyon National Recreation Area. About one third of the park unit is located on the Crow Indian Reservation.
+**Why it matters** (25 words): McGee Creek Natural Scenic Recreation Area is connected to McGee Creek State Park, and both are a part of the McGee Creek Wildlife Management Area.
 
-## Canaveral National Seashore (`uscanaveralnationalseash`)
+## Okmulgee/dripping State Park (`okokmulgeedripping`)
 
-**Story** (41 words): Canaveral National Seashore is located on a barrier island between New Smyrna Beach and Titusville, Florida, in Volusia and Brevard Counties. Created on January 3, 1975, the park occupies 57,662 acres and features 24 miles of beaches, dunes, and mangrove wetlands.
+**Story** (24 words): Okmulgee/dripping State Park is located in Oklahoma, USA. It is home to species such as the Fragrant sumac, Eastern Persimmon, White-tailed deer, and Raccoon.
 
-**Why it matters** (29 words): The park is home to more than 1,000 plant species and 310 bird species. It also represents the longest expanse of undeveloped land along the East Coast of Florida.
+**Why it matters** (27 words): Species at Okmulgee/dripping State Park interact within local food webs, with records showing animals like the Carolina Chickadee eating Eastern Persimmon and the White-tailed deer eating Virginia-creeper.
 
-## Cape Hatteras National Seashore (`uscapehatterasnationalse`)
+## Osage Hills State Park (`okosagehills`)
 
-**Story** (42 words): Cape Hatteras National Seashore is the first national seashore, stretching over 70 miles of barrier islands from Bodie Island to Ocracoke Island in North Carolina. Congress authorized the park on August 17, 1937, and it was officially established on January 12, 1953.
+**Story** (47 words): Osage Hills State Park is a 1,100-acre Oklahoma state park located in eastern Osage County, near the cities of Pawhuska and Bartlesville. Built beginning in 1935, it is one of the seven original parks constructed for the State of Oklahoma by members of the Civilian Conservation Corps.
 
-**Why it matters** (28 words): The islands provide a variety of habitats and serve as a valuable wintering area for migrating waterfowl. The beaches also provide nesting grounds for shorebirds and sea turtles.
+**Why it matters** (16 words): Wildlife is abundant in the park and includes whitetail deer, wild turkey, bobcat, raccoon, and more.
 
-## Cape Lookout National Seashore (`uscapelookoutnationalsea`)
+## Quartz Mountain State Resort Park (`okquartzmountainst`)
 
-**Story** (37 words): Cape Lookout National Seashore preserves a 56-mile long section of the Southern Outer Banks of North Carolina, United States. Three undeveloped barrier islands make up the seashore, which includes Shackleford's wild horses and the Cape Lookout Lighthouse.
+**Story** (27 words): Quartz Mountain State Resort Park is located in Oklahoma, USA. It is home to wildlife and plants such as the white-tailed deer, raccoon, and Texas live oak.
 
-**Why it matters** (28 words): The seashore was designated the Carolinian-South Atlantic Biosphere Reserve on June 16, 1986. It is authorized as a national seashore and named a North Carolina Natural Heritage Area.
+**Why it matters** (17 words): The park provides a habitat for various recorded species including the mourning dove and the northern cardinal.
 
-## Cedar Breaks National Monument (`uscedarbreaksnationalmon`)
+## Robbers Cave State Park (`okrobberscavestate`)
 
-**Story** (48 words): Cedar Breaks National Monument is a natural amphitheater located in Utah, USA, near Cedar City. Established in 1933, the monument stretches across 3 miles with a depth of over 2,000 feet. It features high-altitude forests, subalpine meadows, and bristlecone pines that can be more than 1600 years old.
+**Story** (49 words): Robbers Cave State Park is a state park located in the scenic, hilly woodlands of the Sans Bois Mountains of southeast Oklahoma. The park and adjoining wildlife management area covers more than 8,000 acres and includes three lakes. It is historically notable as a former hideout for infamous outlaws.
 
-**Why it matters** (32 words): The monument area forms the headwaters of Mammoth Creek, a tributary of the Sevier River. It covers the west side of the Markagunt Plateau, sharing geological connections with nearby Zion National Park.
+**Why it matters** (35 words): The park encompasses three lakes created by dams built on Fourche Maline Creek, a tributary of Poteau River. It offers visitors acres of discovery and enjoyment including trout fishing in season, boating, and hiking trails.
 
-## Chattahoochee River National Recreation Area (`uschattahoocheerivernati`)
+## Western Hills Guest Ranch/sequoya Sp State Resort (`okwesternhillsgues`)
 
-**Story** (47 words): Chattahoochee River National Recreation Area preserves a series of sites between Atlanta and Lake Sidney Lanier along the Chattahoochee River in Georgia, U.S. Established on August 15, 1978, by President Jimmy Carter, the 48-mile stretch of the river affords public recreation opportunities and access to historic sites.
+**Story** (27 words): Western Hills Guest Ranch/sequoya Sp State Resort is located in Oklahoma, USA. This place is home to animals such as the white-tailed deer, raccoon, and Virginia opossum.
 
-**Why it matters** (26 words): The Chattahoochee River is one of Georgia's premier trout streams and was designated as the Chattahoochee River Water Trail to increase access to water-based outdoor recreation.
+**Why it matters** (17 words): It shelters various recorded species including the Carolina chickadee and red-bellied woodpecker, contributing to local biotic interactions.
 
-## Chickasaw National Recreation Area (`uschickasawnationalrecre`)
+## Wister State Park (`okwister`)
 
-**Story** (40 words): Chickasaw National Recreation Area is located in south-central Oklahoma in the foothills of the Arbuckle Mountains near Sulphur in Murray County. It covers 9,888.83 acres, with water covering 2,409 acres. The park preserves partially forested hills, springs, streams, and lakes.
+**Story** (23 words): Wister State Park is located in Oklahoma, USA. It is home to species such as the Canada goose, Northern Cardinal, and Eastern cottontail.
 
-**Why it matters** (22 words): The park preserves natural fresh and mineral springs that were originally protected to prevent developers from turning them into a private resort.
+**Why it matters** (17 words): The area supports various recorded species occurrences within its location, including the Eastern cottontail and Virginia buttonweed.
 
-## Chiricahua National Monument (`uschiricahuanationalmonu`)
+## Finn Rock Park (`orfinnrock`)
 
-**Story** (44 words): Chiricahua National Park is located in the Chiricahua Mountains of southeastern Arizona. Originally established as Chiricahua National Monument on April 18, 1924, it preserves extensive hoodoos, balancing rocks, and the Faraway Ranch. Just over 85% of the park is protected as the Chiricahua Wilderness.
+**Story** (22 words): Finn Rock Park is located in Oregon, USA. Species such as the North American beaver and mule deer have been recorded here.
 
-**Why it matters** (36 words): The park preserves the remains of an immense volcanic eruption that shook the region about 27 million years ago. It protects towering rock spires and balanced rocks while featuring ecosystems of meadows, forests, and rock formations.
+**Why it matters** (17 words): Recorded species at this location include the Vosnesensky Bumble Bee, which eats Red Clover and Common Snowberry.
 
-## Colorado National Monument (`uscoloradonationalmonume`)
+## Gearheart Ocean State Park (`orgearheartocean`)
 
-**Story** (31 words): Colorado National Monument is a National Park Service unit near Grand Junction, Colorado, covering 20,500 acres. Sheer-walled canyons cut deep into sandstone and granite-gneiss-schist rock formations in this high desert area.
+**Story** (24 words): Gearheart Ocean State Park is located in Oregon, USA. Species found within the park include the Sitka spruce, Lodgepole Pine, Mallard, and Harbour porpoise.
 
-**Why it matters** (24 words): The park sits on a large area of high desert in Western Colorado and hosts a wide range of wildlife, including desert bighorn sheep.
+**Why it matters** (21 words): The park provides a habitat for various recorded species, including plants and animals such as the Douglas squirrel and Red deer.
 
-## Craters of the Moon National Monument (`uscratersofthemoonnation`)
+## Rodakowski Park (`orrodakowski`)
 
-**Story** (41 words): Craters of the Moon National Monument and Preserve is located in central Idaho in the USA. It features three major lava fields and about 400 square miles of sagebrush steppe grasslands. The area includes volcanic cones, lava tubes, and basaltic lava.
+**Story** (22 words): Rodakowski Park is located in Oregon, USA. It is home to species such as the mule deer, gray fox, and Pacific blackberry.
 
-**Why it matters** (32 words): The monument is part of the Snake River Plain volcanic province and the Lava Beds of Idaho. It belongs to a landscape where older lava fields support drought-resistant plants such as sagebrush.
+**Why it matters** (15 words): It supports recorded species occurrences and interactions within about 1.5 km of the park location.
 
-## Cumberland Island National Seashore (`uscumberlandislandnation`)
+## State Park & Rec Dept 1 (`orstateparkrecdept`)
 
-**Story** (36 words): Cumberland Island National Seashore preserves most of Cumberland Island in Camden County, Georgia, the largest of Georgia's Golden Isles. The seashore features beaches and dunes, marshes, and freshwater lakes. It includes the 9,886-acre Cumberland Island Wilderness.
+**Story** (42 words): State Park & Rec Dept 1 is located in Oregon, USA. It is home to species such as White Clover, Curled Dock, Dove's-foot Crane's-bill, Groundsel, Spear Thistle, Fork-tooth ookow, Song Sparrow, Black-capped Chickadee, American Robin, Northern Flicker, California scrub-jay, and Seven-spot Ladybird.
 
-**Why it matters** (29 words): The park contains at least 23 distinct ecological communities, making it the largest and most biodiverse of Georgia's barrier islands with a dense diversity of coastal flora and fauna.
+**Why it matters** (26 words): It shelters various recorded species including the American Robin, which eats White Clover, and the Seven-spot Ladybird, which eats White Clover, Curled Dock, and Spear Thistle.
 

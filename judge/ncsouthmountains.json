@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "South Mountains State Park covers 20,949 acres in North Carolina, United States, near Connellys Springs. It includes part of the South Mountains, which are the highest peaks in the foothills of the Blue Ridge Mountains.",
+ "matters": "The steep, rugged mountains encompass 100,000 acres in Burke, Cleveland and Rutherford counties. Water winding through the park to the Catawba River cuts deep into the terrain.",
+ "id": "ncsouthmountains",
+ "name": "South Mountains State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2088,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2133,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2088
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T15:14:15+00:00"
+}

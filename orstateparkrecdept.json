@@ -1,0 +1,21 @@
+{
+ "story": "State Park & Rec Dept 1 is located in Oregon, USA. It is home to species such as White Clover, Curled Dock, Dove's-foot Crane's-bill, Groundsel, Spear Thistle, Fork-tooth ookow, Song Sparrow, Black-capped Chickadee, American Robin, Northern Flicker, California scrub-jay, and Seven-spot Ladybird.",
+ "matters": "It shelters various recorded species including the American Robin, which eats White Clover, and the Seven-spot Ladybird, which eats White Clover, Curled Dock, and Spear Thistle.",
+ "id": "orstateparkrecdept",
+ "name": "State Park & Rec Dept 1",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1650,
+  "candidatesTokenCount": 126,
+  "totalTokenCount": 1776,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1650
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T15:09:57+00:00"
+}

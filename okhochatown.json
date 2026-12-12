@@ -1,0 +1,21 @@
+{
+ "story": "Hochatown State Park is located in far-southeastern Oklahoma, north of the city of Broken Bow. It was originally part of Beavers Bend State Park, became its own park in 1966, and was combined back into Beavers Bend State Park in 2017. The area is a popular destination for camping and boating on Broken Bow Lake.",
+ "matters": "The park provides accommodations, recreation amenities, and facilities focused on meeting the needs of visitors wishing to enjoy Broken Bow Lake.",
+ "id": "okhochatown",
+ "name": "Hochatown State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2839,
+  "candidatesTokenCount": 116,
+  "totalTokenCount": 2955,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2839
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T15:02:53+00:00"
+}

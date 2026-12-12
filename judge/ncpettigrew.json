@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate to the source material and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Pettigrew State Park is a North Carolina State Park in Tyrrell and Washington counties, United States. Covering 5,951 acres around Lake Phelps and the Scuppernong River, it surrounds one of the oldest lakes in the eastern United States and features an abundance of wildlife.",
+ "matters": "Lake Phelps is a primary wintering location for several types of waterfowl, including Canada geese and Tundra swans. The park also shelters woodland creatures commonly found along the east coast of the United States.",
+ "id": "ncpettigrew",
+ "name": "Pettigrew State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3602,
+  "candidatesTokenCount": 41,
+  "totalTokenCount": 3643,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3602
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T15:13:43+00:00"
+}

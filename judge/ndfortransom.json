@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Fort Ransom State Park is a public recreation area located in North Dakota, USA, within the Sheyenne River Valley. The state park preserves two homesteader farms called the Bjone House and the Andrew Sunne farm.",
+ "matters": "The park features a visitors center that interprets the lives of the area's nineteenth-century sodbusters and the Mound Builders who lived here from 5000 to 8000 years ago.",
+ "id": "ndfortransom",
+ "name": "Fort Ransom State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1881,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 1918,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1881
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T15:15:34+00:00"
+}

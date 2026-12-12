@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "President Theodore Roosevelt signed the deed to the original fort's land over to the state as Fort Abraham Lincoln State Park in 1907."
+ ],
+ "reason": "The source text states the fort was abandoned in 1891 and disassembled by 1892, meaning the 'original fort' did not exist in 1907 when the land was transferred.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Fort Abraham Lincoln State Park is a North Dakota state park located 7 miles south of Mandan, United States. The park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House.",
+ "matters": "President Theodore Roosevelt signed the deed to the original fort's land over to the state as Fort Abraham Lincoln State Park in 1907.",
+ "id": "ndfortabrahamlinco",
+ "name": "Fort Abraham Lincoln State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4156,
+  "candidatesTokenCount": 104,
+  "totalTokenCount": 4260,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4156
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T15:15:18+00:00",
+ "rejected": "President Theodore Roosevelt signed the deed to the original fort's land over to the state as Fort Abraham Lincoln State Park in 1907."
+}

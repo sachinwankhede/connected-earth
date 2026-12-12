@@ -1,0 +1,21 @@
+{
+ "story": "Codorus State Park covers 3,500 acres in southwestern York County, Pennsylvania. The park was created around Lake Marburg, an artificial lake covering 1,275 acres, and is named for Codorus Creek, which forms the lake.",
+ "matters": "The park provides a home for wildlife such as white-tailed deer, eastern gray squirrels, and northern cardinals, and offers a public space for fishing, boating, and hiking along the lakeshore.",
+ "id": "pacodorus",
+ "name": "Codorus State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4226,
+  "candidatesTokenCount": 102,
+  "totalTokenCount": 4328,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4226
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T15:11:48+00:00"
+}

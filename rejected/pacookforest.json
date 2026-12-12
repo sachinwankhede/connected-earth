@@ -1,0 +1,22 @@
+{
+ "story": "Cook Forest State Park is a Pennsylvania state park located in northwestern Pennsylvania in the United States. It is known for America's finest virgin white pine and hemlock timber stands, including the Forest Cathedral where many ancient trees began growing after a drought and fire in 1644.",
+ "matters": "The park is in the Allegheny Highlands forests ecoregion and preserves the most important tract of virgin timberland to be found in Pennsylvania, containing more white pine over 150 feet in its Forest Cathedral than any other site in the northeastern United States.",
+ "id": "pacookforest",
+ "name": "Cook Forest State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3778,
+  "candidatesTokenCount": 119,
+  "totalTokenCount": 3897,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3778
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T15:12:04+00:00",
+ "rejected": "matters has 43 words (limit 40)"
+}

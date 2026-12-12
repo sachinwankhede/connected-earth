@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-454 passed, 84 flagged. Read only these; the judge flags or passes and never edits.
+477 passed, 86 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -401,6 +401,16 @@ Judge: The date provided in the STORY text contradicts the date explicitly menti
 Story: Fort Yargo State Park is an 1,816-acre U.S. state park located in Winder, Georgia, situated between Athens and Atlanta. The park features a 260-acre lake with a public beach and a log fort built in 1793.
 
 Why: The park hosts Camp Will-A-Way, an accessible camp designed for individuals with developmental disabilities, in partnership with Camp Twin Lakes.
+
+## Jekyll Island State Park (`gajekyllisland`)
+
+Problems: spot check (Claude, 12 Dec): run-together species names copied from the source (whitetaileddee, liveoak, northerncardin, carolinachicka, greenanole)
+
+Judge: spot check (Claude, 12 Dec): run-together species names copied from the source (whitetaileddee, liveoak, northerncardin, carolinachicka, greenanole) (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Jekyll Island State Park is located in Georgia, USA, featuring lakes and wetlands. It is home to many recorded species including the bobcat, raccoon, whitetaileddee, and liveoak.
+
+Why: It supports a diverse community of animals and plants like the northerncardin, carolinachicka, and greenanole within the Georgia ecosystem.
 
 ## Providence Canyon Outdoor Recreation Area (`gaprovidencecanyon`)
 
@@ -841,4 +851,14 @@ Judge: The acreage provided in the text contradicts the specific measurement giv
 Story: Missouri Headwaters State Park is located in Montana, USA, at the site of the official start of the Missouri River. Occupying 535 acres, the state park includes the Three Forks of the Missouri National Historic Landmark where the Lewis and Clark Expedition camped in 1805.
 
 Why: The site is significant as the location where the Lewis and Clark Expedition encamped and named the streams after the President and cabinet members, sparking long-standing geographical debate.
+
+## Fort Abraham Lincoln State Park (`ndfortabrahamlinco`)
+
+Problems: President Theodore Roosevelt signed the deed to the original fort's land over to the state as Fort Abraham Lincoln State Park in 1907.
+
+Judge: The source text states the fort was abandoned in 1891 and disassembled by 1892, meaning the 'original fort' did not exist in 1907 when the land was transferred. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Fort Abraham Lincoln State Park is a North Dakota state park located 7 miles south of Mandan, United States. The park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House.
+
+Why: President Theodore Roosevelt signed the deed to the original fort's land over to the state as Fort Abraham Lincoln State Park in 1907.
 

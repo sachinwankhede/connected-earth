@@ -390,6 +390,18 @@ Story: Buck Creek State Park is a public recreation area in Clark County, Ohio, 
 
 Why: The park provides a natural prairie environment and protects bogs and fens that are home to rare and unusual plant species, including round-leaved sundew. It is also home to the spotted turtle, which is endangered in Ohio, and many migrating waterfowl species.
 
+## North Santiam River State Park (`ornorthsantiamrive`) - story has 57 characters (the place check needs 120 to 620)
+
+Story: North Santiam River State Park is located in Oregon, USA.
+
+Why: The park is home to species such as the North American beaver and Douglas Fir.
+
+## Cook Forest State Park (`pacookforest`) - matters has 43 words (limit 40)
+
+Story: Cook Forest State Park is a Pennsylvania state park located in northwestern Pennsylvania in the United States. It is known for America's finest virgin white pine and hemlock timber stands, including the Forest Cathedral where many ancient trees began growing after a drought and fire in 1644.
+
+Why: The park is in the Allegheny Highlands forests ecoregion and preserves the most important tract of virgin timberland to be found in Pennsylvania, containing more white pine over 150 feet in its Forest Cathedral than any other site in the northeastern United States.
+
 ## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`) - story has 70 words (limit 60)
 
 Story: Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in southernmost Haida Gwaii, 130 kilometres off the mainland of British Columbia, Canada. It protects an archipelago of 138 islands, with close to 90% of the land being forested. The area ranges from deep fjords to rugged mountains and is cooperatively managed by the Council of the Haida Nation and the Government of Canada.

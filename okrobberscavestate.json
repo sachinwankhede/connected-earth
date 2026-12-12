@@ -1,0 +1,21 @@
+{
+ "story": "Robbers Cave State Park is a state park located in the scenic, hilly woodlands of the Sans Bois Mountains of southeast Oklahoma. The park and adjoining wildlife management area covers more than 8,000 acres and includes three lakes. It is historically notable as a former hideout for infamous outlaws.",
+ "matters": "The park encompasses three lakes created by dams built on Fourche Maline Creek, a tributary of Poteau River. It offers visitors acres of discovery and enjoyment including trout fishing in season, boating, and hiking trails.",
+ "id": "okrobberscavestate",
+ "name": "Robbers Cave State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2990,
+  "candidatesTokenCount": 121,
+  "totalTokenCount": 3111,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2990
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T15:07:35+00:00"
+}

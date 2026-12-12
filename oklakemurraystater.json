@@ -1,0 +1,21 @@
+{
+ "story": "Lake Murray State Resort Park is located in Oklahoma, USA. It is home to various plants and animals such as the Virginian Juniper, Blackjack oak, Post Oak, Eastern Persimmon, White-tailed deer, Fox squirrel, North American beaver, and Raccoon.",
+ "matters": "The area supports diverse species including the Carolina Chickadee, Northern Cardinal, Tufted Titmouse, American Crow, Turkey vulture, Striped skunk, Nine-banded armadillo, and Convergent lady beetle.",
+ "id": "oklakemurraystater",
+ "name": "Lake Murray State Resort Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2436,
+  "candidatesTokenCount": 112,
+  "totalTokenCount": 2548,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2436
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T15:04:12+00:00"
+}

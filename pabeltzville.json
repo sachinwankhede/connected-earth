@@ -1,0 +1,21 @@
+{
+ "story": "Beltzville State Park is a Pennsylvania state park in Carbon County, Pennsylvania in the United States. Opened in 1972, the 3,002-acre park was developed around Beltzville Dam on Pohopoco Creek. It features Beltzville Lake and 15 miles of hiking trails.",
+ "matters": "Beltzville Lake is a popular fishing destination where anglers can catch striped bass, trout, and other fish. The park also permits hunting for common game species like white-tailed deer and rabbits.",
+ "id": "pabeltzville",
+ "name": "Beltzville State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2595,
+  "candidatesTokenCount": 121,
+  "totalTokenCount": 2716,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2595
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T15:11:00+00:00"
+}

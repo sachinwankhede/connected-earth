@@ -1,0 +1,21 @@
+{
+ "story": "Blue Knob State Park is a 6,128-acre Pennsylvania state park in Bedford County, Pennsylvania. It is named for Blue Knob, the second highest mountain in Pennsylvania. The park features hiking trails, wildlife, and the Mountain View Trail where scrub oak and striped maple grow.",
+ "matters": "Hunting is permitted on about 5,000 acres of the park, and the park is next to Pennsylvania State Game Land 26. The most common game species are turkey, squirrels and white-tailed deer.",
+ "id": "pablueknob",
+ "name": "Blue Knob State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3802,
+  "candidatesTokenCount": 113,
+  "totalTokenCount": 3915,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3802
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T15:11:16+00:00"
+}

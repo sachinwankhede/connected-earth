@@ -1,0 +1,21 @@
+{
+ "story": "Lake Thunderbird State Park is an Oklahoma state park located in Cleveland County, Oklahoma. It is a 1,874-acre park providing recreational access to Lake Thunderbird. The area offers a variety of water-based and land-based activities.",
+ "matters": "The park falls within the bald eagle winter migration corridor, where bald eagles are present roughly from December through February.",
+ "id": "oklakethunderbird",
+ "name": "Lake Thunderbird State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3268,
+  "candidatesTokenCount": 88,
+  "totalTokenCount": 3356,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3268
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T15:04:28+00:00"
+}

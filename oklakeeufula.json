@@ -1,0 +1,21 @@
+{
+ "story": "Lake Eufaula State Park is a 2,853-acre Oklahoma state park located in McIntosh County, Oklahoma on Lake Eufaula. Created in 1965, the park was formerly known as Fountainhead State Park before changing its name in 2002. It features a swimming area with a beach, boat ramps, and the Deep Fork Nature Center.",
+ "matters": "The park provides a home for various local wildlife species recorded within the area, such as the Northern Cardinal and the Tufted Titmouse.",
+ "id": "oklakeeufula",
+ "name": "Lake Eufaula State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3269,
+  "candidatesTokenCount": 122,
+  "totalTokenCount": 3391,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3269
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T15:03:56+00:00"
+}

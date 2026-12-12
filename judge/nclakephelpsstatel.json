@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the location and species data provided in the source file and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lake Phelps State Lake is located in North Carolina, USA. Animals recorded near the park location include the black bear and the timber rattlesnake.",
+ "matters": "The park provides a habitat for various species recorded within about 4.0 km of the park location.",
+ "id": "nclakephelpsstatel",
+ "name": "Lake Phelps State Lake",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1446,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 1494,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1446
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T15:12:21+00:00"
+}

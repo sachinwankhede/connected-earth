@@ -1,0 +1,21 @@
+{
+ "story": "Little Sahara State Park is located in northwest Oklahoma, south of Waynoka. Also called Waynoka Dunes, it was founded in the early 1950s and offers over 1,600 acres of rideable sand dunes. The vast dunes formed over time from terrace deposits, which are remnants of prehistoric times.",
+ "matters": "The dunes formed from terrace deposits when the Cimarron River flowed over the entire area.",
+ "id": "oklittlesahara",
+ "name": "Little Sahara State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2173,
+  "candidatesTokenCount": 102,
+  "totalTokenCount": 2275,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2173
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T15:04:44+00:00"
+}

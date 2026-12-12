@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Medoc Mountain State Park is a 3,893-acre North Carolina state park in Halifax County. It includes the 325-foot peak Medoc Mountain, which is the core of what was once a mighty range of mountains formed by volcanic action about 350 million years ago.",
+ "matters": "The park sits near the fall line where the hard rocks of the foothills give way to the softer rocks of the coastal plain, and its high ridge and creek slopes are the only local areas not extensively cultivated.",
+ "id": "ncmedocmountain",
+ "name": "Medoc Mountain State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2293,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2338,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2293
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T15:13:10+00:00"
+}

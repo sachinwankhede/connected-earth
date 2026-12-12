@@ -1,0 +1,21 @@
+{
+ "story": "Bald Eagle State Park covers 5,900 acres in Pennsylvania, USA, and includes the 1,730-acre Foster Joseph Sayers Reservoir. The park sits where the Allegheny Plateau and the Ridge and Valley area meet. It provides homes for animals like white-tailed deer, wild turkeys, and song sparrows.",
+ "matters": "The park preserves a mix of forest and field habitats that support local wildlife, including game species and various birds. It also protects the ecosystem surrounding the reservoir built along Bald Eagle Creek.",
+ "id": "pabaldeagle",
+ "name": "Bald Eagle State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4076,
+  "candidatesTokenCount": 120,
+  "totalTokenCount": 4196,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4076
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T15:10:13+00:00"
+}

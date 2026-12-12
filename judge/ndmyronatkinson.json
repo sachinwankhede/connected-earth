@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the location and species data provided in the source text, and the language is appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Myron Atkinson Park is located in North Dakota, USA. It is home to living species such as the House Sparrow, Black-capped Chickadee, and Fox squirrel.",
+ "matters": "The park shelters various wildlife species and plants, including the Common sunflower and Ashly goldenrod.",
+ "id": "ndmyronatkinson",
+ "name": "Myron Atkinson Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2598,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 2646,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2598
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T15:16:39+00:00"
+}

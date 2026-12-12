@@ -1,0 +1,22 @@
+{
+ "story": "North Santiam River State Park is located in Oregon, USA.",
+ "matters": "The park is home to species such as the North American beaver and Douglas Fir.",
+ "id": "ornorthsantiamrive",
+ "name": "North Santiam River State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1679,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1724,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1679
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T15:08:54+00:00",
+ "rejected": "story has 57 characters (the place check needs 120 to 620)"
+}

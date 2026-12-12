@@ -1,0 +1,21 @@
+{
+ "story": "Elk State Park is a Pennsylvania state park in Jones Township, Elk County and Sergeant Township, McKean County, covering 3,192 acres. Inside the park sits East Branch Clarion River Lake, a man-made lake covering 1,160 acres.",
+ "matters": "The park provides woods open to hunting, and hunters use it to gain access to nearby State Game Lands and Elk State Forest.",
+ "id": "paelk",
+ "name": "Elk State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2523,
+  "candidatesTokenCount": 91,
+  "totalTokenCount": 2614,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2523
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T15:12:20+00:00"
+}
