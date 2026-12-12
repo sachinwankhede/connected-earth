@@ -8,5 +8,6 @@
  "about": "Trifolium depauperatum is a species of clover known by the common names cowbag clover, poverty clover, and balloon sack clover.",
  "sid": "trifolium-depauperatum",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }
