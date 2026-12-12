@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Miller State Park is the oldest state-run park in New Hampshire, USA. Established in 1891, the 533-acre park is centered on Pack Monadnock, a 2,290-foot mountain.",
+ "matters": "The mountain is home to the Pack Monadnock Raptor Observatory, which draws regional birdwatchers who observe the autumn hawk migration.",
+ "id": "nhmiller",
+ "name": "Miller State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3280,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3325,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3280
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T16:55:00+00:00"
+}

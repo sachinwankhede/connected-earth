@@ -24,6 +24,12 @@
 
 **Why it matters** (30 words): The park provides recreation on a peninsula situated between the Big Sac and Little Sac arms of Stockton Lake. The lake itself was formed when the Sac River was dammed.
 
+## Swan Lake National Wildlife Refuge (`moswanlake`)
+
+**Story** (30 words): Swan Lake National Wildlife Refuge is a 10,795-acre National Wildlife Refuge established in 1937 in Chariton County, Missouri. It is located near the confluence of the Grand and Missouri Rivers.
+
+**Why it matters** (30 words): The primary purpose of the refuge is to provide nesting, resting, and feeding areas for waterfowl, primarily ducks, and it is still considered a primary wintering area for Canada geese.
+
 ## Table Rock State Park (`motablerock`)
 
 **Story** (32 words): Table Rock State Park is located in Missouri, USA. In the U.S. state of Missouri, state parks are administered by the Division of State Parks ofلاع the Missouri Department of Natural Resources.
@@ -83,10 +89,4 @@
 **Story** (34 words): Hugh White State Park is a public recreation area located off Mississippi Highway 8, five miles east of Grenada in Mississippi, USA. It is named after Hugh L. White, a former governor of Mississippi.
 
 **Why it matters** (11 words): The park features boating, waterskiing, and fishing on 64,000-acre Grenada Lake.
-
-## John W. Kyle State Park (`msjohnwkyle`)
-
-**Story** (29 words): John W. Kyle State Park is a public recreation area in Mississippi, USA. It is located on Sardis Reservoir, east of Sardis, and is named after John W. Kyle.
-
-**Why it matters** (25 words): The park features boating and fishing on 98,000-acre Sardis Reservoir, alongside 200 campsites, 20 cabins, a visitors center, a picnic area, and a golf course.
 

@@ -1,0 +1,21 @@
+{
+ "story": "Medicine Rocks State Park is located in Montana, in the United States, and covers 330 acres. It features sandstone pillars similar to hoodoos, which are 60 to 80 feet high and contain holes, tunnels, and Native American rock art.",
+ "matters": "The site contains numerous medicinal plants and fossil seashells, and features sandstone formations carved by wind, dirt, sand, and rain over millennia.",
+ "id": "mtmedicinerocks",
+ "name": "Medicine Rocks State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3465,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 3562,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3465
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T16:45:10+00:00"
+}

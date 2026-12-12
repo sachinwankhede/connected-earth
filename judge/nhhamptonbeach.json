@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text regarding the park's location and the documented feeding interactions for the Monarch butterfly.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Hampton Beach State Park is a 50-acre state park in the community of Hampton Beach, New Hampshire, United States. It is located on the southeastern edge of New Hampshire on a peninsula where the Hampton River meets the Atlantic Ocean.",
+ "matters": "The park features a large beach and provides a setting where species such as the Monarch butterfly eat plants like Groundsel tree and White Clover.",
+ "id": "nhhamptonbeach",
+ "name": "Hampton Beach State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2405,
+  "candidatesTokenCount": 52,
+  "totalTokenCount": 2457,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2405
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T16:54:12+00:00"
+}

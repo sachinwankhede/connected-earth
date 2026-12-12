@@ -1,5 +1,35 @@
 # REVIEW-42.md
 
+## Santa Rosa Lake State Park (`nmsantarosalake`)
+
+**Story** (32 words): Santa Rosa Lake State Park opened in 1981 in Guadalupe County, New Mexico. It features the large 3,800-acre Santa Rosa Reservoir. Juniper and pinyon are the dominant trees species in the park.
+
+**Why it matters** (21 words): The park features the large Santa Rosa Reservoir that is home to various fish species including largemouth bass, catfish and walleye.
+
+## Sugarite Canyon State Park (`nmsugaritecanyon`)
+
+**Story** (60 words): Sugarite Canyon State Park is a state park of New Mexico, United States, covering 3,600 acres at the border of the Rocky Mountains and the Great Plains. Established in 1985, it features a historic early-20th century coal-mining camp, steep-sided mesas, and two artificial lakes. Wildlife species living in the park include mule deer, black bear, mountain lion, turkeys, and elk.
+
+**Why it matters** (35 words): Adjoining Sugarite Canyon State Park on the north in Colorado are two State Wildlife Areas, Lake Dorothey and James M. John, which provide protected habitats for wildlife and offer opportunities for hunting and butterfly counts.
+
+## Villanueva State Park (`nmvillanueva`)
+
+**Story** (51 words): Villanueva State Park is a state park of New Mexico, United States, located on the banks of the Pecos River. Established in 1967, the park features red and yellow sandstone cliffs, cottonwood trees, and other native plants. The park sits in the shift from The Rocky Mountains and The Great Plains.
+
+**Why it matters** (27 words): The park offers hiking trails with historical markers and camping and picnicking sites. Visitors on the lookout trails of Villanueva State Park can view the Pecos River.
+
+## Big Bend of the Colorado State Recreation Area (`nvbigbendofthecolo`)
+
+**Story** (58 words): Big Bend of the Colorado State Recreation Area is a 2,100-acre public recreation area located in Laughlin, an unincorporated township in Clark County, Nevada. Established in 1991, the park sits on the west bank of the Colorado River and features two miles of shoreline and riparian areas, with the majority of its land consisting of canyons and washes.
+
+**Why it matters** (25 words): The public recreation area provides habitat along the Lower Colorado River Valley, supporting two miles of shoreline and riparian areas alongside its canyons and washes.
+
+## Cathedral Gorge State Park (`nvcathedralgorge`)
+
+**Story** (33 words): Cathedral Gorge State Park is located in Lincoln County, Nevada, covering almost 1,800 acres. It features a dramatic landscape of eroded soft bentonite clay and narrow slot canyons formed from an ancient lakebed.
+
+**Why it matters** (26 words): The site includes diverse soil types away from the clay that allow various plant associations to grow, holding fragile sand dunes firm with wildflowers and grasses.
+
 ## Cave Lake State Park (`nvcavelake`)
 
 **Story** (33 words): Cave Lake State Park is a public recreation area occupying more than 4,000 acres in White Pine County, Nevada. It features a 32-acre reservoir created by the Cave Creek Dam constructed in 1932.
@@ -59,34 +89,4 @@
 **Story** (44 words): Clarence Fahnestock Memorial State Park is a state park located in Putnam and Dutchess counties, New York. Created in 1929 through a donation by Dr. Ernest Fahnestock, the park covers 15,638 acres. It features hiking trails, a beach on Canopus Lake, and fishing ponds.
 
 **Why it matters** (25 words): The park's forests form part of the Northeastern coastal forests ecoregion. During the winter season, part of the area functions as the Fahnestock Winter Park.
-
-## Gilgo State Park (`nygilgo`)
-
-**Story** (35 words): Gilgo State Park is a 1,223-acre undeveloped state park located on Jones Beach Island, a barrier island off the southern shore of Long Island, New York. It features waterfront access, tranquility, shore scenery, and surfing.
-
-**Why it matters** (20 words): The park serves as a wildlife reserve, aiming to preserve habitat for the piping plover and the sea beach amaranth.
-
-## Goosepond Mountain State Park (`nygoosepondmountai`)
-
-**Story** (44 words): Goosepond Mountain State Park is an undeveloped state park covering 1,706-acre in Orange County, New York, within the Town of Chester. It is administered by the Palisades Interstate Park Commission and is available for passive recreation such as hiking, horseback riding, and bird watching.
-
-**Why it matters** (34 words): Part of the area is a wetland used as a bird sanctuary. A small section is accessible to casual hikers via a boardwalk, and there are additional extensive trails for hikers and horseback riders.
-
-## Green Lakes State Park (`nygreenlakes`)
-
-**Story** (52 words): Green Lakes State Park is a New York State Park located east of Syracuse in the town of Manlius. The park is centered on two small meromictic lakes, Green Lake and Round Lake, which have an unusual blue-green color. It preserves the largest stand of old growth forest in Central New York.
-
-**Why it matters** (24 words): The park preserves the largest stand of old growth forest in Central New York and includes an old-growth area within a National Natural Landmark.
-
-## Harriman State Park (`nyharriman`)
-
-**Story** (49 words): Harriman State Park is a 48,556-acre state park in the U.S. state of New York, located in Rockland and Orange counties 30 miles north of New York City. It is the state's second largest state park and features 31 lakes, multiple streams, a public camping area, and great vistas.
-
-**Why it matters** (21 words): The park lies within the Northeastern coastal forests ecoregion and its over 200 miles of trails are a haven for hikers.
-
-## Heckscher State Park (`nyheckscher`)
-
-**Story** (37 words): Heckscher State Park is a state park on the shore of the Great South Bay at East Islip in New York, USA. The park covers 1,600 acres and is known as the Home of the White-tailed Deer.
-
-**Why it matters** (31 words): About 280 bird species can be observed in the park. Additionally, the Long Island Greenbelt Trail starts its 31-mile route in Heckscher State Park and ends in Sunken Meadow State Park.
 

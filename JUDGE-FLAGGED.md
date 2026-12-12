@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-477 passed, 86 flagged. Read only these; the judge flags or passes and never edits.
+499 passed, 89 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -432,6 +432,16 @@ Story: Standing Boy Creek State Park is located in Georgia, USA, and features la
 
 Why: The park provides a habitat for multiple recorded species, contributing to the local ecosystem and biodiversity in Georgia.
 
+## Watson Mill Bridge State Park (`gawatsonmillbridge`)
+
+Problems: spot check (Claude, 12 Dec): the Kind label (Forest) leaks into the story ("is a forest")
+
+Judge: spot check (Claude, 12 Dec): the Kind label (Forest) leaks into the story ("is a forest") (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Watson Mill Bridge State Park is a forest park located in Georgia, USA, near Comer and Carlton on the South Fork of the Broad River. It covers 1,018 acres and features the longest original-site covered bridge in Georgia, built in 1885.
+
+Why: The park includes a scenic nature trail and a hiking and riding trail that winds through thick forests and along the river edge.
+
 ## Kaena Point State Park (`hikaenapoint`)
 
 Problems: Kaena Point State Park is a forest
@@ -441,6 +451,16 @@ Judge: The source text identifies the location as a park, but it is a coastal ar
 Story: Kaena Point State Park is a forest located in Hawaii, USA. It is home to plants such as yellowilima and bayhops.
 
 Why: It supports a variety of species including birds and insects found within the region.
+
+## Keaīwa Heiau State Recreation Area (`hikeaiwaheiau`)
+
+Problems: spot check (Claude, 12 Dec): the Kind label (Forest) leaks into the story ("is a forest")
+
+Judge: spot check (Claude, 12 Dec): the Kind label (Forest) leaks into the story ("is a forest") (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Keaīwa Heiau State Recreation Area is a forest located on Oʻahu, Hawaiʻi, featuring the ruins of a 16th-century stone temple. The recreation area includes camping facilities and a trail where native ohia lehua and koa trees may be viewed.
+
+Why: The site contains abundant medicinal herbs that were used as an ancient herbal clinic by kahuna for healing medicine. Visitors still leave temple offerings here hoping to experience medicinal benefits.
 
 ## Lydgate State Park (`hilydgate`)
 
@@ -861,4 +881,14 @@ Judge: The source text states the fort was abandoned in 1891 and disassembled by
 Story: Fort Abraham Lincoln State Park is a North Dakota state park located 7 miles south of Mandan, United States. The park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House.
 
 Why: President Theodore Roosevelt signed the deed to the original fort's land over to the state as Fort Abraham Lincoln State Park in 1907.
+
+## Manchester-Portsmouth RR Bed (`nhmanchesterportsm`)
+
+Problems: The text states the Common Eastern Bumble Bee is eating the Narrow-leaf Mountain-mint, but the source indicates the bee eats the plant.
+
+Judge: The phrasing 'eating the Narrow-leaf Mountain-mint' implies the bee consumes the plant itself, whereas the source records the bee feeding on the plant (nectar/pollen), which is a misleading description for a children's atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Manchester-Portsmouth RR Bed is located in New Hampshire, USA. It is a place where species like the Cardinalflower, Common Milkweed, and Black-capped Chickadee are found.
+
+Why: It matters because it hosts recorded species interactions, such as the Common Eastern Bumble Bee eating the Narrow-leaf Mountain-mint.
 

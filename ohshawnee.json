@@ -1,0 +1,21 @@
+{
+ "story": "Shawnee State Park is a state park located in Ohio, USA. It is home to many species including the white-tailed deer, eastern gray squirrel, and American robin.",
+ "matters": "The park provides habitat for numerous recorded species that interact within the ecosystem, such as white-tailed deer eating red maple and eastern hemlock.",
+ "id": "ohshawnee",
+ "name": "Shawnee State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2529,
+  "candidatesTokenCount": 73,
+  "totalTokenCount": 2602,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2529
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T16:46:45+00:00"
+}

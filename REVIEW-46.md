@@ -1,5 +1,59 @@
 # REVIEW-46.md
 
+## Osage Hills State Park (`okosagehills`)
+
+**Story** (47 words): Osage Hills State Park is a 1,100-acre Oklahoma state park located in eastern Osage County, near the cities of Pawhuska and Bartlesville. Built beginning in 1935, it is one of the seven original parks constructed for the State of Oklahoma by members of the Civilian Conservation Corps.
+
+**Why it matters** (16 words): Wildlife is abundant in the park and includes whitetail deer, wild turkey, bobcat, raccoon, and more.
+
+## Quartz Mountain State Resort Park (`okquartzmountainst`)
+
+**Story** (27 words): Quartz Mountain State Resort Park is located in Oklahoma, USA. It is home to wildlife and plants such as the white-tailed deer, raccoon, and Texas live oak.
+
+**Why it matters** (17 words): The park provides a habitat for various recorded species including the mourning dove and the northern cardinal.
+
+## Robbers Cave State Park (`okrobberscavestate`)
+
+**Story** (49 words): Robbers Cave State Park is a state park located in the scenic, hilly woodlands of the Sans Bois Mountains of southeast Oklahoma. The park and adjoining wildlife management area covers more than 8,000 acres and includes three lakes. It is historically notable as a former hideout for infamous outlaws.
+
+**Why it matters** (35 words): The park encompasses three lakes created by dams built on Fourche Maline Creek, a tributary of Poteau River. It offers visitors acres of discovery and enjoyment including trout fishing in season, boating, and hiking trails.
+
+## Western Hills Guest Ranch/sequoya Sp State Resort (`okwesternhillsgues`)
+
+**Story** (27 words): Western Hills Guest Ranch/sequoya Sp State Resort is located in Oklahoma, USA. This place is home to animals such as the white-tailed deer, raccoon, and Virginia opossum.
+
+**Why it matters** (17 words): It shelters various recorded species including the Carolina chickadee and red-bellied woodpecker, contributing to local biotic interactions.
+
+## Wister State Park (`okwister`)
+
+**Story** (23 words): Wister State Park is located in Oklahoma, USA. It is home to species such as the Canada goose, Northern Cardinal, and Eastern cottontail.
+
+**Why it matters** (17 words): The area supports various recorded species occurrences within its location, including the Eastern cottontail and Virginia buttonweed.
+
+## Finn Rock Park (`orfinnrock`)
+
+**Story** (22 words): Finn Rock Park is located in Oregon, USA. Species such as the North American beaver and mule deer have been recorded here.
+
+**Why it matters** (17 words): Recorded species at this location include the Vosnesensky Bumble Bee, which eats Red Clover and Common Snowberry.
+
+## Gearheart Ocean State Park (`orgearheartocean`)
+
+**Story** (24 words): Gearheart Ocean State Park is located in Oregon, USA. Species found within the park include the Sitka spruce, Lodgepole Pine, Mallard, and Harbour porpoise.
+
+**Why it matters** (21 words): The park provides a habitat for various recorded species, including plants and animals such as the Douglas squirrel and Red deer.
+
+## Rodakowski Park (`orrodakowski`)
+
+**Story** (22 words): Rodakowski Park is located in Oregon, USA. It is home to species such as the mule deer, gray fox, and Pacific blackberry.
+
+**Why it matters** (15 words): It supports recorded species occurrences and interactions within about 1.5 km of the park location.
+
+## State Park & Rec Dept 1 (`orstateparkrecdept`)
+
+**Story** (42 words): State Park & Rec Dept 1 is located in Oregon, USA. It is home to species such as White Clover, Curled Dock, Dove's-foot Crane's-bill, Groundsel, Spear Thistle, Fork-tooth ookow, Song Sparrow, Black-capped Chickadee, American Robin, Northern Flicker, California scrub-jay, and Seven-spot Ladybird.
+
+**Why it matters** (26 words): It shelters various recorded species including the American Robin, which eats White Clover, and the Seven-spot Ladybird, which eats White Clover, Curled Dock, and Spear Thistle.
+
 ## Ozark Forest and Streams (`ozarks`)
 
 **Story** (54 words): The Ozark National Scenic Riverways covers 80,000 acres in the Ozarks of southern Missouri in the U.S. Created by an Act of Congress in 1964 and formally dedicated in 1971, the park protects the Current and Jacks Fork rivers. It is home to many caves, resident feral horses, and abundant animal and plant species.
@@ -35,58 +89,4 @@
 **Story** (34 words): Codorus State Park covers 3,500 acres in southwestern York County, Pennsylvania. The park was created around Lake Marburg, an artificial lake covering 1,275 acres, and is named for Codorus Creek, which forms the lake.
 
 **Why it matters** (30 words): The park provides a home for wildlife such as white-tailed deer, eastern gray squirrels, and northern cardinals, and offers a public space for fishing, boating, and hiking along the lakeshore.
-
-## Elk State Park (`paelk`)
-
-**Story** (36 words): Elk State Park is a Pennsylvania state park in Jones Township, Elk County and Sergeant Township, McKean County, covering 3,192 acres. Inside the park sits East Branch Clarion River Lake, a man-made lake covering 1,160 acres.
-
-**Why it matters** (23 words): The park provides woods open to hunting, and hunters use it to gain access to nearby State Game Lands and Elk State Forest.
-
-## Missouri Tallgrass Prairie (`prairie`)
-
-**Story** (25 words): Missouri Tallgrass Prairie is located in Missouri, USA, at coordinates 37.5, -94.6. This grassland supports species such as bluestem, bison, deer, and the greater prairie-chicken.
-
-**Why it matters** (25 words): The tallgrass prairie ecosystem is home to diverse species like milkweed, voles, and badgers. Very little of the original tallgrass prairie remains across North America.
-
-## Urban St. Louis (`stlurban`)
-
-**Story** (58 words): Urban St. Louis is located in Missouri, USA, with coordinates 38.63, -90.25. It is home to Forest Park, a public park in western St. Louis covering 1,326 acres that opened in 1876. The park features meadows, trees, ponds, lakes, and freshwater streams, and has restored prairie and wetlands areas that attract a greater variety of birds and wildlife.
-
-**Why it matters** (32 words): The park's restored natural habitats reduce flooding and attract an increased variety of birds and wildlife. These habitats provide homes for many species, including urban coyotes, peregrine falcons, Cooper's hawks, and raccoons.
-
-## Agate Fossil Beds National Monument (`usagatefossilbedsnationa`)
-
-**Story** (35 words): Agate Fossil Beds National Monument is a U.S. National Monument near Harrison, Nebraska, featuring a valley of the Niobrara River. Authorized on June 5, 1965, and established on June 14, 1997, it preserves grass-covered plains.
-
-**Why it matters** (20 words): The site is best known for a large number of well-preserved Miocene fossils found on Carnegie Hill and University Hill.
-
-## Assateague Island National Seashore (`usassateagueislandnation`)
-
-**Story** (48 words): Assateague Island National Seashore is located on the East Coast along the Atlantic Ocean in Maryland and Virginia. It encompasses a 37-mile-long barrier island and 41,346 acres of land and water. The island is shaped by stormy seas and gentle winds along the coast of the Delmarva Peninsula.
-
-**Why it matters** (37 words): Assateague Island is the largest natural barrier island ecosystem in the Middle Atlantic states region that remains predominantly unaffected by human development. The park aims to preserve and protect unique coastal resources and the natural ecosystem conditions.
-
-## Bandelier National Monument (`usbandeliernationalmonum`)
-
-**Story** (34 words): Bandelier National Monument covers 33,677 acres in New Mexico, USA, near Los Alamos. The monument preserves the homes and territory of the Ancestral Puebloans and features deep canyons, mesas, and over 70% wilderness area.
-
-**Why it matters** (22 words): The monument protects a diverse and scenic landscape with a wide range of life zones and wildlife habitats, including the Jemez Mountains.
-
-## Bighorn Canyon National Recreation Area (`usbighorncanyonnationalr`)
-
-**Story** (42 words): Bighorn Canyon National Recreation Area spans 120,296.22 acres, straddling the border between Wyoming and Montana. Established on October 15, 1966, the area features Bighorn Lake, which extends 71 miles through Wyoming and Montana, with 55 miles lying within the national recreation area.
-
-**Why it matters** (31 words): Nearly one-quarter of the Pryor Mountains Wild Horse Range lies within the Bighorn Canyon National Recreation Area. About one third of the park unit is located on the Crow Indian Reservation.
-
-## Canaveral National Seashore (`uscanaveralnationalseash`)
-
-**Story** (41 words): Canaveral National Seashore is located on a barrier island between New Smyrna Beach and Titusville, Florida, in Volusia and Brevard Counties. Created on January 3, 1975, the park occupies 57,662 acres and features 24 miles of beaches, dunes, and mangrove wetlands.
-
-**Why it matters** (29 words): The park is home to more than 1,000 plant species and 310 bird species. It also represents the longest expanse of undeveloped land along the East Coast of Florida.
-
-## Cape Hatteras National Seashore (`uscapehatterasnationalse`)
-
-**Story** (42 words): Cape Hatteras National Seashore is the first national seashore, stretching over 70 miles of barrier islands from Bodie Island to Ocracoke Island in North Carolina. Congress authorized the park on August 17, 1937, and it was officially established on January 12, 1953.
-
-**Why it matters** (28 words): The islands provide a variety of habitats and serve as a valuable wintering area for migrating waterfowl. The beaches also provide nesting grounds for shorebirds and sea turtles.
 

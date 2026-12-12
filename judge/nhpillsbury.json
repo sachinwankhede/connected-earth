@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate based on the provided source and written in a tone suitable for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Pillsbury State Park is a state park located mainly in Washington and partially in Goshen, New Hampshire, in the United States. It is home to the headwaters of the Ashuelot River and contains one of the more rustic campgrounds in the state park system.",
+ "matters": "Hiking trails connect the park to the 51-mile-long Monadnock-Sunapee Greenway trail.",
+ "id": "nhpillsbury",
+ "name": "Pillsbury State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2358,
+  "candidatesTokenCount": 34,
+  "totalTokenCount": 2392,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2358
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T16:55:48+00:00"
+}

@@ -1,5 +1,35 @@
 # REVIEW-43.md
 
+## Gilgo State Park (`nygilgo`)
+
+**Story** (35 words): Gilgo State Park is a 1,223-acre undeveloped state park located on Jones Beach Island, a barrier island off the southern shore of Long Island, New York. It features waterfront access, tranquility, shore scenery, and surfing.
+
+**Why it matters** (20 words): The park serves as a wildlife reserve, aiming to preserve habitat for the piping plover and the sea beach amaranth.
+
+## Goosepond Mountain State Park (`nygoosepondmountai`)
+
+**Story** (44 words): Goosepond Mountain State Park is an undeveloped state park covering 1,706-acre in Orange County, New York, within the Town of Chester. It is administered by the Palisades Interstate Park Commission and is available for passive recreation such as hiking, horseback riding, and bird watching.
+
+**Why it matters** (34 words): Part of the area is a wetland used as a bird sanctuary. A small section is accessible to casual hikers via a boardwalk, and there are additional extensive trails for hikers and horseback riders.
+
+## Green Lakes State Park (`nygreenlakes`)
+
+**Story** (52 words): Green Lakes State Park is a New York State Park located east of Syracuse in the town of Manlius. The park is centered on two small meromictic lakes, Green Lake and Round Lake, which have an unusual blue-green color. It preserves the largest stand of old growth forest in Central New York.
+
+**Why it matters** (24 words): The park preserves the largest stand of old growth forest in Central New York and includes an old-growth area within a National Natural Landmark.
+
+## Harriman State Park (`nyharriman`)
+
+**Story** (49 words): Harriman State Park is a 48,556-acre state park in the U.S. state of New York, located in Rockland and Orange counties 30 miles north of New York City. It is the state's second largest state park and features 31 lakes, multiple streams, a public camping area, and great vistas.
+
+**Why it matters** (21 words): The park lies within the Northeastern coastal forests ecoregion and its over 200 miles of trails are a haven for hikers.
+
+## Heckscher State Park (`nyheckscher`)
+
+**Story** (37 words): Heckscher State Park is a state park on the shore of the Great South Bay at East Islip in New York, USA. The park covers 1,600 acres and is known as the Home of the White-tailed Deer.
+
+**Why it matters** (31 words): About 280 bird species can be observed in the park. Additionally, the Long Island Greenbelt Trail starts its 31-mile route in Heckscher State Park and ends in Sunken Meadow State Park.
+
 ## Highland Lakes State Park (`nyhighlandlakes`)
 
 **Story** (38 words): Highland Lakes State Park is an undeveloped state park covering 3,115 acres in Orange County, New York, United States. It is the largest undeveloped park managed by the Palisades Interstate Park Commission and offers opportunities for passive recreation.
@@ -59,34 +89,4 @@
 **Story** (44 words): Alum Creek State Park is an Ohio state park in Delaware County, Ohio, in the United States. Alum Creek Lake was constructed from 1970 to 1974. The park is home to many species of plants and animals that cannot live on the surrounding farmland.
 
 **Why it matters** (22 words): The park provides a habitat for white-tail deer, groundhogs, fox squirrels, and rabbits. It is surrounded by farmlands and new housing developments.
-
-## Burr Oak State Park (`ohburroak`)
-
-**Story** (42 words): Burr Oak State Park is a public recreation area in Ohio, USA, dedicated in 1952. The park covers 2,593 acres and is centered at Burr Oak Lake, which has an area of 664 acres. It is named for the burr oak tree.
-
-**Why it matters** (14 words): The park borders the Wayne National Forest and the Sunday Creek State Wildlife Area.
-
-## East Fork State Park (`oheastfork`)
-
-**Story** (43 words): East Fork State Park is a public recreation area located in Clermont County, Ohio, in the United States. It covers 4,870 acres around the East Fork of the Little Miami River and features William H. Harsha Lake, a 2,107-acre reservoir created in 1978.
-
-**Why it matters** (30 words): The park maintains the 33-mile Steve Newman World-Walker perimeter trail and offers camping, hiking, swimming, and boating opportunities. Its lake contains fish such as largemouth bass, smallmouth bass, and bluegill.
-
-## East Harbor State Park (`oheastharbor`)
-
-**Story** (28 words): East Harbor State Park is located in Ohio, USA, on the shores of Lake Erie. The public recreation area includes beach, campground, marina, and wetland wildlife preserve areas.
-
-**Why it matters** (23 words): The state park features a thin stretch of sand beach separating Middle Harbor from the lake and offers ten miles of multi-use trails.
-
-## Great Seal State Park (`ohgreatseal`)
-
-**Story** (42 words): Great Seal State Park is a state park located north of Chillicothe in Ross County, Ohio, covering 1,682 acres of hilly, forested terrain in the Scioto River valley. Its landscape inspired the design of the Great Seal of the State of Ohio.
-
-**Why it matters** (30 words): The park includes the COVID-19 Pandemic Memorial Grove, which opened in 2021 as a memorial to both the victims and survivors of the COVID-19 pandemic and features 15 native trees.
-
-## Hocking Hills State Park (`ohhockinghills`)
-
-**Story** (37 words): Hocking Hills State Park is located in Hocking County, Ohio, United States, and adjoins the Hocking State Forest. The park features over 25 miles of hiking trails, rock formations, waterfalls, and recess caves across six main areas.
-
-**Why it matters** (36 words): The park includes areas like Ash Cave, Cantwell Cliffs, Cedar Falls, Old Man's Cave, Rock House, and Whispering Cave. It provides protected habitats for native plants and animals while preserving significant geological formations eroded from sandstone.
 

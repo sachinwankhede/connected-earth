@@ -1,0 +1,21 @@
+{
+ "story": "Hickory Run State Park is a 15,990-acre Pennsylvania state park spread across the Pocono Mountains. Its most notable feature is the huge boulder field located in the northeast corner of the park. The park also contains 44 miles of trails that offer a variety of hiking experiences.",
+ "matters": "The Hickory Run boulder field is the largest of its kind in the Appalachian region. Some boulders have been exposed at the near surface for about 600,000 years, surviving multiple glacial-interglacial cycles.",
+ "id": "pahickoryrun",
+ "name": "Hickory Run State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3092,
+  "candidatesTokenCount": 124,
+  "totalTokenCount": 3216,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3092
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T16:47:33+00:00"
+}

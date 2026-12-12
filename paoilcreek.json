@@ -1,0 +1,21 @@
+{
+ "story": "Oil Creek State Park is a Pennsylvania state park on 6,250 acres in Venango County, Pennsylvania in the United States. It follows Oil Creek between Titusville and Oil City, and contains cold water fishery creeks and a diverse second growth forest.",
+ "matters": "The park is a wild area with a thriving wildlife population and crystal clean streams. It is adjacent to Drake Well Museum, the site of the first successful commercial oil well in the United States.",
+ "id": "paoilcreek",
+ "name": "Oil Creek State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4157,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 4263,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4157
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T16:49:55+00:00"
+}

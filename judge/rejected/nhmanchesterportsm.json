@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text states the Common Eastern Bumble Bee is eating the Narrow-leaf Mountain-mint, but the source indicates the bee eats the plant."
+ ],
+ "reason": "The phrasing 'eating the Narrow-leaf Mountain-mint' implies the bee consumes the plant itself, whereas the source records the bee feeding on the plant (nectar/pollen), which is a misleading description for a children's atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Manchester-Portsmouth RR Bed is located in New Hampshire, USA. It is a place where species like the Cardinalflower, Common Milkweed, and Black-capped Chickadee are found.",
+ "matters": "It matters because it hosts recorded species interactions, such as the Common Eastern Bumble Bee eating the Narrow-leaf Mountain-mint.",
+ "id": "nhmanchesterportsm",
+ "name": "Manchester-Portsmouth RR Bed",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1651,
+  "candidatesTokenCount": 107,
+  "totalTokenCount": 1758,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1651
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T16:54:44+00:00",
+ "rejected": "The text states the Common Eastern Bumble Bee is eating the Narrow-leaf Mountain-mint, but the source indicates the bee eats the plant."
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Cowan Lake State Park is a public recreation area in southwestern Ohio. Established in 1968, the park has a surface area of 695 acres. It is known for a variety of birds that attract birdwatching enthusiasts.",
+ "matters": "The park lies atop limestone that is laden with fossils. Cowan Lake is surrounded by a deciduous forest of beech and maple trees.",
+ "id": "ohcowanlake",
+ "name": "Cowan Lake State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2005,
+  "candidatesTokenCount": 84,
+  "totalTokenCount": 2089,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2005
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T16:45:58+00:00"
+}

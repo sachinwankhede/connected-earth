@@ -294,6 +294,12 @@ Story: Flathead Lake/Wild Horse Island State Park is located in Montana, USA. It
 
 Why: It shelters various species including the bald eagle and the black bear.
 
+## Smith River State Park (`mtsmithriver`) - story has 68 words (limit 60)
+
+Story: Smith River State Park is a protected river corridor and virtual park owned and operated by the state of Montana in the United States. The 110-mile long Smith River begins southwest of White Sulphur Springs, Montana, and passes between the Big Belt Mountains and Little Belt Mountains before reaching the Missouri River. The park includes the state-owned river, a put-in access point, boat camps, and a take-out point.
+
+Why: The Smith River Corridor is managed through agreements with other government agencies and private landowners as a virtual state park. The river is the only river in the state of Montana where a permit is required to boat or float.
+
 ## Bald Head Island State Natural Area (`ncbaldheadisland`) - matters has 76 characters (the place check needs 80 to 520)
 
 Story: Bald Head Island State Natural Area is located in North Carolina, USA. Animals living there include the coyote and the whitetaileddee.
@@ -401,6 +407,18 @@ Why: The park is home to species such as the North American beaver and Douglas F
 Story: Cook Forest State Park is a Pennsylvania state park located in northwestern Pennsylvania in the United States. It is known for America's finest virgin white pine and hemlock timber stands, including the Forest Cathedral where many ancient trees began growing after a drought and fire in 1644.
 
 Why: The park is in the Allegheny Highlands forests ecoregion and preserves the most important tract of virgin timberland to be found in Pennsylvania, containing more white pine over 150 feet in its Forest Cathedral than any other site in the northeastern United States.
+
+## Marsh Creek State Park (`pamarshcreek`) - matters has 78 characters (the place check needs 80 to 520)
+
+Story: Marsh Creek State Park is a 1,705 acres Pennsylvania state park located in Chester County, United States. It features the 535-acre man-made Marsh Creek Lake.
+
+Why: The lake is a stop for migrating waterfowl and serves as a warm water fishery.
+
+## Maurice K. Goddard State Park (`pamauricekgoddard`) - matters has 42 words (limit 40)
+
+Story: Maurice K. Goddard State Park is a 2,856-acre Pennsylvania state park located in Mercer County, Pennsylvania. Opened in 1972, it features wildlife, waterways, and public recreational facilities. The park was built around Lake Wilhelm, a reservoir created by a dam completed in 1971.
+
+Why: The park provides a resource for people and wildlife, with Lake Wilhelm serving as a warm water fishery that is home to many species of fish and amphibians. Hunters may gain access to nearby state game lands by entering through the park.
 
 ## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`) - story has 70 words (limit 60)
 

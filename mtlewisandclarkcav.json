@@ -1,0 +1,21 @@
+{
+ "story": "Lewis and Clark Caverns State Park covers 3,000 acres in Jefferson County, Montana. The public recreation and nature preservation area features limestone caverns that were dissolved by slightly acidic groundwater. These caves are home to roosting females of western big-eared bats.",
+ "matters": "About 50 to 150 female western big-eared bats roost inside the caverns each year to have their pups. These bats eat thousands of insects every day.",
+ "id": "mtlewisandclarkcav",
+ "name": "Lewis and Clark Caverns State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3998,
+  "candidatesTokenCount": 102,
+  "totalTokenCount": 4100,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3998
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T16:44:54+00:00"
+}

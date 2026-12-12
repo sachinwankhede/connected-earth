@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in an appropriate tone for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Greenfield State Park is a public recreation area covering 400 acres in Greenfield, New Hampshire, USA. The park features ponds, bogs, and a forest that extends to the shore of undeveloped Otter Lake.",
+ "matters": "The park provides a natural habitat supporting various species such as the Black-capped Chickadee, Mallard, and American red squirrel.",
+ "id": "nhgreenfield",
+ "name": "Greenfield State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2315,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 2352,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2315
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T16:53:56+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Prince Gallitzin State Park is a 6,467-acre Pennsylvania state park located in Cambria County of West Central Pennsylvania in the United States. The park is home to Glendale Lake, a 1,635-acre man-made lake. Visitors can enjoy camping, hiking, swimming, and boating.",
+ "matters": "The park provides a home for various wildlife and bird species, including white-tailed deer, wild turkeys, and red squirrels that live in habitats of beech, hemlock, and maple trees.",
+ "id": "paprincegallitzin",
+ "name": "Prince Gallitzin State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4527,
+  "candidatesTokenCount": 115,
+  "totalTokenCount": 4642,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4527
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T16:50:11+00:00"
+}

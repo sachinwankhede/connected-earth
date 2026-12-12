@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the park's location, size, features, and the dietary interactions of the mentioned species.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Forest Lake State Park is a 397-acre state park located in Dalton, New Hampshire. It offers a 200-foot sandy beach on the shore of Forest Lake. Visitors can enjoy swimming, picnicking, mountain biking, fishing, and boating.",
+ "matters": "The park provides a home for various animals including the Ruffed Grouse, Snowshoe hare, and American black bear that find food sources such as Canadian Bunchberry within the area.",
+ "id": "nhforestlake",
+ "name": "Forest Lake State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2288,
+  "candidatesTokenCount": 55,
+  "totalTokenCount": 2343,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2288
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T16:53:24+00:00"
+}

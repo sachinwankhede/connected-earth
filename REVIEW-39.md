@@ -1,5 +1,35 @@
 # REVIEW-39.md
 
+## Jericho Mountain State Park (`nhjerichomountain`)
+
+**Story** (54 words): Jericho Mountain State Park is located in the White Mountains in Berlin, New Hampshire, United States. Created in 2005, the park was formed with the acquisition of two properties including a city park centered on Jericho Lake and a private property to the south. It offers trail riding, camping, swimming, fishing, canoeing, and picnicking.
+
+**Why it matters** (22 words): The park contains fifty to sixty miles of ATV trails and is the only major state-owned ATV riding area in New Hampshire.
+
+## Manchester-Portsmouth RR Bed (`nhmanchesterportsm`)
+
+**Story** (25 words): Manchester-Portsmouth RR Bed is located in New Hampshire, USA. It is a place where species like the Cardinalflower, Common Milkweed, and Black-capped Chickadee are found.
+
+**Why it matters** (19 words): It matters because it hosts recorded species interactions, such as the Common Eastern Bumble Bee eating the Narrow-leaf Mountain-mint.
+
+## Miller State Park (`nhmiller`)
+
+**Story** (26 words): Miller State Park is the oldest state-run park in New Hampshire, USA. Established in 1891, the 533-acre park is centered on Pack Monadnock, a 2,290-foot mountain.
+
+**Why it matters** (20 words): The mountain is home to the Pack Monadnock Raptor Observatory, which draws regional birdwatchers who observe the autumn hawk migration.
+
+## Northwood Meadows State Park (`nhnorthwoodmeadows`)
+
+**Story** (33 words): Northwood Meadows State Park covers 674.5 acres in the town of Northwood, New Hampshire. The state purchased the land in 1990. The wooded park features a vast wetlands area containing Burtt Wildlife Pond.
+
+**Why it matters** (26 words): The park abuts the Forest Peters Wildlife Management Area. It includes a pond created by a dammed brook where animals like the North American beaver live.
+
+## Pawtuckaway State Park (`nhpawtuckaway`)
+
+**Story** (50 words): Pawtuckaway State Park is a 5,500-acre preserve in New Hampshire, United States, named for Pawtuckaway Lake and the Pawtuckaway Mountains. It features ancient volcanic ring dikes dating from 130 to 110 million years ago and extends from the west shore of the lake to the west side of the mountains.
+
+**Why it matters** (18 words): The park lies within the Northeastern coastal forests ecoregion. Its level is managed for recreational and environmental uses.
+
 ## Pillsbury State Park (`nhpillsbury`)
 
 **Story** (44 words): Pillsbury State Park is a state park located mainly in Washington and partially in Goshen, New Hampshire, in the United States. It is home to the headwaters of the Ashuelot River and contains one of the more rustic campgrounds in the state park system.
@@ -59,34 +89,4 @@
 **Story** (26 words): Buck Mountain is located in New Jersey, USA. It is home to species such as the Northern Cardinal, Tufted Titmouse, Baltimore Oriole, Groundhog, and Yellow ratsnake.
 
 **Why it matters** (16 words): The area supports various interacting species, including the Yellow ratsnake which preys on the Northern Cardinal.
-
-## Cheesequake State Park (`njcheesequake`)
-
-**Story** (57 words): Cheesequake State Park is a 1,610-acre state park located in Old Bridge, Middlesex County, New Jersey, in the United States. Opened in June 1940, the park features lowlands of freshwater and saltwater marsh, a tidal estuary, hills of Northeastern hardwood forest, open fields, a white cedar swamp, and an isolated section of the New Jersey Pine Barrens.
-
-**Why it matters** (29 words): The park is part of the New Jersey Coastal Heritage Trail Route. It includes a small parcel of Atlantic coastal pine barrens consisting of pine forest in sandy soil.
-
-## Delaware and Raritan Canal State Park (`njdelawareandrarit`)
-
-**Story** (44 words): Delaware and Raritan Canal State Park is a New Jersey state park along the Delaware and Raritan Canal. In 1974, most of the canal system was declared a New Jersey state park. It features a graded natural-surface trail along the side of the canal.
-
-**Why it matters** (35 words): It is a greenway through one of the most heavily populated parts of the world, connecting with the trails in Pennsylvania's Delaware Canal State Park by way of five bridges that cross the Delaware River.
-
-## Double Trouble State Park, New Jersey (`njdoubletrouble`)
-
-**Story** (47 words): Double Trouble State Park is located in Berkeley and Lacey Townships in Ocean County, in the U.S. state of New Jersey. The park was once a company town that grew around a cranberry farm and packing plant. It features fourteen restored historic structures and a wilderness area.
-
-**Why it matters** (32 words): The park's wilderness is part of the Pine Barrens ecosystem. Cedar Creek runs through the area, providing the water needed for cranberry culture and serving as a source of water for wildlife.
-
-## Hacklebarney State Park (`njhacklebarney`)
-
-**Story** (42 words): Hacklebarney State Park is located in the U.S. state of New Jersey. The park has 978 acres and features the Black River running through the middle of it. Wildlife living within the park includes the black bear, fox, woodchuck, deer, and squirrels.
-
-**Why it matters** (34 words): The park shelters many endangered plants including the American ginseng, leatherwood, and Virginia pennywort. Other parks in the Black River region include the Black River Wildlife Management Area and the Black River County Park.
-
-## High Point State Park (`njhighpoint`)
-
-**Story** (57 words): High Point State Park sits in the Skylands Region of northwestern New Jersey, United States, covering 15,413 acres. The highest point in the state of New Jersey sits in the northern reaches of the park at elevation 1,803 feet. Dedicated as a park in 1923, the land was donated by Colonel Anthony R. and Susie Dryden Kuser.
-
-**Why it matters** (39 words): The Appalachian Trail follows a rocky ridge through the park to the south and drops off the ridge through hemlock gorges to the north. Visitors can use trails for hiking and cross-country skiing and areas for camping and fishing.
 

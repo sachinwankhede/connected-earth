@@ -1,0 +1,21 @@
+{
+ "story": "Nockamixon State Park covers 5,286 acres in northern Bucks County, Pennsylvania. Opened in December 1973, its centerpiece is Lake Nockamixon, an artificial reservoir formed by a dam on Tohickon Creek.",
+ "matters": "The park's name means place of soft soil in the Lenape language and it contains several historic Native American sites.",
+ "id": "panockamixon",
+ "name": "Nockamixon State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3235,
+  "candidatesTokenCount": 86,
+  "totalTokenCount": 3321,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3235
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T16:49:24+00:00"
+}

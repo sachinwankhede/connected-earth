@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Rhododendron State Park is a public recreation area and nature preserve occupying 2,723 acres on and around Little Monadnock Mountain in Fitzwilliam, New Hampshire, United States. Mary Lee Ware bought the property in 1902 to protect the woodland. The state park contains a 16-acre stand of native Rhododendron maximum.",
+ "matters": "The 16-acre stand of native rhododendron is the largest of nineteen similar stands in central and northern New England, marking the northern limit of their growing range. The stand was designated a National Natural Landmark in 1982.",
+ "id": "nhrhododendron",
+ "name": "Rhododendron State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2175,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2221,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2175
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T16:56:19+00:00"
+}

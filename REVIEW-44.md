@@ -1,5 +1,41 @@
 # REVIEW-44.md
 
+## Burr Oak State Park (`ohburroak`)
+
+**Story** (42 words): Burr Oak State Park is a public recreation area in Ohio, USA, dedicated in 1952. The park covers 2,593 acres and is centered at Burr Oak Lake, which has an area of 664 acres. It is named for the burr oak tree.
+
+**Why it matters** (14 words): The park borders the Wayne National Forest and the Sunday Creek State Wildlife Area.
+
+## Cowan Lake State Park (`ohcowanlake`)
+
+**Story** (36 words): Cowan Lake State Park is a public recreation area in southwestern Ohio. Established in 1968, the park has a surface area of 695 acres. It is known for a variety of birds that attract birdwatching enthusiasts.
+
+**Why it matters** (23 words): The park lies atop limestone that is laden with fossils. Cowan Lake is surrounded by a deciduous forest of beech and maple trees.
+
+## East Fork State Park (`oheastfork`)
+
+**Story** (43 words): East Fork State Park is a public recreation area located in Clermont County, Ohio, in the United States. It covers 4,870 acres around the East Fork of the Little Miami River and features William H. Harsha Lake, a 2,107-acre reservoir created in 1978.
+
+**Why it matters** (30 words): The park maintains the 33-mile Steve Newman World-Walker perimeter trail and offers camping, hiking, swimming, and boating opportunities. Its lake contains fish such as largemouth bass, smallmouth bass, and bluegill.
+
+## East Harbor State Park (`oheastharbor`)
+
+**Story** (28 words): East Harbor State Park is located in Ohio, USA, on the shores of Lake Erie. The public recreation area includes beach, campground, marina, and wetland wildlife preserve areas.
+
+**Why it matters** (23 words): The state park features a thin stretch of sand beach separating Middle Harbor from the lake and offers ten miles of multi-use trails.
+
+## Great Seal State Park (`ohgreatseal`)
+
+**Story** (42 words): Great Seal State Park is a state park located north of Chillicothe in Ross County, Ohio, covering 1,682 acres of hilly, forested terrain in the Scioto River valley. Its landscape inspired the design of the Great Seal of the State of Ohio.
+
+**Why it matters** (30 words): The park includes the COVID-19 Pandemic Memorial Grove, which opened in 2021 as a memorial to both the victims and survivors of the COVID-19 pandemic and features 15 native trees.
+
+## Hocking Hills State Park (`ohhockinghills`)
+
+**Story** (37 words): Hocking Hills State Park is located in Hocking County, Ohio, United States, and adjoins the Hocking State Forest. The park features over 25 miles of hiking trails, rock formations, waterfalls, and recess caves across six main areas.
+
+**Why it matters** (36 words): The park includes areas like Ash Cave, Cantwell Cliffs, Cedar Falls, Old Man's Cave, Rock House, and Whispering Cave. It provides protected habitats for native plants and animals while preserving significant geological formations eroded from sandstone.
+
 ## Hueston Woods State Park (`ohhuestonwoods`)
 
 **Story** (41 words): Hueston Woods State Park is a state park located in Ohio, USA, covering nearly 3,000 acres. It features a beech-maple climax forest and a man-made lake called Acton Lake. Mammals such as beaver, white-tail deer, and bobcats call the park home.
@@ -24,69 +60,33 @@
 
 **Why it matters** (15 words): Major features of the state park include a nature center and a two-mile-long interpretive boardwalk.
 
+## Mosquito Creek State Park (`ohmosquitocreek`)
+
+**Story** (24 words): Mosquito Creek State Park is located in Ohio, USA. It is home to many recorded species including the Canada goose, Mallard, and White-tailed deer.
+
+**Why it matters** (19 words): The park provides a habitat for various wildlife species such as the North American beaver and the Fox squirrel.
+
+## Rocky Fork State Park (`ohrockyfork`)
+
+**Story** (41 words): Rocky Fork State Park is a public recreation area located in Highland County, Ohio, United States. Its central feature is 2,080-acre Rocky Fork Lake and its 31 miles of shoreline. The lake was added to the state park system in 1950.
+
+**Why it matters** (25 words): Two significant archaeological sites dating from the Hopewellian period are located in the park, the Rocky Fork Park Group and the Rocky Fork Park Site.
+
 ## Salt Fork State Park (`ohsaltfork`)
 
 **Story** (51 words): Salt Fork State Park is the largest state park in Ohio, USA, encompassing 17,229 acres of land and 2,952 acres of water. Located six miles north of Lore City in Guernsey County, the public recreation area features the Kennedy Stone House, which is listed on the National Register of Historic Places.
 
 **Why it matters** (28 words): The park is managed by the Ohio Department of Natural Resources Division of Parks and Watercraft. It provides a nature center, trails, fishing, and habitats for local wildlife.
 
+## Shawnee State Park (`ohshawnee`)
+
+**Story** (27 words): Shawnee State Park is a state park located in Ohio, USA. It is home to many species including the white-tailed deer, eastern gray squirrel, and American robin.
+
+**Why it matters** (23 words): The park provides habitat for numerous recorded species that interact within the ecosystem, such as white-tailed deer eating red maple and eastern hemlock.
+
 ## Stonelick State Park (`ohstonelick`)
 
 **Story** (42 words): Stonelick State Park is located in Wayne Township, Clermont County, Ohio, United States. The state park covers 1,058 acres of land and 200 acres of water. The land for the park was acquired in 1948, and a dam was completed in 1950.
 
 **Why it matters** (24 words): The lake was dredged in the 1990s to restore the contamination levels of the lake to those that are safe for wildlife and swimming.
-
-## Sycamore State Park (`ohsycamore`)
-
-**Story** (46 words): Sycamore State Park is a 2,384-acre protected woodlands and public recreation park located in Ohio, United States. Dedicated as a state park in November 1979, it holds a ceremonial mound built by the Adena Native Americans who resided in Ohio around 800 B.C. to 700 A.D.
-
-**Why it matters** (28 words): The park is situated along Wolf Creek, which is a tributary of the Miami River in Montgomery County, Ohio, and it features fertile soil that attracted early settlers.
-
-## West Branch State Park (`ohwestbranch`)
-
-**Story** (32 words): West Branch State Park is located in Ohio, USA, east of Ravenna on the west branch of the Mahoning River. The public recreation area opened in 1966 and encompasses land and water.
-
-**Why it matters** (18 words): The Michael J. Kirwan Reservoir was developed for recreation, water supply, flood control, and fish and wildlife management.
-
-## Wolf Run State Park (`ohwolfrun`)
-
-**Story** (31 words): Wolf Run State Park is a public recreation area located in Ohio, in the United States. It is a 1,338-acre public recreation area featuring hiking on trails and Wolf Run Lake.
-
-**Why it matters** (24 words): The state park features hiking on trails that include a section of the Buckeye Trail, plus swimming, boating, and fishing on Wolf Run Lake.
-
-## Arrowhead State Park (`okarrowhead`)
-
-**Story** (34 words): Arrowhead State Park is an Oklahoma state park area located in northern Pittsburg County on a peninsula of Eufaula Lake. The park covers 2,200 acres and offers tent sites, RV sites, and equestrian trails.
-
-**Why it matters** (18 words): The park is located on Eufaula Lake, which is one of the largest man-made lakes in the southwest.
-
-## Boiling Springs State Park (`okboilingstatepark`)
-
-**Story** (38 words): Boiling Springs State Park covers 820 acres northeast of Woodward, Oklahoma, USA. Built in the 1930s by the Civilian Conservation Corps, the park was named for its sandy-bottom springs where subsurface water creates the appearance of boiling water.
-
-**Why it matters** (30 words): The park includes a forest that attracts white-tailed deer, wild turkey, raccoon, coyote, bobcat, beaver, badger, skunk, and opossum in a region known for a semi-arid climate and sparse vegetation.
-
-## Foss State Park (`okfoss`)
-
-**Story** (35 words): Foss State Park is a 1,749-acre Oklahoma state park located on Foss Lake, in southwestern Custer County, Oklahoma, near the city of Foss. Recreational activities include hiking, biking, horseback riding, fishing, boating, swimming and camping.
-
-**Why it matters** (26 words): The park offers recreational activities and is one of 22 state parks implementing entrance fees to help fund a backlog of deferred maintenance and park improvements.
-
-## Great Salt Plains State Park (`okgreatsaltplains`)
-
-**Story** (41 words): Great Salt Plains State Park is an 840-acre Oklahoma state park located in Alfalfa County, Oklahoma. The Great Salt Plains cover an area of 11,000 acres and are covered with a layer of salt deposited long ago by an inland sea.
-
-**Why it matters** (28 words): The park sits adjacent to the Great Salt Plains National Wildlife Refuge, which is the only spot in the world where crystal enthusiasts can dig for hourglass selenite.
-
-## Hochatown State Park (`okhochatown`)
-
-**Story** (55 words): Hochatown State Park is located in far-southeastern Oklahoma, north of the city of Broken Bow. It was originally part of Beavers Bend State Park, became its own park in 1966, and was combined back into Beavers Bend State Park in 2017. The area is a popular destination for camping and boating on Broken Bow Lake.
-
-**Why it matters** (21 words): The park provides accommodations, recreation amenities, and facilities focused on meeting the needs of visitors wishing to enjoy Broken Bow Lake.
-
-## Hugo Lake State Park (`okhugolake`)
-
-**Story** (27 words): Hugo Lake State Park is located in Oklahoma, USA, and currently covers 289 acres. The park offers cabins, hiking trails, and a 56-slip marina on Hugo Lake.
-
-**Why it matters** (32 words): Areas at the lake administered by the Oklahoma Department of Wildlife Conservation and managed by the US Army Corps of Engineers are home to white tail deer, waterfowl, mink, fox, and beaver.
 

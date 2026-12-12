@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Jericho Mountain State Park is located in the White Mountains in Berlin, New Hampshire, United States. Created in 2005, the park was formed with the acquisition of two properties including a city park centered on Jericho Lake and a private property to the south. It offers trail riding, camping, swimming, fishing, canoeing, and picnicking.",
+ "matters": "The park contains fifty to sixty miles of ATV trails and is the only major state-owned ATV riding area in New Hampshire.",
+ "id": "nhjerichomountain",
+ "name": "Jericho Mountain State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2320,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2365,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2320
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T16:54:27+00:00"
+}
