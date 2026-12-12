@@ -21,5 +21,6 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-05T04:33:33+00:00"
+ "at": "2026-12-05T04:33:33+00:00",
+ "rejected": "Spot check: the story calls a state park a forest (kind-label leak, \"is a forest\")."
 }
