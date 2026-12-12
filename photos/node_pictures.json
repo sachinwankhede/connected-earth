@@ -955,6 +955,19 @@
 "src": "openverse",
 "wiki": "Rainy season"
 },
+"ramganga-river": {
+"a": "D momaya",
+"built": "2026-12-12T13:02:04.633079+00:00",
+"checkedAt": "2026-12-12T13:02:04.633079+00:00",
+"f": "c0f82d50cfa6.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Ramganga_dhikala.jpg",
+"page": "Ramganga_River",
+"src": "wikidata-p18",
+"u": "f/fc/Ramganga_dhikala.jpg/330px-Ramganga_dhikala.jpg",
+"wiki": "Ramganga River"
+},
 "rapids": {
 "a": "Jonathan Vegas",
 "built": "2026-11-16T04:00:53.294639+00:00",
@@ -1201,6 +1214,19 @@
 "u": "a/a6/STS-134_EVA4_view_to_the_Russian_Orbital_Segment.jpg/330px-STS-134_EVA4_view_to_the_Russian_Orbital_Segment.jpg",
 "wiki": "Sunlight"
 },
+"swamp": {
+"a": "Bernd Schade",
+"built": "2026-12-12T13:02:08.596504+00:00",
+"checkedAt": "2026-12-12T13:02:08.596504+00:00",
+"f": "98570fa03b77.webp",
+"l": "CC BY-SA 3.0",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/",
+"p": "https://commons.wikimedia.org/wiki/File:Briesetal_bei_Briese.JPG",
+"page": "Swamp",
+"src": "wikidata-p18",
+"u": "0/06/Briesetal_bei_Briese.JPG/330px-Briesetal_bei_Briese.JPG",
+"wiki": "Swamp"
+},
 "tian-shan": {
 "a": "Maryliflower",
 "built": "2026-11-16T04:00:53.295899+00:00",
@@ -1289,6 +1315,32 @@
 "p": "https://commons.wikimedia.org/wiki/File:Upwelling_animated.gif",
 "page": "Upwelling",
 "wiki": "Upwelling"
+},
+"vatnaj-kull": {
+"a": "Zairon",
+"built": "2026-12-12T13:02:10.585437+00:00",
+"checkedAt": "2026-12-12T13:02:10.585437+00:00",
+"f": "6b5053fc5f9d.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Island_Vatnaj%C3%B6kull_02.JPG",
+"page": "Vatnaj%C3%B6kull",
+"src": "wikidata-p18",
+"u": "a/ae/Island_Vatnaj%C3%B6kull_02.JPG/330px-Island_Vatnaj%C3%B6kull_02.JPG",
+"wiki": "Vatnajökull"
+},
+"vernal-pool": {
+"a": "Super chris",
+"built": "2026-12-12T13:02:12.591367+00:00",
+"checkedAt": "2026-12-12T13:02:12.591367+00:00",
+"f": "e18ab25675be.webp",
+"l": "CC BY 3.0",
+"lu": "https://creativecommons.org/licenses/by/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Santarosapond.jpg",
+"page": "Vernal_pool",
+"src": "wikidata-p18",
+"u": "1/18/Santarosapond.jpg/330px-Santarosapond.jpg",
+"wiki": "Vernal pool"
 },
 "virgin-river": {
 "a": "Photo by Douglas Dietiker",
