@@ -61,6 +61,14 @@ class Job(unittest.TestCase):
         self.assertEqual({k: v['result'] for k, v in rec['steps'].items()}, {'identity': 'found', 'picture': 'missing', 'taxonomy': 'missing', 'summary': 'found', 'trophic': 'found', 'conservation': 'found'})
         self.assertIn('gbif: refused', rec['steps']['picture']['detail'])   # the ledger says which source refused and why: the priority list for the next source
 
+    def test_a_pilot_species_is_added_without_a_picture_and_marked_pilot(self):   # owner 12 Dec (#1443)
+        d = tree(); f = Fake(picture=1)
+        res, _ = A.run([dict(TAXON, pilot=True)], f, d, dry=False, now=DAY, log=lambda *a: None)
+        self.assertEqual((res[0]['status'], res[0]['id']), ('added', 'canis-latrans-var'))
+        row = json.load(open(os.path.join(d, 'data', 'species', 'rows', 'ca', 'canis-latrans-var.json')))
+        self.assertEqual(row['stage'], 'pilot'); self.assertFalse(species_photos.SpeciesPhotos(d).has('canis-latrans-var'))
+        self.assertEqual(A.run([TAXON], Fake(picture=1), tree(), dry=False, now=DAY, log=lambda *a: None)[0][0]['reason'], 'picture')   # not a pilot candidate: still refused
+
     def test_no_summary_refuses_and_no_conservation_does_not(self):
         d = tree(); self.assertEqual(A.run([TAXON], Fake(summary=1), d, dry=False, now=DAY, log=lambda *a: None)[0][0]['reason'], 'summary')
         d = tree(); self.assertEqual(A.run([TAXON], Fake(conservation=1), d, dry=False, now=DAY, log=lambda *a: None)[0][0]['status'], 'added')

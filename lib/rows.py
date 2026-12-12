@@ -22,8 +22,8 @@ from place_photos import _write_json
 
 KINDS = ('taxon', 'group', 'resource')
 REQUIRED = ('latin', 'name', 'tl', 'wiki', 'desc', 'ic', 'sid', 'sk')
-ROW_FIELDS = REQUIRED + ('cat', 'badge', 'about', 'src', 'at')
-EDITABLE = ('latin', 'name', 'tl', 'wiki', 'desc', 'ic', 'sk', 'cat', 'badge', 'about', 'src', 'at')   # not `sid`: R12
+ROW_FIELDS = REQUIRED + ('cat', 'badge', 'about', 'src', 'at', 'stage')
+EDITABLE = ('latin', 'name', 'tl', 'wiki', 'desc', 'ic', 'sk', 'cat', 'badge', 'about', 'src', 'at', 'stage')   # not `sid`: R12
 ID_RE = re.compile(r'^[a-z0-9]+(-[a-z0-9]+)*$')
 SKIP = ('links.json', 'order.json', 'species.json', 'bounds.json')
 
@@ -122,6 +122,7 @@ class Rows:
             if new.get('sid') in self.tab: add('shape', 'sid %r is already a row' % new.get('sid'))
             if not ID_RE.match(new.get('sid') or ''): add('shape', 'sid %r is not an id' % new.get('sid'))
         elif new.get('sid') != old.get('sid'): add('R12', 'an id never changes (%r to %r)' % (old.get('sid'), new.get('sid')))
+        if new.get('stage') not in (None, 'pilot'): add('shape', 'stage must be absent or "pilot" (owner 12 Dec, #1443)')
         if sk not in KINDS: add('kind', 'sk %r is not one of %s' % (sk, ', '.join(KINDS)))
         if old is not None and 'sk' in changed and not (old.get('sk') == 'group' and sk == 'taxon'): add('kind', 'a row cannot change kind (%s to %s); only a group may become a taxon row (R4a)' % (old.get('sk'), sk))
         if old is None or changed & {'sk', 'cat', 'latin'}:

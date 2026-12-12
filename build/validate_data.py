@@ -228,11 +228,25 @@ def unused_rows(root, sp, today=None):
     if not used: return [], []   # no places in this tree (a fixture): nothing to judge by
     over, wait = [], []
     for s, r in sorted(sp.items()):
-        if not r.get('sid') or s in used: continue
+        if not r.get('sid') or s in used or r.get('stage') == 'pilot': continue   # a pilot row may be used by no place (owner 12 Dec, #1443)
         try: age = (today - datetime.date.fromisoformat(str(r.get('at'))[:10])).days
         except ValueError: age = None
         (wait if age is not None and 0 <= age <= UNUSED_GRACE_DAYS else over).append(s)
     return over, wait
+
+def pilot_row_errors(root, sp):
+    """A main place may not use a pilot species row (owner 12 Dec, #1443): a row without its picture is allowed in pilot only."""
+    pil = {k for k, r in sp.items() if r.get('stage') == 'pilot'}
+    if not pil: return []
+    out = []; full = os.path.join(root, 'data/places')
+    for f in sorted(os.listdir(full)) if os.path.isdir(full) else []:
+        if not f.endswith('.json') or f in ('links.json', 'order.json', 'species.json', 'bounds.json'): continue
+        try: e = json.load(open(os.path.join(full, f)))
+        except (OSError, ValueError): continue
+        if isinstance(e, dict) and e.get('stage') != 'pilot':
+            used = sorted({n.get('sp') for n in e.get('nodes', []) if isinstance(n, dict) and n.get('sp') in pil})
+            if used: out.append('place %s is on main but uses pilot species rows: %s' % (f[:-5], ', '.join(used[:5])))
+    return out
 
 def unused_row_errors(root, sp, today=None):
     """R10: every row is used by at least one place node, except a new row inside its waiting period."""
@@ -270,6 +284,7 @@ def check(root):
     errs += override_errors(root, sp)
     errs += page_errors(root, sp)
     errs += unused_row_errors(root, sp)
+    errs += pilot_row_errors(root, sp)
     errs += place_errors(root)
     sids = [v.get('sid') for v in sp.values()]
     if sp and (None in sids or len(set(sids)) != len(sids)): errs.append('species: every row needs its own sid (stable id)')

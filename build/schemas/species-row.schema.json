@@ -17,6 +17,7 @@
     "badge": {"type": "string", "minLength": 1},
     "about": {"type": "string", "minLength": 1, "description": "first sentences of the Wikipedia page"},
     "src": {"type": "string", "minLength": 1, "description": "which job wrote the row; legacy = not known"},
+    "stage": {"enum": ["pilot"], "description": "owner 12 Dec (#1443): a pilot row may have no picture and be used by no place; absent = a main row. A main place may not use a pilot row"},
     "at": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "date the row was written"}
   }
 }
