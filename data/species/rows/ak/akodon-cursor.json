@@ -8,5 +8,6 @@
  "about": "The cursor grass mouse, or cursorial akodont, is a sigmodontine rodent from South America.",
  "sid": "akodon-cursor",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

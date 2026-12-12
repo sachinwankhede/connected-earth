@@ -8,5 +8,6 @@
  "about": "Orestias is a genus of pupfish. Older systematics classified them into the own family Orestiidae.",
  "sid": "orestias",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

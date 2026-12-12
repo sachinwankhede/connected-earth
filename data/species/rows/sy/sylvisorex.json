@@ -8,5 +8,6 @@
  "about": "The forest shrews are the members of the genus Sylvisorex. They are mammals in the family Soricidae and are found only in Africa.",
  "sid": "sylvisorex",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }
