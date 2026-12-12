@@ -7,5 +7,6 @@
  "ic": "grass",
  "sid": "triticum-monococcum",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }
