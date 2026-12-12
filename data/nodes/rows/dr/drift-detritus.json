@@ -1,0 +1,15 @@
+{
+ "about": "In biology, detritus is organic matter made up of the decomposing remains of organisms and plant material, and also of feces.",
+ "at": "2026-12-12",
+ "cat": "abiotic",
+ "desc": "",
+ "ic": "soil",
+ "latin": "",
+ "name": "Wind-blown plant debris",
+ "sid": "drift-detritus",
+ "sk": "resource",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tl": 0,
+ "wiki": "Detritus"
+}

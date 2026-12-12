@@ -1,0 +1,15 @@
+{
+ "about": "Salinity () is the saltiness or amount of salt dissolved in a body of water, called saline water (see also soil salinity). It is usually measured in g/L or g/kg.",
+ "at": "2026-12-12",
+ "cat": "abiotic",
+ "desc": "",
+ "ic": "water",
+ "latin": "",
+ "name": "Tidal salinity",
+ "sid": "tidal-salinity",
+ "sk": "resource",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tl": 0,
+ "wiki": "Salinity"
+}

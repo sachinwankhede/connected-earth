@@ -1,0 +1,15 @@
+{
+ "about": "The flood pulse concept explains how the periodic inundation and drought (flood pulse) control the lateral exchange of water, nutrients and organisms between the main river channel (or lake) and the…",
+ "at": "2026-12-12",
+ "cat": "abiotic",
+ "desc": "",
+ "ic": "water",
+ "latin": "",
+ "name": "Flood pulse & river flow",
+ "sid": "flood-pulse-river-flow",
+ "sk": "resource",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tl": 0,
+ "wiki": "Flood pulse concept"
+}

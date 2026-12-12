@@ -1,0 +1,15 @@
+{
+ "about": "Sea ice forms as seawater freezes. Because ice is less dense than liquid water, it floats on the ocean's surface (just like fresh water ice).",
+ "at": "2026-12-12",
+ "cat": "abiotic",
+ "desc": "",
+ "ic": "ice",
+ "latin": "",
+ "name": "Drift sea ice",
+ "sid": "drift-sea-ice",
+ "sk": "resource",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tl": 0,
+ "wiki": "Sea ice"
+}

@@ -1,0 +1,15 @@
+{
+ "about": "An oligotroph is an organism that can live in an environment that offers very low levels of nutrients. They may be contrasted with copiotrophs, which prefer nutritionally rich environments.",
+ "at": "2026-12-12",
+ "cat": "abiotic",
+ "desc": "",
+ "ic": "water",
+ "latin": "",
+ "name": "Clear, low-nutrient water",
+ "sid": "clear-low-nutrient-water",
+ "sk": "resource",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tl": 0,
+ "wiki": "Oligotroph"
+}

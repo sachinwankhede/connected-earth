@@ -1,0 +1,15 @@
+{
+ "about": "Food loss and waste is food that is discarded or otherwise lost uneaten.",
+ "at": "2026-12-12",
+ "cat": "abiotic",
+ "desc": "",
+ "ic": "soil",
+ "latin": "",
+ "name": "Human food waste",
+ "sid": "human-food-waste",
+ "sk": "resource",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tl": 0,
+ "wiki": "Food waste"
+}

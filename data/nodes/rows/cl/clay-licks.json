@@ -1,0 +1,15 @@
+{
+ "about": "A mineral lick (also known as a salt lick) is a place where animals can go to lick essential mineral nutrients from a deposit of salts and other minerals.",
+ "at": "2026-12-12",
+ "cat": "abiotic",
+ "desc": "",
+ "ic": "soil",
+ "latin": "",
+ "name": "Clay licks",
+ "sid": "clay-licks",
+ "sk": "resource",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tl": 0,
+ "wiki": "Clay lick"
+}
