@@ -41,7 +41,11 @@ def rows(root=ROOT):
         have = sum(1 for i in main if i in w.pics)
         return row('Place pictures', len(main), have, len(main) - have, len(w.check()), due(w.miss_), unknown(w.pics), {'invalid': 'lib/place_photos.py check', 'due': 'data-pictures'})
     def sp():
-        import species; w = species_photos.SpeciesPhotos(root); n = len(species.table(root)); return row('Species pictures', n, len(w.pics), len(w.miss_), len(w.check()), due(w.miss_), unknown(w.pics), {'due': 'the species picture jobs'})
+        # Main only (owner, 12 Dec): a species or group row that is not `stage: pilot` needs a stored picture; a pilot row does not (it is counted in the pilot section, build/status_page.py). Resource rows have node pictures instead.
+        import rows as R; w = species_photos.SpeciesPhotos(root); tab = R.Rows(root).tab
+        main = [s for s, r in tab.items() if r.get('stage') != 'pilot' and r.get('sk', 'taxon') in ('taxon', 'group')]
+        have = sum(1 for s in main if s in w.pics); mm = {s: v for s, v in w.miss_.items() if s in set(main)}
+        return row('Species pictures', len(main), have, len(main) - have, len(w.check()), due(mm), unknown(w.pics), {'due': 'the species picture jobs'})
     def jp():
         import journey_pics; w = journey_photos.JourneyPhotos(root); return row('Journey pictures', len(journey_pics.journey_ids(root)), len(w.pics), len(w.miss_), len(w.check()), due(w.miss_), unknown(w.pics))
     def npc():

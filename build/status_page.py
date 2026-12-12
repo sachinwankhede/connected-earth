@@ -66,60 +66,76 @@ def identity(root, rows):
     skip = set(accepted(root)['identity']); grp = accepted(root)['groups']; out = [o for o in out if o['view'] not in skip and o['ids'] not in grp]; n = collections.Counter(o['view'] for o in out)
     return {'asOf': d.get('asOf'), 'rowsChecked': len(R), 'views': [{'view': k, 'rows': n[k]} for k in VIEWS if n[k]], 'rows': out}
 
-def fixfirst(root, S, rows):
+def fixfirst(root, S, rows, nodes=None):
     """Two lists, kept apart (owner, 24 Nov, #1061): `problems` is data that is wrong or unneeded (fix first: correct or delete) and `missing` is data not there yet (add after). Counts are read from the checkout (place files, data/audit/strictrows.json, the audit rows, build/data_status.py), so they are as fresh as the deploy. Each line names its item."""
     import species, data_status
-    d = os.path.join(root, 'data', 'places'); no_env = 0; places = 0
+    # A pilot row that no place uses is not bad data (owner, 12 Dec): it is left out of every count below and of the flag totals.
+    _pil = {k for k, r in species.table(root).items() if r.get('stage') == 'pilot'}; hide = {r['id'] for r in rows if r['id'] in _pil and not r['nodes']}
+    rows = [r for r in rows if r['id'] not in hide]
+    d = os.path.join(root, 'data', 'places'); no_env = 0; places = 0; stage_of = {}
     for f in sorted(os.listdir(d)):
         if not f.endswith('.json') or f in data_audit.SKIP: continue
         try: e = species.load(os.path.join(d, f))
         except Exception: continue
         if not isinstance(e, dict) or 'nodes' not in e: continue
-        places += 1; cats = {n.get('cat') for n in e['nodes']}
+        places += 1; stage_of[f[:-5]] = e.get('stage'); cats = {n.get('cat') for n in e['nodes']}
         if 'abiotic' not in cats or 'decomp' not in cats: no_env += 1
     sp = os.path.join(root, 'data', 'audit', 'strictrows.json'); sr = json.load(open(sp, encoding='utf-8')) if os.path.exists(sp) else {}
     ids = {r['id'] for r in rows}
     journey = sorted(k for k, v in (sr.get('kept') or {}).items() if 'journey ends' in v and k in ids)   # a row merged or removed since is no longer a problem
     def ex(flag): return ', '.join('%s (%s)' % (r['name'], r['id']) for r in [r for r in rows if r[flag]][:2])
-    fl = S['row_flags']; ds = {r['dataset']: r for r in data_status.rows(root)}
+    fl = {k: sum(r[k] for r in rows) for k in S['row_flags']}; ds = {r['dataset']: r for r in data_status.rows(root)}
     import identitycheck   # offline: reads data/audit/identity.json, so the count is as old as that file (refresh it with the data-identity job)
     try: wrongrank = identitycheck.mismatches({r['sid']: r for r in species.table(root).values() if r.get('sid')}, json.load(open(os.path.join(root, 'data', 'audit', 'identity.json'), encoding='utf-8')))
     except (OSError, ValueError): wrongrank = {}
+    wrongrank = {k: v for k, v in wrongrank.items() if k not in hide}
     import node_photos
     try: orphans = node_photos.NodePhotos(root).orphans(node_photos.concepts(root))   # same source as the validator's warning, so the two agree
     except SystemExit: orphans = []   # a node names a species row that is not there: the validator reports that first
     doubts = sum(r['doubts'] for r in ds.values()); oc = S.get('nodes_by_outcome') or {}
     sp_rows = sum(1 for r in rows if r['kind'] in ('taxon', 'group'))
     # who: job = a data job fixes it, me = Claude fixes it in a pull request, you = needs the owner's decision
-    wn = web(root, rows); wrongname = [r for r in ((wn or {}).get('rows') or []) if r['status'] in ('name is another species (rename the row)', 'own article, other species (new row)')]   # a name that is another species' article: wrong data, not a missing row (#1061)
-    ev_old = ev_new = 0; ev_ex = []
-    try:
-        import place_inputs
-        tab = place_inputs._tab(root); pi = place_inputs.PlaceInputs(root)
-        for pid, e in place_inputs.places(root):
-            r = pi.recs.get(pid) or {}
-            if not isinstance(r.get('species'), list): continue
-            area = r.get('area') or {}; cur = place_inputs.species_of(e, tab)
-            ev_old += len([x for x in cur if x in r['species'] and x not in area])
-            bad = [x for x in cur if x not in r['species'] and x not in area]; ev_new += len(bad); ev_ex += ['%s:%s' % (pid, x) for x in bad[:2]]
-    except Exception: pass
-    ev_ex = ev_ex[:2]
-    problems = [
-        {'what': 'Rows named for another species', 'count': len(wrongname), 'example': ', '.join('%s (%s)' % (r['name'], r['id']) for r in wrongname[:2]) or 'none', 'fix': "rename to the row's own page, move the places that mean the other species to a row of its own (add it if it has a licensed picture)", 'item': '#1061', 'who': 'me'},
-        {'what': 'Two rows with the same name', 'count': fl['shared_name'], 'example': ex('shared_name'), 'fix': 'rename one to its own page title', 'item': '#1142', 'who': 'me'},
-        {'what': 'Row name does not match its own Wikipedia page', 'count': fl['name_breaks_rule'], 'example': ex('name_breaks_rule'), 'fix': 'rename to the page title, or delete the row', 'item': '#1061', 'who': 'me'},
-        {'what': 'Row name not yet checked on the web', 'count': fl['name_unchecked'], 'example': ex('name_unchecked'), 'fix': 'apply the name the web check found, or run the web check', 'item': '#1061', 'who': 'me'},
-        {'what': 'Rows no place uses', 'count': fl['no_node'], 'example': ex('no_node'), 'fix': 'delete (nothing shows them)', 'item': '#1061', 'who': 'job'},
-        {'what': 'Two rows on one Wikipedia page', 'count': fl['shared_page'], 'example': ex('shared_page'), 'fix': 'merge into one row or repoint', 'item': '#1142', 'who': 'me'},
-        {'what': 'Wrong rows kept because a journey ends at their node', 'count': len(journey), 'example': ', '.join(journey) or 'none', 'fix': 'change the journey or drop the row', 'item': '#1142', 'who': 'you'},
-        {'what': 'Place nodes that duplicate an existing row', 'count': oc.get('repoint', 0) + oc.get('place', 0), 'example': 'a node with its own name or page that another row already has, or a page that is a park', 'fix': 'point the node at the right row (checked group by group) or drop its own name', 'item': '#1061', 'who': 'me'},
-        {'what': 'Place nodes whose page may be the wrong kind of thing', 'count': oc.get('cross-kind', 0) + oc.get('new-row', 0), 'example': 'e.g. a sponge page on a bacteria row; some are only another valid name', 'fix': 'check each: make a row, point at an existing row, or drop the page', 'item': '#1061', 'who': 'me'},
-        {'what': 'Node picture entries no place shows', 'count': len(orphans), 'example': ', '.join('%s:%s' % x for x in orphans[:2]) or 'none', 'fix': 'delete through the node writer (lib/node_photos.py, a data pull request)', 'item': '#1183', 'who': 'job'},
-        {'what': 'Rows on a Wikipedia page of the wrong rank', 'count': len(wrongrank), 'example': ', '.join('%s (%s)' % (v[1], v[0]) for v in list(wrongrank.values())[:2]) or 'none', 'fix': 'owner reviews the list (jobs/identitycheck.py), then strictrows removes what is approved', 'item': '#1142', 'who': 'you'},
-        {'what': 'Species with no record that they occur in the place', 'count': ev_old, 'example': 'a species a place had before the evidence rule (#1453)', 'fix': 'whenever regenerate runs on a place it records a GBIF record for each (#1456); species GBIF has no record of are listed in the run', 'item': '#1456', 'who': 'job'},
-        {'what': 'Species added with no evidence', 'count': ev_new, 'example': ', '.join(ev_ex) or 'none', 'fix': 'add through lib/places.py with area evidence (the gate refuses it)', 'item': '#1453', 'who': 'me'},
-        {'what': 'Pictures credited to an unknown author', 'count': doubts, 'example': 'places, species and nodes', 'fix': 'find the author or remove the picture (licence doubt)', 'item': '#887', 'who': 'you'},
-    ]
+    wn = web(root, rows); wrongname = [r for r in ((wn or {}).get('rows') or []) if r['id'] not in hide and r['status'] in ('name is another species (rename the row)', 'own article, other species (new row)')]   # a name that is another species' article: wrong data, not a missing row (#1061)
+    def stage_problems(st):
+        """The bad-data lines for one stage: main counts only main rows and main places, pilot only pilot ones (owner, 12 Dec); a pilot row no place uses is not counted."""
+        rows_s = [r for r in rows if (r['id'] in _pil) == (st == 'pilot')]; ids_s = {r['id'] for r in rows_s}
+        fl = {k: sum(r[k] for r in rows_s) for k in S['row_flags']}
+        def ex(flag): return ', '.join('%s (%s)' % (r['name'], r['id']) for r in [r for r in rows_s if r[flag]][:2])
+        wrongname_s = [r for r in wrongname if r['id'] in ids_s]; wrongrank_s = {k: v for k, v in wrongrank.items() if k in ids_s}; journey_s = [j for j in journey if j in ids_s]
+        oc = collections.Counter(n['outcome'] for n in (nodes or []) if n.get('outcome') and ((stage_of.get(n['place']) == 'pilot') == (st == 'pilot')))
+        ev_old = ev_new = 0; ev_ex = []
+        try:
+            import place_inputs
+            tab = place_inputs._tab(root); pi = place_inputs.PlaceInputs(root)
+            for pid, e in place_inputs.places(root):
+                if (e.get('stage') == 'pilot') != (st == 'pilot'): continue   # main counts only main places, pilot only pilot (owner, 12 Dec)
+                r = pi.recs.get(pid) or {}
+                if not isinstance(r.get('species'), list): continue
+                area = r.get('area') or {}; cur = place_inputs.species_of(e, tab)
+                ev_old += len([x for x in cur if x in r['species'] and x not in area])
+                bad = [x for x in cur if x not in r['species'] and x not in area]; ev_new += len(bad); ev_ex += ['%s:%s' % (pid, x) for x in bad[:2]]
+        except Exception: pass
+        ev_ex = ev_ex[:2]
+        problems = [
+            {'what': 'Rows named for another species', 'count': len(wrongname_s), 'example': ', '.join('%s (%s)' % (r['name'], r['id']) for r in wrongname_s[:2]) or 'none', 'fix': "rename to the row's own page, move the places that mean the other species to a row of its own (add it if it has a licensed picture)", 'item': '#1061', 'who': 'me'},
+            {'what': 'Two rows with the same name', 'count': fl['shared_name'], 'example': ex('shared_name'), 'fix': 'rename one to its own page title', 'item': '#1142', 'who': 'me'},
+            {'what': 'Row name does not match its own Wikipedia page', 'count': fl['name_breaks_rule'], 'example': ex('name_breaks_rule'), 'fix': 'rename to the page title, or delete the row', 'item': '#1061', 'who': 'me'},
+            {'what': 'Row name not yet checked on the web', 'count': fl['name_unchecked'], 'example': ex('name_unchecked'), 'fix': 'apply the name the web check found, or run the web check', 'item': '#1061', 'who': 'me'},
+            {'what': 'Rows no place uses', 'count': fl['no_node'], 'example': ex('no_node'), 'fix': 'delete (nothing shows them)', 'item': '#1061', 'who': 'job'},
+            {'what': 'Two rows on one Wikipedia page', 'count': fl['shared_page'], 'example': ex('shared_page'), 'fix': 'merge into one row or repoint', 'item': '#1142', 'who': 'me'},
+            {'what': 'Wrong rows kept because a journey ends at their node', 'count': len(journey_s), 'example': ', '.join(journey_s) or 'none', 'fix': 'change the journey or drop the row', 'item': '#1142', 'who': 'you'},
+            {'what': 'Place nodes that duplicate an existing row', 'count': oc.get('repoint', 0) + oc.get('place', 0), 'example': 'a node with its own name or page that another row already has, or a page that is a park', 'fix': 'point the node at the right row (checked group by group) or drop its own name', 'item': '#1061', 'who': 'me'},
+            {'what': 'Place nodes whose page may be the wrong kind of thing', 'count': oc.get('cross-kind', 0) + oc.get('new-row', 0), 'example': 'e.g. a sponge page on a bacteria row; some are only another valid name', 'fix': 'check each: make a row, point at an existing row, or drop the page', 'item': '#1061', 'who': 'me'},
+            {'what': 'Node picture entries no place shows', 'count': len(orphans), 'example': ', '.join('%s:%s' % x for x in orphans[:2]) or 'none', 'fix': 'delete through the node writer (lib/node_photos.py, a data pull request)', 'item': '#1183', 'who': 'job'},
+            {'what': 'Rows on a Wikipedia page of the wrong rank', 'count': len(wrongrank_s), 'example': ', '.join('%s (%s)' % (v[1], v[0]) for v in list(wrongrank_s.values())[:2]) or 'none', 'fix': 'owner reviews the list (jobs/identitycheck.py), then strictrows removes what is approved', 'item': '#1142', 'who': 'you'},
+            {'what': 'Species with no record that they occur in the place', 'count': ev_old, 'example': 'a species a place had before the evidence rule (#1453)', 'fix': 'whenever regenerate runs on a place it records a GBIF record for each (#1456); species GBIF has no record of are listed in the run', 'item': '#1456', 'who': 'job'},
+            {'what': 'Species added with no evidence', 'count': ev_new, 'example': ', '.join(ev_ex) or 'none', 'fix': 'add through lib/places.py with area evidence (the gate refuses it)', 'item': '#1453', 'who': 'me'},
+            {'what': 'Pictures credited to an unknown author', 'count': doubts, 'example': 'places, species and nodes', 'fix': 'find the author or remove the picture (licence doubt)', 'item': '#887', 'who': 'you'},
+        ]
+        if st == 'pilot': problems = [r for r in problems if r['what'] not in ('Node picture entries no place shows', 'Pictures credited to an unknown author')]   # stored pictures are not tied to one stage: counted once, under main
+        for r in problems: r['stage'] = st
+        return problems
+    problems = stage_problems('main') + stage_problems('pilot')
     missing = [
         {'what': 'Places with no abiotic or no decomposer node', 'count': no_env, 'have': '%d of %d places' % (places - no_env, places), 'done': places - no_env, 'total': places, 'fix': 'add accurate nodes, then make the rule strict again', 'item': '#1138', 'who': 'me'},
         {'what': 'Places removed by the cleanup', 'count': len(sr.get('places') or {}), 'have': 'to recreate', 'fix': 'add the places back with accurate rows', 'item': '#1132', 'who': 'job'},
@@ -129,11 +145,13 @@ def fixfirst(root, S, rows):
         if pm[k]: missing.append({'what': 'Pilot places short of %s for main' % what, 'count': pm[k], 'have': '%d of %d pilot places have enough' % (pm['pilot'] - pm[k], pm['pilot']), 'done': pm['pilot'] - pm[k], 'total': pm['pilot'], 'fix': 'regenerate adds what has a sourced link and moves a place to main when it has everything', 'item': '#1443', 'who': 'job', 'stage': 'pilot'})
     for r in missing: r.setdefault('stage', 'main')   # the dashboard shows main and pilot apart (owner 12 Dec): an item is about one stage
     pilot_rows = sum(1 for r in species.table(root).values() if r.get('stage') == 'pilot')
-    kinds = S['rows_by_kind']
-    stats = [{'label': 'Places, main and pilot', 'value': places}, {'label': 'Species rows', 'value': kinds.get('taxon', 0)}, {'label': 'Group rows', 'value': kinds.get('group', 0)}, {'label': 'Other rows (soil, sun, water...)', 'value': kinds.get('resource', 0)}, {'label': 'Place nodes', 'value': S['nodes']}, {'label': 'Places on main', 'value': pm['main']}, {'label': 'Places in pilot', 'value': pm['pilot'], 'of': pm['main'] + pm['pilot']}, {'label': 'Pilot places ready for main', 'value': pm['ready'], 'of': pm['pilot']}, {'label': 'Accepted by design', 'value': len(accepted_list(root, rows))}]
+    import species_photos as _sph; _pics = _sph.SpeciesPhotos(root).pics; _pt = [k for k, r in species.table(root).items() if r.get('stage') == 'pilot' and r.get('sk', 'taxon') in ('taxon', 'group')]; pilot_nopic = sum(1 for k in _pt if k not in _pics)   # pilot rows need no picture (owner, 12 Dec)
+    kinds = collections.Counter(r.get('sk') for r in species.table(root).values() if r.get('stage') != 'pilot')   # main only: the pilot rows are counted in the pilot section (owner, 12 Dec)
+    main_nodes = sum(1 for n in (nodes or []) if stage_of.get(n['place']) != 'pilot')
+    stats = [{'label': 'Places, main and pilot', 'value': places}, {'label': 'Species rows', 'value': kinds.get('taxon', 0)}, {'label': 'Group rows', 'value': kinds.get('group', 0)}, {'label': 'Other rows (soil, sun, water...)', 'value': kinds.get('resource', 0)}, {'label': 'Place nodes (main places)', 'value': main_nodes}, {'label': 'Places on main', 'value': pm['main']}, {'label': 'Places in pilot', 'value': pm['pilot'], 'of': pm['main'] + pm['pilot']}, {'label': 'Pilot places ready for main', 'value': pm['ready'], 'of': pm['pilot']}, {'label': 'Accepted by design', 'value': len(accepted_list(root, rows))}]
     stats += [{'label': k, 'value': ds[k]['have'], 'of': ds[k]['items']} for k in ('Place pictures', 'Species pictures') if k in ds]
     for r in stats: r['stage'] = 'pilot' if r['label'] in ('Places in pilot', 'Pilot places ready for main') else 'main'
-    stats += [{'label': 'Pilot species rows (a place may not need them)', 'value': pilot_rows, 'stage': 'pilot'}, {'label': 'Pilot places without a stored picture', 'value': pm['photo'], 'of': pm['pilot'], 'stage': 'pilot'}]
+    stats += [{'label': 'Pilot species rows (a place may not need them)', 'value': pilot_rows, 'stage': 'pilot'}, {'label': 'Pilot species without a stored picture', 'value': pilot_nopic, 'of': len(_pt), 'stage': 'pilot'}, {'label': 'Pilot places without a stored picture', 'value': pm['photo'], 'of': pm['pilot'], 'stage': 'pilot'}]
     return {'problems': problems, 'missing': missing, 'stats': stats}
 
 def pilot_missing(root):
@@ -210,7 +228,7 @@ def rules(root):
 def payload(root=ROOT):
     nodes, rows, dups, S = data_audit.audit(root)
     return {
-        'fixfirst': fixfirst(root, S, rows),
+        'fixfirst': fixfirst(root, S, rows, nodes),
         'web': web(root, rows),
         'identity': identity(root, rows),
         'totals': [{'metric': 'Species rows', 'value': S['rows']}, {'metric': 'Place nodes', 'value': S['nodes']},
