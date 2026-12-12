@@ -8,5 +8,6 @@
  "cat": "abiotic",
  "sid": "caspian-moisture-and-rain",
  "sk": "resource",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }
