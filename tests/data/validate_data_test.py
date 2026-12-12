@@ -246,6 +246,18 @@ class UnusedRows(unittest.TestCase):
         self.assertEqual(wait, ['edge', 'fresh']); self.assertEqual(over, ['noat', 'old'])
         self.assertEqual(len(v.unused_row_errors(d, sp, today)), 1)
 
+    def test_a_pilot_row_may_be_used_by_no_place_but_a_main_place_may_not_use_one(self):   # owner 12 Dec (#1443)
+        import datetime, validate_data as v
+        d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'data/places'))
+        json.dump({'id': 'x', 'nodes': [{'id': 'n', 'sp': 'a'}]}, open(os.path.join(d, 'data/places/x.json'), 'w'))
+        sp = {'a': {'sid': 'a'}, 'lonely': {'sid': 'lonely', 'stage': 'pilot', 'at': '2020-01-01'}}
+        self.assertEqual(v.unused_row_errors(d, sp, datetime.date(2026, 12, 12)), [])   # an unused pilot row is not overdue
+        self.assertEqual(v.pilot_row_errors(d, sp), [])
+        json.dump({'id': 'y', 'nodes': [{'id': 'n', 'sp': 'lonely'}]}, open(os.path.join(d, 'data/places/y.json'), 'w'))
+        self.assertIn('place y is on main', ' '.join(v.pilot_row_errors(d, sp)))
+        json.dump({'id': 'y', 'stage': 'pilot', 'nodes': [{'id': 'n', 'sp': 'lonely'}]}, open(os.path.join(d, 'data/places/y.json'), 'w'))
+        self.assertEqual(v.pilot_row_errors(d, sp), [])   # a pilot place may use it
+
 class JourneyEnds(unittest.TestCase):
     def test_a_journey_may_not_end_at_a_local_place(self):
         with tempfile.TemporaryDirectory() as r:

@@ -259,6 +259,12 @@ class Admission(Base):
         RT.w(self.d, 'photos/places/places.json', {'p4': {'f': 'p4.jpg'}}); self.pl = P.Places(self.d)
         self.assertEqual(self.pl.update('p4', {'stage': None}, dry=True)['status'], 'updated')
 
+    def test_a_main_place_may_not_use_a_pilot_species_row(self):   # owner 12 Dec (#1443)
+        row = dict(RT.row('ss00-x', 'Species 0', 'Species page 0', latin='Specius n0', tl=1), stage='pilot'); RT.w(self.d, 'data/species/rows/ss/ss00-x.json', row, indent=1); self.pl = P.Places(self.d)
+        main = dict(self.pl.places['p1'], stage=None); main.pop('stage')
+        self.assertTrue(any('pilot species rows' in e for e in self.pl.check_place(main)))
+        self.assertFalse(any('pilot species rows' in e for e in self.pl.check_place(dict(main, stage='pilot'))))
+
     def test_a_short_place_may_be_pilot_but_may_not_become_main_and_moving_to_pilot_is_allowed(self):   # owner 8 Dec: missing data is allowed in pilot, required for main; bad data never
         pl = self.pl; ids = sorted(pl.places)
         short = next((i for i in ids if pl.admission(pl.places[i])), None)

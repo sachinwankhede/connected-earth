@@ -138,7 +138,8 @@ def make_gather(src, root, now=None):
 
         def commit():
             """Files first (the row is written by the caller, last)."""
-            if kind == 'resource':
+            if not pic: pass   # a pilot row without a picture (owner 12 Dec, #1443)
+            elif kind == 'resource':
                 n = NodePhotos(root); n.put(node_id(cand['wiki']), pic['entry'], pic['copies'].get('medium') or pic['small']); n.commit()
             else:
                 w = SpeciesPhotos(root); w.put(sid, pic['entry'], pic['small'])
