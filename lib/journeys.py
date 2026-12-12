@@ -85,7 +85,7 @@ def check(j, node_of, file_id=None):
 
 KIND = 'journey'
 NOT_JOURNEYS = ('config.json', 'links.json', 'pilot-order.json')
-EDITABLE = ('title', 'type', 'species', 'stops', 'legs', 'text', 'imgwiki', 'when', 'matters', 'sources', 'go', 'mark')   # not `id`, not `pos`
+EDITABLE = ('title', 'type', 'species', 'stops', 'legs', 'text', 'imgwiki', 'when', 'matters', 'sources', 'go', 'mark', 'stage')   # `stage` is "pilot" or None (clears it); not `id`, not `pos`
 
 
 def _res(op, status, jid=None, dry=False, steps=None, reason=None, errors=None):
@@ -117,6 +117,22 @@ class Journeys:
         except (OSError, ValueError, TypeError): return None
         return next((n for n in p.get('nodes') or [] if isinstance(n, dict) and n.get('id') == node), None)
 
+    def _stage_errors(self, j, jid):
+        """A journey is main or `stage: pilot` (#1443). Pilot: only bad data is refused (no stored picture needed). Main: no stop in a pilot place, and a stored cover picture once it has left pilot."""
+        st = j.get('stage')
+        if st not in (None, 'pilot'): return ['stage is "pilot" or absent: %r' % (st,)]
+        if st == 'pilot': return []
+        errs = []
+        for s in network(j)[0]:
+            try: p = json.load(open(os.path.join(self.root, 'data', 'places', str(s.get('eco')) + '.json'), encoding='utf-8'))
+            except (OSError, ValueError, TypeError): continue
+            if isinstance(p, dict) and p.get('stage') == 'pilot': errs.append('place %s is pilot: a main journey does not stop there (make the journey pilot)' % s['eco'])
+        return errs
+
+    def _has_picture(self, jid):
+        try: return jid in (json.load(open(os.path.join(self.root, 'photos', 'journey_pictures.json'), encoding='utf-8')) or {})
+        except (OSError, ValueError): return False
+
     def _level_errors(self, stops):
         errs = []
         for s in stops:
@@ -136,6 +152,7 @@ class Journeys:
         errs = check(j, self.node_of, file_id=file_id)
         stops, _ = network(j)
         errs += self._level_errors(stops)
+        errs += self._stage_errors(j, file_id)
         if not [s for s in j.get('sources') or [] if isinstance(s, dict) and s.get('u')]: errs.append('a journey has at least one source')
         k = self._key(j)
         errs += ['duplicate of %s' % o for o, x in sorted(self.items.items()) if o != skip and self._key(x) == k]
@@ -173,10 +190,13 @@ class Journeys:
         bad = [k for k in changes if k not in EDITABLE]
         if bad: return _res('update', 'refused', jid, dry, reason='field', errors=['%s cannot be changed (the id and pos never change)' % ', '.join(bad)])
         new = _shape(self.items[jid]); new.update(changes)
+        leaving = new.get('stage') is None and self.items[jid].get('stage') == 'pilot'
+        if 'stage' in changes and changes['stage'] is None: new.pop('stage', None)
         if 'stops' in changes and 'legs' not in changes: return _res('update', 'refused', jid, dry, reason='journey', errors=['change stops and legs together'])
         if new == self.items[jid]: return _res('update', 'unchanged', jid, dry)
         errs, over = self._problems(new, jid, skip=jid)
         errs = [e for e in errs if not e.startswith('id must be lowercase')]   # an id that exists keeps its name (greenturtleA, greenturtleB); only a new id follows the rule
+        if leaving and not self._has_picture(jid): errs.append('a main journey has a stored cover picture (photos/journey_pictures.json); %s has none' % jid)
         if errs: return _res('update', 'refused', jid, dry, reason='journey', errors=errs)
         if not dry: self._write(jid, new)
         return _res('update', 'updated', jid, dry)

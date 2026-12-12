@@ -220,5 +220,48 @@ class WriterTests(unittest.TestCase):
         self.assertEqual(self.w.delete('nope', 'x')['reason'], 'no such journey')
 
 
+class PilotJourneyTests(unittest.TestCase):
+    """#1443: a journey may be `stage: pilot`: no stored picture needed, not drawn on main; a main journey stops in no pilot place."""
+    def setUp(self):
+        self.r = tempfile.mkdtemp()
+        for d in ('data/places', 'data/journeys', 'photos'): os.makedirs(os.path.join(self.r, d))
+        for pid, stage in (('p1', None), ('p2', None), ('pp', 'pilot')):
+            p = {'id': pid, 'level': 'region', 'nodes': [{'id': 'osprey', 'sp': 'S1'}]}
+            if stage: p['stage'] = stage
+            json.dump(p, open(os.path.join(self.r, 'data/places', pid + '.json'), 'w'))
+        self.src = [{'t': 'x', 'u': 'https://example.org/a'}]
+
+    def tearDown(self): shutil.rmtree(self.r)
+
+    def draft(self, jid, a, b, **kw):
+        return {'id': jid, 'type': 'species', 'species': 'S1', 'title': 't', 'text': 'x', 'sources': self.src,
+                'stops': [{'eco': a, 'node': 'osprey'}, {'eco': b, 'node': 'osprey'}], 'legs': [{'a': 0, 'b': 1, 'dir': 'both'}], **kw}
+
+    def test_a_main_journey_may_not_stop_in_a_pilot_place(self):
+        r = journeys.Journeys(self.r).add(self.draft('aa', 'p1', 'pp'), dry=True)
+        self.assertEqual(r['status'], 'refused'); self.assertTrue(any('is pilot' in e for e in r['errors']))
+
+    def test_a_pilot_journey_may_stop_in_a_pilot_place_and_needs_no_picture(self):
+        w = journeys.Journeys(self.r); self.assertEqual(w.add(self.draft('aa', 'p1', 'pp', stage='pilot'))['status'], 'added')
+        self.assertEqual(json.load(open(w.path('aa')))['stage'], 'pilot')
+
+    def test_a_bad_stage_is_refused(self):
+        self.assertEqual(journeys.Journeys(self.r).add(self.draft('aa', 'p1', 'p2', stage='draft'), dry=True)['status'], 'refused')
+
+    def test_leaving_pilot_needs_a_stored_picture_and_main_places(self):
+        w = journeys.Journeys(self.r); w.add(self.draft('aa', 'p1', 'p2', stage='pilot'))
+        r = w.update('aa', {'stage': None}); self.assertEqual(r['status'], 'refused'); self.assertTrue(any('cover picture' in e for e in r['errors']))
+        json.dump({'aa': {}}, open(os.path.join(self.r, 'photos/journey_pictures.json'), 'w'))
+        self.assertEqual(w.update('aa', {'stage': None})['status'], 'updated'); self.assertNotIn('stage', json.load(open(w.path('aa'))))
+
+    def test_the_main_reader_leaves_a_pilot_journey_out(self):
+        sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "..", "build"))
+        import journeydata
+        json.dump({'couple': None}, open(os.path.join(self.r, 'data/journeys/config.json'), 'w'))
+        w = journeys.Journeys(self.r); w.add(self.draft('aa', 'p1', 'p2')); w.add(self.draft('bb', 'p1', 'pp', stage='pilot'))
+        self.assertEqual([c['id'] for c in journeydata.journeys(self.r)], ['aa'])
+        self.assertEqual(sorted(c['id'] for c in journeydata.journeys(self.r, pilot=True)), ['aa', 'bb'])
+
+
 if __name__ == '__main__':
     unittest.main()

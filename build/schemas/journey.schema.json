@@ -15,6 +15,7 @@
     "go": {"type": "string"},
     "mark": {"type": "string"},
     "imgwiki": {"type": "string"},
+    "stage": {"enum": ["pilot"], "description": "a pilot journey is not drawn on the main page; it needs no stored picture (#1443)"},
     "species": {"type": "string", "pattern": "^[a-z0-9-]+$", "description": "species id of a species journey (#1080)"},
     "stops": {"type": "array", "items": {"$ref": "#/$defs/end"}},
     "legs": {"type": "array", "items": {"type": "object", "required": ["a", "b"], "properties": {"a": {"type": "integer", "minimum": 0}, "b": {"type": "integer", "minimum": 0}, "dir": {"enum": ["both", "ab"]}, "when": {"type": "string"}}}},

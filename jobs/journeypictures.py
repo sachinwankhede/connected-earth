@@ -39,7 +39,7 @@ def load_units(root):
     """One dict per journey that has an imgwiki title, in id order: sid (the journey id), title, name, latin, abiotic (true for a flow journey)."""
     import journeydata
     return [dict(sid=c['id'], title=c['imgwiki'], name=c.get('imgwiki') or '', latin='', abiotic=c.get('type') == 'flow')
-            for c in sorted(journeydata.journeys(root), key=lambda c: c['id']) if c.get('imgwiki')]
+            for c in sorted(journeydata.journeys(root, pilot=True), key=lambda c: c['id']) if c.get('imgwiki')]
 
 
 def main(argv=None, root=ROOT):

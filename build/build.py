@@ -29,7 +29,7 @@ O = lambda *a: os.path.join(paths.OUT_ROOT, *a)        # everything the build wr
 
 
 def load_places(pilot):
-    links = journeydata.links()
+    links = journeydata.links(pilot=pilot)   # a pilot journey is drawn on the pilot page only (#1443)
     order, pilot_order = journeydata.order()
     ecos = [json.load(open(D('data', 'places', i + '.json'))) for i in order]
     if pilot:

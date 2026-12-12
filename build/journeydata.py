@@ -67,12 +67,15 @@ def built(c):
     out['stops'], out['legs'] = stops, legs
     return out
 
-def journeys(root=None):
+def journeys(root=None, pilot=False):
+    """The journeys the main page draws; with pilot=True also those marked `stage: pilot` (the pilot page, the picture job, the checks)."""
     if not journeys_are_new(root): return [built(c) for c in _load(_p(root, 'data', 'journeys', 'links.json')).get('cross', [])]
     d = _p(root, 'data', 'journeys'); rows = []
     for f in os.listdir(d):
         if f.endswith('.json') and f != 'config.json':
-            c = _load(os.path.join(d, f)); rows.append((c.pop('pos', 0), c.get('id', f[:-5]), built(c)))
+            c = _load(os.path.join(d, f))
+            if c.get('stage') == 'pilot' and not pilot: continue
+            rows.append((c.pop('pos', 0), c.get('id', f[:-5]), built(c)))
     return [c for _, _, c in sorted(rows, key=lambda r: (r[0], r[1]))]
 
 def raw_journeys(root=None):
@@ -85,9 +88,9 @@ def config(root=None):
     src = _load(_p(root, 'data', 'journeys', 'config.json' if journeys_are_new(root) else 'links.json'))
     return {'couple': src.get('couple')}
 
-def links(root=None):
-    """The old links.json shape, for readers that want one object: {couple, src, cross, order (main ids)}."""
-    return {**config(root), 'cross': journeys(root), 'order': order(root)[0]}
+def links(root=None, pilot=False):
+    """The old links.json shape, for readers that want one object: {couple, src, cross, order (main ids)}. `cross` holds the pilot journeys only when pilot=True."""
+    return {**config(root), 'cross': journeys(root, pilot), 'order': order(root)[0]}
 
 def add_segment(root, ids, tag):
     """Write the ids that are in no order file yet as a new file; returns its name, or None when there is nothing new."""
