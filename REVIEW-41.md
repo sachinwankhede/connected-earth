@@ -84,9 +84,9 @@
 
 **Why it matters** (25 words): The public recreation area provides habitat along the Lower Colorado River Valley, supporting two miles of shoreline and riparian areas alongside its canyons and washes.
 
-## Ozark Forest and Streams (`ozarks`)
+## Cathedral Gorge State Park (`nvcathedralgorge`)
 
-**Story** (54 words): The Ozark National Scenic Riverways covers 80,000 acres in the Ozarks of southern Missouri in the U.S. Created by an Act of Congress in 1964 and formally dedicated in 1971, the park protects the Current and Jacks Fork rivers. It is home to many caves, resident feral horses, and abundant animal and plant species.
+**Story** (33 words): Cathedral Gorge State Park is located in Lincoln County, Nevada, covering almost 1,800 acres. It features a dramatic landscape of eroded soft bentonite clay and narrow slot canyons formed from an ancient lakebed.
 
-**Why it matters** (34 words): The park protects the Current and Jacks Fork rivers and contains the United States' largest concentration of first magnitude springs in dolomite rock. It provides a protected habitat for abundant animal and plant species.
+**Why it matters** (26 words): The site includes diverse soil types away from the clay that allow various plant associations to grow, holding fragile sand dunes firm with wildflowers and grasses.
 

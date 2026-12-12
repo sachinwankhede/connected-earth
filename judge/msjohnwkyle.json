@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "John W. Kyle State Park is a public recreation area in Mississippi, USA. It is located on Sardis Reservoir, east of Sardis, and is named after John W. Kyle.",
+ "matters": "The park features boating and fishing on 98,000-acre Sardis Reservoir, alongside 200 campsites, 20 cabins, a visitors center, a picnic area, and a golf course.",
+ "id": "msjohnwkyle",
+ "name": "John W. Kyle State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1769,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 1815,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1769
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T07:03:27+00:00"
+}

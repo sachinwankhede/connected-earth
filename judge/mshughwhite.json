@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the Wikipedia source section of the research file.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Hugh White State Park is a public recreation area located off Mississippi Highway 8, five miles east of Grenada in Mississippi, USA. It is named after Hugh L. White, a former governor of Mississippi.",
+ "matters": "The park features boating, waterskiing, and fishing on 64,000-acre Grenada Lake.",
+ "id": "mshughwhite",
+ "name": "Hugh White State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1233,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 1275,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1233
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T07:03:11+00:00"
+}

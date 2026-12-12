@@ -1,0 +1,21 @@
+{
+ "story": "Echo Canyon State Park is located in Nevada, United States, and surrounds the seventy-acre Echo Canyon Reservoir. The park was established after the building in 1969-1970 of the Echo Canyon Dam.",
+ "matters": "It is a historical site along the Mormon trail and surrounds the Echo Canyon Reservoir in the Meadow Valley Wash.",
+ "id": "nvechocanyon",
+ "name": "Echo Canyon State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1779,
+  "candidatesTokenCount": 77,
+  "totalTokenCount": 1856,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1779
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T06:53:42+00:00"
+}

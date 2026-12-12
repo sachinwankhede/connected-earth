@@ -1,0 +1,21 @@
+{
+ "story": "Washoe Lake State Park occupies over 3,700 acres on the southeast shore of Washoe Lake in Washoe County, Nevada. Opened in 1977, the state park preserves the scenic beauty of the area. Commonly seen wildlife include mule deer, hawk, coyotes, and eagles.",
+ "matters": "Its protected status ensures that the park will remain in its natural state for years to come despite the encroaching cities of Reno and Carson City.",
+ "id": "nvwashoelake",
+ "name": "Washoe Lake State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2540,
+  "candidatesTokenCount": 107,
+  "totalTokenCount": 2647,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2540
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T06:55:01+00:00"
+}

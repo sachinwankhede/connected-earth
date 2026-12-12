@@ -1,92 +1,92 @@
 # REVIEW-42.md
 
-## Missouri Tallgrass Prairie (`prairie`)
+## Cave Lake State Park (`nvcavelake`)
 
-**Story** (25 words): Missouri Tallgrass Prairie is located in Missouri, USA, at coordinates 37.5, -94.6. This grassland supports species such as bluestem, bison, deer, and the greater prairie-chicken.
+**Story** (33 words): Cave Lake State Park is a public recreation area occupying more than 4,000 acres in White Pine County, Nevada. It features a 32-acre reservoir created by the Cave Creek Dam constructed in 1932.
 
-**Why it matters** (25 words): The tallgrass prairie ecosystem is home to diverse species like milkweed, voles, and badgers. Very little of the original tallgrass prairie remains across North America.
+**Why it matters** (17 words): The state park is located in the Schell Creek Range and is adjacent to Humboldt National Forest.
 
-## Urban St. Louis (`stlurban`)
+## Echo Canyon State Park (`nvechocanyon`)
 
-**Story** (58 words): Urban St. Louis is located in Missouri, USA, with coordinates 38.63, -90.25. It is home to Forest Park, a public park in western St. Louis covering 1,326 acres that opened in 1876. The park features meadows, trees, ponds, lakes, and freshwater streams, and has restored prairie and wetlands areas that attract a greater variety of birds and wildlife.
+**Story** (31 words): Echo Canyon State Park is located in Nevada, United States, and surrounds the seventy-acre Echo Canyon Reservoir. The park was established after the building in 1969-1970 of the Echo Canyon Dam.
 
-**Why it matters** (32 words): The park's restored natural habitats reduce flooding and attract an increased variety of birds and wildlife. These habitats provide homes for many species, including urban coyotes, peregrine falcons, Cooper's hawks, and raccoons.
+**Why it matters** (20 words): It is a historical site along the Mormon trail and surrounds the Echo Canyon Reservoir in the Meadow Valley Wash.
 
-## Agate Fossil Beds National Monument (`usagatefossilbedsnationa`)
+## Spring Mountain Ranch State Park (`nvspringmountainra`)
 
-**Story** (35 words): Agate Fossil Beds National Monument is a U.S. National Monument near Harrison, Nebraska, featuring a valley of the Niobrara River. Authorized on June 5, 1965, and established on June 14, 1997, it preserves grass-covered plains.
+**Story** (47 words): Spring Mountain Ranch State Park is a public recreation area located within the Red Rock Canyon National Conservation Area in Nevada's Cottonwood Valley. The state park preserves the historic Sandstone Ranch, which was entered into the National Register of Historic Places as a historic district in 1976.
 
-**Why it matters** (20 words): The site is best known for a large number of well-preserved Miocene fossils found on Carnegie Hill and University Hill.
+**Why it matters** (25 words): Because of the higher elevation, the ranch offers a diverse opportunity for plant study, representing four plant communities: Desert Scrub, Black brush, Pinon-Juniper, and Riparian.
 
-## Assateague Island National Seashore (`usassateagueislandnation`)
+## Spring Valley State Park (`nvspringvalley`)
 
-**Story** (48 words): Assateague Island National Seashore is located on the East Coast along the Atlantic Ocean in Maryland and Virginia. It encompasses a 37-mile-long barrier island and 41,346 acres of land and water. The island is shaped by stormy seas and gentle winds along the coast of the Delmarva Peninsula.
+**Story** (33 words): Spring Valley State Park is a public recreation area in eastern Nevada near the border with the state of Utah. Designated a state park in 1969, it adjoins the 65-acre Eagle Valley Reservoir.
 
-**Why it matters** (37 words): Assateague Island is the largest natural barrier island ecosystem in the Middle Atlantic states region that remains predominantly unaffected by human development. The park aims to preserve and protect unique coastal resources and the natural ecosystem conditions.
+**Why it matters** (22 words): The Eagle Valley Reservoir was created for agricultural usage after the Eagle Valley Dam was built on Meadow Valley Wash in 1965.
 
-## Bandelier National Monument (`usbandeliernationalmonum`)
+## Washoe Lake State Park (`nvwashoelake`)
 
-**Story** (34 words): Bandelier National Monument covers 33,677 acres in New Mexico, USA, near Los Alamos. The monument preserves the homes and territory of the Ancestral Puebloans and features deep canyons, mesas, and over 70% wilderness area.
+**Story** (42 words): Washoe Lake State Park occupies over 3,700 acres on the southeast shore of Washoe Lake in Washoe County, Nevada. Opened in 1977, the state park preserves the scenic beauty of the area. Commonly seen wildlife include mule deer, hawk, coyotes, and eagles.
 
-**Why it matters** (22 words): The monument protects a diverse and scenic landscape with a wide range of life zones and wildlife habitats, including the Jemez Mountains.
+**Why it matters** (26 words): Its protected status ensures that the park will remain in its natural state for years to come despite the encroaching cities of Reno and Carson City.
 
-## Bighorn Canyon National Recreation Area (`usbighorncanyonnationalr`)
+## Whitewater Park At Rock (`nvwhitewaterparkat`)
 
-**Story** (42 words): Bighorn Canyon National Recreation Area spans 120,296.22 acres, straddling the border between Wyoming and Montana. Established on October 15, 1966, the area features Bighorn Lake, which extends 71 miles through Wyoming and Montana, with 55 miles lying within the national recreation area.
+**Story** (26 words): Whitewater Park At Rock is located in Nevada, USA. Animals such as the bobcat and coyote live there, alongside mule deer, Canada geese, and house sparrows.
 
-**Why it matters** (31 words): Nearly one-quarter of the Pryor Mountains Wild Horse Range lies within the Bighorn Canyon National Recreation Area. About one third of the park unit is located on the Crow Indian Reservation.
+**Why it matters** (21 words): The park provides a habitat for various species, including the mule deer, which is preyed upon by both bobcats and coyotes.
 
-## Canaveral National Seashore (`uscanaveralnationalseash`)
+## Allegany State Park (`nyallegany`)
 
-**Story** (41 words): Canaveral National Seashore is located on a barrier island between New Smyrna Beach and Titusville, Florida, in Volusia and Brevard Counties. Created on January 3, 1975, the park occupies 57,662 acres and features 24 miles of beaches, dunes, and mangrove wetlands.
+**Story** (42 words): Allegany State Park covers 64,800 acres in western New York State, located in Cattaraugus County just north of the Allegheny National Forest in Pennsylvania. Referred to as the wilderness playground of Western New York, it features lakes, fire towers, and extensive forests.
 
-**Why it matters** (29 words): The park is home to more than 1,000 plant species and 310 bird species. It also represents the longest expanse of undeveloped land along the East Coast of Florida.
+**Why it matters** (26 words): The park lies within the Allegheny Highlands forests ecoregion and provides a protected home for local wildlife such as the white-tailed deer and American black bear.
 
-## Cape Hatteras National Seashore (`uscapehatterasnationalse`)
+## Bear Mountain State Park (`nybearmountain`)
 
-**Story** (42 words): Cape Hatteras National Seashore is the first national seashore, stretching over 70 miles of barrier islands from Bodie Island to Ocracoke Island in North Carolina. Congress authorized the park on August 17, 1937, and it was officially established on January 12, 1953.
+**Story** (41 words): Bear Mountain State Park is a state park located on the west bank of the Hudson River in Rockland and Orange counties, New York. It lies within the Northeastern coastal forests ecoregion and includes Bear Mountain, Dunderberg Mountain, and West Mountain.
 
-**Why it matters** (28 words): The islands provide a variety of habitats and serve as a valuable wintering area for migrating waterfowl. The beaches also provide nesting grounds for shorebirds and sea turtles.
+**Why it matters** (29 words): The park lies within the Northeastern coastal forests ecoregion and features the Trailside Museums and Zoo, which is home to a wide variety of local injured or rehabilitating animals.
 
-## Cape Lookout National Seashore (`uscapelookoutnationalsea`)
+## Captree/Robert Moses State Park (`nycaptreerobertmos`)
 
-**Story** (37 words): Cape Lookout National Seashore preserves a 56-mile long section of the Southern Outer Banks of North Carolina, United States. Three undeveloped barrier islands make up the seashore, which includes Shackleford's wild horses and the Cape Lookout Lighthouse.
+**Story** (25 words): Captree/Robert Moses State Park is located in New York, USA. It is home to wildlife such as the humpback whale, gray seal, and white-tailed deer.
 
-**Why it matters** (28 words): The seashore was designated the Carolinian-South Atlantic Biosphere Reserve on June 16, 1986. It is authorized as a national seashore and named a North Carolina Natural Heritage Area.
+**Why it matters** (17 words): The area supports various species like the red fox, which preys on eastern cottontails and white-tailed deer.
 
-## Cedar Breaks National Monument (`uscedarbreaksnationalmon`)
+## Clarence Fahnestock Memorial State Park (`nyclarencefahnesto`)
 
-**Story** (48 words): Cedar Breaks National Monument is a natural amphitheater located in Utah, USA, near Cedar City. Established in 1933, the monument stretches across 3 miles with a depth of over 2,000 feet. It features high-altitude forests, subalpine meadows, and bristlecone pines that can be more than 1600 years old.
+**Story** (44 words): Clarence Fahnestock Memorial State Park is a state park located in Putnam and Dutchess counties, New York. Created in 1929 through a donation by Dr. Ernest Fahnestock, the park covers 15,638 acres. It features hiking trails, a beach on Canopus Lake, and fishing ponds.
 
-**Why it matters** (32 words): The monument area forms the headwaters of Mammoth Creek, a tributary of the Sevier River. It covers the west side of the Markagunt Plateau, sharing geological connections with nearby Zion National Park.
+**Why it matters** (25 words): The park's forests form part of the Northeastern coastal forests ecoregion. During the winter season, part of the area functions as the Fahnestock Winter Park.
 
-## Chattahoochee River National Recreation Area (`uschattahoocheerivernati`)
+## Gilgo State Park (`nygilgo`)
 
-**Story** (47 words): Chattahoochee River National Recreation Area preserves a series of sites between Atlanta and Lake Sidney Lanier along the Chattahoochee River in Georgia, U.S. Established on August 15, 1978, by President Jimmy Carter, the 48-mile stretch of the river affords public recreation opportunities and access to historic sites.
+**Story** (35 words): Gilgo State Park is a 1,223-acre undeveloped state park located on Jones Beach Island, a barrier island off the southern shore of Long Island, New York. It features waterfront access, tranquility, shore scenery, and surfing.
 
-**Why it matters** (26 words): The Chattahoochee River is one of Georgia's premier trout streams and was designated as the Chattahoochee River Water Trail to increase access to water-based outdoor recreation.
+**Why it matters** (20 words): The park serves as a wildlife reserve, aiming to preserve habitat for the piping plover and the sea beach amaranth.
 
-## Chickasaw National Recreation Area (`uschickasawnationalrecre`)
+## Goosepond Mountain State Park (`nygoosepondmountai`)
 
-**Story** (40 words): Chickasaw National Recreation Area is located in south-central Oklahoma in the foothills of the Arbuckle Mountains near Sulphur in Murray County. It covers 9,888.83 acres, with water covering 2,409 acres. The park preserves partially forested hills, springs, streams, and lakes.
+**Story** (44 words): Goosepond Mountain State Park is an undeveloped state park covering 1,706-acre in Orange County, New York, within the Town of Chester. It is administered by the Palisades Interstate Park Commission and is available for passive recreation such as hiking, horseback riding, and bird watching.
 
-**Why it matters** (22 words): The park preserves natural fresh and mineral springs that were originally protected to prevent developers from turning them into a private resort.
+**Why it matters** (34 words): Part of the area is a wetland used as a bird sanctuary. A small section is accessible to casual hikers via a boardwalk, and there are additional extensive trails for hikers and horseback riders.
 
-## Chiricahua National Monument (`uschiricahuanationalmonu`)
+## Green Lakes State Park (`nygreenlakes`)
 
-**Story** (44 words): Chiricahua National Park is located in the Chiricahua Mountains of southeastern Arizona. Originally established as Chiricahua National Monument on April 18, 1924, it preserves extensive hoodoos, balancing rocks, and the Faraway Ranch. Just over 85% of the park is protected as the Chiricahua Wilderness.
+**Story** (52 words): Green Lakes State Park is a New York State Park located east of Syracuse in the town of Manlius. The park is centered on two small meromictic lakes, Green Lake and Round Lake, which have an unusual blue-green color. It preserves the largest stand of old growth forest in Central New York.
 
-**Why it matters** (36 words): The park preserves the remains of an immense volcanic eruption that shook the region about 27 million years ago. It protects towering rock spires and balanced rocks while featuring ecosystems of meadows, forests, and rock formations.
+**Why it matters** (24 words): The park preserves the largest stand of old growth forest in Central New York and includes an old-growth area within a National Natural Landmark.
 
-## Colorado National Monument (`uscoloradonationalmonume`)
+## Harriman State Park (`nyharriman`)
 
-**Story** (31 words): Colorado National Monument is a National Park Service unit near Grand Junction, Colorado, covering 20,500 acres. Sheer-walled canyons cut deep into sandstone and granite-gneiss-schist rock formations in this high desert area.
+**Story** (49 words): Harriman State Park is a 48,556-acre state park in the U.S. state of New York, located in Rockland and Orange counties 30 miles north of New York City. It is the state's second largest state park and features 31 lakes, multiple streams, a public camping area, and great vistas.
 
-**Why it matters** (24 words): The park sits on a large area of high desert in Western Colorado and hosts a wide range of wildlife, including desert bighorn sheep.
+**Why it matters** (21 words): The park lies within the Northeastern coastal forests ecoregion and its over 200 miles of trails are a haven for hikers.
 
-## Craters of the Moon National Monument (`uscratersofthemoonnation`)
+## Heckscher State Park (`nyheckscher`)
 
-**Story** (41 words): Craters of the Moon National Monument and Preserve is located in central Idaho in the USA. It features three major lava fields and about 400 square miles of sagebrush steppe grasslands. The area includes volcanic cones, lava tubes, and basaltic lava.
+**Story** (37 words): Heckscher State Park is a state park on the shore of the Great South Bay at East Islip in New York, USA. The park covers 1,600 acres and is known as the Home of the White-tailed Deer.
 
-**Why it matters** (32 words): The monument is part of the Snake River Plain volcanic province and the Lava Beds of Idaho. It belongs to a landscape where older lava fields support drought-resistant plants such as sagebrush.
+**Why it matters** (31 words): About 280 bird species can be observed in the park. Additionally, the Long Island Greenbelt Trail starts its 31-mile route in Heckscher State Park and ends in Sunken Meadow State Park.
 

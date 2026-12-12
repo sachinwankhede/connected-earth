@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Holmes County State Park is a public recreation area in Mississippi, USA, located six miles southwest of Durant. Development was begun in 1935 by the CCC. The state park features two lakes, English Lake and Odum Lake.",
+ "matters": "The park is significant for its 1930s rustic style architecture, with buildings designed to integrate with the natural landscape.",
+ "id": "msholmescounty",
+ "name": "Holmes County State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1484,
+  "candidatesTokenCount": 38,
+  "totalTokenCount": 1522,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1484
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T07:02:52+00:00"
+}

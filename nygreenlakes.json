@@ -1,0 +1,21 @@
+{
+ "story": "Green Lakes State Park is a New York State Park located east of Syracuse in the town of Manlius. The park is centered on two small meromictic lakes, Green Lake and Round Lake, which have an unusual blue-green color. It preserves the largest stand of old growth forest in Central New York.",
+ "matters": "The park preserves the largest stand of old growth forest in Central New York and includes an old-growth area within a National Natural Landmark.",
+ "id": "nygreenlakes",
+ "name": "Green Lakes State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3915,
+  "candidatesTokenCount": 100,
+  "totalTokenCount": 4015,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3915
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T06:57:24+00:00"
+}

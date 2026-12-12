@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in an appropriate tone for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Washington State Park covers 2,157 acres in Washington County in the central eastern part of Missouri, on the eastern edge of the Ozarks. It is noted for its Native American rock carvings and finely crafted stonework from the 1930s.",
+ "matters": "The park preserves petroglyphs believed to have been made around 1000 to 1600 CE by prehistoric Native Americans, making up almost 75 percent of the known petroglyphs in Missouri.",
+ "id": "mowashington",
+ "name": "Washington State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2267,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2312,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2267
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T07:01:35+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Heckscher State Park is a state park on the shore of the Great South Bay at East Islip in New York, USA. The park covers 1,600 acres and is known as the Home of the White-tailed Deer.",
+ "matters": "About 280 bird species can be observed in the park. Additionally, the Long Island Greenbelt Trail starts its 31-mile route in Heckscher State Park and ends in Sunken Meadow State Park.",
+ "id": "nyheckscher",
+ "name": "Heckscher State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2314,
+  "candidatesTokenCount": 111,
+  "totalTokenCount": 2425,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2314
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T06:58:01+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Captree/Robert Moses State Park is located in New York, USA. It is home to wildlife such as the humpback whale, gray seal, and white-tailed deer.",
+ "matters": "The area supports various species like the red fox, which preys on eastern cottontails and white-tailed deer.",
+ "id": "nycaptreerobertmos",
+ "name": "Captree/Robert Moses State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2716,
+  "candidatesTokenCount": 76,
+  "totalTokenCount": 2792,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2716
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T06:56:21+00:00"
+}

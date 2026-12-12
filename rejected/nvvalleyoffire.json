@@ -1,0 +1,22 @@
+{
+ "story": "Valley of Fire State Park is Nevada's oldest state park located in the Mojave Desert in Nevada, USA. It is known for red sandstone formations called the Aztec Sandstone that formed from shifting dunes 150 million years ago. Prehistoric inhabitants including the Ancestral Puebloans visited the area for hunting, food gathering, and religious ceremonies.",
+ "matters": "The park preserves fine examples of rock art left by ancient peoples and provides a dry and warm climate typical of the Mojave Desert. It also abuts the Lake Mead National Recreation Area on the east at the Virgin River confluence.",
+ "id": "nvvalleyoffire",
+ "name": "Valley of Fire State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3256,
+  "candidatesTokenCount": 123,
+  "totalTokenCount": 3379,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3256
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T06:54:45+00:00",
+ "rejected": "matters has 41 words (limit 40)"
+}

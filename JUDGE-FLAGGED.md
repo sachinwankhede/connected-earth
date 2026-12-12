@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-406 passed, 82 flagged. Read only these; the judge flags or passes and never edits.
+430 passed, 83 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -821,4 +821,14 @@ Judge: The texts accurately reflect the location and administrative context prov
 Story: Lewis and Clark State Park is a forest located in Missouri, USA.
 
 Why: In the U.S. state of Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+
+## Saint Francois State Park (`mosaintfrancois`)
+
+Problems: near-duplicate of the draft for molakewappappello
+
+Judge: The provided texts accurately reflect the location and administrative information found in the source material. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Saint Francois State Park is located in Missouri, USA. It is part of the Missouri state parks system in the U.S. state of Missouri.
+
+Why: It is administered by the Division of State Parks of the Missouri Department of Natural Resources.
 

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the Wikipedia source text regarding the location, management, and amenities of the park.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Great River Road State Park is a public recreation area located in Mississippi, USA. It is situated off Mississippi Highway 1 in the southwest corner of the city of Rosedale. The day-use state park features boating and fishing on 25-acre Perry Martin Lake, picnicking facilities, and a playground.",
+ "matters": "The park is a public recreation area managed by the city of Rosedale. It features 25-acre Perry Martin Lake, which provides boating and fishing activities.",
+ "id": "msgreatriverroad",
+ "name": "Great River Road State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1287,
+  "candidatesTokenCount": 49,
+  "totalTokenCount": 1336,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1287
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T07:02:36+00:00"
+}

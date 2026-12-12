@@ -1,0 +1,21 @@
+{
+ "story": "Highland Lakes State Park is an undeveloped state park covering 3,115 acres in Orange County, New York, United States. It is the largest undeveloped park managed by the Palisades Interstate Park Commission and offers opportunities for passive recreation.",
+ "matters": "The park provides a natural area in the towns of Wallkill and Crawford where visitors can hike, fish, ride horses, and fly model airplanes.",
+ "id": "nyhighlandlakes",
+ "name": "Highland Lakes State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2915,
+  "candidatesTokenCount": 93,
+  "totalTokenCount": 3008,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2915
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T06:58:17+00:00"
+}

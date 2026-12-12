@@ -1,0 +1,21 @@
+{
+ "story": "Allegany State Park covers 64,800 acres in western New York State, located in Cattaraugus County just north of the Allegheny National Forest in Pennsylvania. Referred to as the wilderness playground of Western New York, it features lakes, fire towers, and extensive forests.",
+ "matters": "The park lies within the Allegheny Highlands forests ecoregion and provides a protected home for local wildlife such as the white-tailed deer and American black bear.",
+ "id": "nyallegany",
+ "name": "Allegany State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4703,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 4809,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4703
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T06:55:49+00:00"
+}

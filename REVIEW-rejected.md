@@ -354,6 +354,30 @@ Story: Hyde Memorial State Park is a state park of New Mexico, United States, lo
 
 Why: The park was listed on the National Register of Historic Places in 2021.
 
+## Lake Tahoe–Nevada State Park (`nvlaketahoenevada`) - matters has 44 words (limit 40)
+
+Story: Lake Tahoe-Nevada State Park covers approximately 14,301 acres on the northeast shores of Lake Tahoe in the U.S. state of Nevada. It is a state park comprising multiple management units and public recreation areas. Within its boundaries lies the Marlette Lake Water System.
+
+Why: The Marlette Lake Water System is listed on the National Register of Historic Places and as a National Historic Civil Engineering Landmark. The park area encompasses Marlette Lake and Hobart Reservoir, which were created to feed this system during early mining and logging years.
+
+## Valley of Fire State Park (`nvvalleyoffire`) - matters has 41 words (limit 40)
+
+Story: Valley of Fire State Park is Nevada's oldest state park located in the Mojave Desert in Nevada, USA. It is known for red sandstone formations called the Aztec Sandstone that formed from shifting dunes 150 million years ago. Prehistoric inhabitants including the Ancestral Puebloans visited the area for hunting, food gathering, and religious ceremonies.
+
+Why: The park preserves fine examples of rock art left by ancient peoples and provides a dry and warm climate typical of the Mojave Desert. It also abuts the Lake Mead National Recreation Area on the east at the Virgin River confluence.
+
+## Alfred E. Smith/Sunken Meadow State Park (`nyalfredesmithsunk`) - story has 69 characters (the place check needs 120 to 620)
+
+Story: Alfred E. Smith/Sunken Meadow State Park is located in New York, USA.
+
+Why: The park is associated with species occurrence records in the region.
+
+## Moreau Lake State Park (`nymoreaulake`) - matters has 48 characters (the place check needs 80 to 520)
+
+Story: Moreau Lake State Park is a 6,250-acre state park located in Saratoga County, New York, United States. The state park is situated in the southwest part of the town of Moreau on US 9 off Interstate 87 and features over 20 mi of hiking trails.
+
+Why: The state park is located near the Hudson River.
+
 ## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`) - story has 70 words (limit 60)
 
 Story: Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in southernmost Haida Gwaii, 130 kilometres off the mainland of British Columbia, Canada. It protects an archipelago of 138 islands, with close to 90% of the land being forested. The area ranges from deep fjords to rugged mountains and is cooperatively managed by the Council of the Haida Nation and the Government of Canada.

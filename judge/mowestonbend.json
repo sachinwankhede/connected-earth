@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Weston Bend State Park is a public recreation area covering 1,133 acres on the east bank of the Missouri River in Platte County, Missouri. The topography of the entire park is hilly and forested, featuring scenic river views, trails, picnicking facilities, and a campground.",
+ "matters": "The park preserves a portion of the Missouri River landscape where historical tobacco farming once took place, leaving behind a surviving tobacco barn that is now an enclosed shelter.",
+ "id": "mowestonbend",
+ "name": "Weston Bend State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2798,
+  "candidatesTokenCount": 38,
+  "totalTokenCount": 2836,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2798
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T07:01:51+00:00"
+}

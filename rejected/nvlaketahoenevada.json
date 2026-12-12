@@ -1,0 +1,22 @@
+{
+ "story": "Lake Tahoe-Nevada State Park covers approximately 14,301 acres on the northeast shores of Lake Tahoe in the U.S. state of Nevada. It is a state park comprising multiple management units and public recreation areas. Within its boundaries lies the Marlette Lake Water System.",
+ "matters": "The Marlette Lake Water System is listed on the National Register of Historic Places and as a National Historic Civil Engineering Landmark. The park area encompasses Marlette Lake and Hobart Reservoir, which were created to feed this system during early mining and logging years.",
+ "id": "nvlaketahoenevada",
+ "name": "Lake Tahoe–Nevada State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2981,
+  "candidatesTokenCount": 118,
+  "totalTokenCount": 3099,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2981
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T06:53:57+00:00",
+ "rejected": "matters has 44 words (limit 40)"
+}

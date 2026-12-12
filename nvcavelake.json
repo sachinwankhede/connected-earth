@@ -1,0 +1,21 @@
+{
+ "story": "Cave Lake State Park is a public recreation area occupying more than 4,000 acres in White Pine County, Nevada. It features a 32-acre reservoir created by the Cave Creek Dam constructed in 1932.",
+ "matters": "The state park is located in the Schell Creek Range and is adjacent to Humboldt National Forest.",
+ "id": "nvcavelake",
+ "name": "Cave Lake State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1997,
+  "candidatesTokenCount": 77,
+  "totalTokenCount": 2074,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1997
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T06:53:26+00:00"
+}

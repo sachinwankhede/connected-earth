@@ -1,0 +1,21 @@
+{
+ "story": "Gilgo State Park is a 1,223-acre undeveloped state park located on Jones Beach Island, a barrier island off the southern shore of Long Island, New York. It features waterfront access, tranquility, shore scenery, and surfing.",
+ "matters": "The park serves as a wildlife reserve, aiming to preserve habitat for the piping plover and the sea beach amaranth.",
+ "id": "nygilgo",
+ "name": "Gilgo State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2608,
+  "candidatesTokenCount": 90,
+  "totalTokenCount": 2698,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2608
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T06:56:52+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text regarding the park's size, history, and features.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Sam A. Baker State Park is a public recreation area encompassing 5,323 acres in the Saint Francois Mountains region of the Missouri Ozarks. Acquired in 1926, the state park is named for Missouri governor Sam Aaron Baker. It offers fishing, canoeing, swimming, camping, and trails for hiking and horseback riding.",
+ "matters": "The park provides views of the 4,420-acre Mudlick Mountain Wild Area and the 1,370-acre Mudlick Natural Area. It also offers access to the St. Francis River and Big Creek.",
+ "id": "mosamabaker",
+ "name": "Sam A. Baker State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2560,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 2608,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2560
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T06:59:55+00:00"
+}

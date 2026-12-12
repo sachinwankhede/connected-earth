@@ -1,0 +1,21 @@
+{
+ "story": "Spring Valley State Park is a public recreation area in eastern Nevada near the border with the state of Utah. Designated a state park in 1969, it adjoins the 65-acre Eagle Valley Reservoir.",
+ "matters": "The Eagle Valley Reservoir was created for agricultural usage after the Eagle Valley Dam was built on Meadow Valley Wash in 1965.",
+ "id": "nvspringvalley",
+ "name": "Spring Valley State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1589,
+  "candidatesTokenCount": 88,
+  "totalTokenCount": 1677,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1589
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T06:54:29+00:00"
+}

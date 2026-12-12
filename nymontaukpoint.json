@@ -1,0 +1,21 @@
+{
+ "story": "Montauk Point State Park is a 3.49-square-kilometre state park located in New York, USA. It is situated at the eastern tip of Long Island in the Town of East Hampton, Suffolk County, and features the historic Montauk Point Light.",
+ "matters": "Montauk Point is the easternmost point of the South Fork of Long Island, and thus also of New York State.",
+ "id": "nymontaukpoint",
+ "name": "Montauk Point State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2296,
+  "candidatesTokenCount": 89,
+  "totalTokenCount": 2385,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2296
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T06:59:20+00:00"
+}

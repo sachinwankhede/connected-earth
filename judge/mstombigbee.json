@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Tombigbee State Park is located in Mississippi, USA. Built in the 1930s by the Civilian Conservation Corps, it was among the first state parks built in Mississippi. The state park surrounds Lake Lee and is named for the nearby Tombigbee River.",
+ "matters": "The state park features lake fishing, campsites, cabins, a cottage, a picnicking area, and two disc golf courses. The Tombigbee State Park Historic District was named to the National Register of Historic Places.",
+ "id": "mstombigbee",
+ "name": "Tombigbee State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1414,
+  "candidatesTokenCount": 38,
+  "totalTokenCount": 1452,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1414
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T07:06:30+00:00"
+}

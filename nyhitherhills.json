@@ -1,0 +1,21 @@
+{
+ "story": "Hither Hills State Park is a 7.1-square-kilometre state park located on the eastern end of the South Fork of Long Island near Montauk, New York, opened in August 1924. It includes Walking Dunes Trail, featuring a view of the parabolic, migrating sand dunes, which are rare in the Eastern United States.",
+ "matters": "The park provides a habitat for various recorded species including the Common Eastern Bumble Bee and the Eastern meadow vole. Three additional state parks are located a few miles farther east.",
+ "id": "nyhitherhills",
+ "name": "Hither Hills State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2664,
+  "candidatesTokenCount": 115,
+  "totalTokenCount": 2779,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2664
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T06:58:32+00:00"
+}

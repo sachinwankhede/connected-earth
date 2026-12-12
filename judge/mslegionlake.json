@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The information provided in the texts is supported by the source data and is appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Legion Lake State Park is located in Mississippi, USA. It is home to species such as the coyote, eastern redbud, and tufted titmouse.",
+ "matters": "The park provides a habitat for various recorded species including plants, birds, and insects in Mississippi, USA.",
+ "id": "mslegionlake",
+ "name": "Legion Lake State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1102,
+  "candidatesTokenCount": 34,
+  "totalTokenCount": 1136,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1102
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T07:04:38+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Whitewater Park At Rock is located in Nevada, USA. Animals such as the bobcat and coyote live there, alongside mule deer, Canada geese, and house sparrows.",
+ "matters": "The park provides a habitat for various species, including the mule deer, which is preyed upon by both bobcats and coyotes.",
+ "id": "nvwhitewaterparkat",
+ "name": "Whitewater Park At Rock",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2123,
+  "candidatesTokenCount": 72,
+  "totalTokenCount": 2195,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2123
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T06:55:17+00:00"
+}

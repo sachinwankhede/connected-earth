@@ -1,0 +1,21 @@
+{
+ "story": "Jones Beach State Park is a state park in the U.S. state of New York, located in southern Nassau County on Jones Beach Island. The park is 6.5 miles in length and is renowned for its beaches facing the open Atlantic Ocean.",
+ "matters": "The park provides one of the most popular summer recreational locations for the New York metropolitan area and is the most popular and heavily visited beach on the East Coast.",
+ "id": "nyjonesbeach",
+ "name": "Jones Beach State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4286,
+  "candidatesTokenCount": 92,
+  "totalTokenCount": 4378,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4286
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T06:58:48+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Bear Mountain State Park is a state park located on the west bank of the Hudson River in Rockland and Orange counties, New York. It lies within the Northeastern coastal forests ecoregion and includes Bear Mountain, Dunderberg Mountain, and West Mountain.",
+ "matters": "The park lies within the Northeastern coastal forests ecoregion and features the Trailside Museums and Zoo, which is home to a wide variety of local injured or rehabilitating animals.",
+ "id": "nybearmountain",
+ "name": "Bear Mountain State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3905,
+  "candidatesTokenCount": 103,
+  "totalTokenCount": 4008,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3905
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T06:56:05+00:00"
+}
