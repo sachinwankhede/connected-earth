@@ -1,0 +1,14 @@
+{
+ "about": "The white-necked raven, also known as the collared raven, is a species of raven native to eastern and southern Africa.",
+ "at": "2026-12-12",
+ "desc": "",
+ "ic": "raven",
+ "latin": "Corvus albicollis",
+ "name": "White-necked raven",
+ "sid": "corvus-albicollis",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tl": 3,
+ "wiki": "White-necked raven"
+}

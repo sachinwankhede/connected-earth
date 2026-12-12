@@ -1,0 +1,14 @@
+{
+ "about": "The Socotran chameleon is a species of chameleon endemic to the island of Socotra. When alarmed, it makes a hissing noise, and depending on its mood, it may change color.",
+ "at": "2026-12-12",
+ "desc": "",
+ "ic": "snake",
+ "latin": "Chamaeleo monachus",
+ "name": "Socotra chameleon",
+ "sid": "chamaeleo-monachus",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tl": 3,
+ "wiki": "Chamaeleo monachus"
+}

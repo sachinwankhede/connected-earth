@@ -1,0 +1,14 @@
+{
+ "about": "The tundra swan is a species of swan which breeds in the arctic, and overwinters in North America, Europe, and Asia.",
+ "at": "2026-12-12",
+ "desc": "",
+ "ic": "meadowlark",
+ "latin": "Cygnus columbianus",
+ "name": "Tundra Swan",
+ "sid": "cygnus-columbianus",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tl": 2,
+ "wiki": "Cygnus columbianus"
+}
