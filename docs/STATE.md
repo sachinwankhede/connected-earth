@@ -446,3 +446,4 @@ Done 10 Nov: #591 (#596); #303 and #558 were already done and closed; #406 step 
 - 12 Dec (#1574, owner: dashboard still inconsistent): outlines, stories, node pictures and the abiotic/decomposer check are counted per stage (main 82 outlines, 895 stories, 12 node pictures; pilot 28, 176, 2); the totals card, flags table, outcomes and override detail are main only; the 'Places, main and pilot' tile is removed.
 - 12 Dec: screenshots workflow skips the dashboard files (status page, data_status, data_audit, src/status); owner-merged (.github).
 - 12 Dec: screens-dashboard workflow (pictures of /status/ at desktop and phone width on dashboard PRs, owner-merged, informational).
+- 12 Dec (owner: dashboard sections confusing): the picture line is "Species and group pictures" and the row tile "Species and group rows" (4,445 each side, so they match); labels inside the Main section no longer repeat "main".

@@ -45,7 +45,7 @@ def rows(root=ROOT):
         import rows as R; w = species_photos.SpeciesPhotos(root); tab = R.Rows(root).tab
         main = [s for s, r in tab.items() if r.get('stage') != 'pilot' and r.get('sk', 'taxon') in ('taxon', 'group')]
         have = sum(1 for s in main if s in w.pics); mm = {s: v for s, v in w.miss_.items() if s in set(main)}
-        return row('Species pictures', len(main), have, len(main) - have, len(w.check()), due(mm), unknown(w.pics), {'due': 'the species picture jobs'})
+        return row('Species and group pictures', len(main), have, len(main) - have, len(w.check()), due(mm), unknown(w.pics), {'due': 'the species picture jobs'})
     def jp():
         import journey_pics; w = journey_photos.JourneyPhotos(root); return row('Journey pictures', len(journey_pics.journey_ids(root)), len(w.pics), len(w.miss_), len(w.check()), due(w.miss_), unknown(w.pics))
     def npc():
@@ -58,7 +58,7 @@ def rows(root=ROOT):
     def st():
         w = place_inputs.PlaceInputs(root); stories = [p for p, e in place_inputs.places(root) if e.get('story')]
         return row('Stories', len(places), len(stories), len(places) - len(stories))
-    for n, f in (('Place pictures', pp), ('Species pictures', sp), ('Journey pictures', jp), ('Node pictures', npc), ('Outlines', ol), ('Food webs', fw), ('Stories', st)): add(n, f)
+    for n, f in (('Place pictures', pp), ('Species and group pictures', sp), ('Journey pictures', jp), ('Node pictures', npc), ('Outlines', ol), ('Food webs', fw), ('Stories', st)): add(n, f)
     return out
 
 def table(rs):

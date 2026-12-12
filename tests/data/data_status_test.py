@@ -23,7 +23,7 @@ class T(unittest.TestCase):
         with tempfile.TemporaryDirectory() as r:
             put(r, 'data/places/a.json', {'id': 'a', 'nodes': [{'id': 'g', 'sp': 's'}], 'raw': [], 'story': 'x'})
             rs = ds.rows(r); names = [x['dataset'] for x in rs]
-            self.assertEqual(names, ['Place pictures', 'Species pictures', 'Journey pictures', 'Node pictures', 'Outlines', 'Food webs', 'Stories'])
+            self.assertEqual(names, ['Place pictures', 'Species and group pictures', 'Journey pictures', 'Node pictures', 'Outlines', 'Food webs', 'Stories'])
             self.assertIn('| Stories | 1 of 1 |', ds.table(rs)); self.assertEqual([x for x in rs if x['dataset'] == 'Stories'][0]['verdict'], 'fine')
 
     def test_place_pictures_count_main_places_only(self):   # owner 11 Dec: the pilot places without a picture are counted in the pilot section
