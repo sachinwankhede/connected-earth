@@ -1,5 +1,11 @@
 # REVIEW-48.md
 
+## Ohiopyle State Park (`paohiopyle`)
+
+**Story** (52 words): Ohiopyle State Park is a Pennsylvania state park situated on 20,500 acres between Chestnut Ridge and Laurel Hill in Fayette County, United States. The focal point is the more than 14 miles of the Youghiogheny River gorge that passes through the park. Opened to the public in 1965, it features several waterfalls.
+
+**Why it matters** (23 words): The park lies in the Appalachian mixed mesophytic forests ecoregion. It contains Ferncliff Peninsula, which is a 100-acre peninsula in the Youghiogheny River.
+
 ## Oil Creek State Park (`paoilcreek`)
 
 **Story** (41 words): Oil Creek State Park is a Pennsylvania state park on 6,250 acres in Venango County, Pennsylvania in the United States. It follows Oil Creek between Titusville and Oil City, and contains cold water fishery creeks and a diverse second growth forest.
@@ -83,10 +89,4 @@
 **Story** (45 words): Marconi, formerly called Fisherman's, is located in Marin County, California, United States, on the northeast shore of Tomales Bay. Inhabitants of an old Native American settlement shipped seafood from here via railroad before the Marconi Wireless Company established a transpacific wireless telegraph station in 1913.
 
 **Why it matters** (38 words): The site was taken over by the federal government, later became an addiction-recovery facility, and was taken over by the California State Parks system in the 1980s to be operated as the Marconi Conference Center State Historic Park.
-
-## John L. Curran Fishing Area (`rijohnlcurranfishi`)
-
-**Story** (27 words): John L. Curran Fishing Area is located in Rhode Island, USA. Species such as the Monarch butterfly, Song Sparrow, and American Robin are recorded near the location.
-
-**Why it matters** (19 words): The area supports various species occurrences including the Monarch butterfly, which eats plants like Common Milkweed and White Clover.
 

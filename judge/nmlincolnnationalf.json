@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source document and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lincoln National Forest is located in southern New Mexico, covering 1.1 million acres. Established in 1902 as the Lincoln Forest Reserve, it contains three major mountain ranges: Sacramento, Guadalupe, and Capitan. The area includes environments ranging from desert to heavily forested mountains and sub-alpine grasslands.",
+ "matters": "The lands of the Lincoln National Forest contribute clean air, water, and soil to the environment. They include important local timber resources, protected wilderness areas, and popular recreation and winter sports areas.",
+ "id": "nmlincolnnationalf",
+ "name": "Lincoln National Forest",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3761,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3806,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3761
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T19:19:27+00:00"
+}

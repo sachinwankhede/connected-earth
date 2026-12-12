@@ -1,5 +1,11 @@
 # REVIEW-47.md
 
+## Ozark Forest and Streams (`ozarks`)
+
+**Story** (54 words): The Ozark National Scenic Riverways covers 80,000 acres in the Ozarks of southern Missouri in the U.S. Created by an Act of Congress in 1964 and formally dedicated in 1971, the park protects the Current and Jacks Fork rivers. It is home to many caves, resident feral horses, and abundant animal and plant species.
+
+**Why it matters** (34 words): The park protects the Current and Jacks Fork rivers and contains the United States' largest concentration of first magnitude springs in dolomite rock. It provides a protected habitat for abundant animal and plant species.
+
 ## Bald Eagle State Park (`pabaldeagle`)
 
 **Story** (45 words): Bald Eagle State Park covers 5,900 acres in Pennsylvania, USA, and includes the 1,730-acre Foster Joseph Sayers Reservoir. The park sits where the Allegheny Plateau and the Ridge and Valley area meet. It provides homes for animals like white-tailed deer, wild turkeys, and song sparrows.
@@ -83,10 +89,4 @@
 **Story** (30 words): Nockamixon State Park covers 5,286 acres in northern Bucks County, Pennsylvania. Opened in December 1973, its centerpiece is Lake Nockamixon, an artificial reservoir formed by a dam on Tohickon Creek.
 
 **Why it matters** (20 words): The park's name means place of soft soil in the Lenape language and it contains several historic Native American sites.
-
-## Ohiopyle State Park (`paohiopyle`)
-
-**Story** (52 words): Ohiopyle State Park is a Pennsylvania state park situated on 20,500 acres between Chestnut Ridge and Laurel Hill in Fayette County, United States. The focal point is the more than 14 miles of the Youghiogheny River gorge that passes through the park. Opened to the public in 1965, it features several waterfalls.
-
-**Why it matters** (23 words): The park lies in the Appalachian mixed mesophytic forests ecoregion. It contains Ferncliff Peninsula, which is a 100-acre peninsula in the Youghiogheny River.
 

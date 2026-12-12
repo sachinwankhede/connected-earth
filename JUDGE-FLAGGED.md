@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-521 passed, 92 flagged. Read only these; the judge flags or passes and never edits.
+545 passed, 93 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -921,4 +921,14 @@ Judge: The location of the place is not supported by the provided source text, w
 Story: Buck Mountain is located in New Jersey, USA. It is home to species such as the Northern Cardinal, Tufted Titmouse, Baltimore Oriole, Groundhog, and Yellow ratsnake.
 
 Why: The area supports various interacting species, including the Yellow ratsnake which preys on the Northern Cardinal.
+
+## Big Bend of the Colorado State Recreation Area (`nvbigbendofthecolo`)
+
+Problems: Established in 1991
+
+Judge: The source text states the land was transferred in 1991, but the park did not open to the public until 1996, making the claim of establishment in 1991 potentially misleading regarding the park's operational history. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Big Bend of the Colorado State Recreation Area is a 2,100-acre public recreation area located in Laughlin, an unincorporated township in Clark County, Nevada. Established in 1991, the park sits on the west bank of the Colorado River and features two miles of shoreline and riparian areas, with the majority of its land consisting of canyons and washes.
+
+Why: The public recreation area provides habitat along the Lower Colorado River Valley, supporting two miles of shoreline and riparian areas alongside its canyons and washes.
 

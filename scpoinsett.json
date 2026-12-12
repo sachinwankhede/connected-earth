@@ -1,0 +1,21 @@
+{
+ "story": "Poinsett State Park is located in Sumter County, South Carolina. Sumter County bought 1,000 acres of this land in the early 1930s and donated it to the South Carolina Forestry Commission to create the second state park established in South Carolina. The park contains mountain laurels draped with Spanish moss.",
+ "matters": "The park is best known for its botanical oddities, combining flora from the foothills of the Blue Ridge Mountains, the Piedmont region of Upstate South Carolina, the xeric Sandhills, and the Atlantic coastal plain.",
+ "id": "scpoinsett",
+ "name": "Poinsett State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4441,
+  "candidatesTokenCount": 127,
+  "totalTokenCount": 4568,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4441
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T19:15:58+00:00"
+}

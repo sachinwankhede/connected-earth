@@ -1,0 +1,21 @@
+{
+ "story": "Lee State Park is located in Lee County, South Carolina along the Lynches River. The park was developed by the Civilian Conservation Corps during the Great Depression of the 1930s. Archaeology studies show American Indians occupied the park at least five distinct times between 6000 BC and 1000 AD.",
+ "matters": "The park features the Lee Environmental Education Center, which includes a wetland ecology lab and exhibits about the habitats and wildlife of the park.",
+ "id": "sclee",
+ "name": "Lee Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2275,
+  "candidatesTokenCount": 109,
+  "totalTokenCount": 2384,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2275
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T19:14:54+00:00"
+}

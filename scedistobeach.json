@@ -1,0 +1,21 @@
+{
+ "story": "Edisto Beach State Park is located on the coast of South Carolina, on Edisto Island. It was created in 1935 on land donated by the Edisto Company and developed by the Civilian Conservation Corps. The park features South Carolina's longest system of handicapped-accessible hiking and biking trails winding through a maritime forest.",
+ "matters": "The park includes an exhibit teaching visitors about the ACE Basin estuarine reserve through interactive displays. Its trails also lead to important historical sites such as a Native American shell midden dated to 2000 BC.",
+ "id": "scedistobeach",
+ "name": "Edisto Beach State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2521,
+  "candidatesTokenCount": 119,
+  "totalTokenCount": 2640,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2521
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T19:12:46+00:00"
+}

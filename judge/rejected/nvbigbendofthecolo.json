@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "Established in 1991"
+ ],
+ "reason": "The source text states the land was transferred in 1991, but the park did not open to the public until 1996, making the claim of establishment in 1991 potentially misleading regarding the park's operational history.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Big Bend of the Colorado State Recreation Area is a 2,100-acre public recreation area located in Laughlin, an unincorporated township in Clark County, Nevada. Established in 1991, the park sits on the west bank of the Colorado River and features two miles of shoreline and riparian areas, with the majority of its land consisting of canyons and washes.",
+ "matters": "The public recreation area provides habitat along the Lower Colorado River Valley, supporting two miles of shoreline and riparian areas alongside its canyons and washes.",
+ "id": "nvbigbendofthecolo",
+ "name": "Big Bend of the Colorado State Recreation Area",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2377,
+  "candidatesTokenCount": 90,
+  "totalTokenCount": 2467,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2377
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T19:21:42+00:00",
+ "rejected": "Established in 1991"
+}

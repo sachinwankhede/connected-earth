@@ -1,0 +1,21 @@
+{
+ "story": "Hickory Knob State Resort Park is a state park located on the shores of Lake Strom Thurmond near the town of McCormick in McCormick County, South Carolina. It is the only resort park in the South Carolina State Park system.",
+ "matters": "The park features the Guillebeau House, which was listed on the National Register of Historic Places in 1973 and moved to the park about 1983.",
+ "id": "schickoryknobstate",
+ "name": "Hickory Knob State Resort Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2368,
+  "candidatesTokenCount": 98,
+  "totalTokenCount": 2466,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2368
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T19:13:19+00:00"
+}

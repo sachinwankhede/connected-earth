@@ -1,5 +1,11 @@
 # REVIEW-46.md
 
+## Lake Eufaula State Park (`oklakeeufula`)
+
+**Story** (52 words): Lake Eufaula State Park is a 2,853-acre Oklahoma state park located in McIntosh County, Oklahoma on Lake Eufaula. Created in 1965, the park was formerly known as Fountainhead State Park before changing its name in 2002. It features a swimming area with a beach, boat ramps, and the Deep Fork Nature Center.
+
+**Why it matters** (23 words): The park provides a home for various local wildlife species recorded within the area, such as the Northern Cardinal and the Tufted Titmouse.
+
 ## Lake Murray State Resort Park (`oklakemurraystater`)
 
 **Story** (38 words): Lake Murray State Resort Park is located in Oklahoma, USA. It is home to various plants and animals such as the Virginian Juniper, Blackjack oak, Post Oak, Eastern Persimmon, White-tailed deer, Fox squirrel, North American beaver, and Raccoon.
@@ -83,10 +89,4 @@
 **Story** (42 words): State Park & Rec Dept 1 is located in Oregon, USA. It is home to species such as White Clover, Curled Dock, Dove's-foot Crane's-bill, Groundsel, Spear Thistle, Fork-tooth ookow, Song Sparrow, Black-capped Chickadee, American Robin, Northern Flicker, California scrub-jay, and Seven-spot Ladybird.
 
 **Why it matters** (26 words): It shelters various recorded species including the American Robin, which eats White Clover, and the Seven-spot Ladybird, which eats White Clover, Curled Dock, and Spear Thistle.
-
-## Ozark Forest and Streams (`ozarks`)
-
-**Story** (54 words): The Ozark National Scenic Riverways covers 80,000 acres in the Ozarks of southern Missouri in the U.S. Created by an Act of Congress in 1964 and formally dedicated in 1971, the park protects the Current and Jacks Fork rivers. It is home to many caves, resident feral horses, and abundant animal and plant species.
-
-**Why it matters** (34 words): The park protects the Current and Jacks Fork rivers and contains the United States' largest concentration of first magnitude springs in dolomite rock. It provides a protected habitat for abundant animal and plant species.
 

@@ -1,0 +1,21 @@
+{
+ "story": "Little Pee Dee State Park is a state park located near the town of Dillon in Dillon County, South Carolina. The park land includes a part of a Carolina Bay and adjacent sand rim.",
+ "matters": "The park land includes relict thermokarst lakes that formed several thousands of years ago during past ice ages.",
+ "id": "sclittlepeedee",
+ "name": "Little Pee Dee State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1726,
+  "candidatesTokenCount": 69,
+  "totalTokenCount": 1795,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1726
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T19:15:10+00:00"
+}

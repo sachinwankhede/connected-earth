@@ -1,5 +1,11 @@
 # REVIEW-44.md
 
+## Montauk Point State Park (`nymontaukpoint`)
+
+**Story** (39 words): Montauk Point State Park is a 3.49-square-kilometre state park located in New York, USA. It is situated at the eastern tip of Long Island in the Town of East Hampton, Suffolk County, and features the historic Montauk Point Light.
+
+**Why it matters** (20 words): Montauk Point is the easternmost point of the South Fork of Long Island, and thus also of New York State.
+
 ## Robert Moses State Park (`nyrobertmoses`)
 
 **Story** (49 words): Robert Moses State Park is a state park in southern Suffolk County, New York, covering 875 acres on the western end of Fire Island. Established in 1908, it is the oldest state park on Long Island and is known for its five miles of beaches on the Atlantic Ocean.
@@ -83,10 +89,4 @@
 **Story** (36 words): Lake Milton State Park is in Lake Milton, Ohio, and covers 1,700 acres. The state park features a lake formed by a dam and offers boating, swimming, fishing, and a storybook trail that opened in 2022.
 
 **Why it matters** (18 words): The park provides a natural area in Ohio, USA, where visitors can enjoy bird watching and outdoor activities.
-
-## Maumee Bay State Park (`ohmaumeebay`)
-
-**Story** (40 words): Maumee Bay State Park is a public recreation area located in Ohio, United States. It covers 1,336 acres on the shores of Lake Erie. The site was acquired by the state in 1974 and became a state park in 1975.
-
-**Why it matters** (15 words): Major features of the state park include a nature center and a two-mile-long interpretive boardwalk.
 

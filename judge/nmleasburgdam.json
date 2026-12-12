@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Leasburg Dam State Park is a state park of New Mexico, United States, located on the Rio Grande north of Las Cruces. The dam was completed in 1908 to divert water into canals for nearby farms in the Mesilla Valley. It provides opportunities for camping, hiking, picnicking, swimming, and wildlife viewing.",
+ "matters": "Early settlers used the area as a passage to El Camino Real and the Jornada del Muerto. Nearby is the historic Fort Selden State Monument.",
+ "id": "nmleasburgdam",
+ "name": "Leasburg Dam State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2552,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2597,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2552
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T19:19:12+00:00"
+}

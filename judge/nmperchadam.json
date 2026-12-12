@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Percha Dam State Park is a state park of New Mexico, United States, encompassing 80 acres on the Rio Grande south of Truth or Consequences. The dam raises the elevation of the Rio Grande slightly to allow irrigation of the chile pepper crop downstream.",
+ "matters": "The park is popular for fishing, rafting, kayaking, and bird watching, especially during the spring and autumn migration seasons.",
+ "id": "nmperchadam",
+ "name": "Percha Dam State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2564,
+  "candidatesTokenCount": 38,
+  "totalTokenCount": 2602,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2564
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T19:20:18+00:00"
+}

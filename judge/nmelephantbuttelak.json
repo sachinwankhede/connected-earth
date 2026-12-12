@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Elephant Butte Lake State Park is a state park of New Mexico, United States, located along the shore of Elephant Butte Reservoir in Sierra County. The park is the largest state park in New Mexico and surrounds the state's largest reservoir. A stegomastodon fossil was discovered at the park in June 2014.",
+ "matters": "The 36,000-acre reservoir was created in 1916 across the Rio Grande and the dam serves as a way to ease flooding, control irrigation and provide electricity.",
+ "id": "nmelephantbuttelak",
+ "name": "Elephant Butte Lake State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2248,
+  "candidatesTokenCount": 38,
+  "totalTokenCount": 2286,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2248
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T19:18:40+00:00"
+}

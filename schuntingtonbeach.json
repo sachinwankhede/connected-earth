@@ -1,0 +1,21 @@
+{
+ "story": "Huntington Beach State Park is a 2500 acre coastal preserve and state park near Murrells Inlet in Georgetown County, South Carolina. It features a large sandy beach, a jetty, and numerous wild birds to watch over the seasons. The park also hosts Atalaya Castle, the winter home of Anna Hyatt Huntington and Archer M. Huntington.",
+ "matters": "The park hosts many types of ducks and waders like roseate spoonbills in winter in both fresh and saltwater marshes. It provides habitat and viewing for various species of birds of the Southeast coast of the United States.",
+ "id": "schuntingtonbeach",
+ "name": "Huntington Beach State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2832,
+  "candidatesTokenCount": 130,
+  "totalTokenCount": 2962,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2832
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T19:13:51+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Baker Creek State Park is located in South Carolina, USA, adjacent to Lake Thurmond near the town of McCormick. The park sits on land leased in 1967 from the US Army Corps of Engineers.",
+ "matters": "The park is home to a nature trail where wildlife such as deer, waterfowl and wild turkeys can be observed.",
+ "id": "scbakercreek",
+ "name": "Baker Creek State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2087,
+  "candidatesTokenCount": 75,
+  "totalTokenCount": 2162,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2087
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T19:11:43+00:00"
+}

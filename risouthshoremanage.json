@@ -1,0 +1,21 @@
+{
+ "story": "South Shore Management Area is located in Rhode Island, USA. It is home to many animals and plants such as Bear Oak, Song Sparrow, and the Harp seal.",
+ "matters": "It supports various wildlife species like the Monarch butterfly and the Eastern cottontail, which interact with plants found within the area.",
+ "id": "risouthshoremanage",
+ "name": "South Shore Management Area",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2656,
+  "candidatesTokenCount": 74,
+  "totalTokenCount": 2730,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2656
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T19:11:11+00:00"
+}

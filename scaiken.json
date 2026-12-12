@@ -1,0 +1,21 @@
+{
+ "story": "Aiken State Park is a state park located near the town of Windsor in Aiken County, South Carolina. Built in 1934, it is one of the 16 original parks in South Carolina and features a boat ramp on the Edisto River.",
+ "matters": "The park provides amenities like a boat ramp on the Edisto River and includes a 1.7 mile canoe trail.",
+ "id": "scaiken",
+ "name": "Aiken State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2121,
+  "candidatesTokenCount": 87,
+  "totalTokenCount": 2208,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2121
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T19:11:27+00:00"
+}

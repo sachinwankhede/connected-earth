@@ -1,0 +1,21 @@
+{
+ "story": "Snake Den State Park is a public recreation area occupying 1,000 acres in the town of Johnston, Rhode Island. It includes a working farm, Dame Farm, and features walking trails for visitors to view foliage and wildlife.",
+ "matters": "The state established the park to rescue open space in the greater Providence metropolitan area and to preserve part of the state's farming history.",
+ "id": "risnakeden",
+ "name": "Snake Den State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2734,
+  "candidatesTokenCount": 84,
+  "totalTokenCount": 2818,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2734
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T19:10:55+00:00"
+}

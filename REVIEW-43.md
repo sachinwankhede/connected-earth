@@ -1,5 +1,11 @@
 # REVIEW-43.md
 
+## Washoe Lake State Park (`nvwashoelake`)
+
+**Story** (42 words): Washoe Lake State Park occupies over 3,700 acres on the southeast shore of Washoe Lake in Washoe County, Nevada. Opened in 1977, the state park preserves the scenic beauty of the area. Commonly seen wildlife include mule deer, hawk, coyotes, and eagles.
+
+**Why it matters** (26 words): Its protected status ensures that the park will remain in its natural state for years to come despite the encroaching cities of Reno and Carson City.
+
 ## Whitewater Park At Rock (`nvwhitewaterparkat`)
 
 **Story** (26 words): Whitewater Park At Rock is located in Nevada, USA. Animals such as the bobcat and coyote live there, alongside mule deer, Canada geese, and house sparrows.
@@ -83,10 +89,4 @@
 **Story** (48 words): Letchworth State Park is a 14,427-acre New York State Park located in Livingston and Wyoming Counties in western Upstate New York. The park is roughly 17 miles long, following the course of the Genesee River as it flows north through a deep gorge and over several large waterfalls.
 
 **Why it matters** (38 words): The park features three large waterfalls on the Genesee River and as many as 50 waterfalls found on tributaries that flow into it. The bedrock exposed in the gorge is Devonian in age and holds many marine fossils.
-
-## Montauk Point State Park (`nymontaukpoint`)
-
-**Story** (39 words): Montauk Point State Park is a 3.49-square-kilometre state park located in New York, USA. It is situated at the eastern tip of Long Island in the Town of East Hampton, Suffolk County, and features the historic Montauk Point Light.
-
-**Why it matters** (20 words): Montauk Point is the easternmost point of the South Fork of Long Island, and thus also of New York State.
 

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the park's location, size, geology, and plant life, and the language is appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Cathedral Gorge State Park is located in Lincoln County, Nevada, covering almost 1,800 acres. It features a dramatic landscape of eroded soft bentonite clay and narrow slot canyons formed from an ancient lakebed.",
+ "matters": "The site includes diverse soil types away from the clay that allow various plant associations to grow, holding fragile sand dunes firm with wildflowers and grasses.",
+ "id": "nvcathedralgorge",
+ "name": "Cathedral Gorge State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2407,
+  "candidatesTokenCount": 58,
+  "totalTokenCount": 2465,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2407
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T19:21:58+00:00"
+}

@@ -1,92 +1,92 @@
 # REVIEW-50.md
 
-## Chickasaw National Recreation Area (`uschickasawnationalrecre`)
+## Hickory Knob State Resort Park (`schickoryknobstate`)
 
-**Story** (40 words): Chickasaw National Recreation Area is located in south-central Oklahoma in the foothills of the Arbuckle Mountains near Sulphur in Murray County. It covers 9,888.83 acres, with water covering 2,409 acres. The park preserves partially forested hills, springs, streams, and lakes.
+**Story** (40 words): Hickory Knob State Resort Park is a state park located on the shores of Lake Strom Thurmond near the town of McCormick in McCormick County, South Carolina. It is the only resort park in the South Carolina State Park system.
 
-**Why it matters** (22 words): The park preserves natural fresh and mineral springs that were originally protected to prevent developers from turning them into a private resort.
+**Why it matters** (25 words): The park features the Guillebeau House, which was listed on the National Register of Historic Places in 1973 and moved to the park about 1983.
 
-## Chiricahua National Monument (`uschiricahuanationalmonu`)
+## Hunting Island State Park (`schuntingisland`)
 
-**Story** (44 words): Chiricahua National Park is located in the Chiricahua Mountains of southeastern Arizona. Originally established as Chiricahua National Monument on April 18, 1924, it preserves extensive hoodoos, balancing rocks, and the Faraway Ranch. Just over 85% of the park is protected as the Chiricahua Wilderness.
+**Story** (56 words): Hunting Island State Park is a 5,000-acre secluded semitropical barrier island located in South Carolina, United States, and has been classified as a state park since 1935. It is known for its natural environment, a dense maritime forest, and a 19th-century lighthouse. The island is home to wildlife including loggerhead turtles, deer, alligators, raccoons, and herons.
 
-**Why it matters** (36 words): The park preserves the remains of an immense volcanic eruption that shook the region about 27 million years ago. It protects towering rock spires and balanced rocks while featuring ecosystems of meadows, forests, and rock formations.
+**Why it matters** (34 words): The island remains a preserve for abundant wildlife and is a part of the ACE Basin estuarine reserve area. Each summer, loggerhead turtle hatchlings emerge from the sand and walk out to the ocean.
 
-## Colorado National Monument (`uscoloradonationalmonume`)
+## Huntington Beach State Park (`schuntingtonbeach`)
 
-**Story** (31 words): Colorado National Monument is a National Park Service unit near Grand Junction, Colorado, covering 20,500 acres. Sheer-walled canyons cut deep into sandstone and granite-gneiss-schist rock formations in this high desert area.
+**Story** (55 words): Huntington Beach State Park is a 2500 acre coastal preserve and state park near Murrells Inlet in Georgetown County, South Carolina. It features a large sandy beach, a jetty, and numerous wild birds to watch over the seasons. The park also hosts Atalaya Castle, the winter home of Anna Hyatt Huntington and Archer M. Huntington.
 
-**Why it matters** (24 words): The park sits on a large area of high desert in Western Colorado and hosts a wide range of wildlife, including desert bighorn sheep.
+**Why it matters** (38 words): The park hosts many types of ducks and waders like roseate spoonbills in winter in both fresh and saltwater marshes. It provides habitat and viewing for various species of birds of the Southeast coast of the United States.
 
-## Craters of the Moon National Monument (`uscratersofthemoonnation`)
+## Jones Gap State Park (`scjonesgap`)
 
-**Story** (41 words): Craters of the Moon National Monument and Preserve is located in central Idaho in the USA. It features three major lava fields and about 400 square miles of sagebrush steppe grasslands. The area includes volcanic cones, lava tubes, and basaltic lava.
+**Story** (60 words): Jones Gap State Park is a South Carolina state park in northern Greenville County, near Marietta. The 3,964-acre park includes the headwaters of the Middle Saluda River. It is a forested wilderness that ranges in elevation from 1,000 to 3,000 feet and is home to more than 60 varieties of mammals, 600 kinds of wildflowers, and 160 types of songbird.
 
-**Why it matters** (32 words): The monument is part of the Snake River Plain volcanic province and the Lava Beds of Idaho. It belongs to a landscape where older lava fields support drought-resistant plants such as sagebrush.
+**Why it matters** (32 words): The park is administered with Caesars Head State Park as part of the Mountain Bridge Wilderness. The Middle Saluda River, which runs through the park, is South Carolina's first state-designated scenic river.
 
-## Cumberland Island National Seashore (`uscumberlandislandnation`)
+## Kings Mountain State Park (`sckingsmountain`)
 
-**Story** (36 words): Cumberland Island National Seashore preserves most of Cumberland Island in Camden County, Georgia, the largest of Georgia's Golden Isles. The seashore features beaches and dunes, marshes, and freshwater lakes. It includes the 9,886-acre Cumberland Island Wilderness.
+**Story** (47 words): Kings Mountain State Park is a state park located in the Piedmont region of South Carolina in York County. This large hilly park includes the Living History Farm, which is representative of a typical early 19th-century Piedmont farm. The park also surrounds Lake York and Lake Crawford.
 
-**Why it matters** (29 words): The park contains at least 23 distinct ecological communities, making it the largest and most biodiverse of Georgia's barrier islands with a dense diversity of coastal flora and fauna.
+**Why it matters** (18 words): The park has connecting trails to the adjoining Kings Mountain National Military Park and Crowders Mountain State Park.
 
-## Delaware Water Gap National Recreation Area (`usdelawarewatergapnation`)
+## Lake Greenwood State Park (`sclakegreenwood`)
 
-**Story** (49 words): The Delaware Water Gap National Recreation Area is a 70,000-acre national recreation area administered by the National Park Service in northwest New Jersey and northeast Pennsylvania. It features the Delaware Water Gap, a mountain pass where the river cuts between Blue Mountain and Kittatinny Mountain, and includes numerous waterfalls.
+**Story** (32 words): Lake Greenwood State Park is a state park located near the town of Ninety Six in Greenwood County, South Carolina. The 914-acre park partially occupies a series of peninsulas bordering Lake Greenwood.
 
-**Why it matters** (26 words): The park includes Worthington State Forest and a section of the long-distance Appalachian Trail, and preserves historical sites from early Dutch settlement and the Minisink region.
+**Why it matters** (19 words): The park consists of land donated in 1938 by Greenwood County and was developed by the Civilian Conservation Corps.
 
-## Devils Tower National Monument (`usdevilstowernationalmon`)
+## Lee Park (`sclee`)
 
-**Story** (43 words): Devils Tower National Monument is located in northeastern Wyoming, USA, and covers an area of 1,347 acres. Established in 1906, it was the first United States national monument. The massive igneous rock formation rises above the Belle Fourche River in the Black Hills.
+**Story** (49 words): Lee State Park is located in Lee County, South Carolina along the Lynches River. The park was developed by the Civilian Conservation Corps during the Great Depression of the 1930s. Archaeology studies show American Indians occupied the park at least five distinct times between 6000 BC and 1000 AD.
 
-**Why it matters** (28 words): The monument protects a unique geological feature surrounded by sedimentary rocks and forests that serve as a habitat for various plants and animals like mule deer and pronghorn.
+**Why it matters** (24 words): The park features the Lee Environmental Education Center, which includes a wetland ecology lab and exhibits about the habitats and wildlife of the park.
 
-## Dinosaur National Monument (`usdinosaurnationalmonume`)
+## Little Pee Dee State Park (`sclittlepeedee`)
 
-**Story** (42 words): Dinosaur National Monument covers 210,844 acres in Colorado and Utah, encompassing the river canyons of the Green and Yampa. It was proclaimed a national monument in 1915 to protect its famous Dinosaur Quarry and contains over 800 paleontological sites with dinosaur fossils.
+**Story** (34 words): Little Pee Dee State Park is a state park located near the town of Dillon in Dillon County, South Carolina. The park land includes a part of a Carolina Bay and adjacent sand rim.
 
-**Why it matters** (27 words): The park preserves a wealth of natural history, including rock layers from the Jurassic Period containing ancient animal remains and sites used by the prehistoric Fremont culture.
+**Why it matters** (18 words): The park land includes relict thermokarst lakes that formed several thousands of years ago during past ice ages.
 
-## Effigy Mounds National Monument (`useffigymoundsnationalmo`)
+## Oconee State Park (`scoconee`)
 
-**Story** (32 words): Effigy Mounds National Monument covers 2,526 acres in northeastern Iowa. It preserves more than 200 prehistoric mounds built by pre-Columbian Mound Builder cultures. Some of these effigy mounds are shaped like animals.
+**Story** (40 words): Oconee State Park is located in the Blue Ridge Mountain region of South Carolina. This 1165-acre park was created by the Civilian Conservation Corps in the 1930s. It features cabins, camping, two small lakes, and eight nature and hiking trails.
 
-**Why it matters** (28 words): The monument is located in the Driftless Area, a region that escaped glaciation during the last ice age. It is adjacent to several wildlife refuges and state forests.
+**Why it matters** (25 words): The southern end of the Foothills Trail and the western end of the Oconee Passage of the Palmetto Trail are located in Oconee State Park.
 
-## El Malpais National Monument (`uselmalpaisnationalmonum`)
+## Paris Mountain State Park (`scparismountain`)
 
-**Story** (42 words): El Malpais National Monument is located in western New Mexico, in the Southwestern United States. It became a National Monument in 1987. The park features an extremely barren and dramatic volcanic field with lava flows, cinder cones, lava tubes, and ice caves.
+**Story** (48 words): Paris Mountain State Park is located in the U.S. state of South Carolina, five miles north of Greenville. The mountain is a monadnock that rises over 2,000 feet in the Piedmont region of the United States. Animal life on the mountain consists mostly of possums, foxes, and snakes.
 
-**Why it matters** (36 words): The lava flows and associated lava-tubes provide a unique and critical roosting habitat for bats. These underground structures offer stable temperatures, protection, and proximity to limited water resources, making them essential hibernacula for diverse bat species.
+**Why it matters** (25 words): The Piedmont region, which means foot of the mountain, covers a third of South Carolina and contains several other monadnocks in addition to Paris Mountain.
 
-## Florissant Fossil Beds National Monument (`usflorissantfossilbedsna`)
+## Poinsett State Park (`scpoinsett`)
 
-**Story** (42 words): Florissant Fossil Beds National Monument is located in Colorado, USA. Established in 1969, the monument preserves a 34 million year old Eocene lake environment. It features an estimated 30 preserved redwood stumps that are among the largest petrified stumps in the world.
+**Story** (50 words): Poinsett State Park is located in Sumter County, South Carolina. Sumter County bought 1,000 acres of this land in the early 1930s and donated it to the South Carolina Forestry Commission to create the second state park established in South Carolina. The park contains mountain laurels draped with Spanish moss.
 
-**Why it matters** (24 words): The site matters because it protects paper shales holding exceptionally preserved insect and plant fossils, offering a detailed record of ancient geology and history.
+**Why it matters** (34 words): The park is best known for its botanical oddities, combining flora from the foothills of the Blue Ridge Mountains, the Piedmont region of Upstate South Carolina, the xeric Sandhills, and the Atlantic coastal plain.
 
-## Fort Pulaski National Monument (`usfortpulaskinationalmon`)
+## Sesquicentennial State Park (`scsesquicentennial`)
 
-**Story** (43 words): Fort Pulaski National Monument is located on Cockspur Island between Savannah and Tybee Island, Georgia. President Calvin Coolidge declared Fort Pulaski a National Monument on October 15, 1924, and the site includes most of Cockspur Island and all of the adjacent McQueens Island.
+**Story** (43 words): Sesquicentennial State Park is located in the Sandhills region of South Carolina. The state park covers 1,419 acres and was established due to Columbia's Sesquicentennial Celebration in 1936. It includes a 30-acre lake and 12 miles of trails for hiking and mountain biking.
 
-**Why it matters** (31 words): The national monument preserves Fort Pulaski, where the Union Army successfully tested rifled cannons in 1862, rendering brick fortifications obsolete. It was also made a final destination on the Underground Railroad.
+**Why it matters** (26 words): The park provides a natural habitat for various wildlife species including white-tailed deer, eastern gray squirrels, and North American beavers. It also features a 30-acre lake.
 
-## Fredericksburg and Spot. National Military Park (`usfredericksburgandspotn`)
+## Waccamaw National Wildlife Refuge (`scwaccamawnational`)
 
-**Story** (30 words): Fredericksburg and Spot. National Military Park is a forest located in Virginia, USA. It is home to plants and animals such as mountain laurel, white oak, and the northern cardinal.
+**Story** (38 words): Waccamaw National Wildlife Refuge is located in South Carolina, USA, and contains lands adjacent to the Pee Dee River, the Little Pee Dee River, and the Waccamaw River near their confluence. Established in 1997, it covers 22,931 acres.
 
-**Why it matters** (20 words): The park protects a forest ecosystem that supports various plant and animal species on the official checklist for the park.
+**Why it matters** (24 words): It preserves valuable undeveloped coastal wetland and adjacent uplands that provide habitats for wildlife. Among the species protected there is the endangered red-cockaded woodpecker.
 
-## Gateway National Recreation Area (`usgatewaynationalrecreat`)
+## Woods Bay State Park (`scwoodsbay`)
 
-**Story** (41 words): Gateway National Recreation Area is a 26,607-acre national recreation area located in New York City and Monmouth County, New Jersey. Created in 1972, it provides recreational opportunities like ocean swimming, bird watching, boating, hiking, and camping in a dense urban environment.
+**Story** (40 words): Woods Bay State Park is located near the town of Olanta in Florence County, South Carolina. The state park contains some of the last remaining large Carolina Bays, which are relict thermokarst lakes that formed several thousands of years ago.
 
-**Why it matters** (34 words): It preserves and protects scarce or unique natural, cultural, and recreational resources, representing some of the last remnants of the original shoreline. It also serves as a nesting area for the threatened piping plover.
+**Why it matters** (23 words): The park contains a boardwalk through a cypress-tupelo swamp. Activities available at the park include picnicking, fishing, hiking, bird watching, geocaching, and canoeing.
 
-## George Washington Memorial Parkway (`usgeorgewashingtonmemori`)
+## Custer State Park (`sdcuster`)
 
-**Story** (28 words): The George Washington Memorial Parkway is a forest spanning the District of Columbia, Maryland, and Virginia, United States. It runs along the south bank of the Potomac River.
+**Story** (51 words): Custer State Park is a South Dakota State Park and wildlife reserve in the Black Hills of the United States. Located in Custer County, the park is South Dakota's first and largest state park, covering an area of over 71,000 acres of varied terrain including rolling prairie grasslands and rugged mountains.
 
-**Why it matters** (16 words): The parkway provides protection for the Potomac Palisades and connects various historic sites and natural areas.
+**Why it matters** (34 words): Thirty-six bison were bought in 1914 to begin a herd, creating one of the earliest public efforts to preserve the species. Those animals became the foundation for many modern bison herds across the USA.
 

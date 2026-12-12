@@ -1,0 +1,21 @@
+{
+ "story": "Woods Bay State Park is located near the town of Olanta in Florence County, South Carolina. The state park contains some of the last remaining large Carolina Bays, which are relict thermokarst lakes that formed several thousands of years ago.",
+ "matters": "The park contains a boardwalk through a cypress-tupelo swamp. Activities available at the park include picnicking, fishing, hiking, bird watching, geocaching, and canoeing.",
+ "id": "scwoodsbay",
+ "name": "Woods Bay State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2154,
+  "candidatesTokenCount": 102,
+  "totalTokenCount": 2256,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2154
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T19:16:46+00:00"
+}

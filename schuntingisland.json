@@ -1,0 +1,21 @@
+{
+ "story": "Hunting Island State Park is a 5,000-acre secluded semitropical barrier island located in South Carolina, United States, and has been classified as a state park since 1935. It is known for its natural environment, a dense maritime forest, and a 19th-century lighthouse. The island is home to wildlife including loggerhead turtles, deer, alligators, raccoons, and herons.",
+ "matters": "The island remains a preserve for abundant wildlife and is a part of the ACE Basin estuarine reserve area. Each summer, loggerhead turtle hatchlings emerge from the sand and walk out to the ocean.",
+ "id": "schuntingisland",
+ "name": "Hunting Island State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3298,
+  "candidatesTokenCount": 139,
+  "totalTokenCount": 3437,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3298
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T19:13:35+00:00"
+}

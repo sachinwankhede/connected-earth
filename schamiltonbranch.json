@@ -1,0 +1,21 @@
+{
+ "story": "Hamilton Branch State Park is located near the town of Plum Branch in McCormick County, South Carolina, USA. It sits on a 731-acre peninsula in Lake Strom Thurmond. The park became part of the South Carolina State Park Service in 1972.",
+ "matters": "A short bike trail provides access to the Steven's Creek Bike Trail. The park is a popular spot for geocaching, fishing and bird watching.",
+ "id": "schamiltonbranch",
+ "name": "Hamilton Branch State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2383,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 2480,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2383
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T19:13:02+00:00"
+}

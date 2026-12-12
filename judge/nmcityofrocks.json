@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts are accurate based on the source material and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "City of Rocks State Park is a state park in New Mexico, consisting of large sculptured rock formations in the shape of pinnacles or boulders rising as high as 40 feet. The bedrock forming the park was created 34.9 million years ago by a volcanic eruption.",
+ "matters": "The park itself is situated within the Chihuahuan Desert, whose land boasts diverse vegetation including over 10 species of cacti, and it is home to a wide range of wildlife.",
+ "id": "nmcityofrocks",
+ "name": "City of Rocks State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2910,
+  "candidatesTokenCount": 43,
+  "totalTokenCount": 2953,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2910
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T19:17:50+00:00"
+}

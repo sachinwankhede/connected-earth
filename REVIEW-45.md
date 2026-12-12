@@ -1,5 +1,11 @@
 # REVIEW-45.md
 
+## Maumee Bay State Park (`ohmaumeebay`)
+
+**Story** (40 words): Maumee Bay State Park is a public recreation area located in Ohio, United States. It covers 1,336 acres on the shores of Lake Erie. The site was acquired by the state in 1974 and became a state park in 1975.
+
+**Why it matters** (15 words): Major features of the state park include a nature center and a two-mile-long interpretive boardwalk.
+
 ## Mosquito Creek State Park (`ohmosquitocreek`)
 
 **Story** (24 words): Mosquito Creek State Park is located in Ohio, USA. It is home to many recorded species including the Canada goose, Mallard, and White-tailed deer.
@@ -83,10 +89,4 @@
 **Story** (27 words): Hugo Lake State Park is located in Oklahoma, USA, and currently covers 289 acres. The park offers cabins, hiking trails, and a 56-slip marina on Hugo Lake.
 
 **Why it matters** (32 words): Areas at the lake administered by the Oklahoma Department of Wildlife Conservation and managed by the US Army Corps of Engineers are home to white tail deer, waterfowl, mink, fox, and beaver.
-
-## Lake Eufaula State Park (`oklakeeufula`)
-
-**Story** (52 words): Lake Eufaula State Park is a 2,853-acre Oklahoma state park located in McIntosh County, Oklahoma on Lake Eufaula. Created in 1965, the park was formerly known as Fountainhead State Park before changing its name in 2002. It features a swimming area with a beach, boat ramps, and the Deep Fork Nature Center.
-
-**Why it matters** (23 words): The park provides a home for various local wildlife species recorded within the area, such as the Northern Cardinal and the Tufted Titmouse.
 

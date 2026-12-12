@@ -1,5 +1,11 @@
 # REVIEW-42.md
 
+## Lincoln National Forest (`nmlincolnnationalf`)
+
+**Story** (45 words): Lincoln National Forest is located in southern New Mexico, covering 1.1 million acres. Established in 1902 as the Lincoln Forest Reserve, it contains three major mountain ranges: Sacramento, Guadalupe, and Capitan. The area includes environments ranging from desert to heavily forested mountains and sub-alpine grasslands.
+
+**Why it matters** (32 words): The lands of the Lincoln National Forest contribute clean air, water, and soil to the environment. They include important local timber resources, protected wilderness areas, and popular recreation and winter sports areas.
+
 ## Living Desert State Park (`nmlivingdesert`)
 
 **Story** (25 words): Living Desert State Park is located in New Mexico, USA. It is home to various species such as the vine-cactus, cowtongue cactus, and white-tailed deer.
@@ -83,10 +89,4 @@
 **Story** (58 words): Walker Lake State Recreation Area was a recreation area of Nevada, United States, located on the south west shore of Walker Lake. The area was previously protected as a Nevada State Park featuring a boat launch and picnic tables. Currently, the Bureau of Land Management manages three campgrounds along the western shore as the Walker Lake Recreation Area.
 
 **Why it matters** (21 words): It is situated within the Great Basin, and located north of the town of Hawthorne, on U.S. Route 95 in Nevada.
-
-## Washoe Lake State Park (`nvwashoelake`)
-
-**Story** (42 words): Washoe Lake State Park occupies over 3,700 acres on the southeast shore of Washoe Lake in Washoe County, Nevada. Opened in 1977, the state park preserves the scenic beauty of the area. Commonly seen wildlife include mule deer, hawk, coyotes, and eagles.
-
-**Why it matters** (26 words): Its protected status ensures that the park will remain in its natural state for years to come despite the encroaching cities of Reno and Carson City.
 

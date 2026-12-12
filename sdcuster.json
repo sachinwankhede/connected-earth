@@ -1,0 +1,21 @@
+{
+ "story": "Custer State Park is a South Dakota State Park and wildlife reserve in the Black Hills of the United States. Located in Custer County, the park is South Dakota's first and largest state park, covering an area of over 71,000 acres of varied terrain including rolling prairie grasslands and rugged mountains.",
+ "matters": "Thirty-six bison were bought in 1914 to begin a herd, creating one of the earliest public efforts to preserve the species. Those animals became the foundation for many modern bison herds across the USA.",
+ "id": "sdcuster",
+ "name": "Custer State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2719,
+  "candidatesTokenCount": 118,
+  "totalTokenCount": 2837,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2719
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T19:17:02+00:00"
+}

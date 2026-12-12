@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts are accurate to the source material and appropriate for the target audience.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Caballo Lake State Park is a state park of New Mexico, United States, located on the Rio Grande. Caballo Lake was created in the 1930s when the Caballo Dam was built across the Rio Grande.",
+ "matters": "The primary attraction of the lake is fishing, with bass and walleye fishing most popular.",
+ "id": "nmcaballolake",
+ "name": "Caballo Lake State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1811,
+  "candidatesTokenCount": 32,
+  "totalTokenCount": 1843,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1811
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T19:17:19+00:00"
+}

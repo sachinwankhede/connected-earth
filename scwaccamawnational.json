@@ -1,0 +1,21 @@
+{
+ "story": "Waccamaw National Wildlife Refuge is located in South Carolina, USA, and contains lands adjacent to the Pee Dee River, the Little Pee Dee River, and the Waccamaw River near their confluence. Established in 1997, it covers 22,931 acres.",
+ "matters": "It preserves valuable undeveloped coastal wetland and adjacent uplands that provide habitats for wildlife. Among the species protected there is the endangered red-cockaded woodpecker.",
+ "id": "scwaccamawnational",
+ "name": "Waccamaw National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3136,
+  "candidatesTokenCount": 100,
+  "totalTokenCount": 3236,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3136
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T19:16:30+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Sesquicentennial State Park is located in the Sandhills region of South Carolina. The state park covers 1,419 acres and was established due to Columbia's Sesquicentennial Celebration in 1936. It includes a 30-acre lake and 12 miles of trails for hiking and mountain biking.",
+ "matters": "The park provides a natural habitat for various wildlife species including white-tailed deer, eastern gray squirrels, and North American beavers. It also features a 30-acre lake.",
+ "id": "scsesquicentennial",
+ "name": "Sesquicentennial State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2587,
+  "candidatesTokenCount": 123,
+  "totalTokenCount": 2710,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2587
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T19:16:14+00:00"
+}

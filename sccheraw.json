@@ -1,0 +1,21 @@
+{
+ "story": "Cheraw State Park is located in the northeast corner of the U.S. state of South Carolina. It is the oldest State Park in the South Carolina Park System and the largest originating from the Civilian Conservation Corps. This large park is best known for its championship 18-hole golf course and Lake Juniper.",
+ "matters": "The park provides a home for wildlife such as white-tailed deer, fox squirrels, and multiple bird species. Visitors can find catfish, bass, and bream in the lake.",
+ "id": "sccheraw",
+ "name": "Cheraw State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2401,
+  "candidatesTokenCount": 115,
+  "totalTokenCount": 2516,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2401
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T19:12:14+00:00"
+}
