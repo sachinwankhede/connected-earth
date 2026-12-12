@@ -91,6 +91,38 @@
   },
   "tried": "2026-12-08"
  },
+ "Aquatic insect": {
+  "attempts": 1,
+  "hold_until": "2027-01-11",
+  "reason": "row",
+  "steps": {
+   "conservation": {
+    "detail": "taxon rows only",
+    "result": "skipped"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (Public domain, uploaThis water beetle is liked byded by Azwaldo at en.wikipedia)",
+    "result": "found"
+   },
+   "row": {
+    "detail": "no tl",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Aquatic insects or water insects live some portion of their life cycle in the wa",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "taxon rows only",
+    "result": "skipped"
+   }
+  },
+  "tried": "2026-12-12"
+ },
  "Ardisia cornudentata": {
   "attempts": 2,
   "hold_until": "2027-01-07",
@@ -331,6 +363,42 @@
   },
   "tried": "2026-12-08"
  },
+ "Centrostephanus rodgersii": {
+  "attempts": 1,
+  "hold_until": "2027-01-11",
+  "reason": "row",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 3.0, Peter Southwood)",
+    "result": "found"
+   },
+   "row": {
+    "detail": "the name 'Long-spined sea urchin' is already the name of row diadema-antillarum (an accent or gray/grey is the same name)",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Centrostephanus rodgersii, commonly known as the long-spined sea urchin, is a sp",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Centrostephanus rodgersii (A.Agassiz, 1864)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "2 (given)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-12"
+ },
  "Cerastium cerastioides": {
   "attempts": 1,
   "hold_until": "2027-01-07",
@@ -426,6 +494,30 @@
    }
   },
   "tried": "2026-12-08"
+ },
+ "Connecticut River": {
+  "attempts": 1,
+  "hold_until": "2027-01-11",
+  "reason": "place",
+  "steps": {
+   "identity": {
+    "detail": "conflict: no row (matched by place: the page is the article of xusct)",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-12"
+ },
+ "Crater Lake": {
+  "attempts": 1,
+  "hold_until": "2027-01-11",
+  "reason": "place",
+  "steps": {
+   "identity": {
+    "detail": "conflict: no row (matched by place: the page is the article of npcraterlake)",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-12"
  },
  "Crossopetalum uragoga": {
   "attempts": 3,
@@ -550,6 +642,38 @@
    }
   },
   "tried": "2026-12-08"
+ },
+ "Dung beetle": {
+  "attempts": 1,
+  "hold_until": "2027-01-11",
+  "reason": "row",
+  "steps": {
+   "conservation": {
+    "detail": "taxon rows only",
+    "result": "skipped"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 3.0, Axel Strauß)",
+    "result": "found"
+   },
+   "row": {
+    "detail": "no tl",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Dung beetles are beetles that feed on feces. All species of dung beetle belong t",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "taxon rows only",
+    "result": "skipped"
+   }
+  },
+  "tried": "2026-12-12"
  },
  "Euphorbia drummondii": {
   "attempts": 1,
@@ -678,6 +802,18 @@
    }
   },
   "tried": "2026-12-08"
+ },
+ "Galápagos Islands": {
+  "attempts": 1,
+  "hold_until": "2027-01-11",
+  "reason": "place",
+  "steps": {
+   "identity": {
+    "detail": "conflict: no row (matched by place: the page is the article of galapagos)",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-12"
  },
  "Geranium arabicum": {
   "attempts": 3,
@@ -958,6 +1094,42 @@
    }
   },
   "tried": "2026-12-08"
+ },
+ "Lobelia deckenii": {
+  "attempts": 1,
+  "hold_until": "2027-01-11",
+  "reason": "row",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 3.0, Mehmet Karatay)",
+    "result": "found"
+   },
+   "row": {
+    "detail": "the name 'Giant lobelia' is already the name of row lobelia-rhynchopetalum (an accent or gray/grey is the same name)",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Lobelia deckenii is a species of flowering plant in the family Campanulaceae. It",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Lobelia deckenii (Asch.) Hemsl.",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-12"
  },
  "Macronus gularis": {
   "attempts": 1,
@@ -1335,6 +1507,38 @@
   },
   "tried": "2026-12-08"
  },
+ "Penaeus monodon": {
+  "attempts": 1,
+  "hold_until": "2027-01-11",
+  "reason": "row",
+  "steps": {
+   "conservation": {
+    "detail": "taxon rows only",
+    "result": "skipped"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY 3.0, division, CSIRO)",
+    "result": "found"
+   },
+   "row": {
+    "detail": "no tl",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Penaeus monodon, commonly known as the giant tiger prawn, Asian tiger shrimp, bl",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "taxon rows only",
+    "result": "skipped"
+   }
+  },
+  "tried": "2026-12-12"
+ },
  "Poa macrocalyx": {
   "attempts": 3,
   "hold_until": "2027-01-07",
@@ -1587,6 +1791,42 @@
   },
   "tried": "2026-12-08"
  },
+ "Salix pulchra": {
+  "attempts": 1,
+  "hold_until": "2027-01-11",
+  "reason": "row",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY 4.0, Поспелов И. Н.)",
+    "result": "found"
+   },
+   "row": {
+    "detail": "the name 'Tealeaf willow' is already the name of row salix-planifolia (an accent or gray/grey is the same name)",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Salix pulchra is a species of flowering plant in the willow family, known by the",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Salix pulchra Cham.",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-12"
+ },
  "Silene abyssinica": {
   "attempts": 3,
   "hold_until": "2027-01-07",
@@ -1798,6 +2038,38 @@
    }
   },
   "tried": "2026-12-07"
+ },
+ "Stenocara gracilipes": {
+  "attempts": 1,
+  "hold_until": "2027-01-11",
+  "reason": "row",
+  "steps": {
+   "conservation": {
+    "detail": "taxon rows only",
+    "result": "skipped"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 3.0, Hans Hillewaert)",
+    "result": "found"
+   },
+   "row": {
+    "detail": "no tl",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Stenocara gracilipes, the racingstripe darkling beetle, is a species of beetle t",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "taxon rows only",
+    "result": "skipped"
+   }
+  },
+  "tried": "2026-12-12"
  },
  "Stipa bomanii": {
   "attempts": 1,
