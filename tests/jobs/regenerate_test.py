@@ -27,6 +27,28 @@ class Missing(unittest.TestCase):
     def test_nothing_is_reported_when_every_species_has_a_row(self): self.assertEqual(T.missing(PLACE, gen(), ROWS), [])
 
 
+class BaseNodes(unittest.TestCase):   # #1544: regenerate adds the sunlight node a place lacks
+    TAB = {'sunlight': {'sk': 'resource', 'cat': 'abiotic'}, 'quercus': {'sk': 'taxon', 'tl': 1}, 'bryum': {'sk': 'taxon', 'tl': 1}, 'cervus': {'sk': 'taxon', 'tl': 2}}
+
+    def place(self, **kw):
+        p = {'nodes': [{'id': 'oak', 'sp': 'quercus', 'xh': .3}, {'id': 'moss', 'sp': 'bryum', 'xh': .4}, {'id': 'deer', 'sp': 'cervus', 'xh': .6}], 'raw': [['oak', 'deer'], ['moss', 'deer']]}
+        p.update(kw); return p
+
+    def test_a_place_with_no_sunlight_gets_the_node_linked_to_each_plant_only(self):
+        nodes, raw = T.base_nodes(self.place(), self.TAB)
+        self.assertEqual(nodes, [{'id': 'sun', 'sp': 'sunlight', 'xh': 0.12}])
+        self.assertEqual(raw, [['sun', 'oak', 'r'], ['sun', 'moss', 'r']])   # the animal is not linked to the sun
+
+    def test_nothing_is_added_when_the_place_has_sunlight_or_no_plant(self):
+        have = self.place(); have['nodes'].append({'id': 'sun', 'sp': 'sunlight', 'xh': .1})
+        self.assertEqual(T.base_nodes(have, self.TAB), ([], []))
+        self.assertEqual(T.base_nodes(self.place(nodes=[{'id': 'deer', 'sp': 'cervus', 'xh': .6}]), self.TAB), ([], []))   # a node with no link would break N3
+
+    def test_the_id_does_not_clash_with_a_node_of_the_place(self):
+        p = self.place(); p['nodes'].append({'id': 'sun', 'sp': 'cervus', 'xh': .9})
+        self.assertEqual(T.base_nodes(p, self.TAB)[0][0]['id'], 'sun2')
+
+
 class Merge(unittest.TestCase):
     def test_adds_a_species_with_a_sourced_link_and_its_sun_link(self):
         n, r, ev, added = T.merge(PLACE, gen(), ROWS)

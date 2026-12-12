@@ -2,7 +2,7 @@
 """regenerate.py: look for new data for places that already exist and make them better (#1326; owner 6 Dec: "regenerate .. looks for new data for existing place and makes it better, follows all rules"). One operation of the place writer (lib/places.py): `merge` is the pure step, the web is built by jobs/addplace.py `build_web` with today's rules (species from the outline plus 2 km, GloBI and Wikipedia links).
 For a place that misses a P7 floor, the species recorded in its area (jobs/draft.py: outline plus 2 km, else the circle) and who eats whom (GloBI, Wikipedia `w`) are built in a scratch folder like a new place. `merge` then adds only what the place does not have: a species with a row of the master list and at least one eating link that carries evidence, with that link and its evidence, and for a plant the link from the sun. Nothing without a source, nothing removed, no node left without a link; the writer refuses the result if admission gets worse.
 Shared steps (owner 9 Dec, #1456: regenerate reuses, never copies): the search shape is `search_shape` (over jobs/draft.py), a species in a shape is `gbif_record`, the list of a place's species is `lib/place_inputs.species_of`; a new mode calls these.
-Usage: regenerate.py --ids "madagascar|labigcypress" (`id:km` gives a search radius for a place with no outline; `id:check` reports the species of a place with no sighting inside its outline plus 2 km (Rule 1, nothing written); `id:auto` takes it from the place's area on Wikidata, 6 km when none is on record, none when over 50 km) [--dry] [--out result.json]   (run from the repository root)"""
+Usage: regenerate.py --ids "madagascar|labigcypress" (`id:km` gives a search radius for a place with no outline; `id:base` adds the sunlight node a place lacks (#1544); `id:check` reports the species of a place with no sighting inside its outline plus 2 km (Rule 1, nothing written); `id:auto` takes it from the place's area on Wikidata, 6 km when none is on record, none when over 50 km) [--dry] [--out result.json]   (run from the repository root)"""
 import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
@@ -38,6 +38,16 @@ def merge(place, gen, rows, cap=34):
         slim = dict(gen, nodes=[n for n in gen['nodes'] if n['id'] in allow or n['id'] not in cand])
         return merge(place, slim, rows, cap=None)
     return nodes, raw, ev, sorted(cand[g]['id'] for g in cand if g in keep)
+
+
+def base_nodes(place, tab):
+    """([nodes], [raw links]) that give `place` the sunlight node it lacks (#1544, owner 12 Dec: regenerate adds nodes too): the energy source of every food web, valid for every place, so it needs no source. It is linked to each plant of the place the way jobs/autogen.py links a new place (`r`, a resource link, no feeding record). Nothing is added when the place has a sunlight node or has no plant to link (a node with no link would break N3). Rainfall and soil are not added here: older places carry specific nodes for them (monsoon rain, acidic forest soil) and a generic one would duplicate those."""
+    if any(n.get('sp') == 'sunlight' for n in place.get('nodes') or []) or 'sunlight' not in tab: return [], []
+    plants = [n['id'] for n in place['nodes'] if (tab.get(n.get('sp')) or {}).get('tl') == 1 and (tab.get(n.get('sp')) or {}).get('sk') in ('taxon', 'group')]   # a producer group (phytoplankton) takes sunlight too
+    if not plants: return [], []
+    ids = {n['id'] for n in place['nodes']}; nid = 'sun'; k = 2
+    while nid in ids: nid = 'sun%d' % k; k += 1
+    return [{'id': nid, 'sp': 'sunlight', 'xh': 0.12}], [[nid, x, 'r'] for x in plants]
 
 
 def cd_links(place, tab, pairs):
@@ -278,6 +288,11 @@ def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, 
         want = (radii or {}).get(pid)
         if isinstance(want, tuple) and want[0] == 'wiki':   # `id:wiki=Latin name,Latin name`: what Wikipedia says about those species at this place, nothing is written
             out.append(dict(id=pid, status='checked', stage=p.get('stage', 'main'), wiki=wiki_evidence(p, want[1]))); continue
+        if want == 'base':   # `id:base` (#1544): the sunlight node a place lacks, with its links to the plants; nothing else changes
+            bn, br = base_nodes(p, tab)
+            if not bn: out.append({'id': pid, 'status': 'unchanged', 'reason': 'has a sunlight node or no plant to link'}); continue
+            r = w.update(pid, promote(w, p, {'nodes': list(p['nodes']) + bn, 'raw': list(p.get('raw') or []) + br}), dry=dry)
+            out.append({'id': pid, 'status': r['status'], 'added': [n['id'] for n in bn], 'links': len(br), 'reason': r.get('reason'), 'errors': r.get('errors')}); continue
         if want == 'evidence':   # `id:evidence`: only the area evidence is recorded (no species, no link, no stage change)
             out.append(evidence_only(p, rings, root, dry, evidence)); continue
         if want == 'check':   # `id:check`: Rule 1 for what is stored, nothing is built or written
@@ -330,7 +345,7 @@ def main(argv=None):
     a = ap.parse_args(argv); ids = []; radii = {}
     for t in [i for i in a.ids.split('|') if i]:   # `id` or `id:km`
         i, _, km = t.partition(':'); ids.append(i)
-        if km in ('auto', 'check', 'evidence'): radii[i] = km; continue
+        if km in ('auto', 'check', 'evidence', 'base'): radii[i] = km; continue
         if km.startswith('wiki='): radii[i] = ('wiki', [x.strip() for x in km[5:].split(',') if x.strip()]); continue
         if km:
             try: radii[i] = float(km)
