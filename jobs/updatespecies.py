@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """updatespecies.py: change fields of existing species, group or resource rows through the row writer (lib/rows.py, #1214). Every data rule is checked at that one door; a refused change writes nothing for that row and is recorded in data/ledger/rows.json.
-Usage: updatespecies.py --changes '[{"sid": "canis-lupus", "set": {"name": "Gray wolf"}}, ...]' | --file changes.json  [--dry] [--out result.json]   (run from the repository root)
+Usage: updatespecies.py --changes '[{"sid": "canis-lupus", "set": {"name": "Gray wolf"}}, ...]'  (a line {"sid", "set": {"stage": "pilot"}, "remove_nodes": true} also takes the species out of every main place, #1443) | --file changes.json  [--dry] [--out result.json]   (run from the repository root)
 Many rows in one run: the lines that pass are applied and the refused ones are reported with the reason (one bad line does not block the others). Only the fields in rows.EDITABLE can change (not `sid`, R12).
 Exit 0 when at least one line was applied or nothing needed changing, or a dry run; exit 1 when every line was refused or the input is wrong."""
 import argparse, json, os, sys
@@ -17,9 +17,39 @@ def parse(text):
     return items
 
 
+def leave_main_places(root, sid, dry):
+    """Setting `stage: pilot` on a row (owner 12 Dec, #1443: a species without a picture goes to pilot, it is not deleted): a main place may not use it, so its nodes leave every main place through the
+    place writer (lib/places.py), with their links and evidence. A place that then falls below a floor goes back to pilot itself (missing data is allowed in pilot). Returns ([{place, status, pilot}], error or None);
+    a place whose tip is this species is not touched and the line is refused (a tip cannot be dropped)."""
+    import places as P
+    pl = P.Places(root); out = []
+    for pid, e in sorted(pl.places.items()):
+        if e.get('stage') == 'pilot': continue
+        drop = {n['id'] for n in e.get('nodes') or [] if n.get('sp') == sid}
+        if not drop: continue
+        if (e.get('tip') or {}).get('id') in drop: return out, 'the tip of %s is this species: it cannot leave the place' % pid
+        ch = {'nodes': [n for n in e['nodes'] if n['id'] not in drop], 'raw': [r for r in e.get('raw') or [] if r[0] not in drop and r[1] not in drop],
+              'ev': {k: v for k, v in (e.get('ev') or {}).items() if k.split('>')[0] not in drop and k.split('>')[-1] not in drop}}
+        r = pl.update(pid, ch, dry=dry); pilot = False
+        if r['status'] == 'refused' and r.get('reason') in ('admission', 'place'):   # it would fall below a floor on main: it goes back to pilot
+            r = pl.update(pid, dict(ch, stage='pilot'), dry=dry); pilot = True
+        if r['status'] == 'refused': return out, 'place %s refused: %s' % (pid, '; '.join(r.get('errors') or [r.get('reason') or '']))
+        out.append({'place': pid, 'status': r['status'], 'pilot': pilot})
+    return out, None
+
+
 def run(root, items, dry=False):
-    w = R.Rows(root, creation_ledger.Ledger('rows', root))
-    return [w.update(i['sid'], i['set'], dry=dry) for i in items]
+    w = R.Rows(root, creation_ledger.Ledger('rows', root)); out = []
+    for i in items:
+        moved = []
+        if i['set'].get('stage') == 'pilot' and i.get('remove_nodes'):
+            moved, err = leave_main_places(root, i['sid'], dry)
+            if err: out.append({'kind': 'species', 'op': 'update', 'status': 'refused', 'id': i['sid'], 'dry': dry, 'errors': [err], 'places': moved}); continue
+            if not dry: w = R.Rows(root, creation_ledger.Ledger('rows', root))   # the place writer rewrote the places: read the rows again
+        r = w.update(i['sid'], i['set'], dry=dry)
+        if moved: r = dict(r, places=moved)
+        out.append(r)
+    return out
 
 
 def main(argv=None):
