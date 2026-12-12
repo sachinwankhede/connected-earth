@@ -102,7 +102,9 @@ class SpeciesRows:
         sid = self.new_sid(kind, cand.get('latin'), cand.get('name') or cand['wiki'])
         steps, row, commit = gather(cand, sid)
         steps = {'identity': {'result': 'found', 'detail': 'new'}, **steps}
-        needed = contracts.SPECIES_REQUIRED[kind]
+        pilot = bool(cand.get('pilot'))   # owner 12 Dec (#1443): a pilot row needs no picture; it is marked stage pilot and may be used by no place
+        needed = [x for x in contracts.SPECIES_REQUIRED[kind] if not (pilot and x == 'picture')]
+        if pilot and row is not None: row = dict(row, stage='pilot')
         failed = [s for s in needed if steps.get(s, {}).get('result') != 'found']
         if failed:
             self._refuse(ledger, key, steps, failed[0], day, dry)
