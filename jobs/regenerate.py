@@ -201,6 +201,29 @@ def gbif_record(key, wkt, getj=None):
     return d.get('count', len(r)), (r[0].get('key') if r else None)
 
 
+def genus_candidates(place, rings, root, getj=None, km=6.0, top=5, have=None):
+    """`id:genus` (stage 1 of replacing genus rows, owner 13 Dec; nothing is written): for each genus-rank row of the place with no real area evidence, the species of that genus that GBIF records inside the place's shape, most recorded first (at most `top`). Each carries its taxon key, its record count, the GBIF name and `row`, the species row of the master list with that key (None when the species has no row yet). Returns {genus row: [candidate]} and the number of rows that are not genus rank (no taxonomy, a group or a subspecies), which this mode leaves alone."""
+    import urllib.parse, species as _sp, place_inputs
+    getj = getj or _gbif_json
+    wkt, shape = search_shape(place, rings, km)
+    tax = json.load(open(os.path.join(root, 'data', 'species', 'taxonomy.json')))
+    by_key = {int(t['key']): s for s, t in tax.items() if t.get('rank') == 'SPECIES' and t.get('key')}
+    have = have if have is not None else ((place_inputs.PlaceInputs(root).recs.get(place['id']) or {}).get('area') or {})
+    out, other = {}, 0
+    for sid in place_inputs.species_of(place, _sp_rows(root)):
+        if place_inputs._evidence_ok(have.get(sid)): continue
+        t = tax.get(sid) or {}
+        if t.get('rank') != 'GENUS' or not t.get('key'): other += 1; continue
+        d = getj('https://api.gbif.org/v1/occurrence/search?limit=0&hasCoordinate=true&occurrenceStatus=PRESENT&taxonKey=%d&geometry=%s&facet=speciesKey&facetLimit=%d' % (int(t['key']), urllib.parse.quote(wkt), top))
+        counts = (((d or {}).get('facets') or [{}])[0]).get('counts', [])
+        c = []
+        for x in counts[:top]:
+            k = int(x['name']); nm = (getj('https://api.gbif.org/v1/species/%d' % k) or {}).get('canonicalName') if k not in by_key else None
+            c.append({'key': k, 'records': x['count'], 'name': nm or (tax[by_key[k]].get('gname') if k in by_key else None), 'row': by_key.get(k)})
+        out[sid] = c
+    return out, other
+
+
 def _sp_rows(root):
     import place_inputs
     return place_inputs._tab(root)
@@ -293,6 +316,9 @@ def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, 
             if not bn: out.append({'id': pid, 'status': 'unchanged', 'reason': 'has a sunlight node or no plant to link'}); continue
             r = w.update(pid, promote(w, p, {'nodes': list(p['nodes']) + bn, 'raw': list(p.get('raw') or []) + br}), dry=dry)
             out.append({'id': pid, 'status': r['status'], 'added': [n['id'] for n in bn], 'links': len(br), 'reason': r.get('reason'), 'errors': r.get('errors')}); continue
+        if want == 'genus':   # `id:genus`: the species of each genus row that GBIF records in the place; nothing is written
+            g, other = genus_candidates(p, rings, root)
+            out.append({'id': pid, 'status': 'checked', 'stage': p.get('stage', 'main'), 'genus': g, 'not_genus': other}); continue
         if want == 'evidence':   # `id:evidence`: only the area evidence is recorded (no species, no link, no stage change)
             out.append(evidence_only(p, rings, root, dry, evidence)); continue
         if want == 'check':   # `id:check`: Rule 1 for what is stored, nothing is built or written
@@ -345,7 +371,7 @@ def main(argv=None):
     a = ap.parse_args(argv); ids = []; radii = {}
     for t in [i for i in a.ids.split('|') if i]:   # `id` or `id:km`
         i, _, km = t.partition(':'); ids.append(i)
-        if km in ('auto', 'check', 'evidence', 'base'): radii[i] = km; continue
+        if km in ('auto', 'check', 'evidence', 'base', 'genus'): radii[i] = km; continue
         if km.startswith('wiki='): radii[i] = ('wiki', [x.strip() for x in km[5:].split(',') if x.strip()]); continue
         if km:
             try: radii[i] = float(km)
