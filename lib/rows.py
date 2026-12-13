@@ -150,8 +150,8 @@ class Rows:
             if bad: add('shape', 'fields an update may not set: %s' % ', '.join(bad))
         return errs
 
-    def main_problems(self, sid):
-        """[text]: why the row `sid` cannot be a main row (docs/ADD-SPECIES.md; the one definition): each step of contracts.SPECIES_REQUIRED for its kind is checked against what is stored, so a row is promoted by the same rules it is added by. Empty when it can be."""
+    def main_problems(self, sid, cached=False):
+        """[text]: why the row `sid` cannot be a main row (`cached=True` reads the stores once for a loop over many rows, as the dashboard does; the writers leave it off so they see what was just written) (docs/ADD-SPECIES.md; the one definition): each step of contracts.SPECIES_REQUIRED for its kind is checked against what is stored, so a row is promoted by the same rules it is added by. Empty when it can be."""
         import contracts
         r = self.tab.get(sid)
         if r is None: return ['no row %r' % sid]
@@ -159,17 +159,22 @@ class Rows:
         for step in contracts.SPECIES_REQUIRED.get(sk, ()):
             if step == 'picture':
                 if sk == 'resource':
-                    import node_photos; ok = node_photos.NodePhotos(self.root).has(node_photos.node_id(r.get('wiki') or ''))
+                    import node_photos
+                    if not cached or not hasattr(self, '_np'): self._np = node_photos.NodePhotos(self.root)
+                    ok = self._np.has(node_photos.node_id(r.get('wiki') or ''))
                 else:
-                    import species_photos; ok = species_photos.SpeciesPhotos(self.root).has(sid)
+                    import species_photos
+                    if not cached or not hasattr(self, '_sp'): self._sp = species_photos.SpeciesPhotos(self.root)
+                    ok = self._sp.has(sid)
                 if not ok: out.append('no picture')
             elif step == 'taxonomy':
                 def load(n):
                     try: return json.load(open(os.path.join(self.root, 'data', 'species', n), encoding='utf-8'))
                     except (OSError, ValueError): return {}
-                if not (load('taxonomy.json').get(sid) or {}).get('key') or sid in load('taxonomy_review.json'): out.append('no taxonomy')
+                if not cached or not hasattr(self, '_tax'): self._tax = (load('taxonomy.json'), load('taxonomy_review.json'))
+                if not (self._tax[0].get(sid) or {}).get('key') or sid in self._tax[1]: out.append('no taxonomy')
             elif step == 'summary':
-                if not (r.get('about') or '').strip(): out.append('no summary')
+                if not ((r.get('about') or '') + (r.get('desc') or '' if sk == 'resource' else '')).strip(): out.append('no summary')   # a soil, sun or water row keeps its one line in `desc` (the older ones have no `about`)
             elif step == 'trophic':
                 if r.get('tl') not in (1, 2, 3, 4): out.append('no trophic level')
         return out
