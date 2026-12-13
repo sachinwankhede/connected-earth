@@ -238,7 +238,6 @@ class Places:
         return all('%s>%s' % k not in ev or (ev['%s>%s' % k] or [''])[0] == 'a' for k in gone)
 
     # --- update
-    AREA_SOURCES = ('gbif', 'https://en.wikipedia.org/')
 
     def _area_problems(self, old, new, area):
         """Species a change adds to a place need evidence that they occur in its area (#1450, Rule 1). `area` is 'search' (the species came from a search of the area, as regenerate does) or {species row: evidence}, the evidence being 'gbif' (a sighting within 25 km, `regenerate id:check` `far`) or an English Wikipedia address that says it. Returns the problems, empty when every added species has some."""
@@ -246,7 +245,7 @@ class Places:
         added = sorted(set(place_inputs.species_of(new, self.tab)) - set(place_inputs.species_of(old, self.tab)))
         if not added or area == 'search': return []
         ev = area if isinstance(area, dict) else {}
-        return ['%s: no evidence that it occurs in the area (give area: {"%s": "gbif" or an en.wikipedia.org address})' % (x, x) for x in added if not str(ev.get(x) or '').startswith(self.AREA_SOURCES)]
+        return ['%s: no evidence that it occurs in the area (give area: {"%s": a GBIF record id gbif:<key>:<shape>:<occurrence id>, or an en.wikipedia.org address})' % (x, x) for x in added if not place_inputs._evidence_ok(ev.get(x))]
 
     def _record_area(self, place, area, old_sp):
         """Write the evidence for the species just added to data/place_inputs/<id>.json (#1453)."""

@@ -30,8 +30,20 @@ class T(unittest.TestCase):
         json.dump(place(extra={'nodes': [{'id': 'a', 'sp': 'sa'}, {'id': 'b', 'sp': 'sb'}, {'id': 'c', 'sp': 'sc'}]}), open(os.path.join(r, 'data', 'places', 'p.json'), 'w')); pi.stamp(r)
         self.assertEqual(pi.PlaceInputs(r).recs['p']['species'], ['sa', 'sb'])   # the baseline does not move
         errs = pi.PlaceInputs(r).check()[0]; self.assertEqual(len(errs), 1); self.assertIn('sc', errs[0])
-        x = pi.PlaceInputs(r); x.add_area('p', {'sc': 'gbif'}); x.commit(); self.assertEqual(pi.PlaceInputs(r).check()[0], [])
+        x = pi.PlaceInputs(r); x.add_area('p', {'sc': 'gbif'}); x.commit(); self.assertTrue(any('evidence is not' in e for e in pi.PlaceInputs(r).check()[0]))   # a bare `gbif` names no record (owner 13 Dec)
+        x = pi.PlaceInputs(r); x.add_area('p', {'sc': 'https://en.wikipedia.org/wiki/Sc'}); x.commit(); self.assertEqual(pi.PlaceInputs(r).check()[0], [])
         x = pi.PlaceInputs(r); x.add_area('p', {'sc': 'a blog'}); x.commit(); self.assertTrue(any('evidence is not' in e for e in pi.PlaceInputs(r).check()[0]))
+
+    def test_bare_search_evidence_and_unrecorded_baseline_species_only_fall(self):   # owner 13 Dec: ratchets
+        r = tree({'p': place()}); pi.stamp(r)   # baseline sa, sb with no evidence: 2 unrecorded
+        old = (pi.NO_EVIDENCE_LIMIT, pi.BARE_EVIDENCE_LIMIT)
+        try:
+            pi.NO_EVIDENCE_LIMIT = 2; self.assertEqual(pi.PlaceInputs(r).check()[0], [])
+            pi.NO_EVIDENCE_LIMIT = 1; self.assertTrue(any('no evidence that they occur' in e for e in pi.PlaceInputs(r).check()[0]))
+            pi.NO_EVIDENCE_LIMIT = 2; x = pi.PlaceInputs(r); x.add_area('p', {'sa': 'search'}); x.commit()
+            pi.BARE_EVIDENCE_LIMIT = 1; self.assertEqual(pi.PlaceInputs(r).check()[0], [])
+            pi.BARE_EVIDENCE_LIMIT = 0; self.assertTrue(any('bare word `search`' in e for e in pi.PlaceInputs(r).check()[0]))
+        finally: pi.NO_EVIDENCE_LIMIT, pi.BARE_EVIDENCE_LIMIT = old
 
     def test_gbif_evidence_needs_an_occurrence_id(self):   # #1456
         r = tree({'p': place()}); pi.stamp(r); os.makedirs(os.path.join(r, 'data', 'species')); json.dump({'sa': {'rank': 'SPECIES', 'key': 5}}, open(os.path.join(r, 'data', 'species', 'taxonomy.json'), 'w'))
