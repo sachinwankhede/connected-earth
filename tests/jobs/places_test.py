@@ -208,6 +208,21 @@ class Delete(Base):
         out = DP.cleanup(self.d, 'only p1 used it'); self.assertIn('ss03-x', out['rows']); self.assertFalse(self.exists('data/species/rows/ss/ss03-x.json'))
 
 
+class UpdateCleansNodePictures(unittest.TestCase):
+    def test_1600_an_update_drops_the_node_pictures_it_leaves_orphaned_and_a_dry_run_reports_only(self):   # as a delete does (#1383)
+        import io, contextlib
+        from unittest import mock
+        import updateplaces as UP, deleteplaces as DP
+        res = [{'id': 'p', 'status': 'updated'}]
+        for dry in (False, True):
+            with mock.patch.object(UP, 'run', return_value=res), mock.patch.object(DP, 'drop_orphan_node_pictures', return_value=['x:y']) as m, contextlib.redirect_stdout(io.StringIO()) as out:
+                UP.main(['--changes', '[{"id":"p","set":{"blurb":"b"}}]'] + (['--dry'] if dry else []))
+            m.assert_called_once_with('.', dry); self.assertIn('"node_pictures": ["x:y"]', out.getvalue())
+        with mock.patch.object(UP, 'run', return_value=[{'id': 'p', 'status': 'refused'}]), mock.patch.object(DP, 'drop_orphan_node_pictures') as m, contextlib.redirect_stdout(io.StringIO()):
+            UP.main(['--changes', '[{"id":"p","set":{"blurb":"b"}}]'])
+        m.assert_not_called()
+
+
 class RealData(unittest.TestCase):
     def test_every_existing_place_passes_the_checks_and_no_two_share_an_article(self):
         pl = P.Places(ROOT)

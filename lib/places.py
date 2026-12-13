@@ -265,6 +265,30 @@ class Places:
         import place_inputs
         pi = place_inputs.PlaceInputs(self.root); pi.add_area(place['id'], {x: ('search' if area == 'search' else area[x]) for x in added}); pi.commit()
 
+    def without(self, pid, sids):
+        """(changes, error): the nodes, links and evidence of place `pid` with every node of the species rows `sids` taken out, as `update` takes them (owner 13 Dec: one place for this, used by the species job that moves a row to pilot and by the swap of a genus row). A node that was linked and is left with no link goes too (N3: every node is linked), and a species that is the place's tip cannot go: the error says so and nothing is changed."""
+        e = self.places.get(pid)
+        if e is None: return None, 'no place %r' % pid
+        drop = {n['id'] for n in e.get('nodes') or [] if n.get('sp') in set(sids)}
+        if not drop: return {}, None
+        if (e.get('tip') or {}).get('id') in drop: return None, 'the tip of %s is this species: it cannot leave the place' % pid
+        raw = [r for r in e.get('raw') or [] if r[0] not in drop and r[1] not in drop]
+        was = {x for r in e.get('raw') or [] for x in r[:2]}   # a node that had no link before is not this job's to judge
+        while True:   # a node whose only links were to the dropped ones is left with none, so it goes too: a consumer whose only recorded food left, a resource that only fed the dropped plant
+            linked = {x for r in raw for x in r[:2]}; lone = {n['id'] for n in e['nodes'] if n['id'] not in drop and n['id'] in was and n['id'] not in linked}
+            if not lone: break
+            drop |= lone; raw = [r for r in raw if r[0] not in drop and r[1] not in drop]
+        if (e.get('tip') or {}).get('id') in drop: return None, 'the tip of %s would be left with no link: it cannot stay in the place' % pid
+        return {'nodes': [n for n in e['nodes'] if n['id'] not in drop], 'raw': raw,
+                'ev': {k: v for k, v in (e.get('ev') or {}).items() if k.split('>')[0] not in drop and k.split('>')[-1] not in drop}}, None
+
+    def drop_species(self, pid, sids, dry=False):
+        """Take the species rows `sids` out of one place (the swap of a genus row, once its replacement has joined). Refused, with nothing written, when the place would get worse (a floor, a link, a tip)."""
+        ch, err = self.without(pid, sids)
+        if err: return _res('update', 'refused', pid, dry, reason='drop', errors=[err])
+        if not ch: return _res('update', 'unchanged', pid, dry)
+        return self.update(pid, ch, dry=dry)
+
     def update(self, pid, changes, dry=False, area=None):
         if pid not in self.places: return _res('update', 'refused', pid, dry, reason='no such place', errors=['no place %r' % pid])
         bad = [k for k in changes if k not in EDITABLE]
