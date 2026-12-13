@@ -178,6 +178,18 @@ class LatinFromPage(unittest.TestCase):
         A.run([dict(self.NOLATIN, latin='Canis latrans var')], f, tree(), dry=True, now=DAY, log=lambda *a: None)
         self.assertIn(('conservation', 'Canis latrans var'), f.asked)
 
+    def test_a_species_title_whose_page_is_about_another_taxon_is_refused_not_added(self):   # 13 Dec: Festuca pseudovina redirected to Festuca pulchra, Sempervivum montanum to the genus
+        for page in ('Festuca pulchra', 'Sempervivum'):
+            f = LatinFake({'Festuca pseudovina': page})
+            res, _ = A.run([{'wiki': 'Festuca pseudovina', 'kind': 'taxon', 'latin': 'Festuca pseudovina', 'pilot': True}], f, tree(), dry=True, now=DAY, log=lambda *a: None)
+            self.assertEqual(res[0]['status'], 'refused'); self.assertIn('page:', res[0]['reason']); self.assertIn(page, res[0]['reason']); self.assertEqual(f.asked, [])
+
+    def test_a_page_about_the_same_taxon_or_with_no_taxon_name_is_not_refused_for_its_page(self):
+        for names in ({'Festuca pseudovina': 'festuca pseudovina'}, {}):
+            f = LatinFake(names)
+            res, _ = A.run([{'wiki': 'Festuca pseudovina', 'kind': 'taxon', 'latin': 'Festuca pseudovina', 'pilot': True}], f, tree(), dry=True, now=DAY, log=lambda *a: None)
+            self.assertFalse(str(res[0].get('reason') or '').startswith('page:'))
+
     def test_a_species_title_that_redirects_to_a_genus_makes_the_genus_row_on_the_genus_page(self):   # #1142
         f = LatinFake({'Achyrachaena mollis': 'Achyrachaena'})
         res, _ = A.run([{'wiki': 'Achyrachaena mollis', 'kind': 'taxon', 'tl': 1, 'ic': 'aspen'}], f, tree(), dry=True, now=DAY, log=lambda *a: None)
