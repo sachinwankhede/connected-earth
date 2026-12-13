@@ -152,9 +152,11 @@ def fixfirst(root, S, rows, nodes=None):
     for r in _tab.values():
         if r.get('stage') == 'pilot' and r.get('sk') == 'resource' and r.get('wiki'): concept_ids['pilot'].add(node_photos.node_id(r['wiki']))
     concept_ids['pilot'] -= concept_ids['main']   # a node concept a main place shows is main's
+    have_tiles = {}
     for st in ('main', 'pilot'):
         pre = ''   # the section already says main or pilot (owner, 12 Dec)
         tot = len(ps[st]); no_o = sum(1 for i in ps[st] if i in ow.miss_); no_s = sum(1 for i in ps[st] if not story_of.get(i)); no_n = sum(1 for c in concept_ids[st] if c not in npics)
+        have_tiles[st] = [('Place outlines', tot - no_o, tot), ('Place stories', tot - no_s, tot), ('Node pictures (soil, sun, water, climate...)', len(concept_ids[st]) - no_n, len(concept_ids[st]))]   # always shown, so a finished kind does not vanish from the page (owner, 12 Dec)
         missing += [dict(what=pre + w, count=c, have='%d of %d have one' % (n - c, n), done=n - c, total=n, fix=f, item='#887', who='job', stage=st) for w, c, n, f in (
             ('place outlines missing', no_o, tot, 'the weekly job retries'), ('place stories missing', no_s, tot, 'the story pipeline writes a batch every hour'), ('node pictures missing', no_n, len(concept_ids[st]), 'the weekly job retries')) if c]
         if no_env_s[st]: missing.append({'what': 'Places with no abiotic or no decomposer node', 'count': no_env_s[st], 'have': '%d of %d places' % (tot - no_env_s[st], tot), 'done': tot - no_env_s[st], 'total': tot, 'fix': 'add accurate nodes (regenerate adds a sunlight node to a place with plants)', 'item': '#1138', 'who': 'job', 'stage': st})
@@ -168,6 +170,8 @@ def fixfirst(root, S, rows, nodes=None):
     stats = [{'label': 'Species and group rows', 'value': kinds.get('taxon', 0) + kinds.get('group', 0)}, {'label': 'Other rows (soil, sun, water...)', 'value': kinds.get('resource', 0)}, {'label': 'Place nodes', 'value': main_nodes}, {'label': 'Places', 'value': pm['main']}, {'label': 'Places in pilot', 'value': pm['pilot']}, {'label': 'Places ready for main', 'value': pm['ready'], 'of': pm['pilot']}, {'label': 'Accepted by design', 'value': len(accepted_list(root, rows))}]
     stats += [{'label': k, 'value': ds[k]['have'], 'of': ds[k]['items']} for k in ('Place pictures', 'Species and group pictures') if k in ds]
     for r in stats: r['stage'] = 'pilot' if r['label'] in ('Places in pilot', 'Places ready for main') else 'main'
+    if 'Journey pictures' in ds: stats.append({'label': 'Journey pictures', 'value': ds['Journey pictures']['have'], 'of': ds['Journey pictures']['items'], 'stage': 'main'})
+    for st in ('main', 'pilot'): stats += [{'label': l, 'value': h, 'of': t, 'stage': st} for l, h, t in have_tiles.get(st, [])]
     stats += [{'label': 'Species and group rows (a place may not need them)', 'value': len(_pt), 'stage': 'pilot'}, {'label': 'Species and group rows with a stored picture', 'value': len(_pt) - pilot_nopic, 'of': len(_pt), 'stage': 'pilot'}]
     return {'problems': problems, 'missing': missing, 'stats': stats}
 
