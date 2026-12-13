@@ -230,7 +230,7 @@ def _sp_rows(root):
 
 
 def gbif_evidence(place, rings, root, getj=None, km=6.0, have=None):
-    """A GBIF record for each species of the place that has no area evidence yet (#1456): `gbif:<taxon key>:<shape>:<occurrence ID>`, verifiable at gbif.org/occurrence/<ID>. The shape is the outline plus 2 km (`outline`) or a circle round the point (`circle<km>`). Species rank only. Returns ({species row: evidence}, [latin of species with no record in the shape]); a species without a record is not removed, only listed."""
+    """A GBIF record for each species of the place that has no area evidence yet (#1456): `gbif:<taxon key>:<shape>:<occurrence ID>`, verifiable at gbif.org/occurrence/<ID>. The shape is the outline plus 2 km (`outline`) or a circle round the point (`circle<km>`). Species and subspecies rank (a subspecies needs a record of that subspecies). Returns ({species row: evidence}, [latin of species with no record in the shape]); a species without a record is not removed, only listed."""
     import species as _sp, place_inputs
     getj = getj or _gbif_json
     wkt, shape = search_shape(place, rings, km)
@@ -240,7 +240,7 @@ def gbif_evidence(place, rings, root, getj=None, km=6.0, have=None):
     for sid in place_inputs.species_of(place, _sp_rows(root)):
         if sid in have: continue
         t = tax.get(sid) or {}
-        if t.get('rank') != 'SPECIES' or not t.get('key'): continue
+        if t.get('rank') not in ('SPECIES', 'SUBSPECIES') or not t.get('key'): continue   # a subspecies row is checked by its own key: a record of that subspecies, not of its species (owner 13 Dec)
         n, occ = gbif_record(t['key'], wkt, getj)
         if occ: got[sid] = 'gbif:%d:%s:%s' % (int(t['key']), shape, occ)
         elif n is not None: none.append((tab.get(sid) or {}).get('latin') or sid)
