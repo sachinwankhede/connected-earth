@@ -74,4 +74,28 @@ class Retaxonomy(PT.Base):
     def test_only_a_taxon_row_has_taxonomy(self):
         self.assertEqual(U.run(self.d, [{'sid': 'nosuchrow', 'retaxonomy': True}], dry=True, src=self.Src(True))[0]['status'], 'refused')
 
+
+class DropSpecies(ToPilot):
+    def test_without_takes_the_nodes_and_their_links_out_and_nothing_dangles(self):
+        ch, err = self.pl.without('p1', ['ss04-x']); self.assertIsNone(err)
+        ids = {n['id'] for n in ch['nodes']}
+        self.assertTrue(all(n['sp'] != 'ss04-x' for n in ch['nodes']))
+        self.assertTrue(all(a in ids and b in ids for a, b in ch['raw']))
+        self.assertTrue(all(k.split('>')[0] in ids and k.split('>')[-1] in ids for k in ch['ev']))
+
+    def test_a_dry_run_writes_nothing_and_a_place_that_would_fall_below_a_floor_is_refused(self):
+        import updateplaces as UP
+        before = open(os.path.join(self.d, 'data/places/p1.json')).read()
+        r = UP.run(self.d, [{'id': 'p1', 'drop_species': ['ss00-x', 'ss01-x', 'ss02-x']}], dry=True)[0]
+        self.assertEqual(open(os.path.join(self.d, 'data/places/p1.json')).read(), before)
+        r = UP.run(self.d, [{'id': 'p1', 'drop_species': ['ss00-x', 'ss01-x', 'ss02-x', 'ss03-x', 'ss04-x']}], dry=False)[0]
+        self.assertEqual(r['status'], 'refused'); self.assertEqual(open(os.path.join(self.d, 'data/places/p1.json')).read(), before)
+
+    def test_the_tip_cannot_be_dropped_and_a_missing_place_is_refused(self):
+        import updateplaces as UP
+        pl = P.Places(self.d); tipnode = pl.places['p1']['nodes'][0]
+        pl.places['p1']['tip'] = {'id': tipnode['id']}
+        ch, err = pl.without('p1', [tipnode['sp']]); self.assertIn('tip', err)
+        self.assertEqual(UP.run(self.d, [{'id': 'nosuch', 'drop_species': ['ss00-x']}], dry=True)[0]['status'], 'refused')
+
 if __name__ == '__main__': unittest.main()

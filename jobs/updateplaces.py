@@ -13,13 +13,14 @@ def parse(text):
     items = json.loads(text)
     if not isinstance(items, list) or not items: raise ValueError('give a non-empty JSON list of {"id", "set"}')
     for i in items:
-        if not isinstance(i, dict) or not i.get('id') or not isinstance(i.get('set'), dict) or not i['set']: raise ValueError('each line needs "id" and a non-empty "set" object: %r' % (i,))
+        if isinstance(i, dict) and i.get('id') and isinstance(i.get('drop_species'), list) and i['drop_species'] and 'set' not in i: continue   # {"id", "drop_species": [row ids]}: those rows leave this one place
+        if not isinstance(i, dict) or not i.get('id') or not isinstance(i.get('set'), dict) or not i['set']: raise ValueError('each line needs "id" and a non-empty "set" object (or "drop_species": [row ids]): %r' % (i,))
     return items
 
 
 def run(root, items, dry=False):
     w = PL.Places(root)
-    return [w.update(i['id'], i['set'], dry=dry, area=i.get('area')) for i in items]
+    return [w.drop_species(i['id'], i['drop_species'], dry=dry) if 'set' not in i else w.update(i['id'], i['set'], dry=dry, area=i.get('area')) for i in items]
 
 
 def main(argv=None):
