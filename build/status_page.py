@@ -68,7 +68,7 @@ def identity(root, rows):
 
 def fixfirst(root, S, rows, nodes=None):
     """Two lists, kept apart (owner, 24 Nov, #1061): `problems` is data that is wrong or unneeded (fix first: correct or delete) and `missing` is data not there yet (add after). Counts are read from the checkout (place files, data/audit/strictrows.json, the audit rows, build/data_status.py), so they are as fresh as the deploy. Each line names its item."""
-    import species, data_status
+    import species, data_status, place_inputs as _pin
     # A pilot row that no place uses is not bad data (owner, 12 Dec): it is left out of every count below and of the flag totals.
     _pil = {k for k, r in species.table(root).items() if r.get('stage') == 'pilot'}; hide = {r['id'] for r in rows if r['id'] in _pil and not r['nodes']}
     rows = [r for r in rows if r['id'] not in hide]
@@ -129,7 +129,7 @@ def fixfirst(root, S, rows, nodes=None):
             {'what': 'Place nodes whose page may be the wrong kind of thing', 'count': oc.get('cross-kind', 0) + oc.get('new-row', 0), 'example': 'e.g. a sponge page on a bacteria row; some are only another valid name', 'fix': 'check each: make a row, point at an existing row, or drop the page', 'item': '#1061', 'who': 'me'},
             {'what': 'Node picture entries no place shows', 'count': len(orphans), 'example': ', '.join('%s:%s' % x for x in orphans[:2]) or 'none', 'fix': 'delete through the node writer (lib/node_photos.py, a data pull request)', 'item': '#1183', 'who': 'job'},
             {'what': 'Rows on a Wikipedia page of the wrong rank', 'count': len(wrongrank_s), 'example': ', '.join('%s (%s)' % (v[1], v[0]) for v in list(wrongrank_s.values())[:2]) or 'none', 'fix': 'owner reviews the list (jobs/identitycheck.py), then strictrows removes what is approved', 'item': '#1142', 'who': 'you'},
-            {'what': 'Species with no record that they occur in the place', 'count': ev_old, 'example': 'a species a place had before the evidence rule (#1453)', 'fix': 'whenever regenerate runs on a place it records a GBIF record for each (#1456); species GBIF has no record of are listed in the run', 'item': '#1456', 'who': 'job'},
+            {'what': 'Species with no record that they occur in the place', 'count': ev_old, 'example': 'a species a place had before the evidence rule (#1453). The same count as "with no evidence yet" under Places; main plus pilot is the validator limit (%d)' % _pin.NO_EVIDENCE_LIMIT, 'fix': 'whenever regenerate runs on a place it records a GBIF record for each (#1456); species GBIF has no record of are listed in the run', 'item': '#1456', 'who': 'job'},
             {'what': 'Species added with no evidence', 'count': ev_new, 'example': ', '.join(ev_ex) or 'none', 'fix': 'add through lib/places.py with area evidence (the gate refuses it)', 'item': '#1453', 'who': 'me'},
             {'what': 'Pictures credited to an unknown author', 'count': doubts, 'example': 'places, species and nodes', 'fix': 'find the author or remove the picture (licence doubt)', 'item': '#887', 'who': 'you'},
         ]
@@ -187,7 +187,6 @@ def fixfirst(root, S, rows, nodes=None):
     _grp = {'Species and group rows': 'Species and groups', 'Species and group pictures': 'Species and groups', 'Other rows (soil, sun, water...)': 'Other rows (soil, sun, water...)', 'Node pictures (soil, sun, water, climate...)': 'Other rows (soil, sun, water...)', 'Journey pictures': 'Journeys'}
     for r in stats:
         if r['stage'] == 'main': r.setdefault('group', _grp.get(r['label'], 'Places'))   # the main tiles are shown in four sections (owner, 13 Dec)
-    import place_inputs as _pin
     _main_ids = {i for i, x in stage_of.items() if x != 'pilot'}; ev = _pin.evidence_counts(root, _main_ids)
     stats.append({'label': 'Species placements in places', 'value': ev['pairs'], 'note': 'a species in 3 places counts 3', 'stage': 'main', 'group': 'Places'}); stats.append({'label': 'Different species placed in places', 'value': ev['species'], 'stage': 'main', 'group': 'Places'})
     for label, key, note in (('with a GBIF record', 'gbif', ''), ('with a Wikipedia page that names the species', 'wikipedia', 'none recorded yet' if not ev['wikipedia'] else ''), ('with only a bare "search" (no record)', 'search', ''), ('with no evidence yet', 'none', 'the validator limits this one')):
@@ -200,13 +199,33 @@ def fixfirst(root, S, rows, nodes=None):
             if isinstance(j, dict): _jr.append(j)
     if _jr:
         stats += [{'label': 'Journeys', 'value': len(_jr), 'stage': 'main', 'group': 'Journeys'}, {'label': 'Journey stops', 'value': sum(len(j.get('stops') or []) for j in _jr), 'note': '%.1f per journey' % (sum(len(j.get('stops') or []) for j in _jr) / len(_jr)), 'stage': 'main', 'group': 'Journeys'}, {'label': 'Journeys with a source', 'value': sum(1 for j in _jr if j.get('sources')), 'of': len(_jr), 'stage': 'main', 'group': 'Journeys'}]
-    stats = [r for r in stats if r['label'] not in ('Species and group pictures', 'Other rows with a picture')]   # the per-kind tiles and the node pictures tile say the same
+    # Progress (owner, 13 Dec): genus-level rows placed in main places (#1599), and the pilot rows that already meet every main rule (rows.main_problems, #1600)
+    import json as _j
+    try: _tax = _j.load(open(os.path.join(root, 'data', 'species', 'taxonomy.json'), encoding='utf-8'))
+    except (OSError, ValueError): _tax = {}
+    _used = set(); _plc = {}
+    for pid, e in _pin.places(root):
+        if e.get('stage') != 'pilot': _used.update(_pin.species_of(e, _tab))
+    _genus = sorted(x for x in _used if (_tax.get(x) or {}).get('rank') == 'GENUS')
+    stats.append({'label': 'Rows that name only a genus, placed in places', 'value': len(_genus), 'of': len(_used), 'note': 'each is swapped for real species (#1599)', 'stage': 'main', 'group': 'Species and groups'})
+    _pk = [k for k, r in _tab.items() if r.get('stage') == 'pilot' and (r.get('sk') or 'taxon') in ('taxon', 'group')]
+    stats.append({'label': 'Pilot rows that already meet every main rule', 'value': sum(1 for k in _pk if not _rw.main_problems(k, cached=True)), 'of': len(_pk), 'note': 'they move up when a place that uses them is promoted', 'stage': 'pilot', 'group': 'Species and groups'})
+    for r in stats:   # pilot is laid out like main: the same sections (owner, 13 Dec); a pilot row needs no picture, so that tile is gone
+        if r['stage'] == 'pilot' and 'group' not in r: r['group'] = 'Species and groups' if r['label'].startswith('Species and group rows') else 'Other rows (soil, sun, water...)' if r['label'].startswith('Node pictures') else 'Places'
+    stats = [r for r in stats if r['label'] not in ('Species and group pictures', 'Other rows with a picture', 'Species and group rows with a stored picture')]
+    # What main rows still lack, listed under Missing with who fixes it (the gaps the tiles show)
+    _gap = {('taxon', 'taxonomy'): ('Species with no taxonomy entry', 'a data job writes it: data-updatespecies retaxonomy (an add writes it for a new row)', 'job'), ('taxon', 'summary'): ('Species with no summary', 'no job writes a summary for an existing row yet; a new row needs one to be added', 'me'), ('group', 'summary'): ('Groups with no summary', 'no job writes a summary for an existing row yet', 'me'), ('resource', 'summary'): ('Other rows with no summary', 'no job writes one for an existing row yet', 'me'), ('taxon', 'trophic'): ('Species with no trophic level', 'set when the row is added', 'me'), ('taxon', 'picture'): ('Species with no picture', 'the picture job retries', 'job'), ('group', 'picture'): ('Groups with no picture', 'the picture job retries', 'job'), ('resource', 'picture'): ('Other rows with no picture', 'the weekly node picture job retries', 'job')}
+    for (sk, step), (what, fix, who) in _gap.items():
+        n = _n[(sk, step)] - _have[(sk, step)]
+        if n > 0: missing.append({'what': what, 'count': n, 'have': '%d of %d have one' % (_have[(sk, step)], _n[(sk, step)]), 'done': _have[(sk, step)], 'total': _n[(sk, step)], 'fix': fix, 'item': '#1600', 'who': who, 'stage': 'main'})   # the per-kind tiles and the node pictures tile say the same
     ORDER = {'Places': ['Places', 'Place pictures', 'Place outlines', 'Place stories', 'Place nodes', 'Accepted by design (checked and left as they are)', 'Species placements in places', 'Different species placed in places', 'with a GBIF record', 'with a Wikipedia page that names the species', 'with only a bare "search" (no record)', 'with no evidence yet'],
-             'Species and groups': ['Species and group rows', 'Species with a taxonomy entry', 'Species with a trophic level', 'Species with a summary', 'Species with a picture', 'Groups with a summary', 'Groups with a picture'],
+             'Species and groups': ['Species and group rows', 'Rows that name only a genus, placed in places', 'Species with a taxonomy entry', 'Species with a trophic level', 'Species with a summary', 'Species with a picture', 'Groups with a summary', 'Groups with a picture'],
              'Other rows (soil, sun, water...)': ['Other rows (soil, sun, water...)', 'Node pictures (soil, sun, water, climate...)', 'Other rows with a summary'],
-             'Journeys': ['Journeys', 'Journey pictures', 'Journey stops', 'Journeys with a source']}   # the order tiles are shown: the thing, then what it has, then what sits inside it (owner, 13 Dec)
+             'Journeys': ['Journeys', 'Journey pictures', 'Journey stops', 'Journeys with a source']}
+    PORDER = {'Places': ['Places in pilot', 'Places ready for main', 'Place outlines', 'Place stories'], 'Species and groups': ['Species and group rows (a place may not need them)', 'Pilot rows that already meet every main rule'], 'Other rows (soil, sun, water...)': ['Node pictures (soil, sun, water, climate...)']}   # pilot: the same sections, its own order
+    # the order tiles are shown: the thing, then what it has, then what sits inside it (owner, 13 Dec)
     def _k(r):
-        o = ORDER.get(r.get('group'), []); return (r.get('stage') != 'pilot', list(ORDER).index(r['group']) if r.get('group') in ORDER else 9, o.index(r['label']) if r['label'] in o else 99)
+        o = (PORDER if r.get('stage') == 'pilot' else ORDER).get(r.get('group'), []); return (r.get('stage') != 'pilot', list(ORDER).index(r['group']) if r.get('group') in ORDER else 9, o.index(r['label']) if r['label'] in o else 99)
     stats.sort(key=_k)
     return {'problems': problems, 'missing': missing, 'stats': stats}
 
