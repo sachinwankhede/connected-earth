@@ -147,8 +147,9 @@ def fixfirst(root, S, rows, nodes=None):
     for i, x in stage_of.items():
         try: eco = json.load(open(os.path.join(d, i + '.json'), encoding='utf-8'))
         except (OSError, ValueError): continue
-        for nd in species.join(eco, _tab)['nodes']:
-            if nd.get('cat') and nd.get('wiki'): concept_ids['pilot' if x == 'pilot' else 'main'].add(node_photos.node_id(nd['wiki']))
+        for nd in eco.get('nodes') or []:   # a concept node is a node whose ROW is a resource row; a species node with a role label in `cat` ("Keystone grazer") is not one (13 Dec)
+            r = _tab.get(nd.get('sp')) or {}
+            if r.get('sk') == 'resource' and r.get('wiki'): concept_ids['pilot' if x == 'pilot' else 'main'].add(node_photos.node_id(r['wiki']))
     for r in _tab.values():
         if r.get('stage') == 'pilot' and r.get('sk') == 'resource' and r.get('wiki'): concept_ids['pilot'].add(node_photos.node_id(r['wiki']))
     concept_ids['pilot'] -= concept_ids['main']   # a node concept a main place shows is main's
