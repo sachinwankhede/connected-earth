@@ -8,6 +8,9 @@ from place_sources import Res
 DAY = datetime.date(2026, 11, 22)
 CREDIT = {'a': 'Jane Doe', 'l': 'CC BY 4.0', 'lu': 'https://creativecommons.org/licenses/by/4.0', 'p': 'https://commons.wikimedia.org/wiki/File:X.jpg', 'wiki': 'X', 'page': 'https://en.wikipedia.org/wiki/X', 'u': 'a/b/X.jpg'}
 
+FAKE_TEXT = 'The eastern coyote (var, one, two, pic, damo, minor, latrans) is a canid living in the east.'   # names every epithet the tests use: a binomial's summary must name its species
+
+
 class Fake:
     """Every source finds something unless told otherwise."""
     def __init__(self, **no): self.no = no; self.asked = []
@@ -20,7 +23,7 @@ class Fake:
         return (None, 'no exact match') if 'taxonomy' in self.no else ({'kingdom': 'Animalia', 'rank': 'SPECIES', 'key': 77, 'match': 'exact', 'gname': 'x', 'src': 'gbif', 'at': '2026-11-22'}, '')
     def summary(self, title):
         self.asked.append(('summary', title))
-        return (None, '', 'the page has no text') if 'summary' in self.no else ('The eastern coyote is a canid living in the east.', 'The eastern coyote is a canid living in the east. Second.', '')
+        return (None, '', 'the page has no text') if 'summary' in self.no else (FAKE_TEXT, FAKE_TEXT + ' Second.', '')
     def conservation(self, latin):
         self.asked.append(('conservation', latin))
         return (None, 'no status on Wikidata') if 'conservation' in self.no else ({'c': 'LC', 'q': 'Q1'}, '')
@@ -200,6 +203,17 @@ class LatinFromPage(unittest.TestCase):
         res, _ = A.run([self.NOLATIN], f, tree(), dry=True, now=DAY, log=lambda *a: None)
         self.assertEqual(res[0]['wiki'], 'Eastern coyote')
 
+    def test_a_summary_that_never_names_the_species_is_refused_not_added(self):   # 13 Dec: carex-glacialis got the genus page's text, sempervivum-montanum too
+        class Genus(LatinFake):
+            def summary(self, title): return ('Carex is a genus of plants in the sedge family.', 'Carex is a genus of plants in the sedge family.', '')
+        f = Genus({})
+        res, _ = A.run([{'wiki': 'Carex glacialis', 'kind': 'taxon', 'latin': 'Carex glacialis', 'tl': 1, 'pilot': True}], f, tree(), dry=True, now=DAY, log=lambda *a: None)
+        self.assertEqual(res[0]['status'], 'refused'); self.assertIn('never names the species', res[0]['reason'] + str(res[0]['steps']))
+
+    def test_a_summary_naming_the_species_passes_and_a_genus_row_is_not_checked(self):
+        self.assertTrue(A.names_species('Carex glacialis is a sedge.', 'Carex glacialis')); self.assertFalse(A.names_species('Carex is a genus.', 'Carex glacialis'))
+        self.assertTrue(A.names_species('Carex is a genus.', 'Carex')); self.assertTrue(A.names_species('anything', ''))
+
 if __name__ == '__main__': unittest.main()
 
 
@@ -208,12 +222,12 @@ class Trophic(unittest.TestCase):
     def test_a_butterfly_with_no_level_is_added_at_2_and_a_bird_page_that_says_nothing_is_refused(self):
         class Bf(Fake):
             def taxonomy(self, cand): return ({'kingdom': 'Animalia', 'rank': 'SPECIES', 'key': 5, 'match': 'exact', 'gname': 'x', 'src': 'gbif', 'at': '2026-11-22', 'order': 'Lepidoptera'}, '')
-            def summary(self, title): return ('A butterfly in the family Lycaenidae.', 'A butterfly in the family Lycaenidae.', '')
+            def summary(self, title): return ('A butterfly (damo) in the family Lycaenidae.', 'A butterfly (damo) in the family Lycaenidae.', '')
         d = tree(); c = {'wiki': 'Pseudolycaena damo', 'kind': 'taxon', 'latin': 'Pseudolycaena damo'}
         res, _ = A.run([c], Bf(), d, dry=False, now=DAY, log=lambda *a: None)
         self.assertEqual(res[0]['status'], 'added'); self.assertEqual(res[0]['steps']['trophic']['result'], 'found')
         class Bird(Bf):
             def taxonomy(self, cand): return ({'kingdom': 'Animalia', 'rank': 'SPECIES', 'key': 6, 'match': 'exact', 'gname': 'x', 'src': 'gbif', 'at': '2026-11-22', 'order': 'Passeriformes'}, '')
-            def summary(self, title): return ('A small bird.', 'A small bird in a long enough sentence.', '')
+            def summary(self, title): return ('A small bird x.', 'A small bird x in a long enough sentence.', '')
         d = tree(); res, _ = A.run([{'wiki': 'Some tit', 'kind': 'taxon', 'latin': 'Parus minor x'}], Bird(), d, dry=False, now=DAY, log=lambda *a: None)
         self.assertEqual((res[0]['status'], res[0]['reason']), ('refused', 'trophic'))
