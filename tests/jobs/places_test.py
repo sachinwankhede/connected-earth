@@ -156,12 +156,13 @@ class Update(Base):
         ns = [dict(n) for n in json.load(open(self.pl.path('p1')))['nodes']]; ns[9]['sp'] = 'sn01-x'
         r = self.pl.update('p1', {'nodes': ns}, dry=True); self.assertEqual((r['status'], r['reason']), ('refused', 'area')); self.assertIn('sn01-x', r['errors'][0])
         self.assertEqual(self.pl.update('p1', {'nodes': ns}, dry=True, area={'sn01-x': 'blog'})['reason'], 'area')
-        self.assertEqual(self.pl.update('p1', {'nodes': ns}, dry=True, area={'sn01-x': 'gbif'})['status'], 'updated')
+        self.assertEqual(self.pl.update('p1', {'nodes': ns}, dry=True, area={'sn01-x': 'gbif'})['reason'], 'area')   # a bare `gbif` names no record (owner 13 Dec)
+        self.assertEqual(self.pl.update('p1', {'nodes': ns}, dry=True, area={'sn01-x': 'gbif:1:outline:1'})['status'], 'updated')
         self.assertEqual(self.pl.update('p1', {'nodes': ns}, dry=True, area={'sn01-x': 'https://en.wikipedia.org/wiki/Specius'})['status'], 'updated')
         self.assertEqual(self.pl.update('p1', {'nodes': ns}, dry=True, area='search')['status'], 'updated')   # regenerate: the species came from a search of the area
         self.assertFalse(self.exists('data/place_inputs/p1.json'))   # a dry run records nothing
-        self.assertEqual(self.pl.update('p1', {'nodes': ns}, area={'sn01-x': 'gbif'})['status'], 'updated')
-        self.assertEqual(json.load(open(os.path.join(self.d, 'data/place_inputs/p1.json')))['area'], {'sn01-x': 'gbif'})   # the evidence is kept (#1453)
+        self.assertEqual(self.pl.update('p1', {'nodes': ns}, area={'sn01-x': 'https://en.wikipedia.org/wiki/Specius'})['status'], 'updated')
+        self.assertEqual(json.load(open(os.path.join(self.d, 'data/place_inputs/p1.json')))['area'], {'sn01-x': 'https://en.wikipedia.org/wiki/Specius'})   # the evidence is kept (#1453)
 
     def test_the_id_never_changes_and_unknown_places_are_refused(self):
         self.assertEqual(self.pl.update('p1', {'id': 'x'})['reason'], 'field'); self.assertEqual(self.pl.update('ghost', {'blurb': 'x'})['reason'], 'no such place')

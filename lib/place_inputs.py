@@ -13,6 +13,8 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 FILE = ('data', 'place_inputs.json')   # the old single file; only `split` reads it
 DIR = ('data', 'place_inputs'); SKIP = ('links.json', 'order.json', 'species.json', 'bounds.json')
 STORY_RECORD_LIMIT = 342   # P6: places with a story and no record of the research text it came from. 342 today (1 Dec; the older stories predate the record and the research branch cannot be hashed here); a pull request may lower it (by stamping a place), never raise it. A new place made by jobs/addplace.py always has its record, so a new place without one fails the gate.
+NO_EVIDENCE_LIMIT = 1817   # owner 13 Dec ("tighten the validator"): species a place had when its baseline was stamped and that have no area evidence (no GBIF record near the place). 1,817 today across main and pilot (1,393 on main); a ratchet like STORY_RECORD_LIMIT: removals and evidence runs lower it (lower this number in the same pull request), a count above it fails, so no new unrecorded species can enter as "baseline".
+BARE_EVIDENCE_LIMIT = 36   # area entries that are the bare word `search` (no record behind them): 36 today, they only fall; a bare `gbif` is refused outright (it names no record), only `gbif:<key>:<shape>:<occurrence id>` or an en.wikipedia.org address counts
 
 
 def digest(obj):
@@ -36,6 +38,11 @@ def _gbif_ok(v):
     """`gbif:<taxon key>:<shape>:<occurrence ID>`: the occurrence ID makes it verifiable at gbif.org/occurrence/<ID> (#1456)."""
     import re
     return bool(re.fullmatch(r'gbif:\d+:(outline|circle[0-9.]+):\d+', v))
+
+
+def _evidence_ok(v):
+    """Evidence a species occurs in a place's area: a full GBIF record id or an en.wikipedia.org address; the bare words `gbif` and `search` name no record and are refused (owner 13 Dec)."""
+    return isinstance(v, str) and (v.startswith('https://en.wikipedia.org/') or _gbif_ok(v))
 
 
 def _tab(root):
@@ -123,7 +130,7 @@ class PlaceInputs:
             sp = r.get('species')
             if sp is not None and not isinstance(sp, list): errs.append('%s: species baseline is not a list' % pid)
             a = r.get('area')
-            if a is not None and not (isinstance(a, dict) and all(isinstance(v, str) and (v in ('gbif', 'search') or v.startswith('https://en.wikipedia.org/') or _gbif_ok(v)) for v in a.values())): errs.append('%s: area evidence is not gbif, search or an en.wikipedia.org address' % pid)
+            if a is not None and not (isinstance(a, dict) and all(isinstance(v, str) and (v == 'search' or v.startswith('https://en.wikipedia.org/') or _gbif_ok(v)) for v in a.values())): errs.append('%s: area evidence is not a GBIF record (gbif:<key>:<shape>:<occurrence id>), `search` or an en.wikipedia.org address' % pid)
             for x, v in sorted((a or {}).items()) if isinstance(a, dict) else []:   # a stored GBIF record names the species' own taxon key (#1456)
                 if isinstance(v, str) and v.startswith('gbif:') and _gbif_ok(v) and str((tax.get(x) or {}).get('key')) != v.split(':')[1]: errs.append('%s: GBIF evidence for %s names taxon %s, not the species\' own key' % (pid, x, v.split(':')[1]))
             s = r.get('story')
@@ -134,6 +141,10 @@ class PlaceInputs:
             if not isinstance(r.get('species'), list): continue
             new = [x for x in species_of(e, tab) if x not in r['species'] and x not in (r.get('area') or {})]
             if new: errs.append('%s: species %s added with no evidence that they occur in the area (Rule 1, #1453): add them through lib/places.py with area evidence' % (pid, ', '.join(new[:5])))
+        bare = sum(1 for r in self.recs.values() for v in ((r.get('area') or {}).values() if isinstance(r.get('area'), dict) else []) if v == 'search')
+        if bare > BARE_EVIDENCE_LIMIT: errs.append('%d area entries are the bare word `search`, over the limit of %d: a species needs a GBIF record or an en.wikipedia.org address that names it (run data-regenerateplaces for the place)' % (bare, BARE_EVIDENCE_LIMIT))
+        noev = sum(len([x for x in species_of(e, tab) if x in r['species'] and x not in (r.get('area') or {})]) for pid, e in places(self.root) for r in [self.recs.get(pid) or {}] if isinstance(r.get('species'), list))
+        if noev > NO_EVIDENCE_LIMIT: errs.append('%d species have no evidence that they occur in their place, over the limit of %d: a baseline species with no record may only be removed, never added (#1453)' % (noev, NO_EVIDENCE_LIMIT))
         nostory = []
         for pid, e in places(self.root):
             if e.get('story') and not (self.recs.get(pid) or {}).get('story'): nostory.append(pid)
