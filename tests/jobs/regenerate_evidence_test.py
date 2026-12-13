@@ -29,4 +29,20 @@ class EvidenceOnly(unittest.TestCase):
         with contextlib.redirect_stdout(buf): regenerate.main(['--ids', 'nosuchplace:evidence', '--dry'])
         self.assertNotIn('not a radius', buf.getvalue())
 
+class SubspeciesEvidence(unittest.TestCase):
+    def test_a_subspecies_row_is_checked_by_its_own_key_and_a_genus_row_is_not(self):
+        import place_inputs, species as _sp
+        root = tempfile.mkdtemp(); os.makedirs(os.path.join(root, 'data', 'species'))
+        json.dump({'ursus-a': {'rank': 'SUBSPECIES', 'key': 77}, 'ursus': {'rank': 'GENUS', 'key': 5}, 'sp': {'rank': 'SPECIES', 'key': 9}}, open(os.path.join(root, 'data', 'species', 'taxonomy.json'), 'w'))
+        asked = []
+        def getj(url):
+            asked.append(url); return {'count': 1, 'results': [{'key': 555}]}
+        o1, o2, o3 = place_inputs.species_of, regenerate._sp_rows, _sp.table
+        place_inputs.species_of = lambda place, tab: ['ursus-a', 'ursus', 'sp']; regenerate._sp_rows = lambda r: {}; _sp.table = lambda r: {}
+        try: got, none = regenerate.gbif_evidence({'id': 'pl', 'lat': 40.0, 'lon': -100.0}, None, root, getj=getj, have={})
+        finally: place_inputs.species_of, regenerate._sp_rows, _sp.table = o1, o2, o3
+        self.assertEqual(sorted(got), ['sp', 'ursus-a'])
+        self.assertEqual(got['ursus-a'], 'gbif:77:circle6:555')
+        self.assertTrue(any('taxonKey=77' in u for u in asked) and not any('taxonKey=5&' in u for u in asked))
+
 if __name__ == '__main__': unittest.main()
