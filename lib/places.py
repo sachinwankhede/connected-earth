@@ -128,6 +128,8 @@ class Places:
             nsp = sum(1 for n in species.join(json.loads(json.dumps(p)), self._stab).get('nodes') or [] if not n.get('cat'))
             if not lo_sp <= nsp <= 34: errs.append('species count %d outside %d-34 (build/validate.py)' % (nsp, lo_sp))   # the validator's range (#1378): a change that leaves it is refused here, not by the gate
         except (KeyError, TypeError, ValueError, SystemExit): pass   # a node without a row is reported above
+        roled = sorted(n.get('id') for n in nodes if n.get('cat') and (self.tab.get(n.get('sp')) or {}).get('sk') in ('taxon', 'group'))
+        if roled: errs.append('a species node carries a role label (cat): %s; only soil, sun, water and similar rows have one (13 Dec, #1600)' % ', '.join(map(str, roled[:5])))
         if not pilot:   # a pilot species row (no picture needed) may only be used by a pilot place (owner 12 Dec, #1443)
             bad = sorted({n.get('sp') for n in nodes if (self.tab.get(n.get('sp')) or {}).get('stage') == 'pilot'})
             why = {x: self.rows.main_problems(x) for x in bad}   # a pilot row that meets every main rule is promoted with the place (owner 13 Dec): one definition, lib/rows.py main_problems

@@ -99,6 +99,14 @@ class CheckPlace(Base):
         self.assertFalse(any('species count' in e for e in self.pl.check_place(place())))
 
 
+    def test_1600_a_species_node_may_not_carry_a_role_label(self):   # owner 13 Dec: "Keystone grazer" on a species node hid it from the species count and the concept-node count
+        n = nodes(); n[0]['cat'] = 'Keystone grazer'
+        self.pl.tab['ss00-x'] = {'sk': 'taxon'}
+        errs = self.pl.check_place(place(nodes=n))
+        self.assertTrue(any('role label' in e and 'n0' in e for e in errs), errs)
+        self.pl.tab['ss00-x'] = {'sk': 'resource'}
+        self.assertFalse(any('role label' in e for e in self.pl.check_place(place(nodes=n))))
+
     def test_a_pilot_place_may_be_small_but_a_main_place_may_not(self):   # owner 9 Dec: missing data is allowed in pilot
         small = nodes(4)
         self.assertEqual([e for e in self.pl.check_place(place(nodes=small, raw=[['n0', 'n1']], stage='pilot')) if 'too small' in e or 'species count' in e], [])
