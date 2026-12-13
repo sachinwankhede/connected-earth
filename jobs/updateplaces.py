@@ -29,6 +29,9 @@ def main(argv=None):
     try: items = parse(open(a.file).read() if a.file else a.changes or '')
     except ValueError as ex: print('input error: %s' % ex); return 1
     res = run('.', items, a.dry)
+    if any(r['status'] == 'updated' for r in res):   # a change that leaves a node picture for a concept no place shows takes it away, as a delete does (#1383, #1600)
+        import deleteplaces; gone = deleteplaces.drop_orphan_node_pictures('.', a.dry)
+        if gone: print(json.dumps({'kind': 'cleanup', 'node_pictures': gone, 'dry': a.dry}))
     for r in res: print(json.dumps(r, ensure_ascii=False))
     n = {}; [n.__setitem__(r['status'], n.get(r['status'], 0) + 1) for r in res]
     print('summary: %s' % ', '.join('%d %s' % (v, k) for k, v in sorted(n.items())))

@@ -22,6 +22,20 @@ def parse(text):
 def call(w, i, dry): return w.delete(i['id'], i.get('reason', ''), dry=dry)
 
 
+def drop_orphan_node_pictures(root, dry=False):
+    """The node picture entries for a concept no place shows (N6), removed through the node writer. Used by every place change that can leave one: a delete (here) and an update (jobs/updateplaces.py, #1600). Returns 'id:node' strings."""
+    import node_photos as N
+    try: npw = N.NodePhotos(root); orphans = npw.orphans(N.concepts(root))
+    except SystemExit: return []   # a node names a row that is gone: the validator reports that first
+    if orphans and not dry:
+        npw = N.NodePhotos(root)
+        for _, nid in orphans:
+            if nid in npw.pics: npw._delete.append(npw._path(npw.pics.pop(nid)['f']))
+            npw.miss_.pop(nid, None); npw.tried.pop(nid, None)
+        npw.commit()
+    return ['%s:%s' % x for x in orphans]
+
+
 def cleanup(root, why, dry=False):
     """What only the deleted places used goes with them (#1383), so the gate does not fail on it: the species rows no place uses (R10, through the row writer) and the node picture entries for a concept no place shows (N6, through the node writer). Returns {'rows': [...], 'node_pictures': [...]}."""
     import validate_data as V, species, node_photos as N, rows as R, creation_ledger
@@ -30,15 +44,7 @@ def cleanup(root, why, dry=False):
     if unused and not dry:
         rw = R.Rows(root, creation_ledger.Ledger('rows', root))
         for sid in unused: rw.delete(sid, why)
-    try: npw = N.NodePhotos(root); orphans = npw.orphans(N.concepts(root))
-    except SystemExit: orphans = []   # a node names a row that is gone: the validator reports that first
-    out['node_pictures'] = ['%s:%s' % x for x in orphans]
-    if orphans and not dry:
-        npw = N.NodePhotos(root)
-        for _, nid in orphans:
-            if nid in npw.pics: npw._delete.append(npw._path(npw.pics.pop(nid)['f']))
-            npw.miss_.pop(nid, None); npw.tried.pop(nid, None)
-        npw.commit()
+    out['node_pictures'] = drop_orphan_node_pictures(root, dry)
     return out
 
 
