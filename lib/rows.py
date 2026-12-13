@@ -159,15 +159,20 @@ class Rows:
         for step in contracts.SPECIES_REQUIRED.get(sk, ()):
             if step == 'picture':
                 if sk == 'resource':
-                    import node_photos; ok = node_photos.NodePhotos(self.root).has(node_photos.node_id(r.get('wiki') or ''))
+                    import node_photos
+                    if not hasattr(self, '_np'): self._np = node_photos.NodePhotos(self.root)
+                    ok = self._np.has(node_photos.node_id(r.get('wiki') or ''))
                 else:
-                    import species_photos; ok = species_photos.SpeciesPhotos(self.root).has(sid)
+                    import species_photos
+                    if not hasattr(self, '_sp'): self._sp = species_photos.SpeciesPhotos(self.root)
+                    ok = self._sp.has(sid)
                 if not ok: out.append('no picture')
             elif step == 'taxonomy':
                 def load(n):
                     try: return json.load(open(os.path.join(self.root, 'data', 'species', n), encoding='utf-8'))
                     except (OSError, ValueError): return {}
-                if not (load('taxonomy.json').get(sid) or {}).get('key') or sid in load('taxonomy_review.json'): out.append('no taxonomy')
+                if not hasattr(self, '_tax'): self._tax = (load('taxonomy.json'), load('taxonomy_review.json'))
+                if not (self._tax[0].get(sid) or {}).get('key') or sid in self._tax[1]: out.append('no taxonomy')
             elif step == 'summary':
                 if not (r.get('about') or '').strip(): out.append('no summary')
             elif step == 'trophic':
