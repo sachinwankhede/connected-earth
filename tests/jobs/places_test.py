@@ -266,6 +266,26 @@ class Admission(Base):
         self.assertTrue(any('pilot species rows' in e for e in self.pl.check_place(main)))
         self.assertFalse(any('pilot species rows' in e for e in self.pl.check_place(dict(main, stage='pilot'))))
 
+    def _pilot_row(self, **have):   # a pilot row for ss00 with the pieces a main row needs, each one switched on or off
+        row = dict(RT.row('ss00-x', 'Species 0', 'Species page 0', latin='Specius n0', tl=1), stage='pilot', about=have.get('about', 'A plant.'))
+        RT.w(self.d, 'data/species/rows/ss/ss00-x.json', row, indent=1)
+        RT.w(self.d, 'photos/species_pictures.json', {'ss00-x': {'file': 'x', 'author': 'A'}} if have.get('picture', True) else {})
+        RT.w(self.d, 'data/species/taxonomy.json', {'ss00-x': {'key': 1, 'rank': 'SPECIES'}} if have.get('taxonomy', True) else {})
+        self.pl = P.Places(self.d)
+
+    def test_a_pilot_row_that_meets_every_main_rule_is_promoted_with_the_place(self):   # owner 13 Dec: one definition, rows.main_problems
+        self._pilot_row(); self.assertEqual(self.pl.rows.main_problems('ss00-x'), [])
+        main = dict(self.pl.places['p1']); main.pop('stage', None)
+        self.assertFalse(any('pilot species rows' in e for e in self.pl.check_place(main)))
+        self.pl._promote_used(main)
+        self.assertNotIn('stage', json.load(open(os.path.join(self.d, 'data/species/rows/ss/ss00-x.json'))))
+
+    def test_a_pilot_row_missing_any_main_step_blocks_the_place_and_says_which(self):
+        for missing, text in (('picture', 'no picture'), ('taxonomy', 'no taxonomy'), ('about', 'no summary')):
+            self._pilot_row(**{missing: False if missing != 'about' else ''}); self.assertEqual(self.pl.rows.main_problems('ss00-x'), [text])
+            main = dict(self.pl.places['p1']); main.pop('stage', None)
+            self.assertTrue(any('ss00-x (%s)' % text in e for e in self.pl.check_place(main)), missing)
+
     def test_a_short_place_may_be_pilot_but_may_not_become_main_and_moving_to_pilot_is_allowed(self):   # owner 8 Dec: missing data is allowed in pilot, required for main; bad data never
         pl = self.pl; ids = sorted(pl.places)
         short = next((i for i in ids if pl.admission(pl.places[i])), None)
