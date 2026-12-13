@@ -363,6 +363,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"acanthis": {
+"at": "2026-12-13",
+"class": "Aves",
+"conf": 95,
+"family": "Fringillidae",
+"gname": "Acanthis von Borkhausen, 1797",
+"key": 6782561,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Passeriformes",
+"phylum": "Chordata",
+"rank": "GENUS",
+"src": "gbif"
+},
 "acanthocercus": {
 "at": "2026-12-12",
 "class": "Squamata",
@@ -695,6 +709,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"achyrachaena": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Asteraceae",
+"gname": "Achyrachaena S.Schauer",
+"key": 3101207,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Asterales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "acinonyx-jubatus": {
 "at": "2026-11-04",
 "class": "Mammalia",
@@ -749,6 +777,20 @@
 "order": "Fabales",
 "phylum": "Tracheophyta",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"acomys": {
+"at": "2026-12-13",
+"class": "Mammalia",
+"conf": 96,
+"family": "Muridae",
+"gname": "Acomys I.Geoffroy, 1838",
+"key": 2438252,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Rodentia",
+"phylum": "Chordata",
+"rank": "GENUS",
 "src": "gbif"
 },
 "acraea": {
@@ -869,6 +911,20 @@
 "family": "Noctuidae",
 "gname": "Acronicta insita Walker, 1856",
 "key": 1782707,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Lepidoptera",
+"phylum": "Arthropoda",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"acronicta-lepusculina": {
+"at": "2026-12-13",
+"class": "Insecta",
+"conf": 99,
+"family": "Noctuidae",
+"gname": "Acronicta lepusculina Guenée, 1852",
+"key": 1782700,
 "kingdom": "Animalia",
 "match": "exact",
 "order": "Lepidoptera",
@@ -1265,6 +1321,20 @@
 "order": "Galliformes",
 "phylum": "Chordata",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"afruca": {
+"at": "2026-12-13",
+"class": "Malacostraca",
+"conf": 96,
+"family": "Ocypodidae",
+"gname": "Afruca Crane, 1975",
+"key": 4646705,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Decapoda",
+"phylum": "Arthropoda",
+"rank": "GENUS",
 "src": "gbif"
 },
 "agalinis-fasciculata": {
@@ -2166,6 +2236,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"alouatta": {
+"at": "2026-12-13",
+"class": "Mammalia",
+"conf": 96,
+"family": "Atelidae",
+"gname": "Alouatta Lacépède, 1799",
+"key": 2436647,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Primates",
+"phylum": "Chordata",
+"rank": "GENUS",
+"src": "gbif"
+},
 "alouatta-caraya": {
 "at": "2026-11-04",
 "class": "Mammalia",
@@ -2819,6 +2903,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"amphiscirpus": {
+"at": "2026-12-13",
+"class": "Liliopsida",
+"conf": 94,
+"family": "Cyperaceae",
+"gname": "Amphiscirpus Oteng-Yeb.",
+"key": 8372342,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Poales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "amsonia-hubrichtii": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -3040,6 +3138,20 @@
 "order": "Anura",
 "phylum": "Chordata",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"anchistea": {
+"at": "2026-12-13",
+"class": "Polypodiopsida",
+"conf": 92,
+"family": "Blechnaceae",
+"gname": "Anchistea C.Presl",
+"key": 9316678,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Polypodiales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "anchoa-mitchilli": {
@@ -3844,6 +3956,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"antidesma": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 92,
+"family": "Phyllanthaceae",
+"gname": "Antidesma L.",
+"key": 2874170,
+"kingdom": "Plantae",
+"match": "higher-rank",
+"order": "Malpighiales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "antidesma-montanum": {
 "at": "2026-12-07",
 "class": "Magnoliopsida",
@@ -4010,6 +4136,19 @@
 "order": "Hymenoptera",
 "phylum": "Arthropoda",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"aplectrum": {
+"at": "2026-12-13",
+"class": "Liliopsida",
+"family": "Orchidaceae",
+"gname": "Aplectrum (Nutt.) Torr.",
+"key": 2814441,
+"kingdom": "Plantae",
+"match": "name-search",
+"order": "Asparagales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "aplocera-plagiata": {
@@ -4501,6 +4640,19 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"arapaima": {
+"at": "2026-12-13",
+"conf": 95,
+"family": "Arapaimidae",
+"gname": "Arapaima Müller, 1843",
+"key": 2402332,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Osteoglossiformes",
+"phylum": "Chordata",
+"rank": "GENUS",
+"src": "gbif"
+},
 "arbutus-menziesii": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -4918,6 +5070,20 @@
 "match": "exact",
 "order": "Ericales",
 "phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"arenaria-interpres": {
+"at": "2026-12-13",
+"class": "Aves",
+"conf": 100,
+"family": "Scolopacidae",
+"gname": "Arenaria interpres (Linnaeus, 1758)",
+"key": 2481776,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Charadriiformes",
+"phylum": "Chordata",
 "rank": "SPECIES",
 "src": "gbif"
 },
@@ -5588,6 +5754,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"ascia": {
+"at": "2026-12-13",
+"class": "Insecta",
+"conf": 95,
+"family": "Pieridae",
+"gname": "Ascia Scopoli, 1777",
+"key": 1919305,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Lepidoptera",
+"phylum": "Arthropoda",
+"rank": "GENUS",
+"src": "gbif"
+},
 "asclepias": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -5693,6 +5873,20 @@
 "family": "Apocynaceae",
 "gname": "Asclepias fascicularis Decne.",
 "key": 3170291,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Gentianales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"asclepias-hirtella": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 99,
+"family": "Apocynaceae",
+"gname": "Asclepias hirtella (Pennell) Woodson",
+"key": 3170338,
 "kingdom": "Plantae",
 "match": "exact",
 "order": "Gentianales",
@@ -5922,6 +6116,20 @@
 "order": "Gentianales",
 "phylum": "Tracheophyta",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"ascophyllum": {
+"at": "2026-12-13",
+"class": "Phaeophyceae",
+"conf": 94,
+"family": "Fucaceae",
+"gname": "Ascophyllum Stackhouse, 1809",
+"key": 3196523,
+"kingdom": "Chromista",
+"match": "exact",
+"order": "Fucales",
+"phylum": "Ochrophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "asimina-obovata": {
@@ -6844,6 +7052,19 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"axis": {
+"at": "2026-12-13",
+"class": "Mammalia",
+"family": "Cervidae",
+"gname": "Axis C.H.Smith, 1827",
+"key": 2440932,
+"kingdom": "Animalia",
+"match": "name-search",
+"order": "Artiodactyla",
+"phylum": "Chordata",
+"rank": "GENUS",
+"src": "gbif"
+},
 "axis-axis": {
 "at": "2026-11-04",
 "class": "Mammalia",
@@ -6954,6 +7175,20 @@
 "order": "Apiales",
 "phylum": "Tracheophyta",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"baccaurea": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Phyllanthaceae",
+"gname": "Baccaurea Lour.",
+"key": 3070795,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Malpighiales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "baccaurea-ramiflora": {
@@ -7288,6 +7523,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"bebbia": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Asteraceae",
+"gname": "Bebbia Greene",
+"key": 3109180,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Asterales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "belenois-aurota": {
 "at": "2026-12-07",
 "class": "Insecta",
@@ -7384,6 +7633,20 @@
 "order": "Diprotodontia",
 "phylum": "Chordata",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"betula": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 95,
+"family": "Betulaceae",
+"gname": "Betula L.",
+"key": 2875008,
+"kingdom": "Plantae",
+"match": "higher-rank",
+"order": "Fagales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "betula-alleghaniensis": {
@@ -8359,6 +8622,19 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"boreogadus": {
+"at": "2026-12-13",
+"conf": 96,
+"family": "Gadidae",
+"gname": "Boreogadus Günther, 1862",
+"key": 2415751,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Gadiformes",
+"phylum": "Chordata",
+"rank": "GENUS",
+"src": "gbif"
+},
 "borrichia-frutescens": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -8622,6 +8898,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"brandegea": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 92,
+"family": "Cucurbitaceae",
+"gname": "Brandegea Cogn.",
+"key": 2874557,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Cucurbitales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "branta-bernicla": {
 "at": "2026-11-04",
 "class": "Aves",
@@ -8676,6 +8966,20 @@
 "order": "Anseriformes",
 "phylum": "Chordata",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"brasenia": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Cabombaceae",
+"gname": "Brasenia Schreb.",
+"key": 2882445,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Nymphaeales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "brassica-elongata": {
@@ -8802,6 +9106,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"bridelia": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Phyllanthaceae",
+"gname": "Bridelia Willd.",
+"key": 7729911,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Malpighiales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "bromeliaceae": {
 "at": "2026-11-04",
 "class": "Liliopsida",
@@ -8872,6 +9190,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"bromus-marginatus": {
+"at": "2026-12-13",
+"class": "Liliopsida",
+"conf": 97,
+"family": "Poaceae",
+"gname": "Bromus marginatus Nees ex Steud.",
+"key": 2703686,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Poales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "bromus-rubens": {
 "at": "2026-11-04",
 "class": "Liliopsida",
@@ -8913,6 +9245,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"brosimum": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Moraceae",
+"gname": "Brosimum Sw.",
+"key": 2984656,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Rosales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "brosimum-alicastrum": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -8939,6 +9285,20 @@
 "order": "Rosales",
 "phylum": "Tracheophyta",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"brunnichia": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Polygonaceae",
+"gname": "Brunnichia Banks ex Gaertn.",
+"key": 2889381,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Caryophyllales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "bryophyta": {
@@ -9622,6 +9982,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"calla": {
+"at": "2026-12-13",
+"class": "Liliopsida",
+"conf": 94,
+"family": "Araceae",
+"gname": "Calla L.",
+"key": 2869100,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Alismatales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "callicarpa-americana": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -9818,6 +10192,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"calluna": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Ericaceae",
+"gname": "Calluna Salisb.",
+"key": 2882481,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Ericales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "calocedrus-decurrens": {
 "at": "2026-11-04",
 "class": "Pinopsida",
@@ -9853,6 +10241,20 @@
 "family": "Liliaceae",
 "gname": "Calochortus albus (Benth.) Douglas ex Benth.",
 "key": 2750779,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Liliales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"calochortus-eurycarpus": {
+"at": "2026-12-13",
+"class": "Liliopsida",
+"conf": 99,
+"family": "Liliaceae",
+"gname": "Calochortus eurycarpus S.Watson",
+"key": 2750812,
 "kingdom": "Plantae",
 "match": "exact",
 "order": "Liliales",
@@ -10135,6 +10537,20 @@
 "match": "higher-rank",
 "order": "Artiodactyla",
 "phylum": "Chordata",
+"rank": "GENUS",
+"src": "gbif"
+},
+"camnula": {
+"at": "2026-12-13",
+"class": "Insecta",
+"conf": 96,
+"family": "Acrididae",
+"gname": "Camnula Stål, 1873",
+"key": 1711607,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Orthoptera",
+"phylum": "Arthropoda",
 "rank": "GENUS",
 "src": "gbif"
 },
@@ -10429,6 +10845,20 @@
 "order": "Celastrales",
 "phylum": "Tracheophyta",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"capnoides": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 92,
+"family": "Papaveraceae",
+"gname": "Capnoides Tourn. ex Adans.",
+"key": 7982743,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Ranunculales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "capra-aegagrus": {
@@ -13576,6 +14006,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"chaetadelpha": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Asteraceae",
+"gname": "Chaetadelpha A.Gray ex S.Watson",
+"key": 3089970,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Asterales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "chaetodipus-baileyi": {
 "at": "2026-11-04",
 "class": "Mammalia",
@@ -13671,6 +14115,20 @@
 "order": "Passeriformes",
 "phylum": "Chordata",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"chamaebatiaria": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Rosaceae",
+"gname": "Chamaebatiaria (Porter ex W.H.Brewer & S.Watson) Maxim.",
+"key": 3026350,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Rosales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "chamaecrista-fasciculata": {
@@ -14027,6 +14485,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"chilopsis": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 96,
+"family": "Bignoniaceae",
+"gname": "Chilopsis D.Don",
+"key": 3172475,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Lamiales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "chimaphila-maculata": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -14349,6 +14821,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"choristoneura": {
+"at": "2026-12-13",
+"class": "Insecta",
+"conf": 95,
+"family": "Tortricidae",
+"gname": "Choristoneura Lederer, 1859",
+"key": 1736656,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Lepidoptera",
+"phylum": "Arthropoda",
+"rank": "GENUS",
+"src": "gbif"
+},
 "chorthippus-biguttulus": {
 "at": "2026-11-04",
 "class": "Insecta",
@@ -14641,6 +15127,20 @@
 "order": "Passeriformes",
 "phylum": "Chordata",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"cingilia": {
+"at": "2026-12-13",
+"class": "Insecta",
+"conf": 96,
+"family": "Geometridae",
+"gname": "Cingilia Walker, 1862",
+"key": 1957436,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Lepidoptera",
+"phylum": "Arthropoda",
+"rank": "GENUS",
 "src": "gbif"
 },
 "cinnamomum-burmanni": {
@@ -15145,6 +15645,20 @@
 "order": "Caryophyllales",
 "phylum": "Tracheophyta",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"claytosmunda": {
+"at": "2026-12-13",
+"class": "Polypodiopsida",
+"conf": 94,
+"family": "Osmundaceae",
+"gname": "Claytosmunda (Y.Yatabe, N.Murak. & K.Iwats.) Metzgar & Rouhan",
+"key": 9736086,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Osmundales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "clematis-drummondii": {
@@ -17114,6 +17628,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"crossopteryx": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Rubiaceae",
+"gname": "Crossopteryx Fenzl",
+"key": 2898651,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Gentianales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "crotalus-adamanteus": {
 "at": "2026-11-04",
 "class": "Squamata",
@@ -17495,6 +18023,20 @@
 "order": "Carnivora",
 "phylum": "Chordata",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"cupania": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Sapindaceae",
+"gname": "Cupania L.",
+"key": 3189959,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Sapindales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "cuscuta-campestris": {
@@ -18021,6 +18563,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"cyrilla": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 95,
+"family": "Cyrillaceae",
+"gname": "Cyrilla L.",
+"key": 2883102,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Ericales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "cystopteris-fragilis": {
 "at": "2026-11-04",
 "class": "Polypodiopsida",
@@ -18105,6 +18661,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"dama": {
+"at": "2026-12-13",
+"class": "Mammalia",
+"conf": 95,
+"family": "Cervidae",
+"gname": "Dama Frisch, 1775",
+"key": 8397832,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Artiodactyla",
+"phylum": "Chordata",
+"rank": "GENUS",
+"src": "gbif"
+},
 "damaliscus-pygargus": {
 "at": "2026-11-04",
 "class": "Mammalia",
@@ -18168,6 +18738,20 @@
 "family": "Poaceae",
 "gname": "Danthonia spicata (L.) Roem. & Schult.",
 "key": 2703267,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Poales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"danthonia-unispicata": {
+"at": "2026-12-13",
+"class": "Liliopsida",
+"conf": 97,
+"family": "Poaceae",
+"gname": "Danthonia unispicata (Thurb.) Munro ex Macoun",
+"key": 2703271,
 "kingdom": "Plantae",
 "match": "exact",
 "order": "Poales",
@@ -18243,6 +18827,34 @@
 "order": "Hymenoptera",
 "phylum": "Arthropoda",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"dasyochloa": {
+"at": "2026-12-13",
+"class": "Liliopsida",
+"conf": 92,
+"family": "Poaceae",
+"gname": "Dasyochloa Willd. ex Steud., 1840",
+"key": 8353647,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Poales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
+"dasyprocta": {
+"at": "2026-12-13",
+"class": "Mammalia",
+"conf": 96,
+"family": "Dasyproctidae",
+"gname": "Dasyprocta Illiger, 1811",
+"key": 2437573,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Rodentia",
+"phylum": "Chordata",
+"rank": "GENUS",
 "src": "gbif"
 },
 "dasyprocta-azarae": {
@@ -18731,6 +19343,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"dendropanax": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 92,
+"family": "Araliaceae",
+"gname": "Dendropanax Decne. & Planch.",
+"key": 3034954,
+"kingdom": "Plantae",
+"match": "higher-rank",
+"order": "Apiales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "dendrosenecio-keniensis": {
 "at": "2026-12-07",
 "class": "Magnoliopsida",
@@ -18771,6 +19397,20 @@
 "order": "Asterales",
 "phylum": "Tracheophyta",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"dendrosicyos": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Cucurbitaceae",
+"gname": "Dendrosicyos Balf.f.",
+"key": 7317746,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Cucurbitales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "deparia-acrostichoides": {
@@ -19527,6 +20167,20 @@
 "order": "Rodentia",
 "phylum": "Chordata",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"diporeia": {
+"at": "2026-12-13",
+"class": "Malacostraca",
+"conf": 96,
+"family": "Pontoporeiidae",
+"gname": "Diporeia Bousfield, 1989",
+"key": 2216120,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Amphipoda",
+"phylum": "Arthropoda",
+"rank": "GENUS",
 "src": "gbif"
 },
 "dipsacus-fullonum": {
@@ -20548,6 +21202,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"echinocystis": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 96,
+"family": "Cucurbitaceae",
+"gname": "Echinocystis Torr. & A.Gray",
+"key": 2874664,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Cucurbitales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "echium-vulgare": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -20726,6 +21394,20 @@
 "match": "exact",
 "order": "Hemiptera",
 "phylum": "Arthropoda",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"eleocharis-acicularis": {
+"at": "2026-12-13",
+"class": "Liliopsida",
+"conf": 97,
+"family": "Cyperaceae",
+"gname": "Eleocharis acicularis (L.) Roem. & Schult.",
+"key": 2717570,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Poales",
+"phylum": "Tracheophyta",
 "rank": "SPECIES",
 "src": "gbif"
 },
@@ -20923,6 +21605,20 @@
 "order": "Anura",
 "phylum": "Chordata",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"ellisia": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 95,
+"family": "Hydrophyllaceae",
+"gname": "Ellisia L.",
+"key": 2928302,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Boraginales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "elymus-canadensis": {
@@ -21296,6 +21992,20 @@
 "order": "Fabales",
 "phylum": "Tracheophyta",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"ephedra": {
+"at": "2026-12-13",
+"class": "Gnetopsida",
+"conf": 94,
+"family": "Ephedraceae",
+"gname": "Ephedra Tourn. ex L.",
+"key": 2653237,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Ephedrales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "ephedra-nevadensis": {
@@ -23512,6 +24222,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"eutrapela": {
+"at": "2026-12-13",
+"class": "Insecta",
+"conf": 95,
+"family": "Geometridae",
+"gname": "Eutrapela Hübner",
+"key": 1981987,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Lepidoptera",
+"phylum": "Arthropoda",
+"rank": "GENUS",
+"src": "gbif"
+},
 "eutrochium-dubium": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -23648,6 +24372,20 @@
 "order": "Fagales",
 "phylum": "Tracheophyta",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"faidherbia": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 96,
+"family": "Fabaceae",
+"gname": "Faidherbia A.Chev.",
+"key": 2977374,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Fabales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "falco-berigora": {
@@ -23788,6 +24526,20 @@
 "order": "Falconiformes",
 "phylum": "Chordata",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"fallugia": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Rosaceae",
+"gname": "Fallugia Endl.",
+"key": 3030170,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Rosales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "farfantepenaeus-duorarum": {
@@ -24531,6 +25283,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"galax": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 92,
+"family": "Diapensiaceae",
+"gname": "Galax Sims",
+"key": 2882386,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Ericales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "galemys-pyrenaicus": {
 "at": "2026-11-04",
 "class": "Mammalia",
@@ -24599,6 +25365,20 @@
 "order": "Coleoptera",
 "phylum": "Arthropoda",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"galiniera": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Rubiaceae",
+"gname": "Galiniera Delile",
+"key": 2900022,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Gentianales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "galium": {
@@ -24749,6 +25529,20 @@
 "match": "name-search",
 "order": "Amphipoda",
 "phylum": "Arthropoda",
+"rank": "GENUS",
+"src": "gbif"
+},
+"garberia": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Asteraceae",
+"gname": "Garberia A.Gray",
+"key": 3118102,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Asterales",
+"phylum": "Tracheophyta",
 "rank": "GENUS",
 "src": "gbif"
 },
@@ -25367,6 +26161,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"gilbertiodendron": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Fabaceae",
+"gname": "Gilbertiodendron J.Léonard",
+"key": 2941642,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Fabales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "gilia-malior": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -25393,6 +26201,20 @@
 "order": "Orectolobiformes",
 "phylum": "Chordata",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"giraffa": {
+"at": "2026-12-13",
+"class": "Mammalia",
+"conf": 95,
+"family": "Giraffidae",
+"gname": "Giraffa Brisson, 1762",
+"key": 7716694,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Artiodactyla",
+"phylum": "Chordata",
+"rank": "GENUS",
 "src": "gbif"
 },
 "giraffa-giraffa": {
@@ -25827,6 +26649,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"guarea": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Meliaceae",
+"gname": "Guarea Allemão ex L.",
+"key": 3190499,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Sapindales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "guatteria": {
 "at": "2026-12-12",
 "class": "Magnoliopsida",
@@ -26174,6 +27010,20 @@
 "order": "Passeriformes",
 "phylum": "Chordata",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"hagenia": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 95,
+"family": "Rosaceae",
+"gname": "Hagenia J.F.Gmel.",
+"key": 3029365,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Rosales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "hagenius-brevistylus": {
@@ -27462,6 +28312,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"heteromeles": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Rosaceae",
+"gname": "Heteromeles M.Roem.",
+"key": 3025170,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Rosales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "heteromys-desmarestianus": {
 "at": "2026-11-04",
 "class": "Mammalia",
@@ -27822,6 +28686,34 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"homalosorus": {
+"at": "2026-12-13",
+"class": "Polypodiopsida",
+"conf": 94,
+"family": "Diplaziopsidaceae",
+"gname": "Homalosorus Small ex Pic.Serm.",
+"key": 7289213,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Polypodiales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
+"honckenya": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Caryophyllaceae",
+"gname": "Honckenya Ehrh.",
+"key": 3085775,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Caryophyllales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "hopea": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -28085,6 +28977,20 @@
 "order": "Ranunculales",
 "phylum": "Tracheophyta",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"hydrilla": {
+"at": "2026-12-13",
+"class": "Liliopsida",
+"conf": 96,
+"family": "Hydrocharitaceae",
+"gname": "Hydrilla Rich.",
+"key": 2865997,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Alismatales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "hydrocharis-morsus-ranae": {
@@ -28546,6 +29452,20 @@
 "order": "Malpighiales",
 "phylum": "Tracheophyta",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"hyphaene": {
+"at": "2026-12-13",
+"class": "Liliopsida",
+"conf": 94,
+"family": "Arecaceae",
+"gname": "Hyphaene Gaertn.",
+"key": 7819784,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Arecales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "hyphaene-petersiana": {
@@ -29439,6 +30359,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"ischaemum": {
+"at": "2026-12-13",
+"class": "Liliopsida",
+"conf": 94,
+"family": "Poaceae",
+"gname": "Ischaemum L.",
+"key": 2702456,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Poales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "ischnura-verticalis": {
 "at": "2026-11-04",
 "class": "Insecta",
@@ -29588,6 +30522,20 @@
 "order": "Malpighiales",
 "phylum": "Tracheophyta",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"jeffersonia": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 95,
+"family": "Berberidaceae",
+"gname": "Jeffersonia W.Bartram",
+"key": 3033906,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Ranunculales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "jikradia-olitoria": {
@@ -30136,6 +31084,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"kalmia-angustifolia": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 99,
+"family": "Ericaceae",
+"gname": "Kalmia angustifolia L.",
+"key": 2883007,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Ericales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "kalmia-latifolia": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -30593,6 +31555,20 @@
 "order": "Primates",
 "phylum": "Chordata",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"laguncularia": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Combretaceae",
+"gname": "Laguncularia C.F.Gaertn.",
+"key": 3189381,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Myrtales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "lama-glama": {
@@ -31346,6 +32322,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"leitneria": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 96,
+"family": "Simaroubaceae",
+"gname": "Leitneria Chapm.",
+"key": 2984678,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Sapindales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "lemmiscus-curtatus": {
 "at": "2026-11-04",
 "class": "Mammalia",
@@ -31507,6 +32497,20 @@
 "family": "Brassicaceae",
 "gname": "Lepidium draba L.",
 "key": 5376961,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Brassicales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"lepidium-flavum": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 99,
+"family": "Brassicaceae",
+"gname": "Lepidium flavum Torr.",
+"key": 5376718,
 "kingdom": "Plantae",
 "match": "exact",
 "order": "Brassicales",
@@ -32084,6 +33088,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"leucocrinum": {
+"at": "2026-12-13",
+"class": "Liliopsida",
+"conf": 94,
+"family": "Asparagaceae",
+"gname": "Leucocrinum Nutt. ex A.Gray",
+"key": 2770872,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Asparagales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "leuconotopicus-villosus": {
 "at": "2026-11-04",
 "class": "Aves",
@@ -32110,6 +33128,34 @@
 "order": "Charadriiformes",
 "phylum": "Chordata",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"leucospora": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Plantaginaceae",
+"gname": "Leucospora Nutt.",
+"key": 3171907,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Lamiales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
+"lewisiopsis": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Montiaceae",
+"gname": "Lewisiopsis Govaerts",
+"key": 7288936,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Caryophyllales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "leymus": {
@@ -32502,6 +33548,20 @@
 "order": "Hymenoptera",
 "phylum": "Arthropoda",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"linnaea": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 95,
+"family": "Caprifoliaceae",
+"gname": "Linnaea Gronov. ex L.",
+"key": 2888574,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Dipsacales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "linum-lewisii": {
@@ -33260,6 +34320,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"lorinseria": {
+"at": "2026-12-13",
+"class": "Polypodiopsida",
+"conf": 92,
+"family": "Blechnaceae",
+"gname": "Lorinseria C.Presl",
+"key": 7296899,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Polypodiales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "lotus-corniculatus": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -33773,6 +34847,20 @@
 "order": "Carnivora",
 "phylum": "Chordata",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"lycium": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Solanaceae",
+"gname": "Lycium L.",
+"key": 2928808,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Solanales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "lycium-andersonii": {
@@ -34419,6 +35507,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"macrocystis": {
+"at": "2026-12-13",
+"class": "Phaeophyceae",
+"conf": 96,
+"family": "Laminariaceae",
+"gname": "Macrocystis C.Agardh, 1820",
+"key": 3195765,
+"kingdom": "Chromista",
+"match": "exact",
+"order": "Laminariales",
+"phylum": "Ochrophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "macroglossus-minimus": {
 "at": "2026-11-04",
 "class": "Mammalia",
@@ -34920,6 +36022,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"malosma": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Anacardiaceae",
+"gname": "Malosma Engl.",
+"key": 7723453,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Sapindales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "malus-baccata": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -35128,6 +36244,20 @@
 "order": "Zingiberales",
 "phylum": "Tracheophyta",
 "rank": "FAMILY",
+"src": "gbif"
+},
+"marcgravia": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 96,
+"family": "Marcgraviaceae",
+"gname": "Marcgravia L.",
+"key": 3189414,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Ericales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "margarops-fuscatus": {
@@ -35382,6 +36512,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"matteuccia": {
+"at": "2026-12-13",
+"class": "Polypodiopsida",
+"conf": 94,
+"family": "Onocleaceae",
+"gname": "Matteuccia Tod.",
+"key": 2650998,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Polypodiales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "mauritia-flexuosa": {
 "at": "2026-11-04",
 "class": "Liliopsida",
@@ -35463,6 +36607,20 @@
 "order": "Ranunculales",
 "phylum": "Tracheophyta",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"medeola": {
+"at": "2026-12-13",
+"class": "Liliopsida",
+"conf": 94,
+"family": "Liliaceae",
+"gname": "Medeola Gronov. ex L.",
+"key": 2750657,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Liliales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "medicago-lupulina": {
@@ -36114,6 +37272,20 @@
 "family": "Apidae",
 "gname": "Melissodes bimaculatus (Lepeletier, 1825)",
 "key": 5040660,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Hymenoptera",
+"phylum": "Arthropoda",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"melissodes-communis": {
+"at": "2026-12-13",
+"class": "Insecta",
+"conf": 100,
+"family": "Apidae",
+"gname": "Melissodes communis Cresson, 1879",
+"key": 5040655,
 "kingdom": "Animalia",
 "match": "exact",
 "order": "Hymenoptera",
@@ -37138,6 +38310,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"moneses": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Ericaceae",
+"gname": "Moneses Gray",
+"key": 2888297,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Ericales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "monochamus-scutellatus": {
 "at": "2026-11-04",
 "class": "Insecta",
@@ -37246,6 +38432,20 @@
 "order": "Rosales",
 "phylum": "Tracheophyta",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"moschus": {
+"at": "2026-12-13",
+"class": "Mammalia",
+"conf": 96,
+"family": "Moschidae",
+"gname": "Moschus Linnaeus, 1758",
+"key": 2440987,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Artiodactyla",
+"phylum": "Chordata",
+"rank": "GENUS",
 "src": "gbif"
 },
 "moschus-chrysogaster": {
@@ -37805,6 +39005,20 @@
 "rank": "GENUS",
 "src": "gbif"
 },
+"myrianthus": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Urticaceae",
+"gname": "Myrianthus P.Beauv.",
+"key": 7316413,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Rosales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "myrica-gale": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -38013,6 +39227,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"nandina": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 96,
+"family": "Berberidaceae",
+"gname": "Nandina Thunb.",
+"key": 3033891,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Ranunculales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "nandinia-binotata": {
 "at": "2026-11-04",
 "class": "Mammalia",
@@ -38067,6 +39295,20 @@
 "order": "Asparagales",
 "phylum": "Tracheophyta",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"nardus": {
+"at": "2026-12-13",
+"class": "Liliopsida",
+"conf": 94,
+"family": "Poaceae",
+"gname": "Nardus L.",
+"key": 2702716,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Poales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "nastra-lherminier": {
@@ -38487,6 +39729,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"nereocystis": {
+"at": "2026-12-13",
+"class": "Phaeophyceae",
+"conf": 94,
+"family": "Laminariaceae",
+"gname": "Nereocystis Postels & Ruprecht, 1840",
+"key": 3195802,
+"kingdom": "Chromista",
+"match": "exact",
+"order": "Laminariales",
+"phylum": "Ochrophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "nerodia-erythrogaster": {
 "at": "2026-11-04",
 "class": "Squamata",
@@ -38792,6 +40048,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"notholithocarpus": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Fagaceae",
+"gname": "Notholithocarpus Manos, Cannon & S.H.Oh",
+"key": 9601650,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Fagales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "nothoscordum-bivalve": {
 "at": "2026-11-04",
 "class": "Liliopsida",
@@ -38930,6 +40200,20 @@
 "order": "Nymphaeales",
 "phylum": "Tracheophyta",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"nyctereutes": {
+"at": "2026-12-13",
+"class": "Mammalia",
+"conf": 96,
+"family": "Canidae",
+"gname": "Nyctereutes Temminck, 1838",
+"key": 2434551,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Carnivora",
+"phylum": "Chordata",
+"rank": "GENUS",
 "src": "gbif"
 },
 "nymphaea-alba": {
@@ -39296,6 +40580,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"odontomachus": {
+"at": "2026-12-13",
+"class": "Insecta",
+"conf": 95,
+"family": "Formicidae",
+"gname": "Odontomachus Latreille, 1804",
+"key": 1317162,
+"kingdom": "Animalia",
+"match": "higher-rank",
+"order": "Hymenoptera",
+"phylum": "Arthropoda",
+"rank": "GENUS",
+"src": "gbif"
+},
 "oecophylla-smaragdina": {
 "at": "2026-11-04",
 "class": "Insecta",
@@ -39644,6 +40942,20 @@
 "order": "Lepidoptera",
 "phylum": "Arthropoda",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"olneya": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Fabaceae",
+"gname": "Olneya A.Gray",
+"key": 2974563,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Fabales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "omocestus-viridulus": {
@@ -40570,6 +41882,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"otiorhynchus-crataegi": {
+"at": "2026-12-13",
+"class": "Insecta",
+"conf": 100,
+"family": "Curculionidae",
+"gname": "Otiorhynchus crataegi Germar, 1823",
+"key": 1194823,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Coleoptera",
+"phylum": "Arthropoda",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "otis-tarda": {
 "at": "2026-11-04",
 "class": "Aves",
@@ -41043,6 +42369,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"palisota": {
+"at": "2026-12-13",
+"class": "Liliopsida",
+"conf": 94,
+"family": "Commelinaceae",
+"gname": "Palisota Rchb.",
+"key": 7594305,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Commelinales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "palthis-asopialis": {
 "at": "2026-12-12",
 "class": "Insecta",
@@ -41141,6 +42481,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"pandanus": {
+"at": "2026-12-13",
+"class": "Liliopsida",
+"conf": 92,
+"family": "Pandanaceae",
+"gname": "Pandanus Parkinson",
+"key": 8404076,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Pandanales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "pandanus-julianettii": {
 "at": "2026-11-04",
 "class": "Liliopsida",
@@ -41181,6 +42535,20 @@
 "order": "Accipitriformes",
 "phylum": "Chordata",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"panesthia": {
+"at": "2026-12-13",
+"class": "Insecta",
+"conf": 96,
+"family": "Blaberidae",
+"gname": "Panesthia Serville, 1831",
+"key": 1993986,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Blattodea",
+"phylum": "Arthropoda",
+"rank": "GENUS",
 "src": "gbif"
 },
 "pangasianodon-gigas": {
@@ -42170,6 +43538,20 @@
 "order": "Passeriformes",
 "phylum": "Chordata",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"pascopyrum": {
+"at": "2026-12-13",
+"class": "Liliopsida",
+"conf": 94,
+"family": "Poaceae",
+"gname": "Pascopyrum Á.Löve",
+"key": 2705771,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Poales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "paspalum": {
@@ -43654,6 +45036,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"phainopepla": {
+"at": "2026-12-13",
+"class": "Aves",
+"conf": 96,
+"family": "Ptilogonatidae",
+"gname": "Phainopepla S.F.Baird, 1858",
+"key": 2492884,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Passeriformes",
+"phylum": "Chordata",
+"rank": "GENUS",
+"src": "gbif"
+},
 "phalacrocorax-carbo": {
 "at": "2026-11-04",
 "class": "Aves",
@@ -44100,6 +45496,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"phoenicaulis": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Brassicaceae",
+"gname": "Phoenicaulis Nutt.",
+"key": 3049299,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Brassicales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "phoenicolacerta-troodica": {
 "at": "2026-11-04",
 "class": "Squamata",
@@ -44279,6 +45689,20 @@
 "order": "Coleoptera",
 "phylum": "Arthropoda",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"phragmites": {
+"at": "2026-12-13",
+"class": "Liliopsida",
+"conf": 92,
+"family": "Poaceae",
+"gname": "Phragmites Adans.",
+"key": 2705783,
+"kingdom": "Plantae",
+"match": "higher-rank",
+"order": "Poales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "phragmites-australis": {
@@ -44782,6 +46206,20 @@
 "order": "Primates",
 "phylum": "Chordata",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"piloblephis": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Lamiaceae",
+"gname": "Piloblephis Raf.",
+"key": 2927333,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Lamiales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "pilosella-aurantiaca": {
@@ -45565,6 +47003,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"plagiosiphon": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Fabaceae",
+"gname": "Plagiosiphon Harms",
+"key": 2961129,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Fabales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "planera-aquatica": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -45759,6 +47211,20 @@
 "order": "Proteales",
 "phylum": "Tracheophyta",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"platystemon": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Papaveraceae",
+"gname": "Platystemon Benth.",
+"key": 2888396,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Ranunculales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "plecia-nearctica": {
@@ -46720,6 +48186,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"pontederia": {
+"at": "2026-12-13",
+"class": "Liliopsida",
+"conf": 94,
+"family": "Pontederiaceae",
+"gname": "Pontederia L.",
+"key": 2740415,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Commelinales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "pontederia-cordata": {
 "at": "2026-11-04",
 "class": "Liliopsida",
@@ -47024,6 +48504,20 @@
 "rank": "GENUS",
 "src": "gbif"
 },
+"potamogeton-amplifolius": {
+"at": "2026-12-13",
+"class": "Liliopsida",
+"conf": 99,
+"family": "Potamogetonaceae",
+"gname": "Potamogeton amplifolius Tuck.",
+"key": 5301159,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Alismatales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "potamogeton-crispus": {
 "at": "2026-11-04",
 "class": "Liliopsida",
@@ -47120,6 +48614,20 @@
 "order": "Rosales",
 "phylum": "Tracheophyta",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"praomys": {
+"at": "2026-12-13",
+"class": "Mammalia",
+"conf": 96,
+"family": "Muridae",
+"gname": "Praomys Thomas, 1915",
+"key": 2438470,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Rodentia",
+"phylum": "Chordata",
+"rank": "GENUS",
 "src": "gbif"
 },
 "praomys-tullbergi": {
@@ -48025,6 +49533,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"pseudoedophrys": {
+"at": "2026-12-13",
+"class": "Insecta",
+"conf": 96,
+"family": "Curculionidae",
+"gname": "Pseudoedophrys Kojima & Morimoto, 2006",
+"key": 4745599,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Coleoptera",
+"phylum": "Arthropoda",
+"rank": "GENUS",
+"src": "gbif"
+},
 "pseudognaphalium-obtusifolium": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -48065,6 +49587,20 @@
 "order": "Hymenoptera",
 "phylum": "Arthropoda",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"pseudonympha": {
+"at": "2026-12-13",
+"class": "Insecta",
+"conf": 95,
+"family": "Nymphalidae",
+"gname": "Pseudonympha Wallengren, 1857",
+"key": 1906139,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Lepidoptera",
+"phylum": "Arthropoda",
+"rank": "GENUS",
 "src": "gbif"
 },
 "pseudopus-apodus": {
@@ -48510,6 +50046,19 @@
 "match": "exact",
 "phylum": "Chordata",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"ptyodactylus": {
+"at": "2026-12-13",
+"class": "Squamata",
+"conf": 95,
+"family": "Phyllodactylidae",
+"gname": "Ptyodactylus Cuvier, 1820",
+"key": 10704812,
+"kingdom": "Animalia",
+"match": "exact",
+"phylum": "Chordata",
+"rank": "GENUS",
 "src": "gbif"
 },
 "pueraria-montana": {
@@ -49584,6 +51133,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"quercus-palustris": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 97,
+"family": "Fagaceae",
+"gname": "Quercus palustris Münchh.",
+"key": 8313153,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Fagales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "quercus-petraea": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -49808,6 +51371,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"quincula": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Solanaceae",
+"gname": "Quincula Raf.",
+"key": 2928844,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Solanales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "quiscalus-major": {
 "at": "2026-11-04",
 "class": "Aves",
@@ -49989,6 +51566,20 @@
 "rank": "SUBSPECIES",
 "src": "gbif"
 },
+"ranunculus-fascicularis": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 97,
+"family": "Ranunculaceae",
+"gname": "Ranunculus fascicularis Muhl. ex Bigelow",
+"key": 3033336,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Ranunculales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "ranunculus-glaberrimus": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -50038,6 +51629,20 @@
 "family": "Ranunculaceae",
 "gname": "Ranunculus sceleratus L.",
 "key": 3033374,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Ranunculales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"ranunculus-trichophyllus": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 98,
+"family": "Ranunculaceae",
+"gname": "Ranunculus trichophyllus Chaix",
+"key": 3033377,
 "kingdom": "Plantae",
 "match": "exact",
 "order": "Ranunculales",
@@ -50323,6 +51928,20 @@
 "order": "Asterales",
 "phylum": "Tracheophyta",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"rhapidophyllum": {
+"at": "2026-12-13",
+"class": "Liliopsida",
+"conf": 96,
+"family": "Arecaceae",
+"gname": "Rhapidophyllum H.Wendl. & Drude",
+"key": 2736932,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Arecales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "rhea-americana": {
@@ -51205,6 +52824,20 @@
 "order": "Podicipediformes",
 "phylum": "Chordata",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"romalea": {
+"at": "2026-12-13",
+"class": "Insecta",
+"conf": 96,
+"family": "Romaleidae",
+"gname": "Romalea Serville, 1831",
+"key": 1714598,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Orthoptera",
+"phylum": "Arthropoda",
+"rank": "GENUS",
 "src": "gbif"
 },
 "rorippa-sinuata": {
@@ -52396,6 +54029,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"salix-cordata": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 97,
+"family": "Salicaceae",
+"gname": "Salix cordata Michx.",
+"key": 5372629,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Malpighiales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "salix-discolor": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -52592,6 +54239,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"salix-myricoides": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 97,
+"family": "Salicaceae",
+"gname": "Salix myricoides Muhl.",
+"key": 3039668,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Malpighiales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "salix-nigra": {
 "at": "2026-12-12",
 "class": "Magnoliopsida",
@@ -52761,6 +54422,20 @@
 "family": "Lamiaceae",
 "gname": "Salvia azurea Michx. ex Vahl",
 "key": 8283204,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Lamiales",
+"phylum": "Tracheophyta",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"salvia-columbariae": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 99,
+"family": "Lamiaceae",
+"gname": "Salvia columbariae Benth.",
+"key": 2927060,
 "kingdom": "Plantae",
 "match": "exact",
 "order": "Lamiales",
@@ -52963,6 +54638,19 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"sanguinaria": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"family": "Papaveraceae",
+"gname": "Sanguinaria L.",
+"key": 2888501,
+"kingdom": "Plantae",
+"match": "name-search",
+"order": "Ranunculales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "sapajus-apella": {
 "at": "2026-12-12",
 "class": "Mammalia",
@@ -52989,6 +54677,34 @@
 "order": "Primates",
 "phylum": "Chordata",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"sarcobatus": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Sarcobataceae",
+"gname": "Sarcobatus Nees",
+"key": 3083989,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Caryophyllales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
+"sarcodes": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Ericaceae",
+"gname": "Sarcodes Torr.",
+"key": 2888362,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Ericales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "sarcophilus-harrisii": {
@@ -53169,6 +54885,19 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"saussurea": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"family": "Asteraceae",
+"gname": "Saussurea DC.",
+"key": 2752681,
+"kingdom": "Plantae",
+"match": "name-search",
+"order": "Asterales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "sayornis-nigricans": {
 "at": "2026-11-04",
 "class": "Aves",
@@ -53190,6 +54919,20 @@
 "family": "Tyrannidae",
 "gname": "Sayornis phoebe (Latham, 1790)",
 "key": 2483606,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Passeriformes",
+"phylum": "Chordata",
+"rank": "SPECIES",
+"src": "gbif"
+},
+"sayornis-saya": {
+"at": "2026-12-13",
+"class": "Aves",
+"conf": 100,
+"family": "Tyrannidae",
+"gname": "Sayornis saya (Bonaparte, 1825)",
+"key": 2483607,
 "kingdom": "Animalia",
 "match": "exact",
 "order": "Passeriformes",
@@ -53302,6 +55045,20 @@
 "order": "Sapindales",
 "phylum": "Tracheophyta",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"schismus": {
+"at": "2026-12-13",
+"class": "Liliopsida",
+"conf": 94,
+"family": "Poaceae",
+"gname": "Schismus P.Beauv.",
+"key": 2704339,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Poales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "schistocerca-gregaria": {
@@ -53634,6 +55391,19 @@
 "match": "exact",
 "phylum": "Cnidaria",
 "rank": "CLASS",
+"src": "gbif"
+},
+"sebastes": {
+"at": "2026-12-13",
+"conf": 96,
+"family": "Sebastidae",
+"gname": "Sebastes Cuvier, 1829",
+"key": 2333712,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Scorpaeniformes",
+"phylum": "Chordata",
+"rank": "GENUS",
 "src": "gbif"
 },
 "sedum-lanceolatum": {
@@ -54124,6 +55894,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"setophaga-dominica": {
+"at": "2026-12-13",
+"class": "Aves",
+"conf": 100,
+"family": "Parulidae",
+"gname": "Setophaga dominica (Linnaeus, 1766)",
+"key": 7341800,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Passeriformes",
+"phylum": "Chordata",
+"rank": "SPECIES",
+"src": "gbif"
+},
 "setophaga-occidentalis": {
 "at": "2026-11-04",
 "class": "Aves",
@@ -54220,6 +56004,20 @@
 "order": "Rosales",
 "phylum": "Tracheophyta",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"sherardia": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 92,
+"family": "Rubiaceae",
+"gname": "Sherardia L.",
+"key": 2908790,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Gentianales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "shorea-robusta": {
@@ -54892,6 +56690,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"solanum": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 92,
+"family": "Solanaceae",
+"gname": "Solanum L.",
+"key": 2928997,
+"kingdom": "Plantae",
+"match": "higher-rank",
+"order": "Solanales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "solanum-americanum": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
@@ -55424,6 +57236,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"sorindeia": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Anacardiaceae",
+"gname": "Sorindeia Thouars",
+"key": 7321835,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Sapindales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "sousa-plumbea": {
 "at": "2026-11-04",
 "class": "Mammalia",
@@ -55505,6 +57331,20 @@
 "order": "Fabales",
 "phylum": "Tracheophyta",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"spathodea": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Bignoniaceae",
+"gname": "Spathodea Beauverd",
+"key": 3172573,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Lamiales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "spatula-clypeata": {
@@ -56667,6 +58507,20 @@
 "rank": "GENUS",
 "src": "gbif"
 },
+"strangalepta": {
+"at": "2026-12-13",
+"class": "Insecta",
+"conf": 96,
+"family": "Cerambycidae",
+"gname": "Strangalepta Casey, 1913",
+"key": 1156521,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Coleoptera",
+"phylum": "Arthropoda",
+"rank": "GENUS",
+"src": "gbif"
+},
 "strepera-graculina": {
 "at": "2026-11-04",
 "class": "Aves",
@@ -56777,6 +58631,20 @@
 "order": "Strigiformes",
 "phylum": "Chordata",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"strombosia": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Strombosiaceae",
+"gname": "Strombosia Blume",
+"key": 7326448,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Santalales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "strongylocentrotus-purpuratus": {
@@ -57213,6 +59081,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"sylvisorex": {
+"at": "2026-12-13",
+"class": "Mammalia",
+"conf": 96,
+"family": "Soricidae",
+"gname": "Sylvisorex Thomas, 1904",
+"key": 2435792,
+"kingdom": "Animalia",
+"match": "exact",
+"order": "Soricomorpha",
+"phylum": "Chordata",
+"rank": "GENUS",
+"src": "gbif"
+},
 "symbiodiniaceae": {
 "at": "2026-11-04",
 "class": "Dinophyceae",
@@ -57423,6 +59305,20 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
+"synandra": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 92,
+"family": "Lamiaceae",
+"gname": "Synandra Nutt.",
+"key": 2926867,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Lamiales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "synanthedon-acerni": {
 "at": "2026-11-04",
 "class": "Insecta",
@@ -57617,6 +59513,20 @@
 "order": "Anseriformes",
 "phylum": "Chordata",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"taeniatherum": {
+"at": "2026-12-13",
+"class": "Liliopsida",
+"conf": 94,
+"family": "Poaceae",
+"gname": "Taeniatherum Nevski",
+"key": 2705665,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Poales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "tamarindus-indica": {
@@ -58329,6 +60239,20 @@
 "order": "Poales",
 "phylum": "Tracheophyta",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"theobroma": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Malvaceae",
+"gname": "Theobroma L.",
+"key": 2984934,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Malvales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "theropithecus-gelada": {
@@ -60433,6 +62357,20 @@
 "rank": "GENUS",
 "src": "gbif"
 },
+"umbellularia": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 96,
+"family": "Lauraceae",
+"gname": "Umbellularia Nutt.",
+"key": 3033996,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Laurales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "uniola-paniculata": {
 "at": "2026-11-04",
 "class": "Liliopsida",
@@ -61456,6 +63394,20 @@
 "order": "Boraginales",
 "phylum": "Tracheophyta",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"venegasia": {
+"at": "2026-12-13",
+"class": "Magnoliopsida",
+"conf": 94,
+"family": "Asteraceae",
+"gname": "Venegasia DC.",
+"key": 3139621,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Asterales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "verbascum-blattaria": {
@@ -62813,6 +64765,19 @@
 "rank": "GENUS",
 "src": "gbif"
 },
+"welwitschia": {
+"at": "2026-12-13",
+"class": "Gnetopsida",
+"family": "Welwitschiaceae",
+"gname": "Welwitschia Hook.f.",
+"key": 2653230,
+"kingdom": "Plantae",
+"match": "name-search",
+"order": "Welwitschiales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
+"src": "gbif"
+},
 "wisteria-frutescens": {
 "at": "2026-12-12",
 "class": "Magnoliopsida",
@@ -63035,6 +65000,20 @@
 "order": "Asparagales",
 "phylum": "Tracheophyta",
 "rank": "SPECIES",
+"src": "gbif"
+},
+"yushania": {
+"at": "2026-12-13",
+"class": "Liliopsida",
+"conf": 94,
+"family": "Poaceae",
+"gname": "Yushania Keng f.",
+"key": 4143307,
+"kingdom": "Plantae",
+"match": "exact",
+"order": "Poales",
+"phylum": "Tracheophyta",
+"rank": "GENUS",
 "src": "gbif"
 },
 "yushania-alpina": {
