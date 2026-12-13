@@ -10,7 +10,7 @@ For every new candidate the steps run in this order and every one is recorded, w
   conservation  Wikidata, as jobs/conservation.py (a taxon only; optional: never a reason to refuse)
 A candidate with a required step missing (contracts.SPECIES_REQUIRED) is refused and written to data/ledger/species.json with every step's result; nothing else is written. When all are found the files are written first and the row last.
 --dry does every lookup and writes nothing. The result of each candidate is {kind, status: added|exists|refused, id, dry, steps, reason}. Exit 2 when a source stopped the run (throttled or refused)."""
-import datetime, json, os, sys, time, urllib.parse
+import datetime, json, os, re, sys, time, urllib.parse
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(ROOT, 'lib')); sys.path.insert(0, os.path.join(ROOT, 'build'))
 import contracts, species, species_rows, creation_ledger
@@ -101,6 +101,13 @@ def summary_of(raw):
     return text, raw, ''
 
 
+def names_species(text, latin):
+    """A binomial's summary must contain its species epithet as a whole word; a genus page or a neighbouring species' page never does (13 Dec, #1599). A name that is not a binomial passes."""
+    parts = (latin or '').split()
+    if len(parts) < 2: return True
+    return re.search(r'\b%s\b' % re.escape(parts[-1]), text, re.I) is not None
+
+
 def build_row(cand, sid, about, now=None):
     kind = cand['kind']
     row = {'latin': (cand.get('latin') or '') if kind != 'resource' else '', 'name': cand.get('name') or cand['wiki'], 'tl': cand.get('tl', 0 if kind == 'resource' else None),
@@ -124,7 +131,9 @@ def make_gather(src, root, now=None):
         if kind == 'taxon':
             tax, why = src.taxonomy(cand); steps['taxonomy'] = {'result': 'found', 'detail': '%s %s' % (tax.get('match'), tax.get('gname', ''))} if tax else {'result': 'missing', 'detail': why}
         else: steps['taxonomy'] = {'result': 'skipped', 'detail': 'taxon rows only'}
-        text, raw, why = src.summary(cand['wiki']); steps['summary'] = {'result': 'found', 'detail': text[:80]} if text else {'result': 'missing', 'detail': why}
+        text, raw, why = src.summary(cand['wiki'])
+        if text and kind == 'taxon' and not names_species(text, cand.get('latin')): text, why = None, 'the summary never names the species (%s): the page is probably about its genus or a neighbouring species; a person decides' % (cand.get('latin') or '').split(' ')[-1]
+        steps['summary'] = {'result': 'found', 'detail': text[:80]} if text else {'result': 'missing', 'detail': why}
         cons = None
         if kind == 'taxon':
             cons, why = src.conservation(cand['latin']); steps['conservation'] = {'result': 'found', 'detail': cons['c']} if cons else {'result': 'missing', 'detail': why}
