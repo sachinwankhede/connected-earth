@@ -13,7 +13,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 FILE = ('data', 'place_inputs.json')   # the old single file; only `split` reads it
 DIR = ('data', 'place_inputs'); SKIP = ('links.json', 'order.json', 'species.json', 'bounds.json')
 STORY_RECORD_LIMIT = 342   # P6: places with a story and no record of the research text it came from. 342 today (1 Dec; the older stories predate the record and the research branch cannot be hashed here); a pull request may lower it (by stamping a place), never raise it. A new place made by jobs/addplace.py always has its record, so a new place without one fails the gate.
-NO_EVIDENCE_LIMIT = 1802   # owner 13 Dec ("tighten the validator"): species a place had when its baseline was stamped and that have no area evidence (no GBIF record near the place). 1,817 today across main and pilot (1,393 on main); a ratchet like STORY_RECORD_LIMIT: removals and evidence runs lower it (lower this number in the same pull request), a count above it fails, so no new unrecorded species can enter as "baseline".
+NO_EVIDENCE_LIMIT = 1777   # owner 13 Dec ("tighten the validator"): species a place had when its baseline was stamped and that have no area evidence (no GBIF record near the place). 1,817 today across main and pilot (1,393 on main); a ratchet like STORY_RECORD_LIMIT: removals and evidence runs lower it (lower this number in the same pull request), a count above it fails, so no new unrecorded species can enter as "baseline".
 BARE_EVIDENCE_LIMIT = 36   # area entries that are the bare word `search` (no record behind them): 36 today, they only fall; a bare `gbif` is refused outright (it names no record), only `gbif:<key>:<shape>:<occurrence id>` or an en.wikipedia.org address counts
 
 
@@ -151,6 +151,22 @@ class PlaceInputs:
         if len(nostory) > STORY_RECORD_LIMIT: errs.append('%d place(s) have a story and no record of how it was made, over the limit of %d (P6): stories enter only through jobs/addplace.py or jobs/story_batch.py, which record it. First: %s' % (len(nostory), STORY_RECORD_LIMIT, ', '.join(nostory[:5])))
         elif nostory: warns.append('%d place(s) have a story and no record of how it was made (limit %d, P6), first %s' % (len(nostory), STORY_RECORD_LIMIT, ', '.join(nostory[:5])))
         return errs, warns
+
+
+def evidence_counts(root=ROOT, only=None):
+    """How the species placed in places stand on evidence (#1453, #1456), for the dashboard: every (place, species) pair of the places in `only` (all places when None), counted once by the best evidence it has. The `none` count is the one the validator limits (NO_EVIDENCE_LIMIT) when `only` is all places. Keys: pairs, gbif (a full GBIF record id), wikipedia (an en.wikipedia.org address), search (the bare word, no record), none (no area entry; the baseline species with nothing behind them)."""
+    out = {'pairs': 0, 'gbif': 0, 'wikipedia': 0, 'search': 0, 'none': 0}; pi = PlaceInputs(root); tab = _tab(root)
+    for pid, e in places(root):
+        if only is not None and pid not in only: continue
+        area = (pi.recs.get(pid) or {}).get('area') or {}
+        for x in species_of(e, tab):
+            out['pairs'] += 1; v = area.get(x)
+            if v is None: out['none'] += 1
+            elif v == 'search': out['search'] += 1
+            elif isinstance(v, str) and v.startswith('https://en.wikipedia.org/'): out['wikipedia'] += 1
+            elif isinstance(v, str) and _gbif_ok(v): out['gbif'] += 1
+            else: out['none'] += 1
+    return out
 
 
 def stamp(root=ROOT):
