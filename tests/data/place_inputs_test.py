@@ -46,9 +46,9 @@ class T(unittest.TestCase):
         finally: pi.NO_EVIDENCE_LIMIT, pi.BARE_EVIDENCE_LIMIT = old
 
     def test_evidence_counts_each_species_in_a_place_once_by_its_best_evidence(self):   # the dashboard's evidence tiles; `none` is the count NO_EVIDENCE_LIMIT limits
-        r = tree({'p': place()}); pi.stamp(r); self.assertEqual(pi.evidence_counts(r), {'pairs': 2, 'gbif': 0, 'wikipedia': 0, 'search': 0, 'none': 2})
+        r = tree({'p': place()}); pi.stamp(r); self.assertEqual(pi.evidence_counts(r), {'pairs': 2, 'species': 2, 'gbif': 0, 'wikipedia': 0, 'search': 0, 'none': 2})
         x = pi.PlaceInputs(r); x.add_area('p', {'sa': 'search', 'sb': 'https://en.wikipedia.org/wiki/Sb'}); x.commit()
-        self.assertEqual(pi.evidence_counts(r), {'pairs': 2, 'gbif': 0, 'wikipedia': 1, 'search': 1, 'none': 0}); self.assertEqual(pi.evidence_counts(r, only={'other'})['pairs'], 0)
+        self.assertEqual(pi.evidence_counts(r), {'pairs': 2, 'species': 2, 'gbif': 0, 'wikipedia': 1, 'search': 1, 'none': 0}); self.assertEqual(pi.evidence_counts(r, only={'other'})['pairs'], 0)
 
     def test_gbif_evidence_needs_an_occurrence_id(self):   # #1456
         r = tree({'p': place()}); pi.stamp(r); os.makedirs(os.path.join(r, 'data', 'species')); json.dump({'sa': {'rank': 'SPECIES', 'key': 5}}, open(os.path.join(r, 'data', 'species', 'taxonomy.json'), 'w'))

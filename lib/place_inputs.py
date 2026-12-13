@@ -154,19 +154,19 @@ class PlaceInputs:
 
 
 def evidence_counts(root=ROOT, only=None):
-    """How the species placed in places stand on evidence (#1453, #1456), for the dashboard: every (place, species) pair of the places in `only` (all places when None), counted once by the best evidence it has. The `none` count is the one the validator limits (NO_EVIDENCE_LIMIT) when `only` is all places. Keys: pairs, gbif (a full GBIF record id), wikipedia (an en.wikipedia.org address), search (the bare word, no record), none (no area entry; the baseline species with nothing behind them)."""
-    out = {'pairs': 0, 'gbif': 0, 'wikipedia': 0, 'search': 0, 'none': 0}; pi = PlaceInputs(root); tab = _tab(root)
+    """How the species placed in places stand on evidence (#1453, #1456), for the dashboard: every (place, species) pair of the places in `only` (all places when None), counted once by the best evidence it has. The `none` count is the one the validator limits (NO_EVIDENCE_LIMIT) when `only` is all places. Keys: pairs, species (the different species among them), gbif (a full GBIF record id), wikipedia (an en.wikipedia.org address), search (the bare word, no record), none (no area entry; the baseline species with nothing behind them)."""
+    out = {'pairs': 0, 'species': 0, 'gbif': 0, 'wikipedia': 0, 'search': 0, 'none': 0}; pi = PlaceInputs(root); tab = _tab(root); seen = set()
     for pid, e in places(root):
         if only is not None and pid not in only: continue
         area = (pi.recs.get(pid) or {}).get('area') or {}
         for x in species_of(e, tab):
-            out['pairs'] += 1; v = area.get(x)
+            out['pairs'] += 1; seen.add(x); v = area.get(x)
             if v is None: out['none'] += 1
             elif v == 'search': out['search'] += 1
             elif isinstance(v, str) and v.startswith('https://en.wikipedia.org/'): out['wikipedia'] += 1
             elif isinstance(v, str) and _gbif_ok(v): out['gbif'] += 1
             else: out['none'] += 1
-    return out
+    out['species'] = len(seen); return out
 
 
 def stamp(root=ROOT):
