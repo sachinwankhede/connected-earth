@@ -187,6 +187,26 @@ def fixfirst(root, S, rows, nodes=None):
     _grp = {'Species and group rows': 'Species and groups', 'Species and group pictures': 'Species and groups', 'Other rows (soil, sun, water...)': 'Other rows (soil, sun, water...)', 'Node pictures (soil, sun, water, climate...)': 'Other rows (soil, sun, water...)', 'Journey pictures': 'Journeys'}
     for r in stats:
         if r['stage'] == 'main': r.setdefault('group', _grp.get(r['label'], 'Places'))   # the main tiles are shown in four sections (owner, 13 Dec)
+    import place_inputs as _pin
+    _main_ids = {i for i, x in stage_of.items() if x != 'pilot'}; ev = _pin.evidence_counts(root, _main_ids)
+    for label, key in (('Species in places', 'pairs'), ('...with a GBIF record behind them', 'gbif'), ('...with a Wikipedia page that names them', 'wikipedia'), ('...with only a bare "search" (no record)', 'search'), ('...with no evidence yet', 'none')):
+        stats.append({'label': label, 'value': ev[key], **({'of': ev['pairs']} if key != 'pairs' else {}), 'stage': 'main', 'group': 'Places'})   # evidence per (place, species) pair, lib/place_inputs.py evidence_counts: the same count the validator limits
+    _jr = []
+    for f in sorted(os.listdir(os.path.join(root, 'data', 'journeys'))) if os.path.isdir(os.path.join(root, 'data', 'journeys')) else []:
+        if f.endswith('.json') and f != 'config.json':
+            try: j = json.load(open(os.path.join(root, 'data', 'journeys', f), encoding='utf-8'))
+            except (OSError, ValueError): continue
+            if isinstance(j, dict): _jr.append(j)
+    if _jr:
+        stats += [{'label': 'Journeys', 'value': len(_jr), 'stage': 'main', 'group': 'Journeys'}, {'label': 'Journey stops', 'value': sum(len(j.get('stops') or []) for j in _jr), 'stage': 'main', 'group': 'Journeys'}, {'label': 'Journeys with a source', 'value': sum(1 for j in _jr if j.get('sources')), 'of': len(_jr), 'stage': 'main', 'group': 'Journeys'}]
+    stats = [r for r in stats if r['label'] not in ('Species and group pictures', 'Other rows with a picture')]   # the per-kind tiles and the node pictures tile say the same
+    ORDER = {'Places': ['Places', 'Place pictures', 'Place outlines', 'Place stories', 'Place nodes', 'Species in places', '...with a GBIF record behind them', '...with a Wikipedia page that names them', '...with only a bare "search" (no record)', '...with no evidence yet', 'Accepted by design'],
+             'Species and groups': ['Species and group rows', 'Species with a taxonomy entry', 'Species with a trophic level', 'Species with a summary', 'Species with a picture', 'Groups with a summary', 'Groups with a picture'],
+             'Other rows (soil, sun, water...)': ['Other rows (soil, sun, water...)', 'Node pictures (soil, sun, water, climate...)', 'Other rows with a summary'],
+             'Journeys': ['Journeys', 'Journey pictures', 'Journey stops', 'Journeys with a source']}   # the order tiles are shown: the thing, then what it has, then what sits inside it (owner, 13 Dec)
+    def _k(r):
+        o = ORDER.get(r.get('group'), []); return (r.get('stage') != 'pilot', list(ORDER).index(r['group']) if r.get('group') in ORDER else 9, o.index(r['label']) if r['label'] in o else 99)
+    stats.sort(key=_k)
     return {'problems': problems, 'missing': missing, 'stats': stats}
 
 def pilot_missing(root):
