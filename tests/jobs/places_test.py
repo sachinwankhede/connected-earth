@@ -303,6 +303,12 @@ class Admission(Base):
         self.pl._promote_used(main)
         self.assertNotIn('stage', json.load(open(os.path.join(self.d, 'data/species/rows/ss/ss00-x.json'))))
 
+    def test_a_resource_row_keeps_its_summary_in_desc(self):   # soil, sun and water rows have `desc`, not `about` (13 Dec, #1600); and `cached=True` gives the same answer
+        self._pilot_row(); tab = self.pl.rows.tab
+        tab['rs-a'] = {'sk': 'resource', 'wiki': 'Soil', 'desc': 'Needle litter makes acidic soil.'}; tab['rs-b'] = {'sk': 'resource', 'wiki': 'Sun'}
+        self.assertNotIn('no summary', self.pl.rows.main_problems('rs-a')); self.assertIn('no summary', self.pl.rows.main_problems('rs-b'))
+        self.assertEqual(self.pl.rows.main_problems('rs-a', cached=True), self.pl.rows.main_problems('rs-a'))
+
     def test_a_pilot_row_missing_any_main_step_blocks_the_place_and_says_which(self):
         for missing, text in (('picture', 'no picture'), ('taxonomy', 'no taxonomy'), ('about', 'no summary')):
             self._pilot_row(**{missing: False if missing != 'about' else ''}); self.assertEqual(self.pl.rows.main_problems('ss00-x'), [text])

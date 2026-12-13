@@ -173,6 +173,20 @@ def fixfirst(root, S, rows, nodes=None):
     if 'Journey pictures' in ds: stats.append({'label': 'Journey pictures', 'value': ds['Journey pictures']['have'], 'of': ds['Journey pictures']['items'], 'stage': 'main'})
     for st in ('main', 'pilot'): stats += [{'label': l, 'value': h, 'of': t, 'stage': st} for l, h, t in have_tiles.get(st, [])]
     stats += [{'label': 'Species and group rows (a place may not need them)', 'value': len(_pt), 'stage': 'pilot'}, {'label': 'Species and group rows with a stored picture', 'value': len(_pt) - pilot_nopic, 'of': len(_pt), 'stage': 'pilot'}]
+    import rows as _rows, contracts as _c; _rw = _rows.Rows(root); _have = collections.Counter(); _n = collections.Counter()   # what main rows have, from the one definition (rows.main_problems): a step is "had" when it is not in the row's problems
+    _why = {'picture': 'no picture', 'taxonomy': 'no taxonomy', 'summary': 'no summary', 'trophic': 'no trophic level'}
+    for sid, r in _tab.items():
+        sk = r.get('sk') or 'taxon'
+        if r.get('stage') == 'pilot' or sk not in _c.SPECIES_REQUIRED: continue
+        bad = _rw.main_problems(sid, cached=True)
+        for step in _c.SPECIES_REQUIRED[sk]:
+            _n[(sk, step)] += 1; _have[(sk, step)] += _why[step] not in bad
+    G = {'taxon': 'Species and groups', 'resource': 'Other rows (soil, sun, water...)'}
+    for sk, step, label in (('taxon', 'taxonomy', 'Species with a taxonomy entry'), ('taxon', 'trophic', 'Species with a trophic level'), ('taxon', 'summary', 'Species with a summary'), ('taxon', 'picture', 'Species with a picture'), ('group', 'summary', 'Groups with a summary'), ('group', 'picture', 'Groups with a picture'), ('resource', 'summary', 'Other rows with a summary'), ('resource', 'picture', 'Other rows with a picture')):
+        if _n[(sk, step)]: stats.append({'label': label, 'value': _have[(sk, step)], 'of': _n[(sk, step)], 'stage': 'main', 'group': G.get(sk, 'Species and groups')})
+    _grp = {'Species and group rows': 'Species and groups', 'Species and group pictures': 'Species and groups', 'Other rows (soil, sun, water...)': 'Other rows (soil, sun, water...)', 'Node pictures (soil, sun, water, climate...)': 'Other rows (soil, sun, water...)', 'Journey pictures': 'Journeys'}
+    for r in stats:
+        if r['stage'] == 'main': r.setdefault('group', _grp.get(r['label'], 'Places'))   # the main tiles are shown in four sections (owner, 13 Dec)
     return {'problems': problems, 'missing': missing, 'stats': stats}
 
 def pilot_missing(root):
