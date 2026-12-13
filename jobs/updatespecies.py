@@ -13,7 +13,8 @@ def parse(text):
     items = json.loads(text)
     if not isinstance(items, list) or not items: raise ValueError('give a non-empty JSON list of {"sid", "set"}')
     for i in items:
-        if not isinstance(i, dict) or not i.get('sid') or not isinstance(i.get('set'), dict) or not i['set']: raise ValueError('each line needs "sid" and a non-empty "set" object: %r' % (i,))
+        if isinstance(i, dict) and i.get('sid') and i.get('retaxonomy') is True and 'set' not in i: continue   # {"sid", "retaxonomy": true}: look the row up in GBIF again
+        if not isinstance(i, dict) or not i.get('sid') or not isinstance(i.get('set'), dict) or not i['set']: raise ValueError('each line needs "sid" and a non-empty "set" object (or "retaxonomy": true): %r' % (i,))
     return items
 
 
@@ -45,10 +46,25 @@ def leave_main_places(root, sid, dry):
     return out, None
 
 
-def run(root, items, dry=False):
+def retaxonomy(root, sid, dry, src=None):
+    """{"sid", "retaxonomy": true} (owner 13 Dec: rows that came in before the add process have no taxonomy entry, so the evidence and genus jobs skip them): the taxonomy step of the add process (jobs/addspecies.py, the same decision as jobs/taxonomy.py) run again on the stored row, written to data/species/taxonomy.json only when GBIF gives an accepted match. A doubtful or missing match writes nothing and says why."""
+    import addspecies as A
+    row = R.Rows(root).tab.get(sid)
+    if row is None: return {'kind': 'species', 'op': 'retaxonomy', 'status': 'refused', 'id': sid, 'dry': dry, 'errors': ['no row %r' % sid]}
+    if row.get('sk') != 'taxon': return {'kind': 'species', 'op': 'retaxonomy', 'status': 'refused', 'id': sid, 'dry': dry, 'errors': ['taxonomy is for taxon rows only']}
+    have = json.load(open(os.path.join(root, 'data', 'species', 'taxonomy.json'), encoding='utf-8')) if os.path.exists(os.path.join(root, 'data', 'species', 'taxonomy.json')) else {}
+    if sid in have: return {'kind': 'species', 'op': 'retaxonomy', 'status': 'unchanged', 'id': sid, 'dry': dry}
+    tax, why = (src or A.Sources()).taxonomy({'latin': row.get('latin') or '', 'tl': row.get('tl') or 0})
+    if not tax: return {'kind': 'species', 'op': 'retaxonomy', 'status': 'refused', 'id': sid, 'dry': dry, 'errors': ['no accepted GBIF match: %s' % why]}
+    if not dry: A._merge(os.path.join(root, 'data', 'species', 'taxonomy.json'), sid, tax, indent=0)
+    return {'kind': 'species', 'op': 'retaxonomy', 'status': 'updated', 'id': sid, 'dry': dry, 'match': '%s %s' % (tax.get('match'), tax.get('gname', '')), 'rank': tax.get('rank'), 'key': tax.get('key')}
+
+
+def run(root, items, dry=False, src=None):
     w = R.Rows(root, creation_ledger.Ledger('rows', root)); out = []
     for i in items:
         moved = []
+        if i.get('retaxonomy') is True and 'set' not in i: out.append(retaxonomy(root, i['sid'], dry, src)); continue
         if i['set'].get('stage') == 'pilot' and i.get('remove_nodes'):
             moved, err = leave_main_places(root, i['sid'], dry)
             if err: out.append({'kind': 'species', 'op': 'update', 'status': 'refused', 'id': i['sid'], 'dry': dry, 'errors': [err], 'places': moved}); continue

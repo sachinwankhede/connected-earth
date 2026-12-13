@@ -8,5 +8,6 @@
  "cat": "abiotic",
  "sid": "chindwin-headwaters",
  "sk": "resource",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

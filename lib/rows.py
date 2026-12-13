@@ -150,6 +150,30 @@ class Rows:
             if bad: add('shape', 'fields an update may not set: %s' % ', '.join(bad))
         return errs
 
+    def main_problems(self, sid):
+        """[text]: why the row `sid` cannot be a main row (docs/ADD-SPECIES.md; the one definition): each step of contracts.SPECIES_REQUIRED for its kind is checked against what is stored, so a row is promoted by the same rules it is added by. Empty when it can be."""
+        import contracts
+        r = self.tab.get(sid)
+        if r is None: return ['no row %r' % sid]
+        sk = r.get('sk'); out = []
+        for step in contracts.SPECIES_REQUIRED.get(sk, ()):
+            if step == 'picture':
+                if sk == 'resource':
+                    import node_photos; ok = node_photos.NodePhotos(self.root).has(node_photos.node_id(r.get('wiki') or ''))
+                else:
+                    import species_photos; ok = species_photos.SpeciesPhotos(self.root).has(sid)
+                if not ok: out.append('no picture')
+            elif step == 'taxonomy':
+                def load(n):
+                    try: return json.load(open(os.path.join(self.root, 'data', 'species', n), encoding='utf-8'))
+                    except (OSError, ValueError): return {}
+                if not (load('taxonomy.json').get(sid) or {}).get('key') or sid in load('taxonomy_review.json'): out.append('no taxonomy')
+            elif step == 'summary':
+                if not (r.get('about') or '').strip(): out.append('no summary')
+            elif step == 'trophic':
+                if r.get('tl') not in (1, 2, 3, 4): out.append('no trophic level')
+        return out
+
     # ---- the operations ----
     def _result(self, op, status, sid, dry, errs=(), reason=None, **more):
         return {'kind': 'row', 'op': op, 'status': status, 'id': sid, 'dry': dry, 'errors': [t for _, t in errs], 'reason': reason or (errs[0][0] if errs else None), **more}
@@ -174,6 +198,7 @@ class Rows:
         old = self.tab.get(sid)
         if old is None: return self._refuse('update', sid, [('shape', 'no row %r' % sid)], dry)
         new = {**old, **changes}
+        if new.get('stage') is None: new.pop('stage', None)   # no stage means main: the key goes, it is not written as null
         if new == old: return self._result('update', 'unchanged', sid, dry)
         errs = self.check(new, old)
         if errs: return self._refuse('update', sid, errs, dry)

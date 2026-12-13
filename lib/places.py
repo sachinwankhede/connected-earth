@@ -62,7 +62,7 @@ def _improved(w, before):
 
 class Places:
     def __init__(self, root='.'):
-        self.root = root; self.dir = os.path.join(root, 'data', 'places'); self.tab = rowwriter.Rows(root).tab
+        self.root = root; self.dir = os.path.join(root, 'data', 'places'); self.rows = rowwriter.Rows(root); self.tab = self.rows.tab
         self.places = {}
         for f in sorted(os.listdir(self.dir)) if os.path.isdir(self.dir) else []:
             if not f.endswith('.json'): continue
@@ -130,7 +130,9 @@ class Places:
         except (KeyError, TypeError, ValueError, SystemExit): pass   # a node without a row is reported above
         if not pilot:   # a pilot species row (no picture needed) may only be used by a pilot place (owner 12 Dec, #1443)
             bad = sorted({n.get('sp') for n in nodes if (self.tab.get(n.get('sp')) or {}).get('stage') == 'pilot'})
-            if bad: errs.append('a main place may not use pilot species rows: %s' % ', '.join(bad[:5]))
+            why = {x: self.rows.main_problems(x) for x in bad}   # a pilot row that meets every main rule is promoted with the place (owner 13 Dec): one definition, lib/rows.py main_problems
+            blocked = [x for x in bad if why[x]]
+            if blocked: errs.append('a main place may not use pilot species rows that are not ready for main: %s' % '; '.join('%s (%s)' % (x, ', '.join(why[x])) for x in blocked[:5]))
         for n in nodes:
             if not n.get('sp'): errs.append('node %s has no species row (sp)' % n.get('id'))
             elif n['sp'] not in self.tab: errs.append('node %s: %s is not a species row' % (n.get('id'), n['sp']))
@@ -204,9 +206,15 @@ class Places:
             return _res('add', 'refused', None, dry, steps, 'admission', adm)
         steps['admission'] = {'result': 'found', 'detail': 'floors and link evidence met'}
         if not dry:
-            commit(); self._write(pid, place)
+            commit(); self._promote_used(place); self._write(pid, place)
             if ledger is not None: ledger.clear(key); ledger.commit()
         return _res('add', 'added', pid, dry, steps)
+
+    def _promote_used(self, place):
+        """The pilot rows a main place uses become main rows, through the row writer; check_place has already refused a row that is not ready."""
+        if place.get('stage') == 'pilot': return
+        for x in sorted({n.get('sp') for n in place.get('nodes') or []}):
+            if (self.tab.get(x) or {}).get('stage') == 'pilot': self.rows.update(x, {'stage': None})
 
     def _write(self, pid, place):
         """The place file: written last, after the files that belong to it, atomically."""
@@ -275,7 +283,7 @@ class Places:
             seen = {kind(w) for w in before} | {'links', 'species', 'plants'}; worse = [w for w in worse if kind(w) not in seen]
         if worse: return _res('update', 'refused', pid, dry, reason='admission', errors=worse)
         if not dry:
-            self._write(pid, new); self._record_area(self.places[pid], area, old_sp)
+            self._promote_used(new); self._write(pid, new); self._record_area(self.places[pid], area, old_sp)
         return _res('update', 'updated', pid, dry)
 
     # --- delete
