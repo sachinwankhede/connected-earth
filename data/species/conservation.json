@@ -187,6 +187,18 @@
   "c": "LC",
   "q": "Q4678994"
  },
+ "aegilops-cylindrica": {
+  "c": "LC",
+  "q": "Q2620800"
+ },
+ "aegilops-tauschii": {
+  "c": "LC",
+  "q": "Q4687582"
+ },
+ "aegilops-triuncialis": {
+  "c": "LC",
+  "q": "Q2706362"
+ },
  "aegypius-monachus": {
   "c": "NT",
   "q": "Q168677"
@@ -214,6 +226,10 @@
  "aetobatus-narinari": {
   "c": "EN",
   "q": "Q655565"
+ },
+ "aframomum-limbatum": {
+  "c": "LC",
+  "q": "Q15317913"
  },
  "afropavo-congensis": {
   "c": "NT",
@@ -786,6 +802,10 @@
  "arvicanthis-abyssinicus": {
   "c": "LC",
   "q": "Q1769759"
+ },
+ "arvicanthis-blicki": {
+  "c": "NT",
+  "q": "Q306689"
  },
  "arvicanthis-niloticus": {
   "c": "LC",
@@ -1671,9 +1691,17 @@
   "c": "LC",
   "q": "Q15568294"
  },
+ "carex-diandra": {
+  "c": "LC",
+  "q": "Q158166"
+ },
  "carex-digitalis": {
   "c": "LC",
   "q": "Q2938492"
+ },
+ "carex-flava": {
+  "c": "LC",
+  "q": "Q917324"
  },
  "carex-folliculata": {
   "c": "LC",
@@ -1691,6 +1719,14 @@
   "c": "LC",
   "q": "Q282763"
  },
+ "carex-lachenalii": {
+  "c": "LC",
+  "q": "Q3492822"
+ },
+ "carex-lasiocarpa": {
+  "c": "LC",
+  "q": "Q158026"
+ },
  "carex-leptalea": {
   "c": "LC",
   "q": "Q5039103"
@@ -1703,9 +1739,17 @@
   "c": "LC",
   "q": "Q15578849"
  },
+ "carex-lyngbyei": {
+  "c": "LC",
+  "q": "Q19850628"
+ },
  "carex-magellanica": {
   "c": "LC",
   "q": "Q15546354"
+ },
+ "carex-nigra": {
+  "c": "LC",
+  "q": "Q158190"
  },
  "carex-oederi": {
   "c": "LC",
@@ -1723,9 +1767,21 @@
   "c": "LC",
   "q": "Q15580652"
  },
+ "carex-rariflora": {
+  "c": "LC",
+  "q": "Q15579534"
+ },
  "carex-retrorsa": {
   "c": "LC",
   "q": "Q15581403"
+ },
+ "carex-riparia": {
+  "c": "LC",
+  "q": "Q161125"
+ },
+ "carex-rostrata": {
+  "c": "LC",
+  "q": "Q157924"
  },
  "carex-scabrata": {
   "c": "LC",
@@ -1734,6 +1790,14 @@
  "carex-utriculata": {
   "c": "LC",
   "q": "Q2078054"
+ },
+ "carex-vesicaria": {
+  "c": "LC",
+  "q": "Q157765"
+ },
+ "carex-vulpina": {
+  "c": "LC",
+  "q": "Q158521"
  },
  "carex-vulpinoidea": {
   "c": "LC",
@@ -1835,6 +1899,10 @@
   "c": "LC",
   "q": "Q5055741"
  },
+ "cecropia-longipes": {
+  "c": "LC",
+  "q": "Q5056536"
+ },
  "cecropia-obtusifolia": {
   "c": "LC",
   "q": "Q2943761"
@@ -1842,6 +1910,10 @@
  "cecropia-pachystachya": {
   "c": "LC",
   "q": "Q15546547"
+ },
+ "cecropia-peltata": {
+  "c": "LC",
+  "q": "Q2998776"
  },
  "cedrus-libani": {
   "c": "VU",
@@ -2066,6 +2138,10 @@
  "chiococca-alba": {
   "c": "LC",
   "q": "Q5101397"
+ },
+ "chionochloa-rigida": {
+  "c": "LC",
+  "q": "Q15512797"
  },
  "chionomys-nivalis": {
   "c": "LC",
@@ -2667,6 +2743,14 @@
   "c": "LC",
   "q": "Q212398"
  },
+ "dasycercus-blythi": {
+  "c": "LC",
+  "q": "Q301808"
+ },
+ "dasycercus-cristicauda": {
+  "c": "EX",
+  "q": "Q1877099"
+ },
  "dasyprocta-fuliginosa": {
   "c": "LC",
   "q": "Q1767371"
@@ -2822,6 +2906,10 @@
  "dinaromys-bogdanovi": {
   "c": "VU",
   "q": "Q1193293"
+ },
+ "diospyros-crassiflora": {
+  "c": "VU",
+  "q": "Q5279617"
  },
  "diospyros-lotus": {
   "c": "LC",
@@ -3419,17 +3507,161 @@
   "c": "VU",
   "q": "Q147282"
  },
+ "festuca-laxa": {
+  "c": "LC",
+  "q": "Q15478071"
+ },
+ "festuca-varia": {
+  "c": "LC",
+  "q": "Q11744160"
+ },
  "ficus-abutilifolia": {
   "c": "LC",
   "q": "Q15261084"
+ },
+ "ficus-altissima": {
+  "c": "LC",
+  "q": "Q4921039"
+ },
+ "ficus-americana": {
+  "c": "LC",
+  "q": "Q3585536"
+ },
+ "ficus-asperifolia": {
+  "c": "LC",
+  "q": "Q15472355"
+ },
+ "ficus-benjamina": {
+  "c": "LC",
+  "q": "Q275160"
+ },
+ "ficus-bernaysii": {
+  "c": "LC",
+  "q": "Q15472047"
  },
  "ficus-carica": {
   "c": "LC",
   "q": "Q36146"
  },
+ "ficus-citrifolia": {
+  "c": "LC",
+  "q": "Q5446600"
+ },
+ "ficus-cyathistipula": {
+  "c": "LC",
+  "q": "Q15475138"
+ },
+ "ficus-dammaropsis": {
+  "c": "LC",
+  "q": "Q5446605"
+ },
+ "ficus-deltoidea": {
+  "c": "LC",
+  "q": "Q406938"
+ },
+ "ficus-drupacea": {
+  "c": "LC",
+  "q": "Q2886717"
+ },
+ "ficus-exasperata": {
+  "c": "LC",
+  "q": "Q15473516"
+ },
+ "ficus-glaberrima": {
+  "c": "LC",
+  "q": "Q10933986"
+ },
+ "ficus-glumosa": {
+  "c": "LC",
+  "q": "Q5446610"
+ },
+ "ficus-hispida": {
+  "c": "LC",
+  "q": "Q3349206"
+ },
+ "ficus-insipida": {
+  "c": "LC",
+  "q": "Q2990943"
+ },
+ "ficus-lyrata": {
+  "c": "LC",
+  "q": "Q1498748"
+ },
+ "ficus-maxima": {
+  "c": "LC",
+  "q": "Q3585414"
+ },
  "ficus-microcarpa": {
   "c": "LC",
   "q": "Q714180"
+ },
+ "ficus-mucuso": {
+  "c": "LC",
+  "q": "Q15476823"
+ },
+ "ficus-natalensis": {
+  "c": "LC",
+  "q": "Q4022404"
+ },
+ "ficus-nervosa": {
+  "c": "LC",
+  "q": "Q10878637"
+ },
+ "ficus-obtusifolia": {
+  "c": "LC",
+  "q": "Q15474952"
+ },
+ "ficus-polita": {
+  "c": "LC",
+  "q": "Q15477840"
+ },
+ "ficus-racemosa": {
+  "c": "LC",
+  "q": "Q713794"
+ },
+ "ficus-sagittata": {
+  "c": "LC",
+  "q": "Q15227834"
+ },
+ "ficus-saussureana": {
+  "c": "LC",
+  "q": "Q15478080"
+ },
+ "ficus-scabra": {
+  "c": "LC",
+  "q": "Q15478175"
+ },
+ "ficus-septica": {
+  "c": "LC",
+  "q": "Q5446640"
+ },
+ "ficus-sumatrana": {
+  "c": "LC",
+  "q": "Q15479574"
+ },
+ "ficus-sur": {
+  "c": "LC",
+  "q": "Q2484621"
+ },
+ "ficus-sycomorus": {
+  "c": "LC",
+  "q": "Q750217"
+ },
+ "ficus-tinctoria": {
+  "c": "LC",
+  "q": "Q1245863"
+ },
+ "ficus-trichopoda": {
+  "c": "LC",
+  "q": "Q13035470"
+ },
+ "ficus-virens": {
+  "c": "LC",
+  "q": "Q2717818"
+ },
+ "ficus-vogeliana": {
+  "c": "LC",
+  "q": "Q15480346"
  },
  "foulehaio-procerior": {
   "c": "LC",
@@ -3614,6 +3846,10 @@
  "ginglymostoma-cirratum": {
   "c": "VU",
   "q": "Q756859"
+ },
+ "giraffa-camelopardalis": {
+  "c": "VU",
+  "q": "Q15083"
  },
  "glaucomys-sabrinus": {
   "c": "LC",
@@ -4851,6 +5087,10 @@
   "c": "LC",
   "q": "Q1640398"
  },
+ "lupinus-obtusilobus": {
+  "c": "LC",
+  "q": "Q6704781"
+ },
  "lupinus-polyphyllus": {
   "c": "LC",
   "q": "Q159737"
@@ -5295,9 +5535,17 @@
   "c": "LC",
   "q": "Q164088"
  },
+ "miconia-albicans": {
+  "c": "LC",
+  "q": "Q15394456"
+ },
  "miconia-ciliata": {
   "c": "LC",
   "q": "Q15393948"
+ },
+ "miconia-nervosa": {
+  "c": "LC",
+  "q": "Q15395896"
  },
  "microcarbo-pygmaeus": {
   "c": "LC",
@@ -5535,6 +5783,10 @@
   "c": "NT",
   "q": "Q281343"
  },
+ "myrcia-guianensis": {
+  "c": "LC",
+  "q": "Q15375062"
+ },
  "myrica-gale": {
   "c": "LC",
   "q": "Q161681"
@@ -5707,9 +5959,17 @@
   "c": "LC",
   "q": "Q571422"
  },
+ "nothofagus-brassii": {
+  "c": "LC",
+  "q": "Q15378577"
+ },
  "nothofagus-cliffortioides": {
   "c": "LC",
   "q": "Q82308663"
+ },
+ "nothofagus-crenata": {
+  "c": "VU",
+  "q": "Q15379419"
  },
  "nothofagus-cunninghamii": {
   "c": "VU",
@@ -5719,9 +5979,17 @@
   "c": "LC",
   "q": "Q1434315"
  },
+ "nothofagus-pullei": {
+  "c": "LC",
+  "q": "Q15378499"
+ },
  "nothofagus-pumilio": {
   "c": "LC",
   "q": "Q1817587"
+ },
+ "nothofagus-rubra": {
+  "c": "LC",
+  "q": "Q15379399"
  },
  "notomys-alexis": {
   "c": "LC",
@@ -5742,6 +6010,10 @@
  "numida-meleagris": {
   "c": "LC",
   "q": "Q251842"
+ },
+ "nuphar-pumila": {
+  "c": "LC",
+  "q": "Q149337"
  },
  "nymphaea-alba": {
   "c": "LC",
@@ -5863,9 +6135,17 @@
   "c": "VU",
   "q": "Q48186"
  },
+ "opuntia-aurea": {
+  "c": "LC",
+  "q": "Q1533267"
+ },
  "opuntia-basilaris": {
   "c": "LC",
   "q": "Q136763"
+ },
+ "opuntia-chlorotica": {
+  "c": "LC",
+  "q": "Q293340"
  },
  "opuntia-engelmannii": {
   "c": "LC",
@@ -6154,6 +6434,10 @@
  "papilio-cresphontes": {
   "c": "LC",
   "q": "Q950614"
+ },
+ "papilio-dardanus": {
+  "c": "LC",
+  "q": "Q1315393"
  },
  "papilio-homerus": {
   "c": "EN",
@@ -6643,6 +6927,10 @@
   "c": "LC",
   "q": "Q165091"
  },
+ "pinus-devoniana": {
+  "c": "LC",
+  "q": "Q2744082"
+ },
  "pinus-echinata": {
   "c": "LC",
   "q": "Q3237846"
@@ -6663,6 +6951,10 @@
   "c": "LC",
   "q": "Q211457"
  },
+ "pinus-hartwegii": {
+  "c": "LC",
+  "q": "Q136695"
+ },
  "pinus-heldreichii": {
   "c": "LC",
   "q": "Q460531"
@@ -6678,6 +6970,10 @@
  "pinus-lambertiana": {
   "c": "LC",
   "q": "Q227779"
+ },
+ "pinus-leiophylla": {
+  "c": "LC",
+  "q": "Q2737854"
  },
  "pinus-longaeva": {
   "c": "LC",
@@ -6710,6 +7006,10 @@
  "pinus-ponderosa": {
   "c": "LC",
   "q": "Q460523"
+ },
+ "pinus-pseudostrobus": {
+  "c": "LC",
+  "q": "Q137071"
  },
  "pinus-pumila": {
   "c": "LC",
@@ -6750,6 +7050,10 @@
  "pinus-taeda": {
   "c": "LC",
   "q": "Q368248"
+ },
+ "pinus-teocote": {
+  "c": "LC",
+  "q": "Q311073"
  },
  "pinus-thunbergii": {
   "c": "LC",
@@ -6891,6 +7195,14 @@
   "c": "LC",
   "q": "Q1641251"
  },
+ "podocarpus-latifolius": {
+  "c": "LC",
+  "q": "Q164767"
+ },
+ "podocarpus-milanjianus": {
+  "c": "LC",
+  "q": "Q2720933"
+ },
  "podoces-panderi": {
   "c": "LC",
   "q": "Q1591593"
@@ -7027,9 +7339,17 @@
   "c": "LC",
   "q": "Q157863"
  },
+ "potamogeton-epihydrus": {
+  "c": "LC",
+  "q": "Q7234634"
+ },
  "potamogeton-foliosus": {
   "c": "LC",
   "q": "Q7234635"
+ },
+ "potamogeton-gramineus": {
+  "c": "LC",
+  "q": "Q3206251"
  },
  "potamogeton-lucens": {
   "c": "LC",
@@ -7038,6 +7358,10 @@
  "potamogeton-nodosus": {
   "c": "LC",
   "q": "Q3337247"
+ },
+ "potamogeton-richardsonii": {
+  "c": "LC",
+  "q": "Q7234639"
  },
  "potentilla-supina": {
   "c": "LC",
@@ -7367,6 +7691,14 @@
   "c": "LC",
   "q": "Q191386"
  },
+ "pyrus-communis": {
+  "c": "LC",
+  "q": "Q146281"
+ },
+ "pyrus-salicifolia": {
+  "c": "NT",
+  "q": "Q1591053"
+ },
  "python-bivittatus": {
   "c": "VU",
   "q": "Q2716137"
@@ -7382,6 +7714,14 @@
  "python-sebae": {
   "c": "NT",
   "q": "Q764797"
+ },
+ "qualea-cordata": {
+  "c": "LC",
+  "q": "Q15339697"
+ },
+ "qualea-multiflora": {
+  "c": "LC",
+  "q": "Q15336214"
  },
  "quercus-acutissima": {
   "c": "LC",
@@ -7423,6 +7763,10 @@
   "c": "LC",
   "q": "Q3017139"
  },
+ "quercus-castanea": {
+  "c": "LC",
+  "q": "Q6323405"
+ },
  "quercus-castaneifolia": {
   "c": "NT",
   "q": "Q1010050"
@@ -7442,6 +7786,10 @@
  "quercus-cornelius-mulleri": {
   "c": "LC",
   "q": "Q2710363"
+ },
+ "quercus-crassifolia": {
+  "c": "LC",
+  "q": "Q15336999"
  },
  "quercus-douglasii": {
   "c": "LC",
@@ -7491,9 +7839,17 @@
   "c": "EN",
   "q": "Q4112174"
  },
+ "quercus-hemisphaerica": {
+  "c": "LC",
+  "q": "Q4112157"
+ },
  "quercus-hypoleucoides": {
   "c": "LC",
   "q": "Q4112139"
+ },
+ "quercus-ilex": {
+  "c": "LC",
+  "q": "Q218155"
  },
  "quercus-ilicifolia": {
   "c": "LC",
@@ -7519,9 +7875,21 @@
   "c": "LC",
   "q": "Q2586757"
  },
+ "quercus-laurina": {
+  "c": "LC",
+  "q": "Q4112046"
+ },
  "quercus-lobata": {
   "c": "NT",
   "q": "Q1377986"
+ },
+ "quercus-longinux": {
+  "c": "LC",
+  "q": "Q6325091"
+ },
+ "quercus-lyrata": {
+  "c": "LC",
+  "q": "Q1633311"
  },
  "quercus-macranthera": {
   "c": "LC",
@@ -7547,6 +7915,10 @@
   "c": "LC",
   "q": "Q1735296"
  },
+ "quercus-morii": {
+  "c": "LC",
+  "q": "Q6371778"
+ },
  "quercus-muehlenbergii": {
   "c": "LC",
   "q": "Q2611816"
@@ -7554,6 +7926,10 @@
  "quercus-nigra": {
   "c": "LC",
   "q": "Q4112855"
+ },
+ "quercus-obtusata": {
+  "c": "LC",
+  "q": "Q15338535"
  },
  "quercus-oglethorpensis": {
   "c": "EN",
@@ -7599,6 +7975,10 @@
   "c": "LC",
   "q": "Q2600501"
  },
+ "quercus-stenophylloides": {
+  "c": "LC",
+  "q": "Q6372203"
+ },
  "quercus-suber": {
   "c": "LC",
   "q": "Q156137"
@@ -7607,9 +7987,17 @@
   "c": "LC",
   "q": "Q7271351"
  },
+ "quercus-trojana": {
+  "c": "LC",
+  "q": "Q1914703"
+ },
  "quercus-turbinella": {
   "c": "LC",
   "q": "Q3006230"
+ },
+ "quercus-variabilis": {
+  "c": "LC",
+  "q": "Q192608"
  },
  "quercus-vaseyana": {
   "c": "LC",
@@ -7787,6 +8175,14 @@
   "c": "LC",
   "q": "Q2613405"
  },
+ "rhizophora-stylosa": {
+  "c": "LC",
+  "q": "Q15251914"
+ },
+ "rhododendron-buxifolium": {
+  "c": "VU",
+  "q": "Q17241681"
+ },
  "rhododendron-calendulaceum": {
   "c": "LC",
   "q": "Q7321128"
@@ -7794,6 +8190,10 @@
  "rhododendron-catawbiense": {
   "c": "LC",
   "q": "Q194521"
+ },
+ "rhododendron-fallacinum": {
+  "c": "LC",
+  "q": "Q17242990"
  },
  "rhododendron-ferrugineum": {
   "c": "LC",
@@ -7806,6 +8206,10 @@
  "rhododendron-maximum": {
   "c": "LC",
   "q": "Q7061732"
+ },
+ "rhododendron-rugosum": {
+  "c": "LC",
+  "q": "Q17243045"
  },
  "rhombomys-opimus": {
   "c": "LC",
@@ -7951,6 +8355,10 @@
   "c": "LC",
   "q": "Q15553986"
  },
+ "salix-alaxensis": {
+  "c": "LC",
+  "q": "Q7404878"
+ },
  "salix-alba": {
   "c": "LC",
   "q": "Q156918"
@@ -7962,6 +8370,10 @@
  "salix-atrocinerea": {
   "c": "LC",
   "q": "Q3320649"
+ },
+ "salix-barclayi": {
+  "c": "LC",
+  "q": "Q4195448"
  },
  "salix-bebbiana": {
   "c": "LC",
@@ -7978,6 +8390,14 @@
  "salix-caroliniana": {
   "c": "LC",
   "q": "Q927572"
+ },
+ "salix-cinerea": {
+  "c": "LC",
+  "q": "Q157540"
+ },
+ "salix-commutata": {
+  "c": "LC",
+  "q": "Q16992382"
  },
  "salix-discolor": {
   "c": "LC",
@@ -8023,13 +8443,33 @@
   "c": "LC",
   "q": "Q7404908"
  },
+ "salix-monticola": {
+  "c": "LC",
+  "q": "Q7404904"
+ },
+ "salix-myrsinifolia": {
+  "c": "LC",
+  "q": "Q159122"
+ },
  "salix-nigra": {
   "c": "LC",
   "q": "Q469220"
  },
+ "salix-pentandra": {
+  "c": "LC",
+  "q": "Q158912"
+ },
+ "salix-phylicifolia": {
+  "c": "LC",
+  "q": "Q1425243"
+ },
  "salix-planifolia": {
   "c": "LC",
   "q": "Q5228348"
+ },
+ "salix-richardsonii": {
+  "c": "LC",
+  "q": "Q4195464"
  },
  "salix-scouleriana": {
   "c": "LC",
@@ -8703,9 +9143,17 @@
   "c": "LC",
   "q": "Q232571"
  },
+ "syzygium-hemilamprum": {
+  "c": "LC",
+  "q": "Q15383267"
+ },
  "syzygium-malaccense": {
   "c": "LC",
   "q": "Q31936"
+ },
+ "syzygium-sayeri": {
+  "c": "LC",
+  "q": "Q15386372"
  },
  "tabernaemontana-divaricata": {
   "c": "LC",
@@ -9483,6 +9931,10 @@
   "c": "LC",
   "q": "Q158389"
  },
+ "weinmannia-pinnata": {
+  "c": "LC",
+  "q": "Q15597545"
+ },
  "xanthocephalus-xanthocephalus": {
   "c": "LC",
   "q": "Q527750"
@@ -9490,6 +9942,10 @@
  "xerospermophilus-tereticaudus": {
   "c": "LC",
   "q": "Q21755532"
+ },
+ "xylopia-parviflora": {
+  "c": "LC",
+  "q": "Q13190266"
  },
  "yucca-baccata": {
   "c": "LC",
