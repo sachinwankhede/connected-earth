@@ -1,0 +1,32 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "interruptedfer",
+"sp": "claytosmunda",
+"xh": 0.428
+}
+],
+"raw": [
+[
+"sun",
+"interruptedfer",
+"r"
+],
+[
+"rain",
+"interruptedfer",
+"r"
+],
+[
+"soil",
+"interruptedfer",
+"r"
+],
+[
+"interruptedfer",
+"decomp",
+"d"
+]
+]
+}

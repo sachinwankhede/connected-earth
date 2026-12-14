@@ -1,0 +1,29 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "curvedtoothedg",
+"sp": "eutrapela",
+"xh": 0.428
+}
+],
+"raw": [
+[
+"spanishoak",
+"curvedtoothedg"
+],
+[
+"wateroak",
+"curvedtoothedg"
+],
+[
+"longleafpine",
+"curvedtoothedg"
+],
+[
+"curvedtoothedg",
+"decomp",
+"d"
+]
+]
+}

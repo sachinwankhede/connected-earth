@@ -1,0 +1,48 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "snowplant",
+"sp": "sarcodes",
+"xh": 0.142
+}
+],
+"raw": [
+[
+"snowplant",
+"muledeer"
+],
+[
+"snowplant",
+"vosnesenskybum"
+],
+[
+"snowplant",
+"commonraven"
+],
+[
+"snowplant",
+"coyote"
+],
+[
+"sun",
+"snowplant",
+"r"
+],
+[
+"rain",
+"snowplant",
+"r"
+],
+[
+"soil",
+"snowplant",
+"r"
+],
+[
+"snowplant",
+"decomp",
+"d"
+]
+]
+}

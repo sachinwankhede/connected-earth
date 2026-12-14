@@ -1,0 +1,40 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "sweetbush",
+"sp": "bebbia",
+"xh": 0.858
+}
+],
+"raw": [
+[
+"sweetbush",
+"mallard"
+],
+[
+"sweetbush",
+"northernchuckw"
+],
+[
+"sun",
+"sweetbush",
+"r"
+],
+[
+"rain",
+"sweetbush",
+"r"
+],
+[
+"soil",
+"sweetbush",
+"r"
+],
+[
+"sweetbush",
+"decomp",
+"d"
+]
+]
+}

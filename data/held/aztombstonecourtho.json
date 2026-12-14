@@ -1,0 +1,78 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "yellowbluestem",
+"sp": "bothriochloa-ischaemum",
+"xh": 0.858
+},
+{
+"id": "bobcat",
+"sp": "lynx-rufus",
+"xh": 0.5
+}
+],
+"raw": [
+[
+"yellowbluestem",
+"housesparrow"
+],
+[
+"yellowbluestem",
+"housefinch"
+],
+[
+"yellowbluestem",
+"whitewingeddov"
+],
+[
+"yellowbluestem",
+"muledeer"
+],
+[
+"yellowbluestem",
+"virginiaopossu"
+],
+[
+"whitewingeddov",
+"bobcat"
+],
+[
+"muledeer",
+"bobcat"
+],
+[
+"virginiaopossu",
+"bobcat"
+],
+[
+"westerndiamond",
+"bobcat"
+],
+[
+"sun",
+"yellowbluestem",
+"r"
+],
+[
+"rain",
+"yellowbluestem",
+"r"
+],
+[
+"soil",
+"yellowbluestem",
+"r"
+],
+[
+"yellowbluestem",
+"decomp",
+"d"
+],
+[
+"bobcat",
+"decomp",
+"d"
+]
+]
+}

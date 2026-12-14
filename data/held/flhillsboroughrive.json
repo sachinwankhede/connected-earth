@@ -1,0 +1,26 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Eastern Lubber Grasshopper (Romalea microptera): eats plants or other primary food sources. Recorded 54 times near the park in GBIF.",
+"id": "easternlubberg",
+"sp": "romalea",
+"xh": 0.339
+}
+],
+"raw": [
+[
+"beggarslice",
+"easternlubberg"
+],
+[
+"easternlubberg",
+"southerntoad"
+],
+[
+"easternlubberg",
+"decomp",
+"d"
+]
+]
+}

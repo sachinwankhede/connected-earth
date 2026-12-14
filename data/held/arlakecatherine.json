@@ -1,0 +1,33 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "redspottedadmi",
+"sp": "limenitis-arthemis",
+"xh": 0.404
+}
+],
+"raw": [
+[
+"divergentsunfl",
+"redspottedadmi"
+],
+[
+"americanhophor",
+"redspottedadmi"
+],
+[
+"brooksidealder",
+"redspottedadmi"
+],
+[
+"littlehiphawth",
+"redspottedadmi"
+],
+[
+"redspottedadmi",
+"decomp",
+"d"
+]
+]
+}
