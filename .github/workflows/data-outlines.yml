@@ -1,7 +1,8 @@
 name: data-outlines
 # Weekly (Wednesday 03:37 UTC) and by hand. Tries again for the park outlines that are missing (PAD-US, US Geological Survey, then Wikidata and OpenStreetMap), for every park or for the ids given,
 # writes each outline's credit record (data/outline_records.json) and the misses with their retry delay (data/outline_missing.json, #977), and opens one pull request with the new files and a list of the
-# parks that still have none. A run does nothing while an outline pull request is open. Nothing reaches the live site until it is merged.
+# parks that still have none. For every place that gains an outline the same run then records the sighting evidence (jobs/regenerate.py id:evidence) and holds the listings that still have none
+# (jobs/updateplaces.py hold unsupported), so one pull request carries all three (owner, 14 Dec). A run does nothing while an outline pull request is open. Nothing reaches the live site until it is merged.
 on:
   schedule:
     - cron: '37 3 * * 3'
@@ -38,6 +39,18 @@ jobs:
       - name: Try Wikidata and OpenStreetMap for the rest (and record every outline)
         if: steps.open.outputs.n == '0'
         run: python3 jobs/bounds_more.py ${{ github.event.inputs.ids }} | tee outlines_more.log
+      - name: Record sighting evidence and hold what has none, for the places that just gained an outline
+        if: steps.open.outputs.n == '0'
+        run: |
+          NEW=$(git ls-files --others --exclude-standard data/outlines | sed 's#.*/##; s#\.json$##')
+          : > evidence.log; : > hold.log
+          if [ -z "$NEW" ]; then echo "no new outlines: nothing to record"; exit 0; fi
+          pip install pillow jsonschema shapely==2.2.0
+          set -o pipefail
+          python3 jobs/regenerate.py --ids "$(for i in $NEW; do echo "$i:evidence"; done | paste -sd'|')" --minutes 50 | tee evidence.log
+          python3 build/species.py pack
+          CHANGES=$(python3 -c 'import json,sys; print(json.dumps([{"id": i, "hold": "unsupported"} for i in sys.argv[1:]]))' $NEW)
+          python3 jobs/updateplaces.py --changes "$CHANGES" | tee hold.log
       - name: Check the data and the size budget
         if: steps.open.outputs.n == '0'
         run: |
@@ -59,12 +72,12 @@ jobs:
           git checkout -q -B "$BR" origin/main 2>/dev/null || git checkout -q -B "$BR" main
           git add -A -- data/outlines
           if git diff --cached --quiet; then echo "No new outlines (a weekly run that finds none opens no pull request; the misses are tried again after their delay)."; exit 0; fi
-          git add -A -- data/outline_records.json data/outline_missing.json
           N=$(git diff --cached --name-only | wc -l)
+          git add -A -- data photos
           git commit -m "Park outlines: $N more"
           bash jobs/syncstep.sh || true
           git push -f origin "$BR"
-          { echo "Automatic run of the data-outlines workflow: $N new outlines (PAD-US for US parks, then Wikidata/Commons and OpenStreetMap; each file says which in its s key)."; echo; echo "Places still without an outline are listed in jobs/reports/outlines_missing.md on the branch data/outlines-report."; echo; grep -h '^ok' outlines_more.log | head -80 | sed 's/^/- /'; echo; cat /tmp/sync.md; } > /tmp/body.md
+          { echo "Automatic run of the data-outlines workflow: $N new outlines (PAD-US for US parks, then Wikidata/Commons and OpenStreetMap; each file says which in its s key)."; echo; echo "Places still without an outline are listed in jobs/reports/outlines_missing.md on the branch data/outlines-report."; echo; grep -h '^ok' outlines_more.log | head -80 | sed 's/^/- /'; echo; printf '\n**Sighting evidence** (GBIF, CC0 and CC BY; feeding links GloBI and English Wikipedia, CC BY-SA):\n\n```\n'; cat evidence.log; printf '```\n\n**Listings held (no sighting record):**\n\n```\n'; cat hold.log; printf '```\n\n'; cat /tmp/sync.md; } > /tmp/body.md
           gh pr create --base main --head "$BR" --title "Park outlines: $N more" --body-file /tmp/body.md
           # Approve the held pull_request run of this branch (github-actions[bot] pull requests are held as action_required; tested on data-refresh-dashboard 1 Dec, #1218)
           SHA="$(git rev-parse HEAD)"; sleep 20
