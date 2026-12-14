@@ -1,0 +1,63 @@
+"""ecoregions.py: read RESOLVE Ecoregions 2017 (CC BY 4.0; ecoregions2017.appspot.com) for the outlines of large natural regions (#1617). Standard library only: the zip holds a shapefile (.shp polygons, .dbf names)."""
+import io, struct, urllib.request, zipfile
+import fetch
+
+URL = 'https://storage.googleapis.com/teow2016/Ecoregions2017.zip'
+
+
+def names(dbf, field='ECO_NAME'):
+    """The `field` of every record of a .dbf, in record order."""
+    n, head, size = struct.unpack('<IHH', dbf[4:12]); at = 1; where = None
+    for i in range(32, head - 1, 32):
+        f = dbf[i:i + 32]
+        if f[0] == 0x0D: break
+        name = f[:11].split(b'\0')[0].decode('ascii'); length = f[16]
+        if name == field: where = (at, length)
+        at += length
+    if where is None: raise ValueError('no field %s' % field)
+    return [dbf[head + k * size + where[0]: head + k * size + sum(where)].decode('utf-8', 'replace').strip() for k in range(n)]
+
+
+def shapes(shp):
+    """The rings of every record of a polygon .shp: [[(x, y), ...], ...] per record, outer rings only (clockwise in a shapefile)."""
+    out = []; i = 100
+    while i < len(shp):
+        length = struct.unpack('>I', shp[i + 4:i + 8])[0] * 2; rec = shp[i + 8:i + 8 + length]; i += 8 + length
+        rings = []
+        if struct.unpack('<i', rec[:4])[0] in (5, 15, 25):
+            np_, npt = struct.unpack('<ii', rec[36:44]); parts = list(struct.unpack('<%di' % np_, rec[44:44 + 4 * np_])) + [npt]; base = 44 + 4 * np_
+            for a, b in zip(parts, parts[1:]):
+                v = struct.unpack('<%dd' % (2 * (b - a)), rec[base + 16 * a: base + 16 * b]); pts = list(zip(v[0::2], v[1::2]))
+                if sum(p[0] * q[1] - q[0] * p[1] for p, q in zip(pts, pts[1:])) < 0: rings.append(pts)
+        out.append(rings)
+    return out
+
+
+def inside(x, y, rings):
+    hit = False
+    for r in rings:
+        for (x1, y1), (x2, y2) in zip(r, r[1:]):
+            if (y1 > y) != (y2 > y) and x < x1 + (y - y1) * (x2 - x1) / (y2 - y1): hit = not hit
+    return hit
+
+
+def read(data):
+    """{ECO_NAME: rings} from the zip's bytes."""
+    z = zipfile.ZipFile(io.BytesIO(data)); pick = lambda ext: z.read([n for n in z.namelist() if n.lower().endswith(ext)][0])
+    out = {}
+    for name, rings in zip(names(pick('.dbf')), shapes(pick('.shp'))): out.setdefault(name, []).extend(rings)
+    return out
+
+
+_cache = {}
+
+
+def regions():
+    if 'r' not in _cache:
+        with fetch.urlopen(urllib.request.Request(URL), timeout=600) as h: _cache['r'] = read(h.read())
+    return _cache['r']
+
+
+def at_point(lat, lon):
+    """The names of the ecoregions that hold the point."""
+    return [n for n, r in regions().items() if inside(lon, lat, r)]
