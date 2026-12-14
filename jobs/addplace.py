@@ -26,7 +26,7 @@ def parse(text):
     items = json.loads(text)
     if not isinstance(items, list) or not items: raise ValueError('give a non-empty JSON list of candidates')
     for c in items:
-        if not isinstance(c, dict) or not c.get('name') or c.get('lat') is None or c.get('lon') is None or not (c.get('state') or c.get('country')): raise ValueError('each candidate needs name, lat, lon and a state (two letters, US) or a country (English name, as in data/geo/geo.json): %r' % (c,))
+        if not isinstance(c, dict) or not c.get('name') or c.get('lat') is None or c.get('lon') is None or not (c.get('state') or c.get('country')) or not str(c.get('pinsrc') or '').strip(): raise ValueError('each candidate needs name, lat, lon, pinsrc (where the point came from) and a state (two letters, US) or a country (English name, as in data/geo/geo.json): %r' % (c,))
     return items
 
 
@@ -197,6 +197,7 @@ def gather_for(root, key='', dry=False):
                     rec = orc.OutlineRecords(root); rec.record(pid, held['osrc'], page=orc.padus_page(held['outline'][0]) if held['osrc'] == 'padus' else held['opage'], inputs=orc.outline_inputs(place)); rec.commit()
                 if held['story_by']:
                     import place_inputs; pi = place_inputs.PlaceInputs(root); pi.set_story(pid, *held['story_by']); pi.commit()   # which models wrote and passed the story; the research text is not kept (#1301)
+                import place_inputs; pi = place_inputs.PlaceInputs(root); pi.set_pin(pid, cand['pinsrc'], cand['lat'], cand['lon']); pi.commit()
                 journeydata.add_segment(root, [pid], 'addplace')
             return steps, place, commit
         finally:

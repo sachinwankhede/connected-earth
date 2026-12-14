@@ -85,6 +85,10 @@ class PlaceInputs:
         for pid in [i for i in self.recs if i not in seen]: self.recs.pop(pid)   # a place that no longer exists leaves no record
         return changed
 
+    def set_pin(self, pid, source, lat, lon, now=None):
+        """Where this place's map point came from (owner 14 Dec, #1662): a link or a named record, with the point it was given for."""
+        self.recs.setdefault(pid, {})['pin'] = {'src': source, 'lat': lat, 'lon': lon, 'at': (now or datetime.date.today()).isoformat()}
+
     def add_area(self, pid, evidence):
         """Record the evidence that species added to a place occur in its area: {species row: 'gbif' | an en.wikipedia.org address | 'search'} (#1453)."""
         self.recs.setdefault(pid, {}).setdefault('area', {}).update(evidence)

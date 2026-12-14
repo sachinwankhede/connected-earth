@@ -63,9 +63,10 @@ def seed(st, top):
 def candidates(st, top, root=ROOT):
     """The `top` largest parks of state `st` that the place writer would not refuse as existing or duplicate, as addplace candidates {name, state, lat, lon, kind, radius}."""
     sys.path.insert(0, os.path.join(root, 'lib')); import places
+    import outline_records
     w = places.Places(root); out = []
     for p in seed(st, top * 3):   # an existing park is taken out below, so look further down the list than `top`
-        c = dict(name=p['name'], state=st, lat=p['lat'], lon=p['lon'], kind=p['kind'], radius=p['radius'])
+        c = dict(name=p['name'], state=st, lat=p['lat'], lon=p['lon'], kind=p['kind'], radius=p['radius'], pinsrc=outline_records.padus_page(p['name']))
         ident = w.identify(c, False)
         if ident['status'] != 'new': print('skipped (%s): %s' % (ident['status'], p['name'])); continue
         out.append(c)
