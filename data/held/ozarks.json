@@ -1,0 +1,18 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Larvae graze algae in clear streams. Adults hatch into the air, where gray bats and fish catch them.",
+"id": "mayfly",
+"sp": "ephemeroptera",
+"xh": 0.6
+}
+],
+"raw": [
+[
+"stream",
+"mayfly",
+"r"
+]
+]
+}
