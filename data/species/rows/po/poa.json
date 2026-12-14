@@ -8,5 +8,6 @@
  "about": "Poa is a genus of about 570 species of grasses, native to the temperate regions of both hemispheres. Common names include meadow-grass, bluegrass (mainly in North America), tussock, and speargrass.",
  "sid": "poa",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

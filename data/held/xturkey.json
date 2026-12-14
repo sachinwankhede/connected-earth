@@ -1,0 +1,170 @@
+{
+"ev": {
+"fox>wolf": [
+"g",
+"Canis lupus",
+"Vulpes vulpes"
+]
+},
+"nodes": [
+{
+"badge": "Foundation species",
+"desc": "Highland grasses and herbs that cover the meadows above the tree line in summer and feed grazers such as chamois.",
+"id": "grass",
+"sp": "poa",
+"xh": 0.28
+},
+{
+"desc": "A small forest deer and prey for the region's lynx, wolves and bears.",
+"id": "roe",
+"sp": "capreolus-capreolus",
+"xh": 0.17
+},
+{
+"desc": "An omnivore of the forests, rooting for nuts, roots and small animals, and listed among the range's large mammals.",
+"id": "boar",
+"sp": "sus-scrofa",
+"xh": 0.82
+},
+{
+"desc": "A generalist hunter of small mammals and birds that also takes carrion.",
+"id": "fox",
+"sp": "vulpes-vulpes",
+"xh": 0.2
+},
+{
+"desc": "A solitary cat that preys on chamois, roe deer and smaller animals in forest and rocky terrain.",
+"id": "lynx",
+"no": [
+"badge"
+],
+"sp": "lynx-lynx",
+"xh": 0.8
+}
+],
+"raw": [
+[
+"spruce",
+"roe"
+],
+[
+"beech",
+"boar"
+],
+[
+"grouse",
+"fox"
+],
+[
+"squirrel",
+"fox"
+],
+[
+"roe",
+"fox"
+],
+[
+"roe",
+"raven",
+"s"
+],
+[
+"grass",
+"bear"
+],
+[
+"roe",
+"bear"
+],
+[
+"boar",
+"bear"
+],
+[
+"roe",
+"wolf"
+],
+[
+"boar",
+"wolf"
+],
+[
+"fox",
+"wolf"
+],
+[
+"chamois",
+"lynx"
+],
+[
+"roe",
+"lynx"
+],
+[
+"goat",
+"lynx"
+],
+[
+"grouse",
+"lynx"
+],
+[
+"fox",
+"lynx"
+],
+[
+"squirrel",
+"lynx"
+],
+[
+"grass",
+"decomp",
+"d"
+],
+[
+"roe",
+"decomp",
+"d"
+],
+[
+"boar",
+"decomp",
+"d"
+],
+[
+"fox",
+"decomp",
+"d"
+],
+[
+"lynx",
+"decomp",
+"d"
+],
+[
+"chamois",
+"fox"
+],
+[
+"goat",
+"fox"
+],
+[
+"boar",
+"fox"
+],
+[
+"fox",
+"bear"
+],
+[
+"boar",
+"lynx"
+],
+[
+"sun",
+"grass",
+"r"
+]
+]
+}
