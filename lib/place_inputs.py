@@ -154,14 +154,14 @@ class PlaceInputs:
 
 
 def evidence_counts(root=ROOT, only=None):
-    """How the species placed in places stand on evidence (#1453, #1456), for the dashboard: every (place, species) pair of the places in `only` (all places when None), counted once by the best evidence it has. The `none` count is the one the validator limits (NO_EVIDENCE_LIMIT) when `only` is all places. Keys: pairs, species (the different species among them), gbif (a full GBIF record id), wikipedia (an en.wikipedia.org address), search (the bare word, no record), none (no area entry; the baseline species with nothing behind them)."""
-    out = {'pairs': 0, 'species': 0, 'gbif': 0, 'wikipedia': 0, 'search': 0, 'none': 0}; pi = PlaceInputs(root); tab = _tab(root); seen = set()
+    """How the species placed in places stand on evidence (#1453, #1456), for the dashboard: every (place, species) pair of the places in `only` (all places when None), counted once by the best evidence it has. The `none` count is the one the validator limits (NO_EVIDENCE_LIMIT) when `only` is all places. Keys: pairs, species (the different species among them), gbif (a full GBIF record id), wikipedia (an en.wikipedia.org address), search (the bare word, no record), none (no area entry; the baseline species with nothing behind them), no_outline (the part of `none` in places with no outline: not yet checked, #1617)."""
+    out = {'pairs': 0, 'species': 0, 'gbif': 0, 'wikipedia': 0, 'search': 0, 'none': 0, 'no_outline': 0}; pi = PlaceInputs(root); tab = _tab(root); seen = set()
     for pid, e in places(root):
         if only is not None and pid not in only: continue
-        area = (pi.recs.get(pid) or {}).get('area') or {}
+        area = (pi.recs.get(pid) or {}).get('area') or {}; drawn = os.path.exists(os.path.join(root, 'data', 'outlines', pid + '.json'))
         for x in species_of(e, tab):
             out['pairs'] += 1; seen.add(x); v = area.get(x)
-            if v is None: out['none'] += 1
+            if v is None: out['none'] += 1; out['no_outline'] += not drawn
             elif v == 'search': out['search'] += 1
             elif isinstance(v, str) and v.startswith('https://en.wikipedia.org/'): out['wikipedia'] += 1
             elif isinstance(v, str) and _gbif_ok(v): out['gbif'] += 1
