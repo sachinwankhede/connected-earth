@@ -308,6 +308,11 @@ def rules(root):
     ]
 
 
+def sources():
+    """Which source is used for what (#1608): the owner-controlled list, lib/allowed_sources.json."""
+    with open(os.path.join(ROOT, 'lib', 'allowed_sources.json'), encoding='utf-8') as h: d = json.load(h)
+    return [{'source': k, 'use': v.get('used_for', ''), 'licences': ', '.join(v.get('allowed_licences') or [])} for k, v in d['sources'].items()]
+
 def payload(root=ROOT):
     nodes, rows, dups, S = data_audit.audit(root)
     import species as _s; _pl = {k for k, r in _s.table(root).items() if r.get('stage') == 'pilot'}
@@ -330,6 +335,7 @@ def payload(root=ROOT):
                    {'metric': 'Main nodes with own name or page', 'value': sum(1 for n in main_nodes_l if n['node_name'] or n['node_page'])}, {'metric': 'Main nodes on a missing row', 'value': sum(1 for n in main_nodes_l if n['row_kind'] == 'MISSING ROW')}],
         'accepted': accepted_list(root, rows),
         'rules': rules(root),
+        'sources': sources(),
         'flags': [{'flag': k, 'meaning': S['flag_meaning'][k], 'rows': sum(r[k] for r in main_rows)} for k in FLAGS],
         'outcomes': [{'outcome': k, 'nodes': v} for k, v in collections.Counter(n['outcome'] or 'no override' for n in main_nodes_l).items() if k != 'no override'],
         'dups': dups,
