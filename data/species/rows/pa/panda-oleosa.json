@@ -8,5 +8,6 @@
  "about": "Panda is a plant genus of the family Pandaceae. It contains only one known species, Panda oleosa, native to western and central Africa (Liberia, Ghana, Guinea, Ivory Coast, Nigeria, Cabinda, Gabon,…",
  "sid": "panda-oleosa",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

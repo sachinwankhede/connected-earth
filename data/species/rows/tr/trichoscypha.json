@@ -8,5 +8,6 @@
  "about": "Trichoscypha is a genus of plants in the family Anacardiaceae. It includes 32 species native to tropical Africa.",
  "sid": "trichoscypha",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }
