@@ -167,7 +167,7 @@ def fixfirst(root, S, rows, nodes=None):
     import species_photos as _sph; _pics = _sph.SpeciesPhotos(root).pics; _pt = [k for k, r in species.table(root).items() if r.get('stage') == 'pilot' and r.get('sk', 'taxon') in ('taxon', 'group')]; pilot_nopic = sum(1 for k in _pt if k not in _pics)   # pilot rows need no picture (owner, 12 Dec)
     kinds = collections.Counter(r.get('sk') for r in species.table(root).values() if r.get('stage') != 'pilot')   # main only: the pilot rows are counted in the pilot section (owner, 12 Dec)
     main_nodes = sum(1 for n in (nodes or []) if stage_of.get(n['place']) != 'pilot')
-    stats = [{'label': 'Species and group rows', 'value': kinds.get('taxon', 0) + kinds.get('group', 0)}, {'label': 'Other rows (soil, sun, water...)', 'value': sum(1 for r in _tab.values() if r.get('sk') == 'resource' and r.get('stage') != 'pilot' and node_photos.node_id(r.get('wiki') or '') in concept_ids['main'])}, {'label': 'Place nodes', 'value': main_nodes}, {'label': 'Places', 'value': pm['main']}, {'label': 'Places in pilot', 'value': pm['pilot']}, {'label': 'Places ready for main', 'value': pm['ready'], 'of': pm['pilot']}, {'label': 'Accepted by design (checked and left as they are)', 'value': len(accepted_list(root, rows)), 'note': 'each has a reason; listed in the working detail'}]
+    stats = [{'label': 'Species rows', 'value': kinds.get('taxon', 0)}, {'label': 'Group rows', 'value': kinds.get('group', 0)}, {'label': 'Other rows (soil, sun, water...)', 'value': sum(1 for r in _tab.values() if r.get('sk') == 'resource' and r.get('stage') != 'pilot' and node_photos.node_id(r.get('wiki') or '') in concept_ids['main'])}, {'label': 'Place nodes', 'value': main_nodes}, {'label': 'Places', 'value': pm['main']}, {'label': 'Places in pilot', 'value': pm['pilot']}, {'label': 'Places ready for main', 'value': pm['ready'], 'of': pm['pilot']}, {'label': 'Accepted by design (checked and left as they are)', 'value': len(accepted_list(root, rows)), 'note': 'each has a reason; listed in the working detail'}]
     stats += [{'label': k, 'value': ds[k]['have'], 'of': ds[k]['items']} for k in ('Place pictures', 'Species and group pictures') if k in ds]
     for r in stats: r['stage'] = 'pilot' if r['label'] in ('Places in pilot', 'Places ready for main') else 'main'
     if 'Journey pictures' in ds: stats.append({'label': 'Journey pictures', 'value': ds['Journey pictures']['have'], 'of': ds['Journey pictures']['items'], 'stage': 'main'})
@@ -184,13 +184,12 @@ def fixfirst(root, S, rows, nodes=None):
     G = {'taxon': 'Species and groups', 'resource': 'Other rows (soil, sun, water...)'}
     for sk, step, label in (('taxon', 'taxonomy', 'Species with a taxonomy entry'), ('taxon', 'trophic', 'Species with a trophic level'), ('taxon', 'summary', 'Species with a summary'), ('taxon', 'picture', 'Species with a picture'), ('group', 'summary', 'Groups with a summary'), ('group', 'picture', 'Groups with a picture'), ('resource', 'summary', 'Other rows with a summary'), ('resource', 'picture', 'Other rows with a picture')):
         if _n[(sk, step)]: stats.append({'label': label, 'value': _have[(sk, step)], 'of': _n[(sk, step)], 'stage': 'main', 'group': G.get(sk, 'Species and groups')})
-    _grp = {'Species and group rows': 'Species and groups', 'Species and group pictures': 'Species and groups', 'Other rows (soil, sun, water...)': 'Other rows (soil, sun, water...)', 'Node pictures (soil, sun, water, climate...)': 'Other rows (soil, sun, water...)', 'Journey pictures': 'Journeys'}
+    _grp = {'Species rows': 'Species and groups', 'Group rows': 'Species and groups', 'Species and group pictures': 'Species and groups', 'Other rows (soil, sun, water...)': 'Other rows (soil, sun, water...)', 'Node pictures (soil, sun, water, climate...)': 'Other rows (soil, sun, water...)', 'Journey pictures': 'Journeys'}
     for r in stats:
         if r['stage'] == 'main': r.setdefault('group', _grp.get(r['label'], 'Places'))   # the main tiles are shown in four sections (owner, 13 Dec)
     _main_ids = {i for i, x in stage_of.items() if x != 'pilot'}; ev = _pin.evidence_counts(root, _main_ids)
-    stats.append({'label': 'Species placements in places', 'value': ev['pairs'], 'note': 'a species in 3 places counts 3', 'stage': 'main', 'group': 'Places'}); stats.append({'label': 'Different species placed in places', 'value': ev['species'], 'stage': 'main', 'group': 'Places'})
     for label, key, note in (('with a GBIF record', 'gbif', ''), ('with a Wikipedia page that names the species', 'wikipedia', 'none recorded yet' if not ev['wikipedia'] else ''), ('with only a bare "search" (no record)', 'search', ''), ('with no evidence yet', 'none', 'the validator limits this one'), ('not yet checked', 'no_outline', 'part of "no evidence yet": the place has no outline')):
-        stats.append({'label': label, 'value': ev[key], 'of': ev['pairs'], 'note': note, 'sub': 'Evidence for those placements', 'stage': 'main', 'group': 'Places'})   # evidence per (place, species) pair, lib/place_inputs.py evidence_counts: the same count the validator limits
+        stats.append({'label': label, 'value': ev[key], 'of': ev['pairs'], 'note': note, 'sub': 'Evidence for %s species listings (groups, soil, sun and water are not checked)' % format(ev['pairs'], ','), 'stage': 'main', 'group': 'Places'})   # evidence per (place, species) pair, lib/place_inputs.py evidence_counts: the same count the validator limits
     # What the place nodes are made of (owner, 13 Dec): by kind of row, and the species ones by food web level
     _nk = collections.Counter(); _lv = collections.Counter()
     for n in (nodes or []):
@@ -211,9 +210,13 @@ def fixfirst(root, S, rows, nodes=None):
     import json as _j
     try: _tax = _j.load(open(os.path.join(root, 'data', 'species', 'taxonomy.json'), encoding='utf-8'))
     except (OSError, ValueError): _tax = {}
-    _used = set(); _plc = {}
+    _used = set(); _listed = set()
     for pid, e in _pin.places(root):
-        if e.get('stage') != 'pilot': _used.update(_pin.species_of(e, _tab))
+        if e.get('stage') != 'pilot': _used.update(_pin.species_of(e, _tab)); _listed.update(n.get('sp') for n in e.get('nodes') or [] if isinstance(n, dict))
+    for r in stats:   # species and groups apart: how many of the main rows a main place lists (owner, 14 Dec)
+        if r['label'] in ('Species rows', 'Group rows'):
+            sk = 'taxon' if r['label'] == 'Species rows' else 'group'
+            r['note'] = '%s listed in main places' % format(sum(1 for i, x in _tab.items() if x.get('stage') != 'pilot' and (x.get('sk') or 'taxon') == sk and i in _listed), ',')
     _genus = sorted(x for x in _used if (_tax.get(x) or {}).get('rank') == 'GENUS')
     stats.append({'label': 'Rows that name only a genus, placed in places', 'value': len(_genus), 'of': len(_used), 'note': 'each is swapped for real species (#1599)', 'stage': 'main', 'group': 'Species and groups'})
     _pk = [k for k, r in _tab.items() if r.get('stage') == 'pilot' and (r.get('sk') or 'taxon') in ('taxon', 'group')]
@@ -228,8 +231,8 @@ def fixfirst(root, S, rows, nodes=None):
     for (sk, step), (what, fix, who) in _gap.items():
         n = _n[(sk, step)] - _have[(sk, step)]
         if n > 0: missing.append({'what': what, 'count': n, 'have': '%d of %d have one' % (_have[(sk, step)], _n[(sk, step)]), 'done': _have[(sk, step)], 'total': _n[(sk, step)], 'fix': fix, 'item': '#1600', 'who': who, 'stage': 'main'})   # the per-kind tiles and the node pictures tile say the same
-    ORDER = {'Places': ['Places', 'Place pictures', 'Place outlines', 'Place stories', 'Place nodes', 'Accepted by design (checked and left as they are)', 'Species placements in places', 'Different species placed in places', 'Species', 'Soil, sun, water and similar', 'Groups', 'Level 1: producers', 'Level 2: plant-eaters and similar', 'Level 3: predators', 'Level 4: top predators', 'with a GBIF record', 'with a Wikipedia page that names the species', 'with only a bare "search" (no record)', 'with no evidence yet', 'not yet checked'],
-             'Species and groups': ['Species and group rows', 'Rows that name only a genus, placed in places', 'Species with a taxonomy entry', 'Species with a trophic level', 'Species with a summary', 'Species with a picture', 'Groups with a summary', 'Groups with a picture'],
+    ORDER = {'Places': ['Places', 'Place pictures', 'Place outlines', 'Place stories', 'Place nodes', 'Accepted by design (checked and left as they are)', 'Species', 'Soil, sun, water and similar', 'Groups', 'Level 1: producers', 'Level 2: plant-eaters and similar', 'Level 3: predators', 'Level 4: top predators', 'with a GBIF record', 'with a Wikipedia page that names the species', 'with only a bare "search" (no record)', 'with no evidence yet', 'not yet checked'],
+             'Species and groups': ['Species rows', 'Group rows', 'Rows that name only a genus, placed in places', 'Species with a taxonomy entry', 'Species with a trophic level', 'Species with a summary', 'Species with a picture', 'Groups with a summary', 'Groups with a picture'],
              'Other rows (soil, sun, water...)': ['Other rows (soil, sun, water...)', 'Node pictures (soil, sun, water, climate...)', 'Other rows with a summary'],
              'Journeys': ['Journeys', 'Journey pictures', 'Journey stops', 'Journeys with a source']}
     PORDER = {'Places': ['Places in pilot', 'Places ready for main', 'Listings held (no sighting record)', 'Place outlines', 'Place stories'], 'Species and groups': ['Species and group rows (a place may not need them)', 'Pilot rows that already meet every main rule'], 'Other rows (soil, sun, water...)': ['Node pictures (soil, sun, water, climate...)']}   # pilot: the same sections, its own order

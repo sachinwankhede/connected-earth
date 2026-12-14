@@ -19,7 +19,7 @@ assert ids <= have, 'the page script uses elements it does not have: %r' % sorte
 assert "fetch('audit.json'" in html
 assert 'kinds' not in a and 'no_about' not in a['flags'].__str__()
 assert len(a['accepted']) == len(SP.accepted(ROOT)['names']) + len(SP.accepted(ROOT)['groups']) + len(SP.accepted(ROOT)['identity']) and all(x['reason'] for x in a['accepted'])
-assert {'Species and group rows', 'Accepted by design (checked and left as they are)'} <= {x['label'] for x in a['fixfirst']['stats']}
+assert {'Species rows', 'Group rows', 'Accepted by design (checked and left as they are)'} <= {x['label'] for x in a['fixfirst']['stats']}
 assert {x['label']: x['value'] for x in a['fixfirst']['stats']}['Accepted by design (checked and left as they are)'] == len(a['accepted'])
 print('status page ok')
 
