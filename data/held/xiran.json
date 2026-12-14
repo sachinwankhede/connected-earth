@@ -1,0 +1,30 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "A forest-dwelling hunter of small mammals and birds, recorded near the Hyrcanian forests.",
+"ic": "fox",
+"id": "marten",
+"sp": "martes-martes",
+"xh": 0.12
+}
+],
+"raw": [
+[
+"vole",
+"marten"
+],
+[
+"tit",
+"marten"
+],
+[
+"boar",
+"marten"
+],
+[
+"marten",
+"wolf"
+]
+]
+}
