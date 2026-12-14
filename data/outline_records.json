@@ -13244,6 +13244,19 @@
 "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
 "source": "padus"
 },
+"ussanbernardinonationalf": {
+"built": "2026-12-14T14:24:58.894723+00:00",
+"checkedAt": "2026-12-14T14:24:58.894723+00:00",
+"inputs": {
+"lat": 34.1795,
+"lon": -117.1505,
+"name": "San Bernardino National Forest"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=2788312",
+"source": "osm"
+},
 "ussanjuannationalforest": {
 "built": "2026-11-16T09:42:09.820101+00:00",
 "checkedAt": "2026-11-16T09:42:09.820101+00:00",
