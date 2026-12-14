@@ -1,0 +1,112 @@
+{
+"ev": {
+"squirrel>lynx": [
+"ga",
+"Lynx lynx",
+"Sciurus vulgaris"
+]
+},
+"nodes": [
+{
+"id": "moss",
+"sp": "bryophyta",
+"xh": 0.6
+},
+{
+"id": "algae",
+"sp": "cyanobacteria",
+"xh": 0.82
+},
+{
+"id": "gammarus",
+"sp": "gammarus",
+"xh": 0.68
+},
+{
+"id": "caddis",
+"sp": "trichoptera",
+"xh": 0.86
+},
+{
+"desc": "Hunts mainly roe deer in Europe and also hares. May be pushed to smaller prey where wolves are numerous.",
+"id": "lynx",
+"sp": "lynx-lynx",
+"xh": 0.8
+}
+],
+"raw": [
+[
+"sun",
+"moss",
+"r"
+],
+[
+"sun",
+"algae",
+"r"
+],
+[
+"algae",
+"gammarus"
+],
+[
+"algae",
+"caddis"
+],
+[
+"caddis",
+"dipper"
+],
+[
+"gammarus",
+"trout"
+],
+[
+"caddis",
+"trout"
+],
+[
+"roedeer",
+"lynx"
+],
+[
+"moss",
+"roedeer"
+],
+[
+"moss",
+"bear"
+],
+[
+"bankvole",
+"lynx"
+],
+[
+"squirrel",
+"lynx"
+],
+[
+"badger",
+"lynx"
+],
+[
+"otter",
+"lynx"
+],
+[
+"algae",
+"decomp",
+"d"
+],
+[
+"moss",
+"decomp",
+"d"
+],
+[
+"gammarus",
+"decomp",
+"d"
+]
+]
+}

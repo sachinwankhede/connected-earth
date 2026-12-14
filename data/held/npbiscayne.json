@@ -1,0 +1,36 @@
+{
+"ev": {
+"halimeda>greenturtle": [
+"ga",
+"Chelonia mydas",
+"Halimeda"
+]
+},
+"nodes": [
+{
+"id": "halimeda",
+"sp": "halimeda",
+"xh": 0.8
+}
+],
+"raw": [
+[
+"halimeda",
+"parrotfish"
+],
+[
+"sun",
+"halimeda",
+"r"
+],
+[
+"halimeda",
+"greenturtle"
+],
+[
+"halimeda",
+"decomp",
+"d"
+]
+]
+}

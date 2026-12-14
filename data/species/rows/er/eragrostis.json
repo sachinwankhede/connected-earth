@@ -8,5 +8,6 @@
  "about": "Eragrostis is a large and widespread genus of plants in the grass family, found in many countries on all inhabited continents and many islands. Eragrostis is commonly known as lovegrass or canegrass.",
  "sid": "eragrostis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

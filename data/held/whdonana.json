@@ -1,0 +1,48 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "algae",
+"sp": "bacillariophyta",
+"xh": 0.85
+},
+{
+"id": "fallow",
+"sp": "dama",
+"xh": 0.33
+}
+],
+"raw": [
+[
+"sun",
+"algae",
+"r"
+],
+[
+"flood",
+"algae",
+"r"
+],
+[
+"algae",
+"decomp",
+"d"
+],
+[
+"cork",
+"fallow"
+],
+[
+"fallow",
+"lynx"
+],
+[
+"fallow",
+"mongoose"
+],
+[
+"fallow",
+"eagle"
+]
+]
+}

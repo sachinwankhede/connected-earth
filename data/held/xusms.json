@@ -1,0 +1,74 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "A big tree squirrel that eats nuts, seeds and fruits, and spreads cypress seeds as it chews cones.",
+"ic": "gsquirrel",
+"id": "foxsq",
+"sp": "sciurus-niger",
+"xh": 0.3
+},
+{
+"desc": "An introduced aquatic rodent that eats marsh and swamp plants and clips young cypress seedlings.",
+"ic": "vole",
+"id": "nutria",
+"sp": "myocastor-coypus",
+"xh": 0.48
+},
+{
+"desc": "Larvae in the river and bayous eat leaf litter, algae and detritus, and feed fish.",
+"id": "mayfly",
+"sp": "ephemeroptera",
+"xh": 0.85
+}
+],
+"raw": [
+[
+"cypress",
+"foxsq"
+],
+[
+"yaupon",
+"foxsq"
+],
+[
+"wateroak",
+"foxsq"
+],
+[
+"wateroak",
+"mayfly"
+],
+[
+"mayfly",
+"bluegill"
+],
+[
+"nutria",
+"gator"
+],
+[
+"foxsq",
+"bobcat"
+],
+[
+"nutria",
+"bobcat"
+],
+[
+"foxsq",
+"vulture",
+"s"
+],
+[
+"mayfly",
+"vulture",
+"s"
+],
+[
+"mayfly",
+"decomp",
+"d"
+]
+]
+}

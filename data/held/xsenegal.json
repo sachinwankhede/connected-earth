@@ -1,0 +1,38 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Tall grass of wetland edges whose dense stands shelter nesting waterbirds; it has spread since the dam.",
+"id": "reed",
+"sp": "phragmites",
+"xh": 0.37
+}
+],
+"raw": [
+[
+"sun",
+"reed",
+"r"
+],
+[
+"river",
+"reed",
+"r"
+],
+[
+"silt",
+"reed",
+"r"
+],
+[
+"reed",
+"decomp",
+"d"
+],
+[
+"dam",
+"reed",
+"r"
+]
+]
+}

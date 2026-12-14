@@ -1,0 +1,22 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "crust",
+"sp": "microcoleus",
+"xh": 0.1
+}
+],
+"raw": [
+[
+"sun",
+"crust",
+"r"
+],
+[
+"rain",
+"crust",
+"r"
+]
+]
+}

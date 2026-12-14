@@ -1,0 +1,100 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Grasslands cover roughly a tenth of the reserve, mostly along the river valleys, and feed the deer and elephants that graze there.",
+"id": "grass",
+"sp": "saccharum-spontaneum",
+"xh": 0.32
+},
+{
+"desc": "Fruiting trees of the forest edge and riverbanks. Their fruit is food for monkeys, langurs, birds and deer.",
+"id": "fig",
+"sp": "ficus",
+"xh": 0.55
+},
+{
+"id": "langur",
+"sp": "semnopithecus-hector",
+"xh": 0.53
+},
+{
+"id": "ratsnake",
+"sp": "ptyas-mucosa",
+"xh": 0.2
+},
+{
+"id": "cobra",
+"sp": "ophiophagus-hannah",
+"xh": 0.38
+},
+{
+"desc": "Summer monsoon rains feed the rivers and the lush forest growth.",
+"id": "rain",
+"sp": "monsoon-rain",
+"xh": 0.26
+}
+],
+"raw": [
+[
+"sun",
+"grass",
+"r"
+],
+[
+"sun",
+"fig",
+"r"
+],
+[
+"rain",
+"grass",
+"r"
+],
+[
+"rain",
+"fig",
+"r"
+],
+[
+"river",
+"grass",
+"r"
+],
+[
+"river",
+"fig",
+"r"
+],
+[
+"grass",
+"elephant"
+],
+[
+"fig",
+"langur"
+],
+[
+"fig",
+"elephant"
+],
+[
+"fig",
+"chital"
+],
+[
+"ratsnake",
+"cobra"
+],
+[
+"grass",
+"decomp",
+"d"
+],
+[
+"fig",
+"decomp",
+"d"
+]
+]
+}

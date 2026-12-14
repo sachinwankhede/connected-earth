@@ -1,0 +1,32 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "virginiachainf",
+"sp": "anchistea",
+"xh": 0.858
+}
+],
+"raw": [
+[
+"sun",
+"virginiachainf",
+"r"
+],
+[
+"rain",
+"virginiachainf",
+"r"
+],
+[
+"soil",
+"virginiachainf",
+"r"
+],
+[
+"virginiachainf",
+"decomp",
+"d"
+]
+]
+}

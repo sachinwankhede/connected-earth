@@ -1,0 +1,30 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Timber rattlesnake (Crotalus horridus): hunts or scavenges other animals. Recorded 8 times near the park in GBIF.",
+"id": "timberrattlesn",
+"sp": "crotalus-horridus",
+"xh": 0.823
+}
+],
+"raw": [
+[
+"songsparrow",
+"timberrattlesn"
+],
+[
+"whitefootedmou",
+"timberrattlesn"
+],
+[
+"easternchipmun",
+"timberrattlesn"
+],
+[
+"timberrattlesn",
+"decomp",
+"d"
+]
+]
+}

@@ -1,0 +1,24 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "insects",
+"sp": "nymphalidae",
+"xh": 0.93
+}
+],
+"raw": [
+[
+"cecropia",
+"insects"
+],
+[
+"celtis",
+"insects"
+],
+[
+"insects",
+"capuchin"
+]
+]
+}

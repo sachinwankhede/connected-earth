@@ -1,0 +1,35 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "cattail",
+"sp": "typha",
+"xh": 0.84
+}
+],
+"raw": [
+[
+"cattail",
+"muskrat"
+],
+[
+"cattail",
+"beaver"
+],
+[
+"sun",
+"cattail",
+"r"
+],
+[
+"river",
+"cattail",
+"r"
+],
+[
+"cattail",
+"decomp",
+"d"
+]
+]
+}

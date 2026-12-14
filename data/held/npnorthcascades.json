@@ -1,0 +1,17 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "A snow-adapted cat reported in the park that specializes on snowshoe hares.",
+"id": "lynx",
+"sp": "lynx-canadensis",
+"xh": 0.25
+}
+],
+"raw": [
+[
+"hare",
+"lynx"
+]
+]
+}

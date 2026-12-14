@@ -8,5 +8,6 @@
  "about": "Townsend's big-eared bat is a species of vesper bat.",
  "sid": "corynorhinus-townsendii",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

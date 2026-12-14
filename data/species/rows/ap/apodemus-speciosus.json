@@ -8,5 +8,6 @@
  "about": "The large Japanese field mouse is a nocturnal species of rodent in the family Muridae. It is endemic to Japan.",
  "sid": "apodemus-speciosus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

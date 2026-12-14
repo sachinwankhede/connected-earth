@@ -1,0 +1,26 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "spirulina",
+"sp": "arthrospira",
+"xh": 0.8
+}
+],
+"raw": [
+[
+"sun",
+"spirulina",
+"r"
+],
+[
+"spirulina",
+"flamingo"
+],
+[
+"spirulina",
+"decomp",
+"d"
+]
+]
+}

@@ -1,0 +1,49 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Red puccoon (Sanguinaria canadensis): a plant that turns sunlight into food. Recorded 6 times near the park in GBIF.",
+"id": "redpuccoon",
+"sp": "sanguinaria",
+"xh": 0.285
+}
+],
+"raw": [
+[
+"redpuccoon",
+"northerncardin"
+],
+[
+"redpuccoon",
+"mourningdove"
+],
+[
+"redpuccoon",
+"americangoldfi"
+],
+[
+"redpuccoon",
+"americanrobin"
+],
+[
+"sun",
+"redpuccoon",
+"r"
+],
+[
+"rain",
+"redpuccoon",
+"r"
+],
+[
+"soil",
+"redpuccoon",
+"r"
+],
+[
+"redpuccoon",
+"decomp",
+"d"
+]
+]
+}

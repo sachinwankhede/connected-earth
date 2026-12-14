@@ -1,0 +1,63 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Introduced for grouse shooting, it now covers over a third of the park and has displaced native plants. Red deer eat it.",
+"id": "heather",
+"sp": "calluna",
+"xh": 0.44
+},
+{
+"desc": "The slimy film of algae on stream stones. It feeds the insect larvae that blue ducks scour from the riverbed.",
+"id": "periphyton",
+"sp": "bacillariophyta",
+"xh": 0.84
+},
+{
+"desc": "Cased caddisfly larvae are named by Wikipedia as a main food of blue ducks in fast, clean mountain streams.",
+"ic": "hopper",
+"id": "caddis",
+"sp": "trichoptera",
+"xh": 0.9
+},
+{
+"id": "blueduck",
+"sp": "hymenolaimus-malacorhynchos",
+"xh": 0.15
+}
+],
+"raw": [
+[
+"sun",
+"heather",
+"r"
+],
+[
+"sun",
+"periphyton",
+"r"
+],
+[
+"soil",
+"heather",
+"r"
+],
+[
+"heather",
+"deer"
+],
+[
+"periphyton",
+"caddis"
+],
+[
+"caddis",
+"blueduck"
+],
+[
+"periphyton",
+"decomp",
+"d"
+]
+]
+}

@@ -1,0 +1,45 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Arrow-wood (Viburnum acerifolium): a plant that turns sunlight into food. Recorded 12 times near the park in GBIF.",
+"id": "arrowwood",
+"sp": "viburnum-dentatum",
+"xh": 0.715
+}
+],
+"raw": [
+[
+"arrowwood",
+"northerncardin"
+],
+[
+"arrowwood",
+"whitetaileddee"
+],
+[
+"arrowwood",
+"redbelliedwood"
+],
+[
+"sun",
+"arrowwood",
+"r"
+],
+[
+"rain",
+"arrowwood",
+"r"
+],
+[
+"soil",
+"arrowwood",
+"r"
+],
+[
+"arrowwood",
+"decomp",
+"d"
+]
+]
+}

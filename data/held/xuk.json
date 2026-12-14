@@ -1,0 +1,43 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Dwarf shrub that blankets the moorland. A key winter food for mountain hares, and eaten by deer and grouse.",
+"id": "heather",
+"sp": "calluna",
+"xh": 0.3
+}
+],
+"raw": [
+[
+"heather",
+"reddeer"
+],
+[
+"heather",
+"roedeer"
+],
+[
+"heather",
+"hare"
+],
+[
+"heather",
+"caper"
+],
+[
+"sun",
+"heather",
+"r"
+],
+[
+"heather",
+"decomp",
+"d"
+],
+[
+"heather",
+"crow"
+]
+]
+}

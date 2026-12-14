@@ -1,0 +1,36 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "schreberswater",
+"sp": "brasenia",
+"xh": 0.142
+}
+],
+"raw": [
+[
+"schreberswater",
+"americanbeaver"
+],
+[
+"sun",
+"schreberswater",
+"r"
+],
+[
+"rain",
+"schreberswater",
+"r"
+],
+[
+"soil",
+"schreberswater",
+"r"
+],
+[
+"schreberswater",
+"decomp",
+"d"
+]
+]
+}

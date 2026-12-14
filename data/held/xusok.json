@@ -1,0 +1,36 @@
+{
+"ev": {
+"vole>bobcat": [
+"ga",
+"Lynx rufus",
+"Microtus ochrogaster"
+]
+},
+"nodes": [
+{
+"desc": "A secretive wild cat named among the preserve highlights. Hunts rabbits, rodents and sometimes deer.",
+"ic": "lion",
+"id": "bobcat",
+"sp": "lynx-rufus",
+"xh": 0.65
+}
+],
+"raw": [
+[
+"cottontail",
+"bobcat"
+],
+[
+"cottonrat",
+"bobcat"
+],
+[
+"deer",
+"bobcat"
+],
+[
+"vole",
+"bobcat"
+]
+]
+}

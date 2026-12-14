@@ -1,0 +1,33 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Beetleweed (Galax urceolata): a plant that turns sunlight into food. Recorded 40 times near the park in GBIF.",
+"id": "beetleweed",
+"sp": "galax",
+"xh": 0.858
+}
+],
+"raw": [
+[
+"sun",
+"beetleweed",
+"r"
+],
+[
+"rain",
+"beetleweed",
+"r"
+],
+[
+"soil",
+"beetleweed",
+"r"
+],
+[
+"beetleweed",
+"decomp",
+"d"
+]
+]
+}

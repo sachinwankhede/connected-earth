@@ -1,0 +1,66 @@
+{
+"ev": {
+"clams>ringedseal": [
+"ga",
+"Pusa hispida",
+"Mya truncata"
+]
+},
+"nodes": [
+{
+"desc": "Tiny, fat-rich crustaceans that graze the spring algae bloom and pass that energy to fish and seabirds.",
+"ic": "hopper",
+"id": "copepod",
+"sp": "calanus-glacialis",
+"xh": 0.1
+},
+{
+"desc": "Bottom-dwelling bivalves that filter food from the water and from sinking algae. They are a main food of walruses.",
+"id": "clams",
+"sp": "mya-truncata",
+"xh": 0.28
+},
+{
+"desc": "A small, abundant fish of cold water that eats copepods and is a key food for seals and seabirds.",
+"id": "arcticcod",
+"sp": "boreogadus",
+"xh": 0.06
+},
+{
+"desc": "A cold-water fish found in Svalbard lakes and rivers, with sea-going and lake-bound populations. It takes insects, crustaceans and small fish, and polar bears eat it.",
+"id": "char",
+"sp": "salvelinus-alpinus",
+"xh": 0.2
+}
+],
+"raw": [
+[
+"copepod",
+"arcticcod"
+],
+[
+"copepod",
+"littleauk"
+],
+[
+"copepod",
+"char"
+],
+[
+"clams",
+"walrus"
+],
+[
+"arcticcod",
+"ringedseal"
+],
+[
+"char",
+"polarbear"
+],
+[
+"clams",
+"ringedseal"
+]
+]
+}

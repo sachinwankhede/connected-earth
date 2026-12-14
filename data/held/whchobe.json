@@ -1,0 +1,54 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "lagaro",
+"sp": "lagarosiphon",
+"xh": 0.82
+},
+{
+"id": "tilapia",
+"sp": "oreochromis",
+"xh": 0.89
+},
+{
+"id": "eagle",
+"sp": "haliaeetus-vocifer",
+"xh": 0.9
+}
+],
+"raw": [
+[
+"lagaro",
+"tilapia"
+],
+[
+"tilapia",
+"eagle"
+],
+[
+"tilapia",
+"croc"
+],
+[
+"flood",
+"lagaro",
+"r"
+],
+[
+"lagaro",
+"decomp",
+"d"
+],
+[
+"tilapia",
+"decomp",
+"d"
+],
+[
+"sun",
+"lagaro",
+"r"
+]
+]
+}

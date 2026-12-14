@@ -1,0 +1,37 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Bloodroot (Sanguinaria canadensis): a plant that turns sunlight into food. Recorded 35 times near the park in GBIF.",
+"id": "bloodroot",
+"sp": "sanguinaria",
+"xh": 0.428
+}
+],
+"raw": [
+[
+"bloodroot",
+"americanrobin"
+],
+[
+"sun",
+"bloodroot",
+"r"
+],
+[
+"rain",
+"bloodroot",
+"r"
+],
+[
+"soil",
+"bloodroot",
+"r"
+],
+[
+"bloodroot",
+"decomp",
+"d"
+]
+]
+}

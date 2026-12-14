@@ -8,5 +8,6 @@
  "about": "The Alaska pollock also known as Pacific pollock or walleye pollock is a marine fish species of the cod genus Gadus and family Gadidae.",
  "sid": "gadus-chalcogrammus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

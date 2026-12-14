@@ -1,0 +1,46 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Caterpillars eat shrub leaves and adults take nectar from flowers. Moths are the main prey of Townsend's big-eared bats.",
+"id": "lepid",
+"sp": "lepidoptera",
+"xh": 0.26
+},
+{
+"id": "bat",
+"sp": "corynorhinus-townsendii",
+"xh": 0.24
+}
+],
+"raw": [
+[
+"chamise",
+"lepid"
+],
+[
+"manzanita",
+"lepid"
+],
+[
+"buckwheat",
+"lepid"
+],
+[
+"lepid",
+"lizard"
+],
+[
+"lepid",
+"bat"
+],
+[
+"lepid",
+"raven"
+],
+[
+"lepid",
+"coyote"
+]
+]
+}

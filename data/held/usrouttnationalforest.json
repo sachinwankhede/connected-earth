@@ -1,0 +1,21 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "clearwingedgra",
+"sp": "camnula",
+"xh": 0.339
+}
+],
+"raw": [
+[
+"hungarianbrome",
+"clearwingedgra"
+],
+[
+"clearwingedgra",
+"decomp",
+"d"
+]
+]
+}

@@ -1,0 +1,49 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Indian Cucumber (Medeola virginiana): a plant that turns sunlight into food. Recorded 13 times near the park in GBIF.",
+"id": "indiancucumber",
+"sp": "medeola",
+"xh": 0.715
+}
+],
+"raw": [
+[
+"indiancucumber",
+"whitetaileddee"
+],
+[
+"indiancucumber",
+"deermouse"
+],
+[
+"indiancucumber",
+"whitefootedmou"
+],
+[
+"indiancucumber",
+"blackbear"
+],
+[
+"sun",
+"indiancucumber",
+"r"
+],
+[
+"rain",
+"indiancucumber",
+"r"
+],
+[
+"soil",
+"indiancucumber",
+"r"
+],
+[
+"indiancucumber",
+"decomp",
+"d"
+]
+]
+}

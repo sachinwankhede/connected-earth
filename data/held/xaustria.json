@@ -1,0 +1,38 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "A tough tussock grass of acidic alpine pastures and meadows.",
+"id": "nardus",
+"no": [
+"badge"
+],
+"sp": "nardus",
+"xh": 0.62
+}
+],
+"raw": [
+[
+"sun",
+"nardus",
+"r"
+],
+[
+"nardus",
+"decomp",
+"d"
+],
+[
+"nardus",
+"snowvole"
+],
+[
+"nardus",
+"hopper"
+],
+[
+"nardus",
+"raven"
+]
+]
+}

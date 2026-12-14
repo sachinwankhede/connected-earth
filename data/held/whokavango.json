@@ -1,0 +1,36 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Common channel and lagoon fish of the delta, feeding on algae and plant material and taken by eagles and crocodiles.",
+"id": "tilapia",
+"sp": "oreochromis",
+"xh": 0.05
+},
+{
+"desc": "Perches over channels and lagoons and takes fish from the surface, and is among the best-recorded birds here.",
+"id": "fisheagle",
+"sp": "haliaeetus-vocifer",
+"xh": 0.2
+}
+],
+"raw": [
+[
+"algae",
+"tilapia"
+],
+[
+"tilapia",
+"fisheagle"
+],
+[
+"tilapia",
+"croc"
+],
+[
+"tilapia",
+"decomp",
+"d"
+]
+]
+}

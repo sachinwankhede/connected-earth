@@ -1,0 +1,32 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "dwarfchainfern",
+"sp": "lorinseria",
+"xh": 0.858
+}
+],
+"raw": [
+[
+"sun",
+"dwarfchainfern",
+"r"
+],
+[
+"rain",
+"dwarfchainfern",
+"r"
+],
+[
+"soil",
+"dwarfchainfern",
+"r"
+],
+[
+"dwarfchainfern",
+"decomp",
+"d"
+]
+]
+}

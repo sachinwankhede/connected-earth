@@ -1,0 +1,25 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "strangaleptafl",
+"sp": "strangalepta",
+"xh": 0.596
+}
+],
+"raw": [
+[
+"chestnutoak",
+"strangaleptafl"
+],
+[
+"redmaple",
+"strangaleptafl"
+],
+[
+"strangaleptafl",
+"decomp",
+"d"
+]
+]
+}

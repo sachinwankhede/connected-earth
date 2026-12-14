@@ -1,0 +1,36 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "ostrichfern",
+"sp": "matteuccia",
+"xh": 0.858
+}
+],
+"raw": [
+[
+"ostrichfern",
+"commonraven"
+],
+[
+"sun",
+"ostrichfern",
+"r"
+],
+[
+"rain",
+"ostrichfern",
+"r"
+],
+[
+"soil",
+"ostrichfern",
+"r"
+],
+[
+"ostrichfern",
+"decomp",
+"d"
+]
+]
+}

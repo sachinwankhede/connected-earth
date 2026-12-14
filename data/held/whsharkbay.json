@@ -1,0 +1,61 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "hyper",
+"sp": "hypersaline-water",
+"xh": 0.3
+},
+{
+"desc": "Microbial mats at Hamelin Pool that trap sediment and cement it with calcium carbonate, building living stromatolites, the most diverse and abundant in the world.",
+"id": "stroma",
+"sp": "cyanobacteria",
+"xh": 0.52
+},
+{
+"id": "austro",
+"sp": "austrostipa",
+"xh": 0.86
+},
+{
+"id": "whiting",
+"sp": "sillaginidae",
+"xh": 0.1
+}
+],
+"raw": [
+[
+"sun",
+"stroma",
+"r"
+],
+[
+"hyper",
+"stroma",
+"r"
+],
+[
+"sun",
+"austro",
+"r"
+],
+[
+"prawn",
+"whiting"
+],
+[
+"whiting",
+"cormorant"
+],
+[
+"stroma",
+"decomp",
+"d"
+],
+[
+"austro",
+"decomp",
+"d"
+]
+]
+}

@@ -1,0 +1,26 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "heteropogon",
+"sp": "heteropogon-contortus",
+"xh": 0.28
+}
+],
+"raw": [
+[
+"heteropogon",
+"decomp",
+"d"
+],
+[
+"heteropogon",
+"deer"
+],
+[
+"sun",
+"heteropogon",
+"r"
+]
+]
+}

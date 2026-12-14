@@ -1,0 +1,25 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "deermouse",
+"sp": "peromyscus-maniculatus",
+"xh": 0.746
+}
+],
+"raw": [
+[
+"buroak",
+"deermouse"
+],
+[
+"deermouse",
+"redfox"
+],
+[
+"deermouse",
+"decomp",
+"d"
+]
+]
+}

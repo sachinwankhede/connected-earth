@@ -1,0 +1,32 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "beetleweed",
+"sp": "galax",
+"xh": 0.572
+}
+],
+"raw": [
+[
+"sun",
+"beetleweed",
+"r"
+],
+[
+"rain",
+"beetleweed",
+"r"
+],
+[
+"soil",
+"beetleweed",
+"r"
+],
+[
+"beetleweed",
+"decomp",
+"d"
+]
+]
+}

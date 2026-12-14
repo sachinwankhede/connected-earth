@@ -1,0 +1,42 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Cold, nutrient-bearing water from the deep ocean feeds the plankton and kelp around the islands.",
+"id": "upwell",
+"sp": "cool-nutrient-rich-water",
+"xh": 0.3
+},
+{
+"desc": "Forms tall underwater forests off the islands that shelter and feed many animals. Urchins graze it.",
+"id": "giantkelp",
+"sp": "macrocystis",
+"xh": 0.12
+}
+],
+"raw": [
+[
+"giantkelp",
+"urchin"
+],
+[
+"sun",
+"giantkelp",
+"r"
+],
+[
+"upwell",
+"giantkelp",
+"r"
+],
+[
+"giantkelp",
+"orca"
+],
+[
+"giantkelp",
+"decomp",
+"d"
+]
+]
+}

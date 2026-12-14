@@ -1,0 +1,55 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "whitefootedmou",
+"sp": "peromyscus-leucopus",
+"xh": 0.746
+},
+{
+"id": "bobcat",
+"sp": "lynx-rufus",
+"xh": 0.715
+}
+],
+"raw": [
+[
+"possumhawvibur",
+"whitefootedmou"
+],
+[
+"coastalservice",
+"whitefootedmou"
+],
+[
+"northerncardin",
+"bobcat"
+],
+[
+"whitetaileddee",
+"bobcat"
+],
+[
+"whitefootedmou",
+"bobcat"
+],
+[
+"groundhog",
+"bobcat"
+],
+[
+"graycatbird",
+"bobcat"
+],
+[
+"whitefootedmou",
+"decomp",
+"d"
+],
+[
+"bobcat",
+"decomp",
+"d"
+]
+]
+}

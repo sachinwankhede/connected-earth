@@ -8,5 +8,6 @@
  "about": "The king cobra is a species complex of snakes endemic to Asia.",
  "sid": "ophiophagus-hannah",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

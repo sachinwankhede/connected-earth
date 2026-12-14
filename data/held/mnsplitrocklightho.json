@@ -1,0 +1,66 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "twinflower",
+"sp": "linnaea",
+"xh": 0.715
+},
+{
+"id": "deermouse",
+"sp": "peromyscus-maniculatus",
+"xh": 0.869
+}
+],
+"raw": [
+[
+"twinflower",
+"blackcappedchi"
+],
+[
+"twinflower",
+"whitetaileddee"
+],
+[
+"twinflower",
+"snowshoehare"
+],
+[
+"bluebead",
+"deermouse"
+],
+[
+"twinflower",
+"commonraven"
+],
+[
+"twinflower",
+"americanrobin"
+],
+[
+"sun",
+"twinflower",
+"r"
+],
+[
+"rain",
+"twinflower",
+"r"
+],
+[
+"soil",
+"twinflower",
+"r"
+],
+[
+"twinflower",
+"decomp",
+"d"
+],
+[
+"deermouse",
+"decomp",
+"d"
+]
+]
+}

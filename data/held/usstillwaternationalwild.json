@@ -1,0 +1,73 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "dunewirelettuc",
+"sp": "chaetadelpha",
+"xh": 0.142
+},
+{
+"id": "greasewood",
+"sp": "sarcobatus",
+"xh": 0.858
+}
+],
+"raw": [
+[
+"dunewirelettuc",
+"mallard"
+],
+[
+"dunewirelettuc",
+"pronghorn"
+],
+[
+"dunewirelettuc",
+"muledeer"
+],
+[
+"dunewirelettuc",
+"americancoot"
+],
+[
+"sun",
+"dunewirelettuc",
+"r"
+],
+[
+"rain",
+"dunewirelettuc",
+"r"
+],
+[
+"soil",
+"dunewirelettuc",
+"r"
+],
+[
+"sun",
+"greasewood",
+"r"
+],
+[
+"rain",
+"greasewood",
+"r"
+],
+[
+"soil",
+"greasewood",
+"r"
+],
+[
+"dunewirelettuc",
+"decomp",
+"d"
+],
+[
+"greasewood",
+"decomp",
+"d"
+]
+]
+}

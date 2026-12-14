@@ -1,0 +1,48 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Shrubs along the river and wetlands such as Willow Flats, and a main winter and summer browse for moose.",
+"id": "willow",
+"sp": "salix",
+"xh": 0.5
+}
+],
+"raw": [
+[
+"river",
+"willow",
+"r"
+],
+[
+"willow",
+"elk"
+],
+[
+"willow",
+"moose"
+],
+[
+"willow",
+"muledeer"
+],
+[
+"willow",
+"beaver"
+],
+[
+"willow",
+"decomp",
+"d"
+],
+[
+"willow",
+"grizzly"
+],
+[
+"sun",
+"willow",
+"r"
+]
+]
+}

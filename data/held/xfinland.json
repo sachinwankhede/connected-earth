@@ -1,0 +1,48 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Mostly a scavenger, especially in winter, often feeding on carcasses of other predators' kills but also hunting.",
+"id": "wolverine",
+"sp": "gulo-gulo",
+"xh": 0.8
+}
+],
+"raw": [
+[
+"hare",
+"wolverine"
+],
+[
+"moose",
+"wolverine",
+"s"
+],
+[
+"reindeer",
+"wolverine",
+"s"
+],
+[
+"wolverine",
+"decomp",
+"d"
+],
+[
+"bankvole",
+"wolverine"
+],
+[
+"lemming",
+"wolverine"
+],
+[
+"squirrel",
+"wolverine"
+],
+[
+"wolverine",
+"wolf"
+]
+]
+}

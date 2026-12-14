@@ -1,0 +1,22 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "A pit viper that ambushes rodents and lizards on rocky slopes.",
+"id": "rattlesnake",
+"sp": "crotalus-lutosus",
+"xh": 0.48
+}
+],
+"raw": [
+[
+"deermouse",
+"rattlesnake"
+],
+[
+"rattlesnake",
+"decomp",
+"d"
+]
+]
+}

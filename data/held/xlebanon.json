@@ -1,0 +1,100 @@
+{
+"ev": {
+"jackal>wolf": [
+"g",
+"Canis lupus",
+"Canis aureus"
+]
+},
+"nodes": [
+{
+"desc": "Browsing by goats on young cedars hinders regeneration of the forest. Jackals and wolves take livestock.",
+"id": "goat",
+"sp": "capra-hircus",
+"xh": 0.7
+},
+{
+"desc": "Small ground forager; GloBI records it eating mice and snakes.",
+"id": "hedgehog",
+"sp": "erinaceus-concolor",
+"xh": 0.42
+},
+{
+"desc": "Listed among the reserve's mammals. Wolves are the main predator of wild boar and dominate jackals.",
+"id": "wolf",
+"sp": "canis-lupus",
+"xh": 0.3
+}
+],
+"raw": [
+[
+"goat",
+"jackal"
+],
+[
+"hedgehog",
+"jackal"
+],
+[
+"hedgehog",
+"fox"
+],
+[
+"mouse",
+"hedgehog"
+],
+[
+"whip",
+"hedgehog"
+],
+[
+"boar",
+"wolf"
+],
+[
+"gazelle",
+"wolf"
+],
+[
+"ibex",
+"wolf"
+],
+[
+"goat",
+"wolf"
+],
+[
+"jackal",
+"wolf"
+],
+[
+"goat",
+"fox"
+],
+[
+"mouse",
+"wolf"
+],
+[
+"fox",
+"wolf"
+],
+[
+"hedgehog",
+"wolf"
+],
+[
+"whip",
+"wolf"
+],
+[
+"hedgehog",
+"eagle"
+],
+[
+"wolf",
+"decomp",
+"d"
+]
+]
+}

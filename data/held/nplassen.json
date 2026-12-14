@@ -1,0 +1,77 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "ceanothus",
+"sp": "ceanothus",
+"xh": 0.42
+},
+{
+"id": "redfox",
+"sp": "vulpes-vulpes-necator",
+"xh": 0.3
+},
+{
+"desc": "The park's top cat. Deer are its main prey, and black bears often take over its kills.",
+"id": "cougar",
+"sp": "puma-concolor",
+"xh": 0.45
+}
+],
+"raw": [
+[
+"sun",
+"ceanothus",
+"r"
+],
+[
+"ceanothus",
+"muledeer"
+],
+[
+"manzanita",
+"redfox"
+],
+[
+"nutcracker",
+"redfox"
+],
+[
+"muledeer",
+"cougar"
+],
+[
+"muledeer",
+"redfox"
+],
+[
+"deermouse",
+"redfox"
+],
+[
+"whitebark",
+"redfox"
+],
+[
+"redfox",
+"cougar"
+],
+[
+"coyote",
+"cougar"
+],
+[
+"bobcat",
+"cougar"
+],
+[
+"bear",
+"cougar"
+],
+[
+"ceanothus",
+"decomp",
+"d"
+]
+]
+}

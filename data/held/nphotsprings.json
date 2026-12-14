@@ -1,0 +1,87 @@
+{
+"ev": {
+"crow>coyote": [
+"ga",
+"Canis latrans",
+"Corvus brachyrhynchos"
+],
+"deer>grayfox": [
+"ga",
+"Urocyon cinereoargenteus",
+"Odocoileus virginianus"
+],
+"grayfox>coyote": [
+"ga",
+"Canis latrans",
+"Urocyon cinereoargenteus"
+]
+},
+"nodes": [
+{
+"desc": "A woodland fox that eats small mammals, birds and fruit, and can climb trees.",
+"id": "grayfox",
+"sp": "urocyon-cinereoargenteus",
+"xh": 0.84
+},
+{
+"desc": "Wikipedia lists the coyote among the park's mammals. It preys on deer, rabbits and rodents and also scavenges.",
+"id": "coyote",
+"sp": "canis-latrans",
+"xh": 0.3
+}
+],
+"raw": [
+[
+"squirrel",
+"coyote"
+],
+[
+"rabbit",
+"coyote"
+],
+[
+"deer",
+"coyote"
+],
+[
+"chipmunk",
+"coyote"
+],
+[
+"raccoon",
+"coyote"
+],
+[
+"opossum",
+"coyote"
+],
+[
+"squirrel",
+"grayfox"
+],
+[
+"chipmunk",
+"grayfox"
+],
+[
+"rabbit",
+"grayfox"
+],
+[
+"beauty",
+"grayfox"
+],
+[
+"deer",
+"grayfox"
+],
+[
+"crow",
+"coyote"
+],
+[
+"grayfox",
+"coyote"
+]
+]
+}

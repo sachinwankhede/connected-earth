@@ -1,0 +1,21 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Common in the park. They cut leaves to feed a fungus garden and are themselves eaten by ocellated turkeys and coatis.",
+"id": "ants",
+"no": [
+"badge"
+],
+"sp": "atta",
+"xh": 0.94
+}
+],
+"raw": [
+[
+"ants",
+"decomp",
+"d"
+]
+]
+}

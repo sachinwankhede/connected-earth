@@ -1,0 +1,30 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Fescue and other grasses of the alpine pastures; ibex eat mostly grass, and chamois and marmots graze meadow grasses in summer.",
+"id": "grass",
+"sp": "festuca",
+"xh": 0.5
+}
+],
+"raw": [
+[
+"sun",
+"grass",
+"r"
+],
+[
+"grass",
+"chamois"
+],
+[
+"grass",
+"ibex"
+],
+[
+"grass",
+"reddeer"
+]
+]
+}

@@ -1,0 +1,48 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "desertironwood",
+"sp": "olneya",
+"xh": 0.858
+}
+],
+"raw": [
+[
+"desertironwood",
+"harrisantelope"
+],
+[
+"desertironwood",
+"whitethroatedw"
+],
+[
+"desertironwood",
+"gilawoodpecker"
+],
+[
+"desertironwood",
+"verdin"
+],
+[
+"sun",
+"desertironwood",
+"r"
+],
+[
+"rain",
+"desertironwood",
+"r"
+],
+[
+"soil",
+"desertironwood",
+"r"
+],
+[
+"desertironwood",
+"decomp",
+"d"
+]
+]
+}

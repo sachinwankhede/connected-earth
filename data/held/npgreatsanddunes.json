@@ -1,0 +1,26 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Wikipedia says cougars hunt mule deer at night in the park's montane woodlands. Elk are also a large prey.",
+"id": "cougar",
+"sp": "puma-concolor",
+"xh": 0.3
+}
+],
+"raw": [
+[
+"deer",
+"cougar"
+],
+[
+"elk",
+"cougar"
+],
+[
+"cougar",
+"decomp",
+"d"
+]
+]
+}

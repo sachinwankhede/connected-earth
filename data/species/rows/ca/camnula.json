@@ -8,5 +8,6 @@
  "about": "Camnula is a genus of band-winged grasshopper in the family Acrididae. It contains one species, Camnula pellucida, the clearwinged grasshopper.",
  "sid": "camnula",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

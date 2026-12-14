@@ -1,0 +1,35 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Tall reed that forms dense stands in brackish and freshwater marsh. Muskrats and ducks use it for food and cover.",
+"id": "phrag",
+"sp": "phragmites",
+"xh": 0.45
+}
+],
+"raw": [
+[
+"sun",
+"phrag",
+"r"
+],
+[
+"phrag",
+"muskrat"
+],
+[
+"phrag",
+"mallard"
+],
+[
+"phrag",
+"decomp",
+"d"
+],
+[
+"phrag",
+"snowgoose"
+]
+]
+}

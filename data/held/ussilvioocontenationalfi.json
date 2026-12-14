@@ -1,0 +1,64 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "twinflower",
+"sp": "linnaea",
+"xh": 0.428
+}
+],
+"raw": [
+[
+"twinflower",
+"blackcappedchi"
+],
+[
+"twinflower",
+"whitethroateds"
+],
+[
+"twinflower",
+"halfblackbumbl"
+],
+[
+"twinflower",
+"tricoloredbumb"
+],
+[
+"twinflower",
+"moose"
+],
+[
+"twinflower",
+"whitetaileddee"
+],
+[
+"twinflower",
+"yellowrumpedwa"
+],
+[
+"twinflower",
+"raccoon"
+],
+[
+"sun",
+"twinflower",
+"r"
+],
+[
+"rain",
+"twinflower",
+"r"
+],
+[
+"soil",
+"twinflower",
+"r"
+],
+[
+"twinflower",
+"decomp",
+"d"
+]
+]
+}

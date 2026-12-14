@@ -1,0 +1,105 @@
+{
+"ev": {
+"hog>bobcat": [
+"cd",
+"Lynx rufus",
+"Sus scrofa"
+]
+},
+"nodes": [
+{
+"desc": "Oaks in the floodplain forest drop acorns, a food for squirrels and feral pigs.",
+"id": "oak",
+"sp": "quercus",
+"xh": 0.3
+},
+{
+"desc": "An invasive rodent that clips and uproots young cypress seedlings and damages coastal marshes.",
+"id": "nutria",
+"sp": "myocastor-coypus",
+"xh": 0.28
+},
+{
+"desc": "An omnivore of brackish and tidal waters in the lower delta. Brackish alligator gar feed heavily on it.",
+"id": "crab",
+"sp": "callinectes-sapidus",
+"tl": 2,
+"xh": 0.64
+},
+{
+"desc": "A large, slow grasshopper that eats broadleaf plants such as beggarticks.",
+"id": "hopper",
+"sp": "romalea",
+"xh": 0.84
+},
+{
+"desc": "An invasive omnivore that eats plants and animals such as small mammals, birds, turtles, snakes and amphibians. A major threat to the delta.",
+"id": "hog",
+"sp": "sus-scrofa",
+"tl": 3,
+"xh": 0.2
+},
+{
+"id": "gar",
+"sp": "atractosteus-spatula",
+"xh": 0.64
+}
+],
+"raw": [
+[
+"sun",
+"oak",
+"r"
+],
+[
+"oak",
+"squirrel"
+],
+[
+"oak",
+"hog"
+],
+[
+"bidens",
+"hopper"
+],
+[
+"shad",
+"gar"
+],
+[
+"crab",
+"gar"
+],
+[
+"crab",
+"gator"
+],
+[
+"nutria",
+"gator"
+],
+[
+"hog",
+"gator"
+],
+[
+"oak",
+"decomp",
+"d"
+],
+[
+"gar",
+"decomp",
+"d"
+],
+[
+"hopper",
+"gator"
+],
+[
+"hog",
+"bobcat"
+]
+]
+}

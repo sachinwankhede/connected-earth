@@ -1,0 +1,44 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "rheumatismroot",
+"sp": "jeffersonia",
+"xh": 0.142
+}
+],
+"raw": [
+[
+"rheumatismroot",
+"whitetaileddee"
+],
+[
+"rheumatismroot",
+"easterngraysqu"
+],
+[
+"rheumatismroot",
+"americanrobin"
+],
+[
+"sun",
+"rheumatismroot",
+"r"
+],
+[
+"rain",
+"rheumatismroot",
+"r"
+],
+[
+"soil",
+"rheumatismroot",
+"r"
+],
+[
+"rheumatismroot",
+"decomp",
+"d"
+]
+]
+}

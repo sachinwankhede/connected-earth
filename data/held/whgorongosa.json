@@ -1,0 +1,67 @@
+{
+"ev": {},
+"nodes": [
+{
+"badge": "Foundation species",
+"desc": "Grasses of the valley floor and the Lake Urema floodplain, the main food of the park's grazers.",
+"id": "grass",
+"sp": "poaceae",
+"xh": 0.1
+},
+{
+"id": "palm",
+"sp": "hyphaene",
+"xh": 0.9
+}
+],
+"raw": [
+[
+"sun",
+"grass",
+"r"
+],
+[
+"sun",
+"palm",
+"r"
+],
+[
+"grass",
+"waterbuck"
+],
+[
+"grass",
+"impala"
+],
+[
+"grass",
+"wildebeest"
+],
+[
+"grass",
+"buffalo"
+],
+[
+"grass",
+"elephant"
+],
+[
+"grass",
+"baboon"
+],
+[
+"palm",
+"elephant"
+],
+[
+"grass",
+"decomp",
+"d"
+],
+[
+"palm",
+"decomp",
+"d"
+]
+]
+}

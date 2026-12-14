@@ -1,0 +1,40 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "hydrilla",
+"sp": "hydrilla",
+"xh": 0.142
+}
+],
+"raw": [
+[
+"hydrilla",
+"canadagoose"
+],
+[
+"hydrilla",
+"americanrobin"
+],
+[
+"sun",
+"hydrilla",
+"r"
+],
+[
+"rain",
+"hydrilla",
+"r"
+],
+[
+"soil",
+"hydrilla",
+"r"
+],
+[
+"hydrilla",
+"decomp",
+"d"
+]
+]
+}

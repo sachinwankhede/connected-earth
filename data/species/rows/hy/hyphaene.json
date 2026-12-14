@@ -8,5 +8,6 @@
  "about": "Hyphaene is a genus of palms native to Africa, Madagascar, the Middle East, and the Indian subcontinent. The genus includes the Doum palm (H. thebaica).",
  "sid": "hyphaene",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

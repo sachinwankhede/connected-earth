@@ -1,0 +1,40 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "drummondswillo",
+"sp": "salix-drummondiana",
+"xh": 0.715
+}
+],
+"raw": [
+[
+"drummondswillo",
+"chestnutbacked"
+],
+[
+"drummondswillo",
+"commonraven"
+],
+[
+"sun",
+"drummondswillo",
+"r"
+],
+[
+"rain",
+"drummondswillo",
+"r"
+],
+[
+"soil",
+"drummondswillo",
+"r"
+],
+[
+"drummondswillo",
+"decomp",
+"d"
+]
+]
+}

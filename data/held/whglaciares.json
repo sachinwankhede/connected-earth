@@ -1,0 +1,32 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Tough bunchgrasses of the dry steppe east of the mountains, the main grazing for guanacos and hares.",
+"id": "coiron",
+"sp": "festuca",
+"xh": 0.5
+}
+],
+"raw": [
+[
+"rain",
+"coiron",
+"r"
+],
+[
+"coiron",
+"hare"
+],
+[
+"coiron",
+"decomp",
+"d"
+],
+[
+"sun",
+"coiron",
+"r"
+]
+]
+}

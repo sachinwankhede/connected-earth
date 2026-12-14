@@ -1,0 +1,17 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Tiny crustaceans that graze phytoplankton and feed small fish. General ecology.",
+"id": "daphnia",
+"sp": "daphnia",
+"xh": 0.7
+}
+],
+"raw": [
+[
+"daphnia",
+"perch"
+]
+]
+}

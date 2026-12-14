@@ -1,0 +1,36 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "wheatgrass",
+"sp": "pascopyrum",
+"xh": 0.1
+}
+],
+"raw": [
+[
+"sun",
+"wheatgrass",
+"r"
+],
+[
+"rain",
+"wheatgrass",
+"r"
+],
+[
+"fire",
+"wheatgrass",
+"r"
+],
+[
+"wheatgrass",
+"bison"
+],
+[
+"wheatgrass",
+"decomp",
+"d"
+]
+]
+}

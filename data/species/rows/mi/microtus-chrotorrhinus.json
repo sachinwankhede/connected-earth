@@ -8,5 +8,6 @@
  "about": "The rock vole, also known as the yellow-nosed vole, is a medium-sized species of vole found in eastern North America.",
  "sid": "microtus-chrotorrhinus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

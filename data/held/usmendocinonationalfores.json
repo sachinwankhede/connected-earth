@@ -1,0 +1,44 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "wallflowerphoe",
+"sp": "phoenicaulis",
+"xh": 0.715
+}
+],
+"raw": [
+[
+"wallflowerphoe",
+"darkeyedjunco"
+],
+[
+"wallflowerphoe",
+"americanwinter"
+],
+[
+"wallflowerphoe",
+"vosnesenskybum"
+],
+[
+"sun",
+"wallflowerphoe",
+"r"
+],
+[
+"rain",
+"wallflowerphoe",
+"r"
+],
+[
+"soil",
+"wallflowerphoe",
+"r"
+],
+[
+"wallflowerphoe",
+"decomp",
+"d"
+]
+]
+}

@@ -1,0 +1,48 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "mountainpepper",
+"sp": "lepidium-montanum",
+"xh": 0.285
+}
+],
+"raw": [
+[
+"mountainpepper",
+"housefinch"
+],
+[
+"mountainpepper",
+"westernharvest"
+],
+[
+"mountainpepper",
+"commonraven"
+],
+[
+"mountainpepper",
+"americanrobin"
+],
+[
+"sun",
+"mountainpepper",
+"r"
+],
+[
+"rain",
+"mountainpepper",
+"r"
+],
+[
+"soil",
+"mountainpepper",
+"r"
+],
+[
+"mountainpepper",
+"decomp",
+"d"
+]
+]
+}

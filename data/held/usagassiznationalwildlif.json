@@ -1,0 +1,41 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Wild Mockcucumber (Echinocystis lobata): a plant that turns sunlight into food. Recorded 4 times near the park in GBIF.",
+"id": "wildmockcucumb",
+"sp": "echinocystis",
+"xh": 0.715
+}
+],
+"raw": [
+[
+"wildmockcucumb",
+"monarchbutterf"
+],
+[
+"wildmockcucumb",
+"redfox"
+],
+[
+"sun",
+"wildmockcucumb",
+"r"
+],
+[
+"rain",
+"wildmockcucumb",
+"r"
+],
+[
+"soil",
+"wildmockcucumb",
+"r"
+],
+[
+"wildmockcucumb",
+"decomp",
+"d"
+]
+]
+}

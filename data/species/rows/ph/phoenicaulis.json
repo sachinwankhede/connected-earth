@@ -8,5 +8,6 @@
  "about": "Phoenicaulis is a monotypic genus of flowering plants in the family Brassicaceae found in western North America.",
  "sid": "phoenicaulis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

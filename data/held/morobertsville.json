@@ -1,0 +1,32 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "bluntlobedwood",
+"sp": "physematium-obtusum",
+"xh": 0.858
+}
+],
+"raw": [
+[
+"sun",
+"bluntlobedwood",
+"r"
+],
+[
+"rain",
+"bluntlobedwood",
+"r"
+],
+[
+"soil",
+"bluntlobedwood",
+"r"
+],
+[
+"bluntlobedwood",
+"decomp",
+"d"
+]
+]
+}

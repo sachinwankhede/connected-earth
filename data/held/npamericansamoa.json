@@ -1,0 +1,68 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "coral",
+"sp": "acropora",
+"xh": 0.82
+},
+{
+"id": "ghostcrab",
+"sp": "ocypode",
+"xh": 0.3
+},
+{
+"id": "cots",
+"sp": "acanthaster-planci",
+"xh": 0.55
+},
+{
+"id": "blacktip",
+"sp": "carcharhinus-melanopterus",
+"xh": 0.78
+},
+{
+"badge": "Keystone predator",
+"id": "tiger",
+"sp": "galeocerdo-cuvier",
+"xh": 0.6
+}
+],
+"raw": [
+[
+"coolwater",
+"coral",
+"r"
+],
+[
+"coral",
+"cots"
+],
+[
+"turtle",
+"ghostcrab"
+],
+[
+"turtle",
+"tiger"
+],
+[
+"blacktip",
+"tiger"
+],
+[
+"cat",
+"tiger"
+],
+[
+"coral",
+"decomp",
+"d"
+],
+[
+"tiger",
+"decomp",
+"d"
+]
+]
+}
