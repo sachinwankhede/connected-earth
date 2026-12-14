@@ -122,6 +122,15 @@
         "CC0"
       ]
     },
+    "RESOLVE": {
+      "used_for": "Outlines of large natural regions (Ecoregions 2017)",
+      "hosts": [
+        "storage.googleapis.com"
+      ],
+      "allowed_licences": [
+        "CC BY"
+      ]
+    },
     "Zenodo": {
       "used_for": "Diet data for meat-eaters",
       "hosts": [
@@ -150,6 +159,7 @@
     "openverse.org",
     "query.wikidata.org",
     "services.arcgis.com",
+    "storage.googleapis.com",
     "thumb.wikimedia.org",
     "upload.wikimedia.org",
     "www.gbif.org",
