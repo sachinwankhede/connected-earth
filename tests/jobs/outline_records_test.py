@@ -58,4 +58,10 @@ class RecordTests(unittest.TestCase):
         outline(self.root, 'a1'); self.assertEqual(orc.OutlineRecords(self.root).check(), [])
 
 
+class Schema(unittest.TestCase):
+    def test_every_source_with_a_licence_is_allowed_by_the_outline_schema(self):   # a RESOLVE outline failed validation in the job (14 Dec)
+        path = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'build', 'schemas', 'outline.schema.json')
+        allowed = json.load(open(path))['properties']['s']['enum']
+        self.assertEqual(sorted(set(orc.SOURCES) - {'padus'}), sorted(allowed))
+
 if __name__ == '__main__': unittest.main()
