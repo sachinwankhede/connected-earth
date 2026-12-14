@@ -1,0 +1,70 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "giraffe",
+"sp": "giraffa",
+"xh": 0.54
+},
+{
+"desc": "Takes gazelle fawns and rodents and cleans up scraps at kills.",
+"id": "jackal",
+"sp": "lupulella-mesomelas",
+"xh": 0.42
+}
+],
+"raw": [
+[
+"acacia",
+"giraffe"
+],
+[
+"gazelle",
+"jackal"
+],
+[
+"giraffe",
+"lion"
+],
+[
+"jackal",
+"leopard"
+],
+[
+"giraffe",
+"cheetah"
+],
+[
+"giraffe",
+"wilddog"
+],
+[
+"wildebeest",
+"jackal"
+],
+[
+"zebra",
+"jackal"
+],
+[
+"buffalo",
+"jackal"
+],
+[
+"elephant",
+"jackal"
+],
+[
+"jackal",
+"lion"
+],
+[
+"giraffe",
+"leopard"
+],
+[
+"giraffe",
+"hyena"
+]
+]
+}

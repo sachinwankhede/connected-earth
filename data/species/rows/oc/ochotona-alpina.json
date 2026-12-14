@@ -8,5 +8,6 @@
  "about": "The alpine pika is a species of small mammal in the pika family, Ochotonidae.",
  "sid": "ochotona-alpina",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

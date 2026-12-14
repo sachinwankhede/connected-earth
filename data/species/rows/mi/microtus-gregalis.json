@@ -8,5 +8,6 @@
  "about": "The narrow-headed vole is a species of rodent in the family Cricetidae.",
  "sid": "microtus-gregalis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

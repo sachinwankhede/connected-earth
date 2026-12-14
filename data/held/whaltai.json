@@ -1,0 +1,121 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Grasses and sedges of the steppe and alpine meadows, the main food of the wild sheep, goats and small grazers.",
+"id": "grass",
+"sp": "festuca",
+"xh": 0.64
+},
+{
+"id": "argali",
+"sp": "ovis-ammon",
+"xh": 0.22
+},
+{
+"id": "pika",
+"sp": "ochotona-alpina",
+"xh": 0.64
+},
+{
+"id": "vole",
+"sp": "microtus-gregalis",
+"xh": 0.78
+},
+{
+"desc": "The high-mountain cat of the Altai, living on rocky broken ground. Its main prey here includes Siberian ibex and argali, plus marmots and pikas.",
+"id": "snowleopard",
+"no": [
+"badge"
+],
+"sp": "panthera-uncia",
+"xh": 0.3
+}
+],
+"raw": [
+[
+"sun",
+"grass",
+"r"
+],
+[
+"melt",
+"grass",
+"r"
+],
+[
+"grass",
+"ibex"
+],
+[
+"grass",
+"argali"
+],
+[
+"grass",
+"vole"
+],
+[
+"vole",
+"fox"
+],
+[
+"vole",
+"stoat"
+],
+[
+"vole",
+"steppeeagle"
+],
+[
+"vole",
+"bear"
+],
+[
+"argali",
+"vulture",
+"s"
+],
+[
+"ibex",
+"snowleopard"
+],
+[
+"argali",
+"snowleopard"
+],
+[
+"marmot",
+"snowleopard"
+],
+[
+"pika",
+"snowleopard"
+],
+[
+"argali",
+"wolf"
+],
+[
+"argali",
+"fox"
+],
+[
+"argali",
+"bear"
+],
+[
+"fox",
+"snowleopard"
+],
+[
+"vole",
+"wolf"
+],
+[
+"vole",
+"decomp",
+"d"
+]
+]
+}
