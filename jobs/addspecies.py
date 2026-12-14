@@ -83,6 +83,13 @@ class Sources:
         qid = next((((p.get('pageprops') or {}).get('wikibase_item')) for p in pages.values() if 'missing' not in p), None)
         return rt.taxa_of([qid], self.wm.get).get(qid, '') if qid else ''
 
+    def name_of(self, row):
+        """(status, proposed name, why): what jobs/rowtitles.py says the row should be called, the same decision as the weekly check."""
+        import rowtitles as rt
+        try: _r, status, name, why = rt.decide([row], self.wm.get)[0]
+        except RuntimeError as ex: raise Stopped('Wikidata: %s' % ex)
+        return status, name or '', why
+
     def conservation(self, latin):
         """(entry, why) from Wikidata, as jobs/conservation.py."""
         import conservation as cv
@@ -145,6 +152,14 @@ def make_gather(src, root, now=None):
         elif kind == 'taxon': steps['trophic'] = {'result': 'found', 'detail': '%s (given)' % cand['tl']}
         row = build_row(cand, sid, text, now) if text and (kind != 'taxon' or cand.get('tl')) else None
 
+        checked = None
+        if row and kind in ('taxon', 'group') and hasattr(src, 'name_of'):   # the name is checked when the row is made, not at the next weekly run (#1061)
+            status, name, why = src.name_of(row)
+            if status == 'change' and name and not cand.get('name') and name.lower() not in {(r.get('name') or '').lower() for r in species.table(root).values()}:
+                row = dict(row, name=name); status = 'same'
+            checked = [status, name, '' if status == 'same' else why]
+            steps['name'] = {'result': 'found', 'detail': row['name']}
+
         def commit():
             """Files first (the row is written by the caller, last)."""
             if not pic: pass   # a pilot row without a picture (owner 12 Dec, #1443)
@@ -158,6 +173,7 @@ def make_gather(src, root, now=None):
             if tax: _merge(os.path.join(sp, 'taxonomy.json'), sid, tax, indent=0)
             if cons: _merge(os.path.join(sp, 'conservation.json'), sid, cons, indent=1)
             _merge(os.path.join(sp, 'about.json'), cand['wiki'], raw, indent=None, sort=False)
+            if checked: _record_name(root, sid, checked)
         return steps, row, commit
     return gather
 
@@ -167,6 +183,15 @@ def _merge(path, key, value, indent, sort=True):
     d[key] = value
     os.makedirs(os.path.dirname(path), exist_ok=True); tmp = path + '.tmp'
     with open(tmp, 'w', encoding='utf-8') as f: json.dump(d, f, ensure_ascii=False, indent=indent, sort_keys=sort); f.flush(); os.fsync(f.fileno())
+    os.replace(tmp, path)
+
+
+def _record_name(root, sid, checked):
+    """The row's entry in the web name check file, so the status page does not list a new row as unchecked. No file yet: the weekly run makes it."""
+    path = os.path.join(root, 'data', 'audit', 'rowtitles.json')
+    if not os.path.exists(path): return
+    d = json.load(open(path, encoding='utf-8')); d['rows'][sid] = checked; tmp = path + '.tmp'
+    with open(tmp, 'w', encoding='utf-8') as f: json.dump(d, f, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
     os.replace(tmp, path)
 
 

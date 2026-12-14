@@ -231,3 +231,29 @@ class Trophic(unittest.TestCase):
             def summary(self, title): return ('A small bird x.', 'A small bird x in a long enough sentence.', '')
         d = tree(); res, _ = A.run([{'wiki': 'Some tit', 'kind': 'taxon', 'latin': 'Parus minor x'}], Bird(), d, dry=False, now=DAY, log=lambda *a: None)
         self.assertEqual((res[0]['status'], res[0]['reason']), ('refused', 'trophic'))
+
+
+class NameAtAdd(unittest.TestCase):   # #1061: a new row's name is checked when it is made, not at the next weekly run
+    def add(self, answer, cand, tree_=None):
+        class Named(Fake):
+            def name_of(self, row): return answer
+        d = tree_ or tree(); os.makedirs(os.path.join(d, 'data', 'audit'), exist_ok=True)
+        path = os.path.join(d, 'data', 'audit', 'rowtitles.json')
+        if not os.path.exists(path): json.dump({'asOf': '2026-12-01', 'rows': {}}, open(path, 'w'))
+        res, _ = A.run([cand], Named(), d, dry=False, now=DAY, log=lambda *a: None)
+        sid = res[0]['id']
+        row = json.load(open(os.path.join(d, 'data', 'species', 'rows', sid[:2], sid + '.json')))
+        return row['name'], json.load(open(path))['rows'][sid]
+
+    def test_a_scientific_title_takes_the_common_name_and_is_recorded(self):
+        got = self.add(('change', 'Coyote', 'Wikidata label of Q1'), dict(TAXON, wiki='Canis latrans var'))
+        self.assertEqual(got, ('Coyote', ['same', 'Coyote', '']))
+
+    def test_a_given_name_is_kept_and_the_proposal_is_recorded(self):
+        got = self.add(('change', 'Coyote', 'Wikidata label of Q1'), dict(TAXON, name='Prairie wolf'))
+        self.assertEqual(got, ('Prairie wolf', ['change', 'Coyote', 'Wikidata label of Q1']))
+
+    def test_a_name_another_row_holds_is_not_taken(self):
+        d = tree(); self.add(('same', 'Coyote', ''), dict(TAXON, name='Coyote'), d)
+        name, rec = self.add(('change', 'Coyote', 'label'), {'wiki': 'Canis latrans minor', 'kind': 'taxon', 'latin': 'Canis latrans minor', 'tl': 4}, d)
+        self.assertEqual((name, rec[0]), ('Canis latrans minor', 'change'))
