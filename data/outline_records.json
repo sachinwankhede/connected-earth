@@ -10129,6 +10129,19 @@
 "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
 "source": "padus"
 },
+"ozarks": {
+"built": "2026-12-14T14:00:10.852131+00:00",
+"checkedAt": "2026-12-14T14:00:10.852131+00:00",
+"inputs": {
+"lat": 37.2,
+"lon": -91.5,
+"name": "Ozark Forest and Streams"
+},
+"licence": "CC BY 4.0",
+"licence link": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://storage.googleapis.com/teow2016/Ecoregions2017.zip",
+"source": "resolve"
+},
 "pabaldeagle": {
 "built": "2026-11-16T09:42:09.819581+00:00",
 "checkedAt": "2026-11-16T09:42:09.819581+00:00",
@@ -10898,6 +10911,19 @@
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
 "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=1243797",
 "source": "osm"
+},
+"sonoran": {
+"built": "2026-12-14T14:00:10.852131+00:00",
+"checkedAt": "2026-12-14T14:00:10.852131+00:00",
+"inputs": {
+"lat": 32.3,
+"lon": -111.9,
+"name": "Sonoran Desert"
+},
+"licence": "CC BY 4.0",
+"licence link": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://storage.googleapis.com/teow2016/Ecoregions2017.zip",
+"source": "resolve"
 },
 "tnbighillpond": {
 "built": "2026-11-16T09:42:09.819707+00:00",
@@ -16691,6 +16717,32 @@
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
 "source": "osm"
 },
+"xiran": {
+"built": "2026-12-14T14:00:10.852131+00:00",
+"checkedAt": "2026-12-14T14:00:10.852131+00:00",
+"inputs": {
+"lat": 36.7,
+"lon": 53.5,
+"name": "Hyrcanian Forests"
+},
+"licence": "CC BY 4.0",
+"licence link": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://storage.googleapis.com/teow2016/Ecoregions2017.zip",
+"source": "resolve"
+},
+"xiraq": {
+"built": "2026-12-14T14:00:10.852131+00:00",
+"checkedAt": "2026-12-14T14:00:10.852131+00:00",
+"inputs": {
+"lat": 31.0,
+"lon": 47.0,
+"name": "Ahwar of Southern Iraq (Mesopotamian Marshes)"
+},
+"licence": "CC BY 4.0",
+"licence link": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://storage.googleapis.com/teow2016/Ecoregions2017.zip",
+"source": "resolve"
+},
 "xitaly": {
 "built": "2026-11-16T09:42:09.820647+00:00",
 "checkedAt": "2026-11-16T09:42:09.820647+00:00",
@@ -17144,6 +17196,19 @@
 "licence": "Public domain (US Geological Survey)",
 "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
 "source": "padus"
+},
+"xusks": {
+"built": "2026-12-14T14:00:10.852131+00:00",
+"checkedAt": "2026-12-14T14:00:10.852131+00:00",
+"inputs": {
+"lat": 39.1,
+"lon": -96.6,
+"name": "Konza Prairie and the Flint Hills"
+},
+"licence": "CC BY 4.0",
+"licence link": "https://creativecommons.org/licenses/by/4.0/",
+"page": "https://storage.googleapis.com/teow2016/Ecoregions2017.zip",
+"source": "resolve"
 },
 "xusma": {
 "built": "2026-12-14T03:47:43.059846+00:00",
