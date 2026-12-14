@@ -11,10 +11,11 @@ class Input(unittest.TestCase):
     def test_a_candidate_needs_a_name_a_state_and_a_point(self):
         for bad in ('{}', '[]', '[{"name": "x", "state": "IL"}]', '[{"name": "x", "lat": 1, "lon": 1}]', '[{"state": "IL", "lat": 1, "lon": 1}]'):
             with self.assertRaises(ValueError): A.parse(bad)
-        self.assertEqual(len(A.parse('[{"name": "x", "state": "IL", "lat": 1, "lon": 1}]')), 1)
+        self.assertEqual(len(A.parse('[{"name": "x", "state": "IL", "lat": 1, "lon": 1, "pinsrc": "Wikipedia: x"}]')), 1)
+        with self.assertRaises(ValueError): A.parse('[{"name": "x", "state": "IL", "lat": 1, "lon": 1}]')   # no source for the point (#1662)
 
     def test_a_candidate_outside_the_us_takes_a_country_instead_of_a_state(self):
-        self.assertEqual(len(A.parse('[{"name": "Indio Maiz Biological Reserve", "country": "Nicaragua", "lat": 11.08, "lon": -84.1}]')), 1)
+        self.assertEqual(len(A.parse('[{"name": "Indio Maiz Biological Reserve", "country": "Nicaragua", "lat": 11.08, "lon": -84.1, "pinsrc": "Wikipedia: Indio Maiz"}]')), 1)
         with self.assertRaises(ValueError): A.parse('[{"name": "x", "lat": 1, "lon": 1}]')
 
     def test_where_of_names_a_state_or_a_country_and_none_when_unknown(self):
@@ -129,7 +130,7 @@ class Story(PT.Base):
 
     def test_a_live_run_is_capped(self):
         import io, contextlib
-        items = json.dumps([{'name': 'P%d' % i, 'state': 'IL', 'lat': 1, 'lon': 1} for i in range(A.MAX_LIVE + 1)]); f = os.path.join(self.d, 'c.json'); open(f, 'w').write(items)
+        items = json.dumps([{'name': 'P%d' % i, 'state': 'IL', 'lat': 1, 'lon': 1, 'pinsrc': 'x'} for i in range(A.MAX_LIVE + 1)]); f = os.path.join(self.d, 'c.json'); open(f, 'w').write(items)
         with contextlib.redirect_stdout(io.StringIO()): self.assertEqual(A.main(['--file', f]), 1)
 
 

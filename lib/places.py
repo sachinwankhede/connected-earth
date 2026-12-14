@@ -315,10 +315,13 @@ class Places:
 
     def update(self, pid, changes, dry=False, area=None):
         if pid not in self.places: return _res('update', 'refused', pid, dry, reason='no such place', errors=['no place %r' % pid])
+        changes = dict(changes); pinsrc = str(changes.pop('pinsrc', '') or '').strip()   # recorded in data/place_inputs/, not in the place file
         bad = [k for k in changes if k not in EDITABLE]
         if bad: return _res('update', 'refused', pid, dry, reason='field', errors=['%s cannot be changed (the id never changes)' % ', '.join(bad)])
         new = dict(self.places[pid]); new.update(changes)
-        if new == self.places[pid]: return _res('update', 'unchanged', pid, dry)
+        moved = (new.get('lat'), new.get('lon')) != (self.places[pid].get('lat'), self.places[pid].get('lon'))
+        if moved and not pinsrc: return _res('update', 'refused', pid, dry, reason='pin', errors=['a moved map point needs its source (pinsrc)'])
+        if new == self.places[pid] and not pinsrc: return _res('update', 'unchanged', pid, dry)
         errs = self.check_place(new)
         art = _norm(new.get('imgwiki'))
         other = sorted(x for x in self.by_article.get(art, []) if x != pid)
@@ -336,6 +339,8 @@ class Places:
             return _res('update', 'refused', pid, dry, reason='outline', errors=['a place needs an outline to enter main'])
         if not dry:
             self._promote_used(new); self._write(pid, new); self._record_area(self.places[pid], area, old_sp)
+            if pinsrc:
+                import place_inputs; pi = place_inputs.PlaceInputs(self.root); pi.set_pin(pid, pinsrc, new.get('lat'), new.get('lon')); pi.commit()
         return _res('update', 'updated', pid, dry)
 
     # --- delete

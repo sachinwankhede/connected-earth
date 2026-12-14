@@ -183,6 +183,14 @@ class Update(Base):
         self.pl.update('p1', {'blurb': 'x'}, dry=True); self.assertNotIn('blurb', json.load(open(self.pl.path('p1'))))
 
 
+    def test_a_moved_point_needs_its_source_and_the_source_is_kept_beside_the_place(self):   # owner 14 Dec, #1662
+        at = self.pl.places['p1']['lat'] + 0.001
+        r = self.pl.update('p1', {'lat': at}); self.assertEqual((r['status'], r['reason']), ('refused', 'pin'))
+        r = self.pl.update('p1', {'lat': at, 'pinsrc': 'Wikipedia: X'}); self.assertEqual(r['status'], 'updated')
+        rec = json.load(open(os.path.join(self.d, 'data', 'place_inputs', 'p1.json')))['pin']; self.assertEqual((rec['src'], rec['lat']), ('Wikipedia: X', at))
+        self.assertNotIn('pinsrc', json.load(open(self.pl.path('p1'))))
+
+
 class Delete(Base):
     def test_a_journey_that_ends_in_the_place_keeps_it(self):
         RT.w(self.d, 'data/journeys/j2.json', {'id': 'j2', 'ends': [{'eco': 'p1', 'node': 'n0'}]})

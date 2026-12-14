@@ -18,7 +18,7 @@ class Candidates(PT.Base):
         parks = [park('Park One Trail', 41.01, -90.0), park('Alpha Bend State Park', 10.0, 10.0), park('Beta Ridge State Park', 20.0, 20.0), park('Gamma Hollow State Park', 30.0, 30.0)]
         out = self.run_c(parks, 2)
         self.assertEqual([c['name'] for c in out], ['Alpha Bend State Park', 'Beta Ridge State Park'])   # Park One Trail is p1's place (same distinctive name within 8 km)
-        self.assertEqual(set(out[0]), {'name', 'state', 'lat', 'lon', 'kind', 'radius'}); self.assertEqual(out[0]['state'], 'IL')
+        self.assertEqual(set(out[0]), {'name', 'state', 'lat', 'lon', 'kind', 'radius', 'pinsrc'}); self.assertEqual(out[0]['state'], 'IL')
 
     def test_nothing_is_written(self):
         before = sorted(os.listdir(os.path.join(self.d, 'data', 'places')))
