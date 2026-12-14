@@ -597,6 +597,56 @@
 "u": "inaturalist/19024069",
 "wiki": "Acraea"
 },
+"acraea-ansorgei": {
+"a": "Grose Smith Kirby",
+"f": "701d8cc1377b.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:GroseSmithKirby1901RhopExotPlate6.jpg",
+"page": "Acraea_ansorgei",
+"u": "6/60/GroseSmithKirby1901RhopExotPlate6.jpg/330px-GroseSmithKirby1901RhopExotPlate6.jpg",
+"wiki": "Acraea ansorgei"
+},
+"acraea-cinerea": {
+"a": "Harry Eltringham",
+"f": "f64d42ebf647.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Eltringham1912TransEntSocLondPlate4%2C_Acraea_cinerea_alberta.jpg",
+"page": "Acraea_cinerea",
+"u": "2/24/Eltringham1912TransEntSocLondPlate4%2C_Acraea_cinerea_alberta.jpg/330px-Eltringham1912TransEntSocLondPlate4%2C_Acraea_cinerea_alberta.jpg",
+"wiki": "Acraea cinerea"
+},
+"acraea-disjuncta": {
+"a": "Grose Smith Kirby",
+"f": "701d8cc1377b.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:GroseSmithKirby1901RhopExotPlate6.jpg",
+"page": "Acraea_disjuncta",
+"u": "6/60/GroseSmithKirby1901RhopExotPlate6.jpg/330px-GroseSmithKirby1901RhopExotPlate6.jpg",
+"wiki": "Acraea disjuncta"
+},
+"acraea-rangatana": {
+"a": "Joicey 1921",
+"f": "8c587fcf35c4.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:BulletinHillMuseum1921Plate9%2C_Amauria_%26_Acraea_specimens.jpg",
+"page": "Acraea_rangatana",
+"u": "6/61/BulletinHillMuseum1921Plate9%2C_Amauria_%26_Acraea_specimens.jpg/330px-BulletinHillMuseum1921Plate9%2C_Amauria_%26_Acraea_specimens.jpg",
+"wiki": "Acraea rangatana"
+},
+"acraea-uvui": {
+"a": "Tom Tarrant",
+"f": "3a03d5a52110.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Echuya2.jpg",
+"page": "Acraea_uvui",
+"u": "e/ea/Echuya2.jpg/330px-Echuya2.jpg",
+"wiki": "Acraea uvui"
+},
 "acrantophis-madagascariensis": {
 "a": "Charles J. Sharp",
 "f": "439623e5808a.webp",
@@ -872,6 +922,36 @@
 "page": "Aegilops",
 "u": "4/4e/Aegilops_geniculata_Enfoque_2010-5-08_DehesaBoyaldePuertollano.jpg/330px-Aegilops_geniculata_Enfoque_2010-5-08_DehesaBoyaldePuertollano.jpg",
 "wiki": "Aegilops"
+},
+"aegilops-cylindrica": {
+"a": "Jan Kops",
+"f": "84cd163694fb.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Aegilops_cylindrica_%E2%80%94_Flora_Batava_%E2%80%94_Volume_v20.jpg",
+"page": "Aegilops_cylindrica",
+"u": "a/a5/Aegilops_cylindrica_%E2%80%94_Flora_Batava_%E2%80%94_Volume_v20.jpg/330px-Aegilops_cylindrica_%E2%80%94_Flora_Batava_%E2%80%94_Volume_v20.jpg",
+"wiki": "Aegilops cylindrica"
+},
+"aegilops-tauschii": {
+"a": "Marknesbitt",
+"f": "c446358f06f7.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Aegilops_tauschii_ARS-1.jpg",
+"page": "Aegilops_tauschii",
+"u": "https://upload.wikimedia.org/wikipedia/commons/5/53/Aegilops_tauschii_ARS-1.jpg",
+"wiki": "Aegilops tauschii"
+},
+"aegilops-triuncialis": {
+"a": "Javier martin",
+"f": "bb33594ebf23.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Aegilops_triuncialis_Enfoque_2010-5-26_DehesaBoyaldePuertollano.jpg",
+"page": "Aegilops_triuncialis",
+"u": "3/35/Aegilops_triuncialis_Enfoque_2010-5-26_DehesaBoyaldePuertollano.jpg/330px-Aegilops_triuncialis_Enfoque_2010-5-26_DehesaBoyaldePuertollano.jpg",
+"wiki": "Aegilops triuncialis"
 },
 "aegypius-monachus": {
 "a": "Juan Lacruz",
@@ -4240,6 +4320,16 @@
 "u": "b/b3/Asclepias-asperula.jpg/330px-Asclepias-asperula.jpg",
 "wiki": "Asclepias asperula"
 },
+"asclepias-curassavica": {
+"a": "Jeevan Jose, Kerala, India",
+"f": "1c3b5d71aa12.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Asclepias_curassavica-Thekkady-2016-12-03-001.jpg",
+"page": "Asclepias_curassavica",
+"u": "9/99/Asclepias_curassavica-Thekkady-2016-12-03-001.jpg/330px-Asclepias_curassavica-Thekkady-2016-12-03-001.jpg",
+"wiki": "Asclepias curassavica"
+},
 "asclepias-engelmanniana": {
 "a": "Scott Allen Davis",
 "f": "16f3dc7d0d47.webp",
@@ -4279,6 +4369,16 @@
 "page": "Asclepias_fascicularis",
 "u": "2/21/Asclepias_fascicularis.jpg/330px-Asclepias_fascicularis.jpg",
 "wiki": "Asclepias fascicularis"
+},
+"asclepias-glaucescens": {
+"a": "Bodofzt",
+"f": "a6df307bb505.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Asclepias_glaucescens1.jpg",
+"page": "Asclepias_glaucescens",
+"u": "3/36/Asclepias_glaucescens1.jpg/330px-Asclepias_glaucescens1.jpg",
+"wiki": "Asclepias glaucescens"
 },
 "asclepias-hirtella": {
 "a": "Eric Hunt",
@@ -4320,6 +4420,16 @@
 "u": "e/e4/Asclepias_latifolia_plant.jpg/330px-Asclepias_latifolia_plant.jpg",
 "wiki": "Asclepias latifolia"
 },
+"asclepias-linaria": {
+"a": "Jaxeco",
+"f": "aabe9c99acbf.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Pine-needle_milkweed_flowers.jpg",
+"page": "Asclepias_linaria",
+"u": "b/b7/Pine-needle_milkweed_flowers.jpg/330px-Pine-needle_milkweed_flowers.jpg",
+"wiki": "Asclepias linaria"
+},
 "asclepias-oenotheroides": {
 "a": "Tyler Cannon",
 "f": "7d01e5340779.webp",
@@ -4359,6 +4469,16 @@
 "page": "Asclepias_speciosa",
 "u": "d/d1/Asclepias_speciosa1jakesmome.jpg/330px-Asclepias_speciosa1jakesmome.jpg",
 "wiki": "Asclepias speciosa"
+},
+"asclepias-stenophylla": {
+"a": "Samuel A. Schmid",
+"f": "9e97b7c55dbf.webp",
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Asclepias_stenophylla_141042195.jpg",
+"page": "Asclepias_stenophylla",
+"u": "3/33/Asclepias_stenophylla_141042195.jpg/330px-Asclepias_stenophylla_141042195.jpg",
+"wiki": "Asclepias stenophylla"
 },
 "asclepias-subverticillata": {
 "a": "SALLY KING",
@@ -4553,6 +4673,16 @@
 "page": "Asplenium_montanum",
 "u": "6/65/Asplenium_montanum_specimen.jpg/330px-Asplenium_montanum_specimen.jpg",
 "wiki": "Asplenium montanum"
+},
+"asplenium-nidus": {
+"a": "Obsidian Soul",
+"f": "7bcbfc6c2bd4.webp",
+"l": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"p": "https://commons.wikimedia.org/wiki/File:Asplenium_nidus_%28Bukidnon%2C_Philippines%29_02.jpg",
+"page": "Asplenium_nidus",
+"u": "8/84/Asplenium_nidus_%28Bukidnon%2C_Philippines%29_02.jpg/330px-Asplenium_nidus_%28Bukidnon%2C_Philippines%29_02.jpg",
+"wiki": "Asplenium nidus"
 },
 "asplenium-pinnatifidum": {
 "a": "Choess",
@@ -5058,6 +5188,36 @@
 "page": "Austrostipa",
 "u": "d/d9/Austrostipa_nodosa_dried_seeds.jpg/330px-Austrostipa_nodosa_dried_seeds.jpg",
 "wiki": "Austrostipa"
+},
+"austrostipa-elegantissima": {
+"a": "Harry Rose from South West Rocks, Australia",
+"f": "95fd75810eb6.webp",
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Austrostipa_elegantissima_Balranald_plant12_%288663380203%29.jpg",
+"page": "Austrostipa_elegantissima",
+"u": "7/78/Austrostipa_elegantissima_Balranald_plant12_%288663380203%29.jpg/330px-Austrostipa_elegantissima_Balranald_plant12_%288663380203%29.jpg",
+"wiki": "Austrostipa elegantissima"
+},
+"austrostipa-nodosa": {
+"a": "Harry Rose from South West Rocks, Australia",
+"f": "7132363c71e3.webp",
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Austrostipa_nodosa15_plant5_%288663483719%29.jpg",
+"page": "Austrostipa_nodosa",
+"u": "9/9c/Austrostipa_nodosa15_plant5_%288663483719%29.jpg/330px-Austrostipa_nodosa15_plant5_%288663483719%29.jpg",
+"wiki": "Austrostipa nodosa"
+},
+"austrostipa-scabra": {
+"a": "Harry Rose from South West Rocks, Australia",
+"f": "8ce95abfbf4a.webp",
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Austrostipa_scabra_plant2_%287547236580%29.jpg",
+"page": "Austrostipa_scabra",
+"u": "4/44/Austrostipa_scabra_plant2_%287547236580%29.jpg/330px-Austrostipa_scabra_plant2_%287547236580%29.jpg",
+"wiki": "Austrostipa scabra"
 },
 "automeris-io": {
 "a": "Patrick Coin (Patrick Coin)",
@@ -8249,6 +8409,16 @@
 "u": "5/5a/Carex_arcta_NRCS-1.jpg/330px-Carex_arcta_NRCS-1.jpg",
 "wiki": "Carex arcta"
 },
+"carex-arctogena": {
+"a": "er-birds",
+"f": "9c3ec18f4128.webp",
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Carex_arctogena.jpg",
+"page": "Carex_arctogena",
+"u": "a/a4/Carex_arctogena.jpg/330px-Carex_arctogena.jpg",
+"wiki": "Carex arctogena"
+},
 "carex-atherodes": {
 "a": "Gary Larson",
 "f": "da3610d5463a.webp",
@@ -8319,6 +8489,16 @@
 "u": "0/0f/Carex_brevior_NRCS-1.jpg/330px-Carex_brevior_NRCS-1.jpg",
 "wiki": "Carex brevior"
 },
+"carex-breweri": {
+"a": "Matt Berger",
+"f": "3b09167ff635.webp",
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Carex_breweri.jpg",
+"page": "Carex_breweri",
+"u": "d/dc/Carex_breweri.jpg/330px-Carex_breweri.jpg",
+"wiki": "Carex breweri"
+},
 "carex-bushii": {
 "a": "Mason Brock (Masebrock)",
 "f": "eff7c5c7aac5.webp",
@@ -8359,6 +8539,16 @@
 "u": "3/31/Carex_cephalophora_NRCS-1.jpg/330px-Carex_cephalophora_NRCS-1.jpg",
 "wiki": "Carex cephalophora"
 },
+"carex-cespitosa": {
+"a": "Matti Virtala",
+"f": "1fc212960414.webp",
+"l": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"p": "https://commons.wikimedia.org/wiki/File:Carex_cespitosa_Kiiminki%2C_Finland_16.06.2013_img_2.jpg",
+"page": "Carex_cespitosa",
+"u": "2/2e/Carex_cespitosa_Kiiminki%2C_Finland_16.06.2013_img_2.jpg/330px-Carex_cespitosa_Kiiminki%2C_Finland_16.06.2013_img_2.jpg",
+"wiki": "Carex cespitosa"
+},
 "carex-cherokeensis": {
 "a": "Mason Brock (Masebrock)",
 "f": "8e96dbe1376d.webp",
@@ -8388,6 +8578,16 @@
 "page": "Carex_concinna",
 "u": "b/bd/Carex_concinna.jpg/330px-Carex_concinna.jpg",
 "wiki": "Carex concinna"
+},
+"carex-congdonii": {
+"a": "Matt Lavin",
+"f": "d8b4fc8d8c4e.webp",
+"l": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Carex_congdonii_%E2%80%94_Matt_Lavin_003.jpg",
+"page": "Carex_congdonii",
+"u": "d/d5/Carex_congdonii_%E2%80%94_Matt_Lavin_003.jpg/330px-Carex_congdonii_%E2%80%94_Matt_Lavin_003.jpg",
+"wiki": "Carex congdonii"
 },
 "carex-cristatella": {
 "a": "cassi saari",
@@ -8463,6 +8663,16 @@
 "u": "2/2d/Carex_deweyana.jpg/330px-Carex_deweyana.jpg",
 "wiki": "Carex deweyana"
 },
+"carex-diandra": {
+"a": "Robert H. Mohlenbrock. USDA NRCS, 1992, Western wetland flora: Field office guide to plant species. Provided by USDA NRCS Wetland Science Institute (WSI), Sacramento",
+"f": "1bad45ba88d1.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Carex_diandra.jpg",
+"page": "Carex_diandra",
+"u": "0/00/Carex_diandra.jpg/330px-Carex_diandra.jpg",
+"wiki": "Carex diandra"
+},
 "carex-digitalis": {
 "a": "Alex Abair",
 "f": "e1b86e2452a8.webp",
@@ -8472,6 +8682,26 @@
 "page": "Carex_digitalis",
 "u": "d/db/Carex_digitalis_floridana_259295733.jpg/330px-Carex_digitalis_floridana_259295733.jpg",
 "wiki": "Carex digitalis"
+},
+"carex-dioica": {
+"a": "Kristian Peters -- Fabelfroh 14:42, 27 June 2007 (UTC)",
+"f": "570a3fd7a410.webp",
+"l": "CC BY-SA 3.0",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/",
+"p": "https://commons.wikimedia.org/wiki/File:Carex_dioica_weiblein.jpeg",
+"page": "Carex_dioica",
+"u": "c/c5/Carex_dioica_weiblein.jpeg/330px-Carex_dioica_weiblein.jpeg",
+"wiki": "Carex dioica"
+},
+"carex-divulsa": {
+"a": "Jan Kops",
+"f": "25a1673256ef.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Carex_divulsa_%E2%80%94_Flora_Batava_%E2%80%94_Volume_v18.jpg",
+"page": "Carex_divulsa",
+"u": "6/63/Carex_divulsa_%E2%80%94_Flora_Batava_%E2%80%94_Volume_v18.jpg/330px-Carex_divulsa_%E2%80%94_Flora_Batava_%E2%80%94_Volume_v18.jpg",
+"wiki": "Carex divulsa"
 },
 "carex-douglasii": {
 "a": "Hurd, E.G., N.L. Shaw, J. Mastrogiuseppe, L.C. Smithman, and S. Goodrich.",
@@ -8493,6 +8723,16 @@
 "u": "4/41/Carex_duriuscula_-_Cecelia_Alexander_01.jpg/330px-Carex_duriuscula_-_Cecelia_Alexander_01.jpg",
 "wiki": "Carex duriuscula"
 },
+"carex-ebenea": {
+"a": "Andrey Zharkikh from Salt Lake City, USA",
+"f": "00fc5dd12e68.webp",
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:2016.07.27_11.27.23_IMG_7600_-_Flickr_-_andrey_zharkikh.jpg",
+"page": "Carex_ebenea",
+"u": "5/5e/2016.07.27_11.27.23_IMG_7600_-_Flickr_-_andrey_zharkikh.jpg/330px-2016.07.27_11.27.23_IMG_7600_-_Flickr_-_andrey_zharkikh.jpg",
+"wiki": "Carex ebenea"
+},
 "carex-eburnea": {
 "a": "Reuven Martin",
 "f": "3fdd10cb0ee6.webp",
@@ -8502,6 +8742,26 @@
 "page": "Carex_eburnea",
 "u": "9/97/Carex_eburnea_36155470.jpg/330px-Carex_eburnea_36155470.jpg",
 "wiki": "Carex eburnea"
+},
+"carex-filifolia": {
+"a": "Thayne Tuason",
+"f": "d0e8cb612e41.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Carex_filifolia_4.jpg",
+"page": "Carex_filifolia",
+"u": "9/99/Carex_filifolia_4.jpg/330px-Carex_filifolia_4.jpg",
+"wiki": "Carex filifolia"
+},
+"carex-flava": {
+"a": "Ivar Leidus",
+"f": "128ca0099cdc.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Carex_flava_-_Niitv%C3%A4lja.jpg",
+"page": "Carex_flava",
+"u": "1/12/Carex_flava_-_Niitv%C3%A4lja.jpg/330px-Carex_flava_-_Niitv%C3%A4lja.jpg",
+"wiki": "Carex flava"
 },
 "carex-folliculata": {
 "a": "Britton, N.L., and A. Brown. 1913. An illustrated flora of the northern United States, Canada and the British Possessions. 3 vols. Charles Scribner's Sons, New York. Vol. 1: 431. Courtesy of Kentucky Native Plant Society. Scanned by Omnitek Inc.",
@@ -8583,6 +8843,16 @@
 "u": "6/6e/Carex_grisea_43268764.jpg/330px-Carex_grisea_43268764.jpg",
 "wiki": "Carex grisea"
 },
+"carex-helleri": {
+"a": "Hurd, E.G., N.L. Shaw, J. Mastrogiuseppe, L.C. Smithman, and S. Goodrich.",
+"f": "e63793046925.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Carexhelleri.jpg",
+"page": "Carex_helleri",
+"u": "9/9e/Carexhelleri.jpg/330px-Carexhelleri.jpg",
+"wiki": "Carex helleri"
+},
 "carex-hirsutella": {
 "a": "Summit Metro Parks",
 "f": "0cb301763270.webp",
@@ -8602,6 +8872,16 @@
 "page": "Carex_hystericina",
 "u": "7/7a/Carex_hystericina_NPS-1.jpg/330px-Carex_hystericina_NPS-1.jpg",
 "wiki": "Carex hystericina"
+},
+"carex-illota": {
+"a": "Hurd, E.G., N.L. Shaw, J. Mastrogiuseppe, L.C. Smithman, and S. Goodrich.",
+"f": "db6b82a33be3.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Carexillota.jpg",
+"page": "Carex_illota",
+"u": "f/f2/Carexillota.jpg/330px-Carexillota.jpg",
+"wiki": "Carex illota"
 },
 "carex-interior": {
 "a": "Robert H. Mohlenbrock",
@@ -8632,6 +8912,26 @@
 "page": "Carex_jamesii",
 "u": "0/07/Carex_jamesii.jpg/330px-Carex_jamesii.jpg",
 "wiki": "Carex jamesii"
+},
+"carex-lachenalii": {
+"a": "Matt Lavin from Bozeman, Montana, USA",
+"f": "a913d4b2d7fa.webp",
+"l": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Carex_lachenalii_-_twotipped_sedge_-_Flickr_-_Matt_Lavin_%284%29.jpg",
+"page": "Carex_lachenalii",
+"u": "9/9f/Carex_lachenalii_-_twotipped_sedge_-_Flickr_-_Matt_Lavin_%284%29.jpg/330px-Carex_lachenalii_-_twotipped_sedge_-_Flickr_-_Matt_Lavin_%284%29.jpg",
+"wiki": "Carex lachenalii"
+},
+"carex-lasiocarpa": {
+"a": "Krzysztof Ziarnek",
+"f": "27f653822551.webp",
+"l": "CC BY-SA 3.0",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/",
+"p": "https://commons.wikimedia.org/wiki/File:Carex_lasiocarpa_female_spike_kz.jpg",
+"page": "Carex_lasiocarpa",
+"u": "5/5e/Carex_lasiocarpa_female_spike_kz.jpg/330px-Carex_lasiocarpa_female_spike_kz.jpg",
+"wiki": "Carex lasiocarpa"
 },
 "carex-laxiflora": {
 "a": "Kevin Faccenda",
@@ -8683,6 +8983,16 @@
 "u": "a/a1/Carex_lurida_-_Shallow_sedge.jpg/330px-Carex_lurida_-_Shallow_sedge.jpg",
 "wiki": "Carex lurida"
 },
+"carex-lyngbyei": {
+"a": "Gordon Leppig & Andrea J. Pickart",
+"f": "a7a8c93e954d.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Carexlyngbyei.jpg",
+"page": "Carex_lyngbyei",
+"u": "0/05/Carexlyngbyei.jpg/330px-Carexlyngbyei.jpg",
+"wiki": "Carex lyngbyei"
+},
 "carex-macrocephala": {
 "a": "USFWS - Pacific Region",
 "f": "f96daeea8e5e.webp",
@@ -8713,6 +9023,26 @@
 "u": "b/b1/Carex_merritt-fernaldii.jpg/330px-Carex_merritt-fernaldii.jpg",
 "wiki": "Carex merritt-fernaldii"
 },
+"carex-mertensii": {
+"a": "Hurd, E.G., N.L. Shaw, J. Mastrogiuseppe, L.C. Smithman, and S. Goodrich.",
+"f": "8e3cea6633ac.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Carexmertensii.jpg",
+"page": "Carex_mertensii",
+"u": "9/9d/Carexmertensii.jpg/330px-Carexmertensii.jpg",
+"wiki": "Carex mertensii"
+},
+"carex-micropoda": {
+"a": "Matt Berger",
+"f": "b3f7aa5beea9.webp",
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Carex_micropoda_-_Matt_Berger_-_232619825.jpeg",
+"page": "Carex_micropoda",
+"u": "9/92/Carex_micropoda_-_Matt_Berger_-_232619825.jpeg/330px-Carex_micropoda_-_Matt_Berger_-_232619825.jpeg",
+"wiki": "Carex micropoda"
+},
 "carex-microptera": {
 "a": "Hurd, E.G., N.L. Shaw, J. Mastrogiuseppe, L.C. Smithman, and S. Goodrich.",
 "f": "8dd4c18e72f5.webp",
@@ -8732,6 +9062,16 @@
 "page": "Carex_molesta",
 "u": "4/4f/Carexmolesta.jpg/330px-Carexmolesta.jpg",
 "wiki": "Carex molesta"
+},
+"carex-nigra": {
+"a": "Thommybe",
+"f": "cbc1da815571.webp",
+"l": "CC BY-SA 3.0",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/",
+"p": "https://commons.wikimedia.org/wiki/File:Carex_nigra.JPG",
+"page": "Carex_nigra",
+"u": "d/d5/Carex_nigra.JPG/330px-Carex_nigra.JPG",
+"wiki": "Carex nigra"
 },
 "carex-novae-angliae": {
 "a": "Britton, N.L., and A. Brown. 1913. An illustrated flora of the northern United States, Canada and the British Possessions. 3 vols. Charles Scribner's Sons, New York. Vol. 1: 392. Courtesy of Kentucky Native Plant Society. Scanned by Omnitek Inc.",
@@ -8783,6 +9123,16 @@
 "u": "e/ea/Carex_pachystachya.jpg/330px-Carex_pachystachya.jpg",
 "wiki": "Carex pachystachya"
 },
+"carex-panicea": {
+"a": "Kristian Peters -- Fabelfroh 15:28, 18 July 2006 (UTC)",
+"f": "4faad6e3462f.webp",
+"l": "CC BY-SA 3.0",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/",
+"p": "https://commons.wikimedia.org/wiki/File:Carex_panicea_fruchtstand.jpeg",
+"page": "Carex_panicea",
+"u": "0/02/Carex_panicea_fruchtstand.jpeg/330px-Carex_panicea_fruchtstand.jpeg",
+"wiki": "Carex panicea"
+},
 "carex-pellita": {
 "a": "Robert H. Mohlenbrock",
 "f": "0ddf804ec604.webp",
@@ -8802,6 +9152,16 @@
 "page": "Carex_pensylvanica",
 "u": "1/19/CarexPensylvanica.jpg/330px-CarexPensylvanica.jpg",
 "wiki": "Carex pensylvanica"
+},
+"carex-phaeocephala": {
+"a": "Hurd, E.G., N.L. Shaw, J. Mastrogiuseppe, L.C. Smithman, and S. Goodrich.",
+"f": "feb5dfee5d8a.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Carexphaeocephala.jpg",
+"page": "Carex_phaeocephala",
+"u": "c/c2/Carexphaeocephala.jpg/330px-Carexphaeocephala.jpg",
+"wiki": "Carex phaeocephala"
 },
 "carex-plantaginea": {
 "a": "Halpaugh",
@@ -8843,6 +9203,16 @@
 "u": "b/ba/Carex_prasina_NRCS-002.jpg/330px-Carex_prasina_NRCS-002.jpg",
 "wiki": "Carex prasina"
 },
+"carex-rariflora": {
+"a": "Salix01",
+"f": "2b8aeeb60d01.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Carex_rariflora.jpg",
+"page": "Carex_rariflora",
+"u": "4/48/Carex_rariflora.jpg/330px-Carex_rariflora.jpg",
+"wiki": "Carex rariflora"
+},
 "carex-retrorsa": {
 "a": "Matt Lavin",
 "f": "f505979ca2d1.webp",
@@ -8852,6 +9222,26 @@
 "page": "Carex_retrorsa",
 "u": "b/b9/Carex_retrorsa.jpg/330px-Carex_retrorsa.jpg",
 "wiki": "Carex retrorsa"
+},
+"carex-riparia": {
+"a": "Christian Fischer",
+"f": "4d672df27aab.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:CarexRiparia1.jpg",
+"page": "Carex_riparia",
+"u": "d/de/CarexRiparia1.jpg/330px-CarexRiparia1.jpg",
+"wiki": "Carex riparia"
+},
+"carex-rostrata": {
+"a": "Kristian Peters -- Fabelfroh 16:01, 13 July 2006 (UTC)",
+"f": "f466f921bd18.webp",
+"l": "CC BY-SA 3.0",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/",
+"p": "https://commons.wikimedia.org/wiki/File:Carex_rostrata.jpeg",
+"page": "Carex_rostrata",
+"u": "2/20/Carex_rostrata.jpeg/330px-Carex_rostrata.jpeg",
+"wiki": "Carex rostrata"
 },
 "carex-scabrata": {
 "a": "El Grafo",
@@ -8882,6 +9272,16 @@
 "page": "Carex_silicea",
 "u": "a/a0/Carex_silicea_drawing_1.png/330px-Carex_silicea_drawing_1.png",
 "wiki": "Carex silicea"
+},
+"carex-spectabilis": {
+"a": "Walter Siegmund",
+"f": "b66fa592b569.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Carex_spectabilis_6241.JPG",
+"page": "Carex_spectabilis",
+"u": "1/12/Carex_spectabilis_6241.JPG/330px-Carex_spectabilis_6241.JPG",
+"wiki": "Carex spectabilis"
 },
 "carex-sprengelii": {
 "a": "Matt Lavin from Bozeman, Montana, USA",
@@ -8933,6 +9333,16 @@
 "u": "7/7c/Carex_utriculata.jpg/330px-Carex_utriculata.jpg",
 "wiki": "Carex utriculata"
 },
+"carex-vesicaria": {
+"a": "Jean-Claude CALAIS",
+"f": "a52171556c10.webp",
+"l": "CC BY-SA 2.0 fr",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+"p": "https://commons.wikimedia.org/wiki/File:Carex_vesicaria_inflorescense_%2821%29.jpg",
+"page": "Carex_vesicaria",
+"u": "c/c0/Carex_vesicaria_inflorescense_%2821%29.jpg/330px-Carex_vesicaria_inflorescense_%2821%29.jpg",
+"wiki": "Carex vesicaria"
+},
 "carex-virescens": {
 "a": "Britton, N.L., and A. Brown. 1913. An illustrated flora of the northern United States, Canada and the British Possessions. 3 vols. Charles Scribner's Sons, New York. Vol. 1: 413. Courtesy of Kentucky Native Plant Society. Scanned by Omnitek Inc.",
 "f": "f1be97747bbe.webp",
@@ -8942,6 +9352,16 @@
 "page": "Carex_virescens",
 "u": "b/bc/Carex_virescens_BB-1913.png/330px-Carex_virescens_BB-1913.png",
 "wiki": "Carex virescens"
+},
+"carex-vulpina": {
+"a": "Daderot",
+"f": "d9ee273534f1.webp",
+"l": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"p": "https://commons.wikimedia.org/wiki/File:Carex_vulpina_-_Botanischer_Garten_Braunschweig_-_Braunschweig%2C_Germany_-_DSC04388.JPG",
+"page": "Carex_vulpina",
+"u": "d/d5/Carex_vulpina_-_Botanischer_Garten_Braunschweig_-_Braunschweig%2C_Germany_-_DSC04388.JPG/330px-Carex_vulpina_-_Botanischer_Garten_Braunschweig_-_Braunschweig%2C_Germany_-_DSC04388.JPG",
+"wiki": "Carex vulpina"
 },
 "carex-vulpinoidea": {
 "a": "Robert H. Mohlenbrock",
@@ -9329,6 +9749,16 @@
 "u": "openverse/72e60233-2283-4320-a007-7dcbe19b8410",
 "wiki": "Ceanothus"
 },
+"ceanothus-cordulatus": {
+"a": "Eric in SF",
+"f": "8a007d4a51f9.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Ceanothus_cordulatus.jpg",
+"page": "Ceanothus_cordulatus",
+"u": "a/a1/Ceanothus_cordulatus.jpg/330px-Ceanothus_cordulatus.jpg",
+"wiki": "Ceanothus cordulatus"
+},
 "ceanothus-herbaceus": {
 "a": "Clarence A. Rechenthin",
 "f": "692f11428359.webp",
@@ -9379,6 +9809,16 @@
 "u": "3/3e/Ceanothus_papillosus_1.jpg/330px-Ceanothus_papillosus_1.jpg",
 "wiki": "Ceanothus papillosus"
 },
+"ceanothus-prostratus": {
+"a": "Adam Schneider",
+"f": "a86bf8e78cf9.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Mahala_mat.jpg",
+"page": "Ceanothus_prostratus",
+"u": "a/a0/Mahala_mat.jpg/330px-Mahala_mat.jpg",
+"wiki": "Ceanothus prostratus"
+},
 "ceanothus-spinosus": {
 "a": "Anthony J. Valois",
 "f": "455b34901d13.webp",
@@ -9419,6 +9859,16 @@
 "u": "f/f0/Cecropia_glazioui.jpg/330px-Cecropia_glazioui.jpg",
 "wiki": "Cecropia"
 },
+"cecropia-longipes": {
+"a": "Katja Schulz from Washington, D. C., USA",
+"f": "1512223c5647.webp",
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Cecropia_Herbivory_-_Flickr_-_treegrow.jpg",
+"page": "Cecropia_longipes",
+"u": "d/d6/Cecropia_Herbivory_-_Flickr_-_treegrow.jpg/330px-Cecropia_Herbivory_-_Flickr_-_treegrow.jpg",
+"wiki": "Cecropia longipes"
+},
 "cecropia-obtusifolia": {
 "a": "Forest & Kim Starr",
 "f": "6c8e9ef1626a.webp",
@@ -9438,6 +9888,16 @@
 "page": "Cecropia_pachystachya",
 "u": "0/08/Cecropia_pachystachya.jpg/330px-Cecropia_pachystachya.jpg",
 "wiki": "Cecropia pachystachya"
+},
+"cecropia-peltata": {
+"a": "Vojtěch Zavadil",
+"f": "fce4882f8b59.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:19820-Cecropia_peltata-Tabaro.jpg",
+"page": "Cecropia_peltata",
+"u": "2/2d/19820-Cecropia_peltata-Tabaro.jpg/330px-19820-Cecropia_peltata-Tabaro.jpg",
+"wiki": "Cecropia peltata"
 },
 "cecropia-schreberiana": {
 "a": "Cjziems",
@@ -10269,6 +10729,27 @@
 "u": "f/f8/CharaGlobularis.jpg/330px-CharaGlobularis.jpg",
 "wiki": "Chara (alga)"
 },
+"chara-globularis": {
+"a": "Christian Fischer",
+"f": "56b4339ad659.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:CharaGlobularis.jpg",
+"page": "Chara_globularis",
+"src": "wikidata-p18",
+"u": "f/f8/CharaGlobularis.jpg/330px-CharaGlobularis.jpg",
+"wiki": "Chara globularis"
+},
+"chara-vulgaris": {
+"a": "Chris F. Carter",
+"f": "ac9d607609d2.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Chara_vulgaris_2007.jpg",
+"page": "Chara_vulgaris",
+"u": "6/61/Chara_vulgaris_2007.jpg/330px-Chara_vulgaris_2007.jpg",
+"wiki": "Chara vulgaris"
+},
 "characiformes": {
 "a": "Ribeiro, Douglas de Castro; Chagas, Jumma Miranda Araújo; Thereza, Mariana Ribeiro; Langeani, Francisco",
 "f": "d43a0315e376.webp",
@@ -10509,6 +10990,16 @@
 "page": "Chionochloa",
 "u": "b/bc/Chionochloa-flavicans.jpg/330px-Chionochloa-flavicans.jpg",
 "wiki": "Chionochloa"
+},
+"chionochloa-rigida": {
+"a": "John Barkla",
+"f": "d8be58e3fc45.webp",
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Chionochloa_rigida_in_Flagstaff.jpg",
+"page": "Chionochloa_rigida",
+"u": "7/72/Chionochloa_rigida_in_Flagstaff.jpg/330px-Chionochloa_rigida_in_Flagstaff.jpg",
+"wiki": "Chionochloa rigida"
 },
 "chionochloa-rubra": {
 "a": "JonKloske",
@@ -10844,6 +11335,26 @@
 "page": "Chylismia",
 "u": "c/cf/Camissonia_brevipes.jpg/330px-Camissonia_brevipes.jpg",
 "wiki": "Chylismia"
+},
+"chylismia-brevipes": {
+"a": "Eric in SF",
+"f": "94b5a34a06d9.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Camissonia_brevipes.jpg",
+"page": "Chylismia_brevipes",
+"u": "c/cf/Camissonia_brevipes.jpg/330px-Camissonia_brevipes.jpg",
+"wiki": "Chylismia brevipes"
+},
+"chylismia-cardiophylla": {
+"a": "Florian Boyd",
+"f": "420c7a2e4d9e.webp",
+"l": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Camissonia_cardiophylla.jpg",
+"page": "Chylismia_cardiophylla",
+"u": "a/a0/Camissonia_cardiophylla.jpg/330px-Camissonia_cardiophylla.jpg",
+"wiki": "Chylismia cardiophylla"
 },
 "chylismia-claviformis": {
 "a": "User:Stan Shebs",
@@ -13094,6 +13605,16 @@
 "u": "openverse/992f2fb5-feb8-4972-957b-146ef5e09393",
 "wiki": "Cyathea"
 },
+"cyathea-arborea": {
+"a": "Patrice78500",
+"f": "c2380acf4db7.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Cyathea_arborea-La_Soufri%C3%A8re-Guadeloupe.JPG",
+"page": "Cyathea_arborea",
+"u": "d/d1/Cyathea_arborea-La_Soufri%C3%A8re-Guadeloupe.JPG/330px-Cyathea_arborea-La_Soufri%C3%A8re-Guadeloupe.JPG",
+"wiki": "Cyathea arborea"
+},
 "cyclachaena-xanthiifolia": {
 "a": "USDA-NRCS PLANTS Database",
 "f": "877d585f521d.webp",
@@ -14421,6 +14942,16 @@
 "page": "Diospyros",
 "u": "7/7c/Diospyros_kaki3.jpg/330px-Diospyros_kaki3.jpg",
 "wiki": "Diospyros"
+},
+"diospyros-crassiflora": {
+"a": "Paul venter",
+"f": "218a005dbcb8.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Diospyros_crassiflora00.jpg",
+"page": "Diospyros_crassiflora",
+"u": "2/23/Diospyros_crassiflora00.jpg/330px-Diospyros_crassiflora00.jpg",
+"wiki": "Diospyros crassiflora"
 },
 "diospyros-lotus": {
 "a": "Σ64",
@@ -16158,6 +16689,17 @@
 "u": "2/20/Starr_020124-8001_Eragrostis_cilianensis.jpg/330px-Starr_020124-8001_Eragrostis_cilianensis.jpg",
 "wiki": "Eragrostis"
 },
+"eragrostis-echinochloidea": {
+"a": "Eli Diego Moreno",
+"f": "7c388f9c29ed.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Eragrostis_echinochloidea_28703189.jpg",
+"page": "Eragrostis_echinochloidea",
+"src": "wikidata-p18",
+"u": "6/6c/Eragrostis_echinochloidea_28703189.jpg/330px-Eragrostis_echinochloidea_28703189.jpg",
+"wiki": "Eragrostis echinochloidea"
+},
 "eragrostis-hypnoides": {
 "a": "Robert H. Mohlenbrock",
 "f": "0e703c72eb17.webp",
@@ -17791,6 +18333,29 @@
 "u": "openverse/0a3debf6-d1d4-48e0-8863-bae88895b183",
 "wiki": "Festuca"
 },
+"festuca-abyssinica": {
+"a": "Bat",
+"f": "c86e408cffda.webp",
+"l": "CC0 1.0",
+"lu": "https://creativecommons.org/publicdomain/zero/1.0",
+"p": "https://www.inaturalist.org/photos/108640010",
+"page": "Festuca_abyssinica",
+"s": "iNaturalist",
+"src": "inaturalist",
+"u": "inaturalist/108640010",
+"wiki": "Festuca abyssinica"
+},
+"festuca-alpina": {
+"a": "Graf, Ferdinand; Petrasch, Joh.; Seboth, Joseph",
+"f": "9dd895912143.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Die_Alpenpflanzen_nach_der_Natur_gemalt_%28Plate_99%29_%287163675881%29.jpg",
+"page": "Festuca_alpina",
+"src": "wikidata-p18",
+"u": "4/4e/Die_Alpenpflanzen_nach_der_Natur_gemalt_%28Plate_99%29_%287163675881%29.jpg/330px-Die_Alpenpflanzen_nach_der_Natur_gemalt_%28Plate_99%29_%287163675881%29.jpg",
+"wiki": "Festuca alpina"
+},
 "festuca-campestris": {
 "a": "Matt Lavin",
 "f": "035a5bf75177.webp",
@@ -17800,6 +18365,16 @@
 "page": "Festuca_campestris",
 "u": "5/57/Festuca_campestris_-_28639856382.jpg/330px-Festuca_campestris_-_28639856382.jpg",
 "wiki": "Festuca campestris"
+},
+"festuca-chrysophylla": {
+"a": "Fabien Anthelme",
+"f": "ed212a269738.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Festuca_chrysophylla%2C_Province_de_Sajama%2C_Bolivie_imported_from_iNaturalist_photo_103466599.jpg",
+"page": "Festuca_chrysophylla",
+"u": "5/5e/Festuca_chrysophylla%2C_Province_de_Sajama%2C_Bolivie_imported_from_iNaturalist_photo_103466599.jpg/330px-Festuca_chrysophylla%2C_Province_de_Sajama%2C_Bolivie_imported_from_iNaturalist_photo_103466599.jpg",
+"wiki": "Festuca chrysophylla"
 },
 "festuca-gracillima": {
 "a": "Julloag",
@@ -17812,6 +18387,26 @@
 "u": "0/0a/Coiron.jpg/330px-Coiron.jpg",
 "wiki": "Festuca gracillima"
 },
+"festuca-heterophylla": {
+"a": "Johann Georg Sturm (Painter: Jacob Sturm)",
+"f": "b3d57bce7630.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Festuca_spp_Sturm43.jpg",
+"page": "Festuca_heterophylla",
+"u": "1/12/Festuca_spp_Sturm43.jpg/330px-Festuca_spp_Sturm43.jpg",
+"wiki": "Festuca heterophylla"
+},
+"festuca-idahoensis": {
+"a": "Chris Wagner",
+"f": "28e4d455ef32.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Festucaidahoensis1.jpg",
+"page": "Festuca_idahoensis",
+"u": "d/d3/Festucaidahoensis1.jpg/330px-Festucaidahoensis1.jpg",
+"wiki": "Festuca idahoensis"
+},
 "festuca-myuros": {
 "a": "Anthony Valois and the National Park Service",
 "f": "e93d8d7f31fa.webp",
@@ -17822,6 +18417,59 @@
 "u": "3/38/Vulpiamyuros.jpg/330px-Vulpiamyuros.jpg",
 "wiki": "Festuca myuros"
 },
+"festuca-occidentalis": {
+"a": "Hitchcock, A. S. (rev. A. Chase)",
+"f": "2fe98e4fe8eb.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Festucaoccidentalis.jpg",
+"page": "Festuca_occidentalis",
+"u": "7/7f/Festucaoccidentalis.jpg/330px-Festucaoccidentalis.jpg",
+"wiki": "Festuca occidentalis"
+},
+"festuca-ovina": {
+"a": "Rasbak",
+"f": "db419e74df15.webp",
+"l": "CC BY-SA 3.0",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/",
+"p": "https://commons.wikimedia.org/wiki/File:Ruig_schapengras_bloeiwijze_%28Festuca_ovina_subsp._hirtula%29.jpg",
+"page": "Festuca_ovina",
+"src": "wikidata-p18",
+"u": "4/45/Ruig_schapengras_bloeiwijze_%28Festuca_ovina_subsp._hirtula%29.jpg/330px-Ruig_schapengras_bloeiwijze_%28Festuca_ovina_subsp._hirtula%29.jpg",
+"wiki": "Festuca ovina"
+},
+"festuca-picturata": {
+"a": "Christian Berg",
+"f": "f3bcd056d601.webp",
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Festuca_picturata.jpg",
+"page": "Festuca_picturata",
+"u": "1/1a/Festuca_picturata.jpg/330px-Festuca_picturata.jpg",
+"wiki": "Festuca picturata"
+},
+"festuca-pulchra": {
+"a": "oliveoligarchy",
+"f": "4f76616f0511.webp",
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"p": "https://www.inaturalist.org/photos/82330342",
+"page": "Festuca_pulchra",
+"s": "iNaturalist",
+"src": "inaturalist",
+"u": "inaturalist/82330342",
+"wiki": "Festuca pulchra"
+},
+"festuca-purpurascens": {
+"a": "Walter Hood Fitch",
+"f": "8bd1a1cf4443.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Flora_Antarctica_Plate_CXL.jpg",
+"page": "Festuca_purpurascens",
+"u": "c/ce/Flora_Antarctica_Plate_CXL.jpg/330px-Flora_Antarctica_Plate_CXL.jpg",
+"wiki": "Festuca purpurascens"
+},
 "festuca-rubra": {
 "a": "Kristian Peters -- Fabelfroh 12:31, 9 September 2006 (UTC)",
 "f": "f25b3690d68f.webp",
@@ -17831,6 +18479,26 @@
 "page": "Festuca_rubra",
 "u": "2/2c/Festuca_rubra_detail.jpeg/330px-Festuca_rubra_detail.jpeg",
 "wiki": "Festuca rubra"
+},
+"festuca-subulata": {
+"a": "Matt Lavin from Bozeman, Montana, USA",
+"f": "8a6a21f1bf9f.webp",
+"l": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Festuca_subulata_%2827776367973%29.jpg",
+"page": "Festuca_subulata",
+"u": "c/ce/Festuca_subulata_%2827776367973%29.jpg/330px-Festuca_subulata_%2827776367973%29.jpg",
+"wiki": "Festuca subulata"
+},
+"festuca-varia": {
+"a": "Jerzy Opioła",
+"f": "532112387d31.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Festuca_versicolor_a1.jpg",
+"page": "Festuca_varia",
+"u": "b/b0/Festuca_versicolor_a1.jpg/330px-Festuca_versicolor_a1.jpg",
+"wiki": "Festuca varia"
 },
 "ficus": {
 "a": "איתן פרמן 14:23, 31 May 2006 (UTC)",
@@ -17852,6 +18520,47 @@
 "u": "8/8d/Ficus_abutilifolia%2C_habitus%2C_Roodekrans.jpg/330px-Ficus_abutilifolia%2C_habitus%2C_Roodekrans.jpg",
 "wiki": "Ficus abutilifolia"
 },
+"ficus-altissima": {
+"a": "This Photo was taken by Supanut Arunoprayote. Feel free to use any of my images, but please mention me as the author and may send me a message. (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่งข้อความบอกกล่าวด้วย) Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+"f": "b774e4169f66.webp",
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Ficus_altissima_of_Silpakorn_University_20231223.jpg",
+"page": "Ficus_altissima",
+"u": "8/8e/Ficus_altissima_of_Silpakorn_University_20231223.jpg/330px-Ficus_altissima_of_Silpakorn_University_20231223.jpg",
+"wiki": "Ficus altissima"
+},
+"ficus-americana": {
+"a": "margaritarestrepou",
+"f": "07baf906c82b.webp",
+"l": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"p": "https://commons.wikimedia.org/wiki/File:Ficus_americana_andicola_46572246.jpg",
+"page": "Ficus_americana",
+"src": "wikidata-p18",
+"u": "8/81/Ficus_americana_andicola_46572246.jpg/330px-Ficus_americana_andicola_46572246.jpg",
+"wiki": "Ficus americana"
+},
+"ficus-annulata": {
+"a": "Ong Jyh Seng",
+"f": "1258622e87f9.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Ficus_annulata_imported_from_iNaturalist_photo_294635880_on_29_November_2024.jpg",
+"page": "Ficus_annulata",
+"u": "a/ae/Ficus_annulata_imported_from_iNaturalist_photo_294635880_on_29_November_2024.jpg/330px-Ficus_annulata_imported_from_iNaturalist_photo_294635880_on_29_November_2024.jpg",
+"wiki": "Ficus annulata"
+},
+"ficus-asperifolia": {
+"a": "Carel Jongkind",
+"f": "8229a6cb9913.webp",
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Ficus_asperifolia.jpg",
+"page": "Ficus_asperifolia",
+"u": "1/15/Ficus_asperifolia.jpg/330px-Ficus_asperifolia.jpg",
+"wiki": "Ficus asperifolia"
+},
 "ficus-benghalensis": {
 "a": "McKay Savage",
 "f": "a6790726ab49.webp",
@@ -17861,6 +18570,16 @@
 "page": "Ficus_benghalensis",
 "u": "9/9f/Great_banyan_tree_kol.jpg/330px-Great_banyan_tree_kol.jpg",
 "wiki": "Ficus benghalensis"
+},
+"ficus-benjamina": {
+"a": "Forest and Kim Starr",
+"f": "823f71e69966.webp",
+"l": "CC BY 3.0 us",
+"lu": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+"p": "https://commons.wikimedia.org/wiki/File:Starr-080608-7576-Ficus_benjamina-habit_with_Laysan_albatross-Gym_Sand_Island-Midway_Atoll_%2824823189861%29.jpg",
+"page": "Ficus_benjamina",
+"u": "1/19/Starr-080608-7576-Ficus_benjamina-habit_with_Laysan_albatross-Gym_Sand_Island-Midway_Atoll_%2824823189861%29.jpg/330px-Starr-080608-7576-Ficus_benjamina-habit_with_Laysan_albatross-Gym_Sand_Island-Midway_Atoll_%2824823189861%29.jpg",
+"wiki": "Ficus benjamina"
 },
 "ficus-carica": {
 "a": "Trew, C.J",
@@ -17872,6 +18591,146 @@
 "u": "2/2e/Ficus_carica_L%2C_1771.jpg/330px-Ficus_carica_L%2C_1771.jpg",
 "wiki": "Ficus carica"
 },
+"ficus-citrifolia": {
+"a": "Riba",
+"f": "a2295e3b0031.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Ficus_citrifolia.jpg",
+"page": "Ficus_citrifolia",
+"u": "a/a8/Ficus_citrifolia.jpg/330px-Ficus_citrifolia.jpg",
+"wiki": "Ficus citrifolia"
+},
+"ficus-craterostoma": {
+"a": "JMK",
+"f": "08a0f122e2da.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Ficus_craterostoma%2C_Manie_van_der_Schijff_BT.jpg",
+"page": "Ficus_craterostoma",
+"u": "4/40/Ficus_craterostoma%2C_Manie_van_der_Schijff_BT.jpg/330px-Ficus_craterostoma%2C_Manie_van_der_Schijff_BT.jpg",
+"wiki": "Ficus craterostoma"
+},
+"ficus-cyathistipula": {
+"a": "Krzysztof Ziarnek, Kenraiz",
+"f": "3855a3d9c6a2.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Ficus_cyathistipula_kz2.JPG",
+"page": "Ficus_cyathistipula",
+"u": "0/04/Ficus_cyathistipula_kz2.JPG/330px-Ficus_cyathistipula_kz2.JPG",
+"wiki": "Ficus cyathistipula"
+},
+"ficus-dammaropsis": {
+"a": "Kahuroa",
+"f": "124295578b5e.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Ficus-dammaropsis.jpg",
+"page": "Ficus_dammaropsis",
+"u": "c/c9/Ficus-dammaropsis.jpg/330px-Ficus-dammaropsis.jpg",
+"wiki": "Ficus dammaropsis"
+},
+"ficus-deltoidea": {
+"a": "StarWrong",
+"f": "658bcad40198.webp",
+"l": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"p": "https://commons.wikimedia.org/wiki/File:Ficus_deltoidea.jpg",
+"page": "Ficus_deltoidea",
+"u": "6/6c/Ficus_deltoidea.jpg/330px-Ficus_deltoidea.jpg",
+"wiki": "Ficus deltoidea"
+},
+"ficus-drupacea": {
+"a": "Steve Fitzgerald",
+"f": "51a8eaba32d9.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Ficus-drupacea-SF24280-01.jpg",
+"page": "Ficus_drupacea",
+"u": "f/f2/Ficus-drupacea-SF24280-01.jpg/330px-Ficus-drupacea-SF24280-01.jpg",
+"wiki": "Ficus drupacea"
+},
+"ficus-exasperata": {
+"a": "Jeevan Jose, Kerala, India",
+"f": "3aa6c9827adb.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Ficus_exasperata_by_kadavoor.jpg",
+"page": "Ficus_exasperata",
+"u": "1/17/Ficus_exasperata_by_kadavoor.jpg/330px-Ficus_exasperata_by_kadavoor.jpg",
+"wiki": "Ficus exasperata"
+},
+"ficus-glaberrima": {
+"a": "Hungda",
+"f": "2d1a3598e471.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Ficus_glaberrima_1.JPG",
+"page": "Ficus_glaberrima",
+"u": "6/6f/Ficus_glaberrima_1.JPG/330px-Ficus_glaberrima_1.JPG",
+"wiki": "Ficus glaberrima"
+},
+"ficus-glumosa": {
+"a": "JMK",
+"f": "564400de81a8.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Ficus_glumosa%2C_habitus%2C_b%2C_Tuks.jpg",
+"page": "Ficus_glumosa",
+"u": "0/08/Ficus_glumosa%2C_habitus%2C_b%2C_Tuks.jpg/330px-Ficus_glumosa%2C_habitus%2C_b%2C_Tuks.jpg",
+"wiki": "Ficus glumosa"
+},
+"ficus-hispida": {
+"a": "Netrider1964",
+"f": "37055322317c.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Ficus_hispida_Linn._f.jpg",
+"page": "Ficus_hispida",
+"u": "e/ef/Ficus_hispida_Linn._f.jpg/330px-Ficus_hispida_Linn._f.jpg",
+"wiki": "Ficus hispida"
+},
+"ficus-insipida": {
+"a": "Erik Fox from Richmond, VA, United States of America",
+"f": "8d3faa6ad314.webp",
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Ficus_insipida_roots.jpg",
+"page": "Ficus_insipida",
+"u": "e/e0/Ficus_insipida_roots.jpg/330px-Ficus_insipida_roots.jpg",
+"wiki": "Ficus insipida"
+},
+"ficus-laurifolia": {
+"a": "Yercaud-elango",
+"f": "6d013547c8c4.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Ficus_ovata-2-JNTBGRI-kerala-India.jpg",
+"page": "Ficus_laurifolia",
+"u": "5/51/Ficus_ovata-2-JNTBGRI-kerala-India.jpg/330px-Ficus_ovata-2-JNTBGRI-kerala-India.jpg",
+"wiki": "Ficus laurifolia"
+},
+"ficus-lyrata": {
+"a": "Forest & Kim Starr",
+"f": "3ba6f9b0ead1.webp",
+"l": "CC BY 3.0",
+"lu": "https://creativecommons.org/licenses/by/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Starr_031108-0130_Ficus_lyrata.jpg",
+"page": "Ficus_lyrata",
+"u": "8/84/Starr_031108-0130_Ficus_lyrata.jpg/330px-Starr_031108-0130_Ficus_lyrata.jpg",
+"wiki": "Ficus lyrata"
+},
+"ficus-maxima": {
+"a": "Keenan Pepper",
+"f": "12a71668b456.webp",
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Ficus_maxima_363870125.jpg",
+"page": "Ficus_maxima",
+"u": "5/5c/Ficus_maxima_363870125.jpg/330px-Ficus_maxima_363870125.jpg",
+"wiki": "Ficus maxima"
+},
 "ficus-microcarpa": {
 "a": "H. Zell",
 "f": "a51724932644.webp",
@@ -17881,6 +18740,166 @@
 "page": "Ficus_microcarpa",
 "u": "2/24/Ficus_microcarpa_-_La_Gomera_01.jpg/330px-Ficus_microcarpa_-_La_Gomera_01.jpg",
 "wiki": "Ficus microcarpa"
+},
+"ficus-natalensis": {
+"a": "Purves, M.",
+"f": "d68b2fb5b411.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Ficus_natalensis.jpg",
+"page": "Ficus_natalensis",
+"u": "0/08/Ficus_natalensis.jpg/330px-Ficus_natalensis.jpg",
+"wiki": "Ficus natalensis"
+},
+"ficus-nervosa": {
+"a": "Vinayaraj",
+"f": "1f12d7445462.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Ficus_nervosa.jpg",
+"page": "Ficus_nervosa",
+"u": "8/84/Ficus_nervosa.jpg/330px-Ficus_nervosa.jpg",
+"wiki": "Ficus nervosa"
+},
+"ficus-obtusifolia": {
+"a": "Marco Montrone",
+"f": "d40796864828.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Mi_chilamate_..._-_panoramio.jpg",
+"page": "Ficus_obtusifolia",
+"u": "b/be/Mi_chilamate_..._-_panoramio.jpg/330px-Mi_chilamate_..._-_panoramio.jpg",
+"wiki": "Ficus obtusifolia"
+},
+"ficus-pantoniana": {
+"a": "coenobita",
+"f": "1ad4a0c5b20b.webp",
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Ficus_pantoniana_30194231.jpg",
+"page": "Ficus_pantoniana",
+"u": "3/31/Ficus_pantoniana_30194231.jpg/330px-Ficus_pantoniana_30194231.jpg",
+"wiki": "Ficus pantoniana"
+},
+"ficus-polita": {
+"a": "JMK",
+"f": "acaa44483818.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Ficus_polita_%28nom%29%2C_habitus%2C_Manie_van_der_Schijff_BT.jpg",
+"page": "Ficus_polita",
+"u": "3/3b/Ficus_polita_%28nom%29%2C_habitus%2C_Manie_van_der_Schijff_BT.jpg/330px-Ficus_polita_%28nom%29%2C_habitus%2C_Manie_van_der_Schijff_BT.jpg",
+"wiki": "Ficus polita"
+},
+"ficus-racemosa": {
+"a": "Vinayaraj",
+"f": "8224ee0a2c5a.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Ficus_racemosa_fruits_at_Makutta_%281%29.jpg",
+"page": "Ficus_racemosa",
+"u": "3/32/Ficus_racemosa_fruits_at_Makutta_%281%29.jpg/330px-Ficus_racemosa_fruits_at_Makutta_%281%29.jpg",
+"wiki": "Ficus racemosa"
+},
+"ficus-sagittata": {
+"a": "Krzysztof Ziarnek, Kenraiz",
+"f": "7bbbe398fa3c.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Ficus_sagittata_kz2.jpg",
+"page": "Ficus_sagittata",
+"u": "d/de/Ficus_sagittata_kz2.jpg/330px-Ficus_sagittata_kz2.jpg",
+"wiki": "Ficus sagittata"
+},
+"ficus-saussureana": {
+"a": "Metacladistics",
+"f": "930e0fdb230f.webp",
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Ficus_saussureana_DC._%281841%29_cultivated_in_Royal_Botanic_Gardens%2C_Kew_Palm_House.jpg",
+"page": "Ficus_saussureana",
+"u": "b/b3/Ficus_saussureana_DC._%281841%29_cultivated_in_Royal_Botanic_Gardens%2C_Kew_Palm_House.jpg/330px-Ficus_saussureana_DC._%281841%29_cultivated_in_Royal_Botanic_Gardens%2C_Kew_Palm_House.jpg",
+"wiki": "Ficus saussureana"
+},
+"ficus-septica": {
+"a": "Shih-Shiuan Kao",
+"f": "081f5c511e2b.webp",
+"l": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Ficus_septica.jpg",
+"page": "Ficus_septica",
+"u": "7/71/Ficus_septica.jpg/330px-Ficus_septica.jpg",
+"wiki": "Ficus septica"
+},
+"ficus-sur": {
+"a": "JMK",
+"f": "0e591f942d28.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Ficus_sur%2C_volgroeid%2C_Louwsburg.jpg",
+"page": "Ficus_sur",
+"u": "8/8c/Ficus_sur%2C_volgroeid%2C_Louwsburg.jpg/330px-Ficus_sur%2C_volgroeid%2C_Louwsburg.jpg",
+"wiki": "Ficus sur"
+},
+"ficus-sycomorus": {
+"a": "Atamari",
+"f": "8a5d80f9fe39.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Ficus_sycomorus_0003.jpg",
+"page": "Ficus_sycomorus",
+"u": "d/df/Ficus_sycomorus_0003.jpg/330px-Ficus_sycomorus_0003.jpg",
+"wiki": "Ficus sycomorus"
+},
+"ficus-tinctoria": {
+"a": "Tauʻolunga",
+"f": "859b8cedb02c.webp",
+"l": "CC BY-SA 3.0",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/",
+"p": "https://commons.wikimedia.org/wiki/File:Ficus_tinctoria.jpg",
+"page": "Ficus_tinctoria",
+"u": "3/39/Ficus_tinctoria.jpg/330px-Ficus_tinctoria.jpg",
+"wiki": "Ficus tinctoria"
+},
+"ficus-trichopoda": {
+"a": "Michael A. Alcorn",
+"f": "9d2a61479bf4.webp",
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Ficus_trichopoda_50125609.jpg",
+"page": "Ficus_trichopoda",
+"u": "a/aa/Ficus_trichopoda_50125609.jpg/330px-Ficus_trichopoda_50125609.jpg",
+"wiki": "Ficus trichopoda"
+},
+"ficus-villosa": {
+"a": "LittleT889",
+"f": "684d235b50b5.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Ficus_villosa.jpg",
+"page": "Ficus_villosa",
+"u": "0/0d/Ficus_villosa.jpg/330px-Ficus_villosa.jpg",
+"wiki": "Ficus villosa"
+},
+"ficus-virens": {
+"a": "Dinesh Valke",
+"f": "3828471cd56f.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Ficus_virens_236689950.jpg",
+"page": "Ficus_virens",
+"u": "2/21/Ficus_virens_236689950.jpg/330px-Ficus_virens_236689950.jpg",
+"wiki": "Ficus virens"
+},
+"ficus-virgata": {
+"a": "Steve Fitzgerald",
+"f": "ff1195f91a26.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Ficus-virgata-SF22320-02.jpg",
+"page": "Ficus_virgata",
+"u": "b/b2/Ficus-virgata-SF22320-02.jpg/330px-Ficus-virgata-SF22320-02.jpg",
+"wiki": "Ficus virgata"
 },
 "fimbristylis-vahlii": {
 "a": "Britton, N.L., and A. Brown.",
@@ -18611,6 +19630,38 @@
 "u": "6/67/GentianaAndrewsii.jpg/330px-GentianaAndrewsii.jpg",
 "wiki": "Gentiana andrewsii"
 },
+"gentiana-asclepiadea": {
+"a": "olive.titus",
+"f": "e1b042f25fe1.webp",
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"p": "https://openverse.org/image/afd7908f-4abc-4835-9610-f1a565de62f9",
+"page": "Gentiana_asclepiadea",
+"s": "Openverse",
+"src": "openverse",
+"u": "openverse/afd7908f-4abc-4835-9610-f1a565de62f9",
+"wiki": "Gentiana asclepiadea"
+},
+"gentiana-cruciata": {
+"a": "Hectonichus",
+"f": "04eb16e81f00.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Gentianaceae_-_Gentiana_cruciata-4.JPG",
+"page": "Gentiana_cruciata",
+"u": "a/a5/Gentianaceae_-_Gentiana_cruciata-4.JPG/330px-Gentianaceae_-_Gentiana_cruciata-4.JPG",
+"wiki": "Gentiana cruciata"
+},
+"gentiana-lutea": {
+"a": "Bernd Haynold",
+"f": "2707ae92e72f.webp",
+"l": "CC BY-SA 2.5",
+"lu": "https://creativecommons.org/licenses/by-sa/2.5",
+"p": "https://commons.wikimedia.org/wiki/File:Gentiana_lutea_090705.jpg",
+"page": "Gentiana_lutea",
+"u": "9/99/Gentiana_lutea_090705.jpg/330px-Gentiana_lutea_090705.jpg",
+"wiki": "Gentiana lutea"
+},
 "gentiana-septemfida": {
 "a": "Salicyna",
 "f": "e6a8b98bdb2f.webp",
@@ -18620,6 +19671,16 @@
 "page": "Gentiana_septemfida",
 "u": "1/15/Gentiana_septemfida_2015-07-15_4772.jpg/330px-Gentiana_septemfida_2015-07-15_4772.jpg",
 "wiki": "Gentiana septemfida"
+},
+"gentiana-utriculosa": {
+"a": "Elias",
+"f": "c2fff342ccfc.webp",
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Gentiana_utriculosa_-_Elias_-_311335836.jpeg",
+"page": "Gentiana_utriculosa",
+"u": "0/0a/Gentiana_utriculosa_-_Elias_-_311335836.jpeg/330px-Gentiana_utriculosa_-_Elias_-_311335836.jpeg",
+"wiki": "Gentiana utriculosa"
 },
 "gentiana-verna": {
 "a": "Philipp Weigell",
@@ -19629,6 +20690,36 @@
 "u": "4/4a/HALIMEDA_PICT0294.jpg/330px-HALIMEDA_PICT0294.jpg",
 "wiki": "Halimeda"
 },
+"halimeda-discoidea": {
+"a": "Coughdrop12",
+"f": "cb24a7c509ef.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Watercress_algae_%28Halimeda_discoidea%29.jpg",
+"page": "Halimeda_discoidea",
+"u": "6/6e/Watercress_algae_%28Halimeda_discoidea%29.jpg/330px-Watercress_algae_%28Halimeda_discoidea%29.jpg",
+"wiki": "Halimeda discoidea"
+},
+"halimeda-opuntia": {
+"a": "Nhobgood Nick Hobgood",
+"f": "472e9d088dc0.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Nembrotha_cristata_on_Halimeda_opuntia.jpg",
+"page": "Halimeda_opuntia",
+"u": "b/b3/Nembrotha_cristata_on_Halimeda_opuntia.jpg/330px-Nembrotha_cristata_on_Halimeda_opuntia.jpg",
+"wiki": "Halimeda opuntia"
+},
+"halimeda-tuna": {
+"a": "Diego Delso",
+"f": "8e843a111e3e.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Alga_%28Halimeda_tuna%29%2C_Zanz%C3%ADbar%2C_Tanzania%2C_2024-05-29%2C_DD_43.jpg",
+"page": "Halimeda_tuna",
+"u": "3/3b/Alga_%28Halimeda_tuna%29%2C_Zanz%C3%ADbar%2C_Tanzania%2C_2024-05-29%2C_DD_43.jpg/330px-Alga_%28Halimeda_tuna%29%2C_Zanz%C3%ADbar%2C_Tanzania%2C_2024-05-29%2C_DD_43.jpg",
+"wiki": "Halimeda tuna"
+},
 "haliotis-cracherodii": {
 "a": "Nelson Balcar",
 "f": "8b0cf5c4884e.webp",
@@ -20084,6 +21175,16 @@
 "page": "Heliconia",
 "u": "2/23/Heliconia_latispatha_%28Starwiz%29.jpg/330px-Heliconia_latispatha_%28Starwiz%29.jpg",
 "wiki": "Heliconia"
+},
+"heliconia-latispatha": {
+"a": "Justin Lebar",
+"f": "10c3e5715a0e.webp",
+"l": "CC BY-SA 3.0",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/",
+"p": "https://commons.wikimedia.org/wiki/File:Heliconia_latispatha_%28Starwiz%29.jpg",
+"page": "Heliconia_latispatha",
+"u": "2/23/Heliconia_latispatha_%28Starwiz%29.jpg/330px-Heliconia_latispatha_%28Starwiz%29.jpg",
+"wiki": "Heliconia latispatha"
 },
 "helicoverpa-zea": {
 "a": "Andy Reago & Chrissy McClarren",
@@ -21151,6 +22252,16 @@
 "page": "Hyparrhenia",
 "u": "3/35/Starr_011205-0111_Hyparrhenia_rufa.jpg/330px-Starr_011205-0111_Hyparrhenia_rufa.jpg",
 "wiki": "Hyparrhenia"
+},
+"hyparrhenia-rufa": {
+"a": "Macleay Grass Man",
+"f": "127997936028.webp",
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Hyparrhenia_rufa_stem_pattern.jpg",
+"page": "Hyparrhenia_rufa",
+"u": "c/c3/Hyparrhenia_rufa_stem_pattern.jpg/330px-Hyparrhenia_rufa_stem_pattern.jpg",
+"wiki": "Hyparrhenia rufa"
 },
 "hypena-scabra": {
 "a": "NCBioTeacher",
@@ -24826,6 +25937,16 @@
 "u": "e/e5/Lupinus_polyphyllus_526960203.jpg/330px-Lupinus_polyphyllus_526960203.jpg",
 "wiki": "Lupinus"
 },
+"lupinus-angustiflorus": {
+"a": "Merrie Freed",
+"f": "f3db0c8d4444.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Lupinusangustiflorus.jpg",
+"page": "Lupinus_angustiflorus",
+"u": "d/dd/Lupinusangustiflorus.jpg/330px-Lupinusangustiflorus.jpg",
+"wiki": "Lupinus angustiflorus"
+},
 "lupinus-arboreus": {
 "a": "Clickie",
 "f": "212e350c7628.webp",
@@ -24909,6 +26030,16 @@
 "u": "a/a1/Lupinus_hyacinthinus_-_Trevor_Van_Loon_-_580901433.jpeg/330px-Lupinus_hyacinthinus_-_Trevor_Van_Loon_-_580901433.jpeg",
 "wiki": "Lupinus hyacinthinus"
 },
+"lupinus-lepidus": {
+"a": "Walter Siegmund",
+"f": "1dd2f22220c3.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Lupinus_lepidus_4695.JPG",
+"page": "Lupinus_lepidus",
+"u": "d/df/Lupinus_lepidus_4695.JPG/330px-Lupinus_lepidus_4695.JPG",
+"wiki": "Lupinus lepidus"
+},
 "lupinus-leucophyllus": {
 "a": "Wallace Keck",
 "f": "246796b33ff8.webp",
@@ -24938,6 +26069,16 @@
 "page": "Lupinus_nootkatensis",
 "u": "1/12/Lupinus_nootkatensis_-_Iceland_20070706b.jpg/330px-Lupinus_nootkatensis_-_Iceland_20070706b.jpg",
 "wiki": "Lupinus nootkatensis"
+},
+"lupinus-obtusilobus": {
+"a": "My-Lan Le",
+"f": "6e8e1584bd58.webp",
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Satin_lupine_imported_from_iNaturalist_photo_306360303_on_1_August_2024.jpg",
+"page": "Lupinus_obtusilobus",
+"u": "1/16/Satin_lupine_imported_from_iNaturalist_photo_306360303_on_1_August_2024.jpg/330px-Satin_lupine_imported_from_iNaturalist_photo_306360303_on_1_August_2024.jpg",
+"wiki": "Lupinus obtusilobus"
 },
 "lupinus-perennis": {
 "a": "cassi saari",
@@ -27107,6 +28248,16 @@
 "u": "8/8a/Starr_031118-0115_Miconia_calvescens.jpg/330px-Starr_031118-0115_Miconia_calvescens.jpg",
 "wiki": "Miconia"
 },
+"miconia-albicans": {
+"a": "João Medeiros",
+"f": "b6691ecdc7f6.webp",
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Miconia_albicans.jpg",
+"page": "Miconia_albicans",
+"u": "6/6c/Miconia_albicans.jpg/330px-Miconia_albicans.jpg",
+"wiki": "Miconia albicans"
+},
 "miconia-ciliata": {
 "a": "Tarciso Leão from Saint Paul, MN",
 "f": "a966832e18b2.webp",
@@ -27116,6 +28267,16 @@
 "page": "Miconia_ciliata",
 "u": "3/3f/Miconia_ciliata_-_Flickr_-_Tarciso_Le%C3%A3o_%286%29.jpg/330px-Miconia_ciliata_-_Flickr_-_Tarciso_Le%C3%A3o_%286%29.jpg",
 "wiki": "Miconia ciliata"
+},
+"miconia-nervosa": {
+"a": "Alex Popovkin, Bahia, Brazil from Brazil",
+"f": "d3acaca180ba.webp",
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Miconia_nervosa_%28Smith%29_Triana_%288890231846%29.jpg",
+"page": "Miconia_nervosa",
+"u": "6/6c/Miconia_nervosa_%28Smith%29_Triana_%288890231846%29.jpg/330px-Miconia_nervosa_%28Smith%29_Triana_%288890231846%29.jpg",
+"wiki": "Miconia nervosa"
 },
 "micranthes-petiolaris": {
 "a": "Mason Brock (Masebrock)",
@@ -28081,6 +29242,16 @@
 "u": "4/47/Flickr_-_Jo%C3%A3o_de_Deus_Medeiros_-_Myrcia_rostrata.jpg/330px-Flickr_-_Jo%C3%A3o_de_Deus_Medeiros_-_Myrcia_rostrata.jpg",
 "wiki": "Myrcia"
 },
+"myrcia-guianensis": {
+"a": "João Medeiros",
+"f": "711d7a68c4fa.webp",
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Flickr_-_Jo%C3%A3o_de_Deus_Medeiros_-_Myrcia_guianensis.jpg",
+"page": "Myrcia_guianensis",
+"u": "a/ac/Flickr_-_Jo%C3%A3o_de_Deus_Medeiros_-_Myrcia_guianensis.jpg/330px-Flickr_-_Jo%C3%A3o_de_Deus_Medeiros_-_Myrcia_guianensis.jpg",
+"wiki": "Myrcia guianensis"
+},
 "myrianthus": {
 "a": "AGRIPO",
 "f": "d7db55d9f260.webp",
@@ -28916,6 +30087,16 @@
 "u": "a/ad/Nuphar_advena_263442397.jpg/330px-Nuphar_advena_263442397.jpg",
 "wiki": "Nuphar advena"
 },
+"nuphar-microphylla": {
+"a": "Sims",
+"f": "d9c191890f8c.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Nuphar_microphylla_Bot._Mag._31._1243._1809.jpg",
+"page": "Nuphar_microphylla",
+"u": "e/e1/Nuphar_microphylla_Bot._Mag._31._1243._1809.jpg/330px-Nuphar_microphylla_Bot._Mag._31._1243._1809.jpg",
+"wiki": "Nuphar microphylla"
+},
 "nuphar-polysepala": {
 "a": "NPS/Diane Renkin",
 "f": "9aaa48b6e3e1.webp",
@@ -28925,6 +30106,26 @@
 "page": "Nuphar_polysepala",
 "u": "c/c7/Pond-lily_%2886e39960-2d71-4953-b155-7267d981585f%29.JPG/330px-Pond-lily_%2886e39960-2d71-4953-b155-7267d981585f%29.JPG",
 "wiki": "Nuphar polysepala"
+},
+"nuphar-pumila": {
+"a": "KENPEI",
+"f": "d3c3c52f9aba.webp",
+"l": "CC BY-SA 3.0",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/",
+"p": "https://commons.wikimedia.org/wiki/File:Nuphar_pumilum2.jpg",
+"page": "Nuphar_pumila",
+"u": "6/62/Nuphar_pumilum2.jpg/330px-Nuphar_pumilum2.jpg",
+"wiki": "Nuphar pumila"
+},
+"nuphar-rubrodisca": {
+"a": "Superior National Forest",
+"f": "1e31fdddac4f.webp",
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Nuphar_variegata_3_%285097919466%29.jpg",
+"page": "Nuphar_%C3%97_rubrodisca",
+"u": "e/e7/Nuphar_variegata_3_%285097919466%29.jpg/330px-Nuphar_variegata_3_%285097919466%29.jpg",
+"wiki": "Nuphar rubrodisca"
 },
 "nuphar-variegata": {
 "a": "Cephas",
@@ -29430,6 +30631,16 @@
 "u": "1/10/Olive-tree-fruit-august-0.jpg/330px-Olive-tree-fruit-august-0.jpg",
 "wiki": "Olea"
 },
+"olea-europaea": {
+"a": "Abu Shawka",
+"f": "67f32ce4c4f2.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Olea_europaea_cuspidata-africana_Cape_Town.JPG",
+"page": "Olea_europaea",
+"u": "2/2d/Olea_europaea_cuspidata-africana_Cape_Town.JPG/330px-Olea_europaea_cuspidata-africana_Cape_Town.JPG",
+"wiki": "Olea europaea"
+},
 "olethreutes-appendiceum": {
 "a": "Jeremy deWaard, University of British Columbia",
 "f": "e3bbd78c8609.webp",
@@ -29651,6 +30862,16 @@
 "u": "2/22/Opuntia_littoralis_var_vaseyi_4.jpg/330px-Opuntia_littoralis_var_vaseyi_4.jpg",
 "wiki": "Opuntia"
 },
+"opuntia-aurea": {
+"a": "Wendy Cutler from Vancouver, Canada",
+"f": "766d701e1ddd.webp",
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Opuntia_aurea_%287468783402%29.jpg",
+"page": "Opuntia_aurea",
+"u": "3/34/Opuntia_aurea_%287468783402%29.jpg/330px-Opuntia_aurea_%287468783402%29.jpg",
+"wiki": "Opuntia aurea"
+},
 "opuntia-basilaris": {
 "a": "Jessie Eastland",
 "f": "ca446f786282.webp",
@@ -29660,6 +30881,16 @@
 "page": "Opuntia_basilaris",
 "u": "7/7d/Wild_Opuntia_basilaris.jpg/330px-Wild_Opuntia_basilaris.jpg",
 "wiki": "Opuntia basilaris"
+},
+"opuntia-chlorotica": {
+"a": "Stan Shebs",
+"f": "7a4ee79a5580.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Opuntia_chlorotica_7.jpg",
+"page": "Opuntia_chlorotica",
+"u": "2/27/Opuntia_chlorotica_7.jpg/330px-Opuntia_chlorotica_7.jpg",
+"wiki": "Opuntia chlorotica"
 },
 "opuntia-engelmannii": {
 "a": "Daniel VILLAFRUELA.",
@@ -30919,6 +32150,16 @@
 "u": "c/c2/Giant_Swallowtail%2C_Shirleys_Bay.jpg/330px-Giant_Swallowtail%2C_Shirleys_Bay.jpg",
 "wiki": "Papilio cresphontes"
 },
+"papilio-dardanus": {
+"a": "Charles J. Sharp",
+"f": "b3f090d72209.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:African_swallowtail_%28Papilio_dardanus_antinorii_%29_male.jpg",
+"page": "Papilio_dardanus",
+"u": "1/16/African_swallowtail_%28Papilio_dardanus_antinorii_%29_male.jpg/330px-African_swallowtail_%28Papilio_dardanus_antinorii_%29_male.jpg",
+"wiki": "Papilio dardanus"
+},
 "papilio-eurymedon": {
 "a": "VJAnderson",
 "f": "0d6e5dd79fe6.webp",
@@ -30939,6 +32180,16 @@
 "u": "9/90/Pristine_Eastern_Tiger_Swallowtail.jpg/330px-Pristine_Eastern_Tiger_Swallowtail.jpg",
 "wiki": "Papilio glaucus"
 },
+"papilio-hesperus": {
+"a": "Tom Tarrant",
+"f": "2cb05dd53319.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:The_neck1.jpg",
+"page": "Papilio_hesperus",
+"u": "2/2b/The_neck1.jpg/330px-The_neck1.jpg",
+"wiki": "Papilio hesperus"
+},
 "papilio-homerus": {
 "a": "Robert Nash, robert.nash at magni.org.uk",
 "f": "8f97f444de81.webp",
@@ -30949,6 +32200,16 @@
 "u": "2/2f/Papilio_homerus_ulster.jpg/330px-Papilio_homerus_ulster.jpg",
 "wiki": "Homerus swallowtail"
 },
+"papilio-jacksoni": {
+"a": "Elliot Greiner",
+"f": "5b634b31aa53.webp",
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Papilio_jacksoni_-_Elliot_Greiner_-_479518089.jpeg",
+"page": "Papilio_jacksoni",
+"u": "7/7c/Papilio_jacksoni_-_Elliot_Greiner_-_479518089.jpeg/330px-Papilio_jacksoni_-_Elliot_Greiner_-_479518089.jpeg",
+"wiki": "Papilio jacksoni"
+},
 "papilio-machaon": {
 "a": "Entomolo",
 "f": "94cdba234658.webp",
@@ -30958,6 +32219,16 @@
 "page": "Papilio_machaon",
 "u": "8/8e/PapilioMachaon2016_001.JPG/330px-PapilioMachaon2016_001.JPG",
 "wiki": "Papilio machaon"
+},
+"papilio-mackinnoni": {
+"a": "Sharpe 1891",
+"f": "48fabcfbec61.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:ProceedingsZoologicalSociety1891PlateXVI.jpg",
+"page": "Papilio_mackinnoni",
+"u": "9/9d/ProceedingsZoologicalSociety1891PlateXVI.jpg/330px-ProceedingsZoologicalSociety1891PlateXVI.jpg",
+"wiki": "Papilio mackinnoni"
 },
 "papilio-multicaudata": {
 "a": "ALAN SCHMIERER",
@@ -30978,6 +32249,16 @@
 "page": "Papilio_palamedes",
 "u": "e/e8/Black_Swallowtail_2_%2829507735581%29.jpg/330px-Black_Swallowtail_2_%2829507735581%29.jpg",
 "wiki": "Papilio palamedes"
+},
+"papilio-phorcas": {
+"a": "Charles J. Sharp",
+"f": "1d12bc14d740.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Green-banded_swallowtail_%28Papilio_phorcas_ruscoei%29.jpg",
+"page": "Papilio_phorcas",
+"u": "8/8e/Green-banded_swallowtail_%28Papilio_phorcas_ruscoei%29.jpg/330px-Green-banded_swallowtail_%28Papilio_phorcas_ruscoei%29.jpg",
+"wiki": "Papilio phorcas"
 },
 "papilio-polyxenes": {
 "a": "D. Gordon E. Robertson",
@@ -33309,6 +34590,17 @@
 "u": "6/68/Pinus_contorta_28263.JPG/330px-Pinus_contorta_28263.JPG",
 "wiki": "Pinus contorta"
 },
+"pinus-devoniana": {
+"a": "Christian Frausto Bernal from Tepic, Nayarit, MEXICO",
+"f": "52c6e887bc8e.webp",
+"l": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Pinus_devoniana%2C_Ruta_Tequepexpan_-_Santa_Maria_de_Oro%2C_Nayarit%2C_Mexico.jpg",
+"page": "Pinus_devoniana",
+"src": "wikidata-p18",
+"u": "6/68/Pinus_devoniana%2C_Ruta_Tequepexpan_-_Santa_Maria_de_Oro%2C_Nayarit%2C_Mexico.jpg/330px-Pinus_devoniana%2C_Ruta_Tequepexpan_-_Santa_Maria_de_Oro%2C_Nayarit%2C_Mexico.jpg",
+"wiki": "Pinus devoniana"
+},
 "pinus-echinata": {
 "a": "sonnia hill",
 "f": "02b170b8ab8b.webp",
@@ -33401,6 +34693,16 @@
 "u": "5/50/Sugar_Pine.jpg/330px-Sugar_Pine.jpg",
 "wiki": "Pinus lambertiana"
 },
+"pinus-leiophylla": {
+"a": "cibomahto on Flickr",
+"f": "c675bcaeea67.webp",
+"l": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Pinus_leiophylla_chihuahuana_BirdRock.jpg",
+"page": "Pinus_leiophylla",
+"u": "f/fe/Pinus_leiophylla_chihuahuana_BirdRock.jpg/330px-Pinus_leiophylla_chihuahuana_BirdRock.jpg",
+"wiki": "Pinus leiophylla"
+},
 "pinus-longaeva": {
 "a": "Dcrjsr",
 "f": "92989f0d3fce.webp",
@@ -33480,6 +34782,16 @@
 "page": "Pinus_ponderosa",
 "u": "f/fe/Pinus_ponderosa_15932.JPG/330px-Pinus_ponderosa_15932.JPG",
 "wiki": "Pinus ponderosa"
+},
+"pinus-pseudostrobus": {
+"a": "Stan Shebs",
+"f": "a1a263ae53d3.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Pinus_pseudostrobus_var_apulcensis_2.jpg",
+"page": "Pinus_pseudostrobus",
+"u": "a/a6/Pinus_pseudostrobus_var_apulcensis_2.jpg/330px-Pinus_pseudostrobus_var_apulcensis_2.jpg",
+"wiki": "Pinus pseudostrobus"
 },
 "pinus-pumila": {
 "a": "Alpsdake",
@@ -33582,6 +34894,16 @@
 "page": "Pinus_taeda",
 "u": "6/6e/Loblolly_Pines_South_Mississippi.JPG/330px-Loblolly_Pines_South_Mississippi.JPG",
 "wiki": "Pinus taeda"
+},
+"pinus-teocote": {
+"a": "sharloch",
+"f": "4ae477cfc224.webp",
+"l": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Pinus_teocote.jpg",
+"page": "Pinus_teocote",
+"u": "1/1d/Pinus_teocote.jpg/330px-Pinus_teocote.jpg",
+"wiki": "Pinus teocote"
 },
 "pinus-thunbergii": {
 "a": "Nikita from Russian Federation",
@@ -34185,6 +35507,26 @@
 "page": "Podocarpus",
 "u": "c/cf/PodocarpusTotara2.jpg/330px-PodocarpusTotara2.jpg",
 "wiki": "Podocarpus"
+},
+"podocarpus-latifolius": {
+"a": "Abu Shawka",
+"f": "e7ae0d16f76d.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Podocarpus_latifolius_-_Cape_Town_-_3.JPG",
+"page": "Podocarpus_latifolius",
+"u": "0/09/Podocarpus_latifolius_-_Cape_Town_-_3.JPG/330px-Podocarpus_latifolius_-_Cape_Town_-_3.JPG",
+"wiki": "Podocarpus latifolius"
+},
+"podocarpus-milanjianus": {
+"a": "Manyarakinoti",
+"f": "c2130837dea1.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Podocarpus_Milanjianus.jpg",
+"page": "Podocarpus_milanjianus",
+"u": "8/8d/Podocarpus_Milanjianus.jpg/330px-Podocarpus_Milanjianus.jpg",
+"wiki": "Podocarpus milanjianus"
 },
 "podoces-panderi": {
 "a": "Flickr user Alastair Rae . Photo uploaded to commons by user ltshears",
@@ -34882,6 +36224,16 @@
 "u": "inaturalist/3918681",
 "wiki": "Potamogeton crispus"
 },
+"potamogeton-epihydrus": {
+"a": "Edward G. Voss",
+"f": "b60096b6cc88.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Potamogeton_epihydrus_NRCS-1.jpg",
+"page": "Potamogeton_epihydrus",
+"u": "3/30/Potamogeton_epihydrus_NRCS-1.jpg/330px-Potamogeton_epihydrus_NRCS-1.jpg",
+"wiki": "Potamogeton epihydrus"
+},
 "potamogeton-foliosus": {
 "a": "Robert H. Mohlenbrock",
 "f": "4eec35d71393.webp",
@@ -34891,6 +36243,16 @@
 "page": "Potamogeton_foliosus",
 "u": "0/04/Potamogeton_foliosus_NRCS-1.jpg/330px-Potamogeton_foliosus_NRCS-1.jpg",
 "wiki": "Potamogeton foliosus"
+},
+"potamogeton-gramineus": {
+"a": "pellaea",
+"f": "5d47cc5c6adf.webp",
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Potamogeton_gramineus_%283817604665%29.jpg",
+"page": "Potamogeton_gramineus",
+"u": "4/4b/Potamogeton_gramineus_%283817604665%29.jpg/330px-Potamogeton_gramineus_%283817604665%29.jpg",
+"wiki": "Potamogeton gramineus"
 },
 "potamogeton-lucens": {
 "a": "Christian Fischer",
@@ -34911,6 +36273,16 @@
 "page": "Potamogeton_nodosus",
 "u": "6/67/Potamogeton_nodosus_kz06.jpg/330px-Potamogeton_nodosus_kz06.jpg",
 "wiki": "Potamogeton nodosus"
+},
+"potamogeton-richardsonii": {
+"a": "Robert H. Mohlenbrock",
+"f": "dde88299478d.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Potamogeton_richardsonii.jpg",
+"page": "Potamogeton_richardsonii",
+"u": "6/6f/Potamogeton_richardsonii.jpg/330px-Potamogeton_richardsonii.jpg",
+"wiki": "Potamogeton richardsonii"
 },
 "potentilla-indica": {
 "a": "Famartin",
@@ -36219,6 +37591,28 @@
 "u": "c/cf/Pears.jpg/330px-Pears.jpg",
 "wiki": "Pyrus"
 },
+"pyrus-communis": {
+"a": "Keith Weller",
+"f": "1ee3c8885fb8.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Pears.jpg",
+"page": "Pyrus_communis",
+"u": "c/cf/Pears.jpg/330px-Pears.jpg",
+"wiki": "Pyrus communis"
+},
+"pyrus-salicifolia": {
+"a": "wlcutler",
+"f": "c48414d485fa.webp",
+"l": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"p": "https://openverse.org/image/c394661c-00e0-45fb-a93a-933d694af569",
+"page": "Pyrus_salicifolia",
+"s": "Openverse",
+"src": "openverse",
+"u": "openverse/c394661c-00e0-45fb-a93a-933d694af569",
+"wiki": "Pyrus salicifolia"
+},
 "python-bivittatus": {
 "a": "Tigerpython",
 "f": "95bacfd146fe.webp",
@@ -36268,6 +37662,36 @@
 "page": "Qualea",
 "u": "b/b6/Qualea_dichotoma.jpg/330px-Qualea_dichotoma.jpg",
 "wiki": "Qualea"
+},
+"qualea-cordata": {
+"a": "João Medeiros",
+"f": "2fdc4b636fcd.webp",
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Qualea_dichotoma.jpg",
+"page": "Qualea_cordata",
+"u": "b/b6/Qualea_dichotoma.jpg/330px-Qualea_dichotoma.jpg",
+"wiki": "Qualea cordata"
+},
+"qualea-multiflora": {
+"a": "Biodiversity Heritage Library",
+"f": "6fe8bad9e200.webp",
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Flickr_-_BioDivLibrary_-_n80_w1150_%283%29.jpg",
+"page": "Qualea_multiflora",
+"u": "d/dd/Flickr_-_BioDivLibrary_-_n80_w1150_%283%29.jpg/330px-Flickr_-_BioDivLibrary_-_n80_w1150_%283%29.jpg",
+"wiki": "Qualea multiflora"
+},
+"qualea-parviflora": {
+"a": "João Medeiros",
+"f": "68ce3cce4708.webp",
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Flickr_-_Jo%C3%A3o_de_Deus_Medeiros_-_Qualea_parviflora_%281%29.jpg",
+"page": "Qualea_parviflora",
+"u": "1/19/Flickr_-_Jo%C3%A3o_de_Deus_Medeiros_-_Qualea_parviflora_%281%29.jpg/330px-Flickr_-_Jo%C3%A3o_de_Deus_Medeiros_-_Qualea_parviflora_%281%29.jpg",
+"wiki": "Qualea parviflora"
 },
 "quercus": {
 "a": "docentjoyce",
@@ -36381,6 +37805,16 @@
 "u": "3/37/Quercus_buckleyi_leaves.jpg/330px-Quercus_buckleyi_leaves.jpg",
 "wiki": "Quercus buckleyi"
 },
+"quercus-castanea": {
+"a": "Dick Culbert",
+"f": "d3cb1c8d40fe.webp",
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:028_quercus_castanea.jpg",
+"page": "Quercus_castanea",
+"u": "8/87/028_quercus_castanea.jpg/330px-028_quercus_castanea.jpg",
+"wiki": "Quercus castanea"
+},
 "quercus-castaneifolia": {
 "a": "User:Mmparedes",
 "f": "3d470ae6f7c3.webp",
@@ -36430,6 +37864,16 @@
 "page": "Quercus_cornelius-mulleri",
 "u": "e/ef/Muller_oak_%28Quercus_cornelius-mulleri%29%3B_Barker_Dam_Trail.jpg/330px-Muller_oak_%28Quercus_cornelius-mulleri%29%3B_Barker_Dam_Trail.jpg",
 "wiki": "Quercus cornelius-mulleri"
+},
+"quercus-crassifolia": {
+"a": "Awinch1001",
+"f": "0bebbc4b96b2.webp",
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Quercus_crassifolia_UC_Davis_Arboretum_05.jpg",
+"page": "Quercus_crassifolia",
+"u": "a/a9/Quercus_crassifolia_UC_Davis_Arboretum_05.jpg/330px-Quercus_crassifolia_UC_Davis_Arboretum_05.jpg",
+"wiki": "Quercus crassifolia"
 },
 "quercus-douglasii": {
 "a": "Awinch1001",
@@ -36555,6 +37999,16 @@
 "u": "8/86/Quercus_Havardii.jpg/330px-Quercus_Havardii.jpg",
 "wiki": "Quercus havardii"
 },
+"quercus-hemisphaerica": {
+"a": "homeredwardprice",
+"f": "535ba1f5325a.webp",
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Quercus_hemisphaerica.gif",
+"page": "Quercus_hemisphaerica",
+"u": "d/df/Quercus_hemisphaerica.gif/330px-Quercus_hemisphaerica.gif",
+"wiki": "Quercus hemisphaerica"
+},
 "quercus-hypoleucoides": {
 "a": "Patrick Alexander from Las Cruces, NM",
 "f": "ecf82613bd2a.webp",
@@ -36564,6 +38018,16 @@
 "page": "Quercus_hypoleucoides",
 "u": "3/32/Quercus_hypoleucoides_-_Flickr_-_aspidoscelis_%281%29.jpg/330px-Quercus_hypoleucoides_-_Flickr_-_aspidoscelis_%281%29.jpg",
 "wiki": "Quercus hypoleucoides"
+},
+"quercus-ilex": {
+"a": "Jean-Pol GRANDMONT",
+"f": "dcb2242e0b8d.webp",
+"l": "CC BY 3.0",
+"lu": "https://creativecommons.org/licenses/by/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Quercus_ilex_JPG1.jpg",
+"page": "Quercus_ilex",
+"u": "8/81/Quercus_ilex_JPG1.jpg/330px-Quercus_ilex_JPG1.jpg",
+"wiki": "Quercus ilex"
 },
 "quercus-ilicifolia": {
 "a": "Choess",
@@ -36637,6 +38101,16 @@
 "u": "5/58/AmericanTurkeyOakLeaves.jpg/330px-AmericanTurkeyOakLeaves.jpg",
 "wiki": "Quercus laevis"
 },
+"quercus-laurina": {
+"a": "Krzysztof Golik",
+"f": "dc145807b97a.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Quercus_laurina_in_Hackfalls_Arboretum_%282%29.jpg",
+"page": "Quercus_laurina",
+"u": "d/d5/Quercus_laurina_in_Hackfalls_Arboretum_%282%29.jpg/330px-Quercus_laurina_in_Hackfalls_Arboretum_%282%29.jpg",
+"wiki": "Quercus laurina"
+},
 "quercus-lobata": {
 "a": "Awinch1001",
 "f": "110afc08bf0a.webp",
@@ -36646,6 +38120,27 @@
 "page": "Quercus_lobata",
 "u": "7/7b/Quercus_lobata_Mount_Diablo_near_North_Gate_Road_1.jpg/330px-Quercus_lobata_Mount_Diablo_near_North_Gate_Road_1.jpg",
 "wiki": "Quercus lobata"
+},
+"quercus-longinux": {
+"a": "呂一起(Lu i-chi)",
+"f": "74ef2547856d.webp",
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Quercus_Longinux.jpg",
+"page": "Quercus_longinux",
+"u": "8/87/Quercus_Longinux.jpg/330px-Quercus_Longinux.jpg",
+"wiki": "Quercus longinux"
+},
+"quercus-lyrata": {
+"a": "Michael Rivera",
+"f": "976fb30824fc.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:VSU_Quad_Tree_26.JPG",
+"page": "Quercus_lyrata",
+"src": "wikidata-p18",
+"u": "5/5a/VSU_Quad_Tree_26.JPG/330px-VSU_Quad_Tree_26.JPG",
+"wiki": "Quercus lyrata"
 },
 "quercus-macranthera": {
 "a": "shioshvili at Flickr",
@@ -36717,6 +38212,16 @@
 "u": "7/77/Chestnut_Oak_in_Weiser_State_Forest.JPG/330px-Chestnut_Oak_in_Weiser_State_Forest.JPG",
 "wiki": "Quercus montana"
 },
+"quercus-morii": {
+"a": "Cheng Te Hsu",
+"f": "7e3631cba255.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Quercus_Morii.jpg",
+"page": "Quercus_morii",
+"u": "9/99/Quercus_Morii.jpg/330px-Quercus_Morii.jpg",
+"wiki": "Quercus morii"
+},
 "quercus-muehlenbergii": {
 "a": "Vojtěch Zavadil",
 "f": "e7af85bc0dbd.webp",
@@ -36738,6 +38243,16 @@
 "src": "inaturalist",
 "u": "inaturalist/107539116",
 "wiki": "Quercus nigra"
+},
+"quercus-obtusata": {
+"a": "Krzysztof Golik",
+"f": "330420d75996.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Quercus_obtusata_in_Hackfalls_Arboretum_%282%29.jpg",
+"page": "Quercus_obtusata",
+"u": "1/18/Quercus_obtusata_in_Hackfalls_Arboretum_%282%29.jpg/330px-Quercus_obtusata_in_Hackfalls_Arboretum_%282%29.jpg",
+"wiki": "Quercus obtusata"
 },
 "quercus-oglethorpensis": {
 "a": "Bruce Kirchoff from Greensboro, NC, USA",
@@ -36861,6 +38376,16 @@
 "u": "f/f8/Houston_campsite_oak.jpg/330px-Houston_campsite_oak.jpg",
 "wiki": "Quercus stellata"
 },
+"quercus-stenophylloides": {
+"a": "懶鋼砲",
+"f": "c18c250e9cfb.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Arisan_Oak_2016.png",
+"page": "Quercus_stenophylloides",
+"u": "a/a5/Arisan_Oak_2016.png/330px-Arisan_Oak_2016.png",
+"wiki": "Quercus stenophylloides"
+},
 "quercus-suber": {
 "a": "Kent Wang from London, United Kingdom",
 "f": "9d5dd7a9b2ad.webp",
@@ -36881,6 +38406,16 @@
 "u": "4/46/Quercus_texana_kz04.jpg/330px-Quercus_texana_kz04.jpg",
 "wiki": "Quercus texana"
 },
+"quercus-trojana": {
+"a": "Orjen",
+"f": "5dd53a156e98.webp",
+"l": "CC BY-SA 3.0",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/",
+"p": "https://commons.wikimedia.org/wiki/File:Quercus_trojana_Jevremovac.JPG",
+"page": "Quercus_trojana",
+"u": "7/76/Quercus_trojana_Jevremovac.JPG/330px-Quercus_trojana_Jevremovac.JPG",
+"wiki": "Quercus trojana"
+},
 "quercus-turbinella": {
 "a": "Boboaktree",
 "f": "13393deddb76.webp",
@@ -36890,6 +38425,16 @@
 "page": "Quercus_turbinella",
 "u": "f/f2/Quercus_turbinella_in_central_Arziona_.jpg/330px-Quercus_turbinella_in_central_Arziona_.jpg",
 "wiki": "Quercus turbinella"
+},
+"quercus-variabilis": {
+"a": "chiuluan",
+"f": "4387bfe8938d.webp",
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Quercus_Variabilis.jpg",
+"page": "Quercus_variabilis",
+"u": "a/ae/Quercus_Variabilis.jpg/330px-Quercus_Variabilis.jpg",
+"wiki": "Quercus variabilis"
 },
 "quercus-vaseyana": {
 "a": "homeredwardprice",
@@ -37475,6 +39020,16 @@
 "u": "e/ea/Rhizophora_mucronata_Propagules.jpg/330px-Rhizophora_mucronata_Propagules.jpg",
 "wiki": "Rhizophora mucronata"
 },
+"rhizophora-stylosa": {
+"a": "Putra Mahanaim Tampubolon",
+"f": "9b0964d99cec.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Rhizopora_stylosa_Found_in_Mangrove_of_Cilintang%2C_Taman_Nasional_Ujung_Kulon%2C_Banten.jpg",
+"page": "Rhizophora_stylosa",
+"u": "1/17/Rhizopora_stylosa_Found_in_Mangrove_of_Cilintang%2C_Taman_Nasional_Ujung_Kulon%2C_Banten.jpg/330px-Rhizopora_stylosa_Found_in_Mangrove_of_Cilintang%2C_Taman_Nasional_Ujung_Kulon%2C_Banten.jpg",
+"wiki": "Rhizophora stylosa"
+},
 "rhodiola-rhodantha": {
 "a": "Hectonichus",
 "f": "14313cbbd749.webp",
@@ -37494,6 +39049,16 @@
 "page": "Rhododendron",
 "u": "e/e0/Alpenroos.jpg/330px-Alpenroos.jpg",
 "wiki": "Rhododendron"
+},
+"rhododendron-buxifolium": {
+"a": "Dick Culbert from Gibsons, B.C., Canada",
+"f": "2283a104a428.webp",
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Rhododendron_buxifolium_%2814011699255%29.jpg",
+"page": "Rhododendron_buxifolium",
+"u": "e/e2/Rhododendron_buxifolium_%2814011699255%29.jpg/330px-Rhododendron_buxifolium_%2814011699255%29.jpg",
+"wiki": "Rhododendron buxifolium"
 },
 "rhododendron-calendulaceum": {
 "a": "User:Arx Fortis",
@@ -37534,6 +39099,26 @@
 "page": "Rhododendron_caucasicum",
 "u": "a/ae/Rhododendron_caucasicum_in_Sochi1.jpg/330px-Rhododendron_caucasicum_in_Sochi1.jpg",
 "wiki": "Rhododendron caucasicum"
+},
+"rhododendron-ericoides": {
+"a": "Sandy__R from Scotland, UK",
+"f": "69f213288fc5.webp",
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Rhododendron_ericoides_%288234794482%29.jpg",
+"page": "Rhododendron_ericoides",
+"u": "3/3d/Rhododendron_ericoides_%288234794482%29.jpg/330px-Rhododendron_ericoides_%288234794482%29.jpg",
+"wiki": "Rhododendron ericoides"
+},
+"rhododendron-fallacinum": {
+"a": "Eric in SF",
+"f": "a77918e8732f.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Rhododendron_fallacinum_%28cropped%29.jpg",
+"page": "Rhododendron_fallacinum",
+"u": "1/11/Rhododendron_fallacinum_%28cropped%29.jpg/330px-Rhododendron_fallacinum_%28cropped%29.jpg",
+"wiki": "Rhododendron fallacinum"
 },
 "rhododendron-ferrugineum": {
 "a": "Bernard DUPONT from FRANCE",
@@ -37614,6 +39199,16 @@
 "page": "Rhododendron_prinophyllum",
 "u": "6/62/Roseshell_Azelea_R_rinophyllum_singles.jpg/330px-Roseshell_Azelea_R_rinophyllum_singles.jpg",
 "wiki": "Rhododendron roseum"
+},
+"rhododendron-rugosum": {
+"a": "Dick Culbert",
+"f": "f838acfd7af1.webp",
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Rhododendron_rugosum_%2814008539012%29.jpg",
+"page": "Rhododendron_rugosum",
+"u": "7/7c/Rhododendron_rugosum_%2814008539012%29.jpg/330px-Rhododendron_rugosum_%2814008539012%29.jpg",
+"wiki": "Rhododendron rugosum"
 },
 "rhombomys-opimus": {
 "a": "Yuriy75",
@@ -38713,6 +40308,16 @@
 "u": "0/00/Salix_alba_Morton.jpg/330px-Salix_alba_Morton.jpg",
 "wiki": "Salix"
 },
+"salix-alaxensis": {
+"a": "Dominique M. Collet, US Fish and Wildlife Service",
+"f": "8eeeec59b808.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Salix_alaxensis_-_summer.jpg",
+"page": "Salix_alaxensis",
+"u": "e/ec/Salix_alaxensis_-_summer.jpg/330px-Salix_alaxensis_-_summer.jpg",
+"wiki": "Salix alaxensis"
+},
 "salix-alba": {
 "a": "MPF",
 "f": "d8428a2e13da.webp",
@@ -38765,6 +40370,16 @@
 "u": "1/18/Ch%C3%A2teau_de_Chenonceau_-_jardin_Russell-Page_%2801%29.jpg/330px-Ch%C3%A2teau_de_Chenonceau_-_jardin_Russell-Page_%2801%29.jpg",
 "wiki": "Salix babylonica"
 },
+"salix-barrattiana": {
+"a": "calebcatto",
+"f": "e8c1ccb7a84e.webp",
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Salix_barrattiana.jpg",
+"page": "Salix_barrattiana",
+"u": "1/1b/Salix_barrattiana.jpg/330px-Salix_barrattiana.jpg",
+"wiki": "Salix barrattiana"
+},
 "salix-bebbiana": {
 "a": "Matt Lavin",
 "f": "f82682bfd8eb.webp",
@@ -38776,6 +40391,16 @@
 "src": "openverse",
 "u": "openverse/e3b8e6cc-0dde-461e-ad76-689b0b35c0e3",
 "wiki": "Salix bebbiana"
+},
+"salix-boothii": {
+"a": "Matt Lavin",
+"f": "100ef8467361.webp",
+"l": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Salix_boothii.jpg",
+"page": "Salix_boothii",
+"u": "d/d5/Salix_boothii.jpg/330px-Salix_boothii.jpg",
+"wiki": "Salix boothii"
 },
 "salix-candida": {
 "a": "aarongunnar",
@@ -38809,6 +40434,26 @@
 "u": "0/02/Salix_caroliniana.jpg/330px-Salix_caroliniana.jpg",
 "wiki": "Salix caroliniana"
 },
+"salix-cinerea": {
+"a": "BCB",
+"f": "c09f7d74aa88.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Salix_cinerea_Habitus_in_spring_Germany.jpg",
+"page": "Salix_cinerea",
+"u": "5/53/Salix_cinerea_Habitus_in_spring_Germany.jpg/330px-Salix_cinerea_Habitus_in_spring_Germany.jpg",
+"wiki": "Salix cinerea"
+},
+"salix-commutata": {
+"a": "Mount Rainier National Park from Ashford, WA, United States",
+"f": "0c26d2a2c3ea.webp",
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Undergreen_Willow_%2818940729446%29.jpg",
+"page": "Salix_commutata",
+"u": "a/a4/Undergreen_Willow_%2818940729446%29.jpg/330px-Undergreen_Willow_%2818940729446%29.jpg",
+"wiki": "Salix commutata"
+},
 "salix-discolor": {
 "a": "bobkennedy",
 "f": "12a8c7509a20.webp",
@@ -38830,6 +40475,16 @@
 "page": "Salix_drummondiana",
 "u": "c/c3/Salix_drummondiana%2C_by_Mary_Vaux_Walcott.jpg/330px-Salix_drummondiana%2C_by_Mary_Vaux_Walcott.jpg",
 "wiki": "Salix drummondiana"
+},
+"salix-eastwoodiae": {
+"a": "Matt Lavin from Bozeman, Montana, USA",
+"f": "80fb806668c1.webp",
+"l": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Salix_eastwoodiae_%2823987999513%29.jpg",
+"page": "Salix_eastwoodiae",
+"u": "d/d2/Salix_eastwoodiae_%2823987999513%29.jpg/330px-Salix_eastwoodiae_%2823987999513%29.jpg",
+"wiki": "Salix eastwoodiae"
 },
 "salix-eriocephala": {
 "a": "Matt Lavin",
@@ -38880,6 +40535,16 @@
 "page": "Salix_gooddingii",
 "u": "9/9d/Salix_gooddingii_1.jpg/330px-Salix_gooddingii_1.jpg",
 "wiki": "Salix gooddingii"
+},
+"salix-hastata": {
+"a": "Maja Dumat",
+"f": "4df806219472.webp",
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"p": "https://commons.wikimedia.org/wiki/File:Spie%C3%9F-Weide_%28Salix_hastata%29.jpg",
+"page": "Salix_hastata",
+"u": "d/db/Spie%C3%9F-Weide_%28Salix_hastata%29.jpg/330px-Spie%C3%9F-Weide_%28Salix_hastata%29.jpg",
+"wiki": "Salix hastata"
 },
 "salix-humilis": {
 "a": "Robert H. Mohlenbrock. USDA NRCS. 1995. Northeast wetland flora: Field office guide to plant species. Northeast National Technical Center, Chester. Courtesy of USDA NRCS Wetland Science Institute.",
@@ -38934,6 +40599,16 @@
 "u": "6/6f/Salix_eriocephala_var._watsonii_%284017950457%29.jpg/330px-Salix_eriocephala_var._watsonii_%284017950457%29.jpg",
 "wiki": "Salix lutea"
 },
+"salix-monticola": {
+"a": "Sogning Norway",
+"f": "1c4dcdfb3df3.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:DSC08202selje.jpg",
+"page": "Salix_monticola",
+"u": "a/a7/DSC08202selje.jpg/330px-DSC08202selje.jpg",
+"wiki": "Salix monticola"
+},
 "salix-myricoides": {
 "a": "Sarah Johnson",
 "f": "529f6e1332f3.webp",
@@ -38943,6 +40618,16 @@
 "page": "Salix_myricoides",
 "u": "b/b7/Salix_myricoides_47054991.jpg/330px-Salix_myricoides_47054991.jpg",
 "wiki": "Salix myricoides"
+},
+"salix-myrsinifolia": {
+"a": "HermannSchachner",
+"f": "12752332fa32.webp",
+"l": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"p": "https://commons.wikimedia.org/wiki/File:Salix_myrsinifolia_%28Schwarz-Weide%29_IMG_4622.JPG",
+"page": "Salix_myrsinifolia",
+"u": "f/f4/Salix_myrsinifolia_%28Schwarz-Weide%29_IMG_4622.JPG/330px-Salix_myrsinifolia_%28Schwarz-Weide%29_IMG_4622.JPG",
+"wiki": "Salix myrsinifolia"
 },
 "salix-nigra": {
 "a": "Bruce Marlin",
@@ -38954,6 +40639,36 @@
 "u": "f/fe/Salix_nigra_Morton_180-88-3.jpg/330px-Salix_nigra_Morton_180-88-3.jpg",
 "wiki": "Salix nigra"
 },
+"salix-pentandra": {
+"a": "MPF",
+"f": "d087649c8977.webp",
+"l": "CC BY 2.5",
+"lu": "https://creativecommons.org/licenses/by/2.5",
+"p": "https://commons.wikimedia.org/wiki/File:Salix_pentandra0.jpg",
+"page": "Salix_pentandra",
+"u": "f/f9/Salix_pentandra0.jpg/330px-Salix_pentandra0.jpg",
+"wiki": "Salix pentandra"
+},
+"salix-petrophila": {
+"a": "Patrick Alexander from Las Cruces, NM",
+"f": "1e3731ddc582.webp",
+"l": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"p": "https://commons.wikimedia.org/wiki/File:Salix_petrophila_-_Flickr_-_aspidoscelis_%282%29.jpg",
+"page": "Salix_petrophila",
+"u": "c/ce/Salix_petrophila_-_Flickr_-_aspidoscelis_%282%29.jpg/330px-Salix_petrophila_-_Flickr_-_aspidoscelis_%282%29.jpg",
+"wiki": "Salix petrophila"
+},
+"salix-phylicifolia": {
+"a": "Daderot",
+"f": "77e465be4e70.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Salix_phylicifolia_-_Berlin_Botanical_Garden_-_IMG_8474.JPG",
+"page": "Salix_phylicifolia",
+"u": "3/3a/Salix_phylicifolia_-_Berlin_Botanical_Garden_-_IMG_8474.JPG/330px-Salix_phylicifolia_-_Berlin_Botanical_Garden_-_IMG_8474.JPG",
+"wiki": "Salix phylicifolia"
+},
 "salix-planifolia": {
 "a": "Ansgar Walk",
 "f": "17fda3e1fa83.webp",
@@ -38963,6 +40678,36 @@
 "page": "Salix_planifolia",
 "u": "3/37/Salix_planifolia_2001-07-15.jpg/330px-Salix_planifolia_2001-07-15.jpg",
 "wiki": "Salix planifolia"
+},
+"salix-reticulata": {
+"a": "Carl Axel Magnus Lindman",
+"f": "c5774268d71a.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Salix_reticulata_n%C3%A4tvide.jpg",
+"page": "Salix_reticulata",
+"u": "5/51/Salix_reticulata_n%C3%A4tvide.jpg/330px-Salix_reticulata_n%C3%A4tvide.jpg",
+"wiki": "Salix reticulata"
+},
+"salix-richardsonii": {
+"a": "Hooker, W.J",
+"f": "943d391fb24b.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Salix_richardsonii_Hook.jpg",
+"page": "Salix_richardsonii",
+"u": "b/ba/Salix_richardsonii_Hook.jpg/330px-Salix_richardsonii_Hook.jpg",
+"wiki": "Salix richardsonii"
+},
+"salix-rosmarinifolia": {
+"a": "Meneerke bloem",
+"f": "10d79d93ded3.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Salix_rosmarinifolia01.jpg",
+"page": "Salix_rosmarinifolia",
+"u": "6/63/Salix_rosmarinifolia01.jpg/330px-Salix_rosmarinifolia01.jpg",
+"wiki": "Salix rosmarinifolia"
 },
 "salix-scouleriana": {
 "a": "Dave Powell, USDA Forest Service, United States",
@@ -39936,6 +41681,27 @@
 "page": "Sempervivum",
 "u": "c/ca/Sempervirum_tectorum1.jpg/330px-Sempervirum_tectorum1.jpg",
 "wiki": "Sempervivum"
+},
+"sempervivum-arachnoideum": {
+"a": "Schnobby",
+"f": "50229ecc3998.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Sempervivum_arachnoideum.jpg",
+"page": "Sempervivum_arachnoideum",
+"u": "0/0f/Sempervivum_arachnoideum.jpg/330px-Sempervivum_arachnoideum.jpg",
+"wiki": "Sempervivum arachnoideum"
+},
+"sempervivum-tectorum": {
+"a": "Victor M. Vicente Selvas",
+"f": "298c8388dd62.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Matafoc_flor_8_agost06_050.jpg",
+"page": "Sempervivum_tectorum",
+"src": "wikidata-p18",
+"u": "5/5e/Matafoc_flor_8_agost06_050.jpg/330px-Matafoc_flor_8_agost06_050.jpg",
+"wiki": "Sempervivum tectorum"
 },
 "senecio-flaccidus": {
 "a": "User:Stan Shebs",
@@ -41333,6 +43099,96 @@
 "u": "2/22/Sphagnum.flexuosum.jpg/330px-Sphagnum.flexuosum.jpg",
 "wiki": "Sphagnum"
 },
+"sphagnum-centrale": {
+"a": "HermannSchachner",
+"f": "b4bc238db67e.webp",
+"l": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"p": "https://commons.wikimedia.org/wiki/File:Sphagnum_centrale_%28b%2C_145655-482731%29_0120.JPG",
+"page": "Sphagnum_centrale",
+"u": "9/9f/Sphagnum_centrale_%28b%2C_145655-482731%29_0120.JPG/330px-Sphagnum_centrale_%28b%2C_145655-482731%29_0120.JPG",
+"wiki": "Sphagnum centrale"
+},
+"sphagnum-cuspidatum": {
+"a": "BerndH",
+"f": "68ce521e28f6.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Sphagnum_cuspidatum_100911b.JPG",
+"page": "Sphagnum_cuspidatum",
+"u": "0/00/Sphagnum_cuspidatum_100911b.JPG/330px-Sphagnum_cuspidatum_100911b.JPG",
+"wiki": "Sphagnum cuspidatum"
+},
+"sphagnum-denticulatum": {
+"a": "Leonhard Lenz",
+"f": "21a6a768acaf.webp",
+"l": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"p": "https://commons.wikimedia.org/wiki/File:Sphagnum_denticulatum_at_Sphagnum_cultivation_at_Universit%C3%A4t_Greifswald_2023-06-11_03.jpg",
+"page": "Sphagnum_denticulatum",
+"u": "4/4d/Sphagnum_denticulatum_at_Sphagnum_cultivation_at_Universit%C3%A4t_Greifswald_2023-06-11_03.jpg/330px-Sphagnum_denticulatum_at_Sphagnum_cultivation_at_Universit%C3%A4t_Greifswald_2023-06-11_03.jpg",
+"wiki": "Sphagnum denticulatum"
+},
+"sphagnum-fallax": {
+"a": "Kristian Peters -- Fabelfroh 14:51, 7 September 2007 (UTC)",
+"f": "332e2302f4b6.webp",
+"l": "CC BY-SA 3.0",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/",
+"p": "https://commons.wikimedia.org/wiki/File:Sphagnum_fallax.jpeg",
+"page": "Sphagnum_fallax",
+"u": "8/8f/Sphagnum_fallax.jpeg/330px-Sphagnum_fallax.jpeg",
+"wiki": "Sphagnum fallax"
+},
+"sphagnum-fimbriatum": {
+"a": "HermannSchachner",
+"f": "34691623b5d9.webp",
+"l": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"p": "https://commons.wikimedia.org/wiki/File:Sphagnum_fimbriatum_%28c%2C_150553-484754%29_7073.JPG",
+"page": "Sphagnum_fimbriatum",
+"u": "5/56/Sphagnum_fimbriatum_%28c%2C_150553-484754%29_7073.JPG/330px-Sphagnum_fimbriatum_%28c%2C_150553-484754%29_7073.JPG",
+"wiki": "Sphagnum fimbriatum"
+},
+"sphagnum-magellanicum": {
+"a": "Kristian Peters -- Fabelfroh 15:11, 5 September 2007 (UTC)",
+"f": "3ea1264fb4a9.webp",
+"l": "CC BY-SA 3.0",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/",
+"p": "https://commons.wikimedia.org/wiki/File:Sphagnum_magellanicum.jpeg",
+"page": "Sphagnum_magellanicum",
+"u": "b/b4/Sphagnum_magellanicum.jpeg/330px-Sphagnum_magellanicum.jpeg",
+"wiki": "Sphagnum magellanicum"
+},
+"sphagnum-palustre": {
+"a": "James K. Lindsey",
+"f": "e433983ed4e5.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Sphagnum.palustre.-.lindsey.jpg",
+"page": "Sphagnum_palustre",
+"u": "d/d7/Sphagnum.palustre.-.lindsey.jpg/330px-Sphagnum.palustre.-.lindsey.jpg",
+"wiki": "Sphagnum palustre"
+},
+"sphagnum-papillosum": {
+"a": "James K. Lindsey",
+"f": "92d79628f68c.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Sphagnum.papillosum.2.jpg",
+"page": "Sphagnum_papillosum",
+"u": "3/33/Sphagnum.papillosum.2.jpg/330px-Sphagnum.papillosum.2.jpg",
+"wiki": "Sphagnum papillosum"
+},
+"sphagnum-rubellum": {
+"a": "Kjell Ivar Flatberg/NTNU Vitskapsmuseet",
+"f": "c8e5ec3cf356.webp",
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Raudtorvmose_%28Sphagnum_rubellum%29.jpg",
+"page": "Sphagnum_rubellum",
+"u": "a/a1/Raudtorvmose_%28Sphagnum_rubellum%29.jpg/330px-Raudtorvmose_%28Sphagnum_rubellum%29.jpg",
+"wiki": "Sphagnum rubellum"
+},
 "spharagemon-campestris": {
 "a": "Ranger Robb",
 "f": "f5e8185de4cb.webp",
@@ -41722,6 +43578,16 @@
 "u": "1/11/Spartina_foliosa.jpg/330px-Spartina_foliosa.jpg",
 "wiki": "Sporobolus foliosus"
 },
+"sporobolus-ioclados": {
+"a": "Krzysztof Ziarnek, Kenraiz",
+"f": "435c7e14f39a.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Sporobolus_ioclados_kz02.jpg",
+"page": "Sporobolus_ioclados",
+"u": "0/08/Sporobolus_ioclados_kz02.jpg/330px-Sporobolus_ioclados_kz02.jpg",
+"wiki": "Sporobolus ioclados"
+},
 "sporobolus-pyramidalis": {
 "a": "Harry Rose from South West Rocks, Australia",
 "f": "40dd08b3d409.webp",
@@ -41741,6 +43607,16 @@
 "page": "Sporobolus_schoenoides",
 "u": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Crypsis_schoenoides.jpg",
 "wiki": "Sporobolus schoenoides"
+},
+"sporobolus-spicatus": {
+"a": "Blondeau, Alexandre; Fourier, Jean Baptiste Joseph; France.; France.; France.; Institut d'Egypte (1798-1801); Jacotin, Pierre; Jollois, Jean Baptiste Prosper; Jomard, Edme-François; Monge, Gaspard; Napoleon; Tresca, Salvadore; Villoteau, Guillaume André",
+"f": "c50754663cc7.webp",
+"l": "Public domain",
+"lu": "",
+"p": "https://commons.wikimedia.org/wiki/File:Description_de_l%27%C3%89gypte_%28Pl._10%29_%289301605394%29.jpg",
+"page": "Sporobolus_spicatus",
+"u": "1/15/Description_de_l%27%C3%89gypte_%28Pl._10%29_%289301605394%29.jpg/330px-Description_de_l%27%C3%89gypte_%28Pl._10%29_%289301605394%29.jpg",
+"wiki": "Sporobolus spicatus"
 },
 "sporobolus-virginicus": {
 "a": "Forest & Kim Starr",
@@ -42656,6 +44532,16 @@
 "u": "a/a6/Syzygium_glenum_raintrees.jpg/330px-Syzygium_glenum_raintrees.jpg",
 "wiki": "Syzygium glenum"
 },
+"syzygium-hemilamprum": {
+"a": "Poyt448 Peter Woodard",
+"f": "c6a60b5d8710.webp",
+"l": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"p": "https://commons.wikimedia.org/wiki/File:Acmena_hemilampra_-_leaves.JPG",
+"page": "Syzygium_hemilamprum",
+"u": "6/69/Acmena_hemilampra_-_leaves.JPG/330px-Acmena_hemilampra_-_leaves.JPG",
+"wiki": "Syzygium hemilamprum"
+},
 "syzygium-malaccense": {
 "a": "Crisco 1492",
 "f": "afb889f0cd12.webp",
@@ -42665,6 +44551,16 @@
 "page": "Syzygium_malaccense",
 "u": "9/9e/Syzygium_malaccense%2C_Mangunharjo_Orchard%2C_Dlingo%2C_Yogyakarta.jpg/330px-Syzygium_malaccense%2C_Mangunharjo_Orchard%2C_Dlingo%2C_Yogyakarta.jpg",
 "wiki": "Syzygium malaccense"
+},
+"syzygium-sayeri": {
+"a": "B. Gray",
+"f": "ec727b3ce69a.webp",
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Syzygium-sayeri-flowers-ALA.jpg",
+"page": "Syzygium_sayeri",
+"u": "5/52/Syzygium-sayeri-flowers-ALA.jpg/330px-Syzygium-sayeri-flowers-ALA.jpg",
+"wiki": "Syzygium sayeri"
 },
 "tabernaemontana-divaricata": {
 "a": "SKsiddhartthan",
@@ -44370,6 +46266,38 @@
 "u": "3/37/Triodia_hummock_grassland.jpg/330px-Triodia_hummock_grassland.jpg",
 "wiki": "Triodia (plant)"
 },
+"triodia-basedowii": {
+"a": "Mark Marathon",
+"f": "36c53e1873c1.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Spinifex_circle.jpg",
+"page": "Triodia_basedowii",
+"u": "4/41/Spinifex_circle.jpg/330px-Spinifex_circle.jpg",
+"wiki": "Triodia basedowii"
+},
+"triodia-irritans": {
+"a": "Kym Nicolson",
+"f": "5b225cc3067c.webp",
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"p": "https://www.inaturalist.org/photos/56777368",
+"page": "Triodia_irritans",
+"s": "iNaturalist",
+"src": "inaturalist",
+"u": "inaturalist/56777368",
+"wiki": "Triodia irritans"
+},
+"triodia-pungens": {
+"a": "Hesperian",
+"f": "d056f1f47dcf.webp",
+"l": "CC BY-SA 3.0",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/",
+"p": "https://commons.wikimedia.org/wiki/File:Triodia_hummock_grassland.jpg",
+"page": "Triodia_pungens",
+"u": "3/37/Triodia_hummock_grassland.jpg/330px-Triodia_hummock_grassland.jpg",
+"wiki": "Triodia pungens"
+},
 "triphora-trianthophoros": {
 "a": "NC Orchid from North Carolina, USA",
 "f": "a5c736b3a258.webp",
@@ -44661,6 +46589,16 @@
 "page": "Typha_domingensis",
 "u": "8/8b/Typha_domingensis_4.jpg/330px-Typha_domingensis_4.jpg",
 "wiki": "Typha domingensis"
+},
+"typha-glauca": {
+"a": "Bobby McCabe",
+"f": "3beceb93623c.webp",
+"l": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Typha_%C3%97_glauca.jpg",
+"page": "Typha_%C3%97_glauca",
+"u": "0/0a/Typha_%C3%97_glauca.jpg/330px-Typha_%C3%97_glauca.jpg",
+"wiki": "Typha glauca"
 },
 "typha-latifolia": {
 "a": "Peter O'Connor aka anemoneprojectors from Stevenage, United Kingdom",
@@ -46500,6 +48438,16 @@
 "u": "8/8f/Weinmannia_tinctoria_flowers.JPG/330px-Weinmannia_tinctoria_flowers.JPG",
 "wiki": "Weinmannia"
 },
+"weinmannia-pinnata": {
+"a": "Stan Shebs",
+"f": "a6eaab3e60f0.webp",
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"p": "https://commons.wikimedia.org/wiki/File:Weinmannia_pinnata_1.jpg",
+"page": "Weinmannia_pinnata",
+"u": "5/51/Weinmannia_pinnata_1.jpg/330px-Weinmannia_pinnata_1.jpg",
+"wiki": "Weinmannia pinnata"
+},
 "welwitschia": {
 "a": "Thomas Schoch",
 "f": "b1b46c3048c4.webp",
@@ -46603,6 +48551,16 @@
 "src": "inaturalist",
 "u": "inaturalist/56159581",
 "wiki": "Xylopia"
+},
+"xylopia-parviflora": {
+"a": "Bernice gbetie",
+"f": "ca97e9b7653c.webp",
+"l": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"p": "https://commons.wikimedia.org/wiki/File:Fruit_du_Xylopia_parviflora.jpg",
+"page": "Xylopia_parviflora",
+"u": "4/47/Fruit_du_Xylopia_parviflora.jpg/330px-Fruit_du_Xylopia_parviflora.jpg",
+"wiki": "Xylopia parviflora"
 },
 "xylosandrus-crassiusculus": {
 "a": "Hulcr",
