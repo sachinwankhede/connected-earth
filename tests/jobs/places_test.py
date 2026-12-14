@@ -281,6 +281,8 @@ class Admission(Base):
         self.assertEqual(self.pl.admission(self.pl.places['p4']), [])   # pilot: missing data is allowed
         r = self.pl.update('p4', {'stage': None}); self.assertEqual((r['status'], r['reason']), ('refused', 'admission')); self.assertIn('no stored picture', ' '.join(r['errors']))
         RT.w(self.d, 'photos/places/places.json', {'p4': {'f': 'p4.jpg'}}); self.pl = P.Places(self.d)
+        r = self.pl.update('p4', {'stage': None}, dry=True); self.assertEqual((r['status'], r['reason']), ('refused', 'outline'))   # #1617
+        RT.w(self.d, 'data/outlines/p4.json', {'n': 'x', 'r': []}); self.pl = P.Places(self.d)
         self.assertEqual(self.pl.update('p4', {'stage': None}, dry=True)['status'], 'updated')
 
     def test_a_main_place_may_not_use_a_pilot_species_row(self):   # owner 12 Dec (#1443)

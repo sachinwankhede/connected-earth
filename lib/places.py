@@ -308,6 +308,8 @@ class Places:
             kind = lambda w: 'unsourced' if w.endswith('without evidence') else w.split(' ')[0]
             seen = {kind(w) for w in before} | {'links', 'species', 'plants'}; worse = [w for w in worse if kind(w) not in seen]
         if worse: return _res('update', 'refused', pid, dry, reason='admission', errors=worse)
+        if self.places[pid].get('stage') == 'pilot' and new.get('stage') != 'pilot' and not os.path.exists(os.path.join(self.root, 'data', 'outlines', pid + '.json')):   # a species is verified against the outline, so a place enters main only with one (#1617)
+            return _res('update', 'refused', pid, dry, reason='outline', errors=['a place needs an outline to enter main'])
         if not dry:
             self._promote_used(new); self._write(pid, new); self._record_area(self.places[pid], area, old_sp)
         return _res('update', 'updated', pid, dry)
