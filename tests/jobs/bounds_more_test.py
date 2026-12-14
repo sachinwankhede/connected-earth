@@ -148,4 +148,21 @@ class OsmLookup(unittest.TestCase):
         _, urls = self._find(e, {}); self.assertNotIn('bounded=1', urls[0]); self.assertNotIn('bounded=1', urls[1]); self.assertIn('bounded=1&viewbox=27.7000,-1.0000,30.7000,-4.0000', urls[2])
 
 
+class SetAsideTests(unittest.TestCase):
+    """#1617: a new outline whose place point lies more than 5 km outside it is not kept; the others are."""
+    def setUp(self): self._p, self._o = bm.places, bm.outline_for
+    def tearDown(self): bm.places, bm.outline_for = self._p, self._o
+    def test_far_point_is_set_aside(self):
+        ring = [c for xy in RING for c in xy]
+        es = [{'id': 'xnear', 'name': 'Near', 'lat': 0.05, 'lon': 0.05}, {'id': 'xfar', 'name': 'Far', 'lat': 1.0, 'lon': 1.0}]
+        with tempfile.TemporaryDirectory() as root:
+            for e in es: put(root, 'data/places/%s.json' % e['id'], e)
+            bm.places = lambda r=None: es; bm.outline_for = lambda e: ([ring], 'osm', None)
+            got, missing = bm.run(root=root, now=NOW)
+            self.assertEqual((got, [e['id'] for e in missing]), (1, ['xfar']))
+            self.assertTrue(os.path.exists(os.path.join(root, 'data/outlines/xnear.json')))
+            self.assertFalse(os.path.exists(os.path.join(root, 'data/outlines/xfar.json')))
+            self.assertTrue(orc.OutlineRecords(root).is_missing('xfar'))
+
+
 if __name__ == '__main__': unittest.main()
