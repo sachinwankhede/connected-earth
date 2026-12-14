@@ -2739,6 +2739,19 @@
 "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
 "source": "padus"
 },
+"himalaya": {
+"built": "2026-12-14T15:49:52.467178+00:00",
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"inputs": {
+"lat": 28.0,
+"lon": 86.7,
+"name": "Himalaya (Sagarmatha / Everest region)"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=3531450",
+"source": "osm"
+},
 "himaunakea": {
 "built": "2026-11-16T09:42:09.818273+00:00",
 "checkedAt": "2026-11-16T09:42:09.818273+00:00",
@@ -10443,6 +10456,19 @@
 "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
 "source": "padus"
 },
+"pnwrainforest": {
+"built": "2026-12-14T15:49:52.467178+00:00",
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"inputs": {
+"lat": 47.8,
+"lon": -123.7,
+"name": "Pacific Northwest Rainforest"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=163769",
+"source": "osm"
+},
 "ribeavertail": {
 "built": "2026-11-16T09:42:09.819632+00:00",
 "checkedAt": "2026-11-16T09:42:09.819632+00:00",
@@ -10912,6 +10938,19 @@
 "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=1243797",
 "source": "osm"
 },
+"smokies": {
+"built": "2026-12-14T15:49:52.467178+00:00",
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"inputs": {
+"lat": 35.6,
+"lon": -83.5,
+"name": "Great Smoky Mountains"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=2131838",
+"source": "osm"
+},
 "sonoran": {
 "built": "2026-12-14T14:00:10.852131+00:00",
 "checkedAt": "2026-12-14T14:00:10.852131+00:00",
@@ -10924,6 +10963,19 @@
 "licence link": "https://creativecommons.org/licenses/by/4.0/",
 "page": "https://storage.googleapis.com/teow2016/Ecoregions2017.zip",
 "source": "resolve"
+},
+"stlurban": {
+"built": "2026-12-14T15:49:52.467178+00:00",
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"inputs": {
+"lat": 38.63,
+"lon": -90.25,
+"name": "Urban St. Louis"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=18497650",
+"source": "osm"
 },
 "tnbighillpond": {
 "built": "2026-11-16T09:42:09.819707+00:00",
@@ -15077,6 +15129,19 @@
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
 "source": "osm"
 },
+"whgwaiihaanas": {
+"built": "2026-12-14T15:49:52.467178+00:00",
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"inputs": {
+"lat": 52.4,
+"lon": -131.5,
+"name": "Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=3960666",
+"source": "osm"
+},
 "whhalong": {
 "built": "2026-11-16T09:42:09.820403+00:00",
 "checkedAt": "2026-11-16T09:42:09.820403+00:00",
@@ -15136,6 +15201,19 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"source": "osm"
+},
+"whkhaoyai": {
+"built": "2026-12-14T15:49:52.467178+00:00",
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"inputs": {
+"lat": 14.4,
+"lon": 101.4,
+"name": "Khao Yai National Park (Dong Phayayen-Khao Yai)"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=2971358",
 "source": "osm"
 },
 "whkilimanjaro": {
@@ -15259,6 +15337,19 @@
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
 "source": "osm"
 },
+"whmountkenya": {
+"built": "2026-12-14T15:49:52.467178+00:00",
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"inputs": {
+"lat": -0.15,
+"lon": 37.3,
+"name": "Mount Kenya National Park/Natural Forest"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=W&osmid=1525780710",
+"source": "osm"
+},
 "whnahanni": {
 "built": "2026-11-16T09:42:09.820430+00:00",
 "checkedAt": "2026-11-16T09:42:09.820430+00:00",
@@ -15294,6 +15385,19 @@
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
 "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=13934492",
+"source": "osm"
+},
+"whogasawara": {
+"built": "2026-12-14T15:49:52.467178+00:00",
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"inputs": {
+"lat": 27.1,
+"lon": 142.2,
+"name": "Ogasawara Islands"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=4561990",
 "source": "osm"
 },
 "whokavango": {
@@ -15404,6 +15508,19 @@
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
 "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=7771089",
+"source": "osm"
+},
+"whsikhote": {
+"built": "2026-12-14T15:49:52.467178+00:00",
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"inputs": {
+"lat": 45.03,
+"lon": 136.33,
+"name": "Central Sikhote-Alin"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=5475758",
 "source": "osm"
 },
 "whsimien": {
@@ -16509,6 +16626,19 @@
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
 "source": "osm"
 },
+"xcyprus": {
+"built": "2026-12-14T15:49:52.467178+00:00",
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"inputs": {
+"lat": 34.95,
+"lon": 32.85,
+"name": "Troodos Mountains"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=13043881",
+"source": "osm"
+},
 "xczechia": {
 "built": "2026-11-16T09:42:09.820621+00:00",
 "checkedAt": "2026-11-16T09:42:09.820621+00:00",
@@ -16545,6 +16675,19 @@
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
 "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=W&osmid=1084146558",
+"source": "osm"
+},
+"xeqguinea": {
+"built": "2026-12-14T15:49:52.467178+00:00",
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"inputs": {
+"lat": 1.53,
+"lon": 10.11,
+"name": "Monte Alén National Park"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=12407090",
 "source": "osm"
 },
 "xeritrea": {
@@ -16792,6 +16935,19 @@
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
 "source": "osm"
 },
+"xkaz": {
+"built": "2026-12-14T15:49:52.467178+00:00",
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"inputs": {
+"lat": 50.4,
+"lon": 69.2,
+"name": "Korgalzhyn State Nature Reserve (Tengiz-Korgalzhyn Lakes)"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=3403743",
+"source": "osm"
+},
 "xkerguelen": {
 "built": "2026-11-16T09:42:09.820653+00:00",
 "checkedAt": "2026-11-16T09:42:09.820653+00:00",
@@ -16889,6 +17045,19 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"source": "osm"
+},
+"xmacedonia": {
+"built": "2026-12-14T15:49:52.467178+00:00",
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"inputs": {
+"lat": 41.05,
+"lon": 20.7,
+"name": "Lake Ohrid Region"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=2905270",
 "source": "osm"
 },
 "xmalawi": {
@@ -17124,6 +17293,19 @@
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
 "source": "osm"
 },
+"xturkey": {
+"built": "2026-12-14T15:49:52.467178+00:00",
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"inputs": {
+"lat": 40.83,
+"lon": 41.15,
+"name": "Kaçkar Mountains National Park"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=W&osmid=126546972",
+"source": "osm"
+},
 "xuae": {
 "built": "2026-12-14T12:11:49.601055+00:00",
 "checkedAt": "2026-12-14T12:11:49.601055+00:00",
@@ -17173,6 +17355,19 @@
 "licence": "Public domain (US Geological Survey)",
 "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
 "source": "padus"
+},
+"xusct": {
+"built": "2026-12-14T15:49:52.467178+00:00",
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"inputs": {
+"lat": 41.3,
+"lon": -72.4,
+"name": "Connecticut River Estuary"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=11065862",
+"source": "osm"
 },
 "xusdc": {
 "built": "2026-11-16T09:42:09.820713+00:00",

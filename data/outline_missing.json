@@ -1,8 +1,8 @@
 {
 "amazon": {
-"attempts": 1,
-"checkedAt": "2026-12-14T12:11:49.601055+00:00",
-"expiresAt": "2026-12-14T14:11:49.601055+00:00",
+"attempts": 2,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T19:49:52.467178+00:00",
 "inputs": {
 "lat": -3.5,
 "lon": -62.0,
@@ -12,9 +12,9 @@
 "status": "none"
 },
 "boreal": {
-"attempts": 1,
-"checkedAt": "2026-12-14T12:11:49.601055+00:00",
-"expiresAt": "2026-12-14T14:11:49.601055+00:00",
+"attempts": 2,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T19:49:52.467178+00:00",
 "inputs": {
 "lat": 54.0,
 "lon": -100.0,
@@ -30,9 +30,9 @@
 "status": "none"
 },
 "ctsunnybrook": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": 41.8458,
 "lon": -73.1282,
@@ -47,18 +47,6 @@
 "expiresAt": "2026-11-16T15:02:34.973249+00:00",
 "status": "none"
 },
-"himalaya": {
-"attempts": 1,
-"checkedAt": "2026-12-14T12:11:49.601055+00:00",
-"expiresAt": "2026-12-14T14:11:49.601055+00:00",
-"inputs": {
-"lat": 28.0,
-"lon": 86.7,
-"name": "Himalaya (Sagarmatha / Everest region)",
-"title": "Sagarmatha National Park"
-},
-"status": "none"
-},
 "hipalaau": {
 "attempts": 1,
 "checkedAt": "2026-11-16T13:02:34.973249+00:00",
@@ -66,9 +54,9 @@
 "status": "none"
 },
 "kelp": {
-"attempts": 1,
-"checkedAt": "2026-12-14T12:11:49.601055+00:00",
-"expiresAt": "2026-12-14T14:11:49.601055+00:00",
+"attempts": 2,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T19:49:52.467178+00:00",
 "inputs": {
 "lat": 36.6,
 "lon": -121.95,
@@ -78,9 +66,9 @@
 "status": "none"
 },
 "kydalehollowlakest": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": 36.6475,
 "lon": -85.297,
@@ -90,9 +78,9 @@
 "status": "none"
 },
 "meappalachiantrail": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": 45.815,
 "lon": -69.072,
@@ -108,9 +96,9 @@
 "status": "none"
 },
 "miwhitepinetrail": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": 43.5217,
 "lon": -85.5273,
@@ -120,9 +108,9 @@
 "status": "none"
 },
 "nyrobertmoses": {
-"attempts": 3,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T11:47:43.059846+00:00",
+"attempts": 4,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-15T07:49:52.467178+00:00",
 "inputs": {
 "lat": 42.817,
 "lon": -74.0485,
@@ -137,22 +125,10 @@
 "expiresAt": "2026-11-16T15:02:34.973249+00:00",
 "status": "none"
 },
-"pnwrainforest": {
-"attempts": 1,
-"checkedAt": "2026-12-14T12:11:49.601055+00:00",
-"expiresAt": "2026-12-14T14:11:49.601055+00:00",
-"inputs": {
-"lat": 47.8,
-"lon": -123.7,
-"name": "Pacific Northwest Rainforest",
-"title": "Hoh Rain Forest"
-},
-"status": "none"
-},
 "prairie": {
-"attempts": 1,
-"checkedAt": "2026-12-14T12:11:49.601055+00:00",
-"expiresAt": "2026-12-14T14:11:49.601055+00:00",
+"attempts": 2,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T19:49:52.467178+00:00",
 "inputs": {
 "lat": 37.5,
 "lon": -94.6,
@@ -162,9 +138,9 @@
 "status": "none"
 },
 "reef": {
-"attempts": 1,
-"checkedAt": "2026-12-14T12:11:49.601055+00:00",
-"expiresAt": "2026-12-14T14:11:49.601055+00:00",
+"attempts": 2,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T19:49:52.467178+00:00",
 "inputs": {
 "lat": -18.3,
 "lon": 147.7,
@@ -191,30 +167,6 @@
 "expiresAt": "2026-11-16T15:02:34.973249+00:00",
 "status": "none"
 },
-"smokies": {
-"attempts": 1,
-"checkedAt": "2026-12-14T12:11:49.601055+00:00",
-"expiresAt": "2026-12-14T14:11:49.601055+00:00",
-"inputs": {
-"lat": 35.6,
-"lon": -83.5,
-"name": "Great Smoky Mountains",
-"title": "Great Smoky Mountains National Park"
-},
-"status": "none"
-},
-"stlurban": {
-"attempts": 1,
-"checkedAt": "2026-12-14T12:11:49.601055+00:00",
-"expiresAt": "2026-12-14T14:11:49.601055+00:00",
-"inputs": {
-"lat": 38.63,
-"lon": -90.25,
-"name": "Urban St. Louis",
-"title": "Forest Park (St. Louis)"
-},
-"status": "none"
-},
 "wariverside": {
 "attempts": 1,
 "checkedAt": "2026-11-16T13:02:34.973249+00:00",
@@ -222,9 +174,9 @@
 "status": "none"
 },
 "whatlantic": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": -24.4,
 "lon": -48.1,
@@ -234,9 +186,9 @@
 "status": "none"
 },
 "whbanff": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": 51.5,
 "lon": -116.5,
@@ -247,14 +199,14 @@
 },
 "whbelize": {
 "attempts": 1,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T05:47:43.059846+00:00",
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T17:49:52.467178+00:00",
 "status": "wrong"
 },
 "whcamargue": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": 43.5,
 "lon": 4.6,
@@ -265,14 +217,14 @@
 },
 "whcapefloral": {
 "attempts": 1,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T05:47:43.059846+00:00",
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T17:49:52.467178+00:00",
 "status": "wrong"
 },
 "whcarpathian": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": 48.9,
 "lon": 22.5,
@@ -293,28 +245,16 @@
 },
 "status": "none"
 },
-"whgwaiihaanas": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
-"inputs": {
-"lat": 52.4,
-"lon": -131.5,
-"name": "Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site",
-"title": "Gwaii Haanas National Park Reserve and Haida Heritage Site"
-},
-"status": "none"
-},
 "whibera": {
 "attempts": 1,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T05:47:43.059846+00:00",
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T17:49:52.467178+00:00",
 "status": "wrong"
 },
 "whjungfrau": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": 46.5,
 "lon": 8.0,
@@ -324,9 +264,9 @@
 "status": "none"
 },
 "whkamchatka": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": 56.0,
 "lon": 160.0,
@@ -335,22 +275,10 @@
 },
 "status": "none"
 },
-"whkhaoyai": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
-"inputs": {
-"lat": 14.4,
-"lon": 101.4,
-"name": "Khao Yai National Park (Dong Phayayen-Khao Yai)",
-"title": "Khao Yai National Park"
-},
-"status": "none"
-},
 "whlaponia": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": 67.3,
 "lon": 18.0,
@@ -359,34 +287,10 @@
 },
 "status": "none"
 },
-"whmountkenya": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
-"inputs": {
-"lat": -0.15,
-"lon": 37.3,
-"name": "Mount Kenya National Park/Natural Forest",
-"title": "Mount Kenya"
-},
-"status": "none"
-},
-"whogasawara": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
-"inputs": {
-"lat": 27.1,
-"lon": 142.2,
-"name": "Ogasawara Islands",
-"title": "Ogasawara Islands"
-},
-"status": "none"
-},
 "whpanda": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": 31.0,
 "lon": 103.2,
@@ -396,9 +300,9 @@
 "status": "none"
 },
 "whpantanal": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": -17.5,
 "lon": -57.0,
@@ -415,14 +319,14 @@
 },
 "whranthambore": {
 "attempts": 1,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T05:47:43.059846+00:00",
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T17:49:52.467178+00:00",
 "status": "wrong"
 },
 "whroyalmanas": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": 26.8,
 "lon": 90.9,
@@ -431,22 +335,10 @@
 },
 "status": "none"
 },
-"whsikhote": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
-"inputs": {
-"lat": 45.03,
-"lon": 136.33,
-"name": "Central Sikhote-Alin",
-"title": "Sikhote-Alin Nature Reserve"
-},
-"status": "none"
-},
 "whtasmania": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": -42.8,
 "lon": 146.2,
@@ -462,9 +354,9 @@
 "status": "none"
 },
 "whuvs": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": 50.3,
 "lon": 92.8,
@@ -480,9 +372,9 @@
 "status": "none"
 },
 "whwcaucasus": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": 43.8,
 "lon": 40.2,
@@ -492,9 +384,9 @@
 "status": "none"
 },
 "whwesternghats": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": 11.5,
 "lon": 76.5,
@@ -504,9 +396,9 @@
 "status": "none"
 },
 "whwettropics": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": -16.2,
 "lon": 145.4,
@@ -516,9 +408,9 @@
 "status": "none"
 },
 "whwrangel": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": 71.2,
 "lon": -179.4,
@@ -528,9 +420,9 @@
 "status": "none"
 },
 "xazer": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": 38.63,
 "lon": 48.71,
@@ -540,9 +432,9 @@
 "status": "none"
 },
 "xbelgium": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": 50.5,
 "lon": 6.1,
@@ -552,9 +444,9 @@
 "status": "none"
 },
 "xbosnia": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": 43.3,
 "lon": 18.7,
@@ -576,26 +468,14 @@
 "status": "none"
 },
 "xburkina": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": 11.9,
 "lon": 2.0,
 "name": "W National Park and Arly (Burkina Faso)",
 "title": "W National Park"
-},
-"status": "none"
-},
-"xcyprus": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
-"inputs": {
-"lat": 34.95,
-"lon": 32.85,
-"name": "Troodos Mountains",
-"title": "Troodos Mountains"
 },
 "status": "none"
 },
@@ -608,18 +488,6 @@
 "lon": 41.8,
 "name": "Lake Abbe",
 "title": "Lake Abbe"
-},
-"status": "none"
-},
-"xeqguinea": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
-"inputs": {
-"lat": 1.53,
-"lon": 10.11,
-"name": "Monte Alén National Park",
-"title": "Monte Alén National Park"
 },
 "status": "none"
 },
@@ -636,9 +504,9 @@
 "status": "none"
 },
 "xireland": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": 53.0,
 "lon": -9.0,
@@ -648,9 +516,9 @@
 "status": "none"
 },
 "xisrael": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": 33.1,
 "lon": 35.6,
@@ -659,29 +527,11 @@
 },
 "status": "none"
 },
-"xkaz": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
-"inputs": {
-"lat": 50.4,
-"lon": 69.2,
-"name": "Korgalzhyn State Nature Reserve (Tengiz-Korgalzhyn Lakes)",
-"title": "Korgalzhyn Nature Reserve"
-},
-"status": "none"
-},
 "xkosovo": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
-"inputs": {
-"lat": 42.2,
-"lon": 21.0,
-"name": "Sharr Mountains National Park",
-"title": "Sharr Mountains National Park"
-},
-"status": "none"
+"attempts": 1,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T17:49:52.467178+00:00",
+"status": "wrong"
 },
 "xkuwait": {
 "attempts": 2,
@@ -702,9 +552,9 @@
 "status": "none"
 },
 "xluxembourg": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": 49.9,
 "lon": 5.9,
@@ -713,22 +563,10 @@
 },
 "status": "none"
 },
-"xmacedonia": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
-"inputs": {
-"lat": 41.05,
-"lon": 20.7,
-"name": "Lake Ohrid Region",
-"title": "Lake Ohrid"
-},
-"status": "none"
-},
 "xmoldova": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": 47.1,
 "lon": 28.4,
@@ -762,9 +600,9 @@
 "status": "none"
 },
 "xnkorea": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": 41.99,
 "lon": 128.08,
@@ -786,9 +624,9 @@
 "status": "none"
 },
 "xpalestine": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": 31.8,
 "lon": 35.4,
@@ -834,9 +672,9 @@
 "status": "none"
 },
 "xsierra": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": 7.6,
 "lon": -11.1,
@@ -882,9 +720,9 @@
 "status": "none"
 },
 "xsyria": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": 34.5,
 "lon": 38.3,
@@ -893,34 +731,16 @@
 },
 "status": "none"
 },
-"xturkey": {
-"attempts": 1,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T05:47:43.059846+00:00",
-"status": "wrong"
-},
 "xturkmen": {
 "attempts": 1,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T05:47:43.059846+00:00",
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T17:49:52.467178+00:00",
 "status": "wrong"
 },
-"xusct": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
-"inputs": {
-"lat": 41.3,
-"lon": -72.4,
-"name": "Connecticut River Estuary",
-"title": "Connecticut River"
-},
-"status": "none"
-},
 "xusia": {
-"attempts": 3,
-"checkedAt": "2026-12-14T14:24:58.894723+00:00",
-"expiresAt": "2026-12-14T22:24:58.894723+00:00",
+"attempts": 4,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-15T07:49:52.467178+00:00",
 "inputs": {
 "lat": 41.8,
 "lon": -95.8,
@@ -930,9 +750,9 @@
 "status": "none"
 },
 "xusne": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": 40.7,
 "lon": -98.5,
@@ -942,21 +762,15 @@
 "status": "none"
 },
 "xusnj": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
-"inputs": {
-"lat": 39.8,
-"lon": -74.5,
-"name": "New Jersey Pine Barrens (Pinelands National Reserve)",
-"title": "New Jersey Pine Barrens"
-},
-"status": "none"
+"attempts": 1,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T17:49:52.467178+00:00",
+"status": "wrong"
 },
 "xuzb": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T23:49:52.467178+00:00",
 "inputs": {
 "lat": 40.7,
 "lon": 66.6,
@@ -978,9 +792,9 @@
 "status": "none"
 },
 "yellowstone": {
-"attempts": 1,
-"checkedAt": "2026-12-14T12:11:49.601055+00:00",
-"expiresAt": "2026-12-14T14:11:49.601055+00:00",
+"attempts": 2,
+"checkedAt": "2026-12-14T15:49:52.467178+00:00",
+"expiresAt": "2026-12-14T19:49:52.467178+00:00",
 "inputs": {
 "lat": 44.6,
 "lon": -110.5,

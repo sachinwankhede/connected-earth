@@ -1,0 +1,58 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Understory grasses and wildflowers growing between trees and in clearings.",
+"id": "herbs",
+"sp": "poaceae",
+"xh": 0.78
+},
+{
+"desc": "Introduced omnivorous rodent eating seeds and fruit; second most common prey of Bonelli's eagle in a Cyprus diet study.",
+"id": "rat",
+"sp": "rattus-rattus",
+"xh": 0.74
+}
+],
+"raw": [
+[
+"sun",
+"herbs",
+"r"
+],
+[
+"herbs",
+"mouflon"
+],
+[
+"herbs",
+"pigeon"
+],
+[
+"herbs",
+"pieris"
+],
+[
+"rat",
+"eagle"
+],
+[
+"rat",
+"fox"
+],
+[
+"herbs",
+"decomp",
+"d"
+],
+[
+"rat",
+"decomp",
+"d"
+],
+[
+"herbs",
+"fox"
+]
+]
+}
