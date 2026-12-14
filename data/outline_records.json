@@ -4888,6 +4888,19 @@
 "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
 "source": "padus"
 },
+"mawells": {
+"built": "2026-12-14T02:32:43.893409+00:00",
+"checkedAt": "2026-12-14T02:32:43.893409+00:00",
+"inputs": {
+"lat": 42.1435,
+"lon": -72.0665,
+"name": "Wells State Park"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=W&osmid=29700973",
+"source": "osm"
+},
 "mawompatuck": {
 "built": "2026-11-16T09:42:09.818668+00:00",
 "checkedAt": "2026-11-16T09:42:09.818668+00:00",
@@ -10162,6 +10175,19 @@
 "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
 "source": "padus"
 },
+"paelk": {
+"built": "2026-12-14T02:32:43.893409+00:00",
+"checkedAt": "2026-12-14T02:32:43.893409+00:00",
+"inputs": {
+"lat": 41.5992,
+"lon": -78.5749,
+"name": "Elk State Park"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=12212013",
+"source": "osm"
+},
 "paevansburg": {
 "built": "2026-11-16T09:42:09.819595+00:00",
 "checkedAt": "2026-11-16T09:42:09.819595+00:00",
@@ -10965,6 +10991,19 @@
 "licence": "Public domain (US Geological Survey)",
 "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
 "source": "padus"
+},
+"tnnatcheztrace": {
+"built": "2026-12-14T02:32:43.893409+00:00",
+"checkedAt": "2026-12-14T02:32:43.893409+00:00",
+"inputs": {
+"lat": 35.7357,
+"lon": -88.2792,
+"name": "Natchez Trace State Park"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=8344613",
+"source": "osm"
 },
 "tnnathanbedfordfor": {
 "built": "2026-11-16T09:42:09.819731+00:00",
@@ -14702,6 +14741,19 @@
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
 "source": "osm"
 },
+"whcalakmul": {
+"built": "2026-12-14T02:32:43.893409+00:00",
+"checkedAt": "2026-12-14T02:32:43.893409+00:00",
+"inputs": {
+"lat": 18.5,
+"lon": -89.8,
+"name": "Calakmul Biosphere Reserve"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=5961447",
+"source": "osm"
+},
 "whcanaima": {
 "built": "2026-11-16T09:42:09.820363+00:00",
 "checkedAt": "2026-11-16T09:42:09.820363+00:00",
@@ -14907,6 +14959,19 @@
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
 "source": "osm"
 },
+"whhortobagy": {
+"built": "2026-12-14T02:32:43.893409+00:00",
+"checkedAt": "2026-12-14T02:32:43.893409+00:00",
+"inputs": {
+"lat": 47.6,
+"lon": 21.1,
+"name": "Hortobágy National Park - the Puszta"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=6503266",
+"source": "osm"
+},
 "whiguazu": {
 "built": "2026-11-16T09:42:09.820405+00:00",
 "checkedAt": "2026-11-16T09:42:09.820405+00:00",
@@ -15039,6 +15104,19 @@
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
 "source": "osm"
 },
+"whmanu": {
+"built": "2026-12-14T02:32:43.893409+00:00",
+"checkedAt": "2026-12-14T02:32:43.893409+00:00",
+"inputs": {
+"lat": -11.86,
+"lon": -71.72,
+"name": "Manú National Park"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=1891288",
+"source": "osm"
+},
 "whmonarch": {
 "built": "2026-11-16T09:42:09.820427+00:00",
 "checkedAt": "2026-11-16T09:42:09.820427+00:00",
@@ -15148,6 +15226,32 @@
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
 "source": "osm"
 },
+"whranthambore": {
+"built": "2026-12-14T02:32:43.893409+00:00",
+"checkedAt": "2026-12-14T02:32:43.893409+00:00",
+"inputs": {
+"lat": 26.0,
+"lon": 76.5,
+"name": "Ranthambore National Park"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=W&osmid=254041053",
+"source": "osm"
+},
+"whsalonga": {
+"built": "2026-12-14T02:32:43.893409+00:00",
+"checkedAt": "2026-12-14T02:32:43.893409+00:00",
+"inputs": {
+"lat": -2.0,
+"lon": 21.5,
+"name": "Salonga National Park"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=401019",
+"source": "osm"
+},
 "whsharkbay": {
 "built": "2026-11-16T09:42:09.820444+00:00",
 "checkedAt": "2026-11-16T09:42:09.820444+00:00",
@@ -15170,6 +15274,19 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"source": "osm"
+},
+"whsiankaan": {
+"built": "2026-12-14T02:32:43.893409+00:00",
+"checkedAt": "2026-12-14T02:32:43.893409+00:00",
+"inputs": {
+"lat": 19.6,
+"lon": -87.7,
+"name": "Sian Ka'an Biosphere Reserve"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=7771089",
 "source": "osm"
 },
 "whsimien": {
@@ -15306,6 +15423,19 @@
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
 "source": "osm"
 },
+"whuluru": {
+"built": "2026-12-14T02:32:43.893409+00:00",
+"checkedAt": "2026-12-14T02:32:43.893409+00:00",
+"inputs": {
+"lat": -25.3,
+"lon": 131.0,
+"name": "Uluṟu-Kata Tjuṯa National Park"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=8314513",
+"source": "osm"
+},
 "whuyuni": {
 "built": "2026-11-16T09:42:09.820466+00:00",
 "checkedAt": "2026-11-16T09:42:09.820466+00:00",
@@ -15340,6 +15470,19 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"source": "osm"
+},
+"whvirunga": {
+"built": "2026-12-14T02:32:43.893409+00:00",
+"checkedAt": "2026-12-14T02:32:43.893409+00:00",
+"inputs": {
+"lat": -1.0,
+"lon": 29.4,
+"name": "Virunga National Park"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=404784",
 "source": "osm"
 },
 "whwoodbuffalo": {
@@ -15713,6 +15856,19 @@
 "licence": "Public domain (US Geological Survey)",
 "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
 "source": "padus"
+},
+"wvcampcreek": {
+"built": "2026-12-14T02:32:43.893409+00:00",
+"checkedAt": "2026-12-14T02:32:43.893409+00:00",
+"inputs": {
+"lat": 37.5072,
+"lon": -81.1372,
+"name": "Camp Creek State Park"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=W&osmid=418342904",
+"source": "osm"
 },
 "wvcanaanvalleyreso": {
 "built": "2026-11-16T09:42:09.820537+00:00",
@@ -16098,6 +16254,19 @@
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
 "source": "osm"
 },
+"xalbania": {
+"built": "2026-12-14T02:32:43.893409+00:00",
+"checkedAt": "2026-12-14T02:32:43.893409+00:00",
+"inputs": {
+"lat": 40.9,
+"lon": 19.5,
+"name": "Karavasta Lagoon (Divjaka-Karavasta National Park)"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=10092047",
+"source": "osm"
+},
 "xarmenia": {
 "built": "2026-11-16T09:42:09.820611+00:00",
 "checkedAt": "2026-11-16T09:42:09.820611+00:00",
@@ -16122,6 +16291,19 @@
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
 "source": "osm"
 },
+"xbahamas": {
+"built": "2026-12-14T02:32:43.893409+00:00",
+"checkedAt": "2026-12-14T02:32:43.893409+00:00",
+"inputs": {
+"lat": 24.4,
+"lon": -76.6,
+"name": "Exuma Cays Land and Sea Park"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=W&osmid=1039308612",
+"source": "osm"
+},
 "xbenin": {
 "built": "2026-11-16T09:42:09.820615+00:00",
 "checkedAt": "2026-11-16T09:42:09.820615+00:00",
@@ -16144,6 +16326,19 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"source": "osm"
+},
+"xburundi": {
+"built": "2026-12-14T02:32:43.893409+00:00",
+"checkedAt": "2026-12-14T02:32:43.893409+00:00",
+"inputs": {
+"lat": -2.95,
+"lon": 29.5,
+"name": "Kibira National Park"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=2984909",
 "source": "osm"
 },
 "xcambodia": {
@@ -16440,6 +16635,19 @@
 "licence link": "https://creativecommons.org/publicdomain/zero/1.0/",
 "source": "wikidata"
 },
+"xkyrgyz": {
+"built": "2026-12-14T02:32:43.893409+00:00",
+"checkedAt": "2026-12-14T02:32:43.893409+00:00",
+"inputs": {
+"lat": 42.45,
+"lon": 77.2,
+"name": "Issyk-Kul Biosphere Reserve"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=1082659",
+"source": "osm"
+},
 "xlakebaikal": {
 "built": "2026-12-10T12:35:28.140075+00:00",
 "checkedAt": "2026-12-10T12:35:28.140075+00:00",
@@ -16463,6 +16671,19 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"source": "osm"
+},
+"xlebanon": {
+"built": "2026-12-14T02:32:43.893409+00:00",
+"checkedAt": "2026-12-14T02:32:43.893409+00:00",
+"inputs": {
+"lat": 33.7,
+"lon": 35.7,
+"name": "Al Shouf Cedar Nature Reserve"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=13300767",
 "source": "osm"
 },
 "xlesotho": {
@@ -16647,6 +16868,19 @@
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
 "source": "osm"
 },
+"xssudan": {
+"built": "2026-12-14T02:32:43.893409+00:00",
+"checkedAt": "2026-12-14T02:32:43.893409+00:00",
+"inputs": {
+"lat": 7.5,
+"lon": 30.5,
+"name": "The Sudd (Ramsar wetland)"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=10837627",
+"source": "osm"
+},
 "xsundarbansmangro": {
 "built": "2026-12-10T12:29:36.942002+00:00",
 "checkedAt": "2026-12-10T12:29:36.942002+00:00",
@@ -16708,6 +16942,19 @@
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
 "source": "osm"
 },
+"xturkmen": {
+"built": "2026-12-14T02:32:43.893409+00:00",
+"checkedAt": "2026-12-14T02:32:43.893409+00:00",
+"inputs": {
+"lat": 38.6,
+"lon": 63.2,
+"name": "Repetek Biosphere Reserve"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=W&osmid=406542917",
+"source": "osm"
+},
 "xuk": {
 "built": "2026-11-16T09:42:09.820709+00:00",
 "checkedAt": "2026-11-16T09:42:09.820709+00:00",
@@ -16719,6 +16966,19 @@
 "licence": "CC0 1.0",
 "licence link": "https://creativecommons.org/publicdomain/zero/1.0/",
 "source": "wikidata"
+},
+"xuruguay": {
+"built": "2026-12-14T02:32:43.893409+00:00",
+"checkedAt": "2026-12-14T02:32:43.893409+00:00",
+"inputs": {
+"lat": -34.4,
+"lon": -53.8,
+"name": "Cabo Polonio National Park"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=2608305",
+"source": "osm"
 },
 "xusal": {
 "built": "2026-11-16T09:42:09.820711+00:00",
@@ -16767,6 +17027,19 @@
 "licence": "Public domain (US Geological Survey)",
 "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
 "source": "padus"
+},
+"xusma": {
+"built": "2026-12-14T02:32:43.893409+00:00",
+"checkedAt": "2026-12-14T02:32:43.893409+00:00",
+"inputs": {
+"lat": 41.9,
+"lon": -70.0,
+"name": "Cape Cod National Seashore"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=14382488",
+"source": "osm"
 },
 "xusms": {
 "built": "2026-11-16T09:42:09.820723+00:00",
