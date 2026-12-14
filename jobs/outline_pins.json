@@ -8,5 +8,6 @@
  "ozarks": "eco:Ozark Highlands mixed forests",
  "xiran": "eco:Caspian Hyrcanian mixed forests",
  "xiraq": "eco:Tigris-Euphrates alluvial salt marsh",
- "xusks": "eco:Flint Hills tallgrass prairie"
+ "xusks": "eco:Flint Hills tallgrass prairie",
+  "xcyprus": "none"
 }

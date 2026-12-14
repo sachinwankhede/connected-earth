@@ -40,6 +40,11 @@ class OutlineForTests(unittest.TestCase):
             self.assertEqual(bm.outline_for(self.E)[1:], ('osm', 'https://osm/R1'))
         finally: bm.pins, bm.from_pin = p, f
 
+    def test_a_place_pinned_as_none_takes_no_outline(self):   # #1617
+        old = bm.pins; bm.pins = lambda: {'xp': 'none'}; bm.wikidata = lambda e: (_ for _ in ()).throw(AssertionError('not asked'))
+        try: self.assertEqual(bm.outline_for({'id': 'xp', 'name': 'X', 'lat': 1, 'lon': 1}), (None, None, None))
+        finally: bm.pins = old
+
     def test_a_pinned_ecoregion_needs_the_point_inside(self):   # #1617
         p = bm.pins
         square = [(0.0, 0.0), (0.0, 1.0), (1.0, 1.0), (1.0, 0.0), (0.0, 0.0)]

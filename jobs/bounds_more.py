@@ -166,6 +166,8 @@ def outline_for(e):
     rings = None; src = None; page = None; del WHY[:]
     try:
         ref = pins().get(e['id'])
+        if ref == 'none':   # every open outline found was judged wrong (#1617): leave the place without one until a right one is pinned
+            print('no outline why', e['id'], 'pinned as none', flush=True); return None, None, None
         if ref and ref.startswith('eco:'):
             rings = from_eco(e, ref[4:]); src = 'resolve'; page = ECO_PAGE
         elif ref:
