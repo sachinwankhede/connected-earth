@@ -76,3 +76,11 @@ rr = {x['rule']: x for x in SP.rules(ROOT)}
 assert {'Place rule 1', 'Place rule 2', 'Place rule 5', 'Place rules, all'} <= set(rr)
 assert 'Place rule 4' not in rr and str(pc['any']) in rr['Place rules, all']['broken']
 print('place rule rows ok')
+
+# the place nodes split (#1608): by type and by food web level, each adding up to its total
+_st = a['fixfirst']['stats']; _v = {x['label']: x['value'] for x in _st}
+for _sub in ('Place nodes by type', 'Species nodes by food web level'):
+    _g = [x for x in _st if x.get('sub') == _sub]
+    assert _g and sum(x['value'] for x in _g) <= _g[0]['of'], _sub
+assert sum(x['value'] for x in _st if x.get('sub') == 'Place nodes by type') == _v['Place nodes']
+print('node split ok')
