@@ -29,6 +29,7 @@ def counts(place, tl_of):
 
 def implausible_link(eaten, eater):
     """Why a link joining these two species (taxonomy rows) cannot be right, or None (#1410, owner 9 Dec: bad data is never allowed): a whale, dolphin or porpoise (order Cetacea) does not eat a land plant. Sirenians are left out: they graze seagrass and mangrove. Narrow on purpose: it fires only where the taxonomy settles it."""
+    if (eater or {}).get('order') == 'Odonata' and (eaten or {}).get('kingdom') == 'Plantae': return 'a dragonfly or damselfly does not eat a plant'   # #1628
     if (eater or {}).get('order') == 'Cetacea' and (eaten or {}).get('kingdom') == 'Plantae': return 'a cetacean does not eat a plant'
     return None
 

@@ -79,6 +79,8 @@ class Picture(unittest.TestCase):
 class Implausible(unittest.TestCase):
     def test_a_cetacean_does_not_eat_a_plant(self):
         self.assertIsNotNone(admission.implausible_link({'kingdom': 'Plantae', 'class': 'Magnoliopsida'}, {'order': 'Cetacea'}))
+        self.assertIsNotNone(admission.implausible_link({'kingdom': 'Plantae'}, {'order': 'Odonata'}))
+        self.assertIsNone(admission.implausible_link({'kingdom': 'Animalia'}, {'order': 'Odonata'}))
         self.assertIsNone(admission.implausible_link({'kingdom': 'Plantae'}, {'order': 'Sirenia'}))   # a dugong grazes seagrass
         self.assertIsNone(admission.implausible_link({'kingdom': 'Animalia'}, {'order': 'Cetacea'}))
         self.assertIsNone(admission.implausible_link(None, None))
