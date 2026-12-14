@@ -191,6 +191,14 @@ def fixfirst(root, S, rows, nodes=None):
     stats.append({'label': 'Species placements in places', 'value': ev['pairs'], 'note': 'a species in 3 places counts 3', 'stage': 'main', 'group': 'Places'}); stats.append({'label': 'Different species placed in places', 'value': ev['species'], 'stage': 'main', 'group': 'Places'})
     for label, key, note in (('with a GBIF record', 'gbif', ''), ('with a Wikipedia page that names the species', 'wikipedia', 'none recorded yet' if not ev['wikipedia'] else ''), ('with only a bare "search" (no record)', 'search', ''), ('with no evidence yet', 'none', 'the validator limits this one')):
         stats.append({'label': label, 'value': ev[key], 'of': ev['pairs'], 'note': note, 'sub': 'Evidence for those placements', 'stage': 'main', 'group': 'Places'})   # evidence per (place, species) pair, lib/place_inputs.py evidence_counts: the same count the validator limits
+    # What the place nodes are made of (owner, 13 Dec): by kind of row, and the species ones by food web level
+    _nk = collections.Counter(); _lv = collections.Counter()
+    for n in (nodes or []):
+        if stage_of.get(n['place']) == 'pilot': continue
+        r = _tab.get(n.get('sp')) or {}; k = r.get('sk') or 'taxon'; _nk[k] += 1
+        if k == 'taxon': _lv[r.get('tl')] += 1
+    for sub, label, v, of in [('Place nodes by type', l, _nk[k], main_nodes) for k, l in (('taxon', 'Species'), ('resource', 'Soil, sun, water and similar'), ('group', 'Groups'))] + [('Species nodes by food web level', l, _lv[k], _nk['taxon']) for k, l in ((1, 'Level 1: producers'), (2, 'Level 2: plant-eaters and similar'), (3, 'Level 3: predators'), (4, 'Level 4: top predators'))]:
+        if of: stats.append({'label': label, 'value': v, 'of': of, 'sub': sub, 'stage': 'main', 'group': 'Places'})
     _jr = []
     for f in sorted(os.listdir(os.path.join(root, 'data', 'journeys'))) if os.path.isdir(os.path.join(root, 'data', 'journeys')) else []:
         if f.endswith('.json') and f != 'config.json':
@@ -218,7 +226,7 @@ def fixfirst(root, S, rows, nodes=None):
     for (sk, step), (what, fix, who) in _gap.items():
         n = _n[(sk, step)] - _have[(sk, step)]
         if n > 0: missing.append({'what': what, 'count': n, 'have': '%d of %d have one' % (_have[(sk, step)], _n[(sk, step)]), 'done': _have[(sk, step)], 'total': _n[(sk, step)], 'fix': fix, 'item': '#1600', 'who': who, 'stage': 'main'})   # the per-kind tiles and the node pictures tile say the same
-    ORDER = {'Places': ['Places', 'Place pictures', 'Place outlines', 'Place stories', 'Place nodes', 'Accepted by design (checked and left as they are)', 'Species placements in places', 'Different species placed in places', 'with a GBIF record', 'with a Wikipedia page that names the species', 'with only a bare "search" (no record)', 'with no evidence yet'],
+    ORDER = {'Places': ['Places', 'Place pictures', 'Place outlines', 'Place stories', 'Place nodes', 'Accepted by design (checked and left as they are)', 'Species placements in places', 'Different species placed in places', 'Species', 'Soil, sun, water and similar', 'Groups', 'Level 1: producers', 'Level 2: plant-eaters and similar', 'Level 3: predators', 'Level 4: top predators', 'with a GBIF record', 'with a Wikipedia page that names the species', 'with only a bare "search" (no record)', 'with no evidence yet'],
              'Species and groups': ['Species and group rows', 'Rows that name only a genus, placed in places', 'Species with a taxonomy entry', 'Species with a trophic level', 'Species with a summary', 'Species with a picture', 'Groups with a summary', 'Groups with a picture'],
              'Other rows (soil, sun, water...)': ['Other rows (soil, sun, water...)', 'Node pictures (soil, sun, water, climate...)', 'Other rows with a summary'],
              'Journeys': ['Journeys', 'Journey pictures', 'Journey stops', 'Journeys with a source']}
