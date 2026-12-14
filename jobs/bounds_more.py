@@ -74,6 +74,18 @@ def osm_page(x):
     """Where the matched OpenStreetMap object can be looked at (a reference on the record, never fetched)."""
     t = (x.get('osm_type') or '')[:1].upper()
     return 'https://nominatim.openstreetmap.org/ui/details.html?osmtype=%s&osmid=%s' % (t, x['osm_id']) if t and x.get('osm_id') else None
+PINS = os.path.join(here, 'outline_pins.json')   # {place id: "R123" | "W456"}: the OpenStreetMap object a person checked for a place the name search does not find (#1617)
+def pins():
+    try:
+        with open(PINS) as h: return json.load(h)
+    except (OSError, ValueError): return {}
+def from_pin(ref):
+    r = json.loads(get('https://nominatim.openstreetmap.org/lookup?format=jsonv2&polygon_geojson=1&polygon_threshold=0.0005&osm_ids=' + urllib.parse.quote(ref))); time.sleep(1.1)
+    for x in r:
+        g = x.get('geojson') or {}
+        if g.get('type') in ('Polygon', 'MultiPolygon'): return rings_of(g), osm_page(x)
+    WHY.append('pin %s: no polygon' % ref)
+    return None, None
 TYPE_WORDS = {'national', 'state', 'park', 'parks', 'forest', 'reserve', 'biosphere', 'marine', 'wildlife', 'nature', 'sanctuary', 'archipelago', 'atoll', 'island', 'islands', 'the', 'of', 'and', 'del', 'de', 'la'}
 def short_name(name):
     """The name without its kind words and anything in brackets ("Nyungwe Forest National Park" -> "Nyungwe"): OpenStreetMap names a park its own way, and its search wants every word to match."""
@@ -113,7 +125,7 @@ def from_osm(e, qid):
             # a looser name (a translation, a missing word) is accepted only when the point is inside the box within 5 km and two words agree
             near = d_km < 30 or inside(e, rings, 30); tight = inside(e, rings, 5)
             ok = not refused and kind_ok and ((near and jac >= 0.5) or (tight and cont >= 0.66 and both >= 2))
-            WHY.append('%s: %s/%s, %.0f km away%s, name match %.2f%s%s' % (nm[:40], x.get('category'), x.get('type'), d_km, ', point inside its box' if inside(e, rings, 0) else '', jac, ', refused by the kind rule' if refused else '', '' if ok else ' -> no'))
+            WHY.append('%s%s: %s/%s, %.0f km away%s, name match %.2f%s%s, %.0f km2' % ((x.get('osm_type') or ' ')[:1].upper(), x.get('osm_id', '') and '%s %s' % (x['osm_id'], nm[:40]) or nm[:40], x.get('category'), x.get('type'), d_km, ', point inside its box' if inside(e, rings, 0) else '', jac, ', refused by the kind rule' if refused else '', '' if ok else ' -> no', outline_km2(pack(rings)) if pack(rings) else 0))
             if ok and best is None: best = (rings, osm_page(x))
         if best: return best
     return None, None
@@ -135,7 +147,10 @@ def outline_for(e):
     """The outline of one place from the two open sources, in order (Wikidata P3896, then OpenStreetMap): -> (packed rings, source, page) or (None, None, None) (#1286: data-addplaces uses it for a place outside the US)."""
     rings = None; src = None; page = None; del WHY[:]
     try:
-        qid, shape = wikidata(e); WHY.append('wikidata: %s' % ('no Wikipedia source on the place' if qid is None and shape is None and not any('en.wikipedia.org/wiki/' in x.get('url', '') for x in e.get('sources', [])) else 'item %s, map boundary %s' % (qid, 'yes' if shape else 'no')))
+        ref = pins().get(e['id'])
+        if ref:
+            rings, page = from_pin(ref); src = 'osm'
+        qid, shape = (None, None) if rings else wikidata(e); WHY.append('wikidata: %s' % ('no Wikipedia source on the place' if qid is None and shape is None and not any('en.wikipedia.org/wiki/' in x.get('url', '') for x in e.get('sources', [])) else 'item %s, map boundary %s' % (qid, 'yes' if shape else 'no')))
         if shape:
             rings = from_commons(shape); src = 'wikidata'; page = 'https://www.wikidata.org/wiki/' + qid
         if not rings:
