@@ -8,5 +8,6 @@
  "about": "Pears are a genus of trees, Pyrus , in the family Rosaceae, that bear an edible apple-like fruit of the same name.",
  "sid": "pyrus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

@@ -8,5 +8,6 @@
  "about": "Chylismia is a plant genus in the evening primrose family Onagraceae.",
  "sid": "chylismia",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }
