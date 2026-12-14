@@ -1249,6 +1249,19 @@
 "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
 "source": "padus"
 },
+"chesapeake": {
+"built": "2026-12-14T12:11:49.601055+00:00",
+"checkedAt": "2026-12-14T12:11:49.601055+00:00",
+"inputs": {
+"lat": 38.5,
+"lon": -76.4,
+"name": "Chesapeake Bay"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=11884052",
+"source": "osm"
+},
 "coarkansasheadwate": {
 "built": "2026-11-16T09:42:09.818014+00:00",
 "checkedAt": "2026-11-16T09:42:09.818014+00:00",
@@ -2016,6 +2029,19 @@
 "licence": "Public domain (US Geological Survey)",
 "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
 "source": "padus"
+},
+"everglades": {
+"built": "2026-12-14T12:11:49.601055+00:00",
+"checkedAt": "2026-12-14T12:11:49.601055+00:00",
+"inputs": {
+"lat": 25.5,
+"lon": -80.9,
+"name": "Everglades"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=2163707",
+"source": "osm"
 },
 "flalafiariver": {
 "built": "2026-11-16T09:42:09.818150+00:00",
@@ -10860,6 +10886,19 @@
 "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
 "source": "padus"
 },
+"serengeti": {
+"built": "2026-12-14T12:11:49.601055+00:00",
+"checkedAt": "2026-12-14T12:11:49.601055+00:00",
+"inputs": {
+"lat": -2.4,
+"lon": 34.9,
+"name": "Serengeti"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=1243797",
+"source": "osm"
+},
 "tnbighillpond": {
 "built": "2026-11-16T09:42:09.819707+00:00",
 "checkedAt": "2026-11-16T09:42:09.819707+00:00",
@@ -14500,6 +14539,19 @@
 "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
 "source": "padus"
 },
+"wadden": {
+"built": "2026-12-14T12:11:49.601055+00:00",
+"checkedAt": "2026-12-14T12:11:49.601055+00:00",
+"inputs": {
+"lat": 53.5,
+"lon": 6.5,
+"name": "Wadden Sea"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=5909371",
+"source": "osm"
+},
 "wadeceptionpass": {
 "built": "2026-11-16T09:42:09.820325+00:00",
 "checkedAt": "2026-11-16T09:42:09.820325+00:00",
@@ -14693,6 +14745,19 @@
 "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=13904477",
 "source": "osm"
 },
+"whaltai": {
+"built": "2026-12-14T12:11:49.601055+00:00",
+"checkedAt": "2026-12-14T12:11:49.601055+00:00",
+"inputs": {
+"lat": 49.8,
+"lon": 86.9,
+"name": "Golden Mountains of Altai"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=10904143",
+"source": "osm"
+},
 "wharguin": {
 "built": "2026-11-16T09:42:09.820355+00:00",
 "checkedAt": "2026-11-16T09:42:09.820355+00:00",
@@ -14851,6 +14916,19 @@
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
 "source": "osm"
 },
+"whdanube": {
+"built": "2026-12-14T12:11:49.601055+00:00",
+"checkedAt": "2026-12-14T12:11:49.601055+00:00",
+"inputs": {
+"lat": 45.1,
+"lon": 29.3,
+"name": "Danube Delta"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=12436972",
+"source": "osm"
+},
 "whdarien": {
 "built": "2026-11-16T09:42:09.820386+00:00",
 "checkedAt": "2026-11-16T09:42:09.820386+00:00",
@@ -14909,6 +14987,19 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"source": "osm"
+},
+"whfiordland": {
+"built": "2026-12-14T12:11:49.601055+00:00",
+"checkedAt": "2026-12-14T12:11:49.601055+00:00",
+"inputs": {
+"lat": -45.4,
+"lon": 167.5,
+"name": "Te Wāhipounamu"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=14040650",
 "source": "osm"
 },
 "whglaciares": {
@@ -15324,6 +15415,19 @@
 "licence": "CC0 1.0",
 "licence link": "https://creativecommons.org/publicdomain/zero/1.0/",
 "source": "wikidata"
+},
+"whtai": {
+"built": "2026-12-14T12:11:49.601055+00:00",
+"checkedAt": "2026-12-14T12:11:49.601055+00:00",
+"inputs": {
+"lat": 5.8,
+"lon": -7.1,
+"name": "Taï National Park"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=3588120",
+"source": "osm"
 },
 "whtamannegara": {
 "built": "2026-12-08T03:15:57.943721+00:00",
@@ -16512,6 +16616,19 @@
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
 "source": "osm"
 },
+"xgreece": {
+"built": "2026-12-14T12:11:49.601055+00:00",
+"checkedAt": "2026-12-14T12:11:49.601055+00:00",
+"inputs": {
+"lat": 39.95,
+"lon": 20.7,
+"name": "Vikos-Aoös National Park"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=W&osmid=137325307",
+"source": "osm"
+},
 "xgreenland": {
 "built": "2026-11-16T09:42:09.820641+00:00",
 "checkedAt": "2026-11-16T09:42:09.820641+00:00",
@@ -16893,6 +17010,19 @@
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
 "source": "osm"
 },
+"xtajik": {
+"built": "2026-12-14T12:11:49.601055+00:00",
+"checkedAt": "2026-12-14T12:11:49.601055+00:00",
+"inputs": {
+"lat": 38.5,
+"lon": 72.5,
+"name": "Tajik National Park (Mountains of the Pamirs)"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=10956920",
+"source": "osm"
+},
 "xtimor": {
 "built": "2026-11-16T09:42:09.820703+00:00",
 "checkedAt": "2026-11-16T09:42:09.820703+00:00",
@@ -16927,6 +17057,19 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"source": "osm"
+},
+"xuae": {
+"built": "2026-12-14T12:11:49.601055+00:00",
+"checkedAt": "2026-12-14T12:11:49.601055+00:00",
+"inputs": {
+"lat": 24.3,
+"lon": 53.5,
+"name": "Marawah Marine Biosphere Reserve"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=W&osmid=1327190396",
 "source": "osm"
 },
 "xuk": {
