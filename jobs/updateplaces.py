@@ -44,6 +44,8 @@ def main(argv=None):
     if any(r['status'] == 'updated' for r in res):   # a change that leaves a node picture for a concept no place shows takes it away, as a delete does (#1383, #1600)
         import deleteplaces; gone = deleteplaces.drop_orphan_node_pictures('.', a.dry)
         if gone: print(json.dumps({'kind': 'cleanup', 'node_pictures': gone, 'dry': a.dry}))
+        if not a.dry:   # a hold takes nodes away: the job that changes a web writes its record, or the validator fails the pull request (#1617)
+            import place_inputs; place_inputs.stamp('.')
     for r in res: print(json.dumps(r, ensure_ascii=False))
     n = {}; [n.__setitem__(r['status'], n.get(r['status'], 0) + 1) for r in res]
     print('summary: %s' % ', '.join('%d %s' % (v, k) for k, v in sorted(n.items())))

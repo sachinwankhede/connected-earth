@@ -222,9 +222,11 @@ class UpdateCleansNodePictures(unittest.TestCase):
         from unittest import mock
         import updateplaces as UP, deleteplaces as DP
         res = [{'id': 'p', 'status': 'updated'}]
+        import place_inputs
         for dry in (False, True):
-            with mock.patch.object(UP, 'run', return_value=res), mock.patch.object(DP, 'drop_orphan_node_pictures', return_value=['x:y']) as m, contextlib.redirect_stdout(io.StringIO()) as out:
+            with mock.patch.object(place_inputs, 'stamp') as st, mock.patch.object(UP, 'run', return_value=res), mock.patch.object(DP, 'drop_orphan_node_pictures', return_value=['x:y']) as m, contextlib.redirect_stdout(io.StringIO()) as out:
                 UP.main(['--changes', '[{"id":"p","set":{"blurb":"b"}}]'] + (['--dry'] if dry else []))
+            self.assertEqual(st.call_count, 0 if dry else 1)   # the web record follows a live change (#1617)
             m.assert_called_once_with('.', dry); self.assertIn('"node_pictures": ["x:y"]', out.getvalue())
         with mock.patch.object(UP, 'run', return_value=[{'id': 'p', 'status': 'refused'}]), mock.patch.object(DP, 'drop_orphan_node_pictures') as m, contextlib.redirect_stdout(io.StringIO()):
             UP.main(['--changes', '[{"id":"p","set":{"blurb":"b"}}]'])
