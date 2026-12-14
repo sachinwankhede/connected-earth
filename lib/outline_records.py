@@ -18,6 +18,7 @@ SOURCES = {
     'padus': ('Public domain (US Geological Survey)', 'https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview'),
     'wikidata': ('CC0 1.0', 'https://creativecommons.org/publicdomain/zero/1.0/'),
     'osm': ('ODbL 1.0', 'https://opendatacommons.org/licenses/odbl/1-0/'),
+    'resolve': ('CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0/'),
 }
 
 

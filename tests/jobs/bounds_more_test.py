@@ -7,6 +7,7 @@ import bounds_more as bm, outline_records as orc, photo_registry as pr
 
 NOW = datetime.datetime(2026, 11, 16, 12, 0, tzinfo=datetime.timezone.utc)
 bm.known_area = lambda e: None   # no network in tests
+bm.ecoregions._cache['r'] = {}
 RING = [(0.0, 0.0), (0.0, 0.1), (0.1, 0.1), (0.1, 0.0), (0.0, 0.0)]
 
 
@@ -38,6 +39,15 @@ class OutlineForTests(unittest.TestCase):
             bm.wikidata = lambda e: (_ for _ in ()).throw(AssertionError('not asked'))
             self.assertEqual(bm.outline_for(self.E)[1:], ('osm', 'https://osm/R1'))
         finally: bm.pins, bm.from_pin = p, f
+
+    def test_a_pinned_ecoregion_needs_the_point_inside(self):   # #1617
+        p = bm.pins
+        square = [(0.0, 0.0), (0.0, 1.0), (1.0, 1.0), (1.0, 0.0), (0.0, 0.0)]
+        try:
+            bm.pins = lambda: {'xp': 'eco:Desert'}; bm.ecoregions._cache['r'] = {'Desert': [square]}; bm.wikidata = lambda e: (None, None); bm.from_osm = lambda e, q: (None, None)
+            self.assertEqual(bm.outline_for(self.E)[1], 'resolve')
+            self.assertEqual(bm.outline_for(dict(self.E, lat=5.0)), (None, None, None))
+        finally: bm.pins = p; bm.ecoregions._cache['r'] = {}
 
     def test_an_outline_far_from_the_place_is_dropped(self):
         bm.wikidata = lambda e: ('Q1', 'File.map')

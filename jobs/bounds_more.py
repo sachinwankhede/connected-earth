@@ -11,7 +11,7 @@ import json, math, os, re, sys, time, unicodedata, urllib.parse, urllib.request
 import os as _os, sys as _sys; _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), 'lib')); import fetch   # every download goes through the allowed-sources guard (lib/fetch.py)
 here = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(here)
 sys.path.insert(0, os.path.join(ROOT, 'build')); import species, geoids
-sys.path.insert(0, os.path.join(ROOT, 'lib')); import outline_records, photo_registry, outline_check as oc
+sys.path.insert(0, os.path.join(ROOT, 'lib')); import outline_records, photo_registry, ecoregions, outline_check as oc
 OUT = os.path.join(ROOT, 'data', 'outlines'); UA = 'ConnectedEarth/1.0 (https://connected-earth-5ps.pages.dev/; data job)'
 sys.setrecursionlimit(20000)
 MAXPTS = 2500    # points per park, keeps a file well under the 400 KB budget
@@ -86,6 +86,13 @@ def from_pin(ref):
         if g.get('type') in ('Polygon', 'MultiPolygon'): return rings_of(g), osm_page(x)
     WHY.append('pin %s: no polygon' % ref)
     return None, None
+ECO_PAGE = ecoregions.URL   # the publisher's download, the reference on the record
+def from_eco(e, name):
+    """A large natural region takes the RESOLVE ecoregion a person named for it, only when the place's point lies inside it."""
+    rings = ecoregions.regions().get(name)
+    if not rings: WHY.append('ecoregion %r not found' % name); return None
+    if not ecoregions.inside(e['lon'], e['lat'], rings): WHY.append('ecoregion %r does not hold the point' % name); return None
+    return rings
 TYPE_WORDS = {'national', 'state', 'park', 'parks', 'forest', 'reserve', 'biosphere', 'marine', 'wildlife', 'nature', 'sanctuary', 'archipelago', 'atoll', 'island', 'islands', 'the', 'of', 'and', 'del', 'de', 'la'}
 def short_name(name):
     """The name without its kind words and anything in brackets ("Nyungwe Forest National Park" -> "Nyungwe"): OpenStreetMap names a park its own way, and its search wants every word to match."""
@@ -148,7 +155,9 @@ def outline_for(e):
     rings = None; src = None; page = None; del WHY[:]
     try:
         ref = pins().get(e['id'])
-        if ref:
+        if ref and ref.startswith('eco:'):
+            rings = from_eco(e, ref[4:]); src = 'resolve'; page = ECO_PAGE
+        elif ref:
             rings, page = from_pin(ref); src = 'osm'
         qid, shape = (None, None) if rings else wikidata(e); WHY.append('wikidata: %s' % ('no Wikipedia source on the place' if qid is None and shape is None and not any('en.wikipedia.org/wiki/' in x.get('url', '') for x in e.get('sources', [])) else 'item %s, map boundary %s' % (qid, 'yes' if shape else 'no')))
         if shape:
@@ -156,8 +165,11 @@ def outline_for(e):
         if not rings:
             rings, page = from_osm(e, qid); src = 'osm'
     except Exception as ex: print('ERR', e['id'], ex, flush=True)
-    if rings and not plausible(e, rings): print('far from the place, dropped', e['id'], e['name'], src, flush=True); rings = None
+    if rings and src != 'resolve' and not plausible(e, rings): print('far from the place, dropped', e['id'], e['name'], src, flush=True); rings = None
     packed = pack(rings) if rings else []
+    if not packed:
+        try: WHY.append('ecoregion at the point: %s' % (', '.join('%s (%.0f km2)' % (n, outline_km2(pack(ecoregions.regions()[n]))) for n in ecoregions.at_point(e['lat'], e['lon'])) or 'none'))
+        except Exception as ex: WHY.append('ecoregions: %s' % ex)
     if not packed: print('no outline why', e['id'], ' | '.join(WHY) or 'no entries', flush=True)
     return (packed, src, page) if packed else (None, None, None)
 def outline_km2(rings):
