@@ -11,6 +11,6 @@
       "description": "rings, each a flat list [lon, lat, lon, lat, ...]; even length and the coordinate ranges are checked in build/validate_data.py",
       "items": {"type": "array", "minItems": 6, "items": {"type": "number"}}
     },
-    "s": {"enum": ["osm", "wikidata"], "description": "source when it is not PAD-US (PAD-US outlines have no s)"}
+    "s": {"enum": ["osm", "wikidata", "resolve"], "description": "source when it is not PAD-US (PAD-US outlines have no s)"}
   }
 }
