@@ -145,7 +145,21 @@ def outline_for(e):
     packed = pack(rings) if rings else []
     if not packed: print('no outline why', e['id'], ' | '.join(WHY) or 'no entries', flush=True)
     return (packed, src, page) if packed else (None, None, None)
-def run(want=(), root=ROOT, now=None):
+def outline_km2(rings):
+    """Approximate area of flat [lon,lat,...] rings in km2 (every ring counted as land)."""
+    total = 0.0
+    for r in rings:
+        pts = list(zip(r[0::2], r[1::2]))
+        if len(pts) < 3: continue
+        k = 111.2 * math.cos(math.radians(sum(y for _, y in pts) / len(pts)))
+        total += abs(sum(a[0] * k * b[1] * 111.2 - b[0] * k * a[1] * 111.2 for a, b in zip(pts, pts[1:] + pts[:1]))) / 2
+    return total
+def known_area(e):
+    import regenerate   # imported here: regenerate imports this module
+    try: return regenerate.wikidata_area(e)
+    except Exception as x: print('no area', e['id'], x, flush=True); return None
+TOO_SMALL = 0.1   # an outline under this share of the area on the place's Wikidata item is one piece of the place, not the place (#1617)
+def run(want=(), root=ROOT, now=None, area=None):
     """Find the outline of every park without one (the places named in `want` when given), write the file and its credit record, record a miss for the rest. Returns (got, missing places)."""
     out = os.path.join(root, 'data', 'outlines'); os.makedirs(out, exist_ok=True); got = 0; missing = []
     rec = outline_records.OutlineRecords(root); now = now or photo_registry._utcnow()
@@ -169,6 +183,15 @@ def run(want=(), root=ROOT, now=None):
         if pid in had: continue
         rec.drop(pid, 'wrong', now=now); got -= 1; missing += [e for e in places(root) if e['id'] == pid]
         print('set aside', pid, '(its point is %s km outside)' % d, flush=True)
+    for e in places(root):
+        f = os.path.join(out, e['id'] + '.json')
+        if e['id'] in had or not os.path.exists(f): continue
+        km2 = (area or known_area)(e)
+        if not km2: continue
+        with open(f) as h: size = outline_km2(json.load(h).get('r') or [])
+        if size >= TOO_SMALL * km2: continue
+        rec.drop(e['id'], 'wrong', now=now); got -= 1; missing.append(e)
+        print('set aside', e['id'], '(outline %g km2, the place is %g km2)' % (round(size, 1), round(km2)), flush=True)
     rec.commit()
     return got, missing
 if __name__ == '__main__':
