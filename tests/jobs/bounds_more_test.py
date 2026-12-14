@@ -6,6 +6,7 @@ sys.path.insert(0, os.path.join(ROOT, 'jobs')); sys.path.insert(0, os.path.join(
 import bounds_more as bm, outline_records as orc, photo_registry as pr
 
 NOW = datetime.datetime(2026, 11, 16, 12, 0, tzinfo=datetime.timezone.utc)
+bm.known_area = lambda e: None   # no network in tests
 RING = [(0.0, 0.0), (0.0, 0.1), (0.1, 0.1), (0.1, 0.0), (0.0, 0.0)]
 
 
@@ -158,11 +159,20 @@ class SetAsideTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as root:
             for e in es: put(root, 'data/places/%s.json' % e['id'], e)
             bm.places = lambda r=None: es; bm.outline_for = lambda e: ([ring], 'osm', None)
-            got, missing = bm.run(root=root, now=NOW)
+            got, missing = bm.run(root=root, now=NOW, area=lambda e: None)
             self.assertEqual((got, [e['id'] for e in missing]), (1, ['xfar']))
             self.assertTrue(os.path.exists(os.path.join(root, 'data/outlines/xnear.json')))
             self.assertFalse(os.path.exists(os.path.join(root, 'data/outlines/xfar.json')))
             self.assertTrue(orc.OutlineRecords(root).is_missing('xfar'))
+
+    def test_a_piece_of_a_much_larger_place_is_set_aside(self):
+        ring = [c for xy in RING for c in xy]   # about 124 km2
+        es = [{'id': 'xsmall', 'name': 'S', 'lat': 0.05, 'lon': 0.05}]
+        with tempfile.TemporaryDirectory() as root:
+            put(root, 'data/places/xsmall.json', es[0])
+            bm.places = lambda r=None: es; bm.outline_for = lambda e: ([ring], 'osm', None)
+            got, missing = bm.run(root=root, now=NOW, area=lambda e: 5000.0)
+            self.assertEqual((got, [e['id'] for e in missing]), (0, ['xsmall']))
 
 
 if __name__ == '__main__': unittest.main()
