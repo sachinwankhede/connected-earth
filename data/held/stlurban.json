@@ -1,0 +1,48 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Mown grass that covers much of the city's parks and yards. It feeds rabbits and a large community of insects.",
+"id": "lawn",
+"sp": "poaceae",
+"xh": 0.45
+}
+],
+"raw": [
+[
+"sun",
+"lawn",
+"r"
+],
+[
+"rain",
+"lawn",
+"r"
+],
+[
+"lawn",
+"rabbit"
+],
+[
+"lawn",
+"decomp",
+"d"
+],
+[
+"lawn",
+"deer"
+],
+[
+"lawn",
+"sparrow"
+],
+[
+"lawn",
+"raccoon"
+],
+[
+"lawn",
+"starling"
+]
+]
+}

@@ -8,5 +8,6 @@
  "about": "The northern spotted owl is one of three spotted owl subspecies.",
  "sid": "strix-occidentalis-caurina",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }
