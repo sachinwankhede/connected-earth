@@ -1,0 +1,40 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "synandra",
+"sp": "synandra",
+"xh": 0.142
+}
+],
+"raw": [
+[
+"synandra",
+"northerncardin"
+],
+[
+"synandra",
+"easterntowhee"
+],
+[
+"sun",
+"synandra",
+"r"
+],
+[
+"rain",
+"synandra",
+"r"
+],
+[
+"soil",
+"synandra",
+"r"
+],
+[
+"synandra",
+"decomp",
+"d"
+]
+]
+}

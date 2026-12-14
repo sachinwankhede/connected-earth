@@ -1,0 +1,25 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "bobcat",
+"sp": "lynx-rufus",
+"xh": 0.5
+}
+],
+"raw": [
+[
+"mourningdove",
+"bobcat"
+],
+[
+"whitetaileddee",
+"bobcat"
+],
+[
+"bobcat",
+"decomp",
+"d"
+]
+]
+}

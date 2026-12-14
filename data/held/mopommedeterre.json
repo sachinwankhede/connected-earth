@@ -1,0 +1,80 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "purplecliffbra",
+"sp": "pellaea-atropurpurea",
+"xh": 0.142
+},
+{
+"desc": "American bladdernut (Staphylea trifolia): a plant that turns sunlight into food. Recorded 2 times near the park in GBIF.",
+"id": "americanbladde",
+"sp": "staphylea-trifolia",
+"xh": 0.715
+},
+{
+"id": "redleggedgrass",
+"sp": "melanoplus-femurrubrum",
+"xh": 0.393
+}
+],
+"raw": [
+[
+"baptisia",
+"redleggedgrass"
+],
+[
+"groundplum",
+"redleggedgrass"
+],
+[
+"redleggedgrass",
+"americancrow"
+],
+[
+"sun",
+"purplecliffbra",
+"r"
+],
+[
+"rain",
+"purplecliffbra",
+"r"
+],
+[
+"soil",
+"purplecliffbra",
+"r"
+],
+[
+"sun",
+"americanbladde",
+"r"
+],
+[
+"rain",
+"americanbladde",
+"r"
+],
+[
+"soil",
+"americanbladde",
+"r"
+],
+[
+"purplecliffbra",
+"decomp",
+"d"
+],
+[
+"americanbladde",
+"decomp",
+"d"
+],
+[
+"redleggedgrass",
+"decomp",
+"d"
+]
+]
+}

@@ -1,0 +1,44 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "indiancucumber",
+"sp": "medeola",
+"xh": 0.428
+}
+],
+"raw": [
+[
+"indiancucumber",
+"tricoloredbumb"
+],
+[
+"indiancucumber",
+"commonraven"
+],
+[
+"indiancucumber",
+"blackbear"
+],
+[
+"sun",
+"indiancucumber",
+"r"
+],
+[
+"rain",
+"indiancucumber",
+"r"
+],
+[
+"soil",
+"indiancucumber",
+"r"
+],
+[
+"indiancucumber",
+"decomp",
+"d"
+]
+]
+}

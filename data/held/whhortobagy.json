@@ -1,0 +1,64 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "tisza",
+"sp": "tisza-river-floods",
+"xh": 0.5
+},
+{
+"desc": "Short, hardy grasses and herbs of the alkaline pastures; they feed the grazers and are kept short by them.",
+"id": "grass",
+"sp": "festuca",
+"xh": 0.25
+},
+{
+"desc": "Reed beds line the marshes and fishponds, giving food and cover to geese, herons and harriers.",
+"id": "reed",
+"sp": "phragmites",
+"xh": 0.55
+},
+{
+"id": "horse",
+"sp": "equus-ferus",
+"xh": 0.17
+}
+],
+"raw": [
+[
+"sun",
+"grass",
+"r"
+],
+[
+"sun",
+"reed",
+"r"
+],
+[
+"tisza",
+"reed",
+"r"
+],
+[
+"grass",
+"cattle"
+],
+[
+"grass",
+"horse"
+],
+[
+"grass",
+"maniola"
+],
+[
+"grass",
+"goose"
+],
+[
+"reed",
+"goose"
+]
+]
+}

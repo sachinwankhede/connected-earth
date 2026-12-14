@@ -8,5 +8,6 @@
  "about": "Lagarosiphon is a genus of aquatic plants described as a genus in 1841. It is native to Africa and Madagascar.",
  "sid": "lagarosiphon",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

@@ -1,0 +1,60 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "creamcups",
+"sp": "platystemon",
+"xh": 0.572
+}
+],
+"raw": [
+[
+"creamcups",
+"housefinch"
+],
+[
+"creamcups",
+"mourningdove"
+],
+[
+"creamcups",
+"whitecrownedsp"
+],
+[
+"creamcups",
+"crotchbumblebe"
+],
+[
+"creamcups",
+"californiagrou"
+],
+[
+"creamcups",
+"commonraven"
+],
+[
+"creamcups",
+"europeanstarli"
+],
+[
+"sun",
+"creamcups",
+"r"
+],
+[
+"rain",
+"creamcups",
+"r"
+],
+[
+"soil",
+"creamcups",
+"r"
+],
+[
+"creamcups",
+"decomp",
+"d"
+]
+]
+}

@@ -1,0 +1,112 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "bayouviolet",
+"sp": "viola-sororia",
+"xh": 0.285
+},
+{
+"id": "whitetingesedg",
+"sp": "carex-albicans",
+"xh": 0.715
+},
+{
+"id": "americanhazeln",
+"sp": "corylus-americana",
+"xh": 0.858
+},
+{
+"id": "americandagger",
+"sp": "acronicta-americana",
+"xh": 0.787
+}
+],
+"raw": [
+[
+"whitetingesedg",
+"northerncardin"
+],
+[
+"americanhazeln",
+"longwingeddagg"
+],
+[
+"americanhazeln",
+"americandagger"
+],
+[
+"americanhazeln",
+"redbelliedwood"
+],
+[
+"americanhazeln",
+"bluejay"
+],
+[
+"sun",
+"bayouviolet",
+"r"
+],
+[
+"rain",
+"bayouviolet",
+"r"
+],
+[
+"soil",
+"bayouviolet",
+"r"
+],
+[
+"sun",
+"whitetingesedg",
+"r"
+],
+[
+"rain",
+"whitetingesedg",
+"r"
+],
+[
+"soil",
+"whitetingesedg",
+"r"
+],
+[
+"sun",
+"americanhazeln",
+"r"
+],
+[
+"rain",
+"americanhazeln",
+"r"
+],
+[
+"soil",
+"americanhazeln",
+"r"
+],
+[
+"bayouviolet",
+"decomp",
+"d"
+],
+[
+"whitetingesedg",
+"decomp",
+"d"
+],
+[
+"americanhazeln",
+"decomp",
+"d"
+],
+[
+"americandagger",
+"decomp",
+"d"
+]
+]
+}

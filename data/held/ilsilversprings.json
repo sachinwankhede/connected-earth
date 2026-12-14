@@ -1,0 +1,40 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "redpuccoon",
+"sp": "sanguinaria",
+"xh": 0.858
+}
+],
+"raw": [
+[
+"redpuccoon",
+"northerncardin"
+],
+[
+"redpuccoon",
+"americanrobin"
+],
+[
+"sun",
+"redpuccoon",
+"r"
+],
+[
+"rain",
+"redpuccoon",
+"r"
+],
+[
+"soil",
+"redpuccoon",
+"r"
+],
+[
+"redpuccoon",
+"decomp",
+"d"
+]
+]
+}

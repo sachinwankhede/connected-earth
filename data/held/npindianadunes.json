@@ -1,0 +1,133 @@
+{
+"ev": {
+"foxsquirrel>bobcat": [
+"cd",
+"Lynx rufus",
+"Sciurus niger"
+],
+"heron>bobcat": [
+"ga",
+"Lynx rufus",
+"Ardea herodias"
+],
+"muskrat>bobcat": [
+"ga",
+"Lynx rufus",
+"Ondatra zibethicus"
+],
+"raccoon>bobcat": [
+"ga",
+"Lynx rufus",
+"Procyon lotor"
+]
+},
+"nodes": [
+{
+"id": "lake",
+"sp": "lake-michigan-wetlands",
+"xh": 0.3
+},
+{
+"id": "oaks",
+"sp": "quercus",
+"xh": 0.46
+},
+{
+"desc": "Marsh plants that fill the wet hollows between dune ridges and feed muskrats.",
+"id": "cattail",
+"sp": "typha",
+"xh": 0.82
+},
+{
+"desc": "Wikipedia says bobcats were photographed in the park again around 2018. A cat that hunts rabbits, rodents and young deer.",
+"ic": "lion",
+"id": "bobcat",
+"sp": "lynx-rufus",
+"xh": 0.65
+}
+],
+"raw": [
+[
+"sun",
+"oaks",
+"r"
+],
+[
+"sun",
+"cattail",
+"r"
+],
+[
+"lake",
+"cattail",
+"r"
+],
+[
+"fire",
+"oaks",
+"r"
+],
+[
+"oaks",
+"decomp",
+"d"
+],
+[
+"cattail",
+"decomp",
+"d"
+],
+[
+"oaks",
+"deer"
+],
+[
+"oaks",
+"redsq"
+],
+[
+"cattail",
+"muskrat"
+],
+[
+"cottontail",
+"bobcat"
+],
+[
+"deer",
+"bobcat"
+],
+[
+"redsq",
+"bobcat"
+],
+[
+"mouse",
+"bobcat"
+],
+[
+"oaks",
+"raccoon"
+],
+[
+"muskrat",
+"bobcat"
+],
+[
+"heron",
+"bobcat"
+],
+[
+"raccoon",
+"bobcat"
+],
+[
+"fox",
+"bobcat"
+],
+[
+"foxsquirrel",
+"bobcat"
+]
+]
+}

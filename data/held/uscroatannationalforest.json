@@ -1,0 +1,32 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "swampcyrilla",
+"sp": "cyrilla",
+"xh": 0.858
+}
+],
+"raw": [
+[
+"sun",
+"swampcyrilla",
+"r"
+],
+[
+"rain",
+"swampcyrilla",
+"r"
+],
+[
+"soil",
+"swampcyrilla",
+"r"
+],
+[
+"swampcyrilla",
+"decomp",
+"d"
+]
+]
+}

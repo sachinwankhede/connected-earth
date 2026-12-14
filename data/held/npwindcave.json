@@ -1,0 +1,41 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "A cool-season grass of the northern Great Plains, a staple for grazers and a main food of prairie dogs.",
+"id": "wheat",
+"no": [
+"badge"
+],
+"sp": "pascopyrum",
+"xh": 0.28
+},
+{
+"desc": "The park herd is one of four free-roaming, genetically pure bison herds on public land. They graze mainly grasses and sedges.",
+"id": "bison",
+"sp": "bison-bison",
+"xh": 0.08
+}
+],
+"raw": [
+[
+"sun",
+"wheat",
+"r"
+],
+[
+"fire",
+"wheat",
+"r"
+],
+[
+"wheat",
+"bison"
+],
+[
+"wheat",
+"decomp",
+"d"
+]
+]
+}

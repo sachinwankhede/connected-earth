@@ -1,0 +1,21 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "A large constrictor of dry open country that eats rodents, rabbits and birds.",
+"id": "bullsnake",
+"sp": "pituophis-catenifer-sayi",
+"xh": 0.12
+}
+],
+"raw": [
+[
+"rocksq",
+"bullsnake"
+],
+[
+"deermouse",
+"bullsnake"
+]
+]
+}

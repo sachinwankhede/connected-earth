@@ -1,0 +1,32 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "seasandwort",
+"sp": "honckenya",
+"xh": 0.715
+}
+],
+"raw": [
+[
+"sun",
+"seasandwort",
+"r"
+],
+[
+"rain",
+"seasandwort",
+"r"
+],
+[
+"soil",
+"seasandwort",
+"r"
+],
+[
+"seasandwort",
+"decomp",
+"d"
+]
+]
+}

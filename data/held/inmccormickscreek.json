@@ -1,0 +1,32 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "adamandeve",
+"sp": "aplectrum",
+"xh": 0.142
+}
+],
+"raw": [
+[
+"sun",
+"adamandeve",
+"r"
+],
+[
+"rain",
+"adamandeve",
+"r"
+],
+[
+"soil",
+"adamandeve",
+"r"
+],
+[
+"adamandeve",
+"decomp",
+"d"
+]
+]
+}

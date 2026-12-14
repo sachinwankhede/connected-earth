@@ -1,0 +1,30 @@
+{
+"ev": {},
+"nodes": [
+{
+"badge": "Foundation species",
+"id": "sedge",
+"sp": "carex",
+"xh": 0.06
+}
+],
+"raw": [
+[
+"sedge",
+"bear"
+],
+[
+"sedge",
+"ags"
+],
+[
+"sedge",
+"vole"
+],
+[
+"sun",
+"sedge",
+"r"
+]
+]
+}

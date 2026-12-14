@@ -1,0 +1,51 @@
+{
+"ev": {
+"mouse>lynx": [
+"g",
+"Lynx lynx",
+"Apodemus flavicollis"
+]
+},
+"nodes": [
+{
+"desc": "A forest rodent that eats seeds and small invertebrates; prey for foxes, martens and buzzards.",
+"id": "mouse",
+"sp": "apodemus-flavicollis",
+"xh": 0.88
+}
+],
+"raw": [
+[
+"beech",
+"mouse"
+],
+[
+"mouse",
+"fox"
+],
+[
+"mouse",
+"marten"
+],
+[
+"mouse",
+"buzzard"
+],
+[
+"mouse",
+"lynx"
+],
+[
+"mouse",
+"raven"
+],
+[
+"rowan",
+"mouse"
+],
+[
+"mouse",
+"wolf"
+]
+]
+}

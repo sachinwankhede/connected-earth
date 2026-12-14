@@ -8,5 +8,6 @@
  "about": "Galax, the wandplant, wandflower, or beetleweed, is a genus in the flowering plant family Diapensiaceae, containing a single species, Galax urceolata (syn. G. rotundifolia, G. aphylla).",
  "sid": "galax",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

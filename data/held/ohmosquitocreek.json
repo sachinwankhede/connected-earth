@@ -1,0 +1,41 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Hydrilla (Hydrilla verticillata): a plant that turns sunlight into food. Recorded 28 times near the park in GBIF.",
+"id": "hydrilla",
+"sp": "hydrilla",
+"xh": 0.142
+}
+],
+"raw": [
+[
+"hydrilla",
+"canadagoose"
+],
+[
+"hydrilla",
+"mallard"
+],
+[
+"sun",
+"hydrilla",
+"r"
+],
+[
+"rain",
+"hydrilla",
+"r"
+],
+[
+"soil",
+"hydrilla",
+"r"
+],
+[
+"hydrilla",
+"decomp",
+"d"
+]
+]
+}

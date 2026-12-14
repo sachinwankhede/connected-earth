@@ -1,0 +1,49 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "qualea",
+"sp": "qualea",
+"xh": 0.28
+},
+{
+"ic": "hopper",
+"id": "termite",
+"sp": "isoptera",
+"xh": 0.1
+},
+{
+"id": "leafcutter",
+"sp": "atta",
+"xh": 0.26
+}
+],
+"raw": [
+[
+"termite",
+"anteater"
+],
+[
+"leafcutter",
+"anteater"
+],
+[
+"termite",
+"armadillo"
+],
+[
+"termite",
+"manedwolf"
+],
+[
+"leafcutter",
+"decomp",
+"d"
+],
+[
+"sun",
+"qualea",
+"r"
+]
+]
+}

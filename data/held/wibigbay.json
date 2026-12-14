@@ -1,0 +1,40 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "bogarum",
+"sp": "calla",
+"xh": 0.572
+}
+],
+"raw": [
+[
+"bogarum",
+"raccoon"
+],
+[
+"bogarum",
+"blackbear"
+],
+[
+"sun",
+"bogarum",
+"r"
+],
+[
+"rain",
+"bogarum",
+"r"
+],
+[
+"soil",
+"bogarum",
+"r"
+],
+[
+"bogarum",
+"decomp",
+"d"
+]
+]
+}

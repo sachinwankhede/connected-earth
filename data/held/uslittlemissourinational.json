@@ -1,0 +1,74 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Desert-parsley (Lomatium foeniculaceum): a plant that turns sunlight into food. Recorded 3 times near the park in GBIF.",
+"id": "desertparsley",
+"sp": "lomatium-foeniculaceum",
+"xh": 0.285
+},
+{
+"id": "coloradobeetle",
+"sp": "leptinotarsa-decemlineata",
+"xh": 0.858
+},
+{
+"desc": "Bullsnake (Pituophis catenifer): hunts or scavenges other animals. Recorded 1 times near the park in GBIF.",
+"id": "bullsnake",
+"sp": "pituophis-catenifer",
+"xh": 0.715
+}
+],
+"raw": [
+[
+"desertparsley",
+"mallard"
+],
+[
+"oldmanswhisker",
+"coloradobeetle"
+],
+[
+"coloradobeetle",
+"americanrobin"
+],
+[
+"westernmeadowl",
+"bullsnake"
+],
+[
+"mourningdove",
+"bullsnake"
+],
+[
+"sun",
+"desertparsley",
+"r"
+],
+[
+"rain",
+"desertparsley",
+"r"
+],
+[
+"soil",
+"desertparsley",
+"r"
+],
+[
+"desertparsley",
+"decomp",
+"d"
+],
+[
+"coloradobeetle",
+"decomp",
+"d"
+],
+[
+"bullsnake",
+"decomp",
+"d"
+]
+]
+}

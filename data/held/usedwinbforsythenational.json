@@ -1,0 +1,127 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Great Mullein (Verbascum thapsus): a plant that turns sunlight into food. Recorded 71 times near the park in GBIF.",
+"id": "greatmullein",
+"sp": "verbascum-thapsus",
+"xh": 0.285
+},
+{
+"desc": "Red fox (Vulpes vulpes): hunts or scavenges other animals. Recorded 25 times near the park in GBIF.",
+"id": "redfox",
+"sp": "vulpes-vulpes",
+"xh": 0.5
+},
+{
+"desc": "Raccoon (Procyon lotor): hunts or scavenges other animals. Recorded 17 times near the park in GBIF.",
+"id": "raccoon",
+"sp": "procyon-lotor",
+"xh": 0.787
+}
+],
+"raw": [
+[
+"greatmullein",
+"mallard"
+],
+[
+"greatmullein",
+"monarchbutterf"
+],
+[
+"greatmullein",
+"americanswallo"
+],
+[
+"greatmullein",
+"whitetaileddee"
+],
+[
+"virginianjunip",
+"redfox"
+],
+[
+"americanholly",
+"redfox"
+],
+[
+"canadagoose",
+"redfox"
+],
+[
+"mallard",
+"redfox"
+],
+[
+"easterncottont",
+"redfox"
+],
+[
+"whitetaileddee",
+"redfox"
+],
+[
+"easternchipmun",
+"redfox"
+],
+[
+"americanholly",
+"raccoon"
+],
+[
+"chinesebushclo",
+"raccoon"
+],
+[
+"mallard",
+"raccoon"
+],
+[
+"redwingedblack",
+"raccoon"
+],
+[
+"easterncottont",
+"raccoon"
+],
+[
+"whitetaileddee",
+"raccoon"
+],
+[
+"easternchipmun",
+"raccoon"
+],
+[
+"sun",
+"greatmullein",
+"r"
+],
+[
+"rain",
+"greatmullein",
+"r"
+],
+[
+"soil",
+"greatmullein",
+"r"
+],
+[
+"greatmullein",
+"decomp",
+"d"
+],
+[
+"redfox",
+"decomp",
+"d"
+],
+[
+"raccoon",
+"decomp",
+"d"
+]
+]
+}

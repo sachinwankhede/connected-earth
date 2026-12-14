@@ -1,0 +1,27 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "lake",
+"sp": "lake-superior",
+"xh": 0.35
+},
+{
+"id": "pondweed",
+"sp": "potamogeton",
+"xh": 0.9
+}
+],
+"raw": [
+[
+"sun",
+"pondweed",
+"r"
+],
+[
+"lake",
+"pondweed",
+"r"
+]
+]
+}

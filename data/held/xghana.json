@@ -1,0 +1,99 @@
+{
+"ev": {
+"baboon>lion": [
+"ga",
+"Panthera leo",
+"Papio anubis"
+]
+},
+"nodes": [
+{
+"id": "andro",
+"sp": "andropogon",
+"xh": 0.12
+},
+{
+"id": "hyparr",
+"sp": "hyparrhenia",
+"xh": 0.34
+},
+{
+"desc": "Takes hooved mammals including warthog and sometimes elephant calves. Now rare in this park.",
+"id": "lion",
+"sp": "panthera-leo",
+"xh": 0.35
+}
+],
+"raw": [
+[
+"sun",
+"andro",
+"r"
+],
+[
+"sun",
+"hyparr",
+"r"
+],
+[
+"andro",
+"elephant"
+],
+[
+"hyparr",
+"elephant"
+],
+[
+"andro",
+"kob"
+],
+[
+"hyparr",
+"kob"
+],
+[
+"andro",
+"warthog"
+],
+[
+"hyparr",
+"baboon"
+],
+[
+"kob",
+"lion"
+],
+[
+"warthog",
+"lion"
+],
+[
+"elephant",
+"lion"
+],
+[
+"lion",
+"hyena",
+"s"
+],
+[
+"andro",
+"decomp",
+"d"
+],
+[
+"hyparr",
+"decomp",
+"d"
+],
+[
+"lion",
+"decomp",
+"d"
+],
+[
+"baboon",
+"lion"
+]
+]
+}

@@ -1,0 +1,33 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "muskrat",
+"sp": "ondatra-zibethicus",
+"xh": 0.787
+}
+],
+"raw": [
+[
+"canadaanemone",
+"muskrat"
+],
+[
+"cutgrass",
+"muskrat"
+],
+[
+"fieldovalsedge",
+"muskrat"
+],
+[
+"muskrat",
+"baldeagle"
+],
+[
+"muskrat",
+"decomp",
+"d"
+]
+]
+}

@@ -1,0 +1,148 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "westernbrome",
+"sp": "bromus-marginatus",
+"xh": 0.142
+},
+{
+"id": "threadleavedwa",
+"sp": "ranunculus-trichophyllus",
+"xh": 0.572
+},
+{
+"id": "fewfloweredoat",
+"sp": "danthonia-unispicata",
+"xh": 0.715
+},
+{
+"desc": "Clear-winged Grasshopper (Camnula pellucida): eats plants or other primary food sources. Recorded 1 times near the park in GBIF.",
+"id": "clearwingedgra",
+"sp": "camnula",
+"xh": 0.5
+},
+{
+"desc": "Mountain Goat (Oreamnos americanus): eats plants or other primary food sources. Recorded 1 times near the park in GBIF.",
+"id": "mountaingoat",
+"sp": "oreamnos-americanus",
+"xh": 0.787
+}
+],
+"raw": [
+[
+"westernbrome",
+"canadagoose"
+],
+[
+"threadleavedwa",
+"canadagoose"
+],
+[
+"fewfloweredoat",
+"canadagoose"
+],
+[
+"westernbrome",
+"mountaingoat"
+],
+[
+"fewfloweredoat",
+"mountaingoat"
+],
+[
+"westernbrome",
+"clearwingedgra"
+],
+[
+"northwestterri",
+"clearwingedgra"
+],
+[
+"needlespikerus",
+"clearwingedgra"
+],
+[
+"fewfloweredoat",
+"clearwingedgra"
+],
+[
+"westernbrome",
+"ringbilledgull"
+],
+[
+"fewfloweredoat",
+"ringbilledgull"
+],
+[
+"sun",
+"westernbrome",
+"r"
+],
+[
+"rain",
+"westernbrome",
+"r"
+],
+[
+"soil",
+"westernbrome",
+"r"
+],
+[
+"sun",
+"threadleavedwa",
+"r"
+],
+[
+"rain",
+"threadleavedwa",
+"r"
+],
+[
+"soil",
+"threadleavedwa",
+"r"
+],
+[
+"sun",
+"fewfloweredoat",
+"r"
+],
+[
+"rain",
+"fewfloweredoat",
+"r"
+],
+[
+"soil",
+"fewfloweredoat",
+"r"
+],
+[
+"westernbrome",
+"decomp",
+"d"
+],
+[
+"threadleavedwa",
+"decomp",
+"d"
+],
+[
+"fewfloweredoat",
+"decomp",
+"d"
+],
+[
+"mountaingoat",
+"decomp",
+"d"
+],
+[
+"clearwingedgra",
+"decomp",
+"d"
+]
+]
+}

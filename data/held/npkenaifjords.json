@@ -1,0 +1,25 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Small drifting crustaceans that graze phytoplankton. They feed humpback whales, young salmon, puffins and schooling fish.",
+"id": "krill",
+"sp": "euphausiacea",
+"xh": 0.1
+}
+],
+"raw": [
+[
+"krill",
+"salmon"
+],
+[
+"krill",
+"humpback"
+],
+[
+"krill",
+"puffin"
+]
+]
+}

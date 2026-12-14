@@ -1,0 +1,33 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Greasewood (Sarcobatus vermiculatus): a plant that turns sunlight into food. Recorded 5 times near the park in GBIF.",
+"id": "greasewood",
+"sp": "sarcobatus",
+"xh": 0.858
+}
+],
+"raw": [
+[
+"sun",
+"greasewood",
+"r"
+],
+[
+"rain",
+"greasewood",
+"r"
+],
+[
+"soil",
+"greasewood",
+"r"
+],
+[
+"greasewood",
+"decomp",
+"d"
+]
+]
+}

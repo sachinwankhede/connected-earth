@@ -1,0 +1,41 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "herbs",
+"sp": "gentiana",
+"xh": 0.84
+},
+{
+"id": "mayfly",
+"sp": "ephemeroptera",
+"xh": 0.93
+}
+],
+"raw": [
+[
+"rain",
+"herbs",
+"r"
+],
+[
+"herbs",
+"decomp",
+"d"
+],
+[
+"mayfly",
+"trout"
+],
+[
+"mayfly",
+"decomp",
+"d"
+],
+[
+"sun",
+"herbs",
+"r"
+]
+]
+}

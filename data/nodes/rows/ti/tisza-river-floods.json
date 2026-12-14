@@ -8,5 +8,6 @@
  "cat": "abiotic",
  "sid": "tisza-river-floods",
  "sk": "resource",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

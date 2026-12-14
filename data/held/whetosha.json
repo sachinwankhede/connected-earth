@@ -1,0 +1,86 @@
+{
+"ev": {
+"jackal>lion": [
+"ga",
+"Panthera leo",
+"Lupulella mesomelas"
+],
+"wildebeest>jackal": [
+"ga",
+"Lupulella mesomelas",
+"Connochaetes taurinus"
+],
+"zebra>jackal": [
+"ga",
+"Lupulella mesomelas",
+"Equus quagga"
+]
+},
+"nodes": [
+{
+"id": "lovegrass",
+"sp": "eragrostis",
+"xh": 0.86
+},
+{
+"desc": "A very common small canid that scavenges kills and takes young springbok.",
+"id": "jackal",
+"sp": "lupulella-mesomelas",
+"xh": 0.62
+}
+],
+"raw": [
+[
+"sun",
+"lovegrass",
+"r"
+],
+[
+"water",
+"lovegrass",
+"r"
+],
+[
+"lovegrass",
+"zebra"
+],
+[
+"lovegrass",
+"wildebeest"
+],
+[
+"springbok",
+"jackal"
+],
+[
+"elephant",
+"jackal",
+"s"
+],
+[
+"lovegrass",
+"decomp",
+"d"
+],
+[
+"zebra",
+"jackal"
+],
+[
+"wildebeest",
+"jackal"
+],
+[
+"kudu",
+"jackal"
+],
+[
+"giraffe",
+"jackal"
+],
+[
+"jackal",
+"lion"
+]
+]
+}

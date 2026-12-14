@@ -1,0 +1,40 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "lily",
+"sp": "nuphar",
+"xh": 0.7
+},
+{
+"desc": "Aquatic larvae graze algae in streams and lakes, then emerge as adults that fish and birds eat.",
+"id": "mayfly",
+"sp": "ephemeroptera",
+"xh": 0.9
+}
+],
+"raw": [
+[
+"sun",
+"lily",
+"r"
+],
+[
+"lily",
+"beaver"
+],
+[
+"algae",
+"mayfly"
+],
+[
+"mayfly",
+"perch"
+],
+[
+"lily",
+"decomp",
+"d"
+]
+]
+}

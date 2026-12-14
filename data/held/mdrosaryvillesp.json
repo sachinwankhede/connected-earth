@@ -1,0 +1,29 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "easterncottont",
+"sp": "sylvilagus-floridanus",
+"xh": 0.787
+}
+],
+"raw": [
+[
+"commonmilkweed",
+"easterncottont"
+],
+[
+"easterncottont",
+"raccoon"
+],
+[
+"easterncottont",
+"redfox"
+],
+[
+"easterncottont",
+"decomp",
+"d"
+]
+]
+}

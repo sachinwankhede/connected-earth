@@ -1,0 +1,65 @@
+{
+"ev": {
+"whitefootedmou>bobcat": [
+"cd",
+"Lynx rufus",
+"Peromyscus leucopus"
+]
+},
+"nodes": [
+{
+"desc": "Beetleweed (Galax urceolata): a plant that turns sunlight into food. Recorded 12 times near the park in GBIF.",
+"id": "beetleweed",
+"sp": "galax",
+"xh": 0.715
+},
+{
+"id": "bobcat",
+"sp": "lynx-rufus",
+"xh": 0.715
+}
+],
+"raw": [
+[
+"whitetaileddee",
+"bobcat"
+],
+[
+"easternchipmun",
+"bobcat"
+],
+[
+"americanbeaver",
+"bobcat"
+],
+[
+"sun",
+"beetleweed",
+"r"
+],
+[
+"rain",
+"beetleweed",
+"r"
+],
+[
+"soil",
+"beetleweed",
+"r"
+],
+[
+"beetleweed",
+"decomp",
+"d"
+],
+[
+"bobcat",
+"decomp",
+"d"
+],
+[
+"whitefootedmou",
+"bobcat"
+]
+]
+}

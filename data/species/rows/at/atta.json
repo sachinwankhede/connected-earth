@@ -9,5 +9,6 @@
  "about": "Leafcutter ants are several species of fungus-growing ants that share the behaviour of cutting leaves which they carry back to their nests to farm fungus.",
  "sid": "atta",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

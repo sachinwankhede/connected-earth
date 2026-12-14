@@ -1,0 +1,43 @@
+{
+"ev": {},
+"nodes": [
+{
+"badge": "Foundation species",
+"desc": "The grassy layer between the trees, fed by the summer rains. It is the main food for the grazers, such as rhino, zebra and wildebeest.",
+"id": "grass",
+"sp": "themeda-triandra",
+"xh": 0.82
+}
+],
+"raw": [
+[
+"sun",
+"grass",
+"r"
+],
+[
+"grass",
+"impala"
+],
+[
+"grass",
+"elephant"
+],
+[
+"grass",
+"rhino"
+],
+[
+"grass",
+"warthog"
+],
+[
+"grass",
+"wildebeest"
+],
+[
+"grass",
+"zebra"
+]
+]
+}

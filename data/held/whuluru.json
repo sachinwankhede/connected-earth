@@ -1,0 +1,61 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "spinifex",
+"sp": "triodia",
+"xh": 0.12
+},
+{
+"id": "mulgara",
+"sp": "dasycercus",
+"xh": 0.62
+},
+{
+"badge": "Keystone predator",
+"desc": "Central Australia's top land predator, eating kangaroos, rabbits, rodents and lizards, and carcasses in drought.",
+"ic": "coyote",
+"id": "dingo",
+"sp": "canis-dingo",
+"xh": 0.2
+}
+],
+"raw": [
+[
+"sun",
+"spinifex",
+"r"
+],
+[
+"spinifex",
+"decomp",
+"d"
+],
+[
+"fire",
+"spinifex",
+"r"
+],
+[
+"hopmouse",
+"mulgara"
+],
+[
+"rabbit",
+"dingo"
+],
+[
+"hopmouse",
+"dingo"
+],
+[
+"netted",
+"dingo"
+],
+[
+"dingo",
+"decomp",
+"d"
+]
+]
+}

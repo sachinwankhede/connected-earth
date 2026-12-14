@@ -1,0 +1,65 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Medusahead (Taeniatherum caput-medusae): a plant that turns sunlight into food. Recorded 95 times near the park in GBIF.",
+"id": "medusahead",
+"sp": "taeniatherum",
+"xh": 0.142
+}
+],
+"raw": [
+[
+"medusahead",
+"redwingedblack"
+],
+[
+"medusahead",
+"canadagoose"
+],
+[
+"medusahead",
+"mallard"
+],
+[
+"medusahead",
+"muledeer"
+],
+[
+"medusahead",
+"yellowbumblebe"
+],
+[
+"medusahead",
+"muskrat"
+],
+[
+"medusahead",
+"pronghorn"
+],
+[
+"medusahead",
+"americancoot"
+],
+[
+"sun",
+"medusahead",
+"r"
+],
+[
+"rain",
+"medusahead",
+"r"
+],
+[
+"soil",
+"medusahead",
+"r"
+],
+[
+"medusahead",
+"decomp",
+"d"
+]
+]
+}

@@ -1,0 +1,21 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "weevil",
+"sp": "pseudoedophrys",
+"xh": 0.393
+}
+],
+"raw": [
+[
+"japanesewinebe",
+"weevil"
+],
+[
+"weevil",
+"decomp",
+"d"
+]
+]
+}

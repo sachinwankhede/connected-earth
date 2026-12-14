@@ -8,5 +8,6 @@
  "about": "Mulgara are small rat-sized species in the genus Dasycercus. They are marsupial carnivores, related to the Tasmanian devil and quolls, that live in deserts and spinifex grasslands of the Australian…",
  "sid": "dasycercus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

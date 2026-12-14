@@ -9,5 +9,6 @@
  "about": "Mitragyna is a genus of trees in the family Rubiaceae found in the tropical and subtropical regions of Asia and Africa. Members of this genus contain antimalarial and analgesic indole alkaloids.",
  "sid": "mitragyna",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

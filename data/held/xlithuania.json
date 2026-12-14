@@ -1,0 +1,65 @@
+{
+"ev": {
+"reed>swan": [
+"g",
+"Cygnus olor",
+"Phragmites australis"
+]
+},
+"nodes": [
+{
+"desc": "Forms reed beds along the lagoon shore, giving food and cover to waterbirds, beavers and fish.",
+"id": "reed",
+"sp": "phragmites",
+"xh": 0.62
+},
+{
+"desc": "A small hunter of mice, voles and small birds in dunes and forest edges.",
+"id": "stoat",
+"sp": "mustela-erminea",
+"xh": 0.12
+}
+],
+"raw": [
+[
+"sun",
+"reed",
+"r"
+],
+[
+"nutr",
+"reed",
+"r"
+],
+[
+"reed",
+"swan"
+],
+[
+"mouse",
+"stoat"
+],
+[
+"stoat",
+"raven"
+],
+[
+"reed",
+"decomp",
+"d"
+],
+[
+"stoat",
+"decomp",
+"d"
+],
+[
+"reed",
+"raven"
+],
+[
+"stoat",
+"wolf"
+]
+]
+}

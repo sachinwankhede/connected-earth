@@ -8,5 +8,6 @@
  "about": "The Sierra Nevada red fox, also known as the High Sierra fox, is a subspecies of red fox found in the Oregon Cascades and the Sierra Nevada.",
  "sid": "vulpes-vulpes-necator",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

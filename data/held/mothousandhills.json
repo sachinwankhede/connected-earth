@@ -1,0 +1,155 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "sweetconeflowe",
+"sp": "rudbeckia-subtomentosa",
+"xh": 0.142
+},
+{
+"desc": "Two-spotted Bumble Bee (Bombus bimaculatus): eats plants or other primary food sources. Recorded 57 times near the park in GBIF.",
+"id": "twospottedbumb",
+"sp": "bombus-bimaculatus",
+"xh": 0.457
+},
+{
+"desc": "Differential Grasshopper (Melanoplus differentialis): eats plants or other primary food sources. Recorded 13 times near the park in GBIF.",
+"id": "differentialgr",
+"sp": "melanoplus-differentialis",
+"xh": 0.715
+},
+{
+"desc": "Virginia opossum (Didelphis virginiana): hunts or scavenges other animals. Recorded 2 times near the park in GBIF.",
+"id": "virginiaopossu",
+"sp": "didelphis-virginiana",
+"xh": 0.607
+},
+{
+"id": "cat",
+"sp": "felis-catus",
+"xh": 0.823
+}
+],
+"raw": [
+[
+"sweetconeflowe",
+"housesparrow"
+],
+[
+"sweetconeflowe",
+"northerncardin"
+],
+[
+"sweetconeflowe",
+"twospottedbumb"
+],
+[
+"ribwortplantai",
+"twospottedbumb"
+],
+[
+"chicory",
+"twospottedbumb"
+],
+[
+"commonmilkweed",
+"twospottedbumb"
+],
+[
+"swampmilkweed",
+"twospottedbumb"
+],
+[
+"sweetconeflowe",
+"commoneasternb"
+],
+[
+"sweetconeflowe",
+"monarchbutterf"
+],
+[
+"sweetconeflowe",
+"differentialgr"
+],
+[
+"chicory",
+"differentialgr"
+],
+[
+"sweetconeflowe",
+"easterncottont"
+],
+[
+"sweetconeflowe",
+"bluejay"
+],
+[
+"northerncardin",
+"virginiaopossu"
+],
+[
+"foxsquirrel",
+"virginiaopossu"
+],
+[
+"easterncottont",
+"virginiaopossu"
+],
+[
+"housesparrow",
+"cat"
+],
+[
+"monarchbutterf",
+"cat"
+],
+[
+"foxsquirrel",
+"cat"
+],
+[
+"easterncottont",
+"cat"
+],
+[
+"sun",
+"sweetconeflowe",
+"r"
+],
+[
+"rain",
+"sweetconeflowe",
+"r"
+],
+[
+"soil",
+"sweetconeflowe",
+"r"
+],
+[
+"sweetconeflowe",
+"decomp",
+"d"
+],
+[
+"twospottedbumb",
+"decomp",
+"d"
+],
+[
+"differentialgr",
+"decomp",
+"d"
+],
+[
+"virginiaopossu",
+"decomp",
+"d"
+],
+[
+"cat",
+"decomp",
+"d"
+]
+]
+}

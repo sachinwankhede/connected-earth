@@ -1,0 +1,33 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "slenderfacedma",
+"sp": "hylaeus-leptocephalus",
+"xh": 0.629
+}
+],
+"raw": [
+[
+"blacksampsonec",
+"slenderfacedma"
+],
+[
+"dottedgayfeath",
+"slenderfacedma"
+],
+[
+"silverleafindi",
+"slenderfacedma"
+],
+[
+"autumnonion",
+"slenderfacedma"
+],
+[
+"slenderfacedma",
+"decomp",
+"d"
+]
+]
+}

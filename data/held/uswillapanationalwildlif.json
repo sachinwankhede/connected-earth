@@ -1,0 +1,52 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "onefloweredwin",
+"sp": "moneses",
+"xh": 0.428
+}
+],
+"raw": [
+[
+"onefloweredwin",
+"gappersredback"
+],
+[
+"onefloweredwin",
+"songsparrow"
+],
+[
+"onefloweredwin",
+"americanangles"
+],
+[
+"onefloweredwin",
+"americanrobin"
+],
+[
+"onefloweredwin",
+"northernflicke"
+],
+[
+"sun",
+"onefloweredwin",
+"r"
+],
+[
+"rain",
+"onefloweredwin",
+"r"
+],
+[
+"soil",
+"onefloweredwin",
+"r"
+],
+[
+"onefloweredwin",
+"decomp",
+"d"
+]
+]
+}

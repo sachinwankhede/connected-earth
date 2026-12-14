@@ -1,0 +1,29 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "paintedlichenm",
+"sp": "hypoprepia-fucosa",
+"xh": 0.377
+}
+],
+"raw": [
+[
+"redoak",
+"paintedlichenm"
+],
+[
+"weymouthpine",
+"paintedlichenm"
+],
+[
+"easternhemlock",
+"paintedlichenm"
+],
+[
+"paintedlichenm",
+"decomp",
+"d"
+]
+]
+}

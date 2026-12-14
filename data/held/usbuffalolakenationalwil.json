@@ -1,0 +1,40 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "purplegroundch",
+"sp": "quincula",
+"xh": 0.572
+}
+],
+"raw": [
+[
+"purplegroundch",
+"mourningdove"
+],
+[
+"purplegroundch",
+"monarchbutterf"
+],
+[
+"sun",
+"purplegroundch",
+"r"
+],
+[
+"rain",
+"purplegroundch",
+"r"
+],
+[
+"soil",
+"purplegroundch",
+"r"
+],
+[
+"purplegroundch",
+"decomp",
+"d"
+]
+]
+}

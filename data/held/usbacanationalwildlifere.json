@@ -1,0 +1,32 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "greasewood",
+"sp": "sarcobatus",
+"xh": 0.285
+}
+],
+"raw": [
+[
+"sun",
+"greasewood",
+"r"
+],
+[
+"rain",
+"greasewood",
+"r"
+],
+[
+"soil",
+"greasewood",
+"r"
+],
+[
+"greasewood",
+"decomp",
+"d"
+]
+]
+}

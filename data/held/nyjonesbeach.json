@@ -1,0 +1,25 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "cressonsandren",
+"sp": "andrena-cressonii",
+"xh": 0.5
+}
+],
+"raw": [
+[
+"japaneserose",
+"cressonsandren"
+],
+[
+"poisonivy",
+"cressonsandren"
+],
+[
+"cressonsandren",
+"decomp",
+"d"
+]
+]
+}

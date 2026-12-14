@@ -1,0 +1,33 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "brownbeltedbum",
+"sp": "bombus-griseocollis",
+"xh": 0.823
+}
+],
+"raw": [
+[
+"pheasantseyeda",
+"brownbeltedbum"
+],
+[
+"dutchmansbreec",
+"brownbeltedbum"
+],
+[
+"gardenstarofbe",
+"brownbeltedbum"
+],
+[
+"wildcolumbine",
+"brownbeltedbum"
+],
+[
+"brownbeltedbum",
+"decomp",
+"d"
+]
+]
+}

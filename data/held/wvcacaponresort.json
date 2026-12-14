@@ -1,0 +1,21 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "easterncottont",
+"sp": "sylvilagus-floridanus",
+"xh": 0.801
+}
+],
+"raw": [
+[
+"thunbergsbarbe",
+"easterncottont"
+],
+[
+"easterncottont",
+"decomp",
+"d"
+]
+]
+}

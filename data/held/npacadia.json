@@ -1,0 +1,55 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "tide",
+"sp": "tides",
+"xh": 0.3
+},
+{
+"id": "gom",
+"sp": "cold-gulf-of-maine-water",
+"xh": 0.5
+},
+{
+"id": "rockweed",
+"sp": "ascophyllum",
+"xh": 0.35
+},
+{
+"id": "copepod",
+"sp": "calanus-finmarchicus",
+"xh": 0.06
+}
+],
+"raw": [
+[
+"rockweed",
+"periwinkle"
+],
+[
+"copepod",
+"herring"
+],
+[
+"sun",
+"rockweed",
+"r"
+],
+[
+"tide",
+"rockweed",
+"r"
+],
+[
+"gom",
+"rockweed",
+"r"
+],
+[
+"copepod",
+"decomp",
+"d"
+]
+]
+}

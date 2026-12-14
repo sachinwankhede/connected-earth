@@ -8,5 +8,6 @@
  "about": "Dasyochloa is a monotypic genus containing the single species Dasyochloa pulchella, also known as desert fluff-grass or low woollygrass.",
  "sid": "dasyochloa",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

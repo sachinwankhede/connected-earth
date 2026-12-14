@@ -1,0 +1,52 @@
+{
+"ev": {
+"grass>deer": [
+"ga",
+"Odocoileus hemionus",
+"Poaceae"
+]
+},
+"nodes": [
+{
+"desc": "Bunchgrasses of the open desert and woodland floor, the main food of bighorn sheep and a staple for rabbits and mice.",
+"id": "grass",
+"sp": "poaceae",
+"xh": 0.82
+}
+],
+"raw": [
+[
+"grass",
+"mouse"
+],
+[
+"grass",
+"jack"
+],
+[
+"grass",
+"deer"
+],
+[
+"grass",
+"rocksq"
+],
+[
+"grass",
+"fox"
+],
+[
+"grass",
+"raven"
+],
+[
+"grass",
+"lion"
+],
+[
+"sun",
+"grass",
+"r"
+]
+]
+}

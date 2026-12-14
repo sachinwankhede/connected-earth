@@ -8,5 +8,6 @@
  "about": "Potamogeton is a genus of aquatic, mostly freshwater, plants of the family Potamogetonaceae.",
  "sid": "potamogeton",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

@@ -1,0 +1,37 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "chaindottedgeo",
+"sp": "cingilia",
+"xh": 0.377
+}
+],
+"raw": [
+[
+"weymouthpine",
+"chaindottedgeo"
+],
+[
+"redmaple",
+"chaindottedgeo"
+],
+[
+"americanbeech",
+"chaindottedgeo"
+],
+[
+"bogspruce",
+"chaindottedgeo"
+],
+[
+"northernwhitec",
+"chaindottedgeo"
+],
+[
+"chaindottedgeo",
+"decomp",
+"d"
+]
+]
+}

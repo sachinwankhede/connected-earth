@@ -8,5 +8,6 @@
  "about": "Eleodes is a genus of darkling beetles in the family Tenebrionidae.",
  "sid": "eleodes",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

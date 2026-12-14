@@ -1,0 +1,41 @@
+{
+"ev": {
+"fox>jaguar": [
+"ga",
+"Panthera onca",
+"Urocyon cinereoargenteus"
+],
+"monkey>jaguar": [
+"ga",
+"Panthera onca",
+"Ateles geoffroyi"
+]
+},
+"nodes": [
+{
+"desc": "The top land predator. It ambushes mammals such as agoutis and can also take turtles; Yucatan forests are fragmented by roads and development.",
+"id": "jaguar",
+"sp": "panthera-onca",
+"xh": 0.7
+}
+],
+"raw": [
+[
+"agouti",
+"jaguar"
+],
+[
+"monkey",
+"jaguar"
+],
+[
+"fox",
+"jaguar"
+],
+[
+"jaguar",
+"decomp",
+"d"
+]
+]
+}

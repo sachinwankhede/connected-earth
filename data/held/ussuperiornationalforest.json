@@ -1,0 +1,125 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "bluebead",
+"sp": "clintonia-borealis",
+"xh": 0.715
+},
+{
+"desc": "Lowbush Blueberry (Vaccinium angustifolium): a plant that turns sunlight into food. Recorded 9 times near the park in GBIF.",
+"id": "lowbushblueber",
+"sp": "vaccinium-angustifolium",
+"xh": 0.858
+},
+{
+"desc": "Sanderson Bumble Bee (Bombus sandersoni): eats plants or other primary food sources. Recorded 4 times near the park in GBIF.",
+"id": "sandersonbumbl",
+"sp": "bombus-sandersoni",
+"xh": 0.285
+},
+{
+"id": "rannochlooper",
+"sp": "macaria-brunneata",
+"xh": 0.428
+},
+{
+"id": "rockvole",
+"sp": "microtus-chrotorrhinus",
+"xh": 0.572
+}
+],
+"raw": [
+[
+"canadianbunchb",
+"rockvole"
+],
+[
+"lowbushblueber",
+"gappersredback"
+],
+[
+"lowbushblueber",
+"snowshoehare"
+],
+[
+"boglabradortea",
+"sandersonbumbl"
+],
+[
+"lowbushblueber",
+"sandersonbumbl"
+],
+[
+"boglabradortea",
+"rannochlooper"
+],
+[
+"lowbushblueber",
+"rannochlooper"
+],
+[
+"lowbushblueber",
+"redeyedvireo"
+],
+[
+"lowbushblueber",
+"yellowrumpedwa"
+],
+[
+"sun",
+"bluebead",
+"r"
+],
+[
+"rain",
+"bluebead",
+"r"
+],
+[
+"soil",
+"bluebead",
+"r"
+],
+[
+"sun",
+"lowbushblueber",
+"r"
+],
+[
+"rain",
+"lowbushblueber",
+"r"
+],
+[
+"soil",
+"lowbushblueber",
+"r"
+],
+[
+"bluebead",
+"decomp",
+"d"
+],
+[
+"lowbushblueber",
+"decomp",
+"d"
+],
+[
+"rockvole",
+"decomp",
+"d"
+],
+[
+"sandersonbumbl",
+"decomp",
+"d"
+],
+[
+"rannochlooper",
+"decomp",
+"d"
+]
+]
+}

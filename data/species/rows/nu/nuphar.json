@@ -8,5 +8,6 @@
  "about": "Nuphar is a genus of aquatic plants in the family Nymphaeaceae, with a temperate to subarctic Northern Hemisphere distribution.",
  "sid": "nuphar",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

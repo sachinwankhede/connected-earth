@@ -1,0 +1,75 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "pricklypear",
+"sp": "opuntia",
+"xh": 0.72
+},
+{
+"desc": "Bunchgrasses and other grasses grow in open forest and on dry ground and feed elk, deer and bighorn.",
+"id": "grass",
+"sp": "poaceae",
+"xh": 0.9
+}
+],
+"raw": [
+[
+"sun",
+"pricklypear",
+"r"
+],
+[
+"rain",
+"pricklypear",
+"r"
+],
+[
+"sun",
+"grass",
+"r"
+],
+[
+"rain",
+"grass",
+"r"
+],
+[
+"grass",
+"elk"
+],
+[
+"grass",
+"bighorn"
+],
+[
+"grass",
+"muledeer"
+],
+[
+"grass",
+"deermouse"
+],
+[
+"grass",
+"decomp",
+"d"
+],
+[
+"pricklypear",
+"rocksq"
+],
+[
+"grass",
+"rocksq"
+],
+[
+"grass",
+"raven"
+],
+[
+"grass",
+"cougar"
+]
+]
+}

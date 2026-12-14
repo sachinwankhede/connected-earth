@@ -1,0 +1,18 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Vermilion Flycatcher (Pyrocephalus rubinus): hunts or scavenges other animals. Recorded 141 times near the park in GBIF.",
+"id": "vermilionflyca",
+"sp": "pyrocephalus-obscurus",
+"xh": 0.285
+}
+],
+"raw": [
+[
+"vermilionflyca",
+"decomp",
+"d"
+]
+]
+}

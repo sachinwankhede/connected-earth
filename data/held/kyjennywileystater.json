@@ -1,0 +1,40 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "arrowwood",
+"sp": "viburnum-dentatum",
+"xh": 0.572
+}
+],
+"raw": [
+[
+"arrowwood",
+"northerncardin"
+],
+[
+"arrowwood",
+"americanrobin"
+],
+[
+"sun",
+"arrowwood",
+"r"
+],
+[
+"rain",
+"arrowwood",
+"r"
+],
+[
+"soil",
+"arrowwood",
+"r"
+],
+[
+"arrowwood",
+"decomp",
+"d"
+]
+]
+}

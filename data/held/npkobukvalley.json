@@ -1,0 +1,71 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Shrubby willows grow along the Kobuk and on the tundra edge. Moose browse their shoots and caribou also feed on them.",
+"id": "willow",
+"sp": "salix",
+"xh": 0.35
+},
+{
+"desc": "A small finch that eats seeds and shoots. GloBI records it eating grasses and horsetail.",
+"id": "redpoll",
+"sp": "acanthis",
+"xh": 0.92
+},
+{
+"id": "river",
+"sp": "kobuk-river",
+"xh": 0.5
+}
+],
+"raw": [
+[
+"river",
+"willow",
+"r"
+],
+[
+"willow",
+"caribou"
+],
+[
+"willow",
+"moose"
+],
+[
+"grass",
+"redpoll"
+],
+[
+"willow",
+"decomp",
+"d"
+],
+[
+"willow",
+"redpoll"
+],
+[
+"redpoll",
+"fox"
+],
+[
+"redpoll",
+"raven"
+],
+[
+"redpoll",
+"wolf"
+],
+[
+"willow",
+"bear"
+],
+[
+"sun",
+"willow",
+"r"
+]
+]
+}

@@ -1,0 +1,63 @@
+{
+"ev": {},
+"nodes": [
+{
+"ic": "willow",
+"id": "apache",
+"sp": "fallugia",
+"xh": 0.72
+},
+{
+"ic": "mayfly",
+"id": "moths",
+"sp": "lepidoptera",
+"xh": 0.06
+}
+],
+"raw": [
+[
+"sun",
+"apache",
+"r"
+],
+[
+"rain",
+"apache",
+"r"
+],
+[
+"creosote",
+"moths"
+],
+[
+"apache",
+"moths"
+],
+[
+"apache",
+"deer"
+],
+[
+"moths",
+"bat"
+],
+[
+"moths",
+"swallow"
+],
+[
+"moths",
+"lizard"
+],
+[
+"apache",
+"decomp",
+"d"
+],
+[
+"moths",
+"decomp",
+"d"
+]
+]
+}

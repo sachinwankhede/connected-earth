@@ -8,5 +8,6 @@
  "about": "Linnaea borealis is a species of flowering plant in the family Caprifoliaceae (the honeysuckle family). It is the only species in the genus Linnaea.",
  "sid": "linnaea",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }
