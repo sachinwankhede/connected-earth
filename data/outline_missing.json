@@ -1,4 +1,28 @@
 {
+"amazon": {
+"attempts": 1,
+"checkedAt": "2026-12-14T12:11:49.601055+00:00",
+"expiresAt": "2026-12-14T14:11:49.601055+00:00",
+"inputs": {
+"lat": -3.5,
+"lon": -62.0,
+"name": "Amazon Rainforest",
+"title": "Amazon rainforest"
+},
+"status": "none"
+},
+"boreal": {
+"attempts": 1,
+"checkedAt": "2026-12-14T12:11:49.601055+00:00",
+"expiresAt": "2026-12-14T14:11:49.601055+00:00",
+"inputs": {
+"lat": 54.0,
+"lon": -100.0,
+"name": "Boreal Forest",
+"title": "Boreal forest of Canada"
+},
+"status": "none"
+},
 "ctairlinestatepark": {
 "attempts": 1,
 "checkedAt": "2026-11-16T13:02:34.973249+00:00",
@@ -23,10 +47,34 @@
 "expiresAt": "2026-11-16T15:02:34.973249+00:00",
 "status": "none"
 },
+"himalaya": {
+"attempts": 1,
+"checkedAt": "2026-12-14T12:11:49.601055+00:00",
+"expiresAt": "2026-12-14T14:11:49.601055+00:00",
+"inputs": {
+"lat": 28.0,
+"lon": 86.7,
+"name": "Himalaya (Sagarmatha / Everest region)",
+"title": "Sagarmatha National Park"
+},
+"status": "none"
+},
 "hipalaau": {
 "attempts": 1,
 "checkedAt": "2026-11-16T13:02:34.973249+00:00",
 "expiresAt": "2026-11-16T15:02:34.973249+00:00",
+"status": "none"
+},
+"kelp": {
+"attempts": 1,
+"checkedAt": "2026-12-14T12:11:49.601055+00:00",
+"expiresAt": "2026-12-14T14:11:49.601055+00:00",
+"inputs": {
+"lat": 36.6,
+"lon": -121.95,
+"name": "Monterey Bay Kelp Forest",
+"title": "Kelp forest"
+},
 "status": "none"
 },
 "kydalehollowlakest": {
@@ -89,6 +137,54 @@
 "expiresAt": "2026-11-16T15:02:34.973249+00:00",
 "status": "none"
 },
+"ozarks": {
+"attempts": 1,
+"checkedAt": "2026-12-14T12:11:49.601055+00:00",
+"expiresAt": "2026-12-14T14:11:49.601055+00:00",
+"inputs": {
+"lat": 37.2,
+"lon": -91.5,
+"name": "Ozark Forest and Streams",
+"title": "Ozarks"
+},
+"status": "none"
+},
+"pnwrainforest": {
+"attempts": 1,
+"checkedAt": "2026-12-14T12:11:49.601055+00:00",
+"expiresAt": "2026-12-14T14:11:49.601055+00:00",
+"inputs": {
+"lat": 47.8,
+"lon": -123.7,
+"name": "Pacific Northwest Rainforest",
+"title": "Hoh Rain Forest"
+},
+"status": "none"
+},
+"prairie": {
+"attempts": 1,
+"checkedAt": "2026-12-14T12:11:49.601055+00:00",
+"expiresAt": "2026-12-14T14:11:49.601055+00:00",
+"inputs": {
+"lat": 37.5,
+"lon": -94.6,
+"name": "Missouri Tallgrass Prairie",
+"title": "Tallgrass Prairie National Preserve"
+},
+"status": "none"
+},
+"reef": {
+"attempts": 1,
+"checkedAt": "2026-12-14T12:11:49.601055+00:00",
+"expiresAt": "2026-12-14T14:11:49.601055+00:00",
+"inputs": {
+"lat": -18.3,
+"lon": 147.7,
+"name": "Great Barrier Reef",
+"title": "Great Barrier Reef"
+},
+"status": "none"
+},
 "rieastbeach": {
 "attempts": 1,
 "checkedAt": "2026-11-16T13:02:34.973249+00:00",
@@ -107,6 +203,42 @@
 "expiresAt": "2026-11-16T15:02:34.973249+00:00",
 "status": "none"
 },
+"smokies": {
+"attempts": 1,
+"checkedAt": "2026-12-14T12:11:49.601055+00:00",
+"expiresAt": "2026-12-14T14:11:49.601055+00:00",
+"inputs": {
+"lat": 35.6,
+"lon": -83.5,
+"name": "Great Smoky Mountains",
+"title": "Great Smoky Mountains National Park"
+},
+"status": "none"
+},
+"sonoran": {
+"attempts": 1,
+"checkedAt": "2026-12-14T12:11:49.601055+00:00",
+"expiresAt": "2026-12-14T14:11:49.601055+00:00",
+"inputs": {
+"lat": 32.3,
+"lon": -111.9,
+"name": "Sonoran Desert",
+"title": "Sonoran Desert"
+},
+"status": "none"
+},
+"stlurban": {
+"attempts": 1,
+"checkedAt": "2026-12-14T12:11:49.601055+00:00",
+"expiresAt": "2026-12-14T14:11:49.601055+00:00",
+"inputs": {
+"lat": 38.63,
+"lon": -90.25,
+"name": "Urban St. Louis",
+"title": "Forest Park (St. Louis)"
+},
+"status": "none"
+},
 "ussanbernardinonationalf": {
 "attempts": 1,
 "checkedAt": "2026-12-14T03:47:43.059846+00:00",
@@ -117,18 +249,6 @@
 "attempts": 1,
 "checkedAt": "2026-11-16T13:02:34.973249+00:00",
 "expiresAt": "2026-11-16T15:02:34.973249+00:00",
-"status": "none"
-},
-"whaltai": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
-"inputs": {
-"lat": 49.8,
-"lon": 86.9,
-"name": "Golden Mountains of Altai",
-"title": "Golden Mountains of Altai"
-},
 "status": "none"
 },
 "whatlantic": {
@@ -188,30 +308,6 @@
 "lon": 22.5,
 "name": "Primeval Beech Forests of the Carpathians",
 "title": "Poloniny National Park"
-},
-"status": "none"
-},
-"whdanube": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
-"inputs": {
-"lat": 45.1,
-"lon": 29.3,
-"name": "Danube Delta",
-"title": "Danube Delta"
-},
-"status": "none"
-},
-"whfiordland": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
-"inputs": {
-"lat": -45.4,
-"lon": 167.5,
-"name": "Te Wāhipounamu",
-"title": "Fiordland National Park"
 },
 "status": "none"
 },
@@ -557,18 +653,6 @@
 },
 "status": "none"
 },
-"xgreece": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
-"inputs": {
-"lat": 39.95,
-"lon": 20.7,
-"name": "Vikos-Aoös National Park",
-"title": "Vikos Gorge"
-},
-"status": "none"
-},
 "xhaiti": {
 "attempts": 2,
 "checkedAt": "2026-12-08T03:15:57.943721+00:00",
@@ -875,18 +959,6 @@
 "expiresAt": "2026-12-14T05:47:43.059846+00:00",
 "status": "wrong"
 },
-"xuae": {
-"attempts": 2,
-"checkedAt": "2026-12-14T03:47:43.059846+00:00",
-"expiresAt": "2026-12-14T07:47:43.059846+00:00",
-"inputs": {
-"lat": 24.3,
-"lon": 53.5,
-"name": "Marawah Marine Biosphere Reserve",
-"title": "Dugong"
-},
-"status": "none"
-},
 "xusct": {
 "attempts": 2,
 "checkedAt": "2026-12-14T03:47:43.059846+00:00",
@@ -968,6 +1040,18 @@
 "lon": 166.8,
 "name": "Espiritu Santo Highland Forest",
 "title": "Espiritu Santo"
+},
+"status": "none"
+},
+"yellowstone": {
+"attempts": 1,
+"checkedAt": "2026-12-14T12:11:49.601055+00:00",
+"expiresAt": "2026-12-14T14:11:49.601055+00:00",
+"inputs": {
+"lat": 44.6,
+"lon": -110.5,
+"name": "Greater Yellowstone",
+"title": "Yellowstone National Park"
 },
 "status": "none"
 }
