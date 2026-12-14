@@ -13,6 +13,7 @@ def parse(text):
     items = json.loads(text)
     if not isinstance(items, list) or not items: raise ValueError('give a non-empty JSON list of {"id", "set"}')
     for i in items:
+        if isinstance(i, dict) and i.get('id') and i.get('hold') == 'unsupported' and 'set' not in i: continue   # {"id", "hold": "unsupported"}: species with no evidence go to data/held/ (#1601)
         if isinstance(i, dict) and i.get('id') and isinstance(i.get('drop_species'), list) and i['drop_species'] and 'set' not in i: continue   # {"id", "drop_species": [row ids]}: those rows leave this one place
         if not isinstance(i, dict) or not i.get('id') or not isinstance(i.get('set'), dict) or not i['set']: raise ValueError('each line needs "id" and a non-empty "set" object (or "drop_species": [row ids]): %r' % (i,))
     return items
@@ -20,7 +21,18 @@ def parse(text):
 
 def run(root, items, dry=False):
     w = PL.Places(root)
-    return [w.drop_species(i['id'], i['drop_species'], dry=dry) if 'set' not in i else w.update(i['id'], i['set'], dry=dry, area=i.get('area')) for i in items]
+    out = [w.hold_unsupported(i['id'], dry=dry) if i.get('hold') else w.drop_species(i['id'], i['drop_species'], dry=dry) if 'set' not in i else w.update(i['id'], i['set'], dry=dry, area=i.get('area')) for i in items]
+    if not dry and any(r.get('held') for r in out): _unused_to_pilot(root)
+    return out
+
+
+def _unused_to_pilot(root):
+    """A row that no place uses after a hold moves to pilot (R10); it comes back to main with the place that takes it again."""
+    import rows, species
+    used = {n.get('sp') for p in PL.Places(root).places.values() for n in p.get('nodes') or []}
+    w = rows.Rows(root)
+    for sid, r in sorted(species.table(root).items()):
+        if r.get('sid') and sid not in used and r.get('stage') != 'pilot': w.update(sid, {'stage': 'pilot'})
 
 
 def main(argv=None):
