@@ -1,0 +1,64 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "malosma",
+"sp": "malosma",
+"xh": 0.142
+}
+],
+"raw": [
+[
+"malosma",
+"housefinch"
+],
+[
+"malosma",
+"californiatowh"
+],
+[
+"malosma",
+"lessergoldfinc"
+],
+[
+"malosma",
+"westernhoneybe"
+],
+[
+"malosma",
+"vosnesenskybum"
+],
+[
+"malosma",
+"californiagrou"
+],
+[
+"malosma",
+"americancrow"
+],
+[
+"malosma",
+"coyote"
+],
+[
+"sun",
+"malosma",
+"r"
+],
+[
+"rain",
+"malosma",
+"r"
+],
+[
+"soil",
+"malosma",
+"r"
+],
+[
+"malosma",
+"decomp",
+"d"
+]
+]
+}

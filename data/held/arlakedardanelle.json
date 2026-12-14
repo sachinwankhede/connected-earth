@@ -1,0 +1,32 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "heavenlybamboo",
+"sp": "nandina",
+"xh": 0.572
+}
+],
+"raw": [
+[
+"sun",
+"heavenlybamboo",
+"r"
+],
+[
+"rain",
+"heavenlybamboo",
+"r"
+],
+[
+"soil",
+"heavenlybamboo",
+"r"
+],
+[
+"heavenlybamboo",
+"decomp",
+"d"
+]
+]
+}

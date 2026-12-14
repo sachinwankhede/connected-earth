@@ -1,0 +1,25 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "easternlubberg",
+"sp": "romalea",
+"xh": 0.428
+}
+],
+"raw": [
+[
+"cressleafgroun",
+"easternlubberg"
+],
+[
+"easternlubberg",
+"southerntoad"
+],
+[
+"easternlubberg",
+"decomp",
+"d"
+]
+]
+}

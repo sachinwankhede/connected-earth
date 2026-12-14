@@ -1,0 +1,56 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "californianbay",
+"sp": "umbellularia",
+"xh": 0.285
+}
+],
+"raw": [
+[
+"californianbay",
+"chestnutbacked"
+],
+[
+"californianbay",
+"muledeer"
+],
+[
+"californianbay",
+"marginedwhite"
+],
+[
+"californianbay",
+"californiawood"
+],
+[
+"californianbay",
+"annashummingbi"
+],
+[
+"californianbay",
+"coyote"
+],
+[
+"sun",
+"californianbay",
+"r"
+],
+[
+"rain",
+"californianbay",
+"r"
+],
+[
+"soil",
+"californianbay",
+"r"
+],
+[
+"californianbay",
+"decomp",
+"d"
+]
+]
+}

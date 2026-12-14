@@ -1,0 +1,45 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Desert-willow (Chilopsis linearis): a plant that turns sunlight into food. Recorded 26 times near the park in GBIF.",
+"id": "desertwillow",
+"sp": "chilopsis",
+"xh": 0.858
+}
+],
+"raw": [
+[
+"desertwillow",
+"housefinch"
+],
+[
+"desertwillow",
+"lessergoldfinc"
+],
+[
+"desertwillow",
+"gilawoodpecker"
+],
+[
+"sun",
+"desertwillow",
+"r"
+],
+[
+"rain",
+"desertwillow",
+"r"
+],
+[
+"soil",
+"desertwillow",
+"r"
+],
+[
+"desertwillow",
+"decomp",
+"d"
+]
+]
+}

@@ -1,0 +1,52 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "wildmockcucumb",
+"sp": "echinocystis",
+"xh": 0.285
+}
+],
+"raw": [
+[
+"wildmockcucumb",
+"blackcappedchi"
+],
+[
+"wildmockcucumb",
+"mallard"
+],
+[
+"wildmockcucumb",
+"foxsquirrel"
+],
+[
+"wildmockcucumb",
+"europeanstarli"
+],
+[
+"wildmockcucumb",
+"raccoon"
+],
+[
+"sun",
+"wildmockcucumb",
+"r"
+],
+[
+"rain",
+"wildmockcucumb",
+"r"
+],
+[
+"soil",
+"wildmockcucumb",
+"r"
+],
+[
+"wildmockcucumb",
+"decomp",
+"d"
+]
+]
+}

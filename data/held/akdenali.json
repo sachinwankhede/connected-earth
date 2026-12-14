@@ -1,0 +1,41 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "commonredpoll",
+"sp": "acanthis",
+"xh": 0.231
+}
+],
+"raw": [
+[
+"arcticblackber",
+"commonredpoll"
+],
+[
+"cloudberry",
+"commonredpoll"
+],
+[
+"earlyblueberry",
+"commonredpoll"
+],
+[
+"westerncordill",
+"commonredpoll"
+],
+[
+"cowberry",
+"commonredpoll"
+],
+[
+"canadianbunchb",
+"commonredpoll"
+],
+[
+"commonredpoll",
+"decomp",
+"d"
+]
+]
+}

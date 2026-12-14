@@ -1,0 +1,40 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "canadianrush",
+"sp": "juncus-canadensis",
+"xh": 0.428
+}
+],
+"raw": [
+[
+"canadianrush",
+"greenstripedgr"
+],
+[
+"canadianrush",
+"whitetaileddee"
+],
+[
+"sun",
+"canadianrush",
+"r"
+],
+[
+"rain",
+"canadianrush",
+"r"
+],
+[
+"soil",
+"canadianrush",
+"r"
+],
+[
+"canadianrush",
+"decomp",
+"d"
+]
+]
+}

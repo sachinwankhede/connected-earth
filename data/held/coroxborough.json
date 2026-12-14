@@ -1,0 +1,49 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Mountain-lily (Leucocrinum montanum): a plant that turns sunlight into food. Recorded 63 times near the park in GBIF.",
+"id": "mountainlily",
+"sp": "leucocrinum",
+"xh": 0.858
+}
+],
+"raw": [
+[
+"mountainlily",
+"housefinch"
+],
+[
+"mountainlily",
+"muledeer"
+],
+[
+"mountainlily",
+"redfox"
+],
+[
+"mountainlily",
+"blackbear"
+],
+[
+"sun",
+"mountainlily",
+"r"
+],
+[
+"rain",
+"mountainlily",
+"r"
+],
+[
+"soil",
+"mountainlily",
+"r"
+],
+[
+"mountainlily",
+"decomp",
+"d"
+]
+]
+}

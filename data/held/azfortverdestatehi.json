@@ -1,0 +1,44 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "desertwillow",
+"sp": "chilopsis",
+"xh": 0.715
+}
+],
+"raw": [
+[
+"desertwillow",
+"housefinch"
+],
+[
+"desertwillow",
+"lessergoldfinc"
+],
+[
+"desertwillow",
+"gilawoodpecker"
+],
+[
+"sun",
+"desertwillow",
+"r"
+],
+[
+"rain",
+"desertwillow",
+"r"
+],
+[
+"soil",
+"desertwillow",
+"r"
+],
+[
+"desertwillow",
+"decomp",
+"d"
+]
+]
+}

@@ -1,0 +1,40 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "mountainlily",
+"sp": "leucocrinum",
+"xh": 0.142
+}
+],
+"raw": [
+[
+"mountainlily",
+"muledeer"
+],
+[
+"mountainlily",
+"blackbear"
+],
+[
+"sun",
+"mountainlily",
+"r"
+],
+[
+"rain",
+"mountainlily",
+"r"
+],
+[
+"soil",
+"mountainlily",
+"r"
+],
+[
+"mountainlily",
+"decomp",
+"d"
+]
+]
+}

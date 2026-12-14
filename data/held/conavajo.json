@@ -1,0 +1,34 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "House mouse (Mus musculus): eats plants or other primary food sources. Recorded 9 times near the park in GBIF.",
+"id": "housemouse",
+"sp": "mus-musculus",
+"xh": 0.876
+}
+],
+"raw": [
+[
+"povertyweed",
+"housemouse"
+],
+[
+"panicledbulrus",
+"housemouse"
+],
+[
+"housemouse",
+"bullsnake"
+],
+[
+"housemouse",
+"redtailedhawk"
+],
+[
+"housemouse",
+"decomp",
+"d"
+]
+]
+}
