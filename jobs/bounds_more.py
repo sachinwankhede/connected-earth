@@ -136,12 +136,12 @@ def plausible(e, rings):
     cx, cy = (min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2
     span = max(km(min(ys), min(xs), max(ys), min(xs)), km(cy, min(xs), cy, max(xs)))
     return km(e['lat'], e['lon'], cy, cx) <= max(30, 0.6 * span)
-def places(root=ROOT):
+def places(root=ROOT, want=()):
     d = os.path.join(root, 'data', 'places')
     for f in sorted(os.listdir(d)):
         if not f.endswith('.json') or f in ('links.json', 'order.json', 'species.json', 'bounds.json'): continue
         e = json.load(open(os.path.join(d, f)))
-        if e.get('park') and e.get('lat') is not None and e.get('name'): yield e
+        if (e.get('park') or e.get('id') in want) and e.get('lat') is not None and e.get('name'): yield e   # a place named by id is searched even without the park flag (#1617)
 WHY = []   # why the last lookup found nothing: one short entry per source or candidate (a miss prints them; 8 Dec: 27 places came back 'none' with no reason in the log)
 def outline_for(e):
     """The outline of one place from the two open sources, in order (Wikidata P3896, then OpenStreetMap): -> (packed rings, source, page) or (None, None, None) (#1286: data-addplaces uses it for a place outside the US)."""
@@ -179,8 +179,9 @@ def run(want=(), root=ROOT, now=None, area=None):
     """Find the outline of every park without one (the places named in `want` when given), write the file and its credit record, record a miss for the rest. Returns (got, missing places)."""
     out = os.path.join(root, 'data', 'outlines'); os.makedirs(out, exist_ok=True); got = 0; missing = []
     rec = outline_records.OutlineRecords(root); now = now or photo_registry._utcnow()
+    every = lambda: places(root, want) if want else places(root)
     had = set(rec.recs)   # outlines recorded before this run; only this run's new ones can be set aside
-    for e in places(root):
+    for e in every():
         f = os.path.join(out, e['id'] + '.json')
         if (want and e['id'] not in want) or os.path.exists(f): continue
         if not want and photo_registry.cache_active(rec.miss_.get(e['id']), now, inputs=photo_registry.place_inputs(e)): missing.append(e); continue   # tried lately: not again before its delay is over
@@ -197,9 +198,9 @@ def run(want=(), root=ROOT, now=None, area=None):
             rec.record(pid, src, now=now, inputs=outline_records.outline_inputs(json.load(open(pf))) if os.path.exists(pf) else None)
     for d, pid in oc.outside(root, 5.0):   # the validator's rule (#977): one bad outline must not stop the whole run, so set the new one aside for a check (#1617)
         if pid in had: continue
-        rec.drop(pid, 'wrong', now=now); got -= 1; missing += [e for e in places(root) if e['id'] == pid]
+        rec.drop(pid, 'wrong', now=now); got -= 1; missing += [e for e in every() if e['id'] == pid]
         print('set aside', pid, '(its point is %s km outside)' % d, flush=True)
-    for e in places(root):
+    for e in every():
         f = os.path.join(out, e['id'] + '.json')
         if e['id'] in had or not os.path.exists(f): continue
         km2 = (area or known_area)(e)
