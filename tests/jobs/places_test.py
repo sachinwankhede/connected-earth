@@ -285,6 +285,22 @@ class Admission(Base):
         RT.w(self.d, 'data/outlines/p4.json', {'n': 'x', 'r': []}); self.pl = P.Places(self.d)
         self.assertEqual(self.pl.update('p4', {'stage': None}, dry=True)['status'], 'updated')
 
+    def test_unsupported_listings_are_held_not_thrown_away(self):   # owner 14 Dec, #1601
+        import place_inputs
+        sids = place_inputs.species_of(self.pl.places['p1'], self.pl.tab); lost = sids[-1]
+        RT.w(self.d, 'data/place_inputs/p1.json', {'area': {x: 'gbif:1:outline:1' for x in sids if x != lost}}); self.pl = P.Places(self.d)
+        self.assertEqual(self.pl.hold_unsupported('p1')['reason'], 'outline')
+        RT.w(self.d, 'data/places/p1.json', dict(self.pl.places['p1'], stage='pilot')); self.pl = P.Places(self.d)
+        RT.w(self.d, 'data/outlines/p1.json', {'n': 'x', 'r': []})
+        r = self.pl.hold_unsupported('p1')
+        if r['status'] == 'updated':
+            kept = json.load(open(os.path.join(self.d, 'data/held/p1.json')))
+            self.assertEqual([n['sp'] for n in kept['nodes']], [lost]); self.assertTrue(kept['raw'])
+            self.assertNotIn(lost, [n['sp'] for n in self.pl.places['p1']['nodes']])
+        else:
+            self.assertFalse(os.path.exists(os.path.join(self.d, 'data/held/p1.json')))
+            self.fail('not held: %s' % r)
+
     def test_a_main_place_may_not_use_a_pilot_species_row(self):   # owner 12 Dec (#1443)
         row = dict(RT.row('ss00-x', 'Species 0', 'Species page 0', latin='Specius n0', tl=1), stage='pilot'); RT.w(self.d, 'data/species/rows/ss/ss00-x.json', row, indent=1); self.pl = P.Places(self.d)
         main = dict(self.pl.places['p1'], stage=None); main.pop('stage')

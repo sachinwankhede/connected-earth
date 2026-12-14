@@ -289,6 +289,30 @@ class Places:
         if not ch: return _res('update', 'unchanged', pid, dry)
         return self.update(pid, ch, dry=dry)
 
+    def hold_unsupported(self, pid, dry=False):
+        """Take the species with no evidence out of one place and keep them in data/held/<id>.json with their nodes and links (owner 14 Dec, #1601: a missing record is not proof of absence, so the listing is held, not thrown away). Only a place with an outline (the others are not yet checked). All or nothing: refused when the place would break a rule. A held species comes back when regenerate finds a record and a sourced link for it."""
+        e = self.places.get(pid)
+        if e is None: return _res('hold', 'refused', pid, dry, reason='no such place', errors=['no place %r' % pid])
+        if not os.path.exists(os.path.join(self.root, 'data', 'outlines', pid + '.json')): return _res('hold', 'refused', pid, dry, reason='outline', errors=['no outline, so the place is not yet checked'])
+        import place_inputs
+        area = (place_inputs.PlaceInputs(self.root).recs.get(pid) or {}).get('area') or {}
+        sids = [x for x in place_inputs.species_of(e, self.tab) if area.get(x) is None]
+        if not sids: return _res('hold', 'unchanged', pid, dry)
+        ch, err = self.without(pid, sids)
+        if err: return _res('hold', 'refused', pid, dry, reason='drop', errors=[err])
+        old = json.loads(json.dumps(e)); r = self.update(pid, ch, dry=dry)
+        if r['status'] != 'updated': return dict(r, op='hold')
+        kept = {n['id'] for n in ch['nodes']}; gone = [n for n in old['nodes'] if n['id'] not in kept]
+        if not dry:
+            f = os.path.join(self.root, 'data', 'held', pid + '.json'); os.makedirs(os.path.dirname(f), exist_ok=True)
+            was = json.load(open(f, encoding='utf-8')) if os.path.exists(f) else {'nodes': [], 'raw': [], 'ev': {}}
+            out = {n['id'] for n in gone}
+            was['nodes'] = [n for n in was['nodes'] if n['id'] not in out] + gone
+            was['raw'] += [x for x in old.get('raw') or [] if (x[0] in out or x[1] in out) and x not in was['raw']]
+            was['ev'].update({k: v for k, v in (old.get('ev') or {}).items() if k.split('>')[0] in out or k.split('>')[-1] in out})
+            _write_json(f, was)
+        return dict(r, op='hold', held=len(gone))
+
     def update(self, pid, changes, dry=False, area=None):
         if pid not in self.places: return _res('update', 'refused', pid, dry, reason='no such place', errors=['no place %r' % pid])
         bad = [k for k in changes if k not in EDITABLE]
@@ -331,7 +355,7 @@ class Places:
         if js: return _res('delete', 'kept', pid, dry, reason='journey', errors=['journeys end in this place: %s (change them first)' % ', '.join(js)])
         if dry: return _res('delete', 'removed', pid, dry)
         os.remove(self.path(pid)); self.places.pop(pid); self._index()
-        for rel in (('data', 'outlines', pid + '.json'), ('photos', 'places', pid + '.jpg'), ('photos', 'places-lg', pid + '.webp')):
+        for rel in (('data', 'outlines', pid + '.json'), ('data', 'held', pid + '.json'), ('photos', 'places', pid + '.jpg'), ('photos', 'places-lg', pid + '.webp')):
             p = os.path.join(self.root, *rel)
             if os.path.exists(p): os.remove(p)
         od = os.path.join(self.root, 'data', 'order')
