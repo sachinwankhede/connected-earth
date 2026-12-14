@@ -8,5 +8,6 @@
  "about": "Sempervivum () is a genus of about 40 species of flowering plants in the family Crassulaceae, commonly known as houseleeks.",
  "sid": "sempervivum",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }
