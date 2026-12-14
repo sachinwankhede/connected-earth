@@ -31,6 +31,14 @@ class OutlineForTests(unittest.TestCase):
         self.assertEqual(bm.outline_for(self.E)[1:], ('osm', 'https://osm/x'))
         bm.from_osm = lambda e, q: (None, None)
         self.assertEqual(bm.outline_for(self.E), (None, None, None))
+    def test_a_pinned_object_is_used_before_any_search(self):   # #1617
+        p, f = bm.pins, bm.from_pin
+        try:
+            bm.pins = lambda: {'xp': 'R1'}; bm.from_pin = lambda ref: ([RING], 'https://osm/R1')
+            bm.wikidata = lambda e: (_ for _ in ()).throw(AssertionError('not asked'))
+            self.assertEqual(bm.outline_for(self.E)[1:], ('osm', 'https://osm/R1'))
+        finally: bm.pins, bm.from_pin = p, f
+
     def test_an_outline_far_from_the_place_is_dropped(self):
         bm.wikidata = lambda e: ('Q1', 'File.map')
         self.assertEqual(bm.outline_for(dict(self.E, lat=50.0, lon=50.0)), (None, None, None))
