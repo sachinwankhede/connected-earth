@@ -140,6 +140,14 @@ class OsmLookup(unittest.TestCase):
         bm.get = get
         return bm.from_osm(e, None), urls
 
+    def test_a_local_name_from_wikidata_is_searched_and_matched(self):   # #1617
+        e = {'name': 'Iron Gates Natural Park', 'country': 'RO', 'lat': 44.6, 'lon': 22.3}
+        bm.OTHER[:] = ['Parcul Natural Portile de Fier']
+        try: self.assertIn(('Parcul Natural Portile de Fier', True), bm.osm_queries(e, bm.OTHER))
+        finally: del bm.OTHER[:]
+        ent = {'claims': {'P1705': [{'mainsnak': {'datavalue': {'value': {'text': 'Parcul Natural Portile de Fier'}}}}]}, 'aliases': {'en': [{'value': 'Djerdap'}]}}
+        self.assertEqual(bm.other_names(ent), ['Parcul Natural Portile de Fier', 'Djerdap'])
+
     def test_the_short_name_is_tried_when_the_full_name_finds_nothing(self):
         e = {'id': 'x', 'name': 'Nyungwe Forest National Park', 'lat': -2.5, 'lon': 29.2, 'country': '646'}
         res, urls = self._find(e, {'Nyungwe, Rwanda': [{'name': 'Nyungwe National Park', 'lat': '-2.5', 'lon': '29.2', 'category': 'boundary', 'type': 'national_park', 'geojson': poly(29.0, -2.7, 29.4, -2.3)}]})

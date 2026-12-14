@@ -52,15 +52,22 @@ def pack(rings):
                 out.append(flat)
         if sum(len(f) // 2 for f in out) <= MAXPTS or tol > 0.05: return out
         tol *= 1.6
+OTHER = []   # other names of the place from its Wikidata item (native label, official name, English aliases): OpenStreetMap often names a park in the local language (#1617)
+def other_names(ent):
+    out = [v['mainsnak']['datavalue']['value'].get('text', '') for p in ('P1705', 'P1448') for v in ent.get('claims', {}).get(p, []) if 'datavalue' in v.get('mainsnak', {})]
+    out += [ent.get('labels', {}).get('en', {}).get('value', '')] + [a.get('value', '') for a in ent.get('aliases', {}).get('en', [])]
+    return list(dict.fromkeys(n for n in out if n))
 def wikidata(e):
+    del OTHER[:]
     t = None
     for s in e.get('sources', []):
         m = re.match(r'https://en\.wikipedia\.org/wiki/([^#?]+)', s.get('url', ''))
         if m and not s.get('title', '').startswith('Wikipedia: ' + 'List'): t = urllib.parse.unquote(m.group(1)); break
     if not t: return None, None
-    j = json.loads(get('https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&format=json&props=claims&titles=' + urllib.parse.quote(t.replace('_', ' '))))
+    j = json.loads(get('https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&format=json&props=claims%7Clabels%7Caliases&languages=en&titles=' + urllib.parse.quote(t.replace('_', ' '))))
     for q, ent in j.get('entities', {}).items():
         if not q.startswith('Q'): continue
+        OTHER.extend(other_names(ent))
         v = ent.get('claims', {}).get('P3896')
         return q, (v[0]['mainsnak']['datavalue']['value'] if v and 'datavalue' in v[0]['mainsnak'] else None)
     return None, None
@@ -98,10 +105,12 @@ def short_name(name):
     """The name without its kind words and anything in brackets ("Nyungwe Forest National Park" -> "Nyungwe"): OpenStreetMap names a park its own way, and its search wants every word to match."""
     words = re.findall(r"[^\s,():]+", re.sub(r'\([^)]*\)', ' ', name))
     return ' '.join(w for w in words if w.lower() not in TYPE_WORDS)
-def osm_queries(e):
+def osm_queries(e, others=()):
     """[(query, near_only)]: the full name and country first; then the short name with the country; then the short name alone, only inside a box of about 1.5 degrees around the place's point (8 Dec: 19 of 27 misses had 0 results for the full name)."""
     country = geoids.country_name(e.get('country') or ''); qs = [(e['name'] + ', ' + country, False)]; sh = short_name(e['name'])
     if sh and sh.lower() != e['name'].lower(): qs += [(sh + ', ' + country, False), (sh, True)]
+    seen = {q.lower() for q, _ in qs} | {e['name'].lower()}
+    qs += [(n, True) for n in others if n.lower() not in seen][:3]   # at most three more searches, each only near the point
     return qs
 def box(rings):
     xs = [x for r in rings for x, y in r]; ys = [y for r in rings for x, y in r]
@@ -113,9 +122,9 @@ def inside(e, rings, margin_km):
     dy = margin_km / 110.57; dx = margin_km / (111.32 * max(math.cos(math.radians(e['lat'])), 0.05))
     return b[0] - dx <= e['lon'] <= b[2] + dx and b[1] - dy <= e['lat'] <= b[3] + dy
 def from_osm(e, qid):
-    want = toks(e['name'])
-    for q, near_only in osm_queries(e):
-        url = 'https://nominatim.openstreetmap.org/search?format=jsonv2&polygon_geojson=1&polygon_threshold=0.0005&extratags=1&limit=8&q=' + urllib.parse.quote(q)
+    wants = [toks(n) for n in [e['name']] + OTHER]; exact = {n.casefold() for n in OTHER}   # exact: a name in another script has no a-z words
+    for q, near_only in osm_queries(e, OTHER):
+        url = 'https://nominatim.openstreetmap.org/search?format=jsonv2&polygon_geojson=1&polygon_threshold=0.0005&extratags=1&namedetails=1&limit=8&q=' + urllib.parse.quote(q)
         if near_only: url += '&bounded=1&viewbox=%.4f,%.4f,%.4f,%.4f' % (e['lon'] - 1.5, e['lat'] + 1.5, e['lon'] + 1.5, e['lat'] - 1.5)
         r = json.loads(get(url)); time.sleep(1.1)
         WHY.append('osm: %d result(s) for %r%s' % (len(r), q, ' near the point' if near_only else ''))
@@ -125,8 +134,10 @@ def from_osm(e, qid):
             if g.get('type') not in ('Polygon', 'MultiPolygon'): WHY.append('%s: %s, not a polygon' % (nm[:40], g.get('type'))); continue
             rings = rings_of(g)
             if qid and (x.get('extratags') or {}).get('wikidata') == qid: return rings, osm_page(x)
-            d_km = km(e['lat'], e['lon'], float(x['lat']), float(x['lon'])); t = toks(nm); both = len(want & t)
-            jac = both / len(want | t) if (want | t) else 0; cont = both / len(want) if want else 0
+            d_km = km(e['lat'], e['lon'], float(x['lat']), float(x['lon'])); names = [nm] + list((x.get('namedetails') or {}).values())
+            pairs = [(len(w & toks(n)), len(w | toks(n)), len(w)) for w in wants for n in names]
+            jac = max([b / u for b, u, _ in pairs if u] or [0]); cont, both = max([(b / n, b) for b, _, n in pairs if n] or [(0, 0)])
+            if any(n.casefold() in exact for n in names): jac = 1
             refused = bool(oc.refuses(e['name'], nm)); kind_ok = x.get('category') in ('boundary', 'leisure', 'landuse', 'natural')
             # the name must match and the outline must be where the place is: the centre within 30 km, or the point inside the outline's box (a big park's centre is far from a point on its edge);
             # a looser name (a translation, a missing word) is accepted only when the point is inside the box within 5 km and two words agree
