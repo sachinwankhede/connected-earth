@@ -218,6 +218,8 @@ def fixfirst(root, S, rows, nodes=None):
     stats.append({'label': 'Rows that name only a genus, placed in places', 'value': len(_genus), 'of': len(_used), 'note': 'each is swapped for real species (#1599)', 'stage': 'main', 'group': 'Species and groups'})
     _pk = [k for k, r in _tab.items() if r.get('stage') == 'pilot' and (r.get('sk') or 'taxon') in ('taxon', 'group')]
     stats.append({'label': 'Pilot rows that already meet every main rule', 'value': sum(1 for k in _pk if not _rw.main_problems(k, cached=True)), 'of': len(_pk), 'note': 'they move up when a place that uses them is promoted', 'stage': 'pilot', 'group': 'Species and groups'})
+    _held = [len(json.load(open(os.path.join(root, 'data', 'held', f), encoding='utf-8'))['nodes']) for f in (os.listdir(os.path.join(root, 'data', 'held')) if os.path.isdir(os.path.join(root, 'data', 'held')) else []) if f.endswith('.json')]
+    stats.append({'label': 'Listings held (no sighting record)', 'value': sum(_held), 'note': 'in %d places; off main until a record is found (#1601)' % len(_held), 'stage': 'pilot', 'group': 'Places'})   # owner 14 Dec: held listings are counted with pilot, not main
     for r in stats:   # pilot is laid out like main: the same sections (owner, 13 Dec); a pilot row needs no picture, so that tile is gone
         if r['stage'] == 'pilot' and 'group' not in r: r['group'] = 'Species and groups' if r['label'].startswith('Species and group rows') else 'Other rows (soil, sun, water...)' if r['label'].startswith('Node pictures') else 'Places'
     stats = [r for r in stats if r['label'] not in ('Species and group pictures', 'Other rows with a picture', 'Species and group rows with a stored picture')]
@@ -230,7 +232,7 @@ def fixfirst(root, S, rows, nodes=None):
              'Species and groups': ['Species and group rows', 'Rows that name only a genus, placed in places', 'Species with a taxonomy entry', 'Species with a trophic level', 'Species with a summary', 'Species with a picture', 'Groups with a summary', 'Groups with a picture'],
              'Other rows (soil, sun, water...)': ['Other rows (soil, sun, water...)', 'Node pictures (soil, sun, water, climate...)', 'Other rows with a summary'],
              'Journeys': ['Journeys', 'Journey pictures', 'Journey stops', 'Journeys with a source']}
-    PORDER = {'Places': ['Places in pilot', 'Places ready for main', 'Place outlines', 'Place stories'], 'Species and groups': ['Species and group rows (a place may not need them)', 'Pilot rows that already meet every main rule'], 'Other rows (soil, sun, water...)': ['Node pictures (soil, sun, water, climate...)']}   # pilot: the same sections, its own order
+    PORDER = {'Places': ['Places in pilot', 'Places ready for main', 'Listings held (no sighting record)', 'Place outlines', 'Place stories'], 'Species and groups': ['Species and group rows (a place may not need them)', 'Pilot rows that already meet every main rule'], 'Other rows (soil, sun, water...)': ['Node pictures (soil, sun, water, climate...)']}   # pilot: the same sections, its own order
     # the order tiles are shown: the thing, then what it has, then what sits inside it (owner, 13 Dec)
     def _k(r):
         o = (PORDER if r.get('stage') == 'pilot' else ORDER).get(r.get('group'), []); return (r.get('stage') != 'pilot', list(ORDER).index(r['group']) if r.get('group') in ORDER else 9, o.index(r['label']) if r['label'] in o else 99)
