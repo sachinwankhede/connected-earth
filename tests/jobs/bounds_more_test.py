@@ -174,5 +174,14 @@ class SetAsideTests(unittest.TestCase):
             got, missing = bm.run(root=root, now=NOW, area=lambda e: 5000.0)
             self.assertEqual((got, [e['id'] for e in missing]), (0, ['xsmall']))
 
+    def test_a_tiny_outline_of_a_large_place_with_no_area_is_set_aside(self):
+        ring = [c / 10 for xy in RING for c in xy]   # about 1 km2
+        for level, kept in ((None, 0), ('local', 1)):
+            e = {'id': 'xtiny', 'name': 'T', 'lat': 0.005, 'lon': 0.005, 'level': level}
+            with tempfile.TemporaryDirectory() as root:
+                put(root, 'data/places/xtiny.json', e)
+                bm.places = lambda r=None: [e]; bm.outline_for = lambda x: ([ring], 'osm', None)
+                self.assertEqual(bm.run(root=root, now=NOW, area=lambda x: None)[0], kept)
+
 
 if __name__ == '__main__': unittest.main()

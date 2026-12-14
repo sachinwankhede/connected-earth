@@ -158,6 +158,7 @@ def known_area(e):
     import regenerate   # imported here: regenerate imports this module
     try: return regenerate.wikidata_area(e)
     except Exception as x: print('no area', e['id'], x, flush=True); return None
+MIN_KM2 = 5   # with no area on record, a place that is not local needs an outline at least this large
 TOO_SMALL = 0.1   # an outline under this share of the area on the place's Wikidata item is one piece of the place, not the place (#1617)
 def run(want=(), root=ROOT, now=None, area=None):
     """Find the outline of every park without one (the places named in `want` when given), write the file and its credit record, record a miss for the rest. Returns (got, missing places)."""
@@ -187,11 +188,11 @@ def run(want=(), root=ROOT, now=None, area=None):
         f = os.path.join(out, e['id'] + '.json')
         if e['id'] in had or not os.path.exists(f): continue
         km2 = (area or known_area)(e)
-        if not km2: continue
         with open(f) as h: size = outline_km2(json.load(h).get('r') or [])
-        if size >= TOO_SMALL * km2: continue
+        if km2 and size >= TOO_SMALL * km2: continue
+        if not km2 and (e.get('level') == 'local' or size >= MIN_KM2): continue
         rec.drop(e['id'], 'wrong', now=now); got -= 1; missing.append(e)
-        print('set aside', e['id'], '(outline %g km2, the place is %g km2)' % (round(size, 1), round(km2)), flush=True)
+        print('set aside', e['id'], '(outline %g km2, the place is %s km2)' % (round(size, 1), round(km2) if km2 else 'of unknown'), flush=True)
     rec.commit()
     return got, missing
 if __name__ == '__main__':
