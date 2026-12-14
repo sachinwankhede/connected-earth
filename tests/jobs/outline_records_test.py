@@ -64,4 +64,15 @@ class Schema(unittest.TestCase):
         allowed = json.load(open(path))['properties']['s']['enum']
         self.assertEqual(sorted(set(orc.SOURCES) - {'padus'}), sorted(allowed))
 
+class Links(unittest.TestCase):
+    def test_a_new_record_without_a_link_fails_and_an_old_one_does_not(self):   # owner 14 Dec, #1662
+        root = tempfile.mkdtemp(); os.makedirs(os.path.join(root, 'data', 'outlines'))
+        outline(root, 'a1', s='osm'); inp = {'lat': 1, 'lon': 2, 'name': 'A'}
+        for day, bad in ((14, False), (15, True)):
+            w = orc.OutlineRecords(root); w.recs = {}; w.record('a1', 'osm', now=datetime.datetime(2026, 12, day, tzinfo=datetime.timezone.utc), inputs=inp); w.commit()
+            self.assertEqual(any('must link' in e for e in orc.OutlineRecords(root).check()), bad)
+
+    def test_the_padus_link_names_the_unit(self):
+        self.assertIn('Unit_Nm%3D%27O%27%27Brien+Forest%27', orc.padus_page("O'Brien Forest"))
+
 if __name__ == '__main__': unittest.main()

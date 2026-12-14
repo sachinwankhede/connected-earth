@@ -200,14 +200,15 @@ def run(want=(), root=ROOT, now=None, area=None):
         packed, src, page = outline_for(e)
         if not packed: missing.append(e); rec.miss(e['id'], 'none', now=now, inputs=photo_registry.place_inputs(e)); print('none', e['id'], e['name'], flush=True); continue
         json.dump({'n': e['name'], 'r': packed, 's': src}, open(f, 'w'), separators=(',', ':'), ensure_ascii=False); got += 1
-        rec.record(e['id'], src, page=page, now=now, inputs=outline_records.outline_inputs(e))
+        rec.record(e['id'], src, page=page, now=now, inputs=outline_records.outline_inputs(e), ref=pins()[e['id']][4:] if src == 'resolve' else None)
         print('ok', src, e['id'], e['name'], len(packed), flush=True); time.sleep(0.5)
     for f in sorted(os.listdir(out)):   # an outline written by bounds.py (PAD-US) in the same run, or by hand, gets its record too: a file always has its credit record
         pid = f[:-5]
         if f.endswith('.json') and not rec.has(pid):
-            with open(os.path.join(out, f)) as h: src = outline_records.source_of(json.load(h))
+            with open(os.path.join(out, f)) as h: o = json.load(h)
+            src = outline_records.source_of(o)
             pf = os.path.join(root, 'data', 'places', pid + '.json')
-            rec.record(pid, src, now=now, inputs=outline_records.outline_inputs(json.load(open(pf))) if os.path.exists(pf) else None)
+            rec.record(pid, src, page=outline_records.padus_page(o.get('n')) if src == 'padus' else None, now=now, inputs=outline_records.outline_inputs(json.load(open(pf))) if os.path.exists(pf) else None)
     for d, pid in oc.outside(root, 5.0):   # the validator's rule (#977): one bad outline must not stop the whole run, so set the new one aside for a check (#1617)
         if pid in had: continue
         rec.drop(pid, 'wrong', now=now); got -= 1; missing += [e for e in every() if e['id'] == pid]

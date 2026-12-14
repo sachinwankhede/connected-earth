@@ -5,7 +5,7 @@ An outline is the file `data/outlines/<place id>.json` ({n, r} and `s` for the t
 credit shape: source, licence, licence link, page (where it was found), built (when we stored it), checkedAt (when the source was last confirmed). No author (optional for an outline: the OpenStreetMap
 credit is one shared line in the app) and no `expires`. A place with no outline is in `data/outline_missing.json` (one retry policy, photo_registry.negative_entry).
 commit() writes the outline file first, the lists last. check() finds a file without a record, a record without a file, a source that disagrees with the file's own `s`, and a licence that is not the source's."""
-import json, os, re, sys
+import json, os, re, sys, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import photo_registry as pr
 from place_photos import _read, _write_json
@@ -20,6 +20,16 @@ SOURCES = {
     'osm': ('ODbL 1.0', 'https://opendatacommons.org/licenses/odbl/1-0/'),
     'resolve': ('CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0/'),
 }
+
+
+# From this day every new record links its exact source (owner, 14 Dec, #1662); earlier records are filled in separately.
+LINK_FROM = '2026-12-15'
+PADUS_QUERY = 'https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Fee_Managers_PADUS/FeatureServer/0/query'
+
+
+def padus_page(unit):
+    """A link that shows the PAD-US rows of one unit by its name (a reference on the record, not fetched here)."""
+    return PADUS_QUERY + '?' + urllib.parse.urlencode({'where': "Unit_Nm='%s'" % (unit or '').replace("'", "''"), 'outFields': '*', 'returnGeometry': 'false', 'f': 'html'})
 
 
 def outline_inputs(place):
@@ -45,7 +55,7 @@ class OutlineRecords:
     def has(self, pid): return pid in self.recs
     def is_missing(self, pid): return pid in self.miss_
 
-    def record(self, pid, source, page=None, now=None, inputs=None):
+    def record(self, pid, source, page=None, now=None, inputs=None, ref=None):
         """Set the credit record of this place's outline; `built` stays when the record is replaced. `inputs` (outline_inputs of the place) is what it was built for."""
         if not ID_RE.match(pid or ''): raise ValueError('%r is not a place id' % pid)
         if source not in SOURCES: raise ValueError('unknown outline source %r' % source)
@@ -53,6 +63,7 @@ class OutlineRecords:
         e = {'source': source, 'licence': licence, 'built': (self.recs.get(pid) or {}).get('built', stamp), 'checkedAt': stamp}
         if link: e['licence link'] = link
         if page: e['page'] = page
+        if ref: e['ref'] = ref   # which entry inside the source, when the link is to a whole dataset (RESOLVE: the ecoregion name)
         if inputs: e['inputs'] = inputs
         self.recs[pid] = e; self.miss_.pop(pid, None)
 
@@ -96,6 +107,7 @@ class OutlineRecords:
             except (OSError, ValueError): errs.append('%s: outline file unreadable' % pid); continue
             if s != e['source']: errs.append('%s: record says %s but the file says %s' % (pid, e['source'], s))
             if not e.get('checkedAt') or not e.get('built'): errs.append('%s: record lacks built or checkedAt' % pid)
+            elif e['built'] >= LINK_FROM and not (e.get('page') and (e['source'] != 'resolve' or e.get('ref'))): errs.append('%s: a new outline record must link its source (page, and ref for resolve)' % pid)
             if pid in self.miss_: errs.append('%s: has an outline and is also in outline_missing.json' % pid)
             i = e.get('inputs')
             if not isinstance(i, dict) or not {'lat', 'lon', 'name'} <= set(i): errs.append('%s: record does not say which place point and name the outline was built for (inputs)' % pid)
