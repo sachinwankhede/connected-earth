@@ -3,5 +3,10 @@
  "whdanube": "R12436972",
  "whfiordland": "R14040650",
  "xgreece": "W137325307",
- "xuae": "W1327190396"
+ "xuae": "W1327190396",
+ "sonoran": "eco:Sonoran desert",
+ "ozarks": "eco:Ozark Highlands mixed forests",
+ "xiran": "eco:Caspian Hyrcanian mixed forests",
+ "xiraq": "eco:Tigris-Euphrates alluvial salt marsh",
+ "xusks": "eco:Flint Hills tallgrass prairie"
 }
