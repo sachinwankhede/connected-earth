@@ -98,7 +98,7 @@ export function defineRequestTests({ root, title, kb: checkKB, prepare }) {
     });
 
     test(`${sizeName}: opening a place and its food web reads no outside host except the map tiles${SPECIES_PICTURES_FROM_WIKIMEDIA ? ' and the Wikimedia species pictures (until #238)' : ''}`, async () => {
-      const r = await record(size, '#e=yellowstone');
+      const r = await record(size, '#e=serengeti');
       assert.deepEqual(bad(r.outside, SPECIES_PICTURES_FROM_WIKIMEDIA), [], 'outside hosts on a place: ' + r.outside);
       // the request and size budget for opening a place by link and its food web (#562): our own files only, counted from a fresh load, sizes of the files served
       assert.ok(r.own.length <= BUDGET[sizeName].placeRequests, `opening a place made ${r.own.length} requests (budget ${BUDGET[sizeName].placeRequests}; by kind: ${byKind(r.own)}): ${r.own.join(' ')}`);
