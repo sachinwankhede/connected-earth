@@ -40,7 +40,7 @@ def check(pilot, folder):
     assert len(flat) == len(light) and all(len(f) == meta['rows'] for f in rows[:-1])
     assert flat == [e['id'] for e in light], 'a rows file is the place ids in page order (#561)'
     # a name the user would type
-    assert 'yellowstone' in words and light[words['yellowstone'][0]]['id'] == 'yellowstone'
+    assert 'serengeti' in words and light[words['serengeti'][0]]['id'] == 'serengeti'
     assert B.search_words("Cooper's Hawk, São Tomé") >= {'coopers', 'hawk', 'sao', 'tome'}
     # other words for the same name (#602): plurals, irregular plurals both ways, spelling pairs; never the word itself
     assert B.search_aliases('Elk') == {'elks'} and B.search_aliases('Gray wolf') == {'grey', 'wolves'} and B.search_aliases('Grey wolves') == {'gray', 'wolf'}
