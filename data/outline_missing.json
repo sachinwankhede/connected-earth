@@ -203,18 +203,6 @@
 "expiresAt": "2026-12-14T18:31:01.194105+00:00",
 "status": "wrong"
 },
-"whcamargue": {
-"attempts": 3,
-"checkedAt": "2026-12-14T16:31:01.194105+00:00",
-"expiresAt": "2026-12-15T00:31:01.194105+00:00",
-"inputs": {
-"lat": 43.5,
-"lon": 4.6,
-"name": "Camargue",
-"title": "Camargue"
-},
-"status": "none"
-},
 "whcapefloral": {
 "attempts": 1,
 "checkedAt": "2026-12-14T16:31:01.194105+00:00",
@@ -260,18 +248,6 @@
 "lon": 8.0,
 "name": "Swiss Alps Jungfrau-Aletsch",
 "title": "Swiss Alps Jungfrau-Aletsch"
-},
-"status": "none"
-},
-"whkamchatka": {
-"attempts": 3,
-"checkedAt": "2026-12-14T16:31:01.194105+00:00",
-"expiresAt": "2026-12-15T00:31:01.194105+00:00",
-"inputs": {
-"lat": 56.0,
-"lon": 160.0,
-"name": "Volcanoes of Kamchatka",
-"title": "Volcanoes of Kamchatka"
 },
 "status": "none"
 },
@@ -528,16 +504,10 @@
 "status": "none"
 },
 "xisrael": {
-"attempts": 3,
-"checkedAt": "2026-12-14T16:31:01.194105+00:00",
-"expiresAt": "2026-12-15T00:31:01.194105+00:00",
-"inputs": {
-"lat": 33.1,
-"lon": 35.6,
-"name": "Hula Valley (Hula Nature Reserve and Agamon Hula)",
-"title": "Hula Valley"
-},
-"status": "none"
+"attempts": 1,
+"checkedAt": "2026-12-15T02:38:48.128616+00:00",
+"expiresAt": "2026-12-15T04:38:48.128616+00:00",
+"status": "wrong"
 },
 "xkosovo": {
 "attempts": 1,

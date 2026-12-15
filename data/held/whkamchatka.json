@@ -1,0 +1,31 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "sheep",
+"sp": "ovis-nivicola",
+"xh": 0.2
+}
+],
+"raw": [
+[
+"fireweed",
+"sheep"
+],
+[
+"sheep",
+"bear",
+"s"
+],
+[
+"sheep",
+"raven",
+"s"
+],
+[
+"sheep",
+"decomp",
+"d"
+]
+]
+}
