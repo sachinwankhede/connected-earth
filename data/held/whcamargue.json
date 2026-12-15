@@ -1,0 +1,99 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "algae",
+"sp": "dunaliella",
+"xh": 0.1
+},
+{
+"badge": "Foundation species",
+"desc": "Dominant plant of the freshwater reedbeds that ring the lagoons. It gives nesting cover for marsh harriers and food for coypu and coots.",
+"id": "reed",
+"sp": "phragmites",
+"xh": 0.3
+},
+{
+"id": "artemia",
+"sp": "artemia",
+"xh": 0.05
+},
+{
+"id": "midge",
+"sp": "chironomidae",
+"xh": 0.19
+},
+{
+"id": "horse",
+"sp": "equus-ferus-caballus",
+"xh": 0.33
+}
+],
+"raw": [
+[
+"sun",
+"reed",
+"r"
+],
+[
+"sun",
+"algae",
+"r"
+],
+[
+"rhone",
+"reed",
+"r"
+],
+[
+"rhone",
+"algae",
+"r"
+],
+[
+"brine",
+"artemia",
+"r"
+],
+[
+"reed",
+"coypu"
+],
+[
+"reed",
+"coot"
+],
+[
+"midge",
+"ibis"
+],
+[
+"midge",
+"eel"
+],
+[
+"horse",
+"fox",
+"s"
+],
+[
+"algae",
+"decomp",
+"d"
+],
+[
+"reed",
+"decomp",
+"d"
+],
+[
+"horse",
+"decomp",
+"d"
+],
+[
+"midge",
+"gull"
+]
+]
+}
