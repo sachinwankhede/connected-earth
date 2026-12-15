@@ -13,7 +13,7 @@ const PROFILES = {
   phone: { viewport: { width: 390, height: 800 }, cpu: 4, net: { offline: false, latency: 150, downloadThroughput: (1.6e6) / 8, uploadThroughput: (750e3) / 8 } },
   desktop: { viewport: { width: 1280, height: 800 }, cpu: 1, net: null },
 };
-const NAV_PLACE = 'yellowstone', NAV_TIMEOUT = 90000;
+const NAV_PLACE = 'serengeti', NAV_TIMEOUT = 90000;
 const RETURNING = arg('returning', '1') !== '0';
 const NAV = arg('nav', '1') !== '0';   // --nav 0 skips the route-readiness measurements (used by the A/B comparison, which does not need them)
 const median = (a) => { a = a.filter((x) => x != null).sort((x, y) => x - y); return a.length ? a[Math.floor(a.length / 2)] : null; };
@@ -198,7 +198,7 @@ async function navigationScenario(browser, name, kind) {
 }
 
 // #677, measurement only: how long the first layout of a food web blocks the page, per web size. d3 is wrapped as it is assigned so every simulation's tick() is timed; the first web also pays for loading d3, the later ones only the layout. Log lines only (no table row), one set per run.
-const WEB_LAYOUT_PLACES = ['camontaadeoro', 'vasmithmountainlak', 'nhpisgah', 'yellowstone'];   // 17, 21, 24 and 34 nodes in the place files
+const WEB_LAYOUT_PLACES = ['camontaadeoro', 'vasmithmountainlak', 'nhpisgah', 'serengeti'];   // 17, 21, 24 and 34 nodes in the place files
 const WEB_LAYOUT_INIT = () => {
   window.__tk = { n: 0, ms: 0 };
   let real;
