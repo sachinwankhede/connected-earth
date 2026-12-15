@@ -43,6 +43,14 @@ def decide(rows, get):
         out[r['sid']] = [q, rk, tx, r.get('sk') or '', why]
     return out
 
+def taxon_changes(old, new):
+    """{sid: [old taxon name, new taxon name]} for rows whose Wikipedia page now names another taxon than in the last run (#1693: a page that Wikipedia/Wikidata re-filed under another scientific name). Rows missing from either run are not listed."""
+    out = {}
+    for sid, v in (new or {}).items():
+        o = (old or {}).get(sid)
+        if o and v[2] and o[2] and o[2] != v[2]: out[sid] = [o[2], v[2]]
+    return out
+
 def to_json(res, labels, today): return {'asOf': today, 'ranks': labels, 'rows': res}
 
 def main(argv):
@@ -53,7 +61,12 @@ def main(argv):
     labels = RT.labels_of([v[1] for v in res.values()], wm.get)
     print('%d rows, %d with an item, %d taxa, %d without a page or item' % (len(res), sum(1 for v in res.values() if v[0]), sum(1 for v in res.values() if v[1]), sum(1 for v in res.values() if not v[0])))
     if '--json' in argv:
-        out = argv[argv.index('--json') + 1]; os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
+        out = argv[argv.index('--json') + 1]
+        try: old = json.load(open(out, encoding='utf-8')).get('rows')
+        except (OSError, ValueError): old = None
+        ch = taxon_changes(old, res)
+        print('%d rows whose page now names another taxon than last run%s' % (len(ch), ''.join('\n  %s: %s -> %s' % (k, v[0], v[1]) for k, v in sorted(ch.items())[:30])))
+        os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
         with open(out, 'w', encoding='utf-8') as h: json.dump(to_json(res, labels, datetime.date.today().isoformat()), h, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
 
 if __name__ == '__main__': main(sys.argv[1:])

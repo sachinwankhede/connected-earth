@@ -12,4 +12,8 @@ rows = [{'sid': 'a', 'wiki': 'Zooplankton', 'sk': 'group'}, {'sid': 'b', 'wiki':
 r = ID.decide(rows, get)
 assert r['a'][:3] == ['Q1', '', ''] and r['b'][:3] == ['Q2', 'Q34740', 'Ficus'], r
 assert r['c'][0] == '' and 'missing' in r['c'][4] and r['d'][4] == 'row has no page', r
+old = {'w': ['Q1', 'Q2', 'Canis lupaster', 'taxon', ''], 'x': ['Q3', 'Q2', 'Ficus', 'taxon', ''], 'y': ['Q4', '', '', 'group', '']}
+new = {'w': ['Q9', 'Q2', 'Canis anthus', 'taxon', ''], 'x': ['Q3', 'Q2', 'Ficus', 'taxon', ''], 'y': ['Q4', '', '', 'group', ''], 'z': ['Q5', 'Q2', 'Bos', 'taxon', '']}
+assert ID.taxon_changes(old, new) == {'w': ['Canis lupaster', 'Canis anthus']}, ID.taxon_changes(old, new)
+assert ID.taxon_changes(None, new) == {}
 print('identity ok')
