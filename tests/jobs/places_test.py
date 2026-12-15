@@ -117,12 +117,12 @@ class CheckPlace(Base):
 
 class Add(Base):
     def test_a_whole_place_is_written_after_its_files(self):
-        done = []; r = self.pl.ensure({'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park', 'prefix': ''}, gather_ok(committed=done), self.ledger)
+        done = []; r = self.pl.ensure({'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park', 'prefix': '', 'pinsrc': 'Wikipedia: New Park'}, gather_ok(committed=done), self.ledger)
         self.assertEqual((r['status'], r['id']), ('added', 'newpark')); self.assertEqual(done, ['newpark']); self.assertTrue(self.exists('data/places/newpark.json'))
-        self.assertEqual(self.pl.ensure({'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park'}, gather_ok(), self.ledger)['status'], 'exists')   # idempotent
+        self.assertEqual(self.pl.ensure({'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park', 'pinsrc': 'Wikipedia: New Park'}, gather_ok(), self.ledger)['status'], 'exists')   # idempotent
 
     def test_a_dry_run_writes_nothing(self):
-        r = self.pl.ensure({'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park'}, gather_ok(), self.ledger, dry=True)
+        r = self.pl.ensure({'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park', 'pinsrc': 'Wikipedia: New Park'}, gather_ok(), self.ledger, dry=True)
         self.assertEqual(r['status'], 'added'); self.assertFalse(self.exists('data/places/newpark.json')); self.assertFalse(self.exists('data/ledger/place.json'))
 
     def test_every_required_step_refuses_when_it_is_missing(self):
@@ -131,22 +131,22 @@ class Add(Base):
             def g(cand, pid, step=step):
                 steps = {s: {'result': 'found', 'detail': 'ok'} for s in contracts.PLACE_REQUIRED}; steps[step] = {'result': 'missing', 'detail': 'none'}
                 return steps, place(pid), (lambda: self.fail('commit must not run'))
-            r = pl.ensure({'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park'}, g, led)
+            r = pl.ensure({'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park', 'pinsrc': 'Wikipedia: New Park'}, g, led)
             self.assertEqual((r['status'], r['reason']), ('refused', step)); self.assertFalse(os.path.exists(os.path.join(d, 'data/places/newpark.json')))
             self.assertEqual(led.get('New Park')['reason'], step)
 
     def test_a_picture_is_not_required_to_add_a_place_to_pilot(self): self.assertNotIn('picture', contracts.PLACE_REQUIRED)   # owner 10 Dec: a missing picture is missing data, allowed in pilot and required for main (build/promote_check.py)
 
     def test_a_duplicate_is_refused_and_named(self):
-        r = self.pl.ensure({'name': 'Park One Trail', 'lat': 41.01, 'lon': -90.0, 'wiki': 'Trail'}, gather_ok(), self.ledger)
+        r = self.pl.ensure({'name': 'Park One Trail', 'lat': 41.01, 'lon': -90.0, 'wiki': 'Trail', 'pinsrc': 'x'}, gather_ok(), self.ledger)
         self.assertEqual((r['status'], r['reason']), ('refused', 'duplicate')); self.assertIn('p1', r['steps']['identity']['detail'])
 
     def test_a_place_that_breaks_a_rule_is_refused_whole(self):
-        r = self.pl.ensure({'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park'}, gather_ok(place(nodes=nodes(3))), self.ledger)
+        r = self.pl.ensure({'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park', 'pinsrc': 'Wikipedia: New Park'}, gather_ok(place(nodes=nodes(3))), self.ledger)
         self.assertEqual((r['status'], r['reason']), ('refused', 'place')); self.assertFalse(self.exists('data/places/newpark.json'))
 
     def test_a_refusal_that_is_added_later_leaves_the_ledger(self):
-        c = {'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park'}
+        c = {'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park', 'pinsrc': 'Wikipedia: New Park'}
         def g(cand, pid):
             steps = {s: {'result': 'found', 'detail': 'ok'} for s in contracts.PLACE_REQUIRED}; steps['outline'] = {'result': 'missing', 'detail': 'none'}; return steps, place(pid), (lambda: None)
         self.pl.ensure(c, g, self.ledger); self.assertIsNotNone(cl.Ledger('place', self.d).get('New Park'))
@@ -182,6 +182,13 @@ class Update(Base):
     def test_a_dry_update_writes_nothing(self):
         self.pl.update('p1', {'blurb': 'x'}, dry=True); self.assertNotIn('blurb', json.load(open(self.pl.path('p1'))))
 
+
+    def test_a_new_place_needs_its_pin_source_and_it_is_stored_with_the_place(self):   # owner 15 Dec, #1662
+        c = {'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park'}
+        r = self.pl.ensure(c, gather_ok(), self.ledger); self.assertEqual((r['status'], r['reason']), ('refused', 'pin'))
+        self.assertFalse(os.path.exists(self.pl.path('newpark')))
+        r = self.pl.ensure(dict(c, pinsrc=' Wikipedia: New Park '), gather_ok(), self.ledger); self.assertEqual(r['status'], 'added')
+        rec = json.load(open(os.path.join(self.d, 'data', 'place_inputs', 'newpark.json')))['pin']; self.assertEqual((rec['src'], rec['lat'], rec['lon']), ('Wikipedia: New Park', 40.0, -100.0))
 
     def test_a_moved_point_needs_its_source_and_the_source_is_kept_beside_the_place(self):   # owner 14 Dec, #1662
         at = self.pl.places['p1']['lat'] + 0.001
@@ -248,7 +255,7 @@ class RealData(unittest.TestCase):
 
 class Admission(Base):
     """DATA-RULES P7: a place is added only when it meets the floors and has a record behind every link; an update never adds a problem."""
-    CAND = {'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park'}
+    CAND = {'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park', 'pinsrc': 'Wikipedia: New Park'}
 
     def refused(self, pl):
         r = self.pl.ensure(self.CAND, gather_ok(pl), self.ledger)

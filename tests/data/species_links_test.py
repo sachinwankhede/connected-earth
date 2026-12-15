@@ -37,7 +37,8 @@ def check(pilot):
     orel, oties, owhere = old_scan(ecos)
     assert rel == orel, 'related places differ from the old scan: ' + next(i for i in orel if rel[i] != orel[i])
     assert ties == oties, 'ties differ from the old scan'
-    assert where == {B.species.slug(l): v for l, v in owhere.items()}, 'species to places differs from the old scan'   # the new scan is by species id; the old one by Latin name
+    sid_of = {r.get('latin'): r['sid'] for r in B.species.table(ROOT).values() if r.get('sid') and r.get('latin')}   # a row's id need not be the slug of its Latin name (a scientific name can change, #1690)
+    assert where == {sid_of.get(l) or B.species.slug(l): v for l, v in owhere.items()}, 'species to places differs from the old scan'   # the new scan is by species id; the old one by Latin name
     assert all(len(v) <= B.RELATED_N for v in rel.values())
     # the files: every species is in the file of its bucket, and the buckets hold exactly the lists
     files = B.split_species_places(where)
