@@ -178,6 +178,9 @@ class Places:
             steps = {'identity': {'result': 'missing', 'detail': 'conflict with %s (%s)' % (', '.join(ident['ids']), ident['by'])}}
             self._refuse(ledger, key, steps, 'duplicate', day, dry)
             return _res('add', 'refused', None, dry, steps, 'duplicate')
+        if not str(cand.get('pinsrc') or '').strip():   # owner 15 Dec (#1662): no place without where its map point came from
+            steps = {'pin': {'result': 'missing', 'detail': 'the map point has no source (pinsrc)'}}
+            return _res('add', 'refused', None, dry, steps, 'pin', ['a new place needs the source of its map point (pinsrc)'])
         pid = self.new_id(cand)
         if not pid or not ID_RE.match(pid):
             steps = {'identity': {'result': 'missing', 'detail': 'no usable id for %r' % cand.get('name')}}
@@ -209,6 +212,7 @@ class Places:
         steps['admission'] = {'result': 'found', 'detail': 'floors and link evidence met'}
         if not dry:
             commit(); self._promote_used(place); self._write(pid, place)
+            import place_inputs; pi = place_inputs.PlaceInputs(self.root); pi.set_pin(pid, str(cand['pinsrc']).strip(), place.get('lat'), place.get('lon')); pi.commit()   # with the place, never later
             if ledger is not None: ledger.clear(key); ledger.commit()
         return _res('add', 'added', pid, dry, steps)
 

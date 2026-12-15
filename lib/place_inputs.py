@@ -13,6 +13,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 FILE = ('data', 'place_inputs.json')   # the old single file; only `split` reads it
 DIR = ('data', 'place_inputs'); SKIP = ('links.json', 'order.json', 'species.json', 'bounds.json')
 STORY_RECORD_LIMIT = 342   # P6: places with a story and no record of the research text it came from. 342 today (1 Dec; the older stories predate the record and the research branch cannot be hashed here); a pull request may lower it (by stamping a place), never raise it. A new place made by jobs/addplace.py always has its record, so a new place without one fails the gate.
+PIN_SOURCE_LIMIT = 1538   # places with no record of where their map point came from (owner 15 Dec, #1662): a ratchet, lowered as pins get sources; a new place always has one
 NO_EVIDENCE_LIMIT = 1777   # owner 13 Dec ("tighten the validator"): species a place had when its baseline was stamped and that have no area evidence (no GBIF record near the place). 1,817 today across main and pilot (1,393 on main); a ratchet like STORY_RECORD_LIMIT: removals and evidence runs lower it (lower this number in the same pull request), a count above it fails, so no new unrecorded species can enter as "baseline".
 BARE_EVIDENCE_LIMIT = 36   # area entries that are the bare word `search` (no record behind them): 36 today, they only fall; a bare `gbif` is refused outright (it names no record), only `gbif:<key>:<shape>:<occurrence id>` or an en.wikipedia.org address counts
 
@@ -149,6 +150,12 @@ class PlaceInputs:
         if bare > BARE_EVIDENCE_LIMIT: errs.append('%d area entries are the bare word `search`, over the limit of %d: a species needs a GBIF record or an en.wikipedia.org address that names it (run data-regenerateplaces for the place)' % (bare, BARE_EVIDENCE_LIMIT))
         noev = sum(len([x for x in species_of(e, tab) if x in r['species'] and x not in (r.get('area') or {})]) for pid, e in places(self.root) for r in [self.recs.get(pid) or {}] if isinstance(r.get('species'), list))
         if noev > NO_EVIDENCE_LIMIT: errs.append('%d species have no evidence that they occur in their place, over the limit of %d: a baseline species with no record may only be removed, never added (#1453)' % (noev, NO_EVIDENCE_LIMIT))
+        nopin = []
+        for pid, e in places(self.root):
+            pin = (self.recs.get(pid) or {}).get('pin')
+            if not pin: nopin.append(pid)
+            elif not (pin.get('src') and (pin.get('lat'), pin.get('lon')) == (e.get('lat'), e.get('lon'))): errs.append('%s: the map point is not the one its source was recorded for: a moved point needs its source (pinsrc, #1662)' % pid)
+        if len(nopin) > PIN_SOURCE_LIMIT: errs.append('%d places have no record of where their map point came from, over the limit of %d (#1662): add places through jobs/addplace.py with pinsrc, move a point with pinsrc' % (len(nopin), PIN_SOURCE_LIMIT))
         nostory = []
         for pid, e in places(self.root):
             if e.get('story') and not (self.recs.get(pid) or {}).get('story'): nostory.append(pid)

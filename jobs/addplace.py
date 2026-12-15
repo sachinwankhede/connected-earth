@@ -197,7 +197,6 @@ def gather_for(root, key='', dry=False):
                     rec = orc.OutlineRecords(root); rec.record(pid, held['osrc'], page=orc.padus_page(held['outline'][0]) if held['osrc'] == 'padus' else held['opage'], inputs=orc.outline_inputs(place)); rec.commit()
                 if held['story_by']:
                     import place_inputs; pi = place_inputs.PlaceInputs(root); pi.set_story(pid, *held['story_by']); pi.commit()   # which models wrote and passed the story; the research text is not kept (#1301)
-                import place_inputs; pi = place_inputs.PlaceInputs(root); pi.set_pin(pid, cand['pinsrc'], cand['lat'], cand['lon']); pi.commit()
                 journeydata.add_segment(root, [pid], 'addplace')
             return steps, place, commit
         finally:
