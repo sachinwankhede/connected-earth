@@ -45,6 +45,12 @@ class OutlineForTests(unittest.TestCase):
         try: self.assertEqual(bm.outline_for({'id': 'xp', 'name': 'X', 'lat': 1, 'lon': 1}), (None, None, None))
         finally: bm.pins = old
 
+    def test_pinned_names_are_searched_with_the_place(self):   # #1617
+        old = bm.pins; bm.pins = lambda: {'xp': 'name:Loc A|Loc B'}; bm.wikidata = lambda e: (None, None); seen = []
+        bm.from_osm = lambda e, q: (seen.extend(bm.OTHER), (None, None))[1]
+        try: bm.outline_for({'id': 'xp', 'name': 'X', 'lat': 1, 'lon': 1}); self.assertEqual(seen[:2], ['Loc A', 'Loc B'])
+        finally: bm.pins = old; del bm.OTHER[:]
+
     def test_a_pinned_ecoregion_needs_the_point_inside(self):   # #1617
         p = bm.pins
         square = [(0.0, 0.0), (0.0, 1.0), (1.0, 1.0), (1.0, 0.0), (0.0, 0.0)]
