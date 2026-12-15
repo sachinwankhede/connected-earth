@@ -337,6 +337,9 @@ class Places:
         if worse: return _res('update', 'refused', pid, dry, reason='admission', errors=worse)
         if self.places[pid].get('stage') == 'pilot' and new.get('stage') != 'pilot' and not os.path.exists(os.path.join(self.root, 'data', 'outlines', pid + '.json')):   # a species is verified against the outline, so a place enters main only with one (#1617)
             return _res('update', 'refused', pid, dry, reason='outline', errors=['a place needs an outline to enter main'])
+        if new.get('stage') == 'pilot' and self.places[pid].get('stage') != 'pilot':   # the main build draws every main journey, so its stops stay on main (#1617)
+            js = self.journeys_ending_in(pid, main_only=True)
+            if js: return _res('update', 'refused', pid, dry, reason='journey', errors=['main journeys stop in this place: %s (change them first)' % ', '.join(js)])
         if not dry:
             self._promote_used(new); self._write(pid, new); self._record_area(self.places[pid], area, old_sp)
             if pinsrc:
@@ -344,12 +347,13 @@ class Places:
         return _res('update', 'updated', pid, dry)
 
     # --- delete
-    def journeys_ending_in(self, pid):
+    def journeys_ending_in(self, pid, main_only=False):
         d = os.path.join(self.root, 'data', 'journeys'); out = []
         for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
             if not f.endswith('.json') or f in ('config.json', 'links.json', 'pilot-order.json'): continue
             try: j = json.load(open(os.path.join(d, f), encoding='utf-8'))
             except (OSError, ValueError): continue
+            if main_only and isinstance(j, dict) and j.get('stage') == 'pilot': continue
             if isinstance(j, dict) and any(e.get('eco') == pid for e in journeys.network(j)[0]): out.append(j.get('id') or f[:-5])
         return out
 

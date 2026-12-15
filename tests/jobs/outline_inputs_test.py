@@ -11,7 +11,7 @@ def tree(with_inputs):
     place = {'id': 'a', 'name': 'Alpha Park', 'lat': 40.00001, 'lng': -100.0}
     json.dump(place, open(os.path.join(root, 'data', 'places', 'a.json'), 'w'))
     json.dump({'n': 'Alpha Park', 'r': [[-101, 39, -99, 39, -99, 41, -101, 39]]}, open(os.path.join(root, 'data', 'outlines', 'a.json'), 'w'))
-    rec = orc.OutlineRecords(root); rec.record('a', 'padus', inputs=orc.outline_inputs(place) if with_inputs else None); rec.commit(); return root, place
+    rec = orc.OutlineRecords(root); rec.record('a', 'padus', page=orc.padus_page('x'), inputs=orc.outline_inputs(place) if with_inputs else None); rec.commit(); return root, place
 
 class T(unittest.TestCase):
     def test_a_record_with_inputs_is_whole_and_fresh(self):

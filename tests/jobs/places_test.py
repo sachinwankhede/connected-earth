@@ -196,6 +196,12 @@ class Delete(Base):
         RT.w(self.d, 'data/journeys/j2.json', {'id': 'j2', 'ends': [{'eco': 'p1', 'node': 'n0'}]})
         r = self.pl.delete('p1', 'test'); self.assertEqual((r['status'], r['reason']), ('kept', 'journey')); self.assertTrue(self.exists('data/places/p1.json'))
 
+    def test_a_place_where_a_main_journey_stops_cannot_move_to_pilot(self):   # #1617
+        RT.w(self.d, 'data/journeys/j2.json', {'id': 'j2', 'ends': [{'eco': 'p1', 'node': 'n0'}]})
+        r = self.pl.update('p1', {'stage': 'pilot'}); self.assertEqual((r['status'], r['reason']), ('refused', 'journey'))
+        RT.w(self.d, 'data/journeys/j2.json', {'id': 'j2', 'stage': 'pilot', 'ends': [{'eco': 'p1', 'node': 'n0'}]})
+        self.assertEqual(self.pl.update('p1', {'stage': 'pilot'})['status'], 'updated')
+
     def test_a_delete_needs_a_reason_and_a_dry_run_removes_nothing(self):
         self.assertEqual(self.pl.delete('p1', '')['reason'], 'reason')
         self.assertEqual(self.pl.delete('p1', 'dup', dry=True)['status'], 'removed'); self.assertTrue(self.exists('data/places/p1.json'))
