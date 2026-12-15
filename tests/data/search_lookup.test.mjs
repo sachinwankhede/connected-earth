@@ -25,12 +25,12 @@ function lookup(fetchOverride) {
 test('typed words find places through the word index', { skip: !built && 'build has not run' }, async () => {
   const c = lookup();
   const ids = async (q) => { const h = await c.srchRun(q); return h && [...h]; };
-  assert.deepEqual(await ids('yellowstone'), ['yellowstone'], 'a place name');
+  assert.deepEqual(await ids('serengeti'), ['serengeti'], 'a place name');
   assert.ok((await ids('osprey')).length > 5, 'an animal name found through the species words');
-  assert.ok((await ids('ursus arctos')).includes('yellowstone'), 'two words must both match');
+  assert.ok((await ids('ursus arctos')).includes('npdenali'), 'two words must both match');
   assert.deepEqual(await ids('zzzzq'), [], 'no match is an empty list, not an error');
   assert.equal(await ids('a'), null, 'one letter: no lookup, the page filters on card text');
-  assert.ok((await ids('yellowst')).includes('yellowstone'), 'a word prefix matches');
+  assert.ok((await ids('serenge')).includes('serengeti'), 'a word prefix matches');
   assert.equal(c.SRCH.failedAt, 0, 'the lookup never failed');
 });
 
@@ -38,10 +38,10 @@ test('plurals and spelling pairs find places through the index (#602)', { skip: 
   const c = lookup();
   const ids = async (q) => [...(await c.srchRun(q))].sort();
   const wolf = await ids('wolf'), wolves = await ids('wolves');
-  assert.ok(wolves.includes('yellowstone'), 'an irregular plural finds a place with the gray wolf');
+  assert.ok(wolves.includes('npdenali'), 'an irregular plural finds a place with the gray wolf');
   assert.ok(wolves.every((i) => wolf.includes(i)), 'and only places the singular finds too');
   const grey = await ids('grey wolf'), gray = await ids('gray wolf');
-  assert.ok(grey.includes('yellowstone') && grey.every((i) => gray.includes(i)), 'a spelling pair finds the places the usual spelling finds (a prefix like gray also matches grayling, so not the other way round)');
+  assert.ok(grey.includes('npdenali') && grey.every((i) => gray.includes(i)), 'a spelling pair finds the places the usual spelling finds (a prefix like gray also matches grayling, so not the other way round)');
   const ospreys = await ids('ospreys');
   assert.ok(ospreys.length > 5, 'a regular plural finds places');
   const osprey = await ids('osprey');
@@ -53,11 +53,11 @@ test('a failed lookup is tried again after 30 s, not given up for the session', 
   let down = true, calls = 0;
   const disk = (u) => fs.existsSync(R + u) ? Promise.resolve({ ok: true, json: () => Promise.resolve(JSON.parse(fs.readFileSync(R + u, 'utf8'))) }) : Promise.resolve({ ok: false });
   const c = lookup((u) => { calls++; return down ? Promise.reject(new Error('offline')) : disk(u); });
-  assert.equal(await c.srchRun('yellowstone'), null, 'offline: no hits, the page uses card text');
+  assert.equal(await c.srchRun('serengeti'), null, 'offline: no hits, the page uses card text');
   assert.ok(c.SRCH.failedAt > 0);
   const n = calls;
-  assert.equal(await c.srchRun('yellowstone'), null);
+  assert.equal(await c.srchRun('serengeti'), null);
   assert.equal(calls, n, 'within 30 s nothing is fetched again');
   down = false; c.SRCH.failedAt = Date.now() - 31000;
-  assert.deepEqual([...(await c.srchRun('yellowstone'))], ['yellowstone'], 'after the cooldown the index works again');
+  assert.deepEqual([...(await c.srchRun('serengeti'))], ['serengeti'], 'after the cooldown the index works again');
 });
