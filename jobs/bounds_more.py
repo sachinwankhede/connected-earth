@@ -170,9 +170,11 @@ def outline_for(e):
             print('no outline why', e['id'], 'pinned as none', flush=True); return None, None, None
         if ref and ref.startswith('eco:'):
             rings = from_eco(e, ref[4:]); src = 'resolve'; page = ECO_PAGE
-        elif ref:
+        elif ref and not ref.startswith('name:'):
             rings, page = from_pin(ref); src = 'osm'
         qid, shape = (None, None) if rings else wikidata(e); WHY.append('wikidata: %s' % ('no Wikipedia source on the place' if qid is None and shape is None and not any('en.wikipedia.org/wiki/' in x.get('url', '') for x in e.get('sources', [])) else 'item %s, map boundary %s' % (qid, 'yes' if shape else 'no')))
+        if ref and ref.startswith('name:'):   # names a person gave for the place in OpenStreetMap: searched near the point and checked like any other result (#1617)
+            OTHER[:0] = ref[5:].split('|')
         if shape:
             rings = from_commons(shape); src = 'wikidata'; page = 'https://www.wikidata.org/wiki/' + qid
         if not rings:
