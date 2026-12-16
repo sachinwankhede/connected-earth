@@ -16165,20 +16165,6 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
-"cirsium-tioganum": {
-"at": "2026-12-07",
-"class": "Magnoliopsida",
-"conf": 99,
-"family": "Asteraceae",
-"gname": "Cirsium tioganum (Congdon) Petr.",
-"key": 6063915,
-"kingdom": "Plantae",
-"match": "exact",
-"order": "Asterales",
-"phylum": "Tracheophyta",
-"rank": "SPECIES",
-"src": "gbif"
-},
 "cirsium-undulatum": {
 "at": "2026-11-04",
 "class": "Magnoliopsida",
