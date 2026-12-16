@@ -1,0 +1,39 @@
+# Row ids: a permanent uid that never follows the name (design, 16 Dec 2026, #1706)
+
+Status: proposal, waiting on the owner's go-ahead. Nothing here is built.
+
+## Why
+A species row's id is today the slug of its scientific name (`canis-lupaster`). `build/validate_data.py` (#1013) and `lib/rows.py` (R12) enforce it, so a name change on Wikipedia (the wolf, now Canis anthus) cannot be applied by an edit: the id would have to change, and every record filed under the id (place nodes, journeys, diets, taxonomy, conservation, picture, audit, links) would have to move. Rule R12 already says "ids are frozen once written", so the data rules disagree with the check that enforces them.
+
+## The decision
+An id is a **uid**: an opaque string that is unique, written once and never changes, never reused, and never read for its meaning. The name, scientific name and page are fields that can change.
+
+## What changes and what does not
+1. **Existing 5,068 rows keep their ids. No migration.** They already are unique and written once, so they become uids by being declared frozen. No file is renamed, no link breaks, no cache is invalidated. (A full rewrite to new ids would touch about 1,540 place files, thousands of diet files and every shared link, and would buy nothing.)
+2. **New rows get a minted uid** (`lib/species_rows.py sid_for`), no longer the slug of the name. Format: lowercase letters and digits, fixed length, file-name and URL safe, the same shape for every kind. The first two characters are a good shard key for `data/diets/` (today the shards are uneven because names are).
+3. **The check that an id equals the slug of the name goes** (`build/validate_data.py` line 293 and `lib/rows.py` line 131). It is replaced by: every row has an id, ids are unique, an id never changes once written (checked against the previous main), and an id of a deleted row is never reused.
+4. **Code and tests that assume id = slug(name) are fixed in the same change.** Found so far: `lib/species_rows.py sid_for`, the two checks above, and the tests `species_links`, `search_suggest`, `species_add`, `web_nodes_carry_ids`, `species_rows_carry_ids` and `diets`. Anything that looks a row up by its Latin name goes through the table (latin to id), not through a slug.
+5. **The wolf** is then updated by a plain edit: id `canis-lupaster` stays, `latin` becomes Canis anthus.
+
+## How each current data rule is handled
+| Rule | What happens |
+|---|---|
+| R1 one page per row, R5 and R5a names | Unchanged. They are about the page and the name, which stay unique fields. The writer still refuses a page or name another row holds. |
+| R11 synonyms merge | The winner keeps its id; the loser's id is retired and never reused (it stays in the audit record so old links can be explained). |
+| R12 ids frozen | Reworded: the id is a minted uid, frozen. The "derives from the Latin name, with -2 on a clash" part is dropped for new rows (resource rows already use their own rule). |
+| R10 and D1 to D4 (delete, move to pilot) | Unchanged. Deletion still goes through `lib/strictrows.py`; a deleted id is recorded and never handed out again, so a species added back later gets a new uid. |
+| Add door identity (ADD-SPECIES) | Unchanged: the same page, then the same GBIF key, returns the existing id. Only the minting of a new id differs. |
+| One writer per kind (#1214) | Only the row writer mints ids. |
+| Node ids inside a place (`deer`, `monarch`) | Not touched: they are per place and already independent of the row id. |
+| App links (`sp=<id>`), `api/species/<id>.json`, picture files | Still read the stored id as an opaque string; old links keep working because old ids do not change. |
+| Journeys, place nodes (`sp`), diets, taxonomy, conservation, audit | They already store the id; nothing moves. |
+
+## Open points for the owner
+- Format of the minted uid: 8 random base-32 characters is enough for the expected size; a longer one costs nothing but reads worse in a diff. The row's name stays in the row, so a diff stays readable.
+- Whether to also keep the readable slug as a `slug` field for web addresses and file names, or leave the uid as the address. Recommendation: no extra field, the uid is the address; the name shows in the app.
+- Wikidata item ids are stable for taxa but not for resource rows, and they change when items merge, so they are not used as the uid.
+
+## Build order (one pull request each, no stopgaps)
+1. Replace the two checks, `sid_for`, and the tests that assume the slug; add the "id never changes" and "no reuse" checks. Dry run on the real data: the validator passes with all 5,068 existing ids.
+2. Mint uids in the row writer; add-species and the other adders get their ids from it.
+3. Update the wolf and clear its dashboard flag; reword R12 and the docs (`DATA-RULES.md`, `ADD-SPECIES.md`, `ARCHITECTURE-DATA.md`).
