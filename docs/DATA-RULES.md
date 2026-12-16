@@ -26,7 +26,7 @@ Part of #1061, #1023 and #1211. Written after the bad-data cleanup of 22 to 26 N
 | R9 | A row is of one kind: resource rows live in `data/nodes/rows/` with `cat` abiotic or decomp; species and group rows in `data/species/rows/`. | #976 | gate | |
 | R10 | A row a place uses is not deleted; a row no place uses moves to pilot (`stage: pilot`, owner 12 Dec, #1443), not deleted: only a row with bad data (wrong rank, duplicate, wrong page, no summary) is deleted. | owner 24 Nov | writer (a delete of a used row is refused; an unused row is removed); gate (`UNUSED_ROW_LIMIT` 0, 30 Nov; a row just added by data-addspecies may wait 14 days for a place); audit (no_node) | **Pilot rows (owner 12 Dec, #1443):** a species row with `stage: pilot` may be used by no place and may have no picture (`data-addspecies` candidate `{"pilot": true}`); the gate skips it for R10, and a main place may not use one (`pilot_row_errors`, `lib/places.py`). |
 | R11 | A synonym is not kept as a second row: two rows on one Wikidata item are merged into one (Dalibarda into Rubus). Wikipedia merges articles after the fact, so this is re-checked. | owner 23 Nov | audit | The re-check has no schedule. |
-| R12 | Row ids are frozen once written; the id derives from the Latin name, with `-2` on a clash. | #276 | gate (build) | |
+| R12 | A row id is a uid: 8 characters minted by the row writer, never derived from a name, frozen once written, unique, and never reused after the row is removed. Ids written before 16 Dec 2026 (the slug of the Latin name) stay valid until the migration of #1706 (docs/ROW-IDS.md) rewrites them. | #276, owner 16 Dec (#1706) | writer (an id never changes; a new id is minted; a removed id is not handed out again); gate (unique ids) | The existing ids are not yet opaque (phase 2 of #1706). |
 
 ## 2. Nodes (a box in one place's food web)
 
@@ -110,7 +110,7 @@ Three layers, each calling only the one below: places and journeys ask the speci
 
 | Operation | What it refuses | Used by |
 |---|---|---|
-| `add(row)` | shape (all fields, id format, id taken); id not the slug of the Latin name (R12); resource without `cat` abiotic or decomp, taxon or group without a Latin name (R9); no summary (R8); a name another row of the kind holds (R5a); a page another row has (R1), a page of a row of another kind (I3), a page that is a place's article (I4) | `lib/species_rows.py` (`ensure`, `data-addspecies`) |
+| `add(row)` | shape (all fields, id format, id taken); an id minted by the writer (R12); resource without `cat` abiotic or decomp, taxon or group without a Latin name (R9); no summary (R8); a name another row of the kind holds (R5a); a page another row has (R1), a page of a row of another kind (I3), a page that is a place's article (I4) | `lib/species_rows.py` (`ensure`, `data-addspecies`) |
 | `update(sid, changes)` | the same rules for what changes, nothing else (an old fault never blocks a fix); an id change (R12); a kind change except group to taxon (R4a); fields that are not editable | `jobs/namefix.py` (rename), `jobs/rowtogenus.py` (page, Latin name), `jobs/resourcepages.py` (page) |
 | `delete(sid, reason, replace_with, remove_nodes)` | no reason (D4); a row a place still uses unless a replacement is given (a merge, via `jobs/mergerows.py`) or `remove_nodes` (via `jobs/strictrows.py`, D1 to D3; a node a journey ends at keeps its row, J2); a replacement of another family (resource and species rows) | the cleanup tools |
 

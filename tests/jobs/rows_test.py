@@ -70,7 +70,7 @@ class Add(Base):
 
     def test_shape_and_kind_rules(self):
         self.refused(self.rows.add(row('canis-latrans', 'New', 'New page', latin='Canis latrans')), 'shape')   # the id is taken
-        self.refused(self.rows.add(row('wrong-id', 'Cat', 'Cat page', latin='Felis catus')), 'R12')   # the id is the slug of the Latin name
+        self.refused(self.rows.add(row('Wrong Id', 'Cat', 'Cat page', latin='Felis catus')), 'shape')   # not an id; an id no longer follows the name (#1706)
         self.refused(self.rows.add(row('rain', 'Rain', 'Rain page', sk='resource', cat='biotic')), 'R9')
         self.refused(self.rows.add(row('thing', 'Thing', 'Thing page', sk='plant')), 'kind')
         bare = row('felis-catus', 'Cat', 'Cat page', latin='Felis catus'); del bare['desc']

@@ -4,12 +4,12 @@
 identify() decides who a candidate is before anything is written, in a fixed order, and a doubt is a `conflict`, never a merge:
   1 the same Wikipedia article as a row of the same kind  -> that row
   2 the same GBIF key (taxon rows; from taxonomy.json)     -> that row
-  3 the same row id (taxon and group rows only: their id is the slug of the Latin name, so the id is the identity; a resource row's id is only a free name and is never an identity) -> that row
+  3 the same Latin name (taxon and group rows only; the id is a uid and says nothing, #1706) -> that row
   If two of these name different rows the answer is `conflict` with both named. A page is one row across kinds and never a place (docs/NODE-IDENTITY.md, I3 and I4): a candidate whose page is already the page of a row of ANOTHER kind, or the name or picture article of a place, is a `conflict` too, never a new row. Otherwise the candidate is new.
 ensure() adds a species whole or not at all: it runs identify(), asks `gather` for the other steps (every one is run and recorded), refuses and records in the ledger when a required step (contracts.SPECIES_REQUIRED) is not found, and otherwise
 writes the files and then the row, so a killed run leaves at worst files no row mentions. The result has the one shape every add call has: {kind, status: added|exists|refused, id, dry, steps, reason}.
 A candidate carries nothing about places. `gather` is how the real sources are plugged in (jobs/addspecies.py); the tests pass fakes."""
-import datetime, json, os, re, sys
+import secrets, datetime, json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(os.path.dirname(HERE), 'build'))
 import contracts, species, rows as rowwriter
 from creation_ledger import Ledger
@@ -19,6 +19,7 @@ KIND = 'species'
 KINDS = ('taxon', 'group', 'resource')
 ROW_FIELDS = ('latin', 'name', 'tl', 'wiki', 'desc', 'ic', 'sid', 'sk', 'cat', 'badge', 'about', 'src', 'at')
 ID_RE = re.compile(r'^[a-z0-9]+(-[a-z0-9]+)*$')
+UID_CHARS = 'bcdfghjkmnpqrstvwxz23456789'; UID_LEN = 8
 
 
 def _norm(t): return re.sub(r'[\s_]+', ' ', str(t or '')).strip().lower()
@@ -32,8 +33,9 @@ class SpeciesRows:
         self._index()
 
     def _index(self):
-        self.by_wiki = {}; self.by_gbif = {}; self.by_page = {}; self._place_pages = None
+        self.by_wiki = {}; self.by_gbif = {}; self.by_page = {}; self.by_latin = {}; self._place_pages = None
         for sid, r in self.tab.items():
+            if r.get('latin') and r.get('sk', 'taxon') in ('taxon', 'group'): self.by_latin.setdefault(_norm(r['latin']), []).append(sid)
             if r.get('wiki'):
                 self.by_wiki.setdefault((r.get('sk'), _norm(r['wiki'])), []).append(sid)
                 self.by_page.setdefault(_norm(r['wiki']), []).append(sid)
@@ -44,17 +46,18 @@ class SpeciesRows:
         """{normalised page: [place ids]}: the name and the picture article of every place (a place is never a row; the writer reads it once)."""
         return self.writer.place_pages()
 
-    def new_sid(self, kind, latin, name):
-        """The id a new row gets. Taxon and group: the slug of the Latin name (it is the identity). Resource: the slug of the name, or the next free `-2`, `-3` when another concept already holds it."""
-        base = self.sid_for(latin, name)
-        if kind != 'resource' or base not in self.tab: return base
-        n = 2
-        while '%s-%d' % (base, n) in self.tab: n += 1
-        return '%s-%d' % (base, n)
+    def retired(self):
+        """Ids of rows that were removed: never handed out again (#1706)."""
+        p = os.path.join(self.root, 'data', 'audit', 'strictrows.json')
+        try: return set((json.load(open(p, encoding='utf-8')) or {}).get('removed') or {})
+        except (OSError, ValueError): return set()
 
-    def sid_for(self, latin, name):
-        """The id a new row would get: the slug of the Latin name (the name when there is none), as the build and the validator expect for a taxon or a group."""
-        return species.slug(latin or name or '') or 'x'
+    def new_sid(self, kind=None, latin=None, name=None):
+        """The id a new row gets: a permanent uid, 8 characters (no vowels, so it never spells a word), unique among the rows and the removed ids, never derived from the name (#1706, docs/ROW-IDS.md). The arguments are kept so callers do not change."""
+        retired = self.retired()
+        while True:
+            sid = ''.join(secrets.choice(UID_CHARS) for _ in range(UID_LEN))
+            if sid not in self.tab and sid not in retired: return sid
 
     def identify(self, wiki, kind, latin=None, name=None, gbif=None):
         """{'status': 'new'|'exists'|'conflict', 'sid': sid or None, 'sids': [...], 'by': which test hit}."""
@@ -63,8 +66,8 @@ class SpeciesRows:
         for sid in self.by_wiki.get((kind, _norm(wiki)), []): hits.setdefault(sid, 'wiki')
         if kind == 'taxon' and gbif is not None:
             for sid in self.by_gbif.get(gbif, []): hits.setdefault(sid, 'gbif')
-        cand = self.sid_for(latin, name or wiki)
-        if kind != 'resource' and cand in self.tab: hits.setdefault(cand, 'id')
+        if kind != 'resource' and latin:   # the same Latin name is the same species (the id no longer says so, #1706)
+            for sid in self.by_latin.get(_norm(latin), []): hits.setdefault(sid, 'latin')
         if not hits:
             other = sorted(x for x in self.by_page.get(_norm(wiki), []) if self.tab[x].get('sk') != kind)
             if other: return {'status': 'conflict', 'sid': None, 'sids': other, 'by': 'page of another kind (%s)' % ', '.join(sorted({self.tab[x].get('sk') for x in other}))}
