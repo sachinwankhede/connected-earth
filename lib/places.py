@@ -283,6 +283,9 @@ class Places:
             if not lone: break
             drop |= lone; raw = [r for r in raw if r[0] not in drop and r[1] not in drop]
         if (e.get('tip') or {}).get('id') in drop: return None, 'the tip of %s would be left with no link: it cannot stay in the place' % pid
+        for cat in ('abiotic', 'decomp'):   # build/validate.py (#1138): a place keeps a sun-or-water node and a decomposer node; a resource whose only links were to the dropped plants must not take the last one with it
+            had = [n for n in e['nodes'] if (self.tab.get(n.get('sp')) or {}).get('cat') == cat]
+            if had and all(n['id'] in drop for n in had): return None, 'taking these out would leave %s with no %s node (a resource only fed them): it stays as it is' % (pid, cat)
         return {'nodes': [n for n in e['nodes'] if n['id'] not in drop], 'raw': raw,
                 'ev': {k: v for k, v in (e.get('ev') or {}).items() if k.split('>')[0] not in drop and k.split('>')[-1] not in drop}}, None
 
