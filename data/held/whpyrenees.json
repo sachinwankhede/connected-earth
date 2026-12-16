@@ -1,0 +1,75 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Deep snow covers the high ground for months and, as it melts, feeds the streams and lakes below.",
+"id": "snow",
+"sp": "winter-snowpack",
+"xh": 0.35
+},
+{
+"id": "transhum",
+"sp": "seasonal-grazing-transhumance",
+"xh": 0.85
+},
+{
+"id": "calluna",
+"sp": "calluna",
+"xh": 0.12
+},
+{
+"id": "nardus",
+"sp": "nardus",
+"xh": 0.55
+},
+{
+"desc": "Aquatic insect larvae in cold streams and the favoured prey of the Pyrenean desman.",
+"ic": "hopper",
+"id": "caddis",
+"sp": "trichoptera",
+"xh": 0.88
+}
+],
+"raw": [
+[
+"snow",
+"nardus",
+"r"
+],
+[
+"transhum",
+"nardus",
+"r"
+],
+[
+"calluna",
+"chamois"
+],
+[
+"calluna",
+"roe"
+],
+[
+"nardus",
+"sheep"
+],
+[
+"caddis",
+"desman"
+],
+[
+"calluna",
+"sheep"
+],
+[
+"sun",
+"calluna",
+"r"
+],
+[
+"sun",
+"nardus",
+"r"
+]
+]
+}
