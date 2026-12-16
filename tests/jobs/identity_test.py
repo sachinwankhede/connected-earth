@@ -16,4 +16,5 @@ old = {'w': ['Q1', 'Q2', 'Canis lupaster', 'taxon', ''], 'x': ['Q3', 'Q2', 'Ficu
 new = {'w': ['Q9', 'Q2', 'Canis anthus', 'taxon', ''], 'x': ['Q3', 'Q2', 'Ficus', 'taxon', ''], 'y': ['Q4', '', '', 'group', ''], 'z': ['Q5', 'Q2', 'Bos', 'taxon', '']}
 assert ID.taxon_changes(old, new) == {'w': ['Canis lupaster', 'Canis anthus']}, ID.taxon_changes(old, new)
 assert ID.taxon_changes(None, new) == {}
+assert ID.shared_items({'a': ['Q1', '', 'X', 'taxon', ''], 'b': ['Q1', '', 'X', 'taxon', ''], 'c': ['Q2', '', 'Y', 'taxon', ''], 'd': ['', '', '', 'taxon', 'no page'], 'e': ['', '', '', 'taxon', 'no page']}) == {'Q1': ['a', 'b']}
 print('identity ok')

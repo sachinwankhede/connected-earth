@@ -51,6 +51,13 @@ def taxon_changes(old, new):
         if o and v[2] and o[2] and o[2] != v[2]: out[sid] = [o[2], v[2]]
     return out
 
+def shared_items(res):
+    """{item id: [sids]} for rows whose Wikipedia pages resolve to one Wikidata item (R11, #1706): Wikipedia merges and renames articles after a row was made, so two rows can end up on one species. A row with no item is not listed."""
+    by = {}
+    for sid, v in (res or {}).items():
+        if v[0]: by.setdefault(v[0], []).append(sid)
+    return {q: sorted(s) for q, s in by.items() if len(s) > 1}
+
 def to_json(res, labels, today): return {'asOf': today, 'ranks': labels, 'rows': res}
 
 def main(argv):
@@ -66,6 +73,8 @@ def main(argv):
         except (OSError, ValueError): old = None
         ch = taxon_changes(old, res)
         print('%d rows whose page now names another taxon than last run%s' % (len(ch), ''.join('\n  %s: %s -> %s' % (k, v[0], v[1]) for k, v in sorted(ch.items())[:30])))
+        sh = shared_items(res)
+        print('%d Wikidata items held by more than one row%s' % (len(sh), ''.join('\n  %s: %s' % (q, ' '.join(v)) for q, v in sorted(sh.items())[:30])))
         os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
         with open(out, 'w', encoding='utf-8') as h: json.dump(to_json(res, labels, datetime.date.today().isoformat()), h, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
 
