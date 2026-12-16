@@ -35,6 +35,18 @@ def rows_dir(root, sk): return os.path.join(root, 'data', 'nodes' if sk == 'reso
 
 
 
+def _carry_area(root, pid, pairs):
+    """A merged row's "occurs in this area" record moves to the row that stays (#1706): without it the place would hold the winner with no evidence once the loser's record is removed. An existing record of the winner is kept."""
+    f = os.path.join(root, 'data', 'place_inputs', '%s.json' % pid)
+    if not pid or not os.path.exists(f): return
+    rec = json.load(open(f, encoding='utf-8')); area = rec.get('area') or {}; sp = rec.get('species'); ch = False
+    for l, w in pairs.items():
+        if l in area and w not in area: area[w] = area[l]; ch = True
+        if isinstance(sp, list) and l in sp and w not in sp: sp.append(w); ch = True
+    if ch:
+        open(f, 'w', encoding='utf-8').write(json.dumps(rec, ensure_ascii=False, sort_keys=True, separators=(',', ':')) + '\n')
+
+
 def merge_nodes(root, pairs, write=True):
     """One row, one page (#1061): the nodes of each loser row point at the winner. A place that has both keeps the winner's node and the loser's edges move to it; a node with no text of its own keeps the loser's text as its `desc`; then the loser row goes with its records (strictrows). Returns {loser: number of nodes moved or dropped}."""
     import strictrows
@@ -68,7 +80,8 @@ def merge_nodes(root, pairs, write=True):
                     for k, v in e['ev'].items(): ev.setdefault('>'.join(remap.get(x, x) for x in k.split('>')), v)
                     e['ev'] = ev
             return True
-        if write: strictrows.edit(f, fix)
+        if write:
+            strictrows.edit(f, fix); _carry_area(root, e.get('id'), pairs)
     if write:
         removed, kept = strictrows.apply(root, set(pairs), False, {l: 'merged into %s: one row for one page' % w for l, w in pairs.items()})
         if removed: strictrows.record(root, 'rows.merge', removed, {l: 'merged into %s: one row for one page' % w for l, w in pairs.items()}, kept)
