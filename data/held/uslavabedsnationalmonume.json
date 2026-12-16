@@ -1,0 +1,61 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Fern bush or Desert sweet (Chamaebatiaria millefolium): a plant that turns sunlight into food. Recorded 106 times near the park in GBIF.",
+"id": "fernbushordese",
+"sp": "chamaebatiaria",
+"xh": 0.142
+}
+],
+"raw": [
+[
+"fernbushordese",
+"northamericand"
+],
+[
+"fernbushordese",
+"commoncheckere"
+],
+[
+"fernbushordese",
+"muledeer"
+],
+[
+"fernbushordese",
+"urbanediggerbe"
+],
+[
+"fernbushordese",
+"californiascru"
+],
+[
+"fernbushordese",
+"americanrobin"
+],
+[
+"fernbushordese",
+"commonraven"
+],
+[
+"sun",
+"fernbushordese",
+"r"
+],
+[
+"rain",
+"fernbushordese",
+"r"
+],
+[
+"soil",
+"fernbushordese",
+"r"
+],
+[
+"fernbushordese",
+"decomp",
+"d"
+]
+]
+}

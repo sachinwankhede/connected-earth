@@ -1,0 +1,61 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "porcupinepalm",
+"sp": "rhapidophyllum",
+"xh": 0.285
+}
+],
+"raw": [
+[
+"porcupinepalm",
+"whitetaileddee"
+],
+[
+"porcupinepalm",
+"easterngraysqu"
+],
+[
+"porcupinepalm",
+"redbelliedwood"
+],
+[
+"porcupinepalm",
+"turkeyvulture",
+"s"
+],
+[
+"porcupinepalm",
+"northernmockin"
+],
+[
+"porcupinepalm",
+"raccoon"
+],
+[
+"porcupinepalm",
+"coyote"
+],
+[
+"sun",
+"porcupinepalm",
+"r"
+],
+[
+"rain",
+"porcupinepalm",
+"r"
+],
+[
+"soil",
+"porcupinepalm",
+"r"
+],
+[
+"porcupinepalm",
+"decomp",
+"d"
+]
+]
+}

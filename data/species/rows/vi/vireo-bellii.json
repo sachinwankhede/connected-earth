@@ -8,5 +8,6 @@
  "about": "Bell's vireo is a songbird that migrates between a breeding range in Western North America and a winter range in Central America. It is dull olive-gray above and whitish below.",
  "sid": "vireo-bellii",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

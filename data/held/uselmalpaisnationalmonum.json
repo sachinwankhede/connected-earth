@@ -1,0 +1,53 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Apache plume (Fallugia paradoxa): a plant that turns sunlight into food. Recorded 12 times near the park in GBIF.",
+"id": "apacheplume",
+"sp": "fallugia",
+"xh": 0.715
+}
+],
+"raw": [
+[
+"apacheplume",
+"deermouse"
+],
+[
+"apacheplume",
+"darkeyedjunco"
+],
+[
+"apacheplume",
+"chippingsparro"
+],
+[
+"apacheplume",
+"northernraven"
+],
+[
+"apacheplume",
+"westernbluebir"
+],
+[
+"sun",
+"apacheplume",
+"r"
+],
+[
+"rain",
+"apacheplume",
+"r"
+],
+[
+"soil",
+"apacheplume",
+"r"
+],
+[
+"apacheplume",
+"decomp",
+"d"
+]
+]
+}

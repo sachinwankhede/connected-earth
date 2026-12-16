@@ -1,0 +1,56 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "tanoak",
+"sp": "notholithocarpus",
+"xh": 0.285
+}
+],
+"raw": [
+[
+"tanoak",
+"merriamschipmu"
+],
+[
+"tanoak",
+"muledeer"
+],
+[
+"tanoak",
+"westernhoneybe"
+],
+[
+"tanoak",
+"californiadeer"
+],
+[
+"tanoak",
+"stellersjay"
+],
+[
+"tanoak",
+"commonraven"
+],
+[
+"sun",
+"tanoak",
+"r"
+],
+[
+"rain",
+"tanoak",
+"r"
+],
+[
+"soil",
+"tanoak",
+"r"
+],
+[
+"tanoak",
+"decomp",
+"d"
+]
+]
+}

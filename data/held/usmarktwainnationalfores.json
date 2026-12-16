@@ -1,0 +1,217 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "carolinawillow",
+"sp": "salix-caroliniana",
+"xh": 0.285
+},
+{
+"id": "calicoaster",
+"sp": "symphyotrichum-lateriflorum",
+"xh": 0.428
+},
+{
+"desc": "American beaver (Castor canadensis): eats plants or other primary food sources. Recorded 2 times near the park in GBIF.",
+"id": "americanbeaver",
+"sp": "castor-canadensis",
+"xh": 0.607
+},
+{
+"desc": "Feral pig (Sus scrofa): eats plants or other primary food sources. Recorded 1 times near the park in GBIF.",
+"id": "feralpig",
+"sp": "sus-scrofa",
+"xh": 0.823
+},
+{
+"id": "bobcat",
+"sp": "lynx-rufus",
+"xh": 0.285
+},
+{
+"id": "coyote",
+"sp": "canis-latrans",
+"xh": 0.715
+}
+],
+"raw": [
+[
+"carolinawillow",
+"northerncardin"
+],
+[
+"calicoaster",
+"northerncardin"
+],
+[
+"carolinawillow",
+"lunamoth"
+],
+[
+"carolinawillow",
+"americanbeaver"
+],
+[
+"inlandsedge",
+"americanbeaver"
+],
+[
+"dudleyrush",
+"americanbeaver"
+],
+[
+"vipersbugloss",
+"feralpig"
+],
+[
+"calicoaster",
+"feralpig"
+],
+[
+"inlandsedge",
+"feralpig"
+],
+[
+"dudleyrush",
+"feralpig"
+],
+[
+"americanbeaver",
+"turkeyvulture",
+"s"
+],
+[
+"feralpig",
+"turkeyvulture",
+"s"
+],
+[
+"calicoaster",
+"americancrow"
+],
+[
+"calicoaster",
+"bluejay"
+],
+[
+"calicoaster",
+"redbelliedwood"
+],
+[
+"carolinawillow",
+"carolinawren"
+],
+[
+"carolinawillow",
+"grayfox"
+],
+[
+"americanbeaver",
+"grayfox"
+],
+[
+"northerncardin",
+"bobcat"
+],
+[
+"americanbeaver",
+"bobcat"
+],
+[
+"feralpig",
+"bobcat"
+],
+[
+"americancrow",
+"bobcat"
+],
+[
+"grayfox",
+"bobcat"
+],
+[
+"vipersbugloss",
+"coyote"
+],
+[
+"carolinawillow",
+"coyote"
+],
+[
+"americanbeaver",
+"coyote"
+],
+[
+"feralpig",
+"coyote"
+],
+[
+"americancrow",
+"coyote"
+],
+[
+"grayfox",
+"coyote"
+],
+[
+"sun",
+"carolinawillow",
+"r"
+],
+[
+"rain",
+"carolinawillow",
+"r"
+],
+[
+"soil",
+"carolinawillow",
+"r"
+],
+[
+"sun",
+"calicoaster",
+"r"
+],
+[
+"rain",
+"calicoaster",
+"r"
+],
+[
+"soil",
+"calicoaster",
+"r"
+],
+[
+"carolinawillow",
+"decomp",
+"d"
+],
+[
+"calicoaster",
+"decomp",
+"d"
+],
+[
+"americanbeaver",
+"decomp",
+"d"
+],
+[
+"feralpig",
+"decomp",
+"d"
+],
+[
+"bobcat",
+"decomp",
+"d"
+],
+[
+"coyote",
+"decomp",
+"d"
+]
+]
+}

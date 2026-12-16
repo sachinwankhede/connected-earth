@@ -1,0 +1,107 @@
+{
+"ev": {},
+"nodes": [
+{
+"badge": "Foundation species",
+"desc": "Fig trees fruit through much of the year and feed many forest animals. Gibbons and hornbills both rely heavily on figs.",
+"id": "ficus",
+"sp": "ficus",
+"xh": 0.1
+},
+{
+"id": "hornbill",
+"sp": "buceros-bicornis",
+"xh": 0.15
+},
+{
+"desc": "Moths, beetles, ants and other insects feed on leaves, nectar and fruit and are food for bats, toads, gibbons and birds.",
+"id": "insects",
+"sp": "insecta",
+"xh": 0.48
+},
+{
+"desc": "Top predator. Camera traps recorded 18 tigers in the park in 2016-17. Sambar are a favourite prey and calves of elephants can be killed.",
+"id": "tiger",
+"sp": "panthera-tigris",
+"xh": 0.3
+}
+],
+"raw": [
+[
+"monsoon",
+"ficus",
+"r"
+],
+[
+"sun",
+"ficus",
+"r"
+],
+[
+"ficus",
+"decomp",
+"d"
+],
+[
+"tiger",
+"decomp",
+"d"
+],
+[
+"ficus",
+"gibbon"
+],
+[
+"ficus",
+"hornbill"
+],
+[
+"ficus",
+"macaque"
+],
+[
+"imperata",
+"insects"
+],
+[
+"melastoma",
+"insects"
+],
+[
+"insects",
+"gibbon"
+],
+[
+"insects",
+"hornbill"
+],
+[
+"insects",
+"bat"
+],
+[
+"insects",
+"toad"
+],
+[
+"sambar",
+"tiger"
+],
+[
+"elephant",
+"tiger"
+],
+[
+"ficus",
+"squirrel"
+],
+[
+"insects",
+"jackal"
+],
+[
+"insects",
+"dhole"
+]
+]
+}

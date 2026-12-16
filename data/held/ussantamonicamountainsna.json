@@ -1,0 +1,61 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Canyon sunflower (Venegasia carpesioides): a plant that turns sunlight into food. Recorded 65 times near the park in GBIF.",
+"id": "canyonsunflowe",
+"sp": "venegasia",
+"xh": 0.285
+}
+],
+"raw": [
+[
+"canyonsunflowe",
+"californiatowh"
+],
+[
+"canyonsunflowe",
+"spottedtowhee"
+],
+[
+"canyonsunflowe",
+"birdhoverfly"
+],
+[
+"canyonsunflowe",
+"silveryblue"
+],
+[
+"canyonsunflowe",
+"desertcottonta"
+],
+[
+"canyonsunflowe",
+"muledeer"
+],
+[
+"canyonsunflowe",
+"westernharvest"
+],
+[
+"sun",
+"canyonsunflowe",
+"r"
+],
+[
+"rain",
+"canyonsunflowe",
+"r"
+],
+[
+"soil",
+"canyonsunflowe",
+"r"
+],
+[
+"canyonsunflowe",
+"decomp",
+"d"
+]
+]
+}

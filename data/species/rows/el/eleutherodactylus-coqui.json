@@ -8,5 +8,6 @@
  "about": "The common coquí, widely known as the coquí, is a species of frog native to Puerto Rico belonging to the family Eleutherodactylidae.",
  "sid": "eleutherodactylus-coqui",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

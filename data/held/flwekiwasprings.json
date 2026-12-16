@@ -1,0 +1,97 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "garberia",
+"sp": "garberia",
+"xh": 0.142
+},
+{
+"id": "wildpennyroyal",
+"sp": "piloblephis",
+"xh": 0.858
+}
+],
+"raw": [
+[
+"garberia",
+"northerncardin"
+],
+[
+"wildpennyroyal",
+"northerncardin"
+],
+[
+"garberia",
+"tuftedtitmouse"
+],
+[
+"garberia",
+"whitetaileddee"
+],
+[
+"garberia",
+"easterngraysqu"
+],
+[
+"wildpennyroyal",
+"easterngraysqu"
+],
+[
+"garberia",
+"redbelliedwood"
+],
+[
+"wildpennyroyal",
+"redbelliedwood"
+],
+[
+"wildpennyroyal",
+"greenanole"
+],
+[
+"garberia",
+"blackbear"
+],
+[
+"sun",
+"garberia",
+"r"
+],
+[
+"rain",
+"garberia",
+"r"
+],
+[
+"soil",
+"garberia",
+"r"
+],
+[
+"sun",
+"wildpennyroyal",
+"r"
+],
+[
+"rain",
+"wildpennyroyal",
+"r"
+],
+[
+"soil",
+"wildpennyroyal",
+"r"
+],
+[
+"garberia",
+"decomp",
+"d"
+],
+[
+"wildpennyroyal",
+"decomp",
+"d"
+]
+]
+}

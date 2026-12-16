@@ -1,0 +1,38 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "easterncottont",
+"sp": "sylvilagus-floridanus",
+"xh": 0.823
+}
+],
+"raw": [
+[
+"firepink",
+"easterncottont"
+],
+[
+"mayapple",
+"easterncottont"
+],
+[
+"easterncottont",
+"turkeyvulture",
+"s"
+],
+[
+"easterncottont",
+"blackratsnake"
+],
+[
+"easterncottont",
+"raccoon"
+],
+[
+"easterncottont",
+"decomp",
+"d"
+]
+]
+}

@@ -1,0 +1,58 @@
+{
+"ev": {},
+"nodes": [
+{
+"badge": "Foundation species",
+"desc": "Oaks dominate the park forests, especially since the chestnut was lost. Their acorns are an important autumn food for many animals.",
+"ic": "willow",
+"id": "oak",
+"sp": "quercus",
+"xh": 0.1
+},
+{
+"id": "litter",
+"sp": "collembola",
+"xh": 0.05
+}
+],
+"raw": [
+[
+"sun",
+"oak",
+"r"
+],
+[
+"oak",
+"decomp",
+"d"
+],
+[
+"oak",
+"moth"
+],
+[
+"oak",
+"squirrel"
+],
+[
+"oak",
+"deer"
+],
+[
+"oak",
+"bear"
+],
+[
+"litter",
+"sal"
+],
+[
+"oak",
+"raccoon"
+],
+[
+"oak",
+"raven"
+]
+]
+}
