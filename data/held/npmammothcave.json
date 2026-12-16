@@ -1,0 +1,46 @@
+{
+"ev": {},
+"nodes": [
+{
+"badge": "Foundation species",
+"desc": "Wikipedia classes the park's natural vegetation as oak/hickory forest. Their leaves, acorns and nuts feed many forest animals, and their litter feeds the soil.",
+"ic": "willow",
+"id": "oak",
+"sp": "quercus",
+"xh": 0.12
+}
+],
+"raw": [
+[
+"sun",
+"oak",
+"r"
+],
+[
+"rain",
+"oak",
+"r"
+],
+[
+"oak",
+"decomp",
+"d"
+],
+[
+"oak",
+"deer"
+],
+[
+"oak",
+"squirrel"
+],
+[
+"oak",
+"moth"
+],
+[
+"oak",
+"raccoon"
+]
+]
+}

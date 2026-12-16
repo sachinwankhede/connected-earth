@@ -8,5 +8,6 @@
  "about": "Fallugia is a monotypic genus of flowering plants containing the single species Fallugia paradoxa, which is known by the common names Apache plume and póñil.",
  "sid": "fallugia",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

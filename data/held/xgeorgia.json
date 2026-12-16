@@ -1,0 +1,163 @@
+{
+"ev": {
+"europeanhare>lynx": [
+"cd",
+"Lynx lynx",
+"Lepus europaeus"
+],
+"sedge>roedeer": [
+"ga",
+"Capreolus capreolus",
+"Carex"
+]
+},
+"nodes": [
+{
+"desc": "Tall grass that forms dense reedbeds along lake shores and channels, giving food and cover to many wetland animals.",
+"id": "reed",
+"sp": "phragmites",
+"xh": 0.32
+},
+{
+"desc": "Sedges grow in the wet meadows and peat bogs; one of them, Carex lasiocarpa, is listed for the park's bogs.",
+"ic": "sage",
+"id": "sedge",
+"sp": "carex",
+"xh": 0.54
+},
+{
+"desc": "Bog moss that carpets the peat bogs; its slowly decaying remains help build the thick peat layers.",
+"id": "sphagnum",
+"no": [
+"badge"
+],
+"sp": "sphagnum",
+"xh": 0.76
+},
+{
+"desc": "Small deer listed among the park's mammals; browses leaves and shoots in the wet forest and meadows.",
+"id": "roedeer",
+"sp": "capreolus-capreolus",
+"xh": 0.82
+},
+{
+"desc": "Semi-aquatic hunter listed among the park's mammals; eats mainly fish plus amphibians and small mammals.",
+"id": "otter",
+"sp": "lutra-lutra",
+"tl": 4,
+"xh": 0.5
+},
+{
+"desc": "Elusive forest cat with only a single record near the park; it takes deer, hares and rodents.",
+"id": "lynx",
+"no": [
+"badge"
+],
+"sp": "lynx-lynx",
+"xh": 0.8
+}
+],
+"raw": [
+[
+"sun",
+"reed",
+"r"
+],
+[
+"sun",
+"sedge",
+"r"
+],
+[
+"sun",
+"sphagnum",
+"r"
+],
+[
+"reed",
+"decomp",
+"d"
+],
+[
+"sedge",
+"decomp",
+"d"
+],
+[
+"sphagnum",
+"decomp",
+"d"
+],
+[
+"roedeer",
+"decomp",
+"d"
+],
+[
+"otter",
+"decomp",
+"d"
+],
+[
+"lynx",
+"decomp",
+"d"
+],
+[
+"reed",
+"coypu"
+],
+[
+"sedge",
+"watervole"
+],
+[
+"alder",
+"roedeer"
+],
+[
+"sedge",
+"leafhopper"
+],
+[
+"reed",
+"leafhopper"
+],
+[
+"marshfrog",
+"otter"
+],
+[
+"watervole",
+"otter"
+],
+[
+"roedeer",
+"lynx"
+],
+[
+"watervole",
+"lynx"
+],
+[
+"fieldmouse",
+"lynx"
+],
+[
+"sphagnum",
+"leafhopper"
+],
+[
+"sedge",
+"roedeer"
+],
+[
+"dicesnake",
+"otter"
+],
+[
+"europeanhare",
+"lynx"
+]
+]
+}

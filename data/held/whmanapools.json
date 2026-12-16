@@ -1,0 +1,91 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "flood",
+"sp": "zambezi-floodwater",
+"xh": 0.56
+},
+{
+"id": "faid",
+"sp": "faidherbia",
+"xh": 0.25
+},
+{
+"desc": "Grasses on the floodplain and terraces that feed hippos, zebra, buffalo and impala.",
+"id": "grass",
+"sp": "poaceae",
+"xh": 0.5
+}
+],
+"raw": [
+[
+"sun",
+"faid",
+"r"
+],
+[
+"sun",
+"grass",
+"r"
+],
+[
+"flood",
+"grass",
+"r"
+],
+[
+"flood",
+"faid",
+"r"
+],
+[
+"silt",
+"faid",
+"r"
+],
+[
+"silt",
+"grass",
+"r"
+],
+[
+"faid",
+"elephant"
+],
+[
+"faid",
+"baboon"
+],
+[
+"grass",
+"elephant"
+],
+[
+"grass",
+"buffalo"
+],
+[
+"grass",
+"zebra"
+],
+[
+"grass",
+"impala"
+],
+[
+"grass",
+"goose"
+],
+[
+"faid",
+"decomp",
+"d"
+],
+[
+"grass",
+"decomp",
+"d"
+]
+]
+}

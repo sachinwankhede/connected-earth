@@ -8,5 +8,6 @@
  "about": "The Puerto Rican broad-winged hawk is an endangered subspecies of the broad-winged hawk (B. platypterus). It is a small hawk that occurs in Puerto Rico, inhabiting the Toro Negro State Forest.",
  "sid": "buteo-platypterus-brunnescens",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

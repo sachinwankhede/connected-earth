@@ -1,0 +1,99 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "marcgravia",
+"sp": "marcgravia",
+"xh": 0.8
+},
+{
+"desc": "Leaf-eating and litter-dwelling insects. A coqui study at El Yunque linked frog presence to fewer flying insects and far less leaf damage.",
+"id": "insects",
+"sp": "insecta",
+"xh": 0.06
+},
+{
+"id": "coqui",
+"sp": "eleutherodactylus-coqui",
+"xh": 0.08
+},
+{
+"id": "hawk",
+"sp": "buteo-platypterus-brunnescens",
+"xh": 0.7
+}
+],
+"raw": [
+[
+"sun",
+"marcgravia",
+"r"
+],
+[
+"cecropia",
+"insects"
+],
+[
+"palm",
+"insects"
+],
+[
+"marcgravia",
+"insects"
+],
+[
+"marcgravia",
+"bananaquit"
+],
+[
+"marcgravia",
+"pigeon"
+],
+[
+"insects",
+"coqui"
+],
+[
+"insects",
+"anole"
+],
+[
+"insects",
+"tody"
+],
+[
+"insects",
+"thrasher"
+],
+[
+"insects",
+"woodpecker"
+],
+[
+"anole",
+"hawk"
+],
+[
+"rat",
+"hawk"
+],
+[
+"marcgravia",
+"thrasher"
+],
+[
+"marcgravia",
+"decomp",
+"d"
+],
+[
+"hawk",
+"decomp",
+"d"
+],
+[
+"insects",
+"hawk"
+]
+]
+}

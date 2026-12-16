@@ -8,5 +8,6 @@
  "about": "Ellisia is a genus of flowering plants in the family Hydrophyllaceae, containing the sole species Ellisia nyctelea.",
  "sid": "ellisia",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

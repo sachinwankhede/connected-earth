@@ -1,0 +1,140 @@
+{
+"ev": {
+"marten>lynx": [
+"ga",
+"Lynx lynx",
+"Martes martes"
+],
+"squirrel>lynx": [
+"ga",
+"Lynx lynx",
+"Sciurus vulgaris"
+]
+},
+"nodes": [
+{
+"desc": "An introduced omnivorous canid recorded in the park. Eats berries, small animals and carrion, and is taken by lynx.",
+"ic": "coyote",
+"id": "raccoondog",
+"sp": "nyctereutes",
+"xh": 0.56
+},
+{
+"desc": "Ambush hunter that prefers roe deer where they are common. When roe deer are scarce it turns to hares, beavers, foxes and raccoon dogs.",
+"id": "lynx",
+"sp": "lynx-lynx",
+"xh": 0.3
+},
+{
+"desc": "Preys mainly on moose, roe deer and wild boar across Eurasia, and also takes beavers and hares. Competes with lynx for prey.",
+"id": "wolf",
+"sp": "canis-lupus",
+"xh": 0.7
+}
+],
+"raw": [
+[
+"bilberry",
+"raccoondog"
+],
+[
+"beaver",
+"wolf"
+],
+[
+"beaver",
+"lynx"
+],
+[
+"moose",
+"wolf"
+],
+[
+"roe",
+"wolf"
+],
+[
+"roe",
+"lynx"
+],
+[
+"boar",
+"wolf"
+],
+[
+"hare",
+"lynx"
+],
+[
+"hare",
+"wolf"
+],
+[
+"fox",
+"lynx"
+],
+[
+"raccoondog",
+"lynx"
+],
+[
+"wolf",
+"raven",
+"s"
+],
+[
+"birdcherry",
+"raccoondog"
+],
+[
+"hare",
+"raccoondog"
+],
+[
+"moose",
+"lynx"
+],
+[
+"boar",
+"lynx"
+],
+[
+"squirrel",
+"lynx"
+],
+[
+"marten",
+"lynx"
+],
+[
+"squirrel",
+"wolf"
+],
+[
+"fox",
+"wolf"
+],
+[
+"marten",
+"wolf"
+],
+[
+"raccoondog",
+"wolf"
+],
+[
+"raven",
+"wolf"
+],
+[
+"raccoondog",
+"decomp",
+"d"
+],
+[
+"wolf",
+"decomp",
+"d"
+]
+]
+}

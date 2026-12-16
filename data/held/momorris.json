@@ -1,0 +1,206 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "corkwood",
+"sp": "leitneria",
+"xh": 0.142
+},
+{
+"id": "teallovegrass",
+"sp": "eragrostis-hypnoides",
+"xh": 0.428
+},
+{
+"id": "paleduckweed",
+"sp": "lemna-valdiviana",
+"xh": 0.572
+},
+{
+"id": "americanbuckwh",
+"sp": "brunnichia",
+"xh": 0.715
+},
+{
+"id": "moistbankpimpe",
+"sp": "lindernia-dubia",
+"xh": 0.858
+},
+{
+"id": "foxsquirrel",
+"sp": "sciurus-niger",
+"xh": 0.823
+}
+],
+"raw": [
+[
+"teallovegrass",
+"northerncardin"
+],
+[
+"americanbuckwh",
+"northerncardin"
+],
+[
+"corkwood",
+"housesparrow"
+],
+[
+"teallovegrass",
+"housesparrow"
+],
+[
+"paleduckweed",
+"housesparrow"
+],
+[
+"americanbuckwh",
+"housesparrow"
+],
+[
+"teallovegrass",
+"mourningdove"
+],
+[
+"americanbuckwh",
+"mourningdove"
+],
+[
+"teallovegrass",
+"foxsquirrel"
+],
+[
+"teallovegrass",
+"bluejay"
+],
+[
+"teallovegrass",
+"americanrobin"
+],
+[
+"americanbuckwh",
+"americanrobin"
+],
+[
+"corkwood",
+"europeanstarli"
+],
+[
+"teallovegrass",
+"europeanstarli"
+],
+[
+"paleduckweed",
+"europeanstarli"
+],
+[
+"americanbuckwh",
+"europeanstarli"
+],
+[
+"sun",
+"corkwood",
+"r"
+],
+[
+"rain",
+"corkwood",
+"r"
+],
+[
+"soil",
+"corkwood",
+"r"
+],
+[
+"sun",
+"teallovegrass",
+"r"
+],
+[
+"rain",
+"teallovegrass",
+"r"
+],
+[
+"soil",
+"teallovegrass",
+"r"
+],
+[
+"sun",
+"paleduckweed",
+"r"
+],
+[
+"rain",
+"paleduckweed",
+"r"
+],
+[
+"soil",
+"paleduckweed",
+"r"
+],
+[
+"sun",
+"americanbuckwh",
+"r"
+],
+[
+"rain",
+"americanbuckwh",
+"r"
+],
+[
+"soil",
+"americanbuckwh",
+"r"
+],
+[
+"sun",
+"moistbankpimpe",
+"r"
+],
+[
+"rain",
+"moistbankpimpe",
+"r"
+],
+[
+"soil",
+"moistbankpimpe",
+"r"
+],
+[
+"corkwood",
+"decomp",
+"d"
+],
+[
+"teallovegrass",
+"decomp",
+"d"
+],
+[
+"paleduckweed",
+"decomp",
+"d"
+],
+[
+"americanbuckwh",
+"decomp",
+"d"
+],
+[
+"moistbankpimpe",
+"decomp",
+"d"
+],
+[
+"foxsquirrel",
+"decomp",
+"d"
+]
+]
+}

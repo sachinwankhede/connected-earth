@@ -1,0 +1,150 @@
+{
+"ev": {
+"bilberry>reddeer": [
+"ga",
+"Cervus elaphus",
+"Vaccinium myrtillus"
+],
+"roe>bear": [
+"ga",
+"Ursus arctos",
+"Capreolus capreolus"
+],
+"roe>raven": [
+"ga",
+"Corvus corax",
+"Capreolus capreolus"
+]
+},
+"nodes": [
+{
+"desc": "The high meadows above the tree line, where the park's 1,315 plant species include many endemics. Chamois graze them in summer.",
+"id": "meadow",
+"sp": "festuca",
+"xh": 0.8
+},
+{
+"desc": "A small woodland deer that browses leaves, shoots and berries in the park's forests.",
+"id": "roe",
+"sp": "capreolus-capreolus",
+"xh": 0.24
+},
+{
+"desc": "A large grazer and browser of forest and meadow, listed among the park's mammals of highest conservation value.",
+"ic": "elk",
+"id": "reddeer",
+"sp": "cervus-elaphus",
+"xh": 0.4
+},
+{
+"id": "marten",
+"sp": "martes-foina",
+"xh": 0.22
+},
+{
+"id": "water",
+"sp": "glacial-lake",
+"xh": 0.65
+}
+],
+"raw": [
+[
+"sun",
+"meadow",
+"r"
+],
+[
+"water",
+"meadow",
+"r"
+],
+[
+"meadow",
+"chamois"
+],
+[
+"meadow",
+"reddeer"
+],
+[
+"bilberry",
+"roe"
+],
+[
+"squirrel",
+"marten"
+],
+[
+"roe",
+"wolf"
+],
+[
+"reddeer",
+"wolf"
+],
+[
+"meadow",
+"bear"
+],
+[
+"reddeer",
+"raven",
+"s"
+],
+[
+"reddeer",
+"bear",
+"s"
+],
+[
+"bilberry",
+"reddeer"
+],
+[
+"reddeer",
+"marten"
+],
+[
+"roe",
+"buzzard"
+],
+[
+"roe",
+"raven"
+],
+[
+"marten",
+"wolf"
+],
+[
+"roe",
+"bear"
+],
+[
+"roe",
+"eagle"
+],
+[
+"reddeer",
+"eagle"
+],
+[
+"marten",
+"eagle"
+],
+[
+"meadow",
+"decomp",
+"d"
+],
+[
+"reddeer",
+"decomp",
+"d"
+],
+[
+"roe",
+"marten"
+]
+]
+}

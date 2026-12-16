@@ -1,0 +1,65 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Common Reed (Phragmites australis): a plant that turns sunlight into food. Recorded 69 times near the park in GBIF.",
+"id": "commonreed",
+"sp": "phragmites",
+"xh": 0.142
+}
+],
+"raw": [
+[
+"commonreed",
+"redwingedblack"
+],
+[
+"commonreed",
+"canadagoose"
+],
+[
+"commonreed",
+"mallard"
+],
+[
+"commonreed",
+"muskrat"
+],
+[
+"commonreed",
+"deermouse"
+],
+[
+"commonreed",
+"americanbeaver"
+],
+[
+"commonreed",
+"americancoot"
+],
+[
+"commonreed",
+"raccoon"
+],
+[
+"sun",
+"commonreed",
+"r"
+],
+[
+"rain",
+"commonreed",
+"r"
+],
+[
+"soil",
+"commonreed",
+"r"
+],
+[
+"commonreed",
+"decomp",
+"d"
+]
+]
+}

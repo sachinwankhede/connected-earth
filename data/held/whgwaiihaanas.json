@@ -1,0 +1,100 @@
+{
+"ev": {
+"salmon>orca": [
+"g",
+"Orcinus orca",
+"Oncorhynchus"
+]
+},
+"nodes": [
+{
+"badge": "Foundation species",
+"desc": "Canopy kelp that forms forests in cool coastal water. Parks Canada and Haida partners work on kelp restoration here.",
+"id": "bullkelp",
+"sp": "nereocystis",
+"xh": 0.6
+},
+{
+"desc": "Small drifting crustaceans that eat phytoplankton and feed fish, seabirds and whales.",
+"id": "krill",
+"sp": "euphausiacea",
+"xh": 0.7
+},
+{
+"badge": "Keystone species",
+"desc": "Spawn in the more than 100 salmon streams of Gwaii Haanas, carrying ocean nutrients into the forest.",
+"id": "salmon",
+"sp": "oncorhynchus",
+"xh": 0.2
+}
+],
+"raw": [
+[
+"sun",
+"bullkelp",
+"r"
+],
+[
+"bullkelp",
+"urchin"
+],
+[
+"phyto",
+"krill"
+],
+[
+"krill",
+"herring"
+],
+[
+"krill",
+"salmon"
+],
+[
+"krill",
+"humpback"
+],
+[
+"krill",
+"murrelet"
+],
+[
+"salmon",
+"bear"
+],
+[
+"salmon",
+"eagle"
+],
+[
+"salmon",
+"sealion"
+],
+[
+"salmon",
+"orca"
+],
+[
+"salmon",
+"raven"
+],
+[
+"salmon",
+"decomp",
+"d"
+],
+[
+"bullkelp",
+"decomp",
+"d"
+],
+[
+"spruce",
+"salmon"
+],
+[
+"bullkelp",
+"bear"
+]
+]
+}

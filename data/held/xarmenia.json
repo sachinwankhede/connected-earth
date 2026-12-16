@@ -1,0 +1,119 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "grass",
+"sp": "aegilops",
+"xh": 0.15
+},
+{
+"id": "ibex",
+"sp": "capra-aegagrus",
+"xh": 0.15
+},
+{
+"desc": "An omnivore that eats acorns, fruit, roots and other foods in the reserve.",
+"id": "boar",
+"sp": "sus-scrofa",
+"xh": 0.68
+},
+{
+"id": "leopard",
+"sp": "panthera-pardus-tulliana",
+"xh": 0.22
+}
+],
+"raw": [
+[
+"sun",
+"grass",
+"r"
+],
+[
+"oak",
+"boar"
+],
+[
+"hare",
+"leopard"
+],
+[
+"ibex",
+"leopard"
+],
+[
+"ibex",
+"wolf"
+],
+[
+"boar",
+"leopard"
+],
+[
+"boar",
+"wolf"
+],
+[
+"boar",
+"bear"
+],
+[
+"ibex",
+"bearded",
+"s"
+],
+[
+"boar",
+"cinereous",
+"s"
+],
+[
+"grass",
+"decomp",
+"d"
+],
+[
+"ibex",
+"decomp",
+"d"
+],
+[
+"boar",
+"decomp",
+"d"
+],
+[
+"leopard",
+"decomp",
+"d"
+],
+[
+"ibex",
+"fox"
+],
+[
+"boar",
+"fox"
+],
+[
+"ibex",
+"lynx"
+],
+[
+"boar",
+"lynx"
+],
+[
+"boar",
+"eagle"
+],
+[
+"fox",
+"leopard"
+],
+[
+"ibex",
+"bear"
+]
+]
+}

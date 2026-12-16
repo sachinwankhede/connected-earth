@@ -8,5 +8,6 @@
  "about": "The bezoar ibex is a wild goat subspecies that is native to the montane forested areas in the Anatolia, Caucasus and the Zagros Mountains.",
  "sid": "capra-aegagrus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

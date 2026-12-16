@@ -8,5 +8,6 @@
  "about": "Lemna valdiviana is a species of duckweed known by the common name Valdivia duckweed. It is native to much of the Americas.",
  "sid": "lemna-valdiviana",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }
