@@ -44,3 +44,13 @@ The id plays no part in this: it is guarded by the page, not by the id. Today a 
 1. Replace the two checks, `sid_for`, and the tests that assume the slug; add the "id never changes" and "no reuse" checks. Dry run on the real data: the validator passes with all 5,068 existing ids.
 2. Mint uids in the row writer; add-species and the other adders get their ids from it.
 3. Update the wolf and clear its dashboard flag; reword R12 and the docs (`DATA-RULES.md`, `ADD-SPECIES.md`, `ARCHITECTURE-DATA.md`).
+
+## Phase 2: rewrite the existing ids (dry-run design, 16 Dec 2026; not run until the owner agrees)
+Done first (this pull request): a merge of two rows now moves the loser's "occurs in this area" record to the row that stays (`lib/rows.py` `_carry_area`), so a merge can no longer leave a placement with no evidence.
+
+The job, one manual workflow, one writer, one pull request:
+1. **Map.** Read every row id (5,067) and give each a uid from the same minting function as new rows. Write the old-to-new list to `jobs/reports/rowids_map.json` (not data). A row keeps its old id in a `was` field, so any record from before can be traced.
+2. **Rewrite, in one pass, everything that holds an id:** row files and their shard folder (first two characters of the id), each place's nodes (`sp`) and place inputs (`area`, `species`), journeys, diet files (named by the eater and keyed by the prey), species about, taxonomy, conservation and picture files, held listings, order files and the audit and ledger files that name a row. History files (the removed-rows ledger, closed pull requests) are not rewritten; the `was` field answers any question about them.
+3. **Check both ways before anything is written:** every old id is found nowhere afterwards; every new id is held by exactly one row; counts before and after agree for rows, place nodes, links, diet files and evidence records; the validator, the build and the placements-with-evidence count give the same numbers as before.
+4. **Dry run** prints those counts and the list of files it would change, and writes nothing. The pull request is opened only on a live run, and the owner's go-ahead is needed for that run.
+5. **Failure rule:** all or nothing; any mismatch stops the run with the list of ids involved.
