@@ -1,0 +1,36 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "encelia",
+"sp": "encelia",
+"xh": 0.65
+},
+{
+"desc": "Small crustaceans that live in sediment and on seaweed. Gray whales feed mainly on bottom-dwelling crustaceans like these.",
+"id": "amphipod",
+"sp": "amphipoda",
+"xh": 0.05
+}
+],
+"raw": [
+[
+"sun",
+"encelia",
+"r"
+],
+[
+"eelgrass",
+"amphipod"
+],
+[
+"amphipod",
+"graywhale"
+],
+[
+"amphipod",
+"decomp",
+"d"
+]
+]
+}

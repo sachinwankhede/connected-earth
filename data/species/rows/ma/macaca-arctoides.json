@@ -8,5 +8,6 @@
  "about": "The stump-tailed macaque, also called the bear macaque, is a species of macaque native to South Asia and Southeast Asia.",
  "sid": "macaca-arctoides",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

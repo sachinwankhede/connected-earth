@@ -8,5 +8,6 @@
  "about": "The northern white-cheeked gibbon is a Critically Endangered species of gibbon native to South East Asia.",
  "sid": "nomascus-leucogenys",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

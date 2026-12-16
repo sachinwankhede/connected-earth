@@ -1,0 +1,157 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Drives growth in the forest canopy and the grassy clearings and scrub left by past disturbance.",
+"id": "sun",
+"sp": "sunlight",
+"xh": 0.1
+},
+{
+"desc": "Annual rainfall is about 1,400 to 1,800 mm, falling mostly from May to October. The area also feeds many rivers, including Mekong tributaries.",
+"id": "rain",
+"sp": "monsoon-rain",
+"xh": 0.35
+},
+{
+"id": "grass",
+"sp": "bambusoideae",
+"xh": 0.15
+},
+{
+"badge": "Foundation species",
+"desc": "Forest figs bear fruit that many monkeys, apes and birds feed on.",
+"id": "ficus",
+"sp": "ficus",
+"xh": 0.5
+},
+{
+"id": "chestnut",
+"sp": "castanopsis",
+"xh": 0.85
+},
+{
+"id": "gibbon",
+"sp": "nomascus-leucogenys",
+"xh": 0.29
+},
+{
+"desc": "A forest monkey recorded in the reserve that eats fruit, seeds and leaves.",
+"id": "macaque",
+"sp": "macaca-arctoides",
+"xh": 0.41
+},
+{
+"desc": "An omnivore that eats fruit, nuts and acorns, insects and larvae, and carrion.",
+"id": "bear",
+"sp": "ursus-thibetanus",
+"tl": 2,
+"xh": 0.53
+},
+{
+"desc": "The best-recorded bird in the surrounding area. It eats fruit and insects, and spreads seeds.",
+"id": "bulbul",
+"sp": "pycnonotus-jocosus",
+"tl": 2,
+"xh": 0.77
+},
+{
+"id": "beetles",
+"sp": "cerambycidae",
+"xh": 0.9
+},
+{
+"id": "bat",
+"sp": "rhinolophus-pearsonii",
+"xh": 0.55
+}
+],
+"raw": [
+[
+"sun",
+"grass",
+"r"
+],
+[
+"rain",
+"grass",
+"r"
+],
+[
+"sun",
+"ficus",
+"r"
+],
+[
+"rain",
+"ficus",
+"r"
+],
+[
+"sun",
+"chestnut",
+"r"
+],
+[
+"rain",
+"chestnut",
+"r"
+],
+[
+"ficus",
+"gibbon"
+],
+[
+"ficus",
+"macaque"
+],
+[
+"ficus",
+"bulbul"
+],
+[
+"ficus",
+"beetles"
+],
+[
+"chestnut",
+"bear"
+],
+[
+"chestnut",
+"beetles"
+],
+[
+"beetles",
+"bat"
+],
+[
+"grass",
+"decomp",
+"d"
+],
+[
+"ficus",
+"decomp",
+"d"
+],
+[
+"chestnut",
+"decomp",
+"d"
+],
+[
+"bear",
+"decomp",
+"d"
+],
+[
+"bear",
+"tiger"
+],
+[
+"bear",
+"dhole"
+]
+]
+}

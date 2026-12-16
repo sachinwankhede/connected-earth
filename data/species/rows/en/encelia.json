@@ -8,5 +8,6 @@
  "about": "Encelia is a genus of the plant family Asteraceae whose members are frequently called brittlebushes.",
  "sid": "encelia",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }
