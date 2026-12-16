@@ -28,6 +28,12 @@ An id is a **uid**: an opaque string that is unique, written once and never chan
 | App links (`sp=<id>`), `api/species/<id>.json`, picture files | Still read the stored id as an opaque string; old links keep working because old ids do not change. |
 | Journeys, place nodes (`sp`), diets, taxonomy, conservation, audit | They already store the id; nothing moves. |
 
+## Two species on one Wikipedia page (R1, R11), whatever the id
+The id plays no part in this: it is guarded by the page, not by the id. Today a duplicate row would also clash on its slug id (a second, accidental guard); with a minted id that guard is gone, so the page checks must be complete:
+- At add and update the writer refuses a page another row holds (R1); the add door finds the row by page, then by GBIF key.
+- The build fails when two rows hold one page (`PAGE_SHARED_LIMIT` 0).
+- The gap is Wikipedia changing after a row was made (articles merge, titles become redirects). The dashboard refresh (`jobs/identity.py`) now also lists every Wikidata item held by more than one row (16 Dec, #1706): the first run finds one pair, `cirsium-scariosum` and `cirsium-tioganum`. A listed pair is merged through the row writer's delete with a replacement (R11), never left.
+
 ## Open points for the owner
 - Format of the minted uid: 8 random base-32 characters is enough for the expected size; a longer one costs nothing but reads worse in a diff. The row's name stays in the row, so a diff stays readable.
 - Whether to also keep the readable slug as a `slug` field for web addresses and file names, or leave the uid as the address. Recommendation: no extra field, the uid is the address; the name shows in the app.
