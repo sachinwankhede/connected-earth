@@ -151,6 +151,16 @@ def apply(root, sids, dry=False, reason=None):
             if e.get('ev'): e['ev'] = {k: v for k, v in e['ev'].items() if not (gone & set(k.split('>')))}
             return True
         edit(f, fix)
+    pd = os.path.join(root, 'data', 'place_inputs')   # a removed row's "occurs in this area" record goes with it (#1706: a stale record failed the data check)
+    for fn in sorted(os.listdir(pd)) if os.path.isdir(pd) else []:
+        p = os.path.join(pd, fn)
+        try: rec = json.load(open(p, encoding='utf-8'))
+        except ValueError: continue
+        hit = False
+        if isinstance(rec.get('area'), dict) and go & set(rec['area']): rec['area'] = {k: v for k, v in rec['area'].items() if k not in go}; hit = True
+        if isinstance(rec.get('species'), list) and go & set(rec['species']): rec['species'] = [x for x in rec['species'] if x not in go]; hit = True
+        if hit:
+            with open(p, 'w', encoding='utf-8') as h: h.write(json.dumps(rec, ensure_ascii=False, sort_keys=True, separators=(',', ':')) + '\n')
     dd = os.path.join(root, 'data', 'diets')
     for sub in sorted(os.listdir(dd)) if os.path.isdir(dd) else []:
         for fn in sorted(os.listdir(os.path.join(dd, sub))):
