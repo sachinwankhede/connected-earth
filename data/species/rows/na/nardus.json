@@ -9,5 +9,6 @@
  "about": "Nardus is a genus of plants belonging to the grass family, containing the single species Nardus stricta, known as matgrass. It is placed in its own tribe Nardeae within the subfamily Pooideae.",
  "sid": "nardus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }

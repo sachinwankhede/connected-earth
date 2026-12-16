@@ -15486,6 +15486,19 @@
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
 "source": "osm"
 },
+"whpyrenees": {
+"built": "2026-12-16T20:13:05.712323+00:00",
+"checkedAt": "2026-12-16T20:13:05.712323+00:00",
+"inputs": {
+"lat": 42.7,
+"lon": 0.0,
+"name": "Pyrénées - Mont Perdu"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=10036292",
+"source": "osm"
+},
 "whsalonga": {
 "built": "2026-12-14T03:47:43.059846+00:00",
 "checkedAt": "2026-12-14T03:47:43.059846+00:00",
@@ -15756,6 +15769,19 @@
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
 "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=404784",
+"source": "osm"
+},
+"whvizcaino": {
+"built": "2026-12-16T20:13:05.712323+00:00",
+"checkedAt": "2026-12-16T20:13:05.712323+00:00",
+"inputs": {
+"lat": 27.7,
+"lon": -114.0,
+"name": "Whale Sanctuary of El Vizcaíno"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=9360874",
 "source": "osm"
 },
 "whwoodbuffalo": {
@@ -16999,6 +17025,19 @@
 "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=555716",
 "source": "osm"
 },
+"xlaos": {
+"built": "2026-12-16T20:13:05.712323+00:00",
+"checkedAt": "2026-12-16T20:13:05.712323+00:00",
+"inputs": {
+"lat": 20.2,
+"lon": 103.5,
+"name": "Nam Et-Phou Louey National Protected Area"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=6247440",
+"source": "osm"
+},
 "xlatvia": {
 "built": "2026-11-16T09:42:09.820655+00:00",
 "checkedAt": "2026-11-16T09:42:09.820655+00:00",
@@ -17169,6 +17208,19 @@
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
 "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=1707121",
+"source": "osm"
+},
+"xsaudi": {
+"built": "2026-12-16T20:13:05.712323+00:00",
+"checkedAt": "2026-12-16T20:13:05.712323+00:00",
+"inputs": {
+"lat": 16.7,
+"lon": 42.1,
+"name": "Farasan Islands Marine Reserve"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=12430369",
 "source": "osm"
 },
 "xsenegal": {
@@ -17515,6 +17567,19 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"source": "osm"
+},
+"xvanuatu": {
+"built": "2026-12-16T20:13:05.712323+00:00",
+"checkedAt": "2026-12-16T20:13:05.712323+00:00",
+"inputs": {
+"lat": -15.4,
+"lon": 166.8,
+"name": "Espiritu Santo Highland Forest"
+},
+"licence": "ODbL 1.0",
+"licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=2260044",
 "source": "osm"
 },
 "xzambia": {

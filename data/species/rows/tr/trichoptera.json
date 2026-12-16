@@ -8,5 +8,6 @@
  "about": "The caddisflies (order Trichoptera) are a group of insects with aquatic larvae and terrestrial adults.",
  "sid": "trichoptera",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "stage": "pilot"
 }
