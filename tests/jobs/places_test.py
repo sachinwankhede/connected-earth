@@ -324,6 +324,14 @@ class Admission(Base):
             self.assertFalse(os.path.exists(os.path.join(self.d, 'data/held/p1.json')))
             self.fail('not held: %s' % r)
 
+    def test_taking_out_species_may_not_take_the_last_sun_or_decomposer_node_with_them(self):   # 16 Dec, #1138: a resource whose only links were to the dropped plants went with them and the place failed the gate
+        self.pl.tab['sun-x'] = {'sk': 'resource', 'cat': 'abiotic'}; self.pl.tab['dec-x'] = {'sk': 'resource', 'cat': 'decomp'}
+        e = {'id': 'pz', 'nodes': [{'id': 'sun', 'sp': 'sun-x'}, {'id': 'dec', 'sp': 'dec-x'}, {'id': 'a', 'sp': 'ss00-x'}, {'id': 'b', 'sp': 'ss01-x'}, {'id': 'c', 'sp': 'ss02-x'}],
+             'raw': [['sun', 'a'], ['a', 'b'], ['b', 'dec'], ['b', 'c'], ['c', 'dec']]}
+        self.pl.places['pz'] = e
+        ch, err = self.pl.without('pz', ['ss00-x']); self.assertIsNone(ch); self.assertIn('abiotic', err)   # sun only fed a
+        ch, err = self.pl.without('pz', ['ss02-x']); self.assertIsNone(err); self.assertIn('dec', {n['id'] for n in ch['nodes']})   # dec still has a link to b
+
     def test_a_main_place_may_not_use_a_pilot_species_row(self):   # owner 12 Dec (#1443)
         row = dict(RT.row('ss00-x', 'Species 0', 'Species page 0', latin='Specius n0', tl=1), stage='pilot'); RT.w(self.d, 'data/species/rows/ss/ss00-x.json', row, indent=1); self.pl = P.Places(self.d)
         main = dict(self.pl.places['p1'], stage=None); main.pop('stage')
