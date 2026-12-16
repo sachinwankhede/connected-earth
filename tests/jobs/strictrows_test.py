@@ -17,7 +17,10 @@ with tempfile.TemporaryDirectory() as r:
     w(r, 'data/diets/aa/aa-bad.json', {'sid': 'aa-bad', 'prey': {'bb-good': {'k': 'e'}}}, separators=(',', ':'))
     w(r, 'data/species/taxonomy.json', {'aa-bad': {'a': 1}, 'bb-good': {'a': 2}}, separators=(',', ':'))
     w(r, 'data/species/conservation_asked.json', ['aa-bad', 'bb-good'], separators=(',', ':'))
+    w(r, 'data/place_inputs/p1.json', {'area': {'aa-bad': 'gbif', 'bb-good': 'gbif'}, 'species': ['aa-bad', 'bb-good'], 'web': 'x'}, sort_keys=True, separators=(',', ':'))
     go, kept = SR.apply(r, {'aa-bad', 'cc-jny'})
+    pi = json.load(open(os.path.join(r, 'data/place_inputs/p1.json')))
+    assert pi['area'] == {'bb-good': 'gbif'} and pi['species'] == ['bb-good'] and pi['web'] == 'x', pi   # the removed row's area record goes with it (#1706)
     assert go == ['aa-bad'] and list(kept) == ['cc-jny'], (go, kept)
     pl = json.load(open(os.path.join(r, 'data/places/p1.json')))
     assert 'n1' not in [n['id'] for n in pl['nodes']] and len(pl['nodes']) == 14 and ['n1', 'n2'] not in pl['raw'] and ['n2', 'n3'] in pl['raw'] and list(pl['ev']) == ['n2>n3'], pl
