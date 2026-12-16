@@ -128,7 +128,6 @@ class Rows:
         if old is None or changed & {'sk', 'cat', 'latin'}:
             if sk == 'resource' and new.get('cat') not in ('abiotic', 'decomp'): add('R9', 'a resource row needs cat abiotic or decomp')
             if sk in ('taxon', 'group') and (new.get('cat') or not new.get('latin')): add('R9', 'a taxon or group row needs a Latin name and no cat')
-        if old is None and sk in ('taxon', 'group') and new.get('sid') != species.slug(new.get('latin') or ''): add('R12', 'sid %r is not the slug of the Latin name' % new.get('sid'))
         if (old is None or 'about' in changed) and not new.get('about'): add('R8', 'no summary (about)')
         if (old is None or 'name' in changed) and not new.get('name'): add('R5', 'a row needs a name')
         elif old is None or 'name' in changed:

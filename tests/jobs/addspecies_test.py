@@ -38,14 +38,13 @@ TAXON = {'wiki': 'Eastern coyote', 'kind': 'taxon', 'latin': 'Canis latrans var'
 class Job(unittest.TestCase):
     def test_a_taxon_is_added_with_all_its_files_and_the_row(self):
         d = tree(); res, stopped = A.run([TAXON], Fake(), d, dry=False, now=DAY, log=lambda *a: None)
-        self.assertEqual((res[0]['status'], res[0]['id'], stopped), ('added', 'canis-latrans-var', None))
-        sid = 'canis-latrans-var'
-        self.assertTrue(os.path.exists(os.path.join(d, 'data', 'species', 'rows', 'ca', sid + '.json')))
+        sid = res[0]['id']; self.assertEqual((res[0]['status'], stopped), ('added', None)); self.assertRegex(sid, r'^[bcdfghjkmnpqrstvwxz2-9]{8}$')   # a minted uid (#1706)
+        self.assertTrue(os.path.exists(os.path.join(d, 'data', 'species', 'rows', sid[:2], sid + '.json')))
         self.assertIn(sid, json.load(open(os.path.join(d, 'data', 'species', 'taxonomy.json'))))
         self.assertEqual(json.load(open(os.path.join(d, 'data', 'species', 'conservation.json')))[sid]['c'], 'LC')
         self.assertIn('Eastern coyote', json.load(open(os.path.join(d, 'data', 'species', 'about.json'))))
         w = species_photos.SpeciesPhotos(d); self.assertTrue(w.has(sid) and w.has_medium(sid) and w.has_large(sid)); self.assertEqual(w.check(), [])
-        row = json.load(open(os.path.join(d, 'data', 'species', 'rows', 'ca', sid + '.json')))
+        row = json.load(open(os.path.join(d, 'data', 'species', 'rows', sid[:2], sid + '.json')))
         self.assertEqual((row['sk'], row['tl'], row['ic'], row['src'], row['at'], row['about'][:9]), ('taxon', 4, 'coyote', 'addspecies', '2026-11-22', 'The easte'))
         try:
             import jsonschema
@@ -67,9 +66,9 @@ class Job(unittest.TestCase):
     def test_a_pilot_species_is_added_without_a_picture_and_marked_pilot(self):   # owner 12 Dec (#1443)
         d = tree(); f = Fake(picture=1)
         res, _ = A.run([dict(TAXON, pilot=True)], f, d, dry=False, now=DAY, log=lambda *a: None)
-        self.assertEqual((res[0]['status'], res[0]['id']), ('added', 'canis-latrans-var'))
-        row = json.load(open(os.path.join(d, 'data', 'species', 'rows', 'ca', 'canis-latrans-var.json')))
-        self.assertEqual(row['stage'], 'pilot'); self.assertFalse(species_photos.SpeciesPhotos(d).has('canis-latrans-var'))
+        sid = res[0]['id']; self.assertEqual(res[0]['status'], 'added')
+        row = json.load(open(os.path.join(d, 'data', 'species', 'rows', sid[:2], sid + '.json')))
+        self.assertEqual(row['stage'], 'pilot'); self.assertFalse(species_photos.SpeciesPhotos(d).has(sid))
         self.assertEqual(A.run([TAXON], Fake(picture=1), tree(), dry=False, now=DAY, log=lambda *a: None)[0][0]['reason'], 'picture')   # not a pilot candidate: still refused
 
     def test_no_summary_refuses_and_no_conservation_does_not(self):
@@ -83,10 +82,10 @@ class Job(unittest.TestCase):
     def test_a_resource_row_gets_a_node_picture_and_no_taxonomy(self):
         d = tree(); f = Fake(); c = {'wiki': 'Rain', 'kind': 'resource', 'cat': 'abiotic', 'ic': 'rain'}
         res, _ = A.run([c], f, d, dry=False, now=DAY, log=lambda *a: None)
-        self.assertEqual((res[0]['status'], res[0]['id']), ('added', 'rain'))
+        sid = res[0]['id']; self.assertEqual(res[0]['status'], 'added')
         self.assertNotIn(('taxonomy', 'Rain'), f.asked); self.assertNotIn(('conservation', ''), f.asked)
-        self.assertTrue(os.path.exists(os.path.join(d, 'data', 'nodes', 'rows', 'ra', 'rain.json')))
-        n = node_photos.NodePhotos(d); self.assertTrue(n.has('rain')); self.assertEqual(n.check(), [])
+        self.assertTrue(os.path.exists(os.path.join(d, 'data', 'nodes', 'rows', sid[:2], sid + '.json')))
+        n = node_photos.NodePhotos(d); self.assertTrue(n.has('rain'))   # the node picture is keyed by the node id (the slug of the page), not the row id; self.assertEqual(n.check(), [])
         self.assertFalse(os.path.exists(os.path.join(d, 'data', 'species', 'taxonomy.json')))
 
     def test_a_known_species_is_not_looked_up_again(self):

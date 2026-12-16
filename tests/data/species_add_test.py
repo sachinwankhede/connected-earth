@@ -50,17 +50,18 @@ class Identify(Base):
         # `macrotermes` was a resource row for the page Termite; the page Macrotermes is another article and gets the next free id (the dry run of 22 Nov said "exists")
         self.rows.create(row('', 'Termites & fungi', 'Termite', sk='resource', cat='decomp', tl=0, sid='macrotermes'))
         i = self.rows.identify('Macrotermes', 'resource', '', 'Macrotermes')
-        self.assertEqual(i['status'], 'new'); self.assertEqual(self.rows.new_sid('resource', '', 'Macrotermes'), 'macrotermes-2')
-        self.assertEqual(self.rows.new_sid('taxon', 'canis lupus', 'Wolf'), 'canis-lupus')
+        self.assertEqual(i['status'], 'new')
+        a, b = self.rows.new_sid('resource', '', 'Macrotermes'), self.rows.new_sid('taxon', 'canis lupus', 'Wolf')   # minted uids: 8 characters, not the name, not a row
+        for x in (a, b): self.assertRegex(x, r'^[bcdfghjkmnpqrstvwxz2-9]{8}$'); self.assertNotIn(x, self.rows.tab)
 
     def test_same_gbif_key_is_the_same_row(self):
         self.rows.taxonomy['canis-latrans'] = {'key': 5219243}; self.rows._index()
         i = self.rows.identify('Prairie wolf', 'taxon', 'canis lupus latrans', gbif=5219243)
         self.assertEqual((i['status'], i['sid'], i['by']), ('exists', 'canis-latrans', 'gbif'))
 
-    def test_same_id_is_never_a_second_row(self):
+    def test_same_latin_name_is_never_a_second_row(self):
         i = self.rows.identify('Some other page', 'taxon', 'Canis latrans')
-        self.assertEqual((i['status'], i['sid'], i['by']), ('exists', 'canis-latrans', 'id'))
+        self.assertEqual((i['status'], i['sid'], i['by']), ('exists', 'canis-latrans', 'latin'))
 
     def test_two_tests_naming_different_rows_is_a_conflict_naming_both(self):
         self.rows.create(row('canis lupus', 'Wolf', 'Wolf')); self.rows.taxonomy['canis-lupus'] = {'key': 1}; self.rows._index()
@@ -74,7 +75,7 @@ class Create(Base):
                     row('x y', 'X', 'X', about=''),                                      # no summary
                     row('a b', 'A', 'Coyote'),                                           # page of another row of this kind
                     row('', 'Rain', 'Rain', sk='resource', tl=0, sid='rain'),            # resource without cat
-                    row('c d', 'C', 'C', sid='wrong-id'),                                # sid is not the slug of the Latin name
+                    row('c d', 'C', 'C', sid='Wrong Id'),                                # not an id (an id is lowercase letters, digits and dashes)
                     row('e f', 'E', 'E', extra=1)):                                      # field the schema refuses
             with self.assertRaises(ValueError): self.rows.create(bad)
         self.assertEqual(species_files(self.d), before)
@@ -127,7 +128,7 @@ class Ensure(Base):
         c = {'wiki': 'Rain', 'kind': 'resource', 'name': 'Rain'}
         def gather(c, sid):
             return {'picture': {'result': 'found'}, 'summary': {'result': 'found'}, 'taxonomy': {'result': 'skipped'}}, row('', 'Rain', 'Rain', sk='resource', cat='abiotic', tl=0, sid=sid), lambda: None
-        self.assertEqual(self.rows.ensure(c, gather, self.ledger, DAY)['id'], 'rain')
+        sid = self.rows.ensure(c, gather, self.ledger, DAY)['id']; self.assertRegex(sid, r'^[bcdfghjkmnpqrstvwxz2-9]{8}$')   # a minted uid, not the name (#1706)
 
     def test_a_conflict_is_refused_with_both_rows_named(self):
         self.rows.create(row('canis lupus', 'Wolf', 'Wolf')); self.rows.taxonomy['canis-lupus'] = {'key': 1}; self.rows._index()
