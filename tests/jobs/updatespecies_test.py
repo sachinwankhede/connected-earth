@@ -98,6 +98,7 @@ class Repage(PT.Base):
         for src in (self.Src('Silver fir is a common name for multiple trees and may refer to: the following.'), self.Src('A long text about another animal that never names the species at all here.', lat), self.Src('The %s is a species of tree that grows in cool damp woods across the region.' % lat.split()[-1], 'Other taxon')):
             r = U.run(self.d, [{'sid': 'ss00-x', 'page': 'Wrong page'}], dry=False, src=src)[0]
             self.assertEqual(r['status'], 'refused', r)
+        self.assertIn('it starts: A long text', r['errors'][0]) if 'another animal' in src.t else None   # a refusal shows how the text begins
         self.assertEqual(json.dumps(self.row(), sort_keys=True), before)
         self.assertEqual(U.run(self.d, [{'sid': 'nosuchrow', 'page': 'X'}], dry=True, src=self.Src('x'))[0]['status'], 'refused')
 

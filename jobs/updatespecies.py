@@ -62,7 +62,7 @@ def repage(root, sid, page, dry, src=None):
     text, raw, why = s.summary(page)
     if not text: return refuse('the page %r gives no summary: %s' % (page, why))
     if row.get('sk') == 'taxon':
-        if not A.names_species(text, row.get('latin')): return refuse('the summary of %r never names %s: a genus or neighbouring page' % (page, row.get('latin')))
+        if not A.names_species(text, row.get('latin')): return refuse('the summary of %r never names %s: a genus or neighbouring page (it starts: %s)' % (page, row.get('latin'), text[:140]))   # the start of the text, so a refusal can be judged without opening the page
         got = s.latin(page)
         if got and (row.get('latin') or '').strip().lower() != got.strip().lower(): return refuse('the page %r is about %s, not %s' % (page, got, row.get('latin')))
     if not dry: A._merge(os.path.join(root, 'data', 'species', 'about.json'), page, raw, indent=None, sort=False)
