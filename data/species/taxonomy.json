@@ -98,17 +98,17 @@
 "src": "gbif"
 },
 "234grtw6": {
-"at": "2026-11-04",
+"at": "2026-12-17",
 "class": "Mammalia",
 "conf": 100,
 "family": "Cervidae",
-"gname": "Cervus canadensis Erxleben, 1777",
-"key": 8600904,
+"gname": "Cervus elaphus canadensis Erxleben, 1777",
+"key": 4262380,
 "kingdom": "Animalia",
-"match": "higher-rank",
+"match": "exact",
 "order": "Artiodactyla",
 "phylum": "Chordata",
-"rank": "SPECIES",
+"rank": "SUBSPECIES",
 "src": "gbif"
 },
 "234k6qzq": {
@@ -3873,12 +3873,12 @@
 "src": "gbif"
 },
 "3bp7mmmp": {
-"at": "2026-12-12",
+"at": "2026-12-17",
 "class": "Malacostraca",
 "conf": 100,
 "family": "Munididae",
-"gname": "Munida gregaria (Fabricius, 1793)",
-"key": 4311105,
+"gname": "Grimothea gregaria (Fabricius, 1793)",
+"key": 4311112,
 "kingdom": "Animalia",
 "match": "exact",
 "order": "Decapoda",
@@ -4083,12 +4083,12 @@
 "src": "gbif"
 },
 "3d83pwg8": {
-"at": "2026-11-04",
+"at": "2026-12-17",
 "class": "Mammalia",
 "conf": 100,
 "family": "Felidae",
-"gname": "Caracal aurata (Temminck, 1827)",
-"key": 5787236,
+"gname": "Profelis aurata (Temminck, 1827)",
+"key": 5219401,
 "kingdom": "Animalia",
 "match": "exact",
 "order": "Carnivora",
@@ -4461,12 +4461,12 @@
 "src": "gbif"
 },
 "3js3p8kk": {
-"at": "2026-11-04",
+"at": "2026-12-17",
 "class": "Aves",
 "conf": 100,
 "family": "Fringillidae",
-"gname": "Drepanis coccinea (G.Forster, 1780)",
-"key": 8070758,
+"gname": "Vestiaria coccinea (G.Forster, 1780)",
+"key": 5231615,
 "kingdom": "Animalia",
 "match": "exact",
 "order": "Passeriformes",
@@ -5533,12 +5533,12 @@
 "src": "gbif"
 },
 "3vbr3g9b": {
-"at": "2026-11-04",
+"at": "2026-12-17",
 "class": "Magnoliopsida",
-"conf": 98,
+"conf": 99,
 "family": "Burseraceae",
-"gname": "Dacryodes edulis (G.Don) H.J.Lam",
-"key": 3190456,
+"gname": "Pachylobus edulis G.Don",
+"key": 3993252,
 "kingdom": "Plantae",
 "match": "exact",
 "order": "Sapindales",
@@ -6729,7 +6729,7 @@
 "src": "gbif"
 },
 "4953vqx7": {
-"at": "2026-11-04",
+"at": "2026-12-17",
 "class": "Mammalia",
 "conf": 99,
 "family": "Canidae",
@@ -9867,12 +9867,12 @@
 "src": "gbif"
 },
 "5ms9wgrw": {
-"at": "2026-11-04",
+"at": "2026-12-17",
 "class": "Mammalia",
 "conf": 100,
 "family": "Tapiridae",
-"gname": "Tapirus bairdii (Gill, 1865)",
-"key": 2440897,
+"gname": "Tapirella bairdii (Gill, 1865)",
+"key": 8395500,
 "kingdom": "Animalia",
 "match": "exact",
 "order": "Perissodactyla",
