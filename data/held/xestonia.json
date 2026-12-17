@@ -4,19 +4,19 @@
 {
 "desc": "Bog moss that builds the wet peat of raised bogs such as Kuresoo, the best-known bog in the park.",
 "id": "sphagnum",
-"sp": "sphagnum",
+"sp": "sxndzq8k",
 "xh": 0.15
 },
 {
 "desc": "Sedges of the riverside meadows that spend each spring under floodwater and feed many grazers.",
 "id": "sedge",
-"sp": "carex",
+"sp": "csgm2433",
 "xh": 0.38
 },
 {
 "desc": "Waterside trees and shrubs; willow is a staple food and building material for beavers.",
 "id": "willow",
-"sp": "salix",
+"sp": "3nfk2tkp",
 "xh": 0.85
 }
 ],

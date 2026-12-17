@@ -1,0 +1,13 @@
+{
+ "latin": "Acanthaster planci",
+ "name": "Crown-of-thorns starfish",
+ "tl": 3,
+ "wiki": "Crown-of-thorns starfish",
+ "desc": "A starfish that eats hard coral polyps. Outbreaks can strip large areas of living coral.",
+ "ic": "starfish",
+ "about": "The crown-of-thorns starfish is a large starfish that preys upon hard coral polyps.",
+ "sid": "cf2cg3cx",
+ "sk": "taxon",
+ "src": "legacy",
+ "was": "acanthaster-planci"
+}

@@ -15,19 +15,19 @@
 {
 "desc": "Tiny zooplankton that graze algae in lakes and feed fish.",
 "id": "daphnia",
-"sp": "daphnia",
+"sp": "h5sthx2d",
 "xh": 0.9
 },
 {
 "desc": "A largely carrion-eating mustelid that follows wolves to scavenge their kills but can also take large prey.",
 "id": "wolverine",
-"sp": "gulo-gulo",
+"sp": "kdkjvpxb",
 "xh": 0.74
 },
 {
 "desc": "A pack hunter of large hoofed animals such as wild reindeer and wild sheep.",
 "id": "wolf",
-"sp": "canis-lupus",
+"sp": "33g3nxxc",
 "xh": 0.2
 }
 ],

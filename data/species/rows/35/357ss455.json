@@ -1,0 +1,13 @@
+{
+ "latin": "Lepus arcticus",
+ "name": "Arctic hare",
+ "tl": 2,
+ "wiki": "Arctic hare",
+ "desc": "A large hare of the tundra that browses low plants such as heather and willow.",
+ "ic": "quad",
+ "about": "The Arctic hare is a species of hare highly adapted to living in the Arctic tundra and other icy biomes.",
+ "sid": "357ss455",
+ "sk": "taxon",
+ "src": "legacy",
+ "was": "lepus-arcticus"
+}

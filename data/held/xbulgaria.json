@@ -20,25 +20,25 @@
 {
 "desc": "The high meadows above the tree line, where the park's 1,315 plant species include many endemics. Chamois graze them in summer.",
 "id": "meadow",
-"sp": "festuca",
+"sp": "9fds233f",
 "xh": 0.8
 },
 {
 "desc": "A small woodland deer that browses leaves, shoots and berries in the park's forests.",
 "id": "roe",
-"sp": "capreolus-capreolus",
+"sp": "q3f7jrrb",
 "xh": 0.24
 },
 {
 "desc": "A large grazer and browser of forest and meadow, listed among the park's mammals of highest conservation value.",
 "ic": "elk",
 "id": "reddeer",
-"sp": "cervus-elaphus",
+"sp": "bbvsnms3",
 "xh": 0.4
 },
 {
 "id": "marten",
-"sp": "martes-foina",
+"sp": "pp5wxgzx",
 "xh": 0.22
 },
 {

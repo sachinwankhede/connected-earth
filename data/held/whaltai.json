@@ -4,22 +4,22 @@
 {
 "desc": "Grasses and sedges of the steppe and alpine meadows, the main food of the wild sheep, goats and small grazers.",
 "id": "grass",
-"sp": "festuca",
+"sp": "9fds233f",
 "xh": 0.64
 },
 {
 "id": "argali",
-"sp": "ovis-ammon",
+"sp": "333gdpwp",
 "xh": 0.22
 },
 {
 "id": "pika",
-"sp": "ochotona-alpina",
+"sp": "ptfq742w",
 "xh": 0.64
 },
 {
 "id": "vole",
-"sp": "microtus-gregalis",
+"sp": "vxnjdm3j",
 "xh": 0.78
 },
 {
@@ -28,7 +28,7 @@
 "no": [
 "badge"
 ],
-"sp": "panthera-uncia",
+"sp": "bt475t88",
 "xh": 0.3
 }
 ],

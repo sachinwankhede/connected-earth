@@ -3,18 +3,18 @@
 "nodes": [
 {
 "id": "acacia",
-"sp": "vachellia",
+"sp": "9r6t47jx",
 "xh": 0.87
 },
 {
 "id": "jird",
-"sp": "meriones-tristrami",
+"sp": "hq27zvn7",
 "xh": 0.38
 },
 {
 "desc": "The area's top predator. It takes ibex and smaller prey such as rodents and birds, and eats carrion. Wolves in Jordan are persecuted for killing livestock.",
 "id": "wolf",
-"sp": "canis-lupus-arabs",
+"sp": "9cz4zfhn",
 "xh": 0.3
 }
 ],

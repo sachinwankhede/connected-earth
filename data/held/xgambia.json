@@ -3,25 +3,25 @@
 "nodes": [
 {
 "id": "mitra",
-"sp": "mitragyna",
+"sp": "8hxzfvz9",
 "xh": 0.56
 },
 {
 "id": "manatee",
-"sp": "trichechus-senegalensis",
+"sp": "79cfdzfk",
 "xh": 0.61
 },
 {
 "desc": "River fish that feed on plants and algae. They are the main prey for fish-eating birds and reptiles.",
 "id": "tilapia",
-"sp": "oreochromis",
+"sp": "9tsj96zr",
 "xh": 0.89
 },
 {
 "desc": "Hunts fish from a perch over open water, also takes waterbirds, and will eat carrion.",
 "ic": "osprey",
 "id": "eagle",
-"sp": "haliaeetus-vocifer",
+"sp": "dqjwpmsv",
 "xh": 0.2
 }
 ],

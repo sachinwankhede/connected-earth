@@ -1,0 +1,13 @@
+{
+ "latin": "Puma concolor",
+ "name": "Cougar",
+ "tl": 4,
+ "wiki": "Cougar",
+ "desc": "Puma (Puma concolor): a top predator in this web. Recorded 3 times near the park in GBIF.",
+ "ic": "lion",
+ "about": "The cougar, also called puma, mountain lion, catamount, and panther, is a large small cat native to the Americas.",
+ "sid": "wcsvmj75",
+ "sk": "taxon",
+ "src": "legacy",
+ "was": "puma-concolor"
+}

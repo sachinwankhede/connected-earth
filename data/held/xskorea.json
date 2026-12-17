@@ -4,24 +4,24 @@
 {
 "desc": "A tall wetland grass that forms dense stands along rivers and marshes. Water deer shelter in tall reeds, and red-crowned cranes nest in tall-grass wetlands.",
 "id": "reed",
-"sp": "phragmites",
+"sp": "fh4wdqmk",
 "xh": 0.12
 },
 {
 "id": "rice",
-"sp": "oryza-sativa",
+"sp": "xq6t9j87",
 "xh": 0.37
 },
 {
 "desc": "An omnivorous canid of Korean woods and farmland that eats small animals, plants and carrion.",
 "id": "rdog",
-"sp": "nyctereutes",
+"sp": "685z8h59",
 "xh": 0.28
 },
 {
 "desc": "A small wild cat that hunts rodents and other small animals. Wikipedia notes it occasionally ambushes young cranes in South Korea.",
 "id": "lcat",
-"sp": "prionailurus-bengalensis",
+"sp": "9nc79mvs",
 "xh": 0.64
 }
 ],

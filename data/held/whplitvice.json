@@ -9,28 +9,28 @@
 "nodes": [
 {
 "id": "moss",
-"sp": "bryophyta",
+"sp": "p2tv7d67",
 "xh": 0.6
 },
 {
 "id": "algae",
-"sp": "cyanobacteria",
+"sp": "h9cbqsg2",
 "xh": 0.82
 },
 {
 "id": "gammarus",
-"sp": "gammarus",
+"sp": "w6pgppq9",
 "xh": 0.68
 },
 {
 "id": "caddis",
-"sp": "trichoptera",
+"sp": "2vsqj3j3",
 "xh": 0.86
 },
 {
 "desc": "Hunts mainly roe deer in Europe and also hares. May be pushed to smaller prey where wolves are numerous.",
 "id": "lynx",
-"sp": "lynx-lynx",
+"sp": "npwrrsvx",
 "xh": 0.8
 }
 ],

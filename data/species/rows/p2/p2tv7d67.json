@@ -1,0 +1,14 @@
+{
+ "latin": "Bryophyta",
+ "name": "Moss",
+ "tl": 1,
+ "wiki": "Moss",
+ "desc": "Mosses, with algae and bacteria, give tufa a surface to build on. They help trigger the limestone deposits that form the barriers.",
+ "ic": "sage",
+ "badge": "Ecosystem engineer",
+ "sid": "p2tv7d67",
+ "sk": "taxon",
+ "src": "legacy",
+ "about": "Mosses are small, non-vascular flowerless plants in the taxonomic division Bryophyta (, ) sensu stricto.",
+ "was": "bryophyta"
+}

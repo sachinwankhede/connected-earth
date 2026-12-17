@@ -1,0 +1,13 @@
+{
+ "latin": "Cynoscion nebulosus",
+ "name": "Spotted seatrout",
+ "tl": 3,
+ "wiki": "Spotted seatrout",
+ "desc": "Hunts shrimp, anchovies and small fish in bays and marsh edges.",
+ "ic": "trout",
+ "about": "Spotted seatrout, also known as speckled trout, is a common estuarine fish found in the southern United States along coasts of Gulf of Mexico and the coastal Atlantic Ocean from Maryland to Florida.",
+ "sid": "hgz368q2",
+ "sk": "taxon",
+ "src": "legacy",
+ "was": "cynoscion-nebulosus"
+}

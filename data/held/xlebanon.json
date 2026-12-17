@@ -10,19 +10,19 @@
 {
 "desc": "Browsing by goats on young cedars hinders regeneration of the forest. Jackals and wolves take livestock.",
 "id": "goat",
-"sp": "capra-hircus",
+"sp": "szqpcmwj",
 "xh": 0.7
 },
 {
 "desc": "Small ground forager; GloBI records it eating mice and snakes.",
 "id": "hedgehog",
-"sp": "erinaceus-concolor",
+"sp": "nfzvkrhn",
 "xh": 0.42
 },
 {
 "desc": "Listed among the reserve's mammals. Wolves are the main predator of wild boar and dominate jackals.",
 "id": "wolf",
-"sp": "canis-lupus",
+"sp": "33g3nxxc",
 "xh": 0.3
 }
 ],

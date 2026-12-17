@@ -5,23 +5,23 @@
 "desc": "A shrub of rocky slopes and washes, among the most recorded plants near the park. GloBI records show mule deer eating it.",
 "ic": "sage",
 "id": "plume",
-"sp": "fallugia",
+"sp": "j95qk4dd",
 "xh": 0.3
 },
 {
 "desc": "Cactus pads and fruit are abundant on desert slopes and uplands and give moisture and food to animals such as peccaries.",
 "id": "pear",
-"sp": "opuntia",
+"sp": "7rfs6vkf",
 "xh": 0.9
 },
 {
 "id": "peccary",
-"sp": "dicotyles-tajacu",
+"sp": "v75w43xw",
 "xh": 0.33
 },
 {
 "id": "bullsnake",
-"sp": "pituophis-catenifer-sayi",
+"sp": "47nk3d3b",
 "xh": 0.4
 }
 ],

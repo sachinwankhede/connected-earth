@@ -3,29 +3,29 @@
 "nodes": [
 {
 "id": "westernbrome",
-"sp": "bromus-marginatus",
+"sp": "fxtt7krk",
 "xh": 0.142
 },
 {
 "id": "threadleavedwa",
-"sp": "ranunculus-trichophyllus",
+"sp": "t8trvnzm",
 "xh": 0.572
 },
 {
 "id": "fewfloweredoat",
-"sp": "danthonia-unispicata",
+"sp": "7m5nncx9",
 "xh": 0.715
 },
 {
 "desc": "Clear-winged Grasshopper (Camnula pellucida): eats plants or other primary food sources. Recorded 1 times near the park in GBIF.",
 "id": "clearwingedgra",
-"sp": "camnula",
+"sp": "8qfcvw8m",
 "xh": 0.5
 },
 {
 "desc": "Mountain Goat (Oreamnos americanus): eats plants or other primary food sources. Recorded 1 times near the park in GBIF.",
 "id": "mountaingoat",
-"sp": "oreamnos-americanus",
+"sp": "fr5qxqpb",
 "xh": 0.787
 }
 ],

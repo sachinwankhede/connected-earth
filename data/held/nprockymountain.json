@@ -4,13 +4,13 @@
 {
 "desc": "Streamside shrubs of the montane valleys. The park page says elk overgrazing has damaged riparian areas, so some wetlands are fenced to let willows recover.",
 "id": "willow",
-"sp": "salix",
+"sp": "3nfk2tkp",
 "xh": 0.1
 },
 {
 "desc": "Meadow and tundra grasses and sedges. Year-round food for elk, and pikas and marmots eat them too.",
 "id": "sedges",
-"sp": "carex",
+"sp": "csgm2433",
 "xh": 0.7
 }
 ],

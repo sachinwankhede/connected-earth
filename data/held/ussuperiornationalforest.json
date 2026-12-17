@@ -3,29 +3,29 @@
 "nodes": [
 {
 "id": "bluebead",
-"sp": "clintonia-borealis",
+"sp": "8584kz9s",
 "xh": 0.715
 },
 {
 "desc": "Lowbush Blueberry (Vaccinium angustifolium): a plant that turns sunlight into food. Recorded 9 times near the park in GBIF.",
 "id": "lowbushblueber",
-"sp": "vaccinium-angustifolium",
+"sp": "mrktqxs5",
 "xh": 0.858
 },
 {
 "desc": "Sanderson Bumble Bee (Bombus sandersoni): eats plants or other primary food sources. Recorded 4 times near the park in GBIF.",
 "id": "sandersonbumbl",
-"sp": "bombus-sandersoni",
+"sp": "5hdf2crz",
 "xh": 0.285
 },
 {
 "id": "rannochlooper",
-"sp": "macaria-brunneata",
+"sp": "q6vknrzj",
 "xh": 0.428
 },
 {
 "id": "rockvole",
-"sp": "microtus-chrotorrhinus",
+"sp": "3v5rw94p",
 "xh": 0.572
 }
 ],

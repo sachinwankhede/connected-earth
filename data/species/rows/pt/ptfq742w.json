@@ -1,0 +1,14 @@
+{
+ "latin": "Ochotona alpina",
+ "name": "Alpine pika",
+ "tl": 2,
+ "wiki": "Alpine pika",
+ "desc": "A small lagomorph living among scree and rocks that eats meadow plants. Snow leopards also hunt small mammals such as pikas.",
+ "ic": "vole",
+ "about": "The alpine pika is a species of small mammal in the pika family, Ochotonidae.",
+ "sid": "ptfq742w",
+ "sk": "taxon",
+ "src": "legacy",
+ "stage": "pilot",
+ "was": "ochotona-alpina"
+}
