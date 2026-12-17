@@ -213,7 +213,6 @@ class LatinFromPage(unittest.TestCase):
         self.assertTrue(A.names_species('Carex glacialis is a sedge.', 'Carex glacialis')); self.assertFalse(A.names_species('Carex is a genus.', 'Carex glacialis'))
         self.assertTrue(A.names_species('Carex is a genus.', 'Carex')); self.assertTrue(A.names_species('anything', ''))
 
-if __name__ == '__main__': unittest.main()
 
 
 class Trophic(unittest.TestCase):
@@ -256,3 +255,25 @@ class NameAtAdd(unittest.TestCase):   # #1061: a new row's name is checked when 
         d = tree(); self.add(('same', 'Coyote', ''), dict(TAXON, name='Coyote'), d)
         name, rec = self.add(('change', 'Coyote', 'label'), {'wiki': 'Canis latrans minor', 'kind': 'taxon', 'latin': 'Canis latrans minor', 'tl': 4}, d)
         self.assertEqual((name, rec[0]), ('Canis latrans minor', 'change'))
+
+
+class SummaryFetch(unittest.TestCase):   # 17 Dec, #1600: Eleocharis macrostachya answers an empty extract to a sentence count and a real one to a length
+    def src(self, answers):
+        class Wm:
+            calls = []
+            def get(self, url):
+                Wm.calls.append(url); key = 'exchars' if 'exchars' in url else 'exsentences'
+                return {'query': {'pages': {'1': {'pageid': 1, 'title': 'T', 'extract': answers.get(key, '')}}}}
+        o = object.__new__(A.Sources); o.wm = Wm(); return o, Wm
+
+    def test_an_empty_sentence_extract_is_asked_again_by_length(self):
+        o, Wm = self.src({'exchars': 'Eleocharis macrostachya is a species of spikesedge known by the common name pale spikerush.'})
+        text, raw, why = o.summary('Eleocharis macrostachya'); self.assertTrue(text and not why, (text, why)); self.assertEqual(len(Wm.calls), 2)
+
+    def test_a_first_answer_that_has_text_is_used_and_a_page_empty_both_ways_still_has_no_text(self):
+        o, Wm = self.src({'exsentences': 'Abies alba is a fir native to the mountains of Europe.'})
+        self.assertTrue(o.summary('Abies alba')[0]); self.assertEqual(len(Wm.calls), 1)
+        o, Wm = self.src({}); self.assertEqual(o.summary('Empty')[2], 'the page has no text')
+
+
+if __name__ == '__main__': unittest.main()

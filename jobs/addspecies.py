@@ -69,10 +69,14 @@ class Sources:
         return (rec, '') if ok else (None, rec['why'])
 
     def summary(self, title):
-        """(clean text, raw extract, why): the first two sentences of the page after redirects, cleaned as species.about() does."""
-        d = self.wm.get('https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&exsentences=2&redirects=1&format=json&titles=' + urllib.parse.quote(title))
-        pages = ((d or {}).get('query') or {}).get('pages') or {}
-        raw = next((p.get('extract', '') for p in pages.values() if 'missing' not in p), '')
+        """(clean text, raw extract, why): the first two sentences of the page after redirects, cleaned as species.about() does. When the sentence count gives an empty extract for a page that exists (Eleocharis macrostachya, 17 Dec, #1600),
+        the same intro is asked for by length instead, so an extract that the sentence counter cannot split is still found."""
+        raw = ''
+        for count in ('exsentences=2', 'exchars=600'):
+            d = self.wm.get('https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&%s&redirects=1&format=json&titles=%s' % (count, urllib.parse.quote(title)))
+            pages = ((d or {}).get('query') or {}).get('pages') or {}
+            raw = next((p.get('extract', '') for p in pages.values() if 'missing' not in p), '')
+            if (raw or '').strip(): break
         return summary_of(raw)
 
     def latin(self, title):
