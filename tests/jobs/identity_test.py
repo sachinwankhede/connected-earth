@@ -17,4 +17,18 @@ new = {'w': ['Q9', 'Q2', 'Canis anthus', 'taxon', ''], 'x': ['Q3', 'Q2', 'Ficus'
 assert ID.taxon_changes(old, new) == {'w': ['Canis lupaster', 'Canis anthus']}, ID.taxon_changes(old, new)
 assert ID.taxon_changes(None, new) == {}
 assert ID.shared_items({'a': ['Q1', '', 'X', 'taxon', ''], 'b': ['Q1', '', 'X', 'taxon', ''], 'c': ['Q2', '', 'Y', 'taxon', ''], 'd': ['', '', '', 'taxon', 'no page'], 'e': ['', '', '', 'taxon', 'no page']}) == {'Q1': ['a', 'b']}
+# GBIF names (#1760): an accepted usage answers for itself, a synonym answers with its accepted usage, an unanswered key keeps its old answer, the clock stops the run
+G = {'https://api.gbif.org/v1/species/1': {'key': 1, 'canonicalName': 'Canis lupus', 'taxonomicStatus': 'ACCEPTED'},
+     'https://api.gbif.org/v1/species/2': {'key': 2, 'canonicalName': 'Canis anthus', 'taxonomicStatus': 'SYNONYM', 'acceptedKey': 3},
+     'https://api.gbif.org/v1/species/3': {'key': 3, 'canonicalName': 'Canis lupaster', 'taxonomicStatus': 'ACCEPTED'}}
+def gget(url):
+    if url not in G: raise RuntimeError('no answer')
+    return G[url]
+n = ID.gbif_names({'a': 1, 'b': 2, 'c': 9}, gget, old={'c': ['Old name', 'ACCEPTED', 9]})
+assert n['a'] == ['Canis lupus', 'ACCEPTED', 1] and n['b'] == ['Canis lupaster', 'SYNONYM', 3] and n['c'] == ['Old name', 'ACCEPTED', 9], n
+ticks = iter(range(0, 100, 10))
+assert list(ID.gbif_names({'a': 1, 'b': 2}, gget, seconds=15, clock=lambda: next(ticks))) == ['a']   # the second row is not asked once 15 s are gone
+rows = [{'sid': 'a', 'sk': 'taxon', 'latin': 'Canis lupus'}, {'sid': 'b', 'sk': 'taxon', 'latin': 'Canis anthus'}, {'sid': 'g', 'sk': 'group', 'latin': 'Termitoidae'}, {'sid': 'h', 'sk': 'taxon', 'latin': 'Helianthus \u00d7 laetiflorus'}]
+assert ID.gbif_changes(rows, dict(n, h=['Helianthus laetiflorus', 'ACCEPTED', 5])) == {'b': ['Canis anthus', 'Canis lupaster', 'SYNONYM']}
+assert ID.to_json({}, {}, '2026-12-17')['rows'] == {} and 'gbif' not in ID.to_json({}, {}, '2026-12-17') and ID.to_json({}, {}, '2026-12-17', n)['gbif'] == n
 print('identity ok')

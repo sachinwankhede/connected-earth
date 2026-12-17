@@ -43,6 +43,35 @@ def decide(rows, get):
         out[r['sid']] = [q, rk, tx, r.get('sk') or '', why]
     return out
 
+GBIF = 'https://api.gbif.org/v1/species/'
+GBIF_SECONDS = 1500   # the job stops asking GBIF after this long and keeps last run's answers for the rest; a weekly run does the whole list over a few runs at worst
+
+def gbif_names(keys, get, old=None, seconds=GBIF_SECONDS, clock=None):
+    """{sid: [accepted canonical name, status, accepted key]} for {sid: GBIF key} (#1760): what GBIF says today about the usage each taxon row was matched to. A synonym answers with the name of its accepted usage.
+    taxonomy.json is written once per row, so a rename after that never reached it. A key GBIF does not answer for keeps last run's answer; rows are asked in turn, oldest answer first, until `seconds` run out."""
+    import time
+    clock = clock or time.time; t0 = clock(); out = dict(old or {})
+    order = sorted(keys, key=lambda k: (k in out, k))   # rows without an answer first
+    for sid in order:
+        if clock() - t0 > seconds: break
+        try:
+            d = get(GBIF + str(keys[sid]))
+            if not isinstance(d, dict) or not d.get('canonicalName'): continue
+            st = d.get('taxonomicStatus') or ''; acc = d.get('acceptedKey') or d.get('key') or keys[sid]
+            name = d['canonicalName']
+            if acc != d.get('key') and st != 'ACCEPTED':
+                a = get(GBIF + str(acc))
+                if isinstance(a, dict) and a.get('canonicalName'): name = a['canonicalName']
+                else: continue
+            out[sid] = [name, st, acc]
+        except Exception: continue   # a row GBIF would not answer for this time keeps its old answer
+    return out
+
+def gbif_changes(rows, names):
+    """{sid: [row's Latin name, GBIF accepted name, status]} for taxon rows whose Latin name (hybrid sign dropped) is not the accepted name GBIF gives today."""
+    norm = lambda x: ' '.join((x or '').replace('\u00d7', ' ').split()).lower()
+    return {r['sid']: [r.get('latin'), names[r['sid']][0], names[r['sid']][1]] for r in rows if r.get('sk') == 'taxon' and r['sid'] in names and norm(r.get('latin')) != norm(names[r['sid']][0])}
+
 def taxon_changes(old, new):
     """{sid: [old taxon name, new taxon name]} for rows whose Wikipedia page now names another taxon than in the last run (#1693: a page that Wikipedia/Wikidata re-filed under another scientific name). Rows missing from either run are not listed."""
     out = {}
@@ -58,7 +87,10 @@ def shared_items(res):
         if v[0]: by.setdefault(v[0], []).append(sid)
     return {q: sorted(s) for q, s in by.items() if len(s) > 1}
 
-def to_json(res, labels, today): return {'asOf': today, 'ranks': labels, 'rows': res}
+def to_json(res, labels, today, gbif=None):
+    d = {'asOf': today, 'ranks': labels, 'rows': res}
+    if gbif: d['gbif'] = gbif   # {sid: [accepted name, status, accepted key]}, from GBIF today (#1760)
+    return d
 
 def main(argv):
     import wm, datetime
@@ -71,11 +103,21 @@ def main(argv):
         out = argv[argv.index('--json') + 1]
         try: old = json.load(open(out, encoding='utf-8')).get('rows')
         except (OSError, ValueError): old = None
+        keys = {}
+        try:
+            tax = json.load(open(os.path.join(ROOT, 'data', 'species', 'taxonomy.json'), encoding='utf-8'))
+            keys = {r['sid']: tax[r['sid']]['key'] for r in rows if r.get('sk') == 'taxon' and (tax.get(r['sid']) or {}).get('key')}
+        except (OSError, ValueError): pass
+        try: oldg = json.load(open(out, encoding='utf-8')).get('gbif')
+        except (OSError, ValueError): oldg = None
+        gb = {} if '--no-gbif' in argv else gbif_names(keys, wm.get, oldg)
+        gch = gbif_changes(rows, gb)
+        print('%d taxon rows whose Latin name is not what GBIF accepts today (of %d answers)%s' % (len(gch), len(gb), ''.join('\n  %s: %s -> %s (%s)' % (k, v[0], v[1], v[2]) for k, v in sorted(gch.items())[:30])))
         ch = taxon_changes(old, res)
         print('%d rows whose page now names another taxon than last run%s' % (len(ch), ''.join('\n  %s: %s -> %s' % (k, v[0], v[1]) for k, v in sorted(ch.items())[:30])))
         sh = shared_items(res)
         print('%d Wikidata items held by more than one row%s' % (len(sh), ''.join('\n  %s: %s' % (q, ' '.join(v)) for q, v in sorted(sh.items())[:30])))
         os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
-        with open(out, 'w', encoding='utf-8') as h: json.dump(to_json(res, labels, datetime.date.today().isoformat()), h, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
+        with open(out, 'w', encoding='utf-8') as h: json.dump(to_json(res, labels, datetime.date.today().isoformat(), gb), h, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
 
 if __name__ == '__main__': main(sys.argv[1:])
