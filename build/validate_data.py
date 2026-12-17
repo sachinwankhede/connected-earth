@@ -248,6 +248,17 @@ def pilot_row_errors(root, sp):
             if used: out.append('place %s is on main but uses pilot species rows: %s' % (f[:-5], ', '.join(used[:5])))
     return out
 
+def main_row_errors(root, sp):
+    """Every species, group and resource row that is not pilot meets the main criteria (owner 13 Dec, #1600): picture, taxonomy (species rows), summary, trophic level (species rows), the one definition `Rows.main_problems`.
+    The dashboard shows the same count; a pilot row may miss any of them."""
+    here = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(os.path.dirname(here), 'lib'))
+    import rows as R
+    w = R.Rows(root); out = []
+    for sid in sorted(k for k, r in sp.items() if r.get('stage') != 'pilot'):
+        why = w.main_problems(sid, cached=True)
+        if why: out.append('row %s (%s) is on main but misses: %s (a row that cannot meet them moves to pilot, owner 12 Dec, #1443)' % (sid, (sp[sid].get('name') or sp[sid].get('latin') or '?')[:40], ', '.join(why)))
+    return out
+
 def unused_row_errors(root, sp, today=None):
     """R10: every row is used by at least one place node, except a new row inside its waiting period."""
     un = unused_rows(root, sp, today)[0]
@@ -285,6 +296,7 @@ def check(root):
     errs += page_errors(root, sp)
     errs += unused_row_errors(root, sp)
     errs += pilot_row_errors(root, sp)
+    errs += main_row_errors(root, sp)
     errs += place_errors(root)
     sids = [v.get('sid') for v in sp.values()]
     if sp and (None in sids or len(set(sids)) != len(sids)): errs.append('species: every row needs its own sid (stable id)')

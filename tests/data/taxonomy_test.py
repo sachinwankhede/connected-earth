@@ -93,7 +93,7 @@ class Validator(unittest.TestCase):
     def tree(self, r):
         put(r, 'data/places/p.json', {}); put(r, 'data/order/0000-main.json', ['p'])
         for sid, latin, sk in (('ab', 'Ab', 'taxon'), ('cd', 'Cd', 'taxon'), ('ef', 'Ef', 'group')):
-            put(r, 'data/species/rows/%s/%s.json' % (sid, sid), {'latin': latin, 'name': latin, 'tl': 2, 'wiki': latin, 'desc': 'd', 'ic': 'x', 'sid': sid, 'sk': sk})
+            put(r, 'data/species/rows/%s/%s.json' % (sid, sid), {'latin': latin, 'name': latin, 'tl': 2, 'wiki': latin, 'desc': 'd', 'ic': 'x', 'sid': sid, 'sk': sk, 'stage': 'pilot'})
     def test_clean(self):
         with tempfile.TemporaryDirectory() as r:
             self.tree(r)
