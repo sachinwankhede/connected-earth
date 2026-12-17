@@ -111,7 +111,22 @@ class Update(Base):
         self.refused(self.rows.update('sunlight', {'sk': 'taxon'}), 'kind')
         self.rows.add(row('grp', 'Group', 'Group page', sk='group', latin='Grp'))
         self.assertEqual(self.rows.update('grp', {'sk': 'taxon'})['status'], 'updated')   # R4a: a group becomes a genus row
-        self.refused(self.rows.update('canis-latrans', {'sk': 'group'}), 'kind')
+        self.assertEqual(self.rows.update('canis-latrans', {'sk': 'group'})['status'], 'updated')   # 17 Dec, #1600: a taxon row that is really a group (Termite, Bamboo) becomes one, and back
+
+    def test_a_taxon_row_becomes_a_group_under_every_group_rule_and_loses_its_taxonomy(self):
+        for n, o in (('taxonomy.json', {'key': 1}), ('taxonomy_manual.json', {'note': 'x'}), ('taxonomy_review.json', {})):
+            w(self.d, 'data/species/' + n, {'canis-latrans': o, 'other': o}, indent=1)
+        self.rows.add(row('termites', 'Termite', 'Termite', latin='Isoptera'))
+        self.assertEqual(self.rows.update('termites', {'sk': 'group', 'cat': 'abiotic'})['reason'], 'R9')   # a group has no cat
+        self.assertEqual(self.rows.update('canis-latrans', {'sk': 'group', 'name': 'Coyote'})['status'], 'updated')
+        self.rows.add(row('twin', 'Twin', 'Twin page', latin='Twin x')); self.rows.add(row('twin-g', 'Twin', 'Twin g', sk='group', latin='Twin g'))
+        self.refused(self.rows.update('twin', {'sk': 'group'}), 'R5a')   # a name another group holds
+        for n in ('taxonomy.json', 'taxonomy_manual.json', 'taxonomy_review.json'):
+            self.assertEqual(sorted(json.load(open(os.path.join(self.d, 'data/species', n)))), ['other'], n)
+        self.assertEqual(self.rows.update('canis-latrans', {'sk': 'taxon'})['status'], 'updated')   # back; the dry run writes nothing
+        w(self.d, 'data/species/taxonomy.json', {'canis-latrans': {'key': 1}}); self.rows.reload()
+        self.assertEqual(self.rows.update('termites', {'sk': 'group'}, dry=True)['status'], 'updated')
+        self.assertEqual(json.load(open(os.path.join(self.d, 'data/species/taxonomy.json'))), {'canis-latrans': {'key': 1}})
 
     def test_an_update_checks_only_what_it_changes(self):
         # a row that already shares a name (an old fault) can still get a new summary: the fix is never blocked by the old fault

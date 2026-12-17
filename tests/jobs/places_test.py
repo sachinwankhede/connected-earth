@@ -358,13 +358,6 @@ class Admission(Base):
         self.assertNotIn('no summary', self.pl.rows.main_problems('rs-a')); self.assertIn('no summary', self.pl.rows.main_problems('rs-b'))
         self.assertEqual(self.pl.rows.main_problems('rs-a', cached=True), self.pl.rows.main_problems('rs-a'))
 
-    def test_a_taxonomy_entry_made_by_hand_counts_though_it_has_no_gbif_key(self):   # 17 Dec, #1600: Termite (an old order name) and Bamboo (a subfamily) are in taxonomy_manual.json
-        self._pilot_row(taxonomy=False)
-        RT.w(self.d, 'data/species/taxonomy.json', {'ss00-x': {'src': 'manual', 'match': 'manual', 'rank': 'ORDER', 'order': 'Blattodea'}}); self.pl = P.Places(self.d)
-        self.assertEqual(self.pl.rows.main_problems('ss00-x'), [])
-        RT.w(self.d, 'data/species/taxonomy.json', {'ss00-x': {'rank': 'ORDER'}}); self.pl = P.Places(self.d)
-        self.assertEqual(self.pl.rows.main_problems('ss00-x'), ['no taxonomy'])   # an entry with neither a key nor the manual source still does not
-
     def test_a_pilot_row_missing_any_main_step_blocks_the_place_and_says_which(self):
         for missing, text in (('picture', 'no picture'), ('taxonomy', 'no taxonomy'), ('about', 'no summary')):
             self._pilot_row(**{missing: False if missing != 'about' else ''}); self.assertEqual(self.pl.rows.main_problems('ss00-x'), [text])
