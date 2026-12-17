@@ -9,5 +9,6 @@
  "sid": "csgm2433",
  "sk": "taxon",
  "src": "legacy",
- "was": "carex"
+ "was": "carex",
+ "stage": "pilot"
 }
