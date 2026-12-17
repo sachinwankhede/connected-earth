@@ -8,7 +8,16 @@ def put(root, rel, obj):
     if isinstance(obj, bytes): open(p, 'wb').write(obj)
     else: json.dump(obj, open(p, 'w'))
 
-SP = {'a b': {'latin': 'A b', 'name': 'AB', 'tl': 2, 'wiki': 'A b', 'desc': 'd', 'ic': 'x', 'sid': 'a-b', 'sk': 'taxon'}}
+SP = {'a b': {'latin': 'A b', 'name': 'AB', 'tl': 2, 'wiki': 'A b', 'desc': 'd', 'ic': 'x', 'sid': 'a-b', 'sk': 'taxon', 'about': 'A b is a plant.'}}
+
+def ready(r, sid='a-b'):
+    """what a main species row needs besides its fields (#1600): a stored picture and a taxonomy entry"""
+    pic = os.path.join(r, 'photos/species_pictures.json'); tax = os.path.join(r, 'data/species/taxonomy.json')
+    for f, k, v in ((pic, sid, {'f': sid + '.webp', 'a': 'A', 'l': 'CC0', 'wiki': 'A b'}), (tax, sid, {'kingdom': 'Plantae', 'rank': 'SPECIES', 'key': 1, 'match': 'exact', 'conf': 99, 'gname': 'A b', 'src': 'gbif', 'at': '2026-12-17'})):
+        o = json.load(open(f)) if os.path.exists(f) else {}
+        o.setdefault(k, v); os.makedirs(os.path.dirname(f), exist_ok=True); json.dump(o, open(f, 'w'))
+    pf = os.path.join(r, 'photos/species', sid + '.webp')
+    if json.load(open(pic))[sid].get('f') == sid + '.webp': os.makedirs(os.path.dirname(pf), exist_ok=True); open(pf, 'wb').write(b'x')
 
 class DataFormat(unittest.TestCase):
     def test_a_species_sid_need_not_be_the_slug_of_its_name(self):   # an id is a uid (#1706)
@@ -29,6 +38,7 @@ class DataFormat(unittest.TestCase):
             put(r, 'data/species/species.json', SP); put(r, 'data/places/p.json', {})
             put(r, 'data/journeys/links.json', {'order': ['p'], 'cross': [{'id': 'j', 'type': 'species', 'title': 'T', 'text': 'x', 'ends': [{'eco': 'p', 'node': 'n'}]}]})
             put(r, 'photos/species_pictures.json', {'a-b': {'f': 'f.webp', 'a': 'Someone', 'l': 'CC BY 4.0', 'wiki': 'A b'}}); put(r, 'photos/species/f.webp', b'x')
+            ready(r)
             self.assertEqual(check(r), ([], []))
     def test_larger_and_tile_species_copies_are_checked(self):
         with tempfile.TemporaryDirectory() as r:
@@ -92,6 +102,7 @@ class DataFormat(unittest.TestCase):
             put(r, 'data/species/species.json', dict(SP, **{'c d': dict(SP['a b'], latin='C d', sid='c-d', wiki='C d')})); put(r, 'data/places/p.json', {})
             put(r, 'data/journeys/links.json', {'order': ['p'], 'cross': [{'id': 'j', 'type': 'species', 'title': 'T', 'text': 'x', 'ends': [{'eco': 'p', 'node': 'n'}]}]})
             put(r, 'photos/species_pictures.json', {'a-b': {'f': 'f.webp', 'a': 'Someone', 'l': 'CC BY 4.0', 'wiki': 'A b'}}); put(r, 'photos/species/f.webp', b'x')
+            ready(r); ready(r, 'c-d')
             self.assertEqual(check(r), ([], []))
             put(r, 'photos/species_large.json', {'a-b': 'f.webp'}); self.assertTrue([e for e in check(r)[0] if 'species_large.json' in e and 'missing' in e])
             put(r, 'photos/species-lg/f.webp', b'x'); put(r, 'photos/species/stray.webp', b'x')
@@ -257,6 +268,21 @@ class UnusedRows(unittest.TestCase):
         json.dump({'id': 'y', 'stage': 'pilot', 'nodes': [{'id': 'n', 'sp': 'lonely'}]}, open(os.path.join(d, 'data/places/y.json'), 'w'))
         self.assertEqual(v.pilot_row_errors(d, sp), [])   # a pilot place may use it
 
+class MainRows(unittest.TestCase):   # owner 13 Dec, #1600: every row that is not pilot meets the main criteria (Rows.main_problems), and a pilot row may miss them
+    def test_a_main_row_missing_a_main_step_is_an_error_and_a_pilot_row_is_not(self):
+        import validate_data as v
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'jobs')); import rows_test as RT
+        d = tempfile.mkdtemp(); RT.build(d)
+        RT.w(d, 'data/species/rows/ss/ss00-x.json', RT.row('ss00-x', 'Species 0', 'Species page 0', latin='Specius n0', tl=1), indent=1)
+        RT.w(d, 'photos/species_pictures.json', {'ss00-x': {'file': 'x', 'author': 'A'}}); RT.w(d, 'data/species/taxonomy.json', {'ss00-x': {'key': 1, 'rank': 'SPECIES'}})
+        import species; sp = species.table(d)
+        self.assertEqual(v.main_row_errors(d, {'ss00-x': sp['ss00-x']}), [])
+        RT.w(d, 'data/species/taxonomy.json', {})
+        self.assertIn('row ss00-x (Species 0) is on main but misses: no taxonomy', ' '.join(v.main_row_errors(d, {'ss00-x': sp['ss00-x']})))
+        self.assertEqual(v.main_row_errors(d, {'ss00-x': dict(sp['ss00-x'], stage='pilot')}), [])   # a pilot row may miss it
+        RT.w(d, 'data/species/taxonomy.json', {'ss00-x': {'key': 1}}); RT.w(d, 'data/species/rows/ss/ss00-x.json', {k: v for k, v in RT.row('ss00-x', 'Species 0', 'Species page 0', latin='Specius n0', tl=1).items() if k != 'about'}, indent=1)
+        self.assertIn('no summary', ' '.join(v.main_row_errors(d, species.table(d))))
+
 class JourneyEnds(unittest.TestCase):
     def test_a_journey_may_not_end_at_a_local_place(self):
         with tempfile.TemporaryDirectory() as r:
@@ -272,6 +298,7 @@ class SchemasAndCrossFileRules(unittest.TestCase):
         put(r, 'data/species/rows/a-/a-b.json', SP['a b'])
     def test_clean_rows_layout(self):
         with tempfile.TemporaryDirectory() as r:
+            ready(r)
             self.tree(r); self.assertEqual(check(r), ([], []))
     def test_species_row_problems(self):
         with tempfile.TemporaryDirectory() as r:
