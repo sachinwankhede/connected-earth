@@ -91,18 +91,17 @@ window.__chunk["species-tab"] = function (A) {
   /* ---- the species page (#420, #445): built here, not in the first view. show(sid) runs after the first view has done the address and hidden the other views ---- */
   var P = A.P, PV = P.PV, M = P.M, escH = P.escH;
   function show(sid) {
-    var words = sid.replace(/-/g, " ").replace(/^./, function (c) { return c.toUpperCase(); });
     var GL = {};   /* group key -> label, from the Species tab's groups file */
     function taxLine(d) {   /* group (a link to its list), order and family (#446) */
       if (!d.g || !GL[d.g]) return "";
       return '<p class="fine tax"><a href="#" data-sg="' + d.g + '">' + escH(GL[d.g]) + "</a>" + (d.od ? " \u203a " + escH(d.od) : "") + (d.fa ? " \u203a " + escH(d.fa) : "") + "</p>";
     }
     function page(d) {
-      var latin = d.l || words, name = d.n || latin;
+      var latin = d.l || "", name = d.n || latin;   /* an id is a permanent uid and spells no name (#1706): until the file arrives the title is blank, never the id */
       return '<article class="jp"><div class="jtop"><button type="button" class="jback" data-pback="1">\u2039 ' + escH(M.spFrom || (P.FL.q ? "Search" : "Places")) + "</button>" + P.shareBtn() + "</div>" +
-        '<div class="jhero sph"><span class="jhimg" id="sp-img">' + (P.ICONS[d.ic] ? '<svg viewBox="0 0 24 24" aria-hidden="true">' + P.ICONS[d.ic] + "</svg>" : A.leaf) + '</span><div><p class="jkind">' + escH(P.PNAMES[d.tl] || "Species") + (d.cl ? " \u00b7 " + escH(d.cl) : "") + "</p><h2>" + escH(name) + '</h2><p class="jr"><i>' + escH(latin) + "</i></p>" + taxLine(d) + "</div></div>" +
+        '<div class="jhero sph"><span class="jhimg" id="sp-img">' + (P.ICONS[d.ic] ? '<svg viewBox="0 0 24 24" aria-hidden="true">' + P.ICONS[d.ic] + "</svg>" : A.leaf) + '</span><div><p class="jkind">' + escH(P.PNAMES[d.tl] || "Species") + (d.cl ? " \u00b7 " + escH(d.cl) : "") + "</p><h2>" + (escH(name) || "\u00a0") + '</h2><p class="jr"><i>' + (escH(latin) || "\u00a0") + "</i></p>" + taxLine(d) + "</div></div>" +
         (d.t ? '<p class="about">' + P.aboutText({ sid: sid, latin: latin, wiki: d.ph && d.ph[1] }) + "</p>" : "") +
-        P.footHTML({ photoId: "spcredit", sources: [{ title: "Wikipedia: " + escH(latin), url: "https://en.wikipedia.org/wiki/" + encodeURIComponent(((d.ph && d.ph[1]) || latin).replace(/ /g, "_")) }] }) + "</article>";
+        P.footHTML({ photoId: "spcredit", sources: latin ? [{ title: "Wikipedia: " + escH(latin), url: "https://en.wikipedia.org/wiki/" + encodeURIComponent(((d.ph && d.ph[1]) || latin).replace(/ /g, "_")) }] : [] }) + "</article>";
     }
     if (M.sid !== sid) return;
     PV.innerHTML = page({});
