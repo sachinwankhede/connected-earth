@@ -169,7 +169,7 @@ def clean(t):
     return t
 
 # Wikipedia titles that land on a page that is not about the species: disambiguation pages, people, towns, myths.
-NOT_ABOUT = re.compile(r"may refer to|can refer to|could refer to|share the common name|is a common name that|:\s*$|\b(given name|female name|male name|surname|unincorporated community|census-designated|is a (village|town|city|municipality|commune)|is an? (album|film|song|band|novel|company|television))\b", re.I)
+NOT_ABOUT = re.compile(r"may refer to|(?:can|could) refer to:|share the common name|is a common name that|:\s*$|\b(given name|female name|male name|surname|unincorporated community|census-designated|is a (village|town|city|municipality|commune)|is an? (album|film|song|band(?![-\w])|novel|company|television))\b", re.I)
 def about():
     tab = table(); src = json.load(open(os.path.join(ROOT, 'data', 'species', 'about.json'))); n = 0
     before = {r['sid']: json.loads(json.dumps(r)) for r in tab.values()}
