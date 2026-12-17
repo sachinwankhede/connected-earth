@@ -3,7 +3,17 @@
 The live sw.js and index.html must carry the build stamp just built (sw.js holds it as V; the stamp is the first 8 hex digits of
 the md5 of index.html), and a few key files must answer 200 with the right content. GitHub Pages can take a minute or two to switch
 over, so it retries; exit 0 on the first full pass, exit 1 (with every problem listed) when the last try still fails."""
-import hashlib, json, re, sys, time, urllib.request
+import glob, hashlib, json, os, re, sys, time, urllib.request
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def species_file(latin):
+    """The api file of the species row with this Latin name: a row id is a permanent uid and no longer spells the name (#1706), so the id is read from the row files."""
+    for f in glob.glob(os.path.join(ROOT, 'data', 'species', 'rows', '*', '*.json')):
+        with open(f, encoding='utf-8') as h: r = json.load(h)
+        if r.get('latin') == latin: return 'api/species/%s.json' % r['sid']
+    raise SystemExit('live_check: no species row named %s' % latin)
+
 
 # (path, what must hold). A callable gets the response bytes and returns an error string or None.
 def has_text(t):
@@ -24,7 +34,7 @@ FILES = [
     ('api/places/main/cards-world.json', json_with(lambda d: len(d) > 0, 'is empty')),
     ('api/journeys/main.json', json_with(lambda d: len(d['cross']) > 0, 'has no journeys')),
     ('api/yellowstone.json', json_with(lambda d: len(d['nodes']) > 5, 'has no food web')),
-    ('api/species/abies-balsamea.json', json_with(lambda d: len(d['t']) > 30, 'has no species text')),
+    (species_file('Abies balsamea'), json_with(lambda d: len(d['t']) > 30, 'has no species text')),
     ('api/search/meta.json', json_with(lambda d: len(d) > 0, 'is empty')),
     ('api/ties/alabama.json', json_with(lambda d: len(d) > 0, 'is empty')),
 ]
