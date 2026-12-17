@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """jobs/identity.py: rows map to the item of their page, with rank and taxon name; missing pages and rows without a page say why."""
-import os, sys
+import os, sys, json
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 for d in ('build', 'jobs', 'lib'): sys.path.insert(0, os.path.join(ROOT, d))
 import identity as ID
@@ -36,4 +36,8 @@ ch = {'a': ['Canis anthus', 'Canis lupaster', 'SYNONYM'], 'b': ['Felis x', 'Feli
 lines, skipped = ID.rename_lines(rows2, ch, cap=2)
 assert lines == [{'sid': 'a', 'set': {'latin': 'Canis lupaster'}}, {'sid': 'a', 'retaxonomy': True}, {'sid': 'c', 'set': {'latin': 'Ursus a'}}, {'sid': 'c', 'retaxonomy': True}], lines
 assert [(x[0], x[3]) for x in skipped] == [('b', 'another rank'), ('e', 'another row has that name'), ('f', 'over the cap, next run')], skipped
+import tempfile, os
+_d = tempfile.mkdtemp(); _a = os.path.join(_d, 'id.json'); _o = os.path.join(_d, 'out.json')
+json.dump({'rows': {}, 'gbif': {}}, open(_a, 'w'))
+assert ID.renames_from_file('.', _a, _o) == 0 and json.load(open(_o)) == []   # no answers, nothing to apply
 print('identity ok')
