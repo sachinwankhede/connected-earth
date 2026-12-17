@@ -128,6 +128,16 @@ class Update(Base):
         self.assertEqual(self.rows.update('termites', {'sk': 'group'}, dry=True)['status'], 'updated')
         self.assertEqual(json.load(open(os.path.join(self.d, 'data/species/taxonomy.json'))), {'canis-latrans': {'key': 1}})
 
+    def test_a_taxon_row_found_under_another_latin_name_loses_its_old_taxonomy_but_a_dry_run_and_a_hand_entry_do_not(self):
+        for n in ('taxonomy.json', 'taxonomy_review.json', 'taxonomy_manual.json'):
+            w(self.d, 'data/species/' + n, {'canis-latrans': {'key': 1}, 'other': {'key': 2}}, indent=1)
+        self.rows.reload()
+        self.assertEqual(self.rows.update('canis-latrans', {'latin': 'Canis latrans x'}, dry=True)['status'], 'updated')
+        self.assertEqual(sorted(json.load(open(os.path.join(self.d, 'data/species/taxonomy.json')))), ['canis-latrans', 'other'])
+        self.assertEqual(self.rows.update('canis-latrans', {'latin': 'Canis latrans x'})['status'], 'updated')
+        for n, left in (('taxonomy.json', ['other']), ('taxonomy_review.json', ['other']), ('taxonomy_manual.json', ['canis-latrans', 'other'])):
+            self.assertEqual(sorted(json.load(open(os.path.join(self.d, 'data/species', n)))), left, n)
+
     def test_an_update_checks_only_what_it_changes(self):
         # a row that already shares a name (an old fault) can still get a new summary: the fix is never blocked by the old fault
         w(self.d, 'data/species/rows/ca/canis-twin.json', row('canis-twin', 'Coyote', 'Twin page', latin='Canis twin'), separators=(',', ':')); self.rows.reload()
