@@ -3790,17 +3790,17 @@
 "src": "gbif"
 },
 "39x9zp2q": {
-"at": "2026-11-04",
+"at": "2026-12-17",
 "class": "Malacostraca",
 "conf": 96,
 "family": "Palinuridae",
-"gname": "Panulirus White, 1847",
-"key": 2221633,
+"gname": "Palinuridae",
+"key": 4535,
 "kingdom": "Animalia",
 "match": "exact",
 "order": "Decapoda",
 "phylum": "Arthropoda",
-"rank": "GENUS",
+"rank": "FAMILY",
 "src": "gbif"
 },
 "3b7ddnp9": {
@@ -10103,7 +10103,7 @@
 "src": "gbif"
 },
 "5qddfnq5": {
-"at": "2026-11-04",
+"at": "2026-12-17",
 "class": "Magnoliopsida",
 "conf": 99,
 "family": "Asteraceae",
@@ -14835,17 +14835,17 @@
 "src": "gbif"
 },
 "7n8qdtf9": {
-"at": "2026-11-04",
+"at": "2026-12-17",
 "class": "Mammalia",
-"conf": 95,
+"conf": 100,
 "family": "Giraffidae",
-"gname": "Giraffa Brisson, 1762",
-"key": 7716694,
+"gname": "Giraffa tippelskirchi thornicrofti Lydekker, 1911",
+"key": 10807253,
 "kingdom": "Animalia",
-"match": "higher-rank",
+"match": "exact",
 "order": "Artiodactyla",
 "phylum": "Chordata",
-"rank": "GENUS",
+"rank": "SUBSPECIES",
 "src": "gbif"
 },
 "7nhg2gb9": {
@@ -18236,17 +18236,17 @@
 "src": "gbif"
 },
 "92pkqqw3": {
-"at": "2026-11-04",
+"at": "2026-12-17",
 "class": "Cephalopoda",
-"conf": 95,
+"conf": 96,
 "family": "Sepiidae",
-"gname": "Sepia Linnaeus, 1758",
-"key": 2289099,
+"gname": "Sepiidae",
+"key": 6832,
 "kingdom": "Animalia",
-"match": "higher-rank",
+"match": "exact",
 "order": "Sepiida",
 "phylum": "Mollusca",
-"rank": "GENUS",
+"rank": "FAMILY",
 "src": "gbif"
 },
 "92tbz7qq": {
@@ -24506,7 +24506,7 @@
 "src": "gbif"
 },
 "cj74r7pm": {
-"at": "2026-11-04",
+"at": "2026-12-17",
 "class": "Magnoliopsida",
 "conf": 99,
 "family": "Cactaceae",
@@ -35919,14 +35919,14 @@
 "src": "gbif"
 },
 "j42xbh8c": {
-"at": "2026-11-04",
+"at": "2026-12-17",
 "class": "Liliopsida",
-"conf": 96,
+"conf": 99,
 "family": "Zosteraceae",
 "gname": "Zostera noltii Hornem.",
 "key": 2863938,
 "kingdom": "Plantae",
-"match": "fuzzy",
+"match": "exact",
 "order": "Alismatales",
 "phylum": "Tracheophyta",
 "rank": "SPECIES",
@@ -37675,17 +37675,17 @@
 "src": "gbif"
 },
 "jr24t583": {
-"at": "2026-12-12",
+"at": "2026-12-17",
 "class": "Elasmobranchii",
 "conf": 96,
 "family": "Sphyrnidae",
-"gname": "Sphyrna Rafinesque, 1810",
-"key": 2418788,
+"gname": "Sphyrnidae",
+"key": 2207,
 "kingdom": "Animalia",
 "match": "exact",
 "order": "Carcharhiniformes",
 "phylum": "Chordata",
-"rank": "GENUS",
+"rank": "FAMILY",
 "src": "gbif"
 },
 "jr37qkqp": {
@@ -59209,14 +59209,14 @@
 "src": "gbif"
 },
 "vmcsqt4t": {
-"at": "2026-11-04",
+"at": "2026-12-17",
 "class": "Mammalia",
-"conf": 96,
+"conf": 100,
 "family": "Ursidae",
 "gname": "Ursus arctos lasiotus Gray, 1867",
 "key": 6163843,
 "kingdom": "Animalia",
-"match": "fuzzy",
+"match": "exact",
 "order": "Carnivora",
 "phylum": "Chordata",
 "rank": "SUBSPECIES",
