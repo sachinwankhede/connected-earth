@@ -46,6 +46,13 @@ def _evidence_ok(v):
     return isinstance(v, str) and (v.startswith('https://en.wikipedia.org/') or _gbif_ok(v))
 
 
+def area_of(root, pid):
+    """{species row: evidence} stored for one place (its own file only, so a caller checking many places does not read them all)."""
+    try:
+        with open(os.path.join(root, *DIR, pid + '.json'), encoding='utf-8') as h: return (json.load(h) or {}).get('area') or {}
+    except (OSError, ValueError): return {}
+
+
 def _tab(root):
     try:
         import rows

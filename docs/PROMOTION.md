@@ -16,6 +16,7 @@ Agreed rule (Oct 2026). Places are drafted in `data/places/` with `"stage": "pil
 6. **Checks.** `build/validate.py` reports no errors and the test suite passes.
 7. **Photo.** A stored photo with a credit line. The plain icon no longer counts (owner 11 Dec 2026, #1524: "We can work on ways to find pictures and move to main"); the writer, the gate and `build/promote_check.py` check `photos/places/places.json` through `admission.pictured`. A place without one stays in, or goes back to, pilot.
 
+8. **Area record for every species.** Each species of the place has a record that it occurs in the place's area: a full GBIF record id or a Wikipedia address (`data/place_inputs/<id>.json`, `admission.unevidenced`; owner 17 Dec 2026, #1599). A genus row with no record counts, so a genus is replaced by the real species GBIF records there before the place moves. The place writer refuses to promote a place that misses it and the data check fails a main place that does. Pilot places may lack them. Main had none missing when the rule was made, so there is no grace limit.
 All places on main look alike (no visible tiers); the evidence list carries the detail.
 Passing batches are merged without asking; each batch is one commit so it can be reverted. Failing places stay in the pilot.
 
