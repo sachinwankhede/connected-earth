@@ -54,6 +54,9 @@ class T(unittest.TestCase):
         r = tree({'p': place()}); pi.stamp(r); os.makedirs(os.path.join(r, 'data', 'species')); json.dump({'sa': {'rank': 'SPECIES', 'key': 5}}, open(os.path.join(r, 'data', 'species', 'taxonomy.json'), 'w'))
         x = pi.PlaceInputs(r); x.add_area('p', {'sa': 'gbif:6:outline:123'}); x.commit(); self.assertTrue(any('own key' in e for e in pi.PlaceInputs(r).check()[0]))
         x = pi.PlaceInputs(r); x.add_area('p', {'sa': 'gbif:5:outline:123'}); x.commit(); self.assertEqual(pi.PlaceInputs(r).check()[0], [])
+        json.dump({'sa': {'rank': 'SPECIES', 'key': 9}}, open(os.path.join(r, 'data', 'species', 'taxonomy.json'), 'w'))   # renamed: the key moved to 9, a record under the old key 5 still counts only once the old key is on file (#1760)
+        self.assertTrue(any('own key' in e for e in pi.PlaceInputs(r).check()[0]))
+        json.dump({'sa': [5]}, open(os.path.join(r, 'data', 'species', 'taxonomy_renamed.json'), 'w')); self.assertEqual(pi.PlaceInputs(r).check()[0], [])
         x = pi.PlaceInputs(r); x.add_area('p', {'sa': 'gbif:5:outline:'}); x.commit(); self.assertTrue(any('evidence is not' in e for e in pi.PlaceInputs(r).check()[0]))
 
     def test_a_place_with_no_baseline_is_not_checked(self):

@@ -134,6 +134,8 @@ class PlaceInputs:
         ids = {pid for pid, _ in places(self.root)}
         try: tax = json.load(open(os.path.join(self.root, 'data', 'species', 'taxonomy.json'), encoding='utf-8'))
         except (OSError, ValueError): tax = {}
+        try: renamed = json.load(open(os.path.join(self.root, 'data', 'species', 'taxonomy_renamed.json'), encoding='utf-8'))   # keys a row's taxon had before a rename (#1760)
+        except (OSError, ValueError): renamed = {}
         for pid, why in self.stale_webs(): errs.append('%s: food web %s since its record in data/place_inputs/ (run: python3 build/species.py pack)' % (pid, why))
         for pid, r in sorted(self.recs.items()):
             if pid not in ids: errs.append('data/place_inputs/%s.json: not a place' % pid); continue
@@ -144,7 +146,7 @@ class PlaceInputs:
             a = r.get('area')
             if a is not None and not (isinstance(a, dict) and all(isinstance(v, str) and (v == 'search' or v.startswith('https://en.wikipedia.org/') or _gbif_ok(v)) for v in a.values())): errs.append('%s: area evidence is not a GBIF record (gbif:<key>:<shape>:<occurrence id>), `search` or an en.wikipedia.org address' % pid)
             for x, v in sorted((a or {}).items()) if isinstance(a, dict) else []:   # a stored GBIF record names the species' own taxon key (#1456)
-                if isinstance(v, str) and v.startswith('gbif:') and _gbif_ok(v) and str((tax.get(x) or {}).get('key')) != v.split(':')[1]: errs.append('%s: GBIF evidence for %s names taxon %s, not the species\' own key' % (pid, x, v.split(':')[1]))
+                if isinstance(v, str) and v.startswith('gbif:') and _gbif_ok(v) and v.split(':')[1] not in {str((tax.get(x) or {}).get('key'))} | {str(k) for k in renamed.get(x, [])}: errs.append('%s: GBIF evidence for %s names taxon %s, not the species\' own key' % (pid, x, v.split(':')[1]))
             s = r.get('story')
             if s is not None and not ('at' in s and ({'writer', 'judge'} <= set(s) or 'research' in s)): errs.append('%s: story record is incomplete (needs at, writer and judge)' % pid)
         tab = _tab(self.root)
