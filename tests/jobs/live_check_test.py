@@ -2,6 +2,8 @@
 import hashlib, http.server, json, os, subprocess, sys, tempfile, threading, unittest, functools
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
 SCRIPT = os.path.join(ROOT, 'build', 'live_check.py')
+sys.path.insert(0, os.path.join(ROOT, 'build'))
+import live_check   # the check names the Abies balsamea file by the id of its row (#1706)
 
 def write(root, path, data):
     p = os.path.join(root, path); os.makedirs(os.path.dirname(p), exist_ok=True)
@@ -17,7 +19,7 @@ def make_site(root, sw_stamp=None, drop=None):
     write(root, 'api/places/main/cards-world.json', [1])
     write(root, 'api/journeys/main.json', {'cross': [1]})
     write(root, 'api/yellowstone.json', {'nodes': list(range(10))})
-    write(root, 'api/species/abies-balsamea.json', {'t': 'x' * 40})
+    write(root, live_check.species_file('Abies balsamea'), {'t': 'x' * 40})
     write(root, 'api/search/meta.json', {'a': 1})
     write(root, 'api/ties/alabama.json', {'a': 1})
     if drop: os.remove(os.path.join(root, drop))
