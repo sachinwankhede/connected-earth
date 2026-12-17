@@ -9,5 +9,6 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Boreogadus saida, known as the polar cod or as the Arctic cod, is a fish of the cod family Gadidae, related to the true cod (genus Gadus).",
- "was": "boreogadus"
+ "was": "boreogadus",
+ "stage": "pilot"
 }

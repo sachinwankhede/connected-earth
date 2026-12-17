@@ -9,5 +9,6 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Solanum is a large and diverse genus of flowering plants, which include three food crops of high economic importance: the potato, the tomato and the eggplant (aubergine, brinjal).",
- "was": "solanum"
+ "was": "solanum",
+ "stage": "pilot"
 }
