@@ -14,8 +14,11 @@ class FormerNames(unittest.TestCase):
             self.assertIn(sid, sids, sid + ' is not a species row')
             self.assertTrue(names and all(isinstance(n, str) and n.strip() for n in names), sid)
     def test_the_words_of_an_old_name_and_its_spelling_partner_are_added(self):
-        self.assertLessEqual({'gray', 'grey'}, B.also_called_words('canis-lupus'))
-        self.assertIn('cow', B.also_called_words('bos-taurus'))
+        by_latin = {}
+        for f in glob.glob(os.path.join(ROOT, 'data/species/rows/*/*.json')):
+            with open(f, encoding='utf-8') as h: r = json.load(h); by_latin[r['latin']] = r['sid']   # the id no longer spells the name (#1706)
+        self.assertLessEqual({'gray', 'grey'}, B.also_called_words(by_latin['Canis lupus']))
+        self.assertIn('cow', B.also_called_words(by_latin['Bos taurus']))
         self.assertEqual(B.also_called_words('a-row-with-no-former-name'), set())
 
 if __name__ == '__main__': unittest.main()

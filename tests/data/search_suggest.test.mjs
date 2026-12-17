@@ -14,7 +14,7 @@ const names = (rows) => rows.map((r) => r.name);
 test('a species comes back for the start of its name, with its number of places; ranks never go backwards', { skip: !built }, () => {
   const { pick } = load()(5);
   const rows = pick('osp', file('os'));
-  assert.ok(rows.some((r) => r.t === 's' && r.latin === 'Pandion haliaetus' && r.sid === 'pandion-haliaetus' && r.n > 1), 'osprey with its number of places');
+  assert.ok(rows.some((r) => r.t === 's' && r.latin === 'Pandion haliaetus' && typeof r.sid === 'string' && r.sid.length > 0 && r.n > 1), 'osprey with its number of places');
   const ks = rows.map((r) => r.k);
   assert.deepEqual(ks, [...ks].sort(), 'exact, then starts-with, then contains');
   assert.ok(rows.every((r) => [0, 1, 2].includes(r.k)));
