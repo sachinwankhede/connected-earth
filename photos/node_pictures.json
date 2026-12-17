@@ -234,17 +234,6 @@
 "page": "Dust",
 "wiki": "Dust"
 },
-"east-australian-current": {
-"a": "NASA",
-"built": "2026-11-16T04:00:53.291135+00:00",
-"checkedAt": "2026-11-16T04:00:53.291135+00:00",
-"f": "67c021c4ba06.webp",
-"l": "Public domain",
-"lu": "",
-"p": "https://commons.wikimedia.org/wiki/File:East_Australian_Current.jpg",
-"page": "East_Australian_Current",
-"wiki": "East Australian Current"
-},
 "erg-landform": {
 "a": "ISS Crew Earth Observations experiment and the Image Science & Analysis Group, Johnson Space Center.",
 "built": "2026-11-16T04:00:53.291173+00:00",
@@ -542,17 +531,6 @@
 "page": "Lake_Michigan",
 "wiki": "Lake Michigan"
 },
-"lake-prespa": {
-"a": "Fation Plaku",
-"built": "2026-11-16T04:00:53.292607+00:00",
-"checkedAt": "2026-11-16T04:00:53.292607+00:00",
-"f": "621b8acc701b.webp",
-"l": "CC BY-SA 4.0",
-"lu": "https://creativecommons.org/licenses/by-sa/4.0",
-"p": "https://commons.wikimedia.org/wiki/File:Liqeni_Prespes._Ishulli_Mali_Gradit._Korce._Albania.jpg",
-"page": "Lake_Prespa",
-"wiki": "Lake Prespa"
-},
 "lake-superior": {
 "a": "NASA",
 "built": "2026-11-16T04:00:53.292631+00:00",
@@ -706,17 +684,6 @@
 "p": "https://commons.wikimedia.org/wiki/File:New_Mexico_Monsoon_2011.jpg",
 "page": "North_American_monsoon",
 "wiki": "North American monsoon"
-},
-"nura-river": {
-"a": "Nikolay Olkhovoy",
-"built": "2026-11-16T04:00:53.293499+00:00",
-"checkedAt": "2026-11-16T04:00:53.293499+00:00",
-"f": "39e18e18951a.webp",
-"l": "CC BY 3.0",
-"lu": "https://creativecommons.org/licenses/by/3.0",
-"p": "https://commons.wikimedia.org/wiki/File:%D0%9D%D1%83%D1%80%D0%B0.jpg",
-"page": "Nura_%28river%29",
-"wiki": "Nura (river)"
 },
 "nutrient-cycle": {
 "a": "Foto: Antônio Cruz/ABr",
@@ -1189,19 +1156,6 @@
 "page": "Sunlight",
 "u": "a/a6/STS-134_EVA4_view_to_the_Russian_Orbital_Segment.jpg/330px-STS-134_EVA4_view_to_the_Russian_Orbital_Segment.jpg",
 "wiki": "Sunlight"
-},
-"swamp": {
-"a": "Bernd Schade",
-"built": "2026-12-12T13:02:08.596504+00:00",
-"checkedAt": "2026-12-12T13:02:08.596504+00:00",
-"f": "98570fa03b77.webp",
-"l": "CC BY-SA 3.0",
-"lu": "http://creativecommons.org/licenses/by-sa/3.0/",
-"p": "https://commons.wikimedia.org/wiki/File:Briesetal_bei_Briese.JPG",
-"page": "Swamp",
-"src": "wikidata-p18",
-"u": "0/06/Briesetal_bei_Briese.JPG/330px-Briesetal_bei_Briese.JPG",
-"wiki": "Swamp"
 },
 "tian-shan": {
 "a": "Maryliflower",
