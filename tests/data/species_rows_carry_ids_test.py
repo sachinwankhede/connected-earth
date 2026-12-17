@@ -8,6 +8,7 @@ sys.path.insert(0, os.path.join(ROOT, 'lib')); sys.path.insert(0, os.path.join(R
 import species
 
 SID = re.compile(r'^[a-z0-9]+(-[a-z0-9]+)*$')
+TABLE = species.table(ROOT)
 files = {os.path.basename(f)[:-5] for f in glob.glob(os.path.join(ROOT, 'api', 'species', '*.json'))}
 
 def check(where, r, seen):
@@ -26,7 +27,7 @@ for f in tabs:
 m = linked = 0
 for f in glob.glob(os.path.join(ROOT, 'api', 'species', '*.json')):
     d = json.load(open(f))
-    assert species.slug(d['l']) == os.path.basename(f)[:-5], f + ': the file is named by the species id'
+    assert os.path.basename(f)[:-5] in TABLE and (TABLE[os.path.basename(f)[:-5]].get('latin') or '') == d['l'], f + ': the file is named by the id of the row with this Latin name'   # an id no longer spells the name (#1706)
     for k in ('ea', 'eb', 'rl'):
         seen = []
         for r in d.get(k, []): check('%s %s' % (f, k), r, seen); m += 1
