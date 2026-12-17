@@ -104,7 +104,8 @@ def summary_of(raw):
     text = species.clean(raw)
     if not text: return None, raw, 'the page has no text'
     if len(text) <= 30: return None, raw, 'the text is too short'
-    if species.NOT_ABOUT.search(text): return None, raw, 'the text is not about the species (a disambiguation page, a person or a place)'
+    m = species.NOT_ABOUT.search(text)
+    if m: return None, raw, 'the text is not about the species (a disambiguation page, a person or a place): it matched %r in "%s"' % (m.group(0), text[max(0, m.start() - 40):m.end() + 40])
     return text, raw, ''
 
 
