@@ -2,11 +2,12 @@
  "latin": "Crotalus viridis",
  "name": "Prairie rattlesnake",
  "tl": 3,
- "wiki": "Prairie rattlesnake",
+ "wiki": "Crotalus viridis",
  "desc": "A venomous snake that preys on small mammals, including prairie dogs, and shelters in burrows.",
  "ic": "snake",
  "sid": "sq4f26z3",
  "sk": "taxon",
  "src": "legacy",
- "was": "crotalus-viridis"
+ "was": "crotalus-viridis",
+ "about": "The prairie rattlesnake or Great Plains rattlesnake is a venomous pit viper species native to the western United States, southwestern Canada, and northern Mexico."
 }
