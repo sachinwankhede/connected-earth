@@ -135,4 +135,15 @@ class DropSpecies(ToPilot):
         ch, err = pl.without('p1', [tipnode['sp']]); self.assertIn('tip', err)
         self.assertEqual(UP.run(self.d, [{'id': 'nosuch', 'drop_species': ['ss00-x']}], dry=True)[0]['status'], 'refused')
 
+    def test_a_row_a_place_used_before_the_run_and_none_uses_after_moves_to_pilot_and_a_row_never_used_stays(self):
+        import updateplaces as UP
+        used = UP._used(self.d); path = lambda sid: os.path.join(self.d, 'data/species/rows/ss/%s.json' % sid)
+        self.assertIn('ss04-x', used)
+        before = used | {'ss03-x'}   # as if ss04 had been used before and is not now; ss03 is used now and stays
+        orig = UP._used; UP._used = lambda root, _u=used - {'ss04-x'}: _u   # the place no longer uses ss04
+        try: UP._unused_to_pilot(self.d, before)
+        finally: UP._used = orig
+        self.assertEqual(json.load(open(path('ss04-x'))).get('stage'), 'pilot')
+        self.assertNotEqual(json.load(open(path('ss00-x'))).get('stage'), 'pilot')
+
 if __name__ == '__main__': unittest.main()
