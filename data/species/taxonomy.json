@@ -6077,17 +6077,17 @@
 "src": "gbif"
 },
 "426qzztv": {
-"at": "2026-12-13",
+"at": "2026-12-17",
 "class": "Magnoliopsida",
-"conf": 94,
+"conf": 97,
 "family": "Bignoniaceae",
-"gname": "Spathodea Beauverd",
-"key": 3172573,
+"gname": "Spathodea campanulata Beauverd",
+"key": 3172574,
 "kingdom": "Plantae",
 "match": "exact",
 "order": "Lamiales",
 "phylum": "Tracheophyta",
-"rank": "GENUS",
+"rank": "SPECIES",
 "src": "gbif"
 },
 "4288p47j": {
