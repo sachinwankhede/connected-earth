@@ -62,9 +62,10 @@ def repage(root, sid, page, dry, src=None):
     text, raw, why = s.summary(page)
     if not text: return refuse('the page %r gives no summary: %s' % (page, why))
     if row.get('sk') == 'taxon':
-        if not A.names_species(text, row.get('latin')): return refuse('the summary of %r never names %s: a genus or neighbouring page (it starts: %s)' % (page, row.get('latin'), text[:140]))   # the start of the text, so a refusal can be judged without opening the page
-        got = s.latin(page)
-        if got and (row.get('latin') or '').strip().lower() != got.strip().lower(): return refuse('the page %r is about %s, not %s' % (page, got, row.get('latin')))
+        got = s.latin(page); mine = (row.get('latin') or '').strip().lower()
+        same = bool(got) and got.strip().lower() == mine   # the page's Wikidata taxon name is the row's Latin name: the identity test (an extract that gives only the common name, as for the prairie rattlesnake, still passes)
+        if got and not same: return refuse('the page %r is about %s, not %s' % (page, got, row.get('latin')))
+        if not same and not A.names_species(text, row.get('latin')): return refuse('the summary of %r never names %s and Wikidata does not say it is that taxon: a genus or neighbouring page (it starts: %s)' % (page, row.get('latin'), text[:140]))
     if not dry: A._merge(os.path.join(root, 'data', 'species', 'about.json'), page, raw, indent=None, sort=False)
     r = w.update(sid, {'wiki': page, 'about': text}, dry=dry)
     return dict(r, op='page', summary=text[:120])

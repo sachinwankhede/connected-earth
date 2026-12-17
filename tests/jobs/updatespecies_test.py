@@ -93,9 +93,14 @@ class Repage(PT.Base):
         self.assertEqual(r['status'], 'updated', r); row = self.row(); self.assertEqual((row['wiki'], row['about']), ('Right page', txt))
         self.assertEqual(json.load(open(os.path.join(self.d, 'data/species/about.json')))['Right page'], txt)   # the raw extract, as fetched
 
+    def test_a_summary_with_only_the_common_name_passes_when_wikidata_says_the_page_is_that_taxon(self):   # the prairie rattlesnake, gizzard shad and southern rock agama pages (17 Dec)
+        lat = self.row()['latin']; txt = 'The prairie rattlesnake is a venomous pit viper native to the western United States and southwestern Canada.'
+        r = U.run(self.d, [{'sid': 'ss00-x', 'page': 'Common name page'}], dry=True, src=self.Src(txt, lat))[0]; self.assertEqual(r['status'], 'updated', r)
+        r = U.run(self.d, [{'sid': 'ss00-x', 'page': 'Common name page'}], dry=True, src=self.Src(txt, 'Another taxon'))[0]; self.assertEqual(r['status'], 'refused', r)
+
     def test_a_disambiguation_page_a_neighbour_and_a_page_about_another_taxon_are_refused(self):
         lat = self.row()['latin']; before = json.dumps(self.row(), sort_keys=True)
-        for src in (self.Src('Silver fir is a common name for multiple trees and may refer to: the following.'), self.Src('A long text about another animal that never names the species at all here.', lat), self.Src('The %s is a species of tree that grows in cool damp woods across the region.' % lat.split()[-1], 'Other taxon')):
+        for src in (self.Src('Silver fir is a common name for multiple trees and may refer to: the following.'), self.Src('A long text about another animal that never names the species at all here.', None), self.Src('The %s is a species of tree that grows in cool damp woods across the region.' % lat.split()[-1], 'Other taxon')):
             r = U.run(self.d, [{'sid': 'ss00-x', 'page': 'Wrong page'}], dry=False, src=src)[0]
             self.assertEqual(r['status'], 'refused', r)
         self.assertIn('it starts: A long text', r['errors'][0]) if 'another animal' in src.t else None   # a refusal shows how the text begins
