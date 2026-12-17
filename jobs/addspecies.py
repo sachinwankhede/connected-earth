@@ -77,6 +77,9 @@ class Sources:
             pages = ((d or {}).get('query') or {}).get('pages') or {}
             raw = next((p.get('extract', '') for p in pages.values() if 'missing' not in p), '')
             if (raw or '').strip(): break
+        if not (raw or '').strip():   # still empty for a page that exists (Eleocharis macrostachya: its lead is built by a template the extracts service skips): the page summary service reads the rendered lead
+            d = self.wm.get('https://en.wikipedia.org/api/rest_v1/page/summary/' + urllib.parse.quote(title.replace(' ', '_'), safe=''))
+            if isinstance(d, dict) and d.get('type') == 'standard': raw = d.get('extract') or ''
         return summary_of(raw)
 
     def latin(self, title):
