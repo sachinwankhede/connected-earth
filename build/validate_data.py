@@ -248,6 +248,28 @@ def pilot_row_errors(root, sp):
             if used: out.append('place %s is on main but uses pilot species rows: %s' % (f[:-5], ', '.join(used[:5])))
     return out
 
+IDENTITY_LIMIT = 2   # species rows whose Latin name differs from the GBIF accepted name of their match, where a person decided to keep the row's name (a synonym the page uses: Canis anthus, Berberis harrisoniana). The limit only goes down (owner 17 Dec, #1738).
+RANK_WORDS = {'SPECIES': 2, 'SUBSPECIES': 3, 'VARIETY': 3, 'FORM': 3, 'GENUS': 1}
+
+def gbif_name(rec):
+    """The accepted name of a taxonomy record without its author, or None when GBIF matched only a higher rank or the rank has no fixed word count: 'Sturnira tildae de la Torre, 1959' with rank SPECIES is 'sturnira tildae'. A hybrid sign is dropped."""
+    n = RANK_WORDS.get((rec or {}).get('rank'))
+    if not n or not rec.get('gname') or rec.get('match') not in ('exact', 'fuzzy'): return None
+    if rec['gname'].split()[1:2] == ['spec']: return None   # GBIF's placeholder epithet for an unnamed species of a genus (Artemisia spec)
+    return ' '.join([w for w in rec['gname'].replace('\u00d7', ' ').split()][:n]).lower()
+
+def identity_errors(root, sp):
+    """A species row's Latin name is the accepted name of its GBIF match (owner 17 Dec, #1738: identity is one fact, not a name and a page that can drift apart; 141 of 153 differing rows were old rows that GBIF or Wikipedia renamed later). Rows that differ beyond IDENTITY_LIMIT fail the data pull request."""
+    f = os.path.join(root, 'data', 'species', 'taxonomy.json')
+    if not os.path.exists(f): return []
+    tax = json.load(open(f, encoding='utf-8')); out = []
+    for sid, r in sorted(sp.items()):
+        if r.get('sk') != 'taxon': continue
+        want = gbif_name(tax.get(sid))
+        if want and want != ' '.join((r.get('latin') or '').replace('\u00d7', ' ').split()).lower():
+            out.append('row %s (%s): its Latin name is %r but GBIF accepts %r' % (sid, (r.get('name') or '?')[:30], r.get('latin'), tax[sid]['gname'].split(' (')[0][:60]))
+    return out[IDENTITY_LIMIT:] if len(out) > IDENTITY_LIMIT else []
+
 def main_row_errors(root, sp):
     """Every species, group and resource row that is not pilot meets the main criteria (owner 13 Dec, #1600): picture, taxonomy (species rows), summary, trophic level (species rows), the one definition `Rows.main_problems`.
     The dashboard shows the same count; a pilot row may miss any of them."""
@@ -297,6 +319,7 @@ def check(root):
     errs += unused_row_errors(root, sp)
     errs += pilot_row_errors(root, sp)
     errs += main_row_errors(root, sp)
+    errs += identity_errors(root, sp)
     errs += place_errors(root)
     sids = [v.get('sid') for v in sp.values()]
     if sp and (None in sids or len(set(sids)) != len(sids)): errs.append('species: every row needs its own sid (stable id)')
