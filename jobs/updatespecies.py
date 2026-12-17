@@ -60,7 +60,12 @@ def repage(root, sid, page, dry, src=None):
     if row is None: return refuse('no row %r' % sid)
     s = src or A.Sources()
     text, raw, why = s.summary(page)
-    if not text: return refuse('the page %r gives no summary: %s' % (page, why))
+    if not text:
+        if why == 'the page has no text' and hasattr(s, 'wm'):   # say what Wikipedia answered, so an empty page can be told from a failed request
+            import urllib.parse
+            d = s.wm.get('https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&exsentences=2&redirects=1&format=json&titles=' + urllib.parse.quote(page))
+            why += ' (Wikipedia answered: %s)' % json.dumps(d, ensure_ascii=False)[:300]
+        return refuse('the page %r gives no summary: %s' % (page, why))
     if row.get('sk') == 'taxon':
         got = s.latin(page); mine = (row.get('latin') or '').strip().lower()
         same = bool(got) and got.strip().lower() == mine   # the page's Wikidata taxon name is the row's Latin name: the identity test (an extract that gives only the common name, as for the prairie rattlesnake, still passes)
