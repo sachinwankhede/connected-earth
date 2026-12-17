@@ -98,6 +98,10 @@ class Repage(PT.Base):
         r = U.run(self.d, [{'sid': 'ss00-x', 'page': 'Common name page'}], dry=True, src=self.Src(txt, lat))[0]; self.assertEqual(r['status'], 'updated', r)
         r = U.run(self.d, [{'sid': 'ss00-x', 'page': 'Common name page'}], dry=True, src=self.Src(txt, 'Another taxon'))[0]; self.assertEqual(r['status'], 'refused', r)
 
+    def test_a_text_that_is_not_about_the_species_says_which_phrase_tripped(self):
+        r = U.run(self.d, [{'sid': 'ss00-x', 'page': 'P'}], dry=True, src=self.Src('Silver fir is a common name for multiple trees and may refer to: the following.'))[0]
+        self.assertEqual(r['status'], 'refused'); self.assertIn("matched 'may refer to'", r['errors'][0])
+
     def test_a_disambiguation_page_a_neighbour_and_a_page_about_another_taxon_are_refused(self):
         lat = self.row()['latin']; before = json.dumps(self.row(), sort_keys=True)
         for src in (self.Src('Silver fir is a common name for multiple trees and may refer to: the following.'), self.Src('A long text about another animal that never names the species at all here.', None), self.Src('The %s is a species of tree that grows in cool damp woods across the region.' % lat.split()[-1], 'Other taxon')):
