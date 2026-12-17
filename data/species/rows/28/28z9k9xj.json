@@ -2,11 +2,12 @@
  "latin": "Abies alba",
  "name": "Silver fir",
  "tl": 1,
- "wiki": "Silver fir",
+ "wiki": "Abies alba",
  "desc": "A conifer that grows with beech in the mixed beech-fir stands that cover much of the Poloniny uplands.",
  "ic": "whitebark",
  "sid": "28z9k9xj",
  "sk": "taxon",
  "src": "legacy",
- "was": "abies-alba"
+ "was": "abies-alba",
+ "about": "Abies alba, the European silver fir or silver fir, is a fir native to the mountains of Europe, from the Pyrenees north to Normandy, east to the Alps and the Carpathians, Slovakia, Slovenia, Croatia,…"
 }

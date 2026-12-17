@@ -29690,17 +29690,6 @@
 "rank": "SPECIES",
 "src": "gbif"
 },
-"fjw7vgnb": {
-"at": "2026-11-04",
-"class": "Insecta",
-"kingdom": "Animalia",
-"match": "manual",
-"note": "old name for the termites; they are now classed inside Blattodea",
-"order": "Blattodea",
-"phylum": "Arthropoda",
-"rank": "ORDER",
-"src": "manual"
-},
 "fk2zkjgn": {
 "at": "2026-11-04",
 "class": "Aves",
@@ -43554,18 +43543,6 @@
 "phylum": "Tracheophyta",
 "rank": "SPECIES",
 "src": "gbif"
-},
-"mzfp3d5p": {
-"at": "2026-11-04",
-"class": "Liliopsida",
-"family": "Poaceae",
-"kingdom": "Plantae",
-"match": "manual",
-"note": "bamboos; a subfamily of the grasses",
-"order": "Poales",
-"phylum": "Tracheophyta",
-"rank": "SUBFAMILY",
-"src": "manual"
 },
 "mzgt5qtp": {
 "at": "2026-11-04",
