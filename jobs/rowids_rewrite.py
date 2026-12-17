@@ -7,7 +7,7 @@ All or nothing: the checks below run on the result and any failure stops the run
 import json, os, shutil, sys, glob, tempfile, collections
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path[:0] = [os.path.join(ROOT, d) for d in ('lib', 'build', 'jobs')]
-import strictrows, species_rows
+import strictrows, species_rows, place_inputs
 
 KEYFILES = [   # (file, the dict whose keys are row ids: a path of keys, [] for the top level)
     ('data/species/taxonomy.json', []), ('data/species/conservation.json', []), ('data/species/taxonomy_manual.json', []), ('data/species/search_vocabulary.json', ['also_called']),
@@ -78,6 +78,17 @@ def run(base, m):
             if isinstance(o.get('area'), dict) and any(k in m for k in o['area']): c['area keys'] += sum(1 for k in o['area'] if k in m); o['area'] = rename_keys(o['area'], m); ch = True
             if isinstance(o.get('species'), list) and any(x in m for x in o['species']): c['species list entries'] += sum(1 for x in o['species'] if x in m); o['species'] = [m.get(x, x) for x in o['species']]; ch = True
             return ch
+        edit(f, fix)
+    for f in sorted(glob.glob(pj('data', 'place_inputs', '*.json'))):   # the record of a place's food web (`web`) hashes each node's species id, so it is stamped again from the rewritten place
+        pf = pj('data', 'places', os.path.basename(f))
+        if not os.path.exists(pf): continue
+        place = json.load(open(pf, encoding='utf-8'))
+        def fix(o):
+            if not isinstance(o.get('web'), dict): return False
+            new = place_inputs.web_inputs(place)
+            if o['web'].get('nodes') == new['nodes'] and o['web'].get('links') == new['links']: return False
+            if o['web'].get('n') != new['n'] or o['web'].get('l') != new['l']: raise SystemExit('%s: the web changed size (%s -> %s)' % (f, o['web'], new))
+            o['web'].update({'nodes': new['nodes'], 'links': new['links']}); c['web records stamped again'] += 1; return True
         edit(f, fix)
     for f in sorted(glob.glob(pj('data', 'journeys', '*.json'))):
         def fix(o):
