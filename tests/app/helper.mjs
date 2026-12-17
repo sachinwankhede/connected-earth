@@ -144,6 +144,14 @@ export function watch(page, ms = 200000) {
   return timer;
 }
 
+// A wait that gives up is not silent any more (#1762: filters.test.mjs timed out after 300 s on CI with no sign of which step stalled): the wait still ends the same way, but a wait that takes over 15 s or runs out says which step it was,
+// and the line shows in the test log. Behaviour is unchanged; the timeout is not lengthened.
+export const noted = async (label, promise, t0 = Date.now()) => {
+  let out = false;
+  try { await promise; out = true; } catch (e) { /* the wait ran out: reported below, as before the test goes on */ }
+  const ms = Date.now() - t0;
+  if (!out || ms > 15000) console.error('[helper] %s %s after %d ms', label, out ? 'was slow:' : 'RAN OUT', ms);
+};
 export async function open(browser, file, size, { hash = '', geo = null, extraCss = '', fixtures = false } = {}) {
   const ctx = await browser.newContext({
     viewport: size,
@@ -159,9 +167,9 @@ export async function open(browser, file, size, { hash = '', geo = null, extraCs
   if (fixtures) await routeFixtures(page);
   await page.goto((await urlFor(file)) + hash);
   if (hash) await page.reload();
-  await page.waitForFunction(() => window.__M && window.__M.map && window.__M.styleReady, null, { timeout: 90000 }).catch(() => {});
+  await noted('open: map style ready', page.waitForFunction(() => window.__M && window.__M.map && window.__M.styleReady, null, { timeout: 90000 }));
   await page.evaluate(() => window.__M && window.__M.loadD3 && window.__M.loadD3());   // the diagram library is its own file: have it ready before the test opens a food web or journey
-  await page.waitForFunction(() => window.d3, null, { timeout: 30000 }).catch(() => {});
+  await noted('open: diagram library loaded', page.waitForFunction(() => window.d3, null, { timeout: 30000 }));
   await page.waitForTimeout(500);
   if (extraCss) await page.addStyleTag({ content: extraCss });
   return { ctx, page, errors, failed, close: () => ctx.close() };
@@ -186,10 +194,10 @@ export const dots = async (page) => {
 };
 // Wait until the map shows `want` dots (or give up after `ms`), then return the real count so an assertion shows what was there. Replaces fixed sleeps after a click (#786).
 export const dotsEq = async (page, want, ms = 30000) => {
-  await page.waitForFunction((w) => {
+  await noted('dotsEq: ' + want + ' dots', page.waitForFunction((w) => {
     const n = (id) => { const s = window.__M.map.getSource(id); return s ? ((s._data && s._data.features) || []).length : 0; };
     return n('atl-e') + n('atl-f') === w;
-  }, want, { timeout: ms }).catch(() => {});
+  }, want, { timeout: ms }));
   return dots(page);
 };
 // Wait until the camera has stopped (three quiet checks in a row).
