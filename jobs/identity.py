@@ -109,7 +109,18 @@ def to_json(res, labels, today, gbif=None):
     if gbif: d['gbif'] = gbif   # {sid: [accepted name, status, accepted key]}, from GBIF today (#1760)
     return d
 
+def renames_from_file(root, audit, out):
+    """No network (#1760): read the GBIF answers the weekly run saved in `audit` (data/audit/identity.json) and write the updatespecies lines for the clean renames to `out`. Returns the line count / 2."""
+    rows = rows_in(root)
+    gb = (json.load(open(audit, encoding='utf-8')) or {}).get('gbif') or {}
+    lines, skipped = rename_lines(rows, gbif_changes(rows, gb))
+    json.dump(lines, open(out, 'w'))
+    print('%d renames ready to apply, %d left for a person%s' % (len(lines) // 2, len(skipped), ''.join('\n  skipped %s: %s -> %s (%s)' % tuple(x) for x in skipped[:30])))
+    return len(lines) // 2
+
 def main(argv):
+    if '--renames-from' in argv:
+        i = argv.index('--renames-from'); renames_from_file(ROOT, argv[i + 1], argv[i + 2]); return
     import wm, datetime
     rows = rows_in(ROOT)
     if '--max' in argv: rows = rows[:int(argv[argv.index('--max') + 1])]
