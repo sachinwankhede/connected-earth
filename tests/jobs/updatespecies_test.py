@@ -75,6 +75,33 @@ class Retaxonomy(PT.Base):
         self.assertEqual(U.run(self.d, [{'sid': 'nosuchrow', 'retaxonomy': True}], dry=True, src=self.Src(True))[0]['status'], 'refused')
 
 
+class Repage(PT.Base):
+    class Src:
+        def __init__(self, text, latin='Taxus ss00', raw='raw extract'): self.t, self.l, self.raw = text, latin, raw
+        def summary(self, title):
+            import addspecies as A
+            return A.summary_of(self.t)
+        def latin(self, title): return self.l
+
+    def row(self): return json.load(open(os.path.join(self.d, 'data/species/rows/ss/ss00-x.json')))
+
+    def test_the_page_and_its_summary_are_set_together_and_a_dry_run_writes_nothing(self):
+        lat = self.row()['latin']; txt = 'The %s is a species of tree that grows in cool, damp woods across the region.' % lat.split()[-1]
+        r = U.run(self.d, [{'sid': 'ss00-x', 'page': 'Right page'}], dry=True, src=self.Src(txt, lat))[0]
+        self.assertEqual(r['status'], 'updated'); self.assertNotEqual(self.row().get('wiki'), 'Right page')
+        r = U.run(self.d, [{'sid': 'ss00-x', 'page': 'Right page'}], dry=False, src=self.Src(txt, lat))[0]
+        self.assertEqual(r['status'], 'updated', r); row = self.row(); self.assertEqual((row['wiki'], row['about']), ('Right page', txt))
+        self.assertEqual(json.load(open(os.path.join(self.d, 'data/species/about.json')))['Right page'], txt)   # the raw extract, as fetched
+
+    def test_a_disambiguation_page_a_neighbour_and_a_page_about_another_taxon_are_refused(self):
+        lat = self.row()['latin']; before = json.dumps(self.row(), sort_keys=True)
+        for src in (self.Src('Silver fir is a common name for multiple trees and may refer to: the following.'), self.Src('A long text about another animal that never names the species at all here.', lat), self.Src('The %s is a species of tree that grows in cool damp woods across the region.' % lat.split()[-1], 'Other taxon')):
+            r = U.run(self.d, [{'sid': 'ss00-x', 'page': 'Wrong page'}], dry=False, src=src)[0]
+            self.assertEqual(r['status'], 'refused', r)
+        self.assertEqual(json.dumps(self.row(), sort_keys=True), before)
+        self.assertEqual(U.run(self.d, [{'sid': 'nosuchrow', 'page': 'X'}], dry=True, src=self.Src('x'))[0]['status'], 'refused')
+
+
 class DropSpecies(ToPilot):
     def test_without_takes_the_nodes_and_their_links_out_and_nothing_dangles(self):
         ch, err = self.pl.without('p1', ['ss04-x']); self.assertIsNone(err)

@@ -184,7 +184,8 @@ class Rows:
                     try: return json.load(open(os.path.join(self.root, 'data', 'species', n), encoding='utf-8'))
                     except (OSError, ValueError): return {}
                 if not cached or not hasattr(self, '_tax'): self._tax = (load('taxonomy.json'), load('taxonomy_review.json'))
-                if not (self._tax[0].get(sid) or {}).get('key') or sid in self._tax[1]: out.append('no taxonomy')
+                e = self._tax[0].get(sid) or {}
+                if not (e.get('key') or e.get('src') == 'manual') or sid in self._tax[1]: out.append('no taxonomy')   # an entry made by hand (data/species/taxonomy_manual.json: Termite, Bamboo) has no GBIF key and counts
             elif step == 'summary':
                 if not ((r.get('about') or '') + (r.get('desc') or '' if sk == 'resource' else '')).strip(): out.append('no summary')   # a soil, sun or water row keeps its one line in `desc` (the older ones have no `about`)
             elif step == 'trophic':
