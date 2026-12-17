@@ -137,13 +137,13 @@ class Rows:
         elif new.get('sid') != old.get('sid'): add('R12', 'an id never changes (%r to %r)' % (old.get('sid'), new.get('sid')))
         if new.get('stage') not in (None, 'pilot'): add('shape', 'stage must be absent or "pilot" (owner 12 Dec, #1443)')
         if sk not in KINDS: add('kind', 'sk %r is not one of %s' % (sk, ', '.join(KINDS)))
-        if old is not None and 'sk' in changed and not (old.get('sk') == 'group' and sk == 'taxon'): add('kind', 'a row cannot change kind (%s to %s); only a group may become a taxon row (R4a)' % (old.get('sk'), sk))
+        if old is not None and 'sk' in changed and not {old.get('sk'), sk} <= {'taxon', 'group'}: add('kind', 'a row cannot change kind (%s to %s); only a taxon row and a group row may become each other (R4a); the group rules (R9, R5a, R1, I3) then apply to the new kind' % (old.get('sk'), sk))
         if old is None or changed & {'sk', 'cat', 'latin'}:
             if sk == 'resource' and new.get('cat') not in ('abiotic', 'decomp'): add('R9', 'a resource row needs cat abiotic or decomp')
             if sk in ('taxon', 'group') and (new.get('cat') or not new.get('latin')): add('R9', 'a taxon or group row needs a Latin name and no cat')
         if (old is None or 'about' in changed) and not new.get('about'): add('R8', 'no summary (about)')
         if (old is None or 'name' in changed) and not new.get('name'): add('R5', 'a row needs a name')
-        elif old is None or 'name' in changed:
+        elif old is None or changed & {'name', 'sk'}:   # a kind change checks the name against the rows of the new kind
             for s, r in self.tab.items():
                 if s != new.get('sid') and r.get('sk') == sk and (r.get('name') == new['name'] or species.same_name(r.get('name'), new['name'])):
                     add('R5a', 'the name %r is already the name of row %s (an accent or gray/grey is the same name)' % (new['name'], s)); break
@@ -184,7 +184,8 @@ class Rows:
                     try: return json.load(open(os.path.join(self.root, 'data', 'species', n), encoding='utf-8'))
                     except (OSError, ValueError): return {}
                 if not cached or not hasattr(self, '_tax'): self._tax = (load('taxonomy.json'), load('taxonomy_review.json'))
-                if not (self._tax[0].get(sid) or {}).get('key') or sid in self._tax[1]: out.append('no taxonomy')
+                e = self._tax[0].get(sid) or {}
+                if not e.get('key') or sid in self._tax[1]: out.append('no taxonomy')
             elif step == 'summary':
                 if not ((r.get('about') or '') + (r.get('desc') or '' if sk == 'resource' else '')).strip(): out.append('no summary')   # a soil, sun or water row keeps its one line in `desc` (the older ones have no `about`)
             elif step == 'trophic':
@@ -225,6 +226,11 @@ class Rows:
             if old.get('sk') != new.get('sk') and rows_dir(self.root, old.get('sk')) != rows_dir(self.root, new.get('sk')): raise AssertionError('a kind change cannot move a row between folders')
             out = json.dumps(new, ensure_ascii=False, indent=1 if indented else None, separators=None if indented else (',', ':'))
             open(p, 'w', encoding='utf-8').write(out + ('\n' if text.endswith('\n') else ''))
+            if old.get('sk') == 'taxon' and new.get('sk') == 'group':   # a group has no taxonomy: the three sidecars hold taxon rows only (build/validate_data.py)
+                import strictrows
+                for n in ('taxonomy.json', 'taxonomy_manual.json', 'taxonomy_review.json'):
+                    f = os.path.join(self.root, 'data', 'species', n)
+                    if os.path.exists(f): strictrows.edit(f, lambda o: o.pop(sid, None) is not None)
             self.tab[sid] = new; self._places = None
         return self._result('update', 'updated', sid, dry, changed=sorted(k for k in changes if changes[k] != old.get(k)))
 

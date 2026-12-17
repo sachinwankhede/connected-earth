@@ -14,7 +14,8 @@ def parse(text):
     if not isinstance(items, list) or not items: raise ValueError('give a non-empty JSON list of {"sid", "set"}')
     for i in items:
         if isinstance(i, dict) and i.get('sid') and i.get('retaxonomy') is True and 'set' not in i: continue   # {"sid", "retaxonomy": true}: look the row up in GBIF again
-        if not isinstance(i, dict) or not i.get('sid') or not isinstance(i.get('set'), dict) or not i['set']: raise ValueError('each line needs "sid" and a non-empty "set" object (or "retaxonomy": true): %r' % (i,))
+        if isinstance(i, dict) and i.get('sid') and isinstance(i.get('page'), str) and i['page'].strip() and 'set' not in i: continue   # {"sid", "page": "<Wikipedia title>"}: the right page and its summary
+        if not isinstance(i, dict) or not i.get('sid') or not isinstance(i.get('set'), dict) or not i['set']: raise ValueError('each line needs "sid" and a non-empty "set" object (or "retaxonomy": true, or "page": a Wikipedia title): %r' % (i,))
     return items
 
 
@@ -51,11 +52,30 @@ def retaxonomy(root, sid, dry, src=None):
     return {'kind': 'species', 'op': 'retaxonomy', 'status': 'updated', 'id': sid, 'dry': dry, 'match': '%s %s' % (tax.get('match'), tax.get('gname', '')), 'rank': tax.get('rank'), 'key': tax.get('key')}
 
 
+def repage(root, sid, page, dry, src=None):
+    """{"sid", "page": "<Wikipedia title>"} (17 Dec, #1600): a row whose page is a disambiguation page, a place or a neighbour never gets a summary (jobs/about.py and `species.py about` refuse such text). This sets the row's page and its summary together, with the add process's own steps (jobs/addspecies.py): the summary of the page after redirects, cleaned as `species.about()`; for a taxon it must name the species, and the page's Wikidata taxon name must be the row's Latin name. The raw extract goes to data/species/about.json under the page title, the clean text into the row."""
+    import addspecies as A
+    w = R.Rows(root, creation_ledger.Ledger('rows', root)); row = w.tab.get(sid)
+    def refuse(why): return {'kind': 'row', 'op': 'page', 'status': 'refused', 'id': sid, 'dry': dry, 'errors': [why]}
+    if row is None: return refuse('no row %r' % sid)
+    s = src or A.Sources()
+    text, raw, why = s.summary(page)
+    if not text: return refuse('the page %r gives no summary: %s' % (page, why))
+    if row.get('sk') == 'taxon':
+        if not A.names_species(text, row.get('latin')): return refuse('the summary of %r never names %s: a genus or neighbouring page' % (page, row.get('latin')))
+        got = s.latin(page)
+        if got and (row.get('latin') or '').strip().lower() != got.strip().lower(): return refuse('the page %r is about %s, not %s' % (page, got, row.get('latin')))
+    if not dry: A._merge(os.path.join(root, 'data', 'species', 'about.json'), page, raw, indent=None, sort=False)
+    r = w.update(sid, {'wiki': page, 'about': text}, dry=dry)
+    return dict(r, op='page', summary=text[:120])
+
+
 def run(root, items, dry=False, src=None):
     w = R.Rows(root, creation_ledger.Ledger('rows', root)); out = []
     for i in items:
         moved = []
         if i.get('retaxonomy') is True and 'set' not in i: out.append(retaxonomy(root, i['sid'], dry, src)); continue
+        if isinstance(i.get('page'), str) and 'set' not in i: out.append(repage(root, i['sid'], i['page'].strip(), dry, src)); continue
         if i['set'].get('stage') == 'pilot' and i.get('remove_nodes'):
             moved, err = leave_main_places(root, i['sid'], dry)
             if err: out.append({'kind': 'species', 'op': 'update', 'status': 'refused', 'id': i['sid'], 'dry': dry, 'errors': [err], 'places': moved}); continue
