@@ -37,10 +37,10 @@ for (const [name, size] of Object.entries(H.SIZES)) {
     await p.click('.jback'); await H.pause(p, 600);
     s = await page(p); assert.equal(s.map, true); assert.equal(await p.evaluate(() => document.getElementById('q').value), 'osprey', 'the search is still there');
     assert.deepEqual(t.errors, []); await b.close();
-    // no file at all: the name made from the address, no description, the placeholder
+    // no file at all: no name (an id is a uid and spells none, #1706), no description, the placeholder
     b = await H.launch(); t = await H.open(b, H.FMAIN, size, { hash: '#stub&sp=no-such-species' }); p = t.page;
     await p.waitForSelector('#pview h2', { timeout: 60000 }); await H.pause(p, 800);
-    s = await page(p); assert.equal(s.name, 'No such species'); assert.equal(s.about, null); assert.equal(s.img, false); assert.equal(s.foot, true);
+    s = await page(p); assert.equal(s.name.trim(), ''); assert.ok(!(await p.evaluate(() => document.getElementById('pview').textContent)).includes('no-such-species')); assert.equal(s.about, null); assert.equal(s.img, false); assert.equal(s.foot, true);
     await b.close();
     // a file with a name and no description and no picture
     b = await H.launch(); t = await H.open(b, H.FMAIN, size, { hash: '#stub' }); p = t.page;
