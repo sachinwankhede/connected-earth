@@ -21,18 +21,23 @@ def parse(text):
 
 def run(root, items, dry=False):
     w = PL.Places(root)
+    before = _used(root) if not dry else set()
     out = [w.hold_unsupported(i['id'], dry=dry) if i.get('hold') else w.drop_species(i['id'], i['drop_species'], dry=dry) if 'set' not in i else w.update(i['id'], i['set'], dry=dry, area=i.get('area')) for i in items]
-    if not dry and any(r.get('held') for r in out): _unused_to_pilot(root)
+    if not dry and any(r.get('held') or r.get('status') == 'updated' for r in out): _unused_to_pilot(root, before)
     return out
 
 
-def _unused_to_pilot(root):
-    """A row that no place uses after a hold moves to pilot (R10); it comes back to main with the place that takes it again."""
+def _used(root):
+    return {n.get('sp') for p in PL.Places(root).places.values() for n in p.get('nodes') or []}
+
+
+def _unused_to_pilot(root, before):
+    """A row that a place used before this run and no place uses after it (a hold, a drop of a genus row) moves to pilot (R10, owner 12 Dec, #1443); it comes back to main with the place that takes it again. A row that was already unused (a new row waiting for its place) is left alone."""
     import rows, species
-    used = {n.get('sp') for p in PL.Places(root).places.values() for n in p.get('nodes') or []}
+    gone = before - _used(root)
     w = rows.Rows(root)
     for sid, r in sorted(species.table(root).items()):
-        if r.get('sid') and sid not in used and r.get('stage') != 'pilot': w.update(sid, {'stage': 'pilot'})
+        if r.get('sid') and sid in gone and r.get('stage') != 'pilot': w.update(sid, {'stage': 'pilot'})
 
 
 def main(argv=None):
