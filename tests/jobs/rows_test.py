@@ -137,6 +137,8 @@ class Update(Base):
         self.assertEqual(self.rows.update('canis-latrans', {'latin': 'Canis latrans x'})['status'], 'updated')
         for n, left in (('taxonomy.json', ['other']), ('taxonomy_review.json', ['other']), ('taxonomy_manual.json', ['canis-latrans', 'other'])):
             self.assertEqual(sorted(json.load(open(os.path.join(self.d, 'data/species', n)))), left, n)
+        self.assertEqual(json.load(open(os.path.join(self.d, 'data/species/taxonomy_renamed.json'))), {'canis-latrans': [1]})   # the old key is kept for the area evidence rule (#1760)
+        self.rows.update('canis-latrans', {'latin': 'Canis latrans y'}); self.assertEqual(json.load(open(os.path.join(self.d, 'data/species/taxonomy_renamed.json'))), {'canis-latrans': [1]})   # nothing new to keep: the entry is gone
 
     def test_an_update_checks_only_what_it_changes(self):
         # a row that already shares a name (an old fault) can still get a new summary: the fix is never blocked by the old fault

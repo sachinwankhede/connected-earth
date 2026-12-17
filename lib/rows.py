@@ -233,11 +233,26 @@ class Rows:
                     if os.path.exists(f): strictrows.edit(f, lambda o: o.pop(sid, None) is not None)
             if old.get('sk') == 'taxon' and new.get('sk') == 'taxon' and old.get('latin') != new.get('latin'):   # a taxon found under another Latin name (a genus row made its species): the old match is not about it, the taxonomy step finds it again (`updatespecies` retaxonomy). A hand entry stays.
                 import strictrows
+                self._remember_key(sid)
                 for n in ('taxonomy.json', 'taxonomy_review.json'):
                     f = os.path.join(self.root, 'data', 'species', n)
                     if os.path.exists(f): strictrows.edit(f, lambda o: o.pop(sid, None) is not None)
             self.tab[sid] = new; self._places = None
         return self._result('update', 'updated', sid, dry, changed=sorted(k for k in changes if changes[k] != old.get(k)))
+
+    def _remember_key(self, sid):
+        """A rename changes the GBIF key of the row's taxon, but the area evidence of its places names the key it was found under (#1456), a record of the same species under its old name. The old key goes to data/species/taxonomy_renamed.json
+        ({sid: [keys]}), so that rule keeps accepting those records (GBIF occurrence ids stay verifiable) while new evidence names the new key (#1760)."""
+        tf = os.path.join(self.root, 'data', 'species', 'taxonomy.json')
+        try: key = (json.load(open(tf, encoding='utf-8')).get(sid) or {}).get('key')
+        except (OSError, ValueError): key = None
+        if not key: return
+        rf = os.path.join(self.root, 'data', 'species', 'taxonomy_renamed.json')
+        try: cur = json.load(open(rf, encoding='utf-8'))
+        except (OSError, ValueError): cur = {}
+        if str(key) not in [str(k) for k in cur.get(sid, [])]:
+            cur[sid] = cur.get(sid, []) + [key]
+            open(rf, 'w', encoding='utf-8').write(json.dumps(cur, ensure_ascii=False, indent=1, sort_keys=True) + '\n')
 
     def delete(self, sid, reason, replace_with=None, remove_nodes=False, batch='rows', dry=False):
         """Remove the row `sid`. No place is left pointing at a row that is gone (DATA-RULES D1 to D4):
