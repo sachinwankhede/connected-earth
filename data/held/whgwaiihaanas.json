@@ -11,20 +11,20 @@
 "badge": "Foundation species",
 "desc": "Canopy kelp that forms forests in cool coastal water. Parks Canada and Haida partners work on kelp restoration here.",
 "id": "bullkelp",
-"sp": "nereocystis",
+"sp": "tw6sxqvj",
 "xh": 0.6
 },
 {
 "desc": "Small drifting crustaceans that eat phytoplankton and feed fish, seabirds and whales.",
 "id": "krill",
-"sp": "euphausiacea",
+"sp": "482qw64m",
 "xh": 0.7
 },
 {
 "badge": "Keystone species",
 "desc": "Spawn in the more than 100 salmon streams of Gwaii Haanas, carrying ocean nutrients into the forest.",
 "id": "salmon",
-"sp": "oncorhynchus",
+"sp": "rgz82xjx",
 "xh": 0.2
 }
 ],

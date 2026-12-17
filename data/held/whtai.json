@@ -3,24 +3,24 @@
 "nodes": [
 {
 "id": "panda",
-"sp": "panda-oleosa",
+"sp": "r7mbxvt2",
 "xh": 0.3
 },
 {
 "desc": "Ebony relatives of the forest understorey. GloBI records show monkeys eating the fruit of Diospyros soubreana.",
 "id": "diospyros",
-"sp": "diospyros",
+"sp": "6ps9kjrf",
 "xh": 0.5
 },
 {
 "id": "tricho",
-"sp": "trichoscypha",
+"sp": "vxpmwg3j",
 "xh": 0.7
 },
 {
 "desc": "Lives on fruit, mainly figs and oil palm fruits, and spreads seeds of many canopy trees.",
 "id": "hornbill",
-"sp": "ceratogymna-atrata",
+"sp": "nsc3hm9h",
 "xh": 0.95
 }
 ],

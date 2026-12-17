@@ -16,19 +16,19 @@
 "desc": "An introduced omnivorous canid recorded in the park. Eats berries, small animals and carrion, and is taken by lynx.",
 "ic": "coyote",
 "id": "raccoondog",
-"sp": "nyctereutes",
+"sp": "685z8h59",
 "xh": 0.56
 },
 {
 "desc": "Ambush hunter that prefers roe deer where they are common. When roe deer are scarce it turns to hares, beavers, foxes and raccoon dogs.",
 "id": "lynx",
-"sp": "lynx-lynx",
+"sp": "npwrrsvx",
 "xh": 0.3
 },
 {
 "desc": "Preys mainly on moose, roe deer and wild boar across Eurasia, and also takes beavers and hares. Competes with lynx for prey.",
 "id": "wolf",
-"sp": "canis-lupus",
+"sp": "33g3nxxc",
 "xh": 0.7
 }
 ],

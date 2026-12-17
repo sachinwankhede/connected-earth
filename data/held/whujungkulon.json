@@ -4,18 +4,18 @@
 {
 "desc": "Figs are among the coastal and forest plants of the park and are a food source for fruit-eating birds and mammals.",
 "id": "figs",
-"sp": "ficus",
+"sp": "mbhswn8x",
 "xh": 0.41
 },
 {
 "id": "mangrove",
-"sp": "rhizophora-apiculata",
+"sp": "gzsc5nd8",
 "xh": 0.75
 },
 {
 "desc": "Grasses of open ground and clearings that feed grazing deer and cattle.",
 "id": "grass",
-"sp": "imperata-cylindrica",
+"sp": "dwf9pbf2",
 "xh": 0.92
 }
 ],

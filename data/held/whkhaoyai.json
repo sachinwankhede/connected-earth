@@ -5,24 +5,24 @@
 "badge": "Foundation species",
 "desc": "Fig trees fruit through much of the year and feed many forest animals. Gibbons and hornbills both rely heavily on figs.",
 "id": "ficus",
-"sp": "ficus",
+"sp": "mbhswn8x",
 "xh": 0.1
 },
 {
 "id": "hornbill",
-"sp": "buceros-bicornis",
+"sp": "8qgwbbv4",
 "xh": 0.15
 },
 {
 "desc": "Moths, beetles, ants and other insects feed on leaves, nectar and fruit and are food for bats, toads, gibbons and birds.",
 "id": "insects",
-"sp": "insecta",
+"sp": "z4m26t2v",
 "xh": 0.48
 },
 {
 "desc": "Top predator. Camera traps recorded 18 tigers in the park in 2016-17. Sambar are a favourite prey and calves of elephants can be killed.",
 "id": "tiger",
-"sp": "panthera-tigris",
+"sp": "b7sxth6g",
 "xh": 0.3
 }
 ],

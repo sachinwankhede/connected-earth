@@ -4,13 +4,13 @@
 {
 "desc": "Dwarf shrub of the heath that makes up much of the shrubland, with gorse. Browsed by roe deer and grazers.",
 "id": "heather",
-"sp": "calluna",
+"sp": "m6d9t374",
 "xh": 0.32
 },
 {
 "desc": "Caddisfly and similar larvae shred fallen leaves in the streams; the main food of the Pyrenean desman.",
 "id": "caddis",
-"sp": "trichoptera",
+"sp": "2vsqj3j3",
 "xh": 0.9
 }
 ],

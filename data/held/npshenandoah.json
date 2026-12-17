@@ -6,12 +6,12 @@
 "desc": "Oaks dominate the park forests, especially since the chestnut was lost. Their acorns are an important autumn food for many animals.",
 "ic": "willow",
 "id": "oak",
-"sp": "quercus",
+"sp": "t6nv2x62",
 "xh": 0.1
 },
 {
 "id": "litter",
-"sp": "collembola",
+"sp": "t3jpf25b",
 "xh": 0.05
 }
 ],

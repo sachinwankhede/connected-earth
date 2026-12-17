@@ -15,14 +15,14 @@
 {
 "desc": "Tall grass that forms dense reedbeds along lake shores and channels, giving food and cover to many wetland animals.",
 "id": "reed",
-"sp": "phragmites",
+"sp": "fh4wdqmk",
 "xh": 0.32
 },
 {
 "desc": "Sedges grow in the wet meadows and peat bogs; one of them, Carex lasiocarpa, is listed for the park's bogs.",
 "ic": "sage",
 "id": "sedge",
-"sp": "carex",
+"sp": "csgm2433",
 "xh": 0.54
 },
 {
@@ -31,19 +31,19 @@
 "no": [
 "badge"
 ],
-"sp": "sphagnum",
+"sp": "sxndzq8k",
 "xh": 0.76
 },
 {
 "desc": "Small deer listed among the park's mammals; browses leaves and shoots in the wet forest and meadows.",
 "id": "roedeer",
-"sp": "capreolus-capreolus",
+"sp": "q3f7jrrb",
 "xh": 0.82
 },
 {
 "desc": "Semi-aquatic hunter listed among the park's mammals; eats mainly fish plus amphibians and small mammals.",
 "id": "otter",
-"sp": "lutra-lutra",
+"sp": "phwxpxjh",
 "tl": 4,
 "xh": 0.5
 },
@@ -53,7 +53,7 @@
 "no": [
 "badge"
 ],
-"sp": "lynx-lynx",
+"sp": "npwrrsvx",
 "xh": 0.8
 }
 ],

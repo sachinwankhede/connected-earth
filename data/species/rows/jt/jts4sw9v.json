@@ -1,0 +1,13 @@
+{
+ "latin": "Rangifer tarandus",
+ "name": "Reindeer",
+ "tl": 2,
+ "wiki": "Reindeer",
+ "desc": "Migrates in large herds, eating lichen in winter and sedges in summer.",
+ "ic": "elk",
+ "about": "The reindeer or caribou is a species of deer with circumpolar distribution, native to the Arctic, subarctic, tundra, boreal, and mountainous regions of Northern Europe, Siberia, and North America.",
+ "sid": "jts4sw9v",
+ "sk": "taxon",
+ "src": "legacy",
+ "was": "rangifer-tarandus"
+}

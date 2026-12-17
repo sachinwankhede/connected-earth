@@ -3,28 +3,28 @@
 "nodes": [
 {
 "id": "coral",
-"sp": "acropora",
+"sp": "jkdnrvk7",
 "xh": 0.82
 },
 {
 "id": "ghostcrab",
-"sp": "ocypode",
+"sp": "xkbgf3mw",
 "xh": 0.3
 },
 {
 "id": "cots",
-"sp": "acanthaster-planci",
+"sp": "cf2cg3cx",
 "xh": 0.55
 },
 {
 "id": "blacktip",
-"sp": "carcharhinus-melanopterus",
+"sp": "r9qk6bz7",
 "xh": 0.78
 },
 {
 "badge": "Keystone predator",
 "id": "tiger",
-"sp": "galeocerdo-cuvier",
+"sp": "zmmj779f",
 "xh": 0.6
 }
 ],

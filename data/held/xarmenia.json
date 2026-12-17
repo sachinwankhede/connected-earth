@@ -3,23 +3,23 @@
 "nodes": [
 {
 "id": "grass",
-"sp": "aegilops",
+"sp": "75vbvrvx",
 "xh": 0.15
 },
 {
 "id": "ibex",
-"sp": "capra-aegagrus",
+"sp": "5kxkmf7c",
 "xh": 0.15
 },
 {
 "desc": "An omnivore that eats acorns, fruit, roots and other foods in the reserve.",
 "id": "boar",
-"sp": "sus-scrofa",
+"sp": "78xjk7b3",
 "xh": 0.68
 },
 {
 "id": "leopard",
-"sp": "panthera-pardus-tulliana",
+"sp": "jfbqzwmg",
 "xh": 0.22
 }
 ],

@@ -4,12 +4,12 @@
 {
 "desc": "Grass-like plants of wet meadows and salt marshes. Sedges are a spring staple for brown bears, and the park notes salt marshes are key bear feeding areas.",
 "id": "sedge",
-"sp": "carex",
+"sp": "csgm2433",
 "xh": 0.12
 },
 {
 "id": "zoo",
-"sp": "daphnia",
+"sp": "h5sthx2d",
 "xh": 0.9
 }
 ],

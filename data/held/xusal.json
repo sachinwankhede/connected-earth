@@ -10,38 +10,38 @@
 {
 "desc": "Oaks in the floodplain forest drop acorns, a food for squirrels and feral pigs.",
 "id": "oak",
-"sp": "quercus",
+"sp": "t6nv2x62",
 "xh": 0.3
 },
 {
 "desc": "An invasive rodent that clips and uproots young cypress seedlings and damages coastal marshes.",
 "id": "nutria",
-"sp": "myocastor-coypus",
+"sp": "qbprmx83",
 "xh": 0.28
 },
 {
 "desc": "An omnivore of brackish and tidal waters in the lower delta. Brackish alligator gar feed heavily on it.",
 "id": "crab",
-"sp": "callinectes-sapidus",
+"sp": "x729wzf4",
 "tl": 2,
 "xh": 0.64
 },
 {
 "desc": "A large, slow grasshopper that eats broadleaf plants such as beggarticks.",
 "id": "hopper",
-"sp": "romalea",
+"sp": "rs2pmwpc",
 "xh": 0.84
 },
 {
 "desc": "An invasive omnivore that eats plants and animals such as small mammals, birds, turtles, snakes and amphibians. A major threat to the delta.",
 "id": "hog",
-"sp": "sus-scrofa",
+"sp": "78xjk7b3",
 "tl": 3,
 "xh": 0.2
 },
 {
 "id": "gar",
-"sp": "atractosteus-spatula",
+"sp": "6fc23rnj",
 "xh": 0.64
 }
 ],

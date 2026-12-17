@@ -3,18 +3,18 @@
 "nodes": [
 {
 "id": "ceanothus",
-"sp": "ceanothus",
+"sp": "8p7zh5p9",
 "xh": 0.42
 },
 {
 "id": "redfox",
-"sp": "vulpes-vulpes-necator",
+"sp": "jqnzwq8m",
 "xh": 0.3
 },
 {
 "desc": "The park's top cat. Deer are its main prey, and black bears often take over its kills.",
 "id": "cougar",
-"sp": "puma-concolor",
+"sp": "wcsvmj75",
 "xh": 0.45
 }
 ],

@@ -11,25 +11,25 @@
 "badge": "Foundation species",
 "desc": "Highland grasses and herbs that cover the meadows above the tree line in summer and feed grazers such as chamois.",
 "id": "grass",
-"sp": "poa",
+"sp": "h8vdvztg",
 "xh": 0.28
 },
 {
 "desc": "A small forest deer and prey for the region's lynx, wolves and bears.",
 "id": "roe",
-"sp": "capreolus-capreolus",
+"sp": "q3f7jrrb",
 "xh": 0.17
 },
 {
 "desc": "An omnivore of the forests, rooting for nuts, roots and small animals, and listed among the range's large mammals.",
 "id": "boar",
-"sp": "sus-scrofa",
+"sp": "78xjk7b3",
 "xh": 0.82
 },
 {
 "desc": "A generalist hunter of small mammals and birds that also takes carrion.",
 "id": "fox",
-"sp": "vulpes-vulpes",
+"sp": "pbt88brt",
 "xh": 0.2
 },
 {
@@ -38,7 +38,7 @@
 "no": [
 "badge"
 ],
-"sp": "lynx-lynx",
+"sp": "npwrrsvx",
 "xh": 0.8
 }
 ],

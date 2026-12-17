@@ -4,28 +4,28 @@
 {
 "desc": "Grasslands cover roughly a tenth of the reserve, mostly along the river valleys, and feed the deer and elephants that graze there.",
 "id": "grass",
-"sp": "saccharum-spontaneum",
+"sp": "7w26qhmw",
 "xh": 0.32
 },
 {
 "desc": "Fruiting trees of the forest edge and riverbanks. Their fruit is food for monkeys, langurs, birds and deer.",
 "id": "fig",
-"sp": "ficus",
+"sp": "mbhswn8x",
 "xh": 0.55
 },
 {
 "id": "langur",
-"sp": "semnopithecus-hector",
+"sp": "3rcg5wnt",
 "xh": 0.53
 },
 {
 "id": "ratsnake",
-"sp": "ptyas-mucosa",
+"sp": "6fzp42z9",
 "xh": 0.2
 },
 {
 "id": "cobra",
-"sp": "ophiophagus-hannah",
+"sp": "mn5dxs9n",
 "xh": 0.38
 },
 {

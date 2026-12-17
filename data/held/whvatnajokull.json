@@ -4,13 +4,13 @@
 {
 "desc": "Their larvae live in lake and river mud on algae and detritus, and are food for fish. General ecological knowledge.",
 "id": "midge",
-"sp": "chironomidae",
+"sp": "3n26nd33",
 "xh": 0.64
 },
 {
 "desc": "Tides carry herring from the sea into Jökulsárlón, where seals, terns and skuas feed on them.",
 "id": "herring",
-"sp": "clupea-harengus",
+"sp": "kx76mtxt",
 "tl": 2,
 "xh": 0.82
 }

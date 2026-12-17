@@ -29,20 +29,20 @@
 },
 {
 "id": "oaks",
-"sp": "quercus",
+"sp": "t6nv2x62",
 "xh": 0.46
 },
 {
 "desc": "Marsh plants that fill the wet hollows between dune ridges and feed muskrats.",
 "id": "cattail",
-"sp": "typha",
+"sp": "vrd2v573",
 "xh": 0.82
 },
 {
 "desc": "Wikipedia says bobcats were photographed in the park again around 2018. A cat that hunts rabbits, rodents and young deer.",
 "ic": "lion",
 "id": "bobcat",
-"sp": "lynx-rufus",
+"sp": "vftqvdzq",
 "xh": 0.65
 }
 ],

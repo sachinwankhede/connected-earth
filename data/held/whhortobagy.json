@@ -9,18 +9,18 @@
 {
 "desc": "Short, hardy grasses and herbs of the alkaline pastures; they feed the grazers and are kept short by them.",
 "id": "grass",
-"sp": "festuca",
+"sp": "9fds233f",
 "xh": 0.25
 },
 {
 "desc": "Reed beds line the marshes and fishponds, giving food and cover to geese, herons and harriers.",
 "id": "reed",
-"sp": "phragmites",
+"sp": "fh4wdqmk",
 "xh": 0.55
 },
 {
 "id": "horse",
-"sp": "equus-ferus",
+"sp": "c7wx775s",
 "xh": 0.17
 }
 ],

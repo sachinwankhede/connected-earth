@@ -4,23 +4,23 @@
 {
 "desc": "A small rodent of forest and scrub that eats berries and other plant matter. It is prey for foxes, owls and raptors.",
 "id": "vole",
-"sp": "myodes-rufocanus",
+"sp": "qw48h9kj",
 "xh": 0.6
 },
 {
 "id": "mouse",
-"sp": "apodemus-speciosus",
+"sp": "xgttwss3",
 "xh": 0.85
 },
 {
 "id": "pollock",
-"sp": "gadus-chalcogrammus",
+"sp": "xv9k45z8",
 "xh": 0.08
 },
 {
 "desc": "Hunts in the cold waters off the peninsula; recorded prey include sea lions, seals and porpoises.",
 "id": "orca",
-"sp": "orcinus-orca",
+"sp": "w8spc5mp",
 "xh": 0.8
 }
 ],
