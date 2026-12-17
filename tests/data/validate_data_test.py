@@ -283,6 +283,29 @@ class MainRows(unittest.TestCase):   # owner 13 Dec, #1600: every row that is no
         RT.w(d, 'data/species/taxonomy.json', {'ss00-x': {'key': 1}}); RT.w(d, 'data/species/rows/ss/ss00-x.json', {k: v for k, v in RT.row('ss00-x', 'Species 0', 'Species page 0', latin='Specius n0', tl=1).items() if k != 'about'}, indent=1)
         self.assertIn('no summary', ' '.join(v.main_row_errors(d, species.table(d))))
 
+class IdentityRule(unittest.TestCase):   # owner 17 Dec, #1738: a species row's Latin name is the accepted name of its GBIF match
+    def test_gbif_name_cuts_the_author_by_rank_and_ignores_higher_rank_matches(self):
+        import validate_data as v
+        g = v.gbif_name
+        self.assertEqual(g({'rank': 'SPECIES', 'match': 'exact', 'gname': 'Sturnira tildae de la Torre, 1959'}), 'sturnira tildae')
+        self.assertEqual(g({'rank': 'SPECIES', 'match': 'exact', 'gname': 'Helianthus \u00d7 laetiflorus Pers.'}), 'helianthus laetiflorus')
+        self.assertEqual(g({'rank': 'SUBSPECIES', 'match': 'exact', 'gname': 'Ursus arctos lasiotus Gray, 1867'}), 'ursus arctos lasiotus')
+        self.assertIsNone(g({'rank': 'GENUS', 'match': 'higher-rank', 'gname': 'Giraffa Brisson, 1762'}))   # GBIF matched only the genus of a subspecies row
+        self.assertIsNone(g({'rank': 'SPECIES', 'match': 'exact', 'gname': 'Artemisia spec Linnaeus, 1753'}))
+        self.assertIsNone(g(None))
+
+    def test_a_row_whose_latin_name_is_not_the_accepted_name_is_an_error_beyond_the_limit(self):
+        import validate_data as v
+        d = tempfile.mkdtemp()
+        os.makedirs(os.path.join(d, 'data/species')); json.dump({'a': {'rank': 'SPECIES', 'match': 'fuzzy', 'gname': 'Gyps rueppellii (A.E.Brehm, 1852)'}, 'b': {'rank': 'SPECIES', 'match': 'exact', 'gname': 'Canis lupus Linnaeus'}}, open(os.path.join(d, 'data/species/taxonomy.json'), 'w'))
+        sp = {'a': {'sk': 'taxon', 'latin': 'Gyps rueppelli', 'name': 'Vulture'}, 'b': {'sk': 'taxon', 'latin': 'Canis lupus', 'name': 'Wolf'}, 'c': {'sk': 'group', 'latin': 'Termitoidae'}}
+        old = v.IDENTITY_LIMIT
+        try:
+            v.IDENTITY_LIMIT = 0; out = v.identity_errors(d, sp)
+            self.assertEqual(len(out), 1); self.assertIn("'Gyps rueppelli' but GBIF accepts 'Gyps rueppellii'", out[0])
+            v.IDENTITY_LIMIT = 1; self.assertEqual(v.identity_errors(d, sp), [])
+        finally: v.IDENTITY_LIMIT = old
+
 class JourneyEnds(unittest.TestCase):
     def test_a_journey_may_not_end_at_a_local_place(self):
         with tempfile.TemporaryDirectory() as r:
