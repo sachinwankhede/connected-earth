@@ -270,6 +270,19 @@ class SummaryFetch(unittest.TestCase):   # 17 Dec, #1600: Eleocharis macrostachy
         o, Wm = self.src({'exchars': 'Eleocharis macrostachya is a species of spikesedge known by the common name pale spikerush.'})
         text, raw, why = o.summary('Eleocharis macrostachya'); self.assertTrue(text and not why, (text, why)); self.assertEqual(len(Wm.calls), 2)
 
+    def test_a_page_the_extracts_service_leaves_empty_is_read_from_the_page_summary_service(self):
+        class Wm:
+            calls = []
+            def get(self, url):
+                Wm.calls.append(url)
+                if 'rest_v1' in url: return {'type': 'standard', 'extract': 'Eleocharis macrostachya is a species of spikesedge known by the common name pale spikerush. It is widely distributed in North America.'}
+                return {'query': {'pages': {'1': {'pageid': 1, 'title': 'T', 'extract': ''}}}}
+        o = object.__new__(A.Sources); o.wm = Wm()
+        text, raw, why = o.summary('Eleocharis macrostachya'); self.assertTrue(text and not why, (text, why)); self.assertEqual(len(Wm.calls), 3); self.assertIn('Eleocharis_macrostachya', Wm.calls[-1])
+        class Wm2(Wm):
+            def get(self, url): return {'type': 'disambiguation', 'extract': 'X may refer to'} if 'rest_v1' in url else {'query': {'pages': {'1': {'extract': ''}}}}
+        o.wm = Wm2(); self.assertEqual(o.summary('X')[2], 'the page has no text')   # only a standard page counts
+
     def test_a_first_answer_that_has_text_is_used_and_a_page_empty_both_ways_still_has_no_text(self):
         o, Wm = self.src({'exsentences': 'Abies alba is a fir native to the mountains of Europe.'})
         self.assertTrue(o.summary('Abies alba')[0]); self.assertEqual(len(Wm.calls), 1)
