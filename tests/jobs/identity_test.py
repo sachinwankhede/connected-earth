@@ -31,4 +31,9 @@ assert list(ID.gbif_names({'a': 1, 'b': 2}, gget, seconds=15, clock=lambda: next
 rows = [{'sid': 'a', 'sk': 'taxon', 'latin': 'Canis lupus'}, {'sid': 'b', 'sk': 'taxon', 'latin': 'Canis anthus'}, {'sid': 'g', 'sk': 'group', 'latin': 'Termitoidae'}, {'sid': 'h', 'sk': 'taxon', 'latin': 'Helianthus \u00d7 laetiflorus'}]
 assert ID.gbif_changes(rows, dict(n, h=['Helianthus laetiflorus', 'ACCEPTED', 5])) == {'b': ['Canis anthus', 'Canis lupaster', 'SYNONYM']}
 assert ID.to_json({}, {}, '2026-12-17')['rows'] == {} and 'gbif' not in ID.to_json({}, {}, '2026-12-17') and ID.to_json({}, {}, '2026-12-17', n)['gbif'] == n
+rows2 = [{'sid': 'a', 'sk': 'taxon', 'latin': 'Canis anthus'}, {'sid': 'b', 'sk': 'taxon', 'latin': 'Felis x'}, {'sid': 'c', 'sk': 'taxon', 'latin': 'Ursus arctos'}, {'sid': 'd', 'sk': 'taxon', 'latin': 'Ursus arctos lasiotus'}, {'sid': 'e', 'sk': 'taxon', 'latin': 'Lynx a'}, {'sid': 'f', 'sk': 'taxon', 'latin': 'Lynx b'}]
+ch = {'a': ['Canis anthus', 'Canis lupaster', 'SYNONYM'], 'b': ['Felis x', 'Felis x y', 'ACCEPTED'], 'c': ['Ursus arctos', 'Ursus a', 'ACCEPTED'], 'e': ['Lynx a', 'Lynx b', 'SYNONYM'], 'f': ['Lynx b', 'Lynx c', 'SYNONYM']}
+lines, skipped = ID.rename_lines(rows2, ch, cap=2)
+assert lines == [{'sid': 'a', 'set': {'latin': 'Canis lupaster'}}, {'sid': 'a', 'retaxonomy': True}, {'sid': 'c', 'set': {'latin': 'Ursus a'}}, {'sid': 'c', 'retaxonomy': True}], lines
+assert [(x[0], x[3]) for x in skipped] == [('b', 'another rank'), ('e', 'another row has that name'), ('f', 'over the cap, next run')], skipped
 print('identity ok')

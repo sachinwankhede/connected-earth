@@ -72,6 +72,23 @@ def gbif_changes(rows, names):
     norm = lambda x: ' '.join((x or '').replace('\u00d7', ' ').split()).lower()
     return {r['sid']: [r.get('latin'), names[r['sid']][0], names[r['sid']][1]] for r in rows if r.get('sk') == 'taxon' and r['sid'] in names and norm(r.get('latin')) != norm(names[r['sid']][0])}
 
+RENAME_CAP = 25
+
+def rename_lines(rows, changes, cap=RENAME_CAP):
+    """(lines, skipped) for the apply step (#1760): updatespecies lines that give a taxon row the name GBIF accepts today ({"sid","set":{"latin":new}} then {"sid","retaxonomy":true}, so the taxonomy entry is looked up again), at most `cap` rows a run.
+    A rename is clean when it keeps the rank (same number of words) and the new name is not already another taxon row's name (R5a). The rest is listed in `skipped` as [sid, old, new, why] and left for a person to decide; the row writer still checks every rule."""
+    norm = lambda x: ' '.join((x or '').replace('\u00d7', ' ').split()).lower()
+    taken = {}
+    for r in rows:
+        if r.get('sk') == 'taxon': taken.setdefault(norm(r.get('latin')), []).append(r['sid'])
+    lines, skipped = [], []
+    for sid, (old, new, st) in sorted(changes.items()):
+        if len(norm(old).split()) != len(norm(new).split()): skipped.append([sid, old, new, 'another rank']); continue
+        if any(o != sid for o in taken.get(norm(new), [])): skipped.append([sid, old, new, 'another row has that name']); continue
+        if len(lines) >= 2 * cap: skipped.append([sid, old, new, 'over the cap, next run']); continue
+        lines += [{'sid': sid, 'set': {'latin': new}}, {'sid': sid, 'retaxonomy': True}]
+    return lines, skipped
+
 def taxon_changes(old, new):
     """{sid: [old taxon name, new taxon name]} for rows whose Wikipedia page now names another taxon than in the last run (#1693: a page that Wikipedia/Wikidata re-filed under another scientific name). Rows missing from either run are not listed."""
     out = {}
@@ -113,6 +130,10 @@ def main(argv):
         gb = {} if '--no-gbif' in argv else gbif_names(keys, wm.get, oldg)
         gch = gbif_changes(rows, gb)
         print('%d taxon rows whose Latin name is not what GBIF accepts today (of %d answers)%s' % (len(gch), len(gb), ''.join('\n  %s: %s -> %s (%s)' % (k, v[0], v[1], v[2]) for k, v in sorted(gch.items())[:30])))
+        if '--renames' in argv:
+            lines, skipped = rename_lines(rows, gch)
+            json.dump(lines, open(argv[argv.index('--renames') + 1], 'w'))
+            print('%d renames ready to apply, %d left for a person%s' % (len(lines) // 2, len(skipped), ''.join('\n  skipped %s: %s -> %s (%s)' % tuple(x) for x in skipped[:30])))
         ch = taxon_changes(old, res)
         print('%d rows whose page now names another taxon than last run%s' % (len(ch), ''.join('\n  %s: %s -> %s' % (k, v[0], v[1]) for k, v in sorted(ch.items())[:30])))
         sh = shared_items(res)
