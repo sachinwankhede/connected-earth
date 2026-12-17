@@ -4,7 +4,7 @@ A deliberately bad candidate for each rule is refused here, so a rule cannot be 
 import json, os, sys, tempfile, unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 for d in ('build', 'jobs', 'lib', 'tests/jobs'): sys.path.insert(0, os.path.join(ROOT, d))
-import places as P, creation_ledger as cl, contracts
+import places as P, admission, creation_ledger as cl, contracts
 import rows_test as RT
 
 
@@ -303,7 +303,7 @@ class Admission(Base):
         RT.w(self.d, 'data/places/p4.json', place('p4', imgwiki='Fourth Article', stage='pilot')); self.pl = P.Places(self.d)
         self.assertEqual(self.pl.admission(self.pl.places['p4']), [])   # pilot: missing data is allowed
         r = self.pl.update('p4', {'stage': None}); self.assertEqual((r['status'], r['reason']), ('refused', 'admission')); self.assertIn('no stored picture', ' '.join(r['errors']))
-        RT.w(self.d, 'photos/places/places.json', {'p4': {'f': 'p4.jpg'}}); self.pl = P.Places(self.d)
+        RT.w(self.d, 'photos/places/places.json', {'p4': {'f': 'p4.jpg'}}); RT.w(self.d, 'data/place_inputs/p4.json', {'area': {'ss%02d-x' % i: 'gbif:%d:outline:%d' % (i + 1, i + 7) for i in range(10)}}); self.pl = P.Places(self.d)   # every species has its area record (owner 17 Dec, #1599)
         r = self.pl.update('p4', {'stage': None}, dry=True); self.assertEqual((r['status'], r['reason']), ('refused', 'outline'))   # #1617
         RT.w(self.d, 'data/outlines/p4.json', {'n': 'x', 'r': []}); self.pl = P.Places(self.d)
         self.assertEqual(self.pl.update('p4', {'stage': None}, dry=True)['status'], 'updated')
@@ -382,6 +382,27 @@ class Improved(unittest.TestCase):
 
     def test_a_bigger_or_new_problem_is_not(self):
         for w in ('links 7<15', '6 links without evidence', 'species 9<12'): self.assertFalse(P._improved(w, self.before), w)
+
+
+class MainNeedsAreaEvidence(Base):   # owner 17 Dec (#1599): a place enters main only when each of its species has a record that it occurs in the area; a genus row with none is one of them; pilot may lack them
+    def count(self): return admission.unevidenced(self.pl.places['p1'], self.d, self.pl.tab)
+
+    def test_the_count_ignores_resource_rows_and_bare_words_and_counts_a_wikipedia_address_or_a_full_record(self):
+        self.assertEqual(self.count(), 10)   # p1 has ten species nodes and no record for any
+        ids = ['ss%02d-x' % i for i in range(10)]
+        RT.w(self.d, 'data/place_inputs/p1.json', {'area': {ids[0]: 'https://en.wikipedia.org/wiki/S0', ids[1]: 'gbif:1:outline:7', ids[2]: 'gbif', ids[3]: 'search'}}, indent=1)
+        self.assertEqual(self.count(), 8)   # the bare words name no record
+        self.assertEqual(admission.unevidenced(self.pl.places['p1'], self.d, self.pl.tab, extra=ids[2:4]), 6)   # species added in this very change bring their record with them
+        self.assertIn('8 species without area evidence', admission.missing(self.pl.places['p1'], lambda n: 1, unevidenced=8)); self.assertNotIn('area evidence', ' '.join(admission.missing(self.pl.places['p1'], lambda n: 1, unevidenced=0)))
+
+    def test_a_pilot_place_with_species_that_have_no_area_record_cannot_enter_main_until_they_do(self):
+        pl = self.pl; r = pl.update('p1', {'stage': 'pilot'}); self.assertEqual(r['status'], 'updated', r)
+        r = pl.update('p1', {'stage': 'main'}); self.assertEqual((r['status'], r['reason']), ('refused', 'admission')); self.assertIn('10 species without area evidence', r['errors'])
+        RT.w(self.d, 'data/place_inputs/p1.json', {'area': {'ss%02d-x' % i: 'gbif:%d:outline:%d' % (i + 1, i + 7) for i in range(10)}}, indent=1)
+        r = pl.update('p1', {'stage': 'main'}); self.assertNotIn('10 species without area evidence', r.get('errors') or [])   # (it may still miss a floor or a picture: those are other rules)
+
+    def test_a_place_that_is_already_main_is_not_stopped_by_this_rule(self):
+        r = self.pl.update('p1', {'name': 'Park One Renamed'}); self.assertNotIn('area evidence', ' '.join(r.get('errors') or []))
 
 
 if __name__ == '__main__':

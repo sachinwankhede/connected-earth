@@ -48,9 +48,17 @@ def pictured(place, root):
     return place.get('id') in man or (place.get('imgwiki') or '\0') in man
 
 
-def missing(place, tl_of, has_picture=None):
+def unevidenced(place, root, tab, extra=()):
+    """How many species of the place have no evidence that they occur in its area (a GBIF record or a Wikipedia address, `place_inputs._evidence_ok`); `extra` names species being added in this very change, whose evidence is written with it.
+    A genus row with no record is one of these (owner 13 Dec: a genus is replaced by the real species GBIF records there). `tab` is the species-row table by id."""
+    import place_inputs
+    have = place_inputs.area_of(root, place.get('id') or '')
+    return sum(1 for s in place_inputs.species_of(place, tab) if s not in extra and not place_inputs._evidence_ok(have.get(s)))
+
+
+def missing(place, tl_of, has_picture=None, unevidenced=None):
     """MISSING data: the place is not finished. Allowed in pilot, required for main (owner 8 Dec 2026): the floors for species, plants and links, and (owner 11 Dec 2026, #1524) a stored picture.
-    `has_picture` is None when the caller does not know (no check), else True or False."""
+    `has_picture` is None when the caller does not know (no check), else True or False. `unevidenced` is the number of species with no area record (owner 17 Dec: a main place has one for every species), None when the caller does not know."""
     ns, npl, nl = counts(place, tl_of)[:3]
     fl = contracts.PLACE_FLOORS['official' if official_list(place) else 'other']
     why = []
@@ -58,9 +66,10 @@ def missing(place, tl_of, has_picture=None):
     if npl < fl[1]: why.append('plants %d<%d' % (npl, fl[1]))
     if nl < fl[2]: why.append('links %d<%d' % (nl, fl[2]))
     if has_picture is False: why.append('no stored picture')
+    if unevidenced: why.append('%d species without area evidence' % unevidenced)
     return why
 
 
-def problems(place, tl_of, pilot=False, has_picture=None):
+def problems(place, tl_of, pilot=False, has_picture=None, unevidenced=None):
     """What is wrong with a place: a pilot place only has to be free of bad data; a main place also has to have no missing data."""
-    return missing(place, tl_of, has_picture) + bad(place, tl_of) if not pilot else bad(place, tl_of)
+    return missing(place, tl_of, has_picture, unevidenced) + bad(place, tl_of) if not pilot else bad(place, tl_of)

@@ -337,10 +337,14 @@ class Places:
         import place_inputs; old_sp = set(place_inputs.species_of(self.places[pid], self.tab))
         errs = self._area_problems(self.places[pid], new, area)
         if errs: return _res('update', 'refused', pid, dry, reason='area', errors=errs)
+        un = 0
+        if self.places[pid].get('stage') == 'pilot' and new.get('stage') != 'pilot':   # a place enters main only when every one of its species has a record that it occurs in the area (owner 17 Dec, #1599; a genus row with none is one of them)
+            un = admission.unevidenced(new, self.root, self.tab)
         before = set(self.admission(self.places[pid])); worse = [w for w in self.admission(new) if w not in before and not _improved(w, before)]
         if worse and self._only_drops_unsourced_links(self.places[pid], new):   # removing links that had no source is never "making it worse" (#1326): the floor it then misses is the place's own gap to repair, and fewer unsourced links is not a new problem
             kind = lambda w: 'unsourced' if w.endswith('without evidence') else w.split(' ')[0]
             seen = {kind(w) for w in before} | {'links', 'species', 'plants'}; worse = [w for w in worse if kind(w) not in seen]
+        if un: worse.append('%d species without area evidence' % un)
         if worse: return _res('update', 'refused', pid, dry, reason='admission', errors=worse)
         if self.places[pid].get('stage') == 'pilot' and new.get('stage') != 'pilot' and not os.path.exists(os.path.join(self.root, 'data', 'outlines', pid + '.json')):   # a species is verified against the outline, so a place enters main only with one (#1617)
             return _res('update', 'refused', pid, dry, reason='outline', errors=['a place needs an outline to enter main'])
