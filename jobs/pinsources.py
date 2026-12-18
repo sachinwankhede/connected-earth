@@ -1,0 +1,85 @@
+#!/usr/bin/env python3
+"""pinsources.py: where did each place's map point come from? (owner 14 and 17 Dec, #1662)
+Places made before the source rule have a map point and no record of where it came from. For each such place this finds a source only when it can be verified, in this order, and writes `updateplaces` lines ({"id", "set": {"pinsrc": ...}}) for the place writer, which records it next to the place (data/place_inputs/):
+  1. the point is the one the old job report gave it (jobs/reports/us-parks.json, missouri-parks.json: the PAD-US unit's point), no network;
+  2. the point lies inside the place's outline (data/outlines/), which was taken from PAD-US, OpenStreetMap or Wikidata (data/outline_records.json), no network;
+  3. the place's English Wikipedia article has a Wikidata coordinate within 5 km of the point (through lib/wm.py).
+Whatever none confirms is written as `unknown`; nothing is guessed. Usage: pinsources.py --out lines.json [--max 300] [--retry-unknown]. Writes no data itself."""
+import json, math, os, sys
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
+for d in ('lib', 'build', 'jobs'): sys.path.insert(0, os.path.join(ROOT, d))
+
+WD_KM = 5.0
+WDR = 'https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims&ids='
+
+def km(lat1, lon1, lat2, lon2):
+    p = math.pi / 180; a = math.sin((lat2 - lat1) * p / 2) ** 2 + math.cos(lat1 * p) * math.cos(lat2 * p) * math.sin((lon2 - lon1) * p / 2) ** 2
+    return 12742 * math.asin(math.sqrt(a))
+
+def report_sources(root):
+    """{place id: source} for places whose point is still the one an old job report gave it (to 3 decimals)."""
+    import outline_records
+    out = {}
+    for f, label in (('us-parks.json', 'US parks'), ('missouri-parks.json', 'Missouri parks')):
+        try: rows = json.load(open(os.path.join(root, 'jobs', 'reports', f), encoding='utf-8'))
+        except (OSError, ValueError): continue
+        for r in rows:
+            if isinstance(r, dict) and r.get('id') and r.get('lat') is not None: out[r['id']] = (r['lat'], r['lon'], '%s (old job report jobs/reports/%s, %s: the unit\'s point)' % (outline_records.padus_page(r.get('name')), f, label))
+    return out
+
+def outline_source(root, pid, e, records):
+    """'inside its <source> outline' when the point lies in the place's outline, else None."""
+    import outline_check
+    try: o = json.load(open(os.path.join(root, 'data', 'outlines', pid + '.json'), encoding='utf-8'))
+    except (OSError, ValueError): return None
+    if not outline_check.inside(e['lon'], e['lat'], o.get('r') or []): return None
+    return 'inside its %s outline (data/outline_records.json)' % ((records.get(pid) or {}).get('source') or 'recorded')
+
+def wikidata_sources(places, get, km_max=WD_KM):
+    """{place id: source} for places whose English Wikipedia article has a Wikidata coordinate within `km_max` of the point. places: [(pid, entry)]."""
+    import rowtitles as RT
+    titles = {pid: e.get('imgwiki') for pid, e in places if e.get('imgwiki')}
+    found = RT.titles_of(sorted(set(titles.values())), get)
+    q = {pid: (found.get(t) or ['', ''])[1] for pid, t in titles.items()}
+    ids = sorted({v for v in q.values() if v}); coord = {}
+    for i in range(0, len(ids), 20):
+        for k, v in ((get(WDR + '|'.join(ids[i:i + 20])) or {}).get('entities') or {}).items():
+            for c in (v.get('claims') or {}).get('P625') or []:
+                val = ((c.get('mainsnak') or {}).get('datavalue') or {}).get('value')
+                if isinstance(val, dict) and 'latitude' in val: coord[k] = (val['latitude'], val['longitude']); break
+    out = {}
+    for pid, e in places:
+        c = coord.get(q.get(pid))
+        if c and km(e['lat'], e['lon'], c[0], c[1]) <= km_max: out[pid] = 'https://en.wikipedia.org/wiki/%s (Wikidata coordinate %s within %d km of the point)' % (titles[pid].replace(' ', '_'), q[pid], km_max)
+    return out
+
+def decide(root, get, cap=300, retry_unknown=False):
+    """(lines, counts): updateplaces lines for at most `cap` places that have no pin source (or `unknown`, with retry_unknown); counts by how."""
+    import place_inputs
+    pin = {pid: (r.get('pin') or {}) for pid, r in place_inputs.PlaceInputs(root).recs.items()}
+    todo = [(pid, e) for pid, e in place_inputs.places(root) if not pin.get(pid) or (retry_unknown and pin[pid].get('src') == 'unknown')]
+    try: records = json.load(open(os.path.join(root, 'data', 'outline_records.json'), encoding='utf-8'))
+    except (OSError, ValueError): records = {}
+    rep = report_sources(root); how = {}; left = []
+    for pid, e in todo:
+        r = rep.get(pid)
+        if r and abs(r[0] - e['lat']) < 1e-3 and abs(r[1] - e['lon']) < 1e-3: how[pid] = ('report', r[2]); continue
+        s = outline_source(root, pid, e, records)
+        if s: how[pid] = ('outline', s); continue
+        left.append((pid, e))
+    wd = wikidata_sources(left[:cap], get) if get else {}
+    for pid, e in left[:cap]: how[pid] = ('wikipedia', wd[pid]) if pid in wd else ('unknown', 'unknown')
+    order = [pid for pid, _ in todo if pid in how][:cap]
+    counts = {}
+    for pid in order: counts[how[pid][0]] = counts.get(how[pid][0], 0) + 1
+    return [{'id': pid, 'set': {'pinsrc': how[pid][1]}} for pid in order], counts
+
+def main(argv):
+    import wm
+    out = argv[argv.index('--out') + 1] if '--out' in argv else 'pinsources.json'
+    cap = int(argv[argv.index('--max') + 1]) if '--max' in argv else 300
+    lines, counts = decide(ROOT, wm.get, cap, '--retry-unknown' in argv)
+    json.dump(lines, open(out, 'w'))
+    print('%d places: %s' % (len(lines), ', '.join('%d %s' % (v, k) for k, v in sorted(counts.items())) or 'none'))
+
+if __name__ == '__main__': main(sys.argv[1:])

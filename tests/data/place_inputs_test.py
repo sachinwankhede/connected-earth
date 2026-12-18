@@ -50,6 +50,13 @@ class T(unittest.TestCase):
         x = pi.PlaceInputs(r); x.add_area('p', {'sa': 'search', 'sb': 'https://en.wikipedia.org/wiki/Sb'}); x.commit()
         self.assertEqual(pi.evidence_counts(r), {'pairs': 2, 'species': 2, 'gbif': 0, 'wikipedia': 1, 'search': 1, 'none': 0, 'no_outline': 0}); self.assertEqual(pi.evidence_counts(r, only={'other'})['pairs'], 0)
 
+    def test_unknown_pin_sources_are_counted_and_limited(self):   # #1662
+        r = tree({'p': place()}); pi.stamp(r); x = pi.PlaceInputs(r); x.set_pin('p', 'unknown', 1, 2); x.commit(); old = pi.PIN_UNKNOWN_LIMIT
+        try:
+            pi.PIN_UNKNOWN_LIMIT = 0; self.assertTrue(any('recorded as `unknown`' in e for e in pi.PlaceInputs(r).check()[0]))
+            pi.PIN_UNKNOWN_LIMIT = 1; self.assertFalse(any('recorded as `unknown`' in e for e in pi.PlaceInputs(r).check()[0]))
+        finally: pi.PIN_UNKNOWN_LIMIT = old
+
     def test_gbif_evidence_needs_an_occurrence_id(self):   # #1456
         r = tree({'p': place()}); pi.stamp(r); os.makedirs(os.path.join(r, 'data', 'species')); json.dump({'sa': {'rank': 'SPECIES', 'key': 5}}, open(os.path.join(r, 'data', 'species', 'taxonomy.json'), 'w'))
         x = pi.PlaceInputs(r); x.add_area('p', {'sa': 'gbif:6:outline:123'}); x.commit(); self.assertTrue(any('own key' in e for e in pi.PlaceInputs(r).check()[0]))
