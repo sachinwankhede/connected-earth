@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "artemisia",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Artemisia (genus)",
+  "rev": 1377166808,
+  "at": "2026-12-18"
+ }
 }

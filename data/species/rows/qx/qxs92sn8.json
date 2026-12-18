@@ -9,5 +9,10 @@
  "sid": "qxs92sn8",
  "sk": "taxon",
  "src": "legacy",
- "was": "heloderma-suspectum"
+ "was": "heloderma-suspectum",
+ "aboutFrom": {
+  "title": "Gila monster",
+  "rev": 1389411114,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "dkmcfnwn",
  "sk": "taxon",
  "src": "legacy",
- "was": "downingia-bicornuta"
+ "was": "downingia-bicornuta",
+ "aboutFrom": {
+  "title": "Downingia bicornuta",
+  "rev": 1297741424,
+  "at": "2026-12-18"
+ }
 }

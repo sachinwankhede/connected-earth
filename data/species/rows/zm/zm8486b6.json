@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Eriocaulon aquaticum is a species of flowering plant within the genus Eriocaulon and family Eriocaulaceae.",
- "was": "eriocaulon-aquaticum"
+ "was": "eriocaulon-aquaticum",
+ "aboutFrom": {
+  "title": "Eriocaulon aquaticum",
+  "rev": 1369228724,
+  "at": "2026-12-18"
+ }
 }

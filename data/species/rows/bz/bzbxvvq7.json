@@ -9,5 +9,10 @@
  "sid": "bzbxvvq7",
  "sk": "taxon",
  "src": "legacy",
- "was": "hesperoyucca-whipplei"
+ "was": "hesperoyucca-whipplei",
+ "aboutFrom": {
+  "title": "Hesperoyucca whipplei",
+  "rev": 1366006722,
+  "at": "2026-12-18"
+ }
 }

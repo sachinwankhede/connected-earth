@@ -9,5 +9,10 @@
  "sid": "dvnmztjr",
  "sk": "taxon",
  "src": "legacy",
- "was": "zonotrichia-albicollis"
+ "was": "zonotrichia-albicollis",
+ "aboutFrom": {
+  "title": "Zonotrichia albicollis",
+  "rev": 1383857785,
+  "at": "2026-12-18"
+ }
 }

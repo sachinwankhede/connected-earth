@@ -9,5 +9,10 @@
  "sid": "c722khmv",
  "sk": "taxon",
  "src": "legacy",
- "was": "quercus-virginiana"
+ "was": "quercus-virginiana",
+ "aboutFrom": {
+  "title": "Quercus virginiana",
+  "rev": 1389334286,
+  "at": "2026-12-18"
+ }
 }

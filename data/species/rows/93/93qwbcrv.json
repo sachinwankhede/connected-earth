@@ -9,5 +9,10 @@
  "sid": "93qwbcrv",
  "sk": "taxon",
  "src": "legacy",
- "was": "bombus-bifarius"
+ "was": "bombus-bifarius",
+ "aboutFrom": {
+  "title": "Bombus bifarius",
+  "rev": 1317660116,
+  "at": "2026-12-18"
+ }
 }

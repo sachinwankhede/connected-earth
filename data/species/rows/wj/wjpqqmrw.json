@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Albizia julibrissin, the Persian silk tree, pink silk tree, or mimosa tree, is a species of tree in the Fabaceae family, native to southwestern and eastern Asia.",
- "was": "albizia-julibrissin"
+ "was": "albizia-julibrissin",
+ "aboutFrom": {
+  "title": "Albizia julibrissin",
+  "rev": 1391445831,
+  "at": "2026-12-18"
+ }
 }

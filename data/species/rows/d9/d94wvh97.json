@@ -9,5 +9,10 @@
  "sid": "d94wvh97",
  "sk": "taxon",
  "src": "legacy",
- "was": "penstemon-angustifolius"
+ "was": "penstemon-angustifolius",
+ "aboutFrom": {
+  "title": "Penstemon angustifolius",
+  "rev": 1376344303,
+  "at": "2026-12-18"
+ }
 }

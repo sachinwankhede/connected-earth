@@ -10,5 +10,10 @@
  "sid": "ddpmhtrf",
  "sk": "taxon",
  "src": "legacy",
- "was": "pinus-albicaulis"
+ "was": "pinus-albicaulis",
+ "aboutFrom": {
+  "title": "Whitebark pine",
+  "rev": 1388890408,
+  "at": "2026-12-18"
+ }
 }

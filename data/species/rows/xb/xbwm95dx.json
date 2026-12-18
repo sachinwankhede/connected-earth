@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Shepherdia argentea, commonly called silver buffaloberry, bull berry, or thorny buffaloberry, is a species of Shepherdia in the oleaster family. It is native to central and western North America.",
- "was": "shepherdia-argentea"
+ "was": "shepherdia-argentea",
+ "aboutFrom": {
+  "title": "Shepherdia argentea",
+  "rev": 1321742624,
+  "at": "2026-12-18"
+ }
 }

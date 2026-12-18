@@ -9,5 +9,10 @@
  "sid": "j9j38c4m",
  "sk": "taxon",
  "src": "legacy",
- "was": "croton-punctatus"
+ "was": "croton-punctatus",
+ "aboutFrom": {
+  "title": "Croton punctatus",
+  "rev": 1328786237,
+  "at": "2026-12-18"
+ }
 }

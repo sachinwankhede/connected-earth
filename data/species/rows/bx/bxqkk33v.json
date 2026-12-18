@@ -9,5 +9,10 @@
  "sid": "bxqkk33v",
  "sk": "taxon",
  "src": "legacy",
- "was": "salix-geyeriana"
+ "was": "salix-geyeriana",
+ "aboutFrom": {
+  "title": "Salix geyeriana",
+  "rev": 1315320765,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Prunus alabamensis, the Alabama cherry or Alabama black cherry, is an uncommon to rare species of tree in the rose family endemic to parts of the Southeastern United States.",
- "was": "prunus-alabamensis"
+ "was": "prunus-alabamensis",
+ "aboutFrom": {
+  "title": "Prunus alabamensis",
+  "rev": 1367690886,
+  "at": "2026-12-18"
+ }
 }

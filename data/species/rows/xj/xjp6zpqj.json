@@ -11,5 +11,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "pongo-abelii",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Sumatran orangutan",
+  "rev": 1390456416,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "bz2zv83d",
  "sk": "taxon",
  "src": "legacy",
- "was": "lagopus-muta"
+ "was": "lagopus-muta",
+ "aboutFrom": {
+  "title": "Rock ptarmigan",
+  "rev": 1378474686,
+  "at": "2026-12-18"
+ }
 }

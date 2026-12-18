@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Dipsacus fullonum, syn. Dipsacus sylvestris, is a species of flowering plant known by the common names wild teasel or fuller's teasel, although the latter name is usually applied to the cultivated…",
- "was": "dipsacus-fullonum"
+ "was": "dipsacus-fullonum",
+ "aboutFrom": {
+  "title": "Dipsacus fullonum",
+  "rev": 1375022541,
+  "at": "2026-12-18"
+ }
 }

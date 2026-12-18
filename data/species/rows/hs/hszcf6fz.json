@@ -9,5 +9,10 @@
  "sid": "hszcf6fz",
  "sk": "taxon",
  "src": "legacy",
- "was": "spizella-pusilla"
+ "was": "spizella-pusilla",
+ "aboutFrom": {
+  "title": "Spizella pusilla",
+  "rev": 1354970131,
+  "at": "2026-12-18"
+ }
 }

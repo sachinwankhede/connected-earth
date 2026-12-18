@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Quercus agrifolia, the coast live oak or California live oak, is a live oak (a semi-evergreen oak) native to the California Floristic Province.",
- "was": "quercus-agrifolia"
+ "was": "quercus-agrifolia",
+ "aboutFrom": {
+  "title": "Quercus agrifolia",
+  "rev": 1377529978,
+  "at": "2026-12-18"
+ }
 }

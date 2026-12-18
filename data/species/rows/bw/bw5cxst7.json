@@ -9,5 +9,10 @@
  "sid": "bw5cxst7",
  "sk": "taxon",
  "src": "legacy",
- "was": "tephrosia-virginiana"
+ "was": "tephrosia-virginiana",
+ "aboutFrom": {
+  "title": "Tephrosia virginiana",
+  "rev": 1382928407,
+  "at": "2026-12-18"
+ }
 }

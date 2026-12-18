@@ -9,5 +9,10 @@
  "sid": "qhxf58bw",
  "sk": "taxon",
  "src": "legacy",
- "was": "ovis-dalli"
+ "was": "ovis-dalli",
+ "aboutFrom": {
+  "title": "Dall sheep",
+  "rev": 1376842039,
+  "at": "2026-12-18"
+ }
 }

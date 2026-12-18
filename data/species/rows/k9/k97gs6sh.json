@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Torreya taxifolia, commonly known as Florida torreya or stinking-cedar, but also sometimes as Florida nutmeg or gopher wood, is an endangered coniferous subcanopy tree of the yew family, Taxaceae.",
- "was": "torreya-taxifolia"
+ "was": "torreya-taxifolia",
+ "aboutFrom": {
+  "title": "Torreya taxifolia",
+  "rev": 1391619199,
+  "at": "2026-12-18"
+ }
 }

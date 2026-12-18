@@ -9,5 +9,10 @@
  "sid": "7np3tj8j",
  "sk": "taxon",
  "src": "legacy",
- "was": "emoia-cyanura"
+ "was": "emoia-cyanura",
+ "aboutFrom": {
+  "title": "Emoia cyanura",
+  "rev": 1292619016,
+  "at": "2026-12-18"
+ }
 }

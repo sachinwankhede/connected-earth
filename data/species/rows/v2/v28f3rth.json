@@ -9,5 +9,10 @@
  "sid": "v28f3rth",
  "sk": "taxon",
  "src": "legacy",
- "was": "persicaria-lapathifolia"
+ "was": "persicaria-lapathifolia",
+ "aboutFrom": {
+  "title": "Persicaria lapathifolia",
+  "rev": 1383762905,
+  "at": "2026-12-18"
+ }
 }

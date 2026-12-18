@@ -9,5 +9,10 @@
  "sid": "tznhdf8k",
  "sk": "taxon",
  "src": "legacy",
- "was": "hemiargus-hanno"
+ "was": "hemiargus-hanno",
+ "aboutFrom": {
+  "title": "Hemiargus hanno",
+  "rev": 1352885703,
+  "at": "2026-12-18"
+ }
 }

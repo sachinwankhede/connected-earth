@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Epilobium brachycarpum is a species of willowherb known by the common names tall willowherb, tall annual willowherb, panicled willowherb and tall fireweed.",
- "was": "epilobium-brachycarpum"
+ "was": "epilobium-brachycarpum",
+ "aboutFrom": {
+  "title": "Epilobium brachycarpum",
+  "rev": 1290293268,
+  "at": "2026-12-18"
+ }
 }

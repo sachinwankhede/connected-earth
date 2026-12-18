@@ -9,5 +9,10 @@
  "sid": "hmtzb8h5",
  "sk": "taxon",
  "src": "legacy",
- "was": "nymphalis-antiopa"
+ "was": "nymphalis-antiopa",
+ "aboutFrom": {
+  "title": "Nymphalis antiopa",
+  "rev": 1389211681,
+  "at": "2026-12-18"
+ }
 }

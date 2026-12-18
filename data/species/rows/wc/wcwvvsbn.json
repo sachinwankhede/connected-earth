@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Astragalus agrestis is a species of milkvetch known by the common names purple milkvetch, purple loco, and field milkvetch.",
- "was": "astragalus-agrestis"
+ "was": "astragalus-agrestis",
+ "aboutFrom": {
+  "title": "Astragalus agrestis",
+  "rev": 1367086085,
+  "at": "2026-12-18"
+ }
 }

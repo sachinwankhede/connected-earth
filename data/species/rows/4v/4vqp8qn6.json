@@ -10,5 +10,10 @@
  "sid": "4vqp8qn6",
  "sk": "taxon",
  "src": "legacy",
- "was": "ursus-maritimus"
+ "was": "ursus-maritimus",
+ "aboutFrom": {
+  "title": "Polar bear",
+  "rev": 1385828693,
+  "at": "2026-12-18"
+ }
 }

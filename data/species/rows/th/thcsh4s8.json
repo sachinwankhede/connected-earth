@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Juniperus communis, the common juniper, is a species of small tree or shrub in the cypress family Cupressaceae.",
- "was": "juniperus-communis"
+ "was": "juniperus-communis",
+ "aboutFrom": {
+  "title": "Juniperus communis",
+  "rev": 1385359369,
+  "at": "2026-12-18"
+ }
 }

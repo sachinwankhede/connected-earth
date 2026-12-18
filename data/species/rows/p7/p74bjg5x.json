@@ -9,5 +9,10 @@
  "sid": "p74bjg5x",
  "sk": "taxon",
  "src": "legacy",
- "was": "hemiechinus-auritus"
+ "was": "hemiechinus-auritus",
+ "aboutFrom": {
+  "title": "Long-eared hedgehog",
+  "rev": 1381329727,
+  "at": "2026-12-18"
+ }
 }

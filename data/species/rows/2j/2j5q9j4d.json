@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Psychotria tenuifolia, commonly known as velvet-leaved wild coffee, is a species of plant in the family Rubiaceae. It is native to southern Florida, South America and the Caribbean.",
- "was": "psychotria-tenuifolia"
+ "was": "psychotria-tenuifolia",
+ "aboutFrom": {
+  "title": "Psychotria tenuifolia",
+  "rev": 1278176521,
+  "at": "2026-12-18"
+ }
 }

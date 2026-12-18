@@ -9,5 +9,10 @@
  "sid": "h83mxc24",
  "sk": "taxon",
  "src": "legacy",
- "was": "astragalus-crassicarpus"
+ "was": "astragalus-crassicarpus",
+ "aboutFrom": {
+  "title": "Astragalus crassicarpus",
+  "rev": 1329389874,
+  "at": "2026-12-18"
+ }
 }

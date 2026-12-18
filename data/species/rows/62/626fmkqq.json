@@ -9,5 +9,10 @@
  "sid": "626fmkqq",
  "sk": "taxon",
  "src": "legacy",
- "was": "andrena-erigeniae"
+ "was": "andrena-erigeniae",
+ "aboutFrom": {
+  "title": "Andrena erigeniae",
+  "rev": 1009098496,
+  "at": "2026-12-18"
+ }
 }

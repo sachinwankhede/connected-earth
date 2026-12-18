@@ -9,5 +9,10 @@
  "sid": "cxqxxsjk",
  "sk": "taxon",
  "src": "legacy",
- "was": "otis-tarda"
+ "was": "otis-tarda",
+ "aboutFrom": {
+  "title": "Great bustard",
+  "rev": 1389339921,
+  "at": "2026-12-18"
+ }
 }

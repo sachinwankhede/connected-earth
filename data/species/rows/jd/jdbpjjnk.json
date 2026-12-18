@@ -9,5 +9,10 @@
  "sid": "jdbpjjnk",
  "sk": "taxon",
  "src": "legacy",
- "was": "marmota-monax"
+ "was": "marmota-monax",
+ "aboutFrom": {
+  "title": "Marmota monax",
+  "rev": 1389428069,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "v9sxdxmz",
  "sk": "taxon",
  "src": "legacy",
- "was": "adiantum-aleuticum"
+ "was": "adiantum-aleuticum",
+ "aboutFrom": {
+  "title": "Adiantum aleuticum",
+  "rev": 1386284803,
+  "at": "2026-12-18"
+ }
 }

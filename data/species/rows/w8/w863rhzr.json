@@ -9,5 +9,10 @@
  "sid": "w863rhzr",
  "sk": "taxon",
  "src": "legacy",
- "was": "haliaeetus-pelagicus"
+ "was": "haliaeetus-pelagicus",
+ "aboutFrom": {
+  "title": "Steller's sea eagle",
+  "rev": 1390358885,
+  "at": "2026-12-18"
+ }
 }

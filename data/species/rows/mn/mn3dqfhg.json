@@ -9,5 +9,10 @@
  "sid": "mn3dqfhg",
  "sk": "taxon",
  "src": "legacy",
- "was": "carex-pensylvanica"
+ "was": "carex-pensylvanica",
+ "aboutFrom": {
+  "title": "Carex pensylvanica",
+  "rev": 1378068953,
+  "at": "2026-12-18"
+ }
 }

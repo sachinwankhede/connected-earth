@@ -9,5 +9,10 @@
  "sid": "vgmndss9",
  "sk": "taxon",
  "src": "legacy",
- "was": "tradescantia-virginiana"
+ "was": "tradescantia-virginiana",
+ "aboutFrom": {
+  "title": "Tradescantia virginiana",
+  "rev": 1357772594,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sid": "n7dghf63",
  "sk": "taxon",
  "src": "legacy",
- "was": "cryptoprocta-ferox"
+ "was": "cryptoprocta-ferox",
+ "aboutFrom": {
+  "title": "Fossa (animal)",
+  "rev": 1390790108,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "x5z34m52",
  "sk": "taxon",
  "src": "legacy",
- "was": "carex-scabrata"
+ "was": "carex-scabrata",
+ "aboutFrom": {
+  "title": "Carex scabrata",
+  "rev": 1314311019,
+  "at": "2026-12-18"
+ }
 }

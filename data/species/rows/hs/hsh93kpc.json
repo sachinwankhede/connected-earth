@@ -9,5 +9,10 @@
  "sid": "hsh93kpc",
  "sk": "taxon",
  "src": "legacy",
- "was": "hippocamelus-bisulcus"
+ "was": "hippocamelus-bisulcus",
+ "aboutFrom": {
+  "title": "South Andean deer",
+  "rev": 1384646562,
+  "at": "2026-12-18"
+ }
 }

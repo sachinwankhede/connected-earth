@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "sphaeropteris-lunulata"
+ "was": "sphaeropteris-lunulata",
+ "aboutFrom": {
+  "title": "Sphaeropteris lunulata",
+  "rev": 1329673755,
+  "at": "2026-12-18"
+ }
 }

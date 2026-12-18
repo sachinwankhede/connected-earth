@@ -9,5 +9,10 @@
  "sid": "b4fpwk92",
  "sk": "taxon",
  "src": "legacy",
- "was": "pipilo-erythrophthalmus"
+ "was": "pipilo-erythrophthalmus",
+ "aboutFrom": {
+  "title": "Pipilo erythrophthalmus",
+  "rev": 1387259877,
+  "at": "2026-12-18"
+ }
 }

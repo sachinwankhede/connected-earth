@@ -9,5 +9,10 @@
  "sid": "vvd979dw",
  "sk": "taxon",
  "src": "legacy",
- "was": "papilio-machaon"
+ "was": "papilio-machaon",
+ "aboutFrom": {
+  "title": "Papilio machaon",
+  "rev": 1387352017,
+  "at": "2026-12-18"
+ }
 }

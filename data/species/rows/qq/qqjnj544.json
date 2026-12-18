@@ -9,5 +9,10 @@
  "sid": "qqjnj544",
  "sk": "taxon",
  "src": "legacy",
- "was": "brevoortia-patronus"
+ "was": "brevoortia-patronus",
+ "aboutFrom": {
+  "title": "Gulf menhaden",
+  "rev": 1390415980,
+  "at": "2026-12-18"
+ }
 }

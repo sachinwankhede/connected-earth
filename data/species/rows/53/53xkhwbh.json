@@ -9,5 +9,10 @@
  "sid": "53xkhwbh",
  "sk": "taxon",
  "src": "legacy",
- "was": "geranium-richardsonii"
+ "was": "geranium-richardsonii",
+ "aboutFrom": {
+  "title": "Geranium richardsonii",
+  "rev": 1247774279,
+  "at": "2026-12-18"
+ }
 }

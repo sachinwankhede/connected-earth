@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Scolecocampa liburna, the dead-wood borer, is a moth in the family Erebidae. The species was first described by Carl Geyer in 1837.",
- "was": "scolecocampa-liburna"
+ "was": "scolecocampa-liburna",
+ "aboutFrom": {
+  "title": "Scolecocampa liburna",
+  "rev": 1023872161,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "welwitschia",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Welwitschia",
+  "rev": 1390275248,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The black-crested titmouse or Mexican titmouse, is a passerine bird in the family Paridae, the tits and chickadees. It is found in Mexico and the U. S.",
- "was": "baeolophus-atricristatus"
+ "was": "baeolophus-atricristatus",
+ "aboutFrom": {
+  "title": "Baeolophus atricristatus",
+  "rev": 1390176800,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "35qd4gh5",
  "sk": "taxon",
  "src": "legacy",
- "was": "pitangus-sulphuratus"
+ "was": "pitangus-sulphuratus",
+ "aboutFrom": {
+  "title": "Great kiskadee",
+  "rev": 1389611174,
+  "at": "2026-12-18"
+ }
 }

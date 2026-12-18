@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Dichomeris ligulella, the palmerworm, is a moth of the family Gelechiidae. It is found in eastern North America.",
- "was": "dichomeris-ligulella"
+ "was": "dichomeris-ligulella",
+ "aboutFrom": {
+  "title": "Dichomeris ligulella",
+  "rev": 1317328721,
+  "at": "2026-12-18"
+ }
 }

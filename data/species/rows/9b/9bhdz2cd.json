@@ -9,5 +9,10 @@
  "sid": "9bhdz2cd",
  "sk": "taxon",
  "src": "legacy",
- "was": "penaeus-latisulcatus"
+ "was": "penaeus-latisulcatus",
+ "aboutFrom": {
+  "title": "Western king prawn",
+  "rev": 1389257199,
+  "at": "2026-12-18"
+ }
 }

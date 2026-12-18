@@ -9,5 +9,10 @@
  "sid": "dvm63wq6",
  "sk": "taxon",
  "src": "legacy",
- "was": "sciurus-aberti"
+ "was": "sciurus-aberti",
+ "aboutFrom": {
+  "title": "Sciurus aberti",
+  "rev": 1390342627,
+  "at": "2026-12-18"
+ }
 }

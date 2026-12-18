@@ -9,5 +9,10 @@
  "sid": "vc6v45p8",
  "sk": "taxon",
  "src": "legacy",
- "was": "pteronura-brasiliensis"
+ "was": "pteronura-brasiliensis",
+ "aboutFrom": {
+  "title": "Giant otter",
+  "rev": 1391011643,
+  "at": "2026-12-18"
+ }
 }

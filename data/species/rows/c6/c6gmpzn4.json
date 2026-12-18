@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Aesculus glabra, commonly known as Ohio buckeye, Texas buckeye, or fetid buckeye, is a species of tree in the soapberry family (Sapindaceae) native to North America.",
- "was": "aesculus-glabra"
+ "was": "aesculus-glabra",
+ "aboutFrom": {
+  "title": "Aesculus glabra",
+  "rev": 1387591687,
+  "at": "2026-12-18"
+ }
 }

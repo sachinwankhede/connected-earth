@@ -9,5 +9,10 @@
  "sid": "7t9jg66v",
  "sk": "taxon",
  "src": "legacy",
- "was": "anguilla-anguilla"
+ "was": "anguilla-anguilla",
+ "aboutFrom": {
+  "title": "European eel",
+  "rev": 1389564359,
+  "at": "2026-12-18"
+ }
 }

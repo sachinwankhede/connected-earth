@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Hypena scabra, the green cloverworm or black snout, is a moth of the family Erebidae. The species was first described by Johan Christian Fabricius in 1798.",
- "was": "hypena-scabra"
+ "was": "hypena-scabra",
+ "aboutFrom": {
+  "title": "Hypena scabra",
+  "rev": 1383300688,
+  "at": "2026-12-18"
+ }
 }

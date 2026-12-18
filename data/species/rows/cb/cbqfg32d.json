@@ -9,5 +9,10 @@
  "sid": "cbqfg32d",
  "sk": "taxon",
  "src": "legacy",
- "was": "acronicta-insita"
+ "was": "acronicta-insita",
+ "aboutFrom": {
+  "title": "Acronicta insita",
+  "rev": 1351860619,
+  "at": "2026-12-18"
+ }
 }

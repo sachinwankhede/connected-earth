@@ -9,5 +9,10 @@
  "sid": "d6hqwftg",
  "sk": "taxon",
  "src": "legacy",
- "was": "aphelocoma-californica"
+ "was": "aphelocoma-californica",
+ "aboutFrom": {
+  "title": "Aphelocoma californica",
+  "rev": 1390549917,
+  "at": "2026-12-18"
+ }
 }

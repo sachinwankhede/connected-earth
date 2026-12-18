@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 1,
  "was": "miconia-albicans",
- "wiki": "Miconia albicans"
+ "wiki": "Miconia albicans",
+ "aboutFrom": {
+  "title": "Miconia albicans",
+  "rev": 1389721331,
+  "at": "2026-12-18"
+ }
 }

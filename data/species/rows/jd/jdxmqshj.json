@@ -9,5 +9,10 @@
  "sid": "jdxmqshj",
  "sk": "taxon",
  "src": "legacy",
- "was": "spinulum-annotinum"
+ "was": "spinulum-annotinum",
+ "aboutFrom": {
+  "title": "Spinulum annotinum",
+  "rev": 1371181101,
+  "at": "2026-12-18"
+ }
 }

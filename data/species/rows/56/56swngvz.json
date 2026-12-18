@@ -11,5 +11,10 @@
  "stage": "pilot",
  "tl": 3,
  "was": "momotus-lessonii",
- "wiki": "Lesson's motmot"
+ "wiki": "Lesson's motmot",
+ "aboutFrom": {
+  "title": "Lesson's motmot",
+  "rev": 1377430999,
+  "at": "2026-12-18"
+ }
 }

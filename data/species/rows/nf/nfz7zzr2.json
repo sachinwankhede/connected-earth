@@ -9,5 +9,10 @@
  "sid": "nfz7zzr2",
  "sk": "taxon",
  "src": "legacy",
- "was": "larix-occidentalis"
+ "was": "larix-occidentalis",
+ "aboutFrom": {
+  "title": "Larix occidentalis",
+  "rev": 1389642946,
+  "at": "2026-12-18"
+ }
 }

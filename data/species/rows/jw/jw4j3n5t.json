@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "weinmannia",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Weinmannia",
+  "rev": 1276765162,
+  "at": "2026-12-18"
+ }
 }

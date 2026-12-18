@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Toxomerus politus, commonly known as the maize calligrapher, is a species of hoverfly (Diptera: Syrphidae). It is known from North, Central and South America.",
- "was": "toxomerus-politus"
+ "was": "toxomerus-politus",
+ "aboutFrom": {
+  "title": "Toxomerus politus",
+  "rev": 1390861289,
+  "at": "2026-12-18"
+ }
 }

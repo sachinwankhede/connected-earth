@@ -10,5 +10,10 @@
  "sid": "4kvcqvhm",
  "sk": "taxon",
  "src": "legacy",
- "was": "theropithecus-gelada"
+ "was": "theropithecus-gelada",
+ "aboutFrom": {
+  "title": "Gelada",
+  "rev": 1390476337,
+  "at": "2026-12-18"
+ }
 }

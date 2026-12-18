@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "acomys",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Spiny mouse",
+  "rev": 1390662684,
+  "at": "2026-12-18"
+ }
 }

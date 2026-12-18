@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Anacis tripteris is a North American species of flowering plant in the family Asteraceae.",
- "was": "coreopsis-tripteris"
+ "was": "coreopsis-tripteris",
+ "aboutFrom": {
+  "title": "Coreopsis tripteris",
+  "rev": 1354346176,
+  "at": "2026-12-18"
+ }
 }

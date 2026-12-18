@@ -9,5 +9,10 @@
  "sid": "73sp7vzb",
  "sk": "taxon",
  "src": "legacy",
- "was": "accipiter-cooperii"
+ "was": "accipiter-cooperii",
+ "aboutFrom": {
+  "title": "Cooper's hawk",
+  "rev": 1388875284,
+  "at": "2026-12-18"
+ }
 }

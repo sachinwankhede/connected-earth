@@ -9,5 +9,10 @@
  "sid": "vz8gc7j5",
  "sk": "taxon",
  "src": "legacy",
- "was": "ilex-vomitoria"
+ "was": "ilex-vomitoria",
+ "aboutFrom": {
+  "title": "Ilex vomitoria",
+  "rev": 1391365864,
+  "at": "2026-12-18"
+ }
 }

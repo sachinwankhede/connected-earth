@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "carex",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Carex",
+  "rev": 1386161688,
+  "at": "2026-12-18"
+ }
 }

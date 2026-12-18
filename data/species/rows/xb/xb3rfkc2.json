@@ -10,5 +10,10 @@
  "sid": "xb3rfkc2",
  "sk": "taxon",
  "src": "legacy",
- "was": "cynomys-parvidens"
+ "was": "cynomys-parvidens",
+ "aboutFrom": {
+  "title": "Utah prairie dog",
+  "rev": 1377199231,
+  "at": "2026-12-18"
+ }
 }

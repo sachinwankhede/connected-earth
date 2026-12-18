@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Smilax pumila, the sarsaparilla vine, is a North American species of plants native to the southeastern United States from eastern Texas to South Carolina.",
- "was": "smilax-pumila"
+ "was": "smilax-pumila",
+ "aboutFrom": {
+  "title": "Smilax pumila",
+  "rev": 1388757082,
+  "at": "2026-12-18"
+ }
 }

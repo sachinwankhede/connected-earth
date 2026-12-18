@@ -9,5 +9,10 @@
  "sid": "m6b5qnnw",
  "sk": "taxon",
  "src": "legacy",
- "was": "odocoileus-hemionus"
+ "was": "odocoileus-hemionus",
+ "aboutFrom": {
+  "title": "Odocoileus hemionus",
+  "rev": 1390505330,
+  "at": "2026-12-18"
+ }
 }

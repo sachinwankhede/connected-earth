@@ -9,5 +9,10 @@
  "sid": "gspbd7hs",
  "sk": "taxon",
  "src": "legacy",
- "was": "plantago-lanceolata"
+ "was": "plantago-lanceolata",
+ "aboutFrom": {
+  "title": "Plantago lanceolata",
+  "rev": 1377190915,
+  "at": "2026-12-18"
+ }
 }

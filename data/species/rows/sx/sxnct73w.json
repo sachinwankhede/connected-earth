@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Cornus obliqua, the blue-fruited dogwood, silky dogwood, or pale dogwood, is a flowering shrub of eastern North America in the dogwood family, Cornaceae.",
- "was": "cornus-obliqua"
+ "was": "cornus-obliqua",
+ "aboutFrom": {
+  "title": "Cornus obliqua",
+  "rev": 1309062284,
+  "at": "2026-12-18"
+ }
 }

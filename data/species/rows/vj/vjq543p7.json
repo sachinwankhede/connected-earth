@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Verbena canescens, often called the woolly or gray vervain, is a plant species belonging to the family Verbenaceae.",
- "was": "verbena-canescens"
+ "was": "verbena-canescens",
+ "aboutFrom": {
+  "title": "Verbena canescens",
+  "rev": 1337349362,
+  "at": "2026-12-18"
+ }
 }

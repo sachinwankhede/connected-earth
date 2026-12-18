@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Chelone glabra, or white turtlehead, is a herbaceous species of plant native to North America. Its native range extends from Georgia to Newfoundland and Labrador and from Mississippi to Manitoba.",
- "was": "chelone-glabra"
+ "was": "chelone-glabra",
+ "aboutFrom": {
+  "title": "Chelone glabra",
+  "rev": 1355310758,
+  "at": "2026-12-18"
+ }
 }

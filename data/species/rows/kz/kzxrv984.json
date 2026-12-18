@@ -9,5 +9,10 @@
  "sid": "kzxrv984",
  "sk": "taxon",
  "src": "legacy",
- "was": "sedum-ternatum"
+ "was": "sedum-ternatum",
+ "aboutFrom": {
+  "title": "Sedum ternatum",
+  "rev": 1011101833,
+  "at": "2026-12-18"
+ }
 }

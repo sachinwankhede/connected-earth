@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Verbesina virginica, known by the common names white crownbeard, or frostweed is a species of flowering plant in the family Asteraceae.",
- "was": "verbesina-virginica"
+ "was": "verbesina-virginica",
+ "aboutFrom": {
+  "title": "Verbesina virginica",
+  "rev": 1335508946,
+  "at": "2026-12-18"
+ }
 }

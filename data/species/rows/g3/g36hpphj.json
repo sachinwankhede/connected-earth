@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Oarisma garita, the Garita skipperling, western skipperling or Garita skipper, is a North American butterfly in the family Hesperiidae (skippers), subfamily Hesperiinae (grass skippers).",
- "was": "oarisma-garita"
+ "was": "oarisma-garita",
+ "aboutFrom": {
+  "title": "Oarisma garita",
+  "rev": 1345185413,
+  "at": "2026-12-18"
+ }
 }

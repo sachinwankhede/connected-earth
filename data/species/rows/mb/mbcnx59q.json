@@ -9,5 +9,10 @@
  "sid": "mbcnx59q",
  "sk": "taxon",
  "src": "legacy",
- "was": "chaetodipus-baileyi"
+ "was": "chaetodipus-baileyi",
+ "aboutFrom": {
+  "title": "Chaetodipus baileyi",
+  "rev": 1314125239,
+  "at": "2026-12-18"
+ }
 }

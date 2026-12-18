@@ -9,5 +9,10 @@
  "sid": "jb9xz8vw",
  "sk": "taxon",
  "src": "legacy",
- "was": "helenium-amarum"
+ "was": "helenium-amarum",
+ "aboutFrom": {
+  "title": "Helenium amarum",
+  "rev": 1297742761,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "bn99k96d",
  "sk": "taxon",
  "src": "legacy",
- "was": "setophaga-coronata"
+ "was": "setophaga-coronata",
+ "aboutFrom": {
+  "title": "Setophaga coronata",
+  "rev": 1386485533,
+  "at": "2026-12-18"
+ }
 }

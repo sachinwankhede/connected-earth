@@ -9,5 +9,10 @@
  "sid": "qfxgpsg4",
  "sk": "taxon",
  "src": "legacy",
- "was": "phlox-bifida"
+ "was": "phlox-bifida",
+ "aboutFrom": {
+  "title": "Phlox bifida",
+  "rev": 1255341049,
+  "at": "2026-12-18"
+ }
 }

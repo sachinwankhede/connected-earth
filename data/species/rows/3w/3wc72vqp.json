@@ -9,5 +9,10 @@
  "sid": "3wc72vqp",
  "sk": "taxon",
  "src": "legacy",
- "was": "gazella-subgutturosa"
+ "was": "gazella-subgutturosa",
+ "aboutFrom": {
+  "title": "Goitered gazelle",
+  "rev": 1369723022,
+  "at": "2026-12-18"
+ }
 }

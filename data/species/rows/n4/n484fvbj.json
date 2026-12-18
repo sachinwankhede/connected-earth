@@ -9,5 +9,10 @@
  "sid": "n484fvbj",
  "sk": "taxon",
  "src": "legacy",
- "was": "melampodium-leucanthum"
+ "was": "melampodium-leucanthum",
+ "aboutFrom": {
+  "title": "Melampodium leucanthum",
+  "rev": 1390342027,
+  "at": "2026-12-18"
+ }
 }

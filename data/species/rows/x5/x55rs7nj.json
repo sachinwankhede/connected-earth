@@ -10,5 +10,10 @@
  "sid": "x55rs7nj",
  "sk": "taxon",
  "src": "legacy",
- "was": "nothofagus-cunninghamii"
+ "was": "nothofagus-cunninghamii",
+ "aboutFrom": {
+  "title": "Nothofagus cunninghamii",
+  "rev": 1365295971,
+  "at": "2026-12-18"
+ }
 }

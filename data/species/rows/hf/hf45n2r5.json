@@ -9,5 +9,10 @@
  "sid": "hf45n2r5",
  "sk": "taxon",
  "src": "legacy",
- "was": "ludwigia-peploides"
+ "was": "ludwigia-peploides",
+ "aboutFrom": {
+  "title": "Ludwigia peploides",
+  "rev": 1247580582,
+  "at": "2026-12-18"
+ }
 }

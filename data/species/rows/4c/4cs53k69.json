@@ -9,5 +9,10 @@
  "sid": "4cs53k69",
  "sk": "taxon",
  "src": "legacy",
- "was": "aeorestes-semotus"
+ "was": "aeorestes-semotus",
+ "aboutFrom": {
+  "title": "Hawaiian hoary bat",
+  "rev": 1388956907,
+  "at": "2026-12-18"
+ }
 }

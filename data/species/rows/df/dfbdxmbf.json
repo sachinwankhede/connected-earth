@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Hedychium flavescens is a perennial flowering plant from the Zingiberaceae (the ginger family).",
- "was": "hedychium-flavescens"
+ "was": "hedychium-flavescens",
+ "aboutFrom": {
+  "title": "Hedychium flavescens",
+  "rev": 1336708204,
+  "at": "2026-12-18"
+ }
 }

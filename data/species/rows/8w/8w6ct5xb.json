@@ -9,5 +9,10 @@
  "sid": "8w6ct5xb",
  "sk": "taxon",
  "src": "legacy",
- "was": "catagonus-wagneri"
+ "was": "catagonus-wagneri",
+ "aboutFrom": {
+  "title": "Chacoan peccary",
+  "rev": 1376408189,
+  "at": "2026-12-18"
+ }
 }

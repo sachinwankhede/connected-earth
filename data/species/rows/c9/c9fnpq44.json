@@ -9,5 +9,10 @@
  "sid": "c9fnpq44",
  "sk": "taxon",
  "src": "legacy",
- "was": "arenga-obtusifolia"
+ "was": "arenga-obtusifolia",
+ "aboutFrom": {
+  "title": "Arenga obtusifolia",
+  "rev": 1314054499,
+  "at": "2026-12-18"
+ }
 }

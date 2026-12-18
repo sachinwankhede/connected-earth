@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "sempervivum"
+ "was": "sempervivum",
+ "aboutFrom": {
+  "title": "Sempervivum",
+  "rev": 1370159272,
+  "at": "2026-12-18"
+ }
 }

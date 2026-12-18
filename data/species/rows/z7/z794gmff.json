@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Conopholis americana, the American cancer-root, bumeh or squawroot or bear corn, is a perennial, non-photosynthesizing (or \"achlorophyllous\") parasitic plant.",
- "was": "conopholis-americana"
+ "was": "conopholis-americana",
+ "aboutFrom": {
+  "title": "Conopholis americana",
+  "rev": 1374207570,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sid": "n8n9f8pj",
  "sk": "taxon",
  "src": "legacy",
- "was": "varanus-komodoensis"
+ "was": "varanus-komodoensis",
+ "aboutFrom": {
+  "title": "Komodo dragon",
+  "rev": 1388106998,
+  "at": "2026-12-18"
+ }
 }

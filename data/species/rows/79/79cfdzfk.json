@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "trichechus-senegalensis"
+ "was": "trichechus-senegalensis",
+ "aboutFrom": {
+  "title": "West African manatee",
+  "rev": 1365106017,
+  "at": "2026-12-18"
+ }
 }

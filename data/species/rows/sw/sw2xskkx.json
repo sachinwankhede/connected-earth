@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "conophthorus-ponderosae"
+ "was": "conophthorus-ponderosae",
+ "aboutFrom": {
+  "title": "Conophthorus ponderosae",
+  "rev": 1355113087,
+  "at": "2026-12-18"
+ }
 }

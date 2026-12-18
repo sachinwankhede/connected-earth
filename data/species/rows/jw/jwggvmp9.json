@@ -9,5 +9,10 @@
  "sid": "jwggvmp9",
  "sk": "taxon",
  "src": "legacy",
- "was": "clematis-drummondii"
+ "was": "clematis-drummondii",
+ "aboutFrom": {
+  "title": "Clematis drummondii",
+  "rev": 1314927669,
+  "at": "2026-12-18"
+ }
 }

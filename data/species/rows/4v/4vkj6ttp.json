@@ -9,5 +9,10 @@
  "sid": "4vkj6ttp",
  "sk": "taxon",
  "src": "legacy",
- "was": "lysimachia-borealis"
+ "was": "lysimachia-borealis",
+ "aboutFrom": {
+  "title": "Lysimachia borealis",
+  "rev": 1379751620,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "g3hvj35g",
  "sk": "taxon",
  "src": "legacy",
- "was": "asclepias-subverticillata"
+ "was": "asclepias-subverticillata",
+ "aboutFrom": {
+  "title": "Asclepias subverticillata",
+  "rev": 1388760850,
+  "at": "2026-12-18"
+ }
 }

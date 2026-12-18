@@ -10,5 +10,10 @@
  "sid": "tx9m8cnv",
  "sk": "taxon",
  "about": "Calochortus eurycarpus (white mariposa lily) is a North American species of flowering plant in the lily family.",
- "was": "calochortus-eurycarpus"
+ "was": "calochortus-eurycarpus",
+ "aboutFrom": {
+  "title": "Calochortus eurycarpus",
+  "rev": 1308808889,
+  "at": "2026-12-18"
+ }
 }

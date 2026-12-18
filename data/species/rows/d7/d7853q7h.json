@@ -9,5 +9,10 @@
  "sid": "d7853q7h",
  "sk": "taxon",
  "src": "legacy",
- "was": "solanum-americanum"
+ "was": "solanum-americanum",
+ "aboutFrom": {
+  "title": "Solanum americanum",
+  "rev": 1358364859,
+  "at": "2026-12-18"
+ }
 }

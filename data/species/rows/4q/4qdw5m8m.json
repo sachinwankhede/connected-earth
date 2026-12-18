@@ -9,5 +9,10 @@
  "sid": "4qdw5m8m",
  "sk": "taxon",
  "src": "legacy",
- "was": "plantago-patagonica"
+ "was": "plantago-patagonica",
+ "aboutFrom": {
+  "title": "Plantago patagonica",
+  "rev": 1349671889,
+  "at": "2026-12-18"
+ }
 }

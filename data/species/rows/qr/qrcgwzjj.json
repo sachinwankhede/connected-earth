@@ -9,5 +9,10 @@
  "sid": "qrcgwzjj",
  "sk": "taxon",
  "src": "legacy",
- "was": "pelecanus-occidentalis"
+ "was": "pelecanus-occidentalis",
+ "aboutFrom": {
+  "title": "Brown pelican",
+  "rev": 1389793005,
+  "at": "2026-12-18"
+ }
 }

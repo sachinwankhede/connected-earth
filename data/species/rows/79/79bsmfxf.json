@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Gaurotes cyanipennis is a species of beetle in the family Cerambycidae. It was described by Say in 1824.",
- "was": "gaurotes-cyanipennis"
+ "was": "gaurotes-cyanipennis",
+ "aboutFrom": {
+  "title": "Gaurotes cyanipennis",
+  "rev": 1320093041,
+  "at": "2026-12-18"
+ }
 }

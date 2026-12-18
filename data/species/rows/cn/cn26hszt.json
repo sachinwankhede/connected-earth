@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Callophrys affinis, the western green hairstreak or immaculate green hairstreak, is a butterfly of the family Lycaenidae. It is found in western Canada and the western United States.",
- "was": "callophrys-affinis"
+ "was": "callophrys-affinis",
+ "aboutFrom": {
+  "title": "Callophrys affinis",
+  "rev": 1296875099,
+  "at": "2026-12-18"
+ }
 }

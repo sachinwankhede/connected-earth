@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Houstonia longifolia, commonly known as long-leaved bluet or longleaf summer bluet, is a perennial plant in the family Rubiaceae.",
- "was": "houstonia-longifolia"
+ "was": "houstonia-longifolia",
+ "aboutFrom": {
+  "title": "Houstonia longifolia",
+  "rev": 1381850698,
+  "at": "2026-12-18"
+ }
 }

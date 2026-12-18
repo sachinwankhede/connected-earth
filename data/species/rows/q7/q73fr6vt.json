@@ -9,5 +9,10 @@
  "sid": "q73fr6vt",
  "sk": "taxon",
  "src": "legacy",
- "was": "pterois-volitans"
+ "was": "pterois-volitans",
+ "aboutFrom": {
+  "title": "Red lionfish",
+  "rev": 1390427091,
+  "at": "2026-12-18"
+ }
 }

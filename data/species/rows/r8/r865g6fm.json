@@ -9,5 +9,10 @@
  "sid": "r865g6fm",
  "sk": "taxon",
  "src": "legacy",
- "was": "buteo-buteo"
+ "was": "buteo-buteo",
+ "aboutFrom": {
+  "title": "Common buzzard",
+  "rev": 1386474049,
+  "at": "2026-12-18"
+ }
 }

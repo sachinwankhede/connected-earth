@@ -9,5 +9,10 @@
  "sid": "2m7tfsps",
  "sk": "taxon",
  "src": "legacy",
- "was": "quercus-john-tuckeri"
+ "was": "quercus-john-tuckeri",
+ "aboutFrom": {
+  "title": "Quercus john-tuckeri",
+  "rev": 1368045511,
+  "at": "2026-12-18"
+ }
 }

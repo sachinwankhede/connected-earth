@@ -10,5 +10,10 @@
  "sid": "kjqbxmt6",
  "sk": "taxon",
  "src": "legacy",
- "was": "alligator-mississippiensis"
+ "was": "alligator-mississippiensis",
+ "aboutFrom": {
+  "title": "American alligator",
+  "rev": 1391408908,
+  "at": "2026-12-18"
+ }
 }

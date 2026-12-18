@@ -9,5 +9,10 @@
  "sid": "mpwbttgx",
  "sk": "taxon",
  "src": "legacy",
- "was": "arctocephalus-gazella"
+ "was": "arctocephalus-gazella",
+ "aboutFrom": {
+  "title": "Antarctic fur seal",
+  "rev": 1390688121,
+  "at": "2026-12-18"
+ }
 }

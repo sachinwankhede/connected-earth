@@ -10,5 +10,10 @@
  "sid": "4gjjzxz8",
  "sk": "taxon",
  "src": "legacy",
- "was": "panthera-onca"
+ "was": "panthera-onca",
+ "aboutFrom": {
+  "title": "Jaguar",
+  "rev": 1391904130,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "src": "legacy",
  "about": "Cyanobacteria ( sy-AN-oh-bak-TEER-ee-ə) are a group of autotrophic gram-negative bacteria of the phylum Cyanobacteriota that can obtain biological energy via oxygenic photosynthesis.",
  "stage": "pilot",
- "was": "cyanobacteria"
+ "was": "cyanobacteria",
+ "aboutFrom": {
+  "title": "Cyanobacteria",
+  "rev": 1390278081,
+  "at": "2026-12-18"
+ }
 }

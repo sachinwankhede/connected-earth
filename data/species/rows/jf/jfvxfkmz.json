@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Eleocharis parvula is a species of spikesedge known by the common names dwarf spikerush, small spikerush and hairgrass in aquaria.",
- "was": "eleocharis-parvula"
+ "was": "eleocharis-parvula",
+ "aboutFrom": {
+  "title": "Eleocharis parvula",
+  "rev": 1368453938,
+  "at": "2026-12-18"
+ }
 }

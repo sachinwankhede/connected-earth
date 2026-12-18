@@ -9,5 +9,10 @@
  "sid": "bkjjs38q",
  "sk": "taxon",
  "src": "legacy",
- "was": "myriophyllum-spicatum"
+ "was": "myriophyllum-spicatum",
+ "aboutFrom": {
+  "title": "Myriophyllum spicatum",
+  "rev": 1383278880,
+  "at": "2026-12-18"
+ }
 }

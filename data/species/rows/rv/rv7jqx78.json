@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Arctostaphylos andersonii, the Santa Cruz manzanita, is a species of Arctostaphylos.",
- "was": "arctostaphylos-andersonii"
+ "was": "arctostaphylos-andersonii",
+ "aboutFrom": {
+  "title": "Arctostaphylos andersonii",
+  "rev": 1297706605,
+  "at": "2026-12-18"
+ }
 }

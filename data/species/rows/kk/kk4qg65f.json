@@ -9,5 +9,10 @@
  "sid": "kk4qg65f",
  "sk": "taxon",
  "src": "legacy",
- "was": "castanea-dentata"
+ "was": "castanea-dentata",
+ "aboutFrom": {
+  "title": "Castanea dentata",
+  "rev": 1390420400,
+  "at": "2026-12-18"
+ }
 }

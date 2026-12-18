@@ -10,5 +10,10 @@
  "sid": "xbqcn5rr",
  "sk": "taxon",
  "src": "legacy",
- "was": "dugong-dugon"
+ "was": "dugong-dugon",
+ "aboutFrom": {
+  "title": "Dugong",
+  "rev": 1388594781,
+  "at": "2026-12-18"
+ }
 }

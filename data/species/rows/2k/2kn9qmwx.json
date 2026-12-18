@@ -11,5 +11,10 @@
  "stage": "pilot",
  "tl": 3,
  "was": "dendroaspis-jamesoni",
- "wiki": "Jameson's mamba"
+ "wiki": "Jameson's mamba",
+ "aboutFrom": {
+  "title": "Jameson's mamba",
+  "rev": 1359112056,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Spoladea recurvalis, the beet webworm moth or Hawaiian beet webworm moth, is a species of moth of the family Crambidae. It is found worldwide, but mainly in the tropics.",
- "was": "spoladea-recurvalis"
+ "was": "spoladea-recurvalis",
+ "aboutFrom": {
+  "title": "Spoladea recurvalis",
+  "rev": 1241758397,
+  "at": "2026-12-18"
+ }
 }

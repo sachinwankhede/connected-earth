@@ -9,5 +9,10 @@
  "sid": "cj74r7pm",
  "sk": "taxon",
  "src": "legacy",
- "was": "cylindropuntia-fosbergii"
+ "was": "cylindropuntia-fosbergii",
+ "aboutFrom": {
+  "title": "Cylindropuntia fosbergii",
+  "rev": 1374877331,
+  "at": "2026-12-18"
+ }
 }

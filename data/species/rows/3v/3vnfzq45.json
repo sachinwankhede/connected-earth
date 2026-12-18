@@ -9,5 +9,10 @@
  "sid": "3vnfzq45",
  "sk": "taxon",
  "src": "legacy",
- "was": "pittosporum-viridiflorum"
+ "was": "pittosporum-viridiflorum",
+ "aboutFrom": {
+  "title": "Pittosporum viridiflorum",
+  "rev": 1273325112,
+  "at": "2026-12-18"
+ }
 }

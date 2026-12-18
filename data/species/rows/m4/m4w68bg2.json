@@ -9,5 +9,10 @@
  "sid": "m4w68bg2",
  "sk": "taxon",
  "src": "legacy",
- "was": "bitis-peringueyi"
+ "was": "bitis-peringueyi",
+ "aboutFrom": {
+  "title": "Peringuey's adder",
+  "rev": 1380210883,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "3sswhsp2",
  "sk": "taxon",
  "src": "legacy",
- "was": "calamagrostis-canadensis"
+ "was": "calamagrostis-canadensis",
+ "aboutFrom": {
+  "title": "Calamagrostis canadensis",
+  "rev": 1379770029,
+  "at": "2026-12-18"
+ }
 }

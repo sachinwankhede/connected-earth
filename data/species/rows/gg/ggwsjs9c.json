@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Verbena bipinnatifida, commonly called Dakota mock vervain, prairie verbena, and Moradilla, among others, is a species of flowering plant in the verbena family Verbenaceae.",
- "was": "verbena-bipinnatifida"
+ "was": "verbena-bipinnatifida",
+ "aboutFrom": {
+  "title": "Verbena bipinnatifida",
+  "rev": 1336185662,
+  "at": "2026-12-18"
+ }
 }

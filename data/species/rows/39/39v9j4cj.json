@@ -9,5 +9,10 @@
  "sid": "39v9j4cj",
  "sk": "taxon",
  "src": "legacy",
- "was": "staphylea-trifolia"
+ "was": "staphylea-trifolia",
+ "aboutFrom": {
+  "title": "Staphylea trifolia",
+  "rev": 1315370218,
+  "at": "2026-12-18"
+ }
 }

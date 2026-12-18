@@ -9,5 +9,10 @@
  "sid": "gn93c8d8",
  "sk": "taxon",
  "src": "legacy",
- "was": "rhus-microphylla"
+ "was": "rhus-microphylla",
+ "aboutFrom": {
+  "title": "Rhus microphylla",
+  "rev": 1374481174,
+  "at": "2026-12-18"
+ }
 }

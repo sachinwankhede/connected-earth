@@ -9,5 +9,10 @@
  "sid": "7dw2795k",
  "sk": "taxon",
  "src": "legacy",
- "was": "lysimachia-nummularia"
+ "was": "lysimachia-nummularia",
+ "aboutFrom": {
+  "title": "Lysimachia nummularia",
+  "rev": 1354923894,
+  "at": "2026-12-18"
+ }
 }

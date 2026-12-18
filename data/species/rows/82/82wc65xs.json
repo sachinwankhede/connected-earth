@@ -9,5 +9,10 @@
  "sid": "82wc65xs",
  "sk": "taxon",
  "src": "legacy",
- "was": "dendrohyrax-arboreus"
+ "was": "dendrohyrax-arboreus",
+ "aboutFrom": {
+  "title": "Southern tree hyrax",
+  "rev": 1368918736,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "zs6kz59h",
  "sk": "taxon",
  "src": "legacy",
- "was": "meleagris-ocellata"
+ "was": "meleagris-ocellata",
+ "aboutFrom": {
+  "title": "Ocellated turkey",
+  "rev": 1388912553,
+  "at": "2026-12-18"
+ }
 }

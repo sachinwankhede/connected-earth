@@ -9,5 +9,10 @@
  "sid": "n98ss52b",
  "sk": "taxon",
  "src": "legacy",
- "was": "alnus-alnobetula"
+ "was": "alnus-alnobetula",
+ "aboutFrom": {
+  "title": "Alnus alnobetula",
+  "rev": 1390251681,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "xrkrpfbt",
  "sk": "taxon",
  "src": "legacy",
- "was": "lerema-accius"
+ "was": "lerema-accius",
+ "aboutFrom": {
+  "title": "Lerema accius",
+  "rev": 1344754390,
+  "at": "2026-12-18"
+ }
 }

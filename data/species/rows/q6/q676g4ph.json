@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "chasiempis-sandwichensis",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Hawaiʻi ʻelepaio",
+  "rev": 1315070989,
+  "at": "2026-12-18"
+ }
 }

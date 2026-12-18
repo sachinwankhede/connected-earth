@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lupinus arcticus is a species of flowering plant in the subfamily Faboideae of the family Fabaceae, known by the common names Arctic lupine or subalpine lupine.",
- "was": "lupinus-arcticus"
+ "was": "lupinus-arcticus",
+ "aboutFrom": {
+  "title": "Lupinus arcticus",
+  "rev": 1311479408,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "79nhg5rs",
  "sk": "taxon",
  "src": "legacy",
- "was": "allium-falcifolium"
+ "was": "allium-falcifolium",
+ "aboutFrom": {
+  "title": "Allium falcifolium",
+  "rev": 1380519266,
+  "at": "2026-12-18"
+ }
 }

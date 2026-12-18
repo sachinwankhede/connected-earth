@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "copadichromis",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Copadichromis",
+  "rev": 1366675708,
+  "at": "2026-12-18"
+ }
 }

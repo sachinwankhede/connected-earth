@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Trillium pusillum is a species of flowering plant in the family Melanthiaceae known by the common names dwarf trillium, least trillium and dwarf wakerobin.",
- "was": "trillium-pusillum"
+ "was": "trillium-pusillum",
+ "aboutFrom": {
+  "title": "Trillium pusillum",
+  "rev": 1317641107,
+  "at": "2026-12-18"
+ }
 }

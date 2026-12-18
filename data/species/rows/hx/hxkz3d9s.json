@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The Acadian flycatcher is a small insect-eating bird of the tyrant flycatcher family.",
- "was": "empidonax-virescens"
+ "was": "empidonax-virescens",
+ "aboutFrom": {
+  "title": "Empidonax virescens",
+  "rev": 1381617515,
+  "at": "2026-12-18"
+ }
 }

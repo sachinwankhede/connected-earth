@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Delphinium nuttallianum is a species of larkspur known by the common names two-lobe larkspur, upland larkspur, common larkspur, and Nuttall's larkspur.",
- "was": "delphinium-nuttallianum"
+ "was": "delphinium-nuttallianum",
+ "aboutFrom": {
+  "title": "Delphinium nuttallianum",
+  "rev": 1301278234,
+  "at": "2026-12-18"
+ }
 }

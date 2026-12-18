@@ -9,5 +9,10 @@
  "sid": "b2228stg",
  "sk": "taxon",
  "src": "legacy",
- "was": "trapelus-sanguinolentus"
+ "was": "trapelus-sanguinolentus",
+ "aboutFrom": {
+  "title": "Trapelus sanguinolentus",
+  "rev": 1370077701,
+  "at": "2026-12-18"
+ }
 }

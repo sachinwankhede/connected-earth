@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "lemna-valdiviana"
+ "was": "lemna-valdiviana",
+ "aboutFrom": {
+  "title": "Lemna valdiviana",
+  "rev": 1365197766,
+  "at": "2026-12-18"
+ }
 }

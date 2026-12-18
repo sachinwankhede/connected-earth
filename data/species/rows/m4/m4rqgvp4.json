@@ -10,5 +10,10 @@
  "sid": "m4rqgvp4",
  "sk": "taxon",
  "src": "legacy",
- "was": "yucca-elata"
+ "was": "yucca-elata",
+ "aboutFrom": {
+  "title": "Yucca elata",
+  "rev": 1390341973,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "hjv5f3f6",
  "sk": "taxon",
  "src": "legacy",
- "was": "lanius-nubicus"
+ "was": "lanius-nubicus",
+ "aboutFrom": {
+  "title": "Masked shrike",
+  "rev": 1385816166,
+  "at": "2026-12-18"
+ }
 }

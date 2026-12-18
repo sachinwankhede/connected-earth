@@ -9,5 +9,10 @@
  "sid": "zwj2k5pp",
  "sk": "taxon",
  "src": "legacy",
- "was": "ictidomys-tridecemlineatus"
+ "was": "ictidomys-tridecemlineatus",
+ "aboutFrom": {
+  "title": "Ictidomys tridecemlineatus",
+  "rev": 1391125826,
+  "at": "2026-12-18"
+ }
 }

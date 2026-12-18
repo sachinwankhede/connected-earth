@@ -9,5 +9,10 @@
  "sid": "tj7qpz2d",
  "sk": "taxon",
  "src": "legacy",
- "was": "hibiscus-moscheutos"
+ "was": "hibiscus-moscheutos",
+ "aboutFrom": {
+  "title": "Hibiscus moscheutos",
+  "rev": 1386249642,
+  "at": "2026-12-18"
+ }
 }

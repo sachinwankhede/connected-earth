@@ -10,5 +10,10 @@
  "sid": "ht3tsp2k",
  "sk": "taxon",
  "src": "legacy",
- "was": "ursus-americanus-carlottae"
+ "was": "ursus-americanus-carlottae",
+ "aboutFrom": {
+  "title": "Haida Gwaii black bear",
+  "rev": 1381882538,
+  "at": "2026-12-18"
+ }
 }

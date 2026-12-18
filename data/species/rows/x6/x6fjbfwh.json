@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Oxalis dillenii, the southern wood-sorrel, slender yellow woodsorrel, or Dillen's oxalis, is a species in the woodsorrel family.",
- "was": "oxalis-dillenii"
+ "was": "oxalis-dillenii",
+ "aboutFrom": {
+  "title": "Oxalis dillenii",
+  "rev": 1389688657,
+  "at": "2026-12-18"
+ }
 }

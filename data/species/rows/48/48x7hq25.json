@@ -9,5 +9,10 @@
  "sid": "48x7hq25",
  "sk": "taxon",
  "src": "legacy",
- "was": "linaria-vulgaris"
+ "was": "linaria-vulgaris",
+ "aboutFrom": {
+  "title": "Linaria vulgaris",
+  "rev": 1362697033,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Salvia texana, commonly called Texas sage, is a species of flowering plant in the mint family (Lamiaceae). It is native to North America, where it is found in northern Mexico, and in the U.S.",
- "was": "salvia-texana"
+ "was": "salvia-texana",
+ "aboutFrom": {
+  "title": "Salvia texana",
+  "rev": 1020463868,
+  "at": "2026-12-18"
+ }
 }

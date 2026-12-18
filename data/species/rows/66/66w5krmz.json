@@ -9,5 +9,10 @@
  "sid": "66w5krmz",
  "sk": "taxon",
  "src": "legacy",
- "was": "nectarinia-famosa"
+ "was": "nectarinia-famosa",
+ "aboutFrom": {
+  "title": "Malachite sunbird",
+  "rev": 1387263271,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Colias christina, the Christina sulphur, is a butterfly in the family Pieridae found in western North America.",
- "was": "colias-christina"
+ "was": "colias-christina",
+ "aboutFrom": {
+  "title": "Colias christina",
+  "rev": 1364205227,
+  "at": "2026-12-18"
+ }
 }

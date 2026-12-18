@@ -9,5 +9,10 @@
  "sid": "c7vg5nhb",
  "sk": "taxon",
  "src": "legacy",
- "was": "drypetes-deplanchei"
+ "was": "drypetes-deplanchei",
+ "aboutFrom": {
+  "title": "Drypetes deplanchei",
+  "rev": 1369559133,
+  "at": "2026-12-18"
+ }
 }

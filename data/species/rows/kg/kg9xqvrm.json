@@ -9,5 +9,10 @@
  "sid": "kg9xqvrm",
  "sk": "taxon",
  "src": "legacy",
- "was": "synanthedon-exitiosa"
+ "was": "synanthedon-exitiosa",
+ "aboutFrom": {
+  "title": "Synanthedon exitiosa",
+  "rev": 1371976561,
+  "at": "2026-12-18"
+ }
 }

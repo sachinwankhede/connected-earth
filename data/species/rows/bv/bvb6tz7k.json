@@ -9,5 +9,10 @@
  "sid": "bvb6tz7k",
  "sk": "taxon",
  "src": "legacy",
- "was": "heteromys-desmarestianus"
+ "was": "heteromys-desmarestianus",
+ "aboutFrom": {
+  "title": "Desmarest's spiny pocket mouse",
+  "rev": 1385664471,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sid": "t8pmwz9d",
  "sk": "taxon",
  "src": "legacy",
- "was": "chilabothrus-subflavus"
+ "was": "chilabothrus-subflavus",
+ "aboutFrom": {
+  "title": "Jamaican boa",
+  "rev": 1390543583,
+  "at": "2026-12-18"
+ }
 }

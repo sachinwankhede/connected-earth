@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "chylismia"
+ "was": "chylismia",
+ "aboutFrom": {
+  "title": "Chylismia",
+  "rev": 1013137527,
+  "at": "2026-12-18"
+ }
 }

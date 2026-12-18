@@ -9,5 +9,10 @@
  "sid": "r3qdtwfq",
  "sk": "taxon",
  "src": "legacy",
- "was": "dasiphora-fruticosa"
+ "was": "dasiphora-fruticosa",
+ "aboutFrom": {
+  "title": "Dasiphora fruticosa",
+  "rev": 1371143385,
+  "at": "2026-12-18"
+ }
 }

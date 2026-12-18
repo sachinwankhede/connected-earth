@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 4,
  "was": "ursus-arctos-isabellinus",
- "wiki": "Himalayan brown bear"
+ "wiki": "Himalayan brown bear",
+ "aboutFrom": {
+  "title": "Himalayan brown bear",
+  "rev": 1387691340,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "h3qt6pxq",
  "sk": "taxon",
  "src": "legacy",
- "was": "lutrogale-perspicillata"
+ "was": "lutrogale-perspicillata",
+ "aboutFrom": {
+  "title": "Smooth-coated otter",
+  "rev": 1389257267,
+  "at": "2026-12-18"
+ }
 }

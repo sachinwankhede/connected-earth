@@ -9,5 +9,10 @@
  "sid": "cngr87xn",
  "sk": "taxon",
  "src": "legacy",
- "was": "plagiodontia-aedium"
+ "was": "plagiodontia-aedium",
+ "aboutFrom": {
+  "title": "Hispaniolan hutia",
+  "rev": 1381958412,
+  "at": "2026-12-18"
+ }
 }

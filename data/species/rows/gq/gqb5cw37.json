@@ -9,5 +9,10 @@
  "sid": "gqb5cw37",
  "sk": "taxon",
  "src": "legacy",
- "was": "picea-sitchensis"
+ "was": "picea-sitchensis",
+ "aboutFrom": {
+  "title": "Sitka spruce",
+  "rev": 1379714698,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "spcnf5dw",
  "sk": "taxon",
  "src": "legacy",
- "was": "eriogonum-deserticola"
+ "was": "eriogonum-deserticola",
+ "aboutFrom": {
+  "title": "Eriogonum deserticola",
+  "rev": 1389452902,
+  "at": "2026-12-18"
+ }
 }

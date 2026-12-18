@@ -9,5 +9,10 @@
  "sid": "qj7ksvxk",
  "sk": "taxon",
  "src": "legacy",
- "was": "ceiba-pentandra"
+ "was": "ceiba-pentandra",
+ "aboutFrom": {
+  "title": "Ceiba pentandra",
+  "rev": 1388534043,
+  "at": "2026-12-18"
+ }
 }

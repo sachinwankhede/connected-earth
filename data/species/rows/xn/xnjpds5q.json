@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Vespula squamosa, or the southern yellowjacket, is a social wasp. This species can be identified by its distinctive black and yellow patterning and orange queen.",
- "was": "vespula-squamosa"
+ "was": "vespula-squamosa",
+ "aboutFrom": {
+  "title": "Vespula squamosa",
+  "rev": 1360008239,
+  "at": "2026-12-18"
+ }
 }

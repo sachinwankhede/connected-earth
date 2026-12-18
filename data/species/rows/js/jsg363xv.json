@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Verbena brasiliensis, the Brazilian verbena or Brazilian vervain, is a flowering plant species from the vervain family (Verbenaceae).",
- "was": "verbena-brasiliensis"
+ "was": "verbena-brasiliensis",
+ "aboutFrom": {
+  "title": "Verbena brasiliensis",
+  "rev": 1354927687,
+  "at": "2026-12-18"
+ }
 }

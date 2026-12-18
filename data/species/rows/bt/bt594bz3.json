@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Sideroxylon lycioides, the buckthorn bully, is a small tree in the family Sapotaceae. It is widely distributed in the southeastern United States from Texas to southeast Virginia.",
- "was": "sideroxylon-lycioides"
+ "was": "sideroxylon-lycioides",
+ "aboutFrom": {
+  "title": "Sideroxylon lycioides",
+  "rev": 1367004668,
+  "at": "2026-12-18"
+ }
 }

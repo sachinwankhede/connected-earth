@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Aphis gossypii is a tiny insect, an aphid (\"greenfly\") in the superfamily Aphidoidea in the order Hemiptera. It is a true bug and sucks sap from plants.",
- "was": "aphis-gossypii"
+ "was": "aphis-gossypii",
+ "aboutFrom": {
+  "title": "Aphis gossypii",
+  "rev": 1373603321,
+  "at": "2026-12-18"
+ }
 }

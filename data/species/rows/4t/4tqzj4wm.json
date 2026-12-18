@@ -9,5 +9,10 @@
  "sid": "4tqzj4wm",
  "sk": "taxon",
  "src": "legacy",
- "was": "phacelia-linearis"
+ "was": "phacelia-linearis",
+ "aboutFrom": {
+  "title": "Phacelia linearis",
+  "rev": 1350249321,
+  "at": "2026-12-18"
+ }
 }

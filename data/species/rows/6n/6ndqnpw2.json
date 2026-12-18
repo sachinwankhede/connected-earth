@@ -9,5 +9,10 @@
  "sid": "6ndqnpw2",
  "sk": "taxon",
  "src": "legacy",
- "was": "carex-bicolor"
+ "was": "carex-bicolor",
+ "aboutFrom": {
+  "title": "Carex bicolor",
+  "rev": 1314496995,
+  "at": "2026-12-18"
+ }
 }

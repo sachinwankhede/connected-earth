@@ -9,5 +9,10 @@
  "sid": "3vcprc4m",
  "sk": "taxon",
  "src": "legacy",
- "was": "merops-viridis"
+ "was": "merops-viridis",
+ "aboutFrom": {
+  "title": "Blue-throated bee-eater",
+  "rev": 1387170656,
+  "at": "2026-12-18"
+ }
 }

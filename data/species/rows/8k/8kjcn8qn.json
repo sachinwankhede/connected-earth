@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Bulia deducta is a moth of the family Erebidae first described by Herbert Knowles Morrison in 1875.",
- "was": "bulia-deducta"
+ "was": "bulia-deducta",
+ "aboutFrom": {
+  "title": "Bulia deducta",
+  "rev": 1023869155,
+  "at": "2026-12-18"
+ }
 }

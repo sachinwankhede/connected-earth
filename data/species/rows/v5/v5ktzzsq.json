@@ -9,5 +9,10 @@
  "sid": "v5ktzzsq",
  "sk": "taxon",
  "src": "legacy",
- "was": "liquidambar-styraciflua"
+ "was": "liquidambar-styraciflua",
+ "aboutFrom": {
+  "title": "Liquidambar styraciflua",
+  "rev": 1389335153,
+  "at": "2026-12-18"
+ }
 }

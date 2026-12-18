@@ -9,5 +9,10 @@
  "sid": "cg4sdb92",
  "sk": "taxon",
  "src": "legacy",
- "was": "python-regius"
+ "was": "python-regius",
+ "aboutFrom": {
+  "title": "Ball python",
+  "rev": 1383190140,
+  "at": "2026-12-18"
+ }
 }

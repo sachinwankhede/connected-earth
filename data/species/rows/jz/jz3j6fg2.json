@@ -9,5 +9,10 @@
  "sid": "jz3j6fg2",
  "sk": "taxon",
  "src": "legacy",
- "was": "silphium-laciniatum"
+ "was": "silphium-laciniatum",
+ "aboutFrom": {
+  "title": "Silphium laciniatum",
+  "rev": 1306463800,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "6mbhghz6",
  "sk": "taxon",
  "src": "legacy",
- "was": "catopuma-temminckii"
+ "was": "catopuma-temminckii",
+ "aboutFrom": {
+  "title": "Asian golden cat",
+  "rev": 1392189733,
+  "at": "2026-12-18"
+ }
 }

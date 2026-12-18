@@ -9,5 +9,10 @@
  "sid": "mdzxq7kn",
  "sk": "group",
  "src": "legacy",
- "was": "abies-spectabilis-juniperus"
+ "was": "abies-spectabilis-juniperus",
+ "aboutFrom": {
+  "title": "Abies spectabilis",
+  "rev": 1354932624,
+  "at": "2026-12-18"
+ }
 }

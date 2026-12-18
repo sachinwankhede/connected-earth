@@ -9,5 +9,10 @@
  "sid": "xrtb9rd6",
  "sk": "taxon",
  "src": "legacy",
- "was": "enhydra-lutris"
+ "was": "enhydra-lutris",
+ "aboutFrom": {
+  "title": "Sea otter",
+  "rev": 1391187791,
+  "at": "2026-12-18"
+ }
 }

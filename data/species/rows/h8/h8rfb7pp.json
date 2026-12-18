@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Erythronium albidum, commonly known as the white fawnlily or white trout lily, is a small herbaceous geophyte in the lily family.",
- "was": "erythronium-albidum"
+ "was": "erythronium-albidum",
+ "aboutFrom": {
+  "title": "Erythronium albidum",
+  "rev": 1317642513,
+  "at": "2026-12-18"
+ }
 }

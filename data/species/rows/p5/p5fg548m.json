@@ -9,5 +9,10 @@
  "sid": "p5fg548m",
  "sk": "taxon",
  "src": "legacy",
- "was": "anemone-quinquefolia"
+ "was": "anemone-quinquefolia",
+ "aboutFrom": {
+  "title": "Anemone quinquefolia",
+  "rev": 1379027871,
+  "at": "2026-12-18"
+ }
 }

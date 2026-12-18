@@ -9,5 +9,10 @@
  "sid": "p3hggfqn",
  "sk": "taxon",
  "src": "legacy",
- "was": "rosalia-alpina"
+ "was": "rosalia-alpina",
+ "aboutFrom": {
+  "title": "Rosalia longicorn",
+  "rev": 1387272074,
+  "at": "2026-12-18"
+ }
 }

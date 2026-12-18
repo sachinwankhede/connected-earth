@@ -10,5 +10,10 @@
  "src": "legacy",
  "about": "Solidago sphacelata, commonly known as false goldenrod or autumn goldenrod, is a North American species of goldenrod in the family Asteraceae.",
  "stage": "pilot",
- "was": "solidago-sphacelata"
+ "was": "solidago-sphacelata",
+ "aboutFrom": {
+  "title": "Solidago sphacelata",
+  "rev": 1087874446,
+  "at": "2026-12-18"
+ }
 }

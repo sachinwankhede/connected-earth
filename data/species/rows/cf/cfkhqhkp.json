@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Persicaria virginiana, also called jumpseed, Virginia knotweed or woodland knotweed is a North American species of smartweed within the buckwheat family.",
- "was": "persicaria-virginiana"
+ "was": "persicaria-virginiana",
+ "aboutFrom": {
+  "title": "Persicaria virginiana",
+  "rev": 1371184014,
+  "at": "2026-12-18"
+ }
 }

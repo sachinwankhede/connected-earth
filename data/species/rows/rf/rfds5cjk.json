@@ -9,5 +9,10 @@
  "sid": "rfds5cjk",
  "sk": "taxon",
  "src": "legacy",
- "was": "gopherus-morafkai"
+ "was": "gopherus-morafkai",
+ "aboutFrom": {
+  "title": "Morafka's desert tortoise",
+  "rev": 1374567013,
+  "at": "2026-12-18"
+ }
 }

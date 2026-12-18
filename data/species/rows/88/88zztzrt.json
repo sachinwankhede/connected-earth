@@ -9,5 +9,10 @@
  "sid": "88zztzrt",
  "sk": "taxon",
  "src": "legacy",
- "was": "coccinella-septempunctata"
+ "was": "coccinella-septempunctata",
+ "aboutFrom": {
+  "title": "Coccinella septempunctata",
+  "rev": 1391452367,
+  "at": "2026-12-18"
+ }
 }

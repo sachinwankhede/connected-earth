@@ -9,5 +9,10 @@
  "sid": "3fkk6qj7",
  "sk": "taxon",
  "src": "legacy",
- "was": "oryctolagus-cuniculus"
+ "was": "oryctolagus-cuniculus",
+ "aboutFrom": {
+  "title": "European rabbit",
+  "rev": 1391814791,
+  "at": "2026-12-18"
+ }
 }

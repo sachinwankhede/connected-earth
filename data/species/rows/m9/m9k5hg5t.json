@@ -9,5 +9,10 @@
  "sid": "m9k5hg5t",
  "sk": "taxon",
  "src": "legacy",
- "was": "penstemon-confertus"
+ "was": "penstemon-confertus",
+ "aboutFrom": {
+  "title": "Penstemon confertus",
+  "rev": 1257664856,
+  "at": "2026-12-18"
+ }
 }

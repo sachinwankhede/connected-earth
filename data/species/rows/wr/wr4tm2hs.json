@@ -9,5 +9,10 @@
  "sid": "wr4tm2hs",
  "sk": "taxon",
  "src": "legacy",
- "was": "lupinus-sparsiflorus"
+ "was": "lupinus-sparsiflorus",
+ "aboutFrom": {
+  "title": "Lupinus sparsiflorus",
+  "rev": 1274454405,
+  "at": "2026-12-18"
+ }
 }

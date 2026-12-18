@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "ipomoea-quamoclit"
+ "was": "ipomoea-quamoclit",
+ "aboutFrom": {
+  "title": "Ipomoea quamoclit",
+  "rev": 1370024815,
+  "at": "2026-12-18"
+ }
 }

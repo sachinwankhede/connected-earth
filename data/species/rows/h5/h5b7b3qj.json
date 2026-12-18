@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rubus armeniacus, the giant blackberry, Armenian blackberry, or sometimes, misleadingly, \"Himalayan blackberry\", is a species of Rubus in the blackberry group Rubus subgenus Rubus series Discolores…",
- "was": "rubus-armeniacus"
+ "was": "rubus-armeniacus",
+ "aboutFrom": {
+  "title": "Rubus armeniacus",
+  "rev": 1378377737,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Prunus mahaleb, the St Lucie cherry or mahaleb cherry, is a species of cherry, native to central and southern Europe, northwest Africa, southwest Asia, and parts of central Asia.",
- "was": "prunus-mahaleb"
+ "was": "prunus-mahaleb",
+ "aboutFrom": {
+  "title": "Prunus mahaleb",
+  "rev": 1387992038,
+  "at": "2026-12-18"
+ }
 }

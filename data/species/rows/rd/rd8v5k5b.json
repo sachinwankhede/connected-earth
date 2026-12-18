@@ -9,5 +9,10 @@
  "sid": "rd8v5k5b",
  "sk": "taxon",
  "src": "legacy",
- "was": "eschscholzia-californica"
+ "was": "eschscholzia-californica",
+ "aboutFrom": {
+  "title": "Eschscholzia californica",
+  "rev": 1389531036,
+  "at": "2026-12-18"
+ }
 }

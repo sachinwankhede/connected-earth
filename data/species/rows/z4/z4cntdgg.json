@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "plectropomus-leopardus",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Plectropomus leopardus",
+  "rev": 1386040578,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex silicea, known as beach sedge, is a species of sedge native to North America. It is found in the northeastern United States and southeastern Canada.",
- "was": "carex-silicea"
+ "was": "carex-silicea",
+ "aboutFrom": {
+  "title": "Carex silicea",
+  "rev": 1300418418,
+  "at": "2026-12-18"
+ }
 }

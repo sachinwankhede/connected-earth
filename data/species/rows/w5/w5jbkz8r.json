@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Gentiana andrewsii, the bottle gentian, closed gentian, or closed bottle gentian, is an herbaceous species of flowering plant in the gentian family Gentianaceae.",
- "was": "gentiana-andrewsii"
+ "was": "gentiana-andrewsii",
+ "aboutFrom": {
+  "title": "Gentiana andrewsii",
+  "rev": 1383671908,
+  "at": "2026-12-18"
+ }
 }

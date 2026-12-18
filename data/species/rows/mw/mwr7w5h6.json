@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Trifolium wormskioldii is a species of clover native to the western half of North America.",
- "was": "trifolium-wormskioldii"
+ "was": "trifolium-wormskioldii",
+ "aboutFrom": {
+  "title": "Trifolium wormskioldii",
+  "rev": 1297851771,
+  "at": "2026-12-18"
+ }
 }

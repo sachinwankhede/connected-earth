@@ -9,5 +9,10 @@
  "sid": "qgcqz3nv",
  "sk": "taxon",
  "src": "legacy",
- "was": "cethosia-cydippe"
+ "was": "cethosia-cydippe",
+ "aboutFrom": {
+  "title": "Cethosia cydippe",
+  "rev": 1390964367,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "rhjv9trs",
  "sk": "taxon",
  "src": "legacy",
- "was": "cladonia-rangiferina"
+ "was": "cladonia-rangiferina",
+ "aboutFrom": {
+  "title": "Cladonia rangiferina",
+  "rev": 1373920852,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "nyctereutes"
+ "was": "nyctereutes",
+ "aboutFrom": {
+  "title": "Raccoon dog",
+  "rev": 1387295544,
+  "at": "2026-12-18"
+ }
 }

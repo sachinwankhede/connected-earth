@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Andrena prunorum, otherwise known as the purple miner bee, is a species of solitary bees in the family Andrenidae.",
- "was": "andrena-prunorum"
+ "was": "andrena-prunorum",
+ "aboutFrom": {
+  "title": "Andrena prunorum",
+  "rev": 1346358453,
+  "at": "2026-12-18"
+ }
 }

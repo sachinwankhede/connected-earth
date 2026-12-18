@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Eurema daira, the fairy yellow, barred yellow or barred sulphur, is a butterfly of the family Pieridae. The species was first described by Jean-Baptiste Godart in 1819.",
- "was": "eurema-daira"
+ "was": "eurema-daira",
+ "aboutFrom": {
+  "title": "Eurema daira",
+  "rev": 1325877334,
+  "at": "2026-12-18"
+ }
 }

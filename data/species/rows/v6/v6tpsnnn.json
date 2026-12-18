@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Scoliopus bigelovii is a species of flowering plant in the lily family (Liliaceae) known by several common names, including California fetid adderstongue, Bigelow's adderstongue, slinkpod, and…",
- "was": "scoliopus-bigelovii"
+ "was": "scoliopus-bigelovii",
+ "aboutFrom": {
+  "title": "Scoliopus bigelovii",
+  "rev": 1374819307,
+  "at": "2026-12-18"
+ }
 }

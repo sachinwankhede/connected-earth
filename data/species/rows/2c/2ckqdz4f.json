@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Pinus lambertiana (commonly known as the sugar pine) is the tallest and most massive pine tree and has among the longest cones of any conifer.",
- "was": "pinus-lambertiana"
+ "was": "pinus-lambertiana",
+ "aboutFrom": {
+  "title": "Pinus lambertiana",
+  "rev": 1390453080,
+  "at": "2026-12-18"
+ }
 }

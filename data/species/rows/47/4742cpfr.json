@@ -9,5 +9,10 @@
  "sid": "4742cpfr",
  "sk": "taxon",
  "src": "legacy",
- "was": "calochortus-gunnisonii"
+ "was": "calochortus-gunnisonii",
+ "aboutFrom": {
+  "title": "Calochortus gunnisonii",
+  "rev": 1267818367,
+  "at": "2026-12-18"
+ }
 }

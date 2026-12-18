@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Buprestis maculativentris, the ventrally spotted buprestid, is a species of metallic wood-boring beetle in the family Buprestidae. It is found in North America.",
- "was": "buprestis-maculativentris"
+ "was": "buprestis-maculativentris",
+ "aboutFrom": {
+  "title": "Buprestis maculativentris",
+  "rev": 1248444814,
+  "at": "2026-12-18"
+ }
 }

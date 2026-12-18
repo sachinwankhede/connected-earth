@@ -9,5 +9,10 @@
  "sid": "wb5njqh9",
  "sk": "taxon",
  "src": "legacy",
- "was": "betula-pubescens"
+ "was": "betula-pubescens",
+ "aboutFrom": {
+  "title": "Betula pubescens",
+  "rev": 1390857894,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rhododendron macrophyllum, also known as the Pacific rhododendron, California rose bay, California rhododendron, coast rhododendron or big leaf rhododendron, is a large-leaved species of Rhododendron…",
- "was": "rhododendron-macrophyllum"
+ "was": "rhododendron-macrophyllum",
+ "aboutFrom": {
+  "title": "Rhododendron macrophyllum",
+  "rev": 1321629481,
+  "at": "2026-12-18"
+ }
 }

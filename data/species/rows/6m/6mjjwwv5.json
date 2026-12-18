@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Phyciodes phaon, the Phaon crescent or mat plant crescent, is a species of butterfly found in Florida, neighboring states, west to New Mexico and south to Cuba (since the 1930s) and the Cayman…",
- "was": "phyciodes-phaon"
+ "was": "phyciodes-phaon",
+ "aboutFrom": {
+  "title": "Phyciodes phaon",
+  "rev": 1357927938,
+  "at": "2026-12-18"
+ }
 }

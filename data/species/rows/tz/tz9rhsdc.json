@@ -9,5 +9,10 @@
  "sid": "tz9rhsdc",
  "sk": "taxon",
  "src": "legacy",
- "was": "marmota-caudata"
+ "was": "marmota-caudata",
+ "aboutFrom": {
+  "title": "Long-tailed marmot",
+  "rev": 1381329604,
+  "at": "2026-12-18"
+ }
 }

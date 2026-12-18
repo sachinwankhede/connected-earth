@@ -9,5 +9,10 @@
  "sid": "v5rz4pp7",
  "sk": "taxon",
  "src": "legacy",
- "was": "celtis-reticulata"
+ "was": "celtis-reticulata",
+ "aboutFrom": {
+  "title": "Celtis reticulata",
+  "rev": 1320989458,
+  "at": "2026-12-18"
+ }
 }

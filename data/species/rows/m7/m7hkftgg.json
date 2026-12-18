@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "viola-sororia"
+ "was": "viola-sororia",
+ "aboutFrom": {
+  "title": "Viola sororia",
+  "rev": 1379526988,
+  "at": "2026-12-18"
+ }
 }

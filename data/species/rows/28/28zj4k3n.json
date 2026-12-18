@@ -9,5 +9,10 @@
  "sid": "28zj4k3n",
  "sk": "taxon",
  "src": "legacy",
- "was": "numida-meleagris"
+ "was": "numida-meleagris",
+ "aboutFrom": {
+  "title": "Helmeted guineafowl",
+  "rev": 1387261777,
+  "at": "2026-12-18"
+ }
 }

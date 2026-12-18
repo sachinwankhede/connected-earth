@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Euphorbia virgata, commonly known as leafy spurge, wolf's milk leafy spurge, or wolf's milk is a species of spurge native to Europe and Asia, and introduced in North America, where it is an invasive…",
- "was": "euphorbia-virgata"
+ "was": "euphorbia-virgata",
+ "aboutFrom": {
+  "title": "Euphorbia virgata",
+  "rev": 1359661425,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "c4t5xg72",
  "sk": "taxon",
  "src": "legacy",
- "was": "pycnonotus-cafer"
+ "was": "pycnonotus-cafer",
+ "aboutFrom": {
+  "title": "Red-vented bulbul",
+  "rev": 1386483279,
+  "at": "2026-12-18"
+ }
 }

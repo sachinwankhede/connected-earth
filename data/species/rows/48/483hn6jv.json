@@ -9,5 +9,10 @@
  "sid": "483hn6jv",
  "sk": "taxon",
  "src": "legacy",
- "was": "margarops-fuscatus"
+ "was": "margarops-fuscatus",
+ "aboutFrom": {
+  "title": "Pearly-eyed thrasher",
+  "rev": 1380706156,
+  "at": "2026-12-18"
+ }
 }

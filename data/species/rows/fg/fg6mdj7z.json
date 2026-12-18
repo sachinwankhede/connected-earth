@@ -9,5 +9,10 @@
  "sid": "fg6mdj7z",
  "sk": "taxon",
  "src": "legacy",
- "was": "bombus-citrinus"
+ "was": "bombus-citrinus",
+ "aboutFrom": {
+  "title": "Bombus citrinus",
+  "rev": 1311895697,
+  "at": "2026-12-18"
+ }
 }

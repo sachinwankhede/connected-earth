@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Nyssa sylvatica, commonly known as tupelo, black tupelo, black gum or sour gum, is a medium-sized deciduous tree native to eastern North America from the coastal Northeastern United States and…",
- "was": "nyssa-sylvatica"
+ "was": "nyssa-sylvatica",
+ "aboutFrom": {
+  "title": "Nyssa sylvatica",
+  "rev": 1363976975,
+  "at": "2026-12-18"
+ }
 }

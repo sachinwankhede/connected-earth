@@ -9,5 +9,10 @@
  "sid": "8trpnsrp",
  "sk": "taxon",
  "src": "legacy",
- "was": "arctonyx-collaris"
+ "was": "arctonyx-collaris",
+ "aboutFrom": {
+  "title": "Greater hog badger",
+  "rev": 1369117617,
+  "at": "2026-12-18"
+ }
 }

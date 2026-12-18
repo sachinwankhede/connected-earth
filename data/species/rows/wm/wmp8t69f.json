@@ -9,5 +9,10 @@
  "sid": "wmp8t69f",
  "sk": "taxon",
  "src": "legacy",
- "was": "pinus-longaeva"
+ "was": "pinus-longaeva",
+ "aboutFrom": {
+  "title": "Great Basin bristlecone pine",
+  "rev": 1390362209,
+  "at": "2026-12-18"
+ }
 }

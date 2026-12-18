@@ -9,5 +9,10 @@
  "sid": "svdx94b2",
  "sk": "taxon",
  "src": "legacy",
- "was": "aglais-urticae"
+ "was": "aglais-urticae",
+ "aboutFrom": {
+  "title": "Small tortoiseshell",
+  "rev": 1387353099,
+  "at": "2026-12-18"
+ }
 }

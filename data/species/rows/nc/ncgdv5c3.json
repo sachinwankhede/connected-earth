@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Anthophora bomboides is a species of anthophorine bee in the family Apidae. It is found in North America.",
- "was": "anthophora-bomboides"
+ "was": "anthophora-bomboides",
+ "aboutFrom": {
+  "title": "Anthophora bomboides",
+  "rev": 1359891428,
+  "at": "2026-12-18"
+ }
 }

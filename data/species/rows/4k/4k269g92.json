@@ -9,5 +9,10 @@
  "sid": "4k269g92",
  "sk": "taxon",
  "src": "legacy",
- "was": "lophocebus-albigena"
+ "was": "lophocebus-albigena",
+ "aboutFrom": {
+  "title": "Grey-cheeked mangabey",
+  "rev": 1380747189,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ribes missouriense, the Missouri gooseberry, Missouri currant or wild gooseberry, is a prickly, many-stemmed shrub native to the north-central United States.",
- "was": "ribes-missouriense"
+ "was": "ribes-missouriense",
+ "aboutFrom": {
+  "title": "Ribes missouriense",
+  "rev": 1297849132,
+  "at": "2026-12-18"
+ }
 }

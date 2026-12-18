@@ -9,5 +9,10 @@
  "sid": "v9q6wjzg",
  "sk": "taxon",
  "src": "legacy",
- "was": "vachellia-tortilis"
+ "was": "vachellia-tortilis",
+ "aboutFrom": {
+  "title": "Vachellia tortilis",
+  "rev": 1383886773,
+  "at": "2026-12-18"
+ }
 }

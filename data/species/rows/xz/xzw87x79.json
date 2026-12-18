@@ -9,5 +9,10 @@
  "sid": "xzw87x79",
  "sk": "taxon",
  "src": "legacy",
- "was": "trillium-nivale"
+ "was": "trillium-nivale",
+ "aboutFrom": {
+  "title": "Trillium nivale",
+  "rev": 1370287333,
+  "at": "2026-12-18"
+ }
 }

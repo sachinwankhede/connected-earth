@@ -10,5 +10,10 @@
  "sid": "24dww5h6",
  "sk": "taxon",
  "src": "legacy",
- "was": "rupicapra-pyrenaica"
+ "was": "rupicapra-pyrenaica",
+ "aboutFrom": {
+  "title": "Pyrenean chamois",
+  "rev": 1380823717,
+  "at": "2026-12-18"
+ }
 }

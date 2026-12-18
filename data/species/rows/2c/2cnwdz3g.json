@@ -9,5 +9,10 @@
  "sid": "2cnwdz3g",
  "sk": "taxon",
  "src": "legacy",
- "was": "cakile-edentula"
+ "was": "cakile-edentula",
+ "aboutFrom": {
+  "title": "Cakile edentula",
+  "rev": 1297707053,
+  "at": "2026-12-18"
+ }
 }

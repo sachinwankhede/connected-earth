@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Fraxinus anomala is a species of ash tree known by the common name single-leaf ash.",
- "was": "fraxinus-anomala"
+ "was": "fraxinus-anomala",
+ "aboutFrom": {
+  "title": "Fraxinus anomala",
+  "rev": 1306111343,
+  "at": "2026-12-18"
+ }
 }

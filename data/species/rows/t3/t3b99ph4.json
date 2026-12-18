@@ -9,5 +9,10 @@
  "sid": "t3b99ph4",
  "sk": "taxon",
  "src": "legacy",
- "was": "petrochelidon-pyrrhonota"
+ "was": "petrochelidon-pyrrhonota",
+ "aboutFrom": {
+  "title": "Petrochelidon pyrrhonota",
+  "rev": 1381295754,
+  "at": "2026-12-18"
+ }
 }

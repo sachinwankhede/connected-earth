@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Tradescantia ozarkana, the Ozark spiderwort, is a species of Tradescantia.",
- "was": "tradescantia-ozarkana"
+ "was": "tradescantia-ozarkana",
+ "aboutFrom": {
+  "title": "Tradescantia ozarkana",
+  "rev": 1286752459,
+  "at": "2026-12-18"
+ }
 }

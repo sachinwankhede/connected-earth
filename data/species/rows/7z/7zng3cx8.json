@@ -10,5 +10,10 @@
  "src": "legacy",
  "about": "Paramyia nitens is a species of freeloader flies in the family Milichiidae.",
  "stage": "pilot",
- "was": "paramyia-nitens"
+ "was": "paramyia-nitens",
+ "aboutFrom": {
+  "title": "Paramyia nitens",
+  "rev": 1260277523,
+  "at": "2026-12-18"
+ }
 }

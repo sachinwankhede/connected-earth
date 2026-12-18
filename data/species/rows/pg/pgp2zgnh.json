@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "schismus",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Schismus",
+  "rev": 1009860653,
+  "at": "2026-12-18"
+ }
 }

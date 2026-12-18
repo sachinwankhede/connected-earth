@@ -9,5 +9,10 @@
  "sid": "8nz6qd84",
  "sk": "taxon",
  "src": "legacy",
- "was": "neotoma-leucodon"
+ "was": "neotoma-leucodon",
+ "aboutFrom": {
+  "title": "White-toothed woodrat",
+  "rev": 1328266717,
+  "at": "2026-12-18"
+ }
 }

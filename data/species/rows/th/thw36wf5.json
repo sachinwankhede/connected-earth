@@ -10,5 +10,10 @@
  "sid": "thw36wf5",
  "sk": "taxon",
  "src": "legacy",
- "was": "strongylocentrotus-purpuratus"
+ "was": "strongylocentrotus-purpuratus",
+ "aboutFrom": {
+  "title": "Strongylocentrotus purpuratus",
+  "rev": 1390222329,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "c2z64z69",
  "sk": "taxon",
  "src": "legacy",
- "was": "papilio-cresphontes"
+ "was": "papilio-cresphontes",
+ "aboutFrom": {
+  "title": "Papilio cresphontes",
+  "rev": 1380415359,
+  "at": "2026-12-18"
+ }
 }

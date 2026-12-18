@@ -9,5 +9,10 @@
  "sid": "86jvsp6n",
  "sk": "taxon",
  "src": "legacy",
- "was": "bombus-melanopygus"
+ "was": "bombus-melanopygus",
+ "aboutFrom": {
+  "title": "Bombus melanopygus",
+  "rev": 1368405759,
+  "at": "2026-12-18"
+ }
 }

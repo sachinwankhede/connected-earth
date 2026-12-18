@@ -9,5 +9,10 @@
  "sid": "6skw8x58",
  "sk": "taxon",
  "src": "legacy",
- "was": "carpinus-betulus"
+ "was": "carpinus-betulus",
+ "aboutFrom": {
+  "title": "Carpinus betulus",
+  "rev": 1379832356,
+  "at": "2026-12-18"
+ }
 }

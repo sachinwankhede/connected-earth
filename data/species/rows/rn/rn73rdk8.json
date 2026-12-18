@@ -9,5 +9,10 @@
  "sid": "rn73rdk8",
  "sk": "taxon",
  "src": "legacy",
- "was": "panicum-amarum"
+ "was": "panicum-amarum",
+ "aboutFrom": {
+  "title": "Panicum amarum",
+  "rev": 1297847295,
+  "at": "2026-12-18"
+ }
 }

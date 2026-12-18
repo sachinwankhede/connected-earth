@@ -9,5 +9,10 @@
  "sid": "m73f9gkc",
  "sk": "taxon",
  "src": "legacy",
- "was": "bronchocela-cristatella"
+ "was": "bronchocela-cristatella",
+ "aboutFrom": {
+  "title": "Bronchocela cristatella",
+  "rev": 1327801142,
+  "at": "2026-12-18"
+ }
 }

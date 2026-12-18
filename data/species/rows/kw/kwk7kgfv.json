@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Thuja occidentalis, also known as northern white-cedar, eastern white-cedar, or eastern arborvitae, is a coniferous tree in the cypress family, Cupressaceae, which is native to eastern Canada and…",
- "was": "thuja-occidentalis"
+ "was": "thuja-occidentalis",
+ "aboutFrom": {
+  "title": "Thuja occidentalis",
+  "rev": 1373075638,
+  "at": "2026-12-18"
+ }
 }

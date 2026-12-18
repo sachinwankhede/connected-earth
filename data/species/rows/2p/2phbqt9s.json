@@ -9,5 +9,10 @@
  "sid": "2phbqt9s",
  "sk": "taxon",
  "src": "legacy",
- "was": "geum-triflorum"
+ "was": "geum-triflorum",
+ "aboutFrom": {
+  "title": "Geum triflorum",
+  "rev": 1301066215,
+  "at": "2026-12-18"
+ }
 }

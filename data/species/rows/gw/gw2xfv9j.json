@@ -10,5 +10,10 @@
  "sid": "gw2xfv9j",
  "sk": "taxon",
  "src": "legacy",
- "was": "pinus-heldreichii"
+ "was": "pinus-heldreichii",
+ "aboutFrom": {
+  "title": "Pinus heldreichii",
+  "rev": 1356058576,
+  "at": "2026-12-18"
+ }
 }

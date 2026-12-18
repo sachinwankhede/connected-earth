@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "abies-alba",
- "about": "Abies alba, the European silver fir or silver fir, is a fir native to the mountains of Europe, from the Pyrenees north to Normandy, east to the Alps and the Carpathians, Slovakia, Slovenia, Croatia,…"
+ "about": "Abies alba, the European silver fir or silver fir, is a fir native to the mountains of Europe, from the Pyrenees north to Normandy, east to the Alps and the Carpathians, Slovakia, Slovenia, Croatia,…",
+ "aboutFrom": {
+  "title": "Abies alba",
+  "rev": 1386785872,
+  "at": "2026-12-18"
+ }
 }

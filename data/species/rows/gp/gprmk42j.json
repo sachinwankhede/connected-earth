@@ -9,5 +9,10 @@
  "sid": "gprmk42j",
  "sk": "taxon",
  "src": "legacy",
- "was": "pinus-halepensis"
+ "was": "pinus-halepensis",
+ "aboutFrom": {
+  "title": "Pinus halepensis",
+  "rev": 1375585492,
+  "at": "2026-12-18"
+ }
 }

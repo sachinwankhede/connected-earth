@@ -9,5 +9,10 @@
  "sid": "73g2hmmd",
  "sk": "taxon",
  "src": "legacy",
- "was": "polygonum-polygaloides"
+ "was": "polygonum-polygaloides",
+ "aboutFrom": {
+  "title": "Polygonum polygaloides",
+  "rev": 1390977502,
+  "at": "2026-12-18"
+ }
 }

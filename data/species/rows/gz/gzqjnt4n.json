@@ -9,5 +9,10 @@
  "sid": "gzqjnt4n",
  "sk": "taxon",
  "src": "legacy",
- "was": "metrosideros-umbellata"
+ "was": "metrosideros-umbellata",
+ "aboutFrom": {
+  "title": "Metrosideros umbellata",
+  "rev": 1386040904,
+  "at": "2026-12-18"
+ }
 }

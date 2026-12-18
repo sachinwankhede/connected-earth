@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "crotalus-viridis",
- "about": "The prairie rattlesnake or Great Plains rattlesnake is a venomous pit viper species native to the western United States, southwestern Canada, and northern Mexico."
+ "about": "The prairie rattlesnake or Great Plains rattlesnake is a venomous pit viper species native to the western United States, southwestern Canada, and northern Mexico.",
+ "aboutFrom": {
+  "title": "Crotalus viridis",
+  "rev": 1375883949,
+  "at": "2026-12-18"
+ }
 }

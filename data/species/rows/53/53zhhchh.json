@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lycium carolinianum, commonly known as Carolina desert-thorn or Christmas berry, is a species of flowering plant in the nightshade family, Solanaceae, The plant produces small tomato-like fruits and…",
- "was": "lycium-carolinianum"
+ "was": "lycium-carolinianum",
+ "aboutFrom": {
+  "title": "Lycium carolinianum",
+  "rev": 1077673946,
+  "at": "2026-12-18"
+ }
 }

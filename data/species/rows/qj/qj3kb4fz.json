@@ -9,5 +9,10 @@
  "sid": "qj3kb4fz",
  "sk": "taxon",
  "src": "legacy",
- "was": "arisaema-triphyllum"
+ "was": "arisaema-triphyllum",
+ "aboutFrom": {
+  "title": "Arisaema triphyllum",
+  "rev": 1354923721,
+  "at": "2026-12-18"
+ }
 }

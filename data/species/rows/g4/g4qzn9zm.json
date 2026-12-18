@@ -9,5 +9,10 @@
  "sid": "g4qzn9zm",
  "sk": "taxon",
  "src": "legacy",
- "was": "cichorium-intybus"
+ "was": "cichorium-intybus",
+ "aboutFrom": {
+  "title": "Cichorium intybus",
+  "rev": 1390850767,
+  "at": "2026-12-18"
+ }
 }

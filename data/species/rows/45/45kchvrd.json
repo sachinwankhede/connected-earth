@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Prunus pumila, commonly called sand cherry, is a North American species of cherry, part of the rose family.",
- "was": "prunus-pumila"
+ "was": "prunus-pumila",
+ "aboutFrom": {
+  "title": "Prunus pumila",
+  "rev": 1372979432,
+  "at": "2026-12-18"
+ }
 }

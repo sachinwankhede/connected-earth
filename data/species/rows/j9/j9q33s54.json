@@ -9,5 +9,10 @@
  "sid": "j9q33s54",
  "sk": "taxon",
  "src": "legacy",
- "was": "peromyscus-melanotis"
+ "was": "peromyscus-melanotis",
+ "aboutFrom": {
+  "title": "Black-eared mouse",
+  "rev": 1380885248,
+  "at": "2026-12-18"
+ }
 }

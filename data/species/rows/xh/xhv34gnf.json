@@ -9,5 +9,10 @@
  "sid": "xhv34gnf",
  "sk": "taxon",
  "src": "legacy",
- "was": "streptopelia-decaocto"
+ "was": "streptopelia-decaocto",
+ "aboutFrom": {
+  "title": "Streptopelia decaocto",
+  "rev": 1389580406,
+  "at": "2026-12-18"
+ }
 }

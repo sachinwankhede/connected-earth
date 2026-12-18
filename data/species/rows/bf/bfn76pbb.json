@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Phyllodesma americana, the American lappet moth, is a moth of the family Lasiocampidae.",
- "was": "phyllodesma-americana"
+ "was": "phyllodesma-americana",
+ "aboutFrom": {
+  "title": "Phyllodesma americana",
+  "rev": 1337966171,
+  "at": "2026-12-18"
+ }
 }

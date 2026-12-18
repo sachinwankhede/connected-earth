@@ -9,5 +9,10 @@
  "sid": "5tbjbrgk",
  "sk": "taxon",
  "src": "legacy",
- "was": "sphaerophysa-salsula"
+ "was": "sphaerophysa-salsula",
+ "aboutFrom": {
+  "title": "Sphaerophysa salsula",
+  "rev": 1301540065,
+  "at": "2026-12-18"
+ }
 }

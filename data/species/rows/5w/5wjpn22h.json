@@ -9,5 +9,10 @@
  "sid": "5wjpn22h",
  "sk": "taxon",
  "src": "legacy",
- "was": "vaccinium-myrtillus"
+ "was": "vaccinium-myrtillus",
+ "aboutFrom": {
+  "title": "Vaccinium myrtillus",
+  "rev": 1377480885,
+  "at": "2026-12-18"
+ }
 }

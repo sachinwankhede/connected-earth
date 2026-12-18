@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Actaea pachypoda, the white baneberry or doll's-eyes, is a species of flowering plant in the genus Actaea, of the family Ranunculaceae.",
- "was": "actaea-pachypoda"
+ "was": "actaea-pachypoda",
+ "aboutFrom": {
+  "title": "Actaea pachypoda",
+  "rev": 1389379631,
+  "at": "2026-12-18"
+ }
 }

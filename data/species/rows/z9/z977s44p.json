@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 1,
  "was": "arabidopsis-thaliana",
- "wiki": "Arabidopsis thaliana"
+ "wiki": "Arabidopsis thaliana",
+ "aboutFrom": {
+  "title": "Arabidopsis thaliana",
+  "rev": 1391461981,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "x6h8f649",
  "sk": "group",
  "src": "legacy",
- "was": "hyalella"
+ "was": "hyalella",
+ "aboutFrom": {
+  "title": "Hyalella",
+  "rev": 1339176718,
+  "at": "2026-12-18"
+ }
 }

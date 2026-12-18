@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rubus setosus, sometimes called small bristleberry, is a North American species of bramble.",
- "was": "rubus-setosus"
+ "was": "rubus-setosus",
+ "aboutFrom": {
+  "title": "Rubus setosus",
+  "rev": 1365319811,
+  "at": "2026-12-18"
+ }
 }

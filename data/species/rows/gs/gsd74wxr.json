@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Megachile lanata is a species of bee in the family Megachilidae. It was described by Johan Christian Fabricius in 1775.",
- "was": "megachile-lanata"
+ "was": "megachile-lanata",
+ "aboutFrom": {
+  "title": "Megachile lanata",
+  "rev": 1201848405,
+  "at": "2026-12-18"
+ }
 }

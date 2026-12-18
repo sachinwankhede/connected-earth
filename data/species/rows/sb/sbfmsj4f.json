@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The Rio Grande ground squirrel is a species of squirrel in the family Sciuridae. It is found in the southwestern United States and in northeastern Mexico.",
- "was": "ictidomys-parvidens"
+ "was": "ictidomys-parvidens",
+ "aboutFrom": {
+  "title": "Ictidomys parvidens",
+  "rev": 1379581672,
+  "at": "2026-12-18"
+ }
 }

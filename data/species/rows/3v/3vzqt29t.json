@@ -10,5 +10,10 @@
  "sid": "3vzqt29t",
  "sk": "taxon",
  "src": "legacy",
- "was": "carcharhinus-perezi"
+ "was": "carcharhinus-perezi",
+ "aboutFrom": {
+  "title": "Caribbean reef shark",
+  "rev": 1378057042,
+  "at": "2026-12-18"
+ }
 }

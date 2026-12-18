@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The great-tailed grackle or Mexican grackle is a medium-sized, highly social passerine bird native to North and South America.",
- "was": "quiscalus-mexicanus"
+ "was": "quiscalus-mexicanus",
+ "aboutFrom": {
+  "title": "Quiscalus mexicanus",
+  "rev": 1388271103,
+  "at": "2026-12-18"
+ }
 }

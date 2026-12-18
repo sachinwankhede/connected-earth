@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Silphium terebinthinaceum is a member of the Asteraceae, a family that includes sunflowers, and is commonly referred to as prairie dock or prairie rosinweed.",
- "was": "silphium-terebinthinaceum"
+ "was": "silphium-terebinthinaceum",
+ "aboutFrom": {
+  "title": "Silphium terebinthinaceum",
+  "rev": 1297746924,
+  "at": "2026-12-18"
+ }
 }

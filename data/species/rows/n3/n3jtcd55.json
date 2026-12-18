@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "artemia",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Artemia",
+  "rev": 1386002154,
+  "at": "2026-12-18"
+ }
 }

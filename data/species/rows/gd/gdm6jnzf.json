@@ -9,5 +9,10 @@
  "sid": "gdm6jnzf",
  "sk": "taxon",
  "src": "legacy",
- "was": "quercus-laevis"
+ "was": "quercus-laevis",
+ "aboutFrom": {
+  "title": "Quercus laevis",
+  "rev": 1363171497,
+  "at": "2026-12-18"
+ }
 }

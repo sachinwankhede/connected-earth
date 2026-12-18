@@ -9,5 +9,10 @@
  "sid": "p29rcv2n",
  "sk": "taxon",
  "src": "legacy",
- "was": "carnegiea-gigantea"
+ "was": "carnegiea-gigantea",
+ "aboutFrom": {
+  "title": "Carnegiea gigantea",
+  "rev": 1392109218,
+  "at": "2026-12-18"
+ }
 }

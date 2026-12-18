@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lupinus nootkatensis, the Nootka lupine, is a perennial plant of the genus Lupinus in the legume family, Fabaceae. It is native to North America and was introduced to Europe in the late 18th century.",
- "was": "lupinus-nootkatensis"
+ "was": "lupinus-nootkatensis",
+ "aboutFrom": {
+  "title": "Lupinus nootkatensis",
+  "rev": 1386454170,
+  "at": "2026-12-18"
+ }
 }

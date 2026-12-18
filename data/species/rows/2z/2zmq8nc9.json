@@ -9,5 +9,10 @@
  "sid": "2zmq8nc9",
  "sk": "taxon",
  "src": "legacy",
- "was": "adansonia-digitata"
+ "was": "adansonia-digitata",
+ "aboutFrom": {
+  "title": "Adansonia digitata",
+  "rev": 1385865374,
+  "at": "2026-12-18"
+ }
 }

@@ -11,5 +11,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "arthrospira",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Arthrospira",
+  "rev": 1373730740,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Haploa lecontei, or Leconte's haploa, is a moth of the family Erebidae. The species was first described by Félix Édouard Guérin-Méneville in 1832.",
- "was": "haploa-lecontei"
+ "was": "haploa-lecontei",
+ "aboutFrom": {
+  "title": "Haploa lecontei",
+  "rev": 1354293117,
+  "at": "2026-12-18"
+ }
 }

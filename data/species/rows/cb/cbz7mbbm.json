@@ -10,5 +10,10 @@
  "sid": "cbz7mbbm",
  "sk": "taxon",
  "src": "legacy",
- "was": "bettongia-lesueur"
+ "was": "bettongia-lesueur",
+ "aboutFrom": {
+  "title": "Boodie",
+  "rev": 1372440318,
+  "at": "2026-12-18"
+ }
 }

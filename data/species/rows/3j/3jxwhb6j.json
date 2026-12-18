@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Papilio rutulus, the western tiger swallowtail, is a swallowtail butterfly belonging to the Papilionidae family. The species was first described by Hippolyte Lucas in 1852.",
- "was": "papilio-rutulus"
+ "was": "papilio-rutulus",
+ "aboutFrom": {
+  "title": "Papilio rutulus",
+  "rev": 1363379425,
+  "at": "2026-12-18"
+ }
 }

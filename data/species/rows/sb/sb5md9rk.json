@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex crus-corvi, the raven's foot sedge or crowfoot sedge, is a species of flowering plant in the family Cyperaceae.",
- "was": "carex-crus-corvi"
+ "was": "carex-crus-corvi",
+ "aboutFrom": {
+  "title": "Carex crus-corvi",
+  "rev": 1171948259,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "w2xj3972",
  "sk": "taxon",
  "src": "legacy",
- "was": "picea-orientalis"
+ "was": "picea-orientalis",
+ "aboutFrom": {
+  "title": "Picea orientalis",
+  "rev": 1348145050,
+  "at": "2026-12-18"
+ }
 }

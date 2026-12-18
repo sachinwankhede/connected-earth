@@ -9,5 +9,10 @@
  "sid": "k8xd6xjv",
  "sk": "taxon",
  "src": "legacy",
- "was": "lithospermum-ruderale"
+ "was": "lithospermum-ruderale",
+ "aboutFrom": {
+  "title": "Lithospermum ruderale",
+  "rev": 1365053113,
+  "at": "2026-12-18"
+ }
 }

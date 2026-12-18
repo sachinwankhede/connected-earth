@@ -9,5 +9,10 @@
  "sid": "7dbjnwbp",
  "sk": "taxon",
  "src": "legacy",
- "was": "erinaceus-europaeus"
+ "was": "erinaceus-europaeus",
+ "aboutFrom": {
+  "title": "European hedgehog",
+  "rev": 1387275390,
+  "at": "2026-12-18"
+ }
 }

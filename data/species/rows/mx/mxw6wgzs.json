@@ -9,5 +9,10 @@
  "sid": "mxw6wgzs",
  "sk": "taxon",
  "src": "legacy",
- "was": "liatris-pycnostachya"
+ "was": "liatris-pycnostachya",
+ "aboutFrom": {
+  "title": "Liatris pycnostachya",
+  "rev": 1226036417,
+  "at": "2026-12-18"
+ }
 }

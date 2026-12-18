@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Malus ioensis, known as the Iowa crab or prairie crabapple, is a species of crabapple tree native to the United States. The most common variety, M. ioensis var.",
- "was": "malus-ioensis"
+ "was": "malus-ioensis",
+ "aboutFrom": {
+  "title": "Malus ioensis",
+  "rev": 1297708899,
+  "at": "2026-12-18"
+ }
 }

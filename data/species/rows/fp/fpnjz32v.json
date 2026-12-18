@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "calligonum",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Calligonum",
+  "rev": 1318831597,
+  "at": "2026-12-18"
+ }
 }

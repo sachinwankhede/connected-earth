@@ -9,5 +9,10 @@
  "sid": "kzr2qsnp",
  "sk": "taxon",
  "src": "legacy",
- "was": "colobus-guereza"
+ "was": "colobus-guereza",
+ "aboutFrom": {
+  "title": "Mantled guereza",
+  "rev": 1380581254,
+  "at": "2026-12-18"
+ }
 }

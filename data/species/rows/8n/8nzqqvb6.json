@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Hylodesmum glutinosum is a species of flowering plant in the family Fabaceae.",
- "was": "hylodesmum-glutinosum"
+ "was": "hylodesmum-glutinosum",
+ "aboutFrom": {
+  "title": "Hylodesmum glutinosum",
+  "rev": 1355142512,
+  "at": "2026-12-18"
+ }
 }

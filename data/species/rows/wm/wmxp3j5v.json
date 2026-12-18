@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Gaylussacia brachycera, commonly known as box huckleberry or box-leaved whortleberry, is a low North American shrub related to the blueberry and the other huckleberries.",
- "was": "gaylussacia-brachycera"
+ "was": "gaylussacia-brachycera",
+ "aboutFrom": {
+  "title": "Gaylussacia brachycera",
+  "rev": 1378831878,
+  "at": "2026-12-18"
+ }
 }

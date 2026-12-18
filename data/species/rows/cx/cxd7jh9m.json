@@ -9,5 +9,10 @@
  "sid": "cxd7jh9m",
  "sk": "taxon",
  "src": "legacy",
- "was": "dipodomys-venustus"
+ "was": "dipodomys-venustus",
+ "aboutFrom": {
+  "title": "Narrow-faced kangaroo rat",
+  "rev": 1375223487,
+  "at": "2026-12-18"
+ }
 }

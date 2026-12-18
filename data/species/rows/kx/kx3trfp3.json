@@ -9,5 +9,10 @@
  "sid": "kx3trfp3",
  "sk": "taxon",
  "src": "legacy",
- "was": "corvus-corone"
+ "was": "corvus-corone",
+ "aboutFrom": {
+  "title": "Carrion crow",
+  "rev": 1386473563,
+  "at": "2026-12-18"
+ }
 }

@@ -11,5 +11,10 @@
  "tl": 1,
  "wiki": "Brassica elongata",
  "stage": "pilot",
- "was": "brassica-elongata"
+ "was": "brassica-elongata",
+ "aboutFrom": {
+  "title": "Brassica elongata",
+  "rev": 1318156302,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sid": "mnxvvs6h",
  "sk": "taxon",
  "src": "legacy",
- "was": "cervus-canadensis-roosevelti"
+ "was": "cervus-canadensis-roosevelti",
+ "aboutFrom": {
+  "title": "Roosevelt elk",
+  "rev": 1382450836,
+  "at": "2026-12-18"
+ }
 }

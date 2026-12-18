@@ -9,5 +9,10 @@
  "sid": "8wdzch95",
  "sk": "taxon",
  "src": "legacy",
- "was": "melithreptus-albogularis"
+ "was": "melithreptus-albogularis",
+ "aboutFrom": {
+  "title": "White-throated honeyeater",
+  "rev": 1379735113,
+  "at": "2026-12-18"
+ }
 }

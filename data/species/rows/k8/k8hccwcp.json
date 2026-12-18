@@ -10,5 +10,10 @@
  "sid": "k8hccwcp",
  "sk": "taxon",
  "src": "legacy",
- "was": "avicennia-marina"
+ "was": "avicennia-marina",
+ "aboutFrom": {
+  "title": "Avicennia marina",
+  "rev": 1391623417,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "fbhvrbms",
  "sk": "taxon",
  "src": "legacy",
- "was": "nuphar-polysepala"
+ "was": "nuphar-polysepala",
+ "aboutFrom": {
+  "title": "Nuphar polysepala",
+  "rev": 1330838730,
+  "at": "2026-12-18"
+ }
 }

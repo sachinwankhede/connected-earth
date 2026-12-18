@@ -9,5 +9,10 @@
  "sid": "7s9nvdjg",
  "sk": "group",
  "src": "legacy",
- "was": "guarea"
+ "was": "guarea",
+ "aboutFrom": {
+  "title": "Guarea",
+  "rev": 1258017861,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "m722bxqp",
  "sk": "taxon",
  "src": "legacy",
- "was": "euphorbia-heterophylla"
+ "was": "euphorbia-heterophylla",
+ "aboutFrom": {
+  "title": "Euphorbia heterophylla",
+  "rev": 1317192386,
+  "at": "2026-12-18"
+ }
 }

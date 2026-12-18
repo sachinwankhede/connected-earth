@@ -9,5 +9,10 @@
  "sid": "wc3mqfff",
  "sk": "taxon",
  "src": "legacy",
- "was": "calypte-costae"
+ "was": "calypte-costae",
+ "aboutFrom": {
+  "title": "Calypte costae",
+  "rev": 1371819783,
+  "at": "2026-12-18"
+ }
 }

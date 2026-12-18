@@ -9,5 +9,10 @@
  "sid": "hsprctbm",
  "sk": "taxon",
  "src": "legacy",
- "was": "rosa-arkansana"
+ "was": "rosa-arkansana",
+ "aboutFrom": {
+  "title": "Rosa arkansana",
+  "rev": 1160265273,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "rbzfbhq8",
  "sk": "taxon",
  "src": "legacy",
- "was": "salmo-letnica"
+ "was": "salmo-letnica",
+ "aboutFrom": {
+  "title": "Salmo letnica",
+  "rev": 1361092393,
+  "at": "2026-12-18"
+ }
 }

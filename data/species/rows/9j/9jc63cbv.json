@@ -9,5 +9,10 @@
  "sid": "9jc63cbv",
  "sk": "taxon",
  "src": "legacy",
- "was": "eupatorium-serotinum"
+ "was": "eupatorium-serotinum",
+ "aboutFrom": {
+  "title": "Eupatorium serotinum",
+  "rev": 1309698030,
+  "at": "2026-12-18"
+ }
 }

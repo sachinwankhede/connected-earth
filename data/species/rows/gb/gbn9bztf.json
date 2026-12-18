@@ -9,5 +9,10 @@
  "sid": "gbn9bztf",
  "sk": "taxon",
  "src": "legacy",
- "was": "muntiacus-vuquangensis"
+ "was": "muntiacus-vuquangensis",
+ "aboutFrom": {
+  "title": "Giant muntjac",
+  "rev": 1353806807,
+  "at": "2026-12-18"
+ }
 }

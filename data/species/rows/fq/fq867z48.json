@@ -9,5 +9,10 @@
  "sid": "fq867z48",
  "sk": "taxon",
  "src": "legacy",
- "was": "cercocarpus-ledifolius"
+ "was": "cercocarpus-ledifolius",
+ "aboutFrom": {
+  "title": "Cercocarpus ledifolius",
+  "rev": 1390719909,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "jx287c37",
  "sk": "taxon",
  "src": "legacy",
- "was": "smilax-bona-nox"
+ "was": "smilax-bona-nox",
+ "aboutFrom": {
+  "title": "Smilax bona-nox",
+  "rev": 1388441634,
+  "at": "2026-12-18"
+ }
 }

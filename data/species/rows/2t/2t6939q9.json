@@ -9,5 +9,10 @@
  "sid": "2t6939q9",
  "sk": "taxon",
  "src": "legacy",
- "was": "larus-dominicanus"
+ "was": "larus-dominicanus",
+ "aboutFrom": {
+  "title": "Kelp gull",
+  "rev": 1385816647,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "nj5jthmg",
  "sk": "taxon",
  "src": "legacy",
- "was": "tursiops-truncatus"
+ "was": "tursiops-truncatus",
+ "aboutFrom": {
+  "title": "Common bottlenose dolphin",
+  "rev": 1390642779,
+  "at": "2026-12-18"
+ }
 }

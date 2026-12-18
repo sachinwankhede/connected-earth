@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The yellow-billed cardinal is a bird species in the tanager family (Thraupidae). It is not very closely related to the cardinals proper (Cardinalidae).",
- "was": "paroaria-capitata"
+ "was": "paroaria-capitata",
+ "aboutFrom": {
+  "title": "Paroaria capitata",
+  "rev": 1385820908,
+  "at": "2026-12-18"
+ }
 }

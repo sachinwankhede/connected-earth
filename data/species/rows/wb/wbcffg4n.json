@@ -9,5 +9,10 @@
  "sid": "wbcffg4n",
  "sk": "taxon",
  "src": "legacy",
- "was": "eperua-falcata"
+ "was": "eperua-falcata",
+ "aboutFrom": {
+  "title": "Eperua falcata",
+  "rev": 1364555824,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "2bb4vvfh",
  "sk": "taxon",
  "src": "legacy",
- "was": "bothrops-atrox"
+ "was": "bothrops-atrox",
+ "aboutFrom": {
+  "title": "Bothrops atrox",
+  "rev": 1387338960,
+  "at": "2026-12-18"
+ }
 }

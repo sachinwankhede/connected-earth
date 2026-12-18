@@ -9,5 +9,10 @@
  "sid": "3s2cgjdb",
  "sk": "taxon",
  "src": "legacy",
- "was": "pedicularis-canadensis"
+ "was": "pedicularis-canadensis",
+ "aboutFrom": {
+  "title": "Pedicularis canadensis",
+  "rev": 1352364088,
+  "at": "2026-12-18"
+ }
 }

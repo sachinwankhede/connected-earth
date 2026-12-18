@@ -10,5 +10,10 @@
  "sid": "n372njzv",
  "sk": "taxon",
  "src": "legacy",
- "was": "castor-fiber"
+ "was": "castor-fiber",
+ "aboutFrom": {
+  "title": "Eurasian beaver",
+  "rev": 1387275197,
+  "at": "2026-12-18"
+ }
 }

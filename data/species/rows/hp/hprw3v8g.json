@@ -9,5 +9,10 @@
  "sid": "hprw3v8g",
  "sk": "taxon",
  "src": "legacy",
- "was": "bombus-occidentalis"
+ "was": "bombus-occidentalis",
+ "aboutFrom": {
+  "title": "Bombus occidentalis",
+  "rev": 1388200054,
+  "at": "2026-12-18"
+ }
 }

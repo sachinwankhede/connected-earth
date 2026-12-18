@@ -9,5 +9,10 @@
  "sid": "4xjb836c",
  "sk": "taxon",
  "src": "legacy",
- "was": "abies-nordmanniana"
+ "was": "abies-nordmanniana",
+ "aboutFrom": {
+  "title": "Nordmann fir",
+  "rev": 1383922460,
+  "at": "2026-12-18"
+ }
 }

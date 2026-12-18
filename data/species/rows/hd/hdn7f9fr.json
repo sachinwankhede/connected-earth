@@ -10,5 +10,10 @@
  "sid": "hdn7f9fr",
  "sk": "taxon",
  "about": "Say's phoebe is a passerine bird in the tyrant flycatcher family, Tyrannidae. A common bird across western North America, it prefers dry, desolate areas.",
- "was": "sayornis-saya"
+ "was": "sayornis-saya",
+ "aboutFrom": {
+  "title": "Sayornis saya",
+  "rev": 1356958488,
+  "at": "2026-12-18"
+ }
 }

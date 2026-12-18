@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "arapaima",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Arapaima",
+  "rev": 1377231306,
+  "at": "2026-12-18"
+ }
 }

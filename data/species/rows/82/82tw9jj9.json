@@ -9,5 +9,10 @@
  "sid": "82tw9jj9",
  "sk": "taxon",
  "src": "legacy",
- "was": "juniperus-sabina"
+ "was": "juniperus-sabina",
+ "aboutFrom": {
+  "title": "Juniperus sabina",
+  "rev": 1366637894,
+  "at": "2026-12-18"
+ }
 }

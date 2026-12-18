@@ -9,5 +9,10 @@
  "sid": "dfpp9gv2",
  "sk": "taxon",
  "src": "legacy",
- "was": "macaranga-tanarius"
+ "was": "macaranga-tanarius",
+ "aboutFrom": {
+  "title": "Macaranga tanarius",
+  "rev": 1390219697,
+  "at": "2026-12-18"
+ }
 }

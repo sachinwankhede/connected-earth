@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 4,
  "was": "canis-lupus-arabs",
- "wiki": "Arabian wolf"
+ "wiki": "Arabian wolf",
+ "aboutFrom": {
+  "title": "Arabian wolf",
+  "rev": 1388854228,
+  "at": "2026-12-18"
+ }
 }

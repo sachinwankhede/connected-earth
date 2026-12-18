@@ -9,5 +9,10 @@
  "sid": "8w454zsx",
  "sk": "taxon",
  "src": "legacy",
- "was": "rhea-americana"
+ "was": "rhea-americana",
+ "aboutFrom": {
+  "title": "Greater rhea",
+  "rev": 1386477701,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carya ovata, the shagbark hickory, is a common hickory native to eastern North America, with two varieties. The trees can grow to quite a large size but are unreliable in their fruit output.",
- "was": "carya-ovata"
+ "was": "carya-ovata",
+ "aboutFrom": {
+  "title": "Carya ovata",
+  "rev": 1383472249,
+  "at": "2026-12-18"
+ }
 }

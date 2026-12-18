@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Asclepias verticillata, the whorled milkweed, eastern whorled milkweed, or horsetail milkweed, is a species of milkweed native to most of eastern North America and parts of western Canada and the…",
- "was": "asclepias-verticillata"
+ "was": "asclepias-verticillata",
+ "aboutFrom": {
+  "title": "Asclepias verticillata",
+  "rev": 1369166338,
+  "at": "2026-12-18"
+ }
 }

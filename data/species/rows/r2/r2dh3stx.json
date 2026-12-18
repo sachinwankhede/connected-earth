@@ -9,5 +9,10 @@
  "sid": "r2dh3stx",
  "sk": "taxon",
  "src": "legacy",
- "was": "canbya-aurea"
+ "was": "canbya-aurea",
+ "aboutFrom": {
+  "title": "Canbya aurea",
+  "rev": 1378891855,
+  "at": "2026-12-18"
+ }
 }

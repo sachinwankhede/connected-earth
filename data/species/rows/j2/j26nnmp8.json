@@ -9,5 +9,10 @@
  "sid": "j26nnmp8",
  "sk": "taxon",
  "src": "legacy",
- "was": "vulpes-lagopus"
+ "was": "vulpes-lagopus",
+ "aboutFrom": {
+  "title": "Arctic fox",
+  "rev": 1390639916,
+  "at": "2026-12-18"
+ }
 }

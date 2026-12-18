@@ -9,5 +9,10 @@
  "sid": "28tdvghx",
  "sk": "taxon",
  "src": "legacy",
- "was": "patagioenas-caribaea"
+ "was": "patagioenas-caribaea",
+ "aboutFrom": {
+  "title": "Ring-tailed pigeon",
+  "rev": 1122354563,
+  "at": "2026-12-18"
+ }
 }

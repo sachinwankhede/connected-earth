@@ -9,5 +9,10 @@
  "sid": "s3zdsnbp",
  "sk": "taxon",
  "src": "legacy",
- "was": "solanum-dulcamara"
+ "was": "solanum-dulcamara",
+ "aboutFrom": {
+  "title": "Solanum dulcamara",
+  "rev": 1389216349,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "z7kcb6fj",
  "sk": "taxon",
  "src": "legacy",
- "was": "chamaenerion-angustifolium"
+ "was": "chamaenerion-angustifolium",
+ "aboutFrom": {
+  "title": "Chamaenerion angustifolium",
+  "rev": 1385503330,
+  "at": "2026-12-18"
+ }
 }

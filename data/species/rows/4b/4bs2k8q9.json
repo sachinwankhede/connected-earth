@@ -9,5 +9,10 @@
  "sid": "4bs2k8q9",
  "sk": "taxon",
  "src": "legacy",
- "was": "lobelia-giberroa"
+ "was": "lobelia-giberroa",
+ "aboutFrom": {
+  "title": "Lobelia giberroa",
+  "rev": 1313436989,
+  "at": "2026-12-18"
+ }
 }

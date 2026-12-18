@@ -9,5 +9,10 @@
  "sid": "zjzxkbst",
  "sk": "taxon",
  "src": "legacy",
- "was": "grindelia-hirsutula"
+ "was": "grindelia-hirsutula",
+ "aboutFrom": {
+  "title": "Grindelia hirsutula",
+  "rev": 1297842028,
+  "at": "2026-12-18"
+ }
 }

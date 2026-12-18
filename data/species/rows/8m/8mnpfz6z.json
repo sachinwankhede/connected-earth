@@ -9,5 +9,10 @@
  "sid": "8mnpfz6z",
  "sk": "taxon",
  "src": "legacy",
- "was": "arvicola-amphibius"
+ "was": "arvicola-amphibius",
+ "aboutFrom": {
+  "title": "European water vole",
+  "rev": 1387275434,
+  "at": "2026-12-18"
+ }
 }

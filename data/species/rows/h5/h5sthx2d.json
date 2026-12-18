@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "daphnia"
+ "was": "daphnia",
+ "aboutFrom": {
+  "title": "Daphnia",
+  "rev": 1391267086,
+  "at": "2026-12-18"
+ }
 }

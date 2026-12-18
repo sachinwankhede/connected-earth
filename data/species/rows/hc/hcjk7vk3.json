@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Agoseris parviflora is a North American species of flowering plants in the family Asteraceae known by the common name Steppe agoseris or sagebrush agoseris or false dandelion.",
- "was": "agoseris-parviflora"
+ "was": "agoseris-parviflora",
+ "aboutFrom": {
+  "title": "Agoseris parviflora",
+  "rev": 1175933993,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "oryza",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Oryza",
+  "rev": 1384390320,
+  "at": "2026-12-18"
+ }
 }

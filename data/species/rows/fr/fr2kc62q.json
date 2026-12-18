@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex merritt-fernaldii, or Fernald's sedge, is a species of sedge from northeastern North America. It was first described by Kenneth Mackenzie in 1923.",
- "was": "carex-merritt-fernaldii"
+ "was": "carex-merritt-fernaldii",
+ "aboutFrom": {
+  "title": "Carex merritt-fernaldii",
+  "rev": 1177531638,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Vaccinium ovalifolium is a plant in the heath family with three varieties, all of which grow in northerly regions.",
- "was": "vaccinium-ovalifolium"
+ "was": "vaccinium-ovalifolium",
+ "aboutFrom": {
+  "title": "Vaccinium ovalifolium",
+  "rev": 1380440338,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "6f4b5xvm",
  "sk": "taxon",
  "src": "legacy",
- "was": "heterodon-platirhinos"
+ "was": "heterodon-platirhinos",
+ "aboutFrom": {
+  "title": "Heterodon platirhinos",
+  "rev": 1382097859,
+  "at": "2026-12-18"
+ }
 }

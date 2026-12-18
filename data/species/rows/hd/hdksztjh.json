@@ -9,5 +9,10 @@
  "sid": "hdksztjh",
  "sk": "taxon",
  "src": "legacy",
- "was": "paranapiacaba-tricincta"
+ "was": "paranapiacaba-tricincta",
+ "aboutFrom": {
+  "title": "Paranapiacaba tricincta",
+  "rev": 1369570819,
+  "at": "2026-12-18"
+ }
 }

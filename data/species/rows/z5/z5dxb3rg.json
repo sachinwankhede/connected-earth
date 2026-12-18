@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ilex decidua is a species of holly native to the United States.",
- "was": "ilex-decidua"
+ "was": "ilex-decidua",
+ "aboutFrom": {
+  "title": "Ilex decidua",
+  "rev": 1314686243,
+  "at": "2026-12-18"
+ }
 }

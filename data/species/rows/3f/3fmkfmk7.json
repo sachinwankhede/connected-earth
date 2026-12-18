@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Sedum lanceolatum is a species of flowering plant in the stonecrop family known by the common names lanceleaf stonecrop and spearleaf stonecrop.",
- "was": "sedum-lanceolatum"
+ "was": "sedum-lanceolatum",
+ "aboutFrom": {
+  "title": "Sedum lanceolatum",
+  "rev": 1338013246,
+  "at": "2026-12-18"
+ }
 }

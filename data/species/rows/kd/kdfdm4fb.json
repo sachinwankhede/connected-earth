@@ -9,5 +9,10 @@
  "sid": "kdfdm4fb",
  "sk": "taxon",
  "src": "legacy",
- "was": "prosopis-pubescens"
+ "was": "prosopis-pubescens",
+ "aboutFrom": {
+  "title": "Prosopis pubescens",
+  "rev": 1354620425,
+  "at": "2026-12-18"
+ }
 }

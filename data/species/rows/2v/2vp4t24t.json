@@ -9,5 +9,10 @@
  "sid": "2vp4t24t",
  "sk": "taxon",
  "src": "legacy",
- "was": "erethizon-dorsatum"
+ "was": "erethizon-dorsatum",
+ "aboutFrom": {
+  "title": "North American porcupine",
+  "rev": 1387276746,
+  "at": "2026-12-18"
+ }
 }

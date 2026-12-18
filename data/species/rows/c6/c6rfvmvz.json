@@ -9,5 +9,10 @@
  "sid": "c6rfvmvz",
  "sk": "taxon",
  "src": "legacy",
- "was": "huso-huso"
+ "was": "huso-huso",
+ "aboutFrom": {
+  "title": "Beluga (sturgeon)",
+  "rev": 1387132187,
+  "at": "2026-12-18"
+ }
 }

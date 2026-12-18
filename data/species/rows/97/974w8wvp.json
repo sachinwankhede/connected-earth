@@ -9,5 +9,10 @@
  "sid": "974w8wvp",
  "sk": "taxon",
  "src": "legacy",
- "was": "zapus-princeps"
+ "was": "zapus-princeps",
+ "aboutFrom": {
+  "title": "Zapus princeps",
+  "rev": 1315250770,
+  "at": "2026-12-18"
+ }
 }

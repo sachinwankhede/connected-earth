@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Baccharis salicifolia is a blooming shrub native to the sage scrub community and desert southwest of the United States and northern Mexico, as well as parts of South America.",
- "was": "baccharis-salicifolia"
+ "was": "baccharis-salicifolia",
+ "aboutFrom": {
+  "title": "Baccharis salicifolia",
+  "rev": 1356617539,
+  "at": "2026-12-18"
+ }
 }

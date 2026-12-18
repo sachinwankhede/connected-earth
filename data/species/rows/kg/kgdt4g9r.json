@@ -9,5 +9,10 @@
  "sid": "kgdt4g9r",
  "sk": "taxon",
  "src": "legacy",
- "was": "butomus-umbellatus"
+ "was": "butomus-umbellatus",
+ "aboutFrom": {
+  "title": "Butomus umbellatus",
+  "rev": 1376903513,
+  "at": "2026-12-18"
+ }
 }

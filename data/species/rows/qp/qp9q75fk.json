@@ -9,5 +9,10 @@
  "sid": "qp9q75fk",
  "sk": "taxon",
  "src": "legacy",
- "was": "camelus-ferus"
+ "was": "camelus-ferus",
+ "aboutFrom": {
+  "title": "Wild Bactrian camel",
+  "rev": 1381162879,
+  "at": "2026-12-18"
+ }
 }

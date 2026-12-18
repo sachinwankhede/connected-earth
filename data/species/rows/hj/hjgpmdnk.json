@@ -9,5 +9,10 @@
  "sid": "hjgpmdnk",
  "sk": "taxon",
  "src": "legacy",
- "was": "aquilegia-coerulea"
+ "was": "aquilegia-coerulea",
+ "aboutFrom": {
+  "title": "Aquilegia coerulea",
+  "rev": 1390801552,
+  "at": "2026-12-18"
+ }
 }

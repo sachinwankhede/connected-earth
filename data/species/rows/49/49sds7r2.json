@@ -10,5 +10,10 @@
  "src": "legacy",
  "about": "Carex hyalina, the tissue sedge, is a species of sedge that was first described by Francis Boott in 1847.",
  "stage": "pilot",
- "was": "carex-hyalina"
+ "was": "carex-hyalina",
+ "aboutFrom": {
+  "title": "Carex hyalina",
+  "rev": 1011001238,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "h3k2gccs",
  "sk": "taxon",
  "src": "legacy",
- "was": "crotalus-lutosus"
+ "was": "crotalus-lutosus",
+ "aboutFrom": {
+  "title": "Great Basin rattlesnake",
+  "rev": 1374507880,
+  "at": "2026-12-18"
+ }
 }

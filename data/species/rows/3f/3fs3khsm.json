@@ -9,5 +9,10 @@
  "sid": "3fs3khsm",
  "sk": "taxon",
  "src": "legacy",
- "was": "artemisia-absinthium"
+ "was": "artemisia-absinthium",
+ "aboutFrom": {
+  "title": "Artemisia absinthium",
+  "rev": 1390719360,
+  "at": "2026-12-18"
+ }
 }

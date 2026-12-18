@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Arctostaphylos montana is a species of manzanita. It is endemic to the San Francisco Bay area where it has been found on Mount Tamalpais and at the Presidio of San Francisco.",
- "was": "arctostaphylos-montana"
+ "was": "arctostaphylos-montana",
+ "aboutFrom": {
+  "title": "Arctostaphylos montana",
+  "rev": 1329729872,
+  "at": "2026-12-18"
+ }
 }

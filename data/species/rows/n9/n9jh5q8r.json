@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rhus trilobata is a North American shrub in the sumac genus (Rhus) with the common names skunkbush sumac, sourberry, skunkbush, and three-leaf sumac.",
- "was": "rhus-trilobata"
+ "was": "rhus-trilobata",
+ "aboutFrom": {
+  "title": "Rhus trilobata",
+  "rev": 1353097466,
+  "at": "2026-12-18"
+ }
 }

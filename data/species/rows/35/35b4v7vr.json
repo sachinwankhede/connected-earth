@@ -9,5 +9,10 @@
  "sid": "35b4v7vr",
  "sk": "taxon",
  "src": "legacy",
- "was": "sylvia-curruca"
+ "was": "sylvia-curruca",
+ "aboutFrom": {
+  "title": "Lesser whitethroat",
+  "rev": 1386478949,
+  "at": "2026-12-18"
+ }
 }

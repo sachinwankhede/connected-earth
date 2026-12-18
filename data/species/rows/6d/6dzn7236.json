@@ -9,5 +9,10 @@
  "sid": "6dzn7236",
  "sk": "taxon",
  "src": "legacy",
- "was": "pedicularis-groenlandica"
+ "was": "pedicularis-groenlandica",
+ "aboutFrom": {
+  "title": "Pedicularis groenlandica",
+  "rev": 1344610727,
+  "at": "2026-12-18"
+ }
 }

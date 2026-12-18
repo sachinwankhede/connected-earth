@@ -9,5 +9,10 @@
  "sid": "z9bb4xrz",
  "sk": "taxon",
  "src": "legacy",
- "was": "buteo-augur"
+ "was": "buteo-augur",
+ "aboutFrom": {
+  "title": "Augur buzzard",
+  "rev": 1376365659,
+  "at": "2026-12-18"
+ }
 }

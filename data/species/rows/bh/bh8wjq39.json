@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Pycnanthemum tenuifolium, the narrowleaf mountainmint, slender mountainmint, common horsemint or Virginia thyme, is a perennial herbaceous plant in the mint family, Lamiaceae.",
- "was": "pycnanthemum-tenuifolium"
+ "was": "pycnanthemum-tenuifolium",
+ "aboutFrom": {
+  "title": "Pycnanthemum tenuifolium",
+  "rev": 1325905585,
+  "at": "2026-12-18"
+ }
 }

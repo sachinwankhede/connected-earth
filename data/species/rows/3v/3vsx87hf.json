@@ -9,5 +9,10 @@
  "sid": "3vsx87hf",
  "sk": "taxon",
  "src": "legacy",
- "was": "schistocerca-gregaria"
+ "was": "schistocerca-gregaria",
+ "aboutFrom": {
+  "title": "Desert locust",
+  "rev": 1390133650,
+  "at": "2026-12-18"
+ }
 }

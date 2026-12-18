@@ -9,5 +9,10 @@
  "sid": "tdwpstmn",
  "sk": "taxon",
  "src": "legacy",
- "was": "mahonia-nervosa"
+ "was": "mahonia-nervosa",
+ "aboutFrom": {
+  "title": "Mahonia nervosa",
+  "rev": 1344554238,
+  "at": "2026-12-18"
+ }
 }

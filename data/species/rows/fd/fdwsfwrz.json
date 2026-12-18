@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ceanothus thyrsiflorus, known as blueblossom or blue blossom ceanothus, is an evergreen shrub in the buckthorn family Rhamnaceae that is native to Oregon and California in the western United States…",
- "was": "ceanothus-thyrsiflorus"
+ "was": "ceanothus-thyrsiflorus",
+ "aboutFrom": {
+  "title": "Ceanothus thyrsiflorus",
+  "rev": 1384895027,
+  "at": "2026-12-18"
+ }
 }

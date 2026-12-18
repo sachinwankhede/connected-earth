@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ostrya virginiana, the American hophornbeam, is a species of Ostrya native to eastern North America, from Nova Scotia west to southern Manitoba and eastern Wyoming, southeast to northern Florida and…",
- "was": "ostrya-virginiana"
+ "was": "ostrya-virginiana",
+ "aboutFrom": {
+  "title": "Ostrya virginiana",
+  "rev": 1369454032,
+  "at": "2026-12-18"
+ }
 }

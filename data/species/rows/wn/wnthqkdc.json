@@ -9,5 +9,10 @@
  "sid": "wnthqkdc",
  "sk": "taxon",
  "src": "legacy",
- "was": "ovis-canadensis"
+ "was": "ovis-canadensis",
+ "aboutFrom": {
+  "title": "Bighorn sheep",
+  "rev": 1391683982,
+  "at": "2026-12-18"
+ }
 }

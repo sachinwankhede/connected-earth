@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 2,
  "was": "bison-bison-athabascae",
- "wiki": "Wood bison"
+ "wiki": "Wood bison",
+ "aboutFrom": {
+  "title": "Wood bison",
+  "rev": 1389226642,
+  "at": "2026-12-18"
+ }
 }

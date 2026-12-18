@@ -10,5 +10,10 @@
  "sid": "s6k942gf",
  "sk": "taxon",
  "src": "legacy",
- "was": "agave-lechuguilla"
+ "was": "agave-lechuguilla",
+ "aboutFrom": {
+  "title": "Agave lechuguilla",
+  "rev": 1344979988,
+  "at": "2026-12-18"
+ }
 }

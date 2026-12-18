@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The rock squirrel is a species of rodent in the family Sciuridae.",
- "was": "otospermophilus-variegatus"
+ "was": "otospermophilus-variegatus",
+ "aboutFrom": {
+  "title": "Otospermophilus variegatus",
+  "rev": 1378756507,
+  "at": "2026-12-18"
+ }
 }

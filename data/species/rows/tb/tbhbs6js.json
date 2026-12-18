@@ -9,5 +9,10 @@
  "sid": "tbhbs6js",
  "sk": "taxon",
  "src": "legacy",
- "was": "astrapia-splendidissima"
+ "was": "astrapia-splendidissima",
+ "aboutFrom": {
+  "title": "Splendid astrapia",
+  "rev": 1385822329,
+  "at": "2026-12-18"
+ }
 }

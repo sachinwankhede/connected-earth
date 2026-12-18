@@ -9,5 +9,10 @@
  "sid": "jdgdrhgn",
  "sk": "taxon",
  "src": "legacy",
- "was": "gymnothorax-chilospilus"
+ "was": "gymnothorax-chilospilus",
+ "aboutFrom": {
+  "title": "Lipspot moray",
+  "rev": 1345196987,
+  "at": "2026-12-18"
+ }
 }

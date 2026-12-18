@@ -9,5 +9,10 @@
  "sid": "3wgpq4gf",
  "sk": "taxon",
  "src": "legacy",
- "was": "lycaon-pictus"
+ "was": "lycaon-pictus",
+ "aboutFrom": {
+  "title": "African wild dog",
+  "rev": 1389185482,
+  "at": "2026-12-18"
+ }
 }

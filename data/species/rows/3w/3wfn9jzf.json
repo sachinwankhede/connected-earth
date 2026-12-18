@@ -10,5 +10,10 @@
  "sid": "3wfn9jzf",
  "sk": "taxon",
  "src": "legacy",
- "was": "rhizophora-mangle"
+ "was": "rhizophora-mangle",
+ "aboutFrom": {
+  "title": "Rhizophora mangle",
+  "rev": 1390341427,
+  "at": "2026-12-18"
+ }
 }

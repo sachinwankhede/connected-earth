@@ -9,5 +9,10 @@
  "sid": "qhh7w4j8",
  "sk": "taxon",
  "src": "legacy",
- "was": "neotoma-albigula"
+ "was": "neotoma-albigula",
+ "aboutFrom": {
+  "title": "Neotoma albigula",
+  "rev": 1339085263,
+  "at": "2026-12-18"
+ }
 }

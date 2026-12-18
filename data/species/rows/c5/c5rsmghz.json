@@ -9,5 +9,10 @@
  "sid": "c5rsmghz",
  "sk": "taxon",
  "src": "legacy",
- "was": "dendrocygna-viduata"
+ "was": "dendrocygna-viduata",
+ "aboutFrom": {
+  "title": "White-faced whistling duck",
+  "rev": 1386485275,
+  "at": "2026-12-18"
+ }
 }

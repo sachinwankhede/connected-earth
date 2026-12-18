@@ -9,5 +9,10 @@
  "sid": "dhbd95hg",
  "sk": "taxon",
  "src": "legacy",
- "was": "papilio-polyxenes"
+ "was": "papilio-polyxenes",
+ "aboutFrom": {
+  "title": "Papilio polyxenes",
+  "rev": 1391895733,
+  "at": "2026-12-18"
+ }
 }

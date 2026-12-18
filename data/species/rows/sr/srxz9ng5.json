@@ -9,5 +9,10 @@
  "sid": "srxz9ng5",
  "sk": "taxon",
  "src": "legacy",
- "was": "robinia-pseudoacacia"
+ "was": "robinia-pseudoacacia",
+ "aboutFrom": {
+  "title": "Robinia pseudoacacia",
+  "rev": 1387313022,
+  "at": "2026-12-18"
+ }
 }

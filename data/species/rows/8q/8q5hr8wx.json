@@ -9,5 +9,10 @@
  "sid": "8q5hr8wx",
  "sk": "taxon",
  "src": "legacy",
- "was": "cylindropuntia-acanthocarpa"
+ "was": "cylindropuntia-acanthocarpa",
+ "aboutFrom": {
+  "title": "Cylindropuntia acanthocarpa",
+  "rev": 1314336379,
+  "at": "2026-12-18"
+ }
 }

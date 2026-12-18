@@ -9,5 +9,10 @@
  "sid": "ff45rk47",
  "sk": "taxon",
  "src": "legacy",
- "was": "geranium-sanguineum"
+ "was": "geranium-sanguineum",
+ "aboutFrom": {
+  "title": "Geranium sanguineum",
+  "rev": 1370224034,
+  "at": "2026-12-18"
+ }
 }

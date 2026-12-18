@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Bombus sitkensis, the Sitka bumblebee, is a species of bumblebee common in western North America from Alaska to California.",
- "was": "bombus-sitkensis"
+ "was": "bombus-sitkensis",
+ "aboutFrom": {
+  "title": "Bombus sitkensis",
+  "rev": 1318195527,
+  "at": "2026-12-18"
+ }
 }

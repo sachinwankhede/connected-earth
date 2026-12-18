@@ -9,5 +9,10 @@
  "sid": "qmw4v447",
  "sk": "taxon",
  "src": "legacy",
- "was": "parthenocissus-quinquefolia"
+ "was": "parthenocissus-quinquefolia",
+ "aboutFrom": {
+  "title": "Parthenocissus quinquefolia",
+  "rev": 1386664445,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "c4ccv9cg",
  "sk": "taxon",
  "src": "legacy",
- "was": "parahyaena-brunnea"
+ "was": "parahyaena-brunnea",
+ "aboutFrom": {
+  "title": "Brown hyena",
+  "rev": 1390942593,
+  "at": "2026-12-18"
+ }
 }

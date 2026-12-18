@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 4,
  "was": "panthera-pardus-fusca",
- "wiki": "Indian leopard"
+ "wiki": "Indian leopard",
+ "aboutFrom": {
+  "title": "Indian leopard",
+  "rev": 1388129356,
+  "at": "2026-12-18"
+ }
 }

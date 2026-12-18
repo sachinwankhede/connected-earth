@@ -9,5 +9,10 @@
  "sid": "b4qdq6g8",
  "sk": "taxon",
  "src": "legacy",
- "was": "panicum-turgidum"
+ "was": "panicum-turgidum",
+ "aboutFrom": {
+  "title": "Panicum turgidum",
+  "rev": 1368850290,
+  "at": "2026-12-18"
+ }
 }

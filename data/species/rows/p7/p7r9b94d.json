@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The Eurasian skylark, commonly referred to in Europe as the lark, is a passerine bird in the lark family, Alaudidae.",
- "was": "alauda-arvensis"
+ "was": "alauda-arvensis",
+ "aboutFrom": {
+  "title": "Alauda arvensis",
+  "rev": 1391491738,
+  "at": "2026-12-18"
+ }
 }

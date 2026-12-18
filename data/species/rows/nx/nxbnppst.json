@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex comosa is a species of sedge known as longhair sedge and bristly sedge.",
- "was": "carex-comosa"
+ "was": "carex-comosa",
+ "aboutFrom": {
+  "title": "Carex comosa",
+  "rev": 1310674071,
+  "at": "2026-12-18"
+ }
 }

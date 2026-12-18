@@ -9,5 +9,10 @@
  "sid": "ch9bskt4",
  "sk": "taxon",
  "src": "legacy",
- "was": "potentilla-indica"
+ "was": "potentilla-indica",
+ "aboutFrom": {
+  "title": "Potentilla indica",
+  "rev": 1374709601,
+  "at": "2026-12-18"
+ }
 }

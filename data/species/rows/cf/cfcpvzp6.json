@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Silene coronaria, the rose campion, is a species of flowering plant in the family Caryophyllaceae, native to Eurasia. Other common names include dusty miller, mullein-pink and bloody William.",
- "was": "silene-coronaria"
+ "was": "silene-coronaria",
+ "aboutFrom": {
+  "title": "Silene coronaria",
+  "rev": 1322854555,
+  "at": "2026-12-18"
+ }
 }

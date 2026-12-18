@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 4,
  "was": "panthera-pardus-kotiya",
- "wiki": "Sri Lankan leopard"
+ "wiki": "Sri Lankan leopard",
+ "aboutFrom": {
+  "title": "Sri Lankan leopard",
+  "rev": 1371020924,
+  "at": "2026-12-18"
+ }
 }

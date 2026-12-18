@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ophioglossum petiolatum is a species of fern in the family Ophioglossaceae. William Jackson Hooker named this species in 1823.",
- "was": "ophioglossum-petiolatum"
+ "was": "ophioglossum-petiolatum",
+ "aboutFrom": {
+  "title": "Ophioglossum petiolatum",
+  "rev": 1390341538,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Eremnophila aureonotata, also known as the gold-marked thread-waisted wasp, is a species in the family Sphecidae (\"thread-waisted wasps\") found in North and South America.",
- "was": "eremnophila-aureonotata"
+ "was": "eremnophila-aureonotata",
+ "aboutFrom": {
+  "title": "Eremnophila aureonotata",
+  "rev": 1322446251,
+  "at": "2026-12-18"
+ }
 }

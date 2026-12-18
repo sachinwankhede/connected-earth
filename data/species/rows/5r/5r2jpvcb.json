@@ -9,5 +9,10 @@
  "sid": "5r2jpvcb",
  "sk": "taxon",
  "src": "legacy",
- "was": "epicauta-puncticollis"
+ "was": "epicauta-puncticollis",
+ "aboutFrom": {
+  "title": "Epicauta puncticollis",
+  "rev": 1364688331,
+  "at": "2026-12-18"
+ }
 }

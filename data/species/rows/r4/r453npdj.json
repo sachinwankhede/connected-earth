@@ -9,5 +9,10 @@
  "sid": "r453npdj",
  "sk": "taxon",
  "src": "legacy",
- "was": "chrysobalanus-icaco"
+ "was": "chrysobalanus-icaco",
+ "aboutFrom": {
+  "title": "Chrysobalanus icaco",
+  "rev": 1390341386,
+  "at": "2026-12-18"
+ }
 }

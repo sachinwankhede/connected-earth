@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ludwigia octovalvis is a species of flowering plant in the Onagraceae family known by the common name Mexican primrose-willow.",
- "was": "ludwigia-octovalvis"
+ "was": "ludwigia-octovalvis",
+ "aboutFrom": {
+  "title": "Ludwigia octovalvis",
+  "rev": 1355347546,
+  "at": "2026-12-18"
+ }
 }

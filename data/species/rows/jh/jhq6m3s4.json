@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The aplomado falcon is a medium-sized falcon of the Americas. The species' largest continuous range is in South America, but not in the deep interior Amazon Basin.",
- "was": "falco-femoralis"
+ "was": "falco-femoralis",
+ "aboutFrom": {
+  "title": "Falco femoralis",
+  "rev": 1372289633,
+  "at": "2026-12-18"
+ }
 }

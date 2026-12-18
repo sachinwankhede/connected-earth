@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex bushii, Bush's sedge, is a species of sedge in the genus Carex. It native to the eastern United States where it is found in areas of natural grassland.",
- "was": "carex-bushii"
+ "was": "carex-bushii",
+ "aboutFrom": {
+  "title": "Carex bushii",
+  "rev": 1325354987,
+  "at": "2026-12-18"
+ }
 }

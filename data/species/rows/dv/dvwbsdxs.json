@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Chenopodium fremontii is a species of flowering plant in the family Amaranthaceae known by the common name Frémont's goosefoot.",
- "was": "chenopodium-fremontii"
+ "was": "chenopodium-fremontii",
+ "aboutFrom": {
+  "title": "Chenopodium fremontii",
+  "rev": 1389372171,
+  "at": "2026-12-18"
+ }
 }

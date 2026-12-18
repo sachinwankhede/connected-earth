@@ -9,5 +9,10 @@
  "sid": "jt489xsw",
  "sk": "taxon",
  "src": "legacy",
- "was": "proechimys-semispinosus"
+ "was": "proechimys-semispinosus",
+ "aboutFrom": {
+  "title": "Tome's spiny rat",
+  "rev": 1324613800,
+  "at": "2026-12-18"
+ }
 }

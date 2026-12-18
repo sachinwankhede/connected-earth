@@ -9,5 +9,10 @@
  "sid": "js964fb9",
  "sk": "taxon",
  "src": "legacy",
- "was": "branta-canadensis"
+ "was": "branta-canadensis",
+ "aboutFrom": {
+  "title": "Branta canadensis",
+  "rev": 1390238277,
+  "at": "2026-12-18"
+ }
 }

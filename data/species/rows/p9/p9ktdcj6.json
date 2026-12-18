@@ -9,5 +9,10 @@
  "sid": "p9ktdcj6",
  "sk": "taxon",
  "src": "legacy",
- "was": "ranunculus-sceleratus"
+ "was": "ranunculus-sceleratus",
+ "aboutFrom": {
+  "title": "Ranunculus sceleratus",
+  "rev": 1365305982,
+  "at": "2026-12-18"
+ }
 }

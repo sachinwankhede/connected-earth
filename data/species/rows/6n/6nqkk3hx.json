@@ -10,5 +10,10 @@
  "sid": "6nqkk3hx",
  "sk": "taxon",
  "src": "legacy",
- "was": "dipterocarpus-zeylanicus"
+ "was": "dipterocarpus-zeylanicus",
+ "aboutFrom": {
+  "title": "Dipterocarpus zeylanicus",
+  "rev": 1377811210,
+  "at": "2026-12-18"
+ }
 }

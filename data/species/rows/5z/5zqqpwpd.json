@@ -9,5 +9,10 @@
  "sid": "5zqqpwpd",
  "sk": "taxon",
  "src": "legacy",
- "was": "castilleja-linariifolia"
+ "was": "castilleja-linariifolia",
+ "aboutFrom": {
+  "title": "Castilleja linariifolia",
+  "rev": 1386251551,
+  "at": "2026-12-18"
+ }
 }

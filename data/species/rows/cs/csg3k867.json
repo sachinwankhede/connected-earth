@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lampropeltis nigra, commonly known as the black kingsnake, is a species of nonvenomous colubrid snake indigenous to the United States. It is a species of kingsnake.",
- "was": "lampropeltis-nigra"
+ "was": "lampropeltis-nigra",
+ "aboutFrom": {
+  "title": "Lampropeltis nigra",
+  "rev": 1340752863,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Morus rubra, commonly known as the red mulberry, is a species of mulberry native to eastern and central North America.",
- "was": "morus-rubra"
+ "was": "morus-rubra",
+ "aboutFrom": {
+  "title": "Morus rubra",
+  "rev": 1390060218,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "987tsq65",
  "sk": "taxon",
  "src": "legacy",
- "was": "rhacophorus-malabaricus"
+ "was": "rhacophorus-malabaricus",
+ "aboutFrom": {
+  "title": "Malabar gliding frog",
+  "rev": 1383504348,
+  "at": "2026-12-18"
+ }
 }

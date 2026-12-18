@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Pieris marginalis (margined white) is a butterfly species seen across the coast of Western North America. It is a canopy generalist who feeds on the plant family of Brassiceae.",
- "was": "pieris-marginalis"
+ "was": "pieris-marginalis",
+ "aboutFrom": {
+  "title": "Pieris marginalis",
+  "rev": 1342285176,
+  "at": "2026-12-18"
+ }
 }

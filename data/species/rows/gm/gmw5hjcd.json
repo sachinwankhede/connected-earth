@@ -9,5 +9,10 @@
  "sid": "gmw5hjcd",
  "sk": "taxon",
  "src": "legacy",
- "was": "nymphaea-odorata"
+ "was": "nymphaea-odorata",
+ "aboutFrom": {
+  "title": "Nymphaea odorata",
+  "rev": 1371536518,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "mqx98b7c",
  "sk": "taxon",
  "src": "legacy",
- "was": "epomophorus-gambianus"
+ "was": "epomophorus-gambianus",
+ "aboutFrom": {
+  "title": "Gambian epauletted fruit bat",
+  "rev": 1381882018,
+  "at": "2026-12-18"
+ }
 }

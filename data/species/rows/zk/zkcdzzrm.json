@@ -9,5 +9,10 @@
  "sid": "zkcdzzrm",
  "sk": "taxon",
  "src": "legacy",
- "was": "corythaeola-cristata"
+ "was": "corythaeola-cristata",
+ "aboutFrom": {
+  "title": "Great blue turaco",
+  "rev": 1364124539,
+  "at": "2026-12-18"
+ }
 }

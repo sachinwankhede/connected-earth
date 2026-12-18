@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Eriogonum cinereum is a species of wild buckwheat known by the common names coastal buckwheat and ashyleaf buckwheat.",
- "was": "eriogonum-cinereum"
+ "was": "eriogonum-cinereum",
+ "aboutFrom": {
+  "title": "Eriogonum cinereum",
+  "rev": 1376678452,
+  "at": "2026-12-18"
+ }
 }

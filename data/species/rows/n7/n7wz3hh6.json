@@ -9,5 +9,10 @@
  "sid": "n7wz3hh6",
  "sk": "taxon",
  "src": "legacy",
- "was": "quercus-rubra"
+ "was": "quercus-rubra",
+ "aboutFrom": {
+  "title": "Quercus rubra",
+  "rev": 1383368195,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "zjrd5mr3",
  "sk": "taxon",
  "src": "legacy",
- "was": "merops-ornatus"
+ "was": "merops-ornatus",
+ "aboutFrom": {
+  "title": "Rainbow bee-eater",
+  "rev": 1378766450,
+  "at": "2026-12-18"
+ }
 }

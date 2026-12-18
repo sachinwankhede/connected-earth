@@ -9,5 +9,10 @@
  "sid": "szrqm7dx",
  "sk": "taxon",
  "src": "legacy",
- "was": "populus-tremula"
+ "was": "populus-tremula",
+ "aboutFrom": {
+  "title": "Populus tremula",
+  "rev": 1385359883,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sid": "2d6ktwxw",
  "sk": "taxon",
  "src": "legacy",
- "was": "salvelinus-namaycush"
+ "was": "salvelinus-namaycush",
+ "aboutFrom": {
+  "title": "Lake trout",
+  "rev": 1389714965,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Silphium perfoliatum, the cup plant or cup-plant, is a species of flowering plant in the family Asteraceae, native to eastern and central North America.",
- "was": "silphium-perfoliatum"
+ "was": "silphium-perfoliatum",
+ "aboutFrom": {
+  "title": "Silphium perfoliatum",
+  "rev": 1377841262,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The European mantis is a large hemimetabolic insect in the family Mantidae, which is the largest family of the order Mantodea (mantises).",
- "was": "mantis-religiosa"
+ "was": "mantis-religiosa",
+ "aboutFrom": {
+  "title": "Mantis religiosa",
+  "rev": 1387508295,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "4zsvc586",
  "sk": "taxon",
  "src": "legacy",
- "was": "capra-pyrenaica"
+ "was": "capra-pyrenaica",
+ "aboutFrom": {
+  "title": "Iberian ibex",
+  "rev": 1374811469,
+  "at": "2026-12-18"
+ }
 }

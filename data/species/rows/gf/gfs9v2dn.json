@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Pediocactus knowltonii is a rare species of cactus known by the common names Knowlton's miniature cactus, Knowlton's pincushion cactus, and Knowlton's minute cactus.",
- "was": "pediocactus-knowltonii"
+ "was": "pediocactus-knowltonii",
+ "aboutFrom": {
+  "title": "Pediocactus knowltonii",
+  "rev": 1314954096,
+  "at": "2026-12-18"
+ }
 }

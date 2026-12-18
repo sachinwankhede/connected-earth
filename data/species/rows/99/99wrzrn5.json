@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lycium andersonii is a species of flowering plant in the nightshade family, Solanaceae.",
- "was": "lycium-andersonii"
+ "was": "lycium-andersonii",
+ "aboutFrom": {
+  "title": "Lycium andersonii",
+  "rev": 1090234493,
+  "at": "2026-12-18"
+ }
 }

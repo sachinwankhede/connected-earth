@@ -9,5 +9,10 @@
  "sid": "c76wjxh8",
  "sk": "taxon",
  "src": "legacy",
- "was": "baccharis-pilularis"
+ "was": "baccharis-pilularis",
+ "aboutFrom": {
+  "title": "Baccharis pilularis",
+  "rev": 1391484545,
+  "at": "2026-12-18"
+ }
 }

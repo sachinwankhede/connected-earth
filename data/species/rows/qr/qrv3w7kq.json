@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Helianthus pumilus is a North American species of sunflower known by the common name little sunflower or bush sunflower.",
- "was": "helianthus-pumilus"
+ "was": "helianthus-pumilus",
+ "aboutFrom": {
+  "title": "Helianthus pumilus",
+  "rev": 1366374184,
+  "at": "2026-12-18"
+ }
 }

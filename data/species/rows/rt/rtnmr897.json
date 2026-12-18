@@ -10,5 +10,10 @@
  "src": "legacy",
  "about": "Juncus canadensis, called the Canadian rush, is a species of flowering plant in the genus Juncus, native to central and eastern Canada and the central and eastern United States, and introduced to…",
  "stage": "pilot",
- "was": "juncus-canadensis"
+ "was": "juncus-canadensis",
+ "aboutFrom": {
+  "title": "Juncus canadensis",
+  "rev": 1365317444,
+  "at": "2026-12-18"
+ }
 }

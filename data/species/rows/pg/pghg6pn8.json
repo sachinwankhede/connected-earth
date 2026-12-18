@@ -9,5 +9,10 @@
  "sid": "pghg6pn8",
  "sk": "taxon",
  "src": "legacy",
- "was": "lupinus-polyphyllus"
+ "was": "lupinus-polyphyllus",
+ "aboutFrom": {
+  "title": "Lupinus polyphyllus",
+  "rev": 1346416199,
+  "at": "2026-12-18"
+ }
 }

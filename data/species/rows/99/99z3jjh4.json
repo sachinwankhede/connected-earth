@@ -9,5 +9,10 @@
  "sid": "99z3jjh4",
  "sk": "taxon",
  "src": "legacy",
- "was": "ornithogalum-umbellatum"
+ "was": "ornithogalum-umbellatum",
+ "aboutFrom": {
+  "title": "Ornithogalum umbellatum",
+  "rev": 1388491526,
+  "at": "2026-12-18"
+ }
 }

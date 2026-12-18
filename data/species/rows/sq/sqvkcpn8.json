@@ -9,5 +9,10 @@
  "sid": "sqvkcpn8",
  "sk": "taxon",
  "src": "legacy",
- "was": "baeolophus-bicolor"
+ "was": "baeolophus-bicolor",
+ "aboutFrom": {
+  "title": "Baeolophus bicolor",
+  "rev": 1386484905,
+  "at": "2026-12-18"
+ }
 }

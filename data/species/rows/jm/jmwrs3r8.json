@@ -9,5 +9,10 @@
  "sid": "jmwrs3r8",
  "sk": "taxon",
  "src": "legacy",
- "was": "arizona-elegans"
+ "was": "arizona-elegans",
+ "aboutFrom": {
+  "title": "Glossy snake",
+  "rev": 1314162627,
+  "at": "2026-12-18"
+ }
 }

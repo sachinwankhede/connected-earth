@@ -9,5 +9,10 @@
  "sid": "crnzfgjs",
  "sk": "taxon",
  "src": "legacy",
- "was": "lepus-americanus"
+ "was": "lepus-americanus",
+ "aboutFrom": {
+  "title": "Snowshoe hare",
+  "rev": 1379114034,
+  "at": "2026-12-18"
+ }
 }

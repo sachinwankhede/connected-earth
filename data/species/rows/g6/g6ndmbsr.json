@@ -9,5 +9,10 @@
  "sid": "g6ndmbsr",
  "sk": "taxon",
  "src": "legacy",
- "was": "pimenta-racemosa"
+ "was": "pimenta-racemosa",
+ "aboutFrom": {
+  "title": "Pimenta racemosa",
+  "rev": 1377617337,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "5cmgwbjb",
  "sk": "taxon",
  "src": "legacy",
- "was": "ursus-arctos-horribilis"
+ "was": "ursus-arctos-horribilis",
+ "aboutFrom": {
+  "title": "Grizzly bear",
+  "rev": 1389422734,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "3w8qnf68",
  "sk": "taxon",
  "src": "legacy",
- "was": "persicaria-amphibia"
+ "was": "persicaria-amphibia",
+ "aboutFrom": {
+  "title": "Persicaria amphibia",
+  "rev": 1383644929,
+  "at": "2026-12-18"
+ }
 }

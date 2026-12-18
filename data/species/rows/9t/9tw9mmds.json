@@ -9,5 +9,10 @@
  "sid": "9tw9mmds",
  "sk": "taxon",
  "src": "legacy",
- "was": "calochortus-tolmiei"
+ "was": "calochortus-tolmiei",
+ "aboutFrom": {
+  "title": "Calochortus tolmiei",
+  "rev": 1297836689,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Tetraopes femoratus is a species of beetle in the family Cerambycidae. It was described by John Lawrence LeConte in 1847.",
- "was": "tetraopes-femoratus"
+ "was": "tetraopes-femoratus",
+ "aboutFrom": {
+  "title": "Tetraopes femoratus",
+  "rev": 1375929241,
+  "at": "2026-12-18"
+ }
 }

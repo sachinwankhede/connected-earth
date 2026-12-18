@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "carex-aureolensis"
+ "was": "carex-aureolensis",
+ "aboutFrom": {
+  "title": "Carex aureolensis",
+  "rev": 1192492521,
+  "at": "2026-12-18"
+ }
 }

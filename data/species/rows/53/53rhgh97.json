@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "nuphar"
+ "was": "nuphar",
+ "aboutFrom": {
+  "title": "Nuphar",
+  "rev": 1321028299,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "7phvv5ft",
  "sk": "taxon",
  "src": "legacy",
- "was": "trachypithecus-poliocephalus"
+ "was": "trachypithecus-poliocephalus",
+ "aboutFrom": {
+  "title": "Cat Ba langur",
+  "rev": 1371447976,
+  "at": "2026-12-18"
+ }
 }

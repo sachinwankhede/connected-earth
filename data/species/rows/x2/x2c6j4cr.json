@@ -9,5 +9,10 @@
  "sid": "x2c6j4cr",
  "sk": "taxon",
  "src": "legacy",
- "was": "pinus-banksiana"
+ "was": "pinus-banksiana",
+ "aboutFrom": {
+  "title": "Jack pine",
+  "rev": 1375589557,
+  "at": "2026-12-18"
+ }
 }

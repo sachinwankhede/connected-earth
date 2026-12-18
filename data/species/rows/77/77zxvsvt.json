@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "calanus-glacialis",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Calanus glacialis",
+  "rev": 1375081549,
+  "at": "2026-12-18"
+ }
 }

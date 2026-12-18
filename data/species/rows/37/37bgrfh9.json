@@ -9,5 +9,10 @@
  "sid": "37bgrfh9",
  "sk": "taxon",
  "src": "legacy",
- "was": "thelypodium-brachycarpum"
+ "was": "thelypodium-brachycarpum",
+ "aboutFrom": {
+  "title": "Thelypodium brachycarpum",
+  "rev": 1389793788,
+  "at": "2026-12-18"
+ }
 }

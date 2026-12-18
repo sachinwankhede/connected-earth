@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The red-breasted merganser is a duck species that is native to much of the temperate to subarctic Northern Hemisphere.",
- "was": "mergus-serrator"
+ "was": "mergus-serrator",
+ "aboutFrom": {
+  "title": "Mergus serrator",
+  "rev": 1391476361,
+  "at": "2026-12-18"
+ }
 }

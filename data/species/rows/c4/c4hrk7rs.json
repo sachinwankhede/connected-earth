@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The pyrrhuloxia or desert cardinal is a medium-sized North American songbird found in the American southwest and northern Mexico.",
- "was": "cardinalis-sinuatus"
+ "was": "cardinalis-sinuatus",
+ "aboutFrom": {
+  "title": "Cardinalis sinuatus",
+  "rev": 1389846079,
+  "at": "2026-12-18"
+ }
 }

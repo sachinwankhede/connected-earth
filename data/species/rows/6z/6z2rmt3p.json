@@ -9,5 +9,10 @@
  "sid": "6z2rmt3p",
  "sk": "taxon",
  "src": "legacy",
- "was": "cuniculus-paca"
+ "was": "cuniculus-paca",
+ "aboutFrom": {
+  "title": "Lowland paca",
+  "rev": 1387276394,
+  "at": "2026-12-18"
+ }
 }

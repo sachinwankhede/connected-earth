@@ -9,5 +9,10 @@
  "sid": "h2nbzsjk",
  "sk": "taxon",
  "src": "legacy",
- "was": "lanius-ludovicianus"
+ "was": "lanius-ludovicianus",
+ "aboutFrom": {
+  "title": "Loggerhead shrike",
+  "rev": 1387263180,
+  "at": "2026-12-18"
+ }
 }

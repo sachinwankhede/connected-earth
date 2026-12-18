@@ -9,5 +9,10 @@
  "sid": "pkk89m8w",
  "sk": "taxon",
  "src": "legacy",
- "was": "eucalyptus-tetrodonta"
+ "was": "eucalyptus-tetrodonta",
+ "aboutFrom": {
+  "title": "Eucalyptus tetrodonta",
+  "rev": 1351469843,
+  "at": "2026-12-18"
+ }
 }

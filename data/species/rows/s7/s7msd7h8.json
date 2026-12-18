@@ -9,5 +9,10 @@
  "sid": "s7msd7h8",
  "sk": "taxon",
  "src": "legacy",
- "was": "solidago-sempervirens"
+ "was": "solidago-sempervirens",
+ "aboutFrom": {
+  "title": "Solidago sempervirens",
+  "rev": 1389459418,
+  "at": "2026-12-18"
+ }
 }

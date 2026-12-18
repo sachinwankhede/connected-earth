@@ -9,5 +9,10 @@
  "sid": "hftnzj32",
  "sk": "taxon",
  "src": "legacy",
- "was": "marmota-bobak"
+ "was": "marmota-bobak",
+ "aboutFrom": {
+  "title": "Bobak marmot",
+  "rev": 1340092759,
+  "at": "2026-12-18"
+ }
 }

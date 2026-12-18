@@ -9,5 +9,10 @@
  "sid": "3rvpf93k",
  "sk": "taxon",
  "src": "legacy",
- "was": "cypripedium-reginae"
+ "was": "cypripedium-reginae",
+ "aboutFrom": {
+  "title": "Cypripedium reginae",
+  "rev": 1317712815,
+  "at": "2026-12-18"
+ }
 }

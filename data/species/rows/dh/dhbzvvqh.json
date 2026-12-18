@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Solanum nitidibaccatum, known as green nightshade, is a species of flowering plant in the nightshade family, Solanaceae.",
- "was": "solanum-nitidibaccatum"
+ "was": "solanum-nitidibaccatum",
+ "aboutFrom": {
+  "title": "Solanum nitidibaccatum",
+  "rev": 1376169375,
+  "at": "2026-12-18"
+ }
 }

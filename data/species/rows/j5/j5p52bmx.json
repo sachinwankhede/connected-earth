@@ -9,5 +9,10 @@
  "sid": "j5p52bmx",
  "sk": "taxon",
  "src": "legacy",
- "was": "poanes-viator"
+ "was": "poanes-viator",
+ "aboutFrom": {
+  "title": "Poanes viator",
+  "rev": 1325903933,
+  "at": "2026-12-18"
+ }
 }

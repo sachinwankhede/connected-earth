@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Macrurocampa marthesia, commonly known as the mottled prominent, is a species of prominent moth in the family Notodontidae. It was described by Pieter Cramer in 1780 and is found in North America.",
- "was": "macrurocampa-marthesia"
+ "was": "macrurocampa-marthesia",
+ "aboutFrom": {
+  "title": "Macrurocampa marthesia",
+  "rev": 1388471960,
+  "at": "2026-12-18"
+ }
 }

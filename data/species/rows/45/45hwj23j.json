@@ -9,5 +9,10 @@
  "sid": "45hwj23j",
  "sk": "taxon",
  "src": "legacy",
- "was": "dodecatheon-meadia"
+ "was": "dodecatheon-meadia",
+ "aboutFrom": {
+  "title": "Dodecatheon meadia",
+  "rev": 1389424641,
+  "at": "2026-12-18"
+ }
 }

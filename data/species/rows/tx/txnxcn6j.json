@@ -9,5 +9,10 @@
  "sid": "txnxcn6j",
  "sk": "taxon",
  "src": "legacy",
- "was": "paralaudakia-himalayana"
+ "was": "paralaudakia-himalayana",
+ "aboutFrom": {
+  "title": "Paralaudakia himalayana",
+  "rev": 1370106307,
+  "at": "2026-12-18"
+ }
 }

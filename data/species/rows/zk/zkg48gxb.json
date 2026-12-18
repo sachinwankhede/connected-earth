@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Philaenus spumarius, the meadow froghopper or meadow spittlebug, is a species of insect belonging to the spittlebug family Aphrophoridae.",
- "was": "philaenus-spumarius"
+ "was": "philaenus-spumarius",
+ "aboutFrom": {
+  "title": "Philaenus spumarius",
+  "rev": 1387512542,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "giraffa-thornicrofti"
+ "was": "giraffa-thornicrofti",
+ "aboutFrom": {
+  "title": "Thornicroft's giraffe",
+  "rev": 1384718524,
+  "at": "2026-12-18"
+ }
 }

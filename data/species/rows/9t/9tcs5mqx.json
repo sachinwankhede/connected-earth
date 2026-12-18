@@ -9,5 +9,10 @@
  "sid": "9tcs5mqx",
  "sk": "taxon",
  "src": "legacy",
- "was": "rhododendron-pseudochrysanthum"
+ "was": "rhododendron-pseudochrysanthum",
+ "aboutFrom": {
+  "title": "Rhododendron pseudochrysanthum",
+  "rev": 1250896070,
+  "at": "2026-12-18"
+ }
 }

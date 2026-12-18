@@ -9,5 +9,10 @@
  "sid": "kg2xz9tx",
  "sk": "taxon",
  "src": "legacy",
- "was": "iguana-iguana"
+ "was": "iguana-iguana",
+ "aboutFrom": {
+  "title": "Green iguana",
+  "rev": 1388600991,
+  "at": "2026-12-18"
+ }
 }

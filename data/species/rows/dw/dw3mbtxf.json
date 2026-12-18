@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Chortophaga viridifasciata, the green-striped grasshopper, is a species of band-winged grasshopper in the family Acrididae.",
- "was": "chortophaga-viridifasciata"
+ "was": "chortophaga-viridifasciata",
+ "aboutFrom": {
+  "title": "Chortophaga viridifasciata",
+  "rev": 1388742058,
+  "at": "2026-12-18"
+ }
 }

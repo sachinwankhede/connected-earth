@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 2,
  "was": "cygnus-columbianus",
- "wiki": "Cygnus columbianus"
+ "wiki": "Cygnus columbianus",
+ "aboutFrom": {
+  "title": "Cygnus columbianus",
+  "rev": 1381551862,
+  "at": "2026-12-18"
+ }
 }

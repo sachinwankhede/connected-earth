@@ -9,5 +9,10 @@
  "sid": "9tth8k8j",
  "sk": "taxon",
  "src": "legacy",
- "was": "myotis-sodalis"
+ "was": "myotis-sodalis",
+ "aboutFrom": {
+  "title": "Indiana bat",
+  "rev": 1388396671,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "ffzf4hxt",
  "sk": "taxon",
  "src": "legacy",
- "was": "penstemon-virgatus"
+ "was": "penstemon-virgatus",
+ "aboutFrom": {
+  "title": "Penstemon virgatus",
+  "rev": 1333257637,
+  "at": "2026-12-18"
+ }
 }

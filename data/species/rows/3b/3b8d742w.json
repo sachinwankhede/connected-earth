@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The Baltimore oriole is a small icterid blackbird common in eastern North America as a migratory breeding bird.",
- "was": "icterus-galbula"
+ "was": "icterus-galbula",
+ "aboutFrom": {
+  "title": "Icterus galbula",
+  "rev": 1387869307,
+  "at": "2026-12-18"
+ }
 }

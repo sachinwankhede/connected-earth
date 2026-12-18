@@ -9,5 +9,10 @@
  "sid": "tbj642gv",
  "sk": "taxon",
  "src": "legacy",
- "was": "tringa-semipalmata"
+ "was": "tringa-semipalmata",
+ "aboutFrom": {
+  "title": "Tringa semipalmata",
+  "rev": 1389246966,
+  "at": "2026-12-18"
+ }
 }

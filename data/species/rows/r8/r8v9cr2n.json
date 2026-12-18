@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "acanthuridae",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Surgeonfish",
+  "rev": 1378974818,
+  "at": "2026-12-18"
+ }
 }

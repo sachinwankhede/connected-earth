@@ -9,5 +9,10 @@
  "sid": "dgbdx44f",
  "sk": "taxon",
  "src": "legacy",
- "was": "dipodomys-deserti"
+ "was": "dipodomys-deserti",
+ "aboutFrom": {
+  "title": "Desert kangaroo rat",
+  "rev": 1366308994,
+  "at": "2026-12-18"
+ }
 }

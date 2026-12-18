@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Hemiargus ceraunus, the Ceraunus blue, is a species of butterfly in the family Lycaenidae. The species was first described by Johan Christian Fabricius in 1793.",
- "was": "hemiargus-ceraunus"
+ "was": "hemiargus-ceraunus",
+ "aboutFrom": {
+  "title": "Hemiargus ceraunus",
+  "rev": 1353971288,
+  "at": "2026-12-18"
+ }
 }

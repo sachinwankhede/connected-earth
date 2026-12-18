@@ -9,5 +9,10 @@
  "sid": "brpfk289",
  "sk": "taxon",
  "src": "legacy",
- "was": "castilleja-flava"
+ "was": "castilleja-flava",
+ "aboutFrom": {
+  "title": "Castilleja flava",
+  "rev": 1339689950,
+  "at": "2026-12-18"
+ }
 }

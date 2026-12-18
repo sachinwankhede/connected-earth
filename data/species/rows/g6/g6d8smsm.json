@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Megalopyge opercularis is a moth of the family Megalopygidae. It has numerous common names, including southern flannel moth for its adult form, and puss caterpillar, asp, Italian asp, fire…",
- "was": "megalopyge-opercularis"
+ "was": "megalopyge-opercularis",
+ "aboutFrom": {
+  "title": "Megalopyge opercularis",
+  "rev": 1388470889,
+  "at": "2026-12-18"
+ }
 }

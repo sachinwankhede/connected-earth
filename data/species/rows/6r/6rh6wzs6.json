@@ -9,5 +9,10 @@
  "sid": "6rh6wzs6",
  "sk": "taxon",
  "src": "legacy",
- "was": "atheris-nitschei"
+ "was": "atheris-nitschei",
+ "aboutFrom": {
+  "title": "Great Lakes bush viper",
+  "rev": 1354645913,
+  "at": "2026-12-18"
+ }
 }

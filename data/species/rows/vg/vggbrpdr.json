@@ -9,5 +9,10 @@
  "sid": "vggbrpdr",
  "sk": "taxon",
  "src": "legacy",
- "was": "yucca-baccata"
+ "was": "yucca-baccata",
+ "aboutFrom": {
+  "title": "Yucca baccata",
+  "rev": 1362731543,
+  "at": "2026-12-18"
+ }
 }

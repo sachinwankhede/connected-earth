@@ -9,5 +9,10 @@
  "sid": "fcb5w2n3",
  "sk": "taxon",
  "src": "legacy",
- "was": "lasioglossum-versatum"
+ "was": "lasioglossum-versatum",
+ "aboutFrom": {
+  "title": "Lasioglossum versatum",
+  "rev": 987522344,
+  "at": "2026-12-18"
+ }
 }

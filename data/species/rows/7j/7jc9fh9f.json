@@ -9,5 +9,10 @@
  "sid": "7jc9fh9f",
  "sk": "taxon",
  "src": "legacy",
- "was": "ammospermophilus-leucurus"
+ "was": "ammospermophilus-leucurus",
+ "aboutFrom": {
+  "title": "White-tailed antelope squirrel",
+  "rev": 1389112507,
+  "at": "2026-12-18"
+ }
 }

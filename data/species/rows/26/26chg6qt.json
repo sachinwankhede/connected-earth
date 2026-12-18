@@ -9,5 +9,10 @@
  "sid": "26chg6qt",
  "sk": "taxon",
  "src": "legacy",
- "was": "didelphis-aurita"
+ "was": "didelphis-aurita",
+ "aboutFrom": {
+  "title": "Didelphis aurita",
+  "rev": 1330302956,
+  "at": "2026-12-18"
+ }
 }

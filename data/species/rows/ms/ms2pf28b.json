@@ -9,5 +9,10 @@
  "sid": "ms2pf28b",
  "sk": "taxon",
  "src": "legacy",
- "was": "rubus-occidentalis"
+ "was": "rubus-occidentalis",
+ "aboutFrom": {
+  "title": "Rubus occidentalis",
+  "rev": 1367230471,
+  "at": "2026-12-18"
+ }
 }

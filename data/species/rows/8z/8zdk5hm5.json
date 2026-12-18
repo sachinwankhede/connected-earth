@@ -9,5 +9,10 @@
  "sid": "8zdk5hm5",
  "sk": "taxon",
  "src": "legacy",
- "was": "corallus-ruschenbergerii"
+ "was": "corallus-ruschenbergerii",
+ "aboutFrom": {
+  "title": "Corallus ruschenbergerii",
+  "rev": 1324419048,
+  "at": "2026-12-18"
+ }
 }

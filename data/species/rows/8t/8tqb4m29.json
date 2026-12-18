@@ -9,5 +9,10 @@
  "sid": "8tqb4m29",
  "sk": "taxon",
  "src": "legacy",
- "was": "pogonocichla-stellata"
+ "was": "pogonocichla-stellata",
+ "aboutFrom": {
+  "title": "White-starred robin",
+  "rev": 1380569055,
+  "at": "2026-12-18"
+ }
 }

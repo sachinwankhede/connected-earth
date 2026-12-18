@@ -9,5 +9,10 @@
  "sid": "4wgzdhh5",
  "sk": "taxon",
  "src": "legacy",
- "was": "chlorogalum-pomeridianum"
+ "was": "chlorogalum-pomeridianum",
+ "aboutFrom": {
+  "title": "Chlorogalum pomeridianum",
+  "rev": 1323886718,
+  "at": "2026-12-18"
+ }
 }

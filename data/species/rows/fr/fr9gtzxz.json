@@ -9,5 +9,10 @@
  "sid": "fr9gtzxz",
  "sk": "taxon",
  "src": "legacy",
- "was": "penstemon-strictus"
+ "was": "penstemon-strictus",
+ "aboutFrom": {
+  "title": "Penstemon strictus",
+  "rev": 1353204321,
+  "at": "2026-12-18"
+ }
 }

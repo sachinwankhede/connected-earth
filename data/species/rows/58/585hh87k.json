@@ -9,5 +9,10 @@
  "sid": "585hh87k",
  "sk": "taxon",
  "src": "legacy",
- "was": "astragalus-filipes"
+ "was": "astragalus-filipes",
+ "aboutFrom": {
+  "title": "Astragalus filipes",
+  "rev": 1367088801,
+  "at": "2026-12-18"
+ }
 }

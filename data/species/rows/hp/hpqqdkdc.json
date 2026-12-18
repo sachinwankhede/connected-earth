@@ -9,5 +9,10 @@
  "sid": "hpqqdkdc",
  "sk": "taxon",
  "src": "legacy",
- "was": "procambarus-clarkii"
+ "was": "procambarus-clarkii",
+ "aboutFrom": {
+  "title": "Procambarus clarkii",
+  "rev": 1388810609,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Baccharis glutinosa is a species of flowering plant in the family Asteraceae known by the common names saltmarsh baccharis, marsh baccharis and Douglas' falsewillow.",
- "was": "baccharis-glutinosa"
+ "was": "baccharis-glutinosa",
+ "aboutFrom": {
+  "title": "Baccharis glutinosa",
+  "rev": 1369639611,
+  "at": "2026-12-18"
+ }
 }

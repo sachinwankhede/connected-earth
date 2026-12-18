@@ -9,5 +9,10 @@
  "sid": "bvzjshvm",
  "sk": "taxon",
  "src": "legacy",
- "was": "zosterops-lateralis"
+ "was": "zosterops-lateralis",
+ "aboutFrom": {
+  "title": "Silvereye",
+  "rev": 1390003361,
+  "at": "2026-12-18"
+ }
 }

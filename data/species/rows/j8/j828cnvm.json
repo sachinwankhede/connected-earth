@@ -9,5 +9,10 @@
  "sid": "j828cnvm",
  "sk": "taxon",
  "src": "legacy",
- "was": "burkea-africana"
+ "was": "burkea-africana",
+ "aboutFrom": {
+  "title": "Burkea africana",
+  "rev": 1345628888,
+  "at": "2026-12-18"
+ }
 }

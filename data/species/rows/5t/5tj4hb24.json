@@ -9,5 +9,10 @@
  "sid": "5tj4hb24",
  "sk": "taxon",
  "src": "legacy",
- "was": "yucca-glauca"
+ "was": "yucca-glauca",
+ "aboutFrom": {
+  "title": "Yucca glauca",
+  "rev": 1388717580,
+  "at": "2026-12-18"
+ }
 }

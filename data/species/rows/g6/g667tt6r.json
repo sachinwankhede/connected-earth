@@ -9,5 +9,10 @@
  "sid": "g667tt6r",
  "sk": "taxon",
  "src": "legacy",
- "was": "lysichiton-americanus"
+ "was": "lysichiton-americanus",
+ "aboutFrom": {
+  "title": "Lysichiton americanus",
+  "rev": 1390036843,
+  "at": "2026-12-18"
+ }
 }

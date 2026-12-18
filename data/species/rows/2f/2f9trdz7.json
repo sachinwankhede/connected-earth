@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Euphorbia glyptosperma, commonly known as the rib-seeded sandmat, is a perennial plant species native to central and western North America. It has been introduced into Romania and Russia.",
- "was": "euphorbia-glyptosperma"
+ "was": "euphorbia-glyptosperma",
+ "aboutFrom": {
+  "title": "Euphorbia glyptosperma",
+  "rev": 1384895117,
+  "at": "2026-12-18"
+ }
 }

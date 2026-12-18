@@ -9,5 +9,10 @@
  "sid": "b2gwmvd7",
  "sk": "taxon",
  "src": "legacy",
- "was": "azorella-selago"
+ "was": "azorella-selago",
+ "aboutFrom": {
+  "title": "Azorella selago",
+  "rev": 1231200222,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "567zdf9t",
  "sk": "taxon",
  "src": "legacy",
- "was": "antrozous-pallidus"
+ "was": "antrozous-pallidus",
+ "aboutFrom": {
+  "title": "Antrozous pallidus",
+  "rev": 1346445604,
+  "at": "2026-12-18"
+ }
 }

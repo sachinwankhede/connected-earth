@@ -9,5 +9,10 @@
  "sid": "vb3swzq4",
  "sk": "taxon",
  "src": "legacy",
- "was": "bombus-vosnesenskii"
+ "was": "bombus-vosnesenskii",
+ "aboutFrom": {
+  "title": "Bombus vosnesenskii",
+  "rev": 1391287817,
+  "at": "2026-12-18"
+ }
 }

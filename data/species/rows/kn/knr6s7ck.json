@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lasioglossum oblongum is a species of sweat bee in the family Halictidae.",
- "was": "lasioglossum-oblongum"
+ "was": "lasioglossum-oblongum",
+ "aboutFrom": {
+  "title": "Lasioglossum oblongum",
+  "rev": 1009117375,
+  "at": "2026-12-18"
+ }
 }

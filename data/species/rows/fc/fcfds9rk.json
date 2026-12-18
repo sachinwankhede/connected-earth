@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Elasmostethus interstinctus, the birch shield bug, is species of shield bug in the Acanthosomatidae family.",
- "was": "elasmostethus-interstinctus"
+ "was": "elasmostethus-interstinctus",
+ "aboutFrom": {
+  "title": "Elasmostethus interstinctus",
+  "rev": 1387508033,
+  "at": "2026-12-18"
+ }
 }

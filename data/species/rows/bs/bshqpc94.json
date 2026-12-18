@@ -9,5 +9,10 @@
  "sid": "bshqpc94",
  "sk": "taxon",
  "src": "legacy",
- "was": "salix-caprea"
+ "was": "salix-caprea",
+ "aboutFrom": {
+  "title": "Salix caprea",
+  "rev": 1390259514,
+  "at": "2026-12-18"
+ }
 }

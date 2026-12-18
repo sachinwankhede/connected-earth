@@ -9,5 +9,10 @@
  "sid": "ng9tnj5n",
  "sk": "taxon",
  "src": "legacy",
- "was": "nerodia-fasciata"
+ "was": "nerodia-fasciata",
+ "aboutFrom": {
+  "title": "Nerodia fasciata",
+  "rev": 1387338828,
+  "at": "2026-12-18"
+ }
 }

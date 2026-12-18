@@ -9,5 +9,10 @@
  "sid": "5np2hmtv",
  "sk": "taxon",
  "src": "legacy",
- "was": "verbascum-thapsus"
+ "was": "verbascum-thapsus",
+ "aboutFrom": {
+  "title": "Verbascum thapsus",
+  "rev": 1391085724,
+  "at": "2026-12-18"
+ }
 }

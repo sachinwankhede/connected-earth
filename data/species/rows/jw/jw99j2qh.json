@@ -9,5 +9,10 @@
  "sid": "jw99j2qh",
  "sk": "taxon",
  "src": "legacy",
- "was": "gaillardia-pulchella"
+ "was": "gaillardia-pulchella",
+ "aboutFrom": {
+  "title": "Gaillardia pulchella",
+  "rev": 1389351635,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "79wrgrgd",
  "sk": "taxon",
  "src": "legacy",
- "was": "opuntia-basilaris"
+ "was": "opuntia-basilaris",
+ "aboutFrom": {
+  "title": "Opuntia basilaris",
+  "rev": 1330851103,
+  "at": "2026-12-18"
+ }
 }

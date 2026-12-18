@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Diodia virginiana is a plant species in the Rubiaceae, common name Virginia buttonweed.",
- "was": "diodia-virginiana"
+ "was": "diodia-virginiana",
+ "aboutFrom": {
+  "title": "Diodia virginiana",
+  "rev": 1384844456,
+  "at": "2026-12-18"
+ }
 }

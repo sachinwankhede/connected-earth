@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Brassica juncea, commonly mustard greens, brown mustard, Chinese mustard, Indian mustard, Japanese mustard, Korean green mustard, leaf mustard, Oriental mustard and vegetable mustard, is a species of…",
- "was": "brassica-juncea"
+ "was": "brassica-juncea",
+ "aboutFrom": {
+  "title": "Brassica juncea",
+  "rev": 1391617145,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "pdqkw7gr",
  "sk": "taxon",
  "src": "legacy",
- "was": "lasioglossum-titusi"
+ "was": "lasioglossum-titusi",
+ "aboutFrom": {
+  "title": "Lasioglossum titusi",
+  "rev": 1256754057,
+  "at": "2026-12-18"
+ }
 }

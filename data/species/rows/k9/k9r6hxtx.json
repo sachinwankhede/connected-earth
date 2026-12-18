@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Hellenia speciosa, or crêpe ginger, is a species of flowering plant in the family Costaceae.",
- "was": "hellenia-speciosa"
+ "was": "hellenia-speciosa",
+ "aboutFrom": {
+  "title": "Hellenia speciosa",
+  "rev": 1359619088,
+  "at": "2026-12-18"
+ }
 }

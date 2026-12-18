@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The white-ankled mouse is a species of rodent in the family Cricetidae. It is a species of the genus Peromyscus, a closely related group of New World mice often called \"deermice\".",
- "was": "peromyscus-pectoralis"
+ "was": "peromyscus-pectoralis",
+ "aboutFrom": {
+  "title": "Peromyscus pectoralis",
+  "rev": 1381882542,
+  "at": "2026-12-18"
+ }
 }

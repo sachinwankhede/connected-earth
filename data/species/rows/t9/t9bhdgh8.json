@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Pinus remota, commonly known as the Texas pinyon or papershell pinyon, is a pine in the pinyon pine group, native to southwestern Texas and northeastern Mexico.",
- "was": "pinus-remota"
+ "was": "pinus-remota",
+ "aboutFrom": {
+  "title": "Pinus remota",
+  "rev": 1337401776,
+  "at": "2026-12-18"
+ }
 }

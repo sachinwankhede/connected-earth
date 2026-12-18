@@ -9,5 +9,10 @@
  "sid": "tssc9x2x",
  "sk": "taxon",
  "src": "legacy",
- "was": "mitchella-repens"
+ "was": "mitchella-repens",
+ "aboutFrom": {
+  "title": "Mitchella repens",
+  "rev": 1392083377,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "hkrf9r9n",
  "sk": "taxon",
  "src": "legacy",
- "was": "adiantum-capillus-veneris"
+ "was": "adiantum-capillus-veneris",
+ "aboutFrom": {
+  "title": "Adiantum capillus-veneris",
+  "rev": 1388448720,
+  "at": "2026-12-18"
+ }
 }

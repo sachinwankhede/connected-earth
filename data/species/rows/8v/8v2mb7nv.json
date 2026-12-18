@@ -9,5 +9,10 @@
  "sid": "8v2mb7nv",
  "sk": "taxon",
  "src": "legacy",
- "was": "uria-lomvia"
+ "was": "uria-lomvia",
+ "aboutFrom": {
+  "title": "Thick-billed murre",
+  "rev": 1388645227,
+  "at": "2026-12-18"
+ }
 }

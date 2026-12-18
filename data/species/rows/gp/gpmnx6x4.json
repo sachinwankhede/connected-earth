@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Fragaria vesca, commonly called the woodland strawberry, Alpine strawberry, wild strawberry, Carpathian strawberry or European strawberry, is a perennial herbaceous plant in the rose family that…",
- "was": "fragaria-vesca"
+ "was": "fragaria-vesca",
+ "aboutFrom": {
+  "title": "Fragaria vesca",
+  "rev": 1369554866,
+  "at": "2026-12-18"
+ }
 }

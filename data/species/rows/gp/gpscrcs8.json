@@ -9,5 +9,10 @@
  "sid": "gpscrcs8",
  "sk": "taxon",
  "src": "legacy",
- "was": "sassafras-albidum"
+ "was": "sassafras-albidum",
+ "aboutFrom": {
+  "title": "Sassafras albidum",
+  "rev": 1384723075,
+  "at": "2026-12-18"
+ }
 }

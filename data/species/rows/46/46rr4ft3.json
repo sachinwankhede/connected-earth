@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Salsola tragus, often known by its synonym Kali tragus, is a species of flowering plant in the family Amaranthaceae.",
- "was": "salsola-tragus"
+ "was": "salsola-tragus",
+ "aboutFrom": {
+  "title": "Salsola tragus",
+  "rev": 1390624394,
+  "at": "2026-12-18"
+ }
 }

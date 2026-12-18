@@ -9,5 +9,10 @@
  "sid": "2qv29dsw",
  "sk": "taxon",
  "src": "legacy",
- "was": "ceanothus-lemmonii"
+ "was": "ceanothus-lemmonii",
+ "aboutFrom": {
+  "title": "Ceanothus lemmonii",
+  "rev": 1297891381,
+  "at": "2026-12-18"
+ }
 }

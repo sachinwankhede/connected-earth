@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Spiranthes incurva, the Sphinx ladies' tresses, is a species of flowering plant in the family Orchidaceae. This orchid is native to the upper Midwest and Great Lakes Basin of North America.",
- "was": "spiranthes-incurva"
+ "was": "spiranthes-incurva",
+ "aboutFrom": {
+  "title": "Spiranthes incurva",
+  "rev": 1369640639,
+  "at": "2026-12-18"
+ }
 }

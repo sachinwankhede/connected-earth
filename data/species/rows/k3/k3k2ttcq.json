@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Eucera hamata is a species of long-horned bee in the family Apidae. It is found in North America.",
- "was": "eucera-hamata"
+ "was": "eucera-hamata",
+ "aboutFrom": {
+  "title": "Eucera hamata",
+  "rev": 1066068948,
+  "at": "2026-12-18"
+ }
 }

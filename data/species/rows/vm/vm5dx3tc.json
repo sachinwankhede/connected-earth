@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Stuckenia vaginata, commonly called sheathed pondweed, big sheathed pondweed or large-sheathed pondweed is a water plant species that grows in fresh and brackish water in Europe, Northern Asia…",
- "was": "stuckenia-vaginata"
+ "was": "stuckenia-vaginata",
+ "aboutFrom": {
+  "title": "Stuckenia vaginata",
+  "rev": 1224922768,
+  "at": "2026-12-18"
+ }
 }

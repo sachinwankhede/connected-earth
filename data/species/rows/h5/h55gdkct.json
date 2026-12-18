@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The Melissa blue is a butterfly of the family Lycaenidae. It is found in western North America, from Canada to Mexico.",
- "was": "lycaeides-melissa"
+ "was": "lycaeides-melissa",
+ "aboutFrom": {
+  "title": "Lycaeides melissa",
+  "rev": 1308236703,
+  "at": "2026-12-18"
+ }
 }

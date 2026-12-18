@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Mentha arvensis, the corn mint, field mint, or wild mint, is a species of flowering plant in the mint family Lamiaceae.",
- "was": "mentha-arvensis"
+ "was": "mentha-arvensis",
+ "aboutFrom": {
+  "title": "Mentha arvensis",
+  "rev": 1370239847,
+  "at": "2026-12-18"
+ }
 }

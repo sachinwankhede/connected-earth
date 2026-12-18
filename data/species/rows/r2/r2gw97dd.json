@@ -9,5 +9,10 @@
  "sid": "r2gw97dd",
  "sk": "taxon",
  "src": "legacy",
- "was": "strophostyles-helvola"
+ "was": "strophostyles-helvola",
+ "aboutFrom": {
+  "title": "Strophostyles helvola",
+  "rev": 1371756935,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Nyssa ogeche, commonly referred to as Ogeechee tupelo, white tupelo, river lime, ogeechee lime tree, sour gum or wild lime is a deciduous tree endemic to the southeastern United States.",
- "was": "nyssa-ogeche"
+ "was": "nyssa-ogeche",
+ "aboutFrom": {
+  "title": "Nyssa ogeche",
+  "rev": 1314924564,
+  "at": "2026-12-18"
+ }
 }

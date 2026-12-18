@@ -9,5 +9,10 @@
  "sid": "8gmttrhj",
  "sk": "taxon",
  "src": "legacy",
- "was": "cnidoscolus-stimulosus"
+ "was": "cnidoscolus-stimulosus",
+ "aboutFrom": {
+  "title": "Cnidoscolus stimulosus",
+  "rev": 1391297472,
+  "at": "2026-12-18"
+ }
 }

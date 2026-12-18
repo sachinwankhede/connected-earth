@@ -9,5 +9,10 @@
  "sid": "mtn5nhzj",
  "sk": "taxon",
  "src": "legacy",
- "was": "pelea-capreolus"
+ "was": "pelea-capreolus",
+ "aboutFrom": {
+  "title": "Grey rhebok",
+  "rev": 1329371715,
+  "at": "2026-12-18"
+ }
 }

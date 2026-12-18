@@ -9,5 +9,10 @@
  "sid": "2hgtmxm3",
  "sk": "taxon",
  "src": "legacy",
- "was": "cotula-coronopifolia"
+ "was": "cotula-coronopifolia",
+ "aboutFrom": {
+  "title": "Cotula coronopifolia",
+  "rev": 1347278434,
+  "at": "2026-12-18"
+ }
 }

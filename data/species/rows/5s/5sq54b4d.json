@@ -9,5 +9,10 @@
  "sid": "5sq54b4d",
  "sk": "taxon",
  "src": "legacy",
- "was": "halichoerus-grypus"
+ "was": "halichoerus-grypus",
+ "aboutFrom": {
+  "title": "Gray seal",
+  "rev": 1384237188,
+  "at": "2026-12-18"
+ }
 }

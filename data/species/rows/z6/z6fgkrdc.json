@@ -9,5 +9,10 @@
  "sid": "z6fgkrdc",
  "sk": "taxon",
  "src": "legacy",
- "was": "hyphantria-cunea"
+ "was": "hyphantria-cunea",
+ "aboutFrom": {
+  "title": "Hyphantria cunea",
+  "rev": 1345322269,
+  "at": "2026-12-18"
+ }
 }

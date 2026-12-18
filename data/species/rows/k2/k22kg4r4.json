@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rivina humilis is a species of flowering plant in the family Petiveriaceae. It was formerly placed in the pokeweed family, Phytolaccaceae.",
- "was": "rivina-humilis"
+ "was": "rivina-humilis",
+ "aboutFrom": {
+  "title": "Rivina humilis",
+  "rev": 1335158864,
+  "at": "2026-12-18"
+ }
 }

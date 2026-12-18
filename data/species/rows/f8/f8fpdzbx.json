@@ -9,5 +9,10 @@
  "sid": "f8fpdzbx",
  "sk": "taxon",
  "src": "legacy",
- "was": "ilex-glabra"
+ "was": "ilex-glabra",
+ "aboutFrom": {
+  "title": "Ilex glabra",
+  "rev": 1367615969,
+  "at": "2026-12-18"
+ }
 }

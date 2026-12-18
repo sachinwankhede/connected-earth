@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Potamogeton nodosus is a species of aquatic plant known by the common names longleaf pondweed and Loddon pondweed.",
- "was": "potamogeton-nodosus"
+ "was": "potamogeton-nodosus",
+ "aboutFrom": {
+  "title": "Potamogeton nodosus",
+  "rev": 1388425992,
+  "at": "2026-12-18"
+ }
 }

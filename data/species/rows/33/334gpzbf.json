@@ -9,5 +9,10 @@
  "sid": "334gpzbf",
  "sk": "taxon",
  "src": "legacy",
- "was": "danaus-gilippus"
+ "was": "danaus-gilippus",
+ "aboutFrom": {
+  "title": "Danaus gilippus",
+  "rev": 1354731483,
+  "at": "2026-12-18"
+ }
 }

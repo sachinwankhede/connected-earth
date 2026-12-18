@@ -9,5 +9,10 @@
  "sid": "tpf4sfcw",
  "sk": "taxon",
  "src": "legacy",
- "was": "necrosyrtes-monachus"
+ "was": "necrosyrtes-monachus",
+ "aboutFrom": {
+  "title": "Hooded vulture",
+  "rev": 1385827138,
+  "at": "2026-12-18"
+ }
 }

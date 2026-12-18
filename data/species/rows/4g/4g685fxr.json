@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Oxalis pes-caprae is a species of tristylous yellow-flowering plant in the wood sorrel family Oxalidaceae. Oxalis cernua is a less common synonym for this species.",
- "was": "oxalis-pes-caprae"
+ "was": "oxalis-pes-caprae",
+ "aboutFrom": {
+  "title": "Oxalis pes-caprae",
+  "rev": 1384331144,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "hbhgrvt3",
  "sk": "taxon",
  "src": "legacy",
- "was": "tamias-minimus"
+ "was": "tamias-minimus",
+ "aboutFrom": {
+  "title": "Tamias minimus",
+  "rev": 1391749553,
+  "at": "2026-12-18"
+ }
 }

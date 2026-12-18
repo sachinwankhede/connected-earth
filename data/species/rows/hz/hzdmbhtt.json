@@ -9,5 +9,10 @@
  "sid": "hzdmbhtt",
  "sk": "taxon",
  "src": "legacy",
- "was": "fregata-minor"
+ "was": "fregata-minor",
+ "aboutFrom": {
+  "title": "Great frigatebird",
+  "rev": 1367455370,
+  "at": "2026-12-18"
+ }
 }

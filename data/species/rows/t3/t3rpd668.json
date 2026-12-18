@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Triteleia laxa is a triplet lily known by several common names, including Ithuriel's spear, common triteleia and grassnut.",
- "was": "triteleia-laxa"
+ "was": "triteleia-laxa",
+ "aboutFrom": {
+  "title": "Triteleia laxa",
+  "rev": 1387065427,
+  "at": "2026-12-18"
+ }
 }

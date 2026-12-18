@@ -9,5 +9,10 @@
  "sid": "46kjs4ws",
  "sk": "taxon",
  "src": "legacy",
- "was": "ochotona-macrotis"
+ "was": "ochotona-macrotis",
+ "aboutFrom": {
+  "title": "Large-eared pika",
+  "rev": 1385449145,
+  "at": "2026-12-18"
+ }
 }

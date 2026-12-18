@@ -9,5 +9,10 @@
  "sid": "t6hhb474",
  "sk": "taxon",
  "src": "legacy",
- "was": "chenopodium-album"
+ "was": "chenopodium-album",
+ "aboutFrom": {
+  "title": "Chenopodium album",
+  "rev": 1369230293,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Dolichovespula maculata is a species of wasp in the genus Dolichovespula and a member of the eusocial, cosmopolitan family Vespidae.",
- "was": "dolichovespula-maculata"
+ "was": "dolichovespula-maculata",
+ "aboutFrom": {
+  "title": "Dolichovespula maculata",
+  "rev": 1387638472,
+  "at": "2026-12-18"
+ }
 }

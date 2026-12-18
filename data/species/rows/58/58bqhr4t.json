@@ -9,5 +9,10 @@
  "sid": "58bqhr4t",
  "sk": "taxon",
  "src": "legacy",
- "was": "downingia-pulchella"
+ "was": "downingia-pulchella",
+ "aboutFrom": {
+  "title": "Downingia pulchella",
+  "rev": 1189563518,
+  "at": "2026-12-18"
+ }
 }

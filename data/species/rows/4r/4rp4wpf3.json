@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Cirsium arizonicum, the Arizona thistle, is a North American species of thistle in the family Asteraceae, native to the southwestern United States and northwestern Mexico.",
- "was": "cirsium-arizonicum"
+ "was": "cirsium-arizonicum",
+ "aboutFrom": {
+  "title": "Cirsium arizonicum",
+  "rev": 1389691924,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Viola labradorica, commonly known as alpine violet, American dog violet, dog violet or Labrador violet, is a perennial herbaceous flowering plant.",
- "was": "viola-labradorica"
+ "was": "viola-labradorica",
+ "aboutFrom": {
+  "title": "Viola labradorica",
+  "rev": 1306281714,
+  "at": "2026-12-18"
+ }
 }

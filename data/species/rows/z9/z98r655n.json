@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Dilophus spinipes is a species of March fly in the family Bibionidae.",
- "was": "dilophus-spinipes"
+ "was": "dilophus-spinipes",
+ "aboutFrom": {
+  "title": "Dilophus spinipes",
+  "rev": 1260407398,
+  "at": "2026-12-18"
+ }
 }

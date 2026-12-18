@@ -9,5 +9,10 @@
  "sid": "mm4hf7vx",
  "sk": "taxon",
  "src": "legacy",
- "was": "falco-tinnunculus"
+ "was": "falco-tinnunculus",
+ "aboutFrom": {
+  "title": "Common kestrel",
+  "rev": 1390074996,
+  "at": "2026-12-18"
+ }
 }

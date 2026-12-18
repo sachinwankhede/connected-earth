@@ -9,5 +9,10 @@
  "sid": "z4v66tnf",
  "sk": "taxon",
  "src": "legacy",
- "was": "reithrodontomys-megalotis"
+ "was": "reithrodontomys-megalotis",
+ "aboutFrom": {
+  "title": "Reithrodontomys megalotis",
+  "rev": 1315308877,
+  "at": "2026-12-18"
+ }
 }

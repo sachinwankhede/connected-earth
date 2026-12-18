@@ -9,5 +9,10 @@
  "sid": "h43zgmh6",
  "sk": "taxon",
  "src": "legacy",
- "was": "eretmochelys-imbricata"
+ "was": "eretmochelys-imbricata",
+ "aboutFrom": {
+  "title": "Hawksbill sea turtle",
+  "rev": 1390647320,
+  "at": "2026-12-18"
+ }
 }

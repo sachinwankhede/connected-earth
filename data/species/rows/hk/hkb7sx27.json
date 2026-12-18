@@ -9,5 +9,10 @@
  "sid": "hkb7sx27",
  "sk": "taxon",
  "src": "legacy",
- "was": "hedysarum-alpinum"
+ "was": "hedysarum-alpinum",
+ "aboutFrom": {
+  "title": "Hedysarum alpinum",
+  "rev": 1385996113,
+  "at": "2026-12-18"
+ }
 }

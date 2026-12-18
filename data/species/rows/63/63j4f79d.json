@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Satyrium calanus, the banded hairstreak, is a butterfly in the family Lycaenidae.",
- "was": "satyrium-calanus"
+ "was": "satyrium-calanus",
+ "aboutFrom": {
+  "title": "Satyrium calanus",
+  "rev": 1353494508,
+  "at": "2026-12-18"
+ }
 }

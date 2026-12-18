@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The blue-headed vireo is a migratory songbird found in North and Central America. There are currently two recognized subspecies that belong to the blue-headed vireo.",
- "was": "vireo-solitarius"
+ "was": "vireo-solitarius",
+ "aboutFrom": {
+  "title": "Vireo solitarius",
+  "rev": 1380656587,
+  "at": "2026-12-18"
+ }
 }

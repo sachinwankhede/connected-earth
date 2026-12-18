@@ -9,5 +9,10 @@
  "sid": "39kvmj48",
  "sk": "taxon",
  "src": "legacy",
- "was": "gentiana-verna"
+ "was": "gentiana-verna",
+ "aboutFrom": {
+  "title": "Gentiana verna",
+  "rev": 1382384086,
+  "at": "2026-12-18"
+ }
 }

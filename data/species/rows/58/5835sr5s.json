@@ -9,5 +9,10 @@
  "sid": "5835sr5s",
  "sk": "taxon",
  "src": "legacy",
- "was": "anolis-equestris"
+ "was": "anolis-equestris",
+ "aboutFrom": {
+  "title": "Knight anole",
+  "rev": 1380807895,
+  "at": "2026-12-18"
+ }
 }

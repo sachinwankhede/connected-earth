@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Colletes thoracicus, the rufous-chested cellophane bee, is a species of cellophane or plasterer, masked, or fork-tongued bee in the family Colletidae. It is found in North America.",
- "was": "colletes-thoracicus"
+ "was": "colletes-thoracicus",
+ "aboutFrom": {
+  "title": "Colletes thoracicus",
+  "rev": 1362261218,
+  "at": "2026-12-18"
+ }
 }

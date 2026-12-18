@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex lupulina, known as hop sedge or common hop sedge, is a species of sedge native to most of eastern North America. It was first formally named in 1805.",
- "was": "carex-lupulina"
+ "was": "carex-lupulina",
+ "aboutFrom": {
+  "title": "Carex lupulina",
+  "rev": 1326565914,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "6h4tgqt2",
  "sk": "taxon",
  "src": "legacy",
- "was": "corvus-tasmanicus"
+ "was": "corvus-tasmanicus",
+ "aboutFrom": {
+  "title": "Forest raven",
+  "rev": 1386889629,
+  "at": "2026-12-18"
+ }
 }

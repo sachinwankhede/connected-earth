@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "agama-atra",
- "about": "The southern rock agama or southern African rock agama is a species of lizard from the family Agamidae that occurs in Southern Africa in Zambia, South Africa, Eswatini, Mozambique, Zimbabwe and…"
+ "about": "The southern rock agama or southern African rock agama is a species of lizard from the family Agamidae that occurs in Southern Africa in Zambia, South Africa, Eswatini, Mozambique, Zimbabwe and…",
+ "aboutFrom": {
+  "title": "Agama atra",
+  "rev": 1355328862,
+  "at": "2026-12-18"
+ }
 }

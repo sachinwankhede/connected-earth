@@ -9,5 +9,10 @@
  "sid": "c66gqmnw",
  "sk": "taxon",
  "src": "legacy",
- "was": "cercopithecus-cephus"
+ "was": "cercopithecus-cephus",
+ "aboutFrom": {
+  "title": "Moustached guenon",
+  "rev": 1387276605,
+  "at": "2026-12-18"
+ }
 }

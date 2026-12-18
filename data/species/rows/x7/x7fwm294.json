@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Hedychium coronarium, the white garland-lily or white ginger lily, is a perennial flowering plant in the ginger family, Zingiberaceae. It is native to the forest understorey of Asia.",
- "was": "hedychium-coronarium"
+ "was": "hedychium-coronarium",
+ "aboutFrom": {
+  "title": "Hedychium coronarium",
+  "rev": 1379823335,
+  "at": "2026-12-18"
+ }
 }

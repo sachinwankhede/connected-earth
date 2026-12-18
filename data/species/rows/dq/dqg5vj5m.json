@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Vaccinium crassifolium, or the creeping blueberry, is a species of Vaccinium, part of the heath family. It is native to a portion of the Southeastern United States.",
- "was": "vaccinium-crassifolium"
+ "was": "vaccinium-crassifolium",
+ "aboutFrom": {
+  "title": "Vaccinium crassifolium",
+  "rev": 1365215964,
+  "at": "2026-12-18"
+ }
 }

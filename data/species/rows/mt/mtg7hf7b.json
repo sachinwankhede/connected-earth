@@ -9,5 +9,10 @@
  "sid": "mtg7hf7b",
  "sk": "taxon",
  "src": "legacy",
- "was": "lyrurus-tetrix"
+ "was": "lyrurus-tetrix",
+ "aboutFrom": {
+  "title": "Black grouse",
+  "rev": 1391087429,
+  "at": "2026-12-18"
+ }
 }

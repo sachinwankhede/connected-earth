@@ -9,5 +9,10 @@
  "sid": "wns32swj",
  "sk": "taxon",
  "src": "legacy",
- "was": "genetta-pardina"
+ "was": "genetta-pardina",
+ "aboutFrom": {
+  "title": "Pardine genet",
+  "rev": 1381278299,
+  "at": "2026-12-18"
+ }
 }

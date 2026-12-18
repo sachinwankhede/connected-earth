@@ -9,5 +9,10 @@
  "sid": "6knf3v8w",
  "sk": "taxon",
  "src": "legacy",
- "was": "monachus-monachus"
+ "was": "monachus-monachus",
+ "aboutFrom": {
+  "title": "Mediterranean monk seal",
+  "rev": 1390423007,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Pantherophis quadrivittatus, commonly called the yellow ratsnake or eastern ratsnake, is a species of nonvenomous snake in the family Colubridae. The species is endemic to North America.",
- "was": "pantherophis-alleghaniensis"
+ "was": "pantherophis-alleghaniensis",
+ "aboutFrom": {
+  "title": "Yellow ratsnake",
+  "rev": 1380052218,
+  "at": "2026-12-18"
+ }
 }

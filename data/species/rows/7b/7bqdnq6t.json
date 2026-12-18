@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "rhinolophus-pearsonii",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Pearson's horseshoe bat",
+  "rev": 1380253327,
+  "at": "2026-12-18"
+ }
 }

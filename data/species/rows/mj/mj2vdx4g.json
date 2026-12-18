@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 2,
  "was": "odocoileus-hemionus-columbianus",
- "wiki": "Black-tailed deer"
+ "wiki": "Black-tailed deer",
+ "aboutFrom": {
+  "title": "Black-tailed deer",
+  "rev": 1382446902,
+  "at": "2026-12-18"
+ }
 }

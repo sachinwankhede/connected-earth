@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Asclepias engelmanniana, Engelmann's milkweed, is a species of milkweed from the central United States and northern Mexico.",
- "was": "asclepias-engelmanniana"
+ "was": "asclepias-engelmanniana",
+ "aboutFrom": {
+  "title": "Asclepias engelmanniana",
+  "rev": 1363377280,
+  "at": "2026-12-18"
+ }
 }

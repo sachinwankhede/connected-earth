@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The American redstart is a New World warbler. It is only distantly related to the Old World (common) redstart, with both belonging to the order Passeriformes.",
- "was": "setophaga-ruticilla"
+ "was": "setophaga-ruticilla",
+ "aboutFrom": {
+  "title": "Setophaga ruticilla",
+  "rev": 1386455997,
+  "at": "2026-12-18"
+ }
 }

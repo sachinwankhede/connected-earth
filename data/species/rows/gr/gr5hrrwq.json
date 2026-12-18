@@ -9,5 +9,10 @@
  "sid": "gr5hrrwq",
  "sk": "taxon",
  "src": "legacy",
- "was": "pinus-sibirica"
+ "was": "pinus-sibirica",
+ "aboutFrom": {
+  "title": "Siberian pine",
+  "rev": 1347357324,
+  "at": "2026-12-18"
+ }
 }

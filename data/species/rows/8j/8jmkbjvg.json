@@ -9,5 +9,10 @@
  "sid": "8jmkbjvg",
  "sk": "taxon",
  "src": "legacy",
- "was": "quercus-mongolica"
+ "was": "quercus-mongolica",
+ "aboutFrom": {
+  "title": "Quercus mongolica",
+  "rev": 1368136000,
+  "at": "2026-12-18"
+ }
 }

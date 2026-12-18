@@ -9,5 +9,10 @@
  "sid": "dwhr9p88",
  "sk": "taxon",
  "src": "legacy",
- "was": "metopium-brownei"
+ "was": "metopium-brownei",
+ "aboutFrom": {
+  "title": "Metopium brownei",
+  "rev": 1314775285,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Salvia urticifolia (nettleleaf sage, nettle-leaved sage, wild sage) is a herbaceous perennial native to the southeastern United States. S.",
- "was": "salvia-urticifolia"
+ "was": "salvia-urticifolia",
+ "aboutFrom": {
+  "title": "Salvia urticifolia",
+  "rev": 1306460808,
+  "at": "2026-12-18"
+ }
 }

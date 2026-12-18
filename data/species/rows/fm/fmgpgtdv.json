@@ -10,5 +10,10 @@
  "sid": "fmgpgtdv",
  "sk": "taxon",
  "src": "legacy",
- "was": "panthera-pardus-pardus"
+ "was": "panthera-pardus-pardus",
+ "aboutFrom": {
+  "title": "African leopard",
+  "rev": 1387274012,
+  "at": "2026-12-18"
+ }
 }

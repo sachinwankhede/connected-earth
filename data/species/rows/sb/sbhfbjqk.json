@@ -9,5 +9,10 @@
  "sid": "sbhfbjqk",
  "sk": "taxon",
  "src": "legacy",
- "was": "aquila-chrysaetos"
+ "was": "aquila-chrysaetos",
+ "aboutFrom": {
+  "title": "Golden eagle",
+  "rev": 1387400999,
+  "at": "2026-12-18"
+ }
 }

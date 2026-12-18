@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Pedicularis centranthera is a species of flowering plant in the family Orobanchaceae known by the common names dwarf lousewort and Great Basin lousewort.",
- "was": "pedicularis-centranthera"
+ "was": "pedicularis-centranthera",
+ "aboutFrom": {
+  "title": "Pedicularis centranthera",
+  "rev": 1327130957,
+  "at": "2026-12-18"
+ }
 }

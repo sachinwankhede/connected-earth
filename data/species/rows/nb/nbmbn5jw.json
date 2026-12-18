@@ -9,5 +9,10 @@
  "sid": "nbmbn5jw",
  "sk": "taxon",
  "src": "legacy",
- "was": "seiurus-aurocapilla"
+ "was": "seiurus-aurocapilla",
+ "aboutFrom": {
+  "title": "Seiurus aurocapilla",
+  "rev": 1387263750,
+  "at": "2026-12-18"
+ }
 }

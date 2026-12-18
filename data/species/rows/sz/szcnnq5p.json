@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "serrasalmus",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Piranha",
+  "rev": 1391312027,
+  "at": "2026-12-18"
+ }
 }

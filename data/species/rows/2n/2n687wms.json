@@ -9,5 +9,10 @@
  "sid": "2n687wms",
  "sk": "taxon",
  "src": "legacy",
- "was": "campanulastrum-americanum"
+ "was": "campanulastrum-americanum",
+ "aboutFrom": {
+  "title": "Campanulastrum americanum",
+  "rev": 1381248750,
+  "at": "2026-12-18"
+ }
 }

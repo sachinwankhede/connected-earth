@@ -9,5 +9,10 @@
  "sid": "rzjcd9jv",
  "sk": "taxon",
  "src": "legacy",
- "was": "nucifraga-columbiana"
+ "was": "nucifraga-columbiana",
+ "aboutFrom": {
+  "title": "Clark's nutcracker",
+  "rev": 1370744881,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 1,
  "was": "sporobolus-spicatus",
- "wiki": "Sporobolus spicatus"
+ "wiki": "Sporobolus spicatus",
+ "aboutFrom": {
+  "title": "Sporobolus spicatus",
+  "rev": 1187977384,
+  "at": "2026-12-18"
+ }
 }

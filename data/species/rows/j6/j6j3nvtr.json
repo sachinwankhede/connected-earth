@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Gaylussacia baccata, the black huckleberry, is a common huckleberry found throughout a wide area of eastern North America.",
- "was": "gaylussacia-baccata"
+ "was": "gaylussacia-baccata",
+ "aboutFrom": {
+  "title": "Gaylussacia baccata",
+  "rev": 1349061998,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "d8ck8kxz",
  "sk": "taxon",
  "src": "legacy",
- "was": "verbascum-blattaria"
+ "was": "verbascum-blattaria",
+ "aboutFrom": {
+  "title": "Verbascum blattaria",
+  "rev": 1376539483,
+  "at": "2026-12-18"
+ }
 }

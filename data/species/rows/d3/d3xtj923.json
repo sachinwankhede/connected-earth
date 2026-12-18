@@ -9,5 +9,10 @@
  "sid": "d3xtj923",
  "sk": "taxon",
  "src": "legacy",
- "was": "washingtonia-filifera"
+ "was": "washingtonia-filifera",
+ "aboutFrom": {
+  "title": "Washingtonia filifera",
+  "rev": 1358133216,
+  "at": "2026-12-18"
+ }
 }

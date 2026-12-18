@@ -9,5 +9,10 @@
  "sid": "fddbv3d7",
  "sk": "taxon",
  "src": "legacy",
- "was": "apodemus-agrarius"
+ "was": "apodemus-agrarius",
+ "aboutFrom": {
+  "title": "Striped field mouse",
+  "rev": 1321541618,
+  "at": "2026-12-18"
+ }
 }

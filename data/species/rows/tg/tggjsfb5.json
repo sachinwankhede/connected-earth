@@ -9,5 +9,10 @@
  "sid": "tggjsfb5",
  "sk": "taxon",
  "src": "legacy",
- "was": "bombus-crotchii"
+ "was": "bombus-crotchii",
+ "aboutFrom": {
+  "title": "Bombus crotchii",
+  "rev": 1333315619,
+  "at": "2026-12-18"
+ }
 }

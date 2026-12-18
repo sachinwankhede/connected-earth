@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Quercus emoryi, the Emory oak, is a species of oak common in Arizona (including inside Saguaro National Park), New Mexico and western Texas (including inside Big Bend National Park), United States,…",
- "was": "quercus-emoryi"
+ "was": "quercus-emoryi",
+ "aboutFrom": {
+  "title": "Quercus emoryi",
+  "rev": 1362961362,
+  "at": "2026-12-18"
+ }
 }

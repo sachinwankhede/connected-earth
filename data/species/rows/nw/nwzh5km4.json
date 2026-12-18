@@ -9,5 +9,10 @@
  "sid": "nwzh5km4",
  "sk": "taxon",
  "src": "legacy",
- "was": "dieunomia-nevadensis"
+ "was": "dieunomia-nevadensis",
+ "aboutFrom": {
+  "title": "Dieunomia nevadensis",
+  "rev": 1242468112,
+  "at": "2026-12-18"
+ }
 }

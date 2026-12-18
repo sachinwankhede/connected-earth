@@ -9,5 +9,10 @@
  "sid": "4kn3h2sb",
  "sk": "taxon",
  "src": "legacy",
- "was": "koeberlinia-spinosa"
+ "was": "koeberlinia-spinosa",
+ "aboutFrom": {
+  "title": "Koeberlinia spinosa",
+  "rev": 1382375694,
+  "at": "2026-12-18"
+ }
 }

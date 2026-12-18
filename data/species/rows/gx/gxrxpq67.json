@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Tussilago farfara, commonly known as coltsfoot, is a plant in the tribe Senecioneae in the family Asteraceae, native to Europe and parts of western and central Asia.",
- "was": "tussilago-farfara"
+ "was": "tussilago-farfara",
+ "aboutFrom": {
+  "title": "Tussilago farfara",
+  "rev": 1391946217,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Dryocampa rubicunda, or the rosy maple moth, is a small North American moth in the family Saturniidae, also known as the great silk moths. It was first described by Johan Christian Fabricius in 1793.",
- "was": "dryocampa-rubicunda"
+ "was": "dryocampa-rubicunda",
+ "aboutFrom": {
+  "title": "Dryocampa rubicunda",
+  "rev": 1390370313,
+  "at": "2026-12-18"
+ }
 }

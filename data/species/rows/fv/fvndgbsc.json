@@ -9,5 +9,10 @@
  "sid": "fvndgbsc",
  "sk": "taxon",
  "src": "legacy",
- "was": "tamarindus-indica"
+ "was": "tamarindus-indica",
+ "aboutFrom": {
+  "title": "Tamarind",
+  "rev": 1388162439,
+  "at": "2026-12-18"
+ }
 }

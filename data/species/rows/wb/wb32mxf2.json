@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Iris domestica, commonly known as leopard lily, blackberry lily, and leopard flower, is an ornamental plant in the family Iridaceae.",
- "was": "iris-domestica"
+ "was": "iris-domestica",
+ "aboutFrom": {
+  "title": "Iris domestica",
+  "rev": 1379802556,
+  "at": "2026-12-18"
+ }
 }

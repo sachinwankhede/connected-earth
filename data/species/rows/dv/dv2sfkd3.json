@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Juncus drummondii is a species of rush in the family Juncaceae. It is sometimes referred to by the common name Drummond's rush.",
- "was": "juncus-drummondii"
+ "was": "juncus-drummondii",
+ "aboutFrom": {
+  "title": "Juncus drummondii",
+  "rev": 1372170765,
+  "at": "2026-12-18"
+ }
 }

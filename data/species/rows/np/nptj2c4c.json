@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Vitex rotundifolia, the roundleaf chastetree or beach vitex, is a species of flowering plant in the sage family Lamiaceae. It is native to seashores throughout the Pacific.",
- "was": "vitex-rotundifolia"
+ "was": "vitex-rotundifolia",
+ "aboutFrom": {
+  "title": "Vitex rotundifolia",
+  "rev": 1383417496,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "cx6qsh8j",
  "sk": "taxon",
  "src": "legacy",
- "was": "eriodictyon-californicum"
+ "was": "eriodictyon-californicum",
+ "aboutFrom": {
+  "title": "Eriodictyon californicum",
+  "rev": 1380351459,
+  "at": "2026-12-18"
+ }
 }

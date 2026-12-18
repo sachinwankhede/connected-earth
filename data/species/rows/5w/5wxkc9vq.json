@@ -9,5 +9,10 @@
  "sid": "5wxkc9vq",
  "sk": "taxon",
  "src": "legacy",
- "was": "micropterus-salmoides"
+ "was": "micropterus-salmoides",
+ "aboutFrom": {
+  "title": "Largemouth bass",
+  "rev": 1390575386,
+  "at": "2026-12-18"
+ }
 }

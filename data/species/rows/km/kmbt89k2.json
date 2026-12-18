@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Toxicodendron rydbergii, the western poison ivy, is a species of Toxicodendron in the cashew family native to North America. As a poison ivy, it can cause urushiol-induced contact dermatitis.",
- "was": "toxicodendron-rydbergii"
+ "was": "toxicodendron-rydbergii",
+ "aboutFrom": {
+  "title": "Toxicodendron rydbergii",
+  "rev": 1352890616,
+  "at": "2026-12-18"
+ }
 }

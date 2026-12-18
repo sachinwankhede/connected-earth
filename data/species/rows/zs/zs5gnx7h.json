@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Nastra lherminier, the swarthy skipper, is a species of grass skipper in the butterfly family Hesperiidae. It is found in Central America and North America.",
- "was": "nastra-lherminier"
+ "was": "nastra-lherminier",
+ "aboutFrom": {
+  "title": "Nastra lherminier",
+  "rev": 1344754491,
+  "at": "2026-12-18"
+ }
 }

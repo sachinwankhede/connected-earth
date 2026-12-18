@@ -9,5 +9,10 @@
  "sid": "nsw26z8c",
  "sk": "taxon",
  "src": "legacy",
- "was": "ribes-cereum"
+ "was": "ribes-cereum",
+ "aboutFrom": {
+  "title": "Ribes cereum",
+  "rev": 1374482174,
+  "at": "2026-12-18"
+ }
 }

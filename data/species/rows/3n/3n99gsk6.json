@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Erysimum capitatum is a species of wallflower known commonly as the sanddune wallflower, western wallflower, or prairie rocket.",
- "was": "erysimum-capitatum"
+ "was": "erysimum-capitatum",
+ "aboutFrom": {
+  "title": "Erysimum capitatum",
+  "rev": 1366315929,
+  "at": "2026-12-18"
+ }
 }

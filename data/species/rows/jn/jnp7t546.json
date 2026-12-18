@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Fimbristylis vahlii is a species of sedge known by the common name Vahl's fimbry. It is native to much of Central America and the southern half of North America, where it grows in wet habitats.",
- "was": "fimbristylis-vahlii"
+ "was": "fimbristylis-vahlii",
+ "aboutFrom": {
+  "title": "Fimbristylis vahlii",
+  "rev": 1297742075,
+  "at": "2026-12-18"
+ }
 }

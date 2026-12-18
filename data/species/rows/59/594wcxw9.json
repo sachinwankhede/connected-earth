@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Viburnum dentatum, southern arrowwood or arrowwood viburnum or roughish arrowwood, is a small shrub, native to the eastern United States and Canada from Maine south to northern Florida and eastern…",
- "was": "viburnum-dentatum"
+ "was": "viburnum-dentatum",
+ "aboutFrom": {
+  "title": "Viburnum dentatum",
+  "rev": 1306472474,
+  "at": "2026-12-18"
+ }
 }

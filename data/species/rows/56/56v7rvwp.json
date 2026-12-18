@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Pleopeltis michauxiana, known as the resurrection fern, scaly polypody, and Gray's polypody, is a species of epiphytic fern native to North America and Central America.",
- "was": "pleopeltis-michauxiana"
+ "was": "pleopeltis-michauxiana",
+ "aboutFrom": {
+  "title": "Pleopeltis michauxiana",
+  "rev": 1300475075,
+  "at": "2026-12-18"
+ }
 }

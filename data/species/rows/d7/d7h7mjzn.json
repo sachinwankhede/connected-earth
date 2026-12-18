@@ -9,5 +9,10 @@
  "sid": "d7h7mjzn",
  "sk": "taxon",
  "src": "legacy",
- "was": "siganus-canaliculatus"
+ "was": "siganus-canaliculatus",
+ "aboutFrom": {
+  "title": "White-spotted spinefoot",
+  "rev": 1384365390,
+  "at": "2026-12-18"
+ }
 }

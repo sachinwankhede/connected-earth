@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Solidago gigantea is a North American plant species in the family Asteraceae. Its common names include tall goldenrod and giant goldenrod, among others.",
- "was": "solidago-gigantea"
+ "was": "solidago-gigantea",
+ "aboutFrom": {
+  "title": "Solidago gigantea",
+  "rev": 1384717883,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Populus alba, commonly called silver poplar, silverleaf poplar, white poplar, or abele, is a species of poplar, most closely related to the aspens.",
- "was": "populus-alba"
+ "was": "populus-alba",
+ "aboutFrom": {
+  "title": "Populus alba",
+  "rev": 1383167777,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "w4vh9kk6",
  "sk": "taxon",
  "src": "legacy",
- "was": "rhododendron-groenlandicum"
+ "was": "rhododendron-groenlandicum",
+ "aboutFrom": {
+  "title": "Rhododendron groenlandicum",
+  "rev": 1361182682,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Symphyotrichum novae-angliae is a species of flowering plant in the aster family (Asteraceae) native to central and eastern North America.",
- "was": "symphyotrichum-novae-angliae"
+ "was": "symphyotrichum-novae-angliae",
+ "aboutFrom": {
+  "title": "Symphyotrichum novae-angliae",
+  "rev": 1381432850,
+  "at": "2026-12-18"
+ }
 }

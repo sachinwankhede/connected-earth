@@ -9,5 +9,10 @@
  "sid": "zg3b6hsw",
  "sk": "taxon",
  "src": "legacy",
- "was": "bombus-terricola"
+ "was": "bombus-terricola",
+ "aboutFrom": {
+  "title": "Bombus terricola",
+  "rev": 1368186777,
+  "at": "2026-12-18"
+ }
 }

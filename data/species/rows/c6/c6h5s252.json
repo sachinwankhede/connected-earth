@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Euphyes vestris, commonly referred to as the dun skipper, is a butterfly belonging to the Hesperiidae family.",
- "was": "euphyes-vestris"
+ "was": "euphyes-vestris",
+ "aboutFrom": {
+  "title": "Euphyes vestris",
+  "rev": 1390458921,
+  "at": "2026-12-18"
+ }
 }

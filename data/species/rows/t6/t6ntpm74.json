@@ -9,5 +9,10 @@
  "sid": "t6ntpm74",
  "sk": "taxon",
  "src": "legacy",
- "was": "hydrochoerus-hydrochaeris"
+ "was": "hydrochoerus-hydrochaeris",
+ "aboutFrom": {
+  "title": "Capybara",
+  "rev": 1387274661,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "capra-aegagrus"
+ "was": "capra-aegagrus",
+ "aboutFrom": {
+  "title": "Bezoar ibex",
+  "rev": 1384684203,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "betula",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Betula",
+  "rev": 1375245290,
+  "at": "2026-12-18"
+ }
 }

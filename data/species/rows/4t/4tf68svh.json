@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The Hobomok skipper is a North American butterfly of the family Hesperiidae.",
- "was": "lon-hobomok"
+ "was": "lon-hobomok",
+ "aboutFrom": {
+  "title": "Lon hobomok",
+  "rev": 1350817459,
+  "at": "2026-12-18"
+ }
 }

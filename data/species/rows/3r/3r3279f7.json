@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Halictus farinosus, the wide-striped sweat bee, is a species of ground-nesting sweat bee in the family Halictidae.",
- "was": "halictus-farinosus"
+ "was": "halictus-farinosus",
+ "aboutFrom": {
+  "title": "Halictus farinosus",
+  "rev": 1369634389,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "zqqxb6h2",
  "sk": "taxon",
  "src": "legacy",
- "was": "sphecius-speciosus"
+ "was": "sphecius-speciosus",
+ "aboutFrom": {
+  "title": "Sphecius speciosus",
+  "rev": 1355113649,
+  "at": "2026-12-18"
+ }
 }

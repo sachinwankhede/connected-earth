@@ -9,5 +9,10 @@
  "sid": "nz44mw3r",
  "sk": "taxon",
  "src": "legacy",
- "was": "burnsius-communis"
+ "was": "burnsius-communis",
+ "aboutFrom": {
+  "title": "Burnsius communis",
+  "rev": 1383904264,
+  "at": "2026-12-18"
+ }
 }

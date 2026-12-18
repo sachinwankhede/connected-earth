@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ipomoea indica is a species of flowering plant in the family Convolvulaceae, known by several common names, including blue morning glory, oceanblue morning glory, koali awa, and blue dawn flower.",
- "was": "ipomoea-indica"
+ "was": "ipomoea-indica",
+ "aboutFrom": {
+  "title": "Ipomoea indica",
+  "rev": 1366284249,
+  "at": "2026-12-18"
+ }
 }

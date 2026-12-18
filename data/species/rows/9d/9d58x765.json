@@ -9,5 +9,10 @@
  "sid": "9d58x765",
  "sk": "taxon",
  "src": "legacy",
- "was": "balaenoptera-musculus"
+ "was": "balaenoptera-musculus",
+ "aboutFrom": {
+  "title": "Blue whale",
+  "rev": 1391614925,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "5xgndvsf",
  "sk": "taxon",
  "src": "legacy",
- "was": "nitrophila-occidentalis"
+ "was": "nitrophila-occidentalis",
+ "aboutFrom": {
+  "title": "Nitrophila occidentalis",
+  "rev": 1297898201,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Chamaecrista nictitans, the sensitive cassia, sensitive partridge pea, small partridge pea or wild sensitive plant, is a herbaceous species of legume widely distributed through the temperate and…",
- "was": "chamaecrista-nictitans"
+ "was": "chamaecrista-nictitans",
+ "aboutFrom": {
+  "title": "Chamaecrista nictitans",
+  "rev": 1314244445,
+  "at": "2026-12-18"
+ }
 }

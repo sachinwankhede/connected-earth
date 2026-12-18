@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "tenebrionidae",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Darkling beetle",
+  "rev": 1388095061,
+  "at": "2026-12-18"
+ }
 }

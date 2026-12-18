@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Quercus garryana is an oak tree species found most commonly in the Pacific Northwest, with a range stretching from southern California to southwestern British Columbia.",
- "was": "quercus-garryana"
+ "was": "quercus-garryana",
+ "aboutFrom": {
+  "title": "Quercus garryana",
+  "rev": 1390342457,
+  "at": "2026-12-18"
+ }
 }

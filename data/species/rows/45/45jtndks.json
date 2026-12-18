@@ -9,5 +9,10 @@
  "sid": "45jtndks",
  "sk": "taxon",
  "src": "legacy",
- "was": "asclepias-exaltata"
+ "was": "asclepias-exaltata",
+ "aboutFrom": {
+  "title": "Asclepias exaltata",
+  "rev": 1307544548,
+  "at": "2026-12-18"
+ }
 }

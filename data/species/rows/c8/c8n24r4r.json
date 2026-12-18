@@ -9,5 +9,10 @@
  "sid": "c8n24r4r",
  "sk": "taxon",
  "src": "legacy",
- "was": "choeropsis-liberiensis"
+ "was": "choeropsis-liberiensis",
+ "aboutFrom": {
+  "title": "Pygmy hippopotamus",
+  "rev": 1390006667,
+  "at": "2026-12-18"
+ }
 }

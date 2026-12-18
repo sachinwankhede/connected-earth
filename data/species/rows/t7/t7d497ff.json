@@ -9,5 +9,10 @@
  "sid": "t7d497ff",
  "sk": "taxon",
  "src": "legacy",
- "was": "holbrookia-maculata"
+ "was": "holbrookia-maculata",
+ "aboutFrom": {
+  "title": "Holbrookia maculata",
+  "rev": 1369488293,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "g46k2dz6",
  "sk": "taxon",
  "src": "legacy",
- "was": "hibiscus-laevis"
+ "was": "hibiscus-laevis",
+ "aboutFrom": {
+  "title": "Hibiscus laevis",
+  "rev": 1300478455,
+  "at": "2026-12-18"
+ }
 }

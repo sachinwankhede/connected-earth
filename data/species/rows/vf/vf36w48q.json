@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The California vole is a type of vole which lives throughout much of California and part of southwestern Oregon.",
- "was": "microtus-californicus"
+ "was": "microtus-californicus",
+ "aboutFrom": {
+  "title": "Microtus californicus",
+  "rev": 1370750984,
+  "at": "2026-12-18"
+ }
 }

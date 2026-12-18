@@ -9,5 +9,10 @@
  "sid": "snhqdx5p",
  "sk": "taxon",
  "src": "legacy",
- "was": "prunus-bucharica"
+ "was": "prunus-bucharica",
+ "aboutFrom": {
+  "title": "Prunus bucharica",
+  "rev": 1317994582,
+  "at": "2026-12-18"
+ }
 }

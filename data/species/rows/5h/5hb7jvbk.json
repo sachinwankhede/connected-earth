@@ -9,5 +9,10 @@
  "sid": "5hb7jvbk",
  "sk": "taxon",
  "src": "legacy",
- "was": "capromys-pilorides"
+ "was": "capromys-pilorides",
+ "aboutFrom": {
+  "title": "Cuban hutia",
+  "rev": 1373325433,
+  "at": "2026-12-18"
+ }
 }

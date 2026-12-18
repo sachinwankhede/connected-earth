@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Clerodendrum bungei, commonly known as rose glory bower, glory flower or Mexican hydrangea, is a species of flowering plant in the deadnettle family, Lamiaceae.",
- "was": "clerodendrum-bungei"
+ "was": "clerodendrum-bungei",
+ "aboutFrom": {
+  "title": "Clerodendrum bungei",
+  "rev": 1339861893,
+  "at": "2026-12-18"
+ }
 }

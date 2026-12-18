@@ -9,5 +9,10 @@
  "sid": "54j3d8kg",
  "sk": "taxon",
  "src": "legacy",
- "was": "pityopsis-falcata"
+ "was": "pityopsis-falcata",
+ "aboutFrom": {
+  "title": "Pityopsis falcata",
+  "rev": 1334900072,
+  "at": "2026-12-18"
+ }
 }

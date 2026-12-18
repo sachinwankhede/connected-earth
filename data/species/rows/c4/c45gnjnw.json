@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Solidago flexicaulis, the broadleaved goldenrod, or zigzag goldenrod, is a North American species of herbaceous perennial plants in the family Asteraceae.",
- "was": "solidago-flexicaulis"
+ "was": "solidago-flexicaulis",
+ "aboutFrom": {
+  "title": "Solidago flexicaulis",
+  "rev": 1354675731,
+  "at": "2026-12-18"
+ }
 }

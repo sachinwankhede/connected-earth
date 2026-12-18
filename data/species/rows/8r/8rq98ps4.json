@@ -9,5 +9,10 @@
  "sid": "8rq98ps4",
  "sk": "taxon",
  "src": "legacy",
- "was": "artemisia-filifolia"
+ "was": "artemisia-filifolia",
+ "aboutFrom": {
+  "title": "Artemisia filifolia",
+  "rev": 1293455990,
+  "at": "2026-12-18"
+ }
 }

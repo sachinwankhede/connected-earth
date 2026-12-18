@@ -9,5 +9,10 @@
  "sid": "phwxpxjh",
  "sk": "taxon",
  "src": "legacy",
- "was": "lutra-lutra"
+ "was": "lutra-lutra",
+ "aboutFrom": {
+  "title": "Eurasian otter",
+  "rev": 1388845016,
+  "at": "2026-12-18"
+ }
 }

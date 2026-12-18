@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Vaccinium oxycoccos is a species of cranberry in the heath family. It is known as small cranberry, marshberry, bog cranberry, swamp cranberry, or (particularly in Britain) just cranberry.",
- "was": "vaccinium-oxycoccos"
+ "was": "vaccinium-oxycoccos",
+ "aboutFrom": {
+  "title": "Vaccinium oxycoccos",
+  "rev": 1365322145,
+  "at": "2026-12-18"
+ }
 }

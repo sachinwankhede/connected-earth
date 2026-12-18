@@ -9,5 +9,10 @@
  "sid": "ztzjgdrd",
  "sk": "taxon",
  "src": "legacy",
- "was": "sagittaria-montevidensis"
+ "was": "sagittaria-montevidensis",
+ "aboutFrom": {
+  "title": "Sagittaria montevidensis",
+  "rev": 1231590539,
+  "at": "2026-12-18"
+ }
 }

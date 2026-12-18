@@ -9,5 +9,10 @@
  "sid": "72s7b3hb",
  "sk": "taxon",
  "src": "legacy",
- "was": "muhlenbergia-pungens"
+ "was": "muhlenbergia-pungens",
+ "aboutFrom": {
+  "title": "Muhlenbergia pungens",
+  "rev": 1386267713,
+  "at": "2026-12-18"
+ }
 }

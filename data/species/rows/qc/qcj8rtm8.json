@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Melitta eickworti is a species of melittid bee in the family Melittidae. It is found in North America.",
- "was": "melitta-eickworti"
+ "was": "melitta-eickworti",
+ "aboutFrom": {
+  "title": "Melitta eickworti",
+  "rev": 1049661956,
+  "at": "2026-12-18"
+ }
 }

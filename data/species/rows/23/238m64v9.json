@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Quercus sinuata is a species of oak comprising two distinct varieties, Quercus sinuata var. breviloba and Quercus sinuata var.",
- "was": "quercus-sinuata"
+ "was": "quercus-sinuata",
+ "aboutFrom": {
+  "title": "Quercus sinuata",
+  "rev": 1363583288,
+  "at": "2026-12-18"
+ }
 }

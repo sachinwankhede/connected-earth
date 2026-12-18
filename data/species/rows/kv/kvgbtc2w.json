@@ -9,5 +9,10 @@
  "sid": "kvgbtc2w",
  "sk": "taxon",
  "src": "legacy",
- "was": "lupinus-perennis"
+ "was": "lupinus-perennis",
+ "aboutFrom": {
+  "title": "Lupinus perennis",
+  "rev": 1378727296,
+  "at": "2026-12-18"
+ }
 }

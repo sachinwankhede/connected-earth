@@ -9,5 +9,10 @@
  "sid": "sh6mtbd5",
  "sk": "taxon",
  "src": "legacy",
- "was": "sisyrinchium-bellum"
+ "was": "sisyrinchium-bellum",
+ "aboutFrom": {
+  "title": "Sisyrinchium bellum",
+  "rev": 1371115341,
+  "at": "2026-12-18"
+ }
 }

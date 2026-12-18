@@ -9,5 +9,10 @@
  "sid": "rxm66r8j",
  "sk": "taxon",
  "src": "legacy",
- "was": "lathyrus-japonicus"
+ "was": "lathyrus-japonicus",
+ "aboutFrom": {
+  "title": "Lathyrus japonicus",
+  "rev": 1379757617,
+  "at": "2026-12-18"
+ }
 }

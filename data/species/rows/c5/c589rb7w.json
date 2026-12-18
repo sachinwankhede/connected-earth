@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Penstemon whippleanus, commonly known as dusky penstemon or Whipple's penstemon, is a summer blooming perennial flower in the large Penstemon genus.",
- "was": "penstemon-whippleanus"
+ "was": "penstemon-whippleanus",
+ "aboutFrom": {
+  "title": "Penstemon whippleanus",
+  "rev": 1389643064,
+  "at": "2026-12-18"
+ }
 }

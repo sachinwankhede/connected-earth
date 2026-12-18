@@ -9,5 +9,10 @@
  "sid": "ntw8dg9x",
  "sk": "taxon",
  "src": "legacy",
- "was": "salix-lanata"
+ "was": "salix-lanata",
+ "aboutFrom": {
+  "title": "Salix lanata",
+  "rev": 1323300133,
+  "at": "2026-12-18"
+ }
 }

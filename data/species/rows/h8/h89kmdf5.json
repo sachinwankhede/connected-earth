@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Cardamine breweri is a species of cardamine known by the common name Brewer's bittercress.",
- "was": "cardamine-breweri"
+ "was": "cardamine-breweri",
+ "aboutFrom": {
+  "title": "Cardamine breweri",
+  "rev": 1329737832,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 3,
  "was": "cerdocyon-thous",
- "wiki": "Crab-eating fox"
+ "wiki": "Crab-eating fox",
+ "aboutFrom": {
+  "title": "Crab-eating fox",
+  "rev": 1387274963,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "g73zsc9k",
  "sk": "taxon",
  "src": "legacy",
- "was": "uvularia-grandiflora"
+ "was": "uvularia-grandiflora",
+ "aboutFrom": {
+  "title": "Uvularia grandiflora",
+  "rev": 1354927949,
+  "at": "2026-12-18"
+ }
 }

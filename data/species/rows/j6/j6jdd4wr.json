@@ -9,5 +9,10 @@
  "sid": "j6jdd4wr",
  "sk": "taxon",
  "src": "legacy",
- "was": "sedum-pulchellum"
+ "was": "sedum-pulchellum",
+ "aboutFrom": {
+  "title": "Sedum pulchellum",
+  "rev": 1271043580,
+  "at": "2026-12-18"
+ }
 }

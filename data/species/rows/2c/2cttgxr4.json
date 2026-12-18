@@ -9,5 +9,10 @@
  "sid": "2cttgxr4",
  "sk": "taxon",
  "src": "legacy",
- "was": "accipiter-nisus"
+ "was": "accipiter-nisus",
+ "aboutFrom": {
+  "title": "Eurasian sparrowhawk",
+  "rev": 1387609751,
+  "at": "2026-12-18"
+ }
 }

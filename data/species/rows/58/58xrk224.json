@@ -9,5 +9,10 @@
  "sid": "58xrk224",
  "sk": "taxon",
  "src": "legacy",
- "was": "lamium-amplexicaule"
+ "was": "lamium-amplexicaule",
+ "aboutFrom": {
+  "title": "Lamium amplexicaule",
+  "rev": 1390774209,
+  "at": "2026-12-18"
+ }
 }

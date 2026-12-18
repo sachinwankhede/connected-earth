@@ -9,5 +9,10 @@
  "sid": "mjxt2fr6",
  "sk": "taxon",
  "src": "legacy",
- "was": "typha-angustifolia"
+ "was": "typha-angustifolia",
+ "aboutFrom": {
+  "title": "Typha angustifolia",
+  "rev": 1370054516,
+  "at": "2026-12-18"
+ }
 }

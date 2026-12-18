@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Hylaeus annulatus, is a species of hymenopteran in the family Colletidae. It is found in North America and Europe.",
- "was": "hylaeus-annulatus"
+ "was": "hylaeus-annulatus",
+ "aboutFrom": {
+  "title": "Hylaeus annulatus",
+  "rev": 1387509230,
+  "at": "2026-12-18"
+ }
 }

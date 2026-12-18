@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Quercus ellipsoidalis, the northern pin oak or Hill's oak, is a North American species of oak tree native to the north-central United States and south-central Canada, primarily in the Great Lakes…",
- "was": "quercus-ellipsoidalis"
+ "was": "quercus-ellipsoidalis",
+ "aboutFrom": {
+  "title": "Quercus ellipsoidalis",
+  "rev": 1390651809,
+  "at": "2026-12-18"
+ }
 }

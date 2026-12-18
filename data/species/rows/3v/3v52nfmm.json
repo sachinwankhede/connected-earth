@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "pseudonympha",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Pseudonympha",
+  "rev": 1132250760,
+  "at": "2026-12-18"
+ }
 }

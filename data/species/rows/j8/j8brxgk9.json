@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Dichanthelium laxiflorum, commonly known as open-flower witchgrass, is a perennial graminoid in the family Poaceae that is found throughout the Americas.",
- "was": "dichanthelium-laxiflorum"
+ "was": "dichanthelium-laxiflorum",
+ "aboutFrom": {
+  "title": "Dichanthelium laxiflorum",
+  "rev": 1315160881,
+  "at": "2026-12-18"
+ }
 }

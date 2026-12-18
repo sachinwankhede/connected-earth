@@ -10,5 +10,10 @@
  "sid": "zp5xx85g",
  "sk": "taxon",
  "src": "legacy",
- "was": "sequoia-sempervirens"
+ "was": "sequoia-sempervirens",
+ "aboutFrom": {
+  "title": "Sequoia sempervirens",
+  "rev": 1391789315,
+  "at": "2026-12-18"
+ }
 }

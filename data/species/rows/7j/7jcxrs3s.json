@@ -9,5 +9,10 @@
  "sid": "7jcxrs3s",
  "sk": "taxon",
  "src": "legacy",
- "was": "carcinus-maenas"
+ "was": "carcinus-maenas",
+ "aboutFrom": {
+  "title": "Carcinus maenas",
+  "rev": 1387639256,
+  "at": "2026-12-18"
+ }
 }

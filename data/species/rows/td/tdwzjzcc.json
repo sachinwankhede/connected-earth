@@ -9,5 +9,10 @@
  "sid": "tdwzjzcc",
  "sk": "taxon",
  "src": "legacy",
- "was": "plegadis-ridgwayi"
+ "was": "plegadis-ridgwayi",
+ "aboutFrom": {
+  "title": "Puna ibis",
+  "rev": 1378890636,
+  "at": "2026-12-18"
+ }
 }

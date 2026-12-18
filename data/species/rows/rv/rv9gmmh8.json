@@ -9,5 +9,10 @@
  "sid": "rv9gmmh8",
  "sk": "taxon",
  "src": "legacy",
- "was": "liatris-punctata"
+ "was": "liatris-punctata",
+ "aboutFrom": {
+  "title": "Liatris punctata",
+  "rev": 1321368384,
+  "at": "2026-12-18"
+ }
 }

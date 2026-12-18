@@ -9,5 +9,10 @@
  "sid": "8j8v66zn",
  "sk": "taxon",
  "src": "legacy",
- "was": "papio-hamadryas"
+ "was": "papio-hamadryas",
+ "aboutFrom": {
+  "title": "Hamadryas baboon",
+  "rev": 1387275745,
+  "at": "2026-12-18"
+ }
 }

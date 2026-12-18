@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex magellanica, is a perennial Carex species native to North America, Europe and the subarctic Northern hemisphere.",
- "was": "carex-magellanica"
+ "was": "carex-magellanica",
+ "aboutFrom": {
+  "title": "Carex magellanica",
+  "rev": 1301007768,
+  "at": "2026-12-18"
+ }
 }

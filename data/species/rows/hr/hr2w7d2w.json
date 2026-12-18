@@ -9,5 +9,10 @@
  "sid": "hr2w7d2w",
  "sk": "taxon",
  "src": "legacy",
- "was": "chilabothrus-angulifer"
+ "was": "chilabothrus-angulifer",
+ "aboutFrom": {
+  "title": "Cuban boa",
+  "rev": 1361450367,
+  "at": "2026-12-18"
+ }
 }

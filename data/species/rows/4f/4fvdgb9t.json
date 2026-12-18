@@ -9,5 +9,10 @@
  "sid": "4fvdgb9t",
  "sk": "taxon",
  "src": "legacy",
- "was": "tomostima-cuneifolia"
+ "was": "tomostima-cuneifolia",
+ "aboutFrom": {
+  "title": "Tomostima cuneifolia",
+  "rev": 1347286033,
+  "at": "2026-12-18"
+ }
 }

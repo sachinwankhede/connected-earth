@@ -9,5 +9,10 @@
  "sid": "s6j6qw2j",
  "sk": "taxon",
  "src": "legacy",
- "was": "redunca-redunca"
+ "was": "redunca-redunca",
+ "aboutFrom": {
+  "title": "Bohor reedbuck",
+  "rev": 1370300518,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Yucca harrimaniae Trel., the Spanish bayonet, is a species in the family Asparagaceae, native to Utah, Nevada, Colorado, northeastern Arizona and northern New Mexico, at elevations from 1000 m to…",
- "was": "yucca-harrimaniae"
+ "was": "yucca-harrimaniae",
+ "aboutFrom": {
+  "title": "Yucca harrimaniae",
+  "rev": 1321482230,
+  "at": "2026-12-18"
+ }
 }

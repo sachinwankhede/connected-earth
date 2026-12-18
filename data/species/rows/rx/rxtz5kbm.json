@@ -9,5 +9,10 @@
  "sid": "rxtz5kbm",
  "sk": "taxon",
  "src": "legacy",
- "was": "perilla-frutescens"
+ "was": "perilla-frutescens",
+ "aboutFrom": {
+  "title": "Perilla frutescens",
+  "rev": 1386693331,
+  "at": "2026-12-18"
+ }
 }

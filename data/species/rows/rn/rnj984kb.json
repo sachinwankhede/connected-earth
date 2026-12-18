@@ -9,5 +9,10 @@
  "sid": "rnj984kb",
  "sk": "taxon",
  "src": "legacy",
- "was": "eubalaena-australis"
+ "was": "eubalaena-australis",
+ "aboutFrom": {
+  "title": "Southern right whale",
+  "rev": 1391859176,
+  "at": "2026-12-18"
+ }
 }

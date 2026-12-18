@@ -9,5 +9,10 @@
  "sid": "ccnp8t4m",
  "sk": "taxon",
  "src": "legacy",
- "was": "buteo-japonicus"
+ "was": "buteo-japonicus",
+ "aboutFrom": {
+  "title": "Eastern buzzard",
+  "rev": 1385826994,
+  "at": "2026-12-18"
+ }
 }

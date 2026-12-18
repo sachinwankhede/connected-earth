@@ -9,5 +9,10 @@
  "sid": "kr7kg3p2",
  "sk": "taxon",
  "src": "legacy",
- "was": "grus-americana"
+ "was": "grus-americana",
+ "aboutFrom": {
+  "title": "Whooping crane",
+  "rev": 1390402779,
+  "at": "2026-12-18"
+ }
 }

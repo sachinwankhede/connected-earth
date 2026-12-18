@@ -10,5 +10,10 @@
  "src": "legacy",
  "about": "Salix irrorata, the dewystem willow, blue-stem willow, or sandbar willow, is a species of willow native to the US states of Wyoming, Colorado, Arizona, and New Mexico, and to northern Mexico.",
  "stage": "pilot",
- "was": "salix-irrorata"
+ "was": "salix-irrorata",
+ "aboutFrom": {
+  "title": "Salix irrorata",
+  "rev": 1364974802,
+  "at": "2026-12-18"
+ }
 }

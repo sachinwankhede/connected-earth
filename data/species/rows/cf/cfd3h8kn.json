@@ -10,5 +10,10 @@
  "src": "legacy",
  "about": "Ilex ambigua is a species of flowering plant in the holly family known by the common names Carolina holly and sand holly.",
  "stage": "pilot",
- "was": "ilex-ambigua"
+ "was": "ilex-ambigua",
+ "aboutFrom": {
+  "title": "Ilex ambigua",
+  "rev": 1345732168,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "5d7qsg7s",
  "sk": "taxon",
  "src": "legacy",
- "was": "phalacrocorax-varius"
+ "was": "phalacrocorax-varius",
+ "aboutFrom": {
+  "title": "Pied cormorant",
+  "rev": 1356842793,
+  "at": "2026-12-18"
+ }
 }

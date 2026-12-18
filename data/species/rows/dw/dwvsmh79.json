@@ -9,5 +9,10 @@
  "sid": "dwvsmh79",
  "sk": "taxon",
  "src": "legacy",
- "was": "oncorhynchus-clarkii-bouvieri"
+ "was": "oncorhynchus-clarkii-bouvieri",
+ "aboutFrom": {
+  "title": "Yellowstone cutthroat trout",
+  "rev": 1355296128,
+  "at": "2026-12-18"
+ }
 }

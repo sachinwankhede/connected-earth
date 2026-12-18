@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Megatibicen dorsatus, known generally as the bush cicada or giant grassland cicada, is a species of cicada in the family Cicadidae.",
- "was": "megatibicen-dorsatus"
+ "was": "megatibicen-dorsatus",
+ "aboutFrom": {
+  "title": "Megatibicen dorsatus",
+  "rev": 1365192507,
+  "at": "2026-12-18"
+ }
 }

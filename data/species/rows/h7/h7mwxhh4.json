@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 2,
  "was": "rangifer-tarandus-platyrhynchus",
- "wiki": "Svalbard reindeer"
+ "wiki": "Svalbard reindeer",
+ "aboutFrom": {
+  "title": "Svalbard reindeer",
+  "rev": 1390321049,
+  "at": "2026-12-18"
+ }
 }

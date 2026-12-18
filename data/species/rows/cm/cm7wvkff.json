@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ficus microcarpa, also known as Chinese banyan, Hill's weeping fig, small-fruited fig, Malayan banyan, Indian laurel, or curtain fig, is a species of banyan tree in the family Moraceae.",
- "was": "ficus-microcarpa"
+ "was": "ficus-microcarpa",
+ "aboutFrom": {
+  "title": "Ficus microcarpa",
+  "rev": 1383411706,
+  "at": "2026-12-18"
+ }
 }

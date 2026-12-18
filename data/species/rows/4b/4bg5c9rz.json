@@ -9,5 +9,10 @@
  "sid": "4bg5c9rz",
  "sk": "taxon",
  "src": "legacy",
- "was": "lupinus-arbustus"
+ "was": "lupinus-arbustus",
+ "aboutFrom": {
+  "title": "Lupinus arbustus",
+  "rev": 1094181464,
+  "at": "2026-12-18"
+ }
 }

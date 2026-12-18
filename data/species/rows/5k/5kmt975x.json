@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Johnson grass or Johnsongrass, Sorghum halepense, is a plant in the grass family, Poaceae, native to Asia and northern Africa.",
- "was": "sorghum-halepense"
+ "was": "sorghum-halepense",
+ "aboutFrom": {
+  "title": "Sorghum halepense",
+  "rev": 1375262437,
+  "at": "2026-12-18"
+ }
 }

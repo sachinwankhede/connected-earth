@@ -9,5 +9,10 @@
  "sid": "r2bzpfw5",
  "sk": "taxon",
  "src": "legacy",
- "was": "fouquieria-splendens"
+ "was": "fouquieria-splendens",
+ "aboutFrom": {
+  "title": "Fouquieria splendens",
+  "rev": 1385469166,
+  "at": "2026-12-18"
+ }
 }

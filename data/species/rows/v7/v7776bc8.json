@@ -9,5 +9,10 @@
  "sid": "v7776bc8",
  "sk": "taxon",
  "src": "legacy",
- "was": "corvus-corax"
+ "was": "corvus-corax",
+ "aboutFrom": {
+  "title": "Common raven",
+  "rev": 1390739129,
+  "at": "2026-12-18"
+ }
 }

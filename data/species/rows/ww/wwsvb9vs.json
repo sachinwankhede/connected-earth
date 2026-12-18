@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Myrica cerifera is an evergreen tree or large shrub native to North and Central America and the Caribbean.",
- "was": "morella-cerifera"
+ "was": "morella-cerifera",
+ "aboutFrom": {
+  "title": "Morella cerifera",
+  "rev": 1391184111,
+  "at": "2026-12-18"
+ }
 }

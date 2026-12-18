@@ -9,5 +9,10 @@
  "sid": "npkgf54j",
  "sk": "taxon",
  "src": "legacy",
- "was": "branta-sandvicensis"
+ "was": "branta-sandvicensis",
+ "aboutFrom": {
+  "title": "Hawaiian goose",
+  "rev": 1380903780,
+  "at": "2026-12-18"
+ }
 }

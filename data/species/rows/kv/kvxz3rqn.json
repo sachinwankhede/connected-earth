@@ -9,5 +9,10 @@
  "sid": "kvxz3rqn",
  "sk": "taxon",
  "src": "legacy",
- "was": "spermophilus-xanthoprymnus"
+ "was": "spermophilus-xanthoprymnus",
+ "aboutFrom": {
+  "title": "Asia Minor ground squirrel",
+  "rev": 1314874565,
+  "at": "2026-12-18"
+ }
 }

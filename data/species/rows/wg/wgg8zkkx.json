@@ -9,5 +9,10 @@
  "sid": "wgg8zkkx",
  "sk": "taxon",
  "src": "legacy",
- "was": "claytonia-virginica"
+ "was": "claytonia-virginica",
+ "aboutFrom": {
+  "title": "Claytonia virginica",
+  "rev": 1372155848,
+  "at": "2026-12-18"
+ }
 }

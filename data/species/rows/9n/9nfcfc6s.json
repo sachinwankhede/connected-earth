@@ -9,5 +9,10 @@
  "sid": "9nfcfc6s",
  "sk": "taxon",
  "src": "legacy",
- "was": "amblyopsis-spelaea"
+ "was": "amblyopsis-spelaea",
+ "aboutFrom": {
+  "title": "Northern cavefish",
+  "rev": 1318212112,
+  "at": "2026-12-18"
+ }
 }

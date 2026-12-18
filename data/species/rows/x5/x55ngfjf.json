@@ -9,5 +9,10 @@
  "sid": "x55ngfjf",
  "sk": "taxon",
  "src": "legacy",
- "was": "kalmia-latifolia"
+ "was": "kalmia-latifolia",
+ "aboutFrom": {
+  "title": "Kalmia latifolia",
+  "rev": 1372418116,
+  "at": "2026-12-18"
+ }
 }

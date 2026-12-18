@@ -9,5 +9,10 @@
  "sid": "g8tgg8qd",
  "sk": "taxon",
  "src": "legacy",
- "was": "eupatorium-rotundifolium"
+ "was": "eupatorium-rotundifolium",
+ "aboutFrom": {
+  "title": "Eupatorium rotundifolium",
+  "rev": 1382008181,
+  "at": "2026-12-18"
+ }
 }

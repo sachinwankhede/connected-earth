@@ -11,5 +11,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "microcoleus"
+ "was": "microcoleus",
+ "aboutFrom": {
+  "title": "Biological soil crust",
+  "rev": 1385820212,
+  "at": "2026-12-18"
+ }
 }

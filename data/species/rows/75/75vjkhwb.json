@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Augochlorella pomoniella is a species of sweat bee in the family Halictidae.",
- "was": "augochlorella-pomoniella"
+ "was": "augochlorella-pomoniella",
+ "aboutFrom": {
+  "title": "Augochlorella pomoniella",
+  "rev": 1346358552,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "2f5fcvzf",
  "sk": "taxon",
  "src": "legacy",
- "was": "pandanus-tectorius"
+ "was": "pandanus-tectorius",
+ "aboutFrom": {
+  "title": "Pandanus tectorius",
+  "rev": 1391547012,
+  "at": "2026-12-18"
+ }
 }

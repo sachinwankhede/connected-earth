@@ -9,5 +9,10 @@
  "sid": "n3jd954q",
  "sk": "taxon",
  "src": "legacy",
- "was": "megacyllene-robiniae"
+ "was": "megacyllene-robiniae",
+ "aboutFrom": {
+  "title": "Megacyllene robiniae",
+  "rev": 1389815025,
+  "at": "2026-12-18"
+ }
 }

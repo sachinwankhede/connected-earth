@@ -9,5 +9,10 @@
  "sid": "j42rw7zp",
  "sk": "taxon",
  "src": "legacy",
- "was": "nucifraga-caryocatactes"
+ "was": "nucifraga-caryocatactes",
+ "aboutFrom": {
+  "title": "Eurasian nutcracker",
+  "rev": 1386481721,
+  "at": "2026-12-18"
+ }
 }

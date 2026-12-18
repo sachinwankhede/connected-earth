@@ -9,5 +9,10 @@
  "sid": "btqswh2q",
  "sk": "taxon",
  "src": "legacy",
- "was": "quercus-petraea"
+ "was": "quercus-petraea",
+ "aboutFrom": {
+  "title": "Quercus petraea",
+  "rev": 1381151304,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "sbqb7b8c",
  "sk": "taxon",
  "src": "legacy",
- "was": "equisetum-laevigatum"
+ "was": "equisetum-laevigatum",
+ "aboutFrom": {
+  "title": "Equisetum laevigatum",
+  "rev": 1297524723,
+  "at": "2026-12-18"
+ }
 }

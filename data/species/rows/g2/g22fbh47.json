@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The brown-tail moth is a moth of the family Erebidae. It is native to Europe, neighboring countries in Asia, and the north coast of Africa.",
- "was": "euproctis-chrysorrhoea"
+ "was": "euproctis-chrysorrhoea",
+ "aboutFrom": {
+  "title": "Euproctis chrysorrhoea",
+  "rev": 1387307508,
+  "at": "2026-12-18"
+ }
 }

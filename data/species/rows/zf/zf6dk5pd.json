@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Amorbia humerosana, the white-lined leafroller, is a species of moth of the family Tortricidae. It is found from the Gulf states to the northeastern United States and southeastern Canada.",
- "was": "amorbia-humerosana"
+ "was": "amorbia-humerosana",
+ "aboutFrom": {
+  "title": "Amorbia humerosana",
+  "rev": 1368692587,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "b8xw82x2",
  "sk": "taxon",
  "src": "legacy",
- "was": "nandinia-binotata"
+ "was": "nandinia-binotata",
+ "aboutFrom": {
+  "title": "African palm civet",
+  "rev": 1384639703,
+  "at": "2026-12-18"
+ }
 }

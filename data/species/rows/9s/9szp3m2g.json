@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "melanotaenia",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Melanotaenia",
+  "rev": 1380848240,
+  "at": "2026-12-18"
+ }
 }

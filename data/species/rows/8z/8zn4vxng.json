@@ -9,5 +9,10 @@
  "sid": "8zn4vxng",
  "sk": "taxon",
  "src": "legacy",
- "was": "cercopithecus-diana"
+ "was": "cercopithecus-diana",
+ "aboutFrom": {
+  "title": "Diana monkey",
+  "rev": 1387275014,
+  "at": "2026-12-18"
+ }
 }

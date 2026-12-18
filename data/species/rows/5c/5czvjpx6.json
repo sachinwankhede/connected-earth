@@ -10,5 +10,10 @@
  "sid": "5czvjpx6",
  "sk": "taxon",
  "src": "legacy",
- "was": "bison-bonasus"
+ "was": "bison-bonasus",
+ "aboutFrom": {
+  "title": "European bison",
+  "rev": 1390282273,
+  "at": "2026-12-18"
+ }
 }

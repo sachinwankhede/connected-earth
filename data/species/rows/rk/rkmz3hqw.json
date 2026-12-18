@@ -9,5 +9,10 @@
  "sid": "rkmz3hqw",
  "sk": "taxon",
  "src": "legacy",
- "was": "monarda-fistulosa"
+ "was": "monarda-fistulosa",
+ "aboutFrom": {
+  "title": "Monarda fistulosa",
+  "rev": 1306451047,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "398b2z2v",
  "sk": "taxon",
  "src": "legacy",
- "was": "verbesina-alternifolia"
+ "was": "verbesina-alternifolia",
+ "aboutFrom": {
+  "title": "Verbesina alternifolia",
+  "rev": 1299977856,
+  "at": "2026-12-18"
+ }
 }

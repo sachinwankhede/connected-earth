@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The western flycatcher is a small insectivorous bird in the family Tyrannidae.",
- "was": "empidonax-difficilis"
+ "was": "empidonax-difficilis",
+ "aboutFrom": {
+  "title": "Empidonax difficilis",
+  "rev": 1379824594,
+  "at": "2026-12-18"
+ }
 }

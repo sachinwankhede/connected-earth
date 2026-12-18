@@ -9,5 +9,10 @@
  "sid": "gxf97f53",
  "sk": "taxon",
  "src": "legacy",
- "was": "xylocopa-virginica"
+ "was": "xylocopa-virginica",
+ "aboutFrom": {
+  "title": "Xylocopa virginica",
+  "rev": 1390094112,
+  "at": "2026-12-18"
+ }
 }

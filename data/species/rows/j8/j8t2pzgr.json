@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Eriogonum pauciflorum is a common species of wild buckwheat on the Great Plains known by the common name few flowered buckwheat.",
- "was": "eriogonum-pauciflorum"
+ "was": "eriogonum-pauciflorum",
+ "aboutFrom": {
+  "title": "Eriogonum pauciflorum",
+  "rev": 1371509440,
+  "at": "2026-12-18"
+ }
 }

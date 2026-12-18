@@ -9,5 +9,10 @@
  "sid": "db2dr3qq",
  "sk": "taxon",
  "src": "legacy",
- "was": "juniperus-osteosperma"
+ "was": "juniperus-osteosperma",
+ "aboutFrom": {
+  "title": "Juniperus osteosperma",
+  "rev": 1386079845,
+  "at": "2026-12-18"
+ }
 }

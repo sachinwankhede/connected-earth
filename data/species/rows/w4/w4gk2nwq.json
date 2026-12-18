@@ -9,5 +9,10 @@
  "sid": "w4gk2nwq",
  "sk": "taxon",
  "src": "legacy",
- "was": "asplenium-pinnatifidum"
+ "was": "asplenium-pinnatifidum",
+ "aboutFrom": {
+  "title": "Asplenium pinnatifidum",
+  "rev": 1317627602,
+  "at": "2026-12-18"
+ }
 }

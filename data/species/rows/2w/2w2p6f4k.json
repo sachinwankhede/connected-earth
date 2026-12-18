@@ -9,5 +9,10 @@
  "sid": "2w2p6f4k",
  "sk": "taxon",
  "src": "legacy",
- "was": "genetta-genetta"
+ "was": "genetta-genetta",
+ "aboutFrom": {
+  "title": "Common genet",
+  "rev": 1389107270,
+  "at": "2026-12-18"
+ }
 }

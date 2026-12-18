@@ -9,5 +9,10 @@
  "sid": "xrmsqbhz",
  "sk": "taxon",
  "src": "legacy",
- "was": "anolis-fuscoauratus"
+ "was": "anolis-fuscoauratus",
+ "aboutFrom": {
+  "title": "Anolis fuscoauratus",
+  "rev": 1355086586,
+  "at": "2026-12-18"
+ }
 }

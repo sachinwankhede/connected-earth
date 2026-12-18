@@ -9,5 +9,10 @@
  "sid": "mjbbcvc7",
  "sk": "taxon",
  "src": "legacy",
- "was": "eschscholzia-lemmonii"
+ "was": "eschscholzia-lemmonii",
+ "aboutFrom": {
+  "title": "Eschscholzia lemmonii",
+  "rev": 1297741863,
+  "at": "2026-12-18"
+ }
 }

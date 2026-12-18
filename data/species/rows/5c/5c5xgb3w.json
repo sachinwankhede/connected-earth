@@ -9,5 +9,10 @@
  "sid": "5c5xgb3w",
  "sk": "taxon",
  "src": "legacy",
- "was": "mobula-alfredi"
+ "was": "mobula-alfredi",
+ "aboutFrom": {
+  "title": "Reef manta ray",
+  "rev": 1374816135,
+  "at": "2026-12-18"
+ }
 }

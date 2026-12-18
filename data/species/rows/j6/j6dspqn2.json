@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "asclepias-purpurascens"
+ "was": "asclepias-purpurascens",
+ "aboutFrom": {
+  "title": "Asclepias purpurascens",
+  "rev": 1378470511,
+  "at": "2026-12-18"
+ }
 }

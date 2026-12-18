@@ -9,5 +9,10 @@
  "sid": "w29nvfxs",
  "sk": "taxon",
  "src": "legacy",
- "was": "quercus-macrocarpa"
+ "was": "quercus-macrocarpa",
+ "aboutFrom": {
+  "title": "Quercus macrocarpa",
+  "rev": 1369230579,
+  "at": "2026-12-18"
+ }
 }

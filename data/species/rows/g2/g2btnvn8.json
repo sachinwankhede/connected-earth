@@ -9,5 +9,10 @@
  "sid": "g2btnvn8",
  "sk": "taxon",
  "src": "legacy",
- "was": "asclepias-lanceolata"
+ "was": "asclepias-lanceolata",
+ "aboutFrom": {
+  "title": "Asclepias lanceolata",
+  "rev": 1378665677,
+  "at": "2026-12-18"
+ }
 }

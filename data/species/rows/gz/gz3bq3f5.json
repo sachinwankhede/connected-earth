@@ -9,5 +9,10 @@
  "sid": "gz3bq3f5",
  "sk": "taxon",
  "src": "legacy",
- "was": "thelesperma-filifolium"
+ "was": "thelesperma-filifolium",
+ "aboutFrom": {
+  "title": "Thelesperma filifolium",
+  "rev": 1321738768,
+  "at": "2026-12-18"
+ }
 }

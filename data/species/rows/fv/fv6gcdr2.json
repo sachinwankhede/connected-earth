@@ -9,5 +9,10 @@
  "sid": "fv6gcdr2",
  "sk": "taxon",
  "src": "legacy",
- "was": "lemna-trisulca"
+ "was": "lemna-trisulca",
+ "aboutFrom": {
+  "title": "Lemna trisulca",
+  "rev": 1365198653,
+  "at": "2026-12-18"
+ }
 }

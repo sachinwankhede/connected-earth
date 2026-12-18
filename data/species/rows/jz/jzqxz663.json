@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Synanthedon pictipes, the lesser peachtree borer, is a moth of the family Sesiidae.",
- "was": "synanthedon-pictipes"
+ "was": "synanthedon-pictipes",
+ "aboutFrom": {
+  "title": "Synanthedon pictipes",
+  "rev": 1371984084,
+  "at": "2026-12-18"
+ }
 }

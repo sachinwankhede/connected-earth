@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Sporobolus alopecuroides is a species of grass known by the common name foxtail pricklegrass. It is native to Europe, the Middle East, and North Africa.",
- "was": "sporobolus-alopecuroides"
+ "was": "sporobolus-alopecuroides",
+ "aboutFrom": {
+  "title": "Sporobolus alopecuroides",
+  "rev": 1297901629,
+  "at": "2026-12-18"
+ }
 }

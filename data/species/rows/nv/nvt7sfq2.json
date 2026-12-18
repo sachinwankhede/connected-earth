@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Dryopteris intermedia, the intermediate wood fern or evergreen wood fern, is a perennial, evergreen wood fern native to eastern North America.",
- "was": "dryopteris-intermedia"
+ "was": "dryopteris-intermedia",
+ "aboutFrom": {
+  "title": "Dryopteris intermedia",
+  "rev": 1317389991,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "microtus-chrotorrhinus"
+ "was": "microtus-chrotorrhinus",
+ "aboutFrom": {
+  "title": "Microtus chrotorrhinus",
+  "rev": 1381774057,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "ophiophagus-hannah"
+ "was": "ophiophagus-hannah",
+ "aboutFrom": {
+  "title": "King cobra",
+  "rev": 1386607263,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "f4nmbvx6",
  "sk": "taxon",
  "src": "legacy",
- "was": "delphinium-tricorne"
+ "was": "delphinium-tricorne",
+ "aboutFrom": {
+  "title": "Delphinium tricorne",
+  "rev": 1316483055,
+  "at": "2026-12-18"
+ }
 }

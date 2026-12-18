@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Nepytia canosaria, the false hemlock looper, is a moth of the family Geometridae. The species was first described by Francis Walker in 1863.",
- "was": "nepytia-canosaria"
+ "was": "nepytia-canosaria",
+ "aboutFrom": {
+  "title": "Nepytia canosaria",
+  "rev": 1347580476,
+  "at": "2026-12-18"
+ }
 }

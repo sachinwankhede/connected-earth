@@ -9,5 +9,10 @@
  "sid": "nvv6h9wz",
  "sk": "taxon",
  "src": "legacy",
- "was": "stercorarius-maccormicki"
+ "was": "stercorarius-maccormicki",
+ "aboutFrom": {
+  "title": "South polar skua",
+  "rev": 1315180860,
+  "at": "2026-12-18"
+ }
 }

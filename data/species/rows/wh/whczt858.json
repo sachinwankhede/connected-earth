@@ -9,5 +9,10 @@
  "sid": "whczt858",
  "sk": "taxon",
  "src": "legacy",
- "was": "taurotragus-oryx"
+ "was": "taurotragus-oryx",
+ "aboutFrom": {
+  "title": "Common eland",
+  "rev": 1390249101,
+  "at": "2026-12-18"
+ }
 }

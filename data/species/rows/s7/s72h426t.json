@@ -9,5 +9,10 @@
  "sid": "s72h426t",
  "sk": "taxon",
  "src": "legacy",
- "was": "acacia-aneura"
+ "was": "acacia-aneura",
+ "aboutFrom": {
+  "title": "Acacia aneura",
+  "rev": 1387904720,
+  "at": "2026-12-18"
+ }
 }

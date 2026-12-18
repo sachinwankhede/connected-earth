@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Vaccinium caesariense is a Vaccinium species native to the Eastern United States.",
- "was": "vaccinium-caesariense"
+ "was": "vaccinium-caesariense",
+ "aboutFrom": {
+  "title": "Vaccinium caesariense",
+  "rev": 1364987226,
+  "at": "2026-12-18"
+ }
 }

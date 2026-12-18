@@ -9,5 +9,10 @@
  "sid": "cbdrmrm5",
  "sk": "taxon",
  "src": "legacy",
- "was": "ficus-carica"
+ "was": "ficus-carica",
+ "aboutFrom": {
+  "title": "Ficus carica",
+  "rev": 1390071161,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "wzmxtcs9",
  "sk": "taxon",
  "src": "legacy",
- "was": "erigeron-linearis"
+ "was": "erigeron-linearis",
+ "aboutFrom": {
+  "title": "Erigeron linearis",
+  "rev": 1316785362,
+  "at": "2026-12-18"
+ }
 }

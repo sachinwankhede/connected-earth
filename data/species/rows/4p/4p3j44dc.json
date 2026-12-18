@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Juglans nigra, the eastern American black walnut, is a species of deciduous tree in the walnut family, Juglandaceae, native to central and eastern North America, growing mostly in riparian zones.",
- "was": "juglans-nigra"
+ "was": "juglans-nigra",
+ "aboutFrom": {
+  "title": "Juglans nigra",
+  "rev": 1391856524,
+  "at": "2026-12-18"
+ }
 }

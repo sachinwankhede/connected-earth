@@ -9,5 +9,10 @@
  "sid": "jct53ths",
  "sk": "taxon",
  "src": "legacy",
- "was": "ribes-montigenum"
+ "was": "ribes-montigenum",
+ "aboutFrom": {
+  "title": "Ribes montigenum",
+  "rev": 1374482211,
+  "at": "2026-12-18"
+ }
 }

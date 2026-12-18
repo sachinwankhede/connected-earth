@@ -9,5 +9,10 @@
  "sid": "hrftz23w",
  "sk": "taxon",
  "src": "legacy",
- "was": "salvia-elegans"
+ "was": "salvia-elegans",
+ "aboutFrom": {
+  "title": "Salvia elegans",
+  "rev": 1391522834,
+  "at": "2026-12-18"
+ }
 }

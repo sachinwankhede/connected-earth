@@ -9,5 +9,10 @@
  "sid": "tkwvskw5",
  "sk": "taxon",
  "src": "legacy",
- "was": "ursus-thibetanus"
+ "was": "ursus-thibetanus",
+ "aboutFrom": {
+  "title": "Asian black bear",
+  "rev": 1391884779,
+  "at": "2026-12-18"
+ }
 }

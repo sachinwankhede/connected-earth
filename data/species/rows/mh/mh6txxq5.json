@@ -10,5 +10,10 @@
  "sid": "mh6txxq5",
  "sk": "taxon",
  "src": "legacy",
- "was": "crassostrea-virginica"
+ "was": "crassostrea-virginica",
+ "aboutFrom": {
+  "title": "Eastern oyster",
+  "rev": 1390644188,
+  "at": "2026-12-18"
+ }
 }

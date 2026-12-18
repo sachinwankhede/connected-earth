@@ -9,5 +9,10 @@
  "sid": "2vvqch8p",
  "sk": "taxon",
  "src": "legacy",
- "was": "hyles-lineata"
+ "was": "hyles-lineata",
+ "aboutFrom": {
+  "title": "White-lined sphinx",
+  "rev": 1367005891,
+  "at": "2026-12-18"
+ }
 }

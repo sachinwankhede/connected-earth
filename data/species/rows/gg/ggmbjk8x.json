@@ -9,5 +9,10 @@
  "sid": "ggmbjk8x",
  "sk": "taxon",
  "src": "legacy",
- "was": "platalea-leucorodia"
+ "was": "platalea-leucorodia",
+ "aboutFrom": {
+  "title": "Eurasian spoonbill",
+  "rev": 1386933671,
+  "at": "2026-12-18"
+ }
 }

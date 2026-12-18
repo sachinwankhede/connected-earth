@@ -9,5 +9,10 @@
  "sid": "s77c358q",
  "sk": "taxon",
  "src": "legacy",
- "was": "astragalus-purshii"
+ "was": "astragalus-purshii",
+ "aboutFrom": {
+  "title": "Astragalus purshii",
+  "rev": 1329390511,
+  "at": "2026-12-18"
+ }
 }

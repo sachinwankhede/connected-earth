@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Mikania scandens is a species of flowering plant in the family Asteraceae. Its common names include climbing hempvine, climbing hempweed, and louse-plaster.",
- "was": "mikania-scandens"
+ "was": "mikania-scandens",
+ "aboutFrom": {
+  "title": "Mikania scandens",
+  "rev": 1328036488,
+  "at": "2026-12-18"
+ }
 }

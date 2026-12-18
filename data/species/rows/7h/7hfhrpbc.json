@@ -9,5 +9,10 @@
  "sid": "7hfhrpbc",
  "sk": "taxon",
  "src": "legacy",
- "was": "felis-silvestris"
+ "was": "felis-silvestris",
+ "aboutFrom": {
+  "title": "European wildcat",
+  "rev": 1391887865,
+  "at": "2026-12-18"
+ }
 }

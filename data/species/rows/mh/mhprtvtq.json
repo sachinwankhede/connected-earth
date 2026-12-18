@@ -9,5 +9,10 @@
  "sid": "mhprtvtq",
  "sk": "taxon",
  "src": "legacy",
- "was": "hypogeomys-antimena"
+ "was": "hypogeomys-antimena",
+ "aboutFrom": {
+  "title": "Malagasy giant rat",
+  "rev": 1379549447,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "dendrolagus-bennettianus"
+ "was": "dendrolagus-bennettianus",
+ "aboutFrom": {
+  "title": "Bennett's tree-kangaroo",
+  "rev": 1389055198,
+  "at": "2026-12-18"
+ }
 }

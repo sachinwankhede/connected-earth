@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Asclepias arenaria, sand milkweed, is a species of milkweed that grows in the central US and northern Mexico.",
- "was": "asclepias-arenaria"
+ "was": "asclepias-arenaria",
+ "aboutFrom": {
+  "title": "Asclepias arenaria",
+  "rev": 1366279647,
+  "at": "2026-12-18"
+ }
 }

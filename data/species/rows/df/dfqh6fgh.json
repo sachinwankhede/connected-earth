@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The ruffed grouse is a medium-sized grouse occurring in forests from the Appalachian Mountains across Canada to Alaska. It is the most widely distributed game bird in North America.",
- "was": "bonasa-umbellus"
+ "was": "bonasa-umbellus",
+ "aboutFrom": {
+  "title": "Bonasa umbellus",
+  "rev": 1391465701,
+  "at": "2026-12-18"
+ }
 }

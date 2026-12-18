@@ -9,5 +9,10 @@
  "sid": "84t5sksz",
  "sk": "taxon",
  "src": "legacy",
- "was": "varanus-varius"
+ "was": "varanus-varius",
+ "aboutFrom": {
+  "title": "Lace monitor",
+  "rev": 1389765047,
+  "at": "2026-12-18"
+ }
 }

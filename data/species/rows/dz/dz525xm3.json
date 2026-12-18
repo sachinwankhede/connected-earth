@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Salix scouleriana is a species of willow native to northwestern North America.",
- "was": "salix-scouleriana"
+ "was": "salix-scouleriana",
+ "aboutFrom": {
+  "title": "Salix scouleriana",
+  "rev": 1390405351,
+  "at": "2026-12-18"
+ }
 }

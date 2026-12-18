@@ -9,5 +9,10 @@
  "sid": "c868bnp2",
  "sk": "taxon",
  "src": "legacy",
- "was": "ptilinopus-greyi"
+ "was": "ptilinopus-greyi",
+ "aboutFrom": {
+  "title": "Red-bellied fruit dove",
+  "rev": 1314699232,
+  "at": "2026-12-18"
+ }
 }

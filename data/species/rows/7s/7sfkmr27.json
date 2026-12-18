@@ -10,5 +10,10 @@
  "sid": "7sfkmr27",
  "sk": "taxon",
  "src": "legacy",
- "was": "cedrus-libani"
+ "was": "cedrus-libani",
+ "aboutFrom": {
+  "title": "Cedrus libani",
+  "rev": 1388429364,
+  "at": "2026-12-18"
+ }
 }

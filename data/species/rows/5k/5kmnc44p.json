@@ -11,5 +11,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "leymus",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Leymus",
+  "rev": 1262934413,
+  "at": "2026-12-18"
+ }
 }

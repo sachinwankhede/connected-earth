@@ -9,5 +9,10 @@
  "sid": "nkk4zdzf",
  "sk": "taxon",
  "src": "legacy",
- "was": "lagothrix-lagothricha"
+ "was": "lagothrix-lagothricha",
+ "aboutFrom": {
+  "title": "Brown woolly monkey",
+  "rev": 1377853544,
+  "at": "2026-12-18"
+ }
 }

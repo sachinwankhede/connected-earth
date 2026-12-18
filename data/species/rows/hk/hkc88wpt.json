@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Geranium molle, the dove's-foot crane's-bill or dovesfoot geranium, is an annual herbaceous plant of the family Geraniaceae.",
- "was": "geranium-molle"
+ "was": "geranium-molle",
+ "aboutFrom": {
+  "title": "Geranium molle",
+  "rev": 1386525902,
+  "at": "2026-12-18"
+ }
 }

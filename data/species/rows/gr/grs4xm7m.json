@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "dunaliella"
+ "was": "dunaliella",
+ "aboutFrom": {
+  "title": "Dunaliella",
+  "rev": 1368877100,
+  "at": "2026-12-18"
+ }
 }

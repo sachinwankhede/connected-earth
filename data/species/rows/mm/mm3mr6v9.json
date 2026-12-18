@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Stellaria pubera, commonly called the star chickweed, is a spring-flowering plant in the carnation family Caryophyllaceae, native to the eastern United States.",
- "was": "stellaria-pubera"
+ "was": "stellaria-pubera",
+ "aboutFrom": {
+  "title": "Stellaria pubera",
+  "rev": 1390341048,
+  "at": "2026-12-18"
+ }
 }

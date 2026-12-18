@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lilium michauxii, commonly known as the Carolina lily, can be found in the southeastern United States from southern Virginia in the north to the Florida Panhandle in the south to eastern Texas in the…",
- "was": "lilium-michauxii"
+ "was": "lilium-michauxii",
+ "aboutFrom": {
+  "title": "Lilium michauxii",
+  "rev": 1365208897,
+  "at": "2026-12-18"
+ }
 }

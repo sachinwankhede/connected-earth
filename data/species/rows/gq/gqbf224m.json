@@ -9,5 +9,10 @@
  "sid": "gqbf224m",
  "sk": "taxon",
  "src": "legacy",
- "was": "vaccinium-reticulatum"
+ "was": "vaccinium-reticulatum",
+ "aboutFrom": {
+  "title": "Vaccinium reticulatum",
+  "rev": 1371373214,
+  "at": "2026-12-18"
+ }
 }

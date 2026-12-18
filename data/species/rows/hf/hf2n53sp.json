@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Berberis thunbergii, the Japanese barberry, Thunberg's barberry, or red barberry, is a species of flowering plant in the barberry family Berberidaceae, native to Japan and eastern Asia, though widely…",
- "was": "berberis-thunbergii"
+ "was": "berberis-thunbergii",
+ "aboutFrom": {
+  "title": "Berberis thunbergii",
+  "rev": 1360311190,
+  "at": "2026-12-18"
+ }
 }

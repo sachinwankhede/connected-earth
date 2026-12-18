@@ -9,5 +9,10 @@
  "sid": "3vbr3g9b",
  "sk": "taxon",
  "src": "legacy",
- "was": "dacryodes-edulis"
+ "was": "dacryodes-edulis",
+ "aboutFrom": {
+  "title": "Dacryodes edulis",
+  "rev": 1390276833,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Centaurea solstitialis, the yellow star-thistle, is a species of thorny plant in the genus Centaurea, which is part of the family Asteraceae.",
- "was": "centaurea-solstitialis"
+ "was": "centaurea-solstitialis",
+ "aboutFrom": {
+  "title": "Centaurea solstitialis",
+  "rev": 1368642139,
+  "at": "2026-12-18"
+ }
 }

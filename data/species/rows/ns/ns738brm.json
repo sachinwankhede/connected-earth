@@ -9,5 +9,10 @@
  "sid": "ns738brm",
  "sk": "taxon",
  "src": "legacy",
- "was": "porphyrio-hochstetteri"
+ "was": "porphyrio-hochstetteri",
+ "aboutFrom": {
+  "title": "Takahē",
+  "rev": 1388903864,
+  "at": "2026-12-18"
+ }
 }

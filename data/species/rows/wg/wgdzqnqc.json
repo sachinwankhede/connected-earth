@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Arctostaphylos nummularia is a species of manzanita known by the common names glossyleaf manzanita, dwarf manzanita and Fort Bragg manzanita.",
- "was": "arctostaphylos-nummularia"
+ "was": "arctostaphylos-nummularia",
+ "aboutFrom": {
+  "title": "Arctostaphylos nummularia",
+  "rev": 1329729936,
+  "at": "2026-12-18"
+ }
 }

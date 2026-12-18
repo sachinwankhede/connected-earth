@@ -9,5 +9,10 @@
  "sid": "mv8qvs7p",
  "sk": "taxon",
  "src": "legacy",
- "was": "bertholletia-excelsa"
+ "was": "bertholletia-excelsa",
+ "aboutFrom": {
+  "title": "Brazil nut",
+  "rev": 1389565453,
+  "at": "2026-12-18"
+ }
 }

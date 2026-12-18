@@ -9,5 +9,10 @@
  "sid": "nwfcsb3b",
  "sk": "taxon",
  "src": "legacy",
- "was": "bubalus-bubalis"
+ "was": "bubalus-bubalis",
+ "aboutFrom": {
+  "title": "Water buffalo",
+  "rev": 1392071678,
+  "at": "2026-12-18"
+ }
 }

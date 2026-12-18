@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Solanum emulans, commonly known as eastern black nightshade, is a species of flowering plant in the family Solanaceae.",
- "was": "solanum-emulans"
+ "was": "solanum-emulans",
+ "aboutFrom": {
+  "title": "Solanum emulans",
+  "rev": 1282277303,
+  "at": "2026-12-18"
+ }
 }

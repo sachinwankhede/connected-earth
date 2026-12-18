@@ -10,5 +10,10 @@
  "sid": "qprv7xjt",
  "sk": "taxon",
  "src": "legacy",
- "was": "triaenodon-obesus"
+ "was": "triaenodon-obesus",
+ "aboutFrom": {
+  "title": "Whitetip reef shark",
+  "rev": 1366793850,
+  "at": "2026-12-18"
+ }
 }

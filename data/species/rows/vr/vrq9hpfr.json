@@ -9,5 +9,10 @@
  "sid": "vrq9hpfr",
  "sk": "taxon",
  "src": "legacy",
- "was": "heliotropium-curassavicum"
+ "was": "heliotropium-curassavicum",
+ "aboutFrom": {
+  "title": "Heliotropium curassavicum",
+  "rev": 1378616395,
+  "at": "2026-12-18"
+ }
 }

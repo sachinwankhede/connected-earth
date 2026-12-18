@@ -9,5 +9,10 @@
  "sid": "xwn8xttq",
  "sk": "taxon",
  "src": "legacy",
- "was": "cardinalis-cardinalis"
+ "was": "cardinalis-cardinalis",
+ "aboutFrom": {
+  "title": "Cardinalis cardinalis",
+  "rev": 1387406720,
+  "at": "2026-12-18"
+ }
 }

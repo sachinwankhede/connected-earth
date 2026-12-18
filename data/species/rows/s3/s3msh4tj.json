@@ -9,5 +9,10 @@
  "sid": "s3msh4tj",
  "sk": "taxon",
  "src": "legacy",
- "was": "microtus-ochrogaster"
+ "was": "microtus-ochrogaster",
+ "aboutFrom": {
+  "title": "Prairie vole",
+  "rev": 1368887882,
+  "at": "2026-12-18"
+ }
 }

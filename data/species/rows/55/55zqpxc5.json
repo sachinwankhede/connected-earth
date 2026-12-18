@@ -9,5 +9,10 @@
  "sid": "55zqpxc5",
  "sk": "taxon",
  "src": "legacy",
- "was": "sigmodon-hispidus"
+ "was": "sigmodon-hispidus",
+ "aboutFrom": {
+  "title": "Sigmodon hispidus",
+  "rev": 1376363675,
+  "at": "2026-12-18"
+ }
 }

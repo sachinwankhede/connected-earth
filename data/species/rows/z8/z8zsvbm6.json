@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The common collared lizard, also commonly called eastern collared lizard, Oklahoma collared lizard, mountain boomer, yellow-headed collared lizard, and collared lizard, is a North American species of…",
- "was": "crotaphytus-collaris"
+ "was": "crotaphytus-collaris",
+ "aboutFrom": {
+  "title": "Common collared lizard",
+  "rev": 1384619873,
+  "at": "2026-12-18"
+ }
 }

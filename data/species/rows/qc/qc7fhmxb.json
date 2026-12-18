@@ -9,5 +9,10 @@
  "sid": "qc7fhmxb",
  "sk": "taxon",
  "src": "legacy",
- "was": "metroxylon-sagu"
+ "was": "metroxylon-sagu",
+ "aboutFrom": {
+  "title": "Metroxylon sagu",
+  "rev": 1314379377,
+  "at": "2026-12-18"
+ }
 }

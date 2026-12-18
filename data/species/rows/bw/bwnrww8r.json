@@ -9,5 +9,10 @@
  "sid": "bwnrww8r",
  "sk": "taxon",
  "src": "legacy",
- "was": "castilleja-exserta"
+ "was": "castilleja-exserta",
+ "aboutFrom": {
+  "title": "Castilleja exserta",
+  "rev": 1297740316,
+  "at": "2026-12-18"
+ }
 }

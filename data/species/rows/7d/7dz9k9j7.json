@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Berteroa incana is a species of flowering plant in the mustard family, Brassicaceae. Its common names include hoary alyssum, false hoary madwort, hoary berteroa, and hoary alison.",
- "was": "berteroa-incana"
+ "was": "berteroa-incana",
+ "aboutFrom": {
+  "title": "Berteroa incana",
+  "rev": 1383141040,
+  "at": "2026-12-18"
+ }
 }

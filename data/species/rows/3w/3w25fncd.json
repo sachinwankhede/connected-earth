@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Eriogonum brachypodum is a species of wild buckwheat known by the common name Parry's buckwheat.",
- "was": "eriogonum-brachypodum"
+ "was": "eriogonum-brachypodum",
+ "aboutFrom": {
+  "title": "Eriogonum brachypodum",
+  "rev": 1372027288,
+  "at": "2026-12-18"
+ }
 }

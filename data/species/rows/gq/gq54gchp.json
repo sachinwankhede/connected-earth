@@ -9,5 +9,10 @@
  "sid": "gq54gchp",
  "sk": "taxon",
  "src": "legacy",
- "was": "chaoborus-edulis"
+ "was": "chaoborus-edulis",
+ "aboutFrom": {
+  "title": "Chaoborus edulis",
+  "rev": 1250513232,
+  "at": "2026-12-18"
+ }
 }

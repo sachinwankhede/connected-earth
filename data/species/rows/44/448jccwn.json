@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The lesser scaup is a small North American diving duck that migrates south as far as Central America in winter.",
- "was": "aythya-affinis"
+ "was": "aythya-affinis",
+ "aboutFrom": {
+  "title": "Aythya affinis",
+  "rev": 1356839610,
+  "at": "2026-12-18"
+ }
 }

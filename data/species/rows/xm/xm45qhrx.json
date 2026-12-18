@@ -9,5 +9,10 @@
  "sid": "xm45qhrx",
  "sk": "taxon",
  "src": "legacy",
- "was": "birgus-latro"
+ "was": "birgus-latro",
+ "aboutFrom": {
+  "title": "Coconut crab",
+  "rev": 1391318575,
+  "at": "2026-12-18"
+ }
 }

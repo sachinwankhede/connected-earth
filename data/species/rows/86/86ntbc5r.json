@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Juglans californica, the California black walnut, also called the California walnut, or the Southern California black walnut, is a large shrub or small tree (about 20–49 feet (6.1–14.9 m)) of the…",
- "was": "juglans-californica"
+ "was": "juglans-californica",
+ "aboutFrom": {
+  "title": "Juglans californica",
+  "rev": 1371426436,
+  "at": "2026-12-18"
+ }
 }

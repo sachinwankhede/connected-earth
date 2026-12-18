@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Megachile parallela is a species of bee in the family Megachilidae. It was described by Smith in 1853.",
- "was": "megachile-parallela"
+ "was": "megachile-parallela",
+ "aboutFrom": {
+  "title": "Megachile parallela",
+  "rev": 968507525,
+  "at": "2026-12-18"
+ }
 }

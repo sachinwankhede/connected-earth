@@ -9,5 +9,10 @@
  "sid": "6j6mfbw8",
  "sk": "taxon",
  "src": "legacy",
- "was": "pycnopodia-helianthoides"
+ "was": "pycnopodia-helianthoides",
+ "aboutFrom": {
+  "title": "Pycnopodia helianthoides",
+  "rev": 1390661482,
+  "at": "2026-12-18"
+ }
 }

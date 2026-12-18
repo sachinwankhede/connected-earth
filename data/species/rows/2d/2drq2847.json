@@ -9,5 +9,10 @@
  "sid": "2drq2847",
  "sk": "taxon",
  "src": "legacy",
- "was": "zonotrichia-capensis"
+ "was": "zonotrichia-capensis",
+ "aboutFrom": {
+  "title": "Rufous-collared sparrow",
+  "rev": 1369165370,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "np9dd89g",
  "sk": "taxon",
  "src": "legacy",
- "was": "varanus-niloticus"
+ "was": "varanus-niloticus",
+ "aboutFrom": {
+  "title": "Nile monitor",
+  "rev": 1387340813,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "xwm7r8cq",
  "sk": "taxon",
  "src": "legacy",
- "was": "lomatium-foeniculaceum"
+ "was": "lomatium-foeniculaceum",
+ "aboutFrom": {
+  "title": "Lomatium foeniculaceum",
+  "rev": 1364516745,
+  "at": "2026-12-18"
+ }
 }

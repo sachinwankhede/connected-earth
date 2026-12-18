@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Triphysaria eriantha is a species of flowering plant in the family Orobanchaceae, known by the common names johnny-tuck and butter-and-eggs.",
- "was": "triphysaria-eriantha"
+ "was": "triphysaria-eriantha",
+ "aboutFrom": {
+  "title": "Triphysaria eriantha",
+  "rev": 1159028648,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Eriogonum latifolium is a species of wild buckwheat known by the common names seaside buckwheat and coast buckwheat.",
- "was": "eriogonum-latifolium"
+ "was": "eriogonum-latifolium",
+ "aboutFrom": {
+  "title": "Eriogonum latifolium",
+  "rev": 1389846502,
+  "at": "2026-12-18"
+ }
 }

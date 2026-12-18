@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Scirpus microcarpus is a species of flowering plant in the sedge family known by the common names panicled bulrush, smallfruit bulrush, and barberpole bulrush.",
- "was": "scirpus-microcarpus"
+ "was": "scirpus-microcarpus",
+ "aboutFrom": {
+  "title": "Scirpus microcarpus",
+  "rev": 1297746686,
+  "at": "2026-12-18"
+ }
 }

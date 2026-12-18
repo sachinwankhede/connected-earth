@@ -10,5 +10,10 @@
  "sid": "9m2rvwhh",
  "sk": "taxon",
  "src": "legacy",
- "was": "addax-nasomaculatus"
+ "was": "addax-nasomaculatus",
+ "aboutFrom": {
+  "title": "Addax",
+  "rev": 1387347552,
+  "at": "2026-12-18"
+ }
 }

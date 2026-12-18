@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Erodium cicutarium, also known as common stork's-bill, redstem filaree, redstem stork's bill or pinweed, is a herbaceous annual – or in warm climates, biennial – member of the family Geraniaceae of…",
- "was": "erodium-cicutarium"
+ "was": "erodium-cicutarium",
+ "aboutFrom": {
+  "title": "Erodium cicutarium",
+  "rev": 1361851508,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "qhqdbhst",
  "sk": "taxon",
  "src": "legacy",
- "was": "dacelo-novaeguineae"
+ "was": "dacelo-novaeguineae",
+ "aboutFrom": {
+  "title": "Laughing kookaburra",
+  "rev": 1380597995,
+  "at": "2026-12-18"
+ }
 }

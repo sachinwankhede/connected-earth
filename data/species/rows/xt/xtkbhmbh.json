@@ -9,5 +9,10 @@
  "sid": "xtkbhmbh",
  "sk": "taxon",
  "src": "legacy",
- "was": "kaloula-pulchra"
+ "was": "kaloula-pulchra",
+ "aboutFrom": {
+  "title": "Banded bullfrog",
+  "rev": 1369096970,
+  "at": "2026-12-18"
+ }
 }

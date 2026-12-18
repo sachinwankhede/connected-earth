@@ -9,5 +9,10 @@
  "sid": "vk44cpsm",
  "sk": "taxon",
  "src": "legacy",
- "was": "mycteria-leucocephala"
+ "was": "mycteria-leucocephala",
+ "aboutFrom": {
+  "title": "Painted stork",
+  "rev": 1388541202,
+  "at": "2026-12-18"
+ }
 }

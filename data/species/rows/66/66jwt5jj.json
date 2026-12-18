@@ -9,5 +9,10 @@
  "sid": "66jwt5jj",
  "sk": "taxon",
  "src": "legacy",
- "was": "rissa-tridactyla"
+ "was": "rissa-tridactyla",
+ "aboutFrom": {
+  "title": "Black-legged kittiwake",
+  "rev": 1386471851,
+  "at": "2026-12-18"
+ }
 }

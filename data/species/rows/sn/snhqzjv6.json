@@ -9,5 +9,10 @@
  "sid": "snhqzjv6",
  "sk": "taxon",
  "src": "legacy",
- "was": "erythrina-herbacea"
+ "was": "erythrina-herbacea",
+ "aboutFrom": {
+  "title": "Erythrina herbacea",
+  "rev": 1327001296,
+  "at": "2026-12-18"
+ }
 }

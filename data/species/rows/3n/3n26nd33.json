@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "chironomidae",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Chironomidae",
+  "rev": 1383385151,
+  "at": "2026-12-18"
+ }
 }

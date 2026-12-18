@@ -9,5 +9,10 @@
  "sid": "bb32gjkf",
  "sk": "taxon",
  "src": "legacy",
- "was": "pterocles-coronatus"
+ "was": "pterocles-coronatus",
+ "aboutFrom": {
+  "title": "Crowned sandgrouse",
+  "rev": 1386993632,
+  "at": "2026-12-18"
+ }
 }

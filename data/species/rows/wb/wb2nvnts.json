@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Iris cristata (also known as dwarf crested iris and crested iris) is a species in the genus Iris, and is part of the subgenus of Limniris.",
- "was": "iris-cristata"
+ "was": "iris-cristata",
+ "aboutFrom": {
+  "title": "Iris cristata",
+  "rev": 1380687005,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "dnzjt764",
  "sk": "taxon",
  "src": "legacy",
- "was": "phlox-divaricata"
+ "was": "phlox-divaricata",
+ "aboutFrom": {
+  "title": "Phlox divaricata",
+  "rev": 1354931100,
+  "at": "2026-12-18"
+ }
 }

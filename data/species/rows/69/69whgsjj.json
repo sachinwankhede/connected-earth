@@ -9,5 +9,10 @@
  "sid": "69whgsjj",
  "sk": "taxon",
  "src": "legacy",
- "was": "erythemis-simplicicollis"
+ "was": "erythemis-simplicicollis",
+ "aboutFrom": {
+  "title": "Eastern pondhawk",
+  "rev": 1388473918,
+  "at": "2026-12-18"
+ }
 }

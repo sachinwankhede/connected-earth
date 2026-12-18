@@ -9,5 +9,10 @@
  "sid": "962k9dkw",
  "sk": "taxon",
  "src": "legacy",
- "was": "haliaeetus-sanfordi"
+ "was": "haliaeetus-sanfordi",
+ "aboutFrom": {
+  "title": "Sanford's sea eagle",
+  "rev": 1380009913,
+  "at": "2026-12-18"
+ }
 }

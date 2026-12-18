@@ -9,5 +9,10 @@
  "sid": "g5nc7mpb",
  "sk": "taxon",
  "src": "legacy",
- "was": "sylvilagus-bachmani"
+ "was": "sylvilagus-bachmani",
+ "aboutFrom": {
+  "title": "Brush rabbit",
+  "rev": 1321321279,
+  "at": "2026-12-18"
+ }
 }

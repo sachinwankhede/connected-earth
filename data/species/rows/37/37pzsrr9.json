@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Solidago rugosa, commonly called the wrinkleleaf goldenrod or rough-stemmed goldenrod, is a species of flowering plant in the family Asteraceae.",
- "was": "solidago-rugosa"
+ "was": "solidago-rugosa",
+ "aboutFrom": {
+  "title": "Solidago rugosa",
+  "rev": 1389454127,
+  "at": "2026-12-18"
+ }
 }

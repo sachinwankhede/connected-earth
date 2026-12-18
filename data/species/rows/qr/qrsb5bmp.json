@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Sphecodes davisii is a species of sweat bee in the family Halictidae.",
- "was": "sphecodes-davisii"
+ "was": "sphecodes-davisii",
+ "aboutFrom": {
+  "title": "Sphecodes davisii",
+  "rev": 1185778268,
+  "at": "2026-12-18"
+ }
 }

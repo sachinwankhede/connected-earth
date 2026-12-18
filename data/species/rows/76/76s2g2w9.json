@@ -9,5 +9,10 @@
  "sid": "76s2g2w9",
  "sk": "taxon",
  "src": "legacy",
- "was": "pan-troglodytes"
+ "was": "pan-troglodytes",
+ "aboutFrom": {
+  "title": "Chimpanzee",
+  "rev": 1392108352,
+  "at": "2026-12-18"
+ }
 }

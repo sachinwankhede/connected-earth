@@ -10,5 +10,10 @@
  "sid": "wfjdnkqw",
  "sk": "taxon",
  "src": "legacy",
- "was": "pinus-pumila"
+ "was": "pinus-pumila",
+ "aboutFrom": {
+  "title": "Pinus pumila",
+  "rev": 1381824400,
+  "at": "2026-12-18"
+ }
 }

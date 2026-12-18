@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Nathalis iole, the dainty sulphur or dwarf yellow, is a North American butterfly in the family Pieridae.",
- "was": "nathalis-iole"
+ "was": "nathalis-iole",
+ "aboutFrom": {
+  "title": "Nathalis iole",
+  "rev": 1390341912,
+  "at": "2026-12-18"
+ }
 }

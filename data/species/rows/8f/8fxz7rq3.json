@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex gholsonii, common name Gholson's sedge, is a plant species native to Florida, Georgia, Alabama, North Carolina and South Carolina.",
- "was": "carex-gholsonii"
+ "was": "carex-gholsonii",
+ "aboutFrom": {
+  "title": "Carex gholsonii",
+  "rev": 1390174325,
+  "at": "2026-12-18"
+ }
 }

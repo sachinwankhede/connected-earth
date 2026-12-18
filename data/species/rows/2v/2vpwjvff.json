@@ -9,5 +9,10 @@
  "sid": "2vpwjvff",
  "sk": "taxon",
  "src": "legacy",
- "was": "erynnis-icelus"
+ "was": "erynnis-icelus",
+ "aboutFrom": {
+  "title": "Erynnis icelus",
+  "rev": 1247946013,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "ww3b3q59",
  "sk": "taxon",
  "src": "legacy",
- "was": "polygonia-faunus"
+ "was": "polygonia-faunus",
+ "aboutFrom": {
+  "title": "Polygonia faunus",
+  "rev": 1383376946,
+  "at": "2026-12-18"
+ }
 }

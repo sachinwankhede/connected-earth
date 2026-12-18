@@ -9,5 +9,10 @@
  "sid": "bkmx6t3g",
  "sk": "taxon",
  "src": "legacy",
- "was": "collomia-linearis"
+ "was": "collomia-linearis",
+ "aboutFrom": {
+  "title": "Collomia linearis",
+  "rev": 1365614845,
+  "at": "2026-12-18"
+ }
 }

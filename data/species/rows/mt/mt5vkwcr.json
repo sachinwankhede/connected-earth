@@ -9,5 +9,10 @@
  "sid": "mt5vkwcr",
  "sk": "taxon",
  "src": "legacy",
- "was": "artemisiospiza-nevadensis"
+ "was": "artemisiospiza-nevadensis",
+ "aboutFrom": {
+  "title": "Artemisiospiza nevadensis",
+  "rev": 1354185138,
+  "at": "2026-12-18"
+ }
 }

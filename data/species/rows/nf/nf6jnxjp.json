@@ -9,5 +9,10 @@
  "sid": "nf6jnxjp",
  "sk": "taxon",
  "src": "legacy",
- "was": "maclura-pomifera"
+ "was": "maclura-pomifera",
+ "aboutFrom": {
+  "title": "Maclura pomifera",
+  "rev": 1380245431,
+  "at": "2026-12-18"
+ }
 }

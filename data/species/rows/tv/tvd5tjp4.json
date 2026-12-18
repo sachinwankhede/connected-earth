@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Helianthus divaricatus, commonly known as the rough sunflower, woodland sunflower, or rough woodland sunflower, is a North American species perennial herb in the family Asteraceae.",
- "was": "helianthus-divaricatus"
+ "was": "helianthus-divaricatus",
+ "aboutFrom": {
+  "title": "Helianthus divaricatus",
+  "rev": 1360695879,
+  "at": "2026-12-18"
+ }
 }

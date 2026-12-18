@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Apatelodes torrefacta, the spotted apatelodes, is a moth in the family Apatelodidae. The species was first described by Smith in 1797.",
- "was": "apatelodes-torrefacta"
+ "was": "apatelodes-torrefacta",
+ "aboutFrom": {
+  "title": "Apatelodes torrefacta",
+  "rev": 1344953812,
+  "at": "2026-12-18"
+ }
 }

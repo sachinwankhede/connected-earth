@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "macaria-brunneata"
+ "was": "macaria-brunneata",
+ "aboutFrom": {
+  "title": "Macaria brunneata",
+  "rev": 1092132696,
+  "at": "2026-12-18"
+ }
 }

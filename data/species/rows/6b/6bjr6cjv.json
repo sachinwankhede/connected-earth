@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Thymelicus lineola, known in Europe as the Essex skipper and in North America as the European skipper, is a species of butterfly in the family Hesperiidae.",
- "was": "thymelicus-lineola"
+ "was": "thymelicus-lineola",
+ "aboutFrom": {
+  "title": "Thymelicus lineola",
+  "rev": 1343384429,
+  "at": "2026-12-18"
+ }
 }

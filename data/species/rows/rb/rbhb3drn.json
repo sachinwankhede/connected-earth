@@ -9,5 +9,10 @@
  "sid": "rbhb3drn",
  "sk": "taxon",
  "src": "legacy",
- "was": "oncorhynchus-gorbuscha"
+ "was": "oncorhynchus-gorbuscha",
+ "aboutFrom": {
+  "title": "Pink salmon",
+  "rev": 1390973009,
+  "at": "2026-12-18"
+ }
 }

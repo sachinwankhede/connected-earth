@@ -9,5 +9,10 @@
  "sid": "j88stznr",
  "sk": "taxon",
  "src": "legacy",
- "was": "protopterus-aethiopicus"
+ "was": "protopterus-aethiopicus",
+ "aboutFrom": {
+  "title": "Marbled lungfish",
+  "rev": 1364191796,
+  "at": "2026-12-18"
+ }
 }

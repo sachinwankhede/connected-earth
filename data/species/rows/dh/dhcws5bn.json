@@ -9,5 +9,10 @@
  "sid": "dhcws5bn",
  "sk": "taxon",
  "src": "legacy",
- "was": "nothofagus-antarctica"
+ "was": "nothofagus-antarctica",
+ "aboutFrom": {
+  "title": "Nothofagus antarctica",
+  "rev": 1361568761,
+  "at": "2026-12-18"
+ }
 }

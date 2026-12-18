@@ -9,5 +9,10 @@
  "sid": "vtw67rq2",
  "sk": "taxon",
  "src": "legacy",
- "was": "sayornis-nigricans"
+ "was": "sayornis-nigricans",
+ "aboutFrom": {
+  "title": "Sayornis nigricans",
+  "rev": 1391438156,
+  "at": "2026-12-18"
+ }
 }

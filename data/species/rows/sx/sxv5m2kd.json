@@ -9,5 +9,10 @@
  "sid": "sxv5m2kd",
  "sk": "taxon",
  "src": "legacy",
- "was": "anolis-gundlachi"
+ "was": "anolis-gundlachi",
+ "aboutFrom": {
+  "title": "Anolis gundlachi",
+  "rev": 1357169281,
+  "at": "2026-12-18"
+ }
 }

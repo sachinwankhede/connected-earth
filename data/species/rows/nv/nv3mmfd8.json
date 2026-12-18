@@ -9,5 +9,10 @@
  "sid": "nv3mmfd8",
  "sk": "taxon",
  "src": "legacy",
- "was": "presbytis-thomasi"
+ "was": "presbytis-thomasi",
+ "aboutFrom": {
+  "title": "Thomas's langur",
+  "rev": 1344309247,
+  "at": "2026-12-18"
+ }
 }

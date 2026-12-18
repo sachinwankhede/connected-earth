@@ -9,5 +9,10 @@
  "sid": "73qnhvk5",
  "sk": "taxon",
  "src": "legacy",
- "was": "charina-bottae"
+ "was": "charina-bottae",
+ "aboutFrom": {
+  "title": "Charina bottae",
+  "rev": 1386293553,
+  "at": "2026-12-18"
+ }
 }

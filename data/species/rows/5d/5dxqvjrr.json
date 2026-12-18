@@ -11,5 +11,10 @@
  "stage": "pilot",
  "tl": 3,
  "was": "dendrobates-tinctorius",
- "wiki": "Dendrobates tinctorius"
+ "wiki": "Dendrobates tinctorius",
+ "aboutFrom": {
+  "title": "Dendrobates tinctorius",
+  "rev": 1380577798,
+  "at": "2026-12-18"
+ }
 }

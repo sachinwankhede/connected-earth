@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Viburnum plicatum is a species of flowering plant in the family Viburnaceae (formerly Caprifoliaceae), native to mainland China, Korea, Japan, and Taiwan.",
- "was": "viburnum-plicatum"
+ "was": "viburnum-plicatum",
+ "aboutFrom": {
+  "title": "Viburnum plicatum",
+  "rev": 1376546798,
+  "at": "2026-12-18"
+ }
 }

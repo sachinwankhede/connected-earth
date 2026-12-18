@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 4,
  "was": "panthera-tigris-sumatrae",
- "wiki": "Sumatran tiger"
+ "wiki": "Sumatran tiger",
+ "aboutFrom": {
+  "title": "Sumatran tiger",
+  "rev": 1387519080,
+  "at": "2026-12-18"
+ }
 }

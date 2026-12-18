@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Cornus rugosa, commonly called roundleaf dogwood or round-leaved dogwood, is a deciduous tree native to northern parts of the eastern and central United States and southern parts of central and…",
- "was": "cornus-rugosa"
+ "was": "cornus-rugosa",
+ "aboutFrom": {
+  "title": "Cornus rugosa",
+  "rev": 1372374369,
+  "at": "2026-12-18"
+ }
 }

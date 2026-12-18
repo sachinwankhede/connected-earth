@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Oxytropis lambertii commonly known as purple locoweed, Colorado locoweed, Lambert's crazy weed, or Lambert’s Locoweed is a species of flowering plant in the legume family.",
- "was": "oxytropis-lambertii"
+ "was": "oxytropis-lambertii",
+ "aboutFrom": {
+  "title": "Oxytropis lambertii",
+  "rev": 1358354448,
+  "at": "2026-12-18"
+ }
 }

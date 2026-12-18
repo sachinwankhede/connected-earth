@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Crinum asiaticum, commonly known as poison bulb, giant crinum lily, grand crinum lily, or spider lily, is a plant species widely planted in many warmer regions as an ornamental.",
- "was": "crinum-asiaticum"
+ "was": "crinum-asiaticum",
+ "aboutFrom": {
+  "title": "Crinum asiaticum",
+  "rev": 1376215591,
+  "at": "2026-12-18"
+ }
 }

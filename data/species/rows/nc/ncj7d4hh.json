@@ -9,5 +9,10 @@
  "sid": "ncj7d4hh",
  "sk": "taxon",
  "src": "legacy",
- "was": "cryptobranchus-alleganiensis-bishopi"
+ "was": "cryptobranchus-alleganiensis-bishopi",
+ "aboutFrom": {
+  "title": "Ozark hellbender",
+  "rev": 1382926823,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "chamaeleonidae",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Chameleon",
+  "rev": 1385820940,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "kjhfpbwb",
  "sk": "taxon",
  "src": "legacy",
- "was": "cynomys-ludovicianus"
+ "was": "cynomys-ludovicianus",
+ "aboutFrom": {
+  "title": "Cynomys ludovicianus",
+  "rev": 1391470601,
+  "at": "2026-12-18"
+ }
 }

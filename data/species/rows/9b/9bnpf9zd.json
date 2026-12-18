@@ -9,5 +9,10 @@
  "sid": "9bnpf9zd",
  "sk": "taxon",
  "src": "legacy",
- "was": "chrysanympha-formosa"
+ "was": "chrysanympha-formosa",
+ "aboutFrom": {
+  "title": "Chrysanympha formosa",
+  "rev": 1346193229,
+  "at": "2026-12-18"
+ }
 }

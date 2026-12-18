@@ -9,5 +9,10 @@
  "sid": "96k28n8f",
  "sk": "taxon",
  "src": "legacy",
- "was": "haematopus-ostralegus"
+ "was": "haematopus-ostralegus",
+ "aboutFrom": {
+  "title": "Eurasian oystercatcher",
+  "rev": 1386476350,
+  "at": "2026-12-18"
+ }
 }

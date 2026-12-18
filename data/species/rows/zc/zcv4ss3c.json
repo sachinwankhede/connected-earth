@@ -9,5 +9,10 @@
  "sid": "zcv4ss3c",
  "sk": "taxon",
  "src": "legacy",
- "was": "kobus-leche"
+ "was": "kobus-leche",
+ "aboutFrom": {
+  "title": "Southern lechwe",
+  "rev": 1387114196,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Eragrostis lehmanniana is a species of grass known by the common name Lehmann lovegrass. It is native to southern Africa.",
- "was": "eragrostis-lehmanniana"
+ "was": "eragrostis-lehmanniana",
+ "aboutFrom": {
+  "title": "Eragrostis lehmanniana",
+  "rev": 1377726375,
+  "at": "2026-12-18"
+ }
 }

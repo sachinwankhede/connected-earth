@@ -9,5 +9,10 @@
  "sid": "g7ngtqbs",
  "sk": "taxon",
  "src": "legacy",
- "was": "sporobolus-virginicus"
+ "was": "sporobolus-virginicus",
+ "aboutFrom": {
+  "title": "Sporobolus virginicus",
+  "rev": 1390658491,
+  "at": "2026-12-18"
+ }
 }

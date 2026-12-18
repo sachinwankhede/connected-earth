@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Phoradendron juniperinum is a species of flowering plant in the sandalwood family known by the common name juniper mistletoe.",
- "was": "phoradendron-juniperinum"
+ "was": "phoradendron-juniperinum",
+ "aboutFrom": {
+  "title": "Phoradendron juniperinum",
+  "rev": 1368414446,
+  "at": "2026-12-18"
+ }
 }

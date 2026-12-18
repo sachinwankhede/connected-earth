@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The horse is a domesticated, one-toed, hoofed mammal. It belongs to the taxonomic family Equidae and is one of two extant subspecies of Equus ferus.",
- "was": "equus-caballus"
+ "was": "equus-caballus",
+ "aboutFrom": {
+  "title": "Horse",
+  "rev": 1387623215,
+  "at": "2026-12-18"
+ }
 }

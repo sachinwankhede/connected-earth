@@ -9,5 +9,10 @@
  "sid": "5xjtvs59",
  "sk": "taxon",
  "src": "legacy",
- "was": "sambucus-ebulus"
+ "was": "sambucus-ebulus",
+ "aboutFrom": {
+  "title": "Sambucus ebulus",
+  "rev": 1372966966,
+  "at": "2026-12-18"
+ }
 }

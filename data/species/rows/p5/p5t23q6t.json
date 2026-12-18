@@ -9,5 +9,10 @@
  "sid": "p5t23q6t",
  "sk": "taxon",
  "src": "legacy",
- "was": "tradescantia-occidentalis"
+ "was": "tradescantia-occidentalis",
+ "aboutFrom": {
+  "title": "Tradescantia occidentalis",
+  "rev": 1317639380,
+  "at": "2026-12-18"
+ }
 }

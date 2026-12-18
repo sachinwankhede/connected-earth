@@ -9,5 +9,10 @@
  "sid": "76zr6s4d",
  "sk": "taxon",
  "src": "legacy",
- "was": "moschus-moschiferus"
+ "was": "moschus-moschiferus",
+ "aboutFrom": {
+  "title": "Siberian musk deer",
+  "rev": 1389059273,
+  "at": "2026-12-18"
+ }
 }

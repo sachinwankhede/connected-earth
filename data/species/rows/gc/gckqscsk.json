@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The scaly-breasted munia or spotted munia, known in the pet trade as nutmeg mannikin or spice finch, is a sparrow-sized estrildid finch native to tropical Asia.",
- "was": "lonchura-punctulata"
+ "was": "lonchura-punctulata",
+ "aboutFrom": {
+  "title": "Lonchura punctulata",
+  "rev": 1388819639,
+  "at": "2026-12-18"
+ }
 }

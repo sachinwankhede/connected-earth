@@ -9,5 +9,10 @@
  "sid": "v3rf8qw2",
  "sk": "taxon",
  "src": "legacy",
- "was": "lobelia-telekii"
+ "was": "lobelia-telekii",
+ "aboutFrom": {
+  "title": "Lobelia telekii",
+  "rev": 1359136145,
+  "at": "2026-12-18"
+ }
 }

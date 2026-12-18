@@ -9,5 +9,10 @@
  "sid": "pqnh5sk6",
  "sk": "taxon",
  "src": "legacy",
- "was": "najas-minor"
+ "was": "najas-minor",
+ "aboutFrom": {
+  "title": "Najas minor",
+  "rev": 1301960597,
+  "at": "2026-12-18"
+ }
 }

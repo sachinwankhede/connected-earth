@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Magnolia fraseri, commonly known as Fraser's magnolia, Fraser magnolia, mountain magnolia, earleaf cucumbertree, or mountain-oread, is a species of magnolia native to the southeastern United States…",
- "was": "magnolia-fraseri"
+ "was": "magnolia-fraseri",
+ "aboutFrom": {
+  "title": "Magnolia fraseri",
+  "rev": 1372948976,
+  "at": "2026-12-18"
+ }
 }

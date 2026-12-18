@@ -9,5 +9,10 @@
  "sid": "mvbzzh39",
  "sk": "taxon",
  "src": "legacy",
- "was": "heracleum-maximum"
+ "was": "heracleum-maximum",
+ "aboutFrom": {
+  "title": "Heracleum maximum",
+  "rev": 1381949610,
+  "at": "2026-12-18"
+ }
 }

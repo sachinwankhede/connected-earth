@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Gunnison's prairie dog is one of five species of prairie dog. This species belongs to the squirrel family of rodents, and are predominantly related to the North American and Eurasian ground squirrels.",
- "was": "cynomys-gunnisoni"
+ "was": "cynomys-gunnisoni",
+ "aboutFrom": {
+  "title": "Cynomys gunnisoni",
+  "rev": 1388751737,
+  "at": "2026-12-18"
+ }
 }

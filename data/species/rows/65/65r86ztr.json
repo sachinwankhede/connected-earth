@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Olethreutes appendiceum, the serviceberry leafroller, is a species of tortricid moth in the family Tortricidae. The MONA or Hodges number for Olethreutes appendiceum is 2821.",
- "was": "olethreutes-appendiceum"
+ "was": "olethreutes-appendiceum",
+ "aboutFrom": {
+  "title": "Olethreutes appendiceum",
+  "rev": 1354270446,
+  "at": "2026-12-18"
+ }
 }

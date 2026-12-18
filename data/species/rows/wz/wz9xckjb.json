@@ -9,5 +9,10 @@
  "sid": "wz9xckjb",
  "sk": "taxon",
  "src": "legacy",
- "was": "trillium-erectum"
+ "was": "trillium-erectum",
+ "aboutFrom": {
+  "title": "Trillium erectum",
+  "rev": 1356940425,
+  "at": "2026-12-18"
+ }
 }

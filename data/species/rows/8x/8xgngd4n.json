@@ -9,5 +9,10 @@
  "sid": "8xgngd4n",
  "sk": "taxon",
  "src": "legacy",
- "was": "toxicodendron-diversilobum"
+ "was": "toxicodendron-diversilobum",
+ "aboutFrom": {
+  "title": "Toxicodendron diversilobum",
+  "rev": 1377192732,
+  "at": "2026-12-18"
+ }
 }

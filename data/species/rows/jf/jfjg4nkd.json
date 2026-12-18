@@ -9,5 +9,10 @@
  "sid": "jfjg4nkd",
  "sk": "taxon",
  "src": "legacy",
- "was": "pelophylax-ridibundus"
+ "was": "pelophylax-ridibundus",
+ "aboutFrom": {
+  "title": "Marsh frog",
+  "rev": 1386315568,
+  "at": "2026-12-18"
+ }
 }

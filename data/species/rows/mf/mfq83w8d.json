@@ -11,5 +11,10 @@
  "stage": "pilot",
  "tl": 3,
  "was": "larus-pacificus",
- "wiki": "Pacific gull"
+ "wiki": "Pacific gull",
+ "aboutFrom": {
+  "title": "Pacific gull",
+  "rev": 1390556186,
+  "at": "2026-12-18"
+ }
 }

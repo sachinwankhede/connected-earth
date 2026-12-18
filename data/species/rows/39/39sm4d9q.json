@@ -9,5 +9,10 @@
  "sid": "39sm4d9q",
  "sk": "taxon",
  "src": "legacy",
- "was": "parnassius-smintheus"
+ "was": "parnassius-smintheus",
+ "aboutFrom": {
+  "title": "Parnassius smintheus",
+  "rev": 1391616248,
+  "at": "2026-12-18"
+ }
 }

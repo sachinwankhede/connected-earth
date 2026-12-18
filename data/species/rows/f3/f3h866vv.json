@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Penstemon wilcoxii is a species of flowering plant in the family Plantaginaceae. It is commonly called Wilcox's penstemon.",
- "was": "penstemon-wilcoxii"
+ "was": "penstemon-wilcoxii",
+ "aboutFrom": {
+  "title": "Penstemon wilcoxii",
+  "rev": 1364234558,
+  "at": "2026-12-18"
+ }
 }

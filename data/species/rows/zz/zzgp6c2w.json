@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Tetraopes tetrophthalmus, the red milkweed beetle, is a beetle in the family Cerambycidae.",
- "was": "tetraopes-tetrophthalmus"
+ "was": "tetraopes-tetrophthalmus",
+ "aboutFrom": {
+  "title": "Tetraopes tetrophthalmus",
+  "rev": 1389828017,
+  "at": "2026-12-18"
+ }
 }

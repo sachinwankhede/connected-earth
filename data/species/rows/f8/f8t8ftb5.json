@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "engraulis-mordax"
+ "was": "engraulis-mordax",
+ "aboutFrom": {
+  "title": "Northern anchovy",
+  "rev": 1372301010,
+  "at": "2026-12-18"
+ }
 }

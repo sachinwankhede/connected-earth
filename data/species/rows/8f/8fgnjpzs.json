@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Juncus torreyi is a species of rush known by the common name Torrey's rush. It is native to North America, where it is widespread.",
- "was": "juncus-torreyi"
+ "was": "juncus-torreyi",
+ "aboutFrom": {
+  "title": "Juncus torreyi",
+  "rev": 1304068326,
+  "at": "2026-12-18"
+ }
 }

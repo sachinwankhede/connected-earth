@@ -9,5 +9,10 @@
  "sid": "kgp47cjj",
  "sk": "taxon",
  "src": "legacy",
- "was": "zosterops-japonicus"
+ "was": "zosterops-japonicus",
+ "aboutFrom": {
+  "title": "Japanese white-eye",
+  "rev": 1309364793,
+  "at": "2026-12-18"
+ }
 }

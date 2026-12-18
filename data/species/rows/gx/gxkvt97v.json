@@ -9,5 +9,10 @@
  "sid": "gxkvt97v",
  "sk": "taxon",
  "src": "legacy",
- "was": "capra-ibex"
+ "was": "capra-ibex",
+ "aboutFrom": {
+  "title": "Alpine ibex",
+  "rev": 1389554897,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "57w4gt69",
  "sk": "taxon",
  "src": "legacy",
- "was": "dicentra-cucullaria"
+ "was": "dicentra-cucullaria",
+ "aboutFrom": {
+  "title": "Dicentra cucullaria",
+  "rev": 1344040676,
+  "at": "2026-12-18"
+ }
 }

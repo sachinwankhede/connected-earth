@@ -9,5 +9,10 @@
  "sid": "jgx4d6wt",
  "sk": "taxon",
  "src": "legacy",
- "was": "taraxia-tanacetifolia"
+ "was": "taraxia-tanacetifolia",
+ "aboutFrom": {
+  "title": "Taraxia tanacetifolia",
+  "rev": 1339746008,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "q97dn482",
  "sk": "taxon",
  "src": "legacy",
- "was": "betula-ermanii"
+ "was": "betula-ermanii",
+ "aboutFrom": {
+  "title": "Betula ermanii",
+  "rev": 1369232867,
+  "at": "2026-12-18"
+ }
 }

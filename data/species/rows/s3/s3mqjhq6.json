@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Trifolium gymnocarpon is a species of clover known by the common name hollyleaf clover. It is native to the western United States.",
- "was": "trifolium-gymnocarpon"
+ "was": "trifolium-gymnocarpon",
+ "aboutFrom": {
+  "title": "Trifolium gymnocarpon",
+  "rev": 1348271228,
+  "at": "2026-12-18"
+ }
 }

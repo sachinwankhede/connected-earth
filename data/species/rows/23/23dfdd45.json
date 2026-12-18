@@ -9,5 +9,10 @@
  "sid": "23dfdd45",
  "sk": "taxon",
  "src": "legacy",
- "was": "rupornis-magnirostris"
+ "was": "rupornis-magnirostris",
+ "aboutFrom": {
+  "title": "Roadside hawk",
+  "rev": 1388604705,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "xpq65r8k",
  "sk": "taxon",
  "src": "legacy",
- "was": "damaliscus-pygargus"
+ "was": "damaliscus-pygargus",
+ "aboutFrom": {
+  "title": "Bontebok",
+  "rev": 1380179313,
+  "at": "2026-12-18"
+ }
 }

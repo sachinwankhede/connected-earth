@@ -9,5 +9,10 @@
  "sid": "4bjw96jb",
  "sk": "taxon",
  "src": "legacy",
- "was": "ambrosia-trifida"
+ "was": "ambrosia-trifida",
+ "aboutFrom": {
+  "title": "Ambrosia trifida",
+  "rev": 1390108459,
+  "at": "2026-12-18"
+ }
 }

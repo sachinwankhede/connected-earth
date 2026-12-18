@@ -9,5 +9,10 @@
  "sid": "7pbkc327",
  "sk": "taxon",
  "src": "legacy",
- "was": "aquarius-cordifolius"
+ "was": "aquarius-cordifolius",
+ "aboutFrom": {
+  "title": "Aquarius cordifolius",
+  "rev": 1383762408,
+  "at": "2026-12-18"
+ }
 }

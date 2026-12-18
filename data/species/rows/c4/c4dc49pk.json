@@ -9,5 +9,10 @@
  "sid": "c4dc49pk",
  "sk": "taxon",
  "src": "legacy",
- "was": "anax-parthenope"
+ "was": "anax-parthenope",
+ "aboutFrom": {
+  "title": "Anax parthenope",
+  "rev": 1378985367,
+  "at": "2026-12-18"
+ }
 }

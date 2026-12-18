@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Euphorbia davidii, known as David's spurge or toothed spurge, is a species of flowering plant in the spurge family Euphorbiaceae. It is an annual herb growing up to 2 feet (0.61 metres) tall.",
- "was": "euphorbia-davidii"
+ "was": "euphorbia-davidii",
+ "aboutFrom": {
+  "title": "Euphorbia davidii",
+  "rev": 1361617976,
+  "at": "2026-12-18"
+ }
 }

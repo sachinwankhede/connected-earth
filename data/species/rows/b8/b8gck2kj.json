@@ -9,5 +9,10 @@
  "sid": "b8gck2kj",
  "sk": "taxon",
  "src": "legacy",
- "was": "silene-acaulis"
+ "was": "silene-acaulis",
+ "aboutFrom": {
+  "title": "Silene acaulis",
+  "rev": 1374467837,
+  "at": "2026-12-18"
+ }
 }

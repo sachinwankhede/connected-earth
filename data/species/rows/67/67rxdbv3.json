@@ -9,5 +9,10 @@
  "sid": "67rxdbv3",
  "sk": "taxon",
  "src": "legacy",
- "was": "pieris-brassicae"
+ "was": "pieris-brassicae",
+ "aboutFrom": {
+  "title": "Pieris brassicae",
+  "rev": 1390719662,
+  "at": "2026-12-18"
+ }
 }

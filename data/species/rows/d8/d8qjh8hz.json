@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Neophasia menapia, the pine white, is a butterfly in the family Pieridae. It is found in the western United States and in southern British Columbia, Canada.",
- "was": "neophasia-menapia"
+ "was": "neophasia-menapia",
+ "aboutFrom": {
+  "title": "Neophasia menapia",
+  "rev": 1371253478,
+  "at": "2026-12-18"
+ }
 }

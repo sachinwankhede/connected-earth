@@ -9,5 +9,10 @@
  "sid": "z952k54n",
  "sk": "taxon",
  "src": "legacy",
- "was": "geranium-maculatum"
+ "was": "geranium-maculatum",
+ "aboutFrom": {
+  "title": "Geranium maculatum",
+  "rev": 1370224304,
+  "at": "2026-12-18"
+ }
 }

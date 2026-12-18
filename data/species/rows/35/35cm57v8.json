@@ -9,5 +9,10 @@
  "sid": "35cm57v8",
  "sk": "taxon",
  "src": "legacy",
- "was": "geranoaetus-melanoleucus"
+ "was": "geranoaetus-melanoleucus",
+ "aboutFrom": {
+  "title": "Black-chested buzzard-eagle",
+  "rev": 1391007436,
+  "at": "2026-12-18"
+ }
 }

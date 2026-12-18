@@ -9,5 +9,10 @@
  "sid": "fg39nbts",
  "sk": "taxon",
  "src": "legacy",
- "was": "poa-secunda"
+ "was": "poa-secunda",
+ "aboutFrom": {
+  "title": "Poa secunda",
+  "rev": 1379843998,
+  "at": "2026-12-18"
+ }
 }

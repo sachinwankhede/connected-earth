@@ -9,5 +9,10 @@
  "sid": "vfdqxzmb",
  "sk": "group",
  "src": "legacy",
- "was": "dialium"
+ "was": "dialium",
+ "aboutFrom": {
+  "title": "Dialium",
+  "rev": 1224808635,
+  "at": "2026-12-18"
+ }
 }

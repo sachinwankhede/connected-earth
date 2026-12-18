@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Quercus buckleyi, commonly known as Texas red oak, Buckley's oak, or Spanish oak is a species of flowering plant. It is endemic to the southern Great Plains of the United States.",
- "was": "quercus-buckleyi"
+ "was": "quercus-buckleyi",
+ "aboutFrom": {
+  "title": "Quercus buckleyi",
+  "rev": 1390341853,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "pdp7bkf3",
  "sk": "taxon",
  "src": "legacy",
- "was": "strongylopus-grayii"
+ "was": "strongylopus-grayii",
+ "aboutFrom": {
+  "title": "Strongylopus grayii",
+  "rev": 1376669531,
+  "at": "2026-12-18"
+ }
 }

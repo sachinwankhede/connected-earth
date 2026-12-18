@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "qualea"
+ "was": "qualea",
+ "aboutFrom": {
+  "title": "Qualea",
+  "rev": 1354837323,
+  "at": "2026-12-18"
+ }
 }

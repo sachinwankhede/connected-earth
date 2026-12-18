@@ -9,5 +9,10 @@
  "sid": "jpx7mmrf",
  "sk": "taxon",
  "src": "legacy",
- "was": "bouteloua-gracilis"
+ "was": "bouteloua-gracilis",
+ "aboutFrom": {
+  "title": "Bouteloua gracilis",
+  "rev": 1378955279,
+  "at": "2026-12-18"
+ }
 }

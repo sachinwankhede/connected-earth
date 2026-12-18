@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Diplolepis spinosa, also known as the many-spined twig gall wasp, is a species of cynipid wasp that induces galls on wild roses in North America. D.",
- "was": "diplolepis-spinosa"
+ "was": "diplolepis-spinosa",
+ "aboutFrom": {
+  "title": "Diplolepis spinosa",
+  "rev": 1360649189,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "p6sjgbkj",
  "sk": "taxon",
  "src": "legacy",
- "was": "yushania-alpina"
+ "was": "yushania-alpina",
+ "aboutFrom": {
+  "title": "Yushania alpina",
+  "rev": 1292508098,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "7cqxx4bg",
  "sk": "taxon",
  "src": "legacy",
- "was": "zalophus-californianus"
+ "was": "zalophus-californianus",
+ "aboutFrom": {
+  "title": "California sea lion",
+  "rev": 1391412092,
+  "at": "2026-12-18"
+ }
 }

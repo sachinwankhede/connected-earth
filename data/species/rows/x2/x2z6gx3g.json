@@ -9,5 +9,10 @@
  "sid": "x2z6gx3g",
  "sk": "group",
  "src": "legacy",
- "was": "trollius-europaeus-and-others"
+ "was": "trollius-europaeus-and-others",
+ "aboutFrom": {
+  "title": "Trollius europaeus",
+  "rev": 1366553628,
+  "at": "2026-12-18"
+ }
 }

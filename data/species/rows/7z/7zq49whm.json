@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The green darner or common green darner, after its resemblance to a darning needle, is a species of dragonfly in the family Aeshnidae.",
- "was": "anax-junius"
+ "was": "anax-junius",
+ "aboutFrom": {
+  "title": "Anax junius",
+  "rev": 1346896528,
+  "at": "2026-12-18"
+ }
 }

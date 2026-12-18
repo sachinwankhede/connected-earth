@@ -9,5 +9,10 @@
  "sid": "24v96xpp",
  "sk": "taxon",
  "src": "legacy",
- "was": "dumetella-carolinensis"
+ "was": "dumetella-carolinensis",
+ "aboutFrom": {
+  "title": "Dumetella carolinensis",
+  "rev": 1386477347,
+  "at": "2026-12-18"
+ }
 }

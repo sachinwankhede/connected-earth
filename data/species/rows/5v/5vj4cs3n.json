@@ -9,5 +9,10 @@
  "sid": "5vj4cs3n",
  "sk": "taxon",
  "src": "legacy",
- "was": "dryopteris-marginalis"
+ "was": "dryopteris-marginalis",
+ "aboutFrom": {
+  "title": "Dryopteris marginalis",
+  "rev": 1358800872,
+  "at": "2026-12-18"
+ }
 }

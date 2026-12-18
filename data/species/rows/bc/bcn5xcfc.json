@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "farfantepenaeus-duorarum"
+ "was": "farfantepenaeus-duorarum",
+ "aboutFrom": {
+  "title": "Farfantepenaeus duorarum",
+  "rev": 1380140838,
+  "at": "2026-12-18"
+ }
 }

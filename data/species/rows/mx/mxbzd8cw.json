@@ -9,5 +9,10 @@
  "sid": "mxbzd8cw",
  "sk": "taxon",
  "src": "legacy",
- "was": "alouatta-macconnelli"
+ "was": "alouatta-macconnelli",
+ "aboutFrom": {
+  "title": "Guyanan red howler",
+  "rev": 1356899814,
+  "at": "2026-12-18"
+ }
 }

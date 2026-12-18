@@ -9,5 +9,10 @@
  "sid": "8bbgjwgk",
  "sk": "group",
  "src": "legacy",
- "was": "myrianthus"
+ "was": "myrianthus",
+ "aboutFrom": {
+  "title": "Myrianthus",
+  "rev": 1050183704,
+  "at": "2026-12-18"
+ }
 }

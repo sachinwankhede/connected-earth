@@ -9,5 +9,10 @@
  "sid": "zxn5dwm9",
  "sk": "taxon",
  "src": "legacy",
- "was": "varanus-nebulosus"
+ "was": "varanus-nebulosus",
+ "aboutFrom": {
+  "title": "Clouded monitor",
+  "rev": 1383639994,
+  "at": "2026-12-18"
+ }
 }

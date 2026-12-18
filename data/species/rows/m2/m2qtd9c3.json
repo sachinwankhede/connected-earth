@@ -9,5 +9,10 @@
  "sid": "m2qtd9c3",
  "sk": "taxon",
  "src": "legacy",
- "was": "problema-bulenta"
+ "was": "problema-bulenta",
+ "aboutFrom": {
+  "title": "Problema bulenta",
+  "rev": 1287560185,
+  "at": "2026-12-18"
+ }
 }

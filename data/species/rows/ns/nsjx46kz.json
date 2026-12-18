@@ -9,5 +9,10 @@
  "sid": "nsjx46kz",
  "sk": "taxon",
  "src": "legacy",
- "was": "ducula-rosacea"
+ "was": "ducula-rosacea",
+ "aboutFrom": {
+  "title": "Pink-headed imperial pigeon",
+  "rev": 1385827548,
+  "at": "2026-12-18"
+ }
 }

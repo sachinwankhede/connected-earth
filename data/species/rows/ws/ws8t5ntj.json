@@ -9,5 +9,10 @@
  "sid": "ws8t5ntj",
  "sk": "taxon",
  "src": "legacy",
- "was": "lemna-gibba"
+ "was": "lemna-gibba",
+ "aboutFrom": {
+  "title": "Lemna gibba",
+  "rev": 1386528414,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Trianthema portulacastrum is a species of flowering plant in the ice plant family known by the common names desert horsepurslane, black pigweed, and giant pigweed.",
- "was": "trianthema-portulacastrum"
+ "was": "trianthema-portulacastrum",
+ "aboutFrom": {
+  "title": "Trianthema portulacastrum",
+  "rev": 1306469042,
+  "at": "2026-12-18"
+ }
 }

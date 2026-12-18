@@ -9,5 +9,10 @@
  "sid": "wqq72797",
  "sk": "taxon",
  "src": "legacy",
- "was": "semnopithecus-entellus"
+ "was": "semnopithecus-entellus",
+ "aboutFrom": {
+  "title": "Northern plains gray langur",
+  "rev": 1390493335,
+  "at": "2026-12-18"
+ }
 }

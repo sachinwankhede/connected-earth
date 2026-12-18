@@ -9,5 +9,10 @@
  "sid": "qw99db83",
  "sk": "taxon",
  "src": "legacy",
- "was": "nasua-nasua"
+ "was": "nasua-nasua",
+ "aboutFrom": {
+  "title": "South American coati",
+  "rev": 1391534938,
+  "at": "2026-12-18"
+ }
 }

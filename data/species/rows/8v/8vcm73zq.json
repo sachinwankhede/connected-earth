@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rumex hymenosepalus, commonly known as canaigre, canaigre dock, ganagra, wild rhubarb, Arizona dock, and tanner's dock, is a perennial flowering plant which is native to the North American deserts in…",
- "was": "rumex-hymenosepalus"
+ "was": "rumex-hymenosepalus",
+ "aboutFrom": {
+  "title": "Rumex hymenosepalus",
+  "rev": 1386011113,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "d7z6cgs7",
  "sk": "taxon",
  "src": "legacy",
- "was": "artemisia-annua"
+ "was": "artemisia-annua",
+ "aboutFrom": {
+  "title": "Artemisia annua",
+  "rev": 1369610827,
+  "at": "2026-12-18"
+ }
 }

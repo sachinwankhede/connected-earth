@@ -9,5 +9,10 @@
  "sid": "vdmf42n9",
  "sk": "taxon",
  "src": "legacy",
- "was": "papilio-troilus"
+ "was": "papilio-troilus",
+ "aboutFrom": {
+  "title": "Papilio troilus",
+  "rev": 1387352150,
+  "at": "2026-12-18"
+ }
 }

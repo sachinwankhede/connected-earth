@@ -9,5 +9,10 @@
  "sid": "mr4zs2mr",
  "sk": "taxon",
  "src": "legacy",
- "was": "acronicta-longa"
+ "was": "acronicta-longa",
+ "aboutFrom": {
+  "title": "Acronicta longa",
+  "rev": 1351860702,
+  "at": "2026-12-18"
+ }
 }

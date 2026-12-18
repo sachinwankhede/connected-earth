@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Galium trifidum is a species of flowering plant in the coffee family, known by the common name three-petal bedstraw.",
- "was": "galium-trifidum"
+ "was": "galium-trifidum",
+ "aboutFrom": {
+  "title": "Galium trifidum",
+  "rev": 1336303735,
+  "at": "2026-12-18"
+ }
 }

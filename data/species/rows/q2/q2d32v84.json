@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Quercus austrina, the bastard white oak or bluff oak, is an oak species that is endemic to the Coastal Plain of the southeastern United States from Mississippi to South Carolina; previously reported…",
- "was": "quercus-austrina"
+ "was": "quercus-austrina",
+ "aboutFrom": {
+  "title": "Quercus austrina",
+  "rev": 1362302460,
+  "at": "2026-12-18"
+ }
 }

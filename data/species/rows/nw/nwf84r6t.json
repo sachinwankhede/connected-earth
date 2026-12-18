@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "bridelia",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Bridelia",
+  "rev": 1354826248,
+  "at": "2026-12-18"
+ }
 }

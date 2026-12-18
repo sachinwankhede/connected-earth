@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Arundo donax, the giant reed, is a tall perennial reed or cane species. Other vernacular names include giant cane, Spanish cane, wild cane, and in Spanish, carrizo.",
- "was": "arundo-donax"
+ "was": "arundo-donax",
+ "aboutFrom": {
+  "title": "Arundo donax",
+  "rev": 1389460795,
+  "at": "2026-12-18"
+ }
 }

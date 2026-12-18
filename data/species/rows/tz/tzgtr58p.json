@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "sideritis",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Sideritis",
+  "rev": 1379734884,
+  "at": "2026-12-18"
+ }
 }

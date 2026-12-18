@@ -9,5 +9,10 @@
  "sid": "v7h9dzxt",
  "sk": "taxon",
  "src": "legacy",
- "was": "castanea-ozarkensis"
+ "was": "castanea-ozarkensis",
+ "aboutFrom": {
+  "title": "Castanea ozarkensis",
+  "rev": 1362764951,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The Jerusalem artichoke, also called sunroot, sunchoke, wild sunflower, topinambur, or earth apple, is a species of sunflower native to central North America.",
- "was": "helianthus-tuberosus"
+ "was": "helianthus-tuberosus",
+ "aboutFrom": {
+  "title": "Helianthus tuberosus",
+  "rev": 1389183193,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 1,
  "was": "pyrus-communis",
- "wiki": "Pyrus communis"
+ "wiki": "Pyrus communis",
+ "aboutFrom": {
+  "title": "Pyrus communis",
+  "rev": 1375355598,
+  "at": "2026-12-18"
+ }
 }

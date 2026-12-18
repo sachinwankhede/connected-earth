@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Aesculus sylvatica, the painted buckeye, is a species of shrub. The species has five leaflets that are 4.5 to 6 inches (11 to 15 cm) long and 1.5 to 2.5 inches (3.8 to 6.4 cm) wide.",
- "was": "aesculus-sylvatica"
+ "was": "aesculus-sylvatica",
+ "aboutFrom": {
+  "title": "Aesculus sylvatica",
+  "rev": 1314335656,
+  "at": "2026-12-18"
+ }
 }

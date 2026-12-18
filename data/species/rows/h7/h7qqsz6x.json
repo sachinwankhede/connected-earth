@@ -10,5 +10,10 @@
  "src": "legacy",
  "about": "Penstemon pennellianus, often called the Blue Mountain beardtongue or Blue Mountain penstemon, is a species of beardtongue native to Washington and Oregon.",
  "stage": "pilot",
- "was": "penstemon-pennellianus"
+ "was": "penstemon-pennellianus",
+ "aboutFrom": {
+  "title": "Penstemon pennellianus",
+  "rev": 1297847630,
+  "at": "2026-12-18"
+ }
 }

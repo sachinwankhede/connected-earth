@@ -9,5 +9,10 @@
  "sid": "4nx87xqj",
  "sk": "taxon",
  "src": "legacy",
- "was": "spiranthes-lacera"
+ "was": "spiranthes-lacera",
+ "aboutFrom": {
+  "title": "Spiranthes lacera",
+  "rev": 1162917463,
+  "at": "2026-12-18"
+ }
 }

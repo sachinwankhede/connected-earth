@@ -10,5 +10,10 @@
  "sid": "q7cxbxxk",
  "sk": "taxon",
  "src": "legacy",
- "was": "nothofagus-cliffortioides"
+ "was": "nothofagus-cliffortioides",
+ "aboutFrom": {
+  "title": "Nothofagus cliffortioides",
+  "rev": 1361581624,
+  "at": "2026-12-18"
+ }
 }

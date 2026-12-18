@@ -9,5 +9,10 @@
  "sid": "s9qg37bj",
  "sk": "taxon",
  "src": "legacy",
- "was": "conoclinium-coelestinum"
+ "was": "conoclinium-coelestinum",
+ "aboutFrom": {
+  "title": "Conoclinium coelestinum",
+  "rev": 1368583758,
+  "at": "2026-12-18"
+ }
 }

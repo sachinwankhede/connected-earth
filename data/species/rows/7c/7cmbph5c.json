@@ -9,5 +9,10 @@
  "sid": "7cmbph5c",
  "sk": "taxon",
  "src": "legacy",
- "was": "spinus-tristis"
+ "was": "spinus-tristis",
+ "aboutFrom": {
+  "title": "Spinus tristis",
+  "rev": 1388998758,
+  "at": "2026-12-18"
+ }
 }

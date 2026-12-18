@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The marsh rice rat is a semiaquatic North American rodent in the family Cricetidae. It usually occurs in wetland habitats, such as swamps and salt marshes.",
- "was": "oryzomys-palustris"
+ "was": "oryzomys-palustris",
+ "aboutFrom": {
+  "title": "Oryzomys palustris",
+  "rev": 1384657121,
+  "at": "2026-12-18"
+ }
 }

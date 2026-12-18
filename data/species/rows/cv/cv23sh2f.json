@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Formica obscuripes, the western thatching ant, is a species of ant in the family Formicidae. It is native to North America.",
- "was": "formica-obscuripes"
+ "was": "formica-obscuripes",
+ "aboutFrom": {
+  "title": "Formica obscuripes",
+  "rev": 1361936580,
+  "at": "2026-12-18"
+ }
 }

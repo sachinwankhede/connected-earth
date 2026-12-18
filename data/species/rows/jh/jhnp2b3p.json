@@ -11,5 +11,10 @@
  "stage": "pilot",
  "tl": 3,
  "was": "eudocimus-ruber",
- "wiki": "Scarlet ibis"
+ "wiki": "Scarlet ibis",
+ "aboutFrom": {
+  "title": "Scarlet ibis",
+  "rev": 1390069968,
+  "at": "2026-12-18"
+ }
 }

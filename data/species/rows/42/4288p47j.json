@@ -9,5 +9,10 @@
  "sid": "4288p47j",
  "sk": "taxon",
  "src": "legacy",
- "was": "persea-palustris"
+ "was": "persea-palustris",
+ "aboutFrom": {
+  "title": "Persea palustris",
+  "rev": 1388636991,
+  "at": "2026-12-18"
+ }
 }

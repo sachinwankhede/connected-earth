@@ -9,5 +9,10 @@
  "sid": "54qsxkz9",
  "sk": "taxon",
  "src": "legacy",
- "was": "dendrobates-leucomelas"
+ "was": "dendrobates-leucomelas",
+ "aboutFrom": {
+  "title": "Dendrobates leucomelas",
+  "rev": 1385868697,
+  "at": "2026-12-18"
+ }
 }

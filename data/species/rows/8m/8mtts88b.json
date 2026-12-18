@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Trillium underwoodii, the longbract wakerobin, is a plant species found only in the southeastern United States (Alabama, Georgia, and northern Florida).",
- "was": "trillium-underwoodii"
+ "was": "trillium-underwoodii",
+ "aboutFrom": {
+  "title": "Trillium underwoodii",
+  "rev": 1376207396,
+  "at": "2026-12-18"
+ }
 }

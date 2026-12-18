@@ -9,5 +9,10 @@
  "sid": "34md4h6g",
  "sk": "taxon",
  "src": "legacy",
- "was": "hippodamia-convergens"
+ "was": "hippodamia-convergens",
+ "aboutFrom": {
+  "title": "Hippodamia convergens",
+  "rev": 1379582580,
+  "at": "2026-12-18"
+ }
 }

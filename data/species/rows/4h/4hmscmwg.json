@@ -9,5 +9,10 @@
  "sid": "4hmscmwg",
  "sk": "taxon",
  "src": "legacy",
- "was": "trachylepis-striata"
+ "was": "trachylepis-striata",
+ "aboutFrom": {
+  "title": "African striped skink",
+  "rev": 1364769911,
+  "at": "2026-12-18"
+ }
 }

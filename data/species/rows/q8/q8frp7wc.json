@@ -9,5 +9,10 @@
  "sid": "q8frp7wc",
  "sk": "taxon",
  "src": "legacy",
- "was": "adesmia-cancellata"
+ "was": "adesmia-cancellata",
+ "aboutFrom": {
+  "title": "Adesmia cancellata",
+  "rev": 1077585767,
+  "at": "2026-12-18"
+ }
 }

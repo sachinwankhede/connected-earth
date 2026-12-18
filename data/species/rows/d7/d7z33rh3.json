@@ -9,5 +9,10 @@
  "sid": "d7z33rh3",
  "sk": "taxon",
  "src": "legacy",
- "was": "dianthus-armeria"
+ "was": "dianthus-armeria",
+ "aboutFrom": {
+  "title": "Dianthus armeria",
+  "rev": 1390548402,
+  "at": "2026-12-18"
+ }
 }

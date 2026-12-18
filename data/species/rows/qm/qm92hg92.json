@@ -9,5 +9,10 @@
  "sid": "qm92hg92",
  "sk": "taxon",
  "src": "legacy",
- "was": "castor-canadensis"
+ "was": "castor-canadensis",
+ "aboutFrom": {
+  "title": "Castor canadensis",
+  "rev": 1391519320,
+  "at": "2026-12-18"
+ }
 }

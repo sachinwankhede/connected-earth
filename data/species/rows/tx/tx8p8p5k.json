@@ -9,5 +9,10 @@
  "sid": "tx8p8p5k",
  "sk": "taxon",
  "src": "legacy",
- "was": "mertensia-virginica"
+ "was": "mertensia-virginica",
+ "aboutFrom": {
+  "title": "Mertensia virginica",
+  "rev": 1295338846,
+  "at": "2026-12-18"
+ }
 }

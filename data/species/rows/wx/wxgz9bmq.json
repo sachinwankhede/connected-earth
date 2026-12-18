@@ -9,5 +9,10 @@
  "sid": "wxgz9bmq",
  "sk": "taxon",
  "src": "legacy",
- "was": "vaccinium-corymbosum"
+ "was": "vaccinium-corymbosum",
+ "aboutFrom": {
+  "title": "Vaccinium corymbosum",
+  "rev": 1389099619,
+  "at": "2026-12-18"
+ }
 }

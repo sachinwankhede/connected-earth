@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "melanoplus-femurrubrum"
+ "was": "melanoplus-femurrubrum",
+ "aboutFrom": {
+  "title": "Melanoplus femurrubrum",
+  "rev": 1368127612,
+  "at": "2026-12-18"
+ }
 }

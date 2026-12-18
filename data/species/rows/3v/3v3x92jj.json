@@ -9,5 +9,10 @@
  "sid": "3v3x92jj",
  "sk": "taxon",
  "src": "legacy",
- "was": "pusa-hispida"
+ "was": "pusa-hispida",
+ "aboutFrom": {
+  "title": "Ringed seal",
+  "rev": 1389438096,
+  "at": "2026-12-18"
+ }
 }

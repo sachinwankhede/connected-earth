@@ -9,5 +9,10 @@
  "sid": "5th3cj95",
  "sk": "taxon",
  "src": "legacy",
- "was": "lontra-canadensis"
+ "was": "lontra-canadensis",
+ "aboutFrom": {
+  "title": "Lontra canadensis",
+  "rev": 1390502692,
+  "at": "2026-12-18"
+ }
 }

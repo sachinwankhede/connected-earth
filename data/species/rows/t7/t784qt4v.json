@@ -9,5 +9,10 @@
  "sid": "t784qt4v",
  "sk": "taxon",
  "src": "legacy",
- "was": "phytolacca-americana"
+ "was": "phytolacca-americana",
+ "aboutFrom": {
+  "title": "Phytolacca americana",
+  "rev": 1389662695,
+  "at": "2026-12-18"
+ }
 }

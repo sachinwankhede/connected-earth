@@ -9,5 +9,10 @@
  "sid": "5s88xw2p",
  "sk": "taxon",
  "src": "legacy",
- "was": "pyrrhocorax-graculus"
+ "was": "pyrrhocorax-graculus",
+ "aboutFrom": {
+  "title": "Alpine chough",
+  "rev": 1386455807,
+  "at": "2026-12-18"
+ }
 }

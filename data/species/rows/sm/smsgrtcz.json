@@ -9,5 +9,10 @@
  "sid": "smsgrtcz",
  "sk": "taxon",
  "src": "legacy",
- "was": "quercus-castaneifolia"
+ "was": "quercus-castaneifolia",
+ "aboutFrom": {
+  "title": "Quercus castaneifolia",
+  "rev": 1365394141,
+  "at": "2026-12-18"
+ }
 }

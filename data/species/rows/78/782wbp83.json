@@ -9,5 +9,10 @@
  "sid": "782wbp83",
  "sk": "taxon",
  "src": "legacy",
- "was": "cannabis-sativa"
+ "was": "cannabis-sativa",
+ "aboutFrom": {
+  "title": "Cannabis sativa",
+  "rev": 1387465770,
+  "at": "2026-12-18"
+ }
 }

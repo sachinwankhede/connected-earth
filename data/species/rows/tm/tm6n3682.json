@@ -9,5 +9,10 @@
  "sid": "tm6n3682",
  "sk": "taxon",
  "src": "legacy",
- "was": "acer-davidii"
+ "was": "acer-davidii",
+ "aboutFrom": {
+  "title": "Acer davidii",
+  "rev": 1351822734,
+  "at": "2026-12-18"
+ }
 }

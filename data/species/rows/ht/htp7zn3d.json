@@ -9,5 +9,10 @@
  "sid": "htp7zn3d",
  "sk": "taxon",
  "src": "legacy",
- "was": "bombus-auricomus"
+ "was": "bombus-auricomus",
+ "aboutFrom": {
+  "title": "Bombus auricomus",
+  "rev": 1314271751,
+  "at": "2026-12-18"
+ }
 }

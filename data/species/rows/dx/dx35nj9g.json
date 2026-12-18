@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Helianthus debilis is a species of sunflower known by the common names cucumberleaf sunflower, beach sunflower, weak sunflower, East Florida beach sunflower, and East Coast dune sunflower.",
- "was": "helianthus-debilis"
+ "was": "helianthus-debilis",
+ "aboutFrom": {
+  "title": "Helianthus debilis",
+  "rev": 1390341341,
+  "at": "2026-12-18"
+ }
 }

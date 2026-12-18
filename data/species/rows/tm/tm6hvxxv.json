@@ -9,5 +9,10 @@
  "sid": "tm6hvxxv",
  "sk": "taxon",
  "src": "legacy",
- "was": "bombus-fraternus"
+ "was": "bombus-fraternus",
+ "aboutFrom": {
+  "title": "Bombus fraternus",
+  "rev": 1065739374,
+  "at": "2026-12-18"
+ }
 }

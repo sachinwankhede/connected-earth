@@ -9,5 +9,10 @@
  "sid": "rdbh2f6v",
  "sk": "taxon",
  "src": "legacy",
- "was": "sphyrna-lewini"
+ "was": "sphyrna-lewini",
+ "aboutFrom": {
+  "title": "Scalloped hammerhead",
+  "rev": 1384375333,
+  "at": "2026-12-18"
+ }
 }

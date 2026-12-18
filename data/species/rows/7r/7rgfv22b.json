@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Euphorbia marginata is a small annual in the spurge family. It is native to parts of temperate North America, from Eastern Canada to the Southwestern United States.",
- "was": "euphorbia-marginata"
+ "was": "euphorbia-marginata",
+ "aboutFrom": {
+  "title": "Euphorbia marginata",
+  "rev": 1237013348,
+  "at": "2026-12-18"
+ }
 }

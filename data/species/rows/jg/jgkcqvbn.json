@@ -9,5 +9,10 @@
  "sid": "jgkcqvbn",
  "sk": "taxon",
  "src": "legacy",
- "was": "chauliognathus-pensylvanicus"
+ "was": "chauliognathus-pensylvanicus",
+ "aboutFrom": {
+  "title": "Chauliognathus pensylvanicus",
+  "rev": 1375921512,
+  "at": "2026-12-18"
+ }
 }

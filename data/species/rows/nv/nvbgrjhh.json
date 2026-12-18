@@ -9,5 +9,10 @@
  "sid": "nvbgrjhh",
  "sk": "taxon",
  "src": "legacy",
- "was": "atriplex-argentea"
+ "was": "atriplex-argentea",
+ "aboutFrom": {
+  "title": "Atriplex argentea",
+  "rev": 1297890009,
+  "at": "2026-12-18"
+ }
 }

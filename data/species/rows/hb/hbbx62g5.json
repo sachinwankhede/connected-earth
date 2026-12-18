@@ -10,5 +10,10 @@
  "sk": "group",
  "src": "legacy",
  "stage": "pilot",
- "was": "orestias"
+ "was": "orestias",
+ "aboutFrom": {
+  "title": "Orestias (fish)",
+  "rev": 1311594948,
+  "at": "2026-12-18"
+ }
 }

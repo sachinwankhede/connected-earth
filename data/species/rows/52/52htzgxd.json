@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rosa laevigata, or the Cherokee rose, is a white, fragrant rose native to southern China, Taiwan and Vietnam. It is an invasive species in countries including Australia, Japan and the United States.",
- "was": "rosa-laevigata"
+ "was": "rosa-laevigata",
+ "aboutFrom": {
+  "title": "Rosa laevigata",
+  "rev": 1335445992,
+  "at": "2026-12-18"
+ }
 }

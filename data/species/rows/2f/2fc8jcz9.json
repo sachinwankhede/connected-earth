@@ -9,5 +9,10 @@
  "sid": "2fc8jcz9",
  "sk": "taxon",
  "src": "legacy",
- "was": "polystichum-acrostichoides"
+ "was": "polystichum-acrostichoides",
+ "aboutFrom": {
+  "title": "Polystichum acrostichoides",
+  "rev": 1327494907,
+  "at": "2026-12-18"
+ }
 }

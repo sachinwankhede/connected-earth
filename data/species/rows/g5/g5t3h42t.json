@@ -9,5 +9,10 @@
  "sid": "g5t3h42t",
  "sk": "taxon",
  "src": "legacy",
- "was": "turdus-plumbeus"
+ "was": "turdus-plumbeus",
+ "aboutFrom": {
+  "title": "Red-legged thrush",
+  "rev": 1387268465,
+  "at": "2026-12-18"
+ }
 }

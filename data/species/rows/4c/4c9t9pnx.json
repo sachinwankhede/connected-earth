@@ -9,5 +9,10 @@
  "sid": "4c9t9pnx",
  "sk": "taxon",
  "src": "legacy",
- "was": "urocitellus-parryii"
+ "was": "urocitellus-parryii",
+ "aboutFrom": {
+  "title": "Arctic ground squirrel",
+  "rev": 1390721066,
+  "at": "2026-12-18"
+ }
 }

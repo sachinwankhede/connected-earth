@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Cyperus esculentus (also called chufa, tiger nut, atadwe, yellow nutsedge, earth almond, and in Chishona, pfende) is a species of plant in the sedge family widespread across much of the world.",
- "was": "cyperus-esculentus"
+ "was": "cyperus-esculentus",
+ "aboutFrom": {
+  "title": "Cyperus esculentus",
+  "rev": 1388459591,
+  "at": "2026-12-18"
+ }
 }

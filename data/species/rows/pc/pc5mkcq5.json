@@ -9,5 +9,10 @@
  "sid": "pc5mkcq5",
  "sk": "taxon",
  "src": "legacy",
- "was": "sidalcea-neomexicana"
+ "was": "sidalcea-neomexicana",
+ "aboutFrom": {
+  "title": "Sidalcea neomexicana",
+  "rev": 1297746862,
+  "at": "2026-12-18"
+ }
 }

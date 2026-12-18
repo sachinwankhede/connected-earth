@@ -9,5 +9,10 @@
  "sid": "xc27wnhc",
  "sk": "taxon",
  "src": "legacy",
- "was": "echinacea-angustifolia"
+ "was": "echinacea-angustifolia",
+ "aboutFrom": {
+  "title": "Echinacea angustifolia",
+  "rev": 1355461785,
+  "at": "2026-12-18"
+ }
 }

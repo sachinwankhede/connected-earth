@@ -9,5 +9,10 @@
  "sid": "sp84x4fr",
  "sk": "taxon",
  "src": "legacy",
- "was": "panulirus-argus"
+ "was": "panulirus-argus",
+ "aboutFrom": {
+  "title": "Caribbean spiny lobster",
+  "rev": 1363845711,
+  "at": "2026-12-18"
+ }
 }

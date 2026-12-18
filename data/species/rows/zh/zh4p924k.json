@@ -9,5 +9,10 @@
  "sid": "zh4p924k",
  "sk": "taxon",
  "src": "legacy",
- "was": "panicum-repens"
+ "was": "panicum-repens",
+ "aboutFrom": {
+  "title": "Panicum repens",
+  "rev": 1383414913,
+  "at": "2026-12-18"
+ }
 }

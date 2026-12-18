@@ -9,5 +9,10 @@
  "sid": "dkftwppj",
  "sk": "taxon",
  "src": "legacy",
- "was": "lepidium-latifolium"
+ "was": "lepidium-latifolium",
+ "aboutFrom": {
+  "title": "Lepidium latifolium",
+  "rev": 1336944932,
+  "at": "2026-12-18"
+ }
 }

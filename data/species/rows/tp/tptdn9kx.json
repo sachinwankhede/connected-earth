@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Physalis peruviana is a South American species of plant in the nightshade family (Solanaceae).",
- "was": "physalis-peruviana"
+ "was": "physalis-peruviana",
+ "aboutFrom": {
+  "title": "Physalis peruviana",
+  "rev": 1381053912,
+  "at": "2026-12-18"
+ }
 }

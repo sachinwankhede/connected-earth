@@ -9,5 +9,10 @@
  "sid": "sqcdb8nq",
  "sk": "taxon",
  "src": "legacy",
- "was": "agelaius-phoeniceus"
+ "was": "agelaius-phoeniceus",
+ "aboutFrom": {
+  "title": "Agelaius phoeniceus",
+  "rev": 1388372597,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "t79m8p24",
  "sk": "taxon",
  "src": "legacy",
- "was": "sylvilagus-aquaticus"
+ "was": "sylvilagus-aquaticus",
+ "aboutFrom": {
+  "title": "Sylvilagus aquaticus",
+  "rev": 1386022672,
+  "at": "2026-12-18"
+ }
 }

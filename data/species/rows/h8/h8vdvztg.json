@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "poa"
+ "was": "poa",
+ "aboutFrom": {
+  "title": "Poa",
+  "rev": 1387390316,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Magnolia tripetala, commonly called umbrella magnolia or simply umbrella-tree, is a deciduous tree native to the eastern United States in the Appalachian Mountains, the Ozarks, and the Ouachita…",
- "was": "magnolia-tripetala"
+ "was": "magnolia-tripetala",
+ "aboutFrom": {
+  "title": "Magnolia tripetala",
+  "rev": 1379113728,
+  "at": "2026-12-18"
+ }
 }

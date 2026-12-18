@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Salix lemmonii is a species of willow known by the common name Lemmon's willow, named after J.G. Lemmon.",
- "was": "salix-lemmonii"
+ "was": "salix-lemmonii",
+ "aboutFrom": {
+  "title": "Salix lemmonii",
+  "rev": 1296360927,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "macaca-arctoides",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Stump-tailed macaque",
+  "rev": 1380086482,
+  "at": "2026-12-18"
+ }
 }

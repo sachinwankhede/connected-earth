@@ -9,5 +9,10 @@
  "sid": "mp4x3pv4",
  "sk": "taxon",
  "src": "legacy",
- "was": "juniperus-drupacea"
+ "was": "juniperus-drupacea",
+ "aboutFrom": {
+  "title": "Juniperus drupacea",
+  "rev": 1370248269,
+  "at": "2026-12-18"
+ }
 }

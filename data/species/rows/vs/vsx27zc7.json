@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rosa setigera, commonly known as the climbing rose, prairie rose, and climbing wild rose, is a species of shrub or vine in the Rosaceae (rose) family native to central and eastern North America.",
- "was": "rosa-setigera"
+ "was": "rosa-setigera",
+ "aboutFrom": {
+  "title": "Rosa setigera",
+  "rev": 1382999294,
+  "at": "2026-12-18"
+ }
 }

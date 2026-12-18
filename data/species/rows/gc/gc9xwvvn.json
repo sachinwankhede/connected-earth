@@ -9,5 +9,10 @@
  "sid": "gc9xwvvn",
  "sk": "taxon",
  "src": "legacy",
- "was": "mentzelia-laevicaulis"
+ "was": "mentzelia-laevicaulis",
+ "aboutFrom": {
+  "title": "Mentzelia laevicaulis",
+  "rev": 1358646616,
+  "at": "2026-12-18"
+ }
 }

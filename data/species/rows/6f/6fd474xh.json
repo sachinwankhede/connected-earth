@@ -9,5 +9,10 @@
  "sid": "6fd474xh",
  "sk": "taxon",
  "src": "legacy",
- "was": "megachile-inermis"
+ "was": "megachile-inermis",
+ "aboutFrom": {
+  "title": "Megachile inermis",
+  "rev": 969506950,
+  "at": "2026-12-18"
+ }
 }

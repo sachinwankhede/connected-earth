@@ -9,5 +9,10 @@
  "sid": "m4hncvnb",
  "sk": "taxon",
  "src": "legacy",
- "was": "myotis-grisescens"
+ "was": "myotis-grisescens",
+ "aboutFrom": {
+  "title": "Gray bat",
+  "rev": 1386647026,
+  "at": "2026-12-18"
+ }
 }

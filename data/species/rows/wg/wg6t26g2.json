@@ -9,5 +9,10 @@
  "sid": "wg6t26g2",
  "sk": "taxon",
  "src": "legacy",
- "was": "psammophis-mossambicus"
+ "was": "psammophis-mossambicus",
+ "aboutFrom": {
+  "title": "Olive grass snake",
+  "rev": 1355152735,
+  "at": "2026-12-18"
+ }
 }

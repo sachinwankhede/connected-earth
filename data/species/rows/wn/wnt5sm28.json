@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Panoquina panoquinoides, known generally as the obscure skipper or beach skipper, is a species of grass skipper in the butterfly family Hesperiidae.",
- "was": "panoquina-panoquinoides"
+ "was": "panoquina-panoquinoides",
+ "aboutFrom": {
+  "title": "Panoquina panoquinoides",
+  "rev": 1325903916,
+  "at": "2026-12-18"
+ }
 }

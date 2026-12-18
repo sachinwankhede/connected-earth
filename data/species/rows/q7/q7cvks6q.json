@@ -9,5 +9,10 @@
  "sid": "q7cvks6q",
  "sk": "taxon",
  "src": "legacy",
- "was": "acer-macrophyllum"
+ "was": "acer-macrophyllum",
+ "aboutFrom": {
+  "title": "Acer macrophyllum",
+  "rev": 1383237336,
+  "at": "2026-12-18"
+ }
 }

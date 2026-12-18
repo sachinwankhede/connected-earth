@@ -9,5 +9,10 @@
  "sid": "rcvhhkw9",
  "sk": "taxon",
  "src": "legacy",
- "was": "ptilinopus-cinctus"
+ "was": "ptilinopus-cinctus",
+ "aboutFrom": {
+  "title": "Black-backed fruit dove",
+  "rev": 1385826721,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Brickellia californica, known by the common name California brickellbush, is a species of flowering plant in the family Asteraceae.",
- "was": "brickellia-californica"
+ "was": "brickellia-californica",
+ "aboutFrom": {
+  "title": "Brickellia californica",
+  "rev": 1383303535,
+  "at": "2026-12-18"
+ }
 }

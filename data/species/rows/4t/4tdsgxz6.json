@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Atriplex suberecta is a species of saltbush known by the common names sprawling saltbush, lagoon saltbush and Australian orache. It is native to Australia.",
- "was": "atriplex-suberecta"
+ "was": "atriplex-suberecta",
+ "aboutFrom": {
+  "title": "Atriplex suberecta",
+  "rev": 1297739489,
+  "at": "2026-12-18"
+ }
 }

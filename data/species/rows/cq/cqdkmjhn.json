@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lysimachia latifolia, sometimes called Trientalis latifolia, is a species of flowering plant in the family Primulaceae. It is known as starflower, chickweed-wintergreen, or Pacific starflower.",
- "was": "lysimachia-latifolia"
+ "was": "lysimachia-latifolia",
+ "aboutFrom": {
+  "title": "Lysimachia latifolia",
+  "rev": 1379753726,
+  "at": "2026-12-18"
+ }
 }

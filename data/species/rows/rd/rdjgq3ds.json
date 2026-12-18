@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The tree species Sorbus americana is commonly known as the American mountain-ash. It is a deciduous perennial tree, native to eastern North America.",
- "was": "sorbus-americana"
+ "was": "sorbus-americana",
+ "aboutFrom": {
+  "title": "Sorbus americana",
+  "rev": 1390109073,
+  "at": "2026-12-18"
+ }
 }

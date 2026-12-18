@@ -9,5 +9,10 @@
  "sid": "b38bz354",
  "sk": "taxon",
  "src": "legacy",
- "was": "physalis-walteri"
+ "was": "physalis-walteri",
+ "aboutFrom": {
+  "title": "Physalis walteri",
+  "rev": 1324061128,
+  "at": "2026-12-18"
+ }
 }

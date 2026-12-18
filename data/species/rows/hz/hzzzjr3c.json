@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Merriam's chipmunk is a species of chipmunk in the family Sciuridae. It is found in central and southern California in the United States and a small area in northern Baja California, Mexico.",
- "was": "tamias-merriami"
+ "was": "tamias-merriami",
+ "aboutFrom": {
+  "title": "Tamias merriami",
+  "rev": 1314702068,
+  "at": "2026-12-18"
+ }
 }

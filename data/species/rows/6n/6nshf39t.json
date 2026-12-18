@@ -9,5 +9,10 @@
  "sid": "6nshf39t",
  "sk": "taxon",
  "src": "legacy",
- "was": "heptapleurum-actinophyllum"
+ "was": "heptapleurum-actinophyllum",
+ "aboutFrom": {
+  "title": "Heptapleurum actinophyllum",
+  "rev": 1383411789,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Elymus hystrix, known as eastern bottlebrush grass, or bottle-brush-grass, is a bunchgrass in the grass family, Poaceae. It is native to the Eastern United States and Eastern Canada.",
- "was": "elymus-hystrix"
+ "was": "elymus-hystrix",
+ "aboutFrom": {
+  "title": "Elymus hystrix",
+  "rev": 1306381709,
+  "at": "2026-12-18"
+ }
 }

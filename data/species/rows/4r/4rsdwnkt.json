@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rhus ovata, commonly known as sugar bush or sugar sumac, is a shrub or small tree found growing in the canyons and slopes of the chaparral and related ecosystems in Southern California, Arizona, Baja…",
- "was": "rhus-ovata"
+ "was": "rhus-ovata",
+ "aboutFrom": {
+  "title": "Rhus ovata",
+  "rev": 1299177336,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "bbh39knp",
  "sk": "taxon",
  "src": "legacy",
- "was": "salvia-spathacea"
+ "was": "salvia-spathacea",
+ "aboutFrom": {
+  "title": "Salvia spathacea",
+  "rev": 1354922913,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The pecan is a species of hickory native to the Southern United States and northern Mexico in the region of the Mississippi River.",
- "was": "carya-illinoinensis"
+ "was": "carya-illinoinensis",
+ "aboutFrom": {
+  "title": "Carya illinoinensis",
+  "rev": 1369467020,
+  "at": "2026-12-18"
+ }
 }

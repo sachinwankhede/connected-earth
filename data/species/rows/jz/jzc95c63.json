@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Pycnanthemum muticum, commonly known as clustered mountain mint, is a plant from the genus Pycnanthemum that is native to the eastern United States.",
- "was": "pycnanthemum-muticum"
+ "was": "pycnanthemum-muticum",
+ "aboutFrom": {
+  "title": "Pycnanthemum muticum",
+  "rev": 1368702344,
+  "at": "2026-12-18"
+ }
 }

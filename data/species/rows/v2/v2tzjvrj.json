@@ -9,5 +9,10 @@
  "sid": "v2tzjvrj",
  "sk": "taxon",
  "src": "legacy",
- "was": "potamochoerus-porcus"
+ "was": "potamochoerus-porcus",
+ "aboutFrom": {
+  "title": "Red river hog",
+  "rev": 1387277269,
+  "at": "2026-12-18"
+ }
 }

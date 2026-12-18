@@ -9,5 +9,10 @@
  "sid": "b89hb7ns",
  "sk": "taxon",
  "src": "legacy",
- "was": "marmaronetta-angustirostris"
+ "was": "marmaronetta-angustirostris",
+ "aboutFrom": {
+  "title": "Marbled duck",
+  "rev": 1380602721,
+  "at": "2026-12-18"
+ }
 }

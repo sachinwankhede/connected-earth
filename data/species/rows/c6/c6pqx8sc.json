@@ -10,5 +10,10 @@
  "sid": "c6pqx8sc",
  "sk": "taxon",
  "about": "Salix myricoides, the bayberry willow or blue-leaf willow, is a species of flowering plant in the family Salicaceae, native to the Great Lakes region of the Midwestern United States, and to eastern…",
- "was": "salix-myricoides"
+ "was": "salix-myricoides",
+ "aboutFrom": {
+  "title": "Salix myricoides",
+  "rev": 1364974889,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "5hdf2crz",
  "sk": "taxon",
  "src": "legacy",
- "was": "bombus-sandersoni"
+ "was": "bombus-sandersoni",
+ "aboutFrom": {
+  "title": "Bombus sandersoni",
+  "rev": 1009108507,
+  "at": "2026-12-18"
+ }
 }

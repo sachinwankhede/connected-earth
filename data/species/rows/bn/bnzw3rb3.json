@@ -9,5 +9,10 @@
  "sid": "bnzw3rb3",
  "sk": "taxon",
  "src": "legacy",
- "was": "urocitellus-columbianus"
+ "was": "urocitellus-columbianus",
+ "aboutFrom": {
+  "title": "Urocitellus columbianus",
+  "rev": 1368649299,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "pbdbfz5j",
  "sk": "taxon",
  "src": "legacy",
- "was": "phalaris-arundinacea"
+ "was": "phalaris-arundinacea",
+ "aboutFrom": {
+  "title": "Phalaris arundinacea",
+  "rev": 1389449622,
+  "at": "2026-12-18"
+ }
 }

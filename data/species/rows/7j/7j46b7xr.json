@@ -9,5 +9,10 @@
  "sid": "7j46b7xr",
  "sk": "taxon",
  "src": "legacy",
- "was": "physematium-obtusum"
+ "was": "physematium-obtusum",
+ "aboutFrom": {
+  "title": "Physematium obtusum",
+  "rev": 1364047735,
+  "at": "2026-12-18"
+ }
 }

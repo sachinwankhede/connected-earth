@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Pinus virginiana, the Virginia pine, scrub pine, Jersey pine, or possum pine, is a medium-sized conifer in the family Pinaceae, a pine often found on poorer soils from Long Island in southern New…",
- "was": "pinus-virginiana"
+ "was": "pinus-virginiana",
+ "aboutFrom": {
+  "title": "Pinus virginiana",
+  "rev": 1375590093,
+  "at": "2026-12-18"
+ }
 }

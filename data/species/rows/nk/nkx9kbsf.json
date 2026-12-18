@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex digitalis, common name slender woodland sedge,is a tussock-forming species of perennial sedge in the family Cyperaceae.",
- "was": "carex-digitalis"
+ "was": "carex-digitalis",
+ "aboutFrom": {
+  "title": "Carex digitalis",
+  "rev": 1327783123,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "fk2zkjgn",
  "sk": "taxon",
  "src": "legacy",
- "was": "rostrhamus-sociabilis"
+ "was": "rostrhamus-sociabilis",
+ "aboutFrom": {
+  "title": "Snail kite",
+  "rev": 1379927191,
+  "at": "2026-12-18"
+ }
 }

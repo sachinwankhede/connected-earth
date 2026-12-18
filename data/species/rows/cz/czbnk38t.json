@@ -9,5 +9,10 @@
  "sid": "czbnk38t",
  "sk": "taxon",
  "src": "legacy",
- "was": "iris-verna"
+ "was": "iris-verna",
+ "aboutFrom": {
+  "title": "Iris verna",
+  "rev": 1378832980,
+  "at": "2026-12-18"
+ }
 }

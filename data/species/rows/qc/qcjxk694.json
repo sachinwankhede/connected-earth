@@ -9,5 +9,10 @@
  "sid": "qcjxk694",
  "sk": "taxon",
  "src": "legacy",
- "was": "lepomis-macrochirus"
+ "was": "lepomis-macrochirus",
+ "aboutFrom": {
+  "title": "Bluegill",
+  "rev": 1386611386,
+  "at": "2026-12-18"
+ }
 }

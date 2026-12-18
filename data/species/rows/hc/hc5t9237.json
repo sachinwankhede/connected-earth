@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Anastrangalia laetifica, the dimorphic flower longhorn, is a species of beetle from family Cerambycidae found in Canada, United States, and Mexico.",
- "was": "anastrangalia-laetifica"
+ "was": "anastrangalia-laetifica",
+ "aboutFrom": {
+  "title": "Anastrangalia laetifica",
+  "rev": 1233026918,
+  "at": "2026-12-18"
+ }
 }

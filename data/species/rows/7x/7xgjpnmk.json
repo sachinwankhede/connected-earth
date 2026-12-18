@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "lupinus"
+ "was": "lupinus",
+ "aboutFrom": {
+  "title": "Lupinus",
+  "rev": 1374459458,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "qwsfrmtd",
  "sk": "taxon",
  "src": "legacy",
- "was": "trichechus-manatus"
+ "was": "trichechus-manatus",
+ "aboutFrom": {
+  "title": "West Indian manatee",
+  "rev": 1390666935,
+  "at": "2026-12-18"
+ }
 }

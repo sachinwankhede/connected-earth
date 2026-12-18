@@ -9,5 +9,10 @@
  "sid": "zdzpsptg",
  "sk": "taxon",
  "src": "legacy",
- "was": "antidorcas-marsupialis"
+ "was": "antidorcas-marsupialis",
+ "aboutFrom": {
+  "title": "Springbok",
+  "rev": 1380373272,
+  "at": "2026-12-18"
+ }
 }

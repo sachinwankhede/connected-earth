@@ -9,5 +9,10 @@
  "sid": "3g3csjvf",
  "sk": "taxon",
  "src": "legacy",
- "was": "larus-glaucescens"
+ "was": "larus-glaucescens",
+ "aboutFrom": {
+  "title": "Glaucous-winged gull",
+  "rev": 1374102198,
+  "at": "2026-12-18"
+ }
 }

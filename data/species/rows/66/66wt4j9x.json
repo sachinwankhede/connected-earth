@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Polygonum paronychia is a species of flowering plant in the knotweed family known by the common names dune knotweed, black knotweed, and beach knotweed.",
- "was": "polygonum-paronychia"
+ "was": "polygonum-paronychia",
+ "aboutFrom": {
+  "title": "Polygonum paronychia",
+  "rev": 1376219884,
+  "at": "2026-12-18"
+ }
 }

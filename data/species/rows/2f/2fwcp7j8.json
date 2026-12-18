@@ -9,5 +9,10 @@
  "sid": "2fwcp7j8",
  "sk": "taxon",
  "src": "legacy",
- "was": "salix-bebbiana"
+ "was": "salix-bebbiana",
+ "aboutFrom": {
+  "title": "Salix bebbiana",
+  "rev": 1323300124,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Arctostaphylos pringlei is a plant that grows at elevations between 4000 and 7000 ft in southern California, Arizona, and southwest Utah.",
- "was": "arctostaphylos-pringlei"
+ "was": "arctostaphylos-pringlei",
+ "aboutFrom": {
+  "title": "Arctostaphylos pringlei",
+  "rev": 1329729995,
+  "at": "2026-12-18"
+ }
 }

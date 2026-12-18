@@ -9,5 +9,10 @@
  "sid": "8998xr2x",
  "sk": "taxon",
  "src": "legacy",
- "was": "sciurus-griseus"
+ "was": "sciurus-griseus",
+ "aboutFrom": {
+  "title": "Sciurus griseus",
+  "rev": 1391807006,
+  "at": "2026-12-18"
+ }
 }

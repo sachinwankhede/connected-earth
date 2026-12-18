@@ -9,5 +9,10 @@
  "sid": "6kjkc56m",
  "sk": "taxon",
  "src": "legacy",
- "was": "angiopteris-evecta"
+ "was": "angiopteris-evecta",
+ "aboutFrom": {
+  "title": "Angiopteris evecta",
+  "rev": 1391349487,
+  "at": "2026-12-18"
+ }
 }

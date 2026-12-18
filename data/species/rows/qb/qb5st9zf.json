@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rubus trivialis, commonly known as southern dewberry, is a species of flowering plant in the rose family (Rosaceae). It is distinguished from northern dewberry (R. flagellaris) by its hispid stems.",
- "was": "rubus-trivialis"
+ "was": "rubus-trivialis",
+ "aboutFrom": {
+  "title": "Rubus trivialis",
+  "rev": 1354668891,
+  "at": "2026-12-18"
+ }
 }

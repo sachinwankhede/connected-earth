@@ -9,5 +9,10 @@
  "sid": "f43m23fz",
  "sk": "taxon",
  "src": "legacy",
- "was": "phoebis-sennae"
+ "was": "phoebis-sennae",
+ "aboutFrom": {
+  "title": "Phoebis sennae",
+  "rev": 1387352403,
+  "at": "2026-12-18"
+ }
 }

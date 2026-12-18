@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Artemisia ludoviciana is a North American species of flowering plant in the daisy family Asteraceae, known by several common names, including silver wormwood, western mugwort, Louisiana wormwood,…",
- "was": "artemisia-ludoviciana"
+ "was": "artemisia-ludoviciana",
+ "aboutFrom": {
+  "title": "Artemisia ludoviciana",
+  "rev": 1376515378,
+  "at": "2026-12-18"
+ }
 }

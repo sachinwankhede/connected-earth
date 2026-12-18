@@ -9,5 +9,10 @@
  "sid": "sh9t35p9",
  "sk": "taxon",
  "src": "legacy",
- "was": "salix-lucida"
+ "was": "salix-lucida",
+ "aboutFrom": {
+  "title": "Salix lucida",
+  "rev": 1322395615,
+  "at": "2026-12-18"
+ }
 }

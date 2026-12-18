@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "atractosteus-spatula"
+ "was": "atractosteus-spatula",
+ "aboutFrom": {
+  "title": "Alligator gar",
+  "rev": 1390880878,
+  "at": "2026-12-18"
+ }
 }

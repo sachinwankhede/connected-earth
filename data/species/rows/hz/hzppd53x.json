@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Hottonia inflata, the American featherfoil or featherfoil, is an aquatic plant in the family Primulaceae.",
- "was": "hottonia-inflata"
+ "was": "hottonia-inflata",
+ "aboutFrom": {
+  "title": "Hottonia inflata",
+  "rev": 1229595849,
+  "at": "2026-12-18"
+ }
 }

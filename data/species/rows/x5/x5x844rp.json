@@ -9,5 +9,10 @@
  "sid": "x5x844rp",
  "sk": "taxon",
  "src": "legacy",
- "was": "bombus-impatiens"
+ "was": "bombus-impatiens",
+ "aboutFrom": {
+  "title": "Bombus impatiens",
+  "rev": 1388200034,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "8jnjcvns",
  "sk": "taxon",
  "src": "legacy",
- "was": "silene-stellata"
+ "was": "silene-stellata",
+ "aboutFrom": {
+  "title": "Silene stellata",
+  "rev": 1297850427,
+  "at": "2026-12-18"
+ }
 }

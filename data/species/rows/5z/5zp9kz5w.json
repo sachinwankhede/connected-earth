@@ -10,5 +10,10 @@
  "src": "legacy",
  "about": "Hypoprepia fucosa, the painted lichen moth, is a moth of the family Erebidae. The species was first described by Jacob Hübner in 1831.",
  "stage": "pilot",
- "was": "hypoprepia-fucosa"
+ "was": "hypoprepia-fucosa",
+ "aboutFrom": {
+  "title": "Hypoprepia fucosa",
+  "rev": 1353496602,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "p77sjv6w",
  "sk": "taxon",
  "src": "legacy",
- "was": "pterodroma-hypoleuca"
+ "was": "pterodroma-hypoleuca",
+ "aboutFrom": {
+  "title": "Bonin petrel",
+  "rev": 1355300493,
+  "at": "2026-12-18"
+ }
 }

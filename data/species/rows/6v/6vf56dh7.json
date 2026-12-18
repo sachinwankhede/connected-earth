@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The ring-necked duck is a diving duck from North America commonly found in freshwater ponds and lakes.",
- "was": "aythya-collaris"
+ "was": "aythya-collaris",
+ "aboutFrom": {
+  "title": "Aythya collaris",
+  "rev": 1380702743,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "4w7srxkd",
  "sk": "taxon",
  "src": "legacy",
- "was": "agkistrodon-piscivorus"
+ "was": "agkistrodon-piscivorus",
+ "aboutFrom": {
+  "title": "Agkistrodon piscivorus",
+  "rev": 1384633637,
+  "at": "2026-12-18"
+ }
 }

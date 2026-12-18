@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Pseudognaphalium obtusifolium, synonyms including Gnaphalium obtusifolium and Pseudognaphalium saxicola, is a member of the family Asteraceae.",
- "was": "pseudognaphalium-obtusifolium"
+ "was": "pseudognaphalium-obtusifolium",
+ "aboutFrom": {
+  "title": "Pseudognaphalium obtusifolium",
+  "rev": 1384597263,
+  "at": "2026-12-18"
+ }
 }

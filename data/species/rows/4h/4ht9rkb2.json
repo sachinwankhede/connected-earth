@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rhynchospora scirpoides, also referred to as Psilocarya scirpoides; common names long-beaked beaksedge and long-beaked bald rush; is a plant in the Rhynchospora genus found in North America.",
- "was": "rhynchospora-scirpoides"
+ "was": "rhynchospora-scirpoides",
+ "aboutFrom": {
+  "title": "Rhynchospora scirpoides",
+  "rev": 1299750911,
+  "at": "2026-12-18"
+ }
 }

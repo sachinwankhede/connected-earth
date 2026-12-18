@@ -9,5 +9,10 @@
  "sid": "t29jw2tm",
  "sk": "taxon",
  "src": "legacy",
- "was": "hemiphaga-novaeseelandiae"
+ "was": "hemiphaga-novaeseelandiae",
+ "aboutFrom": {
+  "title": "Kererū",
+  "rev": 1389577670,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "b28c2vc2",
  "sk": "taxon",
  "src": "legacy",
- "was": "sylvicapra-grimmia"
+ "was": "sylvicapra-grimmia",
+ "aboutFrom": {
+  "title": "Common duiker",
+  "rev": 1387266122,
+  "at": "2026-12-18"
+ }
 }

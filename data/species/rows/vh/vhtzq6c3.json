@@ -9,5 +9,10 @@
  "sid": "vhtzq6c3",
  "sk": "taxon",
  "src": "legacy",
- "was": "broussonetia-papyrifera"
+ "was": "broussonetia-papyrifera",
+ "aboutFrom": {
+  "title": "Broussonetia papyrifera",
+  "rev": 1383885406,
+  "at": "2026-12-18"
+ }
 }

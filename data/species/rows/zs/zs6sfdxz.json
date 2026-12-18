@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The fish crow is a species of crow associated with wetland habitats in the eastern and southeastern United States.",
- "was": "corvus-ossifragus"
+ "was": "corvus-ossifragus",
+ "aboutFrom": {
+  "title": "Corvus ossifragus",
+  "rev": 1371085676,
+  "at": "2026-12-18"
+ }
 }

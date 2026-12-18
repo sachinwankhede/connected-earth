@@ -9,5 +9,10 @@
  "sid": "ssr745p6",
  "sk": "taxon",
  "src": "legacy",
- "was": "psidium-cattleianum"
+ "was": "psidium-cattleianum",
+ "aboutFrom": {
+  "title": "Psidium cattleianum",
+  "rev": 1383415084,
+  "at": "2026-12-18"
+ }
 }

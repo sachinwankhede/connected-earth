@@ -9,5 +9,10 @@
  "sid": "s2jcqksw",
  "sk": "taxon",
  "src": "legacy",
- "was": "argemone-polyanthemos"
+ "was": "argemone-polyanthemos",
+ "aboutFrom": {
+  "title": "Argemone polyanthemos",
+  "rev": 1327934273,
+  "at": "2026-12-18"
+ }
 }

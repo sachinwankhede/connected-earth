@@ -9,5 +9,10 @@
  "sid": "r4csv3gt",
  "sk": "taxon",
  "src": "legacy",
- "was": "pugettia-producta"
+ "was": "pugettia-producta",
+ "aboutFrom": {
+  "title": "Pugettia producta",
+  "rev": 1355039244,
+  "at": "2026-12-18"
+ }
 }

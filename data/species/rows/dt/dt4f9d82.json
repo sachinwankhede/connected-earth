@@ -9,5 +9,10 @@
  "sid": "dt4f9d82",
  "sk": "taxon",
  "src": "legacy",
- "was": "gypaetus-barbatus"
+ "was": "gypaetus-barbatus",
+ "aboutFrom": {
+  "title": "Bearded vulture",
+  "rev": 1389101070,
+  "at": "2026-12-18"
+ }
 }

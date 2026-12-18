@@ -9,5 +9,10 @@
  "sid": "f6ffqjtn",
  "sk": "taxon",
  "src": "legacy",
- "was": "melastoma-malabathricum"
+ "was": "melastoma-malabathricum",
+ "aboutFrom": {
+  "title": "Melastoma malabathricum",
+  "rev": 1391932076,
+  "at": "2026-12-18"
+ }
 }

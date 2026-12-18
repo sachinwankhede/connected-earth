@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The ferruginous hawk is a large bird of prey and belongs to the broad-winged buteo hawks.",
- "was": "buteo-regalis"
+ "was": "buteo-regalis",
+ "aboutFrom": {
+  "title": "Buteo regalis",
+  "rev": 1381024768,
+  "at": "2026-12-18"
+ }
 }

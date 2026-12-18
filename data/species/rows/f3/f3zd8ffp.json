@@ -9,5 +9,10 @@
  "sid": "f3zd8ffp",
  "sk": "taxon",
  "src": "legacy",
- "was": "echinacea-simulata"
+ "was": "echinacea-simulata",
+ "aboutFrom": {
+  "title": "Echinacea simulata",
+  "rev": 1297707765,
+  "at": "2026-12-18"
+ }
 }

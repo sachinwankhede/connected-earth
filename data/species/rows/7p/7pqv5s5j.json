@@ -9,5 +9,10 @@
  "sid": "7pqv5s5j",
  "sk": "taxon",
  "src": "legacy",
- "was": "chalcomitra-balfouri"
+ "was": "chalcomitra-balfouri",
+ "aboutFrom": {
+  "title": "Socotra sunbird",
+  "rev": 1379847843,
+  "at": "2026-12-18"
+ }
 }

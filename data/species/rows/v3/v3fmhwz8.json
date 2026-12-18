@@ -9,5 +9,10 @@
  "sid": "v3fmhwz8",
  "sk": "taxon",
  "src": "legacy",
- "was": "astrocaryum-standleyanum"
+ "was": "astrocaryum-standleyanum",
+ "aboutFrom": {
+  "title": "Astrocaryum standleyanum",
+  "rev": 1365354262,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "8d5hg6mw",
  "sk": "taxon",
  "src": "legacy",
- "was": "augochlorella-aurata"
+ "was": "augochlorella-aurata",
+ "aboutFrom": {
+  "title": "Augochlorella aurata",
+  "rev": 1314283084,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "z4jxq9ww",
  "sk": "taxon",
  "src": "legacy",
- "was": "spatula-discors"
+ "was": "spatula-discors",
+ "aboutFrom": {
+  "title": "Spatula discors",
+  "rev": 1387170685,
+  "at": "2026-12-18"
+ }
 }

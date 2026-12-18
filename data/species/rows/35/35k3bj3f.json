@@ -9,5 +9,10 @@
  "sid": "35k3bj3f",
  "sk": "taxon",
  "src": "legacy",
- "was": "mya-truncata"
+ "was": "mya-truncata",
+ "aboutFrom": {
+  "title": "Mya truncata",
+  "rev": 1387325252,
+  "at": "2026-12-18"
+ }
 }

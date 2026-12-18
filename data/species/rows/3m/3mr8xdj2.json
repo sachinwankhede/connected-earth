@@ -9,5 +9,10 @@
  "sid": "3mr8xdj2",
  "sk": "taxon",
  "src": "legacy",
- "was": "planera-aquatica"
+ "was": "planera-aquatica",
+ "aboutFrom": {
+  "title": "Planera aquatica",
+  "rev": 1355830144,
+  "at": "2026-12-18"
+ }
 }

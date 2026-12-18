@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Artemisia spinescens is a North American species of sagebrush in the sunflower family, known by the common name budsage.",
- "was": "artemisia-spinescens"
+ "was": "artemisia-spinescens",
+ "aboutFrom": {
+  "title": "Artemisia spinescens",
+  "rev": 1372171319,
+  "at": "2026-12-18"
+ }
 }

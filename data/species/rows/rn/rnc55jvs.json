@@ -9,5 +9,10 @@
  "sid": "rnc55jvs",
  "sk": "taxon",
  "src": "legacy",
- "was": "iris-hartwegii"
+ "was": "iris-hartwegii",
+ "aboutFrom": {
+  "title": "Iris hartwegii",
+  "rev": 1326603725,
+  "at": "2026-12-18"
+ }
 }

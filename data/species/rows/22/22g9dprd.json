@@ -9,5 +9,10 @@
  "sid": "22g9dprd",
  "sk": "taxon",
  "src": "legacy",
- "was": "lepus-coreanus"
+ "was": "lepus-coreanus",
+ "aboutFrom": {
+  "title": "Korean hare",
+  "rev": 1350903465,
+  "at": "2026-12-18"
+ }
 }

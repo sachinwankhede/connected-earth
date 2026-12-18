@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Helianthus porteri is a species of sunflower known by the common names Porter's sunflower, Stone Mountain daisy and Confederate daisy.",
- "was": "helianthus-porteri"
+ "was": "helianthus-porteri",
+ "aboutFrom": {
+  "title": "Helianthus porteri",
+  "rev": 1307036821,
+  "at": "2026-12-18"
+ }
 }

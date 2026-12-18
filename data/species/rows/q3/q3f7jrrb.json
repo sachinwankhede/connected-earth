@@ -9,5 +9,10 @@
  "sid": "q3f7jrrb",
  "sk": "taxon",
  "src": "legacy",
- "was": "capreolus-capreolus"
+ "was": "capreolus-capreolus",
+ "aboutFrom": {
+  "title": "European roe deer",
+  "rev": 1388001069,
+  "at": "2026-12-18"
+ }
 }

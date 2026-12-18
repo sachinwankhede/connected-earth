@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "dasyprocta",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Agouti",
+  "rev": 1390916450,
+  "at": "2026-12-18"
+ }
 }

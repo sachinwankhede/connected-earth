@@ -9,5 +9,10 @@
  "sid": "5nqj9q9g",
  "sk": "taxon",
  "src": "legacy",
- "was": "calocedrus-macrolepis"
+ "was": "calocedrus-macrolepis",
+ "aboutFrom": {
+  "title": "Calocedrus macrolepis",
+  "rev": 1372042866,
+  "at": "2026-12-18"
+ }
 }

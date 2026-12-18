@@ -11,5 +11,10 @@
  "stage": "pilot",
  "tl": 3,
  "was": "haliaeetus-leucogaster",
- "wiki": "White-bellied sea eagle"
+ "wiki": "White-bellied sea eagle",
+ "aboutFrom": {
+  "title": "White-bellied sea eagle",
+  "rev": 1387971362,
+  "at": "2026-12-18"
+ }
 }

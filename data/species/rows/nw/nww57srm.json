@@ -9,5 +9,10 @@
  "sid": "nww57srm",
  "sk": "taxon",
  "src": "legacy",
- "was": "crataegus-crus-galli"
+ "was": "crataegus-crus-galli",
+ "aboutFrom": {
+  "title": "Crataegus crus-galli",
+  "rev": 1390110067,
+  "at": "2026-12-18"
+ }
 }

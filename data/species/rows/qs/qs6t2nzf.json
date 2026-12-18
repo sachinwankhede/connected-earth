@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Nemoria bistriaria, the red-fringed emerald or two-striped emerald, is a species of moth of the family Geometridae.",
- "was": "nemoria-bistriaria"
+ "was": "nemoria-bistriaria",
+ "aboutFrom": {
+  "title": "Nemoria bistriaria",
+  "rev": 1317328765,
+  "at": "2026-12-18"
+ }
 }

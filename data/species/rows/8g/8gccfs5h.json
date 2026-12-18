@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lathyrus ochroleucus, the cream pea, is a species of wild pea in the family Fabaceae. It is native to the northern United States and Canada.",
- "was": "lathyrus-ochroleucus"
+ "was": "lathyrus-ochroleucus",
+ "aboutFrom": {
+  "title": "Lathyrus ochroleucus",
+  "rev": 1378698148,
+  "at": "2026-12-18"
+ }
 }

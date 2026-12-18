@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "aegilops"
+ "was": "aegilops",
+ "aboutFrom": {
+  "title": "Aegilops",
+  "rev": 1366045715,
+  "at": "2026-12-18"
+ }
 }

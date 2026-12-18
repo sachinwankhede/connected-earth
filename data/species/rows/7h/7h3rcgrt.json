@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "epinephelus",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Epinephelus",
+  "rev": 1388831358,
+  "at": "2026-12-18"
+ }
 }

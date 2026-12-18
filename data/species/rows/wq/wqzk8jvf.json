@@ -9,5 +9,10 @@
  "sid": "wqzk8jvf",
  "sk": "taxon",
  "src": "legacy",
- "was": "anolis-distichus"
+ "was": "anolis-distichus",
+ "aboutFrom": {
+  "title": "Anolis distichus",
+  "rev": 1297052052,
+  "at": "2026-12-18"
+ }
 }

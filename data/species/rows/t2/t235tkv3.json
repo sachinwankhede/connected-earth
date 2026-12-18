@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Toxicodendron vernix, commonly known as poison sumac, or swamp-sumach, is a woody shrub or small tree growing to 9 metres (30 feet) tall. It was previously known as Rhus vernix.",
- "was": "toxicodendron-vernix"
+ "was": "toxicodendron-vernix",
+ "aboutFrom": {
+  "title": "Toxicodendron vernix",
+  "rev": 1387276029,
+  "at": "2026-12-18"
+ }
 }

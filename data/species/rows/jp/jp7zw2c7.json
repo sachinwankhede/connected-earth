@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Helianthus grosseserratus, commonly known as sawtooth sunflower or thick-tooth sunflower, is a perennial sunflower in the family Asteraceae, with a large flowering head (inflorescence).",
- "was": "helianthus-grosseserratus"
+ "was": "helianthus-grosseserratus",
+ "aboutFrom": {
+  "title": "Helianthus grosseserratus",
+  "rev": 1345378017,
+  "at": "2026-12-18"
+ }
 }

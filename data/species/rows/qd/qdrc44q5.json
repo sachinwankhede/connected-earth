@@ -9,5 +9,10 @@
  "sid": "qdrc44q5",
  "sk": "taxon",
  "src": "legacy",
- "was": "rudbeckia-hirta"
+ "was": "rudbeckia-hirta",
+ "aboutFrom": {
+  "title": "Rudbeckia hirta",
+  "rev": 1387707353,
+  "at": "2026-12-18"
+ }
 }

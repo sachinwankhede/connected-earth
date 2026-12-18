@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "hyphaene"
+ "was": "hyphaene",
+ "aboutFrom": {
+  "title": "Hyphaene",
+  "rev": 1337668220,
+  "at": "2026-12-18"
+ }
 }

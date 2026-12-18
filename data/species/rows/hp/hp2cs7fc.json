@@ -9,5 +9,10 @@
  "sid": "hp2cs7fc",
  "sk": "taxon",
  "src": "legacy",
- "was": "melanerpes-carolinus"
+ "was": "melanerpes-carolinus",
+ "aboutFrom": {
+  "title": "Melanerpes carolinus",
+  "rev": 1386482813,
+  "at": "2026-12-18"
+ }
 }

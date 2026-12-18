@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex sprengelii, known as Sprengel's sedge and long-beaked sedge, is a sedge with hanging seed heads, native to North America.",
- "was": "carex-sprengelii"
+ "was": "carex-sprengelii",
+ "aboutFrom": {
+  "title": "Carex sprengelii",
+  "rev": 1272612525,
+  "at": "2026-12-18"
+ }
 }

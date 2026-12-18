@@ -9,5 +9,10 @@
  "sid": "kdkjvpxb",
  "sk": "taxon",
  "src": "legacy",
- "was": "gulo-gulo"
+ "was": "gulo-gulo",
+ "aboutFrom": {
+  "title": "Wolverine",
+  "rev": 1387278378,
+  "at": "2026-12-18"
+ }
 }

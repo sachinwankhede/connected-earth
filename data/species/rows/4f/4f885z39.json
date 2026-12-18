@@ -9,5 +9,10 @@
  "sid": "4f885z39",
  "sk": "taxon",
  "src": "legacy",
- "was": "chionomys-nivalis"
+ "was": "chionomys-nivalis",
+ "aboutFrom": {
+  "title": "European snow vole",
+  "rev": 1334862361,
+  "at": "2026-12-18"
+ }
 }

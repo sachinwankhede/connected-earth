@@ -10,5 +10,10 @@
  "sid": "2h3bztxp",
  "sk": "taxon",
  "about": "Salvia columbariae is an annual plant that is commonly called chia, chia sage, golden chia, or desert chia, because its seeds are used in the same way as those of Salvia hispanica (chia).",
- "was": "salvia-columbariae"
+ "was": "salvia-columbariae",
+ "aboutFrom": {
+  "title": "Salvia columbariae",
+  "rev": 1381222648,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "qv5bg6w5",
  "sk": "taxon",
  "src": "legacy",
- "was": "campsis-radicans"
+ "was": "campsis-radicans",
+ "aboutFrom": {
+  "title": "Campsis radicans",
+  "rev": 1379772090,
+  "at": "2026-12-18"
+ }
 }

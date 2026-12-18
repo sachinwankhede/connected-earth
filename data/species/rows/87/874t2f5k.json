@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Arctostaphylos glandulosa, with the common name Eastwood's manzanita, is a species of manzanita.",
- "was": "arctostaphylos-glandulosa"
+ "was": "arctostaphylos-glandulosa",
+ "aboutFrom": {
+  "title": "Arctostaphylos glandulosa",
+  "rev": 1360599164,
+  "at": "2026-12-18"
+ }
 }

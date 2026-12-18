@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "mahonia-harrisoniana",
- "about": "Berberis harrisoniana is a rare species of flowering plant in the barberry family, Berberidaceae."
+ "about": "Berberis harrisoniana is a rare species of flowering plant in the barberry family, Berberidaceae.",
+ "aboutFrom": {
+  "title": "Berberis harrisoniana",
+  "rev": 1383196813,
+  "at": "2026-12-18"
+ }
 }

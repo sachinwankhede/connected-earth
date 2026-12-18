@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Anavitrinella pampinaria, the common gray, is a moth of the family Geometridae. The species was first described by Achille Guenée in 1857.",
- "was": "anavitrinella-pampinaria"
+ "was": "anavitrinella-pampinaria",
+ "aboutFrom": {
+  "title": "Anavitrinella pampinaria",
+  "rev": 1345113176,
+  "at": "2026-12-18"
+ }
 }

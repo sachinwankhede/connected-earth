@@ -9,5 +9,10 @@
  "sid": "3xrfzhzw",
  "sk": "taxon",
  "src": "legacy",
- "was": "fendlera-rupicola"
+ "was": "fendlera-rupicola",
+ "aboutFrom": {
+  "title": "Fendlera rupicola",
+  "rev": 1250664924,
+  "at": "2026-12-18"
+ }
 }

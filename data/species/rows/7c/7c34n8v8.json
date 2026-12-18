@@ -9,5 +9,10 @@
  "sid": "7c34n8v8",
  "sk": "taxon",
  "src": "legacy",
- "was": "phalcoboenus-australis"
+ "was": "phalcoboenus-australis",
+ "aboutFrom": {
+  "title": "Striated caracara",
+  "rev": 1376735135,
+  "at": "2026-12-18"
+ }
 }

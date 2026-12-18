@@ -9,5 +9,10 @@
  "sid": "bcwnkndc",
  "sk": "taxon",
  "src": "legacy",
- "was": "atriplex-prostrata"
+ "was": "atriplex-prostrata",
+ "aboutFrom": {
+  "title": "Atriplex prostrata",
+  "rev": 1380036880,
+  "at": "2026-12-18"
+ }
 }

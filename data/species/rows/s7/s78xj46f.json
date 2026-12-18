@@ -9,5 +9,10 @@
  "sid": "s78xj46f",
  "sk": "taxon",
  "src": "legacy",
- "was": "sialia-sialis"
+ "was": "sialia-sialis",
+ "aboutFrom": {
+  "title": "Sialia sialis",
+  "rev": 1388380774,
+  "at": "2026-12-18"
+ }
 }

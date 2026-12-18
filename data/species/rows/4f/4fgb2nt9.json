@@ -9,5 +9,10 @@
  "sid": "4fgb2nt9",
  "sk": "taxon",
  "src": "legacy",
- "was": "stenella-longirostris"
+ "was": "stenella-longirostris",
+ "aboutFrom": {
+  "title": "Spinner dolphin",
+  "rev": 1390661074,
+  "at": "2026-12-18"
+ }
 }

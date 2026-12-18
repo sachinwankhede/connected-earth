@@ -9,5 +9,10 @@
  "sid": "4f8bbqrn",
  "sk": "taxon",
  "src": "legacy",
- "was": "elaeagnus-umbellata"
+ "was": "elaeagnus-umbellata",
+ "aboutFrom": {
+  "title": "Elaeagnus umbellata",
+  "rev": 1390115864,
+  "at": "2026-12-18"
+ }
 }

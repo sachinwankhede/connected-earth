@@ -9,5 +9,10 @@
  "sid": "td3s6fbz",
  "sk": "taxon",
  "src": "legacy",
- "was": "bombus-centralis"
+ "was": "bombus-centralis",
+ "aboutFrom": {
+  "title": "Bombus centralis",
+  "rev": 1314240883,
+  "at": "2026-12-18"
+ }
 }

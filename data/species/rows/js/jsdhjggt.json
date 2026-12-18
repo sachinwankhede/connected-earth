@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Sambucus cerulea or Sambucus nigra subsp. cerulea, with the common names blue elderberry and blue elder, is a coarse textured shrub species of elder in the family Viburnaceae.",
- "was": "sambucus-cerulea"
+ "was": "sambucus-cerulea",
+ "aboutFrom": {
+  "title": "Sambucus cerulea",
+  "rev": 1363374207,
+  "at": "2026-12-18"
+ }
 }

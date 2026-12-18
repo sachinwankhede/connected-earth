@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Viola eriocarpa (syn. Viola pubescens var.",
- "was": "viola-eriocarpa"
+ "was": "viola-eriocarpa",
+ "aboutFrom": {
+  "title": "Viola eriocarpa",
+  "rev": 1390341057,
+  "at": "2026-12-18"
+ }
 }

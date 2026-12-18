@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Symphoricarpos occidentalis, commonly called western snowberry, is a woody species of flowering plant in the honeysuckle family.",
- "was": "symphoricarpos-occidentalis"
+ "was": "symphoricarpos-occidentalis",
+ "aboutFrom": {
+  "title": "Symphoricarpos occidentalis",
+  "rev": 1383908314,
+  "at": "2026-12-18"
+ }
 }

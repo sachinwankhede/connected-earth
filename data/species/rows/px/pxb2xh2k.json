@@ -9,5 +9,10 @@
  "sid": "pxb2xh2k",
  "sk": "taxon",
  "src": "legacy",
- "was": "haliaeetus-leucocephalus"
+ "was": "haliaeetus-leucocephalus",
+ "aboutFrom": {
+  "title": "Bald eagle",
+  "rev": 1390536664,
+  "at": "2026-12-18"
+ }
 }

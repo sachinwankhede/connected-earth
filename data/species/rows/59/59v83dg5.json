@@ -9,5 +9,10 @@
  "sid": "59v83dg5",
  "sk": "taxon",
  "src": "legacy",
- "was": "cornus-florida"
+ "was": "cornus-florida",
+ "aboutFrom": {
+  "title": "Cornus florida",
+  "rev": 1384388171,
+  "at": "2026-12-18"
+ }
 }

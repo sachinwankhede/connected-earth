@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Passiflora tarminiana (or banana passionfruit) is a species of passionfruit.",
- "was": "passiflora-tarminiana"
+ "was": "passiflora-tarminiana",
+ "aboutFrom": {
+  "title": "Passiflora tarminiana",
+  "rev": 1352787405,
+  "at": "2026-12-18"
+ }
 }

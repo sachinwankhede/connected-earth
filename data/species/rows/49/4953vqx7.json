@@ -9,5 +9,10 @@
  "sid": "4953vqx7",
  "sk": "taxon",
  "src": "legacy",
- "was": "canis-lupaster"
+ "was": "canis-lupaster",
+ "aboutFrom": {
+  "title": "African golden wolf",
+  "rev": 1391915353,
+  "at": "2026-12-18"
+ }
 }

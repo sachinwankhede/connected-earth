@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lupinus arizonicus, the Arizona lupine, is a flowering plant in the legume family Fabaceae, native to the Mojave and Sonoran Deserts of North America, where it can be found growing in open places and…",
- "was": "lupinus-arizonicus"
+ "was": "lupinus-arizonicus",
+ "aboutFrom": {
+  "title": "Lupinus arizonicus",
+  "rev": 1337767842,
+  "at": "2026-12-18"
+ }
 }

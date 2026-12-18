@@ -9,5 +9,10 @@
  "sid": "f8fksv5s",
  "sk": "taxon",
  "src": "legacy",
- "was": "bombus-vagans"
+ "was": "bombus-vagans",
+ "aboutFrom": {
+  "title": "Bombus vagans",
+  "rev": 1356081554,
+  "at": "2026-12-18"
+ }
 }

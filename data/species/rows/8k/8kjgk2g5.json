@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Eristalis tenax, the common drone fly, is a common, migratory, cosmopolitan species of hover fly.",
- "was": "eristalis-tenax"
+ "was": "eristalis-tenax",
+ "aboutFrom": {
+  "title": "Eristalis tenax",
+  "rev": 1388255518,
+  "at": "2026-12-18"
+ }
 }

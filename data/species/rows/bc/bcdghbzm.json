@@ -9,5 +9,10 @@
  "sid": "bcdghbzm",
  "sk": "taxon",
  "src": "legacy",
- "was": "eriogonum-jamesii"
+ "was": "eriogonum-jamesii",
+ "aboutFrom": {
+  "title": "Eriogonum jamesii",
+  "rev": 1371299855,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "xck8wfv8",
  "sk": "taxon",
  "src": "legacy",
- "was": "simmondsia-chinensis"
+ "was": "simmondsia-chinensis",
+ "aboutFrom": {
+  "title": "Simmondsia chinensis",
+  "rev": 1391425006,
+  "at": "2026-12-18"
+ }
 }

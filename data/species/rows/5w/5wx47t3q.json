@@ -9,5 +9,10 @@
  "sid": "5wx47t3q",
  "sk": "taxon",
  "src": "legacy",
- "was": "tiarella-trifoliata"
+ "was": "tiarella-trifoliata",
+ "aboutFrom": {
+  "title": "Tiarella trifoliata",
+  "rev": 1378432541,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "85wfsw3n",
  "sk": "taxon",
  "src": "legacy",
- "was": "octopus-vulgaris"
+ "was": "octopus-vulgaris",
+ "aboutFrom": {
+  "title": "Common octopus",
+  "rev": 1390088139,
+  "at": "2026-12-18"
+ }
 }

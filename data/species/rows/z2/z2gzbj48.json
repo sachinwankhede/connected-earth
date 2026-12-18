@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Crepis modocensis is a species of flowering plant in the family Asteraceae known by the common name Modoc hawksbeard.",
- "was": "crepis-modocensis"
+ "was": "crepis-modocensis",
+ "aboutFrom": {
+  "title": "Crepis modocensis",
+  "rev": 1301040666,
+  "at": "2026-12-18"
+ }
 }

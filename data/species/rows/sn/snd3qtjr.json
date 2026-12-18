@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "corynorhinus-townsendii"
+ "was": "corynorhinus-townsendii",
+ "aboutFrom": {
+  "title": "Townsend's big-eared bat",
+  "rev": 1315324011,
+  "at": "2026-12-18"
+ }
 }

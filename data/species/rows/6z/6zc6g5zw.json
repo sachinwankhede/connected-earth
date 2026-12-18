@@ -9,5 +9,10 @@
  "sid": "6zc6g5zw",
  "sk": "taxon",
  "src": "legacy",
- "was": "asimina-triloba"
+ "was": "asimina-triloba",
+ "aboutFrom": {
+  "title": "Asimina triloba",
+  "rev": 1389075766,
+  "at": "2026-12-18"
+ }
 }

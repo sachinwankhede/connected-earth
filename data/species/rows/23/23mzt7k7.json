@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "odontomachus",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Odontomachus",
+  "rev": 1346998265,
+  "at": "2026-12-18"
+ }
 }

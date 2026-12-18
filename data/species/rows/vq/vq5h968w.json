@@ -9,5 +9,10 @@
  "sid": "vq5h968w",
  "sk": "taxon",
  "src": "legacy",
- "was": "bombus-pensylvanicus"
+ "was": "bombus-pensylvanicus",
+ "aboutFrom": {
+  "title": "Bombus pensylvanicus",
+  "rev": 1388564938,
+  "at": "2026-12-18"
+ }
 }

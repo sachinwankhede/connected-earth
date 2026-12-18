@@ -9,5 +9,10 @@
  "sid": "cg7mddff",
  "sk": "taxon",
  "src": "legacy",
- "was": "abrothrix-olivaceus"
+ "was": "abrothrix-olivaceus",
+ "aboutFrom": {
+  "title": "Olive grass mouse",
+  "rev": 1388798717,
+  "at": "2026-12-18"
+ }
 }

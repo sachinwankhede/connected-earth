@@ -9,5 +9,10 @@
  "sid": "pmq4cd59",
  "sk": "taxon",
  "src": "legacy",
- "was": "tanacetum-vulgare"
+ "was": "tanacetum-vulgare",
+ "aboutFrom": {
+  "title": "Tanacetum vulgare",
+  "rev": 1367797177,
+  "at": "2026-12-18"
+ }
 }

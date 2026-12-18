@@ -9,5 +9,10 @@
  "sid": "v79hg6c5",
  "sk": "taxon",
  "src": "legacy",
- "was": "crotalus-triseriatus"
+ "was": "crotalus-triseriatus",
+ "aboutFrom": {
+  "title": "Crotalus triseriatus",
+  "rev": 1385833736,
+  "at": "2026-12-18"
+ }
 }

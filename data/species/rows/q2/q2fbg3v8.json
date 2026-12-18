@@ -9,5 +9,10 @@
  "sid": "q2fbg3v8",
  "sk": "taxon",
  "src": "legacy",
- "was": "sciurus-niger"
+ "was": "sciurus-niger",
+ "aboutFrom": {
+  "title": "Sciurus niger",
+  "rev": 1388700817,
+  "at": "2026-12-18"
+ }
 }

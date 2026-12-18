@@ -9,5 +9,10 @@
  "sid": "9qwx45rz",
  "sk": "taxon",
  "src": "legacy",
- "was": "canis-aureus"
+ "was": "canis-aureus",
+ "aboutFrom": {
+  "title": "Golden jackal",
+  "rev": 1390093271,
+  "at": "2026-12-18"
+ }
 }

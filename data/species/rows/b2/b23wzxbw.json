@@ -9,5 +9,10 @@
  "sid": "b23wzxbw",
  "sk": "taxon",
  "src": "legacy",
- "was": "asplenium-rhizophyllum"
+ "was": "asplenium-rhizophyllum",
+ "aboutFrom": {
+  "title": "Asplenium rhizophyllum",
+  "rev": 1317631063,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "sb27jhs2",
  "sk": "taxon",
  "src": "legacy",
- "was": "clematis-terniflora"
+ "was": "clematis-terniflora",
+ "aboutFrom": {
+  "title": "Clematis terniflora",
+  "rev": 1383275171,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "zmzbgqx9",
  "sk": "taxon",
  "src": "legacy",
- "was": "alosa-sapidissima"
+ "was": "alosa-sapidissima",
+ "aboutFrom": {
+  "title": "American shad",
+  "rev": 1390436549,
+  "at": "2026-12-18"
+ }
 }

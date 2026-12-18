@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Croton glandulosus is a species of plant in the family Euphorbiaceae that has many common names such as vente conmigo, tooth-leaved croton, tropic croton and sand croton.",
- "was": "croton-glandulosus"
+ "was": "croton-glandulosus",
+ "aboutFrom": {
+  "title": "Croton glandulosus",
+  "rev": 1388239200,
+  "at": "2026-12-18"
+ }
 }

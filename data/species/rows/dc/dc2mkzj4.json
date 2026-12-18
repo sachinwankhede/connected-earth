@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Pholisma arenarium is a species of flowering plant in the family Lennoaceae. It is known by several common names, including desert Christmas tree, scaly-stemmed sand plant, and purple sand food.",
- "was": "pholisma-arenarium"
+ "was": "pholisma-arenarium",
+ "aboutFrom": {
+  "title": "Pholisma arenarium",
+  "rev": 1328872919,
+  "at": "2026-12-18"
+ }
 }

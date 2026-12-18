@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ligustrum sinense is a species of flowering plant in the family Oleaceae.",
- "was": "ligustrum-sinense"
+ "was": "ligustrum-sinense",
+ "aboutFrom": {
+  "title": "Ligustrum sinense",
+  "rev": 1388427728,
+  "at": "2026-12-18"
+ }
 }

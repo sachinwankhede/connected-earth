@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Hemaris thysbe, the hummingbird clearwing, is a moth of the family Sphingidae (hawkmoths).",
- "was": "hemaris-thysbe"
+ "was": "hemaris-thysbe",
+ "aboutFrom": {
+  "title": "Hemaris thysbe",
+  "rev": 1307479940,
+  "at": "2026-12-18"
+ }
 }

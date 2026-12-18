@@ -9,5 +9,10 @@
  "sid": "bhdrkcmq",
  "sk": "taxon",
  "src": "legacy",
- "was": "asplenium-resiliens"
+ "was": "asplenium-resiliens",
+ "aboutFrom": {
+  "title": "Asplenium resiliens",
+  "rev": 1317630525,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "pjfqr6k7",
  "sk": "taxon",
  "src": "legacy",
- "was": "corylus-avellana"
+ "was": "corylus-avellana",
+ "aboutFrom": {
+  "title": "Common hazel",
+  "rev": 1390870187,
+  "at": "2026-12-18"
+ }
 }

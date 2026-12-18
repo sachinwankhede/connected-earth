@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Baccharis sarothroides is a North American species of flowering shrub known by the common names broom baccharis, desertbroom, greasewood, rosin-bush and groundsel in English and \"escoba amarga\" or…",
- "was": "baccharis-sarothroides"
+ "was": "baccharis-sarothroides",
+ "aboutFrom": {
+  "title": "Baccharis sarothroides",
+  "rev": 1385154043,
+  "at": "2026-12-18"
+ }
 }

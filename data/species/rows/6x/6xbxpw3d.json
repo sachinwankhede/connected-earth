@@ -9,5 +9,10 @@
  "sid": "6xbxpw3d",
  "sk": "taxon",
  "src": "legacy",
- "was": "pycnonotus-barbatus"
+ "was": "pycnonotus-barbatus",
+ "aboutFrom": {
+  "title": "Common bulbul",
+  "rev": 1385303590,
+  "at": "2026-12-18"
+ }
 }

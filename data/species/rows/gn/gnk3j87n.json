@@ -9,5 +9,10 @@
  "sid": "gnk3j87n",
  "sk": "taxon",
  "src": "legacy",
- "was": "ploceus-capensis"
+ "was": "ploceus-capensis",
+ "aboutFrom": {
+  "title": "Cape weaver",
+  "rev": 1387171292,
+  "at": "2026-12-18"
+ }
 }

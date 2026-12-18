@@ -9,5 +9,10 @@
  "sid": "2qq9qxxg",
  "sk": "taxon",
  "src": "legacy",
- "was": "rhododendron-caucasicum"
+ "was": "rhododendron-caucasicum",
+ "aboutFrom": {
+  "title": "Rhododendron caucasicum",
+  "rev": 1366052351,
+  "at": "2026-12-18"
+ }
 }

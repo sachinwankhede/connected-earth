@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The eastern warbling vireo is a small North American songbird. Its breeding habitat is open deciduous and mixed woods from Alaska to Mexico.",
- "was": "vireo-gilvus"
+ "was": "vireo-gilvus",
+ "aboutFrom": {
+  "title": "Vireo gilvus",
+  "rev": 1390925869,
+  "at": "2026-12-18"
+ }
 }

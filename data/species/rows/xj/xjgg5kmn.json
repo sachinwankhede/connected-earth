@@ -9,5 +9,10 @@
  "sid": "xjgg5kmn",
  "sk": "taxon",
  "src": "legacy",
- "was": "pontia-protodice"
+ "was": "pontia-protodice",
+ "aboutFrom": {
+  "title": "Pontia protodice",
+  "rev": 1381153096,
+  "at": "2026-12-18"
+ }
 }

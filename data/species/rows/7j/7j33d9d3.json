@@ -9,5 +9,10 @@
  "sid": "7j33d9d3",
  "sk": "taxon",
  "src": "legacy",
- "was": "asarum-marmoratum"
+ "was": "asarum-marmoratum",
+ "aboutFrom": {
+  "title": "Asarum marmoratum",
+  "rev": 1382082908,
+  "at": "2026-12-18"
+ }
 }

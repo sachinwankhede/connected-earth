@@ -9,5 +9,10 @@
  "sid": "rtmvdxdg",
  "sk": "taxon",
  "src": "legacy",
- "was": "rubus-spectabilis"
+ "was": "rubus-spectabilis",
+ "aboutFrom": {
+  "title": "Rubus spectabilis",
+  "rev": 1381035587,
+  "at": "2026-12-18"
+ }
 }

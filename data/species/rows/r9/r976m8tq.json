@@ -9,5 +9,10 @@
  "sid": "r976m8tq",
  "sk": "taxon",
  "src": "legacy",
- "was": "trichosurus-vulpecula"
+ "was": "trichosurus-vulpecula",
+ "aboutFrom": {
+  "title": "Common brushtail possum",
+  "rev": 1390343217,
+  "at": "2026-12-18"
+ }
 }

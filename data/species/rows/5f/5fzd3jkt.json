@@ -9,5 +9,10 @@
  "sid": "5fzd3jkt",
  "sk": "taxon",
  "src": "legacy",
- "was": "glaucomys-sabrinus"
+ "was": "glaucomys-sabrinus",
+ "aboutFrom": {
+  "title": "Northern flying squirrel",
+  "rev": 1389663108,
+  "at": "2026-12-18"
+ }
 }

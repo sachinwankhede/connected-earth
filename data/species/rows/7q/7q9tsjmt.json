@@ -9,5 +9,10 @@
  "sid": "7q9tsjmt",
  "sk": "taxon",
  "src": "legacy",
- "was": "rafetus-euphraticus"
+ "was": "rafetus-euphraticus",
+ "aboutFrom": {
+  "title": "Euphrates softshell turtle",
+  "rev": 1385865497,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "atriplex-parishii"
+ "was": "atriplex-parishii",
+ "aboutFrom": {
+  "title": "Atriplex parishii",
+  "rev": 1297739481,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Polygonia satyrus, the satyr comma, is a North American butterfly of the nymphalid family. It is primarily found in western Canada, where it is locally common.",
- "was": "polygonia-satyrus"
+ "was": "polygonia-satyrus",
+ "aboutFrom": {
+  "title": "Polygonia satyrus",
+  "rev": 1372007464,
+  "at": "2026-12-18"
+ }
 }

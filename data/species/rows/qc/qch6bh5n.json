@@ -9,5 +9,10 @@
  "sid": "qch6bh5n",
  "sk": "taxon",
  "src": "legacy",
- "was": "teucrium-canadense"
+ "was": "teucrium-canadense",
+ "aboutFrom": {
+  "title": "Teucrium canadense",
+  "rev": 1325796127,
+  "at": "2026-12-18"
+ }
 }

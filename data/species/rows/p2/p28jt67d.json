@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Tragopogon dubius, commonly known as yellow salsify, is a species of salsify with yellow flower heads. It is native to Eurasia and has been introduced to North America.",
- "was": "tragopogon-dubius"
+ "was": "tragopogon-dubius",
+ "aboutFrom": {
+  "title": "Tragopogon dubius",
+  "rev": 1380931265,
+  "at": "2026-12-18"
+ }
 }

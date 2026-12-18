@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "hymenolaimus-malacorhynchos"
+ "was": "hymenolaimus-malacorhynchos",
+ "aboutFrom": {
+  "title": "Whio",
+  "rev": 1386474831,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "b2pff7jx",
  "sk": "taxon",
  "src": "legacy",
- "was": "cirsium-wheeleri"
+ "was": "cirsium-wheeleri",
+ "aboutFrom": {
+  "title": "Cirsium wheeleri",
+  "rev": 1251368763,
+  "at": "2026-12-18"
+ }
 }

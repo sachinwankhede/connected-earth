@@ -9,5 +9,10 @@
  "sid": "w4nm2sn7",
  "sk": "taxon",
  "src": "legacy",
- "was": "pastinaca-sativa"
+ "was": "pastinaca-sativa",
+ "aboutFrom": {
+  "title": "Pastinaca sativa",
+  "rev": 1382816400,
+  "at": "2026-12-18"
+ }
 }

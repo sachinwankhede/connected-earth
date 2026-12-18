@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "buteo-oreophilus",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Mountain buzzard",
+  "rev": 1380569017,
+  "at": "2026-12-18"
+ }
 }

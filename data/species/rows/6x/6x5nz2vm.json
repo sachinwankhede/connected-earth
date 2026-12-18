@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Chrysothamnus viscidiflorus is an American species of shrub in the family Asteraceae known by the common names yellow rabbitbrush and green rabbitbrush.",
- "was": "chrysothamnus-viscidiflorus"
+ "was": "chrysothamnus-viscidiflorus",
+ "aboutFrom": {
+  "title": "Chrysothamnus viscidiflorus",
+  "rev": 1325542807,
+  "at": "2026-12-18"
+ }
 }

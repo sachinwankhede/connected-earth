@@ -9,5 +9,10 @@
  "sid": "c42sdrz5",
  "sk": "taxon",
  "src": "legacy",
- "was": "trillium-ovatum"
+ "was": "trillium-ovatum",
+ "aboutFrom": {
+  "title": "Trillium ovatum",
+  "rev": 1383535946,
+  "at": "2026-12-18"
+ }
 }

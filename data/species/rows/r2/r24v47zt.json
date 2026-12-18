@@ -9,5 +9,10 @@
  "sid": "r24v47zt",
  "sk": "taxon",
  "src": "legacy",
- "was": "elaeagnus-angustifolia"
+ "was": "elaeagnus-angustifolia",
+ "aboutFrom": {
+  "title": "Elaeagnus angustifolia",
+  "rev": 1388494909,
+  "at": "2026-12-18"
+ }
 }

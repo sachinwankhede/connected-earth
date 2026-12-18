@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Celypha cespitana is a moth of the family Tortricidae. It is found in the Palearctic realm, from western Europe to the Ural Mountains, Transcaucasia, Asia Minor, the Near East, Iran, Russia (Siberia,…",
- "was": "celypha-cespitana"
+ "was": "celypha-cespitana",
+ "aboutFrom": {
+  "title": "Celypha cespitana",
+  "rev": 1144661145,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "ischaemum",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Ischaemum",
+  "rev": 1381251380,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "bsdrrcpd",
  "sk": "taxon",
  "src": "legacy",
- "was": "asclepias-viridiflora"
+ "was": "asclepias-viridiflora",
+ "aboutFrom": {
+  "title": "Asclepias viridiflora",
+  "rev": 1345975004,
+  "at": "2026-12-18"
+ }
 }

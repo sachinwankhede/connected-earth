@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Potamogeton foliosus is a species of aquatic plant known by the common name leafy pondweed.",
- "was": "potamogeton-foliosus"
+ "was": "potamogeton-foliosus",
+ "aboutFrom": {
+  "title": "Potamogeton foliosus",
+  "rev": 1331677836,
+  "at": "2026-12-18"
+ }
 }

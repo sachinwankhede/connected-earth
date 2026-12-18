@@ -9,5 +9,10 @@
  "sid": "npxr4r36",
  "sk": "taxon",
  "src": "legacy",
- "was": "pelecanus-onocrotalus"
+ "was": "pelecanus-onocrotalus",
+ "aboutFrom": {
+  "title": "Great white pelican",
+  "rev": 1390981009,
+  "at": "2026-12-18"
+ }
 }

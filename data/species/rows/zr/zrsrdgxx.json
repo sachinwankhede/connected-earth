@@ -9,5 +9,10 @@
  "sid": "zrsrdgxx",
  "sk": "taxon",
  "src": "legacy",
- "was": "coenonympha-tullia"
+ "was": "coenonympha-tullia",
+ "aboutFrom": {
+  "title": "Coenonympha tullia",
+  "rev": 1181885258,
+  "at": "2026-12-18"
+ }
 }

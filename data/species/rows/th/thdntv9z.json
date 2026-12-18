@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Coleomegilla maculata, commonly known as the spotted lady beetle, pink spotted lady beetle or twelve-spotted lady beetle, is a large coccinellid beetle native across the Americas.",
- "was": "coleomegilla-maculata"
+ "was": "coleomegilla-maculata",
+ "aboutFrom": {
+  "title": "Coleomegilla maculata",
+  "rev": 1382105945,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "9mkg336f",
  "sk": "taxon",
  "src": "legacy",
- "was": "stachys-tenuifolia"
+ "was": "stachys-tenuifolia",
+ "aboutFrom": {
+  "title": "Stachys tenuifolia",
+  "rev": 1289356668,
+  "at": "2026-12-18"
+ }
 }

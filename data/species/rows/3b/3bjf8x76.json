@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "alticola-argentatus"
+ "was": "alticola-argentatus",
+ "aboutFrom": {
+  "title": "Alticola argentatus",
+  "rev": 1369727313,
+  "at": "2026-12-18"
+ }
 }

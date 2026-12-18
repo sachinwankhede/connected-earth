@@ -9,5 +9,10 @@
  "sid": "whqnvp52",
  "sk": "taxon",
  "src": "legacy",
- "was": "nymphaea-alba"
+ "was": "nymphaea-alba",
+ "aboutFrom": {
+  "title": "Nymphaea alba",
+  "rev": 1383612328,
+  "at": "2026-12-18"
+ }
 }

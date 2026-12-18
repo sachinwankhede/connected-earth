@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rubus neomexicanus, called the New Mexico raspberry, is a North American species of brambles in the rose family.",
- "was": "rubus-neomexicanus"
+ "was": "rubus-neomexicanus",
+ "aboutFrom": {
+  "title": "Rubus neomexicanus",
+  "rev": 1284870699,
+  "at": "2026-12-18"
+ }
 }

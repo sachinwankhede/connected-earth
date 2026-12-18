@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Anthocharis sara, the Sara orangetip, is one of three species in the Sara orangetip complex.",
- "was": "anthocharis-sara"
+ "was": "anthocharis-sara",
+ "aboutFrom": {
+  "title": "Anthocharis sara",
+  "rev": 1359312280,
+  "at": "2026-12-18"
+ }
 }

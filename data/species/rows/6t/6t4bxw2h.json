@@ -9,5 +9,10 @@
  "sid": "6t4bxw2h",
  "sk": "taxon",
  "src": "legacy",
- "was": "vanessa-cardui"
+ "was": "vanessa-cardui",
+ "aboutFrom": {
+  "title": "Vanessa cardui",
+  "rev": 1387353485,
+  "at": "2026-12-18"
+ }
 }

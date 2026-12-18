@@ -9,5 +9,10 @@
  "sid": "x385xn5j",
  "sk": "taxon",
  "src": "legacy",
- "was": "pteropus-rufus"
+ "was": "pteropus-rufus",
+ "aboutFrom": {
+  "title": "Madagascan flying fox",
+  "rev": 1381276314,
+  "at": "2026-12-18"
+ }
 }

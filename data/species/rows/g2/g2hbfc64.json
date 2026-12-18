@@ -9,5 +9,10 @@
  "sid": "g2hbfc64",
  "sk": "taxon",
  "src": "legacy",
- "was": "callicarpa-americana"
+ "was": "callicarpa-americana",
+ "aboutFrom": {
+  "title": "Callicarpa americana",
+  "rev": 1375086217,
+  "at": "2026-12-18"
+ }
 }

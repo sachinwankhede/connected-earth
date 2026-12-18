@@ -10,5 +10,10 @@
  "src": "legacy",
  "about": "Salix famelica, the starved willow or hungry willow, is a species of flowering plant in the family Salicaceae.",
  "stage": "pilot",
- "was": "salix-famelica"
+ "was": "salix-famelica",
+ "aboutFrom": {
+  "title": "Salix famelica",
+  "rev": 1359305675,
+  "at": "2026-12-18"
+ }
 }

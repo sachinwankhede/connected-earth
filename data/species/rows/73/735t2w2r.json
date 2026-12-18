@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "rudbeckia-subtomentosa"
+ "was": "rudbeckia-subtomentosa",
+ "aboutFrom": {
+  "title": "Rudbeckia subtomentosa",
+  "rev": 1355371722,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sid": "qw5dj6v4",
  "sk": "taxon",
  "src": "legacy",
- "was": "loxodonta-cyclotis"
+ "was": "loxodonta-cyclotis",
+ "aboutFrom": {
+  "title": "African forest elephant",
+  "rev": 1390186088,
+  "at": "2026-12-18"
+ }
 }

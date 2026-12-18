@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 1,
  "was": "aglaia-elliptica",
- "wiki": "Aglaia elliptica"
+ "wiki": "Aglaia elliptica",
+ "aboutFrom": {
+  "title": "Aglaia elliptica",
+  "rev": 1355951710,
+  "at": "2026-12-18"
+ }
 }

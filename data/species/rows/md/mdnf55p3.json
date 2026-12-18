@@ -9,5 +9,10 @@
  "sid": "mdnf55p3",
  "sk": "taxon",
  "src": "legacy",
- "was": "ipomoea-lacunosa"
+ "was": "ipomoea-lacunosa",
+ "aboutFrom": {
+  "title": "Ipomoea lacunosa",
+  "rev": 1364927679,
+  "at": "2026-12-18"
+ }
 }

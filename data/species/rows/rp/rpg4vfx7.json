@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Solanum triquetrum, the Texas nightshade, is a species of flowering plant in the family Solanaceae, native to Texas and northeastern Mexico.",
- "was": "solanum-triquetrum"
+ "was": "solanum-triquetrum",
+ "aboutFrom": {
+  "title": "Solanum triquetrum",
+  "rev": 1390340398,
+  "at": "2026-12-18"
+ }
 }

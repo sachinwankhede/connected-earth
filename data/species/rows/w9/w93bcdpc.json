@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Quercus stellata, the post oak or iron oak, is a North American species of oak in the white oak section.",
- "was": "quercus-stellata"
+ "was": "quercus-stellata",
+ "aboutFrom": {
+  "title": "Quercus stellata",
+  "rev": 1385910216,
+  "at": "2026-12-18"
+ }
 }

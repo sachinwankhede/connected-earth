@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Frangula alnus, commonly known as alder buckthorn, glossy buckthorn, or breaking buckthorn, is a tall deciduous shrub in the family Rhamnaceae.",
- "was": "frangula-alnus"
+ "was": "frangula-alnus",
+ "aboutFrom": {
+  "title": "Frangula alnus",
+  "rev": 1375564022,
+  "at": "2026-12-18"
+ }
 }

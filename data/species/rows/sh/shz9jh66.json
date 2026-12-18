@@ -9,5 +9,10 @@
  "sid": "shz9jh66",
  "sk": "taxon",
  "src": "legacy",
- "was": "psilopogon-pulcherrimus"
+ "was": "psilopogon-pulcherrimus",
+ "aboutFrom": {
+  "title": "Golden-naped barbet",
+  "rev": 1385825628,
+  "at": "2026-12-18"
+ }
 }

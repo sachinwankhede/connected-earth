@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Cirsium neomexicanum is a North American species of thistle known by the common names New Mexico thistle, powderpuff thistle, lavender thistle, foss thistle and desert thistle.",
- "was": "cirsium-neomexicanum"
+ "was": "cirsium-neomexicanum",
+ "aboutFrom": {
+  "title": "Cirsium neomexicanum",
+  "rev": 1301276256,
+  "at": "2026-12-18"
+ }
 }

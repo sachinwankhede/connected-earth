@@ -9,5 +9,10 @@
  "sid": "kqthgjvr",
  "sk": "taxon",
  "src": "legacy",
- "was": "juniperus-deppeana"
+ "was": "juniperus-deppeana",
+ "aboutFrom": {
+  "title": "Juniperus deppeana",
+  "rev": 1345063601,
+  "at": "2026-12-18"
+ }
 }

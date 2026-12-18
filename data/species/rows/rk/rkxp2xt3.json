@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ephedra nevadensis, commonly known as Nevada ephedra, gray ephedra, Mormon tea and Nevada jointfir, is a species of gymnosperm native to dry areas of western North America.",
- "was": "ephedra-nevadensis"
+ "was": "ephedra-nevadensis",
+ "aboutFrom": {
+  "title": "Ephedra nevadensis",
+  "rev": 1344881824,
+  "at": "2026-12-18"
+ }
 }

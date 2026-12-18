@@ -9,5 +9,10 @@
  "sid": "bh7xw4gd",
  "sk": "taxon",
  "src": "legacy",
- "was": "prunella-vulgaris"
+ "was": "prunella-vulgaris",
+ "aboutFrom": {
+  "title": "Prunella vulgaris",
+  "rev": 1380124722,
+  "at": "2026-12-18"
+ }
 }

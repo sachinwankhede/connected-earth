@@ -9,5 +9,10 @@
  "sid": "vmcsqt4t",
  "sk": "taxon",
  "src": "legacy",
- "was": "ursus-arctos-lasiopus"
+ "was": "ursus-arctos-lasiopus",
+ "aboutFrom": {
+  "title": "Ussuri brown bear",
+  "rev": 1389048333,
+  "at": "2026-12-18"
+ }
 }

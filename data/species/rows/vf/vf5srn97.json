@@ -9,5 +9,10 @@
  "sid": "vf5srn97",
  "sk": "taxon",
  "src": "legacy",
- "was": "dissostichus-mawsoni"
+ "was": "dissostichus-mawsoni",
+ "aboutFrom": {
+  "title": "Antarctic toothfish",
+  "rev": 1382662861,
+  "at": "2026-12-18"
+ }
 }

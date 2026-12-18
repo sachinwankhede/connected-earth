@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "scleractinia",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Scleractinia",
+  "rev": 1390330455,
+  "at": "2026-12-18"
+ }
 }

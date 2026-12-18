@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ampelopsis cordata, commonly called heart-leaf peppervine, is a vine in the grape family (Vitaceae), native to much of the Eastern United States.",
- "was": "ampelopsis-cordata"
+ "was": "ampelopsis-cordata",
+ "aboutFrom": {
+  "title": "Ampelopsis cordata",
+  "rev": 1384667533,
+  "at": "2026-12-18"
+ }
 }

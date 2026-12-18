@@ -9,5 +9,10 @@
  "sid": "zw6wjpw4",
  "sk": "taxon",
  "src": "legacy",
- "was": "asclepias-fascicularis"
+ "was": "asclepias-fascicularis",
+ "aboutFrom": {
+  "title": "Asclepias fascicularis",
+  "rev": 1307544551,
+  "at": "2026-12-18"
+ }
 }

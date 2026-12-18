@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lygodium japonicum is a species of fern that is known by the common names Japanese climbing fern and vine-like fern.",
- "was": "lygodium-japonicum"
+ "was": "lygodium-japonicum",
+ "aboutFrom": {
+  "title": "Lygodium japonicum",
+  "rev": 1383412850,
+  "at": "2026-12-18"
+ }
 }

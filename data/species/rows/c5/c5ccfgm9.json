@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Anomala orientalis, also known as the oriental beetle (OB), is a species of Rutelinae (shining leaf chafers) in the family Scarabaeidae.",
- "was": "exomala-orientalis"
+ "was": "exomala-orientalis",
+ "aboutFrom": {
+  "title": "Exomala orientalis",
+  "rev": 1373344555,
+  "at": "2026-12-18"
+ }
 }

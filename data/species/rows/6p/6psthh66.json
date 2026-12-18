@@ -9,5 +9,10 @@
  "sid": "6psthh66",
  "sk": "taxon",
  "src": "legacy",
- "was": "fulica-atra"
+ "was": "fulica-atra",
+ "aboutFrom": {
+  "title": "Eurasian coot",
+  "rev": 1386693217,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "xq6t9j87",
  "sk": "taxon",
  "src": "legacy",
- "was": "oryza-sativa"
+ "was": "oryza-sativa",
+ "aboutFrom": {
+  "title": "Rice",
+  "rev": 1389563191,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "88kkh9sb",
  "sk": "taxon",
  "src": "legacy",
- "was": "ardea-purpurea"
+ "was": "ardea-purpurea",
+ "aboutFrom": {
+  "title": "Purple heron",
+  "rev": 1388825694,
+  "at": "2026-12-18"
+ }
 }

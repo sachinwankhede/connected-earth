@@ -9,5 +9,10 @@
  "sid": "9dnqjrb8",
  "sk": "taxon",
  "src": "legacy",
- "was": "trachypithecus-shortridgei"
+ "was": "trachypithecus-shortridgei",
+ "aboutFrom": {
+  "title": "Shortridge's langur",
+  "rev": 1201879595,
+  "at": "2026-12-18"
+ }
 }

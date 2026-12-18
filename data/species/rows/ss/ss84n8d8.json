@@ -9,5 +9,10 @@
  "sid": "ss84n8d8",
  "sk": "taxon",
  "src": "legacy",
- "was": "sylvilagus-audubonii"
+ "was": "sylvilagus-audubonii",
+ "aboutFrom": {
+  "title": "Sylvilagus audubonii",
+  "rev": 1389290091,
+  "at": "2026-12-18"
+ }
 }

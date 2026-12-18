@@ -9,5 +9,10 @@
  "sid": "7sjbrz8s",
  "sk": "taxon",
  "src": "legacy",
- "was": "krigia-virginica"
+ "was": "krigia-virginica",
+ "aboutFrom": {
+  "title": "Krigia virginica",
+  "rev": 1306409021,
+  "at": "2026-12-18"
+ }
 }

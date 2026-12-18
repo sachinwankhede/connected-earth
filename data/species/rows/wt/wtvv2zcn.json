@@ -9,5 +9,10 @@
  "sid": "wtvv2zcn",
  "sk": "taxon",
  "src": "legacy",
- "was": "baptisia-australis"
+ "was": "baptisia-australis",
+ "aboutFrom": {
+  "title": "Baptisia australis",
+  "rev": 1375719872,
+  "at": "2026-12-18"
+ }
 }

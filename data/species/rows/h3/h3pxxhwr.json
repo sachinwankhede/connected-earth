@@ -9,5 +9,10 @@
  "sid": "h3pxxhwr",
  "sk": "taxon",
  "src": "legacy",
- "was": "lobodon-carcinophaga"
+ "was": "lobodon-carcinophaga",
+ "aboutFrom": {
+  "title": "Crabeater seal",
+  "rev": 1386880335,
+  "at": "2026-12-18"
+ }
 }

@@ -11,5 +11,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "mitragyna"
+ "was": "mitragyna",
+ "aboutFrom": {
+  "title": "Mitragyna",
+  "rev": 1348182761,
+  "at": "2026-12-18"
+ }
 }

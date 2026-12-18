@@ -9,5 +9,10 @@
  "sid": "33c7smcf",
  "sk": "group",
  "src": "legacy",
- "was": "jaculus-and-relatives"
+ "was": "jaculus-and-relatives",
+ "aboutFrom": {
+  "title": "Jerboa",
+  "rev": 1389323608,
+  "at": "2026-12-18"
+ }
 }

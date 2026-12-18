@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "symbiodiniaceae",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Zooxanthellae",
+  "rev": 1385964915,
+  "at": "2026-12-18"
+ }
 }

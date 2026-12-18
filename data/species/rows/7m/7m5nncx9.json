@@ -11,5 +11,10 @@
  "sk": "taxon",
  "about": "Danthonia unispicata is a species of grass known by the common name onespike oatgrass, or onespike danthonia. It is sometimes treated as a variety of Danthonia californica, to which it is similar.",
  "stage": "pilot",
- "was": "danthonia-unispicata"
+ "was": "danthonia-unispicata",
+ "aboutFrom": {
+  "title": "Danthonia unispicata",
+  "rev": 1317813264,
+  "at": "2026-12-18"
+ }
 }

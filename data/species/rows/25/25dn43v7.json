@@ -9,5 +9,10 @@
  "sid": "25dn43v7",
  "sk": "taxon",
  "src": "legacy",
- "was": "cygnus-buccinator"
+ "was": "cygnus-buccinator",
+ "aboutFrom": {
+  "title": "Cygnus buccinator",
+  "rev": 1390375439,
+  "at": "2026-12-18"
+ }
 }

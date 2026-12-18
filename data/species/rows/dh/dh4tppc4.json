@@ -9,5 +9,10 @@
  "sid": "dh4tppc4",
  "sk": "taxon",
  "src": "legacy",
- "was": "hemerocallis-fulva"
+ "was": "hemerocallis-fulva",
+ "aboutFrom": {
+  "title": "Hemerocallis fulva",
+  "rev": 1380683907,
+  "at": "2026-12-18"
+ }
 }

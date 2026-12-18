@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lampides boeticus, the pea blue, or long-tailed blue, is a small butterfly that belongs to the lycaenids or gossamer-winged family.",
- "was": "lampides-boeticus"
+ "was": "lampides-boeticus",
+ "aboutFrom": {
+  "title": "Lampides boeticus",
+  "rev": 1387535026,
+  "at": "2026-12-18"
+ }
 }

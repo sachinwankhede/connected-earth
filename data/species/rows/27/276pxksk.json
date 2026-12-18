@@ -9,5 +9,10 @@
  "sid": "276pxksk",
  "sk": "taxon",
  "src": "legacy",
- "was": "chimaphila-umbellata"
+ "was": "chimaphila-umbellata",
+ "aboutFrom": {
+  "title": "Chimaphila umbellata",
+  "rev": 1375022601,
+  "at": "2026-12-18"
+ }
 }

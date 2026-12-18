@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "diospyros",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Diospyros",
+  "rev": 1382990636,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "ss4xhsnd",
  "sk": "taxon",
  "src": "legacy",
- "was": "callosciurus-erythraeus"
+ "was": "callosciurus-erythraeus",
+ "aboutFrom": {
+  "title": "Pallas's squirrel",
+  "rev": 1387602895,
+  "at": "2026-12-18"
+ }
 }

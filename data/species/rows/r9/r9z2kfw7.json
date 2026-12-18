@@ -9,5 +9,10 @@
  "sid": "r9z2kfw7",
  "sk": "taxon",
  "src": "legacy",
- "was": "ptilotus-exaltatus"
+ "was": "ptilotus-exaltatus",
+ "aboutFrom": {
+  "title": "Ptilotus exaltatus",
+  "rev": 1296501505,
+  "at": "2026-12-18"
+ }
 }

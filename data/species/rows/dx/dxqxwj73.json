@@ -9,5 +9,10 @@
  "sid": "dxqxwj73",
  "sk": "taxon",
  "src": "legacy",
- "was": "silene-laciniata"
+ "was": "silene-laciniata",
+ "aboutFrom": {
+  "title": "Silene laciniata",
+  "rev": 1297710302,
+  "at": "2026-12-18"
+ }
 }

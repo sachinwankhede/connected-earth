@@ -9,5 +9,10 @@
  "sid": "qn9q8hdb",
  "sk": "taxon",
  "src": "legacy",
- "was": "erigeron-eatonii"
+ "was": "erigeron-eatonii",
+ "aboutFrom": {
+  "title": "Erigeron eatonii",
+  "rev": 1297893553,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "szxp33d8",
  "sk": "taxon",
  "src": "legacy",
- "was": "lutjanus-campechanus"
+ "was": "lutjanus-campechanus",
+ "aboutFrom": {
+  "title": "Red snapper",
+  "rev": 1389246293,
+  "at": "2026-12-18"
+ }
 }

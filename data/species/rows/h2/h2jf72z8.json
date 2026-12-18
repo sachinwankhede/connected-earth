@@ -9,5 +9,10 @@
  "sid": "h2jf72z8",
  "sk": "taxon",
  "src": "legacy",
- "was": "papilio-glaucus"
+ "was": "papilio-glaucus",
+ "aboutFrom": {
+  "title": "Papilio glaucus",
+  "rev": 1387351983,
+  "at": "2026-12-18"
+ }
 }

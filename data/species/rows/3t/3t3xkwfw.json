@@ -9,5 +9,10 @@
  "sid": "3t3xkwfw",
  "sk": "taxon",
  "src": "legacy",
- "was": "platanus-occidentalis"
+ "was": "platanus-occidentalis",
+ "aboutFrom": {
+  "title": "Platanus occidentalis",
+  "rev": 1381184170,
+  "at": "2026-12-18"
+ }
 }

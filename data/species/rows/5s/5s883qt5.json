@@ -9,5 +9,10 @@
  "sid": "5s883qt5",
  "sk": "taxon",
  "src": "legacy",
- "was": "mandrillus-sphinx"
+ "was": "mandrillus-sphinx",
+ "aboutFrom": {
+  "title": "Mandrill",
+  "rev": 1390456716,
+  "at": "2026-12-18"
+ }
 }

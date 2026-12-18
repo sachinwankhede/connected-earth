@@ -9,5 +9,10 @@
  "sid": "3x4bggf3",
  "sk": "taxon",
  "src": "legacy",
- "was": "gaultheria-hispidula"
+ "was": "gaultheria-hispidula",
+ "aboutFrom": {
+  "title": "Gaultheria hispidula",
+  "rev": 1391610352,
+  "at": "2026-12-18"
+ }
 }

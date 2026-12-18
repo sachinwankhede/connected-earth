@@ -9,5 +9,10 @@
  "sid": "tst37t5c",
  "sk": "taxon",
  "src": "legacy",
- "was": "channa-micropeltes"
+ "was": "channa-micropeltes",
+ "aboutFrom": {
+  "title": "Channa micropeltes",
+  "rev": 1321185299,
+  "at": "2026-12-18"
+ }
 }

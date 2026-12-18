@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Medicago sativa, commonly known as alfalfa () in North America and lucerne () in the United Kingdom, South Africa, and Australia, is a perennial flowering plant in the legume family, Fabaceae.",
- "was": "medicago-sativa"
+ "was": "medicago-sativa",
+ "aboutFrom": {
+  "title": "Medicago sativa",
+  "rev": 1389754865,
+  "at": "2026-12-18"
+ }
 }

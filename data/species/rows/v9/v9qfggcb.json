@@ -9,5 +9,10 @@
  "sid": "v9qfggcb",
  "sk": "taxon",
  "src": "legacy",
- "was": "tetrao-urogallus"
+ "was": "tetrao-urogallus",
+ "aboutFrom": {
+  "title": "Western capercaillie",
+  "rev": 1389328864,
+  "at": "2026-12-18"
+ }
 }

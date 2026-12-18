@@ -9,5 +9,10 @@
  "sid": "p6sj63gr",
  "sk": "taxon",
  "src": "legacy",
- "was": "myotis-lucifugus"
+ "was": "myotis-lucifugus",
+ "aboutFrom": {
+  "title": "Myotis lucifugus",
+  "rev": 1388942293,
+  "at": "2026-12-18"
+ }
 }

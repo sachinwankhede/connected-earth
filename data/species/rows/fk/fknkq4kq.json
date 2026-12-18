@@ -9,5 +9,10 @@
  "sid": "fknkq4kq",
  "sk": "taxon",
  "src": "legacy",
- "was": "vaccinium-myrtilloides"
+ "was": "vaccinium-myrtilloides",
+ "aboutFrom": {
+  "title": "Vaccinium myrtilloides",
+  "rev": 1365252204,
+  "at": "2026-12-18"
+ }
 }

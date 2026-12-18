@@ -9,5 +9,10 @@
  "sid": "mwdnp84b",
  "sk": "taxon",
  "src": "legacy",
- "was": "clarkia-pulchella"
+ "was": "clarkia-pulchella",
+ "aboutFrom": {
+  "title": "Clarkia pulchella",
+  "rev": 1297891721,
+  "at": "2026-12-18"
+ }
 }

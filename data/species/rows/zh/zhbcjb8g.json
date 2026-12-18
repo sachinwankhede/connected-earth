@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Tanacetum parthenium, known as feverfew, is a flowering plant in the daisy family, Asteraceae.",
- "was": "tanacetum-parthenium"
+ "was": "tanacetum-parthenium",
+ "aboutFrom": {
+  "title": "Tanacetum parthenium",
+  "rev": 1388302230,
+  "at": "2026-12-18"
+ }
 }

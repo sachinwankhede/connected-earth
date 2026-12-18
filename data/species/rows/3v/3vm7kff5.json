@@ -9,5 +9,10 @@
  "sid": "3vm7kff5",
  "sk": "taxon",
  "src": "legacy",
- "was": "tamias-striatus"
+ "was": "tamias-striatus",
+ "aboutFrom": {
+  "title": "Tamias striatus",
+  "rev": 1391609257,
+  "at": "2026-12-18"
+ }
 }

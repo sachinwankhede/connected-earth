@@ -10,5 +10,10 @@
  "sid": "xt2k54c9",
  "sk": "taxon",
  "src": "legacy",
- "was": "dendrosenecio-keniodendron"
+ "was": "dendrosenecio-keniodendron",
+ "aboutFrom": {
+  "title": "Dendrosenecio keniodendron",
+  "rev": 1373850160,
+  "at": "2026-12-18"
+ }
 }

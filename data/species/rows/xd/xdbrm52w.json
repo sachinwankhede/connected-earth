@@ -9,5 +9,10 @@
  "sid": "xdbrm52w",
  "sk": "taxon",
  "src": "legacy",
- "was": "macaca-sinica"
+ "was": "macaca-sinica",
+ "aboutFrom": {
+  "title": "Toque macaque",
+  "rev": 1388164831,
+  "at": "2026-12-18"
+ }
 }

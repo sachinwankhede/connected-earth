@@ -9,5 +9,10 @@
  "sid": "6xbmxp7x",
  "sk": "taxon",
  "src": "legacy",
- "was": "hyaena-hyaena"
+ "was": "hyaena-hyaena",
+ "aboutFrom": {
+  "title": "Striped hyena",
+  "rev": 1388090381,
+  "at": "2026-12-18"
+ }
 }

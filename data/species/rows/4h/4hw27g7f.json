@@ -9,5 +9,10 @@
  "sid": "4hw27g7f",
  "sk": "taxon",
  "src": "legacy",
- "was": "lates-calcarifer"
+ "was": "lates-calcarifer",
+ "aboutFrom": {
+  "title": "Barramundi",
+  "rev": 1383022113,
+  "at": "2026-12-18"
+ }
 }

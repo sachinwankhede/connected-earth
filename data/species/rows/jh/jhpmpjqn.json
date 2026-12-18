@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "sceloporus-undulatus",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Eastern fence lizard",
+  "rev": 1369414688,
+  "at": "2026-12-18"
+ }
 }

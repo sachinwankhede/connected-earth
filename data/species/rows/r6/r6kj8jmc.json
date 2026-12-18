@@ -9,5 +9,10 @@
  "sid": "r6kj8jmc",
  "sk": "taxon",
  "src": "legacy",
- "was": "dasyurus-maculatus"
+ "was": "dasyurus-maculatus",
+ "aboutFrom": {
+  "title": "Spotted-tailed quoll",
+  "rev": 1390031697,
+  "at": "2026-12-18"
+ }
 }

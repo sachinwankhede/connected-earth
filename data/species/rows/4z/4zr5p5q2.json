@@ -9,5 +9,10 @@
  "sid": "4zr5p5q2",
  "sk": "taxon",
  "src": "legacy",
- "was": "cotinis-nitida"
+ "was": "cotinis-nitida",
+ "aboutFrom": {
+  "title": "Cotinis nitida",
+  "rev": 1387267528,
+  "at": "2026-12-18"
+ }
 }

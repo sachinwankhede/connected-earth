@@ -9,5 +9,10 @@
  "sid": "rtdfqpxh",
  "sk": "taxon",
  "src": "legacy",
- "was": "erythronium-montanum"
+ "was": "erythronium-montanum",
+ "aboutFrom": {
+  "title": "Erythronium montanum",
+  "rev": 1297707963,
+  "at": "2026-12-18"
+ }
 }

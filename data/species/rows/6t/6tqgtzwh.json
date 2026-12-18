@@ -9,5 +9,10 @@
  "sid": "6tqgtzwh",
  "sk": "taxon",
  "src": "legacy",
- "was": "phlox-longifolia"
+ "was": "phlox-longifolia",
+ "aboutFrom": {
+  "title": "Phlox longifolia",
+  "rev": 1367060021,
+  "at": "2026-12-18"
+ }
 }

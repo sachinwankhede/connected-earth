@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "encelia"
+ "was": "encelia",
+ "aboutFrom": {
+  "title": "Encelia",
+  "rev": 1385897989,
+  "at": "2026-12-18"
+ }
 }

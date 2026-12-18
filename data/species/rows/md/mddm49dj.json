@@ -9,5 +9,10 @@
  "sid": "mddm49dj",
  "sk": "taxon",
  "src": "legacy",
- "was": "krascheninnikovia-lanata"
+ "was": "krascheninnikovia-lanata",
+ "aboutFrom": {
+  "title": "Krascheninnikovia lanata",
+  "rev": 1301618055,
+  "at": "2026-12-18"
+ }
 }

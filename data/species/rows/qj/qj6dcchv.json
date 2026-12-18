@@ -9,5 +9,10 @@
  "sid": "qj6dcchv",
  "sk": "taxon",
  "src": "legacy",
- "was": "hylobates-funereus"
+ "was": "hylobates-funereus",
+ "aboutFrom": {
+  "title": "Eastern grey gibbon",
+  "rev": 1356939166,
+  "at": "2026-12-18"
+ }
 }

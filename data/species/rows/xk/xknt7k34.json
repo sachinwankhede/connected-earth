@@ -9,5 +9,10 @@
  "sid": "xknt7k34",
  "sk": "taxon",
  "src": "legacy",
- "was": "martes-americana"
+ "was": "martes-americana",
+ "aboutFrom": {
+  "title": "American marten",
+  "rev": 1381522754,
+  "at": "2026-12-18"
+ }
 }

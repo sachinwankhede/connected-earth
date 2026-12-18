@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Quercus phellos, the willow oak, also peach oak, water oak, and swamp chestnut oak, is a North American species of deciduous tree in the red oak group of oaks.",
- "was": "quercus-phellos"
+ "was": "quercus-phellos",
+ "aboutFrom": {
+  "title": "Quercus phellos",
+  "rev": 1383052135,
+  "at": "2026-12-18"
+ }
 }

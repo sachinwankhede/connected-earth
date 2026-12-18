@@ -10,5 +10,10 @@
  "sid": "m4xp8j8t",
  "sk": "taxon",
  "src": "legacy",
- "was": "panthera-tigris-altaica"
+ "was": "panthera-tigris-altaica",
+ "aboutFrom": {
+  "title": "Siberian tiger",
+  "rev": 1390347995,
+  "at": "2026-12-18"
+ }
 }

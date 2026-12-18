@@ -9,5 +9,10 @@
  "sid": "vtrv39xm",
  "sk": "taxon",
  "src": "legacy",
- "was": "corvus-cornix"
+ "was": "corvus-cornix",
+ "aboutFrom": {
+  "title": "Hooded crow",
+  "rev": 1392120952,
+  "at": "2026-12-18"
+ }
 }

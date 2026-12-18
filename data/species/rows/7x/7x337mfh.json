@@ -10,5 +10,10 @@
  "sid": "7x337mfh",
  "sk": "taxon",
  "src": "legacy",
- "was": "nothofagus-pumilio"
+ "was": "nothofagus-pumilio",
+ "aboutFrom": {
+  "title": "Nothofagus pumilio",
+  "rev": 1388876294,
+  "at": "2026-12-18"
+ }
 }

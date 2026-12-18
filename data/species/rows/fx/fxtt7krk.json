@@ -11,5 +11,10 @@
  "sk": "taxon",
  "about": "Bromus marginatus is a species of grass known by the common name mountain brome. It is native to western North America, and it is used widely for grazing animals and revegetating landscapes.",
  "stage": "pilot",
- "was": "bromus-marginatus"
+ "was": "bromus-marginatus",
+ "aboutFrom": {
+  "title": "Bromus marginatus",
+  "rev": 1372693568,
+  "at": "2026-12-18"
+ }
 }

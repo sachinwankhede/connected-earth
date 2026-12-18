@@ -9,5 +9,10 @@
  "sid": "pd96kwwz",
  "sk": "taxon",
  "src": "legacy",
- "was": "phacelia-dubia"
+ "was": "phacelia-dubia",
+ "aboutFrom": {
+  "title": "Phacelia dubia",
+  "rev": 1306454325,
+  "at": "2026-12-18"
+ }
 }

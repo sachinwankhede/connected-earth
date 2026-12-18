@@ -9,5 +9,10 @@
  "sid": "658xx3pm",
  "sk": "taxon",
  "src": "legacy",
- "was": "pinus-contorta"
+ "was": "pinus-contorta",
+ "aboutFrom": {
+  "title": "Pinus contorta",
+  "rev": 1375589942,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "m8rzf7z4",
  "sk": "taxon",
  "src": "legacy",
- "was": "colossoma-macropomum"
+ "was": "colossoma-macropomum",
+ "aboutFrom": {
+  "title": "Colossoma macropomum",
+  "rev": 1383586456,
+  "at": "2026-12-18"
+ }
 }

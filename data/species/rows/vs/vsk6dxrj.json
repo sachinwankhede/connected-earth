@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Osmia pumila is a species of bee in the family Megachilidae. It is found in Central America and North America.",
- "was": "osmia-pumila"
+ "was": "osmia-pumila",
+ "aboutFrom": {
+  "title": "Osmia pumila",
+  "rev": 1260283711,
+  "at": "2026-12-18"
+ }
 }

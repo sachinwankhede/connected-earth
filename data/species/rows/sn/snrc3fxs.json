@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ribes lacustre is a species of flowering plant known by the common names prickly currant, bristly black currant, black swamp gooseberry, and black gooseberry.",
- "was": "ribes-lacustre"
+ "was": "ribes-lacustre",
+ "aboutFrom": {
+  "title": "Ribes lacustre",
+  "rev": 1322147534,
+  "at": "2026-12-18"
+ }
 }

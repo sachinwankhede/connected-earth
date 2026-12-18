@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Prunus emarginata, the bitter cherry or Oregon cherry, is a species of Prunus native to western North America.",
- "was": "prunus-emarginata"
+ "was": "prunus-emarginata",
+ "aboutFrom": {
+  "title": "Prunus emarginata",
+  "rev": 1371768929,
+  "at": "2026-12-18"
+ }
 }

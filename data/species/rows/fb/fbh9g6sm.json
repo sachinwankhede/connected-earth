@@ -9,5 +9,10 @@
  "sid": "fbh9g6sm",
  "sk": "taxon",
  "src": "legacy",
- "was": "lutjanus-griseus"
+ "was": "lutjanus-griseus",
+ "aboutFrom": {
+  "title": "Gray snapper",
+  "rev": 1387133981,
+  "at": "2026-12-18"
+ }
 }

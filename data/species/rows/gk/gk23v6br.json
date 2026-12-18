@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Eriogonum sphaerocephalum is a species of wild buckwheat known by the common names rock buckwheat and round-headed desert buckwheat. It is native to the western United States.",
- "was": "eriogonum-sphaerocephalum"
+ "was": "eriogonum-sphaerocephalum",
+ "aboutFrom": {
+  "title": "Eriogonum sphaerocephalum",
+  "rev": 1301056670,
+  "at": "2026-12-18"
+ }
 }

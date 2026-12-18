@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Gymnocarpium robertianum, the limestone fern or scented oakfern, is a fern of the family Cystopteridaceae.",
- "was": "gymnocarpium-robertianum"
+ "was": "gymnocarpium-robertianum",
+ "aboutFrom": {
+  "title": "Gymnocarpium robertianum",
+  "rev": 1317820172,
+  "at": "2026-12-18"
+ }
 }

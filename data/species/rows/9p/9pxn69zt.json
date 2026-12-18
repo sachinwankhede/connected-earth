@@ -9,5 +9,10 @@
  "sid": "9pxn69zt",
  "sk": "taxon",
  "src": "legacy",
- "was": "pinus-rigida"
+ "was": "pinus-rigida",
+ "aboutFrom": {
+  "title": "Pinus rigida",
+  "rev": 1386180488,
+  "at": "2026-12-18"
+ }
 }

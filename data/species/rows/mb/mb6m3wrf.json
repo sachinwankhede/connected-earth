@@ -9,5 +9,10 @@
  "sid": "mb6m3wrf",
  "sk": "taxon",
  "src": "legacy",
- "was": "coenonympha-california"
+ "was": "coenonympha-california",
+ "aboutFrom": {
+  "title": "Coenonympha california",
+  "rev": 1387998252,
+  "at": "2026-12-18"
+ }
 }

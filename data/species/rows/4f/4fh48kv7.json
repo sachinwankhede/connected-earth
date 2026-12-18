@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Dalea purpurea is a species of flowering plant in the legume family known as purple prairie clover.",
- "was": "dalea-purpurea"
+ "was": "dalea-purpurea",
+ "aboutFrom": {
+  "title": "Dalea purpurea",
+  "rev": 1318420842,
+  "at": "2026-12-18"
+ }
 }

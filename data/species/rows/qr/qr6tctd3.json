@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The saffron finch is a tanager from South America that is common in open and semi-open areas in lowlands outside the Amazon Basin.",
- "was": "sicalis-flaveola"
+ "was": "sicalis-flaveola",
+ "aboutFrom": {
+  "title": "Sicalis flaveola",
+  "rev": 1386483916,
+  "at": "2026-12-18"
+ }
 }

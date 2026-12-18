@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Convolvulus sepium or Calystegia sepium (hedge bindweed) is a species of flowering plant in the family Convolvulaceae.",
- "was": "calystegia-sepium"
+ "was": "calystegia-sepium",
+ "aboutFrom": {
+  "title": "Calystegia sepium",
+  "rev": 1383340712,
+  "at": "2026-12-18"
+ }
 }

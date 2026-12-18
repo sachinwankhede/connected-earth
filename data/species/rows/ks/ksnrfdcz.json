@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Siphanta acuta is a species of planthopper in the family Flatidae; this species is native to Australia, but is now found in various other parts of the world.",
- "was": "siphanta-acuta"
+ "was": "siphanta-acuta",
+ "aboutFrom": {
+  "title": "Siphanta acuta",
+  "rev": 1360297822,
+  "at": "2026-12-18"
+ }
 }

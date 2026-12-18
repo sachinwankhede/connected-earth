@@ -9,5 +9,10 @@
  "sid": "h38q8vz4",
  "sk": "taxon",
  "src": "legacy",
- "was": "crotalus-atrox"
+ "was": "crotalus-atrox",
+ "aboutFrom": {
+  "title": "Western diamondback rattlesnake",
+  "rev": 1390340792,
+  "at": "2026-12-18"
+ }
 }

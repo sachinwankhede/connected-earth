@@ -9,5 +9,10 @@
  "sid": "mb9qzb9t",
  "sk": "taxon",
  "src": "legacy",
- "was": "papilio-homerus"
+ "was": "papilio-homerus",
+ "aboutFrom": {
+  "title": "Homerus swallowtail",
+  "rev": 1387092069,
+  "at": "2026-12-18"
+ }
 }

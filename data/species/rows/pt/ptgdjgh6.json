@@ -9,5 +9,10 @@
  "sid": "ptgdjgh6",
  "sk": "taxon",
  "src": "legacy",
- "was": "recurvirostra-americana"
+ "was": "recurvirostra-americana",
+ "aboutFrom": {
+  "title": "Recurvirostra americana",
+  "rev": 1391445794,
+  "at": "2026-12-18"
+ }
 }

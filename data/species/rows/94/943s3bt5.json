@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rosa bracteata, commonly known as the Macartney rose, is a species of rose native to southern China and Taiwan that has become invasive in parts of the United States following its introduction as an…",
- "was": "rosa-bracteata"
+ "was": "rosa-bracteata",
+ "aboutFrom": {
+  "title": "Rosa bracteata",
+  "rev": 1346158704,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Tillandsia recurvata, commonly known as small ballmoss or ball moss, is a flowering plant (not a true moss) in the family Bromeliaceae that grows upon larger host plants.",
- "was": "tillandsia-recurvata"
+ "was": "tillandsia-recurvata",
+ "aboutFrom": {
+  "title": "Tillandsia recurvata",
+  "rev": 1377026231,
+  "at": "2026-12-18"
+ }
 }

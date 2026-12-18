@@ -9,5 +9,10 @@
  "sid": "wkvhg5pq",
  "sk": "taxon",
  "src": "legacy",
- "was": "nicotiana-glauca"
+ "was": "nicotiana-glauca",
+ "aboutFrom": {
+  "title": "Nicotiana glauca",
+  "rev": 1367638144,
+  "at": "2026-12-18"
+ }
 }

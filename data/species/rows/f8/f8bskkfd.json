@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Prunus avium, commonly called wild cherry, sweet cherry or gean, is a species of cherry, a flowering plant in the rose family, Rosaceae. It is native to western Eurasia and naturalized elsewhere.",
- "was": "prunus-avium"
+ "was": "prunus-avium",
+ "aboutFrom": {
+  "title": "Prunus avium",
+  "rev": 1380998001,
+  "at": "2026-12-18"
+ }
 }

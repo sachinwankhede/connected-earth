@@ -9,5 +9,10 @@
  "sid": "5z2fmzrj",
  "sk": "taxon",
  "src": "legacy",
- "was": "larix-sibirica"
+ "was": "larix-sibirica",
+ "aboutFrom": {
+  "title": "Larix sibirica",
+  "rev": 1380584896,
+  "at": "2026-12-18"
+ }
 }

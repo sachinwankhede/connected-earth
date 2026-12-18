@@ -9,5 +9,10 @@
  "sid": "jsrbzbw6",
  "sk": "taxon",
  "src": "legacy",
- "was": "carduus-nutans"
+ "was": "carduus-nutans",
+ "aboutFrom": {
+  "title": "Carduus nutans",
+  "rev": 1390543693,
+  "at": "2026-12-18"
+ }
 }

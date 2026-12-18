@@ -9,5 +9,10 @@
  "sid": "2rkprjkh",
  "sk": "taxon",
  "src": "legacy",
- "was": "salvia-lyrata"
+ "was": "salvia-lyrata",
+ "aboutFrom": {
+  "title": "Salvia lyrata",
+  "rev": 1352100056,
+  "at": "2026-12-18"
+ }
 }

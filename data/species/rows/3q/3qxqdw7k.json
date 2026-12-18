@@ -9,5 +9,10 @@
  "sid": "3qxqdw7k",
  "sk": "taxon",
  "src": "legacy",
- "was": "trachylepis-atlantica"
+ "was": "trachylepis-atlantica",
+ "aboutFrom": {
+  "title": "Noronha skink",
+  "rev": 1388560634,
+  "at": "2026-12-18"
+ }
 }

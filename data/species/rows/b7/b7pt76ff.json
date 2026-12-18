@@ -9,5 +9,10 @@
  "sid": "b7pt76ff",
  "sk": "taxon",
  "src": "legacy",
- "was": "cyclura-cychlura"
+ "was": "cyclura-cychlura",
+ "aboutFrom": {
+  "title": "Northern Bahamian rock iguana",
+  "rev": 1383374967,
+  "at": "2026-12-18"
+ }
 }

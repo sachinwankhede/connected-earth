@@ -9,5 +9,10 @@
  "sid": "fpdzv5ht",
  "sk": "taxon",
  "src": "legacy",
- "was": "rousettus-aegyptiacus"
+ "was": "rousettus-aegyptiacus",
+ "aboutFrom": {
+  "title": "Egyptian fruit bat",
+  "rev": 1376571925,
+  "at": "2026-12-18"
+ }
 }

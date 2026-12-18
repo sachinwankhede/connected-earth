@@ -9,5 +9,10 @@
  "sid": "bh4fsrxt",
  "sk": "taxon",
  "src": "legacy",
- "was": "amelanchier-alnifolia"
+ "was": "amelanchier-alnifolia",
+ "aboutFrom": {
+  "title": "Amelanchier alnifolia",
+  "rev": 1390135807,
+  "at": "2026-12-18"
+ }
 }

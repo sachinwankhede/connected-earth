@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Dichelostemma congestum is a species of flowering plant known by the common name ookow or fork-toothed ookow. It is native to California, Oregon and Washington.",
- "was": "dichelostemma-congestum"
+ "was": "dichelostemma-congestum",
+ "aboutFrom": {
+  "title": "Dichelostemma congestum",
+  "rev": 1368940815,
+  "at": "2026-12-18"
+ }
 }

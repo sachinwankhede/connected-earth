@@ -9,5 +9,10 @@
  "sid": "6tff2jpg",
  "sk": "taxon",
  "src": "legacy",
- "was": "micropogonias-undulatus"
+ "was": "micropogonias-undulatus",
+ "aboutFrom": {
+  "title": "Atlantic croaker",
+  "rev": 1387140735,
+  "at": "2026-12-18"
+ }
 }

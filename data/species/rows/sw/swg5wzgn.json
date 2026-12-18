@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "euchloe-olympia"
+ "was": "euchloe-olympia",
+ "aboutFrom": {
+  "title": "Euchloe olympia",
+  "rev": 1368123238,
+  "at": "2026-12-18"
+ }
 }

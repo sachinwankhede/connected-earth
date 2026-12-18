@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Amaranthus retroflexus is a species of flowering plant in the family Amaranthaceae with several common names, including red-root amaranth, redroot pigweed, red-rooted pigweed, common amaranth,…",
- "was": "amaranthus-retroflexus"
+ "was": "amaranthus-retroflexus",
+ "aboutFrom": {
+  "title": "Amaranthus retroflexus",
+  "rev": 1389995203,
+  "at": "2026-12-18"
+ }
 }

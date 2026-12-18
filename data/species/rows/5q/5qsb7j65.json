@@ -9,5 +9,10 @@
  "sid": "5qsb7j65",
  "sk": "taxon",
  "src": "legacy",
- "was": "apodemus-draco"
+ "was": "apodemus-draco",
+ "aboutFrom": {
+  "title": "South China field mouse",
+  "rev": 1332501513,
+  "at": "2026-12-18"
+ }
 }

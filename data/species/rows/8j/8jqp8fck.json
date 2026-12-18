@@ -9,5 +9,10 @@
  "sid": "8jqp8fck",
  "sk": "taxon",
  "src": "legacy",
- "was": "astragalus-spatulatus"
+ "was": "astragalus-spatulatus",
+ "aboutFrom": {
+  "title": "Astragalus spatulatus",
+  "rev": 1329390589,
+  "at": "2026-12-18"
+ }
 }

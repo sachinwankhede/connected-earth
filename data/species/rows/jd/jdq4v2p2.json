@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Symphyotrichum drummondii is a species of flowering plant of the family Asteraceae native to the central and eastern United States. The common name Drummond's aster has been used for the species.",
- "was": "symphyotrichum-drummondii"
+ "was": "symphyotrichum-drummondii",
+ "aboutFrom": {
+  "title": "Symphyotrichum drummondii",
+  "rev": 1323158597,
+  "at": "2026-12-18"
+ }
 }

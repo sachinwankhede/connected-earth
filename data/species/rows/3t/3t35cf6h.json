@@ -9,5 +9,10 @@
  "sid": "3t35cf6h",
  "sk": "taxon",
  "src": "legacy",
- "was": "sceloporus-graciosus"
+ "was": "sceloporus-graciosus",
+ "aboutFrom": {
+  "title": "Sagebrush lizard",
+  "rev": 1374698448,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "praomys",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Praomys",
+  "rev": 1248786136,
+  "at": "2026-12-18"
+ }
 }

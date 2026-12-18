@@ -9,5 +9,10 @@
  "sid": "xhhhvmcs",
  "sk": "taxon",
  "src": "legacy",
- "was": "vachellia-nilotica"
+ "was": "vachellia-nilotica",
+ "aboutFrom": {
+  "title": "Vachellia nilotica",
+  "rev": 1385148310,
+  "at": "2026-12-18"
+ }
 }

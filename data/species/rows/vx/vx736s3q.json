@@ -9,5 +9,10 @@
  "sid": "vx736s3q",
  "sk": "taxon",
  "src": "legacy",
- "was": "gorilla-gorilla-diehli"
+ "was": "gorilla-gorilla-diehli",
+ "aboutFrom": {
+  "title": "Cross River gorilla",
+  "rev": 1387573563,
+  "at": "2026-12-18"
+ }
 }

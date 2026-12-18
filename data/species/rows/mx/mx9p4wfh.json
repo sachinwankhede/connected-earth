@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The cactus wren is a species of wren that is endemic to the deserts of the southwestern United States and northern and central Mexico.",
- "was": "campylorhynchus-brunneicapillus"
+ "was": "campylorhynchus-brunneicapillus",
+ "aboutFrom": {
+  "title": "Campylorhynchus brunneicapillus",
+  "rev": 1380491226,
+  "at": "2026-12-18"
+ }
 }

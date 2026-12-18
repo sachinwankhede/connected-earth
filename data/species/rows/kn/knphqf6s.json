@@ -9,5 +9,10 @@
  "sid": "knphqf6s",
  "sk": "taxon",
  "src": "legacy",
- "was": "gyps-fulvus"
+ "was": "gyps-fulvus",
+ "aboutFrom": {
+  "title": "Griffon vulture",
+  "rev": 1381015164,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "ttwhpzhc",
  "sk": "taxon",
  "src": "legacy",
- "was": "acacia-ligulata"
+ "was": "acacia-ligulata",
+ "aboutFrom": {
+  "title": "Acacia ligulata",
+  "rev": 1382890622,
+  "at": "2026-12-18"
+ }
 }

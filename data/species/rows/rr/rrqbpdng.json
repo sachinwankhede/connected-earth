@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "arthropoda",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Arthropod",
+  "rev": 1392010539,
+  "at": "2026-12-18"
+ }
 }

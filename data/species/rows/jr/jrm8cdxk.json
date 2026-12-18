@@ -9,5 +9,10 @@
  "sid": "jrm8cdxk",
  "sk": "taxon",
  "src": "legacy",
- "was": "chrysaora-quinquecirrha"
+ "was": "chrysaora-quinquecirrha",
+ "aboutFrom": {
+  "title": "Chrysaora quinquecirrha",
+  "rev": 1390411527,
+  "at": "2026-12-18"
+ }
 }

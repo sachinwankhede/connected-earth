@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ribes speciosum is a species of flowering plant in the family Grossulariaceae, which includes the edible currants and gooseberries.",
- "was": "ribes-speciosum"
+ "was": "ribes-speciosum",
+ "aboutFrom": {
+  "title": "Ribes speciosum",
+  "rev": 1384767454,
+  "at": "2026-12-18"
+ }
 }

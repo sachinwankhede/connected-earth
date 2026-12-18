@@ -9,5 +9,10 @@
  "sid": "6pjdg3v8",
  "sk": "taxon",
  "src": "legacy",
- "was": "dipodomys-compactus"
+ "was": "dipodomys-compactus",
+ "aboutFrom": {
+  "title": "Dipodomys compactus",
+  "rev": 1314638221,
+  "at": "2026-12-18"
+ }
 }

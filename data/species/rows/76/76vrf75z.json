@@ -9,5 +9,10 @@
  "sid": "76vrf75z",
  "sk": "taxon",
  "src": "legacy",
- "was": "delphinapterus-leucas"
+ "was": "delphinapterus-leucas",
+ "aboutFrom": {
+  "title": "Beluga whale",
+  "rev": 1390640802,
+  "at": "2026-12-18"
+ }
 }

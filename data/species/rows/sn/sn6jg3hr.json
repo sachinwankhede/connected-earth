@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ceratina calcarata, the spurred ceratina, is a species of small carpenter bee in the family Apidae. It is found in eastern North America.",
- "was": "ceratina-calcarata"
+ "was": "ceratina-calcarata",
+ "aboutFrom": {
+  "title": "Ceratina calcarata",
+  "rev": 1359411062,
+  "at": "2026-12-18"
+ }
 }

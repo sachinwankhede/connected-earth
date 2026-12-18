@@ -9,5 +9,10 @@
  "sid": "zq37sqtp",
  "sk": "taxon",
  "src": "legacy",
- "was": "lepidium-perfoliatum"
+ "was": "lepidium-perfoliatum",
+ "aboutFrom": {
+  "title": "Lepidium perfoliatum",
+  "rev": 1353213509,
+  "at": "2026-12-18"
+ }
 }

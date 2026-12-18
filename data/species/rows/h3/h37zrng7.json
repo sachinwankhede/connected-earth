@@ -9,5 +9,10 @@
  "sid": "h37zrng7",
  "sk": "taxon",
  "src": "legacy",
- "was": "carcharhinus-galapagensis"
+ "was": "carcharhinus-galapagensis",
+ "aboutFrom": {
+  "title": "Galápagos shark",
+  "rev": 1381347159,
+  "at": "2026-12-18"
+ }
 }

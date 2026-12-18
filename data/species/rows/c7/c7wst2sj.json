@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Celastrus orbiculatus is a woody vine of the family Celastraceae.",
- "was": "celastrus-orbiculatus"
+ "was": "celastrus-orbiculatus",
+ "aboutFrom": {
+  "title": "Celastrus orbiculatus",
+  "rev": 1390342369,
+  "at": "2026-12-18"
+ }
 }

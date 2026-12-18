@@ -9,5 +9,10 @@
  "sid": "bg8mtx6j",
  "sk": "taxon",
  "src": "legacy",
- "was": "thymus-praecox"
+ "was": "thymus-praecox",
+ "aboutFrom": {
+  "title": "Thymus praecox",
+  "rev": 1312516893,
+  "at": "2026-12-18"
+ }
 }

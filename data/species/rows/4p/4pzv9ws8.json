@@ -9,5 +9,10 @@
  "sid": "4pzv9ws8",
  "sk": "taxon",
  "src": "legacy",
- "was": "astrochelys-radiata"
+ "was": "astrochelys-radiata",
+ "aboutFrom": {
+  "title": "Radiated tortoise",
+  "rev": 1380410450,
+  "at": "2026-12-18"
+ }
 }

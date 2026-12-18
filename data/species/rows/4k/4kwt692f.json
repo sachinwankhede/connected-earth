@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Eristalis transversa, the transverse banded drone fly, is a common species of hoverfly first officially described by Wiedemann in 1830.",
- "was": "eristalis-transversa"
+ "was": "eristalis-transversa",
+ "aboutFrom": {
+  "title": "Eristalis transversa",
+  "rev": 1343292927,
+  "at": "2026-12-18"
+ }
 }

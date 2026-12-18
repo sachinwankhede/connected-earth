@@ -9,5 +9,10 @@
  "sid": "5mc2hzcv",
  "sk": "taxon",
  "src": "legacy",
- "was": "asio-stygius"
+ "was": "asio-stygius",
+ "aboutFrom": {
+  "title": "Stygian owl",
+  "rev": 1385818283,
+  "at": "2026-12-18"
+ }
 }

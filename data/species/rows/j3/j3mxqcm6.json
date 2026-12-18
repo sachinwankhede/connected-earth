@@ -9,5 +9,10 @@
  "sid": "j3mxqcm6",
  "sk": "taxon",
  "src": "legacy",
- "was": "pontia-beckerii"
+ "was": "pontia-beckerii",
+ "aboutFrom": {
+  "title": "Pontia beckerii",
+  "rev": 1345185092,
+  "at": "2026-12-18"
+ }
 }

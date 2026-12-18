@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Phytomyza opacae is a species of fly in the family Agromyzidae. Its host plants are Ilex myrtifolia, Ilex cassine, Ilex opaca, and Ilex amelanchier.",
- "was": "phytomyza-opacae"
+ "was": "phytomyza-opacae",
+ "aboutFrom": {
+  "title": "Phytomyza opacae",
+  "rev": 1343298160,
+  "at": "2026-12-18"
+ }
 }

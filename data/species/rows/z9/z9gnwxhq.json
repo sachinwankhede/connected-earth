@@ -10,5 +10,10 @@
  "sid": "z9gnwxhq",
  "sk": "taxon",
  "src": "legacy",
- "was": "hippophae-rhamnoides"
+ "was": "hippophae-rhamnoides",
+ "aboutFrom": {
+  "title": "Sea buckthorn",
+  "rev": 1371203703,
+  "at": "2026-12-18"
+ }
 }

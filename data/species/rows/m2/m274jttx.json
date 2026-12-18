@@ -9,5 +9,10 @@
  "sid": "m274jttx",
  "sk": "taxon",
  "src": "legacy",
- "was": "sapajus-nigritus"
+ "was": "sapajus-nigritus",
+ "aboutFrom": {
+  "title": "Black capuchin",
+  "rev": 1371443899,
+  "at": "2026-12-18"
+ }
 }

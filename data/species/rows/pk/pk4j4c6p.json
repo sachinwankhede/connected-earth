@@ -9,5 +9,10 @@
  "sid": "pk4j4c6p",
  "sk": "taxon",
  "src": "legacy",
- "was": "vachellia-xanthophloea"
+ "was": "vachellia-xanthophloea",
+ "aboutFrom": {
+  "title": "Vachellia xanthophloea",
+  "rev": 1389675799,
+  "at": "2026-12-18"
+ }
 }

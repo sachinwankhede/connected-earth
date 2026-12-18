@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Probole amicaria, known generally as the friendly probole or redcheeked looper, is a species of geometrid moth in the family Geometridae. It is found in North America.",
- "was": "probole-amicaria"
+ "was": "probole-amicaria",
+ "aboutFrom": {
+  "title": "Probole amicaria",
+  "rev": 1367565677,
+  "at": "2026-12-18"
+ }
 }

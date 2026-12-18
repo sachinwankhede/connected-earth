@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Eleocharis quadrangulata is a species of spikesedge known by the common names square-stem spikerush and four-angled spikerush.",
- "was": "eleocharis-quadrangulata"
+ "was": "eleocharis-quadrangulata",
+ "aboutFrom": {
+  "title": "Eleocharis quadrangulata",
+  "rev": 1161611847,
+  "at": "2026-12-18"
+ }
 }

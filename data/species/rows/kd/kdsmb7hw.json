@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Viola canadensis is a flowering plant in the Violaceae family. It is commonly known as Canadian white violet, Canada violet, tall white violet, or white violet.",
- "was": "viola-canadensis"
+ "was": "viola-canadensis",
+ "aboutFrom": {
+  "title": "Viola canadensis",
+  "rev": 1390341032,
+  "at": "2026-12-18"
+ }
 }

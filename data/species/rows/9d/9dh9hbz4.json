@@ -9,5 +9,10 @@
  "sid": "9dh9hbz4",
  "sk": "taxon",
  "src": "legacy",
- "was": "urocissa-ornata"
+ "was": "urocissa-ornata",
+ "aboutFrom": {
+  "title": "Sri Lanka blue magpie",
+  "rev": 1381260689,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "4694djmc",
  "sk": "taxon",
  "src": "legacy",
- "was": "prestoea-acuminata"
+ "was": "prestoea-acuminata",
+ "aboutFrom": {
+  "title": "Prestoea acuminata",
+  "rev": 1333364253,
+  "at": "2026-12-18"
+ }
 }

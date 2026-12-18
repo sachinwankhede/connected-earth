@@ -9,5 +9,10 @@
  "sid": "3s4j5bpj",
  "sk": "taxon",
  "src": "legacy",
- "was": "regulus-calendula"
+ "was": "regulus-calendula",
+ "aboutFrom": {
+  "title": "Regulus calendula",
+  "rev": 1387351173,
+  "at": "2026-12-18"
+ }
 }

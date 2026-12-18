@@ -9,5 +9,10 @@
  "sid": "33cf6k8q",
  "sk": "taxon",
  "src": "legacy",
- "was": "myosurus-minimus"
+ "was": "myosurus-minimus",
+ "aboutFrom": {
+  "title": "Myosurus minimus",
+  "rev": 1306451122,
+  "at": "2026-12-18"
+ }
 }

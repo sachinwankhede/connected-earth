@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex macrocephala, the big-head sedge or largehead sedge, is a species of flowering plant in the family Cyperaceae.",
- "was": "carex-macrocephala"
+ "was": "carex-macrocephala",
+ "aboutFrom": {
+  "title": "Carex macrocephala",
+  "rev": 1195759299,
+  "at": "2026-12-18"
+ }
 }

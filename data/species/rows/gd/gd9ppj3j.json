@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rumex acetosella, commonly known as red sorrel, sheep's sorrel, field sorrel and sour weed, is a species of flowering plant in the buckwheat family Polygonaceae.",
- "was": "rumex-acetosella"
+ "was": "rumex-acetosella",
+ "aboutFrom": {
+  "title": "Rumex acetosella",
+  "rev": 1392149630,
+  "at": "2026-12-18"
+ }
 }

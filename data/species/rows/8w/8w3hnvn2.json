@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Croton pottsii is a species of plant known by the common name leatherweed. It is native to the southwestern United States and northern Mexico.",
- "was": "croton-pottsii"
+ "was": "croton-pottsii",
+ "aboutFrom": {
+  "title": "Croton pottsii",
+  "rev": 1330660442,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "rq75jjqj",
  "sk": "taxon",
  "src": "legacy",
- "was": "pelecanus-crispus"
+ "was": "pelecanus-crispus",
+ "aboutFrom": {
+  "title": "Dalmatian pelican",
+  "rev": 1392179376,
+  "at": "2026-12-18"
+ }
 }

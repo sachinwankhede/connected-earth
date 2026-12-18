@@ -9,5 +9,10 @@
  "sid": "pphqgp4z",
  "sk": "taxon",
  "src": "legacy",
- "was": "anolis-chlorocyanus"
+ "was": "anolis-chlorocyanus",
+ "aboutFrom": {
+  "title": "Anolis chlorocyanus",
+  "rev": 1314089983,
+  "at": "2026-12-18"
+ }
 }

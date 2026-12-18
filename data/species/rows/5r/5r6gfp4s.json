@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "clupeidae",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Clupeidae",
+  "rev": 1390067638,
+  "at": "2026-12-18"
+ }
 }

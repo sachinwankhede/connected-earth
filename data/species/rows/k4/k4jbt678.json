@@ -9,5 +9,10 @@
  "sid": "k4jbt678",
  "sk": "taxon",
  "src": "legacy",
- "was": "suncus-etruscus"
+ "was": "suncus-etruscus",
+ "aboutFrom": {
+  "title": "Etruscan shrew",
+  "rev": 1380596530,
+  "at": "2026-12-18"
+ }
 }

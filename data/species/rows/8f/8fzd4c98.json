@@ -9,5 +9,10 @@
  "sid": "8fzd4c98",
  "sk": "taxon",
  "src": "legacy",
- "was": "arilus-cristatus"
+ "was": "arilus-cristatus",
+ "aboutFrom": {
+  "title": "Arilus cristatus",
+  "rev": 1387506034,
+  "at": "2026-12-18"
+ }
 }

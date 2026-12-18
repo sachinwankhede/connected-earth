@@ -9,5 +9,10 @@
  "sid": "3d83pwg8",
  "sk": "taxon",
  "src": "legacy",
- "was": "caracal-aurata"
+ "was": "caracal-aurata",
+ "aboutFrom": {
+  "title": "African golden cat",
+  "rev": 1355410536,
+  "at": "2026-12-18"
+ }
 }

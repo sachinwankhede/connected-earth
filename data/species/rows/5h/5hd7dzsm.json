@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Eutrochium dubium, also called coastal plain joe pye weed, is a North American flowering plant in the family Asteraceae.",
- "was": "eutrochium-dubium"
+ "was": "eutrochium-dubium",
+ "aboutFrom": {
+  "title": "Eutrochium dubium",
+  "rev": 1094486294,
+  "at": "2026-12-18"
+ }
 }

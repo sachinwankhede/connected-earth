@@ -9,5 +9,10 @@
  "sid": "mbgz5bkz",
  "sk": "taxon",
  "src": "legacy",
- "was": "lasioglossum-marinum"
+ "was": "lasioglossum-marinum",
+ "aboutFrom": {
+  "title": "Lasioglossum marinum",
+  "rev": 1048898928,
+  "at": "2026-12-18"
+ }
 }

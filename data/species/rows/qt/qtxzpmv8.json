@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "symphyotrichum-lateriflorum"
+ "was": "symphyotrichum-lateriflorum",
+ "aboutFrom": {
+  "title": "Symphyotrichum lateriflorum",
+  "rev": 1386306029,
+  "at": "2026-12-18"
+ }
 }

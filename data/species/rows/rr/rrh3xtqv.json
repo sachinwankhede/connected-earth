@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Melanoplus confusus, known generally as pasture grasshopper, is a species of short-horned grasshopper in the subfamily Melanoplinae.",
- "was": "melanoplus-confusus"
+ "was": "melanoplus-confusus",
+ "aboutFrom": {
+  "title": "Melanoplus confusus",
+  "rev": 1368127234,
+  "at": "2026-12-18"
+ }
 }

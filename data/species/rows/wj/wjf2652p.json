@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lonicera ciliosa, the orange honeysuckle or western trumpet honeysuckle is a honeysuckle native to forests of western North America.",
- "was": "lonicera-ciliosa"
+ "was": "lonicera-ciliosa",
+ "aboutFrom": {
+  "title": "Lonicera ciliosa",
+  "rev": 1377083423,
+  "at": "2026-12-18"
+ }
 }

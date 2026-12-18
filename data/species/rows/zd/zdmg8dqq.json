@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Synanthedon acerni, the maple callus borer, is a moth of the family Sesiidae. It is found in Eastern Canada and much of the Eastern United States.",
- "was": "synanthedon-acerni"
+ "was": "synanthedon-acerni",
+ "aboutFrom": {
+  "title": "Synanthedon acerni",
+  "rev": 1371975219,
+  "at": "2026-12-18"
+ }
 }

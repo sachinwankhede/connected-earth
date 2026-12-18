@@ -9,5 +9,10 @@
  "sid": "2nrdg2qm",
  "sk": "taxon",
  "src": "legacy",
- "was": "hippopotamus-amphibius"
+ "was": "hippopotamus-amphibius",
+ "aboutFrom": {
+  "title": "Hippopotamus",
+  "rev": 1392107953,
+  "at": "2026-12-18"
+ }
 }

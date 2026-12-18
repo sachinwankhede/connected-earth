@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Acraspis erinacei, the hedgehog gall wasp, is a species of gall wasp in the family Cynipidae.",
- "was": "acraspis-erinacei"
+ "was": "acraspis-erinacei",
+ "aboutFrom": {
+  "title": "Acraspis erinacei",
+  "rev": 1330658685,
+  "at": "2026-12-18"
+ }
 }

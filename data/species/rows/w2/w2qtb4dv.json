@@ -9,5 +9,10 @@
  "sid": "w2qtb4dv",
  "sk": "taxon",
  "src": "legacy",
- "was": "arctostaphylos-viscida"
+ "was": "arctostaphylos-viscida",
+ "aboutFrom": {
+  "title": "Arctostaphylos viscida",
+  "rev": 1329730107,
+  "at": "2026-12-18"
+ }
 }

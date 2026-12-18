@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Helianthus laciniatus is a North American species of sunflower known by the common name alkali sunflower.",
- "was": "helianthus-laciniatus"
+ "was": "helianthus-laciniatus",
+ "aboutFrom": {
+  "title": "Helianthus laciniatus",
+  "rev": 1291392399,
+  "at": "2026-12-18"
+ }
 }

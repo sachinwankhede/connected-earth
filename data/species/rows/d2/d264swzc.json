@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex hirsutella, the hairy green sedge or fuzzy wuzzy sedge, is a species of North American sedge that was first described by Kenneth Mackenzie in 1923.",
- "was": "carex-hirsutella"
+ "was": "carex-hirsutella",
+ "aboutFrom": {
+  "title": "Carex hirsutella",
+  "rev": 1160260422,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "h62skrj5",
  "sk": "taxon",
  "src": "legacy",
- "was": "tremarctos-ornatus"
+ "was": "tremarctos-ornatus",
+ "aboutFrom": {
+  "title": "Spectacled bear",
+  "rev": 1391421237,
+  "at": "2026-12-18"
+ }
 }

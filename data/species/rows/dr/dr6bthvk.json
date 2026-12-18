@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Aralia racemosa, with common names American spikenard, small spikenard, Indian root, spice berry, spignet, life-of-man, petty morel, is an ornamental plant in the family Araliaceae native to the…",
- "was": "aralia-racemosa"
+ "was": "aralia-racemosa",
+ "aboutFrom": {
+  "title": "Aralia racemosa",
+  "rev": 1306192563,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "austrostipa"
+ "was": "austrostipa",
+ "aboutFrom": {
+  "title": "Austrostipa",
+  "rev": 1275345915,
+  "at": "2026-12-18"
+ }
 }

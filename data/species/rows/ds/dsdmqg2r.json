@@ -9,5 +9,10 @@
  "sid": "dsdmqg2r",
  "sk": "taxon",
  "src": "legacy",
- "was": "strepera-graculina"
+ "was": "strepera-graculina",
+ "aboutFrom": {
+  "title": "Pied currawong",
+  "rev": 1386878716,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ipomopsis congesta is a species of flowering plant in the phlox family, commonly called ballhead skyrocket.",
- "was": "ipomopsis-congesta"
+ "was": "ipomopsis-congesta",
+ "aboutFrom": {
+  "title": "Ipomopsis congesta",
+  "rev": 1388759115,
+  "at": "2026-12-18"
+ }
 }

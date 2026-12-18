@@ -9,5 +9,10 @@
  "sid": "6gfbfdxz",
  "sk": "taxon",
  "src": "legacy",
- "was": "micropterus-dolomieu"
+ "was": "micropterus-dolomieu",
+ "aboutFrom": {
+  "title": "Smallmouth bass",
+  "rev": 1373194322,
+  "at": "2026-12-18"
+ }
 }

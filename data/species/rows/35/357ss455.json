@@ -9,5 +9,10 @@
  "sid": "357ss455",
  "sk": "taxon",
  "src": "legacy",
- "was": "lepus-arcticus"
+ "was": "lepus-arcticus",
+ "aboutFrom": {
+  "title": "Arctic hare",
+  "rev": 1356897280,
+  "at": "2026-12-18"
+ }
 }

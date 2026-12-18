@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Viburnum prunifolium is a species of Viburnum native to eastern North America, from Connecticut west to eastern Kansas, and south to Alabama and Texas.",
- "was": "viburnum-prunifolium"
+ "was": "viburnum-prunifolium",
+ "aboutFrom": {
+  "title": "Viburnum prunifolium",
+  "rev": 1315346936,
+  "at": "2026-12-18"
+ }
 }

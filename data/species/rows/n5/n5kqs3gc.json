@@ -9,5 +9,10 @@
  "sid": "n5kqs3gc",
  "sk": "taxon",
  "src": "legacy",
- "was": "verbena-urticifolia"
+ "was": "verbena-urticifolia",
+ "aboutFrom": {
+  "title": "Verbena urticifolia",
+  "rev": 1306472386,
+  "at": "2026-12-18"
+ }
 }

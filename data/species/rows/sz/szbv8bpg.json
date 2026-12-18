@@ -9,5 +9,10 @@
  "sid": "szbv8bpg",
  "sk": "taxon",
  "src": "legacy",
- "was": "daucus-carota"
+ "was": "daucus-carota",
+ "aboutFrom": {
+  "title": "Daucus carota",
+  "rev": 1375087850,
+  "at": "2026-12-18"
+ }
 }

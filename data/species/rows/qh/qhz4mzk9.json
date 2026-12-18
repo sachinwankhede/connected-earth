@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 1,
  "was": "ficus-nervosa",
- "wiki": "Ficus nervosa"
+ "wiki": "Ficus nervosa",
+ "aboutFrom": {
+  "title": "Ficus nervosa",
+  "rev": 1373487297,
+  "at": "2026-12-18"
+ }
 }

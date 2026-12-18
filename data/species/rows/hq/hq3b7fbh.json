@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Chilocorus stigma, commonly known as the twice-stabbed ladybug, is a native resident of the United States and Canada. It also has been introduced to Hawaii.",
- "was": "chilocorus-stigma"
+ "was": "chilocorus-stigma",
+ "aboutFrom": {
+  "title": "Chilocorus stigma",
+  "rev": 1380658667,
+  "at": "2026-12-18"
+ }
 }

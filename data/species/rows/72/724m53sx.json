@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Castilleja miniata is a species of Indian paintbrush known by the common name giant red paintbrush.",
- "was": "castilleja-miniata"
+ "was": "castilleja-miniata",
+ "aboutFrom": {
+  "title": "Castilleja miniata",
+  "rev": 1336990817,
+  "at": "2026-12-18"
+ }
 }

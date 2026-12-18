@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Smilax walteri, common names coral greenbrier, red-berried greenbrier, or red-berried bamboo, is a North American species of plant found only in the United States.",
- "was": "smilax-walteri"
+ "was": "smilax-walteri",
+ "aboutFrom": {
+  "title": "Smilax walteri",
+  "rev": 1369078617,
+  "at": "2026-12-18"
+ }
 }

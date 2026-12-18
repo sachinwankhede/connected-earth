@@ -9,5 +9,10 @@
  "sid": "nh6mg4vh",
  "sk": "taxon",
  "src": "legacy",
- "was": "oxalis-articulata"
+ "was": "oxalis-articulata",
+ "aboutFrom": {
+  "title": "Oxalis articulata",
+  "rev": 1357424648,
+  "at": "2026-12-18"
+ }
 }

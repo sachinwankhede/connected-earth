@@ -9,5 +9,10 @@
  "sid": "2wghp6vw",
  "sk": "taxon",
  "src": "legacy",
- "was": "sphaeralcea-coccinea"
+ "was": "sphaeralcea-coccinea",
+ "aboutFrom": {
+  "title": "Sphaeralcea coccinea",
+  "rev": 1280165756,
+  "at": "2026-12-18"
+ }
 }

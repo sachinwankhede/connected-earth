@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "ulva",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Ulva (genus)",
+  "rev": 1390295251,
+  "at": "2026-12-18"
+ }
 }

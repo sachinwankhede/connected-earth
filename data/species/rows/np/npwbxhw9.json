@@ -9,5 +9,10 @@
  "sid": "npwbxhw9",
  "sk": "taxon",
  "src": "legacy",
- "was": "halyomorpha-halys"
+ "was": "halyomorpha-halys",
+ "aboutFrom": {
+  "title": "Halyomorpha halys",
+  "rev": 1386033533,
+  "at": "2026-12-18"
+ }
 }

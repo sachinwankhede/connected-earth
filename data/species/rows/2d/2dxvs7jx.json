@@ -9,5 +9,10 @@
  "sid": "2dxvs7jx",
  "sk": "taxon",
  "src": "legacy",
- "was": "hagenius-brevistylus"
+ "was": "hagenius-brevistylus",
+ "aboutFrom": {
+  "title": "Hagenius brevistylus",
+  "rev": 1356291246,
+  "at": "2026-12-18"
+ }
 }

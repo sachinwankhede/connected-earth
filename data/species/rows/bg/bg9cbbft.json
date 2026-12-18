@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Galium pilosum, the hairy bedstraw, is a species of plants in the Rubiaceae.",
- "was": "galium-pilosum"
+ "was": "galium-pilosum",
+ "aboutFrom": {
+  "title": "Galium pilosum",
+  "rev": 1319424191,
+  "at": "2026-12-18"
+ }
 }

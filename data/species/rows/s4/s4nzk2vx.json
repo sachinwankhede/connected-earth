@@ -9,5 +9,10 @@
  "sid": "s4nzk2vx",
  "sk": "taxon",
  "src": "legacy",
- "was": "celtis-laevigata"
+ "was": "celtis-laevigata",
+ "aboutFrom": {
+  "title": "Celtis laevigata",
+  "rev": 1333562007,
+  "at": "2026-12-18"
+ }
 }

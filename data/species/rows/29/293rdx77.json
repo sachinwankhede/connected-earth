@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Paradejeania rutilioides, known generally as the spiny tachina fly or hedgehog fly, is a species of bristle fly in the family Tachinidae.",
- "was": "paradejeania-rutilioides"
+ "was": "paradejeania-rutilioides",
+ "aboutFrom": {
+  "title": "Paradejeania rutilioides",
+  "rev": 1343297539,
+  "at": "2026-12-18"
+ }
 }

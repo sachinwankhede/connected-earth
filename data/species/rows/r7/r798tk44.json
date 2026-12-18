@@ -9,5 +9,10 @@
  "sid": "r798tk44",
  "sk": "taxon",
  "src": "legacy",
- "was": "carex-bigelowii"
+ "was": "carex-bigelowii",
+ "aboutFrom": {
+  "title": "Carex bigelowii",
+  "rev": 1326484163,
+  "at": "2026-12-18"
+ }
 }

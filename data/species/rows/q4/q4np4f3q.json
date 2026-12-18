@@ -9,5 +9,10 @@
  "sid": "q4np4f3q",
  "sk": "taxon",
  "src": "legacy",
- "was": "coragyps-atratus"
+ "was": "coragyps-atratus",
+ "aboutFrom": {
+  "title": "Black vulture",
+  "rev": 1388888631,
+  "at": "2026-12-18"
+ }
 }

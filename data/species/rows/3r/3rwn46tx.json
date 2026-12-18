@@ -9,5 +9,10 @@
  "sid": "3rwn46tx",
  "sk": "taxon",
  "src": "legacy",
- "was": "vaccinium-uliginosum"
+ "was": "vaccinium-uliginosum",
+ "aboutFrom": {
+  "title": "Vaccinium uliginosum",
+  "rev": 1389644042,
+  "at": "2026-12-18"
+ }
 }

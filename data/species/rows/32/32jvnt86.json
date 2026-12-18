@@ -9,5 +9,10 @@
  "sid": "32jvnt86",
  "sk": "taxon",
  "src": "legacy",
- "was": "oncorhynchus-tshawytscha"
+ "was": "oncorhynchus-tshawytscha",
+ "aboutFrom": {
+  "title": "Chinook salmon",
+  "rev": 1390411427,
+  "at": "2026-12-18"
+ }
 }

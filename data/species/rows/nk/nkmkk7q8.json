@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Populus grandidentata, commonly called large-tooth aspen, big-tooth aspen, American aspen, Canadian poplar, or white poplar, is a deciduous tree native to eastern North America.",
- "was": "populus-grandidentata"
+ "was": "populus-grandidentata",
+ "aboutFrom": {
+  "title": "Populus grandidentata",
+  "rev": 1374901955,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "pqrcfbhq",
  "sk": "taxon",
  "src": "legacy",
- "was": "coronilla-varia"
+ "was": "coronilla-varia",
+ "aboutFrom": {
+  "title": "Coronilla varia",
+  "rev": 1359258724,
+  "at": "2026-12-18"
+ }
 }

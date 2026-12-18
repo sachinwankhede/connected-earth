@@ -9,5 +9,10 @@
  "sid": "bz7555m4",
  "sk": "taxon",
  "src": "legacy",
- "was": "coereba-flaveola"
+ "was": "coereba-flaveola",
+ "aboutFrom": {
+  "title": "Bananaquit",
+  "rev": 1391485374,
+  "at": "2026-12-18"
+ }
 }

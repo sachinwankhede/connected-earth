@@ -9,5 +9,10 @@
  "sid": "8cfh9m5w",
  "sk": "taxon",
  "src": "legacy",
- "was": "tapirus-terrestris"
+ "was": "tapirus-terrestris",
+ "aboutFrom": {
+  "title": "Lowland tapir",
+  "rev": 1387266923,
+  "at": "2026-12-18"
+ }
 }

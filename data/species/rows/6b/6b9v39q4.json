@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "xylopia"
+ "was": "xylopia",
+ "aboutFrom": {
+  "title": "Xylopia",
+  "rev": 1371568670,
+  "at": "2026-12-18"
+ }
 }

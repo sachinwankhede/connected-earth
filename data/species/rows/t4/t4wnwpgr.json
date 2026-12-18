@@ -10,5 +10,10 @@
  "sid": "t4wnwpgr",
  "sk": "taxon",
  "about": "Quercus palustris, also called pin oak, swamp oak, or swamp Spanish oak, is a tree in the red oak section of the genus Quercus.",
- "was": "quercus-palustris"
+ "was": "quercus-palustris",
+ "aboutFrom": {
+  "title": "Quercus palustris",
+  "rev": 1369230656,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "7mn8s742",
  "sk": "taxon",
  "src": "legacy",
- "was": "echinocereus-fasciculatus"
+ "was": "echinocereus-fasciculatus",
+ "aboutFrom": {
+  "title": "Echinocereus fasciculatus",
+  "rev": 1323049297,
+  "at": "2026-12-18"
+ }
 }

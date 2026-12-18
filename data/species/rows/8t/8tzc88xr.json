@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Penstemon barbatus, known by the common names golden-beard penstemon, and beardlip penstemon, is a flowering plant native to the western United States.",
- "was": "penstemon-barbatus"
+ "was": "penstemon-barbatus",
+ "aboutFrom": {
+  "title": "Penstemon barbatus",
+  "rev": 1349339115,
+  "at": "2026-12-18"
+ }
 }

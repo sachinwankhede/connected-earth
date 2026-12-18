@@ -9,5 +9,10 @@
  "sid": "4s3g97rd",
  "sk": "taxon",
  "src": "legacy",
- "was": "leptotila-verreauxi"
+ "was": "leptotila-verreauxi",
+ "aboutFrom": {
+  "title": "White-tipped dove",
+  "rev": 1381938098,
+  "at": "2026-12-18"
+ }
 }

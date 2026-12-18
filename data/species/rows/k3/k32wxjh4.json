@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Vaccinium stamineum, commonly known as deerberry, tall deerberry, highbush huckleberry, buckberry, and southern gooseberry, is a North American species of flowering plant in the heath family.",
- "was": "vaccinium-stamineum"
+ "was": "vaccinium-stamineum",
+ "aboutFrom": {
+  "title": "Vaccinium stamineum",
+  "rev": 1365347556,
+  "at": "2026-12-18"
+ }
 }

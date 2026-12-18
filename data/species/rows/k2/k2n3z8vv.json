@@ -9,5 +9,10 @@
  "sid": "k2n3z8vv",
  "sk": "taxon",
  "src": "legacy",
- "was": "clematis-fremontii"
+ "was": "clematis-fremontii",
+ "aboutFrom": {
+  "title": "Clematis fremontii",
+  "rev": 1314927627,
+  "at": "2026-12-18"
+ }
 }

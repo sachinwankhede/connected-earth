@@ -9,5 +9,10 @@
  "sid": "spjfdbrs",
  "sk": "taxon",
  "src": "legacy",
- "was": "rattus-baluensis"
+ "was": "rattus-baluensis",
+ "aboutFrom": {
+  "title": "Summit rat",
+  "rev": 1315215032,
+  "at": "2026-12-18"
+ }
 }

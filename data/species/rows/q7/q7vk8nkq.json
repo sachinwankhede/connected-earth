@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ambrosia chamissonis is a species of ragweed known by the common names silver burr ragweed, silver beachweed and (silver) beach bur(r).",
- "was": "ambrosia-chamissonis"
+ "was": "ambrosia-chamissonis",
+ "aboutFrom": {
+  "title": "Ambrosia chamissonis",
+  "rev": 1369639934,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Hypericum cistifolium is a shrub in the family Hypericaceae native in the southeastern United States. Plants in the genus Hypericum are referred to as St.",
- "was": "hypericum-cistifolium"
+ "was": "hypericum-cistifolium",
+ "aboutFrom": {
+  "title": "Hypericum cistifolium",
+  "rev": 1359713605,
+  "at": "2026-12-18"
+ }
 }

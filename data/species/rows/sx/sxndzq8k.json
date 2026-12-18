@@ -11,5 +11,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "sphagnum",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Sphagnum",
+  "rev": 1390501993,
+  "at": "2026-12-18"
+ }
 }

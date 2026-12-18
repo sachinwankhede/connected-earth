@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Primula hendersonii is a species of flowering plant in the family Primulaceae, native to western North America, from California north to southern British Columbia and Idaho.",
- "was": "dodecatheon-hendersonii"
+ "was": "dodecatheon-hendersonii",
+ "aboutFrom": {
+  "title": "Dodecatheon hendersonii",
+  "rev": 1378176165,
+  "at": "2026-12-18"
+ }
 }

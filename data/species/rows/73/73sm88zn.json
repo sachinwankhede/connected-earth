@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The brown-headed nuthatch is a small songbird endemic to pine forests throughout the Southeastern United States.",
- "was": "sitta-pusilla"
+ "was": "sitta-pusilla",
+ "aboutFrom": {
+  "title": "Sitta pusilla",
+  "rev": 1345432050,
+  "at": "2026-12-18"
+ }
 }

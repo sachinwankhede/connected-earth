@@ -9,5 +9,10 @@
  "sid": "ssvr56cf",
  "sk": "taxon",
  "src": "legacy",
- "was": "glyceria-striata"
+ "was": "glyceria-striata",
+ "aboutFrom": {
+  "title": "Glyceria striata",
+  "rev": 1314367246,
+  "at": "2026-12-18"
+ }
 }

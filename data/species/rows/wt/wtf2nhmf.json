@@ -9,5 +9,10 @@
  "sid": "wtf2nhmf",
  "sk": "taxon",
  "src": "legacy",
- "was": "nuphar-variegata"
+ "was": "nuphar-variegata",
+ "aboutFrom": {
+  "title": "Nuphar variegata",
+  "rev": 1273742846,
+  "at": "2026-12-18"
+ }
 }

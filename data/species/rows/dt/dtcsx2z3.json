@@ -9,5 +9,10 @@
  "sid": "dtcsx2z3",
  "sk": "taxon",
  "src": "legacy",
- "was": "lupulella-mesomelas"
+ "was": "lupulella-mesomelas",
+ "aboutFrom": {
+  "title": "Black-backed jackal",
+  "rev": 1387649656,
+  "at": "2026-12-18"
+ }
 }

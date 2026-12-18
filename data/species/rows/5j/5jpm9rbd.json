@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Aralia hispida, commonly known as the bristly sarsaparilla, is a member of the family Araliaceae.",
- "was": "aralia-hispida"
+ "was": "aralia-hispida",
+ "aboutFrom": {
+  "title": "Aralia hispida",
+  "rev": 1389646591,
+  "at": "2026-12-18"
+ }
 }

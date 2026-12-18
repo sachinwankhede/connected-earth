@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "antidesma"
+ "was": "antidesma",
+ "aboutFrom": {
+  "title": "Antidesma",
+  "rev": 1389768592,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "kvdg5326",
  "sk": "taxon",
  "src": "legacy",
- "was": "bombus-griseocollis"
+ "was": "bombus-griseocollis",
+ "aboutFrom": {
+  "title": "Bombus griseocollis",
+  "rev": 1314004864,
+  "at": "2026-12-18"
+ }
 }

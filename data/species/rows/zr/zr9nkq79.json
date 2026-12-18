@@ -9,5 +9,10 @@
  "sid": "zr9nkq79",
  "sk": "taxon",
  "src": "legacy",
- "was": "aloidendron-eminens"
+ "was": "aloidendron-eminens",
+ "aboutFrom": {
+  "title": "Aloidendron eminens",
+  "rev": 1314362996,
+  "at": "2026-12-18"
+ }
 }

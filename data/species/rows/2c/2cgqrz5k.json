@@ -9,5 +9,10 @@
  "sid": "2cgqrz5k",
  "sk": "taxon",
  "src": "legacy",
- "was": "frangula-caroliniana"
+ "was": "frangula-caroliniana",
+ "aboutFrom": {
+  "title": "Frangula caroliniana",
+  "rev": 1375569018,
+  "at": "2026-12-18"
+ }
 }

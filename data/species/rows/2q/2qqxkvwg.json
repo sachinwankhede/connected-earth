@@ -9,5 +9,10 @@
  "sid": "2qqxkvwg",
  "sk": "taxon",
  "src": "legacy",
- "was": "maianthemum-canadense"
+ "was": "maianthemum-canadense",
+ "aboutFrom": {
+  "title": "Maianthemum canadense",
+  "rev": 1346939869,
+  "at": "2026-12-18"
+ }
 }

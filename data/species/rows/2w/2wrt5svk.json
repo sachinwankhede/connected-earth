@@ -9,5 +9,10 @@
  "sid": "2wrt5svk",
  "sk": "taxon",
  "src": "legacy",
- "was": "verbena-stricta"
+ "was": "verbena-stricta",
+ "aboutFrom": {
+  "title": "Verbena stricta",
+  "rev": 1386251165,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "6g8r3v79",
  "sk": "taxon",
  "src": "legacy",
- "was": "macaca-silenus"
+ "was": "macaca-silenus",
+ "aboutFrom": {
+  "title": "Lion-tailed macaque",
+  "rev": 1387276340,
+  "at": "2026-12-18"
+ }
 }

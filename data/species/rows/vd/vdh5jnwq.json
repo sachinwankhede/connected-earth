@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "cupania",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Cupania",
+  "rev": 1365391562,
+  "at": "2026-12-18"
+ }
 }

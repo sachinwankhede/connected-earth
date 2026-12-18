@@ -9,5 +9,10 @@
  "sid": "w4mfrspb",
  "sk": "taxon",
  "src": "legacy",
- "was": "myadestes-obscurus"
+ "was": "myadestes-obscurus",
+ "aboutFrom": {
+  "title": "ʻŌmaʻo",
+  "rev": 1379727880,
+  "at": "2026-12-18"
+ }
 }

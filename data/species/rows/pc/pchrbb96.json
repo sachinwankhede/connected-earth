@@ -10,5 +10,10 @@
  "sid": "pchrbb96",
  "sk": "taxon",
  "src": "legacy",
- "was": "hydrurga-leptonyx"
+ "was": "hydrurga-leptonyx",
+ "aboutFrom": {
+  "title": "Leopard seal",
+  "rev": 1390419670,
+  "at": "2026-12-18"
+ }
 }

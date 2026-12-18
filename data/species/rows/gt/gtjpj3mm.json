@@ -10,5 +10,10 @@
  "sid": "gtjpj3mm",
  "sk": "taxon",
  "src": "legacy",
- "was": "populus-fremontii"
+ "was": "populus-fremontii",
+ "aboutFrom": {
+  "title": "Populus fremontii",
+  "rev": 1390126388,
+  "at": "2026-12-18"
+ }
 }

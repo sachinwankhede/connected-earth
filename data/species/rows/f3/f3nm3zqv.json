@@ -9,5 +9,10 @@
  "sid": "f3nm3zqv",
  "sk": "taxon",
  "src": "legacy",
- "was": "poa-alpina"
+ "was": "poa-alpina",
+ "aboutFrom": {
+  "title": "Poa alpina",
+  "rev": 1372967593,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Picea engelmannii, with the common names Engelmann spruce, mountain spruce, and silver spruce, is a species of spruce native to western North America.",
- "was": "picea-engelmannii"
+ "was": "picea-engelmannii",
+ "aboutFrom": {
+  "title": "Picea engelmannii",
+  "rev": 1389641073,
+  "at": "2026-12-18"
+ }
 }

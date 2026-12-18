@@ -9,5 +9,10 @@
  "sid": "94xcqzf3",
  "sk": "taxon",
  "src": "legacy",
- "was": "stercorarius-longicaudus"
+ "was": "stercorarius-longicaudus",
+ "aboutFrom": {
+  "title": "Long-tailed jaeger",
+  "rev": 1390074130,
+  "at": "2026-12-18"
+ }
 }

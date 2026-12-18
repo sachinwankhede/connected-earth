@@ -9,5 +9,10 @@
  "sid": "5scrvnw8",
  "sk": "taxon",
  "src": "legacy",
- "was": "loxia-curvirostra"
+ "was": "loxia-curvirostra",
+ "aboutFrom": {
+  "title": "Red crossbill",
+  "rev": 1386482617,
+  "at": "2026-12-18"
+ }
 }

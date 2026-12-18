@@ -10,5 +10,10 @@
  "sid": "sfgnjm4m",
  "sk": "taxon",
  "src": "legacy",
- "was": "ovis-gmelini"
+ "was": "ovis-gmelini",
+ "aboutFrom": {
+  "title": "Cyprus mouflon",
+  "rev": 1391100010,
+  "at": "2026-12-18"
+ }
 }

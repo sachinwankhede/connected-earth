@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Acer floridanum (syn. Acer saccharum subsp.",
- "was": "acer-floridanum"
+ "was": "acer-floridanum",
+ "aboutFrom": {
+  "title": "Acer floridanum",
+  "rev": 1390919404,
+  "at": "2026-12-18"
+ }
 }

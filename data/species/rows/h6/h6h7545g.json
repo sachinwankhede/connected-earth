@@ -9,5 +9,10 @@
  "sid": "h6h7545g",
  "sk": "taxon",
  "src": "legacy",
- "was": "vicia-americana"
+ "was": "vicia-americana",
+ "aboutFrom": {
+  "title": "Vicia americana",
+  "rev": 1297852337,
+  "at": "2026-12-18"
+ }
 }

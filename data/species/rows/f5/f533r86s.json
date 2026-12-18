@@ -9,5 +9,10 @@
  "sid": "f533r86s",
  "sk": "taxon",
  "src": "legacy",
- "was": "potamogeton-lucens"
+ "was": "potamogeton-lucens",
+ "aboutFrom": {
+  "title": "Potamogeton lucens",
+  "rev": 1348549228,
+  "at": "2026-12-18"
+ }
 }

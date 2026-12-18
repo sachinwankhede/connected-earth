@@ -10,5 +10,10 @@
  "sid": "5gmdx27c",
  "sk": "taxon",
  "about": "Otiorhynchus crataegi, the privet weevil, is a species of broad-nosed weevil in the beetle family Curculionidae.",
- "was": "otiorhynchus-crataegi"
+ "was": "otiorhynchus-crataegi",
+ "aboutFrom": {
+  "title": "Otiorhynchus crataegi",
+  "rev": 1299173091,
+  "at": "2026-12-18"
+ }
 }

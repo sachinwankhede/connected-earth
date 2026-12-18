@@ -9,5 +9,10 @@
  "sid": "84wzbj3p",
  "sk": "taxon",
  "src": "legacy",
- "was": "niviventer-culturatus"
+ "was": "niviventer-culturatus",
+ "aboutFrom": {
+  "title": "Oldfield white-bellied rat",
+  "rev": 1385608819,
+  "at": "2026-12-18"
+ }
 }

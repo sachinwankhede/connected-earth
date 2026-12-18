@@ -9,5 +9,10 @@
  "sid": "nv7wbpwg",
  "sk": "taxon",
  "src": "legacy",
- "was": "spartium-junceum"
+ "was": "spartium-junceum",
+ "aboutFrom": {
+  "title": "Spartium junceum",
+  "rev": 1374816382,
+  "at": "2026-12-18"
+ }
 }

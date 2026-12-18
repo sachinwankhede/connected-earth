@@ -10,5 +10,10 @@
  "sid": "8qgwbbv4",
  "sk": "taxon",
  "src": "legacy",
- "was": "buceros-bicornis"
+ "was": "buceros-bicornis",
+ "aboutFrom": {
+  "title": "Great hornbill",
+  "rev": 1392142678,
+  "at": "2026-12-18"
+ }
 }

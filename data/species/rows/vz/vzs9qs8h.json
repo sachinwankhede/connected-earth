@@ -9,5 +9,10 @@
  "sid": "vzs9qs8h",
  "sk": "taxon",
  "src": "legacy",
- "was": "harpia-harpyja"
+ "was": "harpia-harpyja",
+ "aboutFrom": {
+  "title": "Harpy eagle",
+  "rev": 1388386436,
+  "at": "2026-12-18"
+ }
 }

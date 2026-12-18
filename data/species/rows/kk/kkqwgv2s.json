@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Conocarpus erectus, commonly called buttonwood or button mangrove, is a hardy species of mangrove shrub in the family Combretaceae.",
- "was": "conocarpus-erectus"
+ "was": "conocarpus-erectus",
+ "aboutFrom": {
+  "title": "Conocarpus erectus",
+  "rev": 1391623558,
+  "at": "2026-12-18"
+ }
 }

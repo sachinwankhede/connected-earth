@@ -9,5 +9,10 @@
  "sid": "82xq64jg",
  "sk": "taxon",
  "src": "legacy",
- "was": "tyto-glaucops"
+ "was": "tyto-glaucops",
+ "aboutFrom": {
+  "title": "Ashy-faced owl",
+  "rev": 1387103795,
+  "at": "2026-12-18"
+ }
 }

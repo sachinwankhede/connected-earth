@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lupinus hyacinthinus is a species of lupine known by the common name San Jacinto lupine.",
- "was": "lupinus-hyacinthinus"
+ "was": "lupinus-hyacinthinus",
+ "aboutFrom": {
+  "title": "Lupinus hyacinthinus",
+  "rev": 1389469520,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The western spotted skunk is a spotted skunk of western North America.",
- "was": "spilogale-gracilis"
+ "was": "spilogale-gracilis",
+ "aboutFrom": {
+  "title": "Spilogale gracilis",
+  "rev": 1389780325,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Acalymma vittatum, the striped cucumber beetle, is a beetle of the family Chrysomelidae and a serious pest of cucurbit crops in both larval and adult stages.",
- "was": "acalymma-vittatum"
+ "was": "acalymma-vittatum",
+ "aboutFrom": {
+  "title": "Acalymma vittatum",
+  "rev": 1390308638,
+  "at": "2026-12-18"
+ }
 }

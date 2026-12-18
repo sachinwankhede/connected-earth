@@ -9,5 +9,10 @@
  "sid": "v2bz2vqt",
  "sk": "taxon",
  "src": "legacy",
- "was": "borassus-flabellifer"
+ "was": "borassus-flabellifer",
+ "aboutFrom": {
+  "title": "Borassus flabellifer",
+  "rev": 1386870831,
+  "at": "2026-12-18"
+ }
 }

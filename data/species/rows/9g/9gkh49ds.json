@@ -9,5 +9,10 @@
  "sid": "9gkh49ds",
  "sk": "taxon",
  "src": "legacy",
- "was": "oenanthe-deserti"
+ "was": "oenanthe-deserti",
+ "aboutFrom": {
+  "title": "Desert wheatear",
+  "rev": 1387413895,
+  "at": "2026-12-18"
+ }
 }

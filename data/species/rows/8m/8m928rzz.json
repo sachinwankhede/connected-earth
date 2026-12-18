@@ -9,5 +9,10 @@
  "sid": "8m928rzz",
  "sk": "taxon",
  "src": "legacy",
- "was": "melospiza-melodia"
+ "was": "melospiza-melodia",
+ "aboutFrom": {
+  "title": "Melospiza melodia",
+  "rev": 1391015551,
+  "at": "2026-12-18"
+ }
 }

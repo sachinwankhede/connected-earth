@@ -9,5 +9,10 @@
  "sid": "vpkc95pj",
  "sk": "taxon",
  "src": "legacy",
- "was": "quercus-gambelii"
+ "was": "quercus-gambelii",
+ "aboutFrom": {
+  "title": "Quercus gambelii",
+  "rev": 1376913173,
+  "at": "2026-12-18"
+ }
 }

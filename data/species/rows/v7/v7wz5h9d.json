@@ -9,5 +9,10 @@
  "sid": "v7wz5h9d",
  "sk": "taxon",
  "src": "legacy",
- "was": "philantomba-maxwellii"
+ "was": "philantomba-maxwellii",
+ "aboutFrom": {
+  "title": "Maxwell's duiker",
+  "rev": 1315041849,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "n4tj86z3",
  "sk": "taxon",
  "src": "legacy",
- "was": "civettictis-civetta"
+ "was": "civettictis-civetta",
+ "aboutFrom": {
+  "title": "African civet",
+  "rev": 1382821757,
+  "at": "2026-12-18"
+ }
 }

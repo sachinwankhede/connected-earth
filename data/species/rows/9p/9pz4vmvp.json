@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Solanum jamesii is a species of nightshade. Its range includes the southern United States.",
- "was": "solanum-jamesii"
+ "was": "solanum-jamesii",
+ "aboutFrom": {
+  "title": "Solanum jamesii",
+  "rev": 1263062990,
+  "at": "2026-12-18"
+ }
 }

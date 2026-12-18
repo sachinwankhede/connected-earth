@@ -9,5 +9,10 @@
  "sid": "57wg46wg",
  "sk": "taxon",
  "src": "legacy",
- "was": "pekania-pennanti"
+ "was": "pekania-pennanti",
+ "aboutFrom": {
+  "title": "Fisher (animal)",
+  "rev": 1390761255,
+  "at": "2026-12-18"
+ }
 }

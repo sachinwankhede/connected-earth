@@ -9,5 +9,10 @@
  "sid": "4tjqm662",
  "sk": "taxon",
  "src": "legacy",
- "was": "trillium-cuneatum"
+ "was": "trillium-cuneatum",
+ "aboutFrom": {
+  "title": "Trillium cuneatum",
+  "rev": 1390341098,
+  "at": "2026-12-18"
+ }
 }

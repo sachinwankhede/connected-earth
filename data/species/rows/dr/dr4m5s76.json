@@ -9,5 +9,10 @@
  "sid": "dr4m5s76",
  "sk": "taxon",
  "src": "legacy",
- "was": "carollia-perspicillata"
+ "was": "carollia-perspicillata",
+ "aboutFrom": {
+  "title": "Seba's short-tailed bat",
+  "rev": 1388756031,
+  "at": "2026-12-18"
+ }
 }

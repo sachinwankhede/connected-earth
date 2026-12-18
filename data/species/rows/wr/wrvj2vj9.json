@@ -9,5 +9,10 @@
  "sid": "wrvj2vj9",
  "sk": "taxon",
  "src": "legacy",
- "was": "cornus-unalaschkensis"
+ "was": "cornus-unalaschkensis",
+ "aboutFrom": {
+  "title": "Cornus unalaschkensis",
+  "rev": 1365980155,
+  "at": "2026-12-18"
+ }
 }

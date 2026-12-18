@@ -9,5 +9,10 @@
  "sid": "ggbxzstw",
  "sk": "taxon",
  "src": "legacy",
- "was": "megachile-mendica"
+ "was": "megachile-mendica",
+ "aboutFrom": {
+  "title": "Megachile mendica",
+  "rev": 1357168587,
+  "at": "2026-12-18"
+ }
 }

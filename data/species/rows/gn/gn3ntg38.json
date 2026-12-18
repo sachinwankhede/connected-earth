@@ -9,5 +9,10 @@
  "sid": "gn3ntg38",
  "sk": "taxon",
  "src": "legacy",
- "was": "bubo-scandiacus"
+ "was": "bubo-scandiacus",
+ "aboutFrom": {
+  "title": "Snowy owl",
+  "rev": 1391922994,
+  "at": "2026-12-18"
+ }
 }

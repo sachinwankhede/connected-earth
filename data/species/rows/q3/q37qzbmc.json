@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Danthonia spicata is a species of grass known by the common name poverty oatgrass, or simply poverty grass. It is native to North America, where it is widespread and common in many areas.",
- "was": "danthonia-spicata"
+ "was": "danthonia-spicata",
+ "aboutFrom": {
+  "title": "Danthonia spicata",
+  "rev": 1194683274,
+  "at": "2026-12-18"
+ }
 }

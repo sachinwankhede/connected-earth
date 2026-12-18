@@ -9,5 +9,10 @@
  "sid": "85483xwg",
  "sk": "taxon",
  "src": "legacy",
- "was": "ziziphus-mauritiana"
+ "was": "ziziphus-mauritiana",
+ "aboutFrom": {
+  "title": "Ziziphus mauritiana",
+  "rev": 1384386445,
+  "at": "2026-12-18"
+ }
 }

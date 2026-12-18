@@ -9,5 +9,10 @@
  "sid": "qxk77p8v",
  "sk": "taxon",
  "src": "legacy",
- "was": "echinacea-pallida"
+ "was": "echinacea-pallida",
+ "aboutFrom": {
+  "title": "Echinacea pallida",
+  "rev": 1300570898,
+  "at": "2026-12-18"
+ }
 }

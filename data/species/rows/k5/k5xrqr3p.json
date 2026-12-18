@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Salvia leucophylla, the San Luis purple sage or gray sage, is an aromatic sage native to the southern coastal mountain ranges of the Californias.",
- "was": "salvia-leucophylla"
+ "was": "salvia-leucophylla",
+ "aboutFrom": {
+  "title": "Salvia leucophylla",
+  "rev": 1310904504,
+  "at": "2026-12-18"
+ }
 }

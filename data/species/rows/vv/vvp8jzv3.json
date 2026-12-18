@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "myctophidae",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Lanternfish",
+  "rev": 1385996003,
+  "at": "2026-12-18"
+ }
 }

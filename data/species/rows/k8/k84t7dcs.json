@@ -9,5 +9,10 @@
  "sid": "k84t7dcs",
  "sk": "taxon",
  "src": "legacy",
- "was": "euplagia-quadripunctaria"
+ "was": "euplagia-quadripunctaria",
+ "aboutFrom": {
+  "title": "Euplagia quadripunctaria",
+  "rev": 1370845222,
+  "at": "2026-12-18"
+ }
 }

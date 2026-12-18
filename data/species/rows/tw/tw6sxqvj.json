@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "nereocystis",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Nereocystis",
+  "rev": 1382187546,
+  "at": "2026-12-18"
+ }
 }

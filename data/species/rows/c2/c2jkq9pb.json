@@ -9,5 +9,10 @@
  "sid": "c2jkq9pb",
  "sk": "taxon",
  "src": "legacy",
- "was": "elymus-glaucus"
+ "was": "elymus-glaucus",
+ "aboutFrom": {
+  "title": "Elymus glaucus",
+  "rev": 1175692795,
+  "at": "2026-12-18"
+ }
 }

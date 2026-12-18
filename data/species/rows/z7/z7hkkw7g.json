@@ -11,5 +11,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "festuca-caprina"
+ "was": "festuca-caprina",
+ "aboutFrom": {
+  "title": "Festuca caprina",
+  "rev": 1309834655,
+  "at": "2026-12-18"
+ }
 }

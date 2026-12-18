@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Malus baccata is an Asian species of apple known by the common names Siberian crab apple, Siberian crab, Manchurian crab apple and Chinese crab apple.",
- "was": "malus-baccata"
+ "was": "malus-baccata",
+ "aboutFrom": {
+  "title": "Malus baccata",
+  "rev": 1307478816,
+  "at": "2026-12-18"
+ }
 }

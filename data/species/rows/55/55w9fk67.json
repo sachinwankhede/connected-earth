@@ -9,5 +9,10 @@
  "sid": "55w9fk67",
  "sk": "taxon",
  "src": "legacy",
- "was": "quercus-kelloggii"
+ "was": "quercus-kelloggii",
+ "aboutFrom": {
+  "title": "Quercus kelloggii",
+  "rev": 1381304158,
+  "at": "2026-12-18"
+ }
 }

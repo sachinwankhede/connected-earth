@@ -10,5 +10,10 @@
  "sid": "x2mxg7xx",
  "sk": "taxon",
  "src": "legacy",
- "was": "quercus-robur"
+ "was": "quercus-robur",
+ "aboutFrom": {
+  "title": "Quercus robur",
+  "rev": 1387404264,
+  "at": "2026-12-18"
+ }
 }

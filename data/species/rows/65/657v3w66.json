@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Bactrocera dorsalis, previously known as Dacus dorsalis and commonly referred to as the oriental fruit fly, is a species of tephritid fruit fly that is originally from to Southeast Asia.",
- "was": "bactrocera-dorsalis"
+ "was": "bactrocera-dorsalis",
+ "aboutFrom": {
+  "title": "Bactrocera dorsalis",
+  "rev": 1378641778,
+  "at": "2026-12-18"
+ }
 }

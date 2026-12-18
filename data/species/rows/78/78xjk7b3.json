@@ -9,5 +9,10 @@
  "sid": "78xjk7b3",
  "sk": "taxon",
  "src": "legacy",
- "was": "sus-scrofa"
+ "was": "sus-scrofa",
+ "aboutFrom": {
+  "title": "Wild boar",
+  "rev": 1391543351,
+  "at": "2026-12-18"
+ }
 }

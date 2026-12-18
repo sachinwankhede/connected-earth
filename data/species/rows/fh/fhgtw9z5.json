@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Quercus cornelius-mulleri is a North American species of oak known by the common name Muller oak, or Muller's oak.",
- "was": "quercus-cornelius-mulleri"
+ "was": "quercus-cornelius-mulleri",
+ "aboutFrom": {
+  "title": "Quercus cornelius-mulleri",
+  "rev": 1362939460,
+  "at": "2026-12-18"
+ }
 }

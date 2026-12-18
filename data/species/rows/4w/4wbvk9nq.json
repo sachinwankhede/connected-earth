@@ -9,5 +9,10 @@
  "sid": "4wbvk9nq",
  "sk": "taxon",
  "src": "legacy",
- "was": "trillium-grandiflorum"
+ "was": "trillium-grandiflorum",
+ "aboutFrom": {
+  "title": "Trillium grandiflorum",
+  "rev": 1386972350,
+  "at": "2026-12-18"
+ }
 }

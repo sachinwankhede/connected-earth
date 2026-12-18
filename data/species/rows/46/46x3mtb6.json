@@ -9,5 +9,10 @@
  "sid": "46x3mtb6",
  "sk": "taxon",
  "src": "legacy",
- "was": "anodorhynchus-hyacinthinus"
+ "was": "anodorhynchus-hyacinthinus",
+ "aboutFrom": {
+  "title": "Hyacinth macaw",
+  "rev": 1388378697,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "dmgt78d6",
  "sk": "taxon",
  "src": "legacy",
- "was": "psarocolius-montezuma"
+ "was": "psarocolius-montezuma",
+ "aboutFrom": {
+  "title": "Montezuma oropendola",
+  "rev": 1380697146,
+  "at": "2026-12-18"
+ }
 }

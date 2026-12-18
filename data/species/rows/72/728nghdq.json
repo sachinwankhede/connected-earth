@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rubus ursinus is a North American species of blackberry or dewberry, known by the common names California blackberry, California dewberry, Douglas berry, Pacific blackberry, Pacific dewberry and…",
- "was": "rubus-ursinus"
+ "was": "rubus-ursinus",
+ "aboutFrom": {
+  "title": "Rubus ursinus",
+  "rev": 1367397935,
+  "at": "2026-12-18"
+ }
 }

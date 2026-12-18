@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The American painted lady or American lady is a butterfly found throughout North America.",
- "was": "vanessa-virginiensis"
+ "was": "vanessa-virginiensis",
+ "aboutFrom": {
+  "title": "Vanessa virginiensis",
+  "rev": 1338065521,
+  "at": "2026-12-18"
+ }
 }

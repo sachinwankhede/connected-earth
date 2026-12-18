@@ -10,5 +10,10 @@
  "sid": "2ftrstmt",
  "sk": "taxon",
  "src": "legacy",
- "was": "tachyoryctes-macrocephalus"
+ "was": "tachyoryctes-macrocephalus",
+ "aboutFrom": {
+  "title": "Giant root-rat",
+  "rev": 1384587169,
+  "at": "2026-12-18"
+ }
 }

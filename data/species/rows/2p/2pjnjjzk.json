@@ -9,5 +9,10 @@
  "sid": "2pjnjjzk",
  "sk": "taxon",
  "src": "legacy",
- "was": "plantago-coronopus"
+ "was": "plantago-coronopus",
+ "aboutFrom": {
+  "title": "Plantago coronopus",
+  "rev": 1368204013,
+  "at": "2026-12-18"
+ }
 }

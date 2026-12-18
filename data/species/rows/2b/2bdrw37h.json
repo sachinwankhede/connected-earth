@@ -9,5 +9,10 @@
  "sid": "2bdrw37h",
  "sk": "taxon",
  "src": "legacy",
- "was": "sylvilagus-floridanus"
+ "was": "sylvilagus-floridanus",
+ "aboutFrom": {
+  "title": "Sylvilagus floridanus",
+  "rev": 1387861897,
+  "at": "2026-12-18"
+ }
 }

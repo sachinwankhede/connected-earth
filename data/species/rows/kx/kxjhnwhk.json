@@ -9,5 +9,10 @@
  "sid": "kxjhnwhk",
  "sk": "taxon",
  "src": "legacy",
- "was": "asio-flammeus"
+ "was": "asio-flammeus",
+ "aboutFrom": {
+  "title": "Short-eared owl",
+  "rev": 1389745511,
+  "at": "2026-12-18"
+ }
 }

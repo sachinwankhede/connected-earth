@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Viburnum cassinoides, commonly known as northern wild raisin, blue haw, witherod viburnum, or swamp haw, is a deciduous shrub native to eastern North America in the viburnum family, Viburnaceae (also…",
- "was": "viburnum-cassinoides"
+ "was": "viburnum-cassinoides",
+ "aboutFrom": {
+  "title": "Viburnum cassinoides",
+  "rev": 1344807992,
+  "at": "2026-12-18"
+ }
 }

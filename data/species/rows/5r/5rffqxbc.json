@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Doellingeria umbellata, known by the common names tall flat-topped white aster, parasol whitetop, or tall white-aster, is a North American plant species in the family Asteraceae.",
- "was": "doellingeria-umbellata"
+ "was": "doellingeria-umbellata",
+ "aboutFrom": {
+  "title": "Doellingeria umbellata",
+  "rev": 1160261587,
+  "at": "2026-12-18"
+ }
 }

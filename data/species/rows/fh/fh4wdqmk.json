@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "phragmites",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Phragmites",
+  "rev": 1375135782,
+  "at": "2026-12-18"
+ }
 }

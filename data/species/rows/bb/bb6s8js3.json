@@ -9,5 +9,10 @@
  "sid": "bb6s8js3",
  "sk": "taxon",
  "src": "legacy",
- "was": "mustela-erminea"
+ "was": "mustela-erminea",
+ "aboutFrom": {
+  "title": "Stoat",
+  "rev": 1390311818,
+  "at": "2026-12-18"
+ }
 }

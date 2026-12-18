@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The hooded merganser is a species of fish-eating duck in the subfamily Anatinae. It is the only extant species in the genus Lophodytes.",
- "was": "lophodytes-cucullatus"
+ "was": "lophodytes-cucullatus",
+ "aboutFrom": {
+  "title": "Lophodytes cucullatus",
+  "rev": 1387400922,
+  "at": "2026-12-18"
+ }
 }

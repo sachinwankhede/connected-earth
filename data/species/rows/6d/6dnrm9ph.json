@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Diplacus longiflorus, commonly known as southern bush monkeyflower, is a species of monkeyflower native to southwestern California (United States) and Baja California Norte (Mexico).",
- "was": "diplacus-longiflorus"
+ "was": "diplacus-longiflorus",
+ "aboutFrom": {
+  "title": "Diplacus longiflorus",
+  "rev": 1370508991,
+  "at": "2026-12-18"
+ }
 }

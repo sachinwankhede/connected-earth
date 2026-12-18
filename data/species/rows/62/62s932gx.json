@@ -9,5 +9,10 @@
  "sid": "62s932gx",
  "sk": "taxon",
  "src": "legacy",
- "was": "galerida-cristata"
+ "was": "galerida-cristata",
+ "aboutFrom": {
+  "title": "Crested lark",
+  "rev": 1389053548,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "99vzsk43",
  "sk": "taxon",
  "src": "legacy",
- "was": "polystepha-pilulae"
+ "was": "polystepha-pilulae",
+ "aboutFrom": {
+  "title": "Polystepha pilulae",
+  "rev": 1343298483,
+  "at": "2026-12-18"
+ }
 }

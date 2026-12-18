@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Oenothera lavandulifolia, commonly called lavender leaf sundrops, is a low-growing perennial plant in the evening primrose family found in the Colorado Plateau and Canyonlands region of the…",
- "was": "oenothera-lavandulifolia"
+ "was": "oenothera-lavandulifolia",
+ "aboutFrom": {
+  "title": "Oenothera lavandulifolia",
+  "rev": 1320441586,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "hgnq7wgt",
  "sk": "taxon",
  "src": "legacy",
- "was": "ratibida-columnifera"
+ "was": "ratibida-columnifera",
+ "aboutFrom": {
+  "title": "Ratibida columnifera",
+  "rev": 1274844125,
+  "at": "2026-12-18"
+ }
 }

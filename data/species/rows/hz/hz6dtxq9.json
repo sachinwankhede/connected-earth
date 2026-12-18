@@ -9,5 +9,10 @@
  "sid": "hz6dtxq9",
  "sk": "taxon",
  "src": "legacy",
- "was": "passer-domesticus"
+ "was": "passer-domesticus",
+ "aboutFrom": {
+  "title": "Passer domesticus",
+  "rev": 1388096376,
+  "at": "2026-12-18"
+ }
 }

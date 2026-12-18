@@ -10,5 +10,10 @@
  "sid": "jkdnrvk7",
  "sk": "group",
  "src": "legacy",
- "was": "acropora"
+ "was": "acropora",
+ "aboutFrom": {
+  "title": "Acropora",
+  "rev": 1390929674,
+  "at": "2026-12-18"
+ }
 }

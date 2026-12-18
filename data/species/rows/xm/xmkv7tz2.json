@@ -9,5 +9,10 @@
  "sid": "xmkv7tz2",
  "sk": "taxon",
  "src": "legacy",
- "was": "persicaria-pensylvanica"
+ "was": "persicaria-pensylvanica",
+ "aboutFrom": {
+  "title": "Persicaria pensylvanica",
+  "rev": 1306454295,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "sepia",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Cuttlefish",
+  "rev": 1389119156,
+  "at": "2026-12-18"
+ }
 }

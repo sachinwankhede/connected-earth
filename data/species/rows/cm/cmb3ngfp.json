@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Sidalcea malviflora is a species of flowering plant in the mallow family, known by the common names dwarf checkerbloom, Greek mallow, prairie mallow and dwarf checkermallow.",
- "was": "sidalcea-malviflora"
+ "was": "sidalcea-malviflora",
+ "aboutFrom": {
+  "title": "Sidalcea malviflora",
+  "rev": 1380705073,
+  "at": "2026-12-18"
+ }
 }

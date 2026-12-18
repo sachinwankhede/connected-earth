@@ -9,5 +9,10 @@
  "sid": "z3vd2342",
  "sk": "taxon",
  "src": "legacy",
- "was": "lantana-camara"
+ "was": "lantana-camara",
+ "aboutFrom": {
+  "title": "Lantana camara",
+  "rev": 1388021393,
+  "at": "2026-12-18"
+ }
 }

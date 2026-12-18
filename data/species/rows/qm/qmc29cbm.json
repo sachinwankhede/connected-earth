@@ -9,5 +9,10 @@
  "sid": "qmc29cbm",
  "sk": "taxon",
  "src": "legacy",
- "was": "phoenicurus-ochruros"
+ "was": "phoenicurus-ochruros",
+ "aboutFrom": {
+  "title": "Black redstart",
+  "rev": 1385510925,
+  "at": "2026-12-18"
+ }
 }

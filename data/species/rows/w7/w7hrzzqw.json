@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ardisia crenata is a species of flowering plant in the primrose family, Primulaceae, that is native to East Asia.",
- "was": "ardisia-crenata"
+ "was": "ardisia-crenata",
+ "aboutFrom": {
+  "title": "Ardisia crenata",
+  "rev": 1383410116,
+  "at": "2026-12-18"
+ }
 }

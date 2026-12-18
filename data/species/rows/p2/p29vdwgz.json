@@ -10,5 +10,10 @@
  "sid": "p29vdwgz",
  "sk": "taxon",
  "src": "legacy",
- "was": "limulus-polyphemus"
+ "was": "limulus-polyphemus",
+ "aboutFrom": {
+  "title": "American horseshoe crab",
+  "rev": 1391402379,
+  "at": "2026-12-18"
+ }
 }

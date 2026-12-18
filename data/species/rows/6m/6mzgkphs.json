@@ -9,5 +9,10 @@
  "sid": "6mzgkphs",
  "sk": "taxon",
  "src": "legacy",
- "was": "papio-ursinus"
+ "was": "papio-ursinus",
+ "aboutFrom": {
+  "title": "Chacma baboon",
+  "rev": 1390456795,
+  "at": "2026-12-18"
+ }
 }

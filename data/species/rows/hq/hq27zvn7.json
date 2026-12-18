@@ -9,5 +9,10 @@
  "sid": "hq27zvn7",
  "sk": "taxon",
  "src": "legacy",
- "was": "meriones-tristrami"
+ "was": "meriones-tristrami",
+ "aboutFrom": {
+  "title": "Tristram's jird",
+  "rev": 1315195819,
+  "at": "2026-12-18"
+ }
 }

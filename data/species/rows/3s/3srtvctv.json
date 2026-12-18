@@ -9,5 +9,10 @@
  "sid": "3srtvctv",
  "sk": "taxon",
  "src": "legacy",
- "was": "senna-roemeriana"
+ "was": "senna-roemeriana",
+ "aboutFrom": {
+  "title": "Senna roemeriana",
+  "rev": 1153000994,
+  "at": "2026-12-18"
+ }
 }

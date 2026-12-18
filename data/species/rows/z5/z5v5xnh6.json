@@ -9,5 +9,10 @@
  "sid": "z5v5xnh6",
  "sk": "taxon",
  "src": "legacy",
- "was": "frasera-albicaulis"
+ "was": "frasera-albicaulis",
+ "aboutFrom": {
+  "title": "Frasera albicaulis",
+  "rev": 1277223058,
+  "at": "2026-12-18"
+ }
 }

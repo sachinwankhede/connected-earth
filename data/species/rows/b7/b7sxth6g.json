@@ -10,5 +10,10 @@
  "sid": "b7sxth6g",
  "sk": "taxon",
  "src": "legacy",
- "was": "panthera-tigris"
+ "was": "panthera-tigris",
+ "aboutFrom": {
+  "title": "Tiger",
+  "rev": 1391904515,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Holcopasites calliopsidis is a species of cuckoo bee in the family Apidae. It is found from Mexico to Canada.",
- "was": "holcopasites-calliopsidis"
+ "was": "holcopasites-calliopsidis",
+ "aboutFrom": {
+  "title": "Holcopasites calliopsidis",
+  "rev": 1300983645,
+  "at": "2026-12-18"
+ }
 }

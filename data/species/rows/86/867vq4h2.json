@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "physaria-filiformis"
+ "was": "physaria-filiformis",
+ "aboutFrom": {
+  "title": "Physaria filiformis",
+  "rev": 1297745527,
+  "at": "2026-12-18"
+ }
 }

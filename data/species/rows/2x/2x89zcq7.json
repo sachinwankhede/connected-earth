@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Dryas iulia (often incorrectly spelled julia), commonly called the Julia butterfly, Julia heliconian, the flame, or flambeau, is a species of brush-footed (or nymphalid) butterfly.",
- "was": "dryas-iulia"
+ "was": "dryas-iulia",
+ "aboutFrom": {
+  "title": "Dryas iulia",
+  "rev": 1373804047,
+  "at": "2026-12-18"
+ }
 }

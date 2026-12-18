@@ -9,5 +9,10 @@
  "sid": "b5zsx94f",
  "sk": "taxon",
  "src": "legacy",
- "was": "crocodylus-siamensis"
+ "was": "crocodylus-siamensis",
+ "aboutFrom": {
+  "title": "Siamese crocodile",
+  "rev": 1392185228,
+  "at": "2026-12-18"
+ }
 }

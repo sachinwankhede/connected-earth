@@ -9,5 +9,10 @@
  "sid": "x4vd8qzv",
  "sk": "taxon",
  "src": "legacy",
- "was": "mus-musculus"
+ "was": "mus-musculus",
+ "aboutFrom": {
+  "title": "Mus musculus",
+  "rev": 1391536414,
+  "at": "2026-12-18"
+ }
 }

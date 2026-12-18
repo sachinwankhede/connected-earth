@@ -9,5 +9,10 @@
  "sid": "wnhrdxpf",
  "sk": "taxon",
  "src": "legacy",
- "was": "monochamus-scutellatus"
+ "was": "monochamus-scutellatus",
+ "aboutFrom": {
+  "title": "Monochamus scutellatus",
+  "rev": 1376363702,
+  "at": "2026-12-18"
+ }
 }

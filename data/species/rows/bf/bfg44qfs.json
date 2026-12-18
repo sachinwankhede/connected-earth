@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The pickerel frog is a North American frog, characterized by the appearance of seemingly \"hand-drawn\" squares on its dorsal surface.",
- "was": "lithobates-palustris"
+ "was": "lithobates-palustris",
+ "aboutFrom": {
+  "title": "Lithobates palustris",
+  "rev": 1388834626,
+  "at": "2026-12-18"
+ }
 }

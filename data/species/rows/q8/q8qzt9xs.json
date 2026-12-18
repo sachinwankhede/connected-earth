@@ -9,5 +9,10 @@
  "sid": "q8qzt9xs",
  "sk": "taxon",
  "src": "legacy",
- "was": "lythrum-alatum"
+ "was": "lythrum-alatum",
+ "aboutFrom": {
+  "title": "Lythrum alatum",
+  "rev": 1365606076,
+  "at": "2026-12-18"
+ }
 }

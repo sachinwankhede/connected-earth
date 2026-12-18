@@ -9,5 +9,10 @@
  "sid": "5dc8t4hf",
  "sk": "taxon",
  "src": "legacy",
- "was": "ceanothus-spinosus"
+ "was": "ceanothus-spinosus",
+ "aboutFrom": {
+  "title": "Ceanothus spinosus",
+  "rev": 1381958853,
+  "at": "2026-12-18"
+ }
 }

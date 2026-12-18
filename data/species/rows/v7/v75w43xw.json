@@ -9,5 +9,10 @@
  "sid": "v75w43xw",
  "sk": "taxon",
  "src": "legacy",
- "was": "dicotyles-tajacu"
+ "was": "dicotyles-tajacu",
+ "aboutFrom": {
+  "title": "Collared peccary",
+  "rev": 1387266068,
+  "at": "2026-12-18"
+ }
 }

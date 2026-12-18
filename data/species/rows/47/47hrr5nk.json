@@ -9,5 +9,10 @@
  "sid": "47hrr5nk",
  "sk": "taxon",
  "src": "legacy",
- "was": "lupinus-bicolor"
+ "was": "lupinus-bicolor",
+ "aboutFrom": {
+  "title": "Lupinus bicolor",
+  "rev": 1300139430,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "pt2q9j3t",
  "sk": "taxon",
  "src": "legacy",
- "was": "anser-albifrons"
+ "was": "anser-albifrons",
+ "aboutFrom": {
+  "title": "Greater white-fronted goose",
+  "rev": 1382144768,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "vckt6dxn",
  "sk": "taxon",
  "src": "legacy",
- "was": "andersonglossum-virginianum"
+ "was": "andersonglossum-virginianum",
+ "aboutFrom": {
+  "title": "Andersonglossum virginianum",
+  "rev": 1347841479,
+  "at": "2026-12-18"
+ }
 }

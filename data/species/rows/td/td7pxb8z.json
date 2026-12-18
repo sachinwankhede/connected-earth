@@ -10,5 +10,10 @@
  "sid": "td7pxb8z",
  "sk": "taxon",
  "src": "legacy",
- "was": "vicugna-vicugna"
+ "was": "vicugna-vicugna",
+ "aboutFrom": {
+  "title": "Vicuña",
+  "rev": 1382831699,
+  "at": "2026-12-18"
+ }
 }

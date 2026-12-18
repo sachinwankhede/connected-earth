@@ -9,5 +9,10 @@
  "sid": "b5pdc5s8",
  "sk": "taxon",
  "src": "legacy",
- "was": "omocestus-viridulus"
+ "was": "omocestus-viridulus",
+ "aboutFrom": {
+  "title": "Omocestus viridulus",
+  "rev": 1387511412,
+  "at": "2026-12-18"
+ }
 }

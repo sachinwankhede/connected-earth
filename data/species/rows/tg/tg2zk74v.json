@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Asclepias variegata, commonly called the redring milkweed or white milkweed, is a plant in the family Apocynaceae.",
- "was": "asclepias-variegata"
+ "was": "asclepias-variegata",
+ "aboutFrom": {
+  "title": "Asclepias variegata",
+  "rev": 1340780430,
+  "at": "2026-12-18"
+ }
 }

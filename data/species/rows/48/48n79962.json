@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Kopsiopsis hookeri is a species of parasitic plant in the family Orobanchaceae known as Vancouver groundcone, small groundcone or poque.",
- "was": "kopsiopsis-hookeri"
+ "was": "kopsiopsis-hookeri",
+ "aboutFrom": {
+  "title": "Kopsiopsis hookeri",
+  "rev": 1292717432,
+  "at": "2026-12-18"
+ }
 }

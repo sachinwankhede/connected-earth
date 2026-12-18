@@ -9,5 +9,10 @@
  "sid": "rcgtz555",
  "sk": "taxon",
  "src": "legacy",
- "was": "varanus-griseus"
+ "was": "varanus-griseus",
+ "aboutFrom": {
+  "title": "Desert monitor",
+  "rev": 1371107677,
+  "at": "2026-12-18"
+ }
 }

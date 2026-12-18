@@ -9,5 +9,10 @@
  "sid": "9253v3f6",
  "sk": "taxon",
  "src": "legacy",
- "was": "astragalus-missouriensis"
+ "was": "astragalus-missouriensis",
+ "aboutFrom": {
+  "title": "Astragalus missouriensis",
+  "rev": 1372668920,
+  "at": "2026-12-18"
+ }
 }

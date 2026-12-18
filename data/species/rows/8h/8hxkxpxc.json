@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex blanda, the common woodland sedge or eastern woodland sedge, is a species of sedge native to a wide variety of habitats in the eastern and central United States and Canada.",
- "was": "carex-blanda"
+ "was": "carex-blanda",
+ "aboutFrom": {
+  "title": "Carex blanda",
+  "rev": 1227602659,
+  "at": "2026-12-18"
+ }
 }

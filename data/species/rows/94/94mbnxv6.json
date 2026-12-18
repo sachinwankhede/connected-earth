@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "scyphozoa",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Jellyfish",
+  "rev": 1385864003,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "f7sndtn7",
  "sk": "taxon",
  "src": "legacy",
- "was": "marmota-baibacina"
+ "was": "marmota-baibacina",
+ "aboutFrom": {
+  "title": "Gray marmot",
+  "rev": 1391479223,
+  "at": "2026-12-18"
+ }
 }

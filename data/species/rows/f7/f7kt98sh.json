@@ -9,5 +9,10 @@
  "sid": "f7kt98sh",
  "sk": "taxon",
  "src": "legacy",
- "was": "coregonus-clupeaformis"
+ "was": "coregonus-clupeaformis",
+ "aboutFrom": {
+  "title": "Lake whitefish",
+  "rev": 1375286566,
+  "at": "2026-12-18"
+ }
 }

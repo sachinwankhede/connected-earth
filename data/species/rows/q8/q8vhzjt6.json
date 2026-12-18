@@ -9,5 +9,10 @@
  "sid": "q8vhzjt6",
  "sk": "taxon",
  "src": "legacy",
- "was": "dendrocopos-leucotos"
+ "was": "dendrocopos-leucotos",
+ "aboutFrom": {
+  "title": "White-backed woodpecker",
+  "rev": 1341488061,
+  "at": "2026-12-18"
+ }
 }

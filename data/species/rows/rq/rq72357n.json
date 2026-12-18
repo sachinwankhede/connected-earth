@@ -9,5 +9,10 @@
  "sid": "rq72357n",
  "sk": "taxon",
  "src": "legacy",
- "was": "spizella-pallida"
+ "was": "spizella-pallida",
+ "aboutFrom": {
+  "title": "Spizella pallida",
+  "rev": 1321188949,
+  "at": "2026-12-18"
+ }
 }

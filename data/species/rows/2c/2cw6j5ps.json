@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Silene rotundifolia, the roundleaf catchfly, is a species of flowering plant in the family Caryophyllaceae, native to the east-central United States.",
- "was": "silene-rotundifolia"
+ "was": "silene-rotundifolia",
+ "aboutFrom": {
+  "title": "Silene rotundifolia",
+  "rev": 1178964827,
+  "at": "2026-12-18"
+ }
 }

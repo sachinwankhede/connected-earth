@@ -9,5 +9,10 @@
  "sid": "fsx82k9d",
  "sk": "taxon",
  "src": "legacy",
- "was": "branta-bernicla"
+ "was": "branta-bernicla",
+ "aboutFrom": {
+  "title": "Brant (goose)",
+  "rev": 1391140288,
+  "at": "2026-12-18"
+ }
 }

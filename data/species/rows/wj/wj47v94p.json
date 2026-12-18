@@ -9,5 +9,10 @@
  "sid": "wj47v94p",
  "sk": "taxon",
  "src": "legacy",
- "was": "equus-zebra"
+ "was": "equus-zebra",
+ "aboutFrom": {
+  "title": "Cape mountain zebra",
+  "rev": 1382504997,
+  "at": "2026-12-18"
+ }
 }

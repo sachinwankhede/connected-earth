@@ -9,5 +9,10 @@
  "sid": "wnmr2sqh",
  "sk": "taxon",
  "src": "legacy",
- "was": "hierophis-gemonensis"
+ "was": "hierophis-gemonensis",
+ "aboutFrom": {
+  "title": "Balkan whip snake",
+  "rev": 1355308906,
+  "at": "2026-12-18"
+ }
 }

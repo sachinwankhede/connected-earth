@@ -9,5 +9,10 @@
  "sid": "gvxx82sz",
  "sk": "taxon",
  "src": "legacy",
- "was": "poecilia-latipinna"
+ "was": "poecilia-latipinna",
+ "aboutFrom": {
+  "title": "Sailfin molly",
+  "rev": 1381079803,
+  "at": "2026-12-18"
+ }
 }

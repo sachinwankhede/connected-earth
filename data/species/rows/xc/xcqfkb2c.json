@@ -9,5 +9,10 @@
  "sid": "xcqfkb2c",
  "sk": "taxon",
  "src": "legacy",
- "was": "urocitellus-undulatus"
+ "was": "urocitellus-undulatus",
+ "aboutFrom": {
+  "title": "Long-tailed ground squirrel",
+  "rev": 1387776205,
+  "at": "2026-12-18"
+ }
 }

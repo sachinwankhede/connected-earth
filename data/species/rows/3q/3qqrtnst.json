@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Amelanchier sanguinea, known as red-twigged shadbush or roundleaf serviceberry, is a shrub native to eastern and central North America.",
- "was": "amelanchier-sanguinea"
+ "was": "amelanchier-sanguinea",
+ "aboutFrom": {
+  "title": "Amelanchier sanguinea",
+  "rev": 1370865633,
+  "at": "2026-12-18"
+ }
 }

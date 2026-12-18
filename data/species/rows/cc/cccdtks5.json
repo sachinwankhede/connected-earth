@@ -9,5 +9,10 @@
  "sid": "cccdtks5",
  "sk": "taxon",
  "src": "legacy",
- "was": "toxostoma-curvirostre"
+ "was": "toxostoma-curvirostre",
+ "aboutFrom": {
+  "title": "Toxostoma curvirostre",
+  "rev": 1388851161,
+  "at": "2026-12-18"
+ }
 }

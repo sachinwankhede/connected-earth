@@ -9,5 +9,10 @@
  "sid": "gfdjmmzb",
  "sk": "taxon",
  "src": "legacy",
- "was": "pepsis-menechma"
+ "was": "pepsis-menechma",
+ "aboutFrom": {
+  "title": "Pepsis menechma",
+  "rev": 1302230672,
+  "at": "2026-12-18"
+ }
 }

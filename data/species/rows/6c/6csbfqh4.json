@@ -9,5 +9,10 @@
  "sid": "6csbfqh4",
  "sk": "taxon",
  "src": "legacy",
- "was": "psammophis-lineolatus"
+ "was": "psammophis-lineolatus",
+ "aboutFrom": {
+  "title": "Psammophis lineolatus",
+  "rev": 1369322921,
+  "at": "2026-12-18"
+ }
 }

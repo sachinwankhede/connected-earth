@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Brewer's blackbird is a medium-sized New World blackbird. It is named after the ornithologist Thomas Mayo Brewer.",
- "was": "euphagus-cyanocephalus"
+ "was": "euphagus-cyanocephalus",
+ "aboutFrom": {
+  "title": "Euphagus cyanocephalus",
+  "rev": 1385818098,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "dqjwpmsv",
  "sk": "taxon",
  "src": "legacy",
- "was": "haliaeetus-vocifer"
+ "was": "haliaeetus-vocifer",
+ "aboutFrom": {
+  "title": "African fish eagle",
+  "rev": 1389269104,
+  "at": "2026-12-18"
+ }
 }

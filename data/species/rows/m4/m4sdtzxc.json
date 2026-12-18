@@ -9,5 +9,10 @@
  "sid": "m4sdtzxc",
  "sk": "taxon",
  "src": "legacy",
- "was": "pemphis-acidula"
+ "was": "pemphis-acidula",
+ "aboutFrom": {
+  "title": "Pemphis acidula",
+  "rev": 1312889664,
+  "at": "2026-12-18"
+ }
 }

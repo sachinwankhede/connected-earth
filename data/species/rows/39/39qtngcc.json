@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Anna's hummingbird is a North American species of hummingbird named after Anna Masséna, Duchess of Rivoli. It is native to western coastal regions of North America.",
- "was": "calypte-anna"
+ "was": "calypte-anna",
+ "aboutFrom": {
+  "title": "Calypte anna",
+  "rev": 1379926079,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Phthorimaea operculella, also known as the potato tuber moth or tobacco splitworm, is a moth of the family Gelechiidae.",
- "was": "phthorimaea-operculella"
+ "was": "phthorimaea-operculella",
+ "aboutFrom": {
+  "title": "Phthorimaea operculella",
+  "rev": 1384873525,
+  "at": "2026-12-18"
+ }
 }

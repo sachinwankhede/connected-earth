@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Quercus lobata, commonly called the valley oak or roble, is a deciduous oak endemic to California.",
- "was": "quercus-lobata"
+ "was": "quercus-lobata",
+ "aboutFrom": {
+  "title": "Quercus lobata",
+  "rev": 1384204619,
+  "at": "2026-12-18"
+ }
 }

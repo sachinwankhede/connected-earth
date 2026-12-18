@@ -9,5 +9,10 @@
  "sid": "nrb82p6h",
  "sk": "taxon",
  "src": "legacy",
- "was": "lasioglossum-cressonii"
+ "was": "lasioglossum-cressonii",
+ "aboutFrom": {
+  "title": "Lasioglossum cressonii",
+  "rev": 1381713382,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Viburnum lantana, the wayfarer or wayfaring tree, is a species of Viburnum, native to central, southern and western Europe (north to Yorkshire in England), northwest Africa, and southwestern Asia.",
- "was": "viburnum-lantana"
+ "was": "viburnum-lantana",
+ "aboutFrom": {
+  "title": "Viburnum lantana",
+  "rev": 1313375678,
+  "at": "2026-12-18"
+ }
 }

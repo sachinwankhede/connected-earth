@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Triphora trianthophoros, the threebirds or three birds orchid, or nodding pogonia, is a species of terrestrial orchid native to eastern North America.",
- "was": "triphora-trianthophoros"
+ "was": "triphora-trianthophoros",
+ "aboutFrom": {
+  "title": "Triphora trianthophoros",
+  "rev": 1383491669,
+  "at": "2026-12-18"
+ }
 }

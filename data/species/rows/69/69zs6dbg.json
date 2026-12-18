@@ -9,5 +9,10 @@
  "sid": "69zs6dbg",
  "sk": "taxon",
  "src": "legacy",
- "was": "acromyrmex-versicolor"
+ "was": "acromyrmex-versicolor",
+ "aboutFrom": {
+  "title": "Acromyrmex versicolor",
+  "rev": 1361933778,
+  "at": "2026-12-18"
+ }
 }

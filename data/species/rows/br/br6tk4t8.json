@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ceanothus herbaceus, also known as Jersey tea, is a species of shrub in the family Rhamnaceae and is similar to Ceanothus americanus and Ceanothus sanguineus.",
- "was": "ceanothus-herbaceus"
+ "was": "ceanothus-herbaceus",
+ "aboutFrom": {
+  "title": "Ceanothus herbaceus",
+  "rev": 1358410658,
+  "at": "2026-12-18"
+ }
 }

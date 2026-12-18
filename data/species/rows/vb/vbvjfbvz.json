@@ -9,5 +9,10 @@
  "sid": "vbvjfbvz",
  "sk": "taxon",
  "src": "legacy",
- "was": "basilinna-leucotis"
+ "was": "basilinna-leucotis",
+ "aboutFrom": {
+  "title": "White-eared hummingbird",
+  "rev": 1315257947,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "kzwwmcsh",
  "sk": "taxon",
  "src": "legacy",
- "was": "chaerephon-plicatus"
+ "was": "chaerephon-plicatus",
+ "aboutFrom": {
+  "title": "Wrinkle-lipped free-tailed bat",
+  "rev": 1357341212,
+  "at": "2026-12-18"
+ }
 }

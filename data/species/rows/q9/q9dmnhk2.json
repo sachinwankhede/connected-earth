@@ -9,5 +9,10 @@
  "sid": "q9dmnhk2",
  "sk": "taxon",
  "src": "legacy",
- "was": "macaca-leonina"
+ "was": "macaca-leonina",
+ "aboutFrom": {
+  "title": "Northern pig-tailed macaque",
+  "rev": 1369047757,
+  "at": "2026-12-18"
+ }
 }

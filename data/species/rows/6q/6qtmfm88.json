@@ -9,5 +9,10 @@
  "sid": "6qtmfm88",
  "sk": "taxon",
  "src": "legacy",
- "was": "apodemus-uralensis"
+ "was": "apodemus-uralensis",
+ "aboutFrom": {
+  "title": "Ural field mouse",
+  "rev": 1370939624,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "jnjpqrnh",
  "sk": "taxon",
  "src": "legacy",
- "was": "lithospermum-caroliniense"
+ "was": "lithospermum-caroliniense",
+ "aboutFrom": {
+  "title": "Lithospermum caroliniense",
+  "rev": 1365052309,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "tgg3hrx6",
  "sk": "taxon",
  "src": "legacy",
- "was": "alces-alces"
+ "was": "alces-alces",
+ "aboutFrom": {
+  "title": "Moose",
+  "rev": 1391298523,
+  "at": "2026-12-18"
+ }
 }

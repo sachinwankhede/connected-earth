@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Juglans cinerea, commonly known as butternut or white walnut, is a species of walnut native to the eastern United States and southeast Canada.",
- "was": "juglans-cinerea"
+ "was": "juglans-cinerea",
+ "aboutFrom": {
+  "title": "Juglans cinerea",
+  "rev": 1382651974,
+  "at": "2026-12-18"
+ }
 }

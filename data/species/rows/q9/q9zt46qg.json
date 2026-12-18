@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Micranthes virginiensis, the early saxifrage, or Virginia saxifrage, is a wildflower native to eastern North America Virginia saxifrage is a herbaceous plant. It can grow up to 30 cm (12 in) tall.",
- "was": "micranthes-virginiensis"
+ "was": "micranthes-virginiensis",
+ "aboutFrom": {
+  "title": "Micranthes virginiensis",
+  "rev": 1375129235,
+  "at": "2026-12-18"
+ }
 }

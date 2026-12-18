@@ -9,5 +9,10 @@
  "sid": "fgp7b5xn",
  "sk": "taxon",
  "src": "legacy",
- "was": "gaultheria-shallon"
+ "was": "gaultheria-shallon",
+ "aboutFrom": {
+  "title": "Gaultheria shallon",
+  "rev": 1354970761,
+  "at": "2026-12-18"
+ }
 }

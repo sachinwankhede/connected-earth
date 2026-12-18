@@ -9,5 +9,10 @@
  "sid": "6xb84vm9",
  "sk": "taxon",
  "src": "legacy",
- "was": "yucca-schidigera"
+ "was": "yucca-schidigera",
+ "aboutFrom": {
+  "title": "Yucca schidigera",
+  "rev": 1367491495,
+  "at": "2026-12-18"
+ }
 }

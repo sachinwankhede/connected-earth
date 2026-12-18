@@ -9,5 +9,10 @@
  "sid": "t5hnmj27",
  "sk": "taxon",
  "src": "legacy",
- "was": "calliopsis-andreniformis"
+ "was": "calliopsis-andreniformis",
+ "aboutFrom": {
+  "title": "Calliopsis andreniformis",
+  "rev": 1306242941,
+  "at": "2026-12-18"
+ }
 }

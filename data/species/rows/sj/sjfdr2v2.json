@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "dicrurus-lophorinus",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Sri Lanka drongo",
+  "rev": 1366715536,
+  "at": "2026-12-18"
+ }
 }

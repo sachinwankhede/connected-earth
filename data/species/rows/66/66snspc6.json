@@ -9,5 +9,10 @@
  "sid": "66snspc6",
  "sk": "taxon",
  "src": "legacy",
- "was": "zonotrichia-leucophrys"
+ "was": "zonotrichia-leucophrys",
+ "aboutFrom": {
+  "title": "Zonotrichia leucophrys",
+  "rev": 1385035191,
+  "at": "2026-12-18"
+ }
 }

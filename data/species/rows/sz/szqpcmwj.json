@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The feral goat is the domestic goat when it has become established in the wild. Feral goats occur in many parts of the world.",
- "was": "capra-hircus"
+ "was": "capra-hircus",
+ "aboutFrom": {
+  "title": "Feral goat",
+  "rev": 1388825003,
+  "at": "2026-12-18"
+ }
 }

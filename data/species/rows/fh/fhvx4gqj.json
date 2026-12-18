@@ -9,5 +9,10 @@
  "sid": "fhvx4gqj",
  "sk": "taxon",
  "src": "legacy",
- "was": "poa-glauca"
+ "was": "poa-glauca",
+ "aboutFrom": {
+  "title": "Poa glauca",
+  "rev": 1324638870,
+  "at": "2026-12-18"
+ }
 }

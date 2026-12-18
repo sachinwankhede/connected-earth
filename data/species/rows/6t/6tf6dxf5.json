@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 1,
  "was": "eucalyptus-globulus",
- "wiki": "Eucalyptus globulus"
+ "wiki": "Eucalyptus globulus",
+ "aboutFrom": {
+  "title": "Eucalyptus globulus",
+  "rev": 1378678853,
+  "at": "2026-12-18"
+ }
 }

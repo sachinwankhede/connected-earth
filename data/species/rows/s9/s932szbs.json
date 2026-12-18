@@ -9,5 +9,10 @@
  "sid": "s932szbs",
  "sk": "taxon",
  "src": "legacy",
- "was": "ardenna-pacifica"
+ "was": "ardenna-pacifica",
+ "aboutFrom": {
+  "title": "Wedge-tailed shearwater",
+  "rev": 1387559742,
+  "at": "2026-12-18"
+ }
 }

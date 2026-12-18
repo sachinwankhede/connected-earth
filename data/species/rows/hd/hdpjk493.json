@@ -9,5 +9,10 @@
  "sid": "hdpjk493",
  "sk": "taxon",
  "src": "legacy",
- "was": "houstonia-pusilla"
+ "was": "houstonia-pusilla",
+ "aboutFrom": {
+  "title": "Houstonia pusilla",
+  "rev": 1160753449,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "dhtrxv2p",
  "sk": "taxon",
  "src": "legacy",
- "was": "elaeis-guineensis"
+ "was": "elaeis-guineensis",
+ "aboutFrom": {
+  "title": "Elaeis guineensis",
+  "rev": 1387012850,
+  "at": "2026-12-18"
+ }
 }

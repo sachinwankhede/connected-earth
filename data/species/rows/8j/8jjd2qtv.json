@@ -9,5 +9,10 @@
  "sid": "8jjd2qtv",
  "sk": "taxon",
  "src": "legacy",
- "was": "betula-pendula"
+ "was": "betula-pendula",
+ "aboutFrom": {
+  "title": "Betula pendula",
+  "rev": 1377221570,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "mftmb38z",
  "sk": "taxon",
  "src": "legacy",
- "was": "anolis-carolinensis"
+ "was": "anolis-carolinensis",
+ "aboutFrom": {
+  "title": "Anolis carolinensis",
+  "rev": 1388276662,
+  "at": "2026-12-18"
+ }
 }

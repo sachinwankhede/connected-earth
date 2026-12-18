@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The yellow crazy ant, also known as the long-legged ant or Maldive ant, is a species of ant, thought to be native to Asia.",
- "was": "anoplolepis-gracilipes"
+ "was": "anoplolepis-gracilipes",
+ "aboutFrom": {
+  "title": "Anoplolepis gracilipes",
+  "rev": 1376785593,
+  "at": "2026-12-18"
+ }
 }

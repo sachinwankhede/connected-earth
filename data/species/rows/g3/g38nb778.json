@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Vaccinium pallidum is a species of flowering plant in the heath family known by the common names hillside blueberry, Blue Ridge blueberry, late lowbush blueberry, and early lowbush blueberry.",
- "was": "vaccinium-pallidum"
+ "was": "vaccinium-pallidum",
+ "aboutFrom": {
+  "title": "Vaccinium pallidum",
+  "rev": 1378832577,
+  "at": "2026-12-18"
+ }
 }

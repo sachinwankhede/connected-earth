@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Jatropha dioica is a species of flowering plant in the spurge family, Euphorbiaceae, that is native to an area from Texas in the United States to as far south as Oaxaca in Mexico.",
- "was": "jatropha-dioica"
+ "was": "jatropha-dioica",
+ "aboutFrom": {
+  "title": "Jatropha dioica",
+  "rev": 1391013893,
+  "at": "2026-12-18"
+ }
 }

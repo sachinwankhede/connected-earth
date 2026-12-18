@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Habropoda laboriosa, the southeastern blueberry bee, is a bee in the family Apidae. It is native to the eastern United States.",
- "was": "habropoda-laboriosa"
+ "was": "habropoda-laboriosa",
+ "aboutFrom": {
+  "title": "Habropoda laboriosa",
+  "rev": 1390230063,
+  "at": "2026-12-18"
+ }
 }

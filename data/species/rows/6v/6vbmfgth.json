@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Nemognatha scutellaris is a species of blister beetle in the family Meloidae. It is found in North America.",
- "was": "nemognatha-scutellaris"
+ "was": "nemognatha-scutellaris",
+ "aboutFrom": {
+  "title": "Nemognatha scutellaris",
+  "rev": 1390858472,
+  "at": "2026-12-18"
+ }
 }

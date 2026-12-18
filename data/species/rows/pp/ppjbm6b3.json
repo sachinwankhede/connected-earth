@@ -9,5 +9,10 @@
  "sid": "ppjbm6b3",
  "sk": "taxon",
  "src": "legacy",
- "was": "rhododendron-calendulaceum"
+ "was": "rhododendron-calendulaceum",
+ "aboutFrom": {
+  "title": "Rhododendron calendulaceum",
+  "rev": 1323300076,
+  "at": "2026-12-18"
+ }
 }

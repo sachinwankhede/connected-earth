@@ -9,5 +9,10 @@
  "sid": "pj8rjwqd",
  "sk": "taxon",
  "src": "legacy",
- "was": "philantomba-monticola"
+ "was": "philantomba-monticola",
+ "aboutFrom": {
+  "title": "Blue duiker",
+  "rev": 1355207972,
+  "at": "2026-12-18"
+ }
 }

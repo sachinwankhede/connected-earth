@@ -9,5 +9,10 @@
  "sid": "2bvjtqwq",
  "sk": "taxon",
  "src": "legacy",
- "was": "melanerpes-portoricensis"
+ "was": "melanerpes-portoricensis",
+ "aboutFrom": {
+  "title": "Puerto Rican woodpecker",
+  "rev": 1360894661,
+  "at": "2026-12-18"
+ }
 }

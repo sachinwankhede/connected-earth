@@ -9,5 +9,10 @@
  "sid": "5b8r5r6v",
  "sk": "taxon",
  "src": "legacy",
- "was": "hydrastis-canadensis"
+ "was": "hydrastis-canadensis",
+ "aboutFrom": {
+  "title": "Hydrastis canadensis",
+  "rev": 1382812431,
+  "at": "2026-12-18"
+ }
 }

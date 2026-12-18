@@ -11,5 +11,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "prosopis-alba"
+ "was": "prosopis-alba",
+ "aboutFrom": {
+  "title": "Prosopis alba",
+  "rev": 1349874965,
+  "at": "2026-12-18"
+ }
 }

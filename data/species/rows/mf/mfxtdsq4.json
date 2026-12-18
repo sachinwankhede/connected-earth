@@ -9,5 +9,10 @@
  "sid": "mfxtdsq4",
  "sk": "taxon",
  "src": "legacy",
- "was": "equus-africanus-somalicus"
+ "was": "equus-africanus-somalicus",
+ "aboutFrom": {
+  "title": "Somali wild ass",
+  "rev": 1382451039,
+  "at": "2026-12-18"
+ }
 }

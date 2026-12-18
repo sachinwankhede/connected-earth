@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The Argentine ant is an ant native to northern Argentina, Uruguay, Paraguay, Bolivia and southern Brazil.",
- "was": "linepithema-humile"
+ "was": "linepithema-humile",
+ "aboutFrom": {
+  "title": "Linepithema humile",
+  "rev": 1388668593,
+  "at": "2026-12-18"
+ }
 }

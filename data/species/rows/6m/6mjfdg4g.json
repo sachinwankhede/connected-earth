@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Panthea virginarius, the Cascades panthea, is a moth of the family Noctuidae.",
- "was": "panthea-virginarius"
+ "was": "panthea-virginarius",
+ "aboutFrom": {
+  "title": "Panthea virginarius",
+  "rev": 1368940618,
+  "at": "2026-12-18"
+ }
 }

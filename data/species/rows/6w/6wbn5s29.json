@@ -9,5 +9,10 @@
  "sid": "6wbn5s29",
  "sk": "taxon",
  "src": "legacy",
- "was": "botrychium-matricariifolium"
+ "was": "botrychium-matricariifolium",
+ "aboutFrom": {
+  "title": "Botrychium matricariifolium",
+  "rev": 1371114536,
+  "at": "2026-12-18"
+ }
 }

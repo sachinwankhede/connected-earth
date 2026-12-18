@@ -9,5 +9,10 @@
  "sid": "npq7wg9m",
  "sk": "taxon",
  "src": "legacy",
- "was": "sarracenia-alata"
+ "was": "sarracenia-alata",
+ "aboutFrom": {
+  "title": "Sarracenia alata",
+  "rev": 1350334236,
+  "at": "2026-12-18"
+ }
 }

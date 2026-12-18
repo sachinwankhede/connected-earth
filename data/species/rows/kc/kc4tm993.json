@@ -10,5 +10,10 @@
  "sid": "kc4tm993",
  "sk": "taxon",
  "src": "legacy",
- "was": "corymbia-papuana"
+ "was": "corymbia-papuana",
+ "aboutFrom": {
+  "title": "Corymbia papuana",
+  "rev": 1389723364,
+  "at": "2026-12-18"
+ }
 }

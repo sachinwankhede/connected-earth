@@ -9,5 +9,10 @@
  "sid": "vx4fxkf2",
  "sk": "taxon",
  "src": "legacy",
- "was": "bistorta-vivipara"
+ "was": "bistorta-vivipara",
+ "aboutFrom": {
+  "title": "Bistorta vivipara",
+  "rev": 1369390197,
+  "at": "2026-12-18"
+ }
 }

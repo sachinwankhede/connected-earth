@@ -9,5 +9,10 @@
  "sid": "8mfrxz5c",
  "sk": "taxon",
  "src": "legacy",
- "was": "elaeocarpus-sylvestris"
+ "was": "elaeocarpus-sylvestris",
+ "aboutFrom": {
+  "title": "Elaeocarpus sylvestris",
+  "rev": 1377525255,
+  "at": "2026-12-18"
+ }
 }

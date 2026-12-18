@@ -9,5 +9,10 @@
  "sid": "4btcrmhz",
  "sk": "taxon",
  "src": "legacy",
- "was": "apis-mellifera"
+ "was": "apis-mellifera",
+ "aboutFrom": {
+  "title": "Apis mellifera",
+  "rev": 1390423667,
+  "at": "2026-12-18"
+ }
 }

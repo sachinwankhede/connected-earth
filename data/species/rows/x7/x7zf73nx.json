@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex nudata is a species of true sedge known by several common names, including torrent sedge, California black-flowering sedge, Dudley's sedge, and naked sedge.",
- "was": "carex-nudata"
+ "was": "carex-nudata",
+ "aboutFrom": {
+  "title": "Carex nudata",
+  "rev": 1297740248,
+  "at": "2026-12-18"
+ }
 }

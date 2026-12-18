@@ -9,5 +9,10 @@
  "sid": "cbb4k33f",
  "sk": "taxon",
  "src": "legacy",
- "was": "kobus-kob"
+ "was": "kobus-kob",
+ "aboutFrom": {
+  "title": "Kob",
+  "rev": 1385842859,
+  "at": "2026-12-18"
+ }
 }

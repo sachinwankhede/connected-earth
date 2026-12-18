@@ -9,5 +9,10 @@
  "sid": "p5m7kkks",
  "sk": "taxon",
  "src": "legacy",
- "was": "urocyon-cinereoargenteus"
+ "was": "urocyon-cinereoargenteus",
+ "aboutFrom": {
+  "title": "Urocyon cinereoargenteus",
+  "rev": 1389074150,
+  "at": "2026-12-18"
+ }
 }

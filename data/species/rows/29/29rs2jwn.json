@@ -9,5 +9,10 @@
  "sid": "29rs2jwn",
  "sk": "taxon",
  "src": "legacy",
- "was": "ephedra-viridis"
+ "was": "ephedra-viridis",
+ "aboutFrom": {
+  "title": "Ephedra viridis",
+  "rev": 1385152724,
+  "at": "2026-12-18"
+ }
 }

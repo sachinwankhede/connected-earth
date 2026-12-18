@@ -9,5 +9,10 @@
  "sid": "8pw72vrq",
  "sk": "taxon",
  "src": "legacy",
- "was": "gazella-marica"
+ "was": "gazella-marica",
+ "aboutFrom": {
+  "title": "Arabian sand gazelle",
+  "rev": 1388714416,
+  "at": "2026-12-18"
+ }
 }

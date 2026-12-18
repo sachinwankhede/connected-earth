@@ -9,5 +9,10 @@
  "sid": "zgjwj8rk",
  "sk": "taxon",
  "src": "legacy",
- "was": "berberis-microphylla"
+ "was": "berberis-microphylla",
+ "aboutFrom": {
+  "title": "Berberis microphylla",
+  "rev": 1373886544,
+  "at": "2026-12-18"
+ }
 }

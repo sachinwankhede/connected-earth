@@ -9,5 +9,10 @@
  "sid": "j7tvt6cr",
  "sk": "taxon",
  "src": "legacy",
- "was": "sicyos-angulatus"
+ "was": "sicyos-angulatus",
+ "aboutFrom": {
+  "title": "Sicyos angulatus",
+  "rev": 1304423440,
+  "at": "2026-12-18"
+ }
 }

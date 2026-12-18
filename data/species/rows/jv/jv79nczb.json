@@ -9,5 +9,10 @@
  "sid": "jv79nczb",
  "sk": "taxon",
  "src": "legacy",
- "was": "mahonia-aquifolium"
+ "was": "mahonia-aquifolium",
+ "aboutFrom": {
+  "title": "Mahonia aquifolium",
+  "rev": 1378512308,
+  "at": "2026-12-18"
+ }
 }

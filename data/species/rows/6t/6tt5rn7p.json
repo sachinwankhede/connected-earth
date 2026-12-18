@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Melilotus indicus, sometimes incorrectly written Melilotus indica, is a yellow-flowered herb in the Fabaceae family.",
- "was": "melilotus-indicus"
+ "was": "melilotus-indicus",
+ "aboutFrom": {
+  "title": "Melilotus indicus",
+  "rev": 1386102499,
+  "at": "2026-12-18"
+ }
 }

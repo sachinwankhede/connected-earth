@@ -9,5 +9,10 @@
  "sid": "qw48h9kj",
  "sk": "taxon",
  "src": "legacy",
- "was": "myodes-rufocanus"
+ "was": "myodes-rufocanus",
+ "aboutFrom": {
+  "title": "Grey red-backed vole",
+  "rev": 1377864428,
+  "at": "2026-12-18"
+ }
 }

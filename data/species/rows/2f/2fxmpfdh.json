@@ -9,5 +9,10 @@
  "sid": "2fxmpfdh",
  "sk": "taxon",
  "src": "legacy",
- "was": "betula-papyrifera"
+ "was": "betula-papyrifera",
+ "aboutFrom": {
+  "title": "Betula papyrifera",
+  "rev": 1388412101,
+  "at": "2026-12-18"
+ }
 }

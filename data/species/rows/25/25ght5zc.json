@@ -9,5 +9,10 @@
  "sid": "25ght5zc",
  "sk": "taxon",
  "src": "legacy",
- "was": "harpyopsis-novaeguineae"
+ "was": "harpyopsis-novaeguineae",
+ "aboutFrom": {
+  "title": "Papuan eagle",
+  "rev": 1380703563,
+  "at": "2026-12-18"
+ }
 }

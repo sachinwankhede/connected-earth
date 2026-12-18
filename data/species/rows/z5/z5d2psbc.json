@@ -9,5 +9,10 @@
  "sid": "z5d2psbc",
  "sk": "taxon",
  "src": "legacy",
- "was": "trioceros-johnstoni"
+ "was": "trioceros-johnstoni",
+ "aboutFrom": {
+  "title": "Trioceros johnstoni",
+  "rev": 1354944747,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rumex verticillatus, also known as swamp dock, is a species of perennial flowering plant in the family Polygonaceae.",
- "was": "rumex-verticillatus"
+ "was": "rumex-verticillatus",
+ "aboutFrom": {
+  "title": "Rumex verticillatus",
+  "rev": 1103775451,
+  "at": "2026-12-18"
+ }
 }

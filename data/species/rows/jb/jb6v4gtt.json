@@ -9,5 +9,10 @@
  "sid": "jb6v4gtt",
  "sk": "taxon",
  "src": "legacy",
- "was": "procyon-cancrivorus"
+ "was": "procyon-cancrivorus",
+ "aboutFrom": {
+  "title": "Crab-eating raccoon",
+  "rev": 1332887440,
+  "at": "2026-12-18"
+ }
 }

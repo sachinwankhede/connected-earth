@@ -9,5 +9,10 @@
  "sid": "qxp7gz22",
  "sk": "taxon",
  "src": "legacy",
- "was": "juncus-ensifolius"
+ "was": "juncus-ensifolius",
+ "aboutFrom": {
+  "title": "Juncus ensifolius",
+  "rev": 1040133526,
+  "at": "2026-12-18"
+ }
 }

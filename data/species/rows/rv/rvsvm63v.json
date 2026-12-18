@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Senegalia greggii, formerly known as Acacia greggii, is a species of tree in the genus Senegalia native to the southwestern United States and northern Mexico.",
- "was": "senegalia-greggii"
+ "was": "senegalia-greggii",
+ "aboutFrom": {
+  "title": "Senegalia greggii",
+  "rev": 1354225693,
+  "at": "2026-12-18"
+ }
 }

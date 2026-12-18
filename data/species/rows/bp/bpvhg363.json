@@ -9,5 +9,10 @@
  "sid": "bpvhg363",
  "sk": "taxon",
  "src": "legacy",
- "was": "alouatta-caraya"
+ "was": "alouatta-caraya",
+ "aboutFrom": {
+  "title": "Black howler",
+  "rev": 1390120296,
+  "at": "2026-12-18"
+ }
 }

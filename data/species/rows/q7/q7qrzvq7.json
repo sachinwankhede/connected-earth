@@ -9,5 +9,10 @@
  "sid": "q7qrzvq7",
  "sk": "taxon",
  "src": "legacy",
- "was": "hieraaetus-pennatus"
+ "was": "hieraaetus-pennatus",
+ "aboutFrom": {
+  "title": "Booted eagle",
+  "rev": 1391007575,
+  "at": "2026-12-18"
+ }
 }

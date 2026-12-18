@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lobelia gattingeri is a species of flowering plant in the bellflower family commonly called Gattinger's lobelia. It is endemic to calcareous cedar glades and barrens.",
- "was": "lobelia-gattingeri"
+ "was": "lobelia-gattingeri",
+ "aboutFrom": {
+  "title": "Lobelia gattingeri",
+  "rev": 1351443945,
+  "at": "2026-12-18"
+ }
 }

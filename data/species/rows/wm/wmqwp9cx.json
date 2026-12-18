@@ -10,5 +10,10 @@
  "sid": "wmqwp9cx",
  "sk": "taxon",
  "src": "legacy",
- "was": "lynx-pardinus"
+ "was": "lynx-pardinus",
+ "aboutFrom": {
+  "title": "Iberian lynx",
+  "rev": 1388349320,
+  "at": "2026-12-18"
+ }
 }

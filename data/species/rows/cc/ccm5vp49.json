@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Epigaea repens, the mayflower, trailing arbutus, or ground laurel, is a perennial, spreading shrub in the family Ericaceae.",
- "was": "epigaea-repens"
+ "was": "epigaea-repens",
+ "aboutFrom": {
+  "title": "Epigaea repens",
+  "rev": 1377892093,
+  "at": "2026-12-18"
+ }
 }

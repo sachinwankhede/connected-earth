@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Vaccinium erythrocarpum, commonly known as southern mountain cranberry or bearberry, more rarely as mountain blueberry or dingleberry, is a deciduous flowering shrub native to the Southeastern United…",
- "was": "vaccinium-erythrocarpum"
+ "was": "vaccinium-erythrocarpum",
+ "aboutFrom": {
+  "title": "Vaccinium erythrocarpum",
+  "rev": 1365216937,
+  "at": "2026-12-18"
+ }
 }

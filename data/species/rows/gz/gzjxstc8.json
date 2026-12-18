@@ -9,5 +9,10 @@
  "sid": "gzjxstc8",
  "sk": "taxon",
  "src": "legacy",
- "was": "luciobarbus-subquincunciatus"
+ "was": "luciobarbus-subquincunciatus",
+ "aboutFrom": {
+  "title": "Mesopotamian barbel",
+  "rev": 1314536401,
+  "at": "2026-12-18"
+ }
 }

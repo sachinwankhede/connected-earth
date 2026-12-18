@@ -9,5 +9,10 @@
  "sid": "mcqszr2j",
  "sk": "taxon",
  "src": "legacy",
- "was": "fritillaria-purdyi"
+ "was": "fritillaria-purdyi",
+ "aboutFrom": {
+  "title": "Fritillaria purdyi",
+  "rev": 1297841086,
+  "at": "2026-12-18"
+ }
 }

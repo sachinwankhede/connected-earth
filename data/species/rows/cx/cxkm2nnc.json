@@ -9,5 +9,10 @@
  "sid": "cxkm2nnc",
  "sk": "taxon",
  "src": "legacy",
- "was": "lytechinus-variegatus"
+ "was": "lytechinus-variegatus",
+ "aboutFrom": {
+  "title": "Lytechinus variegatus",
+  "rev": 1380274160,
+  "at": "2026-12-18"
+ }
 }

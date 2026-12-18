@@ -9,5 +9,10 @@
  "sid": "d3v9g29f",
  "sk": "taxon",
  "src": "legacy",
- "was": "alopochen-aegyptiaca"
+ "was": "alopochen-aegyptiaca",
+ "aboutFrom": {
+  "title": "Egyptian goose",
+  "rev": 1389641174,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "8584kz9s",
  "sk": "taxon",
  "src": "legacy",
- "was": "clintonia-borealis"
+ "was": "clintonia-borealis",
+ "aboutFrom": {
+  "title": "Clintonia borealis",
+  "rev": 1351957187,
+  "at": "2026-12-18"
+ }
 }

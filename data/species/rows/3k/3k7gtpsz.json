@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Helianthus resinosus is a North American species of sunflower known by the common name resindot sunflower. It is native to the southeastern United States from Mississippi to North Carolina.",
- "was": "helianthus-resinosus"
+ "was": "helianthus-resinosus",
+ "aboutFrom": {
+  "title": "Helianthus resinosus",
+  "rev": 1353073821,
+  "at": "2026-12-18"
+ }
 }

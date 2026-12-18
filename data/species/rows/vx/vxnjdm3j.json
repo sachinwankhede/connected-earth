@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "microtus-gregalis"
+ "was": "microtus-gregalis",
+ "aboutFrom": {
+  "title": "Narrow-headed vole",
+  "rev": 1370745121,
+  "at": "2026-12-18"
+ }
 }

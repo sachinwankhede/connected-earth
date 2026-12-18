@@ -9,5 +9,10 @@
  "sid": "7twms7zm",
  "sk": "taxon",
  "src": "legacy",
- "was": "buteo-rufinus"
+ "was": "buteo-rufinus",
+ "aboutFrom": {
+  "title": "Long-legged buzzard",
+  "rev": 1377702628,
+  "at": "2026-12-18"
+ }
 }

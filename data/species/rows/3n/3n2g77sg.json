@@ -9,5 +9,10 @@
  "sid": "3n2g77sg",
  "sk": "taxon",
  "src": "legacy",
- "was": "halysidota-tessellaris"
+ "was": "halysidota-tessellaris",
+ "aboutFrom": {
+  "title": "Halysidota tessellaris",
+  "rev": 1365827941,
+  "at": "2026-12-18"
+ }
 }

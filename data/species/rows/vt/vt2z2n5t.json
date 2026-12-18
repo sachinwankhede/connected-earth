@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rumex crispus, the curly dock, curled dock or yellow dock, is a perennial flowering plant in the family Polygonaceae, native to Europe and Western Asia.",
- "was": "rumex-crispus"
+ "was": "rumex-crispus",
+ "aboutFrom": {
+  "title": "Rumex crispus",
+  "rev": 1388442072,
+  "at": "2026-12-18"
+ }
 }

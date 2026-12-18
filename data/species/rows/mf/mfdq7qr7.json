@@ -9,5 +9,10 @@
  "sid": "mfdq7qr7",
  "sk": "taxon",
  "src": "legacy",
- "was": "atta-cephalotes"
+ "was": "atta-cephalotes",
+ "aboutFrom": {
+  "title": "Atta cephalotes",
+  "rev": 1387506186,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "zdmbf96x",
  "sk": "taxon",
  "src": "legacy",
- "was": "notomys-alexis"
+ "was": "notomys-alexis",
+ "aboutFrom": {
+  "title": "Spinifex hopping mouse",
+  "rev": 1385909565,
+  "at": "2026-12-18"
+ }
 }

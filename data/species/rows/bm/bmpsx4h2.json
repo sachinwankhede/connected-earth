@@ -9,5 +9,10 @@
  "sid": "bmpsx4h2",
  "sk": "taxon",
  "src": "legacy",
- "was": "sturnella-magna"
+ "was": "sturnella-magna",
+ "aboutFrom": {
+  "title": "Sturnella magna",
+  "rev": 1387259855,
+  "at": "2026-12-18"
+ }
 }

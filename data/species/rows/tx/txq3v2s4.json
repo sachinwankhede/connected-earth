@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "galiniera"
+ "was": "galiniera",
+ "aboutFrom": {
+  "title": "Galiniera",
+  "rev": 1354676108,
+  "at": "2026-12-18"
+ }
 }

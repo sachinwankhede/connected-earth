@@ -9,5 +9,10 @@
  "sid": "wq6btz6q",
  "sk": "taxon",
  "src": "legacy",
- "was": "pseudotsuga-menziesii"
+ "was": "pseudotsuga-menziesii",
+ "aboutFrom": {
+  "title": "Pseudotsuga menziesii",
+  "rev": 1384082877,
+  "at": "2026-12-18"
+ }
 }

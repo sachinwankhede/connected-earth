@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Juniperus monosperma, the New Mexico juniper or one-seed juniper, is a species of juniper native to western North America, in the United States in Arizona, New Mexico, southern Colorado, western…",
- "was": "juniperus-monosperma"
+ "was": "juniperus-monosperma",
+ "aboutFrom": {
+  "title": "Juniperus monosperma",
+  "rev": 1356600861,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "qvdqt4ht",
  "sk": "taxon",
  "src": "legacy",
- "was": "acronicta-americana"
+ "was": "acronicta-americana",
+ "aboutFrom": {
+  "title": "Acronicta americana",
+  "rev": 1387862109,
+  "at": "2026-12-18"
+ }
 }

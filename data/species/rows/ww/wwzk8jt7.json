@@ -10,5 +10,10 @@
  "sid": "wwzk8jt7",
  "sk": "taxon",
  "src": "legacy",
- "was": "poa-flabellata"
+ "was": "poa-flabellata",
+ "aboutFrom": {
+  "title": "Tussac grass",
+  "rev": 1361932404,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "5pnkxnbv",
  "sk": "group",
  "src": "legacy",
- "was": "sardinella"
+ "was": "sardinella",
+ "aboutFrom": {
+  "title": "Sardinella",
+  "rev": 1380736624,
+  "at": "2026-12-18"
+ }
 }

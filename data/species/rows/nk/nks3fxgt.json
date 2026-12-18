@@ -9,5 +9,10 @@
  "sid": "nks3fxgt",
  "sk": "taxon",
  "src": "legacy",
- "was": "agama-agama"
+ "was": "agama-agama",
+ "aboutFrom": {
+  "title": "Common agama",
+  "rev": 1388062021,
+  "at": "2026-12-18"
+ }
 }

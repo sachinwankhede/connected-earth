@@ -9,5 +9,10 @@
  "sid": "ncv4tdpm",
  "sk": "taxon",
  "src": "legacy",
- "was": "humulus-scandens"
+ "was": "humulus-scandens",
+ "aboutFrom": {
+  "title": "Humulus scandens",
+  "rev": 1366074372,
+  "at": "2026-12-18"
+ }
 }

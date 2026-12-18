@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Orgyia antiqua, the rusty tussock moth or vapourer, is a moth in the family Erebidae.",
- "was": "orgyia-antiqua"
+ "was": "orgyia-antiqua",
+ "aboutFrom": {
+  "title": "Orgyia antiqua",
+  "rev": 1387313281,
+  "at": "2026-12-18"
+ }
 }

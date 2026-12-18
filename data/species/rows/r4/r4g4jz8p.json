@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lophocampa maculata, the Yellow-spotted tussock moth, mottled tiger or spotted halisidota, is a moth of the family Erebidae and the tribe Arctiini, the tiger moths.",
- "was": "lophocampa-maculata"
+ "was": "lophocampa-maculata",
+ "aboutFrom": {
+  "title": "Lophocampa maculata",
+  "rev": 1375949133,
+  "at": "2026-12-18"
+ }
 }

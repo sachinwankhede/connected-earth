@@ -9,5 +9,10 @@
  "sid": "x4c89rpw",
  "sk": "taxon",
  "src": "legacy",
- "was": "buteo-solitarius"
+ "was": "buteo-solitarius",
+ "aboutFrom": {
+  "title": "Hawaiian hawk",
+  "rev": 1389016805,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Sparganothis xanthoides, the mosaic sparganothis moth, is a species of moth of the family Tortricidae.",
- "was": "sparganothis-xanthoides"
+ "was": "sparganothis-xanthoides",
+ "aboutFrom": {
+  "title": "Sparganothis xanthoides",
+  "rev": 1347589029,
+  "at": "2026-12-18"
+ }
 }

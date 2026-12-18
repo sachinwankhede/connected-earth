@@ -9,5 +9,10 @@
  "sid": "cn2vxr68",
  "sk": "taxon",
  "src": "legacy",
- "was": "impatiens-capensis"
+ "was": "impatiens-capensis",
+ "aboutFrom": {
+  "title": "Impatiens capensis",
+  "rev": 1388693311,
+  "at": "2026-12-18"
+ }
 }

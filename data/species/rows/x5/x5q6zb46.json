@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Juncus compressus, the round fruited rush, is a species of flowering plant in the rush family, Juncaceae. It is native to temperate Eurasia.Juncus compressus is easy to confuse with J. gerardii.",
- "was": "juncus-compressus"
+ "was": "juncus-compressus",
+ "aboutFrom": {
+  "title": "Juncus compressus",
+  "rev": 1291028269,
+  "at": "2026-12-18"
+ }
 }

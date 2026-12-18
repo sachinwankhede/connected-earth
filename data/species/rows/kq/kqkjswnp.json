@@ -9,5 +9,10 @@
  "sid": "kqkjswnp",
  "sk": "taxon",
  "src": "legacy",
- "was": "gyps-rueppelli"
+ "was": "gyps-rueppelli",
+ "aboutFrom": {
+  "title": "Rüppell's vulture",
+  "rev": 1386848452,
+  "at": "2026-12-18"
+ }
 }

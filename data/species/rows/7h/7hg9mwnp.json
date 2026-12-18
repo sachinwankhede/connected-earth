@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "chionochloa",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Chionochloa",
+  "rev": 1355289530,
+  "at": "2026-12-18"
+ }
 }

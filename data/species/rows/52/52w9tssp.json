@@ -9,5 +9,10 @@
  "sid": "52w9tssp",
  "sk": "taxon",
  "src": "legacy",
- "was": "echinocactus-horizonthalonius"
+ "was": "echinocactus-horizonthalonius",
+ "aboutFrom": {
+  "title": "Echinocactus horizonthalonius",
+  "rev": 1372649407,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "nomascus-leucogenys",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Northern white-cheeked gibbon",
+  "rev": 1389489804,
+  "at": "2026-12-18"
+ }
 }

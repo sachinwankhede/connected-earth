@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The California carpenter bee or Western carpenter bee, Xylocopa californica, is a species of carpenter bee in the order Hymenoptera, and it is native to western North America.",
- "was": "xylocopa-californica"
+ "was": "xylocopa-californica",
+ "aboutFrom": {
+  "title": "Xylocopa californica",
+  "rev": 1364115564,
+  "at": "2026-12-18"
+ }
 }

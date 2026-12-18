@@ -9,5 +9,10 @@
  "sid": "v47wsj5t",
  "sk": "taxon",
  "src": "legacy",
- "was": "eudyptes-chrysocome"
+ "was": "eudyptes-chrysocome",
+ "aboutFrom": {
+  "title": "Southern rockhopper penguin",
+  "rev": 1389771809,
+  "at": "2026-12-18"
+ }
 }

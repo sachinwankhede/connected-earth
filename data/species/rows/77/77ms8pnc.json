@@ -9,5 +9,10 @@
  "sid": "77ms8pnc",
  "sk": "taxon",
  "src": "legacy",
- "was": "hydrophyllum-appendiculatum"
+ "was": "hydrophyllum-appendiculatum",
+ "aboutFrom": {
+  "title": "Hydrophyllum appendiculatum",
+  "rev": 1348958312,
+  "at": "2026-12-18"
+ }
 }

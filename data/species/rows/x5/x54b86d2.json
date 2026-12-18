@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Eupatorium capillifolium, or dog fennel (also written \"dogfennel\"), is a North American perennial herbaceous plant in the family Asteraceae, native to the eastern and south-central United States.",
- "was": "eupatorium-capillifolium"
+ "was": "eupatorium-capillifolium",
+ "aboutFrom": {
+  "title": "Eupatorium capillifolium",
+  "rev": 1390126650,
+  "at": "2026-12-18"
+ }
 }

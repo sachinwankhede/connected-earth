@@ -11,5 +11,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "nardus"
+ "was": "nardus",
+ "aboutFrom": {
+  "title": "Nardus",
+  "rev": 1297897986,
+  "at": "2026-12-18"
+ }
 }

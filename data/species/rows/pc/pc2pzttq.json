@@ -9,5 +9,10 @@
  "sid": "pc2pzttq",
  "sk": "taxon",
  "src": "legacy",
- "was": "megachile-latimanus"
+ "was": "megachile-latimanus",
+ "aboutFrom": {
+  "title": "Megachile latimanus",
+  "rev": 1030138000,
+  "at": "2026-12-18"
+ }
 }

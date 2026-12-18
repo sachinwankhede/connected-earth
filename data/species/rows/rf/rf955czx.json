@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "cryptocarya",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Cryptocarya",
+  "rev": 1288391055,
+  "at": "2026-12-18"
+ }
 }

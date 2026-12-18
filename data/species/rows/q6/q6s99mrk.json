@@ -9,5 +9,10 @@
  "sid": "q6s99mrk",
  "sk": "taxon",
  "src": "legacy",
- "was": "bidens-alba"
+ "was": "bidens-alba",
+ "aboutFrom": {
+  "title": "Bidens alba",
+  "rev": 1370528411,
+  "at": "2026-12-18"
+ }
 }

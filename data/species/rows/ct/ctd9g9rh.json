@@ -9,5 +9,10 @@
  "sid": "ctd9g9rh",
  "sk": "taxon",
  "src": "legacy",
- "was": "hypolimnas-bolina"
+ "was": "hypolimnas-bolina",
+ "aboutFrom": {
+  "title": "Hypolimnas bolina",
+  "rev": 1387350979,
+  "at": "2026-12-18"
+ }
 }

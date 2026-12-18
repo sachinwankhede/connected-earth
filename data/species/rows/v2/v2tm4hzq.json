@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Schinus terebinthifolia is a species of flowering plant in the cashew family, Anacardiaceae, that is native to subtropical and tropical South America.",
- "was": "schinus-terebinthifolia"
+ "was": "schinus-terebinthifolia",
+ "aboutFrom": {
+  "title": "Schinus terebinthifolia",
+  "rev": 1391059429,
+  "at": "2026-12-18"
+ }
 }

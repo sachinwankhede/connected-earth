@@ -9,5 +9,10 @@
  "sid": "tjm64729",
  "sk": "taxon",
  "src": "legacy",
- "was": "morone-saxatilis"
+ "was": "morone-saxatilis",
+ "aboutFrom": {
+  "title": "Striped bass",
+  "rev": 1386103549,
+  "at": "2026-12-18"
+ }
 }

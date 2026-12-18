@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Taxus canadensis, the Canada yew or Canadian yew, is a conifer in the family Taxaceae, native to central and eastern North America, thriving in swampy woods, ravines, riverbanks and on lake shores.",
- "was": "taxus-canadensis"
+ "was": "taxus-canadensis",
+ "aboutFrom": {
+  "title": "Taxus canadensis",
+  "rev": 1372912517,
+  "at": "2026-12-18"
+ }
 }

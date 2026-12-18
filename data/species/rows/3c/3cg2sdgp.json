@@ -9,5 +9,10 @@
  "sid": "3cg2sdgp",
  "sk": "taxon",
  "src": "legacy",
- "was": "lepus-timidus"
+ "was": "lepus-timidus",
+ "aboutFrom": {
+  "title": "Mountain hare",
+  "rev": 1387266688,
+  "at": "2026-12-18"
+ }
 }

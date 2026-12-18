@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Geranium lucidum, commonly known as shining cranesbill or (in North America) shining geranium or shiny geranium, is a herbaceous annual plant of the genus Geranium.",
- "was": "geranium-lucidum"
+ "was": "geranium-lucidum",
+ "aboutFrom": {
+  "title": "Geranium lucidum",
+  "rev": 1378587855,
+  "at": "2026-12-18"
+ }
 }

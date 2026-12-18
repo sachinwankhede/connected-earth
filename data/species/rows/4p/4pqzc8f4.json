@@ -9,5 +9,10 @@
  "sid": "4pqzc8f4",
  "sk": "taxon",
  "src": "legacy",
- "was": "rubus-pubescens"
+ "was": "rubus-pubescens",
+ "aboutFrom": {
+  "title": "Rubus pubescens",
+  "rev": 1354333464,
+  "at": "2026-12-18"
+ }
 }

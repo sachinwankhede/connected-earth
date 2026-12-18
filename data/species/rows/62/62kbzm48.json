@@ -9,5 +9,10 @@
  "sid": "62kbzm48",
  "sk": "taxon",
  "src": "legacy",
- "was": "tadarida-brasiliensis"
+ "was": "tadarida-brasiliensis",
+ "aboutFrom": {
+  "title": "Tadarida brasiliensis",
+  "rev": 1383357331,
+  "at": "2026-12-18"
+ }
 }

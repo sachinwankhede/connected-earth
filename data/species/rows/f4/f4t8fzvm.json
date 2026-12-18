@@ -9,5 +9,10 @@
  "sid": "f4t8fzvm",
  "sk": "taxon",
  "src": "legacy",
- "was": "marmota-flaviventris"
+ "was": "marmota-flaviventris",
+ "aboutFrom": {
+  "title": "Yellow-bellied marmot",
+  "rev": 1389743006,
+  "at": "2026-12-18"
+ }
 }

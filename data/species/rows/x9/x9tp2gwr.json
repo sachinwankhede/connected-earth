@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Watercress or yellowcress is a species of aquatic flowering plant in the cabbage family, Brassicaceae. Watercress is a rapidly growing perennial plant native to Eurasia.",
- "was": "nasturtium-officinale"
+ "was": "nasturtium-officinale",
+ "aboutFrom": {
+  "title": "Nasturtium officinale",
+  "rev": 1363358898,
+  "at": "2026-12-18"
+ }
 }

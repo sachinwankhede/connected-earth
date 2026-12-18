@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Atriplex confertifolia, the shadscale or spiny saltbush, is a species of evergreen shrub in the family Amaranthaceae, which is native to the western United States and northern Mexico.",
- "was": "atriplex-confertifolia"
+ "was": "atriplex-confertifolia",
+ "aboutFrom": {
+  "title": "Atriplex confertifolia",
+  "rev": 1327126465,
+  "at": "2026-12-18"
+ }
 }

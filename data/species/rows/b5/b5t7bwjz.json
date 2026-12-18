@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The heath humble-bee or small heath bumblebee, Bombus jonellus, is a species of bumblebee, widely distributed in Europe and northern Asia, as well as northern North America.",
- "was": "bombus-jonellus"
+ "was": "bombus-jonellus",
+ "aboutFrom": {
+  "title": "Bombus jonellus",
+  "rev": 1386508549,
+  "at": "2026-12-18"
+ }
 }

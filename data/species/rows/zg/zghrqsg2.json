@@ -9,5 +9,10 @@
  "sid": "zghrqsg2",
  "sk": "taxon",
  "src": "legacy",
- "was": "hypopitys-monotropa"
+ "was": "hypopitys-monotropa",
+ "aboutFrom": {
+  "title": "Hypopitys monotropa",
+  "rev": 1380729336,
+  "at": "2026-12-18"
+ }
 }

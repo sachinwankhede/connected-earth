@@ -9,5 +9,10 @@
  "sid": "mbtxfpqg",
  "sk": "taxon",
  "src": "legacy",
- "was": "anemonastrum-canadense"
+ "was": "anemonastrum-canadense",
+ "aboutFrom": {
+  "title": "Anemonastrum canadense",
+  "rev": 1365318406,
+  "at": "2026-12-18"
+ }
 }

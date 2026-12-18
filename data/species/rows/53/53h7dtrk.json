@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Smilax glauca, the cat greenbriar or catbriar, is a woody vine in the family Smilacaceae.",
- "was": "smilax-glauca"
+ "was": "smilax-glauca",
+ "aboutFrom": {
+  "title": "Smilax glauca",
+  "rev": 1378070874,
+  "at": "2026-12-18"
+ }
 }

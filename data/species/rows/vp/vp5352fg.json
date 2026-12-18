@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The evening grosbeak is a passerine bird in the finch family Fringillidae found in North America. The evening grosbeak is bulky, with a large bill and short tail.",
- "was": "hesperiphona-vespertina"
+ "was": "hesperiphona-vespertina",
+ "aboutFrom": {
+  "title": "Hesperiphona vespertina",
+  "rev": 1378343348,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Abutilon grandifolium, the hairy Indian mallow, is a large shrub that is up to 3 m (9.8 ft) high with broad, 3–18 cm (1.2–7.1 in) leaf blades.",
- "was": "abutilon-grandifolium"
+ "was": "abutilon-grandifolium",
+ "aboutFrom": {
+  "title": "Abutilon grandifolium",
+  "rev": 1322152326,
+  "at": "2026-12-18"
+ }
 }

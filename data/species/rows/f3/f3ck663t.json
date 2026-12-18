@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Gilia malior is a species of flowering plant in the phlox family known by the common name scrub gilia.",
- "was": "gilia-malior"
+ "was": "gilia-malior",
+ "aboutFrom": {
+  "title": "Gilia malior",
+  "rev": 1094747482,
+  "at": "2026-12-18"
+ }
 }

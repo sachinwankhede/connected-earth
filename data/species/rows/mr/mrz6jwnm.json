@@ -9,5 +9,10 @@
  "sid": "mrz6jwnm",
  "sk": "taxon",
  "src": "legacy",
- "was": "lithospermum-canescens"
+ "was": "lithospermum-canescens",
+ "aboutFrom": {
+  "title": "Lithospermum canescens",
+  "rev": 1351227152,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "g3tb47v4",
  "sk": "taxon",
  "src": "legacy",
- "was": "ranunculus-glaberrimus"
+ "was": "ranunculus-glaberrimus",
+ "aboutFrom": {
+  "title": "Ranunculus glaberrimus",
+  "rev": 1368584991,
+  "at": "2026-12-18"
+ }
 }

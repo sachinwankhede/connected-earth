@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Vitis aestivalis, the summer grape, or pigeon grape is a species of grape native to eastern North America from southern Ontario east to Maine, west to Oklahoma, and south to Florida and Texas.",
- "was": "vitis-aestivalis"
+ "was": "vitis-aestivalis",
+ "aboutFrom": {
+  "title": "Vitis aestivalis",
+  "rev": 1378339083,
+  "at": "2026-12-18"
+ }
 }

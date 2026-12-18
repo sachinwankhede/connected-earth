@@ -9,5 +9,10 @@
  "sid": "j3pqbqf7",
  "sk": "taxon",
  "src": "legacy",
- "was": "macaca-mulatta"
+ "was": "macaca-mulatta",
+ "aboutFrom": {
+  "title": "Rhesus macaque",
+  "rev": 1390485081,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "wc88ttmf",
  "sk": "taxon",
  "src": "legacy",
- "was": "amelanchier-arborea"
+ "was": "amelanchier-arborea",
+ "aboutFrom": {
+  "title": "Amelanchier arborea",
+  "rev": 1340827359,
+  "at": "2026-12-18"
+ }
 }

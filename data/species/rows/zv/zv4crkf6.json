@@ -9,5 +9,10 @@
  "sid": "zv4crkf6",
  "sk": "taxon",
  "src": "legacy",
- "was": "cephalophus-nigrifrons"
+ "was": "cephalophus-nigrifrons",
+ "aboutFrom": {
+  "title": "Black-fronted duiker",
+  "rev": 1381381556,
+  "at": "2026-12-18"
+ }
 }

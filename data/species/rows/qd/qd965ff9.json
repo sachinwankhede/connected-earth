@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Malacosoma californicum, the western tent caterpillar, is a moth of the family Lasiocampidae. It is a tent caterpillar.",
- "was": "malacosoma-californica"
+ "was": "malacosoma-californica",
+ "aboutFrom": {
+  "title": "Malacosoma californica",
+  "rev": 1349967409,
+  "at": "2026-12-18"
+ }
 }

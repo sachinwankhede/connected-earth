@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rubus laciniatus, the cutleaf evergreen blackberry or evergreen blackberry, is a European species of Rubus. It is an introduced species elsewhere, often being considered invasive.",
- "was": "rubus-laciniatus"
+ "was": "rubus-laciniatus",
+ "aboutFrom": {
+  "title": "Rubus laciniatus",
+  "rev": 1368240228,
+  "at": "2026-12-18"
+ }
 }

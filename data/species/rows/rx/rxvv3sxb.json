@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lampropeltis calligaster is a species of kingsnake known commonly as the prairie kingsnake or yellow-bellied kingsnake.",
- "was": "lampropeltis-calligaster"
+ "was": "lampropeltis-calligaster",
+ "aboutFrom": {
+  "title": "Lampropeltis calligaster",
+  "rev": 1329377075,
+  "at": "2026-12-18"
+ }
 }

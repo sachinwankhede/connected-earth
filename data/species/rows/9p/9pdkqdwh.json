@@ -9,5 +9,10 @@
  "sid": "9pdkqdwh",
  "sk": "taxon",
  "src": "legacy",
- "was": "enallagma-civile"
+ "was": "enallagma-civile",
+ "aboutFrom": {
+  "title": "Enallagma civile",
+  "rev": 1389831922,
+  "at": "2026-12-18"
+ }
 }

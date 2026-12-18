@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Abies concolor, the white fir, concolor fir, or Colorado fir, is a coniferous tree in the pine family Pinaceae.",
- "was": "abies-concolor"
+ "was": "abies-concolor",
+ "aboutFrom": {
+  "title": "Abies concolor",
+  "rev": 1386284227,
+  "at": "2026-12-18"
+ }
 }

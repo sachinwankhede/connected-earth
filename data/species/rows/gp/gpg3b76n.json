@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Maianthemum stellatum (star-flowered, starry, or little false Solomon's seal, or simply false Solomon's seal; star-flowered lily-of-the-valley or starry false lily of the valley; is a species of…",
- "was": "maianthemum-stellatum"
+ "was": "maianthemum-stellatum",
+ "aboutFrom": {
+  "title": "Maianthemum stellatum",
+  "rev": 1360517364,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "dk97ct7c",
  "sk": "taxon",
  "src": "legacy",
- "was": "stenocereus-gummosus"
+ "was": "stenocereus-gummosus",
+ "aboutFrom": {
+  "title": "Stenocereus gummosus",
+  "rev": 1361286691,
+  "at": "2026-12-18"
+ }
 }

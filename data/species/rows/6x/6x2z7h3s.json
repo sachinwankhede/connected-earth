@@ -9,5 +9,10 @@
  "sid": "6x2z7h3s",
  "sk": "taxon",
  "src": "legacy",
- "was": "rhyticeros-undulatus"
+ "was": "rhyticeros-undulatus",
+ "aboutFrom": {
+  "title": "Wreathed hornbill",
+  "rev": 1337970892,
+  "at": "2026-12-18"
+ }
 }

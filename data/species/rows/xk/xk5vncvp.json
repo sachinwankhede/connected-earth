@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "andropogon"
+ "was": "andropogon",
+ "aboutFrom": {
+  "title": "Andropogon",
+  "rev": 1379966297,
+  "at": "2026-12-18"
+ }
 }

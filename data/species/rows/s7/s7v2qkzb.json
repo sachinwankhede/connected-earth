@@ -9,5 +9,10 @@
  "sid": "s7v2qkzb",
  "sk": "taxon",
  "src": "legacy",
- "was": "lytta-magister"
+ "was": "lytta-magister",
+ "aboutFrom": {
+  "title": "Lytta magister",
+  "rev": 1254549633,
+  "at": "2026-12-18"
+ }
 }

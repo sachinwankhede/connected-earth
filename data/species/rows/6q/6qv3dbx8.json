@@ -9,5 +9,10 @@
  "sid": "6qv3dbx8",
  "sk": "taxon",
  "src": "legacy",
- "was": "quercus-alba"
+ "was": "quercus-alba",
+ "aboutFrom": {
+  "title": "Quercus alba",
+  "rev": 1391061962,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "f86sn6kd",
  "sk": "taxon",
  "src": "legacy",
- "was": "gorilla-beringei-beringei"
+ "was": "gorilla-beringei-beringei",
+ "aboutFrom": {
+  "title": "Mountain gorilla",
+  "rev": 1390519712,
+  "at": "2026-12-18"
+ }
 }

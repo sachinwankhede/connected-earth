@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "brachyura",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Crab",
+  "rev": 1391978677,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Drosera rotundifolia, the round-leaved sundew, roundleaf sundew, or common sundew, is a species of carnivorous flowering plant that grows in bogs, marshes and fens.",
- "was": "drosera-rotundifolia"
+ "was": "drosera-rotundifolia",
+ "aboutFrom": {
+  "title": "Drosera rotundifolia",
+  "rev": 1364421342,
+  "at": "2026-12-18"
+ }
 }

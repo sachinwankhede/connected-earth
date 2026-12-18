@@ -9,5 +9,10 @@
  "sid": "jj7nnmdq",
  "sk": "taxon",
  "src": "legacy",
- "was": "larrea-tridentata"
+ "was": "larrea-tridentata",
+ "aboutFrom": {
+  "title": "Larrea tridentata",
+  "rev": 1387282748,
+  "at": "2026-12-18"
+ }
 }

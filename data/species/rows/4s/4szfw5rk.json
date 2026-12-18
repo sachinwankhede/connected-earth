@@ -9,5 +9,10 @@
  "sid": "4szfw5rk",
  "sk": "taxon",
  "src": "legacy",
- "was": "maesa-lanceolata"
+ "was": "maesa-lanceolata",
+ "aboutFrom": {
+  "title": "Maesa lanceolata",
+  "rev": 1325950644,
+  "at": "2026-12-18"
+ }
 }

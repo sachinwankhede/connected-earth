@@ -9,5 +9,10 @@
  "sid": "26wk2fck",
  "sk": "taxon",
  "src": "legacy",
- "was": "cinnyris-chalybeus"
+ "was": "cinnyris-chalybeus",
+ "aboutFrom": {
+  "title": "Southern double-collared sunbird",
+  "rev": 1387265540,
+  "at": "2026-12-18"
+ }
 }

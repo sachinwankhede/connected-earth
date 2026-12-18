@@ -9,5 +9,10 @@
  "sid": "ks3839nx",
  "sk": "taxon",
  "src": "legacy",
- "was": "peromyscus-mexicanus"
+ "was": "peromyscus-mexicanus",
+ "aboutFrom": {
+  "title": "Peromyscus mexicanus",
+  "rev": 1315122313,
+  "at": "2026-12-18"
+ }
 }

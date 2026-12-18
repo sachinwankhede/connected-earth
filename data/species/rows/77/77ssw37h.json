@@ -9,5 +9,10 @@
  "sid": "77ssw37h",
  "sk": "taxon",
  "src": "legacy",
- "was": "tamias-dorsalis"
+ "was": "tamias-dorsalis",
+ "aboutFrom": {
+  "title": "Tamias dorsalis",
+  "rev": 1373742441,
+  "at": "2026-12-18"
+ }
 }

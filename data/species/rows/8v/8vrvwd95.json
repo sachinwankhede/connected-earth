@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "tarenna",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Tarenna",
+  "rev": 1354651710,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "hpbsznxm",
  "sk": "taxon",
  "src": "legacy",
- "was": "anemone-oregana"
+ "was": "anemone-oregana",
+ "aboutFrom": {
+  "title": "Anemone oregana",
+  "rev": 1307050777,
+  "at": "2026-12-18"
+ }
 }

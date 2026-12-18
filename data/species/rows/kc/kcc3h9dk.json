@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Opuntia fragilis, known by the common names brittle pricklypear and little prickly pear, is a prickly pear cactus native to much of western North America.",
- "was": "opuntia-fragilis"
+ "was": "opuntia-fragilis",
+ "aboutFrom": {
+  "title": "Opuntia fragilis",
+  "rev": 1376573134,
+  "at": "2026-12-18"
+ }
 }

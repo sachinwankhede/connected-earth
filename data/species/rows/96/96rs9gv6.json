@@ -9,5 +9,10 @@
  "sid": "96rs9gv6",
  "sk": "taxon",
  "src": "legacy",
- "was": "larix-laricina"
+ "was": "larix-laricina",
+ "aboutFrom": {
+  "title": "Larix laricina",
+  "rev": 1389162895,
+  "at": "2026-12-18"
+ }
 }

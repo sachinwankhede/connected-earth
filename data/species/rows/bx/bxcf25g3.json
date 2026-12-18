@@ -9,5 +9,10 @@
  "sid": "bxcf25g3",
  "sk": "taxon",
  "src": "legacy",
- "was": "panthera-pardus"
+ "was": "panthera-pardus",
+ "aboutFrom": {
+  "title": "Leopard",
+  "rev": 1391837020,
+  "at": "2026-12-18"
+ }
 }

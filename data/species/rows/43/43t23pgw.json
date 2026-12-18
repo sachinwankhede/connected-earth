@@ -9,5 +9,10 @@
  "sid": "43t23pgw",
  "sk": "taxon",
  "src": "legacy",
- "was": "heliotropium-indicum"
+ "was": "heliotropium-indicum",
+ "aboutFrom": {
+  "title": "Heliotropium indicum",
+  "rev": 1368463486,
+  "at": "2026-12-18"
+ }
 }

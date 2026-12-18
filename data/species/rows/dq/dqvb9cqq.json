@@ -9,5 +9,10 @@
  "sid": "dqvb9cqq",
  "sk": "taxon",
  "src": "legacy",
- "was": "oenothera-macrocarpa"
+ "was": "oenothera-macrocarpa",
+ "aboutFrom": {
+  "title": "Oenothera macrocarpa",
+  "rev": 1380926985,
+  "at": "2026-12-18"
+ }
 }

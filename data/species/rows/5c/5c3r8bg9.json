@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Salvia farinacea, the mealycup sage, or mealy sage, is a herbaceous perennial native to Nuevo León, Mexico and parts of the United States including Texas and Oklahoma.",
- "was": "salvia-farinacea"
+ "was": "salvia-farinacea",
+ "aboutFrom": {
+  "title": "Salvia farinacea",
+  "rev": 1380706414,
+  "at": "2026-12-18"
+ }
 }

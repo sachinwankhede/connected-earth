@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Verbena rigida, known as slender vervain or tuberous vervain, is a flowering herbaceous perennial plant in the family Verbenaceae.",
- "was": "verbena-rigida"
+ "was": "verbena-rigida",
+ "aboutFrom": {
+  "title": "Verbena rigida",
+  "rev": 1355337466,
+  "at": "2026-12-18"
+ }
 }

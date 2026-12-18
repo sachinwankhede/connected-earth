@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "eleutherodactylus",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Eleutherodactylus",
+  "rev": 1361304978,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ilex mucronata, the mountain holly or catberry, is a species of holly native to eastern North America, from Newfoundland west to Minnesota, and south to Maryland and West Virginia.",
- "was": "ilex-mucronata"
+ "was": "ilex-mucronata",
+ "aboutFrom": {
+  "title": "Ilex mucronata",
+  "rev": 1323299872,
+  "at": "2026-12-18"
+ }
 }

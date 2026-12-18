@@ -9,5 +9,10 @@
  "sid": "cf43t934",
  "sk": "taxon",
  "src": "legacy",
- "was": "vaccinium-parvifolium"
+ "was": "vaccinium-parvifolium",
+ "aboutFrom": {
+  "title": "Vaccinium parvifolium",
+  "rev": 1372400632,
+  "at": "2026-12-18"
+ }
 }

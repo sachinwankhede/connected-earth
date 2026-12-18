@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Bombus californicus, the California bumble bee, is a species of bumble bee in the family Apidae. Bombus californicus is in the subgenus Thoracobombus.",
- "was": "bombus-californicus"
+ "was": "bombus-californicus",
+ "aboutFrom": {
+  "title": "Bombus californicus",
+  "rev": 1372908357,
+  "at": "2026-12-18"
+ }
 }

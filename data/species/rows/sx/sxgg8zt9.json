@@ -9,5 +9,10 @@
  "sid": "sxgg8zt9",
  "sk": "taxon",
  "src": "legacy",
- "was": "polyboroides-radiatus"
+ "was": "polyboroides-radiatus",
+ "aboutFrom": {
+  "title": "Madagascar harrier-hawk",
+  "rev": 1326569021,
+  "at": "2026-12-18"
+ }
 }

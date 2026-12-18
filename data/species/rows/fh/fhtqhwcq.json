@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Spiranthes ochroleuca, commonly called the yellow nodding lady's tresses, is a species of orchid occurring from southeastern Canada to the eastern United States.",
- "was": "spiranthes-ochroleuca"
+ "was": "spiranthes-ochroleuca",
+ "aboutFrom": {
+  "title": "Spiranthes ochroleuca",
+  "rev": 1094183049,
+  "at": "2026-12-18"
+ }
 }

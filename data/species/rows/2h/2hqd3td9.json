@@ -9,5 +9,10 @@
  "sid": "2hqd3td9",
  "sk": "taxon",
  "src": "legacy",
- "was": "cephalanthus-occidentalis"
+ "was": "cephalanthus-occidentalis",
+ "aboutFrom": {
+  "title": "Cephalanthus occidentalis",
+  "rev": 1378195816,
+  "at": "2026-12-18"
+ }
 }

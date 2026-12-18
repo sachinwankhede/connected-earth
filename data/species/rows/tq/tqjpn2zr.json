@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Quercus texana, commonly known as Nuttall's oak, is a fast-growing, large deciduous oak tree. It is a tree growing up to 85 feet (25 meters) tall, with dark brown bark.",
- "was": "quercus-texana"
+ "was": "quercus-texana",
+ "aboutFrom": {
+  "title": "Quercus texana",
+  "rev": 1363732593,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "k347nmr6",
  "sk": "taxon",
  "src": "legacy",
- "was": "antheraea-polyphemus"
+ "was": "antheraea-polyphemus",
+ "aboutFrom": {
+  "title": "Antheraea polyphemus",
+  "rev": 1389035508,
+  "at": "2026-12-18"
+ }
 }

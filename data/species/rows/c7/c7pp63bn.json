@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Prunus cerasus is an Old World species of Prunus in the subgenus Cerasus (cherries). It has two main groups of cultivars: the dark-red Morello cherry and the lighter-red Amarelle cherry.",
- "was": "prunus-cerasus"
+ "was": "prunus-cerasus",
+ "aboutFrom": {
+  "title": "Prunus cerasus",
+  "rev": 1372118937,
+  "at": "2026-12-18"
+ }
 }

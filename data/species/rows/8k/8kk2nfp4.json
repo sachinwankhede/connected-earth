@@ -9,5 +9,10 @@
  "sid": "8kk2nfp4",
  "sk": "taxon",
  "src": "legacy",
- "was": "plethodon-cinereus"
+ "was": "plethodon-cinereus",
+ "aboutFrom": {
+  "title": "Red-backed salamander",
+  "rev": 1383433997,
+  "at": "2026-12-18"
+ }
 }

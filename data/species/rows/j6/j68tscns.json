@@ -9,5 +9,10 @@
  "sid": "j68tscns",
  "sk": "taxon",
  "src": "legacy",
- "was": "barringtonia-edulis"
+ "was": "barringtonia-edulis",
+ "aboutFrom": {
+  "title": "Barringtonia edulis",
+  "rev": 1270798318,
+  "at": "2026-12-18"
+ }
 }

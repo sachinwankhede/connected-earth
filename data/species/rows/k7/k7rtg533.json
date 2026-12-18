@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Quercus boyntonii is a rare North American species of oak in the beech family.",
- "was": "quercus-boyntonii"
+ "was": "quercus-boyntonii",
+ "aboutFrom": {
+  "title": "Quercus boyntonii",
+  "rev": 1361949023,
+  "at": "2026-12-18"
+ }
 }

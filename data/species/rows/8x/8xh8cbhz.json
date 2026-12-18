@@ -9,5 +9,10 @@
  "sid": "8xh8cbhz",
  "sk": "taxon",
  "src": "legacy",
- "was": "sparisoma-viride"
+ "was": "sparisoma-viride",
+ "aboutFrom": {
+  "title": "Stoplight parrotfish",
+  "rev": 1380292186,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "2bb383kb",
  "sk": "taxon",
  "src": "legacy",
- "was": "rattus-exulans"
+ "was": "rattus-exulans",
+ "aboutFrom": {
+  "title": "Polynesian rat",
+  "rev": 1389524820,
+  "at": "2026-12-18"
+ }
 }

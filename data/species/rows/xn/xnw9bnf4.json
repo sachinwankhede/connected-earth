@@ -9,5 +9,10 @@
  "sid": "xnw9bnf4",
  "sk": "taxon",
  "src": "legacy",
- "was": "trillium-catesbaei"
+ "was": "trillium-catesbaei",
+ "aboutFrom": {
+  "title": "Trillium catesbaei",
+  "rev": 1378830986,
+  "at": "2026-12-18"
+ }
 }

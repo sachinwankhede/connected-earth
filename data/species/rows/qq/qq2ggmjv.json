@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Smilax rotundifolia, also known as roundleaf greenbrier or common greenbrier, or bamboo vine in parts of the South, is a woody vine native to the southeastern and eastern United States and eastern…",
- "was": "smilax-rotundifolia"
+ "was": "smilax-rotundifolia",
+ "aboutFrom": {
+  "title": "Smilax rotundifolia",
+  "rev": 1381728236,
+  "at": "2026-12-18"
+ }
 }

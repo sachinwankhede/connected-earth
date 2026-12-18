@@ -10,5 +10,10 @@
  "sid": "9xpf2kgx",
  "sk": "taxon",
  "src": "legacy",
- "was": "grus-japonensis"
+ "was": "grus-japonensis",
+ "aboutFrom": {
+  "title": "Red-crowned crane",
+  "rev": 1385494177,
+  "at": "2026-12-18"
+ }
 }

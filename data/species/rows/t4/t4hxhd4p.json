@@ -9,5 +9,10 @@
  "sid": "t4hxhd4p",
  "sk": "taxon",
  "src": "legacy",
- "was": "bufo-bufo"
+ "was": "bufo-bufo",
+ "aboutFrom": {
+  "title": "Common toad",
+  "rev": 1376663905,
+  "at": "2026-12-18"
+ }
 }

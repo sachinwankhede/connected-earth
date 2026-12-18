@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Eurema lisa, commonly known as the little yellow, little sulphur or little sulfur, is a butterfly species of subfamily Coliadinae that occurs in Central America and the southern part of North America.",
- "was": "pyrisitia-lisa"
+ "was": "pyrisitia-lisa",
+ "aboutFrom": {
+  "title": "Pyrisitia lisa",
+  "rev": 1388531939,
+  "at": "2026-12-18"
+ }
 }

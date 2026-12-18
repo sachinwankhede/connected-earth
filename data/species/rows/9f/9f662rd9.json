@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "asclepias",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Asclepias",
+  "rev": 1391722931,
+  "at": "2026-12-18"
+ }
 }

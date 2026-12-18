@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The red-shouldered hawk is a medium-sized buteo. Its breeding range spans eastern North America, along the coast of California and northern to northeastern-central Mexico.",
- "was": "buteo-lineatus"
+ "was": "buteo-lineatus",
+ "aboutFrom": {
+  "title": "Buteo lineatus",
+  "rev": 1380716793,
+  "at": "2026-12-18"
+ }
 }

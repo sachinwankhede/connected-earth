@@ -9,5 +9,10 @@
  "sid": "f3pt33ps",
  "sk": "taxon",
  "src": "legacy",
- "was": "lemniscomys-striatus"
+ "was": "lemniscomys-striatus",
+ "aboutFrom": {
+  "title": "Typical striped grass mouse",
+  "rev": 1387278142,
+  "at": "2026-12-18"
+ }
 }

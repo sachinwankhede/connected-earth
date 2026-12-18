@@ -9,5 +9,10 @@
  "sid": "778p4sz7",
  "sk": "taxon",
  "src": "legacy",
- "was": "thalictrum-thalictroides"
+ "was": "thalictrum-thalictroides",
+ "aboutFrom": {
+  "title": "Thalictrum thalictroides",
+  "rev": 1390340976,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "hwcvmm5r",
  "sk": "taxon",
  "src": "legacy",
- "was": "gayophytum-diffusum"
+ "was": "gayophytum-diffusum",
+ "aboutFrom": {
+  "title": "Gayophytum diffusum",
+  "rev": 1362375622,
+  "at": "2026-12-18"
+ }
 }

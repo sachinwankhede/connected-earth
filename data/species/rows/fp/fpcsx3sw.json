@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex vulpinoidea is a species of sedge known as fox sedge and American fox-sedge.",
- "was": "carex-vulpinoidea"
+ "was": "carex-vulpinoidea",
+ "aboutFrom": {
+  "title": "Carex vulpinoidea",
+  "rev": 1391232580,
+  "at": "2026-12-18"
+ }
 }

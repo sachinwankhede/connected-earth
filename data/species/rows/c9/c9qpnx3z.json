@@ -9,5 +9,10 @@
  "sid": "c9qpnx3z",
  "sk": "taxon",
  "src": "legacy",
- "was": "nerodia-erythrogaster"
+ "was": "nerodia-erythrogaster",
+ "aboutFrom": {
+  "title": "Plain-bellied water snake",
+  "rev": 1368688335,
+  "at": "2026-12-18"
+ }
 }

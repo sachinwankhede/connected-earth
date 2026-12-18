@@ -9,5 +9,10 @@
  "sid": "pjhbp7b2",
  "sk": "taxon",
  "src": "legacy",
- "was": "cissus-verticillata"
+ "was": "cissus-verticillata",
+ "aboutFrom": {
+  "title": "Cissus verticillata",
+  "rev": 1356824135,
+  "at": "2026-12-18"
+ }
 }

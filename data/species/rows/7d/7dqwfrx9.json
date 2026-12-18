@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Hypera postica, commonly known as the alfalfa weevil, is a species of weevil; it can be found in alfalfa fields throughout Europe.",
- "was": "hypera-postica"
+ "was": "hypera-postica",
+ "aboutFrom": {
+  "title": "Hypera postica",
+  "rev": 1347208647,
+  "at": "2026-12-18"
+ }
 }

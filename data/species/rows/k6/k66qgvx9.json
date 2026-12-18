@@ -9,5 +9,10 @@
  "sid": "k66qgvx9",
  "sk": "taxon",
  "src": "legacy",
- "was": "cynopterus-brachyotis"
+ "was": "cynopterus-brachyotis",
+ "aboutFrom": {
+  "title": "Lesser short-nosed fruit bat",
+  "rev": 1327832526,
+  "at": "2026-12-18"
+ }
 }

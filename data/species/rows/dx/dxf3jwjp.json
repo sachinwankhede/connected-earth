@@ -9,5 +9,10 @@
  "sid": "dxf3jwjp",
  "sk": "taxon",
  "src": "legacy",
- "was": "abies-magnifica"
+ "was": "abies-magnifica",
+ "aboutFrom": {
+  "title": "Abies magnifica",
+  "rev": 1384603801,
+  "at": "2026-12-18"
+ }
 }

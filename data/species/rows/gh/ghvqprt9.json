@@ -9,5 +9,10 @@
  "sid": "ghvqprt9",
  "sk": "taxon",
  "src": "legacy",
- "was": "pteridium-aquilinum"
+ "was": "pteridium-aquilinum",
+ "aboutFrom": {
+  "title": "Pteridium aquilinum",
+  "rev": 1387102843,
+  "at": "2026-12-18"
+ }
 }

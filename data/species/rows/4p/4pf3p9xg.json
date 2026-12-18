@@ -9,5 +9,10 @@
  "sid": "4pf3p9xg",
  "sk": "taxon",
  "src": "legacy",
- "was": "veronica-persica"
+ "was": "veronica-persica",
+ "aboutFrom": {
+  "title": "Veronica persica",
+  "rev": 1354519361,
+  "at": "2026-12-18"
+ }
 }

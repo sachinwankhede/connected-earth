@@ -9,5 +9,10 @@
  "sid": "5t4ghzvb",
  "sk": "taxon",
  "src": "legacy",
- "was": "chamaea-fasciata"
+ "was": "chamaea-fasciata",
+ "aboutFrom": {
+  "title": "Chamaea fasciata",
+  "rev": 1365088652,
+  "at": "2026-12-18"
+ }
 }

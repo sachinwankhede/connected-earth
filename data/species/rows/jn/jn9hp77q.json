@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Manduca quinquemaculata, the five-spotted hawkmoth, is a brown and gray hawk moth of the family Sphingidae.",
- "was": "manduca-quinquemaculatus"
+ "was": "manduca-quinquemaculatus",
+ "aboutFrom": {
+  "title": "Manduca quinquemaculatus",
+  "rev": 1367776708,
+  "at": "2026-12-18"
+ }
 }

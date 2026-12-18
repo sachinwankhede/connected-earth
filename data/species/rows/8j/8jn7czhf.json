@@ -9,5 +9,10 @@
  "sid": "8jn7czhf",
  "sk": "taxon",
  "src": "legacy",
- "was": "spinus-psaltria"
+ "was": "spinus-psaltria",
+ "aboutFrom": {
+  "title": "Spinus psaltria",
+  "rev": 1347137143,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "sg3w4z4k",
  "sk": "taxon",
  "src": "legacy",
- "was": "tribulus-terrestris"
+ "was": "tribulus-terrestris",
+ "aboutFrom": {
+  "title": "Tribulus terrestris",
+  "rev": 1368267453,
+  "at": "2026-12-18"
+ }
 }

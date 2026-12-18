@@ -9,5 +9,10 @@
  "sid": "2xdr57ch",
  "sk": "taxon",
  "src": "legacy",
- "was": "podophyllum-peltatum"
+ "was": "podophyllum-peltatum",
+ "aboutFrom": {
+  "title": "Podophyllum peltatum",
+  "rev": 1389251729,
+  "at": "2026-12-18"
+ }
 }

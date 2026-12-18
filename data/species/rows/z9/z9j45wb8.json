@@ -9,5 +9,10 @@
  "sid": "z9j45wb8",
  "sk": "taxon",
  "src": "legacy",
- "was": "buteo-socotraensis"
+ "was": "buteo-socotraensis",
+ "aboutFrom": {
+  "title": "Socotra buzzard",
+  "rev": 1380705511,
+  "at": "2026-12-18"
+ }
 }

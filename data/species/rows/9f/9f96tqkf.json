@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Erigeron glaucus is a species of flowering plant in the family Asteraceae known by the common name seaside fleabane, beach aster, or seaside daisy. It is native to the West Coast of the United States.",
- "was": "erigeron-glaucus"
+ "was": "erigeron-glaucus",
+ "aboutFrom": {
+  "title": "Erigeron glaucus",
+  "rev": 1389778876,
+  "at": "2026-12-18"
+ }
 }

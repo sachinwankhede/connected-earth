@@ -10,5 +10,10 @@
  "sid": "9rpjkvft",
  "sk": "taxon",
  "src": "legacy",
- "was": "panthera-tigris-tigris"
+ "was": "panthera-tigris-tigris",
+ "aboutFrom": {
+  "title": "Bengal tiger",
+  "rev": 1391944856,
+  "at": "2026-12-18"
+ }
 }

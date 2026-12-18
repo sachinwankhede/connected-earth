@@ -9,5 +9,10 @@
  "sid": "d27b3c7t",
  "sk": "taxon",
  "src": "legacy",
- "was": "dendrocopos-major"
+ "was": "dendrocopos-major",
+ "aboutFrom": {
+  "title": "Great spotted woodpecker",
+  "rev": 1386477611,
+  "at": "2026-12-18"
+ }
 }

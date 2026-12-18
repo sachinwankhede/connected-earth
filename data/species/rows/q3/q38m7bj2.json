@@ -9,5 +9,10 @@
  "sid": "q38m7bj2",
  "sk": "taxon",
  "src": "legacy",
- "was": "rana-iberica"
+ "was": "rana-iberica",
+ "aboutFrom": {
+  "title": "Iberian frog",
+  "rev": 1352595787,
+  "at": "2026-12-18"
+ }
 }

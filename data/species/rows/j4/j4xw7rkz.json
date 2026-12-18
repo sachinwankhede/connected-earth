@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Melilotus albus, known as honey clover, white melilot (UK), Bokhara clover (Australia), white sweetclover (US), and sweet clover, is a nitrogen-fixing legume in the family Fabaceae.",
- "was": "melilotus-albus"
+ "was": "melilotus-albus",
+ "aboutFrom": {
+  "title": "Melilotus albus",
+  "rev": 1311692505,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The great crested flycatcher is a large insect-eating bird of the tyrant flycatcher family.",
- "was": "myiarchus-crinitus"
+ "was": "myiarchus-crinitus",
+ "aboutFrom": {
+  "title": "Myiarchus crinitus",
+  "rev": 1387260109,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Prunus gracilis, called the Oklahoma plum, sour plum, and sand plum, is a species of Prunus native to the south-central United States.",
- "was": "prunus-gracilis"
+ "was": "prunus-gracilis",
+ "aboutFrom": {
+  "title": "Prunus gracilis",
+  "rev": 1371904011,
+  "at": "2026-12-18"
+ }
 }

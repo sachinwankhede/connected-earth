@@ -9,5 +9,10 @@
  "sid": "ctrm7djk",
  "sk": "taxon",
  "src": "legacy",
- "was": "accipiter-striatus"
+ "was": "accipiter-striatus",
+ "aboutFrom": {
+  "title": "Sharp-shinned hawk",
+  "rev": 1388787328,
+  "at": "2026-12-18"
+ }
 }

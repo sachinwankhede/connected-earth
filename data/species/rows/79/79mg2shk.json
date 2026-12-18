@@ -9,5 +9,10 @@
  "sid": "79mg2shk",
  "sk": "taxon",
  "src": "legacy",
- "was": "bombus-borealis"
+ "was": "bombus-borealis",
+ "aboutFrom": {
+  "title": "Bombus borealis",
+  "rev": 1168717536,
+  "at": "2026-12-18"
+ }
 }

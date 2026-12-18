@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Monarda punctata is a herbaceous plant in the mint family, Lamiaceae, that is native to eastern Canada, the eastern United States and northeastern Mexico.",
- "was": "monarda-punctata"
+ "was": "monarda-punctata",
+ "aboutFrom": {
+  "title": "Monarda punctata",
+  "rev": 1362906711,
+  "at": "2026-12-18"
+ }
 }

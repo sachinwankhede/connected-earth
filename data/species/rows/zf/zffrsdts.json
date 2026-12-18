@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Penstemon multiflorus is a species of flowering plant in the family Plantaginaceae.",
- "was": "penstemon-multiflorus"
+ "was": "penstemon-multiflorus",
+ "aboutFrom": {
+  "title": "Penstemon multiflorus",
+  "rev": 1378676894,
+  "at": "2026-12-18"
+ }
 }

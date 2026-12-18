@@ -9,5 +9,10 @@
  "sid": "kkhkb8zp",
  "sk": "taxon",
  "src": "legacy",
- "was": "choloepus-didactylus"
+ "was": "choloepus-didactylus",
+ "aboutFrom": {
+  "title": "Linnaeus's two-toed sloth",
+  "rev": 1387272444,
+  "at": "2026-12-18"
+ }
 }

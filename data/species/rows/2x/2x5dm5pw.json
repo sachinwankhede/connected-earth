@@ -9,5 +9,10 @@
  "sid": "2x5dm5pw",
  "sk": "taxon",
  "src": "legacy",
- "was": "terpsiphone-viridis"
+ "was": "terpsiphone-viridis",
+ "aboutFrom": {
+  "title": "African paradise flycatcher",
+  "rev": 1388811393,
+  "at": "2026-12-18"
+ }
 }

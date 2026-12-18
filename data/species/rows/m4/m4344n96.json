@@ -9,5 +9,10 @@
  "sid": "m4344n96",
  "sk": "taxon",
  "src": "legacy",
- "was": "leptonycteris-yerbabuenae"
+ "was": "leptonycteris-yerbabuenae",
+ "aboutFrom": {
+  "title": "Lesser long-nosed bat",
+  "rev": 1367401580,
+  "at": "2026-12-18"
+ }
 }

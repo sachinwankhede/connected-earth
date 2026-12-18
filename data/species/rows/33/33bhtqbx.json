@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Spiraea douglasii is a species of flowering plant in the rose family. Common names include hardhack, hardhack steeplebush, Douglas' spirea, douglasspirea, steeplebush, and rose spirea.",
- "was": "spiraea-douglasii"
+ "was": "spiraea-douglasii",
+ "aboutFrom": {
+  "title": "Spiraea douglasii",
+  "rev": 1367518563,
+  "at": "2026-12-18"
+ }
 }

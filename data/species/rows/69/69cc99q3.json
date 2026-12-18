@@ -9,5 +9,10 @@
  "sid": "69cc99q3",
  "sk": "taxon",
  "src": "legacy",
- "was": "python-bivittatus"
+ "was": "python-bivittatus",
+ "aboutFrom": {
+  "title": "Burmese python",
+  "rev": 1389072977,
+  "at": "2026-12-18"
+ }
 }

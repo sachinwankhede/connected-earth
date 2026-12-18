@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "cerambycidae",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Longhorn beetle",
+  "rev": 1392010814,
+  "at": "2026-12-18"
+ }
 }

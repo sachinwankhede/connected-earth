@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Senecio vulgaris, often known by the common names groundsel and old-man-in-the-spring, is a flowering plant in the family Asteraceae.",
- "was": "senecio-vulgaris"
+ "was": "senecio-vulgaris",
+ "aboutFrom": {
+  "title": "Senecio vulgaris",
+  "rev": 1381416967,
+  "at": "2026-12-18"
+ }
 }

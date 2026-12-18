@@ -9,5 +9,10 @@
  "sid": "nhrvk3ng",
  "sk": "taxon",
  "src": "legacy",
- "was": "callipepla-californica"
+ "was": "callipepla-californica",
+ "aboutFrom": {
+  "title": "Callipepla californica",
+  "rev": 1383063883,
+  "at": "2026-12-18"
+ }
 }

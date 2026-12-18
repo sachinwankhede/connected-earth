@@ -9,5 +9,10 @@
  "sid": "352btqhf",
  "sk": "taxon",
  "src": "legacy",
- "was": "marmota-himalayana"
+ "was": "marmota-himalayana",
+ "aboutFrom": {
+  "title": "Himalayan marmot",
+  "rev": 1388096016,
+  "at": "2026-12-18"
+ }
 }

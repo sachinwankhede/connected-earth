@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Cuerna costalis, also known as the lateral-lined sharpshooter, is a species of insect in the leafhopper family, Cicadellidae. It is native to the Eastern half of the United States.",
- "was": "cuerna-costalis"
+ "was": "cuerna-costalis",
+ "aboutFrom": {
+  "title": "Cuerna costalis",
+  "rev": 1270734952,
+  "at": "2026-12-18"
+ }
 }

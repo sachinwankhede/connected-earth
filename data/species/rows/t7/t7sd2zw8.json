@@ -9,5 +9,10 @@
  "sid": "t7sd2zw8",
  "sk": "taxon",
  "src": "legacy",
- "was": "juncus-effusus"
+ "was": "juncus-effusus",
+ "aboutFrom": {
+  "title": "Juncus effusus",
+  "rev": 1373977316,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "zhwkg88j",
  "sk": "taxon",
  "src": "legacy",
- "was": "glaucopsyche-lygdamus"
+ "was": "glaucopsyche-lygdamus",
+ "aboutFrom": {
+  "title": "Glaucopsyche lygdamus",
+  "rev": 1378338657,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "fn8wrrfv",
  "sk": "taxon",
  "src": "legacy",
- "was": "penstemon-pseudospectabilis"
+ "was": "penstemon-pseudospectabilis",
+ "aboutFrom": {
+  "title": "Penstemon pseudospectabilis",
+  "rev": 1345912539,
+  "at": "2026-12-18"
+ }
 }

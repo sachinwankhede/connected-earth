@@ -9,5 +9,10 @@
  "sid": "2r8rgsms",
  "sk": "taxon",
  "src": "legacy",
- "was": "connochaetes-taurinus"
+ "was": "connochaetes-taurinus",
+ "aboutFrom": {
+  "title": "Blue wildebeest",
+  "rev": 1385377783,
+  "at": "2026-12-18"
+ }
 }

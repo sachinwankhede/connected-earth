@@ -9,5 +9,10 @@
  "sid": "ctq43hbt",
  "sk": "taxon",
  "src": "legacy",
- "was": "avicennia-germinans"
+ "was": "avicennia-germinans",
+ "aboutFrom": {
+  "title": "Avicennia germinans",
+  "rev": 1391623553,
+  "at": "2026-12-18"
+ }
 }

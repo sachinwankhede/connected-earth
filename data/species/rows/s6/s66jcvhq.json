@@ -9,5 +9,10 @@
  "sid": "s66jcvhq",
  "sk": "taxon",
  "src": "legacy",
- "was": "thraupis-palmarum"
+ "was": "thraupis-palmarum",
+ "aboutFrom": {
+  "title": "Palm tanager",
+  "rev": 1385813715,
+  "at": "2026-12-18"
+ }
 }

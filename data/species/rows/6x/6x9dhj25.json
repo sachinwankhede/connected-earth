@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Melissodes trinodis is a species of long-horned bee in the family Apidae. It is found in North America.",
- "was": "melissodes-trinodis"
+ "was": "melissodes-trinodis",
+ "aboutFrom": {
+  "title": "Melissodes trinodis",
+  "rev": 1009119664,
+  "at": "2026-12-18"
+ }
 }

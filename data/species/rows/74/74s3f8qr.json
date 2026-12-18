@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Viola pedunculata, the California golden violet, Johnny jump up, or yellow pansy, is a perennial yellow wildflower of the coast and coastal ranges in California and northwestern Baja California.",
- "was": "viola-pedunculata"
+ "was": "viola-pedunculata",
+ "aboutFrom": {
+  "title": "Viola pedunculata",
+  "rev": 1364515518,
+  "at": "2026-12-18"
+ }
 }

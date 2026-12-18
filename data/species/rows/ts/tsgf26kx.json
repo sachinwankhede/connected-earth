@@ -9,5 +9,10 @@
  "sid": "tsgf26kx",
  "sk": "taxon",
  "src": "legacy",
- "was": "calidris-canutus"
+ "was": "calidris-canutus",
+ "aboutFrom": {
+  "title": "Red knot",
+  "rev": 1387261113,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "xdmrcfp6",
  "sk": "taxon",
  "src": "legacy",
- "was": "hylaeus-affinis"
+ "was": "hylaeus-affinis",
+ "aboutFrom": {
+  "title": "Hylaeus affinis",
+  "rev": 1379841863,
+  "at": "2026-12-18"
+ }
 }

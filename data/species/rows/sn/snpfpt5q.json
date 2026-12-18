@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Salix amygdaloides, the almond leaf willow or peach leaf willow, is a species of willow native to central North America east of the Cascade Range.",
- "was": "salix-amygdaloides"
+ "was": "salix-amygdaloides",
+ "aboutFrom": {
+  "title": "Salix amygdaloides",
+  "rev": 1322395562,
+  "at": "2026-12-18"
+ }
 }

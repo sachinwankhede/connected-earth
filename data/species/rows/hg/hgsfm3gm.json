@@ -9,5 +9,10 @@
  "sid": "hgsfm3gm",
  "sk": "taxon",
  "src": "legacy",
- "was": "zanda-funerea"
+ "was": "zanda-funerea",
+ "aboutFrom": {
+  "title": "Yellow-tailed black cockatoo",
+  "rev": 1389708982,
+  "at": "2026-12-18"
+ }
 }

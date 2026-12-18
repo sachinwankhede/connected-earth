@@ -9,5 +9,10 @@
  "sid": "cwckhgzk",
  "sk": "taxon",
  "src": "legacy",
- "was": "calcarius-lapponicus"
+ "was": "calcarius-lapponicus",
+ "aboutFrom": {
+  "title": "Lapland longspur",
+  "rev": 1386478703,
+  "at": "2026-12-18"
+ }
 }

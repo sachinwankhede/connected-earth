@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Eristalis stipator, the yellow-shouldered drone fly, is a species of hoverfly native to North America. It is abundant in western North America, with a few scattered records in the east.",
- "was": "eristalis-stipator"
+ "was": "eristalis-stipator",
+ "aboutFrom": {
+  "title": "Eristalis stipator",
+  "rev": 1281172428,
+  "at": "2026-12-18"
+ }
 }

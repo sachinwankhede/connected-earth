@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Andrena crataegi, the hawthorn miner bee, is a species of miner bee in the family Andrenidae which is in the order Hymenoptera (\"ants, bees, wasps and sawflies\").",
- "was": "andrena-crataegi"
+ "was": "andrena-crataegi",
+ "aboutFrom": {
+  "title": "Andrena crataegi",
+  "rev": 1247027739,
+  "at": "2026-12-18"
+ }
 }

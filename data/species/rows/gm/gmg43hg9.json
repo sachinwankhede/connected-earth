@@ -9,5 +9,10 @@
  "sid": "gmg43hg9",
  "sk": "taxon",
  "src": "legacy",
- "was": "hydrocotyle-bonariensis"
+ "was": "hydrocotyle-bonariensis",
+ "aboutFrom": {
+  "title": "Hydrocotyle bonariensis",
+  "rev": 1390340909,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "fr5qxqpb",
  "sk": "taxon",
  "src": "legacy",
- "was": "oreamnos-americanus"
+ "was": "oreamnos-americanus",
+ "aboutFrom": {
+  "title": "Mountain goat",
+  "rev": 1387347597,
+  "at": "2026-12-18"
+ }
 }

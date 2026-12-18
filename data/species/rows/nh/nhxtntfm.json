@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Quercus grisea, commonly known as the gray oak, shin oak or scrub oak, is a North American species deciduous or evergreen shrub or medium-sized tree in the white oak group.",
- "was": "quercus-grisea"
+ "was": "quercus-grisea",
+ "aboutFrom": {
+  "title": "Quercus grisea",
+  "rev": 1363111558,
+  "at": "2026-12-18"
+ }
 }

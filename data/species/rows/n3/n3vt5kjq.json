@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Betula lenta is a species of birch native to eastern North America.",
- "was": "betula-lenta"
+ "was": "betula-lenta",
+ "aboutFrom": {
+  "title": "Betula lenta",
+  "rev": 1369227465,
+  "at": "2026-12-18"
+ }
 }

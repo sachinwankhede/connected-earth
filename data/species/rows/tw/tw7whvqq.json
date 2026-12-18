@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Prunus angustifolia, known commonly as Chickasaw plum, Cherokee plum, Florida sand plum, sandhill plum, or sand plum, is a North American species of plum-bearing tree.",
- "was": "prunus-angustifolia"
+ "was": "prunus-angustifolia",
+ "aboutFrom": {
+  "title": "Prunus angustifolia",
+  "rev": 1390341236,
+  "at": "2026-12-18"
+ }
 }

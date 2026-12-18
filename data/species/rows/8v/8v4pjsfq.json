@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Verbena macdougalii is a species of verbena known by several common names, including MacDougal verbena, New Mexico vervain, hillside verbena, and spike verbena.",
- "was": "verbena-macdougalii"
+ "was": "verbena-macdougalii",
+ "aboutFrom": {
+  "title": "Verbena macdougalii",
+  "rev": 1276623806,
+  "at": "2026-12-18"
+ }
 }

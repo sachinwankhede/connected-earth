@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lettuce is an annual plant of the family Asteraceae mostly grown as a leaf vegetable.",
- "was": "lactuca-sativa"
+ "was": "lactuca-sativa",
+ "aboutFrom": {
+  "title": "Lactuca sativa",
+  "rev": 1392209269,
+  "at": "2026-12-18"
+ }
 }

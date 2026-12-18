@@ -9,5 +9,10 @@
  "sid": "t8wqqnkf",
  "sk": "taxon",
  "src": "legacy",
- "was": "calanus-finmarchicus"
+ "was": "calanus-finmarchicus",
+ "aboutFrom": {
+  "title": "Calanus finmarchicus",
+  "rev": 1361405082,
+  "at": "2026-12-18"
+ }
 }

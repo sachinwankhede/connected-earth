@@ -9,5 +9,10 @@
  "sid": "m2g8zwbt",
  "sk": "taxon",
  "src": "legacy",
- "was": "agkistrodon-contortrix"
+ "was": "agkistrodon-contortrix",
+ "aboutFrom": {
+  "title": "Agkistrodon contortrix",
+  "rev": 1387520338,
+  "at": "2026-12-18"
+ }
 }

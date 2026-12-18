@@ -10,5 +10,10 @@
  "sid": "fxcg69rk",
  "sk": "taxon",
  "src": "legacy",
- "was": "dipteryx-oleifera"
+ "was": "dipteryx-oleifera",
+ "aboutFrom": {
+  "title": "Dipteryx oleifera",
+  "rev": 1387921586,
+  "at": "2026-12-18"
+ }
 }

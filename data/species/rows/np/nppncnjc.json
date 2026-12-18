@@ -9,5 +9,10 @@
  "sid": "nppncnjc",
  "sk": "taxon",
  "src": "legacy",
- "was": "anaphalis-margaritacea"
+ "was": "anaphalis-margaritacea",
+ "aboutFrom": {
+  "title": "Anaphalis margaritacea",
+  "rev": 1327199386,
+  "at": "2026-12-18"
+ }
 }

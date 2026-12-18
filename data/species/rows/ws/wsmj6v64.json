@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "vireo-bellii"
+ "was": "vireo-bellii",
+ "aboutFrom": {
+  "title": "Vireo bellii",
+  "rev": 1380655313,
+  "at": "2026-12-18"
+ }
 }

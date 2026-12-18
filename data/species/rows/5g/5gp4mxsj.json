@@ -9,5 +9,10 @@
  "sid": "5gp4mxsj",
  "sk": "taxon",
  "src": "legacy",
- "was": "cynips-quercusfolii"
+ "was": "cynips-quercusfolii",
+ "aboutFrom": {
+  "title": "Cynips quercusfolii",
+  "rev": 1387507683,
+  "at": "2026-12-18"
+ }
 }

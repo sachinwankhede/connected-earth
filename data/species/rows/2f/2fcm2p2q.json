@@ -9,5 +9,10 @@
  "sid": "2fcm2p2q",
  "sk": "taxon",
  "src": "legacy",
- "was": "urocitellus-armatus"
+ "was": "urocitellus-armatus",
+ "aboutFrom": {
+  "title": "Uinta ground squirrel",
+  "rev": 1367213928,
+  "at": "2026-12-18"
+ }
 }

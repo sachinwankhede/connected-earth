@@ -9,5 +9,10 @@
  "sid": "5q9vpqft",
  "sk": "taxon",
  "src": "legacy",
- "was": "brephidium-exilis"
+ "was": "brephidium-exilis",
+ "aboutFrom": {
+  "title": "Brephidium exilis",
+  "rev": 1364194313,
+  "at": "2026-12-18"
+ }
 }

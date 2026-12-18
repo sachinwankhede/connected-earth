@@ -9,5 +9,10 @@
  "sid": "xjw795vh",
  "sk": "taxon",
  "src": "legacy",
- "was": "coula-edulis"
+ "was": "coula-edulis",
+ "aboutFrom": {
+  "title": "Coula edulis",
+  "rev": 1390298929,
+  "at": "2026-12-18"
+ }
 }

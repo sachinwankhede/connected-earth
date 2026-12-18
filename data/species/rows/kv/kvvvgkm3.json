@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "pontederia",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Pontederia",
+  "rev": 1306456701,
+  "at": "2026-12-18"
+ }
 }

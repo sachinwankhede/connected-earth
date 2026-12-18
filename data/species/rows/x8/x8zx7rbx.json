@@ -9,5 +9,10 @@
  "sid": "x8zx7rbx",
  "sk": "taxon",
  "src": "legacy",
- "was": "sitta-carolinensis"
+ "was": "sitta-carolinensis",
+ "aboutFrom": {
+  "title": "Sitta carolinensis",
+  "rev": 1384972273,
+  "at": "2026-12-18"
+ }
 }

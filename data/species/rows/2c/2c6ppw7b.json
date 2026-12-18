@@ -9,5 +9,10 @@
  "sid": "2c6ppw7b",
  "sk": "taxon",
  "src": "legacy",
- "was": "aegypius-monachus"
+ "was": "aegypius-monachus",
+ "aboutFrom": {
+  "title": "Cinereous vulture",
+  "rev": 1386473732,
+  "at": "2026-12-18"
+ }
 }

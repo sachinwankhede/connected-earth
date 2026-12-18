@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "diporeia"
+ "was": "diporeia",
+ "aboutFrom": {
+  "title": "Diporeia",
+  "rev": 1383605619,
+  "at": "2026-12-18"
+ }
 }

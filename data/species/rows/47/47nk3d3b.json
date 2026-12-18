@@ -9,5 +9,10 @@
  "sid": "47nk3d3b",
  "sk": "taxon",
  "src": "legacy",
- "was": "pituophis-catenifer-sayi"
+ "was": "pituophis-catenifer-sayi",
+ "aboutFrom": {
+  "title": "Bullsnake",
+  "rev": 1384382051,
+  "at": "2026-12-18"
+ }
 }

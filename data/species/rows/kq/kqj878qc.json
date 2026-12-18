@@ -10,5 +10,10 @@
  "sid": "kqj878qc",
  "sk": "taxon",
  "src": "legacy",
- "was": "mesocentrotus-franciscanus"
+ "was": "mesocentrotus-franciscanus",
+ "aboutFrom": {
+  "title": "Mesocentrotus franciscanus",
+  "rev": 1387076711,
+  "at": "2026-12-18"
+ }
 }

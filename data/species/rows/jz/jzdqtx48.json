@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "marcgravia"
+ "was": "marcgravia",
+ "aboutFrom": {
+  "title": "Marcgravia",
+  "rev": 1302637423,
+  "at": "2026-12-18"
+ }
 }

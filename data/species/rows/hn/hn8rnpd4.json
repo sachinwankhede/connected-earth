@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "echinochloa",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Echinochloa",
+  "rev": 1371835662,
+  "at": "2026-12-18"
+ }
 }

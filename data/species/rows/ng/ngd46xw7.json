@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "alosa-pseudoharengus"
+ "was": "alosa-pseudoharengus",
+ "aboutFrom": {
+  "title": "Alewife (fish)",
+  "rev": 1386870702,
+  "at": "2026-12-18"
+ }
 }

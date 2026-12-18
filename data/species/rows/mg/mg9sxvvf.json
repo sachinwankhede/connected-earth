@@ -9,5 +9,10 @@
  "sid": "mg9sxvvf",
  "sk": "taxon",
  "src": "legacy",
- "was": "leptinotarsa-decemlineata"
+ "was": "leptinotarsa-decemlineata",
+ "aboutFrom": {
+  "title": "Leptinotarsa decemlineata",
+  "rev": 1374816757,
+  "at": "2026-12-18"
+ }
 }

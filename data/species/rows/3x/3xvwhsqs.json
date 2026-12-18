@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Townsend's vole is a species of rodent in the family Cricetidae, the sister species of M. canicaudus.",
- "was": "microtus-townsendii"
+ "was": "microtus-townsendii",
+ "aboutFrom": {
+  "title": "Microtus townsendii",
+  "rev": 1332150342,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "3t379x94",
  "sk": "taxon",
  "src": "legacy",
- "was": "zalophus-wollebaeki"
+ "was": "zalophus-wollebaeki",
+ "aboutFrom": {
+  "title": "Galápagos sea lion",
+  "rev": 1384147943,
+  "at": "2026-12-18"
+ }
 }

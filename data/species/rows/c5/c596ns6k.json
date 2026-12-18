@@ -9,5 +9,10 @@
  "sid": "c596ns6k",
  "sk": "taxon",
  "src": "legacy",
- "was": "sedum-spathulifolium"
+ "was": "sedum-spathulifolium",
+ "aboutFrom": {
+  "title": "Sedum spathulifolium",
+  "rev": 1328395145,
+  "at": "2026-12-18"
+ }
 }

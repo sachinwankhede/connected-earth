@@ -9,5 +9,10 @@
  "sid": "77cmcj42",
  "sk": "taxon",
  "src": "legacy",
- "was": "salix-glauca"
+ "was": "salix-glauca",
+ "aboutFrom": {
+  "title": "Salix glauca",
+  "rev": 1381220622,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "x5v56dq7",
  "sk": "taxon",
  "src": "legacy",
- "was": "diphasiastrum-digitatum"
+ "was": "diphasiastrum-digitatum",
+ "aboutFrom": {
+  "title": "Diphasiastrum digitatum",
+  "rev": 1360948529,
+  "at": "2026-12-18"
+ }
 }

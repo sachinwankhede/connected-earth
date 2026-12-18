@@ -9,5 +9,10 @@
  "sid": "s768x3rb",
  "sk": "taxon",
  "src": "legacy",
- "was": "polioptila-caerulea"
+ "was": "polioptila-caerulea",
+ "aboutFrom": {
+  "title": "Polioptila caerulea",
+  "rev": 1387170462,
+  "at": "2026-12-18"
+ }
 }

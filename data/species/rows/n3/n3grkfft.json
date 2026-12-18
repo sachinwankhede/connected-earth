@@ -9,5 +9,10 @@
  "sid": "n3grkfft",
  "sk": "taxon",
  "src": "legacy",
- "was": "castilleja-indivisa"
+ "was": "castilleja-indivisa",
+ "aboutFrom": {
+  "title": "Castilleja indivisa",
+  "rev": 1186266103,
+  "at": "2026-12-18"
+ }
 }

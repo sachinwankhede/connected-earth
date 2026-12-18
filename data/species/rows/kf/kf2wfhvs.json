@@ -9,5 +9,10 @@
  "sid": "kf2wfhvs",
  "sk": "taxon",
  "src": "legacy",
- "was": "anthropoides-virgo"
+ "was": "anthropoides-virgo",
+ "aboutFrom": {
+  "title": "Demoiselle crane",
+  "rev": 1386475537,
+  "at": "2026-12-18"
+ }
 }

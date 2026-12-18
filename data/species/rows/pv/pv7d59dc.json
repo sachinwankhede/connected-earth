@@ -10,5 +10,10 @@
  "sid": "pv7d59dc",
  "sk": "taxon",
  "src": "legacy",
- "was": "yucca-brevifolia"
+ "was": "yucca-brevifolia",
+ "aboutFrom": {
+  "title": "Yucca brevifolia",
+  "rev": 1381479374,
+  "at": "2026-12-18"
+ }
 }

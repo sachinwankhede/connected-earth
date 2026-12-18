@@ -9,5 +9,10 @@
  "sid": "jkg4njb4",
  "sk": "taxon",
  "src": "legacy",
- "was": "festuca-campestris"
+ "was": "festuca-campestris",
+ "aboutFrom": {
+  "title": "Festuca campestris",
+  "rev": 1309834654,
+  "at": "2026-12-18"
+ }
 }

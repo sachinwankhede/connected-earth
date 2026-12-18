@@ -9,5 +9,10 @@
  "sid": "9pz3bczp",
  "sk": "taxon",
  "src": "legacy",
- "was": "argia-vivida"
+ "was": "argia-vivida",
+ "aboutFrom": {
+  "title": "Argia vivida",
+  "rev": 1301772424,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Salix eriocephala, known as heart-leaved willow or Missouri River willow, is a species of willow native to a large portion of the temperate United States and Canada.",
- "was": "salix-eriocephala"
+ "was": "salix-eriocephala",
+ "aboutFrom": {
+  "title": "Salix eriocephala",
+  "rev": 1382998031,
+  "at": "2026-12-18"
+ }
 }

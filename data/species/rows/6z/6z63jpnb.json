@@ -9,5 +9,10 @@
  "sid": "6z63jpnb",
  "sk": "taxon",
  "src": "legacy",
- "was": "tettigonia-caudata"
+ "was": "tettigonia-caudata",
+ "aboutFrom": {
+  "title": "Tettigonia caudata",
+  "rev": 1360646367,
+  "at": "2026-12-18"
+ }
 }

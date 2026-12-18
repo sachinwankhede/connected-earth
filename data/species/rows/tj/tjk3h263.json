@@ -9,5 +9,10 @@
  "sid": "tjk3h263",
  "sk": "taxon",
  "src": "legacy",
- "was": "verbena-canadensis"
+ "was": "verbena-canadensis",
+ "aboutFrom": {
+  "title": "Verbena canadensis",
+  "rev": 1371888751,
+  "at": "2026-12-18"
+ }
 }

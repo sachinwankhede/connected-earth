@@ -10,5 +10,10 @@
  "sid": "jfbqzwmg",
  "sk": "taxon",
  "src": "legacy",
- "was": "panthera-pardus-tulliana"
+ "was": "panthera-pardus-tulliana",
+ "aboutFrom": {
+  "title": "Persian leopard",
+  "rev": 1391846183,
+  "at": "2026-12-18"
+ }
 }

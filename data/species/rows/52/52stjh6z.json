@@ -9,5 +9,10 @@
  "sid": "52stjh6z",
  "sk": "taxon",
  "src": "legacy",
- "was": "myriophyllum-sibiricum"
+ "was": "myriophyllum-sibiricum",
+ "aboutFrom": {
+  "title": "Myriophyllum sibiricum",
+  "rev": 1322187729,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "3hf8gz4k",
  "sk": "taxon",
  "src": "legacy",
- "was": "bombus-flavifrons"
+ "was": "bombus-flavifrons",
+ "aboutFrom": {
+  "title": "Bombus flavifrons",
+  "rev": 1377260697,
+  "at": "2026-12-18"
+ }
 }

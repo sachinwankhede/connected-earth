@@ -9,5 +9,10 @@
  "sid": "d92cfzk3",
  "sk": "taxon",
  "src": "legacy",
- "was": "coleogyne-ramosissima"
+ "was": "coleogyne-ramosissima",
+ "aboutFrom": {
+  "title": "Coleogyne ramosissima",
+  "rev": 1370908372,
+  "at": "2026-12-18"
+ }
 }

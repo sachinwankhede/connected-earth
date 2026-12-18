@@ -9,5 +9,10 @@
  "sid": "jtfkmppr",
  "sk": "taxon",
  "src": "legacy",
- "was": "pinus-flexilis"
+ "was": "pinus-flexilis",
+ "aboutFrom": {
+  "title": "Pinus flexilis",
+  "rev": 1388843581,
+  "at": "2026-12-18"
+ }
 }

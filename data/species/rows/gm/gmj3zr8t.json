@@ -9,5 +9,10 @@
  "sid": "gmj3zr8t",
  "sk": "taxon",
  "src": "legacy",
- "was": "pinus-ponderosa"
+ "was": "pinus-ponderosa",
+ "aboutFrom": {
+  "title": "Pinus ponderosa",
+  "rev": 1389643178,
+  "at": "2026-12-18"
+ }
 }

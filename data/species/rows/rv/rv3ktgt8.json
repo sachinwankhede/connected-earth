@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Oenothera rhombipetala, the four-point evening-primrose, greater four-point evening-primrose, or diamond petal primrose, is a species of flowering plant in the family Onagraceae.",
- "was": "oenothera-rhombipetala"
+ "was": "oenothera-rhombipetala",
+ "aboutFrom": {
+  "title": "Oenothera rhombipetala",
+  "rev": 1311310905,
+  "at": "2026-12-18"
+ }
 }

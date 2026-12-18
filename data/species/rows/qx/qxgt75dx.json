@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex castanea, commonly known as chestnut sedge, is a species of flowering plant in the sedge family (Cyperaceae) native to North America.",
- "was": "carex-castanea"
+ "was": "carex-castanea",
+ "aboutFrom": {
+  "title": "Carex castanea",
+  "rev": 1297836990,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "sula-dactylatra",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Masked booby",
+  "rev": 1374632985,
+  "at": "2026-12-18"
+ }
 }

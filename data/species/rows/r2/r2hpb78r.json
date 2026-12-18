@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The blue spruce, also commonly known as Colorado spruce or Colorado blue spruce, is a species of spruce tree native to North America in Arizona, Colorado, Idaho, New Mexico, Utah and Wyoming.",
- "was": "picea-pungens"
+ "was": "picea-pungens",
+ "aboutFrom": {
+  "title": "Picea pungens",
+  "rev": 1386799788,
+  "at": "2026-12-18"
+ }
 }

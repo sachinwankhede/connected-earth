@@ -9,5 +9,10 @@
  "sid": "57rsr2wj",
  "sk": "taxon",
  "src": "legacy",
- "was": "felis-chaus"
+ "was": "felis-chaus",
+ "aboutFrom": {
+  "title": "Jungle cat",
+  "rev": 1390849511,
+  "at": "2026-12-18"
+ }
 }

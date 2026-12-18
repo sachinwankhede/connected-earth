@@ -9,5 +9,10 @@
  "sid": "rgjs7j4m",
  "sk": "taxon",
  "src": "legacy",
- "was": "tragelaphus-spekii"
+ "was": "tragelaphus-spekii",
+ "aboutFrom": {
+  "title": "Sitatunga",
+  "rev": 1378220058,
+  "at": "2026-12-18"
+ }
 }

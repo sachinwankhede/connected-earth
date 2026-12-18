@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Apocheima strigataria, the small phigalia moth, is a moth of the family Geometridae. The species was first described by Charles Sedgwick Minot in 1869.",
- "was": "phigalia-strigataria"
+ "was": "phigalia-strigataria",
+ "aboutFrom": {
+  "title": "Phigalia strigataria",
+  "rev": 1192995160,
+  "at": "2026-12-18"
+ }
 }

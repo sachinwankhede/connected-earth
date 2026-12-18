@@ -9,5 +9,10 @@
  "sid": "tzkdzvqc",
  "sk": "taxon",
  "src": "legacy",
- "was": "senegalia-nigrescens"
+ "was": "senegalia-nigrescens",
+ "aboutFrom": {
+  "title": "Senegalia nigrescens",
+  "rev": 1371814087,
+  "at": "2026-12-18"
+ }
 }

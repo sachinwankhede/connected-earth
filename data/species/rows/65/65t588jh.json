@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 1,
  "was": "ficus-glaberrima",
- "wiki": "Ficus glaberrima"
+ "wiki": "Ficus glaberrima",
+ "aboutFrom": {
+  "title": "Ficus glaberrima",
+  "rev": 1139847135,
+  "at": "2026-12-18"
+ }
 }

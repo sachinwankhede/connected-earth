@@ -9,5 +9,10 @@
  "sid": "fjkzhkzh",
  "sk": "taxon",
  "src": "legacy",
- "was": "leptoptilos-dubius"
+ "was": "leptoptilos-dubius",
+ "aboutFrom": {
+  "title": "Greater adjutant",
+  "rev": 1385631810,
+  "at": "2026-12-18"
+ }
 }

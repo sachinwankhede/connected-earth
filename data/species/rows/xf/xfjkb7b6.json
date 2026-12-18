@@ -9,5 +9,10 @@
  "sid": "xfjkb7b6",
  "sk": "taxon",
  "src": "legacy",
- "was": "spiraea-alba"
+ "was": "spiraea-alba",
+ "aboutFrom": {
+  "title": "Spiraea alba",
+  "rev": 1323616503,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Vaccinium cespitosum (also, caespitosum), known as the dwarf bilberry, dwarf blueberry, or dwarf huckleberry, is a species of flowering shrub in the genus Vaccinium, which includes blueberries,…",
- "was": "vaccinium-cespitosum"
+ "was": "vaccinium-cespitosum",
+ "aboutFrom": {
+  "title": "Vaccinium cespitosum",
+  "rev": 1364989976,
+  "at": "2026-12-18"
+ }
 }

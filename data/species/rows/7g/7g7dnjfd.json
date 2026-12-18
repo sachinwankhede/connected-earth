@@ -9,5 +9,10 @@
  "sid": "7g7dnjfd",
  "sk": "taxon",
  "src": "legacy",
- "was": "sciaenops-ocellatus"
+ "was": "sciaenops-ocellatus",
+ "aboutFrom": {
+  "title": "Red drum",
+  "rev": 1387776829,
+  "at": "2026-12-18"
+ }
 }

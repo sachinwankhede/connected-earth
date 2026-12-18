@@ -9,5 +9,10 @@
  "sid": "8cb3xmwn",
  "sk": "taxon",
  "src": "legacy",
- "was": "dichanthelium-acuminatum"
+ "was": "dichanthelium-acuminatum",
+ "aboutFrom": {
+  "title": "Dichanthelium acuminatum",
+  "rev": 1363879951,
+  "at": "2026-12-18"
+ }
 }

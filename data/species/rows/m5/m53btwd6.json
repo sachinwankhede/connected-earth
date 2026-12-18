@@ -9,5 +9,10 @@
  "sid": "m53btwd6",
  "sk": "taxon",
  "src": "legacy",
- "was": "thalassodendron-ciliatum"
+ "was": "thalassodendron-ciliatum",
+ "aboutFrom": {
+  "title": "Thalassodendron ciliatum",
+  "rev": 1354877752,
+  "at": "2026-12-18"
+ }
 }

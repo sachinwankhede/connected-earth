@@ -9,5 +9,10 @@
  "sid": "t4gcx4kx",
  "sk": "taxon",
  "src": "legacy",
- "was": "cucurbita-foetidissima"
+ "was": "cucurbita-foetidissima",
+ "aboutFrom": {
+  "title": "Cucurbita foetidissima",
+  "rev": 1380853959,
+  "at": "2026-12-18"
+ }
 }

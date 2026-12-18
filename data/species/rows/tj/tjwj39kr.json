@@ -9,5 +9,10 @@
  "sid": "tjwj39kr",
  "sk": "taxon",
  "src": "legacy",
- "was": "bos-grunniens"
+ "was": "bos-grunniens",
+ "aboutFrom": {
+  "title": "Yak",
+  "rev": 1390526927,
+  "at": "2026-12-18"
+ }
 }

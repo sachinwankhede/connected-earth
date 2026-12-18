@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Limonium carolinianum, known variously as Carolina sealavender, canker root, ink root, marsh root, lavender thrift, American thrift, or seaside thrift, is a species of flowering plant native to the…",
- "was": "limonium-carolinianum"
+ "was": "limonium-carolinianum",
+ "aboutFrom": {
+  "title": "Limonium carolinianum",
+  "rev": 1369857799,
+  "at": "2026-12-18"
+ }
 }

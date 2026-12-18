@@ -10,5 +10,10 @@
  "sid": "w482bbw2",
  "sk": "taxon",
  "src": "legacy",
- "was": "semicossyphus-pulcher"
+ "was": "semicossyphus-pulcher",
+ "aboutFrom": {
+  "title": "California sheephead",
+  "rev": 1385820608,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Quercus incana is a species of oak known by the common names bluejack oak, upland willow oak, sandjack oak, and cinnamon oak.",
- "was": "quercus-incana"
+ "was": "quercus-incana",
+ "aboutFrom": {
+  "title": "Quercus incana",
+  "rev": 1390757621,
+  "at": "2026-12-18"
+ }
 }

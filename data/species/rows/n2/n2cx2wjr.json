@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Streptanthus maculatus is a species of flowering plant in the mustard family known by the common name clasping jewelflower. It is found in Texas, Arkansas and Oklahoma.",
- "was": "streptanthus-maculatus"
+ "was": "streptanthus-maculatus",
+ "aboutFrom": {
+  "title": "Streptanthus maculatus",
+  "rev": 1329743773,
+  "at": "2026-12-18"
+ }
 }

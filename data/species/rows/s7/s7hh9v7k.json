@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lysimachia terrestris is a plant in the family Primulaceae.",
- "was": "lysimachia-terrestris"
+ "was": "lysimachia-terrestris",
+ "aboutFrom": {
+  "title": "Lysimachia terrestris",
+  "rev": 1323299921,
+  "at": "2026-12-18"
+ }
 }

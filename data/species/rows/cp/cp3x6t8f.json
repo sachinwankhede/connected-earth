@@ -9,5 +9,10 @@
  "sid": "cp3x6t8f",
  "sk": "taxon",
  "src": "legacy",
- "was": "sardinella-longiceps"
+ "was": "sardinella-longiceps",
+ "aboutFrom": {
+  "title": "Indian oil sardine",
+  "rev": 1367802537,
+  "at": "2026-12-18"
+ }
 }

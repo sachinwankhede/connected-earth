@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Hoplitis producta is a species of bee in the family Megachilidae.",
- "was": "hoplitis-producta"
+ "was": "hoplitis-producta",
+ "aboutFrom": {
+  "title": "Hoplitis producta",
+  "rev": 1390850695,
+  "at": "2026-12-18"
+ }
 }

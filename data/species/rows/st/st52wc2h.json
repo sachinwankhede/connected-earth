@@ -10,5 +10,10 @@
  "sid": "st52wc2h",
  "sk": "group",
  "src": "legacy",
- "was": "loxodonta"
+ "was": "loxodonta",
+ "aboutFrom": {
+  "title": "African elephant",
+  "rev": 1389941384,
+  "at": "2026-12-18"
+ }
 }

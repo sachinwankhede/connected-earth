@@ -9,5 +9,10 @@
  "sid": "pp9hnnzp",
  "sk": "taxon",
  "src": "legacy",
- "was": "cirsium-horridulum"
+ "was": "cirsium-horridulum",
+ "aboutFrom": {
+  "title": "Cirsium horridulum",
+  "rev": 1361848159,
+  "at": "2026-12-18"
+ }
 }

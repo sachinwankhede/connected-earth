@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The black-throated blue warbler is a small passerine bird of the New World warbler family.",
- "was": "setophaga-caerulescens"
+ "was": "setophaga-caerulescens",
+ "aboutFrom": {
+  "title": "Setophaga caerulescens",
+  "rev": 1382970386,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "ducula-aenea",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Green imperial pigeon",
+  "rev": 1389577661,
+  "at": "2026-12-18"
+ }
 }

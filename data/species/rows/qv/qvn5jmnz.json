@@ -9,5 +9,10 @@
  "sid": "qvn5jmnz",
  "sk": "taxon",
  "src": "legacy",
- "was": "quercus-rugosa"
+ "was": "quercus-rugosa",
+ "aboutFrom": {
+  "title": "Quercus rugosa",
+  "rev": 1373856614,
+  "at": "2026-12-18"
+ }
 }

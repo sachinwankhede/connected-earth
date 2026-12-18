@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Triadica sebifera is a tree native to eastern Asia (Chinese 乌桕, wū jiù). It is commonly called Chinese tallow, Chinese tallowtree, Florida aspen, chicken tree, gray popcorn tree, or candleberry tree.",
- "was": "triadica-sebifera"
+ "was": "triadica-sebifera",
+ "aboutFrom": {
+  "title": "Triadica sebifera",
+  "rev": 1392086177,
+  "at": "2026-12-18"
+ }
 }

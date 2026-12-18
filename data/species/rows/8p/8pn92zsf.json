@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rumex stenophyllus is a species of flowering plant in the knotweed family known by the common name narrow-leaf dock.",
- "was": "rumex-stenophyllus"
+ "was": "rumex-stenophyllus",
+ "aboutFrom": {
+  "title": "Rumex stenophyllus",
+  "rev": 1212915616,
+  "at": "2026-12-18"
+ }
 }

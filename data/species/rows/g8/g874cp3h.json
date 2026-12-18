@@ -9,5 +9,10 @@
  "sid": "g874cp3h",
  "sk": "taxon",
  "src": "legacy",
- "was": "fulica-ardesiaca"
+ "was": "fulica-ardesiaca",
+ "aboutFrom": {
+  "title": "Slate-colored coot",
+  "rev": 1348814927,
+  "at": "2026-12-18"
+ }
 }

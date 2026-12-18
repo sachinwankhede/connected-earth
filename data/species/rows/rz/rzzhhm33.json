@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ribes viscosissimum, also known as sticky currant, is a species of eudicot in the family Grossulariaceae (currant family). The species is native to North America.",
- "was": "ribes-viscosissimum"
+ "was": "ribes-viscosissimum",
+ "aboutFrom": {
+  "title": "Ribes viscosissimum",
+  "rev": 1270589736,
+  "at": "2026-12-18"
+ }
 }

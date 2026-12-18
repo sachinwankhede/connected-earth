@@ -9,5 +9,10 @@
  "sid": "sp5n52fq",
  "sk": "taxon",
  "src": "legacy",
- "was": "pan-paniscus"
+ "was": "pan-paniscus",
+ "aboutFrom": {
+  "title": "Bonobo",
+  "rev": 1390556114,
+  "at": "2026-12-18"
+ }
 }

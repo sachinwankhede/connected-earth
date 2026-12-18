@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Pseudomasaris vespoides, the large pollen wasp, is a species of pollen wasp in the family Vespidae. This species can be found in the western United States as well as Baja California.",
- "was": "pseudomasaris-vespoides"
+ "was": "pseudomasaris-vespoides",
+ "aboutFrom": {
+  "title": "Pseudomasaris vespoides",
+  "rev": 1366833207,
+  "at": "2026-12-18"
+ }
 }

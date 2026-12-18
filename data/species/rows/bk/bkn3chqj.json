@@ -10,5 +10,10 @@
  "sid": "bkn3chqj",
  "sk": "taxon",
  "src": "legacy",
- "was": "chrysocyon-brachyurus"
+ "was": "chrysocyon-brachyurus",
+ "aboutFrom": {
+  "title": "Maned wolf",
+  "rev": 1388303082,
+  "at": "2026-12-18"
+ }
 }

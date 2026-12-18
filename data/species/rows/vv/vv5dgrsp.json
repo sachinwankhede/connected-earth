@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "dorosoma-cepedianum",
- "about": "The American gizzard shad, also known as the mud shad, is a member of the herring family of fish and is native to large swaths of fresh and brackish waters in the United States of America, as well as…"
+ "about": "The American gizzard shad, also known as the mud shad, is a member of the herring family of fish and is native to large swaths of fresh and brackish waters in the United States of America, as well as…",
+ "aboutFrom": {
+  "title": "Dorosoma cepedianum",
+  "rev": 1391485287,
+  "at": "2026-12-18"
+ }
 }

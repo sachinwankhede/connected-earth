@@ -9,5 +9,10 @@
  "sid": "qvn3pfbh",
  "sk": "taxon",
  "src": "legacy",
- "was": "nasua-narica"
+ "was": "nasua-narica",
+ "aboutFrom": {
+  "title": "White-nosed coati",
+  "rev": 1387848264,
+  "at": "2026-12-18"
+ }
 }

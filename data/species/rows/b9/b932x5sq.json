@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Arisaema dracontium, the dragon-root, dragon arum, or green dragon, is a herbaceous perennial plant in the genus Arisaema and the family Araceae.",
- "was": "arisaema-dracontium"
+ "was": "arisaema-dracontium",
+ "aboutFrom": {
+  "title": "Arisaema dracontium",
+  "rev": 1388223126,
+  "at": "2026-12-18"
+ }
 }

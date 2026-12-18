@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Maianthemum dilatatum is a common rhizomatous perennial flowering plant that is native to western North America from northern California to the Aleutian Islands, and Asia across the Kamchatka…",
- "was": "maianthemum-dilatatum"
+ "was": "maianthemum-dilatatum",
+ "aboutFrom": {
+  "title": "Maianthemum dilatatum",
+  "rev": 1354746223,
+  "at": "2026-12-18"
+ }
 }

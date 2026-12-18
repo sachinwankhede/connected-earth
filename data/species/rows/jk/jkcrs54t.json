@@ -9,5 +9,10 @@
  "sid": "jkcrs54t",
  "sk": "taxon",
  "src": "legacy",
- "was": "dasyurus-albopunctatus"
+ "was": "dasyurus-albopunctatus",
+ "aboutFrom": {
+  "title": "New Guinea quoll",
+  "rev": 1314666258,
+  "at": "2026-12-18"
+ }
 }

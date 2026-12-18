@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "akodon-cursor"
+ "was": "akodon-cursor",
+ "aboutFrom": {
+  "title": "Akodon cursor",
+  "rev": 1330739186,
+  "at": "2026-12-18"
+ }
 }

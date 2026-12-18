@@ -9,5 +9,10 @@
  "sid": "wtjz539v",
  "sk": "taxon",
  "src": "legacy",
- "was": "canis-dingo"
+ "was": "canis-dingo",
+ "aboutFrom": {
+  "title": "Dingo",
+  "rev": 1389267877,
+  "at": "2026-12-18"
+ }
 }

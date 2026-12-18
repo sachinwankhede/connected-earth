@@ -9,5 +9,10 @@
  "sid": "j6skh88c",
  "sk": "taxon",
  "src": "legacy",
- "was": "purshia-stansburiana"
+ "was": "purshia-stansburiana",
+ "aboutFrom": {
+  "title": "Purshia stansburiana",
+  "rev": 1384987715,
+  "at": "2026-12-18"
+ }
 }

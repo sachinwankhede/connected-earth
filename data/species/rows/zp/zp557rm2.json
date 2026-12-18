@@ -10,5 +10,10 @@
  "sid": "zp557rm2",
  "sk": "taxon",
  "src": "legacy",
- "was": "picea-mariana"
+ "was": "picea-mariana",
+ "aboutFrom": {
+  "title": "Picea mariana",
+  "rev": 1341301092,
+  "at": "2026-12-18"
+ }
 }

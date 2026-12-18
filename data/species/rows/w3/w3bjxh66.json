@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Diabrotica undecimpunctata, the spotted cucumber beetle or southern corn rootworm, is a species of cucumber beetle that is native to North America.",
- "was": "diabrotica-undecimpunctata"
+ "was": "diabrotica-undecimpunctata",
+ "aboutFrom": {
+  "title": "Diabrotica undecimpunctata",
+  "rev": 1374958759,
+  "at": "2026-12-18"
+ }
 }

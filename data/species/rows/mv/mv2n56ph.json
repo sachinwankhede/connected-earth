@@ -9,5 +9,10 @@
  "sid": "mv2n56ph",
  "sk": "taxon",
  "src": "legacy",
- "was": "neotoma-lepida"
+ "was": "neotoma-lepida",
+ "aboutFrom": {
+  "title": "Neotoma lepida",
+  "rev": 1354184117,
+  "at": "2026-12-18"
+ }
 }

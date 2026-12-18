@@ -9,5 +9,10 @@
  "sid": "zd4pfkfd",
  "sk": "taxon",
  "src": "legacy",
- "was": "melilotus-officinalis"
+ "was": "melilotus-officinalis",
+ "aboutFrom": {
+  "title": "Melilotus officinalis",
+  "rev": 1368781832,
+  "at": "2026-12-18"
+ }
 }

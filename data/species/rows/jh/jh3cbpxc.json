@@ -9,5 +9,10 @@
  "sid": "jh3cbpxc",
  "sk": "taxon",
  "src": "legacy",
- "was": "larus-argentatus"
+ "was": "larus-argentatus",
+ "aboutFrom": {
+  "title": "European herring gull",
+  "rev": 1380665053,
+  "at": "2026-12-18"
+ }
 }

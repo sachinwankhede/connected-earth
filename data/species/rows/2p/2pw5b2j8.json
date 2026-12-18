@@ -9,5 +9,10 @@
  "sid": "2pw5b2j8",
  "sk": "taxon",
  "src": "legacy",
- "was": "mus-musculoides"
+ "was": "mus-musculoides",
+ "aboutFrom": {
+  "title": "Temminck's mouse",
+  "rev": 1384655971,
+  "at": "2026-12-18"
+ }
 }

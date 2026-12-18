@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Quercus ilicifolia, commonly known as bear oak or scrub oak, is a small shrubby oak native to the Eastern United States and, less commonly, in southeastern Canada.",
- "was": "quercus-ilicifolia"
+ "was": "quercus-ilicifolia",
+ "aboutFrom": {
+  "title": "Quercus ilicifolia",
+  "rev": 1378831946,
+  "at": "2026-12-18"
+ }
 }

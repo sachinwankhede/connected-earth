@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Nepeta cataria, commonly known as catnip or catmint, is a species of the genus Nepeta in the mint family.",
- "was": "nepeta-cataria"
+ "was": "nepeta-cataria",
+ "aboutFrom": {
+  "title": "Nepeta cataria",
+  "rev": 1391769035,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rubus pensilvanicus, known commonly as Pennsylvania blackberry, is a species of prickly bramble. The perennial shrub grows up to 2.4 metres (8 ft) tall.",
- "was": "rubus-pensilvanicus"
+ "was": "rubus-pensilvanicus",
+ "aboutFrom": {
+  "title": "Rubus pensilvanicus",
+  "rev": 1365353540,
+  "at": "2026-12-18"
+ }
 }

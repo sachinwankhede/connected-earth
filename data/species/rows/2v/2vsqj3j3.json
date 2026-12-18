@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "trichoptera"
+ "was": "trichoptera",
+ "aboutFrom": {
+  "title": "Caddisfly",
+  "rev": 1378083821,
+  "at": "2026-12-18"
+ }
 }

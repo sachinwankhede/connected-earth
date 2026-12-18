@@ -9,5 +9,10 @@
  "sid": "dwmsf4mm",
  "sk": "taxon",
  "src": "legacy",
- "was": "petrochelidon-fulva"
+ "was": "petrochelidon-fulva",
+ "aboutFrom": {
+  "title": "Cave swallow",
+  "rev": 1388541230,
+  "at": "2026-12-18"
+ }
 }

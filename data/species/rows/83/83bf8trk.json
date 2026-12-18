@@ -9,5 +9,10 @@
  "sid": "83bf8trk",
  "sk": "taxon",
  "src": "legacy",
- "was": "ichthyaetus-hemprichii"
+ "was": "ichthyaetus-hemprichii",
+ "aboutFrom": {
+  "title": "Sooty gull",
+  "rev": 1315196519,
+  "at": "2026-12-18"
+ }
 }

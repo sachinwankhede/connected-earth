@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "salix-polaris"
+ "was": "salix-polaris",
+ "aboutFrom": {
+  "title": "Salix polaris",
+  "rev": 1303841116,
+  "at": "2026-12-18"
+ }
 }

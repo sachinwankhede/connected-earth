@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Cornus alternifolia is a species of flowering plant in the dogwood family Cornaceae, native to eastern North America, from Newfoundland west to southern Manitoba and Minnesota, and south to northern…",
- "was": "cornus-alternifolia"
+ "was": "cornus-alternifolia",
+ "aboutFrom": {
+  "title": "Cornus alternifolia",
+  "rev": 1321193767,
+  "at": "2026-12-18"
+ }
 }

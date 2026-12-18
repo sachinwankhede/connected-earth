@@ -9,5 +9,10 @@
  "sid": "vbd8xwrp",
  "sk": "taxon",
  "src": "legacy",
- "was": "gopherus-agassizii"
+ "was": "gopherus-agassizii",
+ "aboutFrom": {
+  "title": "Desert tortoise",
+  "rev": 1388466970,
+  "at": "2026-12-18"
+ }
 }

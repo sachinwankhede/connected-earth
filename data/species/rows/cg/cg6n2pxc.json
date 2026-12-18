@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The white-rumped shama is a passerine bird in the Old World flycatcher family Muscicapidae.",
- "was": "copsychus-malabaricus"
+ "was": "copsychus-malabaricus",
+ "aboutFrom": {
+  "title": "Copsychus malabaricus",
+  "rev": 1390067525,
+  "at": "2026-12-18"
+ }
 }

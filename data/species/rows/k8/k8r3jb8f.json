@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ctenucha rubroscapus, the Red-shouldered ctenucha moth, or the White-tipped ctenucha, is a moth of the family Erebidae. It was described by Édouard Ménétries in 1857.",
- "was": "ctenucha-rubroscapus"
+ "was": "ctenucha-rubroscapus",
+ "aboutFrom": {
+  "title": "Ctenucha rubroscapus",
+  "rev": 1389833386,
+  "at": "2026-12-18"
+ }
 }

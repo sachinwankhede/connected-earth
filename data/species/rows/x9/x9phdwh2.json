@@ -10,5 +10,10 @@
  "src": "legacy",
  "about": "Carex triangularis is a tussock-forming species of perennial sedge in the family Cyperaceae. It is native to central and south eastern parts of the United States.",
  "stage": "pilot",
- "was": "carex-triangularis"
+ "was": "carex-triangularis",
+ "aboutFrom": {
+  "title": "Carex triangularis",
+  "rev": 1201840267,
+  "at": "2026-12-18"
+ }
 }

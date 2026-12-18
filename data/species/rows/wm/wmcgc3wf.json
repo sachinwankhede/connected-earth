@@ -9,5 +9,10 @@
  "sid": "wmcgc3wf",
  "sk": "taxon",
  "src": "legacy",
- "was": "helianthus-mollis"
+ "was": "helianthus-mollis",
+ "aboutFrom": {
+  "title": "Helianthus mollis",
+  "rev": 1345256912,
+  "at": "2026-12-18"
+ }
 }

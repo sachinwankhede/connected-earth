@@ -9,5 +9,10 @@
  "sid": "8j8j9dtq",
  "sk": "taxon",
  "src": "legacy",
- "was": "stercorarius-parasiticus"
+ "was": "stercorarius-parasiticus",
+ "aboutFrom": {
+  "title": "Parasitic jaeger",
+  "rev": 1386482178,
+  "at": "2026-12-18"
+ }
 }

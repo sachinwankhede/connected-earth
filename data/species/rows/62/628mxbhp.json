@@ -9,5 +9,10 @@
  "sid": "628mxbhp",
  "sk": "taxon",
  "src": "legacy",
- "was": "bothrops-jararaca"
+ "was": "bothrops-jararaca",
+ "aboutFrom": {
+  "title": "Bothrops jararaca",
+  "rev": 1372774364,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The forest tent caterpillar moth is a moth found throughout North America, especially in the eastern regions.",
- "was": "malacosoma-disstria"
+ "was": "malacosoma-disstria",
+ "aboutFrom": {
+  "title": "Malacosoma disstria",
+  "rev": 1388448740,
+  "at": "2026-12-18"
+ }
 }

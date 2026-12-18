@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "yushania",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Yushania",
+  "rev": 1385365507,
+  "at": "2026-12-18"
+ }
 }

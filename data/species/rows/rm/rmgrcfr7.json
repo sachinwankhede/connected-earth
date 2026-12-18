@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex lurida is a tussock-forming flowering plant of the family Cyperaceae, the sedge family. Common names for Carex lurida include shallow sedge, sallow sedge and lurid sedge.",
- "was": "carex-lurida"
+ "was": "carex-lurida",
+ "aboutFrom": {
+  "title": "Carex lurida",
+  "rev": 1391450264,
+  "at": "2026-12-18"
+ }
 }

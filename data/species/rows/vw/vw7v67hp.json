@@ -9,5 +9,10 @@
  "sid": "vw7v67hp",
  "sk": "taxon",
  "src": "legacy",
- "was": "dillenia-indica"
+ "was": "dillenia-indica",
+ "aboutFrom": {
+  "title": "Dillenia indica",
+  "rev": 1314346316,
+  "at": "2026-12-18"
+ }
 }

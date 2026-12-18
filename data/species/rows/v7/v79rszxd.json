@@ -9,5 +9,10 @@
  "sid": "v79rszxd",
  "sk": "taxon",
  "src": "legacy",
- "was": "senna-tora"
+ "was": "senna-tora",
+ "aboutFrom": {
+  "title": "Senna tora",
+  "rev": 1306463699,
+  "at": "2026-12-18"
+ }
 }

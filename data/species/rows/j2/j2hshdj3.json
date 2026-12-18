@@ -9,5 +9,10 @@
  "sid": "j2hshdj3",
  "sk": "taxon",
  "src": "legacy",
- "was": "lespedeza-cuneata"
+ "was": "lespedeza-cuneata",
+ "aboutFrom": {
+  "title": "Lespedeza cuneata",
+  "rev": 1364643069,
+  "at": "2026-12-18"
+ }
 }

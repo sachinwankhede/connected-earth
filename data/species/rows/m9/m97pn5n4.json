@@ -9,5 +9,10 @@
  "sid": "m97pn5n4",
  "sk": "taxon",
  "src": "legacy",
- "was": "microtus-socialis"
+ "was": "microtus-socialis",
+ "aboutFrom": {
+  "title": "Social vole",
+  "rev": 1296830126,
+  "at": "2026-12-18"
+ }
 }

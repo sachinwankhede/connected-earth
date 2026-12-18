@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex viridula, known as little green sedge, green sedge, or greenish sedge, is a small flowering plant native to North America, Europe, Asia, and Morocco.",
- "was": "carex-oederi"
+ "was": "carex-oederi",
+ "aboutFrom": {
+  "title": "Carex oederi",
+  "rev": 1306853051,
+  "at": "2026-12-18"
+ }
 }

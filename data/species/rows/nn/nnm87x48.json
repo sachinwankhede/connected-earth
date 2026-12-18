@@ -9,5 +9,10 @@
  "sid": "nnm87x48",
  "sk": "taxon",
  "src": "legacy",
- "was": "catharus-ustulatus"
+ "was": "catharus-ustulatus",
+ "aboutFrom": {
+  "title": "Catharus ustulatus",
+  "rev": 1384979640,
+  "at": "2026-12-18"
+ }
 }

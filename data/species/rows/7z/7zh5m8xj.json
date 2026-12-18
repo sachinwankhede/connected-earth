@@ -9,5 +9,10 @@
  "sid": "7zh5m8xj",
  "sk": "taxon",
  "src": "legacy",
- "was": "tragelaphus-strepsiceros"
+ "was": "tragelaphus-strepsiceros",
+ "aboutFrom": {
+  "title": "Greater kudu",
+  "rev": 1378075402,
+  "at": "2026-12-18"
+ }
 }

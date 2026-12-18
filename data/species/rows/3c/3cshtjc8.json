@@ -10,5 +10,10 @@
  "sid": "3cshtjc8",
  "sk": "taxon",
  "src": "legacy",
- "was": "pinus-sylvestris"
+ "was": "pinus-sylvestris",
+ "aboutFrom": {
+  "title": "Scots pine",
+  "rev": 1390606202,
+  "at": "2026-12-18"
+ }
 }

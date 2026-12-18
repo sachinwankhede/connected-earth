@@ -9,5 +9,10 @@
  "sid": "rz7hg5nc",
  "sk": "taxon",
  "src": "legacy",
- "was": "abrus-precatorius"
+ "was": "abrus-precatorius",
+ "aboutFrom": {
+  "title": "Abrus precatorius",
+  "rev": 1383409774,
+  "at": "2026-12-18"
+ }
 }

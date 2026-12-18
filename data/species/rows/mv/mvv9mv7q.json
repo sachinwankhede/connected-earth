@@ -9,5 +9,10 @@
  "sid": "mvv9mv7q",
  "sk": "taxon",
  "src": "legacy",
- "was": "lophocebus-aterrimus"
+ "was": "lophocebus-aterrimus",
+ "aboutFrom": {
+  "title": "Black crested mangabey",
+  "rev": 1356922402,
+  "at": "2026-12-18"
+ }
 }

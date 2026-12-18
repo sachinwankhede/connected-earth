@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex cephalophora, called the oval-leaf sedge, oval-headed sedge, woodbank sedge, and short-headed bracted sedge, is a species of flowering plant in the genus Carex, native to the central and…",
- "was": "carex-cephalophora"
+ "was": "carex-cephalophora",
+ "aboutFrom": {
+  "title": "Carex cephalophora",
+  "rev": 1195737353,
+  "at": "2026-12-18"
+ }
 }

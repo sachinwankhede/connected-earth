@@ -9,5 +9,10 @@
  "sid": "zfpmsdwm",
  "sk": "taxon",
  "src": "legacy",
- "was": "prosthemadera-novaeseelandiae"
+ "was": "prosthemadera-novaeseelandiae",
+ "aboutFrom": {
+  "title": "Tūī",
+  "rev": 1378614376,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "cm82s3gs",
  "sk": "taxon",
  "src": "legacy",
- "was": "vultur-gryphus"
+ "was": "vultur-gryphus",
+ "aboutFrom": {
+  "title": "Andean condor",
+  "rev": 1386855010,
+  "at": "2026-12-18"
+ }
 }

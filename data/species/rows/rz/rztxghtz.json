@@ -9,5 +9,10 @@
  "sid": "rztxghtz",
  "sk": "taxon",
  "src": "legacy",
- "was": "quercus-muehlenbergii"
+ "was": "quercus-muehlenbergii",
+ "aboutFrom": {
+  "title": "Quercus muehlenbergii",
+  "rev": 1390341994,
+  "at": "2026-12-18"
+ }
 }

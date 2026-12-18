@@ -9,5 +9,10 @@
  "sid": "nktstmx8",
  "sk": "taxon",
  "src": "legacy",
- "was": "buteo-rufofuscus"
+ "was": "buteo-rufofuscus",
+ "aboutFrom": {
+  "title": "Jackal buzzard",
+  "rev": 1334727988,
+  "at": "2026-12-18"
+ }
 }

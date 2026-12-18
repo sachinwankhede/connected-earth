@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Prunus fasciculata, also known as wild almond, desert almond, or desert peach, is a spiny and woody shrub producing wild almonds that contain too much cyanide to be edible.",
- "was": "prunus-fasciculata"
+ "was": "prunus-fasciculata",
+ "aboutFrom": {
+  "title": "Prunus fasciculata",
+  "rev": 1371770921,
+  "at": "2026-12-18"
+ }
 }

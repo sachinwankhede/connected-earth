@@ -10,5 +10,10 @@
  "sid": "x84ndcjb",
  "sk": "taxon",
  "src": "legacy",
- "was": "manilkara-zapota"
+ "was": "manilkara-zapota",
+ "aboutFrom": {
+  "title": "Manilkara zapota",
+  "rev": 1387108539,
+  "at": "2026-12-18"
+ }
 }

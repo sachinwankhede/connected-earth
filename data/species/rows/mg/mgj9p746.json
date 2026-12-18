@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Aglais milberti, the fire-rim tortoiseshell or Milbert's tortoiseshell, is considered the only species of the proposed Aglais genus that occurs in North America.",
- "was": "aglais-milberti"
+ "was": "aglais-milberti",
+ "aboutFrom": {
+  "title": "Aglais milberti",
+  "rev": 1294595800,
+  "at": "2026-12-18"
+ }
 }

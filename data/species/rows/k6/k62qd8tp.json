@@ -9,5 +9,10 @@
  "sid": "k62qd8tp",
  "sk": "taxon",
  "src": "legacy",
- "was": "odobenus-rosmarus"
+ "was": "odobenus-rosmarus",
+ "aboutFrom": {
+  "title": "Walrus",
+  "rev": 1388641975,
+  "at": "2026-12-18"
+ }
 }

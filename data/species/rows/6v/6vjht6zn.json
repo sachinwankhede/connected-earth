@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Magnolia grandiflora, commonly known as the southern magnolia or bull bay, is a flowering tree in the family Magnoliaceae native to the Southeastern United States coastal plain, from Virginia to…",
- "was": "magnolia-grandiflora"
+ "was": "magnolia-grandiflora",
+ "aboutFrom": {
+  "title": "Magnolia grandiflora",
+  "rev": 1383654888,
+  "at": "2026-12-18"
+ }
 }

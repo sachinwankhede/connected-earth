@@ -9,5 +9,10 @@
  "sid": "x8zvxkvm",
  "sk": "taxon",
  "src": "legacy",
- "was": "stercorarius-skua"
+ "was": "stercorarius-skua",
+ "aboutFrom": {
+  "title": "Great skua",
+  "rev": 1361551267,
+  "at": "2026-12-18"
+ }
 }

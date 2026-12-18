@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lobelia kalmii is a species of flowering plant with a distribution primarily across Canada and the northern United States in temperate and boreal regions.",
- "was": "lobelia-kalmii"
+ "was": "lobelia-kalmii",
+ "aboutFrom": {
+  "title": "Lobelia kalmii",
+  "rev": 1314894340,
+  "at": "2026-12-18"
+ }
 }

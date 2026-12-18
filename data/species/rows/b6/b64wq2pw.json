@@ -9,5 +9,10 @@
  "sid": "b64wq2pw",
  "sk": "taxon",
  "src": "legacy",
- "was": "aetobatus-narinari"
+ "was": "aetobatus-narinari",
+ "aboutFrom": {
+  "title": "Spotted eagle ray",
+  "rev": 1383670715,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Phyla nodiflora, commonly known as lippia, kurapia, turkey tangle frogfruit, capeweed, and frogfruit, is a species of flowering plant in the family Verbenaceae.",
- "was": "phyla-nodiflora"
+ "was": "phyla-nodiflora",
+ "aboutFrom": {
+  "title": "Phyla nodiflora",
+  "rev": 1322816858,
+  "at": "2026-12-18"
+ }
 }

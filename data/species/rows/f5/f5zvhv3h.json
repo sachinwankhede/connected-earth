@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Trillium flexipes, known as the nodding wakerobin, bent trillium, or drooping trillium, is a species of flowering plant in the family Melanthiaceae.",
- "was": "trillium-flexipes"
+ "was": "trillium-flexipes",
+ "aboutFrom": {
+  "title": "Trillium flexipes",
+  "rev": 1390341023,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Hylaeus mesillae is a species of bee in the family Colletidae. It is found in Central America and North America.",
- "was": "hylaeus-mesillae"
+ "was": "hylaeus-mesillae",
+ "aboutFrom": {
+  "title": "Hylaeus mesillae",
+  "rev": 1379842306,
+  "at": "2026-12-18"
+ }
 }

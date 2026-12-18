@@ -10,5 +10,10 @@
  "sid": "jzx49npq",
  "sk": "taxon",
  "src": "legacy",
- "was": "ammophila-breviligulata"
+ "was": "ammophila-breviligulata",
+ "aboutFrom": {
+  "title": "Ammophila breviligulata",
+  "rev": 1323299615,
+  "at": "2026-12-18"
+ }
 }

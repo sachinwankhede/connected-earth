@@ -10,5 +10,10 @@
  "sid": "rcb86k36",
  "sk": "taxon",
  "src": "legacy",
- "was": "pinus-brutia"
+ "was": "pinus-brutia",
+ "aboutFrom": {
+  "title": "Pinus brutia",
+  "rev": 1377517386,
+  "at": "2026-12-18"
+ }
 }

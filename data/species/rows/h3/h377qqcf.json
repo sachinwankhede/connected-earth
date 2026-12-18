@@ -9,5 +9,10 @@
  "sid": "h377qqcf",
  "sk": "taxon",
  "src": "legacy",
- "was": "lepus-capensis"
+ "was": "lepus-capensis",
+ "aboutFrom": {
+  "title": "Cape hare",
+  "rev": 1387266022,
+  "at": "2026-12-18"
+ }
 }

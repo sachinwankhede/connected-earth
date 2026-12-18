@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Canotia holacantha, also known as crucifixion thorn or simply canotia, is a flowering shrub / small tree in the family Celastraceae.",
- "was": "canotia-holacantha"
+ "was": "canotia-holacantha",
+ "aboutFrom": {
+  "title": "Canotia holacantha",
+  "rev": 1382276527,
+  "at": "2026-12-18"
+ }
 }

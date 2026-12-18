@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Vaccinium scoparium is a species of huckleberry known by the common names grouse whortleberry, grouseberry, and littleleaf huckleberry.",
- "was": "vaccinium-scoparium"
+ "was": "vaccinium-scoparium",
+ "aboutFrom": {
+  "title": "Vaccinium scoparium",
+  "rev": 1329729123,
+  "at": "2026-12-18"
+ }
 }

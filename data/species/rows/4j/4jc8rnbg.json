@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Quercus geminata, commonly called sand live oak, is an evergreen oak tree native to the coastal regions of the subtropical southeastern United States, along the Atlantic Coast from southern Florida…",
- "was": "quercus-geminata"
+ "was": "quercus-geminata",
+ "aboutFrom": {
+  "title": "Quercus geminata",
+  "rev": 1363072614,
+  "at": "2026-12-18"
+ }
 }

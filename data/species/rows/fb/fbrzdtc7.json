@@ -9,5 +9,10 @@
  "sid": "fbrzdtc7",
  "sk": "taxon",
  "src": "legacy",
- "was": "patagioenas-squamosa"
+ "was": "patagioenas-squamosa",
+ "aboutFrom": {
+  "title": "Scaly-naped pigeon",
+  "rev": 1356203413,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "rzzjqg6s",
  "sk": "taxon",
  "src": "legacy",
- "was": "dendrosenecio-kilimanjari"
+ "was": "dendrosenecio-kilimanjari",
+ "aboutFrom": {
+  "title": "Dendrosenecio kilimanjari",
+  "rev": 1372371180,
+  "at": "2026-12-18"
+ }
 }

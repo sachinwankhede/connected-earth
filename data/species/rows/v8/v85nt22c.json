@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Trigonopeltastes delta, the delta flower scarab or D beetle, is a diurnal species of scarab beetle native to the southeastern United States, though their range extends as far north as New Jersey.",
- "was": "trigonopeltastes-delta"
+ "was": "trigonopeltastes-delta",
+ "aboutFrom": {
+  "title": "Trigonopeltastes delta",
+  "rev": 1354030004,
+  "at": "2026-12-18"
+ }
 }

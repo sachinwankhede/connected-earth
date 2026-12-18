@@ -9,5 +9,10 @@
  "sid": "6pkch9nd",
  "sk": "taxon",
  "src": "legacy",
- "was": "passerina-ciris"
+ "was": "passerina-ciris",
+ "aboutFrom": {
+  "title": "Passerina ciris",
+  "rev": 1386482085,
+  "at": "2026-12-18"
+ }
 }

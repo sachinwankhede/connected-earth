@@ -9,5 +9,10 @@
  "sid": "6vqvtwh7",
  "sk": "taxon",
  "src": "legacy",
- "was": "salix-arctica"
+ "was": "salix-arctica",
+ "aboutFrom": {
+  "title": "Salix arctica",
+  "rev": 1317846042,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "rhizophora-apiculata"
+ "was": "rhizophora-apiculata",
+ "aboutFrom": {
+  "title": "Rhizophora apiculata",
+  "rev": 1360732369,
+  "at": "2026-12-18"
+ }
 }

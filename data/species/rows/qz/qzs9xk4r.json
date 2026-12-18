@@ -9,5 +9,10 @@
  "sid": "qzs9xk4r",
  "sk": "taxon",
  "src": "legacy",
- "was": "ericameria-nauseosa"
+ "was": "ericameria-nauseosa",
+ "aboutFrom": {
+  "title": "Ericameria nauseosa",
+  "rev": 1342725802,
+  "at": "2026-12-18"
+ }
 }

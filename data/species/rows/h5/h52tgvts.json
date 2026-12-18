@@ -9,5 +9,10 @@
  "sid": "h52tgvts",
  "sk": "taxon",
  "src": "legacy",
- "was": "sylvilagus-nuttallii"
+ "was": "sylvilagus-nuttallii",
+ "aboutFrom": {
+  "title": "Sylvilagus nuttallii",
+  "rev": 1391825999,
+  "at": "2026-12-18"
+ }
 }

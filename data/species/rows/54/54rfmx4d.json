@@ -9,5 +9,10 @@
  "sid": "54rfmx4d",
  "sk": "taxon",
  "src": "legacy",
- "was": "bursera-simaruba"
+ "was": "bursera-simaruba",
+ "aboutFrom": {
+  "title": "Bursera simaruba",
+  "rev": 1390341409,
+  "at": "2026-12-18"
+ }
 }

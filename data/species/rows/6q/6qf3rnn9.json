@@ -9,5 +9,10 @@
  "sid": "6qf3rnn9",
  "sk": "taxon",
  "src": "legacy",
- "was": "acanthosicyos-horridus"
+ "was": "acanthosicyos-horridus",
+ "aboutFrom": {
+  "title": "Acanthosicyos horridus",
+  "rev": 1291856635,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "nzsqh5dh",
  "sk": "taxon",
  "src": "legacy",
- "was": "perca-fluviatilis"
+ "was": "perca-fluviatilis",
+ "aboutFrom": {
+  "title": "European perch",
+  "rev": 1387132953,
+  "at": "2026-12-18"
+ }
 }

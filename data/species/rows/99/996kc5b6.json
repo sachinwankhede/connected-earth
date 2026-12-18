@@ -9,5 +9,10 @@
  "sid": "996kc5b6",
  "sk": "taxon",
  "src": "legacy",
- "was": "dicranopteris-linearis"
+ "was": "dicranopteris-linearis",
+ "aboutFrom": {
+  "title": "Dicranopteris linearis",
+  "rev": 1314486312,
+  "at": "2026-12-18"
+ }
 }

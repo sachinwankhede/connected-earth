@@ -9,5 +9,10 @@
  "sid": "2xdb28mp",
  "sk": "taxon",
  "src": "legacy",
- "was": "equisetum-arvense"
+ "was": "equisetum-arvense",
+ "aboutFrom": {
+  "title": "Equisetum arvense",
+  "rev": 1379571962,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "cqvskj43",
  "sk": "taxon",
  "src": "legacy",
- "was": "phacochoerus-africanus"
+ "was": "phacochoerus-africanus",
+ "aboutFrom": {
+  "title": "Common warthog",
+  "rev": 1387107193,
+  "at": "2026-12-18"
+ }
 }

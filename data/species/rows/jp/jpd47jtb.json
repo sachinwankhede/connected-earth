@@ -9,5 +9,10 @@
  "sid": "jpd47jtb",
  "sk": "taxon",
  "src": "legacy",
- "was": "macaca-nemestrina"
+ "was": "macaca-nemestrina",
+ "aboutFrom": {
+  "title": "Southern pig-tailed macaque",
+  "rev": 1387277870,
+  "at": "2026-12-18"
+ }
 }

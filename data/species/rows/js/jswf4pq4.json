@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Sida fallax, known as yellow ilima, golden mallow, or ʻIlima is a species of herbaceous flowering plant in the Hibiscus family, Malvaceae, indigenous to the Hawaiian Archipelago and other Pacific…",
- "was": "sida-fallax"
+ "was": "sida-fallax",
+ "aboutFrom": {
+  "title": "Sida fallax",
+  "rev": 1322854034,
+  "at": "2026-12-18"
+ }
 }

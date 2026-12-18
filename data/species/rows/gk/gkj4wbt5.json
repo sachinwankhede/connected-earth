@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Castilleja hispida is a species of flowering plant in the family Orobanchaceae, also known by the common name harsh paintbrush, or harsh Indian paintbrush.",
- "was": "castilleja-hispida"
+ "was": "castilleja-hispida",
+ "aboutFrom": {
+  "title": "Castilleja hispida",
+  "rev": 1371756152,
+  "at": "2026-12-18"
+ }
 }

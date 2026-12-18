@@ -9,5 +9,10 @@
  "sid": "h3tr2dfm",
  "sk": "taxon",
  "src": "legacy",
- "was": "nannopterum-auritum"
+ "was": "nannopterum-auritum",
+ "aboutFrom": {
+  "title": "Double-crested cormorant",
+  "rev": 1387544718,
+  "at": "2026-12-18"
+ }
 }

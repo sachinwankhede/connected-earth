@@ -9,5 +9,10 @@
  "sid": "2sgbx7rw",
  "sk": "taxon",
  "src": "legacy",
- "was": "vespa-crabro"
+ "was": "vespa-crabro",
+ "aboutFrom": {
+  "title": "Vespa crabro",
+  "rev": 1387508284,
+  "at": "2026-12-18"
+ }
 }

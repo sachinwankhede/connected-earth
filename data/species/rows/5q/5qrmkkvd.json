@@ -9,5 +9,10 @@
  "sid": "5qrmkkvd",
  "sk": "taxon",
  "src": "legacy",
- "was": "lepus-townsendii"
+ "was": "lepus-townsendii",
+ "aboutFrom": {
+  "title": "Lepus townsendii",
+  "rev": 1376654893,
+  "at": "2026-12-18"
+ }
 }
