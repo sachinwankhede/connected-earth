@@ -5,8 +5,8 @@ so the sentence links to the exact revision it was read from (lib/sourcelinks.py
 Old values have neither yet: the two limits below are today's counts and only fall, so a new value without its revision or date fails the data pull request. The re-check job (#1792) fills the old ones."""
 import json, os, urllib.parse
 
-ABOUT_UNSTAMPED_LIMIT = 5316   # titles in about.json (species and place names) with no revision recorded (18 Dec, #1662): a ratchet, lowered as the re-check job (#1792) records them; a new sentence always has one
-CONSERVATION_UNDATED_LIMIT = 2508   # conservation entries with no `at` (18 Dec, #1662): the same ratchet
+ABOUT_UNSTAMPED_LIMIT = 326   # titles in about.json (species and place names) with no revision recorded (18 Dec, #1662): a ratchet, lowered as the re-check job (#1792) records them; a new sentence always has one
+CONSERVATION_UNDATED_LIMIT = 12   # conservation entries with no `at` (18 Dec, #1662): the same ratchet
 
 def path(root): return os.path.join(root, 'data', 'species', 'about_source.json')
 
