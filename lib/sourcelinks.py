@@ -41,8 +41,9 @@ def check(root):
             if e != 'search' and not evidence_link(e): errs.append('place %s: area evidence for %s is %r, which no rule in lib/sourcelinks.py turns into a link' % (n[:-5], sid, str(e)[:60]))
     for sid, v in sorted((_load(root, 'data', 'species', 'conservation.json') or {}).items()):
         if not link('wikidata', v.get('q')): errs.append('conservation %s: Wikidata id %r has no link rule' % (sid, v.get('q')))
+    # a hand-written entry (src manual, a rank-level decision) has no GBIF key by design; its note is not a link, a gap the audit counts (#1662)
     for sid, v in sorted((_load(root, 'data', 'species', 'taxonomy.json') or {}).items()):
-        if not link('gbif-species', v.get('key')): errs.append('taxonomy %s: GBIF key %r has no link rule' % (sid, v.get('key')))
+        if v.get('src') != 'manual' and not link('gbif-species', v.get('key')): errs.append('taxonomy %s: GBIF key %r has no link rule' % (sid, v.get('key')))
     return errs[:50]
 
 if __name__ == '__main__':

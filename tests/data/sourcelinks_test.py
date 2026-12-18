@@ -31,6 +31,10 @@ class T(unittest.TestCase):
         r = tree({'a': 'gbif:1:outline:2', 'b': 'search'}, {'x': {'c': 'LC', 'q': 'Q1'}}, {'x': {'key': 7}})
         self.assertEqual(sl.check(r), [])
 
+    def test_a_manual_taxonomy_entry_needs_no_gbif_key(self):
+        self.assertEqual(sl.check(tree(tax={'x': {'src': 'manual', 'rank': 'CLASS'}})), [])
+        self.assertEqual(len(sl.check(tree(tax={'x': {'src': 'gbif'}}))), 1)
+
     def test_check_names_each_id_it_cannot_turn_into_a_link(self):
         r = tree({'a': 'gbif:1:outline:zz', 'b': 'whatever'}, {'x': {'c': 'LC', 'q': '12'}, 'y': {'c': 'LC'}}, {'x': {'key': 'k'}})
         e = sl.check(r); self.assertEqual(len(e), 5); self.assertTrue(any('area evidence for a' in x for x in e) and any('Wikidata id' in x for x in e) and any('GBIF key' in x for x in e))
