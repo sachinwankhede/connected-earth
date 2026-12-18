@@ -1,0 +1,29 @@
+name: readonly-outlineids
+# Read only (CLAUDE.md "Read-only workflows"; #1794). Trial: asks PAD-US, OpenStreetMap and Wikidata again about a sample of stored outlines (jobs/outlineids.py) and reports whether the exact source record can be found. Writes nothing: no commit, no pull request, no secret; the result is in the run summary.
+on:
+  workflow_dispatch:
+    inputs:
+      n_padus: { description: "PAD-US outlines to ask about", default: "40" }
+      n_other: { description: "OpenStreetMap or Wikidata outlines to ask about", default: "40" }
+      seed: { description: "Sampling seed", default: "1" }
+permissions:
+  contents: read
+concurrency: readonly-outlineids
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - uses: actions/setup-node@v5
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Re-ask the sources
+        env:
+          N_PADUS: ${{ github.event.inputs.n_padus || '40' }}
+          N_OTHER: ${{ github.event.inputs.n_other || '40' }}
+          SEED: ${{ github.event.inputs.seed || '1' }}
+        run: |
+          python3 jobs/outlineids.py --n-padus "$N_PADUS" --n-other "$N_OTHER" --seed "$SEED" --out /tmp/result.json | tee /tmp/report.md
+          { echo '### Outline source re-ask'; echo; echo '```'; cat /tmp/report.md; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
