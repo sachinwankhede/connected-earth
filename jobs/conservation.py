@@ -55,7 +55,8 @@ if __name__ == '__main__':
     for i in range(0, len(todo), size):
         batch = todo[i:i + size]; rows = sparql(query([tab[k].get('latin') or tab[k]['name'] for k in batch]))
         if rows is None: print('batch failed, stopping', file=sys.stderr); break
-        have.update(by_id(parse(rows, unknown), sid_of)); asked.update(batch)
+        today = time.strftime('%Y-%m-%d', time.gmtime())   # the day Wikidata was read (#1662)
+        have.update({k: dict(v, at=today) for k, v in by_id(parse(rows, unknown), sid_of).items()}); asked.update(batch)
         time.sleep(2)
     json.dump(dict(sorted(have.items())), open(OUT, 'w'), indent=1, ensure_ascii=False)
     json.dump(sorted(asked - set(have)), open(ASKED, 'w'))

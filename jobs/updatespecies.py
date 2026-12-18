@@ -72,6 +72,8 @@ def repage(root, sid, page, dry, src=None):
         if got and not same: return refuse('the page %r is about %s, not %s' % (page, got, row.get('latin')))
         if not same and not A.names_species(text, row.get('latin')): return refuse('the summary of %r never names %s and Wikidata does not say it is that taxon: a genus or neighbouring page (it starts: %s)' % (page, row.get('latin'), text[:140]))
     if not dry: A._merge(os.path.join(root, 'data', 'species', 'about.json'), page, raw, indent=None, sort=False)
+    if not dry and hasattr(s, 'revision'):   # the revision the sentence was read from (#1662)
+        import speciessource as ss, datetime; ss.stamp(root, page, s.revision(page), datetime.date.today().isoformat())
     r = w.update(sid, {'wiki': page, 'about': text}, dry=dry)
     return dict(r, op='page', summary=text[:120])
 
