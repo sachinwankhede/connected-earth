@@ -30,6 +30,6 @@ class T(unittest.TestCase):
         finally: ss.ABOUT_UNSTAMPED_LIMIT, ss.CONSERVATION_UNDATED_LIMIT = old
 
     def test_the_limits_are_todays_counts_for_the_real_data_at_most(self):
-        self.assertEqual(ss.ABOUT_UNSTAMPED_LIMIT, 5316); self.assertEqual(ss.CONSERVATION_UNDATED_LIMIT, 2508)
+        self.assertEqual(ss.ABOUT_UNSTAMPED_LIMIT, 326); self.assertEqual(ss.CONSERVATION_UNDATED_LIMIT, 12)
 
 if __name__ == '__main__': unittest.main()
