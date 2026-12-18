@@ -45,6 +45,9 @@ class T(unittest.TestCase):
             pi.BARE_EVIDENCE_LIMIT = 0; self.assertTrue(any('bare word `search`' in e for e in pi.PlaceInputs(r).check()[0]))
         finally: pi.NO_EVIDENCE_LIMIT, pi.BARE_EVIDENCE_LIMIT = old
 
+    def test_no_bare_search_evidence_is_left_anywhere(self):
+        import importlib; self.assertEqual(importlib.reload(pi).BARE_EVIDENCE_LIMIT, 0)
+
     def test_evidence_counts_each_species_in_a_place_once_by_its_best_evidence(self):   # the dashboard's evidence tiles; `none` is the count NO_EVIDENCE_LIMIT limits
         r = tree({'p': place()}); pi.stamp(r); self.assertEqual(pi.evidence_counts(r), {'pairs': 2, 'species': 2, 'gbif': 0, 'wikipedia': 0, 'search': 0, 'none': 2, 'no_outline': 2})
         x = pi.PlaceInputs(r); x.add_area('p', {'sa': 'search', 'sb': 'https://en.wikipedia.org/wiki/Sb'}); x.commit()
