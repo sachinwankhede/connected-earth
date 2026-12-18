@@ -87,7 +87,7 @@ def join(eco, tab):
     by_sid = {r['sid']: r for r in tab.values() if r.get('sid')}   # #1013: a place node names its species row by the row's id (`sp` is a sid, not the Latin name)
     for n in eco['nodes']:
         if 'sp' in n and n['sp'] not in by_sid: raise SystemExit('%s: node %s names species id %r, which is not a row of the species table (run build/species.py pack)' % (eco.get('id'), n.get('id'), n['sp']))
-        base = {k: v for k, v in by_sid[n['sp']].items() if k not in ('about', 'sid', 'sk', 'src', 'at')} if 'sp' in n else None
+        base = {k: v for k, v in by_sid[n['sp']].items() if k not in ('about', 'aboutFrom', 'sid', 'sk', 'src', 'at')} if 'sp' in n else None
         full = {**(base or {}), **{k: v for k, v in n.items() if k not in ('sp', 'no')}}
         for f in n.get('no', []): full.pop(f, None)
         if base is not None and 'cat' not in full and full.get('latin'): full['sid'] = n['sp']   # #1013: a species node keeps the id of its row, so the build never works one out from the name (a node with a category is a resource and has a concept id, nid, instead; a node with no Latin name, like Himalaya's lichens, is not a species page and gets none; a place can drop the row's `cat` with `no`, as Togo does for its termites)
@@ -128,6 +128,7 @@ def pack():
             v, c = fs[f].most_common(1)[0]
             if v != 'null': row[f] = json.loads(v)
         if old.get(k, {}).get('about'): row['about'] = old[k]['about']
+        if old.get(k, {}).get('aboutFrom'): row['aboutFrom'] = old[k]['aboutFrom']
         new[k] = row
     if rows_mode:
         # The row files are the source of truth: an existing row is never rewritten by a vote, and pack never creates one.
@@ -172,11 +173,15 @@ def clean(t):
 NOT_ABOUT = re.compile(r"may refer to|(?:can|could) refer to:|share the common name|is a common name that|:\s*$|\b(given name|female name|male name|surname|unincorporated community|census-designated|is a (village|town|city|municipality|commune)|is an? (album|film|song|band(?![-\w])|novel|company|television))\b", re.I)
 def about():
     tab = table(); src = json.load(open(os.path.join(ROOT, 'data', 'species', 'about.json'))); n = 0
+    stamps = json.load(open(os.path.join(ROOT, 'data', 'species', 'about_source.json'))) if os.path.exists(os.path.join(ROOT, 'data', 'species', 'about_source.json')) else {}
     before = {r['sid']: json.loads(json.dumps(r)) for r in tab.values()}
     for r in tab.values():
         t = clean(src.get(r.get('wiki'), ''))
         if t and len(t) > 30 and not r.get('cat') and not NOT_ABOUT.search(t): r['about'] = t; n += 1
         else: r.pop('about', None)
+        st = stamps.get(r.get('wiki')) or {}   # #1802: the row records the page, revision and day its sentence was read from (the same fact as about_source.json, now kept with the species)
+        if r.get('about') and isinstance(st.get('rev'), int) and st.get('at'): r['aboutFrom'] = {'title': r['wiki'], 'rev': st['rev'], 'at': st['at']}
+        else: r.pop('aboutFrom', None)
     if os.path.isdir(ROWS):
         for r in tab.values():
             if r != before[r['sid']]: write_row(r)

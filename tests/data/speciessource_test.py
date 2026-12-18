@@ -33,3 +33,20 @@ class T(unittest.TestCase):
         self.assertEqual(ss.ABOUT_UNSTAMPED_LIMIT, 326); self.assertEqual(ss.CONSERVATION_UNDATED_LIMIT, 12)
 
 if __name__ == '__main__': unittest.main()
+
+
+class RowSource(unittest.TestCase):
+    def _root(self, row):
+        import tempfile
+        d = tempfile.mkdtemp(); p = os.path.join(d, 'data', 'species', 'rows', 'ab'); os.makedirs(p)
+        json.dump(row, open(os.path.join(p, 'abc.json'), 'w')); return d
+
+    def test_good_row(self):
+        r = {'sid': 'abc', 'wiki': 'Aardwolf', 'about': 'x' * 40, 'aboutFrom': {'title': 'Aardwolf', 'rev': 5, 'at': '2026-12-18'}}
+        self.assertEqual(ss.row_errors(self._root(r)), [])
+
+    def test_wrong_page_and_missing_parts(self):
+        r = {'sid': 'abc', 'wiki': 'Aardwolf', 'about': 'x' * 40, 'aboutFrom': {'title': 'Other', 'rev': 5, 'at': '2026-12-18'}}
+        self.assertEqual(len(ss.row_errors(self._root(r))), 1)
+        r['aboutFrom'] = {'title': 'Aardwolf', 'rev': 'x', 'at': 'today'}; self.assertEqual(len(ss.row_errors(self._root(r))), 1)
+        del r['about']; self.assertEqual(len(ss.row_errors(self._root(r))), 1)
