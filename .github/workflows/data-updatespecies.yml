@@ -7,6 +7,8 @@ on:
   workflow_dispatch:
     inputs:
       changes: { description: "JSON list, one line per row: [{\"sid\": \"canis-lupus\", \"set\": {\"name\": \"Gray wolf\"}}]", required: false }
+      recheck: { description: "about = read each Wikipedia sentence again and record its revision; conservation = ask Wikidata again and record the date (jobs/recheck.py, #1792); needs no changes", required: false }
+      max: { description: "recheck: at most this many values a run (default 6000)", default: "6000" }
       dry: { description: "yes = only report, write nothing and open no pull request", default: "yes" }
 permissions:
   contents: write
@@ -20,12 +22,23 @@ jobs:
     env:
       DRY: ${{ github.event.inputs.dry || 'no' }}
       CHANGES: ${{ github.event.inputs.changes }}
+      RECHECK: ${{ github.event.inputs.recheck }}
     steps:
       - uses: actions/checkout@v5
         with: { ref: main }
       - run: pip install pillow jsonschema
+      - name: Give the old values their source record (recheck given)
+        if: env.RECHECK != '' && env.CHANGES == ''
+        env:
+          MAX: ${{ github.event.inputs.max }}
+        run: |
+          ARGS=("$RECHECK" --max "${MAX:-6000}")
+          [ "$DRY" = "no" ] || ARGS+=(--dry)
+          python3 jobs/recheck.py "${ARGS[@]}" | tee run.log
+          { echo '### recheck'; echo '```'; cat run.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          echo "SKIP=yes" >> "$GITHUB_ENV"; echo "COMMIT=yes" >> "$GITHUB_ENV"   # no row changes to apply: the files it wrote are committed below
       - name: Renames from the saved GBIF answers
-        if: env.CHANGES == ''
+        if: env.CHANGES == '' && env.RECHECK == ''
         run: |
           python3 jobs/identity.py --renames-from data/audit/identity.json renames.json | tee renames.log
           if [ "$(python3 -c "import json;print(len(json.load(open('renames.json'))))")" = "0" ]; then echo "no renames to apply"; echo "SKIP=yes" >> "$GITHUB_ENV"; else echo "CHANGES=$(cat renames.json)" >> "$GITHUB_ENV"; fi
@@ -42,10 +55,10 @@ jobs:
           { echo '### updatespecies'; echo '```'; cat run.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
           exit "$RC"
       - name: Validate
-        if: env.DRY == 'no' && env.SKIP != 'yes'
+        if: env.DRY == 'no' && (env.SKIP != 'yes' || env.COMMIT == 'yes')
         run: python3 build/validate_data.py | tail -20
       - name: Commit and open the pull request
-        if: env.DRY == 'no' && env.SKIP != 'yes'
+        if: env.DRY == 'no' && (env.SKIP != 'yes' || env.COMMIT == 'yes')
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

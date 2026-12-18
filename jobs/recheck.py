@@ -1,0 +1,104 @@
+#!/usr/bin/env python3
+"""recheck.py about|conservation [--dry] [--max N] [--root DIR]: give the OLD values the source record the new writers give (owner 18 Dec, #1662, item #1792).
+about: each Wikipedia sentence in data/species/about.json is read again. Still the start of the page's introduction: its revision and today's date go into
+  data/species/about_source.json (lib/speciessource.py). Different, or no page: NOT overwritten, listed in data/audit/about_recheck.json for a person. The same read also checks that
+  each species row's name appears in its page (title or introduction); the others are listed in data/audit/name_recheck.json.
+conservation: each status in data/species/conservation.json is asked of Wikidata again (as jobs/conservation.py). Same: its `at` is today. Different or gone: NOT overwritten, listed in data/audit/conservation_recheck.json.
+Resumable: only values with no revision / no date are read, at most --max a run. --dry writes nothing and prints the counts and up to 10 examples of each kind."""
+import json, os, sys, time, urllib.parse
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
+sys.path.insert(0, os.path.join(ROOT, 'lib')); sys.path.insert(0, os.path.join(ROOT, 'build')); sys.path.insert(0, HERE)
+import speciessource as ss
+
+def _norm(t): return ' '.join((t or '').split())
+
+def _load(path, default):
+    return json.load(open(path, encoding='utf-8')) if os.path.exists(path) else default
+
+def _save(path, d):
+    os.makedirs(os.path.dirname(path), exist_ok=True); tmp = path + '.tmp'
+    with open(tmp, 'w', encoding='utf-8') as f: json.dump(d, f, ensure_ascii=False, indent=0, sort_keys=True); f.flush(); os.fsync(f.fileno())
+    os.replace(tmp, path)
+
+URL = 'https://en.wikipedia.org/w/api.php?action=query&prop=extracts|revisions&rvprop=ids&exintro=1&explaintext=1&exlimit=20&redirects=1&format=json&titles='
+
+def recheck_about(root, get, today, limit=0, dry=True, rows=None):
+    """(counts, examples). `get` is the polite client's get; `rows` is the species table {sid: row} (default: read from root)."""
+    import species
+    rows = species.table(root) if rows is None else rows
+    about = _load(os.path.join(root, 'data', 'species', 'about.json'), {}); have = _load(ss.path(root), {})
+    todo = [t for t in sorted(about) if not isinstance((have.get(t) or {}).get('rev'), int)]
+    if limit: todo = todo[:limit]
+    names = {}
+    for sid, r in rows.items():
+        if r.get('wiki') and r.get('name'): names.setdefault(r['wiki'], []).append((sid, r['name']))
+    counts = {'same': 0, 'differs': 0, 'no page': 0, 'no answer': 0, 'name not in page': 0}; ex = {k: [] for k in counts}
+    stamps, flagged, badnames = {}, {}, {}
+    for i in range(0, len(todo), 20):
+        b = todo[i:i + 20]; d = get(URL + urllib.parse.quote('|'.join(b)))
+        q = (d or {}).get('query')
+        if not q:
+            counts['no answer'] += len(b); continue
+        redir = {}
+        for k in ('normalized', 'redirects'):
+            for r in q.get(k, []): redir[r['from']] = r['to']
+        pages = {p['title']: p for p in q.get('pages', {}).values()}
+        for t in b:
+            y = t
+            while y in redir and redir[y] != y: y = redir[y]
+            p = pages.get(y)
+            if not p or 'missing' in p:
+                counts['no page'] += 1; flagged[t] = {'why': 'no page', 'stored': about[t][:120]}; ex['no page'].append(t); continue
+            intro = _norm(p.get('extract')); rev = ((p.get('revisions') or [{}])[0]).get('revid')
+            if not isinstance(rev, int):
+                counts['no answer'] += 1; continue
+            if intro.startswith(_norm(about[t])) and _norm(about[t]):   # the stored first sentences are still the start of the introduction
+                counts['same'] += 1; stamps[t] = rev
+                for sid, name in names.get(t, []):
+                    if name.lower() not in (y + ' ' + intro).lower(): counts['name not in page'] += 1; badnames[sid] = {'name': name, 'page': t, 'at': today}; ex['name not in page'].append('%s: %s' % (t, name))
+            else:
+                counts['differs'] += 1; flagged[t] = {'why': 'differs', 'stored': about[t][:160], 'now': intro[:160], 'rev': rev}; ex['differs'].append(t)
+    if not dry:
+        ss.stamp_many(root, stamps, today)
+        a = os.path.join(root, 'data', 'audit', 'about_recheck.json'); cur = _load(a, {}); cur.update(flagged); _save(a, {t: dict(v, at=today) for t, v in cur.items()})
+        n = os.path.join(root, 'data', 'audit', 'name_recheck.json'); cur = _load(n, {}); cur.update(badnames); _save(n, cur)
+    return counts, ex
+
+def recheck_conservation(root, ask, today, limit=0, dry=True, rows=None, pause=2):
+    """ask(latin names) -> SPARQL bindings or None (jobs/conservation.sparql(query(...)))."""
+    import species, conservation as cv
+    rows = species.table(root) if rows is None else rows
+    f = os.path.join(root, 'data', 'species', 'conservation.json'); cons = _load(f, {})
+    todo = [s for s in sorted(cons) if not cons[s].get('at') and s in rows]
+    if limit: todo = todo[:limit]
+    counts = {'same': 0, 'differs': 0, 'gone': 0, 'no answer': 0}; ex = {k: [] for k in counts}; flagged = {}
+    for i in range(0, len(todo), 150):
+        b = todo[i:i + 150]; got = ask([rows[s].get('latin') or rows[s]['name'] for s in b])
+        if got is None: counts['no answer'] += len(b); continue
+        found = cv.parse(got)
+        for s in b:
+            now = found.get((rows[s].get('latin') or rows[s]['name']).lower())
+            if now == {k: cons[s].get(k) for k in ('c', 'q')}: counts['same'] += 1; cons[s] = dict(cons[s], at=today)
+            elif now is None: counts['gone'] += 1; flagged[s] = {'why': 'Wikidata has no status now', 'stored': {k: cons[s].get(k) for k in ('c', 'q')}}; ex['gone'].append(s)
+            else: counts['differs'] += 1; flagged[s] = {'why': 'differs', 'stored': {k: cons[s].get(k) for k in ('c', 'q')}, 'now': now}; ex['differs'].append(s)
+        time.sleep(pause)   # polite to Wikidata between batches
+    if not dry:
+        with open(f, 'w', encoding='utf-8') as h: json.dump(dict(sorted(cons.items())), h, indent=1, ensure_ascii=False)   # the writer's own layout (jobs/conservation.py: indent 1)
+        a = os.path.join(root, 'data', 'audit', 'conservation_recheck.json'); cur = _load(a, {}); cur.update(flagged); _save(a, {k: dict(v, at=today) for k, v in cur.items()})
+    return counts, ex
+
+def main(argv):
+    args = [a for a in argv if not a.startswith('--')]; dry = '--dry' in argv
+    mx = int(argv[argv.index('--max') + 1]) if '--max' in argv else 0; mode = args[0] if args else ''
+    root = argv[argv.index('--root') + 1] if '--root' in argv else ROOT; today = time.strftime('%Y-%m-%d', time.gmtime())
+    if mode == 'about':
+        import wm; counts, ex = recheck_about(root, wm.get, today, mx, dry)
+    elif mode == 'conservation':
+        import conservation as cv; counts, ex = recheck_conservation(root, lambda names: cv.sparql(cv.query(names)), today, mx, dry)
+    else: print(__doc__); return 2
+    print('%s recheck%s: %s' % (mode, ' (dry run, nothing written)' if dry else '', ', '.join('%d %s' % (v, k) for k, v in counts.items())))
+    for k, v in ex.items():
+        for e in v[:10]: print('  %s: %s' % (k, e))
+    return 0
+
+if __name__ == '__main__': sys.exit(main(sys.argv[1:]))
