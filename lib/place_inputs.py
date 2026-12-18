@@ -16,7 +16,7 @@ STORY_RECORD_LIMIT = 342   # P6: places with a story and no record of the resear
 PIN_UNKNOWN_LIMIT = 400   # places whose map point source was recorded as `unknown` (jobs/pinsources.py checked three ways and none confirmed it; owner 17 Dec, #1662): a ratchet, lowered as they get sources
 PIN_SOURCE_LIMIT = 1538   # places with no record of where their map point came from (owner 15 Dec, #1662): a ratchet, lowered as pins get sources; a new place always has one
 NO_EVIDENCE_LIMIT = 1777   # owner 13 Dec ("tighten the validator"): species a place had when its baseline was stamped and that have no area evidence (no GBIF record near the place). 1,817 today across main and pilot (1,393 on main); a ratchet like STORY_RECORD_LIMIT: removals and evidence runs lower it (lower this number in the same pull request), a count above it fails, so no new unrecorded species can enter as "baseline".
-BARE_EVIDENCE_LIMIT = 36   # area entries that are the bare word `search` (no record behind them): 36 today, they only fall; a bare `gbif` is refused outright (it names no record), only `gbif:<key>:<shape>:<occurrence id>` or an en.wikipedia.org address counts
+BARE_EVIDENCE_LIMIT = 0   # area entries that are the bare word `search` (no record behind them): none today (#1519), so a data pull request that leaves one fails; a bare `gbif` is refused outright (it names no record), only `gbif:<key>:<shape>:<occurrence id>` or an en.wikipedia.org address counts
 
 
 def digest(obj):
@@ -192,8 +192,17 @@ def evidence_counts(root=ROOT, only=None):
     out['species'] = len(seen); return out
 
 
+def prune_area(r):
+    """Area evidence names species the place has (#1519): an entry for a species that no node of the place names any more (a row renamed to a uid, a species dropped or held) is a record about nothing, and a bare `search` among them counted against the limit. Removed whenever the records are written."""
+    for pid, e in places(r.root):
+        a = (r.recs.get(pid) or {}).get('area')
+        if isinstance(a, dict):
+            have = set(species_of(e))
+            for k in [k for k in a if k not in have]: del a[k]
+
+
 def stamp(root=ROOT):
-    r = PlaceInputs(root); before = json.dumps(r.recs, sort_keys=True); changed = r.stamp_webs()
+    r = PlaceInputs(root); before = json.dumps(r.recs, sort_keys=True); changed = r.stamp_webs(); prune_area(r)
     if json.dumps(r.recs, sort_keys=True) != before or not os.path.isdir(os.path.join(root, *DIR)): r.commit()
     return changed
 
