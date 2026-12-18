@@ -504,3 +504,5 @@ Done 10 Nov: #591 (#596); #303 and #558 were already done and closed; #406 step 
 - **18 Dec, #1794 trial:** `jobs/outlineids.py` and the read-only workflow `readonly-outlineids` (owner-merged) re-ask PAD-US (rows for the stored unit name) and OpenStreetMap/Wikidata (same lookup as the outline job, compared with the stored outline) for a sample, to see whether the exact record can be found before anything is written.
 
 - **18 Dec, #1802 stage 1 (code):** a species row can now carry `aboutFrom` = {title, rev, at}: the page, revision and day its sentence was read from. `build/species.py about` sets it from `about_source.json`; `speciessource.row_errors` fails one that is wrong. A data run fills the 4,990 stamped rows next; `about_source.json` is retired only after the writers write rows directly.
+
+- **18 Dec, #1802 stage 1 data fill:** `jobs/recheck.py fill` (no network; workflow `data-updatespecies` input `recheck=fill`) sets `aboutFrom` on species rows only. The build step `species.py about` is NOT used for it: run on the whole table it rewrites 4,804 files and strips the sentence from a non-species row (phosphorus).

@@ -87,12 +87,30 @@ def recheck_conservation(root, ask, today, limit=0, dry=True, rows=None, pause=2
         a = os.path.join(root, 'data', 'audit', 'conservation_recheck.json'); cur = _load(a, {}); cur.update(flagged); _save(a, {k: dict(v, at=today) for k, v in cur.items()})
     return counts, ex
 
+def fill_about_from(root, dry=True, rows=None):
+    """Sets `aboutFrom` {title, rev, at} on every species row that has a sentence and whose Wikipedia page has a stamp in about_source.json (#1802 stage 1). No network. Only that field changes; a row
+    that already says the same is left alone. Returns (changed, no stamp, no sentence)."""
+    import species
+    rows = species.table(root) if rows is None else rows; stamps = (ss._load(root, 'data', 'species', 'about_source.json') or {}); changed = nostamp = nosentence = 0
+    for sid, r in sorted(rows.items()):
+        if r.get('sk') not in ('taxon', 'group'): continue
+        if not r.get('about'): nosentence += 1; continue
+        st = stamps.get(r.get('wiki')) or {}
+        if not (isinstance(st.get('rev'), int) and st.get('at')): nostamp += 1; continue
+        want = {'title': r['wiki'], 'rev': st['rev'], 'at': st['at']}
+        if r.get('aboutFrom') == want: continue
+        changed += 1
+        if not dry: r['aboutFrom'] = want; species.write_row(r)
+    return changed, nostamp, nosentence
+
 def main(argv):
     args = [a for a in argv if not a.startswith('--')]; dry = '--dry' in argv
     mx = int(argv[argv.index('--max') + 1]) if '--max' in argv else 0; mode = args[0] if args else ''
     root = argv[argv.index('--root') + 1] if '--root' in argv else ROOT; today = time.strftime('%Y-%m-%d', time.gmtime())
     if mode == 'about':
         import wm; counts, ex = recheck_about(root, wm.get, today, mx, dry)
+    elif mode == 'fill':
+        c, n, e = fill_about_from(root, dry); print('about source in rows%s: %d rows set, %d with no revision yet, %d with no sentence' % (' (dry run, nothing written)' if dry else '', c, n, e)); return 0
     elif mode == 'conservation':
         import conservation as cv; counts, ex = recheck_conservation(root, lambda names: cv.sparql(cv.query(names)), today, mx, dry)
     else: print(__doc__); return 2
