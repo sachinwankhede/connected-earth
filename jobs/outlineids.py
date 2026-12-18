@@ -51,7 +51,44 @@ def report(out):
     return '\n'.join(lines)
 
 
-if __name__ == '__main__':
+def oid_of(page):
+    """The exact id inside a source page: `R9450443` from a Nominatim details link, `Q9648` from a Wikidata link; None for anything else."""
+    import re
+    m = re.search(r'osmtype=([NWR])&osmid=(\d+)', page or '')
+    if m: return m.group(1) + m.group(2)
+    m = re.search(r'wikidata\.org/wiki/(Q\d+)$', page or '')
+    return m.group(1) if m else None
+
+
+def backfill(root, finder, today, dry=True, limit=200):
+    """Stores `oid` on every OpenStreetMap or Wikidata outline record that has no page or id, when the source gives back the stored outline (same number of points). One that differs is listed in
+    data/audit/outline_recheck.json for a person and never changed (an official or changed source is a decision, #1662). `finder(place)` is bounds_more.outline_for. Returns (stored, differs, none)."""
+    recs = orc.OutlineRecords(root); places = {e['id']: e for e in bm.places(root, want=tuple(recs.recs))}; stored = []; differs = []; none = []
+    for pid, e in sorted(recs.recs.items()):
+        if e.get('source') not in ('osm', 'wikidata') or e.get('page') or e.get('oid'): continue
+        if len(stored) + len(differs) + len(none) >= limit: break
+        pl = places.get(pid)
+        packed, src, page = finder(pl) if pl else (None, None, None); oid = oid_of(page)
+        o = json.load(open(os.path.join(root, 'data', 'outlines', pid + '.json')))
+        if not packed or not oid or src != e['source']: none.append(pid); continue
+        if npoints(packed) != npoints(o.get('r')): differs.append({'id': pid, 'stored_points': npoints(o.get('r')), 'found_points': npoints(packed), 'oid': oid}); continue
+        e['oid'] = oid; e['checkedAt'] = today; stored.append(pid); time.sleep(0 if dry else 1.2)
+    if not dry:
+        recs.commit()
+        if differs:
+            f = os.path.join(root, 'data', 'audit', 'outline_recheck.json'); os.makedirs(os.path.dirname(f), exist_ok=True)
+            old = json.load(open(f)) if os.path.exists(f) else {}
+            for d in differs: old[d['id']] = d
+            json.dump(old, open(f, 'w'), indent=1, sort_keys=True)
+    return stored, differs, none
+
+
+if __name__ == '__main__' and sys.argv[1:2] == ['backfill']:
+    import datetime
+    ap = argparse.ArgumentParser(); ap.add_argument('cmd'); ap.add_argument('--dry', action='store_true'); ap.add_argument('--max', type=int, default=200)
+    a = ap.parse_args(); st, di, no = backfill(ROOT, bm.outline_for, datetime.date.today().isoformat(), a.dry, a.max)
+    print('outline ids: %d stored, %d differ (listed), %d not found' % (len(st), len(di), len(no))); [print('  differs:', d['id']) for d in di]; [print('  none:', p) for p in no]
+elif __name__ == '__main__':
     ap = argparse.ArgumentParser(); ap.add_argument('--n-padus', type=int, default=40); ap.add_argument('--n-other', type=int, default=40); ap.add_argument('--seed', type=int, default=1); ap.add_argument('--out')
     a = ap.parse_args(); res = run(ROOT, a.n_padus, a.n_other, a.seed); print(report(res))
     if a.out: json.dump(res, open(a.out, 'w'), indent=1)

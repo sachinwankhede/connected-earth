@@ -15,4 +15,33 @@ class Report(unittest.TestCase):
         self.assertEqual(oi.npoints([[0, 0, 1, 1], [2, 2]]), 3); self.assertEqual(oi.npoints(None), 0)
 
 
+class Backfill(unittest.TestCase):
+    def tree(self):
+        import json, tempfile
+        d = tempfile.mkdtemp()
+        for p in ('data/outlines', 'data/places'): os.makedirs(os.path.join(d, p))
+        recs = {}
+        for pid, src in (('aa', 'osm'), ('bb', 'osm'), ('cc', 'wikidata')):
+            json.dump({'n': pid, 'r': [[0, 0, 1, 1, 2, 2]], 's': src}, open(os.path.join(d, 'data/outlines', pid + '.json'), 'w'))
+            json.dump({'id': pid, 'name': pid.upper(), 'lat': 1.0, 'lon': 2.0, 'park': True}, open(os.path.join(d, 'data/places', pid + '.json'), 'w'))
+            recs[pid] = {'source': src, 'licence': 'x', 'built': '2026-01-01', 'checkedAt': '2026-01-01'}
+        json.dump(recs, open(os.path.join(d, 'data/outline_records.json'), 'w')); return d
+
+    def test_stores_same_and_lists_different(self):
+        import json
+        d = self.tree()
+        def finder(pl):
+            if pl['id'] == 'aa': return [[0, 0, 1, 1, 2, 2]], 'osm', 'https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=77'
+            if pl['id'] == 'bb': return [[0, 0, 1, 1]], 'osm', 'https://nominatim.openstreetmap.org/ui/details.html?osmtype=W&osmid=5'
+            return None, None, None
+        st, di, no = oi.backfill(d, finder, '2026-12-18', dry=False)
+        self.assertEqual((st, [x['id'] for x in di], no), (['aa'], ['bb'], ['cc']))
+        recs = json.load(open(os.path.join(d, 'data/outline_records.json')))
+        self.assertEqual(recs['aa']['oid'], 'R77'); self.assertNotIn('oid', recs['bb'])
+        self.assertIn('bb', json.load(open(os.path.join(d, 'data/audit/outline_recheck.json'))))
+
+    def test_oid_of(self):
+        self.assertEqual(oi.oid_of('https://www.wikidata.org/wiki/Q9648'), 'Q9648'); self.assertIsNone(oi.oid_of('https://example.com'))
+
+
 if __name__ == '__main__': unittest.main()

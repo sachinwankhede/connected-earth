@@ -9,6 +9,8 @@ on:
   workflow_dispatch:
     inputs:
       ids: { description: "Place ids, space-separated. Blank = every US park without an outline", default: "" }
+      backfill: { description: "yes = instead of fetching missing outlines, store the exact source id (oid) of OpenStreetMap and Wikidata outlines that have none (#1794); outlines that differ are only listed", default: "no" }
+      max: { description: "backfill: at most this many outlines a run", default: "200" }
 permissions:
   contents: write
   pull-requests: write
@@ -33,11 +35,14 @@ jobs:
         with: { node-version: 22, cache: npm }
       - if: steps.open.outputs.n == '0'
         run: npm ci
+      - name: Store the exact source ids of old outlines (backfill)
+        if: steps.open.outputs.n == '0' && github.event.inputs.backfill == 'yes'
+        run: python3 jobs/outlineids.py backfill --max "${{ github.event.inputs.max || '200' }}" | tee outlines_backfill.log
       - name: Fetch the missing outlines from PAD-US (US parks)
-        if: steps.open.outputs.n == '0'
+        if: steps.open.outputs.n == '0' && github.event.inputs.backfill != 'yes'
         run: python3 jobs/bounds.py ${{ github.event.inputs.ids }} | tee outlines.log
       - name: Try Wikidata and OpenStreetMap for the rest (and record every outline)
-        if: steps.open.outputs.n == '0'
+        if: steps.open.outputs.n == '0' && github.event.inputs.backfill != 'yes'
         run: python3 jobs/bounds_more.py ${{ github.event.inputs.ids }} | tee outlines_more.log
       - name: Record sighting evidence and hold what has none, for the places that just gained an outline
         if: steps.open.outputs.n == '0'
@@ -70,7 +75,7 @@ jobs:
           git stash -q -u -- jobs/reports/outlines_missing.md; git checkout -q -B data/outlines-report; git stash pop -q
           git add -f jobs/reports/outlines_missing.md; git commit -qm "Places without an outline" || true; git push -q -f origin data/outlines-report
           git checkout -q -B "$BR" origin/main 2>/dev/null || git checkout -q -B "$BR" main
-          git add -A -- data/outlines
+          git add -A -- data/outlines data/outline_records.json data/audit/outline_recheck.json
           if git diff --cached --quiet; then echo "No new outlines (a weekly run that finds none opens no pull request; the misses are tried again after their delay)."; exit 0; fi
           N=$(git diff --cached --name-only | wc -l)
           git add -A -- data photos

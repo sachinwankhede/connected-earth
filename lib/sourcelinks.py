@@ -12,6 +12,8 @@ RULES = {
     'gbif-species': (re.compile(r'^\d+$'), lambda i: 'https://www.gbif.org/species/%s' % i),
     'wikidata': (re.compile(r'^Q\d+$'), lambda i: 'https://www.wikidata.org/wiki/%s' % i),
     'wikipedia-title': (re.compile(r'^\S.*$'), lambda i: 'https://en.wikipedia.org/wiki/%s' % urllib.parse.quote(i.replace(' ', '_'), safe='_(),:\'!*-.')),
+    'osm-feature': (re.compile(r'^[NWR]\d+$'), lambda i: 'https://nominatim.openstreetmap.org/ui/details.html?osmtype=%s&osmid=%s' % (i[0], i[1:])),
+    'padus-unit': (re.compile(r'^\S.*$'), lambda i: __import__('outline_records').padus_page(i)),
     'wikipedia-revision': (re.compile(r'^\d+$'), lambda i: 'https://en.wikipedia.org/w/index.php?oldid=%s' % i),
 }
 
@@ -26,6 +28,26 @@ def evidence_link(e):
     if isinstance(e, str) and e.startswith('http'): return e
     p = e.split(':') if isinstance(e, str) else []
     return link('gbif-occurrence', p[3]) if len(p) == 4 and p[0] == 'gbif' and link('gbif-species', p[1]) else None
+
+OUTLINE_UNLINKED_LIMIT = 121   # outline records (OpenStreetMap 114, Wikidata 7) with no exact record id yet (18 Dec, #1794): a ratchet, lowered by the backfill job; a new outline always stores its page or id
+
+def outline_link(rec, outline):
+    """The link of one outline's source: PAD-US by the unit name the outline file holds (`n`), OpenStreetMap and Wikidata by the record's `oid` (or the page a newer record stores), the ecoregion set by its page. None when it has none."""
+    src = (rec or {}).get('source')
+    if src == 'padus': return link('padus-unit', (outline or {}).get('n'))
+    if rec.get('page'): return rec['page']
+    if src == 'osm': return link('osm-feature', rec.get('oid'))
+    if src == 'wikidata': return link('wikidata', rec.get('oid'))
+    return None
+
+def outlines_unlinked(root):
+    """Ids of outline records whose source has no link."""
+    recs = _load(root, 'data', 'outline_records.json') or {}; out = []
+    for pid, rec in sorted(recs.items()):
+        if not isinstance(rec, dict) or not rec.get('source'): continue
+        o = _load(root, 'data', 'outlines', pid + '.json')
+        if not outline_link(rec, o): out.append(pid)
+    return out
 
 def _load(root, *p):
     f = os.path.join(root, *p)
@@ -44,6 +66,8 @@ def check(root):
     # a hand-written entry (src manual, a rank-level decision) has no GBIF key by design; its note is not a link, a gap the audit counts (#1662)
     for sid, v in sorted((_load(root, 'data', 'species', 'taxonomy.json') or {}).items()):
         if v.get('src') != 'manual' and not link('gbif-species', v.get('key')): errs.append('taxonomy %s: GBIF key %r has no link rule' % (sid, v.get('key')))
+    un = outlines_unlinked(root)
+    if len(un) > OUTLINE_UNLINKED_LIMIT: errs.append('%d outline records have no link to their source, over the limit of %d (#1794), first %s: the job that wrote them must store the page or the exact id (oid)' % (len(un), OUTLINE_UNLINKED_LIMIT, un[0]))
     return errs[:50]
 
 if __name__ == '__main__':
