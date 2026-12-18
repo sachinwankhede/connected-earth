@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Dicerca divaricata, also known as the flatheaded hardwood borer, is a species of black coloured beetle from subfamily Chrysochroinae found in North America.",
- "was": "dicerca-divaricata"
+ "was": "dicerca-divaricata",
+ "aboutFrom": {
+  "title": "Dicerca divaricata",
+  "rev": 1213631954,
+  "at": "2026-12-18"
+ }
 }

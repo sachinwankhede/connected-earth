@@ -9,5 +9,10 @@
  "sid": "4bjrkmmn",
  "sk": "taxon",
  "src": "legacy",
- "was": "ducula-pacifica"
+ "was": "ducula-pacifica",
+ "aboutFrom": {
+  "title": "Pacific imperial pigeon",
+  "rev": 1347770342,
+  "at": "2026-12-18"
+ }
 }

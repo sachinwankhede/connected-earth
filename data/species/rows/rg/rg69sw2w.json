@@ -9,5 +9,10 @@
  "sid": "rg69sw2w",
  "sk": "taxon",
  "src": "legacy",
- "was": "papilio-palamedes"
+ "was": "papilio-palamedes",
+ "aboutFrom": {
+  "title": "Papilio palamedes",
+  "rev": 1347304144,
+  "at": "2026-12-18"
+ }
 }

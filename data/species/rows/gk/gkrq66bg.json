@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "mullidae",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Goatfish",
+  "rev": 1365384705,
+  "at": "2026-12-18"
+ }
 }

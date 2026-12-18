@@ -9,5 +9,10 @@
  "sid": "j5rhr8pd",
  "sk": "taxon",
  "src": "legacy",
- "was": "lilium-columbianum"
+ "was": "lilium-columbianum",
+ "aboutFrom": {
+  "title": "Lilium columbianum",
+  "rev": 1299348561,
+  "at": "2026-12-18"
+ }
 }

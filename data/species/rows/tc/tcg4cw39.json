@@ -9,5 +9,10 @@
  "sid": "tcg4cw39",
  "sk": "taxon",
  "src": "legacy",
- "was": "apocynum-androsaemifolium"
+ "was": "apocynum-androsaemifolium",
+ "aboutFrom": {
+  "title": "Apocynum androsaemifolium",
+  "rev": 1372410124,
+  "at": "2026-12-18"
+ }
 }

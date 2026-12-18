@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The fin whale, also known as the finback whale or common rorqual, is a species of baleen whale and the second-longest cetacean after the blue whale.",
- "was": "balaenoptera-physalus"
+ "was": "balaenoptera-physalus",
+ "aboutFrom": {
+  "title": "Balaenoptera physalus",
+  "rev": 1390414634,
+  "at": "2026-12-18"
+ }
 }

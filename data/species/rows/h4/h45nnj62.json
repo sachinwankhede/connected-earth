@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Smilax maritima is a North American species of plants native to the south-eastern United States from Texas to North Carolina.",
- "was": "smilax-maritima"
+ "was": "smilax-maritima",
+ "aboutFrom": {
+  "title": "Smilax maritima",
+  "rev": 1304866425,
+  "at": "2026-12-18"
+ }
 }

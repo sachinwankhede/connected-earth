@@ -9,5 +9,10 @@
  "sid": "rkmddrdz",
  "sk": "taxon",
  "src": "legacy",
- "was": "mycteria-americana"
+ "was": "mycteria-americana",
+ "aboutFrom": {
+  "title": "Wood stork",
+  "rev": 1387344153,
+  "at": "2026-12-18"
+ }
 }

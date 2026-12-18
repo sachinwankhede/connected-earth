@@ -9,5 +9,10 @@
  "sid": "mck2xcdx",
  "sk": "taxon",
  "src": "legacy",
- "was": "collinsia-verna"
+ "was": "collinsia-verna",
+ "aboutFrom": {
+  "title": "Collinsia verna",
+  "rev": 1297740748,
+  "at": "2026-12-18"
+ }
 }

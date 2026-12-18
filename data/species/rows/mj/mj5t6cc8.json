@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Oplismenus hirtellus, commonly known as basket grass, is a species of flowering perennial plant from the family Poaceae that can be found on every continent in the world except Antarctica, growing…",
- "was": "oplismenus-hirtellus"
+ "was": "oplismenus-hirtellus",
+ "aboutFrom": {
+  "title": "Oplismenus hirtellus",
+  "rev": 1318441814,
+  "at": "2026-12-18"
+ }
 }

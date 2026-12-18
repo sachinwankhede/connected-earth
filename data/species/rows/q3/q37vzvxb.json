@@ -9,5 +9,10 @@
  "sid": "q37vzvxb",
  "sk": "taxon",
  "src": "legacy",
- "was": "phoenix-dactylifera"
+ "was": "phoenix-dactylifera",
+ "aboutFrom": {
+  "title": "Phoenix dactylifera",
+  "rev": 1391478678,
+  "at": "2026-12-18"
+ }
 }

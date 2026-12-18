@@ -9,5 +9,10 @@
  "sid": "5g9drkzg",
  "sk": "taxon",
  "src": "legacy",
- "was": "neophron-percnopterus"
+ "was": "neophron-percnopterus",
+ "aboutFrom": {
+  "title": "Egyptian vulture",
+  "rev": 1390086575,
+  "at": "2026-12-18"
+ }
 }

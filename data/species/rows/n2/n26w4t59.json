@@ -9,5 +9,10 @@
  "sid": "n26w4t59",
  "sk": "taxon",
  "src": "legacy",
- "was": "cricetus-cricetus"
+ "was": "cricetus-cricetus",
+ "aboutFrom": {
+  "title": "European hamster",
+  "rev": 1389667717,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "equus-ferus-caballus"
+ "was": "equus-ferus-caballus",
+ "aboutFrom": {
+  "title": "Camargue horse",
+  "rev": 1379473800,
+  "at": "2026-12-18"
+ }
 }

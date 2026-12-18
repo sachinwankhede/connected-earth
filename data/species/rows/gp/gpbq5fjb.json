@@ -9,5 +9,10 @@
  "sid": "gpbq5fjb",
  "sk": "taxon",
  "src": "legacy",
- "was": "aquilegia-micrantha"
+ "was": "aquilegia-micrantha",
+ "aboutFrom": {
+  "title": "Aquilegia micrantha",
+  "rev": 1370371222,
+  "at": "2026-12-18"
+ }
 }

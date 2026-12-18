@@ -9,5 +9,10 @@
  "sid": "fqxrsndz",
  "sk": "taxon",
  "src": "legacy",
- "was": "colophospermum-mopane"
+ "was": "colophospermum-mopane",
+ "aboutFrom": {
+  "title": "Colophospermum mopane",
+  "rev": 1349497910,
+  "at": "2026-12-18"
+ }
 }

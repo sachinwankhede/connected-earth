@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The California deermouse or California mouse is a species of rodent in the subfamily Neotominae in the family Cricetidae.",
- "was": "peromyscus-californicus"
+ "was": "peromyscus-californicus",
+ "aboutFrom": {
+  "title": "Peromyscus californicus",
+  "rev": 1364275785,
+  "at": "2026-12-18"
+ }
 }

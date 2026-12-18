@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The California gull is a medium-sized gull, smaller on average than the herring gull, but larger on average than the ring-billed gull (though it may overlap in size with both).",
- "was": "larus-californicus"
+ "was": "larus-californicus",
+ "aboutFrom": {
+  "title": "Larus californicus",
+  "rev": 1382255618,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "43vxjsrh",
  "sk": "taxon",
  "src": "legacy",
- "was": "silene-csereii"
+ "was": "silene-csereii",
+ "aboutFrom": {
+  "title": "Silene csereii",
+  "rev": 1239626190,
+  "at": "2026-12-18"
+ }
 }

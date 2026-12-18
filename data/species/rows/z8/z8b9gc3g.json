@@ -9,5 +9,10 @@
  "sid": "z8b9gc3g",
  "sk": "taxon",
  "src": "legacy",
- "was": "typha-latifolia"
+ "was": "typha-latifolia",
+ "aboutFrom": {
+  "title": "Typha latifolia",
+  "rev": 1355949823,
+  "at": "2026-12-18"
+ }
 }

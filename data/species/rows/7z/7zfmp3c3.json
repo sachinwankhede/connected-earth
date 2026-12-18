@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Psychotria nervosa, also known as Seminole balsamo or wild coffee, is a shade tolerant medium-sized shrub native to Florida as well as the West Indies and Central and South America.",
- "was": "psychotria-nervosa"
+ "was": "psychotria-nervosa",
+ "aboutFrom": {
+  "title": "Psychotria nervosa",
+  "rev": 1379099832,
+  "at": "2026-12-18"
+ }
 }

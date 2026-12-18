@@ -9,5 +9,10 @@
  "sid": "r32x9xbr",
  "sk": "taxon",
  "src": "legacy",
- "was": "rupicapra-rupicapra"
+ "was": "rupicapra-rupicapra",
+ "aboutFrom": {
+  "title": "Chamois",
+  "rev": 1391086503,
+  "at": "2026-12-18"
+ }
 }

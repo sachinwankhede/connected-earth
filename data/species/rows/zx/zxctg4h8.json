@@ -9,5 +9,10 @@
  "sid": "zxctg4h8",
  "sk": "taxon",
  "src": "legacy",
- "was": "euphorbia-missurica"
+ "was": "euphorbia-missurica",
+ "aboutFrom": {
+  "title": "Euphorbia missurica",
+  "rev": 1301294702,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Trifolium campestre, commonly known as hop trefoil, field clover and low hop clover, is a species of flowering plant native to Europe, North Africa, Macaronesia and western Asia.",
- "was": "trifolium-campestre"
+ "was": "trifolium-campestre",
+ "aboutFrom": {
+  "title": "Trifolium campestre",
+  "rev": 1386526539,
+  "at": "2026-12-18"
+ }
 }

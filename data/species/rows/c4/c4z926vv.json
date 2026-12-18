@@ -11,5 +11,10 @@
  "stage": "pilot",
  "tl": 2,
  "was": "tor-putitora",
- "wiki": "Tor putitora"
+ "wiki": "Tor putitora",
+ "aboutFrom": {
+  "title": "Tor putitora",
+  "rev": 1387852747,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex cumberlandensis is a tussock-forming species of perennial sedge in the family Cyperaceae. It is native to eastern parts of the United States.",
- "was": "carex-cumberlandensis"
+ "was": "carex-cumberlandensis",
+ "aboutFrom": {
+  "title": "Carex cumberlandensis",
+  "rev": 1292247868,
+  "at": "2026-12-18"
+ }
 }

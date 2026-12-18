@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Valgus canaliculatus is a species of scarab beetle in the family Scarabaeidae. It is found in North America.",
- "was": "valgus-canaliculatus"
+ "was": "valgus-canaliculatus",
+ "aboutFrom": {
+  "title": "Valgus canaliculatus",
+  "rev": 1374451806,
+  "at": "2026-12-18"
+ }
 }

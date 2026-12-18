@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Smilax auriculata is a North American plant species native to the Bahamas, the Turks and Caicos Islands, and the southeastern United States.",
- "was": "smilax-auriculata"
+ "was": "smilax-auriculata",
+ "aboutFrom": {
+  "title": "Smilax auriculata",
+  "rev": 1390341724,
+  "at": "2026-12-18"
+ }
 }

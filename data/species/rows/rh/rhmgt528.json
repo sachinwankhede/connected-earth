@@ -9,5 +9,10 @@
  "sid": "rhmgt528",
  "sk": "taxon",
  "src": "legacy",
- "was": "lanius-excubitor"
+ "was": "lanius-excubitor",
+ "aboutFrom": {
+  "title": "Great grey shrike",
+  "rev": 1389475607,
+  "at": "2026-12-18"
+ }
 }

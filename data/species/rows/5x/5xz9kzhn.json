@@ -11,5 +11,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "nothofagus",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Nothofagus",
+  "rev": 1388812056,
+  "at": "2026-12-18"
+ }
 }

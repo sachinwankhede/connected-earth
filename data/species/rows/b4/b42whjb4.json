@@ -9,5 +9,10 @@
  "sid": "b42whjb4",
  "sk": "taxon",
  "src": "legacy",
- "was": "dianthera-americana"
+ "was": "dianthera-americana",
+ "aboutFrom": {
+  "title": "Dianthera americana",
+  "rev": 1339186402,
+  "at": "2026-12-18"
+ }
 }

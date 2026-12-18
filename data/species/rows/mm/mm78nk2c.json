@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Desmanthus illinoensis, commonly known as Illinois bundleflower, prairie-mimosa or prickleweed, is a common plant in the central and southern United States.",
- "was": "desmanthus-illinoensis"
+ "was": "desmanthus-illinoensis",
+ "aboutFrom": {
+  "title": "Desmanthus illinoensis",
+  "rev": 1344675967,
+  "at": "2026-12-18"
+ }
 }

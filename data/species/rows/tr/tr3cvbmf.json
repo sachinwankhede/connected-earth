@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Pyrrharctia isabella, the Isabella tiger moth, whose larval form is called the banded woolly bear, woolly bear, or woolly worm, occurs in the United States and throughout Canada.",
- "was": "pyrrharctia-isabella"
+ "was": "pyrrharctia-isabella",
+ "aboutFrom": {
+  "title": "Pyrrharctia isabella",
+  "rev": 1391395233,
+  "at": "2026-12-18"
+ }
 }

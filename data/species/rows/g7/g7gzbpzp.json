@@ -9,5 +9,10 @@
  "sid": "g7gzbpzp",
  "sk": "taxon",
  "src": "legacy",
- "was": "psammophylax-rhombeatus"
+ "was": "psammophylax-rhombeatus",
+ "aboutFrom": {
+  "title": "Psammophylax rhombeatus",
+  "rev": 1387341056,
+  "at": "2026-12-18"
+ }
 }

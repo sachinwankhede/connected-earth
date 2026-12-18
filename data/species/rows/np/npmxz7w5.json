@@ -9,5 +9,10 @@
  "sid": "npmxz7w5",
  "sk": "taxon",
  "src": "legacy",
- "was": "amorpha-canescens"
+ "was": "amorpha-canescens",
+ "aboutFrom": {
+  "title": "Amorpha canescens",
+  "rev": 1382032983,
+  "at": "2026-12-18"
+ }
 }

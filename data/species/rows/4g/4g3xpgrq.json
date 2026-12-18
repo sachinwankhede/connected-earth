@@ -9,5 +9,10 @@
  "sid": "4g3xpgrq",
  "sk": "taxon",
  "src": "legacy",
- "was": "arctostaphylos-patula"
+ "was": "arctostaphylos-patula",
+ "aboutFrom": {
+  "title": "Arctostaphylos patula",
+  "rev": 1357284249,
+  "at": "2026-12-18"
+ }
 }

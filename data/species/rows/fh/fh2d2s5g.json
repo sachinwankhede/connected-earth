@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Alnus rubra, the red alder, is a deciduous broadleaf tree native to western North America.",
- "was": "alnus-rubra"
+ "was": "alnus-rubra",
+ "aboutFrom": {
+  "title": "Alnus rubra",
+  "rev": 1389006354,
+  "at": "2026-12-18"
+ }
 }

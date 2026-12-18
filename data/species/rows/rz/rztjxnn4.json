@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Cornus racemosa, the northern swamp dogwood, gray dogwood, or panicle dogwood, is a shrubby plant native to southeastern Canada and the northeastern United States.",
- "was": "cornus-racemosa"
+ "was": "cornus-racemosa",
+ "aboutFrom": {
+  "title": "Cornus racemosa",
+  "rev": 1355294873,
+  "at": "2026-12-18"
+ }
 }

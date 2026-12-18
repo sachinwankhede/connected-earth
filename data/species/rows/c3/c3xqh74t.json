@@ -9,5 +9,10 @@
  "sid": "c3xqh74t",
  "sk": "taxon",
  "src": "legacy",
- "was": "kobus-megaceros"
+ "was": "kobus-megaceros",
+ "aboutFrom": {
+  "title": "Nile lechwe",
+  "rev": 1369395971,
+  "at": "2026-12-18"
+ }
 }

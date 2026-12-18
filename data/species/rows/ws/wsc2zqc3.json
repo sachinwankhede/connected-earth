@@ -9,5 +9,10 @@
  "sid": "wsc2zqc3",
  "sk": "taxon",
  "src": "legacy",
- "was": "bombus-fervidus"
+ "was": "bombus-fervidus",
+ "aboutFrom": {
+  "title": "Bombus fervidus",
+  "rev": 1377957426,
+  "at": "2026-12-18"
+ }
 }

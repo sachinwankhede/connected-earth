@@ -9,5 +9,10 @@
  "sid": "nqcvzwvq",
  "sk": "taxon",
  "src": "legacy",
- "was": "solidago-uliginosa"
+ "was": "solidago-uliginosa",
+ "aboutFrom": {
+  "title": "Solidago uliginosa",
+  "rev": 1147002078,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "9j8r3n36",
  "sk": "taxon",
  "src": "legacy",
- "was": "anthophora-urbana"
+ "was": "anthophora-urbana",
+ "aboutFrom": {
+  "title": "Anthophora urbana",
+  "rev": 1360362378,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The eastern kingbird is a large tyrant flycatcher native to the Americas. The bird is predominantly dark gray with white underbelly and pointed wings.",
- "was": "tyrannus-tyrannus"
+ "was": "tyrannus-tyrannus",
+ "aboutFrom": {
+  "title": "Tyrannus tyrannus",
+  "rev": 1389360816,
+  "at": "2026-12-18"
+ }
 }

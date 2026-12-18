@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "mallomys-rothschildi"
+ "was": "mallomys-rothschildi",
+ "aboutFrom": {
+  "title": "Mallomys rothschildi",
+  "rev": 1336787578,
+  "at": "2026-12-18"
+ }
 }

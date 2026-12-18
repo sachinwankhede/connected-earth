@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The common waxbill, also known as the St Helena waxbill, is a small passerine bird belonging to the estrildid finch family.",
- "was": "estrilda-astrild"
+ "was": "estrilda-astrild",
+ "aboutFrom": {
+  "title": "Estrilda astrild",
+  "rev": 1387256042,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "xns2szpt",
  "sk": "taxon",
  "src": "legacy",
- "was": "fregata-magnificens"
+ "was": "fregata-magnificens",
+ "aboutFrom": {
+  "title": "Magnificent frigatebird",
+  "rev": 1371438800,
+  "at": "2026-12-18"
+ }
 }

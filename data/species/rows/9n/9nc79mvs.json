@@ -9,5 +9,10 @@
  "sid": "9nc79mvs",
  "sk": "taxon",
  "src": "legacy",
- "was": "prionailurus-bengalensis"
+ "was": "prionailurus-bengalensis",
+ "aboutFrom": {
+  "title": "Leopard cat",
+  "rev": 1390172325,
+  "at": "2026-12-18"
+ }
 }

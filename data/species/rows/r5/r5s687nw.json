@@ -9,5 +9,10 @@
  "sid": "r5s687nw",
  "sk": "taxon",
  "src": "legacy",
- "was": "dasyurus-viverrinus"
+ "was": "dasyurus-viverrinus",
+ "aboutFrom": {
+  "title": "Eastern quoll",
+  "rev": 1379530950,
+  "at": "2026-12-18"
+ }
 }

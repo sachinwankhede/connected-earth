@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Viola sempervirens, known by the common names redwood violet and evergreen violet, is a species in the genus Viola.",
- "was": "viola-sempervirens"
+ "was": "viola-sempervirens",
+ "aboutFrom": {
+  "title": "Viola sempervirens",
+  "rev": 1390202888,
+  "at": "2026-12-18"
+ }
 }

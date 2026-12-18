@@ -9,5 +9,10 @@
  "sid": "nssbqgg9",
  "sk": "taxon",
  "src": "legacy",
- "was": "baccharis-halimifolia"
+ "was": "baccharis-halimifolia",
+ "aboutFrom": {
+  "title": "Baccharis halimifolia",
+  "rev": 1387421615,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "9hq25ntc",
  "sk": "taxon",
  "src": "legacy",
- "was": "penstemon-deaveri"
+ "was": "penstemon-deaveri",
+ "aboutFrom": {
+  "title": "Penstemon deaveri",
+  "rev": 1346095061,
+  "at": "2026-12-18"
+ }
 }

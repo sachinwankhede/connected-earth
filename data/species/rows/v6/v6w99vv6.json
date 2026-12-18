@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "schefflera",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Schefflera",
+  "rev": 1291492581,
+  "at": "2026-12-18"
+ }
 }

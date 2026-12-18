@@ -9,5 +9,10 @@
  "sid": "24kp85j8",
  "sk": "taxon",
  "src": "legacy",
- "was": "gaillardia-aristata"
+ "was": "gaillardia-aristata",
+ "aboutFrom": {
+  "title": "Gaillardia aristata",
+  "rev": 1392035629,
+  "at": "2026-12-18"
+ }
 }

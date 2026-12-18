@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lithophane hemina, the hemina pinion, is a species of cutworm or dart moth belonging to the family Noctuidae. It is found in North America.",
- "was": "lithophane-hemina"
+ "was": "lithophane-hemina",
+ "aboutFrom": {
+  "title": "Lithophane hemina",
+  "rev": 1346194281,
+  "at": "2026-12-18"
+ }
 }

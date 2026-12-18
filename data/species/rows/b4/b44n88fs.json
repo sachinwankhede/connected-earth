@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "pandanus",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Pandanus",
+  "rev": 1390907999,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "jkbfrtvb",
  "sk": "taxon",
  "src": "legacy",
- "was": "bombus-mixtus"
+ "was": "bombus-mixtus",
+ "aboutFrom": {
+  "title": "Bombus mixtus",
+  "rev": 1375360720,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "h7c9swdn",
  "sk": "taxon",
  "src": "legacy",
- "was": "populus-heterophylla"
+ "was": "populus-heterophylla",
+ "aboutFrom": {
+  "title": "Populus heterophylla",
+  "rev": 1334167435,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "7qhzp5fh",
  "sk": "taxon",
  "src": "legacy",
- "was": "croton-socotranus"
+ "was": "croton-socotranus",
+ "aboutFrom": {
+  "title": "Croton socotranus",
+  "rev": 1375391236,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "jt73d6xj",
  "sk": "taxon",
  "src": "legacy",
- "was": "galium-palustre"
+ "was": "galium-palustre",
+ "aboutFrom": {
+  "title": "Galium palustre",
+  "rev": 1349033753,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "zqfnfbx8",
  "sk": "taxon",
  "src": "legacy",
- "was": "agapostemon-texanus"
+ "was": "agapostemon-texanus",
+ "aboutFrom": {
+  "title": "Agapostemon texanus",
+  "rev": 1310140668,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "skq28ww6",
  "sk": "taxon",
  "src": "legacy",
- "was": "cyperus-papyrus"
+ "was": "cyperus-papyrus",
+ "aboutFrom": {
+  "title": "Cyperus papyrus",
+  "rev": 1382643102,
+  "at": "2026-12-18"
+ }
 }

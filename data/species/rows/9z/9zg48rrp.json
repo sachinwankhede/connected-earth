@@ -9,5 +9,10 @@
  "sid": "9zg48rrp",
  "sk": "taxon",
  "src": "legacy",
- "was": "syzygium-cumini"
+ "was": "syzygium-cumini",
+ "aboutFrom": {
+  "title": "Syzygium cumini",
+  "rev": 1387760118,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Smilax tamnoides, common name bristly greenbrier, is a North American species of plants native to the United States and Canada.",
- "was": "smilax-tamnoides"
+ "was": "smilax-tamnoides",
+ "aboutFrom": {
+  "title": "Smilax tamnoides",
+  "rev": 1335356384,
+  "at": "2026-12-18"
+ }
 }

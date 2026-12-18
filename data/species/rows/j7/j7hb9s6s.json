@@ -9,5 +9,10 @@
  "sid": "j7hb9s6s",
  "sk": "taxon",
  "src": "legacy",
- "was": "trirhabda-bacharidis"
+ "was": "trirhabda-bacharidis",
+ "aboutFrom": {
+  "title": "Trirhabda bacharidis",
+  "rev": 1361849756,
+  "at": "2026-12-18"
+ }
 }

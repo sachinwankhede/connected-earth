@@ -9,5 +9,10 @@
  "sid": "82zqkkj8",
  "sk": "taxon",
  "src": "legacy",
- "was": "encelia-farinosa"
+ "was": "encelia-farinosa",
+ "aboutFrom": {
+  "title": "Encelia farinosa",
+  "rev": 1347978723,
+  "at": "2026-12-18"
+ }
 }

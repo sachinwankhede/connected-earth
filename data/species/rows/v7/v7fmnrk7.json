@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Argyrotaenia quercifoliana, the yellow-winged oak leafroller moth, is a species of moth of the family Tortricidae. It is found in eastern North America.",
- "was": "argyrotaenia-quercifoliana"
+ "was": "argyrotaenia-quercifoliana",
+ "aboutFrom": {
+  "title": "Argyrotaenia quercifoliana",
+  "rev": 1213614656,
+  "at": "2026-12-18"
+ }
 }

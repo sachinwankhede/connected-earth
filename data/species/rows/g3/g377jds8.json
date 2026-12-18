@@ -9,5 +9,10 @@
  "sid": "g377jds8",
  "sk": "taxon",
  "src": "legacy",
- "was": "procambarus-alleni"
+ "was": "procambarus-alleni",
+ "aboutFrom": {
+  "title": "Procambarus alleni",
+  "rev": 1358050020,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "m4tq55gd",
  "sk": "taxon",
  "src": "legacy",
- "was": "equus-hemionus"
+ "was": "equus-hemionus",
+ "aboutFrom": {
+  "title": "Onager",
+  "rev": 1384547874,
+  "at": "2026-12-18"
+ }
 }

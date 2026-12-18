@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Cirsium mohavense is a species of thistle known by the common names virgin thistle and Mojave thistle.",
- "was": "cirsium-mohavense"
+ "was": "cirsium-mohavense",
+ "aboutFrom": {
+  "title": "Cirsium mohavense",
+  "rev": 1357407525,
+  "at": "2026-12-18"
+ }
 }

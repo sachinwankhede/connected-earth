@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "semnopithecus-hector"
+ "was": "semnopithecus-hector",
+ "aboutFrom": {
+  "title": "Tarai gray langur",
+  "rev": 1322458391,
+  "at": "2026-12-18"
+ }
 }

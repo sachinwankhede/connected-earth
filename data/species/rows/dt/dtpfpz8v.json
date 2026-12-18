@@ -9,5 +9,10 @@
  "sid": "dtpfpz8v",
  "sk": "taxon",
  "src": "legacy",
- "was": "smallanthus-uvedalia"
+ "was": "smallanthus-uvedalia",
+ "aboutFrom": {
+  "title": "Smallanthus uvedalia",
+  "rev": 1376208579,
+  "at": "2026-12-18"
+ }
 }

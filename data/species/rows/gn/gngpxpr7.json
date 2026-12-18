@@ -9,5 +9,10 @@
  "sid": "gngpxpr7",
  "sk": "taxon",
  "src": "legacy",
- "was": "pica-pica"
+ "was": "pica-pica",
+ "aboutFrom": {
+  "title": "Eurasian magpie",
+  "rev": 1391613790,
+  "at": "2026-12-18"
+ }
 }

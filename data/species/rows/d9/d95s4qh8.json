@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 4,
  "was": "ursus-thibetanus-formosanus",
- "wiki": "Formosan black bear"
+ "wiki": "Formosan black bear",
+ "aboutFrom": {
+  "title": "Formosan black bear",
+  "rev": 1388969520,
+  "at": "2026-12-18"
+ }
 }

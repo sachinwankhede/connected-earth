@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Chlorochroa sayi, or Say's stink bug, is a species of stink bug in the family Pentatomidae. It is found in North America.",
- "was": "chlorochroa-sayi"
+ "was": "chlorochroa-sayi",
+ "aboutFrom": {
+  "title": "Chlorochroa sayi",
+  "rev": 1352289096,
+  "at": "2026-12-18"
+ }
 }

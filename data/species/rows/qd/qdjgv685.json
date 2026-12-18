@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The harp seal, also known as the saddleback seal or Greenland seal, is a species of earless seal, or true seal, native to the northernmost Atlantic Ocean and Arctic Ocean.",
- "was": "pagophilus-groenlandicus"
+ "was": "pagophilus-groenlandicus",
+ "aboutFrom": {
+  "title": "Pagophilus groenlandicus",
+  "rev": 1391934179,
+  "at": "2026-12-18"
+ }
 }

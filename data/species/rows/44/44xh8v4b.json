@@ -9,5 +9,10 @@
  "sid": "44xh8v4b",
  "sk": "taxon",
  "src": "legacy",
- "was": "rupicola-peruvianus"
+ "was": "rupicola-peruvianus",
+ "aboutFrom": {
+  "title": "Andean cock-of-the-rock",
+  "rev": 1384821834,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "4pvt6kft",
  "sk": "taxon",
  "src": "legacy",
- "was": "clitoria-mariana"
+ "was": "clitoria-mariana",
+ "aboutFrom": {
+  "title": "Clitoria mariana",
+  "rev": 1362682741,
+  "at": "2026-12-18"
+ }
 }

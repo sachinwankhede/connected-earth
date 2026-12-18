@@ -10,5 +10,10 @@
  "sid": "7j3q72gm",
  "sk": "taxon",
  "src": "legacy",
- "was": "carcharodon-carcharias"
+ "was": "carcharodon-carcharias",
+ "aboutFrom": {
+  "title": "Great white shark",
+  "rev": 1391410812,
+  "at": "2026-12-18"
+ }
 }

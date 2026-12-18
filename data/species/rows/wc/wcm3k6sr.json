@@ -9,5 +9,10 @@
  "sid": "wcm3k6sr",
  "sk": "taxon",
  "src": "legacy",
- "was": "sorghastrum-nutans"
+ "was": "sorghastrum-nutans",
+ "aboutFrom": {
+  "title": "Sorghastrum nutans",
+  "rev": 1390301023,
+  "at": "2026-12-18"
+ }
 }

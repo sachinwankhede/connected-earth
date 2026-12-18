@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "spaelotis-clandestina"
+ "was": "spaelotis-clandestina",
+ "aboutFrom": {
+  "title": "Spaelotis clandestina",
+  "rev": 1185342719,
+  "at": "2026-12-18"
+ }
 }

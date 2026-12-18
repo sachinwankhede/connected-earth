@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Viola hastata, commonly known as the halberd-leaved yellow violet, is a perennial plant in the violet family found in the eastern United States. It blooms from March to May with yellow flowers.",
- "was": "viola-hastata"
+ "was": "viola-hastata",
+ "aboutFrom": {
+  "title": "Viola hastata",
+  "rev": 1013874310,
+  "at": "2026-12-18"
+ }
 }

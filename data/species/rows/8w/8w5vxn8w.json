@@ -9,5 +9,10 @@
  "sid": "8w5vxn8w",
  "sk": "taxon",
  "src": "legacy",
- "was": "enemion-biternatum"
+ "was": "enemion-biternatum",
+ "aboutFrom": {
+  "title": "Enemion biternatum",
+  "rev": 1390341206,
+  "at": "2026-12-18"
+ }
 }

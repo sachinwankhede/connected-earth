@@ -9,5 +9,10 @@
  "sid": "j4m3gjsn",
  "sk": "taxon",
  "src": "legacy",
- "was": "vulpes-velox"
+ "was": "vulpes-velox",
+ "aboutFrom": {
+  "title": "Swift fox",
+  "rev": 1384735542,
+  "at": "2026-12-18"
+ }
 }

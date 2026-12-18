@@ -9,5 +9,10 @@
  "sid": "tqtd3xcs",
  "sk": "taxon",
  "src": "legacy",
- "was": "pachydactylus-rangei"
+ "was": "pachydactylus-rangei",
+ "aboutFrom": {
+  "title": "Palmatogecko rangei",
+  "rev": 1381680901,
+  "at": "2026-12-18"
+ }
 }

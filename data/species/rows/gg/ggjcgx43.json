@@ -9,5 +9,10 @@
  "sid": "ggjcgx43",
  "sk": "taxon",
  "src": "legacy",
- "was": "phlox-adsurgens"
+ "was": "phlox-adsurgens",
+ "aboutFrom": {
+  "title": "Phlox adsurgens",
+  "rev": 1157265073,
+  "at": "2026-12-18"
+ }
 }

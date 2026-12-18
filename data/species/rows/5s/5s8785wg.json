@@ -10,5 +10,10 @@
  "src": "legacy",
  "about": "Carex crebriflora, the coastal plain sedge, is a species of flowering plant in the family Cyperaceae, native to Texas and the southeastern United States.",
  "stage": "pilot",
- "was": "carex-crebriflora"
+ "was": "carex-crebriflora",
+ "aboutFrom": {
+  "title": "Carex crebriflora",
+  "rev": 1195737520,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "c9zxbf69",
  "sk": "taxon",
  "src": "legacy",
- "was": "chromolaena-odorata"
+ "was": "chromolaena-odorata",
+ "aboutFrom": {
+  "title": "Chromolaena odorata",
+  "rev": 1374059998,
+  "at": "2026-12-18"
+ }
 }

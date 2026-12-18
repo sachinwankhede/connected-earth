@@ -9,5 +9,10 @@
  "sid": "sp34qv5m",
  "sk": "taxon",
  "src": "legacy",
- "was": "pipilo-maculatus"
+ "was": "pipilo-maculatus",
+ "aboutFrom": {
+  "title": "Pipilo maculatus",
+  "rev": 1385926271,
+  "at": "2026-12-18"
+ }
 }

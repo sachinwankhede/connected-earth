@@ -9,5 +9,10 @@
  "sid": "hwrxp9vw",
  "sk": "taxon",
  "src": "legacy",
- "was": "onychognathus-tristramii"
+ "was": "onychognathus-tristramii",
+ "aboutFrom": {
+  "title": "Tristram's starling",
+  "rev": 1389223941,
+  "at": "2026-12-18"
+ }
 }

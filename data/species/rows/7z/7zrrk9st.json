@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "scolia-dubia"
+ "was": "scolia-dubia",
+ "aboutFrom": {
+  "title": "Scolia dubia",
+  "rev": 1379802319,
+  "at": "2026-12-18"
+ }
 }

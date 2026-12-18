@@ -9,5 +9,10 @@
  "sid": "g2vj6xm9",
  "sk": "taxon",
  "src": "legacy",
- "was": "citrus-trifoliata"
+ "was": "citrus-trifoliata",
+ "aboutFrom": {
+  "title": "Citrus trifoliata",
+  "rev": 1385950924,
+  "at": "2026-12-18"
+ }
 }

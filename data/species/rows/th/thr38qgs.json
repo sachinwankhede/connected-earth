@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Common wheat, also known as bread wheat, is a cultivated wheat species.",
- "was": "triticum-aestivum"
+ "was": "triticum-aestivum",
+ "aboutFrom": {
+  "title": "Triticum aestivum",
+  "rev": 1391404063,
+  "at": "2026-12-18"
+ }
 }

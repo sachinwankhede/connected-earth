@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Quercus chapmanii, commonly referred to as the Chapman oak, is a species of oak that grows in the southeastern United States.",
- "was": "quercus-chapmanii"
+ "was": "quercus-chapmanii",
+ "aboutFrom": {
+  "title": "Quercus chapmanii",
+  "rev": 1362935250,
+  "at": "2026-12-18"
+ }
 }

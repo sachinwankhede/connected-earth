@@ -9,5 +9,10 @@
  "sid": "5x2jn7n7",
  "sk": "taxon",
  "src": "legacy",
- "was": "petroica-macrocephala"
+ "was": "petroica-macrocephala",
+ "aboutFrom": {
+  "title": "Tomtit",
+  "rev": 1374630641,
+  "at": "2026-12-18"
+ }
 }

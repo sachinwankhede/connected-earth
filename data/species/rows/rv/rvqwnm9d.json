@@ -9,5 +9,10 @@
  "sid": "rvqwnm9d",
  "sk": "taxon",
  "src": "legacy",
- "was": "potamogeton-crispus"
+ "was": "potamogeton-crispus",
+ "aboutFrom": {
+  "title": "Potamogeton crispus",
+  "rev": 1298555054,
+  "at": "2026-12-18"
+ }
 }

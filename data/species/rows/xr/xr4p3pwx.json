@@ -9,5 +9,10 @@
  "sid": "xr4p3pwx",
  "sk": "taxon",
  "src": "legacy",
- "was": "forelius-pruinosus"
+ "was": "forelius-pruinosus",
+ "aboutFrom": {
+  "title": "Forelius pruinosus",
+  "rev": 1301061569,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "2z94fs67",
  "sk": "taxon",
  "src": "legacy",
- "was": "cyprinus-carpio"
+ "was": "cyprinus-carpio",
+ "aboutFrom": {
+  "title": "Common carp",
+  "rev": 1391114279,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "dtgshkhs",
  "sk": "taxon",
  "src": "legacy",
- "was": "wasmannia-auropunctata"
+ "was": "wasmannia-auropunctata",
+ "aboutFrom": {
+  "title": "Little fire ant",
+  "rev": 1372397153,
+  "at": "2026-12-18"
+ }
 }

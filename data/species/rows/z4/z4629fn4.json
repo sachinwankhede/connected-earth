@@ -9,5 +9,10 @@
  "sid": "z4629fn4",
  "sk": "taxon",
  "src": "legacy",
- "was": "chamaecrista-fasciculata"
+ "was": "chamaecrista-fasciculata",
+ "aboutFrom": {
+  "title": "Chamaecrista fasciculata",
+  "rev": 1354292313,
+  "at": "2026-12-18"
+ }
 }

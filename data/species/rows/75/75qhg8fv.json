@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Geranium viscosissimum, commonly known as the sticky purple geranium, is a perennial in the flowering plant family Geraniaceae. It is thought to be a protocarnivorous plant.",
- "was": "geranium-viscosissimum"
+ "was": "geranium-viscosissimum",
+ "aboutFrom": {
+  "title": "Geranium viscosissimum",
+  "rev": 1325057621,
+  "at": "2026-12-18"
+ }
 }

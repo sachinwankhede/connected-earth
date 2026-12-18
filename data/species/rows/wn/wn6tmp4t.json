@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Artemisia frigida is a widespread species of flowering plant in the family Asteraceae. It is native to Europe, Asia, and much of North America.",
- "was": "artemisia-frigida"
+ "was": "artemisia-frigida",
+ "aboutFrom": {
+  "title": "Artemisia frigida",
+  "rev": 1376200814,
+  "at": "2026-12-18"
+ }
 }

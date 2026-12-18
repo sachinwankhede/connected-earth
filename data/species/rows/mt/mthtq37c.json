@@ -9,5 +9,10 @@
  "sid": "mthtq37c",
  "sk": "taxon",
  "src": "legacy",
- "was": "dasyurus-hallucatus"
+ "was": "dasyurus-hallucatus",
+ "aboutFrom": {
+  "title": "Northern quoll",
+  "rev": 1377190059,
+  "at": "2026-12-18"
+ }
 }

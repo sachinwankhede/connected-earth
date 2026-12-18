@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Solanum capsicoides, the cockroach berry, is a species of flowering plant in the family Solanaceae.",
- "was": "solanum-capsicoides"
+ "was": "solanum-capsicoides",
+ "aboutFrom": {
+  "title": "Solanum capsicoides",
+  "rev": 1370290246,
+  "at": "2026-12-18"
+ }
 }

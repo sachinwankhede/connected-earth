@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 4,
  "was": "panthera-pardus-melas",
- "wiki": "Javan leopard"
+ "wiki": "Javan leopard",
+ "aboutFrom": {
+  "title": "Javan leopard",
+  "rev": 1371086855,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "j3rkg6q3",
  "sk": "taxon",
  "src": "legacy",
- "was": "echinacea-paradoxa"
+ "was": "echinacea-paradoxa",
+ "aboutFrom": {
+  "title": "Echinacea paradoxa",
+  "rev": 1384944530,
+  "at": "2026-12-18"
+ }
 }

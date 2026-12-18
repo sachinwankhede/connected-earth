@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Trifolium beckwithii is a species of clover known by the common name Beckwith's clover.",
- "was": "trifolium-beckwithii"
+ "was": "trifolium-beckwithii",
+ "aboutFrom": {
+  "title": "Trifolium beckwithii",
+  "rev": 1390356203,
+  "at": "2026-12-18"
+ }
 }

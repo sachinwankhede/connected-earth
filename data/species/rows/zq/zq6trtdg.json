@@ -9,5 +9,10 @@
  "sid": "zq6trtdg",
  "sk": "taxon",
  "src": "legacy",
- "was": "calochortus-lyallii"
+ "was": "calochortus-lyallii",
+ "aboutFrom": {
+  "title": "Calochortus lyallii",
+  "rev": 1364259502,
+  "at": "2026-12-18"
+ }
 }

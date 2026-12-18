@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Prunus caroliniana, known as the Carolina laurelcherry, Carolina cherry laurel, Carolina cherry, or cherry laurel, is a North American species of Prunus that forms a small evergreen tree.",
- "was": "prunus-caroliniana"
+ "was": "prunus-caroliniana",
+ "aboutFrom": {
+  "title": "Prunus caroliniana",
+  "rev": 1388703148,
+  "at": "2026-12-18"
+ }
 }

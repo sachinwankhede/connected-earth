@@ -9,5 +9,10 @@
  "sid": "99x59k5s",
  "sk": "taxon",
  "src": "legacy",
- "was": "sauromalus-ater"
+ "was": "sauromalus-ater",
+ "aboutFrom": {
+  "title": "Common chuckwalla",
+  "rev": 1384748734,
+  "at": "2026-12-18"
+ }
 }

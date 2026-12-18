@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "pellaea-atropurpurea"
+ "was": "pellaea-atropurpurea",
+ "aboutFrom": {
+  "title": "Pellaea atropurpurea",
+  "rev": 1362673157,
+  "at": "2026-12-18"
+ }
 }

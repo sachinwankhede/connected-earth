@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Aplocera plagiata, known as the treble-bar or St. John's wort inchworm, is a moth of the family Geometridae.",
- "was": "aplocera-plagiata"
+ "was": "aplocera-plagiata",
+ "aboutFrom": {
+  "title": "Aplocera plagiata",
+  "rev": 1387314980,
+  "at": "2026-12-18"
+ }
 }

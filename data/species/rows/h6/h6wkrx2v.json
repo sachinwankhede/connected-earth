@@ -10,5 +10,10 @@
  "sid": "h6wkrx2v",
  "sk": "taxon",
  "src": "legacy",
- "was": "saiga-tatarica"
+ "was": "saiga-tatarica",
+ "aboutFrom": {
+  "title": "Saiga antelope",
+  "rev": 1387277536,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "gadus-chalcogrammus"
+ "was": "gadus-chalcogrammus",
+ "aboutFrom": {
+  "title": "Walleye pollock",
+  "rev": 1390639432,
+  "at": "2026-12-18"
+ }
 }

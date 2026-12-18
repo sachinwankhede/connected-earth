@@ -9,5 +9,10 @@
  "sid": "jts4sw9v",
  "sk": "taxon",
  "src": "legacy",
- "was": "rangifer-tarandus"
+ "was": "rangifer-tarandus",
+ "aboutFrom": {
+  "title": "Reindeer",
+  "rev": 1392130770,
+  "at": "2026-12-18"
+ }
 }

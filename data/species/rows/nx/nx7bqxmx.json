@@ -9,5 +9,10 @@
  "sid": "nx7bqxmx",
  "sk": "taxon",
  "src": "legacy",
- "was": "galerella-pulverulenta"
+ "was": "galerella-pulverulenta",
+ "aboutFrom": {
+  "title": "Cape grey mongoose",
+  "rev": 1387453292,
+  "at": "2026-12-18"
+ }
 }

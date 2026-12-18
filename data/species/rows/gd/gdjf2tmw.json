@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Euphorbia ocellata is a species of Euphorbia known by the common name Contura Creek sandmat. It is native to the southwestern United States where it grows in many types of habitats.",
- "was": "euphorbia-ocellata"
+ "was": "euphorbia-ocellata",
+ "aboutFrom": {
+  "title": "Euphorbia ocellata",
+  "rev": 1297840484,
+  "at": "2026-12-18"
+ }
 }

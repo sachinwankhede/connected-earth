@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Betula occidentalis, the water birch or red birch, is a species of birch native to western North America, in Canada from Yukon east to Northwestern Ontario and southwards, and in the United States…",
- "was": "betula-occidentalis"
+ "was": "betula-occidentalis",
+ "aboutFrom": {
+  "title": "Betula occidentalis",
+  "rev": 1369264594,
+  "at": "2026-12-18"
+ }
 }

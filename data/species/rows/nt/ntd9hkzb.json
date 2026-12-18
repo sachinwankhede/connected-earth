@@ -9,5 +9,10 @@
  "sid": "ntd9hkzb",
  "sk": "taxon",
  "src": "legacy",
- "was": "melissodes-bimaculatus"
+ "was": "melissodes-bimaculatus",
+ "aboutFrom": {
+  "title": "Melissodes bimaculatus",
+  "rev": 1343676395,
+  "at": "2026-12-18"
+ }
 }

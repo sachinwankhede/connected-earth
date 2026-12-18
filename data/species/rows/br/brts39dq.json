@@ -9,5 +9,10 @@
  "sid": "brts39dq",
  "sk": "taxon",
  "src": "legacy",
- "was": "geomys-arenarius"
+ "was": "geomys-arenarius",
+ "aboutFrom": {
+  "title": "Desert pocket gopher",
+  "rev": 1370157981,
+  "at": "2026-12-18"
+ }
 }

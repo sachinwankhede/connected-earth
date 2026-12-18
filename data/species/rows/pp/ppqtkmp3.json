@@ -9,5 +9,10 @@
  "sid": "ppqtkmp3",
  "sk": "taxon",
  "src": "legacy",
- "was": "martes-zibellina"
+ "was": "martes-zibellina",
+ "aboutFrom": {
+  "title": "Sable",
+  "rev": 1389630997,
+  "at": "2026-12-18"
+ }
 }

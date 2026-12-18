@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Allium textile is a common species of wild onion found in the central part of North America.",
- "was": "allium-textile"
+ "was": "allium-textile",
+ "aboutFrom": {
+  "title": "Allium textile",
+  "rev": 1361578441,
+  "at": "2026-12-18"
+ }
 }

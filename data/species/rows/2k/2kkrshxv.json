@@ -9,5 +9,10 @@
  "sid": "2kkrshxv",
  "sk": "taxon",
  "src": "legacy",
- "was": "lagopus-lagopus"
+ "was": "lagopus-lagopus",
+ "aboutFrom": {
+  "title": "Willow ptarmigan",
+  "rev": 1389075204,
+  "at": "2026-12-18"
+ }
 }

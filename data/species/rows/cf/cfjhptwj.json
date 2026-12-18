@@ -10,5 +10,10 @@
  "sid": "cfjhptwj",
  "sk": "taxon",
  "src": "legacy",
- "was": "elephas-maximus"
+ "was": "elephas-maximus",
+ "aboutFrom": {
+  "title": "Asian elephant",
+  "rev": 1389962778,
+  "at": "2026-12-18"
+ }
 }

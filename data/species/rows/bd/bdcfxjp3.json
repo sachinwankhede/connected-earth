@@ -9,5 +9,10 @@
  "sid": "bdcfxjp3",
  "sk": "taxon",
  "src": "legacy",
- "was": "tursiops-aduncus"
+ "was": "tursiops-aduncus",
+ "aboutFrom": {
+  "title": "Indo-Pacific bottlenose dolphin",
+  "rev": 1388942837,
+  "at": "2026-12-18"
+ }
 }

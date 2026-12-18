@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Eleocharis montevidensis is a species of spikesedge known by the common name sand spikerush. It is a widespread coastal plant native to the Americas.",
- "was": "eleocharis-montevidensis"
+ "was": "eleocharis-montevidensis",
+ "aboutFrom": {
+  "title": "Eleocharis montevidensis",
+  "rev": 1389452760,
+  "at": "2026-12-18"
+ }
 }

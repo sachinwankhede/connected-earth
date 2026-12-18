@@ -9,5 +9,10 @@
  "sid": "nk9svpxg",
  "sk": "taxon",
  "src": "legacy",
- "was": "polygaloides-paucifolia"
+ "was": "polygaloides-paucifolia",
+ "aboutFrom": {
+  "title": "Polygaloides paucifolia",
+  "rev": 1366060545,
+  "at": "2026-12-18"
+ }
 }

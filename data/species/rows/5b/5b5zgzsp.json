@@ -9,5 +9,10 @@
  "sid": "5b5zgzsp",
  "sk": "taxon",
  "src": "legacy",
- "was": "chasmanthium-latifolium"
+ "was": "chasmanthium-latifolium",
+ "aboutFrom": {
+  "title": "Chasmanthium latifolium",
+  "rev": 1385991908,
+  "at": "2026-12-18"
+ }
 }

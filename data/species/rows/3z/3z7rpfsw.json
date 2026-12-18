@@ -9,5 +9,10 @@
  "sid": "3z7rpfsw",
  "sk": "taxon",
  "src": "legacy",
- "was": "astragalus-miser"
+ "was": "astragalus-miser",
+ "aboutFrom": {
+  "title": "Astragalus miser",
+  "rev": 1346413733,
+  "at": "2026-12-18"
+ }
 }

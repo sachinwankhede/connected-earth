@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Erynnis brizo, the sleepy duskywing or banded oak duskywing, is a species of Hesperiidae butterfly that occurs throughout North America and is commonly confused with E. juvenalis and E. lucilius.",
- "was": "erynnis-brizo"
+ "was": "erynnis-brizo",
+ "aboutFrom": {
+  "title": "Erynnis brizo",
+  "rev": 1328663272,
+  "at": "2026-12-18"
+ }
 }

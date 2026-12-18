@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Helianthus hirsutus is a North American species of sunflower known by the common name hairy sunflower.",
- "was": "helianthus-hirsutus"
+ "was": "helianthus-hirsutus",
+ "aboutFrom": {
+  "title": "Helianthus hirsutus",
+  "rev": 1389816589,
+  "at": "2026-12-18"
+ }
 }

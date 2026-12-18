@@ -9,5 +9,10 @@
  "sid": "bgtdptjg",
  "sk": "taxon",
  "src": "legacy",
- "was": "bubo-ascalaphus"
+ "was": "bubo-ascalaphus",
+ "aboutFrom": {
+  "title": "Pharaoh eagle-owl",
+  "rev": 1346592340,
+  "at": "2026-12-18"
+ }
 }

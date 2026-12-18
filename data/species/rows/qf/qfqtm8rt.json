@@ -9,5 +9,10 @@
  "sid": "qfqtm8rt",
  "sk": "taxon",
  "src": "legacy",
- "was": "columba-livia"
+ "was": "columba-livia",
+ "aboutFrom": {
+  "title": "Columba livia",
+  "rev": 1391443700,
+  "at": "2026-12-18"
+ }
 }

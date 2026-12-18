@@ -9,5 +9,10 @@
  "sid": "wsd5tqxz",
  "sk": "taxon",
  "src": "legacy",
- "was": "agkistrodon-conanti"
+ "was": "agkistrodon-conanti",
+ "aboutFrom": {
+  "title": "Florida cottonmouth",
+  "rev": 1384164560,
+  "at": "2026-12-18"
+ }
 }

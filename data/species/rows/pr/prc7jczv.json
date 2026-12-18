@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Oenothera suffrutescens is a species of flowering plant in the evening primrose family known as scarlet beeblossom and scarlet gaura.",
- "was": "oenothera-suffrutescens"
+ "was": "oenothera-suffrutescens",
+ "aboutFrom": {
+  "title": "Oenothera suffrutescens",
+  "rev": 1392082347,
+  "at": "2026-12-18"
+ }
 }

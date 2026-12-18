@@ -9,5 +9,10 @@
  "sid": "rs8r6srk",
  "sk": "taxon",
  "src": "legacy",
- "was": "quercus-douglasii"
+ "was": "quercus-douglasii",
+ "aboutFrom": {
+  "title": "Quercus douglasii",
+  "rev": 1371055706,
+  "at": "2026-12-18"
+ }
 }

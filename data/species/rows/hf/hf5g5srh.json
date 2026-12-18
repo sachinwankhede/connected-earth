@@ -9,5 +9,10 @@
  "sid": "hf5g5srh",
  "sk": "taxon",
  "src": "legacy",
- "was": "pycnonotus-jocosus"
+ "was": "pycnonotus-jocosus",
+ "aboutFrom": {
+  "title": "Pycnonotus jocosus",
+  "rev": 1386483297,
+  "at": "2026-12-18"
+ }
 }

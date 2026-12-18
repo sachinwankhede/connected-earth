@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "panesthia",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Panesthia",
+  "rev": 1359760848,
+  "at": "2026-12-18"
+ }
 }

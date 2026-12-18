@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The varied thrush is a member of the thrush family, Turdidae. It is the only species in the monotypic genus Ixoreus.",
- "was": "ixoreus-naevius"
+ "was": "ixoreus-naevius",
+ "aboutFrom": {
+  "title": "Ixoreus naevius",
+  "rev": 1371443533,
+  "at": "2026-12-18"
+ }
 }

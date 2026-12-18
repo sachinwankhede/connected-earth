@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex novae-angliae, the New England sedge, is a Carex species that is native to North America.",
- "was": "carex-novae-angliae"
+ "was": "carex-novae-angliae",
+ "aboutFrom": {
+  "title": "Carex novae-angliae",
+  "rev": 1306852675,
+  "at": "2026-12-18"
+ }
 }

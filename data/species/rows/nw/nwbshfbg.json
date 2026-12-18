@@ -9,5 +9,10 @@
  "sid": "nwbshfbg",
  "sk": "taxon",
  "src": "legacy",
- "was": "dipodomys-merriami"
+ "was": "dipodomys-merriami",
+ "aboutFrom": {
+  "title": "Merriam's kangaroo rat",
+  "rev": 1314732407,
+  "at": "2026-12-18"
+ }
 }

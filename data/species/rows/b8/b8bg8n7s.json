@@ -9,5 +9,10 @@
  "sid": "b8bg8n7s",
  "sk": "taxon",
  "src": "legacy",
- "was": "afropavo-congensis"
+ "was": "afropavo-congensis",
+ "aboutFrom": {
+  "title": "Congo peafowl",
+  "rev": 1389944324,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "d9qvpmsd",
  "sk": "taxon",
  "src": "legacy",
- "was": "betula-alleghaniensis"
+ "was": "betula-alleghaniensis",
+ "aboutFrom": {
+  "title": "Betula alleghaniensis",
+  "rev": 1389827089,
+  "at": "2026-12-18"
+ }
 }

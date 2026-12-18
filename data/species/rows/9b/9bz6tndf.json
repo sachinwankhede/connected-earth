@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Analeptura lineola, the lined longhorn, is a species of beetle in the family Cerambycidae that is found throughout the eastern United States and Canada.",
- "was": "analeptura-lineola"
+ "was": "analeptura-lineola",
+ "aboutFrom": {
+  "title": "Analeptura lineola",
+  "rev": 1353569921,
+  "at": "2026-12-18"
+ }
 }

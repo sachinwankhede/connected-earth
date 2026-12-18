@@ -9,5 +9,10 @@
  "sid": "s88h3qjv",
  "sk": "taxon",
  "src": "legacy",
- "was": "sturnella-neglecta"
+ "was": "sturnella-neglecta",
+ "aboutFrom": {
+  "title": "Sturnella neglecta",
+  "rev": 1366152409,
+  "at": "2026-12-18"
+ }
 }

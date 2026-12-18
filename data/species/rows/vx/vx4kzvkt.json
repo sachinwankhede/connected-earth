@@ -9,5 +9,10 @@
  "sid": "vx4kzvkt",
  "sk": "taxon",
  "src": "legacy",
- "was": "malacosoma-americana"
+ "was": "malacosoma-americana",
+ "aboutFrom": {
+  "title": "Malacosoma americana",
+  "rev": 1390353512,
+  "at": "2026-12-18"
+ }
 }

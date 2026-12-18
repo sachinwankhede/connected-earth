@@ -9,5 +9,10 @@
  "sid": "7f2c24c6",
  "sk": "taxon",
  "src": "legacy",
- "was": "atriplex-halimus"
+ "was": "atriplex-halimus",
+ "aboutFrom": {
+  "title": "Atriplex halimus",
+  "rev": 1368257397,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ferocactus wislizeni, the fishhook barrel cactus, also called Arizona barrel cactus, candy barrel cactus, and Southwestern barrel cactus, is a species of flowering plant in the cactus family…",
- "was": "ferocactus-wislizeni"
+ "was": "ferocactus-wislizeni",
+ "aboutFrom": {
+  "title": "Ferocactus wislizeni",
+  "rev": 1370157108,
+  "at": "2026-12-18"
+ }
 }

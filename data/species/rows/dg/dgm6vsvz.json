@@ -9,5 +9,10 @@
  "sid": "dgm6vsvz",
  "sk": "taxon",
  "src": "legacy",
- "was": "swietenia-macrophylla"
+ "was": "swietenia-macrophylla",
+ "aboutFrom": {
+  "title": "Swietenia macrophylla",
+  "rev": 1389580026,
+  "at": "2026-12-18"
+ }
 }

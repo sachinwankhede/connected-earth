@@ -9,5 +9,10 @@
  "sid": "x4q8zwgf",
  "sk": "taxon",
  "src": "legacy",
- "was": "popillia-japonica"
+ "was": "popillia-japonica",
+ "aboutFrom": {
+  "title": "Popillia japonica",
+  "rev": 1380005210,
+  "at": "2026-12-18"
+ }
 }

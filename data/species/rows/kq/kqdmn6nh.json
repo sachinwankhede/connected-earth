@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex douglasii is a species of sedge known by the common name Douglas' sedge.",
- "was": "carex-douglasii"
+ "was": "carex-douglasii",
+ "aboutFrom": {
+  "title": "Carex douglasii",
+  "rev": 1297837007,
+  "at": "2026-12-18"
+ }
 }

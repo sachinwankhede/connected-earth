@@ -9,5 +9,10 @@
  "sid": "b4wfrfw7",
  "sk": "taxon",
  "src": "legacy",
- "was": "trochilus-polytmus"
+ "was": "trochilus-polytmus",
+ "aboutFrom": {
+  "title": "Red-billed streamertail",
+  "rev": 1387344090,
+  "at": "2026-12-18"
+ }
 }

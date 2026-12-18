@@ -9,5 +9,10 @@
  "sid": "23vshg2x",
  "sk": "taxon",
  "src": "legacy",
- "was": "carcharhinus-limbatus"
+ "was": "carcharhinus-limbatus",
+ "aboutFrom": {
+  "title": "Blacktip shark",
+  "rev": 1388812680,
+  "at": "2026-12-18"
+ }
 }

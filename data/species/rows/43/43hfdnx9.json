@@ -9,5 +9,10 @@
  "sid": "43hfdnx9",
  "sk": "taxon",
  "src": "legacy",
- "was": "eudorcas-thomsonii"
+ "was": "eudorcas-thomsonii",
+ "aboutFrom": {
+  "title": "Thomson's gazelle",
+  "rev": 1385449187,
+  "at": "2026-12-18"
+ }
 }

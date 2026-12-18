@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Aronia melanocarpa, called the black chokeberry, is a species of shrubs in the rose family native to eastern North America, ranging from Canada to the central United States, from Newfoundland west to…",
- "was": "aronia-melanocarpa"
+ "was": "aronia-melanocarpa",
+ "aboutFrom": {
+  "title": "Aronia melanocarpa",
+  "rev": 1380731789,
+  "at": "2026-12-18"
+ }
 }

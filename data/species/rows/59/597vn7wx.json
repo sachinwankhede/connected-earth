@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The common pheasant, ring-necked pheasant, or blue-headed pheasant, is a bird in the pheasant family (Phasianidae). The genus name comes from Latin phasianus 'pheasant'.",
- "was": "phasianus-colchicus"
+ "was": "phasianus-colchicus",
+ "aboutFrom": {
+  "title": "Phasianus colchicus",
+  "rev": 1391487068,
+  "at": "2026-12-18"
+ }
 }

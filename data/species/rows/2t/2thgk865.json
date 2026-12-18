@@ -9,5 +9,10 @@
  "sid": "2thgk865",
  "sk": "taxon",
  "src": "legacy",
- "was": "gyps-africanus"
+ "was": "gyps-africanus",
+ "aboutFrom": {
+  "title": "White-backed vulture",
+  "rev": 1380703750,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Agrostis elliottiana is a species of grass known by the common name Elliott's bent grass.",
- "was": "agrostis-elliottiana"
+ "was": "agrostis-elliottiana",
+ "aboutFrom": {
+  "title": "Agrostis elliottiana",
+  "rev": 1386285145,
+  "at": "2026-12-18"
+ }
 }

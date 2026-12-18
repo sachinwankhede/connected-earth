@@ -9,5 +9,10 @@
  "sid": "mqhhrb3p",
  "sk": "taxon",
  "src": "legacy",
- "was": "dasypus-novemcinctus"
+ "was": "dasypus-novemcinctus",
+ "aboutFrom": {
+  "title": "Nine-banded armadillo",
+  "rev": 1391927139,
+  "at": "2026-12-18"
+ }
 }

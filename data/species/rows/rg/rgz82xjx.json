@@ -11,5 +11,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "oncorhynchus",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Pacific salmon",
+  "rev": 1384500508,
+  "at": "2026-12-18"
+ }
 }

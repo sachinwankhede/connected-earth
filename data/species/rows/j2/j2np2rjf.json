@@ -11,5 +11,10 @@
  "stage": "pilot",
  "tl": 2,
  "was": "chloephaga-melanoptera",
- "wiki": "Andean goose"
+ "wiki": "Andean goose",
+ "aboutFrom": {
+  "title": "Andean goose",
+  "rev": 1314251566,
+  "at": "2026-12-18"
+ }
 }

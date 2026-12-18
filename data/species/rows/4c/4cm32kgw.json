@@ -9,5 +9,10 @@
  "sid": "4cm32kgw",
  "sk": "taxon",
  "src": "legacy",
- "was": "oxyura-jamaicensis"
+ "was": "oxyura-jamaicensis",
+ "aboutFrom": {
+  "title": "Oxyura jamaicensis",
+  "rev": 1386448743,
+  "at": "2026-12-18"
+ }
 }

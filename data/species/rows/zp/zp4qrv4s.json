@@ -10,5 +10,10 @@
  "sid": "zp4qrv4s",
  "sk": "taxon",
  "src": "legacy",
- "was": "lemmus-lemmus"
+ "was": "lemmus-lemmus",
+ "aboutFrom": {
+  "title": "Norway lemming",
+  "rev": 1387276874,
+  "at": "2026-12-18"
+ }
 }

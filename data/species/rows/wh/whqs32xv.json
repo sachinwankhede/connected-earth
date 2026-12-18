@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Limonium limbatum, common names trans-pecos sea-lavender or desert sea-lavender, is a plant species native to the southwestern United States and the Mexican State of Coahuila.",
- "was": "limonium-limbatum"
+ "was": "limonium-limbatum",
+ "aboutFrom": {
+  "title": "Limonium limbatum",
+  "rev": 1250389031,
+  "at": "2026-12-18"
+ }
 }

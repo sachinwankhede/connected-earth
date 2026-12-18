@@ -9,5 +9,10 @@
  "sid": "3hjgn53g",
  "sk": "taxon",
  "src": "legacy",
- "was": "glaucomys-volans"
+ "was": "glaucomys-volans",
+ "aboutFrom": {
+  "title": "Glaucomys volans",
+  "rev": 1387277841,
+  "at": "2026-12-18"
+ }
 }

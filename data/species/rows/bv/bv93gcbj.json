@@ -9,5 +9,10 @@
  "sid": "bv93gcbj",
  "sk": "taxon",
  "src": "legacy",
- "was": "lythrum-salicaria"
+ "was": "lythrum-salicaria",
+ "aboutFrom": {
+  "title": "Lythrum salicaria",
+  "rev": 1381472306,
+  "at": "2026-12-18"
+ }
 }

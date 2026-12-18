@@ -9,5 +9,10 @@
  "sid": "kdsnbgp6",
  "sk": "taxon",
  "src": "legacy",
- "was": "argyrochosma-dealbata"
+ "was": "argyrochosma-dealbata",
+ "aboutFrom": {
+  "title": "Argyrochosma dealbata",
+  "rev": 1362586690,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "sylvisorex"
+ "was": "sylvisorex",
+ "aboutFrom": {
+  "title": "Sylvisorex",
+  "rev": 1251140627,
+  "at": "2026-12-18"
+ }
 }

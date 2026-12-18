@@ -9,5 +9,10 @@
  "sid": "qmg8j2bq",
  "sk": "taxon",
  "src": "legacy",
- "was": "arctocephalus-pusillus"
+ "was": "arctocephalus-pusillus",
+ "aboutFrom": {
+  "title": "Cape fur seal",
+  "rev": 1390032423,
+  "at": "2026-12-18"
+ }
 }

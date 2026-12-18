@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Aralia nudicaulis (commonly wild sarsaparilla, false sarsaparilla, shot bush, small spikenard, wild liquorice, and rabbit root) is a species of flowering plant in the ivy family Araliaceae.",
- "was": "aralia-nudicaulis"
+ "was": "aralia-nudicaulis",
+ "aboutFrom": {
+  "title": "Aralia nudicaulis",
+  "rev": 1354928088,
+  "at": "2026-12-18"
+ }
 }

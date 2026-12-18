@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Phlox ovata, the Allegheny phlox, mountain phlox, or wideflower phlox, is a species of flowering plant in the family Polemoniaceae, native to the eastern United States.",
- "was": "phlox-ovata"
+ "was": "phlox-ovata",
+ "aboutFrom": {
+  "title": "Phlox ovata",
+  "rev": 1306454410,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "dvdq846s",
  "sk": "taxon",
  "src": "legacy",
- "was": "cicadella-viridis"
+ "was": "cicadella-viridis",
+ "aboutFrom": {
+  "title": "Cicadella viridis",
+  "rev": 1387507144,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex intumescens, also known as bladder sedge, is a species of Carex native to Canada and the eastern United States.",
- "was": "carex-intumescens"
+ "was": "carex-intumescens",
+ "aboutFrom": {
+  "title": "Carex intumescens",
+  "rev": 1257394190,
+  "at": "2026-12-18"
+ }
 }

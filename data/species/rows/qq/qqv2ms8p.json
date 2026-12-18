@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The brown creeper, also known as the American treecreeper, is a small songbird, the only North American member of the treecreeper family Certhiidae.",
- "was": "certhia-americana"
+ "was": "certhia-americana",
+ "aboutFrom": {
+  "title": "Certhia americana",
+  "rev": 1374243035,
+  "at": "2026-12-18"
+ }
 }

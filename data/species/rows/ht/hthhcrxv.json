@@ -9,5 +9,10 @@
  "sid": "hthhcrxv",
  "sk": "taxon",
  "src": "legacy",
- "was": "bombus-pascuorum"
+ "was": "bombus-pascuorum",
+ "aboutFrom": {
+  "title": "Bombus pascuorum",
+  "rev": 1377269050,
+  "at": "2026-12-18"
+ }
 }

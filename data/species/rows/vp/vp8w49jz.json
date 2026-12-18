@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Idia americalis, the American idia or American snout, is a litter moth of the family Erebidae. The species was first described by Achille Guenée in 1854.",
- "was": "idia-americalis"
+ "was": "idia-americalis",
+ "aboutFrom": {
+  "title": "Idia americalis",
+  "rev": 1383569516,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "jrkr6f5h",
  "sk": "taxon",
  "src": "legacy",
- "was": "eriogonum-thymoides"
+ "was": "eriogonum-thymoides",
+ "aboutFrom": {
+  "title": "Eriogonum thymoides",
+  "rev": 1301056669,
+  "at": "2026-12-18"
+ }
 }

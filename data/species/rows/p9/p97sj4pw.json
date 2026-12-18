@@ -9,5 +9,10 @@
  "sid": "p97sj4pw",
  "sk": "taxon",
  "src": "legacy",
- "was": "carex-duriuscula"
+ "was": "carex-duriuscula",
+ "aboutFrom": {
+  "title": "Carex duriuscula",
+  "rev": 1331360866,
+  "at": "2026-12-18"
+ }
 }

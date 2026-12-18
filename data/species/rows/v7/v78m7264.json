@@ -9,5 +9,10 @@
  "sid": "v78m7264",
  "sk": "taxon",
  "src": "legacy",
- "was": "propithecus-verreauxi"
+ "was": "propithecus-verreauxi",
+ "aboutFrom": {
+  "title": "Verreaux's sifaka",
+  "rev": 1376543063,
+  "at": "2026-12-18"
+ }
 }

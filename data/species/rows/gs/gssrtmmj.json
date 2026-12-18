@@ -9,5 +9,10 @@
  "sid": "gssrtmmj",
  "sk": "taxon",
  "src": "legacy",
- "was": "clupea-pallasii"
+ "was": "clupea-pallasii",
+ "aboutFrom": {
+  "title": "Pacific herring",
+  "rev": 1390658427,
+  "at": "2026-12-18"
+ }
 }

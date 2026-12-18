@@ -9,5 +9,10 @@
  "sid": "n4rhsbt9",
  "sk": "taxon",
  "src": "legacy",
- "was": "astragalus-distortus"
+ "was": "astragalus-distortus",
+ "aboutFrom": {
+  "title": "Astragalus distortus",
+  "rev": 1329389944,
+  "at": "2026-12-18"
+ }
 }

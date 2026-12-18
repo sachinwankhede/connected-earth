@@ -9,5 +9,10 @@
  "sid": "rq6ndzrb",
  "sk": "taxon",
  "src": "legacy",
- "was": "phoenicoparrus-andinus"
+ "was": "phoenicoparrus-andinus",
+ "aboutFrom": {
+  "title": "Andean flamingo",
+  "rev": 1384663581,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Argemone pleiacantha is a species of flowering plant in the poppy family known by the common name southwestern prickly poppy.",
- "was": "argemone-pleiacantha"
+ "was": "argemone-pleiacantha",
+ "aboutFrom": {
+  "title": "Argemone pleiacantha",
+  "rev": 1208503993,
+  "at": "2026-12-18"
+ }
 }

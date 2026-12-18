@@ -9,5 +9,10 @@
  "sid": "3xgnsdn3",
  "sk": "taxon",
  "src": "legacy",
- "was": "ribes-roezlii"
+ "was": "ribes-roezlii",
+ "aboutFrom": {
+  "title": "Ribes roezlii",
+  "rev": 1309820202,
+  "at": "2026-12-18"
+ }
 }

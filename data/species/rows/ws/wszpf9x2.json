@@ -9,5 +9,10 @@
  "sid": "wszpf9x2",
  "sk": "taxon",
  "src": "legacy",
- "was": "naja-oxiana"
+ "was": "naja-oxiana",
+ "aboutFrom": {
+  "title": "Caspian cobra",
+  "rev": 1390582432,
+  "at": "2026-12-18"
+ }
 }

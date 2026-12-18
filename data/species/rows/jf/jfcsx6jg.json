@@ -9,5 +9,10 @@
  "sid": "jfcsx6jg",
  "sk": "taxon",
  "src": "legacy",
- "was": "alectura-lathami"
+ "was": "alectura-lathami",
+ "aboutFrom": {
+  "title": "Australian brushturkey",
+  "rev": 1385948510,
+  "at": "2026-12-18"
+ }
 }

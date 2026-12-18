@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The western tanager is a medium-sized American songbird. Formerly placed in the tanager family (Thraupidae), it and other members of its genus are now classified in the cardinal family (Cardinalidae).",
- "was": "piranga-ludoviciana"
+ "was": "piranga-ludoviciana",
+ "aboutFrom": {
+  "title": "Piranga ludoviciana",
+  "rev": 1375804379,
+  "at": "2026-12-18"
+ }
 }

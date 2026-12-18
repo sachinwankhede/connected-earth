@@ -9,5 +9,10 @@
  "sid": "g3gmtshk",
  "sk": "taxon",
  "src": "legacy",
- "was": "claytonia-sibirica"
+ "was": "claytonia-sibirica",
+ "aboutFrom": {
+  "title": "Claytonia sibirica",
+  "rev": 1371680009,
+  "at": "2026-12-18"
+ }
 }

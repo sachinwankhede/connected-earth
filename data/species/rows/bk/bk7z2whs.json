@@ -9,5 +9,10 @@
  "sid": "bk7z2whs",
  "sk": "taxon",
  "src": "legacy",
- "was": "penstemon-cyanocaulis"
+ "was": "penstemon-cyanocaulis",
+ "aboutFrom": {
+  "title": "Penstemon cyanocaulis",
+  "rev": 1374849265,
+  "at": "2026-12-18"
+ }
 }

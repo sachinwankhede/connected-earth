@@ -9,5 +9,10 @@
  "sid": "rx6vp43c",
  "sk": "taxon",
  "src": "legacy",
- "was": "tayassu-pecari"
+ "was": "tayassu-pecari",
+ "aboutFrom": {
+  "title": "White-lipped peccary",
+  "rev": 1386785832,
+  "at": "2026-12-18"
+ }
 }

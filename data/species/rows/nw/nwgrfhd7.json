@@ -9,5 +9,10 @@
  "sid": "nwgrfhd7",
  "sk": "taxon",
  "src": "legacy",
- "was": "microtus-pennsylvanicus"
+ "was": "microtus-pennsylvanicus",
+ "aboutFrom": {
+  "title": "Microtus pennsylvanicus",
+  "rev": 1390976762,
+  "at": "2026-12-18"
+ }
 }

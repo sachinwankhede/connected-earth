@@ -10,5 +10,10 @@
  "sid": "857d4b7f",
  "sk": "taxon",
  "src": "legacy",
- "was": "oryx-leucoryx"
+ "was": "oryx-leucoryx",
+ "aboutFrom": {
+  "title": "Arabian oryx",
+  "rev": 1389435016,
+  "at": "2026-12-18"
+ }
 }

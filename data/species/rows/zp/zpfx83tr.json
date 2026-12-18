@@ -9,5 +9,10 @@
  "sid": "zpfx83tr",
  "sk": "taxon",
  "src": "legacy",
- "was": "lobatus-gigas"
+ "was": "lobatus-gigas",
+ "aboutFrom": {
+  "title": "Queen conch",
+  "rev": 1390408186,
+  "at": "2026-12-18"
+ }
 }

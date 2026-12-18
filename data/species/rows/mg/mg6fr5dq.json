@@ -9,5 +9,10 @@
  "sid": "mg6fr5dq",
  "sk": "taxon",
  "src": "legacy",
- "was": "juniperus-virginiana"
+ "was": "juniperus-virginiana",
+ "aboutFrom": {
+  "title": "Juniperus virginiana",
+  "rev": 1386369045,
+  "at": "2026-12-18"
+ }
 }

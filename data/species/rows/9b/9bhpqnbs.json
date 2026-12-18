@@ -9,5 +9,10 @@
  "sid": "9bhpqnbs",
  "sk": "taxon",
  "src": "legacy",
- "was": "ferocactus-cylindraceus"
+ "was": "ferocactus-cylindraceus",
+ "aboutFrom": {
+  "title": "Ferocactus cylindraceus",
+  "rev": 1385708534,
+  "at": "2026-12-18"
+ }
 }

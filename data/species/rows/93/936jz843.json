@@ -9,5 +9,10 @@
  "sid": "936jz843",
  "sk": "taxon",
  "src": "legacy",
- "was": "stanleya-pinnata"
+ "was": "stanleya-pinnata",
+ "aboutFrom": {
+  "title": "Stanleya pinnata",
+  "rev": 1301306551,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Encelia californica is a species of flowering plant in the family Asteraceae It is commonly referred to as California coast sunflower and California bush sunflower.",
- "was": "encelia-californica"
+ "was": "encelia-californica",
+ "aboutFrom": {
+  "title": "Encelia californica",
+  "rev": 1297741669,
+  "at": "2026-12-18"
+ }
 }

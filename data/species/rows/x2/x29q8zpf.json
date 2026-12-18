@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lycium barbarum is a shrub native to China, with present-day range across Asia and southeast Europe.",
- "was": "lycium-barbarum"
+ "was": "lycium-barbarum",
+ "aboutFrom": {
+  "title": "Lycium barbarum",
+  "rev": 1342294252,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "sillaginidae"
+ "was": "sillaginidae",
+ "aboutFrom": {
+  "title": "Sillaginidae",
+  "rev": 1378910917,
+  "at": "2026-12-18"
+ }
 }

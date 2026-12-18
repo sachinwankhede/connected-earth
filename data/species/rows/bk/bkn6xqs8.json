@@ -9,5 +9,10 @@
  "sid": "bkn6xqs8",
  "sk": "taxon",
  "src": "legacy",
- "was": "neofelis-diardi"
+ "was": "neofelis-diardi",
+ "aboutFrom": {
+  "title": "Sunda clouded leopard",
+  "rev": 1391560057,
+  "at": "2026-12-18"
+ }
 }

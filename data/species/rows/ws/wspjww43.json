@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Hecatera dysodea, the small ranunculus, is a moth of the family Noctuidae. It is found in Europe, primarily in Central Europe and Southern Europe.",
- "was": "hecatera-dysodea"
+ "was": "hecatera-dysodea",
+ "aboutFrom": {
+  "title": "Hecatera dysodea",
+  "rev": 1310196033,
+  "at": "2026-12-18"
+ }
 }

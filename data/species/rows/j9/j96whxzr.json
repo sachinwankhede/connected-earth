@@ -10,5 +10,10 @@
  "sid": "j96whxzr",
  "sk": "taxon",
  "src": "legacy",
- "was": "larix-decidua"
+ "was": "larix-decidua",
+ "aboutFrom": {
+  "title": "Larix decidua",
+  "rev": 1375082537,
+  "at": "2026-12-18"
+ }
 }

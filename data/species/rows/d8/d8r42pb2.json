@@ -9,5 +9,10 @@
  "sid": "d8r42pb2",
  "sk": "taxon",
  "src": "legacy",
- "was": "cephalophus-zebra"
+ "was": "cephalophus-zebra",
+ "aboutFrom": {
+  "title": "Zebra duiker",
+  "rev": 1384471830,
+  "at": "2026-12-18"
+ }
 }

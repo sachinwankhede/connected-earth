@@ -9,5 +9,10 @@
  "sid": "5p2b7ghh",
  "sk": "taxon",
  "src": "legacy",
- "was": "gambelia-wislizenii"
+ "was": "gambelia-wislizenii",
+ "aboutFrom": {
+  "title": "Long-nosed leopard lizard",
+  "rev": 1354653287,
+  "at": "2026-12-18"
+ }
 }

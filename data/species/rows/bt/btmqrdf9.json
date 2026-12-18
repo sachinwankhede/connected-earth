@@ -9,5 +9,10 @@
  "sid": "btmqrdf9",
  "sk": "taxon",
  "src": "legacy",
- "was": "aquila-audax-fleayi"
+ "was": "aquila-audax-fleayi",
+ "aboutFrom": {
+  "title": "Tasmanian wedge-tailed eagle",
+  "rev": 1379041551,
+  "at": "2026-12-18"
+ }
 }

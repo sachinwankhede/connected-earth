@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ceanothus velutinus, with the common names snowbrush ceanothus, red root, tobacco brush, and sticky laurel, is a species of shrub in the family Rhamnaceae.",
- "was": "ceanothus-velutinus"
+ "was": "ceanothus-velutinus",
+ "aboutFrom": {
+  "title": "Ceanothus velutinus",
+  "rev": 1375493840,
+  "at": "2026-12-18"
+ }
 }

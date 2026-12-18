@@ -9,5 +9,10 @@
  "sid": "q96nbs9w",
  "sk": "taxon",
  "src": "legacy",
- "was": "zephyranthes-atamasco"
+ "was": "zephyranthes-atamasco",
+ "aboutFrom": {
+  "title": "Zephyranthes atamasco",
+  "rev": 1390341191,
+  "at": "2026-12-18"
+ }
 }

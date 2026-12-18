@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lupinus arboreus, the yellow bush lupine, coastal bush lupine (US) or tree lupin (UK), is a species of flowering plant in the legume family Fabaceae.",
- "was": "lupinus-arboreus"
+ "was": "lupinus-arboreus",
+ "aboutFrom": {
+  "title": "Lupinus arboreus",
+  "rev": 1369639262,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "src": "legacy",
  "about": "Lasioglossum ephialtum is a species of sweat bee in the family Halictidae. A common name is nightmare sweat bee.",
  "stage": "pilot",
- "was": "lasioglossum-ephialtum"
+ "was": "lasioglossum-ephialtum",
+ "aboutFrom": {
+  "title": "Lasioglossum ephialtum",
+  "rev": 987523479,
+  "at": "2026-12-18"
+ }
 }

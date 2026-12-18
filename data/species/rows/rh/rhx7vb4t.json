@@ -9,5 +9,10 @@
  "sid": "rhx7vb4t",
  "sk": "taxon",
  "src": "legacy",
- "was": "ammotragus-lervia"
+ "was": "ammotragus-lervia",
+ "aboutFrom": {
+  "title": "Barbary sheep",
+  "rev": 1374564056,
+  "at": "2026-12-18"
+ }
 }

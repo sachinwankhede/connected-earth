@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Erythrostemon gilliesii is a shrub in the legume family. It is commonly known as bird of paradise, but it is not related to the bird of paradise genus Strelitzia.",
- "was": "erythrostemon-gilliesii"
+ "was": "erythrostemon-gilliesii",
+ "aboutFrom": {
+  "title": "Erythrostemon gilliesii",
+  "rev": 1356625701,
+  "at": "2026-12-18"
+ }
 }

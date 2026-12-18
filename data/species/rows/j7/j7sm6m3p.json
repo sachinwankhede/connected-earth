@@ -9,5 +9,10 @@
  "sid": "j7sm6m3p",
  "sk": "taxon",
  "src": "legacy",
- "was": "fratercula-cirrhata"
+ "was": "fratercula-cirrhata",
+ "aboutFrom": {
+  "title": "Tufted puffin",
+  "rev": 1377311478,
+  "at": "2026-12-18"
+ }
 }

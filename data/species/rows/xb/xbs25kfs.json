@@ -9,5 +9,10 @@
  "sid": "xbs25kfs",
  "sk": "taxon",
  "src": "legacy",
- "was": "cornus-canadensis"
+ "was": "cornus-canadensis",
+ "aboutFrom": {
+  "title": "Cornus canadensis",
+  "rev": 1376548713,
+  "at": "2026-12-18"
+ }
 }

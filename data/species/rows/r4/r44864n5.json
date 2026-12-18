@@ -9,5 +9,10 @@
  "sid": "r44864n5",
  "sk": "taxon",
  "src": "legacy",
- "was": "phlox-hoodii"
+ "was": "phlox-hoodii",
+ "aboutFrom": {
+  "title": "Phlox hoodii",
+  "rev": 1367045890,
+  "at": "2026-12-18"
+ }
 }

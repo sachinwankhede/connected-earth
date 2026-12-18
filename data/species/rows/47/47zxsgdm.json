@@ -9,5 +9,10 @@
  "sid": "47zxsgdm",
  "sk": "taxon",
  "src": "legacy",
- "was": "artibeus-jamaicensis"
+ "was": "artibeus-jamaicensis",
+ "aboutFrom": {
+  "title": "Jamaican fruit bat",
+  "rev": 1370686741,
+  "at": "2026-12-18"
+ }
 }

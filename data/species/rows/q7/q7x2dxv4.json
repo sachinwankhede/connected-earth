@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Eriophorum virginicum, the tawny cottongrass, is a species of flowering plant in the sedge family Cyperaceae.",
- "was": "eriophorum-virginicum"
+ "was": "eriophorum-virginicum",
+ "aboutFrom": {
+  "title": "Eriophorum virginicum",
+  "rev": 1355176856,
+  "at": "2026-12-18"
+ }
 }

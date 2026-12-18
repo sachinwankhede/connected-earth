@@ -9,5 +9,10 @@
  "sid": "9tw7k559",
  "sk": "taxon",
  "src": "legacy",
- "was": "pinus-taeda"
+ "was": "pinus-taeda",
+ "aboutFrom": {
+  "title": "Pinus taeda",
+  "rev": 1387459299,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "4nwsqxzq",
  "sk": "taxon",
  "src": "legacy",
- "was": "sialia-mexicana"
+ "was": "sialia-mexicana",
+ "aboutFrom": {
+  "title": "Sialia mexicana",
+  "rev": 1380711634,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "v2sjp9bb",
  "sk": "taxon",
  "src": "legacy",
- "was": "helarctos-malayanus"
+ "was": "helarctos-malayanus",
+ "aboutFrom": {
+  "title": "Sun bear",
+  "rev": 1388630368,
+  "at": "2026-12-18"
+ }
 }

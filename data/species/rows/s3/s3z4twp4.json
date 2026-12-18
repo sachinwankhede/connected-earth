@@ -9,5 +9,10 @@
  "sid": "s3z4twp4",
  "sk": "taxon",
  "src": "legacy",
- "was": "monarda-citriodora"
+ "was": "monarda-citriodora",
+ "aboutFrom": {
+  "title": "Monarda citriodora",
+  "rev": 1326050967,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "qk4v34f7",
  "sk": "taxon",
  "src": "legacy",
- "was": "vireo-griseus"
+ "was": "vireo-griseus",
+ "aboutFrom": {
+  "title": "Vireo griseus",
+  "rev": 1390923808,
+  "at": "2026-12-18"
+ }
 }

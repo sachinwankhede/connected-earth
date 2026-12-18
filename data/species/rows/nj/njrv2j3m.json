@@ -9,5 +9,10 @@
  "sid": "njrv2j3m",
  "sk": "taxon",
  "src": "legacy",
- "was": "vipera-ammodytes"
+ "was": "vipera-ammodytes",
+ "aboutFrom": {
+  "title": "Vipera ammodytes",
+  "rev": 1387341680,
+  "at": "2026-12-18"
+ }
 }

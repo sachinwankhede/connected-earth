@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Cercyonis oetus, the small wood-nymph or dark wood-nymph, is a butterfly of the family Nymphalidae. It is found in western North America.",
- "was": "cercyonis-oetus"
+ "was": "cercyonis-oetus",
+ "aboutFrom": {
+  "title": "Cercyonis oetus",
+  "rev": 1378338375,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "x3mtxcrb",
  "sk": "taxon",
  "src": "legacy",
- "was": "asclepias-perennis"
+ "was": "asclepias-perennis",
+ "aboutFrom": {
+  "title": "Asclepias perennis",
+  "rev": 1320877416,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "n2jmnw24",
  "sk": "taxon",
  "src": "legacy",
- "was": "aquila-adalberti"
+ "was": "aquila-adalberti",
+ "aboutFrom": {
+  "title": "Spanish imperial eagle",
+  "rev": 1381750398,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "sr3536wd",
  "sk": "taxon",
  "src": "legacy",
- "was": "phlox-pilosa"
+ "was": "phlox-pilosa",
+ "aboutFrom": {
+  "title": "Phlox pilosa",
+  "rev": 1306454417,
+  "at": "2026-12-18"
+ }
 }

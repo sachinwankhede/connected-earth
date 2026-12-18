@@ -9,5 +9,10 @@
  "sid": "jgsz472h",
  "sk": "taxon",
  "src": "legacy",
- "was": "peromyscus-leucopus"
+ "was": "peromyscus-leucopus",
+ "aboutFrom": {
+  "title": "Peromyscus leucopus",
+  "rev": 1391620092,
+  "at": "2026-12-18"
+ }
 }

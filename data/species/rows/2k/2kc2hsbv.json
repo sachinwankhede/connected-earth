@@ -9,5 +9,10 @@
  "sid": "2kc2hsbv",
  "sk": "taxon",
  "src": "legacy",
- "was": "spatula-clypeata"
+ "was": "spatula-clypeata",
+ "aboutFrom": {
+  "title": "Spatula clypeata",
+  "rev": 1387344016,
+  "at": "2026-12-18"
+ }
 }

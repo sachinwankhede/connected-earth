@@ -9,5 +9,10 @@
  "sid": "jz3vv6c4",
  "sk": "taxon",
  "src": "legacy",
- "was": "lasioglossum-sisymbrii"
+ "was": "lasioglossum-sisymbrii",
+ "aboutFrom": {
+  "title": "Lasioglossum sisymbrii",
+  "rev": 1346359965,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "2gkc6v7r",
  "sk": "taxon",
  "src": "legacy",
- "was": "oncorhynchus-mykiss"
+ "was": "oncorhynchus-mykiss",
+ "aboutFrom": {
+  "title": "Rainbow trout",
+  "rev": 1390427010,
+  "at": "2026-12-18"
+ }
 }

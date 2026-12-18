@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Anisota virginiensis, the pink-striped oakworm moth, is a species of silk moth of the family Saturniidae.",
- "was": "anisota-virginiensis"
+ "was": "anisota-virginiensis",
+ "aboutFrom": {
+  "title": "Anisota virginiensis",
+  "rev": 1382917955,
+  "at": "2026-12-18"
+ }
 }

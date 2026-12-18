@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lupinus littoralis is a species of lupine known by the common name seashore lupine.",
- "was": "lupinus-littoralis"
+ "was": "lupinus-littoralis",
+ "aboutFrom": {
+  "title": "Lupinus littoralis",
+  "rev": 1301294072,
+  "at": "2026-12-18"
+ }
 }

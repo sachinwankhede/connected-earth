@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Adelges tsugae, the hemlock woolly adelgid () or HWA, is an insect of the order Hemiptera (true bugs) native to East Asia. It feeds by sucking sap from hemlock and spruce trees.",
- "was": "adelges-tsugae"
+ "was": "adelges-tsugae",
+ "aboutFrom": {
+  "title": "Adelges tsugae",
+  "rev": 1370728385,
+  "at": "2026-12-18"
+ }
 }

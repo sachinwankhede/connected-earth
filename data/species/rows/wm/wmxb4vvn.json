@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The common myna or Indian myna, sometimes spelled mynah, is a bird in the family Sturnidae, native to Asia.",
- "was": "acridotheres-tristis"
+ "was": "acridotheres-tristis",
+ "aboutFrom": {
+  "title": "Acridotheres tristis",
+  "rev": 1387389559,
+  "at": "2026-12-18"
+ }
 }

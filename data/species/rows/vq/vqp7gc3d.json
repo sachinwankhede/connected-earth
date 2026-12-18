@@ -9,5 +9,10 @@
  "sid": "vqp7gc3d",
  "sk": "taxon",
  "src": "legacy",
- "was": "anogeissus-pendula"
+ "was": "anogeissus-pendula",
+ "aboutFrom": {
+  "title": "Anogeissus pendula",
+  "rev": 1391422158,
+  "at": "2026-12-18"
+ }
 }

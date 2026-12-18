@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lasioglossum leucozonium (Schrank, 1781), also known as Lasioglossum similis, is a widespread solitary sweat bee found in North America, Europe, Asia, and parts of northern Africa.",
- "was": "lasioglossum-leucozonium"
+ "was": "lasioglossum-leucozonium",
+ "aboutFrom": {
+  "title": "Lasioglossum leucozonium",
+  "rev": 1380690285,
+  "at": "2026-12-18"
+ }
 }

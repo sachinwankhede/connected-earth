@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Agama picticauda, also known commonly as Peters's rock agama and the African redhead agama, is a species of lizard in the family Agamidae. The species is native to West Africa.",
- "was": "agama-picticauda"
+ "was": "agama-picticauda",
+ "aboutFrom": {
+  "title": "Agama picticauda",
+  "rev": 1390941932,
+  "at": "2026-12-18"
+ }
 }

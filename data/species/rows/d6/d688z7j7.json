@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Symphyotrichum ericoides, with common names white heath aster, frost aster, and heath aster, is a species of flowering plant in the family Asteraceae native to much of central and eastern North…",
- "was": "symphyotrichum-ericoides"
+ "was": "symphyotrichum-ericoides",
+ "aboutFrom": {
+  "title": "Symphyotrichum ericoides",
+  "rev": 1354930469,
+  "at": "2026-12-18"
+ }
 }

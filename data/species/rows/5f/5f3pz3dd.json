@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Vallisneria americana, commonly called wild celery, water-celery, tape grass, or eelgrass, is a plant in the family Hydrocharitaceae, the \"tape-grasses\".",
- "was": "vallisneria-americana"
+ "was": "vallisneria-americana",
+ "aboutFrom": {
+  "title": "Vallisneria americana",
+  "rev": 1384985113,
+  "at": "2026-12-18"
+ }
 }

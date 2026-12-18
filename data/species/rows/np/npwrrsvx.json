@@ -10,5 +10,10 @@
  "sid": "npwrrsvx",
  "sk": "taxon",
  "src": "legacy",
- "was": "lynx-lynx"
+ "was": "lynx-lynx",
+ "aboutFrom": {
+  "title": "Eurasian lynx",
+  "rev": 1390644137,
+  "at": "2026-12-18"
+ }
 }

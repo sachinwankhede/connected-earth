@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "eleodes"
+ "was": "eleodes",
+ "aboutFrom": {
+  "title": "Eleodes",
+  "rev": 1373630345,
+  "at": "2026-12-18"
+ }
 }

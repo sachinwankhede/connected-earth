@@ -9,5 +9,10 @@
  "sid": "v8z6h6b8",
  "sk": "taxon",
  "src": "legacy",
- "was": "chorthippus-biguttulus"
+ "was": "chorthippus-biguttulus",
+ "aboutFrom": {
+  "title": "Chorthippus biguttulus",
+  "rev": 1387506999,
+  "at": "2026-12-18"
+ }
 }

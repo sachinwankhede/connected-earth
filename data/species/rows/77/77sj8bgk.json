@@ -9,5 +9,10 @@
  "sid": "77sj8bgk",
  "sk": "taxon",
  "src": "legacy",
- "was": "trapa-natans"
+ "was": "trapa-natans",
+ "aboutFrom": {
+  "title": "Trapa natans",
+  "rev": 1390086861,
+  "at": "2026-12-18"
+ }
 }

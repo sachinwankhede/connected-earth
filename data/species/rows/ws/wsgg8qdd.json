@@ -9,5 +9,10 @@
  "sid": "wsgg8qdd",
  "sk": "taxon",
  "src": "legacy",
- "was": "bolboschoenus-maritimus"
+ "was": "bolboschoenus-maritimus",
+ "aboutFrom": {
+  "title": "Bolboschoenus maritimus",
+  "rev": 1314114002,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Artemisia bigelovii is a North American species of sagebrush known by the common name Bigelow sagebrush or flat sagebrush. It grows in the deserts of the southwestern United States.",
- "was": "artemisia-bigelovii"
+ "was": "artemisia-bigelovii",
+ "aboutFrom": {
+  "title": "Artemisia bigelovii",
+  "rev": 1293455984,
+  "at": "2026-12-18"
+ }
 }

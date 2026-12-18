@@ -9,5 +9,10 @@
  "sid": "g7jwbzd7",
  "sk": "taxon",
  "src": "legacy",
- "was": "procavia-capensis"
+ "was": "procavia-capensis",
+ "aboutFrom": {
+  "title": "Rock hyrax",
+  "rev": 1390536165,
+  "at": "2026-12-18"
+ }
 }

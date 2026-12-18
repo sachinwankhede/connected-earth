@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "An apple is the round, edible fruit of an apple tree. Fruit trees of the orchard or domestic apple, the most widely grown in the genus, are cultivated worldwide.",
- "was": "malus-domestica"
+ "was": "malus-domestica",
+ "aboutFrom": {
+  "title": "Malus domestica",
+  "rev": 1390068317,
+  "at": "2026-12-18"
+ }
 }

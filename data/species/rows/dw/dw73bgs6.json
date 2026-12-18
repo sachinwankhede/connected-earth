@@ -9,5 +9,10 @@
  "sid": "dw73bgs6",
  "sk": "taxon",
  "src": "legacy",
- "was": "eutropis-multifasciata"
+ "was": "eutropis-multifasciata",
+ "aboutFrom": {
+  "title": "Eutropis multifasciata",
+  "rev": 1373944034,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "gd3w3m24",
  "sk": "taxon",
  "src": "legacy",
- "was": "arenaria-interpres"
+ "was": "arenaria-interpres",
+ "aboutFrom": {
+  "title": "Ruddy turnstone",
+  "rev": 1386483792,
+  "at": "2026-12-18"
+ }
 }

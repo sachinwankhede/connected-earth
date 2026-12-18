@@ -9,5 +9,10 @@
  "sid": "nkwng6x5",
  "sk": "taxon",
  "src": "legacy",
- "was": "juniperus-occidentalis"
+ "was": "juniperus-occidentalis",
+ "aboutFrom": {
+  "title": "Juniperus occidentalis",
+  "rev": 1374534614,
+  "at": "2026-12-18"
+ }
 }

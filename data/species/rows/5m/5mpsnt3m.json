@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Gleditsia aquatica, commonly called water locust or swamp locust after its habitat of river swamps and slough margins, is a tree native to the Southeastern United States and adjacent regions.",
- "was": "gleditsia-aquatica"
+ "was": "gleditsia-aquatica",
+ "aboutFrom": {
+  "title": "Gleditsia aquatica",
+  "rev": 1314339459,
+  "at": "2026-12-18"
+ }
 }

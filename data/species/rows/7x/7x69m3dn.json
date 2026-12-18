@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex leptalea is a species of sedge known by the common names bristly-stalked sedge and flaccid sedge.",
- "was": "carex-leptalea"
+ "was": "carex-leptalea",
+ "aboutFrom": {
+  "title": "Carex leptalea",
+  "rev": 1297837041,
+  "at": "2026-12-18"
+ }
 }

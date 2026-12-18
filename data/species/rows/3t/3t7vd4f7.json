@@ -9,5 +9,10 @@
  "sid": "3t7vd4f7",
  "sk": "taxon",
  "src": "legacy",
- "was": "amphibolis-antarctica"
+ "was": "amphibolis-antarctica",
+ "aboutFrom": {
+  "title": "Amphibolis antarctica",
+  "rev": 1389256881,
+  "at": "2026-12-18"
+ }
 }

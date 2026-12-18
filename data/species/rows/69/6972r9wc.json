@@ -9,5 +9,10 @@
  "sid": "6972r9wc",
  "sk": "taxon",
  "src": "legacy",
- "was": "dicerorhinus-sumatrensis"
+ "was": "dicerorhinus-sumatrensis",
+ "aboutFrom": {
+  "title": "Sumatran rhinoceros",
+  "rev": 1392208565,
+  "at": "2026-12-18"
+ }
 }

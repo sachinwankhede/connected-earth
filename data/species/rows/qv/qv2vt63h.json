@@ -9,5 +9,10 @@
  "sid": "qv2vt63h",
  "sk": "taxon",
  "src": "legacy",
- "was": "frasera-speciosa"
+ "was": "frasera-speciosa",
+ "aboutFrom": {
+  "title": "Frasera speciosa",
+  "rev": 1337898692,
+  "at": "2026-12-18"
+ }
 }

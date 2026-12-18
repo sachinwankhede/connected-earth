@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The zebra dove, also known as the barred ground dove, or barred dove, is a species of bird of the dove family, Columbidae, native to Southeast Asia.",
- "was": "geopelia-striata"
+ "was": "geopelia-striata",
+ "aboutFrom": {
+  "title": "Geopelia striata",
+  "rev": 1390564123,
+  "at": "2026-12-18"
+ }
 }

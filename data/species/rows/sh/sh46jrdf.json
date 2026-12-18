@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Colias eurytheme, the orange sulphur, also known as the alfalfa butterfly and in its larval stage as the alfalfa caterpillar, is a butterfly of the family Pieridae, where it belongs to the lowland…",
- "was": "colias-eurytheme"
+ "was": "colias-eurytheme",
+ "aboutFrom": {
+  "title": "Colias eurytheme",
+  "rev": 1374819529,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "k98tw8w8",
  "sk": "taxon",
  "src": "legacy",
- "was": "hierophis-cypriensis"
+ "was": "hierophis-cypriensis",
+ "aboutFrom": {
+  "title": "Cyprus whip snake",
+  "rev": 1349490570,
+  "at": "2026-12-18"
+ }
 }

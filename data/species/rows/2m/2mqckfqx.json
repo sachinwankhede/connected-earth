@@ -9,5 +9,10 @@
  "sid": "2mqckfqx",
  "sk": "taxon",
  "src": "legacy",
- "was": "phoenicolacerta-troodica"
+ "was": "phoenicolacerta-troodica",
+ "aboutFrom": {
+  "title": "Phoenicolacerta troodica",
+  "rev": 1355338291,
+  "at": "2026-12-18"
+ }
 }

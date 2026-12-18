@@ -9,5 +9,10 @@
  "sid": "g889ffzh",
  "sk": "taxon",
  "src": "legacy",
- "was": "capreolus-pygargus"
+ "was": "capreolus-pygargus",
+ "aboutFrom": {
+  "title": "Siberian roe deer",
+  "rev": 1342152572,
+  "at": "2026-12-18"
+ }
 }

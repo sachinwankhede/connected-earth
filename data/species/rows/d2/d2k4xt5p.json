@@ -9,5 +9,10 @@
  "sid": "d2k4xt5p",
  "sk": "taxon",
  "src": "legacy",
- "was": "aquila-fasciata"
+ "was": "aquila-fasciata",
+ "aboutFrom": {
+  "title": "Bonelli's eagle",
+  "rev": 1390082125,
+  "at": "2026-12-18"
+ }
 }

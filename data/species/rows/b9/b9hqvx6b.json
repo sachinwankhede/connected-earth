@@ -9,5 +9,10 @@
  "sid": "b9hqvx6b",
  "sk": "taxon",
  "src": "legacy",
- "was": "glechoma-hederacea"
+ "was": "glechoma-hederacea",
+ "aboutFrom": {
+  "title": "Glechoma hederacea",
+  "rev": 1372702576,
+  "at": "2026-12-18"
+ }
 }

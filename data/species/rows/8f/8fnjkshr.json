@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Linum puberulum is a species of flax known by the common name plains flax.",
- "was": "linum-puberulum"
+ "was": "linum-puberulum",
+ "aboutFrom": {
+  "title": "Linum puberulum",
+  "rev": 1271792134,
+  "at": "2026-12-18"
+ }
 }

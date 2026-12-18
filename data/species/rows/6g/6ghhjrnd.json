@@ -9,5 +9,10 @@
  "sid": "6ghhjrnd",
  "sk": "taxon",
  "src": "legacy",
- "was": "crotalus-adamanteus"
+ "was": "crotalus-adamanteus",
+ "aboutFrom": {
+  "title": "Crotalus adamanteus",
+  "rev": 1385968444,
+  "at": "2026-12-18"
+ }
 }

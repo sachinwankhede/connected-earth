@@ -9,5 +9,10 @@
  "sid": "5xv697vn",
  "sk": "taxon",
  "src": "legacy",
- "was": "hetaerina-americana"
+ "was": "hetaerina-americana",
+ "aboutFrom": {
+  "title": "Hetaerina americana",
+  "rev": 1365412061,
+  "at": "2026-12-18"
+ }
 }

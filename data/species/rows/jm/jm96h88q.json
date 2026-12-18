@@ -9,5 +9,10 @@
  "sid": "jm96h88q",
  "sk": "taxon",
  "src": "legacy",
- "was": "pseudois-nayaur"
+ "was": "pseudois-nayaur",
+ "aboutFrom": {
+  "title": "Bharal",
+  "rev": 1365801056,
+  "at": "2026-12-18"
+ }
 }

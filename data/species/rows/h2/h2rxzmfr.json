@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "axis",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Hog deer",
+  "rev": 1384684193,
+  "at": "2026-12-18"
+ }
 }

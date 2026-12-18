@@ -9,5 +9,10 @@
  "sid": "2zgkfqkr",
  "sk": "taxon",
  "src": "legacy",
- "was": "ducula-latrans"
+ "was": "ducula-latrans",
+ "aboutFrom": {
+  "title": "Barking imperial pigeon",
+  "rev": 1355306933,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Paonias excaecata, the blinded sphinx, is a moth of the family Sphingidae. The species was first described by James Edward Smith in 1797.",
- "was": "paonias-excaecata"
+ "was": "paonias-excaecata",
+ "aboutFrom": {
+  "title": "Paonias excaecata",
+  "rev": 1321659475,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "2c2729vm",
  "sk": "taxon",
  "src": "legacy",
- "was": "pinus-strobus"
+ "was": "pinus-strobus",
+ "aboutFrom": {
+  "title": "Pinus strobus",
+  "rev": 1390441258,
+  "at": "2026-12-18"
+ }
 }

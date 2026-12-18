@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Penstemon palmeri, known as scented penstemon or Palmer penstemon, is a perennial plant in the veronica family that grows widely in the western United States.",
- "was": "penstemon-palmeri"
+ "was": "penstemon-palmeri",
+ "aboutFrom": {
+  "title": "Penstemon palmeri",
+  "rev": 1347176841,
+  "at": "2026-12-18"
+ }
 }

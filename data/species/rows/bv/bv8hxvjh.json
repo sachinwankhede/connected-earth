@@ -9,5 +9,10 @@
  "sid": "bv8hxvjh",
  "sk": "taxon",
  "src": "legacy",
- "was": "prosopis-glandulosa"
+ "was": "prosopis-glandulosa",
+ "aboutFrom": {
+  "title": "Prosopis glandulosa",
+  "rev": 1314346440,
+  "at": "2026-12-18"
+ }
 }

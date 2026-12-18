@@ -9,5 +9,10 @@
  "sid": "22v9jnc4",
  "sk": "taxon",
  "src": "legacy",
- "was": "alouatta-palliata"
+ "was": "alouatta-palliata",
+ "aboutFrom": {
+  "title": "Mantled howler",
+  "rev": 1370215729,
+  "at": "2026-12-18"
+ }
 }

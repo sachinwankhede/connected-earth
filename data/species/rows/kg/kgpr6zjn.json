@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Salix lutea is a species of willow known by the common name yellow willow.",
- "was": "salix-lutea"
+ "was": "salix-lutea",
+ "aboutFrom": {
+  "title": "Salix lutea",
+  "rev": 1315376052,
+  "at": "2026-12-18"
+ }
 }

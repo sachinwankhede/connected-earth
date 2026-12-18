@@ -9,5 +9,10 @@
  "sid": "fwnjd43z",
  "sk": "taxon",
  "src": "legacy",
- "was": "suaeda-nigra"
+ "was": "suaeda-nigra",
+ "aboutFrom": {
+  "title": "Suaeda nigra",
+  "rev": 1183218743,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The gold dust day gecko is a diurnal species of gecko. It lives in northern Madagascar, the Comoro Islands, and the Mascarene Islands; it has also been introduced to Hawaii and other Pacific islands.",
- "was": "phelsuma-laticauda"
+ "was": "phelsuma-laticauda",
+ "aboutFrom": {
+  "title": "Phelsuma laticauda",
+  "rev": 1379784098,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "nxc69mkw",
  "sk": "taxon",
  "src": "legacy",
- "was": "hipposideros-armiger"
+ "was": "hipposideros-armiger",
+ "aboutFrom": {
+  "title": "Great roundleaf bat",
+  "rev": 1348568633,
+  "at": "2026-12-18"
+ }
 }

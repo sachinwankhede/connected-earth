@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Bromus madritensis is a species of brome grass known by the common name compact brome. The specific epithet madritensis refers to Madrid, Spain.",
- "was": "bromus-rubens"
+ "was": "bromus-rubens",
+ "aboutFrom": {
+  "title": "Bromus rubens",
+  "rev": 1306215212,
+  "at": "2026-12-18"
+ }
 }

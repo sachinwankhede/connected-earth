@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Panicum capillare, known by the common name witchgrass, is a species of grass. It is a native plant to most of North America from the East Coast through all of the West Coast and California.",
- "was": "panicum-capillare"
+ "was": "panicum-capillare",
+ "aboutFrom": {
+  "title": "Panicum capillare",
+  "rev": 1374831191,
+  "at": "2026-12-18"
+ }
 }

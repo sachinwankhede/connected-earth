@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Diospyros texana is a species of persimmon that is native to central, south and west Texas and southwest Oklahoma in the United States, and eastern Chihuahua, Coahuila, Nuevo León, and Tamaulipas in…",
- "was": "diospyros-texana"
+ "was": "diospyros-texana",
+ "aboutFrom": {
+  "title": "Diospyros texana",
+  "rev": 1336971223,
+  "at": "2026-12-18"
+ }
 }

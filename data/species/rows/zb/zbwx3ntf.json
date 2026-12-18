@@ -9,5 +9,10 @@
  "sid": "zbwx3ntf",
  "sk": "taxon",
  "src": "legacy",
- "was": "lactuca-graminifolia"
+ "was": "lactuca-graminifolia",
+ "aboutFrom": {
+  "title": "Lactuca graminifolia",
+  "rev": 1342045206,
+  "at": "2026-12-18"
+ }
 }

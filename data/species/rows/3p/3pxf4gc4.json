@@ -9,5 +9,10 @@
  "sid": "3pxf4gc4",
  "sk": "taxon",
  "src": "legacy",
- "was": "ara-ambiguus"
+ "was": "ara-ambiguus",
+ "aboutFrom": {
+  "title": "Great green macaw",
+  "rev": 1382314729,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Stachytarpheta jamaicensis is a species of plant in the family Verbenaceae, native throughout the Caribbean, including Florida.",
- "was": "stachytarpheta-jamaicensis"
+ "was": "stachytarpheta-jamaicensis",
+ "aboutFrom": {
+  "title": "Stachytarpheta jamaicensis",
+  "rev": 1391091907,
+  "at": "2026-12-18"
+ }
 }

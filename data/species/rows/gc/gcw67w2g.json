@@ -9,5 +9,10 @@
  "sid": "gcw67w2g",
  "sk": "taxon",
  "src": "legacy",
- "was": "leopardus-geoffroyi"
+ "was": "leopardus-geoffroyi",
+ "aboutFrom": {
+  "title": "Geoffroy's cat",
+  "rev": 1381763461,
+  "at": "2026-12-18"
+ }
 }

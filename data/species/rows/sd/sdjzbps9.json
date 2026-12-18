@@ -9,5 +9,10 @@
  "sid": "sdjzbps9",
  "sk": "taxon",
  "src": "legacy",
- "was": "xanthisma-spinulosum"
+ "was": "xanthisma-spinulosum",
+ "aboutFrom": {
+  "title": "Xanthisma spinulosum",
+  "rev": 1343792534,
+  "at": "2026-12-18"
+ }
 }

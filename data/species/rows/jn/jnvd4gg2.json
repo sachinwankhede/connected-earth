@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Oenothera primiveris is a species of flowering plant in the evening primrose family known by the common names yellow desert evening primrose, bottle evening-primrose, and desert evening-primrose.",
- "was": "oenothera-primiveris"
+ "was": "oenothera-primiveris",
+ "aboutFrom": {
+  "title": "Oenothera primiveris",
+  "rev": 1378718863,
+  "at": "2026-12-18"
+ }
 }

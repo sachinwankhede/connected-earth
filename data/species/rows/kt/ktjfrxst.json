@@ -10,5 +10,10 @@
  "sid": "ktjfrxst",
  "sk": "taxon",
  "src": "legacy",
- "was": "posidonia-australis"
+ "was": "posidonia-australis",
+ "aboutFrom": {
+  "title": "Posidonia australis",
+  "rev": 1381848394,
+  "at": "2026-12-18"
+ }
 }

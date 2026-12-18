@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "ceanothus"
+ "was": "ceanothus",
+ "aboutFrom": {
+  "title": "Ceanothus",
+  "rev": 1371764446,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "9xt5sh57",
  "sk": "taxon",
  "src": "legacy",
- "was": "cyanocitta-stelleri"
+ "was": "cyanocitta-stelleri",
+ "aboutFrom": {
+  "title": "Cyanocitta stelleri",
+  "rev": 1381687829,
+  "at": "2026-12-18"
+ }
 }

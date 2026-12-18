@@ -9,5 +9,10 @@
  "sid": "jr37qkqp",
  "sk": "taxon",
  "src": "legacy",
- "was": "avena-sterilis"
+ "was": "avena-sterilis",
+ "aboutFrom": {
+  "title": "Avena sterilis",
+  "rev": 1370586496,
+  "at": "2026-12-18"
+ }
 }

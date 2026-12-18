@@ -9,5 +9,10 @@
  "sid": "6k5fr2f8",
  "sk": "taxon",
  "src": "legacy",
- "was": "strix-varia"
+ "was": "strix-varia",
+ "aboutFrom": {
+  "title": "Barred owl",
+  "rev": 1391534320,
+  "at": "2026-12-18"
+ }
 }

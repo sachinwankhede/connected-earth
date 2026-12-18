@@ -9,5 +9,10 @@
  "sid": "dpq64kwc",
  "sk": "taxon",
  "src": "legacy",
- "was": "cynodon-dactylon"
+ "was": "cynodon-dactylon",
+ "aboutFrom": {
+  "title": "Cynodon dactylon",
+  "rev": 1391081558,
+  "at": "2026-12-18"
+ }
 }

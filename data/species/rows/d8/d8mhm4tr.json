@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Passiflora suberosa is a species of passionflower that is native to the Americas. It is commonly known as corkystem passionflower due to the corkiness of older stems.",
- "was": "passiflora-suberosa"
+ "was": "passiflora-suberosa",
+ "aboutFrom": {
+  "title": "Passiflora suberosa",
+  "rev": 1390341355,
+  "at": "2026-12-18"
+ }
 }

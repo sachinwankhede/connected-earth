@@ -10,5 +10,10 @@
  "sid": "x528jhq5",
  "sk": "taxon",
  "src": "legacy",
- "was": "pinus-cembra"
+ "was": "pinus-cembra",
+ "aboutFrom": {
+  "title": "Swiss pine",
+  "rev": 1377967893,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "4dmwpswn",
  "sk": "taxon",
  "src": "legacy",
- "was": "penstemon-purpusii"
+ "was": "penstemon-purpusii",
+ "aboutFrom": {
+  "title": "Penstemon purpusii",
+  "rev": 1215552289,
+  "at": "2026-12-18"
+ }
 }

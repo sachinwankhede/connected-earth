@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Trypodendron lineatum, known generally as striped ambrosia beetle, is a species of typical bark beetle in the family Curculionidae.",
- "was": "trypodendron-lineatum"
+ "was": "trypodendron-lineatum",
+ "aboutFrom": {
+  "title": "Trypodendron lineatum",
+  "rev": 1384450644,
+  "at": "2026-12-18"
+ }
 }

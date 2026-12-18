@@ -11,5 +11,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "atta"
+ "was": "atta",
+ "aboutFrom": {
+  "title": "Leafcutter ant",
+  "rev": 1390767644,
+  "at": "2026-12-18"
+ }
 }

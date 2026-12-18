@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Euphorbia fendleri is a species of Euphorbia known by the common name Fendler's sandmat.",
- "was": "euphorbia-fendleri"
+ "was": "euphorbia-fendleri",
+ "aboutFrom": {
+  "title": "Euphorbia fendleri",
+  "rev": 1390340606,
+  "at": "2026-12-18"
+ }
 }

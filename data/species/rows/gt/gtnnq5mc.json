@@ -9,5 +9,10 @@
  "sid": "gtnnq5mc",
  "sk": "taxon",
  "src": "legacy",
- "was": "lupinus-dalesiae"
+ "was": "lupinus-dalesiae",
+ "aboutFrom": {
+  "title": "Lupinus dalesiae",
+  "rev": 1297844986,
+  "at": "2026-12-18"
+ }
 }

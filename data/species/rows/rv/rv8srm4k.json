@@ -9,5 +9,10 @@
  "sid": "rv8srm4k",
  "sk": "taxon",
  "src": "legacy",
- "was": "crocodylus-johnstoni"
+ "was": "crocodylus-johnstoni",
+ "aboutFrom": {
+  "title": "Freshwater crocodile",
+  "rev": 1386450385,
+  "at": "2026-12-18"
+ }
 }

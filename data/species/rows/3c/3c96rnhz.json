@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "eleutherodactylus-coqui"
+ "was": "eleutherodactylus-coqui",
+ "aboutFrom": {
+  "title": "Common coquí",
+  "rev": 1376701612,
+  "at": "2026-12-18"
+ }
 }

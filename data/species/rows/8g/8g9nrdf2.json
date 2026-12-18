@@ -9,5 +9,10 @@
  "sid": "8g9nrdf2",
  "sk": "taxon",
  "src": "legacy",
- "was": "thunnus-albacares"
+ "was": "thunnus-albacares",
+ "aboutFrom": {
+  "title": "Yellowfin tuna",
+  "rev": 1389122630,
+  "at": "2026-12-18"
+ }
 }

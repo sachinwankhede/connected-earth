@@ -10,5 +10,10 @@
  "sid": "prdjpd6j",
  "sk": "taxon",
  "src": "legacy",
- "was": "pan-troglodytes-verus"
+ "was": "pan-troglodytes-verus",
+ "aboutFrom": {
+  "title": "Western chimpanzee",
+  "rev": 1382452157,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "t7nqtpbh",
  "sk": "taxon",
  "src": "legacy",
- "was": "sporobolus-pyramidalis"
+ "was": "sporobolus-pyramidalis",
+ "aboutFrom": {
+  "title": "Sporobolus pyramidalis",
+  "rev": 1344395887,
+  "at": "2026-12-18"
+ }
 }

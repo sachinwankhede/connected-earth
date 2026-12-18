@@ -9,5 +9,10 @@
  "sid": "5gz4kdm9",
  "sk": "taxon",
  "src": "legacy",
- "was": "junonia-coenia"
+ "was": "junonia-coenia",
+ "aboutFrom": {
+  "title": "Junonia coenia",
+  "rev": 1386083539,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "fqfxskg2",
  "sk": "taxon",
  "src": "legacy",
- "was": "ipomoea-sagittata"
+ "was": "ipomoea-sagittata",
+ "aboutFrom": {
+  "title": "Ipomoea sagittata",
+  "rev": 1314843161,
+  "at": "2026-12-18"
+ }
 }

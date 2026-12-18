@@ -9,5 +9,10 @@
  "sid": "8stc7t7p",
  "sk": "taxon",
  "src": "legacy",
- "was": "penstemon-cyananthus"
+ "was": "penstemon-cyananthus",
+ "aboutFrom": {
+  "title": "Penstemon cyananthus",
+  "rev": 1370572948,
+  "at": "2026-12-18"
+ }
 }

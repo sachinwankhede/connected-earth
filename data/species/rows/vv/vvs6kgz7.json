@@ -9,5 +9,10 @@
  "sid": "vvs6kgz7",
  "sk": "taxon",
  "src": "legacy",
- "was": "onychognathus-frater"
+ "was": "onychognathus-frater",
+ "aboutFrom": {
+  "title": "Socotra starling",
+  "rev": 1379847840,
+  "at": "2026-12-18"
+ }
 }

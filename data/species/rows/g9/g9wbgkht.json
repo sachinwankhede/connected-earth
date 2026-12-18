@@ -9,5 +9,10 @@
  "sid": "g9wbgkht",
  "sk": "taxon",
  "src": "legacy",
- "was": "canis-lupus-arctos"
+ "was": "canis-lupus-arctos",
+ "aboutFrom": {
+  "title": "Arctic wolf",
+  "rev": 1390408778,
+  "at": "2026-12-18"
+ }
 }

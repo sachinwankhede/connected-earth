@@ -9,5 +9,10 @@
  "sid": "thp2xv7r",
  "sk": "taxon",
  "src": "legacy",
- "was": "falco-rupicolus"
+ "was": "falco-rupicolus",
+ "aboutFrom": {
+  "title": "Rock kestrel",
+  "rev": 1354949053,
+  "at": "2026-12-18"
+ }
 }

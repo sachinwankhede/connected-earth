@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Quercus turbinella is a North American species of oak known by the common names shrub oak, turbinella oak, shrub live oak, and gray oak.",
- "was": "quercus-turbinella"
+ "was": "quercus-turbinella",
+ "aboutFrom": {
+  "title": "Quercus turbinella",
+  "rev": 1363735246,
+  "at": "2026-12-18"
+ }
 }

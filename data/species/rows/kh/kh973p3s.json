@@ -9,5 +9,10 @@
  "sid": "kh973p3s",
  "sk": "taxon",
  "src": "legacy",
- "was": "sarracenia-purpurea"
+ "was": "sarracenia-purpurea",
+ "aboutFrom": {
+  "title": "Sarracenia purpurea",
+  "rev": 1390677831,
+  "at": "2026-12-18"
+ }
 }

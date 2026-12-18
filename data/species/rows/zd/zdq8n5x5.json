@@ -9,5 +9,10 @@
  "sid": "zdq8n5x5",
  "sk": "taxon",
  "src": "legacy",
- "was": "acmella-repens"
+ "was": "acmella-repens",
+ "aboutFrom": {
+  "title": "Acmella repens",
+  "rev": 1352445427,
+  "at": "2026-12-18"
+ }
 }

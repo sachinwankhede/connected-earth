@@ -9,5 +9,10 @@
  "sid": "3hz2n3cd",
  "sk": "taxon",
  "src": "legacy",
- "was": "trichodes-ornatus"
+ "was": "trichodes-ornatus",
+ "aboutFrom": {
+  "title": "Trichodes ornatus",
+  "rev": 1283478348,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Callosamia promethea, commonly known as the promethea silkmoth, is a member of the family Saturniidae, which contains approximately 2,300 species.",
- "was": "callosamia-promethea"
+ "was": "callosamia-promethea",
+ "aboutFrom": {
+  "title": "Callosamia promethea",
+  "rev": 1389638401,
+  "at": "2026-12-18"
+ }
 }

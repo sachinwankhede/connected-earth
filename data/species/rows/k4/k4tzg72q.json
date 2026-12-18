@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Coccoloba diversifolia, known as pigeonplum or tietongue, is a species of the genus Coccoloba native to coastal areas of the Caribbean, Central America (Belize, Guatemala), southern Mexico, southern…",
- "was": "coccoloba-diversifolia"
+ "was": "coccoloba-diversifolia",
+ "aboutFrom": {
+  "title": "Coccoloba diversifolia",
+  "rev": 1314116091,
+  "at": "2026-12-18"
+ }
 }

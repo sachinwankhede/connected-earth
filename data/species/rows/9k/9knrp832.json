@@ -11,5 +11,10 @@
  "stage": "pilot",
  "tl": 2,
  "was": "polyodon-spathula",
- "wiki": "Paddlefish"
+ "wiki": "Paddlefish",
+ "aboutFrom": {
+  "title": "Paddlefish",
+  "rev": 1388862074,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "b3x4b4c7",
  "sk": "taxon",
  "src": "legacy",
- "was": "varanus-bengalensis"
+ "was": "varanus-bengalensis",
+ "aboutFrom": {
+  "title": "Bengal monitor",
+  "rev": 1377186724,
+  "at": "2026-12-18"
+ }
 }

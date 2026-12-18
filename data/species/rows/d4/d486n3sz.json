@@ -9,5 +9,10 @@
  "sid": "d486n3sz",
  "sk": "taxon",
  "src": "legacy",
- "was": "vulpes-macrotis"
+ "was": "vulpes-macrotis",
+ "aboutFrom": {
+  "title": "Kit fox",
+  "rev": 1391338838,
+  "at": "2026-12-18"
+ }
 }

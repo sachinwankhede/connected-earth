@@ -9,5 +9,10 @@
  "sid": "nfzvkrhn",
  "sk": "taxon",
  "src": "legacy",
- "was": "erinaceus-concolor"
+ "was": "erinaceus-concolor",
+ "aboutFrom": {
+  "title": "Southern white-breasted hedgehog",
+  "rev": 1340103409,
+  "at": "2026-12-18"
+ }
 }

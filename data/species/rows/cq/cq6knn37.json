@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "icthyophaga-ichthyaetus",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Grey-headed fish eagle",
+  "rev": 1380745007,
+  "at": "2026-12-18"
+ }
 }

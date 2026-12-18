@@ -9,5 +9,10 @@
  "sid": "c28mhrk3",
  "sk": "taxon",
  "src": "legacy",
- "was": "bombus-nevadensis"
+ "was": "bombus-nevadensis",
+ "aboutFrom": {
+  "title": "Bombus nevadensis",
+  "rev": 1356995781,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "826wnp26",
  "sk": "taxon",
  "src": "legacy",
- "was": "populus-deltoides"
+ "was": "populus-deltoides",
+ "aboutFrom": {
+  "title": "Populus deltoides",
+  "rev": 1380700734,
+  "at": "2026-12-18"
+ }
 }

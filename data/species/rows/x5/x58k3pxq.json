@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Myrica gale is a species of flowering plant in the family Myricaceae native to cool temperate regions of Eurasia and North America.",
- "was": "myrica-gale"
+ "was": "myrica-gale",
+ "aboutFrom": {
+  "title": "Myrica gale",
+  "rev": 1391190330,
+  "at": "2026-12-18"
+ }
 }

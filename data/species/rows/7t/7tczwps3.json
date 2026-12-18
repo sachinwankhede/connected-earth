@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "eurillas-latirostris",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Yellow-whiskered greenbul",
+  "rev": 1380728551,
+  "at": "2026-12-18"
+ }
 }

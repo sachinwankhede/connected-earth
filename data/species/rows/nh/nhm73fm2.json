@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Crataegus intricata is a species of hawthorn known by the common names Copenhagen hawthorn, Lange's thorn and thicket hawthorn. It is native to eastern Canada and the eastern United States.",
- "was": "crataegus-intricata"
+ "was": "crataegus-intricata",
+ "aboutFrom": {
+  "title": "Crataegus intricata",
+  "rev": 1191425431,
+  "at": "2026-12-18"
+ }
 }

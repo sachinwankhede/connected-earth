@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Nyssa aquatica, commonly called the water tupelo, cottongum, wild olive, large tupelo, tupelo-gum, or water-gum, is a large, long-lived tree in the tupelo family, Nyssaceae, that grows in swamps and…",
- "was": "nyssa-aquatica"
+ "was": "nyssa-aquatica",
+ "aboutFrom": {
+  "title": "Nyssa aquatica",
+  "rev": 1375561125,
+  "at": "2026-12-18"
+ }
 }

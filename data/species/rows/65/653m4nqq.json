@@ -9,5 +9,10 @@
  "sid": "653m4nqq",
  "sk": "taxon",
  "src": "legacy",
- "was": "lespedeza-capitata"
+ "was": "lespedeza-capitata",
+ "aboutFrom": {
+  "title": "Lespedeza capitata",
+  "rev": 1308181860,
+  "at": "2026-12-18"
+ }
 }

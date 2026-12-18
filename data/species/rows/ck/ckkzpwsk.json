@@ -9,5 +9,10 @@
  "sid": "ckkzpwsk",
  "sk": "taxon",
  "src": "legacy",
- "was": "thamnophis-sirtalis"
+ "was": "thamnophis-sirtalis",
+ "aboutFrom": {
+  "title": "Common garter snake",
+  "rev": 1392053332,
+  "at": "2026-12-18"
+ }
 }

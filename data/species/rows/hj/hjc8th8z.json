@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Agalinis purpurea (known by common names including purple false foxglove and purple gerardia) is an annual forb native to the eastern United States and Canada, which produces purple flowers in late…",
- "was": "agalinis-purpurea"
+ "was": "agalinis-purpurea",
+ "aboutFrom": {
+  "title": "Agalinis purpurea",
+  "rev": 1390312506,
+  "at": "2026-12-18"
+ }
 }

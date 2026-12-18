@@ -10,5 +10,10 @@
  "sid": "z26k2x9v",
  "sk": "taxon",
  "src": "legacy",
- "was": "schoenoplectus-californicus"
+ "was": "schoenoplectus-californicus",
+ "aboutFrom": {
+  "title": "Schoenoplectus californicus",
+  "rev": 1297746662,
+  "at": "2026-12-18"
+ }
 }

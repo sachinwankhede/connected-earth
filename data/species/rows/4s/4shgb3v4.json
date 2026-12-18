@@ -9,5 +9,10 @@
  "sid": "4shgb3v4",
  "sk": "taxon",
  "src": "legacy",
- "was": "athene-cunicularia"
+ "was": "athene-cunicularia",
+ "aboutFrom": {
+  "title": "Athene cunicularia",
+  "rev": 1384660384,
+  "at": "2026-12-18"
+ }
 }

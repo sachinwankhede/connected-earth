@@ -9,5 +9,10 @@
  "sid": "bhpz2nc8",
  "sk": "taxon",
  "src": "legacy",
- "was": "mirounga-leonina"
+ "was": "mirounga-leonina",
+ "aboutFrom": {
+  "title": "Southern elephant seal",
+  "rev": 1390290950,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "rq2r2sdt",
  "sk": "taxon",
  "src": "legacy",
- "was": "ara-macao"
+ "was": "ara-macao",
+ "aboutFrom": {
+  "title": "Scarlet macaw",
+  "rev": 1390201736,
+  "at": "2026-12-18"
+ }
 }

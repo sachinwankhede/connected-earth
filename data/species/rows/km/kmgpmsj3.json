@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Prionyx atratus is a species of thread-waisted wasp in the family Sphecidae.",
- "was": "prionyx-atratus"
+ "was": "prionyx-atratus",
+ "aboutFrom": {
+  "title": "Prionyx atratus",
+  "rev": 1343676477,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Silene menziesii is a species of flowering plant in the family Caryophyllaceae known by the common names Menzies' campion and Menzies' catchfly.",
- "was": "silene-menziesii"
+ "was": "silene-menziesii",
+ "aboutFrom": {
+  "title": "Silene menziesii",
+  "rev": 1297850410,
+  "at": "2026-12-18"
+ }
 }

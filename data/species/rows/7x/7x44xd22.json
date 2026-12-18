@@ -9,5 +9,10 @@
  "sid": "7x44xd22",
  "sk": "taxon",
  "src": "legacy",
- "was": "eacles-imperialis"
+ "was": "eacles-imperialis",
+ "aboutFrom": {
+  "title": "Eacles imperialis",
+  "rev": 1379808635,
+  "at": "2026-12-18"
+ }
 }

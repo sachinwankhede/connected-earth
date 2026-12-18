@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Buprestis aurulenta, commonly known as the golden jewel beetle or golden buprestid, is a species of beetle in the genus Buprestis.",
- "was": "buprestis-aurulenta"
+ "was": "buprestis-aurulenta",
+ "aboutFrom": {
+  "title": "Buprestis aurulenta",
+  "rev": 1387265814,
+  "at": "2026-12-18"
+ }
 }

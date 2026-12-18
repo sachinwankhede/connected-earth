@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "apodemus-speciosus"
+ "was": "apodemus-speciosus",
+ "aboutFrom": {
+  "title": "Large Japanese field mouse",
+  "rev": 1384655938,
+  "at": "2026-12-18"
+ }
 }

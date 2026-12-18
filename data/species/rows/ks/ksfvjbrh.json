@@ -9,5 +9,10 @@
  "sid": "ksfvjbrh",
  "sk": "taxon",
  "src": "legacy",
- "was": "rhamnus-cathartica"
+ "was": "rhamnus-cathartica",
+ "aboutFrom": {
+  "title": "Rhamnus cathartica",
+  "rev": 1379812754,
+  "at": "2026-12-18"
+ }
 }

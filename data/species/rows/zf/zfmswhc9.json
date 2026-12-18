@@ -9,5 +9,10 @@
  "sid": "zfmswhc9",
  "sk": "taxon",
  "src": "legacy",
- "was": "vespula-consobrina"
+ "was": "vespula-consobrina",
+ "aboutFrom": {
+  "title": "Vespula consobrina",
+  "rev": 1360007801,
+  "at": "2026-12-18"
+ }
 }

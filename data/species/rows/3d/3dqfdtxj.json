@@ -9,5 +9,10 @@
  "sid": "3dqfdtxj",
  "sk": "taxon",
  "src": "legacy",
- "was": "prunus-virginiana"
+ "was": "prunus-virginiana",
+ "aboutFrom": {
+  "title": "Prunus virginiana",
+  "rev": 1390171500,
+  "at": "2026-12-18"
+ }
 }

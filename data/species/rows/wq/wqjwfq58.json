@@ -9,5 +9,10 @@
  "sid": "wqjwfq58",
  "sk": "taxon",
  "src": "legacy",
- "was": "rhinopithecus-roxellana"
+ "was": "rhinopithecus-roxellana",
+ "aboutFrom": {
+  "title": "Golden snub-nosed monkey",
+  "rev": 1390961905,
+  "at": "2026-12-18"
+ }
 }

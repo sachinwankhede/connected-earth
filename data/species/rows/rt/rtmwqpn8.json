@@ -9,5 +9,10 @@
  "sid": "rtmwqpn8",
  "sk": "taxon",
  "src": "legacy",
- "was": "corylus-americana"
+ "was": "corylus-americana",
+ "aboutFrom": {
+  "title": "Corylus americana",
+  "rev": 1382394050,
+  "at": "2026-12-18"
+ }
 }

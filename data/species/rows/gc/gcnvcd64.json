@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "stolephorus",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Stolephorus",
+  "rev": 1386046990,
+  "at": "2026-12-18"
+ }
 }

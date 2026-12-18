@@ -9,5 +9,10 @@
  "sid": "nzrw6w93",
  "sk": "taxon",
  "src": "legacy",
- "was": "costus-scaber"
+ "was": "costus-scaber",
+ "aboutFrom": {
+  "title": "Costus scaber",
+  "rev": 1283281627,
+  "at": "2026-12-18"
+ }
 }

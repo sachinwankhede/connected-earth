@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lygodesmia juncea, the rush skeletonplant or just skeletonweed, is a species of flowering plant in the family Asteraceae, native to the western and central United States and western Canada.",
- "was": "lygodesmia-juncea"
+ "was": "lygodesmia-juncea",
+ "aboutFrom": {
+  "title": "Lygodesmia juncea",
+  "rev": 1306279191,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "fvpc6ksz",
  "sk": "taxon",
  "src": "legacy",
- "was": "gazella-gazella"
+ "was": "gazella-gazella",
+ "aboutFrom": {
+  "title": "Mountain gazelle",
+  "rev": 1380254037,
+  "at": "2026-12-18"
+ }
 }

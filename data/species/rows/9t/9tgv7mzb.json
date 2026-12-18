@@ -9,5 +9,10 @@
  "sid": "9tgv7mzb",
  "sk": "taxon",
  "src": "legacy",
- "was": "eriogonum-ovalifolium"
+ "was": "eriogonum-ovalifolium",
+ "aboutFrom": {
+  "title": "Eriogonum ovalifolium",
+  "rev": 1377999636,
+  "at": "2026-12-18"
+ }
 }

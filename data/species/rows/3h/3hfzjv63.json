@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ceanothus leucodermis, with the common names chaparral whitethorn or chaparral white thorn, is a species of shrub in the family Rhamnaceae.",
- "was": "ceanothus-leucodermis"
+ "was": "ceanothus-leucodermis",
+ "aboutFrom": {
+  "title": "Ceanothus leucodermis",
+  "rev": 1358217293,
+  "at": "2026-12-18"
+ }
 }

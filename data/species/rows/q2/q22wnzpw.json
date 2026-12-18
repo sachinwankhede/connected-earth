@@ -9,5 +9,10 @@
  "sid": "q22wnzpw",
  "sk": "taxon",
  "src": "legacy",
- "was": "euphydryas-phaeton"
+ "was": "euphydryas-phaeton",
+ "aboutFrom": {
+  "title": "Euphydryas phaeton",
+  "rev": 1381367269,
+  "at": "2026-12-18"
+ }
 }

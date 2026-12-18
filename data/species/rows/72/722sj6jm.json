@@ -9,5 +9,10 @@
  "sid": "722sj6jm",
  "sk": "taxon",
  "src": "legacy",
- "was": "anthornis-melanura"
+ "was": "anthornis-melanura",
+ "aboutFrom": {
+  "title": "New Zealand bellbird",
+  "rev": 1380009104,
+  "at": "2026-12-18"
+ }
 }

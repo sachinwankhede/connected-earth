@@ -9,5 +9,10 @@
  "sid": "86xvv4jp",
  "sk": "taxon",
  "src": "legacy",
- "was": "caranx-ignobilis"
+ "was": "caranx-ignobilis",
+ "aboutFrom": {
+  "title": "Giant trevally",
+  "rev": 1390646290,
+  "at": "2026-12-18"
+ }
 }

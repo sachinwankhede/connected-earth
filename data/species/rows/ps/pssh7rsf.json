@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "ardenna-carneipes",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Flesh-footed shearwater",
+  "rev": 1392066275,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "39n5w8gj",
  "sk": "taxon",
  "src": "legacy",
- "was": "ceratina-dupla"
+ "was": "ceratina-dupla",
+ "aboutFrom": {
+  "title": "Ceratina dupla",
+  "rev": 1206790778,
+  "at": "2026-12-18"
+ }
 }

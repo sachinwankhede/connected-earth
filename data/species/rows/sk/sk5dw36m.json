@@ -11,5 +11,10 @@
  "stage": "pilot",
  "tl": 1,
  "was": "sphagnum-centrale",
- "wiki": "Sphagnum centrale"
+ "wiki": "Sphagnum centrale",
+ "aboutFrom": {
+  "title": "Sphagnum centrale",
+  "rev": 1173368446,
+  "at": "2026-12-18"
+ }
 }

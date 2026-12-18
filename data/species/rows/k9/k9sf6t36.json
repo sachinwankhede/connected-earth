@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Feralia jocosa, the jocose sallow or the joker moth, is a moth of the family Noctuidae. The species was first described by Achille Guenée in 1852.",
- "was": "feralia-jocosa"
+ "was": "feralia-jocosa",
+ "aboutFrom": {
+  "title": "Feralia jocosa",
+  "rev": 1389807988,
+  "at": "2026-12-18"
+ }
 }

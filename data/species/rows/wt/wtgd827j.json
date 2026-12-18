@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Myosotis scorpioides, the true forget-me-not or water forget-me-not, is a forget-me-not plant species in the borage family, Boraginaceae.",
- "was": "myosotis-scorpioides"
+ "was": "myosotis-scorpioides",
+ "aboutFrom": {
+  "title": "Myosotis scorpioides",
+  "rev": 1390376000,
+  "at": "2026-12-18"
+ }
 }

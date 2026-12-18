@@ -9,5 +9,10 @@
  "sid": "zd8vxwfb",
  "sk": "taxon",
  "src": "legacy",
- "was": "quercus-suber"
+ "was": "quercus-suber",
+ "aboutFrom": {
+  "title": "Cork oak",
+  "rev": 1391378107,
+  "at": "2026-12-18"
+ }
 }

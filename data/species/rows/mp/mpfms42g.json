@@ -10,5 +10,10 @@
  "sid": "mpfms42g",
  "sk": "taxon",
  "src": "legacy",
- "was": "cryptomeria-japonica"
+ "was": "cryptomeria-japonica",
+ "aboutFrom": {
+  "title": "Cryptomeria",
+  "rev": 1382477874,
+  "at": "2026-12-18"
+ }
 }

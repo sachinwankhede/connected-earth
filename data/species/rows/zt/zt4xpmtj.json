@@ -9,5 +9,10 @@
  "sid": "zt4xpmtj",
  "sk": "taxon",
  "src": "legacy",
- "was": "ammospermophilus-harrisii"
+ "was": "ammospermophilus-harrisii",
+ "aboutFrom": {
+  "title": "Ammospermophilus harrisii",
+  "rev": 1379529276,
+  "at": "2026-12-18"
+ }
 }

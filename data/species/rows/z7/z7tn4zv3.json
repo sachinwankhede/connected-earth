@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Liatris spicata, the dense blazing star, prairie feather, gayfeather or button snakewort, is a herbaceous perennial flowering plant in the family Asteraceae.",
- "was": "liatris-spicata"
+ "was": "liatris-spicata",
+ "aboutFrom": {
+  "title": "Liatris spicata",
+  "rev": 1369890392,
+  "at": "2026-12-18"
+ }
 }

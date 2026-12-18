@@ -9,5 +9,10 @@
  "sid": "pj2vzc55",
  "sk": "taxon",
  "src": "legacy",
- "was": "spizella-breweri"
+ "was": "spizella-breweri",
+ "aboutFrom": {
+  "title": "Spizella breweri",
+  "rev": 1354922762,
+  "at": "2026-12-18"
+ }
 }

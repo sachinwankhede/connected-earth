@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "amphipoda",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Amphipoda",
+  "rev": 1390737545,
+  "at": "2026-12-18"
+ }
 }

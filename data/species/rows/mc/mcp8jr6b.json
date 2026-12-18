@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 3,
  "was": "anthus-rubescens",
- "wiki": "Anthus rubescens"
+ "wiki": "Anthus rubescens",
+ "aboutFrom": {
+  "title": "Anthus rubescens",
+  "rev": 1390434651,
+  "at": "2026-12-18"
+ }
 }

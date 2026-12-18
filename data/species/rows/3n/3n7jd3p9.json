@@ -9,5 +9,10 @@
  "sid": "3n7jd3p9",
  "sk": "taxon",
  "src": "legacy",
- "was": "oncorhynchus-nerka"
+ "was": "oncorhynchus-nerka",
+ "aboutFrom": {
+  "title": "Sockeye salmon",
+  "rev": 1390660817,
+  "at": "2026-12-18"
+ }
 }

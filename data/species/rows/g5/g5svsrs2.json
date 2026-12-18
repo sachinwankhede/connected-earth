@@ -11,5 +11,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "ocotea-usambarensis"
+ "was": "ocotea-usambarensis",
+ "aboutFrom": {
+  "title": "Ocotea usambarensis",
+  "rev": 1258931052,
+  "at": "2026-12-18"
+ }
 }

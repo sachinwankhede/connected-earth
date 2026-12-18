@@ -9,5 +9,10 @@
  "sid": "d87bcnmm",
  "sk": "taxon",
  "src": "legacy",
- "was": "capra-nubiana"
+ "was": "capra-nubiana",
+ "aboutFrom": {
+  "title": "Nubian ibex",
+  "rev": 1389131217,
+  "at": "2026-12-18"
+ }
 }

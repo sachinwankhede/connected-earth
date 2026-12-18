@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Quercus shumardii, the Shumard oak, spotted oak, Schneck oak, Shumard red oak, or swamp red oak, is one of the largest of the oak species in the red oak group.",
- "was": "quercus-shumardii"
+ "was": "quercus-shumardii",
+ "aboutFrom": {
+  "title": "Quercus shumardii",
+  "rev": 1363582021,
+  "at": "2026-12-18"
+ }
 }

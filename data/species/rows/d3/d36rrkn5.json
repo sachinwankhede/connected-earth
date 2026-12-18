@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Gaylussacia frondosa is a species of flowering plant in the heath family known by the common names dangleberry and blue huckleberry.",
- "was": "gaylussacia-frondosa"
+ "was": "gaylussacia-frondosa",
+ "aboutFrom": {
+  "title": "Gaylussacia frondosa",
+  "rev": 1369282932,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "8h9k3c4n",
  "sk": "taxon",
  "src": "legacy",
- "was": "ursus-arctos-beringianus"
+ "was": "ursus-arctos-beringianus",
+ "aboutFrom": {
+  "title": "Kamchatka brown bear",
+  "rev": 1375203028,
+  "at": "2026-12-18"
+ }
 }

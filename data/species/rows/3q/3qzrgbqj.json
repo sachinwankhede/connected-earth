@@ -9,5 +9,10 @@
  "sid": "3qzrgbqj",
  "sk": "taxon",
  "src": "legacy",
- "was": "pantherophis-obsoletus"
+ "was": "pantherophis-obsoletus",
+ "aboutFrom": {
+  "title": "Pantherophis obsoletus",
+  "rev": 1380718638,
+  "at": "2026-12-18"
+ }
 }

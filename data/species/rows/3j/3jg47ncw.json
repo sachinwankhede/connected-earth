@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Veronica americana, variously called American brooklime or American speedwell, is a flowering plant native to temperate and arctic Asia and North America where it grows in streams and bottomlands.",
- "was": "veronica-americana"
+ "was": "veronica-americana",
+ "aboutFrom": {
+  "title": "Veronica americana",
+  "rev": 1354518786,
+  "at": "2026-12-18"
+ }
 }

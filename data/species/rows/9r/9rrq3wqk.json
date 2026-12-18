@@ -9,5 +9,10 @@
  "sid": "9rrq3wqk",
  "sk": "taxon",
  "src": "legacy",
- "was": "magicicada-septendecim"
+ "was": "magicicada-septendecim",
+ "aboutFrom": {
+  "title": "Magicicada septendecim",
+  "rev": 1387510026,
+  "at": "2026-12-18"
+ }
 }

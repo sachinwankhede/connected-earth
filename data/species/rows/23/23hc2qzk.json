@@ -9,5 +9,10 @@
  "sid": "23hc2qzk",
  "sk": "taxon",
  "src": "legacy",
- "was": "lemur-catta"
+ "was": "lemur-catta",
+ "aboutFrom": {
+  "title": "Ring-tailed lemur",
+  "rev": 1390066635,
+  "at": "2026-12-18"
+ }
 }

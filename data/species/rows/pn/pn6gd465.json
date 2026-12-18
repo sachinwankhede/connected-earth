@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Abies procera, the noble fir, also called red fir, is a species of fir native to the Cascade Range and Pacific Coast Ranges of the northwestern Pacific Coast of the United States.",
- "was": "abies-procera"
+ "was": "abies-procera",
+ "aboutFrom": {
+  "title": "Abies procera",
+  "rev": 1382586492,
+  "at": "2026-12-18"
+ }
 }

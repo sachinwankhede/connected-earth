@@ -9,5 +9,10 @@
  "sid": "zfx4qxxx",
  "sk": "taxon",
  "src": "legacy",
- "was": "datura-wrightii"
+ "was": "datura-wrightii",
+ "aboutFrom": {
+  "title": "Datura wrightii",
+  "rev": 1391931774,
+  "at": "2026-12-18"
+ }
 }

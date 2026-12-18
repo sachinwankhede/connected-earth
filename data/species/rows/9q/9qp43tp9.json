@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Equisetum hyemale, commonly known as rough horsetail or scouring rush, is an evergreen perennial herbaceous pteridophyte in the horsetail family Equisetaceae native to Eurasia and Greenland.",
- "was": "equisetum-hyemale"
+ "was": "equisetum-hyemale",
+ "aboutFrom": {
+  "title": "Equisetum hyemale",
+  "rev": 1367133681,
+  "at": "2026-12-18"
+ }
 }

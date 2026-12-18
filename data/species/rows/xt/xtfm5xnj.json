@@ -9,5 +9,10 @@
  "sid": "xtfm5xnj",
  "sk": "taxon",
  "src": "legacy",
- "was": "boisea-trivittata"
+ "was": "boisea-trivittata",
+ "aboutFrom": {
+  "title": "Boisea trivittata",
+  "rev": 1342251820,
+  "at": "2026-12-18"
+ }
 }

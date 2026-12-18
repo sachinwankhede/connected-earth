@@ -9,5 +9,10 @@
  "sid": "x38vq5br",
  "sk": "taxon",
  "src": "legacy",
- "was": "rhododendron-maximum"
+ "was": "rhododendron-maximum",
+ "aboutFrom": {
+  "title": "Rhododendron maximum",
+  "rev": 1321454996,
+  "at": "2026-12-18"
+ }
 }

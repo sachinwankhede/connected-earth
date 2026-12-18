@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Cercis occidentalis, the western redbud or California redbud, is a small tree or shrub in the legume family, Fabaceae.",
- "was": "cercis-occidentalis"
+ "was": "cercis-occidentalis",
+ "aboutFrom": {
+  "title": "Cercis occidentalis",
+  "rev": 1338127982,
+  "at": "2026-12-18"
+ }
 }

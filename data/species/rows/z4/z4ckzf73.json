@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "stylophorum-diphyllum"
+ "was": "stylophorum-diphyllum",
+ "aboutFrom": {
+  "title": "Stylophorum diphyllum",
+  "rev": 1340528944,
+  "at": "2026-12-18"
+ }
 }

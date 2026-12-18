@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Dulichium is a monotypic genus of sedge containing the single species Dulichium arundinaceum, which is known by the common name threeway sedge.",
- "was": "dulichium-arundinaceum"
+ "was": "dulichium-arundinaceum",
+ "aboutFrom": {
+  "title": "Dulichium arundinaceum",
+  "rev": 1390757439,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "2s8gk7sb",
  "sk": "taxon",
  "src": "legacy",
- "was": "acer-rubrum"
+ "was": "acer-rubrum",
+ "aboutFrom": {
+  "title": "Acer rubrum",
+  "rev": 1380615068,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The Sonoma chipmunk is a species of rodent in the squirrel family Sciuridae. It is endemic to northwestern California in the United States.",
- "was": "tamias-sonomae"
+ "was": "tamias-sonomae",
+ "aboutFrom": {
+  "title": "Tamias sonomae",
+  "rev": 1381388949,
+  "at": "2026-12-18"
+ }
 }

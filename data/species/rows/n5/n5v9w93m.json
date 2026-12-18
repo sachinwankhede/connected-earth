@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Euphyes conspicua, the black dash, is a butterfly of the family Hesperiidae. The species was first described by William Henry Edwards in 1863.",
- "was": "euphyes-conspicua"
+ "was": "euphyes-conspicua",
+ "aboutFrom": {
+  "title": "Euphyes conspicua",
+  "rev": 1357027081,
+  "at": "2026-12-18"
+ }
 }

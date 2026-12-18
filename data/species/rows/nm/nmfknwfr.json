@@ -9,5 +9,10 @@
  "sid": "nmfknwfr",
  "sk": "taxon",
  "src": "legacy",
- "was": "pistacia-lentiscus"
+ "was": "pistacia-lentiscus",
+ "aboutFrom": {
+  "title": "Pistacia lentiscus",
+  "rev": 1380460709,
+  "at": "2026-12-18"
+ }
 }

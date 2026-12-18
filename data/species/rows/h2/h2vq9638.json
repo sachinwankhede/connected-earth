@@ -9,5 +9,10 @@
  "sid": "h2vq9638",
  "sk": "taxon",
  "src": "legacy",
- "was": "monarda-bradburiana"
+ "was": "monarda-bradburiana",
+ "aboutFrom": {
+  "title": "Monarda bradburiana",
+  "rev": 1120226304,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "prx6b2nn",
  "sk": "taxon",
  "src": "legacy",
- "was": "vaccinium-arboreum"
+ "was": "vaccinium-arboreum",
+ "aboutFrom": {
+  "title": "Vaccinium arboreum",
+  "rev": 1364797116,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "fkmkgs9h",
  "sk": "taxon",
  "src": "legacy",
- "was": "veronica-anagallis-aquatica"
+ "was": "veronica-anagallis-aquatica",
+ "aboutFrom": {
+  "title": "Veronica anagallis-aquatica",
+  "rev": 1376540190,
+  "at": "2026-12-18"
+ }
 }

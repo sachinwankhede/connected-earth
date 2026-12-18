@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Callophrys gryneus, the juniper hairstreak or olive hairstreak, is a butterfly native to North America. It belongs in the family Lycaenidae.",
- "was": "mitoura-gryneus"
+ "was": "mitoura-gryneus",
+ "aboutFrom": {
+  "title": "Mitoura gryneus",
+  "rev": 1140728219,
+  "at": "2026-12-18"
+ }
 }

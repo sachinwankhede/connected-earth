@@ -9,5 +9,10 @@
  "sid": "rk5x84mx",
  "sk": "taxon",
  "src": "legacy",
- "was": "alle-alle"
+ "was": "alle-alle",
+ "aboutFrom": {
+  "title": "Little auk",
+  "rev": 1387263132,
+  "at": "2026-12-18"
+ }
 }

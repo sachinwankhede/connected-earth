@@ -9,5 +9,10 @@
  "sid": "88n29bw8",
  "sk": "taxon",
  "src": "legacy",
- "was": "scutellaria-galericulata"
+ "was": "scutellaria-galericulata",
+ "aboutFrom": {
+  "title": "Scutellaria galericulata",
+  "rev": 1324118928,
+  "at": "2026-12-18"
+ }
 }

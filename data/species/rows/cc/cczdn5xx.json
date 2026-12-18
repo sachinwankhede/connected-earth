@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lycium berlandieri is a species of flowering plant in the nightshade family known by the common name Berlandier's wolfberry.",
- "was": "lycium-berlandieri"
+ "was": "lycium-berlandieri",
+ "aboutFrom": {
+  "title": "Lycium berlandieri",
+  "rev": 1359345975,
+  "at": "2026-12-18"
+ }
 }

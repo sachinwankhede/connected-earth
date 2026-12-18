@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Terminalia catappa is a large tropical tree in the leadwood tree family, Combretaceae, native to Asia, Australia, the Pacific, Madagascar and Seychelles.",
- "was": "terminalia-catappa"
+ "was": "terminalia-catappa",
+ "aboutFrom": {
+  "title": "Terminalia catappa",
+  "rev": 1391393065,
+  "at": "2026-12-18"
+ }
 }

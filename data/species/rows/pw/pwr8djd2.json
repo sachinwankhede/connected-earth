@@ -9,5 +9,10 @@
  "sid": "pwr8djd2",
  "sk": "taxon",
  "src": "legacy",
- "was": "phoca-vitulina"
+ "was": "phoca-vitulina",
+ "aboutFrom": {
+  "title": "Harbor seal",
+  "rev": 1392161118,
+  "at": "2026-12-18"
+ }
 }

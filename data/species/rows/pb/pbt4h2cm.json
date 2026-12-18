@@ -9,5 +9,10 @@
  "sid": "pbt4h2cm",
  "sk": "taxon",
  "src": "legacy",
- "was": "pteropus-conspicillatus"
+ "was": "pteropus-conspicillatus",
+ "aboutFrom": {
+  "title": "Spectacled flying fox",
+  "rev": 1384683236,
+  "at": "2026-12-18"
+ }
 }

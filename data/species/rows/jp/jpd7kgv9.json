@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex debilis, also known as white-edge sedge, Rudge's white-edge sedge, and flexuous white-edge sedge, is a species of flowering plant in the sedge family, Cyperaceae.",
- "was": "carex-debilis"
+ "was": "carex-debilis",
+ "aboutFrom": {
+  "title": "Carex debilis",
+  "rev": 1325356161,
+  "at": "2026-12-18"
+ }
 }

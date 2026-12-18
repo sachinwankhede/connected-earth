@@ -9,5 +9,10 @@
  "sid": "sfd8csx3",
  "sk": "taxon",
  "src": "legacy",
- "was": "krigia-biflora"
+ "was": "krigia-biflora",
+ "aboutFrom": {
+  "title": "Krigia biflora",
+  "rev": 1297843791,
+  "at": "2026-12-18"
+ }
 }

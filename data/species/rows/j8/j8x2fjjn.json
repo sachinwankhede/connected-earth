@@ -9,5 +9,10 @@
  "sid": "j8x2fjjn",
  "sk": "taxon",
  "src": "legacy",
- "was": "trillium-undulatum"
+ "was": "trillium-undulatum",
+ "aboutFrom": {
+  "title": "Trillium undulatum",
+  "rev": 1367607180,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "euxoa-ochrogaster"
+ "was": "euxoa-ochrogaster",
+ "aboutFrom": {
+  "title": "Euxoa ochrogaster",
+  "rev": 1342307667,
+  "at": "2026-12-18"
+ }
 }

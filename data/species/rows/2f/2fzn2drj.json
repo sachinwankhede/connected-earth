@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Solanum triflorum is a species of nightshade, in the family Solanaceae, also known as cutleaf nightshade and small nightshade. Like many nightshades, S.",
- "was": "solanum-triflorum"
+ "was": "solanum-triflorum",
+ "aboutFrom": {
+  "title": "Solanum triflorum",
+  "rev": 1321776818,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "kzkbdmkp",
  "sk": "taxon",
  "src": "legacy",
- "was": "otospermophilus-beecheyi"
+ "was": "otospermophilus-beecheyi",
+ "aboutFrom": {
+  "title": "Otospermophilus beecheyi",
+  "rev": 1391119202,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lupinus argenteus is a species of lupine known by the common name silvery lupine.",
- "was": "lupinus-argenteus"
+ "was": "lupinus-argenteus",
+ "aboutFrom": {
+  "title": "Lupinus argenteus",
+  "rev": 1366970414,
+  "at": "2026-12-18"
+ }
 }

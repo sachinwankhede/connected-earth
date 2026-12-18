@@ -9,5 +9,10 @@
  "sid": "666hzbph",
  "sk": "group",
  "src": "legacy",
- "was": "cecropia"
+ "was": "cecropia",
+ "aboutFrom": {
+  "title": "Cecropia",
+  "rev": 1378937686,
+  "at": "2026-12-18"
+ }
 }

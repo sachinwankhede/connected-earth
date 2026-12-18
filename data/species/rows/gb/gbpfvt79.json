@@ -9,5 +9,10 @@
  "sid": "gbpfvt79",
  "sk": "taxon",
  "src": "legacy",
- "was": "platanthera-dilatata"
+ "was": "platanthera-dilatata",
+ "aboutFrom": {
+  "title": "Platanthera dilatata",
+  "rev": 1320441970,
+  "at": "2026-12-18"
+ }
 }

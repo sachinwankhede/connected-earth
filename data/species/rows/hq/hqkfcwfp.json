@@ -9,5 +9,10 @@
  "sid": "hqkfcwfp",
  "sk": "taxon",
  "src": "legacy",
- "was": "pluvialis-squatarola"
+ "was": "pluvialis-squatarola",
+ "aboutFrom": {
+  "title": "Pluvialis squatarola",
+  "rev": 1391278786,
+  "at": "2026-12-18"
+ }
 }

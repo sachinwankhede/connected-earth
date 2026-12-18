@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Allium cernuum, known as nodding onion or lady's leek, is a perennial plant in the genus Allium. It grows in open areas in North America.",
- "was": "allium-cernuum"
+ "was": "allium-cernuum",
+ "aboutFrom": {
+  "title": "Allium cernuum",
+  "rev": 1389344230,
+  "at": "2026-12-18"
+ }
 }

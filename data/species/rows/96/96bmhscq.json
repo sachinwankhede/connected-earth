@@ -9,5 +9,10 @@
  "sid": "96bmhscq",
  "sk": "taxon",
  "src": "legacy",
- "was": "polistes-exclamans"
+ "was": "polistes-exclamans",
+ "aboutFrom": {
+  "title": "Polistes exclamans",
+  "rev": 1389463055,
+  "at": "2026-12-18"
+ }
 }

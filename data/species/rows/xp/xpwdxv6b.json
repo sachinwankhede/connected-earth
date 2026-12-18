@@ -9,5 +9,10 @@
  "sid": "xpwdxv6b",
  "sk": "taxon",
  "src": "legacy",
- "was": "turdus-grayi"
+ "was": "turdus-grayi",
+ "aboutFrom": {
+  "title": "Clay-colored thrush",
+  "rev": 1346691456,
+  "at": "2026-12-18"
+ }
 }

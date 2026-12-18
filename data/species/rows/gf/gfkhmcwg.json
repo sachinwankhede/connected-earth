@@ -9,5 +9,10 @@
  "sid": "gfkhmcwg",
  "sk": "taxon",
  "src": "legacy",
- "was": "geocapromys-brownii"
+ "was": "geocapromys-brownii",
+ "aboutFrom": {
+  "title": "Jamaican hutia",
+  "rev": 1377170021,
+  "at": "2026-12-18"
+ }
 }

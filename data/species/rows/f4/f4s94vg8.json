@@ -9,5 +9,10 @@
  "sid": "f4s94vg8",
  "sk": "taxon",
  "src": "legacy",
- "was": "mammillaria-lasiacantha"
+ "was": "mammillaria-lasiacantha",
+ "aboutFrom": {
+  "title": "Mammillaria lasiacantha",
+  "rev": 1115356534,
+  "at": "2026-12-18"
+ }
 }

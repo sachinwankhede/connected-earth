@@ -9,5 +9,10 @@
  "sid": "5pq4m45c",
  "sk": "taxon",
  "src": "legacy",
- "was": "limosa-lapponica"
+ "was": "limosa-lapponica",
+ "aboutFrom": {
+  "title": "Bar-tailed godwit",
+  "rev": 1389307141,
+  "at": "2026-12-18"
+ }
 }

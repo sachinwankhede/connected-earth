@@ -9,5 +9,10 @@
  "sid": "bdk2c3xj",
  "sk": "taxon",
  "src": "legacy",
- "was": "ozotoceros-bezoarticus"
+ "was": "ozotoceros-bezoarticus",
+ "aboutFrom": {
+  "title": "Pampas deer",
+  "rev": 1387272481,
+  "at": "2026-12-18"
+ }
 }

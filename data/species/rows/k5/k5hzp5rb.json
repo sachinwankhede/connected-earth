@@ -10,5 +10,10 @@
  "sid": "k5hzp5rb",
  "sk": "taxon",
  "src": "legacy",
- "was": "nothofagus-menziesii"
+ "was": "nothofagus-menziesii",
+ "aboutFrom": {
+  "title": "Silver beech",
+  "rev": 1361584230,
+  "at": "2026-12-18"
+ }
 }

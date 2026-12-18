@@ -9,5 +9,10 @@
  "sid": "62x8bb2m",
  "sk": "taxon",
  "src": "legacy",
- "was": "myophonus-borneensis"
+ "was": "myophonus-borneensis",
+ "aboutFrom": {
+  "title": "Bornean whistling thrush",
+  "rev": 1313858533,
+  "at": "2026-12-18"
+ }
 }

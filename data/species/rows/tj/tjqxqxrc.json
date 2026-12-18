@@ -9,5 +9,10 @@
  "sid": "tjqxqxrc",
  "sk": "taxon",
  "src": "legacy",
- "was": "hymenoxys-subintegra"
+ "was": "hymenoxys-subintegra",
+ "aboutFrom": {
+  "title": "Hymenoxys subintegra",
+  "rev": 1301986125,
+  "at": "2026-12-18"
+ }
 }

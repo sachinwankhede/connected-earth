@@ -9,5 +9,10 @@
  "sid": "2tmq9qc2",
  "sk": "taxon",
  "src": "legacy",
- "was": "symphyotrichum-racemosum"
+ "was": "symphyotrichum-racemosum",
+ "aboutFrom": {
+  "title": "Symphyotrichum racemosum",
+  "rev": 1322692718,
+  "at": "2026-12-18"
+ }
 }

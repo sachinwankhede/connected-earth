@@ -9,5 +9,10 @@
  "sid": "mtfjpvtw",
  "sk": "taxon",
  "src": "legacy",
- "was": "herpestes-ichneumon"
+ "was": "herpestes-ichneumon",
+ "aboutFrom": {
+  "title": "Egyptian mongoose",
+  "rev": 1387275170,
+  "at": "2026-12-18"
+ }
 }

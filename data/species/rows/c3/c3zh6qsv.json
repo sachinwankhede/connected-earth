@@ -9,5 +9,10 @@
  "sid": "c3zh6qsv",
  "sk": "taxon",
  "src": "legacy",
- "was": "phlox-multiflora"
+ "was": "phlox-multiflora",
+ "aboutFrom": {
+  "title": "Phlox multiflora",
+  "rev": 1367071047,
+  "at": "2026-12-18"
+ }
 }

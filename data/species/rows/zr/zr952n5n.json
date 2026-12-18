@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Plantago ovata, known by many common names including blond plantain, desert Indianwheat, blond psyllium, and isabghol, is native to the Mediterranean region and naturalized in central, eastern, and…",
- "was": "plantago-ovata"
+ "was": "plantago-ovata",
+ "aboutFrom": {
+  "title": "Plantago ovata",
+  "rev": 1361412369,
+  "at": "2026-12-18"
+ }
 }

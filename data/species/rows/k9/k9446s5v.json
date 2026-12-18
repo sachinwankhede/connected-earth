@@ -9,5 +9,10 @@
  "sid": "k9446s5v",
  "sk": "taxon",
  "src": "legacy",
- "was": "quercus-michauxii"
+ "was": "quercus-michauxii",
+ "aboutFrom": {
+  "title": "Quercus michauxii",
+  "rev": 1363240325,
+  "at": "2026-12-18"
+ }
 }

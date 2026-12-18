@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex jamesii, known as James's sedge or grass sedge, is a species of sedge native to North America from Minnesota east to New York and south to Oklahoma and South Carolina.",
- "was": "carex-jamesii"
+ "was": "carex-jamesii",
+ "aboutFrom": {
+  "title": "Carex jamesii",
+  "rev": 1306852637,
+  "at": "2026-12-18"
+ }
 }

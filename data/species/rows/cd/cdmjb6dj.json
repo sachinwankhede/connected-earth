@@ -11,5 +11,10 @@
  "stage": "pilot",
  "tl": 3,
  "was": "phalacrocorax-harrisi",
- "wiki": "Flightless cormorant"
+ "wiki": "Flightless cormorant",
+ "aboutFrom": {
+  "title": "Flightless cormorant",
+  "rev": 1385870447,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "wjkm6p77",
  "sk": "taxon",
  "src": "legacy",
- "was": "salicornia-europaea"
+ "was": "salicornia-europaea",
+ "aboutFrom": {
+  "title": "Salicornia europaea",
+  "rev": 1322381945,
+  "at": "2026-12-18"
+ }
 }

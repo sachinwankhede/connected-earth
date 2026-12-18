@@ -9,5 +9,10 @@
  "sid": "pt8xd3tn",
  "sk": "taxon",
  "src": "legacy",
- "was": "asterocampa-celtis"
+ "was": "asterocampa-celtis",
+ "aboutFrom": {
+  "title": "Asterocampa celtis",
+  "rev": 1372883247,
+  "at": "2026-12-18"
+ }
 }

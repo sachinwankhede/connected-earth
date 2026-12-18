@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Persicaria bicornis is a North American species of flowering plant in the buckwheat family (Polygonaceae). The common name is pink smartweed.",
- "was": "persicaria-bicornis"
+ "was": "persicaria-bicornis",
+ "aboutFrom": {
+  "title": "Persicaria bicornis",
+  "rev": 1388728375,
+  "at": "2026-12-18"
+ }
 }

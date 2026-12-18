@@ -9,5 +9,10 @@
  "sid": "7h8269xj",
  "sk": "taxon",
  "src": "legacy",
- "was": "sousa-plumbea"
+ "was": "sousa-plumbea",
+ "aboutFrom": {
+  "title": "Indian Ocean humpback dolphin",
+  "rev": 1390649685,
+  "at": "2026-12-18"
+ }
 }

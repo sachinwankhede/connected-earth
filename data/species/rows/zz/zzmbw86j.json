@@ -9,5 +9,10 @@
  "sid": "zzmbw86j",
  "sk": "taxon",
  "src": "legacy",
- "was": "eptesicus-fuscus"
+ "was": "eptesicus-fuscus",
+ "aboutFrom": {
+  "title": "Eptesicus fuscus",
+  "rev": 1384694454,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "tnfqwnkt",
  "sk": "taxon",
  "src": "legacy",
- "was": "orconectes-pellucidus"
+ "was": "orconectes-pellucidus",
+ "aboutFrom": {
+  "title": "Orconectes pellucidus",
+  "rev": 1314561912,
+  "at": "2026-12-18"
+ }
 }

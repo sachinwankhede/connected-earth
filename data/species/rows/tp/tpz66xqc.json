@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Acronicta increta, the raspberry bud dagger moth, raspberry bud moth or peach sword stripe night moth, is a moth of the family Noctuidae.",
- "was": "acronicta-increta"
+ "was": "acronicta-increta",
+ "aboutFrom": {
+  "title": "Acronicta increta",
+  "rev": 1351860604,
+  "at": "2026-12-18"
+ }
 }

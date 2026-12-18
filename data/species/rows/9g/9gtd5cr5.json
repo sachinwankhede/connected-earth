@@ -10,5 +10,10 @@
  "sid": "9gtd5cr5",
  "sk": "taxon",
  "src": "legacy",
- "was": "juniperus-polycarpos"
+ "was": "juniperus-polycarpos",
+ "aboutFrom": {
+  "title": "Juniperus polycarpos",
+  "rev": 1084052689,
+  "at": "2026-12-18"
+ }
 }

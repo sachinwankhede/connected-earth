@@ -9,5 +9,10 @@
  "sid": "xc3h7tpc",
  "sk": "taxon",
  "src": "legacy",
- "was": "rhinopithecus-bieti"
+ "was": "rhinopithecus-bieti",
+ "aboutFrom": {
+  "title": "Black snub-nosed monkey",
+  "rev": 1368873839,
+  "at": "2026-12-18"
+ }
 }

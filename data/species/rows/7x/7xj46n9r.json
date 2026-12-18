@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex eburnea, known as ivory sedge, ebony sedge, and bristleleaf or bristle-leaved sedge, is a small and slender sedge native to North America, from Alaska and Newfoundland south to central Mexico…",
- "was": "carex-eburnea"
+ "was": "carex-eburnea",
+ "aboutFrom": {
+  "title": "Carex eburnea",
+  "rev": 1383568755,
+  "at": "2026-12-18"
+ }
 }

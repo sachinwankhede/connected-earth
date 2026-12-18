@@ -9,5 +9,10 @@
  "sid": "wqpqbm4k",
  "sk": "taxon",
  "src": "legacy",
- "was": "malaclemys-terrapin"
+ "was": "malaclemys-terrapin",
+ "aboutFrom": {
+  "title": "Diamondback terrapin",
+  "rev": 1375131632,
+  "at": "2026-12-18"
+ }
 }

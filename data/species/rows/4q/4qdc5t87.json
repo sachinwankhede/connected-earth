@@ -9,5 +9,10 @@
  "sid": "4qdc5t87",
  "sk": "taxon",
  "src": "legacy",
- "was": "artocarpus-altilis"
+ "was": "artocarpus-altilis",
+ "aboutFrom": {
+  "title": "Breadfruit",
+  "rev": 1389963104,
+  "at": "2026-12-18"
+ }
 }

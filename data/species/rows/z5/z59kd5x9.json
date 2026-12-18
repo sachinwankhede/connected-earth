@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Phacelia bipinnatifida, commonly known as purple phacelia, fernleaf phacelia and spotted phacelia is a species of phacelia native to the southeastern United States.",
- "was": "phacelia-bipinnatifida"
+ "was": "phacelia-bipinnatifida",
+ "aboutFrom": {
+  "title": "Phacelia bipinnatifida",
+  "rev": 1382912186,
+  "at": "2026-12-18"
+ }
 }

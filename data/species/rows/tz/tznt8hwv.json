@@ -9,5 +9,10 @@
  "sid": "tznt8hwv",
  "sk": "taxon",
  "src": "legacy",
- "was": "persicaria-hydropiperoides"
+ "was": "persicaria-hydropiperoides",
+ "aboutFrom": {
+  "title": "Persicaria hydropiperoides",
+  "rev": 1255593530,
+  "at": "2026-12-18"
+ }
 }

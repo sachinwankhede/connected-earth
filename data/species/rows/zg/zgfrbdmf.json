@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "bombus"
+ "was": "bombus",
+ "aboutFrom": {
+  "title": "Bumblebee",
+  "rev": 1390706203,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "39hbcxnf",
  "sk": "taxon",
  "src": "legacy",
- "was": "ephedra-trifurca"
+ "was": "ephedra-trifurca",
+ "aboutFrom": {
+  "title": "Ephedra trifurca",
+  "rev": 1324934127,
+  "at": "2026-12-18"
+ }
 }

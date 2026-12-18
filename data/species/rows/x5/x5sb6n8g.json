@@ -9,5 +9,10 @@
  "sid": "x5sb6n8g",
  "sk": "taxon",
  "src": "legacy",
- "was": "oenanthe-cypriaca"
+ "was": "oenanthe-cypriaca",
+ "aboutFrom": {
+  "title": "Cyprus wheatear",
+  "rev": 1313778526,
+  "at": "2026-12-18"
+ }
 }

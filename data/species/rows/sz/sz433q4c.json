@@ -9,5 +9,10 @@
  "sid": "sz433q4c",
  "sk": "taxon",
  "src": "legacy",
- "was": "borrichia-frutescens"
+ "was": "borrichia-frutescens",
+ "aboutFrom": {
+  "title": "Borrichia frutescens",
+  "rev": 1369168633,
+  "at": "2026-12-18"
+ }
 }

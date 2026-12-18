@@ -9,5 +9,10 @@
  "sid": "472jtc23",
  "sk": "taxon",
  "src": "legacy",
- "was": "epinephelus-striatus"
+ "was": "epinephelus-striatus",
+ "aboutFrom": {
+  "title": "Nassau grouper",
+  "rev": 1390423782,
+  "at": "2026-12-18"
+ }
 }

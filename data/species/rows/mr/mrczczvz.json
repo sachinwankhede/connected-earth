@@ -9,5 +9,10 @@
  "sid": "mrczczvz",
  "sk": "taxon",
  "src": "legacy",
- "was": "pteropus-lylei"
+ "was": "pteropus-lylei",
+ "aboutFrom": {
+  "title": "Lyle's flying fox",
+  "rev": 1358112193,
+  "at": "2026-12-18"
+ }
 }

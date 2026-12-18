@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "oreoleuciscus-potanini"
+ "was": "oreoleuciscus-potanini",
+ "aboutFrom": {
+  "title": "Oreoleuciscus potanini",
+  "rev": 1355372074,
+  "at": "2026-12-18"
+ }
 }

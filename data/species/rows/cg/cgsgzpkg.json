@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Eugnosta erigeronana, the fleabane cochylid moth, is a species of moth of the family Tortricidae. It is found from Texas and Oklahoma, east to Florida, north to North Carolina and west to Illinois.",
- "was": "eugnosta-erigeronana"
+ "was": "eugnosta-erigeronana",
+ "aboutFrom": {
+  "title": "Eugnosta erigeronana",
+  "rev": 1188527696,
+  "at": "2026-12-18"
+ }
 }

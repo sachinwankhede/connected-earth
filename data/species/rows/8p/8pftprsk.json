@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Dermatophyllum secundiflorum is a species of flowering shrub or small tree in the family Fabaceae that is native to the Southwestern United States (Texas, New Mexico) and Mexico.",
- "was": "dermatophyllum-secundiflorum"
+ "was": "dermatophyllum-secundiflorum",
+ "aboutFrom": {
+  "title": "Dermatophyllum secundiflorum",
+  "rev": 1367268146,
+  "at": "2026-12-18"
+ }
 }

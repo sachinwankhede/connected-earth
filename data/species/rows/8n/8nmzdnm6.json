@@ -9,5 +9,10 @@
  "sid": "8nmzdnm6",
  "sk": "taxon",
  "src": "legacy",
- "was": "cirsium-arvense"
+ "was": "cirsium-arvense",
+ "aboutFrom": {
+  "title": "Cirsium arvense",
+  "rev": 1379261137,
+  "at": "2026-12-18"
+ }
 }

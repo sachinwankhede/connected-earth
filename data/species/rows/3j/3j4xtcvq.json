@@ -9,5 +9,10 @@
  "sid": "3j4xtcvq",
  "sk": "taxon",
  "src": "legacy",
- "was": "bourreria-succulenta"
+ "was": "bourreria-succulenta",
+ "aboutFrom": {
+  "title": "Bourreria succulenta",
+  "rev": 1328871848,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "3c98cfdk",
  "sk": "taxon",
  "src": "legacy",
- "was": "tamiasciurus-douglasii"
+ "was": "tamiasciurus-douglasii",
+ "aboutFrom": {
+  "title": "Douglas squirrel",
+  "rev": 1380253948,
+  "at": "2026-12-18"
+ }
 }

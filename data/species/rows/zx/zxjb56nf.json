@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Cirsium palustre, the marsh thistle or European swamp thistle, is a herbaceous biennial (or often perennial) flowering plant in the family Asteraceae.",
- "was": "cirsium-palustre"
+ "was": "cirsium-palustre",
+ "aboutFrom": {
+  "title": "Cirsium palustre",
+  "rev": 1366977769,
+  "at": "2026-12-18"
+ }
 }

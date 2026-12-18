@@ -9,5 +9,10 @@
  "sid": "tf7cmbd7",
  "sk": "taxon",
  "src": "legacy",
- "was": "solenodon-paradoxus"
+ "was": "solenodon-paradoxus",
+ "aboutFrom": {
+  "title": "Hispaniolan solenodon",
+  "rev": 1387311987,
+  "at": "2026-12-18"
+ }
 }

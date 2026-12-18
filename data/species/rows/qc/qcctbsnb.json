@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Nephelodes minians, the bronzed cutworm or shaded umber moth, is a moth of the family Noctuidae. It is found in most of North America, except Florida and adjacent states.",
- "was": "nephelodes-minians"
+ "was": "nephelodes-minians",
+ "aboutFrom": {
+  "title": "Nephelodes minians",
+  "rev": 1374448962,
+  "at": "2026-12-18"
+ }
 }

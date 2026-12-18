@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Helianthus argophyllus is a North American species of sunflower known by the common name silverleaf sunflower.",
- "was": "helianthus-argophyllus"
+ "was": "helianthus-argophyllus",
+ "aboutFrom": {
+  "title": "Helianthus argophyllus",
+  "rev": 1390340946,
+  "at": "2026-12-18"
+ }
 }

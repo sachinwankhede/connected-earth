@@ -9,5 +9,10 @@
  "sid": "fsgvq6rf",
  "sk": "taxon",
  "src": "legacy",
- "was": "hydrangea-quercifolia"
+ "was": "hydrangea-quercifolia",
+ "aboutFrom": {
+  "title": "Hydrangea quercifolia",
+  "rev": 1360689725,
+  "at": "2026-12-18"
+ }
 }

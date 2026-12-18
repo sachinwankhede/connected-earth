@@ -9,5 +9,10 @@
  "sid": "pwwvxxc7",
  "sk": "taxon",
  "src": "legacy",
- "was": "cleomella-lutea"
+ "was": "cleomella-lutea",
+ "aboutFrom": {
+  "title": "Cleomella lutea",
+  "rev": 1301276520,
+  "at": "2026-12-18"
+ }
 }

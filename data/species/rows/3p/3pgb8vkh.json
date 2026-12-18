@@ -9,5 +9,10 @@
  "sid": "3pgb8vkh",
  "sk": "taxon",
  "src": "legacy",
- "was": "cornus-nuttallii"
+ "was": "cornus-nuttallii",
+ "aboutFrom": {
+  "title": "Cornus nuttallii",
+  "rev": 1381551288,
+  "at": "2026-12-18"
+ }
 }

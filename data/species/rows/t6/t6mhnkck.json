@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ulmus alata, the winged elm or wahoo, is a small- to medium-sized deciduous tree endemic to the woodlands of the southeastern and south-central United States.",
- "was": "ulmus-alata"
+ "was": "ulmus-alata",
+ "aboutFrom": {
+  "title": "Ulmus alata",
+  "rev": 1362405067,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "hk42xxqx",
  "sk": "taxon",
  "src": "legacy",
- "was": "rattus-colletti"
+ "was": "rattus-colletti",
+ "aboutFrom": {
+  "title": "Dusky rat",
+  "rev": 1385938013,
+  "at": "2026-12-18"
+ }
 }

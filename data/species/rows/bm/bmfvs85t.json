@@ -9,5 +9,10 @@
  "sid": "bmfvs85t",
  "sk": "taxon",
  "src": "legacy",
- "was": "magnolia-macrophylla"
+ "was": "magnolia-macrophylla",
+ "aboutFrom": {
+  "title": "Magnolia macrophylla",
+  "rev": 1361860548,
+  "at": "2026-12-18"
+ }
 }

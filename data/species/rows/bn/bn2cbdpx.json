@@ -9,5 +9,10 @@
  "sid": "bn2cbdpx",
  "sk": "taxon",
  "src": "legacy",
- "was": "trillium-sessile"
+ "was": "trillium-sessile",
+ "aboutFrom": {
+  "title": "Trillium sessile",
+  "rev": 1361636589,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "26s7v9dx",
  "sk": "taxon",
  "src": "legacy",
- "was": "diospyros-virginiana"
+ "was": "diospyros-virginiana",
+ "aboutFrom": {
+  "title": "Diospyros virginiana",
+  "rev": 1379002754,
+  "at": "2026-12-18"
+ }
 }

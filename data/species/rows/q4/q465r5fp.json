@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Limosella aquatica is a widespread species of flowering plant in the figwort family known by the common name water mudwort.",
- "was": "limosella-aquatica"
+ "was": "limosella-aquatica",
+ "aboutFrom": {
+  "title": "Limosella aquatica",
+  "rev": 1344032460,
+  "at": "2026-12-18"
+ }
 }

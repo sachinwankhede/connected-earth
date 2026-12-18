@@ -9,5 +9,10 @@
  "sid": "7w26qhmw",
  "sk": "taxon",
  "src": "legacy",
- "was": "saccharum-spontaneum"
+ "was": "saccharum-spontaneum",
+ "aboutFrom": {
+  "title": "Saccharum spontaneum",
+  "rev": 1390658775,
+  "at": "2026-12-18"
+ }
 }

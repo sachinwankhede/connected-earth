@@ -10,5 +10,10 @@
  "sid": "8td42m69",
  "sk": "taxon",
  "src": "legacy",
- "was": "howea-forsteriana"
+ "was": "howea-forsteriana",
+ "aboutFrom": {
+  "title": "Howea forsteriana",
+  "rev": 1314939691,
+  "at": "2026-12-18"
+ }
 }

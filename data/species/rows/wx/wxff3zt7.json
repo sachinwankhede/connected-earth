@@ -9,5 +9,10 @@
  "sid": "wxff3zt7",
  "sk": "taxon",
  "src": "legacy",
- "was": "hymenocallis-occidentalis"
+ "was": "hymenocallis-occidentalis",
+ "aboutFrom": {
+  "title": "Hymenocallis occidentalis",
+  "rev": 1219593047,
+  "at": "2026-12-18"
+ }
 }

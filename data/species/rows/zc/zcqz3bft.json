@@ -9,5 +9,10 @@
  "sid": "zcqz3bft",
  "sk": "taxon",
  "src": "legacy",
- "was": "ateles-geoffroyi"
+ "was": "ateles-geoffroyi",
+ "aboutFrom": {
+  "title": "Geoffroy's spider monkey",
+  "rev": 1376993792,
+  "at": "2026-12-18"
+ }
 }

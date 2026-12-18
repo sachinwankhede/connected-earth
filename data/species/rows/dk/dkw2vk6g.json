@@ -9,5 +9,10 @@
  "sid": "dkw2vk6g",
  "sk": "taxon",
  "src": "legacy",
- "was": "otaria-flavescens"
+ "was": "otaria-flavescens",
+ "aboutFrom": {
+  "title": "South American sea lion",
+  "rev": 1391892102,
+  "at": "2026-12-18"
+ }
 }

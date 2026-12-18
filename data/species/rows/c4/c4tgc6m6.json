@@ -9,5 +9,10 @@
  "sid": "c4tgc6m6",
  "sk": "taxon",
  "src": "legacy",
- "was": "halocnemum-strobilaceum"
+ "was": "halocnemum-strobilaceum",
+ "aboutFrom": {
+  "title": "Halocnemum strobilaceum",
+  "rev": 1288507617,
+  "at": "2026-12-18"
+ }
 }

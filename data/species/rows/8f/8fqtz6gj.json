@@ -9,5 +9,10 @@
  "sid": "8fqtz6gj",
  "sk": "taxon",
  "src": "legacy",
- "was": "polypedates-cruciger"
+ "was": "polypedates-cruciger",
+ "aboutFrom": {
+  "title": "Polypedates cruciger",
+  "rev": 1314732248,
+  "at": "2026-12-18"
+ }
 }

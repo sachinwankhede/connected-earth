@@ -9,5 +9,10 @@
  "sid": "r5ww49xd",
  "sk": "taxon",
  "src": "legacy",
- "was": "mephitis-mephitis"
+ "was": "mephitis-mephitis",
+ "aboutFrom": {
+  "title": "Mephitis mephitis",
+  "rev": 1389786098,
+  "at": "2026-12-18"
+ }
 }

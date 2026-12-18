@@ -9,5 +9,10 @@
  "sid": "bbvsnms3",
  "sk": "taxon",
  "src": "legacy",
- "was": "cervus-elaphus"
+ "was": "cervus-elaphus",
+ "aboutFrom": {
+  "title": "Cervus elaphus",
+  "rev": 1389034716,
+  "at": "2026-12-18"
+ }
 }

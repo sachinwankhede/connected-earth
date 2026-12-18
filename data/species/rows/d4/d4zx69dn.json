@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Veronica officinalis, the heath speedwell, common gypsyweed, common speedwell, or Paul's betony, is a species of flowering plant in the plantain family Plantaginaceae.",
- "was": "veronica-officinalis"
+ "was": "veronica-officinalis",
+ "aboutFrom": {
+  "title": "Veronica officinalis",
+  "rev": 1317261718,
+  "at": "2026-12-18"
+ }
 }

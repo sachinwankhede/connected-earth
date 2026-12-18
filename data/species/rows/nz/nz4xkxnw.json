@@ -9,5 +9,10 @@
  "sid": "nz4xkxnw",
  "sk": "taxon",
  "src": "legacy",
- "was": "aquila-verreauxii"
+ "was": "aquila-verreauxii",
+ "aboutFrom": {
+  "title": "Verreaux's eagle",
+  "rev": 1384265295,
+  "at": "2026-12-18"
+ }
 }

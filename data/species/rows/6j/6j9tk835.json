@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Bicyrtes quadrifasciatus, the four-banded stink bug hunter wasp, is a species of sand wasp in the family Bembicidae. It is found in North America.",
- "was": "bicyrtes-quadrifasciatus"
+ "was": "bicyrtes-quadrifasciatus",
+ "aboutFrom": {
+  "title": "Bicyrtes quadrifasciatus",
+  "rev": 1251537052,
+  "at": "2026-12-18"
+ }
 }

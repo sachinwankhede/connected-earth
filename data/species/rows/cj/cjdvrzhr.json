@@ -9,5 +9,10 @@
  "sid": "cjdvrzhr",
  "sk": "taxon",
  "src": "legacy",
- "was": "haliastur-sphenurus"
+ "was": "haliastur-sphenurus",
+ "aboutFrom": {
+  "title": "Whistling kite",
+  "rev": 1375762951,
+  "at": "2026-12-18"
+ }
 }

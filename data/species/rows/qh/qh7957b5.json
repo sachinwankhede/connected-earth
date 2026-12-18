@@ -9,5 +9,10 @@
  "sid": "qh7957b5",
  "sk": "taxon",
  "src": "legacy",
- "was": "bombus-rufocinctus"
+ "was": "bombus-rufocinctus",
+ "aboutFrom": {
+  "title": "Bombus rufocinctus",
+  "rev": 1376040418,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "ddjr75q6",
  "sk": "taxon",
  "src": "legacy",
- "was": "ceratotherium-simum"
+ "was": "ceratotherium-simum",
+ "aboutFrom": {
+  "title": "White rhinoceros",
+  "rev": 1387971448,
+  "at": "2026-12-18"
+ }
 }

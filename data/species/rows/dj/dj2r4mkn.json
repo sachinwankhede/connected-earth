@@ -9,5 +9,10 @@
  "sid": "dj2r4mkn",
  "sk": "taxon",
  "src": "legacy",
- "was": "citheronia-regalis"
+ "was": "citheronia-regalis",
+ "aboutFrom": {
+  "title": "Citheronia regalis",
+  "rev": 1384297887,
+  "at": "2026-12-18"
+ }
 }

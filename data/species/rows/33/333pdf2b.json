@@ -9,5 +9,10 @@
  "sid": "333pdf2b",
  "sk": "taxon",
  "src": "legacy",
- "was": "haloxylon-persicum"
+ "was": "haloxylon-persicum",
+ "aboutFrom": {
+  "title": "Haloxylon persicum",
+  "rev": 1314639768,
+  "at": "2026-12-18"
+ }
 }

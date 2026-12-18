@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lasioglossum imitatum is a species of sweat bee in the family Halictidae. It is known as the bristle sweat bee.",
- "was": "lasioglossum-imitatum"
+ "was": "lasioglossum-imitatum",
+ "aboutFrom": {
+  "title": "Lasioglossum imitatum",
+  "rev": 1180552267,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "jvfm4f9h",
  "sk": "taxon",
  "src": "legacy",
- "was": "quercus-chrysolepis"
+ "was": "quercus-chrysolepis",
+ "aboutFrom": {
+  "title": "Quercus chrysolepis",
+  "rev": 1371213025,
+  "at": "2026-12-18"
+ }
 }

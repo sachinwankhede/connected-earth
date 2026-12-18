@@ -9,5 +9,10 @@
  "sid": "wp5gzvn5",
  "sk": "taxon",
  "src": "legacy",
- "was": "tamias-sibiricus"
+ "was": "tamias-sibiricus",
+ "aboutFrom": {
+  "title": "Siberian chipmunk",
+  "rev": 1370760395,
+  "at": "2026-12-18"
+ }
 }

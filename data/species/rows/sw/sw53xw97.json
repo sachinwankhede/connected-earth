@@ -9,5 +9,10 @@
  "sid": "sw53xw97",
  "sk": "taxon",
  "src": "legacy",
- "was": "comptonia-peregrina"
+ "was": "comptonia-peregrina",
+ "aboutFrom": {
+  "title": "Comptonia peregrina",
+  "rev": 1384062261,
+  "at": "2026-12-18"
+ }
 }

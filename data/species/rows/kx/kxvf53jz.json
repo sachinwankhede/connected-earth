@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Malva neglecta is a species of plant of the family Malvaceae, native to most of the Old World except sub-Saharan Africa. It is an annual growing to 0.6 m (2 ft).",
- "was": "malva-neglecta"
+ "was": "malva-neglecta",
+ "aboutFrom": {
+  "title": "Malva neglecta",
+  "rev": 1383369623,
+  "at": "2026-12-18"
+ }
 }

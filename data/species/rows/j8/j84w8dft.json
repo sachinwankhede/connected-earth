@@ -9,5 +9,10 @@
  "sid": "j84w8dft",
  "sk": "taxon",
  "src": "legacy",
- "was": "macropus-agilis"
+ "was": "macropus-agilis",
+ "aboutFrom": {
+  "title": "Agile wallaby",
+  "rev": 1377428455,
+  "at": "2026-12-18"
+ }
 }

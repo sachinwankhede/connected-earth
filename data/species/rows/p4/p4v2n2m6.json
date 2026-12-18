@@ -9,5 +9,10 @@
  "sid": "p4v2n2m6",
  "sk": "taxon",
  "src": "legacy",
- "was": "spilornis-cheela"
+ "was": "spilornis-cheela",
+ "aboutFrom": {
+  "title": "Crested serpent eagle",
+  "rev": 1392062140,
+  "at": "2026-12-18"
+ }
 }

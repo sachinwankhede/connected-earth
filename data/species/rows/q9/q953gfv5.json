@@ -9,5 +9,10 @@
  "sid": "q953gfv5",
  "sk": "taxon",
  "src": "legacy",
- "was": "haliotis-cracherodii"
+ "was": "haliotis-cracherodii",
+ "aboutFrom": {
+  "title": "Black abalone",
+  "rev": 1390647165,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "57d6m4hk",
  "sk": "taxon",
  "src": "legacy",
- "was": "ceratina-strenua"
+ "was": "ceratina-strenua",
+ "aboutFrom": {
+  "title": "Ceratina strenua",
+  "rev": 1291896875,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sid": "2kdz8fxm",
  "sk": "taxon",
  "src": "legacy",
- "was": "metrosideros-polymorpha"
+ "was": "metrosideros-polymorpha",
+ "aboutFrom": {
+  "title": "Metrosideros polymorpha",
+  "rev": 1383520305,
+  "at": "2026-12-18"
+ }
 }

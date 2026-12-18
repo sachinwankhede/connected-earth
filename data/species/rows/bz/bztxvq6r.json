@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Bombus sonorus, commonly known as the Sonoran bumble bee, is a species of bumble bee in the family Apidae. It is found in Mexico and southwestern North America.",
- "was": "bombus-sonorus"
+ "was": "bombus-sonorus",
+ "aboutFrom": {
+  "title": "Bombus sonorus",
+  "rev": 1386006281,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "giraffa"
+ "was": "giraffa",
+ "aboutFrom": {
+  "title": "Giraffe",
+  "rev": 1389112097,
+  "at": "2026-12-18"
+ }
 }

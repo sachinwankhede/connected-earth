@@ -9,5 +9,10 @@
  "sid": "sgmq9c2g",
  "sk": "taxon",
  "src": "legacy",
- "was": "martes-martes"
+ "was": "martes-martes",
+ "aboutFrom": {
+  "title": "European pine marten",
+  "rev": 1387266386,
+  "at": "2026-12-18"
+ }
 }

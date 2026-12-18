@@ -9,5 +9,10 @@
  "sid": "5qnc8t5d",
  "sk": "taxon",
  "src": "legacy",
- "was": "larus-hyperboreus"
+ "was": "larus-hyperboreus",
+ "aboutFrom": {
+  "title": "Glaucous gull",
+  "rev": 1314389847,
+  "at": "2026-12-18"
+ }
 }

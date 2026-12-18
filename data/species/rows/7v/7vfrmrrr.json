@@ -9,5 +9,10 @@
  "sid": "7vfrmrrr",
  "sk": "taxon",
  "src": "legacy",
- "was": "acer-saccharinum"
+ "was": "acer-saccharinum",
+ "aboutFrom": {
+  "title": "Acer saccharinum",
+  "rev": 1374201963,
+  "at": "2026-12-18"
+ }
 }

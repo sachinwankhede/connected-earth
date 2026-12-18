@@ -9,5 +9,10 @@
  "sid": "qwcrjhtz",
  "sk": "group",
  "src": "legacy",
- "was": "sardines-and-similar"
+ "was": "sardines-and-similar",
+ "aboutFrom": {
+  "title": "Sardine",
+  "rev": 1391189799,
+  "at": "2026-12-18"
+ }
 }

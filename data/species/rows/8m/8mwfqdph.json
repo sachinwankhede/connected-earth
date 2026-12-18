@@ -10,5 +10,10 @@
  "sid": "8mwfqdph",
  "sk": "taxon",
  "src": "legacy",
- "was": "rhinoceros-sondaicus"
+ "was": "rhinoceros-sondaicus",
+ "aboutFrom": {
+  "title": "Javan rhinoceros",
+  "rev": 1387024815,
+  "at": "2026-12-18"
+ }
 }

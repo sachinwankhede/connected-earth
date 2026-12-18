@@ -9,5 +9,10 @@
  "sid": "sxn7b3wr",
  "sk": "taxon",
  "src": "legacy",
- "was": "pygoscelis-papua"
+ "was": "pygoscelis-papua",
+ "aboutFrom": {
+  "title": "Gentoo penguin",
+  "rev": 1384636346,
+  "at": "2026-12-18"
+ }
 }

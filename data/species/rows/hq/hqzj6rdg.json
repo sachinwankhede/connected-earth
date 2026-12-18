@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Oenothera glaucifolia, the false gaura, is a species of flowering plant in the family Onagraceae. It is native to the west-central United States, and to Coahuila in Mexico.",
- "was": "oenothera-glaucifolia"
+ "was": "oenothera-glaucifolia",
+ "aboutFrom": {
+  "title": "Oenothera glaucifolia",
+  "rev": 1311136002,
+  "at": "2026-12-18"
+ }
 }

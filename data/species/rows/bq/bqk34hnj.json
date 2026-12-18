@@ -9,5 +9,10 @@
  "sid": "bqk34hnj",
  "sk": "taxon",
  "src": "legacy",
- "was": "gambusia-holbrooki"
+ "was": "gambusia-holbrooki",
+ "aboutFrom": {
+  "title": "Eastern mosquitofish",
+  "rev": 1370868047,
+  "at": "2026-12-18"
+ }
 }

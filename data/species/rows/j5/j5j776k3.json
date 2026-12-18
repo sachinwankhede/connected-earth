@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Bromus ciliatus is a species of brome grass known by the common name fringed brome.",
- "was": "bromus-ciliatus"
+ "was": "bromus-ciliatus",
+ "aboutFrom": {
+  "title": "Bromus ciliatus",
+  "rev": 1306215207,
+  "at": "2026-12-18"
+ }
 }

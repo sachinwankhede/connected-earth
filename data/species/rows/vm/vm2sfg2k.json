@@ -9,5 +9,10 @@
  "sid": "vm2sfg2k",
  "sk": "taxon",
  "src": "legacy",
- "was": "lagostrophus-fasciatus"
+ "was": "lagostrophus-fasciatus",
+ "aboutFrom": {
+  "title": "Banded hare-wallaby",
+  "rev": 1390347465,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "t5kh8sv6",
  "sk": "taxon",
  "src": "legacy",
- "was": "charadrius-vociferus"
+ "was": "charadrius-vociferus",
+ "aboutFrom": {
+  "title": "Charadrius vociferus",
+  "rev": 1387343966,
+  "at": "2026-12-18"
+ }
 }

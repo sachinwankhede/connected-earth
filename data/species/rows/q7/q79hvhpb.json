@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex abscondita, the thicket sedge, is a North American species of sedge first described by Kenneth Mackenzie in 1910.",
- "was": "carex-abscondita"
+ "was": "carex-abscondita",
+ "aboutFrom": {
+  "title": "Carex abscondita",
+  "rev": 1276703694,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "bjcbf6x3",
  "sk": "taxon",
  "src": "legacy",
- "was": "hepatica-acutiloba"
+ "was": "hepatica-acutiloba",
+ "aboutFrom": {
+  "title": "Hepatica acutiloba",
+  "rev": 1390340983,
+  "at": "2026-12-18"
+ }
 }

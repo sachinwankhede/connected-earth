@@ -9,5 +9,10 @@
  "sid": "8md7hnx7",
  "sk": "taxon",
  "src": "legacy",
- "was": "astragalus-bisulcatus"
+ "was": "astragalus-bisulcatus",
+ "aboutFrom": {
+  "title": "Astragalus bisulcatus",
+  "rev": 1380653419,
+  "at": "2026-12-18"
+ }
 }

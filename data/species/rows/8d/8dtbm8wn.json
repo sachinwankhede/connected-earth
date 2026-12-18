@@ -9,5 +9,10 @@
  "sid": "8dtbm8wn",
  "sk": "taxon",
  "src": "legacy",
- "was": "castilleja-coccinea"
+ "was": "castilleja-coccinea",
+ "aboutFrom": {
+  "title": "Castilleja coccinea",
+  "rev": 1355823907,
+  "at": "2026-12-18"
+ }
 }

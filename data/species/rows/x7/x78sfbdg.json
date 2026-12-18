@@ -10,5 +10,10 @@
  "sid": "x78sfbdg",
  "sk": "taxon",
  "src": "legacy",
- "was": "festuca-gracillima"
+ "was": "festuca-gracillima",
+ "aboutFrom": {
+  "title": "Festuca gracillima",
+  "rev": 1391937086,
+  "at": "2026-12-18"
+ }
 }

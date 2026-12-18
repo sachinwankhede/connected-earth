@@ -9,5 +9,10 @@
  "sid": "n5mv8p39",
  "sk": "taxon",
  "src": "legacy",
- "was": "rhododendron-roseum"
+ "was": "rhododendron-roseum",
+ "aboutFrom": {
+  "title": "Rhododendron roseum",
+  "rev": 1329734601,
+  "at": "2026-12-18"
+ }
 }

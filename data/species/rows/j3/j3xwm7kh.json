@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 3,
  "was": "ursus-americanus-floridanus",
- "wiki": "Florida black bear"
+ "wiki": "Florida black bear",
+ "aboutFrom": {
+  "title": "Florida black bear",
+  "rev": 1381764564,
+  "at": "2026-12-18"
+ }
 }

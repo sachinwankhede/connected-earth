@@ -9,5 +9,10 @@
  "sid": "bfvqsmt9",
  "sk": "taxon",
  "src": "legacy",
- "was": "bombus-bimaculatus"
+ "was": "bombus-bimaculatus",
+ "aboutFrom": {
+  "title": "Bombus bimaculatus",
+  "rev": 1389453447,
+  "at": "2026-12-18"
+ }
 }

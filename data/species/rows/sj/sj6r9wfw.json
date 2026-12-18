@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "oryza-barthii"
+ "was": "oryza-barthii",
+ "aboutFrom": {
+  "title": "Oryza barthii",
+  "rev": 1317813780,
+  "at": "2026-12-18"
+ }
 }

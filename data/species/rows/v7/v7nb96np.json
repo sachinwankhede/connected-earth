@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Fraxinus pennsylvanica, the green ash or red ash, is a species of ash native to eastern and central North America, from Nova Scotia west to southeastern Alberta and eastern Colorado, south to…",
- "was": "fraxinus-pennsylvanica"
+ "was": "fraxinus-pennsylvanica",
+ "aboutFrom": {
+  "title": "Fraxinus pennsylvanica",
+  "rev": 1390532240,
+  "at": "2026-12-18"
+ }
 }

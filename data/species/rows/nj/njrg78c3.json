@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Solanum pseudocapsicum is a nightshade species with mildly poisonous fruit.",
- "was": "solanum-pseudocapsicum"
+ "was": "solanum-pseudocapsicum",
+ "aboutFrom": {
+  "title": "Solanum pseudocapsicum",
+  "rev": 1368140166,
+  "at": "2026-12-18"
+ }
 }

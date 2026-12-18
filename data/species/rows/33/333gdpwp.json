@@ -9,5 +9,10 @@
  "sid": "333gdpwp",
  "sk": "taxon",
  "src": "legacy",
- "was": "ovis-ammon"
+ "was": "ovis-ammon",
+ "aboutFrom": {
+  "title": "Argali",
+  "rev": 1387274144,
+  "at": "2026-12-18"
+ }
 }

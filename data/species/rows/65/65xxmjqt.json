@@ -9,5 +9,10 @@
  "sid": "65xxmjqt",
  "sk": "taxon",
  "src": "legacy",
- "was": "hyphaene-petersiana"
+ "was": "hyphaene-petersiana",
+ "aboutFrom": {
+  "title": "Hyphaene petersiana",
+  "rev": 1324440491,
+  "at": "2026-12-18"
+ }
 }

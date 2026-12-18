@@ -9,5 +9,10 @@
  "sid": "hg93gdvg",
  "sk": "taxon",
  "src": "legacy",
- "was": "eriogonum-fasciculatum"
+ "was": "eriogonum-fasciculatum",
+ "aboutFrom": {
+  "title": "Eriogonum fasciculatum",
+  "rev": 1366695115,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "48hz5zgg",
  "sk": "taxon",
  "src": "legacy",
- "was": "lepidium-draba"
+ "was": "lepidium-draba",
+ "aboutFrom": {
+  "title": "Lepidium draba",
+  "rev": 1390110524,
+  "at": "2026-12-18"
+ }
 }

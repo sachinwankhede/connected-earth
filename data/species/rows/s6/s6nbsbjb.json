@@ -9,5 +9,10 @@
  "sid": "s6nbsbjb",
  "sk": "taxon",
  "src": "legacy",
- "was": "lobelia-rhynchopetalum"
+ "was": "lobelia-rhynchopetalum",
+ "aboutFrom": {
+  "title": "Lobelia rhynchopetalum",
+  "rev": 1368817494,
+  "at": "2026-12-18"
+ }
 }

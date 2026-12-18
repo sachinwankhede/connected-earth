@@ -9,5 +9,10 @@
  "sid": "wtxc9v86",
  "sk": "taxon",
  "src": "legacy",
- "was": "asclepias-syriaca"
+ "was": "asclepias-syriaca",
+ "aboutFrom": {
+  "title": "Asclepias syriaca",
+  "rev": 1385545762,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "whkmtpbr",
  "sk": "taxon",
  "src": "legacy",
- "was": "ginglymostoma-cirratum"
+ "was": "ginglymostoma-cirratum",
+ "aboutFrom": {
+  "title": "Nurse shark",
+  "rev": 1390992516,
+  "at": "2026-12-18"
+ }
 }

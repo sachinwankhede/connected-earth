@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Momordica charantia (commonly called bitter melon, gouya, cerassee, goya, bitter apple, bitter gourd, bitter squash, balsam-pear, karela, karavila and many more names listed below) is a tropical and…",
- "was": "momordica-charantia"
+ "was": "momordica-charantia",
+ "aboutFrom": {
+  "title": "Momordica charantia",
+  "rev": 1388631753,
+  "at": "2026-12-18"
+ }
 }

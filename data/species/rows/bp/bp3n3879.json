@@ -9,5 +9,10 @@
  "sid": "bp3n3879",
  "sk": "taxon",
  "src": "legacy",
- "was": "trimeresurus-albolabris"
+ "was": "trimeresurus-albolabris",
+ "aboutFrom": {
+  "title": "Trimeresurus albolabris",
+  "rev": 1356598161,
+  "at": "2026-12-18"
+ }
 }

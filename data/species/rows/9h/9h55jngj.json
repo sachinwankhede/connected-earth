@@ -9,5 +9,10 @@
  "sid": "9h55jngj",
  "sk": "taxon",
  "src": "legacy",
- "was": "papio-cynocephalus"
+ "was": "papio-cynocephalus",
+ "aboutFrom": {
+  "title": "Yellow baboon",
+  "rev": 1387278450,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ambrosia psilostachya is a species of ragweed known by the common names Cuman ragweed and perennial ragweed, and western ragweed.",
- "was": "ambrosia-psilostachya"
+ "was": "ambrosia-psilostachya",
+ "aboutFrom": {
+  "title": "Ambrosia psilostachya",
+  "rev": 1321740207,
+  "at": "2026-12-18"
+ }
 }

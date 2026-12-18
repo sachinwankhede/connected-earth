@@ -9,5 +9,10 @@
  "sid": "t4grpj9x",
  "sk": "taxon",
  "src": "legacy",
- "was": "phrynosoma-platyrhinos"
+ "was": "phrynosoma-platyrhinos",
+ "aboutFrom": {
+  "title": "Desert horned lizard",
+  "rev": 1380644423,
+  "at": "2026-12-18"
+ }
 }

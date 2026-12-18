@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Prunus mexicana, commonly known as the Mexican plum, inch plum, or bigtree plum, is a North American species of plum tree.",
- "was": "prunus-mexicana"
+ "was": "prunus-mexicana",
+ "aboutFrom": {
+  "title": "Prunus mexicana",
+  "rev": 1372331046,
+  "at": "2026-12-18"
+ }
 }

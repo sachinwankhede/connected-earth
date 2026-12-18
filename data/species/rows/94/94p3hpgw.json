@@ -9,5 +9,10 @@
  "sid": "94p3hpgw",
  "sk": "taxon",
  "src": "legacy",
- "was": "pteralopex-taki"
+ "was": "pteralopex-taki",
+ "aboutFrom": {
+  "title": "New Georgian monkey-faced bat",
+  "rev": 1315039834,
+  "at": "2026-12-18"
+ }
 }

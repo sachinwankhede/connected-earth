@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Asclepias quadrifolia, commonly called four-leaved milkweed or fourleaf milkweed, is a species of milkweed in the Apocynaceae (dogbane) family.",
- "was": "asclepias-quadrifolia"
+ "was": "asclepias-quadrifolia",
+ "aboutFrom": {
+  "title": "Asclepias quadrifolia",
+  "rev": 1170595729,
+  "at": "2026-12-18"
+ }
 }

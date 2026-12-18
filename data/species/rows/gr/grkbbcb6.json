@@ -9,5 +9,10 @@
  "sid": "grkbbcb6",
  "sk": "taxon",
  "src": "legacy",
- "was": "rana-temporaria"
+ "was": "rana-temporaria",
+ "aboutFrom": {
+  "title": "Common frog",
+  "rev": 1371074037,
+  "at": "2026-12-18"
+ }
 }

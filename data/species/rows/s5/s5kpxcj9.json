@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The black-and-white warbler is a species of New World warbler, and the only member of its genus, Mniotilta.",
- "was": "mniotilta-varia"
+ "was": "mniotilta-varia",
+ "aboutFrom": {
+  "title": "Mniotilta varia",
+  "rev": 1386471554,
+  "at": "2026-12-18"
+ }
 }

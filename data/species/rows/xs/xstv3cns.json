@@ -9,5 +9,10 @@
  "sid": "xstv3cns",
  "sk": "taxon",
  "src": "legacy",
- "was": "epargyreus-clarus"
+ "was": "epargyreus-clarus",
+ "aboutFrom": {
+  "title": "Epargyreus clarus",
+  "rev": 1374722790,
+  "at": "2026-12-18"
+ }
 }

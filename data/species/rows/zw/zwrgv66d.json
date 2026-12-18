@@ -9,5 +9,10 @@
  "sid": "zwrgv66d",
  "sk": "taxon",
  "src": "legacy",
- "was": "cistus-salviifolius"
+ "was": "cistus-salviifolius",
+ "aboutFrom": {
+  "title": "Cistus salviifolius",
+  "rev": 1385978297,
+  "at": "2026-12-18"
+ }
 }

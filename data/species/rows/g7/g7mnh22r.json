@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Hypagyrtis unipunctata, the one-spotted variant moth or white spot, is a moth of the family Geometridae. The species was first described by Adrian Hardy Haworth in 1809.",
- "was": "hypagyrtis-unipunctata"
+ "was": "hypagyrtis-unipunctata",
+ "aboutFrom": {
+  "title": "Hypagyrtis unipunctata",
+  "rev": 1354275094,
+  "at": "2026-12-18"
+ }
 }

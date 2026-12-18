@@ -9,5 +9,10 @@
  "sid": "r9nk4zjj",
  "sk": "taxon",
  "src": "legacy",
- "was": "thamnosma-montana"
+ "was": "thamnosma-montana",
+ "aboutFrom": {
+  "title": "Thamnosma montana",
+  "rev": 1340076616,
+  "at": "2026-12-18"
+ }
 }

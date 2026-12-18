@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Acer leucoderme, the chalk maple, whitebark maple, or pale-bark maple) is a deciduous tree native to the southeastern United States from North Carolina south to northwest Florida and west to eastern…",
- "was": "acer-leucoderme"
+ "was": "acer-leucoderme",
+ "aboutFrom": {
+  "title": "Acer leucoderme",
+  "rev": 1378830252,
+  "at": "2026-12-18"
+ }
 }

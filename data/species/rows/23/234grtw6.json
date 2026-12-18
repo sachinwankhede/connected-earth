@@ -9,5 +9,10 @@
  "sid": "234grtw6",
  "sk": "taxon",
  "src": "legacy",
- "was": "cervus-canadensis-xanthopygus"
+ "was": "cervus-canadensis-xanthopygus",
+ "aboutFrom": {
+  "title": "Manchurian wapiti",
+  "rev": 1382449191,
+  "at": "2026-12-18"
+ }
 }

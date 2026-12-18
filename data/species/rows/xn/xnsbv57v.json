@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "buteo-platypterus-brunnescens"
+ "was": "buteo-platypterus-brunnescens",
+ "aboutFrom": {
+  "title": "Puerto Rican broad-winged hawk",
+  "rev": 1319065659,
+  "at": "2026-12-18"
+ }
 }

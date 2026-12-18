@@ -9,5 +9,10 @@
  "sid": "5zncswr5",
  "sk": "taxon",
  "src": "legacy",
- "was": "oecophylla-smaragdina"
+ "was": "oecophylla-smaragdina",
+ "aboutFrom": {
+  "title": "Oecophylla smaragdina",
+  "rev": 1389287209,
+  "at": "2026-12-18"
+ }
 }

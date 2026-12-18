@@ -9,5 +9,10 @@
  "sid": "sp9fx6pg",
  "sk": "taxon",
  "src": "legacy",
- "was": "taraxacum-officinale"
+ "was": "taraxacum-officinale",
+ "aboutFrom": {
+  "title": "Taraxacum officinale",
+  "rev": 1371025491,
+  "at": "2026-12-18"
+ }
 }

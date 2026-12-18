@@ -9,5 +9,10 @@
  "sid": "x6626mgt",
  "sk": "taxon",
  "src": "legacy",
- "was": "hypericum-revolutum"
+ "was": "hypericum-revolutum",
+ "aboutFrom": {
+  "title": "Hypericum revolutum",
+  "rev": 1013505799,
+  "at": "2026-12-18"
+ }
 }

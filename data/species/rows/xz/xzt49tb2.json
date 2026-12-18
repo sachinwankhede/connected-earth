@@ -9,5 +9,10 @@
  "sid": "xzt49tb2",
  "sk": "taxon",
  "src": "legacy",
- "was": "arvicanthis-abyssinicus"
+ "was": "arvicanthis-abyssinicus",
+ "aboutFrom": {
+  "title": "Arvicanthis abyssinicus",
+  "rev": 1385894175,
+  "at": "2026-12-18"
+ }
 }

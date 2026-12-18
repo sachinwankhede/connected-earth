@@ -9,5 +9,10 @@
  "sid": "pgpzcm3x",
  "sk": "taxon",
  "src": "legacy",
- "was": "asclepias-asperula"
+ "was": "asclepias-asperula",
+ "aboutFrom": {
+  "title": "Asclepias asperula",
+  "rev": 1389740919,
+  "at": "2026-12-18"
+ }
 }

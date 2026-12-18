@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Cirsium scariosum is a species of thistle known by the common names meadow thistle, elk thistle and dwarf thistle.",
- "was": "cirsium-scariosum"
+ "was": "cirsium-scariosum",
+ "aboutFrom": {
+  "title": "Cirsium scariosum",
+  "rev": 1168573510,
+  "at": "2026-12-18"
+ }
 }

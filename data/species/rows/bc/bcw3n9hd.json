@@ -9,5 +9,10 @@
  "sid": "bcw3n9hd",
  "sk": "taxon",
  "src": "legacy",
- "was": "tadorna-ferruginea"
+ "was": "tadorna-ferruginea",
+ "aboutFrom": {
+  "title": "Ruddy shelduck",
+  "rev": 1391356934,
+  "at": "2026-12-18"
+ }
 }

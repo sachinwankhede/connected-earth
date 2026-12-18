@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Tamala humilis, commonly referred to as scrub bay or silk bay, is a species of flowering plant in the laurel family endemic to peninsular Florida in the US.",
- "was": "persea-humilis"
+ "was": "persea-humilis",
+ "aboutFrom": {
+  "title": "Persea humilis",
+  "rev": 1358085278,
+  "at": "2026-12-18"
+ }
 }

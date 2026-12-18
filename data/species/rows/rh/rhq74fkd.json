@@ -9,5 +9,10 @@
  "sid": "rhq74fkd",
  "sk": "taxon",
  "src": "legacy",
- "was": "peromyscus-maniculatus"
+ "was": "peromyscus-maniculatus",
+ "aboutFrom": {
+  "title": "Peromyscus maniculatus",
+  "rev": 1358312118,
+  "at": "2026-12-18"
+ }
 }

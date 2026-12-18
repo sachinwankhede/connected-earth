@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Meliscaeva cinctella is a Holarctic species of hoverfly.",
- "was": "meliscaeva-cinctella"
+ "was": "meliscaeva-cinctella",
+ "aboutFrom": {
+  "title": "Meliscaeva cinctella",
+  "rev": 1376312238,
+  "at": "2026-12-18"
+ }
 }

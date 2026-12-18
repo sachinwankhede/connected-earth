@@ -9,5 +9,10 @@
  "sid": "vq9qd97z",
  "sk": "taxon",
  "src": "legacy",
- "was": "larus-smithsonianus"
+ "was": "larus-smithsonianus",
+ "aboutFrom": {
+  "title": "American herring gull",
+  "rev": 1383968090,
+  "at": "2026-12-18"
+ }
 }

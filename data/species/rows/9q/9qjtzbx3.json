@@ -9,5 +9,10 @@
  "sid": "9qjtzbx3",
  "sk": "taxon",
  "src": "legacy",
- "was": "pontoporia-blainvillei"
+ "was": "pontoporia-blainvillei",
+ "aboutFrom": {
+  "title": "La Plata dolphin",
+  "rev": 1384639807,
+  "at": "2026-12-18"
+ }
 }

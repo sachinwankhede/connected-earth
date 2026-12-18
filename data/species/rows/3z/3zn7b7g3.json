@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rubus pedatus is an Asian and North American species of raspberry known under the common names five-leaved bramble, strawberryleaf raspberry and creeping raspberry.",
- "was": "rubus-pedatus"
+ "was": "rubus-pedatus",
+ "aboutFrom": {
+  "title": "Rubus pedatus",
+  "rev": 1354338377,
+  "at": "2026-12-18"
+ }
 }

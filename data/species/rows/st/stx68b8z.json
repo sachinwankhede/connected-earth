@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Orgyia pseudotsugata, the Douglas-fir tussock moth, is a moth of the subfamily Lymantriinae first described by James Halliday McDunnough in 1921. It is found in western North America.",
- "was": "orgyia-pseudotsugata"
+ "was": "orgyia-pseudotsugata",
+ "aboutFrom": {
+  "title": "Orgyia pseudotsugata",
+  "rev": 1297847063,
+  "at": "2026-12-18"
+ }
 }

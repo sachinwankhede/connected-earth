@@ -9,5 +9,10 @@
  "sid": "k2x7jhvj",
  "sk": "taxon",
  "src": "legacy",
- "was": "macroglossus-minimus"
+ "was": "macroglossus-minimus",
+ "aboutFrom": {
+  "title": "Northern blossom bat",
+  "rev": 1368210350,
+  "at": "2026-12-18"
+ }
 }

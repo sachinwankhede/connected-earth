@@ -9,5 +9,10 @@
  "sid": "6j25vjvg",
  "sk": "taxon",
  "src": "legacy",
- "was": "pinus-echinata"
+ "was": "pinus-echinata",
+ "aboutFrom": {
+  "title": "Pinus echinata",
+  "rev": 1375587115,
+  "at": "2026-12-18"
+ }
 }

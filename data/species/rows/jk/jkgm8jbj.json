@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Solidago mollis is a North American species of flowering plant in the family Asteraceae known by the common names velvety goldenrod, soft goldenrod or Ashly goldenrod.",
- "was": "solidago-mollis"
+ "was": "solidago-mollis",
+ "aboutFrom": {
+  "title": "Solidago mollis",
+  "rev": 1233126425,
+  "at": "2026-12-18"
+ }
 }

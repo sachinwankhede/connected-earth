@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "lindernia-dubia"
+ "was": "lindernia-dubia",
+ "aboutFrom": {
+  "title": "Lindernia dubia",
+  "rev": 1306409929,
+  "at": "2026-12-18"
+ }
 }

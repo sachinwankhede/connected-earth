@@ -9,5 +9,10 @@
  "sid": "c7m3mrxx",
  "sk": "taxon",
  "src": "legacy",
- "was": "trema-orientale"
+ "was": "trema-orientale",
+ "aboutFrom": {
+  "title": "Trema orientale",
+  "rev": 1338248363,
+  "at": "2026-12-18"
+ }
 }

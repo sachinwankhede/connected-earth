@@ -9,5 +9,10 @@
  "sid": "t9k9w2rv",
  "sk": "taxon",
  "src": "legacy",
- "was": "arnoglossum-plantagineum"
+ "was": "arnoglossum-plantagineum",
+ "aboutFrom": {
+  "title": "Arnoglossum plantagineum",
+  "rev": 1297889780,
+  "at": "2026-12-18"
+ }
 }

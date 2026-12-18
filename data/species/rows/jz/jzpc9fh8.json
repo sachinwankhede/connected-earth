@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Bombus perplexus is a species of bumblebee known by the common name confusing bumblebee. It is native to northern North America, where it occurs across Canada and into the eastern United States.",
- "was": "bombus-perplexus"
+ "was": "bombus-perplexus",
+ "aboutFrom": {
+  "title": "Bombus perplexus",
+  "rev": 1389240914,
+  "at": "2026-12-18"
+ }
 }

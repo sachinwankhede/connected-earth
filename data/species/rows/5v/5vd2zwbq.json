@@ -9,5 +9,10 @@
  "sid": "5vd2zwbq",
  "sk": "taxon",
  "src": "legacy",
- "was": "ostrya-carpinifolia"
+ "was": "ostrya-carpinifolia",
+ "aboutFrom": {
+  "title": "Ostrya carpinifolia",
+  "rev": 1372621712,
+  "at": "2026-12-18"
+ }
 }

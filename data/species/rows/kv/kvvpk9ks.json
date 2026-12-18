@@ -9,5 +9,10 @@
  "sid": "kvvpk9ks",
  "sk": "taxon",
  "src": "legacy",
- "was": "hilaria-rigida"
+ "was": "hilaria-rigida",
+ "aboutFrom": {
+  "title": "Hilaria rigida",
+  "rev": 1390257810,
+  "at": "2026-12-18"
+ }
 }

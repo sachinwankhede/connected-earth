@@ -9,5 +9,10 @@
  "sid": "n2kbzbpz",
  "sk": "taxon",
  "src": "legacy",
- "was": "ovis-canadensis-nelsoni"
+ "was": "ovis-canadensis-nelsoni",
+ "aboutFrom": {
+  "title": "Desert bighorn sheep",
+  "rev": 1382447783,
+  "at": "2026-12-18"
+ }
 }

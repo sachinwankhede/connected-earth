@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Icaricia acmon, the Acmon blue, is a North American butterfly.",
- "was": "icaricia-acmon"
+ "was": "icaricia-acmon",
+ "aboutFrom": {
+  "title": "Icaricia acmon",
+  "rev": 1370268254,
+  "at": "2026-12-18"
+ }
 }

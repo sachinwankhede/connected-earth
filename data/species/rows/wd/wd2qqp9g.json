@@ -9,5 +9,10 @@
  "sid": "wd2qqp9g",
  "sk": "taxon",
  "src": "legacy",
- "was": "salvia-dorrii"
+ "was": "salvia-dorrii",
+ "aboutFrom": {
+  "title": "Salvia dorrii",
+  "rev": 1381223043,
+  "at": "2026-12-18"
+ }
 }

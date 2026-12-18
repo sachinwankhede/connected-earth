@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Coccinia grandis, the ivy gourd, also known as scarlet gourd, or Tindora, is a tropical vine.",
- "was": "coccinia-grandis"
+ "was": "coccinia-grandis",
+ "aboutFrom": {
+  "title": "Coccinia grandis",
+  "rev": 1376817629,
+  "at": "2026-12-18"
+ }
 }

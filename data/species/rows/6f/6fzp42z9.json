@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "ptyas-mucosa"
+ "was": "ptyas-mucosa",
+ "aboutFrom": {
+  "title": "Ptyas mucosa",
+  "rev": 1387340909,
+  "at": "2026-12-18"
+ }
 }

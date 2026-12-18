@@ -11,5 +11,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "triodia"
+ "was": "triodia",
+ "aboutFrom": {
+  "title": "Triodia (plant)",
+  "rev": 1275111600,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "58mxqrsg",
  "sk": "taxon",
  "src": "legacy",
- "was": "proteles-cristata"
+ "was": "proteles-cristata",
+ "aboutFrom": {
+  "title": "Aardwolf",
+  "rev": 1389635054,
+  "at": "2026-12-18"
+ }
 }

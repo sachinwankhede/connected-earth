@@ -9,5 +9,10 @@
  "sid": "xrrmwkr2",
  "sk": "taxon",
  "src": "legacy",
- "was": "solanum-carolinense"
+ "was": "solanum-carolinense",
+ "aboutFrom": {
+  "title": "Solanum carolinense",
+  "rev": 1366824399,
+  "at": "2026-12-18"
+ }
 }

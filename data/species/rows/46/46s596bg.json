@@ -9,5 +9,10 @@
  "sid": "46s596bg",
  "sk": "taxon",
  "src": "legacy",
- "was": "polygonia-comma"
+ "was": "polygonia-comma",
+ "aboutFrom": {
+  "title": "Polygonia comma",
+  "rev": 1352729387,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "mm9cn4sf",
  "sk": "taxon",
  "src": "legacy",
- "was": "moschus-chrysogaster"
+ "was": "moschus-chrysogaster",
+ "aboutFrom": {
+  "title": "Alpine musk deer",
+  "rev": 1390378960,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "2jnmc785",
  "sk": "taxon",
  "src": "legacy",
- "was": "artemisia-tridentata"
+ "was": "artemisia-tridentata",
+ "aboutFrom": {
+  "title": "Artemisia tridentata",
+  "rev": 1361899667,
+  "at": "2026-12-18"
+ }
 }

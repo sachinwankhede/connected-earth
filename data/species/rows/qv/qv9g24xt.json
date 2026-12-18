@@ -9,5 +9,10 @@
  "sid": "qv9g24xt",
  "sk": "taxon",
  "src": "legacy",
- "was": "casuarius-casuarius"
+ "was": "casuarius-casuarius",
+ "aboutFrom": {
+  "title": "Southern cassowary",
+  "rev": 1390270246,
+  "at": "2026-12-18"
+ }
 }

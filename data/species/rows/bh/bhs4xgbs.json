@@ -9,5 +9,10 @@
  "sid": "bhs4xgbs",
  "sk": "taxon",
  "src": "legacy",
- "was": "gryllodes-sigillatus"
+ "was": "gryllodes-sigillatus",
+ "aboutFrom": {
+  "title": "Gryllodes sigillatus",
+  "rev": 1390194211,
+  "at": "2026-12-18"
+ }
 }

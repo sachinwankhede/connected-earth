@@ -9,5 +9,10 @@
  "sid": "zq5bj8m9",
  "sk": "taxon",
  "src": "legacy",
- "was": "echinocereus-triglochidiatus"
+ "was": "echinocereus-triglochidiatus",
+ "aboutFrom": {
+  "title": "Echinocereus triglochidiatus",
+  "rev": 1384244450,
+  "at": "2026-12-18"
+ }
 }

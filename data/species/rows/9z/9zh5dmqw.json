@@ -9,5 +9,10 @@
  "sid": "9zh5dmqw",
  "sk": "taxon",
  "src": "legacy",
- "was": "mimus-polyglottos"
+ "was": "mimus-polyglottos",
+ "aboutFrom": {
+  "title": "Mimus polyglottos",
+  "rev": 1387263541,
+  "at": "2026-12-18"
+ }
 }

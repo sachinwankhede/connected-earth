@@ -9,5 +9,10 @@
  "sid": "spnvnkp2",
  "sk": "taxon",
  "src": "legacy",
- "was": "monotropa-uniflora"
+ "was": "monotropa-uniflora",
+ "aboutFrom": {
+  "title": "Monotropa uniflora",
+  "rev": 1380039907,
+  "at": "2026-12-18"
+ }
 }

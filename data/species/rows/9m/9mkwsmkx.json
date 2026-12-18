@@ -9,5 +9,10 @@
  "sid": "9mkwsmkx",
  "sk": "taxon",
  "src": "legacy",
- "was": "vigna-unguiculata"
+ "was": "vigna-unguiculata",
+ "aboutFrom": {
+  "title": "Cowpea",
+  "rev": 1388284256,
+  "at": "2026-12-18"
+ }
 }

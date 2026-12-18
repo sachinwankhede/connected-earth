@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Automeris io, the Io moth (EYE-oh) or peacock moth, is a colorful North American moth in the family Saturniidae. The Io moth is also a member of the subfamily Hemileucinae.",
- "was": "automeris-io"
+ "was": "automeris-io",
+ "aboutFrom": {
+  "title": "Automeris io",
+  "rev": 1388474855,
+  "at": "2026-12-18"
+ }
 }

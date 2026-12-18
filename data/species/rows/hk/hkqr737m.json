@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Calochortus splendens is a North American species of mariposa lily known by the common name splendid mariposa lily.",
- "was": "calochortus-splendens"
+ "was": "calochortus-splendens",
+ "aboutFrom": {
+  "title": "Calochortus splendens",
+  "rev": 1297707107,
+  "at": "2026-12-18"
+ }
 }

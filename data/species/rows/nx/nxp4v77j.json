@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Viburnum lentago, the nannyberry, sheepberry, or sweet viburnum, is a species of Viburnum native to North America.",
- "was": "viburnum-lentago"
+ "was": "viburnum-lentago",
+ "aboutFrom": {
+  "title": "Viburnum lentago",
+  "rev": 1337620748,
+  "at": "2026-12-18"
+ }
 }

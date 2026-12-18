@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Catocala ilia, the Ilia underwing, beloved underwing or wife underwing, is a moth of the family Erebidae. The species was first described by Pieter Cramer in 1776.",
- "was": "catocala-ilia"
+ "was": "catocala-ilia",
+ "aboutFrom": {
+  "title": "Catocala ilia",
+  "rev": 1343937599,
+  "at": "2026-12-18"
+ }
 }

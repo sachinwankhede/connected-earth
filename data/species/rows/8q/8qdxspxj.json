@@ -9,5 +9,10 @@
  "sid": "8qdxspxj",
  "sk": "taxon",
  "src": "legacy",
- "was": "rhombomys-opimus"
+ "was": "rhombomys-opimus",
+ "aboutFrom": {
+  "title": "Great gerbil",
+  "rev": 1385433906,
+  "at": "2026-12-18"
+ }
 }

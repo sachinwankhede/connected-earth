@@ -9,5 +9,10 @@
  "sid": "hxzdfz4g",
  "sk": "taxon",
  "src": "legacy",
- "was": "trillium-recurvatum"
+ "was": "trillium-recurvatum",
+ "aboutFrom": {
+  "title": "Trillium recurvatum",
+  "rev": 1354949377,
+  "at": "2026-12-18"
+ }
 }

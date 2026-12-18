@@ -9,5 +9,10 @@
  "sid": "2hx8zfmk",
  "sk": "taxon",
  "src": "legacy",
- "was": "asterocampa-clyton"
+ "was": "asterocampa-clyton",
+ "aboutFrom": {
+  "title": "Asterocampa clyton",
+  "rev": 1335764675,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Quercus arkansana, the Arkansas oak, is a species of oak tree.",
- "was": "quercus-arkansana"
+ "was": "quercus-arkansana",
+ "aboutFrom": {
+  "title": "Quercus arkansana",
+  "rev": 1362302271,
+  "at": "2026-12-18"
+ }
 }

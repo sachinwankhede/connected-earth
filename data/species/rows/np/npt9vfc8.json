@@ -9,5 +9,10 @@
  "sid": "npt9vfc8",
  "sk": "taxon",
  "src": "legacy",
- "was": "symplocarpus-foetidus"
+ "was": "symplocarpus-foetidus",
+ "aboutFrom": {
+  "title": "Symplocarpus foetidus",
+  "rev": 1391812859,
+  "at": "2026-12-18"
+ }
 }

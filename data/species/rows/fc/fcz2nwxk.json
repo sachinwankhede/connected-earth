@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Cordia subcordata is a species of flowering tree in the family Cordiaceae. It can be found growing in eastern Africa, South Asia, Southeast Asia, northern Australia and the Pacific Islands.",
- "was": "cordia-subcordata"
+ "was": "cordia-subcordata",
+ "aboutFrom": {
+  "title": "Cordia subcordata",
+  "rev": 1383898458,
+  "at": "2026-12-18"
+ }
 }

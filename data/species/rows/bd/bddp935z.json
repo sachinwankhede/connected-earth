@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Amara aenea is a ground beetle common in almost the whole of Europe and Northern Asia. Its range covers also parts of Northern Africa.",
- "was": "amara-aenea"
+ "was": "amara-aenea",
+ "aboutFrom": {
+  "title": "Amara aenea",
+  "rev": 1322271584,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "9qn9sks7",
  "sk": "taxon",
  "src": "legacy",
- "was": "macaca-cyclopis"
+ "was": "macaca-cyclopis",
+ "aboutFrom": {
+  "title": "Formosan rock macaque",
+  "rev": 1373321503,
+  "at": "2026-12-18"
+ }
 }

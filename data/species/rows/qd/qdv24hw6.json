@@ -9,5 +9,10 @@
  "sid": "qdv24hw6",
  "sk": "taxon",
  "src": "legacy",
- "was": "mazama-americana"
+ "was": "mazama-americana",
+ "aboutFrom": {
+  "title": "Red brocket",
+  "rev": 1389833880,
+  "at": "2026-12-18"
+ }
 }

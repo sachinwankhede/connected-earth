@@ -9,5 +9,10 @@
  "sid": "tb5fq6x4",
  "sk": "taxon",
  "src": "legacy",
- "was": "larus-michahellis"
+ "was": "larus-michahellis",
+ "aboutFrom": {
+  "title": "Yellow-legged gull",
+  "rev": 1387754447,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "9hf8g5fh",
  "sk": "taxon",
  "src": "legacy",
- "was": "euptoieta-claudia"
+ "was": "euptoieta-claudia",
+ "aboutFrom": {
+  "title": "Euptoieta claudia",
+  "rev": 1358156374,
+  "at": "2026-12-18"
+ }
 }

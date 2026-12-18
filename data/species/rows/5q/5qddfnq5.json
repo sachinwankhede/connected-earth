@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Helianthus × laetiflorus, the cheerful sunflower or perennial sunflower, is a plant in the family of Asteraceae.",
- "was": "helianthus-laetiflorus"
+ "was": "helianthus-laetiflorus",
+ "aboutFrom": {
+  "title": "Helianthus laetiflorus",
+  "rev": 1383642662,
+  "at": "2026-12-18"
+ }
 }

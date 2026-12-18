@@ -9,5 +9,10 @@
  "sid": "c3fff86x",
  "sk": "taxon",
  "src": "legacy",
- "was": "silene-virginica"
+ "was": "silene-virginica",
+ "aboutFrom": {
+  "title": "Silene virginica",
+  "rev": 1341930599,
+  "at": "2026-12-18"
+ }
 }

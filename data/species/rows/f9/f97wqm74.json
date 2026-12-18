@@ -10,5 +10,10 @@
  "sid": "f97wqm74",
  "sk": "taxon",
  "src": "legacy",
- "was": "eleocharis-dulcis"
+ "was": "eleocharis-dulcis",
+ "aboutFrom": {
+  "title": "Eleocharis dulcis",
+  "rev": 1389403186,
+  "at": "2026-12-18"
+ }
 }

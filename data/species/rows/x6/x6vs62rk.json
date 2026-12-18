@@ -10,5 +10,10 @@
  "sid": "x6vs62rk",
  "sk": "taxon",
  "src": "legacy",
- "was": "sequoiadendron-giganteum"
+ "was": "sequoiadendron-giganteum",
+ "aboutFrom": {
+  "title": "Sequoiadendron giganteum",
+  "rev": 1389144199,
+  "at": "2026-12-18"
+ }
 }

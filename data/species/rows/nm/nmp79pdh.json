@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Gymnocarpium dryopteris, the western oakfern, common oak fern, oak fern, or northern oak fern, is a deciduous fern of the family Cystopteridaceae.",
- "was": "gymnocarpium-dryopteris"
+ "was": "gymnocarpium-dryopteris",
+ "aboutFrom": {
+  "title": "Gymnocarpium dryopteris",
+  "rev": 1347096318,
+  "at": "2026-12-18"
+ }
 }

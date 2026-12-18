@@ -10,5 +10,10 @@
  "sid": "q3ghtp8c",
  "sk": "taxon",
  "src": "legacy",
- "was": "melanerpes-uropygialis"
+ "was": "melanerpes-uropygialis",
+ "aboutFrom": {
+  "title": "Gila woodpecker",
+  "rev": 1378175858,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "didiereaceae",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Didiereaceae",
+  "rev": 1355116727,
+  "at": "2026-12-18"
+ }
 }

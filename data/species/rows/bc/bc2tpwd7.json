@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 1,
  "was": "sporobolus-foliosus",
- "wiki": "Sporobolus foliosus"
+ "wiki": "Sporobolus foliosus",
+ "aboutFrom": {
+  "title": "Sporobolus foliosus",
+  "rev": 1343835194,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "ffpm7whh",
  "sk": "taxon",
  "src": "legacy",
- "was": "neotoma-stephensi"
+ "was": "neotoma-stephensi",
+ "aboutFrom": {
+  "title": "Neotoma stephensi",
+  "rev": 1381432502,
+  "at": "2026-12-18"
+ }
 }

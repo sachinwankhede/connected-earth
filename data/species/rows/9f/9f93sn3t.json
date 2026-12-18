@@ -9,5 +9,10 @@
  "sid": "9f93sn3t",
  "sk": "taxon",
  "src": "legacy",
- "was": "larus-occidentalis"
+ "was": "larus-occidentalis",
+ "aboutFrom": {
+  "title": "Western gull",
+  "rev": 1372269550,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "pvhx6b7q",
  "sk": "taxon",
  "src": "legacy",
- "was": "caenurgia-chloropha"
+ "was": "caenurgia-chloropha",
+ "aboutFrom": {
+  "title": "Caenurgia chloropha",
+  "rev": 1343939227,
+  "at": "2026-12-18"
+ }
 }

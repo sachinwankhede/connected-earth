@@ -9,5 +9,10 @@
  "sid": "mkbm86dj",
  "sk": "taxon",
  "src": "legacy",
- "was": "thyridopteryx-ephemeraeformis"
+ "was": "thyridopteryx-ephemeraeformis",
+ "aboutFrom": {
+  "title": "Thyridopteryx ephemeraeformis",
+  "rev": 1388729063,
+  "at": "2026-12-18"
+ }
 }

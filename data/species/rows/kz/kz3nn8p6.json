@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Acmispon glaber is a perennial subshrub in the family Fabaceae (pea family). The plant is a pioneer species found in dry areas of California, Arizona, and Mexico.",
- "was": "acmispon-glaber"
+ "was": "acmispon-glaber",
+ "aboutFrom": {
+  "title": "Acmispon glaber",
+  "rev": 1387377563,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "8ccjvcq5",
  "sk": "taxon",
  "src": "legacy",
- "was": "platanus-wrightii"
+ "was": "platanus-wrightii",
+ "aboutFrom": {
+  "title": "Platanus wrightii",
+  "rev": 1378792221,
+  "at": "2026-12-18"
+ }
 }

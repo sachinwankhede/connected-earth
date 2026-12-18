@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Cuscuta campestris, with the common names field dodder, golden dodder, large-seeded alfalfa dodder, yellow dodder and prairie dodder, is a parasitic plant which belongs to the family Convolvulaceae.",
- "was": "cuscuta-campestris"
+ "was": "cuscuta-campestris",
+ "aboutFrom": {
+  "title": "Cuscuta campestris",
+  "rev": 1381250109,
+  "at": "2026-12-18"
+ }
 }

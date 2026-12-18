@@ -9,5 +9,10 @@
  "sid": "bsc4mx2h",
  "sk": "taxon",
  "src": "legacy",
- "was": "schizachyrium-scoparium"
+ "was": "schizachyrium-scoparium",
+ "aboutFrom": {
+  "title": "Schizachyrium scoparium",
+  "rev": 1386104448,
+  "at": "2026-12-18"
+ }
 }

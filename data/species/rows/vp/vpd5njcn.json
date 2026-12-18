@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Chlosyne nycteis, the silvery checkerspot, is a species of Nymphalinae butterfly that occurs in North America.",
- "was": "chlosyne-nycteis"
+ "was": "chlosyne-nycteis",
+ "aboutFrom": {
+  "title": "Chlosyne nycteis",
+  "rev": 1353894811,
+  "at": "2026-12-18"
+ }
 }

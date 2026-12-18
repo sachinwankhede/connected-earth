@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "typha",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Typha",
+  "rev": 1380162592,
+  "at": "2026-12-18"
+ }
 }

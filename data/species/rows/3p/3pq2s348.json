@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "urochloa",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Urochloa",
+  "rev": 1297852124,
+  "at": "2026-12-18"
+ }
 }

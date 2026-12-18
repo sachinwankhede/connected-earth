@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Iris versicolor or Iris versicolour is also commonly known as the blue flag, harlequin blueflag, larger blue flag, northern blue flag, and poison flag, plus other variations of these names, and in…",
- "was": "iris-versicolor"
+ "was": "iris-versicolor",
+ "aboutFrom": {
+  "title": "Iris versicolor",
+  "rev": 1371893048,
+  "at": "2026-12-18"
+ }
 }

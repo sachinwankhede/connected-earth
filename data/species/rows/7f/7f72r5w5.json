@@ -9,5 +9,10 @@
  "sid": "7f72r5w5",
  "sk": "taxon",
  "src": "legacy",
- "was": "hesperis-matronalis"
+ "was": "hesperis-matronalis",
+ "aboutFrom": {
+  "title": "Hesperis matronalis",
+  "rev": 1384016839,
+  "at": "2026-12-18"
+ }
 }

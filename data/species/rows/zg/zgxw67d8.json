@@ -10,5 +10,10 @@
  "sid": "zgxw67d8",
  "sk": "taxon",
  "about": "Asclepias hirtella, commonly called the tall green milkweed, is a species of flowering plant in the milkweed genus and dogbane family (Apocynaceae).",
- "was": "asclepias-hirtella"
+ "was": "asclepias-hirtella",
+ "aboutFrom": {
+  "title": "Asclepias hirtella",
+  "rev": 1241023574,
+  "at": "2026-12-18"
+ }
 }

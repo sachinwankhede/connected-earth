@@ -9,5 +9,10 @@
  "sid": "73w574gk",
  "sk": "taxon",
  "src": "legacy",
- "was": "viburnum-lantanoides"
+ "was": "viburnum-lantanoides",
+ "aboutFrom": {
+  "title": "Viburnum lantanoides",
+  "rev": 1389646652,
+  "at": "2026-12-18"
+ }
 }

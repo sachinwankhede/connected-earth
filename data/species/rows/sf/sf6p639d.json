@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Cecropia obtusifolia is a species of plant in the family Urticaceae. It is found in Colombia, Costa Rica, Nicaragua, Ecuador, El Salvador, Mexico and Panama.",
- "was": "cecropia-obtusifolia"
+ "was": "cecropia-obtusifolia",
+ "aboutFrom": {
+  "title": "Cecropia obtusifolia",
+  "rev": 1344992708,
+  "at": "2026-12-18"
+ }
 }

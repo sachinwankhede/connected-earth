@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Viburnum edule, the squashberry, mooseberry, moosomin, moosewood viburnum, pembina, pimina, highbush cranberry, or lowbush cranberry is a species of shrub.",
- "was": "viburnum-edule"
+ "was": "viburnum-edule",
+ "aboutFrom": {
+  "title": "Viburnum edule",
+  "rev": 1343004736,
+  "at": "2026-12-18"
+ }
 }

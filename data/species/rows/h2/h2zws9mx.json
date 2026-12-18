@@ -9,5 +9,10 @@
  "sid": "h2zws9mx",
  "sk": "taxon",
  "src": "legacy",
- "was": "callipepla-gambelii"
+ "was": "callipepla-gambelii",
+ "aboutFrom": {
+  "title": "Callipepla gambelii",
+  "rev": 1370172630,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Bromus diandrus is a species of grass known by the common names great brome and \"ripgut brome\".",
- "was": "bromus-diandrus"
+ "was": "bromus-diandrus",
+ "aboutFrom": {
+  "title": "Bromus diandrus",
+  "rev": 1315839184,
+  "at": "2026-12-18"
+ }
 }

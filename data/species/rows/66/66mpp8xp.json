@@ -9,5 +9,10 @@
  "sid": "66mpp8xp",
  "sk": "taxon",
  "src": "legacy",
- "was": "calochortus-nuttallii"
+ "was": "calochortus-nuttallii",
+ "aboutFrom": {
+  "title": "Calochortus nuttallii",
+  "rev": 1386420843,
+  "at": "2026-12-18"
+ }
 }

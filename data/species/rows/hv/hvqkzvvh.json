@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Balsamorhiza sagittata is a North American species of flowering plant in the tribe Heliantheae of the family Asteraceae known by the common name arrowleaf balsamroot.",
- "was": "wyethia-sagittata"
+ "was": "wyethia-sagittata",
+ "aboutFrom": {
+  "title": "Wyethia sagittata",
+  "rev": 1384620813,
+  "at": "2026-12-18"
+ }
 }

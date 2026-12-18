@@ -9,5 +9,10 @@
  "sid": "t2wf6rv9",
  "sk": "taxon",
  "src": "legacy",
- "was": "cylindropuntia-leptocaulis"
+ "was": "cylindropuntia-leptocaulis",
+ "aboutFrom": {
+  "title": "Cylindropuntia leptocaulis",
+  "rev": 1364459915,
+  "at": "2026-12-18"
+ }
 }

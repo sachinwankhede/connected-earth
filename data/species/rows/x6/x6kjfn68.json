@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The golden-crowned kinglet is a very small songbird in the family Regulidae that lives throughout much of North America.",
- "was": "regulus-satrapa"
+ "was": "regulus-satrapa",
+ "aboutFrom": {
+  "title": "Regulus satrapa",
+  "rev": 1385816134,
+  "at": "2026-12-18"
+ }
 }

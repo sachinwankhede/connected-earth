@@ -9,5 +9,10 @@
  "sid": "7h5drdhc",
  "sk": "taxon",
  "src": "legacy",
- "was": "rhododendron-ferrugineum"
+ "was": "rhododendron-ferrugineum",
+ "aboutFrom": {
+  "title": "Rhododendron ferrugineum",
+  "rev": 1382228873,
+  "at": "2026-12-18"
+ }
 }

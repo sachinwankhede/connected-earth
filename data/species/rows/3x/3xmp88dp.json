@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Tilia americana is a species of tree in the family Malvaceae. It is native to eastern North America, from southeast Manitoba east to New Brunswick, southwest to northeast Oklahoma, southeast to South…",
- "was": "tilia-americana"
+ "was": "tilia-americana",
+ "aboutFrom": {
+  "title": "Tilia americana",
+  "rev": 1346064557,
+  "at": "2026-12-18"
+ }
 }

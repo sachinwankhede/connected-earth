@@ -9,5 +9,10 @@
  "sid": "4t9g86nq",
  "sk": "taxon",
  "src": "legacy",
- "was": "myopus-schisticolor"
+ "was": "myopus-schisticolor",
+ "aboutFrom": {
+  "title": "Wood lemming",
+  "rev": 1376061349,
+  "at": "2026-12-18"
+ }
 }

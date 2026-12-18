@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rubus rosifolius is a species of prickly subshrub with the common names roseleaf bramble, Mauritius raspberry, thimbleberry, Vanuatu raspberry and bramble of the Cape.",
- "was": "rubus-rosifolius"
+ "was": "rubus-rosifolius",
+ "aboutFrom": {
+  "title": "Rubus rosifolius",
+  "rev": 1354485026,
+  "at": "2026-12-18"
+ }
 }

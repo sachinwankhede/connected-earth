@@ -9,5 +9,10 @@
  "sid": "rnjk3cmg",
  "sk": "taxon",
  "src": "legacy",
- "was": "mimetes-cucullatus"
+ "was": "mimetes-cucullatus",
+ "aboutFrom": {
+  "title": "Mimetes cucullatus",
+  "rev": 1320405230,
+  "at": "2026-12-18"
+ }
 }

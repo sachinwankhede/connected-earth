@@ -10,5 +10,10 @@
  "sid": "qvt4mz7j",
  "sk": "taxon",
  "src": "legacy",
- "was": "pinus-occidentalis"
+ "was": "pinus-occidentalis",
+ "aboutFrom": {
+  "title": "Pinus occidentalis",
+  "rev": 1375588182,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "wm2652pz",
  "sk": "taxon",
  "src": "legacy",
- "was": "eleocharis-obtusa"
+ "was": "eleocharis-obtusa",
+ "aboutFrom": {
+  "title": "Eleocharis obtusa",
+  "rev": 1160261707,
+  "at": "2026-12-18"
+ }
 }

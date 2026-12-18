@@ -9,5 +9,10 @@
  "sid": "kt896d8g",
  "sk": "taxon",
  "src": "legacy",
- "was": "lithospermum-incisum"
+ "was": "lithospermum-incisum",
+ "aboutFrom": {
+  "title": "Lithospermum incisum",
+  "rev": 1365052374,
+  "at": "2026-12-18"
+ }
 }

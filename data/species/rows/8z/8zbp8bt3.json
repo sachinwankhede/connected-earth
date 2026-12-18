@@ -9,5 +9,10 @@
  "sid": "8zbp8bt3",
  "sk": "taxon",
  "src": "legacy",
- "was": "larus-delawarensis"
+ "was": "larus-delawarensis",
+ "aboutFrom": {
+  "title": "Larus delawarensis",
+  "rev": 1349256403,
+  "at": "2026-12-18"
+ }
 }

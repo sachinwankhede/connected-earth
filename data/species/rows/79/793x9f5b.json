@@ -11,5 +11,10 @@
  "tl": 3,
  "wiki": "Vermilion flycatcher",
  "stage": "pilot",
- "was": "pyrocephalus-obscurus"
+ "was": "pyrocephalus-obscurus",
+ "aboutFrom": {
+  "title": "Vermilion flycatcher",
+  "rev": 1384866180,
+  "at": "2026-12-18"
+ }
 }

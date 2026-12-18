@@ -10,5 +10,10 @@
  "sid": "43hkbk6c",
  "sk": "taxon",
  "src": "legacy",
- "was": "anseranas-semipalmata"
+ "was": "anseranas-semipalmata",
+ "aboutFrom": {
+  "title": "Magpie goose",
+  "rev": 1387810637,
+  "at": "2026-12-18"
+ }
 }

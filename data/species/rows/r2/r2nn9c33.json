@@ -9,5 +9,10 @@
  "sid": "r2nn9c33",
  "sk": "taxon",
  "src": "legacy",
- "was": "oreotragus-oreotragus"
+ "was": "oreotragus-oreotragus",
+ "aboutFrom": {
+  "title": "Klipspringer",
+  "rev": 1378834555,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Western white pine, also called silver pine and California mountain pine, is a species of pine in the family Pinaceae.",
- "was": "pinus-monticola"
+ "was": "pinus-monticola",
+ "aboutFrom": {
+  "title": "Pinus monticola",
+  "rev": 1332541304,
+  "at": "2026-12-18"
+ }
 }

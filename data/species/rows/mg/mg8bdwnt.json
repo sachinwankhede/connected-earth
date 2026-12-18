@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Asclepias albicans is a species of milkweed known by the common names whitestem milkweed and wax milkweed. It is native to the Mojave and Sonoran Deserts of California, Arizona, and Baja California.",
- "was": "asclepias-albicans"
+ "was": "asclepias-albicans",
+ "aboutFrom": {
+  "title": "Asclepias albicans",
+  "rev": 1360009021,
+  "at": "2026-12-18"
+ }
 }

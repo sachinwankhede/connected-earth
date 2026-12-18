@@ -9,5 +9,10 @@
  "sid": "ghgj46qb",
  "sk": "taxon",
  "src": "legacy",
- "was": "amazona-vittata"
+ "was": "amazona-vittata",
+ "aboutFrom": {
+  "title": "Puerto Rican amazon",
+  "rev": 1378895720,
+  "at": "2026-12-18"
+ }
 }

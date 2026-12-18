@@ -9,5 +9,10 @@
  "sid": "rhh36bxx",
  "sk": "taxon",
  "src": "legacy",
- "was": "euphorbia-ouachitana"
+ "was": "euphorbia-ouachitana",
+ "aboutFrom": {
+  "title": "Euphorbia ouachitana",
+  "rev": 1283705229,
+  "at": "2026-12-18"
+ }
 }

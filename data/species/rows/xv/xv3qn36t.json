@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Megachile perihirta, commonly known as the Western leafcutting bee, is a bee in the genus Megachile.",
- "was": "megachile-perihirta"
+ "was": "megachile-perihirta",
+ "aboutFrom": {
+  "title": "Megachile perihirta",
+  "rev": 1341176772,
+  "at": "2026-12-18"
+ }
 }

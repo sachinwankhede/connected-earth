@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Dendromecon rigida, also called bush poppy or tree poppy, is a shrub or small tree of the Papaveraceae native to California and Baja California.",
- "was": "dendromecon-rigida"
+ "was": "dendromecon-rigida",
+ "aboutFrom": {
+  "title": "Dendromecon rigida",
+  "rev": 1384724273,
+  "at": "2026-12-18"
+ }
 }

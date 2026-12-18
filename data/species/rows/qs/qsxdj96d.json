@@ -9,5 +9,10 @@
  "sid": "qsxdj96d",
  "sk": "taxon",
  "src": "legacy",
- "was": "osmunda-spectabilis"
+ "was": "osmunda-spectabilis",
+ "aboutFrom": {
+  "title": "Osmunda spectabilis",
+  "rev": 1314984184,
+  "at": "2026-12-18"
+ }
 }

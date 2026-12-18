@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex hystericina is a species of sedge known by the common names bottlebrush sedge and porcupine sedge. It is native to North America and Canada through to Mexico and Jamaica.",
- "was": "carex-hystericina"
+ "was": "carex-hystericina",
+ "aboutFrom": {
+  "title": "Carex hystericina",
+  "rev": 1297891183,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "9t35mm4z",
  "sk": "taxon",
  "src": "legacy",
- "was": "procolobus-verus"
+ "was": "procolobus-verus",
+ "aboutFrom": {
+  "title": "Olive colobus",
+  "rev": 1356923453,
+  "at": "2026-12-18"
+ }
 }

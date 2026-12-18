@@ -9,5 +9,10 @@
  "sid": "g6h883cm",
  "sk": "taxon",
  "src": "legacy",
- "was": "thuja-plicata"
+ "was": "thuja-plicata",
+ "aboutFrom": {
+  "title": "Thuja plicata",
+  "rev": 1389644332,
+  "at": "2026-12-18"
+ }
 }

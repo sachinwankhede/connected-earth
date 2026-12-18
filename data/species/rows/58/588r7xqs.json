@@ -9,5 +9,10 @@
  "sid": "588r7xqs",
  "sk": "taxon",
  "src": "legacy",
- "was": "calotes-calotes"
+ "was": "calotes-calotes",
+ "aboutFrom": {
+  "title": "Calotes calotes",
+  "rev": 1387339086,
+  "at": "2026-12-18"
+ }
 }

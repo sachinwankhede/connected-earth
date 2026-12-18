@@ -9,5 +9,10 @@
  "sid": "hxdpzrkx",
  "sk": "taxon",
  "src": "legacy",
- "was": "xerospermophilus-tereticaudus"
+ "was": "xerospermophilus-tereticaudus",
+ "aboutFrom": {
+  "title": "Xerospermophilus tereticaudus",
+  "rev": 1315205949,
+  "at": "2026-12-18"
+ }
 }

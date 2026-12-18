@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Geranium erianthum, the woolly geranium, is a flowering plant found in China, Japan, Russia, North America and England.",
- "was": "geranium-erianthum"
+ "was": "geranium-erianthum",
+ "aboutFrom": {
+  "title": "Geranium erianthum",
+  "rev": 1354424872,
+  "at": "2026-12-18"
+ }
 }

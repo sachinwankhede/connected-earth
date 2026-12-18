@@ -10,5 +10,10 @@
  "sid": "5ms9wgrw",
  "sk": "taxon",
  "src": "legacy",
- "was": "tapirus-bairdii"
+ "was": "tapirus-bairdii",
+ "aboutFrom": {
+  "title": "Baird's tapir",
+  "rev": 1390068059,
+  "at": "2026-12-18"
+ }
 }

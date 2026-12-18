@@ -9,5 +9,10 @@
  "sid": "3zcbjcz2",
  "sk": "taxon",
  "src": "legacy",
- "was": "ipomoea-pes-caprae"
+ "was": "ipomoea-pes-caprae",
+ "aboutFrom": {
+  "title": "Ipomoea pes-caprae",
+  "rev": 1376219809,
+  "at": "2026-12-18"
+ }
 }

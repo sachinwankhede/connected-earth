@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "carex-arkansana"
+ "was": "carex-arkansana",
+ "aboutFrom": {
+  "title": "Carex arkansana",
+  "rev": 1120073617,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Quercus montana, the chestnut oak, is a species of oak in the white oak group, Quercus sect. Quercus.",
- "was": "quercus-montana"
+ "was": "quercus-montana",
+ "aboutFrom": {
+  "title": "Quercus montana",
+  "rev": 1390008398,
+  "at": "2026-12-18"
+ }
 }

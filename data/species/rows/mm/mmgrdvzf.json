@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Physocarpus opulifolius, known as common ninebark, Eastern ninebark, Atlantic ninebark, or simply ninebark, is a species of flowering plant in the rose family Rosaceae, native to eastern North…",
- "was": "physocarpus-opulifolius"
+ "was": "physocarpus-opulifolius",
+ "aboutFrom": {
+  "title": "Physocarpus opulifolius",
+  "rev": 1354942193,
+  "at": "2026-12-18"
+ }
 }

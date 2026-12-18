@@ -9,5 +9,10 @@
  "sid": "qqm9t6nw",
  "sk": "taxon",
  "src": "legacy",
- "was": "pomacea-paludosa"
+ "was": "pomacea-paludosa",
+ "aboutFrom": {
+  "title": "Pomacea paludosa",
+  "rev": 1390341483,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "cg9vfctr",
  "sk": "taxon",
  "src": "legacy",
- "was": "camelus-dromedarius"
+ "was": "camelus-dromedarius",
+ "aboutFrom": {
+  "title": "Dromedary",
+  "rev": 1392103865,
+  "at": "2026-12-18"
+ }
 }

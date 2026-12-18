@@ -9,5 +9,10 @@
  "sid": "g9pt27gh",
  "sk": "taxon",
  "src": "legacy",
- "was": "zostera-marina"
+ "was": "zostera-marina",
+ "aboutFrom": {
+  "title": "Zostera marina",
+  "rev": 1390223434,
+  "at": "2026-12-18"
+ }
 }

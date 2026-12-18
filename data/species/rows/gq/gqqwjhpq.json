@@ -9,5 +9,10 @@
  "sid": "gqqwjhpq",
  "sk": "taxon",
  "src": "legacy",
- "was": "hesperostipa-comata"
+ "was": "hesperostipa-comata",
+ "aboutFrom": {
+  "title": "Hesperostipa comata",
+  "rev": 1387303214,
+  "at": "2026-12-18"
+ }
 }

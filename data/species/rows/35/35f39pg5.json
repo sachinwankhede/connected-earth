@@ -9,5 +9,10 @@
  "sid": "35f39pg5",
  "sk": "taxon",
  "src": "legacy",
- "was": "shepherdia-canadensis"
+ "was": "shepherdia-canadensis",
+ "aboutFrom": {
+  "title": "Shepherdia canadensis",
+  "rev": 1382523040,
+  "at": "2026-12-18"
+ }
 }

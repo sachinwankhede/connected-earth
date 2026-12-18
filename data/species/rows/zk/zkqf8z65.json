@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Atriplex rosea is a species of saltbush known by the common names tumbling saltbush, red orach, redscale and tumbling orach.",
- "was": "atriplex-rosea"
+ "was": "atriplex-rosea",
+ "aboutFrom": {
+  "title": "Atriplex rosea",
+  "rev": 1306194426,
+  "at": "2026-12-18"
+ }
 }

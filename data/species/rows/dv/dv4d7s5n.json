@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lonicera fragrantissima is a species of flowering plant in the honeysuckle family Caprifoliaceae, known by the common names winter-flowering honeysuckle, fragrant honeysuckle, kiss-me-at-the-gate,…",
- "was": "lonicera-fragrantissima"
+ "was": "lonicera-fragrantissima",
+ "aboutFrom": {
+  "title": "Lonicera fragrantissima",
+  "rev": 1299865164,
+  "at": "2026-12-18"
+ }
 }

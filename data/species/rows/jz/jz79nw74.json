@@ -9,5 +9,10 @@
  "sid": "jz79nw74",
  "sk": "taxon",
  "src": "legacy",
- "was": "sceliphron-caementarium"
+ "was": "sceliphron-caementarium",
+ "aboutFrom": {
+  "title": "Sceliphron caementarium",
+  "rev": 1390212167,
+  "at": "2026-12-18"
+ }
 }

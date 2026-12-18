@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Centaurea nigra is a species of flowering plant in the family Asteraceae, and is also known as lesser knapweed, common knapweed, black knapweed and bell weed.",
- "was": "centaurea-nigra"
+ "was": "centaurea-nigra",
+ "aboutFrom": {
+  "title": "Centaurea nigra",
+  "rev": 1366977479,
+  "at": "2026-12-18"
+ }
 }

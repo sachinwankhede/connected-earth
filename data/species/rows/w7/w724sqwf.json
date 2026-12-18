@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Bromus tectorum, known as downy brome, drooping brome, or cheatgrass, is a winter annual grass native to Europe, southwestern Asia, and northern Africa, but has become invasive in many other areas.",
- "was": "bromus-tectorum"
+ "was": "bromus-tectorum",
+ "aboutFrom": {
+  "title": "Bromus tectorum",
+  "rev": 1392217472,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Eriophyllum confertiflorum, commonly called golden yarrow or yellow yarrow, is a North American species of plant in the family Asteraceae, native to California and Baja California.",
- "was": "eriophyllum-confertiflorum"
+ "was": "eriophyllum-confertiflorum",
+ "aboutFrom": {
+  "title": "Eriophyllum confertiflorum",
+  "rev": 1297840178,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "8q3p5w3p",
  "sk": "taxon",
  "src": "legacy",
- "was": "posoqueria-latifolia"
+ "was": "posoqueria-latifolia",
+ "aboutFrom": {
+  "title": "Posoqueria latifolia",
+  "rev": 1390251662,
+  "at": "2026-12-18"
+ }
 }

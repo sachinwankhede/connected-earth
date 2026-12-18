@@ -9,5 +9,10 @@
  "sid": "grb367qz",
  "sk": "taxon",
  "src": "legacy",
- "was": "lanius-cristatus"
+ "was": "lanius-cristatus",
+ "aboutFrom": {
+  "title": "Brown shrike",
+  "rev": 1388202496,
+  "at": "2026-12-18"
+ }
 }

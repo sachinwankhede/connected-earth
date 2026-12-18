@@ -9,5 +9,10 @@
  "sid": "f5dxtm6h",
  "sk": "taxon",
  "src": "legacy",
- "was": "ochotona-pallasi"
+ "was": "ochotona-pallasi",
+ "aboutFrom": {
+  "title": "Pallas's pika",
+  "rev": 1320523329,
+  "at": "2026-12-18"
+ }
 }

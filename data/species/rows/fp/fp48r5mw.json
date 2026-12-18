@@ -9,5 +9,10 @@
  "sid": "fp48r5mw",
  "sk": "taxon",
  "src": "legacy",
- "was": "pentaclethra-macroloba"
+ "was": "pentaclethra-macroloba",
+ "aboutFrom": {
+  "title": "Pentaclethra macroloba",
+  "rev": 1387903347,
+  "at": "2026-12-18"
+ }
 }

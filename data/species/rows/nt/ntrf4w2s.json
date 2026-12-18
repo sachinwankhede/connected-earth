@@ -9,5 +9,10 @@
  "sid": "ntrf4w2s",
  "sk": "taxon",
  "src": "legacy",
- "was": "penaeus-semisulcatus"
+ "was": "penaeus-semisulcatus",
+ "aboutFrom": {
+  "title": "Penaeus semisulcatus",
+  "rev": 1361290751,
+  "at": "2026-12-18"
+ }
 }

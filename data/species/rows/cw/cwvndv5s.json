@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Conradina canescens, commonly called false rosemary, is a shrub in the mint family.",
- "was": "conradina-canescens"
+ "was": "conradina-canescens",
+ "aboutFrom": {
+  "title": "Conradina canescens",
+  "rev": 1390341228,
+  "at": "2026-12-18"
+ }
 }

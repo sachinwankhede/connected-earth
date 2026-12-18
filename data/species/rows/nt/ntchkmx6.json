@@ -9,5 +9,10 @@
  "sid": "ntchkmx6",
  "sk": "taxon",
  "src": "legacy",
- "was": "phacelia-tanacetifolia"
+ "was": "phacelia-tanacetifolia",
+ "aboutFrom": {
+  "title": "Phacelia tanacetifolia",
+  "rev": 1329231417,
+  "at": "2026-12-18"
+ }
 }

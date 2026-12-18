@@ -9,5 +9,10 @@
  "sid": "gm4fpp93",
  "sk": "taxon",
  "src": "legacy",
- "was": "lepus-nigricollis"
+ "was": "lepus-nigricollis",
+ "aboutFrom": {
+  "title": "Indian hare",
+  "rev": 1350881490,
+  "at": "2026-12-18"
+ }
 }

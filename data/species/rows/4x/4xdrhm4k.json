@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Estigmene acrea, the salt marsh moth or acrea moth, is a moth in the family Erebidae. The species was first described by Dru Drury in 1773.",
- "was": "estigmene-acrea"
+ "was": "estigmene-acrea",
+ "aboutFrom": {
+  "title": "Estigmene acrea",
+  "rev": 1388448618,
+  "at": "2026-12-18"
+ }
 }

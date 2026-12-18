@@ -9,5 +9,10 @@
  "sid": "8ht4d3zp",
  "sk": "taxon",
  "src": "legacy",
- "was": "parnassius-apollo"
+ "was": "parnassius-apollo",
+ "aboutFrom": {
+  "title": "Apollo (butterfly)",
+  "rev": 1387348944,
+  "at": "2026-12-18"
+ }
 }

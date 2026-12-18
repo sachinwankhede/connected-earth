@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Vittaria lineata, also known by its common name shoestring fern is a species of fern from the genus Vittaria. It grows epiphytically in wet, new-world tropics and subtropics as far north as Florida.",
- "was": "vittaria-lineata"
+ "was": "vittaria-lineata",
+ "aboutFrom": {
+  "title": "Vittaria lineata",
+  "rev": 1321659651,
+  "at": "2026-12-18"
+ }
 }

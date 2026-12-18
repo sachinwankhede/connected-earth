@@ -9,5 +9,10 @@
  "sid": "hvf24k94",
  "sk": "taxon",
  "src": "legacy",
- "was": "artemisia-stelleriana"
+ "was": "artemisia-stelleriana",
+ "aboutFrom": {
+  "title": "Artemisia stelleriana",
+  "rev": 1358135269,
+  "at": "2026-12-18"
+ }
 }

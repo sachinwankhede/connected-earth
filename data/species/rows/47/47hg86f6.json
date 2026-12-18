@@ -9,5 +9,10 @@
  "sid": "47hg86f6",
  "sk": "taxon",
  "src": "legacy",
- "was": "acacia-dealbata"
+ "was": "acacia-dealbata",
+ "aboutFrom": {
+  "title": "Acacia dealbata",
+  "rev": 1367581492,
+  "at": "2026-12-18"
+ }
 }

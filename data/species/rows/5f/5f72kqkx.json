@@ -10,5 +10,10 @@
  "src": "legacy",
  "about": "Rumex fueginus, known as American dock, golden dock, and Tierra del Fuego dock, is a flowering plant in the family Polygonaceae. Rumex fueginus was first formally named by Rodolfo Armando Phillipi.",
  "stage": "pilot",
- "was": "rumex-fueginus"
+ "was": "rumex-fueginus",
+ "aboutFrom": {
+  "title": "Rumex fueginus",
+  "rev": 1277772545,
+  "at": "2026-12-18"
+ }
 }

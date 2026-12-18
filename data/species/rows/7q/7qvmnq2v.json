@@ -9,5 +9,10 @@
  "sid": "7qvmnq2v",
  "sk": "taxon",
  "src": "legacy",
- "was": "trimeresurus-insularis"
+ "was": "trimeresurus-insularis",
+ "aboutFrom": {
+  "title": "Trimeresurus insularis",
+  "rev": 1355281083,
+  "at": "2026-12-18"
+ }
 }

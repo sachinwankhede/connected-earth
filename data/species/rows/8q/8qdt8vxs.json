@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Viola beckwithii, known commonly as the Great Basin violet, Beckwith's violet, and sagebrush pansy, is a species of violet native to the western United States.",
- "was": "viola-beckwithii"
+ "was": "viola-beckwithii",
+ "aboutFrom": {
+  "title": "Viola beckwithii",
+  "rev": 1339742606,
+  "at": "2026-12-18"
+ }
 }

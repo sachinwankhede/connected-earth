@@ -9,5 +9,10 @@
  "sid": "qtb86sdz",
  "sk": "taxon",
  "src": "legacy",
- "was": "halogeton-glomeratus"
+ "was": "halogeton-glomeratus",
+ "aboutFrom": {
+  "title": "Halogeton glomeratus",
+  "rev": 1297842233,
+  "at": "2026-12-18"
+ }
 }

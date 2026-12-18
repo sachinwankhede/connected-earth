@@ -9,5 +9,10 @@
  "sid": "xmzg42vm",
  "sk": "taxon",
  "src": "legacy",
- "was": "dromas-ardeola"
+ "was": "dromas-ardeola",
+ "aboutFrom": {
+  "title": "Crab-plover",
+  "rev": 1379735896,
+  "at": "2026-12-18"
+ }
 }

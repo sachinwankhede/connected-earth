@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Prunus andersonii is a North American species of shrub in the same genus as the peach, cherry, and almond. Its common names include desert peach and desert almond.",
- "was": "prunus-andersonii"
+ "was": "prunus-andersonii",
+ "aboutFrom": {
+  "title": "Prunus andersonii",
+  "rev": 1371074128,
+  "at": "2026-12-18"
+ }
 }

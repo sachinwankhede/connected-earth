@@ -9,5 +9,10 @@
  "sid": "km39zb8w",
  "sk": "taxon",
  "src": "legacy",
- "was": "cynomys-leucurus"
+ "was": "cynomys-leucurus",
+ "aboutFrom": {
+  "title": "Cynomys leucurus",
+  "rev": 1382552906,
+  "at": "2026-12-18"
+ }
 }

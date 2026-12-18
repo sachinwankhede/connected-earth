@@ -9,5 +9,10 @@
  "sid": "k6zpdmw8",
  "sk": "taxon",
  "src": "legacy",
- "was": "lepus-europaeus"
+ "was": "lepus-europaeus",
+ "aboutFrom": {
+  "title": "European hare",
+  "rev": 1388428589,
+  "at": "2026-12-18"
+ }
 }

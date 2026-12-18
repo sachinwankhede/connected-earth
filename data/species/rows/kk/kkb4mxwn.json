@@ -9,5 +9,10 @@
  "sid": "kkb4mxwn",
  "sk": "taxon",
  "src": "legacy",
- "was": "augochlora-pura"
+ "was": "augochlora-pura",
+ "aboutFrom": {
+  "title": "Augochlora pura",
+  "rev": 1380653601,
+  "at": "2026-12-18"
+ }
 }

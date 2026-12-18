@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Dichanthelium boscii, commonly known as Bosc's witchgrass, is a perennial graminoid in the family Poaceae found in the eastern United States.",
- "was": "dichanthelium-boscii"
+ "was": "dichanthelium-boscii",
+ "aboutFrom": {
+  "title": "Dichanthelium boscii",
+  "rev": 1315382890,
+  "at": "2026-12-18"
+ }
 }

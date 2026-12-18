@@ -10,5 +10,10 @@
  "sid": "smkbt24j",
  "sk": "taxon",
  "src": "legacy",
- "was": "acinonyx-jubatus-hecki"
+ "was": "acinonyx-jubatus-hecki",
+ "aboutFrom": {
+  "title": "Northwest African cheetah",
+  "rev": 1390112029,
+  "at": "2026-12-18"
+ }
 }

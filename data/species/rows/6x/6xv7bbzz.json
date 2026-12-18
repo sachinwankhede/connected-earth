@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Crambus agitatellus, the double-banded grass-veneer moth, is a moth of the family Crambidae. The species was first described by James Brackenridge Clemens in 1860.",
- "was": "crambus-agitatellus"
+ "was": "crambus-agitatellus",
+ "aboutFrom": {
+  "title": "Crambus agitatellus",
+  "rev": 1372067806,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "kjqmcqnh",
  "sk": "taxon",
  "src": "legacy",
- "was": "grindelia-squarrosa"
+ "was": "grindelia-squarrosa",
+ "aboutFrom": {
+  "title": "Grindelia squarrosa",
+  "rev": 1376116891,
+  "at": "2026-12-18"
+ }
 }

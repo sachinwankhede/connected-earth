@@ -10,5 +10,10 @@
  "sid": "2mrw5m7d",
  "sk": "taxon",
  "src": "legacy",
- "was": "gymnoschoenus-sphaerocephalus"
+ "was": "gymnoschoenus-sphaerocephalus",
+ "aboutFrom": {
+  "title": "Gymnoschoenus sphaerocephalus",
+  "rev": 1277747699,
+  "at": "2026-12-18"
+ }
 }

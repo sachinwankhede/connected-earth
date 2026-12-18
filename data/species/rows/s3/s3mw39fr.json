@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Salix sitchensis is a species of willow known by the common name Sitka willow. It is native to northwestern North America from Alaska to northern California to Montana.",
- "was": "salix-sitchensis"
+ "was": "salix-sitchensis",
+ "aboutFrom": {
+  "title": "Salix sitchensis",
+  "rev": 1315352729,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Sorbus scopulina, also known as Greene's mountain-ash, is a North American species of rowan within the rose family.",
- "was": "sorbus-scopulina"
+ "was": "sorbus-scopulina",
+ "aboutFrom": {
+  "title": "Sorbus scopulina",
+  "rev": 1297747050,
+  "at": "2026-12-18"
+ }
 }

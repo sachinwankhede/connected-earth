@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "equus-ferus"
+ "was": "equus-ferus",
+ "aboutFrom": {
+  "title": "Przewalski's horse",
+  "rev": 1389858003,
+  "at": "2026-12-18"
+ }
 }

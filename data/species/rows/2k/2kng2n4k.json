@@ -9,5 +9,10 @@
  "sid": "2kng2n4k",
  "sk": "taxon",
  "src": "legacy",
- "was": "baikiaea-plurijuga"
+ "was": "baikiaea-plurijuga",
+ "aboutFrom": {
+  "title": "Baikiaea plurijuga",
+  "rev": 1361130030,
+  "at": "2026-12-18"
+ }
 }

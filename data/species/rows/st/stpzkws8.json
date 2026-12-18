@@ -9,5 +9,10 @@
  "sid": "stpzkws8",
  "sk": "taxon",
  "src": "legacy",
- "was": "ursus-arctos-gobiensis"
+ "was": "ursus-arctos-gobiensis",
+ "aboutFrom": {
+  "title": "Gobi bear",
+  "rev": 1391904962,
+  "at": "2026-12-18"
+ }
 }

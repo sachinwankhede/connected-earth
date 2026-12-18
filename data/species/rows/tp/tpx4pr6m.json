@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Pinus resinosa, known as red pine, is a species of conifer in the family Pinaceae.",
- "was": "pinus-resinosa"
+ "was": "pinus-resinosa",
+ "aboutFrom": {
+  "title": "Pinus resinosa",
+  "rev": 1389660590,
+  "at": "2026-12-18"
+ }
 }

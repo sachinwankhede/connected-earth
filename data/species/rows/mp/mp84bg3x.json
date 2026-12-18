@@ -9,5 +9,10 @@
  "sid": "mp84bg3x",
  "sk": "taxon",
  "src": "legacy",
- "was": "hydroprogne-caspia"
+ "was": "hydroprogne-caspia",
+ "aboutFrom": {
+  "title": "Caspian tern",
+  "rev": 1380578518,
+  "at": "2026-12-18"
+ }
 }

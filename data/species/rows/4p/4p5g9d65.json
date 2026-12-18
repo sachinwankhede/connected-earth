@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "ochotona-thibetana"
+ "was": "ochotona-thibetana",
+ "aboutFrom": {
+  "title": "Moupin pika",
+  "rev": 1314753568,
+  "at": "2026-12-18"
+ }
 }

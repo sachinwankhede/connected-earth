@@ -9,5 +9,10 @@
  "sid": "94b3fnpk",
  "sk": "taxon",
  "src": "legacy",
- "was": "dione-vanillae"
+ "was": "dione-vanillae",
+ "aboutFrom": {
+  "title": "Dione vanillae",
+  "rev": 1387641056,
+  "at": "2026-12-18"
+ }
 }

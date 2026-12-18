@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 1,
  "was": "quercus-pubescens",
- "wiki": "Quercus pubescens"
+ "wiki": "Quercus pubescens",
+ "aboutFrom": {
+  "title": "Quercus pubescens",
+  "rev": 1363488954,
+  "at": "2026-12-18"
+ }
 }

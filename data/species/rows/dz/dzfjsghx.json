@@ -9,5 +9,10 @@
  "sid": "dzfjsghx",
  "sk": "taxon",
  "src": "legacy",
- "was": "anser-caerulescens"
+ "was": "anser-caerulescens",
+ "aboutFrom": {
+  "title": "Snow goose",
+  "rev": 1386484300,
+  "at": "2026-12-18"
+ }
 }

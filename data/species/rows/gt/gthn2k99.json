@@ -9,5 +9,10 @@
  "sid": "gthn2k99",
  "sk": "taxon",
  "src": "legacy",
- "was": "crocodylus-suchus"
+ "was": "crocodylus-suchus",
+ "aboutFrom": {
+  "title": "West African crocodile",
+  "rev": 1388094669,
+  "at": "2026-12-18"
+ }
 }

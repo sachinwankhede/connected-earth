@@ -9,5 +9,10 @@
  "sid": "7np2cskj",
  "sk": "taxon",
  "src": "legacy",
- "was": "urocyon-littoralis"
+ "was": "urocyon-littoralis",
+ "aboutFrom": {
+  "title": "Island fox",
+  "rev": 1387469122,
+  "at": "2026-12-18"
+ }
 }

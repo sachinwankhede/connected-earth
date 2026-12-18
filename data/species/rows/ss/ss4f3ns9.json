@@ -9,5 +9,10 @@
  "sid": "ss4f3ns9",
  "sk": "taxon",
  "src": "legacy",
- "was": "myriophyllum-aquaticum"
+ "was": "myriophyllum-aquaticum",
+ "aboutFrom": {
+  "title": "Myriophyllum aquaticum",
+  "rev": 1327565079,
+  "at": "2026-12-18"
+ }
 }

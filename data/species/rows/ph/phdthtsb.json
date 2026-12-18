@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 1,
  "was": "phragmites-australis",
- "wiki": "Phragmites australis"
+ "wiki": "Phragmites australis",
+ "aboutFrom": {
+  "title": "Phragmites australis",
+  "rev": 1391462787,
+  "at": "2026-12-18"
+ }
 }

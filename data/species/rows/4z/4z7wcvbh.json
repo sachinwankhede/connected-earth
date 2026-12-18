@@ -9,5 +9,10 @@
  "sid": "4z7wcvbh",
  "sk": "taxon",
  "src": "legacy",
- "was": "salmo-trutta"
+ "was": "salmo-trutta",
+ "aboutFrom": {
+  "title": "Brown trout",
+  "rev": 1387130958,
+  "at": "2026-12-18"
+ }
 }

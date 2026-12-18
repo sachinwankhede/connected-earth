@@ -9,5 +9,10 @@
  "sid": "vphrdb67",
  "sk": "taxon",
  "src": "legacy",
- "was": "geukensia-demissa"
+ "was": "geukensia-demissa",
+ "aboutFrom": {
+  "title": "Geukensia demissa",
+  "rev": 1381998764,
+  "at": "2026-12-18"
+ }
 }

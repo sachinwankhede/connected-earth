@@ -9,5 +9,10 @@
  "sid": "jg4qxmmb",
  "sk": "taxon",
  "src": "legacy",
- "was": "maianthemum-trifolium"
+ "was": "maianthemum-trifolium",
+ "aboutFrom": {
+  "title": "Maianthemum trifolium",
+  "rev": 1345133098,
+  "at": "2026-12-18"
+ }
 }

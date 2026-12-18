@@ -9,5 +9,10 @@
  "sid": "gbqvcfcz",
  "sk": "taxon",
  "src": "legacy",
- "was": "veronicastrum-virginicum"
+ "was": "veronicastrum-virginicum",
+ "aboutFrom": {
+  "title": "Veronicastrum virginicum",
+  "rev": 1323300243,
+  "at": "2026-12-18"
+ }
 }

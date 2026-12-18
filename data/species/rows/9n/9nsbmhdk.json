@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 3,
  "was": "pan-troglodytes-schweinfurthii",
- "wiki": "Eastern chimpanzee"
+ "wiki": "Eastern chimpanzee",
+ "aboutFrom": {
+  "title": "Eastern chimpanzee",
+  "rev": 1385942527,
+  "at": "2026-12-18"
+ }
 }

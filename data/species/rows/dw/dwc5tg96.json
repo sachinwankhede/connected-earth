@@ -10,5 +10,10 @@
  "sid": "dwc5tg96",
  "sk": "taxon",
  "src": "legacy",
- "was": "cerastoderma-edule"
+ "was": "cerastoderma-edule",
+ "aboutFrom": {
+  "title": "Common cockle",
+  "rev": 1387321251,
+  "at": "2026-12-18"
+ }
 }

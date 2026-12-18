@@ -9,5 +9,10 @@
  "sid": "p643sdcn",
  "sk": "taxon",
  "src": "legacy",
- "was": "trifolium-pratense"
+ "was": "trifolium-pratense",
+ "aboutFrom": {
+  "title": "Trifolium pratense",
+  "rev": 1371055360,
+  "at": "2026-12-18"
+ }
 }

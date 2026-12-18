@@ -9,5 +9,10 @@
  "sid": "sgtngh6r",
  "sk": "taxon",
  "src": "legacy",
- "was": "stephanoaetus-coronatus"
+ "was": "stephanoaetus-coronatus",
+ "aboutFrom": {
+  "title": "Crowned eagle",
+  "rev": 1387167294,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rubus odoratus, the purple-flowered raspberry, flowering raspberry, or Virginia raspberry, is a species of Rubus native to eastern North America.",
- "was": "rubus-odoratus"
+ "was": "rubus-odoratus",
+ "aboutFrom": {
+  "title": "Rubus odoratus",
+  "rev": 1359460637,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "7hdvrs28",
  "sk": "taxon",
  "src": "legacy",
- "was": "dolichotis-patagonum"
+ "was": "dolichotis-patagonum",
+ "aboutFrom": {
+  "title": "Patagonian mara",
+  "rev": 1380186999,
+  "at": "2026-12-18"
+ }
 }

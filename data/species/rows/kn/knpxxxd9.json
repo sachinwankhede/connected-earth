@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Pinus thunbergii, the Japanese black pine, is a species of conifer in the family Pinaceae, a pine native to coastal areas of Japan and South Korea.",
- "was": "pinus-thunbergii"
+ "was": "pinus-thunbergii",
+ "aboutFrom": {
+  "title": "Pinus thunbergii",
+  "rev": 1385820425,
+  "at": "2026-12-18"
+ }
 }

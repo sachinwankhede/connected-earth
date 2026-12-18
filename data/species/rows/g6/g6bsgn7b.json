@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex deweyana Dewey's sedge, short-scale sedge, is a species of sedge native to Canada and the United States.",
- "was": "carex-deweyana"
+ "was": "carex-deweyana",
+ "aboutFrom": {
+  "title": "Carex deweyana",
+  "rev": 1306854259,
+  "at": "2026-12-18"
+ }
 }

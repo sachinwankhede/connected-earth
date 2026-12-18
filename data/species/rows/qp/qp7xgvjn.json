@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Hieracium paniculatum, the Allegheny hawkweed, is a North American plant species in the tribe Cichorieae within the family Asteraceae.",
- "was": "hieracium-paniculatum"
+ "was": "hieracium-paniculatum",
+ "aboutFrom": {
+  "title": "Hieracium paniculatum",
+  "rev": 1306387382,
+  "at": "2026-12-18"
+ }
 }

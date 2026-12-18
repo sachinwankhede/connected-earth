@@ -9,5 +9,10 @@
  "sid": "5sz73fm7",
  "sk": "taxon",
  "src": "legacy",
- "was": "eryngium-leavenworthii"
+ "was": "eryngium-leavenworthii",
+ "aboutFrom": {
+  "title": "Eryngium leavenworthii",
+  "rev": 1388733274,
+  "at": "2026-12-18"
+ }
 }

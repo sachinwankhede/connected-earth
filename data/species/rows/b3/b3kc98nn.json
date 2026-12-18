@@ -9,5 +9,10 @@
  "sid": "b3kc98nn",
  "sk": "taxon",
  "src": "legacy",
- "was": "dendroctonus-ponderosae"
+ "was": "dendroctonus-ponderosae",
+ "aboutFrom": {
+  "title": "Mountain pine beetle",
+  "rev": 1388363724,
+  "at": "2026-12-18"
+ }
 }

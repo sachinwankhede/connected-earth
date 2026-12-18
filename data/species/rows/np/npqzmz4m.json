@@ -11,5 +11,10 @@
  "stage": "pilot",
  "tl": 2,
  "was": "chlorocebus-sabaeus",
- "wiki": "Green monkey"
+ "wiki": "Green monkey",
+ "aboutFrom": {
+  "title": "Green monkey",
+  "rev": 1391659447,
+  "at": "2026-12-18"
+ }
 }

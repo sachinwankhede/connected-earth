@@ -9,5 +9,10 @@
  "sid": "27rjcz82",
  "sk": "taxon",
  "src": "legacy",
- "was": "eustoma-russellianum"
+ "was": "eustoma-russellianum",
+ "aboutFrom": {
+  "title": "Eustoma russellianum",
+  "rev": 1333204304,
+  "at": "2026-12-18"
+ }
 }

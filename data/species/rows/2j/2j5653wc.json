@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Micranthes petiolaris, commonly known as cliff saxifrage, is a species of flowering plant in the saxifrage family.",
- "was": "micranthes-petiolaris"
+ "was": "micranthes-petiolaris",
+ "aboutFrom": {
+  "title": "Micranthes petiolaris",
+  "rev": 1295667934,
+  "at": "2026-12-18"
+ }
 }

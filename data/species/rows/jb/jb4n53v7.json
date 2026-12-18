@@ -9,5 +9,10 @@
  "sid": "jb4n53v7",
  "sk": "taxon",
  "src": "legacy",
- "was": "ipomopsis-aggregata"
+ "was": "ipomopsis-aggregata",
+ "aboutFrom": {
+  "title": "Ipomopsis aggregata",
+  "rev": 1390687578,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "nvsx233c",
  "sk": "taxon",
  "src": "legacy",
- "was": "mytilus-trossulus"
+ "was": "mytilus-trossulus",
+ "aboutFrom": {
+  "title": "Mytilus trossulus",
+  "rev": 1389272540,
+  "at": "2026-12-18"
+ }
 }

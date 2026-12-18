@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Amelanchier obovalis, the coastal serviceberry, coastal juneberry, or shadbush, is a species of flowering plant in the Rosaceae family.",
- "was": "amelanchier-obovalis"
+ "was": "amelanchier-obovalis",
+ "aboutFrom": {
+  "title": "Amelanchier obovalis",
+  "rev": 1377010003,
+  "at": "2026-12-18"
+ }
 }

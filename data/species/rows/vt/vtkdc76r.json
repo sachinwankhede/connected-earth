@@ -9,5 +9,10 @@
  "sid": "vtkdc76r",
  "sk": "taxon",
  "src": "legacy",
- "was": "pachychilon-pictum"
+ "was": "pachychilon-pictum",
+ "aboutFrom": {
+  "title": "Pachychilon pictum",
+  "rev": 1386252951,
+  "at": "2026-12-18"
+ }
 }

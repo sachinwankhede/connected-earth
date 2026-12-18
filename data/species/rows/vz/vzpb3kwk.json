@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Potentilla recta, the sulphur cinquefoil or rough-fruited cinquefoil, is a species of cinquefoil.",
- "was": "potentilla-recta"
+ "was": "potentilla-recta",
+ "aboutFrom": {
+  "title": "Potentilla recta",
+  "rev": 1365184100,
+  "at": "2026-12-18"
+ }
 }

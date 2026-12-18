@@ -9,5 +9,10 @@
  "sid": "5qqhnhp8",
  "sk": "taxon",
  "src": "legacy",
- "was": "kobus-ellipsiprymnus"
+ "was": "kobus-ellipsiprymnus",
+ "aboutFrom": {
+  "title": "Waterbuck",
+  "rev": 1381882057,
+  "at": "2026-12-18"
+ }
 }

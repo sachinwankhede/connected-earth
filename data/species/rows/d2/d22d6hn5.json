@@ -9,5 +9,10 @@
  "sid": "d22d6hn5",
  "sk": "taxon",
  "src": "legacy",
- "was": "silene-vulgaris"
+ "was": "silene-vulgaris",
+ "aboutFrom": {
+  "title": "Silene vulgaris",
+  "rev": 1363238542,
+  "at": "2026-12-18"
+ }
 }

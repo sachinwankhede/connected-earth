@@ -9,5 +9,10 @@
  "sid": "zs3zw2sx",
  "sk": "taxon",
  "src": "legacy",
- "was": "urtica-dioica"
+ "was": "urtica-dioica",
+ "aboutFrom": {
+  "title": "Urtica dioica",
+  "rev": 1390151730,
+  "at": "2026-12-18"
+ }
 }

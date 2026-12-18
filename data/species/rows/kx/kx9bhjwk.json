@@ -9,5 +9,10 @@
  "sid": "kx9bhjwk",
  "sk": "taxon",
  "src": "legacy",
- "was": "dasineura-investita"
+ "was": "dasineura-investita",
+ "aboutFrom": {
+  "title": "Dasineura investita",
+  "rev": 1343292048,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "88k7wj96",
  "sk": "taxon",
  "src": "legacy",
- "was": "packera-glabella"
+ "was": "packera-glabella",
+ "aboutFrom": {
+  "title": "Packera glabella",
+  "rev": 1389423017,
+  "at": "2026-12-18"
+ }
 }

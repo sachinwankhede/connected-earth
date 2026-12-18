@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Oxytropis sericea is a species of flowering plant in the legume family known by the common names white locoweed, white point-vetch, whitepoint crazyweed, and silky crazyweed.",
- "was": "oxytropis-sericea"
+ "was": "oxytropis-sericea",
+ "aboutFrom": {
+  "title": "Oxytropis sericea",
+  "rev": 1317992738,
+  "at": "2026-12-18"
+ }
 }

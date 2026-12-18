@@ -9,5 +9,10 @@
  "sid": "rgz8p7nd",
  "sk": "taxon",
  "src": "legacy",
- "was": "viburnum-rufidulum"
+ "was": "viburnum-rufidulum",
+ "aboutFrom": {
+  "title": "Viburnum rufidulum",
+  "rev": 1315289949,
+  "at": "2026-12-18"
+ }
 }

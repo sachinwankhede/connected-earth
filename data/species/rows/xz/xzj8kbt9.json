@@ -9,5 +9,10 @@
  "sid": "xzj8kbt9",
  "sk": "taxon",
  "src": "legacy",
- "was": "ribes-americanum"
+ "was": "ribes-americanum",
+ "aboutFrom": {
+  "title": "Ribes americanum",
+  "rev": 1297849116,
+  "at": "2026-12-18"
+ }
 }

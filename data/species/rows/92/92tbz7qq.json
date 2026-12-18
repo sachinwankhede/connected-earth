@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Euphorbia nutans is a species of Euphorbia known by the common names eyebane and nodding spurge.",
- "was": "euphorbia-nutans"
+ "was": "euphorbia-nutans",
+ "aboutFrom": {
+  "title": "Euphorbia nutans",
+  "rev": 1314109310,
+  "at": "2026-12-18"
+ }
 }

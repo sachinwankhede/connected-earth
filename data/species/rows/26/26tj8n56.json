@@ -9,5 +9,10 @@
  "sid": "26tj8n56",
  "sk": "taxon",
  "src": "legacy",
- "was": "aptenodytes-patagonicus"
+ "was": "aptenodytes-patagonicus",
+ "aboutFrom": {
+  "title": "King penguin",
+  "rev": 1391113309,
+  "at": "2026-12-18"
+ }
 }

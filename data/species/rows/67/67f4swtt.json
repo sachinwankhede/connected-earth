@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Stellaria aquatica is a species of flowering plant in the carnation family Caryophyllaceae, known as water chickweed or giant chickweed.",
- "was": "stellaria-aquatica"
+ "was": "stellaria-aquatica",
+ "aboutFrom": {
+  "title": "Stellaria aquatica",
+  "rev": 1349509129,
+  "at": "2026-12-18"
+ }
 }

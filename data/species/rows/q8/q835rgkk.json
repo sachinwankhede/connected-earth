@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Epimecis hortaria, the tulip-tree beauty, is a moth species of the Ennominae subfamily found in North America. It is found throughout New England south to Florida and west to Texas and Missouri.",
- "was": "epimecis-hortaria"
+ "was": "epimecis-hortaria",
+ "aboutFrom": {
+  "title": "Epimecis hortaria",
+  "rev": 1265359496,
+  "at": "2026-12-18"
+ }
 }

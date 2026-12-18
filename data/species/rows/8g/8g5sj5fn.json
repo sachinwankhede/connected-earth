@@ -9,5 +9,10 @@
  "sid": "8g5sj5fn",
  "sk": "taxon",
  "src": "legacy",
- "was": "lonicera-maackii"
+ "was": "lonicera-maackii",
+ "aboutFrom": {
+  "title": "Lonicera maackii",
+  "rev": 1388453387,
+  "at": "2026-12-18"
+ }
 }

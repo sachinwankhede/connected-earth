@@ -9,5 +9,10 @@
  "sid": "v4x4psk5",
  "sk": "taxon",
  "src": "legacy",
- "was": "vipera-aspis"
+ "was": "vipera-aspis",
+ "aboutFrom": {
+  "title": "Vipera aspis",
+  "rev": 1387341704,
+  "at": "2026-12-18"
+ }
 }

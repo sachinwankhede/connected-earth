@@ -9,5 +9,10 @@
  "sid": "dk2rdbbh",
  "sk": "taxon",
  "src": "legacy",
- "was": "capra-caucasica"
+ "was": "capra-caucasica",
+ "aboutFrom": {
+  "title": "West Caucasian tur",
+  "rev": 1381883960,
+  "at": "2026-12-18"
+ }
 }

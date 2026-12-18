@@ -9,5 +9,10 @@
  "sid": "ccjm27qt",
  "sk": "taxon",
  "src": "legacy",
- "was": "ciconia-ciconia"
+ "was": "ciconia-ciconia",
+ "aboutFrom": {
+  "title": "White stork",
+  "rev": 1391620109,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "heliconia",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Heliconia",
+  "rev": 1374466013,
+  "at": "2026-12-18"
+ }
 }

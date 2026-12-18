@@ -9,5 +9,10 @@
  "sid": "9mj3dr9f",
  "sk": "taxon",
  "src": "legacy",
- "was": "madoqua-saltiana"
+ "was": "madoqua-saltiana",
+ "aboutFrom": {
+  "title": "Salt's dik-dik",
+  "rev": 1387347625,
+  "at": "2026-12-18"
+ }
 }

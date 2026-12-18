@@ -9,5 +9,10 @@
  "sid": "w7hjdvpx",
  "sk": "taxon",
  "src": "legacy",
- "was": "gyps-himalayensis"
+ "was": "gyps-himalayensis",
+ "aboutFrom": {
+  "title": "Himalayan vulture",
+  "rev": 1333870528,
+  "at": "2026-12-18"
+ }
 }

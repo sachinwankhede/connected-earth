@@ -9,5 +9,10 @@
  "sid": "s494k2dt",
  "sk": "taxon",
  "src": "legacy",
- "was": "plectrophenax-nivalis"
+ "was": "plectrophenax-nivalis",
+ "aboutFrom": {
+  "title": "Plectrophenax nivalis",
+  "rev": 1386484274,
+  "at": "2026-12-18"
+ }
 }

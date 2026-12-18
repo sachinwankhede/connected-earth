@@ -9,5 +9,10 @@
  "sid": "rz5kqfv8",
  "sk": "taxon",
  "src": "legacy",
- "was": "larus-marinus"
+ "was": "larus-marinus",
+ "aboutFrom": {
+  "title": "Larus marinus",
+  "rev": 1386477373,
+  "at": "2026-12-18"
+ }
 }

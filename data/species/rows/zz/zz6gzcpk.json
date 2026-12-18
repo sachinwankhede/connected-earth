@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex cherokeensis, commonly called Cherokee sedge, is a species of flowering plant in the sedge family (Cyperaceae). It is native to the United States where it is found in the Southeast.",
- "was": "carex-cherokeensis"
+ "was": "carex-cherokeensis",
+ "aboutFrom": {
+  "title": "Carex cherokeensis",
+  "rev": 1325355386,
+  "at": "2026-12-18"
+ }
 }

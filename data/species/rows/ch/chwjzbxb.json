@@ -9,5 +9,10 @@
  "sid": "chwjzbxb",
  "sk": "taxon",
  "src": "legacy",
- "was": "lepus-starcki"
+ "was": "lepus-starcki",
+ "aboutFrom": {
+  "title": "Ethiopian highland hare",
+  "rev": 1345025033,
+  "at": "2026-12-18"
+ }
 }

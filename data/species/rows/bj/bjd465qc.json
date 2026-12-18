@@ -9,5 +9,10 @@
  "sid": "bjd465qc",
  "sk": "taxon",
  "src": "legacy",
- "was": "macoma-balthica"
+ "was": "macoma-balthica",
+ "aboutFrom": {
+  "title": "Macoma balthica",
+  "rev": 1388435014,
+  "at": "2026-12-18"
+ }
 }

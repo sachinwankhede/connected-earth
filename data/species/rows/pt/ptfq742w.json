@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "ochotona-alpina"
+ "was": "ochotona-alpina",
+ "aboutFrom": {
+  "title": "Alpine pika",
+  "rev": 1313986168,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "4br8nkpx",
  "sk": "taxon",
  "src": "legacy",
- "was": "spermophilus-citellus"
+ "was": "spermophilus-citellus",
+ "aboutFrom": {
+  "title": "European ground squirrel",
+  "rev": 1387271675,
+  "at": "2026-12-18"
+ }
 }

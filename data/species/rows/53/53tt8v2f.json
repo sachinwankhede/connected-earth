@@ -9,5 +9,10 @@
  "sid": "53tt8v2f",
  "sk": "taxon",
  "src": "legacy",
- "was": "arctostaphylos-glauca"
+ "was": "arctostaphylos-glauca",
+ "aboutFrom": {
+  "title": "Arctostaphylos glauca",
+  "rev": 1319330799,
+  "at": "2026-12-18"
+ }
 }

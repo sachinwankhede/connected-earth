@@ -9,5 +9,10 @@
  "sid": "44s656dk",
  "sk": "taxon",
  "src": "legacy",
- "was": "arnoglossum-atriplicifolium"
+ "was": "arnoglossum-atriplicifolium",
+ "aboutFrom": {
+  "title": "Arnoglossum atriplicifolium",
+  "rev": 1306192624,
+  "at": "2026-12-18"
+ }
 }

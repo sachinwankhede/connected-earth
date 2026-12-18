@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Labidura riparia is a species of earwig in the family Labiduridae characterized by their modified cerci as forceps, and light tan color.",
- "was": "labidura-riparia"
+ "was": "labidura-riparia",
+ "aboutFrom": {
+  "title": "Labidura riparia",
+  "rev": 1383668879,
+  "at": "2026-12-18"
+ }
 }

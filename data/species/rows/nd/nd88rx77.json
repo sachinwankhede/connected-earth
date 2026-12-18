@@ -9,5 +9,10 @@
  "sid": "nd88rx77",
  "sk": "taxon",
  "src": "legacy",
- "was": "rhynchospora-fusca"
+ "was": "rhynchospora-fusca",
+ "aboutFrom": {
+  "title": "Rhynchospora fusca",
+  "rev": 1229572903,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Bromus catharticus is a species of brome grass known by the common names rescue grass (America), prairie grass (New Zealand), and Schrader's bromegrass in English, and cebadilla criolla and cebadilla…",
- "was": "bromus-catharticus"
+ "was": "bromus-catharticus",
+ "aboutFrom": {
+  "title": "Bromus catharticus",
+  "rev": 1346173274,
+  "at": "2026-12-18"
+ }
 }

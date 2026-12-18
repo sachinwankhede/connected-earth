@@ -9,5 +9,10 @@
  "sid": "b8txvnfp",
  "sk": "taxon",
  "src": "legacy",
- "was": "macronectes-giganteus"
+ "was": "macronectes-giganteus",
+ "aboutFrom": {
+  "title": "Southern giant petrel",
+  "rev": 1388396945,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The western conifer seed bug, sometimes called the pine-beetle, or abbreviated as WCSB, is a species of true bug (Hemiptera) in the family Coreidae.",
- "was": "leptoglossus-occidentalis"
+ "was": "leptoglossus-occidentalis",
+ "aboutFrom": {
+  "title": "Leptoglossus occidentalis",
+  "rev": 1382866154,
+  "at": "2026-12-18"
+ }
 }

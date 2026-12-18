@@ -9,5 +9,10 @@
  "sid": "fg7wzxsq",
  "sk": "taxon",
  "src": "legacy",
- "was": "dasyprocta-fuliginosa"
+ "was": "dasyprocta-fuliginosa",
+ "aboutFrom": {
+  "title": "Black agouti",
+  "rev": 1313905293,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Encelia virginensis is a North American species of flowering plants in the family Asteraceae known by the common name Virgin River brittlebush.",
- "was": "encelia-virginensis"
+ "was": "encelia-virginensis",
+ "aboutFrom": {
+  "title": "Encelia virginensis",
+  "rev": 1297839955,
+  "at": "2026-12-18"
+ }
 }

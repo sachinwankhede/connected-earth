@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Aralia elata, also known as the Japanese angelica tree, Chinese angelica-tree, or Korean angelica-tree, is a species of woody plant in the family Araliaceae native to eastern Asia (in Russia, China,…",
- "was": "aralia-elata"
+ "was": "aralia-elata",
+ "aboutFrom": {
+  "title": "Aralia elata",
+  "rev": 1381364433,
+  "at": "2026-12-18"
+ }
 }

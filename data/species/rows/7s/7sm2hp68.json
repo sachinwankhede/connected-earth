@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Croton texensis, commonly known as Texas croton, goat weed, skunk weed, and doveweed, is a species of plant found in the United States.",
- "was": "croton-texensis"
+ "was": "croton-texensis",
+ "aboutFrom": {
+  "title": "Croton texensis",
+  "rev": 1330660472,
+  "at": "2026-12-18"
+ }
 }

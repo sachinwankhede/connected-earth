@@ -9,5 +9,10 @@
  "sid": "94cd449d",
  "sk": "taxon",
  "src": "legacy",
- "was": "phalanger-orientalis"
+ "was": "phalanger-orientalis",
+ "aboutFrom": {
+  "title": "Northern common cuscus",
+  "rev": 1314908072,
+  "at": "2026-12-18"
+ }
 }

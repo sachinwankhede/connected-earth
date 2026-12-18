@@ -9,5 +9,10 @@
  "sid": "g2n6vwhq",
  "sk": "taxon",
  "src": "legacy",
- "was": "haliaeetus-albicilla"
+ "was": "haliaeetus-albicilla",
+ "aboutFrom": {
+  "title": "White-tailed eagle",
+  "rev": 1388665919,
+  "at": "2026-12-18"
+ }
 }

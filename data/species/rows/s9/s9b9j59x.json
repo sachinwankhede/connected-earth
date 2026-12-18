@@ -9,5 +9,10 @@
  "sid": "s9b9j59x",
  "sk": "taxon",
  "src": "legacy",
- "was": "malvaviscus-arboreus"
+ "was": "malvaviscus-arboreus",
+ "aboutFrom": {
+  "title": "Malvaviscus arboreus",
+  "rev": 1391582529,
+  "at": "2026-12-18"
+ }
 }

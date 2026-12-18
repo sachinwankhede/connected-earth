@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Galerucella nymphaeae, known generally as the water-lily beetle or water lily leaf beetle, is a species of skeletonizing leaf beetle in the family Chrysomelidae.",
- "was": "galerucella-nymphaeae"
+ "was": "galerucella-nymphaeae",
+ "aboutFrom": {
+  "title": "Galerucella nymphaeae",
+  "rev": 1387268779,
+  "at": "2026-12-18"
+ }
 }

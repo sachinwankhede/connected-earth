@@ -9,5 +9,10 @@
  "sid": "nr4p5nnm",
  "sk": "taxon",
  "src": "legacy",
- "was": "pituophis-melanoleucus"
+ "was": "pituophis-melanoleucus",
+ "aboutFrom": {
+  "title": "Northern pine snake",
+  "rev": 1388417811,
+  "at": "2026-12-18"
+ }
 }

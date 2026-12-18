@@ -9,5 +9,10 @@
  "sid": "q24k5b8k",
  "sk": "taxon",
  "src": "legacy",
- "was": "heterotheca-villosa"
+ "was": "heterotheca-villosa",
+ "aboutFrom": {
+  "title": "Heterotheca villosa",
+  "rev": 1252742737,
+  "at": "2026-12-18"
+ }
 }

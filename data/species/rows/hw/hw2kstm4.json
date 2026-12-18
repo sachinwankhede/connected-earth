@@ -9,5 +9,10 @@
  "sid": "hw2kstm4",
  "sk": "taxon",
  "src": "legacy",
- "was": "verbesina-helianthoides"
+ "was": "verbesina-helianthoides",
+ "aboutFrom": {
+  "title": "Verbesina helianthoides",
+  "rev": 1128514247,
+  "at": "2026-12-18"
+ }
 }

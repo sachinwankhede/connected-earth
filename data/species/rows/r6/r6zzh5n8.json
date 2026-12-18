@@ -9,5 +9,10 @@
  "sid": "r6zzh5n8",
  "sk": "taxon",
  "src": "legacy",
- "was": "dasyprocta-punctata"
+ "was": "dasyprocta-punctata",
+ "aboutFrom": {
+  "title": "Central American agouti",
+  "rev": 1355906087,
+  "at": "2026-12-18"
+ }
 }

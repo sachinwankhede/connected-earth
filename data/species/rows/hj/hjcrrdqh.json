@@ -9,5 +9,10 @@
  "sid": "hjcrrdqh",
  "sk": "taxon",
  "src": "legacy",
- "was": "maniola-jurtina"
+ "was": "maniola-jurtina",
+ "aboutFrom": {
+  "title": "Meadow brown",
+  "rev": 1374343621,
+  "at": "2026-12-18"
+ }
 }

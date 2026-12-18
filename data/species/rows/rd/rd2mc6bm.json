@@ -9,5 +9,10 @@
  "sid": "rd2mc6bm",
  "sk": "taxon",
  "src": "legacy",
- "was": "liriodendron-tulipifera"
+ "was": "liriodendron-tulipifera",
+ "aboutFrom": {
+  "title": "Liriodendron tulipifera",
+  "rev": 1371824047,
+  "at": "2026-12-18"
+ }
 }

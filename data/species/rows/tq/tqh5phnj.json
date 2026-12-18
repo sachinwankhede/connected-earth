@@ -10,5 +10,10 @@
  "sid": "tqh5phnj",
  "sk": "taxon",
  "src": "legacy",
- "was": "mustela-nigripes"
+ "was": "mustela-nigripes",
+ "aboutFrom": {
+  "title": "Black-footed ferret",
+  "rev": 1390390356,
+  "at": "2026-12-18"
+ }
 }

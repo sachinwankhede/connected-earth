@@ -9,5 +9,10 @@
  "sid": "sf9gbf2q",
  "sk": "taxon",
  "src": "legacy",
- "was": "hamanumida-daedalus"
+ "was": "hamanumida-daedalus",
+ "aboutFrom": {
+  "title": "Hamanumida daedalus",
+  "rev": 1387476856,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lithospermum tuberosum, commonly called the southern stoneseed or tuberous stoneseed, is a species of flowering plant in the forget-me-not family.",
- "was": "lithospermum-tuberosum"
+ "was": "lithospermum-tuberosum",
+ "aboutFrom": {
+  "title": "Lithospermum tuberosum",
+  "rev": 1390341166,
+  "at": "2026-12-18"
+ }
 }

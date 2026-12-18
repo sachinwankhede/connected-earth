@@ -9,5 +9,10 @@
  "sid": "jcq4k22g",
  "sk": "taxon",
  "src": "legacy",
- "was": "tympanuchus-cupido"
+ "was": "tympanuchus-cupido",
+ "aboutFrom": {
+  "title": "Greater prairie chicken",
+  "rev": 1391610753,
+  "at": "2026-12-18"
+ }
 }

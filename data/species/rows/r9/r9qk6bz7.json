@@ -9,5 +9,10 @@
  "sid": "r9qk6bz7",
  "sk": "taxon",
  "src": "legacy",
- "was": "carcharhinus-melanopterus"
+ "was": "carcharhinus-melanopterus",
+ "aboutFrom": {
+  "title": "Blacktip reef shark",
+  "rev": 1390119951,
+  "at": "2026-12-18"
+ }
 }

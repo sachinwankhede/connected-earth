@@ -9,5 +9,10 @@
  "sid": "67mf57pw",
  "sk": "taxon",
  "src": "legacy",
- "was": "ctenium-aromaticum"
+ "was": "ctenium-aromaticum",
+ "aboutFrom": {
+  "title": "Ctenium aromaticum",
+  "rev": 1372694212,
+  "at": "2026-12-18"
+ }
 }

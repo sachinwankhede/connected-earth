@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Magnolia acuminata, commonly called the cucumber tree (often spelled as a single word \"cucumbertree\"), cucumber magnolia or blue magnolia, is one of the largest magnolias, and one of the…",
- "was": "magnolia-acuminata"
+ "was": "magnolia-acuminata",
+ "aboutFrom": {
+  "title": "Magnolia acuminata",
+  "rev": 1361787044,
+  "at": "2026-12-18"
+ }
 }

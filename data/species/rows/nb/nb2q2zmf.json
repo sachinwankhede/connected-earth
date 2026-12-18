@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Brickellia oblongifolia, the Mojave brickellbush, is North American species of plants in the family Asteraceae.",
- "was": "brickellia-oblongifolia"
+ "was": "brickellia-oblongifolia",
+ "aboutFrom": {
+  "title": "Brickellia oblongifolia",
+  "rev": 1297706986,
+  "at": "2026-12-18"
+ }
 }

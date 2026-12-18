@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Viola rostrata, commonly called the long-spurred violet, is an herbaceous plant in the violet family (Violaceae).",
- "was": "viola-rostrata"
+ "was": "viola-rostrata",
+ "aboutFrom": {
+  "title": "Viola rostrata",
+  "rev": 1390341067,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "26t3szcv",
  "sk": "taxon",
  "src": "legacy",
- "was": "numenius-arquata"
+ "was": "numenius-arquata",
+ "aboutFrom": {
+  "title": "Eurasian curlew",
+  "rev": 1390590858,
+  "at": "2026-12-18"
+ }
 }

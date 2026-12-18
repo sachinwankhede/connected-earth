@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The brown anole, also known commonly as the Bahaman anole, Cuban brown anole, and de la Sagra's anole, is a species of lizard in the family Anolidae.",
- "was": "anolis-sagrei"
+ "was": "anolis-sagrei",
+ "aboutFrom": {
+  "title": "Anolis sagrei",
+  "rev": 1385482523,
+  "at": "2026-12-18"
+ }
 }

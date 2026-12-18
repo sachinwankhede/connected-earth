@@ -9,5 +9,10 @@
  "sid": "jgrcdr2k",
  "sk": "taxon",
  "src": "legacy",
- "was": "marmota-caligata"
+ "was": "marmota-caligata",
+ "aboutFrom": {
+  "title": "Hoary marmot",
+  "rev": 1391346801,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "tnkj77xw",
  "sk": "taxon",
  "src": "legacy",
- "was": "ziziphus-mucronata"
+ "was": "ziziphus-mucronata",
+ "aboutFrom": {
+  "title": "Ziziphus mucronata",
+  "rev": 1381175146,
+  "at": "2026-12-18"
+ }
 }

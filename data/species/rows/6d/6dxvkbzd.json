@@ -9,5 +9,10 @@
  "sid": "6dxvkbzd",
  "sk": "taxon",
  "src": "legacy",
- "was": "lithobates-sphenocephalus"
+ "was": "lithobates-sphenocephalus",
+ "aboutFrom": {
+  "title": "Southern leopard frog",
+  "rev": 1389925013,
+  "at": "2026-12-18"
+ }
 }

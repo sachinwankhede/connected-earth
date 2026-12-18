@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Asclepias erosa is a species of milkweed known commonly as desert milkweed. It is native to southern California, Arizona, and northern Baja California, where it is most abundant in the desert regions.",
- "was": "asclepias-erosa"
+ "was": "asclepias-erosa",
+ "aboutFrom": {
+  "title": "Asclepias erosa",
+  "rev": 1307544538,
+  "at": "2026-12-18"
+ }
 }

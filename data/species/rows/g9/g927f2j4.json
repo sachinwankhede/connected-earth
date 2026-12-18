@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The ladder-backed woodpecker is a North American woodpecker.",
- "was": "dryobates-scalaris"
+ "was": "dryobates-scalaris",
+ "aboutFrom": {
+  "title": "Dryobates scalaris",
+  "rev": 1344803690,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "src": "legacy",
  "about": "Rubus biformispinus, the pasture dewberry, is an uncommon North American species of flowering plant in the rose family.",
  "stage": "pilot",
- "was": "rubus-biformispinus"
+ "was": "rubus-biformispinus",
+ "aboutFrom": {
+  "title": "Rubus biformispinus",
+  "rev": 1365319789,
+  "at": "2026-12-18"
+ }
 }

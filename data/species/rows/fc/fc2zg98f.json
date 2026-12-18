@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Bidens frondosa is a species of flowering plant in the family Asteraceae. It is an annual herb widespread across much of Canada and the United States.",
- "was": "bidens-frondosa"
+ "was": "bidens-frondosa",
+ "aboutFrom": {
+  "title": "Bidens frondosa",
+  "rev": 1318684306,
+  "at": "2026-12-18"
+ }
 }

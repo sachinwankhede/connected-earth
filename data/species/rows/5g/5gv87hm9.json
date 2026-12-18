@@ -9,5 +9,10 @@
  "sid": "5gv87hm9",
  "sk": "taxon",
  "src": "legacy",
- "was": "gyps-coprotheres"
+ "was": "gyps-coprotheres",
+ "aboutFrom": {
+  "title": "Cape vulture",
+  "rev": 1379696604,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "wcvjfpzg",
  "sk": "taxon",
  "src": "legacy",
- "was": "rhea-pennata"
+ "was": "rhea-pennata",
+ "aboutFrom": {
+  "title": "Lesser rhea",
+  "rev": 1385640500,
+  "at": "2026-12-18"
+ }
 }

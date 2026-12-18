@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Verbascum virgatum, commonly known as twiggy mullein and wand mullein, is a plant species in the family Scrophulariaceae.",
- "was": "verbascum-virgatum"
+ "was": "verbascum-virgatum",
+ "aboutFrom": {
+  "title": "Verbascum virgatum",
+  "rev": 1189560023,
+  "at": "2026-12-18"
+ }
 }

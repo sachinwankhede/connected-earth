@@ -9,5 +9,10 @@
  "sid": "5znh9394",
  "sk": "taxon",
  "src": "legacy",
- "was": "stuckenia-pectinata"
+ "was": "stuckenia-pectinata",
+ "aboutFrom": {
+  "title": "Stuckenia pectinata",
+  "rev": 1359110022,
+  "at": "2026-12-18"
+ }
 }

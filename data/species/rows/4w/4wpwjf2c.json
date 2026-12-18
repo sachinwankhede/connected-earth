@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 4,
  "was": "lynx-lynx-balcanicus",
- "wiki": "Balkan lynx"
+ "wiki": "Balkan lynx",
+ "aboutFrom": {
+  "title": "Balkan lynx",
+  "rev": 1345640959,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Xylosandrus crassiusculus, known generally as the Asian ambrosia beetle or granulate ambrosia beetle, is a species of tropical bark beetle in the family Curculionidae.",
- "was": "xylosandrus-crassiusculus"
+ "was": "xylosandrus-crassiusculus",
+ "aboutFrom": {
+  "title": "Xylosandrus crassiusculus",
+  "rev": 1388089140,
+  "at": "2026-12-18"
+ }
 }

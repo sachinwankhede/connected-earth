@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Quercus margarettae, the sand post oak or dwarf post oak, is a North American species of oak in the beech family.",
- "was": "quercus-margarettae"
+ "was": "quercus-margarettae",
+ "aboutFrom": {
+  "title": "Quercus margarettae",
+  "rev": 1390757680,
+  "at": "2026-12-18"
+ }
 }

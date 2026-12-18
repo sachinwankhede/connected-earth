@@ -10,5 +10,10 @@
  "sid": "8j6mrwvv",
  "sk": "group",
  "src": "legacy",
- "was": "fargesia"
+ "was": "fargesia",
+ "aboutFrom": {
+  "title": "Fargesia",
+  "rev": 1366192440,
+  "at": "2026-12-18"
+ }
 }

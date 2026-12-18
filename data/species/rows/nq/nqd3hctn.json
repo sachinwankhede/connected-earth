@@ -9,5 +9,10 @@
  "sid": "nqd3hctn",
  "sk": "taxon",
  "src": "legacy",
- "was": "convolvulus-arvensis"
+ "was": "convolvulus-arvensis",
+ "aboutFrom": {
+  "title": "Convolvulus arvensis",
+  "rev": 1391190173,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "694fc8zg",
  "sk": "taxon",
  "src": "legacy",
- "was": "cetonia-aurata"
+ "was": "cetonia-aurata",
+ "aboutFrom": {
+  "title": "Cetonia aurata",
+  "rev": 1387266807,
+  "at": "2026-12-18"
+ }
 }

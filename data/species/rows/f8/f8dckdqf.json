@@ -9,5 +9,10 @@
  "sid": "f8dckdqf",
  "sk": "taxon",
  "src": "legacy",
- "was": "artibeus-lituratus"
+ "was": "artibeus-lituratus",
+ "aboutFrom": {
+  "title": "Great fruit-eating bat",
+  "rev": 1387023946,
+  "at": "2026-12-18"
+ }
 }

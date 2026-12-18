@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Cassytha filiformis or love-vine is an orangish, wiry, parasitic vine in the family Lauraceae.",
- "was": "cassytha-filiformis"
+ "was": "cassytha-filiformis",
+ "aboutFrom": {
+  "title": "Cassytha filiformis",
+  "rev": 1365061259,
+  "at": "2026-12-18"
+ }
 }

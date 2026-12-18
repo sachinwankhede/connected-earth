@@ -9,5 +9,10 @@
  "sid": "kx76mtxt",
  "sk": "taxon",
  "src": "legacy",
- "was": "clupea-harengus"
+ "was": "clupea-harengus",
+ "aboutFrom": {
+  "title": "Atlantic herring",
+  "rev": 1390861313,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "lagarosiphon"
+ "was": "lagarosiphon",
+ "aboutFrom": {
+  "title": "Lagarosiphon",
+  "rev": 1326039310,
+  "at": "2026-12-18"
+ }
 }

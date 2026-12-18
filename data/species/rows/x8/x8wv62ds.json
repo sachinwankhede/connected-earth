@@ -9,5 +9,10 @@
  "sid": "x8wv62ds",
  "sk": "taxon",
  "src": "legacy",
- "was": "protoxerus-stangeri"
+ "was": "protoxerus-stangeri",
+ "aboutFrom": {
+  "title": "Forest giant squirrel",
+  "rev": 1392039846,
+  "at": "2026-12-18"
+ }
 }

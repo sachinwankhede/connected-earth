@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Penstemon aridus, commonly called the stiffleaf penstemon, is a species from the northwestern United States in Idaho, Montana, and Wyoming. It is a member of the veronica family.",
- "was": "penstemon-aridus"
+ "was": "penstemon-aridus",
+ "aboutFrom": {
+  "title": "Penstemon aridus",
+  "rev": 1377872940,
+  "at": "2026-12-18"
+ }
 }

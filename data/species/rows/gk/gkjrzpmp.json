@@ -9,5 +9,10 @@
  "sid": "gkjrzpmp",
  "sk": "taxon",
  "src": "legacy",
- "was": "penstemon-richardsonii"
+ "was": "penstemon-richardsonii",
+ "aboutFrom": {
+  "title": "Penstemon richardsonii",
+  "rev": 1252209236,
+  "at": "2026-12-18"
+ }
 }

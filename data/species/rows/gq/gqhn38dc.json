@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Amauropelta noveboracensis, the New York fern, is a perennial species of fern found throughout the eastern United States and Canada, from Louisiana to Newfoundland, but most concentrated within…",
- "was": "amauropelta-noveboracensis"
+ "was": "amauropelta-noveboracensis",
+ "aboutFrom": {
+  "title": "Amauropelta noveboracensis",
+  "rev": 1348690890,
+  "at": "2026-12-18"
+ }
 }

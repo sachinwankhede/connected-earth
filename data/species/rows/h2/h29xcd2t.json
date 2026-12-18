@@ -9,5 +9,10 @@
  "sid": "h29xcd2t",
  "sk": "taxon",
  "src": "legacy",
- "was": "fagus-grandifolia"
+ "was": "fagus-grandifolia",
+ "aboutFrom": {
+  "title": "Fagus grandifolia",
+  "rev": 1386901593,
+  "at": "2026-12-18"
+ }
 }

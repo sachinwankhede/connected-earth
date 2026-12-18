@@ -9,5 +9,10 @@
  "sid": "23tcqqj8",
  "sk": "taxon",
  "src": "legacy",
- "was": "prunus-africana"
+ "was": "prunus-africana",
+ "aboutFrom": {
+  "title": "Prunus africana",
+  "rev": 1380701282,
+  "at": "2026-12-18"
+ }
 }

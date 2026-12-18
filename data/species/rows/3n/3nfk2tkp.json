@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "salix",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Willow",
+  "rev": 1384121527,
+  "at": "2026-12-18"
+ }
 }

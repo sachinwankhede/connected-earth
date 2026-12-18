@@ -9,5 +9,10 @@
  "sid": "pwwmv2bs",
  "sk": "taxon",
  "src": "legacy",
- "was": "amelanchier-utahensis"
+ "was": "amelanchier-utahensis",
+ "aboutFrom": {
+  "title": "Amelanchier utahensis",
+  "rev": 1365817991,
+  "at": "2026-12-18"
+ }
 }

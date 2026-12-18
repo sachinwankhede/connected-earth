@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "potamogeton"
+ "was": "potamogeton",
+ "aboutFrom": {
+  "title": "Potamogeton",
+  "rev": 1386946747,
+  "at": "2026-12-18"
+ }
 }

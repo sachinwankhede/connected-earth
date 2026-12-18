@@ -9,5 +9,10 @@
  "sid": "g2spp63q",
  "sk": "taxon",
  "src": "legacy",
- "was": "cyanocitta-cristata"
+ "was": "cyanocitta-cristata",
+ "aboutFrom": {
+  "title": "Cyanocitta cristata",
+  "rev": 1390228373,
+  "at": "2026-12-18"
+ }
 }

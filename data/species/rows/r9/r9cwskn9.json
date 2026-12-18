@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Crambus albellus, the small white grass-veneer, is a moth in the family Crambidae. It was first described by James Brackenridge Clemens in 1860.",
- "was": "crambus-albellus"
+ "was": "crambus-albellus",
+ "aboutFrom": {
+  "title": "Crambus albellus",
+  "rev": 1372067888,
+  "at": "2026-12-18"
+ }
 }

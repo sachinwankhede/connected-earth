@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ctenucha virginica, the Virginia ctenucha, is a moth of the family Erebidae. The species was first described by Eugenius Johann Christoph Esper in 1794.",
- "was": "ctenucha-virginica"
+ "was": "ctenucha-virginica",
+ "aboutFrom": {
+  "title": "Ctenucha virginica",
+  "rev": 1316325334,
+  "at": "2026-12-18"
+ }
 }

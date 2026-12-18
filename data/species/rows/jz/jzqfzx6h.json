@@ -9,5 +9,10 @@
  "sid": "jzqfzx6h",
  "sk": "taxon",
  "src": "legacy",
- "was": "fragaria-virginiana"
+ "was": "fragaria-virginiana",
+ "aboutFrom": {
+  "title": "Fragaria virginiana",
+  "rev": 1379602223,
+  "at": "2026-12-18"
+ }
 }

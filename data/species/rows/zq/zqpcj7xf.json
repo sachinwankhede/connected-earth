@@ -9,5 +9,10 @@
  "sid": "zqpcj7xf",
  "sk": "taxon",
  "src": "legacy",
- "was": "pinus-palustris"
+ "was": "pinus-palustris",
+ "aboutFrom": {
+  "title": "Pinus palustris",
+  "rev": 1385977150,
+  "at": "2026-12-18"
+ }
 }

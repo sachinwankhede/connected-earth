@@ -11,5 +11,10 @@
  "stage": "pilot",
  "tl": 2,
  "was": "elephas-maximus-sumatranus",
- "wiki": "Sumatran elephant"
+ "wiki": "Sumatran elephant",
+ "aboutFrom": {
+  "title": "Sumatran elephant",
+  "rev": 1376993024,
+  "at": "2026-12-18"
+ }
 }

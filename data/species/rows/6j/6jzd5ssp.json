@@ -9,5 +9,10 @@
  "sid": "6jzd5ssp",
  "sk": "taxon",
  "src": "legacy",
- "was": "dichanthelium-sphaerocarpon"
+ "was": "dichanthelium-sphaerocarpon",
+ "aboutFrom": {
+  "title": "Dichanthelium sphaerocarpon",
+  "rev": 1307971421,
+  "at": "2026-12-18"
+ }
 }

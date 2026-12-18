@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex plantaginea, commonly known as carex plantain, plaintainleaf sedge, or seersucker sedge, is a perennial herb of the sedge family.",
- "was": "carex-plantaginea"
+ "was": "carex-plantaginea",
+ "aboutFrom": {
+  "title": "Carex plantaginea",
+  "rev": 1026189537,
+  "at": "2026-12-18"
+ }
 }

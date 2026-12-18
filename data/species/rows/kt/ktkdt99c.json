@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The rough prominent is a moth of the family Notodontidae, subfamily Phalerinae. It is also known as the white-dotted prominent and the tawny prominent.",
- "was": "nadata-gibbosa"
+ "was": "nadata-gibbosa",
+ "aboutFrom": {
+  "title": "Nadata gibbosa",
+  "rev": 1308519819,
+  "at": "2026-12-18"
+ }
 }

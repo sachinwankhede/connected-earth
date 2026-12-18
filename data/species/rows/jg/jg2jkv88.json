@@ -9,5 +9,10 @@
  "sid": "jg2jkv88",
  "sk": "taxon",
  "src": "legacy",
- "was": "lycalopex-griseus"
+ "was": "lycalopex-griseus",
+ "aboutFrom": {
+  "title": "South American gray fox",
+  "rev": 1391916086,
+  "at": "2026-12-18"
+ }
 }

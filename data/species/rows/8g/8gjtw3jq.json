@@ -10,5 +10,10 @@
  "sid": "8gjtw3jq",
  "sk": "taxon",
  "about": "The yellow-throated warbler is a small migratory songbird species in the New World warbler family (Parulidae) found in temperate North America.",
- "was": "setophaga-dominica"
+ "was": "setophaga-dominica",
+ "aboutFrom": {
+  "title": "Setophaga dominica",
+  "rev": 1386485547,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "7k2btbw5",
  "sk": "taxon",
  "src": "legacy",
- "was": "vipera-berus"
+ "was": "vipera-berus",
+ "aboutFrom": {
+  "title": "Vipera berus",
+  "rev": 1387338593,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "2vhgskgg",
  "sk": "taxon",
  "src": "legacy",
- "was": "isa-textula"
+ "was": "isa-textula",
+ "aboutFrom": {
+  "title": "Isa textula",
+  "rev": 1223481239,
+  "at": "2026-12-18"
+ }
 }

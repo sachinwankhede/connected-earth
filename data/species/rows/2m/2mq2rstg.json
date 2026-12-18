@@ -9,5 +9,10 @@
  "sid": "2mq2rstg",
  "sk": "taxon",
  "src": "legacy",
- "was": "capra-sibirica"
+ "was": "capra-sibirica",
+ "aboutFrom": {
+  "title": "Siberian ibex",
+  "rev": 1384079152,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "p7nnd6ft",
  "sk": "taxon",
  "src": "legacy",
- "was": "limenitis-arthemis"
+ "was": "limenitis-arthemis",
+ "aboutFrom": {
+  "title": "Limenitis arthemis",
+  "rev": 1373806683,
+  "at": "2026-12-18"
+ }
 }

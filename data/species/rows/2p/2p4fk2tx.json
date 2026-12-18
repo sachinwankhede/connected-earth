@@ -9,5 +9,10 @@
  "sid": "2p4fk2tx",
  "sk": "taxon",
  "src": "legacy",
- "was": "dichrostachys-cinerea"
+ "was": "dichrostachys-cinerea",
+ "aboutFrom": {
+  "title": "Dichrostachys cinerea",
+  "rev": 1348067649,
+  "at": "2026-12-18"
+ }
 }

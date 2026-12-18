@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "clarkia-cylindrica"
+ "was": "clarkia-cylindrica",
+ "aboutFrom": {
+  "title": "Clarkia cylindrica",
+  "rev": 1264605865,
+  "at": "2026-12-18"
+ }
 }

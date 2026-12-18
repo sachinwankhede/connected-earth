@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "phoenicoparrus-jamesi",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "James's flamingo",
+  "rev": 1384663593,
+  "at": "2026-12-18"
+ }
 }

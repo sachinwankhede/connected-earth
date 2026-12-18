@@ -9,5 +9,10 @@
  "sid": "8w27bpd6",
  "sk": "taxon",
  "src": "legacy",
- "was": "kerodon-rupestris"
+ "was": "kerodon-rupestris",
+ "aboutFrom": {
+  "title": "Kerodon rupestris",
+  "rev": 1374486469,
+  "at": "2026-12-18"
+ }
 }

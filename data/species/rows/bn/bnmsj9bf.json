@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The meadow jumping mouse is the most widely distributed mouse in the family Zapodidae.",
- "was": "zapus-hudsonius"
+ "was": "zapus-hudsonius",
+ "aboutFrom": {
+  "title": "Zapus hudsonius",
+  "rev": 1375472999,
+  "at": "2026-12-18"
+ }
 }

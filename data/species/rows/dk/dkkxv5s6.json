@@ -9,5 +9,10 @@
  "sid": "dkkxv5s6",
  "sk": "taxon",
  "src": "legacy",
- "was": "polystichum-munitum"
+ "was": "polystichum-munitum",
+ "aboutFrom": {
+  "title": "Polystichum munitum",
+  "rev": 1372343856,
+  "at": "2026-12-18"
+ }
 }

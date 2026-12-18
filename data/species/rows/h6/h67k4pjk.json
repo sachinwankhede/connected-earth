@@ -9,5 +9,10 @@
  "sid": "h67k4pjk",
  "sk": "taxon",
  "src": "legacy",
- "was": "gentiana-septemfida"
+ "was": "gentiana-septemfida",
+ "aboutFrom": {
+  "title": "Gentiana septemfida",
+  "rev": 1354941939,
+  "at": "2026-12-18"
+ }
 }

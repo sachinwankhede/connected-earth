@@ -9,5 +9,10 @@
  "sid": "t7nqw9zw",
  "sk": "taxon",
  "src": "legacy",
- "was": "lagidium-viscacia"
+ "was": "lagidium-viscacia",
+ "aboutFrom": {
+  "title": "Southern viscacha",
+  "rev": 1317575143,
+  "at": "2026-12-18"
+ }
 }

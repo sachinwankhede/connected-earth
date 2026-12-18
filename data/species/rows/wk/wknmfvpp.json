@@ -9,5 +9,10 @@
  "sid": "wknmfvpp",
  "sk": "taxon",
  "src": "legacy",
- "was": "arvicanthis-niloticus"
+ "was": "arvicanthis-niloticus",
+ "aboutFrom": {
+  "title": "African grass rat",
+  "rev": 1386167543,
+  "at": "2026-12-18"
+ }
 }

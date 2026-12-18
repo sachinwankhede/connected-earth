@@ -9,5 +9,10 @@
  "sid": "55zb5cfj",
  "sk": "taxon",
  "src": "legacy",
- "was": "plegadis-falcinellus"
+ "was": "plegadis-falcinellus",
+ "aboutFrom": {
+  "title": "Glossy ibis",
+  "rev": 1386477265,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "sgjzj5kn",
  "sk": "taxon",
  "src": "legacy",
- "was": "tapinoma-sessile"
+ "was": "tapinoma-sessile",
+ "aboutFrom": {
+  "title": "Tapinoma sessile",
+  "rev": 1372962792,
+  "at": "2026-12-18"
+ }
 }

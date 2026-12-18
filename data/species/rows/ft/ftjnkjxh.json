@@ -9,5 +9,10 @@
  "sid": "ftjnkjxh",
  "sk": "taxon",
  "src": "legacy",
- "was": "somateria-mollissima"
+ "was": "somateria-mollissima",
+ "aboutFrom": {
+  "title": "Common eider",
+  "rev": 1391896135,
+  "at": "2026-12-18"
+ }
 }

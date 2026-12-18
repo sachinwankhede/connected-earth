@@ -9,5 +9,10 @@
  "sid": "mrktqxs5",
  "sk": "taxon",
  "src": "legacy",
- "was": "vaccinium-angustifolium"
+ "was": "vaccinium-angustifolium",
+ "aboutFrom": {
+  "title": "Vaccinium angustifolium",
+  "rev": 1391706672,
+  "at": "2026-12-18"
+ }
 }

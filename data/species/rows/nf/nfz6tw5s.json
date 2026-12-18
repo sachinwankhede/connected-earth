@@ -9,5 +9,10 @@
  "sid": "nfz6tw5s",
  "sk": "taxon",
  "src": "legacy",
- "was": "boa-constrictor"
+ "was": "boa-constrictor",
+ "aboutFrom": {
+  "title": "Boa constrictor",
+  "rev": 1389265369,
+  "at": "2026-12-18"
+ }
 }

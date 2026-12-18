@@ -9,5 +9,10 @@
  "sid": "rs3nw64r",
  "sk": "taxon",
  "src": "legacy",
- "was": "anemone-cylindrica"
+ "was": "anemone-cylindrica",
+ "aboutFrom": {
+  "title": "Anemone cylindrica",
+  "rev": 1365049262,
+  "at": "2026-12-18"
+ }
 }

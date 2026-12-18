@@ -10,5 +10,10 @@
  "sid": "gq2p5g4p",
  "sk": "taxon",
  "src": "legacy",
- "was": "bison-bison"
+ "was": "bison-bison",
+ "aboutFrom": {
+  "title": "American bison",
+  "rev": 1389764031,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The greater yellowlegs is a large shorebird in the family Scolopacidae.",
- "was": "tringa-melanoleuca"
+ "was": "tringa-melanoleuca",
+ "aboutFrom": {
+  "title": "Tringa melanoleuca",
+  "rev": 1383427134,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The northern house wren is a very small passerine in the wren family Troglodytidae. It is found in southern Canada, the USA and Mexico.",
- "was": "troglodytes-aedon"
+ "was": "troglodytes-aedon",
+ "aboutFrom": {
+  "title": "Troglodytes aedon",
+  "rev": 1390859764,
+  "at": "2026-12-18"
+ }
 }

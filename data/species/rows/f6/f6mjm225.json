@@ -9,5 +9,10 @@
  "sid": "f6mjm225",
  "sk": "taxon",
  "src": "legacy",
- "was": "poa-fendleriana"
+ "was": "poa-fendleriana",
+ "aboutFrom": {
+  "title": "Poa fendleriana",
+  "rev": 1324493736,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "4htz9prs",
  "sk": "taxon",
  "src": "legacy",
- "was": "lycorma-delicatula"
+ "was": "lycorma-delicatula",
+ "aboutFrom": {
+  "title": "Lycorma delicatula",
+  "rev": 1386484964,
+  "at": "2026-12-18"
+ }
 }

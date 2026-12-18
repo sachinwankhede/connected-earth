@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Acacia confusa is a perennial tree native to South-East Asia. Some common names for it are ayangile, small Philippine acacia, Formosa acacia, Philippine Wattle, and Formosan koa.",
- "was": "acacia-confusa"
+ "was": "acacia-confusa",
+ "aboutFrom": {
+  "title": "Acacia confusa",
+  "rev": 1382056493,
+  "at": "2026-12-18"
+ }
 }

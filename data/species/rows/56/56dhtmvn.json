@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lonicera flava (commonly known as yellow honeysuckle) is a species of honeysuckle native to the central and eastern United States.",
- "was": "lonicera-flava"
+ "was": "lonicera-flava",
+ "aboutFrom": {
+  "title": "Lonicera flava",
+  "rev": 1213456640,
+  "at": "2026-12-18"
+ }
 }

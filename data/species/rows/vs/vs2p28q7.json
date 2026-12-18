@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Cirsium undulatum is a species of thistle known by the common names wavyleaf thistle and gray thistle.",
- "was": "cirsium-undulatum"
+ "was": "cirsium-undulatum",
+ "aboutFrom": {
+  "title": "Cirsium undulatum",
+  "rev": 1297740644,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Poa pratensis, commonly known as Kentucky bluegrass (or blue grass), smooth meadow-grass, or common meadow-grass, is a perennial species of grass native to practically all of Europe, North Asia and…",
- "was": "poa-pratensis"
+ "was": "poa-pratensis",
+ "aboutFrom": {
+  "title": "Poa pratensis",
+  "rev": 1380640866,
+  "at": "2026-12-18"
+ }
 }

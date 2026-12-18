@@ -9,5 +9,10 @@
  "sid": "gmhskqzw",
  "sk": "taxon",
  "src": "legacy",
- "was": "celtis-iguanaea"
+ "was": "celtis-iguanaea",
+ "aboutFrom": {
+  "title": "Celtis iguanaea",
+  "rev": 1314378097,
+  "at": "2026-12-18"
+ }
 }

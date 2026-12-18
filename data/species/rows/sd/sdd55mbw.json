@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Verbena bracteata is a species of verbena known by the common names bracted vervain, bigbract verbena, prostrate vervain, and carpet vervain.",
- "was": "verbena-bracteata"
+ "was": "verbena-bracteata",
+ "aboutFrom": {
+  "title": "Verbena bracteata",
+  "rev": 1376539731,
+  "at": "2026-12-18"
+ }
 }

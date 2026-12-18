@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex virescens, the ribbed sedge, is a species of flowering plant in the family Cyperaceae, native to eastern North America. It strongly resembles and has nearly the same range as Carex swanii.",
- "was": "carex-virescens"
+ "was": "carex-virescens",
+ "aboutFrom": {
+  "title": "Carex virescens",
+  "rev": 1306853219,
+  "at": "2026-12-18"
+ }
 }

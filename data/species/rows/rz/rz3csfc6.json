@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex prasina, the drooping sedge, is a species of flowering plant in the family Cyperaceae, native to eastern Canada, and the north-central and eastern United States.",
- "was": "carex-prasina"
+ "was": "carex-prasina",
+ "aboutFrom": {
+  "title": "Carex prasina",
+  "rev": 1314368404,
+  "at": "2026-12-18"
+ }
 }

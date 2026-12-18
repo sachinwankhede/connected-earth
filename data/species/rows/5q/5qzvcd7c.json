@@ -9,5 +9,10 @@
  "sid": "5qzvcd7c",
  "sk": "taxon",
  "src": "legacy",
- "was": "pediocactus-simpsonii"
+ "was": "pediocactus-simpsonii",
+ "aboutFrom": {
+  "title": "Pediocactus simpsonii",
+  "rev": 1292061868,
+  "at": "2026-12-18"
+ }
 }

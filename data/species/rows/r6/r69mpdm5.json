@@ -9,5 +9,10 @@
  "sid": "r69mpdm5",
  "sk": "taxon",
  "src": "legacy",
- "was": "oenothera-hartwegii"
+ "was": "oenothera-hartwegii",
+ "aboutFrom": {
+  "title": "Oenothera hartwegii",
+  "rev": 1311138180,
+  "at": "2026-12-18"
+ }
 }

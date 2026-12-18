@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Vicia caroliniana is a plant found in North America. It is a perennial leguminous vine found in a variety of habitats.",
- "was": "vicia-caroliniana"
+ "was": "vicia-caroliniana",
+ "aboutFrom": {
+  "title": "Vicia caroliniana",
+  "rev": 1297902614,
+  "at": "2026-12-18"
+ }
 }

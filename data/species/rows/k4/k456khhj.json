@@ -9,5 +9,10 @@
  "sid": "k456khhj",
  "sk": "taxon",
  "src": "legacy",
- "was": "vespula-maculifrons"
+ "was": "vespula-maculifrons",
+ "aboutFrom": {
+  "title": "Vespula maculifrons",
+  "rev": 1368209878,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Conicosia pugioniformis is a species of succulent plant in the ice plant family known by the common names narrow-leaved iceplant and pigroot.",
- "was": "conicosia-pugioniformis"
+ "was": "conicosia-pugioniformis",
+ "aboutFrom": {
+  "title": "Conicosia pugioniformis",
+  "rev": 1382147004,
+  "at": "2026-12-18"
+ }
 }

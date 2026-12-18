@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Anartia jatrophae, the white peacock, is a species of butterfly found in the southeastern United States, Central America, and throughout much of South America.",
- "was": "anartia-jatrophae"
+ "was": "anartia-jatrophae",
+ "aboutFrom": {
+  "title": "Anartia jatrophae",
+  "rev": 1391151312,
+  "at": "2026-12-18"
+ }
 }

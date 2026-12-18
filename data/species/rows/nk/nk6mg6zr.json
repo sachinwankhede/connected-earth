@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lindera benzoin is a shrub in the laurel family. It is native to eastern North America, growing in the understory in moist, rich woods.",
- "was": "lindera-benzoin"
+ "was": "lindera-benzoin",
+ "aboutFrom": {
+  "title": "Lindera benzoin",
+  "rev": 1378900131,
+  "at": "2026-12-18"
+ }
 }

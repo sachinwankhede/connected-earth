@@ -9,5 +9,10 @@
  "sid": "hx5jmz2p",
  "sk": "taxon",
  "src": "legacy",
- "was": "geranium-caespitosum"
+ "was": "geranium-caespitosum",
+ "aboutFrom": {
+  "title": "Geranium caespitosum",
+  "rev": 1297894509,
+  "at": "2026-12-18"
+ }
 }

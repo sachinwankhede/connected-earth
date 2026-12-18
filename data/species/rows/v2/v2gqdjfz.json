@@ -9,5 +9,10 @@
  "sid": "v2gqdjfz",
  "sk": "taxon",
  "src": "legacy",
- "was": "ammelaphus-imberbis"
+ "was": "ammelaphus-imberbis",
+ "aboutFrom": {
+  "title": "Lesser kudu",
+  "rev": 1387309213,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "xd5cj73h",
  "sk": "taxon",
  "src": "legacy",
- "was": "papilio-zelicaon"
+ "was": "papilio-zelicaon",
+ "aboutFrom": {
+  "title": "Papilio zelicaon",
+  "rev": 1380983770,
+  "at": "2026-12-18"
+ }
 }

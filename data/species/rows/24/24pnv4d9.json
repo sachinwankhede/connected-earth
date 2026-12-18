@@ -9,5 +9,10 @@
  "sid": "24pnv4d9",
  "sk": "taxon",
  "src": "legacy",
- "was": "cricetulus-migratorius"
+ "was": "cricetulus-migratorius",
+ "aboutFrom": {
+  "title": "Gray dwarf hamster",
+  "rev": 1353558724,
+  "at": "2026-12-18"
+ }
 }

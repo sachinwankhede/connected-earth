@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "rubus",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Rubus",
+  "rev": 1390563962,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "6dd7536n",
  "sk": "taxon",
  "src": "legacy",
- "was": "euterpe-oleracea"
+ "was": "euterpe-oleracea",
+ "aboutFrom": {
+  "title": "Açaí palm",
+  "rev": 1391221210,
+  "at": "2026-12-18"
+ }
 }

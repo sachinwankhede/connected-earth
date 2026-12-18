@@ -9,5 +9,10 @@
  "sid": "x2gbjd53",
  "sk": "taxon",
  "src": "legacy",
- "was": "paradoxurus-hermaphroditus"
+ "was": "paradoxurus-hermaphroditus",
+ "aboutFrom": {
+  "title": "Asian palm civet",
+  "rev": 1387478917,
+  "at": "2026-12-18"
+ }
 }

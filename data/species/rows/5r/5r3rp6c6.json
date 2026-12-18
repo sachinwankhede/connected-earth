@@ -9,5 +9,10 @@
  "sid": "5r3rp6c6",
  "sk": "taxon",
  "src": "legacy",
- "was": "pontederia-cordata"
+ "was": "pontederia-cordata",
+ "aboutFrom": {
+  "title": "Pontederia cordata",
+  "rev": 1371741429,
+  "at": "2026-12-18"
+ }
 }

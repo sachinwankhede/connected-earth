@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "panulirus",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Spiny lobster",
+  "rev": 1381450263,
+  "at": "2026-12-18"
+ }
 }

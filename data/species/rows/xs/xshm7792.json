@@ -9,5 +9,10 @@
  "sid": "xshm7792",
  "sk": "taxon",
  "src": "legacy",
- "was": "paronychia-sessiliflora"
+ "was": "paronychia-sessiliflora",
+ "aboutFrom": {
+  "title": "Paronychia sessiliflora",
+  "rev": 1380314428,
+  "at": "2026-12-18"
+ }
 }

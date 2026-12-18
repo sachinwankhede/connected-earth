@@ -9,5 +9,10 @@
  "sid": "n84fgn7z",
  "sk": "taxon",
  "src": "legacy",
- "was": "oxalis-violacea"
+ "was": "oxalis-violacea",
+ "aboutFrom": {
+  "title": "Oxalis violacea",
+  "rev": 1306452226,
+  "at": "2026-12-18"
+ }
 }

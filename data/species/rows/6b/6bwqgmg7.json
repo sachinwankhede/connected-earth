@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Oenothera rosea, also known as rosy evening-primrose, rose evening primrose, pink evening primrose, or Rose of Mexico, is a species of flowering plant in the family Onagraceae.",
- "was": "oenothera-rosea"
+ "was": "oenothera-rosea",
+ "aboutFrom": {
+  "title": "Oenothera rosea",
+  "rev": 1391537444,
+  "at": "2026-12-18"
+ }
 }

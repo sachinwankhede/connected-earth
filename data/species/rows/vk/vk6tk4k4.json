@@ -9,5 +9,10 @@
  "sid": "vk6tk4k4",
  "sk": "taxon",
  "src": "legacy",
- "was": "phyla-lanceolata"
+ "was": "phyla-lanceolata",
+ "aboutFrom": {
+  "title": "Phyla lanceolata",
+  "rev": 1317285116,
+  "at": "2026-12-18"
+ }
 }

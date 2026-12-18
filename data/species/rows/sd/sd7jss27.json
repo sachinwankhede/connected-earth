@@ -9,5 +9,10 @@
  "sid": "sd7jss27",
  "sk": "taxon",
  "src": "legacy",
- "was": "aquila-nipalensis"
+ "was": "aquila-nipalensis",
+ "aboutFrom": {
+  "title": "Steppe eagle",
+  "rev": 1382745505,
+  "at": "2026-12-18"
+ }
 }

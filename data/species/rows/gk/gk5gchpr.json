@@ -9,5 +9,10 @@
  "sid": "gk5gchpr",
  "sk": "taxon",
  "src": "legacy",
- "was": "persicaria-arifolia"
+ "was": "persicaria-arifolia",
+ "aboutFrom": {
+  "title": "Persicaria arifolia",
+  "rev": 973181976,
+  "at": "2026-12-18"
+ }
 }

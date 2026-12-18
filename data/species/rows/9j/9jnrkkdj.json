@@ -9,5 +9,10 @@
  "sid": "9jnrkkdj",
  "sk": "taxon",
  "src": "legacy",
- "was": "penstemon-cobaea"
+ "was": "penstemon-cobaea",
+ "aboutFrom": {
+  "title": "Penstemon cobaea",
+  "rev": 1321175454,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Vitis acerifolia is a species of grape native to the south-central part of the Great Plains of the United States (Kansas, Oklahoma, northern Texas, eastern Colorado, and northeastern New Mexico).",
- "was": "vitis-acerifolia"
+ "was": "vitis-acerifolia",
+ "aboutFrom": {
+  "title": "Vitis acerifolia",
+  "rev": 1389513812,
+  "at": "2026-12-18"
+ }
 }

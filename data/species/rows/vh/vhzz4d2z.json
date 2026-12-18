@@ -9,5 +9,10 @@
  "sid": "vhzz4d2z",
  "sk": "taxon",
  "src": "legacy",
- "was": "castilleja-chromosa"
+ "was": "castilleja-chromosa",
+ "aboutFrom": {
+  "title": "Castilleja chromosa",
+  "rev": 1364657618,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "qc2kbks8",
  "sk": "taxon",
  "src": "legacy",
- "was": "narcissus-poeticus"
+ "was": "narcissus-poeticus",
+ "aboutFrom": {
+  "title": "Narcissus poeticus",
+  "rev": 1370163715,
+  "at": "2026-12-18"
+ }
 }

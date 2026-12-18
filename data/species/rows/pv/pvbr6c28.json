@@ -9,5 +9,10 @@
  "sid": "pvbr6c28",
  "sk": "taxon",
  "src": "legacy",
- "was": "neotragus-pygmaeus"
+ "was": "neotragus-pygmaeus",
+ "aboutFrom": {
+  "title": "Royal antelope",
+  "rev": 1387266789,
+  "at": "2026-12-18"
+ }
 }

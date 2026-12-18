@@ -9,5 +9,10 @@
  "sid": "v6pdzhbw",
  "sk": "group",
  "src": "legacy",
- "was": "quercus-infectoria-quercus-coccifera"
+ "was": "quercus-infectoria-quercus-coccifera",
+ "aboutFrom": {
+  "title": "Quercus coccifera",
+  "rev": 1389199555,
+  "at": "2026-12-18"
+ }
 }

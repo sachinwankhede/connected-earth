@@ -9,5 +9,10 @@
  "sid": "svmt56bz",
  "sk": "taxon",
  "src": "legacy",
- "was": "penstemon-deustus"
+ "was": "penstemon-deustus",
+ "aboutFrom": {
+  "title": "Penstemon deustus",
+  "rev": 1320441733,
+  "at": "2026-12-18"
+ }
 }

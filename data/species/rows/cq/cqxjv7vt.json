@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Stachytarpheta cayennensis is a species of flowering plant in the verbena family known by many English language common names, including blue snakeweed, Cayenne snakeweed, dark-blue snakeweed,…",
- "was": "stachytarpheta-cayennensis"
+ "was": "stachytarpheta-cayennensis",
+ "aboutFrom": {
+  "title": "Stachytarpheta cayennensis",
+  "rev": 1324593540,
+  "at": "2026-12-18"
+ }
 }

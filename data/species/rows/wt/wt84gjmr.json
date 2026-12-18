@@ -9,5 +9,10 @@
  "sid": "wt84gjmr",
  "sk": "taxon",
  "src": "legacy",
- "was": "corvus-macrorhynchos"
+ "was": "corvus-macrorhynchos",
+ "aboutFrom": {
+  "title": "Large-billed crow",
+  "rev": 1390068364,
+  "at": "2026-12-18"
+ }
 }

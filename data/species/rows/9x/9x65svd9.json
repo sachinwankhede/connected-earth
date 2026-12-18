@@ -9,5 +9,10 @@
  "sid": "9x65svd9",
  "sk": "taxon",
  "src": "legacy",
- "was": "larix-gmelinii"
+ "was": "larix-gmelinii",
+ "aboutFrom": {
+  "title": "Larix gmelinii",
+  "rev": 1377448251,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "pxprb3bk",
  "sk": "taxon",
  "src": "legacy",
- "was": "allenrolfea-occidentalis"
+ "was": "allenrolfea-occidentalis",
+ "aboutFrom": {
+  "title": "Allenrolfea occidentalis",
+  "rev": 1390342008,
+  "at": "2026-12-18"
+ }
 }

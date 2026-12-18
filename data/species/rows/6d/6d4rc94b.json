@@ -9,5 +9,10 @@
  "sid": "6d4rc94b",
  "sk": "taxon",
  "src": "legacy",
- "was": "lasioglossum-pilosum"
+ "was": "lasioglossum-pilosum",
+ "aboutFrom": {
+  "title": "Lasioglossum pilosum",
+  "rev": 1382808640,
+  "at": "2026-12-18"
+ }
 }

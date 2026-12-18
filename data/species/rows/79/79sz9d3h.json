@@ -9,5 +9,10 @@
  "sid": "79sz9d3h",
  "sk": "taxon",
  "src": "legacy",
- "was": "abies-balsamea"
+ "was": "abies-balsamea",
+ "aboutFrom": {
+  "title": "Abies balsamea",
+  "rev": 1377891000,
+  "at": "2026-12-18"
+ }
 }

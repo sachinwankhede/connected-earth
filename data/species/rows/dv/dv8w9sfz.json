@@ -9,5 +9,10 @@
  "sid": "dv8w9sfz",
  "sk": "taxon",
  "src": "legacy",
- "was": "cephalophus-niger"
+ "was": "cephalophus-niger",
+ "aboutFrom": {
+  "title": "Black duiker",
+  "rev": 1381205444,
+  "at": "2026-12-18"
+ }
 }

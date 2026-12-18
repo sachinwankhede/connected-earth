@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The green stink bug or green soldier bug is a stink bug of the family Pentatomidae.",
- "was": "chinavia-hilaris"
+ "was": "chinavia-hilaris",
+ "aboutFrom": {
+  "title": "Chinavia hilaris",
+  "rev": 1380406430,
+  "at": "2026-12-18"
+ }
 }

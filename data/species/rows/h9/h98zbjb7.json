@@ -9,5 +9,10 @@
  "sid": "h98zbjb7",
  "sk": "taxon",
  "src": "legacy",
- "was": "prunus-serotina"
+ "was": "prunus-serotina",
+ "aboutFrom": {
+  "title": "Prunus serotina",
+  "rev": 1380007771,
+  "at": "2026-12-18"
+ }
 }

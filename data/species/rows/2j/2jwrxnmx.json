@@ -10,5 +10,10 @@
  "sid": "2jwrxnmx",
  "sk": "taxon",
  "src": "legacy",
- "was": "brachyteles-arachnoides"
+ "was": "brachyteles-arachnoides",
+ "aboutFrom": {
+  "title": "Southern muriqui",
+  "rev": 1356900282,
+  "at": "2026-12-18"
+ }
 }

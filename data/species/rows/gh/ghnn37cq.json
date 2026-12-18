@@ -9,5 +9,10 @@
  "sid": "ghnn37cq",
  "sk": "taxon",
  "src": "legacy",
- "was": "parus-major"
+ "was": "parus-major",
+ "aboutFrom": {
+  "title": "Great tit",
+  "rev": 1391122728,
+  "at": "2026-12-18"
+ }
 }

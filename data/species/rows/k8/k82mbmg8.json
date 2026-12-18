@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "ephedra",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Ephedra (plant)",
+  "rev": 1390088432,
+  "at": "2026-12-18"
+ }
 }

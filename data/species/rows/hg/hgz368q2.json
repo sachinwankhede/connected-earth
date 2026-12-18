@@ -9,5 +9,10 @@
  "sid": "hgz368q2",
  "sk": "taxon",
  "src": "legacy",
- "was": "cynoscion-nebulosus"
+ "was": "cynoscion-nebulosus",
+ "aboutFrom": {
+  "title": "Spotted seatrout",
+  "rev": 1372341895,
+  "at": "2026-12-18"
+ }
 }

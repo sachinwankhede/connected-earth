@@ -9,5 +9,10 @@
  "sid": "bqv9zktb",
  "sk": "taxon",
  "src": "legacy",
- "was": "martes-caurina"
+ "was": "martes-caurina",
+ "aboutFrom": {
+  "title": "Martes caurina",
+  "rev": 1380066838,
+  "at": "2026-12-18"
+ }
 }

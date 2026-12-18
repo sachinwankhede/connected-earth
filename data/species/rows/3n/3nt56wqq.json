@@ -9,5 +9,10 @@
  "sid": "3nt56wqq",
  "sk": "taxon",
  "src": "legacy",
- "was": "eremophila-alpestris"
+ "was": "eremophila-alpestris",
+ "aboutFrom": {
+  "title": "Eremophila alpestris",
+  "rev": 1386478364,
+  "at": "2026-12-18"
+ }
 }

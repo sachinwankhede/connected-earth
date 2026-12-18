@@ -9,5 +9,10 @@
  "sid": "pp5wxgzx",
  "sk": "taxon",
  "src": "legacy",
- "was": "martes-foina"
+ "was": "martes-foina",
+ "aboutFrom": {
+  "title": "Beech marten",
+  "rev": 1390766512,
+  "at": "2026-12-18"
+ }
 }

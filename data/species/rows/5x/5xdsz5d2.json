@@ -9,5 +9,10 @@
  "sid": "5xdsz5d2",
  "sk": "taxon",
  "src": "legacy",
- "was": "psilocorsis-reflexella"
+ "was": "psilocorsis-reflexella",
+ "aboutFrom": {
+  "title": "Psilocorsis reflexella",
+  "rev": 1354285808,
+  "at": "2026-12-18"
+ }
 }

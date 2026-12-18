@@ -9,5 +9,10 @@
  "sid": "p24737g6",
  "sk": "taxon",
  "src": "legacy",
- "was": "salvator-merianae"
+ "was": "salvator-merianae",
+ "aboutFrom": {
+  "title": "Argentine black and white tegu",
+  "rev": 1385819782,
+  "at": "2026-12-18"
+ }
 }

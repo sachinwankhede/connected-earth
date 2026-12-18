@@ -9,5 +9,10 @@
  "sid": "r997zq76",
  "sk": "taxon",
  "src": "legacy",
- "was": "cephalophus-rufilatus"
+ "was": "cephalophus-rufilatus",
+ "aboutFrom": {
+  "title": "Red-flanked duiker",
+  "rev": 1381997919,
+  "at": "2026-12-18"
+ }
 }

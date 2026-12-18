@@ -9,5 +9,10 @@
  "sid": "3js3p8kk",
  "sk": "taxon",
  "src": "legacy",
- "was": "drepanis-coccinea"
+ "was": "drepanis-coccinea",
+ "aboutFrom": {
+  "title": "ʻIʻiwi",
+  "rev": 1389899781,
+  "at": "2026-12-18"
+ }
 }

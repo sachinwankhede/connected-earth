@@ -9,5 +9,10 @@
  "sid": "86qd6sjw",
  "sk": "taxon",
  "src": "legacy",
- "was": "oncopeltus-fasciatus"
+ "was": "oncopeltus-fasciatus",
+ "aboutFrom": {
+  "title": "Oncopeltus fasciatus",
+  "rev": 1375460268,
+  "at": "2026-12-18"
+ }
 }

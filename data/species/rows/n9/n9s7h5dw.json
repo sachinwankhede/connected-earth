@@ -9,5 +9,10 @@
  "sid": "n9s7h5dw",
  "sk": "taxon",
  "src": "legacy",
- "was": "thylogale-billardierii"
+ "was": "thylogale-billardierii",
+ "aboutFrom": {
+  "title": "Tasmanian pademelon",
+  "rev": 1390202642,
+  "at": "2026-12-18"
+ }
 }

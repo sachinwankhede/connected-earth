@@ -9,5 +9,10 @@
  "sid": "7vxpk7bb",
  "sk": "taxon",
  "src": "legacy",
- "was": "panicum-coloratum"
+ "was": "panicum-coloratum",
+ "aboutFrom": {
+  "title": "Panicum coloratum",
+  "rev": 1297709504,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex laxiflora, the broad looseflower sedge, is a species of flowering plant in the family Cyperaceae. It is native to eastern Canada and the central and eastern United States.",
- "was": "carex-laxiflora"
+ "was": "carex-laxiflora",
+ "aboutFrom": {
+  "title": "Carex laxiflora",
+  "rev": 1378214441,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sid": "hwtrqzw5",
  "sk": "taxon",
  "src": "legacy",
- "was": "pinus-nigra"
+ "was": "pinus-nigra",
+ "aboutFrom": {
+  "title": "Pinus nigra",
+  "rev": 1391248664,
+  "at": "2026-12-18"
+ }
 }

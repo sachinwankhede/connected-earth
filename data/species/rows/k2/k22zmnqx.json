@@ -9,5 +9,10 @@
  "sid": "k22zmnqx",
  "sk": "taxon",
  "src": "legacy",
- "was": "arctostaphylos-pungens"
+ "was": "arctostaphylos-pungens",
+ "aboutFrom": {
+  "title": "Arctostaphylos pungens",
+  "rev": 1329730017,
+  "at": "2026-12-18"
+ }
 }

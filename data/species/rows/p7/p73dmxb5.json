@@ -9,5 +9,10 @@
  "sid": "p73dmxb5",
  "sk": "taxon",
  "src": "legacy",
- "was": "tropidacris-cristata"
+ "was": "tropidacris-cristata",
+ "aboutFrom": {
+  "title": "Tropidacris cristata",
+  "rev": 1387514934,
+  "at": "2026-12-18"
+ }
 }

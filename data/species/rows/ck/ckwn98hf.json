@@ -9,5 +9,10 @@
  "sid": "ckwn98hf",
  "sk": "taxon",
  "src": "legacy",
- "was": "pangasianodon-gigas"
+ "was": "pangasianodon-gigas",
+ "aboutFrom": {
+  "title": "Mekong giant catfish",
+  "rev": 1380239590,
+  "at": "2026-12-18"
+ }
 }

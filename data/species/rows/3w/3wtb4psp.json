@@ -9,5 +9,10 @@
  "sid": "3wtb4psp",
  "sk": "taxon",
  "src": "legacy",
- "was": "cystopteris-fragilis"
+ "was": "cystopteris-fragilis",
+ "aboutFrom": {
+  "title": "Cystopteris fragilis",
+  "rev": 1365175580,
+  "at": "2026-12-18"
+ }
 }

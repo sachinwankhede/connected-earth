@@ -9,5 +9,10 @@
  "sid": "qgg498gs",
  "sk": "taxon",
  "src": "legacy",
- "was": "egretta-caerulea"
+ "was": "egretta-caerulea",
+ "aboutFrom": {
+  "title": "Little blue heron",
+  "rev": 1386479099,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "fxk5g7xt",
  "sk": "taxon",
  "src": "legacy",
- "was": "stercorarius-antarcticus"
+ "was": "stercorarius-antarcticus",
+ "aboutFrom": {
+  "title": "Brown skua",
+  "rev": 1359092179,
+  "at": "2026-12-18"
+ }
 }

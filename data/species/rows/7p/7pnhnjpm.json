@@ -9,5 +9,10 @@
  "sid": "7pnhnjpm",
  "sk": "taxon",
  "src": "legacy",
- "was": "galemys-pyrenaicus"
+ "was": "galemys-pyrenaicus",
+ "aboutFrom": {
+  "title": "Pyrenean desman",
+  "rev": 1381276322,
+  "at": "2026-12-18"
+ }
 }

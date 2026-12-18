@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Viola rafinesquii, commonly known as the American field pansy or wild pansy, is an annual plant in the violet family found throughout much of North America.",
- "was": "viola-rafinesquei"
+ "was": "viola-rafinesquei",
+ "aboutFrom": {
+  "title": "Viola rafinesquei",
+  "rev": 1390341084,
+  "at": "2026-12-18"
+ }
 }

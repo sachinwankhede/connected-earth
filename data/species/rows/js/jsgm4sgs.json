@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Primula clevelandii, with the common name of Padre's shooting star, is a species of primrose.",
- "was": "dodecatheon-clevelandii"
+ "was": "dodecatheon-clevelandii",
+ "aboutFrom": {
+  "title": "Dodecatheon clevelandii",
+  "rev": 1372384744,
+  "at": "2026-12-18"
+ }
 }

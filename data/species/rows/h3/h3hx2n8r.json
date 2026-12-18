@@ -9,5 +9,10 @@
  "sid": "h3hx2n8r",
  "sk": "taxon",
  "src": "legacy",
- "was": "eidolon-helvum"
+ "was": "eidolon-helvum",
+ "aboutFrom": {
+  "title": "Straw-coloured fruit bat",
+  "rev": 1384684600,
+  "at": "2026-12-18"
+ }
 }

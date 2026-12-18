@@ -9,5 +9,10 @@
  "sid": "568pnhxj",
  "sk": "taxon",
  "src": "legacy",
- "was": "nymphaea-lotus"
+ "was": "nymphaea-lotus",
+ "aboutFrom": {
+  "title": "Nymphaea lotus",
+  "rev": 1368425938,
+  "at": "2026-12-18"
+ }
 }

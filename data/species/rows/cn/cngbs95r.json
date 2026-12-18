@@ -9,5 +9,10 @@
  "sid": "cngbs95r",
  "sk": "taxon",
  "src": "legacy",
- "was": "quercus-marilandica"
+ "was": "quercus-marilandica",
+ "aboutFrom": {
+  "title": "Quercus marilandica",
+  "rev": 1363239831,
+  "at": "2026-12-18"
+ }
 }

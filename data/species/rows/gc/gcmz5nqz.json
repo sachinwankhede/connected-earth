@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The donkey, ass, or burro is a domesticated equine. It derives from the African wild ass, Equus africanus, and may be classified either as a subspecies thereof, Equus africanus asinus, or as a…",
- "was": "equus-asinus"
+ "was": "equus-asinus",
+ "aboutFrom": {
+  "title": "Equus asinus",
+  "rev": 1387650184,
+  "at": "2026-12-18"
+ }
 }

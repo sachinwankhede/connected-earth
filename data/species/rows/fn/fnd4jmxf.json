@@ -9,5 +9,10 @@
  "sid": "fnd4jmxf",
  "sk": "taxon",
  "src": "legacy",
- "was": "hemitragus-jemlahicus"
+ "was": "hemitragus-jemlahicus",
+ "aboutFrom": {
+  "title": "Himalayan tahr",
+  "rev": 1387666329,
+  "at": "2026-12-18"
+ }
 }

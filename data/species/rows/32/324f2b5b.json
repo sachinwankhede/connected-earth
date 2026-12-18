@@ -9,5 +9,10 @@
  "sid": "324f2b5b",
  "sk": "taxon",
  "src": "legacy",
- "was": "pinus-edulis"
+ "was": "pinus-edulis",
+ "aboutFrom": {
+  "title": "Pinus edulis",
+  "rev": 1355894705,
+  "at": "2026-12-18"
+ }
 }

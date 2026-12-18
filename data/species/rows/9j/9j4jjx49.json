@@ -9,5 +9,10 @@
  "sid": "9j4jjx49",
  "sk": "taxon",
  "src": "legacy",
- "was": "agave-palmeri"
+ "was": "agave-palmeri",
+ "aboutFrom": {
+  "title": "Agave palmeri",
+  "rev": 1323508041,
+  "at": "2026-12-18"
+ }
 }

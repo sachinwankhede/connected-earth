@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex folliculata, the northern long sedge, is a species of flowering plant in the family Cyperaceae.",
- "was": "carex-folliculata"
+ "was": "carex-folliculata",
+ "aboutFrom": {
+  "title": "Carex folliculata",
+  "rev": 1313734373,
+  "at": "2026-12-18"
+ }
 }

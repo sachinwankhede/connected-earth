@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Campaea perlata, the pale beauty, also known as the fringed looper (caterpillar), is a species of moth in the family Geometridae, known as geometer moths, found in North America.",
- "was": "campaea-perlata"
+ "was": "campaea-perlata",
+ "aboutFrom": {
+  "title": "Campaea perlata",
+  "rev": 1371082364,
+  "at": "2026-12-18"
+ }
 }

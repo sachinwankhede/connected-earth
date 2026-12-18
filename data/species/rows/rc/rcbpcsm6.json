@@ -9,5 +9,10 @@
  "sid": "rcbpcsm6",
  "sk": "taxon",
  "src": "legacy",
- "was": "malayopython-timoriensis"
+ "was": "malayopython-timoriensis",
+ "aboutFrom": {
+  "title": "Timor python",
+  "rev": 1360764354,
+  "at": "2026-12-18"
+ }
 }

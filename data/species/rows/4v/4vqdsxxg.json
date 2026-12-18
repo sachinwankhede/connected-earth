@@ -9,5 +9,10 @@
  "sid": "4vqdsxxg",
  "sk": "taxon",
  "src": "legacy",
- "was": "populus-tremuloides"
+ "was": "populus-tremuloides",
+ "aboutFrom": {
+  "title": "Populus tremuloides",
+  "rev": 1388411863,
+  "at": "2026-12-18"
+ }
 }

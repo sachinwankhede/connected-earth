@@ -9,5 +9,10 @@
  "sid": "vc9j9p44",
  "sk": "taxon",
  "src": "legacy",
- "was": "pellaea-glabella"
+ "was": "pellaea-glabella",
+ "aboutFrom": {
+  "title": "Pellaea glabella",
+  "rev": 1323299992,
+  "at": "2026-12-18"
+ }
 }

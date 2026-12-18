@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Sibbaldia tridentata is a species in the plant family Rosaceae. Its synonyms include the illegitimate name Sibbaldia retusa and Sibbaldiopsis tridentata.",
- "was": "sibbaldia-tridentata"
+ "was": "sibbaldia-tridentata",
+ "aboutFrom": {
+  "title": "Sibbaldia tridentata",
+  "rev": 1198001116,
+  "at": "2026-12-18"
+ }
 }

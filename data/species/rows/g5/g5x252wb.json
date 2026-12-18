@@ -9,5 +9,10 @@
  "sid": "g5x252wb",
  "sk": "taxon",
  "src": "legacy",
- "was": "piliocolobus-badius"
+ "was": "piliocolobus-badius",
+ "aboutFrom": {
+  "title": "Western red colobus",
+  "rev": 1377200769,
+  "at": "2026-12-18"
+ }
 }

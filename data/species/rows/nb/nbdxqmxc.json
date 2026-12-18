@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "ptyodactylus",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Ptyodactylus",
+  "rev": 1314863273,
+  "at": "2026-12-18"
+ }
 }

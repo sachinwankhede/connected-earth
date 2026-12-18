@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Polygonatum biflorum (smooth Solomon's-seal, great Solomon's-seal, Solomon's seal) is an herbaceous flowering plant native to eastern and central North America.",
- "was": "polygonatum-biflorum"
+ "was": "polygonatum-biflorum",
+ "aboutFrom": {
+  "title": "Polygonatum biflorum",
+  "rev": 1358641463,
+  "at": "2026-12-18"
+ }
 }

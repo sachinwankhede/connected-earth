@@ -9,5 +9,10 @@
  "sid": "fwpjqhx9",
  "sk": "taxon",
  "src": "legacy",
- "was": "lotus-corniculatus"
+ "was": "lotus-corniculatus",
+ "aboutFrom": {
+  "title": "Lotus corniculatus",
+  "rev": 1379332042,
+  "at": "2026-12-18"
+ }
 }

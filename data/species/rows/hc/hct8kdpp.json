@@ -11,5 +11,10 @@
  "stage": "pilot",
  "tl": 2,
  "was": "hypophthalmichthys-molitrix",
- "wiki": "Silver carp"
+ "wiki": "Silver carp",
+ "aboutFrom": {
+  "title": "Silver carp",
+  "rev": 1370131930,
+  "at": "2026-12-18"
+ }
 }

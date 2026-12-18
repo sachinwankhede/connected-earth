@@ -9,5 +9,10 @@
  "sid": "2q4km5vx",
  "sk": "taxon",
  "src": "legacy",
- "was": "castilleja-integra"
+ "was": "castilleja-integra",
+ "aboutFrom": {
+  "title": "Castilleja integra",
+  "rev": 1337166726,
+  "at": "2026-12-18"
+ }
 }

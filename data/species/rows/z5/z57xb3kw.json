@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Phegopteris hexagonoptera, commonly called the broad beech fern, is a common forest fern in the eastern United States and adjacent Ontario.",
- "was": "phegopteris-hexagonoptera"
+ "was": "phegopteris-hexagonoptera",
+ "aboutFrom": {
+  "title": "Phegopteris hexagonoptera",
+  "rev": 1377215627,
+  "at": "2026-12-18"
+ }
 }

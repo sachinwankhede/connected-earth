@@ -9,5 +9,10 @@
  "sid": "wf4426tc",
  "sk": "taxon",
  "src": "legacy",
- "was": "fulica-americana"
+ "was": "fulica-americana",
+ "aboutFrom": {
+  "title": "Fulica americana",
+  "rev": 1390421108,
+  "at": "2026-12-18"
+ }
 }

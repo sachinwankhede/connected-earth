@@ -9,5 +9,10 @@
  "sid": "z6fjzvg7",
  "sk": "taxon",
  "src": "legacy",
- "was": "salicornia-rubra"
+ "was": "salicornia-rubra",
+ "aboutFrom": {
+  "title": "Salicornia rubra",
+  "rev": 1315647985,
+  "at": "2026-12-18"
+ }
 }

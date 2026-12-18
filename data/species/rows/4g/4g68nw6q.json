@@ -9,5 +9,10 @@
  "sid": "4g68nw6q",
  "sk": "taxon",
  "src": "legacy",
- "was": "melanoplus-sanguinipes"
+ "was": "melanoplus-sanguinipes",
+ "aboutFrom": {
+  "title": "Melanoplus sanguinipes",
+  "rev": 1368129604,
+  "at": "2026-12-18"
+ }
 }

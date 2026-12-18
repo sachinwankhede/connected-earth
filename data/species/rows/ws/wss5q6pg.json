@@ -9,5 +9,10 @@
  "sid": "wss5q6pg",
  "sk": "taxon",
  "src": "legacy",
- "was": "hypoxis-hirsuta"
+ "was": "hypoxis-hirsuta",
+ "aboutFrom": {
+  "title": "Hypoxis hirsuta",
+  "rev": 1390341279,
+  "at": "2026-12-18"
+ }
 }

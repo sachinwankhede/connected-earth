@@ -9,5 +9,10 @@
  "sid": "3b7ddnp9",
  "sk": "taxon",
  "src": "legacy",
- "was": "psammodynastes-pulverulentus"
+ "was": "psammodynastes-pulverulentus",
+ "aboutFrom": {
+  "title": "Common mock viper",
+  "rev": 1327802451,
+  "at": "2026-12-18"
+ }
 }

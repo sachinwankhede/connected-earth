@@ -9,5 +9,10 @@
  "sid": "rx2g8smw",
  "sk": "taxon",
  "src": "legacy",
- "was": "campephilus-magellanicus"
+ "was": "campephilus-magellanicus",
+ "aboutFrom": {
+  "title": "Magellanic woodpecker",
+  "rev": 1379904179,
+  "at": "2026-12-18"
+ }
 }

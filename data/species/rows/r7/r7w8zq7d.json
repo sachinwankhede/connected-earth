@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The red-crested cardinal is a passerine bird in the tanager family Thraupidae. Notwithstanding its similar name, this bird is not closely related to the true cardinal family Cardinalidae.",
- "was": "paroaria-coronata"
+ "was": "paroaria-coronata",
+ "aboutFrom": {
+  "title": "Paroaria coronata",
+  "rev": 1380558662,
+  "at": "2026-12-18"
+ }
 }

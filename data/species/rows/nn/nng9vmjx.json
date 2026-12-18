@@ -9,5 +9,10 @@
  "sid": "nng9vmjx",
  "sk": "taxon",
  "src": "legacy",
- "was": "sambucus-canadensis"
+ "was": "sambucus-canadensis",
+ "aboutFrom": {
+  "title": "Sambucus canadensis",
+  "rev": 1384838645,
+  "at": "2026-12-18"
+ }
 }

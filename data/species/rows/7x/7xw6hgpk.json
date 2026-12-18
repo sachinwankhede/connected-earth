@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Prosapia bicincta, the two-lined spittlebug, is a species of insect in the family Ischnorhinidae (formerly Cercopidae). Adults are black with two red or orange lines crossing the wings.",
- "was": "prosapia-bicincta"
+ "was": "prosapia-bicincta",
+ "aboutFrom": {
+  "title": "Prosapia bicincta",
+  "rev": 1292118668,
+  "at": "2026-12-18"
+ }
 }

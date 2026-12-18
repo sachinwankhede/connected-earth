@@ -9,5 +9,10 @@
  "sid": "znv8b66j",
  "sk": "taxon",
  "src": "legacy",
- "was": "lilium-philadelphicum"
+ "was": "lilium-philadelphicum",
+ "aboutFrom": {
+  "title": "Lilium philadelphicum",
+  "rev": 1341549915,
+  "at": "2026-12-18"
+ }
 }

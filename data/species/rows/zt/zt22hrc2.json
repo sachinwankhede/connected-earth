@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lithurgopsis apicalis, the orange-tipped woodborer, is a species of woodborer bee in the family Megachilidae.",
- "was": "lithurgopsis-apicalis"
+ "was": "lithurgopsis-apicalis",
+ "aboutFrom": {
+  "title": "Lithurgopsis apicalis",
+  "rev": 1320263811,
+  "at": "2026-12-18"
+ }
 }

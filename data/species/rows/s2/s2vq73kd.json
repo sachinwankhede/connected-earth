@@ -9,5 +9,10 @@
  "sid": "s2vq73kd",
  "sk": "taxon",
  "src": "legacy",
- "was": "isoberlinia-doka"
+ "was": "isoberlinia-doka",
+ "aboutFrom": {
+  "title": "Isoberlinia doka",
+  "rev": 1315071886,
+  "at": "2026-12-18"
+ }
 }

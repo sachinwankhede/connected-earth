@@ -9,5 +9,10 @@
  "sid": "t2zwrghm",
  "sk": "taxon",
  "src": "legacy",
- "was": "leptonychotes-weddellii"
+ "was": "leptonychotes-weddellii",
+ "aboutFrom": {
+  "title": "Weddell seal",
+  "rev": 1388869979,
+  "at": "2026-12-18"
+ }
 }

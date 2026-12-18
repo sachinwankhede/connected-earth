@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Berchemia scandens, commonly called supplejack, Alabama supplejack, Carolina supplejack, and American rattan, is a woody vine in the buckthorn family native to the southeastern United States.",
- "was": "berchemia-scandens"
+ "was": "berchemia-scandens",
+ "aboutFrom": {
+  "title": "Berchemia scandens",
+  "rev": 1381898431,
+  "at": "2026-12-18"
+ }
 }

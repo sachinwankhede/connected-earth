@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rubus allegheniensis is a North American species of highbush blackberry. It is commonly known as Allegheny blackberry.",
- "was": "rubus-allegheniensis"
+ "was": "rubus-allegheniensis",
+ "aboutFrom": {
+  "title": "Rubus allegheniensis",
+  "rev": 1354838642,
+  "at": "2026-12-18"
+ }
 }

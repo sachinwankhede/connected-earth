@@ -9,5 +9,10 @@
  "sid": "f73p72td",
  "sk": "taxon",
  "src": "legacy",
- "was": "allium-tolmiei"
+ "was": "allium-tolmiei",
+ "aboutFrom": {
+  "title": "Allium tolmiei",
+  "rev": 1368732727,
+  "at": "2026-12-18"
+ }
 }

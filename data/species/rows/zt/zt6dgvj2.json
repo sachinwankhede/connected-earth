@@ -9,5 +9,10 @@
  "sid": "zt6dgvj2",
  "sk": "taxon",
  "src": "legacy",
- "was": "petromyzon-marinus"
+ "was": "petromyzon-marinus",
+ "aboutFrom": {
+  "title": "Sea lamprey",
+  "rev": 1389958661,
+  "at": "2026-12-18"
+ }
 }

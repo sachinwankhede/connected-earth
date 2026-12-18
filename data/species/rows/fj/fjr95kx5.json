@@ -9,5 +9,10 @@
  "sid": "fjr95kx5",
  "sk": "taxon",
  "src": "legacy",
- "was": "chiroxiphia-linearis"
+ "was": "chiroxiphia-linearis",
+ "aboutFrom": {
+  "title": "Long-tailed manakin",
+  "rev": 1380781691,
+  "at": "2026-12-18"
+ }
 }

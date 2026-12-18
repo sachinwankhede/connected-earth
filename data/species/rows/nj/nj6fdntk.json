@@ -9,5 +9,10 @@
  "sid": "nj6fdntk",
  "sk": "taxon",
  "src": "legacy",
- "was": "cymodocea-nodosa"
+ "was": "cymodocea-nodosa",
+ "aboutFrom": {
+  "title": "Cymodocea nodosa",
+  "rev": 1355332626,
+  "at": "2026-12-18"
+ }
 }

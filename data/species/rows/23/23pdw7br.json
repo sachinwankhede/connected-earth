@@ -10,5 +10,10 @@
  "sid": "23pdw7br",
  "sk": "taxon",
  "src": "legacy",
- "was": "trachypithecus-hatinhensis"
+ "was": "trachypithecus-hatinhensis",
+ "aboutFrom": {
+  "title": "Hatinh langur",
+  "rev": 1356935971,
+  "at": "2026-12-18"
+ }
 }

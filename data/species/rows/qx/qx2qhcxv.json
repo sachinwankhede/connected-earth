@@ -9,5 +9,10 @@
  "sid": "qx2qhcxv",
  "sk": "taxon",
  "src": "legacy",
- "was": "gorilla-gorilla-gorilla"
+ "was": "gorilla-gorilla-gorilla",
+ "aboutFrom": {
+  "title": "Western lowland gorilla",
+  "rev": 1386490594,
+  "at": "2026-12-18"
+ }
 }

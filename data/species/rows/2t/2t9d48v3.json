@@ -9,5 +9,10 @@
  "sid": "2t9d48v3",
  "sk": "taxon",
  "src": "legacy",
- "was": "trachypithecus-geei"
+ "was": "trachypithecus-geei",
+ "aboutFrom": {
+  "title": "Golden langur",
+  "rev": 1389247988,
+  "at": "2026-12-18"
+ }
 }

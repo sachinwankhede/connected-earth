@@ -9,5 +9,10 @@
  "sid": "gn4xtgr2",
  "sk": "taxon",
  "src": "legacy",
- "was": "trachypithecus-obscurus"
+ "was": "trachypithecus-obscurus",
+ "aboutFrom": {
+  "title": "Dusky leaf monkey",
+  "rev": 1387807144,
+  "at": "2026-12-18"
+ }
 }

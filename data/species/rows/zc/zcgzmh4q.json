@@ -10,5 +10,10 @@
  "sid": "zcgzmh4q",
  "sk": "taxon",
  "src": "legacy",
- "was": "brosimum-alicastrum"
+ "was": "brosimum-alicastrum",
+ "aboutFrom": {
+  "title": "Brosimum alicastrum",
+  "rev": 1389948639,
+  "at": "2026-12-18"
+ }
 }

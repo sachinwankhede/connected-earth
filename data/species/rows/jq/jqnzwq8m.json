@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "vulpes-vulpes-necator"
+ "was": "vulpes-vulpes-necator",
+ "aboutFrom": {
+  "title": "Sierra Nevada red fox",
+  "rev": 1391413756,
+  "at": "2026-12-18"
+ }
 }

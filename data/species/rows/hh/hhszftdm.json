@@ -9,5 +9,10 @@
  "sid": "hhszftdm",
  "sk": "taxon",
  "src": "legacy",
- "was": "buteo-swainsoni"
+ "was": "buteo-swainsoni",
+ "aboutFrom": {
+  "title": "Buteo swainsoni",
+  "rev": 1386349102,
+  "at": "2026-12-18"
+ }
 }

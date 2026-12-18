@@ -9,5 +9,10 @@
  "sid": "89242wjc",
  "sk": "taxon",
  "src": "legacy",
- "was": "empetrum-nigrum"
+ "was": "empetrum-nigrum",
+ "aboutFrom": {
+  "title": "Empetrum nigrum",
+  "rev": 1377682193,
+  "at": "2026-12-18"
+ }
 }

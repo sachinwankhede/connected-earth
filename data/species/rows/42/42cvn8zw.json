@@ -9,5 +9,10 @@
  "sid": "42cvn8zw",
  "sk": "taxon",
  "src": "legacy",
- "was": "colobus-satanas"
+ "was": "colobus-satanas",
+ "aboutFrom": {
+  "title": "Black colobus",
+  "rev": 1390101372,
+  "at": "2026-12-18"
+ }
 }

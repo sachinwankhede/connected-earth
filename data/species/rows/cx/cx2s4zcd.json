@@ -9,5 +9,10 @@
  "sid": "cx2s4zcd",
  "sk": "taxon",
  "src": "legacy",
- "was": "scirpus-cyperinus"
+ "was": "scirpus-cyperinus",
+ "aboutFrom": {
+  "title": "Scirpus cyperinus",
+  "rev": 1230322342,
+  "at": "2026-12-18"
+ }
 }

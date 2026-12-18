@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The scarlet tanager is a medium-sized American songbird in the cardinal family (Cardinalidae).",
- "was": "piranga-olivacea"
+ "was": "piranga-olivacea",
+ "aboutFrom": {
+  "title": "Piranga olivacea",
+  "rev": 1380704172,
+  "at": "2026-12-18"
+ }
 }

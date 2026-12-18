@@ -9,5 +9,10 @@
  "sid": "w6t9x4jh",
  "sk": "taxon",
  "src": "legacy",
- "was": "enhydris-enhydris"
+ "was": "enhydris-enhydris",
+ "aboutFrom": {
+  "title": "Enhydris enhydris",
+  "rev": 1376464741,
+  "at": "2026-12-18"
+ }
 }

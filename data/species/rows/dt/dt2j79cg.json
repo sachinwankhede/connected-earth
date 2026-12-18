@@ -9,5 +9,10 @@
  "sid": "dt2j79cg",
  "sk": "taxon",
  "src": "legacy",
- "was": "cecropia-schreberiana"
+ "was": "cecropia-schreberiana",
+ "aboutFrom": {
+  "title": "Cecropia schreberiana",
+  "rev": 1332699950,
+  "at": "2026-12-18"
+ }
 }

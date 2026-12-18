@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Hypericum tetrapetalum, the fourpetal St. Johnswort, is a species of flowering plant in the St.",
- "was": "hypericum-tetrapetalum"
+ "was": "hypericum-tetrapetalum",
+ "aboutFrom": {
+  "title": "Hypericum tetrapetalum",
+  "rev": 1316484092,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "gtv6qcsr",
  "sk": "taxon",
  "src": "legacy",
- "was": "rattus-rattus"
+ "was": "rattus-rattus",
+ "aboutFrom": {
+  "title": "Black rat",
+  "rev": 1387274421,
+  "at": "2026-12-18"
+ }
 }

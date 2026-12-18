@@ -9,5 +9,10 @@
  "sid": "3rcrnnxw",
  "sk": "taxon",
  "src": "legacy",
- "was": "caracara-plancus"
+ "was": "caracara-plancus",
+ "aboutFrom": {
+  "title": "Southern crested caracara",
+  "rev": 1379390434,
+  "at": "2026-12-18"
+ }
 }

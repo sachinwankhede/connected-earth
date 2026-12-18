@@ -9,5 +9,10 @@
  "sid": "54prx2hd",
  "sk": "taxon",
  "src": "legacy",
- "was": "eolophus-roseicapilla"
+ "was": "eolophus-roseicapilla",
+ "aboutFrom": {
+  "title": "Galah",
+  "rev": 1384558049,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Corydalis aurea, also known as scrambled eggs, golden smoke, or golden corydalis, is a flowering plant in the poppy family (Papaveraceae).",
- "was": "corydalis-aurea"
+ "was": "corydalis-aurea",
+ "aboutFrom": {
+  "title": "Corydalis aurea",
+  "rev": 1381727277,
+  "at": "2026-12-18"
+ }
 }

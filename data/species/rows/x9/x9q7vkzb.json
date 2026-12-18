@@ -10,5 +10,10 @@
  "src": "legacy",
  "about": "Salix drummondiana is a species of willow known by the common name Drummond's willow.",
  "stage": "pilot",
- "was": "salix-drummondiana"
+ "was": "salix-drummondiana",
+ "aboutFrom": {
+  "title": "Salix drummondiana",
+  "rev": 1322588256,
+  "at": "2026-12-18"
+ }
 }

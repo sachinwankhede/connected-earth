@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Celtis ehrenbergiana, called the desert hackberry or spiny hackberry, is a plant species that has long been called C. pallida by many authors, including in the \"Flora of North America\" database.",
- "was": "celtis-pallida"
+ "was": "celtis-pallida",
+ "aboutFrom": {
+  "title": "Celtis pallida",
+  "rev": 1321004651,
+  "at": "2026-12-18"
+ }
 }

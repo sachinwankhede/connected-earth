@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Sonchus arvensis, the field milk thistle, field sowthistle, perennial sow-thistle, corn sow thistle, dindle, gutweed, swine thistle, or tree sow thistle, is a species of flowering plant in the family…",
- "was": "sonchus-arvensis"
+ "was": "sonchus-arvensis",
+ "aboutFrom": {
+  "title": "Sonchus arvensis",
+  "rev": 1375071705,
+  "at": "2026-12-18"
+ }
 }

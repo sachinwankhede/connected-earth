@@ -10,5 +10,10 @@
  "sid": "dvjfs36n",
  "sk": "taxon",
  "about": "Lepidium flavum is a species of flowering plant in the mustard family known by the common name yellow pepperweed.",
- "was": "lepidium-flavum"
+ "was": "lepidium-flavum",
+ "aboutFrom": {
+  "title": "Lepidium flavum",
+  "rev": 1329742833,
+  "at": "2026-12-18"
+ }
 }

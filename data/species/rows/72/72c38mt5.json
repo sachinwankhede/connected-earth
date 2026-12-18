@@ -9,5 +9,10 @@
  "sid": "72c38mt5",
  "sk": "taxon",
  "src": "legacy",
- "was": "carex-tribuloides"
+ "was": "carex-tribuloides",
+ "aboutFrom": {
+  "title": "Carex tribuloides",
+  "rev": 1297837126,
+  "at": "2026-12-18"
+ }
 }

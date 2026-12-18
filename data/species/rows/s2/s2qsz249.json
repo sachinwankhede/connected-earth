@@ -9,5 +9,10 @@
  "sid": "s2qsz249",
  "sk": "taxon",
  "src": "legacy",
- "was": "polygonia-interrogationis"
+ "was": "polygonia-interrogationis",
+ "aboutFrom": {
+  "title": "Polygonia interrogationis",
+  "rev": 1382392856,
+  "at": "2026-12-18"
+ }
 }

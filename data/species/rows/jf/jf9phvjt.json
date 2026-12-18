@@ -9,5 +9,10 @@
  "sid": "jf9phvjt",
  "sk": "taxon",
  "src": "legacy",
- "was": "commelina-erecta"
+ "was": "commelina-erecta",
+ "aboutFrom": {
+  "title": "Commelina erecta",
+  "rev": 1364142602,
+  "at": "2026-12-18"
+ }
 }

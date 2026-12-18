@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Galium boreale or northern bedstraw is a species of perennial flowering plant in the family Rubiaceae.",
- "was": "galium-boreale"
+ "was": "galium-boreale",
+ "aboutFrom": {
+  "title": "Galium boreale",
+  "rev": 1306384135,
+  "at": "2026-12-18"
+ }
 }

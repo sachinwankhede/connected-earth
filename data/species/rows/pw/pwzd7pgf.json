@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Camassia quamash, commonly known as camas, kwetlal, small camas, common camas, common camash or quamash, is a perennial herb.",
- "was": "camassia-quamash"
+ "was": "camassia-quamash",
+ "aboutFrom": {
+  "title": "Camassia quamash",
+  "rev": 1378999194,
+  "at": "2026-12-18"
+ }
 }

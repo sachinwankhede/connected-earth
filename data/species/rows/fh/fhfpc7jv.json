@@ -9,5 +9,10 @@
  "sid": "fhfpc7jv",
  "sk": "taxon",
  "src": "legacy",
- "was": "apodemus-flavicollis"
+ "was": "apodemus-flavicollis",
+ "aboutFrom": {
+  "title": "Yellow-necked mouse",
+  "rev": 1323518524,
+  "at": "2026-12-18"
+ }
 }

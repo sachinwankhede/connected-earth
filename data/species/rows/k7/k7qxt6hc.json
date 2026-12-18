@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Crataegus macrosperma, the bigfruit hawthorn is a species of hawthorn native to most of the eastern United States and adjacent Canada, though uncommon at lower altitudes in the south.",
- "was": "crataegus-macrosperma"
+ "was": "crataegus-macrosperma",
+ "aboutFrom": {
+  "title": "Crataegus macrosperma",
+  "rev": 1313905773,
+  "at": "2026-12-18"
+ }
 }

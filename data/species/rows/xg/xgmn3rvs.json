@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ambrosia bidentata, the lanceleaf ragweed, is a North American species of plants in the family Asteraceae.",
- "was": "ambrosia-bidentata"
+ "was": "ambrosia-bidentata",
+ "aboutFrom": {
+  "title": "Ambrosia bidentata",
+  "rev": 1225972177,
+  "at": "2026-12-18"
+ }
 }

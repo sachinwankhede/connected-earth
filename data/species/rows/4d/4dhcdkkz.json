@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Spiraea tomentosa, commonly known as steeplebush, meadowsweet, or hardhack, or eastern hardhack, is a flowering plant native to the eastern United States and Canada.",
- "was": "spiraea-tomentosa"
+ "was": "spiraea-tomentosa",
+ "aboutFrom": {
+  "title": "Spiraea tomentosa",
+  "rev": 1306466199,
+  "at": "2026-12-18"
+ }
 }

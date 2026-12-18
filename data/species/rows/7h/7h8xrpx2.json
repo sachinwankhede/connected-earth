@@ -9,5 +9,10 @@
  "sid": "7h8xrpx2",
  "sk": "taxon",
  "src": "legacy",
- "was": "neofelis-nebulosa"
+ "was": "neofelis-nebulosa",
+ "aboutFrom": {
+  "title": "Clouded leopard",
+  "rev": 1391921051,
+  "at": "2026-12-18"
+ }
 }

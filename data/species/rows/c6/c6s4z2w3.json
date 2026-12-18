@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Oenothera serrulata is a species of flowering plant in the Onagraceae known by the common name yellow sundrops.",
- "was": "oenothera-serrulata"
+ "was": "oenothera-serrulata",
+ "aboutFrom": {
+  "title": "Oenothera serrulata",
+  "rev": 1323299954,
+  "at": "2026-12-18"
+ }
 }

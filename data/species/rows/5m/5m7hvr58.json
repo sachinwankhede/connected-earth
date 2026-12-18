@@ -9,5 +9,10 @@
  "sk": "group",
  "src": "legacy",
  "was": "moschus",
- "about": "Musk deer can refer to any one, or all seven, of the species that make up Moschus, the only extant genus of the family Moschidae."
+ "about": "Musk deer can refer to any one, or all seven, of the species that make up Moschus, the only extant genus of the family Moschidae.",
+ "aboutFrom": {
+  "title": "Musk deer",
+  "rev": 1387272106,
+  "at": "2026-12-18"
+ }
 }

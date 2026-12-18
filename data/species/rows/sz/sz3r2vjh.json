@@ -9,5 +9,10 @@
  "sid": "sz3r2vjh",
  "sk": "taxon",
  "src": "legacy",
- "was": "cricetomys-gambianus"
+ "was": "cricetomys-gambianus",
+ "aboutFrom": {
+  "title": "Gambian pouched rat",
+  "rev": 1378303407,
+  "at": "2026-12-18"
+ }
 }

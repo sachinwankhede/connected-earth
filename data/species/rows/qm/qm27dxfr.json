@@ -9,5 +9,10 @@
  "sid": "qm27dxfr",
  "sk": "taxon",
  "src": "legacy",
- "was": "stetsonia-coryne"
+ "was": "stetsonia-coryne",
+ "aboutFrom": {
+  "title": "Stetsonia coryne",
+  "rev": 1315190546,
+  "at": "2026-12-18"
+ }
 }

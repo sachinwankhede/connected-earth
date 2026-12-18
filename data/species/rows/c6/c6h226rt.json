@@ -9,5 +9,10 @@
  "sid": "c6h226rt",
  "sk": "taxon",
  "src": "legacy",
- "was": "empetrum-rubrum"
+ "was": "empetrum-rubrum",
+ "aboutFrom": {
+  "title": "Empetrum rubrum",
+  "rev": 1329731484,
+  "at": "2026-12-18"
+ }
 }

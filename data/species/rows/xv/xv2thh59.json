@@ -10,5 +10,10 @@
  "sid": "xv2thh59",
  "sk": "taxon",
  "src": "legacy",
- "was": "barringtonia-acutangula"
+ "was": "barringtonia-acutangula",
+ "aboutFrom": {
+  "title": "Barringtonia acutangula",
+  "rev": 1373853418,
+  "at": "2026-12-18"
+ }
 }

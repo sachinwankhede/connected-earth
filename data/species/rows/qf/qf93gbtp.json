@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ceanothus papillosus, the wartleaf ceanothus, is a species of plant in the genus Ceanothus.",
- "was": "ceanothus-papillosus"
+ "was": "ceanothus-papillosus",
+ "aboutFrom": {
+  "title": "Ceanothus papillosus",
+  "rev": 1297837313,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "zc9p5ntv",
  "sk": "taxon",
  "src": "legacy",
- "was": "pringlea-antiscorbutica"
+ "was": "pringlea-antiscorbutica",
+ "aboutFrom": {
+  "title": "Kerguelen cabbage",
+  "rev": 1379256236,
+  "at": "2026-12-18"
+ }
 }

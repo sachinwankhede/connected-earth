@@ -9,5 +9,10 @@
  "sid": "kh4sd472",
  "sk": "taxon",
  "src": "legacy",
- "was": "merops-bulocki"
+ "was": "merops-bulocki",
+ "aboutFrom": {
+  "title": "Red-throated bee-eater",
+  "rev": 1339390676,
+  "at": "2026-12-18"
+ }
 }

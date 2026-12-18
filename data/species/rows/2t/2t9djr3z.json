@@ -9,5 +9,10 @@
  "sid": "2t9djr3z",
  "sk": "taxon",
  "src": "legacy",
- "was": "tillandsia-usneoides"
+ "was": "tillandsia-usneoides",
+ "aboutFrom": {
+  "title": "Tillandsia usneoides",
+  "rev": 1390341747,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "cvm8ddxk",
  "sk": "taxon",
  "src": "legacy",
- "was": "abies-fraseri"
+ "was": "abies-fraseri",
+ "aboutFrom": {
+  "title": "Abies fraseri",
+  "rev": 1390848268,
+  "at": "2026-12-18"
+ }
 }

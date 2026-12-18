@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Pinus monophylla, the single-leaf pinyon, (alternatively spelled piñon) is a pine in the pinyon pine group, native to North America.",
- "was": "pinus-monophylla"
+ "was": "pinus-monophylla",
+ "aboutFrom": {
+  "title": "Pinus monophylla",
+  "rev": 1390600526,
+  "at": "2026-12-18"
+ }
 }

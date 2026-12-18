@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The golden-mantled ground squirrel is a ground squirrel native to western North America.",
- "was": "callospermophilus-lateralis"
+ "was": "callospermophilus-lateralis",
+ "aboutFrom": {
+  "title": "Callospermophilus lateralis",
+  "rev": 1389907531,
+  "at": "2026-12-18"
+ }
 }

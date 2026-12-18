@@ -9,5 +9,10 @@
  "sid": "qwnbgcsf",
  "sk": "taxon",
  "src": "legacy",
- "was": "peromyscus-boylii"
+ "was": "peromyscus-boylii",
+ "aboutFrom": {
+  "title": "Peromyscus boylii",
+  "rev": 1380759019,
+  "at": "2026-12-18"
+ }
 }

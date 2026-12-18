@@ -9,5 +9,10 @@
  "sid": "jc8njjhr",
  "sk": "taxon",
  "src": "legacy",
- "was": "purshia-tridentata"
+ "was": "purshia-tridentata",
+ "aboutFrom": {
+  "title": "Purshia tridentata",
+  "rev": 1385050319,
+  "at": "2026-12-18"
+ }
 }

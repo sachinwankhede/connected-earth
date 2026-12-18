@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Quercus georgiana, the Georgia oak or Stone Mountain oak, is a rare deciduous red oak, native to the southeastern United States.",
- "was": "quercus-georgiana"
+ "was": "quercus-georgiana",
+ "aboutFrom": {
+  "title": "Quercus georgiana",
+  "rev": 1314590549,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "sphingidae",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Sphingidae",
+  "rev": 1390251216,
+  "at": "2026-12-18"
+ }
 }

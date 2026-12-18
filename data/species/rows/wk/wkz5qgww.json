@@ -9,5 +9,10 @@
  "sid": "wkz5qgww",
  "sk": "taxon",
  "src": "legacy",
- "was": "carex-pellita"
+ "was": "carex-pellita",
+ "aboutFrom": {
+  "title": "Carex pellita",
+  "rev": 1297891218,
+  "at": "2026-12-18"
+ }
 }

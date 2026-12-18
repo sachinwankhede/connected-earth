@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Quercus vaseyana is a species of tree in the beech family Fagaceae. It is native to northern Mexico and the U.S. state of Texas.",
- "was": "quercus-vaseyana"
+ "was": "quercus-vaseyana",
+ "aboutFrom": {
+  "title": "Quercus vaseyana",
+  "rev": 1390340729,
+  "at": "2026-12-18"
+ }
 }

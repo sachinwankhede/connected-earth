@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "tenrecidae",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Tenrec",
+  "rev": 1388847032,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lycopodiella appressa, commonly known as southern bog clubmoss, is a species of clubmoss. It is native to eastern North America, including Cuba and the West Indies.",
- "was": "lycopodiella-appressa"
+ "was": "lycopodiella-appressa",
+ "aboutFrom": {
+  "title": "Lycopodiella appressa",
+  "rev": 1327567796,
+  "at": "2026-12-18"
+ }
 }

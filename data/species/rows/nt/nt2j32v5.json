@@ -9,5 +9,10 @@
  "sid": "nt2j32v5",
  "sk": "taxon",
  "src": "legacy",
- "was": "pilosella-aurantiaca"
+ "was": "pilosella-aurantiaca",
+ "aboutFrom": {
+  "title": "Pilosella aurantiaca",
+  "rev": 1380363296,
+  "at": "2026-12-18"
+ }
 }

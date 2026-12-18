@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Euphorbia maculata, known as spotted spurge, prostrate spurge, milk purslane, or spotted sandmat, is a fast-growing annual plant in the family Euphorbiaceae.",
- "was": "euphorbia-maculata"
+ "was": "euphorbia-maculata",
+ "aboutFrom": {
+  "title": "Euphorbia maculata",
+  "rev": 1381077912,
+  "at": "2026-12-18"
+ }
 }

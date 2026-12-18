@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Dianthidium simile is a species of leafcutter, mason, and resin bees in the family Megachilidae. It is found in North America.",
- "was": "dianthidium-simile"
+ "was": "dianthidium-simile",
+ "aboutFrom": {
+  "title": "Dianthidium simile",
+  "rev": 1171983875,
+  "at": "2026-12-18"
+ }
 }

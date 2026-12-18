@@ -9,5 +9,10 @@
  "sid": "8m86hqhj",
  "sk": "taxon",
  "src": "legacy",
- "was": "turdus-migratorius"
+ "was": "turdus-migratorius",
+ "aboutFrom": {
+  "title": "Turdus migratorius",
+  "rev": 1390435995,
+  "at": "2026-12-18"
+ }
 }

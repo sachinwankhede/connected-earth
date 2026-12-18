@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Passiflora lutea, commonly known as yellow passionflower, is a flowering perennial vine in the family Passifloraceae, native to the central and eastern United States.",
- "was": "passiflora-lutea"
+ "was": "passiflora-lutea",
+ "aboutFrom": {
+  "title": "Passiflora lutea",
+  "rev": 1376200381,
+  "at": "2026-12-18"
+ }
 }

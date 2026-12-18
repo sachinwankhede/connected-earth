@@ -9,5 +9,10 @@
  "sid": "h6gj764f",
  "sk": "taxon",
  "src": "legacy",
- "was": "columba-arquatrix"
+ "was": "columba-arquatrix",
+ "aboutFrom": {
+  "title": "Rameron pigeon",
+  "rev": 1385826687,
+  "at": "2026-12-18"
+ }
 }

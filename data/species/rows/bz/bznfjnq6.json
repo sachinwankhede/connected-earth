@@ -11,5 +11,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "macrocystis",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Giant kelp",
+  "rev": 1387654755,
+  "at": "2026-12-18"
+ }
 }

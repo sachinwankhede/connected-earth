@@ -9,5 +9,10 @@
  "sid": "fgt9h7x5",
  "sk": "taxon",
  "src": "legacy",
- "was": "juglans-regia"
+ "was": "juglans-regia",
+ "aboutFrom": {
+  "title": "Juglans regia",
+  "rev": 1392020758,
+  "at": "2026-12-18"
+ }
 }

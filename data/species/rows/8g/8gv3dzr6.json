@@ -9,5 +9,10 @@
  "sid": "8gv3dzr6",
  "sk": "taxon",
  "src": "legacy",
- "was": "cercocebus-atys"
+ "was": "cercocebus-atys",
+ "aboutFrom": {
+  "title": "Sooty mangabey",
+  "rev": 1380254062,
+  "at": "2026-12-18"
+ }
 }

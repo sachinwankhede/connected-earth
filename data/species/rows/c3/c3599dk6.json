@@ -9,5 +9,10 @@
  "sid": "c3599dk6",
  "sk": "taxon",
  "src": "legacy",
- "was": "python-sebae"
+ "was": "python-sebae",
+ "aboutFrom": {
+  "title": "African rock python",
+  "rev": 1391031294,
+  "at": "2026-12-18"
+ }
 }

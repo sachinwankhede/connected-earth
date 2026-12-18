@@ -9,5 +9,10 @@
  "sid": "8sgc737c",
  "sk": "taxon",
  "src": "legacy",
- "was": "juncus-maritimus"
+ "was": "juncus-maritimus",
+ "aboutFrom": {
+  "title": "Juncus maritimus",
+  "rev": 1297708497,
+  "at": "2026-12-18"
+ }
 }

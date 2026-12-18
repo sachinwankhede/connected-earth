@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "saussurea",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Saussurea",
+  "rev": 1386646043,
+  "at": "2026-12-18"
+ }
 }

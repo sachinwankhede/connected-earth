@@ -9,5 +9,10 @@
  "sid": "b9w84zcw",
  "sk": "taxon",
  "src": "legacy",
- "was": "dryolimnas-cuvieri"
+ "was": "dryolimnas-cuvieri",
+ "aboutFrom": {
+  "title": "White-throated rail",
+  "rev": 1371006285,
+  "at": "2026-12-18"
+ }
 }

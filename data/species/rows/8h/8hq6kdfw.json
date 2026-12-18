@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Pedicularis lanceolata, the swamp lousewort, is a species of flowering plant native to the Midwestern and Northeastern United States and southern Canada.",
- "was": "pedicularis-lanceolata"
+ "was": "pedicularis-lanceolata",
+ "aboutFrom": {
+  "title": "Pedicularis lanceolata",
+  "rev": 1144783670,
+  "at": "2026-12-18"
+ }
 }

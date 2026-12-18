@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Pluchea sericea, commonly called arrowweed or cachanilla (Mexico), is a rhizomatous evergreen shrub of riparian areas in the lower Sonoran Desert and surrounding areas.",
- "was": "pluchea-sericea"
+ "was": "pluchea-sericea",
+ "aboutFrom": {
+  "title": "Pluchea sericea",
+  "rev": 1329041248,
+  "at": "2026-12-18"
+ }
 }

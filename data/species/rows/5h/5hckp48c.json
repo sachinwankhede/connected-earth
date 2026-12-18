@@ -9,5 +9,10 @@
  "sid": "5hckp48c",
  "sk": "taxon",
  "src": "legacy",
- "was": "pieris-rapae"
+ "was": "pieris-rapae",
+ "aboutFrom": {
+  "title": "Pieris rapae",
+  "rev": 1390719489,
+  "at": "2026-12-18"
+ }
 }

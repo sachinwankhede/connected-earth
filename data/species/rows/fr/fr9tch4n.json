@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Decodon verticillatus, the sole living species in the genus Decodon, is a flowering plant in the family Lythraceae. It is commonly known as waterwillow or swamp loosestrife.",
- "was": "decodon-verticillatus"
+ "was": "decodon-verticillatus",
+ "aboutFrom": {
+  "title": "Decodon verticillatus",
+  "rev": 1391422191,
+  "at": "2026-12-18"
+ }
 }

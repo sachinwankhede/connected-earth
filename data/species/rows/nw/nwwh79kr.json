@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Salix planifolia is a species of willow known by the common names planeleaf willow, diamondleaf willow, and tea-leafed willow.",
- "was": "salix-planifolia"
+ "was": "salix-planifolia",
+ "aboutFrom": {
+  "title": "Salix planifolia",
+  "rev": 1315179121,
+  "at": "2026-12-18"
+ }
 }

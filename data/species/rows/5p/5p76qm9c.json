@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Anthidium oblongatum, the oblong woolcarder bee, is a species of bee in the family Megachilidae, the leaf-cutter, carder, or mason bees.",
- "was": "anthidium-oblongatum"
+ "was": "anthidium-oblongatum",
+ "aboutFrom": {
+  "title": "Anthidium oblongatum",
+  "rev": 1355329884,
+  "at": "2026-12-18"
+ }
 }

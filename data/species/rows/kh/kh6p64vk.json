@@ -9,5 +9,10 @@
  "sid": "kh6p64vk",
  "sk": "taxon",
  "src": "legacy",
- "was": "lomatium-nudicaule"
+ "was": "lomatium-nudicaule",
+ "aboutFrom": {
+  "title": "Lomatium nudicaule",
+  "rev": 1354621761,
+  "at": "2026-12-18"
+ }
 }

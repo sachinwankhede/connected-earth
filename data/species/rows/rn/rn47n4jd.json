@@ -9,5 +9,10 @@
  "sid": "rn47n4jd",
  "sk": "taxon",
  "src": "legacy",
- "was": "polistes-dominula"
+ "was": "polistes-dominula",
+ "aboutFrom": {
+  "title": "Polistes dominula",
+  "rev": 1390804010,
+  "at": "2026-12-18"
+ }
 }

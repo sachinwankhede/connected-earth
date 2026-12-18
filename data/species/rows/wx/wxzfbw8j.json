@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The red-billed leiothrix is a member of the family Leiothrichidae, native to southern China and the Himalayas. Adults have bright red bills and a yellowish-white ring around their eyes.",
- "was": "leiothrix-lutea"
+ "was": "leiothrix-lutea",
+ "aboutFrom": {
+  "title": "Leiothrix lutea",
+  "rev": 1385815640,
+  "at": "2026-12-18"
+ }
 }

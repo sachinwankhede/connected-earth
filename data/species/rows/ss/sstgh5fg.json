@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Clinopodium coccineum, commonly known as scarlet calamint or red basil, is a evergreen perennial plant of the family Lamiaceae.",
- "was": "clinopodium-coccineum"
+ "was": "clinopodium-coccineum",
+ "aboutFrom": {
+  "title": "Clinopodium coccineum",
+  "rev": 1384798831,
+  "at": "2026-12-18"
+ }
 }

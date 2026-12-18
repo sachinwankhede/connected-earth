@@ -9,5 +9,10 @@
  "sid": "255pgj8h",
  "sk": "taxon",
  "src": "legacy",
- "was": "gaultheria-procumbens"
+ "was": "gaultheria-procumbens",
+ "aboutFrom": {
+  "title": "Gaultheria procumbens",
+  "rev": 1376725677,
+  "at": "2026-12-18"
+ }
 }

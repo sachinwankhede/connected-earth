@@ -9,5 +9,10 @@
  "sid": "vqcdr9qp",
  "sk": "taxon",
  "src": "legacy",
- "was": "heterohyrax-brucei"
+ "was": "heterohyrax-brucei",
+ "aboutFrom": {
+  "title": "Bush hyrax",
+  "rev": 1387147717,
+  "at": "2026-12-18"
+ }
 }

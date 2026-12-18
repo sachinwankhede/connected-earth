@@ -9,5 +9,10 @@
  "sid": "mq7qpv3f",
  "sk": "taxon",
  "src": "legacy",
- "was": "lymantria-dispar"
+ "was": "lymantria-dispar",
+ "aboutFrom": {
+  "title": "Spongy moth",
+  "rev": 1387312151,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex umbellata, the parasol sedge, is a species of flowering plant in the genus Carex, native to Canada and the central and eastern US, and introduced to the Dominican Republic.",
- "was": "carex-umbellata"
+ "was": "carex-umbellata",
+ "aboutFrom": {
+  "title": "Carex umbellata",
+  "rev": 1339186419,
+  "at": "2026-12-18"
+ }
 }

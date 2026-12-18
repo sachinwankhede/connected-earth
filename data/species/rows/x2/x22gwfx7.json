@@ -9,5 +9,10 @@
  "sid": "x22gwfx7",
  "sk": "taxon",
  "src": "legacy",
- "was": "strymon-melinus"
+ "was": "strymon-melinus",
+ "aboutFrom": {
+  "title": "Strymon melinus",
+  "rev": 1389698977,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Penstemon albidus, commonly known as white penstemon, white-flower beardtongue, or Red-Line Beardtongue is a very widespread perennial flower of the mixed-grass and shortgrass prairies.",
- "was": "penstemon-albidus"
+ "was": "penstemon-albidus",
+ "aboutFrom": {
+  "title": "Penstemon albidus",
+  "rev": 1374226575,
+  "at": "2026-12-18"
+ }
 }

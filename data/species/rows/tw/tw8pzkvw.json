@@ -9,5 +9,10 @@
  "sid": "tw8pzkvw",
  "sk": "taxon",
  "src": "legacy",
- "was": "rhus-glabra"
+ "was": "rhus-glabra",
+ "aboutFrom": {
+  "title": "Rhus glabra",
+  "rev": 1374481119,
+  "at": "2026-12-18"
+ }
 }

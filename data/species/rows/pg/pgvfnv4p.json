@@ -9,5 +9,10 @@
  "sid": "pgvfnv4p",
  "sk": "taxon",
  "src": "legacy",
- "was": "diospyros-mespiliformis"
+ "was": "diospyros-mespiliformis",
+ "aboutFrom": {
+  "title": "Diospyros mespiliformis",
+  "rev": 1345137221,
+  "at": "2026-12-18"
+ }
 }

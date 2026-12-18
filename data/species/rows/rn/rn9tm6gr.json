@@ -9,5 +9,10 @@
  "sid": "rn9tm6gr",
  "sk": "taxon",
  "src": "legacy",
- "was": "falco-sparverius"
+ "was": "falco-sparverius",
+ "aboutFrom": {
+  "title": "Falco sparverius",
+  "rev": 1387232066,
+  "at": "2026-12-18"
+ }
 }

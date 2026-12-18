@@ -9,5 +9,10 @@
  "sid": "f43nnkws",
  "sk": "taxon",
  "src": "legacy",
- "was": "piranga-rubra"
+ "was": "piranga-rubra",
+ "aboutFrom": {
+  "title": "Piranga rubra",
+  "rev": 1386484717,
+  "at": "2026-12-18"
+ }
 }

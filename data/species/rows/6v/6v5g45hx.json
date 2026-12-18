@@ -9,5 +9,10 @@
  "sid": "6v5g45hx",
  "sk": "taxon",
  "src": "legacy",
- "was": "thryothorus-ludovicianus"
+ "was": "thryothorus-ludovicianus",
+ "aboutFrom": {
+  "title": "Thryothorus ludovicianus",
+  "rev": 1390067864,
+  "at": "2026-12-18"
+ }
 }

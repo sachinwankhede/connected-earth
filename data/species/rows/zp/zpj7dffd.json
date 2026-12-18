@@ -9,5 +9,10 @@
  "sid": "zpj7dffd",
  "sk": "taxon",
  "src": "legacy",
- "was": "ribes-malvaceum"
+ "was": "ribes-malvaceum",
+ "aboutFrom": {
+  "title": "Ribes malvaceum",
+  "rev": 1270568871,
+  "at": "2026-12-18"
+ }
 }

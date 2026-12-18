@@ -9,5 +9,10 @@
  "sid": "dtx27fj6",
  "sk": "taxon",
  "src": "legacy",
- "was": "abies-fargesii"
+ "was": "abies-fargesii",
+ "aboutFrom": {
+  "title": "Abies fargesii",
+  "rev": 1339263325,
+  "at": "2026-12-18"
+ }
 }

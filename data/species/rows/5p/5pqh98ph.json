@@ -9,5 +9,10 @@
  "sid": "5pqh98ph",
  "sk": "taxon",
  "src": "legacy",
- "was": "mimosa-quadrivalvis"
+ "was": "mimosa-quadrivalvis",
+ "aboutFrom": {
+  "title": "Mimosa quadrivalvis",
+  "rev": 1359937435,
+  "at": "2026-12-18"
+ }
 }

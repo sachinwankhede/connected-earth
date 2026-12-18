@@ -9,5 +9,10 @@
  "sid": "47jpgg7f",
  "sk": "taxon",
  "src": "legacy",
- "was": "tockus-deckeni"
+ "was": "tockus-deckeni",
+ "aboutFrom": {
+  "title": "Von der Decken's hornbill",
+  "rev": 1376375898,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "wpk74f2h",
  "sk": "taxon",
  "src": "legacy",
- "was": "stenocereus-thurberi"
+ "was": "stenocereus-thurberi",
+ "aboutFrom": {
+  "title": "Stenocereus thurberi",
+  "rev": 1361901103,
+  "at": "2026-12-18"
+ }
 }

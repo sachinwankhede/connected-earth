@@ -9,5 +9,10 @@
  "sid": "3k4j7k3r",
  "sk": "taxon",
  "src": "legacy",
- "was": "machaeranthera-tanacetifolia"
+ "was": "machaeranthera-tanacetifolia",
+ "aboutFrom": {
+  "title": "Machaeranthera tanacetifolia",
+  "rev": 1297845139,
+  "at": "2026-12-18"
+ }
 }

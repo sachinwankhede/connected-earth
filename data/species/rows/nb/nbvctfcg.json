@@ -9,5 +9,10 @@
  "sid": "nbvctfcg",
  "sk": "taxon",
  "src": "legacy",
- "was": "naja-arabica"
+ "was": "naja-arabica",
+ "aboutFrom": {
+  "title": "Arabian cobra",
+  "rev": 1354871865,
+  "at": "2026-12-18"
+ }
 }

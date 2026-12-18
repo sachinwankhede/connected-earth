@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 2,
  "was": "streptopelia-semitorquata",
- "wiki": "Streptopelia semitorquata"
+ "wiki": "Streptopelia semitorquata",
+ "aboutFrom": {
+  "title": "Streptopelia semitorquata",
+  "rev": 1389577701,
+  "at": "2026-12-18"
+ }
 }

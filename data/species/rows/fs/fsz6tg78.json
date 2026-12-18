@@ -9,5 +9,10 @@
  "sid": "fsz6tg78",
  "sk": "taxon",
  "src": "legacy",
- "was": "bothrops-asper"
+ "was": "bothrops-asper",
+ "aboutFrom": {
+  "title": "Bothrops asper",
+  "rev": 1385847640,
+  "at": "2026-12-18"
+ }
 }

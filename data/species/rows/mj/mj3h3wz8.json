@@ -9,5 +9,10 @@
  "sid": "mj3h3wz8",
  "sk": "taxon",
  "src": "legacy",
- "was": "melanoplus-bivittatus"
+ "was": "melanoplus-bivittatus",
+ "aboutFrom": {
+  "title": "Melanoplus bivittatus",
+  "rev": 1375313591,
+  "at": "2026-12-18"
+ }
 }

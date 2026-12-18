@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rhus virens is a species of flowering plant in the mango family, Anacardiaceae, that is native to Arizona, southern New Mexico, and Texas in the United States as well as northern and central Mexico…",
- "was": "rhus-virens"
+ "was": "rhus-virens",
+ "aboutFrom": {
+  "title": "Rhus virens",
+  "rev": 1389905810,
+  "at": "2026-12-18"
+ }
 }

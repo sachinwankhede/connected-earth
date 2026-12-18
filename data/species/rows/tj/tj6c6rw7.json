@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Cirsium occidentale, with the common name cobweb thistle or cobwebby thistle, is a North American species of thistle in the family Asteraceae.",
- "was": "cirsium-occidentale"
+ "was": "cirsium-occidentale",
+ "aboutFrom": {
+  "title": "Cirsium occidentale",
+  "rev": 1385997203,
+  "at": "2026-12-18"
+ }
 }

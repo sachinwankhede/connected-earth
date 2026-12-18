@@ -9,5 +9,10 @@
  "sid": "v97tsjrb",
  "sk": "taxon",
  "src": "legacy",
- "was": "trifolium-alpinum"
+ "was": "trifolium-alpinum",
+ "aboutFrom": {
+  "title": "Trifolium alpinum",
+  "rev": 1369105734,
+  "at": "2026-12-18"
+ }
 }

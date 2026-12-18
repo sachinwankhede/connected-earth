@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Stachys chamissonis is a species of flowering plant in the mint family known by the common name coastal hedgenettle.",
- "was": "stachys-chamissonis"
+ "was": "stachys-chamissonis",
+ "aboutFrom": {
+  "title": "Stachys chamissonis",
+  "rev": 1242427643,
+  "at": "2026-12-18"
+ }
 }

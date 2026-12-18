@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "quercus",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Quercus",
+  "rev": 1392068274,
+  "at": "2026-12-18"
+ }
 }

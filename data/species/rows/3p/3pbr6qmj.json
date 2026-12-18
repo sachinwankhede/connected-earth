@@ -9,5 +9,10 @@
  "sid": "3pbr6qmj",
  "sk": "taxon",
  "src": "legacy",
- "was": "viburnum-acerifolium"
+ "was": "viburnum-acerifolium",
+ "aboutFrom": {
+  "title": "Viburnum acerifolium",
+  "rev": 1326370510,
+  "at": "2026-12-18"
+ }
 }

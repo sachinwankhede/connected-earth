@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Oenothera cinerea, the woolly beeblossom or High Plains beeblossom, is a species of flowering plant in the family Onagraceae.",
- "was": "oenothera-cinerea"
+ "was": "oenothera-cinerea",
+ "aboutFrom": {
+  "title": "Oenothera cinerea",
+  "rev": 1320441518,
+  "at": "2026-12-18"
+ }
 }

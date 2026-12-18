@@ -9,5 +9,10 @@
  "sid": "rwjfzvsr",
  "sk": "taxon",
  "src": "legacy",
- "was": "potentilla-supina"
+ "was": "potentilla-supina",
+ "aboutFrom": {
+  "title": "Potentilla supina",
+  "rev": 1314538934,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "m96gmzc9",
  "sk": "taxon",
  "src": "legacy",
- "was": "rhus-integrifolia"
+ "was": "rhus-integrifolia",
+ "aboutFrom": {
+  "title": "Rhus integrifolia",
+  "rev": 1335564273,
+  "at": "2026-12-18"
+ }
 }

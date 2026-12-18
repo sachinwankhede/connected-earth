@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex gravida, also known as heavy-fruited sedge, heavy sedge or long-awned bracted sedge, is a tussock-forming species of perennial sedge in the family Cyperaceae.",
- "was": "carex-gravida"
+ "was": "carex-gravida",
+ "aboutFrom": {
+  "title": "Carex gravida",
+  "rev": 1295848612,
+  "at": "2026-12-18"
+ }
 }

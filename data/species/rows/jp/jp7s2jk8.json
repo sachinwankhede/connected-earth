@@ -10,5 +10,10 @@
  "sid": "jp7s2jk8",
  "sk": "taxon",
  "src": "legacy",
- "was": "dracaena-cinnabari"
+ "was": "dracaena-cinnabari",
+ "aboutFrom": {
+  "title": "Dracaena cinnabari",
+  "rev": 1391447452,
+  "at": "2026-12-18"
+ }
 }

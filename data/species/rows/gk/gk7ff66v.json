@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Acer glabrum is a species of maple native to western North America, from southeastern Alaska, British Columbia and western Alberta, east to western Nebraska, and south through Washington, Oregon,…",
- "was": "acer-glabrum"
+ "was": "acer-glabrum",
+ "aboutFrom": {
+  "title": "Acer glabrum",
+  "rev": 1383068162,
+  "at": "2026-12-18"
+ }
 }

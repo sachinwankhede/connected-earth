@@ -9,5 +9,10 @@
  "sid": "trcz5ghn",
  "sk": "taxon",
  "src": "legacy",
- "was": "tsuga-canadensis"
+ "was": "tsuga-canadensis",
+ "aboutFrom": {
+  "title": "Tsuga canadensis",
+  "rev": 1378829551,
+  "at": "2026-12-18"
+ }
 }

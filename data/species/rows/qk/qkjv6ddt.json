@@ -9,5 +9,10 @@
  "sid": "qkjv6ddt",
  "sk": "taxon",
  "src": "legacy",
- "was": "asplenium-platyneuron"
+ "was": "asplenium-platyneuron",
+ "aboutFrom": {
+  "title": "Asplenium platyneuron",
+  "rev": 1388727796,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Solidago ohioensis is a North American plant species in the family Asteraceae, called the Ohio goldenrod.",
- "was": "solidago-ohioensis"
+ "was": "solidago-ohioensis",
+ "aboutFrom": {
+  "title": "Solidago ohioensis",
+  "rev": 1323300155,
+  "at": "2026-12-18"
+ }
 }

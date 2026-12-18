@@ -9,5 +9,10 @@
  "sid": "23hzvzxb",
  "sk": "taxon",
  "src": "legacy",
- "was": "pogoniulus-bilineatus"
+ "was": "pogoniulus-bilineatus",
+ "aboutFrom": {
+  "title": "Yellow-rumped tinkerbird",
+  "rev": 1380729098,
+  "at": "2026-12-18"
+ }
 }

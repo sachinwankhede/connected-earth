@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The oak titmouse is a passerine bird in the tit family Paridae.",
- "was": "baeolophus-inornatus"
+ "was": "baeolophus-inornatus",
+ "aboutFrom": {
+  "title": "Baeolophus inornatus",
+  "rev": 1384891824,
+  "at": "2026-12-18"
+ }
 }

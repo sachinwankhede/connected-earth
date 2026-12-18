@@ -9,5 +9,10 @@
  "sid": "9wdck5nh",
  "sk": "taxon",
  "src": "legacy",
- "was": "diceros-bicornis"
+ "was": "diceros-bicornis",
+ "aboutFrom": {
+  "title": "Black rhinoceros",
+  "rev": 1387378830,
+  "at": "2026-12-18"
+ }
 }

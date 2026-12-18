@@ -9,5 +9,10 @@
  "sid": "fpk85jdr",
  "sk": "taxon",
  "src": "legacy",
- "was": "vaccinium-membranaceum"
+ "was": "vaccinium-membranaceum",
+ "aboutFrom": {
+  "title": "Vaccinium membranaceum",
+  "rev": 1389085064,
+  "at": "2026-12-18"
+ }
 }

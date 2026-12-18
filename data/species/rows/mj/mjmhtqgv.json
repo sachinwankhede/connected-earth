@@ -9,5 +9,10 @@
  "sid": "mjmhtqgv",
  "sk": "taxon",
  "src": "legacy",
- "was": "amsonia-tabernaemontana"
+ "was": "amsonia-tabernaemontana",
+ "aboutFrom": {
+  "title": "Amsonia tabernaemontana",
+  "rev": 1376199881,
+  "at": "2026-12-18"
+ }
 }

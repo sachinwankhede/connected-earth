@@ -9,5 +9,10 @@
  "sid": "867frs4c",
  "sk": "taxon",
  "src": "legacy",
- "was": "lupinus-sericeus"
+ "was": "lupinus-sericeus",
+ "aboutFrom": {
+  "title": "Lupinus sericeus",
+  "rev": 1391944477,
+  "at": "2026-12-18"
+ }
 }

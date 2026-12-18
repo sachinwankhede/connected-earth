@@ -9,5 +9,10 @@
  "sid": "cf2cg3cx",
  "sk": "taxon",
  "src": "legacy",
- "was": "acanthaster-planci"
+ "was": "acanthaster-planci",
+ "aboutFrom": {
+  "title": "Crown-of-thorns starfish",
+  "rev": 1389485634,
+  "at": "2026-12-18"
+ }
 }

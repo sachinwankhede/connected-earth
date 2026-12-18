@@ -9,5 +9,10 @@
  "sid": "vdhf89kz",
  "sk": "taxon",
  "src": "legacy",
- "was": "mustela-sibirica"
+ "was": "mustela-sibirica",
+ "aboutFrom": {
+  "title": "Siberian weasel",
+  "rev": 1362335581,
+  "at": "2026-12-18"
+ }
 }

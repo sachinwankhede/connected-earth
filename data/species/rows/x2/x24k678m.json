@@ -9,5 +9,10 @@
  "sid": "x24k678m",
  "sk": "taxon",
  "src": "legacy",
- "was": "vaccinium-ovatum"
+ "was": "vaccinium-ovatum",
+ "aboutFrom": {
+  "title": "Vaccinium ovatum",
+  "rev": 1383353021,
+  "at": "2026-12-18"
+ }
 }

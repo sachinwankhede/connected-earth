@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Phacelia stellaris is a rare species of flowering plant in the family Hydrophyllaceae, known by the common names star phacelia and Brand's phacelia.",
- "was": "phacelia-stellaris"
+ "was": "phacelia-stellaris",
+ "aboutFrom": {
+  "title": "Phacelia stellaris",
+  "rev": 1329231605,
+  "at": "2026-12-18"
+ }
 }

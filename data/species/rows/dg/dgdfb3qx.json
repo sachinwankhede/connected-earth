@@ -9,5 +9,10 @@
  "sid": "dgdfb3qx",
  "sk": "taxon",
  "src": "legacy",
- "was": "cercocarpus-montanus"
+ "was": "cercocarpus-montanus",
+ "aboutFrom": {
+  "title": "Cercocarpus montanus",
+  "rev": 1381304448,
+  "at": "2026-12-18"
+ }
 }

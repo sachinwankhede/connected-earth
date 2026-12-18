@@ -9,5 +9,10 @@
  "sid": "pc3dchkz",
  "sk": "taxon",
  "src": "legacy",
- "was": "calocedrus-decurrens"
+ "was": "calocedrus-decurrens",
+ "aboutFrom": {
+  "title": "Calocedrus decurrens",
+  "rev": 1378662473,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "vv8cksrd",
  "sk": "taxon",
  "src": "legacy",
- "was": "sceloporus-grammicus"
+ "was": "sceloporus-grammicus",
+ "aboutFrom": {
+  "title": "Sceloporus grammicus",
+  "rev": 1370164672,
+  "at": "2026-12-18"
+ }
 }

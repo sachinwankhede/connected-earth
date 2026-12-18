@@ -10,5 +10,10 @@
  "sid": "97nprhjp",
  "sk": "taxon",
  "src": "legacy",
- "was": "semnopithecus-vetulus"
+ "was": "semnopithecus-vetulus",
+ "aboutFrom": {
+  "title": "Purple-faced langur",
+  "rev": 1388554717,
+  "at": "2026-12-18"
+ }
 }

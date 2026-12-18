@@ -9,5 +9,10 @@
  "sid": "z975scs5",
  "sk": "taxon",
  "src": "legacy",
- "was": "allocasuarina-decaisneana"
+ "was": "allocasuarina-decaisneana",
+ "aboutFrom": {
+  "title": "Allocasuarina decaisneana",
+  "rev": 1364580241,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "bn75m7hz",
  "sk": "taxon",
  "src": "legacy",
- "was": "cathartes-aura"
+ "was": "cathartes-aura",
+ "aboutFrom": {
+  "title": "Cathartes aura",
+  "rev": 1391464459,
+  "at": "2026-12-18"
+ }
 }

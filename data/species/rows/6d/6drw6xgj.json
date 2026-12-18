@@ -9,5 +9,10 @@
  "sid": "6drw6xgj",
  "sk": "taxon",
  "src": "legacy",
- "was": "pseudoroegneria-spicata"
+ "was": "pseudoroegneria-spicata",
+ "aboutFrom": {
+  "title": "Bluebunch wheatgrass",
+  "rev": 1388142999,
+  "at": "2026-12-18"
+ }
 }

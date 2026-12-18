@@ -9,5 +9,10 @@
  "sid": "wg3j3sc8",
  "sk": "taxon",
  "src": "legacy",
- "was": "trifolium-repens"
+ "was": "trifolium-repens",
+ "aboutFrom": {
+  "title": "Trifolium repens",
+  "rev": 1376551191,
+  "at": "2026-12-18"
+ }
 }

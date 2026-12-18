@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rosa acicularis is a flowering plant in the Rosaceae family. It is commonly known as the prickly wild rose, prickly rose, bristly rose, wild rose or Arctic rose.",
- "was": "rosa-acicularis"
+ "was": "rosa-acicularis",
+ "aboutFrom": {
+  "title": "Rosa acicularis",
+  "rev": 1390132937,
+  "at": "2026-12-18"
+ }
 }

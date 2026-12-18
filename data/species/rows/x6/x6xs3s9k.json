@@ -9,5 +9,10 @@
  "sid": "x6xs3s9k",
  "sk": "taxon",
  "src": "legacy",
- "was": "parkinsonia-microphylla"
+ "was": "parkinsonia-microphylla",
+ "aboutFrom": {
+  "title": "Parkinsonia microphylla",
+  "rev": 1357851485,
+  "at": "2026-12-18"
+ }
 }

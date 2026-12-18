@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Syzygium malaccense is a species of flowering tree native to tropical Asia and Australia.",
- "was": "syzygium-malaccense"
+ "was": "syzygium-malaccense",
+ "aboutFrom": {
+  "title": "Syzygium malaccense",
+  "rev": 1380108172,
+  "at": "2026-12-18"
+ }
 }

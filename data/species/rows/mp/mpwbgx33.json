@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Fraxinus latifolia, the Oregon ash, is a member of the ash genus Fraxinus, native to western North America.",
- "was": "fraxinus-latifolia"
+ "was": "fraxinus-latifolia",
+ "aboutFrom": {
+  "title": "Fraxinus latifolia",
+  "rev": 1338951101,
+  "at": "2026-12-18"
+ }
 }

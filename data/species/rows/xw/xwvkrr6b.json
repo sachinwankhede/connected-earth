@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Augochloropsis viridula, the northeastern sweat bee, is a brilliant green species of sweat bee in the family Halictidae.",
- "was": "augochloropsis-viridula"
+ "was": "augochloropsis-viridula",
+ "aboutFrom": {
+  "title": "Augochloropsis viridula",
+  "rev": 1390342129,
+  "at": "2026-12-18"
+ }
 }

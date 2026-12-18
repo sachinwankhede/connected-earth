@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Collinsia heterophylla, known as purple Chinese houses or innocence, is a flowering plant native to California and the Peninsular Ranges in northern Baja California.",
- "was": "collinsia-heterophylla"
+ "was": "collinsia-heterophylla",
+ "aboutFrom": {
+  "title": "Collinsia heterophylla",
+  "rev": 1371977923,
+  "at": "2026-12-18"
+ }
 }

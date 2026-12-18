@@ -9,5 +9,10 @@
  "sid": "9gck5hmn",
  "sk": "taxon",
  "src": "legacy",
- "was": "ladeania-lanceolata"
+ "was": "ladeania-lanceolata",
+ "aboutFrom": {
+  "title": "Ladeania lanceolata",
+  "rev": 1383523081,
+  "at": "2026-12-18"
+ }
 }

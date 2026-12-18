@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The purple finch is a bird in the finch family, Fringillidae. It breeds in the northern United States, southern Canada, and the west coast of North America.",
- "was": "haemorhous-purpureus"
+ "was": "haemorhous-purpureus",
+ "aboutFrom": {
+  "title": "Haemorhous purpureus",
+  "rev": 1390159234,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "qm28r958",
  "sk": "taxon",
  "src": "legacy",
- "was": "bombycilla-cedrorum"
+ "was": "bombycilla-cedrorum",
+ "aboutFrom": {
+  "title": "Bombycilla cedrorum",
+  "rev": 1392150888,
+  "at": "2026-12-18"
+ }
 }

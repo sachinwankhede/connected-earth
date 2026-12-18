@@ -9,5 +9,10 @@
  "sid": "8r6z5w45",
  "sk": "taxon",
  "src": "legacy",
- "was": "lobelia-siphilitica"
+ "was": "lobelia-siphilitica",
+ "aboutFrom": {
+  "title": "Lobelia siphilitica",
+  "rev": 1314642007,
+  "at": "2026-12-18"
+ }
 }

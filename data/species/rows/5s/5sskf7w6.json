@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Symphoricarpos albus is a species of flowering plant in the honeysuckle family known by the common name common snowberry.",
- "was": "symphoricarpos-albus"
+ "was": "symphoricarpos-albus",
+ "aboutFrom": {
+  "title": "Symphoricarpos albus",
+  "rev": 1391515195,
+  "at": "2026-12-18"
+ }
 }

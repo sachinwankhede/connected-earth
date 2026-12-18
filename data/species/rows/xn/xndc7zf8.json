@@ -9,5 +9,10 @@
  "sid": "xndc7zf8",
  "sk": "taxon",
  "src": "legacy",
- "was": "halictus-tripartitus"
+ "was": "halictus-tripartitus",
+ "aboutFrom": {
+  "title": "Halictus tripartitus",
+  "rev": 1260411262,
+  "at": "2026-12-18"
+ }
 }

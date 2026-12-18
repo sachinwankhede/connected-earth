@@ -9,5 +9,10 @@
  "sid": "df2466vz",
  "sk": "taxon",
  "src": "legacy",
- "was": "sagittaria-lancifolia"
+ "was": "sagittaria-lancifolia",
+ "aboutFrom": {
+  "title": "Sagittaria lancifolia",
+  "rev": 1306460741,
+  "at": "2026-12-18"
+ }
 }

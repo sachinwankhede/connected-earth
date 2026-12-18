@@ -9,5 +9,10 @@
  "sid": "fntschcq",
  "sk": "taxon",
  "src": "legacy",
- "was": "rhanterium-epapposum"
+ "was": "rhanterium-epapposum",
+ "aboutFrom": {
+  "title": "Rhanterium epapposum",
+  "rev": 1391107287,
+  "at": "2026-12-18"
+ }
 }

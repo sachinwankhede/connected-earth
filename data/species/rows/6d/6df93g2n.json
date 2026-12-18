@@ -9,5 +9,10 @@
  "sid": "6df93g2n",
  "sk": "taxon",
  "src": "legacy",
- "was": "celtis-occidentalis"
+ "was": "celtis-occidentalis",
+ "aboutFrom": {
+  "title": "Celtis occidentalis",
+  "rev": 1344585931,
+  "at": "2026-12-18"
+ }
 }

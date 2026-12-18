@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The long-tailed skipper is a spread-winged skipper butterfly found throughout tropical and subtropical South America, south to Argentina and north into the eastern United States and southern Ontario.",
- "was": "urbanus-proteus"
+ "was": "urbanus-proteus",
+ "aboutFrom": {
+  "title": "Urbanus proteus",
+  "rev": 1387351584,
+  "at": "2026-12-18"
+ }
 }

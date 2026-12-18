@@ -9,5 +9,10 @@
  "sid": "qndc7jb4",
  "sk": "taxon",
  "src": "legacy",
- "was": "cynoglossum-officinale"
+ "was": "cynoglossum-officinale",
+ "aboutFrom": {
+  "title": "Cynoglossum officinale",
+  "rev": 1306378467,
+  "at": "2026-12-18"
+ }
 }

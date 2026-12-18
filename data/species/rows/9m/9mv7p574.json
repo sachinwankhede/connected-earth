@@ -9,5 +9,10 @@
  "sid": "9mv7p574",
  "sk": "taxon",
  "src": "legacy",
- "was": "dolichophis-jugularis"
+ "was": "dolichophis-jugularis",
+ "aboutFrom": {
+  "title": "Dolichophis jugularis",
+  "rev": 1387339597,
+  "at": "2026-12-18"
+ }
 }

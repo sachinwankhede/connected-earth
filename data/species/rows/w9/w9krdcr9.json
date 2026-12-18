@@ -9,5 +9,10 @@
  "sid": "w9krdcr9",
  "sk": "taxon",
  "src": "legacy",
- "was": "ardea-cinerea"
+ "was": "ardea-cinerea",
+ "aboutFrom": {
+  "title": "Grey heron",
+  "rev": 1386699930,
+  "at": "2026-12-18"
+ }
 }

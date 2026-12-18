@@ -9,5 +9,10 @@
  "sid": "3khfw4c8",
  "sk": "taxon",
  "src": "legacy",
- "was": "circaetus-gallicus"
+ "was": "circaetus-gallicus",
+ "aboutFrom": {
+  "title": "Short-toed snake eagle",
+  "rev": 1391142170,
+  "at": "2026-12-18"
+ }
 }

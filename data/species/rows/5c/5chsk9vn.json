@@ -9,5 +9,10 @@
  "sid": "5chsk9vn",
  "sk": "taxon",
  "src": "legacy",
- "was": "leucophaeus-atricilla"
+ "was": "leucophaeus-atricilla",
+ "aboutFrom": {
+  "title": "Laughing gull",
+  "rev": 1386478763,
+  "at": "2026-12-18"
+ }
 }

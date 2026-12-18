@@ -10,5 +10,10 @@
  "sid": "35rmrr65",
  "sk": "taxon",
  "src": "legacy",
- "was": "protea-repens"
+ "was": "protea-repens",
+ "aboutFrom": {
+  "title": "Protea repens",
+  "rev": 1369707665,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "7qfsxwh8",
  "sk": "taxon",
  "src": "legacy",
- "was": "vitis-vinifera"
+ "was": "vitis-vinifera",
+ "aboutFrom": {
+  "title": "Common grape vine",
+  "rev": 1388815500,
+  "at": "2026-12-18"
+ }
 }

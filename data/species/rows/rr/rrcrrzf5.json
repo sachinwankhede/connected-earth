@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Chenopodium oahuense is a species of flowering plant in the amaranth family known by the common names aweoweo, alaweo, alaweo huna, aheahea, ahea, ahewahewa, and kahaihai.",
- "was": "chenopodium-oahuense"
+ "was": "chenopodium-oahuense",
+ "aboutFrom": {
+  "title": "Chenopodium oahuense",
+  "rev": 1374390540,
+  "at": "2026-12-18"
+ }
 }

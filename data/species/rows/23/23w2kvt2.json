@@ -9,5 +9,10 @@
  "sid": "23w2kvt2",
  "sk": "taxon",
  "src": "legacy",
- "was": "lampropeltis-triangulum"
+ "was": "lampropeltis-triangulum",
+ "aboutFrom": {
+  "title": "Lampropeltis triangulum",
+  "rev": 1385360669,
+  "at": "2026-12-18"
+ }
 }

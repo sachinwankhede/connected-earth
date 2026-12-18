@@ -9,5 +9,10 @@
  "sid": "jddf2v9n",
  "sk": "taxon",
  "src": "legacy",
- "was": "bombus-sylvicola"
+ "was": "bombus-sylvicola",
+ "aboutFrom": {
+  "title": "Bombus sylvicola",
+  "rev": 1009108792,
+  "at": "2026-12-18"
+ }
 }

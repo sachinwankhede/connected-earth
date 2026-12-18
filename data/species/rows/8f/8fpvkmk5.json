@@ -9,5 +9,10 @@
  "sid": "8fpvkmk5",
  "sk": "taxon",
  "src": "legacy",
- "was": "bromus-inermis"
+ "was": "bromus-inermis",
+ "aboutFrom": {
+  "title": "Bromus inermis",
+  "rev": 1355024345,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "ddvcmfhr",
  "sk": "taxon",
  "src": "legacy",
- "was": "linum-lewisii"
+ "was": "linum-lewisii",
+ "aboutFrom": {
+  "title": "Linum lewisii",
+  "rev": 1326635476,
+  "at": "2026-12-18"
+ }
 }

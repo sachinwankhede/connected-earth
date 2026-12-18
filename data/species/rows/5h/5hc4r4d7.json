@@ -9,5 +9,10 @@
  "sid": "5hc4r4d7",
  "sk": "taxon",
  "src": "legacy",
- "was": "canis-adustus"
+ "was": "canis-adustus",
+ "aboutFrom": {
+  "title": "Side-striped jackal",
+  "rev": 1358545237,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "8z3rttfg",
  "sk": "taxon",
  "src": "legacy",
- "was": "grus-grus"
+ "was": "grus-grus",
+ "aboutFrom": {
+  "title": "Common crane",
+  "rev": 1391590492,
+  "at": "2026-12-18"
+ }
 }

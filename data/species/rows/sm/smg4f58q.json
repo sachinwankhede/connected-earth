@@ -9,5 +9,10 @@
  "sid": "smg4f58q",
  "sk": "taxon",
  "src": "legacy",
- "was": "acer-negundo"
+ "was": "acer-negundo",
+ "aboutFrom": {
+  "title": "Acer negundo",
+  "rev": 1383068887,
+  "at": "2026-12-18"
+ }
 }

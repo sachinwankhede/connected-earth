@@ -9,5 +9,10 @@
  "sid": "mn75fz2t",
  "sk": "taxon",
  "src": "legacy",
- "was": "apodemus-sylvaticus"
+ "was": "apodemus-sylvaticus",
+ "aboutFrom": {
+  "title": "Wood mouse",
+  "rev": 1387367049,
+  "at": "2026-12-18"
+ }
 }

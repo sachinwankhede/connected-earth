@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The great purple hairstreak, also called the great blue hairstreak, is a common gossamer-winged butterfly species in parts of the United States.",
- "was": "atlides-halesus"
+ "was": "atlides-halesus",
+ "aboutFrom": {
+  "title": "Atlides halesus",
+  "rev": 1321263387,
+  "at": "2026-12-18"
+ }
 }

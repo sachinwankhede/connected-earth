@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Fraxinus americana, the white ash or American ash, is a deciduous ash tree in the olive family (Oleaceae) native to eastern and central North America.",
- "was": "fraxinus-americana"
+ "was": "fraxinus-americana",
+ "aboutFrom": {
+  "title": "Fraxinus americana",
+  "rev": 1385238826,
+  "at": "2026-12-18"
+ }
 }

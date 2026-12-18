@@ -9,5 +9,10 @@
  "sid": "hfm6hbpb",
  "sk": "taxon",
  "src": "legacy",
- "was": "passiflora-aurantia"
+ "was": "passiflora-aurantia",
+ "aboutFrom": {
+  "title": "Passiflora aurantia",
+  "rev": 1360105981,
+  "at": "2026-12-18"
+ }
 }

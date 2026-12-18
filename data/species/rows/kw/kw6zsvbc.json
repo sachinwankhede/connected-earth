@@ -9,5 +9,10 @@
  "sid": "kw6zsvbc",
  "sk": "taxon",
  "src": "legacy",
- "was": "prenolepis-imparis"
+ "was": "prenolepis-imparis",
+ "aboutFrom": {
+  "title": "Prenolepis imparis",
+  "rev": 1387362835,
+  "at": "2026-12-18"
+ }
 }

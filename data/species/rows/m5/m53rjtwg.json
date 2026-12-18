@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Eleusine indica, the Indian goosegrass, yard-grass, goosegrass, wiregrass, or crowfootgrass, is a species of grass in the family Poaceae.",
- "was": "eleusine-indica"
+ "was": "eleusine-indica",
+ "aboutFrom": {
+  "title": "Eleusine indica",
+  "rev": 1212487328,
+  "at": "2026-12-18"
+ }
 }

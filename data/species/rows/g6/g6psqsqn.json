@@ -9,5 +9,10 @@
  "sid": "g6psqsqn",
  "sk": "taxon",
  "src": "legacy",
- "was": "libytheana-carinenta"
+ "was": "libytheana-carinenta",
+ "aboutFrom": {
+  "title": "Libytheana carinenta",
+  "rev": 1361258985,
+  "at": "2026-12-18"
+ }
 }

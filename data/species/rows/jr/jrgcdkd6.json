@@ -9,5 +9,10 @@
  "sid": "jrgcdkd6",
  "sk": "taxon",
  "src": "legacy",
- "was": "pinus-jeffreyi"
+ "was": "pinus-jeffreyi",
+ "aboutFrom": {
+  "title": "Pinus jeffreyi",
+  "rev": 1391538338,
+  "at": "2026-12-18"
+ }
 }

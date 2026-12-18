@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Aquilegia formosa, the crimson columbine, western columbine, sitka columbine, or (ambiguously) \"red columbine\", is a common wildflower native to western North America, from Alaska to Baja California,…",
- "was": "aquilegia-formosa"
+ "was": "aquilegia-formosa",
+ "aboutFrom": {
+  "title": "Aquilegia formosa",
+  "rev": 1382206978,
+  "at": "2026-12-18"
+ }
 }

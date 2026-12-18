@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 4,
  "was": "panthera-tigris-jacksoni",
- "wiki": "Malayan tiger"
+ "wiki": "Malayan tiger",
+ "aboutFrom": {
+  "title": "Malayan tiger",
+  "rev": 1386607039,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "qc2j22bs",
  "sk": "taxon",
  "src": "legacy",
- "was": "ceratiola-ericoides"
+ "was": "ceratiola-ericoides",
+ "aboutFrom": {
+  "title": "Ceratiola ericoides",
+  "rev": 1390341216,
+  "at": "2026-12-18"
+ }
 }

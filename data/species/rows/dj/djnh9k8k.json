@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Senna occidentalis, commonly known as coffee senna, styptic weed, or septicweed, is a species of flowering plant in the family Fabaceae and is native to the southern United States of America, Mexico…",
- "was": "senna-occidentalis"
+ "was": "senna-occidentalis",
+ "aboutFrom": {
+  "title": "Senna occidentalis",
+  "rev": 1383458212,
+  "at": "2026-12-18"
+ }
 }

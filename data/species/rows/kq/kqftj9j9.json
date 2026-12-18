@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Erynnis horatius, commonly known as Horace's duskywing, is a species of butterfly in the family Hesperiidae.",
- "was": "erynnis-horatius"
+ "was": "erynnis-horatius",
+ "aboutFrom": {
+  "title": "Erynnis horatius",
+  "rev": 1299747869,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "fn79qx5s",
  "sk": "taxon",
  "src": "legacy",
- "was": "anas-platyrhynchos"
+ "was": "anas-platyrhynchos",
+ "aboutFrom": {
+  "title": "Anas platyrhynchos",
+  "rev": 1391737480,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "vn58c2hn",
  "sk": "taxon",
  "src": "legacy",
- "was": "chlosyne-gorgone"
+ "was": "chlosyne-gorgone",
+ "aboutFrom": {
+  "title": "Chlosyne gorgone",
+  "rev": 1222205610,
+  "at": "2026-12-18"
+ }
 }

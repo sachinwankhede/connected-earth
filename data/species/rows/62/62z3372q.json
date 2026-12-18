@@ -9,5 +9,10 @@
  "sid": "62z3372q",
  "sk": "taxon",
  "src": "legacy",
- "was": "lepidium-montanum"
+ "was": "lepidium-montanum",
+ "aboutFrom": {
+  "title": "Lepidium montanum",
+  "rev": 1353339762,
+  "at": "2026-12-18"
+ }
 }

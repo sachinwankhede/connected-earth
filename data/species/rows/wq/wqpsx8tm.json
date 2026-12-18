@@ -9,5 +9,10 @@
  "sid": "wqpsx8tm",
  "sk": "taxon",
  "src": "legacy",
- "was": "doryteuthis-gahi"
+ "was": "doryteuthis-gahi",
+ "aboutFrom": {
+  "title": "Patagonian squid",
+  "rev": 1373740494,
+  "at": "2026-12-18"
+ }
 }

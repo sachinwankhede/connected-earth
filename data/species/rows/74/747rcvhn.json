@@ -9,5 +9,10 @@
  "sid": "747rcvhn",
  "sk": "taxon",
  "src": "legacy",
- "was": "pantherophis-vulpinus"
+ "was": "pantherophis-vulpinus",
+ "aboutFrom": {
+  "title": "Pantherophis vulpinus",
+  "rev": 1354926047,
+  "at": "2026-12-18"
+ }
 }

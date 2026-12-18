@@ -9,5 +9,10 @@
  "sid": "zt2prjsw",
  "sk": "taxon",
  "src": "legacy",
- "was": "caryota-urens"
+ "was": "caryota-urens",
+ "aboutFrom": {
+  "title": "Caryota urens",
+  "rev": 1389202861,
+  "at": "2026-12-18"
+ }
 }

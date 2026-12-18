@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Blitum nuttallianum, is a species of flowering plant in the amaranth family known by the common names povertyweed and Nuttall's povertyweed.",
- "was": "blitum-nuttallianum"
+ "was": "blitum-nuttallianum",
+ "aboutFrom": {
+  "title": "Blitum nuttallianum",
+  "rev": 1301273485,
+  "at": "2026-12-18"
+ }
 }

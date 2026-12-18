@@ -9,5 +9,10 @@
  "sid": "6smwdktx",
  "sk": "taxon",
  "src": "legacy",
- "was": "ochotona-princeps"
+ "was": "ochotona-princeps",
+ "aboutFrom": {
+  "title": "American pika",
+  "rev": 1389932614,
+  "at": "2026-12-18"
+ }
 }

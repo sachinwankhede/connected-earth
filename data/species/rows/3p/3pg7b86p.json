@@ -9,5 +9,10 @@
  "sid": "3pg7b86p",
  "sk": "taxon",
  "src": "legacy",
- "was": "dirca-palustris"
+ "was": "dirca-palustris",
+ "aboutFrom": {
+  "title": "Dirca palustris",
+  "rev": 1374495390,
+  "at": "2026-12-18"
+ }
 }

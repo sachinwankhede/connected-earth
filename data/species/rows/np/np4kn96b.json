@@ -9,5 +9,10 @@
  "sid": "np4kn96b",
  "sk": "taxon",
  "src": "legacy",
- "was": "lynx-canadensis"
+ "was": "lynx-canadensis",
+ "aboutFrom": {
+  "title": "Canada lynx",
+  "rev": 1391514491,
+  "at": "2026-12-18"
+ }
 }

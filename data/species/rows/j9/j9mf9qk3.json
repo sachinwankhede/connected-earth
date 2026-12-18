@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "dinaromys-bogdanovi"
+ "was": "dinaromys-bogdanovi",
+ "aboutFrom": {
+  "title": "Balkan snow vole",
+  "rev": 1391467932,
+  "at": "2026-12-18"
+ }
 }

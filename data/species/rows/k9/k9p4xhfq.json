@@ -9,5 +9,10 @@
  "sid": "k9p4xhfq",
  "sk": "taxon",
  "src": "legacy",
- "was": "nisaetus-nipalensis"
+ "was": "nisaetus-nipalensis",
+ "aboutFrom": {
+  "title": "Mountain hawk-eagle",
+  "rev": 1377442512,
+  "at": "2026-12-18"
+ }
 }

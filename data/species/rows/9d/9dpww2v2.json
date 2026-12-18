@@ -9,5 +9,10 @@
  "sid": "9dpww2v2",
  "sk": "taxon",
  "src": "legacy",
- "was": "rhizophora-mucronata"
+ "was": "rhizophora-mucronata",
+ "aboutFrom": {
+  "title": "Rhizophora mucronata",
+  "rev": 1391623456,
+  "at": "2026-12-18"
+ }
 }

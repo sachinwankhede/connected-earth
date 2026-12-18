@@ -10,5 +10,10 @@
  "sid": "33g3nxxc",
  "sk": "taxon",
  "src": "legacy",
- "was": "canis-lupus"
+ "was": "canis-lupus",
+ "aboutFrom": {
+  "title": "Gray wolf",
+  "rev": 1392171008,
+  "at": "2026-12-18"
+ }
 }

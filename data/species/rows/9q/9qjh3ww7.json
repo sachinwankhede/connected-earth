@@ -9,5 +9,10 @@
  "sid": "9qjh3ww7",
  "sk": "taxon",
  "src": "legacy",
- "was": "dichanthelium-scoparium"
+ "was": "dichanthelium-scoparium",
+ "aboutFrom": {
+  "title": "Dichanthelium scoparium",
+  "rev": 1336215086,
+  "at": "2026-12-18"
+ }
 }

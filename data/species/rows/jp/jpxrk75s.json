@@ -9,5 +9,10 @@
  "sid": "jpxrk75s",
  "sk": "taxon",
  "src": "legacy",
- "was": "lespedeza-violacea"
+ "was": "lespedeza-violacea",
+ "aboutFrom": {
+  "title": "Lespedeza violacea",
+  "rev": 1308196243,
+  "at": "2026-12-18"
+ }
 }

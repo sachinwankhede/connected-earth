@@ -9,5 +9,10 @@
  "sid": "nbg3hjxz",
  "sk": "taxon",
  "src": "legacy",
- "was": "lophoceros-fasciatus"
+ "was": "lophoceros-fasciatus",
+ "aboutFrom": {
+  "title": "African pied hornbill",
+  "rev": 1377426971,
+  "at": "2026-12-18"
+ }
 }

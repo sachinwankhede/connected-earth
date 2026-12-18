@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "phoenicopterus-chilensis",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Chilean flamingo",
+  "rev": 1380561824,
+  "at": "2026-12-18"
+ }
 }

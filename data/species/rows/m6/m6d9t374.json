@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "calluna",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Calluna",
+  "rev": 1391658700,
+  "at": "2026-12-18"
+ }
 }

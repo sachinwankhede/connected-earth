@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rubus phoenicolasius is an Asian species of raspberry in the rose family.",
- "was": "rubus-phoenicolasius"
+ "was": "rubus-phoenicolasius",
+ "aboutFrom": {
+  "title": "Rubus phoenicolasius",
+  "rev": 1365353607,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "hsjxt6b5",
  "sk": "taxon",
  "src": "legacy",
- "was": "battus-philenor"
+ "was": "battus-philenor",
+ "aboutFrom": {
+  "title": "Battus philenor",
+  "rev": 1389637969,
+  "at": "2026-12-18"
+ }
 }

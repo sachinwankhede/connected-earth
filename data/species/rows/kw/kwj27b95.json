@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "piliocolobus-preussi"
+ "was": "piliocolobus-preussi",
+ "aboutFrom": {
+  "title": "Preuss's red colobus",
+  "rev": 1361571844,
+  "at": "2026-12-18"
+ }
 }

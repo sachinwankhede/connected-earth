@@ -9,5 +9,10 @@
  "sid": "qgf9sft3",
  "sk": "taxon",
  "src": "legacy",
- "was": "abies-lasiocarpa"
+ "was": "abies-lasiocarpa",
+ "aboutFrom": {
+  "title": "Subalpine fir",
+  "rev": 1314174868,
+  "at": "2026-12-18"
+ }
 }

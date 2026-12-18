@@ -10,5 +10,10 @@
  "sid": "fmwbncgb",
  "sk": "taxon",
  "src": "legacy",
- "was": "buteo-galapagoensis"
+ "was": "buteo-galapagoensis",
+ "aboutFrom": {
+  "title": "Galápagos hawk",
+  "rev": 1383474971,
+  "at": "2026-12-18"
+ }
 }

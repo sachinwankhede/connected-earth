@@ -9,5 +9,10 @@
  "sid": "fqgpqc7c",
  "sk": "taxon",
  "src": "legacy",
- "was": "corylus-cornuta"
+ "was": "corylus-cornuta",
+ "aboutFrom": {
+  "title": "Corylus cornuta",
+  "rev": 1386352107,
+  "at": "2026-12-18"
+ }
 }

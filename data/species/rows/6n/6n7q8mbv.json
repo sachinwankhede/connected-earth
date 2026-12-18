@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Eriogonum heracleoides is a plant of western North America that has many flowering clusters which are usually cream colored, or off-white.",
- "was": "eriogonum-heracleoides"
+ "was": "eriogonum-heracleoides",
+ "aboutFrom": {
+  "title": "Eriogonum heracleoides",
+  "rev": 1370416599,
+  "at": "2026-12-18"
+ }
 }

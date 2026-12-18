@@ -10,5 +10,10 @@
  "sid": "94rv8m2t",
  "sk": "taxon",
  "src": "legacy",
- "was": "buteo-ridgwayi"
+ "was": "buteo-ridgwayi",
+ "aboutFrom": {
+  "title": "Ridgway's hawk",
+  "rev": 1380702686,
+  "at": "2026-12-18"
+ }
 }

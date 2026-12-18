@@ -9,5 +9,10 @@
  "sid": "szbb2hxk",
  "sk": "taxon",
  "src": "legacy",
- "was": "panicum-virgatum"
+ "was": "panicum-virgatum",
+ "aboutFrom": {
+  "title": "Panicum virgatum",
+  "rev": 1392031207,
+  "at": "2026-12-18"
+ }
 }

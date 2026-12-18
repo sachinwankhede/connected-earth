@@ -9,5 +9,10 @@
  "sid": "ddmd4zd9",
  "sk": "taxon",
  "src": "legacy",
- "was": "arctostaphylos-uva-ursi"
+ "was": "arctostaphylos-uva-ursi",
+ "aboutFrom": {
+  "title": "Arctostaphylos uva-ursi",
+  "rev": 1358701321,
+  "at": "2026-12-18"
+ }
 }

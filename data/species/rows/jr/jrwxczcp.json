@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "castanopsis",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Castanopsis",
+  "rev": 1347836228,
+  "at": "2026-12-18"
+ }
 }

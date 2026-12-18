@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "manilkara",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Manilkara",
+  "rev": 1354822765,
+  "at": "2026-12-18"
+ }
 }

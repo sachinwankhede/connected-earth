@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The hoary comma is a species of butterfly, common in boreal North America from Alaska, across southern Canada to New England and the Maritime Provinces and south to New Mexico from the Rocky…",
- "was": "polygonia-gracilis"
+ "was": "polygonia-gracilis",
+ "aboutFrom": {
+  "title": "Polygonia gracilis",
+  "rev": 1359337071,
+  "at": "2026-12-18"
+ }
 }

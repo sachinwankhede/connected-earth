@@ -10,5 +10,10 @@
  "sid": "g4rr4pw3",
  "sk": "taxon",
  "src": "legacy",
- "was": "canis-simensis"
+ "was": "canis-simensis",
+ "aboutFrom": {
+  "title": "Ethiopian wolf",
+  "rev": 1386484859,
+  "at": "2026-12-18"
+ }
 }

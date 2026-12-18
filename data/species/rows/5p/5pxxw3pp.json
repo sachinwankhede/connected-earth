@@ -9,5 +9,10 @@
  "sid": "5pxxw3pp",
  "sk": "taxon",
  "src": "legacy",
- "was": "asclepias-speciosa"
+ "was": "asclepias-speciosa",
+ "aboutFrom": {
+  "title": "Asclepias speciosa",
+  "rev": 1352556795,
+  "at": "2026-12-18"
+ }
 }

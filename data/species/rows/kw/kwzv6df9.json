@@ -9,5 +9,10 @@
  "sid": "kwzv6df9",
  "sk": "taxon",
  "src": "legacy",
- "was": "colletes-kincaidii"
+ "was": "colletes-kincaidii",
+ "aboutFrom": {
+  "title": "Colletes kincaidii",
+  "rev": 1362261162,
+  "at": "2026-12-18"
+ }
 }

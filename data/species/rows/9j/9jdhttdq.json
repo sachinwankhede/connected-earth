@@ -9,5 +9,10 @@
  "sid": "9jdhttdq",
  "sk": "taxon",
  "src": "legacy",
- "was": "negaprion-acutidens"
+ "was": "negaprion-acutidens",
+ "aboutFrom": {
+  "title": "Sicklefin lemon shark",
+  "rev": 1366793834,
+  "at": "2026-12-18"
+ }
 }

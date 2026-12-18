@@ -9,5 +9,10 @@
  "sid": "mcmhk4f7",
  "sk": "taxon",
  "src": "legacy",
- "was": "picea-abies"
+ "was": "picea-abies",
+ "aboutFrom": {
+  "title": "Norway spruce",
+  "rev": 1390540409,
+  "at": "2026-12-18"
+ }
 }

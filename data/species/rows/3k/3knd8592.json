@@ -9,5 +9,10 @@
  "sid": "3knd8592",
  "sk": "taxon",
  "src": "legacy",
- "was": "lanius-collurio"
+ "was": "lanius-collurio",
+ "aboutFrom": {
+  "title": "Red-backed shrike",
+  "rev": 1386482777,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "heteropogon-contortus"
+ "was": "heteropogon-contortus",
+ "aboutFrom": {
+  "title": "Heteropogon contortus",
+  "rev": 1337719302,
+  "at": "2026-12-18"
+ }
 }

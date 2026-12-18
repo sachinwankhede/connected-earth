@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "crossopteryx",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Crossopteryx",
+  "rev": 1375361736,
+  "at": "2026-12-18"
+ }
 }

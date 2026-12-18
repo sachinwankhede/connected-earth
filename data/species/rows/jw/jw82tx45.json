@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Zizina otis, the lesser grass blue, is a species of blue (Lycaenidae) butterfly found in south and southeast Asia, Australia, and much of Africa.",
- "was": "zizina-otis"
+ "was": "zizina-otis",
+ "aboutFrom": {
+  "title": "Zizina otis",
+  "rev": 1386597698,
+  "at": "2026-12-18"
+ }
 }

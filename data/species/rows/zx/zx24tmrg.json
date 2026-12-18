@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rubus deliciosus is a North American species of flowering plant in the rose family. Common names include the delicious raspberry, boulder raspberry, Rocky Mountain raspberry or snowy bramble.",
- "was": "rubus-deliciosus"
+ "was": "rubus-deliciosus",
+ "aboutFrom": {
+  "title": "Rubus deliciosus",
+  "rev": 1357664161,
+  "at": "2026-12-18"
+ }
 }

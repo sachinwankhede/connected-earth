@@ -9,5 +9,10 @@
  "sid": "snvnx8m7",
  "sk": "taxon",
  "src": "legacy",
- "was": "marmota-marmota"
+ "was": "marmota-marmota",
+ "aboutFrom": {
+  "title": "Alpine marmot",
+  "rev": 1387274061,
+  "at": "2026-12-18"
+ }
 }

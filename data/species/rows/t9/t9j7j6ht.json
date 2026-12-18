@@ -9,5 +9,10 @@
  "sid": "t9j7j6ht",
  "sk": "taxon",
  "src": "legacy",
- "was": "uromastyx-aegyptia"
+ "was": "uromastyx-aegyptia",
+ "aboutFrom": {
+  "title": "Uromastyx aegyptia",
+  "rev": 1359128878,
+  "at": "2026-12-18"
+ }
 }

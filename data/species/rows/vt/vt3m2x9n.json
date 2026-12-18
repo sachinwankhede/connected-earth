@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Adelinia grandis, previously known as Cynoglossum grande, is a species of flowering plant commonly known as hound's tongue in the borage family. It is the only species in the genus Adelinia.",
- "was": "adelinia-grande"
+ "was": "adelinia-grande",
+ "aboutFrom": {
+  "title": "Adelinia grande",
+  "rev": 1317258354,
+  "at": "2026-12-18"
+ }
 }

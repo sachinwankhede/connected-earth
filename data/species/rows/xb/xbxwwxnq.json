@@ -10,5 +10,10 @@
  "sid": "xbxwwxnq",
  "sk": "taxon",
  "src": "legacy",
- "was": "adansonia-grandidieri"
+ "was": "adansonia-grandidieri",
+ "aboutFrom": {
+  "title": "Adansonia grandidieri",
+  "rev": 1386456156,
+  "at": "2026-12-18"
+ }
 }

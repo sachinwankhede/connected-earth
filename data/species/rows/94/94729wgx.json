@@ -9,5 +9,10 @@
  "sid": "94729wgx",
  "sk": "taxon",
  "src": "legacy",
- "was": "thrinax-radiata"
+ "was": "thrinax-radiata",
+ "aboutFrom": {
+  "title": "Thrinax radiata",
+  "rev": 1377687536,
+  "at": "2026-12-18"
+ }
 }

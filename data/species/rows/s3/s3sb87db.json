@@ -9,5 +9,10 @@
  "sid": "s3sb87db",
  "sk": "taxon",
  "src": "legacy",
- "was": "lama-glama"
+ "was": "lama-glama",
+ "aboutFrom": {
+  "title": "Llama",
+  "rev": 1391460331,
+  "at": "2026-12-18"
+ }
 }

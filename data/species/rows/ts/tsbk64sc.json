@@ -9,5 +9,10 @@
  "sid": "tsbk64sc",
  "sk": "taxon",
  "src": "legacy",
- "was": "pogonomyrmex-rugosus"
+ "was": "pogonomyrmex-rugosus",
+ "aboutFrom": {
+  "title": "Pogonomyrmex rugosus",
+  "rev": 1361929691,
+  "at": "2026-12-18"
+ }
 }

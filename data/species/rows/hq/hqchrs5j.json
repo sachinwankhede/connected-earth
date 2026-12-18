@@ -9,5 +9,10 @@
  "sid": "hqchrs5j",
  "sk": "taxon",
  "src": "legacy",
- "was": "tupaia-montana"
+ "was": "tupaia-montana",
+ "aboutFrom": {
+  "title": "Mountain treeshrew",
+  "rev": 1316580923,
+  "at": "2026-12-18"
+ }
 }

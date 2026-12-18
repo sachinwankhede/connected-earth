@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "arvicanthis",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Arvicanthis",
+  "rev": 1390026178,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "xv93xgbf",
  "sk": "taxon",
  "src": "legacy",
- "was": "vanessa-atalanta"
+ "was": "vanessa-atalanta",
+ "aboutFrom": {
+  "title": "Vanessa atalanta",
+  "rev": 1387353456,
+  "at": "2026-12-18"
+ }
 }

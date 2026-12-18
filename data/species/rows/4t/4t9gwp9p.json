@@ -9,5 +9,10 @@
  "sid": "4t9gwp9p",
  "sk": "taxon",
  "src": "legacy",
- "was": "agave-parryi"
+ "was": "agave-parryi",
+ "aboutFrom": {
+  "title": "Agave parryi",
+  "rev": 1323696541,
+  "at": "2026-12-18"
+ }
 }

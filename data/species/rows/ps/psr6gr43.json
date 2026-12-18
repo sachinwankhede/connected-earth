@@ -9,5 +9,10 @@
  "sid": "psr6gr43",
  "sk": "taxon",
  "src": "legacy",
- "was": "dendrocitta-cinerascens"
+ "was": "dendrocitta-cinerascens",
+ "aboutFrom": {
+  "title": "Bornean treepie",
+  "rev": 1385825368,
+  "at": "2026-12-18"
+ }
 }

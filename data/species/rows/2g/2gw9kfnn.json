@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Vitis rotundifolia, or muscadine or swamp grape, is a grapevine species native to the southeastern and south-central United States.",
- "was": "vitis-rotundifolia"
+ "was": "vitis-rotundifolia",
+ "aboutFrom": {
+  "title": "Vitis rotundifolia",
+  "rev": 1383417654,
+  "at": "2026-12-18"
+ }
 }

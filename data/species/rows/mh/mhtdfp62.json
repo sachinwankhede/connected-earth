@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Sideroxylon lanuginosum is a shrub or small tree of the family Sapotaceae. It is native to the Sun Belt and Midwest of the United States as well as Northeastern Mexico.",
- "was": "sideroxylon-lanuginosum"
+ "was": "sideroxylon-lanuginosum",
+ "aboutFrom": {
+  "title": "Sideroxylon lanuginosum",
+  "rev": 1367004147,
+  "at": "2026-12-18"
+ }
 }

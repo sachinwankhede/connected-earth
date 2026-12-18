@@ -9,5 +9,10 @@
  "sid": "vg74bb2p",
  "sk": "taxon",
  "src": "legacy",
- "was": "dasyprocta-leporina"
+ "was": "dasyprocta-leporina",
+ "aboutFrom": {
+  "title": "Red-rumped agouti",
+  "rev": 1387277410,
+  "at": "2026-12-18"
+ }
 }

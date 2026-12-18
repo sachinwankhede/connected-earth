@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Erigeron philadelphicus, the Philadelphia fleabane, is a species of flowering plant in the composite family (Asteraceae).",
- "was": "erigeron-philadelphicus"
+ "was": "erigeron-philadelphicus",
+ "aboutFrom": {
+  "title": "Erigeron philadelphicus",
+  "rev": 1365641157,
+  "at": "2026-12-18"
+ }
 }

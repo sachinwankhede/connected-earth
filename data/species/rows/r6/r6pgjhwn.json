@@ -9,5 +9,10 @@
  "sid": "r6pgjhwn",
  "sk": "taxon",
  "src": "legacy",
- "was": "papio-anubis"
+ "was": "papio-anubis",
+ "aboutFrom": {
+  "title": "Olive baboon",
+  "rev": 1390456884,
+  "at": "2026-12-18"
+ }
 }

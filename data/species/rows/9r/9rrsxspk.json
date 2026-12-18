@@ -9,5 +9,10 @@
  "sid": "9rrsxspk",
  "sk": "taxon",
  "src": "legacy",
- "was": "hypericum-perforatum"
+ "was": "hypericum-perforatum",
+ "aboutFrom": {
+  "title": "Hypericum perforatum",
+  "rev": 1375575520,
+  "at": "2026-12-18"
+ }
 }

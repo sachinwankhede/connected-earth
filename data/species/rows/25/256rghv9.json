@@ -9,5 +9,10 @@
  "sid": "256rghv9",
  "sk": "taxon",
  "src": "legacy",
- "was": "lycalopex-culpaeus"
+ "was": "lycalopex-culpaeus",
+ "aboutFrom": {
+  "title": "Culpeo",
+  "rev": 1386891156,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The erebid moth Ascalapha odorata, commonly known as the black witch, is a large bat-shaped, dark-colored nocturnal moth, normally ranging from the southern United States to Brazil.",
- "was": "ascalapha-odorata"
+ "was": "ascalapha-odorata",
+ "aboutFrom": {
+  "title": "Ascalapha odorata",
+  "rev": 1387307065,
+  "at": "2026-12-18"
+ }
 }

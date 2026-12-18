@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Woodhouse's scrub jay (Aphelocoma[a] woodhouseii) is a species of scrub jay native to western North America, ranging from southeastern Oregon and southern Idaho to central Mexico.",
- "was": "aphelocoma-woodhouseii"
+ "was": "aphelocoma-woodhouseii",
+ "aboutFrom": {
+  "title": "Aphelocoma woodhouseii",
+  "rev": 1378900538,
+  "at": "2026-12-18"
+ }
 }

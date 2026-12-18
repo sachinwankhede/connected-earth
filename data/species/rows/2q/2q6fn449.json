@@ -9,5 +9,10 @@
  "sid": "2q6fn449",
  "sk": "taxon",
  "src": "legacy",
- "was": "oenanthe-isabellina"
+ "was": "oenanthe-isabellina",
+ "aboutFrom": {
+  "title": "Isabelline wheatear",
+  "rev": 1354930800,
+  "at": "2026-12-18"
+ }
 }

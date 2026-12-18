@@ -9,5 +9,10 @@
  "sid": "sj8s54sp",
  "sk": "taxon",
  "src": "legacy",
- "was": "scylla-serrata"
+ "was": "scylla-serrata",
+ "aboutFrom": {
+  "title": "Scylla serrata",
+  "rev": 1368805742,
+  "at": "2026-12-18"
+ }
 }

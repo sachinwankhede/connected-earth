@@ -9,5 +9,10 @@
  "sid": "m7sgvcb8",
  "sk": "taxon",
  "src": "legacy",
- "was": "strix-aluco"
+ "was": "strix-aluco",
+ "aboutFrom": {
+  "title": "Tawny owl",
+  "rev": 1390230137,
+  "at": "2026-12-18"
+ }
 }

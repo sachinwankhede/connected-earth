@@ -9,5 +9,10 @@
  "sid": "djhmcdhv",
  "sk": "taxon",
  "src": "legacy",
- "was": "ipomoea-imperati"
+ "was": "ipomoea-imperati",
+ "aboutFrom": {
+  "title": "Ipomoea imperati",
+  "rev": 1370024447,
+  "at": "2026-12-18"
+ }
 }

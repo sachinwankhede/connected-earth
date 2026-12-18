@@ -9,5 +9,10 @@
  "sid": "rm9s2tjg",
  "sk": "taxon",
  "src": "legacy",
- "was": "melissodes-agilis"
+ "was": "melissodes-agilis",
+ "aboutFrom": {
+  "title": "Melissodes agilis",
+  "rev": 1009119460,
+  "at": "2026-12-18"
+ }
 }

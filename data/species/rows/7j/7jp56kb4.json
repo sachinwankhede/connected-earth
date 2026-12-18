@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Dipterostemon is a monotypic genus of flowering plants in the family Asparagaceae.",
- "was": "dipterostemon-capitatus"
+ "was": "dipterostemon-capitatus",
+ "aboutFrom": {
+  "title": "Dipterostemon capitatus",
+  "rev": 1384898338,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Aphis nerii is an aphid of the family Aphididae. Its common names include oleander aphid, milkweed aphid, sweet pepper aphid, and nerium aphid.",
- "was": "aphis-nerii"
+ "was": "aphis-nerii",
+ "aboutFrom": {
+  "title": "Aphis nerii",
+  "rev": 1389632212,
+  "at": "2026-12-18"
+ }
 }

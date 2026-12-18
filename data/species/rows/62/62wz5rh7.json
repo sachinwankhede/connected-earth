@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lycoris radiata, known as the red spider lily, red magic lily, corpse flower, or equinox flower, is a plant in the amaryllis family, Amaryllidaceae, subfamily Amaryllidoideae.",
- "was": "lycoris-radiata"
+ "was": "lycoris-radiata",
+ "aboutFrom": {
+  "title": "Lycoris radiata",
+  "rev": 1390469651,
+  "at": "2026-12-18"
+ }
 }

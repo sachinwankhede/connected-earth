@@ -10,5 +10,10 @@
  "sid": "xmgzqtwc",
  "sk": "taxon",
  "src": "legacy",
- "was": "abies-religiosa"
+ "was": "abies-religiosa",
+ "aboutFrom": {
+  "title": "Abies religiosa",
+  "rev": 1344978931,
+  "at": "2026-12-18"
+ }
 }

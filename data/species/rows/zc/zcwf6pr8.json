@@ -9,5 +9,10 @@
  "sid": "zcwf6pr8",
  "sk": "taxon",
  "src": "legacy",
- "was": "rhus-aromatica"
+ "was": "rhus-aromatica",
+ "aboutFrom": {
+  "title": "Rhus aromatica",
+  "rev": 1391909410,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "nestor-notabilis",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Kea",
+  "rev": 1391675060,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Calypso is a genus of orchids containing one species, Calypso bulbosa, known as the calypso orchid, fairy slipper or Venus's slipper.",
- "was": "calypso-bulbosa"
+ "was": "calypso-bulbosa",
+ "aboutFrom": {
+  "title": "Calypso bulbosa",
+  "rev": 1382275587,
+  "at": "2026-12-18"
+ }
 }

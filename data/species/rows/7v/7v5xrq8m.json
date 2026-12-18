@@ -10,5 +10,10 @@
  "sid": "7v5xrq8m",
  "sk": "taxon",
  "src": "legacy",
- "was": "alnus-glutinosa"
+ "was": "alnus-glutinosa",
+ "aboutFrom": {
+  "title": "Alnus glutinosa",
+  "rev": 1379114226,
+  "at": "2026-12-18"
+ }
 }

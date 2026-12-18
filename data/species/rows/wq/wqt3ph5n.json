@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "decapoda",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Decapoda",
+  "rev": 1392217885,
+  "at": "2026-12-18"
+ }
 }

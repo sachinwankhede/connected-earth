@@ -9,5 +9,10 @@
  "sid": "3nfxb6jt",
  "sk": "taxon",
  "src": "legacy",
- "was": "amia-calva"
+ "was": "amia-calva",
+ "aboutFrom": {
+  "title": "Bowfin",
+  "rev": 1388586077,
+  "at": "2026-12-18"
+ }
 }

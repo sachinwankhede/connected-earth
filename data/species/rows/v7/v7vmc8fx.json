@@ -9,5 +9,10 @@
  "sid": "v7vmc8fx",
  "sk": "taxon",
  "src": "legacy",
- "was": "aloe-perryi"
+ "was": "aloe-perryi",
+ "aboutFrom": {
+  "title": "Aloe perryi",
+  "rev": 1317990946,
+  "at": "2026-12-18"
+ }
 }

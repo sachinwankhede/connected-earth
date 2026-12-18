@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Malacosoma constricta, also known as the Pacific tent caterpillar, is a species of moth endemic to North America.",
- "was": "malacosoma-constricta"
+ "was": "malacosoma-constricta",
+ "aboutFrom": {
+  "title": "Malacosoma constricta",
+  "rev": 1308916161,
+  "at": "2026-12-18"
+ }
 }

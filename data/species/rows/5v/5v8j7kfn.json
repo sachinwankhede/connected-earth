@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "praomys-tullbergi"
+ "was": "praomys-tullbergi",
+ "aboutFrom": {
+  "title": "Tullberg's soft-furred mouse",
+  "rev": 1315246013,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Chylismia claviformis is a species of wildflower known as browneyes or brown-eyed primrose native to North America.",
- "was": "chylismia-claviformis"
+ "was": "chylismia-claviformis",
+ "aboutFrom": {
+  "title": "Chylismia claviformis",
+  "rev": 1383911412,
+  "at": "2026-12-18"
+ }
 }

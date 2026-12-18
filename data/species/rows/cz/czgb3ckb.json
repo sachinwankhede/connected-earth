@@ -9,5 +9,10 @@
  "sid": "czgb3ckb",
  "sk": "taxon",
  "src": "legacy",
- "was": "pinus-strobiformis"
+ "was": "pinus-strobiformis",
+ "aboutFrom": {
+  "title": "Pinus strobiformis",
+  "rev": 1389434909,
+  "at": "2026-12-18"
+ }
 }

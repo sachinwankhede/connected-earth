@@ -9,5 +9,10 @@
  "sid": "s62spbpg",
  "sk": "taxon",
  "src": "legacy",
- "was": "pteropus-anetianus"
+ "was": "pteropus-anetianus",
+ "aboutFrom": {
+  "title": "Vanuatu flying fox",
+  "rev": 1315215716,
+  "at": "2026-12-18"
+ }
 }

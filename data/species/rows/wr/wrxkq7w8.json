@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Claytonia rosea, commonly called Rocky Mountain spring beauty, western springbeauty or Madrean springbeauty, is a diminutive spring blooming ephemeral plant with pale pink to magenta flowers.",
- "was": "claytonia-rosea"
+ "was": "claytonia-rosea",
+ "aboutFrom": {
+  "title": "Claytonia rosea",
+  "rev": 1295812574,
+  "at": "2026-12-18"
+ }
 }

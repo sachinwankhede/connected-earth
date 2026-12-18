@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The barn swallow is the most widespread species of swallow in the world, occurring on all continents, with vagrants reported even in Antarctica.",
- "was": "hirundo-rustica"
+ "was": "hirundo-rustica",
+ "aboutFrom": {
+  "title": "Hirundo rustica",
+  "rev": 1386456959,
+  "at": "2026-12-18"
+ }
 }

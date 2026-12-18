@@ -9,5 +9,10 @@
  "sid": "sj3dtkz9",
  "sk": "taxon",
  "src": "legacy",
- "was": "sphaeralcea-munroana"
+ "was": "sphaeralcea-munroana",
+ "aboutFrom": {
+  "title": "Sphaeralcea munroana",
+  "rev": 1358940409,
+  "at": "2026-12-18"
+ }
 }

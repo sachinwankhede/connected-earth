@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ilex laevigata (Pursh) A. Gray, commonly referred to as smooth winterberry, is a plant species in the Aquifoliaceae (holly family).",
- "was": "ilex-laevigata"
+ "was": "ilex-laevigata",
+ "aboutFrom": {
+  "title": "Ilex laevigata",
+  "rev": 1389819106,
+  "at": "2026-12-18"
+ }
 }

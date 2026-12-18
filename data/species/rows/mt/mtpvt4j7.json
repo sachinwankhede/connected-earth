@@ -9,5 +9,10 @@
  "sid": "mtpvt4j7",
  "sk": "taxon",
  "src": "legacy",
- "was": "calotes-versicolor"
+ "was": "calotes-versicolor",
+ "aboutFrom": {
+  "title": "Calotes versicolor",
+  "rev": 1358277472,
+  "at": "2026-12-18"
+ }
 }

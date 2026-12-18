@@ -9,5 +9,10 @@
  "sid": "rvpzs49n",
  "sk": "taxon",
  "src": "legacy",
- "was": "boswellia-elongata"
+ "was": "boswellia-elongata",
+ "aboutFrom": {
+  "title": "Boswellia elongata",
+  "rev": 1375341396,
+  "at": "2026-12-18"
+ }
 }

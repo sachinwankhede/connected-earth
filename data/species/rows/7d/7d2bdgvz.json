@@ -9,5 +9,10 @@
  "sid": "7d2bdgvz",
  "sk": "taxon",
  "src": "legacy",
- "was": "atriplex-gardneri"
+ "was": "atriplex-gardneri",
+ "aboutFrom": {
+  "title": "Atriplex gardneri",
+  "rev": 1372675239,
+  "at": "2026-12-18"
+ }
 }

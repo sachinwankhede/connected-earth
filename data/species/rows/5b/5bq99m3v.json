@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Oenothera humifusa, the seabeach evening primrose or spreading evening primrose, is a species of flowering plant in the family Onagraceae.",
- "was": "oenothera-humifusa"
+ "was": "oenothera-humifusa",
+ "aboutFrom": {
+  "title": "Oenothera humifusa",
+  "rev": 1320833165,
+  "at": "2026-12-18"
+ }
 }

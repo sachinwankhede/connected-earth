@@ -9,5 +9,10 @@
  "sid": "kcxmb5xp",
  "sk": "taxon",
  "src": "legacy",
- "was": "cardamine-concatenata"
+ "was": "cardamine-concatenata",
+ "aboutFrom": {
+  "title": "Cardamine concatenata",
+  "rev": 1370463287,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "ts9g3j79",
  "sk": "taxon",
  "src": "legacy",
- "was": "chelonia-mydas"
+ "was": "chelonia-mydas",
+ "aboutFrom": {
+  "title": "Green sea turtle",
+  "rev": 1390947280,
+  "at": "2026-12-18"
+ }
 }

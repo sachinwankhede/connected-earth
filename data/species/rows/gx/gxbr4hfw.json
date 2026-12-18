@@ -9,5 +9,10 @@
  "sid": "gxbr4hfw",
  "sk": "taxon",
  "src": "legacy",
- "was": "bos-javanicus"
+ "was": "bos-javanicus",
+ "aboutFrom": {
+  "title": "Banteng",
+  "rev": 1387994734,
+  "at": "2026-12-18"
+ }
 }

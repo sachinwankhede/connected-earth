@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Euonymus fortunei, the spindle, Fortune's spindle, winter creeper or wintercreeper, is a species of flowering plant in the family Celastraceae, native to east Asia, including China, Korea, the…",
- "was": "euonymus-fortunei"
+ "was": "euonymus-fortunei",
+ "aboutFrom": {
+  "title": "Euonymus fortunei",
+  "rev": 1389810116,
+  "at": "2026-12-18"
+ }
 }

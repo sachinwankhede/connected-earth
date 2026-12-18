@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex grisea, the wood gray sedge or inflated narrow-leaf sedge, is a widespread species of flowering plant in the family Cyperaceae, native to eastern Canada and the central and eastern United…",
- "was": "carex-grisea"
+ "was": "carex-grisea",
+ "aboutFrom": {
+  "title": "Carex grisea",
+  "rev": 1177293412,
+  "at": "2026-12-18"
+ }
 }

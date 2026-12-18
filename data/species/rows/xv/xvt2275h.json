@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "eudyptes-pachyrhynchus",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Fiordland penguin",
+  "rev": 1386232463,
+  "at": "2026-12-18"
+ }
 }

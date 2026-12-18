@@ -9,5 +9,10 @@
  "sid": "4mvwtkpj",
  "sk": "taxon",
  "src": "legacy",
- "was": "pistacia-atlantica"
+ "was": "pistacia-atlantica",
+ "aboutFrom": {
+  "title": "Pistacia atlantica",
+  "rev": 1379060988,
+  "at": "2026-12-18"
+ }
 }

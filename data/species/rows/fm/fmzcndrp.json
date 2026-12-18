@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Kallstroemia grandiflora, the Arizona poppy, is a species of summer annual herb inhabiting the deserts of the Southwestern United States, California, and northern Mexico.",
- "was": "kallstroemia-grandiflora"
+ "was": "kallstroemia-grandiflora",
+ "aboutFrom": {
+  "title": "Kallstroemia grandiflora",
+  "rev": 1288491750,
+  "at": "2026-12-18"
+ }
 }

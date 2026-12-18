@@ -9,5 +9,10 @@
  "sid": "hvpjkmgk",
  "sk": "taxon",
  "src": "legacy",
- "was": "dicksonia-antarctica"
+ "was": "dicksonia-antarctica",
+ "aboutFrom": {
+  "title": "Dicksonia antarctica",
+  "rev": 1391363890,
+  "at": "2026-12-18"
+ }
 }

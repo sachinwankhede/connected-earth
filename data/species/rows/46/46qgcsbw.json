@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lathyrus latifolius, the perennial peavine, perennial pea, broad-leaved everlasting-pea, or just everlasting pea, is a robust, sprawling herbaceous perennial flowering plant in the pea family…",
- "was": "lathyrus-latifolius"
+ "was": "lathyrus-latifolius",
+ "aboutFrom": {
+  "title": "Lathyrus latifolius",
+  "rev": 1353012363,
+  "at": "2026-12-18"
+ }
 }

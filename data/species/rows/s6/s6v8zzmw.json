@@ -9,5 +9,10 @@
  "sid": "s6v8zzmw",
  "sk": "taxon",
  "src": "legacy",
- "was": "euploea-core"
+ "was": "euploea-core",
+ "aboutFrom": {
+  "title": "Euploea core",
+  "rev": 1379617013,
+  "at": "2026-12-18"
+ }
 }

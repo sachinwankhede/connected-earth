@@ -9,5 +9,10 @@
  "sid": "88w9cmnp",
  "sk": "taxon",
  "src": "legacy",
- "was": "spinus-pinus"
+ "was": "spinus-pinus",
+ "aboutFrom": {
+  "title": "Spinus pinus",
+  "rev": 1384389982,
+  "at": "2026-12-18"
+ }
 }

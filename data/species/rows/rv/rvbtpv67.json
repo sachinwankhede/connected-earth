@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Medicago lupulina, commonly known as black medick, nonesuch, or hop clover, is a plant of dry grassland belonging to Fabaceae, the legume or clover family.",
- "was": "medicago-lupulina"
+ "was": "medicago-lupulina",
+ "aboutFrom": {
+  "title": "Medicago lupulina",
+  "rev": 1387668607,
+  "at": "2026-12-18"
+ }
 }

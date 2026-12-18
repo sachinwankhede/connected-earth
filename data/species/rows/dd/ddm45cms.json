@@ -9,5 +9,10 @@
  "sid": "ddm45cms",
  "sk": "taxon",
  "src": "legacy",
- "was": "pleuronectes-platessa"
+ "was": "pleuronectes-platessa",
+ "aboutFrom": {
+  "title": "European plaice",
+  "rev": 1387132985,
+  "at": "2026-12-18"
+ }
 }

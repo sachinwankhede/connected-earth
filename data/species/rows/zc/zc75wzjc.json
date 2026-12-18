@@ -9,5 +9,10 @@
  "sid": "zc75wzjc",
  "sk": "taxon",
  "src": "legacy",
- "was": "eriogonum-umbellatum"
+ "was": "eriogonum-umbellatum",
+ "aboutFrom": {
+  "title": "Eriogonum umbellatum",
+  "rev": 1376842742,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "pmmwr9wc",
  "sk": "taxon",
  "src": "legacy",
- "was": "rhabdomys-pumilio"
+ "was": "rhabdomys-pumilio",
+ "aboutFrom": {
+  "title": "Rhabdomys pumilio",
+  "rev": 1358716498,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "jqk2snqt",
  "sk": "taxon",
  "src": "legacy",
- "was": "hesperia-comma"
+ "was": "hesperia-comma",
+ "aboutFrom": {
+  "title": "Hesperia comma",
+  "rev": 1387350808,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "mf5wrfgq",
  "sk": "taxon",
  "src": "legacy",
- "was": "arundinaria-gigantea"
+ "was": "arundinaria-gigantea",
+ "aboutFrom": {
+  "title": "Arundinaria gigantea",
+  "rev": 1391857961,
+  "at": "2026-12-18"
+ }
 }

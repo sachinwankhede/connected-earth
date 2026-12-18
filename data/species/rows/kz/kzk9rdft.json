@@ -9,5 +9,10 @@
  "sid": "kzk9rdft",
  "sk": "taxon",
  "src": "legacy",
- "was": "hordeum-jubatum"
+ "was": "hordeum-jubatum",
+ "aboutFrom": {
+  "title": "Hordeum jubatum",
+  "rev": 1353588568,
+  "at": "2026-12-18"
+ }
 }

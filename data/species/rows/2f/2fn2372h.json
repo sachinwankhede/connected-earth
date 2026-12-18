@@ -9,5 +9,10 @@
  "sid": "2fn2372h",
  "sk": "taxon",
  "src": "legacy",
- "was": "hordeum-spontaneum"
+ "was": "hordeum-spontaneum",
+ "aboutFrom": {
+  "title": "Hordeum vulgare",
+  "rev": 1386027526,
+  "at": "2026-12-18"
+ }
 }

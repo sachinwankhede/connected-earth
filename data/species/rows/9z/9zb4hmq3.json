@@ -9,5 +9,10 @@
  "sid": "9zb4hmq3",
  "sk": "taxon",
  "src": "legacy",
- "was": "spermophilus-relictus"
+ "was": "spermophilus-relictus",
+ "aboutFrom": {
+  "title": "Relict ground squirrel",
+  "rev": 1315235495,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Quercus coccinea, the scarlet oak, is a deciduous tree in the red oak section Lobatae of the genus Quercus, in the family Fagaceae.",
- "was": "quercus-coccinea"
+ "was": "quercus-coccinea",
+ "aboutFrom": {
+  "title": "Quercus coccinea",
+  "rev": 1378662530,
+  "at": "2026-12-18"
+ }
 }

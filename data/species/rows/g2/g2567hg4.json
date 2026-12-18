@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Platanthera clavellata, commonly known as the club-spur orchid or small green wood orchid, is a terrestrial orchid of North America.",
- "was": "platanthera-clavellata"
+ "was": "platanthera-clavellata",
+ "aboutFrom": {
+  "title": "Platanthera clavellata",
+  "rev": 1386334068,
+  "at": "2026-12-18"
+ }
 }

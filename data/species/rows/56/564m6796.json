@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The Savannah sparrow is a small New World sparrow that is the only member of the genus Passerculus. It is a widespread and abundant species that occupies open grassland habitats in North America.",
- "was": "passerculus-sandwichensis"
+ "was": "passerculus-sandwichensis",
+ "aboutFrom": {
+  "title": "Passerculus sandwichensis",
+  "rev": 1359322838,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "fb22hkrk",
  "sk": "taxon",
  "src": "legacy",
- "was": "sterna-paradisaea"
+ "was": "sterna-paradisaea",
+ "aboutFrom": {
+  "title": "Arctic tern",
+  "rev": 1383677899,
+  "at": "2026-12-18"
+ }
 }

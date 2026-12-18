@@ -9,5 +9,10 @@
  "sid": "48qdg6qq",
  "sk": "taxon",
  "src": "legacy",
- "was": "paradisaea-raggiana"
+ "was": "paradisaea-raggiana",
+ "aboutFrom": {
+  "title": "Raggiana bird-of-paradise",
+  "rev": 1380706180,
+  "at": "2026-12-18"
+ }
 }

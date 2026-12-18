@@ -11,5 +11,10 @@
  "sk": "taxon",
  "about": "Ranunculus trichophyllus, the threadleaf crowfoot, or thread-leaved water-crowfoot, is a plant species in the genus Ranunculus, native to Europe, Asia and North America.",
  "stage": "pilot",
- "was": "ranunculus-trichophyllus"
+ "was": "ranunculus-trichophyllus",
+ "aboutFrom": {
+  "title": "Ranunculus trichophyllus",
+  "rev": 1326310953,
+  "at": "2026-12-18"
+ }
 }

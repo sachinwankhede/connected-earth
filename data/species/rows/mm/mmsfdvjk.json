@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Vanduzea arquata, the black locust treehopper, is a species of treehopper in the family Membracidae. It is found in North America.",
- "was": "vanduzea-arquata"
+ "was": "vanduzea-arquata",
+ "aboutFrom": {
+  "title": "Vanduzea arquata",
+  "rev": 1293744544,
+  "at": "2026-12-18"
+ }
 }

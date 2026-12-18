@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The Arizona gray squirrel is a tree squirrel, in the genus Sciurus, endemic to the canyons and valleys surrounded by deciduous and mixed forests in eastern Arizona and northern Mexico.",
- "was": "sciurus-arizonensis"
+ "was": "sciurus-arizonensis",
+ "aboutFrom": {
+  "title": "Sciurus arizonensis",
+  "rev": 1391057519,
+  "at": "2026-12-18"
+ }
 }

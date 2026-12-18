@@ -9,5 +9,10 @@
  "sid": "cjtp4dhs",
  "sk": "taxon",
  "src": "legacy",
- "was": "phyciodes-tharos"
+ "was": "phyciodes-tharos",
+ "aboutFrom": {
+  "title": "Phyciodes tharos",
+  "rev": 1387998855,
+  "at": "2026-12-18"
+ }
 }

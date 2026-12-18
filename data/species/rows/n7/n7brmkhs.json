@@ -9,5 +9,10 @@
  "sid": "n7brmkhs",
  "sk": "taxon",
  "src": "legacy",
- "was": "echium-vulgare"
+ "was": "echium-vulgare",
+ "aboutFrom": {
+  "title": "Echium vulgare",
+  "rev": 1379352003,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "gvhmt4vv",
  "sk": "taxon",
  "src": "legacy",
- "was": "coreopsis-rosea"
+ "was": "coreopsis-rosea",
+ "aboutFrom": {
+  "title": "Coreopsis rosea",
+  "rev": 1302166516,
+  "at": "2026-12-18"
+ }
 }

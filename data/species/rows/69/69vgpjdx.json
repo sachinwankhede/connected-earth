@@ -9,5 +9,10 @@
  "sid": "69vgpjdx",
  "sk": "taxon",
  "src": "legacy",
- "was": "zenaida-auriculata"
+ "was": "zenaida-auriculata",
+ "aboutFrom": {
+  "title": "Eared dove",
+  "rev": 1389577707,
+  "at": "2026-12-18"
+ }
 }

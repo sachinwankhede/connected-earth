@@ -9,5 +9,10 @@
  "sid": "8q58wrq9",
  "sk": "taxon",
  "src": "legacy",
- "was": "calochortus-macrocarpus"
+ "was": "calochortus-macrocarpus",
+ "aboutFrom": {
+  "title": "Calochortus macrocarpus",
+  "rev": 1301024403,
+  "at": "2026-12-18"
+ }
 }

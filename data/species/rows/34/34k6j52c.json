@@ -9,5 +9,10 @@
  "sid": "34k6j52c",
  "sk": "taxon",
  "src": "legacy",
- "was": "prosopis-velutina"
+ "was": "prosopis-velutina",
+ "aboutFrom": {
+  "title": "Prosopis velutina",
+  "rev": 1347065688,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "x6mqd73h",
  "sk": "taxon",
  "src": "legacy",
- "was": "sophora-chrysophylla"
+ "was": "sophora-chrysophylla",
+ "aboutFrom": {
+  "title": "Sophora chrysophylla",
+  "rev": 1380848808,
+  "at": "2026-12-18"
+ }
 }

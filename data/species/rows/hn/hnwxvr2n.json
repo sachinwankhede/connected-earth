@@ -9,5 +9,10 @@
  "sid": "hnwxvr2n",
  "sk": "taxon",
  "src": "legacy",
- "was": "equus-quagga"
+ "was": "equus-quagga",
+ "aboutFrom": {
+  "title": "Plains zebra",
+  "rev": 1388530215,
+  "at": "2026-12-18"
+ }
 }

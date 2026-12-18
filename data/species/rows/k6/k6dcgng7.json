@@ -9,5 +9,10 @@
  "sid": "k6dcgng7",
  "sk": "taxon",
  "src": "legacy",
- "was": "chiococca-alba"
+ "was": "chiococca-alba",
+ "aboutFrom": {
+  "title": "Chiococca alba",
+  "rev": 1374209378,
+  "at": "2026-12-18"
+ }
 }

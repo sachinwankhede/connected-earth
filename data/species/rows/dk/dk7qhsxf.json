@@ -9,5 +9,10 @@
  "sid": "dk7qhsxf",
  "sk": "taxon",
  "src": "legacy",
- "was": "pitohui-dichrous"
+ "was": "pitohui-dichrous",
+ "aboutFrom": {
+  "title": "Hooded pitohui",
+  "rev": 1390833855,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sid": "954nx9jj",
  "sk": "taxon",
  "about": "Melissodes communis, the common long-horned bee, is a species of long-horned bee in the family Apidae. It is found in Central America and North America.",
- "was": "melissodes-communis"
+ "was": "melissodes-communis",
+ "aboutFrom": {
+  "title": "Melissodes communis",
+  "rev": 1176168841,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "podocarpus",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Podocarpus",
+  "rev": 1385439782,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "fqrm5xgc",
  "sk": "taxon",
  "src": "legacy",
- "was": "cecropia-pachystachya"
+ "was": "cecropia-pachystachya",
+ "aboutFrom": {
+  "title": "Cecropia pachystachya",
+  "rev": 1326261302,
+  "at": "2026-12-18"
+ }
 }

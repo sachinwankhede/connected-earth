@@ -9,5 +9,10 @@
  "sid": "wp7wmvgf",
  "sk": "taxon",
  "src": "legacy",
- "was": "arbutus-menziesii"
+ "was": "arbutus-menziesii",
+ "aboutFrom": {
+  "title": "Arbutus menziesii",
+  "rev": 1384815139,
+  "at": "2026-12-18"
+ }
 }

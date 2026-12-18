@@ -11,5 +11,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "haloxylon-ammodendron"
+ "was": "haloxylon-ammodendron",
+ "aboutFrom": {
+  "title": "Haloxylon ammodendron",
+  "rev": 1356938725,
+  "at": "2026-12-18"
+ }
 }

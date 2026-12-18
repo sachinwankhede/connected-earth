@@ -9,5 +9,10 @@
  "sid": "9xxjkpj4",
  "sk": "taxon",
  "src": "legacy",
- "was": "anser-brachyrhynchus"
+ "was": "anser-brachyrhynchus",
+ "aboutFrom": {
+  "title": "Pink-footed goose",
+  "rev": 1357275825,
+  "at": "2026-12-18"
+ }
 }

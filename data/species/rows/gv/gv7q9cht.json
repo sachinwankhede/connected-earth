@@ -9,5 +9,10 @@
  "sid": "gv7q9cht",
  "sk": "taxon",
  "src": "legacy",
- "was": "lupinus-leucophyllus"
+ "was": "lupinus-leucophyllus",
+ "aboutFrom": {
+  "title": "Lupinus leucophyllus",
+  "rev": 1094181496,
+  "at": "2026-12-18"
+ }
 }

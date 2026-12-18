@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Euthamia graminifolia, the grass-leaved goldenrod or flat-top goldenrod, is a North American species of plants in the family Asteraceae.",
- "was": "euthamia-graminifolia"
+ "was": "euthamia-graminifolia",
+ "aboutFrom": {
+  "title": "Euthamia graminifolia",
+  "rev": 1306383235,
+  "at": "2026-12-18"
+ }
 }

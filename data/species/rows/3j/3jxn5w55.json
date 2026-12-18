@@ -9,5 +9,10 @@
  "sid": "3jxn5w55",
  "sk": "taxon",
  "src": "legacy",
- "was": "carex-praegracilis"
+ "was": "carex-praegracilis",
+ "aboutFrom": {
+  "title": "Carex praegracilis",
+  "rev": 1297740270,
+  "at": "2026-12-18"
+ }
 }

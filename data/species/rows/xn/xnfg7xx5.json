@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Quercus oglethorpensis is a species of plant in the beech family. It is endemic to the United States.",
- "was": "quercus-oglethorpensis"
+ "was": "quercus-oglethorpensis",
+ "aboutFrom": {
+  "title": "Quercus oglethorpensis",
+  "rev": 1378831449,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "dgc7vbqh",
  "sk": "taxon",
  "src": "legacy",
- "was": "centaurea-stoebe"
+ "was": "centaurea-stoebe",
+ "aboutFrom": {
+  "title": "Centaurea stoebe",
+  "rev": 1366977597,
+  "at": "2026-12-18"
+ }
 }

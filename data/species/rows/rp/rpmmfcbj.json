@@ -9,5 +9,10 @@
  "sid": "rpmmfcbj",
  "sk": "taxon",
  "src": "legacy",
- "was": "otocolobus-manul"
+ "was": "otocolobus-manul",
+ "aboutFrom": {
+  "title": "Pallas's cat",
+  "rev": 1390230625,
+  "at": "2026-12-18"
+ }
 }

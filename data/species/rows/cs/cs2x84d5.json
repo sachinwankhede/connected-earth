@@ -9,5 +9,10 @@
  "sid": "cs2x84d5",
  "sk": "taxon",
  "src": "legacy",
- "was": "anchoa-mitchilli"
+ "was": "anchoa-mitchilli",
+ "aboutFrom": {
+  "title": "Bay anchovy",
+  "rev": 1387847152,
+  "at": "2026-12-18"
+ }
 }

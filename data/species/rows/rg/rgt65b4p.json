@@ -9,5 +9,10 @@
  "sid": "rgt65b4p",
  "sk": "taxon",
  "src": "legacy",
- "was": "diadema-antillarum"
+ "was": "diadema-antillarum",
+ "aboutFrom": {
+  "title": "Diadema antillarum",
+  "rev": 1380713286,
+  "at": "2026-12-18"
+ }
 }

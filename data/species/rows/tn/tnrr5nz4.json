@@ -9,5 +9,10 @@
  "sid": "tnrr5nz4",
  "sk": "taxon",
  "src": "legacy",
- "was": "dendrolagus-mbaiso"
+ "was": "dendrolagus-mbaiso",
+ "aboutFrom": {
+  "title": "Dingiso",
+  "rev": 1382021501,
+  "at": "2026-12-18"
+ }
 }

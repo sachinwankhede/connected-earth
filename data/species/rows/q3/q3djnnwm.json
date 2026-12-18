@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Celastrina lucia, the lucia azure, northern azure, eastern spring azure or northern spring azure, is a species of butterfly of the family Lycaenidae.",
- "was": "celastrina-lucia"
+ "was": "celastrina-lucia",
+ "aboutFrom": {
+  "title": "Celastrina lucia",
+  "rev": 1388326833,
+  "at": "2026-12-18"
+ }
 }

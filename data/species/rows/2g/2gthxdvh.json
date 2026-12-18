@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Hieracium venosum is a species of hawkweed in the tribe Cichorieae within the family Asteraceae. It is widespread and common in south-central Canada (Ontario) and the eastern United States.",
- "was": "hieracium-venosum"
+ "was": "hieracium-venosum",
+ "aboutFrom": {
+  "title": "Hieracium venosum",
+  "rev": 1385088662,
+  "at": "2026-12-18"
+ }
 }

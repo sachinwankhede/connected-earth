@@ -9,5 +9,10 @@
  "sid": "nzcjdbr9",
  "sk": "taxon",
  "src": "legacy",
- "was": "sitta-canadensis"
+ "was": "sitta-canadensis",
+ "aboutFrom": {
+  "title": "Sitta canadensis",
+  "rev": 1386482900,
+  "at": "2026-12-18"
+ }
 }

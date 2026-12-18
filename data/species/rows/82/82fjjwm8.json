@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ribes nevadense (sometimes spelled R. nevadaense) is a species of currant known by the common names Sierra currant and mountain pink currant.",
- "was": "ribes-nevadense"
+ "was": "ribes-nevadense",
+ "aboutFrom": {
+  "title": "Ribes nevadense",
+  "rev": 1270574978,
+  "at": "2026-12-18"
+ }
 }

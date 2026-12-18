@@ -11,5 +11,10 @@
  "stage": "pilot",
  "tl": 2,
  "was": "callosciurus-prevostii",
- "wiki": "Prevost's squirrel"
+ "wiki": "Prevost's squirrel",
+ "aboutFrom": {
+  "title": "Prevost's squirrel",
+  "rev": 1384915169,
+  "at": "2026-12-18"
+ }
 }

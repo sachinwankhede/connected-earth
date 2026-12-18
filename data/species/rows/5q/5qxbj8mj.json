@@ -9,5 +9,10 @@
  "sid": "5qxbj8mj",
  "sk": "taxon",
  "src": "legacy",
- "was": "nelumbo-lutea"
+ "was": "nelumbo-lutea",
+ "aboutFrom": {
+  "title": "Nelumbo lutea",
+  "rev": 1376863468,
+  "at": "2026-12-18"
+ }
 }

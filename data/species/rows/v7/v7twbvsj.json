@@ -10,5 +10,10 @@
  "sid": "v7twbvsj",
  "sk": "taxon",
  "src": "legacy",
- "was": "ailuropoda-melanoleuca"
+ "was": "ailuropoda-melanoleuca",
+ "aboutFrom": {
+  "title": "Giant panda",
+  "rev": 1390884569,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The American yellow warbler, also known as the northern yellow warbler, is a New World warbler.",
- "was": "setophaga-aestiva"
+ "was": "setophaga-aestiva",
+ "aboutFrom": {
+  "title": "Setophaga aestiva",
+  "rev": 1390439440,
+  "at": "2026-12-18"
+ }
 }

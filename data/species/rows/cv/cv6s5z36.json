@@ -9,5 +9,10 @@
  "sid": "cv6s5z36",
  "sk": "taxon",
  "src": "legacy",
- "was": "cygnus-olor"
+ "was": "cygnus-olor",
+ "aboutFrom": {
+  "title": "Mute swan",
+  "rev": 1390676687,
+  "at": "2026-12-18"
+ }
 }

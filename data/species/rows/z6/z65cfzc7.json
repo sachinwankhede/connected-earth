@@ -10,5 +10,10 @@
  "sid": "z65cfzc7",
  "sk": "taxon",
  "src": "legacy",
- "was": "mauritia-flexuosa"
+ "was": "mauritia-flexuosa",
+ "aboutFrom": {
+  "title": "Mauritia flexuosa",
+  "rev": 1357626951,
+  "at": "2026-12-18"
+ }
 }

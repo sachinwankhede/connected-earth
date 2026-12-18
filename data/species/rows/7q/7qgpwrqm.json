@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Oreta rosea, the rose hooktip moth, is a moth in the family Drepanidae. It was described by Francis Walker in 1855.",
- "was": "oreta-rosea"
+ "was": "oreta-rosea",
+ "aboutFrom": {
+  "title": "Oreta rosea",
+  "rev": 1347581005,
+  "at": "2026-12-18"
+ }
 }

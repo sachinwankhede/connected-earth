@@ -9,5 +9,10 @@
  "sid": "h655b7h7",
  "sk": "taxon",
  "src": "legacy",
- "was": "thalassarche-melanophris"
+ "was": "thalassarche-melanophris",
+ "aboutFrom": {
+  "title": "Black-browed albatross",
+  "rev": 1379047723,
+  "at": "2026-12-18"
+ }
 }

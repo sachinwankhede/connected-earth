@@ -9,5 +9,10 @@
  "sid": "dwctshgg",
  "sk": "taxon",
  "src": "legacy",
- "was": "erythronium-grandiflorum"
+ "was": "erythronium-grandiflorum",
+ "aboutFrom": {
+  "title": "Erythronium grandiflorum",
+  "rev": 1297840326,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "tzf7n3x6",
  "sk": "taxon",
  "src": "legacy",
- "was": "solanum-elaeagnifolium"
+ "was": "solanum-elaeagnifolium",
+ "aboutFrom": {
+  "title": "Solanum elaeagnifolium",
+  "rev": 1378479448,
+  "at": "2026-12-18"
+ }
 }

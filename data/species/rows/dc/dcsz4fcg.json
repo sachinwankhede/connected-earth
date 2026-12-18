@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Vulpia myuros, the annual fescue, or rat's-tail fescue, is an annual flowering plant in grass family Poaceae.",
- "was": "festuca-myuros"
+ "was": "festuca-myuros",
+ "aboutFrom": {
+  "title": "Festuca myuros",
+  "rev": 1368533288,
+  "at": "2026-12-18"
+ }
 }

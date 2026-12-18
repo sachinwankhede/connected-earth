@@ -9,5 +9,10 @@
  "sid": "f4d486f4",
  "sk": "taxon",
  "src": "legacy",
- "was": "setophaga-pinus"
+ "was": "setophaga-pinus",
+ "aboutFrom": {
+  "title": "Setophaga pinus",
+  "rev": 1380700417,
+  "at": "2026-12-18"
+ }
 }

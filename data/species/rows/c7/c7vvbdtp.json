@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Argentina anserina is a perennial flowering plant in the rose family, Rosaceae. It is known by the common names silverweed, common silverweed or silver cinquefoil.",
- "was": "argentina-anserina"
+ "was": "argentina-anserina",
+ "aboutFrom": {
+  "title": "Argentina anserina",
+  "rev": 1379030452,
+  "at": "2026-12-18"
+ }
 }

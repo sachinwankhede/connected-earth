@@ -9,5 +9,10 @@
  "sid": "s4t6gn2j",
  "sk": "taxon",
  "src": "legacy",
- "was": "spizella-passerina"
+ "was": "spizella-passerina",
+ "aboutFrom": {
+  "title": "Spizella passerina",
+  "rev": 1380658719,
+  "at": "2026-12-18"
+ }
 }

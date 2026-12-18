@@ -9,5 +9,10 @@
  "sid": "zrz27gcz",
  "sk": "taxon",
  "src": "legacy",
- "was": "mytilus-edulis"
+ "was": "mytilus-edulis",
+ "aboutFrom": {
+  "title": "Mytilus edulis",
+  "rev": 1387319907,
+  "at": "2026-12-18"
+ }
 }

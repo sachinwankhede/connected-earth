@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Malacothamnus fasciculatus is a species of flowering plant in the mallow family, which has four varieties. It is endemic to southwestern California and northwestern Baja California.",
- "was": "malacothamnus-fasciculatus"
+ "was": "malacothamnus-fasciculatus",
+ "aboutFrom": {
+  "title": "Malacothamnus fasciculatus",
+  "rev": 1390203208,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "s2pvzj64",
  "sk": "taxon",
  "src": "legacy",
- "was": "setaria-viridis"
+ "was": "setaria-viridis",
+ "aboutFrom": {
+  "title": "Setaria viridis",
+  "rev": 1373982704,
+  "at": "2026-12-18"
+ }
 }

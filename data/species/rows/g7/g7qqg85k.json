@@ -9,5 +9,10 @@
  "sid": "g7qqg85k",
  "sk": "taxon",
  "src": "legacy",
- "was": "crotalus-oreganus"
+ "was": "crotalus-oreganus",
+ "aboutFrom": {
+  "title": "Crotalus oreganus",
+  "rev": 1391897806,
+  "at": "2026-12-18"
+ }
 }

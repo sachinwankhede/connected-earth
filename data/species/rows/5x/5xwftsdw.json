@@ -9,5 +9,10 @@
  "sid": "5xwftsdw",
  "sk": "taxon",
  "src": "legacy",
- "was": "spinus-spinus"
+ "was": "spinus-spinus",
+ "aboutFrom": {
+  "title": "Eurasian siskin",
+  "rev": 1386476430,
+  "at": "2026-12-18"
+ }
 }

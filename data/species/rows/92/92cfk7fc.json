@@ -9,5 +9,10 @@
  "sid": "92cfk7fc",
  "sk": "taxon",
  "src": "legacy",
- "was": "hudsonia-tomentosa"
+ "was": "hudsonia-tomentosa",
+ "aboutFrom": {
+  "title": "Hudsonia tomentosa",
+  "rev": 1365199576,
+  "at": "2026-12-18"
+ }
 }

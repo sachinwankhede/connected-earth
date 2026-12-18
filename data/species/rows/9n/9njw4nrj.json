@@ -9,5 +9,10 @@
  "sid": "9njw4nrj",
  "sk": "taxon",
  "src": "legacy",
- "was": "pelecanus-erythrorhynchos"
+ "was": "pelecanus-erythrorhynchos",
+ "aboutFrom": {
+  "title": "American white pelican",
+  "rev": 1386612130,
+  "at": "2026-12-18"
+ }
 }

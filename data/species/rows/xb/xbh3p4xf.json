@@ -9,5 +9,10 @@
  "sid": "xbh3p4xf",
  "sk": "taxon",
  "src": "legacy",
- "was": "agrostis-stolonifera"
+ "was": "agrostis-stolonifera",
+ "aboutFrom": {
+  "title": "Agrostis stolonifera",
+  "rev": 1371124700,
+  "at": "2026-12-18"
+ }
 }

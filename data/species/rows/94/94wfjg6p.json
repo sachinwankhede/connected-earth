@@ -9,5 +9,10 @@
  "sid": "94wfjg6p",
  "sk": "taxon",
  "src": "legacy",
- "was": "pygoctenucha-terminalis"
+ "was": "pygoctenucha-terminalis",
+ "aboutFrom": {
+  "title": "Pygoctenucha terminalis",
+  "rev": 1347593203,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "trillium"
+ "was": "trillium",
+ "aboutFrom": {
+  "title": "Trillium",
+  "rev": 1392134503,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "dmr25vxz",
  "sk": "taxon",
  "src": "legacy",
- "was": "hydrangea-arborescens"
+ "was": "hydrangea-arborescens",
+ "aboutFrom": {
+  "title": "Hydrangea arborescens",
+  "rev": 1381058968,
+  "at": "2026-12-18"
+ }
 }

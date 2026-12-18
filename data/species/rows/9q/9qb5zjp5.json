@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lethe anthedon, the northern pearly-eye, is a species of butterfly in the subfamily Satyrinae of the family Nymphalidae.",
- "was": "lethe-anthedon"
+ "was": "lethe-anthedon",
+ "aboutFrom": {
+  "title": "Lethe anthedon",
+  "rev": 1369748625,
+  "at": "2026-12-18"
+ }
 }

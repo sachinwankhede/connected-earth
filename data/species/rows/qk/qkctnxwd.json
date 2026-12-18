@@ -9,5 +9,10 @@
  "sid": "qkctnxwd",
  "sk": "taxon",
  "src": "legacy",
- "was": "senecio-spartioides"
+ "was": "senecio-spartioides",
+ "aboutFrom": {
+  "title": "Senecio spartioides",
+  "rev": 1382520130,
+  "at": "2026-12-18"
+ }
 }

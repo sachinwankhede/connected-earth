@@ -9,5 +9,10 @@
  "sid": "8qw8d9fk",
  "sk": "taxon",
  "src": "legacy",
- "was": "myrmecophaga-tridactyla"
+ "was": "myrmecophaga-tridactyla",
+ "aboutFrom": {
+  "title": "Giant anteater",
+  "rev": 1390348950,
+  "at": "2026-12-18"
+ }
 }

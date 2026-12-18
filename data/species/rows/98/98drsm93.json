@@ -9,5 +9,10 @@
  "sid": "98drsm93",
  "sk": "taxon",
  "src": "legacy",
- "was": "quercus-nigra"
+ "was": "quercus-nigra",
+ "aboutFrom": {
+  "title": "Quercus nigra",
+  "rev": 1363279434,
+  "at": "2026-12-18"
+ }
 }

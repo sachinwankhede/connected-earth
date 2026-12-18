@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Quercus fusiformis (also often referred to as Q. virginiana var.",
- "was": "quercus-fusiformis"
+ "was": "quercus-fusiformis",
+ "aboutFrom": {
+  "title": "Quercus fusiformis",
+  "rev": 1363003353,
+  "at": "2026-12-18"
+ }
 }

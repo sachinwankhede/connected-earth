@@ -9,5 +9,10 @@
  "sid": "dt9cssp3",
  "sk": "taxon",
  "src": "legacy",
- "was": "procyon-lotor"
+ "was": "procyon-lotor",
+ "aboutFrom": {
+  "title": "Procyon lotor",
+  "rev": 1389786041,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Symphoricarpos longiflorus is a species of flowering plant in the honeysuckle family known by the common names desert snowberry and fragrant snowberry.",
- "was": "symphoricarpos-longiflorus"
+ "was": "symphoricarpos-longiflorus",
+ "aboutFrom": {
+  "title": "Symphoricarpos longiflorus",
+  "rev": 1195446077,
+  "at": "2026-12-18"
+ }
 }

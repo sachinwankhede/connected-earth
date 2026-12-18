@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "eryx-elegans"
+ "was": "eryx-elegans",
+ "aboutFrom": {
+  "title": "Eryx elegans",
+  "rev": 1338217053,
+  "at": "2026-12-18"
+ }
 }

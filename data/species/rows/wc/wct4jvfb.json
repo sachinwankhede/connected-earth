@@ -9,5 +9,10 @@
  "sid": "wct4jvfb",
  "sk": "taxon",
  "src": "legacy",
- "was": "pituophis-catenifer"
+ "was": "pituophis-catenifer",
+ "aboutFrom": {
+  "title": "Pituophis catenifer",
+  "rev": 1374717240,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Agalinis fasciculata (commonly known as beach false foxglove) is an annual species native to the southeastern United States. A.",
- "was": "agalinis-fasciculata"
+ "was": "agalinis-fasciculata",
+ "aboutFrom": {
+  "title": "Agalinis fasciculata",
+  "rev": 1360675520,
+  "at": "2026-12-18"
+ }
 }

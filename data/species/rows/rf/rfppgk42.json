@@ -9,5 +9,10 @@
  "sid": "rfppgk42",
  "sk": "taxon",
  "src": "legacy",
- "was": "trimeresurus-sabahi"
+ "was": "trimeresurus-sabahi",
+ "aboutFrom": {
+  "title": "Trimeresurus sabahi",
+  "rev": 1358771503,
+  "at": "2026-12-18"
+ }
 }

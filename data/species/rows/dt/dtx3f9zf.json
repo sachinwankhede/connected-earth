@@ -9,5 +9,10 @@
  "sid": "dtx3f9zf",
  "sk": "taxon",
  "src": "legacy",
- "was": "macaca-fuscata"
+ "was": "macaca-fuscata",
+ "aboutFrom": {
+  "title": "Yakushima macaque",
+  "rev": 1381877472,
+  "at": "2026-12-18"
+ }
 }

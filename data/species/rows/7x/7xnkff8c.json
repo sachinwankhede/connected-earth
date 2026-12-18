@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The beech blight aphid is a small insect in the order Hemiptera that feeds primarily on the sap of American beech trees. The aphids form dense colonies on small branches and the undersides of leaves.",
- "was": "grylloprociphilus-imbricator"
+ "was": "grylloprociphilus-imbricator",
+ "aboutFrom": {
+  "title": "Grylloprociphilus imbricator",
+  "rev": 1378604393,
+  "at": "2026-12-18"
+ }
 }

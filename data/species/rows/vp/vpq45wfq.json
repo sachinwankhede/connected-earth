@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Brickellia microphylla, the littleleaf brickellbush, is a flowering plant species in the family Asteraceae native to western North America.",
- "was": "brickellia-microphylla"
+ "was": "brickellia-microphylla",
+ "aboutFrom": {
+  "title": "Brickellia microphylla",
+  "rev": 1297739918,
+  "at": "2026-12-18"
+ }
 }

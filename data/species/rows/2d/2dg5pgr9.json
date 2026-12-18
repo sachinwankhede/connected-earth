@@ -9,5 +9,10 @@
  "sid": "2dg5pgr9",
  "sk": "taxon",
  "src": "legacy",
- "was": "allium-stellatum"
+ "was": "allium-stellatum",
+ "aboutFrom": {
+  "title": "Allium stellatum",
+  "rev": 1379563431,
+  "at": "2026-12-18"
+ }
 }

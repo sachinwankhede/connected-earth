@@ -9,5 +9,10 @@
  "sid": "bzszdcn8",
  "sk": "taxon",
  "src": "legacy",
- "was": "cariama-cristata"
+ "was": "cariama-cristata",
+ "aboutFrom": {
+  "title": "Red-legged seriema",
+  "rev": 1387264184,
+  "at": "2026-12-18"
+ }
 }

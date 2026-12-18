@@ -10,5 +10,10 @@
  "sid": "nmq49gxf",
  "sk": "taxon",
  "src": "legacy",
- "was": "chionochloa-rubra"
+ "was": "chionochloa-rubra",
+ "aboutFrom": {
+  "title": "Chionochloa rubra",
+  "rev": 1287717750,
+  "at": "2026-12-18"
+ }
 }

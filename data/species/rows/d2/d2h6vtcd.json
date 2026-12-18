@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Apocynum cannabinum is a perennial herbaceous plant that grows throughout much of North America—in the southern half of Canada and throughout the United States.",
- "was": "apocynum-cannabinum"
+ "was": "apocynum-cannabinum",
+ "aboutFrom": {
+  "title": "Apocynum cannabinum",
+  "rev": 1377684170,
+  "at": "2026-12-18"
+ }
 }

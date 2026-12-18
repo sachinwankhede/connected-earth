@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Asphondylia auripila, the large creosote gall midge, is a species of gall midge in the family Cecidomyiidae. This species utilizes creosote bushes as host plants for forming galls.",
- "was": "asphondylia-auripila"
+ "was": "asphondylia-auripila",
+ "aboutFrom": {
+  "title": "Asphondylia auripila",
+  "rev": 1374919292,
+  "at": "2026-12-18"
+ }
 }

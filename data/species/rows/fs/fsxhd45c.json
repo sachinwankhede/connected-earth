@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 2,
  "was": "elephas-maximus-indicus",
- "wiki": "Indian elephant"
+ "wiki": "Indian elephant",
+ "aboutFrom": {
+  "title": "Indian elephant",
+  "rev": 1390630720,
+  "at": "2026-12-18"
+ }
 }

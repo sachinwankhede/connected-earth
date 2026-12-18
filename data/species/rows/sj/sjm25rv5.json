@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Cornus amomum, the silky dogwood, is a species of dogwood native to southern Ontario and the eastern United States, from Michigan and Vermont south to Alabama and Florida.",
- "was": "cornus-amomum"
+ "was": "cornus-amomum",
+ "aboutFrom": {
+  "title": "Cornus amomum",
+  "rev": 1382136355,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "9sjd8f2m",
  "sk": "taxon",
  "src": "legacy",
- "was": "nymphalis-californica"
+ "was": "nymphalis-californica",
+ "aboutFrom": {
+  "title": "Nymphalis californica",
+  "rev": 1384906533,
+  "at": "2026-12-18"
+ }
 }

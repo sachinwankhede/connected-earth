@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Anthocharis midea, the falcate orangetip, is a North American butterfly that was described in 1809 by Jacob Hübner. It belongs to the family Pieridae, which is the white and sulphurs.",
- "was": "anthocharis-midea"
+ "was": "anthocharis-midea",
+ "aboutFrom": {
+  "title": "Anthocharis midea",
+  "rev": 1389645470,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Persicaria maculosa is an annual plant in the buckwheat family, Polygonaceae.",
- "was": "persicaria-maculosa"
+ "was": "persicaria-maculosa",
+ "aboutFrom": {
+  "title": "Persicaria maculosa",
+  "rev": 1371184000,
+  "at": "2026-12-18"
+ }
 }

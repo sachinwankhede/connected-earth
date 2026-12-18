@@ -9,5 +9,10 @@
  "sid": "wwrqgrkk",
  "sk": "taxon",
  "src": "legacy",
- "was": "meleagris-gallopavo"
+ "was": "meleagris-gallopavo",
+ "aboutFrom": {
+  "title": "Meleagris gallopavo",
+  "rev": 1391904807,
+  "at": "2026-12-18"
+ }
 }

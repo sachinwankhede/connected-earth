@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Agave havardiana is a plant species native to the Big Bend area of western Texas as well as Chihuahua and Coahuila. It prefers grassy to rocky slopes or woodlands at elevations of 1200–2000 m.",
- "was": "agave-havardiana"
+ "was": "agave-havardiana",
+ "aboutFrom": {
+  "title": "Agave havardiana",
+  "rev": 1323178227,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Epeolus scutellaris, the red-chested cuckoo nomad bee, is a species of cuckoo bee in the family Apidae. It is found in the United States and Mexico.",
- "was": "epeolus-scutellaris"
+ "was": "epeolus-scutellaris",
+ "aboutFrom": {
+  "title": "Epeolus scutellaris",
+  "rev": 1301976810,
+  "at": "2026-12-18"
+ }
 }

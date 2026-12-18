@@ -10,5 +10,10 @@
  "sid": "kpcthcnj",
  "sk": "taxon",
  "src": "legacy",
- "was": "euterpe-edulis"
+ "was": "euterpe-edulis",
+ "aboutFrom": {
+  "title": "Euterpe edulis",
+  "rev": 1282881458,
+  "at": "2026-12-18"
+ }
 }

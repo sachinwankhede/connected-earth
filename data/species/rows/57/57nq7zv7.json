@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ribes sanguineum, the flowering currant, redflower currant, red-flowering currant, or red currant is a North American species of flowering plant in the family Grossulariaceae.",
- "was": "ribes-sanguineum"
+ "was": "ribes-sanguineum",
+ "aboutFrom": {
+  "title": "Ribes sanguineum",
+  "rev": 1380439445,
+  "at": "2026-12-18"
+ }
 }

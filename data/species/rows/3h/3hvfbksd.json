@@ -9,5 +9,10 @@
  "sid": "3hvfbksd",
  "sk": "taxon",
  "src": "legacy",
- "was": "buteo-jamaicensis"
+ "was": "buteo-jamaicensis",
+ "aboutFrom": {
+  "title": "Buteo jamaicensis",
+  "rev": 1390913867,
+  "at": "2026-12-18"
+ }
 }

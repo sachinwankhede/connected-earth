@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rubus canadensis is a North American species of flowering plant in the rose family known by the common names smooth blackberry, Canadian blackberry, thornless blackberry and smooth highbush…",
- "was": "rubus-canadensis"
+ "was": "rubus-canadensis",
+ "aboutFrom": {
+  "title": "Rubus canadensis",
+  "rev": 1353976639,
+  "at": "2026-12-18"
+ }
 }

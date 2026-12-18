@@ -9,5 +9,10 @@
  "sid": "t5wxwww9",
  "sk": "taxon",
  "src": "legacy",
- "was": "hippotragus-equinus"
+ "was": "hippotragus-equinus",
+ "aboutFrom": {
+  "title": "Roan antelope",
+  "rev": 1381276328,
+  "at": "2026-12-18"
+ }
 }

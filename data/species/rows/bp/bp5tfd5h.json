@@ -9,5 +9,10 @@
  "sid": "bp5tfd5h",
  "sk": "taxon",
  "src": "legacy",
- "was": "papilio-canadensis"
+ "was": "papilio-canadensis",
+ "aboutFrom": {
+  "title": "Papilio canadensis",
+  "rev": 1377862860,
+  "at": "2026-12-18"
+ }
 }

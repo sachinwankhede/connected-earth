@@ -9,5 +9,10 @@
  "sid": "ht659fw7",
  "sk": "taxon",
  "src": "legacy",
- "was": "foeniculum-vulgare"
+ "was": "foeniculum-vulgare",
+ "aboutFrom": {
+  "title": "Foeniculum vulgare",
+  "rev": 1381053442,
+  "at": "2026-12-18"
+ }
 }

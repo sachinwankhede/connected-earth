@@ -9,5 +9,10 @@
  "sid": "vn6nmpzh",
  "sk": "taxon",
  "src": "legacy",
- "was": "papio-papio"
+ "was": "papio-papio",
+ "aboutFrom": {
+  "title": "Guinea baboon",
+  "rev": 1388317017,
+  "at": "2026-12-18"
+ }
 }

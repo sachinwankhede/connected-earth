@@ -9,5 +9,10 @@
  "sid": "dhtgr3g6",
  "sk": "taxon",
  "src": "legacy",
- "was": "sciurus-anomalus"
+ "was": "sciurus-anomalus",
+ "aboutFrom": {
+  "title": "Caucasian squirrel",
+  "rev": 1388858156,
+  "at": "2026-12-18"
+ }
 }

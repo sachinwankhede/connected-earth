@@ -9,5 +9,10 @@
  "sid": "95ghzkzd",
  "sk": "taxon",
  "src": "legacy",
- "was": "rosa-multiflora"
+ "was": "rosa-multiflora",
+ "aboutFrom": {
+  "title": "Rosa multiflora",
+  "rev": 1365855192,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Quercus imbricaria, the shingle oak, is a deciduous tree in the red oak group of oaks. It is native primarily to the Midwestern and Upper South regions of North America.",
- "was": "quercus-imbricaria"
+ "was": "quercus-imbricaria",
+ "aboutFrom": {
+  "title": "Quercus imbricaria",
+  "rev": 1363508484,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "gh8ckp5h",
  "sk": "taxon",
  "src": "legacy",
- "was": "spermophilus-fulvus"
+ "was": "spermophilus-fulvus",
+ "aboutFrom": {
+  "title": "Yellow ground squirrel",
+  "rev": 1350051056,
+  "at": "2026-12-18"
+ }
 }

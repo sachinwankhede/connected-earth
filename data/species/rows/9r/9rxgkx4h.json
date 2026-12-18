@@ -9,5 +9,10 @@
  "sid": "9rxgkx4h",
  "sk": "taxon",
  "src": "legacy",
- "was": "craspedocephalus-malabaricus"
+ "was": "craspedocephalus-malabaricus",
+ "aboutFrom": {
+  "title": "Malabar pit viper",
+  "rev": 1388013355,
+  "at": "2026-12-18"
+ }
 }

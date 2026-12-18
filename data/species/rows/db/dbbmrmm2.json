@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 1,
  "was": "syzygium-glenum",
- "wiki": "Syzygium glenum"
+ "wiki": "Syzygium glenum",
+ "aboutFrom": {
+  "title": "Syzygium glenum",
+  "rev": 1329587022,
+  "at": "2026-12-18"
+ }
 }

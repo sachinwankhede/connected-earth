@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The Mexican woodrat is a medium-sized pack rat.",
- "was": "neotoma-mexicana"
+ "was": "neotoma-mexicana",
+ "aboutFrom": {
+  "title": "Neotoma mexicana",
+  "rev": 1380858169,
+  "at": "2026-12-18"
+ }
 }

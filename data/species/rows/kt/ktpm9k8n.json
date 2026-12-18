@@ -9,5 +9,10 @@
  "sid": "ktpm9k8n",
  "sk": "taxon",
  "src": "legacy",
- "was": "accipiter-rufitorques"
+ "was": "accipiter-rufitorques",
+ "aboutFrom": {
+  "title": "Fiji goshawk",
+  "rev": 1313779305,
+  "at": "2026-12-18"
+ }
 }

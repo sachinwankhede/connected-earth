@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Sphex ichneumoneus, known commonly as the great golden digger wasp or great golden sand digger is a wasp in the family Sphecidae.",
- "was": "sphex-ichneumoneus"
+ "was": "sphex-ichneumoneus",
+ "aboutFrom": {
+  "title": "Sphex ichneumoneus",
+  "rev": 1387514113,
+  "at": "2026-12-18"
+ }
 }

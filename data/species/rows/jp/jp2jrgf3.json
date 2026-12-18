@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rosa woodsii is a species of wild rose known by the common names Woods' rose, interior rose, common wild rose, mountain rose, pear-hip rose, and prairie rose.",
- "was": "rosa-woodsii"
+ "was": "rosa-woodsii",
+ "aboutFrom": {
+  "title": "Rosa woodsii",
+  "rev": 1334383733,
+  "at": "2026-12-18"
+ }
 }

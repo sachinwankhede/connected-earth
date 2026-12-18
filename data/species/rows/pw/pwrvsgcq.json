@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lonicera japonica, known as Japanese honeysuckle and golden-and-silver honeysuckle, is a species of honeysuckle native to East Asia, including many parts of China.",
- "was": "lonicera-japonica"
+ "was": "lonicera-japonica",
+ "aboutFrom": {
+  "title": "Lonicera japonica",
+  "rev": 1390352192,
+  "at": "2026-12-18"
+ }
 }

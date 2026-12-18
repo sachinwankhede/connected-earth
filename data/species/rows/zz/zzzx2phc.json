@@ -9,5 +9,10 @@
  "sid": "zzzx2phc",
  "sk": "taxon",
  "src": "legacy",
- "was": "sciurus-carolinensis"
+ "was": "sciurus-carolinensis",
+ "aboutFrom": {
+  "title": "Sciurus carolinensis",
+  "rev": 1384566601,
+  "at": "2026-12-18"
+ }
 }

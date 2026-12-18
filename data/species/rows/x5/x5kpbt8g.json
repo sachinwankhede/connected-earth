@@ -10,5 +10,10 @@
  "sid": "x5kpbt8g",
  "sk": "taxon",
  "src": "legacy",
- "was": "acropora-palmata"
+ "was": "acropora-palmata",
+ "aboutFrom": {
+  "title": "Elkhorn coral",
+  "rev": 1390922706,
+  "at": "2026-12-18"
+ }
 }

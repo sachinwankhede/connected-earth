@@ -9,5 +9,10 @@
  "sid": "nstxgz7x",
  "sk": "taxon",
  "src": "legacy",
- "was": "boselaphus-tragocamelus"
+ "was": "boselaphus-tragocamelus",
+ "aboutFrom": {
+  "title": "Nilgai",
+  "rev": 1388754370,
+  "at": "2026-12-18"
+ }
 }

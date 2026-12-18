@@ -9,5 +9,10 @@
  "sid": "sc8xqds3",
  "sk": "taxon",
  "src": "legacy",
- "was": "parnassia-grandifolia"
+ "was": "parnassia-grandifolia",
+ "aboutFrom": {
+  "title": "Parnassia grandifolia",
+  "rev": 1304967163,
+  "at": "2026-12-18"
+ }
 }

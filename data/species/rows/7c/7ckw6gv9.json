@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Osmundastrum cinnamomeum, commonly known as the cinnamon fern or the buckhorn fern, is a species of royal fern native to the Americas and Asia.",
- "was": "osmundastrum-cinnamomeum"
+ "was": "osmundastrum-cinnamomeum",
+ "aboutFrom": {
+  "title": "Osmundastrum cinnamomeum",
+  "rev": 1391366293,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "f2qj7ks5",
  "sk": "taxon",
  "src": "legacy",
- "was": "asclepias-latifolia"
+ "was": "asclepias-latifolia",
+ "aboutFrom": {
+  "title": "Asclepias latifolia",
+  "rev": 1320257567,
+  "at": "2026-12-18"
+ }
 }

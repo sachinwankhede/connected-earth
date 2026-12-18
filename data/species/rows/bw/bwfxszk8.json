@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Boerhavia coccinea is a species of flowering plant in the four o'clock family which is known by many common names, including tar vine scarlet spiderling and red boerhavia.",
- "was": "boerhavia-coccinea"
+ "was": "boerhavia-coccinea",
+ "aboutFrom": {
+  "title": "Boerhavia coccinea",
+  "rev": 1374628713,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "x6jngvks",
  "sk": "taxon",
  "src": "legacy",
- "was": "lemmiscus-curtatus"
+ "was": "lemmiscus-curtatus",
+ "aboutFrom": {
+  "title": "Lemmiscus curtatus",
+  "rev": 1315397680,
+  "at": "2026-12-18"
+ }
 }

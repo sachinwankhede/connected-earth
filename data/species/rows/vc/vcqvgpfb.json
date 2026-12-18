@@ -9,5 +9,10 @@
  "sid": "vcqvgpfb",
  "sk": "taxon",
  "src": "legacy",
- "was": "bombus-affinis"
+ "was": "bombus-affinis",
+ "aboutFrom": {
+  "title": "Bombus affinis",
+  "rev": 1389247592,
+  "at": "2026-12-18"
+ }
 }

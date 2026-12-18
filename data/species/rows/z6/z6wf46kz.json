@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Phyllanthus caroliniensis, the Carolina leafflower, is a flowering plant native to the Americas, from the southeastern United States all the way to Argentina.",
- "was": "phyllanthus-caroliniensis"
+ "was": "phyllanthus-caroliniensis",
+ "aboutFrom": {
+  "title": "Phyllanthus caroliniensis",
+  "rev": 1297745503,
+  "at": "2026-12-18"
+ }
 }

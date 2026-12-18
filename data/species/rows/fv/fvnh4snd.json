@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The Southern Plains woodrat is a species of rodent in the family Cricetidae. It is found in northwest Mexico and in Colorado, Kansas, New Mexico, Oklahoma, and Texas in the United States.",
- "was": "neotoma-micropus"
+ "was": "neotoma-micropus",
+ "aboutFrom": {
+  "title": "Neotoma micropus",
+  "rev": 1315301894,
+  "at": "2026-12-18"
+ }
 }

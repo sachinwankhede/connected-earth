@@ -10,5 +10,10 @@
  "sid": "6mp4k7vx",
  "sk": "taxon",
  "src": "legacy",
- "was": "parinari-excelsa"
+ "was": "parinari-excelsa",
+ "aboutFrom": {
+  "title": "Parinari excelsa",
+  "rev": 1355339219,
+  "at": "2026-12-18"
+ }
 }

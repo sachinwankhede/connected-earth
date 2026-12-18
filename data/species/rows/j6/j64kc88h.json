@@ -9,5 +9,10 @@
  "sid": "j64kc88h",
  "sk": "taxon",
  "src": "legacy",
- "was": "ratibida-pinnata"
+ "was": "ratibida-pinnata",
+ "aboutFrom": {
+  "title": "Ratibida pinnata",
+  "rev": 1297709962,
+  "at": "2026-12-18"
+ }
 }

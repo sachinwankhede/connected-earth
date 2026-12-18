@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The eastern forktail is a species of damselfly in the family Coenagrionidae.",
- "was": "ischnura-verticalis"
+ "was": "ischnura-verticalis",
+ "aboutFrom": {
+  "title": "Ischnura verticalis",
+  "rev": 1390539449,
+  "at": "2026-12-18"
+ }
 }

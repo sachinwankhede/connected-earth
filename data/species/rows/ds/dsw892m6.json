@@ -9,5 +9,10 @@
  "sid": "dsw892m6",
  "sk": "taxon",
  "src": "legacy",
- "was": "amazona-aestiva"
+ "was": "amazona-aestiva",
+ "aboutFrom": {
+  "title": "Turquoise-fronted amazon",
+  "rev": 1387170437,
+  "at": "2026-12-18"
+ }
 }

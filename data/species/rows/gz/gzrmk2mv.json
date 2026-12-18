@@ -9,5 +9,10 @@
  "sid": "gzrmk2mv",
  "sk": "taxon",
  "src": "legacy",
- "was": "delphinium-barbeyi"
+ "was": "delphinium-barbeyi",
+ "aboutFrom": {
+  "title": "Delphinium barbeyi",
+  "rev": 1239088711,
+  "at": "2026-12-18"
+ }
 }

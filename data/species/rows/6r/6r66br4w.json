@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Parietaria pensylvanica, commonly called Pennsylvania pellitory, is a species of flowering plant in the nettle family.",
- "was": "parietaria-pensylvanica"
+ "was": "parietaria-pensylvanica",
+ "aboutFrom": {
+  "title": "Parietaria pensylvanica",
+  "rev": 1390340649,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "jwktn7mg",
  "sk": "taxon",
  "src": "legacy",
- "was": "cardisoma-carnifex"
+ "was": "cardisoma-carnifex",
+ "aboutFrom": {
+  "title": "Cardisoma carnifex",
+  "rev": 1375390018,
+  "at": "2026-12-18"
+ }
 }

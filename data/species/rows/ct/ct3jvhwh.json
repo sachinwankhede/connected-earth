@@ -9,5 +9,10 @@
  "sid": "ct3jvhwh",
  "sk": "taxon",
  "src": "legacy",
- "was": "engraulis-anchoita"
+ "was": "engraulis-anchoita",
+ "aboutFrom": {
+  "title": "Argentine anchoita",
+  "rev": 1375096361,
+  "at": "2026-12-18"
+ }
 }

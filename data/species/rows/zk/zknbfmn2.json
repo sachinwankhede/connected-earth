@@ -9,5 +9,10 @@
  "sid": "zknbfmn2",
  "sk": "taxon",
  "src": "legacy",
- "was": "zostera-japonica"
+ "was": "zostera-japonica",
+ "aboutFrom": {
+  "title": "Zostera japonica",
+  "rev": 1317841014,
+  "at": "2026-12-18"
+ }
 }

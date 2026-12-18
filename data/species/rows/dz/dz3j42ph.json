@@ -9,5 +9,10 @@
  "sid": "dz3j42ph",
  "sk": "taxon",
  "src": "legacy",
- "was": "penstemon-eriantherus"
+ "was": "penstemon-eriantherus",
+ "aboutFrom": {
+  "title": "Penstemon eriantherus",
+  "rev": 1345947712,
+  "at": "2026-12-18"
+ }
 }

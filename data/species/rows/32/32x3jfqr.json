@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Calochortus albus is a North American species in the genus Calochortus in the family Liliaceae.",
- "was": "calochortus-albus"
+ "was": "calochortus-albus",
+ "aboutFrom": {
+  "title": "Calochortus albus",
+  "rev": 1361136016,
+  "at": "2026-12-18"
+ }
 }

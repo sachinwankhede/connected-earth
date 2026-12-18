@@ -9,5 +9,10 @@
  "sid": "gzc4h8cd",
  "sk": "taxon",
  "src": "legacy",
- "was": "haliastur-indus"
+ "was": "haliastur-indus",
+ "aboutFrom": {
+  "title": "Brahminy kite",
+  "rev": 1387760581,
+  "at": "2026-12-18"
+ }
 }

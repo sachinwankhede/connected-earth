@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "galium",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Galium",
+  "rev": 1379408359,
+  "at": "2026-12-18"
+ }
 }

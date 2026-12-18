@@ -9,5 +9,10 @@
  "sid": "tdvnqtrm",
  "sk": "taxon",
  "src": "legacy",
- "was": "speyeria-cybele"
+ "was": "speyeria-cybele",
+ "aboutFrom": {
+  "title": "Speyeria cybele",
+  "rev": 1239711661,
+  "at": "2026-12-18"
+ }
 }

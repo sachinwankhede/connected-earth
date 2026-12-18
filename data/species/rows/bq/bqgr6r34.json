@@ -9,5 +9,10 @@
  "sid": "bqgr6r34",
  "sk": "taxon",
  "src": "legacy",
- "was": "notamacropus-rufogriseus"
+ "was": "notamacropus-rufogriseus",
+ "aboutFrom": {
+  "title": "Red-necked wallaby",
+  "rev": 1390492161,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "6c8dhjmq",
  "sk": "taxon",
  "src": "legacy",
- "was": "sciurus-vulgaris"
+ "was": "sciurus-vulgaris",
+ "aboutFrom": {
+  "title": "Red squirrel",
+  "rev": 1389833817,
+  "at": "2026-12-18"
+ }
 }

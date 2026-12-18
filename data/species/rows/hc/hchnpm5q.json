@@ -9,5 +9,10 @@
  "sid": "hchnpm5q",
  "sk": "taxon",
  "src": "legacy",
- "was": "egretta-garzetta"
+ "was": "egretta-garzetta",
+ "aboutFrom": {
+  "title": "Little egret",
+  "rev": 1386479154,
+  "at": "2026-12-18"
+ }
 }

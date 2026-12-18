@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The tomato is a plant whose fruit is an edible berry that is eaten as a vegetable. The tomato is a member of the nightshade family that includes tobacco, potato, and chili peppers.",
- "was": "solanum-lycopersicum"
+ "was": "solanum-lycopersicum",
+ "aboutFrom": {
+  "title": "Solanum lycopersicum",
+  "rev": 1391347646,
+  "at": "2026-12-18"
+ }
 }

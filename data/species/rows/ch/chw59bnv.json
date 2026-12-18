@@ -9,5 +9,10 @@
  "sid": "chw59bnv",
  "sk": "taxon",
  "src": "legacy",
- "was": "coccyzus-longirostris"
+ "was": "coccyzus-longirostris",
+ "aboutFrom": {
+  "title": "Hispaniolan lizard cuckoo",
+  "rev": 1314716288,
+  "at": "2026-12-18"
+ }
 }

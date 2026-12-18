@@ -10,5 +10,10 @@
  "sid": "zqxp6d32",
  "sk": "taxon",
  "src": "legacy",
- "was": "sarcophilus-harrisii"
+ "was": "sarcophilus-harrisii",
+ "aboutFrom": {
+  "title": "Tasmanian devil",
+  "rev": 1390933360,
+  "at": "2026-12-18"
+ }
 }

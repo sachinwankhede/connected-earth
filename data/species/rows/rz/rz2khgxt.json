@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Crataegus spathulata is a species of hawthorn known by the common name littlehip hawthorn. It is native to the southeastern United States.",
- "was": "crataegus-spathulata"
+ "was": "crataegus-spathulata",
+ "aboutFrom": {
+  "title": "Crataegus spathulata",
+  "rev": 1314260563,
+  "at": "2026-12-18"
+ }
 }

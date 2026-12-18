@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "helichrysum-luteoalbum"
+ "was": "helichrysum-luteoalbum",
+ "aboutFrom": {
+  "title": "Helichrysum luteoalbum",
+  "rev": 1240201861,
+  "at": "2026-12-18"
+ }
 }

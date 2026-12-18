@@ -9,5 +9,10 @@
  "sid": "jtc2rrx7",
  "sk": "taxon",
  "src": "legacy",
- "was": "campanula-rotundifolia"
+ "was": "campanula-rotundifolia",
+ "aboutFrom": {
+  "title": "Campanula rotundifolia",
+  "rev": 1345265047,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "gq72g24b",
  "sk": "taxon",
  "src": "legacy",
- "was": "ovis-nivicola"
+ "was": "ovis-nivicola",
+ "aboutFrom": {
+  "title": "Snow sheep",
+  "rev": 1371029616,
+  "at": "2026-12-18"
+ }
 }

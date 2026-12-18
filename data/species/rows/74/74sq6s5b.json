@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "trifolium-depauperatum"
+ "was": "trifolium-depauperatum",
+ "aboutFrom": {
+  "title": "Trifolium depauperatum",
+  "rev": 1365405932,
+  "at": "2026-12-18"
+ }
 }

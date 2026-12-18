@@ -10,5 +10,10 @@
  "sid": "b538vgqt",
  "sk": "taxon",
  "src": "legacy",
- "was": "adenostoma-fasciculatum"
+ "was": "adenostoma-fasciculatum",
+ "aboutFrom": {
+  "title": "Adenostoma fasciculatum",
+  "rev": 1370786861,
+  "at": "2026-12-18"
+ }
 }

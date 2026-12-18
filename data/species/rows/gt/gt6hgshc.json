@@ -9,5 +9,10 @@
  "sid": "gt6hgshc",
  "sk": "taxon",
  "src": "legacy",
- "was": "mazama-temama"
+ "was": "mazama-temama",
+ "aboutFrom": {
+  "title": "Central American red brocket",
+  "rev": 1384684556,
+  "at": "2026-12-18"
+ }
 }

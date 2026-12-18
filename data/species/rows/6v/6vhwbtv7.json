@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Solanum dimidiatum is a species of plant in the family Solanaceae known by the common names western horsenettle, Torrey's nightshade, and robust horsenettle.",
- "was": "solanum-dimidiatum"
+ "was": "solanum-dimidiatum",
+ "aboutFrom": {
+  "title": "Solanum dimidiatum",
+  "rev": 1337735147,
+  "at": "2026-12-18"
+ }
 }

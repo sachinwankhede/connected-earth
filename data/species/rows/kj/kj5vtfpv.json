@@ -9,5 +9,10 @@
  "sid": "kj5vtfpv",
  "sk": "taxon",
  "src": "legacy",
- "was": "euplexia-benesimilis"
+ "was": "euplexia-benesimilis",
+ "aboutFrom": {
+  "title": "Euplexia benesimilis",
+  "rev": 1188177410,
+  "at": "2026-12-18"
+ }
 }

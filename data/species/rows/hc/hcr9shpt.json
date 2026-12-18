@@ -9,5 +9,10 @@
  "sid": "hcr9shpt",
  "sk": "group",
  "src": "legacy",
- "was": "lycium"
+ "was": "lycium",
+ "aboutFrom": {
+  "title": "Lycium",
+  "rev": 1365960161,
+  "at": "2026-12-18"
+ }
 }

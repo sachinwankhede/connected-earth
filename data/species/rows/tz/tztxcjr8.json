@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Toxomerus geminatus (Say,1823) the Eastern Calligrapher, is a common species of syrphid fly observed in the eastern and central United States and Canada.",
- "was": "toxomerus-geminatus"
+ "was": "toxomerus-geminatus",
+ "aboutFrom": {
+  "title": "Toxomerus geminatus",
+  "rev": 1381244011,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Malva parviflora is an annual or perennial herb that is native to Northern Africa, Southern Europe, and Western and Central Asia and is widely naturalized elsewhere.",
- "was": "malva-parviflora"
+ "was": "malva-parviflora",
+ "aboutFrom": {
+  "title": "Malva parviflora",
+  "rev": 1385978603,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Vicia villosa, known as the hairy vetch, fodder vetch or winter vetch, is a plant native to some of Europe and western Asia.",
- "was": "vicia-villosa"
+ "was": "vicia-villosa",
+ "aboutFrom": {
+  "title": "Vicia villosa",
+  "rev": 1304388952,
+  "at": "2026-12-18"
+ }
 }

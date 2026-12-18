@@ -9,5 +9,10 @@
  "sid": "452n8g3c",
  "sk": "taxon",
  "src": "legacy",
- "was": "epinephelus-coioides"
+ "was": "epinephelus-coioides",
+ "aboutFrom": {
+  "title": "Epinephelus coioides",
+  "rev": 1372557643,
+  "at": "2026-12-18"
+ }
 }

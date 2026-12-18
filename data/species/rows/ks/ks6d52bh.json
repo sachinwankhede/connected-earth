@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "hodotermitidae",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Hodotermitidae",
+  "rev": 1355338115,
+  "at": "2026-12-18"
+ }
 }

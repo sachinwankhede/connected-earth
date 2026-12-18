@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Crataegus douglasii is a North American species of hawthorn known by the common names black hawthorn and Douglas' thornapple. It is most abundant in the Pacific Northwest.",
- "was": "crataegus-douglasii"
+ "was": "crataegus-douglasii",
+ "aboutFrom": {
+  "title": "Crataegus douglasii",
+  "rev": 1346490372,
+  "at": "2026-12-18"
+ }
 }

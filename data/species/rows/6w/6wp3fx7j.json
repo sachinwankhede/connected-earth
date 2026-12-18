@@ -9,5 +9,10 @@
  "sid": "6wp3fx7j",
  "sk": "taxon",
  "src": "legacy",
- "was": "centrosema-virginianum"
+ "was": "centrosema-virginianum",
+ "aboutFrom": {
+  "title": "Centrosema virginianum",
+  "rev": 1367558956,
+  "at": "2026-12-18"
+ }
 }

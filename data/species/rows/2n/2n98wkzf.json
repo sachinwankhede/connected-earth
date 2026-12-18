@@ -9,5 +9,10 @@
  "sid": "2n98wkzf",
  "sk": "taxon",
  "src": "legacy",
- "was": "geronticus-eremita"
+ "was": "geronticus-eremita",
+ "aboutFrom": {
+  "title": "Northern bald ibis",
+  "rev": 1390973606,
+  "at": "2026-12-18"
+ }
 }

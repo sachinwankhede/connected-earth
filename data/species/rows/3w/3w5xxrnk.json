@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Opuntia rufida is a species of prickly pear cactus native to southwestern Texas and northern Mexico, where it grows on rocky slopes.",
- "was": "opuntia-rufida"
+ "was": "opuntia-rufida",
+ "aboutFrom": {
+  "title": "Opuntia rufida",
+  "rev": 1285513704,
+  "at": "2026-12-18"
+ }
 }

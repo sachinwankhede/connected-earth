@@ -9,5 +9,10 @@
  "sid": "c28rhsj6",
  "sk": "taxon",
  "src": "legacy",
- "was": "acer-circinatum"
+ "was": "acer-circinatum",
+ "aboutFrom": {
+  "title": "Acer circinatum",
+  "rev": 1384693213,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Polistes dorsalis is a species of social wasps that can be found throughout various parts of North America. It is classified under the Vespidae within the genus of Polistes.",
- "was": "polistes-dorsalis"
+ "was": "polistes-dorsalis",
+ "aboutFrom": {
+  "title": "Polistes dorsalis",
+  "rev": 1325198805,
+  "at": "2026-12-18"
+ }
 }

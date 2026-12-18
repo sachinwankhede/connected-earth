@@ -9,5 +9,10 @@
  "sid": "dd8snksm",
  "sk": "taxon",
  "src": "legacy",
- "was": "alliaria-petiolata"
+ "was": "alliaria-petiolata",
+ "aboutFrom": {
+  "title": "Alliaria petiolata",
+  "rev": 1389295760,
+  "at": "2026-12-18"
+ }
 }

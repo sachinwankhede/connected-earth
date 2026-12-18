@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Mitella diphylla is a clump forming, open woodland plant native to northeast and midwest regions of North America.",
- "was": "mitella-diphylla"
+ "was": "mitella-diphylla",
+ "aboutFrom": {
+  "title": "Mitella diphylla",
+  "rev": 1390341017,
+  "at": "2026-12-18"
+ }
 }

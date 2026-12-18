@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "stipa",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Stipa",
+  "rev": 1331340449,
+  "at": "2026-12-18"
+ }
 }

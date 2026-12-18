@@ -9,5 +9,10 @@
  "sid": "wkb7j68t",
  "sk": "taxon",
  "src": "legacy",
- "was": "abaeis-nicippe"
+ "was": "abaeis-nicippe",
+ "aboutFrom": {
+  "title": "Abaeis nicippe",
+  "rev": 1390342280,
+  "at": "2026-12-18"
+ }
 }

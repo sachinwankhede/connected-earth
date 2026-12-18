@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "spirogyra",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Spirogyra",
+  "rev": 1389669595,
+  "at": "2026-12-18"
+ }
 }

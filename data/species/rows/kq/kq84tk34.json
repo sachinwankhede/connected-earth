@@ -9,5 +9,10 @@
  "sid": "kq84tk34",
  "sk": "taxon",
  "src": "legacy",
- "was": "ursus-arctos"
+ "was": "ursus-arctos",
+ "aboutFrom": {
+  "title": "Brown bear",
+  "rev": 1391774058,
+  "at": "2026-12-18"
+ }
 }

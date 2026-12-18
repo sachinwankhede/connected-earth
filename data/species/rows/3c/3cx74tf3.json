@@ -9,5 +9,10 @@
  "sid": "3cx74tf3",
  "sk": "taxon",
  "src": "legacy",
- "was": "picea-glauca"
+ "was": "picea-glauca",
+ "aboutFrom": {
+  "title": "Picea glauca",
+  "rev": 1380704159,
+  "at": "2026-12-18"
+ }
 }

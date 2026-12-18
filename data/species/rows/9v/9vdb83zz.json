@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The hermit thrush is a medium-sized North American thrush.",
- "was": "catharus-guttatus"
+ "was": "catharus-guttatus",
+ "aboutFrom": {
+  "title": "Catharus guttatus",
+  "rev": 1381833080,
+  "at": "2026-12-18"
+ }
 }

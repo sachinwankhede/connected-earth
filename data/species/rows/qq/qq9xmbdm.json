@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Casuarina equisetifolia, commonly known as coastal she-oak, horsetail she-oak, ironwood, beach sheoak, beach casuarina, whistling tree or Australian pine is a species of flowering plant in the family…",
- "was": "casuarina-equisetifolia"
+ "was": "casuarina-equisetifolia",
+ "aboutFrom": {
+  "title": "Casuarina equisetifolia",
+  "rev": 1390500794,
+  "at": "2026-12-18"
+ }
 }

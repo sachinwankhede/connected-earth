@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "labridae",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Wrasse",
+  "rev": 1385846849,
+  "at": "2026-12-18"
+ }
 }

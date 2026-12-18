@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Tillandsia setacea, the southern needleleaf, is a species of flowering plant in the genus Tillandsia.",
- "was": "tillandsia-setacea"
+ "was": "tillandsia-setacea",
+ "aboutFrom": {
+  "title": "Tillandsia setacea",
+  "rev": 1165555798,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 1,
  "was": "olea-europaea",
- "wiki": "Olea europaea"
+ "wiki": "Olea europaea",
+ "aboutFrom": {
+  "title": "Olea europaea",
+  "rev": 1376609949,
+  "at": "2026-12-18"
+ }
 }

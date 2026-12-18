@@ -9,5 +9,10 @@
  "sid": "5qnv4mxj",
  "sk": "taxon",
  "src": "legacy",
- "was": "arenicola-marina"
+ "was": "arenicola-marina",
+ "aboutFrom": {
+  "title": "Arenicola marina",
+  "rev": 1388985981,
+  "at": "2026-12-18"
+ }
 }

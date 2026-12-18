@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ambrosia deltoidea is a North American species of flowering plant in the family Asteraceae known by the common names triangle bur ragweed, triangle bursage, and triangleleaf bursage.",
- "was": "ambrosia-deltoidea"
+ "was": "ambrosia-deltoidea",
+ "aboutFrom": {
+  "title": "Ambrosia deltoidea",
+  "rev": 1383630769,
+  "at": "2026-12-18"
+ }
 }

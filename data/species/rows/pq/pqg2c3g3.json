@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex leavenworthii, called Leavenworth's sedge, is a species of flowering plant in the family Cyperaceae.",
- "was": "carex-leavenworthii"
+ "was": "carex-leavenworthii",
+ "aboutFrom": {
+  "title": "Carex leavenworthii",
+  "rev": 1378207856,
+  "at": "2026-12-18"
+ }
 }

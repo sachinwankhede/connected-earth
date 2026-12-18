@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Touchardia latifolia is a species of flowering plant in the nettle family, Urticaceae. It is commonly known as olonā in Hawaiian.",
- "was": "touchardia-latifolia"
+ "was": "touchardia-latifolia",
+ "aboutFrom": {
+  "title": "Touchardia latifolia",
+  "rev": 1368532194,
+  "at": "2026-12-18"
+ }
 }

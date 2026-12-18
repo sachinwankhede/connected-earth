@@ -9,5 +9,10 @@
  "sid": "xcs2wh8v",
  "sk": "taxon",
  "src": "legacy",
- "was": "myodes-glareolus"
+ "was": "myodes-glareolus",
+ "aboutFrom": {
+  "title": "Bank vole",
+  "rev": 1379920489,
+  "at": "2026-12-18"
+ }
 }

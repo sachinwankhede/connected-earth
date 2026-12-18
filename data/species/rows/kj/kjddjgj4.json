@@ -9,5 +9,10 @@
  "sid": "kjddjgj4",
  "sk": "taxon",
  "src": "legacy",
- "was": "cervus-elaphus-maral"
+ "was": "cervus-elaphus-maral",
+ "aboutFrom": {
+  "title": "Caspian red deer",
+  "rev": 1335961283,
+  "at": "2026-12-18"
+ }
 }

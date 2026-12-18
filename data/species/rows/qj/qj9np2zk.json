@@ -9,5 +9,10 @@
  "sid": "qj9np2zk",
  "sk": "taxon",
  "src": "legacy",
- "was": "acer-spicatum"
+ "was": "acer-spicatum",
+ "aboutFrom": {
+  "title": "Acer spicatum",
+  "rev": 1323299584,
+  "at": "2026-12-18"
+ }
 }

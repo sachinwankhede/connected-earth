@@ -9,5 +9,10 @@
  "sid": "nr5s5mmc",
  "sk": "taxon",
  "src": "legacy",
- "was": "falco-novaeseelandiae"
+ "was": "falco-novaeseelandiae",
+ "aboutFrom": {
+  "title": "New Zealand falcon",
+  "rev": 1387704694,
+  "at": "2026-12-18"
+ }
 }

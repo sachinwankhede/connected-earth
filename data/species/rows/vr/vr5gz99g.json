@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rubus caesius is a Eurasian species of dewberry, known as the European dewberry. Like other dewberries, it is a species of flowering plant in the rose family, related to the blackberry and raspberry.",
- "was": "rubus-caesius"
+ "was": "rubus-caesius",
+ "aboutFrom": {
+  "title": "Rubus caesius",
+  "rev": 1353975969,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The red-banded hairstreak is a butterfly native to the southeastern United States. It feeds on fallen leaves of sumac species and other trees.",
- "was": "calycopis-cecrops"
+ "was": "calycopis-cecrops",
+ "aboutFrom": {
+  "title": "Calycopis cecrops",
+  "rev": 1369643523,
+  "at": "2026-12-18"
+ }
 }

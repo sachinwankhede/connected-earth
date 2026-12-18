@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 1,
  "was": "leucaena-leucocephala",
- "wiki": "Leucaena leucocephala"
+ "wiki": "Leucaena leucocephala",
+ "aboutFrom": {
+  "title": "Leucaena leucocephala",
+  "rev": 1390302004,
+  "at": "2026-12-18"
+ }
 }

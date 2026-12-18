@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "eragrostis"
+ "was": "eragrostis",
+ "aboutFrom": {
+  "title": "Eragrostis",
+  "rev": 1383665103,
+  "at": "2026-12-18"
+ }
 }

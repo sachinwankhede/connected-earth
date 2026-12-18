@@ -9,5 +9,10 @@
  "sid": "n8552m27",
  "sk": "taxon",
  "src": "legacy",
- "was": "capra-walie"
+ "was": "capra-walie",
+ "aboutFrom": {
+  "title": "Walia ibex",
+  "rev": 1378721910,
+  "at": "2026-12-18"
+ }
 }

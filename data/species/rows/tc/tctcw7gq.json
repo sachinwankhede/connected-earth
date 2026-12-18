@@ -9,5 +9,10 @@
  "sid": "tctcw7gq",
  "sk": "taxon",
  "src": "legacy",
- "was": "toxicodendron-radicans"
+ "was": "toxicodendron-radicans",
+ "aboutFrom": {
+  "title": "Toxicodendron radicans",
+  "rev": 1380936275,
+  "at": "2026-12-18"
+ }
 }

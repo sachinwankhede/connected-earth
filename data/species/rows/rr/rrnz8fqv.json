@@ -9,5 +9,10 @@
  "sid": "rrnz8fqv",
  "sk": "taxon",
  "src": "legacy",
- "was": "sphyraena-barracuda"
+ "was": "sphyraena-barracuda",
+ "aboutFrom": {
+  "title": "Great barracuda",
+  "rev": 1387588200,
+  "at": "2026-12-18"
+ }
 }

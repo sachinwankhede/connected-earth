@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The European chafer is a beetle of the family Scarabaeidae. Formerly found only in continental Europe, this invasive species is now found at temperate latitudes in North America.",
- "was": "amphimallon-majale"
+ "was": "amphimallon-majale",
+ "aboutFrom": {
+  "title": "Amphimallon majale",
+  "rev": 1391823697,
+  "at": "2026-12-18"
+ }
 }

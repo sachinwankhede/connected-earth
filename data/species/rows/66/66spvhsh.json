@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Cornus foemina is a species of flowering plant in the family Cornaceae known by the common names stiff dogwood and swamp dogwood. It is native to parts of the eastern and southeastern United States.",
- "was": "cornus-foemina"
+ "was": "cornus-foemina",
+ "aboutFrom": {
+  "title": "Cornus foemina",
+  "rev": 1355336770,
+  "at": "2026-12-18"
+ }
 }

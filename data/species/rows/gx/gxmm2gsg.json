@@ -9,5 +9,10 @@
  "sid": "gxmm2gsg",
  "sk": "taxon",
  "src": "legacy",
- "was": "papilio-eurymedon"
+ "was": "papilio-eurymedon",
+ "aboutFrom": {
+  "title": "Papilio eurymedon",
+  "rev": 1364195124,
+  "at": "2026-12-18"
+ }
 }

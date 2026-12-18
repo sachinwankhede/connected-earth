@@ -9,5 +9,10 @@
  "sid": "6rt7trpf",
  "sk": "taxon",
  "src": "legacy",
- "was": "polymnia-canadensis"
+ "was": "polymnia-canadensis",
+ "aboutFrom": {
+  "title": "Polymnia canadensis",
+  "rev": 1357063267,
+  "at": "2026-12-18"
+ }
 }

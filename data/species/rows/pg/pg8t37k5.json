@@ -9,5 +9,10 @@
  "sid": "pg8t37k5",
  "sk": "taxon",
  "src": "legacy",
- "was": "symphyotrichum-campestre"
+ "was": "symphyotrichum-campestre",
+ "aboutFrom": {
+  "title": "Symphyotrichum campestre",
+  "rev": 1306281172,
+  "at": "2026-12-18"
+ }
 }

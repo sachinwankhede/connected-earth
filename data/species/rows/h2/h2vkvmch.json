@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Delphinium geyeri is a species of plant in the Ranunculaceae family that is often called by the common names plains larkspur and foothills larkspur.",
- "was": "delphinium-geyeri"
+ "was": "delphinium-geyeri",
+ "aboutFrom": {
+  "title": "Delphinium geyeri",
+  "rev": 1387252193,
+  "at": "2026-12-18"
+ }
 }

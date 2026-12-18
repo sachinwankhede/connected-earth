@@ -9,5 +9,10 @@
  "sid": "vhdtrnpz",
  "sk": "taxon",
  "src": "legacy",
- "was": "tamiasciurus-hudsonicus"
+ "was": "tamiasciurus-hudsonicus",
+ "aboutFrom": {
+  "title": "Tamiasciurus hudsonicus",
+  "rev": 1390435980,
+  "at": "2026-12-18"
+ }
 }

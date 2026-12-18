@@ -9,5 +9,10 @@
  "sid": "7m7zhvwv",
  "sk": "taxon",
  "src": "legacy",
- "was": "carex-pachystachya"
+ "was": "carex-pachystachya",
+ "aboutFrom": {
+  "title": "Carex pachystachya",
+  "rev": 1163198411,
+  "at": "2026-12-18"
+ }
 }

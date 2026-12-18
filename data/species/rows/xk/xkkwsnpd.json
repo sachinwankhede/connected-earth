@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Citharexylum spinosum is a species of flowering plant in the family Verbenaceae that is native to southern Florida in the United States, the Caribbean, Guyana, Suriname, and Venezuela.",
- "was": "citharexylum-spinosum"
+ "was": "citharexylum-spinosum",
+ "aboutFrom": {
+  "title": "Citharexylum spinosum",
+  "rev": 1388831063,
+  "at": "2026-12-18"
+ }
 }

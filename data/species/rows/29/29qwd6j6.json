@@ -9,5 +9,10 @@
  "sid": "29qwd6j6",
  "sk": "taxon",
  "src": "legacy",
- "was": "ursus-americanus"
+ "was": "ursus-americanus",
+ "aboutFrom": {
+  "title": "Ursus americanus",
+  "rev": 1391605232,
+  "at": "2026-12-18"
+ }
 }

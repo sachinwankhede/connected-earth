@@ -9,5 +9,10 @@
  "sid": "7nsxc38t",
  "sk": "taxon",
  "src": "legacy",
- "was": "guazuma-ulmifolia"
+ "was": "guazuma-ulmifolia",
+ "aboutFrom": {
+  "title": "Guazuma ulmifolia",
+  "rev": 1345002693,
+  "at": "2026-12-18"
+ }
 }

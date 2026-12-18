@@ -9,5 +9,10 @@
  "sid": "wwscb4jd",
  "sk": "taxon",
  "src": "legacy",
- "was": "asclepias-oenotheroides"
+ "was": "asclepias-oenotheroides",
+ "aboutFrom": {
+  "title": "Asclepias oenotheroides",
+  "rev": 1380718878,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "j8mt3skv",
  "sk": "taxon",
  "src": "legacy",
- "was": "diadasia-australis"
+ "was": "diadasia-australis",
+ "aboutFrom": {
+  "title": "Diadasia australis",
+  "rev": 1009112207,
+  "at": "2026-12-18"
+ }
 }

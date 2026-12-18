@@ -9,5 +9,10 @@
  "sid": "5j7kjzwq",
  "sk": "taxon",
  "src": "legacy",
- "was": "kentropyx-calcarata"
+ "was": "kentropyx-calcarata",
+ "aboutFrom": {
+  "title": "Kentropyx calcarata",
+  "rev": 1276546833,
+  "at": "2026-12-18"
+ }
 }

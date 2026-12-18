@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Euodynerus annulatus is a species of mason wasp in the family Vespidae.",
- "was": "euodynerus-annulatus"
+ "was": "euodynerus-annulatus",
+ "aboutFrom": {
+  "title": "Euodynerus annulatus",
+  "rev": 1273589379,
+  "at": "2026-12-18"
+ }
 }

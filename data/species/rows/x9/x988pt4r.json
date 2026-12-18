@@ -9,5 +9,10 @@
  "sid": "x988pt4r",
  "sk": "taxon",
  "src": "legacy",
- "was": "colias-philodice"
+ "was": "colias-philodice",
+ "aboutFrom": {
+  "title": "Colias philodice",
+  "rev": 1354828112,
+  "at": "2026-12-18"
+ }
 }

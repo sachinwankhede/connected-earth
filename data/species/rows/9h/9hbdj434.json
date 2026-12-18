@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Polemonium reptans is a perennial herbaceous plant native to eastern North America.",
- "was": "polemonium-reptans"
+ "was": "polemonium-reptans",
+ "aboutFrom": {
+  "title": "Polemonium reptans",
+  "rev": 1364578839,
+  "at": "2026-12-18"
+ }
 }

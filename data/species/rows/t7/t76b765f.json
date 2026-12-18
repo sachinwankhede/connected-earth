@@ -9,5 +9,10 @@
  "sid": "t76b765f",
  "sk": "taxon",
  "src": "legacy",
- "was": "crataegus-viridis"
+ "was": "crataegus-viridis",
+ "aboutFrom": {
+  "title": "Crataegus viridis",
+  "rev": 1384606567,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "h9d63g2s",
  "sk": "taxon",
  "src": "legacy",
- "was": "acrantophis-madagascariensis"
+ "was": "acrantophis-madagascariensis",
+ "aboutFrom": {
+  "title": "Acrantophis madagascariensis",
+  "rev": 1383178588,
+  "at": "2026-12-18"
+ }
 }

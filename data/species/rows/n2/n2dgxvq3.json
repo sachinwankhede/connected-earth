@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Platanthera grandiflora, the greater purple fringed orchid, is a species of orchid, genus Platanthera, occurring from Ontario to Newfoundland, south along the Appalachian Mountains to northeastern…",
- "was": "platanthera-grandiflora"
+ "was": "platanthera-grandiflora",
+ "aboutFrom": {
+  "title": "Platanthera grandiflora",
+  "rev": 1330778971,
+  "at": "2026-12-18"
+ }
 }

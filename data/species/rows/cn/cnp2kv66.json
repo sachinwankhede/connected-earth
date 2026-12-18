@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "sesarmidae",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Sesarmidae",
+  "rev": 1355289651,
+  "at": "2026-12-18"
+ }
 }

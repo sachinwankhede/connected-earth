@@ -9,5 +9,10 @@
  "sid": "hbpwnkv3",
  "sk": "taxon",
  "src": "legacy",
- "was": "branta-leucopsis"
+ "was": "branta-leucopsis",
+ "aboutFrom": {
+  "title": "Barnacle goose",
+  "rev": 1382146944,
+  "at": "2026-12-18"
+ }
 }

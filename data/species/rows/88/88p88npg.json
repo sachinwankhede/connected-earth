@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Echinacea purpurea, the eastern purple coneflower, purple coneflower, hedgehog coneflower, or Echinacea, is a North American species of flowering plant in the family Asteraceae.",
- "was": "echinacea-purpurea"
+ "was": "echinacea-purpurea",
+ "aboutFrom": {
+  "title": "Echinacea purpurea",
+  "rev": 1307991716,
+  "at": "2026-12-18"
+ }
 }

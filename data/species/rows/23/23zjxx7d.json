@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Crataegus marshallii is a species of hawthorn known by the common name parsley hawthorn. It is native to the southeastern United States.",
- "was": "crataegus-marshallii"
+ "was": "crataegus-marshallii",
+ "aboutFrom": {
+  "title": "Crataegus marshallii",
+  "rev": 1313974775,
+  "at": "2026-12-18"
+ }
 }

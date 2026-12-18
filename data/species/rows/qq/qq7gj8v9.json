@@ -9,5 +9,10 @@
  "sid": "qq7gj8v9",
  "sk": "taxon",
  "src": "legacy",
- "was": "amorpha-fruticosa"
+ "was": "amorpha-fruticosa",
+ "aboutFrom": {
+  "title": "Amorpha fruticosa",
+  "rev": 1390691179,
+  "at": "2026-12-18"
+ }
 }

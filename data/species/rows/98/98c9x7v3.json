@@ -9,5 +9,10 @@
  "sid": "98c9x7v3",
  "sk": "taxon",
  "src": "legacy",
- "was": "passer-montanus"
+ "was": "passer-montanus",
+ "aboutFrom": {
+  "title": "Eurasian tree sparrow",
+  "rev": 1390516643,
+  "at": "2026-12-18"
+ }
 }

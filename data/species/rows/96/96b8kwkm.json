@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "myrcia",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Myrcia",
+  "rev": 1356458909,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "2fs8hjhc",
  "sk": "taxon",
  "src": "legacy",
- "was": "heterotheca-subaxillaris"
+ "was": "heterotheca-subaxillaris",
+ "aboutFrom": {
+  "title": "Heterotheca subaxillaris",
+  "rev": 1328055994,
+  "at": "2026-12-18"
+ }
 }

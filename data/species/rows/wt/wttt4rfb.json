@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Passiflora laurifolia, commonly known as the water lemon, Jamaican honeysuckle, golden bellapple, pomme liane on Martinique & Guadeloupe and orange lilikoi, is a species in the family Passifloraceae.",
- "was": "passiflora-laurifolia"
+ "was": "passiflora-laurifolia",
+ "aboutFrom": {
+  "title": "Passiflora laurifolia",
+  "rev": 1386836887,
+  "at": "2026-12-18"
+ }
 }

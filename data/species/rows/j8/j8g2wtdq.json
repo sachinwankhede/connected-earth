@@ -9,5 +9,10 @@
  "sid": "j8g2wtdq",
  "sk": "taxon",
  "src": "legacy",
- "was": "attalea-phalerata"
+ "was": "attalea-phalerata",
+ "aboutFrom": {
+  "title": "Attalea phalerata",
+  "rev": 1335066788,
+  "at": "2026-12-18"
+ }
 }

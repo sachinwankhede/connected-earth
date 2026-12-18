@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Chrysochus cobaltinus, the cobalt milkweed beetle or blue milkweed beetle, is a member of the diverse family of leaf beetles, Chrysomelidae.",
- "was": "chrysochus-cobaltinus"
+ "was": "chrysochus-cobaltinus",
+ "aboutFrom": {
+  "title": "Chrysochus cobaltinus",
+  "rev": 1346271067,
+  "at": "2026-12-18"
+ }
 }

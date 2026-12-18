@@ -9,5 +9,10 @@
  "sid": "cm6s5xkz",
  "sk": "taxon",
  "src": "legacy",
- "was": "falco-peregrinus"
+ "was": "falco-peregrinus",
+ "aboutFrom": {
+  "title": "Peregrine falcon",
+  "rev": 1391958468,
+  "at": "2026-12-18"
+ }
 }

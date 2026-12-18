@@ -9,5 +9,10 @@
  "sid": "h38sjdsp",
  "sk": "taxon",
  "src": "legacy",
- "was": "bradypus-variegatus"
+ "was": "bradypus-variegatus",
+ "aboutFrom": {
+  "title": "Brown-throated sloth",
+  "rev": 1391553163,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "kjxjc54h",
  "sk": "taxon",
  "src": "legacy",
- "was": "buteo-platypterus"
+ "was": "buteo-platypterus",
+ "aboutFrom": {
+  "title": "Buteo platypterus",
+  "rev": 1380657115,
+  "at": "2026-12-18"
+ }
 }

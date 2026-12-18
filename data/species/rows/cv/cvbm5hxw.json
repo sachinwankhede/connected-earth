@@ -9,5 +9,10 @@
  "sid": "cvbm5hxw",
  "sk": "taxon",
  "src": "legacy",
- "was": "cavia-aperea"
+ "was": "cavia-aperea",
+ "aboutFrom": {
+  "title": "Brazilian guinea pig",
+  "rev": 1365444679,
+  "at": "2026-12-18"
+ }
 }

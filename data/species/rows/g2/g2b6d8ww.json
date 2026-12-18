@@ -9,5 +9,10 @@
  "sid": "g2b6d8ww",
  "sk": "taxon",
  "src": "legacy",
- "was": "himatione-sanguinea"
+ "was": "himatione-sanguinea",
+ "aboutFrom": {
+  "title": "Himatione sanguinea",
+  "rev": 1391336414,
+  "at": "2026-12-18"
+ }
 }

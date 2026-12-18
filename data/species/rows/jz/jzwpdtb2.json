@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Asplenium montanum, commonly known as the mountain spleenwort, is a small fern endemic to the eastern United States.",
- "was": "asplenium-montanum"
+ "was": "asplenium-montanum",
+ "aboutFrom": {
+  "title": "Asplenium montanum",
+  "rev": 1378821504,
+  "at": "2026-12-18"
+ }
 }

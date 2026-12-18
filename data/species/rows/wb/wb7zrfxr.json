@@ -9,5 +9,10 @@
  "sid": "wb7zrfxr",
  "sk": "taxon",
  "src": "legacy",
- "was": "mytilus-californianus"
+ "was": "mytilus-californianus",
+ "aboutFrom": {
+  "title": "California mussel",
+  "rev": 1373604564,
+  "at": "2026-12-18"
+ }
 }

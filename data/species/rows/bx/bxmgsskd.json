@@ -9,5 +9,10 @@
  "sid": "bxmgsskd",
  "sk": "taxon",
  "src": "legacy",
- "was": "buchnera-americana"
+ "was": "buchnera-americana",
+ "aboutFrom": {
+  "title": "Buchnera americana",
+  "rev": 1382239661,
+  "at": "2026-12-18"
+ }
 }

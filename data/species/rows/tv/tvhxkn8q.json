@@ -9,5 +9,10 @@
  "sid": "tvhxkn8q",
  "sk": "taxon",
  "src": "legacy",
- "was": "felis-margarita"
+ "was": "felis-margarita",
+ "aboutFrom": {
+  "title": "Sand cat",
+  "rev": 1389534201,
+  "at": "2026-12-18"
+ }
 }

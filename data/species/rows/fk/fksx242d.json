@@ -9,5 +9,10 @@
  "sid": "fksx242d",
  "sk": "taxon",
  "src": "legacy",
- "was": "asclepias-tuberosa"
+ "was": "asclepias-tuberosa",
+ "aboutFrom": {
+  "title": "Asclepias tuberosa",
+  "rev": 1364188687,
+  "at": "2026-12-18"
+ }
 }

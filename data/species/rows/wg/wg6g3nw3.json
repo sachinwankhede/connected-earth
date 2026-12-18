@@ -9,5 +9,10 @@
  "sid": "wg6g3nw3",
  "sk": "taxon",
  "src": "legacy",
- "was": "parthenium-integrifolium"
+ "was": "parthenium-integrifolium",
+ "aboutFrom": {
+  "title": "Parthenium integrifolium",
+  "rev": 1306454165,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "6ksk62t6",
  "sk": "taxon",
  "src": "legacy",
- "was": "echinocereus-bakeri"
+ "was": "echinocereus-bakeri",
+ "aboutFrom": {
+  "title": "Echinocereus bakeri",
+  "rev": 1329463574,
+  "at": "2026-12-18"
+ }
 }

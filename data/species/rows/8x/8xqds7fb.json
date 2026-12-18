@@ -9,5 +9,10 @@
  "sid": "8xqds7fb",
  "sk": "taxon",
  "src": "legacy",
- "was": "stipa-barbata"
+ "was": "stipa-barbata",
+ "aboutFrom": {
+  "title": "Stipa barbata",
+  "rev": 1374324852,
+  "at": "2026-12-18"
+ }
 }

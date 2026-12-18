@@ -10,5 +10,10 @@
  "sid": "4339zvc4",
  "sk": "taxon",
  "src": "legacy",
- "was": "eschrichtius-robustus"
+ "was": "eschrichtius-robustus",
+ "aboutFrom": {
+  "title": "Gray whale",
+  "rev": 1390730962,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "wxndvr3j",
  "sk": "taxon",
  "src": "legacy",
- "was": "allochrocebus-lhoesti"
+ "was": "allochrocebus-lhoesti",
+ "aboutFrom": {
+  "title": "L'Hoest's monkey",
+  "rev": 1377857084,
+  "at": "2026-12-18"
+ }
 }

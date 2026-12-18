@@ -9,5 +9,10 @@
  "sid": "vxh8ghxx",
  "sk": "taxon",
  "src": "legacy",
- "was": "salvelinus-alpinus"
+ "was": "salvelinus-alpinus",
+ "aboutFrom": {
+  "title": "Arctic char",
+  "rev": 1387140670,
+  "at": "2026-12-18"
+ }
 }

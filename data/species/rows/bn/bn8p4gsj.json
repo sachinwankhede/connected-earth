@@ -9,5 +9,10 @@
  "sid": "bn8p4gsj",
  "sk": "taxon",
  "src": "legacy",
- "was": "odocoileus-virginianus"
+ "was": "odocoileus-virginianus",
+ "aboutFrom": {
+  "title": "Odocoileus virginianus",
+  "rev": 1391761590,
+  "at": "2026-12-18"
+ }
 }

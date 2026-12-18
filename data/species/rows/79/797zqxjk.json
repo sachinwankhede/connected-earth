@@ -10,5 +10,10 @@
  "sid": "797zqxjk",
  "sk": "taxon",
  "src": "legacy",
- "was": "artemisia-herba-alba"
+ "was": "artemisia-herba-alba",
+ "aboutFrom": {
+  "title": "Artemisia herba-alba",
+  "rev": 1385127383,
+  "at": "2026-12-18"
+ }
 }

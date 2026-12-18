@@ -9,5 +9,10 @@
  "sid": "nxdts9kn",
  "sk": "taxon",
  "src": "legacy",
- "was": "eryngium-yuccifolium"
+ "was": "eryngium-yuccifolium",
+ "aboutFrom": {
+  "title": "Eryngium yuccifolium",
+  "rev": 1355600943,
+  "at": "2026-12-18"
+ }
 }

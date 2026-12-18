@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Vitis arizonica is a North American species of wild grape. It is a deciduous vine.",
- "was": "vitis-arizonica"
+ "was": "vitis-arizonica",
+ "aboutFrom": {
+  "title": "Vitis arizonica",
+  "rev": 1379534352,
+  "at": "2026-12-18"
+ }
 }

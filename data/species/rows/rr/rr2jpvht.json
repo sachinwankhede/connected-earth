@@ -9,5 +9,10 @@
  "sid": "rr2jpvht",
  "sk": "taxon",
  "src": "legacy",
- "was": "copernicia-alba"
+ "was": "copernicia-alba",
+ "aboutFrom": {
+  "title": "Copernicia alba",
+  "rev": 1336545920,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Table Mountain pine, Pinus pungens, also called hickory pine, prickly pine, or mountain pine, is a small species of conifer in the family Pinaceae, a pine native to the Appalachian Mountains in the…",
- "was": "pinus-pungens"
+ "was": "pinus-pungens",
+ "aboutFrom": {
+  "title": "Pinus pungens",
+  "rev": 1375588934,
+  "at": "2026-12-18"
+ }
 }

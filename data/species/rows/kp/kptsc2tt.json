@@ -10,5 +10,10 @@
  "sid": "kptsc2tt",
  "sk": "taxon",
  "src": "legacy",
- "was": "juniperus-procera"
+ "was": "juniperus-procera",
+ "aboutFrom": {
+  "title": "Juniperus procera",
+  "rev": 1362626131,
+  "at": "2026-12-18"
+ }
 }

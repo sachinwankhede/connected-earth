@@ -9,5 +9,10 @@
  "sid": "69z8g2qk",
  "sk": "taxon",
  "src": "legacy",
- "was": "brevoortia-tyrannus"
+ "was": "brevoortia-tyrannus",
+ "aboutFrom": {
+  "title": "Atlantic menhaden",
+  "rev": 1390409031,
+  "at": "2026-12-18"
+ }
 }

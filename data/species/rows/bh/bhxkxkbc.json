@@ -9,5 +9,10 @@
  "sid": "bhxkxkbc",
  "sk": "taxon",
  "src": "legacy",
- "was": "ruellia-humilis"
+ "was": "ruellia-humilis",
+ "aboutFrom": {
+  "title": "Ruellia humilis",
+  "rev": 1291960329,
+  "at": "2026-12-18"
+ }
 }

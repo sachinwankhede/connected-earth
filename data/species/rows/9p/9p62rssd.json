@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Limochores mystic, the long dash or long dash skipper, is a species of butterfly.",
- "was": "polites-mystic"
+ "was": "polites-mystic",
+ "aboutFrom": {
+  "title": "Polites mystic",
+  "rev": 1345184772,
+  "at": "2026-12-18"
+ }
 }

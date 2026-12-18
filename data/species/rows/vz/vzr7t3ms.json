@@ -9,5 +9,10 @@
  "sid": "vzr7t3ms",
  "sk": "taxon",
  "src": "legacy",
- "was": "styrax-redivivus"
+ "was": "styrax-redivivus",
+ "aboutFrom": {
+  "title": "Styrax redivivus",
+  "rev": 1369574820,
+  "at": "2026-12-18"
+ }
 }

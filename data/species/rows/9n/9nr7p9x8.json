@@ -9,5 +9,10 @@
  "sid": "9nr7p9x8",
  "sk": "taxon",
  "src": "legacy",
- "was": "eremias-velox"
+ "was": "eremias-velox",
+ "aboutFrom": {
+  "title": "Eremias velox",
+  "rev": 1313779340,
+  "at": "2026-12-18"
+ }
 }

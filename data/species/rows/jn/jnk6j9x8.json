@@ -9,5 +9,10 @@
  "sid": "jnk6j9x8",
  "sk": "taxon",
  "src": "legacy",
- "was": "clinopodium-talladeganum"
+ "was": "clinopodium-talladeganum",
+ "aboutFrom": {
+  "title": "Clinopodium talladeganum",
+  "rev": 1344051960,
+  "at": "2026-12-18"
+ }
 }

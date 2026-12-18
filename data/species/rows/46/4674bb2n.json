@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The perennial vine Lonicera hispidula is a species of honeysuckle known as pink honeysuckle and, less often, California honeysuckle.",
- "was": "lonicera-hispidula"
+ "was": "lonicera-hispidula",
+ "aboutFrom": {
+  "title": "Lonicera hispidula",
+  "rev": 1384757818,
+  "at": "2026-12-18"
+ }
 }

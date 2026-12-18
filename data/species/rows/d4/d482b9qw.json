@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The hairy woodpecker is a medium-sized woodpecker that is found over a large area of North America. It is approximately 250 mm (9.8 in) in length with a 380 mm (15 in) wingspan.",
- "was": "leuconotopicus-villosus"
+ "was": "leuconotopicus-villosus",
+ "aboutFrom": {
+  "title": "Leuconotopicus villosus",
+  "rev": 1386478170,
+  "at": "2026-12-18"
+ }
 }

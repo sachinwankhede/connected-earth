@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 1,
  "was": "vitex-trifolia",
- "wiki": "Vitex trifolia"
+ "wiki": "Vitex trifolia",
+ "aboutFrom": {
+  "title": "Vitex trifolia",
+  "rev": 1385316141,
+  "at": "2026-12-18"
+ }
 }

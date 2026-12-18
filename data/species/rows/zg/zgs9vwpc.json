@@ -9,5 +9,10 @@
  "sid": "zgs9vwpc",
  "sk": "taxon",
  "src": "legacy",
- "was": "giraffa-giraffa"
+ "was": "giraffa-giraffa",
+ "aboutFrom": {
+  "title": "Southern giraffe",
+  "rev": 1384667777,
+  "at": "2026-12-18"
+ }
 }

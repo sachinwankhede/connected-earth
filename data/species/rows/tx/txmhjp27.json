@@ -10,5 +10,10 @@
  "sid": "txmhjp27",
  "sk": "taxon",
  "src": "legacy",
- "was": "fagus-orientalis"
+ "was": "fagus-orientalis",
+ "aboutFrom": {
+  "title": "Fagus orientalis",
+  "rev": 1368410629,
+  "at": "2026-12-18"
+ }
 }

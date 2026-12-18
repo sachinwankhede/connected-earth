@@ -9,5 +9,10 @@
  "sid": "tz95j9mc",
  "sk": "taxon",
  "src": "legacy",
- "was": "shepherdia-rotundifolia"
+ "was": "shepherdia-rotundifolia",
+ "aboutFrom": {
+  "title": "Shepherdia rotundifolia",
+  "rev": 1152974865,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The Carolina mantis is a species of praying mantis of the subfamily Stagmomantinae.",
- "was": "stagmomantis-carolina"
+ "was": "stagmomantis-carolina",
+ "aboutFrom": {
+  "title": "Stagmomantis carolina",
+  "rev": 1375717437,
+  "at": "2026-12-18"
+ }
 }

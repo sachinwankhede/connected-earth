@@ -9,5 +9,10 @@
  "sid": "2fqx3hx2",
  "sk": "taxon",
  "src": "legacy",
- "was": "perca-flavescens"
+ "was": "perca-flavescens",
+ "aboutFrom": {
+  "title": "Yellow perch",
+  "rev": 1368448045,
+  "at": "2026-12-18"
+ }
 }

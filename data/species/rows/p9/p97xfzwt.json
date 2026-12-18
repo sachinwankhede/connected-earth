@@ -9,5 +9,10 @@
  "sid": "p97xfzwt",
  "sk": "taxon",
  "src": "legacy",
- "was": "balsamorhiza-careyana"
+ "was": "balsamorhiza-careyana",
+ "aboutFrom": {
+  "title": "Balsamorhiza careyana",
+  "rev": 1301269645,
+  "at": "2026-12-18"
+ }
 }

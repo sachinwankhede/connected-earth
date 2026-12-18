@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lonicera sempervirens is a flowering plant species of honeysuckle vine native to the eastern United States which is known for its reddish flowers.",
- "was": "lonicera-sempervirens"
+ "was": "lonicera-sempervirens",
+ "aboutFrom": {
+  "title": "Lonicera sempervirens",
+  "rev": 1342296816,
+  "at": "2026-12-18"
+ }
 }

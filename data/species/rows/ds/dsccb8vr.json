@@ -9,5 +9,10 @@
  "sid": "dsccb8vr",
  "sk": "taxon",
  "src": "legacy",
- "was": "ribes-aureum"
+ "was": "ribes-aureum",
+ "aboutFrom": {
+  "title": "Ribes aureum",
+  "rev": 1301191618,
+  "at": "2026-12-18"
+ }
 }

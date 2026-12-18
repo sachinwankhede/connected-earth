@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Elaeagnus commutata, the silverberry or wolf-willow, is a species of Elaeagnus native to western and boreal North America, from southern Alaska through British Columbia east to Quebec, south to Utah,…",
- "was": "elaeagnus-commutata"
+ "was": "elaeagnus-commutata",
+ "aboutFrom": {
+  "title": "Elaeagnus commutata",
+  "rev": 1372776167,
+  "at": "2026-12-18"
+ }
 }

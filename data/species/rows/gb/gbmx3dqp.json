@@ -9,5 +9,10 @@
  "sid": "gbmx3dqp",
  "sk": "taxon",
  "src": "legacy",
- "was": "rattus-argentiventer"
+ "was": "rattus-argentiventer",
+ "aboutFrom": {
+  "title": "Rattus argentiventer",
+  "rev": 1386278671,
+  "at": "2026-12-18"
+ }
 }

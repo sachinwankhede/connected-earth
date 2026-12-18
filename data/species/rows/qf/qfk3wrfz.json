@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Melanthium woodii, common names Wood's bunchflower or Ozark bunch-flower, is a species formerly known as Veratrum woodii.",
- "was": "melanthium-woodii"
+ "was": "melanthium-woodii",
+ "aboutFrom": {
+  "title": "Melanthium woodii",
+  "rev": 1388919389,
+  "at": "2026-12-18"
+ }
 }

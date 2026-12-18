@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ptilothrix bombiformis, known generally as the hibiscus bee or eastern digger bee, is a species of solitary chimney bee in the family Apidae.",
- "was": "ptilothrix-bombiformis"
+ "was": "ptilothrix-bombiformis",
+ "aboutFrom": {
+  "title": "Ptilothrix bombiformis",
+  "rev": 1356916264,
+  "at": "2026-12-18"
+ }
 }

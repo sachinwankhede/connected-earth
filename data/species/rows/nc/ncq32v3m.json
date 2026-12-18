@@ -9,5 +9,10 @@
  "sid": "ncq32v3m",
  "sk": "taxon",
  "src": "legacy",
- "was": "lamium-purpureum"
+ "was": "lamium-purpureum",
+ "aboutFrom": {
+  "title": "Lamium purpureum",
+  "rev": 1363452126,
+  "at": "2026-12-18"
+ }
 }

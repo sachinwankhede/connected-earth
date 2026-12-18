@@ -10,5 +10,10 @@
  "sid": "39d3v9j9",
  "sk": "taxon",
  "src": "legacy",
- "was": "quercus-alnifolia"
+ "was": "quercus-alnifolia",
+ "aboutFrom": {
+  "title": "Quercus alnifolia",
+  "rev": 1362898465,
+  "at": "2026-12-18"
+ }
 }

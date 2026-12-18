@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rosa palustris, the swamp rose, is a shrub in the rose family native to much of eastern North America.",
- "was": "rosa-palustris"
+ "was": "rosa-palustris",
+ "aboutFrom": {
+  "title": "Rosa palustris",
+  "rev": 1241173909,
+  "at": "2026-12-18"
+ }
 }

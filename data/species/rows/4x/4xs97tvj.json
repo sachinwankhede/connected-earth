@@ -9,5 +9,10 @@
  "sid": "4xs97tvj",
  "sk": "taxon",
  "src": "legacy",
- "was": "chorispora-tenella"
+ "was": "chorispora-tenella",
+ "aboutFrom": {
+  "title": "Chorispora tenella",
+  "rev": 1297740590,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "5fhd2twq",
  "sk": "taxon",
  "src": "legacy",
- "was": "andricus-quercusflocci"
+ "was": "andricus-quercusflocci",
+ "aboutFrom": {
+  "title": "Andricus quercusflocci",
+  "rev": 1330658775,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "dv4d47kg",
  "sk": "taxon",
  "src": "legacy",
- "was": "dasyprocta-azarae"
+ "was": "dasyprocta-azarae",
+ "aboutFrom": {
+  "title": "Azara's agouti",
+  "rev": 1314191215,
+  "at": "2026-12-18"
+ }
 }

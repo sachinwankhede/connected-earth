@@ -9,5 +9,10 @@
  "sid": "4f2fvcxj",
  "sk": "taxon",
  "src": "legacy",
- "was": "sturnus-vulgaris"
+ "was": "sturnus-vulgaris",
+ "aboutFrom": {
+  "title": "Sturnus vulgaris",
+  "rev": 1392062821,
+  "at": "2026-12-18"
+ }
 }

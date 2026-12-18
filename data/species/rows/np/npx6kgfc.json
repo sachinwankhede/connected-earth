@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The Philadelphia vireo is a small North American songbird in the vireo family (Vireonidae).",
- "was": "vireo-philadelphicus"
+ "was": "vireo-philadelphicus",
+ "aboutFrom": {
+  "title": "Vireo philadelphicus",
+  "rev": 1380700127,
+  "at": "2026-12-18"
+ }
 }

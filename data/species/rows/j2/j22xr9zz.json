@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "gilbertiodendron",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Gilbertiodendron",
+  "rev": 1311487569,
+  "at": "2026-12-18"
+ }
 }

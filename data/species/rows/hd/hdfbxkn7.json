@@ -9,5 +9,10 @@
  "sid": "hdfbxkn7",
  "sk": "taxon",
  "src": "legacy",
- "was": "osteopilus-septentrionalis"
+ "was": "osteopilus-septentrionalis",
+ "aboutFrom": {
+  "title": "Cuban tree frog",
+  "rev": 1391485392,
+  "at": "2026-12-18"
+ }
 }

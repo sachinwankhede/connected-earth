@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The Italian wall lizard or ruin lizard, is a species of lizard in the family Lacertidae. P.",
- "was": "podarcis-siculus"
+ "was": "podarcis-siculus",
+ "aboutFrom": {
+  "title": "Podarcis siculus",
+  "rev": 1382060668,
+  "at": "2026-12-18"
+ }
 }

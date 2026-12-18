@@ -9,5 +9,10 @@
  "sid": "t6vtwfkm",
  "sk": "taxon",
  "src": "legacy",
- "was": "vulpes-zerda"
+ "was": "vulpes-zerda",
+ "aboutFrom": {
+  "title": "Fennec fox",
+  "rev": 1385962793,
+  "at": "2026-12-18"
+ }
 }

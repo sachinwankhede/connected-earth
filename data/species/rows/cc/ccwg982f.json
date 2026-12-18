@@ -9,5 +9,10 @@
  "sid": "ccwg982f",
  "sk": "taxon",
  "src": "legacy",
- "was": "gymnogyps-californianus"
+ "was": "gymnogyps-californianus",
+ "aboutFrom": {
+  "title": "California condor",
+  "rev": 1391243137,
+  "at": "2026-12-18"
+ }
 }

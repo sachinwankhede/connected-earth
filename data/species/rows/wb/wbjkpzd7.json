@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Osmia bucephala, the bufflehead mason bee, is a species of bee in the family Megachilidae. It is found in North America.",
- "was": "osmia-bucephala"
+ "was": "osmia-bucephala",
+ "aboutFrom": {
+  "title": "Osmia bucephala",
+  "rev": 1260294087,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "ftqtq6kb",
  "sk": "taxon",
  "src": "legacy",
- "was": "phyllastrephus-flavostriatus"
+ "was": "phyllastrephus-flavostriatus",
+ "aboutFrom": {
+  "title": "Yellow-streaked greenbul",
+  "rev": 1385826176,
+  "at": "2026-12-18"
+ }
 }

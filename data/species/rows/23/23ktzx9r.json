@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Juniperus ashei is a drought-tolerant evergreen tree, native from northeastern Mexico and the south-central United States to southern Missouri.",
- "was": "juniperus-ashei"
+ "was": "juniperus-ashei",
+ "aboutFrom": {
+  "title": "Juniperus ashei",
+  "rev": 1385657789,
+  "at": "2026-12-18"
+ }
 }

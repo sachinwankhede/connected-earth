@@ -10,5 +10,10 @@
  "sid": "wmtmgq3t",
  "sk": "taxon",
  "src": "legacy",
- "was": "caracal-caracal"
+ "was": "caracal-caracal",
+ "aboutFrom": {
+  "title": "Caracal",
+  "rev": 1391758312,
+  "at": "2026-12-18"
+ }
 }

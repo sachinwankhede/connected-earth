@@ -9,5 +9,10 @@
  "sid": "cjbbk2m3",
  "sk": "taxon",
  "src": "legacy",
- "was": "achillea-millefolium"
+ "was": "achillea-millefolium",
+ "aboutFrom": {
+  "title": "Achillea millefolium",
+  "rev": 1383115478,
+  "at": "2026-12-18"
+ }
 }

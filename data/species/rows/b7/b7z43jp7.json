@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Megachile fidelis, the faithful leafcutting bee, is a species of bee in the family Megachilidae.",
- "was": "megachile-fidelis"
+ "was": "megachile-fidelis",
+ "aboutFrom": {
+  "title": "Megachile fidelis",
+  "rev": 1390355852,
+  "at": "2026-12-18"
+ }
 }

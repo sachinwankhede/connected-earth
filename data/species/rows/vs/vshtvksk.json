@@ -9,5 +9,10 @@
  "sid": "vshtvksk",
  "sk": "taxon",
  "src": "legacy",
- "was": "callosciurus-finlaysonii"
+ "was": "callosciurus-finlaysonii",
+ "aboutFrom": {
+  "title": "Finlayson's squirrel",
+  "rev": 1350355981,
+  "at": "2026-12-18"
+ }
 }

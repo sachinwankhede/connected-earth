@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Erigeron divergens is a species of flowering plant in the family Asteraceae known by the common name spreading fleabane. It is native to western North America.",
- "was": "erigeron-divergens"
+ "was": "erigeron-divergens",
+ "aboutFrom": {
+  "title": "Erigeron divergens",
+  "rev": 1297893550,
+  "at": "2026-12-18"
+ }
 }

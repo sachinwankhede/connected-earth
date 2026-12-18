@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Trillium sulcatum is a species of flowering plant in the bunchflower family Melanthiaceae. It is a member of the Erectum group, a group of species typified by Trillium erectum.",
- "was": "trillium-sulcatum"
+ "was": "trillium-sulcatum",
+ "aboutFrom": {
+  "title": "Trillium sulcatum",
+  "rev": 1354943777,
+  "at": "2026-12-18"
+ }
 }

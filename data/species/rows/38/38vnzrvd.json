@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "porifera",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Sponge",
+  "rev": 1392068915,
+  "at": "2026-12-18"
+ }
 }

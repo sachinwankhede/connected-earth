@@ -9,5 +9,10 @@
  "sid": "7qc4ps5b",
  "sk": "taxon",
  "src": "legacy",
- "was": "cercopithecus-nictitans"
+ "was": "cercopithecus-nictitans",
+ "aboutFrom": {
+  "title": "Greater spot-nosed monkey",
+  "rev": 1387275554,
+  "at": "2026-12-18"
+ }
 }

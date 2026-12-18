@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rubus argutus is a North American species of prickly bramble in the rose family. It is a perennial plant native to the eastern and south-central United States.",
- "was": "rubus-argutus"
+ "was": "rubus-argutus",
+ "aboutFrom": {
+  "title": "Rubus argutus",
+  "rev": 1363269151,
+  "at": "2026-12-18"
+ }
 }

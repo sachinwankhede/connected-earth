@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Osmia caerulescens, the blue mason bee, is a species of solitary bee from the family Megachilidae.",
- "was": "osmia-caerulescens"
+ "was": "osmia-caerulescens",
+ "aboutFrom": {
+  "title": "Osmia caerulescens",
+  "rev": 1387512196,
+  "at": "2026-12-18"
+ }
 }

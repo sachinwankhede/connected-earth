@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Calliopsis nebraskensis is a species of bee in the family Andrenidae. It is found in North America.",
- "was": "calliopsis-nebraskensis"
+ "was": "calliopsis-nebraskensis",
+ "aboutFrom": {
+  "title": "Calliopsis nebraskensis",
+  "rev": 1049654371,
+  "at": "2026-12-18"
+ }
 }

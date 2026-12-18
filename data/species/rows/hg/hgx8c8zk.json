@@ -9,5 +9,10 @@
  "sid": "hgx8c8zk",
  "sk": "taxon",
  "src": "legacy",
- "was": "blarina-brevicauda"
+ "was": "blarina-brevicauda",
+ "aboutFrom": {
+  "title": "Blarina brevicauda",
+  "rev": 1343448122,
+  "at": "2026-12-18"
+ }
 }

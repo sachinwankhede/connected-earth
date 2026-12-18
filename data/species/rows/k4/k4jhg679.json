@@ -9,5 +9,10 @@
  "sid": "k4jhg679",
  "sk": "taxon",
  "src": "legacy",
- "was": "varanus-salvator"
+ "was": "varanus-salvator",
+ "aboutFrom": {
+  "title": "Water monitor",
+  "rev": 1380283258,
+  "at": "2026-12-18"
+ }
 }

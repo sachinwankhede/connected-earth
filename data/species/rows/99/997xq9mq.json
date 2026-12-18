@@ -9,5 +9,10 @@
  "sid": "997xq9mq",
  "sk": "taxon",
  "src": "legacy",
- "was": "megalopyge-crispata"
+ "was": "megalopyge-crispata",
+ "aboutFrom": {
+  "title": "Megalopyge crispata",
+  "rev": 1369401189,
+  "at": "2026-12-18"
+ }
 }

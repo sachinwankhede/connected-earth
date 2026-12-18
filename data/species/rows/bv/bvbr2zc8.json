@@ -10,5 +10,10 @@
  "src": "addspecies",
  "tl": 2,
  "was": "struthio-camelus",
- "wiki": "Common ostrich"
+ "wiki": "Common ostrich",
+ "aboutFrom": {
+  "title": "Common ostrich",
+  "rev": 1391447428,
+  "at": "2026-12-18"
+ }
 }

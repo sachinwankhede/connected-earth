@@ -9,5 +9,10 @@
  "sid": "cmgxzk7s",
  "sk": "taxon",
  "src": "legacy",
- "was": "marmota-camtschatica"
+ "was": "marmota-camtschatica",
+ "aboutFrom": {
+  "title": "Black-capped marmot",
+  "rev": 1346574585,
+  "at": "2026-12-18"
+ }
 }

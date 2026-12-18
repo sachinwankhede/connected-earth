@@ -9,5 +9,10 @@
  "sid": "7qg6pqsq",
  "sk": "taxon",
  "src": "legacy",
- "was": "sayornis-phoebe"
+ "was": "sayornis-phoebe",
+ "aboutFrom": {
+  "title": "Sayornis phoebe",
+  "rev": 1380780393,
+  "at": "2026-12-18"
+ }
 }

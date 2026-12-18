@@ -9,5 +9,10 @@
  "sid": "z8mqjv64",
  "sk": "taxon",
  "src": "legacy",
- "was": "diospyros-lotus"
+ "was": "diospyros-lotus",
+ "aboutFrom": {
+  "title": "Diospyros lotus",
+  "rev": 1373857534,
+  "at": "2026-12-18"
+ }
 }

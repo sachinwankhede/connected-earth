@@ -9,5 +9,10 @@
  "sid": "2xw4ztm2",
  "sk": "taxon",
  "src": "legacy",
- "was": "junonia-atlites"
+ "was": "junonia-atlites",
+ "aboutFrom": {
+  "title": "Junonia atlites",
+  "rev": 1387351159,
+  "at": "2026-12-18"
+ }
 }

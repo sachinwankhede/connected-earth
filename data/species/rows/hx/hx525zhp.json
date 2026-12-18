@@ -9,5 +9,10 @@
  "sid": "hx525zhp",
  "sk": "taxon",
  "src": "legacy",
- "was": "gaultheria-mucronata"
+ "was": "gaultheria-mucronata",
+ "aboutFrom": {
+  "title": "Gaultheria mucronata",
+  "rev": 1385033678,
+  "at": "2026-12-18"
+ }
 }

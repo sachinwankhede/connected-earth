@@ -11,5 +11,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "pomacea",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Pomacea",
+  "rev": 1356721015,
+  "at": "2026-12-18"
+ }
 }

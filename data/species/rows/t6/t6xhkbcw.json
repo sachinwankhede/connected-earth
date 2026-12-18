@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Oenothera biennis, the common evening-primrose, is a species of flowering plant in the family Onagraceae, native to eastern and central North America, from Newfoundland west to Alberta, southeast to…",
- "was": "oenothera-biennis"
+ "was": "oenothera-biennis",
+ "aboutFrom": {
+  "title": "Oenothera biennis",
+  "rev": 1365729277,
+  "at": "2026-12-18"
+ }
 }

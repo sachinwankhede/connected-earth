@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex davisii, known as Davis' sedge or awned graceful sedge, is a species of Carex native to North America.",
- "was": "carex-davisii"
+ "was": "carex-davisii",
+ "aboutFrom": {
+  "title": "Carex davisii",
+  "rev": 1300474675,
+  "at": "2026-12-18"
+ }
 }

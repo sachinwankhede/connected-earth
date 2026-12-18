@@ -9,5 +9,10 @@
  "sid": "gz9sgf8t",
  "sk": "taxon",
  "src": "legacy",
- "was": "symphoricarpos-orbiculatus"
+ "was": "symphoricarpos-orbiculatus",
+ "aboutFrom": {
+  "title": "Symphoricarpos orbiculatus",
+  "rev": 1306466323,
+  "at": "2026-12-18"
+ }
 }

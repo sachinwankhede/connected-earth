@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Townsend's solitaire is a medium-sized thrush, the only solitaire native to America north of Mexico.",
- "was": "myadestes-townsendi"
+ "was": "myadestes-townsendi",
+ "aboutFrom": {
+  "title": "Myadestes townsendi",
+  "rev": 1380936068,
+  "at": "2026-12-18"
+ }
 }

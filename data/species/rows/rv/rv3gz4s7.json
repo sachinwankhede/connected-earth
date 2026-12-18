@@ -10,5 +10,10 @@
  "sid": "rv3gz4s7",
  "sk": "taxon",
  "src": "legacy",
- "was": "pinus-koraiensis"
+ "was": "pinus-koraiensis",
+ "aboutFrom": {
+  "title": "Pinus koraiensis",
+  "rev": 1358968967,
+  "at": "2026-12-18"
+ }
 }

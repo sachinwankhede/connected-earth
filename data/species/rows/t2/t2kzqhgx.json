@@ -9,5 +9,10 @@
  "sid": "t2kzqhgx",
  "sk": "taxon",
  "src": "legacy",
- "was": "acanthodactylus-boskianus"
+ "was": "acanthodactylus-boskianus",
+ "aboutFrom": {
+  "title": "Acanthodactylus boskianus",
+  "rev": 1355040101,
+  "at": "2026-12-18"
+ }
 }

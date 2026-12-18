@@ -9,5 +9,10 @@
  "sid": "87qsm98m",
  "sk": "taxon",
  "src": "legacy",
- "was": "lepus-tolai"
+ "was": "lepus-tolai",
+ "aboutFrom": {
+  "title": "Tolai hare",
+  "rev": 1345025163,
+  "at": "2026-12-18"
+ }
 }

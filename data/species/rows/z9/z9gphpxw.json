@@ -9,5 +9,10 @@
  "sid": "z9gphpxw",
  "sk": "taxon",
  "src": "legacy",
- "was": "ranunculus-hispidus"
+ "was": "ranunculus-hispidus",
+ "aboutFrom": {
+  "title": "Ranunculus hispidus",
+  "rev": 1299304068,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Stellaria longipes is a species of flowering plant in the family Caryophyllaceae known by the common names longstalk starwort and Goldie's starwort.",
- "was": "stellaria-longipes"
+ "was": "stellaria-longipes",
+ "aboutFrom": {
+  "title": "Stellaria longipes",
+  "rev": 1272990697,
+  "at": "2026-12-18"
+ }
 }

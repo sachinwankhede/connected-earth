@@ -9,5 +9,10 @@
  "sid": "2n96r8m2",
  "sk": "taxon",
  "src": "legacy",
- "was": "erica-arborea"
+ "was": "erica-arborea",
+ "aboutFrom": {
+  "title": "Erica arborea",
+  "rev": 1323140463,
+  "at": "2026-12-18"
+ }
 }

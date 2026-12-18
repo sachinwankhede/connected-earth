@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Polydrusus formosus, commonly known as the green immigrant leaf weevil, is a species of broad-nosed weevil belonging to the family Curculionidae, subfamily Entiminae.",
- "was": "polydrusus-formosus"
+ "was": "polydrusus-formosus",
+ "aboutFrom": {
+  "title": "Polydrusus formosus",
+  "rev": 1378306298,
+  "at": "2026-12-18"
+ }
 }

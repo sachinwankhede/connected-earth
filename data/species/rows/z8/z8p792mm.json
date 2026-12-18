@@ -9,5 +9,10 @@
  "sid": "z8p792mm",
  "sk": "taxon",
  "src": "legacy",
- "was": "apis-dorsata"
+ "was": "apis-dorsata",
+ "aboutFrom": {
+  "title": "Apis dorsata",
+  "rev": 1390602616,
+  "at": "2026-12-18"
+ }
 }

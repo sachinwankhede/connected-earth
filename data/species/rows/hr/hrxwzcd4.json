@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lonicera involucrata, the bearberry honeysuckle, bracted honeysuckle, twinberry honeysuckle, Californian Honeysuckle, twin-berry, or black twinberry, is a species of honeysuckle native to northern…",
- "was": "lonicera-involucrata"
+ "was": "lonicera-involucrata",
+ "aboutFrom": {
+  "title": "Lonicera involucrata",
+  "rev": 1305614328,
+  "at": "2026-12-18"
+ }
 }

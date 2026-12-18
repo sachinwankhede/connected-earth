@@ -9,5 +9,10 @@
  "sid": "gmmxrd2m",
  "sk": "taxon",
  "src": "legacy",
- "was": "cercopithecus-mitis"
+ "was": "cercopithecus-mitis",
+ "aboutFrom": {
+  "title": "Blue monkey",
+  "rev": 1374516244,
+  "at": "2026-12-18"
+ }
 }

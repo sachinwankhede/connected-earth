@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "nymphalidae"
+ "was": "nymphalidae",
+ "aboutFrom": {
+  "title": "Nymphalidae",
+  "rev": 1383560400,
+  "at": "2026-12-18"
+ }
 }

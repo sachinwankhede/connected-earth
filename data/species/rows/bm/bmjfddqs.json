@@ -9,5 +9,10 @@
  "sid": "bmjfddqs",
  "sk": "taxon",
  "src": "legacy",
- "was": "oenothera-fruticosa"
+ "was": "oenothera-fruticosa",
+ "aboutFrom": {
+  "title": "Oenothera fruticosa",
+  "rev": 1351800244,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "g7w35kkh",
  "sk": "taxon",
  "src": "legacy",
- "was": "aspidotis-densa"
+ "was": "aspidotis-densa",
+ "aboutFrom": {
+  "title": "Aspidotis densa",
+  "rev": 1334972501,
+  "at": "2026-12-18"
+ }
 }

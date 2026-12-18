@@ -9,5 +9,10 @@
  "sid": "vm2pqckd",
  "sk": "taxon",
  "src": "legacy",
- "was": "nanger-soemmerringii"
+ "was": "nanger-soemmerringii",
+ "aboutFrom": {
+  "title": "Soemmerring's gazelle",
+  "rev": 1362037892,
+  "at": "2026-12-18"
+ }
 }

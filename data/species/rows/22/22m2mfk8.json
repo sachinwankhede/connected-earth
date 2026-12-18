@@ -9,5 +9,10 @@
  "sid": "22m2mfk8",
  "sk": "taxon",
  "src": "legacy",
- "was": "quercus-hypoleucoides"
+ "was": "quercus-hypoleucoides",
+ "aboutFrom": {
+  "title": "Quercus hypoleucoides",
+  "rev": 1384550858,
+  "at": "2026-12-18"
+ }
 }

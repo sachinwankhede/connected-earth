@@ -9,5 +9,10 @@
  "sid": "v73f2w7v",
  "sk": "taxon",
  "src": "legacy",
- "was": "arctocephalus-australis"
+ "was": "arctocephalus-australis",
+ "aboutFrom": {
+  "title": "South American fur seal",
+  "rev": 1378539019,
+  "at": "2026-12-18"
+ }
 }

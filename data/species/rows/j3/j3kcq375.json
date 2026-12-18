@@ -9,5 +9,10 @@
  "sid": "j3kcq375",
  "sk": "taxon",
  "src": "legacy",
- "was": "macaca-fascicularis"
+ "was": "macaca-fascicularis",
+ "aboutFrom": {
+  "title": "Crab-eating macaque",
+  "rev": 1385925525,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The American toad is a common species of toad found throughout the eastern half of Canada and the United States. It is divided into three subspecies: the eastern American toad (A. a.",
- "was": "anaxyrus-americanus"
+ "was": "anaxyrus-americanus",
+ "aboutFrom": {
+  "title": "Anaxyrus americanus",
+  "rev": 1390438297,
+  "at": "2026-12-18"
+ }
 }

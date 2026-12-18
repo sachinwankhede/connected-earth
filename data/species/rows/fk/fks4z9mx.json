@@ -9,5 +9,10 @@
  "sid": "fks4z9mx",
  "sk": "taxon",
  "src": "legacy",
- "was": "oxytropis-splendens"
+ "was": "oxytropis-splendens",
+ "aboutFrom": {
+  "title": "Oxytropis splendens",
+  "rev": 1238138775,
+  "at": "2026-12-18"
+ }
 }

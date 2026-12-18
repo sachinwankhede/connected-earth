@@ -9,5 +9,10 @@
  "sid": "bkwr5s3c",
  "sk": "taxon",
  "src": "legacy",
- "was": "sabal-palmetto"
+ "was": "sabal-palmetto",
+ "aboutFrom": {
+  "title": "Sabal palmetto",
+  "rev": 1391367026,
+  "at": "2026-12-18"
+ }
 }

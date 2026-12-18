@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Viburnum opulus, commonly known as the guelder-rose, or guelder rose () and highbush cranberry is a Eurasian and North American species of flowering plant in the family Viburnaceae.",
- "was": "viburnum-opulus"
+ "was": "viburnum-opulus",
+ "aboutFrom": {
+  "title": "Viburnum opulus",
+  "rev": 1382925693,
+  "at": "2026-12-18"
+ }
 }

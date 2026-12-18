@@ -9,5 +9,10 @@
  "sid": "fpsbp46m",
  "sk": "taxon",
  "src": "legacy",
- "was": "certhia-brachydactyla"
+ "was": "certhia-brachydactyla",
+ "aboutFrom": {
+  "title": "Short-toed treecreeper",
+  "rev": 1358388248,
+  "at": "2026-12-18"
+ }
 }

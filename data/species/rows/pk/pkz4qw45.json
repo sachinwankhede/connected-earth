@@ -9,5 +9,10 @@
  "sid": "pkz4qw45",
  "sk": "taxon",
  "src": "legacy",
- "was": "anemone-virginiana"
+ "was": "anemone-virginiana",
+ "aboutFrom": {
+  "title": "Anemone virginiana",
+  "rev": 1383299208,
+  "at": "2026-12-18"
+ }
 }

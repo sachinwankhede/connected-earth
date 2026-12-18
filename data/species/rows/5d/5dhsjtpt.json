@@ -9,5 +9,10 @@
  "sid": "5dhsjtpt",
  "sk": "taxon",
  "src": "legacy",
- "was": "dendrohyrax-validus"
+ "was": "dendrohyrax-validus",
+ "aboutFrom": {
+  "title": "Eastern tree hyrax",
+  "rev": 1378663820,
+  "at": "2026-12-18"
+ }
 }

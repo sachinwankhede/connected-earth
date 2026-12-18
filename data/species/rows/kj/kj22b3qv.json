@@ -9,5 +9,10 @@
  "sid": "kj22b3qv",
  "sk": "taxon",
  "src": "legacy",
- "was": "ovis-canadensis-sierrae"
+ "was": "ovis-canadensis-sierrae",
+ "aboutFrom": {
+  "title": "Sierra Nevada bighorn sheep",
+  "rev": 1360346789,
+  "at": "2026-12-18"
+ }
 }

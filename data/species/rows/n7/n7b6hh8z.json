@@ -9,5 +9,10 @@
  "sid": "n7b6hh8z",
  "sk": "taxon",
  "src": "legacy",
- "was": "vaccinium-macrocarpon"
+ "was": "vaccinium-macrocarpon",
+ "aboutFrom": {
+  "title": "Vaccinium macrocarpon",
+  "rev": 1391545595,
+  "at": "2026-12-18"
+ }
 }

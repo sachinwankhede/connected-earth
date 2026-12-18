@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Astragalus drummondii is a species of flowering plant in the legume family known by the common name Drummond's milkvetch.",
- "was": "astragalus-drummondii"
+ "was": "astragalus-drummondii",
+ "aboutFrom": {
+  "title": "Astragalus drummondii",
+  "rev": 1329389952,
+  "at": "2026-12-18"
+ }
 }

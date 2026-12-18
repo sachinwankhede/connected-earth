@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Heteranthera limosa is an annual flowering plant in the water hyacinth family known by the common names ducksalad and blue mudplantain. It grows in shallow water or on mud.",
- "was": "heteranthera-limosa"
+ "was": "heteranthera-limosa",
+ "aboutFrom": {
+  "title": "Heteranthera limosa",
+  "rev": 1317389993,
+  "at": "2026-12-18"
+ }
 }

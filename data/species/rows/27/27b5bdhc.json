@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The pallid-winged grasshopper is a common grasshopper of the family Acrididae, native to the deserts of western North America along with South America, ranging from British Columbia to Argentina.",
- "was": "trimerotropis-pallidipennis"
+ "was": "trimerotropis-pallidipennis",
+ "aboutFrom": {
+  "title": "Trimerotropis pallidipennis",
+  "rev": 1357178984,
+  "at": "2026-12-18"
+ }
 }

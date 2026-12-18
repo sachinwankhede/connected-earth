@@ -9,5 +9,10 @@
  "sid": "92fbmqkg",
  "sk": "taxon",
  "src": "legacy",
- "was": "rusa-timorensis"
+ "was": "rusa-timorensis",
+ "aboutFrom": {
+  "title": "Javan rusa",
+  "rev": 1387347582,
+  "at": "2026-12-18"
+ }
 }

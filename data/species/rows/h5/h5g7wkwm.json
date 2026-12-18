@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Helicoverpa zea, commonly known as the corn earworm, is a species (formerly in the genus Heliothis) in the family Noctuidae. The larva of the moth Helicoverpa zea is a major agricultural pest.",
- "was": "helicoverpa-zea"
+ "was": "helicoverpa-zea",
+ "aboutFrom": {
+  "title": "Helicoverpa zea",
+  "rev": 1375790215,
+  "at": "2026-12-18"
+ }
 }

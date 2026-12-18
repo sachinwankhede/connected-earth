@@ -9,5 +9,10 @@
  "sid": "rb2ssg45",
  "sk": "taxon",
  "src": "legacy",
- "was": "acer-platanoides"
+ "was": "acer-platanoides",
+ "aboutFrom": {
+  "title": "Acer platanoides",
+  "rev": 1389047241,
+  "at": "2026-12-18"
+ }
 }

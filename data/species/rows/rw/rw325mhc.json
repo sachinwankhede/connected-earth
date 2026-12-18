@@ -9,5 +9,10 @@
  "sid": "rw325mhc",
  "sk": "taxon",
  "src": "legacy",
- "was": "eriastrum-pluriflorum"
+ "was": "eriastrum-pluriflorum",
+ "aboutFrom": {
+  "title": "Eriastrum pluriflorum",
+  "rev": 1094745756,
+  "at": "2026-12-18"
+ }
 }

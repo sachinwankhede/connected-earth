@@ -9,5 +9,10 @@
  "sid": "44xx9ds6",
  "sk": "taxon",
  "src": "legacy",
- "was": "cleomella-serrulata"
+ "was": "cleomella-serrulata",
+ "aboutFrom": {
+  "title": "Cleomella serrulata",
+  "rev": 1321189404,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Quercus falcata, also called southern red oak, spanish oak, bottomland red oak or three-lobed red oak is an oak (part of the genus Quercus).",
- "was": "quercus-falcata"
+ "was": "quercus-falcata",
+ "aboutFrom": {
+  "title": "Quercus falcata",
+  "rev": 1390757354,
+  "at": "2026-12-18"
+ }
 }

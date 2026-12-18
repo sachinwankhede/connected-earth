@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Euphorbia antisyphilitica is a species of flowering plant in the spurge family Euphorbiaceae.",
- "was": "euphorbia-antisyphilitica"
+ "was": "euphorbia-antisyphilitica",
+ "aboutFrom": {
+  "title": "Euphorbia antisyphilitica",
+  "rev": 1369131580,
+  "at": "2026-12-18"
+ }
 }

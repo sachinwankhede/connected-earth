@@ -9,5 +9,10 @@
  "sid": "nkqxkpsf",
  "sk": "taxon",
  "src": "legacy",
- "was": "solanum-sisymbriifolium"
+ "was": "solanum-sisymbriifolium",
+ "aboutFrom": {
+  "title": "Solanum sisymbriifolium",
+  "rev": 1322673879,
+  "at": "2026-12-18"
+ }
 }

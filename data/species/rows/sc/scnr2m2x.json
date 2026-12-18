@@ -9,5 +9,10 @@
  "sid": "scnr2m2x",
  "sk": "taxon",
  "src": "legacy",
- "was": "sedum-nuttallii"
+ "was": "sedum-nuttallii",
+ "aboutFrom": {
+  "title": "Sedum nuttallii",
+  "rev": 1390340403,
+  "at": "2026-12-18"
+ }
 }

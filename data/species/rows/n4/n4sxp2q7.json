@@ -9,5 +9,10 @@
  "sid": "n4sxp2q7",
  "sk": "taxon",
  "src": "legacy",
- "was": "ovis-aries"
+ "was": "ovis-aries",
+ "aboutFrom": {
+  "title": "Sheep",
+  "rev": 1389294360,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "mb879crb",
  "sk": "taxon",
  "src": "legacy",
- "was": "anser-anser"
+ "was": "anser-anser",
+ "aboutFrom": {
+  "title": "Greylag goose",
+  "rev": 1391087101,
+  "at": "2026-12-18"
+ }
 }

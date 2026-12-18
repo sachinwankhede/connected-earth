@@ -9,5 +9,10 @@
  "sid": "z2j3cdg7",
  "sk": "taxon",
  "src": "legacy",
- "was": "calopogon-tuberosus"
+ "was": "calopogon-tuberosus",
+ "aboutFrom": {
+  "title": "Calopogon tuberosus",
+  "rev": 1349033803,
+  "at": "2026-12-18"
+ }
 }

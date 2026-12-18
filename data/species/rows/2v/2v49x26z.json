@@ -9,5 +9,10 @@
  "sid": "2v49x26z",
  "sk": "taxon",
  "src": "legacy",
- "was": "chimaphila-maculata"
+ "was": "chimaphila-maculata",
+ "aboutFrom": {
+  "title": "Chimaphila maculata",
+  "rev": 1387381633,
+  "at": "2026-12-18"
+ }
 }

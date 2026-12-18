@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Gesta juvenalis, commonly known as Juvenal's duskywing, is a species of butterfly in the family Hesperiidae.",
- "was": "erynnis-juvenalis"
+ "was": "erynnis-juvenalis",
+ "aboutFrom": {
+  "title": "Erynnis juvenalis",
+  "rev": 1358470592,
+  "at": "2026-12-18"
+ }
 }

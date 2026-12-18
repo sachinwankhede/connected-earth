@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "sebastes",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Sebastes",
+  "rev": 1390660309,
+  "at": "2026-12-18"
+ }
 }

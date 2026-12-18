@@ -9,5 +9,10 @@
  "sid": "bffh4vt9",
  "sk": "taxon",
  "src": "legacy",
- "was": "cercyonis-pegala"
+ "was": "cercyonis-pegala",
+ "aboutFrom": {
+  "title": "Cercyonis pegala",
+  "rev": 1314233198,
+  "at": "2026-12-18"
+ }
 }

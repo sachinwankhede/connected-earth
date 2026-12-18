@@ -9,5 +9,10 @@
  "sid": "d66g8p7w",
  "sk": "taxon",
  "src": "legacy",
- "was": "varanus-salvadorii"
+ "was": "varanus-salvadorii",
+ "aboutFrom": {
+  "title": "Crocodile monitor",
+  "rev": 1388655925,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "8xn9sbq8",
  "sk": "taxon",
  "src": "legacy",
- "was": "trillium-viridescens"
+ "was": "trillium-viridescens",
+ "aboutFrom": {
+  "title": "Trillium viridescens",
+  "rev": 1354929360,
+  "at": "2026-12-18"
+ }
 }

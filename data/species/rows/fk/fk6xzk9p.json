@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Agapostemon virescens, the bicolored striped sweat bee, is a species of sweat bee in the family Halictidae. It is found in North America, and is the official bee of the city of Toronto.",
- "was": "agapostemon-virescens"
+ "was": "agapostemon-virescens",
+ "aboutFrom": {
+  "title": "Agapostemon virescens",
+  "rev": 1314733062,
+  "at": "2026-12-18"
+ }
 }

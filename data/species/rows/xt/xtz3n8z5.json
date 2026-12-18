@@ -9,5 +9,10 @@
  "sid": "xtz3n8z5",
  "sk": "taxon",
  "src": "legacy",
- "was": "vulpes-corsac"
+ "was": "vulpes-corsac",
+ "aboutFrom": {
+  "title": "Corsac fox",
+  "rev": 1387274892,
+  "at": "2026-12-18"
+ }
 }

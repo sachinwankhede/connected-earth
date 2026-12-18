@@ -9,5 +9,10 @@
  "sid": "r23hbzv2",
  "sk": "taxon",
  "src": "legacy",
- "was": "sciurus-deppei"
+ "was": "sciurus-deppei",
+ "aboutFrom": {
+  "title": "Deppe's squirrel",
+  "rev": 1313917159,
+  "at": "2026-12-18"
+ }
 }

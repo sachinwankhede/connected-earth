@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Pheidole navigans, also called the navigating big-headed ant or the wandering big-headed ant, is a species of big-headed ant in the Pheidole flavens species group.",
- "was": "pheidole-navigans"
+ "was": "pheidole-navigans",
+ "aboutFrom": {
+  "title": "Pheidole navigans",
+  "rev": 1391069256,
+  "at": "2026-12-18"
+ }
 }

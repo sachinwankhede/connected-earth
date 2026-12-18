@@ -9,5 +9,10 @@
  "sid": "dzmj7gqr",
  "sk": "taxon",
  "src": "legacy",
- "was": "hymenoxys-hoopesii"
+ "was": "hymenoxys-hoopesii",
+ "aboutFrom": {
+  "title": "Hymenoxys hoopesii",
+  "rev": 1372587515,
+  "at": "2026-12-18"
+ }
 }

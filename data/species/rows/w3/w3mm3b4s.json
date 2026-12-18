@@ -9,5 +9,10 @@
  "sid": "w3mm3b4s",
  "sk": "taxon",
  "src": "legacy",
- "was": "chloephaga-picta"
+ "was": "chloephaga-picta",
+ "aboutFrom": {
+  "title": "Upland goose",
+  "rev": 1386621969,
+  "at": "2026-12-18"
+ }
 }

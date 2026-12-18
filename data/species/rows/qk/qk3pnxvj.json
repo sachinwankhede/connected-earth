@@ -9,5 +9,10 @@
  "sid": "qk3pnxvj",
  "sk": "taxon",
  "src": "legacy",
- "was": "lobelia-cardinalis"
+ "was": "lobelia-cardinalis",
+ "aboutFrom": {
+  "title": "Lobelia cardinalis",
+  "rev": 1388351739,
+  "at": "2026-12-18"
+ }
 }

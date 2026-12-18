@@ -9,5 +9,10 @@
  "sid": "7m8tm5c9",
  "sk": "taxon",
  "src": "legacy",
- "was": "hamelia-patens"
+ "was": "hamelia-patens",
+ "aboutFrom": {
+  "title": "Hamelia patens",
+  "rev": 1387533216,
+  "at": "2026-12-18"
+ }
 }

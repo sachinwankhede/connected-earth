@@ -9,5 +9,10 @@
  "sid": "t64bfr68",
  "sk": "taxon",
  "src": "legacy",
- "was": "ips-typographus"
+ "was": "ips-typographus",
+ "aboutFrom": {
+  "title": "European spruce bark beetle",
+  "rev": 1391478155,
+  "at": "2026-12-18"
+ }
 }

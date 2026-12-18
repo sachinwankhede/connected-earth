@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "choristoneura",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Spruce budworm",
+  "rev": 1374672010,
+  "at": "2026-12-18"
+ }
 }

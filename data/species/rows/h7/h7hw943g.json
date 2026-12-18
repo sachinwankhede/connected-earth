@@ -9,5 +9,10 @@
  "sid": "h7hw943g",
  "sk": "taxon",
  "src": "legacy",
- "was": "junco-hyemalis"
+ "was": "junco-hyemalis",
+ "aboutFrom": {
+  "title": "Junco hyemalis",
+  "rev": 1390526618,
+  "at": "2026-12-18"
+ }
 }

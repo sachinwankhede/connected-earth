@@ -9,5 +9,10 @@
  "sid": "8sxfk3wg",
  "sk": "taxon",
  "src": "legacy",
- "was": "bubalus-arnee"
+ "was": "bubalus-arnee",
+ "aboutFrom": {
+  "title": "Wild water buffalo",
+  "rev": 1387155092,
+  "at": "2026-12-18"
+ }
 }

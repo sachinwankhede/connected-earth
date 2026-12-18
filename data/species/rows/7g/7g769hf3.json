@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ilex aquifolium, the holly, common holly, English holly, European holly, or occasionally Christmas holly, is a species of flowering plant in the family Aquifoliaceae, native to western and southern…",
- "was": "ilex-aquifolium"
+ "was": "ilex-aquifolium",
+ "aboutFrom": {
+  "title": "Ilex aquifolium",
+  "rev": 1376851178,
+  "at": "2026-12-18"
+ }
 }

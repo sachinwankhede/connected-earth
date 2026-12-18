@@ -9,5 +9,10 @@
  "sid": "q2cbr828",
  "sk": "taxon",
  "src": "legacy",
- "was": "phalacrocorax-carbo"
+ "was": "phalacrocorax-carbo",
+ "aboutFrom": {
+  "title": "Great cormorant",
+  "rev": 1386477465,
+  "at": "2026-12-18"
+ }
 }

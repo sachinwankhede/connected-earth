@@ -9,5 +9,10 @@
  "sid": "74j7j9rk",
  "sk": "taxon",
  "src": "legacy",
- "was": "astragalus-subcinereus"
+ "was": "astragalus-subcinereus",
+ "aboutFrom": {
+  "title": "Astragalus subcinereus",
+  "rev": 1390337768,
+  "at": "2026-12-18"
+ }
 }

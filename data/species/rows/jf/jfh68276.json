@@ -9,5 +9,10 @@
  "sid": "jfh68276",
  "sk": "taxon",
  "src": "legacy",
- "was": "candoia-bibroni"
+ "was": "candoia-bibroni",
+ "aboutFrom": {
+  "title": "Candoia bibroni",
+  "rev": 1378112274,
+  "at": "2026-12-18"
+ }
 }

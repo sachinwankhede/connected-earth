@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex atherodes is a species of sedge known by the common name wheat sedge. It is native to Eurasia and much of North America including most of Canada and the United States.",
- "was": "carex-atherodes"
+ "was": "carex-atherodes",
+ "aboutFrom": {
+  "title": "Carex atherodes",
+  "rev": 1297836974,
+  "at": "2026-12-18"
+ }
 }

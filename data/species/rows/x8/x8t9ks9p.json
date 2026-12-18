@@ -9,5 +9,10 @@
  "sid": "x8t9ks9p",
  "sk": "taxon",
  "src": "legacy",
- "was": "strix-nebulosa"
+ "was": "strix-nebulosa",
+ "aboutFrom": {
+  "title": "Great grey owl",
+  "rev": 1390825174,
+  "at": "2026-12-18"
+ }
 }

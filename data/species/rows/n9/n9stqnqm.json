@@ -9,5 +9,10 @@
  "sid": "n9stqnqm",
  "sk": "taxon",
  "src": "legacy",
- "was": "arctostaphylos-nevadensis"
+ "was": "arctostaphylos-nevadensis",
+ "aboutFrom": {
+  "title": "Arctostaphylos nevadensis",
+  "rev": 1376763956,
+  "at": "2026-12-18"
+ }
 }

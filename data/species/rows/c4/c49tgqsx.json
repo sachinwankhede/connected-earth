@@ -9,5 +9,10 @@
  "sid": "c49tgqsx",
  "sk": "taxon",
  "src": "legacy",
- "was": "dipus-sagitta"
+ "was": "dipus-sagitta",
+ "aboutFrom": {
+  "title": "Northern three-toed jerboa",
+  "rev": 1314616957,
+  "at": "2026-12-18"
+ }
 }

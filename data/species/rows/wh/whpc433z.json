@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rudbeckia laciniata, the cutleaf coneflower, is a species of flowering plant in the family Asteraceae.",
- "was": "rudbeckia-laciniata"
+ "was": "rudbeckia-laciniata",
+ "aboutFrom": {
+  "title": "Rudbeckia laciniata",
+  "rev": 1314851426,
+  "at": "2026-12-18"
+ }
 }

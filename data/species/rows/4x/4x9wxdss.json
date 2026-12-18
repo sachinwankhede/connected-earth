@@ -9,5 +9,10 @@
  "sid": "4x9wxdss",
  "sk": "taxon",
  "src": "legacy",
- "was": "didelphis-virginiana"
+ "was": "didelphis-virginiana",
+ "aboutFrom": {
+  "title": "Didelphis virginiana",
+  "rev": 1392112319,
+  "at": "2026-12-18"
+ }
 }

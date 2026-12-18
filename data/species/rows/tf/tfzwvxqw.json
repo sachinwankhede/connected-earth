@@ -9,5 +9,10 @@
  "sid": "tfzwvxqw",
  "sk": "taxon",
  "src": "legacy",
- "was": "astragalus-praelongus"
+ "was": "astragalus-praelongus",
+ "aboutFrom": {
+  "title": "Astragalus praelongus",
+  "rev": 1329390481,
+  "at": "2026-12-18"
+ }
 }

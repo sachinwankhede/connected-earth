@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Solidago curtisii, commonly called Curtis' goldenrod and mountain decumbent goldenrod, is a North American species of flowering plants in the family Asteraceae.",
- "was": "solidago-curtisii"
+ "was": "solidago-curtisii",
+ "aboutFrom": {
+  "title": "Solidago curtisii",
+  "rev": 1381019262,
+  "at": "2026-12-18"
+ }
 }

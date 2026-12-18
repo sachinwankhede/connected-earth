@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The eastern wood pewee is a small tyrant flycatcher from North, Central and South America. This bird and the western wood pewee (C. sordidulus) were formerly considered a single species.",
- "was": "contopus-virens"
+ "was": "contopus-virens",
+ "aboutFrom": {
+  "title": "Contopus virens",
+  "rev": 1387259888,
+  "at": "2026-12-18"
+ }
 }

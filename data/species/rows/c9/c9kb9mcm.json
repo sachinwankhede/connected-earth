@@ -9,5 +9,10 @@
  "sid": "c9kb9mcm",
  "sk": "taxon",
  "src": "legacy",
- "was": "dupontia-fisheri"
+ "was": "dupontia-fisheri",
+ "aboutFrom": {
+  "title": "Dupontia fisheri",
+  "rev": 1297741504,
+  "at": "2026-12-18"
+ }
 }

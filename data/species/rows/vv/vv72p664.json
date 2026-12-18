@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ribes triste, known as the northern red currant, swamp red currant, or wild red currant, is an Asian and North American shrub in the gooseberry family.",
- "was": "ribes-triste"
+ "was": "ribes-triste",
+ "aboutFrom": {
+  "title": "Ribes triste",
+  "rev": 1387791638,
+  "at": "2026-12-18"
+ }
 }

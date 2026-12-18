@@ -9,5 +9,10 @@
  "sid": "3fgz8bbp",
  "sk": "taxon",
  "src": "legacy",
- "was": "irvingia-gabonensis"
+ "was": "irvingia-gabonensis",
+ "aboutFrom": {
+  "title": "Irvingia gabonensis",
+  "rev": 1326092269,
+  "at": "2026-12-18"
+ }
 }

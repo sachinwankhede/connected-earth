@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex glaucescens is a perennial sedge that belongs to the family Cyperaceae. The common name of this sedge is the southern waxy sedge due to the blue-grey, waxy appearance of the sheaths and fruits.",
- "was": "carex-glaucescens"
+ "was": "carex-glaucescens",
+ "aboutFrom": {
+  "title": "Carex glaucescens",
+  "rev": 1304664949,
+  "at": "2026-12-18"
+ }
 }

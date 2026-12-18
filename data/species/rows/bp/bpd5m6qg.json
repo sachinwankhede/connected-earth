@@ -9,5 +9,10 @@
  "sid": "bpd5m6qg",
  "sk": "taxon",
  "src": "legacy",
- "was": "crepis-occidentalis"
+ "was": "crepis-occidentalis",
+ "aboutFrom": {
+  "title": "Crepis occidentalis",
+  "rev": 1297741006,
+  "at": "2026-12-18"
+ }
 }

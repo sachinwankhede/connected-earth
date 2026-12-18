@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "opuntia",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Opuntia",
+  "rev": 1388230461,
+  "at": "2026-12-18"
+ }
 }

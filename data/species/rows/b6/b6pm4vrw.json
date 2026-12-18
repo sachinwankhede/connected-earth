@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Setaria parviflora is a species of grass known by the common names marsh bristlegrass, knotroot bristle-grass, bristly foxtail and yellow bristlegrass.",
- "was": "setaria-parviflora"
+ "was": "setaria-parviflora",
+ "aboutFrom": {
+  "title": "Setaria parviflora",
+  "rev": 1383274695,
+  "at": "2026-12-18"
+ }
 }

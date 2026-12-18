@@ -9,5 +9,10 @@
  "sid": "w49p43sf",
  "sk": "taxon",
  "src": "legacy",
- "was": "abronia-fragrans"
+ "was": "abronia-fragrans",
+ "aboutFrom": {
+  "title": "Abronia fragrans",
+  "rev": 1386284285,
+  "at": "2026-12-18"
+ }
 }

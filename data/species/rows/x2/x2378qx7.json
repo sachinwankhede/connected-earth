@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Anemone tuberosa, the desert anemone or tuber anemone, is a herbaceous species of flowering plant in the buttercup family Ranunculaceae.",
- "was": "anemone-tuberosa"
+ "was": "anemone-tuberosa",
+ "aboutFrom": {
+  "title": "Anemone tuberosa",
+  "rev": 1365049860,
+  "at": "2026-12-18"
+ }
 }

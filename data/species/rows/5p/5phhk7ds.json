@@ -9,5 +9,10 @@
  "sid": "5phhk7ds",
  "sk": "taxon",
  "src": "legacy",
- "was": "quercus-macranthera"
+ "was": "quercus-macranthera",
+ "aboutFrom": {
+  "title": "Quercus macranthera",
+  "rev": 1363236278,
+  "at": "2026-12-18"
+ }
 }

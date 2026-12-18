@@ -9,5 +9,10 @@
  "sid": "qmdzmtpk",
  "sk": "taxon",
  "src": "legacy",
- "was": "spheniscus-mendiculus"
+ "was": "spheniscus-mendiculus",
+ "aboutFrom": {
+  "title": "Galápagos penguin",
+  "rev": 1388727121,
+  "at": "2026-12-18"
+ }
 }

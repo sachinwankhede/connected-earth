@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Parkinsonia aculeata is a species of perennial flowering tree in the pea family, Fabaceae.",
- "was": "parkinsonia-aculeata"
+ "was": "parkinsonia-aculeata",
+ "aboutFrom": {
+  "title": "Parkinsonia aculeata",
+  "rev": 1322356916,
+  "at": "2026-12-18"
+ }
 }

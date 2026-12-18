@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Magnolia virginiana, most commonly known as sweetbay magnolia, or merely sweetbay, is a member of the magnolia family, Magnoliaceae.",
- "was": "magnolia-virginiana"
+ "was": "magnolia-virginiana",
+ "aboutFrom": {
+  "title": "Magnolia virginiana",
+  "rev": 1385703386,
+  "at": "2026-12-18"
+ }
 }

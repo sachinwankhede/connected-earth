@@ -9,5 +9,10 @@
  "sid": "5sfmw7fg",
  "sk": "taxon",
  "src": "legacy",
- "was": "asclepias-incarnata"
+ "was": "asclepias-incarnata",
+ "aboutFrom": {
+  "title": "Asclepias incarnata",
+  "rev": 1383131563,
+  "at": "2026-12-18"
+ }
 }

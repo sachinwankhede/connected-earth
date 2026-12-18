@@ -9,5 +9,10 @@
  "sid": "92k6fdd2",
  "sk": "taxon",
  "src": "legacy",
- "was": "taxodium-distichum"
+ "was": "taxodium-distichum",
+ "aboutFrom": {
+  "title": "Taxodium distichum",
+  "rev": 1388519498,
+  "at": "2026-12-18"
+ }
 }

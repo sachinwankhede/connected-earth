@@ -10,5 +10,10 @@
  "sid": "8b6xt2wm",
  "sk": "taxon",
  "about": "Kalmia angustifolia is a flowering shrub in the family Ericaceae, commonly known by various names including sheep laurel, wicky, and dwarf laurel.",
- "was": "kalmia-angustifolia"
+ "was": "kalmia-angustifolia",
+ "aboutFrom": {
+  "title": "Kalmia angustifolia",
+  "rev": 1355302458,
+  "at": "2026-12-18"
+ }
 }

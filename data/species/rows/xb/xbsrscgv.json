@@ -9,5 +9,10 @@
  "sid": "xbsrscgv",
  "sk": "taxon",
  "src": "legacy",
- "was": "juniperus-scopulorum"
+ "was": "juniperus-scopulorum",
+ "aboutFrom": {
+  "title": "Juniperus scopulorum",
+  "rev": 1380689261,
+  "at": "2026-12-18"
+ }
 }

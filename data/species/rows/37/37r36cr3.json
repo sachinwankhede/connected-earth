@@ -9,5 +9,10 @@
  "sid": "37r36cr3",
  "sk": "taxon",
  "src": "legacy",
- "was": "sylvilagus-palustris"
+ "was": "sylvilagus-palustris",
+ "aboutFrom": {
+  "title": "Marsh rabbit",
+  "rev": 1372275852,
+  "at": "2026-12-18"
+ }
 }

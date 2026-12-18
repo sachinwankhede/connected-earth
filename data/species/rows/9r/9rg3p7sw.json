@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "pinus",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Pine",
+  "rev": 1390946588,
+  "at": "2026-12-18"
+ }
 }

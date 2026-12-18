@@ -9,5 +9,10 @@
  "sid": "r3kp6gx7",
  "sk": "taxon",
  "src": "legacy",
- "was": "antilocapra-americana"
+ "was": "antilocapra-americana",
+ "aboutFrom": {
+  "title": "Antilocapra americana",
+  "rev": 1392050154,
+  "at": "2026-12-18"
+ }
 }

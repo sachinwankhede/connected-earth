@@ -10,5 +10,10 @@
  "src": "legacy",
  "about": "Viburnum scabrellum, the southern toothed viburnum, is a species of flowering plant in the family Viburnaceae, native to the central and southeastern United States.",
  "stage": "pilot",
- "was": "viburnum-scabrellum"
+ "was": "viburnum-scabrellum",
+ "aboutFrom": {
+  "title": "Viburnum scabrellum",
+  "rev": 1159380907,
+  "at": "2026-12-18"
+ }
 }

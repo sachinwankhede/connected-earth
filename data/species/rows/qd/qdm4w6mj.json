@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ipomoea pandurata, known as man of the earth, wild potato vine, manroot, wild sweet potato, is a species of herbaceous perennial vine native to North America.",
- "was": "ipomoea-pandurata"
+ "was": "ipomoea-pandurata",
+ "aboutFrom": {
+  "title": "Ipomoea pandurata",
+  "rev": 1379776268,
+  "at": "2026-12-18"
+ }
 }

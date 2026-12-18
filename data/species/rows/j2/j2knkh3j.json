@@ -11,5 +11,10 @@
  "stage": "pilot",
  "tl": 1,
  "was": "quercus-longinux",
- "wiki": "Quercus longinux"
+ "wiki": "Quercus longinux",
+ "aboutFrom": {
+  "title": "Quercus longinux",
+  "rev": 1363245228,
+  "at": "2026-12-18"
+ }
 }

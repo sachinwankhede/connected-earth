@@ -9,5 +9,10 @@
  "sid": "x5vfqxnz",
  "sk": "taxon",
  "src": "legacy",
- "was": "synthliboramphus-antiquus"
+ "was": "synthliboramphus-antiquus",
+ "aboutFrom": {
+  "title": "Ancient murrelet",
+  "rev": 1391274280,
+  "at": "2026-12-18"
+ }
 }

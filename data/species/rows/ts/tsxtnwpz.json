@@ -10,5 +10,10 @@
  "src": "legacy",
  "about": "Echinacea laevigata, the smooth purple coneflower, is a federally listed threatened species of plant found in the Piedmont of the eastern United States.",
  "stage": "pilot",
- "was": "echinacea-laevigata"
+ "was": "echinacea-laevigata",
+ "aboutFrom": {
+  "title": "Echinacea laevigata",
+  "rev": 1385082662,
+  "at": "2026-12-18"
+ }
 }

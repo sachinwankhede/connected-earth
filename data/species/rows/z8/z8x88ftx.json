@@ -9,5 +9,10 @@
  "sid": "z8x88ftx",
  "sk": "taxon",
  "src": "legacy",
- "was": "littorina-littorea"
+ "was": "littorina-littorea",
+ "aboutFrom": {
+  "title": "Common periwinkle",
+  "rev": 1387321289,
+  "at": "2026-12-18"
+ }
 }

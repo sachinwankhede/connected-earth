@@ -9,5 +9,10 @@
  "sid": "2kfshdx7",
  "sk": "taxon",
  "src": "legacy",
- "was": "goodyera-pubescens"
+ "was": "goodyera-pubescens",
+ "aboutFrom": {
+  "title": "Goodyera pubescens",
+  "rev": 1327329547,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "x9drg49h",
  "sk": "taxon",
  "src": "legacy",
- "was": "passiflora-incarnata"
+ "was": "passiflora-incarnata",
+ "aboutFrom": {
+  "title": "Passiflora incarnata",
+  "rev": 1391258200,
+  "at": "2026-12-18"
+ }
 }

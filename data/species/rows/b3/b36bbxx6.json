@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Salix babylonica is a species of willow native to dry areas of northern China, Korea, Mongolia, Japan, and Siberia but cultivated for millennia elsewhere in Asia, being traded along the Silk Road to…",
- "was": "salix-babylonica"
+ "was": "salix-babylonica",
+ "aboutFrom": {
+  "title": "Salix babylonica",
+  "rev": 1374742262,
+  "at": "2026-12-18"
+ }
 }

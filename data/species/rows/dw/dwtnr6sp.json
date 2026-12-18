@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "hylaeus-leptocephalus"
+ "was": "hylaeus-leptocephalus",
+ "aboutFrom": {
+  "title": "Hylaeus leptocephalus",
+  "rev": 1379842247,
+  "at": "2026-12-18"
+ }
 }

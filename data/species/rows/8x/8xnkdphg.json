@@ -9,5 +9,10 @@
  "sid": "8xnkdphg",
  "sk": "taxon",
  "src": "legacy",
- "was": "eriocoma-hymenoides"
+ "was": "eriocoma-hymenoides",
+ "aboutFrom": {
+  "title": "Eriocoma hymenoides",
+  "rev": 1388757466,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "b6vswbpf",
  "sk": "taxon",
  "src": "legacy",
- "was": "euphorbia-serpens"
+ "was": "euphorbia-serpens",
+ "aboutFrom": {
+  "title": "Euphorbia serpens",
+  "rev": 1327021966,
+  "at": "2026-12-18"
+ }
 }

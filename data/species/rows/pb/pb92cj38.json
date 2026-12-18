@@ -9,5 +9,10 @@
  "sid": "pb92cj38",
  "sk": "taxon",
  "src": "legacy",
- "was": "capricornis-swinhoei"
+ "was": "capricornis-swinhoei",
+ "aboutFrom": {
+  "title": "Formosan serow",
+  "rev": 1382267526,
+  "at": "2026-12-18"
+ }
 }

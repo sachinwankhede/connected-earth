@@ -9,5 +9,10 @@
  "sid": "2mjr6qgs",
  "sk": "taxon",
  "src": "legacy",
- "was": "perideridia-gairdneri"
+ "was": "perideridia-gairdneri",
+ "aboutFrom": {
+  "title": "Perideridia gairdneri",
+  "rev": 1301170135,
+  "at": "2026-12-18"
+ }
 }

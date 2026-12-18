@@ -9,5 +9,10 @@
  "sid": "9bk5c3gx",
  "sk": "taxon",
  "src": "legacy",
- "was": "moschus-fuscus"
+ "was": "moschus-fuscus",
+ "aboutFrom": {
+  "title": "Black musk deer",
+  "rev": 1314475337,
+  "at": "2026-12-18"
+ }
 }

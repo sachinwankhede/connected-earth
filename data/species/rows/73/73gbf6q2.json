@@ -9,5 +9,10 @@
  "sid": "73gbf6q2",
  "sk": "taxon",
  "src": "legacy",
- "was": "ardea-herodias"
+ "was": "ardea-herodias",
+ "aboutFrom": {
+  "title": "Great blue heron",
+  "rev": 1389956041,
+  "at": "2026-12-18"
+ }
 }

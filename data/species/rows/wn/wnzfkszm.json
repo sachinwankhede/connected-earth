@@ -9,5 +9,10 @@
  "sid": "wnzfkszm",
  "sk": "taxon",
  "src": "legacy",
- "was": "pediomelum-argophyllum"
+ "was": "pediomelum-argophyllum",
+ "aboutFrom": {
+  "title": "Pediomelum argophyllum",
+  "rev": 1297898818,
+  "at": "2026-12-18"
+ }
 }

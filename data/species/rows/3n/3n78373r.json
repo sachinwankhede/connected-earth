@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Bombus vancouverensis, the Vancouver bumblebee, is a common species of eusocial bumblebee of the subgenus Pyrobombus. B.",
- "was": "bombus-vancouverensis"
+ "was": "bombus-vancouverensis",
+ "aboutFrom": {
+  "title": "Bombus vancouverensis",
+  "rev": 1378338089,
+  "at": "2026-12-18"
+ }
 }

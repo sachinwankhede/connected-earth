@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "palisota",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Palisota",
+  "rev": 1281697993,
+  "at": "2026-12-18"
+ }
 }

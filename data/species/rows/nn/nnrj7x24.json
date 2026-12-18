@@ -9,5 +9,10 @@
  "sid": "nnrj7x24",
  "sk": "taxon",
  "src": "legacy",
- "was": "pentadesma-butyracea"
+ "was": "pentadesma-butyracea",
+ "aboutFrom": {
+  "title": "Pentadesma butyracea",
+  "rev": 1372780560,
+  "at": "2026-12-18"
+ }
 }

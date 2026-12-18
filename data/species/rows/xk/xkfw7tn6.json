@@ -9,5 +9,10 @@
  "sid": "xkfw7tn6",
  "sk": "taxon",
  "src": "legacy",
- "was": "polistes-fuscatus"
+ "was": "polistes-fuscatus",
+ "aboutFrom": {
+  "title": "Polistes fuscatus",
+  "rev": 1389463488,
+  "at": "2026-12-18"
+ }
 }

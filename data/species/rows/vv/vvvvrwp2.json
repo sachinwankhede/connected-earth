@@ -9,5 +9,10 @@
  "sid": "vvvvrwp2",
  "sk": "taxon",
  "src": "legacy",
- "was": "penstemon-eatonii"
+ "was": "penstemon-eatonii",
+ "aboutFrom": {
+  "title": "Penstemon eatonii",
+  "rev": 1345887214,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "nzvqz64f",
  "sk": "taxon",
  "src": "legacy",
- "was": "speyeria-atlantis"
+ "was": "speyeria-atlantis",
+ "aboutFrom": {
+  "title": "Speyeria atlantis",
+  "rev": 1336274698,
+  "at": "2026-12-18"
+ }
 }

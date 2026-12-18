@@ -9,5 +9,10 @@
  "sid": "knncmdcd",
  "sk": "taxon",
  "src": "legacy",
- "was": "grus-canadensis"
+ "was": "grus-canadensis",
+ "aboutFrom": {
+  "title": "Grus canadensis",
+  "rev": 1390114945,
+  "at": "2026-12-18"
+ }
 }

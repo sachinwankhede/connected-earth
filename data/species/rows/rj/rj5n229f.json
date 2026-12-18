@@ -9,5 +9,10 @@
  "sid": "rj5n229f",
  "sk": "taxon",
  "src": "legacy",
- "was": "prunus-arborea"
+ "was": "prunus-arborea",
+ "aboutFrom": {
+  "title": "Prunus arborea",
+  "rev": 1389329379,
+  "at": "2026-12-18"
+ }
 }

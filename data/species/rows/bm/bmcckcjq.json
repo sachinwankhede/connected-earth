@@ -11,5 +11,10 @@
  "stage": "pilot",
  "tl": 2,
  "was": "anopheles",
- "wiki": "Anopheles"
+ "wiki": "Anopheles",
+ "aboutFrom": {
+  "title": "Anopheles",
+  "rev": 1388667348,
+  "at": "2026-12-18"
+ }
 }

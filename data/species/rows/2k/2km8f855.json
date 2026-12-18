@@ -9,5 +9,10 @@
  "sid": "2km8f855",
  "sk": "taxon",
  "src": "legacy",
- "was": "pteropus-pselaphon"
+ "was": "pteropus-pselaphon",
+ "aboutFrom": {
+  "title": "Bonin flying fox",
+  "rev": 1384589182,
+  "at": "2026-12-18"
+ }
 }

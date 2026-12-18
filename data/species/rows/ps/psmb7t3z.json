@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ardisia escallonioides, the Island marlberry, is a plant species native to the West Indies and neighboring areas.",
- "was": "ardisia-escallonioides"
+ "was": "ardisia-escallonioides",
+ "aboutFrom": {
+  "title": "Ardisia escallonioides",
+  "rev": 1381567215,
+  "at": "2026-12-18"
+ }
 }

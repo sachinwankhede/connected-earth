@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lobelia inflata, also known as Indian tobacco or puke weed, is a species of Lobelia native to eastern North America, from southeastern Canada (Nova Scotia to southeast Ontario) south through the…",
- "was": "lobelia-inflata"
+ "was": "lobelia-inflata",
+ "aboutFrom": {
+  "title": "Lobelia inflata",
+  "rev": 1371624053,
+  "at": "2026-12-18"
+ }
 }

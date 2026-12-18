@@ -9,5 +9,10 @@
  "sid": "ppngw44v",
  "sk": "taxon",
  "src": "legacy",
- "was": "lyrurus-mlokosiewiczi"
+ "was": "lyrurus-mlokosiewiczi",
+ "aboutFrom": {
+  "title": "Caucasian grouse",
+  "rev": 1350366667,
+  "at": "2026-12-18"
+ }
 }

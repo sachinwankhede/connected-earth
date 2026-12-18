@@ -9,5 +9,10 @@
  "sid": "2kr288xg",
  "sk": "taxon",
  "src": "legacy",
- "was": "carex-retrorsa"
+ "was": "carex-retrorsa",
+ "aboutFrom": {
+  "title": "Carex retrorsa",
+  "rev": 1264608083,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "tr5bm8nq",
  "sk": "taxon",
  "src": "legacy",
- "was": "vitellaria-paradoxa"
+ "was": "vitellaria-paradoxa",
+ "aboutFrom": {
+  "title": "Vitellaria paradoxa",
+  "rev": 1391698250,
+  "at": "2026-12-18"
+ }
 }

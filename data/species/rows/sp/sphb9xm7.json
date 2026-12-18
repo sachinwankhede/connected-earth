@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Brassica tournefortii is a species of plant known by the common names Asian mustard, pale cabbage, African mustard, Sahara mustard, and Aslooz.",
- "was": "brassica-tournefortii"
+ "was": "brassica-tournefortii",
+ "aboutFrom": {
+  "title": "Brassica tournefortii",
+  "rev": 1371348496,
+  "at": "2026-12-18"
+ }
 }

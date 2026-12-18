@@ -9,5 +9,10 @@
  "sid": "m3z6zc52",
  "sk": "taxon",
  "src": "legacy",
- "was": "egretta-gularis"
+ "was": "egretta-gularis",
+ "aboutFrom": {
+  "title": "Western reef heron",
+  "rev": 1371021174,
+  "at": "2026-12-18"
+ }
 }

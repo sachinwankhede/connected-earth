@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Frasera caroliniensis, commonly known as American columbo or yellow gentian, is a herbaceous perennial of the gentian family Gentianaceae found in the deciduous forest of Southern Ontario and…",
- "was": "frasera-caroliniensis"
+ "was": "frasera-caroliniensis",
+ "aboutFrom": {
+  "title": "Frasera caroliniensis",
+  "rev": 1297742277,
+  "at": "2026-12-18"
+ }
 }

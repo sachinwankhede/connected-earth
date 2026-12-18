@@ -9,5 +9,10 @@
  "sid": "d8345d4h",
  "sk": "taxon",
  "src": "legacy",
- "was": "sardinella-aurita"
+ "was": "sardinella-aurita",
+ "aboutFrom": {
+  "title": "Round sardinella",
+  "rev": 1370023345,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "vpkft82p",
  "sk": "taxon",
  "src": "legacy",
- "was": "amsonia-hubrichtii"
+ "was": "amsonia-hubrichtii",
+ "aboutFrom": {
+  "title": "Amsonia hubrichtii",
+  "rev": 1352661059,
+  "at": "2026-12-18"
+ }
 }

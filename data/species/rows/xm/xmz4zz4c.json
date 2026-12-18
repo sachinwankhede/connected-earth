@@ -9,5 +9,10 @@
  "sid": "xmz4zz4c",
  "sk": "taxon",
  "src": "legacy",
- "was": "ammodytes-americanus"
+ "was": "ammodytes-americanus",
+ "aboutFrom": {
+  "title": "American sand lance",
+  "rev": 1388212946,
+  "at": "2026-12-18"
+ }
 }

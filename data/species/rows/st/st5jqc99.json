@@ -9,5 +9,10 @@
  "sid": "st5jqc99",
  "sk": "taxon",
  "src": "legacy",
- "was": "cephalophus-dorsalis"
+ "was": "cephalophus-dorsalis",
+ "aboutFrom": {
+  "title": "Bay duiker",
+  "rev": 1379736105,
+  "at": "2026-12-18"
+ }
 }

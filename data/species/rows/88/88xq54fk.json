@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Astragalus nuttallii is a species of milkvetch known by the common name Nuttall's milkvetch. It is native to California and Baja California, where it grows in the sandy soils of coastal habitat.",
- "was": "astragalus-nuttallii"
+ "was": "astragalus-nuttallii",
+ "aboutFrom": {
+  "title": "Astragalus nuttallii",
+  "rev": 1329390389,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "2tpfcgsx",
  "sk": "taxon",
  "src": "legacy",
- "was": "bombus-huntii"
+ "was": "bombus-huntii",
+ "aboutFrom": {
+  "title": "Bombus huntii",
+  "rev": 1367605988,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "r86nvjp6",
  "sk": "taxon",
  "src": "legacy",
- "was": "gazella-arabica"
+ "was": "gazella-arabica",
+ "aboutFrom": {
+  "title": "Arabian gazelle",
+  "rev": 1385434764,
+  "at": "2026-12-18"
+ }
 }

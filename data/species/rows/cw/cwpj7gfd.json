@@ -9,5 +9,10 @@
  "sid": "cwpj7gfd",
  "sk": "taxon",
  "src": "legacy",
- "was": "thomomys-bottae"
+ "was": "thomomys-bottae",
+ "aboutFrom": {
+  "title": "Thomomys bottae",
+  "rev": 1375474314,
+  "at": "2026-12-18"
+ }
 }

@@ -10,5 +10,10 @@
  "sid": "r47wbzjg",
  "sk": "taxon",
  "about": "Ranunculus fascicularis, commonly called early buttercup, is a species of flowering plant in the buttercup family (Ranunculaceae).",
- "was": "ranunculus-fascicularis"
+ "was": "ranunculus-fascicularis",
+ "aboutFrom": {
+  "title": "Ranunculus fascicularis",
+  "rev": 1304654153,
+  "at": "2026-12-18"
+ }
 }

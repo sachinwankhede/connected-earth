@@ -9,5 +9,10 @@
  "sid": "5wdwdz55",
  "sk": "taxon",
  "src": "legacy",
- "was": "chlosyne-palla"
+ "was": "chlosyne-palla",
+ "aboutFrom": {
+  "title": "Chlosyne palla",
+  "rev": 1222205289,
+  "at": "2026-12-18"
+ }
 }

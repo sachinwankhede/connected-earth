@@ -9,5 +9,10 @@
  "sid": "kbq5gdzx",
  "sk": "taxon",
  "src": "legacy",
- "was": "junonia-grisea"
+ "was": "junonia-grisea",
+ "aboutFrom": {
+  "title": "Junonia grisea",
+  "rev": 1292636847,
+  "at": "2026-12-18"
+ }
 }

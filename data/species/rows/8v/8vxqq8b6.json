@@ -9,5 +9,10 @@
  "sid": "8vxqq8b6",
  "sk": "taxon",
  "src": "legacy",
- "was": "quercus-velutina"
+ "was": "quercus-velutina",
+ "aboutFrom": {
+  "title": "Quercus velutina",
+  "rev": 1369231373,
+  "at": "2026-12-18"
+ }
 }

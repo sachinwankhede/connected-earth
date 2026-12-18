@@ -9,5 +9,10 @@
  "sid": "6pdrn4gs",
  "sk": "taxon",
  "src": "legacy",
- "was": "pandanus-julianettii"
+ "was": "pandanus-julianettii",
+ "aboutFrom": {
+  "title": "Pandanus julianettii",
+  "rev": 1332520168,
+  "at": "2026-12-18"
+ }
 }

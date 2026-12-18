@@ -9,5 +9,10 @@
  "sid": "wkvr3fvb",
  "sk": "taxon",
  "src": "legacy",
- "was": "moloch-horridus"
+ "was": "moloch-horridus",
+ "aboutFrom": {
+  "title": "Thorny devil",
+  "rev": 1391798405,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "bj84f8k7",
  "sk": "taxon",
  "src": "legacy",
- "was": "chaetura-pelagica"
+ "was": "chaetura-pelagica",
+ "aboutFrom": {
+  "title": "Chimney swift",
+  "rev": 1387171420,
+  "at": "2026-12-18"
+ }
 }

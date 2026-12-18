@@ -9,5 +9,10 @@
  "sid": "hqp9r8hq",
  "sk": "taxon",
  "src": "legacy",
- "was": "oxalis-montana"
+ "was": "oxalis-montana",
+ "aboutFrom": {
+  "title": "Oxalis montana",
+  "rev": 1389564903,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "bbp7wnr3",
  "sk": "taxon",
  "src": "legacy",
- "was": "tradescantia-subaspera"
+ "was": "tradescantia-subaspera",
+ "aboutFrom": {
+  "title": "Tradescantia subaspera",
+  "rev": 1367358441,
+  "at": "2026-12-18"
+ }
 }

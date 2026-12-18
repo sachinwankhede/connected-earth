@@ -9,5 +9,10 @@
  "sid": "dgjpn7bq",
  "sk": "taxon",
  "src": "legacy",
- "was": "osmia-lignaria"
+ "was": "osmia-lignaria",
+ "aboutFrom": {
+  "title": "Osmia lignaria",
+  "rev": 1368631969,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Pogonomyrmex badius, or the Florida harvester ant, is a species of harvester ant in the genus Pogonomyrmex.",
- "was": "pogonomyrmex-badius"
+ "was": "pogonomyrmex-badius",
+ "aboutFrom": {
+  "title": "Pogonomyrmex badius",
+  "rev": 1343669932,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "272xg2xj",
  "sk": "taxon",
  "src": "legacy",
- "was": "megachile-relativa"
+ "was": "megachile-relativa",
+ "aboutFrom": {
+  "title": "Megachile relativa",
+  "rev": 1348425501,
+  "at": "2026-12-18"
+ }
 }

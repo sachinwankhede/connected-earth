@@ -9,5 +9,10 @@
  "sid": "2nt3mnbj",
  "sk": "taxon",
  "src": "legacy",
- "was": "ducula-pistrinaria"
+ "was": "ducula-pistrinaria",
+ "aboutFrom": {
+  "title": "Island imperial pigeon",
+  "rev": 1314948849,
+  "at": "2026-12-18"
+ }
 }

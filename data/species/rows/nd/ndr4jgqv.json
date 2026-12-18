@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Vaccinium myrsinites is a North American species of flowering plant in the heath family known by the common name shiny blueberry.",
- "was": "vaccinium-myrsinites"
+ "was": "vaccinium-myrsinites",
+ "aboutFrom": {
+  "title": "Vaccinium myrsinites",
+  "rev": 1365252104,
+  "at": "2026-12-18"
+ }
 }

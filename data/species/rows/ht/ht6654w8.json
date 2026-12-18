@@ -9,5 +9,10 @@
  "sid": "ht6654w8",
  "sk": "taxon",
  "src": "legacy",
- "was": "myodes-rutilus"
+ "was": "myodes-rutilus",
+ "aboutFrom": {
+  "title": "Northern red-backed vole",
+  "rev": 1314790067,
+  "at": "2026-12-18"
+ }
 }

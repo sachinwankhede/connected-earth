@@ -9,5 +9,10 @@
  "sid": "jtdskgvj",
  "sk": "taxon",
  "src": "legacy",
- "was": "leucanthemum-vulgare"
+ "was": "leucanthemum-vulgare",
+ "aboutFrom": {
+  "title": "Leucanthemum vulgare",
+  "rev": 1381123379,
+  "at": "2026-12-18"
+ }
 }

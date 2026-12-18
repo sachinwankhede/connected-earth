@@ -9,5 +9,10 @@
  "sid": "jtk8qvqb",
  "sk": "taxon",
  "src": "legacy",
- "was": "ceanothus-integerrimus"
+ "was": "ceanothus-integerrimus",
+ "aboutFrom": {
+  "title": "Ceanothus integerrimus",
+  "rev": 1368082775,
+  "at": "2026-12-18"
+ }
 }

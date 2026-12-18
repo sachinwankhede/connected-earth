@@ -9,5 +9,10 @@
  "sid": "4tmrqr3t",
  "sk": "taxon",
  "src": "legacy",
- "was": "helianthus-petiolaris"
+ "was": "helianthus-petiolaris",
+ "aboutFrom": {
+  "title": "Helianthus petiolaris",
+  "rev": 1321888112,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "3scxv9tk",
  "sk": "taxon",
  "src": "legacy",
- "was": "lama-guanicoe"
+ "was": "lama-guanicoe",
+ "aboutFrom": {
+  "title": "Guanaco",
+  "rev": 1371537614,
+  "at": "2026-12-18"
+ }
 }

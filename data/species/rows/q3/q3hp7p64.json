@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Symphyotrichum laeve is a flowering plant native to Canada, the United States, and Coahuila (Mexico).",
- "was": "symphyotrichum-laeve"
+ "was": "symphyotrichum-laeve",
+ "aboutFrom": {
+  "title": "Symphyotrichum laeve",
+  "rev": 1346952398,
+  "at": "2026-12-18"
+ }
 }

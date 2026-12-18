@@ -9,5 +9,10 @@
  "sid": "58d6hs2p",
  "sk": "taxon",
  "src": "legacy",
- "was": "myriopteris-gracilis"
+ "was": "myriopteris-gracilis",
+ "aboutFrom": {
+  "title": "Myriopteris gracilis",
+  "rev": 1388449347,
+  "at": "2026-12-18"
+ }
 }

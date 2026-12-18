@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Salix discolor, the American pussy willow or glaucous willow, is a species of willow native to North America, one of two species commonly called pussy willow.",
- "was": "salix-discolor"
+ "was": "salix-discolor",
+ "aboutFrom": {
+  "title": "Salix discolor",
+  "rev": 1333919561,
+  "at": "2026-12-18"
+ }
 }

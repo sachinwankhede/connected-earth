@@ -9,5 +9,10 @@
  "sid": "5bwgr267",
  "sk": "taxon",
  "src": "legacy",
- "was": "penstemon-fruticosus"
+ "was": "penstemon-fruticosus",
+ "aboutFrom": {
+  "title": "Penstemon fruticosus",
+  "rev": 1351589267,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Calochortus pulchellus is a rare species of flowering plant in the lily family known by the common name Mt. Diablo fairy-lantern or Mount Diablo globelily.",
- "was": "calochortus-pulchellus"
+ "was": "calochortus-pulchellus",
+ "aboutFrom": {
+  "title": "Calochortus pulchellus",
+  "rev": 1297836674,
+  "at": "2026-12-18"
+ }
 }

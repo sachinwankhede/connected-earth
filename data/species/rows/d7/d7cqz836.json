@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Sporobolus schoenoides is a species of grass known by the common names swamp pricklegrass, swamp timothy, and cowpond grass.",
- "was": "sporobolus-schoenoides"
+ "was": "sporobolus-schoenoides",
+ "aboutFrom": {
+  "title": "Sporobolus schoenoides",
+  "rev": 1367980103,
+  "at": "2026-12-18"
+ }
 }

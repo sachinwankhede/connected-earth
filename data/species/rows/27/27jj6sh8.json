@@ -9,5 +9,10 @@
  "sid": "27jj6sh8",
  "sk": "taxon",
  "src": "legacy",
- "was": "alypia-octomaculata"
+ "was": "alypia-octomaculata",
+ "aboutFrom": {
+  "title": "Alypia octomaculata",
+  "rev": 1363363957,
+  "at": "2026-12-18"
+ }
 }

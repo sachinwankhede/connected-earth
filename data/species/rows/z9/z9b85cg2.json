@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Orthosia hibisci, the speckled green fruitworm moth, is a moth of the family Noctuidae. It is found in most of North America, except in desert regions.",
- "was": "orthosia-hibisci"
+ "was": "orthosia-hibisci",
+ "aboutFrom": {
+  "title": "Orthosia hibisci",
+  "rev": 1370015845,
+  "at": "2026-12-18"
+ }
 }

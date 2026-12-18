@@ -9,5 +9,10 @@
  "sid": "ttfjrtrd",
  "sk": "taxon",
  "src": "legacy",
- "was": "picea-schrenkiana"
+ "was": "picea-schrenkiana",
+ "aboutFrom": {
+  "title": "Picea schrenkiana",
+  "rev": 1339253233,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Cyanea truncata is a rare species of flowering plant in the bellflower family known by the common name Punaluu cyanea.",
- "was": "cyanea-truncata"
+ "was": "cyanea-truncata",
+ "aboutFrom": {
+  "title": "Cyanea truncata",
+  "rev": 1374261670,
+  "at": "2026-12-18"
+ }
 }

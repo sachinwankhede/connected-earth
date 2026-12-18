@@ -9,5 +9,10 @@
  "sid": "bg7qm2h8",
  "sk": "taxon",
  "src": "legacy",
- "was": "terathopius-ecaudatus"
+ "was": "terathopius-ecaudatus",
+ "aboutFrom": {
+  "title": "Bateleur",
+  "rev": 1386941906,
+  "at": "2026-12-18"
+ }
 }

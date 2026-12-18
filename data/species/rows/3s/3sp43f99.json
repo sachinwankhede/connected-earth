@@ -9,5 +9,10 @@
  "sid": "3sp43f99",
  "sk": "taxon",
  "src": "legacy",
- "was": "ammodramus-savannarum"
+ "was": "ammodramus-savannarum",
+ "aboutFrom": {
+  "title": "Ammodramus savannarum",
+  "rev": 1384556046,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ilex coriacea, sometimes known as large gallberry or sweet gallberry, is a shrub in the holly family native to coastal areas in the United States from Virginia to Texas.",
- "was": "ilex-coriacea"
+ "was": "ilex-coriacea",
+ "aboutFrom": {
+  "title": "Ilex coriacea",
+  "rev": 1314821004,
+  "at": "2026-12-18"
+ }
 }

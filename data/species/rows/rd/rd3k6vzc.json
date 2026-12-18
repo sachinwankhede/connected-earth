@@ -9,5 +9,10 @@
  "sid": "rd3k6vzc",
  "sk": "taxon",
  "src": "legacy",
- "was": "cakile-maritima"
+ "was": "cakile-maritima",
+ "aboutFrom": {
+  "title": "Cakile maritima",
+  "rev": 1385978897,
+  "at": "2026-12-18"
+ }
 }

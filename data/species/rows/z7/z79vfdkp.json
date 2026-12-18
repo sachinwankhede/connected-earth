@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Trillium cernuum is a species of flowering plant in the bunchflower family Melanthiaceae.",
- "was": "trillium-cernuum"
+ "was": "trillium-cernuum",
+ "aboutFrom": {
+  "title": "Trillium cernuum",
+  "rev": 1385940250,
+  "at": "2026-12-18"
+ }
 }

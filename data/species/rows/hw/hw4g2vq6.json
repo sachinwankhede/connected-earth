@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Oenothera speciosa is a species in the evening primrose family known by several common names, including pinkladies, pink evening primrose, showy evening primrose, Mexican primrose, and buttercups…",
- "was": "oenothera-speciosa"
+ "was": "oenothera-speciosa",
+ "aboutFrom": {
+  "title": "Oenothera speciosa",
+  "rev": 1310755528,
+  "at": "2026-12-18"
+ }
 }

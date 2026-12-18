@@ -9,5 +9,10 @@
  "sid": "srx48sm7",
  "sk": "taxon",
  "src": "legacy",
- "was": "martes-flavigula"
+ "was": "martes-flavigula",
+ "aboutFrom": {
+  "title": "Yellow-throated marten",
+  "rev": 1383836266,
+  "at": "2026-12-18"
+ }
 }

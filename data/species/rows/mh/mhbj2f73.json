@@ -9,5 +9,10 @@
  "sid": "mhbj2f73",
  "sk": "taxon",
  "src": "legacy",
- "was": "hylobates-lar"
+ "was": "hylobates-lar",
+ "aboutFrom": {
+  "title": "Lar gibbon",
+  "rev": 1388427515,
+  "at": "2026-12-18"
+ }
 }

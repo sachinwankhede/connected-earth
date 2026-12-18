@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Rubus chamaemorus is a species of flowering plant in the genus Rubus (which also includes blackberries and raspberries, among others).",
- "was": "rubus-chamaemorus"
+ "was": "rubus-chamaemorus",
+ "aboutFrom": {
+  "title": "Rubus chamaemorus",
+  "rev": 1390795595,
+  "at": "2026-12-18"
+ }
 }

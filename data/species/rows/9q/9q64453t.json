@@ -9,5 +9,10 @@
  "sid": "9q64453t",
  "sk": "taxon",
  "src": "legacy",
- "was": "malus-fusca"
+ "was": "malus-fusca",
+ "aboutFrom": {
+  "title": "Malus fusca",
+  "rev": 1372053710,
+  "at": "2026-12-18"
+ }
 }

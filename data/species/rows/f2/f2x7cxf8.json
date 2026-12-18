@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Sisymbrium linifolium, synonyms including Schoenocrambe linifolia, is a species of flowering plant in the mustard family, known by the common names flaxleaf plainsmustard, skeleton mustard, and…",
- "was": "sisymbrium-linifolium"
+ "was": "sisymbrium-linifolium",
+ "aboutFrom": {
+  "title": "Sisymbrium linifolium",
+  "rev": 1321671308,
+  "at": "2026-12-18"
+ }
 }

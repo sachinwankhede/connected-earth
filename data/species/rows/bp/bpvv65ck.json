@@ -9,5 +9,10 @@
  "sid": "bpvv65ck",
  "sk": "taxon",
  "src": "legacy",
- "was": "ailurus-fulgens"
+ "was": "ailurus-fulgens",
+ "aboutFrom": {
+  "title": "Red panda",
+  "rev": 1388526405,
+  "at": "2026-12-18"
+ }
 }

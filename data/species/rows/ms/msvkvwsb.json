@@ -9,5 +9,10 @@
  "sid": "msvkvwsb",
  "sk": "taxon",
  "src": "legacy",
- "was": "megaptera-novaeangliae"
+ "was": "megaptera-novaeangliae",
+ "aboutFrom": {
+  "title": "Humpback whale",
+  "rev": 1392135658,
+  "at": "2026-12-18"
+ }
 }

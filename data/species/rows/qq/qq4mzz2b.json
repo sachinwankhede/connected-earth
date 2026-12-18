@@ -9,5 +9,10 @@
  "sid": "qq4mzz2b",
  "sk": "taxon",
  "src": "legacy",
- "was": "mentzelia-nuda"
+ "was": "mentzelia-nuda",
+ "aboutFrom": {
+  "title": "Mentzelia nuda",
+  "rev": 1275553520,
+  "at": "2026-12-18"
+ }
 }

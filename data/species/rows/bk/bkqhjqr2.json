@@ -9,5 +9,10 @@
  "sid": "bkqhjqr2",
  "sk": "taxon",
  "src": "legacy",
- "was": "caretta-caretta"
+ "was": "caretta-caretta",
+ "aboutFrom": {
+  "title": "Loggerhead sea turtle",
+  "rev": 1391198635,
+  "at": "2026-12-18"
+ }
 }

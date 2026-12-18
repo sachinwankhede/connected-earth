@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The yellow-bellied sapsucker is a medium-sized woodpecker that breeds in Canada and the northeastern United States.",
- "was": "sphyrapicus-varius"
+ "was": "sphyrapicus-varius",
+ "aboutFrom": {
+  "title": "Sphyrapicus varius",
+  "rev": 1386485459,
+  "at": "2026-12-18"
+ }
 }

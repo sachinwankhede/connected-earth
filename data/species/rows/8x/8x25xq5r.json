@@ -9,5 +9,10 @@
  "sid": "8x25xq5r",
  "sk": "taxon",
  "src": "legacy",
- "was": "actias-luna"
+ "was": "actias-luna",
+ "aboutFrom": {
+  "title": "Actias luna",
+  "rev": 1391233336,
+  "at": "2026-12-18"
+ }
 }

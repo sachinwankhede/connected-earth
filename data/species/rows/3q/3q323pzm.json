@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The lazuli bunting is a North American songbird named for the gemstone lapis lazuli.",
- "was": "passerina-amoena"
+ "was": "passerina-amoena",
+ "aboutFrom": {
+  "title": "Passerina amoena",
+  "rev": 1380690478,
+  "at": "2026-12-18"
+ }
 }

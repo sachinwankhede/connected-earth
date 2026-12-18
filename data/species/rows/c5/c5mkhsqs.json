@@ -9,5 +9,10 @@
  "sid": "c5mkhsqs",
  "sk": "taxon",
  "src": "legacy",
- "was": "trichostema-lanatum"
+ "was": "trichostema-lanatum",
+ "aboutFrom": {
+  "title": "Trichostema lanatum",
+  "rev": 1385760489,
+  "at": "2026-12-18"
+ }
 }

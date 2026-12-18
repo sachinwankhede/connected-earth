@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Iva frutescens is a species of flowering plant in the family Asteraceae known by the common names Jesuit's bark, bigleaf marsh-elder, and high-tide bush.",
- "was": "iva-frutescens"
+ "was": "iva-frutescens",
+ "aboutFrom": {
+  "title": "Iva frutescens",
+  "rev": 1336529727,
+  "at": "2026-12-18"
+ }
 }

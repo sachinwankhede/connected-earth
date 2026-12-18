@@ -9,5 +9,10 @@
  "sid": "7dptjw8c",
  "sk": "taxon",
  "src": "legacy",
- "was": "cirsium-pitcheri"
+ "was": "cirsium-pitcheri",
+ "aboutFrom": {
+  "title": "Cirsium pitcheri",
+  "rev": 1323299734,
+  "at": "2026-12-18"
+ }
 }

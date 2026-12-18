@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "dasycercus"
+ "was": "dasycercus",
+ "aboutFrom": {
+  "title": "Mulgara",
+  "rev": 1379756873,
+  "at": "2026-12-18"
+ }
 }

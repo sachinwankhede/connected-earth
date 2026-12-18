@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The rose-breasted grosbeak, colloquially called \"cut-throat\" due to its coloration, is a large, seed-eating grosbeak in the cardinal family (Cardinalidae). It is primarily a foliage gleaner.",
- "was": "pheucticus-ludovicianus"
+ "was": "pheucticus-ludovicianus",
+ "aboutFrom": {
+  "title": "Pheucticus ludovicianus",
+  "rev": 1386483469,
+  "at": "2026-12-18"
+ }
 }

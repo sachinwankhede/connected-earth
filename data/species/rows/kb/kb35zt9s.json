@@ -9,5 +9,10 @@
  "sid": "kb35zt9s",
  "sk": "taxon",
  "src": "legacy",
- "was": "atriplex-canescens"
+ "was": "atriplex-canescens",
+ "aboutFrom": {
+  "title": "Atriplex canescens",
+  "rev": 1379023958,
+  "at": "2026-12-18"
+ }
 }

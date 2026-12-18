@@ -9,5 +9,10 @@
  "sid": "wzp7x2b4",
  "sk": "taxon",
  "src": "legacy",
- "was": "danaus-plexippus"
+ "was": "danaus-plexippus",
+ "aboutFrom": {
+  "title": "Danaus plexippus",
+  "rev": 1390393785,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "mxvk9t7r",
  "sk": "taxon",
  "src": "legacy",
- "was": "pygoscelis-adeliae"
+ "was": "pygoscelis-adeliae",
+ "aboutFrom": {
+  "title": "Adélie penguin",
+  "rev": 1389419927,
+  "at": "2026-12-18"
+ }
 }

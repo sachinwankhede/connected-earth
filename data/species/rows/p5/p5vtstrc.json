@@ -9,5 +9,10 @@
  "sid": "p5vtstrc",
  "sk": "taxon",
  "src": "legacy",
- "was": "rhincodon-typus"
+ "was": "rhincodon-typus",
+ "aboutFrom": {
+  "title": "Whale shark",
+  "rev": 1390324759,
+  "at": "2026-12-18"
+ }
 }

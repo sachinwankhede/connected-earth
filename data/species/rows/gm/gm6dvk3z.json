@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Conium maculatum, commonly known as hemlock (British English) or poison hemlock (in North America), is a highly poisonous flowering plant and a nitrophile weed species in the carrot family Apiaceae.",
- "was": "conium-maculatum"
+ "was": "conium-maculatum",
+ "aboutFrom": {
+  "title": "Conium maculatum",
+  "rev": 1390028362,
+  "at": "2026-12-18"
+ }
 }

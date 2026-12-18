@@ -9,5 +9,10 @@
  "sid": "r6qhmb7m",
  "sk": "taxon",
  "src": "legacy",
- "was": "selenia-aurea"
+ "was": "selenia-aurea",
+ "aboutFrom": {
+  "title": "Selenia aurea",
+  "rev": 1329743507,
+  "at": "2026-12-18"
+ }
 }

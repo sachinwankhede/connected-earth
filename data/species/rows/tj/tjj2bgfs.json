@@ -9,5 +9,10 @@
  "sid": "tjj2bgfs",
  "sk": "taxon",
  "src": "legacy",
- "was": "eumetopias-jubatus"
+ "was": "eumetopias-jubatus",
+ "aboutFrom": {
+  "title": "Steller sea lion",
+  "rev": 1390661306,
+  "at": "2026-12-18"
+ }
 }

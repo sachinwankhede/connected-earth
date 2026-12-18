@@ -9,5 +9,10 @@
  "sid": "w2dtk2b7",
  "sk": "taxon",
  "src": "legacy",
- "was": "lepidochelys-kempii"
+ "was": "lepidochelys-kempii",
+ "aboutFrom": {
+  "title": "Kemp's ridley sea turtle",
+  "rev": 1390419040,
+  "at": "2026-12-18"
+ }
 }

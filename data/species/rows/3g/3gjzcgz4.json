@@ -9,5 +9,10 @@
  "sid": "3gjzcgz4",
  "sk": "taxon",
  "src": "legacy",
- "was": "sorex-araneus"
+ "was": "sorex-araneus",
+ "aboutFrom": {
+  "title": "Common shrew",
+  "rev": 1387266148,
+  "at": "2026-12-18"
+ }
 }

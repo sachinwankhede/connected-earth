@@ -9,5 +9,10 @@
  "sid": "wb6r7hpg",
  "sk": "taxon",
  "src": "legacy",
- "was": "turdus-falcklandii"
+ "was": "turdus-falcklandii",
+ "aboutFrom": {
+  "title": "Austral thrush",
+  "rev": 1385814026,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "pmfh8t9v",
  "sk": "taxon",
  "src": "legacy",
- "was": "limenitis-lorquini"
+ "was": "limenitis-lorquini",
+ "aboutFrom": {
+  "title": "Limenitis lorquini",
+  "rev": 1377910844,
+  "at": "2026-12-18"
+ }
 }

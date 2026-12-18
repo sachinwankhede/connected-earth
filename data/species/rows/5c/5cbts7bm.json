@@ -11,5 +11,10 @@
  "stage": "pilot",
  "tl": 3,
  "was": "centronyx-henslowii",
- "wiki": "Henslow's sparrow"
+ "wiki": "Henslow's sparrow",
+ "aboutFrom": {
+  "title": "Henslow's sparrow",
+  "rev": 1380684073,
+  "at": "2026-12-18"
+ }
 }

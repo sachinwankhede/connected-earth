@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Nuphar advena is a species of Nuphar native throughout the eastern United States and in some parts of Canada, as well as Mexico and Cuba. It is locally naturalized in Britain.",
- "was": "nuphar-advena"
+ "was": "nuphar-advena",
+ "aboutFrom": {
+  "title": "Nuphar advena",
+  "rev": 1334545022,
+  "at": "2026-12-18"
+ }
 }

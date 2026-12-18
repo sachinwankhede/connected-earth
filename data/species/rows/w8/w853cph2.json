@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Zanthoxylum avicennae is a woody plant in the family Rutaceae.",
- "was": "zanthoxylum-avicennae"
+ "was": "zanthoxylum-avicennae",
+ "aboutFrom": {
+  "title": "Zanthoxylum avicennae",
+  "rev": 1364519033,
+  "at": "2026-12-18"
+ }
 }

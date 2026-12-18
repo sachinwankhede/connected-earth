@@ -9,5 +9,10 @@
  "sid": "597b7z39",
  "sk": "taxon",
  "src": "legacy",
- "was": "tradescantia-ohiensis"
+ "was": "tradescantia-ohiensis",
+ "aboutFrom": {
+  "title": "Tradescantia ohiensis",
+  "rev": 1358729318,
+  "at": "2026-12-18"
+ }
 }

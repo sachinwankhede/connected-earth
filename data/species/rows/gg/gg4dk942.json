@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex geyeri is a species of sedge known by the common names Geyer's sedge and elk sedge.",
- "was": "carex-geyeri"
+ "was": "carex-geyeri",
+ "aboutFrom": {
+  "title": "Carex geyeri",
+  "rev": 1297707136,
+  "at": "2026-12-18"
+ }
 }

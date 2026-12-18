@@ -9,5 +9,10 @@
  "sid": "vgtd8779",
  "sk": "taxon",
  "src": "legacy",
- "was": "bulbostylis-capillaris"
+ "was": "bulbostylis-capillaris",
+ "aboutFrom": {
+  "title": "Bulbostylis capillaris",
+  "rev": 1313708206,
+  "at": "2026-12-18"
+ }
 }

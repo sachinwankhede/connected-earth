@@ -10,5 +10,10 @@
  "sid": "3jsj6wq9",
  "sk": "taxon",
  "src": "legacy",
- "was": "tragelaphus-buxtoni"
+ "was": "tragelaphus-buxtoni",
+ "aboutFrom": {
+  "title": "Mountain nyala",
+  "rev": 1384718492,
+  "at": "2026-12-18"
+ }
 }

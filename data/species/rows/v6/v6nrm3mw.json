@@ -9,5 +9,10 @@
  "sid": "v6nrm3mw",
  "sk": "taxon",
  "src": "legacy",
- "was": "microcarbo-pygmaeus"
+ "was": "microcarbo-pygmaeus",
+ "aboutFrom": {
+  "title": "Pygmy cormorant",
+  "rev": 1382066237,
+  "at": "2026-12-18"
+ }
 }

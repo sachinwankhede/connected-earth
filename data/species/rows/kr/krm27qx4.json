@@ -9,5 +9,10 @@
  "sid": "krm27qx4",
  "sk": "taxon",
  "src": "legacy",
- "was": "garrulus-glandarius"
+ "was": "garrulus-glandarius",
+ "aboutFrom": {
+  "title": "Eurasian jay",
+  "rev": 1386476233,
+  "at": "2026-12-18"
+ }
 }

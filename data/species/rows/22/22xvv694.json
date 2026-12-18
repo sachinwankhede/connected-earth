@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ipomoea leptophylla, the bush morning glory, bush moonflower or manroot, is a species of flowering plant in the bindweed family, Convolvulaceae.",
- "was": "ipomoea-leptophylla"
+ "was": "ipomoea-leptophylla",
+ "aboutFrom": {
+  "title": "Ipomoea leptophylla",
+  "rev": 1354851040,
+  "at": "2026-12-18"
+ }
 }

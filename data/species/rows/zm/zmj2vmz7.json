@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Orthosia revicta, known generally as the subdued Quaker or rusty whitesided caterpillar, is a species of cutworm or dart moth in the family Noctuidae. It is found in North America.",
- "was": "orthosia-revicta"
+ "was": "orthosia-revicta",
+ "aboutFrom": {
+  "title": "Orthosia revicta",
+  "rev": 1382362899,
+  "at": "2026-12-18"
+ }
 }

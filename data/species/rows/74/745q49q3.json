@@ -9,5 +9,10 @@
  "sid": "745q49q3",
  "sk": "taxon",
  "src": "legacy",
- "was": "sabal-minor"
+ "was": "sabal-minor",
+ "aboutFrom": {
+  "title": "Sabal minor",
+  "rev": 1381739905,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Carex scirpoidea is a species of sedge belonging to the family Cyperaceae. It is dioecious, with male and female flowers on separate plants.",
- "was": "carex-scirpoidea"
+ "was": "carex-scirpoidea",
+ "aboutFrom": {
+  "title": "Carex scirpoidea",
+  "rev": 1301025991,
+  "at": "2026-12-18"
+ }
 }

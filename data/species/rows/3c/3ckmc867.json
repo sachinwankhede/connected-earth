@@ -9,5 +9,10 @@
  "sid": "3ckmc867",
  "sk": "taxon",
  "src": "legacy",
- "was": "pooecetes-gramineus"
+ "was": "pooecetes-gramineus",
+ "aboutFrom": {
+  "title": "Pooecetes gramineus",
+  "rev": 1378900991,
+  "at": "2026-12-18"
+ }
 }

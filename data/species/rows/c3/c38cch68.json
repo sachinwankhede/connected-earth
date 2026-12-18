@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Artemisia cana is a species of sagebrush native to western and central North America; it is a member of the sunflower family.",
- "was": "artemisia-cana"
+ "was": "artemisia-cana",
+ "aboutFrom": {
+  "title": "Artemisia cana",
+  "rev": 1338545642,
+  "at": "2026-12-18"
+ }
 }

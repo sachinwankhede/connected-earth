@@ -11,5 +11,10 @@
  "src": "legacy",
  "about": "Mosses are small, non-vascular flowerless plants in the taxonomic division Bryophyta (, ) sensu stricto.",
  "was": "bryophyta",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Moss",
+  "rev": 1387425847,
+  "at": "2026-12-18"
+ }
 }

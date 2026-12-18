@@ -9,5 +9,10 @@
  "sid": "dh5fjh2w",
  "sk": "taxon",
  "src": "legacy",
- "was": "setophaga-occidentalis"
+ "was": "setophaga-occidentalis",
+ "aboutFrom": {
+  "title": "Setophaga occidentalis",
+  "rev": 1388200122,
+  "at": "2026-12-18"
+ }
 }

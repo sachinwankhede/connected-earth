@@ -9,5 +9,10 @@
  "sid": "6nt4rj87",
  "sk": "taxon",
  "src": "legacy",
- "was": "cervus-nippon"
+ "was": "cervus-nippon",
+ "aboutFrom": {
+  "title": "Sika deer",
+  "rev": 1388176398,
+  "at": "2026-12-18"
+ }
 }

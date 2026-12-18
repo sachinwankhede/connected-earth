@@ -9,5 +9,10 @@
  "sid": "7frcjs92",
  "sk": "taxon",
  "src": "legacy",
- "was": "leonurus-cardiaca"
+ "was": "leonurus-cardiaca",
+ "aboutFrom": {
+  "title": "Leonurus cardiaca",
+  "rev": 1372882793,
+  "at": "2026-12-18"
+ }
 }

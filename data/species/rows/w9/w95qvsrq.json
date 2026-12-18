@@ -9,5 +9,10 @@
  "sid": "w95qvsrq",
  "sk": "taxon",
  "src": "legacy",
- "was": "kobus-vardonii"
+ "was": "kobus-vardonii",
+ "aboutFrom": {
+  "title": "Puku",
+  "rev": 1314879305,
+  "at": "2026-12-18"
+ }
 }

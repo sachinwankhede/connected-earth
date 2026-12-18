@@ -9,5 +9,10 @@
  "sid": "rnk3jchb",
  "sk": "taxon",
  "src": "legacy",
- "was": "gleditsia-triacanthos"
+ "was": "gleditsia-triacanthos",
+ "aboutFrom": {
+  "title": "Gleditsia triacanthos",
+  "rev": 1389388954,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The variegated meadowhawk is a dragonfly of the family Libellulidae, native to North America.",
- "was": "sympetrum-corruptum"
+ "was": "sympetrum-corruptum",
+ "aboutFrom": {
+  "title": "Sympetrum corruptum",
+  "rev": 1330662210,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "2kzgn6fb",
  "sk": "taxon",
  "src": "legacy",
- "was": "adiantum-pedatum"
+ "was": "adiantum-pedatum",
+ "aboutFrom": {
+  "title": "Adiantum pedatum",
+  "rev": 1368798425,
+  "at": "2026-12-18"
+ }
 }

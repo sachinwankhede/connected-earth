@@ -10,5 +10,10 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "strix-occidentalis-caurina"
+ "was": "strix-occidentalis-caurina",
+ "aboutFrom": {
+  "title": "Northern spotted owl",
+  "rev": 1386672927,
+  "at": "2026-12-18"
+ }
 }

@@ -9,5 +9,10 @@
  "sid": "spwkpcpz",
  "sk": "taxon",
  "src": "legacy",
- "was": "bombus-ternarius"
+ "was": "bombus-ternarius",
+ "aboutFrom": {
+  "title": "Bombus ternarius",
+  "rev": 1376395032,
+  "at": "2026-12-18"
+ }
 }

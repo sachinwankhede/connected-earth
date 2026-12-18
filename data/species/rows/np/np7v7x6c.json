@@ -9,5 +9,10 @@
  "sid": "np7v7x6c",
  "sk": "taxon",
  "src": "legacy",
- "was": "aesculus-pavia"
+ "was": "aesculus-pavia",
+ "aboutFrom": {
+  "title": "Aesculus pavia",
+  "rev": 1388235989,
+  "at": "2026-12-18"
+ }
 }
