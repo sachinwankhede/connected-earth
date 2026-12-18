@@ -123,6 +123,22 @@ class Report(unittest.TestCase):
         rc = A.main(['--titles', 'Canis one|Canis two', '--kind', 'taxon', '--tl', '4', '--dry', '--out', out, '--report', rep], root=d, src=Fake())
         self.assertEqual(rc, 0); self.assertEqual(len(json.load(open(out))), 2); self.assertIn('would add 2', open(rep).read())
 
+class Sourced(unittest.TestCase):
+    """A new sentence records the revision it was read from, and a new conservation entry the day it was read (#1662, #1791)."""
+    class WithRevision(Fake):
+        def revision(self, title): return 4242
+    class NoRevision(Fake):
+        def revision(self, title): return None
+
+    def test_a_new_row_records_its_revision_and_the_conservation_date(self):
+        d = tree(); A.run([TAXON], self.WithRevision(), d, dry=False, now=DAY, log=lambda *a: None); sp = os.path.join(d, 'data', 'species')
+        self.assertEqual(json.load(open(os.path.join(sp, 'about_source.json')))['Eastern coyote'], {'rev': 4242, 'at': DAY.isoformat()})
+        self.assertEqual(list(json.load(open(os.path.join(sp, 'conservation.json'))).values())[0]['at'], DAY.isoformat())
+
+    def test_no_revision_answered_records_nothing_and_the_row_is_still_added(self):
+        d = tree(); res, stopped = A.run([TAXON], self.NoRevision(), d, dry=False, now=DAY, log=lambda *a: None)
+        self.assertFalse(os.path.exists(os.path.join(d, 'data', 'species', 'about_source.json'))); self.assertTrue(os.path.exists(os.path.join(d, 'data', 'species', 'about.json')))
+
 class RealSourcesWithFakes(unittest.TestCase):
     """Sources.picture with fake source functions: the first accepted picture wins; a refusal is in the trail; an organism-only source skips a resource."""
     def make(self, sources, vet=None):

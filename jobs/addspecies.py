@@ -82,6 +82,11 @@ class Sources:
             if isinstance(d, dict) and d.get('type') == 'standard': raw = d.get('extract') or ''
         return summary_of(raw)
 
+    def revision(self, title):
+        """The revision id of the page the summary was read from (lib/speciessource.py, #1662); None when Wikipedia does not answer."""
+        import speciessource as ss
+        return ss.revision_of(self.wm.get, title)
+
     def latin(self, title):
         """The taxon name (Wikidata P225) of the item behind a Wikipedia page after redirects, or '' when the page has no item or the item no taxon name."""
         import rowtitles as rt
@@ -179,8 +184,10 @@ def make_gather(src, root, now=None):
                 w.commit()
             sp = os.path.join(root, 'data', 'species')
             if tax: _merge(os.path.join(sp, 'taxonomy.json'), sid, tax, indent=0)
-            if cons: _merge(os.path.join(sp, 'conservation.json'), sid, cons, indent=1)
+            if cons: _merge(os.path.join(sp, 'conservation.json'), sid, cons if cons.get('at') else dict(cons, at=_dayiso(now)), indent=1)   # the day Wikidata was read (#1662)
             _merge(os.path.join(sp, 'about.json'), cand['wiki'], raw, indent=None, sort=False)
+            if hasattr(src, 'revision'):   # the revision the sentence was read from (#1662); none answered: nothing is recorded and the data check counts it
+                import speciessource as ss; ss.stamp(root, cand['wiki'], src.revision(cand['wiki']), _dayiso(now))
             if checked: _record_name(root, sid, checked)
         return steps, row, commit
     return gather
