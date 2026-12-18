@@ -22,8 +22,8 @@ from place_photos import _write_json
 
 KINDS = ('taxon', 'group', 'resource')
 REQUIRED = ('latin', 'name', 'tl', 'wiki', 'desc', 'ic', 'sid', 'sk')
-ROW_FIELDS = REQUIRED + ('cat', 'badge', 'about', 'src', 'at', 'stage', 'was')   # was: the id a row had before the uid rewrite (#1706)
-EDITABLE = ('latin', 'name', 'tl', 'wiki', 'desc', 'ic', 'sk', 'cat', 'badge', 'about', 'src', 'at', 'stage')   # not `sid`: R12
+ROW_FIELDS = REQUIRED + ('cat', 'badge', 'about', 'aboutFrom', 'src', 'at', 'stage', 'was')   # was: the id a row had before the uid rewrite (#1706)
+EDITABLE = ('latin', 'name', 'tl', 'wiki', 'desc', 'ic', 'sk', 'cat', 'badge', 'about', 'aboutFrom', 'src', 'at', 'stage')   # not `sid`: R12
 ID_RE = re.compile(r'^[a-z0-9]+(-[a-z0-9]+)*$')
 SKIP = ('links.json', 'order.json', 'species.json', 'bounds.json')
 

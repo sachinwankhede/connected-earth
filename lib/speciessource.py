@@ -43,8 +43,22 @@ def counts(root):
     cons = _load(root, 'data', 'species', 'conservation.json') or {}
     return sum(1 for t in about if not isinstance((src.get(t) or {}).get('rev'), int)), sum(1 for v in cons.values() if not v.get('at'))
 
+def row_errors(root):
+    """A species row that records where its sentence came from (`aboutFrom`, #1802) must say it fully and truthfully: the row has a sentence, the title is the row's own Wikipedia page, the revision is a whole number and the day is a date."""
+    import glob, re
+    errs = []
+    for f in sorted(glob.glob(os.path.join(root, 'data', 'species', 'rows', '*', '*.json'))):
+        with open(f, encoding='utf-8') as h: r = json.load(h)
+        a = r.get('aboutFrom')
+        if a is None: continue
+        sid = r.get('sid') or os.path.basename(f)[:-5]
+        if not r.get('about'): errs.append('%s: aboutFrom without a sentence' % sid)
+        elif not isinstance(a, dict) or a.get('title') != r.get('wiki'): errs.append('%s: aboutFrom names page %r but the row\'s page is %r' % (sid, (a or {}).get('title') if isinstance(a, dict) else a, r.get('wiki')))
+        elif not isinstance(a.get('rev'), int) or not re.match(r'^\d{4}-\d\d-\d\d$', str(a.get('at'))): errs.append('%s: aboutFrom needs a whole-number revision and a day' % sid)
+    return errs
+
 def check(root):
-    a, c = counts(root); errs = []
+    a, c = counts(root); errs = row_errors(root)
     if a > ABOUT_UNSTAMPED_LIMIT: errs.append('%d species sentences have no Wikipedia revision recorded, over the limit of %d (#1662): the job that wrote them must call lib/speciessource.stamp' % (a, ABOUT_UNSTAMPED_LIMIT))
     if c > CONSERVATION_UNDATED_LIMIT: errs.append('%d conservation entries have no date, over the limit of %d (#1662): the job that wrote them must set `at`' % (c, CONSERVATION_UNDATED_LIMIT))
     return errs
