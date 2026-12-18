@@ -68,4 +68,13 @@ class Conservation(unittest.TestCase):
         c, _ = rc.recheck_conservation(r, lambda n: [bind('Proteles cristatus', 'Q211005', 'Q1')], '2026-12-18', 0, True, ROWS, pause=0); self.assertEqual(c['same'], 1)
         self.assertNotIn('at', json.load(open(os.path.join(r, 'data/species/conservation.json')))['a1'])
 
+
+class FillAboutFrom(unittest.TestCase):
+    def test_sets_only_stamped_rows_with_a_sentence(self):
+        rows = {'a': {'sid': 'a', 'sk': 'taxon', 'wiki': 'A', 'about': 'x' * 40}, 'b': {'sid': 'b', 'sk': 'taxon', 'wiki': 'B', 'about': 'y' * 40}, 'c': {'sid': 'c', 'sk': 'taxon', 'wiki': 'A'}, 'd': {'sid': 'd', 'sk': 'resource', 'wiki': 'A', 'about': 'z'}}
+        import tempfile, json
+        d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'data', 'species')); json.dump({'A': {'rev': 7, 'at': '2026-12-18'}}, open(os.path.join(d, 'data', 'species', 'about_source.json'), 'w'))
+        self.assertEqual(rc.fill_about_from(d, dry=True, rows=rows), (1, 1, 1)); self.assertNotIn('aboutFrom', rows['a'])
+
+
 if __name__ == '__main__': unittest.main()
