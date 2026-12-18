@@ -72,8 +72,10 @@ jobs:
           git config user.name "connected-earth-bot"; git config user.email "actions@users.noreply.github.com"
           git checkout -B "$BR"
           # the list of places still without an outline is always kept on the branch data/outlines-report (no pull request), so it can be read
-          git stash -q -u -- jobs/reports/outlines_missing.md; git checkout -q -B data/outlines-report; git stash pop -q
-          git add -f jobs/reports/outlines_missing.md; git commit -qm "Places without an outline" || true; git push -q -f origin data/outlines-report
+          if [ "${{ github.event.inputs.backfill }}" != "yes" ]; then   # a backfill run makes no report
+            git stash -q -u -- jobs/reports/outlines_missing.md; git checkout -q -B data/outlines-report; git stash pop -q
+            git add -f jobs/reports/outlines_missing.md; git commit -qm "Places without an outline" || true; git push -q -f origin data/outlines-report
+          fi
           git checkout -q -B "$BR" origin/main 2>/dev/null || git checkout -q -B "$BR" main
           git add -A -- data/outlines data/outline_records.json data/audit/outline_recheck.json
           if git diff --cached --quiet; then echo "No new outlines (a weekly run that finds none opens no pull request; the misses are tried again after their delay)."; exit 0; fi
