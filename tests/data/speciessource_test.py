@@ -1,0 +1,35 @@
+#!/usr/bin/env python3
+import json, os, sys, tempfile, unittest
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'lib'))
+import speciessource as ss
+
+def tree(about=None, src=None, cons=None):
+    r = tempfile.mkdtemp(); sp = os.path.join(r, 'data', 'species'); os.makedirs(sp)
+    json.dump(about or {}, open(os.path.join(sp, 'about.json'), 'w')); json.dump(cons or {}, open(os.path.join(sp, 'conservation.json'), 'w'))
+    if src is not None: json.dump(src, open(os.path.join(sp, 'about_source.json'), 'w'))
+    return r
+
+class T(unittest.TestCase):
+    def test_revision_of_follows_the_page_and_ignores_a_missing_one(self):
+        ok = lambda u: {'query': {'pages': {'1': {'title': 'X', 'revisions': [{'revid': 99}]}}}}
+        self.assertEqual(ss.revision_of(ok, 'X'), 99)
+        self.assertIsNone(ss.revision_of(lambda u: {'query': {'pages': {'-1': {'title': 'X', 'missing': ''}}}}, 'X')); self.assertIsNone(ss.revision_of(lambda u: None, 'X'))
+
+    def test_stamp_records_revision_and_day_and_refuses_a_missing_revision(self):
+        r = tree({'A': 'x'}); self.assertTrue(ss.stamp(r, 'A', 5, '2026-12-18')); self.assertFalse(ss.stamp(r, 'B', None, '2026-12-18'))
+        self.assertEqual(json.load(open(ss.path(r))), {'A': {'rev': 5, 'at': '2026-12-18'}})
+        self.assertEqual(ss.stamp_many(r, {'C': 7, 'D': None}, '2026-12-18'), 1)
+
+    def test_counts_and_the_ratchet(self):
+        r = tree({'A': 'x', 'B': 'y'}, {'A': {'rev': 1, 'at': 'd'}}, {'s1': {'c': 'LC', 'q': 'Q1', 'at': 'd'}, 's2': {'c': 'LC', 'q': 'Q2'}})
+        self.assertEqual(ss.counts(r), (1, 1))
+        old = ss.ABOUT_UNSTAMPED_LIMIT, ss.CONSERVATION_UNDATED_LIMIT
+        try:
+            ss.ABOUT_UNSTAMPED_LIMIT, ss.CONSERVATION_UNDATED_LIMIT = 1, 1; self.assertEqual(ss.check(r), [])
+            ss.ABOUT_UNSTAMPED_LIMIT, ss.CONSERVATION_UNDATED_LIMIT = 0, 0; self.assertEqual(len(ss.check(r)), 2)
+        finally: ss.ABOUT_UNSTAMPED_LIMIT, ss.CONSERVATION_UNDATED_LIMIT = old
+
+    def test_the_limits_are_todays_counts_for_the_real_data_at_most(self):
+        self.assertEqual(ss.ABOUT_UNSTAMPED_LIMIT, 5316); self.assertEqual(ss.CONSERVATION_UNDATED_LIMIT, 2508)
+
+if __name__ == '__main__': unittest.main()

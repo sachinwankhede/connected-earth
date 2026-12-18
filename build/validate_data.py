@@ -382,6 +382,7 @@ def check(root):
     if far: (errs if OUTSIDE_IS_ERROR else warns).append('%d place point(s) lie more than 5 km outside their own outline, first %s' % (len(far), ', '.join('%s (%s km)' % (pid, d) for d, pid in far[:5])))
     import outline_records   # credit records of park outlines (#977): files and records agree, once data/outline_records.json exists (nothing to check before)
     orx = outline_records.OutlineRecords(root); errs += orx.check()
+    import speciessource; errs += speciessource.check(root)   # a new sentence or conservation entry without its revision or date fails (#1662, #1791)
     import sourcelinks; errs += sourcelinks.check(root)   # every stored id has a rule that turns it into a link (owner 18 Dec, #1662: a source is a link; an id counts only with its rule)
     import place_inputs; pe, pw_ = place_inputs.PlaceInputs(root).check(); errs += pe; warns += pw_   # what each place's food web and story were built from (#887 step 5b): a web that changed without `build/species.py pack`, a story with no record
     st = orx.stale()   # the place moved or was renamed after its outline was built: look again (jobs/dropoutlines.py puts it back on the list); a warning until the outline job re-checks by itself
