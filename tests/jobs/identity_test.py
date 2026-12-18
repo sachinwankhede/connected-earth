@@ -35,9 +35,12 @@ rows2 = [{'sid': 'a', 'sk': 'taxon', 'latin': 'Canis anthus'}, {'sid': 'b', 'sk'
 ch = {'a': ['Canis anthus', 'Canis lupaster', 'SYNONYM'], 'b': ['Felis x', 'Felis x y', 'ACCEPTED'], 'c': ['Ursus arctos', 'Ursus a', 'ACCEPTED'], 'e': ['Lynx a', 'Lynx b', 'SYNONYM'], 'f': ['Lynx b', 'Lynx c', 'SYNONYM']}
 lines, skipped = ID.rename_lines(rows2, ch, cap=2)
 assert lines == [{'sid': 'a', 'set': {'latin': 'Canis lupaster'}}, {'sid': 'a', 'retaxonomy': True}, {'sid': 'c', 'set': {'latin': 'Ursus a'}}, {'sid': 'c', 'retaxonomy': True}], lines
-assert [(x[0], x[3]) for x in skipped] == [('b', 'another rank'), ('e', 'another row has that name'), ('f', 'over the cap, next run')], skipped
+assert [(x[0], x[3]) for x in skipped] == [('b', 'another rank'), ('e', 'folded into another row, kept'), ('f', 'over the cap, next run')], skipped
 import tempfile, os
 _d = tempfile.mkdtemp(); _a = os.path.join(_d, 'id.json'); _o = os.path.join(_d, 'out.json')
 json.dump({'rows': {}, 'gbif': {}}, open(_a, 'w'))
 assert ID.renames_from_file('.', _a, _o) == 0 and json.load(open(_o)) == []   # no answers, nothing to apply
+rows4 = [{'sid': 'p', 'sk': 'taxon', 'latin': 'Lama guanicoe'}, {'sid': 'q', 'sk': 'taxon', 'latin': 'Dendrohyrax validus'}, {'sid': 'r', 'sk': 'taxon', 'latin': 'Dendrohyrax arboreus'}, {'sid': 's', 'sk': 'taxon', 'latin': 'Munida gregaria'}]
+l4, s4 = ID.rename_lines(rows4, {'p': ['Lama guanicoe', 'Lama glama guanicoe', 'SYNONYM'], 'q': ['Dendrohyrax validus', 'Dendrohyrax arboreus', 'SYNONYM'], 's': ['Munida gregaria', 'Grimothea', 'ACCEPTED']})
+assert [x['sid'] for x in l4 if 'set' in x] == ['p'] and [(x[0], x[3]) for x in s4] == [('q', 'folded into another row, kept'), ('s', 'another rank')], (l4, s4)   # #1775
 print('identity ok')

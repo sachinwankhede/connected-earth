@@ -76,15 +76,16 @@ RENAME_CAP = 25
 
 def rename_lines(rows, changes, cap=RENAME_CAP):
     """(lines, skipped) for the apply step (#1760): updatespecies lines that give a taxon row the name GBIF accepts today ({"sid","set":{"latin":new}} then {"sid","retaxonomy":true}, so the taxonomy entry is looked up again), at most `cap` rows a run.
-    A rename is clean when it keeps the rank (same number of words) and the new name is not already another taxon row's name (R5a). The rest is listed in `skipped` as [sid, old, new, why] and left for a person to decide; the row writer still checks every rule."""
+    A rename is clean when the new name is not already another taxon row's name (R5a; GBIF folding two rows into one is never merged by the job) and the rank is kept or moves between species and subspecies keeping the last word. The rest is listed in `skipped` as [sid, old, new, why] and left for a person to decide; the row writer still checks every rule."""
     norm = lambda x: ' '.join((x or '').replace('\u00d7', ' ').split()).lower()
     taken = {}
     for r in rows:
         if r.get('sk') == 'taxon': taken.setdefault(norm(r.get('latin')), []).append(r['sid'])
     lines, skipped = [], []
     for sid, (old, new, st) in sorted(changes.items()):
-        if len(norm(old).split()) != len(norm(new).split()): skipped.append([sid, old, new, 'another rank']); continue
-        if any(o != sid for o in taken.get(norm(new), [])): skipped.append([sid, old, new, 'another row has that name']); continue
+        a, b = norm(old).split(), norm(new).split()
+        if any(o != sid for o in taken.get(norm(new), [])): skipped.append([sid, old, new, 'folded into another row, kept']); continue   # a lump of two rows is never merged by the job (#1775)
+        if len(a) != len(b) and not ({len(a), len(b)} == {2, 3} and a[-1] == b[-1]): skipped.append([sid, old, new, 'another rank']); continue   # species <-> subspecies with the same last word moves; genus or family changes do not
         if len(lines) >= 2 * cap: skipped.append([sid, old, new, 'over the cap, next run']); continue
         lines += [{'sid': sid, 'set': {'latin': new}}, {'sid': sid, 'retaxonomy': True}]
     return lines, skipped
