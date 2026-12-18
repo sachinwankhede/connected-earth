@@ -73,6 +73,9 @@ def gbif_changes(rows, names):
     return {r['sid']: [r.get('latin'), names[r['sid']][0], names[r['sid']][1]] for r in rows if r.get('sk') == 'taxon' and r['sid'] in names and norm(r.get('latin')) != norm(names[r['sid']][0])}
 
 RENAME_CAP = 25
+RENAME_KEPT = {   # reviewed on purpose (#1775): GBIF folds the species into another species row we already have (a lump, not a rename), while Wikipedia and the IUCN keep it a species of its own, so the row stays
+    '5dhsjtpt': 'Dendrohyrax validus (Eastern tree hyrax): GBIF treats it as Dendrohyrax arboreus, which has its own row; Wikipedia keeps it a species',
+}
 
 def rename_lines(rows, changes, cap=RENAME_CAP):
     """(lines, skipped) for the apply step (#1760): updatespecies lines that give a taxon row the name GBIF accepts today ({"sid","set":{"latin":new}} then {"sid","retaxonomy":true}, so the taxonomy entry is looked up again), at most `cap` rows a run.
@@ -83,6 +86,7 @@ def rename_lines(rows, changes, cap=RENAME_CAP):
         if r.get('sk') == 'taxon': taken.setdefault(norm(r.get('latin')), []).append(r['sid'])
     lines, skipped = [], []
     for sid, (old, new, st) in sorted(changes.items()):
+        if sid in RENAME_KEPT: continue   # reviewed, not listed again
         if len(norm(old).split()) != len(norm(new).split()): skipped.append([sid, old, new, 'another rank']); continue
         if any(o != sid for o in taken.get(norm(new), [])): skipped.append([sid, old, new, 'another row has that name']); continue
         if len(lines) >= 2 * cap: skipped.append([sid, old, new, 'over the cap, next run']); continue

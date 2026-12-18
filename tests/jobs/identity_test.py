@@ -40,4 +40,6 @@ import tempfile, os
 _d = tempfile.mkdtemp(); _a = os.path.join(_d, 'id.json'); _o = os.path.join(_d, 'out.json')
 json.dump({'rows': {}, 'gbif': {}}, open(_a, 'w'))
 assert ID.renames_from_file('.', _a, _o) == 0 and json.load(open(_o)) == []   # no answers, nothing to apply
+lines3, skipped3 = ID.rename_lines([{'sid': '5dhsjtpt', 'sk': 'taxon', 'latin': 'Dendrohyrax validus'}], {'5dhsjtpt': ['Dendrohyrax validus', 'Dendrohyrax arboreus', 'SYNONYM']})
+assert lines3 == [] and skipped3 == [], (lines3, skipped3)   # a reviewed keep is not listed again (#1775)
 print('identity ok')
