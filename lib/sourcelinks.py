@@ -1,0 +1,51 @@
+#!/usr/bin/env python3
+"""sourcelinks.py: the ONE table that turns a stored id into the link that opens its data (owner 18 Dec, #1662).
+A SOURCE is a link someone can open and find the data on. Where we store an id instead of the link (a GBIF occurrence id, a Wikidata id, a Wikipedia title), the id IS the source
+only because a rule here makes the link, so the link is never stored a second time (it could drift from the id). A new kind of id needs a line in RULES (and a test) before data may carry it.
+A check (inside its outline, within 5 km of a Wikipedia coordinate) is a rule, not a source: it is stored apart and never counts here.
+check(root) lists every stored id that has no rule or the wrong shape; build/validate_data.py runs it."""
+import json, os, re, urllib.parse
+
+# kind -> (shape the stored id must have, function making the link)
+RULES = {
+    'gbif-occurrence': (re.compile(r'^\d+$'), lambda i: 'https://www.gbif.org/occurrence/%s' % i),
+    'gbif-species': (re.compile(r'^\d+$'), lambda i: 'https://www.gbif.org/species/%s' % i),
+    'wikidata': (re.compile(r'^Q\d+$'), lambda i: 'https://www.wikidata.org/wiki/%s' % i),
+    'wikipedia-title': (re.compile(r'^\S.*$'), lambda i: 'https://en.wikipedia.org/wiki/%s' % urllib.parse.quote(i.replace(' ', '_'), safe='_(),:\'!*-.')),
+    'wikipedia-revision': (re.compile(r'^\d+$'), lambda i: 'https://en.wikipedia.org/w/index.php?oldid=%s' % i),
+}
+
+def link(kind, ident):
+    """The link for a stored id, or None when the kind has no rule or the id has the wrong shape."""
+    rule = RULES.get(kind)
+    if not rule or not isinstance(ident, (str, int)) or not rule[0].match(str(ident)): return None
+    return rule[1](str(ident))
+
+def evidence_link(e):
+    """The link of a place's area evidence `gbif:<taxon key>:<shape>:<occurrence id>` (#1456); a URL is itself the link; the bare word `search` has none (#1519)."""
+    if isinstance(e, str) and e.startswith('http'): return e
+    p = e.split(':') if isinstance(e, str) else []
+    return link('gbif-occurrence', p[3]) if len(p) == 4 and p[0] == 'gbif' and link('gbif-species', p[1]) else None
+
+def _load(root, *p):
+    f = os.path.join(root, *p)
+    return json.load(open(f, encoding='utf-8')) if os.path.exists(f) else None
+
+def check(root):
+    """Problems: an id that cannot become a link. Bare `search` evidence is left to place_inputs (its own ratchet, #1519)."""
+    errs = []
+    d = os.path.join(root, 'data', 'place_inputs')
+    for n in sorted(os.listdir(d)) if os.path.isdir(d) else []:
+        if not n.endswith('.json'): continue
+        for sid, e in sorted((json.load(open(os.path.join(d, n), encoding='utf-8')).get('area') or {}).items()):
+            if e != 'search' and not evidence_link(e): errs.append('place %s: area evidence for %s is %r, which no rule in lib/sourcelinks.py turns into a link' % (n[:-5], sid, str(e)[:60]))
+    for sid, v in sorted((_load(root, 'data', 'species', 'conservation.json') or {}).items()):
+        if not link('wikidata', v.get('q')): errs.append('conservation %s: Wikidata id %r has no link rule' % (sid, v.get('q')))
+    # a hand-written entry (src manual, a rank-level decision) has no GBIF key by design; its note is not a link, a gap the audit counts (#1662)
+    for sid, v in sorted((_load(root, 'data', 'species', 'taxonomy.json') or {}).items()):
+        if v.get('src') != 'manual' and not link('gbif-species', v.get('key')): errs.append('taxonomy %s: GBIF key %r has no link rule' % (sid, v.get('key')))
+    return errs[:50]
+
+if __name__ == '__main__':
+    import sys
+    out = check(sys.argv[1] if len(sys.argv) > 1 else '.'); print('\n'.join(out) or 'every stored id has a link rule'); sys.exit(1 if out else 0)
