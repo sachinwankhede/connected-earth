@@ -40,3 +40,12 @@ class T(unittest.TestCase):
         e = sl.check(r); self.assertEqual(len(e), 5); self.assertTrue(any('area evidence for a' in x for x in e) and any('Wikidata id' in x for x in e) and any('GBIF key' in x for x in e))
 
 if __name__ == '__main__': unittest.main()
+
+
+class OutlineLinks(unittest.TestCase):
+    def test_rules(self):
+        import sourcelinks as sl
+        self.assertIn('osmtype=R&osmid=9450443', sl.link('osm-feature', 'R9450443')); self.assertIsNone(sl.link('osm-feature', '9450443'))
+        self.assertIn('Unit_Nm', sl.link('padus-unit', 'Acadia National Park'))
+        self.assertEqual(sl.outline_link({'source': 'osm', 'oid': 'W5'}, {}), sl.link('osm-feature', 'W5')); self.assertIsNone(sl.outline_link({'source': 'osm'}, {}))
+        self.assertIn('Unit_Nm', sl.outline_link({'source': 'padus'}, {'n': 'Acadia'}))
