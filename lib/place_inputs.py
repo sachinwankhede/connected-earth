@@ -192,8 +192,17 @@ def evidence_counts(root=ROOT, only=None):
     out['species'] = len(seen); return out
 
 
+def prune_area(r):
+    """Area evidence names species the place has (#1519): an entry for a species that no node of the place names any more (a row renamed to a uid, a species dropped or held) is a record about nothing, and a bare `search` among them counted against the limit. Removed whenever the records are written."""
+    for pid, e in places(r.root):
+        a = (r.recs.get(pid) or {}).get('area')
+        if isinstance(a, dict):
+            have = set(species_of(e))
+            for k in [k for k in a if k not in have]: del a[k]
+
+
 def stamp(root=ROOT):
-    r = PlaceInputs(root); before = json.dumps(r.recs, sort_keys=True); changed = r.stamp_webs()
+    r = PlaceInputs(root); before = json.dumps(r.recs, sort_keys=True); changed = r.stamp_webs(); prune_area(r)
     if json.dumps(r.recs, sort_keys=True) != before or not os.path.isdir(os.path.join(root, *DIR)): r.commit()
     return changed
 
