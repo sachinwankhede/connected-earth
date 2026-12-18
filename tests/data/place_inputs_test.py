@@ -57,6 +57,10 @@ class T(unittest.TestCase):
             pi.PIN_UNKNOWN_LIMIT = 1; self.assertFalse(any('recorded as `unknown`' in e for e in pi.PlaceInputs(r).check()[0]))
         finally: pi.PIN_UNKNOWN_LIMIT = old
 
+    def test_area_evidence_of_a_species_the_place_no_longer_has_is_pruned_when_records_are_written(self):   # #1519
+        r = tree({'p': place()}); pi.stamp(r); x = pi.PlaceInputs(r); x.add_area('p', {'sa': 'search', 'old-slug': 'search'}); x.commit()
+        pi.stamp(r); self.assertEqual(pi.PlaceInputs(r).recs['p']['area'], {'sa': 'search'})
+
     def test_gbif_evidence_needs_an_occurrence_id(self):   # #1456
         r = tree({'p': place()}); pi.stamp(r); os.makedirs(os.path.join(r, 'data', 'species')); json.dump({'sa': {'rank': 'SPECIES', 'key': 5}}, open(os.path.join(r, 'data', 'species', 'taxonomy.json'), 'w'))
         x = pi.PlaceInputs(r); x.add_area('p', {'sa': 'gbif:6:outline:123'}); x.commit(); self.assertTrue(any('own key' in e for e in pi.PlaceInputs(r).check()[0]))
