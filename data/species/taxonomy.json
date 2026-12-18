@@ -1799,17 +1799,17 @@
 "src": "gbif"
 },
 "2kb4rfc9": {
-"at": "2026-11-04",
+"at": "2026-12-18",
 "class": "Liliopsida",
-"conf": 97,
+"conf": 98,
 "family": "Cyperaceae",
-"gname": "Cladium jamaicense Crantz",
-"key": 2731343,
+"gname": "Cladium mariscus subsp. jamaicense (Crantz) Kük.",
+"key": 8352228,
 "kingdom": "Plantae",
 "match": "exact",
 "order": "Poales",
 "phylum": "Tracheophyta",
-"rank": "SPECIES",
+"rank": "SUBSPECIES",
 "src": "gbif"
 },
 "2kc2hsbv": {
@@ -5352,17 +5352,17 @@
 "src": "gbif"
 },
 "3scxv9tk": {
-"at": "2026-11-04",
+"at": "2026-12-18",
 "class": "Mammalia",
 "conf": 100,
 "family": "Camelidae",
-"gname": "Lama guanicoe (Müller, 1776)",
-"key": 5220188,
+"gname": "Lama glama guanicoe (Müller, 1776)",
+"key": 5706328,
 "kingdom": "Animalia",
 "match": "exact",
 "order": "Artiodactyla",
 "phylum": "Chordata",
-"rank": "SPECIES",
+"rank": "SUBSPECIES",
 "src": "gbif"
 },
 "3sp43f99": {
@@ -9783,17 +9783,17 @@
 "src": "gbif"
 },
 "5kxkmf7c": {
-"at": "2026-11-04",
+"at": "2026-12-18",
 "class": "Mammalia",
 "conf": 100,
 "family": "Bovidae",
-"gname": "Capra aegagrus Erxleben, 1777",
-"key": 4409366,
+"gname": "Capra hircus aegagrus Erxleben, 1777",
+"key": 4262706,
 "kingdom": "Animalia",
 "match": "exact",
 "order": "Artiodactyla",
 "phylum": "Chordata",
-"rank": "SPECIES",
+"rank": "SUBSPECIES",
 "src": "gbif"
 },
 "5kzmggn6": {
