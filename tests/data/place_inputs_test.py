@@ -3,6 +3,7 @@ import json, os, sys, tempfile, unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(ROOT, 'lib'))
 import place_inputs as pi
+pi.PIN_SOURCE_LIMIT = 100   # the live limit is 0; these tests build small trees whose places have no pin record, the pin rules have their own tests
 
 def tree(places):
     r = tempfile.mkdtemp(); os.makedirs(os.path.join(r, 'data', 'places'))
@@ -44,6 +45,9 @@ class T(unittest.TestCase):
             pi.BARE_EVIDENCE_LIMIT = 1; self.assertEqual(pi.PlaceInputs(r).check()[0], [])
             pi.BARE_EVIDENCE_LIMIT = 0; self.assertTrue(any('bare word `search`' in e for e in pi.PlaceInputs(r).check()[0]))
         finally: pi.NO_EVIDENCE_LIMIT, pi.BARE_EVIDENCE_LIMIT = old
+
+    def test_the_live_limit_for_places_without_a_map_point_source_is_zero(self):
+        import importlib; self.assertEqual(importlib.reload(pi).PIN_SOURCE_LIMIT, 0); pi.PIN_SOURCE_LIMIT = 100
 
     def test_evidence_counts_each_species_in_a_place_once_by_its_best_evidence(self):   # the dashboard's evidence tiles; `none` is the count NO_EVIDENCE_LIMIT limits
         r = tree({'p': place()}); pi.stamp(r); self.assertEqual(pi.evidence_counts(r), {'pairs': 2, 'species': 2, 'gbif': 0, 'wikipedia': 0, 'search': 0, 'none': 2, 'no_outline': 2})
