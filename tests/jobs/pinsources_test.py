@@ -14,6 +14,15 @@ assert P.outline_source(d, 'a', {'lat': 1, 'lon': 1}, {'a': {'source': 'resolve'
 assert P.outline_source(d, 'a', {'lat': 5, 'lon': 5}, rec) is None and P.outline_source(d, 'nope', {'lat': 1, 'lon': 1}, rec) is None
 os.makedirs(os.path.join(d, 'jobs', 'reports'))
 json.dump([{'id': 'a', 'name': 'Alpha Park', 'lat': 1.0, 'lon': 1.0}], open(os.path.join(d, 'jobs', 'reports', 'us-parks.json'), 'w'))
+# a point outside the boundary moves to the Wikidata coordinate inside it (#1845, owner 19 Dec)
+seen1 = ('Alpha Park', 'Q7', (1.5, 1.5), 90.0)
+mv = P.moved_source(d, 'a', {'lat': 5, 'lon': 5}, seen1, rec)
+assert mv and (mv['lat'], mv['lon']) == (1.5, 1.5) and mv['pinsrc'].startswith('https://en.wikipedia.org/wiki/Alpha_Park (') and 'Q7' in mv['pinsrc'] and 'http' in mv['pinsrc'].split('boundary at ')[1], mv
+assert P.moved_source(d, 'a', {'lat': 1, 'lon': 1}, seen1, rec) is None   # our point is inside: it is already confirmed, not moved
+assert P.moved_source(d, 'a', {'lat': 5, 'lon': 5}, ('Alpha Park', 'Q7', (9, 9), 9.0), rec) is None   # the coordinate is outside the boundary too: nothing agrees
+assert P.moved_source(d, 'a', {'lat': 5, 'lon': 5}, ('Alpha Park', 'Q7', None, None), rec) is None and P.moved_source(d, 'a', {'lat': 5, 'lon': 5}, None, rec) is None
+assert P.moved_source(d, 'a', {'lat': 5, 'lon': 5}, seen1, {'a': {'source': 'resolve'}}) is None   # a boundary with no link is not a source
+
 r = P.report_sources(d)['a']; assert (r[0], r[1]) == (1.0, 1.0) and 'us-parks.json' in r[2] and 'Alpha' in r[2]
 old = RT.titles_of
 RT.titles_of = lambda pages, get: {t: (t, 'Q1' if t == 'Near' else 'Q2') for t in pages}

@@ -56,6 +56,19 @@ def wikidata_sources(places, get, km_max=WD_KM, seen=None):
         if c and km(e['lat'], e['lon'], c[0], c[1]) <= km_max: out[pid] = 'https://en.wikipedia.org/wiki/%s (Wikidata coordinate %s within %d km of the point)' % (titles[pid].replace(' ', '_'), q[pid], km_max)
     return out
 
+def moved_source(root, pid, e, seen_one, records):
+    """A point to MOVE to (owner 19 Dec, #1845): the place has a recorded boundary (official: PAD-US, OpenStreetMap or Wikidata), our point lies outside it, and the Wikidata coordinate of its Wikipedia article lies inside it. The boundary and Wikidata agree, so our point is the odd one out and the coordinate replaces it.
+    Returns {'lat', 'lon', 'pinsrc'} or None. The boundary's own link and the article link are in the source, with the reason."""
+    import outline_check, sourcelinks
+    title, qid, c, d = seen_one or (None, None, None, None)
+    if not (title and qid and c): return None
+    try: o = json.load(open(os.path.join(root, 'data', 'outlines', pid + '.json'), encoding='utf-8'))
+    except (OSError, ValueError): return None
+    if outline_check.inside(e['lon'], e['lat'], o.get('r') or []) or not outline_check.inside(c[1], c[0], o.get('r') or []): return None
+    rec = records.get(pid) or {}; url = sourcelinks.outline_link(rec, o)
+    if not url: return None   # a boundary with no link is a check, not a source
+    return {'lat': round(c[0], 4), 'lon': round(c[1], 4), 'pinsrc': 'https://en.wikipedia.org/wiki/%s (Wikidata coordinate %s lies inside the %s boundary at %s; the old point %.4f,%.4f lay outside it, %s km away)' % (title.replace(' ', '_'), qid, rec.get('source') or 'recorded', url, e['lat'], e['lon'], d)}
+
 def decide(root, get, cap=300, retry_unknown=False, seen=None):
     """(lines, counts): updateplaces lines for at most `cap` places whose map point has no source LINK (none, `unknown`, or only an `inside its outline` check); counts by how."""
     import place_inputs
@@ -72,12 +85,16 @@ def decide(root, get, cap=300, retry_unknown=False, seen=None):
         s = outline_source(root, pid, e, records)
         if s: how[pid] = ('outline', s); continue
         left.append((pid, e))
+    seen = {} if seen is None else seen
     wd = wikidata_sources(left[:cap], get, seen=seen) if get else {}
-    for pid, e in left[:cap]: how[pid] = ('wikipedia', wd[pid]) if pid in wd else ('unknown', 'unknown')
+    for pid, e in left[:cap]:
+        if pid in wd: how[pid] = ('wikipedia', wd[pid]); continue
+        mv = moved_source(root, pid, e, seen.get(pid), records)
+        how[pid] = ('moved', mv) if mv else ('unknown', 'unknown')
     order = [pid for pid, _ in todo if pid in how][:cap]
     counts = {}
     for pid in order: counts[how[pid][0]] = counts.get(how[pid][0], 0) + 1
-    return [{'id': pid, 'set': {'pinsrc': how[pid][1]}} for pid in order], counts
+    return [{'id': pid, 'set': how[pid][1] if how[pid][0] == 'moved' else {'pinsrc': how[pid][1]}} for pid in order], counts
 
 def main(argv):
     import wm
@@ -87,6 +104,7 @@ def main(argv):
     json.dump(lines, open(out, 'w'))
     import place_inputs; at = dict(place_inputs.places(ROOT))   # trial report (#1845): for each place left `unknown`, what the Wikipedia/Wikidata lookup saw (article, item, its coordinate and how far from the point)
     for x in lines:
+        if 'lat' in x['set']: print('  moved %s to %s,%s: %s' % (x['id'], x['set']['lat'], x['set']['lon'], x['set']['pinsrc']))
         if x['set']['pinsrc'] == 'unknown' and x['id'] in seen: t, q, c, d = seen[x['id']]; print('  unknown %s pin=%s,%s article=%s item=%s wikidata=%s distance_km=%s' % (x['id'], at[x['id']]['lat'], at[x['id']]['lon'], t or 'none', q or 'none', ('%s,%s' % c) if c else 'none', d if d is not None else '-'))
     print('%d places: %s' % (len(lines), ', '.join('%d %s' % (v, k) for k, v in sorted(counts.items())) or 'none'))
 
