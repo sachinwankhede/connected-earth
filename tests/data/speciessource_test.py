@@ -57,3 +57,10 @@ class RowSource(unittest.TestCase):
         self.assertEqual(len(ss.row_errors(root)), 1)
         r['aboutFrom'] = {'title': 'Aardwolf', 'rev': 5, 'at': '2026-12-18'}
         json.dump(r, open(os.path.join(root, 'data', 'species', 'rows', 'ab', 'abc.json'), 'w')); self.assertEqual(ss.row_errors(root), [])
+
+    def test_tax_must_equal_taxonomy_file(self):
+        r = {'sid': 'abc', 'sk': 'taxon', 'wiki': 'A', 'tax': {'key': 1, 'at': '2026-11-04', 'src': 'gbif'}}
+        root = self._root(r)
+        json.dump({'abc': {'key': 1, 'at': '2026-11-04', 'src': 'gbif'}}, open(os.path.join(root, 'data', 'species', 'taxonomy.json'), 'w')); self.assertEqual(ss.row_errors(root), [])
+        json.dump({'abc': {'key': 2, 'at': '2026-11-04', 'src': 'gbif'}}, open(os.path.join(root, 'data', 'species', 'taxonomy.json'), 'w')); self.assertEqual(len(ss.row_errors(root)), 1)
+

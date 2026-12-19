@@ -56,7 +56,9 @@ jobs:
           exit "$RC"
       - name: Record where each sentence came from (aboutFrom, #1813)
         if: env.DRY == 'no' && env.RECHECK == ''
-        run: python3 jobs/recheck.py fill | tee -a run.log
+        run: |
+          python3 jobs/recheck.py fill | tee -a run.log
+          python3 jobs/recheck.py filltax | tee -a run.log   # #1802 stage 2: the taxonomy entry is copied into the species row
       - name: Validate
         if: env.DRY == 'no' && (env.SKIP != 'yes' || env.COMMIT == 'yes')
         run: python3 build/validate_data.py | tail -20
