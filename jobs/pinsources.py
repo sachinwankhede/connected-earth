@@ -4,7 +4,7 @@ Places made before the source rule have a map point and no record of where it ca
   1. the point is the one the old job report gave it (jobs/reports/us-parks.json, missouri-parks.json: the PAD-US unit's point), no network;
   2. the point lies inside the place's outline (data/outlines/), which was taken from PAD-US, OpenStreetMap or Wikidata (data/outline_records.json), no network;
   3. the place's English Wikipedia article has a Wikidata coordinate within 5 km of the point (through lib/wm.py).
-Whatever none confirms is written as `unknown`; nothing is guessed. Usage: pinsources.py --out lines.json [--max 300] [--retry-unknown]. Writes no data itself."""
+Whatever none confirms is written as `unknown`; nothing is guessed. Usage: pinsources.py --out lines.json [--max 300]. Writes no data itself."""
 import json, math, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 for d in ('lib', 'build', 'jobs'): sys.path.insert(0, os.path.join(ROOT, d))
@@ -33,7 +33,9 @@ def outline_source(root, pid, e, records):
     try: o = json.load(open(os.path.join(root, 'data', 'outlines', pid + '.json'), encoding='utf-8'))
     except (OSError, ValueError): return None
     if not outline_check.inside(e['lon'], e['lat'], o.get('r') or []): return None
-    return 'inside its %s outline (data/outline_records.json)' % ((records.get(pid) or {}).get('source') or 'recorded')
+    rec = records.get(pid) or {}; import sourcelinks; url = sourcelinks.outline_link(rec, o)
+    if not url: return None   # a boundary with no link is a check, not a source (owner 18 Dec, #1662)
+    return '%s (the point lies inside the %s boundary recorded there)' % (url, rec.get('source') or 'recorded')
 
 def wikidata_sources(places, get, km_max=WD_KM):
     """{place id: source} for places whose English Wikipedia article has a Wikidata coordinate within `km_max` of the point. places: [(pid, entry)]."""
@@ -54,10 +56,12 @@ def wikidata_sources(places, get, km_max=WD_KM):
     return out
 
 def decide(root, get, cap=300, retry_unknown=False):
-    """(lines, counts): updateplaces lines for at most `cap` places that have no pin source (or `unknown`, with retry_unknown); counts by how."""
+    """(lines, counts): updateplaces lines for at most `cap` places whose map point has no source LINK (none, `unknown`, or only an `inside its outline` check); counts by how."""
     import place_inputs
     pin = {pid: (r.get('pin') or {}) for pid, r in place_inputs.PlaceInputs(root).recs.items()}
-    todo = [(pid, e) for pid, e in place_inputs.places(root) if not pin.get(pid) or (retry_unknown and pin[pid].get('src') == 'unknown')]
+    linked = lambda p: str((p or {}).get('src') or '').startswith('http')   # a source is a link we can follow back (owner 18 Dec, #1662, #1793); `inside its outline` and `unknown` are not
+    todo = [(pid, e) for pid, e in place_inputs.places(root) if not linked(pin.get(pid))]
+    todo.sort(key=lambda x: (pin.get(x[0]) or {}).get('src') == 'unknown')   # places whose point is not yet checked come first; the ones recorded `unknown` are tried again last, when a new way to find a link may exist
     try: records = json.load(open(os.path.join(root, 'data', 'outline_records.json'), encoding='utf-8'))
     except (OSError, ValueError): records = {}
     rep = report_sources(root); how = {}; left = []
