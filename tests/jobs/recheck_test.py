@@ -130,21 +130,20 @@ class FillNameFrom(unittest.TestCase):   # #1799
         import rows as rowlib; w = rowlib.Rows(d); w.update('a1', {'name': 'Other oak'}); self.assertNotIn('nameFrom', species.table(d)['a1'])   # a new name loses the old name's source
 
 class RenameUnsourced(unittest.TestCase):   # #1799
-    def test_names_no_record_shows_take_the_page_title_and_the_rest_are_held(self):
+    def test_a_species_whose_page_is_titled_by_its_latin_name_takes_it_and_the_rest_are_held(self):
         import tempfile, rows_test as RT, species
         d = tempfile.mkdtemp(); RT.build(d)
         tx = {'rank': 'SPECIES', 'key': 1, 'at': '2026-12-01', 'src': 'gbif'}
-        for sid, nm, lat, wk, t in (('a1', 'Wild oak', 'Quercus sinuata', 'Bastard Oak', tx), ('b1', 'Screw pines', 'Pandanus', 'Screw pine', dict(tx, rank='GENUS')), ('c1', 'Odd name', 'Aus bus', 'Aus bus', tx), ('d1', 'Same title', 'Cus dus', 'Same title', tx)):
+        for sid, nm, lat, wk, t in (('a1', 'Wild oak', 'Quercus sinuata', 'Quercus sinuata', tx), ('b1', 'Screw pines', 'Pandanus', 'Pandanus', dict(tx, rank='GENUS')), ('c1', 'Odd name', 'Aus bus', 'Aus cus', tx)):
             RT.w(d, 'data/species/rows/%s/%s.json' % (sid, sid), dict(RT.row(sid, nm, wk, latin=lat, tl=1), tax=t), indent=1)
-        RT.w(d, 'data/audit/name_recheck.json', {k: {'name': n, 'page': p, 'at': '2026-12-18'} for k, n, p in (('a1', 'Wild oak', 'Bastard Oak'), ('b1', 'Screw pines', 'Screw pine'), ('c1', 'Odd name', 'Aus bus'), ('d1', 'Same title', 'Same title'))}, indent=0)
         RT.w(d, 'data/species/search_vocabulary.json', {'also_called': {}}, indent=0)
-        pages = {'Bastard Oak': 'Bastard oak', 'Screw pine': 'Screw pine', 'Aus bus': 'Aus bus', 'Same title': 'Same title'}
-        def get(url):
-            return {'query': {'pages': {str(i): {'title': t} for i, t in enumerate(pages.values())}, 'redirects': [{'from': a, 'to': b} for a, b in pages.items() if a != b]}}
+        get = lambda url: {'query': {'pages': {str(i): {'title': t} for i, t in enumerate(('Quercus sinuata', 'Pandanus', 'Aus cus'))}}}
+        mine = lambda dd: {k: v for k, v in dd.items() if k in ('a1', 'b1', 'c1')}
         ch, held = rc.rename_unsourced(d, get, '2026-12-19', 0, True)
-        self.assertEqual(sorted(c[0] for c in ch if c[0] in ('a1', 'b1', 'c1', 'd1')), ['a1']); self.assertEqual({k: v for k, v in held.items() if k in ('a1', 'b1', 'c1', 'd1')}, {'b1': ('Screw pines', 'not-species'), 'c1': ('Odd name', 'latin-title')}); self.assertEqual(species.table(d)['a1']['name'], 'Wild oak')   # a dry run writes nothing
+        self.assertEqual([c for c in ch if c[0] in ('a1', 'b1', 'c1')], [('a1', 'Wild oak', 'Quercus sinuata'), ('b1', 'Screw pines', 'Screw pines (now a group row)')]); self.assertEqual(mine(held), {'c1': ('Odd name', 'other-title')}); self.assertEqual(species.table(d)['b1']['sk'], 'taxon')   # a dry run writes nothing
         rc.rename_unsourced(d, get, '2026-12-19', 0, False); t = species.table(d)
-        self.assertEqual(t['a1']['name'], 'Bastard oak'); self.assertEqual(t['a1']['nameFrom']['src'], 'wikipedia-title'); self.assertNotIn('nameFrom', t['b1']); rc.fill_name_from(d, get, '2026-12-19', 0, False); self.assertEqual(species.table(d)['d1']['nameFrom'], {'src': 'wikipedia-title', 'link': 'https://en.wikipedia.org/wiki/Same_title', 'at': '2026-12-19'})   # a name equal to its page title needs no lookup
+        self.assertEqual(t['a1']['name'], 'Quercus sinuata'); self.assertEqual(t['a1']['nameFrom']['src'], 'wikipedia-title'); self.assertEqual(t['b1']['sk'], 'group'); self.assertNotIn('tax', t['b1']); self.assertEqual(t['c1']['name'], 'Odd name')
+        self.assertEqual(json.load(open(os.path.join(d, 'data/species/search_vocabulary.json')))['also_called']['a1'], ['Wild oak'])
 
     def test_a_rename_keeps_the_old_name_findable(self):
         import tempfile, rows_test as RT, species, rows as rowlib
