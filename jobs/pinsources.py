@@ -37,7 +37,7 @@ def outline_source(root, pid, e, records):
     if not url: return None   # a boundary with no link is a check, not a source (owner 18 Dec, #1662)
     return '%s (the point lies inside the %s boundary recorded there)' % (url, rec.get('source') or 'recorded')
 
-def wikidata_sources(places, get, km_max=WD_KM):
+def wikidata_sources(places, get, km_max=WD_KM, seen=None):
     """{place id: source} for places whose English Wikipedia article has a Wikidata coordinate within `km_max` of the point. places: [(pid, entry)]."""
     import rowtitles as RT
     titles = {pid: e.get('imgwiki') for pid, e in places if e.get('imgwiki')}
@@ -52,10 +52,11 @@ def wikidata_sources(places, get, km_max=WD_KM):
     out = {}
     for pid, e in places:
         c = coord.get(q.get(pid))
+        if seen is not None: seen[pid] = (titles.get(pid), q.get(pid) or None, c, round(km(e['lat'], e['lon'], c[0], c[1]), 1) if c else None)   # what the lookup saw, for the trial report on places it cannot confirm (#1845)
         if c and km(e['lat'], e['lon'], c[0], c[1]) <= km_max: out[pid] = 'https://en.wikipedia.org/wiki/%s (Wikidata coordinate %s within %d km of the point)' % (titles[pid].replace(' ', '_'), q[pid], km_max)
     return out
 
-def decide(root, get, cap=300, retry_unknown=False):
+def decide(root, get, cap=300, retry_unknown=False, seen=None):
     """(lines, counts): updateplaces lines for at most `cap` places whose map point has no source LINK (none, `unknown`, or only an `inside its outline` check); counts by how."""
     import place_inputs
     pin = {pid: (r.get('pin') or {}) for pid, r in place_inputs.PlaceInputs(root).recs.items()}
@@ -71,7 +72,7 @@ def decide(root, get, cap=300, retry_unknown=False):
         s = outline_source(root, pid, e, records)
         if s: how[pid] = ('outline', s); continue
         left.append((pid, e))
-    wd = wikidata_sources(left[:cap], get) if get else {}
+    wd = wikidata_sources(left[:cap], get, seen=seen) if get else {}
     for pid, e in left[:cap]: how[pid] = ('wikipedia', wd[pid]) if pid in wd else ('unknown', 'unknown')
     order = [pid for pid, _ in todo if pid in how][:cap]
     counts = {}
@@ -82,8 +83,11 @@ def main(argv):
     import wm
     out = argv[argv.index('--out') + 1] if '--out' in argv else 'pinsources.json'
     cap = int(argv[argv.index('--max') + 1]) if '--max' in argv else 300
-    lines, counts = decide(ROOT, wm.get, cap, '--retry-unknown' in argv)
+    seen = {}; lines, counts = decide(ROOT, wm.get, cap, '--retry-unknown' in argv, seen)
     json.dump(lines, open(out, 'w'))
+    import place_inputs; at = dict(place_inputs.places(ROOT))   # trial report (#1845): for each place left `unknown`, what the Wikipedia/Wikidata lookup saw (article, item, its coordinate and how far from the point)
+    for x in lines:
+        if x['set']['pinsrc'] == 'unknown' and x['id'] in seen: t, q, c, d = seen[x['id']]; print('  unknown %s pin=%s,%s article=%s item=%s wikidata=%s distance_km=%s' % (x['id'], at[x['id']]['lat'], at[x['id']]['lon'], t or 'none', q or 'none', ('%s,%s' % c) if c else 'none', d if d is not None else '-'))
     print('%d places: %s' % (len(lines), ', '.join('%d %s' % (v, k) for k, v in sorted(counts.items())) or 'none'))
 
 if __name__ == '__main__': main(sys.argv[1:])
