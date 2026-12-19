@@ -3,7 +3,7 @@
 import os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LIMITS = {'index.html': 3_600_000, 'pilot/index.html': 4_200_000}
-SPECIES_ROWS_TOTAL = 4_000_000   # data/species/rows/: every species row file together (#276; it was one 4 MB file)
+SPECIES_ROWS_TOTAL = 4_600_000   # data/species/rows/: every species row file together (#276; it was one 4 MB file). 18 Dec #1802 stage 2: each row also carries `tax` (+1.43 MB, a move of data/species/taxonomy.json, which is retired at the end of the stage and its TAXONOMY_MAX lowered then)
 TAXONOMY_MAX = 2_000_000   # data/species/taxonomy.json and taxonomy_review.json together (#254; not published, only the deploy and the validator read them)
 DIETS_MAX = 3_000_000   # data/diets/: every consumer file together (#256; about 1.9 MB today; not published, the build joins it into the place web files)
 WEB_MAX = 250_000      # one place's web file
