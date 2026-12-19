@@ -164,6 +164,7 @@ def make_gather(src, root, now=None):
             if tl: cand = dict(cand, tl=tl)
         elif kind == 'taxon': steps['trophic'] = {'result': 'found', 'detail': '%s (given)' % cand['tl']}
         row = build_row(cand, sid, text, now) if text and (kind != 'taxon' or cand.get('tl')) else None
+        if row and tax: row = dict(row, tax=tax)   # the GBIF match is part of the species' own record (#1802)
 
         checked = None
         if row and kind in ('taxon', 'group') and hasattr(src, 'name_of'):   # the name is checked when the row is made, not at the next weekly run (#1061)

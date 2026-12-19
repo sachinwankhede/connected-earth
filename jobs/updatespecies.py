@@ -48,7 +48,9 @@ def retaxonomy(root, sid, dry, src=None):
     if sid in have: return {'kind': 'species', 'op': 'retaxonomy', 'status': 'unchanged', 'id': sid, 'dry': dry}
     tax, why = (src or A.Sources()).taxonomy({'latin': row.get('latin') or '', 'tl': row.get('tl') or 0})
     if not tax: return {'kind': 'species', 'op': 'retaxonomy', 'status': 'refused', 'id': sid, 'dry': dry, 'errors': ['no accepted GBIF match: %s' % why]}
-    if not dry: A._merge(os.path.join(root, 'data', 'species', 'taxonomy.json'), sid, tax, indent=0)
+    if not dry:
+        A._merge(os.path.join(root, 'data', 'species', 'taxonomy.json'), sid, tax, indent=0)
+        R.Rows(root).update(sid, {'tax': tax})   # the match is part of the species' own record (#1802)
     return {'kind': 'species', 'op': 'retaxonomy', 'status': 'updated', 'id': sid, 'dry': dry, 'match': '%s %s' % (tax.get('match'), tax.get('gname', '')), 'rank': tax.get('rank'), 'key': tax.get('key')}
 
 
