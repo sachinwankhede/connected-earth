@@ -40,6 +40,14 @@ class Backfill(unittest.TestCase):
         self.assertEqual(recs['aa']['oid'], 'R77'); self.assertNotIn('oid', recs['bb'])
         self.assertIn('bb', json.load(open(os.path.join(d, 'data/audit/outline_recheck.json'))))
 
+    def test_refetch_clears_only_listed(self):
+        import json
+        d = self.tree(); os.makedirs(os.path.join(d, 'data/audit')); json.dump({'aa': {'id': 'aa'}}, open(os.path.join(d, 'data/audit/outline_recheck.json'), 'w'))
+        self.assertEqual(oi.refetch(d, ['aa', 'bb']), ['aa'])
+        self.assertFalse(os.path.exists(os.path.join(d, 'data/outlines/aa.json'))); self.assertTrue(os.path.exists(os.path.join(d, 'data/outlines/bb.json')))
+        recs = json.load(open(os.path.join(d, 'data/outline_records.json'))); self.assertNotIn('aa', recs); self.assertIn('bb', recs)
+        self.assertFalse(os.path.exists(os.path.join(d, 'data/audit/outline_recheck.json')))
+
     def test_oid_of(self):
         self.assertEqual(oi.oid_of('https://www.wikidata.org/wiki/Q9648'), 'Q9648'); self.assertIsNone(oi.oid_of('https://example.com'))
 
