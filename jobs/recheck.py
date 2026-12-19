@@ -3,7 +3,7 @@
 about: each Wikipedia sentence in data/species/about.json is read again. Still the start of the page's introduction: its revision and today's date go into
   data/species/about_source.json (lib/speciessource.py). Different, or no page: NOT overwritten, listed in data/audit/about_recheck.json for a person. The same read also checks that
   each species row's name appears in its page (title or introduction); the others are listed in data/audit/name_recheck.json.
-names (trial, #1799): where is each name in data/audit/name_recheck.json shown? A Wikipedia redirect, or the Wikidata item's English name; prints the counts, writes nothing.
+names (trial, #1799): where is each name in data/audit/name_recheck.json shown? A Wikipedia redirect, the Wikidata item's English name, the Wikipedia page text, or GBIF common names; prints the counts, writes nothing.
 conservation: each status in a species row's `cons` (with no date) is asked of Wikidata again (as jobs/conservation.py). Same: its `at` is today. Different or gone: NOT overwritten, listed in data/audit/conservation_recheck.json.
 Resumable: only values with no revision / no date are read, at most --max a run. --dry writes nothing and prints the counts and up to 10 examples of each kind."""
 import json, os, sys, time, urllib.parse
@@ -168,8 +168,10 @@ def _en(title): return 'https://en.wikipedia.org/w/index.php?title=%s&redirect=n
 def name_sources(root, get, limit=0, rows=None, listed=None):
     """(found, left): where each name in data/audit/name_recheck.json is shown by a record, in this order (#1799; no writes):
     1. an English Wikipedia redirect from the name to the species' page (link: the redirect itself),
-    2. the species' Wikidata item lists the name as its English common name (P1843) or an English alias (link: the item).
-    found {sid: {'src': 'wikipedia-redirect'|'wikidata', 'link': url, 'name': name}}; left {sid: name} are names no record shows. `get` is lib/wm.get."""
+    2. the species' Wikidata item lists the name as its English common name (P1843) or an English alias (link: the item),
+    3. the name appears in the text of the species' Wikipedia page, beyond its introduction (link: the page),
+    4. GBIF lists it as an English common name of the species (link: the species page on gbif.org).
+    found {sid: {'src': 'wikipedia-redirect'|'wikidata'|'wikipedia-page'|'gbif', 'link': url, 'name': name}}; left {sid: name} are names no record shows. `get` is lib/wm.get."""
     listed = _load(os.path.join(root, 'data', 'audit', 'name_recheck.json'), {}) if listed is None else listed
     todo = sorted(listed)[:limit] if limit else sorted(listed); found = {}; norm = lambda t: ' '.join((t or '').replace('_', ' ').split()).lower()
     for i in range(0, len(todo), 40):
@@ -198,6 +200,21 @@ def name_sources(root, get, limit=0, rows=None, listed=None):
             for sid in b:
                 if qid.get(sid) in have and norm(listed[sid]['name']) in have[qid[sid]] and sid not in found:
                     found[sid] = {'src': 'wikidata', 'link': 'https://www.wikidata.org/wiki/' + qid[sid], 'name': listed[sid]['name']}
+    left = [x for x in todo if x not in found]
+    for i in range(0, len(left), 20):   # the whole page text, 20 pages a request (the API limit for full extracts)
+        b = left[i:i + 20]; pages = sorted({listed[x]['page'] for x in b})
+        d = get('https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&exlimit=20&redirects=1&format=json&titles=' + urllib.parse.quote('|'.join(pages)))
+        q = (d or {}).get('query') or {}; rd = {r['from']: r['to'] for r in q.get('redirects', [])}; text = {p['title']: norm(p.get('extract')) for p in q.get('pages', {}).values()}
+        for sid in b:
+            pg = rd.get(listed[sid]['page'], listed[sid]['page'])
+            if norm(listed[sid]['name']) in text.get(pg, ''): found[sid] = {'src': 'wikipedia-page', 'link': 'https://en.wikipedia.org/wiki/' + urllib.parse.quote(pg.replace(' ', '_')), 'name': listed[sid]['name']}
+    import species; rows = species.table(root) if rows is None else rows
+    for sid in [x for x in todo if x not in found]:
+        key = ((rows.get(sid) or {}).get('tax') or {}).get('key')
+        if not key: continue
+        d = get('https://api.gbif.org/v1/species/%s/vernacularNames?limit=100' % key) or {}
+        if any(v.get('language') == 'eng' and norm(v.get('vernacularName')) == norm(listed[sid]['name']) for v in d.get('results') or []):
+            found[sid] = {'src': 'gbif', 'link': 'https://www.gbif.org/species/%s' % key, 'name': listed[sid]['name']}
     return found, {x: listed[x]['name'] for x in todo if x not in found}
 
 def main(argv):
