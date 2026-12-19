@@ -33,5 +33,10 @@
   "c": "CR",
   "q": "Q150706",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikidata",
+  "link": "https://www.wikidata.org/wiki/Q150706",
+  "at": "2026-12-19"
  }
 }
