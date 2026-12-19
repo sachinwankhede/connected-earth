@@ -27,5 +27,10 @@
  "cons": {
   "none": true,
   "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "gbif",
+  "link": "https://www.gbif.org/species/2441022",
+  "at": "2026-12-19"
  }
 }

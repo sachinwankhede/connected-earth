@@ -33,5 +33,10 @@
  "cons": {
   "c": "EN",
   "q": "Q592165"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Caribbean_reef_shark",
+  "at": "2026-12-19"
  }
 }

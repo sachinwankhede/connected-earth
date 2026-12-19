@@ -32,5 +32,10 @@
  "cons": {
   "none": true,
   "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Manchurian_wapiti",
+  "at": "2026-12-19"
  }
 }
