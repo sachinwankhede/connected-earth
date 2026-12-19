@@ -243,6 +243,14 @@ class Rows:
                 for n in ('taxonomy_review.json',):
                     f = os.path.join(self.root, 'data', 'species', n)
                     if os.path.exists(f): strictrows.edit(f, lambda o: o.pop(sid, None) is not None)
+            if old.get('sk') == 'taxon' and new.get('sk') == 'taxon' and old.get('name') and old.get('name') != new.get('name'):   # the old name stays findable in search (#1799, #1061): the one writer records it, so no rename can lose it
+                import strictrows
+                f = os.path.join(self.root, 'data', 'species', 'search_vocabulary.json')
+                def keep(o, sid=sid, was=old['name'], now=new.get('name')):
+                    names = o.setdefault('also_called', {}).setdefault(sid, [])
+                    if was.lower() == (now or '').lower() or was in names: return False
+                    names.append(was); return True
+                if os.path.exists(f): strictrows.edit(f, keep)
             self.tab[sid] = new; self._places = None
         return self._result('update', 'updated', sid, dry, changed=sorted(k for k in changes if changes[k] != old.get(k)))
 

@@ -230,6 +230,33 @@ def fill_name_from(root, get, today, limit=0, dry=True):
             if res is not None and getattr(res, 'get', lambda k, d=None: d)('status') not in ('updated', 'ok', 'unchanged', None): print('  refused', sid, res)
     return n, left
 
+def rename_unsourced(root, get, today, limit=0, dry=True):
+    """The names no record shows (name_sources `left`, #1799) get their source from the species' own Wikipedia page title: a name equal to the title is shown by it (link: the page); a name that differs is renamed to the title when the title is an English name (not the Latin one) and the row is a species, and the old name stays findable (lib/rows.py). Everything else is held and listed.
+    Returns (changed [(sid, old, new)], held {sid: (name, reason)}); reasons: latin-title (the page is titled by the Latin name), not-species (a genus, a group or a row with no species match), no-page, refused."""
+    import rows as rowlib
+    found, left = name_sources(root, get, limit); w = rowlib.Rows(root); listed = _load(os.path.join(root, 'data', 'audit', 'name_recheck.json'), {}); norm = lambda t: ' '.join((t or '').replace('_', ' ').split()).lower()
+    ids = sorted(left); title = {}
+    for i in range(0, len(ids), 40):
+        b = ids[i:i + 40]; d = get('https://en.wikipedia.org/w/api.php?action=query&redirects=1&format=json&titles=' + urllib.parse.quote('|'.join(listed[x]['page'] for x in b)))
+        q = (d or {}).get('query') or {}; rd = {r['from']: r['to'] for r in q.get('redirects', [])}; have = {p['title'] for p in q.get('pages', {}).values() if 'missing' not in p}
+        for x in b:
+            t = rd.get(listed[x]['page'], listed[x]['page'])
+            if t in have: title[x] = t
+    changed = []; held = {}
+    for sid in ids:
+        r = w.tab.get(sid) or {}; name = left[sid]; t = title.get(sid)
+        if not r or r.get('name') != name: continue   # changed since
+        if not t: held[sid] = (name, 'no-page'); continue
+        link = 'https://en.wikipedia.org/wiki/' + urllib.parse.quote(t.replace(' ', '_')); src = {'src': 'wikipedia-title', 'link': link, 'at': today}
+        if norm(t) == norm(name): ch = {'nameFrom': src}
+        elif r.get('sk') != 'taxon' or (r.get('tax') or {}).get('rank') != 'SPECIES': held[sid] = (name, 'not-species'); continue
+        elif norm(t) == norm(r.get('latin')): held[sid] = (name, 'latin-title'); continue
+        else: ch = {'name': t, 'nameFrom': src}
+        res = w.update(sid, ch, dry=dry)
+        if (res or {}).get('status') == 'refused': held[sid] = (name, 'refused'); continue
+        changed.append((sid, name, ch.get('name', name)))
+    return changed, held
+
 def main(argv):
     args = [a for a in argv if not a.startswith('--')]; dry = '--dry' in argv
     mx = int(argv[argv.index('--max') + 1]) if '--max' in argv else 0; mode = args[0] if args else ''
@@ -242,6 +269,13 @@ def main(argv):
         n, bad = retire_conservation(root, dry); print('conservation files%s: %d entries, %d not in their row' % (' (dry run, nothing removed)' if dry else ' removed', n, len(bad))); [print('  differs', x) for x in bad[:20]]; return 1 if bad else 0
     elif mode == 'namefrom':
         import wm; n, left = fill_name_from(root, wm.get, today, mx, dry); print('name sources in rows%s: %d rows set, %d names shown by no record' % (' (dry run, nothing written)' if dry else '', n, len(left))); return 0
+    elif mode == 'namerename':
+        import wm; ch, held = rename_unsourced(root, wm.get, today, mx, dry); by = {}
+        for v in held.values(): by[v[1]] = by.get(v[1], 0) + 1
+        print('unsourced names%s: %d renamed or sourced from the page title (%d renamed), %d held (%s)' % (' (dry run, nothing written)' if dry else '', len(ch), sum(1 for c in ch if c[1] != c[2]), len(held), ', '.join('%d %s' % (n, k) for k, n in sorted(by.items())) or 'none'))
+        for c in ch: print('  change', *c)
+        for k, v in sorted(held.items()): print('  held', k, *v)
+        return 0
     elif mode == 'names':
         import wm; found, left = name_sources(root, wm.get, mx); by = {}
         for v in found.values(): by[v['src']] = by.get(v['src'], 0) + 1
