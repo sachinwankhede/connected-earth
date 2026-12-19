@@ -29,7 +29,7 @@ def evidence_link(e):
     p = e.split(':') if isinstance(e, str) else []
     return link('gbif-occurrence', p[3]) if len(p) == 4 and p[0] == 'gbif' and link('gbif-species', p[1]) else None
 
-OUTLINE_UNLINKED_LIMIT = 121   # outline records (OpenStreetMap 114, Wikidata 7) with no exact record id yet (18 Dec, #1794): a ratchet, lowered by the backfill job; a new outline always stores its page or id
+OUTLINE_UNLINKED_LIMIT = 6   # outline records with no exact record id: the 6 whose source now gives a different outline (npsaguaro, whmanapools, whtongariro, whyakushima, xbulgaria, xskorea, listed in data/audit/outline_recheck.json, #1794); a new outline always stores its page or id
 
 def outline_link(rec, outline):
     """The link of one outline's source: PAD-US by the unit name the outline file holds (`n`), OpenStreetMap and Wikidata by the record's `oid` (or the page a newer record stores), the ecoregion set by its page. None when it has none."""
