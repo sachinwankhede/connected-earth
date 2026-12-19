@@ -64,7 +64,8 @@ def check(root):
     for sid, v in sorted((_load(root, 'data', 'species', 'conservation.json') or {}).items()):
         if not link('wikidata', v.get('q')): errs.append('conservation %s: Wikidata id %r has no link rule' % (sid, v.get('q')))
     # a hand-written entry (src manual, a rank-level decision) has no GBIF key by design; its note is not a link, a gap the audit counts (#1662)
-    for sid, v in sorted((_load(root, 'data', 'species', 'taxonomy.json') or {}).items()):
+    import species as _spc
+    for sid, v in sorted(_spc.taxonomy(root).items()):
         if v.get('src') != 'manual' and not link('gbif-species', v.get('key')): errs.append('taxonomy %s: GBIF key %r has no link rule' % (sid, v.get('key')))
     un = outlines_unlinked(root)
     if len(un) > OUTLINE_UNLINKED_LIMIT: errs.append('%d outline records have no link to their source, over the limit of %d (#1794), first %s: the job that wrote them must store the page or the exact id (oid)' % (len(un), OUTLINE_UNLINKED_LIMIT, un[0]))

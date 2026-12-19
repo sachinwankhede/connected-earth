@@ -134,7 +134,7 @@ def main(argv):
         except (OSError, ValueError): old = None
         keys = {}
         try:
-            tax = json.load(open(os.path.join(ROOT, 'data', 'species', 'taxonomy.json'), encoding='utf-8'))
+            tax = species.taxonomy(ROOT)   # each row's own match (#1802)
             keys = {r['sid']: tax[r['sid']]['key'] for r in rows if r.get('sk') == 'taxon' and (tax.get(r['sid']) or {}).get('key')}
         except (OSError, ValueError): pass
         try: oldg = json.load(open(out, encoding='utf-8')).get('gbif')

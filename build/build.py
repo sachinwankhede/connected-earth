@@ -648,7 +648,7 @@ def build(pilot, out_path, write=False, places=False):
     # the app reads our own hosted copies only: an entry is [hosted file name, Wikipedia page], and a species without a hosted copy has no entry (the placeholder shows)
     nps = node_photos.NodePhotos(paths.DATA_ROOT).pics
     light, webs, spt, sidx, qs = split(ecos, links, sp, nps)   # + the non-species node pictures by node id (photos/node_pictures.json; none until it exists)
-    txf = D('data', 'species', 'taxonomy.json'); tax = json.load(open(txf)) if os.path.exists(txf) else {}
+    tax = species.taxonomy_of(tab)   # each species row's own GBIF match (#1802); `tab` is the species table read above
     groupof = {k: species_group(tax.get(k)) for _, _, k in spt}   # the Species tab's groups (#422), by species id
     orderof = {k: (tax.get(k) or {}).get('order') or '' for _, _, k in spt}   # and their orders (#519)
     # the species page (#420) reads one small file per species: its names, kind, description and own picture entry (api/species/<id>.json)

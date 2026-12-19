@@ -7,8 +7,7 @@ class GenusCandidates(unittest.TestCase):
     def setUp(self):
         self.root = tempfile.mkdtemp()
         os.makedirs(os.path.join(self.root, 'data', 'species')); os.makedirs(os.path.join(self.root, 'data', 'place_inputs'))
-        json.dump({'salix': {'rank': 'GENUS', 'key': 10}, 'poaceae': {'rank': 'FAMILY', 'key': 11}, 'salix-nigra': {'rank': 'SPECIES', 'key': 101, 'gname': 'Salix nigra Marshall'}, 'ficus': {'rank': 'GENUS', 'key': 12}},
-                  open(os.path.join(self.root, 'data', 'species', 'taxonomy.json'), 'w'))
+        import rows_test; rows_test.put_tax(self.root, {'salix': {'rank': 'GENUS', 'key': 10}, 'poaceae': {'rank': 'FAMILY', 'key': 11}, 'salix-nigra': {'rank': 'SPECIES', 'key': 101, 'gname': 'Salix nigra Marshall'}, 'ficus': {'rank': 'GENUS', 'key': 12}})
         self.calls = []
     def getj(self, url):
         self.calls.append(url)
