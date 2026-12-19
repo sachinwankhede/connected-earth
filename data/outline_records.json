@@ -613,7 +613,7 @@
 },
 "arqueenwihelmina": {
 "built": "2026-11-16T09:42:09.817905+00:00",
-"checkedAt": "2026-11-16T09:42:09.817905+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 34.6856,
 "lon": -94.3731,
@@ -621,6 +621,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "W418626917",
 "source": "osm"
 },
 "artoltecmoundsarch": {
@@ -662,7 +663,7 @@
 },
 "arwoolyhollow": {
 "built": "2026-11-16T09:42:09.817911+00:00",
-"checkedAt": "2026-11-16T09:42:09.817911+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 35.2896,
 "lon": -92.2812,
@@ -670,6 +671,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "W294809320",
 "source": "osm"
 },
 "azcattailcove": {
@@ -1468,7 +1470,7 @@
 },
 "costateforest": {
 "built": "2026-11-16T09:42:09.818051+00:00",
-"checkedAt": "2026-11-16T09:42:09.818051+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 40.6577,
 "lon": -106.02,
@@ -1476,6 +1478,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R10804937",
 "source": "osm"
 },
 "costaunton": {
@@ -2850,7 +2853,7 @@
 },
 "hiwaianapanapa": {
 "built": "2026-11-16T09:42:09.818293+00:00",
-"checkedAt": "2026-11-16T09:42:09.818293+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 20.7829,
 "lon": -155.9979,
@@ -2858,6 +2861,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "W232208128",
 "source": "osm"
 },
 "hiwailoariver": {
@@ -3705,7 +3709,7 @@
 },
 "ilpyramid": {
 "built": "2026-11-16T09:42:09.818432+00:00",
-"checkedAt": "2026-11-16T09:42:09.818432+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 38.0176,
 "lon": -89.471,
@@ -3713,6 +3717,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R19443586",
 "source": "osm"
 },
 "ilrockcut": {
@@ -3897,7 +3902,7 @@
 },
 "inprophetstown": {
 "built": "2026-11-16T09:42:09.818467+00:00",
-"checkedAt": "2026-11-16T09:42:09.818467+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 40.5048,
 "lon": -86.8249,
@@ -3905,6 +3910,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R5967447",
 "source": "osm"
 },
 "inshades": {
@@ -5302,7 +5308,7 @@
 },
 "mebaxterstateparks": {
 "built": "2026-11-16T09:42:09.818730+00:00",
-"checkedAt": "2026-11-16T09:42:09.818730+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 46.1712,
 "lon": -69.0187,
@@ -5310,6 +5316,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R2182430",
 "source": "osm"
 },
 "mebradburymountain": {
@@ -5759,7 +5766,7 @@
 },
 "miwilderness": {
 "built": "2026-11-16T09:42:09.818809+00:00",
-"checkedAt": "2026-11-16T09:42:09.818809+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 45.722,
 "lon": -84.9339,
@@ -5767,6 +5774,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "W661296036",
 "source": "osm"
 },
 "mnbanning": {
@@ -5783,7 +5791,7 @@
 },
 "mnbearheadlake": {
 "built": "2026-11-16T09:42:09.818813+00:00",
-"checkedAt": "2026-11-16T09:42:09.818813+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 47.7939,
 "lon": -92.0728,
@@ -5791,6 +5799,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "W39876382",
 "source": "osm"
 },
 "mncascaderiver": {
@@ -6852,7 +6861,7 @@
 },
 "mspercyquinn": {
 "built": "2026-11-16T09:42:09.818994+00:00",
-"checkedAt": "2026-11-16T09:42:09.818994+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 31.1881,
 "lon": -90.5169,
@@ -6860,6 +6869,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "W490185082",
 "source": "osm"
 },
 "msroosevelt": {
@@ -8028,7 +8038,7 @@
 },
 "njdelawareandrarit": {
 "built": "2026-11-16T09:42:09.819199+00:00",
-"checkedAt": "2026-11-16T09:42:09.819199+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 40.3163,
 "lon": -74.8812,
@@ -8036,6 +8046,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R18280332",
 "source": "osm"
 },
 "njdoubletrouble": {
@@ -8508,7 +8519,7 @@
 },
 "npamericansamoa": {
 "built": "2026-11-16T09:42:09.819286+00:00",
-"checkedAt": "2026-11-16T09:42:09.819286+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": -14.25,
 "lon": -170.68,
@@ -8516,6 +8527,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R4767792",
 "source": "osm"
 },
 "nparches": {
@@ -9242,7 +9254,7 @@
 },
 "nvkershawryan": {
 "built": "2026-11-16T09:42:09.819415+00:00",
-"checkedAt": "2026-11-16T09:42:09.819415+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 37.5883,
 "lon": -114.5231,
@@ -9250,11 +9262,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "W71870979",
 "source": "osm"
 },
 "nvlaketahoenevada": {
 "built": "2026-11-16T09:42:09.819417+00:00",
-"checkedAt": "2026-11-16T09:42:09.819417+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 39.1045,
 "lon": -119.9106,
@@ -9262,6 +9275,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R6520253",
 "source": "osm"
 },
 "nvspringmountainra": {
@@ -9410,7 +9424,7 @@
 },
 "nygoosepondmountai": {
 "built": "2026-11-16T09:42:09.819445+00:00",
-"checkedAt": "2026-11-16T09:42:09.819445+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 41.3325,
 "lon": -74.2413,
@@ -9418,6 +9432,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R6447077",
 "source": "osm"
 },
 "nygreenlakes": {
@@ -9892,7 +9907,7 @@
 },
 "okglassmountains": {
 "built": "2026-11-16T09:42:09.819525+00:00",
-"checkedAt": "2026-11-16T09:42:09.819525+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 36.3706,
 "lon": -98.5809,
@@ -9900,6 +9915,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R3875915",
 "source": "osm"
 },
 "okgreatsaltplains": {
@@ -10422,7 +10438,7 @@
 },
 "parickettsglenn": {
 "built": "2026-11-16T09:42:09.819625+00:00",
-"checkedAt": "2026-11-16T09:42:09.819625+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 41.3522,
 "lon": -76.2476,
@@ -10430,6 +10446,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "W62344425",
 "source": "osm"
 },
 "paridleycreek": {
@@ -11930,7 +11947,7 @@
 },
 "uschattahoocheerivernati": {
 "built": "2026-11-16T09:42:09.819865+00:00",
-"checkedAt": "2026-11-16T09:42:09.819865+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 33.9215,
 "lon": -84.4465,
@@ -11938,6 +11955,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R143350",
 "source": "osm"
 },
 "uschautauquanationalwild": {
@@ -13995,7 +14013,7 @@
 },
 "utsnowcanyon": {
 "built": "2026-11-16T09:42:09.820221+00:00",
-"checkedAt": "2026-11-16T09:42:09.820221+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 37.1976,
 "lon": -113.6358,
@@ -14003,6 +14021,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R335141",
 "source": "osm"
 },
 "utstarvation": {
@@ -14851,7 +14870,7 @@
 },
 "wharguin": {
 "built": "2026-11-16T09:42:09.820355+00:00",
-"checkedAt": "2026-11-16T09:42:09.820355+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 20.2,
 "lon": -16.3,
@@ -14859,11 +14878,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "W432066068",
 "source": "osm"
 },
 "whbale": {
 "built": "2026-11-16T09:42:09.820357+00:00",
-"checkedAt": "2026-11-16T09:42:09.820357+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 6.9,
 "lon": 39.7,
@@ -14871,11 +14891,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R3308124",
 "source": "osm"
 },
 "whbialowieza": {
 "built": "2026-11-16T09:42:09.820359+00:00",
-"checkedAt": "2026-11-16T09:42:09.820359+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 52.8267,
 "lon": 23.8995,
@@ -14883,11 +14904,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R14705359",
 "source": "osm"
 },
 "whbwindi": {
 "built": "2026-11-16T09:42:09.820361+00:00",
-"checkedAt": "2026-11-16T09:42:09.820361+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": -1.06,
 "lon": 29.7,
@@ -14895,6 +14917,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R934542",
 "source": "osm"
 },
 "whcalakmul": {
@@ -14925,7 +14948,7 @@
 },
 "whcanaima": {
 "built": "2026-11-16T09:42:09.820363+00:00",
-"checkedAt": "2026-11-16T09:42:09.820363+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 5.8,
 "lon": -61.5,
@@ -14933,11 +14956,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R3418408",
 "source": "osm"
 },
 "whchapada": {
 "built": "2026-11-16T09:42:09.820365+00:00",
-"checkedAt": "2026-11-16T09:42:09.820365+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": -14.0,
 "lon": -47.6,
@@ -14945,11 +14969,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R7681461",
 "source": "osm"
 },
 "whchitwan": {
 "built": "2026-11-16T09:42:09.820368+00:00",
-"checkedAt": "2026-11-16T09:42:09.820368+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 27.5,
 "lon": 84.4,
@@ -14957,11 +14982,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R6083166",
 "source": "osm"
 },
 "whchobe": {
 "built": "2026-11-16T09:42:09.820378+00:00",
-"checkedAt": "2026-11-16T09:42:09.820378+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": -18.7,
 "lon": 24.6,
@@ -14969,6 +14995,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R3618382",
 "source": "osm"
 },
 "whcocos": {
@@ -14986,7 +15013,7 @@
 },
 "whcomoe": {
 "built": "2026-11-16T09:42:09.820380+00:00",
-"checkedAt": "2026-11-16T09:42:09.820380+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 9.16,
 "lon": -3.77,
@@ -14994,11 +15021,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R9450443",
 "source": "osm"
 },
 "whcorbett": {
 "built": "2026-11-16T09:42:09.820382+00:00",
-"checkedAt": "2026-11-16T09:42:09.820382+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 29.55,
 "lon": 78.93,
@@ -15006,11 +15034,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R16831555",
 "source": "osm"
 },
 "whcorcovado": {
 "built": "2026-11-16T09:42:09.820384+00:00",
-"checkedAt": "2026-11-16T09:42:09.820384+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 8.55,
 "lon": -83.58,
@@ -15018,6 +15047,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R1308865",
 "source": "osm"
 },
 "whdanube": {
@@ -15035,7 +15065,7 @@
 },
 "whdarien": {
 "built": "2026-11-16T09:42:09.820386+00:00",
-"checkedAt": "2026-11-16T09:42:09.820386+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 7.74,
 "lon": -77.55,
@@ -15043,11 +15073,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R3256775",
 "source": "osm"
 },
 "whdja": {
 "built": "2026-11-16T09:42:09.820388+00:00",
-"checkedAt": "2026-11-16T09:42:09.820388+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 3.2,
 "lon": 13.0,
@@ -15055,11 +15086,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R1187248",
 "source": "osm"
 },
 "whdonana": {
 "built": "2026-11-16T09:42:09.820391+00:00",
-"checkedAt": "2026-11-16T09:42:09.820391+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 37.0,
 "lon": -6.4,
@@ -15067,11 +15099,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R10036176",
 "source": "osm"
 },
 "whdurmitor": {
 "built": "2026-11-16T09:42:09.820393+00:00",
-"checkedAt": "2026-11-16T09:42:09.820393+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 43.1,
 "lon": 19.0,
@@ -15079,11 +15112,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R10241242",
 "source": "osm"
 },
 "whetosha": {
 "built": "2026-11-16T09:42:09.820395+00:00",
-"checkedAt": "2026-11-16T09:42:09.820395+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": -18.9,
 "lon": 16.0,
@@ -15091,6 +15125,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R2982497",
 "source": "osm"
 },
 "whfiordland": {
@@ -15108,7 +15143,7 @@
 },
 "whglaciares": {
 "built": "2026-11-16T09:42:09.820397+00:00",
-"checkedAt": "2026-11-16T09:42:09.820397+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": -50.0,
 "lon": -73.1,
@@ -15116,11 +15151,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R3642560",
 "source": "osm"
 },
 "whgorongosa": {
 "built": "2026-11-16T09:42:09.820399+00:00",
-"checkedAt": "2026-11-16T09:42:09.820399+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": -18.8,
 "lon": 34.5,
@@ -15128,11 +15164,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R8415188",
 "source": "osm"
 },
 "whgrosmorne": {
 "built": "2026-11-16T09:42:09.820401+00:00",
-"checkedAt": "2026-11-16T09:42:09.820401+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 49.6,
 "lon": -57.8,
@@ -15140,6 +15177,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R6236296",
 "source": "osm"
 },
 "whgwaiihaanas": {
@@ -15157,7 +15195,7 @@
 },
 "whhalong": {
 "built": "2026-11-16T09:42:09.820403+00:00",
-"checkedAt": "2026-11-16T09:42:09.820403+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 20.9,
 "lon": 107.1,
@@ -15165,6 +15203,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R19465352",
 "source": "osm"
 },
 "whhortobagy": {
@@ -15182,7 +15221,7 @@
 },
 "whiguazu": {
 "built": "2026-11-16T09:42:09.820405+00:00",
-"checkedAt": "2026-11-16T09:42:09.820405+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": -25.7,
 "lon": -54.4,
@@ -15190,11 +15229,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R3519998",
 "source": "osm"
 },
 "whkakadu": {
 "built": "2026-11-16T09:42:09.820407+00:00",
-"checkedAt": "2026-11-16T09:42:09.820407+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": -13.1,
 "lon": 132.6,
@@ -15202,6 +15242,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R13000016",
 "source": "osm"
 },
 "whkamchatka": {
@@ -15219,7 +15260,7 @@
 },
 "whkaziranga": {
 "built": "2026-11-16T09:42:09.820409+00:00",
-"checkedAt": "2026-11-16T09:42:09.820409+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 26.6,
 "lon": 93.4,
@@ -15227,6 +15268,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R9483703",
 "source": "osm"
 },
 "whkhaoyai": {
@@ -15244,7 +15286,7 @@
 },
 "whkilimanjaro": {
 "built": "2026-11-16T09:42:09.820411+00:00",
-"checkedAt": "2026-11-16T09:42:09.820411+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": -3.07,
 "lon": 37.35,
@@ -15252,11 +15294,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R20640966",
 "source": "osm"
 },
 "whkinabalu": {
 "built": "2026-11-16T09:42:09.820413+00:00",
-"checkedAt": "2026-11-16T09:42:09.820413+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 6.08,
 "lon": 116.55,
@@ -15264,11 +15307,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "W499086161",
 "source": "osm"
 },
 "whkomodo": {
 "built": "2026-11-16T09:42:09.820415+00:00",
-"checkedAt": "2026-11-16T09:42:09.820415+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": -8.55,
 "lon": 119.5,
@@ -15276,11 +15320,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R7732161",
 "source": "osm"
 },
 "whkruger": {
 "built": "2026-11-16T09:42:09.820417+00:00",
-"checkedAt": "2026-11-16T09:42:09.820417+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": -23.9,
 "lon": 31.6,
@@ -15288,11 +15333,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R1752987",
 "source": "osm"
 },
 "whleuser": {
 "built": "2026-11-16T09:42:09.820419+00:00",
-"checkedAt": "2026-11-16T09:42:09.820419+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 3.7,
 "lon": 97.4,
@@ -15300,11 +15346,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R19979673",
 "source": "osm"
 },
 "whlordhowe": {
 "built": "2026-11-16T09:42:09.820421+00:00",
-"checkedAt": "2026-11-16T09:42:09.820421+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": -31.55,
 "lon": 159.08,
@@ -15312,11 +15359,12 @@
 },
 "licence": "CC0 1.0",
 "licence link": "https://creativecommons.org/publicdomain/zero/1.0/",
+"oid": "Q104784",
 "source": "wikidata"
 },
 "whlorentz": {
 "built": "2026-11-16T09:42:09.820423+00:00",
-"checkedAt": "2026-11-16T09:42:09.820423+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": -4.5,
 "lon": 138.0,
@@ -15324,6 +15372,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R19464104",
 "source": "osm"
 },
 "whmanapools": {
@@ -15353,7 +15402,7 @@
 },
 "whmonarch": {
 "built": "2026-11-16T09:42:09.820427+00:00",
-"checkedAt": "2026-11-16T09:42:09.820427+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 19.6,
 "lon": -100.3,
@@ -15361,6 +15410,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R936172",
 "source": "osm"
 },
 "whmountkenya": {
@@ -15378,7 +15428,7 @@
 },
 "whnahanni": {
 "built": "2026-11-16T09:42:09.820430+00:00",
-"checkedAt": "2026-11-16T09:42:09.820430+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 61.5,
 "lon": -125.5,
@@ -15386,11 +15436,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R9527833",
 "source": "osm"
 },
 "whngorongoro": {
 "built": "2026-11-16T09:42:09.820432+00:00",
-"checkedAt": "2026-11-16T09:42:09.820432+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": -3.2,
 "lon": 35.5,
@@ -15398,6 +15449,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R21319325",
 "source": "osm"
 },
 "whnoronha": {
@@ -15428,7 +15480,7 @@
 },
 "whokavango": {
 "built": "2026-11-16T09:42:09.820434+00:00",
-"checkedAt": "2026-11-16T09:42:09.820434+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": -19.3,
 "lon": 22.9,
@@ -15436,11 +15488,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R349348",
 "source": "osm"
 },
 "whphongnha": {
 "built": "2026-11-16T09:42:09.820436+00:00",
-"checkedAt": "2026-11-16T09:42:09.820436+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 17.54,
 "lon": 106.15,
@@ -15448,11 +15501,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R7039289",
 "source": "osm"
 },
 "whpinacate": {
 "built": "2026-11-16T09:42:09.820438+00:00",
-"checkedAt": "2026-11-16T09:42:09.820438+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 31.9,
 "lon": -113.5,
@@ -15460,11 +15514,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R7575970",
 "source": "osm"
 },
 "whplitvice": {
 "built": "2026-11-16T09:42:09.820440+00:00",
-"checkedAt": "2026-11-16T09:42:09.820440+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 44.9,
 "lon": 15.6,
@@ -15472,11 +15527,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R10047860",
 "source": "osm"
 },
 "whputorana": {
 "built": "2026-11-16T09:42:09.820442+00:00",
-"checkedAt": "2026-11-16T09:42:09.820442+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 69.0,
 "lon": 93.5,
@@ -15484,6 +15540,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R21368167",
 "source": "osm"
 },
 "whpyrenees": {
@@ -15514,7 +15571,7 @@
 },
 "whsharkbay": {
 "built": "2026-11-16T09:42:09.820444+00:00",
-"checkedAt": "2026-11-16T09:42:09.820444+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": -25.8,
 "lon": 113.7,
@@ -15522,11 +15579,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R11689947",
 "source": "osm"
 },
 "whshiretoko": {
 "built": "2026-11-16T09:42:09.820446+00:00",
-"checkedAt": "2026-11-16T09:42:09.820446+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 44.1,
 "lon": 145.1,
@@ -15534,6 +15592,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R5664674",
 "source": "osm"
 },
 "whsiankaan": {
@@ -15564,7 +15623,7 @@
 },
 "whsimien": {
 "built": "2026-11-16T09:42:09.820448+00:00",
-"checkedAt": "2026-11-16T09:42:09.820448+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 13.2,
 "lon": 38.0,
@@ -15572,11 +15631,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R3308134",
 "source": "osm"
 },
 "whsinharaja": {
 "built": "2026-11-16T09:42:09.820450+00:00",
-"checkedAt": "2026-11-16T09:42:09.820450+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 6.41,
 "lon": 80.45,
@@ -15584,6 +15644,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R6012712",
 "source": "osm"
 },
 "whsocotra": {
@@ -15601,7 +15662,7 @@
 },
 "whsvalbard": {
 "built": "2026-11-16T09:42:09.820452+00:00",
-"checkedAt": "2026-11-16T09:42:09.820452+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 78.5,
 "lon": 16.0,
@@ -15609,6 +15670,7 @@
 },
 "licence": "CC0 1.0",
 "licence link": "https://creativecommons.org/publicdomain/zero/1.0/",
+"oid": "Q25231",
 "source": "wikidata"
 },
 "whtai": {
@@ -15639,7 +15701,7 @@
 },
 "whtikal": {
 "built": "2026-11-16T09:42:09.820454+00:00",
-"checkedAt": "2026-11-16T09:42:09.820454+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 17.2,
 "lon": -89.6,
@@ -15647,11 +15709,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R546717",
 "source": "osm"
 },
 "whtiticaca": {
 "built": "2026-11-16T09:42:09.820456+00:00",
-"checkedAt": "2026-11-16T09:42:09.820456+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": -15.9,
 "lon": -69.4,
@@ -15659,6 +15722,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R11266689",
 "source": "osm"
 },
 "whtongariro": {
@@ -15675,7 +15739,7 @@
 },
 "whtorres": {
 "built": "2026-11-16T09:42:09.820460+00:00",
-"checkedAt": "2026-11-16T09:42:09.820460+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": -51.0,
 "lon": -73.0,
@@ -15683,11 +15747,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R2622290",
 "source": "osm"
 },
 "whtubbataha": {
 "built": "2026-11-16T09:42:09.820462+00:00",
-"checkedAt": "2026-11-16T09:42:09.820462+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 8.85,
 "lon": 119.9,
@@ -15695,11 +15760,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "W280149159",
 "source": "osm"
 },
 "whujungkulon": {
 "built": "2026-11-16T09:42:09.820464+00:00",
-"checkedAt": "2026-11-16T09:42:09.820464+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": -6.75,
 "lon": 105.3,
@@ -15707,6 +15773,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R7689326",
 "source": "osm"
 },
 "whuluru": {
@@ -15724,7 +15791,7 @@
 },
 "whuyuni": {
 "built": "2026-11-16T09:42:09.820466+00:00",
-"checkedAt": "2026-11-16T09:42:09.820466+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": -22.53,
 "lon": -67.65,
@@ -15732,11 +15799,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R445306",
 "source": "osm"
 },
 "whvaldes": {
 "built": "2026-11-16T09:42:09.820468+00:00",
-"checkedAt": "2026-11-16T09:42:09.820468+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": -42.5,
 "lon": -63.9,
@@ -15744,11 +15812,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R8761830",
 "source": "osm"
 },
 "whvatnajokull": {
 "built": "2026-11-16T09:42:09.820470+00:00",
-"checkedAt": "2026-11-16T09:42:09.820470+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 64.4,
 "lon": -16.8,
@@ -15756,6 +15825,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R6149205",
 "source": "osm"
 },
 "whvirunga": {
@@ -15786,7 +15856,7 @@
 },
 "whwoodbuffalo": {
 "built": "2026-11-16T09:42:09.820472+00:00",
-"checkedAt": "2026-11-16T09:42:09.820472+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 59.3,
 "lon": -112.9,
@@ -15794,6 +15864,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R7087464",
 "source": "osm"
 },
 "whyakushima": {
@@ -15810,7 +15881,7 @@
 },
 "whyasuni": {
 "built": "2026-11-16T09:42:09.820476+00:00",
-"checkedAt": "2026-11-16T09:42:09.820476+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": -1.0,
 "lon": -76.0,
@@ -15818,6 +15889,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R207723",
 "source": "osm"
 },
 "wibigbay": {
@@ -16543,7 +16615,7 @@
 },
 "xafghan": {
 "built": "2026-11-16T09:42:09.820609+00:00",
-"checkedAt": "2026-11-16T09:42:09.820609+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 34.8,
 "lon": 67.2,
@@ -16551,6 +16623,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R6615421",
 "source": "osm"
 },
 "xalbania": {
@@ -16568,7 +16641,7 @@
 },
 "xarmenia": {
 "built": "2026-11-16T09:42:09.820611+00:00",
-"checkedAt": "2026-11-16T09:42:09.820611+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 40.04,
 "lon": 44.9,
@@ -16576,11 +16649,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R7849370",
 "source": "osm"
 },
 "xaustria": {
 "built": "2026-11-16T09:42:09.820613+00:00",
-"checkedAt": "2026-11-16T09:42:09.820613+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 47.1,
 "lon": 12.6,
@@ -16588,6 +16662,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R1766290",
 "source": "osm"
 },
 "xbahamas": {
@@ -16605,7 +16680,7 @@
 },
 "xbenin": {
 "built": "2026-11-16T09:42:09.820615+00:00",
-"checkedAt": "2026-11-16T09:42:09.820615+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 11.3,
 "lon": 1.5,
@@ -16613,6 +16688,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R2695742",
 "source": "osm"
 },
 "xbulgaria": {
@@ -16668,7 +16744,7 @@
 },
 "xcuba": {
 "built": "2026-11-16T09:42:09.820619+00:00",
-"checkedAt": "2026-11-16T09:42:09.820619+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 22.3,
 "lon": -81.4,
@@ -16676,11 +16752,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R1847989",
 "source": "osm"
 },
 "xczechia": {
 "built": "2026-11-16T09:42:09.820621+00:00",
-"checkedAt": "2026-11-16T09:42:09.820621+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 49.0,
 "lon": 13.5,
@@ -16688,6 +16765,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R2029367",
 "source": "osm"
 },
 "xdomrep": {
@@ -16731,7 +16809,7 @@
 },
 "xeritrea": {
 "built": "2026-11-16T09:42:09.820623+00:00",
-"checkedAt": "2026-11-16T09:42:09.820623+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 15.7,
 "lon": 40.2,
@@ -16739,11 +16817,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R4161588",
 "source": "osm"
 },
 "xestonia": {
 "built": "2026-11-16T09:42:09.820625+00:00",
-"checkedAt": "2026-11-16T09:42:09.820625+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 58.44,
 "lon": 25.1,
@@ -16751,11 +16830,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R9474096",
 "source": "osm"
 },
 "xeswatini": {
 "built": "2026-11-16T09:42:09.820627+00:00",
-"checkedAt": "2026-11-16T09:42:09.820627+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": -26.3,
 "lon": 31.9,
@@ -16763,11 +16843,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R3300700",
 "source": "osm"
 },
 "xfalkland": {
 "built": "2026-11-16T09:42:09.820629+00:00",
-"checkedAt": "2026-11-16T09:42:09.820629+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": -51.3,
 "lon": -60.2,
@@ -16775,11 +16856,12 @@
 },
 "licence": "CC0 1.0",
 "licence link": "https://creativecommons.org/publicdomain/zero/1.0/",
+"oid": "Q9648",
 "source": "wikidata"
 },
 "xfiji": {
 "built": "2026-11-16T09:42:09.820631+00:00",
-"checkedAt": "2026-11-16T09:42:09.820631+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": -18.05,
 "lon": 178.45,
@@ -16787,11 +16869,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "W506577541",
 "source": "osm"
 },
 "xfinland": {
 "built": "2026-11-16T09:42:09.820633+00:00",
-"checkedAt": "2026-11-16T09:42:09.820633+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 66.4,
 "lon": 29.3,
@@ -16799,11 +16882,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R8789165",
 "source": "osm"
 },
 "xgambia": {
 "built": "2026-11-16T09:42:09.820635+00:00",
-"checkedAt": "2026-11-16T09:42:09.820635+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 13.64,
 "lon": -14.96,
@@ -16811,11 +16895,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "W249691845",
 "source": "osm"
 },
 "xgeorgia": {
 "built": "2026-11-16T09:42:09.820637+00:00",
-"checkedAt": "2026-11-16T09:42:09.820637+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 42.1,
 "lon": 41.7,
@@ -16823,11 +16908,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R10034499",
 "source": "osm"
 },
 "xghana": {
 "built": "2026-11-16T09:42:09.820639+00:00",
-"checkedAt": "2026-11-16T09:42:09.820639+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 9.7,
 "lon": -1.83,
@@ -16835,6 +16921,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "W164698067",
 "source": "osm"
 },
 "xgreece": {
@@ -16852,7 +16939,7 @@
 },
 "xgreenland": {
 "built": "2026-11-16T09:42:09.820641+00:00",
-"checkedAt": "2026-11-16T09:42:09.820641+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 77.0,
 "lon": -23.0,
@@ -16860,11 +16947,12 @@
 },
 "licence": "CC0 1.0",
 "licence link": "https://creativecommons.org/publicdomain/zero/1.0/",
+"oid": "Q309276",
 "source": "wikidata"
 },
 "xguinea": {
 "built": "2026-11-16T09:42:09.820643+00:00",
-"checkedAt": "2026-11-16T09:42:09.820643+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 7.65,
 "lon": -8.4,
@@ -16872,6 +16960,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R21148160",
 "source": "osm"
 },
 "xguineabissau": {
@@ -16902,7 +16991,7 @@
 },
 "xhonduras": {
 "built": "2026-11-16T09:42:09.820645+00:00",
-"checkedAt": "2026-11-16T09:42:09.820645+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 15.74,
 "lon": -84.68,
@@ -16910,6 +16999,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R556290",
 "source": "osm"
 },
 "xiran": {
@@ -16940,7 +17030,7 @@
 },
 "xitaly": {
 "built": "2026-11-16T09:42:09.820647+00:00",
-"checkedAt": "2026-11-16T09:42:09.820647+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 45.5,
 "lon": 7.3,
@@ -16948,11 +17038,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R919270",
 "source": "osm"
 },
 "xjamaica": {
 "built": "2026-11-16T09:42:09.820649+00:00",
-"checkedAt": "2026-11-16T09:42:09.820649+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 18.1,
 "lon": -76.6,
@@ -16960,11 +17051,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R17870130",
 "source": "osm"
 },
 "xjordan": {
 "built": "2026-11-16T09:42:09.820651+00:00",
-"checkedAt": "2026-11-16T09:42:09.820651+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 30.69,
 "lon": 35.57,
@@ -16972,6 +17064,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "W565964984",
 "source": "osm"
 },
 "xkaz": {
@@ -16989,7 +17082,7 @@
 },
 "xkerguelen": {
 "built": "2026-11-16T09:42:09.820653+00:00",
-"checkedAt": "2026-11-16T09:42:09.820653+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": -49.35,
 "lon": 69.35,
@@ -16997,6 +17090,7 @@
 },
 "licence": "CC0 1.0",
 "licence link": "https://creativecommons.org/publicdomain/zero/1.0/",
+"oid": "Q46772",
 "source": "wikidata"
 },
 "xkyrgyz": {
@@ -17040,7 +17134,7 @@
 },
 "xlatvia": {
 "built": "2026-11-16T09:42:09.820655+00:00",
-"checkedAt": "2026-11-16T09:42:09.820655+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 57.42,
 "lon": 25.42,
@@ -17048,6 +17142,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R1765346",
 "source": "osm"
 },
 "xlebanon": {
@@ -17065,7 +17160,7 @@
 },
 "xlesotho": {
 "built": "2026-11-16T09:42:09.820657+00:00",
-"checkedAt": "2026-11-16T09:42:09.820657+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": -29.898,
 "lon": 29.0749,
@@ -17073,11 +17168,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R6110332",
 "source": "osm"
 },
 "xliberia": {
 "built": "2026-11-16T09:42:09.820663+00:00",
-"checkedAt": "2026-11-16T09:42:09.820663+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 5.4,
 "lon": -8.4,
@@ -17085,11 +17181,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R12231599",
 "source": "osm"
 },
 "xlithuania": {
 "built": "2026-11-16T09:42:09.820665+00:00",
-"checkedAt": "2026-11-16T09:42:09.820665+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 55.3,
 "lon": 21.0,
@@ -17097,6 +17194,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R309762",
 "source": "osm"
 },
 "xmacedonia": {
@@ -17114,7 +17212,7 @@
 },
 "xmalawi": {
 "built": "2026-11-16T09:42:09.820667+00:00",
-"checkedAt": "2026-11-16T09:42:09.820667+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": -14.0,
 "lon": 34.9,
@@ -17122,11 +17220,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R19308857",
 "source": "osm"
 },
 "xnicaragua": {
 "built": "2026-11-16T09:42:09.820669+00:00",
-"checkedAt": "2026-11-16T09:42:09.820669+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 11.08,
 "lon": -84.1,
@@ -17134,11 +17233,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R17245440",
 "source": "osm"
 },
 "xnigeria": {
 "built": "2026-11-16T09:42:09.820682+00:00",
-"checkedAt": "2026-11-16T09:42:09.820682+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 5.7,
 "lon": 8.7,
@@ -17146,11 +17246,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R3510484",
 "source": "osm"
 },
 "xpakistan": {
 "built": "2026-11-16T09:42:09.820684+00:00",
-"checkedAt": "2026-11-16T09:42:09.820684+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 35.0,
 "lon": 75.4,
@@ -17158,6 +17259,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R17007574",
 "source": "osm"
 },
 "xparaguay": {
@@ -17175,7 +17277,7 @@
 },
 "xportugal": {
 "built": "2026-11-16T09:42:09.820686+00:00",
-"checkedAt": "2026-11-16T09:42:09.820686+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 41.75,
 "lon": -8.15,
@@ -17183,11 +17285,12 @@
 },
 "licence": "CC0 1.0",
 "licence link": "https://creativecommons.org/publicdomain/zero/1.0/",
+"oid": "Q1473702",
 "source": "wikidata"
 },
 "xpuertorico": {
 "built": "2026-11-16T09:42:09.820689+00:00",
-"checkedAt": "2026-11-16T09:42:09.820689+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 18.3,
 "lon": -65.8,
@@ -17195,6 +17298,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R14175177",
 "source": "osm"
 },
 "xrwanda": {
@@ -17225,7 +17329,7 @@
 },
 "xsenegal": {
 "built": "2026-11-16T09:42:09.820691+00:00",
-"checkedAt": "2026-11-16T09:42:09.820691+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 16.4,
 "lon": -16.2,
@@ -17233,11 +17337,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R5344007",
 "source": "osm"
 },
 "xserbia": {
 "built": "2026-11-16T09:42:09.820693+00:00",
-"checkedAt": "2026-11-16T09:42:09.820693+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 44.6,
 "lon": 22.0,
@@ -17245,6 +17350,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R9499038",
 "source": "osm"
 },
 "xskorea": {
@@ -17261,7 +17367,7 @@
 },
 "xslovenia": {
 "built": "2026-11-16T09:42:09.820697+00:00",
-"checkedAt": "2026-11-16T09:42:09.820697+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 46.4,
 "lon": 13.8,
@@ -17269,6 +17375,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R2868142",
 "source": "osm"
 },
 "xssudan": {
@@ -17299,7 +17406,7 @@
 },
 "xtaiwan": {
 "built": "2026-11-16T09:42:09.820701+00:00",
-"checkedAt": "2026-11-16T09:42:09.820701+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 23.47,
 "lon": 120.96,
@@ -17307,6 +17414,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R4091639",
 "source": "osm"
 },
 "xtajik": {
@@ -17324,7 +17432,7 @@
 },
 "xtimor": {
 "built": "2026-11-16T09:42:09.820703+00:00",
-"checkedAt": "2026-11-16T09:42:09.820703+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": -8.45,
 "lon": 127.33,
@@ -17332,11 +17440,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R15423549",
 "source": "osm"
 },
 "xtogo": {
 "built": "2026-11-16T09:42:09.820705+00:00",
-"checkedAt": "2026-11-16T09:42:09.820705+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 8.7,
 "lon": 0.8,
@@ -17344,11 +17453,12 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R16731377",
 "source": "osm"
 },
 "xtrinidad": {
 "built": "2026-11-16T09:42:09.820707+00:00",
-"checkedAt": "2026-11-16T09:42:09.820707+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 10.6,
 "lon": -61.5,
@@ -17356,6 +17466,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R7252647",
 "source": "osm"
 },
 "xturkey": {
@@ -17386,7 +17497,7 @@
 },
 "xuk": {
 "built": "2026-11-16T09:42:09.820709+00:00",
-"checkedAt": "2026-11-16T09:42:09.820709+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 57.1,
 "lon": -3.7,
@@ -17394,6 +17505,7 @@
 },
 "licence": "CC0 1.0",
 "licence link": "https://creativecommons.org/publicdomain/zero/1.0/",
+"oid": "Q1025953",
 "source": "wikidata"
 },
 "xuruguay": {
@@ -17535,7 +17647,7 @@
 },
 "xusok": {
 "built": "2026-11-16T09:42:09.820729+00:00",
-"checkedAt": "2026-11-16T09:42:09.820729+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 36.84,
 "lon": -96.42,
@@ -17543,6 +17655,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R7650556",
 "source": "osm"
 },
 "xuspa": {
@@ -17559,7 +17672,7 @@
 },
 "xusvt": {
 "built": "2026-11-16T09:42:09.820735+00:00",
-"checkedAt": "2026-11-16T09:42:09.820735+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": 43.9,
 "lon": -72.9,
@@ -17567,6 +17680,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R1610352",
 "source": "osm"
 },
 "xvanuatu": {
@@ -17584,7 +17698,7 @@
 },
 "xzambia": {
 "built": "2026-11-16T09:42:09.820737+00:00",
-"checkedAt": "2026-11-16T09:42:09.820737+00:00",
+"checkedAt": "2026-12-19",
 "inputs": {
 "lat": -13.0,
 "lon": 31.6,
@@ -17592,6 +17706,7 @@
 },
 "licence": "ODbL 1.0",
 "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+"oid": "R8183160",
 "source": "osm"
 }
 }
