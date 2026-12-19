@@ -113,9 +113,13 @@ def fill_tax(root, dry=True, rows=None, tax=None):
     rows = writer.tab if rows is None else rows
     tax = ss._load(root, 'data', 'species', 'taxonomy.json') or {} if tax is None else tax; changed = missing = 0
     for sid, r in sorted(rows.items()):
-        if r.get('sk') != 'taxon': continue
-        want = tax.get(sid)
-        if not want: missing += 1; continue
+        want = tax.get(sid) if r.get('sk') == 'taxon' else None
+        if not want:
+            if r.get('sk') == 'taxon': missing += 1
+            if r.get('tax'):   # a match that is gone (the species was matched again, or is now a group): the record loses it too
+                changed += 1
+                if not dry and writer: writer.update(sid, {'tax': None})
+            continue
         if r.get('tax') == want: continue
         changed += 1
         if not dry and writer:

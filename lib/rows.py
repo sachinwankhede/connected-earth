@@ -216,6 +216,8 @@ class Rows:
         old = self.tab.get(sid)
         if old is None: return self._refuse('update', sid, [('shape', 'no row %r' % sid)], dry)
         new = {**old, **changes}
+        if 'tax' not in changes and old.get('sk') == 'taxon' and (new.get('sk') != 'taxon' or old.get('latin') != new.get('latin')): new.pop('tax', None)   # a group has no taxonomy, and a renamed taxon is matched again (#1802): its old match must not stay in the row
+        if new.get('tax') is None: new.pop('tax', None)   # no taxonomy: the key goes, it is not written as null
         if new.get('stage') is None: new.pop('stage', None)   # no stage means main: the key goes, it is not written as null
         if new == old: return self._result('update', 'unchanged', sid, dry)
         errs = self.check(new, old)

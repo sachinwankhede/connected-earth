@@ -64,6 +64,7 @@ class Retaxonomy(PT.Base):
         self.assertEqual((r['status'], r['key']), ('updated', 7)); self.assertEqual(open(path).read() if os.path.exists(path) else '', before)
         r = U.run(self.d, [{'sid': 'ss00-x', 'retaxonomy': True}], dry=False, src=self.Src(True))[0]
         self.assertEqual(json.load(open(path))['ss00-x']['key'], 7)
+        self.assertEqual(U.R.Rows(self.d).tab['ss00-x']['tax']['key'], 7)   # and the row carries it (#1802)
         self.assertEqual(U.run(self.d, [{'sid': 'ss00-x', 'retaxonomy': True}], dry=False, src=self.Src(True))[0]['status'], 'unchanged')   # already there: not looked up again
 
     def test_a_doubtful_match_writes_nothing_and_says_why(self):

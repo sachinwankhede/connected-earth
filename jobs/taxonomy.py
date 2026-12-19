@@ -138,6 +138,8 @@ def main():
         (got if ok else rev)[sid] = rec
         if n % 50 == 0 or n == len(todo): save(OUT, got); save(REVIEW, rev); print(n, 'of', len(todo), flush=True)
     save(OUT, got); save(REVIEW, rev)
+    sys.path.insert(0, os.path.join(ROOT, 'jobs')); import recheck; c, m = recheck.fill_tax(ROOT, dry=False)   # the match goes into each species' own record (#1802), through the row writer
+    print('rows updated: %d; taxon rows with no match: %d' % (c, m))
     print('done: %d matched, %d to review' % (len(got), len(rev)))
 
 if __name__ == '__main__': main()
