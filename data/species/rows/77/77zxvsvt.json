@@ -1,6 +1,6 @@
 {
  "latin": "Calanus glacialis",
- "name": "Arctic copepods",
+ "name": "Calanus glacialis",
  "tl": 2,
  "wiki": "Calanus glacialis",
  "desc": "Rich in fat, they link the algae bloom to fish, seabirds and whales.",
@@ -32,6 +32,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Calanus_glacialis",
   "at": "2026-12-19"
  }
 }

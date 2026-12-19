@@ -7,7 +7,7 @@
  "ic": "aspen",
  "about": "Castanopsis, commonly called chinquapin or chinkapin, is a genus of evergreen trees belonging to the beech family, Fagaceae.",
  "sid": "jrwxczcp",
- "sk": "taxon",
+ "sk": "group",
  "src": "legacy",
  "was": "castanopsis",
  "stage": "pilot",
@@ -15,23 +15,5 @@
   "title": "Castanopsis",
   "rev": 1347836228,
   "at": "2026-12-18"
- },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Magnoliopsida",
-  "conf": 94,
-  "family": "Fagaceae",
-  "gname": "Castanopsis (D.Don) Spach",
-  "key": 2881728,
-  "kingdom": "Plantae",
-  "match": "exact",
-  "order": "Fagales",
-  "phylum": "Tracheophyta",
-  "rank": "GENUS",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
  }
 }

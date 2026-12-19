@@ -1,6 +1,6 @@
 {
  "latin": "Panicum turgidum",
- "name": "Desert panic grass",
+ "name": "Panicum turgidum",
  "tl": 1,
  "wiki": "Panicum turgidum",
  "desc": "Tough perennial desert grass listed among the plants of Djibouti's wadis and lowlands.",
@@ -31,6 +31,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Panicum_turgidum",
   "at": "2026-12-19"
  }
 }

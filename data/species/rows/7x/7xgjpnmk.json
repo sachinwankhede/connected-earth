@@ -7,7 +7,7 @@
  "ic": "sage",
  "about": "Lupinus, commonly known as lupin, lupine, or regionally bluebonnet, is a genus of plants in the legume family Fabaceae.",
  "sid": "7xgjpnmk",
- "sk": "taxon",
+ "sk": "group",
  "src": "legacy",
  "stage": "pilot",
  "was": "lupinus",
@@ -15,23 +15,5 @@
   "title": "Lupinus",
   "rev": 1374459458,
   "at": "2026-12-18"
- },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Magnoliopsida",
-  "conf": 92,
-  "family": "Fabaceae",
-  "gname": "Lupinus L.",
-  "key": 2963774,
-  "kingdom": "Plantae",
-  "match": "exact",
-  "order": "Fabales",
-  "phylum": "Tracheophyta",
-  "rank": "GENUS",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
  }
 }

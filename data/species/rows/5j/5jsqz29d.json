@@ -1,6 +1,6 @@
 {
  "latin": "Halophila ovalis",
- "name": "Paddle weed",
+ "name": "Halophila ovalis",
  "tl": 1,
  "wiki": "Halophila ovalis",
  "desc": "A small, fast-growing seagrass that quickly colonises bare patches. Halophila is among the seagrasses dugongs eat most.",
@@ -33,5 +33,10 @@
   "c": "LC",
   "q": "Q3024170",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Halophila_ovalis",
+  "at": "2026-12-19"
  }
 }

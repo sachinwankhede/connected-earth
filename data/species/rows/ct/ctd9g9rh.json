@@ -1,6 +1,6 @@
 {
  "latin": "Hypolimnas bolina",
- "name": "Great eggfly (blue moon)",
+ "name": "Hypolimnas bolina",
  "tl": 2,
  "wiki": "Hypolimnas bolina",
  "desc": "A common butterfly whose caterpillars feed on forest-edge plants; adults visit flowers.",
@@ -31,6 +31,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Hypolimnas_bolina",
   "at": "2026-12-19"
  }
 }

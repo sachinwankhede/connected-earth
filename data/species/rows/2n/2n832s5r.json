@@ -7,26 +7,8 @@
  "ic": "hopper",
  "about": "Papilio dardanus, the Saharan swallowtail, African swallowtail, mocker swallowtail or flying handkerchief, is a species of butterfly in the family Papilionidae (the swallowtails).",
  "sid": "2n832s5r",
- "sk": "taxon",
+ "sk": "group",
  "src": "legacy",
  "was": "papilio",
- "stage": "pilot",
- "tax": {
-  "at": "2026-11-04",
-  "class": "Insecta",
-  "conf": 95,
-  "family": "Papilionidae",
-  "gname": "Papilio Linnaeus, 1758",
-  "key": 10175914,
-  "kingdom": "Animalia",
-  "match": "higher-rank",
-  "order": "Lepidoptera",
-  "phylum": "Arthropoda",
-  "rank": "GENUS",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
- }
+ "stage": "pilot"
 }

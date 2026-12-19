@@ -7,7 +7,7 @@
  "ic": "willow",
  "about": "Olea ( OH-lee-ə) is a genus of flowering plants in the family Oleaceae.",
  "sid": "jmq27rzr",
- "sk": "taxon",
+ "sk": "group",
  "src": "legacy",
  "was": "olea",
  "stage": "pilot",
@@ -15,23 +15,5 @@
   "title": "Olea",
   "rev": 1372323725,
   "at": "2026-12-18"
- },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Magnoliopsida",
-  "conf": 96,
-  "family": "Oleaceae",
-  "gname": "Olea L.",
-  "key": 3172244,
-  "kingdom": "Plantae",
-  "match": "exact",
-  "order": "Lamiales",
-  "phylum": "Tracheophyta",
-  "rank": "GENUS",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
  }
 }

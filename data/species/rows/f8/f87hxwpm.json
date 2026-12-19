@@ -7,26 +7,8 @@
  "ic": "aspen",
  "about": "Platystemon is a monotypic genus of flowering plants in the poppy family containing the single species Platystemon californicus, which is known by the common name creamcups.",
  "sid": "f87hxwpm",
- "sk": "taxon",
+ "sk": "group",
  "src": "legacy",
  "stage": "pilot",
- "was": "platystemon",
- "tax": {
-  "at": "2026-12-13",
-  "class": "Magnoliopsida",
-  "conf": 94,
-  "family": "Papaveraceae",
-  "gname": "Platystemon Benth.",
-  "key": 2888396,
-  "kingdom": "Plantae",
-  "match": "exact",
-  "order": "Ranunculales",
-  "phylum": "Tracheophyta",
-  "rank": "GENUS",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
- }
+ "was": "platystemon"
 }

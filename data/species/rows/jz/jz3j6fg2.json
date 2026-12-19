@@ -1,6 +1,6 @@
 {
  "latin": "Silphium laciniatum",
- "name": "Prairie wildflowers",
+ "name": "Silphium laciniatum",
  "tl": 1,
  "wiki": "Silphium laciniatum",
  "desc": "Compass plant, gayfeather, milkweed and many other wildflowers add most of the prairie plant diversity and feed insects and browsers.",
@@ -31,6 +31,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Silphium_laciniatum",
   "at": "2026-12-19"
  }
 }

@@ -8,7 +8,7 @@
  "badge": "Foundation species",
  "about": "Leymus is a genus of plants in the grass family Poaceae (Gramineae). It is widespread across Europe, Asia, and the Americas.",
  "sid": "5kmnc44p",
- "sk": "taxon",
+ "sk": "group",
  "src": "legacy",
  "was": "leymus",
  "stage": "pilot",
@@ -16,23 +16,5 @@
   "title": "Leymus",
   "rev": 1262934413,
   "at": "2026-12-18"
- },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Liliopsida",
-  "conf": 94,
-  "family": "Poaceae",
-  "gname": "Leymus Hochst.",
-  "key": 2706325,
-  "kingdom": "Plantae",
-  "match": "exact",
-  "order": "Poales",
-  "phylum": "Tracheophyta",
-  "rank": "GENUS",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
  }
 }

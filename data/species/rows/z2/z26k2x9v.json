@@ -1,6 +1,6 @@
 {
  "latin": "Schoenoplectus californicus",
- "name": "Totora reed",
+ "name": "Schoenoplectus californicus",
  "tl": 1,
  "wiki": "Schoenoplectus californicus",
  "desc": "A tall sedge growing in shallow water, mainly less than 3 m deep. Its reed belt is breeding habitat for the Titicaca grebe, and the Uru people build their floating islands from it.",
@@ -32,6 +32,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Schoenoplectus_californicus",
   "at": "2026-12-19"
  }
 }

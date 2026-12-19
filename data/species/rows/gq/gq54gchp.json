@@ -1,6 +1,6 @@
 {
  "latin": "Chaoborus edulis",
- "name": "Lake fly (kungu)",
+ "name": "Chaoborus edulis",
  "tl": 3,
  "wiki": "Chaoborus edulis",
  "desc": "Its larvae eat zooplankton and are food for fish. Adult swarms feed birds and are harvested by people.",
@@ -31,6 +31,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Chaoborus_edulis",
   "at": "2026-12-19"
  }
 }

@@ -1,6 +1,6 @@
 {
  "latin": "Euploea core",
- "name": "Common crow butterfly",
+ "name": "Euploea core",
  "tl": 2,
  "wiki": "Euploea core",
  "desc": "A common butterfly whose caterpillars feed on fig and other milky-sapped plants, in turn eaten by frogs and birds.",
@@ -33,5 +33,10 @@
   "c": "LC",
   "q": "Q311337",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Euploea_core",
+  "at": "2026-12-19"
  }
 }

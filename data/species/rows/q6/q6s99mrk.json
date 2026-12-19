@@ -1,6 +1,6 @@
 {
  "latin": "Bidens alba",
- "name": "Beggarticks",
+ "name": "Bidens alba",
  "tl": 1,
  "wiki": "Bidens alba",
  "desc": "Beggar's Lice (Bidens alba): a plant that turns sunlight into food. Recorded 82 times near the park in GBIF.",
@@ -31,6 +31,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Bidens_alba",
   "at": "2026-12-19"
  }
 }

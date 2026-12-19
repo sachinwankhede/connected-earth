@@ -1,6 +1,6 @@
 {
  "latin": "Ipomoea sagittata",
- "name": "Saltmarsh morningglory",
+ "name": "Ipomoea sagittata",
  "tl": 1,
  "wiki": "Ipomoea sagittata",
  "desc": "Saltmarsh Morning-Glory (Ipomoea sagittata): a plant that turns sunlight into food. Recorded 40 times near the park in GBIF.",
@@ -33,5 +33,10 @@
   "c": "LC",
   "q": "Q1518403",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Ipomoea_sagittata",
+  "at": "2026-12-19"
  }
 }

@@ -1,6 +1,6 @@
 {
  "latin": "Jarava ichu",
- "name": "Ichu bunchgrass",
+ "name": "Jarava ichu",
  "tl": 1,
  "wiki": "Jarava ichu",
  "desc": "A tussock grass common on the altiplano slopes and rocky shores around the lake.",
@@ -31,6 +31,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Jarava_ichu",
   "at": "2026-12-19"
  }
 }

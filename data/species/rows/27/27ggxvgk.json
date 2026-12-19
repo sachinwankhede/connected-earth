@@ -1,6 +1,6 @@
 {
  "latin": "Argyroxiphium sandwicense",
- "name": "Haleakalā silversword",
+ "name": "Argyroxiphium sandwicense",
  "tl": 1,
  "wiki": "Argyroxiphium sandwicense",
  "desc": "A silver-leaved plant found only on Haleakalā, above about 2,100 m. It is federally threatened, and introduced hoofed animals are a major reason it declined.",
@@ -33,5 +33,10 @@
   "c": "EN",
   "q": "Q1517264",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Argyroxiphium_sandwicense",
+  "at": "2026-12-19"
  }
 }

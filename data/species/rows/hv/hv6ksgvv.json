@@ -7,7 +7,7 @@
  "ic": "grass",
  "about": "Potamogeton is a genus of aquatic, mostly freshwater, plants of the family Potamogetonaceae.",
  "sid": "hv6ksgvv",
- "sk": "taxon",
+ "sk": "group",
  "src": "legacy",
  "stage": "pilot",
  "was": "potamogeton",
@@ -15,22 +15,5 @@
   "title": "Potamogeton",
   "rev": 1386946747,
   "at": "2026-12-18"
- },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Liliopsida",
-  "family": "Potamogetonaceae",
-  "gname": "Potamogeton L.",
-  "key": 2756560,
-  "kingdom": "Plantae",
-  "match": "name-search",
-  "order": "Alismatales",
-  "phylum": "Tracheophyta",
-  "rank": "GENUS",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
  }
 }

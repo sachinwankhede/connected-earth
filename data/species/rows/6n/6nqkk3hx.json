@@ -1,6 +1,6 @@
 {
  "latin": "Dipterocarpus zeylanicus",
- "name": "Hora dipterocarp",
+ "name": "Dipterocarpus zeylanicus",
  "tl": 1,
  "wiki": "Dipterocarpus zeylanicus",
  "desc": "A giant endemic rainforest tree, up to about 40 to 45 m tall, with winged seeds carried by wind. It grows in the wet lowlands including Sinharaja, where dipterocarps dominate the valleys and lower slopes.",
@@ -34,5 +34,10 @@
   "c": "NT",
   "q": "Q3025504",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Dipterocarpus_zeylanicus",
+  "at": "2026-12-19"
  }
 }

@@ -1,6 +1,6 @@
 {
  "latin": "Inga marginata",
- "name": "Inga",
+ "name": "Inga marginata",
  "tl": 1,
  "wiki": "Inga marginata",
  "desc": "A legume tree of the Atlantic Forest whose fruit is eaten by tapirs, capuchins and birds in GloBI records.",
@@ -33,5 +33,10 @@
   "c": "LC",
   "q": "Q1433569",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Inga_marginata",
+  "at": "2026-12-19"
  }
 }

@@ -8,7 +8,7 @@
  "badge": "Foundation species",
  "about": "Macrocystis, commonly known as giant kelp, is a monospecific genus of kelp (large brown algae). Previously, several species had been reognized, including M. pyrifera, M. angustifolia, M.",
  "sid": "bznfjnq6",
- "sk": "taxon",
+ "sk": "group",
  "src": "legacy",
  "was": "macrocystis",
  "stage": "pilot",
@@ -16,23 +16,5 @@
   "title": "Giant kelp",
   "rev": 1387654755,
   "at": "2026-12-18"
- },
- "tax": {
-  "at": "2026-12-13",
-  "class": "Phaeophyceae",
-  "conf": 96,
-  "family": "Laminariaceae",
-  "gname": "Macrocystis C.Agardh, 1820",
-  "key": 3195765,
-  "kingdom": "Chromista",
-  "match": "exact",
-  "order": "Laminariales",
-  "phylum": "Ochrophyta",
-  "rank": "GENUS",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
  }
 }

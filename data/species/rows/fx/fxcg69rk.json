@@ -1,6 +1,6 @@
 {
  "latin": "Dipteryx oleifera",
- "name": "Almendro (mountain almond)",
+ "name": "Dipteryx oleifera",
  "tl": 1,
  "wiki": "Dipteryx oleifera",
  "desc": "A tall rainforest tree with hard nuts. Its seeds are the core food and the main nesting tree of the great green macaw.",
@@ -34,5 +34,10 @@
   "c": "LC",
   "q": "Q1221744",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Dipteryx_oleifera",
+  "at": "2026-12-19"
  }
 }

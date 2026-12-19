@@ -7,7 +7,7 @@
  "ic": "sage",
  "about": "Opuntia, commonly called the prickly pear cactus, is a genus of flowering plants in the cactus family Cactaceae, many known for their flavorful fruit and showy flowers.",
  "sid": "7rfs6vkf",
- "sk": "taxon",
+ "sk": "group",
  "src": "legacy",
  "was": "opuntia",
  "stage": "pilot",
@@ -15,23 +15,5 @@
   "title": "Opuntia",
   "rev": 1388230461,
   "at": "2026-12-18"
- },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Magnoliopsida",
-  "conf": 92,
-  "family": "Cactaceae",
-  "gname": "Opuntia Mill.",
-  "key": 3084187,
-  "kingdom": "Plantae",
-  "match": "higher-rank",
-  "order": "Caryophyllales",
-  "phylum": "Tracheophyta",
-  "rank": "GENUS",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
  }
 }

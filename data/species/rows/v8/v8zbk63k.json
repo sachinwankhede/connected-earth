@@ -7,7 +7,7 @@
  "ic": "grass",
  "about": "Sporobolus is a nearly cosmopolitan genus of plants in the grass family.",
  "sid": "v8zbk63k",
- "sk": "taxon",
+ "sk": "group",
  "src": "legacy",
  "was": "sporobolus",
  "stage": "pilot",
@@ -15,23 +15,5 @@
   "title": "Sporobolus",
   "rev": 1383252863,
   "at": "2026-12-18"
- },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Liliopsida",
-  "conf": 92,
-  "family": "Poaceae",
-  "gname": "Sporobolus R.Br.",
-  "key": 2704744,
-  "kingdom": "Plantae",
-  "match": "higher-rank",
-  "order": "Poales",
-  "phylum": "Tracheophyta",
-  "rank": "GENUS",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
  }
 }

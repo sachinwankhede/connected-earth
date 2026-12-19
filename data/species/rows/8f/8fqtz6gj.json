@@ -1,6 +1,6 @@
 {
  "latin": "Polypedates cruciger",
- "name": "Hour-glass tree frog",
+ "name": "Polypedates cruciger",
  "tl": 3,
  "wiki": "Polypedates cruciger",
  "desc": "A common tree frog of Sri Lanka that eats insects at night.",
@@ -33,5 +33,10 @@
   "c": "LC",
   "q": "Q2377997",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Polypedates_cruciger",
+  "at": "2026-12-19"
  }
 }

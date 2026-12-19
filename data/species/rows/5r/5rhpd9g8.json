@@ -7,7 +7,7 @@
  "ic": "sage",
  "about": "Didiereaceae is a family of flowering plants found in continental Africa and Madagascar. It contains 20 species classified in three subfamilies and six genera.",
  "sid": "5rhpd9g8",
- "sk": "taxon",
+ "sk": "group",
  "src": "legacy",
  "was": "didiereaceae",
  "stage": "pilot",
@@ -15,23 +15,5 @@
   "title": "Didiereaceae",
   "rev": 1355116727,
   "at": "2026-12-18"
- },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Magnoliopsida",
-  "conf": 94,
-  "family": "Didiereaceae",
-  "gname": "Didiereaceae",
-  "key": 3231952,
-  "kingdom": "Plantae",
-  "match": "exact",
-  "order": "Caryophyllales",
-  "phylum": "Tracheophyta",
-  "rank": "FAMILY",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
  }
 }

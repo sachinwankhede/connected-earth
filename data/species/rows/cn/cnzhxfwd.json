@@ -1,6 +1,6 @@
 {
  "latin": "Dunaliella salina",
- "name": "Pink lagoon algae",
+ "name": "Dunaliella salina",
  "tl": 1,
  "wiki": "Dunaliella salina",
  "desc": "Salt-loving algae that tint Laguna Colorada pink to red. They feed the plankton that the flamingos filter from the water.",
@@ -32,6 +32,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Dunaliella_salina",
   "at": "2026-12-19"
  }
 }

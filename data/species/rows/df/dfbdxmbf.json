@@ -1,6 +1,6 @@
 {
  "latin": "Hedychium flavescens",
- "name": "Yellow ginger; Yellow ginger lily",
+ "name": "Hedychium flavescens",
  "tl": 1,
  "wiki": "Hedychium flavescens",
  "desc": "Yellow ginger; Yellow ginger lily (Hedychium flavescens): a plant that turns sunlight into food. Recorded 59 times near the park in GBIF.",
@@ -31,6 +31,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Hedychium_flavescens",
   "at": "2026-12-19"
  }
 }

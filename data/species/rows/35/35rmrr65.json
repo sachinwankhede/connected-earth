@@ -1,6 +1,6 @@
 {
  "latin": "Protea repens",
- "name": "Sugarbush protea",
+ "name": "Protea repens",
  "tl": 1,
  "wiki": "Protea repens",
  "desc": "A common protea of the fynbos, recorded very often near the site. Its nectar-rich flower heads feed the Cape sugarbird.",
@@ -34,5 +34,10 @@
   "c": "LC",
   "q": "Q13035690",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Protea_repens",
+  "at": "2026-12-19"
  }
 }

@@ -7,7 +7,7 @@
  "ic": "aspen",
  "about": "Manilkara is a genus of trees in the family Sapotaceae. They are widespread in tropical and semitropical locations, in Africa, Madagascar, Asia, Australia, and Latin America, as well as various…",
  "sid": "fz6m8b5c",
- "sk": "taxon",
+ "sk": "group",
  "src": "legacy",
  "was": "manilkara",
  "stage": "pilot",
@@ -15,23 +15,5 @@
   "title": "Manilkara",
   "rev": 1354822765,
   "at": "2026-12-18"
- },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Magnoliopsida",
-  "conf": 92,
-  "family": "Sapotaceae",
-  "gname": "Manilkara Adans.",
-  "key": 2885024,
-  "kingdom": "Plantae",
-  "match": "higher-rank",
-  "order": "Ericales",
-  "phylum": "Tracheophyta",
-  "rank": "GENUS",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
  }
 }

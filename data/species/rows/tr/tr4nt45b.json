@@ -6,7 +6,7 @@
  "latin": "Osteolaemus",
  "name": "Congo dwarf crocodile",
  "sid": "tr4nt45b",
- "sk": "taxon",
+ "sk": "group",
  "src": "addspecies",
  "stage": "pilot",
  "tl": 3,
@@ -16,22 +16,5 @@
   "title": "Osteolaemus",
   "rev": 1373775266,
   "at": "2026-12-18"
- },
- "tax": {
-  "at": "2026-12-12",
-  "class": "Crocodylia",
-  "conf": 96,
-  "family": "Crocodylidae",
-  "gname": "Osteolaemus Cope, 1861",
-  "key": 2441384,
-  "kingdom": "Animalia",
-  "match": "exact",
-  "phylum": "Chordata",
-  "rank": "GENUS",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
  }
 }

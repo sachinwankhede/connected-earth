@@ -7,7 +7,7 @@
  "ic": "sage",
  "about": "Gentiana () is a genus of flowering plants belonging to the gentian family (Gentianaceae), the tribe Gentianeae, and the monophyletic subtribe Gentianinae.",
  "sid": "rqwzz56w",
- "sk": "taxon",
+ "sk": "group",
  "src": "legacy",
  "stage": "pilot",
  "was": "gentiana",
@@ -15,23 +15,5 @@
   "title": "Gentiana",
   "rev": 1388345057,
   "at": "2026-12-18"
- },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Magnoliopsida",
-  "conf": 94,
-  "family": "Gentianaceae",
-  "gname": "Gentiana Tourn. ex L.",
-  "key": 3170037,
-  "kingdom": "Plantae",
-  "match": "exact",
-  "order": "Gentianales",
-  "phylum": "Tracheophyta",
-  "rank": "GENUS",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
  }
 }

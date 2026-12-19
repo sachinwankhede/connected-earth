@@ -7,7 +7,7 @@
  "ic": "trout",
  "about": "Melanotaenia is a genus of rainbowfish from Australia, Indonesia (West Papua), New Guinea, and nearby smaller islands. As presently recognized, this genus is probably not monophyletic.",
  "sid": "9szp3m2g",
- "sk": "taxon",
+ "sk": "group",
  "src": "legacy",
  "was": "melanotaenia",
  "stage": "pilot",
@@ -15,22 +15,5 @@
   "title": "Melanotaenia",
   "rev": 1380848240,
   "at": "2026-12-18"
- },
- "tax": {
-  "at": "2026-11-04",
-  "conf": 96,
-  "family": "Melanotaeniidae",
-  "gname": "Melanotaenia Gill, 1862",
-  "key": 2411649,
-  "kingdom": "Animalia",
-  "match": "exact",
-  "order": "Atheriniformes",
-  "phylum": "Chordata",
-  "rank": "GENUS",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
  }
 }

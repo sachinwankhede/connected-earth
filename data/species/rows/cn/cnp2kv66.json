@@ -7,7 +7,7 @@
  "ic": "hopper",
  "about": "The Sesarmidae are a family of crabs, previously included in the Grapsidae by many authors. Several species, namely in Geosesarma, Metopaulias, and Sesarma, are true terrestrial crabs.",
  "sid": "cnp2kv66",
- "sk": "taxon",
+ "sk": "group",
  "src": "legacy",
  "was": "sesarmidae",
  "stage": "pilot",
@@ -15,23 +15,5 @@
   "title": "Sesarmidae",
   "rev": 1355289651,
   "at": "2026-12-18"
- },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Malacostraca",
-  "conf": 96,
-  "family": "Sesarmidae",
-  "gname": "Sesarmidae",
-  "key": 9686,
-  "kingdom": "Animalia",
-  "match": "exact",
-  "order": "Decapoda",
-  "phylum": "Arthropoda",
-  "rank": "FAMILY",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
  }
 }

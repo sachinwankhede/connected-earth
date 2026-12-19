@@ -1,6 +1,6 @@
 {
  "latin": "Stipa barbata",
- "name": "Feather grass",
+ "name": "Stipa barbata",
  "tl": 1,
  "wiki": "Stipa barbata",
  "desc": "A tussock grass named among the climax plants of the Syrian Desert. Overgrazing has replaced such plants with grasses of lower feed value.",
@@ -31,6 +31,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Stipa_barbata",
   "at": "2026-12-19"
  }
 }

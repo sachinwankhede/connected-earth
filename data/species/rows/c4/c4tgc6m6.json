@@ -1,6 +1,6 @@
 {
  "latin": "Halocnemum strobilaceum",
- "name": "Saltmarsh glasswort",
+ "name": "Halocnemum strobilaceum",
  "tl": 1,
  "wiki": "Halocnemum strobilaceum",
  "desc": "A salt-tolerant shrub of saline coastal marshes around the Persian Gulf, which binds salty ground at the edge of the tidal flats.",
@@ -31,6 +31,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Halocnemum_strobilaceum",
   "at": "2026-12-19"
  }
 }

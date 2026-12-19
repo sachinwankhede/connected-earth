@@ -1,6 +1,6 @@
 {
  "latin": "Oreoleuciscus potanini",
- "name": "Altai osman and lake fish",
+ "name": "Oreoleuciscus potanini",
  "tl": 3,
  "wiki": "Oreoleuciscus potanini",
  "desc": "A cyprinid fish of Mongolia and Tuva; the Uvs Lake area has about 29 fish species in all, and the osman is the one eaten by people.",
@@ -33,5 +33,10 @@
   "c": "LC",
   "q": "Q433784",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Oreoleuciscus_potanini",
+  "at": "2026-12-19"
  }
 }

@@ -1,6 +1,6 @@
 {
  "latin": "Juniperus polycarpos",
- "name": "Juniper",
+ "name": "Juniperus polycarpos",
  "tl": 1,
  "wiki": "Juniperus polycarpos",
  "desc": "The dominant tree of the reserve in sparse stands at mid altitude. Cinereous vultures nest on the old trees.",
@@ -32,6 +32,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Juniperus_polycarpos",
   "at": "2026-12-19"
  }
 }

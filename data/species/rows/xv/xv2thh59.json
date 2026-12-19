@@ -1,6 +1,6 @@
 {
  "latin": "Barringtonia acutangula",
- "name": "Flooded-forest tree",
+ "name": "Barringtonia acutangula",
  "tl": 1,
  "wiki": "Barringtonia acutangula",
  "desc": "A tree of the seasonally flooded forest that rings the lake and shelters young fish when the water rises.",
@@ -34,5 +34,10 @@
   "c": "LC",
   "q": "Q2248481",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Barringtonia_acutangula",
+  "at": "2026-12-19"
  }
 }

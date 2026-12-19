@@ -1,6 +1,6 @@
 {
  "latin": "Dicranopteris linearis",
- "name": "Forkedfern",
+ "name": "Dicranopteris linearis",
  "tl": 1,
  "wiki": "Dicranopteris linearis",
  "desc": "A tangle-forming fern of forest clearings and openings, recorded in the Gola area. Ferns and herbs are staple foods of the pygmy hippo.",
@@ -33,5 +33,10 @@
   "c": "LC",
   "q": "Q3010111",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Dicranopteris_linearis",
+  "at": "2026-12-19"
  }
 }

@@ -1,6 +1,6 @@
 {
  "latin": "Mysis diluviana",
- "name": "Mysis",
+ "name": "Mysis diluviana",
  "tl": 2,
  "wiki": "Mysis diluviana",
  "desc": "A native shrimp-like crustacean of cold deep water. It eats mainly zooplankton, or algae and detritus when zooplankton is scarce.",
@@ -31,6 +31,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Mysis_diluviana",
   "at": "2026-12-19"
  }
 }

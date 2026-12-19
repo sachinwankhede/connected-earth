@@ -7,7 +7,7 @@
  "ic": "willow",
  "about": "Qualea is a flowering plant genus in the family Vochysiaceae. These plants occur in the Neotropics and their wood makes good timber and firewood and is used in construction.",
  "sid": "qwkgxstg",
- "sk": "taxon",
+ "sk": "group",
  "src": "legacy",
  "stage": "pilot",
  "was": "qualea",
@@ -15,23 +15,5 @@
   "title": "Qualea",
   "rev": 1354837323,
   "at": "2026-12-18"
- },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Magnoliopsida",
-  "conf": 94,
-  "family": "Vochysiaceae",
-  "gname": "Qualea Aubl.",
-  "key": 7288308,
-  "kingdom": "Plantae",
-  "match": "exact",
-  "order": "Myrtales",
-  "phylum": "Tracheophyta",
-  "rank": "GENUS",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
  }
 }

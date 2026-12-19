@@ -1,6 +1,6 @@
 {
  "latin": "Eleocharis dulcis",
- "name": "Spike-rush & sedges",
+ "name": "Eleocharis dulcis",
  "tl": 1,
  "wiki": "Eleocharis dulcis",
  "desc": "Wetland sedge whose bulbs (corms) are eaten by magpie geese in the dry season. It grows in shallow water and mud on the floodplains.",
@@ -34,5 +34,10 @@
   "c": "LC",
   "q": "Q932664",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Eleocharis_dulcis",
+  "at": "2026-12-19"
  }
 }

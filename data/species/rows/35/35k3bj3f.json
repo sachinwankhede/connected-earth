@@ -1,6 +1,6 @@
 {
  "latin": "Mya truncata",
- "name": "Clams & seafloor worms",
+ "name": "Mya truncata",
  "tl": 2,
  "wiki": "Mya truncata",
  "desc": "Filter sinking algae from the seafloor and feed walruses.",
@@ -31,6 +31,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Mya_truncata",
   "at": "2026-12-19"
  }
 }

@@ -1,6 +1,6 @@
 {
  "latin": "Prestoea acuminata",
- "name": "Sierra palm",
+ "name": "Prestoea acuminata",
  "tl": 1,
  "wiki": "Prestoea acuminata",
  "desc": "Dominates the palm forest zone on shallow soils at about 600 m. Its fruit is eaten by birds in the forest.",
@@ -31,6 +31,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Prestoea_acuminata",
   "at": "2026-12-19"
  }
 }

@@ -7,7 +7,7 @@
  "ic": "hopper",
  "about": "Gammarus is an amphipod crustacean genus in the family Gammaridae. It contains more than 200 described species, making it one of the most species-rich genera of crustaceans.",
  "sid": "w6pgppq9",
- "sk": "taxon",
+ "sk": "group",
  "src": "legacy",
  "stage": "pilot",
  "was": "gammarus",
@@ -15,22 +15,5 @@
   "title": "Gammarus",
   "rev": 1382511513,
   "at": "2026-12-18"
- },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Malacostraca",
-  "family": "Gammaridae",
-  "gname": "Gammarus Fabricius, 1775",
-  "key": 2218440,
-  "kingdom": "Animalia",
-  "match": "name-search",
-  "order": "Amphipoda",
-  "phylum": "Arthropoda",
-  "rank": "GENUS",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
  }
 }

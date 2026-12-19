@@ -1,6 +1,6 @@
 {
  "latin": "Cynips quercusfolii",
- "name": "Oak leaf gall wasp",
+ "name": "Cynips quercusfolii",
  "tl": 2,
  "wiki": "Cynips quercusfolii",
  "desc": "A tiny wasp whose larvae develop inside round galls on the underside of oak leaves.",
@@ -31,6 +31,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Cynips_quercusfolii",
   "at": "2026-12-19"
  }
 }

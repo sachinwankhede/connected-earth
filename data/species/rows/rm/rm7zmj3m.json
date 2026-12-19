@@ -7,7 +7,7 @@
  "ic": "hopper",
  "about": "Amphipoda () is an order of malacostracan crustaceans characterized by sessile eyes and the absence of a carapace.",
  "sid": "rm7zmj3m",
- "sk": "taxon",
+ "sk": "group",
  "src": "legacy",
  "was": "amphipoda",
  "stage": "pilot",
@@ -15,22 +15,5 @@
   "title": "Amphipoda",
   "rev": 1390737545,
   "at": "2026-12-18"
- },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Malacostraca",
-  "conf": 96,
-  "gname": "Amphipoda",
-  "key": 1231,
-  "kingdom": "Animalia",
-  "match": "exact",
-  "order": "Amphipoda",
-  "phylum": "Arthropoda",
-  "rank": "ORDER",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
  }
 }

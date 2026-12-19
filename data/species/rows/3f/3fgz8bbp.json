@@ -1,6 +1,6 @@
 {
  "latin": "Irvingia gabonensis",
- "name": "Wild mango trees",
+ "name": "Irvingia gabonensis",
  "tl": 1,
  "wiki": "Irvingia gabonensis",
  "desc": "A large-seeded forest tree of the Congo Basin; its fruit is a food for forest animals, and elephants help carry its seeds.",
@@ -33,5 +33,10 @@
   "c": "NT",
   "q": "Q868844",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Irvingia_gabonensis",
+  "at": "2026-12-19"
  }
 }

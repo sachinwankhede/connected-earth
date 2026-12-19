@@ -1,6 +1,6 @@
 {
  "latin": "Boswellia elongata",
- "name": "Socotra frankincense",
+ "name": "Boswellia elongata",
  "tl": 1,
  "wiki": "Boswellia elongata",
  "desc": "A resin tree found only on Socotra, growing in dry forest and shrubland. It is listed as Endangered.",
@@ -33,5 +33,10 @@
   "c": "EN",
   "q": "Q4948345",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Boswellia_elongata",
+  "at": "2026-12-19"
  }
 }

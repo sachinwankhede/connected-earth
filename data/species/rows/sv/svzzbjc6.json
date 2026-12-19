@@ -8,7 +8,7 @@
  "badge": "Foundation species",
  "about": "Triodia is a large genus of hummock grass endemic to Australia. The species of this genus are known by the common name spinifex, although they are not a part of the coastal genus Spinifex.",
  "sid": "svzzbjc6",
- "sk": "taxon",
+ "sk": "group",
  "src": "legacy",
  "stage": "pilot",
  "was": "triodia",
@@ -16,23 +16,5 @@
   "title": "Triodia (plant)",
   "rev": 1275111600,
   "at": "2026-12-18"
- },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Liliopsida",
-  "conf": 96,
-  "family": "Poaceae",
-  "gname": "Triodia R.Br.",
-  "key": 2702695,
-  "kingdom": "Plantae",
-  "match": "exact",
-  "order": "Poales",
-  "phylum": "Tracheophyta",
-  "rank": "GENUS",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
  }
 }

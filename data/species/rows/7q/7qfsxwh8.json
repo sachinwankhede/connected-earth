@@ -1,6 +1,6 @@
 {
  "latin": "Vitis vinifera",
- "name": "Grape vine",
+ "name": "Vitis vinifera",
  "tl": 1,
  "wiki": "Common grape vine",
  "desc": "Wild and grown vines on the sunny shores. GloBI records link its fruit to foxes, bears, martens and dormice.",
@@ -33,5 +33,10 @@
   "c": "LC",
   "q": "Q30046",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Vitis_vinifera",
+  "at": "2026-12-19"
  }
 }

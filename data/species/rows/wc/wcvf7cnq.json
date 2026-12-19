@@ -1,6 +1,6 @@
 {
  "latin": "Festuca rubra",
- "name": "Meadow grasses and herbs",
+ "name": "Festuca rubra",
  "tl": 1,
  "wiki": "Festuca rubra",
  "desc": "Grasses and flowers of glades and mountain meadows, grazed by deer and bison.",
@@ -31,6 +31,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Festuca_rubra",
   "at": "2026-12-19"
  }
 }

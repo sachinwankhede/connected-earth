@@ -1,6 +1,6 @@
 {
  "latin": "Asota alienata",
- "name": "Tiger moth",
+ "name": "Asota alienata",
  "tl": 2,
  "wiki": "Asota alienata",
  "desc": "A moth recorded on Santo. Caterpillars of this genus are known to feed on fig leaves, and adults are prey for bats and birds.",
@@ -31,6 +31,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Asota_alienata",
   "at": "2026-12-19"
  }
 }

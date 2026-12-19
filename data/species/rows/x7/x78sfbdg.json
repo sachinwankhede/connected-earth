@@ -1,6 +1,6 @@
 {
  "latin": "Festuca gracillima",
- "name": "Coirón fescue",
+ "name": "Festuca gracillima",
  "tl": 1,
  "wiki": "Festuca gracillima",
  "desc": "The main grass of the Patagonian steppe, tolerant of wind and harsh weather; grazed by guanaco, hares and geese.",
@@ -32,6 +32,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Festuca_gracillima",
   "at": "2026-12-19"
  }
 }

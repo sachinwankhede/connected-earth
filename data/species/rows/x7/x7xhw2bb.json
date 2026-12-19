@@ -8,7 +8,7 @@
  "badge": "Keystone species",
  "about": "Pomacea is a genus of freshwater snails with gills and an operculum, aquatic gastropod mollusks in the family Ampullariidae, the apple snails.",
  "sid": "x7xhw2bb",
- "sk": "taxon",
+ "sk": "group",
  "src": "legacy",
  "was": "pomacea",
  "stage": "pilot",
@@ -16,23 +16,5 @@
   "title": "Pomacea",
   "rev": 1356721015,
   "at": "2026-12-18"
- },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Gastropoda",
-  "conf": 95,
-  "family": "Ampullariidae",
-  "gname": "Pomacea Perry, 1810",
-  "key": 2292578,
-  "kingdom": "Animalia",
-  "match": "higher-rank",
-  "order": "Architaenioglossa",
-  "phylum": "Mollusca",
-  "rank": "GENUS",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
  }
 }

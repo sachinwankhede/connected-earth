@@ -1,6 +1,6 @@
 {
  "latin": "Tettigonia caudata",
- "name": "Bush-cricket",
+ "name": "Tettigonia caudata",
  "tl": 2,
  "wiki": "Tettigonia caudata",
  "desc": "A large bush-cricket of dry shrubby ground. It chews leaves and some other insects and feeds lizards and bats.",
@@ -31,6 +31,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Tettigonia_caudata",
   "at": "2026-12-19"
  }
 }

@@ -7,7 +7,7 @@
  "ic": "trout",
  "about": "Cyprinidae is a family of medium-to-large, mostly pelagic, freshwater ray-finned fishes commonly referred to as the carp family including the true carps, barbs, and barbels, among others.",
  "sid": "vgf99mq6",
- "sk": "taxon",
+ "sk": "group",
  "src": "legacy",
  "was": "cyprinidae",
  "stage": "pilot",
@@ -15,21 +15,5 @@
   "title": "Cyprinidae",
   "rev": 1388848057,
   "at": "2026-12-18"
- },
- "tax": {
-  "at": "2026-11-04",
-  "family": "Cyprinidae",
-  "gname": "Cyprinidae",
-  "key": 7336,
-  "kingdom": "Animalia",
-  "match": "name-search",
-  "order": "Cypriniformes",
-  "phylum": "Chordata",
-  "rank": "FAMILY",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
  }
 }

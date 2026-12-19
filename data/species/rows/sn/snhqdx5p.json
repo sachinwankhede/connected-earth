@@ -1,6 +1,6 @@
 {
  "latin": "Prunus bucharica",
- "name": "Bukhara almond",
+ "name": "Prunus bucharica",
  "tl": 1,
  "wiki": "Prunus bucharica",
  "desc": "A wild almond of the Central Asian foothills that grows at roughly 1,000 to 1,800 m. The cinereous vulture nests in Bukhara almond trees in this range, per the Key Biodiversity Areas factsheet.",
@@ -31,6 +31,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Prunus_bucharica",
   "at": "2026-12-19"
  }
 }

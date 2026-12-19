@@ -1,6 +1,6 @@
 {
  "latin": "Euterpe edulis",
- "name": "Juçara palm",
+ "name": "Euterpe edulis",
  "tl": 1,
  "wiki": "Euterpe edulis",
  "desc": "An Atlantic Forest palm harvested for heart of palm until it became uncommon. Its fruits are a food for forest birds and mammals.",
@@ -32,6 +32,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Euterpe_edulis",
   "at": "2026-12-19"
  }
 }

@@ -4,7 +4,7 @@
  "desc": "",
  "ic": "snake",
  "latin": "Kinyongia tavetana",
- "name": "Dwarf Fischer's Chameleon",
+ "name": "Kinyongia tavetana",
  "sid": "xjj2zbgv",
  "sk": "taxon",
  "src": "addspecies",
@@ -34,5 +34,10 @@
   "c": "NT",
   "q": "Q232867",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Kinyongia_tavetana",
+  "at": "2026-12-19"
  }
 }

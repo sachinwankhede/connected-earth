@@ -1,6 +1,6 @@
 {
  "latin": "Calanus finmarchicus",
- "name": "Copepods",
+ "name": "Calanus finmarchicus",
  "tl": 2,
  "wiki": "Calanus finmarchicus",
  "desc": "Small crustaceans that graze phytoplankton in the Gulf of Maine and are food for herring.",
@@ -31,6 +31,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Calanus_finmarchicus",
   "at": "2026-12-19"
  }
 }

@@ -7,7 +7,7 @@
  "ic": "shell",
  "about": "Bivalvia () or bivalves, in previous centuries referred to as the Lamellibranchiata and Pelecypoda, is a class of aquatic molluscs (marine and freshwater) that have laterally compressed soft bodies…",
  "sid": "rvqfbz56",
- "sk": "taxon",
+ "sk": "group",
  "src": "legacy",
  "was": "bivalvia",
  "stage": "pilot",
@@ -15,21 +15,5 @@
   "title": "Bivalvia",
   "rev": 1388904710,
   "at": "2026-12-18"
- },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Bivalvia",
-  "conf": 96,
-  "gname": "Bivalvia",
-  "key": 137,
-  "kingdom": "Animalia",
-  "match": "exact",
-  "phylum": "Mollusca",
-  "rank": "CLASS",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
  }
 }

@@ -7,7 +7,7 @@
  "ic": "trout",
  "about": "Stolephorus is a genus of ray-finned fish in the family Engraulidae.",
  "sid": "gcnvcd64",
- "sk": "taxon",
+ "sk": "group",
  "src": "legacy",
  "was": "stolephorus",
  "stage": "pilot",
@@ -15,22 +15,5 @@
   "title": "Stolephorus",
   "rev": 1386046990,
   "at": "2026-12-18"
- },
- "tax": {
-  "at": "2026-11-04",
-  "conf": 96,
-  "family": "Engraulidae",
-  "gname": "Stolephorus Lacepède, 1803",
-  "key": 2401116,
-  "kingdom": "Animalia",
-  "match": "exact",
-  "order": "Clupeiformes",
-  "phylum": "Chordata",
-  "rank": "GENUS",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
  }
 }
