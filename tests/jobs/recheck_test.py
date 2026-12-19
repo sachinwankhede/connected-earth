@@ -107,13 +107,15 @@ class NameSources(unittest.TestCase):   # #1799: where is a name shown?
     def test_a_redirect_or_a_wikidata_name_is_a_source_and_the_rest_is_left(self):
         listed = {'a': {'name': 'Bastard oak', 'page': 'Quercus sinuata'}, 'b': {'name': 'Mexican juniper', 'page': 'Juniperus ashei'}, 'c': {'name': 'Fir and juniper', 'page': 'Abies spectabilis'}, 'd': {'name': 'Elsewhere', 'page': 'Quercus sinuata'}}
         def get(url):
+            if 'prop=extracts' in url: return {'query': {'pages': {'1': {'title': 'Abies spectabilis', 'extract': 'The tree is also called Fir and juniper in some books.'}}}}
+            if 'vernacularNames' in url: return {'results': [{'language': 'eng', 'vernacularName': 'Elsewhere'}]}
             if 'prop=pageprops' in url: return {'query': {'pages': {'1': {'title': 'Juniperus ashei', 'pageprops': {'wikibase_item': 'Q9'}}, '2': {'title': 'Abies spectabilis', 'pageprops': {'wikibase_item': 'Q8'}}}}}
             if 'wbgetentities' in url: return {'entities': {'Q9': {'aliases': {'en': [{'value': 'Mexican Juniper'}]}}, 'Q8': {'claims': {'P1843': [{'mainsnak': {'datavalue': {'value': {'language': 'en', 'text': 'Himalayan fir'}}}}]}}}}
             return {'query': {'redirects': [{'from': 'Bastard oak', 'to': 'Quercus sinuata'}, {'from': 'Elsewhere', 'to': 'Other page'}]}}
-        found, left = rc.name_sources('.', get, listed=listed)
-        self.assertEqual({k: v['src'] for k, v in found.items()}, {'a': 'wikipedia-redirect', 'b': 'wikidata'})
+        found, left = rc.name_sources('.', get, listed=listed, rows={'d': {'tax': {'key': 7}}})
+        self.assertEqual({k: v['src'] for k, v in found.items()}, {'a': 'wikipedia-redirect', 'b': 'wikidata', 'c': 'wikipedia-page', 'd': 'gbif'})
         self.assertEqual(found['a']['link'], 'https://en.wikipedia.org/w/index.php?title=Bastard_oak&redirect=no'); self.assertEqual(found['b']['link'], 'https://www.wikidata.org/wiki/Q9')
-        self.assertEqual(sorted(left), ['c', 'd'])   # a redirect to some other page, and a name no record shows
+        self.assertEqual(found['d']['link'], 'https://www.gbif.org/species/7'); self.assertEqual(left, {})
 
 class RetireConservation(unittest.TestCase):   # #1802 stage 3b
     def _root(self, row_cons, asked=('abc',)):
