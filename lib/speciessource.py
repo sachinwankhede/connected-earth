@@ -6,6 +6,7 @@ Old values have neither yet: the two limits below are today's counts and only fa
 import json, os, urllib.parse
 
 ABOUT_UNSTAMPED_LIMIT = 326   # titles in about.json (species and place names) with no revision recorded (18 Dec, #1662): a ratchet, lowered as the re-check job (#1792) records them; a new sentence always has one
+NAME_UNSOURCED_LIMIT = 4015   # species rows (taxa) with a name and no `nameFrom` (19 Dec, #1802 stage 4): the same ratchet; the name-source job (jobs/recheck.py namefrom) sets it for each row and the limit goes to 0 when it has run
 CONSERVATION_UNDATED_LIMIT = 12   # conservation entries with no `at` (18 Dec, #1662): the same ratchet
 
 def path(root): return os.path.join(root, 'data', 'species', 'about_source.json')
@@ -50,6 +51,11 @@ def row_errors(root):
     errs = []; stamps = _load(root, 'data', 'species', 'about_source.json') or {}
     for f in sorted(glob.glob(os.path.join(root, 'data', 'species', 'rows', '*', '*.json'))):
         with open(f, encoding='utf-8') as h: r = json.load(h)
+        nf = r.get('nameFrom')
+        if nf is not None:   # where the name is shown (#1799): a followable link and a day; a name taken from the page title must be the row's own page title
+            nid = r.get('sid') or os.path.basename(f)[:-5]; norm = lambda t: ' '.join((t or '').replace('_', ' ').split()).lower()
+            if not isinstance(nf, dict) or not str(nf.get('link') or '').startswith('https://') or not re.match(r'^\d{4}-\d\d-\d\d$', str(nf.get('at'))): errs.append('%s: nameFrom needs a link and a day' % nid)
+            elif nf.get('src') == 'wikipedia-title' and (norm(r.get('name')) != norm(r.get('wiki')) or norm(urllib.parse.unquote(nf['link'].rsplit('/', 1)[-1])) != norm(r.get('wiki'))): errs.append('%s: nameFrom says the name is its Wikipedia page title, but the name is %r and the page %r' % (nid, r.get('name'), r.get('wiki')))
         a = r.get('aboutFrom')
         if a is None:   # a sentence read from a stamped page must say where it came from; the species job step `recheck.py fill` sets it (#1813)
             st = stamps.get(r.get('wiki')) or {}
@@ -71,8 +77,13 @@ def file_errors(root):
     if not os.path.isdir(os.path.join(d, 'rows')): return []   # a tree without rows is a test fixture in the older one-file shape
     return ['data/species/%s is not a known file: a fact about one species goes in its row (data/species/rows), not in a shared file (#1802)' % n for n in sorted(os.listdir(d)) if n not in SPECIES_FILES | RETIRING]
 
+def name_unsourced(root):
+    import species as _s
+    return sum(1 for r in _s.table(root).values() if r.get('sk') == 'taxon' and r.get('name') and not r.get('nameFrom'))
+
 def check(root):
-    a, c = counts(root); errs = row_errors(root) + file_errors(root)
+    a, c = counts(root); errs = row_errors(root) + file_errors(root); u = name_unsourced(root)
+    if u > NAME_UNSOURCED_LIMIT: errs.append('%d species names have no record of where they are shown, over the limit of %d (#1802): the job that wrote the name must set `nameFrom` (jobs/recheck.py namefrom)' % (u, NAME_UNSOURCED_LIMIT))
     if a > ABOUT_UNSTAMPED_LIMIT: errs.append('%d species sentences have no Wikipedia revision recorded, over the limit of %d (#1662): the job that wrote them must call lib/speciessource.stamp' % (a, ABOUT_UNSTAMPED_LIMIT))
     if c > CONSERVATION_UNDATED_LIMIT: errs.append('%d conservation entries have no date, over the limit of %d (#1662): the job that wrote them must set `at`' % (c, CONSERVATION_UNDATED_LIMIT))
     return errs
