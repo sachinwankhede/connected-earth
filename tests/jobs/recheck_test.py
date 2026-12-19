@@ -93,6 +93,19 @@ class FillCons(unittest.TestCase):   # #1802 stage 3
         c = {'c': 'LC', 'q': 'Q1', 'at': '2026-12-18'}
         rows = {'a': {'sid': 'a', 'sk': 'taxon'}, 'b': {'sid': 'b', 'sk': 'taxon', 'cons': c}, 'g': {'sid': 'g', 'sk': 'group', 'cons': c}, 'd': {'sid': 'd', 'sk': 'taxon'}}
         self.assertEqual(rc.fill_cons('.', dry=True, rows=rows, cons={'a': c, 'b': c}), (2, 1))   # a is set, g (a group) is cleared; d has no status
+        rows['d']['cons'] = {'none': True, 'at': '2026-12-19'}
+        self.assertEqual(rc.fill_cons('.', dry=True, rows=rows, cons={'a': c, 'b': c}), (2, 1))   # "asked, no status" is left alone
+
+    def test_unasked_taxa_are_asked_and_the_row_gets_a_status_or_none(self):
+        import rows_test as RT, species
+        d = tempfile.mkdtemp(); RT.build(d); tab = species.table(d)
+        RT.w(d, 'data/species/rows/ss/ss00-x.json', dict(RT.row('ss00-x', 'Aardwolf', 'Aardwolf', latin='Proteles cristatus', tl=3)), indent=1)
+        RT.w(d, 'data/species/rows/ss/ss01-x.json', dict(RT.row('ss01-x', 'Serviceberry', 'Amelanchier', latin='Amelanchier alnifolia', tl=1)), indent=1)
+        ask = lambda names: [bind('Proteles cristatus', 'Q211005', 'Q1')]
+        c, ids = rc.ask_unasked(d, ask, '2026-12-19', 0, True, pause=0); self.assertEqual(c['status'] + c['none'], len(ids)); self.assertNotIn('cons', species.table(d)['ss00-x'])   # a dry run writes nothing
+        c, ids = rc.ask_unasked(d, ask, '2026-12-19', 0, False, pause=0); t = species.table(d)
+        self.assertEqual(t['ss00-x']['cons'], {'c': 'LC', 'q': 'Q1', 'at': '2026-12-19'}); self.assertEqual(t['ss01-x']['cons'], {'none': True, 'at': '2026-12-19'})
+        self.assertEqual(rc.ask_unasked(d, ask, '2026-12-20', 0, False, pause=0)[1], [])   # asked once: not asked again
 
 class RetireTaxonomy(unittest.TestCase):   # #1802 stage 2d
     def _root(self, row_tax):

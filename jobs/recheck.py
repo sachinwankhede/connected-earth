@@ -130,6 +130,23 @@ def fill_tax(root, dry=True, rows=None, tax=None):
             if res is not None and getattr(res, 'get', lambda k, d=None: d)('status') not in ('updated', 'ok', 'unchanged', None): print('  refused', sid, res)
     return changed, missing
 
+def ask_unasked(root, ask, today, limit=0, dry=True, pause=2):
+    """Asks Wikidata about each taxon row that has no `cons` yet (the 2,177 that conservation_asked.json lists, #1802 stage 3) and records the answer in the row: the status, or {none, at}. ask(latin names) -> SPARQL bindings or None. Returns (counts, ids)."""
+    import species, conservation as cv, rows as rowlib
+    w = rowlib.Rows(root); todo = [s for s, r in sorted(w.tab.items()) if r.get('sk') == 'taxon' and not r.get('cons')]
+    if limit: todo = todo[:limit]
+    counts = {'status': 0, 'none': 0, 'no answer': 0}
+    for i in range(0, len(todo), 150):
+        b = todo[i:i + 150]; got = ask([w.tab[s].get('latin') or w.tab[s]['name'] for s in b])
+        if got is None: counts['no answer'] += len(b); continue
+        found = cv.parse(got)
+        for s in b:
+            now = found.get((w.tab[s].get('latin') or w.tab[s]['name']).lower())
+            counts['status' if now else 'none'] += 1
+            if not dry: w.update(s, {'cons': dict(now, at=today) if now else {'none': True, 'at': today}})
+        time.sleep(pause)
+    return counts, todo
+
 def fill_cons(root, dry=True, rows=None, cons=None):
     """Makes each species row's `cons` equal to `cons` {sid: {c, q, at}} (the conservation file, or the conservation job's result; #1802 stage 3; no network): sets it, and clears one that is gone. Returns (changed, taxon rows with no status)."""
     import rows as rowlib
@@ -140,7 +157,7 @@ def fill_cons(root, dry=True, rows=None, cons=None):
         want = cons.get(sid) if r.get('sk') == 'taxon' else None
         if not want:
             if r.get('sk') == 'taxon': missing += 1
-            if r.get('cons'):
+            if r.get('cons') and not r['cons'].get('none'):   # a status that is gone is cleared; "asked, no status" stays
                 changed += 1
                 if not dry and writer: writer.update(sid, {'cons': None})
             continue
@@ -169,6 +186,8 @@ def main(argv):
         import wm; counts, ex = recheck_about(root, wm.get, today, mx, dry)
     elif mode == 'fill':
         c, n, e = fill_about_from(root, dry); print('about source in rows%s: %d rows set, %d with no revision yet, %d with no sentence' % (' (dry run, nothing written)' if dry else '', c, n, e)); return 0
+    elif mode == 'consasked':
+        import conservation as cv; counts, ids = ask_unasked(root, lambda names: cv.sparql(cv.query(names)), today, mx, dry); print('conservation asked%s: %s' % (' (dry run, nothing written)' if dry else '', counts)); return 0
     elif mode == 'fillcons':
         c, m = fill_cons(root, dry); print('conservation in rows%s: %d rows set, %d species rows with no status' % (' (dry run, nothing written)' if dry else '', c, m)); return 0
     elif mode == 'retire':
