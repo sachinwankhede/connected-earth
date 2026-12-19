@@ -241,8 +241,9 @@ def fill_name_from(root, get, today, limit=0, dry=True):
     return n, left
 
 def rename_unsourced(root, get, today, limit=0, dry=True):
-    """The names no record shows (name_sources `left`, #1799) get their source from the species' own Wikipedia page title: a name equal to the title is shown by it (link: the page); a name that differs is renamed to the title when the title is an English name (not the Latin one) and the row is a species, and the old name stays findable (lib/rows.py). Everything else is held and listed.
-    Returns (changed [(sid, old, new)], held {sid: (name, reason)}); reasons: latin-title (the page is titled by the Latin name), not-species (a genus, a group or a row with no species match), no-page, refused."""
+    """The names no record shows (what fill_name_from leaves, #1799) are shown by the species' own Wikipedia page title (owner 19 Dec: "go ahead" on the Latin-name option): a species whose page is titled by its Latin name takes that name, the old name stays findable (lib/rows.py), and its source is the page.
+    A genus or higher row becomes a group row (the owner's rule: a descriptive name describes a group). Everything else is held and listed: not-species (a row that cannot become a group: the reason is printed), other-title (the title is neither the name nor the row's Latin name: the Latin name is out of date, a taxonomy rename's job), no-page, refused.
+    Returns (changed [(sid, old, new)], held {sid: (name, reason)})."""
     import rows as rowlib
     w = rowlib.Rows(root); listed = unsourced_names(root, w.tab); found, left = name_sources(root, get, limit, rows=w.tab, listed=listed); norm = lambda t: ' '.join((t or '').replace('_', ' ').split()).lower()
     ids = sorted(left); title = {}
@@ -257,14 +258,16 @@ def rename_unsourced(root, get, today, limit=0, dry=True):
         r = w.tab.get(sid) or {}; name = left[sid]; t = title.get(sid)
         if not r or r.get('name') != name: continue   # changed since
         if not t: held[sid] = (name, 'no-page'); continue
-        link = 'https://en.wikipedia.org/wiki/' + urllib.parse.quote(t.replace(' ', '_')); src = {'src': 'wikipedia-title', 'link': link, 'at': today}
-        if norm(t) == norm(name): ch = {'nameFrom': src}
-        elif r.get('sk') != 'taxon' or (r.get('tax') or {}).get('rank') != 'SPECIES': held[sid] = (name, 'not-species'); continue
-        elif norm(t) == norm(r.get('latin')): held[sid] = (name, 'latin-title'); continue
-        else: ch = {'name': t, 'nameFrom': src}
+        if r.get('sk') != 'taxon' or (r.get('tax') or {}).get('rank') != 'SPECIES':   # a genus, family, order or class row with a descriptive name is a group row (owner's rule, #1600): its name describes a group and needs no source
+            res = w.update(sid, {'sk': 'group'}, dry=dry) if r.get('sk') == 'taxon' else {'status': 'refused'}
+            if (res or {}).get('status') == 'refused': held[sid] = (name, 'not-species: ' + str(((res or {}).get('errors') or ['refused'])[0])[:90])
+            else: changed.append((sid, name, name + ' (now a group row)'))
+            continue
+        if norm(t) != norm(r.get('latin')): held[sid] = (name, 'other-title'); continue
+        ch = {'name': t, 'nameFrom': {'src': 'wikipedia-title', 'link': 'https://en.wikipedia.org/wiki/' + urllib.parse.quote(t.replace(' ', '_')), 'at': today}}
         res = w.update(sid, ch, dry=dry)
         if (res or {}).get('status') == 'refused': held[sid] = (name, 'refused'); continue
-        changed.append((sid, name, ch.get('name', name)))
+        changed.append((sid, name, t))
     return changed, held
 
 def main(argv):
