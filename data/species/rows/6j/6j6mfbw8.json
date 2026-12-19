@@ -28,5 +28,10 @@
   "phylum": "Echinodermata",
   "rank": "SPECIES",
   "src": "gbif"
+ },
+ "cons": {
+  "c": "CR",
+  "q": "Q1857023",
+  "at": "2026-12-18"
  }
 }
