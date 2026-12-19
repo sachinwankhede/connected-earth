@@ -136,6 +136,7 @@ def build_row(cand, sid, about, now=None):
         row['cat'] = cand.get('cat'); row['ic'] = row['ic'] or ({'decomp': 'decomp'}.get(cand.get('cat')))
     else: row['ic'] = row['ic'] or ICON_BY_TL.get(row['tl'])
     if cand.get('badge'): row['badge'] = cand['badge']
+    if not cand.get('name'): row['nameFrom'] = {'src': 'wikipedia-title', 'link': 'https://en.wikipedia.org/wiki/' + urllib.parse.quote(cand['wiki'].replace(' ', '_')), 'at': _dayiso(now)}   # the name is the page's own title: that is its source (#1799); a name passed in by hand has to be shown by a record, the recheck finds where
     return {k: v for k, v in row.items() if v is not None}
 
 
