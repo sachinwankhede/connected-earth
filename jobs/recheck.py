@@ -217,6 +217,19 @@ def name_sources(root, get, limit=0, rows=None, listed=None):
             found[sid] = {'src': 'gbif', 'link': 'https://www.gbif.org/species/%s' % key, 'name': listed[sid]['name']}
     return found, {x: listed[x]['name'] for x in todo if x not in found}
 
+def fill_name_from(root, get, today, limit=0, dry=True):
+    """Records where each name is shown, as the row's `nameFrom` {src, link, at} (#1799), for the names in data/audit/name_recheck.json that a record shows (name_sources). Only that field changes. Returns (set, left)."""
+    import rows as rowlib
+    found, left = name_sources(root, get, limit); w = rowlib.Rows(root); n = 0
+    for sid, v in sorted(found.items()):
+        r = w.tab.get(sid) or {}; want = {'src': v['src'], 'link': v['link'], 'at': today}
+        if not r or r.get('name') != v['name'] or (r.get('nameFrom') or {}).get('link') == want['link']: continue   # the name changed since, or already recorded
+        n += 1
+        if not dry:
+            res = w.update(sid, {'nameFrom': want})
+            if res is not None and getattr(res, 'get', lambda k, d=None: d)('status') not in ('updated', 'ok', 'unchanged', None): print('  refused', sid, res)
+    return n, left
+
 def main(argv):
     args = [a for a in argv if not a.startswith('--')]; dry = '--dry' in argv
     mx = int(argv[argv.index('--max') + 1]) if '--max' in argv else 0; mode = args[0] if args else ''
@@ -227,6 +240,8 @@ def main(argv):
         c, n, e = fill_about_from(root, dry); print('about source in rows%s: %d rows set, %d with no revision yet, %d with no sentence' % (' (dry run, nothing written)' if dry else '', c, n, e)); return 0
     elif mode == 'retirecons':
         n, bad = retire_conservation(root, dry); print('conservation files%s: %d entries, %d not in their row' % (' (dry run, nothing removed)' if dry else ' removed', n, len(bad))); [print('  differs', x) for x in bad[:20]]; return 1 if bad else 0
+    elif mode == 'namefrom':
+        import wm; n, left = fill_name_from(root, wm.get, today, mx, dry); print('name sources in rows%s: %d rows set, %d names shown by no record' % (' (dry run, nothing written)' if dry else '', n, len(left))); return 0
     elif mode == 'names':
         import wm; found, left = name_sources(root, wm.get, mx); by = {}
         for v in found.values(): by[v['src']] = by.get(v['src'], 0) + 1
