@@ -76,6 +76,7 @@ jobs:
           code=$?
           if [ $code -ne 0 ]; then
             grep -h "panel missing" test.log | head -2 | while IFS= read -r l; do echo "::error::${l:0:900}"; done
+            grep -hE "^\[(watch|helper)\]" test.log | head -20 | while IFS= read -r l; do echo "::error::${l:0:600}"; done   # #1821: the stalled step is named in test.log by helper.mjs; show it
             grep -E "^\s*not ok" test.log | head -30 | while IFS= read -r l; do echo "::error::${l:0:180}"; done
             grep -E "^\s*(not ok|error:|message:|name:)|Error|Timeout" -A3 test.log | head -40 | while IFS= read -r l; do echo "::error::${l:0:180}"; done
           fi
