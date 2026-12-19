@@ -517,3 +517,5 @@ Done 10 Nov: #591 (#596); #303 and #558 were already done and closed; #406 step 
 - **18 Dec, #1813:** `data-updatespecies` runs `jobs/recheck.py fill` after the writers (before Validate), so every species job leaves `aboutFrom` set; the data check now fails a species row with a sentence from a stamped page and no `aboutFrom` (0 rows today). Workflow change: owner-merged.
 
 - **18 Dec, #1802 stage 2a (taxonomy):** a species row may carry `tax` (the GBIF match and lineage, same fields as `taxonomy.json`); `jobs/recheck.py filltax` copies it (no network; also run by `data-updatespecies` after the writers); the data check fails a `tax` that differs from `taxonomy.json` while both exist. Next: writers write the row (2b), readers switch (2c), `taxonomy.json` retired (2d).
+
+- **18 Dec, #1794 refetch:** the owner asked to fetch the 6 differing outlines again. `data-outlines` input `refetch=yes` with `ids` clears those outlines (only ids in `data/audit/outline_recheck.json`) and the normal fetch then brings the new shape with its exact id/page.

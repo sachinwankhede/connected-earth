@@ -9,6 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       ids: { description: "Place ids, space-separated. Blank = every US park without an outline", default: "" }
+      refetch: { description: "yes = the ids given (only outlines listed in data/audit/outline_recheck.json) are cleared and fetched again, new shape and exact id together (#1794)", default: "no" }
       backfill: { description: "yes = instead of fetching missing outlines, store the exact source id (oid) of OpenStreetMap and Wikidata outlines that have none (#1794); outlines that differ are only listed", default: "no" }
       max: { description: "backfill: at most this many outlines a run", default: "200" }
 permissions:
@@ -35,6 +36,9 @@ jobs:
         with: { node-version: 22, cache: npm }
       - if: steps.open.outputs.n == '0'
         run: npm ci
+      - name: Clear the listed outlines so they are fetched again (refetch)
+        if: steps.open.outputs.n == '0' && github.event.inputs.refetch == 'yes' && github.event.inputs.ids != ''
+        run: python3 jobs/outlineids.py refetch ${{ github.event.inputs.ids }}
       - name: Store the exact source ids of old outlines (backfill)
         if: steps.open.outputs.n == '0' && github.event.inputs.backfill == 'yes'
         run: python3 jobs/outlineids.py backfill --max "${{ github.event.inputs.max || '200' }}" | tee outlines_backfill.log

@@ -83,7 +83,24 @@ def backfill(root, finder, today, dry=True, limit=200):
     return stored, differs, none
 
 
-if __name__ == '__main__' and sys.argv[1:2] == ['backfill']:
+def refetch(root, ids):
+    """Clears the outline file and record of outlines listed in data/audit/outline_recheck.json so the outline job fetches them again (new shape and exact id together). Only ids from that list; returns the ids cleared."""
+    audit = os.path.join(root, 'data', 'audit', 'outline_recheck.json'); listed = json.load(open(audit)) if os.path.exists(audit) else {}
+    recs = orc.OutlineRecords(root); done = []
+    for pid in ids:
+        if pid not in listed: print('  not in the recheck list, skipped:', pid); continue
+        f = os.path.join(root, 'data', 'outlines', pid + '.json')
+        if os.path.exists(f): os.remove(f)
+        recs.recs.pop(pid, None); listed.pop(pid); done.append(pid)
+    recs.commit()
+    if listed: json.dump(listed, open(audit, 'w'), indent=1, sort_keys=True)
+    elif os.path.exists(audit): os.remove(audit)
+    return done
+
+
+if __name__ == '__main__' and sys.argv[1:2] == ['refetch']:
+    print('cleared for a new fetch:', ' '.join(refetch(ROOT, sys.argv[2:])))
+elif __name__ == '__main__' and sys.argv[1:2] == ['backfill']:
     import datetime
     ap = argparse.ArgumentParser(); ap.add_argument('cmd'); ap.add_argument('--dry', action='store_true'); ap.add_argument('--max', type=int, default=200)
     a = ap.parse_args(); st, di, no = backfill(ROOT, bm.outline_for, datetime.date.today().isoformat(), a.dry, a.max)
