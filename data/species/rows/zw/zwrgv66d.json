@@ -1,6 +1,6 @@
 {
  "latin": "Cistus salviifolius",
- "name": "Rockrose scrub",
+ "name": "Cistus salviifolius",
  "tl": 1,
  "wiki": "Cistus salviifolius",
  "desc": "Sage-leaved rockrose, one of many shrubs of the dry scrub, grazed by red deer and other herbivores.",
@@ -31,6 +31,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Cistus_salviifolius",
   "at": "2026-12-19"
  }
 }

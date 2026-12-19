@@ -1,6 +1,6 @@
 {
  "latin": "Brosimum alicastrum",
- "name": "Ramon (breadnut)",
+ "name": "Brosimum alicastrum",
  "tl": 1,
  "wiki": "Brosimum alicastrum",
  "desc": "One of the dominant trees of the Maya forest. Its fruits and seeds feed many animals, and birds and bats help spread the seeds.",
@@ -34,5 +34,10 @@
   "c": "LC",
   "q": "Q990886",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Brosimum_alicastrum",
+  "at": "2026-12-19"
  }
 }

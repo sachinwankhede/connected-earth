@@ -1,6 +1,6 @@
 {
  "latin": "Carex atrata",
- "name": "Alpine sedges and herbs",
+ "name": "Carex atrata",
  "tl": 1,
  "wiki": "Carex atrata",
  "desc": "Sedges and flowering herbs grow in the high meadows and tundra above the trees and feed grazers and seed eaters.",
@@ -31,6 +31,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Carex_atrata",
   "at": "2026-12-19"
  }
 }

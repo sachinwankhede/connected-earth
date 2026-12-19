@@ -7,7 +7,7 @@
  "ic": "mayfly",
  "about": "The Nymphalidae are the largest family of butterflies, with more than 6,000 species distributed throughout most of the world.",
  "sid": "wvxr3dgm",
- "sk": "taxon",
+ "sk": "group",
  "src": "legacy",
  "stage": "pilot",
  "was": "nymphalidae",
@@ -15,23 +15,5 @@
   "title": "Nymphalidae",
   "rev": 1383560400,
   "at": "2026-12-18"
- },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Insecta",
-  "conf": 96,
-  "family": "Nymphalidae",
-  "gname": "Nymphalidae",
-  "key": 7017,
-  "kingdom": "Animalia",
-  "match": "exact",
-  "order": "Lepidoptera",
-  "phylum": "Arthropoda",
-  "rank": "FAMILY",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
  }
 }

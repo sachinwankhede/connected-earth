@@ -7,7 +7,7 @@
  "ic": "grass",
  "about": "Aegilops is a genus of Eurasian and North American plants in the grass family, Poaceae. They are known generally as goatgrasses.",
  "sid": "75vbvrvx",
- "sk": "taxon",
+ "sk": "group",
  "src": "legacy",
  "stage": "pilot",
  "was": "aegilops",
@@ -15,23 +15,5 @@
   "title": "Aegilops",
   "rev": 1366045715,
   "at": "2026-12-18"
- },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Liliopsida",
-  "conf": 92,
-  "family": "Poaceae",
-  "gname": "Aegilops L.",
-  "key": 2703501,
-  "kingdom": "Plantae",
-  "match": "higher-rank",
-  "order": "Poales",
-  "phylum": "Tracheophyta",
-  "rank": "GENUS",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
  }
 }

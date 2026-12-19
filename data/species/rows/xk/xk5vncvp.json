@@ -7,7 +7,7 @@
  "ic": "grass",
  "about": "Andropogon (common names: beard grass, bluestem grass, broomsedge) is a widespread genus of plants in the grass family, native to much of Asia, Africa, and the Americas, as well as Southern Europe…",
  "sid": "xk5vncvp",
- "sk": "taxon",
+ "sk": "group",
  "src": "legacy",
  "stage": "pilot",
  "was": "andropogon",
@@ -15,23 +15,5 @@
   "title": "Andropogon",
   "rev": 1379966297,
   "at": "2026-12-18"
- },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Liliopsida",
-  "conf": 92,
-  "family": "Poaceae",
-  "gname": "Andropogon L.",
-  "key": 2706077,
-  "kingdom": "Plantae",
-  "match": "higher-rank",
-  "order": "Poales",
-  "phylum": "Tracheophyta",
-  "rank": "GENUS",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
  }
 }

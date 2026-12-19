@@ -1,6 +1,6 @@
 {
  "latin": "Rhododendron pseudochrysanthum",
- "name": "Yushan rhododendron",
+ "name": "Rhododendron pseudochrysanthum",
  "tl": 1,
  "wiki": "Rhododendron pseudochrysanthum",
  "desc": "A Taiwanese rhododendron, a shrub of the high mountain zone, whose tough leaves form thickets near the treeline.",
@@ -31,6 +31,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Rhododendron_pseudochrysanthum",
   "at": "2026-12-19"
  }
 }

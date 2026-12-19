@@ -1,6 +1,6 @@
 {
  "latin": "Gentiana septemfida",
- "name": "Alpine wildflowers",
+ "name": "Gentiana septemfida",
  "tl": 1,
  "wiki": "Gentiana septemfida",
  "desc": "Gentians and other flowering herbs, among the best-recorded plants near the park, that colour the summer meadows.",
@@ -31,6 +31,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Gentiana_septemfida",
   "at": "2026-12-19"
  }
 }

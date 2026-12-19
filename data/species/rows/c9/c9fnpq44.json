@@ -1,6 +1,6 @@
 {
  "latin": "Arenga obtusifolia",
- "name": "Arenga palm",
+ "name": "Arenga obtusifolia",
  "tl": 1,
  "wiki": "Arenga obtusifolia",
  "desc": "A fast-growing palm that shades the forest floor and reduces the food available to rhinos, so authorities work to remove it.",
@@ -33,5 +33,10 @@
   "c": "LC",
   "q": "Q12493895",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Arenga_obtusifolia",
+  "at": "2026-12-19"
  }
 }

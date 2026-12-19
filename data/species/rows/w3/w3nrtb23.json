@@ -1,6 +1,6 @@
 {
  "latin": "Cibotium glaucum",
- "name": "Hāpuʻu tree fern",
+ "name": "Cibotium glaucum",
  "tl": 1,
  "wiki": "Cibotium glaucum",
  "desc": "A native tree fern of the wet forest understory, growing slowly to a few metres tall.",
@@ -26,6 +26,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Cibotium_glaucum",
   "at": "2026-12-19"
  }
 }

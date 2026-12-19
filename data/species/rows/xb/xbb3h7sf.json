@@ -1,6 +1,6 @@
 {
  "latin": "Ficus abutilifolia",
- "name": "Rock fig",
+ "name": "Ficus abutilifolia",
  "tl": 1,
  "wiki": "Ficus abutilifolia",
  "desc": "A fig that grows on rocky outcrops near the shore. Its fruit is recorded in the diet of birds such as the bulbul.",
@@ -33,5 +33,10 @@
   "c": "LC",
   "q": "Q15261084",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Ficus_abutilifolia",
+  "at": "2026-12-19"
  }
 }

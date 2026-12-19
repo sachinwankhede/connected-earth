@@ -1,6 +1,6 @@
 {
  "latin": "Hemiargus hanno",
- "name": "Common Blue butterfly",
+ "name": "Hemiargus hanno",
  "tl": 2,
  "wiki": "Hemiargus hanno",
  "desc": "A small butterfly whose caterpillars feed on legumes such as crab's eye. A source of insect food for lizards.",
@@ -31,6 +31,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Hemiargus_hanno",
   "at": "2026-12-19"
  }
 }

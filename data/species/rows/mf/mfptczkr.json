@@ -6,7 +6,7 @@
  "latin": "Heliamphora",
  "name": "Tepui pitcher plants",
  "sid": "mfptczkr",
- "sk": "taxon",
+ "sk": "group",
  "src": "addspecies",
  "stage": "pilot",
  "tl": 1,
@@ -16,23 +16,5 @@
   "title": "Heliamphora",
   "rev": 1384141835,
   "at": "2026-12-18"
- },
- "tax": {
-  "at": "2026-12-12",
-  "class": "Magnoliopsida",
-  "conf": 94,
-  "family": "Sarraceniaceae",
-  "gname": "Heliamphora Benth.",
-  "key": 7263152,
-  "kingdom": "Plantae",
-  "match": "exact",
-  "order": "Ericales",
-  "phylum": "Tracheophyta",
-  "rank": "GENUS",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
  }
 }

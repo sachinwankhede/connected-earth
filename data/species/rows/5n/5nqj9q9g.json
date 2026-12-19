@@ -1,6 +1,6 @@
 {
  "latin": "Calocedrus macrolepis",
- "name": "Calocedrus (cypress) forest",
+ "name": "Calocedrus macrolepis",
  "tl": 1,
  "wiki": "Calocedrus macrolepis",
  "desc": "A stand of these conifers covers about 50 km2 of the park on limestone, and Wikipedia says most of the trees are thought to be 500 to 600 years old.",
@@ -33,5 +33,10 @@
   "c": "NT",
   "q": "Q141100",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Calocedrus_macrolepis",
+  "at": "2026-12-19"
  }
 }

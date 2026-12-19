@@ -1,6 +1,6 @@
 {
  "latin": "Pandanus tectorius",
- "name": "Screw pine",
+ "name": "Pandanus tectorius",
  "tl": 1,
  "wiki": "Pandanus tectorius",
  "desc": "A coastal tree with fruit that flying foxes feed on.",
@@ -33,5 +33,10 @@
   "c": "LC",
   "q": "Q312736",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Pandanus_tectorius",
+  "at": "2026-12-19"
  }
 }

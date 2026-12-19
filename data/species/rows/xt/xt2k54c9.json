@@ -1,6 +1,6 @@
 {
  "latin": "Dendrosenecio keniodendron",
- "name": "Giant groundsel",
+ "name": "Dendrosenecio keniodendron",
  "tl": 1,
  "wiki": "Dendrosenecio keniodendron",
  "desc": "A tree-like rosette plant of the high alpine valleys. Its leaves fold over the central bud at night, keeping it above freezing.",
@@ -34,5 +34,10 @@
   "c": "LC",
   "q": "Q1957585",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Dendrosenecio_keniodendron",
+  "at": "2026-12-19"
  }
 }

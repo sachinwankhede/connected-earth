@@ -1,6 +1,6 @@
 {
  "latin": "Passiflora aurantia",
- "name": "Orange passion flower",
+ "name": "Passiflora aurantia",
  "tl": 1,
  "wiki": "Passiflora aurantia",
  "desc": "A passion-flower vine. GloBI records the eastern red lacewing butterfly feeding on it.",
@@ -31,6 +31,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Passiflora_aurantia",
   "at": "2026-12-19"
  }
 }

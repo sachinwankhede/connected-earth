@@ -1,6 +1,6 @@
 {
  "latin": "Pemphis acidula",
- "name": "Pemphis scrub",
+ "name": "Pemphis acidula",
  "tl": 1,
  "wiki": "Pemphis acidula",
  "desc": "Dense shrub that covers much of the higher, rocky ground of the atoll.",
@@ -33,5 +33,10 @@
   "c": "LC",
   "q": "Q3374608",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Pemphis_acidula",
+  "at": "2026-12-19"
  }
 }

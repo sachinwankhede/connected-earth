@@ -7,7 +7,7 @@
  "ic": "willow",
  "about": "Cryptocarya is a genus of about 360 species of flowering plants in the laurel family, Lauraceae.",
  "sid": "rf955czx",
- "sk": "taxon",
+ "sk": "group",
  "src": "legacy",
  "was": "cryptocarya",
  "stage": "pilot",
@@ -15,23 +15,5 @@
   "title": "Cryptocarya",
   "rev": 1288391055,
   "at": "2026-12-18"
- },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Magnoliopsida",
-  "conf": 94,
-  "family": "Lauraceae",
-  "gname": "Cryptocarya R.Br.",
-  "key": 3011993,
-  "kingdom": "Plantae",
-  "match": "exact",
-  "order": "Laurales",
-  "phylum": "Tracheophyta",
-  "rank": "GENUS",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
  }
 }

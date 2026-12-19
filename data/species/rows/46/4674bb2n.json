@@ -1,6 +1,6 @@
 {
  "latin": "Lonicera hispidula",
- "name": "Pink honeysuckle and",
+ "name": "Lonicera hispidula",
  "tl": 1,
  "wiki": "Lonicera hispidula",
  "desc": "Pink honeysuckle and (Lonicera hispidula): a plant that turns sunlight into food. Recorded 3 times near the park in GBIF.",
@@ -31,6 +31,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Lonicera_hispidula",
   "at": "2026-12-19"
  }
 }

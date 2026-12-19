@@ -1,6 +1,6 @@
 {
  "latin": "Opuntia humifusa",
- "name": "Prickly-pear cactus",
+ "name": "Opuntia humifusa",
  "tl": 1,
  "wiki": "Opuntia humifusa",
  "desc": "Devil's-Tongue (Opuntia humifusa): a plant that turns sunlight into food. Recorded 157 times near the park in GBIF.",
@@ -33,5 +33,10 @@
   "c": "LC",
   "q": "Q134419",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Opuntia_humifusa",
+  "at": "2026-12-19"
  }
 }

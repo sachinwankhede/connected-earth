@@ -1,6 +1,6 @@
 {
  "latin": "Melaleuca viridiflora",
- "name": "Paperbark",
+ "name": "Melaleuca viridiflora",
  "tl": 1,
  "wiki": "Melaleuca viridiflora",
  "desc": "A paperbark tree of wet lowlands and floodplain edges. Its flowers are visited by honeyeaters.",
@@ -33,5 +33,10 @@
   "c": "LC",
   "q": "Q3854088",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Melaleuca_viridiflora",
+  "at": "2026-12-19"
  }
 }

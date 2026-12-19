@@ -1,6 +1,6 @@
 {
  "latin": "Hypericum revolutum",
- "name": "St. John's wort shrubs",
+ "name": "Hypericum revolutum",
  "tl": 1,
  "wiki": "Hypericum revolutum",
  "desc": "An evergreen mountain shrub that the mountain nyala is recorded browsing.",
@@ -33,5 +33,10 @@
   "c": "LC",
   "q": "Q3144139",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Hypericum_revolutum",
+  "at": "2026-12-19"
  }
 }

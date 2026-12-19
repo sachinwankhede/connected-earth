@@ -1,6 +1,6 @@
 {
  "latin": "Elaeocarpus sylvestris",
- "name": "Japanese blueberry tree",
+ "name": "Elaeocarpus sylvestris",
  "tl": 1,
  "wiki": "Elaeocarpus sylvestris",
  "desc": "A common forest tree whose fruits are eaten by island birds such as the Japanese white-eye.",
@@ -33,5 +33,10 @@
   "c": "LC",
   "q": "Q5367459",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Elaeocarpus_sylvestris",
+  "at": "2026-12-19"
  }
 }

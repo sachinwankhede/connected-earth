@@ -7,26 +7,8 @@
  "ic": "sage",
  "about": "The genus Helichrysum consists of an estimated 600 species of flowering plants in the sunflower family (Asteraceae). The type species is Helichrysum orientale.",
  "sid": "qvxrkm5m",
- "sk": "taxon",
+ "sk": "group",
  "src": "legacy",
  "was": "helichrysum",
- "stage": "pilot",
- "tax": {
-  "at": "2026-11-04",
-  "class": "Magnoliopsida",
-  "conf": 94,
-  "family": "Asteraceae",
-  "gname": "Helichrysum Mill.",
-  "key": 3131108,
-  "kingdom": "Plantae",
-  "match": "exact",
-  "order": "Asterales",
-  "phylum": "Tracheophyta",
-  "rank": "GENUS",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
- }
+ "stage": "pilot"
 }

@@ -1,6 +1,6 @@
 {
  "latin": "Cerastes cerastes",
- "name": "Horned viper",
+ "name": "Cerastes cerastes",
  "tl": 3,
  "wiki": "Cerastes cerastes",
  "desc": "An ambush snake that buries itself in sand and strikes small rodents and lizards.",
@@ -32,5 +32,10 @@
   "c": "LC",
   "q": "Q1476343",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Cerastes_cerastes",
+  "at": "2026-12-19"
  }
 }

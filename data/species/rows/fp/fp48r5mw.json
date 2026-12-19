@@ -1,6 +1,6 @@
 {
  "latin": "Pentaclethra macroloba",
- "name": "Cashew-nut tree",
+ "name": "Pentaclethra macroloba",
  "tl": 1,
  "wiki": "Pentaclethra macroloba",
  "desc": "A leguminous tree recorded in the reserve area, common in wet and swampy lowland forest.",
@@ -33,5 +33,10 @@
   "c": "LC",
   "q": "Q17466932",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Pentaclethra_macroloba",
+  "at": "2026-12-19"
  }
 }

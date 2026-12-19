@@ -1,6 +1,6 @@
 {
  "latin": "Juglans regia",
- "name": "Wild walnut",
+ "name": "Juglans regia",
  "tl": 1,
  "wiki": "Juglans regia",
  "desc": "Feral walnut trees grow in the river flood-land forests of the reserve. The nuts are a rich food for animals such as wild boar.",
@@ -33,5 +33,10 @@
   "c": "LC",
   "q": "Q46871",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Juglans_regia",
+  "at": "2026-12-19"
  }
 }

@@ -1,6 +1,6 @@
 {
  "latin": "Manilkara zapota",
- "name": "Sapodilla (chicozapote)",
+ "name": "Manilkara zapota",
  "tl": 1,
  "wiki": "Manilkara zapota",
  "desc": "A large native tree of southern Mexico and Central America. Its sweet fruit is eaten widely and its latex is the source of chicle.",
@@ -34,5 +34,10 @@
   "c": "LC",
   "q": "Q14959",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Manilkara_zapota",
+  "at": "2026-12-19"
  }
 }

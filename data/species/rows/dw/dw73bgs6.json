@@ -1,6 +1,6 @@
 {
  "latin": "Eutropis multifasciata",
- "name": "Brown mabuya skink",
+ "name": "Eutropis multifasciata",
  "tl": 2,
  "wiki": "Eutropis multifasciata",
  "desc": "A common forest-floor lizard that eats small invertebrates. GloBI records it eaten by the brown shrike, the common mock viper and the little egret.",
@@ -32,5 +32,10 @@
   "c": "LC",
   "q": "Q581692",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Eutropis_multifasciata",
+  "at": "2026-12-19"
  }
 }

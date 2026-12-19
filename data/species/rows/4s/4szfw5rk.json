@@ -1,6 +1,6 @@
 {
  "latin": "Maesa lanceolata",
- "name": "Maesa",
+ "name": "Maesa lanceolata",
  "tl": 1,
  "wiki": "Maesa lanceolata",
  "desc": "A common African shrub or small tree of forest edges and clearings. Its berries are eaten by many forest birds.",
@@ -33,5 +33,10 @@
   "c": "LC",
   "q": "Q15326414",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Maesa_lanceolata",
+  "at": "2026-12-19"
  }
 }

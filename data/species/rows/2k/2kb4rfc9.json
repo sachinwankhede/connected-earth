@@ -8,30 +8,12 @@
  "badge": "Foundation species",
  "about": "Cladium mariscus is a species of flowering plant in the sedge family known by the common names swamp sawgrass, great fen-sedge, saw-sedge or sawtooth sedge. Previously it was known as elk sedge.",
  "sid": "2kb4rfc9",
- "sk": "taxon",
+ "sk": "group",
  "src": "legacy",
  "was": "cladium-jamaicense",
  "aboutFrom": {
   "title": "Cladium jamaicense",
   "rev": 1306224600,
   "at": "2026-12-18"
- },
- "tax": {
-  "at": "2026-12-18",
-  "class": "Liliopsida",
-  "conf": 98,
-  "family": "Cyperaceae",
-  "gname": "Cladium mariscus subsp. jamaicense (Crantz) Kük.",
-  "key": 8352228,
-  "kingdom": "Plantae",
-  "match": "exact",
-  "order": "Poales",
-  "phylum": "Tracheophyta",
-  "rank": "SUBSPECIES",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
  }
 }

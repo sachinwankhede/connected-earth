@@ -4,7 +4,7 @@
  "desc": "",
  "ic": "sage",
  "latin": "Rafflesia keithii",
- "name": "Rafflesia",
+ "name": "Rafflesia keithii",
  "sid": "6q9fc7hw",
  "sk": "taxon",
  "src": "addspecies",
@@ -33,6 +33,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Rafflesia_keithii",
   "at": "2026-12-19"
  }
 }

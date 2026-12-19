@@ -1,6 +1,6 @@
 {
  "latin": "Cullenia exarillata",
- "name": "Cullenia",
+ "name": "Cullenia exarillata",
  "tl": 1,
  "wiki": "Cullenia exarillata",
  "desc": "A tall rainforest tree of Silent Valley. Wikipedia says the lion-tailed macaque's presence there depends on its flowering.",
@@ -32,6 +32,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Cullenia_exarillata",
   "at": "2026-12-19"
  }
 }

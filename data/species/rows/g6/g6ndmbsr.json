@@ -1,6 +1,6 @@
 {
  "latin": "Pimenta racemosa",
- "name": "Bayrum tree",
+ "name": "Pimenta racemosa",
  "tl": 1,
  "wiki": "Pimenta racemosa",
  "desc": "A forest tree recorded in the park; GloBI records fruit bats feeding on it.",
@@ -33,5 +33,10 @@
   "c": "LC",
   "q": "Q812057",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Pimenta_racemosa",
+  "at": "2026-12-19"
  }
 }

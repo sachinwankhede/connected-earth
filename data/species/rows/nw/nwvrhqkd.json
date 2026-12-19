@@ -6,7 +6,7 @@
  "latin": "Lubomirskiidae",
  "name": "Baikal sponges",
  "sid": "nwvrhqkd",
- "sk": "taxon",
+ "sk": "group",
  "src": "addspecies",
  "stage": "pilot",
  "tl": 2,
@@ -16,23 +16,5 @@
   "title": "Lubomirskiidae",
   "rev": 1316134855,
   "at": "2026-12-18"
- },
- "tax": {
-  "at": "2026-12-12",
-  "class": "Demospongiae",
-  "conf": 96,
-  "family": "Lubomirskiidae",
-  "gname": "Lubomirskiidae",
-  "key": 3910,
-  "kingdom": "Animalia",
-  "match": "exact",
-  "order": "Spongillida",
-  "phylum": "Porifera",
-  "rank": "FAMILY",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
  }
 }

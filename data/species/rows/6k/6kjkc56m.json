@@ -1,6 +1,6 @@
 {
  "latin": "Angiopteris evecta",
- "name": "Tree fern",
+ "name": "Angiopteris evecta",
  "tl": 1,
  "wiki": "Angiopteris evecta",
  "desc": "A large fern of the damp forest floor and stream edges, shading the ground and sheltering small animals.",
@@ -31,6 +31,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Angiopteris_evecta",
   "at": "2026-12-19"
  }
 }

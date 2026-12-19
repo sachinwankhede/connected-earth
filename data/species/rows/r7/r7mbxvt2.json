@@ -1,6 +1,6 @@
 {
  "latin": "Panda oleosa",
- "name": "Panda nut tree",
+ "name": "Panda oleosa",
  "tl": 1,
  "wiki": "Panda oleosa",
  "desc": "A tall forest tree whose oily nuts are among the hardest foods in the forest.",
@@ -34,5 +34,10 @@
   "c": "LC",
   "q": "Q7130430",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Panda_oleosa",
+  "at": "2026-12-19"
  }
 }

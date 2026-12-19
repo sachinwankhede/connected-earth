@@ -1,6 +1,6 @@
 {
  "latin": "Costus scaber",
- "name": "Spiral ginger",
+ "name": "Costus scaber",
  "tl": 1,
  "wiki": "Costus scaber",
  "desc": "A forest-understorey plant with showy flowers; GloBI records show birds such as the bananaquit feeding on it.",
@@ -31,6 +31,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Costus_scaber",
   "at": "2026-12-19"
  }
 }

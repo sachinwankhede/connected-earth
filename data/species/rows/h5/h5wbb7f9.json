@@ -1,6 +1,6 @@
 {
  "latin": "Gunnera magellanica",
- "name": "Gunnera",
+ "name": "Gunnera magellanica",
  "tl": 1,
  "wiki": "Gunnera magellanica",
  "desc": "A small ground-hugging plant of damp, shaded ground, recorded as a main food of huemul in a Chilean fjord study.",
@@ -26,6 +26,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Gunnera_magellanica",
   "at": "2026-12-19"
  }
 }

@@ -1,6 +1,6 @@
 {
  "latin": "Cecropia schreberiana",
- "name": "Pumpwood (yagrumo)",
+ "name": "Cecropia schreberiana",
  "tl": 1,
  "wiki": "Cecropia schreberiana",
  "desc": "A fast-growing pioneer tree that recolonizes hurricane-damaged ground. Birds and bats eat its fruit and spread the seeds.",
@@ -31,6 +31,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Cecropia_schreberiana",
   "at": "2026-12-19"
  }
 }

@@ -6,7 +6,7 @@
  "latin": "Pheidole",
  "name": "Native seed-dispersing ants",
  "sid": "gc8qvvr8",
- "sk": "taxon",
+ "sk": "group",
  "src": "addspecies",
  "stage": "pilot",
  "tl": 2,
@@ -16,23 +16,5 @@
   "title": "Pheidole",
   "rev": 1361937686,
   "at": "2026-12-18"
- },
- "tax": {
-  "at": "2026-12-12",
-  "class": "Insecta",
-  "conf": 95,
-  "family": "Formicidae",
-  "gname": "Pheidole Westwood, 1839",
-  "key": 1321654,
-  "kingdom": "Animalia",
-  "match": "higher-rank",
-  "order": "Hymenoptera",
-  "phylum": "Arthropoda",
-  "rank": "GENUS",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
  }
 }

@@ -1,6 +1,6 @@
 {
  "latin": "Procambarus alleni",
- "name": "Slough crayfish",
+ "name": "Procambarus alleni",
  "tl": 2,
  "wiki": "Procambarus alleni",
  "desc": "A crayfish that grazes on plants and microbes, and survives the dry season in burrows and wet refuges. Many wading birds, fish and mammals eat it.",
@@ -33,5 +33,10 @@
   "c": "LC",
   "q": "Q882633",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Procambarus_alleni",
+  "at": "2026-12-19"
  }
 }

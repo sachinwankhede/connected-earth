@@ -1,6 +1,6 @@
 {
  "latin": "Cereus insularis",
- "name": "Noronha cactus",
+ "name": "Cereus insularis",
  "tl": 1,
  "wiki": "Cereus insularis",
  "desc": "A tall columnar cactus recorded very often on the island. It copes with the dry season and provides cover and fruit.",
@@ -33,5 +33,10 @@
   "c": "LC",
   "q": "Q956598",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Cereus_insularis",
+  "at": "2026-12-19"
  }
 }

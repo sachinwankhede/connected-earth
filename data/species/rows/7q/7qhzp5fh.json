@@ -1,6 +1,6 @@
 {
  "latin": "Croton socotranus",
- "name": "Socotra croton",
+ "name": "Croton socotranus",
  "tl": 1,
  "wiki": "Croton socotranus",
  "desc": "A common shrub of Socotra's dry shrubland, part of the low cover that insects and grazers use.",
@@ -33,5 +33,10 @@
   "c": "LC",
   "q": "Q3005160",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Croton_socotranus",
+  "at": "2026-12-19"
  }
 }

@@ -7,7 +7,7 @@
  "ic": "trout",
  "about": "Clupeidae is a small family of clupeiform ray-finned fishes, comprising the true herrings and sprats, inhabiting temperate marine habitats in both hemispheres.",
  "sid": "5r6gfp4s",
- "sk": "taxon",
+ "sk": "group",
  "src": "legacy",
  "was": "clupeidae",
  "stage": "pilot",
@@ -15,22 +15,5 @@
   "title": "Clupeidae",
   "rev": 1390067638,
   "at": "2026-12-18"
- },
- "tax": {
-  "at": "2026-11-04",
-  "conf": 96,
-  "family": "Clupeidae",
-  "gname": "Clupeidae",
-  "key": 7332,
-  "kingdom": "Animalia",
-  "match": "exact",
-  "order": "Clupeiformes",
-  "phylum": "Chordata",
-  "rank": "FAMILY",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
  }
 }

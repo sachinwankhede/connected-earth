@@ -1,6 +1,6 @@
 {
  "latin": "Berberis microphylla",
- "name": "Calafate",
+ "name": "Berberis microphylla",
  "tl": 1,
  "wiki": "Berberis microphylla",
  "desc": "A spiny shrub of the steppe and forest edge that bears dark berries in summer.",
@@ -31,6 +31,11 @@
  },
  "cons": {
   "none": true,
+  "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Berberis_microphylla",
   "at": "2026-12-19"
  }
 }

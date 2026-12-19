@@ -7,7 +7,7 @@
  "ic": "grass",
  "about": "Festuca (fescue) is a genus of flowering plants belonging to the grass family Poaceae (subfamily Pooideae).",
  "sid": "9fds233f",
- "sk": "taxon",
+ "sk": "group",
  "src": "legacy",
  "was": "festuca",
  "stage": "pilot",
@@ -15,23 +15,5 @@
   "title": "Festuca",
   "rev": 1380665827,
   "at": "2026-12-18"
- },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Liliopsida",
-  "conf": 92,
-  "family": "Poaceae",
-  "gname": "Festuca Tourn. ex L.",
-  "key": 2704913,
-  "kingdom": "Plantae",
-  "match": "exact",
-  "order": "Poales",
-  "phylum": "Tracheophyta",
-  "rank": "GENUS",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
  }
 }

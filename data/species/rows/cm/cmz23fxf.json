@@ -4,7 +4,7 @@
  "desc": "",
  "ic": "sage",
  "latin": "Cylindropuntia echinocarpa",
- "name": "Cholla cactus",
+ "name": "Cylindropuntia echinocarpa",
  "sid": "cmz23fxf",
  "sk": "taxon",
  "src": "addspecies",
@@ -35,5 +35,10 @@
   "c": "LC",
   "q": "Q149437",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Cylindropuntia_echinocarpa",
+  "at": "2026-12-19"
  }
 }
