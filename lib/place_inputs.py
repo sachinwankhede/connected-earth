@@ -13,7 +13,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 FILE = ('data', 'place_inputs.json')   # the old single file; only `split` reads it
 DIR = ('data', 'place_inputs'); SKIP = ('links.json', 'order.json', 'species.json', 'bounds.json')
 STORY_RECORD_LIMIT = 342   # P6: places with a story and no record of the research text it came from. 342 today (1 Dec; the older stories predate the record and the research branch cannot be hashed here); a pull request may lower it (by stamping a place), never raise it. A new place made by jobs/addplace.py always has its record, so a new place without one fails the gate.
-PIN_UNKNOWN_LIMIT = 400   # places whose map point source was recorded as `unknown` (jobs/pinsources.py checked three ways and none confirmed it; owner 17 Dec, #1662): a ratchet, lowered as they get sources
+PIN_UNKNOWN_LIMIT = 161   # places whose map point source was recorded as `unknown` (jobs/pinsources.py checked three ways and none confirmed it; owner 17 Dec, #1662): a ratchet, lowered as they get sources
 PIN_SOURCE_LIMIT = 1538   # places with no record of where their map point came from (owner 15 Dec, #1662): a ratchet, lowered as pins get sources; a new place always has one
 NO_EVIDENCE_LIMIT = 1777   # owner 13 Dec ("tighten the validator"): species a place had when its baseline was stamped and that have no area evidence (no GBIF record near the place). 1,817 today across main and pilot (1,393 on main); a ratchet like STORY_RECORD_LIMIT: removals and evidence runs lower it (lower this number in the same pull request), a count above it fails, so no new unrecorded species can enter as "baseline".
 BARE_EVIDENCE_LIMIT = 0   # area entries that are the bare word `search` (no record behind them): none today (#1519), so a data pull request that leaves one fails; a bare `gbif` is refused outright (it names no record), only `gbif:<key>:<shape>:<occurrence id>` or an en.wikipedia.org address counts
@@ -166,6 +166,8 @@ class PlaceInputs:
             if not pin: nopin.append(pid)
             elif not (pin.get('src') and (pin.get('lat'), pin.get('lon')) == (e.get('lat'), e.get('lon'))): errs.append('%s: the map point is not the one its source was recorded for: a moved point needs its source (pinsrc, #1662)' % pid)
         unk = sum(1 for pid, e in places(self.root) if ((self.recs.get(pid) or {}).get('pin') or {}).get('src') == 'unknown')
+        notlink = sum(1 for pid, e in places(self.root) if (lambda p: p.get('src') and p['src'] != 'unknown' and not str(p['src']).startswith('http'))((self.recs.get(pid) or {}).get('pin') or {}))
+        if notlink: errs.append('%d places have a map point whose source is not a link we can follow (#1793, owner rule 18 Dec: a check is not a source): record the link with pinsrc, or `unknown`' % notlink)
         if unk > PIN_UNKNOWN_LIMIT: errs.append('%d places have a map point recorded as `unknown`, over the limit of %d (#1662): give them a source (python3 jobs/pinsources.py --retry-unknown, or a moved point with pinsrc)' % (unk, PIN_UNKNOWN_LIMIT))
         if len(nopin) > PIN_SOURCE_LIMIT: errs.append('%d places have no record of where their map point came from, over the limit of %d (#1662): add places through jobs/addplace.py with pinsrc, move a point with pinsrc' % (len(nopin), PIN_SOURCE_LIMIT))
         nostory = []

@@ -60,6 +60,9 @@ class T(unittest.TestCase):
             pi.PIN_UNKNOWN_LIMIT = 0; self.assertTrue(any('recorded as `unknown`' in e for e in pi.PlaceInputs(r).check()[0]))
             pi.PIN_UNKNOWN_LIMIT = 1; self.assertFalse(any('recorded as `unknown`' in e for e in pi.PlaceInputs(r).check()[0]))
         finally: pi.PIN_UNKNOWN_LIMIT = old
+        r = tree({'p': place()}); pi.stamp(r); x = pi.PlaceInputs(r); x.set_pin('p', 'inside its padus outline (a check, not a source)', 1, 2); x.commit()
+        self.assertTrue(any('not a link we can follow' in e for e in pi.PlaceInputs(r).check()[0]))   # a check is not a source (#1793)
+        x = pi.PlaceInputs(r); x.set_pin('p', 'https://example.org/record (the point lies inside)', 1, 2); x.commit(); self.assertFalse(any('not a link we can follow' in e for e in pi.PlaceInputs(r).check()[0]))
 
     def test_area_evidence_of_a_species_the_place_no_longer_has_is_pruned_when_records_are_written(self):   # #1519
         r = tree({'p': place()}); pi.stamp(r); x = pi.PlaceInputs(r); x.add_area('p', {'sa': 'search', 'old-slug': 'search'}); x.commit()
