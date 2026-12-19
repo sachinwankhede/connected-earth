@@ -32,5 +32,10 @@
   "c": "VU",
   "q": "Q192095",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Loggerhead_sea_turtle",
+  "at": "2026-12-19"
  }
 }

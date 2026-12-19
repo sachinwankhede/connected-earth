@@ -32,5 +32,10 @@
  "cons": {
   "c": "LC",
   "q": "Q185295"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Aardwolf",
+  "at": "2026-12-19"
  }
 }

@@ -32,5 +32,10 @@
  "cons": {
   "c": "NT",
   "q": "Q25851"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/European_rabbit",
+  "at": "2026-12-19"
  }
 }

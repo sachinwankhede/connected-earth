@@ -33,5 +33,10 @@
  "cons": {
   "c": "NT",
   "q": "Q178228"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Bezoar_ibex",
+  "at": "2026-12-19"
  }
 }

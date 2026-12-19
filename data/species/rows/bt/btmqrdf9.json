@@ -32,5 +32,10 @@
  "cons": {
   "none": true,
   "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Tasmanian_wedge-tailed_eagle",
+  "at": "2026-12-19"
  }
 }

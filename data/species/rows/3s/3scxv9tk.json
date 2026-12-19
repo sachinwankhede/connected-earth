@@ -32,5 +32,10 @@
  "cons": {
   "c": "LC",
   "q": "Q172886"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Guanaco",
+  "at": "2026-12-19"
  }
 }

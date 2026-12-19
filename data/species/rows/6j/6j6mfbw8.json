@@ -33,5 +33,10 @@
   "c": "CR",
   "q": "Q1857023",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "gbif",
+  "link": "https://www.gbif.org/species/2274565",
+  "at": "2026-12-19"
  }
 }

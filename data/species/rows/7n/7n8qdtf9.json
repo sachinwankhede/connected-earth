@@ -33,5 +33,10 @@
  "cons": {
   "none": true,
   "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Thornicroft%27s_giraffe",
+  "at": "2026-12-19"
  }
 }

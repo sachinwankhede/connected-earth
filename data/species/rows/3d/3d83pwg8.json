@@ -32,5 +32,10 @@
  "cons": {
   "c": "VU",
   "q": "Q23752930"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/African_golden_cat",
+  "at": "2026-12-19"
  }
 }

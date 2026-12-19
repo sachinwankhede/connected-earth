@@ -33,5 +33,10 @@
   "c": "NT",
   "q": "Q1949538",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "gbif",
+  "link": "https://www.gbif.org/species/5792026",
+  "at": "2026-12-19"
  }
 }

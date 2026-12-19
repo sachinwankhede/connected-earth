@@ -33,5 +33,10 @@
  "cons": {
   "none": true,
   "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikidata",
+  "link": "https://www.wikidata.org/wiki/Q6983007",
+  "at": "2026-12-19"
  }
 }
