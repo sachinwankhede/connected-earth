@@ -400,6 +400,22 @@
 "width": 330,
 "wiki": "Rickwood Caverns State Park"
 },
+"alshellmound": {
+"a": "Hillebrand Steve, U.S. Fish and Wildlife Service",
+"checkedAt": "2026-12-19T09:11:36.333289+00:00",
+"f": "alshellmound.jpg",
+"fetchedAt": "2026-12-19T09:11:36.333289+00:00",
+"height": 220,
+"l": "Public domain",
+"lu": "",
+"mt": "image/jpeg",
+"p": "https://commons.wikimedia.org/wiki/File:Refuge_boardwalks.jpg",
+"reviewStatus": "approved",
+"sha256": "05e471951c43bd1403bdfa45a342d684197488ecbbce8a83b9721e40e0ace2b4",
+"w": "https://en.wikipedia.org/wiki/Shell_Mound_Park",
+"width": 330,
+"wiki": "Shell Mound Park"
+},
 "alwindcreek": {
 "a": "Milt Reynolds",
 "checkedAt": "2026-11-13T00:43:42.314101+00:00",
@@ -8132,6 +8148,22 @@
 "width": 330,
 "wiki": "First Peoples Buffalo Jump State Park"
 },
+"mtflatheadlakebiga": {
+"a": "Bobjgalindo",
+"checkedAt": "2026-12-19T09:08:18.290274+00:00",
+"f": "mtflatheadlakebiga.jpg",
+"fetchedAt": "2026-12-19T09:08:18.290274+00:00",
+"height": 247,
+"l": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"mt": "image/jpeg",
+"p": "https://commons.wikimedia.org/wiki/File:A_view_at_Flathead_lake%2C_Montana.jpg",
+"reviewStatus": "approved",
+"sha256": "787a9d76b6b8807f80e17a0e03aa8aa2cafa97ac43a8617517ab3ce895c73dda",
+"w": "https://en.wikipedia.org/wiki/Flathead_Lake/Big_Arm_State_Park",
+"width": 330,
+"wiki": "Flathead Lake/Big Arm State Park"
+},
 "mtflatheadlakewild": {
 "a": "William Neuheisel from DC, US",
 "checkedAt": "2026-11-14T18:14:01.285834+00:00",
@@ -9175,6 +9207,22 @@
 "w": "https://en.wikipedia.org/wiki/Pillsbury_State_Park",
 "width": 330,
 "wiki": "Pillsbury State Park"
+},
+"nhpisgah": {
+"a": "Nicholas",
+"checkedAt": "2026-12-19T09:14:58.354138+00:00",
+"f": "nhpisgah.jpg",
+"fetchedAt": "2026-12-19T09:14:58.354138+00:00",
+"height": 247,
+"l": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"mt": "image/jpeg",
+"p": "https://commons.wikimedia.org/wiki/File:Mount_Pisgah_State_Park_frozen_lake.jpg",
+"reviewStatus": "approved",
+"sha256": "eeb73344c142a026a68f1fc3dc6781c381fef33bf732960eee9888d5ca60fc12",
+"w": "https://en.wikipedia.org/wiki/Pisgah_State_Park",
+"width": 330,
+"wiki": "Pisgah State Park"
 },
 "nhrhododendron": {
 "a": "Arx Fortis",
