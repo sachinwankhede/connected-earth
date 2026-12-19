@@ -511,3 +511,5 @@ Done 10 Nov: #591 (#596); #303 and #558 were already done and closed; #406 step 
 - **18 Dec, #1802:** the species row schema now allows `aboutFrom`; the first fill pull request failed the data check on it (4,731 rows), and the full fill plus `validate_data` now passes on a local copy before any data run.
 
 - **18 Dec, #1794:** first backfill trial (20 outlines): 19 got their exact id, 1 differs (npsaguaro, listed); the run failed in the pull request step because a backfill makes no missing-outlines report; that step now skips the report in backfill mode.
+
+- **18 Dec, #1794 done for outline sources:** 115 old OpenStreetMap/Wikidata outlines now store their exact record id; PAD-US links come from the unit name. 6 outlines whose source now returns a different outline (npsaguaro, whmanapools, whtongariro, whyakushima, xbulgaria, xskorea) stay without a link, listed in `data/audit/outline_recheck.json`; limit 6. #1802 stage 1: 4,731 species rows carry `aboutFrom`; making the three writers set it, then a check that fails a stamped sentence without it, is the next step (stage 1b).
