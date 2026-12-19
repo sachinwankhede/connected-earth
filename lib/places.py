@@ -163,8 +163,7 @@ class Places:
 
     def _tax(self):
         if not hasattr(self, '_taxo'):
-            try: self._taxo = json.load(open(os.path.join(self.root, 'data', 'species', 'taxonomy.json'), encoding='utf-8'))
-            except (OSError, ValueError): self._taxo = {}
+            self._taxo = {sid: r['tax'] for sid, r in (self._stab if hasattr(self, '_stab') else species.table(self.root)).items() if r.get('tax')}   # each species row's own match (#1802)
         return self._taxo
 
     # --- add

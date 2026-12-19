@@ -58,9 +58,13 @@ class RowSource(unittest.TestCase):
         r['aboutFrom'] = {'title': 'Aardwolf', 'rev': 5, 'at': '2026-12-18'}
         json.dump(r, open(os.path.join(root, 'data', 'species', 'rows', 'ab', 'abc.json'), 'w')); self.assertEqual(ss.row_errors(root), [])
 
-    def test_tax_must_equal_taxonomy_file(self):
-        r = {'sid': 'abc', 'sk': 'taxon', 'wiki': 'A', 'tax': {'key': 1, 'at': '2026-11-04', 'src': 'gbif'}}
-        root = self._root(r)
-        json.dump({'abc': {'key': 1, 'at': '2026-11-04', 'src': 'gbif'}}, open(os.path.join(root, 'data', 'species', 'taxonomy.json'), 'w')); self.assertEqual(ss.row_errors(root), [])
-        json.dump({'abc': {'key': 2, 'at': '2026-11-04', 'src': 'gbif'}}, open(os.path.join(root, 'data', 'species', 'taxonomy.json'), 'w')); self.assertEqual(len(ss.row_errors(root)), 1)
+    def test_a_new_shared_species_file_fails_and_the_named_lists_do_not(self):   # #1802: a fact about one species has one home, its row
+        r = {'sid': 'abc', 'sk': 'taxon', 'wiki': 'A'}
+        root = self._root(r); d = os.path.join(root, 'data', 'species')
+        for n in ('about.json', 'taxonomy_review.json', 'conservation.json'): open(os.path.join(d, n), 'w').write('{}')
+        self.assertEqual(ss.file_errors(root), [])
+        open(os.path.join(d, 'habitat.json'), 'w').write('{}')   # a per-species table beside the rows
+        self.assertEqual(len(ss.file_errors(root)), 1); self.assertIn('habitat.json', ss.file_errors(root)[0])
+        self.assertEqual(len(ss.check(root)), 1)   # the check the data pull request runs
+
 

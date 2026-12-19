@@ -233,7 +233,7 @@ class Rule1(unittest.TestCase):
             if 'facet=speciesKey' in u:
                 n = sum('facet=speciesKey' in c for c in calls)
                 if n >= 2:
-                    tax = J.load(open(os.path.join(root, 'data', 'species', 'taxonomy.json')))
+                    import species; tax = species.taxonomy(root)   # each row's own match (#1802)
                     return {'facets': [{'counts': [{'name': str(t['key']), 'count': 1} for t in tax.values() if t.get('key')]}]}
             return {'facets': [{'counts': []}], 'count': 0}
         calls.clear(); r = T.rule1_check(place, rings, root, getj=getj2)

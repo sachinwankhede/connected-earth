@@ -15,7 +15,7 @@ with tempfile.TemporaryDirectory() as r:
     w(r, 'data/journeys/j.json', {'ends': [{'eco': 'p1', 'node': 'n3'}]})
     w(r, 'data/diets/bb/bb-good.json', {'sid': 'bb-good', 'prey': {'aa-bad': {'k': 'e'}, 'cc-jny': {'k': 'e'}}}, separators=(',', ':'))
     w(r, 'data/diets/aa/aa-bad.json', {'sid': 'aa-bad', 'prey': {'bb-good': {'k': 'e'}}}, separators=(',', ':'))
-    w(r, 'data/species/taxonomy.json', {'aa-bad': {'a': 1}, 'bb-good': {'a': 2}}, separators=(',', ':'))
+    w(r, 'data/species/taxonomy_review.json', {'aa-bad': {'a': 1}, 'bb-good': {'a': 2}}, separators=(',', ':'))   # a sidecar that still lists species ids (the matches themselves are in the rows, #1802)
     w(r, 'data/species/conservation_asked.json', ['aa-bad', 'bb-good'], separators=(',', ':'))
     w(r, 'data/place_inputs/p1.json', {'area': {'aa-bad': 'gbif', 'bb-good': 'gbif'}, 'species': ['aa-bad', 'bb-good'], 'web': 'x'}, sort_keys=True, separators=(',', ':'))
     go, kept = SR.apply(r, {'aa-bad', 'cc-jny'})
@@ -28,7 +28,7 @@ with tempfile.TemporaryDirectory() as r:
     assert not os.path.exists(os.path.join(r, 'data/species/rows/aa/aa-bad.json')) and os.path.exists(os.path.join(r, 'data/species/rows/cc/cc-jny.json'))
     assert not os.path.exists(os.path.join(r, 'data/diets/aa/aa-bad.json'))
     assert json.load(open(os.path.join(r, 'data/diets/bb/bb-good.json')))['prey'] == {'cc-jny': {'k': 'e'}}
-    assert json.load(open(os.path.join(r, 'data/species/taxonomy.json'))) == {'bb-good': {'a': 2}} and json.load(open(os.path.join(r, 'data/species/conservation_asked.json'))) == ['bb-good']
+    assert json.load(open(os.path.join(r, 'data/species/taxonomy_review.json'))) == {'bb-good': {'a': 2}} and json.load(open(os.path.join(r, 'data/species/conservation_asked.json'))) == ['bb-good']
     # a removal that would leave a place invalid keeps the row: the 10 species stay (the only abiotic node can go: validate.py warns)
     go, kept = SR.apply(r, {'bb-good', 'ab-soil', 'ss00-x', 'ss01-x', 'ss02-x'})
     assert go == ['ss01-x', 'ss02-x'] and set(kept) == {'bb-good', 'ss00-x', 'ab-soil'}, (go, kept)   # the only abiotic node stays (#1138: a place needs one); the 10-species minimum keeps two rows

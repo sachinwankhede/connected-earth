@@ -178,7 +178,7 @@ def apply(root, sids, dry=False, reason=None):
         if isinstance(o, dict): return bool([o.pop(s) for s in [s for s in o if s in go]])
         if isinstance(o, list) and any(s in go for s in o): o[:] = [s for s in o if s not in go]; return True
         return False
-    for name in ('taxonomy.json', 'conservation.json', 'taxonomy_manual.json', 'taxonomy_review.json', 'conservation_asked.json'):
+    for name in ('conservation.json', 'taxonomy_manual.json', 'taxonomy_review.json', 'conservation_asked.json'):
         p = os.path.join(sp, name)
         if os.path.exists(p): edit(p, drop_ids)
     p = os.path.join(sp, 'search_vocabulary.json')   # also_called {species id: [former names]}

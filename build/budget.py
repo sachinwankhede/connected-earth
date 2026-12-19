@@ -4,7 +4,7 @@ import os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LIMITS = {'index.html': 3_600_000, 'pilot/index.html': 4_200_000}
 SPECIES_ROWS_TOTAL = 4_600_000   # data/species/rows/: every species row file together (#276; it was one 4 MB file). 18 Dec #1802 stage 2: each row also carries `tax` (+1.43 MB, a move of data/species/taxonomy.json, which is retired at the end of the stage and its TAXONOMY_MAX lowered then)
-TAXONOMY_MAX = 2_000_000   # data/species/taxonomy.json and taxonomy_review.json together (#254; not published, only the deploy and the validator read them)
+TAXONOMY_MAX = 200_000   # data/species/taxonomy_review.json (#254; the matches themselves are in the species rows since #1802; not published)
 DIETS_MAX = 3_000_000   # data/diets/: every consumer file together (#256; about 1.9 MB today; not published, the build joins it into the place web files)
 WEB_MAX = 250_000      # one place's web file
 ABOUT_MAX = 6_400_000   # api/species/: all the species files together (names, description, picture entry; each is fetched alone, when its sheet or page opens; #420 added the names and pictures: 1.9 MB)
@@ -20,7 +20,7 @@ for p, lim in LIMITS.items():
 rt = sum(os.path.getsize(os.path.join(dp, f)) for sub in (('data', 'species', 'rows'), ('data', 'nodes', 'rows')) for dp, _, fs in os.walk(os.path.join(ROOT, *sub)) for f in fs)
 bad += rt > SPECIES_ROWS_TOTAL
 print('%-22s %9d / %9d %s' % ('data/species/rows/ total', rt, SPECIES_ROWS_TOTAL, 'ok' if rt <= SPECIES_ROWS_TOTAL else 'OVER'))
-tx = sum(size('data/species/' + f) for f in ('taxonomy.json', 'taxonomy_review.json') if os.path.exists(os.path.join(ROOT, 'data', 'species', f)))
+tx = sum(size('data/species/' + f) for f in ('taxonomy_review.json',) if os.path.exists(os.path.join(ROOT, 'data', 'species', f)))
 bad += tx > TAXONOMY_MAX
 print('%-22s %9d / %9d %s' % ('species taxonomy files', tx, TAXONOMY_MAX, 'ok' if tx <= TAXONOMY_MAX else 'OVER'))
 dt = sum(os.path.getsize(os.path.join(dp, f)) for dp, _, fs in os.walk(os.path.join(ROOT, 'data', 'diets')) for f in fs)

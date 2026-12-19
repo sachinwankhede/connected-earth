@@ -8,12 +8,12 @@ def put(root, rel, obj):
     if isinstance(obj, bytes): open(p, 'wb').write(obj)
     else: json.dump(obj, open(p, 'w'))
 
-SP = {'a b': {'latin': 'A b', 'name': 'AB', 'tl': 2, 'wiki': 'A b', 'desc': 'd', 'ic': 'x', 'sid': 'a-b', 'sk': 'taxon', 'about': 'A b is a plant.'}}
+SP = {'a b': {'latin': 'A b', 'name': 'AB', 'tl': 2, 'wiki': 'A b', 'desc': 'd', 'ic': 'x', 'sid': 'a-b', 'sk': 'taxon', 'about': 'A b is a plant.', 'tax': {'kingdom': 'Plantae', 'rank': 'SPECIES', 'key': 1, 'match': 'exact', 'conf': 99, 'gname': 'A b', 'src': 'gbif', 'at': '2026-12-17'}}}
 
 def ready(r, sid='a-b'):
-    """what a main species row needs besides its fields (#1600): a stored picture and a taxonomy entry"""
-    pic = os.path.join(r, 'photos/species_pictures.json'); tax = os.path.join(r, 'data/species/taxonomy.json')
-    for f, k, v in ((pic, sid, {'f': sid + '.webp', 'a': 'A', 'l': 'CC0', 'wiki': 'A b'}), (tax, sid, {'kingdom': 'Plantae', 'rank': 'SPECIES', 'key': 1, 'match': 'exact', 'conf': 99, 'gname': 'A b', 'src': 'gbif', 'at': '2026-12-17'})):
+    """what a main species row needs besides its fields (#1600): a stored picture (its taxonomy match is the row's own `tax`, in SP, #1802)"""
+    pic = os.path.join(r, 'photos/species_pictures.json')
+    for f, k, v in ((pic, sid, {'f': sid + '.webp', 'a': 'A', 'l': 'CC0', 'wiki': 'A b'}),):
         o = json.load(open(f)) if os.path.exists(f) else {}
         o.setdefault(k, v); os.makedirs(os.path.dirname(f), exist_ok=True); json.dump(o, open(f, 'w'))
     pf = os.path.join(r, 'photos/species', sid + '.webp')
@@ -274,13 +274,13 @@ class MainRows(unittest.TestCase):   # owner 13 Dec, #1600: every row that is no
         sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'jobs')); import rows_test as RT
         d = tempfile.mkdtemp(); RT.build(d)
         RT.w(d, 'data/species/rows/ss/ss00-x.json', RT.row('ss00-x', 'Species 0', 'Species page 0', latin='Specius n0', tl=1), indent=1)
-        RT.w(d, 'photos/species_pictures.json', {'ss00-x': {'file': 'x', 'author': 'A'}}); RT.w(d, 'data/species/taxonomy.json', {'ss00-x': {'key': 1, 'rank': 'SPECIES'}})
+        RT.w(d, 'photos/species_pictures.json', {'ss00-x': {'file': 'x', 'author': 'A'}}); RT.put_tax(d, {'ss00-x': {'key': 1, 'rank': 'SPECIES'}})
         import species; sp = species.table(d)
         self.assertEqual(v.main_row_errors(d, {'ss00-x': sp['ss00-x']}), [])
-        RT.w(d, 'data/species/taxonomy.json', {})
+        RT.w(d, 'data/species/rows/ss/ss00-x.json', RT.row('ss00-x', 'Species 0', 'Species page 0', latin='Specius n0', tl=1), indent=1); sp = species.table(d)   # the row without its match
         self.assertIn('row ss00-x (Species 0) is on main but misses: no taxonomy', ' '.join(v.main_row_errors(d, {'ss00-x': sp['ss00-x']})))
         self.assertEqual(v.main_row_errors(d, {'ss00-x': dict(sp['ss00-x'], stage='pilot')}), [])   # a pilot row may miss it
-        RT.w(d, 'data/species/taxonomy.json', {'ss00-x': {'key': 1}}); RT.w(d, 'data/species/rows/ss/ss00-x.json', {k: v for k, v in RT.row('ss00-x', 'Species 0', 'Species page 0', latin='Specius n0', tl=1).items() if k != 'about'}, indent=1)
+        RT.w(d, 'data/species/rows/ss/ss00-x.json', {k: v for k, v in RT.row('ss00-x', 'Species 0', 'Species page 0', latin='Specius n0', tl=1).items() if k != 'about'}, indent=1); RT.put_tax(d, {'ss00-x': {'key': 1}})
         self.assertIn('no summary', ' '.join(v.main_row_errors(d, species.table(d))))
 
 class IdentityRule(unittest.TestCase):   # owner 17 Dec, #1738: a species row's Latin name is the accepted name of its GBIF match

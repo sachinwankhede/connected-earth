@@ -133,8 +133,8 @@ class PlaceInputs:
         errs, warns = [], []
         if not os.path.isdir(os.path.join(self.root, *DIR)): return errs, warns   # nothing to check before the records exist
         ids = {pid for pid, _ in places(self.root)}
-        try: tax = json.load(open(os.path.join(self.root, 'data', 'species', 'taxonomy.json'), encoding='utf-8'))
-        except (OSError, ValueError): tax = {}
+        import species
+        tax = species.taxonomy(self.root)   # each species row's own match (#1802)
         try: renamed = json.load(open(os.path.join(self.root, 'data', 'species', 'taxonomy_renamed.json'), encoding='utf-8'))   # keys a row's taxon had before a rename (#1760)
         except (OSError, ValueError): renamed = {}
         for pid, why in self.stale_webs(): errs.append('%s: food web %s since its record in data/place_inputs/ (run: python3 build/species.py pack)' % (pid, why))

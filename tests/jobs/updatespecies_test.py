@@ -58,19 +58,17 @@ class Retaxonomy(PT.Base):
         def taxonomy(self, cand): return ({'rank': 'GENUS', 'key': 7, 'match': 'exact', 'gname': cand['latin']}, '') if self.ok else (None, 'confidence 60')
 
     def test_an_accepted_match_is_written_and_a_dry_run_writes_nothing(self):
-        path = os.path.join(self.d, 'data/species/taxonomy.json')
-        before = open(path).read() if os.path.exists(path) else ''
         r = U.run(self.d, [{'sid': 'ss00-x', 'retaxonomy': True}], dry=True, src=self.Src(True))[0]
-        self.assertEqual((r['status'], r['key']), ('updated', 7)); self.assertEqual(open(path).read() if os.path.exists(path) else '', before)
+        self.assertEqual((r['status'], r['key']), ('updated', 7)); self.assertNotIn('tax', U.R.Rows(self.d).tab['ss00-x'])
+        self.assertFalse(os.path.exists(os.path.join(self.d, 'data/species/taxonomy.json')))   # there is no taxonomy file any more (#1802)
         r = U.run(self.d, [{'sid': 'ss00-x', 'retaxonomy': True}], dry=False, src=self.Src(True))[0]
-        self.assertEqual(json.load(open(path))['ss00-x']['key'], 7)
-        self.assertEqual(U.R.Rows(self.d).tab['ss00-x']['tax']['key'], 7)   # and the row carries it (#1802)
+        self.assertEqual(U.R.Rows(self.d).tab['ss00-x']['tax']['key'], 7)   # the row carries it (#1802)
         self.assertEqual(U.run(self.d, [{'sid': 'ss00-x', 'retaxonomy': True}], dry=False, src=self.Src(True))[0]['status'], 'unchanged')   # already there: not looked up again
 
     def test_a_doubtful_match_writes_nothing_and_says_why(self):
         r = U.run(self.d, [{'sid': 'ss01-x', 'retaxonomy': True}], dry=False, src=self.Src(False))[0]
         self.assertEqual(r['status'], 'refused'); self.assertIn('confidence 60', r['errors'][0])
-        p = os.path.join(self.d, 'data/species/taxonomy.json'); self.assertFalse(os.path.exists(p) and 'ss01-x' in json.load(open(p)))
+        self.assertNotIn('tax', U.R.Rows(self.d).tab['ss01-x'])
 
     def test_only_a_taxon_row_has_taxonomy(self):
         self.assertEqual(U.run(self.d, [{'sid': 'nosuchrow', 'retaxonomy': True}], dry=True, src=self.Src(True))[0]['status'], 'refused')

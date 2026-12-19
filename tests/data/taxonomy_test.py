@@ -89,6 +89,11 @@ class Classify(unittest.TestCase):
 def put(root, rel, obj):
     p = os.path.join(root, rel); os.makedirs(os.path.dirname(p), exist_ok=True); json.dump(obj, open(p, 'w'))
 
+def taxput(r, tax):
+    """The matches are each species row's own `tax` (#1802): set it in the row files that tree() made."""
+    for sid, t in tax.items():
+        f = os.path.join(r, 'data/species/rows/%s/%s.json' % (sid, sid)); row = json.load(open(f)); row['tax'] = t; json.dump(row, open(f, 'w'))
+
 class Validator(unittest.TestCase):
     def tree(self, r):
         put(r, 'data/places/p.json', {}); put(r, 'data/order/0000-main.json', ['p'])
@@ -98,7 +103,7 @@ class Validator(unittest.TestCase):
         with tempfile.TemporaryDirectory() as r:
             self.tree(r)
             ok, rec = taxonomy.classify({'tl': 2}, EXACT, at='2026-11-04')
-            put(r, 'data/species/taxonomy.json', {'ab': rec})
+            taxput(r, {'ab': rec})
             put(r, 'data/species/taxonomy_review.json', {'cd': taxonomy.classify({'tl': 2}, {'matchType': 'NONE'}, at='2026-11-04')[1]})
             self.assertEqual(check(r)[0], [])
     def test_manual_file(self):
@@ -111,16 +116,16 @@ class Validator(unittest.TestCase):
     def test_manual_record_in_taxonomy_json(self):
         with tempfile.TemporaryDirectory() as r:
             self.tree(r)
-            put(r, 'data/species/taxonomy.json', {'ab': {'kingdom': 'Animalia', 'class': 'Polychaeta', 'rank': 'CLASS', 'match': 'manual', 'src': 'manual', 'at': '2026-11-04', 'note': 'x'}})
+            taxput(r, {'ab': {'key': 1, 'kingdom': 'Animalia', 'class': 'Polychaeta', 'rank': 'CLASS', 'match': 'manual', 'src': 'manual', 'at': '2026-11-04', 'note': 'x'}})
             self.assertEqual(check(r)[0], [])
     def test_problems(self):
         with tempfile.TemporaryDirectory() as r:
             self.tree(r)
             ok, rec = taxonomy.classify({'tl': 2}, EXACT, at='2026-11-04')
-            put(r, 'data/species/taxonomy.json', {'ab': rec, 'ef': rec, 'zz': dict(rec, extra=1)})
+            taxput(r, {'ab': dict(rec, extra=1), 'ef': rec})
             put(r, 'data/species/taxonomy_review.json', {'ab': {'match': 'none', 'conf': 0, 'why': 'x', 'at': '2026-11-04'}})
             text = ' | '.join(check(r)[0])
-            for want in ("'ef' is not a species of kind taxon", "'zz' is not a species of kind taxon", "Additional properties are not allowed ('extra'", "'ab' is both accepted and in the review list"):
+            for want in ("'ef' is not a species of kind taxon", "Additional properties are not allowed ('extra'", "'ab' is both accepted and in the review list"):
                 self.assertIn(want, text)
 
 if __name__ == '__main__': unittest.main()

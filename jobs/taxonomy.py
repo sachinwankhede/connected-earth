@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """taxonomy.py: kingdom, phylum, class, order and family for every species of kind "taxon" (#254), from the GBIF backbone.
 Writes two sidecar files, both keyed by species id (sid), by this job only:
-  data/species/taxonomy.json         accepted matches {sid: {kingdom, phylum, class, order, family, rank, key, match, conf, gname, src, at}}
+  each species row's own `tax`        accepted match {kingdom, phylum, class, order, family, rank, key, match, conf, gname, src, at} (#1802; there is no taxonomy.json any more)
   data/species/taxonomy_review.json  doubtful or missing matches {sid: {match, conf, gname, rank, kingdom, why, at}}: the owner looks at these; nothing is guessed
 A species that is no longer a taxon is dropped from both files; data/species/taxonomy_manual.json (by hand) wins over GBIF.
 Resumable: a species already in either file is skipped. LIMIT=n does at most n species this run (0 = all left).
@@ -12,7 +12,6 @@ import datetime, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 import os as _os, sys as _sys; _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), 'lib')); import fetch   # every download goes through the allowed-sources guard (lib/fetch.py)
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(ROOT, 'build'))
-OUT = os.path.join(ROOT, 'data', 'species', 'taxonomy.json')
 REVIEW = os.path.join(ROOT, 'data', 'species', 'taxonomy_review.json')
 MANUAL = os.path.join(ROOT, 'data', 'species', 'taxonomy_manual.json')   # entered by hand, for names GBIF cannot decide; wins over everything
 UA = {'User-Agent': 'ConnectedEarth/1.0 (+https://connected-earth-5ps.pages.dev/)'}
@@ -115,7 +114,7 @@ def save(path, d):
 def main():
     import species
     rows = {r['sid']: r for r in species.table().values() if r.get('sk') == 'taxon'}
-    got = json.load(open(OUT)) if os.path.exists(OUT) else {}
+    got = dict(species.taxonomy())   # the matches now in the rows; the run's result goes back into them at the end (#1802)
     rev = json.load(open(REVIEW)) if os.path.exists(REVIEW) else {}
     for d in (got, rev):   # a species that stopped being a taxon (turned into a group) drops out
         for sid in [x for x in d if x not in rows]: del d[sid]
@@ -136,9 +135,9 @@ def main():
             ok2, rec2 = pick(row, by_name(row))
             if ok2: ok, rec = ok2, rec2
         (got if ok else rev)[sid] = rec
-        if n % 50 == 0 or n == len(todo): save(OUT, got); save(REVIEW, rev); print(n, 'of', len(todo), flush=True)
-    save(OUT, got); save(REVIEW, rev)
-    sys.path.insert(0, os.path.join(ROOT, 'jobs')); import recheck; c, m = recheck.fill_tax(ROOT, dry=False)   # the match goes into each species' own record (#1802), through the row writer
+        if n % 50 == 0 or n == len(todo): save(REVIEW, rev); print(n, 'of', len(todo), flush=True)
+    save(REVIEW, rev)
+    sys.path.insert(0, os.path.join(ROOT, 'jobs')); import recheck; c, m = recheck.fill_tax(ROOT, dry=False, tax=got)   # the match goes into each species' own record (#1802), through the row writer
     print('rows updated: %d; taxon rows with no match: %d' % (c, m))
     print('done: %d matched, %d to review' % (len(got), len(rev)))
 

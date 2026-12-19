@@ -46,10 +46,9 @@ def counts(root):
 def row_errors(root):
     """A species row that records where its sentence came from (`aboutFrom`, #1802) must say it fully and truthfully: the row has a sentence, the title is the row's own Wikipedia page, the revision is a whole number and the day is a date."""
     import glob, re
-    errs = []; stamps = _load(root, 'data', 'species', 'about_source.json') or {}; taxo = _load(root, 'data', 'species', 'taxonomy.json') or {}
+    errs = []; stamps = _load(root, 'data', 'species', 'about_source.json') or {}
     for f in sorted(glob.glob(os.path.join(root, 'data', 'species', 'rows', '*', '*.json'))):
         with open(f, encoding='utf-8') as h: r = json.load(h)
-        if r.get('tax') is not None and r.get('tax') != taxo.get(r.get('sid')): errs.append('%s: tax differs from data/species/taxonomy.json (both exist until stage 2 ends; run jobs/recheck.py filltax, #1802)' % r.get('sid'))
         a = r.get('aboutFrom')
         if a is None:   # a sentence read from a stamped page must say where it came from; the species job step `recheck.py fill` sets it (#1813)
             st = stamps.get(r.get('wiki')) or {}
@@ -61,8 +60,18 @@ def row_errors(root):
         elif not isinstance(a.get('rev'), int) or not re.match(r'^\d{4}-\d\d-\d\d$', str(a.get('at'))): errs.append('%s: aboutFrom needs a whole-number revision and a day' % sid)
     return errs
 
+SPECIES_FILES = {'rows', 'about.json', 'about_source.json', 'conservation.json', 'conservation_asked.json', 'order_names.json', 'search_vocabulary.json', 'tab_groups.json',
+                 'taxonomy_manual.json', 'taxonomy_renamed.json', 'taxonomy_review.json'}
+RETIRING = {'taxonomy.json'}   # still on disk until the data job `recheck.py retire` removes it (#1802 stage 2d); a follow-up pull request then drops this line
+
+def file_errors(root):
+    """data/species/ holds the per-species rows plus these named lists; a species fact has one home, its row (#1802). A new shared file there, such as a per-species table beside the rows, fails here: put the fact in the row, or name the list in SPECIES_FILES with a reason in the pull request."""
+    d = os.path.join(root, 'data', 'species')
+    if not os.path.isdir(os.path.join(d, 'rows')): return []   # a tree without rows is a test fixture in the older one-file shape
+    return ['data/species/%s is not a known file: a fact about one species goes in its row (data/species/rows), not in a shared file (#1802)' % n for n in sorted(os.listdir(d)) if n not in SPECIES_FILES | RETIRING]
+
 def check(root):
-    a, c = counts(root); errs = row_errors(root)
+    a, c = counts(root); errs = row_errors(root) + file_errors(root)
     if a > ABOUT_UNSTAMPED_LIMIT: errs.append('%d species sentences have no Wikipedia revision recorded, over the limit of %d (#1662): the job that wrote them must call lib/speciessource.stamp' % (a, ABOUT_UNSTAMPED_LIMIT))
     if c > CONSERVATION_UNDATED_LIMIT: errs.append('%d conservation entries have no date, over the limit of %d (#1662): the job that wrote them must set `at`' % (c, CONSERVATION_UNDATED_LIMIT))
     return errs

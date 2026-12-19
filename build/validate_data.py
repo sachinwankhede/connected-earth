@@ -397,11 +397,12 @@ def check(root):
     ld = os.path.join(root, 'data', 'ledger')   # docs/ADD-SPECIES.md: the refusal ledger, one file per kind, written only by lib/creation_ledger.py
     for f in sorted(os.listdir(ld)) if os.path.isdir(ld) else []:
         if f.endswith('.json'): shape(json.load(open(os.path.join(ld, f))), 'ledger', 'data/ledger/' + f, errs)
-    tx = load(root, 'data', 'species', 'taxonomy.json'); rv = load(root, 'data', 'species', 'taxonomy_review.json')
+    tx = {sid: r['tax'] for sid, r in sp.items() if r.get('tax')}   # the matches are the rows' own `tax` (#1802), checked here against the same shape as before
+    rv = load(root, 'data', 'species', 'taxonomy_review.json')
     man = load(root, 'data', 'species', 'taxonomy_manual.json')
     if tx is not None or rv is not None or man is not None:
         taxa = {r.get('sid') for r in sp.values() if r.get('sk') == 'taxon'}
-        for obj, kind, name in ((tx, 'taxonomy', 'taxonomy.json'), (rv, 'taxonomy-review', 'taxonomy_review.json')):
+        for obj, kind, name in ((tx, 'taxonomy', 'rows (tax)'), (rv, 'taxonomy-review', 'taxonomy_review.json')):
             if obj is None: continue
             shape(obj, kind, 'data/species/' + name, errs)
             for sid in sorted(set(obj) - taxa): errs.append('data/species/%s: %r is not a species of kind taxon' % (name, sid))

@@ -87,4 +87,22 @@ class FillTax(unittest.TestCase):
         self.assertEqual(rc.fill_tax('.', dry=True, rows=rows, tax={}), (2, 1))
 
 
+
+class RetireTaxonomy(unittest.TestCase):   # #1802 stage 2d
+    def _root(self, row_tax):
+        import tempfile
+        d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'data', 'species', 'rows', 'ab'))
+        json.dump({'sid': 'abc', 'sk': 'taxon', 'latin': 'A b', 'name': 'AB', 'wiki': 'A b', 'tl': 2, 'ic': 'x', 'desc': 'd', 'about': 'x', **({'tax': row_tax} if row_tax else {})}, open(os.path.join(d, 'data', 'species', 'rows', 'ab', 'abc.json'), 'w'))
+        json.dump({'abc': {'key': 1, 'at': '2026-12-19', 'src': 'gbif'}}, open(os.path.join(d, 'data', 'species', 'taxonomy.json'), 'w')); return d
+
+    def test_the_file_goes_only_when_every_entry_is_in_its_row(self):
+        same = {'key': 1, 'at': '2026-12-19', 'src': 'gbif'}
+        d = self._root(dict(same, key=2)); f = os.path.join(d, 'data', 'species', 'taxonomy.json')
+        self.assertEqual(rc.retire_taxonomy(d, dry=False), (1, ['abc'])); self.assertTrue(os.path.exists(f))   # differs: nothing removed
+        d = self._root(None); self.assertEqual(rc.retire_taxonomy(d, dry=False)[1], ['abc'])   # no tax in the row: nothing removed
+        d = self._root(same); f = os.path.join(d, 'data', 'species', 'taxonomy.json')
+        self.assertEqual(rc.retire_taxonomy(d, dry=True), (1, [])); self.assertTrue(os.path.exists(f))   # a dry run removes nothing
+        self.assertEqual(rc.retire_taxonomy(d, dry=False), (1, [])); self.assertFalse(os.path.exists(f))
+        self.assertEqual(rc.retire_taxonomy(d, dry=False), (0, []))   # already gone
+
 if __name__ == '__main__': unittest.main()

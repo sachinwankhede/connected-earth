@@ -1,6 +1,7 @@
 """#887 step 5b: lib/place_inputs.py records the food web (and story) inputs of a place; a web that changed without a new stamp fails."""
 import json, os, sys, tempfile, unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, os.path.join(ROOT, 'tests', 'jobs'))   # rows_test.put_tax (fixture helper)
 sys.path.insert(0, os.path.join(ROOT, 'lib'))
 import place_inputs as pi
 
@@ -65,10 +66,10 @@ class T(unittest.TestCase):
         pi.stamp(r); self.assertEqual(pi.PlaceInputs(r).recs['p']['area'], {'sa': 'search'})
 
     def test_gbif_evidence_needs_an_occurrence_id(self):   # #1456
-        r = tree({'p': place()}); pi.stamp(r); os.makedirs(os.path.join(r, 'data', 'species')); json.dump({'sa': {'rank': 'SPECIES', 'key': 5}}, open(os.path.join(r, 'data', 'species', 'taxonomy.json'), 'w'))
+        r = tree({'p': place()}); pi.stamp(r); import rows_test as RT; RT.put_tax(r, {'sa': {'rank': 'SPECIES', 'key': 5}})   # the row's own match (#1802)
         x = pi.PlaceInputs(r); x.add_area('p', {'sa': 'gbif:6:outline:123'}); x.commit(); self.assertTrue(any('own key' in e for e in pi.PlaceInputs(r).check()[0]))
         x = pi.PlaceInputs(r); x.add_area('p', {'sa': 'gbif:5:outline:123'}); x.commit(); self.assertEqual(pi.PlaceInputs(r).check()[0], [])
-        json.dump({'sa': {'rank': 'SPECIES', 'key': 9}}, open(os.path.join(r, 'data', 'species', 'taxonomy.json'), 'w'))   # renamed: the key moved to 9, a record under the old key 5 still counts only once the old key is on file (#1760)
+        RT.put_tax(r, {'sa': {'rank': 'SPECIES', 'key': 9}})   # renamed: the key moved to 9, a record under the old key 5 still counts only once the old key is on file (#1760)
         self.assertTrue(any('own key' in e for e in pi.PlaceInputs(r).check()[0]))
         json.dump({'sa': [5]}, open(os.path.join(r, 'data', 'species', 'taxonomy_renamed.json'), 'w')); self.assertEqual(pi.PlaceInputs(r).check()[0], [])
         x = pi.PlaceInputs(r); x.add_area('p', {'sa': 'gbif:5:outline:'}); x.commit(); self.assertTrue(any('evidence is not' in e for e in pi.PlaceInputs(r).check()[0]))
