@@ -156,7 +156,7 @@ def retire_conservation(root, dry=True):
     fc = os.path.join(root, 'data', 'species', 'conservation.json'); fa = os.path.join(root, 'data', 'species', 'conservation_asked.json')
     if not os.path.exists(fc) and not os.path.exists(fa): return 0, []
     have = ss._load(root, 'data', 'species', 'conservation.json') or {}; asked = ss._load(root, 'data', 'species', 'conservation_asked.json') or []; tab = rowlib.Rows(root).tab
-    bad = sorted(sid for sid, v in have.items() if (tab.get(sid) or {}).get('cons') != v) + sorted(sid for sid in asked if not (tab.get(sid) or {}).get('cons'))
+    bad = sorted(sid for sid, v in have.items() if (tab.get(sid) or {}).get('cons') != v) + sorted(sid for sid in asked if (tab.get(sid) or {}).get('sk') == 'taxon' and not tab[sid].get('cons'))   # a group or resource row has no status to carry (conservation is for taxa only): its entry is simply dropped with the file
     if not bad and not dry:
         for f in (fc, fa):
             if os.path.exists(f): os.remove(f)

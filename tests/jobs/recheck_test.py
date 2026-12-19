@@ -120,5 +120,7 @@ class RetireConservation(unittest.TestCase):   # #1802 stage 3b
         self.assertEqual(rc.retire_conservation(d, dry=False), (1, [])); self.assertFalse(os.path.exists(f) or os.path.exists(g))
         self.assertEqual(rc.retire_conservation(d, dry=False), (0, []))   # already gone
         d = self._root({'none': True, 'at': '2026-12-19'}); self.assertEqual(rc.retire_conservation(d, dry=False)[1], [])   # asked, and the row says so
+        d = self._root(None, asked=('abc', 'zzz')); import json as _j; r = os.path.join(d, 'data', 'species', 'rows', 'ab', 'abc.json'); row = _j.load(open(r)); row['sk'] = 'group'; _j.dump(row, open(r, 'w'))
+        self.assertEqual(rc.retire_conservation(d, dry=False)[1], [])   # asked about a group row (and an id with no row): nothing to carry, the entry goes with the file
 
 if __name__ == '__main__': unittest.main()
