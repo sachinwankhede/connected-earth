@@ -22,9 +22,9 @@ class SpeciesTab(unittest.TestCase):
         self.assertFalse(B.TAB_FISH & B.TAB_REPTILES)
         self.assertTrue({'Actinopterygii', 'Elasmobranchii'} <= B.TAB_FISH and {'Squamata', 'Testudines'} <= B.TAB_REPTILES)
 
-    @unittest.skipUnless(os.path.exists(os.path.join(ROOT, 'data', 'species', 'taxonomy.json')), 'needs the data')
+    @unittest.skipUnless(os.path.isdir(os.path.join(ROOT, 'data', 'species', 'rows')), 'needs the data')
     def test_order_names_match_real_orders(self):   # #534: an everyday name is for an order that exists, and two orders never share a name
-        tx = json.load(open(os.path.join(ROOT, 'data', 'species', 'taxonomy.json'), encoding='utf-8'))
+        import species; tx = species.taxonomy(ROOT)   # each row's own match (#1802)
         real = {r.get('order') for r in tx.values()}
         self.assertEqual(sorted(set(B.ORDER_NAMES) - real), [], 'every table entry is a real order')
         self.assertEqual(len(set(B.ORDER_NAMES.values())), len(B.ORDER_NAMES), 'no name is used twice')

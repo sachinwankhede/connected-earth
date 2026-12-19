@@ -40,16 +40,16 @@ class Job(unittest.TestCase):
         d = tree(); res, stopped = A.run([TAXON], Fake(), d, dry=False, now=DAY, log=lambda *a: None)
         sid = res[0]['id']; self.assertEqual((res[0]['status'], stopped), ('added', None)); self.assertRegex(sid, r'^[bcdfghjkmnpqrstvwxz2-9]{8}$')   # a minted uid (#1706)
         self.assertTrue(os.path.exists(os.path.join(d, 'data', 'species', 'rows', sid[:2], sid + '.json')))
-        self.assertIn(sid, json.load(open(os.path.join(d, 'data', 'species', 'taxonomy.json'))))
+        self.assertFalse(os.path.exists(os.path.join(d, 'data', 'species', 'taxonomy.json')))   # the match is in the row (#1802)
         self.assertEqual(json.load(open(os.path.join(d, 'data', 'species', 'conservation.json')))[sid]['c'], 'LC')
         self.assertIn('Eastern coyote', json.load(open(os.path.join(d, 'data', 'species', 'about.json'))))
         w = species_photos.SpeciesPhotos(d); self.assertTrue(w.has(sid) and w.has_medium(sid) and w.has_large(sid)); self.assertEqual(w.check(), [])
         row = json.load(open(os.path.join(d, 'data', 'species', 'rows', sid[:2], sid + '.json')))
         self.assertEqual((row['sk'], row['tl'], row['ic'], row['src'], row['at'], row['about'][:9]), ('taxon', 4, 'coyote', 'addspecies', '2026-11-22', 'The easte'))
-        self.assertEqual(row['tax'], json.load(open(os.path.join(d, 'data', 'species', 'taxonomy.json')))[sid])   # the match is in the species' own record (#1802)
+        self.assertEqual((row['tax']['key'], row['tax']['match']), (77, 'exact'))   # the match is in the species' own record (#1802)
         try:
             import jsonschema
-            for kind, rec in (('species-row', row), ('taxonomy', {sid: json.load(open(os.path.join(d, 'data', 'species', 'taxonomy.json')))[sid]}), ('ledger', {})):
+            for kind, rec in (('species-row', row), ('taxonomy', {sid: row['tax']}), ('ledger', {})):
                 jsonschema.validate(rec, json.load(open(os.path.join(ROOT, 'build', 'schemas', kind + '.schema.json'))))   # what the job writes is what the schemas accept
         except ImportError: pass
         self.assertEqual(sr.SpeciesRows(d).identify('Eastern coyote', 'taxon', 'Canis latrans var')['status'], 'exists')   # a second run finds it

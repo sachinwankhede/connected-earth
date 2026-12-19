@@ -72,10 +72,10 @@ class Identify(Base):
 
 class CheckPlace(Base):
     def test_d6_an_eaten_link_to_an_obligate_scavenger_is_refused(self):   # owner 1 Dec: a vulture only scavenges
-        RT.w(self.d, 'data/species/taxonomy.json', {'ss01-x': {'family': 'Cathartidae', 'gname': 'Cathartes aura'}}); self.pl = P.Places(self.d)
+        RT.put_tax(self.d, {'ss01-x': {'family': 'Cathartidae', 'gname': 'Cathartes aura'}}); self.pl = P.Places(self.d)
         eaten = place(raw=[['n0', 'n1']]); scav = place(raw=[['n0', 'n1', 's']])
         self.assertTrue(any('D6' in e for e in self.pl.check_place(eaten))); self.assertEqual(self.pl.check_place(scav), [])
-        RT.w(self.d, 'data/species/taxonomy.json', {'ss01-x': {'family': 'Canidae', 'gname': 'Canis latrans'}}); self.pl = P.Places(self.d)
+        RT.put_tax(self.d, {'ss01-x': {'family': 'Canidae', 'gname': 'Canis latrans'}}); self.pl = P.Places(self.d)
         self.assertEqual(self.pl.check_place(eaten), [], 'a facultative scavenger may be eaten-kind')
 
     def test_a_good_place_has_no_problems(self): self.assertEqual(self.pl.check_place(place()), [])
@@ -342,7 +342,7 @@ class Admission(Base):
         row = dict(RT.row('ss00-x', 'Species 0', 'Species page 0', latin='Specius n0', tl=1), stage='pilot', about=have.get('about', 'A plant.'))
         RT.w(self.d, 'data/species/rows/ss/ss00-x.json', row, indent=1)
         RT.w(self.d, 'photos/species_pictures.json', {'ss00-x': {'file': 'x', 'author': 'A'}} if have.get('picture', True) else {})
-        RT.w(self.d, 'data/species/taxonomy.json', {'ss00-x': {'key': 1, 'rank': 'SPECIES'}} if have.get('taxonomy', True) else {})
+        if have.get('taxonomy', True): RT.put_tax(self.d, {'ss00-x': {'key': 1, 'rank': 'SPECIES'}})   # the row's own match (#1802)
         self.pl = P.Places(self.d)
 
     def test_a_pilot_row_that_meets_every_main_rule_is_promoted_with_the_place(self):   # owner 13 Dec: one definition, rows.main_problems
