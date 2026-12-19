@@ -14,5 +14,19 @@
   "title": "Straw-coloured fruit bat",
   "rev": 1384684600,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Pteropodidae",
+  "gname": "Eidolon helvum (Kerr, 1792)",
+  "key": 2432851,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Chiroptera",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

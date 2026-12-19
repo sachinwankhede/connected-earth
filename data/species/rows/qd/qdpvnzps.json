@@ -16,5 +16,19 @@
   "title": "Poa arctica",
   "rev": 1390187398,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Liliopsida",
+  "conf": 98,
+  "family": "Poaceae",
+  "gname": "Poa arctica R.Br.",
+  "key": 2704207,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

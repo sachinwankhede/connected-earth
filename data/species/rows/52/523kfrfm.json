@@ -16,5 +16,19 @@
   "title": "Hypsiprymnodon moschatus",
   "rev": 1385234217,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-07",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Hypsiprymnodontidae",
+  "gname": "Hypsiprymnodon moschatus Ramsay, 1876",
+  "key": 2440014,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Diprotodontia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

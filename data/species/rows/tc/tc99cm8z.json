@@ -16,5 +16,19 @@
   "title": "Jentink's squirrel",
   "rev": 1385962271,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Sciuridae",
+  "gname": "Sundasciurus jentinki (Thomas, 1887)",
+  "key": 2437482,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

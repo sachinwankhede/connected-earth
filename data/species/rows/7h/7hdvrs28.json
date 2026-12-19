@@ -14,5 +14,19 @@
   "title": "Patagonian mara",
   "rev": 1380186999,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Caviidae",
+  "gname": "Dolichotis patagonum (Zimmermann, 1780)",
+  "key": 2437619,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -9,5 +9,19 @@
  "sid": "426qzztv",
  "sk": "taxon",
  "src": "legacy",
- "was": "spathodea"
+ "was": "spathodea",
+ "tax": {
+  "at": "2026-12-17",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Bignoniaceae",
+  "gname": "Spathodea campanulata Beauverd",
+  "key": 3172574,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

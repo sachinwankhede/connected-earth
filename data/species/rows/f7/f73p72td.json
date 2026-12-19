@@ -14,5 +14,19 @@
   "title": "Allium tolmiei",
   "rev": 1368732727,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Amaryllidaceae",
+  "gname": "Allium tolmiei Baker",
+  "key": 2857235,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asparagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

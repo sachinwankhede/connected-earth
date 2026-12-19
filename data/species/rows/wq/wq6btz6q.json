@@ -14,5 +14,19 @@
   "title": "Pseudotsuga menziesii",
   "rev": 1384082877,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Pinopsida",
+  "conf": 99,
+  "family": "Pinaceae",
+  "gname": "Pseudotsuga menziesii (Mirb.) Franco",
+  "key": 2685796,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Pinales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

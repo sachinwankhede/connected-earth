@@ -14,5 +14,19 @@
   "title": "Koeberlinia spinosa",
   "rev": 1382375694,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Koeberliniaceae",
+  "gname": "Koeberlinia spinosa Zucc.",
+  "key": 3054188,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Brassicales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

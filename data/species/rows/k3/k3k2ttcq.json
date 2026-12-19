@@ -14,5 +14,19 @@
   "title": "Eucera hamata",
   "rev": 1066068948,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Apidae",
+  "gname": "Eucera hamata (Bradley, 1942)",
+  "key": 1341092,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

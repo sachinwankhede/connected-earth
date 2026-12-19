@@ -16,5 +16,19 @@
   "title": "Salix monticola",
   "rev": 1315306920,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Salicaceae",
+  "gname": "Salix monticola Bebb",
+  "key": 5372897,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

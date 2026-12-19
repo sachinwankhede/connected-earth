@@ -14,5 +14,19 @@
   "title": "Achlys triphylla",
   "rev": 1372147729,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Berberidaceae",
+  "gname": "Achlys triphylla (Sm.) DC.",
+  "key": 5371714,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ranunculales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

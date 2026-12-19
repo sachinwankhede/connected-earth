@@ -16,5 +16,19 @@
   "title": "Giant armadillo",
   "rev": 1380800291,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Dasypodidae",
+  "gname": "Priodontes maximus (Kerr, 1792)",
+  "key": 5220096,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cingulata",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

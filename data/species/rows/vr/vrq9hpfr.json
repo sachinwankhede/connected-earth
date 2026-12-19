@@ -14,5 +14,19 @@
   "title": "Heliotropium curassavicum",
   "rev": 1378616395,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Heliotropiaceae",
+  "gname": "Heliotropium curassavicum L.",
+  "key": 2925786,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Boraginales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

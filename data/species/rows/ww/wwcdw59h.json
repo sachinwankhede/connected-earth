@@ -15,5 +15,19 @@
   "title": "Tenrec",
   "rev": 1388847032,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 96,
+  "family": "Tenrecidae",
+  "gname": "Tenrecidae",
+  "key": 9613,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Afrosoricida",
+  "phylum": "Chordata",
+  "rank": "FAMILY",
+  "src": "gbif"
  }
 }

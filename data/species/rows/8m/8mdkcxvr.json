@@ -16,5 +16,19 @@
   "title": "Sporobolus ioclados",
   "rev": 1372345363,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Poaceae",
+  "gname": "Sporobolus ioclados (Nees ex Trin.) Nees",
+  "key": 4149487,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

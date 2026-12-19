@@ -14,5 +14,19 @@
   "title": "Dianthidium simile",
   "rev": 1171983875,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Megachilidae",
+  "gname": "Dianthidium simile (Cresson, 1864)",
+  "key": 1337558,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

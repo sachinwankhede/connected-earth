@@ -14,5 +14,19 @@
   "title": "Thelesperma filifolium",
   "rev": 1321738768,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Asteraceae",
+  "gname": "Thelesperma filifolium (Hook.) A.Gray",
+  "key": 3095931,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

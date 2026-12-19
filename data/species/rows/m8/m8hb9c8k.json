@@ -16,5 +16,19 @@
   "title": "Viola hirsutula",
   "rev": 1299752287,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Violaceae",
+  "gname": "Viola hirsutula Brainerd",
+  "key": 5331320,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

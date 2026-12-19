@@ -16,5 +16,19 @@
   "title": "Ficus citrifolia",
   "rev": 1373107598,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Moraceae",
+  "gname": "Ficus citrifolia Mill.",
+  "key": 5361938,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

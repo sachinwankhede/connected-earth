@@ -14,5 +14,19 @@
   "title": "Potamogeton crispus",
   "rev": 1298555054,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 98,
+  "family": "Potamogetonaceae",
+  "gname": "Potamogeton crispus L.",
+  "key": 5301162,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Alismatales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

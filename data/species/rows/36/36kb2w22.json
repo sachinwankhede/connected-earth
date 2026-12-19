@@ -10,5 +10,19 @@
  "src": "legacy",
  "about": "Malosma is a monotypic genus comprising the species Malosma laurina.",
  "stage": "pilot",
- "was": "malosma"
+ "was": "malosma",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "conf": 94,
+  "family": "Anacardiaceae",
+  "gname": "Malosma Engl.",
+  "key": 7723453,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Sapindales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

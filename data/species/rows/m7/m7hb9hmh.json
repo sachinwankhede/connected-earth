@@ -14,5 +14,19 @@
   "title": "Limenitis weidemeyerii",
   "rev": 1380691150,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Nymphalidae",
+  "gname": "Limenitis weidemeyerii Edwards, 1861",
+  "key": 5714333,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -16,5 +16,19 @@
   "title": "Aframomum limbatum",
   "rev": 1345637695,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Zingiberaceae",
+  "gname": "Aframomum limbatum (Oliv. & D.Hanb.) K.Schum.",
+  "key": 2758841,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Zingiberales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

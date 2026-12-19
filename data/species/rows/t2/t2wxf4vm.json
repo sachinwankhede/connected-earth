@@ -16,5 +16,19 @@
   "title": "Erechtites hieraciifolius",
   "rev": 1383925056,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Asteraceae",
+  "gname": "Erechtites hieraciifolius (L.) Raf. ex DC.",
+  "key": 3132457,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

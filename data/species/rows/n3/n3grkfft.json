@@ -14,5 +14,19 @@
   "title": "Castilleja indivisa",
   "rev": 1186266103,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Orobanchaceae",
+  "gname": "Castilleja indivisa Engelm.",
+  "key": 3170612,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

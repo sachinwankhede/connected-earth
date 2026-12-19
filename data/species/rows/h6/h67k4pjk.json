@@ -14,5 +14,19 @@
   "title": "Gentiana septemfida",
   "rev": 1354941939,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Gentianaceae",
+  "gname": "Gentiana septemfida Pall.",
+  "key": 3170066,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Gentianales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

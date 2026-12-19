@@ -15,5 +15,19 @@
   "title": "Streptopelia semitorquata",
   "rev": 1389577701,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-08",
+  "class": "Aves",
+  "conf": 99,
+  "family": "Columbidae",
+  "gname": "Streptopelia semitorquata (Rüppell, 1837)",
+  "key": 2495707,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Columbiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

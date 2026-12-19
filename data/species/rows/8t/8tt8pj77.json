@@ -15,5 +15,19 @@
   "title": "Erythrocebus patas",
   "rev": 1383874799,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-07",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cercopithecidae",
+  "gname": "Erythrocebus patas (Schreber, 1774)",
+  "key": 2436548,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Primates",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

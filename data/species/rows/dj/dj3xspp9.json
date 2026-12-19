@@ -14,5 +14,19 @@
   "title": "Aphelocoma woodhouseii",
   "rev": 1378900538,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Corvidae",
+  "gname": "Aphelocoma woodhouseii (S.F.Baird, 1858)",
+  "key": 5844900,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

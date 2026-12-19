@@ -16,5 +16,16 @@
   "title": "Moss",
   "rev": 1387425847,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 94,
+  "gname": "Bryophyta",
+  "key": 35,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "phylum": "Bryophyta",
+  "rank": "PHYLUM",
+  "src": "gbif"
  }
 }

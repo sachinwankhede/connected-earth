@@ -16,5 +16,18 @@
   "title": "Butterflyfish",
   "rev": 1351759637,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "conf": 96,
+  "family": "Chaetodontidae",
+  "gname": "Chaetodontidae",
+  "key": 8517,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "FAMILY",
+  "src": "gbif"
  }
 }

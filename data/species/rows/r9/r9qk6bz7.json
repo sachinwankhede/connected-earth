@@ -14,5 +14,19 @@
   "title": "Blacktip reef shark",
   "rev": 1390119951,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Elasmobranchii",
+  "conf": 100,
+  "family": "Carcharhinidae",
+  "gname": "Carcharhinus melanopterus (Quoy & Gaimard, 1824)",
+  "key": 2417981,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carcharhiniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

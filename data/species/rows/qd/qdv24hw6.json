@@ -14,5 +14,19 @@
   "title": "Red brocket",
   "rev": 1389833880,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cervidae",
+  "gname": "Mazama americana (Erxleben, 1777)",
+  "key": 5220123,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

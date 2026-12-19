@@ -15,5 +15,19 @@
   "title": "Earthworm",
   "rev": 1392110269,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Clitellata",
+  "conf": 96,
+  "family": "Megascolecidae",
+  "gname": "Megascolecidae",
+  "key": 2254,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Crassiclitellata",
+  "phylum": "Annelida",
+  "rank": "FAMILY",
+  "src": "gbif"
  }
 }

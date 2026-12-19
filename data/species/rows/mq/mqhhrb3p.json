@@ -14,5 +14,19 @@
   "title": "Nine-banded armadillo",
   "rev": 1391927139,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Dasypodidae",
+  "gname": "Dasypus novemcinctus Linnaeus, 1758",
+  "key": 2440779,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cingulata",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

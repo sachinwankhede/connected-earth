@@ -16,5 +16,19 @@
   "title": "Thylogale stigmatica",
   "rev": 1360615342,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-07",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Macropodidae",
+  "gname": "Thylogale stigmatica (Gould, 1860)",
+  "key": 2440164,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Diprotodontia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

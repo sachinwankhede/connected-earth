@@ -14,5 +14,19 @@
   "title": "Cercyonis oetus",
   "rev": 1378338375,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Nymphalidae",
+  "gname": "Cercyonis oetus Boisduval, 1869",
+  "key": 1915470,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

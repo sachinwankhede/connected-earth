@@ -14,5 +14,19 @@
   "title": "Hispaniolan lizard cuckoo",
   "rev": 1314716288,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Cuculidae",
+  "gname": "Coccyzus longirostris (Hermann, 1783)",
+  "key": 7340216,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cuculiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

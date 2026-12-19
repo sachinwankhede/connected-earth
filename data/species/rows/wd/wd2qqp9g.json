@@ -14,5 +14,19 @@
   "title": "Salvia dorrii",
   "rev": 1381223043,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Lamiaceae",
+  "gname": "Salvia dorrii (Kellogg) Abrams",
+  "key": 2927059,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

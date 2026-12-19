@@ -14,5 +14,19 @@
   "title": "Odocoileus hemionus",
   "rev": 1390505330,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cervidae",
+  "gname": "Odocoileus hemionus (Rafinesque, 1817)",
+  "key": 2440974,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

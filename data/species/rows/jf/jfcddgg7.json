@@ -15,5 +15,19 @@
   "title": "Ryparosa kurrangii",
   "rev": 1292580400,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-07",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Achariaceae",
+  "gname": "Ryparosa kurrangii B.L.Webber",
+  "key": 3880375,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

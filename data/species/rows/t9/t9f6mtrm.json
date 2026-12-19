@@ -16,5 +16,19 @@
   "title": "Echinochloa colona",
   "rev": 1306381652,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-17",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Poaceae",
+  "gname": "Echinochloa colonum (L.) Link",
+  "key": 6431411,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -9,5 +9,19 @@
  "sid": "hs7fgdbx",
  "sk": "taxon",
  "src": "legacy",
- "was": "phoenicopterus-roseus"
+ "was": "phoenicopterus-roseus",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Phoenicopteridae",
+  "gname": "Phoenicopterus roseus Pallas, 1811",
+  "key": 4352332,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Phoenicopteriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

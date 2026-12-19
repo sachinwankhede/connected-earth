@@ -14,5 +14,19 @@
   "title": "Viburnum plicatum",
   "rev": 1376546798,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Viburnaceae",
+  "gname": "Viburnum plicatum Thunb.",
+  "key": 2888622,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Dipsacales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

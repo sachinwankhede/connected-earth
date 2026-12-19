@@ -10,5 +10,19 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "camnula"
+ "was": "camnula",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Insecta",
+  "conf": 96,
+  "family": "Acrididae",
+  "gname": "Camnula Stål, 1873",
+  "key": 1711607,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Orthoptera",
+  "phylum": "Arthropoda",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

@@ -14,5 +14,19 @@
   "title": "Dingiso",
   "rev": 1382021501,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Macropodidae",
+  "gname": "Dendrolagus mbaiso Flannery, Boeadi & Szalay, 1995",
+  "key": 2440211,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Diprotodontia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -10,5 +10,19 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "dasyochloa"
+ "was": "dasyochloa",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Liliopsida",
+  "conf": 92,
+  "family": "Poaceae",
+  "gname": "Dasyochloa Willd. ex Steud., 1840",
+  "key": 8353647,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

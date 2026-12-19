@@ -14,5 +14,19 @@
   "title": "Dicerca divaricata",
   "rev": 1213631954,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Buprestidae",
+  "gname": "Dicerca divaricata (Say, 1823)",
+  "key": 5744554,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Coleoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

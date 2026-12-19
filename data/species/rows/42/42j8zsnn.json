@@ -16,5 +16,19 @@
   "title": "Psidium guajava",
   "rev": 1386331223,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Myrtaceae",
+  "gname": "Psidium guajava L.",
+  "key": 5420380,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Myrtales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

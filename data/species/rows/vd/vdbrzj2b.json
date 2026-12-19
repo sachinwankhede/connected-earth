@@ -15,5 +15,19 @@
   "title": "Arvicanthis",
   "rev": 1390026178,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 96,
+  "family": "Muridae",
+  "gname": "Arvicanthis Lesson, 1842",
+  "key": 2438913,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

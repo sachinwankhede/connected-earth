@@ -15,5 +15,19 @@
   "title": "Manilkara",
   "rev": 1354822765,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 92,
+  "family": "Sapotaceae",
+  "gname": "Manilkara Adans.",
+  "key": 2885024,
+  "kingdom": "Plantae",
+  "match": "higher-rank",
+  "order": "Ericales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

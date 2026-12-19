@@ -15,5 +15,19 @@
   "title": "James's flamingo",
   "rev": 1384663593,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Phoenicopteridae",
+  "gname": "Phoenicoparrus jamesi (P.L.Sclater, 1886)",
+  "key": 2481108,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Phoenicopteriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -15,5 +15,19 @@
   "title": "Pearson's horseshoe bat",
   "rev": 1380253327,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Rhinolophidae",
+  "gname": "Rhinolophus pearsonii Horsfield, 1851",
+  "key": 2432658,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Chiroptera",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

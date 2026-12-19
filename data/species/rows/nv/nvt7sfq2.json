@@ -14,5 +14,19 @@
   "title": "Dryopteris intermedia",
   "rev": 1317389991,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Polypodiopsida",
+  "conf": 97,
+  "family": "Dryopteridaceae",
+  "gname": "Dryopteris intermedia (Muhl. ex Willd.) A.Gray",
+  "key": 5275143,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Polypodiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Prenolepis imparis",
   "rev": 1387362835,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Formicidae",
+  "gname": "Prenolepis imparis (Say, 1836)",
+  "key": 1323605,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -16,5 +16,18 @@
   "title": "Crested chameleon",
   "rev": 1314479460,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Chamaeleonidae",
+  "gname": "Trioceros cristatus (Stutchbury, 1837)",
+  "key": 8284585,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Fork-tailed drongo",
   "rev": 1390764438,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Dicruridae",
+  "gname": "Dicrurus adsimilis (Bechstein, 1794)",
+  "key": 2493963,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

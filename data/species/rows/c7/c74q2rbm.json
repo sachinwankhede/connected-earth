@@ -16,5 +16,19 @@
   "title": "Opuntia chlorotica",
   "rev": 1330851216,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Cactaceae",
+  "gname": "Opuntia chlorotica Engelm. & J.M.Bigelow",
+  "key": 5384111,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

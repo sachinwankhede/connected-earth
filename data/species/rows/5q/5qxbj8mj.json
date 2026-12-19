@@ -14,5 +14,19 @@
   "title": "Nelumbo lutea",
   "rev": 1376863468,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Nelumbonaceae",
+  "gname": "Nelumbo lutea (Willd.) Pers.",
+  "key": 7503234,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Proteales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

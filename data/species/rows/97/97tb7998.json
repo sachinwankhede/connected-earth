@@ -15,5 +15,19 @@
   "title": "Hyles livornica",
   "rev": 1379962320,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-07",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Sphingidae",
+  "gname": "Hyles livornica Esper, 1780",
+  "key": 1862765,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

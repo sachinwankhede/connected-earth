@@ -15,5 +15,19 @@
   "title": "American horseshoe crab",
   "rev": 1391402379,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Merostomata",
+  "conf": 100,
+  "family": "Limulidae",
+  "gname": "Limulus polyphemus (Linnaeus, 1758)",
+  "key": 1010610,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Xiphosurida",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -15,5 +15,19 @@
   "title": "Marcgravia",
   "rev": 1302637423,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "conf": 96,
+  "family": "Marcgraviaceae",
+  "gname": "Marcgravia L.",
+  "key": 3189414,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ericales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

@@ -15,5 +15,19 @@
   "title": "Vitex trifolia",
   "rev": 1385316141,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-07",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Lamiaceae",
+  "gname": "Vitex trifolia L.",
+  "key": 2925561,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

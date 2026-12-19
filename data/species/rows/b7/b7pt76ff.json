@@ -14,5 +14,18 @@
   "title": "Northern Bahamian rock iguana",
   "rev": 1383374967,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Iguanidae",
+  "gname": "Cyclura cychlura (Cuvier, 1829)",
+  "key": 5960669,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

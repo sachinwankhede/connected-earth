@@ -9,5 +9,19 @@
  "sid": "f9wfxrhf",
  "sk": "taxon",
  "src": "legacy",
- "was": "ovibos-moschatus"
+ "was": "ovibos-moschatus",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Bovidae",
+  "gname": "Ovibos moschatus (Zimmermann, 1780)",
+  "key": 2441108,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

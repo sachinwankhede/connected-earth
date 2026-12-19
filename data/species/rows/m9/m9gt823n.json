@@ -16,5 +16,19 @@
   "title": "Austrostipa crinita",
   "rev": 1237544506,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Poaceae",
+  "gname": "Austrostipa crinita (Gaudich.) S.W.L.Jacobs & J.Everett",
+  "key": 4105542,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

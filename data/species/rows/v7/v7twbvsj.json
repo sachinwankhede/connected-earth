@@ -15,5 +15,19 @@
   "title": "Giant panda",
   "rev": 1390884569,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Ursidae",
+  "gname": "Ailuropoda melanoleuca (David, 1869)",
+  "key": 2433399,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

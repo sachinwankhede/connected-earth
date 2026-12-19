@@ -14,5 +14,19 @@
   "title": "North American porcupine",
   "rev": 1387276746,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-17",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Erethizontidae",
+  "gname": "Erethizon dorsatus (Linnaeus, 1758)",
+  "key": 6066824,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

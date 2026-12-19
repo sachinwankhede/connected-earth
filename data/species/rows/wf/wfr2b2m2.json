@@ -16,5 +16,19 @@
   "title": "Ficus exasperata",
   "rev": 1373225239,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Moraceae",
+  "gname": "Ficus exasperata Vahl",
+  "key": 7687857,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

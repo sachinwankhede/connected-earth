@@ -16,5 +16,19 @@
   "title": "Pheidole",
   "rev": 1361937686,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Insecta",
+  "conf": 95,
+  "family": "Formicidae",
+  "gname": "Pheidole Westwood, 1839",
+  "key": 1321654,
+  "kingdom": "Animalia",
+  "match": "higher-rank",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

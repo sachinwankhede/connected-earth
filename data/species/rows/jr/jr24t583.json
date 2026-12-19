@@ -16,5 +16,19 @@
   "title": "Hammerhead shark",
   "rev": 1390802492,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-17",
+  "class": "Elasmobranchii",
+  "conf": 96,
+  "family": "Sphyrnidae",
+  "gname": "Sphyrnidae",
+  "key": 2207,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carcharhiniformes",
+  "phylum": "Chordata",
+  "rank": "FAMILY",
+  "src": "gbif"
  }
 }

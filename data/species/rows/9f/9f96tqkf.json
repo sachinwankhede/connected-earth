@@ -14,5 +14,19 @@
   "title": "Erigeron glaucus",
   "rev": 1389778876,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Asteraceae",
+  "gname": "Erigeron glaucus Ker Gawl.",
+  "key": 3146888,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Vanuatu flying fox",
   "rev": 1315215716,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Pteropodidae",
+  "gname": "Pteropus anetianus (Gray, 1870)",
+  "key": 5218677,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Chiroptera",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -15,5 +15,19 @@
   "title": "Asclepias hirtella",
   "rev": 1241023574,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Apocynaceae",
+  "gname": "Asclepias hirtella (Pennell) Woodson",
+  "key": 3170338,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Gentianales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

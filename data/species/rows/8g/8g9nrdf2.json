@@ -14,5 +14,18 @@
   "title": "Yellowfin tuna",
   "rev": 1389122630,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Scombridae",
+  "gname": "Thunnus albacares (Bonnaterre, 1788)",
+  "key": 2374013,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

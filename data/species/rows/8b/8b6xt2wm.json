@@ -15,5 +15,19 @@
   "title": "Kalmia angustifolia",
   "rev": 1355302458,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Ericaceae",
+  "gname": "Kalmia angustifolia L.",
+  "key": 2883007,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ericales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

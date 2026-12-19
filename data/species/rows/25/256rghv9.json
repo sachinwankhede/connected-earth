@@ -14,5 +14,19 @@
   "title": "Culpeo",
   "rev": 1386891156,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Canidae",
+  "gname": "Lycalopex culpaeus (Molina, 1782)",
+  "key": 2434340,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

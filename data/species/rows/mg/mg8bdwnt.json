@@ -14,5 +14,19 @@
   "title": "Asclepias albicans",
   "rev": 1360009021,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Apocynaceae",
+  "gname": "Asclepias albicans S.Watson",
+  "key": 3170348,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Gentianales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

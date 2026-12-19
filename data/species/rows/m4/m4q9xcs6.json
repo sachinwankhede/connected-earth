@@ -15,5 +15,19 @@
   "title": "Antidesma",
   "rev": 1389768592,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "conf": 92,
+  "family": "Phyllanthaceae",
+  "gname": "Antidesma L.",
+  "key": 2874170,
+  "kingdom": "Plantae",
+  "match": "higher-rank",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

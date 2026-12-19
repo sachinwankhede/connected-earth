@@ -14,5 +14,19 @@
   "title": "Viburnum cassinoides",
   "rev": 1344807992,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Viburnaceae",
+  "gname": "Viburnum cassinoides L.",
+  "key": 6369862,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Dipsacales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

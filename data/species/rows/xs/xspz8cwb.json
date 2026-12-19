@@ -16,5 +16,19 @@
   "title": "Potamogeton epihydrus",
   "rev": 1297899500,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Potamogetonaceae",
+  "gname": "Potamogeton epihydrus Raf.",
+  "key": 5301148,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Alismatales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

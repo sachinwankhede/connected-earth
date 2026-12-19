@@ -14,5 +14,19 @@
   "title": "Stenocereus thurberi",
   "rev": 1361901103,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Cactaceae",
+  "gname": "Stenocereus thurberi (Engelm.) Buxb.",
+  "key": 3084384,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Oenothera deltoides",
   "rev": 1326074512,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Onagraceae",
+  "gname": "Oenothera deltoides Torr. & Frém.",
+  "key": 3188882,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Myrtales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

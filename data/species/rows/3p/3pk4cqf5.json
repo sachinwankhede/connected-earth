@@ -16,5 +16,18 @@
   "title": "Holcosus undulatus",
   "rev": 1367558637,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Teiidae",
+  "gname": "Holcosus undulatus (Wiegmann, 1834)",
+  "key": 9415528,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

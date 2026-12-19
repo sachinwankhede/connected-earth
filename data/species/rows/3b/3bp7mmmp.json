@@ -16,5 +16,19 @@
   "title": "Munida gregaria",
   "rev": 1325937167,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-17",
+  "class": "Malacostraca",
+  "conf": 100,
+  "family": "Munididae",
+  "gname": "Grimothea gregaria (Fabricius, 1793)",
+  "key": 4311112,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Decapoda",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

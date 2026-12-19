@@ -15,5 +15,19 @@
   "title": "Eremophila glabra",
   "rev": 1373865598,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-08",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Scrophulariaceae",
+  "gname": "Eremophila glabra (R.Br.) Ostenf.",
+  "key": 6034547,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

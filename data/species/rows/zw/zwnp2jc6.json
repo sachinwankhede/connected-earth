@@ -14,5 +14,19 @@
   "title": "Berchemia scandens",
   "rev": 1381898431,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Rhamnaceae",
+  "gname": "Berchemia scandens (Hill) K.Koch",
+  "key": 3039506,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

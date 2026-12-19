@@ -14,5 +14,19 @@
   "title": "Symphoricarpos longiflorus",
   "rev": 1195446077,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Caprifoliaceae",
+  "gname": "Symphoricarpos longiflorus A.Gray",
+  "key": 2888635,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Dipsacales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

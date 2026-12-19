@@ -14,5 +14,19 @@
   "title": "Pyrrharctia isabella",
   "rev": 1391395233,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Erebidae",
+  "gname": "Pyrrharctia isabella J.E.Smith, 1797",
+  "key": 1807881,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

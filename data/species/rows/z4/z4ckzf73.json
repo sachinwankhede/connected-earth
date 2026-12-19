@@ -15,5 +15,19 @@
   "title": "Stylophorum diphyllum",
   "rev": 1340528944,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Papaveraceae",
+  "gname": "Stylophorum diphyllum (Michx.) Nutt.",
+  "key": 2888466,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ranunculales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

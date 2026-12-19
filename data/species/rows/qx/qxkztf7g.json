@@ -16,5 +16,19 @@
   "title": "Lord Howe woodhen",
   "rev": 1390078966,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Rallidae",
+  "gname": "Gallirallus sylvestris (P.L.Sclater, 1870)",
+  "key": 2474544,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Gruiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

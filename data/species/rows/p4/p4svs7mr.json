@@ -15,5 +15,19 @@
   "title": "Dipterocarpaceae",
   "rev": 1382273803,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 94,
+  "family": "Dipterocarpaceae",
+  "gname": "Dipterocarpaceae",
+  "key": 6645,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malvales",
+  "phylum": "Tracheophyta",
+  "rank": "FAMILY",
+  "src": "gbif"
  }
 }

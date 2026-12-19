@@ -14,5 +14,19 @@
   "title": "Viola pedata",
   "rev": 1306472577,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Violaceae",
+  "gname": "Viola pedata L.",
+  "key": 5331278,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

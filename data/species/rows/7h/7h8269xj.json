@@ -14,5 +14,19 @@
   "title": "Indian Ocean humpback dolphin",
   "rev": 1390649685,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Delphinidae",
+  "gname": "Sousa plumbea (G.Cuvier, 1829)",
+  "key": 2440506,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cetacea",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -16,5 +16,19 @@
   "title": "Ficus sumatrana",
   "rev": 1373723197,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Moraceae",
+  "gname": "Ficus sumatrana (Miq.) Miq.",
+  "key": 5569869,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

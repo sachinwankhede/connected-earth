@@ -14,5 +14,19 @@
   "title": "Hispaniolan hutia",
   "rev": 1381958412,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Capromyidae",
+  "gname": "Plagiodontia aedium F.Cuvier, 1836",
+  "key": 2437638,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

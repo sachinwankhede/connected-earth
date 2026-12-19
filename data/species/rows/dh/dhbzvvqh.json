@@ -14,5 +14,19 @@
   "title": "Solanum nitidibaccatum",
   "rev": 1376169375,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Solanaceae",
+  "gname": "Solanum nitidibaccatum Bitter",
+  "key": 2932147,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Solanales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

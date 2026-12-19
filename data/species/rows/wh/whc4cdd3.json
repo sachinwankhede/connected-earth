@@ -10,5 +10,19 @@
  "sid": "whc4cdd3",
  "sk": "taxon",
  "src": "legacy",
- "was": "pteropus-samoensis"
+ "was": "pteropus-samoensis",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Pteropodidae",
+  "gname": "Pteropus samoensis Peale, 1848",
+  "key": 5218659,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Chiroptera",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -14,5 +14,18 @@
   "title": "Lipspot moray",
   "rev": 1345196987,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Muraenidae",
+  "gname": "Gymnothorax chilospilus Bleeker, 1864",
+  "key": 2404121,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Anguilliformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

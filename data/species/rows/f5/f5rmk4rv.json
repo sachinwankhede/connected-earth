@@ -9,5 +9,19 @@
  "sid": "f5rmk4rv",
  "sk": "taxon",
  "src": "legacy",
- "was": "pteropus-tonganus"
+ "was": "pteropus-tonganus",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Pteropodidae",
+  "gname": "Pteropus tonganus Quoy & Gaimard, 1830",
+  "key": 5218673,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Chiroptera",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

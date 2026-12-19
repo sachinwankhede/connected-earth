@@ -14,5 +14,19 @@
   "title": "Marbled lungfish",
   "rev": 1364191796,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Dipneusti",
+  "conf": 100,
+  "family": "Protopteridae",
+  "gname": "Protopterus aethiopicus Heckel, 1851",
+  "key": 4287144,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Ceratodontiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

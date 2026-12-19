@@ -14,5 +14,19 @@
   "title": "Cypripedium parviflorum",
   "rev": 1384429270,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 98,
+  "family": "Orchidaceae",
+  "gname": "Cypripedium parviflorum Salisb.",
+  "key": 2820475,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asparagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

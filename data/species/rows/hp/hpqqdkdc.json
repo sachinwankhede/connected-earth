@@ -14,5 +14,19 @@
   "title": "Procambarus clarkii",
   "rev": 1388810609,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Malacostraca",
+  "conf": 100,
+  "family": "Cambaridae",
+  "gname": "Procambarus clarkii (Girard, 1852)",
+  "key": 2227300,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Decapoda",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

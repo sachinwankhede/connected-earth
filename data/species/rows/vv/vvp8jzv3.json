@@ -15,5 +15,18 @@
   "title": "Lanternfish",
   "rev": 1385996003,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 96,
+  "family": "Myctophidae",
+  "gname": "Myctophidae",
+  "key": 4217,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Myctophiformes",
+  "phylum": "Chordata",
+  "rank": "FAMILY",
+  "src": "gbif"
  }
 }

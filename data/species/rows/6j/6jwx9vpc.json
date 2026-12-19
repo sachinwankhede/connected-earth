@@ -16,5 +16,19 @@
   "title": "Chylismia cardiophylla",
   "rev": 1303126901,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Onagraceae",
+  "gname": "Chylismia cardiophylla Small",
+  "key": 7161537,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Myrtales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

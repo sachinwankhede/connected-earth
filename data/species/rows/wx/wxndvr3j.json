@@ -14,5 +14,19 @@
   "title": "L'Hoest's monkey",
   "rev": 1377857084,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cercopithecidae",
+  "gname": "Allochrocebus lhoesti (Sclater, 1899)",
+  "key": 7416027,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Primates",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

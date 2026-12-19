@@ -14,5 +14,19 @@
   "title": "Dipterostemon capitatus",
   "rev": 1384898338,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Asparagaceae",
+  "gname": "Dipterostemon capitatus (Benth.) Rydb.",
+  "key": 2772254,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asparagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

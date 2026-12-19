@@ -16,5 +16,18 @@
   "title": "Freshwater drum",
   "rev": 1391407154,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "conf": 100,
+  "family": "Sciaenidae",
+  "gname": "Aplodinotus grunniens Rafinesque, 1819",
+  "key": 2400265,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

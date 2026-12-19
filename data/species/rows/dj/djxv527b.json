@@ -10,5 +10,19 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "brandegea",
- "stage": "pilot"
+ "stage": "pilot",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "conf": 92,
+  "family": "Cucurbitaceae",
+  "gname": "Brandegea Cogn.",
+  "key": 2874557,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Cucurbitales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

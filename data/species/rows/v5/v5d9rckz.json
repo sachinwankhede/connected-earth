@@ -16,5 +16,19 @@
   "title": "Kelp goose",
   "rev": 1386643823,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Anatidae",
+  "gname": "Chloephaga hybrida (Molina, 1782)",
+  "key": 5232424,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Anseriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

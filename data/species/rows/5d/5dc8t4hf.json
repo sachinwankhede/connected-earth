@@ -14,5 +14,19 @@
   "title": "Ceanothus spinosus",
   "rev": 1381958853,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Rhamnaceae",
+  "gname": "Ceanothus spinosus Nutt.",
+  "key": 3039307,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

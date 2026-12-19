@@ -16,5 +16,19 @@
   "title": "Giant kelp",
   "rev": 1387654755,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Phaeophyceae",
+  "conf": 96,
+  "family": "Laminariaceae",
+  "gname": "Macrocystis C.Agardh, 1820",
+  "key": 3195765,
+  "kingdom": "Chromista",
+  "match": "exact",
+  "order": "Laminariales",
+  "phylum": "Ochrophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

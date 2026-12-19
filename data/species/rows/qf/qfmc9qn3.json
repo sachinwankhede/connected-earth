@@ -11,5 +11,19 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "pascopyrum"
+ "was": "pascopyrum",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Liliopsida",
+  "conf": 94,
+  "family": "Poaceae",
+  "gname": "Pascopyrum Á.Löve",
+  "key": 2705771,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

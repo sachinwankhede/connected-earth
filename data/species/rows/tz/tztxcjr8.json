@@ -14,5 +14,19 @@
   "title": "Toxomerus geminatus",
   "rev": 1381244011,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Syrphidae",
+  "gname": "Toxomerus geminatus Say, 1823",
+  "key": 1534234,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Diptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -15,5 +15,19 @@
   "title": "Melanoplus femurrubrum",
   "rev": 1368127612,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Acrididae",
+  "gname": "Melanoplus femurrubrum (De Geer, 1773)",
+  "key": 1699053,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Orthoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

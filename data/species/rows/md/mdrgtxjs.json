@@ -10,5 +10,19 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "leucospora",
- "stage": "pilot"
+ "stage": "pilot",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "conf": 94,
+  "family": "Plantaginaceae",
+  "gname": "Leucospora Nutt.",
+  "key": 3171907,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

@@ -14,5 +14,19 @@
   "title": "Caspian tern",
   "rev": 1380578518,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Laridae",
+  "gname": "Hydroprogne caspia (Pallas, 1770)",
+  "key": 2481236,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Charadriiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

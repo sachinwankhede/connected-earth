@@ -9,5 +9,19 @@
  "sid": "gjp5pcfz",
  "sk": "taxon",
  "src": "legacy",
- "was": "canis-latrans"
+ "was": "canis-latrans",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Canidae",
+  "gname": "Canis latrans Say, 1823",
+  "key": 5219153,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

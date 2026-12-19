@@ -14,5 +14,19 @@
   "title": "Euphorbia heterophylla",
   "rev": 1317192386,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Euphorbiaceae",
+  "gname": "Euphorbia heterophylla L.",
+  "key": 3064495,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Common warthog",
   "rev": 1387107193,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Suidae",
+  "gname": "Phacochoerus africanus (Gmelin, 1788)",
+  "key": 2441212,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

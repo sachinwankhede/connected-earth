@@ -14,5 +14,19 @@
   "title": "Celypha cespitana",
   "rev": 1144661145,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Tortricidae",
+  "gname": "Celypha cespitana (Hübner, 1814-1817)",
+  "key": 1743768,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

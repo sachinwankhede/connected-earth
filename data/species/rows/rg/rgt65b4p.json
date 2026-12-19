@@ -14,5 +14,19 @@
   "title": "Diadema antillarum",
   "rev": 1380713286,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Echinoidea",
+  "conf": 100,
+  "family": "Diadematidae",
+  "gname": "Diadema antillarum (Philippi, 1845)",
+  "key": 5188162,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Diadematoida",
+  "phylum": "Echinodermata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

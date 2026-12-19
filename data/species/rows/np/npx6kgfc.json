@@ -14,5 +14,19 @@
   "title": "Vireo philadelphicus",
   "rev": 1380700127,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Vireonidae",
+  "gname": "Vireo philadelphicus (Cassin, 1851)",
+  "key": 2487408,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

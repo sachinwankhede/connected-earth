@@ -14,5 +14,18 @@
   "title": "Cerastes gasperettii",
   "rev": 1374566571,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Viperidae",
+  "gname": "Cerastes gasperettii Leviton & Anderson, 1967",
+  "key": 5221015,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

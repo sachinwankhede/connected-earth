@@ -14,5 +14,19 @@
   "title": "Southern right whale",
   "rev": 1391859176,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Balaenidae",
+  "gname": "Eubalaena australis (Desmoulins, 1822)",
+  "key": 2440332,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cetacea",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

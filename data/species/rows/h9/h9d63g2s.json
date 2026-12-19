@@ -14,5 +14,18 @@
   "title": "Acrantophis madagascariensis",
   "rev": 1383178588,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Boidae",
+  "gname": "Acrantophis madagascariensis (Duméril & Bibron, 1844)",
+  "key": 2465139,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

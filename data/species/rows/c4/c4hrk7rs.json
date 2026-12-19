@@ -14,5 +14,19 @@
   "title": "Cardinalis sinuatus",
   "rev": 1389846079,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Cardinalidae",
+  "gname": "Cardinalis sinuatus Bonaparte, 1838",
+  "key": 2490405,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

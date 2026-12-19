@@ -16,5 +16,19 @@
   "title": "Warsangli linnet",
   "rev": 1315280006,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Fringillidae",
+  "gname": "Linaria johannis (S.Clarke, 1919)",
+  "key": 8026134,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

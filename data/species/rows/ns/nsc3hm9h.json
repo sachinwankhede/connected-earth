@@ -14,5 +14,19 @@
   "title": "Black-casqued hornbill",
   "rev": 1385826756,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Bucerotidae",
+  "gname": "Ceratogymna atrata (Temminck, 1835)",
+  "key": 2476002,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Bucerotiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

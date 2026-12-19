@@ -14,5 +14,19 @@
   "title": "Wedge-tailed shearwater",
   "rev": 1387559742,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Procellariidae",
+  "gname": "Ardenna pacifica (J.F.Gmelin, 1789)",
+  "key": 7763948,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Procellariiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -9,5 +9,19 @@
  "sid": "2hzcsmsn",
  "sk": "taxon",
  "src": "legacy",
- "was": "limenitis-archippus"
+ "was": "limenitis-archippus",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Nymphalidae",
+  "gname": "Limenitis archippus Cramer, 1775",
+  "key": 5132398,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

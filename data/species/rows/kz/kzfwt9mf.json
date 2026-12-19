@@ -9,5 +9,19 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lygodium palmatum is the only species of its genus native to North America.",
- "was": "lygodium-palmatum"
+ "was": "lygodium-palmatum",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Polypodiopsida",
+  "conf": 99,
+  "family": "Lygodiaceae",
+  "gname": "Lygodium palmatum (Bernh.) Sw.",
+  "key": 2650432,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Schizaeales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

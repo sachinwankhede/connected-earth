@@ -14,5 +14,19 @@
   "title": "Eristalinus aeneus",
   "rev": 1343317759,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Syrphidae",
+  "gname": "Eristalinus aeneus (Scopoli, 1763)",
+  "key": 1542830,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Diptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

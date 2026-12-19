@@ -16,5 +16,19 @@
   "title": "Pacific reef heron",
   "rev": 1385870611,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Ardeidae",
+  "gname": "Egretta sacra (Gmelin, 1789)",
+  "key": 2480899,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Pelecaniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

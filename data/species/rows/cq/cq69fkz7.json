@@ -10,5 +10,18 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "nimbochromis",
- "stage": "pilot"
+ "stage": "pilot",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 96,
+  "family": "Cichlidae",
+  "gname": "Nimbochromis Eccles & Trewavas, 1989",
+  "key": 2371144,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

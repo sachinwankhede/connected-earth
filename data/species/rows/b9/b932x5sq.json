@@ -14,5 +14,19 @@
   "title": "Arisaema dracontium",
   "rev": 1388223126,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Araceae",
+  "gname": "Arisaema dracontium (L.) Schott",
+  "key": 2866850,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Alismatales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

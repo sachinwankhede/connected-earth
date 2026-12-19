@@ -16,5 +16,19 @@
   "title": "Salix eastwoodiae",
   "rev": 1354432837,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Salicaceae",
+  "gname": "Salix eastwoodiae Cockerell ex A.Heller",
+  "key": 5372715,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

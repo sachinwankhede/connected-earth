@@ -9,5 +9,19 @@
  "sid": "66z4fpr8",
  "sk": "taxon",
  "src": "legacy",
- "was": "abies-grandis"
+ "was": "abies-grandis",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Pinopsida",
+  "conf": 97,
+  "family": "Pinaceae",
+  "gname": "Abies grandis (Douglas ex D.Don) Lindl.",
+  "key": 2685361,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Pinales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

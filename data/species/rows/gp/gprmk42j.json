@@ -14,5 +14,19 @@
   "title": "Pinus halepensis",
   "rev": 1375585492,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Pinopsida",
+  "conf": 98,
+  "family": "Pinaceae",
+  "gname": "Pinus halepensis Mill.",
+  "key": 5285604,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Pinales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

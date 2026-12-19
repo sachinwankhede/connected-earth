@@ -14,5 +14,19 @@
   "title": "Oenothera primiveris",
   "rev": 1378718863,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Onagraceae",
+  "gname": "Oenothera primiveris A.Gray",
+  "key": 3188874,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Myrtales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

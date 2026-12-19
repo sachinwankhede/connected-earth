@@ -14,5 +14,19 @@
   "title": "Toxomerus marginatus",
   "rev": 1343300751,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Syrphidae",
+  "gname": "Toxomerus marginatus (Say, 1823)",
+  "key": 1534183,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Diptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

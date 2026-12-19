@@ -14,5 +14,19 @@
   "title": "Lemna gibba",
   "rev": 1386528414,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Araceae",
+  "gname": "Lemna gibba L.",
+  "key": 2867569,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Alismatales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Trillium undulatum",
   "rev": 1367607180,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Melanthiaceae",
+  "gname": "Trillium undulatum Willd.",
+  "key": 2742335,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Liliales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

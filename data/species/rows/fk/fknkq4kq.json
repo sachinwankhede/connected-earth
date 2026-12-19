@@ -14,5 +14,19 @@
   "title": "Vaccinium myrtilloides",
   "rev": 1365252204,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Ericaceae",
+  "gname": "Vaccinium myrtilloides Michx.",
+  "key": 2882880,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ericales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

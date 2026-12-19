@@ -14,5 +14,19 @@
   "title": "Rock ptarmigan",
   "rev": 1378474686,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Phasianidae",
+  "gname": "Lagopus muta (Montin, 1781)",
+  "key": 5227679,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Galliformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

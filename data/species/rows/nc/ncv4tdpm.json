@@ -14,5 +14,19 @@
   "title": "Humulus scandens",
   "rev": 1366074372,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Cannabaceae",
+  "gname": "Humulus scandens (Lour.) Merr.",
+  "key": 2984537,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

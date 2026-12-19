@@ -16,5 +16,19 @@
   "title": "Gentiana asclepiadea",
   "rev": 1354941980,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Gentianaceae",
+  "gname": "Gentiana asclepiadea L.",
+  "key": 7270381,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Gentianales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

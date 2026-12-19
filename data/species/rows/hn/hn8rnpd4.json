@@ -15,5 +15,19 @@
   "title": "Echinochloa",
   "rev": 1371835662,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 94,
+  "family": "Poaceae",
+  "gname": "Echinochloa P.Beauv.",
+  "key": 2702794,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

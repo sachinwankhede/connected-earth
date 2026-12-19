@@ -15,5 +15,18 @@
   "title": "Plectropomus leopardus",
   "rev": 1386040578,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Serranidae",
+  "gname": "Plectropomus leopardus (Lacepède, 1802)",
+  "key": 5210114,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -16,5 +16,19 @@
   "title": "Pogonomyrmex californicus",
   "rev": 1351297855,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Formicidae",
+  "gname": "Pogonomyrmex californicus (Buckley, 1867)",
+  "key": 1325405,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

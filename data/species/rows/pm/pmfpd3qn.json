@@ -15,5 +15,19 @@
   "title": "Salix polaris",
   "rev": 1303841116,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Salicaceae",
+  "gname": "Salix polaris Wahlenb.",
+  "key": 5372778,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

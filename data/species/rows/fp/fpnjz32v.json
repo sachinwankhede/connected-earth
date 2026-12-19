@@ -15,5 +15,19 @@
   "title": "Calligonum",
   "rev": 1318831597,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 92,
+  "family": "Polygonaceae",
+  "gname": "Calligonum L.",
+  "key": 7788813,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

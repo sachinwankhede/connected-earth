@@ -16,5 +16,19 @@
   "title": "Masked shining parrot",
   "rev": 1314825946,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Psittacidae",
+  "gname": "Prosopeia personata (G.R.Gray, 1848)",
+  "key": 2479944,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Psittaciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

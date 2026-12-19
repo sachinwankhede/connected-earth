@@ -14,5 +14,19 @@
   "title": "Smooth-coated otter",
   "rev": 1389257267,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Mustelidae",
+  "gname": "Lutrogale perspicillata (I.Geoffroy Saint-Hilaire, 1826)",
+  "key": 2433686,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

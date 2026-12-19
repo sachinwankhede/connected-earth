@@ -9,5 +9,19 @@
  "sid": "v5j9j9gz",
  "sk": "taxon",
  "src": "legacy",
- "was": "tyria-jacobaeae"
+ "was": "tyria-jacobaeae",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Erebidae",
+  "gname": "Tyria jacobaeae Linnaeus, 1758",
+  "key": 5115777,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

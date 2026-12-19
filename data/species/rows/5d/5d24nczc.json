@@ -10,5 +10,19 @@
  "src": "legacy",
  "about": "Eutrapela is a genus of moths in the family Geometridae. It contains only one species, Eutrapela clemataria, the curve-toothed geometer moth or purplish-brown looper, which is found in North America,…",
  "stage": "pilot",
- "was": "eutrapela"
+ "was": "eutrapela",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Insecta",
+  "conf": 95,
+  "family": "Geometridae",
+  "gname": "Eutrapela Hübner",
+  "key": 1981987,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

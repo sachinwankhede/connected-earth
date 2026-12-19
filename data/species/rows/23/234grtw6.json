@@ -14,5 +14,19 @@
   "title": "Manchurian wapiti",
   "rev": 1382449191,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-17",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cervidae",
+  "gname": "Cervus elaphus canadensis Erxleben, 1777",
+  "key": 4262380,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SUBSPECIES",
+  "src": "gbif"
  }
 }

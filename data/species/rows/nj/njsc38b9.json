@@ -9,5 +9,19 @@
  "sid": "njsc38b9",
  "sk": "taxon",
  "src": "legacy",
- "was": "syncerus-caffer"
+ "was": "syncerus-caffer",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Bovidae",
+  "gname": "Syncerus caffer (Sparrman, 1779)",
+  "key": 2441034,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

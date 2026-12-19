@@ -10,5 +10,19 @@
  "sid": "39352p6f",
  "sk": "taxon",
  "src": "legacy",
- "was": "panthera-leo"
+ "was": "panthera-leo",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Felidae",
+  "gname": "Panthera leo (Linnaeus, 1758)",
+  "key": 5219404,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

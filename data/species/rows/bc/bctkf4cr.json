@@ -14,5 +14,19 @@
   "title": "Asphondylia ceanothi",
   "rev": 1343289717,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Cecidomyiidae",
+  "gname": "Asphondylia ceanothi Felt, 1908",
+  "key": 1592670,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Diptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

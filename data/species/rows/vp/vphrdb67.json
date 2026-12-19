@@ -14,5 +14,19 @@
   "title": "Geukensia demissa",
   "rev": 1381998764,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Bivalvia",
+  "conf": 100,
+  "family": "Mytilidae",
+  "gname": "Geukensia demissa (Dillwyn, 1817)",
+  "key": 2285800,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Mytilida",
+  "phylum": "Mollusca",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

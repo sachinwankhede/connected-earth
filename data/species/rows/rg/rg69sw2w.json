@@ -14,5 +14,19 @@
   "title": "Papilio palamedes",
   "rev": 1347304144,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Papilionidae",
+  "gname": "Papilio palamedes Drury, 1773",
+  "key": 1937758,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

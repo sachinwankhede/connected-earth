@@ -16,5 +16,19 @@
   "title": "Ficus sagittata",
   "rev": 1373551002,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Moraceae",
+  "gname": "Ficus sagittata J.Koenig ex Vahl",
+  "key": 5571076,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

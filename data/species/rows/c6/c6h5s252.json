@@ -14,5 +14,19 @@
   "title": "Euphyes vestris",
   "rev": 1390458921,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Hesperiidae",
+  "gname": "Euphyes vestris (Boisduval, 1852)",
+  "key": 1942947,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

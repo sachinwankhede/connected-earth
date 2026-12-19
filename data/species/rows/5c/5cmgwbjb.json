@@ -14,5 +14,19 @@
   "title": "Grizzly bear",
   "rev": 1389422734,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Ursidae",
+  "gname": "Ursus arctos horribilis Ord, 1815",
+  "key": 6163845,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SUBSPECIES",
+  "src": "gbif"
  }
 }

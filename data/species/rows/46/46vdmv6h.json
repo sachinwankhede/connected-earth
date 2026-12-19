@@ -15,5 +15,19 @@
   "title": "Spiny mouse",
   "rev": 1390662684,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Mammalia",
+  "conf": 96,
+  "family": "Muridae",
+  "gname": "Acomys I.Geoffroy, 1838",
+  "key": 2438252,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

@@ -16,5 +16,19 @@
   "title": "Andean avocet",
   "rev": 1314363241,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Recurvirostridae",
+  "gname": "Recurvirostra andina Philippi & Landbeck, 1861",
+  "key": 2480256,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Charadriiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

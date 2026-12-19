@@ -14,5 +14,19 @@
   "title": "Ruddy turnstone",
   "rev": 1386483792,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Scolopacidae",
+  "gname": "Arenaria interpres (Linnaeus, 1758)",
+  "key": 2481776,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Charadriiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

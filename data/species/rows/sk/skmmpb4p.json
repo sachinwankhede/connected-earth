@@ -14,5 +14,18 @@
   "title": "Anableps anableps",
   "rev": 1387140084,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 99,
+  "family": "Anablepidae",
+  "gname": "Anableps anableps (Linnaeus, 1758)",
+  "key": 2350683,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cyprinodontiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

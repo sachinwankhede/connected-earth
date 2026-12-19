@@ -15,5 +15,19 @@
   "title": "Balkan lynx",
   "rev": 1345640959,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-25",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Felidae",
+  "gname": "Lynx lynx balcanicus Buresh, 1941",
+  "key": 10773846,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SUBSPECIES",
+  "src": "gbif"
  }
 }

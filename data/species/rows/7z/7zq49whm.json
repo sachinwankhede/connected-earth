@@ -14,5 +14,19 @@
   "title": "Anax junius",
   "rev": 1346896528,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Aeshnidae",
+  "gname": "Anax junius (Drury, 1773)",
+  "key": 5051741,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Odonata",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

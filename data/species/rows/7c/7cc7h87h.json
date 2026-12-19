@@ -16,5 +16,19 @@
   "title": "Gentiana cruciata",
   "rev": 1306384689,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Gentianaceae",
+  "gname": "Gentiana cruciata L.",
+  "key": 3170115,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Gentianales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

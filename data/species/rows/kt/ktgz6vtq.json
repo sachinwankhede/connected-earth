@@ -15,5 +15,18 @@
   "title": "Ulva (genus)",
   "rev": 1390295251,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Ulvophyceae",
+  "family": "Ulvaceae",
+  "gname": "Ulva Linnaeus, 1753",
+  "key": 9408069,
+  "kingdom": "Plantae",
+  "match": "name-search",
+  "order": "Ulvales",
+  "phylum": "Chlorophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

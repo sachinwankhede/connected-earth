@@ -9,5 +9,19 @@
  "sid": "7gkg65f7",
  "sk": "taxon",
  "src": "legacy",
- "was": "passer-ammodendri"
+ "was": "passer-ammodendri",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Passeridae",
+  "gname": "Passer ammodendri Gould, 1872",
+  "key": 5231206,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

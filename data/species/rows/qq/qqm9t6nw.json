@@ -14,5 +14,19 @@
   "title": "Pomacea paludosa",
   "rev": 1390341483,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Gastropoda",
+  "conf": 100,
+  "family": "Ampullariidae",
+  "gname": "Pomacea paludosa (Say, 1829)",
+  "key": 2292584,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Architaenioglossa",
+  "phylum": "Mollusca",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

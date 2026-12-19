@@ -14,5 +14,19 @@
   "title": "Athene cunicularia",
   "rev": 1384660384,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Strigidae",
+  "gname": "Athene cunicularia (Molina, 1782)",
+  "key": 2497240,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Strigiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

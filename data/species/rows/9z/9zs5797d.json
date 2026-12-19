@@ -15,5 +15,18 @@
   "title": "Scleractinia",
   "rev": 1390330455,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Anthozoa",
+  "conf": 96,
+  "gname": "Scleractinia",
+  "key": 714,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Scleractinia",
+  "phylum": "Cnidaria",
+  "rank": "ORDER",
+  "src": "gbif"
  }
 }

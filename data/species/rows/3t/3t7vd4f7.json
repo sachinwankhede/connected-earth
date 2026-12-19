@@ -14,5 +14,19 @@
   "title": "Amphibolis antarctica",
   "rev": 1389256881,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Cymodoceaceae",
+  "gname": "Amphibolis antarctica (Labill.) Asch.",
+  "key": 2864119,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Alismatales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Berberis microphylla",
   "rev": 1373886544,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Berberidaceae",
+  "gname": "Berberis microphylla G.Forst.",
+  "key": 7300375,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ranunculales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

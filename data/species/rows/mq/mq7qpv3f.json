@@ -14,5 +14,19 @@
   "title": "Spongy moth",
   "rev": 1387312151,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Erebidae",
+  "gname": "Lymantria dispar Linnaeus, 1758",
+  "key": 1820406,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

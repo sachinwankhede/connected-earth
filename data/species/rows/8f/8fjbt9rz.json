@@ -14,5 +14,19 @@
   "title": "Diplolepis rosae",
   "rev": 1387507808,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Cynipidae",
+  "gname": "Diplolepis rosae (Linnaeus, 1758)",
+  "key": 5032718,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

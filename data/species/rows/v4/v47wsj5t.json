@@ -14,5 +14,19 @@
   "title": "Southern rockhopper penguin",
   "rev": 1389771809,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Spheniscidae",
+  "gname": "Eudyptes chrysocome (J.R.Forster, 1781)",
+  "key": 2481635,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Sphenisciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

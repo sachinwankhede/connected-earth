@@ -14,5 +14,19 @@
   "title": "Reeves's muntjac",
   "rev": 1381882044,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cervidae",
+  "gname": "Muntiacus reevesi (Ogilby, 1839)",
+  "key": 2440946,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

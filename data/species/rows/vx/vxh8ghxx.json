@@ -14,5 +14,18 @@
   "title": "Arctic char",
   "rev": 1387140670,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Salmonidae",
+  "gname": "Salvelinus alpinus (Linnaeus, 1758)",
+  "key": 4284021,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Salmoniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

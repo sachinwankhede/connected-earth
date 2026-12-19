@@ -15,5 +15,19 @@
   "title": "Spaelotis clandestina",
   "rev": 1185342719,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Noctuidae",
+  "gname": "Spaelotis clandestina Harris, 1841",
+  "key": 1774314,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -9,5 +9,19 @@
  "sid": "qbprmx83",
  "sk": "taxon",
  "src": "legacy",
- "was": "myocastor-coypus"
+ "was": "myocastor-coypus",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Myocastoridae",
+  "gname": "Myocastor coypus (Molina, 1782)",
+  "key": 4264680,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

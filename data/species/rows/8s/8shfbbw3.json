@@ -14,5 +14,19 @@
   "title": "Malacosoma disstria",
   "rev": 1388448740,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Lasiocampidae",
+  "gname": "Malacosoma disstria Hübner",
+  "key": 5101763,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

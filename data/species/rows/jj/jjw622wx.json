@@ -9,5 +9,19 @@
  "sid": "jjw622wx",
  "sk": "taxon",
  "src": "legacy",
- "was": "puma-concolor-coryi"
+ "was": "puma-concolor-coryi",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Felidae",
+  "gname": "Puma concolor coryi (Bangs, 1899)",
+  "key": 6164600,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SUBSPECIES",
+  "src": "gbif"
+ }
 }

@@ -10,5 +10,19 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "phainopepla"
+ "was": "phainopepla",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Aves",
+  "conf": 96,
+  "family": "Ptilogonatidae",
+  "gname": "Phainopepla S.F.Baird, 1858",
+  "key": 2492884,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

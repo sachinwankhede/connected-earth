@@ -16,5 +16,19 @@
   "title": "Atlantic humpback dolphin",
   "rev": 1377829500,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Delphinidae",
+  "gname": "Sousa teuszii (Kükenthal, 1892)",
+  "key": 2440505,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cetacea",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

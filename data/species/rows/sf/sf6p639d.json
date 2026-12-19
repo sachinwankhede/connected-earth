@@ -14,5 +14,19 @@
   "title": "Cecropia obtusifolia",
   "rev": 1344992708,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Urticaceae",
+  "gname": "Cecropia obtusifolia Bertol.",
+  "key": 2984473,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

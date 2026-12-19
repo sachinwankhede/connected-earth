@@ -14,5 +14,19 @@
   "title": "Alpine musk deer",
   "rev": 1390378960,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Moschidae",
+  "gname": "Moschus chrysogaster (Hodgson, 1839)",
+  "key": 2440989,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

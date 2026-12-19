@@ -15,5 +15,19 @@
   "title": "Ranunculus fascicularis",
   "rev": 1304654153,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Ranunculaceae",
+  "gname": "Ranunculus fascicularis Muhl. ex Bigelow",
+  "key": 3033336,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ranunculales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

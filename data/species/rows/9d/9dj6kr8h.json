@@ -14,5 +14,19 @@
   "title": "Nepytia canosaria",
   "rev": 1347580476,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Geometridae",
+  "gname": "Nepytia canosaria (Walker)",
+  "key": 1971995,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

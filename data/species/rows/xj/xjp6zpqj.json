@@ -16,5 +16,19 @@
   "title": "Sumatran orangutan",
   "rev": 1390456416,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Hominidae",
+  "gname": "Pongo abelii Lesson, 1827",
+  "key": 5707420,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Primates",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

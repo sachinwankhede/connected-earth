@@ -14,5 +14,19 @@
   "title": "Giant anteater",
   "rev": 1390348950,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Myrmecophagidae",
+  "gname": "Myrmecophaga tridactyla Linnaeus, 1758",
+  "key": 2436346,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Pilosa",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

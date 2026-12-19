@@ -15,5 +15,19 @@
   "title": "Fallow deer",
   "rev": 1390998799,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Mammalia",
+  "conf": 95,
+  "family": "Cervidae",
+  "gname": "Dama Frisch, 1775",
+  "key": 8397832,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

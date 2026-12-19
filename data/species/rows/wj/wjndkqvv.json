@@ -14,5 +14,19 @@
   "title": "Dryocopus pileatus",
   "rev": 1391616558,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Picidae",
+  "gname": "Dryocopus pileatus (Linnaeus, 1758)",
+  "key": 5228824,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Piciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

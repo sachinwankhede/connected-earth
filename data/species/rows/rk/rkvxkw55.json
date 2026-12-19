@@ -14,5 +14,19 @@
   "title": "Polygonia gracilis",
   "rev": 1359337071,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Nymphalidae",
+  "gname": "Polygonia gracilis (Grote & Robinson, 1867)",
+  "key": 5129405,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

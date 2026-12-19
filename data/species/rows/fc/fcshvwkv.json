@@ -10,5 +10,19 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "hagenia",
- "stage": "pilot"
+ "stage": "pilot",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "conf": 95,
+  "family": "Rosaceae",
+  "gname": "Hagenia J.F.Gmel.",
+  "key": 3029365,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

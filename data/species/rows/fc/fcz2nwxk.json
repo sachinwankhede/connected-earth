@@ -14,5 +14,19 @@
   "title": "Cordia subcordata",
   "rev": 1383898458,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Cordiaceae",
+  "gname": "Cordia subcordata Lam.",
+  "key": 5341267,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Boraginales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

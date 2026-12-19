@@ -15,5 +15,18 @@
   "title": "Oreoleuciscus potanini",
   "rev": 1355372074,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Cyprinidae",
+  "gname": "Oreoleuciscus potanini (Kessler, 1879)",
+  "key": 2362076,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cypriniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

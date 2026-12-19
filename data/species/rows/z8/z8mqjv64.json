@@ -14,5 +14,19 @@
   "title": "Diospyros lotus",
   "rev": 1373857534,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Ebenaceae",
+  "gname": "Diospyros lotus L.",
+  "key": 3032980,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ericales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

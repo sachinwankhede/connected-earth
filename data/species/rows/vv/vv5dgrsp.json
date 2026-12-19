@@ -14,5 +14,18 @@
   "title": "Dorosoma cepedianum",
   "rev": 1391485287,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Clupeidae",
+  "gname": "Dorosoma cepedianum (Lesueur, 1818)",
+  "key": 2413541,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Clupeiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

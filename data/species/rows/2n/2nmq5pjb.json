@@ -9,5 +9,19 @@
  "sid": "2nmq5pjb",
  "sk": "taxon",
  "src": "legacy",
- "was": "corvus-crassirostris"
+ "was": "corvus-crassirostris",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Corvidae",
+  "gname": "Corvus crassirostris Rüppell, 1836",
+  "key": 2482503,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

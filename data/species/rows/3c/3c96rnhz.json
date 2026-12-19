@@ -15,5 +15,19 @@
   "title": "Common coquí",
   "rev": 1376701612,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Amphibia",
+  "conf": 100,
+  "family": "Eleutherodactylidae",
+  "gname": "Eleutherodactylus coqui Thomas, 1966",
+  "key": 2424091,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Anura",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

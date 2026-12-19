@@ -14,5 +14,19 @@
   "title": "Lesser flamingo",
   "rev": 1379697935,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Phoenicopteridae",
+  "gname": "Phoeniconaias minor (É.Geoffroy Saint-Hilaire, 1798)",
+  "key": 2481104,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Phoenicopteriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

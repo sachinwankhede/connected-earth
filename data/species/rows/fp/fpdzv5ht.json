@@ -14,5 +14,19 @@
   "title": "Egyptian fruit bat",
   "rev": 1376571925,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Pteropodidae",
+  "gname": "Rousettus aegyptiacus (E.Geoffroy, 1810)",
+  "key": 2432953,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Chiroptera",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Neophasia menapia",
   "rev": 1371253478,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Pieridae",
+  "gname": "Neophasia menapia (Felder & Felder, 1859)",
+  "key": 5137511,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

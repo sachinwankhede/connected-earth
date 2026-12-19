@@ -14,5 +14,19 @@
   "title": "Passerina amoena",
   "rev": 1380690478,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Cardinalidae",
+  "gname": "Passerina amoena (Say, 1822)",
+  "key": 5230861,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

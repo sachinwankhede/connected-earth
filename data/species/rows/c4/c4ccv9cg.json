@@ -14,5 +14,19 @@
   "title": "Brown hyena",
   "rev": 1390942593,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Hyaenidae",
+  "gname": "Parahyaena brunnea (Thunberg, 1820)",
+  "key": 2433500,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

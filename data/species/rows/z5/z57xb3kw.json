@@ -14,5 +14,19 @@
   "title": "Phegopteris hexagonoptera",
   "rev": 1377215627,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Polypodiopsida",
+  "conf": 99,
+  "family": "Thelypteridaceae",
+  "gname": "Phegopteris hexagonoptera (Michx.) Fée",
+  "key": 2651335,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Polypodiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

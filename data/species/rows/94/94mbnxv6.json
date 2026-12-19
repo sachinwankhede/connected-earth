@@ -15,5 +15,17 @@
   "title": "Jellyfish",
   "rev": 1385864003,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Scyphozoa",
+  "conf": 96,
+  "gname": "Scyphozoa",
+  "key": 352,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Cnidaria",
+  "rank": "CLASS",
+  "src": "gbif"
  }
 }

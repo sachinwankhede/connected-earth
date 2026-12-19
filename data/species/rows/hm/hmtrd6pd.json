@@ -16,5 +16,19 @@
   "title": "Qualea cordata",
   "rev": 1302158051,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Vochysiaceae",
+  "gname": "Qualea cordata (Mart.) Spreng.",
+  "key": 7288327,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Myrtales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

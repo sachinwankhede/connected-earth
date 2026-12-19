@@ -15,5 +15,19 @@
   "title": "Symphyotrichum lateriflorum",
   "rev": 1386306029,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Asteraceae",
+  "gname": "Symphyotrichum lateriflorum (L.) Á.Löve & D.Löve",
+  "key": 7832723,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

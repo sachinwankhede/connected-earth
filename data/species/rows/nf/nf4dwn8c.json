@@ -14,5 +14,19 @@
   "title": "Eristalis stipator",
   "rev": 1281172428,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Syrphidae",
+  "gname": "Eristalis stipator Osten Sacken, 1877",
+  "key": 1541299,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Diptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

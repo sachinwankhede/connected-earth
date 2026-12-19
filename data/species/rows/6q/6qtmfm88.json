@@ -14,5 +14,19 @@
   "title": "Ural field mouse",
   "rev": 1370939624,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Muridae",
+  "gname": "Apodemus uralensis (Pallas, 1811)",
+  "key": 2437775,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

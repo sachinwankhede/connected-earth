@@ -14,5 +14,19 @@
   "title": "Mountain pine beetle",
   "rev": 1388363724,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Curculionidae",
+  "gname": "Dendroctonus ponderosae Hopkins, 1902",
+  "key": 1228026,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Coleoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

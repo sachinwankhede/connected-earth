@@ -16,5 +16,19 @@
   "title": "Syzygium hemilamprum",
   "rev": 1387047323,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Myrtaceae",
+  "gname": "Syzygium hemilamprum (F.Muell.) Craven & Biffin",
+  "key": 3182632,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Myrtales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

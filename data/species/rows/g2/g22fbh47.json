@@ -14,5 +14,19 @@
   "title": "Euproctis chrysorrhoea",
   "rev": 1387307508,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Erebidae",
+  "gname": "Euproctis chrysorrhoea Linnaeus, 1758",
+  "key": 1821856,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Anoplolepis gracilipes",
   "rev": 1376785593,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Formicidae",
+  "gname": "Anoplolepis gracilipes (Smith, 1857)",
+  "key": 1317433,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

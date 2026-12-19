@@ -14,5 +14,18 @@
   "title": "Common roach",
   "rev": 1389775950,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Cyprinidae",
+  "gname": "Rutilus rutilus (Linnaeus, 1758)",
+  "key": 2359706,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cypriniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

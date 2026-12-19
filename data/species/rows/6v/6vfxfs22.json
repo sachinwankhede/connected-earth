@@ -16,5 +16,19 @@
   "title": "Arthrospira",
   "rev": 1373730740,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Cyanobacteriia",
+  "conf": 94,
+  "family": "Microcoleaceae",
+  "gname": "Arthrospira Sitzenberger ex Gomont, 1892",
+  "key": 3218397,
+  "kingdom": "Bacteria",
+  "match": "exact",
+  "order": "Cyanobacteriales",
+  "phylum": "Cyanobacteria",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

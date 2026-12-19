@@ -14,5 +14,19 @@
   "title": "Baccharis salicifolia",
   "rev": 1356617539,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Asteraceae",
+  "gname": "Baccharis salicifolia (Ruiz & Pav.) Pers.",
+  "key": 3129643,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

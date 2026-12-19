@@ -15,5 +15,19 @@
   "title": "Populus fremontii",
   "rev": 1390126388,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Salicaceae",
+  "gname": "Populus fremontii S.Watson",
+  "key": 3040237,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

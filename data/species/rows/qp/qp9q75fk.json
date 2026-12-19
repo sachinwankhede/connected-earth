@@ -14,5 +14,19 @@
   "title": "Wild Bactrian camel",
   "rev": 1381162879,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Camelidae",
+  "gname": "Camelus Linnaeus, 1758",
+  "key": 2441236,
+  "kingdom": "Animalia",
+  "match": "higher-rank",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

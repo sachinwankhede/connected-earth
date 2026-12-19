@@ -14,5 +14,19 @@
   "title": "Rock hyrax",
   "rev": 1390536165,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Procaviidae",
+  "gname": "Procavia capensis (Pallas, 1766)",
+  "key": 5219598,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hyracoidea",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

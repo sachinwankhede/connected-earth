@@ -14,5 +14,19 @@
   "title": "Black musk deer",
   "rev": 1314475337,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Moschidae",
+  "gname": "Moschus fuscus Li, 1981",
+  "key": 2440990,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

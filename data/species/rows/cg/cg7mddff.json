@@ -14,5 +14,19 @@
   "title": "Olive grass mouse",
   "rev": 1388798717,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cricetidae",
+  "gname": "Abrothrix olivaceus (Waterhouse, 1837)",
+  "key": 4265094,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

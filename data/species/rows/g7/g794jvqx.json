@@ -14,5 +14,19 @@
   "title": "Bombus sitkensis",
   "rev": 1318195527,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Apidae",
+  "gname": "Bombus sitkensis Nylander, 1848",
+  "key": 1340328,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -15,5 +15,19 @@
   "title": "Paramyia nitens",
   "rev": 1260277523,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Milichiidae",
+  "gname": "Paramyia nitens (Loew, 1869)",
+  "key": 1673526,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Diptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

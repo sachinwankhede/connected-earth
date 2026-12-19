@@ -14,5 +14,19 @@
   "title": "Northern common cuscus",
   "rev": 1314908072,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Phalangeridae",
+  "gname": "Phalanger orientalis (Pallas, 1766)",
+  "key": 2440259,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Diprotodontia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

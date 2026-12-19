@@ -15,5 +15,19 @@
   "title": "Eastern oyster",
   "rev": 1390644188,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Bivalvia",
+  "conf": 100,
+  "family": "Ostreidae",
+  "gname": "Crassostrea virginica (Gmelin, 1791)",
+  "key": 2286079,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Ostreida",
+  "phylum": "Mollusca",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

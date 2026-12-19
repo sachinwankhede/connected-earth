@@ -14,5 +14,19 @@
   "title": "Melicope elleryana",
   "rev": 1221902868,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Rutaceae",
+  "gname": "Melicope elleryana (F.Muell.) T.G.Hartley",
+  "key": 3833337,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Sapindales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

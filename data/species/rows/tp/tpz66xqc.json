@@ -14,5 +14,19 @@
   "title": "Acronicta increta",
   "rev": 1351860604,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Noctuidae",
+  "gname": "Acronicta increta Morrison, 1874",
+  "key": 1782776,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

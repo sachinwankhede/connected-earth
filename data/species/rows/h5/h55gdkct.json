@@ -14,5 +14,19 @@
   "title": "Lycaeides melissa",
   "rev": 1308236703,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Lycaenidae",
+  "gname": "Lycaeides melissa (Edwards, 1873)",
+  "key": 1926834,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

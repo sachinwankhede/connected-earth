@@ -15,5 +15,19 @@
   "title": "Javan leopard",
   "rev": 1371086855,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-25",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Felidae",
+  "gname": "Panthera pardus melas (G.Cuvier, 1809)",
+  "key": 5219441,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SUBSPECIES",
+  "src": "gbif"
  }
 }

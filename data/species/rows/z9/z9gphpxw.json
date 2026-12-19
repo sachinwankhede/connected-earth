@@ -14,5 +14,19 @@
   "title": "Ranunculus hispidus",
   "rev": 1299304068,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Ranunculaceae",
+  "gname": "Ranunculus hispidus Michx.",
+  "key": 3033479,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ranunculales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

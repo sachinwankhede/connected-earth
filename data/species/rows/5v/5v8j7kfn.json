@@ -15,5 +15,19 @@
   "title": "Tullberg's soft-furred mouse",
   "rev": 1315246013,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Muridae",
+  "gname": "Praomys tullbergi (Thomas, 1894)",
+  "key": 2438479,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

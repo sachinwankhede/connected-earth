@@ -14,5 +14,19 @@
   "title": "Polypedates leucomystax",
   "rev": 1389052512,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Amphibia",
+  "conf": 100,
+  "family": "Rhacophoridae",
+  "gname": "Polypedates leucomystax (Gravenhorst, 1829)",
+  "key": 2423785,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Anura",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

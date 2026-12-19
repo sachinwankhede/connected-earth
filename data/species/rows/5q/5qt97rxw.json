@@ -16,5 +16,19 @@
   "title": "Macrohectopus",
   "rev": 1365545725,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Malacostraca",
+  "conf": 96,
+  "family": "Macrohectopidae",
+  "gname": "Macrohectopus Stebbing, 1906",
+  "key": 3254612,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Amphipoda",
+  "phylum": "Arthropoda",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

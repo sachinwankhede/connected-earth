@@ -9,5 +9,19 @@
  "sid": "s5r63pz2",
  "sk": "taxon",
  "src": "legacy",
- "was": "acrocephalus-griseldis"
+ "was": "acrocephalus-griseldis",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Acrocephalidae",
+  "gname": "Acrocephalus griseldis (Hartlaub, 1891)",
+  "key": 2493123,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

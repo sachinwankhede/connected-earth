@@ -14,5 +14,19 @@
   "title": "Platanthera dilatata",
   "rev": 1320441970,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Orchidaceae",
+  "gname": "Platanthera dilatata (Pursh) Lindl. ex L.C.Beck",
+  "key": 2797036,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asparagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

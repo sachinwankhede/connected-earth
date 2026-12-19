@@ -15,5 +15,19 @@
   "title": "Asclepias",
   "rev": 1391722931,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 92,
+  "family": "Apocynaceae",
+  "gname": "Asclepias L.",
+  "key": 3170229,
+  "kingdom": "Plantae",
+  "match": "higher-rank",
+  "order": "Gentianales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

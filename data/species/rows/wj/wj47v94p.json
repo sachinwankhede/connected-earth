@@ -14,5 +14,19 @@
   "title": "Cape mountain zebra",
   "rev": 1382504997,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Equidae",
+  "gname": "Equus zebra Linnaeus, 1758",
+  "key": 2440888,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perissodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

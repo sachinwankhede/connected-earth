@@ -16,5 +16,19 @@
   "title": "Cecropia peltata",
   "rev": 1368881153,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Urticaceae",
+  "gname": "Cecropia peltata L.",
+  "key": 2984476,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Arisaema triphyllum",
   "rev": 1354923721,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Araceae",
+  "gname": "Arisaema triphyllum (L.) Schott",
+  "key": 2867316,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Alismatales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

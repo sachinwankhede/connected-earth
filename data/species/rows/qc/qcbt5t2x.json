@@ -16,5 +16,19 @@
   "title": "Proboscis bat",
   "rev": 1374271769,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Emballonuridae",
+  "gname": "Rhynchonycteris naso (Wied-Neuwied, 1820)",
+  "key": 2433095,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Chiroptera",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,18 @@
   "title": "Uromastyx aegyptia",
   "rev": 1359128878,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Agamidae",
+  "gname": "Uromastyx aegyptia (Forskal, 1775)",
+  "key": 9013567,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

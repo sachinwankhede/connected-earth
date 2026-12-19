@@ -14,5 +14,19 @@
   "title": "Feralia jocosa",
   "rev": 1389807988,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Noctuidae",
+  "gname": "Feralia jocosa Guenée, 1852",
+  "key": 4301307,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -16,5 +16,19 @@
   "title": "Cocos flycatcher",
   "rev": 1313839031,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Tyrannidae",
+  "gname": "Nesotriccus ridgwayi C.H.Townsend, 1895",
+  "key": 2483450,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Buprestis maculativentris",
   "rev": 1248444814,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Buprestidae",
+  "gname": "Buprestis maculativentris Say, 1825",
+  "key": 6003688,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Coleoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

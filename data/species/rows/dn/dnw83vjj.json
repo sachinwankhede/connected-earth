@@ -9,5 +9,19 @@
  "sid": "dnw83vjj",
  "sk": "taxon",
  "src": "legacy",
- "was": "ariolimax-columbianus"
+ "was": "ariolimax-columbianus",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Gastropoda",
+  "conf": 100,
+  "family": "Ariolimacidae",
+  "gname": "Ariolimax columbianus (A.Gould, 1851)",
+  "key": 2294090,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Stylommatophora",
+  "phylum": "Mollusca",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

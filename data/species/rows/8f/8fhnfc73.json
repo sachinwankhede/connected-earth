@@ -15,5 +15,18 @@
   "title": "Welwitschia",
   "rev": 1390275248,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Gnetopsida",
+  "family": "Welwitschiaceae",
+  "gname": "Welwitschia Hook.f.",
+  "key": 2653230,
+  "kingdom": "Plantae",
+  "match": "name-search",
+  "order": "Welwitschiales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

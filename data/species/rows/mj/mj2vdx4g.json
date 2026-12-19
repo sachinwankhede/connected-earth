@@ -15,5 +15,19 @@
   "title": "Black-tailed deer",
   "rev": 1382446902,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-25",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cervidae",
+  "gname": "Odocoileus hemionus columbianus (Richardson, 1829)",
+  "key": 4262326,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SUBSPECIES",
+  "src": "gbif"
  }
 }

@@ -15,5 +15,18 @@
   "title": "Sebastes",
   "rev": 1390660309,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "conf": 96,
+  "family": "Sebastidae",
+  "gname": "Sebastes Cuvier, 1829",
+  "key": 2333712,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Scorpaeniformes",
+  "phylum": "Chordata",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

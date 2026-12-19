@@ -15,5 +15,19 @@
   "title": "Bezoar ibex",
   "rev": 1384684203,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-18",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Bovidae",
+  "gname": "Capra hircus aegagrus Erxleben, 1777",
+  "key": 4262706,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SUBSPECIES",
+  "src": "gbif"
  }
 }

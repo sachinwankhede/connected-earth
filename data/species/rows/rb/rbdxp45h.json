@@ -14,5 +14,19 @@
   "title": "Ilex mucronata",
   "rev": 1323299872,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Aquifoliaceae",
+  "gname": "Ilex mucronata (L.) M.Powell, Savol. & S.Andrews",
+  "key": 5534659,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Aquifoliales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

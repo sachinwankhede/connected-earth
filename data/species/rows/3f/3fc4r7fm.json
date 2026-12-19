@@ -16,5 +16,19 @@
   "title": "Amphion floridensis",
   "rev": 1359338219,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Sphingidae",
+  "gname": "Amphion floridensis Clark, 1920",
+  "key": 5124049,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

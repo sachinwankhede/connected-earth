@@ -14,5 +14,19 @@
   "title": "Solidago gigantea",
   "rev": 1384717883,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Asteraceae",
+  "gname": "Solidago gigantea Aiton",
+  "key": 5389017,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

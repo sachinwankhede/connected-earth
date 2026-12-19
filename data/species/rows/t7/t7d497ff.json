@@ -14,5 +14,18 @@
   "title": "Holbrookia maculata",
   "rev": 1369488293,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Phrynosomatidae",
+  "gname": "Holbrookia maculata Girard, 1851",
+  "key": 2451433,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

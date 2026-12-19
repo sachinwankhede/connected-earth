@@ -14,5 +14,19 @@
   "title": "Smilax laurifolia",
   "rev": 1390341200,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Smilacaceae",
+  "gname": "Smilax laurifolia L.",
+  "key": 5295268,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Liliales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

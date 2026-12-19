@@ -14,5 +14,19 @@
   "title": "Erodium cicutarium",
   "rev": 1361851508,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Geraniaceae",
+  "gname": "Erodium cicutarium (L.) L'Hér.",
+  "key": 9485490,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Geraniales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

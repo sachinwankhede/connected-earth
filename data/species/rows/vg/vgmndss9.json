@@ -14,5 +14,19 @@
   "title": "Tradescantia virginiana",
   "rev": 1357772594,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Commelinaceae",
+  "gname": "Tradescantia virginiana L.",
+  "key": 2765272,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Commelinales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

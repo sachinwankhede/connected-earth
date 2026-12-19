@@ -14,5 +14,19 @@
   "title": "Ardisia crenata",
   "rev": 1383410116,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Primulaceae",
+  "gname": "Ardisia crenata Sims",
+  "key": 5414379,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ericales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

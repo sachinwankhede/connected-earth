@@ -14,5 +14,19 @@
   "title": "Chalybion californicum",
   "rev": 1367943479,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Sphecidae",
+  "gname": "Chalybion californicum (de Saussure, 1867)",
+  "key": 1347304,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -16,5 +16,19 @@
   "title": "Pachnoda marginata",
   "rev": 1364284923,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Scarabaeidae",
+  "gname": "Pachnoda marginata (Drury, 1773)",
+  "key": 1081779,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Coleoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

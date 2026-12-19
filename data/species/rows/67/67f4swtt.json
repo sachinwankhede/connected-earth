@@ -14,5 +14,19 @@
   "title": "Stellaria aquatica",
   "rev": 1349509129,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Caryophyllaceae",
+  "gname": "Stellaria aquatica (L.) Scop.",
+  "key": 5384501,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

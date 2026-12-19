@@ -9,5 +9,19 @@
  "sid": "r77pcc5g",
  "sk": "taxon",
  "src": "legacy",
- "was": "lycalopex-gymnocercus"
+ "was": "lycalopex-gymnocercus",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Canidae",
+  "gname": "Lycalopex gymnocercus (G.Fischer, 1814)",
+  "key": 2434333,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -14,5 +14,19 @@
   "title": "Prestoea acuminata",
   "rev": 1333364253,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Arecaceae",
+  "gname": "Prestoea acuminata (Willd.) H.E.Moore",
+  "key": 2738961,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Arecales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

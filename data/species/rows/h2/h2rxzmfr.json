@@ -15,5 +15,18 @@
   "title": "Hog deer",
   "rev": 1384684193,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Mammalia",
+  "family": "Cervidae",
+  "gname": "Axis C.H.Smith, 1827",
+  "key": 2440932,
+  "kingdom": "Animalia",
+  "match": "name-search",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,18 @@
   "title": "Desert horned lizard",
   "rev": 1380644423,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Phrynosomatidae",
+  "gname": "Phrynosoma platyrhinos Girard, 1852",
+  "key": 5222442,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Astragalus drummondii",
   "rev": 1329389952,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Fabaceae",
+  "gname": "Astragalus drummondii Douglas ex Hook.",
+  "key": 5344199,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

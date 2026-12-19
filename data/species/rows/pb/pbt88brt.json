@@ -9,5 +9,19 @@
  "sid": "pbt88brt",
  "sk": "taxon",
  "src": "legacy",
- "was": "vulpes-vulpes"
+ "was": "vulpes-vulpes",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Canidae",
+  "gname": "Vulpes vulpes (Linnaeus, 1758)",
+  "key": 5219243,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -9,5 +9,19 @@
  "sid": "ddx5pr3x",
  "sk": "taxon",
  "src": "legacy",
- "was": "mahonia-repens"
+ "was": "mahonia-repens",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Berberidaceae",
+  "gname": "Mahonia repens (Lindl.) G.Don",
+  "key": 3033850,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ranunculales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

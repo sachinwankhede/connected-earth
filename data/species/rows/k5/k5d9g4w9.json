@@ -10,5 +10,19 @@
  "src": "legacy",
  "about": "Brasenia is a genus belonging to the family Cabombaceae, consisting of one species, Brasenia schreberi, commonly known as watershield.",
  "was": "brasenia",
- "stage": "pilot"
+ "stage": "pilot",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "conf": 94,
+  "family": "Cabombaceae",
+  "gname": "Brasenia Schreb.",
+  "key": 2882445,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Nymphaeales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

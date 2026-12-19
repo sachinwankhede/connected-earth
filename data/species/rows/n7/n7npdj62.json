@@ -14,5 +14,19 @@
   "title": "Lonicera utahensis",
   "rev": 1299865684,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Caprifoliaceae",
+  "gname": "Lonicera utahensis S.Watson",
+  "key": 5334226,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Dipsacales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

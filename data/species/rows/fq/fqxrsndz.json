@@ -14,5 +14,19 @@
   "title": "Colophospermum mopane",
   "rev": 1349497910,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Fabaceae",
+  "gname": "Colophospermum mopane (J.Kirk ex Benth.) J.Léonard",
+  "key": 2974567,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

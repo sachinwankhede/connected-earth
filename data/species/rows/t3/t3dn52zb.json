@@ -10,5 +10,19 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "alouatta",
- "stage": "pilot"
+ "stage": "pilot",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Mammalia",
+  "conf": 96,
+  "family": "Atelidae",
+  "gname": "Alouatta Lacépède, 1799",
+  "key": 2436647,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Primates",
+  "phylum": "Chordata",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

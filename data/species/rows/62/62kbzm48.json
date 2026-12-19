@@ -14,5 +14,19 @@
   "title": "Tadarida brasiliensis",
   "rev": 1383357331,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Molossidae",
+  "gname": "Tadarida brasiliensis (I.Geoffroy, 1824)",
+  "key": 2433011,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Chiroptera",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

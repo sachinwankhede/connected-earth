@@ -14,5 +14,19 @@
   "title": "Elaeis guineensis",
   "rev": 1387012850,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 98,
+  "family": "Arecaceae",
+  "gname": "Elaeis guineensis Jacq.",
+  "key": 2731882,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Arecales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

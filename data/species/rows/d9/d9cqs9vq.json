@@ -14,5 +14,19 @@
   "title": "Viburnum prunifolium",
   "rev": 1315346936,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Viburnaceae",
+  "gname": "Viburnum prunifolium L.",
+  "key": 2888608,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Dipsacales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

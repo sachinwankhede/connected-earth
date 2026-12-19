@@ -14,5 +14,18 @@
   "title": "Mesopotamian barbel",
   "rev": 1314536401,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Cyprinidae",
+  "gname": "Luciobarbus subquincunciatus (Günther, 1868)",
+  "key": 7791355,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cypriniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

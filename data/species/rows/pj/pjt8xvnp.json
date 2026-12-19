@@ -16,5 +16,18 @@
   "title": "Leafcutter ant",
   "rev": 1390767644,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "family": "Formicidae",
+  "gname": "Atta Fabricius, 1804",
+  "key": 1323108,
+  "kingdom": "Animalia",
+  "match": "name-search",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

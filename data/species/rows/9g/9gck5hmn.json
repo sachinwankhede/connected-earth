@@ -14,5 +14,19 @@
   "title": "Ladeania lanceolata",
   "rev": 1383523081,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Fabaceae",
+  "gname": "Ladeania lanceolata (Pursh) Reveal & A.N.Egan",
+  "key": 4926617,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

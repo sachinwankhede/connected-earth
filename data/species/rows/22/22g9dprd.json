@@ -14,5 +14,19 @@
   "title": "Korean hare",
   "rev": 1350903465,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Leporidae",
+  "gname": "Lepus coreanus Thomas, 1892",
+  "key": 2436716,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lagomorpha",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

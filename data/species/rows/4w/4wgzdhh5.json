@@ -14,5 +14,19 @@
   "title": "Chlorogalum pomeridianum",
   "rev": 1323886718,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Asparagaceae",
+  "gname": "Chlorogalum pomeridianum (DC.) Kunth",
+  "key": 2772636,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asparagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

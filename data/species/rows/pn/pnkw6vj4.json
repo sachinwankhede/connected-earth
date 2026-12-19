@@ -16,5 +16,19 @@
   "title": "Sphagnum fimbriatum",
   "rev": 1343066074,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Sphagnopsida",
+  "conf": 99,
+  "family": "Sphagnaceae",
+  "gname": "Sphagnum fimbriatum Wilson",
+  "key": 2668979,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Sphagnales",
+  "phylum": "Bryophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

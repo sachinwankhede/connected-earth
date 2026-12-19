@@ -16,5 +16,19 @@
   "title": "Weinmannia pinnata",
   "rev": 1372775701,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Cunoniaceae",
+  "gname": "Weinmannia pinnata L.",
+  "key": 3032537,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Oxalidales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

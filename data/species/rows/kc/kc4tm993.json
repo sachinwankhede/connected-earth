@@ -15,5 +15,19 @@
   "title": "Corymbia papuana",
   "rev": 1389723364,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Myrtaceae",
+  "gname": "Corymbia papuana (F.Muell.) K.D.Hill & L.A.S.Johnson",
+  "key": 5418495,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Myrtales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Aralia nudicaulis",
   "rev": 1354928088,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Araliaceae",
+  "gname": "Aralia nudicaulis L.",
+  "key": 3037021,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Apiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

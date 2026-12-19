@@ -14,5 +14,18 @@
   "title": "Diamondback terrapin",
   "rev": 1375131632,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Testudines",
+  "conf": 100,
+  "family": "Emydidae",
+  "gname": "Malaclemys terrapin (Schoepff, 1793)",
+  "key": 2443212,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

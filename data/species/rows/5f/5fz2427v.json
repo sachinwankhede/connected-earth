@@ -16,5 +16,19 @@
   "title": "Salix barclayi",
   "rev": 1315264802,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Salicaceae",
+  "gname": "Salix barclayi Andersson",
+  "key": 5372597,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

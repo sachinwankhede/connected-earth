@@ -14,5 +14,19 @@
   "title": "Tasmanian pademelon",
   "rev": 1390202642,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Macropodidae",
+  "gname": "Thylogale billardierii (Desmarest, 1822)",
+  "key": 2440162,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Diprotodontia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

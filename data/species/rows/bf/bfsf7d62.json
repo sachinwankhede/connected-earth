@@ -14,5 +14,19 @@
   "title": "Syzygium malaccense",
   "rev": 1380108172,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Myrtaceae",
+  "gname": "Syzygium malaccense (L.) Merr. & L.M.Perry",
+  "key": 3184509,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Myrtales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

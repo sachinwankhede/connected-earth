@@ -16,5 +16,19 @@
   "title": "Ceanothus prostratus",
   "rev": 1297837316,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Rhamnaceae",
+  "gname": "Ceanothus prostratus Benth.",
+  "key": 3039366,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

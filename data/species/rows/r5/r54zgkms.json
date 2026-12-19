@@ -15,5 +15,19 @@
   "title": "Chylismia brevipes",
   "rev": 1013137532,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Onagraceae",
+  "gname": "Chylismia brevipes Small",
+  "key": 7161540,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Myrtales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

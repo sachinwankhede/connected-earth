@@ -14,5 +14,19 @@
   "title": "Ring-tailed lemur",
   "rev": 1390066635,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Lemuridae",
+  "gname": "Lemur catta Linnaeus, 1758",
+  "key": 2436412,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Primates",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

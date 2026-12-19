@@ -14,5 +14,19 @@
   "title": "Black-billed turaco",
   "rev": 1313960517,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Musophagidae",
+  "gname": "Tauraco schuettii (Cabanis, 1879)",
+  "key": 2475255,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Musophagiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Pseudognaphalium obtusifolium",
   "rev": 1384597263,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Asteraceae",
+  "gname": "Pseudognaphalium obtusifolium (L.) Hilliard & B.L.Burtt",
+  "key": 3101060,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

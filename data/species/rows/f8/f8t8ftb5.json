@@ -15,5 +15,18 @@
   "title": "Northern anchovy",
   "rev": 1372301010,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Engraulidae",
+  "gname": "Engraulis mordax Girard, 1854",
+  "key": 2414024,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Clupeiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

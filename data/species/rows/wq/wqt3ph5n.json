@@ -15,5 +15,18 @@
   "title": "Decapoda",
   "rev": 1392217885,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Malacostraca",
+  "conf": 96,
+  "gname": "Decapoda",
+  "key": 637,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Decapoda",
+  "phylum": "Arthropoda",
+  "rank": "ORDER",
+  "src": "gbif"
  }
 }

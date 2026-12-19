@@ -15,5 +15,19 @@
   "title": "Guatteria punctata",
   "rev": 1389326351,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-09",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Annonaceae",
+  "gname": "Guatteria punctata (Aubl.) R.A.Howard",
+  "key": 3155772,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Magnoliales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

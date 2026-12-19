@@ -14,5 +14,19 @@
   "title": "Mitella diphylla",
   "rev": 1390341017,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Saxifragaceae",
+  "gname": "Mitella diphylla L.",
+  "key": 5371645,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Saxifragales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

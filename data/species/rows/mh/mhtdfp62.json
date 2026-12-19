@@ -14,5 +14,19 @@
   "title": "Sideroxylon lanuginosum",
   "rev": 1367004147,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Sapotaceae",
+  "gname": "Sideroxylon lanuginosum Michx.",
+  "key": 2887069,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ericales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

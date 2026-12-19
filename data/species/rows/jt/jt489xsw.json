@@ -14,5 +14,19 @@
   "title": "Tome's spiny rat",
   "rev": 1324613800,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Echimyidae",
+  "gname": "Proechimys semispinosus (Tomes, 1860)",
+  "key": 2439789,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

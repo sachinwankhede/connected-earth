@@ -14,5 +14,19 @@
   "title": "Ribes missouriense",
   "rev": 1297849132,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Grossulariaceae",
+  "gname": "Ribes missouriense Nutt. ex Torr. & A.Gray",
+  "key": 8113655,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Saxifragales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -15,5 +15,19 @@
   "title": "Garcinia celebica",
   "rev": 1349804497,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-07",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Clusiaceae",
+  "gname": "Garcinia celebica L.",
+  "key": 8200518,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

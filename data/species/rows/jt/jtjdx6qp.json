@@ -16,5 +16,19 @@
   "title": "Chestnut-crested yuhina",
   "rev": 1385825473,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Zosteropidae",
+  "gname": "Staphida everetti Sharpe, 1887",
+  "key": 10949001,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

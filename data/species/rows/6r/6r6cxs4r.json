@@ -16,5 +16,19 @@
   "title": "Asian gypsy moth",
   "rev": 1297897027,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-25",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Erebidae",
+  "gname": "Lymantria dispar asiatica Wnukowsky, 1926",
+  "key": 11808416,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SUBSPECIES",
+  "src": "gbif"
  }
 }

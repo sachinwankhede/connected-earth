@@ -14,5 +14,19 @@
   "title": "Sphaeralcea coccinea",
   "rev": 1280165756,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Malvaceae",
+  "gname": "Sphaeralcea coccinea (Nutt.) Rydb.",
+  "key": 3152438,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malvales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Lilium philadelphicum",
   "rev": 1341549915,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 98,
+  "family": "Liliaceae",
+  "gname": "Lilium philadelphicum L.",
+  "key": 2753218,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Liliales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

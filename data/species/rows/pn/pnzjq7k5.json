@@ -14,5 +14,19 @@
   "title": "Nyssa ogeche",
   "rev": 1314924564,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Nyssaceae",
+  "gname": "Nyssa ogeche W.Bartram ex Marshall",
+  "key": 5383722,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Cornales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

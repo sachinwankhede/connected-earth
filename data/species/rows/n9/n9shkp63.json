@@ -14,5 +14,19 @@
   "title": "Leptoglossus occidentalis",
   "rev": 1382866154,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Coreidae",
+  "gname": "Leptoglossus occidentalis Heidemann, 1910",
+  "key": 5156102,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hemiptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

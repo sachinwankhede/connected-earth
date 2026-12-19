@@ -14,5 +14,19 @@
   "title": "Melanthium woodii",
   "rev": 1388919389,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Melanthiaceae",
+  "gname": "Melanthium woodii (J.W.Robbins ex Alph.Wood) Bodkin",
+  "key": 5295852,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Liliales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

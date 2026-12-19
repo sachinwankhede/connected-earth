@@ -14,5 +14,19 @@
   "title": "Viola hastata",
   "rev": 1013874310,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Violaceae",
+  "gname": "Viola hastata Michx.",
+  "key": 5331331,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

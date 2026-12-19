@@ -14,5 +14,19 @@
   "title": "Shortridge's langur",
   "rev": 1201879595,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cercopithecidae",
+  "gname": "Trachypithecus shortridgei (Wroughton, 1915)",
+  "key": 4267088,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Primates",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -16,5 +16,19 @@
   "title": "Bahamian hutia",
   "rev": 1375125940,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Capromyidae",
+  "gname": "Geocapromys ingrahami (J.A.Allen, 1891)",
+  "key": 2437651,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

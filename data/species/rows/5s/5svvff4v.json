@@ -16,5 +16,19 @@
   "title": "Regal sunbird",
   "rev": 1380595489,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Nectariniidae",
+  "gname": "Cinnyris regius Reichenow, 1893",
+  "key": 7340726,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

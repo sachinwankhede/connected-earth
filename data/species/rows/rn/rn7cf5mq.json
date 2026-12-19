@@ -14,5 +14,19 @@
   "title": "Anavitrinella pampinaria",
   "rev": 1345113176,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Geometridae",
+  "gname": "Anavitrinella pampinaria (Guenée, 1857)",
+  "key": 4302221,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

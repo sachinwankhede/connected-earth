@@ -16,5 +16,19 @@
   "title": "Common kusimanse",
   "rev": 1328180523,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Herpestidae",
+  "gname": "Crossarchus obscurus F.G.Cuvier, 1825",
+  "key": 5219137,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

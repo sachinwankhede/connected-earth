@@ -14,5 +14,18 @@
   "title": "Nerodia fasciata",
   "rev": 1387338828,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Colubridae",
+  "gname": "Nerodia fasciata (Linnaeus, 1766)",
+  "key": 5223349,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

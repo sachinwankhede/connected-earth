@@ -14,5 +14,19 @@
   "title": "Great fruit-eating bat",
   "rev": 1387023946,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Phyllostomidae",
+  "gname": "Artibeus lituratus (Olfers, 1818)",
+  "key": 2433270,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Chiroptera",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

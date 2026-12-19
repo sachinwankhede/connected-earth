@@ -14,5 +14,19 @@
   "title": "Olive baboon",
   "rev": 1390456884,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Cercopithecidae",
+  "gname": "Papio anubis (Lesson, 1827)",
+  "key": 5707341,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Primates",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

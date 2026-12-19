@@ -14,5 +14,19 @@
   "title": "Horse",
   "rev": 1387623215,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Equidae",
+  "gname": "Equus caballus Linnaeus, 1758",
+  "key": 2440886,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perissodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

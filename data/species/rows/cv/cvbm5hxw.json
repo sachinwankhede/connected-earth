@@ -14,5 +14,19 @@
   "title": "Brazilian guinea pig",
   "rev": 1365444679,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Caviidae",
+  "gname": "Cavia aperea Erxleben, 1777",
+  "key": 5219704,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

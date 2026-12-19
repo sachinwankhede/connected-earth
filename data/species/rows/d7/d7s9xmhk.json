@@ -15,5 +15,19 @@
   "title": "Wood bison",
   "rev": 1389226642,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-25",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Bovidae",
+  "gname": "Bison bison athabascae Rhoads, 1898",
+  "key": 9182932,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SUBSPECIES",
+  "src": "gbif"
  }
 }

@@ -10,5 +10,19 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "achyrachaena",
- "stage": "pilot"
+ "stage": "pilot",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "conf": 94,
+  "family": "Asteraceae",
+  "gname": "Achyrachaena S.Schauer",
+  "key": 3101207,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

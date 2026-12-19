@@ -14,5 +14,19 @@
   "title": "Clinopodium talladeganum",
   "rev": 1344051960,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Lamiaceae",
+  "gname": "Clinopodium talladeganum B.R.Keener & Floden",
+  "key": 12211980,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

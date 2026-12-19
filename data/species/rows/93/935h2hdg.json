@@ -10,5 +10,19 @@
  "src": "legacy",
  "about": "Rhapidophyllum hystrix, the needle palm, is a palm native to coastal margins of the subtropical eastern Gulf and south Atlantic states of the United States.",
  "stage": "pilot",
- "was": "rhapidophyllum"
+ "was": "rhapidophyllum",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Liliopsida",
+  "conf": 96,
+  "family": "Arecaceae",
+  "gname": "Rhapidophyllum H.Wendl. & Drude",
+  "key": 2736932,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Arecales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

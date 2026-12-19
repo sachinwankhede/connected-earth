@@ -14,5 +14,19 @@
   "title": "Hydrocotyle bonariensis",
   "rev": 1390340909,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Araliaceae",
+  "gname": "Hydrocotyle bonariensis Comm. ex Lam.",
+  "key": 3034611,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Apiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Eleocharis parvula",
   "rev": 1368453938,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Cyperaceae",
+  "gname": "Eleocharis parvula (Roem. & Schult.) Link ex Bluff, Nees & Schauer",
+  "key": 2716818,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

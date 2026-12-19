@@ -15,5 +15,19 @@
   "title": "Grewia",
   "rev": 1380683095,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 94,
+  "family": "Malvaceae",
+  "gname": "Grewia L.",
+  "key": 3152078,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malvales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

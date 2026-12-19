@@ -15,5 +15,19 @@
   "title": "Penstemon pennellianus",
   "rev": 1297847630,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Plantaginaceae",
+  "gname": "Penstemon pennellianus D.D.Keck",
+  "key": 3171420,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

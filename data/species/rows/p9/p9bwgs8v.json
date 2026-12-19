@@ -15,5 +15,19 @@
   "title": "Pipra pipra",
   "rev": 1387269596,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-09",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Pipridae",
+  "gname": "Pipra pipra (Linnaeus, 1758)",
+  "key": 2487639,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

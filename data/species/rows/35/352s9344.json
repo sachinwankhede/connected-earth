@@ -14,5 +14,19 @@
   "title": "Cuerna costalis",
   "rev": 1270734952,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Cicadellidae",
+  "gname": "Cuerna costalis (Fabricius, 1803)",
+  "key": 2031659,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hemiptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

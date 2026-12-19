@@ -14,5 +14,19 @@
   "title": "Persicaria hydropiperoides",
   "rev": 1255593530,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Polygonaceae",
+  "gname": "Persicaria hydropiperoides (Michx.) Small",
+  "key": 2889340,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

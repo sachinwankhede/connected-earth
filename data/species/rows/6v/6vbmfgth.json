@@ -14,5 +14,19 @@
   "title": "Nemognatha scutellaris",
   "rev": 1390858472,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Meloidae",
+  "gname": "Nemognatha scutellaris LeConte, 1853",
+  "key": 1046646,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Coleoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

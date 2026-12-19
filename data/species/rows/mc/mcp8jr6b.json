@@ -15,5 +15,19 @@
   "title": "Anthus rubescens",
   "rev": 1390434651,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Motacillidae",
+  "gname": "Anthus rubescens (Tunstall, 1771)",
+  "key": 2490263,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Nuphar variegata",
   "rev": 1273742846,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Nymphaeaceae",
+  "gname": "Nuphar variegata Engelm. ex Durand",
+  "key": 6434989,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Nymphaeales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

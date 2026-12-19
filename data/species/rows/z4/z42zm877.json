@@ -16,5 +16,18 @@
   "title": "Chamaeleo monachus",
   "rev": 1365137276,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Chamaeleonidae",
+  "gname": "Chamaeleo monachus Gray, 1865",
+  "key": 2449128,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

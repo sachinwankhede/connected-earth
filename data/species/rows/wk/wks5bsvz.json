@@ -14,5 +14,19 @@
   "title": "Triadica sebifera",
   "rev": 1392086177,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Euphorbiaceae",
+  "gname": "Triadica sebifera (L.) Small",
+  "key": 3054399,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Taraxia tanacetifolia",
   "rev": 1339746008,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Onagraceae",
+  "gname": "Taraxia tanacetifolia (Torr. & A.Gray) Piper",
+  "key": 3665294,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Myrtales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

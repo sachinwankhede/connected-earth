@@ -14,5 +14,19 @@
   "title": "Smilax pumila",
   "rev": 1388757082,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Smilacaceae",
+  "gname": "Smilax pumila Walter",
+  "key": 5295658,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Liliales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

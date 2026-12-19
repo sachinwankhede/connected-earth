@@ -15,5 +15,19 @@
   "title": "Sporobolus spicatus",
   "rev": 1187977384,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Poaceae",
+  "gname": "Sporobolus spicatus (Vahl) Kunth",
+  "key": 4147245,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

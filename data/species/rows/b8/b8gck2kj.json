@@ -14,5 +14,19 @@
   "title": "Silene acaulis",
   "rev": 1374467837,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Caryophyllaceae",
+  "gname": "Silene acaulis (L.) Jacq.",
+  "key": 5384754,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

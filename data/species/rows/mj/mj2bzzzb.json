@@ -16,5 +16,19 @@
   "title": "Baikal seal",
   "rev": 1391411866,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Phocidae",
+  "gname": "Pusa sibirica (Gmelin, 1788)",
+  "key": 5219368,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

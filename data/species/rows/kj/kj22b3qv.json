@@ -14,5 +14,19 @@
   "title": "Sierra Nevada bighorn sheep",
   "rev": 1360346789,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Bovidae",
+  "gname": "Ovis canadensis sierrae Grinnell, 1912",
+  "key": 8781781,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SUBSPECIES",
+  "src": "gbif"
  }
 }

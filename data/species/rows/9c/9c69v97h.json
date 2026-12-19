@@ -15,5 +15,19 @@
   "title": "Euphorbia albomarginata",
   "rev": 1256407949,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-07",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Euphorbiaceae",
+  "gname": "Euphorbia albomarginata Torr. & A.Gray",
+  "key": 3067191,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

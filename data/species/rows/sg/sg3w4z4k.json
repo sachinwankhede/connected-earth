@@ -14,5 +14,19 @@
   "title": "Tribulus terrestris",
   "rev": 1368267453,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Zygophyllaceae",
+  "gname": "Tribulus terrestris L.",
+  "key": 5421116,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Zygophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

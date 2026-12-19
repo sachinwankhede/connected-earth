@@ -14,5 +14,19 @@
   "title": "Indiana bat",
   "rev": 1388396671,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Vespertilionidae",
+  "gname": "Myotis sodalis Miller & G.M.Allen, 1928",
+  "key": 2432418,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Chiroptera",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

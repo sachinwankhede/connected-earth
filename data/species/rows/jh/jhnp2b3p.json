@@ -16,5 +16,19 @@
   "title": "Scarlet ibis",
   "rev": 1390069968,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Threskiornithidae",
+  "gname": "Eudocimus ruber (Linnaeus, 1758)",
+  "key": 5229204,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Pelecaniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

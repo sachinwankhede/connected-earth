@@ -14,5 +14,19 @@
   "title": "Banded bullfrog",
   "rev": 1369096970,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Amphibia",
+  "conf": 100,
+  "family": "Microhylidae",
+  "gname": "Kaloula pulchra Gray, 1831",
+  "key": 2421636,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Anura",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

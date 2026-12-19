@@ -14,5 +14,19 @@
   "title": "Sympetrum corruptum",
   "rev": 1330662210,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Libellulidae",
+  "gname": "Sympetrum corruptum (Hagen, 1861)",
+  "key": 1428276,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Odonata",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

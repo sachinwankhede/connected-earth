@@ -16,5 +16,19 @@
   "title": "Sad flycatcher",
   "rev": 1326009186,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Tyrannidae",
+  "gname": "Myiarchus barbirostris (Swainson, 1827)",
+  "key": 2483576,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,18 @@
   "title": "Loggerhead sea turtle",
   "rev": 1391198635,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Testudines",
+  "conf": 100,
+  "family": "Cheloniidae",
+  "gname": "Caretta caretta (Linnaeus, 1758)",
+  "key": 8894817,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

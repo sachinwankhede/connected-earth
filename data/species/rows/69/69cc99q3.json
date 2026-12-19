@@ -14,5 +14,18 @@
   "title": "Burmese python",
   "rev": 1389072977,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Pythonidae",
+  "gname": "Python bivittatus Kuhl, 1820",
+  "key": 4820533,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

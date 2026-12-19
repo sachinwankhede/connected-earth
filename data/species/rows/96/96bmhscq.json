@@ -14,5 +14,19 @@
   "title": "Polistes exclamans",
   "rev": 1389463055,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Eumenidae",
+  "gname": "Polistes exclamans Viereck, 1906",
+  "key": 1310760,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

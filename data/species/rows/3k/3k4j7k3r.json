@@ -14,5 +14,19 @@
   "title": "Machaeranthera tanacetifolia",
   "rev": 1297845139,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Asteraceae",
+  "gname": "Machaeranthera tanacetifolia (Kunth) Nees",
+  "key": 3095447,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

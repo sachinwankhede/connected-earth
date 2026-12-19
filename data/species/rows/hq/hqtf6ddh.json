@@ -10,5 +10,18 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "ephemeroptera",
- "stage": "pilot"
+ "stage": "pilot",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 96,
+  "gname": "Ephemeroptera",
+  "key": 1225,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Ephemeroptera",
+  "phylum": "Arthropoda",
+  "rank": "ORDER",
+  "src": "gbif"
+ }
 }

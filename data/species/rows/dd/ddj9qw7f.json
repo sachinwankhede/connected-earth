@@ -10,5 +10,19 @@
  "src": "legacy",
  "about": "Bebbia, common name sweetbush, is a genus of aromatic shrubs in the family Asteraceae. Its only species is Bebbia juncea.",
  "stage": "pilot",
- "was": "bebbia"
+ "was": "bebbia",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "conf": 94,
+  "family": "Asteraceae",
+  "gname": "Bebbia Greene",
+  "key": 3109180,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

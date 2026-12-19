@@ -16,5 +16,19 @@
   "title": "Sphagnum palustre",
   "rev": 1241630727,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Sphagnopsida",
+  "conf": 99,
+  "family": "Sphagnaceae",
+  "gname": "Sphagnum palustre L.",
+  "key": 2669006,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Sphagnales",
+  "phylum": "Bryophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

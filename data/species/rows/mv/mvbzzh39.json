@@ -14,5 +14,19 @@
   "title": "Heracleum maximum",
   "rev": 1381949610,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Apiaceae",
+  "gname": "Heracleum maximum W.Bartram",
+  "key": 3034826,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Apiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

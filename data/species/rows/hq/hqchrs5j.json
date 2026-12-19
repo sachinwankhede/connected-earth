@@ -14,5 +14,19 @@
   "title": "Mountain treeshrew",
   "rev": 1316580923,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Tupaiidae",
+  "gname": "Tupaia montana Thomas, 1892",
+  "key": 2436299,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Scandentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

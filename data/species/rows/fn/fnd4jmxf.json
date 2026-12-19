@@ -14,5 +14,19 @@
   "title": "Himalayan tahr",
   "rev": 1387666329,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Bovidae",
+  "gname": "Hemitragus jemlahicus (C.H.Smith, 1826)",
+  "key": 5220174,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

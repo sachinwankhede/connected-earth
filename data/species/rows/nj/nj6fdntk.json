@@ -14,5 +14,19 @@
   "title": "Cymodocea nodosa",
   "rev": 1355332626,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 98,
+  "family": "Cymodoceaceae",
+  "gname": "Cymodocea nodosa (Ucria) Asch.",
+  "key": 5328492,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Alismatales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

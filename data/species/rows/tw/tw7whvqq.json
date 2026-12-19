@@ -14,5 +14,19 @@
   "title": "Prunus angustifolia",
   "rev": 1390341236,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Rosaceae",
+  "gname": "Prunus angustifolia Marshall",
+  "key": 3021368,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

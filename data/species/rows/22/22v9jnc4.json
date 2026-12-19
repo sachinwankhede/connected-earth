@@ -14,5 +14,19 @@
   "title": "Mantled howler",
   "rev": 1370215729,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Atelidae",
+  "gname": "Alouatta palliata (Gray, 1849)",
+  "key": 2436649,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Primates",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

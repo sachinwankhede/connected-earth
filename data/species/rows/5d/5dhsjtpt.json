@@ -14,5 +14,19 @@
   "title": "Eastern tree hyrax",
   "rev": 1378663820,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Procaviidae",
+  "gname": "Dendrohyrax validus True, 1890",
+  "key": 2437045,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hyracoidea",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

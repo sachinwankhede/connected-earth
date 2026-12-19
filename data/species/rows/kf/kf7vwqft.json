@@ -15,5 +15,18 @@
   "title": "Arapaima",
   "rev": 1377231306,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "conf": 95,
+  "family": "Arapaimidae",
+  "gname": "Arapaima Müller, 1843",
+  "key": 2402332,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Osteoglossiformes",
+  "phylum": "Chordata",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

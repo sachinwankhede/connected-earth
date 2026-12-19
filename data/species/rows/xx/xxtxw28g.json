@@ -15,5 +15,19 @@
   "title": "Dendrosenecio keniensis",
   "rev": 1354648097,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-07",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Asteraceae",
+  "gname": "Dendrosenecio keniensis (Baker fil.) Mabb.",
+  "key": 3118080,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

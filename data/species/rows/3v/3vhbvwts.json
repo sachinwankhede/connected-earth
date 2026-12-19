@@ -9,5 +9,19 @@
  "sid": "3vhbvwts",
  "sk": "taxon",
  "src": "legacy",
- "was": "alternanthera-philoxeroides"
+ "was": "alternanthera-philoxeroides",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Amaranthaceae",
+  "gname": "Alternanthera philoxeroides (Mart.) Griseb.",
+  "key": 3084923,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

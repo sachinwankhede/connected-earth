@@ -14,5 +14,18 @@
   "title": "African rock python",
   "rev": 1391031294,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Pythonidae",
+  "gname": "Python sebae (Gmelin, 1789)",
+  "key": 2465346,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

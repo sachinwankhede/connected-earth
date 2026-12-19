@@ -9,5 +9,19 @@
  "sid": "xf4w9rkd",
  "sk": "taxon",
  "src": "legacy",
- "was": "cuon-alpinus"
+ "was": "cuon-alpinus",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Canidae",
+  "gname": "Cuon alpinus (Pallas, 1811)",
+  "key": 2434317,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

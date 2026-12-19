@@ -14,5 +14,19 @@
   "title": "Gryllodes sigillatus",
   "rev": 1390194211,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Gryllidae",
+  "gname": "Gryllodes sigillatus (Walker, 1869)",
+  "key": 1722299,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Orthoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

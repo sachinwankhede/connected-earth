@@ -14,5 +14,19 @@
   "title": "Eschscholzia lemmonii",
   "rev": 1297741863,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Papaveraceae",
+  "gname": "Eschscholzia lemmonii Greene",
+  "key": 2888387,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ranunculales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

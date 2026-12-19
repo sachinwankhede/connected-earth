@@ -16,5 +16,19 @@
   "title": "Ganges river dolphin",
   "rev": 1387686315,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Platanistidae",
+  "gname": "Platanista gangetica (Lebeck, 1801)",
+  "key": 2440764,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cetacea",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

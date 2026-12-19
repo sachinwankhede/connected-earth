@@ -14,5 +14,19 @@
   "title": "Caucasian squirrel",
   "rev": 1388858156,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Sciuridae",
+  "gname": "Sciurus anomalus Gmelin, 1778",
+  "key": 8243249,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

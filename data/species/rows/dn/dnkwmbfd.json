@@ -15,5 +15,18 @@
   "title": "Polar cod",
   "rev": 1358430529,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "conf": 96,
+  "family": "Gadidae",
+  "gname": "Boreogadus Günther, 1862",
+  "key": 2415751,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Gadiformes",
+  "phylum": "Chordata",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

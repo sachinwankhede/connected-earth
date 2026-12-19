@@ -14,5 +14,19 @@
   "title": "Agelaius phoeniceus",
   "rev": 1388372597,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Icteridae",
+  "gname": "Agelaius phoeniceus (Linnaeus, 1766)",
+  "key": 9409198,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

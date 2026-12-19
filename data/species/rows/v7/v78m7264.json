@@ -14,5 +14,19 @@
   "title": "Verreaux's sifaka",
   "rev": 1376543063,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Indriidae",
+  "gname": "Propithecus verreauxi Grandidier, 1867",
+  "key": 5219530,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Primates",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

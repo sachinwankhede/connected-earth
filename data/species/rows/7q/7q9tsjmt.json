@@ -14,5 +14,18 @@
   "title": "Euphrates softshell turtle",
   "rev": 1385865497,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Testudines",
+  "conf": 99,
+  "family": "Trionychidae",
+  "gname": "Rafetus euphraticus (Daudin, 1801)",
+  "key": 2442640,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

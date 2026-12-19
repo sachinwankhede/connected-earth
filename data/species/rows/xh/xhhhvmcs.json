@@ -14,5 +14,19 @@
   "title": "Vachellia nilotica",
   "rev": 1385148310,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Fabaceae",
+  "gname": "Vachellia nilotica (L.) P.J.H.Hurter & Mabb.",
+  "key": 3974744,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

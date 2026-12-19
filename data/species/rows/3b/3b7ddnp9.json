@@ -14,5 +14,18 @@
   "title": "Common mock viper",
   "rev": 1327802451,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Pseudaspididae",
+  "gname": "Psammodynastes pulverulentus (Boie, 1827)",
+  "key": 2456985,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

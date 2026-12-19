@@ -14,5 +14,19 @@
   "title": "Erythronium montanum",
   "rev": 1297707963,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Liliaceae",
+  "gname": "Erythronium montanum S.Watson",
+  "key": 2752799,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Liliales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

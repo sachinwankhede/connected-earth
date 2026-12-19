@@ -14,5 +14,19 @@
   "title": "Penstemon wilcoxii",
   "rev": 1364234558,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Plantaginaceae",
+  "gname": "Penstemon wilcoxii Rydb.",
+  "key": 3171501,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

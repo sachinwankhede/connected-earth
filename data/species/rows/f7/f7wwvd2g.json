@@ -16,5 +16,19 @@
   "title": "Brown booby",
   "rev": 1385836424,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Sulidae",
+  "gname": "Sula leucogaster (Boddaert, 1783)",
+  "key": 2480975,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Suliformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

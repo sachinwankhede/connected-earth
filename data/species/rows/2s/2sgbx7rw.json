@@ -14,5 +14,19 @@
   "title": "Vespa crabro",
   "rev": 1387508284,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Vespidae",
+  "gname": "Vespa crabro Linnaeus",
+  "key": 1311527,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

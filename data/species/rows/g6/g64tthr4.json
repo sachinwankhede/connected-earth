@@ -16,5 +16,19 @@
   "title": "Papilio mackinnoni",
   "rev": 1389849636,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Papilionidae",
+  "gname": "Papilio mackinnoni Sharpe, 1891",
+  "key": 1937935,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

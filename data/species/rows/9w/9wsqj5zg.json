@@ -16,5 +16,19 @@
   "title": "Rhodiola rhodantha",
   "rev": 1224425721,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Crassulaceae",
+  "gname": "Rhodiola rhodantha (A.Gray) H.Jacobsen",
+  "key": 2985692,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Saxifragales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

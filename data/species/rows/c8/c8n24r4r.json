@@ -14,5 +14,19 @@
   "title": "Pygmy hippopotamus",
   "rev": 1390006667,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Hippopotamidae",
+  "gname": "Choeropsis liberiensis (Morton, 1849)",
+  "key": 5787064,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -16,5 +16,19 @@
   "title": "Nuphar rubrodisca",
   "rev": 1384610119,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Nymphaeaceae",
+  "gname": "Nuphar × rubrodisca Morong",
+  "key": 3697714,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Nymphaeales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

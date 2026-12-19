@@ -15,5 +15,19 @@
   "title": "Eucalyptus globulus",
   "rev": 1378678853,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-08",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Myrtaceae",
+  "gname": "Eucalyptus globulus Labill.",
+  "key": 3176787,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Myrtales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

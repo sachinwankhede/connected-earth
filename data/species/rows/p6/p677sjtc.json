@@ -14,5 +14,19 @@
   "title": "Hedychium gardnerianum",
   "rev": 1246912352,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Zingiberaceae",
+  "gname": "Hedychium gardnerianum Sheph. ex Ker Gawl.",
+  "key": 2758700,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Zingiberales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,18 @@
   "title": "Nile tilapia",
   "rev": 1388041646,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 99,
+  "family": "Cichlidae",
+  "gname": "Oreochromis niloticus (Linnaeus, 1758)",
+  "key": 4285694,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

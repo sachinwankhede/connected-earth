@@ -15,5 +15,18 @@
   "title": "Mesalina brevirostris",
   "rev": 1200693029,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Lacertidae",
+  "gname": "Mesalina brevirostris Blanford, 1874",
+  "key": 2469301,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

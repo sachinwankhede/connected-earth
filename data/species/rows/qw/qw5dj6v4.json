@@ -15,5 +15,19 @@
   "title": "African forest elephant",
   "rev": 1390186088,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Elephantidae",
+  "gname": "Loxodonta cyclotis (Matschie, 1900)",
+  "key": 2435349,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Proboscidea",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

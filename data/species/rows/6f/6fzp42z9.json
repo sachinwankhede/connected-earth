@@ -15,5 +15,18 @@
   "title": "Ptyas mucosa",
   "rev": 1387340909,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Colubridae",
+  "gname": "Ptyas mucosa (Linnaeus, 1758)",
+  "key": 5224052,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

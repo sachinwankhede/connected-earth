@@ -14,5 +14,19 @@
   "title": "Chrysochus cobaltinus",
   "rev": 1346271067,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Chrysomelidae",
+  "gname": "Chrysochus cobaltinus LeConte, 1857",
+  "key": 1048358,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Coleoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

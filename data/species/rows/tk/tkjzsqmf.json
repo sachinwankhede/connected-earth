@@ -14,5 +14,19 @@
   "title": "Phlox ovata",
   "rev": 1306454410,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Polemoniaceae",
+  "gname": "Phlox ovata L.",
+  "key": 2927759,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ericales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

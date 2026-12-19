@@ -16,5 +16,19 @@
   "title": "Green-winged teal",
   "rev": 1386460489,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-30",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Anatidae",
+  "gname": "Anas carolinensis J.F.Gmelin, 1789",
+  "key": 2498125,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Anseriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

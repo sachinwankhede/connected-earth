@@ -15,5 +15,19 @@
   "title": "Sempervivum arachnoideum",
   "rev": 1354927453,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Crassulaceae",
+  "gname": "Sempervivum arachnoideum L.",
+  "key": 4201709,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Saxifragales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

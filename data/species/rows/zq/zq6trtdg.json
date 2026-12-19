@@ -14,5 +14,19 @@
   "title": "Calochortus lyallii",
   "rev": 1364259502,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Liliaceae",
+  "gname": "Calochortus lyallii Baker",
+  "key": 2750807,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Liliales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

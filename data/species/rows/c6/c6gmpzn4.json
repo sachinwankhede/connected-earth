@@ -14,5 +14,19 @@
   "title": "Aesculus glabra",
   "rev": 1387591687,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Sapindaceae",
+  "gname": "Aesculus glabra Willd.",
+  "key": 3189806,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Sapindales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

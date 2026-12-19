@@ -14,5 +14,19 @@
   "title": "Toxostoma curvirostre",
   "rev": 1388851161,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Mimidae",
+  "gname": "Toxostoma curvirostre (Swainson, 1827)",
+  "key": 5231688,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

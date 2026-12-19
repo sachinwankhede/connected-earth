@@ -14,5 +14,19 @@
   "title": "Guanaco",
   "rev": 1371537614,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-18",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Camelidae",
+  "gname": "Lama glama guanicoe (Müller, 1776)",
+  "key": 5706328,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SUBSPECIES",
+  "src": "gbif"
  }
 }

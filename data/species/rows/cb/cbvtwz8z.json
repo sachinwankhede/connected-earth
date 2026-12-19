@@ -16,5 +16,19 @@
   "title": "Unionidae",
   "rev": 1388505850,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Bivalvia",
+  "conf": 96,
+  "family": "Unionidae",
+  "gname": "Unionidae",
+  "key": 3461,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Unionida",
+  "phylum": "Mollusca",
+  "rank": "FAMILY",
+  "src": "gbif"
  }
 }

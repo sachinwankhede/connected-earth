@@ -16,5 +16,19 @@
   "title": "Allium tricoccum",
   "rev": 1389355773,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Amaryllidaceae",
+  "gname": "Allium tricoccum Aiton",
+  "key": 2856301,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asparagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

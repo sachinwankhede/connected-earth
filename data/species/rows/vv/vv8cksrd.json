@@ -14,5 +14,18 @@
   "title": "Sceloporus grammicus",
   "rev": 1370164672,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Phrynosomatidae",
+  "gname": "Sceloporus grammicus Wiegmann, 1828",
+  "key": 2451167,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

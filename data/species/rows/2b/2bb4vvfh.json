@@ -14,5 +14,18 @@
   "title": "Bothrops atrox",
   "rev": 1387338960,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Viperidae",
+  "gname": "Bothrops atrox (Linnaeus, 1758)",
+  "key": 5220775,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

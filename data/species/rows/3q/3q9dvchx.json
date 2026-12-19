@@ -10,5 +10,19 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "sarcobatus",
- "stage": "pilot"
+ "stage": "pilot",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "conf": 94,
+  "family": "Sarcobataceae",
+  "gname": "Sarcobatus Nees",
+  "key": 3083989,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

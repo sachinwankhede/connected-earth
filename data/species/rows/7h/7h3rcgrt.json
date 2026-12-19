@@ -15,5 +15,18 @@
   "title": "Epinephelus",
   "rev": 1388831358,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 96,
+  "family": "Serranidae",
+  "gname": "Epinephelus Bloch, 1793",
+  "key": 2335319,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

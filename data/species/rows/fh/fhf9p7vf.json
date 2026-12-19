@@ -16,5 +16,19 @@
   "title": "Red-faced spider monkey",
   "rev": 1387277356,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Atelidae",
+  "gname": "Ateles paniscus (Linnaeus, 1758)",
+  "key": 2436645,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Primates",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

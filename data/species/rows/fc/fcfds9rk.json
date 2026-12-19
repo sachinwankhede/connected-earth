@@ -14,5 +14,19 @@
   "title": "Elasmostethus interstinctus",
   "rev": 1387508033,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Acanthosomatidae",
+  "gname": "Elasmostethus interstinctus (Linnaeus, 1758)",
+  "key": 2079270,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hemiptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

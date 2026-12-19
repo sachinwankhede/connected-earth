@@ -14,5 +14,19 @@
   "title": "African grass rat",
   "rev": 1386167543,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Muridae",
+  "gname": "Arvicanthis niloticus (É.Geoffroy, 1803)",
+  "key": 9733997,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

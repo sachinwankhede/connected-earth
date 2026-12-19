@@ -14,5 +14,19 @@
   "title": "Nyssa sylvatica",
   "rev": 1363976975,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Nyssaceae",
+  "gname": "Nyssa sylvatica Marshall",
+  "key": 5383717,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Cornales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Lonchura punctulata",
   "rev": 1388819639,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Estrildidae",
+  "gname": "Lonchura punctulata (Linnaeus, 1758)",
+  "key": 2493598,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

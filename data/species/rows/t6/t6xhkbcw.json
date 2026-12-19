@@ -14,5 +14,19 @@
   "title": "Oenothera biennis",
   "rev": 1365729277,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Onagraceae",
+  "gname": "Oenothera biennis L.",
+  "key": 3188924,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Myrtales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

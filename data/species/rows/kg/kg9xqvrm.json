@@ -14,5 +14,19 @@
   "title": "Synanthedon exitiosa",
   "rev": 1371976561,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Sesiidae",
+  "gname": "Synanthedon exitiosa (Say, 1823)",
+  "key": 10267561,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

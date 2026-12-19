@@ -14,5 +14,19 @@
   "title": "La Plata dolphin",
   "rev": 1384639807,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Pontoporiidae",
+  "gname": "Pontoporia blainvillei (Gervais & d'Orbigny, 1844)",
+  "key": 5220001,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cetacea",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

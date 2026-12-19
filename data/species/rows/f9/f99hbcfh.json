@@ -15,5 +15,19 @@
   "title": "Oryza",
   "rev": 1384390320,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 94,
+  "family": "Poaceae",
+  "gname": "Oryza L.",
+  "key": 2703455,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

@@ -16,5 +16,19 @@
   "title": "Crocothemis servilia",
   "rev": 1361466148,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Libellulidae",
+  "gname": "Crocothemis servilia (Drury, 1773)",
+  "key": 1427734,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Odonata",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -15,5 +15,18 @@
   "title": "Sillaginidae",
   "rev": 1378910917,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 96,
+  "family": "Sillaginidae",
+  "gname": "Sillaginidae",
+  "key": 5067,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "FAMILY",
+  "src": "gbif"
  }
 }

@@ -16,5 +16,19 @@
   "title": "Ficus polita",
   "rev": 1373479767,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Moraceae",
+  "gname": "Ficus polita Vahl",
+  "key": 5569755,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

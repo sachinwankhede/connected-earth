@@ -14,5 +14,18 @@
   "title": "Desert tortoise",
   "rev": 1388466970,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Testudines",
+  "conf": 100,
+  "family": "Testudinidae",
+  "gname": "Gopherus agassizii (Cooper, 1861)",
+  "key": 2441814,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

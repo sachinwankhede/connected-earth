@@ -15,5 +15,19 @@
   "title": "Myrcia",
   "rev": 1356458909,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 94,
+  "family": "Myrtaceae",
+  "gname": "Myrcia DC. ex Guill.",
+  "key": 3173889,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Myrtales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

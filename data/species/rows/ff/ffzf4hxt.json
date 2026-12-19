@@ -14,5 +14,19 @@
   "title": "Penstemon virgatus",
   "rev": 1333257637,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Plantaginaceae",
+  "gname": "Penstemon virgatus A.Gray",
+  "key": 3171590,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

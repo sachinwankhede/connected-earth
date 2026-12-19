@@ -14,5 +14,18 @@
   "title": "Yellow anaconda",
   "rev": 1372647451,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Boidae",
+  "gname": "Eunectes notaeus Cope, 1862",
+  "key": 5225710,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

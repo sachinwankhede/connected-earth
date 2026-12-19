@@ -14,5 +14,19 @@
   "title": "Southern giant petrel",
   "rev": 1388396945,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Procellariidae",
+  "gname": "Macronectes giganteus (Gmelin, 1789)",
+  "key": 2481515,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Procellariiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

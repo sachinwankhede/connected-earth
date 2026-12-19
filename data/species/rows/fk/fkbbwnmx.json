@@ -10,5 +10,19 @@
  "sid": "fkbbwnmx",
  "sk": "taxon",
  "src": "legacy",
- "was": "loxodonta-africana"
+ "was": "loxodonta-africana",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Elephantidae",
+  "gname": "Loxodonta africana (Blumenbach, 1797)",
+  "key": 2435350,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Proboscidea",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -14,5 +14,18 @@
   "title": "Ahaetulla nasuta",
   "rev": 1383235779,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Colubridae",
+  "gname": "Ahaetulla nasuta (Lacépède, 1789)",
+  "key": 2453329,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

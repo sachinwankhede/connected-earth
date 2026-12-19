@@ -14,5 +14,19 @@
   "title": "Anax parthenope",
   "rev": 1378985367,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Aeshnidae",
+  "gname": "Anax parthenope (Selys, 1839)",
+  "key": 5051752,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Odonata",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

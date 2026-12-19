@@ -14,5 +14,19 @@
   "title": "Meliscaeva cinctella",
   "rev": 1376312238,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Syrphidae",
+  "gname": "Meliscaeva cinctella (Zetterstedt, 1843)",
+  "key": 1535521,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Diptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

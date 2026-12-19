@@ -14,5 +14,19 @@
   "title": "Malacosoma constricta",
   "rev": 1308916161,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Lasiocampidae",
+  "gname": "Malacosoma constricta Edwards, 1874",
+  "key": 5101811,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,18 @@
   "title": "Steppe rat snake",
   "rev": 1355105321,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Colubridae",
+  "gname": "Elaphe dione (Pallas, 1773)",
+  "key": 2458400,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

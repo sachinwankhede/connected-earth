@@ -14,5 +14,19 @@
   "title": "Lonicera flava",
   "rev": 1213456640,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Caprifoliaceae",
+  "gname": "Lonicera flava Sims",
+  "key": 5334229,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Dipsacales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

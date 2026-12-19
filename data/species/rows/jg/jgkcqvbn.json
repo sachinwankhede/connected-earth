@@ -14,5 +14,19 @@
   "title": "Chauliognathus pensylvanicus",
   "rev": 1375921512,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Cantharidae",
+  "gname": "Chauliognathus pensylvanicus (DeGeer, 1774)",
+  "key": 7596343,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Coleoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

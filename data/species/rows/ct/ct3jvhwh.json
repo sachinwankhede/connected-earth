@@ -14,5 +14,18 @@
   "title": "Argentine anchoita",
   "rev": 1375096361,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Engraulidae",
+  "gname": "Engraulis anchoita Hubbs & Marini, 1935",
+  "key": 2414013,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Clupeiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -16,5 +16,19 @@
   "title": "Nardus",
   "rev": 1297897986,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Liliopsida",
+  "conf": 94,
+  "family": "Poaceae",
+  "gname": "Nardus L.",
+  "key": 2702716,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

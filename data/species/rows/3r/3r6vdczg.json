@@ -9,5 +9,19 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Lonicera tatarica is a species of honeysuckle known by the common name Tatarian honeysuckle.",
- "was": "lonicera-tatarica"
+ "was": "lonicera-tatarica",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Caprifoliaceae",
+  "gname": "Lonicera tatarica L.",
+  "key": 5334242,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Dipsacales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

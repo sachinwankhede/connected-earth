@@ -14,5 +14,19 @@
   "title": "Desert kangaroo rat",
   "rev": 1366308994,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Heteromyidae",
+  "gname": "Dipodomys deserti Stephens, 1887",
+  "key": 2439535,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

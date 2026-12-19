@@ -16,5 +16,19 @@
   "title": "Triodia (plant)",
   "rev": 1275111600,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 96,
+  "family": "Poaceae",
+  "gname": "Triodia R.Br.",
+  "key": 2702695,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

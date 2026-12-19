@@ -16,5 +16,19 @@
   "title": "Anopheles",
   "rev": 1388667348,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Insecta",
+  "conf": 96,
+  "family": "Culicidae",
+  "gname": "Anopheles Meigen, 1818",
+  "key": 1650098,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Diptera",
+  "phylum": "Arthropoda",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

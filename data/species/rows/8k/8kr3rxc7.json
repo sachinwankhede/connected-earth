@@ -9,5 +9,19 @@
  "sid": "8kr3rxc7",
  "sk": "taxon",
  "src": "legacy",
- "was": "felis-catus"
+ "was": "felis-catus",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Felidae",
+  "gname": "Felis catus Linnaeus, 1758",
+  "key": 2435035,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -14,5 +14,19 @@
   "title": "Cape fur seal",
   "rev": 1390032423,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Otariidae",
+  "gname": "Arctocephalus pusillus (Schreber, 1775)",
+  "key": 2433475,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

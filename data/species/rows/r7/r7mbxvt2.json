@@ -15,5 +15,19 @@
   "title": "Panda oleosa",
   "rev": 1354825072,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Pandaceae",
+  "gname": "Panda oleosa Pierre",
+  "key": 5380987,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

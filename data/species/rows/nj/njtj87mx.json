@@ -14,5 +14,19 @@
   "title": "Aphis gossypii",
   "rev": 1373603321,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Aphididae",
+  "gname": "Aphis gossypii Glover, 1877",
+  "key": 9083295,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hemiptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

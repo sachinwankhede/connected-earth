@@ -11,5 +11,19 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "faidherbia"
+ "was": "faidherbia",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "conf": 96,
+  "family": "Fabaceae",
+  "gname": "Faidherbia A.Chev.",
+  "key": 2977374,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

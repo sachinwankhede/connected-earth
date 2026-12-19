@@ -14,5 +14,18 @@
   "title": "Red lionfish",
   "rev": 1390427091,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Scorpaenidae",
+  "gname": "Pterois volitans (Linnaeus, 1758)",
+  "key": 2334438,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Scorpaeniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,18 @@
   "title": "Nile monitor",
   "rev": 1387340813,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Varanidae",
+  "gname": "Varanus niloticus (Linnaeus, 1766)",
+  "key": 2470656,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Lycopodiella appressa",
   "rev": 1327567796,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Lycopodiopsida",
+  "conf": 99,
+  "family": "Lycopodiaceae",
+  "gname": "Lycopodiella appressa (Chapm.) Cranfill",
+  "key": 2688350,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lycopodiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

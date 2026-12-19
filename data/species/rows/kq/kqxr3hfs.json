@@ -16,5 +16,19 @@
   "title": "Korean pika",
   "rev": 1333795800,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Ochotonidae",
+  "gname": "Ochotona coreana Allen & Andrews, 1913",
+  "key": 10216595,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lagomorpha",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Eptesicus fuscus",
   "rev": 1384694454,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Vespertilionidae",
+  "gname": "Eptesicus fuscus (Palisot de Beauvois, 1796)",
+  "key": 2432352,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Chiroptera",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

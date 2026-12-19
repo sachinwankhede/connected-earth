@@ -14,5 +14,19 @@
   "title": "Saker falcon",
   "rev": 1386960840,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Falconidae",
+  "gname": "Falco cherrug J.E.Gray, 1834",
+  "key": 2481034,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Falconiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -9,5 +9,19 @@
  "sid": "x989ft9m",
  "sk": "taxon",
  "src": "legacy",
- "was": "lepus-californicus"
+ "was": "lepus-californicus",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Leporidae",
+  "gname": "Lepus californicus Gray, 1837",
+  "key": 2436801,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lagomorpha",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

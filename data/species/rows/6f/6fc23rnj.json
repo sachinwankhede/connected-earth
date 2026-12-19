@@ -15,5 +15,18 @@
   "title": "Alligator gar",
   "rev": 1390880878,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Lepisosteidae",
+  "gname": "Atractosteus spatula (Lacepède, 1803)",
+  "key": 2346754,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepisosteiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

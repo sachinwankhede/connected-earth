@@ -16,5 +16,18 @@
   "title": "Kinyongia tavetana",
   "rev": 1314757631,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Chamaeleonidae",
+  "gname": "Kinyongia tavetana (Steindachner, 1891)",
+  "key": 4287395,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

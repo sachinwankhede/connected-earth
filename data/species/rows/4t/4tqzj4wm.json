@@ -14,5 +14,19 @@
   "title": "Phacelia linearis",
   "rev": 1350249321,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Hydrophyllaceae",
+  "gname": "Phacelia linearis (Pursh) Holz.",
+  "key": 2928051,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Boraginales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

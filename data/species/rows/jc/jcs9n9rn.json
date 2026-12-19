@@ -14,5 +14,19 @@
   "title": "Spoladea recurvalis",
   "rev": 1241758397,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Crambidae",
+  "gname": "Spoladea recurvalis (Fabricius, 1775)",
+  "key": 1886251,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -10,5 +10,19 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "dendrosicyos",
- "stage": "pilot"
+ "stage": "pilot",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "conf": 94,
+  "family": "Cucurbitaceae",
+  "gname": "Dendrosicyos Balf.f.",
+  "key": 7317746,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Cucurbitales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

@@ -14,5 +14,18 @@
   "title": "Anolis distichus",
   "rev": 1297052052,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Dactyloidae",
+  "gname": "Anolis distichus Cope, 1861",
+  "key": 2467218,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

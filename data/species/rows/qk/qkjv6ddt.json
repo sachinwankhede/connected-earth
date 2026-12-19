@@ -14,5 +14,19 @@
   "title": "Asplenium platyneuron",
   "rev": 1388727796,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Polypodiopsida",
+  "conf": 97,
+  "family": "Aspleniaceae",
+  "gname": "Asplenium platyneuron (L.) Britton, Sterns & Poggenb.",
+  "key": 2650714,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Polypodiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

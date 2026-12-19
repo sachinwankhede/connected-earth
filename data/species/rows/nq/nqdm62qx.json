@@ -15,5 +15,19 @@
   "title": "Clarkia cylindrica",
   "rev": 1264605865,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Onagraceae",
+  "gname": "Clarkia cylindrica (Jeps.) F.H.Lewis & M.E.Lewis",
+  "key": 5420969,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Myrtales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

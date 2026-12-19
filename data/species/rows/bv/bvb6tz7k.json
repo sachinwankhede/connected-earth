@@ -14,5 +14,19 @@
   "title": "Desmarest's spiny pocket mouse",
   "rev": 1385664471,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Heteromyidae",
+  "gname": "Heteromys desmarestianus Gray, 1868",
+  "key": 2439574,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

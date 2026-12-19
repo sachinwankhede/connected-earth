@@ -14,5 +14,19 @@
   "title": "Leptopelis kivuensis",
   "rev": 1314875982,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Amphibia",
+  "conf": 100,
+  "family": "Arthroleptidae",
+  "gname": "Leptopelis kivuensis Ahl, 1929",
+  "key": 2429665,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Anura",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

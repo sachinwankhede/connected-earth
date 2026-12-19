@@ -15,5 +15,19 @@
   "title": "Persian leopard",
   "rev": 1391846183,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Felidae",
+  "gname": "Panthera pardus (Linnaeus, 1758)",
+  "key": 5219436,
+  "kingdom": "Animalia",
+  "match": "higher-rank",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

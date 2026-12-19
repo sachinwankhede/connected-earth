@@ -15,5 +15,19 @@
   "title": "Chironomidae",
   "rev": 1383385151,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 96,
+  "family": "Chironomidae",
+  "gname": "Chironomidae",
+  "key": 3343,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Diptera",
+  "phylum": "Arthropoda",
+  "rank": "FAMILY",
+  "src": "gbif"
  }
 }

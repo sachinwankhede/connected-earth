@@ -14,5 +14,19 @@
   "title": "Cladonia rangiferina",
   "rev": 1373920852,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Lecanoromycetes",
+  "conf": 97,
+  "family": "Cladoniaceae",
+  "gname": "Cladonia rangiferina (L.) Weber",
+  "key": 8597577,
+  "kingdom": "Fungi",
+  "match": "exact",
+  "order": "Lecanorales",
+  "phylum": "Ascomycota",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

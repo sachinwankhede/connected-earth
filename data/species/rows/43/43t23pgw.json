@@ -14,5 +14,19 @@
   "title": "Heliotropium indicum",
   "rev": 1368463486,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Heliotropiaceae",
+  "gname": "Heliotropium indicum L.",
+  "key": 2925788,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Boraginales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

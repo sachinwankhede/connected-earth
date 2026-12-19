@@ -9,5 +9,19 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Dasymutilla occidentalis is a species of parasitoid wasp that ranges from Connecticut to Kansas in the north and Florida to Texas in the south. Adults are mostly seen in the summer months.",
- "was": "dasymutilla-occidentalis"
+ "was": "dasymutilla-occidentalis",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Mutillidae",
+  "gname": "Dasymutilla occidentalis (Linnaeus)",
+  "key": 1312356,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

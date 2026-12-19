@@ -16,5 +16,19 @@
   "title": "Little bee-eater",
   "rev": 1379574016,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Meropidae",
+  "gname": "Merops pusillus P.L.S.Müller, 1776",
+  "key": 2475403,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Coraciiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -16,5 +16,19 @@
   "title": "Ficus tinctoria",
   "rev": 1373785535,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Moraceae",
+  "gname": "Ficus tinctoria G.Forst.",
+  "key": 3767426,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -15,5 +15,19 @@
   "title": "Hodotermitidae",
   "rev": 1355338115,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 96,
+  "family": "Hodotermitidae",
+  "gname": "Hodotermitidae",
+  "key": 4802708,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Blattodea",
+  "phylum": "Arthropoda",
+  "rank": "FAMILY",
+  "src": "gbif"
  }
 }

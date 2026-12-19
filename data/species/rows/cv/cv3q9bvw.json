@@ -14,5 +14,18 @@
   "title": "Prochilodus lineatus",
   "rev": 1383032759,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Prochilodontidae",
+  "gname": "Prochilodus lineatus (Valenciennes, 1837)",
+  "key": 2352154,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Characiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

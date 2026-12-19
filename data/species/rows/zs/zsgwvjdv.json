@@ -9,5 +9,18 @@
  "sid": "zsgwvjdv",
  "sk": "taxon",
  "src": "legacy",
- "was": "sceloporus-becki"
+ "was": "sceloporus-becki",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Phrynosomatidae",
+  "gname": "Sceloporus becki Van Denburgh, 1905",
+  "key": 2451239,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

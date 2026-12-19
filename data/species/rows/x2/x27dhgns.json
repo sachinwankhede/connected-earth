@@ -15,5 +15,19 @@
   "title": "Crab-eating fox",
   "rev": 1387274963,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Canidae",
+  "gname": "Cerdocyon thous (Linnaeus, 1766)",
+  "key": 2434584,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

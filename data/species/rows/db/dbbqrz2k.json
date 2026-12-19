@@ -14,5 +14,19 @@
   "title": "Phthorimaea operculella",
   "rev": 1384873525,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Gelechiidae",
+  "gname": "Phthorimaea operculella (Zeller, 1873)",
+  "key": 1852118,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

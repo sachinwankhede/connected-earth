@@ -14,5 +14,19 @@
   "title": "Tradescantia occidentalis",
   "rev": 1317639380,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Commelinaceae",
+  "gname": "Tradescantia occidentalis (Britton) Smyth",
+  "key": 2765322,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Commelinales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

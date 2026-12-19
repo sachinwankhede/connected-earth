@@ -14,5 +14,19 @@
   "title": "Western lowland gorilla",
   "rev": 1386490594,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Hominidae",
+  "gname": "Gorilla gorilla gorilla (Savage & Wyman, 1847)",
+  "key": 4267318,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Primates",
+  "phylum": "Chordata",
+  "rank": "SUBSPECIES",
+  "src": "gbif"
  }
 }

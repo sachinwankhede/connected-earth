@@ -14,5 +14,19 @@
   "title": "Puna ibis",
   "rev": 1378890636,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Threskiornithidae",
+  "gname": "Plegadis ridgwayi (Allen, 1876)",
+  "key": 2480772,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Pelecaniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

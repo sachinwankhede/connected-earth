@@ -16,5 +16,19 @@
   "title": "Rhododendron rugosum",
   "rev": 1366053135,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Ericaceae",
+  "gname": "Rhododendron rugosum H.Low ex Hook.fil.",
+  "key": 7327770,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ericales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

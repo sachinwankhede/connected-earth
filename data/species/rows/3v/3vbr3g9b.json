@@ -14,5 +14,19 @@
   "title": "Dacryodes edulis",
   "rev": 1390276833,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-17",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Burseraceae",
+  "gname": "Pachylobus edulis G.Don",
+  "key": 3993252,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Sapindales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

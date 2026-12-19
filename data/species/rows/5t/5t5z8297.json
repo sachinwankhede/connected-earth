@@ -10,5 +10,19 @@
  "src": "legacy",
  "about": "Jeffersonia, also known as twinleaf or rheumatism root, is a small genus of herbaceous perennial plants in the family Berberidaceae. The only species is Jeffersonia diphylla.",
  "stage": "pilot",
- "was": "jeffersonia"
+ "was": "jeffersonia",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "conf": 95,
+  "family": "Berberidaceae",
+  "gname": "Jeffersonia W.Bartram",
+  "key": 3033906,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ranunculales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

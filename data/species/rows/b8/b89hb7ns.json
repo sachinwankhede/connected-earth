@@ -14,5 +14,19 @@
   "title": "Marbled duck",
   "rev": 1380602721,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Anatidae",
+  "gname": "Marmaronetta angustirostris (Ménétries, 1832)",
+  "key": 2498390,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Anseriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

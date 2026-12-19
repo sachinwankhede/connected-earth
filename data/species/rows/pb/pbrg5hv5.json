@@ -9,5 +9,19 @@
  "sid": "pbrg5hv5",
  "sk": "taxon",
  "src": "legacy",
- "was": "crocuta-crocuta"
+ "was": "crocuta-crocuta",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Hyaenidae",
+  "gname": "Crocuta crocuta (Erxleben, 1777)",
+  "key": 5218781,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

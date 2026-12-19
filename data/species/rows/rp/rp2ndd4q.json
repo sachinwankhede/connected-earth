@@ -9,5 +9,19 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "The Atlantic white-sided dolphin is a distinctively coloured dolphin found in the cool to temperate waters of the North Atlantic Ocean.",
- "was": "lagenorhynchus-acutus"
+ "was": "lagenorhynchus-acutus",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Delphinidae",
+  "gname": "Lagenorhynchus acutus (Gray, 1828)",
+  "key": 5220073,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cetacea",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

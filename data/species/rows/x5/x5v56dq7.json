@@ -14,5 +14,19 @@
   "title": "Diphasiastrum digitatum",
   "rev": 1360948529,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Lycopodiopsida",
+  "conf": 99,
+  "family": "Lycopodiaceae",
+  "gname": "Diphasiastrum digitatum (Dill. ex A.Braun) Holub",
+  "key": 2688379,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lycopodiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

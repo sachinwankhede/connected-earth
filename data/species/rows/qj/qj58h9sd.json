@@ -14,5 +14,19 @@
   "title": "Trichostema dichotomum",
   "rev": 1391728168,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Lamiaceae",
+  "gname": "Trichostema dichotomum L.",
+  "key": 2926665,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

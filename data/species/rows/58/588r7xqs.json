@@ -14,5 +14,18 @@
   "title": "Calotes calotes",
   "rev": 1387339086,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Agamidae",
+  "gname": "Calotes calotes (Linnaeus, 1758)",
+  "key": 2465877,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

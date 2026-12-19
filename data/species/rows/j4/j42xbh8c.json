@@ -15,5 +15,19 @@
   "title": "Zostera noltei",
   "rev": 1372905759,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-17",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Zosteraceae",
+  "gname": "Zostera noltii Hornem.",
+  "key": 2863938,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Alismatales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Amphipyra pyramidoides",
   "rev": 1349842200,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Noctuidae",
+  "gname": "Amphipyra pyramidoides Guenée, 1852",
+  "key": 1766205,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

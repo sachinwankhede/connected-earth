@@ -16,5 +16,19 @@
   "title": "Hopea vietnamensis",
   "rev": 1368366545,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Dipterocarpaceae",
+  "gname": "Hopea vietnamensis H.V.Sam & V.D.Vu",
+  "key": 7375044,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malvales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

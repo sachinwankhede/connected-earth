@@ -14,5 +14,19 @@
   "title": "Magnificent frigatebird",
   "rev": 1371438800,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Fregatidae",
+  "gname": "Fregata magnificens Mathews, 1914",
+  "key": 2480189,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Suliformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

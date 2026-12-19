@@ -14,5 +14,19 @@
   "title": "Black abalone",
   "rev": 1390647165,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Gastropoda",
+  "conf": 100,
+  "family": "Haliotidae",
+  "gname": "Haliotis cracherodii Leach, 1814",
+  "key": 2293077,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepetellida",
+  "phylum": "Mollusca",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

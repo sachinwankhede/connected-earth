@@ -15,5 +15,19 @@
   "title": "Spiny lobster",
   "rev": 1381450263,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-17",
+  "class": "Malacostraca",
+  "conf": 96,
+  "family": "Palinuridae",
+  "gname": "Palinuridae",
+  "key": 4535,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Decapoda",
+  "phylum": "Arthropoda",
+  "rank": "FAMILY",
+  "src": "gbif"
  }
 }

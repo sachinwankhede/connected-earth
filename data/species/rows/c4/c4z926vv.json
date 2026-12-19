@@ -16,5 +16,18 @@
   "title": "Tor putitora",
   "rev": 1387852747,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "conf": 100,
+  "family": "Cyprinidae",
+  "gname": "Tor putitora (Hamilton, 1822)",
+  "key": 2364530,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cypriniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

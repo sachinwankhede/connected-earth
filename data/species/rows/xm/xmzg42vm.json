@@ -14,5 +14,19 @@
   "title": "Crab-plover",
   "rev": 1379735896,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Dromadidae",
+  "gname": "Dromas ardeola Paykull, 1805",
+  "key": 5229199,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Charadriiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

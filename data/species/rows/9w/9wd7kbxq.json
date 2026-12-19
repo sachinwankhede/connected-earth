@@ -10,5 +10,19 @@
  "src": "legacy",
  "about": "Garberia is a monotypic genus of flowering plants in the family Asteraceae, containing the single species Garberia heterophylla.",
  "stage": "pilot",
- "was": "garberia"
+ "was": "garberia",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "conf": 94,
+  "family": "Asteraceae",
+  "gname": "Garberia A.Gray",
+  "key": 3118102,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

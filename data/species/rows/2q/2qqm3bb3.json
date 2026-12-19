@@ -14,5 +14,19 @@
   "title": "Hemaris diffinis",
   "rev": 1363903782,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Sphingidae",
+  "gname": "Hemaris diffinis Boisduval, 1836",
+  "key": 1861836,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

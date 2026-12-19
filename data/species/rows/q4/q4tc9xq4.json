@@ -14,5 +14,19 @@
   "title": "Ixoreus naevius",
   "rev": 1371443533,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Turdidae",
+  "gname": "Ixoreus naevius (Gmelin, 1789)",
+  "key": 2490926,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

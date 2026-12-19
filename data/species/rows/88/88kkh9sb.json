@@ -14,5 +14,19 @@
   "title": "Purple heron",
   "rev": 1388825694,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Ardeidae",
+  "gname": "Ardea purpurea Linnaeus, 1766",
+  "key": 2480934,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Pelecaniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

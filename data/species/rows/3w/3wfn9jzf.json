@@ -15,5 +15,19 @@
   "title": "Rhizophora mangle",
   "rev": 1390341427,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Rhizophoraceae",
+  "gname": "Rhizophora mangle L.",
+  "key": 3086528,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

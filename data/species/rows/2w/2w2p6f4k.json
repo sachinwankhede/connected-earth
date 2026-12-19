@@ -14,5 +14,19 @@
   "title": "Common genet",
   "rev": 1389107270,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Viverridae",
+  "gname": "Genetta genetta (Linnaeus, 1758)",
+  "key": 5219362,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

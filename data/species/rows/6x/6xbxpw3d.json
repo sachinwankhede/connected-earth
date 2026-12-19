@@ -14,5 +14,19 @@
   "title": "Common bulbul",
   "rev": 1385303590,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Pycnonotidae",
+  "gname": "Pycnonotus barbatus (Desfontaines, 1789)",
+  "key": 2486147,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

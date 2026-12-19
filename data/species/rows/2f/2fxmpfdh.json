@@ -14,5 +14,19 @@
   "title": "Betula papyrifera",
   "rev": 1388412101,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Betulaceae",
+  "gname": "Betula papyrifera Marshall",
+  "key": 5332120,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

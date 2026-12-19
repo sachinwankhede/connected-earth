@@ -14,5 +14,19 @@
   "title": "Hesperis matronalis",
   "rev": 1384016839,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Brassicaceae",
+  "gname": "Hesperis matronalis L.",
+  "key": 3042291,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Brassicales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

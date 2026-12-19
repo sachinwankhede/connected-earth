@@ -14,5 +14,19 @@
   "title": "Limosella aquatica",
   "rev": 1344032460,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Scrophulariaceae",
+  "gname": "Limosella aquatica L.",
+  "key": 3172211,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

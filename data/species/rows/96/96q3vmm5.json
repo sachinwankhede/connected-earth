@@ -16,5 +16,19 @@
   "title": "Jikradia olitoria",
   "rev": 1373438098,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Cicadellidae",
+  "gname": "Jikradia olitoria (Say, 1830)",
+  "key": 2029056,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hemiptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

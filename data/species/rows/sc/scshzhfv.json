@@ -15,5 +15,19 @@
   "title": "Pellaea atropurpurea",
   "rev": 1362673157,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Polypodiopsida",
+  "conf": 99,
+  "family": "Pteridaceae",
+  "gname": "Pellaea atropurpurea (L.) Link",
+  "key": 5275441,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Polypodiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

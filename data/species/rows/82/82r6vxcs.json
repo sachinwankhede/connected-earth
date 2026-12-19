@@ -14,5 +14,19 @@
   "title": "Stachytarpheta jamaicensis",
   "rev": 1391091907,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Verbenaceae",
+  "gname": "Stachytarpheta jamaicensis (L.) Vahl",
+  "key": 2925463,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

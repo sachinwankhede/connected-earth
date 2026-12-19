@@ -14,5 +14,19 @@
   "title": "White-lined sphinx",
   "rev": 1367005891,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Sphingidae",
+  "gname": "Hyles lineata Fabricius, 1775",
+  "key": 1862841,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

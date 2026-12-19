@@ -14,5 +14,19 @@
   "title": "Banded hare-wallaby",
   "rev": 1390347465,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Macropodidae",
+  "gname": "Lagostrophus fasciatus (Peron & Lesueur, 1807)",
+  "key": 2440134,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Diprotodontia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

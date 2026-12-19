@@ -14,5 +14,19 @@
   "title": "Giant otter",
   "rev": 1391011643,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Mustelidae",
+  "gname": "Pteronura brasiliensis Zimmermann, 1780",
+  "key": 2433681,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

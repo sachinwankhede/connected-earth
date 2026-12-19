@@ -9,5 +9,18 @@
  "sid": "rfffbwt5",
  "sk": "taxon",
  "src": "legacy",
- "was": "imantodes-cenchoa"
+ "was": "imantodes-cenchoa",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Colubridae",
+  "gname": "Imantodes cenchoa (Linnaeus, 1758)",
+  "key": 8960303,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

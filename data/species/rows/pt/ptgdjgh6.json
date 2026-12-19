@@ -14,5 +14,19 @@
   "title": "Recurvirostra americana",
   "rev": 1391445794,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Recurvirostridae",
+  "gname": "Recurvirostra americana J.F.Gmelin, 1789",
+  "key": 2480258,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Charadriiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

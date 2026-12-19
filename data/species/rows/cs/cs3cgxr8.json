@@ -14,5 +14,19 @@
   "title": "Long-tailed shrike",
   "rev": 1386479281,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Laniidae",
+  "gname": "Lanius schach Linnaeus, 1758",
+  "key": 9273219,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -10,5 +10,19 @@
  "sid": "dr9fchvz",
  "sk": "taxon",
  "src": "legacy",
- "was": "vombatus-ursinus"
+ "was": "vombatus-ursinus",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Vombatidae",
+  "gname": "Vombatus ursinus (Shaw, 1800)",
+  "key": 2440301,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Diprotodontia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -14,5 +14,19 @@
   "title": "Suaeda nigra",
   "rev": 1183218743,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Amaranthaceae",
+  "gname": "Suaeda nigra (Raf.) J.F.Macbr.",
+  "key": 3083536,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

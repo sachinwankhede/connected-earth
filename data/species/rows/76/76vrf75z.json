@@ -14,5 +14,19 @@
   "title": "Beluga whale",
   "rev": 1390640802,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Monodontidae",
+  "gname": "Delphinapterus leucas (Pallas, 1776)",
+  "key": 5220003,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cetacea",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

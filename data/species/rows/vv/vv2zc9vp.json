@@ -15,5 +15,19 @@
   "title": "Xylopia parviflora",
   "rev": 1361164067,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Annonaceae",
+  "gname": "Xylopia parviflora (A.Rich.) Benth.",
+  "key": 3157027,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Magnoliales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

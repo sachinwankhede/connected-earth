@@ -14,5 +14,19 @@
   "title": "Mormon cricket",
   "rev": 1391440586,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Tettigoniidae",
+  "gname": "Anabrus simplex Haldeman, 1852",
+  "key": 9111302,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Orthoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

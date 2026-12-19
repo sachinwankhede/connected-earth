@@ -14,5 +14,19 @@
   "title": "Persicaria perfoliata",
   "rev": 1327169931,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Polygonaceae",
+  "gname": "Persicaria perfoliata (L.) H.Gross",
+  "key": 4033648,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

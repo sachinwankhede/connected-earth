@@ -9,5 +9,19 @@
  "sid": "8wdb9pj5",
  "sk": "taxon",
  "src": "legacy",
- "was": "tamias-umbrinus"
+ "was": "tamias-umbrinus",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Sciuridae",
+  "gname": "Tamias umbrinus J.A.Allen, 1890",
+  "key": 2437441,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -14,5 +14,19 @@
   "title": "Geoffroy's cat",
   "rev": 1381763461,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Felidae",
+  "gname": "Leopardus geoffroyi (d'Orbigny & Gervais, 1844)",
+  "key": 2434942,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -16,5 +16,18 @@
   "title": "Emoia concolor",
   "rev": 1389160880,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Scincidae",
+  "gname": "Emoia concolor (Duméril, 1851)",
+  "key": 2463443,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

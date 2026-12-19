@@ -10,5 +10,19 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "strombosia",
- "stage": "pilot"
+ "stage": "pilot",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "conf": 94,
+  "family": "Strombosiaceae",
+  "gname": "Strombosia Blume",
+  "key": 7326448,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Santalales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

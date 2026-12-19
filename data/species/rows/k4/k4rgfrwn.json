@@ -16,5 +16,19 @@
   "title": "Euonymus alatus",
   "rev": 1381348370,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Celastraceae",
+  "gname": "Euonymus alatus (Thunb.) Siebold",
+  "key": 3169120,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Celastrales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

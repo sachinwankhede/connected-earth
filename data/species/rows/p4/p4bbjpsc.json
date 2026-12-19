@@ -16,5 +16,19 @@
   "title": "Rhizophora stylosa",
   "rev": 1360261701,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Rhizophoraceae",
+  "gname": "Rhizophora stylosa Griffith",
+  "key": 3874022,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

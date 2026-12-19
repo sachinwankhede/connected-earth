@@ -14,5 +14,19 @@
   "title": "Sea lamprey",
   "rev": 1389958661,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Petromyzonti",
+  "conf": 100,
+  "family": "Petromyzontidae",
+  "gname": "Petromyzon marinus Linnaeus, 1758",
+  "key": 8236498,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Petromyzontiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

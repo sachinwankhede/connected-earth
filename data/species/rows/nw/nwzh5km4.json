@@ -14,5 +14,19 @@
   "title": "Dieunomia nevadensis",
   "rev": 1242468112,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Halictidae",
+  "gname": "Dieunomia nevadensis (Cresson, 1874)",
+  "key": 1351609,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

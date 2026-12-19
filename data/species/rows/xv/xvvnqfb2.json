@@ -15,5 +15,18 @@
   "title": "Chameleon",
   "rev": 1385820940,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 96,
+  "family": "Chamaeleonidae",
+  "gname": "Chamaeleonidae",
+  "key": 9453,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "FAMILY",
+  "src": "gbif"
  }
 }

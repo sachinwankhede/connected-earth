@@ -14,5 +14,19 @@
   "title": "Clinopodium coccineum",
   "rev": 1384798831,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Lamiaceae",
+  "gname": "Clinopodium coccineum (Nutt. ex Hook.) Kuntze",
+  "key": 2926912,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

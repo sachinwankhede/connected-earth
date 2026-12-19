@@ -15,5 +15,19 @@
   "title": "Raccoon dog",
   "rev": 1387295544,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Mammalia",
+  "conf": 96,
+  "family": "Canidae",
+  "gname": "Nyctereutes Temminck, 1838",
+  "key": 2434551,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

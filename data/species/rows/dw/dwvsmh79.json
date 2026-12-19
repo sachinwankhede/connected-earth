@@ -14,5 +14,18 @@
   "title": "Yellowstone cutthroat trout",
   "rev": 1355296128,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-17",
+  "conf": 99,
+  "family": "Salmonidae",
+  "gname": "Oncorhynchus clarki bouvieri (Jordan & Gilbert, 1883)",
+  "key": 5722956,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Salmoniformes",
+  "phylum": "Chordata",
+  "rank": "SUBSPECIES",
+  "src": "gbif"
  }
 }

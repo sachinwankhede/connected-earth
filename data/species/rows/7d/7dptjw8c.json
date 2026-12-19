@@ -14,5 +14,19 @@
   "title": "Cirsium pitcheri",
   "rev": 1323299734,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Asteraceae",
+  "gname": "Cirsium pitcheri (Torr. ex Eaton) Torr. & A.Gray",
+  "key": 3113668,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

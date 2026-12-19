@@ -14,5 +14,19 @@
   "title": "Pagophilus groenlandicus",
   "rev": 1391934179,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Phocidae",
+  "gname": "Pagophilus groenlandicus (Erxleben, 1777)",
+  "key": 2434801,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

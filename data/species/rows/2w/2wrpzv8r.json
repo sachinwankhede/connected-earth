@@ -14,5 +14,19 @@
   "title": "Blitum nuttallianum",
   "rev": 1301273485,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Amaranthaceae",
+  "gname": "Blitum nuttallianum Roem. & Schult.",
+  "key": 5568899,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -15,5 +15,19 @@
   "title": "Eleocharis dulcis",
   "rev": 1389403186,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Cyperaceae",
+  "gname": "Eleocharis dulcis (Burm.f.) Trin. ex Hensch.",
+  "key": 2717712,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

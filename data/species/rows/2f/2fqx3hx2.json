@@ -14,5 +14,18 @@
   "title": "Yellow perch",
   "rev": 1368448045,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Percidae",
+  "gname": "Perca flavescens (Mitchill, 1814)",
+  "key": 2382004,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

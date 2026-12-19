@@ -14,5 +14,19 @@
   "title": "Ophioglossum petiolatum",
   "rev": 1390341538,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Polypodiopsida",
+  "conf": 99,
+  "family": "Ophioglossaceae",
+  "gname": "Ophioglossum petiolatum Hook.",
+  "key": 2650129,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ophioglossales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

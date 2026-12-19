@@ -16,5 +16,19 @@
   "title": "Cirsium scopulorum",
   "rev": 1357542256,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Asteraceae",
+  "gname": "Cirsium scopulorum (Greene) Cockerell ex Daniels",
+  "key": 4219253,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

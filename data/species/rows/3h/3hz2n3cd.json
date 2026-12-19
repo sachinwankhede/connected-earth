@@ -14,5 +14,19 @@
   "title": "Trichodes ornatus",
   "rev": 1283478348,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Cleridae",
+  "gname": "Trichodes ornatus Say, 1823",
+  "key": 8045151,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Coleoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

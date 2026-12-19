@@ -14,5 +14,19 @@
   "title": "Fraxinus americana",
   "rev": 1385238826,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Oleaceae",
+  "gname": "Fraxinus americana L.",
+  "key": 3172327,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

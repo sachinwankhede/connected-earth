@@ -15,5 +15,19 @@
   "title": "Cuttlefish",
   "rev": 1389119156,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-17",
+  "class": "Cephalopoda",
+  "conf": 96,
+  "family": "Sepiidae",
+  "gname": "Sepiidae",
+  "key": 6832,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Sepiida",
+  "phylum": "Mollusca",
+  "rank": "FAMILY",
+  "src": "gbif"
  }
 }

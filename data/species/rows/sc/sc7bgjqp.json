@@ -14,5 +14,19 @@
   "title": "Hediste diversicolor",
   "rev": 1384465677,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Polychaeta",
+  "conf": 100,
+  "family": "Nereididae",
+  "gname": "Hediste diversicolor (O.F.Müller, 1776)",
+  "key": 2316416,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Phyllodocida",
+  "phylum": "Annelida",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

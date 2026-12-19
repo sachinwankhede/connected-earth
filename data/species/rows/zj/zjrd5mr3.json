@@ -14,5 +14,19 @@
   "title": "Rainbow bee-eater",
   "rev": 1378766450,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Meropidae",
+  "gname": "Merops ornatus Latham, 1801",
+  "key": 2475422,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Coraciiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

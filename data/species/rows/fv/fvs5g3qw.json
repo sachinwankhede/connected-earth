@@ -14,5 +14,19 @@
   "title": "Vitis arizonica",
   "rev": 1379534352,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Vitaceae",
+  "gname": "Vitis arizonica Engelm.",
+  "key": 5372420,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Vitales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

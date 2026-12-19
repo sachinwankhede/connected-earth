@@ -9,5 +9,19 @@
  "sid": "p66j3d7z",
  "sk": "taxon",
  "src": "legacy",
- "was": "pandion-haliaetus"
+ "was": "pandion-haliaetus",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Pandionidae",
+  "gname": "Pandion haliaetus (Linnaeus, 1758)",
+  "key": 2480726,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Accipitriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

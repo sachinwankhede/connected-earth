@@ -16,5 +16,19 @@
   "title": "Salix candida",
   "rev": 1315182544,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Salicaceae",
+  "gname": "Salix candida Flüggé ex Willd.",
+  "key": 5372888,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

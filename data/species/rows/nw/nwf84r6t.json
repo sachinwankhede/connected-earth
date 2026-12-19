@@ -15,5 +15,19 @@
   "title": "Bridelia",
   "rev": 1354826248,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "conf": 94,
+  "family": "Phyllanthaceae",
+  "gname": "Bridelia Willd.",
+  "key": 7729911,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

@@ -15,5 +15,19 @@
   "title": "Common ostrich",
   "rev": 1391447428,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Struthionidae",
+  "gname": "Struthio camelus Linnaeus, 1758",
+  "key": 2495150,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Struthioniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

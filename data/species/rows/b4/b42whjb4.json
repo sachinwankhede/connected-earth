@@ -14,5 +14,19 @@
   "title": "Dianthera americana",
   "rev": 1339186402,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Acanthaceae",
+  "gname": "Dianthera americana L.",
+  "key": 5415426,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

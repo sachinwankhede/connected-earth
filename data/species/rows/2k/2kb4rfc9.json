@@ -15,5 +15,19 @@
   "title": "Cladium jamaicense",
   "rev": 1306224600,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-18",
+  "class": "Liliopsida",
+  "conf": 98,
+  "family": "Cyperaceae",
+  "gname": "Cladium mariscus subsp. jamaicense (Crantz) Kük.",
+  "key": 8352228,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SUBSPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Castilleja chromosa",
   "rev": 1364657618,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Orobanchaceae",
+  "gname": "Castilleja chromosa A.Nelson",
+  "key": 3738499,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

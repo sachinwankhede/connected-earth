@@ -16,5 +16,19 @@
   "title": "Ptilinopus magnificus",
   "rev": 1385827993,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-07",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Columbidae",
+  "gname": "Ptilinopus magnificus (Temminck, 1821)",
+  "key": 2495643,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Columbiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

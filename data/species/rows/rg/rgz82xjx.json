@@ -16,5 +16,18 @@
   "title": "Pacific salmon",
   "rev": 1384500508,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 96,
+  "family": "Salmonidae",
+  "gname": "Oncorhynchus Suckley, 1861",
+  "key": 2351426,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Salmoniformes",
+  "phylum": "Chordata",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

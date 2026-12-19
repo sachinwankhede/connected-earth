@@ -15,5 +15,19 @@
   "title": "Eleocharis acicularis",
   "rev": 1321262618,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Cyperaceae",
+  "gname": "Eleocharis acicularis (L.) Roem. & Schult.",
+  "key": 2717570,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

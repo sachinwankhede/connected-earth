@@ -16,5 +16,19 @@
   "title": "Black crowned crane",
   "rev": 1392151940,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Gruidae",
+  "gname": "Balearica pavonina (Linnaeus, 1758)",
+  "key": 5228232,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Gruiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

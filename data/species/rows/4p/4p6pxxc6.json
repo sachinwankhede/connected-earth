@@ -16,5 +16,19 @@
   "title": "Asplenium nidus",
   "rev": 1354922959,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Polypodiopsida",
+  "conf": 97,
+  "family": "Aspleniaceae",
+  "gname": "Asplenium nidus L.",
+  "key": 2650676,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Polypodiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

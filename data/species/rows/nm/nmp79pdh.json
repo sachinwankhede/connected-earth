@@ -14,5 +14,19 @@
   "title": "Gymnocarpium dryopteris",
   "rev": 1347096318,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Polypodiopsida",
+  "conf": 97,
+  "family": "Cystopteridaceae",
+  "gname": "Gymnocarpium dryopteris (L.) Newman",
+  "key": 2650832,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Polypodiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

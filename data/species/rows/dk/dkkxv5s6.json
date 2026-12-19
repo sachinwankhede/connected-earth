@@ -14,5 +14,19 @@
   "title": "Polystichum munitum",
   "rev": 1372343856,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Polypodiopsida",
+  "conf": 99,
+  "family": "Dryopteridaceae",
+  "gname": "Polystichum munitum (Kaulf.) C.Presl",
+  "key": 2651122,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Polypodiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

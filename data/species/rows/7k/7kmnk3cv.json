@@ -16,5 +16,19 @@
   "title": "Ficus mucuso",
   "rev": 1373433223,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Moraceae",
+  "gname": "Ficus mucuso Welw. ex Ficalho",
+  "key": 5570950,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

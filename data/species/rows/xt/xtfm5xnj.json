@@ -14,5 +14,19 @@
   "title": "Boisea trivittata",
   "rev": 1342251820,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Rhopalidae",
+  "gname": "Boisea trivittata (Say, 1825)",
+  "key": 2050244,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hemiptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

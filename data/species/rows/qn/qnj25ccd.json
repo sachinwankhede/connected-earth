@@ -10,5 +10,19 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "lonicera",
- "stage": "pilot"
+ "stage": "pilot",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 95,
+  "family": "Caprifoliaceae",
+  "gname": "Lonicera L.",
+  "key": 2888645,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Dipsacales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

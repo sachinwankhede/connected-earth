@@ -16,5 +16,19 @@
   "title": "Cocos finch",
   "rev": 1371443966,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Thraupidae",
+  "gname": "Pinaroloxias inornata (Gould, 1843)",
+  "key": 2491137,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

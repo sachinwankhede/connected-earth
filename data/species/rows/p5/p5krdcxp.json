@@ -15,5 +15,19 @@
   "title": "Formosan sambar deer",
   "rev": 1382448343,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-25",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cervidae",
+  "gname": "Rusa unicolor swinhoii (Sclater, 1862)",
+  "key": 4262402,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SUBSPECIES",
+  "src": "gbif"
  }
 }

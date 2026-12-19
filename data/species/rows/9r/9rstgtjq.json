@@ -16,5 +16,19 @@
   "title": "Fawn leaf-nosed bat",
   "rev": 1314532207,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Hipposideridae",
+  "gname": "Hipposideros cervinus (Gould, 1854)",
+  "key": 5218596,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Chiroptera",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

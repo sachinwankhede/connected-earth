@@ -14,5 +14,19 @@
   "title": "Caryota urens",
   "rev": 1389202861,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 98,
+  "family": "Arecaceae",
+  "gname": "Caryota urens L.",
+  "key": 2738914,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Arecales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

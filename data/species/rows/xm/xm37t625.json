@@ -15,5 +15,19 @@
   "title": "Camargue horse",
   "rev": 1379473800,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Equidae",
+  "gname": "Equus ferus caballus Linnaeus, 1758",
+  "key": 9117798,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perissodactyla",
+  "phylum": "Chordata",
+  "rank": "SUBSPECIES",
+  "src": "gbif"
  }
 }

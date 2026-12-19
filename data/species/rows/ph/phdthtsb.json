@@ -15,5 +15,19 @@
   "title": "Phragmites australis",
   "rev": 1391462787,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-07",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Poaceae",
+  "gname": "Phragmites australis (Cav.) Trin. ex Steud.",
+  "key": 5290149,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Pentaclethra macroloba",
   "rev": 1387903347,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Fabaceae",
+  "gname": "Pentaclethra macroloba (Willd.) Kuntze",
+  "key": 2943558,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

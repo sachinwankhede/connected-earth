@@ -14,5 +14,18 @@
   "title": "Kemp's ridley sea turtle",
   "rev": 1390419040,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Testudines",
+  "conf": 100,
+  "family": "Cheloniidae",
+  "gname": "Lepidochelys kempii Garman, 1880",
+  "key": 2442165,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

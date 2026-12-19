@@ -14,5 +14,19 @@
   "title": "Collinsia heterophylla",
   "rev": 1371977923,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Plantaginaceae",
+  "gname": "Collinsia heterophylla Buist ex Graham",
+  "key": 5414959,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

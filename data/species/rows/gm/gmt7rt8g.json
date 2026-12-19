@@ -15,5 +15,19 @@
   "title": "Tsuga chinensis",
   "rev": 1386638348,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Pinopsida",
+  "conf": 99,
+  "family": "Pinaceae",
+  "gname": "Tsuga chinensis (Franch.) E.Pritz.",
+  "key": 2687186,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Pinales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

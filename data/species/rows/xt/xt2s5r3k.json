@@ -14,5 +14,19 @@
   "title": "Balaenoptera physalus",
   "rev": 1390414634,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Balaenopteridae",
+  "gname": "Balaenoptera physalus (Linnaeus, 1758)",
+  "key": 2440718,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cetacea",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

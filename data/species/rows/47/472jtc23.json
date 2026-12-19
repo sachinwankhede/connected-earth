@@ -14,5 +14,18 @@
   "title": "Nassau grouper",
   "rev": 1390423782,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 99,
+  "family": "Serranidae",
+  "gname": "Epinephelus striatus (Bloch, 1792)",
+  "key": 2388300,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

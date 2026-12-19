@@ -16,5 +16,19 @@
   "title": "Epischura baikalensis",
   "rev": 1313865818,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Copepoda",
+  "conf": 100,
+  "family": "Temoridae",
+  "gname": "Epischura baikalensis Sars G.O., 1900",
+  "key": 4333155,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Calanoida",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

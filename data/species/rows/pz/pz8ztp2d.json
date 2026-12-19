@@ -16,5 +16,19 @@
   "title": "Vanikoro flycatcher",
   "rev": 1385814064,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Monarchidae",
+  "gname": "Myiagra vanikorensis (Quoy & Gaimard, 1830)",
+  "key": 2486634,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

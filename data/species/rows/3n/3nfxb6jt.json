@@ -14,5 +14,18 @@
   "title": "Bowfin",
   "rev": 1388586077,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Amiidae",
+  "gname": "Amia calva Linnaeus, 1766",
+  "key": 5207891,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Amiiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

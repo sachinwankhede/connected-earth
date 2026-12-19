@@ -16,5 +16,19 @@
   "title": "Hymenoxys grandiflora",
   "rev": 1350906846,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Asteraceae",
+  "gname": "Hymenoxys grandiflora (Torr. & A.Gray) K.F.Parker",
+  "key": 3150148,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

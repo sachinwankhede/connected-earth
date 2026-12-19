@@ -15,5 +15,19 @@
   "title": "Zooxanthellae",
   "rev": 1385964915,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Dinophyceae",
+  "conf": 94,
+  "family": "Symbiodiniaceae",
+  "gname": "Symbiodiniaceae",
+  "key": 8050779,
+  "kingdom": "Chromista",
+  "match": "exact",
+  "order": "Suessiales",
+  "phylum": "Myzozoa",
+  "rank": "FAMILY",
+  "src": "gbif"
  }
 }

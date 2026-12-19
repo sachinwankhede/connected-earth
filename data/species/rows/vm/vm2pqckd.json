@@ -14,5 +14,19 @@
   "title": "Soemmerring's gazelle",
   "rev": 1362037892,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Bovidae",
+  "gname": "Nanger soemmerringii (Cretzschmar, 1828)",
+  "key": 7261449,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

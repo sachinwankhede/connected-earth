@@ -14,5 +14,19 @@
   "title": "Rhabdomys pumilio",
   "rev": 1358716498,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Muridae",
+  "gname": "Rhabdomys pumilio (Sparrman, 1784)",
+  "key": 2438736,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

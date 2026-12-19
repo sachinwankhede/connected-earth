@@ -14,5 +14,19 @@
   "title": "Dendromecon rigida",
   "rev": 1384724273,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Papaveraceae",
+  "gname": "Dendromecon rigida Benth.",
+  "key": 2888424,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ranunculales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

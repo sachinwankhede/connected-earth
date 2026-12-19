@@ -15,5 +15,19 @@
   "title": "Ceanothus",
   "rev": 1371764446,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 94,
+  "family": "Rhamnaceae",
+  "gname": "Ceanothus L.",
+  "key": 3039297,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

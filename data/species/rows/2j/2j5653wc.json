@@ -14,5 +14,19 @@
   "title": "Micranthes petiolaris",
   "rev": 1295667934,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Saxifragaceae",
+  "gname": "Micranthes petiolaris (Raf.) Brouillet & Gornall",
+  "key": 8183560,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Saxifragales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

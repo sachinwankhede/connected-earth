@@ -14,5 +14,19 @@
   "title": "Didelphis aurita",
   "rev": 1330302956,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Didelphidae",
+  "gname": "Didelphis aurita (Wied-Neuwied, 1826)",
+  "key": 2439928,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Didelphimorphia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

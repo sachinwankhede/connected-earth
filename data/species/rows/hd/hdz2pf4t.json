@@ -14,5 +14,19 @@
   "title": "Labidura riparia",
   "rev": 1383668879,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Labiduridae",
+  "gname": "Labidura riparia (Pallas, 1773)",
+  "key": 1419912,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Dermaptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Thomomys bottae",
   "rev": 1375474314,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Geomyidae",
+  "gname": "Thomomys bottae (Eydoux & Gervais, 1836)",
+  "key": 2439385,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

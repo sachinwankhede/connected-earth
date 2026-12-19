@@ -14,5 +14,18 @@
   "title": "Pink salmon",
   "rev": 1390973009,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Salmonidae",
+  "gname": "Oncorhynchus gorbuscha (Walbaum, 1792)",
+  "key": 5204037,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Salmoniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

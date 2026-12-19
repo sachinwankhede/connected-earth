@@ -14,5 +14,19 @@
   "title": "Osmia bucephala",
   "rev": 1260294087,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Megachilidae",
+  "gname": "Osmia bucephala Cresson, 1864",
+  "key": 5039079,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

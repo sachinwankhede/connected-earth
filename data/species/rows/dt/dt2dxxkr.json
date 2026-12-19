@@ -10,5 +10,19 @@
  "src": "legacy",
  "about": "Chilopsis is a monotypic genus of flowering plants containing the single species Chilopsis linearis.",
  "stage": "pilot",
- "was": "chilopsis"
+ "was": "chilopsis",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "conf": 96,
+  "family": "Bignoniaceae",
+  "gname": "Chilopsis D.Don",
+  "key": 3172475,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

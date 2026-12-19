@@ -14,5 +14,19 @@
   "title": "Sedum ternatum",
   "rev": 1011101833,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Crassulaceae",
+  "gname": "Sedum ternatum Michx.",
+  "key": 5362037,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Saxifragales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

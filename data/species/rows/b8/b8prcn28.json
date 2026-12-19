@@ -9,5 +9,18 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Boa imperator is a large and heavy-bodied arboreal species of nonvenomous, constrictor-type snake in the family Boidae. One of the most popular pet snakes (often bred in captivity) in the world, B.",
- "was": "boa-imperator"
+ "was": "boa-imperator",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Boidae",
+  "gname": "Boa imperator Daudin, 1803",
+  "key": 2464915,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

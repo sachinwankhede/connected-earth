@@ -16,5 +16,19 @@
   "title": "Crassostrea",
   "rev": 1378619230,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Bivalvia",
+  "conf": 95,
+  "family": "Ostreidae",
+  "gname": "Crassostrea Sacco, 1897",
+  "key": 2286068,
+  "kingdom": "Animalia",
+  "match": "higher-rank",
+  "order": "Ostreida",
+  "phylum": "Mollusca",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

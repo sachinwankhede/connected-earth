@@ -14,5 +14,18 @@
   "title": "Northern cavefish",
   "rev": 1318212112,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Amblyopsidae",
+  "gname": "Amblyopsis spelaea DeKay, 1842",
+  "key": 5212776,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Percopsiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

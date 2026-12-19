@@ -14,5 +14,18 @@
   "title": "Indian oil sardine",
   "rev": 1367802537,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Clupeidae",
+  "gname": "Sardinella longiceps Valenciennes, 1847",
+  "key": 2412881,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Clupeiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

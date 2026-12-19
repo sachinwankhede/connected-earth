@@ -15,5 +15,18 @@
   "title": "Saussurea",
   "rev": 1386646043,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "family": "Asteraceae",
+  "gname": "Saussurea DC.",
+  "key": 2752681,
+  "kingdom": "Plantae",
+  "match": "name-search",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

@@ -15,5 +15,18 @@
   "title": "Green tree python",
   "rev": 1380440062,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Pythonidae",
+  "gname": "Morelia viridis (Schlegel, 1872)",
+  "key": 5225681,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

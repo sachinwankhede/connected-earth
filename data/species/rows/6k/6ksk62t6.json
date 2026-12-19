@@ -14,5 +14,19 @@
   "title": "Echinocereus bakeri",
   "rev": 1329463574,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Cactaceae",
+  "gname": "Echinocereus bakeri W.Blum, Oldach & J.Oldach",
+  "key": 10773899,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

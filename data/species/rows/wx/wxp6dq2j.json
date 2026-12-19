@@ -16,5 +16,19 @@
   "title": "Festuca purpurascens",
   "rev": 1309834972,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Poaceae",
+  "gname": "Festuca purpurascens Banks & Sol. ex Hook.f.",
+  "key": 4932325,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

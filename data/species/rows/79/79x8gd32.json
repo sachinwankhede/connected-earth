@@ -16,5 +16,17 @@
   "title": "Acanthocercus",
   "rev": 1354639099,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Squamata",
+  "family": "Agamidae",
+  "gname": "Acanthocercus Fitzinger, 1843",
+  "key": 2466010,
+  "kingdom": "Animalia",
+  "match": "name-search",
+  "phylum": "Chordata",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

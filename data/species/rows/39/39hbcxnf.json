@@ -14,5 +14,19 @@
   "title": "Ephedra trifurca",
   "rev": 1324934127,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Gnetopsida",
+  "conf": 98,
+  "family": "Ephedraceae",
+  "gname": "Ephedra trifurca Torr. ex S.Watson",
+  "key": 2653248,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ephedrales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }
