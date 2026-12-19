@@ -41,12 +41,12 @@ class Job(unittest.TestCase):
         sid = res[0]['id']; self.assertEqual((res[0]['status'], stopped), ('added', None)); self.assertRegex(sid, r'^[bcdfghjkmnpqrstvwxz2-9]{8}$')   # a minted uid (#1706)
         self.assertTrue(os.path.exists(os.path.join(d, 'data', 'species', 'rows', sid[:2], sid + '.json')))
         self.assertFalse(os.path.exists(os.path.join(d, 'data', 'species', 'taxonomy.json')))   # the match is in the row (#1802)
-        self.assertEqual(json.load(open(os.path.join(d, 'data', 'species', 'conservation.json')))[sid]['c'], 'LC')
+        self.assertFalse(os.path.exists(os.path.join(d, 'data', 'species', 'conservation.json')))   # the status is in the row (#1802 stage 3)
         self.assertIn('Eastern coyote', json.load(open(os.path.join(d, 'data', 'species', 'about.json'))))
         w = species_photos.SpeciesPhotos(d); self.assertTrue(w.has(sid) and w.has_medium(sid) and w.has_large(sid)); self.assertEqual(w.check(), [])
         row = json.load(open(os.path.join(d, 'data', 'species', 'rows', sid[:2], sid + '.json')))
         self.assertEqual((row['sk'], row['tl'], row['ic'], row['src'], row['at'], row['about'][:9]), ('taxon', 4, 'coyote', 'addspecies', '2026-11-22', 'The easte'))
-        self.assertEqual(row['cons'], json.load(open(os.path.join(d, 'data', 'species', 'conservation.json')))[sid])   # the status is in the row too (#1802 stage 3)
+        self.assertEqual((row['cons']['c'], row['cons']['q']), ('LC', row['cons']['q']))   # the status is in the row (#1802 stage 3)
         self.assertEqual((row['tax']['key'], row['tax']['match']), (77, 'exact'))   # the match is in the species' own record (#1802)
         try:
             import jsonschema
@@ -136,7 +136,7 @@ class Sourced(unittest.TestCase):
     def test_a_new_row_records_its_revision_and_the_conservation_date(self):
         d = tree(); A.run([TAXON], self.WithRevision(), d, dry=False, now=DAY, log=lambda *a: None); sp = os.path.join(d, 'data', 'species')
         self.assertEqual(json.load(open(os.path.join(sp, 'about_source.json')))['Eastern coyote'], {'rev': 4242, 'at': DAY.isoformat()})
-        self.assertEqual(list(json.load(open(os.path.join(sp, 'conservation.json'))).values())[0]['at'], DAY.isoformat())
+        row = [json.load(open(os.path.join(sp, 'rows', x, f))) for x in os.listdir(os.path.join(sp, 'rows')) for f in os.listdir(os.path.join(sp, 'rows', x))][0]; self.assertEqual(row['cons']['at'], DAY.isoformat())
 
     def test_no_revision_answered_records_nothing_and_the_row_is_still_added(self):
         d = tree(); res, stopped = A.run([TAXON], self.NoRevision(), d, dry=False, now=DAY, log=lambda *a: None)

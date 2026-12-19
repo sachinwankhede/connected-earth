@@ -61,8 +61,10 @@ def check(root):
         if not n.endswith('.json'): continue
         for sid, e in sorted((json.load(open(os.path.join(d, n), encoding='utf-8')).get('area') or {}).items()):
             if e != 'search' and not evidence_link(e): errs.append('place %s: area evidence for %s is %r, which no rule in lib/sourcelinks.py turns into a link' % (n[:-5], sid, str(e)[:60]))
-    for sid, v in sorted((_load(root, 'data', 'species', 'conservation.json') or {}).items()):
-        if not link('wikidata', v.get('q')): errs.append('conservation %s: Wikidata id %r has no link rule' % (sid, v.get('q')))
+    import species as _sp0
+    for sid, r in sorted(_sp0.table(root).items()):
+        v = r.get('cons') or {}
+        if v.get('c') and not link('wikidata', v.get('q')): errs.append('conservation %s: Wikidata id %r has no link rule' % (sid, v.get('q')))
     # a hand-written entry (src manual, a rank-level decision) has no GBIF key by design; its note is not a link, a gap the audit counts (#1662)
     import species as _spc
     for sid, v in sorted(_spc.taxonomy(root).items()):

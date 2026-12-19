@@ -8,8 +8,7 @@ def tree(area=None, cons=None, tax=None):
     r = tempfile.mkdtemp()
     for d in ('data/place_inputs', 'data/species'): os.makedirs(os.path.join(r, d))
     json.dump({'area': area or {}}, open(os.path.join(r, 'data/place_inputs/p.json'), 'w'))
-    json.dump(cons or {}, open(os.path.join(r, 'data/species/conservation.json'), 'w'))
-    import rows_test; rows_test.put_tax(r, tax or {})   # each species row's own match (#1802)
+    import rows_test; rows_test.put_cons(r, cons or {}); rows_test.put_tax(r, tax or {})   # each species row's own match (#1802)
     return r
 
 class T(unittest.TestCase):

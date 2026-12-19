@@ -40,8 +40,9 @@ def _load(root, *p):
 def counts(root):
     """(sentences with no revision recorded, conservation entries with no date)."""
     about = _load(root, 'data', 'species', 'about.json') or {}; src = _load(root, 'data', 'species', 'about_source.json') or {}
-    cons = _load(root, 'data', 'species', 'conservation.json') or {}
-    return sum(1 for t in about if not isinstance((src.get(t) or {}).get('rev'), int)), sum(1 for v in cons.values() if not v.get('at'))
+    import species as _s
+    cons = [r['cons'] for r in _s.table(root).values() if r.get('cons')]   # the status each species row carries (#1802 stage 3)
+    return sum(1 for t in about if not isinstance((src.get(t) or {}).get('rev'), int)), sum(1 for v in cons if not v.get('at'))
 
 def row_errors(root):
     """A species row that records where its sentence came from (`aboutFrom`, #1802) must say it fully and truthfully: the row has a sentence, the title is the row's own Wikipedia page, the revision is a whole number and the day is a date."""
@@ -60,9 +61,9 @@ def row_errors(root):
         elif not isinstance(a.get('rev'), int) or not re.match(r'^\d{4}-\d\d-\d\d$', str(a.get('at'))): errs.append('%s: aboutFrom needs a whole-number revision and a day' % sid)
     return errs
 
-SPECIES_FILES = {'rows', 'about.json', 'about_source.json', 'conservation.json', 'conservation_asked.json', 'order_names.json', 'search_vocabulary.json', 'tab_groups.json',
+SPECIES_FILES = {'rows', 'about.json', 'about_source.json', 'order_names.json', 'search_vocabulary.json', 'tab_groups.json',
                  'taxonomy_manual.json', 'taxonomy_renamed.json', 'taxonomy_review.json'}
-RETIRING = {'taxonomy.json'}   # still on disk until the data job `recheck.py retire` removes it (#1802 stage 2d); a follow-up pull request then drops this line
+RETIRING = {'conservation.json', 'conservation_asked.json'}   # still on disk until the data job `recheck.py retirecons` removes them (#1802 stage 3b); a follow-up pull request then drops this line
 
 def file_errors(root):
     """data/species/ holds the per-species rows plus these named lists; a species fact has one home, its row (#1802). A new shared file there, such as a per-species table beside the rows, fails here: put the fact in the row, or name the list in SPECIES_FILES with a reason in the pull request."""

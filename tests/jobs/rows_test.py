@@ -39,6 +39,13 @@ def put_tax(root, tax):
         r = json.load(open(p)) if os.path.exists(p) else {'sid': sid, 'sk': 'taxon'}
         json.dump(dict(r, tax=t), open(p, 'w'))
 
+def put_cons(root, cons):
+    """Test fixture (#1802 stage 3): give each species id its conservation status as the row's own `cons`; a row file that is not there yet is made with just the id, the kind and the status."""
+    for sid, c in cons.items():
+        p = os.path.join(root, 'data', 'species', 'rows', sid[:2], sid + '.json'); os.makedirs(os.path.dirname(p), exist_ok=True)
+        r = json.load(open(p)) if os.path.exists(p) else {'sid': sid, 'sk': 'taxon'}
+        json.dump(dict(r, cons=c), open(p, 'w'))
+
 
 class Base(unittest.TestCase):
     def setUp(self):
@@ -162,11 +169,10 @@ class Update(Base):
 
     def test_a_row_loses_its_status_with_its_kind_or_name_and_the_file_entry_goes_too(self):   # #1802 stage 3
         c = {'c': 'LC', 'q': 'Q1', 'at': '2026-12-18'}
-        w(self.d, 'data/species/conservation.json', {'canis-latrans': c, 'other': c}, indent=1)
         self.rows.update('canis-latrans', {'cons': c}); self.rows.update('canis-latrans', {'name': 'Prairie wolf'}); self.assertEqual(self.rows.tab['canis-latrans']['cons'], c)
         self.assertEqual(self.rows.update('canis-latrans', {'latin': 'Canis latrans x'}, dry=True)['status'], 'updated'); self.assertEqual(self.rows.tab['canis-latrans']['cons'], c)
         self.assertEqual(self.rows.update('canis-latrans', {'latin': 'Canis latrans x'})['status'], 'updated')
-        self.assertNotIn('cons', self.rows.tab['canis-latrans']); self.assertEqual(sorted(json.load(open(os.path.join(self.d, 'data/species/conservation.json')))), ['other'])
+        self.assertNotIn('cons', self.rows.tab['canis-latrans'])
 
     def test_an_update_checks_only_what_it_changes(self):
         # a row that already shares a name (an old fault) can still get a new summary: the fix is never blocked by the old fault

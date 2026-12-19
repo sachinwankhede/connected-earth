@@ -232,13 +232,13 @@ class Rows:
             open(p, 'w', encoding='utf-8').write(out + ('\n' if text.endswith('\n') else ''))
             if old.get('sk') == 'taxon' and new.get('sk') == 'group':   # a group has no taxonomy: the three sidecars hold taxon rows only (build/validate_data.py)
                 import strictrows
-                for n in ('taxonomy_manual.json', 'taxonomy_review.json', 'conservation.json'):
+                for n in ('taxonomy_manual.json', 'taxonomy_review.json'):
                     f = os.path.join(self.root, 'data', 'species', n)
                     if os.path.exists(f): strictrows.edit(f, lambda o: o.pop(sid, None) is not None)
             if old.get('sk') == 'taxon' and new.get('sk') == 'taxon' and old.get('latin') != new.get('latin'):   # a taxon found under another Latin name (a genus row made its species): the old match is not about it, the taxonomy step finds it again (`updatespecies` retaxonomy). A hand entry stays.
                 import strictrows
                 self._remember_key(sid, (old.get('tax') or {}).get('key'))
-                for n in ('taxonomy_review.json', 'conservation.json'):
+                for n in ('taxonomy_review.json',):
                     f = os.path.join(self.root, 'data', 'species', n)
                     if os.path.exists(f): strictrows.edit(f, lambda o: o.pop(sid, None) is not None)
             self.tab[sid] = new; self._places = None
