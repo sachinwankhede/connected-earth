@@ -217,24 +217,34 @@ def name_sources(root, get, limit=0, rows=None, listed=None):
             found[sid] = {'src': 'gbif', 'link': 'https://www.gbif.org/species/%s' % key, 'name': listed[sid]['name']}
     return found, {x: listed[x]['name'] for x in todo if x not in found}
 
+def unsourced_names(root, rows=None):
+    """{sid: {name, page, at}} for every species row that has a name but no `nameFrom` yet and whose name is not its page title (#1802 stage 4; the rows themselves, no audit file): what name_sources looks up."""
+    import species; rows = species.table(root) if rows is None else rows; norm = lambda t: ' '.join((t or '').replace('_', ' ').split()).lower()
+    return {sid: {'name': r['name'], 'page': r.get('wiki') or r['name'], 'at': r.get('at') or ''} for sid, r in rows.items() if r.get('sk') == 'taxon' and r.get('name') and not r.get('nameFrom') and norm(r['name']) != norm(r.get('wiki'))}
+
 def fill_name_from(root, get, today, limit=0, dry=True):
-    """Records where each name is shown, as the row's `nameFrom` {src, link, at} (#1799), for the names in data/audit/name_recheck.json that a record shows (name_sources). Only that field changes. Returns (set, left)."""
+    """Records where each species name is shown, as the row's `nameFrom` {src, link, at} (#1799, #1802 stage 4). A name equal to its Wikipedia page title is shown by the page (no lookup); any other name by a record that name_sources finds (redirect, Wikidata, page text, GBIF). Only that field changes. Returns (set, left): left = {sid: name} that no record shows."""
     import rows as rowlib
-    found, left = name_sources(root, get, limit); w = rowlib.Rows(root); n = 0
+    w = rowlib.Rows(root); n = 0; norm = lambda t: ' '.join((t or '').replace('_', ' ').split()).lower()
+    for sid, r in sorted(w.tab.items()):
+        if r.get('sk') != 'taxon' or not r.get('name') or r.get('nameFrom') or norm(r['name']) != norm(r.get('wiki')): continue
+        n += 1
+        if not dry: w.update(sid, {'nameFrom': {'src': 'wikipedia-title', 'link': 'https://en.wikipedia.org/wiki/' + urllib.parse.quote(r['wiki'].replace(' ', '_')), 'at': today}})
+    found, left = name_sources(root, get, limit, rows=w.tab, listed=unsourced_names(root, w.tab))
     for sid, v in sorted(found.items()):
         r = w.tab.get(sid) or {}; want = {'src': v['src'], 'link': v['link'], 'at': today}
         if not r or r.get('name') != v['name'] or (r.get('nameFrom') or {}).get('link') == want['link']: continue   # the name changed since, or already recorded
         n += 1
         if not dry:
             res = w.update(sid, {'nameFrom': want})
-            if res is not None and getattr(res, 'get', lambda k, d=None: d)('status') not in ('updated', 'ok', 'unchanged', None): print('  refused', sid, res)
+            if (res or {}).get('status') == 'refused': print('  refused', sid, res)
     return n, left
 
 def rename_unsourced(root, get, today, limit=0, dry=True):
     """The names no record shows (name_sources `left`, #1799) get their source from the species' own Wikipedia page title: a name equal to the title is shown by it (link: the page); a name that differs is renamed to the title when the title is an English name (not the Latin one) and the row is a species, and the old name stays findable (lib/rows.py). Everything else is held and listed.
     Returns (changed [(sid, old, new)], held {sid: (name, reason)}); reasons: latin-title (the page is titled by the Latin name), not-species (a genus, a group or a row with no species match), no-page, refused."""
     import rows as rowlib
-    found, left = name_sources(root, get, limit); w = rowlib.Rows(root); listed = _load(os.path.join(root, 'data', 'audit', 'name_recheck.json'), {}); norm = lambda t: ' '.join((t or '').replace('_', ' ').split()).lower()
+    w = rowlib.Rows(root); listed = unsourced_names(root, w.tab); found, left = name_sources(root, get, limit, rows=w.tab, listed=listed); norm = lambda t: ' '.join((t or '').replace('_', ' ').split()).lower()
     ids = sorted(left); title = {}
     for i in range(0, len(ids), 40):
         b = ids[i:i + 40]; d = get('https://en.wikipedia.org/w/api.php?action=query&redirects=1&format=json&titles=' + urllib.parse.quote('|'.join(listed[x]['page'] for x in b)))

@@ -46,6 +46,15 @@ class RowSource(unittest.TestCase):
         r = {'sid': 'abc', 'wiki': 'Aardwolf', 'about': 'x' * 40, 'aboutFrom': {'title': 'Aardwolf', 'rev': 5, 'at': '2026-12-18'}}
         self.assertEqual(ss.row_errors(self._root(r)), [])
 
+    def test_a_name_source_must_be_a_followable_link_and_a_page_title_must_be_the_pages(self):   # #1799, #1802 stage 4
+        r = {'sid': 'abc', 'wiki': 'Aardwolf', 'name': 'Aardwolf', 'nameFrom': {'src': 'wikipedia-title', 'link': 'https://en.wikipedia.org/wiki/Aardwolf', 'at': '2026-12-19'}}
+        self.assertEqual(ss.row_errors(self._root(r)), [])
+        self.assertEqual(len(ss.row_errors(self._root(dict(r, name='Earth wolf')))), 1)   # the name is not the page title
+        self.assertEqual(len(ss.row_errors(self._root(dict(r, nameFrom=dict(r['nameFrom'], link='https://en.wikipedia.org/wiki/Other'))))), 1)
+        self.assertEqual(len(ss.row_errors(self._root(dict(r, nameFrom=dict(r['nameFrom'], link='http://x', at='today'))))), 1)
+        self.assertEqual(ss.name_unsourced(self._root({'sid': 'abc', 'sk': 'taxon', 'name': 'Aardwolf'})), 1)
+        self.assertEqual(ss.name_unsourced(self._root(dict(r, sk='taxon'))), 0)
+
     def test_wrong_page_and_missing_parts(self):
         r = {'sid': 'abc', 'wiki': 'Aardwolf', 'about': 'x' * 40, 'aboutFrom': {'title': 'Other', 'rev': 5, 'at': '2026-12-18'}}
         self.assertEqual(len(ss.row_errors(self._root(r))), 1)
