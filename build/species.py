@@ -94,7 +94,7 @@ def join(eco, tab):
     by_sid = {r['sid']: r for r in tab.values() if r.get('sid')}   # #1013: a place node names its species row by the row's id (`sp` is a sid, not the Latin name)
     for n in eco['nodes']:
         if 'sp' in n and n['sp'] not in by_sid: raise SystemExit('%s: node %s names species id %r, which is not a row of the species table (run build/species.py pack)' % (eco.get('id'), n.get('id'), n['sp']))
-        base = {k: v for k, v in by_sid[n['sp']].items() if k not in ('about', 'aboutFrom', 'tax', 'sid', 'sk', 'src', 'at')} if 'sp' in n else None
+        base = {k: v for k, v in by_sid[n['sp']].items() if k not in ('about', 'aboutFrom', 'tax', 'cons', 'sid', 'sk', 'src', 'at')} if 'sp' in n else None
         full = {**(base or {}), **{k: v for k, v in n.items() if k not in ('sp', 'no')}}
         for f in n.get('no', []): full.pop(f, None)
         if base is not None and 'cat' not in full and full.get('latin'): full['sid'] = n['sp']   # #1013: a species node keeps the id of its row, so the build never works one out from the name (a node with a category is a resource and has a concept id, nid, instead; a node with no Latin name, like Himalaya's lichens, is not a species page and gets none; a place can drop the row's `cat` with `no`, as Togo does for its termites)
@@ -137,6 +137,7 @@ def pack():
         if old.get(k, {}).get('about'): row['about'] = old[k]['about']
         if old.get(k, {}).get('aboutFrom'): row['aboutFrom'] = old[k]['aboutFrom']
         if old.get(k, {}).get('tax'): row['tax'] = old[k]['tax']
+        if old.get(k, {}).get('cons'): row['cons'] = old[k]['cons']
         new[k] = row
     if rows_mode:
         # The row files are the source of truth: an existing row is never rewritten by a vote, and pack never creates one.

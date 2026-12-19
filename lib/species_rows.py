@@ -17,7 +17,7 @@ from place_photos import _write_json
 
 KIND = 'species'
 KINDS = ('taxon', 'group', 'resource')
-ROW_FIELDS = ('latin', 'name', 'tl', 'wiki', 'desc', 'ic', 'sid', 'sk', 'cat', 'badge', 'about', 'aboutFrom', 'tax', 'src', 'at')
+ROW_FIELDS = ('latin', 'name', 'tl', 'wiki', 'desc', 'ic', 'sid', 'sk', 'cat', 'badge', 'about', 'aboutFrom', 'tax', 'cons', 'src', 'at')
 ID_RE = re.compile(r'^[a-z0-9]+(-[a-z0-9]+)*$')
 UID_CHARS = 'bcdfghjkmnpqrstvwxz23456789'; UID_LEN = 8
 

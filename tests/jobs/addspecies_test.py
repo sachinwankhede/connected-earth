@@ -46,6 +46,7 @@ class Job(unittest.TestCase):
         w = species_photos.SpeciesPhotos(d); self.assertTrue(w.has(sid) and w.has_medium(sid) and w.has_large(sid)); self.assertEqual(w.check(), [])
         row = json.load(open(os.path.join(d, 'data', 'species', 'rows', sid[:2], sid + '.json')))
         self.assertEqual((row['sk'], row['tl'], row['ic'], row['src'], row['at'], row['about'][:9]), ('taxon', 4, 'coyote', 'addspecies', '2026-11-22', 'The easte'))
+        self.assertEqual(row['cons'], json.load(open(os.path.join(d, 'data', 'species', 'conservation.json')))[sid])   # the status is in the row too (#1802 stage 3)
         self.assertEqual((row['tax']['key'], row['tax']['match']), (77, 'exact'))   # the match is in the species' own record (#1802)
         try:
             import jsonschema
@@ -74,7 +75,8 @@ class Job(unittest.TestCase):
 
     def test_no_summary_refuses_and_no_conservation_does_not(self):
         d = tree(); self.assertEqual(A.run([TAXON], Fake(summary=1), d, dry=False, now=DAY, log=lambda *a: None)[0][0]['reason'], 'summary')
-        d = tree(); self.assertEqual(A.run([TAXON], Fake(conservation=1), d, dry=False, now=DAY, log=lambda *a: None)[0][0]['status'], 'added')
+        d = tree(); res = A.run([TAXON], Fake(conservation=1), d, dry=False, now=DAY, log=lambda *a: None)[0][0]; self.assertEqual(res['status'], 'added')
+        row = json.load(open(os.path.join(d, 'data', 'species', 'rows', res['id'][:2], res['id'] + '.json'))); self.assertEqual(row['cons'], {'none': True, 'at': '2026-11-22'})   # asked, no status: the row says so (#1802 stage 3)
 
     def test_dry_run_writes_nothing(self):
         d = tree(); before = files(d); res, _ = A.run([TAXON, dict(TAXON, wiki='Other', latin='Other one')], Fake(), d, dry=True, now=DAY, log=lambda *a: None)

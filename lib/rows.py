@@ -22,8 +22,8 @@ from place_photos import _write_json
 
 KINDS = ('taxon', 'group', 'resource')
 REQUIRED = ('latin', 'name', 'tl', 'wiki', 'desc', 'ic', 'sid', 'sk')
-ROW_FIELDS = REQUIRED + ('cat', 'badge', 'about', 'aboutFrom', 'tax', 'src', 'at', 'stage', 'was')   # was: the id a row had before the uid rewrite (#1706)
-EDITABLE = ('latin', 'name', 'tl', 'wiki', 'desc', 'ic', 'sk', 'cat', 'badge', 'about', 'aboutFrom', 'tax', 'src', 'at', 'stage')   # not `sid`: R12
+ROW_FIELDS = REQUIRED + ('cat', 'badge', 'about', 'aboutFrom', 'tax', 'cons', 'src', 'at', 'stage', 'was')   # was: the id a row had before the uid rewrite (#1706)
+EDITABLE = ('latin', 'name', 'tl', 'wiki', 'desc', 'ic', 'sk', 'cat', 'badge', 'about', 'aboutFrom', 'tax', 'cons', 'src', 'at', 'stage')   # not `sid`: R12
 ID_RE = re.compile(r'^[a-z0-9]+(-[a-z0-9]+)*$')
 SKIP = ('links.json', 'order.json', 'species.json', 'bounds.json')
 
@@ -218,6 +218,8 @@ class Rows:
         new = {**old, **changes}
         if 'tax' not in changes and old.get('sk') == 'taxon' and (new.get('sk') != 'taxon' or old.get('latin') != new.get('latin')): new.pop('tax', None)   # a group has no taxonomy, and a renamed taxon is matched again (#1802): its old match must not stay in the row
         if new.get('tax') is None: new.pop('tax', None)   # no taxonomy: the key goes, it is not written as null
+        if 'cons' not in changes and old.get('sk') == 'taxon' and (new.get('sk') != 'taxon' or old.get('latin') != new.get('latin')): new.pop('cons', None)   # the status was read for the old name or kind; the conservation job asks again (#1802 stage 3)
+        if new.get('cons') is None: new.pop('cons', None)
         if new.get('stage') is None: new.pop('stage', None)   # no stage means main: the key goes, it is not written as null
         if new == old: return self._result('update', 'unchanged', sid, dry)
         errs = self.check(new, old)
@@ -230,14 +232,15 @@ class Rows:
             open(p, 'w', encoding='utf-8').write(out + ('\n' if text.endswith('\n') else ''))
             if old.get('sk') == 'taxon' and new.get('sk') == 'group':   # a group has no taxonomy: the three sidecars hold taxon rows only (build/validate_data.py)
                 import strictrows
-                for n in ('taxonomy_manual.json', 'taxonomy_review.json'):
+                for n in ('taxonomy_manual.json', 'taxonomy_review.json', 'conservation.json'):
                     f = os.path.join(self.root, 'data', 'species', n)
                     if os.path.exists(f): strictrows.edit(f, lambda o: o.pop(sid, None) is not None)
             if old.get('sk') == 'taxon' and new.get('sk') == 'taxon' and old.get('latin') != new.get('latin'):   # a taxon found under another Latin name (a genus row made its species): the old match is not about it, the taxonomy step finds it again (`updatespecies` retaxonomy). A hand entry stays.
                 import strictrows
                 self._remember_key(sid, (old.get('tax') or {}).get('key'))
-                f = os.path.join(self.root, 'data', 'species', 'taxonomy_review.json')
-                if os.path.exists(f): strictrows.edit(f, lambda o: o.pop(sid, None) is not None)
+                for n in ('taxonomy_review.json', 'conservation.json'):
+                    f = os.path.join(self.root, 'data', 'species', n)
+                    if os.path.exists(f): strictrows.edit(f, lambda o: o.pop(sid, None) is not None)
             self.tab[sid] = new; self._places = None
         return self._result('update', 'updated', sid, dry, changed=sorted(k for k in changes if changes[k] != old.get(k)))
 

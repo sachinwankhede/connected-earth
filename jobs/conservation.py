@@ -48,18 +48,25 @@ if __name__ == '__main__':
     size = int(args[0]) if args else 150; limit = int(args[1]) if len(args) > 1 else 0
     from collections import Counter; unknown = Counter()
     have = json.load(open(OUT)) if os.path.exists(OUT) and not again else {}
-    asked = set(have) | set(json.load(open(ASKED)) if os.path.exists(ASKED) and not again else [])
     tab = species.table(); sid_of = {species.name_key(r): k for k, r in tab.items()}   # Wikidata is asked by Latin name; everything stored is by species id
+    asked = set(have) | set(json.load(open(ASKED)) if os.path.exists(ASKED) and not again else []) | ({k for k, r in tab.items() if r.get('cons')} if not again else set())   # the rows' own `cons` (a status, or `none`) counts as asked (#1802)
     todo = [k for k in tab if k not in asked]
+    nones = {}
     if limit: todo = todo[:limit]
     for i in range(0, len(todo), size):
         batch = todo[i:i + size]; rows = sparql(query([tab[k].get('latin') or tab[k]['name'] for k in batch]))
         if rows is None: print('batch failed, stopping', file=sys.stderr); break
         today = time.strftime('%Y-%m-%d', time.gmtime())   # the day Wikidata was read (#1662)
-        have.update({k: dict(v, at=today) for k, v in by_id(parse(rows, unknown), sid_of).items()}); asked.update(batch)
+        found = {k: dict(v, at=today) for k, v in by_id(parse(rows, unknown), sid_of).items()}; have.update(found); asked.update(batch)
+        nones.update({k: {'none': True, 'at': today} for k in batch if k not in found and tab[k].get('sk') == 'taxon'})   # asked, and Wikidata has no status
         time.sleep(2)
     json.dump(dict(sorted(have.items())), open(OUT, 'w'), indent=1, ensure_ascii=False)
     json.dump(sorted(asked - set(have)), open(ASKED, 'w'))
+    sys.path.insert(0, os.path.join(ROOT, 'jobs')); import recheck; c, m = recheck.fill_cons(ROOT, dry=False, cons=have)   # each species' status is part of its own row too (#1802 stage 3)
+    import rows as rowlib; w = rowlib.Rows(ROOT)
+    for k, n in nones.items():
+        if k not in have: w.update(k, {'cons': n})
+    print('rows updated: %d; %d asked with no status' % (c, len(nones)))
     print('asked %d names, %d have a status (%.0f%%)' % (len(asked), len(have), 100.0 * len(have) / max(1, len(asked))))
     print(dict(Counter(v['c'] for v in have.values())))
     print('unmapped status items (Wikidata id: count):', dict(unknown.most_common(15)))
