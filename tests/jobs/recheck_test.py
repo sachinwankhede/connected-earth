@@ -82,5 +82,9 @@ class FillTax(unittest.TestCase):
         tax = {'a': {'key': 1, 'at': '2026-11-04', 'src': 'gbif'}, 'b': {'key': 1}, 'c': {'key': 2}}
         self.assertEqual(rc.fill_tax('.', dry=True, rows=rows, tax=tax), (1, 1))
 
+    def test_a_match_that_is_gone_is_cleared_from_the_row(self):   # a group, or a taxon whose entry was dropped
+        rows = {'g': {'sid': 'g', 'sk': 'group', 'tax': {'key': 1}}, 'b': {'sid': 'b', 'sk': 'taxon', 'tax': {'key': 1}}, 'c': {'sid': 'c', 'sk': 'group'}}
+        self.assertEqual(rc.fill_tax('.', dry=True, rows=rows, tax={}), (2, 1))
+
 
 if __name__ == '__main__': unittest.main()

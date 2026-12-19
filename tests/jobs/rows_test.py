@@ -148,6 +148,15 @@ class Update(Base):
         self.assertEqual(json.load(open(os.path.join(self.d, 'data/species/taxonomy_renamed.json'))), {'canis-latrans': [1]})   # the old key is kept for the area evidence rule (#1760)
         self.rows.update('canis-latrans', {'latin': 'Canis latrans y'}); self.assertEqual(json.load(open(os.path.join(self.d, 'data/species/taxonomy_renamed.json'))), {'canis-latrans': [1]})   # nothing new to keep: the entry is gone
 
+    def test_a_row_loses_its_tax_when_it_becomes_a_group_or_is_renamed_and_null_removes_it(self):   # #1802
+        t = {'key': 1, 'src': 'gbif', 'at': '2026-12-19'}
+        self.assertEqual(self.rows.update('canis-latrans', {'tax': t})['status'], 'updated'); self.assertEqual(self.rows.tab['canis-latrans']['tax'], t)
+        self.assertEqual(self.rows.update('canis-latrans', {'name': 'Prairie wolf'})['status'], 'updated'); self.assertEqual(self.rows.tab['canis-latrans']['tax'], t)   # an unrelated change keeps it
+        self.assertEqual(self.rows.update('canis-latrans', {'latin': 'Canis latrans x'})['status'], 'updated'); self.assertNotIn('tax', self.rows.tab['canis-latrans'])   # matched again
+        self.assertEqual(self.rows.update('canis-latrans', {'tax': t})['status'], 'updated')
+        self.assertEqual(self.rows.update('canis-latrans', {'tax': None})['status'], 'updated'); self.assertNotIn('tax', json.load(open(os.path.join(self.d, 'data/species/rows/ca/canis-latrans.json'))))
+        self.rows.update('canis-latrans', {'tax': t}); self.assertEqual(self.rows.update('canis-latrans', {'sk': 'group', 'name': 'Coyote group'})['status'], 'updated'); self.assertNotIn('tax', self.rows.tab['canis-latrans'])
+
     def test_an_update_checks_only_what_it_changes(self):
         # a row that already shares a name (an old fault) can still get a new summary: the fix is never blocked by the old fault
         w(self.d, 'data/species/rows/ca/canis-twin.json', row('canis-twin', 'Coyote', 'Twin page', latin='Canis twin'), separators=(',', ':')); self.rows.reload()
