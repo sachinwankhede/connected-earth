@@ -46,6 +46,7 @@ class Job(unittest.TestCase):
         w = species_photos.SpeciesPhotos(d); self.assertTrue(w.has(sid) and w.has_medium(sid) and w.has_large(sid)); self.assertEqual(w.check(), [])
         row = json.load(open(os.path.join(d, 'data', 'species', 'rows', sid[:2], sid + '.json')))
         self.assertEqual((row['sk'], row['tl'], row['ic'], row['src'], row['at'], row['about'][:9]), ('taxon', 4, 'coyote', 'addspecies', '2026-11-22', 'The easte'))
+        self.assertEqual(row['cons'], json.load(open(os.path.join(d, 'data', 'species', 'conservation.json')))[sid])   # the status is in the row too (#1802 stage 3)
         self.assertEqual((row['tax']['key'], row['tax']['match']), (77, 'exact'))   # the match is in the species' own record (#1802)
         try:
             import jsonschema

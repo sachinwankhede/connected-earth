@@ -16,6 +16,7 @@
     "cat": {"enum": ["abiotic", "decomp"]},
     "badge": {"type": "string", "minLength": 1},
     "about": {"type": "string", "minLength": 1, "description": "first sentences of the Wikipedia page"},
+    "cons": {"type": "object", "required": ["c", "q"], "properties": {"c": {"type": "string"}, "q": {"type": "string", "pattern": "^Q\\d+$"}, "at": {"type": "string", "pattern": "^\\d{4}-\\d\\d-\\d\\d$"}}, "description": "the conservation status of the species from Wikidata (property P141): the IUCN category, the Wikidata item it came from (it builds the link) and the day it was read; moved here from data/species/conservation.json (#1802 stage 3)"},
     "tax": {"type": "object", "required": ["key", "at", "src"], "properties": {"key": {"type": "integer"}, "src": {"type": "string"}, "at": {"type": "string", "pattern": "^\\d{4}-\\d\\d-\\d\\d$"}}, "description": "the GBIF match and lineage of the species, moved here from data/species/taxonomy.json (#1802 stage 2); the key builds the GBIF link"},
     "aboutFrom": {"type": "object", "additionalProperties": false, "required": ["title", "rev", "at"], "properties": {"title": {"type": "string", "minLength": 1}, "rev": {"type": "integer", "minimum": 1}, "at": {"type": "string", "pattern": "^\\d{4}-\\d\\d-\\d\\d$"}}, "description": "where `about` was read from: the Wikipedia page, its revision and the day (#1802)"},
     "src": {"type": "string", "minLength": 1, "description": "which job wrote the row; legacy = not known"},

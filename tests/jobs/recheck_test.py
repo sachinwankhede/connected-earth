@@ -88,6 +88,12 @@ class FillTax(unittest.TestCase):
 
 
 
+class FillCons(unittest.TestCase):   # #1802 stage 3
+    def test_the_status_goes_into_the_row_and_a_gone_one_is_cleared(self):
+        c = {'c': 'LC', 'q': 'Q1', 'at': '2026-12-18'}
+        rows = {'a': {'sid': 'a', 'sk': 'taxon'}, 'b': {'sid': 'b', 'sk': 'taxon', 'cons': c}, 'g': {'sid': 'g', 'sk': 'group', 'cons': c}, 'd': {'sid': 'd', 'sk': 'taxon'}}
+        self.assertEqual(rc.fill_cons('.', dry=True, rows=rows, cons={'a': c, 'b': c}), (2, 1))   # a is set, g (a group) is cleared; d has no status
+
 class RetireTaxonomy(unittest.TestCase):   # #1802 stage 2d
     def _root(self, row_tax):
         import tempfile

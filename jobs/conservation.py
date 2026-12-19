@@ -60,6 +60,8 @@ if __name__ == '__main__':
         time.sleep(2)
     json.dump(dict(sorted(have.items())), open(OUT, 'w'), indent=1, ensure_ascii=False)
     json.dump(sorted(asked - set(have)), open(ASKED, 'w'))
+    sys.path.insert(0, os.path.join(ROOT, 'jobs')); import recheck; c, m = recheck.fill_cons(ROOT, dry=False, cons=have)   # each species' status is part of its own row too (#1802 stage 3)
+    print('rows updated: %d' % c)
     print('asked %d names, %d have a status (%.0f%%)' % (len(asked), len(have), 100.0 * len(have) / max(1, len(asked))))
     print(dict(Counter(v['c'] for v in have.values())))
     print('unmapped status items (Wikidata id: count):', dict(unknown.most_common(15)))

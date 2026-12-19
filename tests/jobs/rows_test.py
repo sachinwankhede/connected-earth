@@ -160,6 +160,14 @@ class Update(Base):
         self.assertEqual(self.rows.update('canis-latrans', {'tax': None})['status'], 'updated'); self.assertNotIn('tax', json.load(open(os.path.join(self.d, 'data/species/rows/ca/canis-latrans.json'))))
         self.rows.update('canis-latrans', {'tax': t}); self.assertEqual(self.rows.update('canis-latrans', {'sk': 'group', 'name': 'Coyote group'})['status'], 'updated'); self.assertNotIn('tax', self.rows.tab['canis-latrans'])
 
+    def test_a_row_loses_its_status_with_its_kind_or_name_and_the_file_entry_goes_too(self):   # #1802 stage 3
+        c = {'c': 'LC', 'q': 'Q1', 'at': '2026-12-18'}
+        w(self.d, 'data/species/conservation.json', {'canis-latrans': c, 'other': c}, indent=1)
+        self.rows.update('canis-latrans', {'cons': c}); self.rows.update('canis-latrans', {'name': 'Prairie wolf'}); self.assertEqual(self.rows.tab['canis-latrans']['cons'], c)
+        self.assertEqual(self.rows.update('canis-latrans', {'latin': 'Canis latrans x'}, dry=True)['status'], 'updated'); self.assertEqual(self.rows.tab['canis-latrans']['cons'], c)
+        self.assertEqual(self.rows.update('canis-latrans', {'latin': 'Canis latrans x'})['status'], 'updated')
+        self.assertNotIn('cons', self.rows.tab['canis-latrans']); self.assertEqual(sorted(json.load(open(os.path.join(self.d, 'data/species/conservation.json')))), ['other'])
+
     def test_an_update_checks_only_what_it_changes(self):
         # a row that already shares a name (an old fault) can still get a new summary: the fix is never blocked by the old fault
         w(self.d, 'data/species/rows/ca/canis-twin.json', row('canis-twin', 'Coyote', 'Twin page', latin='Canis twin'), separators=(',', ':')); self.rows.reload()

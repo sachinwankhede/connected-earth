@@ -84,6 +84,9 @@ def recheck_conservation(root, ask, today, limit=0, dry=True, rows=None, pause=2
         time.sleep(pause)   # polite to Wikidata between batches
     if not dry:
         with open(f, 'w', encoding='utf-8') as h: json.dump(dict(sorted(cons.items())), h, indent=1, ensure_ascii=False)   # the writer's own layout (jobs/conservation.py: indent 1)
+        import rows as rowlib; w = rowlib.Rows(root)
+        for s in todo:
+            if cons[s].get('at') and (w.tab.get(s) or {}).get('cons') != cons[s]: w.update(s, {'cons': cons[s]})   # the row carries it too (#1802 stage 3)
         a = os.path.join(root, 'data', 'audit', 'conservation_recheck.json'); cur = _load(a, {}); cur.update(flagged); _save(a, {k: dict(v, at=today) for k, v in cur.items()})
     return counts, ex
 
@@ -127,6 +130,27 @@ def fill_tax(root, dry=True, rows=None, tax=None):
             if res is not None and getattr(res, 'get', lambda k, d=None: d)('status') not in ('updated', 'ok', 'unchanged', None): print('  refused', sid, res)
     return changed, missing
 
+def fill_cons(root, dry=True, rows=None, cons=None):
+    """Makes each species row's `cons` equal to `cons` {sid: {c, q, at}} (the conservation file, or the conservation job's result; #1802 stage 3; no network): sets it, and clears one that is gone. Returns (changed, taxon rows with no status)."""
+    import rows as rowlib
+    writer = None if rows is not None else rowlib.Rows(root)
+    rows = writer.tab if rows is None else rows
+    cons = ss._load(root, 'data', 'species', 'conservation.json') or {} if cons is None else cons; changed = missing = 0
+    for sid, r in sorted(rows.items()):
+        want = cons.get(sid) if r.get('sk') == 'taxon' else None
+        if not want:
+            if r.get('sk') == 'taxon': missing += 1
+            if r.get('cons'):
+                changed += 1
+                if not dry and writer: writer.update(sid, {'cons': None})
+            continue
+        if r.get('cons') == want: continue
+        changed += 1
+        if not dry and writer:
+            res = writer.update(sid, {'cons': want})
+            if res is not None and getattr(res, 'get', lambda k, d=None: d)('status') not in ('updated', 'ok', 'unchanged', None): print('  refused', sid, res)
+    return changed, missing
+
 def retire_taxonomy(root, dry=True):
     """Removes data/species/taxonomy.json once every entry is also its species row's `tax` (#1802 stage 2d; the rows are the one place now). Refuses, and removes nothing, when one differs. Returns (entries, sids that differ)."""
     import rows as rowlib
@@ -145,6 +169,8 @@ def main(argv):
         import wm; counts, ex = recheck_about(root, wm.get, today, mx, dry)
     elif mode == 'fill':
         c, n, e = fill_about_from(root, dry); print('about source in rows%s: %d rows set, %d with no revision yet, %d with no sentence' % (' (dry run, nothing written)' if dry else '', c, n, e)); return 0
+    elif mode == 'fillcons':
+        c, m = fill_cons(root, dry); print('conservation in rows%s: %d rows set, %d species rows with no status' % (' (dry run, nothing written)' if dry else '', c, m)); return 0
     elif mode == 'retire':
         n, bad = retire_taxonomy(root, dry); print('taxonomy.json%s: %d entries, %d not equal to their row' % (' (dry run, nothing removed)' if dry else ' removed', n, len(bad))); [print('  differs', s) for s in bad[:20]]; return 1 if bad else 0
     elif mode == 'conservation':
