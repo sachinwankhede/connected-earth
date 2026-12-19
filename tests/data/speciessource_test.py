@@ -50,3 +50,10 @@ class RowSource(unittest.TestCase):
         self.assertEqual(len(ss.row_errors(self._root(r))), 1)
         r['aboutFrom'] = {'title': 'Aardwolf', 'rev': 'x', 'at': 'today'}; self.assertEqual(len(ss.row_errors(self._root(r))), 1)
         del r['about']; self.assertEqual(len(ss.row_errors(self._root(r))), 1)
+
+    def test_stamped_row_without_aboutfrom_fails(self):
+        r = {'sid': 'abc', 'sk': 'taxon', 'wiki': 'Aardwolf', 'about': 'x' * 40}
+        root = self._root(r); json.dump({'Aardwolf': {'rev': 5, 'at': '2026-12-18'}}, open(os.path.join(root, 'data', 'species', 'about_source.json'), 'w'))
+        self.assertEqual(len(ss.row_errors(root)), 1)
+        r['aboutFrom'] = {'title': 'Aardwolf', 'rev': 5, 'at': '2026-12-18'}
+        json.dump(r, open(os.path.join(root, 'data', 'species', 'rows', 'ab', 'abc.json'), 'w')); self.assertEqual(ss.row_errors(root), [])

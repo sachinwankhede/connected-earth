@@ -46,11 +46,14 @@ def counts(root):
 def row_errors(root):
     """A species row that records where its sentence came from (`aboutFrom`, #1802) must say it fully and truthfully: the row has a sentence, the title is the row's own Wikipedia page, the revision is a whole number and the day is a date."""
     import glob, re
-    errs = []
+    errs = []; stamps = _load(root, 'data', 'species', 'about_source.json') or {}
     for f in sorted(glob.glob(os.path.join(root, 'data', 'species', 'rows', '*', '*.json'))):
         with open(f, encoding='utf-8') as h: r = json.load(h)
         a = r.get('aboutFrom')
-        if a is None: continue
+        if a is None:   # a sentence read from a stamped page must say where it came from; the species job step `recheck.py fill` sets it (#1813)
+            st = stamps.get(r.get('wiki')) or {}
+            if r.get('about') and isinstance(st.get('rev'), int) and st.get('at') and r.get('sk') in ('taxon', 'group'): errs.append('%s: has a sentence from a stamped page but no aboutFrom (run jobs/recheck.py fill, #1813)' % (r.get('sid') or os.path.basename(f)[:-5]))
+            continue
         sid = r.get('sid') or os.path.basename(f)[:-5]
         if not r.get('about'): errs.append('%s: aboutFrom without a sentence' % sid)
         elif not isinstance(a, dict) or a.get('title') != r.get('wiki'): errs.append('%s: aboutFrom names page %r but the row\'s page is %r' % (sid, (a or {}).get('title') if isinstance(a, dict) else a, r.get('wiki')))
