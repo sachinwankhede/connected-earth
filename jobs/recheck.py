@@ -3,6 +3,7 @@
 about: each Wikipedia sentence in data/species/about.json is read again. Still the start of the page's introduction: its revision and today's date go into
   data/species/about_source.json (lib/speciessource.py). Different, or no page: NOT overwritten, listed in data/audit/about_recheck.json for a person. The same read also checks that
   each species row's name appears in its page (title or introduction); the others are listed in data/audit/name_recheck.json.
+names (trial, #1799): where is each name in data/audit/name_recheck.json shown? A Wikipedia redirect, or the Wikidata item's English name; prints the counts, writes nothing.
 conservation: each status in a species row's `cons` (with no date) is asked of Wikidata again (as jobs/conservation.py). Same: its `at` is today. Different or gone: NOT overwritten, listed in data/audit/conservation_recheck.json.
 Resumable: only values with no revision / no date are read, at most --max a run. --dry writes nothing and prints the counts and up to 10 examples of each kind."""
 import json, os, sys, time, urllib.parse
@@ -162,6 +163,43 @@ def retire_conservation(root, dry=True):
             if os.path.exists(f): os.remove(f)
     return len(have) + len(asked), bad
 
+def _en(title): return 'https://en.wikipedia.org/w/index.php?title=%s&redirect=no' % urllib.parse.quote(title.replace(' ', '_'))
+
+def name_sources(root, get, limit=0, rows=None, listed=None):
+    """(found, left): where each name in data/audit/name_recheck.json is shown by a record, in this order (#1799; no writes):
+    1. an English Wikipedia redirect from the name to the species' page (link: the redirect itself),
+    2. the species' Wikidata item lists the name as its English common name (P1843) or an English alias (link: the item).
+    found {sid: {'src': 'wikipedia-redirect'|'wikidata', 'link': url, 'name': name}}; left {sid: name} are names no record shows. `get` is lib/wm.get."""
+    listed = _load(os.path.join(root, 'data', 'audit', 'name_recheck.json'), {}) if listed is None else listed
+    todo = sorted(listed)[:limit] if limit else sorted(listed); found = {}; norm = lambda t: ' '.join((t or '').replace('_', ' ').split()).lower()
+    for i in range(0, len(todo), 40):
+        b = todo[i:i + 40]; names = [listed[x]['name'] for x in b]
+        d = get('https://en.wikipedia.org/w/api.php?action=query&redirects=1&format=json&titles=' + urllib.parse.quote('|'.join(names)))
+        q = (d or {}).get('query') or {}; red = {norm(r['from']): r['to'] for r in q.get('redirects', [])}
+        for sid in b:
+            to = red.get(norm(listed[sid]['name']))
+            if to and norm(to) == norm(listed[sid]['page']): found[sid] = {'src': 'wikipedia-redirect', 'link': _en(listed[sid]['name']), 'name': listed[sid]['name']}
+    left = [x for x in todo if x not in found]
+    for i in range(0, len(left), 40):
+        b = left[i:i + 40]; pages = [listed[x]['page'] for x in b]
+        d = get('https://en.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&redirects=1&format=json&titles=' + urllib.parse.quote('|'.join(pages)))
+        q = (d or {}).get('query') or {}; rd = {r['from']: r['to'] for r in q.get('redirects', [])}; item = {p['title']: (p.get('pageprops') or {}).get('wikibase_item') for p in q.get('pages', {}).values()}
+        qid = {sid: item.get(rd.get(listed[sid]['page'], listed[sid]['page'])) for sid in b}
+        ids = sorted({v for v in qid.values() if v})
+        for j in range(0, len(ids), 40):
+            e = (get('https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims|aliases&languages=en&ids=' + '|'.join(ids[j:j + 40])) or {}).get('entities') or {}
+            have = {}
+            for k, v in e.items():
+                vals = {norm(a.get('value')) for a in (v.get('aliases') or {}).get('en', [])}
+                for c in (v.get('claims') or {}).get('P1843') or []:
+                    val = ((c.get('mainsnak') or {}).get('datavalue') or {}).get('value')
+                    if isinstance(val, dict) and val.get('language') == 'en': vals.add(norm(val.get('text')))
+                have[k] = vals
+            for sid in b:
+                if qid.get(sid) in have and norm(listed[sid]['name']) in have[qid[sid]] and sid not in found:
+                    found[sid] = {'src': 'wikidata', 'link': 'https://www.wikidata.org/wiki/' + qid[sid], 'name': listed[sid]['name']}
+    return found, {x: listed[x]['name'] for x in todo if x not in found}
+
 def main(argv):
     args = [a for a in argv if not a.startswith('--')]; dry = '--dry' in argv
     mx = int(argv[argv.index('--max') + 1]) if '--max' in argv else 0; mode = args[0] if args else ''
@@ -172,6 +210,13 @@ def main(argv):
         c, n, e = fill_about_from(root, dry); print('about source in rows%s: %d rows set, %d with no revision yet, %d with no sentence' % (' (dry run, nothing written)' if dry else '', c, n, e)); return 0
     elif mode == 'retirecons':
         n, bad = retire_conservation(root, dry); print('conservation files%s: %d entries, %d not in their row' % (' (dry run, nothing removed)' if dry else ' removed', n, len(bad))); [print('  differs', x) for x in bad[:20]]; return 1 if bad else 0
+    elif mode == 'names':
+        import wm; found, left = name_sources(root, wm.get, mx); by = {}
+        for v in found.values(): by[v['src']] = by.get(v['src'], 0) + 1
+        print('name sources%s: %d names, %s, %d shown by no record' % (' (trial, nothing written)', len(found) + len(left), ', '.join('%d by %s' % (n, k) for k, n in sorted(by.items())) or 'none found', len(left)))
+        for k, v in list(found.items())[:10]: print('  found', k, v['name'], v['src'], v['link'])
+        for k, v in list(left.items())[:15]: print('  left', k, v)
+        return 0
     elif mode == 'conservation':
         import conservation as cv; counts, ex = recheck_conservation(root, lambda names: cv.sparql(cv.query(names)), today, mx, dry)
     else: print(__doc__); return 2
