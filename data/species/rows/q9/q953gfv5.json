@@ -28,5 +28,10 @@
   "phylum": "Mollusca",
   "rank": "SPECIES",
   "src": "gbif"
+ },
+ "cons": {
+  "c": "CR",
+  "q": "Q3096142",
+  "at": "2026-12-18"
  }
 }

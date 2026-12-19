@@ -29,5 +29,10 @@
   "phylum": "Cnidaria",
   "rank": "SPECIES",
   "src": "gbif"
+ },
+ "cons": {
+  "c": "CR",
+  "q": "Q163614",
+  "at": "2026-12-18"
  }
 }

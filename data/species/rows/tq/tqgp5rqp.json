@@ -30,5 +30,10 @@
   "phylum": "Tracheophyta",
   "rank": "SPECIES",
   "src": "gbif"
+ },
+ "cons": {
+  "c": "EN",
+  "q": "Q132973",
+  "at": "2026-12-18"
  }
 }

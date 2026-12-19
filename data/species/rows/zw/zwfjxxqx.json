@@ -30,5 +30,10 @@
   "phylum": "Arthropoda",
   "rank": "SPECIES",
   "src": "gbif"
+ },
+ "cons": {
+  "c": "LC",
+  "q": "Q743071",
+  "at": "2026-12-18"
  }
 }

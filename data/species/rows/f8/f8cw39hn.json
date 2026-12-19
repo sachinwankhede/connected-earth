@@ -28,5 +28,10 @@
   "phylum": "Chordata",
   "rank": "SPECIES",
   "src": "gbif"
+ },
+ "cons": {
+  "c": "NT",
+  "q": "Q339139",
+  "at": "2026-12-18"
  }
 }
