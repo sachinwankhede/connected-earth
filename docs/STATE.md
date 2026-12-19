@@ -513,3 +513,5 @@ Done 10 Nov: #591 (#596); #303 and #558 were already done and closed; #406 step 
 - **18 Dec, #1794:** first backfill trial (20 outlines): 19 got their exact id, 1 differs (npsaguaro, listed); the run failed in the pull request step because a backfill makes no missing-outlines report; that step now skips the report in backfill mode.
 
 - **18 Dec, #1794 done for outline sources:** 115 old OpenStreetMap/Wikidata outlines now store their exact record id; PAD-US links come from the unit name. 6 outlines whose source now returns a different outline (npsaguaro, whmanapools, whtongariro, whyakushima, xbulgaria, xskorea) stay without a link, listed in `data/audit/outline_recheck.json`; limit 6. #1802 stage 1: 4,731 species rows carry `aboutFrom`; making the three writers set it, then a check that fails a stamped sentence without it, is the next step (stage 1b).
+
+- **18 Dec, #1813:** `data-updatespecies` runs `jobs/recheck.py fill` after the writers (before Validate), so every species job leaves `aboutFrom` set; the data check now fails a species row with a sentence from a stamped page and no `aboutFrom` (0 rows today). Workflow change: owner-merged.
