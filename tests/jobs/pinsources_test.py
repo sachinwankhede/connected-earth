@@ -9,7 +9,8 @@ assert abs(P.km(0, 0, 0, 1) - 111.2) < 0.5 and P.km(10, 20, 10, 20) == 0
 d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'data', 'outlines'))
 json.dump({'n': 'A', 'r': [[0, 0, 0, 2, 2, 2, 2, 0, 0, 0]]}, open(os.path.join(d, 'data', 'outlines', 'a.json'), 'w'))
 rec = {'a': {'source': 'padus'}}
-assert P.outline_source(d, 'a', {'lat': 1, 'lon': 1}, rec) == 'inside its padus outline (data/outline_records.json)'
+got = P.outline_source(d, 'a', {'lat': 1, 'lon': 1}, rec); assert got.startswith('http') and 'padus' in got and 'boundary recorded there' in got, got   # a link we can follow back (#1793)
+assert P.outline_source(d, 'a', {'lat': 1, 'lon': 1}, {'a': {'source': 'resolve'}}) is None   # a boundary with no link is a check, not a source
 assert P.outline_source(d, 'a', {'lat': 5, 'lon': 5}, rec) is None and P.outline_source(d, 'nope', {'lat': 1, 'lon': 1}, rec) is None
 os.makedirs(os.path.join(d, 'jobs', 'reports'))
 json.dump([{'id': 'a', 'name': 'Alpha Park', 'lat': 1.0, 'lon': 1.0}], open(os.path.join(d, 'jobs', 'reports', 'us-parks.json'), 'w'))
@@ -21,4 +22,14 @@ def get(url):
 try: w = P.wikidata_sources([('n', {'lat': 1.0, 'lon': 1.0, 'imgwiki': 'Near'}), ('f', {'lat': 1.0, 'lon': 1.0, 'imgwiki': 'Far'}), ('x', {'lat': 1.0, 'lon': 1.0})], get)
 finally: RT.titles_of = old
 assert list(w) == ['n'] and w['n'].startswith('https://en.wikipedia.org/wiki/Near ('), w
+pin = {'a': {'src': 'inside its padus outline (data/outline_records.json)'}, 'b': {'src': 'https://x.org/y (a link)'}, 'c': {'src': 'unknown'}}
+import place_inputs
+class Fake:
+    def __init__(s, root): s.recs = {k: {'pin': v} for k, v in pin.items()}
+old_pi = place_inputs.PlaceInputs, place_inputs.places
+place_inputs.PlaceInputs = Fake; place_inputs.places = lambda root: [('c', {'lat': 9, 'lon': 9}), ('b', {'lat': 1, 'lon': 1}), ('a', {'lat': 1, 'lon': 1}), ('n', {'lat': 3, 'lon': 3})]
+try: lines, counts = P.decide(d, None)
+finally: place_inputs.PlaceInputs, place_inputs.places = old_pi
+assert [l['id'] for l in lines] == ['a', 'n', 'c'], lines   # b has a link: left alone; `unknown` goes last
+assert lines[0]['set']['pinsrc'].startswith('http') and lines[2]['set']['pinsrc'] == 'unknown'
 print('pinsources ok')
