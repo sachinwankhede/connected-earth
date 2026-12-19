@@ -46,9 +46,10 @@ def counts(root):
 def row_errors(root):
     """A species row that records where its sentence came from (`aboutFrom`, #1802) must say it fully and truthfully: the row has a sentence, the title is the row's own Wikipedia page, the revision is a whole number and the day is a date."""
     import glob, re
-    errs = []; stamps = _load(root, 'data', 'species', 'about_source.json') or {}
+    errs = []; stamps = _load(root, 'data', 'species', 'about_source.json') or {}; taxo = _load(root, 'data', 'species', 'taxonomy.json') or {}
     for f in sorted(glob.glob(os.path.join(root, 'data', 'species', 'rows', '*', '*.json'))):
         with open(f, encoding='utf-8') as h: r = json.load(h)
+        if r.get('tax') is not None and r.get('tax') != taxo.get(r.get('sid')): errs.append('%s: tax differs from data/species/taxonomy.json (both exist until stage 2 ends; run jobs/recheck.py filltax, #1802)' % r.get('sid'))
         a = r.get('aboutFrom')
         if a is None:   # a sentence read from a stamped page must say where it came from; the species job step `recheck.py fill` sets it (#1813)
             st = stamps.get(r.get('wiki')) or {}

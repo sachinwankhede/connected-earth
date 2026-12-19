@@ -76,5 +76,11 @@ class FillAboutFrom(unittest.TestCase):
         d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'data', 'species')); json.dump({'A': {'rev': 7, 'at': '2026-12-18'}}, open(os.path.join(d, 'data', 'species', 'about_source.json'), 'w'))
         self.assertEqual(rc.fill_about_from(d, dry=True, rows=rows), (1, 1, 1)); self.assertNotIn('aboutFrom', rows['a'])
 
+class FillTax(unittest.TestCase):
+    def test_copies_taxon_entries_only(self):
+        rows = {'a': {'sid': 'a', 'sk': 'taxon'}, 'b': {'sid': 'b', 'sk': 'taxon', 'tax': {'key': 1}}, 'c': {'sid': 'c', 'sk': 'group'}, 'd': {'sid': 'd', 'sk': 'taxon'}}
+        tax = {'a': {'key': 1, 'at': '2026-11-04', 'src': 'gbif'}, 'b': {'key': 1}, 'c': {'key': 2}}
+        self.assertEqual(rc.fill_tax('.', dry=True, rows=rows, tax=tax), (1, 1))
+
 
 if __name__ == '__main__': unittest.main()

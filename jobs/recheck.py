@@ -106,6 +106,23 @@ def fill_about_from(root, dry=True, rows=None):
             if res is not None and getattr(res, 'get', lambda k, d=None: d)('status') not in ('updated', 'ok', 'unchanged', None): print('  refused', sid, res)
     return changed, nostamp, nosentence
 
+def fill_tax(root, dry=True, rows=None, tax=None):
+    """Copies each species' entry of data/species/taxonomy.json into its row as `tax` (#1802 stage 2; no network). Returns (changed, no entry)."""
+    import rows as rowlib
+    writer = None if rows is not None else rowlib.Rows(root)
+    rows = writer.tab if rows is None else rows
+    tax = ss._load(root, 'data', 'species', 'taxonomy.json') or {} if tax is None else tax; changed = missing = 0
+    for sid, r in sorted(rows.items()):
+        if r.get('sk') != 'taxon': continue
+        want = tax.get(sid)
+        if not want: missing += 1; continue
+        if r.get('tax') == want: continue
+        changed += 1
+        if not dry and writer:
+            res = writer.update(sid, {'tax': want})
+            if res is not None and getattr(res, 'get', lambda k, d=None: d)('status') not in ('updated', 'ok', 'unchanged', None): print('  refused', sid, res)
+    return changed, missing
+
 def main(argv):
     args = [a for a in argv if not a.startswith('--')]; dry = '--dry' in argv
     mx = int(argv[argv.index('--max') + 1]) if '--max' in argv else 0; mode = args[0] if args else ''
@@ -114,6 +131,8 @@ def main(argv):
         import wm; counts, ex = recheck_about(root, wm.get, today, mx, dry)
     elif mode == 'fill':
         c, n, e = fill_about_from(root, dry); print('about source in rows%s: %d rows set, %d with no revision yet, %d with no sentence' % (' (dry run, nothing written)' if dry else '', c, n, e)); return 0
+    elif mode == 'filltax':
+        c, m = fill_tax(root, dry); print('taxonomy in rows%s: %d rows set, %d species rows with no taxonomy entry' % (' (dry run, nothing written)' if dry else '', c, m)); return 0
     elif mode == 'conservation':
         import conservation as cv; counts, ex = recheck_conservation(root, lambda names: cv.sparql(cv.query(names)), today, mx, dry)
     else: print(__doc__); return 2
