@@ -14,5 +14,19 @@
   "title": "Carex atherodes",
   "rev": 1297836974,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Cyperaceae",
+  "gname": "Carex atherodes Spreng.",
+  "key": 2725914,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

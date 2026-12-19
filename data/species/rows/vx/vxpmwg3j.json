@@ -15,5 +15,19 @@
   "title": "Trichoscypha",
   "rev": 1270913856,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 96,
+  "family": "Anacardiaceae",
+  "gname": "Trichoscypha Hook.f.",
+  "key": 3233138,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Sapindales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Prunus avium",
   "rev": 1380998001,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Rosaceae",
+  "gname": "Prunus avium (L.) L.",
+  "key": 3020791,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

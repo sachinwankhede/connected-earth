@@ -16,5 +16,19 @@
   "title": "Red-shanked douc",
   "rev": 1387277435,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cercopithecidae",
+  "gname": "Pygathrix nemaeus (Linnaeus, 1771)",
+  "key": 2436529,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Primates",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Sphecius speciosus",
   "rev": 1355113649,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Crabronidae",
+  "gname": "Sphecius speciosus (Drury, 1773)",
+  "key": 1338940,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

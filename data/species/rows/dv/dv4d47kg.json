@@ -14,5 +14,19 @@
   "title": "Azara's agouti",
   "rev": 1314191215,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Dasyproctidae",
+  "gname": "Dasyprocta azarae Lichtenstein, 1823",
+  "key": 2437582,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

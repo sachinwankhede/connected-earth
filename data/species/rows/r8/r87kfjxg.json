@@ -15,5 +15,19 @@
   "title": "Eragrostis",
   "rev": 1383665103,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 92,
+  "family": "Poaceae",
+  "gname": "Eragrostis Wolf",
+  "key": 2705322,
+  "kingdom": "Plantae",
+  "match": "higher-rank",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

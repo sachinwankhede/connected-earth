@@ -14,5 +14,19 @@
   "title": "New Georgian monkey-faced bat",
   "rev": 1315039834,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Pteropodidae",
+  "gname": "Pteralopex taki Parnaby, 2002",
+  "key": 4265739,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Chiroptera",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

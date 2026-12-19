@@ -14,5 +14,19 @@
   "title": "Chamaecrista nictitans",
   "rev": 1314244445,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Fabaceae",
+  "gname": "Chamaecrista nictitans (L.) Moench",
+  "key": 2950302,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

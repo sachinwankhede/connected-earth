@@ -14,5 +14,19 @@
   "title": "Pied currawong",
   "rev": 1386878716,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 99,
+  "family": "Cracticidae",
+  "gname": "Strepera graculina (Shaw, 1790)",
+  "key": 2489448,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

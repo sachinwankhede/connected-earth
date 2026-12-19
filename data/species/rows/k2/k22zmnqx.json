@@ -14,5 +14,19 @@
   "title": "Arctostaphylos pungens",
   "rev": 1329730017,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Ericaceae",
+  "gname": "Arctostaphylos pungens Kunth",
+  "key": 2882572,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ericales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

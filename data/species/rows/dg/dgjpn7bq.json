@@ -14,5 +14,19 @@
   "title": "Osmia lignaria",
   "rev": 1368631969,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Megachilidae",
+  "gname": "Osmia lignaria Say, 1837",
+  "key": 5039420,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

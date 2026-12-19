@@ -9,5 +9,19 @@
  "sid": "sc4sdctd",
  "sk": "taxon",
  "src": "legacy",
- "was": "charonia-tritonis"
+ "was": "charonia-tritonis",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Gastropoda",
+  "conf": 100,
+  "family": "Charoniidae",
+  "gname": "Charonia tritonis (Linnaeus, 1758)",
+  "key": 5192644,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Littorinimorpha",
+  "phylum": "Mollusca",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

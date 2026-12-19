@@ -14,5 +14,18 @@
   "title": "Gila monster",
   "rev": 1389411114,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Helodermatidae",
+  "gname": "Heloderma suspectum Cope, 1869",
+  "key": 2460817,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

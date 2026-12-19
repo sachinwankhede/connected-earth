@@ -14,5 +14,19 @@
   "title": "Lethe anthedon",
   "rev": 1369748625,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Nymphalidae",
+  "gname": "Lethe anthedon (A.Clark, 1936)",
+  "key": 4299804,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

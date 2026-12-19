@@ -14,5 +14,19 @@
   "title": "Monotropa uniflora",
   "rev": 1380039907,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Ericaceae",
+  "gname": "Monotropa uniflora L.",
+  "key": 2888353,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ericales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

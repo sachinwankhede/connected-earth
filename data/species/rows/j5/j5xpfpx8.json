@@ -16,5 +16,19 @@
   "title": "Saharan silver ant",
   "rev": 1384414250,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-17",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Formicidae",
+  "gname": "Cataglyphis bombycinus (Roger, 1859)",
+  "key": 1319624,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

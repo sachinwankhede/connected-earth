@@ -16,5 +16,19 @@
   "title": "Euphorbia polygonifolia",
   "rev": 1361034609,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Euphorbiaceae",
+  "gname": "Euphorbia polygonifolia L.",
+  "key": 3065669,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -16,5 +16,19 @@
   "title": "Syzygium monospermum",
   "rev": 1382019768,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Myrtaceae",
+  "gname": "Syzygium monospermum Craven",
+  "key": 3183298,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Myrtales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

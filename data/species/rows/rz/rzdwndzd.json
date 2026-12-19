@@ -16,5 +16,19 @@
   "title": "Carex rariflora",
   "rev": 1285425680,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Cyperaceae",
+  "gname": "Carex rariflora (Wahlenb.) Sm.",
+  "key": 2729473,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

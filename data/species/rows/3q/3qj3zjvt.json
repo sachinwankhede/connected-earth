@@ -16,5 +16,19 @@
   "title": "Anemone caroliniana",
   "rev": 1365049292,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Ranunculaceae",
+  "gname": "Anemone caroliniana Walter",
+  "key": 3033262,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ranunculales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Polypedates cruciger",
   "rev": 1314732248,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Amphibia",
+  "conf": 100,
+  "family": "Rhacophoridae",
+  "gname": "Polypedates cruciger Blyth, 1852",
+  "key": 2423782,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Anura",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Aralia elata",
   "rev": 1381364433,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Araliaceae",
+  "gname": "Aralia elata (Miq.) Seem.",
+  "key": 3036892,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Apiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

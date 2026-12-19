@@ -16,5 +16,19 @@
   "title": "Guatteria",
   "rev": 1360946609,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Magnoliopsida",
+  "conf": 94,
+  "family": "Annonaceae",
+  "gname": "Guatteria Ruiz & Pav.",
+  "key": 3155604,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Magnoliales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

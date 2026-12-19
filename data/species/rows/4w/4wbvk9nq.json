@@ -14,5 +14,19 @@
   "title": "Trillium grandiflorum",
   "rev": 1386972350,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Melanthiaceae",
+  "gname": "Trillium grandiflorum (Michx.) Salisb.",
+  "key": 2742283,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Liliales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

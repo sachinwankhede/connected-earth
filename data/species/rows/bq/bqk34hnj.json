@@ -14,5 +14,18 @@
   "title": "Eastern mosquitofish",
   "rev": 1370868047,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Poeciliidae",
+  "gname": "Gambusia holbrooki Girard, 1859",
+  "key": 2350570,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cyprinodontiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

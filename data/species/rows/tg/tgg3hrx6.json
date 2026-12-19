@@ -14,5 +14,19 @@
   "title": "Moose",
   "rev": 1391298523,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cervidae",
+  "gname": "Alces alces (Linnaeus, 1758)",
+  "key": 2440940,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

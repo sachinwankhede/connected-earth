@@ -16,5 +16,19 @@
   "title": "Calidris melanotos",
   "rev": 1348840754,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Scolopacidae",
+  "gname": "Calidris melanotos (Vieillot, 1819)",
+  "key": 2481744,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Charadriiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

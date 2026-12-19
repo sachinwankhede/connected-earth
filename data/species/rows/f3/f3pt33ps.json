@@ -14,5 +14,19 @@
   "title": "Typical striped grass mouse",
   "rev": 1387278142,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Muridae",
+  "gname": "Lemniscomys striatus (Linnaeus, 1758)",
+  "key": 2438204,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

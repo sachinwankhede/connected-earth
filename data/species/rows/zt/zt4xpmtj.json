@@ -14,5 +14,19 @@
   "title": "Ammospermophilus harrisii",
   "rev": 1379529276,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Sciuridae",
+  "gname": "Ammospermophilus harrisii (Audubon & Bachman, 1854)",
+  "key": 2437568,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

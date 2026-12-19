@@ -15,5 +15,17 @@
   "title": "Bivalvia",
   "rev": 1388904710,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Bivalvia",
+  "conf": 96,
+  "gname": "Bivalvia",
+  "key": 137,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Mollusca",
+  "rank": "CLASS",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Bar-tailed godwit",
   "rev": 1389307141,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Scolopacidae",
+  "gname": "Limosa lapponica (Linnaeus, 1758)",
+  "key": 2481681,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Charadriiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

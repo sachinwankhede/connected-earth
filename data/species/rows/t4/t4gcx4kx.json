@@ -14,5 +14,19 @@
   "title": "Cucurbita foetidissima",
   "rev": 1380853959,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Cucurbitaceae",
+  "gname": "Cucurbita foetidissima Kunth",
+  "key": 2874521,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Cucurbitales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

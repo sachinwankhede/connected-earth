@@ -16,5 +16,19 @@
   "title": "Southern three-banded armadillo",
   "rev": 1322643123,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Dasypodidae",
+  "gname": "Tolypeutes matacus (Desmarest, 1804)",
+  "key": 2440792,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cingulata",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -10,5 +10,19 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "olneya"
+ "was": "olneya",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "conf": 94,
+  "family": "Fabaceae",
+  "gname": "Olneya A.Gray",
+  "key": 2974563,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

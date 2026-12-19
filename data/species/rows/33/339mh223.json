@@ -16,5 +16,19 @@
   "title": "Commelina virginica",
   "rev": 1359587078,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Liliopsida",
+  "conf": 98,
+  "family": "Commelinaceae",
+  "gname": "Commelina virginica L.",
+  "key": 2764028,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Commelinales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

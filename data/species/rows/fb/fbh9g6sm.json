@@ -14,5 +14,18 @@
   "title": "Gray snapper",
   "rev": 1387133981,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Lutjanidae",
+  "gname": "Lutjanus griseus (Linnaeus, 1758)",
+  "key": 2384986,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

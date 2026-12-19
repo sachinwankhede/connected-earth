@@ -14,5 +14,19 @@
   "title": "Asterocampa clyton",
   "rev": 1335764675,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Nymphalidae",
+  "gname": "Asterocampa clyton (Boisduval & Le Conte, 1833)",
+  "key": 1898431,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

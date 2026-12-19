@@ -10,5 +10,19 @@
  "src": "legacy",
  "about": "Capnoides sempervirens, the harlequin corydalis, rock harlequin, pale corydalis or pink corydalis, is an annual or biennial plant native to rocky woodland and burned or disturbed places in northern…",
  "was": "capnoides",
- "stage": "pilot"
+ "stage": "pilot",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "conf": 92,
+  "family": "Papaveraceae",
+  "gname": "Capnoides Tourn. ex Adans.",
+  "key": 7982743,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ranunculales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

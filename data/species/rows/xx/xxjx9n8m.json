@@ -14,5 +14,19 @@
   "title": "Torresian crow",
   "rev": 1381159280,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Corvidae",
+  "gname": "Corvus orru Bonaparte, 1850",
+  "key": 2482491,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

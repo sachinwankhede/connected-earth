@@ -15,5 +15,19 @@
   "title": "Oxytropis",
   "rev": 1371111903,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 92,
+  "family": "Fabaceae",
+  "gname": "Oxytropis DC.",
+  "key": 2982894,
+  "kingdom": "Plantae",
+  "match": "higher-rank",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

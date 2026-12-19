@@ -14,5 +14,19 @@
   "title": "Desert locust",
   "rev": 1390133650,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Acrididae",
+  "gname": "Schistocerca gregaria (Forskål, 1775)",
+  "key": 1707320,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Orthoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

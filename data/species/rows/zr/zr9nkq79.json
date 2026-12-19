@@ -14,5 +14,19 @@
   "title": "Aloidendron eminens",
   "rev": 1314362996,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Asphodelaceae",
+  "gname": "Aloidendron eminens (Reynolds & P.R.O.Bally) Klopper & Gideon F.Sm.",
+  "key": 9412114,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asparagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

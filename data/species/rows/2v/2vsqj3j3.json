@@ -15,5 +15,18 @@
   "title": "Caddisfly",
   "rev": 1378083821,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 95,
+  "gname": "Trichoptera",
+  "key": 1003,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Trichoptera",
+  "phylum": "Arthropoda",
+  "rank": "ORDER",
+  "src": "gbif"
  }
 }

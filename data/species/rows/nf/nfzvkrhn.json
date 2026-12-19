@@ -14,5 +14,19 @@
   "title": "Southern white-breasted hedgehog",
   "rev": 1340103409,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Erinaceidae",
+  "gname": "Erinaceus concolor Martin, 1838",
+  "key": 5219624,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Erinaceomorpha",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

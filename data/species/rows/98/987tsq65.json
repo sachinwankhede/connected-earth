@@ -14,5 +14,19 @@
   "title": "Malabar gliding frog",
   "rev": 1383504348,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Amphibia",
+  "conf": 100,
+  "family": "Rhacophoridae",
+  "gname": "Rhacophorus malabaricus Jerdon, 1870",
+  "key": 5217302,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Anura",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

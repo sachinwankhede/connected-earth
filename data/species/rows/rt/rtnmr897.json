@@ -15,5 +15,19 @@
   "title": "Juncus canadensis",
   "rev": 1365317444,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 98,
+  "family": "Juncaceae",
+  "gname": "Juncus canadensis J.Gay",
+  "key": 7765825,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

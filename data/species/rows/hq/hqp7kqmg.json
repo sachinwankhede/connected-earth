@@ -14,5 +14,18 @@
   "title": "Red-bellied piranha",
   "rev": 1385494155,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Serrasalmidae",
+  "gname": "Pygocentrus nattereri Kner, 1858",
+  "key": 2352479,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Characiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

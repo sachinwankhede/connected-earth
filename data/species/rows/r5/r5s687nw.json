@@ -14,5 +14,19 @@
   "title": "Eastern quoll",
   "rev": 1379530950,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Dasyuridae",
+  "gname": "Dasyurus viverrinus (Shaw, 1800)",
+  "key": 2435357,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Dasyuromorphia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

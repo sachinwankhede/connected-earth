@@ -14,5 +14,19 @@
   "title": "Selasphorus platycercus",
   "rev": 1386278860,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Trochilidae",
+  "gname": "Selasphorus platycercus (Swainson, 1827)",
+  "key": 2476844,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Apodiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

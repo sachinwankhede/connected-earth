@@ -14,5 +14,19 @@
   "title": "Brown-throated sloth",
   "rev": 1391553163,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Bradypodidae",
+  "gname": "Bradypus variegatus Schinz, 1825",
+  "key": 2436353,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Pilosa",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

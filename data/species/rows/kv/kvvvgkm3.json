@@ -15,5 +15,19 @@
   "title": "Pontederia",
   "rev": 1306456701,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Liliopsida",
+  "conf": 94,
+  "family": "Pontederiaceae",
+  "gname": "Pontederia L.",
+  "key": 2740415,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Commelinales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

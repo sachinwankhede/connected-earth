@@ -16,5 +16,19 @@
   "title": "Carex micropoda",
   "rev": 1390385691,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Cyperaceae",
+  "gname": "Carex micropoda C.A.Mey.",
+  "key": 2729035,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

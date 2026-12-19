@@ -15,5 +15,19 @@
   "title": "Entada africana",
   "rev": 1337984428,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-07",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Fabaceae",
+  "gname": "Entada africana Guill. & Perr.",
+  "key": 2976222,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

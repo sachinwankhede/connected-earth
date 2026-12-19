@@ -14,5 +14,19 @@
   "title": "Apis dorsata",
   "rev": 1390602616,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Apidae",
+  "gname": "Apis dorsata Fabricius, 1793",
+  "key": 1341978,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

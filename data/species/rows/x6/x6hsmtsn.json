@@ -16,5 +16,19 @@
   "title": "Nimbaphrynoides",
   "rev": 1350309321,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Amphibia",
+  "conf": 96,
+  "family": "Bufonidae",
+  "gname": "Nimbaphrynoides Dubois, 1987",
+  "key": 2422130,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Anura",
+  "phylum": "Chordata",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

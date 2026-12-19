@@ -14,5 +14,19 @@
   "title": "Coula edulis",
   "rev": 1390298929,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Coulaceae",
+  "gname": "Coula edulis Baill.",
+  "key": 7859707,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Santalales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

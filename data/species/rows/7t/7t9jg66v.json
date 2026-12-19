@@ -14,5 +14,18 @@
   "title": "European eel",
   "rev": 1389564359,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Anguillidae",
+  "gname": "Anguilla anguilla (Linnaeus, 1758)",
+  "key": 5212973,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Anguilliformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

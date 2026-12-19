@@ -14,5 +14,19 @@
   "title": "Scirpus microcarpus",
   "rev": 1297746686,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Cyperaceae",
+  "gname": "Scirpus microcarpus J.Presl & C.Presl",
+  "key": 2717391,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

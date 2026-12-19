@@ -14,5 +14,19 @@
   "title": "Slate-colored coot",
   "rev": 1348814927,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Rallidae",
+  "gname": "Fulica ardesiaca Tschudi, 1843",
+  "key": 2474383,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Gruiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

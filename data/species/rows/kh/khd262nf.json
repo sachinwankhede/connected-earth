@@ -14,5 +14,19 @@
   "title": "Auriparus flaviceps",
   "rev": 1379213422,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Remizidae",
+  "gname": "Auriparus flaviceps (Sundevall, 1850)",
+  "key": 2487397,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

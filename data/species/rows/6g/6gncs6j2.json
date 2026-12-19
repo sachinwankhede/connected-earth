@@ -9,5 +9,19 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ilex montana, the mountain winterberry, is a species of holly native to the Eastern United States, ranging along the Appalachian Mountains from southeast Massachusetts to northeast Alabama and…",
- "was": "ilex-montana"
+ "was": "ilex-montana",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Aquifoliaceae",
+  "gname": "Ilex montana Torr. & A.Gray",
+  "key": 5414241,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Aquifoliales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

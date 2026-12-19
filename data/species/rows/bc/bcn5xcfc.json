@@ -15,5 +15,19 @@
   "title": "Farfantepenaeus duorarum",
   "rev": 1380140838,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Malacostraca",
+  "conf": 100,
+  "family": "Penaeidae",
+  "gname": "Farfantepenaeus duorarum (Burkenroad, 1939)",
+  "key": 2223845,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Decapoda",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

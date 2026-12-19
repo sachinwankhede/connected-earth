@@ -14,5 +14,19 @@
   "title": "Sialia currucoides",
   "rev": 1389276827,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Turdidae",
+  "gname": "Sialia currucoides (Bechstein, 1798)",
+  "key": 2490935,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

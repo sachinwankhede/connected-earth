@@ -14,5 +14,18 @@
   "title": "Bluefish",
   "rev": 1391201041,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Pomatomidae",
+  "gname": "Pomatomus saltatrix (Linnaeus, 1766)",
+  "key": 5208090,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

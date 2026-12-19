@@ -14,5 +14,19 @@
   "title": "Costus scaber",
   "rev": 1283281627,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Costaceae",
+  "gname": "Costus scaber Ruiz & Pav.",
+  "key": 2756885,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Zingiberales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

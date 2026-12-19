@@ -14,5 +14,19 @@
   "title": "Lycium carolinianum",
   "rev": 1077673946,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Solanaceae",
+  "gname": "Lycium carolinianum Walter",
+  "key": 2928830,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Solanales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

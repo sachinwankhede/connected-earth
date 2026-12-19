@@ -14,5 +14,19 @@
   "title": "Gavia immer",
   "rev": 1387611113,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Gaviidae",
+  "gname": "Gavia immer (Brunnich, 1764)",
+  "key": 2481962,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Gaviiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

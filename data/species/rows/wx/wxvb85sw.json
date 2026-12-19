@@ -14,5 +14,18 @@
   "title": "Northern pike",
   "rev": 1391323481,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Esocidae",
+  "gname": "Esox lucius Linnaeus, 1758",
+  "key": 2346633,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Esociformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

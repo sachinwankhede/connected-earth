@@ -10,5 +10,19 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "lorinseria"
+ "was": "lorinseria",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Polypodiopsida",
+  "conf": 92,
+  "family": "Blechnaceae",
+  "gname": "Lorinseria C.Presl",
+  "key": 7296899,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Polypodiales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

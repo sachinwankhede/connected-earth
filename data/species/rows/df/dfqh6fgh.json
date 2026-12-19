@@ -14,5 +14,19 @@
   "title": "Bonasa umbellus",
   "rev": 1391465701,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Phasianidae",
+  "gname": "Bonasa umbellus (Linnaeus, 1766)",
+  "key": 2473702,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Galliformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Bactrocera dorsalis",
   "rev": 1378641778,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Tephritidae",
+  "gname": "Bactrocera dorsalis (Hendel, 1912)",
+  "key": 7930834,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Diptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

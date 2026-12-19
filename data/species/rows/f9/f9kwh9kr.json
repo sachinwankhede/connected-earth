@@ -16,5 +16,19 @@
   "title": "Gentiana lutea",
   "rev": 1373337032,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Gentianaceae",
+  "gname": "Gentiana lutea L.",
+  "key": 3170040,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Gentianales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Argyrotaenia quercifoliana",
   "rev": 1213614656,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Tortricidae",
+  "gname": "Argyrotaenia quercifoliana (Fitch, 1858)",
+  "key": 1747150,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Yellow-rumped tinkerbird",
   "rev": 1380729098,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Lybiidae",
+  "gname": "Pogoniulus bilineatus (Sundevall, 1850)",
+  "key": 2478916,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Piciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Allograpta obliqua",
   "rev": 1319072707,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Syrphidae",
+  "gname": "Allograpta obliqua (Say, 1823)",
+  "key": 1540915,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Diptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

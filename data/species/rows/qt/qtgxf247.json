@@ -16,5 +16,19 @@
   "title": "Pinus teocote",
   "rev": 1375589418,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Pinopsida",
+  "conf": 97,
+  "family": "Pinaceae",
+  "gname": "Pinus teocote Schiede ex Schltdl. & Cham.",
+  "key": 5285233,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Pinales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

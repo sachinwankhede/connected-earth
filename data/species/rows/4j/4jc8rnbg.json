@@ -14,5 +14,19 @@
   "title": "Quercus geminata",
   "rev": 1363072614,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Fagaceae",
+  "gname": "Quercus geminata Small",
+  "key": 2878250,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

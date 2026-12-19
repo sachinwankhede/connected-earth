@@ -16,5 +16,19 @@
   "title": "Sphagnum centrale",
   "rev": 1173368446,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Sphagnopsida",
+  "conf": 99,
+  "family": "Sphagnaceae",
+  "gname": "Sphagnum centrale C.E.O.Jensen",
+  "key": 2669004,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Sphagnales",
+  "phylum": "Bryophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

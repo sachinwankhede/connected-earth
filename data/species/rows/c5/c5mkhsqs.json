@@ -14,5 +14,19 @@
   "title": "Trichostema lanatum",
   "rev": 1385760489,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Lamiaceae",
+  "gname": "Trichostema lanatum Benth.",
+  "key": 2926652,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -16,5 +16,19 @@
   "title": "Plethodontidae",
   "rev": 1391954642,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Amphibia",
+  "conf": 96,
+  "family": "Plethodontidae",
+  "gname": "Plethodontidae",
+  "key": 6748,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Caudata",
+  "phylum": "Chordata",
+  "rank": "FAMILY",
+  "src": "gbif"
  }
 }

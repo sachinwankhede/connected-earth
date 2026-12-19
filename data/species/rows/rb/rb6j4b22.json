@@ -16,5 +16,19 @@
   "title": "Helianthus angustifolius",
   "rev": 1384885227,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Asteraceae",
+  "gname": "Helianthus angustifolius L.",
+  "key": 3119144,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

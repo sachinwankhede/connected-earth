@@ -14,5 +14,19 @@
   "title": "Eastern pondhawk",
   "rev": 1388473918,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Libellulidae",
+  "gname": "Erythemis simplicicollis (Say, 1840)",
+  "key": 1429340,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Odonata",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

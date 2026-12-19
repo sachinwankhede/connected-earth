@@ -14,5 +14,19 @@
   "title": "Common shrew",
   "rev": 1387266148,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Soricidae",
+  "gname": "Sorex araneus Linnaeus, 1758",
+  "key": 8316400,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Soricomorpha",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

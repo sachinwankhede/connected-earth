@@ -14,5 +14,19 @@
   "title": "Lasioglossum titusi",
   "rev": 1256754057,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Halictidae",
+  "gname": "Lasioglossum titusi (Crawford, 1902)",
+  "key": 1354871,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

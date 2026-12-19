@@ -14,5 +14,19 @@
   "title": "Baeolophus bicolor",
   "rev": 1386484905,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Paridae",
+  "gname": "Baeolophus bicolor (Linnaeus, 1766)",
+  "key": 2487887,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

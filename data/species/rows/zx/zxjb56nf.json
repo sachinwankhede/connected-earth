@@ -14,5 +14,19 @@
   "title": "Cirsium palustre",
   "rev": 1366977769,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Asteraceae",
+  "gname": "Cirsium palustre (L.) Scop.",
+  "key": 3113239,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

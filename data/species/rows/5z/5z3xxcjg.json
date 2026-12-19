@@ -14,5 +14,19 @@
   "title": "Nathalis iole",
   "rev": 1390341912,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Pieridae",
+  "gname": "Nathalis iole Boisduval, 1836",
+  "key": 1920192,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

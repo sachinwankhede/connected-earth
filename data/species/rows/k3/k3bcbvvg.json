@@ -10,5 +10,19 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "honckenya"
+ "was": "honckenya",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "conf": 94,
+  "family": "Caryophyllaceae",
+  "gname": "Honckenya Ehrh.",
+  "key": 3085775,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

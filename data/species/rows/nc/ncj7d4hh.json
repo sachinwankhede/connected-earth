@@ -14,5 +14,19 @@
   "title": "Ozark hellbender",
   "rev": 1382926823,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Amphibia",
+  "conf": 99,
+  "family": "Cryptobranchidae",
+  "gname": "Cryptobranchus alleganiensis bishopi Grobman, 1943",
+  "key": 6170121,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Caudata",
+  "phylum": "Chordata",
+  "rank": "SUBSPECIES",
+  "src": "gbif"
  }
 }

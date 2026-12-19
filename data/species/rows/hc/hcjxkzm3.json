@@ -10,5 +10,19 @@
  "src": "legacy",
  "about": "Strangalepta is a genus containing only one species, Strangalepta abbreviata, a longhorned beetle in the family Cerambycidae.",
  "stage": "pilot",
- "was": "strangalepta"
+ "was": "strangalepta",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Insecta",
+  "conf": 96,
+  "family": "Cerambycidae",
+  "gname": "Strangalepta Casey, 1913",
+  "key": 1156521,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Coleoptera",
+  "phylum": "Arthropoda",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

@@ -15,5 +15,18 @@
   "title": "Ptyodactylus",
   "rev": 1314863273,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Squamata",
+  "conf": 95,
+  "family": "Phyllodactylidae",
+  "gname": "Ptyodactylus Cuvier, 1820",
+  "key": 10704812,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

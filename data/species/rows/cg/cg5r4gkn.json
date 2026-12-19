@@ -16,5 +16,19 @@
   "title": "Potamogeton richardsonii",
   "rev": 1176092045,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Potamogetonaceae",
+  "gname": "Potamogeton richardsonii (A.Benn.) Rydb.",
+  "key": 5301198,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Alismatales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

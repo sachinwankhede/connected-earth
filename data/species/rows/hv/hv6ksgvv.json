@@ -15,5 +15,18 @@
   "title": "Potamogeton",
   "rev": 1386946747,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "family": "Potamogetonaceae",
+  "gname": "Potamogeton L.",
+  "key": 2756560,
+  "kingdom": "Plantae",
+  "match": "name-search",
+  "order": "Alismatales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

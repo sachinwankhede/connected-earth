@@ -15,5 +15,19 @@
   "title": "Brosimum alicastrum",
   "rev": 1389948639,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Moraceae",
+  "gname": "Brosimum alicastrum Sw.",
+  "key": 2984660,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

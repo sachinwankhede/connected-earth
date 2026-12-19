@@ -14,5 +14,18 @@
   "title": "Atlantic menhaden",
   "rev": 1390409031,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Clupeidae",
+  "gname": "Brevoortia tyrannus (Latrobe, 1802)",
+  "key": 5214544,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Clupeiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

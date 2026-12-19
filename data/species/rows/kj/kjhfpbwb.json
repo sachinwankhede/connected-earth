@@ -14,5 +14,19 @@
   "title": "Cynomys ludovicianus",
   "rev": 1391470601,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Sciuridae",
+  "gname": "Cynomys ludovicianus (Ord, 1815)",
+  "key": 2437232,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

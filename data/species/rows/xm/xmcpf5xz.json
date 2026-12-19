@@ -14,5 +14,19 @@
   "title": "Leptosiphon parviflorus",
   "rev": 1323987133,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Polemoniaceae",
+  "gname": "Leptosiphon parviflorus Benth.",
+  "key": 7741234,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ericales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

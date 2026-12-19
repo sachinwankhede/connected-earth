@@ -15,5 +15,19 @@
   "title": "Sesarmidae",
   "rev": 1355289651,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Malacostraca",
+  "conf": 96,
+  "family": "Sesarmidae",
+  "gname": "Sesarmidae",
+  "key": 9686,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Decapoda",
+  "phylum": "Arthropoda",
+  "rank": "FAMILY",
+  "src": "gbif"
  }
 }

@@ -15,5 +15,19 @@
   "title": "Melissodes communis",
   "rev": 1176168841,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Apidae",
+  "gname": "Melissodes communis Cresson, 1879",
+  "key": 5040655,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

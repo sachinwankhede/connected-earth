@@ -14,5 +14,19 @@
   "title": "Penstemon eriantherus",
   "rev": 1345947712,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Plantaginaceae",
+  "gname": "Penstemon eriantherus Pursh",
+  "key": 3171468,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

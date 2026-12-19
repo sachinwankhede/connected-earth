@@ -14,5 +14,19 @@
   "title": "Lampides boeticus",
   "rev": 1387535026,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Lycaenidae",
+  "gname": "Lampides boeticus (Linnaeus, 1767)",
+  "key": 1924713,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

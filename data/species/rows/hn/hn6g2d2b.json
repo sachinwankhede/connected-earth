@@ -15,5 +15,18 @@
   "title": "Mbuna",
   "rev": 1391886953,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 96,
+  "family": "Cichlidae",
+  "gname": "Maylandia Meyer & Foerster, 1984",
+  "key": 2372983,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Problema bulenta",
   "rev": 1287560185,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Hesperiidae",
+  "gname": "Problema bulenta (Boisduval & Le Conte, 1833)",
+  "key": 1950409,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

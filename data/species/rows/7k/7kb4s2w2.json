@@ -10,5 +10,18 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "sanguinaria",
- "stage": "pilot"
+ "stage": "pilot",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "family": "Papaveraceae",
+  "gname": "Sanguinaria L.",
+  "key": 2888501,
+  "kingdom": "Plantae",
+  "match": "name-search",
+  "order": "Ranunculales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

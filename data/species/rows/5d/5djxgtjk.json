@@ -15,5 +15,19 @@
   "title": "Sturnira tildae",
   "rev": 1330195274,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-09",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Phyllostomidae",
+  "gname": "Sturnira tildae de la Torre, 1959",
+  "key": 2433334,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Chiroptera",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

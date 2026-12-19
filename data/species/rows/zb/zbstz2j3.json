@@ -14,5 +14,18 @@
   "title": "Boleophthalmus boddarti",
   "rev": 1351424732,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Gobiidae",
+  "gname": "Boleophthalmus boddarti (Pallas, 1770)",
+  "key": 2378432,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

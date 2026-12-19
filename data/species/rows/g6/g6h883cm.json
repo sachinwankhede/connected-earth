@@ -14,5 +14,19 @@
   "title": "Thuja plicata",
   "rev": 1389644332,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Pinopsida",
+  "conf": 98,
+  "family": "Cupressaceae",
+  "gname": "Thuja plicata Donn ex D.Don",
+  "key": 2684171,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Pinales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

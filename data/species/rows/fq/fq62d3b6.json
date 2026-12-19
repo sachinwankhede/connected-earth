@@ -10,5 +10,19 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "medeola"
+ "was": "medeola",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Liliopsida",
+  "conf": 94,
+  "family": "Liliaceae",
+  "gname": "Medeola Gronov. ex L.",
+  "key": 2750657,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Liliales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

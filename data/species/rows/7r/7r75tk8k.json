@@ -15,5 +15,19 @@
   "title": "Leucaena leucocephala",
   "rev": 1390302004,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-07",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Fabaceae",
+  "gname": "Leucaena leucocephala (Lam.) de Wit",
+  "key": 2970418,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -15,5 +15,19 @@
   "title": "Ephedra (plant)",
   "rev": 1390088432,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Gnetopsida",
+  "conf": 94,
+  "family": "Ephedraceae",
+  "gname": "Ephedra Tourn. ex L.",
+  "key": 2653237,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ephedrales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

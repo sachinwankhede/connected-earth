@@ -15,5 +15,19 @@
   "title": "Haida Gwaii black bear",
   "rev": 1381882538,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Ursidae",
+  "gname": "Ursus americanus carlottae Osgood, 1901",
+  "key": 6163826,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SUBSPECIES",
+  "src": "gbif"
  }
 }

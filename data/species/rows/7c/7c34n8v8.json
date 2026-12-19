@@ -14,5 +14,19 @@
   "title": "Striated caracara",
   "rev": 1376735135,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Falconidae",
+  "gname": "Phalcoboenus australis (J.F.Gmelin, 1788)",
+  "key": 2481091,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Falconiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -16,5 +16,19 @@
   "title": "Heliconia latispatha",
   "rev": 1094725884,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Heliconiaceae",
+  "gname": "Heliconia latispatha Benth.",
+  "key": 2760940,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Zingiberales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

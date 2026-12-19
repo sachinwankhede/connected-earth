@@ -14,5 +14,18 @@
   "title": "Atlantic herring",
   "rev": 1390861313,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Clupeidae",
+  "gname": "Clupea harengus Linnaeus, 1758",
+  "key": 8351946,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Clupeiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

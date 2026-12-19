@@ -14,5 +14,19 @@
   "title": "Malacosoma americana",
   "rev": 1390353512,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Lasiocampidae",
+  "gname": "Malacosoma americana (Fabricius, 1793)",
+  "key": 5715280,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

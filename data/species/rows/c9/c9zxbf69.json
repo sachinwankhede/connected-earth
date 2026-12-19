@@ -14,5 +14,19 @@
   "title": "Chromolaena odorata",
   "rev": 1374059998,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Asteraceae",
+  "gname": "Chromolaena odorata (L.) R.M.King & H.Rob.",
+  "key": 3087725,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

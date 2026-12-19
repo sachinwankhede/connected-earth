@@ -14,5 +14,19 @@
   "title": "Pulsatilla nuttalliana",
   "rev": 1284096398,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Ranunculaceae",
+  "gname": "Pulsatilla nuttalliana (DC.) Spreng.",
+  "key": 3929080,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ranunculales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

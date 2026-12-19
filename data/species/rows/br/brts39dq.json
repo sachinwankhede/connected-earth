@@ -14,5 +14,19 @@
   "title": "Desert pocket gopher",
   "rev": 1370157981,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Geomyidae",
+  "gname": "Geomys arenarius Merriam, 1895",
+  "key": 2439372,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

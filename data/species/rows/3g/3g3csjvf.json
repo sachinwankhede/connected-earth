@@ -14,5 +14,19 @@
   "title": "Glaucous-winged gull",
   "rev": 1374102198,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Laridae",
+  "gname": "Larus glaucescens J.F.Naumann, 1840",
+  "key": 2481196,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Charadriiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

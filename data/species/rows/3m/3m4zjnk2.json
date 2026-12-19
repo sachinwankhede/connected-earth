@@ -14,5 +14,19 @@
   "title": "Phoradendron juniperinum",
   "rev": 1368414446,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Viscaceae",
+  "gname": "Phoradendron juniperinum Engelm. ex A.Gray",
+  "key": 2889910,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Santalales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

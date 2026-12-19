@@ -14,5 +14,19 @@
   "title": "Nomophila nearctica",
   "rev": 1340076322,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Crambidae",
+  "gname": "Nomophila nearctica Munroe, 1973",
+  "key": 1881166,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

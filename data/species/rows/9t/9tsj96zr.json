@@ -10,5 +10,18 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "oreochromis",
- "stage": "pilot"
+ "stage": "pilot",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 95,
+  "family": "Cichlidae",
+  "gname": "Oreochromis Günther, 1889",
+  "key": 2372271,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

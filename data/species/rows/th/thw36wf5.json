@@ -15,5 +15,19 @@
   "title": "Strongylocentrotus purpuratus",
   "rev": 1390222329,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Echinoidea",
+  "conf": 100,
+  "family": "Strongylocentrotidae",
+  "gname": "Strongylocentrotus purpuratus (Stimpson, 1857)",
+  "key": 2278852,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Camarodonta",
+  "phylum": "Echinodermata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

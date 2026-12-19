@@ -14,5 +14,19 @@
   "title": "Pink-headed imperial pigeon",
   "rev": 1385827548,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Columbidae",
+  "gname": "Ducula rosacea (Temminck, 1836)",
+  "key": 2496028,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Columbiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

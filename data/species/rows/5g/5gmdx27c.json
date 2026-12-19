@@ -15,5 +15,19 @@
   "title": "Otiorhynchus crataegi",
   "rev": 1299173091,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Curculionidae",
+  "gname": "Otiorhynchus crataegi Germar, 1823",
+  "key": 1194823,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Coleoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -15,5 +15,18 @@
   "title": "Piranha",
   "rev": 1391312027,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 96,
+  "family": "Serrasalmidae",
+  "gname": "Serrasalmus Lacepède, 1803",
+  "key": 2354116,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Characiformes",
+  "phylum": "Chordata",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

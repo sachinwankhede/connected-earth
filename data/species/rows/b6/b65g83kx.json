@@ -14,5 +14,19 @@
   "title": "Thelypteris palustris",
   "rev": 1315352841,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Polypodiopsida",
+  "conf": 99,
+  "family": "Thelypteridaceae",
+  "gname": "Thelypteris palustris Schott",
+  "key": 5275316,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Polypodiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

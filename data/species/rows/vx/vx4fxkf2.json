@@ -14,5 +14,19 @@
   "title": "Bistorta vivipara",
   "rev": 1369390197,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Polygonaceae",
+  "gname": "Bistorta vivipara (L.) Delarbre",
+  "key": 2889299,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

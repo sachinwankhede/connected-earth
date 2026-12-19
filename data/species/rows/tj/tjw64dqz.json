@@ -14,5 +14,19 @@
   "title": "Onoclea sensibilis",
   "rev": 1377890932,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Polypodiopsida",
+  "conf": 99,
+  "family": "Onocleaceae",
+  "gname": "Onoclea sensibilis L.",
+  "key": 2650903,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Polypodiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

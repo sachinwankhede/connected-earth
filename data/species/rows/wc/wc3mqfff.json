@@ -14,5 +14,19 @@
   "title": "Calypte costae",
   "rev": 1371819783,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Trochilidae",
+  "gname": "Calypte costae (Bourcier, 1839)",
+  "key": 2476675,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Apodiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

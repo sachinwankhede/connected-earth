@@ -14,5 +14,19 @@
   "title": "Chrysobalanus icaco",
   "rev": 1390341386,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Chrysobalanaceae",
+  "gname": "Chrysobalanus icaco L.",
+  "key": 2985082,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

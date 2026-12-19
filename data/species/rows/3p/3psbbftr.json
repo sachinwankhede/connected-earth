@@ -14,5 +14,19 @@
   "title": "Typocerus velutinus",
   "rev": 1374259536,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Cerambycidae",
+  "gname": "Typocerus velutinus (Olivier, 1795)",
+  "key": 4292724,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Coleoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

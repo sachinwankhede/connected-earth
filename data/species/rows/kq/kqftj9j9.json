@@ -14,5 +14,19 @@
   "title": "Erynnis horatius",
   "rev": 1299747869,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Hesperiidae",
+  "gname": "Erynnis horatius (Scudder & Burgess, 1870)",
+  "key": 5977216,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

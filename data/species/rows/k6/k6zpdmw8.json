@@ -14,5 +14,19 @@
   "title": "European hare",
   "rev": 1388428589,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Leporidae",
+  "gname": "Lepus europaeus Pallas, 1778",
+  "key": 7952072,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lagomorpha",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

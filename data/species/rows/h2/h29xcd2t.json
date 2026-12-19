@@ -14,5 +14,19 @@
   "title": "Fagus grandifolia",
   "rev": 1386901593,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Fagaceae",
+  "gname": "Fagus grandifolia Ehrh.",
+  "key": 2882274,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

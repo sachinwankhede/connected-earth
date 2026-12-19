@@ -14,5 +14,19 @@
   "title": "Bombus californicus",
   "rev": 1372908357,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Apidae",
+  "gname": "Bombus californicus Smith, 1854",
+  "key": 1340343,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

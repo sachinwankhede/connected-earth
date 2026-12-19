@@ -14,5 +14,19 @@
   "title": "Onager",
   "rev": 1384547874,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Equidae",
+  "gname": "Equus hemionus Pallas, 1775",
+  "key": 2440893,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perissodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

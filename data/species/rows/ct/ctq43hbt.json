@@ -14,5 +14,19 @@
   "title": "Avicennia germinans",
   "rev": 1391623553,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Acanthaceae",
+  "gname": "Avicennia germinans (L.) L.",
+  "key": 2925400,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

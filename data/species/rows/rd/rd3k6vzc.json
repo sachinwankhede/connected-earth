@@ -14,5 +14,19 @@
   "title": "Cakile maritima",
   "rev": 1385978897,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Brassicaceae",
+  "gname": "Cakile maritima Scop.",
+  "key": 3048831,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Brassicales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

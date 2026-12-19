@@ -16,5 +16,19 @@
   "title": "Halimeda tuna",
   "rev": 1274695164,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Ulvophyceae",
+  "conf": 99,
+  "family": "Halimedaceae",
+  "gname": "Halimeda tuna (J.Ellis & Sol.) J.V.Lamour.",
+  "key": 2643307,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Bryopsidales",
+  "phylum": "Chlorophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

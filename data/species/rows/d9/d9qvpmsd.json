@@ -14,5 +14,19 @@
   "title": "Betula alleghaniensis",
   "rev": 1389827089,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Betulaceae",
+  "gname": "Betula alleghaniensis Britton",
+  "key": 5331779,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

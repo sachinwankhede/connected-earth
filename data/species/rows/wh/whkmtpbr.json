@@ -14,5 +14,19 @@
   "title": "Nurse shark",
   "rev": 1390992516,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Elasmobranchii",
+  "conf": 99,
+  "family": "Ginglymostomatidae",
+  "gname": "Ginglymostoma cirratum (Bonnaterre, 1788)",
+  "key": 2417495,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Orectolobiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

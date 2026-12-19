@@ -16,5 +16,19 @@
   "title": "Jamaican tody",
   "rev": 1387261943,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Todidae",
+  "gname": "Todus todus (Linnaeus, 1758)",
+  "key": 2475387,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Coraciiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "White-eared hummingbird",
   "rev": 1315257947,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Trochilidae",
+  "gname": "Basilinna leucotis (Vieillot, 1818)",
+  "key": 2476836,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Apodiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

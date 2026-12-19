@@ -16,5 +16,19 @@
   "title": "Podocarpus milanjianus",
   "rev": 1376546796,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Pinopsida",
+  "conf": 99,
+  "family": "Podocarpaceae",
+  "gname": "Podocarpus milanjianus Rendle",
+  "key": 5286074,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Pinales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

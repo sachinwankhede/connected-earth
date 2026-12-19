@@ -9,5 +9,19 @@
  "sid": "9b4qs9jk",
  "sk": "taxon",
  "src": "legacy",
- "was": "rhus-typhina"
+ "was": "rhus-typhina",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Anacardiaceae",
+  "gname": "Rhus typhina L.",
+  "key": 3190538,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Sapindales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

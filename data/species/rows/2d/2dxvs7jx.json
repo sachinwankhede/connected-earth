@@ -14,5 +14,19 @@
   "title": "Hagenius brevistylus",
   "rev": 1356291246,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Gomphidae",
+  "gname": "Hagenius brevistylus Selys, 1854",
+  "key": 1426642,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Odonata",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

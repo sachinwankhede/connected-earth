@@ -16,5 +16,19 @@
   "title": "Lesson's motmot",
   "rev": 1377430999,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Momotidae",
+  "gname": "Momotus lessonii R.Lesson, 1842",
+  "key": 6100745,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Coraciiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

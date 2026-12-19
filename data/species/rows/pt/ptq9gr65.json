@@ -15,5 +15,19 @@
   "title": "Hesperotettix viridis",
   "rev": 1385042826,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-07",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Acrididae",
+  "gname": "Hesperotettix viridis (Thomas, 1872)",
+  "key": 1709906,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Orthoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Wrinkle-lipped free-tailed bat",
   "rev": 1357341212,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Molossidae",
+  "gname": "Chaerephon plicatus (Buchannan, 1800)",
+  "key": 5707214,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Chiroptera",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

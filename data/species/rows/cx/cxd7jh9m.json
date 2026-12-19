@@ -14,5 +14,19 @@
   "title": "Narrow-faced kangaroo rat",
   "rev": 1375223487,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Heteromyidae",
+  "gname": "Dipodomys venustus (Merriam, 1904)",
+  "key": 2439514,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

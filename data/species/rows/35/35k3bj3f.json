@@ -14,5 +14,19 @@
   "title": "Mya truncata",
   "rev": 1387325252,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Bivalvia",
+  "conf": 100,
+  "family": "Myidae",
+  "gname": "Mya truncata Linnaeus, 1758",
+  "key": 7865139,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Myida",
+  "phylum": "Mollusca",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -16,5 +16,19 @@
   "title": "Great dusky swift",
   "rev": 1385827068,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Apodidae",
+  "gname": "Cypseloides senex (Temminck, 1826)",
+  "key": 2477288,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Apodiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

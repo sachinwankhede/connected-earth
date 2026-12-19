@@ -14,5 +14,19 @@
   "title": "Bulia deducta",
   "rev": 1023869155,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Erebidae",
+  "gname": "Bulia deducta Morrison, 1875",
+  "key": 1767320,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -10,5 +10,19 @@
  "src": "legacy",
  "about": "Homalosorus is a genus of fern with only one species, Homalosorus pycnocarpos. It may also be referred to by its older synonyms Athyrium pycnocarpon and Diplazium pycnocarpon.",
  "stage": "pilot",
- "was": "homalosorus"
+ "was": "homalosorus",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Polypodiopsida",
+  "conf": 94,
+  "family": "Diplaziopsidaceae",
+  "gname": "Homalosorus Small ex Pic.Serm.",
+  "key": 7289213,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Polypodiales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

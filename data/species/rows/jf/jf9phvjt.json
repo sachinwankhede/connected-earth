@@ -14,5 +14,19 @@
   "title": "Commelina erecta",
   "rev": 1364142602,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 98,
+  "family": "Commelinaceae",
+  "gname": "Commelina erecta L.",
+  "key": 2764389,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Commelinales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

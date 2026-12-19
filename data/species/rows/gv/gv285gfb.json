@@ -15,5 +15,19 @@
   "title": "Petunia axillaris",
   "rev": 1386017337,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-07",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Solanaceae",
+  "gname": "Petunia axillaris (Lam.) Britton, Sterns & Poggenb.",
+  "key": 2928863,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Solanales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

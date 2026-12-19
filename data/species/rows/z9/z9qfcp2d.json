@@ -9,5 +9,19 @@
  "sid": "z9qfcp2d",
  "sk": "taxon",
  "src": "legacy",
- "was": "laportea-canadensis"
+ "was": "laportea-canadensis",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Urticaceae",
+  "gname": "Laportea canadensis (L.) Wedd.",
+  "key": 2984463,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

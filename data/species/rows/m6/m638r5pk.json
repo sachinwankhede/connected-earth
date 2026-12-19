@@ -14,5 +14,19 @@
   "title": "Verbesina encelioides",
   "rev": 1348091719,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Asteraceae",
+  "gname": "Verbesina encelioides (Cav.) Benth. & Hook.fil. ex A.Gray",
+  "key": 3147913,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -16,5 +16,19 @@
   "title": "Prevost's squirrel",
   "rev": 1384915169,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Sciuridae",
+  "gname": "Callosciurus prevostii (Desmarest, 1822)",
+  "key": 2437397,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

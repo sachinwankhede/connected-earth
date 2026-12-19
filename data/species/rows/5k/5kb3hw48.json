@@ -14,5 +14,19 @@
   "title": "Griselinia littoralis",
   "rev": 1385272057,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Griseliniaceae",
+  "gname": "Griselinia littoralis (Raoul) Raoul",
+  "key": 5581563,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Apiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

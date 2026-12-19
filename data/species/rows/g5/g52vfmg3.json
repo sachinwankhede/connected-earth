@@ -15,5 +15,19 @@
   "title": "Eumaeus atala",
   "rev": 1388626917,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-09",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Lycaenidae",
+  "gname": "Eumaeus atala (Poey, 1832)",
+  "key": 5139909,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

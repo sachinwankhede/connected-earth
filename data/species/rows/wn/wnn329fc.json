@@ -16,5 +16,19 @@
   "title": "Pyrus salicifolia",
   "rev": 1314673893,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Rosaceae",
+  "gname": "Pyrus salicifolia Pall.",
+  "key": 5362328,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Galium trifidum",
   "rev": 1336303735,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Rubiaceae",
+  "gname": "Galium trifidum L.",
+  "key": 2913365,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Gentianales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

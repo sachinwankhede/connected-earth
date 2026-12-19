@@ -14,5 +14,19 @@
   "title": "Black vulture",
   "rev": 1388888631,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Cathartidae",
+  "gname": "Coragyps atratus (Bechstein, 1793)",
+  "key": 2481942,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Accipitriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

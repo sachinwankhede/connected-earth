@@ -14,5 +14,18 @@
   "title": "Peringuey's adder",
   "rev": 1380210883,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Viperidae",
+  "gname": "Bitis peringueyi (Boulenger, 1888)",
+  "key": 2444888,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -15,5 +15,19 @@
   "title": "Hyphaene",
   "rev": 1337668220,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Liliopsida",
+  "conf": 94,
+  "family": "Arecaceae",
+  "gname": "Hyphaene Gaertn.",
+  "key": 7819784,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Arecales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

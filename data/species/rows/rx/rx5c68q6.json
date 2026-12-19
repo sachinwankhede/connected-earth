@@ -15,5 +15,19 @@
   "title": "Central chimpanzee",
   "rev": 1383632903,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-25",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Hominidae",
+  "gname": "Pan troglodytes troglodytes (Blumenbach, 1775)",
+  "key": 7262069,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Primates",
+  "phylum": "Chordata",
+  "rank": "SUBSPECIES",
+  "src": "gbif"
  }
 }

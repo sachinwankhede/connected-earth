@@ -14,5 +14,18 @@
   "title": "Psammophis lineolatus",
   "rev": 1369322921,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Psammophiidae",
+  "gname": "Psammophis lineolatus (Brandt, 1838)",
+  "key": 5959509,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

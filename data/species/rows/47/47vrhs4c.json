@@ -14,5 +14,18 @@
   "title": "Spectacled caiman",
   "rev": 1387341407,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Crocodylia",
+  "conf": 100,
+  "family": "Alligatoridae",
+  "gname": "Caiman crocodilus (Linnaeus, 1758)",
+  "key": 8953936,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Parnassia grandifolia",
   "rev": 1304967163,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Parnassiaceae",
+  "gname": "Parnassia grandifolia DC.",
+  "key": 3032573,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Celastrales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

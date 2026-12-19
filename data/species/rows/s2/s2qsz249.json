@@ -14,5 +14,19 @@
   "title": "Polygonia interrogationis",
   "rev": 1382392856,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Nymphalidae",
+  "gname": "Polygonia interrogationis (Fabricius, 1798)",
+  "key": 5129451,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

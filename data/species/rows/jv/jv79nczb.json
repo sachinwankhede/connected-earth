@@ -14,5 +14,19 @@
   "title": "Mahonia aquifolium",
   "rev": 1378512308,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Berberidaceae",
+  "gname": "Mahonia aquifolium (Pursh) Nutt.",
+  "key": 3033865,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ranunculales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

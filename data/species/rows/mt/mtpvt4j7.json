@@ -14,5 +14,18 @@
   "title": "Calotes versicolor",
   "rev": 1358277472,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Agamidae",
+  "gname": "Calotes versicolor (Daudin, 1802)",
+  "key": 9125207,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

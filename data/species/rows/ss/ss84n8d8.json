@@ -14,5 +14,19 @@
   "title": "Sylvilagus audubonii",
   "rev": 1389290091,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Leporidae",
+  "gname": "Sylvilagus audubonii (Baird, 1858)",
+  "key": 2436910,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lagomorpha",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

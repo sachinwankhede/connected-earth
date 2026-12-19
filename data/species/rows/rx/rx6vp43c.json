@@ -14,5 +14,19 @@
   "title": "White-lipped peccary",
   "rev": 1386785832,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Tayassuidae",
+  "gname": "Tayassu pecari (Link, 1795)",
+  "key": 2440993,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

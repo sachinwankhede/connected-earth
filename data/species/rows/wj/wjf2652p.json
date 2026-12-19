@@ -14,5 +14,19 @@
   "title": "Lonicera ciliosa",
   "rev": 1377083423,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Caprifoliaceae",
+  "gname": "Lonicera ciliosa (Pursh) Poir.",
+  "key": 8135635,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Dipsacales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

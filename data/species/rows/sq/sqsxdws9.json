@@ -14,5 +14,19 @@
   "title": "Frasera caroliniensis",
   "rev": 1297742277,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Gentianaceae",
+  "gname": "Frasera caroliniensis Walter",
+  "key": 3169980,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Gentianales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

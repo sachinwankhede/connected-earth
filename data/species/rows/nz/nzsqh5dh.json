@@ -14,5 +14,18 @@
   "title": "European perch",
   "rev": 1387132953,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Percidae",
+  "gname": "Perca fluviatilis Linnaeus, 1758",
+  "key": 8140485,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

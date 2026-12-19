@@ -14,5 +14,18 @@
   "title": "Green sea turtle",
   "rev": 1390947280,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Testudines",
+  "conf": 99,
+  "family": "Cheloniidae",
+  "gname": "Chelonia mydas (Linnaeus, 1758)",
+  "key": 2442225,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

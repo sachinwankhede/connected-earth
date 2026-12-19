@@ -14,5 +14,19 @@
   "title": "Mytilus trossulus",
   "rev": 1389272540,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Bivalvia",
+  "conf": 100,
+  "family": "Mytilidae",
+  "gname": "Mytilus trossulus A.Gould, 1850",
+  "key": 2285681,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Mytilida",
+  "phylum": "Mollusca",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

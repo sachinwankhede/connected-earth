@@ -14,5 +14,19 @@
   "title": "Polites mystic",
   "rev": 1345184772,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Hesperiidae",
+  "gname": "Polites mystic (Edwards, 1863)",
+  "key": 1943964,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

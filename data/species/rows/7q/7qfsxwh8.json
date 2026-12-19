@@ -14,5 +14,19 @@
   "title": "Common grape vine",
   "rev": 1388815500,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Vitaceae",
+  "gname": "Vitis vinifera L.",
+  "key": 5372392,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Vitales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

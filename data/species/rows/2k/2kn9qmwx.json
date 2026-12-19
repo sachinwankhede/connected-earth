@@ -16,5 +16,18 @@
   "title": "Jameson's mamba",
   "rev": 1359112056,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Elapidae",
+  "gname": "Dendroaspis jamesoni (Traill, 1843)",
+  "key": 2469880,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

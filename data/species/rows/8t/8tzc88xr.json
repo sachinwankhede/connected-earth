@@ -14,5 +14,19 @@
   "title": "Penstemon barbatus",
   "rev": 1349339115,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Plantaginaceae",
+  "gname": "Penstemon barbatus (Cav.) Roth",
+  "key": 3171570,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Crab-eating raccoon",
   "rev": 1332887440,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Procyonidae",
+  "gname": "Procyon cancrivorus G",
+  "key": 9518324,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

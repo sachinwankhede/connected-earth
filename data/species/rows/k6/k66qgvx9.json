@@ -14,5 +14,19 @@
   "title": "Lesser short-nosed fruit bat",
   "rev": 1327832526,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Pteropodidae",
+  "gname": "Cynopterus brachyotis (Müller, 1838)",
+  "key": 2432837,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Chiroptera",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

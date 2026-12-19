@@ -15,5 +15,19 @@
   "title": "Weinmannia",
   "rev": 1276765162,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 94,
+  "family": "Cunoniaceae",
+  "gname": "Weinmannia L.",
+  "key": 3032536,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Oxalidales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

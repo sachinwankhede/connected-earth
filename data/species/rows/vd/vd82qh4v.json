@@ -16,5 +16,19 @@
   "title": "Lithocarpus havilandii",
   "rev": 1348190078,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Fagaceae",
+  "gname": "Lithocarpus havilandii (Stapf) Barnett",
+  "key": 5332861,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

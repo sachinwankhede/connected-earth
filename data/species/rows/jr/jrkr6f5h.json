@@ -14,5 +14,19 @@
   "title": "Eriogonum thymoides",
   "rev": 1301056669,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Polygonaceae",
+  "gname": "Eriogonum thymoides Benth.",
+  "key": 2889660,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

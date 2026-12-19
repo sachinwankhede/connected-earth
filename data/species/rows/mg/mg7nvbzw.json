@@ -9,5 +9,19 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Ribes cynosbati is a North American species of shrub in the family Grossulariaceae (gooseberries and currants). It is native to the eastern and central United States and Canada.",
- "was": "ribes-cynosbati"
+ "was": "ribes-cynosbati",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Grossulariaceae",
+  "gname": "Ribes cynosbati L.",
+  "key": 2986152,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Saxifragales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

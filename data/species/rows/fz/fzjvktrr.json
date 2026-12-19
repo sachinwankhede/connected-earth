@@ -16,5 +16,19 @@
   "title": "Sonoran pronghorn",
   "rev": 1382451069,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Antilocapridae",
+  "gname": "Antilocapra americana sonoriensis Goldman, 1945",
+  "key": 6165142,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SUBSPECIES",
+  "src": "gbif"
  }
 }

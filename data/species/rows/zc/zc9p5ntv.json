@@ -14,5 +14,19 @@
   "title": "Kerguelen cabbage",
   "rev": 1379256236,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Brassicaceae",
+  "gname": "Pringlea antiscorbutica R.Br. ex Hook.f",
+  "key": 7613516,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Brassicales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

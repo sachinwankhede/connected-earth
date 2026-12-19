@@ -15,5 +15,19 @@
   "title": "Mesocentrotus franciscanus",
   "rev": 1387076711,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Echinoidea",
+  "conf": 100,
+  "family": "Strongylocentrotidae",
+  "gname": "Mesocentrotus franciscanus (A.Agassiz, 1863)",
+  "key": 6474262,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Camarodonta",
+  "phylum": "Echinodermata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

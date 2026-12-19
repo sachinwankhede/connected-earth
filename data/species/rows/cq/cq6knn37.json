@@ -15,5 +15,19 @@
   "title": "Grey-headed fish eagle",
   "rev": 1380745007,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Accipitridae",
+  "gname": "Icthyophaga ichthyaetus (Horsfield, 1821)",
+  "key": 6066180,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Accipitriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Hylodesmum glutinosum",
   "rev": 1355142512,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Fabaceae",
+  "gname": "Hylodesmum glutinosum (Muhl. ex Willd.) H.Ohashi & R.R.Mill",
+  "key": 3913203,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

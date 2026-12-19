@@ -15,5 +15,19 @@
   "title": "Festuca",
   "rev": 1380665827,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 92,
+  "family": "Poaceae",
+  "gname": "Festuca Tourn. ex L.",
+  "key": 2704913,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

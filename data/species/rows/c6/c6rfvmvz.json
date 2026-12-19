@@ -14,5 +14,18 @@
   "title": "Beluga (sturgeon)",
   "rev": 1387132187,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Acipenseridae",
+  "gname": "Huso huso (Linnaeus, 1758)",
+  "key": 2402105,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Acipenseriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

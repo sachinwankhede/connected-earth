@@ -14,5 +14,19 @@
   "title": "Elaeagnus commutata",
   "rev": 1372776167,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Elaeagnaceae",
+  "gname": "Elaeagnus commutata Bernh. ex Rydb.",
+  "key": 3039274,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

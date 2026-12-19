@@ -16,5 +16,19 @@
   "title": "Austrostipa elegantissima",
   "rev": 1320036431,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Poaceae",
+  "gname": "Austrostipa elegantissima (Labill.) S.W.L.Jacobs & J.Everett",
+  "key": 4105448,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

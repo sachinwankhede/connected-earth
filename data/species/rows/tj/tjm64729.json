@@ -14,5 +14,18 @@
   "title": "Striped bass",
   "rev": 1386103549,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Moronidae",
+  "gname": "Morone saxatilis (Walbaum, 1792)",
+  "key": 2394612,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

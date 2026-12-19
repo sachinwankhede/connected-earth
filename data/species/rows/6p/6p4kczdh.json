@@ -14,5 +14,19 @@
   "title": "Aphis nerii",
   "rev": 1389632212,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Aphididae",
+  "gname": "Aphis nerii Boyer de Fonscolombe, 1841",
+  "key": 2072196,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hemiptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

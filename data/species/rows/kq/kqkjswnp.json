@@ -14,5 +14,19 @@
   "title": "Rüppell's vulture",
   "rev": 1386848452,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-17",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Accipitridae",
+  "gname": "Gyps rueppellii (A.E.Brehm, 1852)",
+  "key": 2480384,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Accipitriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

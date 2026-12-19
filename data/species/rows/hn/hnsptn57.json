@@ -16,5 +16,19 @@
   "title": "Xestospongia muta",
   "rev": 1390845185,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Demospongiae",
+  "conf": 100,
+  "family": "Petrosiidae",
+  "gname": "Xestospongia muta (Schmidt, 1870)",
+  "key": 2246280,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Haplosclerida",
+  "phylum": "Porifera",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Polypodium virginianum",
   "rev": 1369859438,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Polypodiopsida",
+  "conf": 99,
+  "family": "Polypodiaceae",
+  "gname": "Polypodium virginianum L.",
+  "key": 5274950,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Polypodiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

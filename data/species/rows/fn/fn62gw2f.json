@@ -9,5 +9,19 @@
  "sid": "fn62gw2f",
  "sk": "taxon",
  "src": "legacy",
- "was": "dryobates-pubescens"
+ "was": "dryobates-pubescens",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Picidae",
+  "gname": "Dryobates pubescens (Linnaeus, 1766)",
+  "key": 9149595,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Piciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -14,5 +14,19 @@
   "title": "Lithospermum caroliniense",
   "rev": 1365052309,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Boraginaceae",
+  "gname": "Lithospermum caroliniense (J.F.Gmel.) Mac Mill.",
+  "key": 10238910,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Boraginales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

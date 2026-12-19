@@ -14,5 +14,19 @@
   "title": "Sagittaria montevidensis",
   "rev": 1231590539,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Alismataceae",
+  "gname": "Sagittaria montevidensis Cham. & Schltdl.",
+  "key": 5329111,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Alismatales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

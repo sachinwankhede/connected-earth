@@ -14,5 +14,19 @@
   "title": "Melozone fusca",
   "rev": 1322727895,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Passerellidae",
+  "gname": "Melozone fusca (Swainson, 1827)",
+  "key": 7341622,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

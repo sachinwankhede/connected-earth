@@ -14,5 +14,19 @@
   "title": "Chrysaora quinquecirrha",
   "rev": 1390411527,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Scyphozoa",
+  "conf": 100,
+  "family": "Pelagiidae",
+  "gname": "Chrysaora quinquecirrha (Desor, 1848)",
+  "key": 5185413,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Semaeostomeae",
+  "phylum": "Cnidaria",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

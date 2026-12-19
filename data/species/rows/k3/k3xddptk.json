@@ -14,5 +14,19 @@
   "title": "Hypericum cistifolium",
   "rev": 1359713605,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Hypericaceae",
+  "gname": "Hypericum cistifolium Lam.",
+  "key": 3189466,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

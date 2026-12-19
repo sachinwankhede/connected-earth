@@ -14,5 +14,19 @@
   "title": "Queen conch",
   "rev": 1390408186,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Gastropoda",
+  "conf": 100,
+  "family": "Strombidae",
+  "gname": "Lobatus gigas (Linnaeus, 1758)",
+  "key": 4963453,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Littorinimorpha",
+  "phylum": "Mollusca",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

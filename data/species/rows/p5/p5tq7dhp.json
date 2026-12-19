@@ -15,5 +15,19 @@
   "title": "Sempervivum",
   "rev": 1370159272,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 94,
+  "family": "Crassulaceae",
+  "gname": "Sempervivum L.",
+  "key": 2985948,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Saxifragales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

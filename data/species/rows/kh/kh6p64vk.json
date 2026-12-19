@@ -14,5 +14,19 @@
   "title": "Lomatium nudicaule",
   "rev": 1354621761,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Apiaceae",
+  "gname": "Lomatium nudicaule (Nutt.) J.M.Coult. & Rose",
+  "key": 3034279,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Apiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

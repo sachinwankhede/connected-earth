@@ -15,5 +15,19 @@
   "title": "Dunaliella",
   "rev": 1368877100,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Chlorophyceae",
+  "conf": 94,
+  "family": "Dunaliellaceae",
+  "gname": "Dunaliella Teodoresco, 1905",
+  "key": 2687976,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Volvocales",
+  "phylum": "Chlorophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

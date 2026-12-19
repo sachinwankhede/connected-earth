@@ -16,5 +16,19 @@
   "title": "Sphagnum cuspidatum",
   "rev": 1226456759,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Sphagnopsida",
+  "conf": 97,
+  "family": "Sphagnaceae",
+  "gname": "Sphagnum cuspidatum Ehrh. ex Hoffm.",
+  "key": 2669112,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Sphagnales",
+  "phylum": "Bryophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

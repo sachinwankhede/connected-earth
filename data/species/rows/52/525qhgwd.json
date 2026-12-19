@@ -14,5 +14,19 @@
   "title": "Lesser mouse-deer",
   "rev": 1379747641,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Tragulidae",
+  "gname": "Tragulus kanchil (Raffles, 1821)",
+  "key": 7261464,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Opuntia polyacantha",
   "rev": 1321738447,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Cactaceae",
+  "gname": "Opuntia polyacantha Haw.",
+  "key": 5384095,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

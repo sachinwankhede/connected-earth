@@ -14,5 +14,19 @@
   "title": "Polistes dominula",
   "rev": 1390804010,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Eumenidae",
+  "gname": "Polistes dominula (Christ, 1791)",
+  "key": 5871389,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

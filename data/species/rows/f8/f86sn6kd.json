@@ -14,5 +14,19 @@
   "title": "Mountain gorilla",
   "rev": 1390519712,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Hominidae",
+  "gname": "Gorilla beringei beringei Matschie, 1903",
+  "key": 4267319,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Primates",
+  "phylum": "Chordata",
+  "rank": "SUBSPECIES",
+  "src": "gbif"
  }
 }

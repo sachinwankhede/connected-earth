@@ -14,5 +14,19 @@
   "title": "Sunda clouded leopard",
   "rev": 1391560057,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Felidae",
+  "gname": "Neofelis diardi (G.Cuvier, 1823)",
+  "key": 5787229,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

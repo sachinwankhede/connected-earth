@@ -14,5 +14,19 @@
   "title": "Papilio rutulus",
   "rev": 1363379425,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Papilionidae",
+  "gname": "Papilio rutulus Lucas, 1852",
+  "key": 1937691,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

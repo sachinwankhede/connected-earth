@@ -14,5 +14,19 @@
   "title": "Wild boar",
   "rev": 1391543351,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Suidae",
+  "gname": "Sus scrofa Linnaeus, 1758",
+  "key": 7705930,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

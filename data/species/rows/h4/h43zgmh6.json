@@ -14,5 +14,18 @@
   "title": "Hawksbill sea turtle",
   "rev": 1390647320,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Testudines",
+  "conf": 100,
+  "family": "Cheloniidae",
+  "gname": "Eretmochelys imbricata (Linnaeus, 1766)",
+  "key": 8841716,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

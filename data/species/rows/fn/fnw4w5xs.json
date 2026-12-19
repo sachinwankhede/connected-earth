@@ -16,5 +16,19 @@
   "title": "Phyllanthus polygonoides",
   "rev": 1390340618,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Phyllanthaceae",
+  "gname": "Phyllanthus polygonoides Nutt. ex Spreng.",
+  "key": 5382613,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Juniperus virginiana",
   "rev": 1386369045,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Pinopsida",
+  "conf": 98,
+  "family": "Cupressaceae",
+  "gname": "Juniperus virginiana L.",
+  "key": 2684391,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Pinales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

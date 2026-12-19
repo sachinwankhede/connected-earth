@@ -16,5 +16,19 @@
   "title": "Cyclachaena xanthiifolia",
   "rev": 1188204465,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Asteraceae",
+  "gname": "Cyclachaena xanthiifolia (Nutt.) Fresen.",
+  "key": 3141890,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

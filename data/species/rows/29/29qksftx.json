@@ -14,5 +14,19 @@
   "title": "Houstonia caerulea",
   "rev": 1354877973,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Rubiaceae",
+  "gname": "Houstonia caerulea L.",
+  "key": 5338866,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Gentianales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -16,5 +16,19 @@
   "title": "White-necked raven",
   "rev": 1375768700,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Corvidae",
+  "gname": "Corvus albicollis Latham, 1790",
+  "key": 2482478,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

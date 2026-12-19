@@ -14,5 +14,18 @@
   "title": "Common tree snake",
   "rev": 1391853041,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Colubridae",
+  "gname": "Dendrelaphis punctulatus (Gray, 1826)",
+  "key": 2459293,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

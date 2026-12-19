@@ -15,5 +15,19 @@
   "title": "Tillandsia bartramii",
   "rev": 1177048435,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Bromeliaceae",
+  "gname": "Tillandsia bartramii Elliott",
+  "key": 2694695,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

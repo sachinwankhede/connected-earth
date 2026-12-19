@@ -9,5 +9,19 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Aristolochia watsonii is a perennial plant in the birthwort family (Aristolochiaceae), found growing among plants of the Arizona Uplands in the Sonoran Desert.",
- "was": "aristolochia-watsonii"
+ "was": "aristolochia-watsonii",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Aristolochiaceae",
+  "gname": "Aristolochia watsonii Wooton & Standl.",
+  "key": 2873999,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Piperales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

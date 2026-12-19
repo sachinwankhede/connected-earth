@@ -14,5 +14,19 @@
   "title": "Dolichovespula arenaria",
   "rev": 1389689011,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Vespidae",
+  "gname": "Dolichovespula arenaria (Fabricius, 1775)",
+  "key": 1311820,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

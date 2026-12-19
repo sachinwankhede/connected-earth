@@ -15,5 +15,19 @@
   "title": "Ptilotus obovatus",
   "rev": 1391011395,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-08",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Amaranthaceae",
+  "gname": "Ptilotus obovatus (Gaudich.) F.Muell.",
+  "key": 7323691,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Long-eared hedgehog",
   "rev": 1381329727,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Erinaceidae",
+  "gname": "Hemiechinus auritus (Gmelin, 1770)",
+  "key": 2437125,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Erinaceomorpha",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

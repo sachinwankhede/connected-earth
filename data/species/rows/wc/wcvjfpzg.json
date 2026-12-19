@@ -14,5 +14,19 @@
   "title": "Lesser rhea",
   "rev": 1385640500,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Rheidae",
+  "gname": "Rhea pennata d'Orbigny, 1834",
+  "key": 2495160,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rheiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -15,5 +15,19 @@
   "title": "Daphnia",
   "rev": 1391267086,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Branchiopoda",
+  "conf": 96,
+  "family": "Daphniidae",
+  "gname": "Daphnia O.F.Müller, 1785",
+  "key": 2234785,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Diplostraca",
+  "phylum": "Arthropoda",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

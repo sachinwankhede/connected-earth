@@ -14,5 +14,19 @@
   "title": "Raggiana bird-of-paradise",
   "rev": 1380706180,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Paradisaeidae",
+  "gname": "Paradisaea raggiana P.L.Sclater, 1873",
+  "key": 2494861,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

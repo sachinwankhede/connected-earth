@@ -15,5 +15,19 @@
   "title": "Giraffe",
   "rev": 1389112097,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Mammalia",
+  "conf": 95,
+  "family": "Giraffidae",
+  "gname": "Giraffa Brisson, 1762",
+  "key": 7716694,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

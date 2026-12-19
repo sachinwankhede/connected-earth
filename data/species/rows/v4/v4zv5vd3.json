@@ -16,5 +16,19 @@
   "title": "Biological soil crust",
   "rev": 1385820212,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Cyanobacteriia",
+  "conf": 95,
+  "family": "Microcoleaceae",
+  "gname": "Microcoleus Desmazières ex Gomont, 1892",
+  "key": 3218437,
+  "kingdom": "Bacteria",
+  "match": "higher-rank",
+  "order": "Cyanobacteriales",
+  "phylum": "Cyanobacteria",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

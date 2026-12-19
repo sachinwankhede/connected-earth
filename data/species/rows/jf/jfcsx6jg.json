@@ -14,5 +14,19 @@
   "title": "Australian brushturkey",
   "rev": 1385948510,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Megapodiidae",
+  "gname": "Alectura lathami J.E.Gray, 1831",
+  "key": 5229426,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Galliformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

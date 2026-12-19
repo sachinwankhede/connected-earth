@@ -16,5 +16,19 @@
   "title": "Typha glauca",
   "rev": 1388833853,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Typhaceae",
+  "gname": "Typha × glauca Godr.",
+  "key": 8960288,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

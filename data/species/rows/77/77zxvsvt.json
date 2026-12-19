@@ -15,5 +15,19 @@
   "title": "Calanus glacialis",
   "rev": 1375081549,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Copepoda",
+  "conf": 100,
+  "family": "Calanidae",
+  "gname": "Calanus glacialis Jaschnov, 1955",
+  "key": 5166402,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Calanoida",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

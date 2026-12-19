@@ -15,5 +15,19 @@
   "title": "Gilbertiodendron",
   "rev": 1311487569,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "conf": 94,
+  "family": "Fabaceae",
+  "gname": "Gilbertiodendron J.Léonard",
+  "key": 2941642,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

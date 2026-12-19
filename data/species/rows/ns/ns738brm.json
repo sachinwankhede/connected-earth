@@ -14,5 +14,19 @@
   "title": "Takahē",
   "rev": 1388903864,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Rallidae",
+  "gname": "Porphyrio hochstetteri (A.B.Meyer, 1883)",
+  "key": 5228153,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Gruiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

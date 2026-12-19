@@ -14,5 +14,19 @@
   "title": "Hispaniolan solenodon",
   "rev": 1387311987,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Solenodontidae",
+  "gname": "Solenodon paradoxus Brandt, 1833",
+  "key": 5219470,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Soricomorpha",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

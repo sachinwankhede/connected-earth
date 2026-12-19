@@ -14,5 +14,19 @@
   "title": "African golden wolf",
   "rev": 1391915353,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-17",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Canidae",
+  "gname": "Canis lupaster Hemprich & Ehrenberg, 1833",
+  "key": 8702600,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

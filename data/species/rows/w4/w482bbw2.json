@@ -15,5 +15,18 @@
   "title": "California sheephead",
   "rev": 1385820608,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Labridae",
+  "gname": "Semicossyphus pulcher (Ayres, 1854)",
+  "key": 2384402,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

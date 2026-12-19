@@ -14,5 +14,18 @@
   "title": "Agama atra",
   "rev": 1355328862,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Agamidae",
+  "gname": "Agama atra Daudin, 1802",
+  "key": 5226254,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

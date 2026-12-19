@@ -15,5 +15,19 @@
   "title": "Thornicroft's giraffe",
   "rev": 1384718524,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-17",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Giraffidae",
+  "gname": "Giraffa tippelskirchi thornicrofti Lydekker, 1911",
+  "key": 10807253,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SUBSPECIES",
+  "src": "gbif"
  }
 }

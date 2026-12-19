@@ -10,5 +10,19 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "claytosmunda"
+ "was": "claytosmunda",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Polypodiopsida",
+  "conf": 94,
+  "family": "Osmundaceae",
+  "gname": "Claytosmunda (Y.Yatabe, N.Murak. & K.Iwats.) Metzgar & Rouhan",
+  "key": 9736086,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Osmundales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

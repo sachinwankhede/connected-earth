@@ -14,5 +14,19 @@
   "title": "Bombus borealis",
   "rev": 1168717536,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Apidae",
+  "gname": "Bombus borealis Kirby, 1837",
+  "key": 1340373,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

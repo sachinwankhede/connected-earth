@@ -14,5 +14,19 @@
   "title": "Antarctic fur seal",
   "rev": 1390688121,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Otariidae",
+  "gname": "Arctocephalus gazella (Peters, 1875)",
+  "key": 2433472,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

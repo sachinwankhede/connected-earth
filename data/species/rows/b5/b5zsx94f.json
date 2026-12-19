@@ -14,5 +14,18 @@
   "title": "Siamese crocodile",
   "rev": 1392185228,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Crocodylia",
+  "conf": 100,
+  "family": "Crocodylidae",
+  "gname": "Crocodylus siamensis Schneider, 1801",
+  "key": 2441348,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

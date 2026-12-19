@@ -14,5 +14,19 @@
   "title": "Eriogonum heracleoides",
   "rev": 1370416599,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Polygonaceae",
+  "gname": "Eriogonum heracleoides Nutt.",
+  "key": 2889524,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

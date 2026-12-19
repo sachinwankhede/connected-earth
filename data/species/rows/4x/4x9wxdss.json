@@ -14,5 +14,19 @@
   "title": "Didelphis virginiana",
   "rev": 1392112319,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Didelphidae",
+  "gname": "Didelphis virginiana Kerr, 1792",
+  "key": 2439923,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Didelphimorphia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

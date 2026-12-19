@@ -15,5 +15,18 @@
   "title": "Stolephorus",
   "rev": 1386046990,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 96,
+  "family": "Engraulidae",
+  "gname": "Stolephorus Lacepède, 1803",
+  "key": 2401116,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Clupeiformes",
+  "phylum": "Chordata",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

@@ -16,5 +16,18 @@
   "title": "Teratoscincus scincus",
   "rev": 1355136233,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Sphaerodactylidae",
+  "gname": "Teratoscincus scincus (Schlegel, 1858)",
+  "key": 2447091,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

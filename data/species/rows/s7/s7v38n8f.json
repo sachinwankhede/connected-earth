@@ -15,5 +15,19 @@
   "title": "Northern white-cheeked gibbon",
   "rev": 1389489804,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Hylobatidae",
+  "gname": "Nomascus leucogenys (Ogilby, 1840)",
+  "key": 4267270,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Primates",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -15,5 +15,19 @@
   "title": "Cyprus mouflon",
   "rev": 1391100010,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Bovidae",
+  "gname": "Ovis gmelini Linnaeus, 1758",
+  "key": 9542814,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

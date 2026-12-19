@@ -16,5 +16,18 @@
   "title": "Anolis townsendi",
   "rev": 1355151249,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Dactyloidae",
+  "gname": "Anolis townsendi Stejneger, 1900",
+  "key": 2467604,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

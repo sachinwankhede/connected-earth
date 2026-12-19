@@ -15,5 +15,19 @@
   "title": "Great white shark",
   "rev": 1391410812,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Elasmobranchii",
+  "conf": 100,
+  "family": "Lamnidae",
+  "gname": "Carcharodon carcharias (Linnaeus, 1758)",
+  "key": 2420694,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lamniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

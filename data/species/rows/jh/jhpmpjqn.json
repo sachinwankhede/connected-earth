@@ -15,5 +15,18 @@
   "title": "Eastern fence lizard",
   "rev": 1369414688,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Phrynosomatidae",
+  "gname": "Sceloporus undulatus (Bosc & Daudin, 1801)",
+  "key": 2451347,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

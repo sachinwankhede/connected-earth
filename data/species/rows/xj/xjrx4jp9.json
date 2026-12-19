@@ -10,5 +10,19 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "phoenicaulis"
+ "was": "phoenicaulis",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "conf": 94,
+  "family": "Brassicaceae",
+  "gname": "Phoenicaulis Nutt.",
+  "key": 3049299,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Brassicales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

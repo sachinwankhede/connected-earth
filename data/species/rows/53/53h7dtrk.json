@@ -14,5 +14,19 @@
   "title": "Smilax glauca",
   "rev": 1378070874,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Smilacaceae",
+  "gname": "Smilax glauca Walter",
+  "key": 5295374,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Liliales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

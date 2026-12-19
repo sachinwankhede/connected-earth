@@ -15,5 +15,19 @@
   "title": "Indian leopard",
   "rev": 1388129356,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-25",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Felidae",
+  "gname": "Panthera pardus fusca (Meyer, 1794)",
+  "key": 5219442,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SUBSPECIES",
+  "src": "gbif"
  }
 }

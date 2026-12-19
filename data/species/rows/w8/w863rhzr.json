@@ -14,5 +14,19 @@
   "title": "Steller's sea eagle",
   "rev": 1390358885,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Accipitridae",
+  "gname": "Haliaeetus pelagicus (Pallas, 1811)",
+  "key": 2480445,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Accipitriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

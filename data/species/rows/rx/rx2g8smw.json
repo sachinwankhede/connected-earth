@@ -14,5 +14,19 @@
   "title": "Magellanic woodpecker",
   "rev": 1379904179,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Picidae",
+  "gname": "Campephilus magellanicus (P.P.King, 1827)",
+  "key": 2478578,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Piciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Agalinis fasciculata",
   "rev": 1360675520,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Orobanchaceae",
+  "gname": "Agalinis fasciculata (Elliott) Raf.",
+  "key": 3171266,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

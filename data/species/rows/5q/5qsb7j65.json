@@ -14,5 +14,19 @@
   "title": "South China field mouse",
   "rev": 1332501513,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Muridae",
+  "gname": "Apodemus draco (Barrett-Hamilton, 1900)",
+  "key": 5219737,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

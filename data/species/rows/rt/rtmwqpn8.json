@@ -14,5 +14,19 @@
   "title": "Corylus americana",
   "rev": 1382394050,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Betulaceae",
+  "gname": "Corylus americana Walter",
+  "key": 2876060,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

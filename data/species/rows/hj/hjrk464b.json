@@ -16,5 +16,19 @@
   "title": "Black-legged seriema",
   "rev": 1341633029,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Cariamidae",
+  "gname": "Chunga burmeisteri (Hartlaub, 1860)",
+  "key": 2474328,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cariamiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

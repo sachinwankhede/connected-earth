@@ -14,5 +14,19 @@
   "title": "Lowland paca",
   "rev": 1387276394,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cuniculidae",
+  "gname": "Cuniculus paca (Linnaeus, 1766)",
+  "key": 4263039,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

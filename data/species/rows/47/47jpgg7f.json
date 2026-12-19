@@ -14,5 +14,19 @@
   "title": "Von der Decken's hornbill",
   "rev": 1376375898,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Bucerotidae",
+  "gname": "Tockus deckeni (Cabanis, 1868)",
+  "key": 2475971,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Bucerotiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

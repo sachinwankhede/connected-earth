@@ -16,5 +16,19 @@
   "title": "Rafflesia keithii",
   "rev": 1384906306,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Rafflesiaceae",
+  "gname": "Rafflesia keithii Meijer",
+  "key": 3941202,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

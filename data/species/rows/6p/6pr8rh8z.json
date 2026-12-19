@@ -16,5 +16,18 @@
   "title": "Cuban crocodile",
   "rev": 1387677650,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Crocodylia",
+  "conf": 100,
+  "family": "Crocodylidae",
+  "gname": "Crocodylus rhombifer (Cuvier, 1807)",
+  "key": 2441322,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

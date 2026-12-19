@@ -14,5 +14,19 @@
   "title": "Probole amicaria",
   "rev": 1367565677,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Geometridae",
+  "gname": "Probole amicaria (Herrich-Schäffer, 1855)",
+  "key": 1964041,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -10,5 +10,19 @@
  "src": "legacy",
  "about": "Pseudoedophrys is a genus of oriental broad-nosed weevils in the beetle family Curculionidae. There is one described species in Pseudoedophrys, P. hilleri.",
  "stage": "pilot",
- "was": "pseudoedophrys"
+ "was": "pseudoedophrys",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Insecta",
+  "conf": 96,
+  "family": "Curculionidae",
+  "gname": "Pseudoedophrys Kojima & Morimoto, 2006",
+  "key": 4745599,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Coleoptera",
+  "phylum": "Arthropoda",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

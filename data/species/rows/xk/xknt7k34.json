@@ -14,5 +14,19 @@
   "title": "American marten",
   "rev": 1381522754,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Mustelidae",
+  "gname": "Martes americana (Turton, 1806)",
+  "key": 5218864,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

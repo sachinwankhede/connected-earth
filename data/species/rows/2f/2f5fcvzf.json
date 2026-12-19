@@ -14,5 +14,19 @@
   "title": "Pandanus tectorius",
   "rev": 1391547012,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Pandanaceae",
+  "gname": "Pandanus tectorius Parkinson ex Du Roi",
+  "key": 8023236,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Pandanales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

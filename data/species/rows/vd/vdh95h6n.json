@@ -16,5 +16,19 @@
   "title": "Chara globularis",
   "rev": 1391176841,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Charophyceae",
+  "conf": 99,
+  "family": "Characeae",
+  "gname": "Chara globularis Thuill.",
+  "key": 5270780,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Charales",
+  "phylum": "Charophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

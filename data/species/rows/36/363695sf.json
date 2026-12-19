@@ -16,5 +16,19 @@
   "title": "Rhabdomys",
   "rev": 1388573184,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Mammalia",
+  "conf": 96,
+  "family": "Muridae",
+  "gname": "Rhabdomys Thomas, 1916",
+  "key": 2438735,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

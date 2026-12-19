@@ -14,5 +14,19 @@
   "title": "Chenopodium album",
   "rev": 1369230293,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Amaranthaceae",
+  "gname": "Chenopodium album L.",
+  "key": 3083838,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

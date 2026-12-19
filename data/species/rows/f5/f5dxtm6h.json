@@ -14,5 +14,19 @@
   "title": "Pallas's pika",
   "rev": 1320523329,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Ochotonidae",
+  "gname": "Ochotona pallasi (Gray, 1867)",
+  "key": 2436977,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lagomorpha",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

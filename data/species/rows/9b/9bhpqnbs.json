@@ -14,5 +14,19 @@
   "title": "Ferocactus cylindraceus",
   "rev": 1385708534,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Cactaceae",
+  "gname": "Ferocactus cylindraceus (Engelm.) Orcutt",
+  "key": 3084150,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

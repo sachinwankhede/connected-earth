@@ -14,5 +14,19 @@
   "title": "Linnaeus's two-toed sloth",
   "rev": 1387272444,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Megalonychidae",
+  "gname": "Choloepus didactylus (Linnaeus, 1758)",
+  "key": 5219519,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Pilosa",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Cynips quercusfolii",
   "rev": 1387507683,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Cynipidae",
+  "gname": "Cynips quercusfolii Linnaeus, 1758",
+  "key": 4496895,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

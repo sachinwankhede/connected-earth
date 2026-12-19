@@ -14,5 +14,19 @@
   "title": "White-tailed antelope squirrel",
   "rev": 1389112507,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Sciuridae",
+  "gname": "Ammospermophilus leucurus (Merriam, 1889)",
+  "key": 2437570,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

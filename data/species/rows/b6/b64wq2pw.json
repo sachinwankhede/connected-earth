@@ -14,5 +14,19 @@
   "title": "Spotted eagle ray",
   "rev": 1383670715,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Elasmobranchii",
+  "conf": 100,
+  "family": "Myliobatidae",
+  "gname": "Aetobatus narinari (Euphrasen, 1790)",
+  "key": 2419231,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Myliobatiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

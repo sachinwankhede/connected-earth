@@ -9,5 +9,19 @@
  "sid": "gnr7sfw4",
  "sk": "taxon",
  "src": "legacy",
- "was": "cercocarpus-intricatus"
+ "was": "cercocarpus-intricatus",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Rosaceae",
+  "gname": "Cercocarpus intricatus S.Watson",
+  "key": 3001945,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

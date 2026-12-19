@@ -10,5 +10,19 @@
  "src": "legacy",
  "about": "Piloblephis is a monotypic genus of flowering plant in the family Lamiaceae, first described in 1838.",
  "stage": "pilot",
- "was": "piloblephis"
+ "was": "piloblephis",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "conf": 94,
+  "family": "Lamiaceae",
+  "gname": "Piloblephis Raf.",
+  "key": 2927333,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

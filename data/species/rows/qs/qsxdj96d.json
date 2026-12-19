@@ -14,5 +14,19 @@
   "title": "Osmunda spectabilis",
   "rev": 1314984184,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Polypodiopsida",
+  "conf": 99,
+  "family": "Osmundaceae",
+  "gname": "Osmunda spectabilis Willd.",
+  "key": 7319878,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Osmundales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

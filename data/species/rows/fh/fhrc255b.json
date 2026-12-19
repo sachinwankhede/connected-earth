@@ -16,5 +16,19 @@
   "title": "Acraea disjuncta",
   "rev": 1305190792,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Insecta",
+  "conf": 97,
+  "family": "Nymphalidae",
+  "gname": "Acraea disjuncta Grose-Smith, 1898",
+  "key": 5135861,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

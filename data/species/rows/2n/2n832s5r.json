@@ -10,5 +10,19 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "papilio",
- "stage": "pilot"
+ "stage": "pilot",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 95,
+  "family": "Papilionidae",
+  "gname": "Papilio Linnaeus, 1758",
+  "key": 10175914,
+  "kingdom": "Animalia",
+  "match": "higher-rank",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

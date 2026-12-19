@@ -14,5 +14,19 @@
   "title": "Red-backed salamander",
   "rev": 1383433997,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Amphibia",
+  "conf": 100,
+  "family": "Plethodontidae",
+  "gname": "Plethodon cinereus (Green, 1818)",
+  "key": 2431491,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Caudata",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

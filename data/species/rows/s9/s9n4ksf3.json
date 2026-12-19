@@ -16,5 +16,19 @@
   "title": "Salicornia",
   "rev": 1385968461,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Magnoliopsida",
+  "conf": 95,
+  "family": "Amaranthaceae",
+  "gname": "Salicornia L.",
+  "key": 3083796,
+  "kingdom": "Plantae",
+  "match": "higher-rank",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

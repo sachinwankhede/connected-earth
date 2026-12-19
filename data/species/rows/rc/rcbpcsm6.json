@@ -14,5 +14,18 @@
   "title": "Timor python",
   "rev": 1360764354,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Pythonidae",
+  "gname": "Malayopython timoriensis (Peters, 1876)",
+  "key": 9392647,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

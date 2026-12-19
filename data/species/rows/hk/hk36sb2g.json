@@ -10,5 +10,19 @@
  "src": "legacy",
  "about": "Synandra is a monotypic genus of flowering plants in the mint family containing the single species Synandra hispidula, which is known by the common name Guyandotte beauty.",
  "stage": "pilot",
- "was": "synandra"
+ "was": "synandra",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "conf": 92,
+  "family": "Lamiaceae",
+  "gname": "Synandra Nutt.",
+  "key": 2926867,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

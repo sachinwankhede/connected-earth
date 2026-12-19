@@ -15,5 +15,19 @@
   "title": "Ischaemum",
   "rev": 1381251380,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Liliopsida",
+  "conf": 94,
+  "family": "Poaceae",
+  "gname": "Ischaemum L.",
+  "key": 2702456,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

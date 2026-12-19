@@ -14,5 +14,19 @@
   "title": "Common toad",
   "rev": 1376663905,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Amphibia",
+  "conf": 100,
+  "family": "Bufonidae",
+  "gname": "Bufo bufo (Linnaeus, 1758)",
+  "key": 5217160,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Anura",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

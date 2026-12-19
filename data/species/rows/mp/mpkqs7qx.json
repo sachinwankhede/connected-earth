@@ -15,5 +15,19 @@
   "title": "Cordia sebestena",
   "rev": 1382936983,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-09",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Cordiaceae",
+  "gname": "Cordia sebestena L.",
+  "key": 5341289,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Boraginales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

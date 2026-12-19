@@ -16,5 +16,19 @@
   "title": "Ranunculus trichophyllus",
   "rev": 1326310953,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Ranunculaceae",
+  "gname": "Ranunculus trichophyllus Chaix",
+  "key": 3033377,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ranunculales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

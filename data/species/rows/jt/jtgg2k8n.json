@@ -15,5 +15,19 @@
   "title": "Jaculus jaculus",
   "rev": 1388080858,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-07",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Dipodidae",
+  "gname": "Jaculus jaculus (Linnaeus, 1758)",
+  "key": 5219895,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

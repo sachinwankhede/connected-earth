@@ -15,5 +15,19 @@
   "title": "Phragmites",
   "rev": 1375135782,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Liliopsida",
+  "conf": 92,
+  "family": "Poaceae",
+  "gname": "Phragmites Adans.",
+  "key": 2705783,
+  "kingdom": "Plantae",
+  "match": "higher-rank",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

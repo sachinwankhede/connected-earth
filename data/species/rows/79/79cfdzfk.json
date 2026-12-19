@@ -15,5 +15,19 @@
   "title": "West African manatee",
   "rev": 1365106017,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Trichechidae",
+  "gname": "Trichechus senegalensis Link, 1795",
+  "key": 2435294,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Sirenia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

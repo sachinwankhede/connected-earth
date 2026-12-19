@@ -15,5 +15,19 @@
   "title": "Alnus glutinosa",
   "rev": 1379114226,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Betulaceae",
+  "gname": "Alnus glutinosa (L.) Gaertn.",
+  "key": 2876213,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

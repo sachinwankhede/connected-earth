@@ -14,5 +14,18 @@
   "title": "Pantherophis vulpinus",
   "rev": 1354926047,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Colubridae",
+  "gname": "Pantherophis vulpinus (Baird & Girard, 1853)",
+  "key": 2455654,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

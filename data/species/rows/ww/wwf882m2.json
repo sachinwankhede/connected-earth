@@ -16,5 +16,19 @@
   "title": "Carex flava",
   "rev": 1313915092,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Liliopsida",
+  "conf": 98,
+  "family": "Cyperaceae",
+  "gname": "Carex flava L.",
+  "key": 2726880,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

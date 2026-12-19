@@ -14,5 +14,19 @@
   "title": "Common brushtail possum",
   "rev": 1390343217,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Phalangeridae",
+  "gname": "Trichosurus vulpecula (Kerr, 1792)",
+  "key": 2440254,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Diprotodontia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

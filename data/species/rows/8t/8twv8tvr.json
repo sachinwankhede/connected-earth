@@ -11,5 +11,19 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "ascophyllum"
+ "was": "ascophyllum",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Phaeophyceae",
+  "conf": 94,
+  "family": "Fucaceae",
+  "gname": "Ascophyllum Stackhouse, 1809",
+  "key": 3196523,
+  "kingdom": "Chromista",
+  "match": "exact",
+  "order": "Fucales",
+  "phylum": "Ochrophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

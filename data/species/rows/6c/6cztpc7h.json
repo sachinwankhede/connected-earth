@@ -15,5 +15,19 @@
   "title": "Coffea benghalensis",
   "rev": 1314308012,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-07",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Rubiaceae",
+  "gname": "Coffea benghalensis B.Heyne ex Roth",
+  "key": 12179811,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Gentianales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

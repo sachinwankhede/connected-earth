@@ -14,5 +14,19 @@
   "title": "Satyrium calanus",
   "rev": 1353494508,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Lycaenidae",
+  "gname": "Satyrium calanus (Hübner)",
+  "key": 5139029,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

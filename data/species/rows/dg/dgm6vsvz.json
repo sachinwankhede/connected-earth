@@ -14,5 +14,19 @@
   "title": "Swietenia macrophylla",
   "rev": 1389580026,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Meliaceae",
+  "gname": "Swietenia macrophylla G.King",
+  "key": 3190484,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Sapindales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

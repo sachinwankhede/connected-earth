@@ -16,5 +16,18 @@
   "title": "Silver carp",
   "rev": 1370131930,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "conf": 100,
+  "family": "Cyprinidae",
+  "gname": "Hypophthalmichthys molitrix (Valenciennes, 1844)",
+  "key": 2362473,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cypriniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

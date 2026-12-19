@@ -14,5 +14,19 @@
   "title": "Solanum dulcamara",
   "rev": 1389216349,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Solanaceae",
+  "gname": "Solanum dulcamara L.",
+  "key": 2932737,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Solanales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

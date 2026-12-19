@@ -14,5 +14,19 @@
   "title": "Anania funebris",
   "rev": 1385599547,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Crambidae",
+  "gname": "Anania funebris Ström, 1768",
+  "key": 5126675,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

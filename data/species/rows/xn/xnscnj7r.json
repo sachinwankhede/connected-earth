@@ -15,5 +15,19 @@
   "title": "Acronicta lepusculina",
   "rev": 1351860688,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Noctuidae",
+  "gname": "Acronicta lepusculina Guenée, 1852",
+  "key": 1782700,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

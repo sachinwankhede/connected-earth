@@ -9,5 +9,19 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Solidago caesia, commonly named blue-stemmed goldenrod, wreath goldenrod, or woodland goldenrod, is a flowering plant native to North America.",
- "was": "solidago-caesia"
+ "was": "solidago-caesia",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Asteraceae",
+  "gname": "Solidago caesia L.",
+  "key": 5389076,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

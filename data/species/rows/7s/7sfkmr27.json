@@ -15,5 +15,19 @@
   "title": "Cedrus libani",
   "rev": 1388429364,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Pinopsida",
+  "conf": 98,
+  "family": "Pinaceae",
+  "gname": "Cedrus libani A.Rich.",
+  "key": 5284682,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Pinales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

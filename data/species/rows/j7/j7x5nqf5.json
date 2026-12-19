@@ -15,5 +15,19 @@
   "title": "Panesthia",
   "rev": 1359760848,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Insecta",
+  "conf": 96,
+  "family": "Blaberidae",
+  "gname": "Panesthia Serville, 1831",
+  "key": 1993986,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Blattodea",
+  "phylum": "Arthropoda",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

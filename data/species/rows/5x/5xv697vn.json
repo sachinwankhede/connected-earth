@@ -14,5 +14,19 @@
   "title": "Hetaerina americana",
   "rev": 1365412061,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Calopterygidae",
+  "gname": "Hetaerina americana (Fabricius, 1798)",
+  "key": 1427142,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Odonata",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

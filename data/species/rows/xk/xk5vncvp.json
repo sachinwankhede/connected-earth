@@ -15,5 +15,19 @@
   "title": "Andropogon",
   "rev": 1379966297,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 92,
+  "family": "Poaceae",
+  "gname": "Andropogon L.",
+  "key": 2706077,
+  "kingdom": "Plantae",
+  "match": "higher-rank",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

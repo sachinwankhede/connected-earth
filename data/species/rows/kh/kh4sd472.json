@@ -14,5 +14,19 @@
   "title": "Red-throated bee-eater",
   "rev": 1339390676,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Meropidae",
+  "gname": "Merops bulocki Vieillot, 1817",
+  "key": 2475426,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Coraciiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

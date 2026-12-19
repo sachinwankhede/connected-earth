@@ -16,5 +16,19 @@
   "title": "Lesser crested tern",
   "rev": 1379926187,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Laridae",
+  "gname": "Thalasseus bengalensis (R.Lesson, 1831)",
+  "key": 6065833,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Charadriiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

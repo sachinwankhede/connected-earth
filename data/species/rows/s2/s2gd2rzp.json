@@ -15,5 +15,19 @@
   "title": "Spruce budworm",
   "rev": 1374672010,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Insecta",
+  "conf": 95,
+  "family": "Tortricidae",
+  "gname": "Choristoneura Lederer, 1859",
+  "key": 1736656,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

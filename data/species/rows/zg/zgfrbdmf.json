@@ -15,5 +15,19 @@
   "title": "Bumblebee",
   "rev": 1390706203,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 95,
+  "family": "Apidae",
+  "gname": "Bombus Latreille, 1802",
+  "key": 1340278,
+  "kingdom": "Animalia",
+  "match": "higher-rank",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

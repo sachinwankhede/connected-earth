@@ -15,5 +15,19 @@
   "title": "Posidonia australis",
   "rev": 1381848394,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Posidoniaceae",
+  "gname": "Posidonia australis Hook.f.",
+  "key": 5328658,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Alismatales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

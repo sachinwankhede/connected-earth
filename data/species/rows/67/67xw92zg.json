@@ -9,5 +9,19 @@
  "sid": "67xw92zg",
  "sk": "taxon",
  "src": "legacy",
- "was": "bubo-virginianus"
+ "was": "bubo-virginianus",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Strigidae",
+  "gname": "Bubo virginianus (J.F.Gmelin, 1788)",
+  "key": 5959118,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Strigiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

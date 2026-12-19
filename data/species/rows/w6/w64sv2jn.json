@@ -16,5 +16,19 @@
   "title": "Nuphar microphylla",
   "rev": 1351227437,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Nymphaeaceae",
+  "gname": "Nuphar microphylla (Pers.) Fernald",
+  "key": 6434939,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Nymphaeales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

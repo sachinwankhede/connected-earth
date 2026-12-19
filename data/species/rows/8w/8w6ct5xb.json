@@ -14,5 +14,19 @@
   "title": "Chacoan peccary",
   "rev": 1376408189,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Tayassuidae",
+  "gname": "Catagonus wagneri (Rusconi, 1930)",
+  "key": 2440998,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -9,5 +9,19 @@
  "sid": "7dmwz3wf",
  "sk": "taxon",
  "src": "legacy",
- "was": "gymnocladus-dioicus"
+ "was": "gymnocladus-dioicus",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Fabaceae",
+  "gname": "Gymnocladus dioicus (L.) K.Koch",
+  "key": 2944215,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

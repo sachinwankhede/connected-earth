@@ -15,5 +15,19 @@
   "title": "Red kangaroo",
   "rev": 1390514854,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Macropodidae",
+  "gname": "Osphranter rufus (Desmarest, 1822)",
+  "key": 12019022,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Diprotodontia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

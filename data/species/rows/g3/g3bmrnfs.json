@@ -14,5 +14,19 @@
   "title": "Crested servaline genet",
   "rev": 1381556046,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Viverridae",
+  "gname": "Genetta cristata Hayman In Sanborn, 1940",
+  "key": 5219349,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

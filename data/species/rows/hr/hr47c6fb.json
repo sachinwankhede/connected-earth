@@ -15,5 +15,19 @@
   "title": "Diporeia",
   "rev": 1383605619,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Malacostraca",
+  "conf": 96,
+  "family": "Pontoporeiidae",
+  "gname": "Diporeia Bousfield, 1989",
+  "key": 2216120,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Amphipoda",
+  "phylum": "Arthropoda",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

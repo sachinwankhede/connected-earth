@@ -14,5 +14,19 @@
   "title": "Giant muntjac",
   "rev": 1353806807,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cervidae",
+  "gname": "Muntiacus vuquangensis (Tuoc, Dung, Dawson, Arctander & Mackinnon, 1994)",
+  "key": 4262425,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

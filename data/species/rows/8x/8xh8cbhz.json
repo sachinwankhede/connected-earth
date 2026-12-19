@@ -14,5 +14,18 @@
   "title": "Stoplight parrotfish",
   "rev": 1380292186,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Scaridae",
+  "gname": "Sparisoma viride (Bonnaterre, 1788)",
+  "key": 2393894,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

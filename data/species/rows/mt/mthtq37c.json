@@ -14,5 +14,19 @@
   "title": "Northern quoll",
   "rev": 1377190059,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Dasyuridae",
+  "gname": "Dasyurus hallucatus Gould, 1842",
+  "key": 2435358,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Dasyuromorphia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

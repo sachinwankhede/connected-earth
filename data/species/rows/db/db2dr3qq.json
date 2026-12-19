@@ -14,5 +14,19 @@
   "title": "Juniperus osteosperma",
   "rev": 1386079845,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Pinopsida",
+  "conf": 99,
+  "family": "Cupressaceae",
+  "gname": "Juniperus osteosperma (Torr.) Little",
+  "key": 2684818,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Pinales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

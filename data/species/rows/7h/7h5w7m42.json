@@ -9,5 +9,18 @@
  "sid": "7h5w7m42",
  "sk": "taxon",
  "src": "legacy",
- "was": "malayopython-reticulatus"
+ "was": "malayopython-reticulatus",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Pythonidae",
+  "gname": "Malayopython reticulatus (Schneider, 1801)",
+  "key": 9260388,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

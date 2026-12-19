@@ -14,5 +14,19 @@
   "title": "Myosurus minimus",
   "rev": 1306451122,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Ranunculaceae",
+  "gname": "Myosurus minimus L.",
+  "key": 3033605,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ranunculales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

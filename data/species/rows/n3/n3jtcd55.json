@@ -15,5 +15,19 @@
   "title": "Artemia",
   "rev": 1386002154,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Branchiopoda",
+  "conf": 96,
+  "family": "Artemiidae",
+  "gname": "Artemia Leach, 1819",
+  "key": 2235232,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Anostraca",
+  "phylum": "Arthropoda",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

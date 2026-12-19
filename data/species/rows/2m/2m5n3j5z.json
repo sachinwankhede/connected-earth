@@ -14,5 +14,19 @@
   "title": "Ischnura verticalis",
   "rev": 1390539449,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Coenagrionidae",
+  "gname": "Ischnura verticalis (Say, 1840)",
+  "key": 1423305,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Odonata",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

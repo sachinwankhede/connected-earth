@@ -14,5 +14,19 @@
   "title": "Long-tailed ground squirrel",
   "rev": 1387776205,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Sciuridae",
+  "gname": "Urocitellus undulatus (Pallas, 1778)",
+  "key": 7522906,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

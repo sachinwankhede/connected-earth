@@ -15,5 +15,18 @@
   "title": "Spangled emperor",
   "rev": 1391105003,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Lethrinidae",
+  "gname": "Lethrinus nebulosus (Forsskål, 1775)",
+  "key": 2374885,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

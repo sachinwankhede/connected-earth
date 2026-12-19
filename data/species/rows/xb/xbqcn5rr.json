@@ -15,5 +15,19 @@
   "title": "Dugong",
   "rev": 1388594781,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Dugongidae",
+  "gname": "Dugong dugon (Müller, 1776)",
+  "key": 9729967,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Sirenia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

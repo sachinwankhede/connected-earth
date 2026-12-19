@@ -14,5 +14,19 @@
   "title": "Thuja occidentalis",
   "rev": 1373075638,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Pinopsida",
+  "conf": 99,
+  "family": "Cupressaceae",
+  "gname": "Thuja occidentalis L.",
+  "key": 2684178,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Pinales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

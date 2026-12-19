@@ -16,5 +16,19 @@
   "title": "Pinus leiophylla",
   "rev": 1375587953,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Pinopsida",
+  "conf": 98,
+  "family": "Pinaceae",
+  "gname": "Pinus leiophylla Schiede ex Schltdl. & Cham.",
+  "key": 5285511,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Pinales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

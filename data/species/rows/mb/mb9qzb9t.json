@@ -14,5 +14,19 @@
   "title": "Homerus swallowtail",
   "rev": 1387092069,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Papilionidae",
+  "gname": "Papilio homerus Fabricius, 1793",
+  "key": 1937910,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

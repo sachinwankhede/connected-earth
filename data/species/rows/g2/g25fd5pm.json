@@ -14,5 +14,19 @@
   "title": "Aedes vexans",
   "rev": 1384175370,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Culicidae",
+  "gname": "Aedes vexans (Meigen, 1830)",
+  "key": 1652274,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Diptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

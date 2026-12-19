@@ -15,5 +15,19 @@
   "title": "Calluna",
   "rev": 1391658700,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "conf": 94,
+  "family": "Ericaceae",
+  "gname": "Calluna Salisb.",
+  "key": 2882481,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ericales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Black capuchin",
   "rev": 1371443899,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cebidae",
+  "gname": "Sapajus nigritus (Goldfuss, 1809)",
+  "key": 7519053,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Primates",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

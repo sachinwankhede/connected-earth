@@ -14,5 +14,19 @@
   "title": "Chrysanympha formosa",
   "rev": 1346193229,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Noctuidae",
+  "gname": "Chrysanympha formosa Grote, 1865",
+  "key": 1785280,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

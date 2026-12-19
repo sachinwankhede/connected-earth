@@ -15,5 +15,19 @@
   "title": "Eastern chimpanzee",
   "rev": 1385942527,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-25",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Hominidae",
+  "gname": "Pan troglodytes schweinfurthii (Giglioli, 1872)",
+  "key": 5707421,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Primates",
+  "phylum": "Chordata",
+  "rank": "SUBSPECIES",
+  "src": "gbif"
  }
 }

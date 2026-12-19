@@ -15,5 +15,19 @@
   "title": "Artibeus toltecus",
   "rev": 1315335360,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-07",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Phyllostomidae",
+  "gname": "Artibeus toltecus (Saussure, 1860)",
+  "key": 2433260,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Chiroptera",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,18 @@
   "title": "Sailfin molly",
   "rev": 1381079803,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Poeciliidae",
+  "gname": "Poecilia latipinna (Lesueur, 1821)",
+  "key": 5203752,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cyprinodontiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Calocedrus macrolepis",
   "rev": 1372042866,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Pinopsida",
+  "conf": 99,
+  "family": "Cupressaceae",
+  "gname": "Calocedrus macrolepis Kurz",
+  "key": 2683942,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Pinales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

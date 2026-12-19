@@ -14,5 +14,19 @@
   "title": "Common bottlenose dolphin",
   "rev": 1390642779,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Delphinidae",
+  "gname": "Tursiops truncatus (Montagu, 1821)",
+  "key": 2440447,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cetacea",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

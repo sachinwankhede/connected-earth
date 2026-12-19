@@ -16,5 +16,19 @@
   "title": "Nimba otter shrew",
   "rev": 1380914211,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Tenrecidae",
+  "gname": "Micropotamogale lamottei Heim de Balsac, 1954",
+  "key": 2432140,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Afrosoricida",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

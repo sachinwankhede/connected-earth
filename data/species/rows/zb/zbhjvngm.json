@@ -9,5 +9,19 @@
  "sid": "zbhjvngm",
  "sk": "taxon",
  "src": "legacy",
- "was": "oryx-gazella"
+ "was": "oryx-gazella",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Bovidae",
+  "gname": "Oryx gazella (Linnaeus, 1758)",
+  "key": 5220166,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

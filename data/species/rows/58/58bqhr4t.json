@@ -14,5 +14,19 @@
   "title": "Downingia pulchella",
   "rev": 1189563518,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Campanulaceae",
+  "gname": "Downingia pulchella (Lindl.) Torr.",
+  "key": 3166303,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

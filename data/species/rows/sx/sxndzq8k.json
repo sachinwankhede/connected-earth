@@ -16,5 +16,19 @@
   "title": "Sphagnum",
   "rev": 1390501993,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Sphagnopsida",
+  "conf": 92,
+  "family": "Sphagnaceae",
+  "gname": "Sphagnum L.",
+  "key": 2668958,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Sphagnales",
+  "phylum": "Bryophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

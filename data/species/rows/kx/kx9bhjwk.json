@@ -14,5 +14,19 @@
   "title": "Dasineura investita",
   "rev": 1343292048,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Cecidomyiidae",
+  "gname": "Dasineura investita Plakidas, 2016",
+  "key": 11694391,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Diptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

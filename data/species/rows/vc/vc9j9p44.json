@@ -14,5 +14,19 @@
   "title": "Pellaea glabella",
   "rev": 1323299992,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Polypodiopsida",
+  "conf": 98,
+  "family": "Pteridaceae",
+  "gname": "Pellaea glabella Mett.",
+  "key": 8203048,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Polypodiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

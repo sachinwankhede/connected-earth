@@ -14,5 +14,18 @@
   "title": "Pachychilon pictum",
   "rev": 1386252951,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Cyprinidae",
+  "gname": "Pachychilon pictum (Heckel & Kner, 1858)",
+  "key": 2360041,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cypriniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

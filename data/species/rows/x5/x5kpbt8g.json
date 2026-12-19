@@ -15,5 +15,19 @@
   "title": "Elkhorn coral",
   "rev": 1390922706,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Anthozoa",
+  "conf": 100,
+  "family": "Acroporidae",
+  "gname": "Acropora palmata (Lamarck, 1816)",
+  "key": 5184657,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Scleractinia",
+  "phylum": "Cnidaria",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

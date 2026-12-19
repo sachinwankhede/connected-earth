@@ -14,5 +14,19 @@
   "title": "Chlorochroa sayi",
   "rev": 1352289096,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Pentatomidae",
+  "gname": "Chlorochroa sayi Stål, 1872",
+  "key": 2079224,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hemiptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

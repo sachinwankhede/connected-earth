@@ -14,5 +14,19 @@
   "title": "Corylus cornuta",
   "rev": 1386352107,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Betulaceae",
+  "gname": "Corylus cornuta Marshall",
+  "key": 2876032,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

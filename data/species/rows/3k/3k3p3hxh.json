@@ -16,5 +16,19 @@
   "title": "Pacific kingfisher",
   "rev": 1364625250,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Alcedinidae",
+  "gname": "Todiramphus sacer (J.F.Gmelin, 1788)",
+  "key": 9370361,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Coraciiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

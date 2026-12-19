@@ -14,5 +14,18 @@
   "title": "Vipera berus",
   "rev": 1387338593,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Viperidae",
+  "gname": "Vipera berus (Linnaeus, 1758)",
+  "key": 5960862,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

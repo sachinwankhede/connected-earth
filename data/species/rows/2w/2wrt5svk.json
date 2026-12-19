@@ -14,5 +14,19 @@
   "title": "Verbena stricta",
   "rev": 1386251165,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Verbenaceae",
+  "gname": "Verbena stricta Vent.",
+  "key": 2925531,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -15,5 +15,19 @@
   "title": "Tasmanian devil",
   "rev": 1390933360,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Dasyuridae",
+  "gname": "Sarcophilus harrisii (Boitard, 1841)",
+  "key": 2435451,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Dasyuromorphia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

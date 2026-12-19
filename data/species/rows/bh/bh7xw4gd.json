@@ -14,5 +14,19 @@
   "title": "Prunella vulgaris",
   "rev": 1380124722,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Lamiaceae",
+  "gname": "Prunella vulgaris L.",
+  "key": 5341297,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

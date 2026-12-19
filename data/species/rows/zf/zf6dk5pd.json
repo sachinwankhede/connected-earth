@@ -14,5 +14,19 @@
   "title": "Amorbia humerosana",
   "rev": 1368692587,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Tortricidae",
+  "gname": "Amorbia humerosana Clemens, 1860",
+  "key": 1736836,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

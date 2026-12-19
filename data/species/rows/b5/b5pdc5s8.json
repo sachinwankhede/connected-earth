@@ -14,5 +14,19 @@
   "title": "Omocestus viridulus",
   "rev": 1387511412,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Acrididae",
+  "gname": "Omocestus viridulus (Linnaeus, 1758)",
+  "key": 1710755,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Orthoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

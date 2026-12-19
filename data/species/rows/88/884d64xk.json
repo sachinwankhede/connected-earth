@@ -14,5 +14,18 @@
   "title": "Hydrocynus forskahlii",
   "rev": 1313953616,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Alestidae",
+  "gname": "Hydrocynus forskahlii (Cuvier, 1819)",
+  "key": 2356166,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Characiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

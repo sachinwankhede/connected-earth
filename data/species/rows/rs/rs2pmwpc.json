@@ -10,5 +10,19 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "romalea",
- "stage": "pilot"
+ "stage": "pilot",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Insecta",
+  "conf": 96,
+  "family": "Romaleidae",
+  "gname": "Romalea Serville, 1831",
+  "key": 1714598,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Orthoptera",
+  "phylum": "Arthropoda",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

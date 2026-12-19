@@ -14,5 +14,19 @@
   "title": "Hedychium coronarium",
   "rev": 1379823335,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Zingiberaceae",
+  "gname": "Hedychium coronarium J.Koenig",
+  "key": 7883492,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Zingiberales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Rattus argentiventer",
   "rev": 1386278671,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Muridae",
+  "gname": "Rattus argentiventer (Robinson & Kloss, 1916)",
+  "key": 2439275,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

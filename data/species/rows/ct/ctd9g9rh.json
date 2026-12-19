@@ -14,5 +14,19 @@
   "title": "Hypolimnas bolina",
   "rev": 1387350979,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Nymphalidae",
+  "gname": "Hypolimnas bolina (Linnaeus, 1758)",
+  "key": 1910629,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

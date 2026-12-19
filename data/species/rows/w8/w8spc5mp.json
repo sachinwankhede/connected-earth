@@ -9,5 +9,19 @@
  "sid": "w8spc5mp",
  "sk": "taxon",
  "src": "legacy",
- "was": "orcinus-orca"
+ "was": "orcinus-orca",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Delphinidae",
+  "gname": "Orcinus orca (Linnaeus, 1758)",
+  "key": 2440483,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cetacea",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

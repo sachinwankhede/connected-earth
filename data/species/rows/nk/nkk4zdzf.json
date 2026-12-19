@@ -14,5 +14,19 @@
   "title": "Brown woolly monkey",
   "rev": 1377853544,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Atelidae",
+  "gname": "Lagothrix lagothricha (Humboldt, 1812)",
+  "key": 5786085,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Primates",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

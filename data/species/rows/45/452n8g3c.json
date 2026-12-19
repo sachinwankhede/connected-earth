@@ -14,5 +14,18 @@
   "title": "Epinephelus coioides",
   "rev": 1372557643,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Serranidae",
+  "gname": "Epinephelus coioides (Hamilton, 1822)",
+  "key": 2388213,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

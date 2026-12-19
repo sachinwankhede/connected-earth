@@ -16,5 +16,19 @@
   "title": "Vermilion flycatcher",
   "rev": 1384866180,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-30",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Tyrannidae",
+  "gname": "Pyrocephalus obscurus Gould, 1839",
+  "key": 8959307,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

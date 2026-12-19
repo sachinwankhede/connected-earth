@@ -14,5 +14,19 @@
   "title": "Himatione sanguinea",
   "rev": 1391336414,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Fringillidae",
+  "gname": "Himatione sanguinea (J.F.Gmelin, 1788)",
+  "key": 2494524,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -15,5 +15,19 @@
   "title": "Physaria filiformis",
   "rev": 1297745527,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Brassicaceae",
+  "gname": "Physaria filiformis (Rollins) O'Kane & Al-Shehbaz",
+  "key": 3049220,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Brassicales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

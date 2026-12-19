@@ -16,5 +16,19 @@
   "title": "Festuca ovina",
   "rev": 1364756716,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Liliopsida",
+  "conf": 98,
+  "family": "Poaceae",
+  "gname": "Festuca ovina L.",
+  "key": 2704951,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

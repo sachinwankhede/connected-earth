@@ -14,5 +14,19 @@
   "title": "Pinus lambertiana",
   "rev": 1390453080,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Pinopsida",
+  "conf": 98,
+  "family": "Pinaceae",
+  "gname": "Pinus lambertiana Douglas",
+  "key": 5284989,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Pinales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

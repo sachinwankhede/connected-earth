@@ -14,5 +14,19 @@
   "title": "Sporobolus schoenoides",
   "rev": 1367980103,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Poaceae",
+  "gname": "Sporobolus schoenoides (L.) P.M.Peterson",
+  "key": 9382716,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

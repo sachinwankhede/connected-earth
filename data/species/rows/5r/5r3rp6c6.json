@@ -14,5 +14,19 @@
   "title": "Pontederia cordata",
   "rev": 1371741429,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Pontederiaceae",
+  "gname": "Pontederia cordata L.",
+  "key": 2766030,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Commelinales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

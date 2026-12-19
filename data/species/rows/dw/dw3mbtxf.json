@@ -14,5 +14,19 @@
   "title": "Chortophaga viridifasciata",
   "rev": 1388742058,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Acrididae",
+  "gname": "Chortophaga viridifasciata (De Geer, 1773)",
+  "key": 1711777,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Orthoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

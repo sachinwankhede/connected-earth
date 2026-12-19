@@ -9,5 +9,19 @@
  "sid": "dwf9pbf2",
  "sk": "taxon",
  "src": "legacy",
- "was": "imperata-cylindrica"
+ "was": "imperata-cylindrica",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Poaceae",
+  "gname": "Imperata cylindrica (L.) Raeusch.",
+  "key": 8424006,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

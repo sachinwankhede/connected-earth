@@ -15,5 +15,16 @@
   "title": "Arthropod",
   "rev": 1392010539,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 95,
+  "gname": "Arthropoda",
+  "key": 54,
+  "kingdom": "Animalia",
+  "match": "higher-rank",
+  "phylum": "Arthropoda",
+  "rank": "PHYLUM",
+  "src": "gbif"
  }
 }

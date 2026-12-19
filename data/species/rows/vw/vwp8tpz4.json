@@ -14,5 +14,19 @@
   "title": "Macrotus californicus",
   "rev": 1389117744,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Phyllostomidae",
+  "gname": "Macrotus californicus Baird, 1858",
+  "key": 2433296,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Chiroptera",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

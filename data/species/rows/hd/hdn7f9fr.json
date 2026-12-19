@@ -15,5 +15,19 @@
   "title": "Sayornis saya",
   "rev": 1356958488,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Tyrannidae",
+  "gname": "Sayornis saya (Bonaparte, 1825)",
+  "key": 2483607,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

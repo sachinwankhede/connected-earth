@@ -15,5 +15,19 @@
   "title": "Alpine pika",
   "rev": 1313986168,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Ochotonidae",
+  "gname": "Ochotona alpina (Pallas, 1773)",
+  "key": 2437027,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lagomorpha",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

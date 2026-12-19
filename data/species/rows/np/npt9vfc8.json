@@ -14,5 +14,19 @@
   "title": "Symplocarpus foetidus",
   "rev": 1391812859,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Araceae",
+  "gname": "Symplocarpus foetidus (L.) Salisb. ex W.P.C.Barton",
+  "key": 2870117,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Alismatales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

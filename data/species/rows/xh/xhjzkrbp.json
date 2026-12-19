@@ -9,5 +9,19 @@
  "sid": "xhjzkrbp",
  "sk": "taxon",
  "src": "legacy",
- "was": "columba-palumbus"
+ "was": "columba-palumbus",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Columbidae",
+  "gname": "Columba palumbus Linnaeus, 1758",
+  "key": 2495455,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Columbiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

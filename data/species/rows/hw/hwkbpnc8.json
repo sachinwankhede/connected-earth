@@ -16,5 +16,19 @@
   "title": "Viburnum trilobum",
   "rev": 1352166318,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Viburnaceae",
+  "gname": "Viburnum trilobum Marshall",
+  "key": 3857198,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Dipsacales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

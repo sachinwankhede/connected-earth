@@ -14,5 +14,19 @@
   "title": "Pontia beckerii",
   "rev": 1345185092,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Pieridae",
+  "gname": "Pontia beckerii (Edwards, 1871)",
+  "key": 5137802,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

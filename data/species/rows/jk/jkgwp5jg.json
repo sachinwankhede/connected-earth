@@ -14,5 +14,18 @@
   "title": "Humphead wrasse",
   "rev": 1384895058,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Labridae",
+  "gname": "Cheilinus undulatus Rüppell, 1835",
+  "key": 2383313,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

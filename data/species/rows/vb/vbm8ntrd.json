@@ -15,5 +15,19 @@
   "title": "Cygnus columbianus",
   "rev": 1381551862,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Anatidae",
+  "gname": "Cygnus columbianus (Ord, 1815)",
+  "key": 2498338,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Anseriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

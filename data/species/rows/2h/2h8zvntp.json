@@ -14,5 +14,19 @@
   "title": "Titicaca water frog",
   "rev": 1385594653,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Amphibia",
+  "conf": 100,
+  "family": "Telmatobiidae",
+  "gname": "Telmatobius culeus (Garman, 1876)",
+  "key": 2424499,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Anura",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

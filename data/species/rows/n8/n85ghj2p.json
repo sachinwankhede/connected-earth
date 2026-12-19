@@ -16,5 +16,19 @@
   "title": "Lithocarpus lampadarius",
   "rev": 1348789571,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Fagaceae",
+  "gname": "Lithocarpus lampadarius (Gamble) A.Camus",
+  "key": 5332550,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

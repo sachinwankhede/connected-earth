@@ -14,5 +14,19 @@
   "title": "Smilax auriculata",
   "rev": 1390341724,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Smilacaceae",
+  "gname": "Smilax auriculata Walter",
+  "key": 5295097,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Liliales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

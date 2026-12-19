@@ -14,5 +14,19 @@
   "title": "Common octopus",
   "rev": 1390088139,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Cephalopoda",
+  "conf": 99,
+  "family": "Octopodidae",
+  "gname": "Octopus vulgaris Cuvier, 1797",
+  "key": 2289671,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Octopoda",
+  "phylum": "Mollusca",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

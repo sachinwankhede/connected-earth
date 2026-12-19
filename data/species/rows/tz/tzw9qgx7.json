@@ -16,5 +16,19 @@
   "title": "Long-tailed goral",
   "rev": 1387545829,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Bovidae",
+  "gname": "Naemorhedus caudatus (Milne-Edwards, 1867)",
+  "key": 2441011,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

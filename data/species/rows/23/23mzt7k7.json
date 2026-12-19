@@ -15,5 +15,19 @@
   "title": "Odontomachus",
   "rev": 1346998265,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Insecta",
+  "conf": 95,
+  "family": "Formicidae",
+  "gname": "Odontomachus Latreille, 1804",
+  "key": 1317162,
+  "kingdom": "Animalia",
+  "match": "higher-rank",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

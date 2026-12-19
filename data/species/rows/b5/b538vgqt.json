@@ -15,5 +15,19 @@
   "title": "Adenostoma fasciculatum",
   "rev": 1370786861,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Rosaceae",
+  "gname": "Adenostoma fasciculatum Hook. & Arn.",
+  "key": 3030227,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

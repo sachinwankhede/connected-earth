@@ -14,5 +14,18 @@
   "title": "Central netted dragon",
   "rev": 1278383573,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Agamidae",
+  "gname": "Ctenophorus nuchalis (De Vis, 1884)",
+  "key": 5226062,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

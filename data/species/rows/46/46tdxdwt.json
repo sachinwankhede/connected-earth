@@ -16,5 +16,19 @@
   "title": "Andean gull",
   "rev": 1363414537,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Laridae",
+  "gname": "Chroicocephalus serranus (Tschudi, 1844)",
+  "key": 6065825,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Charadriiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

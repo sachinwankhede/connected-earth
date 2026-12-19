@@ -14,5 +14,18 @@
   "title": "Perentie",
   "rev": 1388073113,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Varanidae",
+  "gname": "Varanus giganteus (Gray, 1845)",
+  "key": 2470739,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,18 @@
   "title": "Red drum",
   "rev": 1387776829,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Sciaenidae",
+  "gname": "Sciaenops ocellatus (Linnaeus, 1766)",
+  "key": 2400222,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

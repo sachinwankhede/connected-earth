@@ -14,5 +14,19 @@
   "title": "Hamerkop",
   "rev": 1390476741,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Scopidae",
+  "gname": "Scopus umbretta Gmelin, 1789",
+  "key": 5229154,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Pelecaniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Acalymma vittatum",
   "rev": 1390308638,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Chrysomelidae",
+  "gname": "Acalymma vittatum (Fabricius, 1775)",
+  "key": 1047583,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Coleoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

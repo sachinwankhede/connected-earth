@@ -15,5 +15,18 @@
   "title": "Copadichromis",
   "rev": 1366675708,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 96,
+  "family": "Cichlidae",
+  "gname": "Copadichromis Eccles & Trewavas, 1989",
+  "key": 2373828,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

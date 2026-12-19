@@ -16,5 +16,18 @@
   "title": "Paddlefish",
   "rev": 1388862074,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "conf": 100,
+  "family": "Polyodontidae",
+  "gname": "Polyodon spathula (Walbaum, 1792)",
+  "key": 5212833,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Acipenseriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

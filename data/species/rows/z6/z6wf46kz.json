@@ -14,5 +14,19 @@
   "title": "Phyllanthus caroliniensis",
   "rev": 1297745503,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Phyllanthaceae",
+  "gname": "Phyllanthus caroliniensis Walter",
+  "key": 5381549,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

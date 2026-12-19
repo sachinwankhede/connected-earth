@@ -14,5 +14,19 @@
   "title": "Allium stellatum",
   "rev": 1379563431,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Amaryllidaceae",
+  "gname": "Allium stellatum Nutt. ex Ker Gawl.",
+  "key": 2856866,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asparagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

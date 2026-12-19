@@ -14,5 +14,19 @@
   "title": "Hepatica acutiloba",
   "rev": 1390340983,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Ranunculaceae",
+  "gname": "Hepatica acutiloba DC.",
+  "key": 6374883,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ranunculales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

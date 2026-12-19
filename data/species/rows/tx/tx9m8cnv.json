@@ -15,5 +15,19 @@
   "title": "Calochortus eurycarpus",
   "rev": 1308808889,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Liliaceae",
+  "gname": "Calochortus eurycarpus S.Watson",
+  "key": 2750812,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Liliales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

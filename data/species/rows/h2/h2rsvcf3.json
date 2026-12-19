@@ -9,5 +9,19 @@
  "sid": "h2rsvcf3",
  "sk": "taxon",
  "src": "legacy",
- "was": "cercis-canadensis"
+ "was": "cercis-canadensis",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Fabaceae",
+  "gname": "Cercis canadensis L.",
+  "key": 5353583,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -14,5 +14,19 @@
   "title": "Scaly-naped pigeon",
   "rev": 1356203413,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Columbidae",
+  "gname": "Patagioenas squamosa (Bonnaterre, 1792)",
+  "key": 2495291,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Columbiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

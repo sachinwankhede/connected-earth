@@ -14,5 +14,18 @@
   "title": "Mekong giant catfish",
   "rev": 1380239590,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Pangasiidae",
+  "gname": "Pangasianodon gigas Chevey, 1931",
+  "key": 2340710,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Siluriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

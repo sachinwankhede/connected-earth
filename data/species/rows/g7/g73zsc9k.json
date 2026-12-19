@@ -14,5 +14,19 @@
   "title": "Uvularia grandiflora",
   "rev": 1354927949,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Colchicaceae",
+  "gname": "Uvularia grandiflora Sm.",
+  "key": 2740310,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Liliales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

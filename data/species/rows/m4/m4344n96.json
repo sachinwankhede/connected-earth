@@ -14,5 +14,19 @@
   "title": "Lesser long-nosed bat",
   "rev": 1367401580,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Phyllostomidae",
+  "gname": "Leptonycteris yerbabuenae Martínez & Villa-R., 1940",
+  "key": 2433312,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Chiroptera",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

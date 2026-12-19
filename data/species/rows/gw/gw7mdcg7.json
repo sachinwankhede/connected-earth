@@ -16,5 +16,19 @@
   "title": "Ficus sycomorus",
   "rev": 1385823293,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Moraceae",
+  "gname": "Ficus sycomorus L.",
+  "key": 5361921,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Great bustard",
   "rev": 1389339921,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Otididae",
+  "gname": "Otis tarda Linnaeus, 1758",
+  "key": 2474921,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Otidiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

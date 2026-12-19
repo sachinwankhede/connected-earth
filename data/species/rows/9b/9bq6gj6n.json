@@ -14,5 +14,19 @@
   "title": "Eleocharis palustris",
   "rev": 1326841944,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Cyperaceae",
+  "gname": "Eleocharis palustris (L.) Roem. & Schult.",
+  "key": 2717002,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

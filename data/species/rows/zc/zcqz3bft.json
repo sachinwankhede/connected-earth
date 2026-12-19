@@ -14,5 +14,19 @@
   "title": "Geoffroy's spider monkey",
   "rev": 1376993792,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Atelidae",
+  "gname": "Ateles geoffroyi Kuhl, 1820",
+  "key": 2436643,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Primates",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Great roundleaf bat",
   "rev": 1348568633,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Hipposideridae",
+  "gname": "Hipposideros armiger (Hodgson, 1835)",
+  "key": 5218572,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Chiroptera",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

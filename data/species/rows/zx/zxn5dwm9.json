@@ -14,5 +14,18 @@
   "title": "Clouded monitor",
   "rev": 1383639994,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Varanidae",
+  "gname": "Varanus nebulosus (Gray, 1831)",
+  "key": 2470732,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

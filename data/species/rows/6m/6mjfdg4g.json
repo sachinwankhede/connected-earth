@@ -14,5 +14,19 @@
   "title": "Panthea virginarius",
   "rev": 1368940618,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Noctuidae",
+  "gname": "Panthea virginarius Grote, 1880",
+  "key": 1800024,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

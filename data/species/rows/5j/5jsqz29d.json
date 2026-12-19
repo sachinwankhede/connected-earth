@@ -14,5 +14,19 @@
   "title": "Halophila ovalis",
   "rev": 1358363112,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 98,
+  "family": "Hydrocharitaceae",
+  "gname": "Halophila ovalis (R.Br.) Hook.f.",
+  "key": 5329622,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Alismatales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

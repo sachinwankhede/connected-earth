@@ -15,5 +15,18 @@
   "title": "Clupeidae",
   "rev": 1390067638,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 96,
+  "family": "Clupeidae",
+  "gname": "Clupeidae",
+  "key": 7332,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Clupeiformes",
+  "phylum": "Chordata",
+  "rank": "FAMILY",
+  "src": "gbif"
  }
 }

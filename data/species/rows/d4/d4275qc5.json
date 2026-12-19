@@ -16,5 +16,19 @@
   "title": "Macrophthalmus",
   "rev": 1355031453,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Malacostraca",
+  "conf": 95,
+  "family": "Macrophthalmidae",
+  "gname": "Macrophthalmus Desmarest, 1823",
+  "key": 2221521,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Decapoda",
+  "phylum": "Arthropoda",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

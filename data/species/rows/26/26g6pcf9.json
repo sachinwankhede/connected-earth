@@ -9,5 +9,19 @@
  "sid": "26g6pcf9",
  "sk": "taxon",
  "src": "legacy",
- "was": "okapia-johnstoni"
+ "was": "okapia-johnstoni",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Giraffidae",
+  "gname": "Okapia johnstoni (P.L.Sclater, 1901)",
+  "key": 2441207,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

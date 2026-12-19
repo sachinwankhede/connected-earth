@@ -14,5 +14,19 @@
   "title": "Spiranthes lacera",
   "rev": 1162917463,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Orchidaceae",
+  "gname": "Spiranthes lacera (Raf.) Raf.",
+  "key": 2805526,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asparagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

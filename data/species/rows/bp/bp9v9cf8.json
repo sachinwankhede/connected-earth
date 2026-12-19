@@ -14,5 +14,19 @@
   "title": "Nemastylis geminiflora",
   "rev": 1299807752,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Iridaceae",
+  "gname": "Nemastylis geminiflora Nutt.",
+  "key": 2749612,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asparagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

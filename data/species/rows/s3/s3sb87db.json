@@ -14,5 +14,19 @@
   "title": "Llama",
   "rev": 1391460331,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Camelidae",
+  "gname": "Lama glama (Linnaeus, 1758)",
+  "key": 5220190,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

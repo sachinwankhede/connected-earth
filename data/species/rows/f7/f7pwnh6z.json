@@ -16,5 +16,19 @@
   "title": "Nothofagus crenata",
   "rev": 1361566668,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Nothofagaceae",
+  "gname": "Nothofagus crenata Steenis",
+  "key": 2874914,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

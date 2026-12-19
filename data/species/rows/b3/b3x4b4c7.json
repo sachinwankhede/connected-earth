@@ -14,5 +14,18 @@
   "title": "Bengal monitor",
   "rev": 1377186724,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Varanidae",
+  "gname": "Varanus bengalensis (Daudin, 1802)",
+  "key": 2470669,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

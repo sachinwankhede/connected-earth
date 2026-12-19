@@ -9,5 +9,19 @@
  "sid": "wcsvmj75",
  "sk": "taxon",
  "src": "legacy",
- "was": "puma-concolor"
+ "was": "puma-concolor",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Felidae",
+  "gname": "Puma concolor (Linnaeus, 1771)",
+  "key": 2435099,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

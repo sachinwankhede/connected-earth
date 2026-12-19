@@ -14,5 +14,19 @@
   "title": "Humpback whale",
   "rev": 1392135658,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Balaenopteridae",
+  "gname": "Megaptera novaeangliae (Borowski, 1781)",
+  "key": 5220086,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cetacea",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

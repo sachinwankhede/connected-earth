@@ -14,5 +14,19 @@
   "title": "Ampelopsis cordata",
   "rev": 1384667533,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Vitaceae",
+  "gname": "Ampelopsis cordata Michx.",
+  "key": 3039183,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Vitales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

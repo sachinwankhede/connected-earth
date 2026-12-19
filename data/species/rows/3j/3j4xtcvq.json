@@ -14,5 +14,19 @@
   "title": "Bourreria succulenta",
   "rev": 1328871848,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Ehretiaceae",
+  "gname": "Bourreria succulenta Jacq.",
+  "key": 2926102,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Boraginales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

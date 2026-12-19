@@ -14,5 +14,19 @@
   "title": "Euplexia benesimilis",
   "rev": 1188177410,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Noctuidae",
+  "gname": "Euplexia benesimilis McDunnough, 1922",
+  "key": 1776618,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

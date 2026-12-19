@@ -14,5 +14,19 @@
   "title": "Anthaxia inornata",
   "rev": 1334886384,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Buprestidae",
+  "gname": "Anthaxia inornata (Randall, 1838)",
+  "key": 6003610,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Coleoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

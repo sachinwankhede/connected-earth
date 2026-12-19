@@ -14,5 +14,19 @@
   "title": "Clematis terniflora",
   "rev": 1383275171,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Ranunculaceae",
+  "gname": "Clematis terniflora DC.",
+  "key": 3033546,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ranunculales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

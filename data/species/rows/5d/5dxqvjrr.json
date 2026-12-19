@@ -16,5 +16,19 @@
   "title": "Dendrobates tinctorius",
   "rev": 1380577798,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Amphibia",
+  "conf": 99,
+  "family": "Dendrobatidae",
+  "gname": "Dendrobates tinctorius (Cuvier, 1797)",
+  "key": 9724339,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Anura",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

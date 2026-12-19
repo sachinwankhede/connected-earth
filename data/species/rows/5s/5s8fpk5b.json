@@ -15,5 +15,19 @@
   "title": "Meconopsis horridula",
   "rev": 1365708157,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-07",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Papaveraceae",
+  "gname": "Meconopsis horridula Hook.fil. & Thomson",
+  "key": 8239441,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ranunculales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

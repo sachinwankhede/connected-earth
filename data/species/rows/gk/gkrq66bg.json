@@ -15,5 +15,18 @@
   "title": "Goatfish",
   "rev": 1365384705,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 96,
+  "family": "Mullidae",
+  "gname": "Mullidae",
+  "key": 4287,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "FAMILY",
+  "src": "gbif"
  }
 }

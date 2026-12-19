@@ -14,5 +14,19 @@
   "title": "Vespula maculifrons",
   "rev": 1368209878,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Vespidae",
+  "gname": "Vespula maculifrons (Buysson, 1905)",
+  "key": 1311693,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

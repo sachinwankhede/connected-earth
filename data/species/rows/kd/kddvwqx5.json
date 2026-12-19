@@ -16,5 +16,19 @@
   "title": "Halimeda opuntia",
   "rev": 1334735803,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Ulvophyceae",
+  "conf": 99,
+  "family": "Halimedaceae",
+  "gname": "Halimeda opuntia (L.) J.V.Lamour.",
+  "key": 2643260,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Bryopsidales",
+  "phylum": "Chlorophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

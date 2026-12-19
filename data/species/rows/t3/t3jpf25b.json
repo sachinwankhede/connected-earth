@@ -10,5 +10,17 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "collembola"
+ "was": "collembola",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Collembola",
+  "conf": 96,
+  "gname": "Collembola",
+  "key": 10713444,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Arthropoda",
+  "rank": "CLASS",
+  "src": "gbif"
+ }
 }

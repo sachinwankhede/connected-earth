@@ -14,5 +14,18 @@
   "title": "Chinook salmon",
   "rev": 1390411427,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Salmonidae",
+  "gname": "Oncorhynchus tshawytscha (Walbaum, 1792)",
+  "key": 5204024,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Salmoniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

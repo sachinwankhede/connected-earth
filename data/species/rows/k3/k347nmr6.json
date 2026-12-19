@@ -14,5 +14,19 @@
   "title": "Antheraea polyphemus",
   "rev": 1389035508,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Saturniidae",
+  "gname": "Antheraea polyphemus Cramer, 1775",
+  "key": 1866570,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

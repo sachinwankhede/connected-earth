@@ -16,5 +16,19 @@
   "title": "Sempervivum tectorum",
   "rev": 1371503669,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Crassulaceae",
+  "gname": "Sempervivum tectorum L.",
+  "key": 2985949,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Saxifragales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Elaeagnus umbellata",
   "rev": 1390115864,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Elaeagnaceae",
+  "gname": "Elaeagnus umbellata Thunb.",
+  "key": 3039267,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

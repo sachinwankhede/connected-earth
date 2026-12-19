@@ -14,5 +14,19 @@
   "title": "Thymelicus lineola",
   "rev": 1343384429,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Hesperiidae",
+  "gname": "Thymelicus lineola (Ochsenheimer, 1808)",
+  "key": 8133678,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

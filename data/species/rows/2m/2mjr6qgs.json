@@ -14,5 +14,19 @@
   "title": "Perideridia gairdneri",
   "rev": 1301170135,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Apiaceae",
+  "gname": "Perideridia gairdneri (Hook. & Arn.) Mathias",
+  "key": 3034543,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Apiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

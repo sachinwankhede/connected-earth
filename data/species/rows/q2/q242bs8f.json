@@ -14,5 +14,19 @@
   "title": "Stagmomantis carolina",
   "rev": 1375717437,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Mantidae",
+  "gname": "Stagmomantis carolina (Johansson, 1763)",
+  "key": 1404940,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Mantodea",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

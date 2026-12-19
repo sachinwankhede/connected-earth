@@ -16,5 +16,19 @@
   "title": "Goliath frog",
   "rev": 1388099156,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Amphibia",
+  "conf": 100,
+  "family": "Conrauidae",
+  "gname": "Conraua goliath (Boulenger, 1906)",
+  "key": 2428946,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Anura",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

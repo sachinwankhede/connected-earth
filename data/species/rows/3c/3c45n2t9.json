@@ -16,5 +16,19 @@
   "title": "Papilio hesperus",
   "rev": 1382925178,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Papilionidae",
+  "gname": "Papilio hesperus Westwood, 1843",
+  "key": 1937759,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

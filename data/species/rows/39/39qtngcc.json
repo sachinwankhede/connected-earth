@@ -14,5 +14,19 @@
   "title": "Calypte anna",
   "rev": 1379926079,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Trochilidae",
+  "gname": "Calypte anna (R.Lesson, 1829)",
+  "key": 2476674,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Apodiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

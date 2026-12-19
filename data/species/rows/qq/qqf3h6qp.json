@@ -10,5 +10,19 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "afruca",
- "stage": "pilot"
+ "stage": "pilot",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Malacostraca",
+  "conf": 96,
+  "family": "Ocypodidae",
+  "gname": "Afruca Crane, 1975",
+  "key": 4646705,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Decapoda",
+  "phylum": "Arthropoda",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

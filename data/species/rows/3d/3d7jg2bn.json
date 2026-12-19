@@ -16,5 +16,19 @@
   "title": "False killer whale",
   "rev": 1391469858,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Delphinidae",
+  "gname": "Pseudorca crassidens (Owen, 1846)",
+  "key": 2440440,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cetacea",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

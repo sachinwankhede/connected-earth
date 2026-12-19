@@ -16,5 +16,19 @@
   "title": "Acraea rangatana",
   "rev": 1305214879,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Nymphalidae",
+  "gname": "Acraea rangatana Eltringham, 1912",
+  "key": 5135873,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

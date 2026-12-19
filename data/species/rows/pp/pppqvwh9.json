@@ -14,5 +14,18 @@
   "title": "Walleye",
   "rev": 1388839123,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Percidae",
+  "gname": "Sander vitreus (Mitchill, 1818)",
+  "key": 2382172,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

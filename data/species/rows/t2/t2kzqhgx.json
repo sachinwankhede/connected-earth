@@ -14,5 +14,18 @@
   "title": "Acanthodactylus boskianus",
   "rev": 1355040101,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Lacertidae",
+  "gname": "Acanthodactylus boskianus (Daudin, 1802)",
+  "key": 5226727,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

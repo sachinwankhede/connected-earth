@@ -10,5 +10,19 @@
  "src": "legacy",
  "about": "Hydrilla (waterthyme) is a genus of aquatic plants, usually treated as containing just one species — Hydrilla verticillata, but some botanists divide it into several species.",
  "stage": "pilot",
- "was": "hydrilla"
+ "was": "hydrilla",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Liliopsida",
+  "conf": 96,
+  "family": "Hydrocharitaceae",
+  "gname": "Hydrilla Rich.",
+  "key": 2865997,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Alismatales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

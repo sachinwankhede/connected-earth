@@ -14,5 +14,19 @@
   "title": "Vitis rotundifolia",
   "rev": 1383417654,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Vitaceae",
+  "gname": "Vitis rotundifolia Michx.",
+  "key": 5372394,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Vitales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

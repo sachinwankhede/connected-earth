@@ -14,5 +14,19 @@
   "title": "Valgus canaliculatus",
   "rev": 1374451806,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Scarabaeidae",
+  "gname": "Valgus canaliculatus (Olivier, 1789)",
+  "key": 1082980,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Coleoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

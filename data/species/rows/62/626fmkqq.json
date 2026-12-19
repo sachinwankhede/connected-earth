@@ -14,5 +14,19 @@
   "title": "Andrena erigeniae",
   "rev": 1009098496,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Andrenidae",
+  "gname": "Andrena erigeniae Robertson, 1891",
+  "key": 1358106,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

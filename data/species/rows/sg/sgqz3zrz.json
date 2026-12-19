@@ -16,5 +16,19 @@
   "title": "Ficus americana",
   "rev": 1372949264,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Moraceae",
+  "gname": "Ficus americana Aubl.",
+  "key": 5361926,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

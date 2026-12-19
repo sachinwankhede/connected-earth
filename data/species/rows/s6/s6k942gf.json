@@ -15,5 +15,19 @@
   "title": "Agave lechuguilla",
   "rev": 1344979988,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Asparagaceae",
+  "gname": "Agave lechuguilla Torr.",
+  "key": 2766505,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asparagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Madagascan flying fox",
   "rev": 1381276314,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Pteropodidae",
+  "gname": "Pteropus rufus E.Geoffroy, 1803",
+  "key": 7697909,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Chiroptera",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

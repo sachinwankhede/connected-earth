@@ -16,5 +16,19 @@
   "title": "Papilio dardanus",
   "rev": 1387488643,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Insecta",
+  "conf": 97,
+  "family": "Papilionidae",
+  "gname": "Papilio dardanus Brown, 1776",
+  "key": 1937667,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

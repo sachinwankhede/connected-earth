@@ -14,5 +14,19 @@
   "title": "Ostrya virginiana",
   "rev": 1369454032,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Betulaceae",
+  "gname": "Ostrya virginiana (Mill.) K.Koch",
+  "key": 5332289,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

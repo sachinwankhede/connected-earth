@@ -14,5 +14,19 @@
   "title": "Etruscan shrew",
   "rev": 1380596530,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Soricidae",
+  "gname": "Suncus etruscus (Savi, 1822)",
+  "key": 2435506,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Soricomorpha",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -16,5 +16,18 @@
   "title": "Flathead catfish",
   "rev": 1390046392,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "conf": 100,
+  "family": "Ictaluridae",
+  "gname": "Pylodictis olivaris (Rafinesque, 1818)",
+  "key": 2341077,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Siluriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

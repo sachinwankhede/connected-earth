@@ -14,5 +14,19 @@
   "title": "Symphyotrichum campestre",
   "rev": 1306281172,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Asteraceae",
+  "gname": "Symphyotrichum campestre (Nutt.) G.L.Nesom",
+  "key": 3151654,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

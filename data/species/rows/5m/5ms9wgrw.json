@@ -15,5 +15,19 @@
   "title": "Baird's tapir",
   "rev": 1390068059,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-17",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Tapiridae",
+  "gname": "Tapirella bairdii (Gill, 1865)",
+  "key": 8395500,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perissodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

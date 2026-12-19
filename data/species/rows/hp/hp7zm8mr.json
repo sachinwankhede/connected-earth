@@ -14,5 +14,19 @@
   "title": "Ondatra zibethicus",
   "rev": 1391317028,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cricetidae",
+  "gname": "Ondatra zibethicus (Linnaeus, 1766)",
+  "key": 5219858,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -16,5 +16,19 @@
   "title": "Irrawaddy dolphin",
   "rev": 1390724985,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Delphinidae",
+  "gname": "Orcaella brevirostris (Owen, 1866)",
+  "key": 2440460,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cetacea",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

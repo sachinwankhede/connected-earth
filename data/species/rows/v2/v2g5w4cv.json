@@ -10,5 +10,19 @@
  "sk": "taxon",
  "src": "legacy",
  "stage": "pilot",
- "was": "ascia"
+ "was": "ascia",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Insecta",
+  "conf": 95,
+  "family": "Pieridae",
+  "gname": "Ascia Scopoli, 1777",
+  "key": 1919305,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

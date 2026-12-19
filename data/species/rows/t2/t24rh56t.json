@@ -14,5 +14,19 @@
   "title": "Hexastylis arifolia",
   "rev": 1390340994,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Aristolochiaceae",
+  "gname": "Hexastylis arifolia (Michx.) Small",
+  "key": 5331104,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Piperales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

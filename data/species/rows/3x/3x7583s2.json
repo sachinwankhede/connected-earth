@@ -9,5 +9,19 @@
  "sid": "3x7583s2",
  "sk": "taxon",
  "src": "legacy",
- "was": "turdus-merula"
+ "was": "turdus-merula",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Turdidae",
+  "gname": "Turdus merula Linnaeus, 1758",
+  "key": 2490719,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

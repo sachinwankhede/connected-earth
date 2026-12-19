@@ -16,5 +16,19 @@
   "title": "Macrotermes",
   "rev": 1355674382,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Insecta",
+  "conf": 96,
+  "family": "Termitidae",
+  "gname": "Macrotermes Holmgren, 1909",
+  "key": 4803134,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Blattodea",
+  "phylum": "Arthropoda",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

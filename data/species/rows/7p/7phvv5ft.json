@@ -14,5 +14,19 @@
   "title": "Cat Ba langur",
   "rev": 1371447976,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Cercopithecidae",
+  "gname": "Trachypithecus poliocephalus (Trouessart, 1911)",
+  "key": 7262019,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Primates",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

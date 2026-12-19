@@ -14,5 +14,19 @@
   "title": "Acanthosicyos horridus",
   "rev": 1291856635,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Cucurbitaceae",
+  "gname": "Acanthosicyos horridus Welw.",
+  "key": 8327014,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Cucurbitales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

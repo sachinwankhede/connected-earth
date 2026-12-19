@@ -15,5 +15,18 @@
   "title": "Wrasse",
   "rev": 1385846849,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 96,
+  "family": "Labridae",
+  "gname": "Labridae",
+  "key": 8535,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "FAMILY",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Lobelia kalmii",
   "rev": 1314894340,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Campanulaceae",
+  "gname": "Lobelia kalmii L.",
+  "key": 5408030,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

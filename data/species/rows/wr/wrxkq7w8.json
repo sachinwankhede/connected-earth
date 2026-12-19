@@ -14,5 +14,19 @@
   "title": "Claytonia rosea",
   "rev": 1295812574,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Montiaceae",
+  "gname": "Claytonia rosea Rydb.",
+  "key": 3084756,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

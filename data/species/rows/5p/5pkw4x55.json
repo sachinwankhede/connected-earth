@@ -16,5 +16,19 @@
   "title": "Gymnopleurus",
   "rev": 1390474839,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Insecta",
+  "conf": 96,
+  "family": "Scarabaeidae",
+  "gname": "Gymnopleurus Illiger, 1803",
+  "key": 1088504,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Coleoptera",
+  "phylum": "Arthropoda",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

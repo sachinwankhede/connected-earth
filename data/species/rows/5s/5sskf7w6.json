@@ -14,5 +14,19 @@
   "title": "Symphoricarpos albus",
   "rev": 1391515195,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Caprifoliaceae",
+  "gname": "Symphoricarpos albus (L.) K.Koch",
+  "key": 8012439,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Dipsacales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

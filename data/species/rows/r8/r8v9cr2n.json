@@ -15,5 +15,18 @@
   "title": "Surgeonfish",
   "rev": 1378974818,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 96,
+  "family": "Acanthuridae",
+  "gname": "Acanthuridae",
+  "key": 4233,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "FAMILY",
+  "src": "gbif"
  }
 }

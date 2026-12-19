@@ -16,5 +16,19 @@
   "title": "Mercenaria mercenaria",
   "rev": 1391012417,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Bivalvia",
+  "conf": 100,
+  "family": "Veneridae",
+  "gname": "Mercenaria mercenaria (Linnaeus, 1758)",
+  "key": 2287668,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Venerida",
+  "phylum": "Mollusca",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -15,5 +15,19 @@
   "title": "Malayan tiger",
   "rev": 1386607039,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-25",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Felidae",
+  "gname": "Panthera tigris (Linnaeus, 1758)",
+  "key": 5219416,
+  "kingdom": "Animalia",
+  "match": "higher-rank",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

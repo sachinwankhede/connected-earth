@@ -14,5 +14,19 @@
   "title": "Angiopteris evecta",
   "rev": 1391349487,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Polypodiopsida",
+  "conf": 99,
+  "family": "Marattiaceae",
+  "gname": "Angiopteris evecta (G.Forst.) Hoffm.",
+  "key": 5274878,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Marattiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -9,5 +9,19 @@
  "sid": "n2c63kj8",
  "sk": "taxon",
  "src": "legacy",
- "was": "boloria-selene"
+ "was": "boloria-selene",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Nymphalidae",
+  "gname": "Boloria selene (Denis & Schiffermüller) , 1775",
+  "key": 1912325,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

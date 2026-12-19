@@ -15,5 +15,19 @@
   "title": "Pine Barrens tree frog",
   "rev": 1387989820,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Amphibia",
+  "conf": 100,
+  "family": "Hylidae",
+  "gname": "Dryophytes andersonii (Baird, 1854)",
+  "key": 10770209,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Anura",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

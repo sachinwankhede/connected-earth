@@ -14,5 +14,19 @@
   "title": "Stanleya pinnata",
   "rev": 1301306551,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Brassicaceae",
+  "gname": "Stanleya pinnata (Pursh) Britton",
+  "key": 5373733,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Brassicales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

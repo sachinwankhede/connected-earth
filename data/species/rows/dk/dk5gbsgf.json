@@ -16,5 +16,19 @@
   "title": "Ochotona roylii",
   "rev": 1370704165,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-08",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Ochotonidae",
+  "gname": "Ochotona roylii (Ogilby, 1839)",
+  "key": 2436952,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lagomorpha",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -16,5 +16,19 @@
   "title": "Turkestan ground jay",
   "rev": 1377314367,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Corvidae",
+  "gname": "Podoces panderi Fischer von Waldheim, 1821",
+  "key": 5229500,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

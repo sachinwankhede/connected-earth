@@ -15,5 +15,18 @@
   "title": "Ficus nervosa",
   "rev": 1373487297,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "family": "Moraceae",
+  "gname": "Ficus nervosa B.Heyne ex Roth",
+  "key": 7262544,
+  "kingdom": "Plantae",
+  "match": "name-search",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

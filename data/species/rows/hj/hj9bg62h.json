@@ -15,5 +15,19 @@
   "title": "Betula",
   "rev": 1375245290,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "conf": 95,
+  "family": "Betulaceae",
+  "gname": "Betula L.",
+  "key": 2875008,
+  "kingdom": "Plantae",
+  "match": "higher-rank",
+  "order": "Fagales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

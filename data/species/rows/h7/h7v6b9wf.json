@@ -14,5 +14,19 @@
   "title": "Haploa lecontei",
   "rev": 1354293117,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Erebidae",
+  "gname": "Haploa lecontei Guérin-Méneville, 1844",
+  "key": 11713970,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

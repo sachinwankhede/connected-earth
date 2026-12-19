@@ -14,5 +14,18 @@
   "title": "Grass snake",
   "rev": 1389677817,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Colubridae",
+  "gname": "Natrix natrix (Linnaeus, 1758)",
+  "key": 6161347,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

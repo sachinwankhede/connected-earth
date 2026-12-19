@@ -14,5 +14,19 @@
   "title": "Echinocereus reichenbachii",
   "rev": 1388425305,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Cactaceae",
+  "gname": "Echinocereus reichenbachii (Terscheck) F.Haage ex Britton & Rose",
+  "key": 7939246,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

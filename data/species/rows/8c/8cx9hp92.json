@@ -15,5 +15,18 @@
   "title": "Aldabra giant tortoise",
   "rev": 1390479109,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Testudines",
+  "conf": 100,
+  "family": "Testudinidae",
+  "gname": "Aldabrachelys gigantea (Schweigger, 1812)",
+  "key": 7696021,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Taraxacum officinale",
   "rev": 1371025491,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Asteraceae",
+  "gname": "Taraxacum officinale Weber ex F.H.Wigg.",
+  "key": 5394163,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

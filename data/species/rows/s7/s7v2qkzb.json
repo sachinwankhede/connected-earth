@@ -14,5 +14,19 @@
   "title": "Lytta magister",
   "rev": 1254549633,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Meloidae",
+  "gname": "Lytta magister Horn, 1870",
+  "key": 1046562,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Coleoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

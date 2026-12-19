@@ -14,5 +14,19 @@
   "title": "Olethreutes appendiceum",
   "rev": 1354270446,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Tortricidae",
+  "gname": "Olethreutes appendiceum (Zeller, 1875)",
+  "key": 1742198,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

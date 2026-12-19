@@ -14,5 +14,19 @@
   "title": "Pyrenean desman",
   "rev": 1381276322,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Talpidae",
+  "gname": "Galemys pyrenaicus (É.Geoffroy Saint-Hilaire, 1811)",
+  "key": 5219516,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Soricomorpha",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

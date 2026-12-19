@@ -14,5 +14,19 @@
   "title": "Spanish imperial eagle",
   "rev": 1381750398,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Accipitridae",
+  "gname": "Aquila adalberti C.L.Brehm, 1861",
+  "key": 2480510,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Accipitriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

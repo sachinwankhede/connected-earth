@@ -15,5 +15,19 @@
   "title": "Castanopsis",
   "rev": 1347836228,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 94,
+  "family": "Fagaceae",
+  "gname": "Castanopsis (D.Don) Spach",
+  "key": 2881728,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fagales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

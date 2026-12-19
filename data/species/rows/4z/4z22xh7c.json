@@ -14,5 +14,19 @@
   "title": "Fejervarya limnocharis",
   "rev": 1358053956,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Amphibia",
+  "conf": 100,
+  "family": "Dicroglossidae",
+  "gname": "Fejervarya limnocharis (Gravenhorst, 1829)",
+  "key": 2430396,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Anura",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

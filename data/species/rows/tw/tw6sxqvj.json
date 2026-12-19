@@ -15,5 +15,19 @@
   "title": "Nereocystis",
   "rev": 1382187546,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Phaeophyceae",
+  "conf": 94,
+  "family": "Laminariaceae",
+  "gname": "Nereocystis Postels & Ruprecht, 1840",
+  "key": 3195802,
+  "kingdom": "Chromista",
+  "match": "exact",
+  "order": "Laminariales",
+  "phylum": "Ochrophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

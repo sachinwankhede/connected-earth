@@ -16,5 +16,19 @@
   "title": "Cylindropuntia echinocarpa",
   "rev": 1331187772,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Cactaceae",
+  "gname": "Cylindropuntia echinocarpa (Engelm. & J.M.Bigelow) F.M.Knuth",
+  "key": 3952975,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

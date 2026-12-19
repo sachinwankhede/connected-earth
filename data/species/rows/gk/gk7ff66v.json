@@ -14,5 +14,19 @@
   "title": "Acer glabrum",
   "rev": 1383068162,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Sapindaceae",
+  "gname": "Acer glabrum Torr.",
+  "key": 3189864,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Sapindales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

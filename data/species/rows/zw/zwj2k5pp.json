@@ -14,5 +14,19 @@
   "title": "Ictidomys tridecemlineatus",
   "rev": 1391125826,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Sciuridae",
+  "gname": "Ictidomys tridecemlineatus (Mitchill, 1821)",
+  "key": 7994322,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

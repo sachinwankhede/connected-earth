@@ -14,5 +14,18 @@
   "title": "Trioceros johnstoni",
   "rev": 1354944747,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Chamaeleonidae",
+  "gname": "Trioceros johnstoni (Boulenger, 1901)",
+  "key": 8029174,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

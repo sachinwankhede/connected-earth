@@ -15,5 +15,19 @@
   "title": "Erigeron multiradiatus",
   "rev": 1129794916,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-07",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Asteraceae",
+  "gname": "Erigeron multiradiatus (Lindl. ex DC.) Benth.",
+  "key": 7880983,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

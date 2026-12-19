@@ -14,5 +14,18 @@
   "title": "West African crocodile",
   "rev": 1388094669,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Crocodylia",
+  "conf": 100,
+  "family": "Crocodylidae",
+  "gname": "Crocodylus suchus Geoffroy Saint-Hilaire, 1807",
+  "key": 7852834,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

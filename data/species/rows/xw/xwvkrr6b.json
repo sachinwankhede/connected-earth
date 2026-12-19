@@ -14,5 +14,19 @@
   "title": "Augochloropsis viridula",
   "rev": 1390342129,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Halictidae",
+  "gname": "Augochloropsis viridula (Smith, 1853)",
+  "key": 11518286,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

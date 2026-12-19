@@ -15,5 +15,19 @@
   "title": "Boodie",
   "rev": 1372440318,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Potoroidae",
+  "gname": "Bettongia lesueur (Quoy & Gaimard, 1824)",
+  "key": 2440023,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Diprotodontia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

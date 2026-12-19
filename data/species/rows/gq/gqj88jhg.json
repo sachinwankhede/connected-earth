@@ -16,5 +16,19 @@
   "title": "Aulacoseira",
   "rev": 1381319930,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Bacillariophyceae",
+  "conf": 94,
+  "family": "Aulacoseiraceae",
+  "gname": "Aulacoseira G.H.K.Thwaites, 1848",
+  "key": 3191984,
+  "kingdom": "Chromista",
+  "match": "exact",
+  "order": "Aulacoseirales",
+  "phylum": "Ochrophyta",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

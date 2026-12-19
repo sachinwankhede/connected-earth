@@ -9,5 +9,19 @@
  "sk": "taxon",
  "src": "legacy",
  "about": "Picea rubens, commonly known as red spruce, is a species of spruce native to eastern North America, ranging from Nova Scotia to eastern Quebec and south-eastern Ontario, and south through the…",
- "was": "picea-rubens"
+ "was": "picea-rubens",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Pinopsida",
+  "conf": 99,
+  "family": "Pinaceae",
+  "gname": "Picea rubens Sarg.",
+  "key": 5284717,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Pinales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

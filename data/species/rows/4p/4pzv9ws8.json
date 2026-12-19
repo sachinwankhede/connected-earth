@@ -14,5 +14,18 @@
   "title": "Radiated tortoise",
   "rev": 1380410450,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Testudines",
+  "conf": 100,
+  "family": "Testudinidae",
+  "gname": "Astrochelys radiata (Shaw, 1802)",
+  "key": 2441666,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

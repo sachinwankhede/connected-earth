@@ -14,5 +14,19 @@
   "title": "Cardisoma carnifex",
   "rev": 1375390018,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Malacostraca",
+  "conf": 100,
+  "family": "Gecarcinidae",
+  "gname": "Cardisoma carnifex (Herbst, 1796)",
+  "key": 4382787,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Decapoda",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

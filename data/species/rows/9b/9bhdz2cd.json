@@ -14,5 +14,19 @@
   "title": "Western king prawn",
   "rev": 1389257199,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Malacostraca",
+  "conf": 100,
+  "family": "Penaeidae",
+  "gname": "Penaeus latisulcatus Kishinouye, 1896",
+  "key": 8157296,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Decapoda",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

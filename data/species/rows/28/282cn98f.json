@@ -14,5 +14,19 @@
   "title": "Diplolepis spinosa",
   "rev": 1360649189,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Cynipidae",
+  "gname": "Diplolepis spinosa",
+  "key": 9837651,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

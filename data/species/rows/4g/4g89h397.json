@@ -16,5 +16,19 @@
   "title": "Bengal florican",
   "rev": 1388117391,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 99,
+  "family": "Otididae",
+  "gname": "Houbaropsis bengalensis (Gmelin, 1789)",
+  "key": 2474855,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Otidiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

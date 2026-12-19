@@ -14,5 +14,19 @@
   "title": "Phoradendron californicum",
   "rev": 1377160903,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Viscaceae",
+  "gname": "Phoradendron californicum Nutt.",
+  "key": 2889868,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Santalales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

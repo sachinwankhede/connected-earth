@@ -14,5 +14,19 @@
   "title": "Chimpanzee",
   "rev": 1392108352,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Hominidae",
+  "gname": "Pan troglodytes (Blumenbach, 1775)",
+  "key": 5219534,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Primates",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Celtis iguanaea",
   "rev": 1314378097,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Cannabaceae",
+  "gname": "Celtis iguanaea (Jacq.) Sarg.",
+  "key": 2984498,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

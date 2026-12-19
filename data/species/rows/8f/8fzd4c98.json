@@ -14,5 +14,19 @@
   "title": "Arilus cristatus",
   "rev": 1387506034,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Reduviidae",
+  "gname": "Arilus cristatus (Linnaeus, 1763)",
+  "key": 2008593,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hemiptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

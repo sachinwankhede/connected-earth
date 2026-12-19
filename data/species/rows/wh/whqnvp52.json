@@ -14,5 +14,19 @@
   "title": "Nymphaea alba",
   "rev": 1383612328,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Nymphaeaceae",
+  "gname": "Nymphaea alba L.",
+  "key": 2882437,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Nymphaeales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

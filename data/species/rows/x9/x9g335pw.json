@@ -14,5 +14,19 @@
   "title": "Mantis religiosa",
   "rev": 1387508295,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Mantidae",
+  "gname": "Mantis religiosa (Linne, 1758)",
+  "key": 6258028,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Mantodea",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

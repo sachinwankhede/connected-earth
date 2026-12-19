@@ -14,5 +14,19 @@
   "title": "Hesperiphona vespertina",
   "rev": 1378343348,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Fringillidae",
+  "gname": "Hesperiphona vespertina (W.Cooper, 1825)",
+  "key": 2494324,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

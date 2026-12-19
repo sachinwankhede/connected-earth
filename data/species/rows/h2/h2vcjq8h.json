@@ -16,5 +16,19 @@
   "title": "Cyathea arborea",
   "rev": 1306378444,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Polypodiopsida",
+  "conf": 99,
+  "family": "Cyatheaceae",
+  "gname": "Cyathea arborea (L.) Sm.",
+  "key": 2650280,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Cyatheales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

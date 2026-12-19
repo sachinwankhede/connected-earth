@@ -14,5 +14,19 @@
   "title": "Whale shark",
   "rev": 1390324759,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Elasmobranchii",
+  "conf": 100,
+  "family": "Rhincodontidae",
+  "gname": "Rhincodon typus Smith, 1828",
+  "key": 2417522,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Orectolobiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

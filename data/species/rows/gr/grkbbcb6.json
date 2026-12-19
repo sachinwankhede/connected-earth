@@ -14,5 +14,19 @@
   "title": "Common frog",
   "rev": 1371074037,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Amphibia",
+  "conf": 100,
+  "family": "Ranidae",
+  "gname": "Rana temporaria Linnaeus, 1758",
+  "key": 2426805,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Anura",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

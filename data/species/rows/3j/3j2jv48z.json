@@ -14,5 +14,19 @@
   "title": "Solidago auriculata",
   "rev": 1283342494,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Asteraceae",
+  "gname": "Solidago auriculata Shuttlew. ex S.F.Blake",
+  "key": 5388917,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

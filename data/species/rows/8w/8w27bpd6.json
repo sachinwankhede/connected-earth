@@ -14,5 +14,19 @@
   "title": "Kerodon rupestris",
   "rev": 1374486469,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Caviidae",
+  "gname": "Kerodon rupestris (Wied-Neuwied, 1820)",
+  "key": 2437616,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Arundinaria gigantea",
   "rev": 1391857961,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Poaceae",
+  "gname": "Arundinaria gigantea (Walter) Muhl.",
+  "key": 2705964,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

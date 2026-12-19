@@ -14,5 +14,19 @@
   "title": "Lysimachia borealis",
   "rev": 1379751620,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Primulaceae",
+  "gname": "Lysimachia borealis (Raf.) U.Manns & Anderb.",
+  "key": 7983163,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ericales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

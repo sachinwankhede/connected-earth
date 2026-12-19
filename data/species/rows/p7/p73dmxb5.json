@@ -14,5 +14,19 @@
   "title": "Tropidacris cristata",
   "rev": 1387514934,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Romaleidae",
+  "gname": "Tropidacris cristata (Linnaeus, 1758)",
+  "key": 1715295,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Orthoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

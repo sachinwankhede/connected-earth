@@ -14,5 +14,19 @@
   "title": "Verbena bracteata",
   "rev": 1376539731,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Verbenaceae",
+  "gname": "Verbena bracteata Cav. ex Lag. & Rodr.",
+  "key": 2925532,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

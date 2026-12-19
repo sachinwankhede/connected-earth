@@ -10,5 +10,19 @@
  "src": "legacy",
  "about": "Matteuccia is a genus of ferns with one species: Matteuccia struthiopteris.",
  "stage": "pilot",
- "was": "matteuccia"
+ "was": "matteuccia",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Polypodiopsida",
+  "conf": 94,
+  "family": "Onocleaceae",
+  "gname": "Matteuccia Tod.",
+  "key": 2650998,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Polypodiales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

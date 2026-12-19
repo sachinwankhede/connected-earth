@@ -10,5 +10,19 @@
  "src": "legacy",
  "about": "Cingilia is a monotypic genus of moth in the family Geometridae erected by Francis Walker in 1862.",
  "stage": "pilot",
- "was": "cingilia"
+ "was": "cingilia",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Insecta",
+  "conf": 96,
+  "family": "Geometridae",
+  "gname": "Cingilia Walker, 1862",
+  "key": 1957436,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

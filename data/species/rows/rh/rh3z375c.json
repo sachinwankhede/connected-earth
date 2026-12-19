@@ -14,5 +14,19 @@
   "title": "Crangon crangon",
   "rev": 1387639271,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Malacostraca",
+  "conf": 100,
+  "family": "Crangonidae",
+  "gname": "Crangon crangon (Linnaeus, 1758)",
+  "key": 2222188,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Decapoda",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

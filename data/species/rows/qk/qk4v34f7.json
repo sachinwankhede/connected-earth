@@ -14,5 +14,19 @@
   "title": "Vireo griseus",
   "rev": 1390923808,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Vireonidae",
+  "gname": "Vireo griseus (Boddaert, 1783)",
+  "key": 2487413,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -14,5 +14,19 @@
   "title": "Crambus agitatellus",
   "rev": 1372067806,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Crambidae",
+  "gname": "Crambus agitatellus Clemens, 1860",
+  "key": 1880083,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

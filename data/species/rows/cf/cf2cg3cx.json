@@ -14,5 +14,19 @@
   "title": "Crown-of-thorns starfish",
   "rev": 1389485634,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Asteroidea",
+  "conf": 100,
+  "family": "Acanthasteridae",
+  "gname": "Acanthaster planci (Linnaeus, 1758)",
+  "key": 2271208,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Valvatida",
+  "phylum": "Echinodermata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

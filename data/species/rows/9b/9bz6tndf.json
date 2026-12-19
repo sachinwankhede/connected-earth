@@ -14,5 +14,19 @@
   "title": "Analeptura lineola",
   "rev": 1353569921,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Cerambycidae",
+  "gname": "Analeptura lineola (Say, 1824)",
+  "key": 1160514,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Coleoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

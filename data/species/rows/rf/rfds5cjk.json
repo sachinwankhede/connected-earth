@@ -14,5 +14,18 @@
   "title": "Morafka's desert tortoise",
   "rev": 1374567013,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Testudines",
+  "conf": 100,
+  "family": "Testudinidae",
+  "gname": "Gopherus morafkai Murphy, Berry, Edwards, Leviton, Lathrop & Riedle, 2011",
+  "key": 7704598,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

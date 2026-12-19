@@ -14,5 +14,18 @@
   "title": "African striped skink",
   "rev": 1364769911,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Scincidae",
+  "gname": "Trachylepis striata (Peters, 1844)",
+  "key": 5225433,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

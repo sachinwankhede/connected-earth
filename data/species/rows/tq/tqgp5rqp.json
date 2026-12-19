@@ -16,5 +16,19 @@
   "title": "Nepenthes rajah",
   "rev": 1385978215,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Nepenthaceae",
+  "gname": "Nepenthes rajah Hook.fil.",
+  "key": 3702163,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

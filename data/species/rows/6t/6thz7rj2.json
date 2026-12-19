@@ -10,5 +10,19 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "acraea",
- "stage": "pilot"
+ "stage": "pilot",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 95,
+  "family": "Nymphalidae",
+  "gname": "Acraea Fabricius, 1807",
+  "key": 1915529,
+  "kingdom": "Animalia",
+  "match": "higher-rank",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

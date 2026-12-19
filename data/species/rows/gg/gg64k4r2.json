@@ -15,5 +15,19 @@
   "title": "Astragalus lentiginosus",
   "rev": 1337417396,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-07",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Fabaceae",
+  "gname": "Astragalus lentiginosus Douglas ex Hook.",
+  "key": 5344810,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

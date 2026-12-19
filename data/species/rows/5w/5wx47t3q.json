@@ -14,5 +14,19 @@
   "title": "Tiarella trifoliata",
   "rev": 1378432541,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Saxifragaceae",
+  "gname": "Tiarella trifoliata L.",
+  "key": 5371609,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Saxifragales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

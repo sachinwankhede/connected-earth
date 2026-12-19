@@ -14,5 +14,19 @@
   "title": "Coconut crab",
   "rev": 1391318575,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Malacostraca",
+  "conf": 100,
+  "family": "Coenobitidae",
+  "gname": "Birgus latro (Linnaeus, 1767)",
+  "key": 4311512,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Decapoda",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

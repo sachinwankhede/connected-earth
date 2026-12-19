@@ -10,5 +10,19 @@
  "src": "legacy",
  "about": "Calla is a genus of flowering plant in the family Araceae, containing the single species Calla palustris (bog arum, marsh calla, wild calla, squaw claw, and water-arum).",
  "stage": "pilot",
- "was": "calla"
+ "was": "calla",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Liliopsida",
+  "conf": 94,
+  "family": "Araceae",
+  "gname": "Calla L.",
+  "key": 2869100,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Alismatales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

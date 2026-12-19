@@ -16,5 +16,19 @@
   "title": "Rhododendron ericoides",
   "rev": 1366052640,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-14",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Ericaceae",
+  "gname": "Rhododendron ericoides H.Low ex Hook.fil.",
+  "key": 4936849,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ericales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

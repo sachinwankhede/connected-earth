@@ -15,5 +15,19 @@
   "title": "Gymnoschoenus sphaerocephalus",
   "rev": 1277747699,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 98,
+  "family": "Cyperaceae",
+  "gname": "Gymnoschoenus sphaerocephalus (R.Br.) Hook.f.",
+  "key": 2710856,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

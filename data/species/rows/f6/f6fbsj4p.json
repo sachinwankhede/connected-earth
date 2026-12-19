@@ -16,5 +16,19 @@
   "title": "Heritiera fomes",
   "rev": 1370996853,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Malvaceae",
+  "gname": "Heritiera fomes Banks",
+  "key": 11005100,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malvales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

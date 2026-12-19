@@ -15,5 +15,19 @@
   "title": "Southern muriqui",
   "rev": 1356900282,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Atelidae",
+  "gname": "Brachyteles arachnoides (É.Geoffroy Saint-Hilaire, 1806)",
+  "key": 2436666,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Primates",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

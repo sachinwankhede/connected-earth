@@ -15,5 +15,19 @@
   "title": "Abies religiosa",
   "rev": 1344978931,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Pinopsida",
+  "conf": 97,
+  "family": "Pinaceae",
+  "gname": "Abies religiosa (Kunth) Schltdl. & Cham.",
+  "key": 2685527,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Pinales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

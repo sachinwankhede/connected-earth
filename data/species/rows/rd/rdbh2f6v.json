@@ -14,5 +14,19 @@
   "title": "Scalloped hammerhead",
   "rev": 1384375333,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Elasmobranchii",
+  "conf": 100,
+  "family": "Sphyrnidae",
+  "gname": "Sphyrna lewini (Griffith & Smith, 1834)",
+  "key": 2418789,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carcharhiniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

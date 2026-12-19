@@ -16,5 +16,19 @@
   "title": "Sooty tern",
   "rev": 1386484397,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Laridae",
+  "gname": "Onychoprion fuscatus (Linnaeus, 1766)",
+  "key": 5789284,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Charadriiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

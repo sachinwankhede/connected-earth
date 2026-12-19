@@ -16,5 +16,19 @@
   "title": "Collared lory",
   "rev": 1385330479,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Psittacidae",
+  "gname": "Phigys solitarius (Suckow, 1800)",
+  "key": 2479295,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Psittaciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

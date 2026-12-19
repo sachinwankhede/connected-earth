@@ -14,5 +14,19 @@
   "title": "Sarracenia flava",
   "rev": 1381821295,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Sarraceniaceae",
+  "gname": "Sarracenia flava L.",
+  "key": 5421391,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ericales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

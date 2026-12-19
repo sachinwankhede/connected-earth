@@ -14,5 +14,18 @@
   "title": "Green anaconda",
   "rev": 1390020360,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Boidae",
+  "gname": "Eunectes murinus (Linnaeus, 1758)",
+  "key": 5225712,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

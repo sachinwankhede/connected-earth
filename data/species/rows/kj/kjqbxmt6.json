@@ -15,5 +15,18 @@
   "title": "American alligator",
   "rev": 1391408908,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Crocodylia",
+  "conf": 100,
+  "family": "Alligatoridae",
+  "gname": "Alligator mississippiensis (Daudin, 1801)",
+  "key": 2441370,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

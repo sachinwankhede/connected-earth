@@ -10,5 +10,19 @@
  "src": "legacy",
  "about": "Nandina domestica ( nan-DEE-nə) commonly known as nandina, heavenly bamboo or sacred bamboo, is a species of flowering plant in the family Berberidaceae, native to eastern Asia from the Himalayas to…",
  "stage": "pilot",
- "was": "nandina"
+ "was": "nandina",
+ "tax": {
+  "at": "2026-12-13",
+  "class": "Magnoliopsida",
+  "conf": 96,
+  "family": "Berberidaceae",
+  "gname": "Nandina Thunb.",
+  "key": 3033891,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ranunculales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

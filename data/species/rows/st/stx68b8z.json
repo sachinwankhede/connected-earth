@@ -14,5 +14,19 @@
   "title": "Orgyia pseudotsugata",
   "rev": 1297847063,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Erebidae",
+  "gname": "Orgyia pseudotsugata McDunnough, 1921",
+  "key": 8720118,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

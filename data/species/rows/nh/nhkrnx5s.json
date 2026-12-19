@@ -14,5 +14,19 @@
   "title": "Melaleuca viridiflora",
   "rev": 1387785262,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Myrtaceae",
+  "gname": "Melaleuca viridiflora Sol. ex Gaertn.",
+  "key": 5416109,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Myrtales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

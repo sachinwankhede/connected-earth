@@ -9,5 +9,19 @@
  "sid": "c4w2jtzj",
  "sk": "taxon",
  "src": "legacy",
- "was": "cornus-mas"
+ "was": "cornus-mas",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Cornaceae",
+  "gname": "Cornus mas L.",
+  "key": 3082263,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Cornales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

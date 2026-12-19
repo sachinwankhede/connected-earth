@@ -14,5 +14,19 @@
   "title": "Calanus finmarchicus",
   "rev": 1361405082,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Copepoda",
+  "conf": 100,
+  "family": "Calanidae",
+  "gname": "Calanus finmarchicus (Gunnerus, 1770)",
+  "key": 5166399,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Calanoida",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

@@ -15,5 +15,19 @@
   "title": "Dunaliella salina",
   "rev": 1381638620,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Chlorophyceae",
+  "conf": 99,
+  "family": "Dunaliellaceae",
+  "gname": "Dunaliella salina (Dunal) Teodoresco, 1905",
+  "key": 2687984,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Volvocales",
+  "phylum": "Chlorophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

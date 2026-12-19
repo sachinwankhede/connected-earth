@@ -14,5 +14,18 @@
   "title": "Crotalus viridis",
   "rev": 1375883949,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Viperidae",
+  "gname": "Crotalus viridis Rafinesque, 1818",
+  "key": 8945077,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

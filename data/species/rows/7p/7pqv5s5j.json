@@ -14,5 +14,19 @@
   "title": "Socotra sunbird",
   "rev": 1379847843,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Nectariniidae",
+  "gname": "Chalcomitra balfouri (P.L.Sclater & Hartlaub, 1881)",
+  "key": 6088735,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

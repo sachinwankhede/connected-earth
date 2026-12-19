@@ -14,5 +14,18 @@
   "title": "Great Lakes bush viper",
   "rev": 1354645913,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Viperidae",
+  "gname": "Atheris nitschei Tornier, 1902",
+  "key": 2443778,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

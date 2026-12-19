@@ -15,5 +15,18 @@
   "title": "Alewife (fish)",
   "rev": 1386870702,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Clupeidae",
+  "gname": "Alosa pseudoharengus (Wilson, 1811)",
+  "key": 2412740,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Clupeiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

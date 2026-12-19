@@ -14,5 +14,18 @@
   "title": "Crotalus triseriatus",
   "rev": 1385833736,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 99,
+  "family": "Viperidae",
+  "gname": "Crotalus triseriatus Wagler, 1830",
+  "key": 2444358,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

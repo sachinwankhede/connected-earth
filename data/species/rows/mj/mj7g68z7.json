@@ -10,5 +10,19 @@
  "sid": "mj7g68z7",
  "sk": "taxon",
  "src": "legacy",
- "was": "euphausia-superba"
+ "was": "euphausia-superba",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Malacostraca",
+  "conf": 100,
+  "family": "Euphausiidae",
+  "gname": "Euphausia superba Dana, 1850",
+  "key": 2228010,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Euphausiacea",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

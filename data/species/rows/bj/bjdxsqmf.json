@@ -16,5 +16,19 @@
   "title": "Psaltoda",
   "rev": 1308091496,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Insecta",
+  "conf": 96,
+  "family": "Cicadidae",
+  "gname": "Psaltoda Stål, 1861",
+  "key": 4778395,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hemiptera",
+  "phylum": "Arthropoda",
+  "rank": "GENUS",
+  "src": "gbif"
  }
 }

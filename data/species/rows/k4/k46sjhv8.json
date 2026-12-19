@@ -14,5 +14,19 @@
   "title": "Mysis diluviana",
   "rev": 1262055633,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Malacostraca",
+  "conf": 100,
+  "family": "Mysidae",
+  "gname": "Mysis diluviana Audzijonyte & Väinölä, 2005",
+  "key": 5864037,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Mysida",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }

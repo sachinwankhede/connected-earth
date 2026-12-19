@@ -16,5 +16,19 @@
   "title": "King vulture",
   "rev": 1386478672,
   "at": "2026-12-18"
+ },
+ "tax": {
+  "at": "2026-12-12",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Cathartidae",
+  "gname": "Sarcoramphus papa (Linnaeus, 1758)",
+  "key": 2481923,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Accipitriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
  }
 }
