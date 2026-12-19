@@ -34,5 +34,10 @@
   "c": "EN",
   "q": "Q133006",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Asian_elephant",
+  "at": "2026-12-19"
  }
 }

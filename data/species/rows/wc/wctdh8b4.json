@@ -34,5 +34,10 @@
   "c": "CR",
   "q": "Q191129",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Sumatran_tiger",
+  "at": "2026-12-19"
  }
 }

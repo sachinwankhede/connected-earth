@@ -32,5 +32,10 @@
  "cons": {
   "c": "LC",
   "q": "Q10758828"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/North_American_porcupine",
+  "at": "2026-12-19"
  }
 }

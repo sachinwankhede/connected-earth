@@ -26,5 +26,10 @@
  "cons": {
   "none": true,
   "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Springtail",
+  "at": "2026-12-19"
  }
 }

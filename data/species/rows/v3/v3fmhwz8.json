@@ -33,5 +33,10 @@
   "c": "LC",
   "q": "Q5709993",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "gbif",
+  "link": "https://www.gbif.org/species/2738130",
+  "at": "2026-12-19"
  }
 }

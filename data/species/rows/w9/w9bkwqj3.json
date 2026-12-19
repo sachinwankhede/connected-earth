@@ -34,5 +34,10 @@
   "c": "VU",
   "q": "Q18700",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Shoebill",
+  "at": "2026-12-19"
  }
 }

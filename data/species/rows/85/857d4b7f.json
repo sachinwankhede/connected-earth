@@ -33,5 +33,10 @@
  "cons": {
   "c": "VU",
   "q": "Q237286"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Arabian_oryx",
+  "at": "2026-12-19"
  }
 }

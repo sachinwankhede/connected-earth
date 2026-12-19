@@ -32,5 +32,10 @@
   "c": "CR",
   "q": "Q301089",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Kemp%27s_ridley_sea_turtle",
+  "at": "2026-12-19"
  }
 }

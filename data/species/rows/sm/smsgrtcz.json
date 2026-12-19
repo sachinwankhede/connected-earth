@@ -33,5 +33,10 @@
   "c": "NT",
   "q": "Q1010050",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "wikipedia-redirect",
+  "link": "https://en.wikipedia.org/w/index.php?title=Chestnut-leaved_oak&redirect=no",
+  "at": "2026-12-19"
  }
 }

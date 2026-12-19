@@ -33,5 +33,10 @@
  "cons": {
   "c": "EN",
   "q": "Q215997"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "link": "https://en.wikipedia.org/wiki/Baird%27s_tapir",
+  "at": "2026-12-19"
  }
 }
