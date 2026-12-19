@@ -8,5 +8,19 @@
  "about": "The lesser flamingo is a species of flamingo occurring in sub-Saharan Africa and western India. Birds are occasionally reported from farther north, but these are generally considered vagrants.",
  "sid": "phoeniconaias-minor",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Phoenicopteridae",
+  "gname": "Phoeniconaias minor (É.Geoffroy Saint-Hilaire, 1798)",
+  "key": 2481104,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Phoenicopteriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

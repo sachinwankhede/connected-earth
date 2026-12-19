@@ -8,5 +8,19 @@
  "about": "Coleogyne ramosissima or blackbrush, is a low lying, dark grayish-green, aromatic, spiny, perennial, soft wooded shrub, native to the deserts of the southwestern United States.",
  "sid": "coleogyne-ramosissima",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Rosaceae",
+  "gname": "Coleogyne ramosissima Torr.",
+  "key": 3032187,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

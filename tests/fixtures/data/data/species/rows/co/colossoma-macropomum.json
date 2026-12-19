@@ -8,5 +8,18 @@
  "about": "The tambaqui is a large species of freshwater fish in the family Serrasalmidae. It is native to tropical South America, but kept in aquaculture and introduced elsewhere.",
  "sid": "colossoma-macropomum",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Serrasalmidae",
+  "gname": "Colossoma macropomum (Cuvier, 1816)",
+  "key": 2353152,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Characiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

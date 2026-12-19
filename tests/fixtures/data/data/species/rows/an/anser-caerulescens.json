@@ -8,5 +8,19 @@
  "about": "The snow goose is a species of goose native to North America. Both white and dark morphs exist, the latter often known as blue goose.",
  "sid": "anser-caerulescens",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Anatidae",
+  "gname": "Anser caerulescens (Linnaeus, 1758)",
+  "key": 2498167,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Anseriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

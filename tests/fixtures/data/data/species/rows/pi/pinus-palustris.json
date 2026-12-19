@@ -8,5 +8,19 @@
  "about": "The longleaf pine is a species of conifer in the family Pinaceae, a pine native to the Southeastern United States, found along the coastal plain from East Texas to southern Virginia, extending into…",
  "sid": "pinus-palustris",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Pinopsida",
+  "conf": 99,
+  "family": "Pinaceae",
+  "gname": "Pinus palustris Mill.",
+  "key": 5285816,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Pinales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

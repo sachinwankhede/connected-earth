@@ -8,5 +8,18 @@
  "about": "The arapaima, pirarucu, or paiche is a large species of bonytongue in the genus Arapaima native to the Amazon and Essequibo basins of South America.",
  "sid": "arapaima-gigas",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 99,
+  "family": "Arapaimidae",
+  "gname": "Arapaima gigas (Schinz, 1822)",
+  "key": 5212877,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Osteoglossiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

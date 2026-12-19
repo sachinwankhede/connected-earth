@@ -8,5 +8,19 @@
  "about": "The collared peccary is a peccary, a species of artiodactyl (even-toed) mammal in the family Tayassuidae. It is the only extant member of the genus Dicotyles.",
  "sid": "pecari-tajacu",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Tayassuidae",
+  "gname": "Pecari tajacu (Linnaeus, 1758)",
+  "key": 2440995,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

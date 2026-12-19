@@ -8,5 +8,19 @@
  "about": "The cougar, also called puma, mountain lion, catamount, and panther, is a large small cat native to the Americas.",
  "sid": "puma-concolor",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Felidae",
+  "gname": "Puma concolor (Linnaeus, 1771)",
+  "key": 2435099,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

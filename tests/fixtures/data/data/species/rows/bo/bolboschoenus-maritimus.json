@@ -8,5 +8,19 @@
  "about": "Bolboschoenus maritimus is a species of flowering plant from family Cyperaceae.",
  "sid": "bolboschoenus-maritimus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Cyperaceae",
+  "gname": "Bolboschoenus maritimus (L.) Palla",
+  "key": 2718307,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

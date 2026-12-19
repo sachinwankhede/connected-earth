@@ -8,5 +8,19 @@
  "about": "Geranium richardsonii is a species of geranium known by the common name Richardson's geranium.",
  "sid": "geranium-richardsonii",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Geraniaceae",
+  "gname": "Geranium richardsonii Fisch. & Trautv.",
+  "key": 2890865,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Geraniales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

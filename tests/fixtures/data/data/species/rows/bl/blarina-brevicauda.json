@@ -8,5 +8,19 @@
  "about": "The northern short-tailed shrew is the largest shrew in the genus Blarina, and occurs in the northeastern region of North America.",
  "sid": "blarina-brevicauda",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Soricidae",
+  "gname": "Blarina brevicauda (Say, 1823)",
+  "key": 2435862,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Soricomorpha",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

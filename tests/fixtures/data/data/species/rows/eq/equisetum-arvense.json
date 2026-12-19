@@ -8,5 +8,19 @@
  "about": "Equisetum arvense, commonly known as field horsetail or common horsetail, is a species of vascular plant in the horsetail family Equisetaceae. Like all horsetails, it is a type of fern.",
  "sid": "equisetum-arvense",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Polypodiopsida",
+  "conf": 99,
+  "family": "Equisetaceae",
+  "gname": "Equisetum arvense L.",
+  "key": 7924597,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Equisetales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

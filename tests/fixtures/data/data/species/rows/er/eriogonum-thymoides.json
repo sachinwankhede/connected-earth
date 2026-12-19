@@ -8,5 +8,19 @@
  "about": "Eriogonum thymoides is a species of flowering plant in the buckwheat family known by the common name thymeleaf wild buckwheat, or simply thymeleaf buckwheat.",
  "sid": "eriogonum-thymoides",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Polygonaceae",
+  "gname": "Eriogonum thymoides Benth.",
+  "key": 2889660,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

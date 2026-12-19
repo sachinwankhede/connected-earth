@@ -8,5 +8,19 @@
  "about": "The grey red-backed vole or the grey-sided vole is a species of vole. An adult grey red-backed vole weighs 20-50 grams.",
  "sid": "myodes-rufocanus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cricetidae",
+  "gname": "Myodes rufocanus (Sundevall, 1846)",
+  "key": 5706769,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

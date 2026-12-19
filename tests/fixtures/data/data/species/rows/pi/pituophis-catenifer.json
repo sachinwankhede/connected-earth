@@ -8,5 +8,18 @@
  "about": "Pituophis catenifer, the gopher snake, is a species of nonvenomous colubrid snake endemic to North America. Nine subspecies are currently recognized.",
  "sid": "pituophis-catenifer",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Colubridae",
+  "gname": "Pituophis catenifer (Blainville, 1835)",
+  "key": 2453826,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

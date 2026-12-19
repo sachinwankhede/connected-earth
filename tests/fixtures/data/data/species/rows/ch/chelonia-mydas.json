@@ -8,5 +8,18 @@
  "about": "The green sea turtle, also known as the green turtle, black sea turtle, and Pacific green turtle, is a species of large sea turtle of the family Cheloniidae.",
  "sid": "chelonia-mydas",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Testudines",
+  "conf": 99,
+  "family": "Cheloniidae",
+  "gname": "Chelonia mydas (Linnaeus, 1758)",
+  "key": 2442225,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

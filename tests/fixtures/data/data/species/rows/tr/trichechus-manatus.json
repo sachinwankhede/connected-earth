@@ -8,5 +8,19 @@
  "about": "The West Indian manatee, also known as the North American manatee, is a large, aquatic mammal native to warm coastal areas of the Caribbean, from the Eastern United States to northern Brazil.",
  "sid": "trichechus-manatus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Trichechidae",
+  "gname": "Trichechus manatus Linnaeus, 1758",
+  "key": 2435296,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Sirenia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

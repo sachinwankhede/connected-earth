@@ -8,5 +8,19 @@
  "about": "The brown bear is a large bear native to Eurasia and North America.",
  "sid": "ursus-arctos",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Ursidae",
+  "gname": "Ursus arctos Linnaeus, 1758",
+  "key": 2433433,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

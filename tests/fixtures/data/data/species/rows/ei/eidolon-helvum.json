@@ -8,5 +8,19 @@
  "about": "The straw-coloured fruit bat is a large fruit bat that is the most widely distributed of all the African megabats.",
  "sid": "eidolon-helvum",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Pteropodidae",
+  "gname": "Eidolon helvum (Kerr, 1792)",
+  "key": 2432851,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Chiroptera",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -9,5 +9,19 @@
  "about": "The African bush elephant, also known as the African savanna elephant, is a species of elephant native to sub-Saharan Africa and the largest living terrestrial animal, with fully grown bulls reaching…",
  "sid": "loxodonta-africana",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Elephantidae",
+  "gname": "Loxodonta africana (Blumenbach, 1797)",
+  "key": 2435350,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Proboscidea",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

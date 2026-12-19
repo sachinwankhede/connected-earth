@@ -8,5 +8,19 @@
  "about": "The eastern deer mouse is a rodent native to eastern North America. It is a species of the genus Peromyscus, a closely related group of New World mice often called \"deermice\".",
  "sid": "peromyscus-maniculatus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cricetidae",
+  "gname": "Peromyscus maniculatus (Wagner, 1845)",
+  "key": 2437967,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

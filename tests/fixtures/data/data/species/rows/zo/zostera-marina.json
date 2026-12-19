@@ -8,5 +8,19 @@
  "about": "Zostera marina is a flowering vascular plant species as one of many kinds of seagrass, with this species known primarily by the English name of common eelgrass or eelgrass, with seawrack much less…",
  "sid": "zostera-marina",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 98,
+  "family": "Zosteraceae",
+  "gname": "Zostera marina L.",
+  "key": 2863967,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Alismatales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

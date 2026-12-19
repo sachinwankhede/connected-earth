@@ -8,5 +8,19 @@
  "about": "Farfantepenaeus duorarum is a species of marine penaeid shrimp found around Bermuda, along the east coast of the United States and in the Gulf of Mexico.",
  "sid": "farfantepenaeus-duorarum",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Malacostraca",
+  "conf": 100,
+  "family": "Penaeidae",
+  "gname": "Farfantepenaeus duorarum (Burkenroad, 1939)",
+  "key": 2223845,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Decapoda",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

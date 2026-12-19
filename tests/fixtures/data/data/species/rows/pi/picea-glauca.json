@@ -8,5 +8,19 @@
  "about": "Picea glauca, the white spruce, is a species of spruce native to the northern temperate and boreal forests in Canada and United States, North America.",
  "sid": "picea-glauca",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Pinopsida",
+  "conf": 97,
+  "family": "Pinaceae",
+  "gname": "Picea glauca (Moench) Voss",
+  "key": 5284745,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Pinales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

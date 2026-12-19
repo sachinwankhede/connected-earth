@@ -8,5 +8,19 @@
  "about": "Helenium amarum is a species of annual herb in the daisy family known by the common names yellowdicks, yellow sneezeweed, fiveleaf sneezeweed, and bitter sneezeweed.",
  "sid": "helenium-amarum",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Asteraceae",
+  "gname": "Helenium amarum (Raf.) H.Rock",
+  "key": 5401836,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

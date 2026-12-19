@@ -8,5 +8,19 @@
  "about": "Pines (genus Pinus () are a genus of conifers in the family Pinaceae. Pinus is the sole genus in the subfamily Pinoideae.",
  "sid": "pinus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Pinopsida",
+  "conf": 96,
+  "family": "Pinaceae",
+  "gname": "Pinus L.",
+  "key": 2684241,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Pinales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

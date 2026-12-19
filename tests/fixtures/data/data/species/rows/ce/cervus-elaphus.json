@@ -8,5 +8,19 @@
  "about": "The red deer is a species of deer in the genus Cervus. It is one of the largest deer species.",
  "sid": "cervus-elaphus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cervidae",
+  "gname": "Cervus elaphus Linnaeus, 1758",
+  "key": 2440958,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,18 @@
  "about": "The Atlantic croaker is a species of marine ray-finned fish belonging to the family Sciaenidae and is closely related to the black drum, the silver perch, the spot croaker, the red drum, the spotted…",
  "sid": "micropogonias-undulatus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Sciaenidae",
+  "gname": "Micropogonias undulatus (Linnaeus, 1766)",
+  "key": 2399874,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

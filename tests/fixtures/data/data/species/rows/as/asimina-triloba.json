@@ -8,5 +8,19 @@
  "about": "Asimina triloba, the American papaw, pawpaw, paw paw, or paw-paw, among many regional names, is a species of small deciduous tree.",
  "sid": "asimina-triloba",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Annonaceae",
+  "gname": "Asimina triloba (L.) Dunal",
+  "key": 3158040,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Magnoliales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

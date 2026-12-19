@@ -8,5 +8,19 @@
  "about": "The northern red-backed vole is a small slender vole found in Alaska, northern Canada, Scandinavia and northern Russia.",
  "sid": "myodes-rutilus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cricetidae",
+  "gname": "Myodes rutilus (Pallas, 1779)",
+  "key": 5706762,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

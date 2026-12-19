@@ -8,5 +8,19 @@
  "about": "The mangrove warbler or mangrove yellow warbler is a New World warbler species. It a small bright yellow bird that is found in mangroves on the Atlantic and Pacific coasts of the tropical Americas.",
  "sid": "setophaga-petechia",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Parulidae",
+  "gname": "Setophaga petechia (Linnaeus, 1766)",
+  "key": 7341834,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

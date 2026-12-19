@@ -8,5 +8,19 @@
  "about": "Vachellia tortilis, widely known as Acacia tortilis but now attributed to the genus Vachellia in the Fabaceae subfamily Mimosoideae, is the umbrella thorn acacia, also known as umbrella thorn and…",
  "sid": "vachellia-tortilis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Fabaceae",
+  "gname": "Vachellia tortilis (Forssk.) Galasso & Banfi",
+  "key": 3974700,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

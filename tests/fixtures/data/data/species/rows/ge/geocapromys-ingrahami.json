@@ -8,5 +8,19 @@
  "about": "The Bahamian hutia or Ingraham's hutia is a small, furry, rat-like mammal found only in the Bahamas.",
  "sid": "geocapromys-ingrahami",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Capromyidae",
+  "gname": "Geocapromys ingrahami (J.A.Allen, 1891)",
+  "key": 2437651,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

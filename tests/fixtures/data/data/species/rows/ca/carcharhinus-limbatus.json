@@ -8,5 +8,19 @@
  "about": "The blacktip shark is a species of requiem shark in the family Carcharhinidae. It is common to coastal tropical and subtropical waters around the world, including brackish habitats.",
  "sid": "carcharhinus-limbatus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Elasmobranchii",
+  "conf": 99,
+  "family": "Carcharhinidae",
+  "gname": "Carcharhinus limbatus (Müller & Henle, 1839)",
+  "key": 2417970,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carcharhiniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

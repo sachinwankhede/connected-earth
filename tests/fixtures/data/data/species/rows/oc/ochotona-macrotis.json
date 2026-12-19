@@ -8,5 +8,19 @@
  "about": "The large-eared pika is a species of small mammal in the family Ochotonidae.",
  "sid": "ochotona-macrotis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Ochotonidae",
+  "gname": "Ochotona macrotis (Günther, 1875)",
+  "key": 2436971,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lagomorpha",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

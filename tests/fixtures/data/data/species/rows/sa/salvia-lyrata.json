@@ -8,5 +8,19 @@
  "about": "Salvia lyrata (lyre-leaf sage, lyreleaf sage, wild sage, cancerweed), is a herbaceous perennial in the family Lamiaceae that is native to the United States, from Connecticut west to Missouri, and in…",
  "sid": "salvia-lyrata",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Lamiaceae",
+  "gname": "Salvia lyrata L.",
+  "key": 2927027,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

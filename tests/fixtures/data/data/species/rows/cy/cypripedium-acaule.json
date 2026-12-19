@@ -8,5 +8,19 @@
  "about": "Cypripedium acaule, the pink lady's slipper or moccasin flower, is a species of flowering plant in the orchid family Orchidaceae native to eastern North America.",
  "sid": "cypripedium-acaule",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Orchidaceae",
+  "gname": "Cypripedium acaule Aiton",
+  "key": 2820380,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asparagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,18 @@
  "about": "The European eel is a species of eel. Their life history was a mystery for thousands of years, and mating in the wild has not yet been observed.",
  "sid": "anguilla-anguilla",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Anguillidae",
+  "gname": "Anguilla anguilla (Linnaeus, 1758)",
+  "key": 5212973,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Anguilliformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

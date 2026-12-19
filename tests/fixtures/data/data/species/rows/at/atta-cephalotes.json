@@ -8,5 +8,19 @@
  "about": "Atta cephalotes, commonly known as the hairy-headed leafcutter ant, is a species of leafcutter ant in the tribe Attini (fungus-growing ants).",
  "sid": "atta-cephalotes",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Formicidae",
+  "gname": "Atta cephalotes (Linnaeus, 1758)",
+  "key": 5035748,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

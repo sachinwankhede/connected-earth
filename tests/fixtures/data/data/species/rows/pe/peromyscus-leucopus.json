@@ -8,5 +8,19 @@
  "about": "The white-footed mouse is a rodent native to North America from southern Canada to the Southwestern United States and Mexico.",
  "sid": "peromyscus-leucopus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cricetidae",
+  "gname": "Peromyscus leucopus (Rafinesque, 1818)",
+  "key": 2438019,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

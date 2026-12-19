@@ -9,5 +9,19 @@
  "about": "Zostera noltii is a species of seagrass known by the common name dwarf eelgrass.",
  "sid": "zostera-noltei",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 96,
+  "family": "Zosteraceae",
+  "gname": "Zostera noltii Hornem.",
+  "key": 2863938,
+  "kingdom": "Plantae",
+  "match": "fuzzy",
+  "order": "Alismatales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

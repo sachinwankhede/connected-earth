@@ -8,5 +8,18 @@
  "about": "The Nassau grouper is one of the large number of perciform fishes in the family Serranidae commonly referred to as groupers.",
  "sid": "epinephelus-striatus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 99,
+  "family": "Serranidae",
+  "gname": "Epinephelus striatus (Bloch, 1792)",
+  "key": 2388300,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

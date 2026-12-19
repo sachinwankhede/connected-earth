@@ -8,5 +8,18 @@
  "about": "The northern cavefish or northern blindfish is found in caves through Kentucky and southern Indiana. The International Union for Conservation of Nature lists the species as near threatened.",
  "sid": "amblyopsis-spelaea",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Amblyopsidae",
+  "gname": "Amblyopsis spelaea DeKay, 1842",
+  "key": 5212776,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Percopsiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

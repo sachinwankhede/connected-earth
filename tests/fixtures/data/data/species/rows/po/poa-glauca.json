@@ -8,5 +8,19 @@
  "about": "Poa glauca is a species of grass known by the common names glaucous bluegrass, glaucous meadow-grass and white bluegrass.",
  "sid": "poa-glauca",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Poaceae",
+  "gname": "Poa glauca Vahl",
+  "key": 2704218,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

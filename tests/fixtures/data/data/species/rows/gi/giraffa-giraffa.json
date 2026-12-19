@@ -8,5 +8,19 @@
  "about": "The southern giraffe, also known as two-horned giraffe, is a species of giraffe native to Southern Africa. The IUCN recognises four giraffe species, with several recognised subspecies.",
  "sid": "giraffa-giraffa",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Giraffidae",
+  "gname": "Giraffa giraffa (von Schreber, 1784)",
+  "key": 8959277,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "The black-capped marmot is a species of rodent in the family Sciuridae.",
  "sid": "marmota-camtschatica",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Sciuridae",
+  "gname": "Marmota camtschatica (Pallas, 1811)",
+  "key": 2437376,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

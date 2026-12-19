@@ -8,5 +8,19 @@
  "about": "Quercus macrocarpa, the bur oak or burr oak, is a species of oak tree native to central and eastern North America. It is in the white oak section, Quercus sect.",
  "sid": "quercus-macrocarpa",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Fagaceae",
+  "gname": "Quercus macrocarpa Michx.",
+  "key": 2878213,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

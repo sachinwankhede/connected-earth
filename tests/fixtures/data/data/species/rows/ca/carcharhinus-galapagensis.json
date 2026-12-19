@@ -8,5 +8,19 @@
  "about": "The Galapagos shark is a species of requiem shark, in the family Carcharhinidae, found worldwide.",
  "sid": "carcharhinus-galapagensis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Elasmobranchii",
+  "conf": 100,
+  "family": "Carcharhinidae",
+  "gname": "Carcharhinus galapagensis (Snodgrass & Heller, 1905)",
+  "key": 2417964,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carcharhiniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

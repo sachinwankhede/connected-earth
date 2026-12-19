@@ -8,5 +8,18 @@
  "about": "The silver carp or silverfin is a species of freshwater cyprinid fish, a variety of Asian carp native to China and eastern Siberia, from the Amur River drainage in the north to the Xi Jiang River…",
  "sid": "hypophthalmichthys-molitrix",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Cyprinidae",
+  "gname": "Hypophthalmichthys molitrix (Valenciennes, 1844)",
+  "key": 2362473,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cypriniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

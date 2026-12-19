@@ -8,5 +8,19 @@
  "about": "Pygoctenucha terminalis, the blue-green lichen moth, is a moth in the family Erebidae. It was described by Francis Walker in 1854.",
  "sid": "pygoctenucha-terminalis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Erebidae",
+  "gname": "Pygoctenucha terminalis Walker, 1854",
+  "key": 1804102,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

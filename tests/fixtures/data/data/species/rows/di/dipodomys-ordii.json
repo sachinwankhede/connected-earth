@@ -8,5 +8,19 @@
  "about": "Ord's kangaroo rat is a kangaroo rat native to western North America, specifically the Great Plains and the Great Basin, with its range extending from extreme southern Canada to central Mexico.",
  "sid": "dipodomys-ordii",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Heteromyidae",
+  "gname": "Dipodomys ordii Woodhouse, 1853",
+  "key": 2439541,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

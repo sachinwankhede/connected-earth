@@ -9,5 +9,19 @@
  "about": "The Baikal seal, also known as Lake Baikal seal or nerpa (нерпа), is a species of earless seal endemic to Lake Baikal in Siberia, Russia.",
  "sid": "pusa-sibirica",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Phocidae",
+  "gname": "Pusa sibirica (Gmelin, 1788)",
+  "key": 5219368,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

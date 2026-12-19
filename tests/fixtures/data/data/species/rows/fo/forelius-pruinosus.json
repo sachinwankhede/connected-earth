@@ -8,5 +8,19 @@
  "about": "Forelius pruinosus, commonly known as the high noon ant, is a species of ant in the genus Forelius.",
  "sid": "forelius-pruinosus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Formicidae",
+  "gname": "Forelius pruinosus (Roger, 1863)",
+  "key": 1327305,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -7,5 +7,19 @@
  "ic": "hopper",
  "sid": "elkalyce-comyntas",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Lycaenidae",
+  "gname": "Elkalyce comyntas (Godart, 1823)",
+  "key": 1920900,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

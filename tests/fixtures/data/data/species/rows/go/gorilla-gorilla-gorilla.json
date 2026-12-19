@@ -8,5 +8,19 @@
  "about": "The western lowland gorilla is one of two critically endangered subspecies of the western gorilla that lives in montane, primary and secondary forest and lowland swampland in central Africa in Angola…",
  "sid": "gorilla-gorilla-gorilla",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Hominidae",
+  "gname": "Gorilla gorilla gorilla (Savage & Wyman, 1847)",
+  "key": 4267318,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Primates",
+  "phylum": "Chordata",
+  "rank": "SUBSPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "The eastern meadow vole, sometimes called the field mouse or meadow mouse, is a North American vole found in eastern Canada and the United States.",
  "sid": "microtus-pennsylvanicus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cricetidae",
+  "gname": "Microtus pennsylvanicus (Ord, 1815)",
+  "key": 2438655,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "The brown-throated sloth is a species of three-toed sloth found in the Neotropical realm of Central and South America.",
  "sid": "bradypus-variegatus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Bradypodidae",
+  "gname": "Bradypus variegatus Schinz, 1825",
+  "key": 2436353,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Pilosa",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

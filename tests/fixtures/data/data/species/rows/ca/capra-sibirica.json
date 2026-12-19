@@ -8,5 +8,19 @@
  "about": "The Siberian ibex, also known by regional names including Altai ibex, Asian ibex, Central Asian ibex, Gobi ibex, Himalayan ibex, Mongolian ibex, and Tian Shan ibex, is a polytypic species of ibex, a…",
  "sid": "capra-sibirica",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Bovidae",
+  "gname": "Capra sibirica (Pallas, 1776)",
+  "key": 2441052,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

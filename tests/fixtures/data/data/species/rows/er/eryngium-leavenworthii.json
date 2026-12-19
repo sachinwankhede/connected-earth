@@ -8,5 +8,19 @@
  "about": "Eryngium leavenworthii, also known as Leavenworth's eryngo, is an annual plant in the family Apiaceae that is native to the central United States. It can reach heights up to 3 feet.",
  "sid": "eryngium-leavenworthii",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Apiaceae",
+  "gname": "Eryngium leavenworthii Torr. & A.Gray",
+  "key": 3034412,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Apiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

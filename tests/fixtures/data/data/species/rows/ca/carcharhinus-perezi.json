@@ -9,5 +9,19 @@
  "about": "The Caribbean reef shark is a species of requiem shark, belonging to the family Carcharhinidae.",
  "sid": "carcharhinus-perezi",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Elasmobranchii",
+  "conf": 98,
+  "family": "Carcharhinidae",
+  "gname": "Carcharhinus perezii (Poey, 1876)",
+  "key": 2418059,
+  "kingdom": "Animalia",
+  "match": "fuzzy",
+  "order": "Carcharhiniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

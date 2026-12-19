@@ -7,5 +7,19 @@
  "ic": "aspen",
  "sid": "lonicera-japonica",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Caprifoliaceae",
+  "gname": "Lonicera japonica Thunb.",
+  "key": 5334240,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Dipsacales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

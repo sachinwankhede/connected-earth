@@ -8,5 +8,18 @@
  "about": "The butterflyfish are a group of conspicuous tropical marine fish of the family Chaetodontidae; the bannerfish and coralfish are also included in this group.",
  "sid": "chaetodontidae",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 96,
+  "family": "Chaetodontidae",
+  "gname": "Chaetodontidae",
+  "key": 8517,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "FAMILY",
+  "src": "gbif"
+ }
 }

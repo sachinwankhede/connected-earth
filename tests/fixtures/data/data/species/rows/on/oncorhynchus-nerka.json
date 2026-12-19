@@ -8,5 +8,18 @@
  "about": "The sockeye salmon, also called red salmon, kokanee salmon, blueback salmon, or simply sockeye, is an anadromous species of salmon found in the Northern Pacific Ocean and rivers discharging into it.",
  "sid": "oncorhynchus-nerka",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Salmonidae",
+  "gname": "Oncorhynchus nerka (Walbaum, 1792)",
+  "key": 5204039,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Salmoniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

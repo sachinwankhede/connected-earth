@@ -8,5 +8,18 @@
  "about": "The blow lugworm, also known as sandworm, is a large species of marine worm.",
  "sid": "arenicola-marina",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Polychaeta",
+  "conf": 100,
+  "family": "Arenicolidae",
+  "gname": "Arenicola marina (Linnaeus, 1758)",
+  "key": 5197443,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Annelida",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

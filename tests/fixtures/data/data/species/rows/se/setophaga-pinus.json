@@ -8,5 +8,19 @@
  "about": "The pine warbler is a small songbird of the New World warbler family Parulidae.",
  "sid": "setophaga-pinus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 99,
+  "family": "Parulidae",
+  "gname": "Setophaga pinus (Linnaeus, 1766)",
+  "key": 7341816,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "The grey dwarf hamster, grey hamster or migratory hamster is a species of rodent in the family Cricetidae.",
  "sid": "cricetulus-migratorius",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cricetidae",
+  "gname": "Cricetulus migratorius (Pallas, 1773)",
+  "key": 2438772,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

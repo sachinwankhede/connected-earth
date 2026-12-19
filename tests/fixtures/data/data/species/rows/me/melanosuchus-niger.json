@@ -8,5 +8,18 @@
  "about": "The black caiman is a crocodilian reptile endemic to South America.",
  "sid": "melanosuchus-niger",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Crocodylia",
+  "conf": 100,
+  "family": "Alligatoridae",
+  "gname": "Melanosuchus niger (Spix, 1825)",
+  "key": 2441409,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

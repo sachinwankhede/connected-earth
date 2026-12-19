@@ -8,5 +8,19 @@
  "about": "The black-eared mouse, or black-eared deer mouse, is a species of rodent in the family Cricetidae.",
  "sid": "peromyscus-melanotis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cricetidae",
+  "gname": "Peromyscus melanotis J.A.Allen & Chapman, 1897",
+  "key": 2437974,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

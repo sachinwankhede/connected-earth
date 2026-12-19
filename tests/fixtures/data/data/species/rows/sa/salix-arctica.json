@@ -8,5 +8,19 @@
  "about": "Salix arctica, the Arctic willow, is a tiny creeping willow (family Salicaceae). It is adapted to survive in Arctic conditions, specifically tundras.",
  "sid": "salix-arctica",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Salicaceae",
+  "gname": "Salix arctica Pall.",
+  "key": 5372665,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

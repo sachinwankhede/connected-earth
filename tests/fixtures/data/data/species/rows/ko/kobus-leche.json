@@ -8,5 +8,19 @@
  "about": "The lechwe, red lechwe, or southern lechwe is an antelope found in wetlands of south-central Africa.",
  "sid": "kobus-leche",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Bovidae",
+  "gname": "Kobus leche Gray, 1850",
+  "key": 5220162,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "Opuntia polyacantha is a common species of cactus known by the common names plains pricklypear, starvation pricklypear, hairspine cactus, and panhandle pricklypear.",
  "sid": "opuntia-polyacantha",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Cactaceae",
+  "gname": "Opuntia polyacantha Haw.",
+  "key": 5384095,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

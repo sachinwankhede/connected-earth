@@ -8,5 +8,19 @@
  "about": "The American white pelican is a large aquatic soaring bird from the order Pelecaniformes. It breeds in interior North America, moving south and to the coasts, as far as Costa Rica, in winter.",
  "sid": "pelecanus-erythrorhynchos",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Pelecanidae",
+  "gname": "Pelecanus erythrorhynchos Gmelin, 1789",
+  "key": 5229155,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Pelecaniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

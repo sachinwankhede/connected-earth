@@ -9,5 +9,19 @@
  "about": "The Galápagos hawk is a large hawk endemic to most of the Galápagos Islands.",
  "sid": "buteo-galapagoensis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Accipitridae",
+  "gname": "Buteo galapagoensis (Gould, 1837)",
+  "key": 2480569,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Accipitriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

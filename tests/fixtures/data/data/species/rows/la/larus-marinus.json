@@ -8,5 +8,19 @@
  "about": "The great black-backed gull is the largest member of the gull and tern family Laridae.",
  "sid": "larus-marinus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Laridae",
+  "gname": "Larus marinus Linnaeus, 1758",
+  "key": 2481172,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Charadriiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

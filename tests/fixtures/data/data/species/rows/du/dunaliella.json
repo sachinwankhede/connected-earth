@@ -8,5 +8,19 @@
  "about": "Dunaliella is a genus of single-celled, photosynthetic green algae, that is characteristic for its ability to thrive and outcompete other organisms in hypersaline environments.",
  "sid": "dunaliella",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Chlorophyceae",
+  "conf": 94,
+  "family": "Dunaliellaceae",
+  "gname": "Dunaliella Teodoresco, 1905",
+  "key": 2687976,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Volvocales",
+  "phylum": "Chlorophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

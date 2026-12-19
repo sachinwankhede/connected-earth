@@ -8,5 +8,17 @@
  "about": "A diatom is any member of a large group comprising several genera of algae, specifically microalgae, found in the oceans, waterways and soils of the world.",
  "sid": "bacillariophyta",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Bacillariophyceae",
+  "conf": 94,
+  "gname": "Bacillariophyta",
+  "key": 8176985,
+  "kingdom": "Chromista",
+  "match": "exact",
+  "phylum": "Ochrophyta",
+  "rank": "PHYLUM",
+  "src": "gbif"
+ }
 }

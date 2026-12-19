@@ -8,5 +8,18 @@
  "about": "Damselfish are fish within the subfamilies Abudefdufinae, Chrominae, Lepidozyginae, Pomacentrinae, and Stegastinae within the family Pomacentridae.",
  "sid": "pomacentridae",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 96,
+  "family": "Pomacentridae",
+  "gname": "Pomacentridae",
+  "key": 4499,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "FAMILY",
+  "src": "gbif"
+ }
 }

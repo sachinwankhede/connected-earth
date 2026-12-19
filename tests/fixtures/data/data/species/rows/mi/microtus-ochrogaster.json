@@ -8,5 +8,19 @@
  "about": "The prairie vole is a small vole found in central North America.",
  "sid": "microtus-ochrogaster",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cricetidae",
+  "gname": "Microtus ochrogaster (Wagner, 1842)",
+  "key": 2438671,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

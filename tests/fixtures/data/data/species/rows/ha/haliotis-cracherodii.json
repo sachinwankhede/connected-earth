@@ -8,5 +8,19 @@
  "about": "Haliotis cracherodii, the black abalone, is a species of large edible sea snail, a marine gastropod mollusk in the family Haliotidae, the abalone.",
  "sid": "haliotis-cracherodii",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Gastropoda",
+  "conf": 100,
+  "family": "Haliotidae",
+  "gname": "Haliotis cracherodii Leach, 1814",
+  "key": 2293077,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepetellida",
+  "phylum": "Mollusca",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

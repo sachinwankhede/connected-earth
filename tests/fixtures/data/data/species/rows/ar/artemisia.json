@@ -8,5 +8,19 @@
  "about": "Artemisia ( art-ə-MEE-zee-ə) is a large, diverse genus of plants belonging to the daisy family, Asteraceae, with almost 500 species.",
  "sid": "artemisia",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 94,
+  "family": "Asteraceae",
+  "gname": "Artemisia spec Linnaeus, 1753",
+  "key": 11774892,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

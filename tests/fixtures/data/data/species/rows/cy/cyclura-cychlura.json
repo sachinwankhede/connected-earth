@@ -8,5 +8,18 @@
  "about": "The northern Bahamian rock iguana is a species of lizard of the genus Cyclura that is found on Andros Island and the Exuma islands in the Bahamas.",
  "sid": "cyclura-cychlura",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Iguanidae",
+  "gname": "Cyclura cychlura (Cuvier, 1829)",
+  "key": 5960669,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

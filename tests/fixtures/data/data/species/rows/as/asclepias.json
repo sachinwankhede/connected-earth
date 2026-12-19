@@ -8,5 +8,19 @@
  "about": "Asclepias is a genus of herbaceous, perennial, flowering plants known as milkweeds, named for their latex, a milky substance containing cardiac glycosides termed cardenolides, exuded where cells are…",
  "sid": "asclepias",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 92,
+  "family": "Apocynaceae",
+  "gname": "Asclepias L.",
+  "key": 3170229,
+  "kingdom": "Plantae",
+  "match": "higher-rank",
+  "order": "Gentianales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

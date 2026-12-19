@@ -8,5 +8,19 @@
  "about": "Lepidium latifolium, known by several common names including perennial pepperweed, broadleaved pepperweed, pepperwort, peppergrass, dittander, dittany, and tall whitetop, is a perennial plant that is…",
  "sid": "lepidium-latifolium",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Brassicaceae",
+  "gname": "Lepidium latifolium L.",
+  "key": 5376692,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Brassicales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

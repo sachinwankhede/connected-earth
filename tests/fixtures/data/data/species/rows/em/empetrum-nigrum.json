@@ -8,5 +8,19 @@
  "about": "Empetrum nigrum, the crowberry, black crowberry, mossberry, rockberry, or, in western Alaska, Labrador, etc., blackberry, is a flowering plant species in the heather family Ericaceae with a near…",
  "sid": "empetrum-nigrum",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Ericaceae",
+  "gname": "Empetrum nigrum L.",
+  "key": 8925249,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ericales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

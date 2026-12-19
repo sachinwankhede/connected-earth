@@ -8,5 +8,19 @@
  "about": "The Kamchatka brown bear, also known as the Far Eastern brown bear, is a subspecies of brown bear native to the Russian Kamchatka Peninsula.",
  "sid": "ursus-arctos-beringianus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Ursidae",
+  "gname": "Ursus arctos beringianus Middendorff, 1853",
+  "key": 6163841,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SUBSPECIES",
+  "src": "gbif"
+ }
 }

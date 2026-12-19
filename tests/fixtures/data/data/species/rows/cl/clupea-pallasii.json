@@ -8,5 +8,18 @@
  "about": "The Pacific herring is a species of the herring family associated with the Pacific Ocean environment of North America and northeast Asia.",
  "sid": "clupea-pallasii",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Clupeidae",
+  "gname": "Clupea pallasii Valenciennes, 1847",
+  "key": 4284072,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Clupeiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

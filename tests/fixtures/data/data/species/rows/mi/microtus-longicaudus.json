@@ -8,5 +8,19 @@
  "about": "The long-tailed vole, in some areas known as the San Bernardino long-tailed vole, is a small vole found in western North America. They have short ears and a long tail.",
  "sid": "microtus-longicaudus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cricetidae",
+  "gname": "Microtus longicaudus (Merriam, 1888)",
+  "key": 2438621,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

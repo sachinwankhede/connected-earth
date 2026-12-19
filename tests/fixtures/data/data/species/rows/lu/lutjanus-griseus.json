@@ -8,5 +8,18 @@
  "about": "The mangrove snapper or gray snapper is a species of snapper native to the western Atlantic Ocean from Massachusetts to Brazil, the Gulf of Mexico, Bermuda, and the Caribbean Sea.",
  "sid": "lutjanus-griseus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Lutjanidae",
+  "gname": "Lutjanus griseus (Linnaeus, 1758)",
+  "key": 2384986,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

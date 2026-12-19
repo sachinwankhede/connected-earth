@@ -8,5 +8,18 @@
  "about": "Spotted seatrout, also known as speckled trout, is a common estuarine fish found in the southern United States along coasts of Gulf of Mexico and the coastal Atlantic Ocean from Maryland to Florida.",
  "sid": "cynoscion-nebulosus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Sciaenidae",
+  "gname": "Cynoscion nebulosus (Cuvier, 1830)",
+  "key": 2400015,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

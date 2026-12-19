@@ -9,5 +9,19 @@
  "about": "The eastern oyster—also called the Atlantic oyster, American oyster, or East Coast oyster—is a species of true oyster native to eastern North and South America.",
  "sid": "crassostrea-virginica",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Bivalvia",
+  "conf": 100,
+  "family": "Ostreidae",
+  "gname": "Crassostrea virginica (Gmelin, 1791)",
+  "key": 2286079,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Ostreida",
+  "phylum": "Mollusca",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

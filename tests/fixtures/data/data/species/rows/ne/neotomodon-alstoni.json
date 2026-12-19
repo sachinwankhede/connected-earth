@@ -8,5 +8,19 @@
  "about": "The Mexican volcano mouse is a species of rodent in the family Cricetidae endemic to high elevation areas of the Trans-Mexican Volcanic Belt.",
  "sid": "neotomodon-alstoni",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cricetidae",
+  "gname": "Neotomodon alstoni Merriam, 1898",
+  "key": 2439083,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

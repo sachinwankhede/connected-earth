@@ -8,5 +8,19 @@
  "about": "Bouteloua gracilis, the blue grama, is a long-lived, warm-season (C4) perennial grass, native to North America.",
  "sid": "bouteloua",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 92,
+  "family": "Poaceae",
+  "gname": "Bouteloua Lag.",
+  "key": 7557664,
+  "kingdom": "Plantae",
+  "match": "higher-rank",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "The mallard () or wild duck is a dabbling duck that breeds throughout temperate and subtropical North America, Eurasia, and North Africa.",
  "sid": "anas-platyrhynchos",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Anatidae",
+  "gname": "Anas platyrhynchos Linnaeus, 1758",
+  "key": 9761484,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Anseriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "The white-tailed antelope squirrel is a diurnal species of ground squirrel, scientifically classified in the order Rodentia and family Sciuridae, found in arid regions of the southwestern United…",
  "sid": "ammospermophilus-leucurus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Sciuridae",
+  "gname": "Ammospermophilus leucurus (Merriam, 1889)",
+  "key": 2437570,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

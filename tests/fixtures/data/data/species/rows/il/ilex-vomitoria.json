@@ -8,5 +8,19 @@
  "about": "Ilex vomitoria, commonly known as yaupon () or yaupon holly, is a species of holly that is native to southeastern North America.",
  "sid": "ilex-vomitoria",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Aquifoliaceae",
+  "gname": "Ilex vomitoria Aiton",
+  "key": 5414250,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Aquifoliales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

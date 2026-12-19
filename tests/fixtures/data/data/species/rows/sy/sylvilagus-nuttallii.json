@@ -8,5 +8,19 @@
  "about": "The mountain cottontail or Nuttall's cottontail is a species of rabbit found in western Canada and the United States.",
  "sid": "sylvilagus-nuttallii",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Leporidae",
+  "gname": "Sylvilagus nuttallii (Bachman, 1837)",
+  "key": 2436854,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lagomorpha",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

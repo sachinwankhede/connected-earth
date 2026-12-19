@@ -8,5 +8,19 @@
  "about": "The sooty tern is a tern in the family Laridae. It is a seabird of the tropical oceans and can fly for years at a time, skimming the sea surface for food, and returning to land only to breed, on…",
  "sid": "onychoprion-fuscatus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Laridae",
+  "gname": "Onychoprion fuscatus (Linnaeus, 1766)",
+  "key": 5789284,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Charadriiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "The canvasback is a species of diving duck, the largest found in North America.",
  "sid": "aythya-valisineria",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Anatidae",
+  "gname": "Aythya valisineria (A.Wilson, 1814)",
+  "key": 2498256,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Anseriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "Spinulum annotinum, synonym Lycopodium annotinum, known as interrupted club-moss, or stiff clubmoss, is a species of clubmoss native to forests of the colder parts of North America, as well as Asia…",
  "sid": "spinulum-annotinum",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Lycopodiopsida",
+  "conf": 99,
+  "family": "Lycopodiaceae",
+  "gname": "Spinulum annotinum (L.) A.Haines",
+  "key": 3992189,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lycopodiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

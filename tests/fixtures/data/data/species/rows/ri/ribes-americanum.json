@@ -8,5 +8,19 @@
  "about": "Ribes americanum is a North American species of flowering plant in the gooseberry family known as wild black currant, American black currant, and eastern black currant.",
  "sid": "ribes-americanum",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Grossulariaceae",
+  "gname": "Ribes americanum Mill.",
+  "key": 2986121,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Saxifragales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

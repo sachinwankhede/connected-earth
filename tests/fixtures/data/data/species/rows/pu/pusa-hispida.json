@@ -8,5 +8,19 @@
  "about": "The ringed seal is a small earless seal species found in Arctic and sub-Arctic regions. Its common name is derived from a distinctive patterning of dark spots surrounded by light gray rings.",
  "sid": "pusa-hispida",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Phocidae",
+  "gname": "Pusa hispida (Schreber, 1775)",
+  "key": 5219369,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

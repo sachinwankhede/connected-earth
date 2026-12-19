@@ -8,5 +8,19 @@
  "about": "Balsamorhiza careyana is a species of flowering plant in the tribe Heliantheae of the family Asteraceae known by the common name Carey's balsamroot.",
  "sid": "balsamorhiza-careyana",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Asteraceae",
+  "gname": "Balsamorhiza careyana A.Gray",
+  "key": 3137235,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

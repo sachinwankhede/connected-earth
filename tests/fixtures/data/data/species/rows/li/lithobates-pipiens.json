@@ -8,5 +8,19 @@
  "about": "Lithobates pipiens formerly Rana pipiens, commonly known as the northern leopard frog, is a species of leopard frog from the true frog family, native to parts of Canada and the United States.",
  "sid": "lithobates-pipiens",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Amphibia",
+  "conf": 100,
+  "family": "Ranidae",
+  "gname": "Lithobates pipiens (Schreber, 1782)",
+  "key": 2427185,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Anura",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

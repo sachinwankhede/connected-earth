@@ -8,5 +8,19 @@
  "about": "Arilus cristatus, also known as the North American wheel bug or simply wheel bug, is a species of large assassin bug in the family Reduviidae and the only species of wheel bug found in the United…",
  "sid": "arilus-cristatus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Reduviidae",
+  "gname": "Arilus cristatus (Linnaeus, 1763)",
+  "key": 2008593,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hemiptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

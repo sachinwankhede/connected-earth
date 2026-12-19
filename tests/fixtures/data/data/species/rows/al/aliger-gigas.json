@@ -8,5 +8,19 @@
  "about": "Aliger gigas, originally known as Strombus gigas or more recently as Lobatus gigas, commonly known as the queen conch, is a species of large sea snail, a marine gastropod mollusc in the family of…",
  "sid": "aliger-gigas",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Gastropoda",
+  "conf": 100,
+  "family": "Strombidae",
+  "gname": "Aliger gigas (Linnaeus, 1758)",
+  "key": 10903982,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Littorinimorpha",
+  "phylum": "Mollusca",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "The great egret, also known as the common egret, large egret, great white egret, or great white heron, is a large, widely distributed egret.",
  "sid": "ardea-alba",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 99,
+  "family": "Ardeidae",
+  "gname": "Ardea alba Linnaeus, 1758",
+  "key": 9752617,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Pelecaniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

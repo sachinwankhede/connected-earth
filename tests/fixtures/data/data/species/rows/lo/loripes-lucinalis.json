@@ -7,5 +7,19 @@
  "ic": "shell",
  "sid": "loripes-lucinalis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Bivalvia",
+  "conf": 100,
+  "family": "Lucinidae",
+  "gname": "Loripes lucinalis (Lamarck, 1818)",
+  "key": 2287389,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lucinida",
+  "phylum": "Mollusca",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

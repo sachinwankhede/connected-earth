@@ -8,5 +8,19 @@
  "about": "Populus tremuloides is a deciduous tree native to cooler areas of North America, one of several species referred to by the common name aspen.",
  "sid": "populus-tremuloides",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Salicaceae",
+  "gname": "Populus tremuloides Michx.",
+  "key": 3040215,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

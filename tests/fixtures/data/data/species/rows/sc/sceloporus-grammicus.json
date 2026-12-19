@@ -8,5 +8,18 @@
  "about": "Sceloporus grammicus is a species of lizard from Mexico and the southern United States. It is sometimes referred to as the mesquite lizard or graphic spiny lizard.",
  "sid": "sceloporus-grammicus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Phrynosomatidae",
+  "gname": "Sceloporus grammicus Wiegmann, 1828",
+  "key": 2451167,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "The Mediterranean monk seal is a monk seal belonging to the family Phocidae.",
  "sid": "monachus-monachus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Phocidae",
+  "gname": "Monachus monachus (Hermann, 1779)",
+  "key": 2434779,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

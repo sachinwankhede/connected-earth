@@ -8,5 +8,18 @@
  "about": "The European plaice, commonly referred to as simply plaice, or schol in Dutch, is a species of marine flatfish in the genus Pleuronectes of the family Pleuronectidae.",
  "sid": "pleuronectes-platessa",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Pleuronectidae",
+  "gname": "Pleuronectes platessa Linnaeus, 1758",
+  "key": 7700106,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Pleuronectiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

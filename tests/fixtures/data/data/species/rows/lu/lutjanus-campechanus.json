@@ -8,5 +8,18 @@
  "about": "Red snapper is a common name of several fish species.",
  "sid": "lutjanus-campechanus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Lutjanidae",
+  "gname": "Lutjanus campechanus (Poey, 1860)",
+  "key": 2384865,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "The Central American agouti is a species of agouti from the family Dasyproctidae.",
  "sid": "dasyprocta-punctata",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Dasyproctidae",
+  "gname": "Dasyprocta punctata Gray, 1842",
+  "key": 2437576,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

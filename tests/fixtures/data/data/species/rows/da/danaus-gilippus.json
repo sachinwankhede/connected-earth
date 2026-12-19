@@ -8,5 +8,19 @@
  "about": "The queen butterfly is a North and South American butterfly in the family Nymphalidae with a wingspan of 80–85 mm (3+1⁄8–3+3⁄8 in).",
  "sid": "danaus-gilippus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Nymphalidae",
+  "gname": "Danaus gilippus (Cramer, 1775)",
+  "key": 5714299,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

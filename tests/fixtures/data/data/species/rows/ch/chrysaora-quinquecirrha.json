@@ -8,5 +8,19 @@
  "about": "The Atlantic sea nettle, also called the East Coast sea nettle in the United States, is a species of jellyfish that inhabits the Atlantic coast of the United States.",
  "sid": "chrysaora-quinquecirrha",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Scyphozoa",
+  "conf": 100,
+  "family": "Pelagiidae",
+  "gname": "Chrysaora quinquecirrha (Desor, 1848)",
+  "key": 5185413,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Semaeostomeae",
+  "phylum": "Cnidaria",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

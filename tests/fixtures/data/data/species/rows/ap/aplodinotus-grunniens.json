@@ -8,5 +8,18 @@
  "about": "The freshwater drum, Aplodinotus grunniens, is a fish endemic to North and Central America. It is the only species in the genus Aplodinotus, and is a member of the family Sciaenidae.",
  "sid": "aplodinotus-grunniens",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Sciaenidae",
+  "gname": "Aplodinotus grunniens Rafinesque, 1819",
+  "key": 2400265,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

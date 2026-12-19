@@ -8,5 +8,19 @@
  "about": "Eriocoma hymenoides is a cool-season, perennial bunchgrass. It is native to western North America.",
  "sid": "achnatherum-hymenoides",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 98,
+  "family": "Poaceae",
+  "gname": "Achnatherum hymenoides (Roem. & Schult.) Barkworth",
+  "key": 2703427,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

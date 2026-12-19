@@ -8,5 +8,19 @@
  "about": "Artemia is a genus of aquatic crustaceans also known as brine shrimp. It is the only genus in the family Artemiidae.",
  "sid": "artemia",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Branchiopoda",
+  "conf": 96,
+  "family": "Artemiidae",
+  "gname": "Artemia Leach, 1819",
+  "key": 2235232,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Anostraca",
+  "phylum": "Arthropoda",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

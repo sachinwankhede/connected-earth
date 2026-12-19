@@ -8,5 +8,19 @@
  "about": "The Himalayan tahr is a large even-toed ungulate native to the Himalayas in southern Tibet, northern India, western Bhutan and Nepal.",
  "sid": "hemitragus-jemlahicus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Bovidae",
+  "gname": "Hemitragus jemlahicus (C.H.Smith, 1826)",
+  "key": 5220174,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

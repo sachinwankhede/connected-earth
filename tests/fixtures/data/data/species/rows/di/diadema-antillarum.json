@@ -8,5 +8,19 @@
  "about": "Diadema antillarum, also known as the lime urchin, black sea urchin, or the long-spined sea urchin, is a species of sea urchin in the family Diadematidae.",
  "sid": "diadema-antillarum",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Echinoidea",
+  "conf": 100,
+  "family": "Diadematidae",
+  "gname": "Diadema antillarum (Philippi, 1845)",
+  "key": 5188162,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Diadematoida",
+  "phylum": "Echinodermata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

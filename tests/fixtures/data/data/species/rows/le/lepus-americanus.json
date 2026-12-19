@@ -8,5 +8,19 @@
  "about": "The snowshoe hare, also called the varying hare or snowshoe rabbit, is a species of hare found in North America.",
  "sid": "lepus-americanus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Leporidae",
+  "gname": "Lepus americanus Erxleben, 1777",
+  "key": 2436794,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lagomorpha",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

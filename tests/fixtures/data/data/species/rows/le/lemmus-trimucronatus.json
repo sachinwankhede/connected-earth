@@ -8,5 +8,19 @@
  "about": "The West Siberian lemming or Western Siberian brown lemming is a true lemming species found in the Russian Federation. Like other lemmings, it belongs to the family Cricetidae of rodents.",
  "sid": "lemmus-trimucronatus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Cricetidae",
+  "gname": "Lemmus trimucronatus (Richardson, 1825)",
+  "key": 5219836,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "Gaultheria hispidula, commonly known as the creeping snowberry or moxie-plum, and known to Mi'kmaq tribes of Newfoundland as manna teaberry, is a perennial spreading ground-level vine of the heath…",
  "sid": "gaultheria-hispidula",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Ericaceae",
+  "gname": "Gaultheria hispidula (L.) Muhl. ex Bigelow",
+  "key": 2882756,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ericales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

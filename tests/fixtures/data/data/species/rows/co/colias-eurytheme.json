@@ -7,5 +7,19 @@
  "ic": "hopper",
  "sid": "colias-eurytheme",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Pieridae",
+  "gname": "Colias eurytheme Boisduval, 1852",
+  "key": 5137694,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

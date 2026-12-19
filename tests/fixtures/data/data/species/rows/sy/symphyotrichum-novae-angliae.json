@@ -7,5 +7,19 @@
  "ic": "aspen",
  "sid": "symphyotrichum-novae-angliae",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Asteraceae",
+  "gname": "Symphyotrichum novae-angliae (L.) G.L.Nesom",
+  "key": 3151618,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "The American robin is a migratory bird of the true thrush genus and Turdidae, the wider thrush family.",
  "sid": "turdus-migratorius",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Turdidae",
+  "gname": "Turdus migratorius Linnaeus, 1766",
+  "key": 9510564,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

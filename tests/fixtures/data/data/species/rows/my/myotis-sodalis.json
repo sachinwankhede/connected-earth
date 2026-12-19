@@ -8,5 +8,19 @@
  "about": "The Indiana bat is a medium-sized mouse-eared bat native to North America. It lives primarily in Southern and Midwestern U.S. states and is listed as an endangered species.",
  "sid": "myotis-sodalis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Vespertilionidae",
+  "gname": "Myotis sodalis Miller & G.M.Allen, 1928",
+  "key": 2432418,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Chiroptera",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

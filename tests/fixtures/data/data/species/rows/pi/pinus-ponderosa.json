@@ -8,5 +8,19 @@
  "about": "Pinus ponderosa, commonly known as the ponderosa pine or western yellow pine, is a very large pine tree species of variable habitat native to mountainous regions of western North America.",
  "sid": "pinus-ponderosa",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Pinopsida",
+  "conf": 97,
+  "family": "Pinaceae",
+  "gname": "Pinus ponderosa Douglas ex C.Lawson",
+  "key": 5285053,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Pinales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

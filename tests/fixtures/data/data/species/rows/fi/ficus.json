@@ -8,5 +8,19 @@
  "about": "Ficus is a genus of about 850 species of woody trees, shrubs, vines, epiphytes and hemiepiphytes in the family Moraceae.",
  "sid": "ficus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 95,
+  "family": "Moraceae",
+  "gname": "Ficus L.",
+  "key": 2984588,
+  "kingdom": "Plantae",
+  "match": "higher-rank",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

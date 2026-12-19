@@ -9,5 +9,19 @@
  "about": "Picea mariana, the black spruce, is a North American species of spruce tree in the pine family. It is widespread across Canada, found in all 10 provinces and all 3 territories.",
  "sid": "picea-mariana",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Pinopsida",
+  "conf": 98,
+  "family": "Pinaceae",
+  "gname": "Picea mariana (Mill.) Britton et al.",
+  "key": 5284802,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Pinales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

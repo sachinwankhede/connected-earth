@@ -8,5 +8,18 @@
  "about": "Paddlefish are members of the ray-finned fish family Polyodontidae, which belong to the basal order Acipenseriformes, one of two living groups within this order alongside sturgeons (Acipenseridae).",
  "sid": "polyodon-spathula",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Polyodontidae",
+  "gname": "Polyodon spathula (Walbaum, 1792)",
+  "key": 5212833,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Acipenseriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

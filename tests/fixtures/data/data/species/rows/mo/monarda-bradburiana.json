@@ -8,5 +8,19 @@
  "about": "Monarda bradburiana, the eastern beebalm or Bradbury's beebalm, is a species of perennial flowering plant in the mint family, Lamiaceae, that is native to much of the southeastern United States.",
  "sid": "monarda-bradburiana",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Lamiaceae",
+  "gname": "Monarda bradburiana Beck",
+  "key": 5341418,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

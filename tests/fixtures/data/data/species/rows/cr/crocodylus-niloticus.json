@@ -8,5 +8,18 @@
  "about": "The Nile crocodile is a large crocodilian native to freshwater habitats in Africa, where it is present in 26 countries.",
  "sid": "crocodylus-niloticus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Crocodylia",
+  "conf": 100,
+  "family": "Crocodylidae",
+  "gname": "Crocodylus niloticus Laurenti, 1768",
+  "key": 2441341,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "The orca, or killer whale, is a toothed whale and the largest member of the oceanic dolphin family.",
  "sid": "orcinus-orca",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Delphinidae",
+  "gname": "Orcinus orca (Linnaeus, 1758)",
+  "key": 2440483,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cetacea",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

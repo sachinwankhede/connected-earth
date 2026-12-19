@@ -8,5 +8,19 @@
  "about": "The white-nosed coati, also known as the coatimundi (), is a species of coati and a member of the family Procyonidae (raccoons and their relatives).",
  "sid": "nasua-narica",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Procyonidae",
+  "gname": "Nasua narica (Linnaeus, 1766)",
+  "key": 2433531,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

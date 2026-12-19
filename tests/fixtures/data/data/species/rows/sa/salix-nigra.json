@@ -8,5 +8,19 @@
  "about": "Salix nigra, or the black willow, is a species of willow native to a large portion of North America, from New Brunswick and southern Ontario west to Arizona and California, and south to northern…",
  "sid": "salix-nigra",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Salicaceae",
+  "gname": "Salix nigra Marshall",
+  "key": 5372854,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -7,5 +7,19 @@
  "ic": "hopper",
  "sid": "farfantepenaeus-aztecus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Malacostraca",
+  "conf": 100,
+  "family": "Penaeidae",
+  "gname": "Farfantepenaeus aztecus (Ives, 1891)",
+  "key": 2223838,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Decapoda",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

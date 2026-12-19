@@ -8,5 +8,18 @@
  "about": "Arctogadus glacialis, known also with ambiguous common names Arctic cod and polar cod, is an Arctic species of fish in the cod family Gadidae, related to the true cod (genus Gadus).",
  "sid": "boreogadus-saida",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Gadidae",
+  "gname": "Boreogadus saida (Lepechin, 1774)",
+  "key": 2415752,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Gadiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

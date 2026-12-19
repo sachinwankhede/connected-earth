@@ -8,5 +8,19 @@
  "about": "The kikau or western wattled honeyeater is a species of bird in the honeyeater family Meliphagidae.",
  "sid": "foulehaio-procerior",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Meliphagidae",
+  "gname": "Foulehaio procerior (Finsch & Hartlaub, 1867)",
+  "key": 8253009,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

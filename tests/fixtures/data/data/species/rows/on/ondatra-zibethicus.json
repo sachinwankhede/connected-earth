@@ -8,5 +8,19 @@
  "about": "The muskrat or common muskrat is a medium-sized semiaquatic rodent. Adult muskrats weigh 0.6–2 kg (1+1⁄4–4+1⁄2 lb), with a body length (excluding the tail) of 20–35 cm (8–14 in).",
  "sid": "ondatra-zibethicus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cricetidae",
+  "gname": "Ondatra zibethicus (Linnaeus, 1766)",
+  "key": 5219858,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

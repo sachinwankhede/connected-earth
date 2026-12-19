@@ -8,5 +8,19 @@
  "about": "Romalea is a genus of grasshoppers native to the Southeastern and South-central United States.",
  "sid": "romalea-microptera",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Romaleidae",
+  "gname": "Romalea microptera (Palisot de Beauvois, 1817)",
+  "key": 1714599,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Orthoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

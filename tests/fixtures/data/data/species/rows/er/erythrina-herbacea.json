@@ -8,5 +8,19 @@
  "about": "Erythrina herbacea, commonly known as the Eastern Coralbean, Cherokee Bean, Mamou in South Louisiana, Red Cardinal, or Cardinal Spear is a flowering shrub or small tree found throughout the…",
  "sid": "erythrina-herbacea",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Fabaceae",
+  "gname": "Erythrina herbacea L.",
+  "key": 5349731,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

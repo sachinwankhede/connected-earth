@@ -8,5 +8,18 @@
  "about": "The alewife or river herring is a species of herring found in North America. It is commonly anadromous but there are also significant landlocked populations.",
  "sid": "alosa-pseudoharengus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Clupeidae",
+  "gname": "Alosa pseudoharengus (Wilson, 1811)",
+  "key": 2412740,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Clupeiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

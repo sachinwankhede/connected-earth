@@ -8,5 +8,19 @@
  "about": "The crown-of-thorns starfish is a large starfish that preys upon hard coral polyps.",
  "sid": "acanthaster-planci",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Asteroidea",
+  "conf": 100,
+  "family": "Acanthasteridae",
+  "gname": "Acanthaster planci (Linnaeus, 1758)",
+  "key": 2271208,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Valvatida",
+  "phylum": "Echinodermata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

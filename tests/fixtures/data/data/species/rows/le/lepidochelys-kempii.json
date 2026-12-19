@@ -8,5 +8,18 @@
  "about": "Kemp's ridley sea turtle, also called commonly the Atlantic ridley sea turtle, Kemp's ridley turtle, and Kemp's ridley, is a species of turtle in the family Cheloniidae. L.",
  "sid": "lepidochelys-kempii",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Testudines",
+  "conf": 100,
+  "family": "Cheloniidae",
+  "gname": "Lepidochelys kempii Garman, 1880",
+  "key": 2442165,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

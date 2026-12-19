@@ -8,5 +8,18 @@
  "about": "The Exocoetidae are a family of saltwater ray-finned fish in the order Beloniformes, known colloquially as flying fish or flying cod, with about 64 species in seven genera.",
  "sid": "cheilopogon",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 95,
+  "family": "Exocoetidae",
+  "gname": "Cheilopogon Lowe, 1841",
+  "key": 2368477,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Beloniformes",
+  "phylum": "Chordata",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

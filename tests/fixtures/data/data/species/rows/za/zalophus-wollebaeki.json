@@ -8,5 +8,19 @@
  "about": "The Galápagos sea lion is a species of sea lion that lives and breeds on the Galápagos Islands and, in smaller numbers, on Isla de la Plata (Ecuador). They are the smallest sea lion species.",
  "sid": "zalophus-wollebaeki",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Otariidae",
+  "gname": "Zalophus wollebaeki Sivertsen, 1953",
+  "key": 2433460,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

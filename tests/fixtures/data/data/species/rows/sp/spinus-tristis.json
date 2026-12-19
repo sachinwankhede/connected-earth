@@ -8,5 +8,19 @@
  "about": "The American goldfinch is a small North American bird in the finch family.",
  "sid": "spinus-tristis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Fringillidae",
+  "gname": "Spinus tristis (Linnaeus, 1758)",
+  "key": 5231640,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

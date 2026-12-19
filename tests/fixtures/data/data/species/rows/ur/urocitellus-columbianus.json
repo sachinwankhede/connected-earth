@@ -8,5 +8,19 @@
  "about": "The Columbian ground squirrel is a species of rodent common in certain regions of Canada and the northwestern United States.",
  "sid": "urocitellus-columbianus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Sciuridae",
+  "gname": "Urocitellus columbianus (Ord, 1815)",
+  "key": 7786966,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

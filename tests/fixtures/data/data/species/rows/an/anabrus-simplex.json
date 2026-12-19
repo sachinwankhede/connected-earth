@@ -8,5 +8,19 @@
  "about": "The Mormon cricket is a large insect native to western North America in rangelands dominated by sagebrush and forbs.",
  "sid": "anabrus-simplex",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Tettigoniidae",
+  "gname": "Anabrus simplex Haldeman, 1852",
+  "key": 9111302,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Orthoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

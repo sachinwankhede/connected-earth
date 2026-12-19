@@ -8,5 +8,19 @@
  "about": "Bombus griseocollis is a species of bumblebee known commonly as the brown-belted bumblebee.",
  "sid": "bombus-griseocollis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Apidae",
+  "gname": "Bombus griseocollis (De Geer, 1773)",
+  "key": 1340409,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

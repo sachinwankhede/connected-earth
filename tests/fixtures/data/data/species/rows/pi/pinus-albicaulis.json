@@ -9,5 +9,19 @@
  "about": "Pinus albicaulis, known by the common names whitebark pine, white bark pine, white pine, pitch pine, scrub pine, and creeping pine, is a conifer tree native to the mountains of the western United…",
  "sid": "pinus-albicaulis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Pinopsida",
+  "conf": 99,
+  "family": "Pinaceae",
+  "gname": "Pinus albicaulis Engelm.",
+  "key": 5285183,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Pinales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "The toco toucan is a species of bird in the toucan family Ramphastidae.",
  "sid": "ramphastos-toco",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Ramphastidae",
+  "gname": "Ramphastos toco P.L.S.Müller, 1776",
+  "key": 2478765,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Piciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "The California sea lion is a coastal eared seal native to western North America. It is one of six species of sea lions.",
  "sid": "zalophus-californianus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Otariidae",
+  "gname": "Zalophus californianus (Lesson, 1828)",
+  "key": 2433458,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "Larix laricina, commonly known as the tamarack, hackmatack, eastern larch, black larch, red larch, or American larch, is a species of larch native to Canada, from eastern Yukon and Inuvik, Northwest…",
  "sid": "larix-laricina",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Pinopsida",
+  "conf": 99,
+  "family": "Pinaceae",
+  "gname": "Larix laricina (Du Roi) K.Koch",
+  "key": 2686231,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Pinales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

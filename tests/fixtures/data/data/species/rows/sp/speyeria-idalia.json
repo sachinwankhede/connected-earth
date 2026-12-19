@@ -8,5 +8,19 @@
  "about": "The regal fritillary is a striking nymphalid butterfly found in tallgrass and mixed-grass prairies in the east-central United States.",
  "sid": "speyeria-idalia",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Nymphalidae",
+  "gname": "Speyeria idalia (Drury, 1773)",
+  "key": 1905162,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

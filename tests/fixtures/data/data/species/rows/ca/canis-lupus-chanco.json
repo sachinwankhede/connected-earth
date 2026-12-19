@@ -8,5 +8,19 @@
  "about": "The Himalayan wolf is a canine of debated taxonomy. It is distinguished by its genetic markers, with mitochondrial DNA indicating that it is genetically basal to the Holarctic grey wolf, genetically…",
  "sid": "canis-lupus-chanco",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Canidae",
+  "gname": "Canis lupus chanco Gray, 1863",
+  "key": 6164182,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SUBSPECIES",
+  "src": "gbif"
+ }
 }

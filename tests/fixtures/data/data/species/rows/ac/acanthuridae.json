@@ -8,5 +8,18 @@
  "about": "The Acanthuridae are a family of ray-finned fishes, which includes surgeonfishes, tangs, and unicornfishes.",
  "sid": "acanthuridae",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 96,
+  "family": "Acanthuridae",
+  "gname": "Acanthuridae",
+  "key": 4233,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "FAMILY",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "Scutellaria galericulata, the common skullcap, marsh skullcap or hooded skullcap, is a hardy perennial herb native to northern areas of the Northern Hemisphere, including Europe, Asia, and almost all…",
  "sid": "scutellaria-galericulata",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Lamiaceae",
+  "gname": "Scutellaria galericulata L.",
+  "key": 2926759,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

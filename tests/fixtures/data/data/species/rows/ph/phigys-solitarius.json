@@ -8,5 +8,19 @@
  "about": "The collared lory is a species of parrot in the family Psittaculidae. It is endemic to the islands of Fiji.",
  "sid": "phigys-solitarius",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Psittacidae",
+  "gname": "Phigys solitarius (Suckow, 1800)",
+  "key": 2479295,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Psittaciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "Juncus maritimus, known as the sea rush, is a species of rush that grows on coastlines. It is sometimes considered conspecific with Juncus kraussii.",
  "sid": "juncus-maritimus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Juncaceae",
+  "gname": "Juncus maritimus Lam.",
+  "key": 2701869,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

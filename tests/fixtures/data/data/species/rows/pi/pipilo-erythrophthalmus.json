@@ -8,5 +8,19 @@
  "about": "The eastern towhee, also known as chewink, joree, or joree bird, is a large New World sparrow.",
  "sid": "pipilo-erythrophthalmus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Passerellidae",
+  "gname": "Pipilo erythrophthalmus (Linnaeus, 1758)",
+  "key": 2491205,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

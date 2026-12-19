@@ -8,5 +8,19 @@
  "about": "Pycnopodia helianthoides, commonly known as the sunflower sea star, is a large sea star found in the northeastern Pacific Ocean.",
  "sid": "pycnopodia-helianthoides",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Asteroidea",
+  "conf": 100,
+  "family": "Asteriidae",
+  "gname": "Pycnopodia helianthoides (Brandt, 1835)",
+  "key": 2274565,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Forcipulatida",
+  "phylum": "Echinodermata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

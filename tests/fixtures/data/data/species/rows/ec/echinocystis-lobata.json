@@ -8,5 +8,19 @@
  "about": "Echinocystis is a monotypic genus in the gourd family, Cucurbitaceae. The sole species is E. lobata, commonly called wild cucumber and prickly cucumber.",
  "sid": "echinocystis-lobata",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Cucurbitaceae",
+  "gname": "Echinocystis lobata (Michx.) Torr. & A.Gray",
+  "key": 5331404,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Cucurbitales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

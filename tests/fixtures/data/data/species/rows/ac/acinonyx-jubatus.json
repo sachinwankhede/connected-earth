@@ -8,5 +8,19 @@
  "about": "The cheetah is a species of large feline and the only living member of the genus Acinonyx.",
  "sid": "acinonyx-jubatus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Felidae",
+  "gname": "Acinonyx jubatus (Schreber, 1775)",
+  "key": 2435270,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

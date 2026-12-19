@@ -8,5 +8,19 @@
  "about": "The gray bat is a species of microbat endemic to North America.",
  "sid": "myotis-grisescens",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Vespertilionidae",
+  "gname": "Myotis grisescens A.H.Howell, 1909",
+  "key": 2432432,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Chiroptera",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

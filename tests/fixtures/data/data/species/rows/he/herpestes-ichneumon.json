@@ -8,5 +8,19 @@
  "about": "The Egyptian mongoose, also known as ichneumon (), is a mongoose species native to the tropical and subtropical grasslands, savannas, and shrublands of Africa and around the Mediterranean Basin in…",
  "sid": "herpestes-ichneumon",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Herpestidae",
+  "gname": "Herpestes ichneumon (Linnaeus, 1758)",
+  "key": 2434255,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

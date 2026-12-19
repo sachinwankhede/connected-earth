@@ -8,5 +8,18 @@
  "about": "Krill (Euphausiids) (sing.: krill) are small and exclusively marine crustaceans of the order Euphausiacea, found in all of the world's oceans.",
  "sid": "euphausiacea",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Malacostraca",
+  "conf": 96,
+  "gname": "Euphausiacea",
+  "key": 868,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Euphausiacea",
+  "phylum": "Arthropoda",
+  "rank": "ORDER",
+  "src": "gbif"
+ }
 }

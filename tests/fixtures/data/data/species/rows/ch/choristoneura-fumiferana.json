@@ -8,5 +8,19 @@
  "about": "Choristoneura is a genus of moths in the family Tortricidae. Several species are serious pests of conifers, such as spruce and are known as spruce budworms.",
  "sid": "choristoneura-fumiferana",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Tortricidae",
+  "gname": "Choristoneura fumiferana (Clemens, 1865)",
+  "key": 5102666,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

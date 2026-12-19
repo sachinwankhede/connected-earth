@@ -8,5 +8,19 @@
  "about": "Dall sheep or thinhorn sheep, is a species of wild sheep native to northwestern North America. O.",
  "sid": "ovis-dalli",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Bovidae",
+  "gname": "Ovis dalli Nelson, 1884",
+  "key": 2441118,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }
