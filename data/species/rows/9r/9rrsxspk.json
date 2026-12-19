@@ -32,5 +32,10 @@
  "cons": {
   "none": true,
   "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-redirect",
+  "link": "https://en.wikipedia.org/w/index.php?title=Perforate_St_John%27s-wort&redirect=no",
+  "at": "2026-12-19"
  }
 }

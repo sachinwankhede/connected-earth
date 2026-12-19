@@ -33,5 +33,10 @@
   "c": "VU",
   "q": "Q726901",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "gbif",
+  "link": "https://www.gbif.org/species/1340416",
+  "at": "2026-12-19"
  }
 }
