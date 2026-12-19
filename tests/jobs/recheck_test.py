@@ -103,6 +103,18 @@ class FillCons(unittest.TestCase):   # #1802 stage 3
         rows['d']['cons'] = {'none': True, 'at': '2026-12-19'}
         self.assertEqual(rc.fill_cons('.', dry=True, rows=rows, cons={'a': c, 'b': c}), (2, 1))   # "asked, no status" is left alone
 
+class NameSources(unittest.TestCase):   # #1799: where is a name shown?
+    def test_a_redirect_or_a_wikidata_name_is_a_source_and_the_rest_is_left(self):
+        listed = {'a': {'name': 'Bastard oak', 'page': 'Quercus sinuata'}, 'b': {'name': 'Mexican juniper', 'page': 'Juniperus ashei'}, 'c': {'name': 'Fir and juniper', 'page': 'Abies spectabilis'}, 'd': {'name': 'Elsewhere', 'page': 'Quercus sinuata'}}
+        def get(url):
+            if 'prop=pageprops' in url: return {'query': {'pages': {'1': {'title': 'Juniperus ashei', 'pageprops': {'wikibase_item': 'Q9'}}, '2': {'title': 'Abies spectabilis', 'pageprops': {'wikibase_item': 'Q8'}}}}}
+            if 'wbgetentities' in url: return {'entities': {'Q9': {'aliases': {'en': [{'value': 'Mexican Juniper'}]}}, 'Q8': {'claims': {'P1843': [{'mainsnak': {'datavalue': {'value': {'language': 'en', 'text': 'Himalayan fir'}}}}]}}}}
+            return {'query': {'redirects': [{'from': 'Bastard oak', 'to': 'Quercus sinuata'}, {'from': 'Elsewhere', 'to': 'Other page'}]}}
+        found, left = rc.name_sources('.', get, listed=listed)
+        self.assertEqual({k: v['src'] for k, v in found.items()}, {'a': 'wikipedia-redirect', 'b': 'wikidata'})
+        self.assertEqual(found['a']['link'], 'https://en.wikipedia.org/w/index.php?title=Bastard_oak&redirect=no'); self.assertEqual(found['b']['link'], 'https://www.wikidata.org/wiki/Q9')
+        self.assertEqual(sorted(left), ['c', 'd'])   # a redirect to some other page, and a name no record shows
+
 class RetireConservation(unittest.TestCase):   # #1802 stage 3b
     def _root(self, row_cons, asked=('abc',)):
         import tempfile
