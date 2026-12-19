@@ -22,8 +22,8 @@ from place_photos import _write_json
 
 KINDS = ('taxon', 'group', 'resource')
 REQUIRED = ('latin', 'name', 'tl', 'wiki', 'desc', 'ic', 'sid', 'sk')
-ROW_FIELDS = REQUIRED + ('cat', 'badge', 'about', 'aboutFrom', 'tax', 'cons', 'src', 'at', 'stage', 'was')   # was: the id a row had before the uid rewrite (#1706)
-EDITABLE = ('latin', 'name', 'tl', 'wiki', 'desc', 'ic', 'sk', 'cat', 'badge', 'about', 'aboutFrom', 'tax', 'cons', 'src', 'at', 'stage')   # not `sid`: R12
+ROW_FIELDS = REQUIRED + ('cat', 'badge', 'about', 'aboutFrom', 'nameFrom', 'tax', 'cons', 'src', 'at', 'stage', 'was')   # was: the id a row had before the uid rewrite (#1706)
+EDITABLE = ('latin', 'name', 'tl', 'wiki', 'desc', 'ic', 'sk', 'cat', 'badge', 'about', 'aboutFrom', 'nameFrom', 'tax', 'cons', 'src', 'at', 'stage')   # not `sid`: R12
 ID_RE = re.compile(r'^[a-z0-9]+(-[a-z0-9]+)*$')
 SKIP = ('links.json', 'order.json', 'species.json', 'bounds.json')
 
@@ -220,6 +220,8 @@ class Rows:
         if new.get('tax') is None: new.pop('tax', None)   # no taxonomy: the key goes, it is not written as null
         if 'cons' not in changes and old.get('sk') == 'taxon' and (new.get('sk') != 'taxon' or old.get('latin') != new.get('latin')): new.pop('cons', None)   # the status was read for the old name or kind; the conservation job asks again (#1802 stage 3)
         if new.get('cons') is None: new.pop('cons', None)
+        if 'nameFrom' not in changes and old.get('name') != new.get('name'): new.pop('nameFrom', None)   # the source showed the old name (#1799)
+        if new.get('nameFrom') is None: new.pop('nameFrom', None)
         if new.get('stage') is None: new.pop('stage', None)   # no stage means main: the key goes, it is not written as null
         if new == old: return self._result('update', 'unchanged', sid, dry)
         errs = self.check(new, old)

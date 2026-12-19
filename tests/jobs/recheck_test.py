@@ -117,6 +117,18 @@ class NameSources(unittest.TestCase):   # #1799: where is a name shown?
         self.assertEqual(found['a']['link'], 'https://en.wikipedia.org/w/index.php?title=Bastard_oak&redirect=no'); self.assertEqual(found['b']['link'], 'https://www.wikidata.org/wiki/Q9')
         self.assertEqual(found['d']['link'], 'https://www.gbif.org/species/7'); self.assertEqual(left, {})
 
+class FillNameFrom(unittest.TestCase):   # #1799
+    def test_the_row_gets_where_its_name_is_shown(self):
+        import tempfile, rows_test as RT, species
+        d = tempfile.mkdtemp(); RT.build(d)
+        RT.w(d, 'data/species/rows/a1/a1.json', dict(RT.row('a1', 'Bastard oak', 'Quercus sinuata', latin='Quercus sinuata', tl=1)), indent=1)
+        RT.w(d, 'data/audit/name_recheck.json', {'a1': {'name': 'Bastard oak', 'page': 'Quercus sinuata', 'at': '2026-12-18'}, 'zz': {'name': 'Gone', 'page': 'Nowhere', 'at': '2026-12-18'}}, indent=0)
+        get = lambda url: {'query': {'redirects': [{'from': 'Bastard oak', 'to': 'Quercus sinuata'}]}}
+        n, left = rc.fill_name_from(d, get, '2026-12-19', 0, True); self.assertEqual(n, 1); self.assertNotIn('nameFrom', species.table(d)['a1'])   # a dry run writes nothing
+        n, left = rc.fill_name_from(d, get, '2026-12-19', 0, False); self.assertEqual(species.table(d)['a1']['nameFrom'], {'src': 'wikipedia-redirect', 'link': 'https://en.wikipedia.org/w/index.php?title=Bastard_oak&redirect=no', 'at': '2026-12-19'})
+        self.assertEqual(rc.fill_name_from(d, get, '2026-12-20', 0, False)[0], 0)   # recorded once: not again
+        import rows as rowlib; w = rowlib.Rows(d); w.update('a1', {'name': 'Other oak'}); self.assertNotIn('nameFrom', species.table(d)['a1'])   # a new name loses the old name's source
+
 class RetireConservation(unittest.TestCase):   # #1802 stage 3b
     def _root(self, row_cons, asked=('abc',)):
         import tempfile
