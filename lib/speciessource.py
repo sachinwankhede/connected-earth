@@ -63,7 +63,7 @@ def row_errors(root):
 
 SPECIES_FILES = {'rows', 'about.json', 'about_source.json', 'order_names.json', 'search_vocabulary.json', 'tab_groups.json',
                  'taxonomy_manual.json', 'taxonomy_renamed.json', 'taxonomy_review.json'}
-RETIRING = {'conservation.json', 'conservation_asked.json'}   # still on disk until the data job `recheck.py retirecons` removes them (#1802 stage 3b); a follow-up pull request then drops this line
+RETIRING = set()   # nothing is waiting to be retired: the conservation files went in #1802 stage 3b, taxonomy.json in stage 2d
 
 def file_errors(root):
     """data/species/ holds the per-species rows plus these named lists; a species fact has one home, its row (#1802). A new shared file there, such as a per-species table beside the rows, fails here: put the fact in the row, or name the list in SPECIES_FILES with a reason in the pull request."""
