@@ -19,9 +19,11 @@ old = RT.titles_of
 RT.titles_of = lambda pages, get: {t: (t, 'Q1' if t == 'Near' else 'Q2') for t in pages}
 def get(url):
     return {'entities': {'Q1': {'claims': {'P625': [{'mainsnak': {'datavalue': {'value': {'latitude': 1.0, 'longitude': 1.01}}}}]}}, 'Q2': {'claims': {'P625': [{'mainsnak': {'datavalue': {'value': {'latitude': 9.0, 'longitude': 9.0}}}}]}}}}
-try: w = P.wikidata_sources([('n', {'lat': 1.0, 'lon': 1.0, 'imgwiki': 'Near'}), ('f', {'lat': 1.0, 'lon': 1.0, 'imgwiki': 'Far'}), ('x', {'lat': 1.0, 'lon': 1.0})], get)
+seen = {}
+try: w = P.wikidata_sources([('n', {'lat': 1.0, 'lon': 1.0, 'imgwiki': 'Near'}), ('f', {'lat': 1.0, 'lon': 1.0, 'imgwiki': 'Far'}), ('x', {'lat': 1.0, 'lon': 1.0})], get, seen=seen)
 finally: RT.titles_of = old
 assert list(w) == ['n'] and w['n'].startswith('https://en.wikipedia.org/wiki/Near ('), w
+assert seen['f'][1] == 'Q2' and seen['f'][3] > 1000 and seen['x'] == (None, None, None, None), seen   # the trial report sees a far coordinate and a place with no article (#1845)
 pin = {'a': {'src': 'inside its padus outline (data/outline_records.json)'}, 'b': {'src': 'https://x.org/y (a link)'}, 'c': {'src': 'unknown'}}
 import place_inputs
 class Fake:
