@@ -8,5 +8,19 @@
  "about": "Schoenoplectus tabernaemontani is a species of flowering plant in the sedge family known by the common names grey club-rush, softstem bulrush, and great bulrush.",
  "sid": "schoenoplectus-tabernaemontani",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Cyperaceae",
+  "gname": "Schoenoplectus tabernaemontani (C.C.Gmel.) Palla",
+  "key": 2711157,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

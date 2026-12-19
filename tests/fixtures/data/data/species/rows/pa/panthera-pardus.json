@@ -8,5 +8,19 @@
  "about": "The leopard is one of the five extant cat species in the genus Panthera. It has a pale yellowish to dark golden fur with dark spots grouped in rosettes.",
  "sid": "panthera-pardus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Felidae",
+  "gname": "Panthera pardus (Linnaeus, 1758)",
+  "key": 5219436,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

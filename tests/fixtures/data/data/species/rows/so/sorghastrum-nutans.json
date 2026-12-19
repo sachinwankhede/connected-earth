@@ -8,5 +8,19 @@
  "about": "Sorghastrum nutans, known as Indiangrass, is a North American prairie grass found in the United States and Canada, especially in the Great Plains and tallgrass prairies.",
  "sid": "sorghastrum-nutans",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Poaceae",
+  "gname": "Sorghastrum nutans (L.) Nash",
+  "key": 2704414,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

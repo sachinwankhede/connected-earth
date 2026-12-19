@@ -8,5 +8,19 @@
  "about": "Quercus suber, commonly called the cork oak, is a medium-sized, evergreen oak tree in the section Quercus sect. Cerris.",
  "sid": "quercus-suber",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Fagaceae",
+  "gname": "Quercus suber L.",
+  "key": 2879411,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

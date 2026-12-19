@@ -8,5 +8,19 @@
  "about": "Pedicularis canadensis, commonly called Canadian lousewort or wood betony, is a flowering plant in the family Orobanchaceae.",
  "sid": "pedicularis-canadensis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Orobanchaceae",
+  "gname": "Pedicularis canadensis L.",
+  "key": 3171674,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

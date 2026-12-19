@@ -8,5 +8,19 @@
  "about": "The okapi, also known as forest giraffe and zebra giraffe, is an artiodactyl mammal that is endemic to the northeast Democratic Republic of the Congo. It is the only species in the genus Okapia.",
  "sid": "okapia-johnstoni",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Giraffidae",
+  "gname": "Okapia johnstoni (P.L.Sclater, 1901)",
+  "key": 2441207,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

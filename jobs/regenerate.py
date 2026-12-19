@@ -162,7 +162,7 @@ def rule1_check(place, rings, root, getj=None):
     wkt = search_shape(place, rings)[0] if rings else None
     if not wkt: return {'checked': 0, 'outside': [], 'why': 'the outline gives no search shape'}
     getj = getj or _gbif_json
-    tab = _sp.table(root); tax = json.load(open(os.path.join(root, 'data', 'species', 'taxonomy.json')))
+    tab = _sp.table(root); tax = _sp.taxonomy_of(tab)
     mine = []
     for n in place['nodes']:
         r = tab.get(n.get('sp')) or {}; t = tax.get(n.get('sp')) or {}
@@ -206,7 +206,7 @@ def genus_candidates(place, rings, root, getj=None, km=6.0, top=5, have=None):
     import urllib.parse, species as _sp, place_inputs
     getj = getj or _gbif_json
     wkt, shape = search_shape(place, rings, km)
-    tax = json.load(open(os.path.join(root, 'data', 'species', 'taxonomy.json')))
+    tax = _sp.taxonomy(root)
     by_key = {int(t['key']): s for s, t in tax.items() if t.get('rank') == 'SPECIES' and t.get('key')}
     have = have if have is not None else ((place_inputs.PlaceInputs(root).recs.get(place['id']) or {}).get('area') or {})
     out, other = {}, 0
@@ -234,7 +234,7 @@ def gbif_evidence(place, rings, root, getj=None, km=6.0, have=None):
     import species as _sp, place_inputs
     getj = getj or _gbif_json
     wkt, shape = search_shape(place, rings, km)
-    tab = _sp.table(root); tax = json.load(open(os.path.join(root, 'data', 'species', 'taxonomy.json')))
+    tab = _sp.table(root); tax = _sp.taxonomy_of(tab)
     have = have if have is not None else ((place_inputs.PlaceInputs(root).recs.get(place['id']) or {}).get('area') or {})
     got, none = {}, []
     for sid in place_inputs.species_of(place, _sp_rows(root)):

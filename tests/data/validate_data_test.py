@@ -177,7 +177,7 @@ class PlaceRules(unittest.TestCase):
     def test_a_link_the_taxonomy_shows_cannot_be_right_fails(self):
         v, d = self.tree({'a': {'id': 'a', 'name': 'Alpha Park', 'lat': 1, 'lon': 1, 'nodes': [{'id': 'rose', 'sp': 'rosa'}, {'id': 'dolphin', 'sp': 'tursiops'}, {'id': 'fish', 'sp': 'clupea'}], 'raw': [['rose', 'dolphin'], ['fish', 'dolphin']]}})
         os.makedirs(os.path.join(d, 'data/species'))
-        json.dump({'rosa': {'kingdom': 'Plantae'}, 'tursiops': {'order': 'Cetacea', 'kingdom': 'Animalia'}, 'clupea': {'kingdom': 'Animalia'}}, open(os.path.join(d, 'data/species/taxonomy.json'), 'w'))
+        import rows_test as RT; RT.put_tax(d, {'rosa': {'kingdom': 'Plantae'}, 'tursiops': {'order': 'Cetacea', 'kingdom': 'Animalia'}, 'clupea': {'kingdom': 'Animalia'}})
         out = v.implausible_links(d); self.assertEqual(len(out), 1); self.assertIn('a: rose -> dolphin', out[0])
 
     def test_a_place_whose_id_is_not_its_file_name_fails(self):
@@ -297,8 +297,8 @@ class IdentityRule(unittest.TestCase):   # owner 17 Dec, #1738: a species row's 
     def test_a_row_whose_latin_name_is_not_the_accepted_name_is_an_error_beyond_the_limit(self):
         import validate_data as v
         d = tempfile.mkdtemp()
-        os.makedirs(os.path.join(d, 'data/species')); json.dump({'a': {'rank': 'SPECIES', 'match': 'fuzzy', 'gname': 'Gyps rueppellii (A.E.Brehm, 1852)'}, 'b': {'rank': 'SPECIES', 'match': 'exact', 'gname': 'Canis lupus Linnaeus'}}, open(os.path.join(d, 'data/species/taxonomy.json'), 'w'))
-        sp = {'a': {'sk': 'taxon', 'latin': 'Gyps rueppelli', 'name': 'Vulture'}, 'b': {'sk': 'taxon', 'latin': 'Canis lupus', 'name': 'Wolf'}, 'c': {'sk': 'group', 'latin': 'Termitoidae'}}
+        tx = {'a': {'rank': 'SPECIES', 'match': 'fuzzy', 'gname': 'Gyps rueppellii (A.E.Brehm, 1852)'}, 'b': {'rank': 'SPECIES', 'match': 'exact', 'gname': 'Canis lupus Linnaeus'}}
+        sp = {'a': {'sk': 'taxon', 'latin': 'Gyps rueppelli', 'name': 'Vulture', 'tax': tx['a']}, 'b': {'sk': 'taxon', 'latin': 'Canis lupus', 'name': 'Wolf', 'tax': tx['b']}, 'c': {'sk': 'group', 'latin': 'Termitoidae'}}
         old = v.IDENTITY_LIMIT
         try:
             v.IDENTITY_LIMIT = 0; out = v.identity_errors(d, sp)
@@ -392,8 +392,8 @@ class ObligateScavenger(unittest.TestCase):
     def tree(self, r, link):
         sp = {'cathartes aura': {'latin': 'Cathartes aura', 'name': 'Turkey Vulture', 'tl': 3, 'wiki': 'Cathartes aura', 'desc': 'd', 'ic': 'x', 'sid': 'cathartes-aura', 'sk': 'taxon'},
               'odocoileus virginianus': {'latin': 'Odocoileus virginianus', 'name': 'Deer', 'tl': 2, 'wiki': 'Odocoileus virginianus', 'desc': 'd', 'ic': 'x', 'sid': 'odocoileus-virginianus', 'sk': 'taxon'}}
+        sp['cathartes aura']['tax'] = {'family': 'Cathartidae', 'gname': 'Cathartes aura (Linnaeus, 1758)', 'class': 'Aves', 'order': 'Cathartiformes', 'kingdom': 'Animalia', 'phylum': 'Chordata', 'rank': 'SPECIES', 'key': 1, 'conf': 100, 'match': 'exact', 'src': 'gbif', 'at': '2026-12-01'}   # the match is the row's own (#1802)
         put(r, 'data/species/species.json', sp)
-        put(r, 'data/species/taxonomy.json', {'cathartes-aura': {'family': 'Cathartidae', 'gname': 'Cathartes aura (Linnaeus, 1758)', 'class': 'Aves', 'order': 'Cathartiformes', 'kingdom': 'Animalia', 'phylum': 'Chordata', 'rank': 'SPECIES', 'key': 1, 'conf': 100, 'match': 'exact', 'src': 'gbif', 'at': '2026-12-01'}})
         put(r, 'data/places/p.json', {'id': 'p', 'nodes': [{'id': 'deer', 'sp': 'odocoileus-virginianus'}, {'id': 'vul', 'sp': 'cathartes-aura'}], 'raw': [link]})
     def errors(self, link, limit):
         import validate_data

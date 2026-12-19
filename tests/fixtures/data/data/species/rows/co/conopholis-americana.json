@@ -7,5 +7,19 @@
  "ic": "aspen",
  "sid": "conopholis-americana",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Orobanchaceae",
+  "gname": "Conopholis americana (L.) Wallr.",
+  "key": 3173310,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

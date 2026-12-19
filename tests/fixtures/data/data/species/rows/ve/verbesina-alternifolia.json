@@ -8,5 +8,19 @@
  "about": "Verbesina alternifolia is a species of flowering plant in the family Asteraceae. It is commonly known as wingstem or yellow ironweed.",
  "sid": "verbesina-alternifolia",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Asteraceae",
+  "gname": "Verbesina alternifolia (L.) Britton ex Kearney",
+  "key": 3147815,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

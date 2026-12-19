@@ -8,5 +8,19 @@
  "about": "The American marten, also known as the American pine marten, is a species of North American mammal, a member of the family Mustelidae. The species is sometimes referred to as simply the pine marten.",
  "sid": "martes-americana",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Mustelidae",
+  "gname": "Martes americana (Turton, 1806)",
+  "key": 5218864,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

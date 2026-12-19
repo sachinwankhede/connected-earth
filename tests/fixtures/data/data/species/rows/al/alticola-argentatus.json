@@ -8,5 +8,19 @@
  "about": "The silver mountain vole is a species of rodent in the family Cricetidae. They are distinguished by their silver-grey pelage, long vibrissae, rootless hypsodont molars and angular skull shape.",
  "sid": "alticola-argentatus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cricetidae",
+  "gname": "Alticola argentatus (Severtzov, 1879)",
+  "key": 2438712,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

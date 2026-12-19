@@ -8,5 +8,19 @@
  "about": "Bursera simaruba, the gumbo-limbo, copperwood, tourist tree, turpentine tree, almácigo, or West Indian birch, is a tree species in the family Burseraceae.",
  "sid": "bursera-simaruba",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Burseraceae",
+  "gname": "Bursera simaruba (L.) Sarg.",
+  "key": 3190450,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Sapindales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

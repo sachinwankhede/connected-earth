@@ -8,5 +8,18 @@
  "about": "The red lionfish is a venomous coral reef fish in the family Scorpaenidae, order Scorpaeniformes.",
  "sid": "pterois-volitans",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Scorpaenidae",
+  "gname": "Pterois volitans (Linnaeus, 1758)",
+  "key": 2334438,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Scorpaeniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

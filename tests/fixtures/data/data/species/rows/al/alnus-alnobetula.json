@@ -8,5 +8,19 @@
  "about": "Alnus alnobetula, the green alder, is a common shrub or small tree widespread across much of Europe, Asia, and North America.",
  "sid": "alnus-alnobetula",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Betulaceae",
+  "gname": "Alnus alnobetula (Ehrh.) K.Koch",
+  "key": 8956987,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

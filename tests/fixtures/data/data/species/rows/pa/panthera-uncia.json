@@ -9,5 +9,19 @@
  "about": "The snow leopard is a felid species in the genus Panthera. It has a thick whitish to grey fur with black spots on the head and neck, with larger rosettes on the back, flanks and bushy tail.",
  "sid": "panthera-uncia",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Felidae",
+  "gname": "Panthera uncia (Schreber, 1775)",
+  "key": 5787213,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

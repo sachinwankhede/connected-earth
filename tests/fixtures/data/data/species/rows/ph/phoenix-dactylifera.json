@@ -8,5 +8,19 @@
  "about": "Phoenix dactylifera, commonly known as the date palm, is a flowering-plant species in the palm family Arecaceae, native to the region from the Gulf States and Iraq to Pakistan and India.",
  "sid": "phoenix-dactylifera",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Arecaceae",
+  "gname": "Phoenix dactylifera L.",
+  "key": 6109699,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Arecales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

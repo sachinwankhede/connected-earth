@@ -8,5 +8,19 @@
  "about": "The tiger shark is a species of ground shark, and the only extant member of the genus Galeocerdo and family Galeocerdonidae.",
  "sid": "galeocerdo-cuvier",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Elasmobranchii",
+  "conf": 100,
+  "family": "Carcharhinidae",
+  "gname": "Galeocerdo cuvier (Péron & Lesueur, 1822)",
+  "key": 2418234,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carcharhiniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

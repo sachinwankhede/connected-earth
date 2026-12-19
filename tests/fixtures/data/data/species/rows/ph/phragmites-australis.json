@@ -8,5 +8,19 @@
  "about": "Phragmites () is a genus of six species of large perennial reed grasses found in wetlands throughout temperate and tropical regions of the world.",
  "sid": "phragmites-australis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Poaceae",
+  "gname": "Phragmites australis (Cav.) Trin. ex Steud.",
+  "key": 5290149,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

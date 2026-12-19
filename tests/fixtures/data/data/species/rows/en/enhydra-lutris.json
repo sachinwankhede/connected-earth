@@ -8,5 +8,19 @@
  "about": "The sea otter is a marine mammal native to the coasts of the northern and eastern North Pacific Ocean.",
  "sid": "enhydra-lutris",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Mustelidae",
+  "gname": "Enhydra lutris (Linnaeus, 1758)",
+  "key": 2433670,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

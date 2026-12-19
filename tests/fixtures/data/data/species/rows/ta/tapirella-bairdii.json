@@ -8,5 +8,19 @@
  "about": "The Baird's tapir, also known as the Central American tapir, is a species of tapir native to Mexico, Central America, and northwestern South America.",
  "sid": "tapirella-bairdii",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Tapiridae",
+  "gname": "Tapirella bairdii (Gill, 1865)",
+  "key": 8395500,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perissodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

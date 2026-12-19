@@ -8,5 +8,19 @@
  "about": "The desert locust is a species of locust in the grasshopper family, Acrididae.",
  "sid": "schistocerca-gregaria",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Acrididae",
+  "gname": "Schistocerca gregaria (Forskål, 1775)",
+  "key": 1707320,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Orthoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

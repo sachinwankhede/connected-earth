@@ -8,5 +8,19 @@
  "about": "Chamaenerion angustifolium is a perennial herbaceous flowering plant in the willowherb family, Onagraceae.",
  "sid": "chamaenerion-angustifolium",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Onagraceae",
+  "gname": "Chamaenerion angustifolium (L.) Scop.",
+  "key": 6428353,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Myrtales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

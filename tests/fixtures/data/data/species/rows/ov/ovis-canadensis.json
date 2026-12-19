@@ -8,5 +8,19 @@
  "about": "The bighorn sheep or bighorn is a species of sheep native to North America.",
  "sid": "ovis-canadensis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Bovidae",
+  "gname": "Ovis canadensis Shaw, 1804",
+  "key": 2441119,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

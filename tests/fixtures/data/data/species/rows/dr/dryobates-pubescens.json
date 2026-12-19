@@ -8,5 +8,19 @@
  "about": "The downy woodpecker is a species of woodpecker, the smallest in North America. Length ranges from 14 to 18 cm (5.5 to 7.1 in).",
  "sid": "dryobates-pubescens",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Picidae",
+  "gname": "Dryobates pubescens (Linnaeus, 1766)",
+  "key": 9149595,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Piciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

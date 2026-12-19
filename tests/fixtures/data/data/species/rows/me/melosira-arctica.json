@@ -7,5 +7,19 @@
  "ic": "algae",
  "sid": "melosira-arctica",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Bacillariophyceae",
+  "conf": 97,
+  "family": "Melosiraceae",
+  "gname": "Melosira arctica Dickie, 1852",
+  "key": 3194071,
+  "kingdom": "Chromista",
+  "match": "exact",
+  "order": "Melosirales",
+  "phylum": "Ochrophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

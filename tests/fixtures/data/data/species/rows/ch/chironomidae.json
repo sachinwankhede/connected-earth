@@ -8,5 +8,19 @@
  "about": "Chironomidae , commonly known as non-biting midges or chironomids , are a family of Nematoceran flies with a global distribution.",
  "sid": "chironomidae",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 96,
+  "family": "Chironomidae",
+  "gname": "Chironomidae",
+  "key": 3343,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Diptera",
+  "phylum": "Arthropoda",
+  "rank": "FAMILY",
+  "src": "gbif"
+ }
 }

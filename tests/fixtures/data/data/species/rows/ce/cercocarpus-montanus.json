@@ -8,5 +8,19 @@
  "about": "Cercocarpus montanus is a North American species of shrub or small tree in the family Rosaceae native to northern Mexico and the western United States.",
  "sid": "cercocarpus-montanus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Rosaceae",
+  "gname": "Cercocarpus montanus Raf.",
+  "key": 3001912,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

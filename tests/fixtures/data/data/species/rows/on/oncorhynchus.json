@@ -9,5 +9,18 @@
  "about": "Oncorhynchus is a genus of ray-finned fish in the subfamily Salmoninae of the family Salmonidae, native to coldwater tributaries of the North Pacific basin.",
  "sid": "oncorhynchus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 96,
+  "family": "Salmonidae",
+  "gname": "Oncorhynchus Suckley, 1861",
+  "key": 2351426,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Salmoniformes",
+  "phylum": "Chordata",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

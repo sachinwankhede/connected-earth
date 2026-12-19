@@ -9,5 +9,19 @@
  "about": "The African forest elephant is an elephant species native to humid tropical forests in West Africa and the Congo Basin. It was first described in 1900.",
  "sid": "loxodonta-cyclotis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Elephantidae",
+  "gname": "Loxodonta cyclotis (Matschie, 1900)",
+  "key": 2435349,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Proboscidea",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

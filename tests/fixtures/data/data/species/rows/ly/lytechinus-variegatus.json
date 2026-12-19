@@ -8,5 +8,19 @@
  "about": "Lytechinus variegatus, commonly called the green sea urchin or the variegated sea urchin, is a species of sea urchin that can be found in the warm waters of the western Atlantic Ocean and Caribbean…",
  "sid": "lytechinus-variegatus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Echinoidea",
+  "conf": 100,
+  "family": "Toxopneustidae",
+  "gname": "Lytechinus variegatus (Lamarck, 1816)",
+  "key": 2278884,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Camarodonta",
+  "phylum": "Echinodermata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

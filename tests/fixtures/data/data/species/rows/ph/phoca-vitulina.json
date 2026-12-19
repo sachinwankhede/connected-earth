@@ -8,5 +8,19 @@
  "about": "The harbor (or harbour) seal, also known as the common seal, is a true seal found along temperate and Arctic marine coastlines of the Northern Hemisphere.",
  "sid": "phoca-vitulina",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Phocidae",
+  "gname": "Phoca vitulina Linnaeus, 1758",
+  "key": 2434793,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

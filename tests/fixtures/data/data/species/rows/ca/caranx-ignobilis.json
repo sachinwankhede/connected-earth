@@ -8,5 +8,18 @@
  "about": "The giant trevally, also known as the lowly trevally, barrier trevally, giant kingfish, or ulua, is a species of large marine fish classified in the jack family, Carangidae.",
  "sid": "caranx-ignobilis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Carangidae",
+  "gname": "Caranx ignobilis (Forsskål, 1775)",
+  "key": 2390805,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

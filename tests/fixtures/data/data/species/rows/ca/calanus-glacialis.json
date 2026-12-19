@@ -8,5 +8,19 @@
  "about": "Calanus glacialis is an Arctic copepod found in the north-western Atlantic Ocean, adjoining waters, and the northwestern Pacific and its nearby waters.",
  "sid": "calanus-glacialis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Copepoda",
+  "conf": 100,
+  "family": "Calanidae",
+  "gname": "Calanus glacialis Jaschnov, 1955",
+  "key": 5166402,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Calanoida",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

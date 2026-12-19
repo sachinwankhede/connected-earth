@@ -8,5 +8,19 @@
  "about": "The Uinta ground squirrel, commonly called a \"chisler\" and Potgut in northern Utah, is a species of rodent native to the western United States.",
  "sid": "urocitellus-armatus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Sciuridae",
+  "gname": "Urocitellus armatus (Kennicott, 1863)",
+  "key": 8151861,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

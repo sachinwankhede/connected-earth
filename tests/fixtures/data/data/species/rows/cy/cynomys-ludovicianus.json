@@ -8,5 +8,19 @@
  "about": "The black-tailed prairie dog is a rodent of the family Sciuridae (the squirrels) found in the Great Plains of North America from about the United States–Canada border to the United States–Mexico…",
  "sid": "cynomys-ludovicianus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Sciuridae",
+  "gname": "Cynomys ludovicianus (Ord, 1815)",
+  "key": 2437232,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

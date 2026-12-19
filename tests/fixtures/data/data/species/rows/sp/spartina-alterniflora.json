@@ -9,5 +9,19 @@
  "about": "Sporobolus alterniflorus, or synonymously known as Spartina alterniflora, the smooth cordgrass, saltmarsh cordgrass, or salt-water cordgrass, is a perennial deciduous grass which is found in…",
  "sid": "spartina-alterniflora",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 98,
+  "family": "Poaceae",
+  "gname": "Spartina alterniflora Loisel.",
+  "key": 5290035,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "Henslow's sparrow is a North American passerine bird in the family Passerellidae. It was named by John James Audubon in honor of John Stevens Henslow.",
  "sid": "centronyx-henslowii",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Passerellidae",
+  "gname": "Centronyx henslowii (Audubon, 1829)",
+  "key": 10850807,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

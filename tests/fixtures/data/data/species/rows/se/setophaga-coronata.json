@@ -8,5 +8,19 @@
  "about": "The yellow-rumped warbler is a North American bird species that can be commonly observed all across the continent. Its extensive range connects both the Pacific and Atlantic coasts of the U.S.",
  "sid": "setophaga-coronata",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Parulidae",
+  "gname": "Setophaga coronata (Linnaeus, 1766)",
+  "key": 7341805,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

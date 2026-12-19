@@ -7,5 +7,19 @@
  "ic": "aspen",
  "sid": "salix-pulchra",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Salicaceae",
+  "gname": "Salix pulchra Cham.",
+  "key": 5372732,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

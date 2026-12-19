@@ -9,5 +9,19 @@
  "about": "Abies religiosa, the oyamel fir or sacred fir, (known as oyamel in Spanish) is a fir native to the mountains of central and southern Mexico and western Guatemala.",
  "sid": "abies-religiosa",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Pinopsida",
+  "conf": 97,
+  "family": "Pinaceae",
+  "gname": "Abies religiosa (Kunth) Schltdl. & Cham.",
+  "key": 2685527,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Pinales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

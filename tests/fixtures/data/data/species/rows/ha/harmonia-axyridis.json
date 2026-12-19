@@ -8,5 +8,19 @@
  "about": "Harmonia axyridis is a lady beetle or ladybird species that is most commonly known as the harlequin, Asian, or multicoloured Asian lady beetle.",
  "sid": "harmonia-axyridis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Coccinellidae",
+  "gname": "Harmonia axyridis (Pallas, 1773)",
+  "key": 4989904,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Coleoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

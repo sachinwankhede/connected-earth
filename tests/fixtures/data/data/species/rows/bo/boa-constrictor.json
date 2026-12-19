@@ -8,5 +8,18 @@
  "about": "The boa constrictor, also known as the common boa, is a species of large, non-venomous, heavy-bodied snake that is frequently kept and bred in captivity.",
  "sid": "boa-constrictor",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Boidae",
+  "gname": "Boa constrictor Linnaeus, 1758",
+  "key": 2464899,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

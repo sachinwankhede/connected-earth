@@ -9,5 +9,18 @@
  "about": "The lake trout is a freshwater char living mainly in lakes in Northern North America. Other names for it include mackinaw, namaycush, lake char (or charr), touladi, togue, laker, and grey trout.",
  "sid": "salvelinus-namaycush",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Salmonidae",
+  "gname": "Salvelinus namaycush (Walbaum, 1792)",
+  "key": 2351327,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Salmoniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

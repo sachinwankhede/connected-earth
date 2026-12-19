@@ -8,5 +8,16 @@
  "about": "Termites are a group of eusocial insects which consume a variety of decaying plant material, generally in the form of wood, leaf litter, and soil humus.",
  "sid": "termitoidae",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "kingdom": "Animalia",
+  "match": "manual",
+  "note": "the termites; classed inside Blattodea, no single family",
+  "order": "Blattodea",
+  "phylum": "Arthropoda",
+  "rank": "EPIFAMILY",
+  "src": "manual"
+ }
 }

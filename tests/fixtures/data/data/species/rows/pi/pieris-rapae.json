@@ -8,5 +8,19 @@
  "about": "Pieris rapae is a small-to-medium-sized butterfly species of the whites-and-yellows family Pieridae.",
  "sid": "pieris-rapae",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Pieridae",
+  "gname": "Pieris rapae (Linnaeus, 1758)",
+  "key": 1920496,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

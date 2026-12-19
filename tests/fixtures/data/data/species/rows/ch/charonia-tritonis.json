@@ -8,5 +8,19 @@
  "about": "Charonia tritonis, common name the Triton's trumpet, the giant triton, the Pacific triton or pū is a species of very large sea snail, a marine gastropod mollusc in the family Charoniidae, the…",
  "sid": "charonia-tritonis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Gastropoda",
+  "conf": 100,
+  "family": "Charoniidae",
+  "gname": "Charonia tritonis (Linnaeus, 1758)",
+  "key": 5192644,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Littorinimorpha",
+  "phylum": "Mollusca",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

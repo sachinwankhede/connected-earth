@@ -8,5 +8,19 @@
  "about": "The snow sheep, or Siberian bighorn sheep, is a species of sheep from the mountainous areas in the northeast of Siberia.",
  "sid": "ovis-nivicola",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Bovidae",
+  "gname": "Ovis nivicola Eschscholtz, 1829",
+  "key": 2441120,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

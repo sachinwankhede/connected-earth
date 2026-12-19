@@ -8,5 +8,19 @@
  "about": "The sea lamprey is a parasitic lamprey native to the Northern Hemisphere. It is sometimes referred to as the \"vampire fish\".",
  "sid": "petromyzon-marinus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Petromyzonti",
+  "conf": 100,
+  "family": "Petromyzontidae",
+  "gname": "Petromyzon marinus Linnaeus, 1758",
+  "key": 8236498,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Petromyzontiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

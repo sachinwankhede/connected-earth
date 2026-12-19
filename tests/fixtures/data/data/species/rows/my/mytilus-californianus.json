@@ -8,5 +8,19 @@
  "about": "The California mussel is a large edible mussel, a marine bivalve mollusk in the family Mytilidae.",
  "sid": "mytilus-californianus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Bivalvia",
+  "conf": 100,
+  "family": "Mytilidae",
+  "gname": "Mytilus californianus Conrad, 1837",
+  "key": 2285680,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Mytilida",
+  "phylum": "Mollusca",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

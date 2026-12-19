@@ -9,5 +9,19 @@
  "about": "Biological soil crusts, often abbreviated as biocrusts, are communities of living organisms inhabiting the surface of soils in arid and semi-arid ecosystems, which form stable aggregates of soil…",
  "sid": "microcoleus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Cyanobacteriia",
+  "conf": 95,
+  "family": "Microcoleaceae",
+  "gname": "Microcoleus Desmazières ex Gomont, 1892",
+  "key": 3218437,
+  "kingdom": "Bacteria",
+  "match": "higher-rank",
+  "order": "Cyanobacteriales",
+  "phylum": "Cyanobacteria",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

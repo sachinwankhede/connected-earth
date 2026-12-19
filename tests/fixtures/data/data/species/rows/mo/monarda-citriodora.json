@@ -8,5 +8,19 @@
  "about": "Monarda citriodora is a species of flowering plant in the mint family, Lamiaceae, that is native to the southern United States and northern Mexico.",
  "sid": "monarda-citriodora",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Lamiaceae",
+  "gname": "Monarda citriodora Cerv. ex Lag.",
+  "key": 5341423,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

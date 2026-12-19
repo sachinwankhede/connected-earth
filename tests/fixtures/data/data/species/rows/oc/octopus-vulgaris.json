@@ -8,5 +8,19 @@
  "about": "The common octopus is a mollusk belonging to the class Cephalopoda. Octopus vulgaris is one of the most studied of all the octopus species, and also one of the most intelligent.",
  "sid": "octopus-vulgaris",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Cephalopoda",
+  "conf": 99,
+  "family": "Octopodidae",
+  "gname": "Octopus vulgaris Cuvier, 1797",
+  "key": 2289671,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Octopoda",
+  "phylum": "Mollusca",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "The marsh frog is a species of frog in the family Ranidae. It is native to continental Europe and parts of western Asia, where it inhabits bodies of water from puddles and ponds to lakes and rivers,…",
  "sid": "pelophylax-ridibundus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Amphibia",
+  "conf": 100,
+  "family": "Ranidae",
+  "gname": "Pelophylax ridibundus (Pallas, 1771)",
+  "key": 2426661,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Anura",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

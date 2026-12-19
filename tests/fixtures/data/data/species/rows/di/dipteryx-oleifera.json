@@ -9,5 +9,19 @@
  "about": "Dipteryx oleifera, the tonka bean, eboe, choibá, or almendro tree (almond in Spanish), is a species of emergent rainforest tree up to 55 m (180 ft) tall in the family Fabaceae (the subfamily…",
  "sid": "dipteryx-oleifera",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Fabaceae",
+  "gname": "Dipteryx oleifera Benth.",
+  "key": 2947126,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

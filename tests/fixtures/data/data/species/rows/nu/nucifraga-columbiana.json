@@ -8,5 +8,19 @@
  "about": "Clark's nutcracker, also known as Clark's crow, is a passerine bird in the family Corvidae, native to the mountains of western North America.",
  "sid": "nucifraga-columbiana",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Corvidae",
+  "gname": "Nucifraga columbiana (A.Wilson, 1811)",
+  "key": 2482614,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

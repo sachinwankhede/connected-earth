@@ -8,5 +8,19 @@
  "about": "The spotted lanternfly is a species of planthopper indigenous to parts of China and Vietnam. It was accidentally introduced into South Korea and has spread invasively to Japan, 21 U.S.",
  "sid": "lycorma-delicatula",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Fulgoridae",
+  "gname": "Lycorma delicatula (White, 1845)",
+  "key": 5157899,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hemiptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

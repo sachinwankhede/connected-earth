@@ -8,5 +8,19 @@
  "about": "The raccoon, sometimes called the North American, northern or common raccoon (also spelled racoon) to distinguish it from other species of raccoon, is a mammal native to North America.",
  "sid": "procyon-lotor",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Procyonidae",
+  "gname": "Procyon lotor (Linnaeus, 1758)",
+  "key": 5218786,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -7,5 +7,19 @@
  "ic": "shell",
  "sid": "mytilus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Bivalvia",
+  "conf": 95,
+  "family": "Mytilidae",
+  "gname": "Mytilus Linnaeus, 1758",
+  "key": 2285679,
+  "kingdom": "Animalia",
+  "match": "higher-rank",
+  "order": "Mytilida",
+  "phylum": "Mollusca",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

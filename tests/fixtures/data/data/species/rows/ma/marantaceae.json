@@ -8,5 +8,19 @@
  "about": "The Marantaceae are a family, the arrowroot family, or the prayer plant family, of flowering plants consisting of 28 genera and around 530 species, defining it as one of the most species-rich…",
  "sid": "marantaceae",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 94,
+  "family": "Marantaceae",
+  "gname": "Marantaceae",
+  "key": 8784,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Zingiberales",
+  "phylum": "Tracheophyta",
+  "rank": "FAMILY",
+  "src": "gbif"
+ }
 }

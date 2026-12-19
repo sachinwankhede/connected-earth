@@ -9,5 +9,19 @@
  "about": "Strongylocentrotus purpuratus is a species of sea urchin in the family Strongylocentrotidae, which is commonly known as the purple sea urchin or Pacific purple sea urchin.",
  "sid": "strongylocentrotus-purpuratus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Echinoidea",
+  "conf": 100,
+  "family": "Strongylocentrotidae",
+  "gname": "Strongylocentrotus purpuratus (Stimpson, 1857)",
+  "key": 2278852,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Camarodonta",
+  "phylum": "Echinodermata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

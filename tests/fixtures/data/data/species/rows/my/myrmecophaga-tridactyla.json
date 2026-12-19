@@ -8,5 +8,19 @@
  "about": "The giant anteater is a large insectivorous mammal native to Central and South America. It is the largest of the four living species of anteaters, which are classified with sloths in the order Pilosa.",
  "sid": "myrmecophaga-tridactyla",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Myrmecophagidae",
+  "gname": "Myrmecophaga tridactyla Linnaeus, 1758",
+  "key": 2436346,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Pilosa",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

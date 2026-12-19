@@ -8,5 +8,19 @@
  "about": "Vaccinium uliginosum is a Eurasian and North American flowering plant in the heath family. The berries are edible.",
  "sid": "vaccinium-uliginosum",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Ericaceae",
+  "gname": "Vaccinium uliginosum L.",
+  "key": 8073364,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ericales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

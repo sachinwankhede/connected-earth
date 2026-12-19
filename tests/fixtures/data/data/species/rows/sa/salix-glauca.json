@@ -8,5 +8,19 @@
  "about": "Salix glauca is a species of flowering plant in the willow family known by the common names gray willow, grayleaf willow, white willow, and glaucous willow.",
  "sid": "salix-glauca",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Salicaceae",
+  "gname": "Salix glauca L.",
+  "key": 5372963,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

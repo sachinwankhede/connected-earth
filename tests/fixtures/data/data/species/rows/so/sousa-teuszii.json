@@ -9,5 +9,19 @@
  "about": "The Atlantic humpback dolphin is a species of humpback dolphin that is found in coastal areas of West Africa.",
  "sid": "sousa-teuszii",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Delphinidae",
+  "gname": "Sousa teuszii (Kükenthal, 1892)",
+  "key": 2440505,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cetacea",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

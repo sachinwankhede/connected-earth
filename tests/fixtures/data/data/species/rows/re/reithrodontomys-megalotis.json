@@ -8,5 +8,19 @@
  "about": "The western harvest mouse is a small neotomine mouse native to most of the western United States.",
  "sid": "reithrodontomys-megalotis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cricetidae",
+  "gname": "Reithrodontomys megalotis (Baird, 1857)",
+  "key": 2437874,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

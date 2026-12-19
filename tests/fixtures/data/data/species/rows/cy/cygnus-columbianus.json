@@ -7,5 +7,19 @@
  "ic": "meadowlark",
  "sid": "cygnus-columbianus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Anatidae",
+  "gname": "Cygnus columbianus (Ord, 1815)",
+  "key": 2498338,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Anseriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

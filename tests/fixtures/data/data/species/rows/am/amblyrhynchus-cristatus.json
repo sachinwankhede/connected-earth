@@ -9,5 +9,18 @@
  "about": "The marine iguana, also known as the sea iguana, saltwater iguana, or Galápagos marine iguana, is a species of iguana found only on the Galápagos Islands (Ecuador).",
  "sid": "amblyrhynchus-cristatus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Iguanidae",
+  "gname": "Amblyrhynchus cristatus Bell, 1825",
+  "key": 5224602,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

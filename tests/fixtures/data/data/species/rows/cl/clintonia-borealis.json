@@ -8,5 +8,19 @@
  "about": "Clintonia borealis is a species of flowering plant in the lily family.",
  "sid": "clintonia-borealis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Liliaceae",
+  "gname": "Clintonia borealis (Aiton) Raf.",
+  "key": 2753574,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Liliales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

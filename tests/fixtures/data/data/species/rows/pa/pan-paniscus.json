@@ -8,5 +8,19 @@
  "about": "The bonobo, also historically called the pygmy chimpanzee, is the smallest species of great ape and one of the two making up the genus Pan.",
  "sid": "pan-paniscus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Hominidae",
+  "gname": "Pan paniscus Schwarz, 1929",
+  "key": 5219533,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Primates",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

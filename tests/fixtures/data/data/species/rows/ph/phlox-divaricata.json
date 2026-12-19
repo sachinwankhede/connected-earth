@@ -8,5 +8,19 @@
  "about": "Phlox divaricata, the wild blue phlox, woodland phlox, or wild sweet william, is a species of flowering plant in the family Polemoniaceae, native to forests and fields in eastern North America.",
  "sid": "phlox-divaricata",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Polemoniaceae",
+  "gname": "Phlox divaricata L.",
+  "key": 2927730,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ericales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

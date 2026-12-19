@@ -7,5 +7,19 @@
  "ic": "quad",
  "sid": "anaxyrus-americanus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Amphibia",
+  "conf": 100,
+  "family": "Bufonidae",
+  "gname": "Anaxyrus americanus (Holbrook, 1836)",
+  "key": 2422872,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Anura",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

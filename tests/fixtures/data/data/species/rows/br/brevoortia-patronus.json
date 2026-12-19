@@ -8,5 +8,18 @@
  "about": "The Gulf menhaden is a small marine filter-feeding fish belonging to the family Alosidae.",
  "sid": "brevoortia-patronus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Clupeidae",
+  "gname": "Brevoortia patronus Goode, 1878",
+  "key": 5214546,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Clupeiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

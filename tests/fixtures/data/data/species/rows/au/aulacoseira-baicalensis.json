@@ -9,5 +9,19 @@
  "about": "Aulacoseira is a genus of diatoms belonging to the family Aulacoseiraceae. The genus has cosmopolitan distribution.",
  "sid": "aulacoseira-baicalensis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Bacillariophyceae",
+  "conf": 99,
+  "family": "Aulacoseiraceae",
+  "gname": "Aulacoseira baicalensis (K.Meyer) Simonsen, 1979",
+  "key": 3192010,
+  "kingdom": "Chromista",
+  "match": "exact",
+  "order": "Aulacoseirales",
+  "phylum": "Ochrophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

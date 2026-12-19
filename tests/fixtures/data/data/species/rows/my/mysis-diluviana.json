@@ -8,5 +8,19 @@
  "about": "Mysis diluviana is a mysid crustacean (opossum shrimp) found in freshwater lakes of northern North America.",
  "sid": "mysis-diluviana",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Malacostraca",
+  "conf": 100,
+  "family": "Mysidae",
+  "gname": "Mysis diluviana Audzijonyte & Väinölä, 2005",
+  "key": 5864037,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Mysida",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

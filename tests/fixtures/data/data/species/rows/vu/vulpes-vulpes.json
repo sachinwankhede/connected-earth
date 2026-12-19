@@ -8,5 +8,19 @@
  "about": "The red fox is the largest of the true foxes, and the most widely distributed member of the order Carnivora.",
  "sid": "vulpes-vulpes",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Canidae",
+  "gname": "Vulpes vulpes (Linnaeus, 1758)",
+  "key": 5219243,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

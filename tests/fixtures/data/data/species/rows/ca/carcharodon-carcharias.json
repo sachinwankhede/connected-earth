@@ -9,5 +9,19 @@
  "about": "The great white shark, also known as the white shark, white pointer, or great white, is a large shark. It is closely related to the mako sharks, the porbeagle, and the salmon shark.",
  "sid": "carcharodon-carcharias",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Elasmobranchii",
+  "conf": 100,
+  "family": "Lamnidae",
+  "gname": "Carcharodon carcharias (Linnaeus, 1758)",
+  "key": 2420694,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lamniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

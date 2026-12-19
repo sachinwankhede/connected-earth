@@ -8,5 +8,19 @@
  "about": "Larix gmelinii, the Dahurian larch or East Siberian larch, is a species of larch native to eastern Siberia and adjacent northeastern Mongolia, northeastern China (Heilongjiang), and the Korean…",
  "sid": "larix-gmelinii",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Pinopsida",
+  "conf": 97,
+  "family": "Pinaceae",
+  "gname": "Larix gmelinii (Rupr.) Kuzen.",
+  "key": 2686170,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Pinales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

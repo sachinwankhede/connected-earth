@@ -8,5 +8,19 @@
  "about": "The alpine musk deer is a musk deer species native to the eastern Himalayas in Nepal, Bhutan and India to the highlands of Tibet.",
  "sid": "moschus-chrysogaster",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Moschidae",
+  "gname": "Moschus chrysogaster (Hodgson, 1839)",
+  "key": 2440989,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "The Arctic ground squirrel (Inuktitut: ᓯᒃᓯᒃ, siksik) is a species of ground squirrel in the squirrel family Sciuridae that is native to the Arctic and Subarctic regions of the Northern Hemisphere,…",
  "sid": "urocitellus-parryii",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Sciuridae",
+  "gname": "Urocitellus parryii (Richardson, 1825)",
+  "key": 8303143,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

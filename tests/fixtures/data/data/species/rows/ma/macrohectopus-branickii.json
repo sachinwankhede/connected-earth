@@ -8,5 +8,19 @@
  "about": "Macrohectopus branickii is a species of amphipod (a group containing the scuds) living in the pelagic zone of Lake Baikal, believed to be the only species of amphipod in this niche within freshwater.",
  "sid": "macrohectopus-branickii",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Malacostraca",
+  "conf": 100,
+  "family": "Macrohectopidae",
+  "gname": "Macrohectopus branickii (Dybowsky, 1874)",
+  "key": 5864215,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Amphipoda",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

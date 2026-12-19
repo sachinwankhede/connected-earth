@@ -8,5 +8,19 @@
  "about": "Cladonia rangiferina, also known as reindeer cup lichen, reindeer lichen (cf. Sw.",
  "sid": "cladonia-rangiferina",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Lecanoromycetes",
+  "conf": 97,
+  "family": "Cladoniaceae",
+  "gname": "Cladonia rangiferina (L.) Weber",
+  "key": 8597577,
+  "kingdom": "Fungi",
+  "match": "exact",
+  "order": "Lecanorales",
+  "phylum": "Ascomycota",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

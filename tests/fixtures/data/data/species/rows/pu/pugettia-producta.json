@@ -8,5 +8,19 @@
  "about": "Pugettia producta, known as the northern kelp crab or shield-backed kelp crab, is a species of crab in the family Epialtidae.",
  "sid": "pugettia-producta",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Malacostraca",
+  "conf": 100,
+  "family": "Epialtidae",
+  "gname": "Pugettia producta (Randall, 1840)",
+  "key": 2226672,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Decapoda",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

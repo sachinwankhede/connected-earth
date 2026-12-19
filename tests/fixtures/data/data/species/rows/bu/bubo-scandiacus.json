@@ -8,5 +8,19 @@
  "about": "The snowy owl, also known as the polar owl, the white owl and the Arctic owl, is a large, white owl of the true owl family.",
  "sid": "bubo-scandiacus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Strigidae",
+  "gname": "Bubo scandiacus (Linnaeus, 1758)",
+  "key": 5959143,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Strigiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

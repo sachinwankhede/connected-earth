@@ -8,5 +8,19 @@
  "about": "Ranunculus sceleratus known by the common names celery-leaved buttercup, celery-leaf buttercup, and cursed buttercup is a species of flowering plant in the buttercup family Ranunculaceae.",
  "sid": "ranunculus-sceleratus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Ranunculaceae",
+  "gname": "Ranunculus sceleratus L.",
+  "key": 3033374,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ranunculales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

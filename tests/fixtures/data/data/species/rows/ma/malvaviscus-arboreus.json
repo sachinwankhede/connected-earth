@@ -8,5 +8,19 @@
  "about": "Malvaviscus arboreus is a species of flowering plant in the hibiscus family, Malvaceae, that is native to the American South, Mexico, Central America, and South America.",
  "sid": "malvaviscus-arboreus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Malvaceae",
+  "gname": "Malvaviscus arboreus Cav.",
+  "key": 3152775,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malvales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

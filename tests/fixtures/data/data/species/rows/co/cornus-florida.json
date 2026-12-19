@@ -8,5 +8,19 @@
  "about": "Cornus florida, the flowering dogwood or American dogwood, is a species of flowering tree in the family Cornaceae native to eastern North America and northern Mexico.",
  "sid": "cornus-florida",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Cornaceae",
+  "gname": "Cornus florida L.",
+  "key": 3082240,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Cornales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

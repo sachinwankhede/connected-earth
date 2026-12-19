@@ -8,5 +8,19 @@
  "about": "The great horned owl, also known as the tiger owl or the hoot owl, is a large owl native to the Americas.",
  "sid": "bubo-virginianus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Strigidae",
+  "gname": "Bubo virginianus (J.F.Gmelin, 1788)",
+  "key": 5959118,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Strigiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

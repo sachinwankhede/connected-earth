@@ -8,5 +8,18 @@
  "about": "Emoia concolor, the Fiji green emo skink or Viti slender treeskink, is a species of lizard in the family Scincidae. It is found on Rotuma in Fiji.",
  "sid": "emoia-concolor",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Scincidae",
+  "gname": "Emoia concolor (Duméril, 1851)",
+  "key": 2463443,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

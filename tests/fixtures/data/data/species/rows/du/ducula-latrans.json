@@ -8,5 +8,19 @@
  "about": "The barking imperial pigeon, also known as Peale's imperial pigeon, is a species of bird in the pigeon family Columbidae.",
  "sid": "ducula-latrans",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Columbidae",
+  "gname": "Ducula latrans (Peale, 1849)",
+  "key": 2495988,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Columbiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

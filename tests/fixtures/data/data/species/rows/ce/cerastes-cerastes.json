@@ -8,5 +8,18 @@
  "about": "Cerastes cerastes, commonly known as the Saharan horned viper or the desert horned viper, is a species of viper native to the deserts of Northern Africa and parts of the Arabian Peninsula and Levant.",
  "sid": "cerastes-cerastes",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Viperidae",
+  "gname": "Cerastes cerastes Linnaeus, 1758",
+  "key": 8909697,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

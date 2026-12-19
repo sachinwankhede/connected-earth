@@ -8,5 +8,19 @@
  "about": "The sagebrush vole is a tiny vole found in western North America. It is the only member of the genus Lemmiscus.",
  "sid": "lemmiscus-curtatus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cricetidae",
+  "gname": "Lemmiscus curtatus (Cope, 1868)",
+  "key": 2438225,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

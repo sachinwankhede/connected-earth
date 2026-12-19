@@ -8,5 +8,19 @@
  "about": "Afruca is a genus of fiddler crabs belonging to the family Ocypodidae. Afruca tangeri, the only species in this genus, lives along the Atlantic coasts of western Africa and southwestern Europe.",
  "sid": "afruca-tangeri",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Malacostraca",
+  "conf": 100,
+  "family": "Ocypodidae",
+  "gname": "Afruca tangeri (Eydoux, 1835)",
+  "key": 9476680,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Decapoda",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "Rhus aromatica, commonly known as fragrant sumac, smooth sumac, aromatic sumac, lemon sumac, skunk bush, polecat bush, polecat sumac, or simply sumac, is a deciduous shrub in the family Anacardiaceae…",
  "sid": "rhus-aromatica",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Anacardiaceae",
+  "gname": "Rhus aromatica Aiton",
+  "key": 3190558,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Sapindales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

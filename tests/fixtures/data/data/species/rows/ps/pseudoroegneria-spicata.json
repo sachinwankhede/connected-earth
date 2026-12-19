@@ -8,5 +8,19 @@
  "about": "Pseudoroegneria spicata is a species of perennial bunchgrass known by the common name bluebunch wheatgrass. It is native to western North America.",
  "sid": "pseudoroegneria-spicata",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Poaceae",
+  "gname": "Pseudoroegneria spicata (Pursh) Á.Löve",
+  "key": 2705699,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

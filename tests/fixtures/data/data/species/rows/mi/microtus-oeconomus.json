@@ -8,5 +8,19 @@
  "about": "The tundra vole or root vole is a medium-sized vole found in Northern and Central Europe, Asia, and northwestern North America, including Alaska and northwestern Canada.",
  "sid": "microtus-oeconomus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cricetidae",
+  "gname": "Microtus oeconomus (Pallas, 1776)",
+  "key": 2438635,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

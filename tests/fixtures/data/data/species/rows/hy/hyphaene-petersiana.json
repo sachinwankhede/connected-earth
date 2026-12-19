@@ -8,5 +8,19 @@
  "about": "Hyphaene petersiana, the real fan palm or makalani palm, is a palm tree native to the subtropical, low-lying regions of south central Africa.",
  "sid": "hyphaene-petersiana",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Arecaceae",
+  "gname": "Hyphaene petersiana Klotzsch ex Mart.",
+  "key": 8278609,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Arecales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

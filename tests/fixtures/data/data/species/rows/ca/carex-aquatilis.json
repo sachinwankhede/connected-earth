@@ -9,5 +9,19 @@
  "about": "Carex aquatilis is a species of sedge known as water sedge and leafy tussock sedge. It has a circumboreal distribution, occurring throughout the northern reaches of the Northern Hemisphere.",
  "sid": "carex-aquatilis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Cyperaceae",
+  "gname": "Carex aquatilis Wahlenb.",
+  "key": 2724150,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

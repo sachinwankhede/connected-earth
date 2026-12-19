@@ -8,5 +8,19 @@
  "about": "The great spangled fritillary is a North American butterfly of the family Nymphalidae.",
  "sid": "speyeria-cybele",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Nymphalidae",
+  "gname": "Speyeria cybele (Fabricius, 1775)",
+  "key": 1905172,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

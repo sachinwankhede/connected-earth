@@ -8,5 +8,19 @@
  "about": "The bharal, also called the blue sheep, is a caprine native to the high Himalayas.",
  "sid": "pseudois-nayaur",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Bovidae",
+  "gname": "Pseudois nayaur (Hodgson, 1833)",
+  "key": 2441008,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "Acer pensylvanicum, known as the striped maple, moosewood, whistlewood, moose maple or goosefoot maple, is a North American species of maple.",
  "sid": "acer-pensylvanicum",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Sapindaceae",
+  "gname": "Acer pensylvanicum L.",
+  "key": 3189836,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Sapindales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

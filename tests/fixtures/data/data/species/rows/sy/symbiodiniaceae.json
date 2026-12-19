@@ -8,5 +8,19 @@
  "about": "Zooxanthellae is a colloquial term for photosynthetic single-celled organisms capable of symbiosis with diverse marine invertebrates such as corals, jellyfish, demosponges, and nudibranchs.",
  "sid": "symbiodiniaceae",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Dinophyceae",
+  "conf": 94,
+  "family": "Symbiodiniaceae",
+  "gname": "Symbiodiniaceae",
+  "key": 8050779,
+  "kingdom": "Chromista",
+  "match": "exact",
+  "order": "Suessiales",
+  "phylum": "Myzozoa",
+  "rank": "FAMILY",
+  "src": "gbif"
+ }
 }

@@ -9,5 +9,18 @@
  "about": "The Galápagos tortoise, also called the Galápagos giant tortoise, is a very large species of tortoise in the genus Chelonoidis (which also contains three smaller species from mainland South America).",
  "sid": "chelonoidis-species",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Testudines",
+  "conf": 96,
+  "family": "Testudinidae",
+  "gname": "Chelonoidis Fitzinger, 1835",
+  "key": 5220265,
+  "kingdom": "Animalia",
+  "match": "higher-rank",
+  "phylum": "Chordata",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,18 @@
  "about": "The lake whitefish is a species of freshwater whitefish from North America.",
  "sid": "coregonus-clupeaformis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Salmonidae",
+  "gname": "Coregonus clupeaformis (Mitchill, 1818)",
+  "key": 2351119,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Salmoniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

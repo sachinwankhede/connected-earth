@@ -8,5 +8,19 @@
  "about": "The insular flying fox or Pacific flying fox is a species of flying fox in the family Pteropodidae.",
  "sid": "pteropus-tonganus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Pteropodidae",
+  "gname": "Pteropus tonganus Quoy & Gaimard, 1830",
+  "key": 5218673,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Chiroptera",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "The blue mussel, also known as the common mussel, is a medium-sized edible marine bivalve mollusc in the family Mytilidae, the only extant family in the order Mytilida, known as \"true mussels\".",
  "sid": "mytilus-edulis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Bivalvia",
+  "conf": 100,
+  "family": "Mytilidae",
+  "gname": "Mytilus edulis Linnaeus, 1758",
+  "key": 8288896,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Mytilida",
+  "phylum": "Mollusca",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

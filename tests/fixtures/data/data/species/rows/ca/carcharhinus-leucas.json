@@ -8,5 +8,19 @@
  "about": "The bull shark, also known as the Zambezi shark (informally zambi) in Africa and Lake Nicaragua shark in Nicaragua, is a species of requiem shark commonly found worldwide in warm, shallow waters…",
  "sid": "carcharhinus-leucas",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Elasmobranchii",
+  "conf": 99,
+  "family": "Carcharhinidae",
+  "gname": "Carcharhinus leucas (Müller & Henle, 1839)",
+  "key": 2418036,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carcharhiniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

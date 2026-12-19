@@ -8,5 +8,19 @@
  "about": "The willow ptarmigan is a bird in the grouse tribe Tetraonini of the pheasant family Phasianidae. It is also known as the willow grouse.",
  "sid": "lagopus-lagopus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Phasianidae",
+  "gname": "Lagopus lagopus (Linnaeus, 1758)",
+  "key": 2473421,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Galliformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

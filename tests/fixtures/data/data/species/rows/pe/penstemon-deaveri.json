@@ -8,5 +8,19 @@
  "about": "Penstemon deaveri, also known as Mount Graham penstemon and Deaver's Penstemon, is a penstemon species from the mountains of Arizona and New Mexico in the Southwestern United States.",
  "sid": "penstemon-deaveri",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Plantaginaceae",
+  "gname": "Penstemon deaveri Crosswh.",
+  "key": 3171418,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

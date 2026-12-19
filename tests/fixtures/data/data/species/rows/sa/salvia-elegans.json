@@ -8,5 +8,19 @@
  "about": "Salvia elegans is a perennial shrub native to Mexico. It has a number of variants, including pineapple sage and tangerine sage.",
  "sid": "salvia-elegans",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Lamiaceae",
+  "gname": "Salvia elegans Vahl",
+  "key": 6412418,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "The African wolf is a canine native to North Africa, West Africa, the Sahel, northern East Africa, and the Horn of Africa. It is listed as least concern on the IUCN Red List.",
  "sid": "canis-lupaster",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Canidae",
+  "gname": "Canis lupaster Hemprich & Ehrenberg, 1833",
+  "key": 8702600,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

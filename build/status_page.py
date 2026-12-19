@@ -208,8 +208,7 @@ def fixfirst(root, S, rows, nodes=None):
         stats += [{'label': 'Journeys', 'value': len(_jr), 'stage': 'main', 'group': 'Journeys'}, {'label': 'Journey stops', 'value': sum(len(j.get('stops') or []) for j in _jr), 'note': '%.1f per journey' % (sum(len(j.get('stops') or []) for j in _jr) / len(_jr)), 'stage': 'main', 'group': 'Journeys'}, {'label': 'Journeys with a source', 'value': sum(1 for j in _jr if j.get('sources')), 'of': len(_jr), 'stage': 'main', 'group': 'Journeys'}]
     # Progress (owner, 13 Dec): genus-level rows placed in main places (#1599), and the pilot rows that already meet every main rule (rows.main_problems, #1600)
     import json as _j
-    try: _tax = _j.load(open(os.path.join(root, 'data', 'species', 'taxonomy.json'), encoding='utf-8'))
-    except (OSError, ValueError): _tax = {}
+    import species as _spc; _tax = _spc.taxonomy(root)
     _used = set(); _listed = set()
     for pid, e in _pin.places(root):
         if e.get('stage') != 'pilot': _used.update(_pin.species_of(e, _tab)); _listed.update(n.get('sp') for n in e.get('nodes') or [] if isinstance(n, dict))

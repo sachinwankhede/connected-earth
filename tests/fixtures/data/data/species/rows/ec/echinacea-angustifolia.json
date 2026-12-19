@@ -8,5 +8,19 @@
  "about": "Echinacea angustifolia, the narrow-leaved purple coneflower or blacksamson echinacea, is a species of flowering plant in the family Asteraceae.",
  "sid": "echinacea-angustifolia",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Asteraceae",
+  "gname": "Echinacea angustifolia DC.",
+  "key": 3150933,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

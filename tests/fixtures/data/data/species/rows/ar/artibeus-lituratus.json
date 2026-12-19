@@ -8,5 +8,19 @@
  "about": "The great fruit-eating bat is a bat species found from Mexico to Brazil and Argentina, as well as in Antigua and Barbuda, Barbados, Grenada, Martinique, Saint Lucia, Saint Vincent and the Grenadines…",
  "sid": "artibeus-lituratus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Phyllostomidae",
+  "gname": "Artibeus lituratus (Olfers, 1818)",
+  "key": 2433270,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Chiroptera",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

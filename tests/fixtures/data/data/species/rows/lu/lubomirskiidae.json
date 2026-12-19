@@ -8,5 +8,19 @@
  "about": "Lubomirskiidae is a family of freshwater sponges from Lake Baikal in Russia, endemic to the lake, though there are unconfirmed reports from Lake Jegetai-Kul in the Western Sayan, along with the…",
  "sid": "lubomirskiidae",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Demospongiae",
+  "conf": 96,
+  "family": "Lubomirskiidae",
+  "gname": "Lubomirskiidae",
+  "key": 3910,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Spongillida",
+  "phylum": "Porifera",
+  "rank": "FAMILY",
+  "src": "gbif"
+ }
 }

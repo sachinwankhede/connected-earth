@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 import json, os, sys, tempfile, unittest
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'lib'))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'build')); sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'jobs'))   # species.py (the match is read from the rows) and the fixture helper rows_test
 import sourcelinks as sl
 
 def tree(area=None, cons=None, tax=None):
@@ -8,7 +9,7 @@ def tree(area=None, cons=None, tax=None):
     for d in ('data/place_inputs', 'data/species'): os.makedirs(os.path.join(r, d))
     json.dump({'area': area or {}}, open(os.path.join(r, 'data/place_inputs/p.json'), 'w'))
     json.dump(cons or {}, open(os.path.join(r, 'data/species/conservation.json'), 'w'))
-    json.dump(tax or {}, open(os.path.join(r, 'data/species/taxonomy.json'), 'w'))
+    import rows_test; rows_test.put_tax(r, tax or {})   # each species row's own match (#1802)
     return r
 
 class T(unittest.TestCase):

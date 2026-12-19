@@ -8,5 +8,19 @@
  "about": "The American badger is a North American badger similar in appearance to the European badger, although not closely related.",
  "sid": "taxidea-taxus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Mustelidae",
+  "gname": "Taxidea taxus (Schreber, 1777)",
+  "key": 2434102,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

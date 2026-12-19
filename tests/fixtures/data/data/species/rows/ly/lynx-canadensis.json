@@ -8,5 +8,19 @@
  "about": "The Canada lynx or Canadian lynx is one of the four living species in the genus Lynx.",
  "sid": "lynx-canadensis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Felidae",
+  "gname": "Lynx canadensis Kerr, 1792",
+  "key": 2435263,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "Oxalis violacea, the violet wood-sorrel, is a perennial plant and herb in the family Oxalidaceae. It is native to the eastern and central United States.",
  "sid": "oxalis-violacea",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Oxalidaceae",
+  "gname": "Oxalis violacea L.",
+  "key": 2891708,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Oxalidales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

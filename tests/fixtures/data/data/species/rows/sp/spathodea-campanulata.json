@@ -8,5 +8,19 @@
  "about": "Spathodea is a genus in the plant family Bignoniaceae. The single species it contains, Spathodea campanulata, is commonly known as the African tulip tree or the Nandi Flame.",
  "sid": "spathodea-campanulata",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Bignoniaceae",
+  "gname": "Spathodea campanulata Beauverd",
+  "key": 3172574,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

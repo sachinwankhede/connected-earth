@@ -8,5 +8,19 @@
  "about": "Thalictrum thalictroides, the rue-anemone or windflower, is a herbaceous perennial plant native to woodland in eastern North America.",
  "sid": "thalictrum-thalictroides",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Ranunculaceae",
+  "gname": "Thalictrum thalictroides (L.) A.J.Eames & B.Boivin",
+  "key": 3033114,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ranunculales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "Juniperus osteosperma is a shrub or small tree native to the southwestern United States.",
  "sid": "juniperus-osteosperma",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Pinopsida",
+  "conf": 99,
+  "family": "Cupressaceae",
+  "gname": "Juniperus osteosperma (Torr.) Little",
+  "key": 2684818,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Pinales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

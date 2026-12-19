@@ -8,5 +8,19 @@
  "about": "Geoffroy's spider monkey, also known as the black-handed spider monkey or the Central American spider monkey, is a species of spider monkey, a type of New World monkey, from Central America, parts of…",
  "sid": "ateles-geoffroyi",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Atelidae",
+  "gname": "Ateles geoffroyi Kuhl, 1820",
+  "key": 2436643,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Primates",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,18 @@
  "about": "Pantherophis obsoletus, also known commonly as the western rat snake, black rat snake, pilot black snake, or simply black snake, is a nonvenomous species of snake in the family Colubridae.",
  "sid": "pantherophis-obsoletus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Squamata",
+  "conf": 100,
+  "family": "Colubridae",
+  "gname": "Pantherophis obsoletus (Say, 1823)",
+  "key": 2455676,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

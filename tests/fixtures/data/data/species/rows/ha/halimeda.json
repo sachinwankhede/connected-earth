@@ -8,5 +8,19 @@
  "about": "Halimeda is a genus of green macroalgae. The algal body (thallus) is composed of calcified green segments.",
  "sid": "halimeda",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Ulvophyceae",
+  "conf": 94,
+  "family": "Halimedaceae",
+  "gname": "Halimeda J.V.F.Lamouroux, 1812",
+  "key": 2643252,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Bryopsidales",
+  "phylum": "Chlorophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

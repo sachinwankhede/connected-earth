@@ -8,5 +8,18 @@
  "about": "The striped mullet is an important food fish species in the mullet family Mugilidae. It is found in coastal temperate, subtropical, and tropical waters worldwide.",
  "sid": "mugil-cephalus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Mugilidae",
+  "gname": "Mugil cephalus Linnaeus, 1758",
+  "key": 8189568,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Mugiliformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

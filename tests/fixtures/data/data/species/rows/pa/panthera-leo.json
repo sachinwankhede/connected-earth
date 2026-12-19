@@ -9,5 +9,19 @@
  "about": "The lion is a large cat of the genus Panthera, currently ranging only in Sub-Saharan Africa and India.",
  "sid": "panthera-leo",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Felidae",
+  "gname": "Panthera leo (Linnaeus, 1758)",
+  "key": 5219404,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

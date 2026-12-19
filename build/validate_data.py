@@ -88,8 +88,9 @@ def implausible_links(root):
     """['place: eaten -> eater: why'] for links the taxonomy shows cannot be right (#1410, lib/admission.implausible_link); none are allowed, in main or pilot."""
     here = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(os.path.dirname(here), 'lib'))
     import admission
-    try: tax = json.load(open(os.path.join(root, 'data', 'species', 'taxonomy.json'), encoding='utf-8'))
-    except (OSError, ValueError): return []
+    sys.path.insert(0, HERE); import species
+    tax = species.taxonomy(root)   # each row's own match (#1802)
+    if not tax: return []
     out = []; full = os.path.join(root, 'data/places')
     for f in sorted(os.listdir(full)) if os.path.isdir(full) else []:
         if not f.endswith('.json'): continue
@@ -153,7 +154,8 @@ OBLIGATE_EATEN_LIMIT = 0    # D6: eaten (kind e) links whose consumer is an obli
 def obligate_eaten(root):
     """D6: the eaten (kind e) links whose consumer is an obligate scavenger (lib/contracts.json obligateScavengers), as [(place file, prey sp, consumer sp)]."""
     sys.path.insert(0, os.path.join(os.path.dirname(HERE), 'lib')); import contracts
-    tax = load(root, 'data', 'species', 'taxonomy.json') or {}; out = []; full = os.path.join(root, 'data/places')
+    sys.path.insert(0, HERE); import species
+    tax = species.taxonomy(root); out = []; full = os.path.join(root, 'data/places')
     for f in sorted(os.listdir(full)) if os.path.isdir(full) else []:
         if not f.endswith('.json') or f in ('links.json', 'order.json', 'species.json', 'bounds.json'): continue
         try: e = json.load(open(os.path.join(full, f)))
@@ -260,9 +262,9 @@ def gbif_name(rec):
 
 def identity_errors(root, sp):
     """A species row's Latin name is the accepted name of its GBIF match (owner 17 Dec, #1738: identity is one fact, not a name and a page that can drift apart; 141 of 153 differing rows were old rows that GBIF or Wikipedia renamed later). Rows that differ beyond IDENTITY_LIMIT fail the data pull request."""
-    f = os.path.join(root, 'data', 'species', 'taxonomy.json')
-    if not os.path.exists(f): return []
-    tax = json.load(open(f, encoding='utf-8')); out = []
+    import species
+    tax = species.taxonomy_of(sp); out = []
+    if not tax: return []
     for sid, r in sorted(sp.items()):
         if r.get('sk') != 'taxon': continue
         want = gbif_name(tax.get(sid))

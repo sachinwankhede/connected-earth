@@ -8,5 +8,19 @@
  "about": "The eastern cottontail is a species of rabbit in the family Leporidae.",
  "sid": "sylvilagus-floridanus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Leporidae",
+  "gname": "Sylvilagus floridanus (J.A.Allen, 1890)",
+  "key": 2436886,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lagomorpha",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

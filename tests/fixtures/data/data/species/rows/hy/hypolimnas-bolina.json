@@ -8,5 +8,19 @@
  "about": "Hypolimnas bolina, the great eggfly, common eggfly, varied eggfly, or in New Zealand the blue moon butterfly, is a species of nymphalid butterfly found from Madagascar to Asia and Australia.",
  "sid": "hypolimnas-bolina",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Nymphalidae",
+  "gname": "Hypolimnas bolina (Linnaeus, 1758)",
+  "key": 1910629,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

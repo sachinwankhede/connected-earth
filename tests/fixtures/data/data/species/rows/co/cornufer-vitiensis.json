@@ -8,5 +8,19 @@
  "about": "Platymantis vitiensis is a species of frog in the family Ceratobatrachidae. It is one of two endemic frogs in Fiji, the other being the related Cornufer vitianus.",
  "sid": "cornufer-vitiensis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Amphibia",
+  "conf": 100,
+  "family": "Ceratobatrachidae",
+  "gname": "Cornufer vitiensis (Girard, 1853)",
+  "key": 10715546,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Anura",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

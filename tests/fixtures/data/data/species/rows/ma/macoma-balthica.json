@@ -8,5 +8,19 @@
  "about": "Limecola balthica, commonly called the Baltic macoma, Baltic clam or Baltic tellin, is a small saltwater clam, a marine bivalve mollusk in the family Tellinidae (the macomas and tellins).",
  "sid": "macoma-balthica",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Bivalvia",
+  "conf": 100,
+  "family": "Tellinidae",
+  "gname": "Macoma balthica (Linnaeus, 1758)",
+  "key": 2286995,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cardiida",
+  "phylum": "Mollusca",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

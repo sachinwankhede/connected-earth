@@ -9,5 +9,19 @@
  "about": "Epischurella baikalensis is a species of copepod in family Temoridae. It is endemic to Lake Baikal, being the dominant zooplankton species there: 80%–90% of total biomass.",
  "sid": "epischura-baikalensis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Copepoda",
+  "conf": 100,
+  "family": "Temoridae",
+  "gname": "Epischura baikalensis Sars G.O., 1900",
+  "key": 4333155,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Calanoida",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

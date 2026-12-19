@@ -8,5 +8,18 @@
  "about": "The stoplight parrotfish is a species of marine ray-finned fish, a parrotfish from the family Scaridae, inhabiting coral reefs in Florida, Caribbean Sea, Gulf of Mexico, Bermuda and as far south as…",
  "sid": "sparisoma-viride",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Scaridae",
+  "gname": "Sparisoma viride (Bonnaterre, 1788)",
+  "key": 2393894,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

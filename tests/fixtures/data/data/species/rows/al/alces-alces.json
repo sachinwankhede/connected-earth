@@ -8,5 +8,19 @@
  "about": "The moose or elk is the world's tallest, largest and heaviest extant species of deer and the only extant species in the genus Alces.",
  "sid": "alces-alces",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cervidae",
+  "gname": "Alces alces (Linnaeus, 1758)",
+  "key": 2440940,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

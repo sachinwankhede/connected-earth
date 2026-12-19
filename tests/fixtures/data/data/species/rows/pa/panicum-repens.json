@@ -8,5 +8,19 @@
  "about": "Panicum repens is a species of grass known by many common names, including torpedo grass, creeping panic, panic rampant, couch panicum, wainaku grass, quack grass, dog-tooth grass, and bullet grass.",
  "sid": "panicum-repens",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Poaceae",
+  "gname": "Panicum repens L.",
+  "key": 2705093,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

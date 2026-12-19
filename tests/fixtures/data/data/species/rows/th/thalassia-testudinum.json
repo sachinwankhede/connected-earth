@@ -9,5 +9,19 @@
  "about": "Thalassia testudinum, commonly known as turtlegrass, is a species of marine seagrass in the family Hydrocharitaceae.",
  "sid": "thalassia-testudinum",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Hydrocharitaceae",
+  "gname": "Thalassia testudinum Banks & Sol. ex K.D.Koenig",
+  "key": 5329591,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Alismatales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

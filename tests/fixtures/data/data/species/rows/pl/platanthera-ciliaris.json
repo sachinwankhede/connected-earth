@@ -8,5 +8,19 @@
  "about": "Platanthera ciliaris, commonly known as the yellow fringed orchid or orange fringed orchid, is a large and showy species of orchid.",
  "sid": "platanthera-ciliaris",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Orchidaceae",
+  "gname": "Platanthera ciliaris (L.) Lindl.",
+  "key": 2798080,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asparagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

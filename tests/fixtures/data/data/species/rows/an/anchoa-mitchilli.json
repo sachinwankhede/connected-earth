@@ -8,5 +8,18 @@
  "about": "Anchoa mitchilli is a species of ray-finned fish in the family Engraulidae, the anchovies. Its common names include bay anchovy and common anchovy.",
  "sid": "anchoa-mitchilli",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 100,
+  "family": "Engraulidae",
+  "gname": "Anchoa mitchilli (Valenciennes, 1848)",
+  "key": 2413931,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Clupeiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

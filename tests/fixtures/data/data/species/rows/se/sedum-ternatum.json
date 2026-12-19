@@ -8,5 +8,19 @@
  "about": "Sedum ternatum is the most widespread native Sedum species in eastern North America, commonly known as woodland stonecrop. It has white flowers, blooming April to May.",
  "sid": "sedum-ternatum",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Crassulaceae",
+  "gname": "Sedum ternatum Michx.",
+  "key": 5362037,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Saxifragales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "Fallow deer is the common name for species of deer in the genus Dama of subfamily Cervinae.",
  "sid": "dama-dama",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cervidae",
+  "gname": "Dama dama (Linnaeus, 1758)",
+  "key": 5220136,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

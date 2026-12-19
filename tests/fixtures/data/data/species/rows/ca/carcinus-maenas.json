@@ -8,5 +8,19 @@
  "about": "Carcinus maenas is a common littoral crab. It is known by different names around the world.",
  "sid": "carcinus-maenas",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Malacostraca",
+  "conf": 100,
+  "family": "Carcinidae",
+  "gname": "Carcinus maenas (Linnaeus, 1758)",
+  "key": 5178595,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Decapoda",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

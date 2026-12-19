@@ -8,5 +8,19 @@
  "about": "Themeda triandra is a species of C4 perennial tussock-forming grass widespread in Africa, Australia, Asia and the Pacific.",
  "sid": "themeda-triandra",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Poaceae",
+  "gname": "Themeda triandra Forssk.",
+  "key": 2703467,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

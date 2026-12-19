@@ -8,5 +8,19 @@
  "about": "Nereocystis (Greek, 'mermaid's bladder') is a monotypic genus of subtidal kelp containing the species Nereocystis luetkeana.",
  "sid": "nereocystis-luetkeana",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Phaeophyceae",
+  "conf": 99,
+  "family": "Laminariaceae",
+  "gname": "Nereocystis luetkeana (K.Mertens) Postels & Ruprecht",
+  "key": 4267628,
+  "kingdom": "Chromista",
+  "match": "exact",
+  "order": "Laminariales",
+  "phylum": "Ochrophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

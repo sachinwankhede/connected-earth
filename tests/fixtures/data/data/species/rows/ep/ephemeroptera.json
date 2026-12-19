@@ -8,5 +8,18 @@
  "about": "Mayflies are aquatic insects belonging to the order Ephemeroptera. This order is part of an ancient group of insects termed the Palaeoptera, which also contains dragonflies and damselflies.",
  "sid": "ephemeroptera",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 96,
+  "gname": "Ephemeroptera",
+  "key": 1225,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Ephemeroptera",
+  "phylum": "Arthropoda",
+  "rank": "ORDER",
+  "src": "gbif"
+ }
 }

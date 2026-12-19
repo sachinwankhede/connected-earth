@@ -8,5 +8,19 @@
  "about": "The Barbary sheep, also known as aoudad (pronounced [ˈɑʊdæd]), is a species of caprine native to rocky mountains in North Africa and parts of West Africa.",
  "sid": "ammotragus-lervia",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Bovidae",
+  "gname": "Ammotragus lervia (Pallas, 1777)",
+  "key": 2441005,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

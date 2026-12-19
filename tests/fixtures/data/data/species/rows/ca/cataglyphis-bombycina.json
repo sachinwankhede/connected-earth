@@ -8,5 +8,19 @@
  "about": "The Saharan silver ant is a species of insect that lives in the Sahara Desert. It is the fastest of the world's 12,000 known ant species, clocking a velocity of 855 millimetres per second.",
  "sid": "cataglyphis-bombycina",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 98,
+  "family": "Formicidae",
+  "gname": "Cataglyphis bombycinus (Roger, 1859)",
+  "key": 1319624,
+  "kingdom": "Animalia",
+  "match": "fuzzy",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

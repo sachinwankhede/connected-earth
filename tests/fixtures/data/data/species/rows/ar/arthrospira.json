@@ -9,5 +9,19 @@
  "about": "Arthrospira is a genus of free-floating filamentous cyanobacteria characterized by cylindrical, multicellular trichomes in an open left-hand helix.",
  "sid": "arthrospira",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Cyanobacteriia",
+  "conf": 94,
+  "family": "Microcoleaceae",
+  "gname": "Arthrospira Sitzenberger ex Gomont, 1892",
+  "key": 3218397,
+  "kingdom": "Bacteria",
+  "match": "exact",
+  "order": "Cyanobacteriales",
+  "phylum": "Cyanobacteria",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

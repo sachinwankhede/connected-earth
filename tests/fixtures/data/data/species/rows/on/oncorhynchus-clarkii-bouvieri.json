@@ -8,5 +8,18 @@
  "about": "The Yellowstone cutthroat trout is a subspecies of Rocky Mountain cutthroat trout. It is a freshwater fish in the salmon family (family Salmonidae).",
  "sid": "oncorhynchus-clarkii-bouvieri",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 97,
+  "family": "Salmonidae",
+  "gname": "Oncorhynchus clarki bouvieri (Jordan & Gilbert, 1883)",
+  "key": 5722956,
+  "kingdom": "Animalia",
+  "match": "fuzzy",
+  "order": "Salmoniformes",
+  "phylum": "Chordata",
+  "rank": "SUBSPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "The impala or rooibok is a medium-sized antelope found in eastern and southern Africa.",
  "sid": "aepyceros-melampus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Bovidae",
+  "gname": "Aepyceros melampus (Lichtenstein, 1812)",
+  "key": 2441144,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

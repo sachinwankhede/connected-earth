@@ -32,6 +32,14 @@ def build(root):
     w(root, 'data/journeys/j.json', {'ends': []})
 
 
+def put_tax(root, tax):
+    """Test fixture (#1802 stage 2c): give each species id its GBIF match as the row's own `tax`; a row file that is not there yet is made with just the id, the kind and the match."""
+    for sid, t in tax.items():
+        p = os.path.join(root, 'data', 'species', 'rows', sid[:2], sid + '.json'); os.makedirs(os.path.dirname(p), exist_ok=True)
+        r = json.load(open(p)) if os.path.exists(p) else {'sid': sid, 'sk': 'taxon'}
+        json.dump(dict(r, tax=t), open(p, 'w'))
+
+
 class Base(unittest.TestCase):
     def setUp(self):
         self.d = tempfile.mkdtemp(); build(self.d); self.ledger = cl.Ledger('rows', self.d); self.rows = R.Rows(self.d, self.ledger)

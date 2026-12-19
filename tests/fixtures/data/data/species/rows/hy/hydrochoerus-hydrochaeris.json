@@ -8,5 +8,19 @@
  "about": "The capybara ( kap-ih-BAR-uh) or greater capybara is the largest living rodent, native to all countries in South America except Chile.",
  "sid": "hydrochoerus-hydrochaeris",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Caviidae",
+  "gname": "Hydrochoerus hydrochaeris (Linnaeus, 1766)",
+  "key": 5786666,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

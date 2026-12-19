@@ -8,5 +8,19 @@
  "about": "The Camargue or French: Cheval de Camargue, Occitan: Caval de Camarga or Camargués, is a traditional French breed of working horse indigenous to the Camargue wetlands in the département of…",
  "sid": "equus-ferus-caballus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Equidae",
+  "gname": "Equus ferus caballus Linnaeus, 1758",
+  "key": 9117798,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perissodactyla",
+  "phylum": "Chordata",
+  "rank": "SUBSPECIES",
+  "src": "gbif"
+ }
 }

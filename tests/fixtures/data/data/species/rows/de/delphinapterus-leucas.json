@@ -8,5 +8,19 @@
  "about": "The beluga whale () or the white whale is an Arctic and sub-Arctic cetacean.",
  "sid": "delphinapterus-leucas",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Monodontidae",
+  "gname": "Delphinapterus leucas (Pallas, 1776)",
+  "key": 5220003,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cetacea",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

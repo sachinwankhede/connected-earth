@@ -8,5 +8,19 @@
  "about": "Trillium recurvatum, the prairie trillium, toadshade, or bloody butcher, is a species of perennial herbaceous flowering plant in the family Melanthiaceae.",
  "sid": "trillium-recurvatum",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Melanthiaceae",
+  "gname": "Trillium recurvatum L.C.Beck",
+  "key": 2742260,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Liliales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

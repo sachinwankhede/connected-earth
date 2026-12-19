@@ -8,5 +8,19 @@
  "about": "The desert cottontail, also known as Audubon's cottontail, is a New World cottontail rabbit, and a member of the family Leporidae.",
  "sid": "sylvilagus-audubonii",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Leporidae",
+  "gname": "Sylvilagus audubonii (Baird, 1858)",
+  "key": 2436910,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lagomorpha",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

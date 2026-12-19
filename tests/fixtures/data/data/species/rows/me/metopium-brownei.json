@@ -8,5 +8,19 @@
  "about": "Metopium brownei is a species of plant in the family Anacardiaceae.",
  "sid": "metopium-brownei",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Anacardiaceae",
+  "gname": "Metopium brownei (Jacq.) Urb.",
+  "key": 7321731,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Sapindales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

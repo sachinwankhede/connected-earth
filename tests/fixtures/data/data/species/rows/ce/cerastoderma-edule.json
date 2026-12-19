@@ -9,5 +9,19 @@
  "about": "The common cockle is a species of edible saltwater clam, a marine bivalve mollusc in the family Cardiidae, the cockles.",
  "sid": "cerastoderma-edule",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Bivalvia",
+  "conf": 100,
+  "family": "Cardiidae",
+  "gname": "Cerastoderma edule (Linnaeus, 1758)",
+  "key": 2286583,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Cardiida",
+  "phylum": "Mollusca",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

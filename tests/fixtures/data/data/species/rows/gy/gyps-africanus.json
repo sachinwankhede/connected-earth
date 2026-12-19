@@ -8,5 +8,19 @@
  "about": "The white-backed vulture is an Old World vulture in the family Accipitridae, which also includes eagles, kites, buzzards and hawks. It is the most common vulture species in the continent of Africa.",
  "sid": "gyps-africanus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Accipitridae",
+  "gname": "Gyps africanus Salvadori, 1865",
+  "key": 9487001,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Accipitriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "Sabal palmetto (, SAY-bəl), also known as cabbage palm, cabbage palmetto, sabal palm, palmetto palm, blue palmetto, Carolina palmetto, common palmetto, and swamp cabbage, is one of 15 species of…",
  "sid": "sabal-palmetto",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 98,
+  "family": "Arecaceae",
+  "gname": "Sabal palmetto (Walter) Lodd. ex Schult. & Schult.f.",
+  "key": 4925538,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Arecales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -9,5 +9,19 @@
  "about": "The Northwest African cheetah, also known as the Saharan cheetah, is a cheetah subspecies living in the Sahara and the Sahel. It is listed as Critically Endangered on the IUCN Red List.",
  "sid": "acinonyx-jubatus-hecki",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Felidae",
+  "gname": "Acinonyx jubatus hecki Hilzheimer, 1913",
+  "key": 6164723,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SUBSPECIES",
+  "src": "gbif"
+ }
 }

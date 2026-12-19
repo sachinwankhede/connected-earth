@@ -8,5 +8,19 @@
  "about": "The crowned sandgrouse is a species of bird in the sandgrouse family, the Pteroclidae from North Africa and the Middle East.",
  "sid": "pterocles-coronatus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Pteroclididae",
+  "gname": "Pterocles coronatus Lichtenstein, 1823",
+  "key": 2480205,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Pteroclidiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

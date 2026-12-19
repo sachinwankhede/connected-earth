@@ -8,5 +8,19 @@
  "about": "Sarcobatus is a North American genus of two species of flowering plants, formerly considered to be a single species. Common names for S. vermiculatus include greasewood, seepwood, and saltbush.",
  "sid": "sarcobatus-vermiculatus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Sarcobataceae",
+  "gname": "Sarcobatus vermiculatus (Hook.) Torr.",
+  "key": 3083990,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

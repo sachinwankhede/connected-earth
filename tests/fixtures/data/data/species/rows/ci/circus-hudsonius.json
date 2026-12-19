@@ -8,5 +8,19 @@
  "about": "The northern harrier, also known as the marsh hawk or ring-tailed hawk, is a bird of prey.",
  "sid": "circus-hudsonius",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Accipitridae",
+  "gname": "Circus hudsonius (Linnaeus, 1766)",
+  "key": 6101217,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Accipitriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

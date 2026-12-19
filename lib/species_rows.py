@@ -28,8 +28,7 @@ def _norm(t): return re.sub(r'[\s_]+', ' ', str(t or '')).strip().lower()
 class SpeciesRows:
     def __init__(self, root='.'):
         self.root = root; self.writer = rowwriter.Rows(root); self.tab = self.writer.tab   # one table: the writer and this class see the same rows
-        tx = os.path.join(root, 'data', 'species', 'taxonomy.json')
-        self.taxonomy = json.load(open(tx)) if os.path.exists(tx) else {}
+        self.taxonomy = {sid: r['tax'] for sid, r in self.tab.items() if r.get('tax')}   # each row's own match (#1802)
         self._index()
 
     def _index(self):

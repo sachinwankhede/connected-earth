@@ -8,5 +8,19 @@
  "about": "Miconia is a genus of flowering plants in the glory bush family, Melastomataceae, native to warm temperate to tropical regions of the Americas.",
  "sid": "miconia",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Magnoliopsida",
+  "conf": 94,
+  "family": "Melastomataceae",
+  "gname": "Miconia Ruiz & Pav.",
+  "key": 3188558,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Myrtales",
+  "phylum": "Tracheophyta",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

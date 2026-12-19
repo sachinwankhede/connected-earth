@@ -9,5 +9,19 @@
  "about": "The addax, also known as the white antelope and the screwhorn antelope, is an antelope native to the Sahara.",
  "sid": "addax-nasomaculatus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Bovidae",
+  "gname": "Addax nasomaculatus (Blainville, 1816)",
+  "key": 2441101,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

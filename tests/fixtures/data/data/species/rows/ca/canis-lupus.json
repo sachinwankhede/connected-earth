@@ -9,5 +9,19 @@
  "about": "The wolf, also known as the grey wolf or gray wolf, is a canine native to Eurasia and North America.",
  "sid": "canis-lupus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Canidae",
+  "gname": "Canis lupus Linnaeus, 1758",
+  "key": 5219173,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Carnivora",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

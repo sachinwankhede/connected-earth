@@ -8,5 +8,19 @@
  "about": "The elk or wapiti (pronounced ) is the second largest species within the deer family, Cervidae, and one of the largest terrestrial mammals in its native range of North America and Central and East…",
  "sid": "cervus-canadensis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cervidae",
+  "gname": "Cervus canadensis Erxleben, 1777",
+  "key": 8600904,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

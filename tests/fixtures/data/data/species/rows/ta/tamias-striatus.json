@@ -8,5 +8,19 @@
  "about": "The eastern chipmunk is a chipmunk species found in eastern North America. It is the only living member of the genus Tamias.",
  "sid": "tamias-striatus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Sciuridae",
+  "gname": "Tamias striatus (Linnaeus, 1758)",
+  "key": 2437438,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

@@ -8,5 +8,19 @@
  "about": "Angiopteris evecta, commonly known as the king fern, giant fern, elephant fern, oriental vessel fern, Madagascar tree fern, or mule's foot fern, is a very large rainforest fern in the family…",
  "sid": "angiopteris-evecta",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Polypodiopsida",
+  "conf": 99,
+  "family": "Marattiaceae",
+  "gname": "Angiopteris evecta (G.Forst.) Hoffm.",
+  "key": 5274878,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Marattiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

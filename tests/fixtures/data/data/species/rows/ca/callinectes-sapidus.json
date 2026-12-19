@@ -8,5 +8,19 @@
  "about": "Callinectes sapidus, commonly known as the blue crab, Atlantic blue crab, or, regionally, the Maryland blue crab, is a species of crab native to the waters of the western Atlantic Ocean and the Gulf…",
  "sid": "callinectes-sapidus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Malacostraca",
+  "conf": 100,
+  "family": "Portunidae",
+  "gname": "Callinectes sapidus Rathbun, 1896",
+  "key": 2225646,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Decapoda",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

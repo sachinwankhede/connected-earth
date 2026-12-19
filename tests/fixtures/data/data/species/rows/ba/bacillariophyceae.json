@@ -9,5 +9,17 @@
  "about": "Phytoplankton () are the autotrophic (self-feeding) components of the plankton community and a key part of ocean and freshwater ecosystems.",
  "sid": "bacillariophyceae",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Bacillariophyceae",
+  "conf": 94,
+  "gname": "Bacillariophyceae",
+  "key": 7947184,
+  "kingdom": "Chromista",
+  "match": "exact",
+  "phylum": "Ochrophyta",
+  "rank": "CLASS",
+  "src": "gbif"
+ }
 }

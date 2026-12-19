@@ -8,5 +8,18 @@
  "about": "The American crocodile is a species of crocodilian found in the Neotropics.",
  "sid": "crocodylus-acutus",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Crocodylia",
+  "conf": 100,
+  "family": "Crocodylidae",
+  "gname": "Crocodylus acutus (Cuvier, 1807)",
+  "key": 2441329,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

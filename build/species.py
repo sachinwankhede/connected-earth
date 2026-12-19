@@ -54,6 +54,13 @@ def read_rows(*dirs):
                     out[r['sid']] = r
     return dict(sorted(out.items()))
 
+def taxonomy_of(tab):
+    """{species id: its GBIF match}: each species row's own `tax` (#1802 stage 2c). Rows with no match are left out, as data/species/taxonomy.json did."""
+    return {sid: r['tax'] for sid, r in tab.items() if r.get('tax')}
+
+def taxonomy(root=None):
+    return taxonomy_of(table(root))
+
 def table(root=None):
     """The species table {species id (sid): row}. Read from the row files when data/species/rows/ exists, else from the one old file (keyed by name, rows without an id keep their name as key)."""
     root = root or ROOT

@@ -8,5 +8,18 @@
  "about": "Tilapia ( tih-LAH-pee-ə) is the common name for nearly a hundred species of cichlid fish from the coelotilapine, coptodonine, heterotilapine, oreochromine, pelmatolapiine, and tilapiine tribes…",
  "sid": "oreochromis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "conf": 95,
+  "family": "Cichlidae",
+  "gname": "Oreochromis Günther, 1889",
+  "key": 2372271,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Perciformes",
+  "phylum": "Chordata",
+  "rank": "GENUS",
+  "src": "gbif"
+ }
 }

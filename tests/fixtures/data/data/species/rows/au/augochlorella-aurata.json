@@ -8,5 +8,19 @@
  "about": "Augochlorella aurata is a primitively eusocial species of sweat bee (bees attracted by the salt in human sweat) in the family Halictidae.",
  "sid": "augochlorella-aurata",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Halictidae",
+  "gname": "Augochlorella aurata (Smith, 1853)",
+  "key": 1352579,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

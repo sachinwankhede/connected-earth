@@ -8,5 +8,19 @@
  "about": "The Unionidae are a family of freshwater mussels, the largest in the order Unionida, the bivalve molluscs sometimes known as river mussels, or simply as unionids.",
  "sid": "unionidae",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Bivalvia",
+  "conf": 96,
+  "family": "Unionidae",
+  "gname": "Unionidae",
+  "key": 3461,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Unionida",
+  "phylum": "Mollusca",
+  "rank": "FAMILY",
+  "src": "gbif"
+ }
 }

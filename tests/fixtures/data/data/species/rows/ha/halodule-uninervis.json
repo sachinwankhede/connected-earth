@@ -8,5 +8,19 @@
  "about": "Seagrasses are the only embryophytes (commonly referred to as \"land plants\") which grow in marine environments.",
  "sid": "halodule-uninervis",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Cymodoceaceae",
+  "gname": "Halodule uninervis (Forssk.) Boiss.",
+  "key": 2864102,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Alismatales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }

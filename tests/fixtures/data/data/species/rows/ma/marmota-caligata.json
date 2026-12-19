@@ -8,5 +8,19 @@
  "about": "The hoary marmot is a species of marmot that inhabits the mountains of northwest North America. Hoary marmots live near the tree line on slopes with grasses and forbs to eat and rocky areas for cover.",
  "sid": "marmota-caligata",
  "sk": "taxon",
- "src": "legacy"
+ "src": "legacy",
+ "tax": {
+  "at": "2026-11-04",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Sciuridae",
+  "gname": "Marmota caligata (Eschscholtz, 1829)",
+  "key": 2437378,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ }
 }
