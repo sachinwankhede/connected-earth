@@ -59,18 +59,6 @@
 },
 "status": "nophoto"
 },
-"alshellmound": {
-"attempts": 2,
-"checkedAt": "2026-11-17T16:06:37.692039+00:00",
-"expiresAt": "2027-05-16T16:06:37.692039+00:00",
-"inputs": {
-"lat": 30.2577,
-"lon": -88.107,
-"name": "Shell Mound Park",
-"title": "Shell Mound Park"
-},
-"status": "nophoto"
-},
 "arwoolyhollow": {
 "attempts": 2,
 "checkedAt": "2026-11-17T16:06:39.825052+00:00",
@@ -1103,18 +1091,6 @@
 },
 "status": "nophoto"
 },
-"mtflatheadlakebiga": {
-"attempts": 2,
-"checkedAt": "2026-11-17T16:10:15.447632+00:00",
-"expiresAt": "2027-05-16T16:10:15.447632+00:00",
-"inputs": {
-"lat": 47.8109,
-"lon": -114.3132,
-"name": "Flathead Lake/Big Arm State Park",
-"title": "Flathead Lake/Big Arm State Park"
-},
-"status": "nophoto"
-},
 "mtthompsonchainofl": {
 "attempts": 2,
 "checkedAt": "2026-11-17T16:10:17.555305+00:00",
@@ -1232,18 +1208,6 @@
 "lon": -71.2024,
 "name": "Northwood Meadows State Park",
 "title": "Northwood Meadows State Park"
-},
-"status": "nophoto"
-},
-"nhpisgah": {
-"attempts": 2,
-"checkedAt": "2026-11-17T16:10:51.440597+00:00",
-"expiresAt": "2027-05-16T16:10:51.440597+00:00",
-"inputs": {
-"lat": 42.8399,
-"lon": -72.4263,
-"name": "Pisgah State Park",
-"title": "Pisgah State Park"
 },
 "status": "nophoto"
 },
