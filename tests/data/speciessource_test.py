@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 import json, os, sys, tempfile, unittest
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'lib'))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'lib')); sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'build')); sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'jobs'))
 import speciessource as ss
 
 def tree(about=None, src=None, cons=None):
     r = tempfile.mkdtemp(); sp = os.path.join(r, 'data', 'species'); os.makedirs(sp)
-    json.dump(about or {}, open(os.path.join(sp, 'about.json'), 'w')); json.dump(cons or {}, open(os.path.join(sp, 'conservation.json'), 'w'))
+    json.dump(about or {}, open(os.path.join(sp, 'about.json'), 'w'))
     if src is not None: json.dump(src, open(os.path.join(sp, 'about_source.json'), 'w'))
+    if cons: import rows_test; rows_test.put_cons(r, cons)   # each species row's own status (#1802 stage 3)
     return r
 
 class T(unittest.TestCase):
@@ -61,7 +62,7 @@ class RowSource(unittest.TestCase):
     def test_a_new_shared_species_file_fails_and_the_named_lists_do_not(self):   # #1802: a fact about one species has one home, its row
         r = {'sid': 'abc', 'sk': 'taxon', 'wiki': 'A'}
         root = self._root(r); d = os.path.join(root, 'data', 'species')
-        for n in ('about.json', 'taxonomy_review.json', 'conservation.json'): open(os.path.join(d, n), 'w').write('{}')
+        for n in ('about.json', 'taxonomy_review.json'): open(os.path.join(d, n), 'w').write('{}')
         self.assertEqual(ss.file_errors(root), [])
         open(os.path.join(d, 'habitat.json'), 'w').write('{}')   # a per-species table beside the rows
         self.assertEqual(len(ss.file_errors(root)), 1); self.assertIn('habitat.json', ss.file_errors(root)[0])

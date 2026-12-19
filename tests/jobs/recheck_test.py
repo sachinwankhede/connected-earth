@@ -6,7 +6,7 @@ import recheck as rc, speciessource as ss
 
 def tree(about=None, cons=None):
     r = tempfile.mkdtemp(); sp = os.path.join(r, 'data', 'species'); os.makedirs(sp)
-    json.dump(about or {}, open(os.path.join(sp, 'about.json'), 'w')); json.dump(cons or {}, open(os.path.join(sp, 'conservation.json'), 'w'))
+    json.dump(about or {}, open(os.path.join(sp, 'about.json'), 'w'))
     return r
 
 def page(title, text, rev): return {'title': title, 'extract': text, 'revisions': [{'revid': rev}]}
@@ -53,20 +53,27 @@ class About(unittest.TestCase):
 def bind(name, code, item='Q1'):
     return {'n': {'value': name}, 'i': {'value': 'http://www.wikidata.org/entity/' + item}, 's': {'value': 'http://www.wikidata.org/entity/' + code}}
 
+def crows(**cons):
+    """Rows a1 (Aardwolf) and b1 (Serviceberry) with the given `cons` each (#1802 stage 3: the status lives in the row)."""
+    return {k: dict(ROWS[k], sid=k, sk='taxon', **({'cons': cons[k]} if k in cons else {})) for k in ROWS}
+
 class Conservation(unittest.TestCase):
     def test_same_gets_a_date_differs_and_gone_are_listed_and_left_alone(self):
-        cons = {'a1': {'c': 'LC', 'q': 'Q1'}, 'b1': {'c': 'LC', 'q': 'Q2'}}; r = tree(cons=cons)
+        import tempfile, rows_test as RT, species
+        d = tempfile.mkdtemp(); RT.build(d)
+        RT.w(d, 'data/species/rows/a1/a1.json', dict(RT.row('a1', 'Aardwolf', 'Aardwolf', latin='Proteles cristatus', tl=3), cons={'c': 'LC', 'q': 'Q1'}), indent=1)
+        RT.w(d, 'data/species/rows/b1/b1.json', dict(RT.row('b1', 'Serviceberry', 'Amelanchier', latin='Amelanchier alnifolia', tl=1), cons={'c': 'LC', 'q': 'Q2'}), indent=1)
         ask = lambda names: [bind('Proteles cristatus', 'Q211005', 'Q1')]   # a1 same; b1 not found now
-        c, _ = rc.recheck_conservation(r, ask, '2026-12-18', 0, False, ROWS, pause=0); self.assertEqual((c['same'], c['gone'], c['differs']), (1, 1, 0))
-        got = json.load(open(os.path.join(r, 'data/species/conservation.json'))); self.assertEqual(got['a1'], {'c': 'LC', 'q': 'Q1', 'at': '2026-12-18'}); self.assertNotIn('at', got['b1'])
-        self.assertEqual(json.load(open(os.path.join(r, 'data/audit/conservation_recheck.json')))['b1']['why'], 'Wikidata has no status now')
+        c, _ = rc.recheck_conservation(d, ask, '2026-12-18', 0, False, None, pause=0); self.assertEqual((c['same'], c['gone'], c['differs']), (1, 1, 0))
+        t = species.table(d); self.assertEqual(t['a1']['cons'], {'c': 'LC', 'q': 'Q1', 'at': '2026-12-18'}); self.assertNotIn('at', t['b1']['cons'])
+        self.assertEqual(json.load(open(os.path.join(d, 'data/audit/conservation_recheck.json')))['b1']['why'], 'Wikidata has no status now')
         ask2 = lambda names: [bind('Amelanchier alnifolia', 'Q278113', 'Q9')]
-        c, _ = rc.recheck_conservation(r, ask2, '2026-12-19', 0, False, ROWS, pause=0); self.assertEqual(c['differs'], 1); self.assertNotIn('at', json.load(open(os.path.join(r, 'data/species/conservation.json')))['b1'])
+        c, _ = rc.recheck_conservation(d, ask2, '2026-12-19', 0, False, None, pause=0); self.assertEqual(c['differs'], 1); self.assertNotIn('at', species.table(d)['b1']['cons'])
 
     def test_no_answer_and_dry_run_change_nothing(self):
-        r = tree(cons={'a1': {'c': 'LC', 'q': 'Q1'}}); c, _ = rc.recheck_conservation(r, lambda n: None, '2026-12-18', 0, False, ROWS, pause=0); self.assertEqual(c['no answer'], 1)
-        c, _ = rc.recheck_conservation(r, lambda n: [bind('Proteles cristatus', 'Q211005', 'Q1')], '2026-12-18', 0, True, ROWS, pause=0); self.assertEqual(c['same'], 1)
-        self.assertNotIn('at', json.load(open(os.path.join(r, 'data/species/conservation.json')))['a1'])
+        rows = crows(a1={'c': 'LC', 'q': 'Q1'}); c, _ = rc.recheck_conservation('.', lambda n: None, '2026-12-18', 0, False, rows, pause=0); self.assertEqual(c['no answer'], 1)
+        c, _ = rc.recheck_conservation('.', lambda n: [bind('Proteles cristatus', 'Q211005', 'Q1')], '2026-12-18', 0, True, rows, pause=0); self.assertEqual(c['same'], 1)
+        self.assertNotIn('at', rows['a1']['cons'])
 
 
 class FillAboutFrom(unittest.TestCase):
@@ -96,32 +103,22 @@ class FillCons(unittest.TestCase):   # #1802 stage 3
         rows['d']['cons'] = {'none': True, 'at': '2026-12-19'}
         self.assertEqual(rc.fill_cons('.', dry=True, rows=rows, cons={'a': c, 'b': c}), (2, 1))   # "asked, no status" is left alone
 
-    def test_unasked_taxa_are_asked_and_the_row_gets_a_status_or_none(self):
-        import rows_test as RT, species
-        d = tempfile.mkdtemp(); RT.build(d); tab = species.table(d)
-        RT.w(d, 'data/species/rows/ss/ss00-x.json', dict(RT.row('ss00-x', 'Aardwolf', 'Aardwolf', latin='Proteles cristatus', tl=3)), indent=1)
-        RT.w(d, 'data/species/rows/ss/ss01-x.json', dict(RT.row('ss01-x', 'Serviceberry', 'Amelanchier', latin='Amelanchier alnifolia', tl=1)), indent=1)
-        ask = lambda names: [bind('Proteles cristatus', 'Q211005', 'Q1')]
-        c, ids = rc.ask_unasked(d, ask, '2026-12-19', 0, True, pause=0); self.assertEqual(c['status'] + c['none'], len(ids)); self.assertNotIn('cons', species.table(d)['ss00-x'])   # a dry run writes nothing
-        c, ids = rc.ask_unasked(d, ask, '2026-12-19', 0, False, pause=0); t = species.table(d)
-        self.assertEqual(t['ss00-x']['cons'], {'c': 'LC', 'q': 'Q1', 'at': '2026-12-19'}); self.assertEqual(t['ss01-x']['cons'], {'none': True, 'at': '2026-12-19'})
-        self.assertEqual(rc.ask_unasked(d, ask, '2026-12-20', 0, False, pause=0)[1], [])   # asked once: not asked again
-
-class RetireTaxonomy(unittest.TestCase):   # #1802 stage 2d
-    def _root(self, row_tax):
+class RetireConservation(unittest.TestCase):   # #1802 stage 3b
+    def _root(self, row_cons, asked=('abc',)):
         import tempfile
         d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'data', 'species', 'rows', 'ab'))
-        json.dump({'sid': 'abc', 'sk': 'taxon', 'latin': 'A b', 'name': 'AB', 'wiki': 'A b', 'tl': 2, 'ic': 'x', 'desc': 'd', 'about': 'x', **({'tax': row_tax} if row_tax else {})}, open(os.path.join(d, 'data', 'species', 'rows', 'ab', 'abc.json'), 'w'))
-        json.dump({'abc': {'key': 1, 'at': '2026-12-19', 'src': 'gbif'}}, open(os.path.join(d, 'data', 'species', 'taxonomy.json'), 'w')); return d
+        json.dump({'sid': 'abc', 'sk': 'taxon', 'latin': 'A b', 'name': 'AB', 'wiki': 'A b', 'tl': 2, 'ic': 'x', 'desc': 'd', 'about': 'x', **({'cons': row_cons} if row_cons else {})}, open(os.path.join(d, 'data', 'species', 'rows', 'ab', 'abc.json'), 'w'))
+        json.dump({'abc': {'c': 'LC', 'q': 'Q1', 'at': '2026-12-19'}} if not asked else {}, open(os.path.join(d, 'data', 'species', 'conservation.json'), 'w')); json.dump(list(asked), open(os.path.join(d, 'data', 'species', 'conservation_asked.json'), 'w')); return d
 
-    def test_the_file_goes_only_when_every_entry_is_in_its_row(self):
-        same = {'key': 1, 'at': '2026-12-19', 'src': 'gbif'}
-        d = self._root(dict(same, key=2)); f = os.path.join(d, 'data', 'species', 'taxonomy.json')
-        self.assertEqual(rc.retire_taxonomy(d, dry=False), (1, ['abc'])); self.assertTrue(os.path.exists(f))   # differs: nothing removed
-        d = self._root(None); self.assertEqual(rc.retire_taxonomy(d, dry=False)[1], ['abc'])   # no tax in the row: nothing removed
-        d = self._root(same); f = os.path.join(d, 'data', 'species', 'taxonomy.json')
-        self.assertEqual(rc.retire_taxonomy(d, dry=True), (1, [])); self.assertTrue(os.path.exists(f))   # a dry run removes nothing
-        self.assertEqual(rc.retire_taxonomy(d, dry=False), (1, [])); self.assertFalse(os.path.exists(f))
-        self.assertEqual(rc.retire_taxonomy(d, dry=False), (0, []))   # already gone
+    def test_the_files_go_only_when_every_entry_is_in_its_row(self):
+        same = {'c': 'LC', 'q': 'Q1', 'at': '2026-12-19'}
+        d = self._root(dict(same, q='Q2'), asked=()); f = os.path.join(d, 'data', 'species', 'conservation.json')
+        self.assertEqual(rc.retire_conservation(d, dry=False), (1, ['abc'])); self.assertTrue(os.path.exists(f))   # differs: nothing removed
+        d = self._root(None); self.assertEqual(rc.retire_conservation(d, dry=False)[1], ['abc'])   # asked, but the row has nothing: nothing removed
+        d = self._root(same, asked=()); f = os.path.join(d, 'data', 'species', 'conservation.json'); g = os.path.join(d, 'data', 'species', 'conservation_asked.json')
+        self.assertEqual(rc.retire_conservation(d, dry=True), (1, [])); self.assertTrue(os.path.exists(f))   # a dry run removes nothing
+        self.assertEqual(rc.retire_conservation(d, dry=False), (1, [])); self.assertFalse(os.path.exists(f) or os.path.exists(g))
+        self.assertEqual(rc.retire_conservation(d, dry=False), (0, []))   # already gone
+        d = self._root({'none': True, 'at': '2026-12-19'}); self.assertEqual(rc.retire_conservation(d, dry=False)[1], [])   # asked, and the row says so
 
 if __name__ == '__main__': unittest.main()

@@ -7,7 +7,8 @@ class ConservationInSpeciesFiles(unittest.TestCase):
     def test_cs_is_a_known_code_and_matches_the_data_file(self):
         d = os.path.join(ROOT, 'api', 'species')
         if not os.path.isdir(d): self.skipTest('no build output (api/species/) yet')
-        cons = json.load(open(os.path.join(ROOT, 'data', 'species', 'conservation.json')))
+        import sys; sys.path.insert(0, os.path.join(ROOT, 'build')); import species
+        cons = {k: r['cons'] for k, r in species.table(ROOT).items() if (r.get('cons') or {}).get('c')}   # the status each row carries (#1802 stage 3)
         seen = 0
         for f in os.listdir(d):
             s = json.load(open(os.path.join(d, f)))

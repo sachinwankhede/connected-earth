@@ -25,14 +25,6 @@ class DataFormat(unittest.TestCase):
             put(r, 'data/species/species.json', {'a b': dict(SP['a b'], sid='a-b-2'), 'soil': {'name': 'Soil', 'tl': 0, 'ic': 'x', 'sid': 'soil-2', 'sk': 'resource', 'cat': 'rock'}}); put(r, 'data/places/p.json', {})
             errs, _ = check(r); text = '\n'.join(errs)
             self.assertEqual(sum('slug of its name' in e for e in errs), 0)   # neither row is reported for its id
-    def test_conservation_is_by_species_id(self):
-        with tempfile.TemporaryDirectory() as r:
-            put(r, 'data/species/species.json', SP); put(r, 'data/places/p.json', {})
-            put(r, 'data/species/conservation.json', {'a-b': {'c': 'LC', 'q': 'Q1'}, 'a b': {'c': 'LC', 'q': 'Q1'}}); put(r, 'data/species/conservation_asked.json', ['a-b', 'zzz'])
-            text = '\n'.join(check(r)[0])
-            self.assertIn("conservation.json: 'a b' is not the id of a species row", text)
-            self.assertIn("conservation_asked.json: 'zzz' is not the id of a species row", text)
-            self.assertNotIn("'a-b' is not the id", text)
     def test_clean_tree_has_no_problems(self):
         with tempfile.TemporaryDirectory() as r:
             put(r, 'data/species/species.json', SP); put(r, 'data/places/p.json', {})

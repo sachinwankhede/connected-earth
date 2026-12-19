@@ -185,7 +185,6 @@ def make_gather(src, root, now=None):
                 for which, data in sorted(pic['copies'].items()): (w.put_medium if which == 'medium' else w.put_large)(sid, data)
                 w.commit()
             sp = os.path.join(root, 'data', 'species')
-            if cons: _merge(os.path.join(sp, 'conservation.json'), sid, cons if cons.get('at') else dict(cons, at=_dayiso(now)), indent=1)   # the day Wikidata was read (#1662)
             _merge(os.path.join(sp, 'about.json'), cand['wiki'], raw, indent=None, sort=False)
             if hasattr(src, 'revision'):   # the revision the sentence was read from (#1662); none answered: nothing is recorded and the data check counts it
                 import speciessource as ss; ss.stamp(root, cand['wiki'], src.revision(cand['wiki']), _dayiso(now))

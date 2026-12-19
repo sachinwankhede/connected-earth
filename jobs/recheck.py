@@ -3,7 +3,7 @@
 about: each Wikipedia sentence in data/species/about.json is read again. Still the start of the page's introduction: its revision and today's date go into
   data/species/about_source.json (lib/speciessource.py). Different, or no page: NOT overwritten, listed in data/audit/about_recheck.json for a person. The same read also checks that
   each species row's name appears in its page (title or introduction); the others are listed in data/audit/name_recheck.json.
-conservation: each status in data/species/conservation.json is asked of Wikidata again (as jobs/conservation.py). Same: its `at` is today. Different or gone: NOT overwritten, listed in data/audit/conservation_recheck.json.
+conservation: each status in a species row's `cons` (with no date) is asked of Wikidata again (as jobs/conservation.py). Same: its `at` is today. Different or gone: NOT overwritten, listed in data/audit/conservation_recheck.json.
 Resumable: only values with no revision / no date are read, at most --max a run. --dry writes nothing and prints the counts and up to 10 examples of each kind."""
 import json, os, sys, time, urllib.parse
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
@@ -68,7 +68,7 @@ def recheck_conservation(root, ask, today, limit=0, dry=True, rows=None, pause=2
     """ask(latin names) -> SPARQL bindings or None (jobs/conservation.sparql(query(...)))."""
     import species, conservation as cv
     rows = species.table(root) if rows is None else rows
-    f = os.path.join(root, 'data', 'species', 'conservation.json'); cons = _load(f, {})
+    cons = {sid: r['cons'] for sid, r in rows.items() if (r.get('cons') or {}).get('c')}   # the status each species row carries (#1802 stage 3)
     todo = [s for s in sorted(cons) if not cons[s].get('at') and s in rows]
     if limit: todo = todo[:limit]
     counts = {'same': 0, 'differs': 0, 'gone': 0, 'no answer': 0}; ex = {k: [] for k in counts}; flagged = {}
@@ -83,7 +83,6 @@ def recheck_conservation(root, ask, today, limit=0, dry=True, rows=None, pause=2
             else: counts['differs'] += 1; flagged[s] = {'why': 'differs', 'stored': {k: cons[s].get(k) for k in ('c', 'q')}, 'now': now}; ex['differs'].append(s)
         time.sleep(pause)   # polite to Wikidata between batches
     if not dry:
-        with open(f, 'w', encoding='utf-8') as h: json.dump(dict(sorted(cons.items())), h, indent=1, ensure_ascii=False)   # the writer's own layout (jobs/conservation.py: indent 1)
         import rows as rowlib; w = rowlib.Rows(root)
         for s in todo:
             if cons[s].get('at') and (w.tab.get(s) or {}).get('cons') != cons[s]: w.update(s, {'cons': cons[s]})   # the row carries it too (#1802 stage 3)
@@ -130,29 +129,12 @@ def fill_tax(root, dry=True, rows=None, tax=None):
             if res is not None and getattr(res, 'get', lambda k, d=None: d)('status') not in ('updated', 'ok', 'unchanged', None): print('  refused', sid, res)
     return changed, missing
 
-def ask_unasked(root, ask, today, limit=0, dry=True, pause=2):
-    """Asks Wikidata about each taxon row that has no `cons` yet (the 2,177 that conservation_asked.json lists, #1802 stage 3) and records the answer in the row: the status, or {none, at}. ask(latin names) -> SPARQL bindings or None. Returns (counts, ids)."""
-    import species, conservation as cv, rows as rowlib
-    w = rowlib.Rows(root); todo = [s for s, r in sorted(w.tab.items()) if r.get('sk') == 'taxon' and not r.get('cons')]
-    if limit: todo = todo[:limit]
-    counts = {'status': 0, 'none': 0, 'no answer': 0}
-    for i in range(0, len(todo), 150):
-        b = todo[i:i + 150]; got = ask([w.tab[s].get('latin') or w.tab[s]['name'] for s in b])
-        if got is None: counts['no answer'] += len(b); continue
-        found = cv.parse(got)
-        for s in b:
-            now = found.get((w.tab[s].get('latin') or w.tab[s]['name']).lower())
-            counts['status' if now else 'none'] += 1
-            if not dry: w.update(s, {'cons': dict(now, at=today) if now else {'none': True, 'at': today}})
-        time.sleep(pause)
-    return counts, todo
-
 def fill_cons(root, dry=True, rows=None, cons=None):
-    """Makes each species row's `cons` equal to `cons` {sid: {c, q, at}} (the conservation file, or the conservation job's result; #1802 stage 3; no network): sets it, and clears one that is gone. Returns (changed, taxon rows with no status)."""
+    """Makes each species row's `cons` equal to `cons` {sid: {c, q, at}} (the conservation job's result; #1802 stage 3; no network): sets it, and clears one that is gone. Returns (changed, taxon rows with no status)."""
     import rows as rowlib
     writer = None if rows is not None else rowlib.Rows(root)
     rows = writer.tab if rows is None else rows
-    cons = ss._load(root, 'data', 'species', 'conservation.json') or {} if cons is None else cons; changed = missing = 0
+    assert cons is not None; changed = missing = 0
     for sid, r in sorted(rows.items()):
         want = cons.get(sid) if r.get('sk') == 'taxon' else None
         if not want:
@@ -168,15 +150,17 @@ def fill_cons(root, dry=True, rows=None, cons=None):
             if res is not None and getattr(res, 'get', lambda k, d=None: d)('status') not in ('updated', 'ok', 'unchanged', None): print('  refused', sid, res)
     return changed, missing
 
-def retire_taxonomy(root, dry=True):
-    """Removes data/species/taxonomy.json once every entry is also its species row's `tax` (#1802 stage 2d; the rows are the one place now). Refuses, and removes nothing, when one differs. Returns (entries, sids that differ)."""
+def retire_conservation(root, dry=True):
+    """Removes data/species/conservation.json and conservation_asked.json once every entry is also in its species row's `cons` (#1802 stage 3b; the rows are the one place now). Refuses, and removes nothing, when one is not. Returns (entries, sids that differ)."""
     import rows as rowlib
-    f = os.path.join(root, 'data', 'species', 'taxonomy.json')
-    if not os.path.exists(f): return 0, []
-    old = ss._load(root, 'data', 'species', 'taxonomy.json') or {}; tab = rowlib.Rows(root).tab
-    bad = sorted(sid for sid, v in old.items() if (tab.get(sid) or {}).get('tax') != v)
-    if not bad and not dry: os.remove(f)
-    return len(old), bad
+    fc = os.path.join(root, 'data', 'species', 'conservation.json'); fa = os.path.join(root, 'data', 'species', 'conservation_asked.json')
+    if not os.path.exists(fc) and not os.path.exists(fa): return 0, []
+    have = ss._load(root, 'data', 'species', 'conservation.json') or {}; asked = ss._load(root, 'data', 'species', 'conservation_asked.json') or []; tab = rowlib.Rows(root).tab
+    bad = sorted(sid for sid, v in have.items() if (tab.get(sid) or {}).get('cons') != v) + sorted(sid for sid in asked if not (tab.get(sid) or {}).get('cons'))
+    if not bad and not dry:
+        for f in (fc, fa):
+            if os.path.exists(f): os.remove(f)
+    return len(have) + len(asked), bad
 
 def main(argv):
     args = [a for a in argv if not a.startswith('--')]; dry = '--dry' in argv
@@ -186,12 +170,8 @@ def main(argv):
         import wm; counts, ex = recheck_about(root, wm.get, today, mx, dry)
     elif mode == 'fill':
         c, n, e = fill_about_from(root, dry); print('about source in rows%s: %d rows set, %d with no revision yet, %d with no sentence' % (' (dry run, nothing written)' if dry else '', c, n, e)); return 0
-    elif mode == 'consasked':
-        import conservation as cv; counts, ids = ask_unasked(root, lambda names: cv.sparql(cv.query(names)), today, mx, dry); print('conservation asked%s: %s' % (' (dry run, nothing written)' if dry else '', counts)); return 0
-    elif mode == 'fillcons':
-        c, m = fill_cons(root, dry); print('conservation in rows%s: %d rows set, %d species rows with no status' % (' (dry run, nothing written)' if dry else '', c, m)); return 0
-    elif mode == 'retire':
-        n, bad = retire_taxonomy(root, dry); print('taxonomy.json%s: %d entries, %d not equal to their row' % (' (dry run, nothing removed)' if dry else ' removed', n, len(bad))); [print('  differs', s) for s in bad[:20]]; return 1 if bad else 0
+    elif mode == 'retirecons':
+        n, bad = retire_conservation(root, dry); print('conservation files%s: %d entries, %d not in their row' % (' (dry run, nothing removed)' if dry else ' removed', n, len(bad))); [print('  differs', x) for x in bad[:20]]; return 1 if bad else 0
     elif mode == 'conservation':
         import conservation as cv; counts, ex = recheck_conservation(root, lambda names: cv.sparql(cv.query(names)), today, mx, dry)
     else: print(__doc__); return 2

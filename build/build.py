@@ -654,13 +654,13 @@ def build(pilot, out_path, write=False, places=False):
     # the species page (#420) reads one small file per species: its names, kind, description and own picture entry (api/species/<id>.json)
     common = {k: c for _, c, k in spt}   # usual names, by species id
     CS_WORDS = {'LC': 'Least concern', 'NT': 'Near threatened', 'VU': 'Vulnerable', 'EN': 'Endangered', 'CR': 'Critically endangered', 'EW': 'Extinct in the wild', 'EX': 'Extinct'}
-    cons = json.load(open(D('data', 'species', 'conservation.json'))) if os.path.exists(D('data', 'species', 'conservation.json')) else {}   # #680: the conservation status code (LC to EX) from Wikidata, by lowercase Latin name
+    cons = {k: r['cons'] for k, r in tab.items() if (r.get('cons') or {}).get('c')}   # #680: the conservation status code (LC to EX) from Wikidata, kept in the species row (#1802); a row asked with no status ({none, at}) has none
     about = {}; pics = {}
     for k in sorted(used, key=lambda k: species.name_key(tab[k])):   # in Latin-name order, as the files have always been written
         row = tab.get(k)
         if not row or k not in common: continue
         f = {'l': row['latin'], 'n': common[k], 'tl': int(row['tl'])} | ({'ic': row['ic']} if row.get('ic') else {}) | ({'t': row['about']} if row.get('about') else {})
-        c = cons.get(k)   # conservation.json is by species id (#1024)
+        c = cons.get(k)   # the row's own conservation status (#1802)
         if c: f['cs'] = c['c']; f['cl'] = CS_WORDS[c['c']]   # a species with no status has no cs; cl is the word the species page shows (#680)
         tx = tax.get(row['sid'])   # the group, order and family of the species page (#446); a species with no taxonomy record has none of them
         if tx: f['g'] = species_group(tx); f.update({a: tx[b] for a, b in (('od', 'order'), ('fa', 'family')) if tx.get(b)})
