@@ -28,18 +28,20 @@ def dated(sources, get, today, revs=None):
         out.append(s)
     return out, n
 
-def decide(root, get, today, cap):
-    """-> (updateplaces lines, counts) for at most `cap` places with an undated entry."""
+MAX_BYTES = 100000   # the lines travel to the next workflow step in one environment variable, which Linux limits to 128 KB (batch 3 of 20 Dec failed with 'Argument list too long')
+
+def decide(root, get, today, cap, max_bytes=MAX_BYTES):
+    """-> (updateplaces lines, counts) for at most `cap` places with an undated entry, and no more than `max_bytes` of lines."""
     import place_inputs
-    lines = []; cnt = {'places': 0, 'wikipedia': 0, 'unknown': 0, 'waiting': 0}; revs = {}
+    lines = []; size = 0; cnt = {'places': 0, 'wikipedia': 0, 'unknown': 0, 'waiting': 0}; revs = {}
     for pid, e in place_inputs.places(root):
-        if len(lines) >= cap: break
+        if len(lines) >= cap or size >= max_bytes: break
         src = e.get('sources') or []
         if not any(not x.get('at') for x in src): continue
         new, n = dated(src, get, today, revs)
         cnt['wikipedia'] += sum(1 for a, b in zip(src, new) if not a.get('at') and b.get('rev')); cnt['unknown'] += sum(1 for a, b in zip(src, new) if not a.get('at') and b.get('at') == 'unknown')
         cnt['waiting'] += sum(1 for b in new if not b.get('at'))
-        if n: lines.append({'id': pid, 'set': {'sources': new}}); cnt['places'] += 1
+        if n: lines.append({'id': pid, 'set': {'sources': new}}); cnt['places'] += 1; size += len(json.dumps(lines[-1]))
     return lines, cnt
 
 def main(argv):

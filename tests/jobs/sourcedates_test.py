@@ -26,4 +26,7 @@ for pid, s in (('a', src[:2]), ('b', [{'title': 'x', 'url': 'https://example.org
 lines, cnt = S.decide(d, get, '2026-12-20', 10)
 assert [x['id'] for x in lines] == ['a'] and cnt['wikipedia'] == 1 and cnt['unknown'] == 1, (lines, cnt)
 assert S.decide(d, get, '2026-12-20', 0)[0] == []   # the cap
+for pid in ('c', 'd', 'e'): json.dump({'id': pid, 'name': pid, 'nodes': [], 'sources': src[:2]}, open(os.path.join(d, 'data', 'places', pid + '.json'), 'w'))
+lines, cnt = S.decide(d, get, '2026-12-20', 10, max_bytes=1)   # the size cap stops the batch after the first place that passes it
+assert len(lines) == 1, lines
 print('OK')
