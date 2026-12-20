@@ -50,4 +50,12 @@ try: lines, counts = P.decide(d, None)
 finally: place_inputs.PlaceInputs, place_inputs.places = old_pi
 assert [l['id'] for l in lines] == ['a', 'n', 'c'], lines   # b has a link: left alone; `unknown` goes last
 assert lines[0]['set']['pinsrc'].startswith('http') and lines[2]['set']['pinsrc'] == 'unknown'
+
+# the OpenStreetMap name search (#1845): a result near the point, or whose box holds it, is the source; one far away is not
+res = [{'lat': '10.01', 'lon': '20.0', 'osm_type': 'relation', 'osm_id': 77, 'boundingbox': ['9.9', '10.1', '19.9', '20.1']}]
+got = P.osm_sources([('p', {'lat': 10.0, 'lon': 20.0, 'name': 'Some Park'})], lambda u: json.dumps(res), pause=0)
+assert got['p'].startswith('https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=77'), got
+far = [{'lat': '30', 'lon': '40', 'osm_type': 'node', 'osm_id': 5, 'boundingbox': ['29.9', '30.1', '39.9', '40.1']}]
+assert P.osm_sources([('p', {'lat': 10.0, 'lon': 20.0, 'name': 'Some Park'})], lambda u: json.dumps(far), pause=0) == {}
+assert P.osm_sources([('p', {'lat': 10.0, 'lon': 20.0, 'name': 'Some Park'})], lambda u: 1 / 0, pause=0) == {}   # a failed lookup is no source
 print('pinsources ok')

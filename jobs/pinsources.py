@@ -85,7 +85,27 @@ def snap_source(root, pid, e, records):
     if not p: return None
     return {'lat': p[1], 'lon': p[0], 'pinsrc': '%s (the point of this place lay %.1f km outside this boundary; moved to the nearest point inside it; old point %.4f,%.4f)' % (url, d, e['lat'], e['lon'])}
 
-def decide(root, get, cap=300, retry_unknown=False, seen=None):
+def osm_sources(places, get_text, km_max=WD_KM, pause=1.1):
+    """{place id: source} for places that have no Wikidata coordinate: the OpenStreetMap name search (nominatim.openstreetmap.org, ODbL) is asked for the place's name in a box of about 0.5 degrees round the point, and a result whose point lies within `km_max` of ours, or whose bounding box holds our point, is the source (the link is the OpenStreetMap page of that object). places: [(pid, entry)]. get_text(url) -> the response text."""
+    import time, urllib.parse
+    out = {}
+    for pid, e in places:
+        d = 0.25; box = '%s,%s,%s,%s' % (round(e['lon'] - d, 4), round(e['lat'] + d, 4), round(e['lon'] + d, 4), round(e['lat'] - d, 4))
+        url = 'https://nominatim.openstreetmap.org/search?format=jsonv2&limit=5&bounded=1&viewbox=%s&q=%s' % (box, urllib.parse.quote(e.get('name') or ''))
+        try: res = json.loads(get_text(url))
+        except Exception: res = []
+        if pause: time.sleep(pause)
+        for x in res or []:
+            try: la, lo = float(x['lat']), float(x['lon']); bb = [float(v) for v in x.get('boundingbox') or []]
+            except (KeyError, ValueError, TypeError): continue
+            near = km(e['lat'], e['lon'], la, lo) <= km_max
+            inside = len(bb) == 4 and bb[0] <= e['lat'] <= bb[1] and bb[2] <= e['lon'] <= bb[3]
+            t = (x.get('osm_type') or '')[:1].upper()
+            if (near or inside) and t and x.get('osm_id'):
+                out[pid] = 'https://nominatim.openstreetmap.org/ui/details.html?osmtype=%s&osmid=%s (OpenStreetMap place of this name; %s)' % (t, x['osm_id'], 'the point lies in its box' if inside and not near else 'within %d km of the point' % km_max); break
+    return out
+
+def decide(root, get, cap=300, retry_unknown=False, seen=None, osm_get=None):
     """(lines, counts): updateplaces lines for at most `cap` places whose map point has no source LINK (none, `unknown`, or only an `inside its outline` check); counts by how."""
     import place_inputs
     pin = {pid: (r.get('pin') or {}) for pid, r in place_inputs.PlaceInputs(root).recs.items()}
@@ -103,10 +123,14 @@ def decide(root, get, cap=300, retry_unknown=False, seen=None):
         left.append((pid, e))
     seen = {} if seen is None else seen
     wd = wikidata_sources(left[:cap], get, seen=seen) if get else {}
+    rest = []
     for pid, e in left[:cap]:
         if pid in wd: how[pid] = ('wikipedia', wd[pid]); continue
         mv = moved_source(root, pid, e, seen.get(pid), records) or snap_source(root, pid, e, records)
-        how[pid] = ('moved', mv) if mv else ('unknown', 'unknown')
+        if mv: how[pid] = ('moved', mv); continue
+        rest.append((pid, e))
+    om = osm_sources(rest, osm_get) if osm_get else {}   # the name search is the last way to find a link (#1845): only for what the three before could not confirm
+    for pid, e in rest: how[pid] = ('osm', om[pid]) if pid in om else ('unknown', 'unknown')
     order = [pid for pid, _ in todo if pid in how][:cap]
     counts = {}
     for pid in order: counts[how[pid][0]] = counts.get(how[pid][0], 0) + 1
@@ -116,7 +140,9 @@ def main(argv):
     import wm
     out = argv[argv.index('--out') + 1] if '--out' in argv else 'pinsources.json'
     cap = int(argv[argv.index('--max') + 1]) if '--max' in argv else 300
-    seen = {}; lines, counts = decide(ROOT, wm.get, cap, '--retry-unknown' in argv, seen)
+    import fetch, urllib.request
+    osm = (lambda u: fetch.urlopen(urllib.request.Request(u, headers={'User-Agent': 'ConnectedEarth/1.0 (https://connected-earth-5ps.pages.dev/; data job)'}), timeout=60).read().decode('utf-8')) if '--no-osm' not in argv else None
+    seen = {}; lines, counts = decide(ROOT, wm.get, cap, '--retry-unknown' in argv, seen, osm)
     json.dump(lines, open(out, 'w'))
     import place_inputs; at = dict(place_inputs.places(ROOT))   # trial report (#1845): for each place left `unknown`, what the Wikipedia/Wikidata lookup saw (article, item, its coordinate and how far from the point)
     for x in lines:
