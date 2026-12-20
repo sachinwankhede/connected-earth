@@ -5,7 +5,7 @@
  "wiki": "Strombosia",
  "desc": "Understory and mid-canopy rainforest trees whose fruit is eaten by chimpanzees and guenons, according to GloBI records.",
  "ic": "willow",
- "about": "Strombosia is a plant genus of about 10 species in the family Olacaceae. It has also been classified in the family Strombosiaceae.",
+ "about": "Strombosia is a plant genus of about 10 species, formerly belonging to the family Olacaceae. It has been classified in the family Strombosiaceae with APG V.",
  "sid": "6wtz5q9r",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Strombosia",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Strombosia",
+  "rev": 1388035999,
+  "at": "2026-12-20"
  }
 }

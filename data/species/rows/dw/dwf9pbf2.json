@@ -5,7 +5,7 @@
  "wiki": "Imperata cylindrica",
  "desc": "A tall grass of the open grasslands on the plateau, grazed by large herbivores such as elephants and sambar.",
  "ic": "grass",
- "about": "Imperata cylindrica is a species of perennial rhizomatous grass native to tropical and subtropical Asia, Micronesia, Melanesia, Australia, Africa, and Southern Europe.",
+ "about": "Imperata cylindrica (commonly known as cogongrass , or kunai grass , or lalang (la-lung) is a species of perennial rhizomatous grass native to tropical and subtropical Asia, Micronesia, Melanesia,…",
  "sid": "dwf9pbf2",
  "sk": "taxon",
  "src": "legacy",
@@ -32,5 +32,10 @@
   "src": "wikipedia-redirect",
   "link": "https://en.wikipedia.org/w/index.php?title=Cogon_grass&redirect=no",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Imperata cylindrica",
+  "rev": 1388432092,
+  "at": "2026-12-20"
  }
 }

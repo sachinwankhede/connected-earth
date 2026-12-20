@@ -5,7 +5,7 @@
  "wiki": "Osprey",
  "desc": "Spends the northern winter fishing Amazon rivers and lakes, then flies north to breed. Ospreys nesting at Yellowstone belong to the same migratory population.",
  "ic": "osprey",
- "about": "The osprey, historically known as sea hawk, river hawk, and fish hawk, is a diurnal, fish-eating bird of prey with a cosmopolitan range.",
+ "about": "The osprey—historically known as the water hawk, sea hawk, river hawk, and fish hawk—is a diurnal, fish-eating bird of prey with a cosmopolitan range.",
  "sid": "p66j3d7z",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Osprey",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Osprey",
+  "rev": 1390068997,
+  "at": "2026-12-20"
  }
 }

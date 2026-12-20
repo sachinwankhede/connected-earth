@@ -10,5 +10,10 @@
  "src": "legacy",
  "about": "Notholithocarpus densiflorus, commonly known as the tanoak or tanbark-oak, is a broadleaf tree in the family Fagaceae, and the type species of the genus Notholithocarpus.",
  "stage": "pilot",
- "was": "notholithocarpus"
+ "was": "notholithocarpus",
+ "aboutFrom": {
+  "title": "Notholithocarpus",
+  "rev": 1387268259,
+  "at": "2026-12-20"
+ }
 }

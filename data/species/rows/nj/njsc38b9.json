@@ -5,7 +5,7 @@
  "wiki": "African buffalo",
  "desc": "Herds graze tall, coarse grass and are hard for most predators to take down.",
  "ic": "bison",
- "about": "The African buffalo is a large bovine native to sub-Saharan Africa. First described in 1779 by Swedish naturalist Anders Sparrman, it is the only extant species of the genus Syncerus.",
+ "about": "The African buffalo is a large bovine native to sub-Saharan Africa. First described in 1779 by Anders Sparrman, it is the only extant species of the genus Syncerus.",
  "sid": "njsc38b9",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/African_buffalo",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "African buffalo",
+  "rev": 1392380868,
+  "at": "2026-12-20"
  }
 }

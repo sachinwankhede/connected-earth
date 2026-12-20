@@ -5,7 +5,7 @@
  "wiki": "Great horned owl",
  "desc": "Named among the reserve's wildlife. A night hunter of small mammals such as mice.",
  "ic": "hawk",
- "about": "The great horned owl, also known as the tiger owl or the hoot owl, is a large owl native to the Americas.",
+ "about": "The great horned owl, also known as the tiger owl or the hoot owl, is a large owl native to North America.",
  "sid": "67xw92zg",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Great_horned_owl",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Great horned owl",
+  "rev": 1392248150,
+  "at": "2026-12-20"
  }
 }

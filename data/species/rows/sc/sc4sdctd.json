@@ -32,5 +32,10 @@
   "src": "gbif",
   "link": "https://www.gbif.org/species/5192644",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Charonia tritonis",
+  "rev": 1387543843,
+  "at": "2026-12-20"
  }
 }

@@ -5,7 +5,7 @@
  "wiki": "Ambrosia dumosa",
  "desc": "A low shrub that often grows alongside creosote bush across the desert floor.",
  "ic": "sage",
- "about": "Ambrosia dumosa, the burro-weed or white bursage, a North American species of plants in the family Asteraceae.",
+ "about": "Ambrosia dumosa, the burro-weed or white bursage, a North American species of shrub in the family Asteraceae.",
  "sid": "jkhxhx4j",
  "sk": "taxon",
  "src": "legacy",
@@ -32,5 +32,10 @@
   "src": "wikipedia-redirect",
   "link": "https://en.wikipedia.org/w/index.php?title=White_bursage&redirect=no",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Ambrosia dumosa",
+  "rev": 1385161048,
+  "at": "2026-12-20"
  }
 }

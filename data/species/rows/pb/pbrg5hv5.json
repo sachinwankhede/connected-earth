@@ -5,7 +5,7 @@
  "wiki": "Spotted hyena",
  "desc": "A powerful hunter in its own right, as well as a scavenger of lion kills.",
  "ic": "quad",
- "about": "The spotted hyena, also known as the laughing hyena, is a hyena species, currently classed as the sole extant member of the genus Crocuta, native to sub-Saharan Africa.",
+ "about": "The spotted hyena, also known as the laughing hyena, is a hyena species native to sub-Saharan Africa. It is currently classed as the sole extant member of the genus Crocuta.",
  "sid": "pbrg5hv5",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Spotted_hyena",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Spotted hyena",
+  "rev": 1391906722,
+  "at": "2026-12-20"
  }
 }

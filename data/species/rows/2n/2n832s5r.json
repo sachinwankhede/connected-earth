@@ -5,10 +5,15 @@
  "wiki": "Papilio",
  "desc": "Forest butterflies such as the flying handkerchief swallowtail. They feed on flowers like lantana.",
  "ic": "hopper",
- "about": "Papilio dardanus, the Saharan swallowtail, African swallowtail, mocker swallowtail or flying handkerchief, is a species of butterfly in the family Papilionidae (the swallowtails).",
+ "about": "Papilio is a genus in the swallowtail butterfly family, Papilionidae, as well as the only representative of the tribe Papilionini. The word papilio is Latin for butterfly.",
  "sid": "2n832s5r",
  "sk": "group",
  "src": "legacy",
  "was": "papilio",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Papilio",
+  "rev": 1387643816,
+  "at": "2026-12-20"
+ }
 }

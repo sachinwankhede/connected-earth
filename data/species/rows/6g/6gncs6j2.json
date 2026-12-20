@@ -8,7 +8,7 @@
  "sid": "6gncs6j2",
  "sk": "taxon",
  "src": "legacy",
- "about": "Ilex montana, the mountain winterberry, is a species of holly native to the Eastern United States, ranging along the Appalachian Mountains from southeast Massachusetts to northeast Alabama and…",
+ "about": "Ilex montana, the mountain winterberry, is a species of holly native to the Eastern United States, ranging along the Appalachian Mountains from southwest Massachusetts to northeast Alabama and…",
  "was": "ilex-montana",
  "tax": {
   "at": "2026-11-04",
@@ -33,5 +33,10 @@
   "src": "wikipedia-redirect",
   "link": "https://en.wikipedia.org/w/index.php?title=Mountain_winterberry&redirect=no",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Ilex montana",
+  "rev": 1391703558,
+  "at": "2026-12-20"
  }
 }
