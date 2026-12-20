@@ -12,6 +12,7 @@ on:
       refetch: { description: "yes = the ids given (only outlines listed in data/audit/outline_recheck.json) are cleared and fetched again, new shape and exact id together (#1794)", default: "no" }
       backfill: { description: "yes = instead of fetching missing outlines, store the exact source id (oid) of OpenStreetMap and Wikidata outlines that have none (#1794); outlines that differ are only listed", default: "no" }
       max: { description: "backfill: at most this many outlines a run", default: "200" }
+      dedupe: { description: "yes = instead of fetching, remove a ring that an outline stores twice (#1845); no network, the shape and record stay the same", default: "no" }
 permissions:
   contents: write
   pull-requests: write
@@ -42,11 +43,14 @@ jobs:
       - name: Store the exact source ids of old outlines (backfill)
         if: steps.open.outputs.n == '0' && github.event.inputs.backfill == 'yes'
         run: python3 jobs/outlineids.py backfill --max "${{ github.event.inputs.max || '200' }}" | tee outlines_backfill.log
+      - name: Remove rings stored twice (dedupe)
+        if: steps.open.outputs.n == '0' && github.event.inputs.dedupe == 'yes'
+        run: python3 jobs/outlineids.py dedupe | tee outlines_dedupe.log
       - name: Fetch the missing outlines from PAD-US (US parks)
-        if: steps.open.outputs.n == '0' && github.event.inputs.backfill != 'yes'
+        if: steps.open.outputs.n == '0' && github.event.inputs.backfill != 'yes' && github.event.inputs.dedupe != 'yes'
         run: python3 jobs/bounds.py ${{ github.event.inputs.ids }} | tee outlines.log
       - name: Try Wikidata and OpenStreetMap for the rest (and record every outline)
-        if: steps.open.outputs.n == '0' && github.event.inputs.backfill != 'yes'
+        if: steps.open.outputs.n == '0' && github.event.inputs.backfill != 'yes' && github.event.inputs.dedupe != 'yes'
         run: python3 jobs/bounds_more.py ${{ github.event.inputs.ids }} | tee outlines_more.log
       - name: Record sighting evidence and hold what has none, for the places that just gained an outline
         if: steps.open.outputs.n == '0'

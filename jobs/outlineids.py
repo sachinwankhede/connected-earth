@@ -98,8 +98,24 @@ def refetch(root, ids):
     return done
 
 
+def dedupe(root, dry=True):
+    """Removes a ring that an outline stores twice (PAD-US returned one unit as several rows with the same shape; #1845). The shape is the same, but the inside test counts a point in two identical rings as outside. No network, no change to the record. Returns {place id: rings removed}."""
+    od = os.path.join(root, 'data', 'outlines'); out = {}
+    for f in sorted(os.listdir(od)) if os.path.isdir(od) else []:
+        if not f.endswith('.json'): continue
+        o = json.load(open(os.path.join(od, f), encoding='utf-8')); rings = o.get('r') or []; keep = []
+        for r in rings:
+            if r not in keep: keep.append(r)
+        if len(keep) < len(rings):
+            out[f[:-5]] = len(rings) - len(keep)
+            if not dry: o['r'] = keep; json.dump(o, open(os.path.join(od, f), 'w'), separators=(',', ':'), ensure_ascii=False)
+    return out
+
+
 if __name__ == '__main__' and sys.argv[1:2] == ['refetch']:
     print('cleared for a new fetch:', ' '.join(refetch(ROOT, sys.argv[2:])))
+elif __name__ == '__main__' and sys.argv[1:2] == ['dedupe']:
+    d = dedupe(ROOT, '--dry' in sys.argv); print('%d outlines had a ring stored twice (%d rings removed)%s' % (len(d), sum(d.values()), ' (dry run)' if '--dry' in sys.argv else '')); [print('  ', k, v) for k, v in d.items()]
 elif __name__ == '__main__' and sys.argv[1:2] == ['backfill']:
     import datetime
     ap = argparse.ArgumentParser(); ap.add_argument('cmd'); ap.add_argument('--dry', action='store_true'); ap.add_argument('--max', type=int, default=200)

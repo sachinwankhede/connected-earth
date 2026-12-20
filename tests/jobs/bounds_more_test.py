@@ -221,6 +221,12 @@ class SetAsideTests(unittest.TestCase):
                 self.assertEqual(bm.run(root=root, now=NOW, area=lambda x: None)[0], kept)
 
 
+class PackTests(unittest.TestCase):
+    def test_a_repeated_ring_is_stored_once(self):
+        # #1845: one shape stored twice cancels itself in the inside test
+        self.assertEqual(len(bm.pack([RING, list(RING), [(5.0, 5.0), (5.0, 5.1), (5.1, 5.1), (5.1, 5.0), (5.0, 5.0)]])), 2)
+
+
 class WorldHeritageIdTests(unittest.TestCase):
     """#1873: a World Heritage site is found in OpenStreetMap by its UNESCO id (ref:whc) when the name search misses it."""
     def setUp(self): self._g, self._p, self._s = bm.get, bm.from_pin, bm.time.sleep; bm.time.sleep = lambda x: None
