@@ -8,7 +8,7 @@
  "sid": "b8prcn28",
  "sk": "taxon",
  "src": "legacy",
- "about": "Boa imperator is a large and heavy-bodied arboreal species of nonvenomous, constrictor-type snake in the family Boidae. One of the most popular pet snakes (often bred in captivity) in the world, B.",
+ "about": "The northern boa is a large and heavy-bodied arboreal species of nonvenomous, constrictor-type snake in the family Boidae.",
  "was": "boa-imperator",
  "tax": {
   "at": "2026-11-04",
@@ -32,5 +32,10 @@
   "src": "wikidata",
   "link": "https://www.wikidata.org/wiki/Q58741252",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Boa imperator",
+  "rev": 1388374263,
+  "at": "2026-12-20"
  }
 }

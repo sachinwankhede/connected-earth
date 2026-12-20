@@ -5,7 +5,7 @@
  "wiki": "Mahonia repens",
  "desc": "Oregon grape (Mahonia repens): a plant that turns sunlight into food. Recorded 77 times near the park in GBIF.",
  "ic": "aspen",
- "about": "Berberis repens commonly known as creeping mahonia, creeping grape holly, or creeping barberry, is a species of Berberis native to most of the western United States and two western provinces of…",
+ "about": "Berberis repens commonly known as creeping Oregon grape, creeping mahonia, creeping grape holly, or creeping barberry, is a species of Berberis native to most of the western United States and two…",
  "sid": "ddx5pr3x",
  "sk": "taxon",
  "src": "legacy",
@@ -32,5 +32,10 @@
   "src": "gbif",
   "link": "https://www.gbif.org/species/3033850",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Mahonia repens",
+  "rev": 1391815475,
+  "at": "2026-12-20"
  }
 }

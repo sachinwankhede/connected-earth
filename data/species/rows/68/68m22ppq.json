@@ -5,7 +5,7 @@
  "wiki": "Cassiope tetragona",
  "desc": "A small evergreen heath shrub of tundra. GloBI records Arctic hares feeding on it.",
  "ic": "sage",
- "about": "Cassiope tetragona is a 5 - 10 cm tall low growing plant native to the high Arctic and northern Norway, where it is found widely. It is a white flowered shrub in the Ericaceae family.",
+ "about": "Cassiope tetragona is a 5–10 cm (2.0–3.9 in) tall low growing plant native to the high Arctic and northern Norway, where it is found widely. It is a white flowered shrub in the Ericaceae family.",
  "sid": "68m22ppq",
  "sk": "taxon",
  "src": "legacy",
@@ -32,5 +32,10 @@
   "src": "wikipedia-redirect",
   "link": "https://en.wikipedia.org/w/index.php?title=Arctic_bell-heather&redirect=no",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Cassiope tetragona",
+  "rev": 1388199323,
+  "at": "2026-12-20"
  }
 }

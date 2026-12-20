@@ -10,5 +10,10 @@
  "sk": "group",
  "src": "legacy",
  "stage": "pilot",
- "was": "platystemon"
+ "was": "platystemon",
+ "aboutFrom": {
+  "title": "Platystemon",
+  "rev": 1206208410,
+  "at": "2026-12-20"
+ }
 }

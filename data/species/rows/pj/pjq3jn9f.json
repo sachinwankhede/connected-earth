@@ -5,7 +5,7 @@
  "wiki": "Southern brown kiwi",
  "desc": "Flightless forest bird found almost entirely in Fiordland and nearby areas; it probes soil for invertebrates.",
  "ic": "meadowlark",
- "about": "The southern brown kiwi, tokoeka, or common kiwi is a species of kiwi from South Island of New Zealand.",
+ "about": "The Southern brown kiwi, Tokoeka, or Common kiwi is a species of kiwi from South Island of New Zealand.",
  "sid": "pjq3jn9f",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Southern_brown_kiwi",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Southern brown kiwi",
+  "rev": 1390290919,
+  "at": "2026-12-20"
  }
 }

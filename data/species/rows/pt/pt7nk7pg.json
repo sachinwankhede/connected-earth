@@ -8,7 +8,7 @@
  "sid": "pt7nk7pg",
  "sk": "taxon",
  "src": "legacy",
- "about": "The yellow-breasted chat is a large songbird in the New World blackbirds family Icteridae that is found in North and Central America.",
+ "about": "The yellow-breasted chat is a large songbird found in North and Central America.",
  "was": "icteria-virens",
  "tax": {
   "at": "2026-11-04",
@@ -33,5 +33,10 @@
   "src": "wikidata",
   "link": "https://www.wikidata.org/wiki/Q787047",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Icteria virens",
+  "rev": 1391471930,
+  "at": "2026-12-20"
  }
 }

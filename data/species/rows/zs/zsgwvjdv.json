@@ -5,7 +5,7 @@
  "wiki": "Sceloporus becki",
  "desc": "A lizard of the islands that eats insects and other small invertebrates. Island foxes eat lizards.",
  "ic": "snake",
- "about": "Sceloporus becki, also known as the island fence lizard, is a species of lizard endemic to the Channel Islands of California.",
+ "about": "The Island fence lizard, is a species of lizard endemic to the Channel Islands of California.",
  "sid": "zsgwvjdv",
  "sk": "taxon",
  "src": "legacy",
@@ -31,5 +31,10 @@
   "src": "wikipedia-redirect",
   "link": "https://en.wikipedia.org/w/index.php?title=Island_fence_lizard&redirect=no",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Sceloporus becki",
+  "rev": 1390130591,
+  "at": "2026-12-20"
  }
 }

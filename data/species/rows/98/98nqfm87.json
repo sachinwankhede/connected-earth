@@ -8,7 +8,7 @@
  "sid": "98nqfm87",
  "sk": "taxon",
  "src": "legacy",
- "about": "Cirsium vulgare, commonly known as spear thistle, bull thistle, or common thistle, is a species of the Asteraceae genus Cirsium, native throughout most of Europe (north to 66°N, locally 68°N),…",
+ "about": "Cirsium vulgare, commonly known as spear thistle, bull thistle, or common thistle, is a thistle species of the genus Cirsium, native throughout most of Europe (north to 66°N, locally 68°N), Western…",
  "was": "cirsium-vulgare",
  "tax": {
   "at": "2026-11-04",
@@ -32,5 +32,10 @@
   "src": "wikipedia-redirect",
   "link": "https://en.wikipedia.org/w/index.php?title=Spear_Thistle&redirect=no",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Cirsium vulgare",
+  "rev": 1388486874,
+  "at": "2026-12-20"
  }
 }

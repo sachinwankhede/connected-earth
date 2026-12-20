@@ -5,7 +5,7 @@
  "wiki": "Lonicera",
  "desc": "Honeysuckle is one of several berry-bearing shrubs and vines that Ussuri brown bears eat in the region.",
  "ic": "sage",
- "about": "Honeysuckles are arching shrubs or twining vines in the genus Lonicera () of the family Caprifoliaceae.",
+ "about": "Honeysuckle is an arching shrub or twining vine in the genus Lonicera () of the family Caprifoliaceae.",
  "sid": "qnj25ccd",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikidata",
   "link": "https://www.wikidata.org/wiki/Q156047",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Lonicera",
+  "rev": 1383988916,
+  "at": "2026-12-20"
  }
 }
