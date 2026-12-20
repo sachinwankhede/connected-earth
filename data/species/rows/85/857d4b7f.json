@@ -31,8 +31,9 @@
   "src": "gbif"
  },
  "cons": {
-  "c": "VU",
-  "q": "Q237286"
+  "c": "NT",
+  "q": "Q237286",
+  "at": "2026-12-20"
  },
  "nameFrom": {
   "src": "wikipedia-title",

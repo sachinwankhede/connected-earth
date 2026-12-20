@@ -30,8 +30,9 @@
   "src": "gbif"
  },
  "cons": {
-  "c": "NT",
-  "q": "Q25851"
+  "c": "EN",
+  "q": "Q25851",
+  "at": "2026-12-20"
  },
  "nameFrom": {
   "src": "wikipedia-title",
