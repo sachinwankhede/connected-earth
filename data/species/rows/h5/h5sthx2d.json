@@ -1,6 +1,6 @@
 {
  "latin": "Daphnia",
- "name": "Zooplankton",
+ "name": "Daphnia",
  "tl": 2,
  "wiki": "Daphnia",
  "desc": "Tiny animals drifting in lakes that graze algae and are the main food of sockeye in fresh water.",
@@ -33,5 +33,10 @@
  "cons": {
   "none": true,
   "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "gbif",
+  "id": "2234785",
+  "at": "2026-12-20"
  }
 }

@@ -1,6 +1,6 @@
 {
  "latin": "Spirogyra",
- "name": "River algae",
+ "name": "Spirogyra",
  "tl": 1,
  "wiki": "Spirogyra",
  "desc": "Green algae growing in the slow rivers, oxbow lakes and pools, the base of the aquatic food chain.",
@@ -33,5 +33,10 @@
  "cons": {
   "none": true,
   "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "gbif",
+  "id": "2646845",
+  "at": "2026-12-20"
  }
 }

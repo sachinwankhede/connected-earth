@@ -1,6 +1,6 @@
 {
  "latin": "Purshia stansburiana",
- "name": "Stansbury cliffrose",
+ "name": "Purshia stansburiana",
  "tl": 1,
  "wiki": "Purshia stansburiana",
  "desc": "A woody desert shrub. Wikipedia lists cliffrose among the plants mule deer commonly browse.",
@@ -32,5 +32,10 @@
  "cons": {
   "none": true,
   "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "gbif",
+  "id": "5370302",
+  "at": "2026-12-20"
  }
 }
