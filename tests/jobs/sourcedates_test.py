@@ -1,0 +1,29 @@
+#!/usr/bin/env python3
+"""jobs/sourcedates.py: an undated source entry gets the day and revision it was read (Wikipedia) or `unknown` (nobody recorded it); a dated one is left alone."""
+import json, os, sys, tempfile
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+for d in ('build', 'jobs', 'lib'): sys.path.insert(0, os.path.join(ROOT, d))
+import sourcedates as S
+
+asked = []
+def get(url):
+    asked.append(url)
+    return {'query': {'pages': {'1': {'revisions': [{'revid': 777}]}}}} if 'Alpha' in url else {'query': {'pages': {'2': {'missing': ''}}}}
+
+src = [{'title': 'Wikipedia: Alpha Park', 'url': 'https://en.wikipedia.org/wiki/Alpha_Park'},
+       {'title': 'GBIF: species occurrence records', 'url': 'https://www.gbif.org/'},
+       {'title': 'Old', 'url': 'https://example.org/', 'at': '2026-01-02'},
+       {'title': 'Gone', 'url': 'https://en.wikipedia.org/wiki/Gone_Page'}]
+new, n = S.dated(src, get, '2026-12-20')
+assert new[0]['at'] == '2026-12-20' and new[0]['rev'] == 777
+assert new[1]['at'] == 'unknown' and 'rev' not in new[1]
+assert new[2] == src[2]                      # a dated entry stays as it is
+assert 'at' not in new[3] and n == 2         # Wikipedia has no such page: left for the next run, not guessed
+new2, n2 = S.dated(new, get, '2026-12-21'); assert n2 == 0 and new2 == new   # a second run changes nothing that is dated, and the missing page stays undated
+d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'data', 'places'))
+for pid, s in (('a', src[:2]), ('b', [{'title': 'x', 'url': 'https://example.org/', 'at': '2026-01-02'}])):
+    json.dump({'id': pid, 'name': pid, 'nodes': [], 'sources': s}, open(os.path.join(d, 'data', 'places', pid + '.json'), 'w'))
+lines, cnt = S.decide(d, get, '2026-12-20', 10)
+assert [x['id'] for x in lines] == ['a'] and cnt['wikipedia'] == 1 and cnt['unknown'] == 1, (lines, cnt)
+assert S.decide(d, get, '2026-12-20', 0)[0] == []   # the cap
+print('OK')
