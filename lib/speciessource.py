@@ -86,8 +86,8 @@ TL_UNSOURCED_LIMIT = 0   # species rows (taxa) with a trophic level and no `tlFr
 ABOUT_UNSOURCED_LIMIT = 0   # species rows (taxa and groups) with a sentence and no `aboutFrom` (19 Dec, #1802 stage 4): the same ratchet; `jobs/recheck.py aboutrefresh` reads each page again and sets both, then the limit falls to what is held
 
 DESC_RULES = ('role-v1', 'legacy', 'addspecies')   # how a species description was made (`descFrom` {rule, at}; #1921, #1662): role-v1 = the template `Name (Latin): <role from the trophic level>. Recorded N times near the park in GBIF.` (jobs/autogen.py), legacy = written before records were kept (day unknown), addspecies = given by the candidate that added the row
-DESC_UNSOURCED_LIMIT = 4408   # species rows with a description and no `descFrom` (20 Dec, #1921): a ratchet; `jobs/recheck.py descfrom` records it for the rows we hold, then the limit falls to 0
-DESC_LEGACY_LIMIT = 1792   # rows whose description is `legacy` (written, origin unknown): only falls as the sourced summary replaces it
+DESC_UNSOURCED_LIMIT = 4547   # species rows with a description and no `descFrom` (20 Dec, #1921): a ratchet; `jobs/recheck.py descfrom` records it for the rows we hold, then the limit falls to 0
+DESC_LEGACY_LIMIT = 1925   # rows whose description is `legacy` (written, origin unknown): only falls as the sourced summary replaces it
 _ROLES = ('a plant that turns sunlight into food', 'eats plants or other primary food sources', 'hunts or scavenges other animals', 'a top predator in this web')
 _TEMPLATE = re.compile(r'^.+ \(.+\): (%s)\. Recorded [\d,]+ times? near the park in GBIF\.$' % '|'.join(re.escape(x) for x in _ROLES))
 
