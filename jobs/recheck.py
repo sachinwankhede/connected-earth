@@ -109,6 +109,41 @@ def fill_about_from(root, dry=True, rows=None):
             if res is not None and getattr(res, 'get', lambda k, d=None: d)('status') not in ('updated', 'ok', 'unchanged', None): print('  refused', sid, res)
     return changed, nostamp, nosentence
 
+def refresh_about(root, get, today, limit=0, dry=True, rows=None):
+    """A species row has a sentence but no `aboutFrom` because its page has no recorded revision: the sentence was stored before sources were recorded, or the page's introduction has changed since (#1802 stage 4).
+    The page is read again; its current first sentences (as jobs/about.py reads them, same filter) replace the row's `about` together with `aboutFrom` {title, rev, at}, and the revision is stamped. A page that is missing, not an
+    article about the species or has no usable sentence is NOT changed: it is returned in `held` with the reason. Returns (changed [(sid, title)], held {sid: (title, reason)})."""
+    import rows as rowlib, species
+    writer = None if rows is not None else rowlib.Rows(root)
+    rows = writer.tab if rows is None else rows
+    todo = [(sid, r) for sid, r in sorted(rows.items()) if r.get('sk') in ('taxon', 'group') and r.get('about') and not r.get('aboutFrom') and r.get('wiki')]
+    if limit: todo = todo[:limit]
+    changed, held, stamps = [], {}, {}
+    for i in range(0, len(todo), 20):
+        b = todo[i:i + 20]; titles = sorted({r['wiki'] for _, r in b})
+        d = get(URL.replace('exlimit=20', 'exlimit=20&exsentences=2') + urllib.parse.quote('|'.join(titles))); q = (d or {}).get('query')
+        if not q:
+            for sid, r in b: held[sid] = (r['wiki'], 'no-answer')
+            continue
+        redir = {}
+        for k in ('normalized', 'redirects'):
+            for x in q.get(k, []): redir[x['from']] = x['to']
+        pages = {p['title']: p for p in q.get('pages', {}).values()}
+        for sid, r in b:
+            y = r['wiki']
+            while y in redir and redir[y] != y: y = redir[y]
+            p = pages.get(y)
+            if not p or 'missing' in p: held[sid] = (r['wiki'], 'no-page'); continue
+            text = _norm(p.get('extract')); rev = ((p.get('revisions') or [{}])[0]).get('revid')
+            if not isinstance(rev, int): held[sid] = (r['wiki'], 'no-answer'); continue
+            if len(text) <= 30 or species.NOT_ABOUT.search(text): held[sid] = (r['wiki'], 'not-an-article'); continue
+            changed.append((sid, r['wiki'])); stamps[r['wiki']] = rev
+            if not dry:
+                res = writer.update(sid, {'about': text, 'aboutFrom': {'title': r['wiki'], 'rev': rev, 'at': today}}) if writer else None
+                if res is not None and getattr(res, 'get', lambda k, d=None: d)('status') not in ('updated', 'ok', 'unchanged', None): print('  refused', sid, res)
+    if stamps and not dry: ss.stamp_many(root, stamps, today)
+    return changed, held
+
 def fill_tax(root, dry=True, rows=None, tax=None):
     """Makes each species row's `tax` equal to `tax` {sid: match} (the taxonomy job's result; #1802; no network): sets it, and clears one that is gone. Returns (changed, taxon rows with no match)."""
     import rows as rowlib
@@ -276,6 +311,11 @@ def main(argv):
     root = argv[argv.index('--root') + 1] if '--root' in argv else ROOT; today = time.strftime('%Y-%m-%d', time.gmtime())
     if mode == 'about':
         import wm; counts, ex = recheck_about(root, wm.get, today, mx, dry)
+    elif mode == 'aboutrefresh':
+        import wm; ch, held = refresh_about(root, wm.get, today, mx, dry); by = {}
+        for v in held.values(): by[v[1]] = by.get(v[1], 0) + 1
+        print('sentences without a source%s: %d read again and recorded, %d held (%s)' % (' (dry run, nothing written)' if dry else '', len(ch), len(held), ', '.join('%s %d' % kv for kv in sorted(by.items()))))
+        for k, v in sorted(held.items()): print('  held', k, *v)
     elif mode == 'fill':
         c, n, e = fill_about_from(root, dry); print('about source in rows%s: %d rows set, %d with no revision yet, %d with no sentence' % (' (dry run, nothing written)' if dry else '', c, n, e)); return 0
     elif mode == 'retirecons':
