@@ -23,6 +23,13 @@ assert P.moved_source(d, 'a', {'lat': 5, 'lon': 5}, ('Alpha Park', 'Q7', (9, 9),
 assert P.moved_source(d, 'a', {'lat': 5, 'lon': 5}, ('Alpha Park', 'Q7', None, None), rec) is None and P.moved_source(d, 'a', {'lat': 5, 'lon': 5}, None, rec) is None
 assert P.moved_source(d, 'a', {'lat': 5, 'lon': 5}, seen1, {'a': {'source': 'resolve'}}) is None   # a boundary with no link is not a source
 
+# a point just outside a recorded boundary moves to the nearest point inside it; the source is the boundary's link (#1845)
+sn = P.snap_source(d, 'a', {'lat': 1.0, 'lon': 2.01}, rec)
+assert sn and 1.99 < sn['lon'] <= 2.0 and abs(sn['lat'] - 1.0) < 0.01 and sn['pinsrc'].startswith('http') and 'old point 1.0000,2.0100' in sn['pinsrc'] and 'nearest point inside' in sn['pinsrc'], sn
+assert P.snap_source(d, 'a', {'lat': 1, 'lon': 1}, rec) is None   # already inside
+assert P.snap_source(d, 'a', {'lat': 1.0, 'lon': 2.2}, rec) is None   # 22 km away: too far to be the same place's point
+assert P.snap_source(d, 'a', {'lat': 1.0, 'lon': 2.01}, {'a': {'source': 'resolve'}}) is None   # a boundary with no link is a check, not a source
+
 r = P.report_sources(d)['a']; assert (r[0], r[1]) == (1.0, 1.0) and 'us-parks.json' in r[2] and 'Alpha' in r[2]
 old = RT.titles_of
 RT.titles_of = lambda pages, get: {t: (t, 'Q1' if t == 'Near' else 'Q2') for t in pages}
