@@ -29,3 +29,10 @@ def level(text, tax=None):
     if HERB.search(text): return 2, 'the page says it eats plants'
     if tax.get('order') in HERB_ORDERS: return 2, 'its order (%s) eats plants as a rule' % tax['order']
     return None, 'the page and the order do not settle what it eats'
+
+
+RULES = (('a plant', 'plant'), ('an omnivore', 'omnivore-group'), ('the page names it an apex', 'apex-wording'), ('the page says it eats animals', 'carnivore-wording'), ('the page says it eats plants', 'herbivore-wording'), ('its order', 'order-default'))
+
+def rule(why):
+    """The short rule code (the `tlFrom.rule` a row stores, #1662) for what level() said."""
+    return next((c for k, c in RULES if (why or '').startswith(k)), None)

@@ -376,11 +376,9 @@ def names_by_latin(root, ask, today, limit=0, dry=True):
         changed.append((sid, name, new, src))
     return changed, held
 
-TL_RULES = (('a plant', 'plant'), ('an omnivore', 'omnivore-group'), ('the page names it an apex', 'apex-wording'), ('the page says it eats animals', 'carnivore-wording'), ('the page says it eats plants', 'herbivore-wording'), ('its order', 'order-default'))
-
 def tl_rule(why):
-    """The short rule code for what lib/trophic.level said (#1662)."""
-    return next((c for k, c in TL_RULES if (why or '').startswith(k)), None)
+    import trophic
+    return trophic.rule(why)
 
 def record_tl_from(root, today, limit=0, dry=True, rows=None):
     """Records the rule behind each species row's trophic level (`tlFrom` {rule, at}; #1662, owner 17 Dec: a derived value records the rule, not a link). No network: lib/trophic.level is run on the row's sentence and GBIF record. The same level: the rule's code. A different level: the stored level stays, `set-by-person`. Not decided from what we hold: the stored level stays, `legacy` (set before the rules, not reproduced; counted by its own limit). Returns (counts, examples of the differing rows)."""

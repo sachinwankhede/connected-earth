@@ -243,6 +243,7 @@ class Trophic(unittest.TestCase):
         d = tree(); c = {'wiki': 'Pseudolycaena damo', 'kind': 'taxon', 'latin': 'Pseudolycaena damo'}
         res, _ = A.run([c], Bf(), d, dry=False, now=DAY, log=lambda *a: None)
         self.assertEqual(res[0]['status'], 'added'); self.assertEqual(res[0]['steps']['trophic']['result'], 'found')
+        import species as _sp; row = next(r for r in _sp.table(d).values() if r.get('latin') == 'Pseudolycaena damo'); self.assertEqual(row['tlFrom'], {'rule': 'order-default', 'at': '2026-11-22'})   # the rule that set the level is recorded (#1662)
         class Bird(Bf):
             def taxonomy(self, cand): return ({'kingdom': 'Animalia', 'rank': 'SPECIES', 'key': 6, 'match': 'exact', 'gname': 'x', 'src': 'gbif', 'at': '2026-11-22', 'order': 'Passeriformes'}, '')
             def summary(self, title): return ('A small bird x.', 'A small bird x in a long enough sentence.', '')
