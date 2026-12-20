@@ -182,6 +182,15 @@ class RenameUnsourced(unittest.TestCase):   # #1799
         w = rowlib.Rows(d); w.update('a1', {'name': 'Sinuate oak'}); w.update('a1', {'name': 'Sinuate oak'}); w.update('a1', {'name': 'SINUATE OAK'})
         self.assertEqual(json.load(open(os.path.join(d, 'data/species/search_vocabulary.json')))['also_called'], {'a1': ['Bastard oak']})   # once, and a change of case adds nothing
 
+    def test_a_page_titled_by_the_rows_own_common_name_is_its_source(self):
+        import tempfile, rows_test as RT, species
+        d = tempfile.mkdtemp(); RT.build(d); tx = {'rank': 'SPECIES', 'key': 1, 'at': '2026-12-01', 'src': 'gbif'}
+        RT.w(d, 'data/species/rows/d1/d1.json', dict(RT.row('d1', 'Odd name', 'Aus cus', latin='Aus bus', tl=1), tax=tx), indent=1)
+        RT.w(d, 'data/species/search_vocabulary.json', {'also_called': {}}, indent=0)
+        get = lambda url: {'query': {'redirects': [{'from': 'Aus cus', 'to': 'Odd name'}], 'pages': {'1': {'title': 'Odd name'}}}}
+        ch, held = rc.rename_unsourced(d, get, '2026-12-19', 0, False); t = species.table(d)
+        self.assertIn(('d1', 'Odd name', 'Odd name'), ch); self.assertEqual(t['d1']['name'], 'Odd name'); self.assertEqual(t['d1']['nameFrom']['src'], 'wikipedia-title'); self.assertNotIn('d1', held)
+
 class ConsById(unittest.TestCase):   # #1802 stage 4: asked by the recorded Wikidata item
     def test_same_changed_none_and_conflict(self):
         r = lambda **k: rc.recheck_cons_by_id('.', lambda ids: GOT, '2026-12-19', 0, True, crows(**k))[0]
