@@ -81,7 +81,7 @@ def name_unsourced(root):
     import species as _s
     return sum(1 for r in _s.table(root).values() if r.get('sk') == 'taxon' and r.get('name') and not r.get('nameFrom'))
 
-ABOUT_UNSOURCED_LIMIT = 193   # species rows (taxa and groups) with a sentence and no `aboutFrom` (19 Dec, #1802 stage 4): the same ratchet; `jobs/recheck.py aboutrefresh` reads each page again and sets both, then the limit falls to what is held
+ABOUT_UNSOURCED_LIMIT = 0   # species rows (taxa and groups) with a sentence and no `aboutFrom` (19 Dec, #1802 stage 4): the same ratchet; `jobs/recheck.py aboutrefresh` reads each page again and sets both, then the limit falls to what is held
 
 def about_unsourced(root):
     import species as _s
