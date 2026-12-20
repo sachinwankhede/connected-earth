@@ -5,7 +5,7 @@
  "wiki": "Howler monkey",
  "desc": "Eats leaves, flowers and fruit, and announces its territory with a roar that carries for miles.",
  "ic": "grizzly",
- "about": "Howler monkeys (genus Alouatta, monotypic in subfamily Alouattinae) are the most widespread primate genus in the Neotropics and are among the largest of the platyrrhines along with the muriquis…",
+ "about": "Howler monkeys (genus Alouatta, monotypic in subfamily Alouattinae) are the most widespread primate genus in the Neotropics and are among the largest of the platyrrhines along with the muriquis (Brachyteles), the spider monkeys (Ateles) and woolly monkeys (Lagothrix). The monkeys are native to South and Central American forests.",
  "sid": "t3dn52zb",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Howler_monkey",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Howler monkey",
+  "rev": 1384682677,
+  "at": "2026-12-20"
  }
 }

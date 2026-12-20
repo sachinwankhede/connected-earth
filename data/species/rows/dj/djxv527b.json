@@ -5,7 +5,7 @@
  "wiki": "Brandegea",
  "desc": "Desert starvine (Brandegea): a plant that turns sunlight into food. Recorded 6 times near the park in GBIF.",
  "ic": "aspen",
- "about": "Brandegea is a monotypic genus containing the single species Brandegea bigelovii, the desert starvine.",
+ "about": "Brandegea is a monotypic genus containing the single species Brandegea bigelovii, the desert starvine. This sprawling perennial vine in the squash family is native to the deserts of California, Arizona, and northern Mexico.",
  "sid": "djxv527b",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikipedia-redirect",
   "link": "https://en.wikipedia.org/w/index.php?title=Starvine&redirect=no",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Brandegea",
+  "rev": 1378648876,
+  "at": "2026-12-20"
  }
 }

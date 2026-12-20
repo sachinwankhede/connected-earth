@@ -8,7 +8,7 @@
  "sid": "mmkpgw7c",
  "sk": "taxon",
  "src": "legacy",
- "about": "Cingilia is a monotypic genus of moth in the family Geometridae erected by Francis Walker in 1862.",
+ "about": "Cingilia is a monotypic genus of moth in the family Geometridae erected by Francis Walker in 1862. Its only species, Cingilia catenaria, the chain-dotted geometer, chain dot geometer, chainspotted geometer or chain-spotted geometer, was first described by Dru Drury in 1773.",
  "stage": "pilot",
  "was": "cingilia",
  "tax": {
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Cingilia",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Cingilia",
+  "rev": 1361897154,
+  "at": "2026-12-20"
  }
 }

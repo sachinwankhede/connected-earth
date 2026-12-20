@@ -5,7 +5,7 @@
  "wiki": "Helianthus annuus",
  "desc": "Sunflower (Helianthus annuus): a plant that turns sunlight into food. Recorded 13 times near the park in GBIF.",
  "ic": "aspen",
- "about": "The common sunflower is a large annual forb in the daisy family Asteraceae. The most common varieties have large yellow orange flowers heads, that are a tall stem.",
+ "about": "The common sunflower (Helianthus annuus) is a large annual forb in the daisy family Asteraceae. The most common varieties have large yellow orange flowers heads on a tall stem.",
  "sid": "xjj98prz",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikidata",
   "link": "https://www.wikidata.org/wiki/Q171497",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Helianthus annuus",
+  "rev": 1392350148,
+  "at": "2026-12-20"
  }
 }

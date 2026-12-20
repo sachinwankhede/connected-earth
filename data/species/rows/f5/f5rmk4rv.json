@@ -5,7 +5,7 @@
  "wiki": "Insular flying fox",
  "desc": "A fruit bat that eats fruit, pollen and nectar, and pollinates some trees as it feeds.",
  "ic": "quad",
- "about": "The insular flying fox or Pacific flying fox is a species of flying fox in the family Pteropodidae.",
+ "about": "The Pacific flying fox (Pteropus tonganus), also known as the insular flying fox or Tongan flying fox, is a species of flying fox in the family Pteropodidae. It is geographically widespread, the most widespread flying fox in the Pacific, found in American Samoa, the Cook Islands, Fiji, New Caledonia, Niue, Papua New Guinea, Samoa (where it is called pe'a fanua, pe'a fai and taulaga), the Solomon Islands, Tonga, and Vanuatu.",
  "sid": "f5rmk4rv",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Insular_flying_fox",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Insular flying fox",
+  "rev": 1390137823,
+  "at": "2026-12-20"
  }
 }

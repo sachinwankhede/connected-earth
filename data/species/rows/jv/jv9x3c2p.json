@@ -8,7 +8,7 @@
  "sid": "jv9x3c2p",
  "sk": "taxon",
  "src": "legacy",
- "about": "Matteuccia is a genus of ferns with one species: Matteuccia struthiopteris.",
+ "about": "Matteuccia is a genus of ferns with one species: Matteuccia struthiopteris (common names ostrich fern, fiddlehead fern, or shuttlecock fern). The species epithet struthiopteris comes from Ancient Greek words στρουθίων (strouthíōn) \"ostrich\" and πτερίς (pterís) \"fern\".",
  "stage": "pilot",
  "was": "matteuccia",
  "tax": {
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Matteuccia",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Matteuccia",
+  "rev": 1387111310,
+  "at": "2026-12-20"
  }
 }

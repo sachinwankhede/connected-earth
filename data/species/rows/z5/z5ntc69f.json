@@ -8,7 +8,7 @@
  "sid": "z5ntc69f",
  "sk": "taxon",
  "src": "legacy",
- "about": "Picea rubens, commonly known as red spruce, is a species of spruce native to eastern North America, ranging from Nova Scotia to eastern Quebec and south-eastern Ontario, and south through the…",
+ "about": "Picea rubens, commonly known as Red Spruce, is a species of spruce native to eastern North America, ranging from Nova Scotia to eastern Quebec and south-eastern Ontario, and south through the Adirondack Mountains and New England along the Appalachians to western North Carolina and eastern Tennessee. This species is also known as Yellow Spruce, West Virginia Spruce, Eastern Spruce, and he-balsam.",
  "was": "picea-rubens",
  "tax": {
   "at": "2026-11-04",
@@ -33,5 +33,10 @@
   "src": "wikipedia-redirect",
   "link": "https://en.wikipedia.org/w/index.php?title=Red_Spruce&redirect=no",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Picea rubens",
+  "rev": 1388140865,
+  "at": "2026-12-20"
  }
 }

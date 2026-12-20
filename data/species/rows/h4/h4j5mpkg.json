@@ -5,7 +5,7 @@
  "wiki": "Elk",
  "desc": "Mostly grazes native grasses but also browses shrubs. Bears and coyotes take calves, and cougars take adults.",
  "ic": "elk",
- "about": "The elk or wapiti (pronounced ) is the second largest species within the deer family, Cervidae, and one of the largest terrestrial mammals in its native range of North America and Central and East…",
+ "about": "The elk (pl.: elk or elks; Cervus canadensis) or wapiti (pronounced ) is the second largest species within the deer family, Cervidae, and one of the largest terrestrial mammals in its native range of North America and Central and East Asia. The word \"elk\" originally referred to the European variety of the moose, Alces alces, but was transferred to Cervus canadensis after Europeans arrived in the Americas.",
  "sid": "h4j5mpkg",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Elk",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Elk",
+  "rev": 1390147146,
+  "at": "2026-12-20"
  }
 }

@@ -5,7 +5,7 @@
  "wiki": "Ailanthus altissima",
  "desc": "Tree-of-Heaven (Ailanthus altissima): a plant that turns sunlight into food. Recorded 22 times near the park in GBIF.",
  "ic": "aspen",
- "about": "Ailanthus altissima ( ay-LAN-thəss al-TIH-sim-ə), commonly known as tree of heaven or ailanthus tree, is a deciduous tree in the quassia family. It is native to northeast, central China, and Taiwan.",
+ "about": "Ailanthus altissima ( ay-LAN-thəss al-TIH-sim-ə), commonly known as tree of heaven or ailanthus tree (see names), is a deciduous tree in the quassia family. It is native to northeast, central China, and Taiwan.",
  "sid": "2rmd2387",
  "sk": "taxon",
  "src": "legacy",
@@ -32,5 +32,10 @@
   "src": "wikidata",
   "link": "https://www.wikidata.org/wiki/Q159570",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Ailanthus altissima",
+  "rev": 1390780080,
+  "at": "2026-12-20"
  }
 }

@@ -5,7 +5,7 @@
  "wiki": "Crotalus horridus",
  "desc": "Ambush predator of deciduous forest that winters in limestone crevices. Eats mostly small mammals, especially mice.",
  "ic": "quad",
- "about": "The timber rattlesnake, also known commonly as the banded rattlesnake, and the canebrake rattlesnake in the southern United States, is a species of pit viper in the family Viperidae.",
+ "about": "The timber rattlesnake (Crotalus horridus), commonly known as the Banded rattlesnake, or the canebrake rattlesnake in the Southern United States, is a species of pit vipers in the family Viperidae. The species is native to the Eastern United States.",
  "sid": "t5f5sr9d",
  "sk": "taxon",
  "src": "legacy",
@@ -32,5 +32,10 @@
   "src": "wikidata",
   "link": "https://www.wikidata.org/wiki/Q1417249",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Crotalus horridus",
+  "rev": 1388659959,
+  "at": "2026-12-20"
  }
 }

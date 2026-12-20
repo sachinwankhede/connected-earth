@@ -5,7 +5,7 @@
  "wiki": "Hagenia",
  "desc": "A highland tree of the montane woodland whose leaves are among the foods of the mountain nyala.",
  "ic": "aspen",
- "about": "Hagenia is a monotypic genus of flowering plant with the sole species Hagenia abyssinica, native to the high-elevation Afromontane regions of central and eastern Africa.",
+ "about": "Hagenia is a monotypic genus of flowering plant with the sole species Hagenia abyssinica, native to the high-elevation Afromontane regions of central and eastern Africa. It also has a disjunct distribution in the high mountains of East Africa from Sudan and Ethiopia in the north, through Kenya, Uganda, Rwanda, Burundi, Democratic Republic of Congo, and Tanzania, to Malawi and Zambia in the south.",
  "sid": "fcshvwkv",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Hagenia",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Hagenia",
+  "rev": 1380881934,
+  "at": "2026-12-20"
  }
 }

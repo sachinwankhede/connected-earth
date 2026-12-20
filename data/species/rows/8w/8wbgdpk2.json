@@ -8,7 +8,7 @@
  "sid": "8wbgdpk2",
  "sk": "taxon",
  "src": "legacy",
- "about": "Capnoides sempervirens, the harlequin corydalis, rock harlequin, pale corydalis or pink corydalis, is an annual or biennial plant native to rocky woodland and burned or disturbed places in northern…",
+ "about": "Capnoides sempervirens, the harlequin corydalis, rock harlequin, pale corydalis or pink corydalis, is an annual or biennial plant native to rocky woodland and burned or disturbed places in northern North America. Capnoides sempervirens is the only species in the monotypic genus Capnoides.",
  "was": "capnoides",
  "stage": "pilot",
  "tax": {
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Capnoides",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Capnoides",
+  "rev": 1371453851,
+  "at": "2026-12-20"
  }
 }

@@ -5,7 +5,7 @@
  "wiki": "Common blackbird",
  "desc": "A thrush that GloBI records eating barley and Pistacia atlantica. It is itself prey for foxes, jackals and kestrels.",
  "ic": "meadowlark",
- "about": "The common blackbird is a species of true thrush. It is also known as the Eurasian blackbird, or simply the blackbird.",
+ "about": "The common blackbird (Turdus merula) is a species of true thrush. It is also known as the Eurasian blackbird (especially in North America, to distinguish it from the distinct New World blackbirds), or simply the blackbird.",
  "sid": "3x7583s2",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Common_blackbird",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Common blackbird",
+  "rev": 1391906078,
+  "at": "2026-12-20"
  }
 }

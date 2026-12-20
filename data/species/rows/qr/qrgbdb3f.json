@@ -5,7 +5,7 @@
  "wiki": "Persicaria longiseta",
  "desc": "Bristly Lady's Thumb (Persicaria longiseta): a plant that turns sunlight into food. Recorded 3 times near the park in GBIF.",
  "ic": "aspen",
- "about": "Persicaria longiseta is a species of flowering plant in the knotweed family known by the common names Oriental lady's thumb, bristly lady's thumb, Asiatic smartweed, long-bristled smartweed, low…",
+ "about": "Persicaria longiseta is a species of flowering plant in the knotweed family known by the common names Oriental lady's thumb, bristly lady's thumb, Asiatic smartweed, long-bristled smartweed, low smartweed, Asiatic waterpepper, bristled knotweed, bunchy knotweed, and tufted knotweed. It is native to Asia (China, India, Russia, Japan, Malaysia, etc.), and it is present in North America, much of Canada, and Europe as an introduced species and often a weed.",
  "sid": "qrgbdb3f",
  "sk": "taxon",
  "src": "legacy",
@@ -32,5 +32,10 @@
   "src": "gbif",
   "link": "https://www.gbif.org/species/4034537",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Persicaria longiseta",
+  "rev": 1391318011,
+  "at": "2026-12-20"
  }
 }

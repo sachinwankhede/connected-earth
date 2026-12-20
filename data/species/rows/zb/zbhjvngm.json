@@ -5,7 +5,7 @@
  "wiki": "Gemsbok",
  "desc": "A desert antelope that can meet its water needs from wild melons and cucumbers. Lions and hyenas are its natural predators in Africa.",
  "ic": "quad",
- "about": "The gemsbok, or South African oryx, is a large antelope in the genus Oryx.",
+ "about": "The gemsbok (Oryx gazella) is a large antelope in the genus Oryx. It is endemic to the dry and barren regions of Botswana, Namibia, South Africa and (parts of) Zimbabwe, mainly inhabiting the Kalahari and Namib Deserts, areas in which it is supremely adapted for survival.",
  "sid": "zbhjvngm",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Gemsbok",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Gemsbok",
+  "rev": 1387266492,
+  "at": "2026-12-20"
  }
 }

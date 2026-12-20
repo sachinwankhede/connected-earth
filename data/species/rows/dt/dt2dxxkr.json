@@ -8,7 +8,7 @@
  "sid": "dt2dxxkr",
  "sk": "taxon",
  "src": "legacy",
- "about": "Chilopsis is a monotypic genus of flowering plants containing the single species Chilopsis linearis.",
+ "about": "Chilopsis is a monotypic genus of flowering plants containing the single species Chilopsis linearis. It is known commonly as desert willow or desert-willow because of its willow-like leaves, but it is not a true willow – being instead a member of the catalpa family.",
  "stage": "pilot",
  "was": "chilopsis",
  "tax": {
@@ -33,5 +33,10 @@
   "src": "wikipedia-redirect",
   "link": "https://en.wikipedia.org/w/index.php?title=Desert-willow&redirect=no",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Chilopsis",
+  "rev": 1380629750,
+  "at": "2026-12-20"
  }
 }

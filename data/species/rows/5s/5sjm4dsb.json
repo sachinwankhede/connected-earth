@@ -5,9 +5,14 @@
  "wiki": "Aquatic plant",
  "desc": "Floating meadows and algae in flooded forest that feed capybaras and fish.",
  "ic": "algae",
- "about": "Aquatic plants, also referred to as hydrophytes, are vascular plants and non-vascular plants that have adapted to live in aquatic environments.",
+ "about": "Aquatic plants, also referred to as hydrophytes, are plants — vascular or non-vascular — that have adapted to live in aquatic environments (saltwater or freshwater). In lakes, rivers and wetlands, aquatic vegetations provide cover for aquatic animals such as fish, amphibians and aquatic insects, create substrate for benthic invertebrates, produce oxygen via photosynthesis, and serve as food for some herbivorous wildlife.",
  "sid": "5sjm4dsb",
  "sk": "group",
  "src": "legacy",
- "was": "aquatic-macrophytes"
+ "was": "aquatic-macrophytes",
+ "aboutFrom": {
+  "title": "Aquatic plant",
+  "rev": 1389902958,
+  "at": "2026-12-20"
+ }
 }

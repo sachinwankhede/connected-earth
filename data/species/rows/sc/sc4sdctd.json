@@ -5,7 +5,7 @@
  "wiki": "Charonia tritonis",
  "desc": "A large sea snail that eats crown-of-thorns starfish.",
  "ic": "shell",
- "about": "Charonia tritonis, common name the Triton's trumpet, the giant triton, the Pacific triton or pū is a species of very large sea snail, a marine gastropod mollusc in the family Charoniidae, the…",
+ "about": "Charonia tritonis, common name the Triton's trumpet, the giant triton, the Pacific triton or pū is a species of very large sea snail, a marine gastropod mollusc in the family Charoniidae, the tritons. It is one of the biggest mollusks in the coral reef, reaching up to two feet (or 60 cm) in shell length.",
  "sid": "sc4sdctd",
  "sk": "taxon",
  "src": "legacy",
@@ -32,5 +32,10 @@
   "src": "gbif",
   "link": "https://www.gbif.org/species/5192644",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Charonia tritonis",
+  "rev": 1387543843,
+  "at": "2026-12-20"
  }
 }

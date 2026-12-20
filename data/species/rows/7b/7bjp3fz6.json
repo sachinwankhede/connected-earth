@@ -6,7 +6,7 @@
  "desc": "The dominant tree of the site. UNESCO says beech has spread across Europe since the last Ice Age, and these stands show that natural process.",
  "ic": "aspen",
  "badge": "Foundation species",
- "about": "Fagus sylvatica, the European beech or common beech, is a species of tree in the flowering plant family Fagaceae.",
+ "about": "Fagus sylvatica, the European beech or common beech, is a species of tree in the flowering plant family Fagaceae. It can grow to a height of more than 40 metres (130 feet) and has smooth silvery-grey bark, large leaf area, and a short trunk with low branches.",
  "sid": "7bjp3fz6",
  "sk": "taxon",
  "src": "legacy",
@@ -34,5 +34,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/European_beech",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "European beech",
+  "rev": 1385287958,
+  "at": "2026-12-20"
  }
 }

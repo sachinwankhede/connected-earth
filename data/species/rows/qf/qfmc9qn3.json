@@ -6,7 +6,7 @@
  "desc": "A sod-forming perennial grass and South Dakota's state grass. Bison and prairie dogs eat it.",
  "ic": "grass",
  "badge": "Foundation species",
- "about": "Pascopyrum is a monotypic genus of grass containing the sole species Pascopyrum smithii, which is known by the common names western wheatgrass and red-joint wheatgrass, after the red coloration of…",
+ "about": "Pascopyrum is a monotypic genus of grass containing the sole species Pascopyrum smithii, which is known by the common names western wheatgrass and red-joint wheatgrass, after the red coloration of the nodes. It is native to North America.",
  "sid": "qfmc9qn3",
  "sk": "taxon",
  "src": "legacy",
@@ -34,5 +34,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Pascopyrum",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Pascopyrum",
+  "rev": 1315349171,
+  "at": "2026-12-20"
  }
 }

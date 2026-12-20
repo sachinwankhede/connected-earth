@@ -6,7 +6,7 @@
  "desc": "A burrowing grazer of grass and other plants. Its tunnels are used by many other animals and its digging turns over the soil.",
  "ic": "quad",
  "badge": "Ecosystem engineer",
- "about": "The common wombat, also known as the bare-nosed wombat, is a marsupial, one of three extant species of wombats and the sole extant member of the genus Vombatus.",
+ "about": "The common wombat (Vombatus ursinus), also known as a bare-nosed wombat, is a marsupial, one of three extant species of wombats and the sole extant member of the genus Vombatus. It has three subspecies: Vombatus ursinus hirsutus, found on the Australian mainland; Vombatus ursinus tasmaniensis (Tasmanian wombat), found in Tasmania; and Vombatus ursinus ursinus (Bass Strait wombat), found on Flinders Island and Maria Island in the Bass Strait.",
  "sid": "dr9fchvz",
  "sk": "taxon",
  "src": "legacy",
@@ -34,5 +34,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Common_wombat",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Common wombat",
+  "rev": 1384128851,
+  "at": "2026-12-20"
  }
 }

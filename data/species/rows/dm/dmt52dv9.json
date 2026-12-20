@@ -5,7 +5,7 @@
  "wiki": "Ardea alba",
  "desc": "Great Egret (Ardea alba): hunts or scavenges other animals. Recorded 1,608 times near the park in GBIF.",
  "ic": "osprey",
- "about": "The great egret, also known as the common egret, large egret, great white egret, or great white heron, is a large, widely distributed egret.",
+ "about": "The great egret (Ardea alba), also known as the common egret, large egret, great white egret, or great white heron, is a large, widely distributed egret. The four subspecies occur in Asia, Africa, the Americas, and Europe.",
  "sid": "dmt52dv9",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikidata",
   "link": "https://www.wikidata.org/wiki/Q130730",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Ardea alba",
+  "rev": 1390754607,
+  "at": "2026-12-20"
  }
 }

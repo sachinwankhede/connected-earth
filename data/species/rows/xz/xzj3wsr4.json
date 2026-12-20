@@ -5,7 +5,7 @@
  "wiki": "Taeniatherum",
  "desc": "Grasses and sedges cover about 45% of the Nuratau site (grassland), growing fast in the damp spring. They are the main forage on the lower slopes and desert fringe.",
  "ic": "grass",
- "about": "Taeniatherum is a genus of Eurasian and North African plants in the grass family.",
+ "about": "Taeniatherum is a genus of Eurasian and North African plants in the grass family. The only recognized species is Taeniatherum caput-medusae(known as medusahead rye or simply medusahead ) which is native to southern and central Europe (from Portugal to European Russia), North Africa (Algeria, Morocco, Tunisia), and Asia (from Turkey and Saudi Arabia to Pakistan and Kazakhstan).",
  "sid": "xzj3wsr4",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikidata",
   "link": "https://www.wikidata.org/wiki/Q1953182",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Taeniatherum",
+  "rev": 1391822503,
+  "at": "2026-12-20"
  }
 }

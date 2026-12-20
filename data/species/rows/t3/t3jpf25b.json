@@ -5,7 +5,7 @@
  "wiki": "Springtail",
  "desc": "Springtails, mites and other tiny animals of the leaf litter that feed on decaying leaves and fungi.",
  "ic": "ant",
- "about": "Springtails (class Collembola) form the largest of the three lineages of modern hexapods that are no longer considered insects, the others being Protura and Diplura.",
+ "about": "Springtails (class Collembola) form the largest of the three lineages of modern hexapods that are no longer considered insects, the others being Protura and Diplura. Although the three lineages are sometimes grouped together in Entognatha because they have internal mouthparts, they do not appear to be any more closely related to one another than they are to insects, which have external mouthparts.",
  "sid": "t3jpf25b",
  "sk": "taxon",
  "src": "legacy",
@@ -31,5 +31,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Springtail",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Springtail",
+  "rev": 1390842824,
+  "at": "2026-12-20"
  }
 }

@@ -8,7 +8,7 @@
  "sid": "ffkr9fc8",
  "sk": "taxon",
  "src": "legacy",
- "about": "Amphiscirpus is a monotypic genus of flowering plants in the sedge family containing the single species Amphiscirpus nevadensis, which is known by the common name Nevada bulrush.",
+ "about": "Amphiscirpus is a monotypic genus of flowering plants in the sedge family containing the single species Amphiscirpus nevadensis, which is known by the common name Nevada bulrush. This plant was formerly included in genus Scirpus.",
  "was": "amphiscirpus",
  "stage": "pilot",
  "tax": {
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Amphiscirpus",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Amphiscirpus",
+  "rev": 1390738799,
+  "at": "2026-12-20"
  }
 }

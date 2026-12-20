@@ -5,7 +5,7 @@
  "wiki": "Pampas fox",
  "desc": "An omnivorous fox of open country. GloBI records it eating Brazilian guinea pigs.",
  "ic": "fox",
- "about": "The Pampas fox, also known as the grey pampean fox, Pampas zorro, Azara's fox, or Azara's zorro (in Guaraní also called aguará chaí, anglicized as aguarachay, in Portuguese also called graxaim…",
+ "about": "The Pampas fox (Lycalopex gymnocercus), also known as the grey pampean fox, Pampas zorro, Azara's fox, or Azara's zorro (in Guaraní also called aguará cha'ĩ, anglicized as aguarachay, in Portuguese also called graxaim ([ɡɾaʃaˈĩ]), is a medium-sized zorro, or \"false\" fox, native to the South American Pampas. Azara in some of its alternative common names is a reference to Spanish naturalist Félix de Azara.",
  "sid": "r77pcc5g",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Pampas_fox",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Pampas fox",
+  "rev": 1389143866,
+  "at": "2026-12-20"
  }
 }

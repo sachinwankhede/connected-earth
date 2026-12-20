@@ -8,7 +8,7 @@
  "sid": "2mbm72tj",
  "sk": "taxon",
  "src": "legacy",
- "about": "Umbellularia californica is a large hardwood tree native to coastal forests and the Sierra foothills of California, and extending into the coastal forests southwestern Oregon and the mountains of…",
+ "about": "Umbellularia californica is a large hardwood tree native to coastal forests and the Sierra foothills of California, and extending into the coastal forests southwestern Oregon and the mountains of northwestern Baja California. It is the sole species in the genus Umbellularia, in the laurel family Lauraceae.",
  "stage": "pilot",
  "was": "umbellularia",
  "tax": {
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Umbellularia",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Umbellularia",
+  "rev": 1385749860,
+  "at": "2026-12-20"
  }
 }

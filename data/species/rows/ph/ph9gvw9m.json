@@ -5,7 +5,7 @@
  "wiki": "Haemorhous mexicanus",
  "desc": "House Finch (Haemorhous mexicanus): eats plants or other primary food sources. Recorded 80 times near the park in GBIF.",
  "ic": "meadowlark",
- "about": "The house finch is a North American bird in the finch family. It is native to Mexico and southwestern United States, but has since been introduced to the eastern part of North America and Hawaiʻi,…",
+ "about": "The house finch (Haemorhous mexicanus) is a North American bird in the finch family. It is native to Mexico and southwestern United States, but has been introduced to the eastern part of North America and Hawaiʻi, and is found year-round in almost all parts of the United States and most of Mexico, with breeding grounds well into Canada as far north as northern Alberta.",
  "sid": "ph9gvw9m",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikidata",
   "link": "https://www.wikidata.org/wiki/Q25170208",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Haemorhous mexicanus",
+  "rev": 1391531875,
+  "at": "2026-12-20"
  }
 }

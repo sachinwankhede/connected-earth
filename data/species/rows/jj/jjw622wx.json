@@ -5,7 +5,7 @@
  "wiki": "Florida panther",
  "desc": "A rare big cat that hunts deer, hogs, raccoons and other mammals. Pythons eat the same prey.",
  "ic": "lion",
- "about": "The Florida panther is a North American cougar population in South Florida. It lives in pinelands, tropical hardwood hammocks and mixed freshwater swamp forests.",
+ "about": "The Florida panther is a North American cougar (Puma concolor) population in South Florida. It lives in pinelands, tropical hardwood hammocks and mixed freshwater swamp forests.",
  "sid": "jjw622wx",
  "sk": "taxon",
  "src": "legacy",
@@ -32,5 +32,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Florida_panther",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Florida panther",
+  "rev": 1389440067,
+  "at": "2026-12-20"
  }
 }

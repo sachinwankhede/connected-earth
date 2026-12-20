@@ -5,7 +5,7 @@
  "wiki": "Honckenya",
  "desc": "Honckenya (Honckenya): a plant that turns sunlight into food. Recorded 3 times near the park in GBIF.",
  "ic": "aspen",
- "about": "Honckenya peploides, the sea sandwort (UK) or seaside sandplant (Canada), is the only species in the genus Honckenya of the plant family Caryophyllaceae.",
+ "about": "Honckenya peploides, the sea sandwort (UK) or seaside sandplant (Canada), is the only species in the genus Honckenya of the plant family Caryophyllaceae. Other common names include sea chickweed, sea pimpernal, sea-beach sandwort, and sea purslane.",
  "sid": "k3bcbvvg",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Honckenya",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Honckenya",
+  "rev": 1365563479,
+  "at": "2026-12-20"
  }
 }

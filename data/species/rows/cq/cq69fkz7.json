@@ -5,10 +5,15 @@
  "wiki": "Nimbochromis",
  "desc": "Large cichlids that prey on other fish. Livingstoni plays dead to lure prey close.",
  "ic": "trout",
- "about": "Nimbochromis livingstonii, Livingston's cichlid or, kalingono (in Chichewa), is a freshwater mouthbrooding cichlid native to Lake Malawi, an African Rift Lake.",
+ "about": "Nimbochromis is a genus of haplochromine cichlids mostly endemic to Lake Malawi in East Africa. They are known as sleeper cichlids or kaligono (\"sleepers\" in Chichewa) due to their unique hunting behaviour: these piscivorous species are often seen lying motionless on the lake bottom near rocks where mbuna live, even adopting an unusual sideways position rarely seen in living fish.",
  "sid": "cq69fkz7",
  "sk": "group",
  "src": "legacy",
  "was": "nimbochromis",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Nimbochromis",
+  "rev": 1386254870,
+  "at": "2026-12-20"
+ }
 }

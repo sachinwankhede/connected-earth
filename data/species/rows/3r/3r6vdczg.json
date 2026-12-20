@@ -8,7 +8,7 @@
  "sid": "3r6vdczg",
  "sk": "taxon",
  "src": "legacy",
- "about": "Lonicera tatarica is a species of honeysuckle known by the common name Tatarian honeysuckle.",
+ "about": "Lonicera tatarica is a species of honeysuckle known by the common name Tatarian honeysuckle. Native to Asia, the plant is one of several exotic bush honeysuckles present in North America, considered an invasive species there.",
  "was": "lonicera-tatarica",
  "tax": {
   "at": "2026-11-04",
@@ -32,5 +32,10 @@
   "src": "wikipedia-redirect",
   "link": "https://en.wikipedia.org/w/index.php?title=Tartarian_Honeysuckle&redirect=no",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Lonicera tatarica",
+  "rev": 1389957867,
+  "at": "2026-12-20"
  }
 }

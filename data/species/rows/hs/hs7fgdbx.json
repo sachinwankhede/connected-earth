@@ -5,7 +5,7 @@
  "wiki": "Greater flamingo",
  "desc": "Filters brine shrimp, algae, insect larvae and molluscs from shallow saline water. Yellow-legged gulls take many of its eggs and chicks around the Mediterranean.",
  "ic": "hawk",
- "about": "The greater flamingo is the largest and most widespread species of the flamingo family.",
+ "about": "The greater flamingo (Phoenicopterus roseus) is the largest and most widespread flamingo species. Common in the Old World, they are found in Northern (coastal) and Sub-Saharan Africa, the Indian subcontinent (south of the Himalayas), Central Asia, the Middle East, the Levant, the Persian Gulf, the Gulf of Aden, the Red Sea, and the Mediterranean countries of Southern Europe.",
  "sid": "hs7fgdbx",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Greater_flamingo",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Greater flamingo",
+  "rev": 1391317685,
+  "at": "2026-12-20"
  }
 }

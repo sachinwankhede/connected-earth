@@ -6,7 +6,7 @@
  "desc": "The dominant tree of the park, making up about 70 percent of the cover and forming the purest stands in the central lowlands.",
  "ic": "willow",
  "badge": "Foundation species",
- "about": "Shorea robusta, the sal tree, shala, sakhua, or sarai, is a species of tree in the family Dipterocarpaceae. The tree is native to India, Bangladesh, Nepal, Tibet and across the Himalayan regions.",
+ "about": "Shorea robusta, the sal tree (Devanagari: साल; IAST: sāla), shala, sakhua, or sarai, is a species of tree in the family Dipterocarpaceae. The tree is native to India, Bangladesh, Nepal, Tibet and across the Himalayan regions.",
  "sid": "3vqfcmcj",
  "sk": "taxon",
  "src": "legacy",
@@ -35,5 +35,10 @@
   "src": "wikidata",
   "link": "https://www.wikidata.org/wiki/Q909828",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Shorea robusta",
+  "rev": 1385932837,
+  "at": "2026-12-20"
  }
 }

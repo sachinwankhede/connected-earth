@@ -5,7 +5,7 @@
  "wiki": "Brook trout",
  "desc": "The park's only native trout, now mostly in cold high streams after non-native rainbow and brown trout took over lower reaches. Eats insects and small animals.",
  "ic": "trout",
- "about": "The brook trout is a species of freshwater fish in the char genus Salvelinus of the salmon family Salmonidae native to Eastern North America in the United States and Canada.",
+ "about": "The brook trout (Salvelinus fontinalis) is a species of freshwater fish in the char genus Salvelinus of the salmon family Salmonidae native to Eastern North America in the United States and Canada. In parts of its range, it is also known as the eastern brook trout, speckled trout, brook char (or charr), squaretail, brookie, or mud trout, among others.",
  "sid": "28t7j4x8",
  "sk": "taxon",
  "src": "legacy",
@@ -32,5 +32,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Brook_trout",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Brook trout",
+  "rev": 1384498994,
+  "at": "2026-12-20"
  }
 }

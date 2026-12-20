@@ -8,7 +8,7 @@
  "sid": "6jwb3t55",
  "sk": "taxon",
  "src": "legacy",
- "about": "Solanum is a large and diverse genus of flowering plants, which include three food crops of high economic importance: the potato, the tomato and the eggplant (aubergine, brinjal).",
+ "about": "Solanum is a large and diverse genus of flowering plants, which include three food crops of high economic importance: the potato, the tomato and the eggplant (aubergine, brinjal). It is the largest genus in the nightshade family Solanaceae, comprising around 1,500 species.",
  "was": "solanum",
  "stage": "pilot",
  "tax": {
@@ -33,5 +33,10 @@
   "src": "wikidata",
   "link": "https://www.wikidata.org/wiki/Q146555",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Solanum",
+  "rev": 1392254831,
+  "at": "2026-12-20"
  }
 }

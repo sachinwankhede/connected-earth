@@ -8,7 +8,7 @@
  "sid": "9wd7kbxq",
  "sk": "taxon",
  "src": "legacy",
- "about": "Garberia is a monotypic genus of flowering plants in the family Asteraceae, containing the single species Garberia heterophylla.",
+ "about": "Garberia is a monotypic genus of flowering plants in the family Asteraceae, containing the single species Garberia heterophylla. It is endemic to Florida in the United States, where it is distributed in the northern and central counties.",
  "stage": "pilot",
  "was": "garberia",
  "tax": {
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Garberia",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Garberia",
+  "rev": 1320745992,
+  "at": "2026-12-20"
  }
 }

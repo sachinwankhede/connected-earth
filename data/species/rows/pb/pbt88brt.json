@@ -5,7 +5,7 @@
  "wiki": "Red fox",
  "desc": "Red fox (Vulpes vulpes): hunts or scavenges other animals. Recorded 1 times near the park in GBIF.",
  "ic": "fox",
- "about": "The red fox is the largest of the true foxes, and the most widely distributed member of the order Carnivora.",
+ "about": "The red fox (Vulpes vulpes) is the largest of the true foxes, and the most widely distributed member of the order Carnivora. It is present across the entire Northern Hemisphere, including most of Europe, Asia, and North America, as well as parts of North Africa.",
  "sid": "pbt88brt",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Red_fox",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Red fox",
+  "rev": 1391926184,
+  "at": "2026-12-20"
  }
 }

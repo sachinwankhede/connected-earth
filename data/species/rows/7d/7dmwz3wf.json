@@ -5,7 +5,7 @@
  "wiki": "Gymnocladus dioicus",
  "desc": "Kentucky coffeetree (Gymnocladus dioicus): a plant that turns sunlight into food. Recorded 7 times near the park in GBIF.",
  "ic": "aspen",
- "about": "The Kentucky coffeetree, also known as American coffee berry, Kentucky mahogany, nicker tree, and stump tree, is a tree in the subfamily Caesalpinioideae of the legume family Fabaceae, native to the…",
+ "about": "The Kentucky coffeetree (Gymnocladus dioicus), also known as American coffee berry, Kentucky mahogany, nicker tree, and stump tree, is a species of tree in the subfamily Caesalpinioideae of the legume family, Fabaceae. It is native to eastern North America.",
  "sid": "7dmwz3wf",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikidata",
   "link": "https://www.wikidata.org/wiki/Q549418",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Gymnocladus dioicus",
+  "rev": 1389088822,
+  "at": "2026-12-20"
  }
 }

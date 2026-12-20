@@ -5,10 +5,15 @@
  "wiki": "Helichrysum",
  "desc": "Shrubby everlastings of the highlands; their spread into rodent habitat is listed as a pressure on the Ethiopian wolf.",
  "ic": "sage",
- "about": "The genus Helichrysum consists of an estimated 600 species of flowering plants in the sunflower family (Asteraceae). The type species is Helichrysum orientale.",
+ "about": "Helichrysum is a genus of flowering plants consisting of an estimated 600 species in the sunflower family Asteraceae. The type species is Helichrysum orientale.",
  "sid": "qvxrkm5m",
  "sk": "group",
  "src": "legacy",
  "was": "helichrysum",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Helichrysum",
+  "rev": 1390536866,
+  "at": "2026-12-20"
+ }
 }

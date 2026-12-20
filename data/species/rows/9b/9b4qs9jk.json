@@ -5,7 +5,7 @@
  "wiki": "Rhus typhina",
  "desc": "Stag's-horn Sumach (Rhus typhina): a plant that turns sunlight into food. Recorded 54 times near the park in GBIF.",
  "ic": "aspen",
- "about": "Rhus typhina, the staghorn sumac, is a species of flowering plant in the family Anacardiaceae, native to eastern North America.",
+ "about": "Rhus typhina, commonly known as the staghorn sumac or velvet sumac, is a species of flowering plant in the family Anacardiaceae. It is native to eastern North America and widely cultivated as an ornamental throughout the temperate world.",
  "sid": "9b4qs9jk",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikipedia-redirect",
   "link": "https://en.wikipedia.org/w/index.php?title=Stag%27s-horn_Sumach&redirect=no",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Rhus typhina",
+  "rev": 1386716144,
+  "at": "2026-12-20"
  }
 }

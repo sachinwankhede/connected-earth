@@ -5,7 +5,7 @@
  "wiki": "Common wood pigeon",
  "desc": "A large pigeon that feeds mostly on seeds, buds and berries.",
  "ic": "meadowlark",
- "about": "The common wood pigeon, also known simply as the wood pigeon, is a large pigeon native to the western Palearctic.",
+ "about": "The common wood pigeon (Columba palumbus), also known simply as the wood pigeon, is a large pigeon (Columbidae) native to the Western Palaearctic. It belongs to the genus Columba, which includes closely related species such as the rock dove (Columba livia) though unlike the rock dove, it prefers woodland and commonly perches in trees.",
  "sid": "xhjzkrbp",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Common_wood_pigeon",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Common wood pigeon",
+  "rev": 1391320357,
+  "at": "2026-12-20"
  }
 }

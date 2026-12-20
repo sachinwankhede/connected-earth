@@ -8,7 +8,7 @@
  "sid": "fzb7hsgm",
  "sk": "taxon",
  "src": "legacy",
- "about": "Sarcodes is a monotypic genus of flowering plants in the heath family (Ericaceae) native to northwest North America, containing the single species Sarcodes sanguinea, commonly called the snow plant…",
+ "about": "Sarcodes is a monotypic genus of flowering plants in the heath family (Ericaceae) native to northwest North America, containing the single species Sarcodes sanguinea, commonly called the snow plant or snow flower. It is a parasitic plant that derives sustenance and nutrients from mycorrhizal fungi that attach to tree roots.",
  "stage": "pilot",
  "was": "sarcodes",
  "tax": {
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Sarcodes",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Sarcodes",
+  "rev": 1353364545,
+  "at": "2026-12-20"
  }
 }

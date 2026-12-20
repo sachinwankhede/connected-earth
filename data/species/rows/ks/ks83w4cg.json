@@ -5,7 +5,7 @@
  "wiki": "Toco toucan",
  "desc": "Swallows whole fruit and drops the seeds far from the parent tree.",
  "ic": "meadowlark",
- "about": "The toco toucan is a species of bird in the toucan family Ramphastidae.",
+ "about": "The toco toucan (Ramphastos toco) is a species of bird in the family Ramphastidae. It is noted for its distinctive appearance, having a black body, white chest and throat, white uppertail coverts, and red undertail coverts.",
  "sid": "ks83w4cg",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Toco_toucan",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Toco toucan",
+  "rev": 1388850043,
+  "at": "2026-12-20"
  }
 }

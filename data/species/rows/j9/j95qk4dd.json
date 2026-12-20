@@ -5,7 +5,7 @@
  "wiki": "Fallugia",
  "desc": "A shrub of rocky desert slopes and canyons, recorded in GloBI as browse for mule deer.",
  "ic": "aspen",
- "about": "Fallugia is a monotypic genus of flowering plants containing the single species Fallugia paradoxa, which is known by the common names Apache plume and póñil.",
+ "about": "Fallugia is a monotypic genus of flowering plants containing the single species Fallugia paradoxa, which is known by the common names Apache plume and póñil. This plant is native to the southwestern and south-central United States and northern Mexico, where it is found in arid habitats such as desert woodlands and scrub.",
  "sid": "j95qk4dd",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikipedia-redirect",
   "link": "https://en.wikipedia.org/w/index.php?title=Apache_plume&redirect=no",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Fallugia",
+  "rev": 1384884320,
+  "at": "2026-12-20"
  }
 }

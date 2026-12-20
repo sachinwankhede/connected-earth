@@ -8,7 +8,7 @@
  "sid": "nk5knp5g",
  "sk": "taxon",
  "src": "legacy",
- "about": "Heteromeles arbutifolia, commonly known as toyon, is a perennial evergreen shrub or small tree with distinctive red fruits native to California, Oregon and Mexico.",
+ "about": "Heteromeles arbutifolia (, more commonly by Californian botanists), commonly known as toyon, is a perennial evergreen shrub or small tree with distinctive red fruits native to California, Oregon and Mexico. It is the sole species in the genus Heteromeles.",
  "stage": "pilot",
  "was": "heteromeles",
  "tax": {
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Heteromeles",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Heteromeles",
+  "rev": 1373849936,
+  "at": "2026-12-20"
  }
 }

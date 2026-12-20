@@ -5,7 +5,7 @@
  "wiki": "Dhole",
  "desc": "A pack-hunting wild dog that takes medium and large deer such as sambar and muntjac, mostly avoiding the tiger's largest prey.",
  "ic": "wolf",
- "about": "The dhole is a canid native to South, East and Southeast Asia.",
+ "about": "The dhole (Cuon alpinus; dohl;) is a canid native to South, East and Southeast Asia. The sole member of the genus Cuon, it is anatomically distinguished from members of the genus Canis in several aspects: its skull is convex rather than concave in profile, it lacks a third lower molar, and the upper molars possess only a single cusp as opposed to between two and four.",
  "sid": "xf4w9rkd",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Dhole",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Dhole",
+  "rev": 1392001675,
+  "at": "2026-12-20"
  }
 }

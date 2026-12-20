@@ -5,7 +5,7 @@
  "wiki": "Leitneria",
  "desc": "Corkwood (Leitneria): a plant that turns sunlight into food. Recorded 6 times near the park in GBIF.",
  "ic": "aspen",
- "about": "Leitneria floridana (corkwood), the sole species in the genus Leitneria, is a deciduous dioecious shrub or small tree, found only in the southern United States states of Arkansas, Florida, Georgia,…",
+ "about": "Leitneria floridana (corkwood), the sole species in the genus Leitneria, is a deciduous dioecious shrub or small tree, found only in the southern United States states of Arkansas, Florida, Georgia, Missouri and Texas. It grows at damp habitats, mostly in coastal areas and has extremely light wood with a density less than that of cork.",
  "sid": "38fnbc2j",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikidata",
   "link": "https://www.wikidata.org/wiki/Q13070310",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Leitneria",
+  "rev": 1315049439,
+  "at": "2026-12-20"
  }
 }

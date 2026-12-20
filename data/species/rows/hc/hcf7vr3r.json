@@ -8,7 +8,7 @@
  "sid": "hcf7vr3r",
  "sk": "taxon",
  "src": "legacy",
- "about": "The golden-fronted woodpecker is a species of bird in subfamily Picinae of the woodpecker family Picidae. It is found in the southern United States (mostly Texas), Mexico and parts of Central America.",
+ "about": "The golden-fronted woodpecker (Melanerpes aurifrons) is a species of bird in subfamily Picinae of the woodpecker family Picidae. It is found in the southern United States (mostly Texas), Mexico, and parts of Central America.",
  "was": "melanerpes-aurifrons",
  "tax": {
   "at": "2026-11-04",
@@ -33,5 +33,10 @@
   "src": "wikidata",
   "link": "https://www.wikidata.org/wiki/Q628600",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Melanerpes aurifrons",
+  "rev": 1390688985,
+  "at": "2026-12-20"
  }
 }

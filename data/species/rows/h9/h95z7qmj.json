@@ -5,7 +5,7 @@
  "wiki": "Lorinseria",
  "desc": "Lorinseria (Lorinseria): a plant that turns sunlight into food. Recorded 9 times near the park in GBIF.",
  "ic": "aspen",
- "about": "Lorinseria is a genus of fern in the subfamily Woodwardioideae of the family Blechnaceae.",
+ "about": "Lorinseria is a genus of fern in the subfamily Woodwardioideae of the family Blechnaceae. Its only species is Lorinseria areolata (synonym Woodwardia areolata), the netted chain fern or dwarf chain fern, native to eastern North America.",
  "sid": "h95z7qmj",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Lorinseria",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Lorinseria",
+  "rev": 1336979940,
+  "at": "2026-12-20"
  }
 }

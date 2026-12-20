@@ -8,7 +8,7 @@
  "sid": "xpphv595",
  "sk": "taxon",
  "src": "legacy",
- "about": "Hydrilla (waterthyme) is a genus of aquatic plants, usually treated as containing just one species — Hydrilla verticillata, but some botanists divide it into several species.",
+ "about": "Hydrilla (waterthyme) is a genus of aquatic plants, usually treated as containing just one species — Hydrilla verticillata, but some botanists divide it into several species. It is native to the cool and warm waters of the Old World in Asia, Africa, and Australia, with a sparse, scattered distribution; in Australia it occurs from the Northern Territory to Queensland and New South Wales.",
  "stage": "pilot",
  "was": "hydrilla",
  "tax": {
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Hydrilla",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Hydrilla",
+  "rev": 1383411914,
+  "at": "2026-12-20"
  }
 }

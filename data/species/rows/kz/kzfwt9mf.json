@@ -8,7 +8,7 @@
  "sid": "kzfwt9mf",
  "sk": "taxon",
  "src": "legacy",
- "about": "Lygodium palmatum is the only species of its genus native to North America.",
+ "about": "Lygodium palmatum is the only species of its genus native to North America. Unlike most species in the genus, this one, called the American climbing fern, Hartford fern (after Hartford, Connecticut), or Alice's fern, is extremely hardy in temperate zones (other species tolerant of temperate climates include New Zealand's Lygodium articulatum and the Japanese Lygodium japonicum, which is now highly invasive in Florida).",
  "was": "lygodium-palmatum",
  "tax": {
   "at": "2026-11-04",
@@ -32,5 +32,10 @@
   "src": "wikipedia-redirect",
   "link": "https://en.wikipedia.org/w/index.php?title=American_climbing_fern&redirect=no",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Lygodium palmatum",
+  "rev": 1390825337,
+  "at": "2026-12-20"
  }
 }

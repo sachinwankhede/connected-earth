@@ -5,7 +5,7 @@
  "wiki": "Sorbus aucuparia",
  "desc": "Rowan (Sorbus aucuparia): a plant that turns sunlight into food. Recorded 1 times near the park in GBIF.",
  "ic": "willow",
- "about": "Sorbus aucuparia, commonly called rowan (, also UK: ) and mountain-ash, is a species of deciduous tree or shrub in the rose family.",
+ "about": "Sorbus aucuparia, commonly called rowan (, also UK: ) and mountain-ash, is an Old World species of deciduous tree or shrub in the rose family. The tree has a slender trunk with smooth bark, a loose and roundish crown, and its leaves are pinnate in pairs of leaflets on a central vein with a terminal leaflet.",
  "sid": "5r66bwsw",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikidata",
   "link": "https://www.wikidata.org/wiki/Q146198",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Sorbus aucuparia",
+  "rev": 1388848394,
+  "at": "2026-12-20"
  }
 }

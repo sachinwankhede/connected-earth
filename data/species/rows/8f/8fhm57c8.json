@@ -6,7 +6,7 @@
  "desc": "A dense, cushion-forming evergreen of the high Andes that grows only a centimetre or so a year. Local people burn it for fuel, which is hard for it to withstand.",
  "ic": "sage",
  "badge": "Foundation species",
- "about": "Yareta or llareta (in Spanish), known scientifically as Azorella compacta, is a velvety, chartreuse cushion plant in the family Apiaceae which is native to South America.",
+ "about": "Yareta or llareta (in Spanish), known scientifically as Azorella compacta (historically Azorella yareta), is a velvety, chartreuse cushion plant in the family Apiaceae which is native to South America. It grows in the Puna grasslands of the Andes in Peru, Bolivia, northern Chile and western Argentina at elevations between 3,200 and 5,250 metres (10,500 and 17,220 ft).",
  "sid": "8fhm57c8",
  "sk": "taxon",
  "src": "legacy",
@@ -29,5 +29,10 @@
   "c": "LC",
   "q": "Q551995",
   "at": "2026-12-18"
+ },
+ "aboutFrom": {
+  "title": "Azorella compacta",
+  "rev": 1391889581,
+  "at": "2026-12-20"
  }
 }

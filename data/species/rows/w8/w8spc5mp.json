@@ -5,7 +5,7 @@
  "wiki": "Orca",
  "desc": "Hunts seals, belugas and walruses as ice retreats and open water spreads.",
  "ic": "whale",
- "about": "The orca, or killer whale, is a toothed whale and the largest member of the oceanic dolphin family.",
+ "about": "The orca (Orcinus orca), or killer whale, is a toothed whale and the largest member of the oceanic dolphin family. The only extant species in the genus Orcinus, it is recognizable by its distinct pigmentation, being mostly black on top, white on the bottom, and having recognizable white eye patches.",
  "sid": "w8spc5mp",
  "sk": "taxon",
  "src": "legacy",
@@ -32,5 +32,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Orca",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Orca",
+  "rev": 1392206412,
+  "at": "2026-12-20"
  }
 }

@@ -5,7 +5,7 @@
  "wiki": "Romalea",
  "desc": "Romalea (Romalea): eats plants or other primary food sources. Recorded 19 times near the park in GBIF.",
  "ic": "hopper",
- "about": "Romalea is a genus of grasshoppers native to the Southeastern and South-central United States.",
+ "about": "Romalea is a genus of grasshoppers native to the Southeastern and South-central United States. As traditionally defined, it contains a single species, Romalea microptera, known commonly as the Georgia thumper, eastern lubber grasshopper, Florida lubber, or Florida lubber grasshopper, although some recent authorities regard Taeniopoda as a junior synonym, in which case there are about a dozen Romalea species in the southern United States, Mexico and Central America.",
  "sid": "rs2pmwpc",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Romalea",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Romalea",
+  "rev": 1364961348,
+  "at": "2026-12-20"
  }
 }

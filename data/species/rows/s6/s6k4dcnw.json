@@ -5,7 +5,7 @@
  "wiki": "Anchistea",
  "desc": "Anchistea (Anchistea): a plant that turns sunlight into food. Recorded 44 times near the park in GBIF.",
  "ic": "aspen",
- "about": "Anchistea is a genus of leptosporangiate ferns in the family Blechnaceae.",
+ "about": "Anchistea is a genus of leptosporangiate ferns in the family Blechnaceae. It has only one species, Anchistea virginica (synonym Woodwardia virginica) the Virginia chain fern, which has long creeping, scaly, underground stems or rhizomes giving rise to tall (up to about 4 feet, 120 centimetres) widely separated, deciduous, single leaves.",
  "sid": "s6k4dcnw",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Anchistea",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Anchistea",
+  "rev": 1378832639,
+  "at": "2026-12-20"
  }
 }

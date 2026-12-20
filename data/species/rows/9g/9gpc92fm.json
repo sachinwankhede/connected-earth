@@ -8,7 +8,7 @@
  "sid": "9gpc92fm",
  "sk": "taxon",
  "src": "legacy",
- "about": "Aplectrum hyemale is a species of orchid native to the eastern United States and Canada, from Oklahoma east to the Carolinas and north to Minnesota, Ontario, Quebec and Massachusetts.",
+ "about": "Aplectrum hyemale is a species of orchid native to the eastern United States and Canada, from Oklahoma east to the Carolinas and north to Minnesota, Ontario, Quebec and Massachusetts. It is particularly common in the Appalachian Mountains, the Great Lakes Region, and the Ohio and Upper Mississippi Valleys.",
  "stage": "pilot",
  "was": "aplectrum",
  "tax": {
@@ -32,5 +32,10 @@
   "src": "wikidata",
   "link": "https://www.wikidata.org/wiki/Q20815",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Aplectrum",
+  "rev": 1329531003,
+  "at": "2026-12-20"
  }
 }

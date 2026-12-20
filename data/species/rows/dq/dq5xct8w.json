@@ -8,7 +8,7 @@
  "sid": "dq5xct8w",
  "sk": "taxon",
  "src": "legacy",
- "about": "Aristolochia watsonii is a perennial plant in the birthwort family (Aristolochiaceae), found growing among plants of the Arizona Uplands in the Sonoran Desert.",
+ "about": "Aristolochia watsonii (commonly known as Watson's Dutchman's pipe, southwestern pipevine, Indian root, and snakeroot) is a perennial plant in the birthwort family (Aristolochiaceae), found growing among plants of the Arizona Uplands in the Sonoran Desert. The plant is inconspicuous, small and hard to spot, but can be found by following the pipevine swallowtail (blue swallowtail, Battus philenor) which lays eggs on it.",
  "was": "aristolochia-watsonii",
  "tax": {
   "at": "2026-11-04",
@@ -32,5 +32,10 @@
   "src": "wikipedia-page",
   "link": "https://en.wikipedia.org/wiki/Aristolochia_watsonii",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Aristolochia watsonii",
+  "rev": 1390336923,
+  "at": "2026-12-20"
  }
 }

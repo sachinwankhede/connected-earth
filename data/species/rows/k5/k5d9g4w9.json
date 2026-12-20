@@ -8,7 +8,7 @@
  "sid": "k5d9g4w9",
  "sk": "taxon",
  "src": "legacy",
- "about": "Brasenia is a genus belonging to the family Cabombaceae, consisting of one species, Brasenia schreberi, commonly known as watershield.",
+ "about": "Brasenia is a genus belonging to the family Cabombaceae, consisting of one species, Brasenia schreberi, commonly known as watershield. It is widely distributed in North America, the West Indies, northern South America (Venezuela, Guyana), eastern Asia (China, Japan, Korea, Primorye), Australia, the Indian subcontinent, and parts of Africa.",
  "was": "brasenia",
  "stage": "pilot",
  "tax": {
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Brasenia",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Brasenia",
+  "rev": 1356905482,
+  "at": "2026-12-20"
  }
 }

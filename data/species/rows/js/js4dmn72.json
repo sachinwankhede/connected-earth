@@ -5,7 +5,7 @@
  "wiki": "Nilgiri tahr",
  "desc": "An endangered mountain goat of the shola-grassland mosaic that grazes grass and small shrubs on rocky slopes.",
  "ic": "quad",
- "about": "The Nilgiri tahr is an ungulate that is endemic to the Nilgiri Hills and the southern portion of the Western Ghats in the Indian states of Tamil Nadu and Kerala.",
+ "about": "The Nilgiri tahr (Nilgiritragus hylocrius) is an ungulate endemic to the Nilgiri Hills and the southern portion of the Western Ghats in the Indian states of Tamil Nadu and Kerala. It is the only species in the genus Nilgiritragus.",
  "sid": "js4dmn72",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Nilgiri_tahr",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Nilgiri tahr",
+  "rev": 1390919979,
+  "at": "2026-12-20"
  }
 }

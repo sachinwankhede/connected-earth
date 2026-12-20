@@ -6,7 +6,7 @@
  "desc": "Elephants that follow dry riverbeds and may walk up to 70 km at night between water points. They eat browse such as ana tree leaves and pods.",
  "ic": "elephant",
  "badge": "Ecosystem engineer",
- "about": "The African bush elephant, also known as the African savanna elephant, is a species of elephant native to sub-Saharan Africa and the largest living terrestrial animal, with fully grown bulls reaching…",
+ "about": "The African bush elephant (Loxodonta africana), also known as the African savanna elephant, is a species of elephant native to sub-Saharan Africa. It is characterised by its long prehensile trunk with two finger-like processes, a concave back, large ears which help reduce body heat, and sturdy tusks that are noticeably curved.",
  "sid": "fkbbwnmx",
  "sk": "taxon",
  "src": "legacy",
@@ -34,5 +34,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/African_bush_elephant",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "African bush elephant",
+  "rev": 1391128713,
+  "at": "2026-12-20"
  }
 }

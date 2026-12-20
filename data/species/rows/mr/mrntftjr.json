@@ -5,7 +5,7 @@
  "wiki": "Bos taurus",
  "desc": "Dark, semi-wild cattle that roam the marshes under the care of gardians and supply the bulls for the local bull-running tradition.",
  "ic": "quad",
- "about": "Cattle are large, domesticated, bovid ungulates widely kept as livestock. They are prominent modern members of the subfamily Bovinae and the most widespread species of the genus Bos.",
+ "about": "Cattle (Bos taurus; plural form) are large, domesticated, bovid ungulates widely kept as livestock. They are prominent modern members of the subfamily Bovinae and the most widespread species of the genus Bos.",
  "sid": "mrntftjr",
  "sk": "taxon",
  "src": "legacy",
@@ -32,5 +32,10 @@
   "src": "gbif",
   "link": "https://www.gbif.org/species/2441022",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Bos taurus",
+  "rev": 1391834697,
+  "at": "2026-12-20"
  }
 }

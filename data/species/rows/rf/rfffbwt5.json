@@ -5,7 +5,7 @@
  "wiki": "Imantodes cenchoa",
  "desc": "A slender tree snake recorded in GloBI eating anoles.",
  "ic": "snake",
- "about": "Imantodes cenchoa, also known commonly as the blunthead tree snake, the neotropical blunt-headed tree snake, and the fiddle-string snake, is a species of mildly venomous, rear-fanged snake in the…",
+ "about": "Imantodes cenchoa, also known commonly as the blunthead tree snake, the neotropical blunt-headed tree snake, and the fiddle-string snake, is a species of mildly venomous, rear-fanged snake in the subfamily Dipsadinae of the family Colubridae. The species is native to Mexico, Central America, and South America.",
  "sid": "rfffbwt5",
  "sk": "taxon",
  "src": "legacy",
@@ -32,5 +32,10 @@
   "src": "gbif",
   "link": "https://www.gbif.org/species/8960303",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Imantodes cenchoa",
+  "rev": 1388598771,
+  "at": "2026-12-20"
  }
 }

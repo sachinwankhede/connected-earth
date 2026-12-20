@@ -5,7 +5,7 @@
  "wiki": "Chukar partridge",
  "desc": "A ground-nesting partridge of dry rocky slopes that eats seeds and plant matter.",
  "ic": "meadowlark",
- "about": "The chukar partridge, or simply chukar, is a Palearctic upland gamebird in the pheasant family Phasianidae.",
+ "about": "The chukar partridge (Alectoris chukar), or simply chukar, is a Palearctic upland gamebird in the pheasant family Phasianidae. It has been considered to form a superspecies complex along with the rock partridge, Philby's partridge, and Przevalski's partridge and treated in the past as conspecific particularly with the first.",
  "sid": "7z5q6n9z",
  "sk": "taxon",
  "src": "legacy",
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Chukar_partridge",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Chukar partridge",
+  "rev": 1391995272,
+  "at": "2026-12-20"
  }
 }

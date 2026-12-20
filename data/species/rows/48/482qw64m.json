@@ -5,7 +5,7 @@
  "wiki": "Krill",
  "desc": "Small shrimp-like crustaceans that graze plankton and swarm in coastal water. A main food for humpbacks and schooling fish.",
  "ic": "hopper",
- "about": "Krill (Euphausiids) (sing.: krill) are small and exclusively marine crustaceans of the order Euphausiacea, found in all of the world's oceans.",
+ "about": "Krill (Euphausiids) (sing.: krill) are small and exclusively marine crustaceans of the order Euphausiacea, found in all of the world's oceans. Krill are considered an important trophic level connection near the bottom of the food chain.",
  "sid": "482qw64m",
  "sk": "taxon",
  "src": "legacy",
@@ -32,5 +32,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Krill",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Krill",
+  "rev": 1392401941,
+  "at": "2026-12-20"
  }
 }

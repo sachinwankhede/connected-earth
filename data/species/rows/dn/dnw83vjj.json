@@ -5,7 +5,7 @@
  "wiki": "Ariolimax columbianus",
  "desc": "A big forest-floor slug that eats leaves, moss, dung and dead plant matter, and recycles them into soil. Snakes and small mammals sometimes eat it.",
  "ic": "shell",
- "about": "Ariolimax columbianus, the Pacific banana slug, is a species of slug found on the Pacific coast of North America.",
+ "about": "Ariolimax columbianus, the Pacific banana slug, is a species of slug found on the Pacific coast of North America. It is the second-largest species of terrestrial slug in the world, growing up to 260 millimeters long when fully extended.",
  "sid": "dnw83vjj",
  "sk": "taxon",
  "src": "legacy",
@@ -32,5 +32,10 @@
   "src": "wikipedia-redirect",
   "link": "https://en.wikipedia.org/w/index.php?title=Pacific_banana_slug&redirect=no",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Ariolimax columbianus",
+  "rev": 1383025681,
+  "at": "2026-12-20"
  }
 }

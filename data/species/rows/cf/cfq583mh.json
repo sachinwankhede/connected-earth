@@ -8,7 +8,7 @@
  "sid": "cfq583mh",
  "sk": "taxon",
  "src": "legacy",
- "about": "Leucocrinum montanum, commonly known as the common starlily, sandlily, or mountain lily, is the only species in the monotypic genus Leucocrinum, which was placed in the asparagus family in 2009.",
+ "about": "Leucocrinum montanum, commonly known as the common starlily, sandlily, or mountain lily, is the only species in the monotypic genus Leucocrinum, which was placed in the asparagus family in 2009. It is a common and widespread early spring wildflower on the shortgrass prairie, the central and southern Rocky Mountains, and the Intermountain West.",
  "stage": "pilot",
  "was": "leucocrinum",
  "tax": {
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Leucocrinum",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Leucocrinum",
+  "rev": 1388887689,
+  "at": "2026-12-20"
  }
 }

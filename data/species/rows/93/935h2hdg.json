@@ -8,7 +8,7 @@
  "sid": "935h2hdg",
  "sk": "taxon",
  "src": "legacy",
- "about": "Rhapidophyllum hystrix, the needle palm, is a palm native to coastal margins of the subtropical eastern Gulf and south Atlantic states of the United States.",
+ "about": "Rhapidophyllum hystrix, the needle palm, is a palm native to coastal margins of the subtropical eastern Gulf and south Atlantic states of the United States. Populations can be found from coastal southeast South Carolina, southward to Florida and west across the coastal plain of Mississippi and southern Alabama.",
  "stage": "pilot",
  "was": "rhapidophyllum",
  "tax": {
@@ -33,5 +33,10 @@
   "src": "wikipedia-title",
   "link": "https://en.wikipedia.org/wiki/Rhapidophyllum",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Rhapidophyllum",
+  "rev": 1390623847,
+  "at": "2026-12-20"
  }
 }

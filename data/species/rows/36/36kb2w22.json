@@ -8,7 +8,7 @@
  "sid": "36kb2w22",
  "sk": "taxon",
  "src": "legacy",
- "about": "Malosma is a monotypic genus comprising the species Malosma laurina.",
+ "about": "Malosma is a monotypic genus comprising the species Malosma laurina. The species is an evergreen tree or shrub belonging to the sumac family, Anacardiaceae, native to the Pacific coast regions of southern California and Baja California, as well as the southeastern California Channel Islands, and some of the Pacific islands of Baja California.",
  "stage": "pilot",
  "was": "malosma",
  "tax": {
@@ -33,5 +33,10 @@
   "src": "wikipedia-redirect",
   "link": "https://en.wikipedia.org/w/index.php?title=Laurel_sumac&redirect=no",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Malosma",
+  "rev": 1381959176,
+  "at": "2026-12-20"
  }
 }
