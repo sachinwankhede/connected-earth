@@ -322,12 +322,14 @@ class Places:
     def update(self, pid, changes, dry=False, area=None):
         if pid not in self.places: return _res('update', 'refused', pid, dry, reason='no such place', errors=['no place %r' % pid])
         changes = dict(changes); pinsrc = str(changes.pop('pinsrc', '') or '').strip()   # recorded in data/place_inputs/, not in the place file
+        storysrc = bool(changes.pop('storysrc', None))   # 'yes': record the place's own Wikipedia article as the source of its story (#1898); recorded in data/place_inputs/ too
         bad = [k for k in changes if k not in EDITABLE]
         if bad: return _res('update', 'refused', pid, dry, reason='field', errors=['%s cannot be changed (the id never changes)' % ', '.join(bad)])
         new = dict(self.places[pid]); new.update(changes)
         moved = (new.get('lat'), new.get('lon')) != (self.places[pid].get('lat'), self.places[pid].get('lon'))
         if moved and not pinsrc: return _res('update', 'refused', pid, dry, reason='pin', errors=['a moved map point needs its source (pinsrc)'])
-        if new == self.places[pid] and not pinsrc: return _res('update', 'unchanged', pid, dry)
+        if storysrc and not new.get('story'): return _res('update', 'refused', pid, dry, reason='story', errors=['the place has no story to give a source'])
+        if new == self.places[pid] and not pinsrc and not storysrc: return _res('update', 'unchanged', pid, dry)
         errs = self.check_place(new)
         art = _norm(new.get('imgwiki'))
         other = sorted(x for x in self.by_article.get(art, []) if x != pid)
@@ -354,6 +356,10 @@ class Places:
             self._promote_used(new); self._write(pid, new); self._record_area(self.places[pid], area, old_sp)
             if pinsrc:
                 import place_inputs; pi = place_inputs.PlaceInputs(self.root); pi.set_pin(pid, pinsrc, new.get('lat'), new.get('lon')); pi.commit()
+            if storysrc:
+                import place_inputs; pi = place_inputs.PlaceInputs(self.root)
+                if not pi.set_story_from(pid, new.get('imgwiki')): return _res('update', 'refused', pid, dry, reason='story', errors=['the place has no article to name as the source of its story'])
+                pi.commit()
         return _res('update', 'updated', pid, dry)
 
     # --- delete

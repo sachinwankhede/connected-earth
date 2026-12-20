@@ -154,6 +154,14 @@ class Add(Base):
 
 
 class Update(Base):
+    def test_a_story_source_is_recorded_from_the_places_own_article(self):
+        # #1898: `storysrc` records the place's Wikipedia article and the day as the source of its story; a place with no story is refused
+        r = self.pl.update('p1', {'storysrc': 'yes'}); self.assertEqual((r['status'], r['reason']), ('refused', 'story'))
+        e = json.load(open(self.pl.path('p1'))); e.update(story='A story.', matters='Why.'); json.dump(e, open(self.pl.path('p1'), 'w')); self.pl = P.Places(self.d)   # stories enter only through the pipeline, never through update
+        r = self.pl.update('p1', {'storysrc': 'yes'}); self.assertEqual(r['status'], 'updated')
+        import place_inputs; st = place_inputs.PlaceInputs(self.d).recs['p1']['story']['from']; self.assertEqual(st['src'], 'https://en.wikipedia.org/wiki/Park_One_Image')
+        r = self.pl.update('p1', {'storysrc': 'yes'}, dry=True); self.assertEqual(r['status'], 'updated')
+
     def test_a_change_is_checked_as_it_would_be_afterwards(self):
         self.assertEqual(self.pl.update('p1', {'blurb': 'New blurb'})['status'], 'updated'); self.assertEqual(json.load(open(self.pl.path('p1')))['blurb'], 'New blurb')
         self.assertEqual(self.pl.update('p1', {'blurb': 'New blurb'})['status'], 'unchanged')
