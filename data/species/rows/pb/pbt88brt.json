@@ -37,5 +37,9 @@
   "title": "Red fox",
   "rev": 1391926184,
   "at": "2026-12-20"
+ },
+ "tlFrom": {
+  "rule": "carnivore-wording",
+  "at": "2026-12-20"
  }
 }

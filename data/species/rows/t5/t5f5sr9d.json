@@ -37,5 +37,9 @@
   "title": "Crotalus horridus",
   "rev": 1388659959,
   "at": "2026-12-20"
+ },
+ "tlFrom": {
+  "rule": "legacy",
+  "at": "2026-12-20"
  }
 }

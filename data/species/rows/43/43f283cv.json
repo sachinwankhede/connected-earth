@@ -37,5 +37,9 @@
   "title": "Pseudoedophrys",
   "rev": 1195161792,
   "at": "2026-12-20"
+ },
+ "tlFrom": {
+  "rule": "legacy",
+  "at": "2026-12-20"
  }
 }

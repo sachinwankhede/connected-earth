@@ -36,5 +36,9 @@
   "title": "Florida panther",
   "rev": 1389440067,
   "at": "2026-12-20"
+ },
+ "tlFrom": {
+  "rule": "legacy",
+  "at": "2026-12-20"
  }
 }

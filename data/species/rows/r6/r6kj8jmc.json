@@ -38,5 +38,9 @@
   "src": "wikidata",
   "at": "2026-12-19",
   "id": "Q194526"
+ },
+ "tlFrom": {
+  "rule": "set-by-person",
+  "at": "2026-12-20"
  }
 }

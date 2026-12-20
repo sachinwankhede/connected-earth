@@ -37,5 +37,9 @@
   "title": "Blakiston's fish owl",
   "rev": 1389411025,
   "at": "2026-12-20"
+ },
+ "tlFrom": {
+  "rule": "legacy",
+  "at": "2026-12-20"
  }
 }

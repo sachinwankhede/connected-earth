@@ -37,5 +37,9 @@
   "title": "Howler monkey",
   "rev": 1384682677,
   "at": "2026-12-20"
+ },
+ "tlFrom": {
+  "rule": "legacy",
+  "at": "2026-12-20"
  }
 }

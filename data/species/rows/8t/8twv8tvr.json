@@ -38,5 +38,9 @@
   "title": "Ascophyllum",
   "rev": 1374663903,
   "at": "2026-12-20"
+ },
+ "tlFrom": {
+  "rule": "legacy",
+  "at": "2026-12-20"
  }
 }

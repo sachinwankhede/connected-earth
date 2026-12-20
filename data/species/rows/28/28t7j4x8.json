@@ -36,5 +36,9 @@
   "title": "Brook trout",
   "rev": 1384498994,
   "at": "2026-12-20"
+ },
+ "tlFrom": {
+  "rule": "legacy",
+  "at": "2026-12-20"
  }
 }

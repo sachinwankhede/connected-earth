@@ -35,5 +35,9 @@
   "title": "Sceloporus becki",
   "rev": 1390130591,
   "at": "2026-12-20"
+ },
+ "tlFrom": {
+  "rule": "legacy",
+  "at": "2026-12-20"
  }
 }
