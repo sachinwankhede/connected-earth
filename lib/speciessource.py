@@ -55,6 +55,7 @@ def row_errors(root):
         if nf is not None:   # where the name is shown (#1799): a day and what makes its link (src, id; the link is built by lib/sourcelinks.name_link, #1852)
             nid = r.get('sid') or os.path.basename(f)[:-5]; norm = lambda t: ' '.join((t or '').replace('_', ' ').split()).lower()
             import sourcelinks
+            if isinstance(nf, dict) and 'link' in nf: errs.append('%s: nameFrom stores a link; the link is built from the ids (src, id), not stored (#1852)' % nid)
             if not isinstance(nf, dict) or not str(sourcelinks.name_link(r) or '').startswith('https://') or not re.match(r'^\d{4}-\d\d-\d\d$', str(nf.get('at'))): errs.append('%s: nameFrom needs a day and ids that make a link (src, and the Wikidata or GBIF id; #1852)' % nid)
         a = r.get('aboutFrom')
         if a is None:   # a sentence read from a stamped page must say where it came from; the species job step `recheck.py fill` sets it (#1813)
