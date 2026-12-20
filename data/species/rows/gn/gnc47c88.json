@@ -31,8 +31,8 @@
  },
  "nameFrom": {
   "src": "gbif",
-  "link": "https://www.gbif.org/species/5414398",
-  "at": "2026-12-19"
+  "at": "2026-12-19",
+  "id": "5414398"
  },
  "aboutFrom": {
   "title": "Spigelia marilandica",

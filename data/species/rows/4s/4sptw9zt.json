@@ -31,8 +31,8 @@
  },
  "nameFrom": {
   "src": "gbif",
-  "link": "https://www.gbif.org/species/3169121",
-  "at": "2026-12-19"
+  "at": "2026-12-19",
+  "id": "3169121"
  },
  "aboutFrom": {
   "title": "Euonymus atropurpureus",

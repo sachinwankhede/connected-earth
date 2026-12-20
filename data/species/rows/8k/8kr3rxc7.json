@@ -30,8 +30,8 @@
  },
  "nameFrom": {
   "src": "gbif",
-  "link": "https://www.gbif.org/species/2435035",
-  "at": "2026-12-19"
+  "at": "2026-12-19",
+  "id": "2435035"
  },
  "aboutFrom": {
   "title": "Felis catus",

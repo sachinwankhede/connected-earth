@@ -30,8 +30,8 @@
  },
  "nameFrom": {
   "src": "gbif",
-  "link": "https://www.gbif.org/species/1312356",
-  "at": "2026-12-19"
+  "at": "2026-12-19",
+  "id": "1312356"
  },
  "aboutFrom": {
   "title": "Dasymutilla occidentalis",

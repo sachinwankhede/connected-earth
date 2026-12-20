@@ -30,8 +30,8 @@
  },
  "nameFrom": {
   "src": "gbif",
-  "link": "https://www.gbif.org/species/2984463",
-  "at": "2026-12-19"
+  "at": "2026-12-19",
+  "id": "2984463"
  },
  "aboutFrom": {
   "title": "Laportea canadensis",
