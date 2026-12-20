@@ -5022,8 +5022,8 @@
 "built": "2026-11-16T09:42:09.818680+00:00",
 "checkedAt": "2026-11-16T09:42:09.818680+00:00",
 "inputs": {
-"lat": 39.4937,
-"lon": -76.5072,
+"lat": 39.5121,
+"lon": -76.5133,
 "name": "Gunpowder Falls State Park"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -5202,8 +5202,8 @@
 "built": "2026-11-16T09:42:09.818711+00:00",
 "checkedAt": "2026-11-16T09:42:09.818711+00:00",
 "inputs": {
-"lat": 38.9844,
-"lon": -75.9105,
+"lat": 38.9897,
+"lon": -75.921,
 "name": "Tuckahoe Sp"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -5479,8 +5479,8 @@
 "built": "2026-11-16T09:42:09.818760+00:00",
 "checkedAt": "2026-11-16T09:42:09.818760+00:00",
 "inputs": {
-"lat": 45.4364,
-"lon": -67.4652,
+"lat": 45.4342,
+"lon": -67.479,
 "name": "Spednic Saint Croix International Waterway"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -7836,8 +7836,8 @@
 "built": "2026-11-16T09:42:09.819161+00:00",
 "checkedAt": "2026-11-16T09:42:09.819161+00:00",
 "inputs": {
-"lat": 43.0402,
-"lon": -71.1044,
+"lat": 43.0283,
+"lon": -71.1001,
 "name": "Manchester-Portsmouth RR Bed"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -8257,8 +8257,8 @@
 "built": "2026-11-16T09:42:09.819238+00:00",
 "checkedAt": "2026-11-16T09:42:09.819238+00:00",
 "inputs": {
-"lat": 41.1575,
-"lon": -74.463,
+"lat": 41.1686,
+"lon": -74.4515,
 "name": "Wawayanda State Park"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -15549,8 +15549,8 @@
 "built": "2026-12-16T20:13:05.712323+00:00",
 "checkedAt": "2026-12-16T20:13:05.712323+00:00",
 "inputs": {
-"lat": 42.7,
-"lon": 0.0,
+"lat": 42.7014,
+"lon": 0.0131,
 "name": "Pyrénées - Mont Perdu"
 },
 "licence": "ODbL 1.0",
@@ -15848,8 +15848,8 @@
 "built": "2026-12-16T20:13:05.712323+00:00",
 "checkedAt": "2026-12-16T20:13:05.712323+00:00",
 "inputs": {
-"lat": 27.7,
-"lon": -114.0,
+"lat": 27.6602,
+"lon": -114.0029,
 "name": "Whale Sanctuary of El Vizcaíno"
 },
 "licence": "ODbL 1.0",
@@ -16008,8 +16008,8 @@
 "built": "2026-11-16T09:42:09.820497+00:00",
 "checkedAt": "2026-11-16T09:42:09.820497+00:00",
 "inputs": {
-"lat": 45.7099,
-"lon": -87.8847,
+"lat": 45.7183,
+"lon": -87.8648,
 "name": "Menominee River State Park and Recreation Area"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -16080,8 +16080,8 @@
 "built": "2026-11-16T09:42:09.820509+00:00",
 "checkedAt": "2026-11-16T09:42:09.820509+00:00",
 "inputs": {
-"lat": 45.8115,
-"lon": -88.3523,
+"lat": 45.8084,
+"lon": -88.371,
 "name": "Pine-Popple Wild Rivers"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -16261,8 +16261,8 @@
 "built": "2026-11-16T09:42:09.820549+00:00",
 "checkedAt": "2026-11-16T09:42:09.820549+00:00",
 "inputs": {
-"lat": 38.4381,
-"lon": -79.9442,
+"lat": 38.4407,
+"lon": -79.9585,
 "name": "Cass Scenic Railroad State Park"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -16972,8 +16972,8 @@
 "built": "2026-12-08T03:15:57.943721+00:00",
 "checkedAt": "2026-12-08T03:15:57.943721+00:00",
 "inputs": {
-"lat": 11.3,
-"lon": -16.0,
+"lat": 11.319,
+"lon": -16.0271,
 "name": "Bijagós Archipelago Biosphere Reserve"
 },
 "licence": "ODbL 1.0",
@@ -17271,8 +17271,8 @@
 "built": "2026-12-08T03:15:57.943721+00:00",
 "checkedAt": "2026-12-08T03:15:57.943721+00:00",
 "inputs": {
-"lat": -20.0,
-"lon": -61.0,
+"lat": -20.0064,
+"lon": -60.988,
 "name": "Defensores del Chaco National Park"
 },
 "licence": "ODbL 1.0",
@@ -17453,8 +17453,8 @@
 "built": "2026-11-16T09:42:09.820705+00:00",
 "checkedAt": "2026-12-19",
 "inputs": {
-"lat": 8.7,
-"lon": 0.8,
+"lat": 8.7165,
+"lon": 0.7796,
 "name": "Fazao-Malfakassa National Park"
 },
 "licence": "ODbL 1.0",
