@@ -125,9 +125,25 @@ class FillNameFrom(unittest.TestCase):   # #1799
         RT.w(d, 'data/audit/name_recheck.json', {'a1': {'name': 'Bastard oak', 'page': 'Quercus sinuata', 'at': '2026-12-18'}, 'zz': {'name': 'Gone', 'page': 'Nowhere', 'at': '2026-12-18'}}, indent=0)
         get = lambda url: {'query': {'redirects': [{'from': 'Bastard oak', 'to': 'Quercus sinuata'}]}}
         n0, left = rc.fill_name_from(d, get, '2026-12-19', 0, True); self.assertNotIn('nameFrom', species.table(d)['a1'])   # a dry run writes nothing
-        n, left = rc.fill_name_from(d, get, '2026-12-19', 0, False); self.assertEqual(species.table(d)['a1']['nameFrom'], {'src': 'wikipedia-redirect', 'link': 'https://en.wikipedia.org/w/index.php?title=Bastard_oak&redirect=no', 'at': '2026-12-19'})
+        n, left = rc.fill_name_from(d, get, '2026-12-19', 0, False); self.assertEqual(species.table(d)['a1']['nameFrom'], {'src': 'wikipedia-redirect', 'at': '2026-12-19'})   # no link stored: built from the name (#1852)
         self.assertEqual(rc.fill_name_from(d, get, '2026-12-20', 0, False)[0], 0)   # recorded once: not again
         import rows as rowlib; w = rowlib.Rows(d); w.update('a1', {'name': 'Other oak'}); self.assertNotIn('nameFrom', species.table(d)['a1'])   # a new name loses the old name's source
+
+class NameLinks(unittest.TestCase):   # #1852
+    def test_the_link_is_built_from_the_ids_and_not_stored(self):
+        import tempfile, rows_test as RT, species, sourcelinks as sl
+        d = tempfile.mkdtemp(); RT.build(d)
+        nfs = {'a1': ('Selfheal', 'Prunella vulgaris', {'src': 'wikidata', 'link': 'https://www.wikidata.org/wiki/Q158469', 'at': '2026-12-18'}),
+               'b2': ('Southern elephant seal', 'Southern elephant seal', {'src': 'wikipedia-title', 'link': 'https://en.wikipedia.org/wiki/Southern_elephant_seal', 'at': '2026-12-18'}),
+               'c3': ('Giant sequoia', 'Sequoiadendron giganteum', {'src': 'wikipedia-redirect', 'link': 'https://en.wikipedia.org/w/index.php?title=Giant_sequoia&redirect=no', 'at': '2026-12-18'}),
+               'd4': ('Mint', 'Pycnanthemum tenuifolium', {'src': 'gbif', 'link': 'https://www.gbif.org/species/2927347', 'at': '2026-12-18'})}
+        for sid, (name, wiki, nf) in nfs.items(): RT.w(d, 'data/species/rows/%s/%s.json' % (sid, sid), dict(RT.row(sid, name, wiki, latin=wiki, nameFrom=nf)), indent=1)
+        c0, h0 = rc.drop_name_links(d, True); self.assertEqual((c0, h0), (4, [])); self.assertIn('link', species.table(d)['a1']['nameFrom'])   # a dry run writes nothing
+        c, h = rc.drop_name_links(d, False); t = species.table(d)
+        self.assertEqual(t['a1']['nameFrom'], {'src': 'wikidata', 'at': '2026-12-18', 'id': 'Q158469'}); self.assertEqual(t['b2']['nameFrom'], {'src': 'wikipedia-title', 'at': '2026-12-18'})
+        for sid, (name, wiki, nf) in nfs.items(): self.assertEqual(sl.name_link(t[sid]).split('?')[0].split('%27')[0].lower(), nf['link'].split('?')[0].lower())   # the same page as the stored link
+        self.assertEqual(sl.name_link(t['d4']), 'https://www.gbif.org/species/2927347'); self.assertEqual(rc.drop_name_links(d, False)[0], 0)
+        import rows as rowlib; w = rowlib.Rows(d); w.update('a1', {'nameFrom': {'src': 'wikidata', 'link': 'https://www.wikidata.org/wiki/Q1', 'at': '2026-12-19'}}); self.assertEqual(species.table(d)['a1']['nameFrom']['id'], 'Q1')   # the door stores no link
 
 class RefreshAbout(unittest.TestCase):   # #1802 stage 4
     def test_a_sentence_with_no_source_is_read_again_and_recorded(self):
