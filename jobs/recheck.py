@@ -352,6 +352,30 @@ def rename_unsourced(root, get, today, limit=0, dry=True):
         changed.append((sid, name, t))
     return changed, held
 
+def names_by_latin(root, ask, today, limit=0, dry=True):
+    """The last unsourced species names (#1886; owner 20 Dec: a common name may be lost). 1. Wikidata's item for the row's STORED Latin name (P225; the Wikipedia page may be titled by a newer name) lists the name (English label, alias or P1843): the row keeps its name and records that item. 2. Otherwise the name becomes the stored Latin name, shown by the GBIF species record the row already has (`tax.key`); the old name stays findable in search. A clash with another row's name is held.
+    ask(SPARQL text) -> bindings or None. Returns (changed [(sid, old, new, src)], held {sid: (name, reason)})."""
+    import rows as rowlib, conservation as cv
+    w = rowlib.Rows(root); listed = unsourced_names(root, w.tab); ids = sorted(listed)[:limit] if limit else sorted(listed)
+    norm = lambda t: ' '.join((t or '').replace('_', ' ').split()).lower(); latin = {x: (w.tab[x].get('latin') or '').strip() for x in ids}; have = {}
+    names = sorted({v for v in latin.values() if v})
+    if names:
+        vals = ' '.join('"%s"' % n.replace('\\', '').replace('"', '') for n in names)
+        got = ask('SELECT ?n ?i ?a WHERE { VALUES ?n { %s } ?i wdt:P225 ?n . { ?i rdfs:label ?a } UNION { ?i skos:altLabel ?a } UNION { ?i wdt:P1843 ?a } FILTER(LANG(?a) = "en") }' % vals) or []
+        for r in got: have.setdefault((norm(r['n']['value']), r['i']['value'].rsplit('/', 1)[-1]), set()).add(norm(r['a']['value']))
+    changed = []; held = {}
+    for sid in ids:
+        r = w.tab[sid]; name = r['name']; lat = latin[sid]; key = (r.get('tax') or {}).get('key')
+        if not lat: held[sid] = (name, 'no-latin'); continue
+        q = next((i for (n, i), v in sorted(have.items()) if n == norm(lat) and norm(name) in v), None)
+        if q: ch = {'nameFrom': {'src': 'wikidata', 'id': q, 'at': today}}; new = name; src = 'wikidata ' + q
+        elif key: ch = {'name': lat, 'nameFrom': {'src': 'gbif', 'id': str(key), 'at': today}}; new = lat; src = 'gbif %s' % key
+        else: held[sid] = (name, 'no-gbif-key'); continue
+        res = w.update(sid, ch, dry=dry)
+        if (res or {}).get('status') == 'refused': held[sid] = (name, 'refused: ' + str(((res or {}).get('errors') or [''])[0])[:90]); continue
+        changed.append((sid, name, new, src))
+    return changed, held
+
 def main(argv):
     args = [a for a in argv if not a.startswith('--')]; dry = '--dry' in argv
     mx = int(argv[argv.index('--max') + 1]) if '--max' in argv else 0; mode = args[0] if args else ''
@@ -378,6 +402,12 @@ def main(argv):
         import wm; ch, held = rename_unsourced(root, wm.get, today, mx, dry); by = {}
         for v in held.values(): by[v[1]] = by.get(v[1], 0) + 1
         print('unsourced names%s: %d renamed or sourced from the page title (%d renamed), %d held (%s)' % (' (dry run, nothing written)' if dry else '', len(ch), sum(1 for c in ch if c[1] != c[2]), len(held), ', '.join('%d %s' % (n, k) for k, n in sorted(by.items())) or 'none'))
+        for c in ch: print('  change', *c)
+        for k, v in sorted(held.items()): print('  held', k, *v)
+        return 0
+    elif mode == 'namelatin':
+        import conservation as cv; ch, held = names_by_latin(root, lambda q: cv.sparql(q), today, mx, dry)
+        print('last unsourced names%s: %d changed (%d keep their name, %d take the Latin name), %d held' % (' (dry run, nothing written)' if dry else '', len(ch), sum(1 for c in ch if c[3].startswith('wikidata')), sum(1 for c in ch if c[3].startswith('gbif')), len(held)))
         for c in ch: print('  change', *c)
         for k, v in sorted(held.items()): print('  held', k, *v)
         return 0
