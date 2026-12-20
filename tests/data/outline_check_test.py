@@ -46,3 +46,12 @@ def test_refuses_a_unit_that_is_not_the_place():
     assert not oc.refuses('Loess Hills', 'Loess Hills State Forest')   # no kind on the place: the name decides
     assert not oc.refuses('Nyungwe Forest National Park', 'Nyungwe National Park') and oc.kind('Petrified Forest National Park') == 'park'   # the forest is part of the name (8 Dec)
     assert oc.refuses('Sequoia National Park', 'Sequoia National Forest') and oc.kind('Arapaho National Forest') == 'forest'
+
+
+def test_overlapping_rings_are_one_shape_and_a_reversed_ring_is_a_hole():
+    """#1911: PAD-US parcels of one unit overlap; the inside test reads them as one shape (nonzero winding), and a ring wound the other way is a hole."""
+    a = [0, 0, 0, 2, 2, 2, 2, 0, 0, 0]; b = [1, 1, 1, 3, 3, 3, 3, 1, 1, 1]   # two overlapping squares, same direction
+    assert oc.inside(1.5, 1.5, [a, b]) and oc.inside(0.5, 0.5, [a, b]) and oc.inside(2.5, 2.5, [a, b]) and not oc.inside(3.5, 3.5, [a, b])
+    assert oc.inside(1.5, 1.5, [a, a])   # a ring stored twice does not cancel
+    hole = [0.5, 0.5, 1.5, 0.5, 1.5, 1.5, 0.5, 1.5, 0.5, 0.5]   # the other direction: a hole
+    assert not oc.inside(1, 1, [a, hole]) and oc.inside(1.8, 1.8, [a, hole])

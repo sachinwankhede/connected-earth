@@ -2,8 +2,8 @@
 """outline_check.py: places whose own point lies outside their own outline (#977, docs/DATA-AUDIT.md, step 6).
 
 outside(root, km) -> [(distance in km, place id), ...] for every place with an outline and a point where the point is not inside the outline
-and is more than `km` kilometres from its nearest edge, farthest first. A point inside any ring counts as inside (rings are not told apart from holes: a
-park outline is drawn as its parts). Read only; the validator turns the list into an error or a warning (build/validate_data.py, OUTSIDE_IS_ERROR)."""
+and is more than `km` kilometres from its nearest edge, farthest first. A point inside the outline by the nonzero winding rule counts as inside (a ring wound the other way is a hole; a
+park outline is drawn as its parts, which may overlap). Read only; the validator turns the list into an error or a warning (build/validate_data.py, OUTSIDE_IS_ERROR)."""
 import glob, json, math, os, re, sys, unicodedata
 
 def kind(name):
@@ -27,15 +27,16 @@ def toks(s):
     return {w for w in re.findall(r'[a-z]+', unicodedata.normalize('NFKD', s or '').encode('ascii', 'ignore').decode().lower().replace("'s", 's')) if w not in STOP and len(w) > 2}
 
 def inside(x, y, rings):
-    ins = False
+    """True when (x, y) lies inside the outline by the nonzero winding rule (#1911). Rings that overlap with the same direction (PAD-US rows of one unit: fee and easement parcels, or one ring stored twice) count as one shape; a ring wound the other way inside another is a hole. The even-odd rule read both an overlap and a repeated ring as a hole."""
+    w = 0
     for r in rings:
         pts = [(r[i], r[i + 1]) for i in range(0, len(r) - 1, 2)]
         j = len(pts) - 1
         for i in range(len(pts)):
             (xi, yi), (xj, yj) = pts[i], pts[j]
-            if (yi > y) != (yj > y) and x < (xj - xi) * (y - yi) / (yj - yi) + xi: ins = not ins
+            if (yj <= y) != (yi <= y) and x < xj + (y - yj) / (yi - yj) * (xi - xj): w += 1 if yi > yj else -1
             j = i
-    return ins
+    return w != 0
 
 def _seg(px, py, ax, ay, bx, by):
     k = math.cos(math.radians(py)); ax, bx, px = ax * k, bx * k, px * k
