@@ -52,10 +52,10 @@ def row_errors(root):
     for f in sorted(glob.glob(os.path.join(root, 'data', 'species', 'rows', '*', '*.json'))):
         with open(f, encoding='utf-8') as h: r = json.load(h)
         nf = r.get('nameFrom')
-        if nf is not None:   # where the name is shown (#1799): a followable link and a day; a name taken from the page title must be the row's own page title
+        if nf is not None:   # where the name is shown (#1799): a day and what makes its link (src, id; the link is built by lib/sourcelinks.name_link, #1852)
             nid = r.get('sid') or os.path.basename(f)[:-5]; norm = lambda t: ' '.join((t or '').replace('_', ' ').split()).lower()
-            if not isinstance(nf, dict) or not str(nf.get('link') or '').startswith('https://') or not re.match(r'^\d{4}-\d\d-\d\d$', str(nf.get('at'))): errs.append('%s: nameFrom needs a link and a day' % nid)
-            elif nf.get('src') == 'wikipedia-title' and norm(r.get('name')) != norm(urllib.parse.unquote(nf['link'].rsplit('/', 1)[-1])): errs.append('%s: nameFrom says the name is a Wikipedia page title, but the name is %r and the page in the link is %r' % (nid, r.get('name'), urllib.parse.unquote(nf['link'].rsplit('/', 1)[-1])))   # the page the row's `wiki` resolves to after redirects (Common grape vine -> Vitis vinifera) is the title the job read; the link names it
+            import sourcelinks
+            if not isinstance(nf, dict) or not str(sourcelinks.name_link(r) or '').startswith('https://') or not re.match(r'^\d{4}-\d\d-\d\d$', str(nf.get('at'))): errs.append('%s: nameFrom needs a day and ids that make a link (src, and the Wikidata or GBIF id; #1852)' % nid)
         a = r.get('aboutFrom')
         if a is None:   # a sentence read from a stamped page must say where it came from; the species job step `recheck.py fill` sets it (#1813)
             st = stamps.get(r.get('wiki')) or {}

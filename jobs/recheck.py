@@ -144,6 +144,20 @@ def refresh_about(root, get, today, limit=0, dry=True, rows=None):
     if stamps and not dry: ss.stamp_many(root, stamps, today)
     return changed, held
 
+def drop_name_links(root, dry=True, rows=None):
+    """Takes the stored `link` out of every row's `nameFrom` (#1852): the link is built from the ids (lib/sourcelinks.name_link). A row whose record could not make the same link is left as it is and listed. Returns (changed, held [sid])."""
+    import rows as rowlib, sourcelinks
+    writer = None if rows is not None else rowlib.Rows(root)
+    rows = writer.tab if rows is None else rows; changed = 0; held = []
+    for sid, r in sorted(rows.items()):
+        nf = r.get('nameFrom')
+        if not isinstance(nf, dict) or 'link' not in nf: continue
+        new = sourcelinks.compact_name_from(nf)
+        if sourcelinks.name_link(dict(r, nameFrom=new)) is None: held.append(sid); continue
+        changed += 1
+        if not dry and writer: writer.update(sid, {'nameFrom': new})
+    return changed, held
+
 def fill_tax(root, dry=True, rows=None, tax=None):
     """Makes each species row's `tax` equal to `tax` {sid: match} (the taxonomy job's result; #1802; no network): sets it, and clears one that is gone. Returns (changed, taxon rows with no match)."""
     import rows as rowlib
@@ -316,6 +330,11 @@ def main(argv):
         for v in held.values(): by[v[1]] = by.get(v[1], 0) + 1
         print('sentences without a source%s: %d read again and recorded, %d held (%s)' % (' (dry run, nothing written)' if dry else '', len(ch), len(held), ', '.join('%s %d' % kv for kv in sorted(by.items()))))
         for k, v in sorted(held.items()): print('  held', k, *v)
+        return 0
+    elif mode == 'namelinkdrop':
+        n, held = drop_name_links(root, dry); print('stored name links%s: %d taken out, %d held (no id to build the link from)' % (' (dry run, nothing written)' if dry else '', n, len(held)))
+        for k in held: print('  held', k)
+        return 0
     elif mode == 'fill':
         c, n, e = fill_about_from(root, dry); print('about source in rows%s: %d rows set, %d with no revision yet, %d with no sentence' % (' (dry run, nothing written)' if dry else '', c, n, e)); return 0
     elif mode == 'retirecons':
