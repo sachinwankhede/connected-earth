@@ -182,6 +182,23 @@ class RenameUnsourced(unittest.TestCase):   # #1799
         w = rowlib.Rows(d); w.update('a1', {'name': 'Sinuate oak'}); w.update('a1', {'name': 'Sinuate oak'}); w.update('a1', {'name': 'SINUATE OAK'})
         self.assertEqual(json.load(open(os.path.join(d, 'data/species/search_vocabulary.json')))['also_called'], {'a1': ['Bastard oak']})   # once, and a change of case adds nothing
 
+class ConsById(unittest.TestCase):   # #1802 stage 4: asked by the recorded Wikidata item
+    def test_same_changed_none_and_conflict(self):
+        r = lambda **k: rc.recheck_cons_by_id('.', lambda ids: GOT, '2026-12-19', 0, True, crows(**k))[0]
+        GOT = [bind('x', 'Q211005', 'Q1'), bind('x', 'Q719675', 'Q2')]
+        c = r(a1={'c': 'LC', 'q': 'Q1'}, b1={'c': 'VU', 'q': 'Q2'}); self.assertEqual((c['same'], c['changed']), (1, 1))
+        GOT = [bind('x', 'Q11394', 'Q1'), bind('x', 'Q211005', 'Q1')]
+        c = r(a1={'c': 'LC', 'q': 'Q1'}, b1={'c': 'VU', 'q': 'Q2'}); self.assertEqual((c['conflict'], c['no status']), (1, 1))
+    def test_live_writes_same_and_changed_only(self):
+        import tempfile, rows_test as RT, species
+        d = tempfile.mkdtemp(); RT.build(d)
+        RT.w(d, 'data/species/rows/a1/a1.json', dict(RT.row('a1', 'Aardwolf', 'Aardwolf', latin='Proteles cristatus', tl=3), cons={'c': 'NT', 'q': 'Q1'}), indent=1)
+        RT.w(d, 'data/species/rows/b1/b1.json', dict(RT.row('b1', 'Serviceberry', 'Amelanchier', latin='Amelanchier alnifolia', tl=1), cons={'c': 'LC', 'q': 'Q2'}), indent=1)
+        c, _ = rc.recheck_cons_by_id(d, lambda ids: [bind('x', 'Q11394', 'Q1')], '2026-12-19', 0, False)
+        t = species.table(d); self.assertEqual(t['a1']['cons'], {'c': 'EN', 'q': 'Q1', 'at': '2026-12-19'}); self.assertNotIn('at', t['b1']['cons'])
+    def test_no_answer_changes_nothing(self):
+        c, _ = rc.recheck_cons_by_id('.', lambda ids: None, '2026-12-19', 0, False, crows(a1={'c': 'LC', 'q': 'Q1'})); self.assertEqual(c['no answer'], 1)
+
 class RetireConservation(unittest.TestCase):   # #1802 stage 3b
     def _root(self, row_cons, asked=('abc',)):
         import tempfile
