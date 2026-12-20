@@ -53,6 +53,7 @@ class RowSource(unittest.TestCase):
         self.assertEqual(len(ss.row_errors(self._root(dict(r, nameFrom={'src': 'wikidata', 'at': '2026-12-19'})))), 1)   # a Wikidata record with no item makes no link
         self.assertEqual(len(ss.row_errors(self._root(dict(r, nameFrom={'src': 'gbif', 'id': 'abc', 'at': '2026-12-19'})))), 1)   # a GBIF key is a number
         self.assertEqual(len(ss.row_errors(self._root(dict(r, nameFrom=dict(r['nameFrom'], at='today'))))), 1)
+        self.assertEqual(len(ss.row_errors(self._root(dict(r, nameFrom=dict(r['nameFrom'], link='https://en.wikipedia.org/wiki/Aardwolf'))))), 1)   # a stored link is refused: it is built from the ids (#1852)
         self.assertEqual(ss.name_unsourced(self._root({'sid': 'abc', 'sk': 'taxon', 'name': 'Aardwolf'})), 1)
         self.assertEqual(ss.name_unsourced(self._root(dict(r, sk='taxon'))), 0)
 
