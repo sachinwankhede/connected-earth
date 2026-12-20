@@ -111,7 +111,7 @@ def fill_about_from(root, dry=True, rows=None):
 
 def refresh_about(root, get, today, limit=0, dry=True, rows=None):
     """A species row has a sentence but no `aboutFrom` because its page has no recorded revision: the sentence was stored before sources were recorded, or the page's introduction has changed since (#1802 stage 4).
-    The page is read again; its current first sentences (as jobs/about.py reads them, same filter) replace the row's `about` together with `aboutFrom` {title, rev, at}, and the revision is stamped. A page that is missing, not an
+    The page is read again; its current first sentences (as jobs/about.py reads them, cleaned and filtered as the build does: `species.clean`, `NOT_ABOUT`) replace the row's `about` together with `aboutFrom` {title, rev, at}, and the revision is stamped. A page that is missing, not an
     article about the species or has no usable sentence is NOT changed: it is returned in `held` with the reason. Returns (changed [(sid, title)], held {sid: (title, reason)})."""
     import rows as rowlib, species
     writer = None if rows is not None else rowlib.Rows(root)
@@ -134,7 +134,7 @@ def refresh_about(root, get, today, limit=0, dry=True, rows=None):
             while y in redir and redir[y] != y: y = redir[y]
             p = pages.get(y)
             if not p or 'missing' in p: held[sid] = (r['wiki'], 'no-page'); continue
-            text = _norm(p.get('extract')); rev = ((p.get('revisions') or [{}])[0]).get('revid')
+            text = species.clean(p.get('extract')); rev = ((p.get('revisions') or [{}])[0]).get('revid')
             if not isinstance(rev, int): held[sid] = (r['wiki'], 'no-answer'); continue
             if len(text) <= 30 or species.NOT_ABOUT.search(text): held[sid] = (r['wiki'], 'not-an-article'); continue
             changed.append((sid, r['wiki'])); stamps[r['wiki']] = rev
