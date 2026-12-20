@@ -151,7 +151,7 @@ class RefreshAbout(unittest.TestCase):   # #1802 stage 4
         d = tempfile.mkdtemp(); RT.build(d)
         RT.w(d, 'data/species/rows/a1/a1.json', dict(RT.row('a1', 'Calla', 'Calla', sk='group', latin='Calla', about='Old sentence.')), indent=1)
         RT.w(d, 'data/species/rows/b2/b2.json', dict(RT.row('b2', 'Gone', 'Gone page', latin='Gone page', about='Another old sentence.')), indent=1)
-        get = lambda url: {'query': {'pages': {'1': {'title': 'Calla', 'extract': 'Calla is a genus of flowering plants in the family Araceae.', 'revisions': [{'revid': 77}]}, '2': {'title': 'Gone page', 'missing': ''}}}}
+        get = lambda url: {'query': {'pages': {'1': {'title': 'Calla', 'extract': 'Calla (Latin name or old name) is a genus of flowering plants in the family Araceae.', 'revisions': [{'revid': 77}]}, '2': {'title': 'Gone page', 'missing': ''}}}}
         c0, h0 = rc.refresh_about(d, get, '2026-12-19', 0, True); self.assertEqual(species.table(d)['a1']['about'], 'Old sentence.')   # a dry run writes nothing
         ch, held = rc.refresh_about(d, get, '2026-12-19', 0, False); r = species.table(d)['a1']
         self.assertEqual(r['about'], 'Calla is a genus of flowering plants in the family Araceae.'); self.assertEqual(r['aboutFrom'], {'title': 'Calla', 'rev': 77, 'at': '2026-12-19'})
