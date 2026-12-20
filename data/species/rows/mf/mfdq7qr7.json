@@ -1,6 +1,6 @@
 {
  "latin": "Atta cephalotes",
- "name": "Leafcutter ants",
+ "name": "Atta cephalotes",
  "tl": 2,
  "wiki": "Atta cephalotes",
  "desc": "Carry leaf fragments to underground gardens of fungus, which they eat.",
@@ -32,5 +32,9 @@
  "cons": {
   "none": true,
   "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "wikipedia-title",
+  "at": "2026-12-20"
  }
 }
