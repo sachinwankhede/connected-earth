@@ -7,7 +7,7 @@ import json, os, urllib.parse
 
 ABOUT_UNSTAMPED_LIMIT = 326   # titles in about.json (species and place names) with no revision recorded (18 Dec, #1662): a ratchet, lowered as the re-check job (#1792) records them; a new sentence always has one
 NAME_UNSOURCED_LIMIT = 26   # species rows (taxa) with a name and no `nameFrom` (19 Dec, #1802 stage 4): the same ratchet; the name-source job (jobs/recheck.py namefrom) sets it for each row and the limit goes to 0 when it has run
-CONSERVATION_UNDATED_LIMIT = 12   # conservation entries with no `at` (18 Dec, #1662): the same ratchet
+CONSERVATION_UNDATED_LIMIT = 0   # conservation entries with no `at` (18 Dec, #1662): the same ratchet
 
 def path(root): return os.path.join(root, 'data', 'species', 'about_source.json')
 
