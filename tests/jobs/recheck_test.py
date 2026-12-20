@@ -169,7 +169,7 @@ class RenameUnsourced(unittest.TestCase):   # #1799
         get = lambda url: {'query': {'pages': {str(i): {'title': t} for i, t in enumerate(('Quercus sinuata', 'Pandanus', 'Aus cus'))}}}
         mine = lambda dd: {k: v for k, v in dd.items() if k in ('a1', 'b1', 'c1')}
         ch, held = rc.rename_unsourced(d, get, '2026-12-19', 0, True)
-        self.assertEqual([c for c in ch if c[0] in ('a1', 'b1', 'c1')], [('a1', 'Wild oak', 'Quercus sinuata'), ('b1', 'Screw pines', 'Screw pines (now a group row)')]); self.assertEqual(mine(held), {'c1': ('Odd name', 'other-title')}); self.assertEqual(species.table(d)['b1']['sk'], 'taxon')   # a dry run writes nothing
+        self.assertEqual([c for c in ch if c[0] in ('a1', 'b1', 'c1')], [('a1', 'Wild oak', 'Quercus sinuata'), ('b1', 'Screw pines', 'Screw pines (now a group row)')]); self.assertEqual(mine(held), {'c1': ('Odd name', 'other-title: page "Aus cus", Latin "Aus bus"')}); self.assertEqual(species.table(d)['b1']['sk'], 'taxon')   # a dry run writes nothing
         rc.rename_unsourced(d, get, '2026-12-19', 0, False); t = species.table(d)
         self.assertEqual(t['a1']['name'], 'Quercus sinuata'); self.assertEqual(t['a1']['nameFrom']['src'], 'wikipedia-title'); self.assertEqual(t['b1']['sk'], 'group'); self.assertNotIn('tax', t['b1']); self.assertEqual(t['c1']['name'], 'Odd name')
         self.assertEqual(json.load(open(os.path.join(d, 'data/species/search_vocabulary.json')))['also_called']['a1'], ['Wild oak'])
