@@ -4,6 +4,7 @@ about: each Wikipedia sentence in data/species/about.json is read again. Still t
   data/species/about_source.json (lib/speciessource.py). Different, or no page: NOT overwritten, listed in data/audit/about_recheck.json for a person. The same read also checks that
   each species row's name appears in its page (title or introduction); the others are listed in data/audit/name_recheck.json.
 names (trial, #1799): where is each name in data/audit/name_recheck.json shown? A Wikipedia redirect, the Wikidata item's English name, the Wikipedia page text, or GBIF common names; prints the counts, writes nothing.
+consbyid (#1802 stage 4): the entries still without a day are asked of Wikidata by the item each records (not by the Latin name); same or changed: the row gets it with today's date; none or conflicting: listed, not changed.
 conservation: each status in a species row's `cons` (with no date) is asked of Wikidata again (as jobs/conservation.py). Same: its `at` is today. Different or gone: NOT overwritten, listed in data/audit/conservation_recheck.json.
 Resumable: only values with no revision / no date are read, at most --max a run. --dry writes nothing and prints the counts and up to 10 examples of each kind."""
 import json, os, sys, time, urllib.parse
@@ -88,6 +89,33 @@ def recheck_conservation(root, ask, today, limit=0, dry=True, rows=None, pause=2
         for s in todo:
             if cons[s].get('at') and (w.tab.get(s) or {}).get('cons') != cons[s]: w.update(s, {'cons': cons[s]})   # the row carries it too (#1802 stage 3)
         a = os.path.join(root, 'data', 'audit', 'conservation_recheck.json'); cur = _load(a, {}); cur.update(flagged); _save(a, {k: dict(v, at=today) for k, v in cur.items()})
+    return counts, ex
+
+def recheck_cons_by_id(root, ask, today, limit=0, dry=True, rows=None):
+    """The status entries that still have no day, asked of Wikidata by the item they already record (`q`), not by the Latin name (the name may have changed since; #1802 stage 4).
+    ask(item ids) -> SPARQL bindings or None. One status that is the stored one: its `at` is today. One that is different: the row takes it (Wikidata is the source), `at` today.
+    None, or two different ones: nothing is changed and the entry is listed. Returns (counts, examples)."""
+    import species, conservation as cv
+    rows = species.table(root) if rows is None else rows
+    todo = [s for s in sorted(rows) if (rows[s].get('cons') or {}).get('c') and not rows[s]['cons'].get('at') and rows[s]['cons'].get('q')]
+    if limit: todo = todo[:limit]
+    counts = {'same': 0, 'changed': 0, 'no status': 0, 'conflict': 0, 'no answer': 0}; ex = {k: [] for k in counts}; new = {}
+    for i in range(0, len(todo), 100):
+        b = todo[i:i + 100]; got = ask([rows[s]['cons']['q'] for s in b])
+        if got is None: counts['no answer'] += len(b); continue
+        seen = {}
+        for r in got:
+            c = cv.CODES.get(r['s']['value'].rsplit('/', 1)[-1])
+            if c: seen.setdefault(r['i']['value'].rsplit('/', 1)[-1], set()).add(c)
+        for s in b:
+            old = rows[s]['cons']; codes = seen.get(old['q'], set()); lab = '%s %s %s' % (s, rows[s].get('latin') or rows[s]['name'], old['c'])
+            if not codes: counts['no status'] += 1; ex['no status'].append(lab)
+            elif len(codes) > 1: counts['conflict'] += 1; ex['conflict'].append('%s now %s' % (lab, sorted(codes)))
+            elif old['c'] in codes: counts['same'] += 1; new[s] = dict(old, at=today)
+            else: counts['changed'] += 1; ex['changed'].append('%s now %s' % (lab, sorted(codes)[0])); new[s] = dict(old, c=sorted(codes)[0], at=today)
+    if not dry and new:
+        import rows as rowlib; w = rowlib.Rows(root)
+        for s, v in new.items(): w.update(s, {'cons': v})
     return counts, ex
 
 def fill_about_from(root, dry=True, rows=None):
@@ -355,6 +383,8 @@ def main(argv):
         for k, v in list(found.items())[:10]: print('  found', k, v['name'], v['src'], v['link'])
         for k, v in list(left.items())[:15]: print('  left', k, v)
         return 0
+    elif mode == 'consbyid':
+        import conservation as cv; counts, ex = recheck_cons_by_id(root, lambda ids: cv.sparql('SELECT ?i ?s WHERE { VALUES ?i { %s } ?i wdt:P141 ?s . }' % ' '.join('wd:' + q for q in ids if q.startswith('Q') and q[1:].isdigit())), today, mx, dry)
     elif mode == 'conservation':
         import conservation as cv; counts, ex = recheck_conservation(root, lambda names: cv.sparql(cv.query(names)), today, mx, dry)
     else: print(__doc__); return 2
