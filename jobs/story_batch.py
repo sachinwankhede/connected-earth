@@ -84,7 +84,10 @@ def main():
     if os.path.isdir(os.path.join(root, 'data', 'place_inputs')):   # #1301: a story enters with its provenance record (writer, judge, date); the gate fails a new story without one
         sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'lib')); import place_inputs
         pi = place_inputs.PlaceInputs(root)
-        for d in chosen: pi.set_story(d['id'], d.get('model') or 'unknown', (d.get('judge') or {}).get('model') or 'unknown')
+        for d in chosen:
+            try: title = json.load(open(os.path.join(data, d['id'] + '.json'), encoding='utf-8')).get('imgwiki')   # the page the story was written from (#1898)
+            except (OSError, ValueError): title = None
+            pi.set_story(d['id'], d.get('model') or 'unknown', (d.get('judge') or {}).get('model') or 'unknown', title=title)
         pi.commit()
     open(out, 'w', encoding='utf-8').write(body(chosen, flagged, c))
     print('%d stories written into %s; body in %s' % (len(done), data, out))

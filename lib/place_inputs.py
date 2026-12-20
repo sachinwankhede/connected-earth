@@ -8,10 +8,11 @@ One record per place, `data/place_inputs/<place id>.json`, written only here (on
   story  how the story and "why it matters" were made (#1301, owner 2 Dec: no research text is kept, and a hash of it proved little): `at` (the date), `writer` and `judge` (the models; the judge passed the draft against its research text).
          It is written by jobs/addplace.py and jobs/story_batch.py, the only two ways a story enters, so a story with no record did not go through the pipeline. One older record holds `research` (a hash) instead and stays valid.
 A place with a story and no `story` record is an error once the count is above STORY_RECORD_LIMIT (a ratchet: the 342 stories from before the pipeline stay allowed, a new one without a record fails the gate, P6); under the limit it is a warning that the count can come down."""
-import datetime, hashlib, json, os, sys
+import datetime, hashlib, json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 FILE = ('data', 'place_inputs.json')   # the old single file; only `split` reads it
 DIR = ('data', 'place_inputs'); SKIP = ('links.json', 'order.json', 'species.json', 'bounds.json')
+STORY_SOURCE_LIMIT = 468   # places with a story and no `story.from` (the Wikipedia article it can be checked against and the day it was recorded; owner 20 Dec, #1898, #1662): a ratchet, lowered to 0 when the old stories have it; a new story gets it when it is written
 STORY_RECORD_LIMIT = 342   # P6: places with a story and no record of the research text it came from. 342 today (1 Dec; the older stories predate the record and the research branch cannot be hashed here); a pull request may lower it (by stamping a place), never raise it. A new place made by jobs/addplace.py always has its record, so a new place without one fails the gate.
 PIN_UNKNOWN_LIMIT = 69   # places whose map point source was recorded as `unknown` (jobs/pinsources.py checked three ways and none confirmed it; owner 17 Dec, #1662): a ratchet, lowered as they get sources
 PIN_REGION_LIMIT = 13   # places whose map point is only where a large region is labelled (`region`; owner 14:49 19 Dec, #1845: a region has no point to source): a ratchet, a new one needs this number raised in a pull request
@@ -103,9 +104,19 @@ class PlaceInputs:
         """Record the evidence that species added to a place occur in its area: {species row: 'gbif' | an en.wikipedia.org address | 'search'} (#1453)."""
         self.recs.setdefault(pid, {}).setdefault('area', {}).update(evidence)
 
-    def set_story(self, pid, writer, judge, now=None):
-        """Record that a story was written by `writer` and passed by `judge` (model names). The research text is not kept."""
-        self.recs.setdefault(pid, {})['story'] = {'at': (now or datetime.date.today()).isoformat(), 'writer': writer, 'judge': judge}
+    def set_story(self, pid, writer, judge, now=None, title=None):
+        """Record that a story was written by `writer` and passed by `judge` (model names). The research text is not kept. `title` is the place's Wikipedia article, the page the story was written from (#1898): it becomes the story's source."""
+        day = (now or datetime.date.today()).isoformat()
+        self.recs.setdefault(pid, {})['story'] = {'at': day, 'writer': writer, 'judge': judge}
+        if title: self.set_story_from(pid, title, now)
+
+    def set_story_from(self, pid, title, now=None):
+        """The page a story can be checked against (#1898, #1662): the place's Wikipedia article and the day this was recorded. An older story has only this (no writer or judge was kept)."""
+        import sourcelinks
+        link = sourcelinks.link('wikipedia-title', title)
+        if not link: return False
+        self.recs.setdefault(pid, {}).setdefault('story', {})['from'] = {'src': link, 'at': (now or datetime.date.today()).isoformat()}
+        return True
 
     def commit(self):
         d = os.path.join(self.root, *DIR); os.makedirs(d, exist_ok=True)
@@ -150,7 +161,9 @@ class PlaceInputs:
             for x, v in sorted((a or {}).items()) if isinstance(a, dict) else []:   # a stored GBIF record names the species' own taxon key (#1456)
                 if isinstance(v, str) and v.startswith('gbif:') and _gbif_ok(v) and v.split(':')[1] not in {str((tax.get(x) or {}).get('key'))} | {str(k) for k in renamed.get(x, [])}: errs.append('%s: GBIF evidence for %s names taxon %s, not the species\' own key' % (pid, x, v.split(':')[1]))
             s = r.get('story')
-            if s is not None and not ('at' in s and ({'writer', 'judge'} <= set(s) or 'research' in s)): errs.append('%s: story record is incomplete (needs at, writer and judge)' % pid)
+            if s is not None and not (('at' in s and ({'writer', 'judge'} <= set(s) or 'research' in s)) or (set(s) == {'from'})): errs.append('%s: story record is incomplete (needs at, writer and judge)' % pid)
+            f = (s or {}).get('from')
+            if f is not None and not (isinstance(f, dict) and str(f.get('src') or '').startswith('https://en.wikipedia.org/wiki/') and re.match(r'^\d{4}-\d{2}-\d{2}$', str(f.get('at') or ''))): errs.append('%s: the story source is not a Wikipedia link with a date (#1898)' % pid)
         tab = _tab(self.root)
         for pid, e in places(self.root):   # Rule 1 (#1453): a species added since the baseline needs area evidence
             r = self.recs.get(pid) or {}
@@ -173,11 +186,14 @@ class PlaceInputs:
         if notlink: errs.append('%d places have a map point whose source is not a link we can follow (#1793, owner rule 18 Dec: a check is not a source): record the link with pinsrc, or `unknown` (or `region` for a large region)' % notlink)
         if unk > PIN_UNKNOWN_LIMIT: errs.append('%d places have a map point recorded as `unknown`, over the limit of %d (#1662): give them a source (python3 jobs/pinsources.py --retry-unknown, or a moved point with pinsrc)' % (unk, PIN_UNKNOWN_LIMIT))
         if len(nopin) > PIN_SOURCE_LIMIT: errs.append('%d places have no record of where their map point came from, over the limit of %d (#1662): add places through jobs/addplace.py with pinsrc, move a point with pinsrc' % (len(nopin), PIN_SOURCE_LIMIT))
-        nostory = []
+        nostory = []; nosrc = []
         for pid, e in places(self.root):
-            if e.get('story') and not (self.recs.get(pid) or {}).get('story'): nostory.append(pid)
+            st = (self.recs.get(pid) or {}).get('story')
+            if e.get('story') and (not st or set(st) == {'from'}): nostory.append(pid)   # a record with only the source page still has no record of how it was made (P6)
+            if e.get('story') and not (st or {}).get('from'): nosrc.append(pid)
         if len(nostory) > STORY_RECORD_LIMIT: errs.append('%d place(s) have a story and no record of how it was made, over the limit of %d (P6): stories enter only through jobs/addplace.py or jobs/story_batch.py, which record it. First: %s' % (len(nostory), STORY_RECORD_LIMIT, ', '.join(nostory[:5])))
         elif nostory: warns.append('%d place(s) have a story and no record of how it was made (limit %d, P6), first %s' % (len(nostory), STORY_RECORD_LIMIT, ', '.join(nostory[:5])))
+        if len(nosrc) > STORY_SOURCE_LIMIT: errs.append('%d place(s) have a story and no source page, over the limit of %d (#1898): new stories get it from jobs/addplace.py and jobs/story_batch.py; older ones from data-updateplaces (storysrc), first %s' % (len(nosrc), STORY_SOURCE_LIMIT, ', '.join(nosrc[:5])))
         return errs, warns
 
 

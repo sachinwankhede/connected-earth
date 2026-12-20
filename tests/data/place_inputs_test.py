@@ -111,6 +111,28 @@ class T(unittest.TestCase):
             x = pi.PlaceInputs(r); x.set_story('p', 'w', 'j'); x.commit(); self.assertEqual(pi.PlaceInputs(r).check()[0], [])
         finally: pi.STORY_RECORD_LIMIT = old
 
+    def test_a_story_source_is_the_wikipedia_page_and_a_day(self):
+        # #1898: a story names the Wikipedia article it can be checked against; a record with only that still has no record of how it was made (P6)
+        r = tree({'p': place({'story': 'A story.'})}); pi.stamp(r)
+        x = pi.PlaceInputs(r); self.assertTrue(x.set_story_from('p', 'Indio Maíz Biological Reserve')); x.commit()
+        st = pi.PlaceInputs(r).recs['p']['story']; self.assertEqual(set(st), {'from'}); self.assertTrue(st['from']['src'].startswith('https://en.wikipedia.org/wiki/Indio_Ma')); self.assertRegex(st['from']['at'], r'^\d{4}-\d{2}-\d{2}$')
+        errs, warns = pi.PlaceInputs(r).check(); self.assertEqual(errs, []); self.assertTrue(any('how it was made' in w for w in warns))
+        x = pi.PlaceInputs(r); x.set_story('p', 'w', 'j', title='Some Park'); x.commit()   # a new story gets both
+        st = pi.PlaceInputs(r).recs['p']['story']; self.assertEqual((st['writer'], st['judge']), ('w', 'j')); self.assertIn('Some_Park', st['from']['src'])
+        x = pi.PlaceInputs(r); x.recs['p']['story']['from'] = {'src': 'https://example.com/x', 'at': '2026-12-20'}; x.commit()
+        self.assertTrue(any('story source' in e for e in pi.PlaceInputs(r).check()[0]))   # only a Wikipedia link with a day counts
+        x = pi.PlaceInputs(r); self.assertFalse(x.set_story_from('p', None))   # no article: no invented source
+
+    def test_a_story_with_no_source_fails_once_over_the_limit(self):
+        r = tree({'p': place({'story': 'A story.'}), 'q': place({'story': 'Another.'})}); pi.stamp(r)
+        x = pi.PlaceInputs(r); x.set_story('p', 'w', 'j'); x.set_story('q', 'w', 'j'); x.commit()
+        old = pi.STORY_SOURCE_LIMIT
+        try:
+            pi.STORY_SOURCE_LIMIT = 2; self.assertEqual(pi.PlaceInputs(r).check()[0], [])
+            pi.STORY_SOURCE_LIMIT = 1; errs, _ = pi.PlaceInputs(r).check(); self.assertEqual(len(errs), 1); self.assertIn('over the limit of 1', errs[0])
+            x = pi.PlaceInputs(r); x.set_story_from('p', 'Park'); x.commit(); self.assertEqual(pi.PlaceInputs(r).check()[0], [])
+        finally: pi.STORY_SOURCE_LIMIT = old
+
     def test_a_place_that_is_gone_leaves_no_record(self):
         r = tree({'p': place(), 'q': place()}); pi.stamp(r); os.remove(os.path.join(r, 'data', 'places', 'q.json')); pi.stamp(r); self.assertEqual(sorted(pi.PlaceInputs(r).recs), ['p'])
 
