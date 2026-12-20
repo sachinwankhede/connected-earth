@@ -82,7 +82,8 @@
       "used_for": "Outlines where the other sources have none",
       "hosts": [
         "nominatim.openstreetmap.org",
-        "opendatacommons.org"
+        "opendatacommons.org",
+        "overpass-api.de"
       ],
       "allowed_licences": [
         "ODbL"
@@ -157,6 +158,7 @@
     "nominatim.openstreetmap.org",
     "opendatacommons.org",
     "openverse.org",
+    "overpass-api.de",
     "query.wikidata.org",
     "services.arcgis.com",
     "storage.googleapis.com",
