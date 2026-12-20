@@ -1,6 +1,6 @@
 {
  "latin": "Cryptomeria japonica",
- "name": "Yakusugi cedar",
+ "name": "Cryptomeria japonica",
  "tl": 1,
  "wiki": "Cryptomeria",
  "desc": "Japanese cedar that grows very old on the island; the ancient trees called yakusugi are a hallmark of the forest and shelter many mosses and ferns.",
@@ -34,5 +34,10 @@
   "c": "NT",
   "q": "Q147388",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "gbif",
+  "id": "5284237",
+  "at": "2026-12-20"
  }
 }

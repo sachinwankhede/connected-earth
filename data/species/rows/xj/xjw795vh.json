@@ -1,6 +1,6 @@
 {
  "latin": "Coula edulis",
- "name": "Coula nut tree",
+ "name": "Coula edulis",
  "tl": 1,
  "wiki": "Coula edulis",
  "desc": "A rainforest tree with very hard nuts. Taï chimpanzees crack such nuts open with stones and branches.",
@@ -33,5 +33,10 @@
   "c": "LC",
   "q": "Q2998754",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "gbif",
+  "id": "7859707",
+  "at": "2026-12-20"
  }
 }

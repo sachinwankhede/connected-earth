@@ -4,7 +4,7 @@
  "desc": "",
  "ic": "hopper",
  "latin": "Epischura baikalensis",
- "name": "Epischura copepod",
+ "name": "Epischura baikalensis",
  "sid": "5f5t5c8m",
  "sk": "taxon",
  "src": "addspecies",
@@ -35,5 +35,10 @@
   "c": "VU",
   "q": "Q2666277",
   "at": "2026-12-18"
+ },
+ "nameFrom": {
+  "src": "gbif",
+  "id": "4333155",
+  "at": "2026-12-20"
  }
 }

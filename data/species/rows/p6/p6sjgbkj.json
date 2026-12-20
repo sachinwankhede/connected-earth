@@ -1,6 +1,6 @@
 {
  "latin": "Yushania alpina",
- "name": "Mountain bamboo",
+ "name": "Yushania alpina",
  "tl": 1,
  "wiki": "Yushania alpina",
  "desc": "Forms a nearly continuous belt above the forest, thinner on the drier north side, and shades out most other plants.",
@@ -32,5 +32,10 @@
  "cons": {
   "none": true,
   "at": "2026-12-19"
+ },
+ "nameFrom": {
+  "src": "gbif",
+  "id": "4143264",
+  "at": "2026-12-20"
  }
 }
