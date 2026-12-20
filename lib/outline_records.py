@@ -79,6 +79,20 @@ class OutlineRecords:
         if os.path.exists(f): os.remove(f)
         self.recs.pop(pid, None); self.miss_.pop(pid, None); self.miss(pid, status, now=now)
 
+    def follow_points(self):
+        """A place whose point moved but still lies inside the outline that was built for it keeps that outline: the record's `inputs` take the new point (#1862). A point that now lies outside it, or a renamed place, stays stale (the validator warns; dropoutlines.py puts it back on the list). Returns the ids whose record changed; the caller commits."""
+        import outline_check as oc
+        out = []
+        for pid, why in self.stale():
+            if why != 'moved': continue
+            pf = os.path.join(self.root, 'data', 'places', pid + '.json'); of = os.path.join(self.root, *DIR, pid + '.json')
+            if not os.path.exists(of): continue
+            with open(pf) as fh: place = json.load(fh)
+            with open(of) as fh: rings = [r for r in (json.load(fh).get('r') or []) if isinstance(r, list) and len(r) >= 4 and len(r) % 2 == 0]
+            now = outline_inputs(place)
+            if rings and oc.inside(now['lon'], now['lat'], rings): self.recs[pid]['inputs'] = now; out.append(pid)
+        return out
+
     def commit(self):
         for parts, obj in ((RECORDS, self.recs), (MISSING, self.miss_)): _write_json(os.path.join(self.root, *parts), obj, indent=0)
 

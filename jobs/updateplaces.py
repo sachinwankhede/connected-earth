@@ -51,6 +51,9 @@ def main(argv=None):
         if gone: print(json.dumps({'kind': 'cleanup', 'node_pictures': gone, 'dry': a.dry}))
         if not a.dry:   # a hold takes nodes away: the job that changes a web writes its record, or the validator fails the pull request (#1617)
             import place_inputs; place_inputs.stamp('.')
+    if not a.dry:   # an outline follows a point that moved and still lies inside it (#1862); one that no longer fits stays on the validator's list
+        import outline_records; rec = outline_records.OutlineRecords('.'); fol = rec.follow_points()
+        if fol: rec.commit(); print(json.dumps({'kind': 'outlines', 'followed_point': fol}))
     for r in res: print(json.dumps(r, ensure_ascii=False))
     n = {}; [n.__setitem__(r['status'], n.get(r['status'], 0) + 1) for r in res]
     print('summary: %s' % ', '.join('%d %s' % (v, k) for k, v in sorted(n.items())))

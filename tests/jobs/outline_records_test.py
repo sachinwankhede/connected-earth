@@ -33,6 +33,18 @@ class RecordTests(unittest.TestCase):
         w = orc.OutlineRecords(self.root); w.drop('bad1', now=NOW); w.commit()
         r = orc.OutlineRecords(self.root); self.assertFalse(r.has('bad1')); self.assertTrue(r.is_missing('bad1')); self.assertFalse(os.path.exists(os.path.join(self.root, 'data', 'outlines', 'bad1.json'))); self.assertEqual(r.check(), [])
 
+    def test_an_outline_follows_a_point_that_moved_and_still_lies_inside_it(self):   # #1862
+        os.makedirs(os.path.join(self.root, 'data', 'places'), exist_ok=True)
+        def place(pid, lat, lon): json.dump({'id': pid, 'name': pid, 'lat': lat, 'lon': lon}, open(os.path.join(self.root, 'data', 'places', pid + '.json'), 'w'))
+        for pid in ('in1', 'out1'): os.makedirs(os.path.join(self.root, 'data', 'outlines'), exist_ok=True); json.dump({'n': pid, 'r': [[0, 0, 4, 0, 4, 4, 0, 4, 0, 0]]}, open(os.path.join(self.root, 'data', 'outlines', pid + '.json'), 'w'))
+        place('in1', 1.0, 1.0); place('out1', 1.0, 1.0)
+        w = orc.OutlineRecords(self.root)
+        for pid in ('in1', 'out1'): w.record(pid, 'padus', now=NOW, inputs={'lat': 1.0, 'lon': 1.0, 'name': pid})
+        w.commit(); place('in1', 2.0, 2.0); place('out1', 9.0, 9.0)   # both moved: one still inside its outline, one now outside
+        w = orc.OutlineRecords(self.root); self.assertEqual(sorted(p for p, _ in w.stale()), ['in1', 'out1'])
+        self.assertEqual(w.follow_points(), ['in1']); w.commit()
+        r = orc.OutlineRecords(self.root); self.assertEqual([p for p, _ in r.stale()], ['out1']); self.assertEqual(r.recs['in1']['inputs']['lat'], 2.0)
+
     def test_source_of_a_file_is_its_s_or_padus(self):
         self.assertEqual(orc.source_of({'n': 'x'}), 'padus'); self.assertEqual(orc.source_of({'s': 'wikidata'}), 'wikidata')
 
