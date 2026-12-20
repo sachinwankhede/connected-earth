@@ -376,6 +376,26 @@ def names_by_latin(root, ask, today, limit=0, dry=True):
         changed.append((sid, name, new, src))
     return changed, held
 
+def tl_rule(why):
+    import trophic
+    return trophic.rule(why)
+
+def record_tl_from(root, today, limit=0, dry=True, rows=None):
+    """Records the rule behind each species row's trophic level (`tlFrom` {rule, at}; #1662, owner 17 Dec: a derived value records the rule, not a link). No network: lib/trophic.level is run on the row's sentence and GBIF record. The same level: the rule's code. A different level: the stored level stays, `set-by-person`. Not decided from what we hold: the stored level stays, `legacy` (set before the rules, not reproduced; counted by its own limit). Returns (counts, examples of the differing rows)."""
+    import species, trophic, rows as rowlib
+    rows = species.table(root) if rows is None else rows
+    todo = [s for s in sorted(rows) if rows[s].get('sk') == 'taxon' and rows[s].get('tl') in (1, 2, 3, 4) and not rows[s].get('tlFrom')]
+    if limit: todo = todo[:limit]
+    counts = {}; ex = []; w = None if dry else rowlib.Rows(root); n = 0
+    for sid in todo:
+        r = rows[sid]; tl, why = trophic.level(r.get('about') or '', r.get('tax') or {})
+        if tl == r['tl'] and tl_rule(why): rule = tl_rule(why)
+        elif tl is None: rule = 'legacy'
+        else: rule = 'set-by-person'; ex.append('%s %s stored %s, rule %s (%s)' % (sid, r['name'], r['tl'], tl, why))
+        counts[rule] = counts.get(rule, 0) + 1
+        if w: w.update(sid, {'tlFrom': {'rule': rule, 'at': today}})
+    return counts, ex
+
 def main(argv):
     args = [a for a in argv if not a.startswith('--')]; dry = '--dry' in argv
     mx = int(argv[argv.index('--max') + 1]) if '--max' in argv else 0; mode = args[0] if args else ''
@@ -404,6 +424,11 @@ def main(argv):
         print('unsourced names%s: %d renamed or sourced from the page title (%d renamed), %d held (%s)' % (' (dry run, nothing written)' if dry else '', len(ch), sum(1 for c in ch if c[1] != c[2]), len(held), ', '.join('%d %s' % (n, k) for k, n in sorted(by.items())) or 'none'))
         for c in ch: print('  change', *c)
         for k, v in sorted(held.items()): print('  held', k, *v)
+        return 0
+    elif mode == 'tlfrom':
+        counts, ex = record_tl_from(root, today, mx, dry)
+        print('trophic rules%s: %s' % (' (dry run, nothing written)' if dry else '', ', '.join('%d %s' % (v, k) for k, v in sorted(counts.items())) or 'none'))
+        for e in ex[:20]: print('  differs', e)
         return 0
     elif mode == 'namelatin':
         import conservation as cv; ch, held = names_by_latin(root, lambda q: cv.sparql(q), today, mx, dry)

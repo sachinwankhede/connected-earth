@@ -136,6 +136,7 @@ def build_row(cand, sid, about, now=None):
         row['cat'] = cand.get('cat'); row['ic'] = row['ic'] or ({'decomp': 'decomp'}.get(cand.get('cat')))
     else: row['ic'] = row['ic'] or ICON_BY_TL.get(row['tl'])
     if cand.get('badge'): row['badge'] = cand['badge']
+    if kind == 'taxon' and cand.get('tlrule'): row['tlFrom'] = {'rule': cand['tlrule'], 'at': _dayiso(now)}   # the rule that set the level (#1662)
     if not cand.get('name'): row['nameFrom'] = {'src': 'wikipedia-title', 'link': 'https://en.wikipedia.org/wiki/' + urllib.parse.quote(cand['wiki'].replace(' ', '_')), 'at': _dayiso(now)}   # the name is the page's own title: that is its source (#1799); a name passed in by hand has to be shown by a record, the recheck finds where
     return {k: v for k, v in row.items() if v is not None}
 
@@ -162,8 +163,8 @@ def make_gather(src, root, now=None):
         if kind == 'taxon' and cand.get('tl') is None:   # no level given: the species writer works it out (lib/trophic.py)
             import trophic
             tl, why = trophic.level(text, tax); steps['trophic'] = {'result': 'found' if tl else 'missing', 'detail': '%s (%s)' % (tl, why) if tl else why}
-            if tl: cand = dict(cand, tl=tl)
-        elif kind == 'taxon': steps['trophic'] = {'result': 'found', 'detail': '%s (given)' % cand['tl']}
+            if tl: cand = dict(cand, tl=tl, tlrule=trophic.rule(why))
+        elif kind == 'taxon': steps['trophic'] = {'result': 'found', 'detail': '%s (given)' % cand['tl']}; cand = dict(cand, tlrule='set-by-person')   # a level someone gave is theirs (#1662)
         row = build_row(cand, sid, text, now) if text and (kind != 'taxon' or cand.get('tl')) else None
         if row and tax: row = dict(row, tax=tax)   # the GBIF match is part of the species' own record (#1802)
         if row and kind == 'taxon': row = dict(row, cons=(cons if cons.get('at') else dict(cons, at=_dayiso(now))) if cons else {'none': True, 'at': _dayiso(now)})   # and so is what Wikidata says about its conservation status, or that it has none (#1802 stage 3)

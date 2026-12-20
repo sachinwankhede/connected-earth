@@ -222,6 +222,18 @@ class NamesByLatin(unittest.TestCase):   # #1886
         self.assertEqual((t['b1']['name'], t['b1']['nameFrom']['src'], t['b1']['nameFrom']['id']), ('Aus bus', 'gbif', '7'))
         self.assertEqual(json.load(open(os.path.join(d, 'data/species/search_vocabulary.json')))['also_called']['b1'], ['Odd name'])
 
+class TlFrom(unittest.TestCase):   # #1662: the rule behind a trophic level
+    def test_the_rule_is_recorded_and_a_different_level_is_kept_as_set_by_person(self):
+        import tempfile, rows_test as RT, species
+        d = tempfile.mkdtemp(); RT.build(d)
+        plant = {'rank': 'SPECIES', 'key': 1, 'at': '2026-12-01', 'src': 'gbif', 'kingdom': 'Plantae'}
+        for sid, nm, tl, about, tax in (('a1', 'Oak', 1, 'A tree.', plant), ('b1', 'Lynx', 4, 'The lynx is a predator that hunts hares.', dict(plant, kingdom='Animalia')), ('c1', 'Mole', 2, 'A small burrowing animal.', dict(plant, kingdom='Animalia'))):
+            RT.w(d, 'data/species/rows/%s/%s.json' % (sid, sid), dict(RT.row(sid, nm, nm, latin=nm + ' x', tl=tl), about=about, tax=tax), indent=1)
+        c, ex = rc.record_tl_from(d, '2026-12-20', 0, False); t = species.table(d)
+        self.assertEqual({k: t[k]['tlFrom']['rule'] for k in ('a1', 'b1', 'c1')}, {'a1': 'plant', 'b1': 'set-by-person', 'c1': 'legacy'})
+        self.assertEqual((t['b1']['tl'], len(ex)), (4, 1))
+        c2, _ = rc.record_tl_from(d, '2026-12-21', 0, False); self.assertEqual(c2, {})   # nothing left to record
+
 class RetireConservation(unittest.TestCase):   # #1802 stage 3b
     def _root(self, row_cons, asked=('abc',)):
         import tempfile
