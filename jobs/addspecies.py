@@ -132,6 +132,7 @@ def build_row(cand, sid, about, now=None):
     kind = cand['kind']
     row = {'latin': (cand.get('latin') or '') if kind != 'resource' else '', 'name': cand.get('name') or cand['wiki'], 'tl': cand.get('tl', 0 if kind == 'resource' else None),
            'wiki': cand['wiki'], 'desc': cand.get('desc', ''), 'ic': cand.get('ic'), 'sid': sid, 'sk': kind, 'about': about, 'src': 'addspecies', 'at': _dayiso(now)}
+    if row['desc']: row['descFrom'] = {'rule': 'addspecies', 'at': _dayiso(now)}
     if kind == 'resource':
         row['cat'] = cand.get('cat'); row['ic'] = row['ic'] or ({'decomp': 'decomp'}.get(cand.get('cat')))
     else: row['ic'] = row['ic'] or ICON_BY_TL.get(row['tl'])
