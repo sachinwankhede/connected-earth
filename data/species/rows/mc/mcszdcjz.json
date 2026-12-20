@@ -30,8 +30,8 @@
  },
  "nameFrom": {
   "src": "gbif",
-  "link": "https://www.gbif.org/species/6374864",
-  "at": "2026-12-19"
+  "at": "2026-12-19",
+  "id": "6374864"
  },
  "aboutFrom": {
   "title": "Hepatica americana",

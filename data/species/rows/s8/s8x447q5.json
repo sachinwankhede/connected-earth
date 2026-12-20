@@ -35,7 +35,7 @@
  },
  "nameFrom": {
   "src": "gbif",
-  "link": "https://www.gbif.org/species/1358128",
-  "at": "2026-12-19"
+  "at": "2026-12-19",
+  "id": "1358128"
  }
 }

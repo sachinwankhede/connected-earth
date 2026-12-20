@@ -36,7 +36,7 @@
  },
  "nameFrom": {
   "src": "gbif",
-  "link": "https://www.gbif.org/species/3188736",
-  "at": "2026-12-19"
+  "at": "2026-12-19",
+  "id": "3188736"
  }
 }
