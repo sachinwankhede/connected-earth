@@ -330,6 +330,7 @@ def main(argv):
         for v in held.values(): by[v[1]] = by.get(v[1], 0) + 1
         print('sentences without a source%s: %d read again and recorded, %d held (%s)' % (' (dry run, nothing written)' if dry else '', len(ch), len(held), ', '.join('%s %d' % kv for kv in sorted(by.items()))))
         for k, v in sorted(held.items()): print('  held', k, *v)
+        return 0
     elif mode == 'namelinkdrop':
         n, held = drop_name_links(root, dry); print('stored name links%s: %d taken out, %d held (no id to build the link from)' % (' (dry run, nothing written)' if dry else '', n, len(held)))
         for k in held: print('  held', k)
