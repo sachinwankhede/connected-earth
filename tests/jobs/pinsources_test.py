@@ -40,15 +40,15 @@ try: w = P.wikidata_sources([('n', {'lat': 1.0, 'lon': 1.0, 'imgwiki': 'Near'}),
 finally: RT.titles_of = old
 assert list(w) == ['n'] and w['n'].startswith('https://en.wikipedia.org/wiki/Near ('), w
 assert seen['f'][1] == 'Q2' and seen['f'][3] > 1000 and seen['x'] == (None, None, None, None), seen   # the trial report sees a far coordinate and a place with no article (#1845)
-pin = {'a': {'src': 'inside its padus outline (data/outline_records.json)'}, 'b': {'src': 'https://x.org/y (a link)'}, 'c': {'src': 'unknown'}}
+pin = {'r': {'src': 'region'}, 'a': {'src': 'inside its padus outline (data/outline_records.json)'}, 'b': {'src': 'https://x.org/y (a link)'}, 'c': {'src': 'unknown'}}
 import place_inputs
 class Fake:
     def __init__(s, root): s.recs = {k: {'pin': v} for k, v in pin.items()}
 old_pi = place_inputs.PlaceInputs, place_inputs.places
-place_inputs.PlaceInputs = Fake; place_inputs.places = lambda root: [('c', {'lat': 9, 'lon': 9}), ('b', {'lat': 1, 'lon': 1}), ('a', {'lat': 1, 'lon': 1}), ('n', {'lat': 3, 'lon': 3})]
+place_inputs.PlaceInputs = Fake; place_inputs.places = lambda root: [('r', {'lat': 8, 'lon': 8}), ('c', {'lat': 9, 'lon': 9}), ('b', {'lat': 1, 'lon': 1}), ('a', {'lat': 1, 'lon': 1}), ('n', {'lat': 3, 'lon': 3})]
 try: lines, counts = P.decide(d, None)
 finally: place_inputs.PlaceInputs, place_inputs.places = old_pi
-assert [l['id'] for l in lines] == ['a', 'n', 'c'], lines   # b has a link: left alone; `unknown` goes last
+assert [l['id'] for l in lines] == ['a', 'n', 'c'], lines   # b has a link and r is a region: both left alone, never reset to unknown; `unknown` goes last
 assert lines[0]['set']['pinsrc'].startswith('http') and lines[2]['set']['pinsrc'] == 'unknown'
 
 # the OpenStreetMap name search (#1845): a result near the point, or whose box holds it, is the source; one far away is not
