@@ -1,8 +1,8 @@
 {
 "amazon": {
-"attempts": 2,
-"checkedAt": "2026-12-14T16:31:01.194105+00:00",
-"expiresAt": "2026-12-14T20:31:01.194105+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-20T05:28:03.773677+00:00",
+"expiresAt": "2026-12-20T13:28:03.773677+00:00",
 "inputs": {
 "lat": -3.5,
 "lon": -62.0,
@@ -11,10 +11,22 @@
 },
 "status": "none"
 },
+"arctic": {
+"attempts": 1,
+"checkedAt": "2026-12-20T05:28:03.773677+00:00",
+"expiresAt": "2026-12-20T07:28:03.773677+00:00",
+"inputs": {
+"lat": 74.0,
+"lon": -100.0,
+"name": "Arctic",
+"title": "Tundra"
+},
+"status": "none"
+},
 "boreal": {
-"attempts": 2,
-"checkedAt": "2026-12-14T16:31:01.194105+00:00",
-"expiresAt": "2026-12-14T20:31:01.194105+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-20T05:28:03.773677+00:00",
+"expiresAt": "2026-12-20T13:28:03.773677+00:00",
 "inputs": {
 "lat": 54.0,
 "lon": -100.0,
@@ -23,10 +35,22 @@
 },
 "status": "none"
 },
+"congo": {
+"attempts": 1,
+"checkedAt": "2026-12-20T05:28:03.773677+00:00",
+"expiresAt": "2026-12-20T07:28:03.773677+00:00",
+"inputs": {
+"lat": -0.5,
+"lon": 23.5,
+"name": "Congo Rainforest",
+"title": "Congo Basin"
+},
+"status": "none"
+},
 "ctairlinestatepark": {
-"attempts": 2,
-"checkedAt": "2026-12-16T20:13:05.712323+00:00",
-"expiresAt": "2026-12-17T00:13:05.712323+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-20T05:28:03.773677+00:00",
+"expiresAt": "2026-12-20T13:28:03.773677+00:00",
 "inputs": {
 "lat": 41.7748,
 "lon": -72.0902,
@@ -36,9 +60,9 @@
 "status": "none"
 },
 "ctsunnybrook": {
-"attempts": 4,
-"checkedAt": "2026-12-16T20:13:05.712323+00:00",
-"expiresAt": "2026-12-17T12:13:05.712323+00:00",
+"attempts": 5,
+"checkedAt": "2026-12-20T05:28:03.773677+00:00",
+"expiresAt": "2026-12-21T13:28:03.773677+00:00",
 "inputs": {
 "lat": 41.8458,
 "lon": -73.1282,
@@ -48,9 +72,9 @@
 "status": "none"
 },
 "desunsetlake": {
-"attempts": 2,
-"checkedAt": "2026-12-16T20:13:05.712323+00:00",
-"expiresAt": "2026-12-17T00:13:05.712323+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-20T05:28:03.773677+00:00",
+"expiresAt": "2026-12-20T13:28:03.773677+00:00",
 "inputs": {
 "lat": 39.62,
 "lon": -75.7335,
