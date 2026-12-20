@@ -234,6 +234,24 @@ class TlFrom(unittest.TestCase):   # #1662: the rule behind a trophic level
         self.assertEqual((t['b1']['tl'], len(ex)), (4, 1))
         c2, _ = rc.record_tl_from(d, '2026-12-21', 0, False); self.assertEqual(c2, {})   # nothing left to record
 
+class DescFrom(unittest.TestCase):   # #1921: how a description was made
+    def test_the_template_is_role_v1_and_other_text_is_legacy(self):
+        import tempfile, rows_test as RT, species, speciessource as ss
+        d = tempfile.mkdtemp(); RT.build(d)
+        tmpl = 'Oak (Quercus x): a plant that turns sunlight into food. Recorded 8 times near the park in GBIF.'
+        for sid, nm, desc in (('a1', 'Oak', tmpl), ('b1', 'Lynx', 'A medium cat that hunts hares.'), ('c1', 'Elk', 'Elk (Cervus x): a plant that turns sunlight into food.')):
+            RT.w(d, 'data/species/rows/%s/%s.json' % (sid, sid), dict(RT.row(sid, nm, nm, latin=nm + ' x'), desc=desc), indent=1)
+        other = ss.desc_counts(d)[0] - 3   # rows the fixture already has, with a description
+        c = rc.record_desc_from(d, '2026-12-20', 0, False); t = species.table(d)
+        self.assertEqual(c, {'role-v1': 1, 'legacy': 2 + other})
+        self.assertEqual(t['a1']['descFrom'], {'rule': 'role-v1', 'at': '2026-12-20'}); self.assertEqual(t['b1']['descFrom'], {'rule': 'legacy'})
+        self.assertEqual(ss.desc_counts(d), (0, 2 + other, 0)); self.assertEqual(rc.record_desc_from(d, '2026-12-21', 0, False), {})
+    def test_a_false_role_v1_is_an_error(self):
+        import tempfile, rows_test as RT, speciessource as ss
+        d = tempfile.mkdtemp(); RT.build(d)
+        RT.w(d, 'data/species/rows/a1/a1.json', dict(RT.row('a1', 'Oak', 'Oak', latin='Oak x'), desc='A tree.', descFrom={'rule': 'role-v1', 'at': '2026-12-20'}), indent=1)
+        self.assertEqual(ss.desc_counts(d)[2], 1)   # the fixture has other rows with a description and no record
+
 class RetireConservation(unittest.TestCase):   # #1802 stage 3b
     def _root(self, row_cons, asked=('abc',)):
         import tempfile

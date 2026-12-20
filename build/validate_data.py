@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(
 import journeys as journeys_lib   # the one reader of a journey in either shape (#1080)
 HERE = os.path.dirname(os.path.abspath(__file__))
 DIRTY_AUTHOR_IS_ERROR = True   # the cleanauthors data merged on 15 Nov (#930), so the validator fails a place picture whose author is not in the stored form (lib/author_clean.py)
-OUTLINE_DUPLICATE_RING_LIMIT = 157   # outlines that store one ring twice (20 Dec, #1845): the inside test counts a point in two identical rings as outside; a ratchet, 0 once data-outlines dedupe has run
+OUTLINE_DUPLICATE_RING_LIMIT = 0   # outlines that store one ring twice (20 Dec, #1845): the inside test counts a point in two identical rings as outside; a ratchet, 0 once data-outlines dedupe has run
 OUTSIDE_IS_ERROR = True   # a place's own point more than 5 km outside its own outline (#977; lib/outline_check.py) fails a data pull request (#1004: the 22 places were fixed by jobs/fixoutlinepoints.py, 17 Nov)
 
 def load(root, *p):

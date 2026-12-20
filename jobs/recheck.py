@@ -396,6 +396,18 @@ def record_tl_from(root, today, limit=0, dry=True, rows=None):
         if w: w.update(sid, {'tlFrom': {'rule': rule, 'at': today}})
     return counts, ex
 
+def record_desc_from(root, today, limit=0, dry=True, rows=None):
+    """Records how each species description was made (`descFrom` {rule, at}; #1921, #1662). No network: a description that is exactly the autogen template is `role-v1`; any other is `legacy` (written before records were kept, day not known, so no day is stored)."""
+    import species, rows as rowlib, speciessource as ss
+    rows = species.table(root) if rows is None else rows
+    todo = [s for s in sorted(rows) if rows[s].get('desc') and not rows[s].get('descFrom')]
+    if limit: todo = todo[:limit]
+    counts = {}; w = None if dry else rowlib.Rows(root)
+    for sid in todo:
+        rule = ss.desc_rule(rows[sid]['desc']); counts[rule] = counts.get(rule, 0) + 1
+        if w: w.update(sid, {'descFrom': {'rule': rule} if rule == 'legacy' else {'rule': rule, 'at': today}})
+    return counts
+
 def main(argv):
     args = [a for a in argv if not a.startswith('--')]; dry = '--dry' in argv
     mx = int(argv[argv.index('--max') + 1]) if '--max' in argv else 0; mode = args[0] if args else ''
@@ -430,6 +442,9 @@ def main(argv):
         print('trophic rules%s: %s' % (' (dry run, nothing written)' if dry else '', ', '.join('%d %s' % (v, k) for k, v in sorted(counts.items())) or 'none'))
         for e in ex[:20]: print('  differs', e)
         return 0
+    elif mode == 'descfrom':
+        counts = record_desc_from(root, today, mx, dry)
+        print('description rules%s: %s' % (' (dry run, nothing written)' if dry else '', ', '.join('%d %s' % (v, k) for k, v in sorted(counts.items())) or 'none')); return 0
     elif mode == 'namelatin':
         import conservation as cv; ch, held = names_by_latin(root, lambda q: cv.sparql(q), today, mx, dry)
         print('last unsourced names%s: %d changed (%d keep their name, %d take the Latin name), %d held' % (' (dry run, nothing written)' if dry else '', len(ch), sum(1 for c in ch if c[3].startswith('wikidata')), sum(1 for c in ch if c[3].startswith('gbif')), len(held)))

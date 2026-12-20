@@ -3,7 +3,7 @@
 `data/species/about_source.json` {Wikipedia title: {"rev": <revision id>, "at": "YYYY-MM-DD"}} is written by every job that writes data/species/about.json (jobs/about.py, addspecies, updatespecies),
 so the sentence links to the exact revision it was read from (lib/sourcelinks.py: `wikipedia-revision`). A conservation entry carries its own `at` (the day it was read from Wikidata).
 Old values have neither yet: the two limits below are today's counts and only fall, so a new value without its revision or date fails the data pull request. The re-check job (#1792) fills the old ones."""
-import json, os, urllib.parse
+import re, json, os, urllib.parse
 
 ABOUT_UNSTAMPED_LIMIT = 326   # titles in about.json (species and place names) with no revision recorded (18 Dec, #1662): a ratchet, lowered as the re-check job (#1792) records them; a new sentence always has one
 NAME_UNSOURCED_LIMIT = 0   # species rows (taxa) with a name and no `nameFrom` (19 Dec, #1802 stage 4): the same ratchet; the name-source job (jobs/recheck.py namefrom) sets it for each row and the limit goes to 0 when it has run
@@ -85,6 +85,29 @@ def name_unsourced(root):
 TL_UNSOURCED_LIMIT = 0   # species rows (taxa) with a trophic level and no `tlFrom` (20 Dec, #1662): a derived value records the rule that made it, not a link (owner, 17 Dec); `jobs/recheck.py tlfrom` records it for the rows we hold, then the limit falls to 0
 ABOUT_UNSOURCED_LIMIT = 0   # species rows (taxa and groups) with a sentence and no `aboutFrom` (19 Dec, #1802 stage 4): the same ratchet; `jobs/recheck.py aboutrefresh` reads each page again and sets both, then the limit falls to what is held
 
+DESC_RULES = ('role-v1', 'legacy', 'addspecies')   # how a species description was made (`descFrom` {rule, at}; #1921, #1662): role-v1 = the template `Name (Latin): <role from the trophic level>. Recorded N times near the park in GBIF.` (jobs/autogen.py), legacy = written before records were kept (day unknown), addspecies = given by the candidate that added the row
+DESC_UNSOURCED_LIMIT = 4408   # species rows with a description and no `descFrom` (20 Dec, #1921): a ratchet; `jobs/recheck.py descfrom` records it for the rows we hold, then the limit falls to 0
+DESC_LEGACY_LIMIT = 1792   # rows whose description is `legacy` (written, origin unknown): only falls as the sourced summary replaces it
+_ROLES = ('a plant that turns sunlight into food', 'eats plants or other primary food sources', 'hunts or scavenges other animals', 'a top predator in this web')
+_TEMPLATE = re.compile(r'^.+ \(.+\): (%s)\. Recorded [\d,]+ times? near the park in GBIF\.$' % '|'.join(re.escape(x) for x in _ROLES))
+
+def desc_rule(desc):
+    """'role-v1' when a description is exactly the autogen template, else 'legacy' (written, origin unknown)."""
+    return 'role-v1' if _TEMPLATE.match(desc or '') else 'legacy'
+
+def desc_counts(root):
+    """(rows with a description and no `descFrom`, rows whose description is legacy, rows whose descFrom does not tell the truth)."""
+    import species as _s
+    un = lg = bad = 0
+    for r in _s.table(root).values():
+        if not r.get('desc'): continue
+        f = r.get('descFrom')
+        if not f: un += 1; continue
+        if not isinstance(f, dict) or f.get('rule') not in DESC_RULES or (f['rule'] != 'legacy' and not re.match(r'^\d{4}-\d\d-\d\d$', str(f.get('at')))): bad += 1
+        elif f['rule'] == 'legacy': lg += 1
+        elif f['rule'] == 'role-v1' and desc_rule(r['desc']) != 'role-v1': bad += 1
+    return un, lg, bad
+
 def tl_unsourced(root):
     import species as _s
     return sum(1 for r in _s.table(root).values() if r.get('sk') == 'taxon' and r.get('tl') in (1, 2, 3, 4) and not r.get('tlFrom'))
@@ -100,6 +123,10 @@ def check(root):
     if t > TL_UNSOURCED_LIMIT: errs.append('%d species trophic levels have no record of the rule that set them, over the limit of %d (#1662): the writer must set `tlFrom` (jobs/recheck.py tlfrom)' % (t, TL_UNSOURCED_LIMIT))
     n = about_unsourced(root)
     if n > ABOUT_UNSOURCED_LIMIT: errs.append('%d species sentences have no record of the page and revision they were read from, over the limit of %d (#1802): the job that wrote the sentence must set `aboutFrom` (jobs/recheck.py aboutrefresh)' % (n, ABOUT_UNSOURCED_LIMIT))
+    du, dl, db = desc_counts(root)
+    if du > DESC_UNSOURCED_LIMIT: errs.append('%d species descriptions have no record of how they were made, over the limit of %d (#1921): the writer must set `descFrom` (jobs/recheck.py descfrom)' % (du, DESC_UNSOURCED_LIMIT))
+    if dl > DESC_LEGACY_LIMIT: errs.append('%d species descriptions are legacy (origin unknown), over the limit of %d (#1921): a new description must name its rule' % (dl, DESC_LEGACY_LIMIT))
+    if db: errs.append('%d species descriptions have a `descFrom` that is not a known rule with a day, or says role-v1 for text that is not that template (#1921)' % db)
     if a > ABOUT_UNSTAMPED_LIMIT: errs.append('%d species sentences have no Wikipedia revision recorded, over the limit of %d (#1662): the job that wrote them must call lib/speciessource.stamp' % (a, ABOUT_UNSTAMPED_LIMIT))
     if c > CONSERVATION_UNDATED_LIMIT: errs.append('%d conservation entries have no date, over the limit of %d (#1662): the job that wrote them must set `at`' % (c, CONSERVATION_UNDATED_LIMIT))
     return errs
