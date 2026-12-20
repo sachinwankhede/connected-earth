@@ -95,21 +95,21 @@ class T(unittest.TestCase):
     def test_record_for_no_place_and_missing_story_record(self):
         r = tree({'p': place({'story': 'A story.'})}); pi.stamp(r); x = pi.PlaceInputs(r); x.recs['gone'] = {'web': {}}; x.commit()
         errs, warns = pi.PlaceInputs(r).check(); self.assertTrue(any('gone' in e for e in errs)); self.assertTrue(any('story' in w for w in warns))
-        x = pi.PlaceInputs(r); x.recs.pop('gone'); x.set_story('p', 'w', 'j'); x.commit()
+        x = pi.PlaceInputs(r); x.recs.pop('gone'); x.set_story('p', 'w', 'j', title='P'); x.commit()
         self.assertEqual(pi.PlaceInputs(r).check(), ([], []))
         st = pi.PlaceInputs(r).recs['p']['story']; self.assertEqual((st['writer'], st['judge']), ('w', 'j')); self.assertNotIn('research', st)   # no research text or hash is kept (#1301)
         x = pi.PlaceInputs(r); x.recs['p']['story'] = {'at': 'd', 'writer': 'w'}; x.commit(); self.assertTrue(any('incomplete' in e for e in pi.PlaceInputs(r).check()[0]))   # a record needs at, writer and judge
-        x = pi.PlaceInputs(r); x.recs['p']['story'] = {'at': 'd', 'research': 'h'}; x.commit(); self.assertEqual(pi.PlaceInputs(r).check()[0], [])   # the one older record with a hash stays valid
+        x = pi.PlaceInputs(r); x.recs['p']['story'] = {'at': 'd', 'research': 'h', 'from': {'src': 'https://en.wikipedia.org/wiki/P', 'at': '2026-12-20'}}; x.commit(); self.assertEqual(pi.PlaceInputs(r).check()[0], [])   # the one older record with a hash stays valid
 
     def test_a_story_with_no_record_fails_once_over_the_limit(self):
         # P6 (a ratchet): the older stories without a record stay allowed up to the limit; one more fails the gate, and stamping one brings the count down
         r = tree({'p': place({'story': 'A story.'}), 'q': place({'story': 'Another.'})}); pi.stamp(r)
-        old = pi.STORY_RECORD_LIMIT
+        old = pi.STORY_RECORD_LIMIT; old_src = pi.STORY_SOURCE_LIMIT; pi.STORY_SOURCE_LIMIT = 99   # this test is about the record, not the source page
         try:
             pi.STORY_RECORD_LIMIT = 2; errs, warns = pi.PlaceInputs(r).check(); self.assertEqual(errs, []); self.assertEqual(len(warns), 1)
             pi.STORY_RECORD_LIMIT = 1; errs, _ = pi.PlaceInputs(r).check(); self.assertEqual(len(errs), 1); self.assertIn('P6', errs[0]); self.assertIn('over the limit of 1', errs[0])
             x = pi.PlaceInputs(r); x.set_story('p', 'w', 'j'); x.commit(); self.assertEqual(pi.PlaceInputs(r).check()[0], [])
-        finally: pi.STORY_RECORD_LIMIT = old
+        finally: pi.STORY_RECORD_LIMIT = old; pi.STORY_SOURCE_LIMIT = old_src
 
     def test_a_story_source_is_the_wikipedia_page_and_a_day(self):
         # #1898: a story names the Wikipedia article it can be checked against; a record with only that still has no record of how it was made (P6)
