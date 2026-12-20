@@ -81,9 +81,17 @@ def name_unsourced(root):
     import species as _s
     return sum(1 for r in _s.table(root).values() if r.get('sk') == 'taxon' and r.get('name') and not r.get('nameFrom'))
 
+ABOUT_UNSOURCED_LIMIT = 193   # species rows (taxa and groups) with a sentence and no `aboutFrom` (19 Dec, #1802 stage 4): the same ratchet; `jobs/recheck.py aboutrefresh` reads each page again and sets both, then the limit falls to what is held
+
+def about_unsourced(root):
+    import species as _s
+    return sum(1 for r in _s.table(root).values() if r.get('sk') in ('taxon', 'group') and r.get('about') and not r.get('aboutFrom'))
+
 def check(root):
     a, c = counts(root); errs = row_errors(root) + file_errors(root); u = name_unsourced(root)
     if u > NAME_UNSOURCED_LIMIT: errs.append('%d species names have no record of where they are shown, over the limit of %d (#1802): the job that wrote the name must set `nameFrom` (jobs/recheck.py namefrom)' % (u, NAME_UNSOURCED_LIMIT))
+    n = about_unsourced(root)
+    if n > ABOUT_UNSOURCED_LIMIT: errs.append('%d species sentences have no record of the page and revision they were read from, over the limit of %d (#1802): the job that wrote the sentence must set `aboutFrom` (jobs/recheck.py aboutrefresh)' % (n, ABOUT_UNSOURCED_LIMIT))
     if a > ABOUT_UNSTAMPED_LIMIT: errs.append('%d species sentences have no Wikipedia revision recorded, over the limit of %d (#1662): the job that wrote them must call lib/speciessource.stamp' % (a, ABOUT_UNSTAMPED_LIMIT))
     if c > CONSERVATION_UNDATED_LIMIT: errs.append('%d conservation entries have no date, over the limit of %d (#1662): the job that wrote them must set `at`' % (c, CONSERVATION_UNDATED_LIMIT))
     return errs
