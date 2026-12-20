@@ -37,5 +37,9 @@
   "title": "Insular flying fox",
   "rev": 1390137823,
   "at": "2026-12-20"
+ },
+ "tlFrom": {
+  "rule": "legacy",
+  "at": "2026-12-20"
  }
 }

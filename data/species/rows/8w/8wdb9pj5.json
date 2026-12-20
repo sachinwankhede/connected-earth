@@ -36,5 +36,9 @@
   "title": "Uinta chipmunk",
   "rev": 1391808286,
   "at": "2026-12-20"
+ },
+ "tlFrom": {
+  "rule": "order-default",
+  "at": "2026-12-20"
  }
 }

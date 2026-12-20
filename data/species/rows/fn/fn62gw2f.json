@@ -38,5 +38,9 @@
   "title": "Dryobates pubescens",
   "rev": 1386475601,
   "at": "2026-12-20"
+ },
+ "tlFrom": {
+  "rule": "legacy",
+  "at": "2026-12-20"
  }
 }

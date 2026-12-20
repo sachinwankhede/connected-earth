@@ -37,5 +37,9 @@
   "title": "Acharia stimulea",
   "rev": 1386655811,
   "at": "2026-12-20"
+ },
+ "tlFrom": {
+  "rule": "order-default",
+  "at": "2026-12-20"
  }
 }

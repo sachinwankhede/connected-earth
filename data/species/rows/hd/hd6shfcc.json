@@ -38,5 +38,9 @@
   "src": "gbif",
   "at": "2026-12-19",
   "id": "9568685"
+ },
+ "tlFrom": {
+  "rule": "carnivore-wording",
+  "at": "2026-12-20"
  }
 }

@@ -37,5 +37,9 @@
   "title": "Cingilia",
   "rev": 1361897154,
   "at": "2026-12-20"
+ },
+ "tlFrom": {
+  "rule": "order-default",
+  "at": "2026-12-20"
  }
 }

@@ -37,5 +37,9 @@
   "title": "Strangalepta",
   "rev": 1218610521,
   "at": "2026-12-20"
+ },
+ "tlFrom": {
+  "rule": "legacy",
+  "at": "2026-12-20"
  }
 }

@@ -38,5 +38,9 @@
   "title": "Myocastor coypus",
   "rev": 1391969778,
   "at": "2026-12-20"
+ },
+ "tlFrom": {
+  "rule": "herbivore-wording",
+  "at": "2026-12-20"
  }
 }

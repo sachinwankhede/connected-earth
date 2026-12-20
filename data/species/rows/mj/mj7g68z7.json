@@ -38,5 +38,9 @@
   "title": "Antarctic krill",
   "rev": 1391953903,
   "at": "2026-12-20"
+ },
+ "tlFrom": {
+  "rule": "legacy",
+  "at": "2026-12-20"
  }
 }

@@ -40,5 +40,9 @@
   "src": "wikidata",
   "at": "2026-12-19",
   "id": "Q652159"
+ },
+ "tlFrom": {
+  "rule": "order-default",
+  "at": "2026-12-20"
  }
 }

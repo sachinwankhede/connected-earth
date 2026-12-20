@@ -37,5 +37,9 @@
   "title": "Ascia",
   "rev": 1373805145,
   "at": "2026-12-20"
+ },
+ "tlFrom": {
+  "rule": "order-default",
+  "at": "2026-12-20"
  }
 }

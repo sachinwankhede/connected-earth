@@ -37,5 +37,9 @@
   "title": "Black-tailed jackrabbit",
   "rev": 1387408067,
   "at": "2026-12-20"
+ },
+ "tlFrom": {
+  "rule": "order-default",
+  "at": "2026-12-20"
  }
 }

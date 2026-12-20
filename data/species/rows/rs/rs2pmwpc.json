@@ -37,5 +37,9 @@
   "title": "Romalea",
   "rev": 1364961348,
   "at": "2026-12-20"
+ },
+ "tlFrom": {
+  "rule": "order-default",
+  "at": "2026-12-20"
  }
 }

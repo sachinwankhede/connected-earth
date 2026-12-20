@@ -37,5 +37,9 @@
   "title": "Felis catus",
   "rev": 1392142441,
   "at": "2026-12-20"
+ },
+ "tlFrom": {
+  "rule": "carnivore-wording",
+  "at": "2026-12-20"
  }
 }

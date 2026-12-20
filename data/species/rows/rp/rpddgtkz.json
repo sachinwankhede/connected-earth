@@ -37,5 +37,9 @@
   "title": "Sceloporus occidentalis",
   "rev": 1384422436,
   "at": "2026-12-20"
+ },
+ "tlFrom": {
+  "rule": "legacy",
+  "at": "2026-12-20"
  }
 }

@@ -36,5 +36,9 @@
  "nameFrom": {
   "src": "wikipedia-page",
   "at": "2026-12-19"
+ },
+ "tlFrom": {
+  "rule": "plant",
+  "at": "2026-12-20"
  }
 }

@@ -37,5 +37,9 @@
   "title": "Boa imperator",
   "rev": 1388374263,
   "at": "2026-12-20"
+ },
+ "tlFrom": {
+  "rule": "legacy",
+  "at": "2026-12-20"
  }
 }

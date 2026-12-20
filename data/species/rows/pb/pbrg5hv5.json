@@ -37,5 +37,9 @@
   "title": "Spotted hyena",
   "rev": 1391906722,
   "at": "2026-12-20"
+ },
+ "tlFrom": {
+  "rule": "legacy",
+  "at": "2026-12-20"
  }
 }

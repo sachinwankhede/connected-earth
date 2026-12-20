@@ -34,5 +34,9 @@
  "nameFrom": {
   "src": "wikipedia-redirect",
   "at": "2026-12-19"
+ },
+ "tlFrom": {
+  "rule": "legacy",
+  "at": "2026-12-20"
  }
 }
