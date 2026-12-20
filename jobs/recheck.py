@@ -333,6 +333,7 @@ def main(argv):
     elif mode == 'namelinkdrop':
         n, held = drop_name_links(root, dry); print('stored name links%s: %d taken out, %d held (no id to build the link from)' % (' (dry run, nothing written)' if dry else '', n, len(held)))
         for k in held: print('  held', k)
+        return 0
     elif mode == 'fill':
         c, n, e = fill_about_from(root, dry); print('about source in rows%s: %d rows set, %d with no revision yet, %d with no sentence' % (' (dry run, nothing written)' if dry else '', c, n, e)); return 0
     elif mode == 'retirecons':
