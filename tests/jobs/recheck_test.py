@@ -208,6 +208,20 @@ class ConsById(unittest.TestCase):   # #1802 stage 4: asked by the recorded Wiki
     def test_no_answer_changes_nothing(self):
         c, _ = rc.recheck_cons_by_id('.', lambda ids: None, '2026-12-19', 0, False, crows(a1={'c': 'LC', 'q': 'Q1'})); self.assertEqual(c['no answer'], 1)
 
+class NamesByLatin(unittest.TestCase):   # #1886
+    def test_wikidata_keeps_the_name_and_the_rest_take_the_latin_name_from_gbif(self):
+        import tempfile, rows_test as RT, species
+        d = tempfile.mkdtemp(); RT.build(d)
+        for sid, nm, lat, key in (('a1', 'Wild oak', 'Quercus sinuata', 5), ('b1', 'Odd name', 'Aus bus', 7)):
+            RT.w(d, 'data/species/rows/%s/%s.json' % (sid, sid), dict(RT.row(sid, nm, 'Other page', latin=lat, tl=1), tax={'rank': 'SPECIES', 'key': key, 'at': '2026-12-01', 'src': 'gbif'}), indent=1)
+        RT.w(d, 'data/species/search_vocabulary.json', {'also_called': {}}, indent=0)
+        ask = lambda q: [{'n': {'value': 'Quercus sinuata'}, 'i': {'value': 'http://www.wikidata.org/entity/Q9'}, 'a': {'value': 'Wild Oak'}}]
+        ch, held = rc.names_by_latin(d, ask, '2026-12-20', 0, False); t = species.table(d)
+        self.assertEqual({c[0]: c[3] for c in ch if c[0] in ('a1', 'b1')}, {'a1': 'wikidata Q9', 'b1': 'gbif 7'})
+        self.assertEqual((t['a1']['name'], t['a1']['nameFrom']['src'], t['a1']['nameFrom']['id']), ('Wild oak', 'wikidata', 'Q9'))
+        self.assertEqual((t['b1']['name'], t['b1']['nameFrom']['src'], t['b1']['nameFrom']['id']), ('Aus bus', 'gbif', '7'))
+        self.assertEqual(json.load(open(os.path.join(d, 'data/species/search_vocabulary.json')))['also_called']['b1'], ['Odd name'])
+
 class RetireConservation(unittest.TestCase):   # #1802 stage 3b
     def _root(self, row_cons, asked=('abc',)):
         import tempfile
