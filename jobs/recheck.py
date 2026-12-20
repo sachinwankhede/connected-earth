@@ -340,6 +340,11 @@ def rename_unsourced(root, get, today, limit=0, dry=True):
             if (res or {}).get('status') == 'refused': held[sid] = (name, 'not-species: ' + str(((res or {}).get('errors') or ['refused'])[0])[:90])
             else: changed.append((sid, name, name + ' (now a group row)'))
             continue
+        if norm(t) == norm(name) and norm(t) != norm(r.get('latin')):   # the page is titled exactly by the name the row has (a common name): the page title is its source; nothing is renamed
+            res = w.update(sid, {'nameFrom': {'src': 'wikipedia-title', 'at': today}}, dry=dry)
+            if (res or {}).get('status') == 'refused': held[sid] = (name, 'refused')
+            else: changed.append((sid, name, name))
+            continue
         if norm(t) != norm(r.get('latin')): held[sid] = (name, 'other-title: page "%s", Latin "%s"' % (t, r.get('latin'))); continue
         ch = {'name': t, 'nameFrom': {'src': 'wikipedia-title', 'link': 'https://en.wikipedia.org/wiki/' + urllib.parse.quote(t.replace(' ', '_')), 'at': today}}
         res = w.update(sid, ch, dry=dry)
