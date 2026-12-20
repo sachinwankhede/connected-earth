@@ -5,7 +5,7 @@
  "wiki": "Saxaul sparrow",
  "desc": "A small sparrow tied to saxaul and desert shrubs that eats seeds and some insects. Prey for shrikes, owls and snakes.",
  "ic": "meadowlark",
- "about": "The saxaul sparrow is a passerine bird of the sparrow family (Passeridae), found in parts of Central Asia.",
+ "about": "The Saxaul Sparrow is a passerine bird of the sparrow family (Passeridae), found in parts of Central Asia.",
  "sid": "7gkg65f7",
  "sk": "taxon",
  "src": "legacy",
@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Saxaul_sparrow",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Saxaul sparrow",
+  "rev": 1387883505,
+  "at": "2026-12-20"
  }
 }

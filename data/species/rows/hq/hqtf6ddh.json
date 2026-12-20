@@ -30,7 +30,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Mayfly",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Mayfly",
+  "rev": 1388905011,
+  "at": "2026-12-20"
  }
 }

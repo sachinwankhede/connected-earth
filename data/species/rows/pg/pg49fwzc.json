@@ -5,7 +5,7 @@
  "wiki": "Southern screamer",
  "desc": "A goose-like wetland bird that grazes leaves, stems and seeds of aquatic plants in marshes and flooded meadows.",
  "ic": "meadowlark",
- "about": "The southern screamer is a species of bird in family Anhimidae of the waterfowl order Anseriformes. It is found in Argentina, Bolivia, Brazil, Paraguay, Peru, and Uruguay.",
+ "about": "The southern screamer, also known as the crested screamer, is a species of bird in family Anhimidae of the waterfowl order Anseriformes.",
  "sid": "pg49fwzc",
  "sk": "taxon",
  "src": "legacy",
@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Southern_screamer",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Southern screamer",
+  "rev": 1391206257,
+  "at": "2026-12-20"
  }
 }

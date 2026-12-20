@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Hagenia",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Hagenia",
+  "rev": 1380881934,
+  "at": "2026-12-20"
  }
 }

@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Leucocrinum",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Leucocrinum",
+  "rev": 1388887689,
+  "at": "2026-12-20"
  }
 }

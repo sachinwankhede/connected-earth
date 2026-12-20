@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Synandra",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Synandra",
+  "rev": 1297901900,
+  "at": "2026-12-20"
  }
 }

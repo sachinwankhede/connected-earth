@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Himalayan_snowcock",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Himalayan snowcock",
+  "rev": 1388683180,
+  "at": "2026-12-20"
  }
 }

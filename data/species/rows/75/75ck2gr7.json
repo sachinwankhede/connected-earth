@@ -5,10 +5,15 @@
  "wiki": "Dasyochloa",
  "desc": "Fluffgrass (Dasyochloa): a plant that turns sunlight into food. Recorded 42 times near the park in GBIF.",
  "ic": "grass",
- "about": "Dasyochloa is a monotypic genus containing the single species Dasyochloa pulchella, also known as desert fluff-grass or low woollygrass.",
+ "about": "Munroa is a genus of New World plants in the grass family, native to North and South America. Species Munroa andina Phil.",
  "sid": "75ck2gr7",
  "sk": "group",
  "src": "legacy",
  "stage": "pilot",
- "was": "dasyochloa"
+ "was": "dasyochloa",
+ "aboutFrom": {
+  "title": "Dasyochloa",
+  "rev": 1384661428,
+  "at": "2026-12-20"
+ }
 }

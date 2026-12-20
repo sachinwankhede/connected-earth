@@ -5,7 +5,7 @@
  "wiki": "Spigelia marilandica",
  "desc": "Indian-pink (Spigelia marilandica): a plant that turns sunlight into food. Recorded 11 times near the park in GBIF.",
  "ic": "aspen",
- "about": "Spigelia marilandica, the woodland pinkroot or Indian pink is a herbacious perennial wildflower in the Loganiaceae family native to inland areas of the Southeastern and Midwestern United States.",
+ "about": "Spigelia marilandica, the woodland pinkroot or Indian pink is a herbaceous perennial wildflower in the Loganiaceae family native to inland areas of the Southeastern and Midwestern United States.",
  "sid": "gnc47c88",
  "sk": "taxon",
  "src": "legacy",
@@ -31,7 +31,12 @@
  },
  "nameFrom": {
   "src": "gbif",
-  "link": "https://www.gbif.org/species/5414398",
-  "at": "2026-12-19"
+  "at": "2026-12-19",
+  "id": "5414398"
+ },
+ "aboutFrom": {
+  "title": "Spigelia marilandica",
+  "rev": 1386243209,
+  "at": "2026-12-20"
  }
 }

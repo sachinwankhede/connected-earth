@@ -5,10 +5,15 @@
  "wiki": "Acraea",
  "desc": "A large genus of butterflies, many species recorded in the Nyungwe area. Adults visit flowers for nectar.",
  "ic": "hopper",
- "about": "Acraea (Ancient Greek: Ἀκραία means 'of the heights' from akraios) was a name that had several uses in Greek and Roman mythology.",
+ "about": "Acraea was a name that had several uses in Greek and Roman mythology.",
  "sid": "6thz7rj2",
  "sk": "group",
  "src": "legacy",
  "was": "acraea",
- "stage": "pilot"
+ "stage": "pilot",
+ "aboutFrom": {
+  "title": "Acraea",
+  "rev": 1387314304,
+  "at": "2026-12-20"
+ }
 }

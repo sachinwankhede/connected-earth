@@ -31,7 +31,12 @@
  },
  "nameFrom": {
   "src": "wikidata",
-  "link": "https://www.wikidata.org/wiki/Q146555",
-  "at": "2026-12-19"
+  "at": "2026-12-19",
+  "id": "Q146555"
+ },
+ "aboutFrom": {
+  "title": "Solanum",
+  "rev": 1392254831,
+  "at": "2026-12-20"
  }
 }

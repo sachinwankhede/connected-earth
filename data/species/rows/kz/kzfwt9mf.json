@@ -30,7 +30,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-redirect",
-  "link": "https://en.wikipedia.org/w/index.php?title=American_climbing_fern&redirect=no",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Lygodium palmatum",
+  "rev": 1390825337,
+  "at": "2026-12-20"
  }
 }

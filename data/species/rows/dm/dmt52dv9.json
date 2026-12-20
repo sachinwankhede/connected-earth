@@ -31,7 +31,12 @@
  },
  "nameFrom": {
   "src": "wikidata",
-  "link": "https://www.wikidata.org/wiki/Q130730",
-  "at": "2026-12-19"
+  "at": "2026-12-19",
+  "id": "Q130730"
+ },
+ "aboutFrom": {
+  "title": "Ardea alba",
+  "rev": 1390754607,
+  "at": "2026-12-20"
  }
 }

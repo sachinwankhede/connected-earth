@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Hydrilla",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Hydrilla",
+  "rev": 1383411914,
+  "at": "2026-12-20"
  }
 }

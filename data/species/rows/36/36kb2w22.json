@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-redirect",
-  "link": "https://en.wikipedia.org/w/index.php?title=Laurel_sumac&redirect=no",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Malosma",
+  "rev": 1381959176,
+  "at": "2026-12-20"
  }
 }

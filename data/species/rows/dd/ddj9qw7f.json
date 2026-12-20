@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-redirect",
-  "link": "https://en.wikipedia.org/w/index.php?title=Sweetbush&redirect=no",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Bebbia",
+  "rev": 1298357558,
+  "at": "2026-12-20"
  }
 }

@@ -31,7 +31,12 @@
  },
  "nameFrom": {
   "src": "wikidata",
-  "link": "https://www.wikidata.org/wiki/Q13070310",
-  "at": "2026-12-19"
+  "at": "2026-12-19",
+  "id": "Q13070310"
+ },
+ "aboutFrom": {
+  "title": "Leitneria",
+  "rev": 1315049439,
+  "at": "2026-12-20"
  }
 }

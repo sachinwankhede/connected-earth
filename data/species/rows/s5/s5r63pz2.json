@@ -5,7 +5,7 @@
  "wiki": "Basra reed warbler",
  "desc": "Breeds in dense reed and papyrus beds of the Tigris-Euphrates system. Drainage nearly destroyed its habitat and it is endangered.",
  "ic": "meadowlark",
- "about": "The Basra reed warbler is a \"warbler\" of the genus Acrocephalus.",
+ "about": "The Basra reed warbler is a species of warbler in the family Acrocephalidae.",
  "sid": "s5r63pz2",
  "sk": "taxon",
  "src": "legacy",
@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Basra_reed_warbler",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Basra reed warbler",
+  "rev": 1388093550,
+  "at": "2026-12-20"
  }
 }

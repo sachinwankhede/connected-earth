@@ -32,7 +32,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/European_beech",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "European beech",
+  "rev": 1385287958,
+  "at": "2026-12-20"
  }
 }

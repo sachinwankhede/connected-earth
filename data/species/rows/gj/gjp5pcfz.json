@@ -5,7 +5,7 @@
  "wiki": "Canis latrans",
  "desc": "Coyote (Canis latrans): a top predator in this web. Recorded 1 times near the park in GBIF.",
  "ic": "coyote",
- "about": "The coyote (/kaɪ(j)oʊt(i)/, KY-(y)oh-t(ee)) is a species of canine also known as the American jackal, prairie wolf, and brush wolf.",
+ "about": "The coyote (/kaɪ(j)oʊt(i)/, KY-(y)oh-t(ee)) is a species of canine that is also known as the prairie wolf, the brush wolf, and the American jackal.",
  "sid": "gjp5pcfz",
  "sk": "taxon",
  "src": "legacy",
@@ -31,7 +31,12 @@
  },
  "nameFrom": {
   "src": "wikidata",
-  "link": "https://www.wikidata.org/wiki/Q44299",
-  "at": "2026-12-19"
+  "at": "2026-12-19",
+  "id": "Q44299"
+ },
+ "aboutFrom": {
+  "title": "Canis latrans",
+  "rev": 1392245896,
+  "at": "2026-12-20"
  }
 }

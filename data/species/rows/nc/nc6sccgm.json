@@ -32,7 +32,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Faidherbia",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Faidherbia",
+  "rev": 1384648100,
+  "at": "2026-12-20"
  }
 }

@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Camnula",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Camnula",
+  "rev": 1386975183,
+  "at": "2026-12-20"
  }
 }

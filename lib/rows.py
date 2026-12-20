@@ -17,7 +17,7 @@ R7 a licensed picture) is looked up by the species process before it calls add, 
 import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 for _d in ('lib', 'build', 'jobs'): sys.path.insert(0, os.path.join(ROOT, _d))
-import species
+import species, sourcelinks
 from place_photos import _write_json
 
 KINDS = ('taxon', 'group', 'resource')
@@ -204,6 +204,7 @@ class Rows:
 
     def add(self, row, dry=False):
         """Write a whole new row, or refuse with the rules it breaks. The files a row needs (picture, taxonomy, summary) are written by the caller before this, the row last."""
+        if isinstance(row.get('nameFrom'), dict): row = dict(row, nameFrom=sourcelinks.compact_name_from(row['nameFrom']))   # the link is built from the ids, not stored (#1852)
         errs = self.check(row)
         if errs: return self._refuse('add', row.get('sid'), errs, dry)
         if not dry:
@@ -222,6 +223,7 @@ class Rows:
         if new.get('cons') is None: new.pop('cons', None)
         if 'nameFrom' not in changes and old.get('name') != new.get('name'): new.pop('nameFrom', None)   # the source showed the old name (#1799)
         if new.get('nameFrom') is None: new.pop('nameFrom', None)
+        elif 'nameFrom' in changes: new['nameFrom'] = sourcelinks.compact_name_from(new['nameFrom'])   # the link is built from the ids, not stored (#1852)
         if new.get('stage') is None: new.pop('stage', None)   # no stage means main: the key goes, it is not written as null
         if new == old: return self._result('update', 'unchanged', sid, dry)
         errs = self.check(new, old)

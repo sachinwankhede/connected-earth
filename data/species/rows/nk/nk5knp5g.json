@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Heteromeles",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Heteromeles",
+  "rev": 1373849936,
+  "at": "2026-12-20"
  }
 }

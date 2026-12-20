@@ -29,7 +29,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Springtail",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Springtail",
+  "rev": 1390842824,
+  "at": "2026-12-20"
  }
 }

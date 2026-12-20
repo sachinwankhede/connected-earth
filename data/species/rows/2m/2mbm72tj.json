@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Umbellularia",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Umbellularia",
+  "rev": 1385749860,
+  "at": "2026-12-20"
  }
 }

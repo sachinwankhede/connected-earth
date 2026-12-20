@@ -32,7 +32,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Ascophyllum",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Ascophyllum",
+  "rev": 1374663903,
+  "at": "2026-12-20"
  }
 }

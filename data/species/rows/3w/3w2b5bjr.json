@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Chaetadelpha",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Chaetadelpha",
+  "rev": 1366335842,
+  "at": "2026-12-20"
  }
 }

@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Elk",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Elk",
+  "rev": 1390147146,
+  "at": "2026-12-20"
  }
 }

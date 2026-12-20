@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Pseudoedophrys",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Pseudoedophrys",
+  "rev": 1195161792,
+  "at": "2026-12-20"
  }
 }

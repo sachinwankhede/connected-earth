@@ -23,6 +23,24 @@ def link(kind, ident):
     if not rule or not isinstance(ident, (str, int)) or not rule[0].match(str(ident)): return None
     return rule[1](str(ident))
 
+def name_link(r):
+    """The link that shows a species row's name (#1852), built from the row and its `nameFrom` {src, at[, id]}: nothing stores the link. wikipedia-title: the page named by the row's name; wikipedia-page: the row's page (`wiki`); wikipedia-redirect: the redirect page of the name itself (not followed); wikidata and gbif: their `id`. A row that still stores a `link` (before the species run that drops it) returns that. None when the record cannot make one."""
+    nf = (r or {}).get('nameFrom') or {}; s = nf.get('src')
+    if nf.get('link'): return nf['link']
+    if s == 'wikipedia-title': return link('wikipedia-title', r.get('name'))
+    if s == 'wikipedia-page': return link('wikipedia-title', r.get('wiki'))
+    if s == 'wikipedia-redirect' and r.get('name'): return 'https://en.wikipedia.org/w/index.php?title=%s&redirect=no' % urllib.parse.quote(str(r['name']).replace(' ', '_'))
+    if s == 'wikidata': return link('wikidata', nf.get('id'))
+    if s == 'gbif': return link('gbif-species', nf.get('id'))
+    return None
+
+def compact_name_from(nf):
+    """A `nameFrom` as the writers give it ({src, link, at}) becomes what a row stores: {src, at} plus the `id` of the Wikidata item or GBIF species (the link comes from `name_link`). Already compact: unchanged."""
+    if not isinstance(nf, dict) or 'link' not in nf: return nf
+    out = {'src': nf.get('src'), 'at': nf.get('at')}
+    if nf.get('src') in ('wikidata', 'gbif'): out['id'] = str(nf['link']).rstrip('/').rsplit('/', 1)[-1]
+    return out
+
 def evidence_link(e):
     """The link of a place's area evidence `gbif:<taxon key>:<shape>:<occurrence id>` (#1456); a URL is itself the link; the bare word `search` has none (#1519)."""
     if isinstance(e, str) and e.startswith('http'): return e

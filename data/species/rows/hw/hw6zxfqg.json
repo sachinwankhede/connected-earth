@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Nandina",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Nandina",
+  "rev": 1383414273,
+  "at": "2026-12-20"
  }
 }

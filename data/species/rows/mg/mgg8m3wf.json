@@ -31,7 +31,12 @@
  },
  "nameFrom": {
   "src": "wikidata",
-  "link": "https://www.wikidata.org/wiki/Q17490205",
-  "at": "2026-12-19"
+  "at": "2026-12-19",
+  "id": "Q17490205"
+ },
+ "aboutFrom": {
+  "title": "Homalosorus",
+  "rev": 1314235624,
+  "at": "2026-12-20"
  }
 }

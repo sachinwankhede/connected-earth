@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Honckenya",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Honckenya",
+  "rev": 1365563479,
+  "at": "2026-12-20"
  }
 }

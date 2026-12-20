@@ -30,7 +30,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Florida_panther",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Florida panther",
+  "rev": 1389440067,
+  "at": "2026-12-20"
  }
 }

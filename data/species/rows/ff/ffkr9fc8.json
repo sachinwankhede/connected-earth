@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Amphiscirpus",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Amphiscirpus",
+  "rev": 1390738799,
+  "at": "2026-12-20"
  }
 }

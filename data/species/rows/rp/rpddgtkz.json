@@ -5,7 +5,7 @@
  "wiki": "Sceloporus occidentalis",
  "desc": "Western Fence Lizard (Sceloporus occidentalis): hunts or scavenges other animals. Recorded 5 times near the park in GBIF.",
  "ic": "quad",
- "about": "The western fence lizard is a species of lizard native to Arizona, New Mexico, and California, as well as Idaho, Nevada, Oregon, Utah, Washington, and Northern Mexico.",
+ "about": "The western fence lizard is a species of lizard native to Arizona, New Mexico, and California, as well as Wyoming, Idaho, Nevada, Oregon, Utah, Washington, and Northern Mexico.",
  "sid": "rpddgtkz",
  "sk": "taxon",
  "src": "legacy",
@@ -30,7 +30,12 @@
  },
  "nameFrom": {
   "src": "wikidata",
-  "link": "https://www.wikidata.org/wiki/Q3100791",
-  "at": "2026-12-19"
+  "at": "2026-12-19",
+  "id": "Q3100791"
+ },
+ "aboutFrom": {
+  "title": "Sceloporus occidentalis",
+  "rev": 1384422436,
+  "at": "2026-12-20"
  }
 }

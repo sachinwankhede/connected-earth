@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-redirect",
-  "link": "https://en.wikipedia.org/w/index.php?title=Starvine&redirect=no",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Brandegea",
+  "rev": 1378648876,
+  "at": "2026-12-20"
  }
 }

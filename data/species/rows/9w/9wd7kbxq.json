@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Garberia",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Garberia",
+  "rev": 1320745992,
+  "at": "2026-12-20"
  }
 }

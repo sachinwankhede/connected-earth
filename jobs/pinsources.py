@@ -69,6 +69,22 @@ def moved_source(root, pid, e, seen_one, records):
     if not url: return None   # a boundary with no link is a check, not a source
     return {'lat': round(c[0], 4), 'lon': round(c[1], 4), 'pinsrc': 'https://en.wikipedia.org/wiki/%s (Wikidata coordinate %s lies inside the %s boundary at %s; the old point %.4f,%.4f lay outside it, %s km away)' % (title.replace(' ', '_'), qid, rec.get('source') or 'recorded', url, e['lat'], e['lon'], d)}
 
+SNAP_KM = 5.0   # a point this close to its recorded boundary is moved just inside it (owner 19 Dec, #1845 regions: the boundary is the source, the point is where the place is drawn)
+
+def snap_source(root, pid, e, records):
+    """A point to MOVE to (#1845): the place has a recorded boundary with a link (PAD-US, OpenStreetMap or Wikidata), our point lies outside it by less than SNAP_KM and no Wikipedia coordinate decided it. The new point is the nearest point inside the boundary; the source is the boundary's own link with the reason, the old point and the distance. Returns {'lat', 'lon', 'pinsrc'} or None."""
+    import outline_check, sourcelinks
+    try: o = json.load(open(os.path.join(root, 'data', 'outlines', pid + '.json'), encoding='utf-8'))
+    except (OSError, ValueError): return None
+    rings = [r for r in (o.get('r') or []) if isinstance(r, list) and len(r) >= 4 and len(r) % 2 == 0]
+    url = sourcelinks.outline_link(records.get(pid) or {}, o)
+    if not rings or not url or outline_check.inside(e['lon'], e['lat'], rings): return None   # a boundary with no link is a check, not a source
+    d = outline_check.distance_km(e['lon'], e['lat'], rings)
+    if d >= SNAP_KM: return None
+    p = outline_check.inside_point_near(e['lon'], e['lat'], rings)
+    if not p: return None
+    return {'lat': p[1], 'lon': p[0], 'pinsrc': '%s (the point of this place lay %.1f km outside this boundary; moved to the nearest point inside it; old point %.4f,%.4f)' % (url, d, e['lat'], e['lon'])}
+
 def decide(root, get, cap=300, retry_unknown=False, seen=None):
     """(lines, counts): updateplaces lines for at most `cap` places whose map point has no source LINK (none, `unknown`, or only an `inside its outline` check); counts by how."""
     import place_inputs
@@ -89,7 +105,7 @@ def decide(root, get, cap=300, retry_unknown=False, seen=None):
     wd = wikidata_sources(left[:cap], get, seen=seen) if get else {}
     for pid, e in left[:cap]:
         if pid in wd: how[pid] = ('wikipedia', wd[pid]); continue
-        mv = moved_source(root, pid, e, seen.get(pid), records)
+        mv = moved_source(root, pid, e, seen.get(pid), records) or snap_source(root, pid, e, records)
         how[pid] = ('moved', mv) if mv else ('unknown', 'unknown')
     order = [pid for pid, _ in todo if pid in how][:cap]
     counts = {}

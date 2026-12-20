@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Cheetah",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Cheetah",
+  "rev": 1391902714,
+  "at": "2026-12-20"
  }
 }

@@ -46,6 +46,32 @@ def _seg(px, py, ax, ay, bx, by):
 def distance_km(x, y, rings):
     return min((_seg(x, y, r[i], r[i + 1], r[i + 2], r[i + 3]) for r in rings for i in range(0, len(r) - 3, 2)), default=0.0)
 
+def nearest_boundary_point(x, y, rings):
+    """(lon, lat, km) of the point on the outline's edge nearest to (x, y)."""
+    best = None
+    for r in rings:
+        for i in range(0, len(r) - 3, 2):
+            ax, ay, bx, by = r[i], r[i + 1], r[i + 2], r[i + 3]; k = math.cos(math.radians(y))
+            dx, dy = (bx - ax) * k, by - ay; px, py = (x - ax) * k, y - ay
+            t = 0 if dx == dy == 0 else max(0, min(1, (px * dx + py * dy) / (dx * dx + dy * dy)))
+            qx, qy = ax + t * (bx - ax), ay + t * dy
+            d = math.hypot((x - qx) * k, y - qy) * 111.2
+            if best is None or d < best[2]: best = (qx, qy, d)
+    return best
+
+def inside_point_near(x, y, rings):
+    """The point INSIDE the outline nearest to (x, y), rounded to 4 decimals (about 10 m), for a point that lies just outside it (#1845): start at the nearest point of the edge and step inward by growing radii until one candidate lies inside; of those, the one nearest to (x, y). None when the outline has no edge or nothing inside is found within about 3 km of the edge."""
+    b = nearest_boundary_point(x, y, rings)
+    if not b: return None
+    k = math.cos(math.radians(y)) or 1e-6
+    for r in (0.0003, 0.001, 0.003, 0.01, 0.03):
+        cands = []
+        for j in range(24):
+            a = j * math.pi / 12; cx, cy = round(b[0] + r * math.cos(a) / k, 4), round(b[1] + r * math.sin(a), 4)
+            if inside(cx, cy, rings): cands.append((math.hypot((cx - x) * k, cy - y), cx, cy))
+        if cands: c = min(cands); return (c[1], c[2])
+    return None
+
 def outside(root, km=5.0):
     out = []
     for f in sorted(glob.glob(os.path.join(root, 'data', 'outlines', '*.json'))):

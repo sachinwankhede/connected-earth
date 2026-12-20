@@ -5,7 +5,7 @@
  "wiki": "Cercis canadensis",
  "desc": "Eastern Redbud (Cercis canadensis): a plant that turns sunlight into food. Recorded 2 times near the park in GBIF.",
  "ic": "aspen",
- "about": "Cercis canadensis, the eastern redbud, is a large deciduous shrub or small tree, native to eastern North America from southern Michigan south to central Mexico, west to New Mexico, but able to thrive…",
+ "about": "Cercis canadensis, commonly known as the eastern redbud or Judas-tree, is a small tree with pink flowers that is native to eastern North America. The flowers and roasted seeds are edible.",
  "sid": "h2rsvcf3",
  "sk": "taxon",
  "src": "legacy",
@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-redirect",
-  "link": "https://en.wikipedia.org/w/index.php?title=Eastern_Redbud&redirect=no",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Cercis canadensis",
+  "rev": 1389819814,
+  "at": "2026-12-20"
  }
 }

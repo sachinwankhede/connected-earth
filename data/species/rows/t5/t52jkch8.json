@@ -5,7 +5,7 @@
  "wiki": "Chinese water deer",
  "desc": "Lives among tall reeds, swamps and fields along rivers. Wikipedia says the DMZ has given it protected habitat, and that its Korean boom is linked to the loss of tigers and leopards.",
  "ic": "muledeer",
- "about": "The water deer is a small deer species native to Korea and China. It has prominent tusks, unlike all other living true deer.",
+ "about": "The water deer is a species of deer native to China and Korea. Unlike all other living species of true deer, the water deer has prominent tusk-like canine teeth.",
  "sid": "t52jkch8",
  "sk": "taxon",
  "src": "legacy",
@@ -31,7 +31,12 @@
  },
  "nameFrom": {
   "src": "wikidata",
-  "link": "https://www.wikidata.org/wiki/Q192573",
-  "at": "2026-12-19"
+  "at": "2026-12-19",
+  "id": "Q192573"
+ },
+ "aboutFrom": {
+  "title": "Chinese water deer",
+  "rev": 1390962320,
+  "at": "2026-12-20"
  }
 }

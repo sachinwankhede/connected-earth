@@ -8,7 +8,7 @@
  "sid": "m44cmskg",
  "sk": "taxon",
  "src": "legacy",
- "about": "The southern toad is a true toad native to the southeastern United States, from eastern Louisiana and southeastern Virginia south to Florida, where it is the largest toad found in that range.It often…",
+ "about": "The southern toad is a true toad native to the southeastern United States, from eastern Louisiana and southeastern Virginia south to Florida, where it is the largest toad found in that range.",
  "was": "anaxyrus-terrestris",
  "tax": {
   "at": "2026-11-04",
@@ -31,7 +31,12 @@
  },
  "nameFrom": {
   "src": "wikidata",
-  "link": "https://www.wikidata.org/wiki/Q2275019",
-  "at": "2026-12-19"
+  "at": "2026-12-19",
+  "id": "Q2275019"
+ },
+ "aboutFrom": {
+  "title": "Anaxyrus terrestris",
+  "rev": 1391915859,
+  "at": "2026-12-20"
  }
 }

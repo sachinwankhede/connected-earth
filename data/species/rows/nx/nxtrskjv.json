@@ -5,7 +5,7 @@
  "wiki": "Common chaffinch",
  "desc": "The most often recorded bird near the park. It eats seeds and fruit, and also insects.",
  "ic": "meadowlark",
- "about": "The Eurasian chaffinch, common chaffinch, or simply the chaffinch is a common and widespread small passerine bird – in the finch family.",
+ "about": "The Eurasian chaffinch, common chaffinch, or simply the chaffinch is a common and widespread small passerine bird in the finch family.",
  "sid": "nxtrskjv",
  "sk": "taxon",
  "src": "legacy",
@@ -31,7 +31,12 @@
  },
  "nameFrom": {
   "src": "wikidata",
-  "link": "https://www.wikidata.org/wiki/Q25383",
-  "at": "2026-12-19"
+  "at": "2026-12-19",
+  "id": "Q25383"
+ },
+ "aboutFrom": {
+  "title": "Common chaffinch",
+  "rev": 1389931778,
+  "at": "2026-12-20"
  }
 }

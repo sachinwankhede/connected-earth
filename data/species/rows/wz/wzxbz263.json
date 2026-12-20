@@ -5,7 +5,7 @@
  "wiki": "Triphosa haesitata",
  "desc": "Tissue Moth (Triphosa haesitata): eats plants or other primary food sources. Recorded 12 times near the park in GBIF.",
  "ic": "hopper",
- "about": "Triphosa haesitata, the tissue moth or American tissue moth, is a species of geometrid moth in the family Geometridae. It is found in North America.",
+ "about": "Triphosa haesitata, the Tissue moth or American tissue moth, is a species of geometrid moth in the family Geometridae. It is found in North America.",
  "sid": "wzxbz263",
  "sk": "taxon",
  "src": "legacy",
@@ -30,7 +30,12 @@
  },
  "nameFrom": {
   "src": "wikidata",
-  "link": "https://www.wikidata.org/wiki/Q13549366",
-  "at": "2026-12-19"
+  "at": "2026-12-19",
+  "id": "Q13549366"
+ },
+ "aboutFrom": {
+  "title": "Triphosa haesitata",
+  "rev": 1389840069,
+  "at": "2026-12-20"
  }
 }

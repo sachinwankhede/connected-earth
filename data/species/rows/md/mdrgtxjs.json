@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Leucospora",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Leucospora",
+  "rev": 1285527212,
+  "at": "2026-12-20"
  }
 }

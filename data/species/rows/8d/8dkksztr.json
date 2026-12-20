@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Venegasia",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Venegasia",
+  "rev": 1303192487,
+  "at": "2026-12-20"
  }
 }

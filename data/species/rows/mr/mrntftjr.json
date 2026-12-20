@@ -30,7 +30,12 @@
  },
  "nameFrom": {
   "src": "gbif",
-  "link": "https://www.gbif.org/species/2441022",
-  "at": "2026-12-19"
+  "at": "2026-12-19",
+  "id": "2441022"
+ },
+ "aboutFrom": {
+  "title": "Bos taurus",
+  "rev": 1391834697,
+  "at": "2026-12-20"
  }
 }

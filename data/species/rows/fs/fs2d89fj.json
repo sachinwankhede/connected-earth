@@ -8,7 +8,7 @@
  "sid": "fs2d89fj",
  "sk": "taxon",
  "src": "legacy",
- "about": "The harbour porpoise is one of eight extant species of porpoise. It is one of the smallest species of cetacean.",
+ "about": "The harbour porpoise is one of eight extant species of porpoise. It is one of the smallest species of cetaceans.",
  "was": "phocoena-phocoena",
  "tax": {
   "at": "2026-11-04",
@@ -31,7 +31,12 @@
  },
  "nameFrom": {
   "src": "wikidata",
-  "link": "https://www.wikidata.org/wiki/Q27027",
-  "at": "2026-12-19"
+  "at": "2026-12-19",
+  "id": "Q27027"
+ },
+ "aboutFrom": {
+  "title": "Phocoena phocoena",
+  "rev": 1389564853,
+  "at": "2026-12-20"
  }
 }

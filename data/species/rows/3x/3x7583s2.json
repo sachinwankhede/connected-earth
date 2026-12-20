@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Common_blackbird",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Common blackbird",
+  "rev": 1391906078,
+  "at": "2026-12-20"
  }
 }

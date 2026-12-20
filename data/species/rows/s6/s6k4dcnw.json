@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Anchistea",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Anchistea",
+  "rev": 1378832639,
+  "at": "2026-12-20"
  }
 }

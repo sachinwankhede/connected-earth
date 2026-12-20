@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Phoenicaulis",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Phoenicaulis",
+  "rev": 1314531243,
+  "at": "2026-12-20"
  }
 }

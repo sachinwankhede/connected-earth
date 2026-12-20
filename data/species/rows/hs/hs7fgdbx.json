@@ -5,7 +5,7 @@
  "wiki": "Greater flamingo",
  "desc": "Filters brine shrimp, algae, insect larvae and molluscs from shallow saline water. Yellow-legged gulls take many of its eggs and chicks around the Mediterranean.",
  "ic": "hawk",
- "about": "The greater flamingo is the largest and most widespread species of the flamingo family.",
+ "about": "The greater flamingo is the largest and most widespread flamingo species.",
  "sid": "hs7fgdbx",
  "sk": "taxon",
  "src": "legacy",
@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Greater_flamingo",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Greater flamingo",
+  "rev": 1391317685,
+  "at": "2026-12-20"
  }
 }

@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Lorinseria",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Lorinseria",
+  "rev": 1336979940,
+  "at": "2026-12-20"
  }
 }

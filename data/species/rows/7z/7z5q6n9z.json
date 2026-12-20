@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Chukar_partridge",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Chukar partridge",
+  "rev": 1391995272,
+  "at": "2026-12-20"
  }
 }

@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Black-tailed_jackrabbit",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Black-tailed jackrabbit",
+  "rev": 1387408067,
+  "at": "2026-12-20"
  }
 }

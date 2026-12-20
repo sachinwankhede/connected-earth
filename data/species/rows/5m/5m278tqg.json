@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-redirect",
-  "link": "https://en.wikipedia.org/w/index.php?title=Foxglove-tree&redirect=no",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Paulownia tomentosa",
+  "rev": 1391892860,
+  "at": "2026-12-20"
  }
 }

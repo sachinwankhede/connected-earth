@@ -30,7 +30,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/American_crocodile",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "American crocodile",
+  "rev": 1390421154,
+  "at": "2026-12-20"
  }
 }

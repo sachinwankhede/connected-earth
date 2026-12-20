@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Romalea",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Romalea",
+  "rev": 1364961348,
+  "at": "2026-12-20"
  }
 }

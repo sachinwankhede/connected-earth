@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Lewisiopsis",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Lewisiopsis",
+  "rev": 1374681275,
+  "at": "2026-12-20"
  }
 }

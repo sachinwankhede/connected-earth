@@ -30,7 +30,12 @@
  },
  "nameFrom": {
   "src": "wikidata",
-  "link": "https://www.wikidata.org/wiki/Q769234",
-  "at": "2026-12-19"
+  "at": "2026-12-19",
+  "id": "Q769234"
+ },
+ "aboutFrom": {
+  "title": "Tyria jacobaeae",
+  "rev": 1391401325,
+  "at": "2026-12-20"
  }
 }

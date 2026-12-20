@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Linnaea",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Linnaea",
+  "rev": 1381440800,
+  "at": "2026-12-20"
  }
 }

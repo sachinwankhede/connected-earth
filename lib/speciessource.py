@@ -52,10 +52,10 @@ def row_errors(root):
     for f in sorted(glob.glob(os.path.join(root, 'data', 'species', 'rows', '*', '*.json'))):
         with open(f, encoding='utf-8') as h: r = json.load(h)
         nf = r.get('nameFrom')
-        if nf is not None:   # where the name is shown (#1799): a followable link and a day; a name taken from the page title must be the row's own page title
+        if nf is not None:   # where the name is shown (#1799): a day and what makes its link (src, id; the link is built by lib/sourcelinks.name_link, #1852)
             nid = r.get('sid') or os.path.basename(f)[:-5]; norm = lambda t: ' '.join((t or '').replace('_', ' ').split()).lower()
-            if not isinstance(nf, dict) or not str(nf.get('link') or '').startswith('https://') or not re.match(r'^\d{4}-\d\d-\d\d$', str(nf.get('at'))): errs.append('%s: nameFrom needs a link and a day' % nid)
-            elif nf.get('src') == 'wikipedia-title' and norm(r.get('name')) != norm(urllib.parse.unquote(nf['link'].rsplit('/', 1)[-1])): errs.append('%s: nameFrom says the name is a Wikipedia page title, but the name is %r and the page in the link is %r' % (nid, r.get('name'), urllib.parse.unquote(nf['link'].rsplit('/', 1)[-1])))   # the page the row's `wiki` resolves to after redirects (Common grape vine -> Vitis vinifera) is the title the job read; the link names it
+            import sourcelinks
+            if not isinstance(nf, dict) or not str(sourcelinks.name_link(r) or '').startswith('https://') or not re.match(r'^\d{4}-\d\d-\d\d$', str(nf.get('at'))): errs.append('%s: nameFrom needs a day and ids that make a link (src, and the Wikidata or GBIF id; #1852)' % nid)
         a = r.get('aboutFrom')
         if a is None:   # a sentence read from a stamped page must say where it came from; the species job step `recheck.py fill` sets it (#1813)
             st = stamps.get(r.get('wiki')) or {}
@@ -81,9 +81,17 @@ def name_unsourced(root):
     import species as _s
     return sum(1 for r in _s.table(root).values() if r.get('sk') == 'taxon' and r.get('name') and not r.get('nameFrom'))
 
+ABOUT_UNSOURCED_LIMIT = 193   # species rows (taxa and groups) with a sentence and no `aboutFrom` (19 Dec, #1802 stage 4): the same ratchet; `jobs/recheck.py aboutrefresh` reads each page again and sets both, then the limit falls to what is held
+
+def about_unsourced(root):
+    import species as _s
+    return sum(1 for r in _s.table(root).values() if r.get('sk') in ('taxon', 'group') and r.get('about') and not r.get('aboutFrom'))
+
 def check(root):
     a, c = counts(root); errs = row_errors(root) + file_errors(root); u = name_unsourced(root)
     if u > NAME_UNSOURCED_LIMIT: errs.append('%d species names have no record of where they are shown, over the limit of %d (#1802): the job that wrote the name must set `nameFrom` (jobs/recheck.py namefrom)' % (u, NAME_UNSOURCED_LIMIT))
+    n = about_unsourced(root)
+    if n > ABOUT_UNSOURCED_LIMIT: errs.append('%d species sentences have no record of the page and revision they were read from, over the limit of %d (#1802): the job that wrote the sentence must set `aboutFrom` (jobs/recheck.py aboutrefresh)' % (n, ABOUT_UNSOURCED_LIMIT))
     if a > ABOUT_UNSTAMPED_LIMIT: errs.append('%d species sentences have no Wikipedia revision recorded, over the limit of %d (#1662): the job that wrote them must call lib/speciessource.stamp' % (a, ABOUT_UNSTAMPED_LIMIT))
     if c > CONSERVATION_UNDATED_LIMIT: errs.append('%d conservation entries have no date, over the limit of %d (#1662): the job that wrote them must set `at`' % (c, CONSERVATION_UNDATED_LIMIT))
     return errs

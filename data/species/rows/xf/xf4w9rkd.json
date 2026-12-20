@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Dhole",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Dhole",
+  "rev": 1392001675,
+  "at": "2026-12-20"
  }
 }

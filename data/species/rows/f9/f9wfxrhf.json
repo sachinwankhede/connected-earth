@@ -5,7 +5,7 @@
  "wiki": "Muskox",
  "desc": "Stays on the tundra all year, circling its calves when wolves approach.",
  "ic": "bison",
- "about": "The muskox is a hoofed mammal of the family Bovidae. Native to the Arctic, it is noted for its thick coat and for the strong odor emitted by males during the seasonal rut, from which its name derives.",
+ "about": "The muskox is a hoofed mammal of the family Bovidae. Native to the Arctic, it is noted for its thick coat and for the strong odour emitted by males during the seasonal rut, from which its name…",
  "sid": "f9wfxrhf",
  "sk": "taxon",
  "src": "legacy",
@@ -31,7 +31,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Muskox",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Muskox",
+  "rev": 1387558335,
+  "at": "2026-12-20"
  }
 }

@@ -6,7 +6,7 @@
  "desc": "Lions on the Skeleton Coast prey on seals and shorebirds. Inland they also hunt oryx and springbok.",
  "ic": "lion",
  "badge": "Keystone predator",
- "about": "The lion is a large cat of the genus Panthera, currently ranging only in Sub-Saharan Africa and India.",
+ "about": "The lion is a large cat of the genus Panthera that occurs in sub-Saharan Africa and India.",
  "sid": "39352p6f",
  "sk": "taxon",
  "src": "legacy",
@@ -32,7 +32,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Lion",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Lion",
+  "rev": 1391909302,
+  "at": "2026-12-20"
  }
 }

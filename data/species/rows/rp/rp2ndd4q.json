@@ -8,7 +8,7 @@
  "sid": "rp2ndd4q",
  "sk": "taxon",
  "src": "legacy",
- "about": "The Atlantic white-sided dolphin is a distinctively coloured dolphin found in the cool to temperate waters of the North Atlantic Ocean.",
+ "about": "The Atlantic white-sided dolphin is a distinctively coloured dolphin found in the cool to temperate waters of the North Atlantic Ocean. It is the only member of the genus Leucopleurus.",
  "was": "lagenorhynchus-acutus",
  "tax": {
   "at": "2026-11-04",
@@ -31,7 +31,12 @@
  },
  "nameFrom": {
   "src": "wikidata",
-  "link": "https://www.wikidata.org/wiki/Q216435",
-  "at": "2026-12-19"
+  "at": "2026-12-19",
+  "id": "Q216435"
+ },
+ "aboutFrom": {
+  "title": "Lagenorhynchus acutus",
+  "rev": 1390648327,
+  "at": "2026-12-20"
  }
 }

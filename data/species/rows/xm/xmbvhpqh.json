@@ -8,7 +8,7 @@
  "sid": "xmbvhpqh",
  "sk": "taxon",
  "src": "legacy",
- "about": "The spotted dove or eastern spotted dove is a small and somewhat long-tailed pigeon that is a common resident breeding bird across its native range on the Indian subcontinent and in East and…",
+ "about": "The spotted dove or eastern spotted dove is a small and long-tailed pigeon that is a common resident breeding bird across its native range on the Indian subcontinent and in East and Southeast Asia.",
  "was": "spilopelia-chinensis",
  "tax": {
   "at": "2026-11-04",
@@ -31,7 +31,12 @@
  },
  "nameFrom": {
   "src": "wikidata",
-  "link": "https://www.wikidata.org/wiki/Q116686",
-  "at": "2026-12-19"
+  "at": "2026-12-19",
+  "id": "Q116686"
+ },
+ "aboutFrom": {
+  "title": "Spilopelia chinensis",
+  "rev": 1389761743,
+  "at": "2026-12-20"
  }
 }

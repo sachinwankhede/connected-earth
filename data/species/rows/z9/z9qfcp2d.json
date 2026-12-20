@@ -5,7 +5,7 @@
  "wiki": "Laportea canadensis",
  "desc": "Canada Lettuce (Laportea canadensis): a plant that turns sunlight into food. Recorded 2 times near the park in GBIF.",
  "ic": "aspen",
- "about": "Laportea canadensis, commonly called Canada nettle or wood-nettle, is an annual or perennial herbaceous plant of the nettle family Urticaceae, native to eastern and central North America.",
+ "about": "Laportea canadensis, commonly called Canada nettle, Canadian woodnettle, or wood-nettle, is an annual or perennial flowering herbaceous plant of the nettle family Urticaceae, native to eastern and…",
  "sid": "z9qfcp2d",
  "sk": "taxon",
  "src": "legacy",
@@ -30,7 +30,12 @@
  },
  "nameFrom": {
   "src": "gbif",
-  "link": "https://www.gbif.org/species/2984463",
-  "at": "2026-12-19"
+  "at": "2026-12-19",
+  "id": "2984463"
+ },
+ "aboutFrom": {
+  "title": "Laportea canadensis",
+  "rev": 1390154998,
+  "at": "2026-12-20"
  }
 }

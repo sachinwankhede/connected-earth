@@ -5,7 +5,7 @@
  "wiki": "Gunnera magellanica",
  "desc": "A small ground-hugging plant of damp, shaded ground, recorded as a main food of huemul in a Chilean fjord study.",
  "ic": "sage",
- "about": "Gunnera magellanica is a perennial rhizomatous dioeceous herb native to Chile, Argentina and the Falkland Islands, and Andean areas of Peru and Ecuador.",
+ "about": "Gunnera magellanica is a perennial rhizomatous dioecious herb native to Chile, Argentina and the Falkland Islands, and Andean areas of Peru and Ecuador.",
  "sid": "h5wbb7f9",
  "sk": "taxon",
  "src": "legacy",
@@ -30,7 +30,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Gunnera_magellanica",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Gunnera magellanica",
+  "rev": 1386946204,
+  "at": "2026-12-20"
  }
 }

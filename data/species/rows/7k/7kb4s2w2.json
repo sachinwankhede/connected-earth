@@ -30,7 +30,11 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "link": "https://en.wikipedia.org/wiki/Sanguinaria",
   "at": "2026-12-19"
+ },
+ "aboutFrom": {
+  "title": "Sanguinaria",
+  "rev": 1379885277,
+  "at": "2026-12-20"
  }
 }
