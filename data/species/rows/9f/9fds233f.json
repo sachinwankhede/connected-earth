@@ -15,5 +15,8 @@
   "title": "Festuca",
   "rev": 1380665827,
   "at": "2026-12-18"
+ },
+ "descFrom": {
+  "rule": "legacy"
  }
 }

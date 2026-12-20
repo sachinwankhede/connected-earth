@@ -15,5 +15,8 @@
   "title": "Stipa",
   "rev": 1331340449,
   "at": "2026-12-18"
+ },
+ "descFrom": {
+  "rule": "legacy"
  }
 }

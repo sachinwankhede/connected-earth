@@ -9,5 +9,8 @@
  "sid": "nura-river-and-snowmelt",
  "sk": "resource",
  "src": "legacy",
- "stage": "pilot"
+ "stage": "pilot",
+ "descFrom": {
+  "rule": "legacy"
+ }
 }

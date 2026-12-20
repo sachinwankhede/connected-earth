@@ -15,5 +15,8 @@
   "title": "Qualea",
   "rev": 1354837323,
   "at": "2026-12-18"
+ },
+ "descFrom": {
+  "rule": "legacy"
  }
 }

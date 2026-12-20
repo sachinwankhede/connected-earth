@@ -9,5 +9,8 @@
  "sid": "lake-michigan-wetlands",
  "sk": "resource",
  "src": "legacy",
- "stage": "pilot"
+ "stage": "pilot",
+ "descFrom": {
+  "rule": "legacy"
+ }
 }

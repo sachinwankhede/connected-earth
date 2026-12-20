@@ -42,5 +42,8 @@
  "tlFrom": {
   "rule": "carnivore-wording",
   "at": "2026-12-20"
+ },
+ "descFrom": {
+  "rule": "legacy"
  }
 }

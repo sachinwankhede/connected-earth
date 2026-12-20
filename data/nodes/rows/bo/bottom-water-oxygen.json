@@ -8,5 +8,8 @@
  "cat": "abiotic",
  "sid": "bottom-water-oxygen",
  "sk": "resource",
- "src": "legacy"
+ "src": "legacy",
+ "descFrom": {
+  "rule": "legacy"
+ }
 }

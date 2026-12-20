@@ -15,5 +15,8 @@
   "title": "Olea",
   "rev": 1372323725,
   "at": "2026-12-18"
+ },
+ "descFrom": {
+  "rule": "legacy"
  }
 }

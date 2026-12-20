@@ -8,5 +8,8 @@
  "cat": "abiotic",
  "sid": "patch-burn-fire",
  "sk": "resource",
- "src": "legacy"
+ "src": "legacy",
+ "descFrom": {
+  "rule": "legacy"
+ }
 }

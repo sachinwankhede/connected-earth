@@ -9,5 +9,8 @@
  "sid": "cold-dry-continental-climate",
  "sk": "resource",
  "src": "legacy",
- "stage": "pilot"
+ "stage": "pilot",
+ "descFrom": {
+  "rule": "legacy"
+ }
 }

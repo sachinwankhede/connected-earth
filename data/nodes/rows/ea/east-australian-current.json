@@ -9,5 +9,8 @@
  "sid": "east-australian-current",
  "sk": "resource",
  "src": "legacy",
- "stage": "pilot"
+ "stage": "pilot",
+ "descFrom": {
+  "rule": "legacy"
+ }
 }

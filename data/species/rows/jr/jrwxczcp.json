@@ -15,5 +15,8 @@
   "title": "Castanopsis",
   "rev": 1347836228,
   "at": "2026-12-18"
+ },
+ "descFrom": {
+  "rule": "legacy"
  }
 }

@@ -9,5 +9,8 @@
  "sid": "karst-springs-and-prespa-seepage",
  "sk": "resource",
  "src": "legacy",
- "stage": "pilot"
+ "stage": "pilot",
+ "descFrom": {
+  "rule": "legacy"
+ }
 }

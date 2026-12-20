@@ -14,5 +14,8 @@
   "title": "Insect",
   "rev": 1386579024,
   "at": "2026-12-18"
+ },
+ "descFrom": {
+  "rule": "legacy"
  }
 }

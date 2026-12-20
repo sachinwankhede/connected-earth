@@ -14,5 +14,8 @@
   "title": "Sardinella",
   "rev": 1380736624,
   "at": "2026-12-18"
+ },
+ "descFrom": {
+  "rule": "legacy"
  }
 }

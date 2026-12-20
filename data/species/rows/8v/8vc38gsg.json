@@ -14,5 +14,8 @@
   "title": "Brosimum",
   "rev": 1391715006,
   "at": "2026-12-18"
+ },
+ "descFrom": {
+  "rule": "legacy"
  }
 }

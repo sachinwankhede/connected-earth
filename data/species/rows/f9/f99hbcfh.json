@@ -15,5 +15,8 @@
   "title": "Oryza",
   "rev": 1384390320,
   "at": "2026-12-18"
+ },
+ "descFrom": {
+  "rule": "legacy"
  }
 }

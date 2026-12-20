@@ -15,5 +15,8 @@
   "title": "Gammarus",
   "rev": 1382511513,
   "at": "2026-12-18"
+ },
+ "descFrom": {
+  "rule": "legacy"
  }
 }

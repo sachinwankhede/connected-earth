@@ -14,5 +14,8 @@
   "title": "Hyalella",
   "rev": 1339176718,
   "at": "2026-12-18"
+ },
+ "descFrom": {
+  "rule": "legacy"
  }
 }

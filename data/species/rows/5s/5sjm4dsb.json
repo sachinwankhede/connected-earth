@@ -14,5 +14,8 @@
   "title": "Aquatic plant",
   "rev": 1389902958,
   "at": "2026-12-20"
+ },
+ "descFrom": {
+  "rule": "legacy"
  }
 }

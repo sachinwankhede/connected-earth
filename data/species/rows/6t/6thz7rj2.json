@@ -15,5 +15,8 @@
   "title": "Acraea",
   "rev": 1387314304,
   "at": "2026-12-20"
+ },
+ "descFrom": {
+  "rule": "legacy"
  }
 }
