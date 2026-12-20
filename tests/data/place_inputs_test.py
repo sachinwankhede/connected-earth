@@ -64,6 +64,13 @@ class T(unittest.TestCase):
         self.assertTrue(any('not a link we can follow' in e for e in pi.PlaceInputs(r).check()[0]))   # a check is not a source (#1793)
         x = pi.PlaceInputs(r); x.set_pin('p', 'https://example.org/record (the point lies inside)', 1, 2); x.commit(); self.assertFalse(any('not a link we can follow' in e for e in pi.PlaceInputs(r).check()[0]))
 
+    def test_a_region_pin_is_its_own_source_and_limited(self):   # #1845
+        r = tree({'p': place()}); pi.stamp(r); x = pi.PlaceInputs(r); x.set_pin('p', 'region', 1, 2); x.commit(); old = pi.PIN_REGION_LIMIT
+        try:
+            pi.PIN_REGION_LIMIT = 1; e = pi.PlaceInputs(r).check()[0]; self.assertFalse(any('not a link we can follow' in m or '`region`' in m for m in e))
+            pi.PIN_REGION_LIMIT = 0; self.assertTrue(any('`region`' in m for m in pi.PlaceInputs(r).check()[0]))
+        finally: pi.PIN_REGION_LIMIT = old
+
     def test_area_evidence_of_a_species_the_place_no_longer_has_is_pruned_when_records_are_written(self):   # #1519
         r = tree({'p': place()}); pi.stamp(r); x = pi.PlaceInputs(r); x.add_area('p', {'sa': 'search', 'old-slug': 'search'}); x.commit()
         pi.stamp(r); self.assertEqual(pi.PlaceInputs(r).recs['p']['area'], {'sa': 'search'})
