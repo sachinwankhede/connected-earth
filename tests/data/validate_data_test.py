@@ -8,7 +8,7 @@ def put(root, rel, obj):
     if isinstance(obj, bytes): open(p, 'wb').write(obj)
     else: json.dump(obj, open(p, 'w'))
 
-SP = {'a b': {'latin': 'A b', 'name': 'AB', 'tl': 2, 'wiki': 'A b', 'desc': 'd', 'ic': 'x', 'sid': 'a-b', 'sk': 'taxon', 'about': 'A b is a plant.', 'aboutFrom': {'title': 'A b', 'rev': 1, 'at': '2026-12-19'}, 'tax': {'kingdom': 'Plantae', 'rank': 'SPECIES', 'key': 1, 'match': 'exact', 'conf': 99, 'gname': 'A b', 'src': 'gbif', 'at': '2026-12-17'}}}
+SP = {'a b': {'latin': 'A b', 'name': 'AB', 'tl': 2, 'wiki': 'A b', 'desc': 'd', 'ic': 'x', 'sid': 'a-b', 'sk': 'taxon', 'about': 'A b is a plant.', 'aboutFrom': {'title': 'A b', 'rev': 1, 'at': '2026-12-19'}, 'nameFrom': {'src': 'wikipedia-title', 'at': '2026-12-20'}, 'tlFrom': {'rule': 'plant', 'at': '2026-12-20'}, 'tax': {'kingdom': 'Plantae', 'rank': 'SPECIES', 'key': 1, 'match': 'exact', 'conf': 99, 'gname': 'A b', 'src': 'gbif', 'at': '2026-12-17'}}}
 
 def ready(r, sid='a-b'):
     """what a main species row needs besides its fields (#1600): a stored picture (its taxonomy match is the row's own `tax`, in SP, #1802)"""
