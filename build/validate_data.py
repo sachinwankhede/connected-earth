@@ -6,6 +6,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(
 import journeys as journeys_lib   # the one reader of a journey in either shape (#1080)
 HERE = os.path.dirname(os.path.abspath(__file__))
 DIRTY_AUTHOR_IS_ERROR = True   # the cleanauthors data merged on 15 Nov (#930), so the validator fails a place picture whose author is not in the stored form (lib/author_clean.py)
+OUTLINE_DUPLICATE_RING_LIMIT = 157   # outlines that store one ring twice (20 Dec, #1845): the inside test counts a point in two identical rings as outside; a ratchet, 0 once data-outlines dedupe has run
 OUTSIDE_IS_ERROR = True   # a place's own point more than 5 km outside its own outline (#977; lib/outline_check.py) fails a data pull request (#1004: the 22 places were fixed by jobs/fixoutlinepoints.py, 17 Nov)
 
 def load(root, *p):
@@ -352,6 +353,7 @@ def check(root):
                 if isinstance(en, dict) and en.get('eco') not in ids: errs.append('journey %r: place %r has no file' % (cid, en.get('eco')))
                 elif isinstance(en, dict) and en.get('eco') in locs: errs.append('journey %r: place %r is local; its entry may not be loaded when the journey is drawn (the app reads ECO_BY[eco].conts)' % (cid, en.get('eco')))
         if journeydata.journeys_are_new(root): shape(json.load(open(os.path.join(root, 'data', 'journeys', 'config.json'))), 'journey-config', 'journeys/config.json', errs)
+    dup_rings = []
     od = os.path.join(root, 'data', 'outlines')
     if os.path.isdir(od):
         for f in sorted(os.listdir(od)):
@@ -359,11 +361,13 @@ def check(root):
             if f[:-5] not in ids: errs.append('outline %s has no place' % f)   # an error since #255 (a leftover usually means a rename went wrong)
             o = json.load(open(os.path.join(od, f)))
             shape(o, 'outline', 'outline %s' % f, errs)
+            if isinstance(o, dict) and isinstance(o.get('r'), list) and all(isinstance(x, list) for x in o['r']) and len({tuple(x) for x in o['r']}) < len(o['r']): dup_rings.append(f[:-5])
             for n, ring in enumerate(o.get('r', []) if isinstance(o, dict) and isinstance(o.get('r'), list) else []):
                 if not isinstance(ring, list) or any(not isinstance(v, (int, float)) for v in ring): continue   # the shape check reports it
                 if len(ring) % 2: errs.append('outline %s: ring %d has an odd number of values (it is [lon, lat, ...])' % (f, n))
                 elif any(not -180 <= ring[i] <= 180 or not -90 <= ring[i + 1] <= 90 for i in range(0, len(ring), 2)):
                     errs.append('outline %s: ring %d has a point outside lon -180..180 / lat -90..90' % (f, n))
+    if len(dup_rings) > OUTLINE_DUPLICATE_RING_LIMIT: errs.append('%d outlines store a ring twice, over the limit of %d (#1845): the outline writers drop a repeated ring; clean old ones with data-outlines dedupe, first %s' % (len(dup_rings), OUTLINE_DUPLICATE_RING_LIMIT, ', '.join(dup_rings[:5])))
     sys.path.insert(0, os.path.join(os.path.dirname(HERE), 'lib'))   # species pictures (#934): keyed by species id, checked by their one writer (lib/species_photos.py); a missing list is an empty one
     import species_photos; spw = species_photos.SpeciesPhotos(root); errs += spw.check(); errs += species_sid_errors(spw, {r.get('sid') for r in sp.values()} - node_sids)
     dirty_sp = spw.dirty_authors()   # an error since the cleanauthors job cleaned the stored rows (15 Nov, #964), as for places

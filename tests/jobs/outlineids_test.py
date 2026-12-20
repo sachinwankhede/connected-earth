@@ -1,4 +1,4 @@
-import os, sys, unittest
+import os, sys, tempfile, unittest
 sys.path[:0] = [os.path.join(os.path.dirname(__file__), '..', '..', d) for d in ('jobs', 'lib', 'build')]
 import outlineids as oi
 
@@ -47,6 +47,18 @@ class Backfill(unittest.TestCase):
         self.assertFalse(os.path.exists(os.path.join(d, 'data/outlines/aa.json'))); self.assertTrue(os.path.exists(os.path.join(d, 'data/outlines/bb.json')))
         recs = json.load(open(os.path.join(d, 'data/outline_records.json'))); self.assertNotIn('aa', recs); self.assertIn('bb', recs)
         self.assertFalse(os.path.exists(os.path.join(d, 'data/audit/outline_recheck.json')))
+
+    def test_a_ring_stored_twice_is_removed_and_the_point_is_inside_again(self):
+        # #1845: PAD-US returned one unit as several rows with the same shape; two identical rings cancel in the inside test
+        import json, outline_check
+        d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'data/outlines'))
+        sq = [0, 0, 0, 2, 2, 2, 2, 0, 0, 0]; hole = [0.5, 0.5, 0.5, 1, 1, 1, 1, 0.5, 0.5, 0.5]
+        json.dump({'n': 'A', 'r': [sq, sq, hole]}, open(os.path.join(d, 'data/outlines/a.json'), 'w')); json.dump({'n': 'B', 'r': [sq]}, open(os.path.join(d, 'data/outlines/b.json'), 'w'))
+        self.assertFalse(outline_check.inside(1.5, 1.5, [sq, sq]))
+        self.assertEqual(oi.dedupe(d, dry=True), {'a': 1}); self.assertEqual(len(json.load(open(os.path.join(d, 'data/outlines/a.json')))['r']), 3)   # a dry run changes nothing
+        self.assertEqual(oi.dedupe(d, dry=False), {'a': 1})
+        r = json.load(open(os.path.join(d, 'data/outlines/a.json')))['r']; self.assertEqual(r, [sq, hole])   # the hole (a different ring) stays
+        self.assertTrue(outline_check.inside(1.5, 1.5, r)); self.assertEqual(oi.dedupe(d, dry=False), {})
 
     def test_oid_of(self):
         self.assertEqual(oi.oid_of('https://www.wikidata.org/wiki/Q9648'), 'Q9648'); self.assertIsNone(oi.oid_of('https://example.com'))

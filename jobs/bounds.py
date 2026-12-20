@@ -58,7 +58,7 @@ def outline_for(e):
         if len(r)<4: continue
         flat=[]
         for x,y in r: flat+= [round(x,4),round(y,4)]
-        out.append(flat)
+        if flat not in out: out.append(flat)   # PAD-US returns one unit as several rows with the same shape: a ring stored twice cancels itself in the inside test (#1845)
     return top,out
 _missing={}
 def on_missing_list(i, root=None):

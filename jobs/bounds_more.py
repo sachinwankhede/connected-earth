@@ -49,7 +49,7 @@ def pack(rings):
             if len(s) >= 4:
                 flat = []
                 for x, y in s: flat += [round(x, 4), round(y, 4)]
-                out.append(flat)
+                if flat not in out: out.append(flat)   # one shape stored twice cancels itself in the inside test (#1845)
         if sum(len(f) // 2 for f in out) <= MAXPTS or tol > 0.05: return out
         tol *= 1.6
 WHC = []   # the UNESCO World Heritage ids of the place's Wikidata item (property P757): OpenStreetMap maps a site's boundary under ref:whc, which a name search can miss (#1873)
