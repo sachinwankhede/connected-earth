@@ -3,8 +3,8 @@
 "built": "2026-11-16T09:42:09.817750+00:00",
 "checkedAt": "2026-11-16T09:42:09.817750+00:00",
 "inputs": {
-"lat": 59.1433,
-"lon": -135.343,
+"lat": 59.2111,
+"lon": -135.3981,
 "name": "Chilkat State Park"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -387,8 +387,8 @@
 "built": "2026-11-16T09:42:09.817863+00:00",
 "checkedAt": "2026-11-16T09:42:09.817863+00:00",
 "inputs": {
-"lat": 36.4331,
-"lon": -92.6405,
+"lat": 36.3583,
+"lon": -92.5814,
 "name": "Bull Shoals-White River State Park"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -1243,8 +1243,8 @@
 "built": "2026-11-16T09:42:09.818012+00:00",
 "checkedAt": "2026-11-16T09:42:09.818012+00:00",
 "inputs": {
-"lat": 37.023,
-"lon": -122.1481,
+"lat": 36.9833,
+"lon": -122.1,
 "name": "Wilder Ranch State Park"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -2146,8 +2146,8 @@
 "built": "2026-11-16T09:42:09.818167+00:00",
 "checkedAt": "2026-11-16T09:42:09.818167+00:00",
 "inputs": {
-"lat": 30.2652,
-"lon": -84.3321,
+"lat": 30.2328,
+"lon": -84.2922,
 "name": "Edward Ball Wakulla Springs State Park"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -3603,8 +3603,8 @@
 "built": "2026-12-01T03:22:05.484039+00:00",
 "checkedAt": "2026-12-01T03:22:05.484039+00:00",
 "inputs": {
-"lat": 41.17,
-"lon": -87.99,
+"lat": 41.2131,
+"lon": -88.0231,
 "name": "Kankakee River State Park"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -5022,8 +5022,8 @@
 "built": "2026-11-16T09:42:09.818680+00:00",
 "checkedAt": "2026-11-16T09:42:09.818680+00:00",
 "inputs": {
-"lat": 39.4937,
-"lon": -76.5072,
+"lat": 39.5121,
+"lon": -76.5133,
 "name": "Gunpowder Falls State Park"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -5202,8 +5202,8 @@
 "built": "2026-11-16T09:42:09.818711+00:00",
 "checkedAt": "2026-11-16T09:42:09.818711+00:00",
 "inputs": {
-"lat": 38.9844,
-"lon": -75.9105,
+"lat": 38.9897,
+"lon": -75.921,
 "name": "Tuckahoe Sp"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -5479,8 +5479,8 @@
 "built": "2026-11-16T09:42:09.818760+00:00",
 "checkedAt": "2026-11-16T09:42:09.818760+00:00",
 "inputs": {
-"lat": 45.4364,
-"lon": -67.4652,
+"lat": 45.4342,
+"lon": -67.479,
 "name": "Spednic Saint Croix International Waterway"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -6059,8 +6059,8 @@
 "built": "2026-11-16T09:42:09.818857+00:00",
 "checkedAt": "2026-11-16T09:42:09.818857+00:00",
 "inputs": {
-"lat": 45.5663,
-"lon": -92.7997,
+"lat": 45.5061,
+"lon": -92.7178,
 "name": "Wild River State Park"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -7032,8 +7032,8 @@
 "built": "2026-11-16T09:42:09.819022+00:00",
 "checkedAt": "2026-11-16T09:42:09.819022+00:00",
 "inputs": {
-"lat": 47.5713,
-"lon": -111.1266,
+"lat": 47.5342,
+"lon": -111.23,
 "name": "Giant Springs State Park"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -7356,8 +7356,8 @@
 "built": "2026-11-16T09:42:09.819078+00:00",
 "checkedAt": "2026-11-16T09:42:09.819078+00:00",
 "inputs": {
-"lat": 34.615,
-"lon": -79.0861,
+"lat": 34.3914,
+"lon": -78.9981,
 "name": "Lumber River State Park"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -7836,8 +7836,8 @@
 "built": "2026-11-16T09:42:09.819161+00:00",
 "checkedAt": "2026-11-16T09:42:09.819161+00:00",
 "inputs": {
-"lat": 43.0402,
-"lon": -71.1044,
+"lat": 43.0283,
+"lon": -71.1001,
 "name": "Manchester-Portsmouth RR Bed"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -8089,8 +8089,8 @@
 "built": "2026-11-16T09:42:09.819208+00:00",
 "checkedAt": "2026-11-16T09:42:09.819208+00:00",
 "inputs": {
-"lat": 39.8154,
-"lon": -74.0986,
+"lat": 39.9053,
+"lon": -74.0814,
 "name": "Island Beach State Park"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -8101,8 +8101,8 @@
 "built": "2026-11-16T09:42:09.819211+00:00",
 "checkedAt": "2026-11-16T09:42:09.819211+00:00",
 "inputs": {
-"lat": 41.039,
-"lon": -74.6376,
+"lat": 41.0164,
+"lon": -74.7439,
 "name": "Kittatinny Valley State Park"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -8257,8 +8257,8 @@
 "built": "2026-11-16T09:42:09.819238+00:00",
 "checkedAt": "2026-11-16T09:42:09.819238+00:00",
 "inputs": {
-"lat": 41.1575,
-"lon": -74.463,
+"lat": 41.1686,
+"lon": -74.4515,
 "name": "Wawayanda State Park"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -8751,8 +8751,8 @@
 "built": "2026-11-16T09:42:09.819327+00:00",
 "checkedAt": "2026-11-16T09:42:09.819327+00:00",
 "inputs": {
-"lat": 36.1,
-"lon": -112.1,
+"lat": 36.0553,
+"lon": -112.122,
 "name": "Grand Canyon National Park"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -8895,8 +8895,8 @@
 "built": "2026-11-16T09:42:09.819351+00:00",
 "checkedAt": "2026-11-16T09:42:09.819351+00:00",
 "inputs": {
-"lat": 59.92,
-"lon": -149.65,
+"lat": 59.9178,
+"lon": -149.9875,
 "name": "Kenai Fjords National Park"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -10236,8 +10236,8 @@
 "built": "2026-11-16T09:42:09.819591+00:00",
 "checkedAt": "2026-11-16T09:42:09.819591+00:00",
 "inputs": {
-"lat": 41.3029,
-"lon": -79.2242,
+"lat": 41.3236,
+"lon": -79.1639,
 "name": "Cook Forest State Park"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -10297,8 +10297,8 @@
 "built": "2026-11-16T09:42:09.819601+00:00",
 "checkedAt": "2026-11-16T09:42:09.819601+00:00",
 "inputs": {
-"lat": 40.1681,
-"lon": -79.1673,
+"lat": 39.9558,
+"lon": -79.3689,
 "name": "Laurel Ridge State Park"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -10345,8 +10345,8 @@
 "built": "2026-11-16T09:42:09.819609+00:00",
 "checkedAt": "2026-11-16T09:42:09.819609+00:00",
 "inputs": {
-"lat": 40.9857,
-"lon": -80.0487,
+"lat": 40.9536,
+"lon": -80.1275,
 "name": "Moraine State Park"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -11071,8 +11071,8 @@
 "built": "2026-11-16T09:42:09.819719+00:00",
 "checkedAt": "2026-11-16T09:42:09.819719+00:00",
 "inputs": {
-"lat": 36.1674,
-"lon": -84.5632,
+"lat": 36.1225,
+"lon": -84.4578,
 "name": "Frozen Head State Park"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -11312,8 +11312,8 @@
 "built": "2026-11-16T09:42:09.819759+00:00",
 "checkedAt": "2026-11-16T09:42:09.819759+00:00",
 "inputs": {
-"lat": 28.4814,
-"lon": -98.2976,
+"lat": 28.4658,
+"lon": -98.3542,
 "name": "Choke Canyon State Park"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -14234,8 +14234,8 @@
 "built": "2026-11-16T09:42:09.820255+00:00",
 "checkedAt": "2026-11-16T09:42:09.820255+00:00",
 "inputs": {
-"lat": 36.8055,
-"lon": -80.9277,
+"lat": 36.8847,
+"lon": -80.8525,
 "name": "New River Trail State Park"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -15146,8 +15146,8 @@
 "built": "2026-11-16T09:42:09.820397+00:00",
 "checkedAt": "2026-12-19",
 "inputs": {
-"lat": -50.0,
-"lon": -73.1,
+"lat": -50.3305,
+"lon": -73.2342,
 "name": "Los Glaciares National Park"
 },
 "licence": "ODbL 1.0",
@@ -15263,8 +15263,8 @@
 "built": "2026-11-16T09:42:09.820409+00:00",
 "checkedAt": "2026-12-19",
 "inputs": {
-"lat": 26.6,
-"lon": 93.4,
+"lat": 26.6667,
+"lon": 93.35,
 "name": "Kaziranga National Park"
 },
 "licence": "ODbL 1.0",
@@ -15549,8 +15549,8 @@
 "built": "2026-12-16T20:13:05.712323+00:00",
 "checkedAt": "2026-12-16T20:13:05.712323+00:00",
 "inputs": {
-"lat": 42.7,
-"lon": 0.0,
+"lat": 42.7014,
+"lon": 0.0131,
 "name": "Pyrénées - Mont Perdu"
 },
 "licence": "ODbL 1.0",
@@ -15575,8 +15575,8 @@
 "built": "2026-11-16T09:42:09.820444+00:00",
 "checkedAt": "2026-12-19",
 "inputs": {
-"lat": -25.8,
-"lon": 113.7,
+"lat": -25.7912,
+"lon": 113.942,
 "name": "Shark Bay, Western Australia"
 },
 "licence": "ODbL 1.0",
@@ -15848,8 +15848,8 @@
 "built": "2026-12-16T20:13:05.712323+00:00",
 "checkedAt": "2026-12-16T20:13:05.712323+00:00",
 "inputs": {
-"lat": 27.7,
-"lon": -114.0,
+"lat": 27.6602,
+"lon": -114.0029,
 "name": "Whale Sanctuary of El Vizcaíno"
 },
 "licence": "ODbL 1.0",
@@ -16008,8 +16008,8 @@
 "built": "2026-11-16T09:42:09.820497+00:00",
 "checkedAt": "2026-11-16T09:42:09.820497+00:00",
 "inputs": {
-"lat": 45.7099,
-"lon": -87.8847,
+"lat": 45.7183,
+"lon": -87.8648,
 "name": "Menominee River State Park and Recreation Area"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -16080,8 +16080,8 @@
 "built": "2026-11-16T09:42:09.820509+00:00",
 "checkedAt": "2026-11-16T09:42:09.820509+00:00",
 "inputs": {
-"lat": 45.8115,
-"lon": -88.3523,
+"lat": 45.8084,
+"lon": -88.371,
 "name": "Pine-Popple Wild Rivers"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -16261,8 +16261,8 @@
 "built": "2026-11-16T09:42:09.820549+00:00",
 "checkedAt": "2026-11-16T09:42:09.820549+00:00",
 "inputs": {
-"lat": 38.4381,
-"lon": -79.9442,
+"lat": 38.4407,
+"lon": -79.9585,
 "name": "Cass Scenic Railroad State Park"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -16751,8 +16751,8 @@
 "built": "2026-11-16T09:42:09.820619+00:00",
 "checkedAt": "2026-12-19",
 "inputs": {
-"lat": 22.3,
-"lon": -81.4,
+"lat": 22.3333,
+"lon": -81.6167,
 "name": "Zapata Swamp"
 },
 "licence": "ODbL 1.0",
@@ -16855,8 +16855,8 @@
 "built": "2026-11-16T09:42:09.820629+00:00",
 "checkedAt": "2026-12-19",
 "inputs": {
-"lat": -51.3,
-"lon": -60.2,
+"lat": -51.73,
+"lon": -59.22,
 "name": "Falkland Islands: Saunders Island and surrounding sea"
 },
 "licence": "CC0 1.0",
@@ -16868,8 +16868,8 @@
 "built": "2026-11-16T09:42:09.820631+00:00",
 "checkedAt": "2026-12-19",
 "inputs": {
-"lat": -18.05,
-"lon": 178.45,
+"lat": -18.07,
+"lon": 178.36,
 "name": "Colo-i-Suva Forest Reserve"
 },
 "licence": "ODbL 1.0",
@@ -16972,8 +16972,8 @@
 "built": "2026-12-08T03:15:57.943721+00:00",
 "checkedAt": "2026-12-08T03:15:57.943721+00:00",
 "inputs": {
-"lat": 11.3,
-"lon": -16.0,
+"lat": 11.319,
+"lon": -16.0271,
 "name": "Bijagós Archipelago Biosphere Reserve"
 },
 "licence": "ODbL 1.0",
@@ -17245,8 +17245,8 @@
 "built": "2026-11-16T09:42:09.820682+00:00",
 "checkedAt": "2026-12-19",
 "inputs": {
-"lat": 5.7,
-"lon": 8.7,
+"lat": 5.4167,
+"lon": 8.5833,
 "name": "Cross River National Park"
 },
 "licence": "ODbL 1.0",
@@ -17271,8 +17271,8 @@
 "built": "2026-12-08T03:15:57.943721+00:00",
 "checkedAt": "2026-12-08T03:15:57.943721+00:00",
 "inputs": {
-"lat": -20.0,
-"lon": -61.0,
+"lat": -20.0064,
+"lon": -60.988,
 "name": "Defensores del Chaco National Park"
 },
 "licence": "ODbL 1.0",
@@ -17453,8 +17453,8 @@
 "built": "2026-11-16T09:42:09.820705+00:00",
 "checkedAt": "2026-12-19",
 "inputs": {
-"lat": 8.7,
-"lon": 0.8,
+"lat": 8.7165,
+"lon": 0.7796,
 "name": "Fazao-Malfakassa National Park"
 },
 "licence": "ODbL 1.0",
@@ -17531,8 +17531,8 @@
 "built": "2026-11-16T09:42:09.820711+00:00",
 "checkedAt": "2026-11-16T09:42:09.820711+00:00",
 "inputs": {
-"lat": 30.8,
-"lon": -87.9,
+"lat": 30.7542,
+"lon": -87.9421,
 "name": "Mobile-Tensaw River Delta"
 },
 "licence": "Public domain (US Geological Survey)",
@@ -17605,8 +17605,8 @@
 "built": "2026-12-14T03:47:43.059846+00:00",
 "checkedAt": "2026-12-14T03:47:43.059846+00:00",
 "inputs": {
-"lat": 41.9,
-"lon": -70.0,
+"lat": 41.8372,
+"lon": -69.9728,
 "name": "Cape Cod National Seashore"
 },
 "licence": "ODbL 1.0",
@@ -17618,8 +17618,8 @@
 "built": "2026-11-16T09:42:09.820723+00:00",
 "checkedAt": "2026-11-16T09:42:09.820723+00:00",
 "inputs": {
-"lat": 30.55,
-"lon": -88.6,
+"lat": 30.755,
+"lon": -88.6669,
 "name": "Pascagoula River"
 },
 "licence": "Public domain (US Geological Survey)",
