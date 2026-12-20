@@ -133,6 +133,14 @@ class T(unittest.TestCase):
             x = pi.PlaceInputs(r); x.set_story_from('p', 'Park'); x.commit(); self.assertEqual(pi.PlaceInputs(r).check()[0], [])
         finally: pi.STORY_SOURCE_LIMIT = old
 
+    def test_a_source_entry_with_no_date_fails_once_over_the_limit(self):
+        r = tree({'p': place({'sources': [{'title': 'T', 'url': 'https://example.org/'}, {'title': 'U', 'url': 'https://example.org/u', 'at': '2026-12-20'}]})}); pi.stamp(r)
+        old = pi.PLACE_SOURCE_UNDATED_LIMIT
+        try:
+            pi.PLACE_SOURCE_UNDATED_LIMIT = 1; self.assertEqual([e for e in pi.PlaceInputs(r).check()[0] if 'no date' in e], [])
+            pi.PLACE_SOURCE_UNDATED_LIMIT = 0; errs = [e for e in pi.PlaceInputs(r).check()[0] if 'no date' in e]; self.assertEqual(len(errs), 1); self.assertIn('over the limit of 0', errs[0])
+        finally: pi.PLACE_SOURCE_UNDATED_LIMIT = old
+
     def test_a_place_that_is_gone_leaves_no_record(self):
         r = tree({'p': place(), 'q': place()}); pi.stamp(r); os.remove(os.path.join(r, 'data', 'places', 'q.json')); pi.stamp(r); self.assertEqual(sorted(pi.PlaceInputs(r).recs), ['p'])
 

@@ -14,7 +14,7 @@ A candidate is a place and nothing about its species. Identity runs first (a dup
 The writer refuses the candidate unless every required step was found, and writes nothing then (the refusal and every step go to data/ledger/place.json). When all passed, commit() writes the picture, the
 outline and its record and the order entry, and the writer writes the place file last. Nothing is written in a dry run. After a live run the workflow runs `pack` (food-web records) and the validator.
 Exit 0 when at least one place was added (or a dry run found nothing wrong), 1 when every candidate was refused or the input is wrong."""
-import argparse, json, os, shutil, subprocess, sys, tempfile
+import argparse, datetime, json, os, shutil, subprocess, sys, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 for d in ('lib', 'build', 'jobs'): sys.path.insert(0, os.path.join(ROOT, d))
 import contracts, places as PL, creation_ledger, species
@@ -158,6 +158,7 @@ def gather_for(root, key='', dry=False):
             nodes, raw, ev, out = resolve_nodes(place, tab)
             steps['species'] = {'result': 'found' if len(nodes) >= contracts.PLACE_PILOT_MIN_NODES else 'missing', 'detail': '%d nodes have a row; left out (no row, add with data-addspecies): %s' % (len(nodes), ', '.join(out) or 'none')}
             place.update(nodes=nodes, raw=raw, ev=ev, park=True, level='local', stage='pilot')
+            for x in place.get('sources', []): x.setdefault('at', datetime.date.today().isoformat())   # the day the page was read (#1662)
             if (place.get('tip') or {}).get('id') not in {n.get('id') for n in nodes}: place.pop('tip', None)   # the opening tip names a node; one left out for want of a row takes the tip with it (the tip is optional, build/validate.py)
             pg, note = article_step(place, full, cand.get('wiki'))
             if pg:
