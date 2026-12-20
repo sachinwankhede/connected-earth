@@ -52,13 +52,14 @@ def pack(rings):
                 out.append(flat)
         if sum(len(f) // 2 for f in out) <= MAXPTS or tol > 0.05: return out
         tol *= 1.6
+WHC = []   # the UNESCO World Heritage ids of the place's Wikidata item (property P757): OpenStreetMap maps a site's boundary under ref:whc, which a name search can miss (#1873)
 OTHER = []   # other names of the place from its Wikidata item (native label, official name, English aliases): OpenStreetMap often names a park in the local language (#1617)
 def other_names(ent):
     out = [v['mainsnak']['datavalue']['value'].get('text', '') for p in ('P1705', 'P1448') for v in ent.get('claims', {}).get(p, []) if 'datavalue' in v.get('mainsnak', {})]
     out += [ent.get('labels', {}).get('en', {}).get('value', '')] + [a.get('value', '') for a in ent.get('aliases', {}).get('en', [])]
     return list(dict.fromkeys(n for n in out if n))
 def wikidata(e):
-    del OTHER[:]
+    del OTHER[:]; del WHC[:]
     t = None
     for s in e.get('sources', []):
         m = re.match(r'https://en\.wikipedia\.org/wiki/([^#?]+)', s.get('url', ''))
@@ -68,6 +69,7 @@ def wikidata(e):
     for q, ent in j.get('entities', {}).items():
         if not q.startswith('Q'): continue
         OTHER.extend(other_names(ent))
+        WHC.extend(str(v['mainsnak']['datavalue']['value']) for v in ent.get('claims', {}).get('P757', []) if 'datavalue' in v.get('mainsnak', {}))
         v = ent.get('claims', {}).get('P3896')
         return q, (v[0]['mainsnak']['datavalue']['value'] if v and 'datavalue' in v[0]['mainsnak'] else None)
     return None, None
@@ -94,6 +96,19 @@ def from_pin(ref):
     WHY.append('pin %s: no polygon' % ref)
     return None, None
 ECO_PAGE = ecoregions.URL   # the publisher's download, the reference on the record
+def from_whc(ids, cap=6):
+    """The boundary of a World Heritage site from OpenStreetMap, found by its UNESCO id (tag ref:whc) through the Overpass query service, then read like a pinned object (#1873, owner 20 Dec). Every polygon found joins one outline (a serial site has several); a site with none returns (None, None)."""
+    rings, page = [], None
+    for i in ids:
+        q = '[out:json][timeout:25];(relation["ref:whc"="%s"];way["ref:whc"="%s"];);out ids;' % (i, i)
+        try: els = json.loads(get('https://overpass-api.de/api/interpreter?data=' + urllib.parse.quote(q)))['elements']
+        except Exception as ex: WHY.append('overpass %s: %s' % (i, ex)); continue
+        time.sleep(1.1)
+        WHY.append('overpass: %d object(s) tagged ref:whc=%s' % (len(els), i))
+        for x in els[:cap]:
+            r, pg = from_pin(('R' if x.get('type') == 'relation' else 'W') + str(x['id']))
+            if r: rings += r; page = page or pg
+    return (rings, page) if rings else (None, None)
 def from_eco(e, name):
     """A large natural region takes the RESOLVE ecoregion a person named for it, only when the place's point lies inside it."""
     rings = ecoregions.regions().get(name)
@@ -179,6 +194,8 @@ def outline_for(e):
             rings = from_commons(shape); src = 'wikidata'; page = 'https://www.wikidata.org/wiki/' + qid
         if not rings:
             rings, page = from_osm(e, qid); src = 'osm'
+        if not rings and WHC:
+            rings, page = from_whc(WHC); src = 'osm'
     except Exception as ex: print('ERR', e['id'], ex, flush=True)
     if rings and src != 'resolve' and not plausible(e, rings): print('far from the place, dropped', e['id'], e['name'], src, flush=True); rings = None
     packed = pack(rings) if rings else []

@@ -221,4 +221,26 @@ class SetAsideTests(unittest.TestCase):
                 self.assertEqual(bm.run(root=root, now=NOW, area=lambda x: None)[0], kept)
 
 
+class WorldHeritageIdTests(unittest.TestCase):
+    """#1873: a World Heritage site is found in OpenStreetMap by its UNESCO id (ref:whc) when the name search misses it."""
+    def setUp(self): self._g, self._p, self._s = bm.get, bm.from_pin, bm.time.sleep; bm.time.sleep = lambda x: None
+    def tearDown(self): bm.get, bm.from_pin, bm.time.sleep = self._g, self._p, self._s
+    def test_every_polygon_found_joins_one_outline(self):
+        seen = []
+        bm.get = lambda u: (seen.append(u) or json.dumps({'elements': [{'type': 'relation', 'id': 11}, {'type': 'way', 'id': 22}]}))
+        bm.from_pin = lambda ref: ([RING], 'https://nominatim.openstreetmap.org/ui/details.html?osmtype=%s&osmid=%s' % (ref[0], ref[1:]))
+        rings, page = bm.from_whc(['1133'])
+        self.assertEqual(len(rings), 2); self.assertIn('osmid=11', page); self.assertIn('overpass-api.de', seen[0]); self.assertIn('ref%3Awhc', seen[0])
+    def test_a_site_with_no_object_has_no_outline(self):
+        bm.get = lambda u: json.dumps({'elements': []}); self.assertEqual(bm.from_whc(['9']), (None, None))
+    def test_a_failed_query_is_no_outline_not_a_crash(self):
+        def boom(u): raise OSError('busy')
+        bm.get = boom; del bm.WHY[:]; self.assertEqual(bm.from_whc(['9']), (None, None)); self.assertTrue(any('overpass 9' in w for w in bm.WHY))
+    def test_the_unesco_id_is_read_from_the_wikidata_item(self):
+        j = {'entities': {'Q1': {'claims': {'P757': [{'mainsnak': {'datavalue': {'value': '1133'}}}], 'P3896': []}, 'labels': {}, 'aliases': {}}}}
+        bm.get = lambda u: json.dumps(j)
+        q, shape = bm.wikidata({'sources': [{'url': 'https://en.wikipedia.org/wiki/Some_Site', 'title': 'Some Site'}]})
+        self.assertEqual((q, shape, bm.WHC), ('Q1', None, ['1133']))
+
+
 if __name__ == '__main__': unittest.main()
