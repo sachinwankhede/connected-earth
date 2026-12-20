@@ -106,6 +106,11 @@ class Places:
         while '%s%d' % (base, n) in self.places: n += 1
         return '%s%d' % (base, n)
 
+    @staticmethod
+    def undated(p):
+        """The source entries of a place with no date (`at`, an ISO day): every entry records the day the page was read (#1662)."""
+        return [x for x in (p.get('sources') or []) if not re.match(r'^\d{4}-\d{2}-\d{2}$', str(x.get('at') or ''))]
+
     # --- checks
     def check_place(self, p):
         """Problems with a place as it would be written (empty = ok)."""
@@ -194,6 +199,7 @@ class Places:
             return _res('add', 'refused', None, dry, steps, failed[0])
         place = dict(place or {}); place['id'] = pid
         errs = self.check_place(place)
+        if self.undated(place): errs.append('a new place needs the day each source was read (`at` on every entry of sources, #1662): %s' % ', '.join(str(x.get('title')) for x in self.undated(place)[:3]))
         held = sorted(self.by_article.get(_norm(place.get('imgwiki')), []))   # the article is found by the gather, so the duplicate test on it happens here, before anything is written
         if held:
             steps['identity'] = {'result': 'missing', 'detail': 'conflict with %s (article %r is theirs)' % (', '.join(held), place.get('imgwiki'))}
@@ -331,6 +337,7 @@ class Places:
         if storysrc and not new.get('story'): return _res('update', 'refused', pid, dry, reason='story', errors=['the place has no story to give a source'])
         if new == self.places[pid] and not pinsrc and not storysrc: return _res('update', 'unchanged', pid, dry)
         errs = self.check_place(new)
+        if len(self.undated(new)) > len(self.undated(self.places[pid])): errs.append('a source entry with no date (`at`, the day the page was read) cannot be added (#1662)')
         art = _norm(new.get('imgwiki'))
         other = sorted(x for x in self.by_article.get(art, []) if x != pid)
         if other: errs.append('the article %r is already the article of %s' % (new.get('imgwiki'), ', '.join(other)))
