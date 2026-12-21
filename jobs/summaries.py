@@ -9,7 +9,7 @@ import placesummary, species, wm
 
 ABBREV = re.compile(r'(?:^|\s)(?:St|Mt|Ft|Dr|Co|Jr|Sr|No|Mrs|Mr|Ms|Inc|Ltd|Ave|Blvd|Rd|vs|etc|Twp|Hwy|Rte|Gen|Col|Lt|Gov|Rev|Sen|Rep|Pt|Mts|Cty)\.$')   # Wikipedia's one-sentence extract stops at these ("... near St.")
 DISAMBIG = re.compile(r'\b(may|can) (also )?refer to\b|\bis the name of (several|many|two|three)\b|\bmay stand for\b', re.I)   # a disambiguation page, not an article (#1969)
-INITIAL = re.compile(r'(?:^|\s)[A-Z]\.$')   # "J." or "U." inside a name is not a sentence end
+INITIAL = re.compile(r'(?:^|[\s(])(?:[A-Z]\.)+$')   # "J.", "U.S." or "G.W." is not a sentence end: a sentence that really ends so joins the next one and is then over 40 words, so it gets no summary rather than a cut one
 def first_sentence(t):
     """The first whole sentence of the intro text `t`: a full stop followed by a capital ends it unless it follows an abbreviation ("St.", "Mt.") or an initial. Wikipedia's own one-sentence extract stops at "St." ("... near St."), so the intro is read whole and split here (#1969)."""
     t = (t or '').strip().split('\n')[0].strip()
