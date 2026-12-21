@@ -29,4 +29,32 @@ class DeadLinks(unittest.TestCase):
         self.assertTrue(any(r[0] == 'b' and r[1].startswith('REMOVED') for r in rep))
         self.assertEqual({r[0] for r in rep}, {'a', 'b', 'c'})
 
+class ListSources(unittest.TestCase):   # #1982: a place that cites "List of ..." as its Wikipedia source
+    LIST = {'title': 'Wikipedia: List of Missouri state parks', 'url': 'https://en.wikipedia.org/wiki/List_of_Missouri_state_parks', 'at': '2026-12-20'}
+    GBIF = {'title': 'GBIF: species occurrence records', 'url': 'https://www.gbif.org', 'at': 'unknown'}
+    def place(self, **k): return dict({'id': 'mohawn', 'name': 'Hawn State Park', 'imgwiki': 'Hawn State Park', 'sources': [dict(self.LIST), dict(self.GBIF)]}, **k)
+    def fix(self, p, rev):
+        return deadlinks.fix_list(p, None, lambda g, t: rev, None, wikinames.wurl, wikinames.base, '2026-12-21')
+
+    def test_the_place_gets_its_own_article_with_revision_and_day(self):
+        ch, note = self.fix(self.place(), 77)
+        self.assertEqual(ch['sources'][0], {'title': 'Wikipedia: Hawn State Park', 'url': 'https://en.wikipedia.org/wiki/Hawn_State_Park', 'at': '2026-12-21', 'rev': 77})
+        self.assertEqual(ch['sources'][1]['title'], self.GBIF['title']); self.assertEqual(len(ch['sources']), 2); self.assertIn('replaced', note)
+
+    def test_no_own_article_removes_the_entry_while_another_source_stays(self):
+        ch, note = self.fix(self.place(), None)
+        self.assertEqual([x['title'] for x in ch['sources']], [self.GBIF['title']]); self.assertIn('REMOVED', note)
+        ch, note = self.fix(self.place(imgwiki='List of parks'), 88); self.assertIn('REMOVED', note)   # an imgwiki that is itself a list is no article of the place
+
+    def test_a_place_with_nothing_else_is_left_alone_and_an_existing_own_entry_is_not_doubled(self):
+        ch, note = self.fix(self.place(sources=[dict(self.LIST)]), None); self.assertIsNone(ch)
+        own = {'title': 'Wikipedia: Hawn State Park', 'url': 'u', 'at': '2026-12-01', 'rev': 5}
+        ch, _ = self.fix(self.place(sources=[dict(self.LIST), own]), 77); self.assertEqual([x['title'] for x in ch['sources']], ['Wikipedia: Hawn State Park'])
+
+    def test_the_run_fixes_a_list_page_first_and_skips_places_without_one(self):
+        d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'data', 'places'))
+        for p in (self.place(), self.place(id='other', sources=[dict(self.GBIF)])): json.dump(dict(p, lat=1, lon=1), open(os.path.join(d, 'data', 'places', p['id'] + '.json'), 'w'))
+        out, rep = deadlinks.lines(d, '2026-12-21', None, None, None, lambda g, t: 9, None, wikinames.wurl, wikinames.base)
+        self.assertEqual([x['id'] for x in out], ['mohawn']); self.assertEqual(len(rep), 1)
+
 if __name__ == '__main__': unittest.main()
