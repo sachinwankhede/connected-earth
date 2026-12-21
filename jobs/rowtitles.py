@@ -182,19 +182,22 @@ def to_json(res, today):
 
 RENAME_CAP = 25
 
-def rename_lines(rows, web, cap=RENAME_CAP):
+def rename_lines(rows, web, cap=RENAME_CAP, today=None):
     """updatespecies lines {"sid", "set": {"name": new}} for the rows the audit lists as `name_unchecked` (build/data_audit.py: the page title is only a Latin name, the web check found a better name, no other row has or wants it) whose web answer is a change, at most `cap` a run (#1471). `rows` are the audit's rows, `web` the saved web check {sid: [status, proposed name, why]}."""
     out = []
     for r in rows:
         v = (web or {}).get(r['id'])
-        if r.get('name_unchecked') and v and v[0] == 'change' and v[1] and v[1] != r.get('name'): out.append({'sid': r['id'], 'set': {'name': v[1]}})
+        if r.get('name_unchecked') and v and v[0] == 'change' and v[1] and v[1] != r.get('name'):
+            q = re.search(r'\bQ\d+\b', v[2] or '')   # the web check says which Wikidata item gave the name ("Wikidata label of Q468659"); a rename without its source is refused (#1662)
+            if not q or not today: continue
+            out.append({'sid': r['id'], 'set': {'name': v[1], 'nameFrom': {'src': 'wikidata', 'id': q.group(0), 'at': today}}})
     return out[:cap]
 
 def renames_from_file(root, audit, out):
     """No network (#1471): reads the web check the weekly refresh saved (`audit`, data/audit/rowtitles.json) and writes the updatespecies lines for the names it found to `out`. Returns the line count."""
     import data_audit
-    web = (json.load(open(audit, encoding='utf-8')) or {}).get('rows') or {}
-    lines = rename_lines(data_audit.audit(root)[1], web)
+    saved = json.load(open(audit, encoding='utf-8')) or {}; web = saved.get('rows') or {}
+    lines = rename_lines(data_audit.audit(root)[1], web, today=saved.get('asOf'))   # the day the web check read Wikidata, not the day it is applied
     json.dump(lines, open(out, 'w'), ensure_ascii=False)
     print('%d names ready to apply (at most %d a run)' % (len(lines), RENAME_CAP)); return len(lines)
 
