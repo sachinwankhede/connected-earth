@@ -14,6 +14,7 @@ and never a larger copy of a picture that is gone. The same methods as lib/place
 import hashlib, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import photo_registry as pr
+import species_pics as sp
 import author_clean as ac
 from place_photos import CreditRepair, author_missing, shrink, _read, _write_bytes, _write_json   # one author rule and one atomic write for both writers
 
@@ -27,11 +28,23 @@ SMALL_DIR = COPIES['small'][0]; MEDIUM = COPIES['medium'][1]; LARGE = COPIES['la
 class SpeciesPhotos(CreditRepair):
     def __init__(self, root='.'):
         self.root = root; p = lambda parts: os.path.join(root, *parts)
-        self.pics = _read(p(PICS)); self.miss_ = _read(p(MISSING)); self.tried = _read(p(TRIED))
-        self.medium = _read(p(MEDIUM)); self.large = _read(p(LARGE))
+        self.miss_ = _read(p(MISSING)); self.tried = _read(p(TRIED))
+        if sp.has_records(root): self._saved = sp.read_records(root); self.pics, self.medium, self.large = sp.split_records(self._saved)   # #2017: one file per species
+        else: self._saved = {}; self.pics = _read(p(PICS)); self.medium = _read(p(MEDIUM)); self.large = _read(p(LARGE))   # the old combined lists: every species is written to its own file by the next commit, then the lists are removed
         self._write = {}; self._delete = []   # path -> bytes to write; paths to delete after the lists are written
 
     def _path(self, parts, name): return os.path.join(self.root, *parts, name)
+    def _record_path(self, sid): return os.path.join(self.root, *sp.RECORDS, sid[:2], sid + '.json')
+    def _records(self):
+        """{sid: record} from the three in-memory lists: the picture row, and the medium and large file names where the species has them."""
+        out = {}
+        for sid in set(self.pics) | set(self.medium) | set(self.large):
+            r = {}
+            if sid in self.pics: r['pic'] = self.pics[sid]
+            if sid in self.medium: r['medium'] = self.medium[sid]
+            if sid in self.large: r['large'] = self.large[sid]
+            out[sid] = r
+        return out
 
     # --- reading
     def has(self, sid): return sid in self.pics
@@ -94,8 +107,18 @@ class SpeciesPhotos(CreditRepair):
     def commit(self):
         """Files first, then the lists, then deletions. Idempotent."""
         for path, data in self._write.items(): _write_bytes(path, data)
-        for parts, obj in ((PICS, self.pics), (MISSING, self.miss_), (MEDIUM, self.medium), (LARGE, self.large), (TRIED, self.tried)):
+        cur = self._records(); os.makedirs(os.path.join(self.root, *sp.RECORDS), exist_ok=True)
+        for sid, rec in cur.items():   # only the species whose record changed are written (#2017)
+            if self._saved.get(sid) != rec: _write_json(self._record_path(sid), rec, indent=1)
+        for parts, obj in ((MISSING, self.miss_), (TRIED, self.tried)):
             _write_json(os.path.join(self.root, *parts), obj, indent=0 if parts != TRIED else None)
+        for sid in set(self._saved) - set(cur):
+            try: os.remove(self._record_path(sid))
+            except OSError: pass
+        self._saved = cur
+        for parts in (PICS, MEDIUM, LARGE):   # the old combined lists go once every record is written
+            try: os.remove(os.path.join(self.root, *parts))
+            except OSError: pass
         keep = {self._path(SMALL_DIR, e['f']) for e in self.pics.values()} | {self._path(MEDIUM_DIR, n) for n in self.medium.values()} | {self._path(LARGE_DIR, n) for n in self.large.values()}
         for path in self._delete:
             if path not in keep and path not in self._write:   # a file another species still shows stays
@@ -107,25 +130,25 @@ class SpeciesPhotos(CreditRepair):
     def _files(self, parts):
         d = os.path.join(self.root, *parts); return set(os.listdir(d)) if os.path.isdir(d) else set()
 
-    def lists(self): return [('species_pictures.json', self.pics), ('species_missing.json', self.miss_), ('species_medium.json', self.medium), ('species_large.json', self.large), ('species_tried.json', self.tried)]
+    def lists(self): return [('species-records (picture)', self.pics), ('species_missing.json', self.miss_), ('species-records (medium)', self.medium), ('species-records (large)', self.large), ('species_tried.json', self.tried)]
 
     def check(self):
         """Problems between the files and the lists. Empty means consistent."""
         errs = self.ledger_errors('species_tried.json'); sf = {f for f in self._files(SMALL_DIR) if f.endswith('.webp')}; mf = self._files(MEDIUM_DIR)
         for sid, e in sorted(self.pics.items()):
             if not e.get('f'): errs.append('%s: no file name' % sid)
-            elif e['f'] not in sf and e['f'] not in mf: errs.append('%s: listed in species_pictures.json but %s is missing' % (sid, e['f']))
-            elif e['f'] not in sf and self.medium.get(sid) != e['f']: errs.append('%s: %s is only in species-md but species_medium.json does not list it' % (sid, e['f']))   # no 96 px file: the 192 px copy is the picture
+            elif e['f'] not in sf and e['f'] not in mf: errs.append('%s: its species record names the picture %s but the file is missing' % (sid, e['f']))
+            elif e['f'] not in sf and self.medium.get(sid) != e['f']: errs.append('%s: %s is only in species-md but its species record has no medium copy' % (sid, e['f']))   # no 96 px file: the 192 px copy is the picture
             if sid in self.miss_: errs.append('%s: has a picture and is also in species_missing.json' % sid)
             if author_missing(e): errs.append('%s: %s picture with no named author' % (sid, e.get('l')))
-        for f in sorted(sf - {e.get('f') for e in self.pics.values()}): errs.append('photos/species/%s is not listed in species_pictures.json' % f)
+        for f in sorted(sf - {e.get('f') for e in self.pics.values()}): errs.append('photos/species/%s is not named by any species record' % f)
         for which, d in (('medium', self.medium), ('large', self.large)):
-            files = self._files(COPIES[which][0]); label = os.path.join(*COPIES[which][1])[len('photos/'):]
+            files = self._files(COPIES[which][0]); label = 'a species record'
             for sid, name in sorted(d.items()):
                 if sid not in self.pics: errs.append('%s: %s copy but no stored picture' % (sid, which))
                 elif name != self.pics[sid].get('f'): errs.append('%s: %s copy %r is not the file of its picture %r' % (sid, which, name, self.pics[sid].get('f')))
-                elif name not in files: errs.append('%s: listed in %s but %s is missing' % (sid, label, name))
-            for f in sorted(files - set(d.values())): errs.append('photos/%s/%s is not listed in %s' % (os.path.join(*COPIES[which][0])[len('photos/'):], f, label))
+                elif name not in files: errs.append('%s: its species record names the %s copy %s but the file is missing' % (sid, which, name))
+            for f in sorted(files - set(d.values())): errs.append('photos/%s/%s is not named by any species record' % (os.path.join(*COPIES[which][0])[len('photos/'):], f))
         return errs
 
     def migrate_192(self, dry=False):
