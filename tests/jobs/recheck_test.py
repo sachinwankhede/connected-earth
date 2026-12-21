@@ -240,10 +240,11 @@ class DescFrom(unittest.TestCase):   # #1921: how a description was made
         d = tempfile.mkdtemp(); RT.build(d)
         tmpl = 'Oak (Quercus x): a plant that turns sunlight into food. Recorded 8 times near the park in GBIF.'
         for sid, nm, desc in (('a1', 'Oak', tmpl), ('b1', 'Lynx', 'A medium cat that hunts hares.'), ('c1', 'Elk', 'Elk (Cervus x): a plant that turns sunlight into food.')):
-            RT.w(d, 'data/species/rows/%s/%s.json' % (sid, sid), dict(RT.row(sid, nm, nm, latin=nm + ' x'), desc=desc), indent=1)
-        other = ss.desc_counts(d)[0] - 3   # rows the fixture already has, with a description
+            RT.w(d, 'data/species/rows/%s/%s.json' % (sid, sid), {k: v for k, v in dict(RT.row(sid, nm, nm, latin=nm + ' x'), desc=desc).items() if k != 'descFrom'}, indent=1)   # a row with no record yet
+        other = ss.desc_counts(d)[1]   # fixture rows that already record their rule as legacy
+        self.assertEqual(ss.desc_counts(d)[0], 3)
         c = rc.record_desc_from(d, '2026-12-20', 0, False); t = species.table(d)
-        self.assertEqual(c, {'role-v1': 1, 'legacy': 2 + other})
+        self.assertEqual(c, {'role-v1': 1, 'legacy': 2})
         import jsonschema; sch = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'build', 'schemas', 'species-row.schema.json')))
         for k in ('a1', 'b1'): self.assertIsNone(next((e for e in jsonschema.Draft7Validator(sch).iter_errors(t[k]) if 'descFrom' in str(e.path) or 'descFrom' in e.message), None))   # the row schema allows the record (the first run failed the gate without it)
         self.assertEqual(t['a1']['descFrom'], {'rule': 'role-v1', 'at': '2026-12-20'}); self.assertEqual(t['b1']['descFrom'], {'rule': 'legacy'})
