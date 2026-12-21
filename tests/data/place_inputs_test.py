@@ -158,3 +158,16 @@ class T(unittest.TestCase):
         self.assertEqual(pi.PlaceInputs(r).recs, recs); self.assertEqual(pi.split(r), 0)
 
 if __name__ == '__main__': unittest.main()
+
+def test_a_source_that_says_inside_must_be_true():
+    """#1928: a pin source that says the point lies inside the boundary is checked with the same inside test the writer uses; a point in a hole fails."""
+    import json, os, sys, tempfile
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'lib'))
+    import place_inputs as pi
+    d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'data', 'outlines'))
+    sq = [0, 0, 0, 4, 4, 4, 4, 0, 0, 0]; hole = [1, 1, 3, 1, 3, 3, 1, 3, 1, 1]   # the hole is wound the other way
+    json.dump({'r': [sq, hole]}, open(os.path.join(d, 'data', 'outlines', 'a.json'), 'w')); json.dump({'r': [sq]}, open(os.path.join(d, 'data', 'outlines', 'b.json'), 'w'))
+    said = 'https://x (the point lies inside the padus boundary recorded there)'
+    pins = [('a', {'lat': 2, 'lon': 2, 'src': said}), ('b', {'lat': 2, 'lon': 2, 'src': said}), ('a2', {'lat': 2, 'lon': 2, 'src': 'https://x (the unit\'s point)'})]
+    assert pi.false_inside(d, pins) == ['a']   # in the hole; a place with no outline file or no inside claim is left alone
+
