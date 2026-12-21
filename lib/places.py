@@ -28,7 +28,7 @@ KIND = 'place'
 ID_RE = re.compile(r'^[a-z0-9]+$')
 STOP = set('national state park forest recreation area historic site natural preserve conservation the of and lake reservoir reservior wildlife management fort reservation'.split())
 LISTS = (('photos', 'places', 'places.json'), ('photos', 'places', 'missing.json'), ('photos', 'places_large.json'), ('photos', 'places_tried.json'),
-         ('data', 'outline_records.json'), ('data', 'outline_missing.json'))   # every list that has a line per place (a place's inputs are one file each, lib/place_inputs.py)
+         ('data', 'outline_records.json'), ('data', 'outline_missing.json'))   # the combined outline file is still listed until the move (#2026)   # every list that has a line per place (a place's inputs are one file each, lib/place_inputs.py)
 EDITABLE = ('name', 'short', 'place', 'lat', 'lon', 'side', 'country', 'states', 'kind', 'blurb', 'tip', 'sources', 'notes', 'imgwiki', 'icon', 'tier', 'stage', 'park', 'level', 'nodes', 'raw', 'ev', 'textFrom', 'summary')   # not `id`
 
 
@@ -392,7 +392,7 @@ class Places:
         if js: return _res('delete', 'kept', pid, dry, reason='journey', errors=['journeys end in this place: %s (change them first)' % ', '.join(js)])
         if dry: return _res('delete', 'removed', pid, dry)
         os.remove(self.path(pid)); self.places.pop(pid); self._index()
-        for rel in (('data', 'outlines', pid + '.json'), ('data', 'held', pid + '.json'), ('photos', 'places', pid + '.jpg'), ('photos', 'places-lg', pid + '.webp')):
+        for rel in (('data', 'outlines', pid + '.json'), ('data', 'outline-records', pid[:2], pid + '.json'), ('data', 'held', pid + '.json'), ('photos', 'places', pid + '.jpg'), ('photos', 'places-lg', pid + '.webp')):
             p = os.path.join(self.root, *rel)
             if os.path.exists(p): os.remove(p)
         od = os.path.join(self.root, 'data', 'order')

@@ -60,7 +60,7 @@ def outline_link(rec, outline):
 
 def outlines_unlinked(root):
     """Ids of outline records whose source has no link."""
-    recs = _load(root, 'data', 'outline_records.json') or {}; out = []
+    import outline_records; recs = outline_records.read_all(root) or {}; out = []
     for pid, rec in sorted(recs.items()):
         if not isinstance(rec, dict) or not rec.get('source'): continue
         o = _load(root, 'data', 'outlines', pid + '.json')

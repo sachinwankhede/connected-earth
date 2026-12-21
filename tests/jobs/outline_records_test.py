@@ -76,6 +76,27 @@ class Schema(unittest.TestCase):
         allowed = json.load(open(path))['properties']['s']['enum']
         self.assertEqual(sorted(set(orc.SOURCES) - {'padus'}), sorted(allowed))
 
+class PerPlaceRecords(unittest.TestCase):   # #2026: one credit file per place, outside data/outlines (the app fetches those)
+    def setUp(self): self.root = tempfile.mkdtemp()
+
+    def test_a_commit_writes_one_file_per_place_and_only_the_changed_ones_again(self):
+        for p in ('akchilkat', 'wyother'): outline(self.root, p)
+        w = orc.OutlineRecords(self.root); w.record('akchilkat', 'padus', now=NOW, inputs=INP); w.record('wyother', 'padus', now=NOW, inputs=INP); w.commit()
+        a = os.path.join(self.root, 'data', 'outline-records', 'ak', 'akchilkat.json'); b = os.path.join(self.root, 'data', 'outline-records', 'wy', 'wyother.json')
+        self.assertTrue(os.path.exists(a) and os.path.exists(b)); self.assertFalse(os.path.exists(os.path.join(self.root, 'data', 'outline_records.json')))
+        before = os.stat(b).st_mtime_ns; w2 = orc.OutlineRecords(self.root); w2.recs['akchilkat']['checkedAt'] = '2026-12-21T00:00:00+00:00'; w2.commit()
+        self.assertEqual(os.stat(b).st_mtime_ns, before); self.assertEqual(orc.OutlineRecords(self.root).recs['akchilkat']['checkedAt'], '2026-12-21T00:00:00+00:00')
+        w3 = orc.OutlineRecords(self.root); w3.drop('wyother'); w3.commit(); self.assertFalse(os.path.exists(b)); self.assertEqual(w3.check(), [])
+
+    def test_the_old_combined_file_is_read_until_the_first_commit_moves_it(self):
+        import json
+        outline(self.root, 'akchilkat'); w = orc.OutlineRecords(self.root); w.record('akchilkat', 'padus', now=NOW, inputs=INP)
+        os.makedirs(os.path.join(self.root, 'data'), exist_ok=True); json.dump(w.recs, open(os.path.join(self.root, 'data', 'outline_records.json'), 'w'))
+        old = orc.read_all(self.root); self.assertEqual(list(old), ['akchilkat']); self.assertEqual(orc.OutlineRecords(self.root).check(), [])
+        m = orc.OutlineRecords(self.root); m.commit()
+        self.assertFalse(os.path.exists(os.path.join(self.root, 'data', 'outline_records.json'))); self.assertEqual(orc.read_all(self.root), old)
+
+
 class Links(unittest.TestCase):
     def test_a_new_record_without_a_link_fails_and_an_old_one_does_not(self):   # owner 14 Dec, #1662
         root = tempfile.mkdtemp(); os.makedirs(os.path.join(root, 'data', 'outlines'))

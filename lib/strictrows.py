@@ -208,7 +208,7 @@ def blocking_places(kept):
 
 def remove_place(root, pid):
     """Remove a whole place with everything that names it: file, outline and its credit and missing rows, place_inputs row, order entry, picture and larger copy and their rows. Journeys are not edited: the caller skips places a journey names."""
-    for rel in (('data', 'places', pid + '.json'), ('data', 'outlines', pid + '.json')):
+    for rel in (('data', 'places', pid + '.json'), ('data', 'outlines', pid + '.json'), ('data', 'outline-records', pid[:2], pid + '.json')):
         p = os.path.join(root, *rel)
         if os.path.exists(p): os.remove(p)
     for rel in (('data', 'outline_records.json'), ('data', 'outline_missing.json'), ('photos', 'places', 'places.json'), ('photos', 'places', 'missing.json'),

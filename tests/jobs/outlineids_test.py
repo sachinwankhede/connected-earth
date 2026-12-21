@@ -1,6 +1,6 @@
 import os, sys, tempfile, unittest
 sys.path[:0] = [os.path.join(os.path.dirname(__file__), '..', '..', d) for d in ('jobs', 'lib', 'build')]
-import outlineids as oi
+import outlineids as oi, outline_records as orc
 
 
 class Report(unittest.TestCase):
@@ -36,7 +36,7 @@ class Backfill(unittest.TestCase):
             return None, None, None
         st, di, no = oi.backfill(d, finder, '2026-12-18', dry=False)
         self.assertEqual((st, [x['id'] for x in di], no), (['aa'], ['bb'], ['cc']))
-        recs = json.load(open(os.path.join(d, 'data/outline_records.json')))
+        recs = orc.read_all(d)
         self.assertEqual(recs['aa']['oid'], 'R77'); self.assertNotIn('oid', recs['bb'])
         self.assertIn('bb', json.load(open(os.path.join(d, 'data/audit/outline_recheck.json'))))
 
@@ -45,7 +45,7 @@ class Backfill(unittest.TestCase):
         d = self.tree(); os.makedirs(os.path.join(d, 'data/audit')); json.dump({'aa': {'id': 'aa'}}, open(os.path.join(d, 'data/audit/outline_recheck.json'), 'w'))
         self.assertEqual(oi.refetch(d, ['aa', 'bb']), ['aa'])
         self.assertFalse(os.path.exists(os.path.join(d, 'data/outlines/aa.json'))); self.assertTrue(os.path.exists(os.path.join(d, 'data/outlines/bb.json')))
-        recs = json.load(open(os.path.join(d, 'data/outline_records.json'))); self.assertNotIn('aa', recs); self.assertIn('bb', recs)
+        recs = orc.read_all(d); self.assertNotIn('aa', recs); self.assertIn('bb', recs)
         self.assertFalse(os.path.exists(os.path.join(d, 'data/audit/outline_recheck.json')))
 
     def test_a_ring_stored_twice_is_removed_and_the_point_is_inside_again(self):

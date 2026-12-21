@@ -112,8 +112,7 @@ def decide(root, get, cap=300, retry_unknown=False, seen=None, osm_get=None):
     linked = lambda p: str((p or {}).get('src') or '').startswith('http')   # a source is a link we can follow back (owner 18 Dec, #1662, #1793); `inside its outline` and `unknown` are not
     todo = [(pid, e) for pid, e in place_inputs.places(root) if not linked(pin.get(pid)) and (pin.get(pid) or {}).get('src') != 'region']   # a `region` point is its own settled source (owner 19 Dec, #1845): never re-checked, never reset to `unknown`
     todo.sort(key=lambda x: (pin.get(x[0]) or {}).get('src') == 'unknown')   # places whose point is not yet checked come first; the ones recorded `unknown` are tried again last, when a new way to find a link may exist
-    try: records = json.load(open(os.path.join(root, 'data', 'outline_records.json'), encoding='utf-8'))
-    except (OSError, ValueError): records = {}
+    import outline_records as _orc; records = _orc.read_all(root)
     rep = report_sources(root); how = {}; left = []
     for pid, e in todo:
         r = rep.get(pid)
