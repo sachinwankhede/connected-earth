@@ -77,7 +77,8 @@ class RowSource(unittest.TestCase):
         root = self._root(r); d = os.path.join(root, 'data', 'species')
         open(os.path.join(d, 'taxonomy_review.json'), 'w').write('{}')
         self.assertEqual(ss.file_errors(root), [])
-        self.assertIn('about.json', ss.RETIRING)   # #1968: tolerated only until `recheck dropabout` deletes it
+        open(os.path.join(d, 'about.json'), 'w').write('{}')   # #1968: the combined sentence file may not come back
+        self.assertEqual(len(ss.file_errors(root)), 1); os.remove(os.path.join(d, 'about.json'))
         open(os.path.join(d, 'habitat.json'), 'w').write('{}')   # a per-species table beside the rows
         self.assertEqual(len(ss.file_errors(root)), 1); self.assertIn('habitat.json', ss.file_errors(root)[0])
         self.assertEqual(len(ss.check(root)), 1)   # the check the data pull request runs
