@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the source material and are written in an appropriate tone for a children's nature atlas.",
+ "story": "Picacho Peak State Park is located in Arizona, USA. Its summit rises to 3,374 feet above mean sea level. The park features an unspoiled Sonoran Desert setting and is celebrated for wildflowers that appear mid-February to early April following good winter rain.",
+ "matters": "The park provides an unspoiled Sonoran Desert setting with trails aided by cables and catwalks that form some of the few via ferrata in the United States.",
+ "page": "Picacho Peak State Park",
+ "id": "azpicachopeak",
+ "name": "Picacho Peak State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1024,
+  "candidatesTokenCount": 38,
+  "totalTokenCount": 1062,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1024
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T12:34:15+00:00"
+}

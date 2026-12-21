@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "Kartchner Caverns State Park in Arizona, United States, features a show cave with passages filled with spectacular speleothems growing for 50,000 years or longer. Discovered in 1974, the caverns are carved out of limestone.",
+ "matters": "The Big Room serves as a nursery roost for cave bats during the summer months, protecting these animals.",
+ "page": "Kartchner Caverns State Park",
+ "id": "azkartchnercaverns",
+ "name": "Kartchner Caverns State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1724,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1769,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1724
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T12:32:01+00:00"
+}

@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The STORY states the park covers ten acres, but the SOURCE TEXT says the park was donated as ten acres and does not explicitly state the current total park size is exactly ten acres."
+ ],
+ "reason": "The text makes a specific claim about the current size of the park that is not explicitly supported by the source text.",
+ "story": "Fort Verde State Historic Park is located in the town of Camp Verde, Arizona, and attempts to preserve parts of the Apache Wars-era fort as it appeared in the 1880s. Established in 1970, the park covers ten acres and features historic structures like the commanding officer quarters.",
+ "matters": "The fort is significant as the best preserved and least altered of any military post associated with General Crook’s campaign against the northern Apaches.",
+ "page": "Fort Verde State Historic Park",
+ "id": "azfortverdestatehi",
+ "name": "Fort Verde State Historic Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1132,
+  "candidatesTokenCount": 75,
+  "totalTokenCount": 1207,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1132
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T12:31:27+00:00",
+ "rejected": "The STORY states the park covers ten acres, but the SOURCE TEXT says the park was donated as ten acres and does not explicitly state the current total park size is exactly ten acres."
+}

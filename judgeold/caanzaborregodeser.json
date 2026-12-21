@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for a children's nature atlas.",
+ "story": "Anza-Borrego Desert State Park is located within the Colorado Desert of Southern California, United States. Created in 1932, it is the largest state park in California and features badlands, springs, and seasonal wildflowers.",
+ "matters": "The park is an anchor in the Mojave and Colorado Deserts Biosphere Reserve and provides a protected habitat for the endangered peninsula bighorn sheep.",
+ "page": "Anza-Borrego Desert State Park",
+ "id": "caanzaborregodeser",
+ "name": "Anza-Borrego Desert State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5052,
+  "candidatesTokenCount": 50,
+  "totalTokenCount": 5102,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5052
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T12:42:09+00:00"
+}

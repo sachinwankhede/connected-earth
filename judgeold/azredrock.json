@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "Red Rock State Park covers 286 acres of Arizona, featuring a red sandstone canyon near Sedona. The park includes a stretch of Oak Creek and serves as an environmental education facility.",
+ "matters": "The rich riparian zone along the creek supports a diverse array of species, including rare native fish and the threatened Sonora mud turtle. Lower Oak Creek has been designated an Important Bird Area.",
+ "page": "Red Rock State Park",
+ "id": "azredrock",
+ "name": "Red Rock State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1239,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1284,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1239
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T12:34:31+00:00"
+}

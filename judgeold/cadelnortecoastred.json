@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "Del Norte Coast Redwoods State Park is a forest located in California, United States. Originally established in 1925, the park is now 126.5 km2 and includes miles of wild Pacific coastline. It is about half old-growth forest of coast redwoods.",
+ "matters": "The park is a component of the Redwood National and State Parks. It was designated part of the California Coast Ranges International Biosphere Reserve.",
+ "page": "Del Norte Coast Redwoods State Park",
+ "id": "cadelnortecoastred",
+ "name": "Del Norte Coast Redwoods State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 619,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 656,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 619
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T12:47:16+00:00"
+}

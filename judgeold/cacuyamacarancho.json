@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "Cuyamaca Rancho State Park covers 26,000 acres of pine, fir, and oak forests in inland San Diego County, California, United States. It features meadows, creeks, streams, and Cuyamaca Peak, which is the second-highest point in San Diego County.",
+ "matters": "The park is situated near the southernmost reaches of the Cleveland National Forest, as well as the Cuyamaca and Laguna Mountains of the Peninsular Ranges.",
+ "page": "Cuyamaca Rancho State Park",
+ "id": "cacuyamacarancho",
+ "name": "Cuyamaca Rancho State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3150,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3195,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3150
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T12:46:58+00:00"
+}

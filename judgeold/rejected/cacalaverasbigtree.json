@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The claim that the park is home to the 'most northern grove of Giant Sequoia in the state' is incorrect."
+ ],
+ "reason": "The source text does not support the claim that this is the most northern grove of Giant Sequoia in California; in fact, the species range extends further north, and the text does not identify this park as the northernmost point.",
+ "story": "Calaveras Big Trees State Park encompasses 6,498 acres in California, United States, located in Calaveras and Tuolumne counties. Preserving two groves of giant sequoia trees, it features the North Grove and the South Grove. Part of the natural area is old-growth forest.",
+ "matters": "The park is home to the most northern grove of Giant Sequoia in the state and is recognized by the Old-Growth Forest Network.",
+ "page": "Calaveras Big Trees State Park",
+ "id": "cacalaverasbigtree",
+ "name": "Calaveras Big Trees State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3229,
+  "candidatesTokenCount": 98,
+  "totalTokenCount": 3327,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3229
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T12:46:42+00:00",
+ "rejected": "The claim that the park is home to the 'most northern grove of Giant Sequoia in the state' is incorrect."
+}

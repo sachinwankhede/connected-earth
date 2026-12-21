@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the source material and are written in an appropriate tone for children.",
+ "story": "Dead Horse Ranch State Park is located in Arizona, United States, on the Verde River in the Verde River Greenway. It covers 423 acres of land with 10 miles of hiking trails. The park was originally named by the Ireys family.",
+ "matters": "Verde River Day is held annually at the park to celebrate the protection of the river's riparian habitat.",
+ "page": "Dead Horse Ranch State Park",
+ "id": "azdeadhorseranch",
+ "name": "Dead Horse Ranch State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 603,
+  "candidatesTokenCount": 33,
+  "totalTokenCount": 636,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 603
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T12:31:11+00:00"
+}

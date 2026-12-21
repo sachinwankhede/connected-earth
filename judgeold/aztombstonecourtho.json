@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, age-appropriate, and supported by the source material.",
+ "story": "Tombstone Courthouse State Historic Park preserves the original Cochise County courthouse in Arizona. The two-story Victorian building was constructed in 1882 in the shape of a cross. It is the oldest courthouse still standing in Arizona.",
+ "matters": "The park operates as a historical museum featuring exhibits and thousands of artifacts that tell of Tombstone's colorful past.",
+ "page": "Tombstone Courthouse State Historic Park",
+ "id": "aztombstonecourtho",
+ "name": "Tombstone Courthouse State Historic Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1556,
+  "candidatesTokenCount": 40,
+  "totalTokenCount": 1596,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1556
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T12:37:03+00:00"
+}
