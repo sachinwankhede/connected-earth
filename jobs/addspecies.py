@@ -6,7 +6,7 @@ A candidate is {wiki, kind, latin?, name?, tl?, ic?, cat?, desc?, gbif?}: the Wi
 For every new candidate the steps run in this order and every one is recorded, whatever the others found:
   picture       lib/species_sources.SOURCES in order, the first accepted picture (licences of #421, a named author); a taxon or group gets the 96, 192 and 400 px copies, a resource the 192 px picture of photos/nodes (lib/node_photos.py)
   taxonomy      GBIF, as jobs/taxonomy.py (a taxon only; a doubtful match counts as missing and is not written to the review file: the refusal ledger holds it)
-  summary       the first sentences of the Wikipedia page, as jobs/about.py and species.clean (required for every kind)
+  summary       the first sentences of the Wikipedia page, as species.clean (required for every kind)
   conservation  Wikidata, as jobs/conservation.py (a taxon only; optional: never a reason to refuse)
 A candidate with a required step missing (contracts.SPECIES_REQUIRED) is refused and written to data/ledger/species.json with every step's result; nothing else is written. When all are found the files are written first and the row last.
 --dry does every lookup and writes nothing. The result of each candidate is {kind, status: added|exists|refused, id, dry, steps, reason}. Exit 2 when a source stopped the run (throttled or refused)."""

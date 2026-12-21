@@ -444,8 +444,6 @@ def check(root):
                 if o.get('sid') not in sids: errs.append('%s: consumer %r is not a species' % (rel, o.get('sid')))
                 for prey in sorted(set(o['prey']) - sids): errs.append('%s: prey %r is not a species' % (rel, prey))
     # job-written lists (#255, PR 2): one schema each. Old-format records and empty values are warnings, not errors, until the jobs that wrote them are cleaned up
-    sums = load(root, 'data', 'text', 'summaries.json')
-    if sums is not None: shape(sums, 'summaries', 'data/text/summaries.json', errs)
     names = load(root, 'jobs', 'names.json')
     if names is not None: shape(names, 'names', 'jobs/names.json', errs)
     sm = load(root, 'photos', 'species_missing.json')
