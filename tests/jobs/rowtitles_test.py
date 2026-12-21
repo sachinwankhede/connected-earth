@@ -134,4 +134,17 @@ class Scope(unittest.TestCase):
         except Exception as e: self.skipTest('the fixture layout of the species table differs: %s' % e)
         self.assertEqual(got, ['ursus-a'])
 
+class RenameLines(unittest.TestCase):   # #1471: the names the weekly web check found are applied, not left in the audit
+    ROWS = [{'id': 'a', 'name': 'Old', 'name_unchecked': 1}, {'id': 'b', 'name': 'Same', 'name_unchecked': 0}, {'id': 'c', 'name': 'Keep', 'name_unchecked': 1}, {'id': 'd', 'name': 'Gone', 'name_unchecked': 1}]
+    WEB = {'a': ['change', 'New name', 'label'], 'b': ['change', 'Other', 'label'], 'c': ['same', '', ''], 'd': ['change', '', 'x']}
+
+    def test_only_listed_rows_with_a_proposed_change_get_a_line(self):
+        self.assertEqual(rowtitles.rename_lines(self.ROWS, self.WEB), [{'sid': 'a', 'set': {'name': 'New name'}}])
+
+    def test_the_cap_and_a_missing_web_check(self):
+        rows = [{'id': str(i), 'name': 'n%d' % i, 'name_unchecked': 1} for i in range(40)]; web = {str(i): ['change', 'm%d' % i, ''] for i in range(40)}
+        self.assertEqual(len(rowtitles.rename_lines(rows, web)), rowtitles.RENAME_CAP)
+        self.assertEqual(rowtitles.rename_lines(rows, None), [])
+
+
 if __name__ == '__main__': unittest.main()
