@@ -8,7 +8,7 @@ def put(root, rel, obj):
     if isinstance(obj, bytes): open(p, 'wb').write(obj)
     else: json.dump(obj, open(p, 'w'))
 
-SP = {'a b': {'latin': 'A b', 'name': 'AB', 'tl': 2, 'wiki': 'A b', 'desc': 'd', 'ic': 'x', 'sid': 'a-b', 'sk': 'taxon', 'about': 'A b is a plant.', 'aboutFrom': {'title': 'A b', 'rev': 1, 'at': '2026-12-19'}, 'nameFrom': {'src': 'wikipedia-title', 'at': '2026-12-20'}, 'tlFrom': {'rule': 'plant', 'at': '2026-12-20'}, 'tax': {'kingdom': 'Plantae', 'rank': 'SPECIES', 'key': 1, 'match': 'exact', 'conf': 99, 'gname': 'A b', 'src': 'gbif', 'at': '2026-12-17'}}}
+SP = {'a b': {'latin': 'A b', 'name': 'AB', 'tl': 2, 'wiki': 'A b', 'desc': 'd', 'descFrom': {'rule': 'legacy'}, 'ic': 'x', 'sid': 'a-b', 'sk': 'taxon', 'about': 'A b is a plant.', 'aboutFrom': {'title': 'A b', 'rev': 1, 'at': '2026-12-19'}, 'nameFrom': {'src': 'wikipedia-title', 'at': '2026-12-20'}, 'tlFrom': {'rule': 'plant', 'at': '2026-12-20'}, 'tax': {'kingdom': 'Plantae', 'rank': 'SPECIES', 'key': 1, 'match': 'exact', 'conf': 99, 'gname': 'A b', 'src': 'gbif', 'at': '2026-12-17'}}}
 
 def ready(r, sid='a-b'):
     """what a main species row needs besides its fields (#1600): a stored picture (its taxonomy match is the row's own `tax`, in SP, #1802)"""
@@ -125,7 +125,7 @@ class DataFormat(unittest.TestCase):
             self.assertEqual(len([e for e in check(r)[0] if "node 'n2' names species id 'gone'" in e]), 1)
     def test_problems_are_found(self):
         with tempfile.TemporaryDirectory() as r:
-            put(r, 'data/species/species.json', {'x': {'latin': 'Y y', 'name': 'n', 'tl': '2', 'wiki': 'w', 'desc': 'd'}})
+            put(r, 'data/species/species.json', {'x': {'latin': 'Y y', 'name': 'n', 'tl': '2', 'wiki': 'w', 'desc': 'd', 'descFrom': {'rule': 'legacy'}}})
             put(r, 'data/places/p.json', {})
             put(r, 'data/journeys/links.json', {'order': ['p', 'p', 'gone'], 'cross': [{'id': 'j', 'type': 'species', 'title': 'T', 'text': 'x', 'ends': [{'eco': 'zz'}]}]})
             put(r, 'data/outlines/stray.json', {})
@@ -382,8 +382,8 @@ class SchemasAndCrossFileRules(unittest.TestCase):
 class ObligateScavenger(unittest.TestCase):
     """D6: a link whose consumer is an obligate scavenger must be scavenged; the number of eaten ones may not grow past the limit."""
     def tree(self, r, link):
-        sp = {'cathartes aura': {'latin': 'Cathartes aura', 'name': 'Turkey Vulture', 'tl': 3, 'wiki': 'Cathartes aura', 'desc': 'd', 'ic': 'x', 'sid': 'cathartes-aura', 'sk': 'taxon'},
-              'odocoileus virginianus': {'latin': 'Odocoileus virginianus', 'name': 'Deer', 'tl': 2, 'wiki': 'Odocoileus virginianus', 'desc': 'd', 'ic': 'x', 'sid': 'odocoileus-virginianus', 'sk': 'taxon'}}
+        sp = {'cathartes aura': {'latin': 'Cathartes aura', 'name': 'Turkey Vulture', 'tl': 3, 'wiki': 'Cathartes aura', 'desc': 'd', 'descFrom': {'rule': 'legacy'}, 'ic': 'x', 'sid': 'cathartes-aura', 'sk': 'taxon'},
+              'odocoileus virginianus': {'latin': 'Odocoileus virginianus', 'name': 'Deer', 'tl': 2, 'wiki': 'Odocoileus virginianus', 'desc': 'd', 'descFrom': {'rule': 'legacy'}, 'ic': 'x', 'sid': 'odocoileus-virginianus', 'sk': 'taxon'}}
         sp['cathartes aura']['tax'] = {'family': 'Cathartidae', 'gname': 'Cathartes aura (Linnaeus, 1758)', 'class': 'Aves', 'order': 'Cathartiformes', 'kingdom': 'Animalia', 'phylum': 'Chordata', 'rank': 'SPECIES', 'key': 1, 'conf': 100, 'match': 'exact', 'src': 'gbif', 'at': '2026-12-01'}   # the match is the row's own (#1802)
         put(r, 'data/species/species.json', sp)
         put(r, 'data/places/p.json', {'id': 'p', 'nodes': [{'id': 'deer', 'sp': 'odocoileus-virginianus'}, {'id': 'vul', 'sp': 'cathartes-aura'}], 'raw': [link]})
