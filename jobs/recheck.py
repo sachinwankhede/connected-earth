@@ -408,6 +408,32 @@ def record_desc_from(root, today, limit=0, dry=True, rows=None):
         if w: w.update(sid, {'descFrom': {'rule': rule} if rule == 'legacy' else {'rule': rule, 'at': today}})
     return counts
 
+def move_desc_to_count(root, dry=True):
+    """#1921 step 2: a `role-v1` description is built, not stored. For every place node of such a row, the park count in its stored sentence (its own, else the row's) moves to the node's `rc`, and the stored sentence is dropped from the node and from the row. A sentence that is not exactly the template is left alone and listed as held. No network.
+    -> (rows changed, nodes changed, held [(where, why)]). Dry: nothing written."""
+    import species, roledesc, glob, rows as rowlib
+    rows = {r['sid']: r for r in species.table(root).values() if r.get('sid')}; w = None if dry else rowlib.Rows(root)
+    role = {sid: r for sid, r in rows.items() if (r.get('descFrom') or {}).get('rule') == 'role-v1' and r.get('desc')}
+    held = []; nodes = 0; moved = set()
+    for f in sorted(glob.glob(os.path.join(root, 'data', 'places', '*.json'))):
+        if os.path.basename(f) in ('links.json', 'order.json', 'species.json', 'bounds.json'): continue
+        e = json.load(open(f, encoding='utf-8')); ch = False
+        for n in e.get('nodes') or []:
+            r = role.get(n.get('sp'))
+            if not r or 'rc' in n: continue
+            text = n.get('desc') or r['desc']; got = roledesc.parse(text)
+            if not got: held.append((os.path.basename(f)[:-5] + ':' + str(n.get('id')), 'its own text is not the template')); continue
+            if got[3] is not None: n['rc'] = got[3]
+            n.pop('desc', None); nodes += 1; ch = True; moved.add(n['sp'])
+        if ch and not dry: json.dump(e, open(f, 'w', encoding='utf-8'), ensure_ascii=False)
+    changed = 0
+    for sid in sorted(role):
+        r = role[sid]
+        if not roledesc.sentence(r.get('name'), r.get('latin'), r.get('tl')): held.append((sid, 'name, Latin name or trophic level cannot build the sentence')); continue
+        changed += 1
+        if w: w.update(sid, {'desc': None})
+    return changed, nodes, held
+
 def main(argv):
     args = [a for a in argv if not a.startswith('--')]; dry = '--dry' in argv
     mx = int(argv[argv.index('--max') + 1]) if '--max' in argv else 0; mode = args[0] if args else ''
@@ -445,6 +471,11 @@ def main(argv):
     elif mode == 'descfrom':
         counts = record_desc_from(root, today, mx, dry)
         print('description rules%s: %s' % (' (dry run, nothing written)' if dry else '', ', '.join('%d %s' % (v, k) for k, v in sorted(counts.items())) or 'none')); return 0
+    elif mode == 'descmove':
+        ch, nodes, held = move_desc_to_count(root, dry)
+        print('role-v1 descriptions%s: %d rows and %d place nodes moved to a count, %d held' % (' (dry run, nothing written)' if dry else '', ch, nodes, len(held)))
+        for k, v in held[:50]: print('  held', k, v)
+        return 0
     elif mode == 'namelatin':
         import conservation as cv; ch, held = names_by_latin(root, lambda q: cv.sparql(q), today, mx, dry)
         print('last unsourced names%s: %d changed (%d keep their name, %d take the Latin name), %d held' % (' (dry run, nothing written)' if dry else '', len(ch), sum(1 for c in ch if c[3].startswith('wikidata')), sum(1 for c in ch if c[3].startswith('gbif')), len(held)))

@@ -255,6 +255,45 @@ class DescFrom(unittest.TestCase):   # #1921: how a description was made
         RT.w(d, 'data/species/rows/a1/a1.json', dict(RT.row('a1', 'Oak', 'Oak', latin='Oak x'), desc='A tree.', descFrom={'rule': 'role-v1', 'at': '2026-12-20'}), indent=1)
         self.assertEqual(ss.desc_counts(d)[2], 1)   # the fixture has other rows with a description and no record
 
+class DescSchema(unittest.TestCase):   # #1921: only a role-v1 row may store no sentence
+    def test_desc_is_required_unless_the_row_is_role_v1(self):
+        import jsonschema, rows_test as RT
+        sch = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'build', 'schemas', 'species-row.schema.json')))
+        v = jsonschema.Draft7Validator(sch); base = {k: x for k, x in RT.row('a1', 'Oak', 'Oak', latin='Quercus x').items() if k not in ('desc', 'descFrom')}
+        self.assertTrue(list(v.iter_errors(base)))                                                          # no sentence, no rule: refused
+        self.assertTrue(list(v.iter_errors(dict(base, descFrom={'rule': 'legacy'}))))                      # a written description must be stored
+        self.assertEqual(list(v.iter_errors(dict(base, descFrom={'rule': 'role-v1', 'at': '2026-12-21'}))), [])
+
+class DescMove(unittest.TestCase):   # #1921 step 2: the park count moves out of the stored sentence
+    def _root(self):
+        import tempfile, rows_test as RT
+        d = tempfile.mkdtemp(); RT.build(d)
+        RT.w(d, 'data/species/rows/ss/ss00-x.json'.replace('ss/ss00-x', 'ss/ss00-x'), dict(RT.row('ss00-x', 'Oak', 'Oak', latin='Quercus', tl=1), desc='Oak (Quercus): a plant that turns sunlight into food. Recorded 8 times near the park in GBIF.', descFrom={'rule': 'role-v1', 'at': '2026-12-21'}), indent=1)
+        pf = os.path.join(d, 'data', 'places', 'p1.json'); e = json.load(open(pf))
+        e['nodes'][0]['desc'] = 'Oak (Quercus): a plant that turns sunlight into food. Recorded 1 times near the park in GBIF.'   # this park's own count
+        e['nodes'].append({'id': 'n0b', 'sp': 'ss00-x'})   # inherits the row's sentence
+        e['nodes'][1]['desc'] = 'Some written text.'       # another species row (legacy): untouched
+        json.dump(e, open(pf, 'w'))
+        return d, pf
+
+    def test_counts_move_to_the_nodes_and_the_sentence_is_dropped(self):
+        import species
+        d, pf = self._root()
+        self.assertEqual(rc.move_desc_to_count(d, True)[:2], (1, 2)); self.assertIn('desc', species.table(d)['ss00-x'])   # dry run writes nothing
+        ch, nodes, held = rc.move_desc_to_count(d, False); self.assertEqual((ch, nodes, held), (1, 2, []))
+        e = json.load(open(pf)); n = {x['id']: x for x in e['nodes']}
+        self.assertEqual((n['n0'].get('rc'), 'desc' in n['n0']), (1, False)); self.assertEqual((n['n0b'].get('rc'), 'desc' in n['n0b']), (8, False))
+        self.assertEqual(n['n1']['desc'], 'Some written text.')
+        self.assertNotIn('desc', species.table(d)['ss00-x']); self.assertEqual(species.table(d)['ss00-x']['descFrom']['rule'], 'role-v1')
+        self.assertEqual(rc.move_desc_to_count(d, False)[:2], (0, 0))   # a second run changes nothing
+
+    def test_the_built_description_equals_the_old_one_except_for_the_grammar_of_one(self):
+        import species, roledesc
+        d, pf = self._root(); before = {x['id']: x['desc'] for x in species.join(json.load(open(pf)), species.table(d))['nodes'] if x['id'] in ('n0', 'n0b')}
+        rc.move_desc_to_count(d, False)
+        after = {x['id']: x['desc'] for x in species.join(json.load(open(pf)), species.table(d))['nodes'] if x['id'] in ('n0', 'n0b')}
+        self.assertEqual(after['n0b'], before['n0b']); self.assertEqual(after['n0'], before['n0'].replace('1 times', '1 time'))
+
 class RetireConservation(unittest.TestCase):   # #1802 stage 3b
     def _root(self, row_cons, asked=('abc',)):
         import tempfile
