@@ -279,14 +279,28 @@ def wiki_evidence(place, species, getj=None):
     return out
 
 
-def evidence_only(place, rings, root, dry=False, evidence=None, km=6.0):
+def stamp_source(place, prefix, today):
+    """The place's `sources` with the entry whose title starts with `prefix` ("GBIF", "GloBI") dated `today`, or None when there is no such entry or it already has a day (#1959, #1544: a source is dated only when it was really read, never guessed)."""
+    import re
+    srcs = [dict(x) for x in place.get('sources') or []]; hit = False
+    for x in srcs:
+        if str(x.get('title') or '').startswith(prefix) and not re.match(r'^\d{4}-\d\d-\d\d$', str(x.get('at') or '')): x['at'] = today; hit = True
+    return srcs if hit else None
+
+
+def evidence_only(place, rings, root, dry=False, evidence=None, km=6.0, w=None, today=None):
     """`id:evidence` (#1456, owner 11 Dec): record a GBIF record for each species of the place that has no real evidence, and replace `search` (a claim with no record to check) by one; nothing else is written. A species GBIF has no record of keeps what it had and is listed in `no_record`."""
     import place_inputs
     pi = place_inputs.PlaceInputs(root); have = dict((pi.recs.get(place['id']) or {}).get('area') or {})   # a copy: add_area changes the record
     real = {k: v for k, v in have.items() if v not in ('search', 'gbif')}
     ge, none = (evidence or gbif_evidence)(place, rings, root, km=km, have=real)
     if ge and not dry: pi.add_area(place['id'], ge); pi.commit()
-    return {'id': place['id'], 'status': 'recorded', 'recorded': len(ge), 'replaced': sum(1 for k in ge if have.get(k) in ('search', 'gbif')), 'no_record': none}
+    dated = False
+    if w is not None and today:   # GBIF was just read for this place: the GBIF source entry gets the day (#1959). GloBI is not read here, so its entry is left alone.
+        srcs = stamp_source(place, 'GBIF', today)
+        if srcs:
+            r = w.update(place['id'], {'sources': srcs}, dry=dry); dated = r.get('status') == 'updated' or bool(dry)
+    return {'id': place['id'], 'status': 'recorded', 'recorded': len(ge), 'replaced': sum(1 for k in ge if have.get(k) in ('search', 'gbif')), 'no_record': none, **({'gbif_dated': True} if dated else {})}
 
 
 def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, evidence=None, cd_pairs=None, budget=None, left=None):
@@ -320,7 +334,7 @@ def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, 
             g, other = genus_candidates(p, rings, root)
             out.append({'id': pid, 'status': 'checked', 'stage': p.get('stage', 'main'), 'genus': g, 'not_genus': other}); continue
         if want == 'evidence':   # `id:evidence`: only the area evidence is recorded (no species, no link, no stage change)
-            out.append(evidence_only(p, rings, root, dry, evidence)); continue
+            import datetime; out.append(evidence_only(p, rings, root, dry, evidence, w=w, today=datetime.date.today().isoformat())); continue
         if want == 'check':   # `id:check`: Rule 1 for what is stored, nothing is built or written
             rr = json.load(open(os.path.join(root, 'data', 'outlines', pid + '.json'))).get('r') if os.path.exists(os.path.join(root, 'data', 'outlines', pid + '.json')) else None
             if not rr: out.append({'id': pid, 'status': 'refused', 'reason': 'no outline to check against'}); continue
