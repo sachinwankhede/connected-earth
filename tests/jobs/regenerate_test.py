@@ -1,5 +1,6 @@
 import os, sys, unittest
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'jobs'))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'lib')); sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'build'))
 import regenerate as T
 
 ROWS = {'sunlight': 'sunlight', 'oak': 'quercus', 'deer': 'cervus', 'wolf': 'canis', 'moss': 'bryum', 'fox': 'vulpes'}
@@ -11,6 +12,28 @@ def gen(**kw):
     g = {'nodes': [{'id': 'sun', 'name': 'Sunlight', 'xh': .1}, {'id': 'oak', 'name': 'Oak', 'xh': .3}, {'id': 'deer', 'name': 'Deer', 'xh': .6}, {'id': 'wolf', 'name': 'Wolf', 'xh': .8}, {'id': 'moss', 'name': 'Moss', 'xh': .2}],
          'raw': [['sun', 'moss', 'r'], ['moss', 'deer'], ['deer', 'wolf']], 'ev': {'moss>deer': ['g', 'a', 'b'], 'deer>wolf': ['w', 'c', 'd']}}
     g.update(kw); return g
+
+
+class StampSources(unittest.TestCase):   # #1959: a source is dated only when it was really read
+    SRC = [{'title': 'Wikipedia: X', 'url': 'u', 'at': '2026-12-01', 'rev': 3}, {'title': 'GBIF: species occurrence records', 'url': 'g', 'at': 'unknown'}, {'title': 'GloBI: Global Biotic Interactions', 'url': 'b', 'at': 'unknown'}]
+
+    def test_only_the_named_source_is_dated(self):
+        s = T.stamp_source({'sources': self.SRC}, 'GBIF', '2026-12-21')
+        self.assertEqual([x['at'] for x in s], ['2026-12-01', '2026-12-21', 'unknown'])   # Wikipedia keeps its day, GloBI was not read so stays unknown
+        self.assertEqual(self.SRC[1]['at'], 'unknown')   # the place is not changed
+
+    def test_a_source_that_already_has_a_day_or_a_place_without_one_gives_nothing(self):
+        self.assertIsNone(T.stamp_source({'sources': [{'title': 'GBIF: x', 'at': '2026-12-02'}]}, 'GBIF', '2026-12-21'))
+        self.assertIsNone(T.stamp_source({'sources': [{'title': 'Wikipedia: X', 'at': 'unknown'}]}, 'GBIF', '2026-12-21'))
+        self.assertIsNone(T.stamp_source({}, 'GBIF', '2026-12-21'))
+
+    def test_the_evidence_run_dates_the_gbif_entry_through_the_place_writer(self):
+        calls = []
+        w = type('W', (), {'update': lambda self, pid, ch, dry=False: calls.append((pid, ch, dry)) or {'status': 'updated'}})()
+        place = {'id': 'p', 'sources': self.SRC, 'nodes': []}
+        import tempfile
+        r = T.evidence_only(place, None, tempfile.mkdtemp(), dry=True, evidence=lambda *a, **k: ({}, []), w=w, today='2026-12-21')
+        self.assertTrue(r.get('gbif_dated')); self.assertEqual(calls[0][1]['sources'][1]['at'], '2026-12-21'); self.assertEqual(calls[0][1]['sources'][2]['at'], 'unknown')
 
 
 class Missing(unittest.TestCase):
