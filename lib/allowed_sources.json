@@ -140,6 +140,20 @@
       "allowed_licences": [
         "CC0"
       ]
+    },
+    "Official park and heritage sites (link check only)": {
+      "used_for": "Read-only check that the page named by a place source entry still exists, and the day it was checked (#1958). Nothing from the page is read, copied or stored, so no licence applies to content; US federal sites are public domain in any case.",
+      "hosts": [
+        "www.nps.gov",
+        "irma.nps.gov",
+        "www.fws.gov",
+        "fws.gov",
+        "www.fs.usda.gov",
+        "whc.unesco.org",
+        "parks.canada.ca",
+        "mdc.mo.gov"
+      ],
+      "allowed_licences": []
     }
   },
   "hosts": [
@@ -152,21 +166,29 @@
     "creativecommons.org",
     "datadryad.org",
     "en.wikipedia.org",
+    "fws.gov",
     "generativelanguage.googleapis.com",
     "github.com",
     "inaturalist-open-data.s3.amazonaws.com",
+    "irma.nps.gov",
+    "mdc.mo.gov",
     "nominatim.openstreetmap.org",
     "opendatacommons.org",
     "openverse.org",
     "overpass-api.de",
+    "parks.canada.ca",
     "query.wikidata.org",
     "services.arcgis.com",
     "storage.googleapis.com",
     "thumb.wikimedia.org",
     "upload.wikimedia.org",
+    "whc.unesco.org",
+    "www.fs.usda.gov",
+    "www.fws.gov",
     "www.gbif.org",
     "www.globalbioticinteractions.org",
     "www.inaturalist.org",
+    "www.nps.gov",
     "www.usgs.gov",
     "www.wikidata.org",
     "zenodo.org"
