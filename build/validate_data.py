@@ -144,7 +144,7 @@ def species_sid_errors(spw, sids):
     is of a kind the writer never makes (check() only counts .webp in photos/species)."""
     import species_photos as spm
     errs = []
-    for label, d in (('species_pictures.json', spw.pics), ('species_medium.json', spw.medium), ('species_large.json', spw.large), ('species_missing.json', spw.miss_), ('species_tried.json', spw.tried)):
+    for label, d in (('species-records (picture)', spw.pics), ('species-records (medium)', spw.medium), ('species-records (large)', spw.large), ('species_missing.json', spw.miss_), ('species_tried.json', spw.tried)):
         for sid in sorted(set(d) - sids): errs.append('photos/%s: %r is not a species row' % (label, sid))
     for parts in (spm.SMALL_DIR, spm.MEDIUM_DIR, spm.LARGE_DIR):
         for f in sorted(spw._files(parts)):
@@ -371,7 +371,7 @@ def check(root):
     sys.path.insert(0, os.path.join(os.path.dirname(HERE), 'lib'))   # species pictures (#934): keyed by species id, checked by their one writer (lib/species_photos.py); a missing list is an empty one
     import species_photos; spw = species_photos.SpeciesPhotos(root); errs += spw.check(); errs += species_sid_errors(spw, {r.get('sid') for r in sp.values()} - node_sids)
     dirty_sp = spw.dirty_authors()   # an error since the cleanauthors job cleaned the stored rows (15 Nov, #964), as for places
-    if dirty_sp: (errs if DIRTY_AUTHOR_IS_ERROR else warns).append('photos/species_pictures.json: %d stored author(s) need cleaning (lib/author_clean.py), first %s' % (len(dirty_sp), ', '.join(dirty_sp[:5])))
+    if dirty_sp: (errs if DIRTY_AUTHOR_IS_ERROR else warns).append('photos/species-records: %d stored author(s) need cleaning (lib/author_clean.py), first %s' % (len(dirty_sp), ', '.join(dirty_sp[:5])))
     import journey_pics   # journey cover pictures (#945): by journey id, checked by their one writer once photos/journey_pictures.json exists (nothing to check before)
     errs += journey_pics.check(root)
     if journey_pics.new_shape(root):

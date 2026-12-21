@@ -73,7 +73,8 @@ def report(root=ROOT):
     links, ids = place_ids(root)
     outlines, place_total = outline_coverage(root, ids)
     unresolved, endpoint_total = cross_link_endpoints(root, links, ids)
-    species = read_json(os.path.join(root, "photos", "species_pictures.json")) if os.path.exists(os.path.join(root, "photos", "species_pictures.json")) else {}   # by species id (#934)
+    import species_pics
+    species = species_pics.load(root)["pics"] if species_pics.new_shape(root) else {}   # by species id (#934), one record file per species (#2017)
     species_credited = sum(1 for r in species.values() if isinstance(r, dict) and all(isinstance(r.get(k), str) and r[k].strip() for k in ("a", "l")) and r["a"].strip().lower() != "unknown author")
 
     lines = [

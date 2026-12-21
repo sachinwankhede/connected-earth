@@ -39,8 +39,8 @@ class DataFormat(unittest.TestCase):
             put(r, 'photos/species_large.json', {'a-b': 'f.webp'}); put(r, 'photos/species-lg/f.webp', b'x'); put(r, 'photos/species-lg/orphan.webp', b'x')
             put(r, 'photos/species_medium.json', {'a-b': 'f.webp'}); put(r, 'photos/species-md/f.webp', b'x'); put(r, 'photos/species-md/orphan2.webp', b'x')
             text = ' | '.join(check(r)[0])
-            self.assertIn('species-lg/orphan.webp is not listed', text); self.assertIn('species-md/orphan2.webp is not listed', text); self.assertNotIn('is missing', text)
-            os.remove(os.path.join(r, 'photos/species-lg/f.webp')); self.assertIn('f.webp is missing', ' | '.join(check(r)[0]))
+            self.assertIn('species-lg/orphan.webp is not named by any species record', text); self.assertIn('species-md/orphan2.webp is not named by any species record', text); self.assertNotIn('is missing', text)
+            os.remove(os.path.join(r, 'photos/species-lg/f.webp')); self.assertIn('f.webp but the file is missing', ' | '.join(check(r)[0]))
     def test_a_species_copy_of_another_file_than_its_picture_is_found(self):
         with tempfile.TemporaryDirectory() as r:
             put(r, 'data/species/species.json', SP); put(r, 'data/places/p.json', {})
@@ -55,7 +55,7 @@ class DataFormat(unittest.TestCase):
             put(r, 'photos/species_missing.json', {'a-b': miss, 'yy': miss}); put(r, 'photos/species_tried.json', {'xx': {'commons': '2026-11-15'}})
             text = ' | '.join(check(r)[0])
             self.assertIn('a-b: has a picture and is also in species_missing.json', text)
-            for sid, f in (('zz', 'species_pictures.json'), ('yy', 'species_missing.json'), ('xx', 'species_tried.json')): self.assertIn("photos/%s: '%s' is not a species row" % (f, sid), text)
+            for sid, f in (('zz', 'species-records (picture)'), ('yy', 'species_missing.json'), ('xx', 'species_tried.json')): self.assertIn("photos/%s: '%s' is not a species row" % (f, sid), text)
     def test_a_species_cc_by_picture_with_no_author_fails_and_so_does_a_dirty_author(self):
         with tempfile.TemporaryDirectory() as r:
             put(r, 'data/species/species.json', SP); put(r, 'data/places/p.json', {}); put(r, 'photos/species/f.webp', b'x')
@@ -63,7 +63,7 @@ class DataFormat(unittest.TestCase):
                 put(r, 'photos/species_pictures.json', {'a-b': {'f': 'f.webp', 'a': 'Unknown author', 'l': lic, 'wiki': 'A b'}}); self.assertTrue([e for e in check(r)[0] if 'no named author' in e])
             put(r, 'photos/species_pictures.json', {'a-b': {'f': 'f.webp', 'a': 'Unknown author', 'l': 'CC0', 'wiki': 'A b'}}); self.assertTrue([e for e in check(r)[0] if 'no named author' in e])   # every licence needs a named author (owner, 25 Nov, #887)
             put(r, 'photos/species_pictures.json', {'a-b': {'f': 'f.webp', 'a': 'Beeblebrox (talk) 06:06, 13 January 2009 (UTC)', 'l': 'CC BY 4.0', 'wiki': 'A b'}})
-            errs, warns = check(r); self.assertTrue([e for e in errs if 'species_pictures.json' in e and 'need cleaning' in e]); self.assertEqual([w for w in warns if 'need cleaning' in w], [])   # an error since the 15 Nov cleanauthors data (#964)
+            errs, warns = check(r); self.assertTrue([e for e in errs if 'species-records' in e and 'need cleaning' in e]); self.assertEqual([w for w in warns if 'need cleaning' in w], [])   # an error since the 15 Nov cleanauthors data (#964)
     def test_a_stray_non_webp_file_in_a_species_folder_is_found(self):
         with tempfile.TemporaryDirectory() as r:
             put(r, 'data/species/species.json', SP); put(r, 'data/places/p.json', {}); put(r, 'photos/species/x.jpg', b'x')
@@ -96,7 +96,7 @@ class DataFormat(unittest.TestCase):
             put(r, 'photos/species_pictures.json', {'a-b': {'f': 'f.webp', 'a': 'Someone', 'l': 'CC BY 4.0', 'wiki': 'A b'}}); put(r, 'photos/species/f.webp', b'x')
             ready(r); ready(r, 'c-d')
             self.assertEqual(check(r), ([], []))
-            put(r, 'photos/species_large.json', {'a-b': 'f.webp'}); self.assertTrue([e for e in check(r)[0] if 'species_large.json' in e and 'missing' in e])
+            put(r, 'photos/species_large.json', {'a-b': 'f.webp'}); self.assertTrue([e for e in check(r)[0] if 'large copy' in e and 'missing' in e])
             put(r, 'photos/species-lg/f.webp', b'x'); put(r, 'photos/species/stray.webp', b'x')
             self.assertEqual([e for e in check(r)[0] if 'large' in e], []); self.assertTrue([e for e in check(r)[0] if 'stray.webp' in e])
             put(r, 'photos/species_pictures.json', {'a-b': {'f': 'f.webp', 'a': '', 'l': 'CC BY 4.0', 'wiki': 'A b'}})
@@ -131,7 +131,7 @@ class DataFormat(unittest.TestCase):
             put(r, 'data/outlines/stray.json', {})
             put(r, 'photos/species_pictures.json', {'zz': {'f': 'missing.webp', 'a': '', 'l': 'CC BY 4.0'}}); put(r, 'photos/species/orphan.webp', b'x')
             errs, warns = check(r); text = ' | '.join(errs + warns)
-            for want in ("'ic' is a required property", 'own sid', "'sk' is a required property", "'2' is not of type 'integer'", 'duplicates', "'gone' has no file", "'zz' has no file", 'stray.json has no place', 'missing.webp is missing', 'no named author', 'orphan.webp is not listed', "'zz' is not a species row"):
+            for want in ("'ic' is a required property", 'own sid', "'sk' is a required property", "'2' is not of type 'integer'", 'duplicates', "'gone' has no file", "'zz' has no file", 'stray.json has no place', 'missing.webp but the file is missing', 'no named author', 'orphan.webp is not named by any species record', "'zz' is not a species row"):
                 self.assertIn(want, text)
 
 class PageIdentity(unittest.TestCase):
