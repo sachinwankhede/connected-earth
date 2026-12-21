@@ -15,7 +15,7 @@ DIR = ('data', 'place_inputs'); SKIP = ('links.json', 'order.json', 'species.jso
 PLACE_TEXT_UNSOURCED_LIMIT = 0
 PLACE_LIST_SOURCE_LIMIT = 0    # place source entries whose Wikipedia page is a list ("List of Missouri state parks"), not the place (#1982): a ratchet that only falls; jobs/deadlinks.py replaces any that appear
 LIST_TITLE = re.compile(r'^Wikipedia:\s*(List|Lists|Index|Outline) of\b', re.I)
-PLACE_SOURCE_UNDATED_LIMIT = 2789   # source entries in the places' `sources` lists with no `at` (the day the page was read; 20 Dec, #1662): a ratchet, lowered as the re-check job dates the old ones (`unknown` counts as undated); a new entry needs its date
+PLACE_SOURCE_UNDATED_LIMIT = 2525   # source entries in the places' `sources` lists with no `at` (the day the page was read; 20 Dec, #1662): a ratchet, lowered as the re-check job dates the old ones (`unknown` counts as undated); a new entry needs its date
 STORY_SOURCE_LIMIT = 0   # places with a story and no `story.from` (the Wikipedia article it can be checked against and the day it was recorded; owner 20 Dec, #1898, #1662): a ratchet, lowered to 0 when the old stories have it; a new story gets it when it is written
 STORY_RECORD_LIMIT = 342   # P6: places with a story and no record of the research text it came from. 342 today (1 Dec; the older stories predate the record and the research branch cannot be hashed here); a pull request may lower it (by stamping a place), never raise it. A new place made by jobs/addplace.py always has its record, so a new place without one fails the gate.
 PIN_UNKNOWN_LIMIT = 43   # places whose map point source was recorded as `unknown` (jobs/pinsources.py checked three ways and none confirmed it; owner 17 Dec, #1662): a ratchet, lowered as they get sources

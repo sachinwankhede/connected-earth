@@ -36,6 +36,30 @@ class StampSources(unittest.TestCase):   # #1959: a source is dated only when it
         self.assertTrue(r.get('gbif_dated')); self.assertEqual(calls[0][1]['sources'][1]['at'], '2026-12-21'); self.assertEqual(calls[0][1]['sources'][2]['at'], 'unknown')
 
 
+class StampRead(unittest.TestCase):   # #1544: GBIF and GloBI are dated only when the draft step read them without a failed request
+    SRC = StampSources.SRC
+
+    def _work(self, body):
+        import tempfile, json, os
+        d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'drafts'))
+        if body is not None: json.dump(body, open(os.path.join(d, 'drafts', 'p.json'), 'w'))
+        return d
+
+    def test_clean_read_needs_a_draft_without_failed_requests(self):
+        self.assertTrue(T.read_clean(self._work({'id': 'p'}), 'p'))
+        self.assertFalse(T.read_clean(self._work({'id': 'p', 'failed': 2}), 'p'))
+        self.assertFalse(T.read_clean(self._work(None), 'p'))
+
+    def test_both_entries_are_dated_and_others_keep_their_day(self):
+        s = T.stamp_read({'sources': self.SRC}, '2026-12-21')
+        self.assertEqual([x['at'] for x in s], ['2026-12-01', '2026-12-21', '2026-12-21'])
+        self.assertEqual(self.SRC[1]['at'], 'unknown')
+
+    def test_nothing_to_date_gives_none(self):
+        self.assertIsNone(T.stamp_read({'sources': [{'title': 'GBIF: x', 'at': '2026-12-02'}, {'title': 'GloBI: y', 'at': '2026-12-02'}]}, '2026-12-21'))
+        self.assertIsNone(T.stamp_read({}, '2026-12-21'))
+
+
 class Missing(unittest.TestCase):
     def test_a_species_with_a_sourced_link_and_no_row_is_reported(self):
         rows = {k: v for k, v in ROWS.items() if k != 'wolf'}
@@ -205,6 +229,27 @@ class PromoteWithoutChange(unittest.TestCase):
         if not pid: self.skipTest('no ready pilot place')
         out = T.run(root, [pid], dry=True, build=lambda *a, **k: ({'nodes': [], 'raw': [], 'ev': {}}, None), evidence=lambda *a, **k: ({}, []), cd_pairs={})
         self.assertEqual((out[0]['status'], out[0].get('promoted')), ('updated', True), out[0])
+
+
+class DatedWhenRead(unittest.TestCase):   # #1544: a full regenerate dates GBIF and GloBI only after a clean read
+    def _run(self, failed):
+        import json as J, sys
+        root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+        sys.path.insert(0, os.path.join(root, 'lib')); sys.path.insert(0, os.path.join(root, 'build'))
+        import places as PL
+        w = PL.Places(root)
+        pid = next((i for i, e in sorted(w.places.items()) if e.get('stage') == 'main' and any(str(x.get('title')).startswith(('GBIF', 'GloBI')) and x.get('at') == 'unknown' for x in e.get('sources') or [])), None)
+        if not pid: self.skipTest('no place with an undated GBIF or GloBI entry')
+        def build(cand, p, full, work, outline):
+            os.makedirs(os.path.join(work, 'drafts'), exist_ok=True); J.dump(dict(id=p, **({'failed': 1} if failed else {})), open(os.path.join(work, 'drafts', p + '.json'), 'w'))
+            return {'nodes': [], 'raw': [], 'ev': {}}, None
+        return T.run(root, [pid], dry=True, build=build, evidence=lambda *a, **k: ({}, []), cd_pairs={})[0]
+
+    def test_a_clean_read_dates_the_sources_even_when_nothing_else_is_new(self):
+        r = self._run(False); self.assertEqual((r['status'], r.get('dated')), ('updated', True), r)
+
+    def test_a_read_with_a_failed_request_dates_nothing(self):
+        r = self._run(True); self.assertEqual(r['status'], 'unchanged', r)
 
 
 class Evidence(unittest.TestCase):

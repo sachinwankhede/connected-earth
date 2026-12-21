@@ -288,6 +288,22 @@ def stamp_source(place, prefix, today):
     return srcs if hit else None
 
 
+def read_clean(work, pid):
+    """True when the draft step (jobs/draft.py) read GBIF and GloBI for `pid` in `work` with no failed request (#1544): only then were the sources really read, so only then are they dated. No draft file, or one that lists failed requests, is False."""
+    try: d = json.load(open(os.path.join(work, 'drafts', pid + '.json')))
+    except Exception: return False
+    return not d.get('failed')
+
+
+def stamp_read(place, today):
+    """The place's `sources` with its GBIF and GloBI entries dated `today` (stamp_source for each), or None when neither needed a day."""
+    srcs = None
+    for prefix in ('GBIF', 'GloBI'):
+        got = stamp_source(dict(place, sources=srcs if srcs is not None else place.get('sources')), prefix, today)
+        if got is not None: srcs = got
+    return srcs
+
+
 def evidence_only(place, rings, root, dry=False, evidence=None, km=6.0, w=None, today=None):
     """`id:evidence` (#1456, owner 11 Dec): record a GBIF record for each species of the place that has no real evidence, and replace `search` (a claim with no record to check) by one; nothing else is written. A species GBIF has no record of keeps what it had and is listed in `no_record`."""
     import place_inputs
@@ -353,8 +369,9 @@ def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, 
             cand['radius'] = km
         elif not rings and want: cand['radius'] = want
         work = tempfile.mkdtemp(prefix='regenerate-')
-        try: gen, why = build(cand, pid, full, work, rings)
+        try: gen, why = build(cand, pid, full, work, rings); clean = read_clean(work, pid)
         finally: shutil.rmtree(work, ignore_errors=True)
+        import datetime; dated = stamp_read(p, datetime.date.today().isoformat()) if gen and clean else None   # GBIF and GloBI were just read without a failed request: their entries get the day (#1544)
         if not gen: out.append({'id': pid, 'status': 'refused', 'reason': 'web: %s' % why}); continue
         nodes, raw, ev, added = merge(p, gen, rows); miss = missing(p, gen, rows)
         if cd_pairs is None:
@@ -362,12 +379,15 @@ def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, 
         cd_raw, cd_ev = cd_links(dict(p, nodes=nodes, raw=raw), tab, cd_pairs)   # CarniDIET links between nodes the place has (#1439)
         raw = raw + cd_raw; ev = dict(ev, **cd_ev)
         if not added and not cd_raw:   # nothing new to add: a pilot place that already has everything for main still moves (owner 9 Dec); the writer checks it again
-            moved = promote(w, p, {})
+            moved = promote(w, p, {'sources': dated} if dated else {})
             if moved.get('stage') == 'main':
                 r = w.update(pid, moved, dry=dry)
                 out.append({'id': pid, 'status': r['status'], 'added': [], 'promoted': r['status'] in ('updated',) or dry, 'reason': r.get('reason'), 'errors': r.get('errors')}); continue
+            if dated:   # nothing new to add, but the sources were read today: record the day alone
+                r = w.update(pid, {'sources': dated}, dry=dry)
+                out.append({'id': pid, 'status': r['status'], 'added': [], 'dated': True, 'reason': r.get('reason'), 'errors': r.get('errors')}); continue
             out.append(dict({'id': pid, 'status': 'unchanged', 'reason': 'no new species with a sourced link'}, **({'missing': miss} if miss else {}))); continue
-        changes = promote(w, p, {'nodes': nodes, 'raw': raw, 'ev': ev})
+        changes = promote(w, p, dict({'nodes': nodes, 'raw': raw, 'ev': ev}, **({'sources': dated} if dated else {})))
         r = w.update(pid, changes, dry=dry, area='search')
         if r['status'] == 'updated' and added and not dry:   # the species just added carry `search`: give them a GBIF record now (a species with none keeps `search` and is listed)
             try: evs.setdefault(pid, {})['upgraded'] = evidence_only(dict(p, nodes=nodes), rings, root, dry, evidence)['recorded']
