@@ -109,24 +109,26 @@ def refresh_about(root, get, today, limit=0, dry=True, rows=None):
     return changed, held
 
 def drop_about_files(root, dry=True):
-    """Removes data/species/about.json and about_source.json (#1968): every sentence and its source are on the species rows (`about`, `aboutFrom`). Refuses (and removes nothing) while a row has a Wikipedia page whose stored sentence is not in its row, or a stamp the row lacks.
-    Returns (titles in about.json, [sid of a row that would lose a fact])."""
-    import species
+    """Removes data/species/about.json and about_source.json (#1968): every sentence and its source live on the species rows (`about`, `aboutFrom`). A row that does not hold its sentence or its source yet (the old build copied them at pack time) gets them from the two files first, as the build did; the files go only when no row would lose a fact.
+    Returns (titles in about.json, [sid of a row that is still short after the copy])."""
+    import species, rows as rowlib
     a = _load(os.path.join(root, 'data', 'species', 'about.json'), {}); st = _load(os.path.join(root, 'data', 'species', 'about_source.json'), {})
+    writer = rowlib.Rows(root); todo = {}
+    for sid, r in sorted(writer.tab.items()):
+        t = r.get('wiki'); s_ = st.get(t) or {}; ch = {}
+        if r.get('sk') in ('taxon', 'group') and t and a.get(t) and not r.get('about') and species.clean(a[t]) and not species.NOT_ABOUT.search(species.clean(a[t])) and not r.get('cat'): ch['about'] = species.clean(a[t])
+        if (ch.get('about') or r.get('about')) and isinstance(s_.get('rev'), int) and (r.get('aboutFrom') or {}).get('rev') != s_['rev']: ch['aboutFrom'] = {'title': t, 'rev': s_['rev'], 'at': s_.get('at')}
+        if ch: todo[sid] = ch
+    if dry: return len(a), sorted(todo)   # the rows the run would fill from the files
+    for sid, ch in todo.items(): writer.update(sid, ch)
     bad = []
-    for sid, r in sorted(species.table(root).items()):
-        t = r.get('wiki')
-        if r.get('sk') not in ('taxon', 'group') or not t or not a.get(t) or r.get('about'): continue
-        if not species.clean(a[t]) or species.NOT_ABOUT.search(species.clean(a[t])) or r.get('cat'): continue   # the build never showed it
-        bad.append(sid)
-    for sid, r in species.table(root).items():
-        s_ = st.get(r.get('wiki')) or {}
+    for sid, r in sorted(rowlib.Rows(root).tab.items()):
+        t = r.get('wiki'); s_ = st.get(t) or {}
         if r.get('about') and isinstance(s_.get('rev'), int) and (r.get('aboutFrom') or {}).get('rev') != s_['rev']: bad.append(sid)
     if bad: return len(a), sorted(set(bad))
-    if not dry:
-        for n in ('about.json', 'about_source.json'):
-            f = os.path.join(root, 'data', 'species', n)
-            if os.path.exists(f): os.remove(f)
+    for n in ('about.json', 'about_source.json'):
+        f = os.path.join(root, 'data', 'species', n)
+        if os.path.exists(f): os.remove(f)
     return len(a), []
 
 def drop_name_links(root, dry=True, rows=None):
@@ -406,7 +408,7 @@ def main(argv):
         for k in held: print('  held', k)
         return 0
     elif mode == 'dropabout':
-        n, bad = drop_about_files(root, dry); print('combined sentence files%s: %d titles, %d rows whose sentence is not in the row' % (' (dry run, nothing removed)' if dry else ' removed', n, len(bad))); [print('  missing', x) for x in bad[:20]]; return 0 if not bad else 1
+        n, bad = drop_about_files(root, dry); print('combined sentence files (%s): %d titles, %d rows to fill (dry) or still short (live)' % ('dry run, nothing written' if dry else 'removed unless rows are short', n, len(bad)))   # dry: the rows to fill; live: the rows still short; [print('  missing', x) for x in bad[:20]]; return 0 if not bad else 1
     elif mode == 'retirecons':
         n, bad = retire_conservation(root, dry); print('conservation files%s: %d entries, %d not in their row' % (' (dry run, nothing removed)' if dry else ' removed', n, len(bad))); [print('  differs', x) for x in bad[:20]]; return 1 if bad else 0
     elif mode == 'namefrom':
