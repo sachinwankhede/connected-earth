@@ -1,5 +1,5 @@
 name: data-updatespecies
-# By hand, and weekly for GBIF renames (#1760): with no `changes` the weekly run applies the clean renames from data/audit/identity.json (jobs/identity.py --renames-from; at most 25 rows, no network) through the same writer. By hand (#1214, part of #1218). Changes fields of master-list rows (species, group or resource rows) through jobs/updatespecies.py and the row writer (lib/rows.py), which checks every data rule at the one door; a refused change writes nothing and is recorded in data/ledger/rows.json. dry = yes (the default) reports what would happen and opens no pull request. A live run opens ONE data pull request.
+# By hand, and weekly for GBIF renames (#1760) and for the names the web name check found (#1471): with no `changes` the weekly run applies the clean renames from data/audit/identity.json (jobs/identity.py --renames-from; at most 25 rows, no network) and the names from data/audit/rowtitles.json (jobs/rowtitles.py --renames-from; at most 25 rows) through the same writer. By hand (#1214, part of #1218). Changes fields of master-list rows (species, group or resource rows) through jobs/updatespecies.py and the row writer (lib/rows.py), which checks every data rule at the one door; a refused change writes nothing and is recorded in data/ledger/rows.json. dry = yes (the default) reports what would happen and opens no pull request. A live run opens ONE data pull request.
 # Needs no secret: only GITHUB_TOKEN, and no download.
 on:
   schedule:
@@ -37,10 +37,12 @@ jobs:
           python3 jobs/recheck.py "${ARGS[@]}" | tee run.log
           { echo '### recheck'; echo '```'; cat run.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
           echo "SKIP=yes" >> "$GITHUB_ENV"; echo "COMMIT=yes" >> "$GITHUB_ENV"   # no row changes to apply: the files it wrote are committed below
-      - name: Renames from the saved GBIF answers
+      - name: Renames from the saved GBIF answers and web name check
         if: env.CHANGES == '' && env.RECHECK == ''
         run: |
           python3 jobs/identity.py --renames-from data/audit/identity.json renames.json | tee renames.log
+          python3 jobs/rowtitles.py --renames-from data/audit/rowtitles.json names.json | tee -a renames.log   # the names the weekly web check found (#1471)
+          python3 -c "import json;a=json.load(open('renames.json'));b=json.load(open('names.json'));json.dump(a+b,open('renames.json','w'))"
           if [ "$(python3 -c "import json;print(len(json.load(open('renames.json'))))")" = "0" ]; then echo "no renames to apply"; echo "SKIP=yes" >> "$GITHUB_ENV"; else echo "CHANGES=$(cat renames.json)" >> "$GITHUB_ENV"; fi
       - name: Run
         if: env.SKIP != 'yes'

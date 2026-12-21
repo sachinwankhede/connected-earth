@@ -180,7 +180,27 @@ def to_json(res, today):
     """{asOf, rows: {row id: [status, proposed name or '', why]}}: what the web decided for each row, for the data status page (build/status_page.py). The reason is kept only when the name is not already right."""
     return {'asOf': today, 'rows': {r['sid']: [st, n or '', '' if st == 'same' else s] for r, st, n, s in res}}
 
+RENAME_CAP = 25
+
+def rename_lines(rows, web, cap=RENAME_CAP):
+    """updatespecies lines {"sid", "set": {"name": new}} for the rows the audit lists as `name_unchecked` (build/data_audit.py: the page title is only a Latin name, the web check found a better name, no other row has or wants it) whose web answer is a change, at most `cap` a run (#1471). `rows` are the audit's rows, `web` the saved web check {sid: [status, proposed name, why]}."""
+    out = []
+    for r in rows:
+        v = (web or {}).get(r['id'])
+        if r.get('name_unchecked') and v and v[0] == 'change' and v[1] and v[1] != r.get('name'): out.append({'sid': r['id'], 'set': {'name': v[1]}})
+    return out[:cap]
+
+def renames_from_file(root, audit, out):
+    """No network (#1471): reads the web check the weekly refresh saved (`audit`, data/audit/rowtitles.json) and writes the updatespecies lines for the names it found to `out`. Returns the line count."""
+    import data_audit
+    web = (json.load(open(audit, encoding='utf-8')) or {}).get('rows') or {}
+    lines = rename_lines(data_audit.audit(root)[1], web)
+    json.dump(lines, open(out, 'w'), ensure_ascii=False)
+    print('%d names ready to apply (at most %d a run)' % (len(lines), RENAME_CAP)); return len(lines)
+
 def main(argv):
+    if '--renames-from' in argv:
+        i = argv.index('--renames-from'); renames_from_file(ROOT, argv[i + 1], argv[i + 2]); return
     import wm
     rows = scope(ROOT, '--all' in argv)
     if '--max' in argv: rows = rows[:int(argv[argv.index('--max') + 1])]
