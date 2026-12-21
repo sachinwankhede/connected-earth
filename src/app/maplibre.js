@@ -22,9 +22,9 @@
   var GJ_S = { type: "FeatureCollection", features: [] };
   /* the US state outlines are their own file (geo-states.json), fetched in the quiet time after the map, or at once when a state is asked for */
   M.statesP = null;
-  function ensureStates() {
+  function ensureStates(low) {   /* low: the quiet-time start (tier 3); a state asked for loads it at normal priority */
     if (M.statesP) return M.statesP;
-    M.statesP = Data.states().then(function (st) {
+    M.statesP = Data.states(low).then(function (st) {
       st.forEach(function (x) { M.stateBy[x.id] = x; });
       GJ_S.features = st.map(function (x) { return { type: "Feature", properties: { id: x.id }, geometry: unwrapGeom(x.g) }; });
       var src = M.map && M.styleReady && M.map.getSource("atl-s"); if (src) src.setData(GJ_S);

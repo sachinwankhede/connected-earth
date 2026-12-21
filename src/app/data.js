@@ -2,9 +2,9 @@
      json(url, missing): the parsed file; a 404 gives `missing` when that is given, anything else that is not a success is an error. Callers keep their own memo and error handling. ---------- */
   var Data = (function () {
     var root = location.pathname.replace(/[^\/]*$/, "").replace(/(pilot|preview\/[^\/]+)\/$/, "");
-    function json(url, missing) {
+    function json(url, missing, low) {   /* low: a quiet-time read (tier 3, ARCHITECTURE-APP.md "Loading tiers"): low priority so tiles and pictures win */
       if (!window.fetch) return Promise.reject();
-      return fetch(url).then(function (r) { if (r.status === 404 && missing !== undefined) return missing; if (!r.ok) throw 0; return r.json(); });
+      return fetch(url, low ? { priority: "low" } : undefined).then(function (r) { if (r.status === 404 && missing !== undefined) return missing; if (!r.ok) throw 0; return r.json(); });
     }
     /* The stored place photos are listed by Wikipedia title (the old shape) or by place id with the title in each row's `wiki` (the new shape, #887). The app looks pictures up by title, so a row that carries `wiki` is keyed by it here: both shapes read the same, and the data can change shape without the app waiting. */
     function placeRows(m) {
@@ -17,7 +17,7 @@
       json: json,
       species: function (id) { return json(__SPECIES_ROOT__ + "api/species/" + id + ".json", null); },   /* a species' long description; null when it has none */
       bounds: function (id) { return json(root + "data/outlines/" + encodeURIComponent(id) + ".json").catch(function () { return null; }); },   /* a park's outline; null when missing or unreadable */
-      states: function () { return json(root + "geo-states.json"); },   /* the US state outlines */
+      states: function (low) { return json(root + "geo-states.json", undefined, low); },   /* the US state outlines */
       counts: function () { return json(root + "api/places/__PLACES_DIR__/counts.json"); },   /* places per region, kind and park, written by the build (#261) */
       place: function (id) { return json(root + "api/" + id + ".json"); },   /* a place's full web (nodes, links, evidence, story, its species' picture entries) */
       speciesPlaces: function (k) { return json(root + "api/species-places__PLACES_SFX__/" + k + ".json", {}); },   /* which places a species is in; {} when there is no file */
