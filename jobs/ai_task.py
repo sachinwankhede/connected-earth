@@ -119,7 +119,25 @@ class Judge(Task):
         for r in fl: lines += ['## %s (`%s`)' % (r['name'], r['id']), '', 'Problems: %s' % r['rejected'], '', 'Judge: %s (model %s, writer %s)' % (r.get('reason', ''), r.get('model', ''), r.get('writer_model', '')), '', 'Story: %s' % r.get('story', ''), '', 'Why: %s' % r.get('matters', ''), '']
         os.makedirs(out_dir, exist_ok=True); open(os.path.join(out_dir, 'JUDGE-FLAGGED.md'), 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
 
-TASKS = {'stories': Stories, 'judge': Judge}
+class JudgeOld(Judge):
+    """The judge for older stories that have no record (#1438): the story and the Wikipedia text of its source page come from jobs/oldstories.py (<in dir>/stories/<id>.json and <in dir>/research/<id>.md), the verdicts go to <out dir>/judgeold/. It flags or passes and never edits; a pass changes nothing, a flag is read by Claude and the story goes back through the normal rewrite path."""
+    name = 'judgeold'; subdir = 'judgeold'; prompt_version = 'judge-1'
+    def items(self, in_dir, out_dir, again):
+        self.texts = {}; out = []
+        for f in sorted(glob.glob(os.path.join(in_dir, 'stories', '*.json'))):
+            d = json.load(open(f, encoding='utf-8')); pid = d['id']
+            j = os.path.join(out_dir, 'judgeold', pid + '.json'); jr = os.path.join(out_dir, 'judgeold', 'rejected', pid + '.json'); rf = os.path.join(in_dir, 'research', pid + '.md')
+            if os.path.exists(j) or (os.path.exists(jr) and not again) or not os.path.exists(rf): continue
+            src = open(rf, encoding='utf-8').read()
+            out.append(Item(pid, d.get('name', pid), 'PLACE: %s\n\nSTORY: %s\n\nWHY IT MATTERS: %s\n\nSOURCE TEXT:\n%s' % (d.get('name', pid), d['story'], d['matters'], src[:30000]), src, {'story': d['story'], 'matters': d['matters'], 'page': d.get('page', '')}))
+        return out
+    def review(self, out_dir):
+        fl = [json.load(open(f)) for f in sorted(glob.glob(os.path.join(out_dir, 'judgeold', 'rejected', '*.json')))]; ok = len(glob.glob(os.path.join(out_dir, 'judgeold', '*.json')))
+        lines = ['# Older stories flagged by the judge', '', '%d passed, %d flagged.' % (ok, len(fl)), '']
+        for r in fl: lines += ['## %s (`%s`)' % (r['name'], r['id']), '', 'Problems: %s' % r['rejected'], '', 'Source page: %s' % r.get('page', ''), '', 'Story: %s' % r.get('story', ''), '', 'Why: %s' % r.get('matters', ''), '']
+        os.makedirs(out_dir, exist_ok=True); open(os.path.join(out_dir, 'JUDGEOLD-FLAGGED.md'), 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
+
+TASKS = {'stories': Stories, 'judge': Judge, 'judgeold': JudgeOld}
 
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith('--')]; again = '--again' in sys.argv
