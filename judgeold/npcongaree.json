@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "Congaree National Park in central South Carolina preserves the largest tract of old-growth bottomland hardwood forest left in the United States. Its floodplain trees are some of the tallest in the eastern US, forming one of the highest temperate deciduous forest canopies remaining in the world.",
+ "matters": "It is often called a swamp, but it is mostly bottomland that floodwaters cover from time to time. A grassroots campaign that began in 1969 led to its protection.",
+ "page": "Congaree National Park",
+ "id": "npcongaree",
+ "name": "Congaree National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2186,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2231,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2186
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T14:29:28+00:00"
+}

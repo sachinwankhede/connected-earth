@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately summarize the information from the source text and are written in a tone appropriate for children.",
+ "story": "Topanga State Park is located in the Santa Monica Mountains within Los Angeles County, California. Covering 11,000 acres, it is considered the largest park located in the limits of a city. The park features sedimentary sandstone rock formations, coastal sage scrub, and montane chaparral and woodlands.",
+ "matters": "The park is part of the Santa Monica Mountains National Recreation Area and is home to over eighty mammal species as well as many migratory and resident bird species.",
+ "page": "Topanga State Park",
+ "id": "catopanga",
+ "name": "Topanga State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2357,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2402,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2357
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T13:36:30+00:00"
+}

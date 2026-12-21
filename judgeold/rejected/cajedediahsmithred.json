@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the park includes the world's largest coast redwood, but the source text specifies it includes a grove that contains the world's largest coast redwood."
+ ],
+ "reason": "The claim in the story text is slightly inaccurate regarding the park's contents compared to the source text.",
+ "story": "Jedediah Smith Redwoods State Park preserves old-growth redwoods along the Smith River in California, United States. Established in 1929, the park covers 42.2 square kilometres and includes groves of ancient trees as well as the world's largest coast redwood.",
+ "matters": "The park preserves a spawning and migration route for fish in the Smith River, which is the last major undammed river in California and supports species like rainbow trout and salmon.",
+ "page": "Jedediah Smith Redwoods State Park",
+ "id": "cajedediahsmithred",
+ "name": "Jedediah Smith Redwoods State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1199,
+  "candidatesTokenCount": 84,
+  "totalTokenCount": 1283,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1199
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T13:29:55+00:00",
+ "rejected": "The text claims the park includes the world's largest coast redwood, but the source text specifies it includes a grove that contains the world's largest coast redwood."
+}

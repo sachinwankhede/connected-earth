@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately summarize the source material and are written in a tone appropriate for children.",
+ "story": "Sonoma Coast State Park is located in California, USA, running for approximately 17 miles to Bodega Head. The park features sandy beaches, rocky shoreline, sea stacks, and a marine terrace with upland California coastal prairie habitat.",
+ "matters": "The park conserves marine ecosystems and ocean and freshwater wildlife through marine protected areas. It is connected to the adjacent Ocean Song preserve, which expands the protected area for wildlife and natural vegetation.",
+ "page": "Sonoma Coast State Park",
+ "id": "casonomacoast",
+ "name": "Sonoma Coast State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1867,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 1909,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1867
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T13:35:10+00:00"
+}

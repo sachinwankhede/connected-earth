@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and use language appropriate for children.",
+ "story": "Silver Strand State Beach is located in California, USA, in San Diego County. It features a coastline trimmed with silver shells and is a popular recreational destination for camping, fishing, swimming, surfing, and volleyball.",
+ "matters": "Together with the Point Loma peninsula, Silver Strand shelters and defines San Diego Bay, connecting Coronado with Imperial Beach.",
+ "page": "Silver Strand State Beach",
+ "id": "casilverstrandstat",
+ "name": "Silver Strand State Beach",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 677,
+  "candidatesTokenCount": 34,
+  "totalTokenCount": 711,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 677
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T13:34:52+00:00"
+}

@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims 'Sixteen endangered species may be seen here' but the source text lists sixteen species that are a mix of endangered and threatened, such as the American crocodile."
+ ],
+ "reason": "The text incorrectly categorizes all sixteen listed species as endangered, whereas the source text specifies that some are threatened.",
+ "story": "Biscayne National Park south of Miami protects four ecosystems: mangroves along the shore, the shallow waters of Biscayne Bay, the coral limestone keys, and the offshore Florida Reef. Offshore reefs and waters hold more than 200 fish species, as well as pelagic birds, whales and hard corals.",
+ "matters": "Sixteen endangered species may be seen here, including manatees, smalltooth sawfish and green and hawksbill sea turtles. The shoreline swamps are a nursery for young fish, molluscs and crustaceans.",
+ "page": "Biscayne National Park",
+ "id": "npbiscayne",
+ "name": "Biscayne National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6967,
+  "candidatesTokenCount": 87,
+  "totalTokenCount": 7054,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6967
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T14:02:29+00:00",
+ "rejected": "The text claims 'Sixteen endangered species may be seen here' but the source text lists sixteen species that are a mix of endangered and threatened, such as the American crocodile."
+}

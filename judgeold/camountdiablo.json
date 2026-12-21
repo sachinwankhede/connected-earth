@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information in the source text and are written in a tone appropriate for a children's nature atlas.",
+ "story": "Mount Diablo State Park is located in California, USA, within the eastern San Francisco Bay Area. The forest covers about 20,000 acres around an isolated upthrust peak.",
+ "matters": "The protected land is part of a larger network of public preserves totaling more than 90,000 acres on and around the mountain.",
+ "page": "Mount Diablo State Park",
+ "id": "camountdiablo",
+ "name": "Mount Diablo State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7096,
+  "candidatesTokenCount": 50,
+  "totalTokenCount": 7146,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7096
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T13:32:16+00:00"
+}

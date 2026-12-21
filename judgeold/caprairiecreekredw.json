@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information in the source text and are written in a tone appropriate for children.",
+ "story": "Prairie Creek Redwoods State Park is a coastal sanctuary in California for old-growth Coast Redwood trees. Created in 1923, the 57-square-kilometre park is home to Roosevelt elk, the tailed frog, and several species of salmon.",
+ "matters": "The park is jointly managed as part of the Redwood National and State Parks, which has been collectively designated as a World Heritage Site and forms a part of the California Coast Ranges International Biosphere Reserve.",
+ "page": "Prairie Creek Redwoods State Park",
+ "id": "caprairiecreekredw",
+ "name": "Prairie Creek Redwoods State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1613,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1658,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1613
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T13:34:02+00:00"
+}

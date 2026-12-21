@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text states the Greater Yellowstone Ecosystem is \"one of the largest intact temperate ecosystems\" while the source text specifies it is \"one of the world's largest intact mid-latitude temperate ecosystems.\""
+ ],
+ "reason": "The text omits the crucial qualifier 'mid-latitude' and 'world's', which changes the accuracy of the scientific description provided in the source.",
+ "story": "Grand Teton National Park in Wyoming covers about 310,000 acres, including the 40-mile Teton Range and the northern part of Jackson Hole. Over 1,000 vascular plant species, 300 bird species and more than a dozen fish species live here. Some rocks are nearly 2.7 billion years old.",
+ "matters": "It is 10 miles south of Yellowstone, and together with surrounding national forests they form the Greater Yellowstone Ecosystem, one of the largest intact temperate ecosystems.",
+ "page": "Grand Teton National Park",
+ "id": "npgrandteton",
+ "name": "Grand Teton National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7113,
+  "candidatesTokenCount": 102,
+  "totalTokenCount": 7215,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7113
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T14:58:42+00:00",
+ "rejected": "The text states the Greater Yellowstone Ecosystem is \"one of the largest intact temperate ecosystems\" while the source text specifies it is \"one of the world's largest intact mid-latitude temperate ecosystems.\""
+}

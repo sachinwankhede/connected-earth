@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The island fox lives only on six of the eight Channel Islands"
+ ],
+ "reason": "The source text does not provide information about the island fox living on six islands, and the claim is not supported by the provided data.",
+ "story": "Channel Islands National Park protects five of the eight islands off Southern California: Anacapa, Santa Barbara, Santa Cruz, San Miguel and Santa Rosa. Though close to the mainland, they have been relatively undeveloped. The park covers 249,561 acres, of which 79,019 are federal land.",
+ "matters": "The island fox lives only on six of the eight Channel Islands, in six subspecies, each confined to its own island. It evolved from the larger mainland gray fox and is smaller.",
+ "page": "Channel Islands National Park",
+ "id": "npchannelislands",
+ "name": "Channel Islands National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3660,
+  "candidatesTokenCount": 70,
+  "totalTokenCount": 3730,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3660
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T14:27:02+00:00",
+ "rejected": "The island fox lives only on six of the eight Channel Islands"
+}

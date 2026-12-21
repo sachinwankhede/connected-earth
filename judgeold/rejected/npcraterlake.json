@@ -1,0 +1,29 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims 'rain and snow replace its water about every 150 years', but the source text says the total amount of water is replaced every 150 years due to evaporation being compensated by rain and snowfall.",
+  "The text claims 'Its water is very clear because nothing flows in', but the source text attributes the clarity to the absence of pollutants and the lack of inlets or tributaries."
+ ],
+ "reason": "The texts contain inaccuracies regarding the hydrological processes and the reasons for the lake's water clarity compared to the provided source text.",
+ "story": "Crater Lake in Oregon fills a caldera left when Mount Mazama collapsed about 7,700 years ago. At 1,949 feet it is the deepest lake in the United States. No rivers flow in or out, and rain and snow replace its water about every 150 years. It is known for its deep blue color.",
+ "matters": "Its water is very clear because nothing flows in. It is the deepest lake in the Western Hemisphere by average depth.",
+ "page": "Crater Lake",
+ "id": "npcraterlake",
+ "name": "Crater Lake National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3510,
+  "candidatesTokenCount": 138,
+  "totalTokenCount": 3648,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3510
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T14:29:48+00:00",
+ "rejected": "The text claims 'rain and snow replace its water about every 150 years', but the source text says the total amount of water is replaced every 150 years due to evaporation being compensated by rain and snowfall.; The text claims 'Its water is very clear because nothing flows in', but the source text attributes the clarity to the absence of pollutants and the lack of inlets or tributaries."
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for a children's nature atlas.",
+ "story": "Glacier National Park in Montana covers more than a million acres, with over 130 named lakes and more than 1,000 plant species. It is the center of the Crown of the Continent Ecosystem. About 150 large glaciers existed here in the mid-1800s, and only 25 were active by 2010.",
+ "matters": "The park still has almost all its original native plants and animals. Scientists have estimated its active glaciers could disappear by 2030 if current climate patterns continue.",
+ "page": "Glacier National Park (U.S.)",
+ "id": "npglacier",
+ "name": "Glacier National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6831,
+  "candidatesTokenCount": 50,
+  "totalTokenCount": 6881,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6831
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T14:47:54+00:00"
+}

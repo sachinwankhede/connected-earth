@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The Arctic ground squirrel lives farther north than any other squirrel."
+ ],
+ "reason": "The source text mentions the Arctic ground squirrel lives in the park, but it does not support the claim that it lives farther north than any other squirrel.",
+ "story": "Denali National Park and Preserve in Interior Alaska covers 9,446 square miles, more than New Hampshire. Forest at the lowest elevations gives way to tundra, then to glaciers and bare rock around North America's highest mountain. Arctic ground squirrels live here, and Dall sheep appear on the park's coin.",
+ "matters": "Three habitats stack up one above another, from taiga to tundra to ice. The Arctic ground squirrel lives farther north than any other squirrel.",
+ "page": "Denali National Park and Preserve",
+ "id": "npdenali",
+ "name": "Denali National Park and Preserve",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7174,
+  "candidatesTokenCount": 72,
+  "totalTokenCount": 7246,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7174
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T14:41:30+00:00",
+ "rejected": "The Arctic ground squirrel lives farther north than any other squirrel."
+}

@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "Blue crabs eat oysters, and striped bass eat blue crabs."
+ ],
+ "reason": "The source text does not support the claim that blue crabs eat oysters; it mentions that oysters are a food source for humans and that overharvesting and pollution have caused their decline, but it does not describe blue crabs as their predator.",
+ "story": "Chesapeake Bay is the largest estuary in the United States. Small fish like menhaden and bay anchovy feed striped bass, bluefish, dolphins, ospreys and bald eagles. Blue crabs eat oysters, and striped bass eat blue crabs.",
+ "matters": "Since the mid-20th century the bay has become emptier, with fewer crabs, oysters and watermen. Restoration begun in the 1990s shows potential for the native oyster to grow.",
+ "page": "Chesapeake Bay",
+ "id": "chesapeake",
+ "name": "Chesapeake Bay",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6902,
+  "candidatesTokenCount": 89,
+  "totalTokenCount": 6991,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6902
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T13:38:29+00:00",
+ "rejected": "Blue crabs eat oysters, and striped bass eat blue crabs."
+}

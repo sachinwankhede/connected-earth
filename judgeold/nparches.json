@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate based on the source material and written in a tone appropriate for children.",
+ "story": "Arches National Park near Moab, Utah holds more than 2,000 natural sandstone arches, the highest density in the world, including Delicate Arch. An underground salt bed is the main cause of the arches, spires and balanced rocks. The park gets less than 10 inches of rain a year.",
+ "matters": "Biological soil crusts are living communities on desert soil. They fix carbon and nitrogen and hold the soil together, and an estimated 12% of Earth's land surface is covered by them.",
+ "page": "Arches National Park",
+ "id": "nparches",
+ "name": "Arches National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4222,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 4264,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4222
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T13:53:23+00:00"
+}

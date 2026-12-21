@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "story": "Sagarmatha National Park in Nepal covers 1,148 km² and rises from 2,845 m to Mount Everest at 8,848 m. Snow leopards live above 3,500 m. Himalayan tahr and musk deer live here too, and so do 208 bird species, including the bearded vulture.",
+ "matters": "In 1979 it became Nepal's first national park inscribed as a Natural World Heritage Site. About 3,500 Sherpa lived in villages along its main trails in 2005.",
+ "page": "Sagarmatha National Park",
+ "id": "himalaya",
+ "name": "Himalaya (Sagarmatha / Everest region)",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1178,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 1224,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1178
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T13:44:44+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and use language appropriate for a children's nature atlas.",
+ "story": "Acadia National Park covers 49,075 acres of the Maine coast, including half of Mount Desert Island. Cadillac Mountain is the tallest on the US Atlantic coast. Mountains, lakes, streams, wetlands, forests, meadows and shoreline all lie close together, which supports a variety of plants and animals.",
+ "matters": "It is the first US national park east of the Mississippi River and the only one in the Northeast. Wabanaki people have lived here for more than 10,000 years.",
+ "page": "Acadia National Park",
+ "id": "npacadia",
+ "name": "Acadia National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7283,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 7331,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7283
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T13:45:47+00:00"
+}

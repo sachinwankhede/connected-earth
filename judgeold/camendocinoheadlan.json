@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "Mendocino Headlands State Park is located in California, USA, and began operation in 1974. It consists of undeveloped seaside bluffs, islets, two beaches, and the Big River Unit. The park features rocky bluffs overlooking the Pacific Ocean surrounding Mendocino.",
+ "matters": "The park includes the longest undeveloped estuary in Northern California and wetlands. The hiking path on the north bank of the river leads from the Big River Unit to Mendocino Woodlands State Park.",
+ "page": "Mendocino Headlands State Park",
+ "id": "camendocinoheadlan",
+ "name": "Mendocino Headlands State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1193,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1238,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1193
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T13:30:27+00:00"
+}

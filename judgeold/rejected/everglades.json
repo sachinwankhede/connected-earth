@@ -1,0 +1,29 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the Everglades is 'a slow river about 60 miles wide and more than 100 miles long'.",
+  "The text claims Burmese pythons 'sit at the top of its food web'."
+ ],
+ "reason": "The source text describes the river as 40 to 70 miles wide and does not support the claim that invasive Burmese pythons are part of the natural food web, which is misleading for a nature atlas.",
+ "story": "The Everglades is flooded grassland in southern Florida: a slow river about 60 miles wide and more than 100 miles long, flowing south across limestone to Florida Bay. It swings from flooding in the wet season to drought in the dry season, and alligators, Florida panthers and, now, invasive Burmese pythons sit at the top of its food web.",
+ "matters": "Through the 20th century the Everglades lost much of its habitat and suffered serious environmental degradation. What remains is one of the largest wetland systems in North America, and every species in it depends on the water moving through it.",
+ "page": "Everglades National Park",
+ "id": "everglades",
+ "name": "Everglades",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6841,
+  "candidatesTokenCount": 121,
+  "totalTokenCount": 6962,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6841
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T13:43:58+00:00",
+ "rejected": "The text claims the Everglades is 'a slow river about 60 miles wide and more than 100 miles long'.; The text claims Burmese pythons 'sit at the top of its food web'."
+}
