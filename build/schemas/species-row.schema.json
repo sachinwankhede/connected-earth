@@ -2,7 +2,8 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "One species row: data/species/rows/<first two letters of sid>/<sid>.json (#276)",
   "type": "object",
-  "required": ["latin", "name", "tl", "wiki", "desc", "ic", "sid", "sk"],
+  "required": ["latin", "name", "tl", "wiki", "ic", "sid", "sk"],
+  "allOf": [{"if": {"required": ["descFrom"], "properties": {"descFrom": {"required": ["rule"], "properties": {"rule": {"const": "role-v1"}}}}}, "else": {"required": ["desc"]}}],
   "additionalProperties": false,
   "properties": {
     "latin": {"type": "string", "description": "Latin name; empty for non-living inputs (the table key then falls back to the name)"},
