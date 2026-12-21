@@ -7,6 +7,7 @@ A place file keeps for each species only its species id (`sp`), position (xh) an
 The build calls join() so the app receives full nodes either way."""
 import unicodedata, json, os, re, sys, collections, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'lib'))
 import paths
 ROOT = paths.DATA_ROOT   # data/ lives here; the repository unless CE_DATA_ROOT is set (#787)
 TABLE = os.path.join(ROOT, 'data', 'species', 'species.json')
@@ -94,9 +95,13 @@ def join(eco, tab):
     by_sid = {r['sid']: r for r in tab.values() if r.get('sid')}   # #1013: a place node names its species row by the row's id (`sp` is a sid, not the Latin name)
     for n in eco['nodes']:
         if 'sp' in n and n['sp'] not in by_sid: raise SystemExit('%s: node %s names species id %r, which is not a row of the species table (run build/species.py pack)' % (eco.get('id'), n.get('id'), n['sp']))
-        base = {k: v for k, v in by_sid[n['sp']].items() if k not in ('about', 'aboutFrom', 'nameFrom', 'tax', 'cons', 'sid', 'sk', 'src', 'at')} if 'sp' in n else None
+        base = {k: v for k, v in by_sid[n['sp']].items() if k not in ('about', 'aboutFrom', 'nameFrom', 'tax', 'cons', 'sid', 'sk', 'src', 'at', 'descFrom')} if 'sp' in n else None
         full = {**(base or {}), **{k: v for k, v in n.items() if k not in ('sp', 'no')}}
         for f in n.get('no', []): full.pop(f, None)
+        full.pop('rc', None)   # #1921: the count is only for the sentence below
+        if base is not None and (by_sid[n['sp']].get('descFrom') or {}).get('rule') == 'role-v1' and 'desc' not in full:   # a role-v1 row stores no sentence: it is built from the row and the node count
+            import roledesc; built = roledesc.sentence(full.get('name'), full.get('latin'), full.get('tl'), n.get('rc'))
+            if built: full['desc'] = built
         if base is not None and 'cat' not in full and full.get('latin'): full['sid'] = n['sp']   # #1013: a species node keeps the id of its row, so the build never works one out from the name (a node with a category is a resource and has a concept id, nid, instead; a node with no Latin name, like Himalaya's lichens, is not a species page and gets none; a place can drop the row's `cat` with `no`, as Togo does for its termites)
         if base and base.get('wiki') and full.get('wiki') and full['wiki'] != base['wiki']:
             full['canonicalWiki'] = base['wiki']
@@ -152,7 +157,10 @@ def pack():
         for r, n in zip(raw[p], e['nodes']):
             k = rowkey(r, n); row = new[k]
             s = {'id': n['id'], 'sp': row['sid'], 'xh': n['xh']}
+            if isinstance(r.get('rc'), int): s['rc'] = r['rc']   # #1921: the count of a role-v1 sentence stays on the node
+            built = (row.get('descFrom') or {}).get('rule') == 'role-v1' and 'rc' in s
             for f in SHARED:
+                if f == 'desc' and built and 'desc' not in r: continue   # the build makes the sentence (a node that stored its own text keeps it)
                 if n.get(f) == row.get(f): continue
                 if f in n: s[f] = n[f]
                 else: s.setdefault('no', []).append(f)

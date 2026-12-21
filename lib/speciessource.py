@@ -106,8 +106,12 @@ def desc_counts(root):
     import species as _s
     un = lg = bad = 0
     for r in _s.table(root).values():
-        if not r.get('desc'): continue
         f = r.get('descFrom')
+        if not r.get('desc'):
+            if isinstance(f, dict) and f.get('rule') == 'role-v1':   # #1921: a role-v1 row stores no sentence, the build makes it, so the row must hold what the sentence needs
+                import roledesc
+                if not roledesc.sentence(r.get('name'), r.get('latin'), r.get('tl')) or not re.match(r'^\d{4}-\d\d-\d\d$', str(f.get('at'))): bad += 1
+            continue
         if not f: un += 1; continue
         if not isinstance(f, dict) or f.get('rule') not in DESC_RULES or (f['rule'] != 'legacy' and not re.match(r'^\d{4}-\d\d-\d\d$', str(f.get('at')))): bad += 1
         elif f['rule'] == 'legacy': lg += 1
@@ -132,7 +136,7 @@ def check(root):
     du, dl, db = desc_counts(root)
     if du > DESC_UNSOURCED_LIMIT: errs.append('%d species descriptions have no record of how they were made, over the limit of %d (#1921): the writer must set `descFrom` (jobs/recheck.py descfrom)' % (du, DESC_UNSOURCED_LIMIT))
     if dl > DESC_LEGACY_LIMIT: errs.append('%d species descriptions are legacy (origin unknown), over the limit of %d (#1921): a new description must name its rule' % (dl, DESC_LEGACY_LIMIT))
-    if db: errs.append('%d species descriptions have a `descFrom` that is not a known rule with a day, or says role-v1 for text that is not that template (#1921)' % db)
+    if db: errs.append('%d species descriptions have a `descFrom` that is not a known rule with a day, or says role-v1 for text that is not that template, or for a row that stores no text and lacks a name, a Latin name or a trophic level (#1921)' % db)
     if a > ABOUT_UNSTAMPED_LIMIT: errs.append('%d species sentences have no Wikipedia revision recorded, over the limit of %d (#1662): the job that wrote them must call lib/speciessource.stamp' % (a, ABOUT_UNSTAMPED_LIMIT))
     if c > CONSERVATION_UNDATED_LIMIT: errs.append('%d conservation entries have no date, over the limit of %d (#1662): the job that wrote them must set `at`' % (c, CONSERVATION_UNDATED_LIMIT))
     return errs
