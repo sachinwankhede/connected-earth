@@ -52,7 +52,14 @@ def lines(root, get, today, limit=300):
             if text: out.append({'id': pid, 'set': {'summary': {'text': text, 'from': {'title': t, 'rev': rev, 'at': today}}}})
     return out
 
+def retire_old_file(root):
+    """Deletes data/text/summaries.json, the combined file the sentences came from before they moved onto the places (#1969). A dry run only touches the runner's copy: nothing is committed then. Returns True when a file was removed."""
+    f = os.path.join(root, 'data', 'text', 'summaries.json')
+    if os.path.exists(f): os.remove(f); return True
+    return False
+
 if __name__ == '__main__':
     a = argparse.ArgumentParser(); a.add_argument('--out', required=True); a.add_argument('--max', type=int, default=300); a = a.parse_args()
     ls = lines(ROOT, wm.get, datetime.date.today().isoformat(), a.max); json.dump(ls, open(a.out, 'w'), ensure_ascii=False)
+    if retire_old_file(ROOT): print('removed data/text/summaries.json (the sentences are read again from Wikipedia and stored on the places)')
     print('%d places get a summary (of %d park places without one)' % (len(ls), len(todo(ROOT))))

@@ -33,4 +33,7 @@ class T(unittest.TestCase):
         self.assertEqual(PS.problems({'summary': ok}), []); self.assertEqual(PS.problems({}), [])
         self.assertEqual(len(PS.problems({'summary': {'text': SENT}})), 1); self.assertEqual(len(PS.problems({'summary': 'just text'})), 1)
         self.assertEqual(len(PS.problems({'summary': dict(ok, text='w ' * 41)})), 1)
+    def test_the_old_combined_file_is_retired(self):
+        r = tree(); os.makedirs(os.path.join(r, 'data', 'text')); f = os.path.join(r, 'data', 'text', 'summaries.json'); open(f, 'w').write('{}')
+        self.assertTrue(S.retire_old_file(r)); self.assertFalse(os.path.exists(f)); self.assertFalse(S.retire_old_file(r))
 if __name__ == '__main__': unittest.main()
