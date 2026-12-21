@@ -12,7 +12,7 @@ def w(root, rel, obj, **kw):
 
 
 def row(sid, name, wiki, sk='taxon', **kw):
-    r = {'latin': kw.pop('latin', sid.replace('-', ' ') if sk != 'resource' else ''), 'name': name, 'tl': 2, 'wiki': wiki, 'desc': 'd', 'ic': 'x', 'sid': sid, 'sk': sk, 'about': 'About.'}
+    r = {'latin': kw.pop('latin', sid.replace('-', ' ') if sk != 'resource' else ''), 'name': name, 'tl': 2, 'wiki': wiki, 'desc': 'd', 'descFrom': {'rule': 'legacy'}, 'ic': 'x', 'sid': sid, 'sk': sk, 'about': 'About.'}
     if sk == 'resource': r['cat'] = kw.pop('cat', 'abiotic')
     r.update(kw); return r
 
