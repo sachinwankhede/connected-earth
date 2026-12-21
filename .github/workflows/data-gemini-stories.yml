@@ -16,13 +16,14 @@ on:
       research: { description: "Places to research first (next:N places with no research; 0 = skip when enough researched places have no story yet)", default: "25" }
       model: { description: "Models in the order to try, comma separated (empty = each task's own list: the writer uses all three, the judge skips the writer's first). Free-tier requests a day: gemini-3.5-flash-lite 500, gemini-3.1-flash-lite 500, gemini-3.8-flash 20", default: "" }
       again: { description: "yes = also ask again for places whose draft the checks rejected", default: "no" }
+      old: { description: "yes = instead of the usual run, judge the OLDER main stories that have no record against the Wikipedia text of their own source page (#1438): n of them a run (at most 50), verdicts saved on the gemini-stories branch under judgeold/ and JUDGEOLD-FLAGGED.md; no pull request, nothing in the data changes", default: "no" }
       batch: { description: "yes = open the pull request at the end; no = stop after the judge (a trial run: the drafts stay on gemini-stories)", default: "yes" }
 permissions:
   contents: read
 concurrency: data-gemini-stories
 jobs:
   guard:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && (inputs.old || 'no') != 'yes'   # an `old` run skips the usual jobs: their guard is skipped, so none of them starts
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
@@ -173,3 +174,50 @@ jobs:
           for r in $(gh api "repos/${GITHUB_REPOSITORY}/actions/runs?head_sha=${SHA}&event=pull_request" --jq '.workflow_runs[]|select(.conclusion=="action_required")|.id'); do
             if gh api -X POST "repos/${GITHUB_REPOSITORY}/actions/runs/${r}/approve" >/dev/null; then echo "approved run ${r}"; else echo "approving run ${r} was refused"; fi
           done
+
+  oldjudge:
+    if: ${{ github.ref == 'refs/heads/main' && inputs.old == 'yes' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: write
+    concurrency: data-gemini
+    env:
+      LIMIT: ${{ inputs.n || '25' }}
+      GEMINI_MODEL: ${{ inputs.model || '' }}
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main, persist-credentials: false }
+      - name: Gather the older stories and the Wikipedia text of their source pages (read-only, no key)
+        run: |
+          case "$LIMIT" in ''|*[!0-9]*) echo "n must be a number"; exit 2;; esac
+          [ "$LIMIT" -ge 1 ] && [ "$LIMIT" -le 50 ] || { echo "n must be 1 to 50"; exit 2; }
+          python3 jobs/oldstories.py old-in --max "$LIMIT" | tee gather.log
+      - name: Open the drafts branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          REMOTE="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git ls-remote --exit-code --heads "$REMOTE" gemini-stories >/dev/null 2>&1; then
+            git fetch --depth 1 "$REMOTE" gemini-stories
+            git worktree add --detach drafts-out FETCH_HEAD
+          else
+            git worktree add --detach drafts-out
+            (cd drafts-out && git checkout -q --orphan gemini-stories && git rm -rfq . && echo "# Gemini story drafts. REVIEW.md lists every draft." > README.md)
+          fi
+      - name: Judge the older stories (flags or passes, never edits; the key goes only to this step)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 jobs/ai_task.py judgeold old-in drafts-out "$LIMIT"
+      - name: Save the verdicts (also after a stop or a failure)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd drafts-out
+          git config user.name "connected-earth-bot"; git config user.email "actions@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "nothing new to save"; exit 0; fi
+          git commit -q -m "older stories: $(ls judgeold/*.json 2>/dev/null | wc -l) judged ok, $(ls judgeold/rejected/*.json 2>/dev/null | wc -l) flagged"
+          git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/gemini-stories
+          { echo "### Older stories"; echo; echo "$(ls judgeold/*.json 2>/dev/null | wc -l) passed, $(ls judgeold/rejected/*.json 2>/dev/null | wc -l) flagged. Branch \`gemini-stories\`, file JUDGEOLD-FLAGGED.md."; } >> "$GITHUB_STEP_SUMMARY"
