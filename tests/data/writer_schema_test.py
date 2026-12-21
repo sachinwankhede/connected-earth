@@ -24,7 +24,7 @@ def ledger():
 WRITERS = {
     'ledger': ledger,   # lib/creation_ledger.py, the refusal ledger of species, places and journeys
     'photo-missing': photo_missing,   # lib/photo_registry.negative_entry, used by the place and species picture writers
-    'about': 'jobs/about.py', 'diets': 'jobs/ and build/species.py (data/diets)', 'geo': 'data/geo/geo.json, a source file',
+    'diets': 'jobs/ and build/species.py (data/diets)', 'geo': 'data/geo/geo.json, a source file',
     'journey': 'journey files (jobs/ and the research branch)', 'journey-config': 'data/journeys/config.json, a source file',
     'land': 'data/geo/land.json, a source file', 'names': 'jobs/names.json (jobs/)', 'outline': 'jobs/bounds.py and jobs/bounds_more.py',
     'species-row': 'build/species.py', 'summaries': 'data/text/summaries.json (jobs/)', 'taxonomy': 'jobs/ (taxonomy)',

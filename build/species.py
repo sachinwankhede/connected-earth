@@ -189,23 +189,5 @@ def clean(t):
 
 # Wikipedia titles that land on a page that is not about the species: disambiguation pages, people, towns, myths.
 NOT_ABOUT = re.compile(r"may refer to|(?:can|could) refer to:|share the common name|is a common name that|:\s*$|\b(given name|female name|male name|surname|unincorporated community|census-designated|is a (village|town|city|municipality|commune)|is an? (album|film|song|band(?![-\w])|novel|company|television))\b", re.I)
-def about():
-    tab = table(); src = json.load(open(os.path.join(ROOT, 'data', 'species', 'about.json'))); n = 0
-    stamps = json.load(open(os.path.join(ROOT, 'data', 'species', 'about_source.json'))) if os.path.exists(os.path.join(ROOT, 'data', 'species', 'about_source.json')) else {}
-    before = {r['sid']: json.loads(json.dumps(r)) for r in tab.values()}
-    for r in tab.values():
-        t = clean(src.get(r.get('wiki'), ''))
-        if t and len(t) > 30 and not r.get('cat') and not NOT_ABOUT.search(t): r['about'] = t; n += 1
-        else: r.pop('about', None)
-        st = stamps.get(r.get('wiki')) or {}   # #1802: the row records the page, revision and day its sentence was read from (the same fact as about_source.json, now kept with the species)
-        if r.get('about') and isinstance(st.get('rev'), int) and st.get('at'): r['aboutFrom'] = {'title': r['wiki'], 'rev': st['rev'], 'at': st['at']}
-        else: r.pop('aboutFrom', None)
-    if os.path.isdir(ROWS):
-        for r in tab.values():
-            if r != before[r['sid']]: write_row(r)
-    else: json.dump(by_name(tab), open(TABLE, 'w'), indent=1, ensure_ascii=False)
-    print(n, 'rows have an about line')
-
 if __name__ == '__main__' and sys.argv[1:] == ['pack']: pack()
-if __name__ == '__main__' and sys.argv[1:] == ['about']: about()
 if __name__ == '__main__' and sys.argv[1:] == ['split']: split()

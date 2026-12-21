@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
-"""recheck.py about|conservation [--dry] [--max N] [--root DIR]: give the OLD values the source record the new writers give (owner 18 Dec, #1662, item #1792).
-about: each Wikipedia sentence in data/species/about.json is read again. Still the start of the page's introduction: its revision and today's date go into
-  data/species/about_source.json (lib/speciessource.py). Different, or no page: NOT overwritten, listed in data/audit/about_recheck.json for a person. The same read also checks that
-  each species row's name appears in its page (title or introduction); the others are listed in data/audit/name_recheck.json.
+"""recheck.py aboutrefresh|conservation [--dry] [--max N] [--root DIR]: give the OLD values the source record the new writers give (owner 18 Dec, #1662, item #1792).
+aboutrefresh: a row with a sentence and no `aboutFrom` reads its page again and records the page, revision and day with the sentence (#1968: the sentences live on the rows; the combined files are gone). dropabout (#1968) removes data/species/about.json and about_source.json once every sentence and stamp is on its row.
 names (trial, #1799): where is each name in data/audit/name_recheck.json shown? A Wikipedia redirect, the Wikidata item's English name, the Wikipedia page text, or GBIF common names; prints the counts, writes nothing.
 consbyid (#1802 stage 4): the entries still without a day are asked of Wikidata by the item each records (not by the Latin name); same or changed: the row gets it with today's date; none or conflicting: listed, not changed.
 conservation: each status in a species row's `cons` (with no date) is asked of Wikidata again (as jobs/conservation.py). Same: its `at` is today. Different or gone: NOT overwritten, listed in data/audit/conservation_recheck.json.
@@ -23,48 +21,6 @@ def _save(path, d):
     os.replace(tmp, path)
 
 URL = 'https://en.wikipedia.org/w/api.php?action=query&prop=extracts|revisions&rvprop=ids&exintro=1&explaintext=1&exlimit=20&redirects=1&format=json&titles='
-
-def recheck_about(root, get, today, limit=0, dry=True, rows=None):
-    """(counts, examples). `get` is the polite client's get; `rows` is the species table {sid: row} (default: read from root)."""
-    import species
-    rows = species.table(root) if rows is None else rows
-    about = _load(os.path.join(root, 'data', 'species', 'about.json'), {}); have = _load(ss.path(root), {})
-    todo = [t for t in sorted(about) if not isinstance((have.get(t) or {}).get('rev'), int)]
-    if limit: todo = todo[:limit]
-    names = {}
-    for sid, r in rows.items():
-        if r.get('wiki') and r.get('name'): names.setdefault(r['wiki'], []).append((sid, r['name']))
-    counts = {'same': 0, 'differs': 0, 'no page': 0, 'no answer': 0, 'name not in page': 0}; ex = {k: [] for k in counts}
-    stamps, flagged, badnames = {}, {}, {}
-    for i in range(0, len(todo), 20):
-        b = todo[i:i + 20]; d = get(URL + urllib.parse.quote('|'.join(b)))
-        q = (d or {}).get('query')
-        if not q:
-            counts['no answer'] += len(b); continue
-        redir = {}
-        for k in ('normalized', 'redirects'):
-            for r in q.get(k, []): redir[r['from']] = r['to']
-        pages = {p['title']: p for p in q.get('pages', {}).values()}
-        for t in b:
-            y = t
-            while y in redir and redir[y] != y: y = redir[y]
-            p = pages.get(y)
-            if not p or 'missing' in p:
-                counts['no page'] += 1; flagged[t] = {'why': 'no page', 'stored': about[t][:120]}; ex['no page'].append(t); continue
-            intro = _norm(p.get('extract')); rev = ((p.get('revisions') or [{}])[0]).get('revid')
-            if not isinstance(rev, int):
-                counts['no answer'] += 1; continue
-            if intro.startswith(_norm(about[t])) and _norm(about[t]):   # the stored first sentences are still the start of the introduction
-                counts['same'] += 1; stamps[t] = rev
-                for sid, name in names.get(t, []):
-                    if name.lower() not in (y + ' ' + intro).lower(): counts['name not in page'] += 1; badnames[sid] = {'name': name, 'page': t, 'at': today}; ex['name not in page'].append('%s: %s' % (t, name))
-            else:
-                counts['differs'] += 1; flagged[t] = {'why': 'differs', 'stored': about[t][:160], 'now': intro[:160], 'rev': rev}; ex['differs'].append(t)
-    if not dry:
-        ss.stamp_many(root, stamps, today)
-        a = os.path.join(root, 'data', 'audit', 'about_recheck.json'); cur = _load(a, {}); cur.update(flagged); _save(a, {t: dict(v, at=today) for t, v in cur.items()})
-        n = os.path.join(root, 'data', 'audit', 'name_recheck.json'); cur = _load(n, {}); cur.update(badnames); _save(n, cur)
-    return counts, ex
 
 def recheck_conservation(root, ask, today, limit=0, dry=True, rows=None, pause=2):
     """ask(latin names) -> SPARQL bindings or None (jobs/conservation.sparql(query(...)))."""
@@ -118,25 +74,6 @@ def recheck_cons_by_id(root, ask, today, limit=0, dry=True, rows=None):
         for s, v in new.items(): w.update(s, {'cons': v})
     return counts, ex
 
-def fill_about_from(root, dry=True, rows=None):
-    """Sets `aboutFrom` {title, rev, at} on every species row that has a sentence and whose Wikipedia page has a stamp in about_source.json (#1802 stage 1). No network. Only that field changes; a row
-    that already says the same is left alone. Returns (changed, no stamp, no sentence)."""
-    import rows as rowlib   # lib/rows.py is the one writer of row files (tests/jobs/rows_writes_test.py)
-    writer = None if rows is not None else rowlib.Rows(root)
-    rows = writer.tab if rows is None else rows; stamps = (ss._load(root, 'data', 'species', 'about_source.json') or {}); changed = nostamp = nosentence = 0
-    for sid, r in sorted(rows.items()):
-        if r.get('sk') not in ('taxon', 'group'): continue
-        if not r.get('about'): nosentence += 1; continue
-        st = stamps.get(r.get('wiki')) or {}
-        if not (isinstance(st.get('rev'), int) and st.get('at')): nostamp += 1; continue
-        want = {'title': r['wiki'], 'rev': st['rev'], 'at': st['at']}
-        if r.get('aboutFrom') == want: continue
-        changed += 1
-        if not dry:
-            res = writer.update(sid, {'aboutFrom': want}) if writer else None
-            if res is not None and getattr(res, 'get', lambda k, d=None: d)('status') not in ('updated', 'ok', 'unchanged', None): print('  refused', sid, res)
-    return changed, nostamp, nosentence
-
 def refresh_about(root, get, today, limit=0, dry=True, rows=None):
     """A species row has a sentence but no `aboutFrom` because its page has no recorded revision: the sentence was stored before sources were recorded, or the page's introduction has changed since (#1802 stage 4).
     The page is read again; its current first sentences (as jobs/about.py reads them, cleaned and filtered as the build does: `species.clean`, `NOT_ABOUT`) replace the row's `about` together with `aboutFrom` {title, rev, at}, and the revision is stamped. A page that is missing, not an
@@ -146,7 +83,7 @@ def refresh_about(root, get, today, limit=0, dry=True, rows=None):
     rows = writer.tab if rows is None else rows
     todo = [(sid, r) for sid, r in sorted(rows.items()) if r.get('sk') in ('taxon', 'group') and r.get('about') and not r.get('aboutFrom') and r.get('wiki')]
     if limit: todo = todo[:limit]
-    changed, held, stamps = [], {}, {}
+    changed, held = [], {}
     for i in range(0, len(todo), 20):
         b = todo[i:i + 20]; titles = sorted({r['wiki'] for _, r in b})
         d = get(URL.replace('exlimit=20', 'exlimit=20&exsentences=2') + urllib.parse.quote('|'.join(titles))); q = (d or {}).get('query')
@@ -165,12 +102,32 @@ def refresh_about(root, get, today, limit=0, dry=True, rows=None):
             text = species.clean(p.get('extract')); rev = ((p.get('revisions') or [{}])[0]).get('revid')
             if not isinstance(rev, int): held[sid] = (r['wiki'], 'no-answer'); continue
             if len(text) <= 30 or species.NOT_ABOUT.search(text): held[sid] = (r['wiki'], 'not-an-article'); continue
-            changed.append((sid, r['wiki'])); stamps[r['wiki']] = rev
+            changed.append((sid, r['wiki']))
             if not dry:
                 res = writer.update(sid, {'about': text, 'aboutFrom': {'title': r['wiki'], 'rev': rev, 'at': today}}) if writer else None
                 if res is not None and getattr(res, 'get', lambda k, d=None: d)('status') not in ('updated', 'ok', 'unchanged', None): print('  refused', sid, res)
-    if stamps and not dry: ss.stamp_many(root, stamps, today)
     return changed, held
+
+def drop_about_files(root, dry=True):
+    """Removes data/species/about.json and about_source.json (#1968): every sentence and its source are on the species rows (`about`, `aboutFrom`). Refuses (and removes nothing) while a row has a Wikipedia page whose stored sentence is not in its row, or a stamp the row lacks.
+    Returns (titles in about.json, [sid of a row that would lose a fact])."""
+    import species
+    a = _load(os.path.join(root, 'data', 'species', 'about.json'), {}); st = _load(os.path.join(root, 'data', 'species', 'about_source.json'), {})
+    bad = []
+    for sid, r in sorted(species.table(root).items()):
+        t = r.get('wiki')
+        if r.get('sk') not in ('taxon', 'group') or not t or not a.get(t) or r.get('about'): continue
+        if not species.clean(a[t]) or species.NOT_ABOUT.search(species.clean(a[t])) or r.get('cat'): continue   # the build never showed it
+        bad.append(sid)
+    for sid, r in species.table(root).items():
+        s_ = st.get(r.get('wiki')) or {}
+        if r.get('about') and isinstance(s_.get('rev'), int) and (r.get('aboutFrom') or {}).get('rev') != s_['rev']: bad.append(sid)
+    if bad: return len(a), sorted(set(bad))
+    if not dry:
+        for n in ('about.json', 'about_source.json'):
+            f = os.path.join(root, 'data', 'species', n)
+            if os.path.exists(f): os.remove(f)
+    return len(a), []
 
 def drop_name_links(root, dry=True, rows=None):
     """Takes the stored `link` out of every row's `nameFrom` (#1852): the link is built from the ids (lib/sourcelinks.name_link). A row whose record could not make the same link is left as it is and listed. Returns (changed, held [sid])."""
@@ -438,9 +395,7 @@ def main(argv):
     args = [a for a in argv if not a.startswith('--')]; dry = '--dry' in argv
     mx = int(argv[argv.index('--max') + 1]) if '--max' in argv else 0; mode = args[0] if args else ''
     root = argv[argv.index('--root') + 1] if '--root' in argv else ROOT; today = time.strftime('%Y-%m-%d', time.gmtime())
-    if mode == 'about':
-        import wm; counts, ex = recheck_about(root, wm.get, today, mx, dry)
-    elif mode == 'aboutrefresh':
+    if mode == 'aboutrefresh':
         import wm; ch, held = refresh_about(root, wm.get, today, mx, dry); by = {}
         for v in held.values(): by[v[1]] = by.get(v[1], 0) + 1
         print('sentences without a source%s: %d read again and recorded, %d held (%s)' % (' (dry run, nothing written)' if dry else '', len(ch), len(held), ', '.join('%s %d' % kv for kv in sorted(by.items()))))
@@ -450,8 +405,8 @@ def main(argv):
         n, held = drop_name_links(root, dry); print('stored name links%s: %d taken out, %d held (no id to build the link from)' % (' (dry run, nothing written)' if dry else '', n, len(held)))
         for k in held: print('  held', k)
         return 0
-    elif mode == 'fill':
-        c, n, e = fill_about_from(root, dry); print('about source in rows%s: %d rows set, %d with no revision yet, %d with no sentence' % (' (dry run, nothing written)' if dry else '', c, n, e)); return 0
+    elif mode == 'dropabout':
+        n, bad = drop_about_files(root, dry); print('combined sentence files%s: %d titles, %d rows whose sentence is not in the row' % (' (dry run, nothing removed)' if dry else ' removed', n, len(bad))); [print('  missing', x) for x in bad[:20]]; return 0 if not bad else 1
     elif mode == 'retirecons':
         n, bad = retire_conservation(root, dry); print('conservation files%s: %d entries, %d not in their row' % (' (dry run, nothing removed)' if dry else ' removed', n, len(bad))); [print('  differs', x) for x in bad[:20]]; return 1 if bad else 0
     elif mode == 'namefrom':

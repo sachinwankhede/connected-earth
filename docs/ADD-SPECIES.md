@@ -19,7 +19,7 @@ A candidate is `{wiki title, kind (taxon or resource), optional Latin name}`. It
 | 1 Identity | The title resolves (redirects followed) to an existing article that is not a disambiguation page and not a redirect to a page a row already has (the row's `wiki` is unique per kind). A row for that page already exists: return its id, create nothing. | Refuse: `no article`, or reuse the existing row. |
 | 2 Picture (species and resource) | Every picture source is tried in order (`find_*` of `lib/species_sources.py`); the first accepted picture wins (licences of #421, named author). Taxon rows only: also the large copy. | Refuse: `no licensed picture`. |
 | 3 Taxonomy (taxon only) | GBIF backbone match as in `jobs/taxonomy.py`; a doubtful match goes to the review file and counts as missing. | Refuse: `no taxonomy`. |
-| 4 Summary | First sentences of the Wikipedia page as in `jobs/about.py`, within the word limit. | Refuse: `no summary`. |
+| 4 Summary | First sentences of the Wikipedia page, within the word limit; the sentence and its source (`aboutFrom`: page, revision, day) are written straight onto the row (#1968). | Refuse: `no summary`. |
 | 5 Conservation (taxon only) | Wikidata status as in `jobs/conservation.py`. | Not an error: no entry, the row is kept. |
 | 6 Commit | The row and every file are written together through the existing writers (`SpeciesPhotos`, the taxonomy and summary writers, `NodePhotos` for resources): files first, lists last, as `lib/node_photos.py` already does, so a killed run leaves at worst a file no list mentions. | The whole candidate is dropped. |
 
