@@ -14,5 +14,8 @@
   "title": "Myrianthus",
   "rev": 1050183704,
   "at": "2026-12-18"
+ },
+ "descFrom": {
+  "rule": "legacy"
  }
 }

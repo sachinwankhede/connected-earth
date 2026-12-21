@@ -8,5 +8,8 @@
  "cat": "abiotic",
  "sid": "vatnaj-kull-ice-cap",
  "sk": "resource",
- "src": "legacy"
+ "src": "legacy",
+ "descFrom": {
+  "rule": "legacy"
+ }
 }

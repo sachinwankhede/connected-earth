@@ -15,5 +15,8 @@
   "title": "Fiddler crab",
   "rev": 1359469579,
   "at": "2026-12-18"
+ },
+ "descFrom": {
+  "rule": "legacy"
  }
 }

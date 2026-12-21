@@ -15,5 +15,8 @@
   "title": "Bivalvia",
   "rev": 1388904710,
   "at": "2026-12-18"
+ },
+ "descFrom": {
+  "rule": "legacy"
  }
 }

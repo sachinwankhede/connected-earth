@@ -15,5 +15,8 @@
   "title": "Acropora",
   "rev": 1390929674,
   "at": "2026-12-18"
+ },
+ "descFrom": {
+  "rule": "legacy"
  }
 }

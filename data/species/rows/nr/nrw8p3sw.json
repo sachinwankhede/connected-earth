@@ -14,5 +14,9 @@
   "title": "Common redpoll",
   "rev": 1391497361,
   "at": "2026-12-18"
+ },
+ "descFrom": {
+  "rule": "role-v1",
+  "at": "2026-12-20"
  }
 }

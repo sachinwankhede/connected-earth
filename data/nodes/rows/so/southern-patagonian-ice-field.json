@@ -8,5 +8,8 @@
  "cat": "abiotic",
  "sid": "southern-patagonian-ice-field",
  "sk": "resource",
- "src": "legacy"
+ "src": "legacy",
+ "descFrom": {
+  "rule": "legacy"
+ }
 }

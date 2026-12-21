@@ -15,5 +15,8 @@
   "title": "Papilio",
   "rev": 1387643816,
   "at": "2026-12-20"
+ },
+ "descFrom": {
+  "rule": "legacy"
  }
 }

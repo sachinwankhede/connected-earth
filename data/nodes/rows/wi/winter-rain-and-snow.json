@@ -9,5 +9,8 @@
  "sid": "winter-rain-and-snow",
  "sk": "resource",
  "src": "legacy",
- "stage": "pilot"
+ "stage": "pilot",
+ "descFrom": {
+  "rule": "legacy"
+ }
 }

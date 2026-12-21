@@ -15,5 +15,8 @@
   "title": "Amphipoda",
   "rev": 1390737545,
   "at": "2026-12-18"
+ },
+ "descFrom": {
+  "rule": "legacy"
  }
 }

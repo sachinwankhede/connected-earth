@@ -8,5 +8,8 @@
  "cat": "abiotic",
  "sid": "white-nile-flood-pulse",
  "sk": "resource",
- "src": "legacy"
+ "src": "legacy",
+ "descFrom": {
+  "rule": "legacy"
+ }
 }

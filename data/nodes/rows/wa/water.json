@@ -8,5 +8,8 @@
  "cat": "abiotic",
  "sid": "water",
  "sk": "resource",
- "src": "legacy"
+ "src": "legacy",
+ "descFrom": {
+  "rule": "legacy"
+ }
 }

@@ -40,5 +40,8 @@
  "tlFrom": {
   "rule": "plant",
   "at": "2026-12-20"
+ },
+ "descFrom": {
+  "rule": "legacy"
  }
 }

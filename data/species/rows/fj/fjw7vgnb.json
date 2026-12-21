@@ -14,5 +14,8 @@
   "title": "Termite",
   "rev": 1392221780,
   "at": "2026-12-18"
+ },
+ "descFrom": {
+  "rule": "legacy"
  }
 }

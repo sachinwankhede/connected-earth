@@ -15,5 +15,8 @@
   "title": "Nimbochromis",
   "rev": 1386254870,
   "at": "2026-12-20"
+ },
+ "descFrom": {
+  "rule": "legacy"
  }
 }

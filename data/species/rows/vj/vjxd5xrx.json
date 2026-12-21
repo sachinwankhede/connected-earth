@@ -15,5 +15,8 @@
   "title": "Lithocarpus",
   "rev": 1314234569,
   "at": "2026-12-18"
+ },
+ "descFrom": {
+  "rule": "legacy"
  }
 }

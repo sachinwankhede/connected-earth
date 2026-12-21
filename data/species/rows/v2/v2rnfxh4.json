@@ -14,5 +14,8 @@
   "title": "Diatom",
   "rev": 1392058490,
   "at": "2026-12-18"
+ },
+ "descFrom": {
+  "rule": "legacy"
  }
 }

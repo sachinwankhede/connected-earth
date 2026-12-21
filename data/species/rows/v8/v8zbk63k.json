@@ -15,5 +15,8 @@
   "title": "Sporobolus",
   "rev": 1383252863,
   "at": "2026-12-18"
+ },
+ "descFrom": {
+  "rule": "legacy"
  }
 }

@@ -9,5 +9,8 @@
  "sid": "warm-salty-red-sea-water",
  "sk": "resource",
  "src": "legacy",
- "stage": "pilot"
+ "stage": "pilot",
+ "descFrom": {
+  "rule": "legacy"
+ }
 }

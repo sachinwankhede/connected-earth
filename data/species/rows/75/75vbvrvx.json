@@ -15,5 +15,8 @@
   "title": "Aegilops",
   "rev": 1366045715,
   "at": "2026-12-18"
+ },
+ "descFrom": {
+  "rule": "legacy"
  }
 }
