@@ -20,6 +20,12 @@ def revision_of(get, title):
             if isinstance(r.get('revid'), int): return r['revid']
     return None
 
+def page_missing(get, title):
+    """True only when Wikipedia answered and says the page `title` does not exist (#1935). No answer at all is not 'missing': the entry stays blank and the next run tries again."""
+    d = get('https://en.wikipedia.org/w/api.php?action=query&prop=info&redirects=1&format=json&titles=' + urllib.parse.quote(title))
+    pages = ((d or {}).get('query') or {}).get('pages') or {}
+    return bool(pages) and all('missing' in p for p in pages.values())
+
 def stamp_many(root, items, today):
     """items: {title: revision id}. Records every title that has a revision (an int) in one write; returns how many."""
     items = {t: r for t, r in items.items() if isinstance(r, int)}

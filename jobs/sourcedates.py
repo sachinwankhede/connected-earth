@@ -24,6 +24,7 @@ def dated(sources, get, today, revs=None):
             if t:
                 if t not in revs: revs[t] = __import__('speciessource').revision_of(get, t)
                 if revs[t]: s['at'] = today; s['rev'] = revs[t]; n += 1
+                elif __import__('speciessource').page_missing(get, t): s['at'] = 'unknown'; n += 1   # #1935: the page does not exist (a guessed title): nobody can say when it was read, so it is `unknown`, not left blank for ever
             else: s['at'] = 'unknown'; n += 1
         out.append(s)
     return out, n
