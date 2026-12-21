@@ -12,6 +12,7 @@ import datetime, hashlib, json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 FILE = ('data', 'place_inputs.json')   # the old single file; only `split` reads it
 DIR = ('data', 'place_inputs'); SKIP = ('links.json', 'order.json', 'species.json', 'bounds.json')
+PLACE_TEXT_UNSOURCED_LIMIT = 1243   # auto-built places with a blurb, tip or notes and no `textFrom` (21 Dec, #1941): a ratchet, 0 once the stamping run is merged
 PLACE_SOURCE_UNDATED_LIMIT = 2789   # source entries in the places' `sources` lists with no `at` (the day the page was read; 20 Dec, #1662): a ratchet, lowered as the re-check job dates the old ones (`unknown` counts as undated); a new entry needs its date
 STORY_SOURCE_LIMIT = 0   # places with a story and no `story.from` (the Wikipedia article it can be checked against and the day it was recorded; owner 20 Dec, #1898, #1662): a ratchet, lowered to 0 when the old stories have it; a new story gets it when it is written
 STORY_RECORD_LIMIT = 342   # P6: places with a story and no record of the research text it came from. 342 today (1 Dec; the older stories predate the record and the research branch cannot be hashed here); a pull request may lower it (by stamping a place), never raise it. A new place made by jobs/addplace.py always has its record, so a new place without one fails the gate.
@@ -211,6 +212,9 @@ class PlaceInputs:
         if len(nosrc) > STORY_SOURCE_LIMIT: errs.append('%d place(s) have a story and no source page, over the limit of %d (#1898): new stories get it from jobs/addplace.py and jobs/story_batch.py; older ones from data-updateplaces (storysrc), first %s' % (len(nosrc), STORY_SOURCE_LIMIT, ', '.join(nosrc[:5])))
         undated = sum(1 for pid, e in places(self.root) for x in (e.get('sources') or []) if not re.match(r'^\d{4}-\d{2}-\d{2}$', str(x.get('at') or '')))
         if undated > PLACE_SOURCE_UNDATED_LIMIT: errs.append('%d place source entries have no date, over the limit of %d (#1662): the job that writes an entry must set `at` (the day the page was read)' % (undated, PLACE_SOURCE_UNDATED_LIMIT))
+        import placetext; tun, tbad = placetext.counts(self.root)
+        if tbad: errs.append('%d auto-built place(s) have a wrong textFrom (#1941): see lib/placetext.py' % tbad)
+        if tun > PLACE_TEXT_UNSOURCED_LIMIT: errs.append('%d auto-built places have text and no textFrom, over the limit of %d (#1941): the job that writes the text sets it (jobs/autogen.py does)' % (tun, PLACE_TEXT_UNSOURCED_LIMIT))
         return errs, warns
 
 
