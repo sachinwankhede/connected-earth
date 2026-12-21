@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """jobs/deadlinks.py: find the real Wikipedia article of a place whose Wikipedia source link points at a page that does not exist (#1947, #1662).
-Those links were built by pasting the park name into an address (the old auto-build path), and the page they name does not exist (jobs/sourcedates.py recorded them as `unknown`). For each such place of main (pilot places are paused, #1443) this searches Wikipedia in the place's state the way jobs/wikinames.py does (a park-word title, a close name, within 80 km: `wikinames.choose`) and, when exactly that finds a page, writes the `updateplaces` line that gives the place the real article: the Wikipedia source entry (title, address, the day and revision read) and `imgwiki`. A place with no close match is left as it is and listed in the report; the name never changes.
+Those links were built by pasting the park name into an address (the old auto-build path), and the page they name does not exist (jobs/sourcedates.py recorded them as `unknown`). For each such place of main (pilot places are paused, #1443) this searches Wikipedia in the place's state the way jobs/wikinames.py does (a park-word title, a close name, within 80 km: `wikinames.choose`) and, when exactly that finds a page, writes the `updateplaces` line that gives the place the real article: the Wikipedia source entry (title, address, the day and revision read) and `imgwiki`. A place with no close match loses the dead entry when it keeps another source (a link to a page that does not exist is a false citation), else it is left as it is; either way it is listed in the report. The name never changes.
 Needs Wikipedia (read-only, through lib/wm.py): runs in a GitHub job. Usage: deadlinks.py --out lines.json --report report.md [--max 60] [--pilot]"""
 import argparse, datetime, glob, json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
@@ -30,7 +30,12 @@ def lines(root, today, get, lookup, choose, revision_of, speciessource, wurl, ba
         place = str(p.get('place') or ''); state = place[:-5] if place.endswith(', USA') else None
         if not state: rep.append((p['id'], 'not a US place: left as it is')); continue
         pg, note = choose(p['name'], state, p['lat'], p['lon'], lookup(p['name'], state))
-        if not pg: rep.append((p['id'], note)); continue
+        if not pg:
+            keep = [x for j, x in enumerate(p['sources']) if j not in {i for i, _ in dead}]
+            if keep:   # a dead link is a false citation (#1947): with no real article it goes, and the place keeps its other sources
+                out.append({'id': p['id'], 'set': {'sources': keep}}); rep.append((p['id'], 'REMOVED the dead link %s (%s)' % ('; '.join(t for _, t in dead), note)))
+            else: rep.append((p['id'], note + ' (no other source: left as it is)'))
+            continue
         rev = revision_of(get, pg['title'])
         if not rev: rep.append((p['id'], 'found %r but Wikipedia gave no revision' % pg['title'])); continue
         srcs = [dict(s) for s in p['sources']]

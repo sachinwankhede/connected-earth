@@ -21,10 +21,12 @@ class DeadLinks(unittest.TestCase):
         pm = speciessource.page_missing
         sp = type('S', (), {'page_missing': staticmethod(lambda g, t: True)})
         out, rep = deadlinks.lines(d, '2026-12-21', get, pages, lambda cur, st, la, lo, pgs: wikinames.choose(cur, st, la, lo, pgs) if pgs else (None, 'no close match'), rev, sp, wikinames.wurl, wikinames.base)
-        self.assertEqual([x['id'] for x in out], ['a'])                                   # only the place with a close article; b has none, c is not US, p is pilot, d is dated
+        self.assertEqual([x['id'] for x in out], ['a', 'b'])                                   # a gets the article, b loses its dead link; c is not US, p is pilot, d is dated
         s = out[0]['set']; self.assertEqual(s['imgwiki'], 'Sunapee State Park (New Hampshire)')
         self.assertEqual(s['sources'][0], {'title': 'Wikipedia: Sunapee State Park', 'url': 'https://en.wikipedia.org/wiki/Sunapee_State_Park_(New_Hampshire)', 'at': '2026-12-21', 'rev': 55})
         self.assertEqual(s['sources'][1]['title'], 'GBIF')                                  # the other entries stay as they were
+        self.assertEqual([x['title'] for x in out[1]['set']['sources']], ['GBIF'])          # b has no close article: the dead entry is removed, GBIF stays
+        self.assertTrue(any(r[0] == 'b' and r[1].startswith('REMOVED') for r in rep))
         self.assertEqual({r[0] for r in rep}, {'a', 'b', 'c'})
 
 if __name__ == '__main__': unittest.main()
