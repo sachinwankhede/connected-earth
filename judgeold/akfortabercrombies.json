@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in an appropriate tone for children.",
+ "story": "Fort Abercrombie State Historical Park is a 182-acre forest established in 1969 on Kodiak Island, Alaska. It features spruce forests, bluffs overlooking the ocean, meadows, and historical World War II fortifications.",
+ "matters": "The park preserves historical World War II fortifications and natural scenery on Kodiak Island.",
+ "page": "Fort Abercrombie State Historical Park",
+ "id": "akfortabercrombies",
+ "name": "Fort Abercrombie State Historical Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 691,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 728,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 691
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T12:13:06+00:00"
+}

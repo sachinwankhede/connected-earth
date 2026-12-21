@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and use language appropriate for children.",
+ "story": "Daisy State Park is a 276-acre Arkansas state park located in Pike County in the United States. It sits at the foothills of the Ouachita Mountains and features Lake Greeson, which is a 7,000-acre fishing lake constructed in 1950.",
+ "matters": "The park is surrounded by timberlands and is located near the Ouachita National Forest.",
+ "page": "Daisy State Park",
+ "id": "ardaisy",
+ "name": "Daisy State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 456,
+  "candidatesTokenCount": 34,
+  "totalTokenCount": 490,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 456
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T12:17:38+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "Lake Catherine State Park is a 2,180-acre public recreation area located in Arkansas, USA, on the south shore of Lake Catherine. Built in the 1930s by the Civilian Conservation Corps, it features historic rustic cabins and a nature cabin with exhibits.",
+ "matters": "The park provides a public recreation area and a nature cabin that houses exhibits on the natural environment of the park.",
+ "page": "Lake Catherine State Park",
+ "id": "arlakecatherine",
+ "name": "Lake Catherine State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 864,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 901,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 864
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T12:17:57+00:00"
+}

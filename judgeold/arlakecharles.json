@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the source material and are written in an appropriate tone for children.",
+ "story": "Lake Charles State Park is situated in The Ozarks along the Black River in Arkansas in the United States. It features the artificial Lake Charles, which was built to control flooding and preserve the watershed, and was dedicated in 1967.",
+ "matters": "The park helps supply fresh water to the Shirey Bay Rainey Brake Wildlife Management Area during hot summer months and benefits fish and wildlife development.",
+ "page": "Lake Charles State Park",
+ "id": "arlakecharles",
+ "name": "Lake Charles State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 805,
+  "candidatesTokenCount": 33,
+  "totalTokenCount": 838,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 805
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T12:18:13+00:00"
+}

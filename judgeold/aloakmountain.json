@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information in the source text and are written in a tone appropriate for children.",
+ "story": "Oak Mountain State Park is a public recreation area located in Alabama, USA, and is the state's largest state park at 9,940 acres. It features three fishing lakes, hiking trails, and the Treetop Nature Trail where owls and turkey vultures can be viewed.",
+ "matters": "The park is home to the Alabama Wildlife Center, which is the oldest and largest wildlife rehabilitation and education center in the state and treats injured or orphaned native birds.",
+ "page": "Oak Mountain State Park",
+ "id": "aloakmountain",
+ "name": "Oak Mountain State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1803,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1848,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1803
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T12:16:51+00:00"
+}

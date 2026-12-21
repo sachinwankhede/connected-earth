@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and use language appropriate for children.",
+ "story": "Joe Wheeler State Park is a forest located in northwest Alabama on Wheeler Lake, an impoundment of the Tennessee River. Established in 1949, the park contains 2,550 acres of land and adjoins Wheeler Dam.",
+ "matters": "The park provides a public recreation area and features a 2.5-mile loop trail for hiking and biking.",
+ "page": "Joe Wheeler State Park",
+ "id": "aljoewheeler",
+ "name": "Joe Wheeler State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 606,
+  "candidatesTokenCount": 34,
+  "totalTokenCount": 640,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 606
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T12:15:32+00:00"
+}

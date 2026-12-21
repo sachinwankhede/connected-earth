@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "Lake Lurleen State Park is a publicly owned recreation area located in Alabama, USA. The park covers 1,625 acres, which include a 250-acre lake and a 23-mile trail system.",
+ "matters": "The park is operated by the Alabama Department of Conservation and Natural Resources and offers a 23-mile system of trails for hiking and mountain biking that encircles the lake.",
+ "page": "Lake Lurleen State Park",
+ "id": "allakelurleen",
+ "name": "Lake Lurleen State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 679,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 716,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 679
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T12:16:03+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "Crowley's Ridge State Park is a forest park covering 291 acres in Greene County, Arkansas in the United States atop Crowley's Ridge. Located on the former homesite of pioneer Benjamin Crowley, it became a state park in 1933.",
+ "matters": "The park contains many excellent examples of the work done by the Civilian Conservation Corps in the 1930s and is bisected by Crowley's Ridge Parkway.",
+ "page": "Crowley's Ridge State Park",
+ "id": "arcrowleysridge",
+ "name": "Crowley's Ridge State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 737,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 774,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 737
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T12:17:22+00:00"
+}

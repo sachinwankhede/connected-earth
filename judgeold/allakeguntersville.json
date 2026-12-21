@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "Lake Guntersville State Park occupies 5,909 acres in Alabama, USA, on the eastern shore of Guntersville Lake. The public recreation area opened in 1974. It is known for its bald eagle population and hosts an annual wildlife education event.",
+ "matters": "The park shelters a bald eagle population and features 36 miles of National Recreation Trail-designated trails for hiking, mountain biking, and horseback riding.",
+ "page": "Lake Guntersville State Park",
+ "id": "allakeguntersville",
+ "name": "Lake Guntersville State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 831,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 868,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 831
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T12:15:47+00:00"
+}
