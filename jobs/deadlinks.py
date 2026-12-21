@@ -18,33 +18,60 @@ def dead_sources(place, get, speciessource):
 
 LIST_TITLE = re.compile(r'^Wikipedia:\s*(List|Lists|Index|Outline) of\b', re.I)
 
-def list_sources(place):
-    """The indexes of the Wikipedia source entries of `place` whose page is a list ("List of Missouri state parks"), which says nothing about the place itself (#1982)."""
-    return [i for i, s in enumerate(place.get('sources') or []) if LIST_TITLE.match(str(s.get('title') or ''))]
+def wiki_title(entry):
+    """The article a Wikipedia source entry points at, read from its address ("https://en.wikipedia.org/wiki/Hawn_State_Park" gives "Hawn State Park"; the entry title drops a bracket like "(Idaho)", so it cannot tell two articles apart), else ''."""
+    import urllib.parse
+    e = entry or {}
+    if not str(e.get('title') or '').startswith('Wikipedia:'): return ''
+    u = str(e.get('url') or '')
+    if '/wiki/' in u: return urllib.parse.unquote(u.split('/wiki/', 1)[1].split('#')[0]).replace('_', ' ')
+    return str(e['title']).split(':', 1)[1].strip()
 
-def fix_list(place, get, revision_of, speciessource, wurl, base, today):
+def disambiguation(get, titles):
+    """The titles (as asked) that Wikipedia says are disambiguation pages, not articles (#2003): 50 a call, redirects followed. A title the web does not answer is not listed."""
+    import urllib.parse
+    out = set(); ts = sorted({t for t in titles if t})
+    for i in range(0, len(ts), 50):
+        b = ts[i:i + 50]
+        d = get('https://en.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=pageprops&ppprop=disambiguation&titles=' + urllib.parse.quote('|'.join(b)))
+        q = (d or {}).get('query') or {}; redir = {}
+        for k in ('normalized', 'redirects'):
+            for r in q.get(k, []): redir[r['from']] = r['to']
+        dis = {p.get('title') for p in (q.get('pages') or {}).values() if 'disambiguation' in (p.get('pageprops') or {})}
+        for x in b:
+            y = x
+            for _ in range(5):
+                if y in redir: y = redir[y]
+            if y in dis: out.add(x)
+    return out
+
+def list_sources(place, disamb=()):
+    """The indexes of the Wikipedia source entries of `place` whose page is a list ("List of Missouri state parks", #1982) or a disambiguation page ("Harriman State Park may refer to", #2003), which say nothing about the place itself."""
+    return [i for i, s in enumerate(place.get('sources') or []) if LIST_TITLE.match(str(s.get('title') or '')) or (wiki_title(s) and wiki_title(s) in disamb)]
+
+def fix_list(place, get, revision_of, speciessource, wurl, base, today, disamb=()):
     """-> (changes {'sources': [...]} or None, report text) for a place whose source is a list page: the place's own article (`imgwiki`, when Wikipedia has it and it is not itself a list) takes the entry's place with the revision and day read; with no such article the entry goes when the place keeps another source."""
-    bad = set(list_sources(place)); srcs = place.get('sources') or []; keep = [dict(s) for j, s in enumerate(srcs) if j not in bad]
+    bad = set(list_sources(place, disamb)); srcs = place.get('sources') or []; keep = [dict(s) for j, s in enumerate(srcs) if j not in bad]
     t = str(place.get('imgwiki') or '')
-    rev = revision_of(get, t) if t and not LIST_TITLE.match('Wikipedia: ' + t) else None
+    rev = revision_of(get, t) if t and not LIST_TITLE.match('Wikipedia: ' + t) and t not in disamb else None
     if rev:
         own = [s for s in keep if str(s.get('title') or '') == 'Wikipedia: ' + base(t)]
         if not own: keep.insert(min(bad), {'title': 'Wikipedia: ' + base(t), 'url': wurl(t), 'at': today, 'rev': rev})
-        return {'sources': keep}, 'list page replaced by its own article %r' % t
-    if any(not LIST_TITLE.match(str(s.get('title') or '')) for s in srcs):
-        return {'sources': keep}, 'list page REMOVED (no article of its own found; other sources kept)'
-    return None, 'list page left (no own article and no other source)'
+        return {'sources': keep}, 'list or disambiguation page replaced by its own article %r' % t
+    if any(j not in bad for j in range(len(srcs))):
+        return {'sources': keep}, 'list or disambiguation page REMOVED (no article of its own found; other sources kept)'
+    return None, 'list or disambiguation page left (no own article and no other source)'
 
-def lines(root, today, get, lookup, choose, revision_of, speciessource, wurl, base, limit=60, pilot=False):
+def lines(root, today, get, lookup, choose, revision_of, speciessource, wurl, base, limit=60, pilot=False, disamb=()):
     """-> ([updateplaces lines], [report rows]). A place with no close match is only reported."""
     out, rep = [], []
     for f in sorted(glob.glob(os.path.join(root, 'data', 'places', '*.json'))):
         if os.path.basename(f) in ('links.json', 'order.json', 'species.json', 'bounds.json'): continue
         p = json.load(open(f, encoding='utf-8'))
         if (p.get('stage') == 'pilot') != bool(pilot): continue
-        if list_sources(p):   # #1982: a list page is not the place's source; fixed first, a dead link is looked at on a later run
+        if list_sources(p, disamb):   # #1982, #2003: a list or disambiguation page is not the place's source; fixed first, a dead link is looked at on a later run
             if len(out) + len(rep) >= limit: break
-            ch, note = fix_list(p, get, revision_of, speciessource, wurl, base, today)
+            ch, note = fix_list(p, get, revision_of, speciessource, wurl, base, today, disamb)
             if ch: out.append({'id': p['id'], 'set': ch})
             rep.append((p['id'], note)); continue
         if not any(str(s.get('title') or '').startswith('Wikipedia:') and s.get('at') == 'unknown' for s in p.get('sources') or []): continue
@@ -71,7 +98,14 @@ if __name__ == '__main__':
     a = argparse.ArgumentParser(); a.add_argument('--out', required=True); a.add_argument('--report', required=True); a.add_argument('--max', type=int, default=60); a.add_argument('--pilot', action='store_true'); a = a.parse_args()
     import wm, speciessource, wikinames
     wikinames.wm = wm
-    ls, rep = lines(ROOT, datetime.date.today().isoformat(), wm.get, wikinames.lookup, wikinames.choose, speciessource.revision_of, speciessource, wikinames.wurl, wikinames.base, a.max, a.pilot)
+    ts = set()   # every Wikipedia source title and picture article of this stage, asked once for disambiguation pages (#2003)
+    for f in glob.glob(os.path.join(ROOT, 'data', 'places', '*.json')):
+        if os.path.basename(f) in ('links.json', 'order.json', 'species.json', 'bounds.json'): continue
+        p = json.load(open(f, encoding='utf-8'))
+        if isinstance(p, dict) and (p.get('stage') == 'pilot') == bool(a.pilot):
+            ts.update(wiki_title(x) for x in p.get('sources') or []); ts.add(str(p.get('imgwiki') or ''))
+    disamb = disambiguation(wm.get, ts); print('%d Wikipedia titles are disambiguation pages' % len(disamb))
+    ls, rep = lines(ROOT, datetime.date.today().isoformat(), wm.get, wikinames.lookup, wikinames.choose, speciessource.revision_of, speciessource, wikinames.wurl, wikinames.base, a.max, a.pilot, disamb)
     json.dump(ls, open(a.out, 'w'))
     open(a.report, 'w').write('# Dead Wikipedia links: %d places given a real article, %d left\n\n| Place | Result |\n|---|---|\n' % (len(ls), len(rep) - len(ls)) + '\n'.join('| %s | %s |' % r for r in rep) + '\n')
     print('%d places given a real article, %d left as they are' % (len(ls), len(rep) - len(ls)))

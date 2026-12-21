@@ -57,4 +57,30 @@ class ListSources(unittest.TestCase):   # #1982: a place that cites "List of ...
         out, rep = deadlinks.lines(d, '2026-12-21', None, None, None, lambda g, t: 9, None, wikinames.wurl, wikinames.base)
         self.assertEqual([x['id'] for x in out], ['mohawn']); self.assertEqual(len(rep), 1)
 
+class DisambiguationSources(unittest.TestCase):   # #2003: a place that cites a disambiguation page as its Wikipedia source
+    DIS = {'title': 'Wikipedia: Harriman State Park', 'url': 'https://en.wikipedia.org/wiki/Harriman_State_Park', 'at': '2026-12-20'}
+    GBIF = {'title': 'GBIF: species occurrence records', 'url': 'https://www.gbif.org', 'at': 'unknown'}
+    def place(self, **k): return dict({'id': 'idharriman', 'name': 'Harriman State Park', 'imgwiki': 'Harriman State Park (Idaho)', 'sources': [dict(self.DIS), dict(self.GBIF)]}, **k)
+
+    def test_the_web_answer_names_the_disambiguation_titles_and_follows_redirects(self):
+        q = {'normalized': [{'from': 'a b', 'to': 'A b'}], 'redirects': [{'from': 'Old', 'to': 'Harriman State Park'}], 'pages': {'1': {'title': 'Harriman State Park', 'pageprops': {'disambiguation': ''}}, '2': {'title': 'Real Park'}, '3': {'title': 'A b'}}}
+        got = deadlinks.disambiguation(lambda u: {'query': q}, ['Old', 'Real Park', 'Harriman State Park', 'a b', ''])
+        self.assertEqual(got, {'Old', 'Harriman State Park'})
+        self.assertEqual(deadlinks.disambiguation(lambda u: None, ['X']), set())   # no answer: nothing is listed
+
+    def test_the_own_article_replaces_the_disambiguation_page(self):
+        ch, note = deadlinks.fix_list(self.place(), None, lambda g, t: 31, None, wikinames.wurl, wikinames.base, '2026-12-21', {'Harriman State Park'})
+        self.assertEqual(ch['sources'][0], {'title': 'Wikipedia: Harriman State Park', 'url': 'https://en.wikipedia.org/wiki/Harriman_State_Park_(Idaho)', 'at': '2026-12-21', 'rev': 31}); self.assertEqual(len(ch['sources']), 2)
+
+    def test_an_article_that_is_itself_a_disambiguation_page_is_no_article_and_the_entry_goes(self):
+        ch, note = deadlinks.fix_list(self.place(imgwiki='Harriman State Park'), None, lambda g, t: 31, None, wikinames.wurl, wikinames.base, '2026-12-21', {'Harriman State Park'})
+        self.assertEqual([x['title'] for x in ch['sources']], [self.GBIF['title']]); self.assertIn('REMOVED', note)
+
+    def test_without_the_web_answer_a_place_is_not_touched(self):
+        self.assertEqual(deadlinks.list_sources(self.place()), [])
+        self.assertEqual(deadlinks.list_sources(self.place(), {'Harriman State Park'}), [0])
+        fixed = self.place(sources=[{'title': 'Wikipedia: Harriman State Park', 'url': 'https://en.wikipedia.org/wiki/Harriman_State_Park_(Idaho)', 'at': '2026-12-21', 'rev': 31}])
+        self.assertEqual(deadlinks.list_sources(fixed, {'Harriman State Park'}), [])   # the repaired entry has the same title but points at the article, so it is not flagged again
+
+
 if __name__ == '__main__': unittest.main()
