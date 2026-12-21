@@ -1,6 +1,6 @@
 {
  "latin": "Corylus americana",
- "name": "American Hazelnut",
+ "name": "American Hazel",
  "tl": 1,
  "wiki": "Corylus americana",
  "ic": "aspen",
@@ -32,10 +32,6 @@
   "c": "LC",
   "q": "Q468659",
   "at": "2026-12-18"
- },
- "nameFrom": {
-  "src": "wikipedia-redirect",
-  "at": "2026-12-19"
  },
  "tlFrom": {
   "rule": "plant",
