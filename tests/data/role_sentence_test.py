@@ -26,6 +26,10 @@ class RoleSentence(unittest.TestCase):
         self.assertEqual(out[1]['desc'], 'Valley oak (Quercus): a plant that turns sunlight into food.')   # no count: no count in the sentence
         self.assertNotIn('rc', out[0]); self.assertNotIn('descFrom', out[0])   # the app receives the sentence, not the parts
 
+    def test_a_row_that_still_stores_its_text_is_not_rebuilt(self):   # until the data job drops the stored sentences, the stored text is shown as it is
+        tab = {'oak': {'sid': 'ab12', 'latin': 'Quercus', 'name': 'Oak', 'tl': 1, 'wiki': 'Quercus', 'ic': 'x', 'sk': 'taxon', 'desc': 'Oak (Quercus): a plant that turns sunlight into food. Recorded 1 times near the park in GBIF.', 'descFrom': {'rule': 'role-v1', 'at': '2026-12-21'}}}
+        self.assertEqual(species.join({'id': 'p', 'nodes': [{'id': 'oak', 'sp': 'ab12', 'xh': 0.5}]}, tab)['nodes'][0]['desc'], tab['oak']['desc'])
+
     def test_a_legacy_row_and_a_node_that_stores_its_own_text_are_untouched(self):
         tab = {'oak': {'sid': 'ab12', 'latin': 'Quercus', 'name': 'Oak', 'tl': 1, 'wiki': 'Quercus', 'ic': 'x', 'sk': 'taxon', 'desc': 'A tree.', 'descFrom': {'rule': 'legacy'}}}
         self.assertEqual(species.join({'id': 'p', 'nodes': [{'id': 'oak', 'sp': 'ab12', 'xh': 0.5, 'rc': 3}]}, tab)['nodes'][0]['desc'], 'A tree.')

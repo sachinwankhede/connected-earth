@@ -99,7 +99,7 @@ def join(eco, tab):
         full = {**(base or {}), **{k: v for k, v in n.items() if k not in ('sp', 'no')}}
         for f in n.get('no', []): full.pop(f, None)
         full.pop('rc', None)   # #1921: the count is only for the sentence below
-        if base is not None and (by_sid[n['sp']].get('descFrom') or {}).get('rule') == 'role-v1' and 'desc' not in n:   # a role-v1 row stores no sentence: it is built from the row and the node count
+        if base is not None and (by_sid[n['sp']].get('descFrom') or {}).get('rule') == 'role-v1' and 'desc' not in full:   # a role-v1 row stores no sentence: it is built from the row and the node count
             import roledesc; built = roledesc.sentence(full.get('name'), full.get('latin'), full.get('tl'), n.get('rc'))
             if built: full['desc'] = built
         if base is not None and 'cat' not in full and full.get('latin'): full['sid'] = n['sp']   # #1013: a species node keeps the id of its row, so the build never works one out from the name (a node with a category is a resource and has a concept id, nid, instead; a node with no Latin name, like Himalaya's lichens, is not a species page and gets none; a place can drop the row's `cat` with `no`, as Togo does for its termites)
