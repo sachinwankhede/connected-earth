@@ -62,6 +62,18 @@ def fix_list(place, get, revision_of, speciessource, wurl, base, today, disamb=(
         return {'sources': keep}, 'list or disambiguation page REMOVED (no article of its own found; other sources kept)'
     return None, 'list or disambiguation page left (no own article and no other source)'
 
+def find_missing(place, get, lookup, choose, revision_of, wurl, base, today):
+    """-> (changes {'sources': [...], 'imgwiki': title} or None, report text) for a place that has no Wikipedia source at all (#2003, #1969): its own article is looked up the way a dead link is (the park-word title, a close name, the place's state, within 80 km). Nothing is added unless that finds exactly one article that is not a disambiguation page and Wikipedia gives its revision."""
+    place_s = str(place.get('place') or ''); state = place_s[:-5] if place_s.endswith(', USA') else None
+    if not state: return None, 'not a US place: left as it is'
+    pg, note = choose(place['name'], state, place['lat'], place['lon'], lookup(place['name'], state))
+    if not pg: return None, note + ' (no Wikipedia source and no close article)'
+    if disambiguation(get, [pg['title']]): return None, 'found %r but it is a disambiguation page' % pg['title']
+    rev = revision_of(get, pg['title'])
+    if not rev: return None, 'found %r but Wikipedia gave no revision' % pg['title']
+    srcs = [dict(x) for x in place.get('sources') or []]; srcs.insert(0, {'title': 'Wikipedia: ' + base(pg['title']), 'url': wurl(pg['title']), 'at': today, 'rev': rev})
+    return {'sources': srcs, 'imgwiki': pg['title']}, 'no Wikipedia source: now %r (%s)' % (pg['title'], note or 'close name, same state, within 80 km')
+
 def lines(root, today, get, lookup, choose, revision_of, speciessource, wurl, base, limit=60, pilot=False, disamb=()):
     """-> ([updateplaces lines], [report rows]). A place with no close match is only reported."""
     out, rep = [], []
@@ -72,6 +84,11 @@ def lines(root, today, get, lookup, choose, revision_of, speciessource, wurl, ba
         if list_sources(p, disamb):   # #1982, #2003: a list or disambiguation page is not the place's source; fixed first, a dead link is looked at on a later run
             if len(out) + len(rep) >= limit: break
             ch, note = fix_list(p, get, revision_of, speciessource, wurl, base, today, disamb)
+            if ch: out.append({'id': p['id'], 'set': ch})
+            rep.append((p['id'], note)); continue
+        if not any(str(s.get('title') or '').startswith('Wikipedia:') for s in p.get('sources') or []):   # #2003: no Wikipedia source at all: look for the place's own article
+            if len(out) + len(rep) >= limit: break
+            ch, note = find_missing(p, get, lookup, choose, revision_of, wurl, base, today)
             if ch: out.append({'id': p['id'], 'set': ch})
             rep.append((p['id'], note)); continue
         if not any(str(s.get('title') or '').startswith('Wikipedia:') and s.get('at') == 'unknown' for s in p.get('sources') or []): continue
