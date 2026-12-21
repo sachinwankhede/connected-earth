@@ -21,10 +21,12 @@ class OldStories(unittest.TestCase):
         os.makedirs(os.path.join(self.d, *place_inputs.DIR), exist_ok=True)
         json.dump({'story': {'at': '2026-12-01', 'writer': 'w', 'judge': 'j'}}, open(os.path.join(self.d, *place_inputs.DIR, 'recorded.json'), 'w'))
         json.dump({'id': 'recorded', 'name': 'r', 'nodes': [], 'story': 's', 'matters': 'm', 'sources': [{'title': 'W', 'url': 'https://en.wikipedia.org/wiki/Good_Park', 'at': '2026-12-01'}]}, open(os.path.join(self.d, 'data', 'places', 'recorded.json'), 'w'))
+        json.dump({'story': {'from': {'src': 'https://en.wikipedia.org/wiki/Good_Park', 'at': '2026-12-01'}}}, open(os.path.join(self.d, *place_inputs.DIR, 'fromonly.json'), 'w'))   # a record with only the source page still counts as no record
+        json.dump({'id': 'fromonly', 'name': 'f', 'nodes': [], 'story': 's', 'matters': 'm', 'sources': []}, open(os.path.join(self.d, 'data', 'places', 'fromonly.json'), 'w'))
         out = tempfile.mkdtemp(); done, left = oldstories.gather(self.d, out, get)
-        self.assertEqual(done, ['a'])                                   # not pilot, not without a story, not already recorded
+        self.assertEqual(sorted(done), ['a', 'fromonly'])                                   # not pilot, not without a story, not already recorded
         self.assertEqual(sorted(x[0] for x in left), ['nopage', 'undated'])
         its = ai_task.JudgeOld().items(out, tempfile.mkdtemp(), False)
-        self.assertEqual([i.id for i in its], ['a']); self.assertIn('SOURCE TEXT:\nPark text.', its[0].text)
+        self.assertEqual([i.id for i in its], ['a', 'fromonly']); self.assertIn('SOURCE TEXT:\nPark text.', its[0].text)
 
 if __name__ == '__main__': unittest.main()

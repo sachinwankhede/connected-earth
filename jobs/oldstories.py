@@ -6,18 +6,24 @@ import json, os, sys, urllib.parse
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 for d in ('lib', 'build', 'jobs'): sys.path.insert(0, os.path.join(ROOT, d))
 
-def wiki_title(place):
-    """The title of the place's Wikipedia source page, or None."""
+def wiki_title(place, st=None):
+    """The title of the story's own source page (its record `from`), else the place's first dated Wikipedia source page, or None."""
+    u = str(((st or {}).get('from') or {}).get('src') or '')
+    if u.startswith('https://en.wikipedia.org/wiki/'): return urllib.parse.unquote(u.split('/wiki/', 1)[1].split('#')[0]).replace('_', ' ')
     for s in place.get('sources') or []:
         u = str(s.get('url') or '')
         if u.startswith('https://en.wikipedia.org/wiki/') and s.get('at') != 'unknown': return urllib.parse.unquote(u.split('/wiki/', 1)[1].split('#')[0]).replace('_', ' ')
     return None
 
 def todo(root):
-    """-> [(id, place)] main places with a story and matters and no story record, in file order."""
+    """-> [(id, place, story record)] main places with a story and matters and no story record, in file order."""
     import place_inputs
     recs = place_inputs.PlaceInputs(root).recs
-    return [(pid, e) for pid, e in place_inputs.places(root) if e.get('stage') != 'pilot' and e.get('story') and e.get('matters') and not (recs.get(pid) or {}).get('story')]
+    out = []
+    for pid, e in place_inputs.places(root):
+        st = (recs.get(pid) or {}).get('story')
+        if e.get('stage') != 'pilot' and e.get('story') and e.get('matters') and (not st or set(st) == {'from'}): out.append((pid, e, st))   # a record with only the source page still has no record of how it was made (the P6 rule of lib/place_inputs.py)
+    return out
 
 def page_text(get, title):
     d = get('https://en.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=extracts&explaintext=1&titles=' + urllib.parse.quote(title))
@@ -29,10 +35,10 @@ def gather(root, out, get, cap=50):
     """Writes the files; -> (written ids, [(id, why left out)])."""
     os.makedirs(os.path.join(out, 'stories'), exist_ok=True); os.makedirs(os.path.join(out, 'research'), exist_ok=True)
     done, left = [], []
-    for pid, e in todo(root):
+    for pid, e, st in todo(root):
         if len(done) >= cap: break
         if os.path.exists(os.path.join(out, 'stories', pid + '.json')): continue
-        t = wiki_title(e)
+        t = wiki_title(e, st)
         if not t: left.append((pid, 'no dated Wikipedia source page')); continue
         txt = page_text(get, t)
         if not txt: left.append((pid, 'the page %r could not be read' % t)); continue
