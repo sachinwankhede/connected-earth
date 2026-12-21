@@ -10,7 +10,7 @@ permissions:
   contents: write
   pull-requests: write
   actions: write   # to start the checks on the new branch (a pull request opened with GITHUB_TOKEN does not start them)
-concurrency: data-photos
+concurrency: data-journeys   # #1937: journey files and the journey ledger only; species rows and pictures stay in data-photos
 jobs:
   run:
     runs-on: ubuntu-latest
