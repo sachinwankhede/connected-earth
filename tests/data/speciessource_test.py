@@ -37,6 +37,15 @@ class T(unittest.TestCase):
         r = tree({'A': 'x', 'B': '', 'C': 'z'}, {'C': {'rev': 5, 'at': 'd'}}, {})
         self.assertEqual(ss.counts(r)[0], 1)   # only A: B is empty, C has its revision
 
+    def test_a_role_v1_row_must_not_store_its_sentence(self):   # #1921 step 3
+        r = tree({}, {}, {})
+        import json, os
+        d = os.path.join(r, 'data', 'species', 'rows', 'zz'); os.makedirs(d, exist_ok=True)
+        row = {'sid': 'zz99', 'latin': 'Zus zus', 'name': 'Zus', 'tl': 1, 'wiki': 'Zus', 'ic': 'x', 'sk': 'taxon', 'desc': 'Zus (Zus zus): a plant that turns sunlight into food. Recorded 3 times near the park in GBIF.', 'descFrom': {'rule': 'role-v1', 'at': '2026-12-21'}}
+        json.dump(row, open(os.path.join(d, 'zz99.json'), 'w'))
+        self.assertEqual(ss.desc_stored_role(r), 1); self.assertTrue(any('store their description' in e for e in ss.check(r)))
+        del row['desc']; json.dump(row, open(os.path.join(d, 'zz99.json'), 'w')); self.assertEqual(ss.desc_stored_role(r), 0)
+
 if __name__ == '__main__': unittest.main()
 
 
