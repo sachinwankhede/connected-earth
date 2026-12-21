@@ -1,6 +1,6 @@
 {
  "latin": "Helianthus × laetiflorus",
- "name": "Helianthus × laetiflorus",
+ "name": "Cheerful sunflower",
  "tl": 1,
  "wiki": "Helianthus laetiflorus",
  "ic": "aspen",
@@ -33,8 +33,9 @@
   "at": "2026-12-19"
  },
  "nameFrom": {
-  "src": "wikipedia-title",
-  "at": "2026-12-19"
+  "src": "wikidata",
+  "id": "Q5704900",
+  "at": "2026-12-17"
  },
  "tlFrom": {
   "rule": "plant",
