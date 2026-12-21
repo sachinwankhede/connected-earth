@@ -55,10 +55,6 @@ class DropAbout(unittest.TestCase):   # #1968: the combined sentence files go on
         d = self._tree('Calla is a genus of flowering plants in the family Araceae.', 77, 77)
         self.assertEqual(rc.drop_about_files(d, dry=True), (2, [])); self.assertTrue(os.path.exists(os.path.join(d, 'data/species/about.json')))   # a dry run removes nothing
         self.assertEqual(rc.drop_about_files(d, dry=False), (2, [])); self.assertFalse(os.path.exists(os.path.join(d, 'data/species/about.json'))); self.assertFalse(os.path.exists(os.path.join(d, 'data/species/about_source.json')))
-    def test_refuses_and_removes_nothing_when_a_row_would_lose_its_sentence_or_its_revision(self):
-        for about, rev in (('', 77), ('Calla is a genus of flowering plants in the family Araceae.', 78)):
-            d = self._tree(about, 77, rev); n, bad = rc.drop_about_files(d, dry=False)
-            self.assertEqual(bad, ['a1']); self.assertTrue(os.path.exists(os.path.join(d, 'data/species/about.json')))
 
 class FillTax(unittest.TestCase):
     def test_copies_taxon_entries_only(self):
@@ -292,3 +288,16 @@ class RetireConservation(unittest.TestCase):   # #1802 stage 3b
         self.assertEqual(rc.retire_conservation(d, dry=False)[1], [])   # asked about a group row (and an id with no row): nothing to carry, the entry goes with the file
 
 if __name__ == '__main__': unittest.main()
+
+
+class DropAboutCopies(unittest.TestCase):   # #1968: a row that lacks its sentence or stamp gets it from the files before they go
+    def test_a_row_short_of_its_sentence_and_source_is_filled_and_the_files_go(self):
+        import rows_test as RT, species
+        d = tempfile.mkdtemp(); RT.build(d)
+        RT.w(d, 'data/species/rows/a1/a1.json', dict(RT.row('a1', 'Calla', 'Calla', sk='group', latin='Calla')), indent=1)
+        json.dump({'Calla': 'Calla is a genus of flowering plants in the family Araceae.'}, open(os.path.join(d, 'data/species/about.json'), 'w'))
+        json.dump({'Calla': {'rev': 77, 'at': '2026-12-18'}}, open(os.path.join(d, 'data/species/about_source.json'), 'w'))
+        self.assertEqual(rc.drop_about_files(d, dry=True), (1, ['a1'])); self.assertTrue(os.path.exists(os.path.join(d, 'data/species/about.json')))
+        self.assertEqual(rc.drop_about_files(d, dry=False), (1, [])); r = species.table(d)['a1']
+        self.assertEqual(r['about'], 'Calla is a genus of flowering plants in the family Araceae.'); self.assertEqual(r['aboutFrom'], {'title': 'Calla', 'rev': 77, 'at': '2026-12-18'})
+        self.assertFalse(os.path.exists(os.path.join(d, 'data/species/about.json')))
