@@ -123,7 +123,7 @@ class AcquireTests(unittest.TestCase):
         self.assertEqual(files(), before, 'aa has a picture and bb is held: nothing is offered, nothing is written')
         # a run that only notes a ledger date rewrites the lists in the same layout: the picture lists stay byte-identical
         self.w = self.fresh(); self.run_([strategy('commons', miss={'bb'})], [unit('bb')], again=True); after = files()
-        for rel in ('photos/places/places.json', 'photos/places/missing.json', 'photos/places_large.json'):
+        for rel in [k[len(self.d) + 1:] for k in before if 'place-records' in k] + ['photos/places/missing.json']:   # one record per place (#2020)
             self.assertEqual(after[os.path.join(self.d, rel)], before[os.path.join(self.d, rel)], rel)
 
     def test_the_byte_cap_stops_the_run_and_what_was_kept_is_saved(self):
@@ -209,6 +209,35 @@ class LargeTests(unittest.TestCase):
         self.acq([], [unit('aa'), unit('bb')], lambda e: (None, 'Commons has no thumbnail for it'), only='large')   # inside the hold: nothing is offered, nothing is written
         self.assertEqual(self.files(), before)
         self.w = self.fresh(); self.acq([], [unit('aa'), unit('bb')], lambda e: (None, 'x'), only='large', dry=True); self.assertEqual(self.files(), before)
+
+class PlaceRecordsTests(unittest.TestCase):   # #2020: one file per place, no combined list
+    def rec(self, d, pid): return json.load(open(os.path.join(d, 'photos', 'place-records', pid[:2], pid + '.json')))
+
+    def test_a_commit_writes_one_file_per_place_and_a_job_rewrites_only_the_places_it_touched(self):
+        d = tempfile.mkdtemp(); w = pp.PlacePhotos(d); w.put('aa1', row('aa1'), jpeg()); w.put('bb1', row('bb1'), jpeg()); w.put_large('aa1', b'L'); w.commit()
+        self.assertEqual(sorted(self.rec(d, 'aa1')), ['large', 'pic']); self.assertEqual(sorted(self.rec(d, 'bb1')), ['pic'])
+        self.assertFalse(os.path.exists(os.path.join(d, 'photos', 'places', 'places.json')) or os.path.exists(os.path.join(d, 'photos', 'places_large.json')))
+        before = os.stat(os.path.join(d, 'photos', 'place-records', 'bb', 'bb1.json')).st_mtime_ns
+        w2 = pp.PlacePhotos(d); w2.put('cc1', row('cc1'), jpeg()); w2.commit()
+        self.assertEqual(os.stat(os.path.join(d, 'photos', 'place-records', 'bb', 'bb1.json')).st_mtime_ns, before)
+        self.assertEqual(sorted(pp.PlacePhotos(d).pics), ['aa1', 'bb1', 'cc1']); self.assertEqual(pp.PlacePhotos(d).check(), [])
+
+    def test_removing_a_picture_removes_its_record_and_the_shared_reader_sees_the_same_lists(self):
+        import place_pics
+        d = tempfile.mkdtemp(); w = pp.PlacePhotos(d); w.put('aa1', row('aa1'), jpeg()); w.put('bb1', row('bb1'), jpeg()); w.commit()
+        self.assertEqual(sorted(place_pics.load(d)['pics']), ['aa1', 'bb1']); self.assertTrue(place_pics.pictured(d, 'aa1'))
+        w.remove('aa1', 'nophoto'); w.commit()
+        self.assertFalse(os.path.exists(os.path.join(d, 'photos', 'place-records', 'aa', 'aa1.json'))); self.assertFalse(place_pics.pictured(d, 'aa1')); self.assertTrue(pp.PlacePhotos(d).is_missing('aa1'))
+
+    def test_the_old_combined_lists_are_read_and_the_first_live_run_moves_them_a_dry_run_does_not(self):   # the move of #2020
+        import place_pics
+        d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'photos', 'places'))
+        json.dump({'aa1': row('aa1'), 'bb1': row('bb1')}, open(os.path.join(d, 'photos', 'places', 'places.json'), 'w')); json.dump({'bb1': 'bb1.webp'}, open(os.path.join(d, 'photos', 'places_large.json'), 'w'))
+        old = place_pics.load(d); self.assertTrue(place_pics.pictured(d, 'zz', title='bb1'))   # the oldest shape: by title
+        self.assertFalse(pj.move_records(pp.PlacePhotos(d), d, True)); self.assertTrue(os.path.exists(os.path.join(d, 'photos', 'places', 'places.json')))
+        self.assertTrue(pj.move_records(pp.PlacePhotos(d), d, False)); self.assertEqual(place_pics.load(d), old)
+        self.assertEqual(self.rec(d, 'bb1'), {'pic': row('bb1'), 'large': 'bb1.webp'}); self.assertFalse(os.path.exists(os.path.join(d, 'photos', 'places', 'places.json')))
+        self.assertFalse(pj.move_records(pp.PlacePhotos(d), d, False))
 
 class StatsTests(unittest.TestCase):
     def test_stats_block_counts_and_the_file_is_written(self):

@@ -13,6 +13,7 @@ The place pictures are keyed by place id (migration #906, 15 Nov); each row carr
 import datetime, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import photo_registry as pr
+import place_pics as pp
 import contracts
 
 import author_clean as ac
@@ -97,10 +98,21 @@ def _write_json(path, obj, indent=0):
 class PlacePhotos(CreditRepair):
     def __init__(self, root='.'):
         self.root = root; p = lambda parts: os.path.join(root, *parts)
-        self.pics = _read(p(PLACES)); self.miss_ = _read(p(MISSING)); self.large = _read(p(LARGE)); self.tried = _read(p(TRIED))
+        self.miss_ = _read(p(MISSING)); self.tried = _read(p(TRIED))
+        if pp.has_records(root): self._saved = pp.read_records(root); self.pics, self.large = pp.split_records(self._saved)   # #2020: one file per place
+        else: self._saved = {}; self.pics = _read(p(PLACES)); self.large = _read(p(LARGE))   # the old combined lists: the next commit writes every place's own file, then removes them
         self._write = {}; self._delete = []   # path -> bytes to write; paths to delete after the lists are written
 
     def _path(self, parts, name): return os.path.join(self.root, *parts, name)
+    def _records(self):
+        """{place id: record} from the two in-memory lists: the picture row and the larger copy's file name where the place has them."""
+        out = {}
+        for pid in set(self.pics) | set(self.large):
+            r = {}
+            if pid in self.pics: r['pic'] = self.pics[pid]
+            if pid in self.large: r['large'] = self.large[pid]
+            out[pid] = r
+        return out
 
     # --- reading
     def has(self, pid): return pid in self.pics
@@ -150,8 +162,18 @@ class PlacePhotos(CreditRepair):
     def commit(self):
         """Files first, then the lists, then deletions. Idempotent."""
         for path, data in self._write.items(): _write_bytes(path, data)
-        for parts, obj in ((PLACES, self.pics), (MISSING, self.miss_), (LARGE, self.large), (TRIED, self.tried)):
+        cur = self._records(); os.makedirs(os.path.join(self.root, *pp.RECORDS), exist_ok=True)
+        for pid, rec in cur.items():   # only the places whose record changed are written (#2020)
+            if self._saved.get(pid) != rec: _write_json(pp.record_path(self.root, pid), rec, indent=1)
+        for parts, obj in ((MISSING, self.miss_), (TRIED, self.tried)):
             _write_json(os.path.join(self.root, *parts), obj, indent=0 if parts != TRIED else None)
+        for pid in set(self._saved) - set(cur):
+            try: os.remove(pp.record_path(self.root, pid))
+            except OSError: pass
+        self._saved = cur
+        for parts in (PLACES, LARGE):   # the old combined lists go once every record is written
+            try: os.remove(os.path.join(self.root, *parts))
+            except OSError: pass
         for path in self._delete:
             if not any(path == w for w in self._write):
                 try: os.remove(path)
@@ -159,7 +181,7 @@ class PlacePhotos(CreditRepair):
         self._write = {}; self._delete = []
 
     # --- consistency
-    def lists(self): return [('places.json', self.pics), ('missing.json', self.miss_), ('places_large.json', self.large), ('places_tried.json', self.tried)]
+    def lists(self): return [('place-records (picture)', self.pics), ('missing.json', self.miss_), ('place-records (large)', self.large), ('places_tried.json', self.tried)]
 
     def check(self):
         """Problems between the files and the lists. Empty means consistent."""
@@ -168,15 +190,15 @@ class PlacePhotos(CreditRepair):
         lfiles = set(os.listdir(ld)) if os.path.isdir(ld) else set()
         for pid, e in sorted(self.pics.items()):
             if e.get('f') != pid + '.jpg': errs.append('%s: file name %r is not %s.jpg' % (pid, e.get('f'), pid))
-            elif e['f'] not in files: errs.append('%s: listed in places.json but %s is missing' % (pid, e['f']))
+            elif e['f'] not in files: errs.append('%s: its place record names the picture %s but the file is missing' % (pid, e['f']))
             if pid in self.miss_: errs.append('%s: has a picture and is also in missing.json' % pid)
             if author_missing(e): errs.append('%s: %s picture with no named author' % (pid, e.get('l')))
-        for f in sorted(files - {e.get('f') for e in self.pics.values()}): errs.append('photos/places/%s is not listed in places.json' % f)
+        for f in sorted(files - {e.get('f') for e in self.pics.values()}): errs.append('photos/places/%s is not named by any place record' % f)
         for pid, name in sorted(self.large.items()):
             if pid not in self.pics: errs.append('%s: larger copy but no stored picture' % pid)
             elif name != pid + '.webp': errs.append('%s: larger copy name %r is not %s.webp' % (pid, name, pid))
-            elif name not in lfiles: errs.append('%s: listed in places_large.json but %s is missing' % (pid, name))
-        for f in sorted(lfiles - set(self.large.values())): errs.append('photos/places-lg/%s is not listed in places_large.json' % f)
+            elif name not in lfiles: errs.append('%s: its place record names the larger copy %s but the file is missing' % (pid, name))
+        for f in sorted(lfiles - set(self.large.values())): errs.append('photos/places-lg/%s is not named by any place record' % f)
         return errs
 
     def dirty_authors(self):
@@ -190,7 +212,7 @@ class PlacePhotos(CreditRepair):
             if f.endswith('.jpg') and f not in {e.get('f') for e in self.pics.values()}: os.remove(os.path.join(sd, f)); removed.append('photos/places/' + f)
         for f in sorted(os.listdir(ld)) if os.path.isdir(ld) else []:
             if f not in set(self.large.values()): os.remove(os.path.join(ld, f)); removed.append('photos/places-lg/' + f)
-        for pid in [p for p, n in self.large.items() if p not in self.pics or not os.path.exists(os.path.join(ld, n))]: del self.large[pid]; removed.append('places_large.json:' + pid)
-        for pid in [p for p, e in self.pics.items() if not os.path.exists(os.path.join(sd, e.get('f', '')))]: del self.pics[pid]; removed.append('places.json:' + pid)
+        for pid in [p for p, n in self.large.items() if p not in self.pics or not os.path.exists(os.path.join(ld, n))]: del self.large[pid]; removed.append('large:' + pid)
+        for pid in [p for p, e in self.pics.items() if not os.path.exists(os.path.join(sd, e.get('f', '')))]: del self.pics[pid]; removed.append('picture:' + pid)
         if removed: self.commit()
         return removed

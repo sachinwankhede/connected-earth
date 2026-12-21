@@ -72,7 +72,7 @@ class DataFormat(unittest.TestCase):
         with tempfile.TemporaryDirectory() as r:
             put(r, 'photos/places/places.json', {'okpark': {'f': 'okpark.jpg', 'wiki': 'Park', 'a': 'Someone', 'l': 'CC BY 4.0'}}); put(r, 'photos/places_large.json', {'okpark': 'okpark.webp'}); put(r, 'photos/places-lg/okpark.webp', b'x')
             self.assertEqual([e for e in check(r)[0] if 'larger place' in e or 'places-lg' in e], [])
-            put(r, 'photos/places-lg/stray.webp', b'x'); self.assertTrue([e for e in check(r)[0] if 'stray.webp is not listed' in e])
+            put(r, 'photos/places-lg/stray.webp', b'x'); self.assertTrue([e for e in check(r)[0] if 'stray.webp is not named by any place record' in e])
             os.remove(os.path.join(r, 'photos/places-lg/stray.webp')); put(r, 'photos/places/okpark.jpg', b'x'); put(r, 'photos/places/places.json', {})   # the picture is gone, its larger copy is not: the Arrowhead case
             self.assertTrue([e for e in check(r)[0] if 'larger copy but no stored picture' in e])
     def test_a_stored_place_picture_with_no_author_is_found(self):   # CC BY needs a named author (#887)

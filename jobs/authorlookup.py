@@ -54,7 +54,8 @@ def report(rows):
 
 def main():
     load = lambda p: json.load(open(p)) if os.path.exists(p) else {}
-    cands = candidates(load('photos/places/places.json'), species_credits('.'))
+    import place_pics
+    cands = candidates(place_pics.load('.')['pics'], species_credits('.'))
     print(len(cands), 'pictures to look up', flush=True)
     rows = []
     for k, c in enumerate(cands, 1):

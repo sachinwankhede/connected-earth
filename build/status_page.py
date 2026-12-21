@@ -266,9 +266,8 @@ def pilot_missing(root):
     """What the pilot places still lack for main (owner 9 Dec: "we should know what is missing for pilot places"): {'pilot': n, 'main': n, 'species': n, 'plants': n, 'links': n, 'photo': n, 'ready': n}, a place counted once per thing it lacks and in `ready` when it lacks none. The floors are lib/admission.py's `missing`, as the gate and `regenerate` use them; the photo is the list of photos/places/places.json."""
     import admission, species
     tab = species.table(root); full = os.path.join(root, 'data', 'places'); c = dict(pilot=0, main=0, species=0, plants=0, links=0, photo=0, ready=0)
-    pj = os.path.join(root, 'photos', 'places', 'places.json')
-    try: man = json.load(open(pj, encoding='utf-8')) if os.path.exists(pj) else {}
-    except (OSError, ValueError): man = {}
+    import place_pics
+    man = place_pics.load(root)['pics']   # one record file per place (#2020), or the old combined list
     for f in sorted(os.listdir(full)):
         if not f.endswith('.json'): continue
         try: e = json.load(open(os.path.join(full, f), encoding='utf-8'))

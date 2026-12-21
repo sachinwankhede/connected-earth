@@ -8,7 +8,7 @@ import sys
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'lib'))
 sys.path.insert(0, str(ROOT / 'build'))
-import species_pics, journey_pics, node_photos
+import species_pics, journey_pics, node_photos, place_pics
 DEST = ROOT / 'dist' / 'pages'
 # The species files (descriptions and the 192 px and 400 px pictures) can be published apart from the app (item #692), because a Cloudflare Pages project holds at most 20,000 files.
 # Modes: all (everything in dist/pages, as before; GitHub Pages), app (dist/pages without the species files; the app reads them from SPECIES_BASE), species (only the species files, in dist/pages-species).
@@ -44,6 +44,16 @@ def copy_file(source, relative, expected):
     target = DEST / relative
     target.parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(source, target)
+    expected.add(target.relative_to(DEST).as_posix())
+
+
+def write_json(obj, relative, expected):
+    """A file the build assembles (not copied from the repository): the place picture list the app reads is built from the place records (#2020)."""
+    if not wanted(relative):
+        return
+    target = DEST / relative
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(json.dumps(obj, ensure_ascii=False, indent=0, sort_keys=True))
     expected.add(target.relative_to(DEST).as_posix())
 
 
@@ -103,7 +113,8 @@ def main(mode='all'):
             json.loads(source.read_text())
             copy_file(source, source.relative_to(ROOT).as_posix(), expected)
 
-    copy_file(ROOT / 'photos/places/places.json', 'photos/places/places.json', expected)
+    placepics = place_pics.load(str(ROOT))   # {'pics', 'large'} from the place records, or the old combined lists (#2020)
+    write_json(placepics['pics'], 'photos/places/places.json', expected)   # the one list the app reads, built here
     # our own copies of the species pictures: the app reads the 192 px (species-md) and 400 px (species-lg) copies. Since #1188 the stored picture is the 192 px file in species-md; an old 96 px file in photos/species/ stays in the repository until the migration (jobs/drop96px.py)
     # (the fallback below, for a picture with no 192 px file) and is not published, which keeps the payload under Cloudflare Pages' 20,000 file limit (#690).
     sp = species_pics.load(str(ROOT)); pics = list(sp['pics'].values()) + list(sp['titles'].values())   # by species id, from either shape; the journeys' pictures are by title (#934)
@@ -135,13 +146,13 @@ def main(mode='all'):
         if not source.is_file():
             raise SystemExit('larger journey picture missing: photos/journeys-lg/' + name)
         copy_file(source, 'photos/journeys-lg/' + name, expected)
-    place_large = json.loads((ROOT / 'photos/places_large.json').read_text()) if (ROOT / 'photos/places_large.json').exists() else {}   # larger copies of the place pictures (#727)
+    place_large = placepics['large']   # larger copies of the place pictures (#727)
     for name in sorted(set(place_large.values())):
         source = ROOT / 'photos/places-lg' / name
         if not source.is_file():
             raise SystemExit('larger place picture missing: photos/places-lg/' + name)
         copy_file(source, 'photos/places-lg/' + name, expected)
-    place_photos = json.loads((ROOT / 'photos/places/places.json').read_text())
+    place_photos = placepics['pics']
     for record in place_photos.values():
         path = place_image_path(record['f'])
         source = ROOT / 'photos/places' / Path(*path.parts)
