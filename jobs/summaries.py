@@ -10,13 +10,22 @@ import placesummary, species, wm
 ABBREV = re.compile(r'(?:^|\s)(?:St|Mt|Ft|Dr|Co|Jr|Sr|No|Mrs|Mr|Ms|Inc|Ltd|Ave|Blvd|Rd|vs|etc|Twp|Hwy|Rte|Gen|Col|Lt|Gov|Rev|Sen|Rep|Pt|Mts|Cty)\.$')   # Wikipedia's one-sentence extract stops at these ("... near St.")
 LIST = re.compile(r'^(this is )?(a )?(list|lists|index|outline) of\b|\blist of\b', re.I)
 
-def clean(t):
+def clean_why(t):
+    """(sentence, '') for a usable summary sentence, else ('', why it was dropped)."""
     t = t or ''
     while re.search(r'\([^()]*\)', t): t = re.sub(r'\s*\([^()]*\)', '', t)     # pronunciations, conversions, dates
     t = re.sub(r'\s+', ' ', t).strip(); t = re.sub(r'\s*,(\s*,)+', ',', t); t = re.sub(r'\s+([,.;])', r'\1', t); t = re.sub(r',\s+(is|was|are|lies|has)\b', r' \1', t)   # what is left where a bracket was
-    if LIST.search(t) or ABBREV.search(t): return ''   # a list page names many places, not this one
-    if '(' in t or ')' in t or not re.search(r'[.!?]["\']?$', t): return ''   # an extract cut inside a bracket or an abbreviation is not a sentence
-    return '' if (not t or species.NOT_ABOUT.search(t) or len(t.split()) > placesummary.MAXW or len(t) < 30) else t
+    if not t: return '', 'the article has no first sentence'
+    if LIST.search(t): return '', 'the sentence is about a list'
+    if ABBREV.search(t): return '', 'the sentence is cut at an abbreviation'
+    if '(' in t or ')' in t or not re.search(r'[.!?]["\']?$', t): return '', 'the extract is cut inside a bracket or is not a whole sentence'
+    if species.NOT_ABOUT.search(t): return '', 'the sentence is not about the place'
+    if len(t.split()) > placesummary.MAXW: return '', 'the sentence is over %d words' % placesummary.MAXW
+    if len(t) < 30: return '', 'the sentence is too short'
+    return t, ''
+
+def clean(t):
+    return clean_why(t)[0]
 
 def todo(root):
     """(place id, article title) for each park without a story and without a summary, in id order."""
@@ -46,13 +55,17 @@ def read(get, titles):
         if y in pages: out[x] = pages[y]
     return out
 
-def lines(root, get, today, limit=300):
+def lines(root, get, today, limit=300, why=None):
+    """The summaries to write. With `why` (a list), (place id, title, cause) is appended for each place that gets none."""
     out = []; pending = todo(root)[:limit]
     for i in range(0, len(pending), 20):
         b = pending[i:i + 20]; got = read(get, [t for _, t in b])
         for pid, t in b:
-            if t not in got: continue
-            text, rev = got[t]; text = clean(text)
+            if t not in got:
+                if why is not None: why.append((pid, t, 'Wikipedia has no page under this title'))
+                continue
+            text, rev = got[t]; text, cause = clean_why(text)
+            if not text and why is not None: why.append((pid, t, cause))
             if text: out.append({'id': pid, 'set': {'summary': {'text': text, 'from': {'title': t, 'rev': rev, 'at': today}}}})
     return out
 
@@ -64,6 +77,11 @@ def retire_old_file(root):
 
 if __name__ == '__main__':
     a = argparse.ArgumentParser(); a.add_argument('--out', required=True); a.add_argument('--max', type=int, default=300); a = a.parse_args()
-    ls = lines(ROOT, wm.get, datetime.date.today().isoformat(), a.max); json.dump(ls, open(a.out, 'w'), ensure_ascii=False)
+    why = []; ls = lines(ROOT, wm.get, datetime.date.today().isoformat(), a.max, why); json.dump(ls, open(a.out, 'w'), ensure_ascii=False)
     if retire_old_file(ROOT): print('removed data/text/summaries.json (the sentences are read again from Wikipedia and stored on the places)')
     print('%d places get a summary (of %d park places without one)' % (len(ls), len(todo(ROOT))))
+    nopage = [(q['id'], q.get('stage') or 'main') for q in (json.load(open(f, encoding='utf-8')) for f in sorted(glob.glob(os.path.join(ROOT, 'data', 'places', '*.json'))) if os.path.basename(f) not in ('links.json', 'order.json', 'species.json', 'bounds.json')) if isinstance(q, dict) and placesummary.wants(q) and not q.get('summary') and not placesummary.title_of(q)]
+    print('%d park places have no Wikipedia source page (%d main, %d pilot): they need their own article first' % (len(nopage), sum(1 for x in nopage if x[1] == 'main'), sum(1 for x in nopage if x[1] == 'pilot')))
+    for c in sorted({w[2] for w in why}):   # why the others get none (#1969): one line per place, so the cause can be fixed where it arises
+        print('%d: %s' % (sum(1 for w in why if w[2] == c), c))
+        for pid, t, _ in [w for w in why if w[2] == c]: print('   %s  "%s"' % (pid, t))

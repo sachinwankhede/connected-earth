@@ -36,4 +36,13 @@ class T(unittest.TestCase):
     def test_the_old_combined_file_is_retired(self):
         r = tree(); os.makedirs(os.path.join(r, 'data', 'text')); f = os.path.join(r, 'data', 'text', 'summaries.json'); open(f, 'w').write('{}')
         self.assertTrue(S.retire_old_file(r)); self.assertFalse(os.path.exists(f)); self.assertFalse(S.retire_old_file(r))
+    def test_each_place_without_a_summary_is_listed_with_its_cause(self):   # #1969
+        r = tree(park('a', 'Gone'), park('b', 'Cut'), park('c', 'Listy'), park('d', 'Fine'))
+        why = []
+        ls = S.lines(r, api([('Cut', 'It is a park (est.', 3), ('Listy', 'This is a list of parks in Missouri that are open to the public every day.', 4), ('Fine', SENT, 5)]), '2026-12-21', why=why)
+        self.assertEqual([x['id'] for x in ls], ['d'])
+        self.assertEqual({w[0]: w[2] for w in why}, {'a': 'Wikipedia has no page under this title', 'b': 'the extract is cut inside a bracket or is not a whole sentence', 'c': 'the sentence is about a list'})
+    def test_clean_gives_the_same_sentence_as_before(self):
+        self.assertEqual(S.clean(SENT), SENT); self.assertEqual(S.clean('x'), '')
+
 if __name__ == '__main__': unittest.main()
