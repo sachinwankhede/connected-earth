@@ -8,14 +8,27 @@ for d in ('lib', 'build', 'jobs'): sys.path.insert(0, os.path.join(ROOT, d))
 import placesummary, species, wm
 
 ABBREV = re.compile(r'(?:^|\s)(?:St|Mt|Ft|Dr|Co|Jr|Sr|No|Mrs|Mr|Ms|Inc|Ltd|Ave|Blvd|Rd|vs|etc|Twp|Hwy|Rte|Gen|Col|Lt|Gov|Rev|Sen|Rep|Pt|Mts|Cty)\.$')   # Wikipedia's one-sentence extract stops at these ("... near St.")
+DISAMBIG = re.compile(r'\b(may|can) (also )?refer to\b|\bis the name of (several|many|two|three)\b|\bmay stand for\b', re.I)   # a disambiguation page, not an article (#1969)
+INITIAL = re.compile(r'(?:^|\s)[A-Z]\.$')   # "J." or "U." inside a name is not a sentence end
+def first_sentence(t):
+    """The first whole sentence of the intro text `t`: a full stop followed by a capital ends it unless it follows an abbreviation ("St.", "Mt.") or an initial. Wikipedia's own one-sentence extract stops at "St." ("... near St."), so the intro is read whole and split here (#1969)."""
+    t = (t or '').strip().split('\n')[0].strip()
+    for m in re.finditer(r'[.!?]["\')]?\s+(?=["\'(]?[A-Z0-9])', t):
+        c = t[:m.end()].strip()
+        if ABBREV.search(c) or INITIAL.search(c): continue
+        return c
+    return t
+
 LIST = re.compile(r'^(this is )?(a )?(list|lists|index|outline) of\b|\blist of\b', re.I)
 
 def clean_why(t):
     """(sentence, '') for a usable summary sentence, else ('', why it was dropped)."""
-    t = t or ''
+    t = (t or '').strip().split('\n')[0]   # the first paragraph only
     while re.search(r'\([^()]*\)', t): t = re.sub(r'\s*\([^()]*\)', '', t)     # pronunciations, conversions, dates
     t = re.sub(r'\s+', ' ', t).strip(); t = re.sub(r'\s*,(\s*,)+', ',', t); t = re.sub(r'\s+([,.;])', r'\1', t); t = re.sub(r',\s+(is|was|are|lies|has)\b', r' \1', t)   # what is left where a bracket was
     if not t: return '', 'the article has no first sentence'
+    if DISAMBIG.search(t[:200]): return '', 'the page is a disambiguation page, not an article'
+    t = first_sentence(t)
     if LIST.search(t): return '', 'the sentence is about a list'
     if ABBREV.search(t): return '', 'the sentence is cut at an abbreviation'
     if '(' in t or ')' in t or not re.search(r'[.!?]["\']?$', t): return '', 'the extract is cut inside a bracket or is not a whole sentence'
@@ -40,7 +53,7 @@ def todo(root):
 
 def read(get, titles):
     """{requested title: (sentence, revision)} for the titles Wikipedia answers (redirects followed); a title it does not answer is left out."""
-    d = get('https://en.wikipedia.org/w/api.php?action=query&prop=extracts|revisions&rvprop=ids&exintro=1&explaintext=1&exsentences=1&exlimit=20&redirects=1&format=json&titles=' + urllib.parse.quote('|'.join(titles)))
+    d = get('https://en.wikipedia.org/w/api.php?action=query&prop=extracts|revisions&rvprop=ids&exintro=1&explaintext=1&exlimit=20&redirects=1&format=json&titles=' + urllib.parse.quote('|'.join(titles)))
     q = (d or {}).get('query') or {}; redir = {}
     for k in ('normalized', 'redirects'):
         for r in q.get(k, []): redir[r['from']] = r['to']

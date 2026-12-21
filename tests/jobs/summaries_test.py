@@ -42,6 +42,17 @@ class T(unittest.TestCase):
         ls = S.lines(r, api([('Cut', 'It is a park (est.', 3), ('Listy', 'This is a list of parks in Missouri that are open to the public every day.', 4), ('Fine', SENT, 5)]), '2026-12-21', why=why)
         self.assertEqual([x['id'] for x in ls], ['d'])
         self.assertEqual({w[0]: w[2] for w in why}, {'a': 'Wikipedia has no page under this title', 'b': 'the extract is cut inside a bracket or is not a whole sentence', 'c': 'the sentence is about a list'})
+    def test_the_first_whole_sentence_is_read_past_st_and_initials(self):   # #1969: Wikipedia's one-sentence extract stops at "St."
+        t = 'Castlewood State Park is a public recreation area (1,818 acres) which straddles the Meramec River in St. Louis County, Missouri. It opened in 1974.'
+        self.assertEqual(S.clean(t), 'Castlewood State Park is a public recreation area which straddles the Meramec River in St. Louis County, Missouri.')
+        self.assertEqual(S.clean('St. Mary\'s River State Park is a state park in Maryland, United States. It has a lake.'), "St. Mary's River State Park is a state park in Maryland, United States.")
+        self.assertEqual(S.first_sentence('J. R. Smith Park is a city park in Texas. More text.'), 'J. R. Smith Park is a city park in Texas.')
+    def test_a_disambiguation_page_is_named_as_the_cause(self):
+        for t in ('Harriman State Park may refer to:\n\nHarriman State Park (Idaho)\nHarriman State Park (New York)', 'Village Creek State Park can refer to either of two state parks in the United States:'):
+            self.assertEqual(S.clean_why(t), ('', 'the page is a disambiguation page, not an article'))
+    def test_a_real_article_that_says_may_refer_to_later_is_kept(self):
+        t = 'Sunapee State Park is a state park on the shore of Lake Sunapee in New Hampshire.\n\nThe name may refer to the lake.'
+        self.assertEqual(S.clean(t), 'Sunapee State Park is a state park on the shore of Lake Sunapee in New Hampshire.')
     def test_clean_gives_the_same_sentence_as_before(self):
         self.assertEqual(S.clean(SENT), SENT); self.assertEqual(S.clean('x'), '')
 
