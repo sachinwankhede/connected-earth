@@ -136,14 +136,15 @@ class Scope(unittest.TestCase):
 
 class RenameLines(unittest.TestCase):   # #1471: the names the weekly web check found are applied, not left in the audit
     ROWS = [{'id': 'a', 'name': 'Old', 'name_unchecked': 1}, {'id': 'b', 'name': 'Same', 'name_unchecked': 0}, {'id': 'c', 'name': 'Keep', 'name_unchecked': 1}, {'id': 'd', 'name': 'Gone', 'name_unchecked': 1}]
-    WEB = {'a': ['change', 'New name', 'label'], 'b': ['change', 'Other', 'label'], 'c': ['same', '', ''], 'd': ['change', '', 'x']}
+    WEB = {'a': ['change', 'New name', 'Wikidata label of Q42'], 'b': ['change', 'Other', 'label'], 'c': ['same', '', ''], 'd': ['change', '', 'x']}
 
     def test_only_listed_rows_with_a_proposed_change_get_a_line(self):
-        self.assertEqual(rowtitles.rename_lines(self.ROWS, self.WEB), [{'sid': 'a', 'set': {'name': 'New name'}}])
+        self.assertEqual(rowtitles.rename_lines(self.ROWS, self.WEB, today='2026-12-21'), [{'sid': 'a', 'set': {'name': 'New name', 'nameFrom': {'src': 'wikidata', 'id': 'Q42', 'at': '2026-12-21'}}}])
+        self.assertEqual(rowtitles.rename_lines(self.ROWS, dict(self.WEB, a=['change', 'New name', 'no item named']), today='2026-12-21'), [])   # no source, no rename
 
     def test_the_cap_and_a_missing_web_check(self):
-        rows = [{'id': str(i), 'name': 'n%d' % i, 'name_unchecked': 1} for i in range(40)]; web = {str(i): ['change', 'm%d' % i, ''] for i in range(40)}
-        self.assertEqual(len(rowtitles.rename_lines(rows, web)), rowtitles.RENAME_CAP)
+        rows = [{'id': str(i), 'name': 'n%d' % i, 'name_unchecked': 1} for i in range(40)]; web = {str(i): ['change', 'm%d' % i, 'label of Q%d' % (i + 1)] for i in range(40)}
+        self.assertEqual(len(rowtitles.rename_lines(rows, web, today='2026-12-21')), rowtitles.RENAME_CAP)
         self.assertEqual(rowtitles.rename_lines(rows, None), [])
 
 
