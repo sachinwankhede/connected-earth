@@ -1,0 +1,30 @@
+#!/usr/bin/env python3
+"""jobs/oldstories.py and the judgeold task (#1438): only main places with a story and no record are gathered, a page that cannot be read is left out, and the judge task reads what was gathered."""
+import json, os, sys, tempfile, unittest
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+for d in ('jobs', 'lib', 'build'): sys.path.insert(0, os.path.join(ROOT, d))
+import oldstories, ai_task
+
+def get(url): return {'query': {'pages': {'1': {'extract': 'Park text.'}}}} if 'Good' in url else {'query': {'pages': {'2': {'missing': ''}}}}
+
+class OldStories(unittest.TestCase):
+    def setUp(self):
+        self.d = tempfile.mkdtemp(); os.makedirs(os.path.join(self.d, 'data', 'places')); os.makedirs(os.path.join(self.d, 'data', 'places_inputs'))
+        def w(pid, title='Good_Park', story='A story.', stage=None, at='2026-12-01'):
+            p = {'id': pid, 'name': pid, 'nodes': [], 'story': story, 'matters': 'It matters.', 'sources': [{'title': 'Wikipedia: x', 'url': 'https://en.wikipedia.org/wiki/' + title, 'at': at}]}
+            if stage: p['stage'] = stage
+            json.dump(p, open(os.path.join(self.d, 'data', 'places', pid + '.json'), 'w'))
+        w('a'); w('nopage', 'Gone_Park'); w('pilot', stage='pilot'); w('nostory', story=''); w('undated', at='unknown')
+        self.ids = None
+    def test_gather_and_judge_items(self):
+        import place_inputs
+        os.makedirs(os.path.join(self.d, *place_inputs.DIR), exist_ok=True)
+        json.dump({'story': {'at': '2026-12-01', 'writer': 'w', 'judge': 'j'}}, open(os.path.join(self.d, *place_inputs.DIR, 'recorded.json'), 'w'))
+        json.dump({'id': 'recorded', 'name': 'r', 'nodes': [], 'story': 's', 'matters': 'm', 'sources': [{'title': 'W', 'url': 'https://en.wikipedia.org/wiki/Good_Park', 'at': '2026-12-01'}]}, open(os.path.join(self.d, 'data', 'places', 'recorded.json'), 'w'))
+        out = tempfile.mkdtemp(); done, left = oldstories.gather(self.d, out, get)
+        self.assertEqual(done, ['a'])                                   # not pilot, not without a story, not already recorded
+        self.assertEqual(sorted(x[0] for x in left), ['nopage', 'undated'])
+        its = ai_task.JudgeOld().items(out, tempfile.mkdtemp(), False)
+        self.assertEqual([i.id for i in its], ['a']); self.assertIn('SOURCE TEXT:\nPark text.', its[0].text)
+
+if __name__ == '__main__': unittest.main()
