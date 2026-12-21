@@ -47,6 +47,9 @@ class T(unittest.TestCase):
         self.assertEqual(S.clean(t), 'Castlewood State Park is a public recreation area which straddles the Meramec River in St. Louis County, Missouri.')
         self.assertEqual(S.clean('St. Mary\'s River State Park is a state park in Maryland, United States. It has a lake.'), "St. Mary's River State Park is a state park in Maryland, United States.")
         self.assertEqual(S.first_sentence('J. R. Smith Park is a city park in Texas. More text.'), 'J. R. Smith Park is a city park in Texas.')
+    def test_a_dotted_acronym_does_not_end_the_sentence(self):   # #1969: "off U.S.", "a former U.S.", "the G.W."
+        for t, cut in (('Bald Point State Park is a state park on St. James Island, off U.S. Highway 98 near Panacea.', 'off U.S.'), ('Fort Robinson is a former U.S. Army fort in Nebraska.', 'former U.S.'), ('The George Washington Memorial Parkway, colloquially the G.W. Parkway, is a road in Virginia.', 'G.W.')):
+            got = S.first_sentence(t + ' More text follows here.'); self.assertEqual(got, t, cut)
     def test_a_disambiguation_page_is_named_as_the_cause(self):
         for t in ('Harriman State Park may refer to:\n\nHarriman State Park (Idaho)\nHarriman State Park (New York)', 'Village Creek State Park can refer to either of two state parks in the United States:'):
             self.assertEqual(S.clean_why(t), ('', 'the page is a disambiguation page, not an article'))
