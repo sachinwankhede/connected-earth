@@ -1,6 +1,6 @@
 # Connected Earth
 
-- At the start of a session read `docs/STATE.md` (decisions, what exists, items waiting on the owner, parked ideas) and update it in the same pull request as any work that changes it.
+- At the start of a session read `docs/STATE.md` (decisions, what exists, items waiting on the owner, parked ideas) and keep it up to date without putting it in every pull request: a pull request does not edit it (parallel pull requests conflict on it and every conflict restarts the checks, #1937); the log line for a change goes on its item as a comment, and one docs-only pull request after each batch of merges folds those lines into it (docs-only runs no checks). A pull request that records an owner decision or changes a rule may still edit it.
 - Before any UI work, read `docs/DESIGN.md` and follow it (for a search or species screen also `docs/DESIGN-SEARCH.md`; together they are the UX design docs). If a request conflicts with a rule, point it out and update the rule rather than quietly breaking it.
 - Build with `python3 build/build.py --all` (index.html, pilot/index.html, sw.js and api/ are built by CI and the deploy and are not committed; never hand-edit them). While iterating run only the fast local checks in "Testing on GitHub" below.
 - Automated PR notifications (Cloudflare preview and screens-bot comments, check events for an older commit than the PR head) need no reply or acknowledgement in the session or on GitHub. Act only on a real result for the current head (a `gate` result, a failure) or a human comment. When a wake-up carries only such notifications, end the turn with no text: no "nothing to do" line, no status sentence (owner, 13 Nov).
@@ -48,7 +48,7 @@
 Multiple AI agents (Claude and Gemini) collaborate on this repository concurrently under the following rules:
 - **No Direct Commits to `main`:** Every agent works on an isolated branch named `issue-<number>-<slug>` or `feat/<slug>`.
 - **Task Locking via Agent Labels:** Because agents share the same GitHub token, an assignee tells you nothing. An agent claims a task atomically by applying its agent label (`agent:claude` or `agent:gemini`) alongside `status:doing` on the GitHub issue. The issue label is the lock; the entry in `docs/STATE.md` is only the log. Do not touch tasks or files actively claimed by the other agent.
-- **Session Continuity:** Always read `docs/STATE.md` at the start of a session and update it with decisions, numbers, and PR status before ending.
+- **Session Continuity:** Always read `docs/STATE.md` at the start of a session and bring it up to date with decisions, numbers, and PR status before ending, in the docs-only pull request described above.
 - **Commit Attribution:** Keep the trailer your tool adds. Claude uses `Co-Authored-By: Claude <model> <noreply@anthropic.com>`.
 
 ## Keep going (owner decision 10 Dec)
