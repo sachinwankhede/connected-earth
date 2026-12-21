@@ -22,8 +22,8 @@ from place_photos import _write_json
 
 KINDS = ('taxon', 'group', 'resource')
 REQUIRED = ('latin', 'name', 'tl', 'wiki', 'desc', 'ic', 'sid', 'sk')
-ROW_FIELDS = REQUIRED + ('cat', 'badge', 'about', 'aboutFrom', 'nameFrom', 'descFrom', 'tlFrom', 'tax', 'cons', 'src', 'at', 'stage', 'was')   # was: the id a row had before the uid rewrite (#1706)
-EDITABLE = ('latin', 'name', 'tl', 'wiki', 'desc', 'ic', 'sk', 'cat', 'badge', 'about', 'aboutFrom', 'nameFrom', 'descFrom', 'tlFrom', 'tax', 'cons', 'src', 'at', 'stage')   # not `sid`: R12
+ROW_FIELDS = REQUIRED + ('cat', 'badge', 'about', 'aboutFrom', 'nameFrom', 'descFrom', 'tlFrom', 'tax', 'cons', 'src', 'at', 'stage', 'was', 'alsoCalled')   # alsoCalled: the names the row had before a rename, kept in the row so search still finds it (#2016); was: the id a row had before the uid rewrite (#1706)
+EDITABLE = ('latin', 'name', 'tl', 'wiki', 'desc', 'ic', 'sk', 'cat', 'badge', 'about', 'aboutFrom', 'nameFrom', 'descFrom', 'tlFrom', 'tax', 'cons', 'src', 'at', 'stage', 'alsoCalled')   # not `sid`: R12
 ID_RE = re.compile(r'^[a-z0-9]+(-[a-z0-9]+)*$')
 SKIP = ('links.json', 'order.json', 'species.json', 'bounds.json')
 
@@ -227,6 +227,10 @@ class Rows:
         if new.get('aboutFrom') is None: new.pop('aboutFrom', None)   # no recorded source for a sentence: the key goes, it is not written as null (#1968)
         if new.get('desc') is None: new.pop('desc', None)   # a role-v1 row stores no sentence (#1921): the key goes, it is not written as null
         if new.get('stage') is None: new.pop('stage', None)   # no stage means main: the key goes, it is not written as null
+        if 'alsoCalled' not in changes and old.get('sk') == 'taxon' and new.get('sk') == 'taxon' and old.get('name') and old.get('name') != new.get('name'):   # the old name stays findable in search (#1799, #1061, #2016): it goes into the row itself, once, and a change of case adds nothing
+            names = list(old.get('alsoCalled') or [])
+            if old['name'].lower() != (new.get('name') or '').lower() and old['name'] not in names: new['alsoCalled'] = names + [old['name']]
+        if not new.get('alsoCalled'): new.pop('alsoCalled', None)   # no former name: the key goes
         if new == old: return self._result('update', 'unchanged', sid, dry)
         errs = self.check(new, old)
         if errs: return self._refuse('update', sid, errs, dry)
@@ -247,14 +251,10 @@ class Rows:
                 for n in ('taxonomy_review.json',):
                     f = os.path.join(self.root, 'data', 'species', n)
                     if os.path.exists(f): strictrows.edit(f, lambda o: o.pop(sid, None) is not None)
-            if old.get('sk') == 'taxon' and new.get('sk') == 'taxon' and old.get('name') and old.get('name') != new.get('name'):   # the old name stays findable in search (#1799, #1061): the one writer records it, so no rename can lose it
+            if 'alsoCalled' in changes:   # #2016 move: a row that now holds its former names no longer has them in the shared vocabulary file (removed with the last entry, see the item)
                 import strictrows
                 f = os.path.join(self.root, 'data', 'species', 'search_vocabulary.json')
-                def keep(o, sid=sid, was=old['name'], now=new.get('name')):
-                    names = o.setdefault('also_called', {}).setdefault(sid, [])
-                    if was.lower() == (now or '').lower() or was in names: return False
-                    names.append(was); return True
-                if os.path.exists(f): strictrows.edit(f, keep)
+                if os.path.exists(f): strictrows.edit(f, lambda o, sid=sid: o.get('also_called', {}).pop(sid, None) is not None)
             self.tab[sid] = new; self._places = None
         return self._result('update', 'updated', sid, dry, changed=sorted(k for k in changes if changes[k] != old.get(k)))
 

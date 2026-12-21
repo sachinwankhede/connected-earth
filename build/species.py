@@ -95,7 +95,7 @@ def join(eco, tab):
     by_sid = {r['sid']: r for r in tab.values() if r.get('sid')}   # #1013: a place node names its species row by the row's id (`sp` is a sid, not the Latin name)
     for n in eco['nodes']:
         if 'sp' in n and n['sp'] not in by_sid: raise SystemExit('%s: node %s names species id %r, which is not a row of the species table (run build/species.py pack)' % (eco.get('id'), n.get('id'), n['sp']))
-        base = {k: v for k, v in by_sid[n['sp']].items() if k not in ('about', 'aboutFrom', 'nameFrom', 'tax', 'cons', 'sid', 'sk', 'src', 'at', 'descFrom')} if 'sp' in n else None
+        base = {k: v for k, v in by_sid[n['sp']].items() if k not in ('about', 'aboutFrom', 'nameFrom', 'tax', 'cons', 'sid', 'sk', 'src', 'at', 'descFrom', 'alsoCalled')} if 'sp' in n else None
         full = {**(base or {}), **{k: v for k, v in n.items() if k not in ('sp', 'no')}}
         for f in n.get('no', []): full.pop(f, None)
         full.pop('rc', None)   # #1921: the count is only for the sentence below

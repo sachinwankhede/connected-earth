@@ -145,7 +145,7 @@ class RenameUnsourced(unittest.TestCase):   # #1799
         self.assertEqual([c for c in ch if c[0] in ('a1', 'b1', 'c1')], [('a1', 'Wild oak', 'Quercus sinuata'), ('b1', 'Screw pines', 'Screw pines (now a group row)')]); self.assertEqual(mine(held), {'c1': ('Odd name', 'other-title: page "Aus cus", Latin "Aus bus"')}); self.assertEqual(species.table(d)['b1']['sk'], 'taxon')   # a dry run writes nothing
         rc.rename_unsourced(d, get, '2026-12-19', 0, False); t = species.table(d)
         self.assertEqual(t['a1']['name'], 'Quercus sinuata'); self.assertEqual(t['a1']['nameFrom']['src'], 'wikipedia-title'); self.assertEqual(t['b1']['sk'], 'group'); self.assertNotIn('tax', t['b1']); self.assertEqual(t['c1']['name'], 'Odd name')
-        self.assertEqual(json.load(open(os.path.join(d, 'data/species/search_vocabulary.json')))['also_called']['a1'], ['Wild oak'])
+        self.assertEqual(t['a1']['alsoCalled'], ['Wild oak'])   # the row itself keeps its former name (#2016)
 
     def test_a_rename_keeps_the_old_name_findable(self):
         import tempfile, rows_test as RT, species, rows as rowlib
@@ -153,7 +153,24 @@ class RenameUnsourced(unittest.TestCase):   # #1799
         RT.w(d, 'data/species/rows/a1/a1.json', dict(RT.row('a1', 'Bastard oak', 'Quercus sinuata', latin='Quercus sinuata', tl=1)), indent=1)
         RT.w(d, 'data/species/search_vocabulary.json', {'also_called': {}}, indent=0)
         w = rowlib.Rows(d); w.update('a1', {'name': 'Sinuate oak'}); w.update('a1', {'name': 'Sinuate oak'}); w.update('a1', {'name': 'SINUATE OAK'})
-        self.assertEqual(json.load(open(os.path.join(d, 'data/species/search_vocabulary.json')))['also_called'], {'a1': ['Bastard oak']})   # once, and a change of case adds nothing
+        self.assertEqual(species.table(d)['a1']['alsoCalled'], ['Bastard oak'])   # once, and a change of case adds nothing
+
+    def test_a_second_rename_adds_a_second_former_name_and_a_row_with_none_has_no_key(self):   # #2016: a list, one per rename
+        import tempfile, rows_test as RT, species, rows as rowlib
+        d = tempfile.mkdtemp(); RT.build(d)
+        RT.w(d, 'data/species/rows/a1/a1.json', dict(RT.row('a1', 'Bastard oak', 'Quercus sinuata', latin='Quercus sinuata', tl=1)), indent=1)
+        RT.w(d, 'data/species/rows/b1/b1.json', dict(RT.row('b1', 'Plain name', 'Aus bus', latin='Aus bus', tl=1)), indent=1)
+        w = rowlib.Rows(d); w.update('a1', {'name': 'Sinuate oak'}); w.update('a1', {'name': 'Wavy oak'}); w.update('b1', {'name': 'PLAIN NAME'})
+        t = species.table(d); self.assertEqual(t['a1']['alsoCalled'], ['Bastard oak', 'Sinuate oak']); self.assertNotIn('alsoCalled', t['b1'])
+
+    def test_moving_former_names_into_the_row_empties_the_shared_file_entry(self):   # #2016 move
+        import tempfile, rows_test as RT, species, rows as rowlib
+        d = tempfile.mkdtemp(); RT.build(d)
+        RT.w(d, 'data/species/rows/a1/a1.json', dict(RT.row('a1', 'Sinuate oak', 'Quercus sinuata', latin='Quercus sinuata', tl=1)), indent=1)
+        RT.w(d, 'data/species/search_vocabulary.json', {'also_called': {'a1': ['Bastard oak'], 'z9': ['Other']}}, indent=0)
+        rowlib.Rows(d).update('a1', {'alsoCalled': ['Bastard oak']})
+        self.assertEqual(species.table(d)['a1']['alsoCalled'], ['Bastard oak'])
+        self.assertEqual(json.load(open(os.path.join(d, 'data/species/search_vocabulary.json')))['also_called'], {'z9': ['Other']})
 
     def test_a_page_titled_by_the_rows_own_common_name_is_its_source(self):
         import tempfile, rows_test as RT, species
@@ -193,7 +210,7 @@ class NamesByLatin(unittest.TestCase):   # #1886
         self.assertEqual({c[0]: c[3] for c in ch if c[0] in ('a1', 'b1')}, {'a1': 'wikidata Q9', 'b1': 'gbif 7'})
         self.assertEqual((t['a1']['name'], t['a1']['nameFrom']['src'], t['a1']['nameFrom']['id']), ('Wild oak', 'wikidata', 'Q9'))
         self.assertEqual((t['b1']['name'], t['b1']['nameFrom']['src'], t['b1']['nameFrom']['id']), ('Aus bus', 'gbif', '7'))
-        self.assertEqual(json.load(open(os.path.join(d, 'data/species/search_vocabulary.json')))['also_called']['b1'], ['Odd name'])
+        self.assertEqual(t['b1']['alsoCalled'], ['Odd name'])
 
 class TlFrom(unittest.TestCase):   # #1662: the rule behind a trophic level
     def test_the_rule_is_recorded_and_a_different_level_is_kept_as_set_by_person(self):
