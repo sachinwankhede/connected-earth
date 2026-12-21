@@ -7,13 +7,14 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 for d in ('lib', 'build', 'jobs'): sys.path.insert(0, os.path.join(ROOT, d))
 import placesummary, species, wm
 
+ABBREV = re.compile(r'(?:^|\s)(?:St|Mt|Ft|Dr|Co|Jr|Sr|No|Mrs|Mr|Ms|Inc|Ltd|Ave|Blvd|Rd|vs|etc|Twp|Hwy|Rte|Gen|Col|Lt|Gov|Rev|Sen|Rep|Pt|Mts|Cty)\.$')   # Wikipedia's one-sentence extract stops at these ("... near St.")
 LIST = re.compile(r'^(this is )?(a )?(list|lists|index|outline) of\b|\blist of\b', re.I)
 
 def clean(t):
     t = t or ''
     while re.search(r'\([^()]*\)', t): t = re.sub(r'\s*\([^()]*\)', '', t)     # pronunciations, conversions, dates
     t = re.sub(r'\s+', ' ', t).strip(); t = re.sub(r'\s*,(\s*,)+', ',', t); t = re.sub(r'\s+([,.;])', r'\1', t); t = re.sub(r',\s+(is|was|are|lies|has)\b', r' \1', t)   # what is left where a bracket was
-    if LIST.search(t): return ''   # a list page names many places, not this one
+    if LIST.search(t) or ABBREV.search(t): return ''   # a list page names many places, not this one
     if '(' in t or ')' in t or not re.search(r'[.!?]["\']?$', t): return ''   # an extract cut inside a bracket or an abbreviation is not a sentence
     return '' if (not t or species.NOT_ABOUT.search(t) or len(t.split()) > placesummary.MAXW or len(t) < 30) else t
 
