@@ -51,11 +51,11 @@ class ListSources(unittest.TestCase):   # #1982: a place that cites "List of ...
         own = {'title': 'Wikipedia: Hawn State Park', 'url': 'u', 'at': '2026-12-01', 'rev': 5}
         ch, _ = self.fix(self.place(sources=[dict(self.LIST), own]), 77); self.assertEqual([x['title'] for x in ch['sources']], ['Wikipedia: Hawn State Park'])
 
-    def test_the_run_fixes_a_list_page_first_and_skips_places_without_one(self):
+    def test_the_run_fixes_a_list_page_first_and_only_reports_a_place_without_a_wikipedia_source_it_cannot_look_up(self):
         d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'data', 'places'))
         for p in (self.place(), self.place(id='other', sources=[dict(self.GBIF)])): json.dump(dict(p, lat=1, lon=1), open(os.path.join(d, 'data', 'places', p['id'] + '.json'), 'w'))
         out, rep = deadlinks.lines(d, '2026-12-21', None, None, None, lambda g, t: 9, None, wikinames.wurl, wikinames.base)
-        self.assertEqual([x['id'] for x in out], ['mohawn']); self.assertEqual(len(rep), 1)
+        self.assertEqual([x['id'] for x in out], ['mohawn']); self.assertEqual([r[0] for r in rep], ['mohawn', 'other'])   # 'other' has no Wikipedia source and no state to look in: reported, not changed
 
 class DisambiguationSources(unittest.TestCase):   # #2003: a place that cites a disambiguation page as its Wikipedia source
     DIS = {'title': 'Wikipedia: Harriman State Park', 'url': 'https://en.wikipedia.org/wiki/Harriman_State_Park', 'at': '2026-12-20'}
@@ -81,6 +81,27 @@ class DisambiguationSources(unittest.TestCase):   # #2003: a place that cites a 
         self.assertEqual(deadlinks.list_sources(self.place(), {'Harriman State Park'}), [0])
         fixed = self.place(sources=[{'title': 'Wikipedia: Harriman State Park', 'url': 'https://en.wikipedia.org/wiki/Harriman_State_Park_(Idaho)', 'at': '2026-12-21', 'rev': 31}])
         self.assertEqual(deadlinks.list_sources(fixed, {'Harriman State Park'}), [])   # the repaired entry has the same title but points at the article, so it is not flagged again
+
+
+class FindMissing(unittest.TestCase):   # #2003, #1969: a place with no Wikipedia source gets its own article when a close one exists
+    P = {'id': 'mawells', 'name': 'Wells State Park', 'place': 'Massachusetts, USA', 'lat': 42.1, 'lon': -72.1, 'sources': [{'title': 'GBIF: species occurrence records', 'url': 'https://www.gbif.org', 'at': '2026-12-21'}]}
+    def run_it(self, pg, rev=31, dis=False, **k):
+        get = lambda u: ({'query': {'pages': {'1': {'title': pg['title'], 'pageprops': {'disambiguation': ''}}}}} if dis else {'query': {'pages': {}}})
+        return deadlinks.find_missing(dict(self.P, **k), get, lambda n, s: [pg], lambda n, s, la, lo, c: (pg, None), lambda g, t: rev, wikinames.wurl, wikinames.base, '2026-12-21')
+
+    def test_a_close_article_is_added_first_and_keeps_the_other_sources(self):
+        ch, note = self.run_it({'title': 'Wells State Park'})
+        self.assertEqual(ch['sources'][0], {'title': 'Wikipedia: Wells State Park', 'url': wikinames.wurl('Wells State Park'), 'at': '2026-12-21', 'rev': 31})
+        self.assertEqual(ch['sources'][1]['title'], 'GBIF: species occurrence records'); self.assertEqual(ch['imgwiki'], 'Wells State Park')
+
+    def test_nothing_is_added_without_a_revision_a_state_or_with_a_disambiguation_page(self):
+        self.assertIsNone(self.run_it({'title': 'Wells State Park'}, rev=None)[0])
+        self.assertIsNone(self.run_it({'title': 'Wells State Park'}, place='Canada')[0])
+        ch, note = self.run_it({'title': 'Wells'}, dis=True); self.assertIsNone(ch); self.assertIn('disambiguation', note)
+
+    def test_no_close_match_adds_nothing(self):
+        ch, note = deadlinks.find_missing(dict(self.P), lambda u: None, lambda n, s: [], lambda n, s, la, lo, c: (None, 'no close article'), lambda g, t: 1, wikinames.wurl, wikinames.base, '2026-12-21')
+        self.assertIsNone(ch); self.assertIn('no close article', note)
 
 
 if __name__ == '__main__': unittest.main()
