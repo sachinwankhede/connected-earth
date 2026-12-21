@@ -40,5 +40,11 @@
  "descFrom": {
   "rule": "role-v1",
   "at": "2026-12-20"
+ },
+ "about": "Einkorn (from German Einkorn, literally \"single grain\") can refer to either a wild species of wheat (Triticum) or a domesticated form of wheat. The wild form is T. boeoticum (syn.",
+ "aboutFrom": {
+  "title": "Triticum monococcum",
+  "rev": 1390072944,
+  "at": "2026-12-18"
  }
 }
