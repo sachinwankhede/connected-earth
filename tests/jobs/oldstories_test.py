@@ -26,6 +26,8 @@ class OldStories(unittest.TestCase):
         out = tempfile.mkdtemp(); done, left = oldstories.gather(self.d, out, get)
         self.assertEqual(sorted(done), ['a', 'fromonly'])                                   # not pilot, not without a story, not already recorded
         self.assertEqual(sorted(x[0] for x in left), ['nopage', 'undated'])
+        v = tempfile.mkdtemp(); os.makedirs(os.path.join(v, 'rejected')); json.dump({}, open(os.path.join(v, 'rejected', 'a.json'), 'w'))   # an earlier run flagged a: the next run does not gather it again
+        out2 = tempfile.mkdtemp(); done2, _ = oldstories.gather(self.d, out2, get, 50, v); self.assertEqual(done2, ['fromonly'])
         its = ai_task.JudgeOld().items(out, tempfile.mkdtemp(), False)
         self.assertEqual([i.id for i in its], ['a', 'fromonly']); self.assertIn('SOURCE TEXT:\nPark text.', its[0].text)
 
