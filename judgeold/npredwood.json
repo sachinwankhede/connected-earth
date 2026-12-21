@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and use language appropriate for a children's nature atlas.",
+ "story": "Redwood National and State Parks on the California coast protect 45 percent of the remaining old-growth coast redwood forest. The redwood is among the tallest and oldest tree species on Earth and grows in humid temperate rainforest. Chinook salmon, northern spotted owls and Steller sea lions also live here.",
+ "matters": "The UN named the parks a World Heritage Site in 1980. Managers use controlled burning to restore the forest toward its condition before 1850.",
+ "page": "Redwood National and State Parks",
+ "id": "npredwood",
+ "name": "Redwood National and State Parks",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6928,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 6976,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6928
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:27:58+00:00"
+}

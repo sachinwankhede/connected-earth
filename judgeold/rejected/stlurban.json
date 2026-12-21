@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the park is home to 'urban coyotes, peregrine falcons, Cooper's hawks, and raccoons'."
+ ],
+ "reason": "The source text does not mention these specific animal species, making the claim unsupported.",
+ "story": "Urban St. Louis is located in Missouri, USA, with coordinates 38.63, -90.25. It is home to Forest Park, a public park in western St. Louis covering 1,326 acres that opened in 1876. The park features meadows, trees, ponds, lakes, and freshwater streams, and has restored prairie and wetlands areas that attract a greater variety of birds and wildlife.",
+ "matters": "The park's restored natural habitats reduce flooding and attract an increased variety of birds and wildlife. These habitats provide homes for many species, including urban coyotes, peregrine falcons, Cooper's hawks, and raccoons.",
+ "page": "Forest Park (St. Louis)",
+ "id": "stlurban",
+ "name": "Urban St. Louis",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7268,
+  "candidatesTokenCount": 73,
+  "totalTokenCount": 7341,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7268
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:32:18+00:00",
+ "rejected": "The text claims the park is home to 'urban coyotes, peregrine falcons, Cooper's hawks, and raccoons'."
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately summarize the source material and are written in an appropriate tone for children.",
+ "story": "Calakmul Biosphere Reserve covers 7,231 km² of Campeche, Mexico, bordering Guatemala. With Guatemala's Maya Biosphere Reserve it forms one of the largest and least disturbed tracts of rainforest in the Americas north of Colombia. The ancient Maya city of Calakmul lies inside it.",
+ "matters": "The reserve holds 5 of the 6 large cats native to Mexico, including jaguars, along with Baird's tapir and spider monkeys. Its status is critically threatened.",
+ "page": "Calakmul Biosphere Reserve",
+ "id": "whcalakmul",
+ "name": "Calakmul Biosphere Reserve",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1548,
+  "candidatesTokenCount": 41,
+  "totalTokenCount": 1589,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1548
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:38:00+00:00"
+}

@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The saguaro blossom is Arizona's state wildflower."
+ ],
+ "reason": "The source text does not mention the saguaro blossom being the state wildflower, making this claim unsupported.",
+ "story": "Saguaro National Park in southeastern Arizona has two districts, east and west of Tucson, covering 92,000 acres. Both preserve Sonoran Desert, including the giant saguaro cactus, which can grow over 40 feet tall. President Hoover first protected the area in 1933.",
+ "matters": "The Rincon Mountains are one of the Madrean Sky Islands and hold many plants and animals that do not live in the Tucson Mountain District. The saguaro blossom is Arizona's state wildflower.",
+ "page": "Saguaro National Park",
+ "id": "npsaguaro",
+ "name": "Saguaro National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6343,
+  "candidatesTokenCount": 63,
+  "totalTokenCount": 6406,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6343
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:28:31+00:00",
+ "rejected": "The saguaro blossom is Arizona's state wildflower."
+}

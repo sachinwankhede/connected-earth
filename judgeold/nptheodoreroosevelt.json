@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, child-friendly, and supported by the source material.",
+ "story": "Theodore Roosevelt National Park in western North Dakota covers 70,446 acres in three separate units, linked by the Maah Daah Hey Trail, with the Little Missouri River flowing through all three. Park officials manage bison, horses and elk to keep the ecosystem in balance.",
+ "matters": "Roosevelt lived in the area after his mother and wife died hours apart in 1884. It is the only US national park named after a single person.",
+ "page": "Theodore Roosevelt National Park",
+ "id": "nptheodoreroosevelt",
+ "name": "Theodore Roosevelt National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4344,
+  "candidatesTokenCount": 40,
+  "totalTokenCount": 4384,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4344
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:29:19+00:00"
+}

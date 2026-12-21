@@ -1,0 +1,29 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The claim that the lion population is 'now only 60% of its original size' is not supported by the source text.",
+  "The claim that 'acacia trees returned' because 'their grazing left less to burn' is not supported by the source text."
+ ],
+ "reason": "The WHY IT MATTERS text includes specific claims about lion population trends and ecological changes (acacia trees returning due to grazing) that are not mentioned or supported by the provided source text.",
+ "story": "Each year about 1.5 million wildebeest and 250,000 zebras walk an 800 km loop, following the rains and fresh grass. Around 250,000 wildebeest die on the way, from thirst, exhaustion and predators. Lions, hyenas and crocodiles live off the herds.",
+ "matters": "It has Africa's largest lion population, but is now only 60% of its original size. When the herds recovered, their grazing left less to burn, and acacia trees returned.",
+ "page": "Serengeti National Park",
+ "id": "serengeti",
+ "name": "Serengeti",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2940,
+  "candidatesTokenCount": 123,
+  "totalTokenCount": 3063,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2940
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:31:31+00:00",
+ "rejected": "The claim that the lion population is 'now only 60% of its original size' is not supported by the source text.; The claim that 'acacia trees returned' because 'their grazing left less to burn' is not supported by the source text."
+}

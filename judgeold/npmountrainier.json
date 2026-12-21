@@ -1,0 +1,32 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in an appropriate tone for children.",
+ "story": "Mount Rainier National Park in Washington protects a 14,406-foot volcano, the highest point in the Cascade Range. Over 25 glaciers descend its flanks, and old-growth forest covers 91,000 acres of the park. It was the fourth national park in the United States, established in 1899.",
+ "matters": "Carbon Glacier is the largest glacier by volume in the contiguous United States. Clouds around the peak drop huge amounts of rain and snow.",
+ "page": "Mount Rainier National Park",
+ "id": "npmountrainier",
+ "name": "Mount Rainier National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4315,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 4360,
+  "cachedContentTokenCount": 1933,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4315
+   }
+  ],
+  "cacheTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1933
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:26:37+00:00"
+}

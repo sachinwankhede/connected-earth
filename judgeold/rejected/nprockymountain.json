@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "Elk, the second-largest deer species"
+ ],
+ "reason": "The source text does not contain information about elk being the second-largest deer species.",
+ "story": "Rocky Mountain National Park in Colorado sits on the Continental Divide, with 150 lakes and about 450 miles of rivers and streams. Its habitats run from wooded forest to mountain tundra. Elk, the second-largest deer species, live in its meadows and forests. The headwaters of the Colorado River are here.",
+ "matters": "The Continental Divide gives the east and west sides of the park different climates. UNESCO made it one of the first World Biosphere Reserves in 1976.",
+ "page": "Rocky Mountain National Park",
+ "id": "nprockymountain",
+ "name": "Rocky Mountain National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6883,
+  "candidatesTokenCount": 57,
+  "totalTokenCount": 6940,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6883
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:28:16+00:00",
+ "rejected": "Elk, the second-largest deer species"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "Capitol Reef in south-central Utah is about 60 miles long and only 6 miles wide. It protects most of the Waterpocket Fold, a nearly 100-mile rocky spine and a warp in the Earth's crust 65 million years old. It is named for white sandstone cliffs with domes like those on capitol buildings.",
+ "matters": "Locally, a \"reef\" is any rocky barrier to land travel, as ocean reefs are barriers to sea travel. The area became a national monument in 1937 and a national park in 1971.",
+ "page": "Capitol Reef National Park",
+ "id": "npcapitolreef",
+ "name": "Capitol Reef National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5490,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 5535,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5490
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:07:24+00:00"
+}

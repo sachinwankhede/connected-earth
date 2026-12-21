@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the volcano moved 200 miles, but the source text states it moved 195 miles."
+ ],
+ "reason": "The distance mentioned in the story text contradicts the specific measurement provided in the source text.",
+ "story": "Pinnacles National Park in central California protects the eroded remains of half of an extinct volcano, which has moved 200 miles along the San Andreas Fault. Its talus caves house at least 13 bat species. It became a national monument in 1908 and a national park in 2013.",
+ "matters": "Prairie falcons find prime habitat here, and captive-hatched California condors are released here. Condors were extinct in the wild in 1987 and have since been reintroduced.",
+ "page": "Pinnacles National Park",
+ "id": "nppinnacles",
+ "name": "Pinnacles National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5215,
+  "candidatesTokenCount": 72,
+  "totalTokenCount": 5287,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5215
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:27:42+00:00",
+ "rejected": "The text claims the volcano moved 200 miles, but the source text states it moved 195 miles."
+}

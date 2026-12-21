@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The source text does not mention the Kaibab squirrel or its diet."
+ ],
+ "reason": "The texts include specific biological information about the Kaibab squirrel that is not supported by the provided source text.",
+ "story": "Grand Canyon National Park covers 1,901 square miles of northwestern Arizona around a gorge of the Colorado River. UNESCO named it a World Heritage Site in 1979. The Kaibab squirrel lives only in the ponderosa forests of the North Rim, eating pine seeds and underground truffles.",
+ "matters": "The Kaibab squirrel, the ponderosa pines and the fungi near them depend on one another. The squirrel lives only on the Kaibab Plateau.",
+ "page": "Grand Canyon National Park",
+ "id": "npgrandcanyon",
+ "name": "Grand Canyon National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4622,
+  "candidatesTokenCount": 67,
+  "totalTokenCount": 4689,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4622
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:11:24+00:00",
+ "rejected": "The source text does not mention the Kaibab squirrel or its diet."
+}

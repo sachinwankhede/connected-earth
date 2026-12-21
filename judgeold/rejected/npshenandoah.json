@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The claim that the American black bear is 'North America's smallest and most widespread bear' is not supported by the source text."
+ ],
+ "reason": "The source text mentions the black bear as a mammal found in the park but does not provide the specific claim about it being the smallest or most widespread bear in North America.",
+ "story": "Shenandoah National Park covers part of the Blue Ridge Mountains in Virginia, with Skyline Drive running along the ridge. Almost 40% of its land, 79,579 acres, is designated wilderness. The American black bear, North America's smallest and most widespread bear, lives in these mountains.",
+ "matters": "The land lost about half its trees to chestnut blight before it became a park. Some of its exposed rock is more than a billion years old.",
+ "page": "Shenandoah National Park",
+ "id": "npshenandoah",
+ "name": "Shenandoah National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5773,
+  "candidatesTokenCount": 91,
+  "totalTokenCount": 5864,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5773
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:29:03+00:00",
+ "rejected": "The claim that the American black bear is 'North America's smallest and most widespread bear' is not supported by the source text."
+}

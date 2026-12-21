@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for a children's nature atlas.",
+ "story": "Lassen Volcanic National Park in northeastern California is dominated by Lassen Peak, the largest plug dome volcano in the world and the southernmost in the Cascade Range. All four volcano types can be found here. Boiling mud pots, fumaroles and hot springs show the area is still active.",
+ "matters": "A series of eruptions from 1914 to 1917 helped lead to national park status in 1916. The Atsugewi lived in the area long before settlers arrived.",
+ "page": "Lassen Volcanic National Park",
+ "id": "nplassen",
+ "name": "Lassen Volcanic National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5414,
+  "candidatesTokenCount": 50,
+  "totalTokenCount": 5464,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5414
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:23:18+00:00"
+}

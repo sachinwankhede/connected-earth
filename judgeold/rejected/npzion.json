@@ -1,0 +1,29 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims there are 32 reptiles, but the source text states there are 28.",
+  "The text claims there are 75 mammals, but the source text states there are 79."
+ ],
+ "reason": "The numbers provided in the STORY text regarding the count of reptiles and mammals do not match the data provided in the SOURCE TEXT.",
+ "story": "Zion National Park in Utah sits where the Colorado Plateau, the Great Basin and the Mojave Desert meet. Its four life zones hold 289 bird species, 75 mammals, including 19 bats, and 32 reptiles. Desert bighorn sheep, rated sensitive to extinction, live in its canyons.",
+ "matters": "Three regions meeting in one place give Zion unusual plant and animal variety. Zion Canyon is 15 miles long and up to 2,640 feet deep.",
+ "page": "Zion National Park",
+ "id": "npzion",
+ "name": "Zion National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6378,
+  "candidatesTokenCount": 100,
+  "totalTokenCount": 6478,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6378
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:30:43+00:00",
+ "rejected": "The text claims there are 32 reptiles, but the source text states there are 28.; The text claims there are 75 mammals, but the source text states there are 79."
+}

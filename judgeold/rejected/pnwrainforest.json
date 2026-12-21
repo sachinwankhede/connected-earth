@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "Salmon feed on ocean krill"
+ ],
+ "reason": "The source text does not mention salmon or their diet, making this claim unsupported.",
+ "story": "Olympic's Hoh Rainforest is among the rainiest places in the United States. Sitka spruce and western hemlock here can top 90 m, and mosses coat their bark. Salmon feed on ocean krill, then black bears and bald eagles feed on the salmon. Cougars hunt elk.",
+ "matters": "Olympic National Park is a World Heritage Site and a biosphere reserve. Inside it the forest is protected from commercial exploitation, but much of the forest along the river below the park was logged within the last century.",
+ "page": "Hoh Rain Forest",
+ "id": "pnwrainforest",
+ "name": "Pacific Northwest Rainforest",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1545,
+  "candidatesTokenCount": 53,
+  "totalTokenCount": 1598,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1545
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:31:14+00:00",
+ "rejected": "Salmon feed on ocean krill"
+}

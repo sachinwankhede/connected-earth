@@ -1,0 +1,30 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the park has the highest flora biodiversity of any American national park, but the source text only states it has the highest degree of flora biodiversity of any American national park in the context of the park's vast forests.",
+  "The text claims the Skagit River divides the park into northern and southern sections, but the source text clarifies the river flows through the reservoirs of Ross Lake National Recreation Area, which bisects the park.",
+  "The text claims Whitebark pine often marks the tree line, but this information is not present in the source text."
+ ],
+ "reason": "The texts contain claims not supported by the source text and misrepresent the geographical relationship between the park and the Skagit River.",
+ "story": "North Cascades National Park in Washington covers more than 500,000 acres and holds the most expansive glacial system in the contiguous United States. Its forests have the highest flora biodiversity of any American national park. The Skagit River divides it into northern and southern sections.",
+ "matters": "The first significant human impact came in the 1920s, when dams were built in the Skagit valley. Whitebark pine, the highest-elevation pine in these mountains, often marks the tree line.",
+ "page": "North Cascades National Park",
+ "id": "npnorthcascades",
+ "name": "North Cascades National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6823,
+  "candidatesTokenCount": 170,
+  "totalTokenCount": 6993,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6823
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:27:09+00:00",
+ "rejected": "The text claims the park has the highest flora biodiversity of any American national park, but the source text only states it has the highest degree of flora biodiversity of any American national park in the context of the park's vast forests.; The text claims the Skagit River divides the park into northern and southern sections, but the source text clarifies the river flows through the reservoirs of Ross Lake National Recreation Area, which bisects the park.; The text claims Whitebark pine often marks the tree line, but this information is not present in the source text."
+}

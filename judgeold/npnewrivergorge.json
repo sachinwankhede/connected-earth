@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information in the source text and are written in a tone appropriate for a children's nature atlas.",
+ "story": "New River Gorge in southern West Virginia stretches 53 miles from below Hinton to Hawks Nest State Park. It was established as a national river in 1978 and became a national park and preserve in 2020. It has some of the country's best whitewater rafting and is a popular climbing area.",
+ "matters": "The 1978 law set out to keep an important stretch of the New River free-flowing. The river begins in North Carolina and flows north into the West Virginia mountains.",
+ "page": "New River Gorge National Park and Preserve",
+ "id": "npnewrivergorge",
+ "name": "New River Gorge National Park and Preserve",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2388,
+  "candidatesTokenCount": 50,
+  "totalTokenCount": 2438,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2388
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:26:53+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for a children's nature atlas.",
+ "story": "Sequoia National Park in California protects 404,064 acres in the southern Sierra Nevada, from foothills to Mount Whitney, the highest point in the contiguous United States. The General Sherman Tree, the largest tree on Earth by volume, grows in its Giant Forest. Bobcats, mule deer and rattlesnakes live in the foothills.",
+ "matters": "The Giant Forest holds five of the ten largest trees in the world. UNESCO named the area a Biosphere Reserve in 1976.",
+ "page": "Sequoia National Park",
+ "id": "npsequoia",
+ "name": "Sequoia National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4917,
+  "candidatesTokenCount": 50,
+  "totalTokenCount": 4967,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4917
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:28:48+00:00"
+}

@@ -1,0 +1,30 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The claim that 'Bears also eat berries and deer' is not supported by the source text.",
+  "The claim that 'bobcats hunt deer' is not supported by the source text.",
+  "The claim that 'About 1,500 black bears live here' contradicts the source text which states 'An estimated 1,900 black bears reside in the park'."
+ ],
+ "reason": "The texts contain inaccurate information regarding bear and bobcat diets not found in the source, and provide an incorrect population count for black bears.",
+ "story": "Great Smoky Mountains National Park covers 2,114 km² across Tennessee and North Carolina. Oaks feed deer, squirrels, turkeys and black bears. Bears also eat berries and deer, and bobcats hunt deer.",
+ "matters": "It is one of the largest protected areas in the eastern United States. About 1,500 black bears live here, roughly two per square mile.",
+ "page": "Great Smoky Mountains National Park",
+ "id": "smokies",
+ "name": "Great Smoky Mountains",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7147,
+  "candidatesTokenCount": 138,
+  "totalTokenCount": 7285,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7147
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:31:50+00:00",
+ "rejected": "The claim that 'Bears also eat berries and deer' is not supported by the source text.; The claim that 'bobcats hunt deer' is not supported by the source text.; The claim that 'About 1,500 black bears live here' contradicts the source text which states 'An estimated 1,900 black bears reside in the park'."
+}

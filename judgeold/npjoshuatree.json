@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "Joshua Tree National Park in southeastern California covers 1,242 square miles across two deserts: the higher Mojave and the lower Colorado. It is named for the Joshua tree, which grows in the park and the area around it. Congress made it a national park in 1994.",
+ "matters": "Elevation decides which desert you are in, and each has its own ecosystem. More than half of the park is designated wilderness.",
+ "page": "Joshua Tree National Park",
+ "id": "npjoshuatree",
+ "name": "Joshua Tree National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5974,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 6019,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5974
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:18:20+00:00"
+}

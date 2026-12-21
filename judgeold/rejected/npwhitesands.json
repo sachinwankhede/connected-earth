@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the park protects the southern 41% of the dunefield, but the source text states it protects 42%."
+ ],
+ "reason": "The percentage of the dunefield protected by the park is incorrectly stated in the STORY text compared to the source material.",
+ "story": "White Sands National Park in New Mexico protects the southern 41% of a 275-square-mile field of gypsum dunes in the Tularosa Basin, the largest of its kind on Earth. Dunes reach 60 feet. About 12,000 years ago the basin held large lakes, grasslands and Ice Age mammals.",
+ "matters": "At least 45 species live only in this park, 40 of them moths. Several animals here are white or off-white.",
+ "page": "White Sands National Park",
+ "id": "npwhitesands",
+ "name": "White Sands National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7066,
+  "candidatesTokenCount": 84,
+  "totalTokenCount": 7150,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7066
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:29:55+00:00",
+ "rejected": "The text claims the park protects the southern 41% of the dunefield, but the source text states it protects 42%."
+}

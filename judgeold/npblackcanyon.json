@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for a children's nature atlas.",
+ "story": "Black Canyon of the Gunnison in western Colorado holds 12 miles of the Gunnison River's 48-mile canyon. Parts of the gorge get only 33 minutes of sunlight a day. The river drops an average of 34 feet per mile, the fifth steepest mountain descent in North America.",
+ "matters": "It became a national monument in 1933 and a national park in 1999, when 4,000 acres of BLM land were added. The canyon continues upstream and downstream into other protected areas.",
+ "page": "Black Canyon of the Gunnison National Park",
+ "id": "npblackcanyon",
+ "name": "Black Canyon of the Gunnison National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4316,
+  "candidatesTokenCount": 50,
+  "totalTokenCount": 4366,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4316
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:04:19+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information in the source text and are written in a tone appropriate for children.",
+ "story": "Indiana Dunes National Park runs about 15 miles along the southern shore of Lake Michigan and covers 15,349 acres. Congress authorized it in 1966 as a national lakeshore, and it became the nation's 61st national park in 2019.",
+ "matters": "Beachgrasses grow on the first line of coastal dunes, and their creeping underground stems hold shifting sand. The park also includes outlying areas such as Pinhook Bog and Hoosier Prairie.",
+ "page": "Indiana Dunes National Park",
+ "id": "npindianadunes",
+ "name": "Indiana Dunes National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7077,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 7122,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7077
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:15:15+00:00"
+}

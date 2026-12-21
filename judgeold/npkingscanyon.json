@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and use language appropriate for a children's nature atlas.",
+ "story": "Kings Canyon National Park in California is a glacier-carved valley more than a mile deep, with several 14,000-foot peaks. It holds some of the world's largest stands of giant sequoia. General Grant, in Grant Grove, is the second-largest tree in the world by trunk volume.",
+ "matters": "The park began in 1890 to save a small area of giant sequoias from logging. Nearly 90 percent of it and Sequoia combined is wilderness.",
+ "page": "Kings Canyon National Park",
+ "id": "npkingscanyon",
+ "name": "Kings Canyon National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6813,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 6861,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6813
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:19:54+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "Isle Royale National Park in Michigan is the largest natural island in Lake Superior, 45 miles long and 9 wide, with more than 400 small islands around it. Its topsoil is thin, which favors trees with shallow, spreading roots such as balsam fir, white spruce and black spruce.",
+ "matters": "It is the fifth-largest lake island in the world. It became a wilderness area in 1976 and a UNESCO Biosphere Reserve in 1980.",
+ "page": "Isle Royale National Park",
+ "id": "npisleroyale",
+ "name": "Isle Royale National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5958,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 6003,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5958
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:15:35+00:00"
+}

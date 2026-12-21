@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "Petrified Forest National Park in northeastern Arizona covers about 346 square miles and is named for its petrified wood. Fallen trees from the Late Triassic, about 225 million years ago, lie in the colorful Chinle Formation. The north of the park reaches into the Painted Desert.",
+ "matters": "More than 400 plant species, over 200 bird species, pronghorn, coyotes, bobcats and seven kinds of amphibians live here. It became a national monument in 1906 and a national park in 1962.",
+ "page": "Petrified Forest National Park",
+ "id": "nppetrifiedforest",
+ "name": "Petrified Forest National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7238,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 7283,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7238
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:27:26+00:00"
+}

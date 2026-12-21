@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "Great Sand Dunes National Park in Colorado holds the tallest sand dunes in North America, up to 750 feet high, covering about 30 square miles. Winds from the southwest blew the sand against the Sangre de Cristo Mountains over tens of thousands of years. Visitors walk across the shallow Medano Creek in spring and summer to reach them.",
+ "matters": "The system has four parts: the mountain watershed, the dune field, the sand sheet and the sabkha. Its watershed includes alpine tundra, subalpine forest and riparian zones.",
+ "page": "Great Sand Dunes National Park and Preserve",
+ "id": "npgreatsanddunes",
+ "name": "Great Sand Dunes National Park and Preserve",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7226,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 7271,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7226
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:14:27+00:00"
+}

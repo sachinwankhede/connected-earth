@@ -1,0 +1,30 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The STORY claims the park was 'formally dedicated in 1971', which is not supported by the SOURCE TEXT.",
+  "The STORY mentions 'resident feral horses', which is not supported by the SOURCE TEXT.",
+  "The WHY IT MATTERS text claims the park 'contains the United States' largest concentration of first magnitude springs in dolomite rock', which is not supported by the SOURCE TEXT."
+ ],
+ "reason": "The texts contain specific claims about the park's history, wildlife, and geological features that are not present in the provided source material.",
+ "story": "The Ozark National Scenic Riverways covers 80,000 acres in the Ozarks of southern Missouri in the U.S. Created by an Act of Congress in 1964 and formally dedicated in 1971, the park protects the Current and Jacks Fork rivers. It is home to many caves, resident feral horses, and abundant animal and plant species.",
+ "matters": "The park protects the Current and Jacks Fork rivers and contains the United States' largest concentration of first magnitude springs in dolomite rock. It provides a protected habitat for abundant animal and plant species.",
+ "page": "Ozarks",
+ "id": "ozarks",
+ "name": "Ozark Forest and Streams",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6955,
+  "candidatesTokenCount": 140,
+  "totalTokenCount": 7095,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6955
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:30:59+00:00",
+ "rejected": "The STORY claims the park was 'formally dedicated in 1971', which is not supported by the SOURCE TEXT.; The STORY mentions 'resident feral horses', which is not supported by the SOURCE TEXT.; The WHY IT MATTERS text claims the park 'contains the United States' largest concentration of first magnitude springs in dolomite rock', which is not supported by the SOURCE TEXT."
+}

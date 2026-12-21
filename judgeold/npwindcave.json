@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "Wind Cave National Park in South Dakota was established in 1903 and was the first cave in the world designated a national park. About 95% of the world's discovered boxwork formations are found here, and 168 miles of passage are explored. Air moves in and out as if the cave were breathing.",
+ "matters": "The prairie above is the largest remaining natural mixed-grass prairie in the United States. Black-tailed prairie dogs, which don't truly hibernate, live on the Great Plains.",
+ "page": "Wind Cave National Park",
+ "id": "npwindcave",
+ "name": "Wind Cave National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2976,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3021,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2976
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:30:11+00:00"
+}

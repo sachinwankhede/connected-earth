@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims there are three ecosystems, but the source text states there are five classifications of vegetation types and mentions three distinct ecosystems in one paragraph while listing five in another."
+ ],
+ "reason": "The text provides a simplified and potentially confusing count of the park's ecosystems that contradicts the more detailed classification provided in the source text.",
+ "story": "Olympic National Park in Washington has four regions: the Pacific coast, west-side temperate rainforest, alpine areas and the drier eastern forests. Its rainforest is dominated by conifers: Sitka spruce, western hemlock, Douglas-fir and western redcedar, not tropical broadleaf trees.",
+ "matters": "Three ecosystems share one park, from beach to rainforest to alpine meadow. Its glaciers shrank from 266 in 1982 to 184 by 2009.",
+ "page": "Olympic National Park",
+ "id": "usolympicnationalpark",
+ "name": "Olympic National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4691,
+  "candidatesTokenCount": 91,
+  "totalTokenCount": 4782,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4691
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:32:34+00:00",
+ "rejected": "The text claims there are three ecosystems, but the source text states there are five classifications of vegetation types and mentions three distinct ecosystems in one paragraph while listing five in another."
+}

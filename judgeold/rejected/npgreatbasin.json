@@ -1,0 +1,29 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text mentions 'Methuselah' as a bristlecone pine in the park.",
+  "The text mentions 'Clark's nutcrackers' as a species in the park."
+ ],
+ "reason": "The provided source text does not contain information about a tree named Methuselah or the behavior of Clark's nutcrackers, making these claims unsupported by the source.",
+ "story": "Great Basin National Park in eastern Nevada protects 77,180 acres, including groves of ancient bristlecone pines, Lehman Caves, Wheeler Peak Glacier and some of the darkest night skies in the contiguous United States. Bristlecones are the oldest known living non-clonal organisms.",
+ "matters": "One Great Basin bristlecone, Methuselah, is 4,858 years old. Clark's nutcrackers bury pine seeds in late summer and fall, then find them again by memory in winter and spring.",
+ "page": "Great Basin National Park",
+ "id": "npgreatbasin",
+ "name": "Great Basin National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2638,
+  "candidatesTokenCount": 102,
+  "totalTokenCount": 2740,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2638
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:11:40+00:00",
+ "rejected": "The text mentions 'Methuselah' as a bristlecone pine in the park.; The text mentions 'Clark's nutcrackers' as a species in the park."
+}

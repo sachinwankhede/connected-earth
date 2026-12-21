@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in an appropriate tone for children.",
+ "story": "Canyonlands in southeastern Utah is carved into canyons, mesas and buttes by the Colorado and Green rivers. It has four districts: Island in the Sky, the Needles, the Maze, and the rivers. Congress created the park in 1964.",
+ "matters": "Bates Wilson, superintendent of Arches, began exploring the area in the early 1950s and pushed for a new park after seeing the Needles. Edward Abbey called it \"the most weird, wonderful, magical place on earth.\"",
+ "page": "Canyonlands National Park",
+ "id": "npcanyonlands",
+ "name": "Canyonlands National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4882,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 4927,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4882
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:04:35+00:00"
+}

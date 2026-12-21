@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "Kobuk Valley National Park lies about 25 miles north of the Arctic Circle in northwestern Alaska. It was set aside in 1980 to protect the 100-foot Great Kobuk Sand Dunes and caribou migration routes. It covers 1,750,716 acres and has no roads or designated trails.",
+ "matters": "It is one of the least-visited national parks, reached only by chartered air taxi. Tundra caribou are adapted for extreme cold, and some herds make long-distance migrations.",
+ "page": "Kobuk Valley National Park",
+ "id": "npkobukvalley",
+ "name": "Kobuk Valley National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2450,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2495,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2450
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:20:11+00:00"
+}

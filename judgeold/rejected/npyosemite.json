@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "Records show nutcrackers eating whitebark pine, deer eating fireweed, and black bears, coyotes and cougars eating deer."
+ ],
+ "reason": "The source text does not contain information about the specific diets of these animals.",
+ "story": "Yosemite covers 1,187 square miles of granite cliffs, waterfalls, giant sequoia groves, lakes and glaciers, and has been a World Heritage Site since 1984. Records show nutcrackers eating whitebark pine, deer eating fireweed, and black bears, coyotes and cougars eating deer.",
+ "matters": "About four million people visit each year, most staying in the valley's seven square miles. The park is still recognized for its biological diversity.",
+ "page": "Yosemite National Park",
+ "id": "npyosemite",
+ "name": "Yosemite National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7177,
+  "candidatesTokenCount": 71,
+  "totalTokenCount": 7248,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7177
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:30:27+00:00",
+ "rejected": "Records show nutcrackers eating whitebark pine, deer eating fireweed, and black bears, coyotes and cougars eating deer."
+}

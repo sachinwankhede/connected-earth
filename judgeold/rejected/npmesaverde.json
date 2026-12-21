@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text mentions 'Pinyon–juniper woodland long gave Southwest peoples fuel and pinyon nuts' which is not supported by the provided SOURCE TEXT."
+ ],
+ "reason": "The text includes information about pinyon-juniper woodland that is not present in the source text provided.",
+ "story": "Mesa Verde National Park in southwestern Colorado, established in 1906, protects more than 5,000 archaeological sites, including 600 cliff dwellings. It is the largest archaeological preserve in the United States. Cliff Palace is one of the largest cliff dwellings in North America.",
+ "matters": "The Ancestral Puebloans farmed corn, beans and squash and began building the cliff dwellings by the end of the 12th century. Pinyon–juniper woodland long gave Southwest peoples fuel and pinyon nuts.",
+ "page": "Mesa Verde National Park",
+ "id": "npmesaverde",
+ "name": "Mesa Verde National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6507,
+  "candidatesTokenCount": 86,
+  "totalTokenCount": 6593,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6507
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:23:51+00:00",
+ "rejected": "The text mentions 'Pinyon–juniper woodland long gave Southwest peoples fuel and pinyon nuts' which is not supported by the provided SOURCE TEXT."
+}

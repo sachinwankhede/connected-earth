@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "Kenai Fjords National Park in south-central Alaska covers 669,984 acres around the Harding Icefield, one of the largest ice fields in the United States. At least 38 glaciers flow from it. Brown and black bears, moose, sea otters, harbor seals and humpback and killer whales live here.",
+ "matters": "The fjords are glacial valleys that rising seas and sinking land have flooded. A narrow fringe of forest lies between the mountains and the sea.",
+ "page": "Kenai Fjords National Park",
+ "id": "npkenaifjords",
+ "name": "Kenai Fjords National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4019,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 4064,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4019
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:19:37+00:00"
+}

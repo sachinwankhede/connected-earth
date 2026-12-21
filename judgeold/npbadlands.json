@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for a children's nature atlas.",
+ "story": "Badlands National Park in southwestern South Dakota protects 242,756 acres of sharply eroded buttes and pinnacles, along with the largest undisturbed mixed grass prairie in the United States. The black-footed ferret, one of the most endangered mammals in the world, was reintroduced to the wild here.",
+ "matters": "The Oglala Lakota co-manage the South Unit with the National Park Service. It was authorized as a national monument in 1929 and became a national park in 1978.",
+ "page": "Badlands National Park",
+ "id": "npbadlands",
+ "name": "Badlands National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5264,
+  "candidatesTokenCount": 50,
+  "totalTokenCount": 5314,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5264
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T19:56:48+00:00"
+}

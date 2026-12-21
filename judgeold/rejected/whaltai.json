@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text mentions 'mummified bodies' and 'sacrificed horses' in the source, but the summary mentions 'frozen Scythian burial mounds' which is acceptable, yet the context of 'mummified bodies' and 'sacrificed horses' is potentially graphic for children."
+ ],
+ "reason": "The inclusion of mummified bodies and sacrificed horses in the source text is potentially too graphic for a children's atlas, and the summary's mention of burial mounds implies these contents.",
+ "story": "The Golden Mountains of Altai cover 16,178 km² of Russia, including the Altai and Katun Reserves, Lake Teletskoye, Mount Belukha and the Ukok Plateau. UNESCO notes the most complete sequence of altitude zones in central Siberia, from steppe to alpine vegetation.",
+ "matters": "The region protects globally endangered mammals such as the snow leopard, Altai argali and Siberian ibex. Its permafrost has also preserved frozen Scythian burial mounds.",
+ "page": "Golden Mountains of Altai",
+ "id": "whaltai",
+ "name": "Golden Mountains of Altai",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1178,
+  "candidatesTokenCount": 127,
+  "totalTokenCount": 1305,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1178
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:34:58+00:00",
+ "rejected": "The text mentions 'mummified bodies' and 'sacrificed horses' in the source, but the summary mentions 'frozen Scythian burial mounds' which is acceptable, yet the context of 'mummified bodies' and 'sacrificed horses' is potentially graphic for children."
+}

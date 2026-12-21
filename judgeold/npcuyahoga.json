@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for a children's nature atlas.",
+ "story": "Cuyahoga Valley National Park in Ohio covers 32,783 acres along the Cuyahoga River between Akron and Cleveland. It reclaims an industrial, commercial and rural landscape. It is the only national park in Ohio, and the only one that began as a national recreation area.",
+ "matters": "It is next to two large urban areas, yet it is one of three national parks in the Great Lakes Basin.",
+ "page": "Cuyahoga Valley National Park",
+ "id": "npcuyahoga",
+ "name": "Cuyahoga Valley National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6234,
+  "candidatesTokenCount": 50,
+  "totalTokenCount": 6284,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6234
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:08:33+00:00"
+}
