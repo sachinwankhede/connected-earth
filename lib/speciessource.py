@@ -5,7 +5,7 @@ so the sentence links to the exact revision it was read from (lib/sourcelinks.py
 Old values have neither yet: the two limits below are today's counts and only fall, so a new value without its revision or date fails the data pull request. The re-check job (#1792) fills the old ones."""
 import re, json, os, urllib.parse
 
-ABOUT_UNSTAMPED_LIMIT = 326   # titles in about.json (species and place names) with no revision recorded (18 Dec, #1662): a ratchet, lowered as the re-check job (#1792) records them; a new sentence always has one
+ABOUT_UNSTAMPED_LIMIT = 5   # titles in about.json (species and place names) with no revision recorded (18 Dec, #1662): a ratchet, lowered as the re-check job (#1792) records them; a new sentence always has one
 NAME_UNSOURCED_LIMIT = 0   # species rows (taxa) with a name and no `nameFrom` (19 Dec, #1802 stage 4): the same ratchet; the name-source job (jobs/recheck.py namefrom) sets it for each row and the limit goes to 0 when it has run
 CONSERVATION_UNDATED_LIMIT = 0   # conservation entries with no `at` (18 Dec, #1662): the same ratchet
 
@@ -39,11 +39,11 @@ def _load(root, *p):
     return json.load(open(f, encoding='utf-8')) if os.path.exists(f) else None
 
 def counts(root):
-    """(sentences with no revision recorded, conservation entries with no date)."""
+    """(sentences with no revision recorded, conservation entries with no date). An empty entry (Wikipedia has no page for the title) holds no sentence, so it needs no revision."""
     about = _load(root, 'data', 'species', 'about.json') or {}; src = _load(root, 'data', 'species', 'about_source.json') or {}
     import species as _s
     cons = [r['cons'] for r in _s.table(root).values() if r.get('cons')]   # the status each species row carries (#1802 stage 3)
-    return sum(1 for t in about if not isinstance((src.get(t) or {}).get('rev'), int)), sum(1 for v in cons if not v.get('at'))
+    return sum(1 for t, v in about.items() if v and not isinstance((src.get(t) or {}).get('rev'), int)), sum(1 for v in cons if not v.get('at'))
 
 def row_errors(root):
     """A species row that records where its sentence came from (`aboutFrom`, #1802) must say it fully and truthfully: the row has a sentence, the title is the row's own Wikipedia page, the revision is a whole number and the day is a date."""

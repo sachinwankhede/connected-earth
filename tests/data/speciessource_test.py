@@ -31,7 +31,11 @@ class T(unittest.TestCase):
         finally: ss.ABOUT_UNSTAMPED_LIMIT, ss.CONSERVATION_UNDATED_LIMIT = old
 
     def test_the_limits_are_todays_counts_for_the_real_data_at_most(self):
-        self.assertEqual(ss.ABOUT_UNSTAMPED_LIMIT, 326); self.assertEqual(ss.CONSERVATION_UNDATED_LIMIT, 0)
+        self.assertEqual(ss.ABOUT_UNSTAMPED_LIMIT, 5); self.assertEqual(ss.CONSERVATION_UNDATED_LIMIT, 0)
+
+    def test_an_empty_about_entry_needs_no_revision(self):   # #1662: Wikipedia has no page for the title, so there is no sentence to stamp
+        r = tree({'A': 'x', 'B': '', 'C': 'z'}, {'C': {'rev': 5, 'at': 'd'}}, {})
+        self.assertEqual(ss.counts(r)[0], 1)   # only A: B is empty, C has its revision
 
 if __name__ == '__main__': unittest.main()
 
