@@ -244,6 +244,8 @@ class DescFrom(unittest.TestCase):   # #1921: how a description was made
         other = ss.desc_counts(d)[0] - 3   # rows the fixture already has, with a description
         c = rc.record_desc_from(d, '2026-12-20', 0, False); t = species.table(d)
         self.assertEqual(c, {'role-v1': 1, 'legacy': 2 + other})
+        import jsonschema; sch = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'build', 'schemas', 'species-row.schema.json')))
+        for k in ('a1', 'b1'): self.assertIsNone(next((e for e in jsonschema.Draft7Validator(sch).iter_errors(t[k]) if 'descFrom' in str(e.path) or 'descFrom' in e.message), None))   # the row schema allows the record (the first run failed the gate without it)
         self.assertEqual(t['a1']['descFrom'], {'rule': 'role-v1', 'at': '2026-12-20'}); self.assertEqual(t['b1']['descFrom'], {'rule': 'legacy'})
         self.assertEqual(ss.desc_counts(d), (0, 2 + other, 0)); self.assertEqual(rc.record_desc_from(d, '2026-12-21', 0, False), {})
     def test_a_false_role_v1_is_an_error(self):
