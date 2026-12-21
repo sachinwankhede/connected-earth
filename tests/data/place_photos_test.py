@@ -79,7 +79,7 @@ class WriterTests(unittest.TestCase):
         w = self.fresh(); w.put('bb', row(), b'J2')
         for path, data in w._write.items(): pp._write_bytes(path, data)   # the files are written, the job dies before the lists
         w = self.fresh(); errs = w.check()
-        self.assertEqual(errs, ['photos/places/bb.jpg is not listed in places.json'])   # never a list row without its file
+        self.assertEqual(errs, ['photos/places/bb.jpg is not named by any place record'])   # never a list row without its file
         self.assertEqual(w.repair(), ['photos/places/bb.jpg']); self.assertEqual(self.fresh().check(), [])
 
     def test_check_finds_what_the_validator_must_catch(self):
@@ -87,7 +87,7 @@ class WriterTests(unittest.TestCase):
         os.remove(os.path.join(self.d, 'photos/places/aa.jpg'))
         pp._write_bytes(os.path.join(self.d, 'photos/places/congo.jpg'), b'x'); pp._write_bytes(os.path.join(self.d, 'photos/places-lg/zz.webp'), b'x')
         errs = self.fresh().check()
-        self.assertEqual(len(errs), 3, errs); self.assertTrue(any('aa.jpg is missing' in e for e in errs)); self.assertTrue(any('congo.jpg is not listed' in e for e in errs)); self.assertTrue(any('zz.webp is not listed' in e for e in errs))
+        self.assertEqual(len(errs), 3, errs); self.assertTrue(any('aa.jpg but the file is missing' in e for e in errs)); self.assertTrue(any('congo.jpg is not named' in e for e in errs)); self.assertTrue(any('zz.webp is not named' in e for e in errs))
 
 
 if __name__ == '__main__': unittest.main()
