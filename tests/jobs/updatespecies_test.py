@@ -90,7 +90,8 @@ class Repage(PT.Base):
         self.assertEqual(r['status'], 'updated'); self.assertNotEqual(self.row().get('wiki'), 'Right page')
         r = U.run(self.d, [{'sid': 'ss00-x', 'page': 'Right page'}], dry=False, src=self.Src(txt, lat))[0]
         self.assertEqual(r['status'], 'updated', r); row = self.row(); self.assertEqual((row['wiki'], row['about']), ('Right page', txt))
-        self.assertEqual(json.load(open(os.path.join(self.d, 'data/species/about.json')))['Right page'], txt)   # the raw extract, as fetched
+        self.assertFalse(os.path.exists(os.path.join(self.d, 'data/species/about.json')))   # the sentence is on the row (#1968)
+        self.assertNotIn('aboutFrom', row)   # this fake source answers no revision: nothing is recorded
 
     def test_a_summary_with_only_the_common_name_passes_when_wikidata_says_the_page_is_that_taxon(self):   # the prairie rattlesnake, gizzard shad and southern rock agama pages (17 Dec)
         lat = self.row()['latin']; txt = 'The prairie rattlesnake is a venomous pit viper native to the western United States and southwestern Canada.'

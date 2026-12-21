@@ -224,6 +224,7 @@ class Rows:
         if 'nameFrom' not in changes and old.get('name') != new.get('name'): new.pop('nameFrom', None)   # the source showed the old name (#1799)
         if new.get('nameFrom') is None: new.pop('nameFrom', None)
         elif 'nameFrom' in changes: new['nameFrom'] = sourcelinks.compact_name_from(new['nameFrom'])   # the link is built from the ids, not stored (#1852)
+        if new.get('aboutFrom') is None: new.pop('aboutFrom', None)   # no recorded source for a sentence: the key goes, it is not written as null (#1968)
         if new.get('desc') is None: new.pop('desc', None)   # a role-v1 row stores no sentence (#1921): the key goes, it is not written as null
         if new.get('stage') is None: new.pop('stage', None)   # no stage means main: the key goes, it is not written as null
         if new == old: return self._result('update', 'unchanged', sid, dry)

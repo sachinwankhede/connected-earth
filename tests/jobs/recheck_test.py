@@ -17,39 +17,6 @@ def api(*pages, redirects=None):
 
 ROWS = {'a1': {'name': 'Aardwolf', 'wiki': 'Aardwolf', 'latin': 'Proteles cristatus'}, 'b1': {'name': 'Serviceberry', 'wiki': 'Amelanchier', 'latin': 'Amelanchier alnifolia'}}
 
-class About(unittest.TestCase):
-    def test_a_sentence_still_at_the_start_of_the_page_is_stamped_with_its_revision(self):
-        r = tree({'Aardwolf': 'The aardwolf is a hyaenid.'})
-        c, ex = rc.recheck_about(r, api(page('Aardwolf', 'The aardwolf is a hyaenid. It eats termites. Later text.', 77)), '2026-12-18', 0, False, ROWS)
-        self.assertEqual(c['same'], 1); self.assertEqual(json.load(open(ss.path(r))), {'Aardwolf': {'rev': 77, 'at': '2026-12-18'}})
-
-    def test_a_changed_sentence_is_listed_and_never_overwritten_or_stamped(self):
-        r = tree({'Aardwolf': 'The aardwolf is a hyaenid.'}); rc.recheck_about(r, api(page('Aardwolf', 'A completely different lead.', 78)), '2026-12-18', 0, False, ROWS)
-        self.assertFalse(os.path.exists(ss.path(r))); self.assertEqual(json.load(open(os.path.join(r, 'data/species/about.json')))['Aardwolf'], 'The aardwolf is a hyaenid.')
-        self.assertEqual(json.load(open(os.path.join(r, 'data/audit/about_recheck.json')))['Aardwolf']['why'], 'differs')
-
-    def test_a_missing_page_and_no_answer_are_counted_and_not_stamped(self):
-        r = tree({'Gone': 'x y.', 'Other': 'z.'})
-        c, _ = rc.recheck_about(r, api({'title': 'Gone', 'missing': ''}), '2026-12-18', 0, False, ROWS); self.assertEqual((c['no page'], c['no answer']), (2, 0)); self.assertFalse(os.path.exists(ss.path(r)))   # Gone is missing; Other is not in the answer at all
-        c, _ = rc.recheck_about(r, lambda u: None, '2026-12-18', 0, False, ROWS); self.assertEqual(c['no answer'], 2)
-
-    def test_a_redirect_is_followed_and_only_values_without_a_revision_are_read(self):
-        r = tree({'Old name': 'The aardwolf is a hyaenid.', 'Done': 'd.'}); ss.stamp(r, 'Done', 5, '2026-12-01')
-        asked = []
-        get = lambda u: (asked.append(u), {'query': {'redirects': [{'from': 'Old name', 'to': 'Aardwolf'}], 'pages': {'1': page('Aardwolf', 'The aardwolf is a hyaenid. More.', 9)}}})[1]
-        c, _ = rc.recheck_about(r, get, '2026-12-18', 0, False, ROWS); self.assertEqual(c['same'], 1); self.assertEqual(len(asked), 1); self.assertNotIn('Done', asked[0])
-        self.assertEqual(json.load(open(ss.path(r)))['Old name']['rev'], 9)
-
-    def test_a_name_missing_from_its_page_is_listed(self):
-        r = tree({'Aardwolf': 'The aardwolf is a hyaenid.'}); rows = {'a1': {'name': 'Earth wolf pup', 'wiki': 'Aardwolf'}}
-        c, _ = rc.recheck_about(r, api(page('Aardwolf', 'The aardwolf is a hyaenid. More.', 7)), '2026-12-18', 0, False, rows)
-        self.assertEqual(c['name not in page'], 1); self.assertIn('a1', json.load(open(os.path.join(r, 'data/audit/name_recheck.json'))))
-        r2 = tree({'Aardwolf': 'The aardwolf is a hyaenid.'}); c, _ = rc.recheck_about(r2, api(page('Aardwolf', 'The aardwolf is a hyaenid. More.', 7)), '2026-12-18', 0, False, ROWS); self.assertEqual(c['name not in page'], 0)
-
-    def test_a_dry_run_writes_nothing_and_max_limits_the_run(self):
-        r = tree({'Aardwolf': 'The aardwolf is a hyaenid.', 'Zed': 'z.'}); c, _ = rc.recheck_about(r, api(page('Aardwolf', 'The aardwolf is a hyaenid. x', 1)), '2026-12-18', 1, True, ROWS)
-        self.assertEqual(c['same'], 1); self.assertFalse(os.path.exists(ss.path(r))); self.assertFalse(os.path.exists(os.path.join(r, 'data', 'audit')))
-
 def bind(name, code, item='Q1'):
     return {'n': {'value': name}, 'i': {'value': 'http://www.wikidata.org/entity/' + item}, 's': {'value': 'http://www.wikidata.org/entity/' + code}}
 
@@ -76,12 +43,22 @@ class Conservation(unittest.TestCase):
         self.assertNotIn('at', rows['a1']['cons'])
 
 
-class FillAboutFrom(unittest.TestCase):
-    def test_sets_only_stamped_rows_with_a_sentence(self):
-        rows = {'a': {'sid': 'a', 'sk': 'taxon', 'wiki': 'A', 'about': 'x' * 40}, 'b': {'sid': 'b', 'sk': 'taxon', 'wiki': 'B', 'about': 'y' * 40}, 'c': {'sid': 'c', 'sk': 'taxon', 'wiki': 'A'}, 'd': {'sid': 'd', 'sk': 'resource', 'wiki': 'A', 'about': 'z'}}
-        import tempfile, json
-        d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'data', 'species')); json.dump({'A': {'rev': 7, 'at': '2026-12-18'}}, open(os.path.join(d, 'data', 'species', 'about_source.json'), 'w'))
-        self.assertEqual(rc.fill_about_from(d, dry=True, rows=rows), (1, 1, 1)); self.assertNotIn('aboutFrom', rows['a'])
+class DropAbout(unittest.TestCase):   # #1968: the combined sentence files go once every sentence and stamp is on its row
+    def _tree(self, row_about, stamp_rev, rowrev):
+        import rows_test as RT
+        d = tempfile.mkdtemp(); RT.build(d)
+        RT.w(d, 'data/species/rows/a1/a1.json', dict(RT.row('a1', 'Calla', 'Calla', sk='group', latin='Calla', about=row_about, aboutFrom={'title': 'Calla', 'rev': rowrev, 'at': '2026-12-19'} if row_about else None)), indent=1)
+        json.dump({'Calla': 'Calla is a genus of flowering plants in the family Araceae.', 'Orphan': 'x'}, open(os.path.join(d, 'data', 'species', 'about.json'), 'w'))
+        json.dump({'Calla': {'rev': stamp_rev, 'at': '2026-12-19'}}, open(os.path.join(d, 'data', 'species', 'about_source.json'), 'w'))
+        return d
+    def test_removes_both_files_when_every_row_holds_its_sentence_and_stamp(self):
+        d = self._tree('Calla is a genus of flowering plants in the family Araceae.', 77, 77)
+        self.assertEqual(rc.drop_about_files(d, dry=True), (2, [])); self.assertTrue(os.path.exists(os.path.join(d, 'data/species/about.json')))   # a dry run removes nothing
+        self.assertEqual(rc.drop_about_files(d, dry=False), (2, [])); self.assertFalse(os.path.exists(os.path.join(d, 'data/species/about.json'))); self.assertFalse(os.path.exists(os.path.join(d, 'data/species/about_source.json')))
+    def test_refuses_and_removes_nothing_when_a_row_would_lose_its_sentence_or_its_revision(self):
+        for about, rev in (('', 77), ('Calla is a genus of flowering plants in the family Araceae.', 78)):
+            d = self._tree(about, 77, rev); n, bad = rc.drop_about_files(d, dry=False)
+            self.assertEqual(bad, ['a1']); self.assertTrue(os.path.exists(os.path.join(d, 'data/species/about.json')))
 
 class FillTax(unittest.TestCase):
     def test_copies_taxon_entries_only(self):

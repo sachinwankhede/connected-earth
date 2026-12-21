@@ -187,10 +187,8 @@ def make_gather(src, root, now=None):
                 w = SpeciesPhotos(root); w.put(sid, pic['entry'], pic['small'])
                 for which, data in sorted(pic['copies'].items()): (w.put_medium if which == 'medium' else w.put_large)(sid, data)
                 w.commit()
-            sp = os.path.join(root, 'data', 'species')
-            _merge(os.path.join(sp, 'about.json'), cand['wiki'], raw, indent=None, sort=False)
-            if hasattr(src, 'revision'):   # the revision the sentence was read from (#1662); none answered: nothing is recorded and the data check counts it
-                import speciessource as ss; ss.stamp(root, cand['wiki'], src.revision(cand['wiki']), _dayiso(now))
+            rev = src.revision(cand['wiki']) if hasattr(src, 'revision') else None   # the revision the sentence was read from (#1662); none answered: no aboutFrom, and the data check counts the row
+            if isinstance(rev, int): row['aboutFrom'] = {'title': cand['wiki'], 'rev': rev, 'at': _dayiso(now)}
             if checked: _record_name(root, sid, checked)
         return steps, row, commit
     return gather

@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       changes: { description: "JSON list, one line per row: [{\"sid\": \"canis-lupus\", \"set\": {\"name\": \"Gray wolf\"}}]", required: false }
-      recheck: { description: "about = read each Wikipedia sentence again and record its revision; conservation = ask Wikidata again and record the date (jobs/recheck.py, #1792); needs no changes", required: false }
+      recheck: { description: "aboutrefresh = read again each sentence that has no source and record the revision; dropabout = delete data/species/about.json and about_source.json once every sentence is on its row (#1968); conservation = ask Wikidata again and record the date (jobs/recheck.py, #1792); needs no changes", required: false }
       max: { description: "recheck: at most this many values a run (default 6000)", default: "6000" }
       dry: { description: "yes = only report, write nothing and open no pull request", default: "yes" }
 permissions:
@@ -54,10 +54,6 @@ jobs:
           echo "rc=$RC" >> "$GITHUB_OUTPUT"
           { echo '### updatespecies'; echo '```'; cat run.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
           exit "$RC"
-      - name: Record where each sentence came from (aboutFrom, #1813)
-        if: env.DRY == 'no' && env.RECHECK == ''
-        run: |
-          python3 jobs/recheck.py fill | tee -a run.log
       - name: Validate
         if: env.DRY == 'no' && (env.SKIP != 'yes' || env.COMMIT == 'yes')
         run: python3 build/validate_data.py | tail -20

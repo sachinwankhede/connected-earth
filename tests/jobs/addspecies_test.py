@@ -42,7 +42,7 @@ class Job(unittest.TestCase):
         self.assertTrue(os.path.exists(os.path.join(d, 'data', 'species', 'rows', sid[:2], sid + '.json')))
         self.assertFalse(os.path.exists(os.path.join(d, 'data', 'species', 'taxonomy.json')))   # the match is in the row (#1802)
         self.assertFalse(os.path.exists(os.path.join(d, 'data', 'species', 'conservation.json')))   # the status is in the row (#1802 stage 3)
-        self.assertIn('Eastern coyote', json.load(open(os.path.join(d, 'data', 'species', 'about.json'))))
+        self.assertFalse(os.path.exists(os.path.join(d, 'data', 'species', 'about.json')))   # the sentence is in the row (#1968)
         w = species_photos.SpeciesPhotos(d); self.assertTrue(w.has(sid) and w.has_medium(sid) and w.has_large(sid)); self.assertEqual(w.check(), [])
         row = json.load(open(os.path.join(d, 'data', 'species', 'rows', sid[:2], sid + '.json')))
         self.assertEqual((row['sk'], row['tl'], row['ic'], row['src'], row['at'], row['about'][:9]), ('taxon', 4, 'coyote', 'addspecies', '2026-11-22', 'The easte'))
@@ -135,12 +135,14 @@ class Sourced(unittest.TestCase):
 
     def test_a_new_row_records_its_revision_and_the_conservation_date(self):
         d = tree(); A.run([TAXON], self.WithRevision(), d, dry=False, now=DAY, log=lambda *a: None); sp = os.path.join(d, 'data', 'species')
-        self.assertEqual(json.load(open(os.path.join(sp, 'about_source.json')))['Eastern coyote'], {'rev': 4242, 'at': DAY.isoformat()})
         row = [json.load(open(os.path.join(sp, 'rows', x, f))) for x in os.listdir(os.path.join(sp, 'rows')) for f in os.listdir(os.path.join(sp, 'rows', x))][0]; self.assertEqual(row['cons']['at'], DAY.isoformat())
+        self.assertEqual(row['aboutFrom'], {'title': 'Eastern coyote', 'rev': 4242, 'at': DAY.isoformat()}); self.assertTrue(row['about'])   # the sentence and its source are on the row (#1968)
+        self.assertFalse(os.path.exists(os.path.join(sp, 'about_source.json')))
 
     def test_no_revision_answered_records_nothing_and_the_row_is_still_added(self):
         d = tree(); res, stopped = A.run([TAXON], self.NoRevision(), d, dry=False, now=DAY, log=lambda *a: None)
-        self.assertFalse(os.path.exists(os.path.join(d, 'data', 'species', 'about_source.json'))); self.assertTrue(os.path.exists(os.path.join(d, 'data', 'species', 'about.json')))
+        sp = os.path.join(d, 'data', 'species'); row = [json.load(open(os.path.join(sp, 'rows', x, f))) for x in os.listdir(os.path.join(sp, 'rows')) for f in os.listdir(os.path.join(sp, 'rows', x))][0]
+        self.assertNotIn('aboutFrom', row); self.assertTrue(row['about'])   # no revision answered: no source recorded, the data check counts the row
 
 class RealSourcesWithFakes(unittest.TestCase):
     """Sources.picture with fake source functions: the first accepted picture wins; a refusal is in the trail; an organism-only source skips a resource."""

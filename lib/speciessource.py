@@ -1,15 +1,11 @@
 #!/usr/bin/env python3
 """speciessource.py: where a species' Wikipedia sentence and conservation status came from (owner 18 Dec, #1662, item #1791).
-`data/species/about_source.json` {Wikipedia title: {"rev": <revision id>, "at": "YYYY-MM-DD"}} is written by every job that writes data/species/about.json (jobs/about.py, addspecies, updatespecies),
-so the sentence links to the exact revision it was read from (lib/sourcelinks.py: `wikipedia-revision`). A conservation entry carries its own `at` (the day it was read from Wikidata).
-Old values have neither yet: the two limits below are today's counts and only fall, so a new value without its revision or date fails the data pull request. The re-check job (#1792) fills the old ones."""
+A species sentence is stored on its row (`about`) with `aboutFrom` {title, rev, at}: the Wikipedia page, the revision id it was read from and the day (lib/sourcelinks.py: `wikipedia-revision`); every job that writes a sentence (jobs/addspecies.py, jobs/updatespecies.py, jobs/recheck.py aboutrefresh) writes both in the same row change (#1968: the combined files about.json and about_source.json are gone).
+A conservation entry carries its own `at` (the day it was read from Wikidata). The limits below only fall."""
 import re, json, os, urllib.parse
 
-ABOUT_UNSTAMPED_LIMIT = 5   # titles in about.json (species and place names) with no revision recorded (18 Dec, #1662): a ratchet, lowered as the re-check job (#1792) records them; a new sentence always has one
 NAME_UNSOURCED_LIMIT = 0   # species rows (taxa) with a name and no `nameFrom` (19 Dec, #1802 stage 4): the same ratchet; the name-source job (jobs/recheck.py namefrom) sets it for each row and the limit goes to 0 when it has run
 CONSERVATION_UNDATED_LIMIT = 0   # conservation entries with no `at` (18 Dec, #1662): the same ratchet
-
-def path(root): return os.path.join(root, 'data', 'species', 'about_source.json')
 
 def revision_of(get, title):
     """The revision id of the Wikipedia page `title` after redirects, or None when Wikipedia does not answer or the page does not exist. `get` is the polite client's get (lib/wm.py)."""
@@ -26,35 +22,19 @@ def page_missing(get, title):
     pages = ((d or {}).get('query') or {}).get('pages') or {}
     return bool(pages) and all('missing' in p for p in pages.values())
 
-def stamp_many(root, items, today):
-    """items: {title: revision id}. Records every title that has a revision (an int) in one write; returns how many."""
-    items = {t: r for t, r in items.items() if isinstance(r, int)}
-    if not items: return 0
-    f = path(root); d = json.load(open(f, encoding='utf-8')) if os.path.exists(f) else {}
-    for t, r in items.items(): d[t] = {'rev': r, 'at': today}
-    os.makedirs(os.path.dirname(f), exist_ok=True); tmp = f + '.tmp'
-    with open(tmp, 'w', encoding='utf-8') as h: json.dump(d, h, ensure_ascii=False, indent=0, sort_keys=True); h.flush(); os.fsync(h.fileno())
-    os.replace(tmp, f); return len(items)
-
-def stamp(root, title, rev, today):
-    """Record the revision a sentence was read from. No revision: nothing is written, and the data check counts the sentence as unstamped."""
-    return stamp_many(root, {title: rev}, today) == 1
-
 def _load(root, *p):
     f = os.path.join(root, *p)
     return json.load(open(f, encoding='utf-8')) if os.path.exists(f) else None
 
-def counts(root):
-    """(sentences with no revision recorded, conservation entries with no date). An empty entry (Wikipedia has no page for the title) holds no sentence, so it needs no revision."""
-    about = _load(root, 'data', 'species', 'about.json') or {}; src = _load(root, 'data', 'species', 'about_source.json') or {}
+def cons_undated(root):
+    """Conservation entries with no date (the status each species row carries, #1802 stage 3)."""
     import species as _s
-    cons = [r['cons'] for r in _s.table(root).values() if r.get('cons')]   # the status each species row carries (#1802 stage 3)
-    return sum(1 for t, v in about.items() if v and not isinstance((src.get(t) or {}).get('rev'), int)), sum(1 for v in cons if not v.get('at'))
+    return sum(1 for r in _s.table(root).values() if r.get('cons') and not r['cons'].get('at'))
 
 def row_errors(root):
     """A species row that records where its sentence came from (`aboutFrom`, #1802) must say it fully and truthfully: the row has a sentence, the title is the row's own Wikipedia page, the revision is a whole number and the day is a date."""
     import glob, re
-    errs = []; stamps = _load(root, 'data', 'species', 'about_source.json') or {}
+    errs = []
     for f in sorted(glob.glob(os.path.join(root, 'data', 'species', 'rows', '*', '*.json'))):
         with open(f, encoding='utf-8') as h: r = json.load(h)
         nf = r.get('nameFrom')
@@ -64,19 +44,16 @@ def row_errors(root):
             if isinstance(nf, dict) and 'link' in nf: errs.append('%s: nameFrom stores a link; the link is built from the ids (src, id), not stored (#1852)' % nid)
             if not isinstance(nf, dict) or not str(sourcelinks.name_link(r) or '').startswith('https://') or not re.match(r'^\d{4}-\d\d-\d\d$', str(nf.get('at'))): errs.append('%s: nameFrom needs a day and ids that make a link (src, and the Wikidata or GBIF id; #1852)' % nid)
         a = r.get('aboutFrom')
-        if a is None:   # a sentence read from a stamped page must say where it came from; the species job step `recheck.py fill` sets it (#1813)
-            st = stamps.get(r.get('wiki')) or {}
-            if r.get('about') and isinstance(st.get('rev'), int) and st.get('at') and r.get('sk') in ('taxon', 'group'): errs.append('%s: has a sentence from a stamped page but no aboutFrom (run jobs/recheck.py fill, #1813)' % (r.get('sid') or os.path.basename(f)[:-5]))
-            continue
+        if a is None: continue   # a sentence with no aboutFrom is counted by about_unsourced (limit 0)
         sid = r.get('sid') or os.path.basename(f)[:-5]
         if not r.get('about'): errs.append('%s: aboutFrom without a sentence' % sid)
         elif not isinstance(a, dict) or a.get('title') != r.get('wiki'): errs.append('%s: aboutFrom names page %r but the row\'s page is %r' % (sid, (a or {}).get('title') if isinstance(a, dict) else a, r.get('wiki')))
         elif not isinstance(a.get('rev'), int) or not re.match(r'^\d{4}-\d\d-\d\d$', str(a.get('at'))): errs.append('%s: aboutFrom needs a whole-number revision and a day' % sid)
     return errs
 
-SPECIES_FILES = {'rows', 'about.json', 'about_source.json', 'order_names.json', 'search_vocabulary.json', 'tab_groups.json',
+SPECIES_FILES = {'rows', 'order_names.json', 'search_vocabulary.json', 'tab_groups.json',
                  'taxonomy_manual.json', 'taxonomy_renamed.json', 'taxonomy_review.json'}
-RETIRING = set()   # nothing is waiting to be retired: the conservation files went in #1802 stage 3b, taxonomy.json in stage 2d
+RETIRING = {'about.json', 'about_source.json'}   # #1968: the sentences and stamps are on the rows; `recheck dropabout` deletes these two, then this set goes back to empty
 
 def file_errors(root):
     """data/species/ holds the per-species rows plus these named lists; a species fact has one home, its row (#1802). A new shared file there, such as a per-species table beside the rows, fails here: put the fact in the row, or name the list in SPECIES_FILES with a reason in the pull request."""
@@ -133,7 +110,7 @@ def about_unsourced(root):
     return sum(1 for r in _s.table(root).values() if r.get('sk') in ('taxon', 'group') and r.get('about') and not r.get('aboutFrom'))
 
 def check(root):
-    a, c = counts(root); errs = row_errors(root) + file_errors(root); u = name_unsourced(root)
+    c = cons_undated(root); errs = row_errors(root) + file_errors(root); u = name_unsourced(root)
     if u > NAME_UNSOURCED_LIMIT: errs.append('%d species names have no record of where they are shown, over the limit of %d (#1802): the job that wrote the name must set `nameFrom` (jobs/recheck.py namefrom)' % (u, NAME_UNSOURCED_LIMIT))
     t = tl_unsourced(root)
     if t > TL_UNSOURCED_LIMIT: errs.append('%d species trophic levels have no record of the rule that set them, over the limit of %d (#1662): the writer must set `tlFrom` (jobs/recheck.py tlfrom)' % (t, TL_UNSOURCED_LIMIT))
@@ -145,6 +122,5 @@ def check(root):
     ds = desc_stored_role(root)
     if ds > DESC_STORED_ROLE_LIMIT: errs.append('%d species rows of rule role-v1 store their description, over the limit of %d (#1921): a role-v1 sentence is built by the build from the row and the node count `rc`, never stored' % (ds, DESC_STORED_ROLE_LIMIT))
     if db: errs.append('%d species descriptions have a `descFrom` that is not a known rule with a day, or says role-v1 for text that is not that template, or for a row that stores no text and lacks a name, a Latin name or a trophic level (#1921)' % db)
-    if a > ABOUT_UNSTAMPED_LIMIT: errs.append('%d species sentences have no Wikipedia revision recorded, over the limit of %d (#1662): the job that wrote them must call lib/speciessource.stamp' % (a, ABOUT_UNSTAMPED_LIMIT))
     if c > CONSERVATION_UNDATED_LIMIT: errs.append('%d conservation entries have no date, over the limit of %d (#1662): the job that wrote them must set `at`' % (c, CONSERVATION_UNDATED_LIMIT))
     return errs

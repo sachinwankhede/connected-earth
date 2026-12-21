@@ -3,10 +3,8 @@ import json, os, sys, tempfile, unittest
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'lib')); sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'build')); sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'jobs'))
 import speciessource as ss
 
-def tree(about=None, src=None, cons=None):
+def tree(cons=None):
     r = tempfile.mkdtemp(); sp = os.path.join(r, 'data', 'species'); os.makedirs(sp)
-    json.dump(about or {}, open(os.path.join(sp, 'about.json'), 'w'))
-    if src is not None: json.dump(src, open(os.path.join(sp, 'about_source.json'), 'w'))
     if cons: import rows_test; rows_test.put_cons(r, cons)   # each species row's own status (#1802 stage 3)
     return r
 
@@ -16,29 +14,21 @@ class T(unittest.TestCase):
         self.assertEqual(ss.revision_of(ok, 'X'), 99)
         self.assertIsNone(ss.revision_of(lambda u: {'query': {'pages': {'-1': {'title': 'X', 'missing': ''}}}}, 'X')); self.assertIsNone(ss.revision_of(lambda u: None, 'X'))
 
-    def test_stamp_records_revision_and_day_and_refuses_a_missing_revision(self):
-        r = tree({'A': 'x'}); self.assertTrue(ss.stamp(r, 'A', 5, '2026-12-18')); self.assertFalse(ss.stamp(r, 'B', None, '2026-12-18'))
-        self.assertEqual(json.load(open(ss.path(r))), {'A': {'rev': 5, 'at': '2026-12-18'}})
-        self.assertEqual(ss.stamp_many(r, {'C': 7, 'D': None}, '2026-12-18'), 1)
-
-    def test_counts_and_the_ratchet(self):
-        r = tree({'A': 'x', 'B': 'y'}, {'A': {'rev': 1, 'at': 'd'}}, {'s1': {'c': 'LC', 'q': 'Q1', 'at': 'd'}, 's2': {'c': 'LC', 'q': 'Q2'}})
-        self.assertEqual(ss.counts(r), (1, 1))
-        old = ss.ABOUT_UNSTAMPED_LIMIT, ss.CONSERVATION_UNDATED_LIMIT
+    def test_the_conservation_count_and_the_ratchet(self):
+        r = tree({'s1': {'c': 'LC', 'q': 'Q1', 'at': 'd'}, 's2': {'c': 'LC', 'q': 'Q2'}})
+        self.assertEqual(ss.cons_undated(r), 1)
+        old = ss.CONSERVATION_UNDATED_LIMIT
         try:
-            ss.ABOUT_UNSTAMPED_LIMIT, ss.CONSERVATION_UNDATED_LIMIT = 1, 1; self.assertEqual(ss.check(r), [])
-            ss.ABOUT_UNSTAMPED_LIMIT, ss.CONSERVATION_UNDATED_LIMIT = 0, 0; self.assertEqual(len(ss.check(r)), 2)
-        finally: ss.ABOUT_UNSTAMPED_LIMIT, ss.CONSERVATION_UNDATED_LIMIT = old
+            ss.CONSERVATION_UNDATED_LIMIT = 1; self.assertEqual(ss.check(r), [])
+            ss.CONSERVATION_UNDATED_LIMIT = 0; self.assertEqual(len(ss.check(r)), 1)
+        finally: ss.CONSERVATION_UNDATED_LIMIT = old
 
     def test_the_limits_are_todays_counts_for_the_real_data_at_most(self):
-        self.assertEqual(ss.ABOUT_UNSTAMPED_LIMIT, 5); self.assertEqual(ss.CONSERVATION_UNDATED_LIMIT, 0)
-
-    def test_an_empty_about_entry_needs_no_revision(self):   # #1662: Wikipedia has no page for the title, so there is no sentence to stamp
-        r = tree({'A': 'x', 'B': '', 'C': 'z'}, {'C': {'rev': 5, 'at': 'd'}}, {})
-        self.assertEqual(ss.counts(r)[0], 1)   # only A: B is empty, C has its revision
+        self.assertEqual(ss.ABOUT_UNSOURCED_LIMIT, 0); self.assertEqual(ss.CONSERVATION_UNDATED_LIMIT, 0)
+        self.assertFalse(hasattr(ss, 'ABOUT_UNSTAMPED_LIMIT'))   # #1968: no combined file, so nothing is counted by title
 
     def test_a_role_v1_row_must_not_store_its_sentence(self):   # #1921 step 3
-        r = tree({}, {}, {})
+        r = tree()
         import json, os
         d = os.path.join(r, 'data', 'species', 'rows', 'zz'); os.makedirs(d, exist_ok=True)
         row = {'sid': 'zz99', 'latin': 'Zus zus', 'name': 'Zus', 'tl': 1, 'wiki': 'Zus', 'ic': 'x', 'sk': 'taxon', 'desc': 'Zus (Zus zus): a plant that turns sunlight into food. Recorded 3 times near the park in GBIF.', 'descFrom': {'rule': 'role-v1', 'at': '2026-12-21'}}
@@ -76,18 +66,18 @@ class RowSource(unittest.TestCase):
         r['aboutFrom'] = {'title': 'Aardwolf', 'rev': 'x', 'at': 'today'}; self.assertEqual(len(ss.row_errors(self._root(r))), 1)
         del r['about']; self.assertEqual(len(ss.row_errors(self._root(r))), 1)
 
-    def test_stamped_row_without_aboutfrom_fails(self):
+    def test_a_sentence_without_aboutfrom_is_counted_and_complete_rows_are_clean(self):
         r = {'sid': 'abc', 'sk': 'taxon', 'wiki': 'Aardwolf', 'about': 'x' * 40}
-        root = self._root(r); json.dump({'Aardwolf': {'rev': 5, 'at': '2026-12-18'}}, open(os.path.join(root, 'data', 'species', 'about_source.json'), 'w'))
-        self.assertEqual(len(ss.row_errors(root)), 1)
+        root = self._root(r); self.assertEqual(ss.about_unsourced(root), 1)   # counted against ABOUT_UNSOURCED_LIMIT (0)
         r['aboutFrom'] = {'title': 'Aardwolf', 'rev': 5, 'at': '2026-12-18'}
-        json.dump(r, open(os.path.join(root, 'data', 'species', 'rows', 'ab', 'abc.json'), 'w')); self.assertEqual(ss.row_errors(root), [])
+        json.dump(r, open(os.path.join(root, 'data', 'species', 'rows', 'ab', 'abc.json'), 'w')); self.assertEqual(ss.row_errors(root), []); self.assertEqual(ss.about_unsourced(root), 0)
 
     def test_a_new_shared_species_file_fails_and_the_named_lists_do_not(self):   # #1802: a fact about one species has one home, its row
         r = {'sid': 'abc', 'sk': 'taxon', 'wiki': 'A'}
         root = self._root(r); d = os.path.join(root, 'data', 'species')
-        for n in ('about.json', 'taxonomy_review.json'): open(os.path.join(d, n), 'w').write('{}')
+        open(os.path.join(d, 'taxonomy_review.json'), 'w').write('{}')
         self.assertEqual(ss.file_errors(root), [])
+        self.assertIn('about.json', ss.RETIRING)   # #1968: tolerated only until `recheck dropabout` deletes it
         open(os.path.join(d, 'habitat.json'), 'w').write('{}')   # a per-species table beside the rows
         self.assertEqual(len(ss.file_errors(root)), 1); self.assertIn('habitat.json', ss.file_errors(root)[0])
         self.assertEqual(len(ss.check(root)), 1)   # the check the data pull request runs
