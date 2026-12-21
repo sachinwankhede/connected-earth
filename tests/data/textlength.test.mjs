@@ -29,8 +29,18 @@ test('place story and why-it-matters texts stay within the word limits', () => {
 });
 
 test('place summaries are one short sentence about the place, never a disambiguation page', () => {
-  const sums = JSON.parse(fs.readFileSync(new URL('../../data/text/summaries.json', import.meta.url), 'utf8'));
-  const bad = /may refer to|can refer to|could refer to|share the common name|is a common name that|:\s*$|\(/;
-  const over = Object.entries(sums).filter(([, t]) => t && (words(t) > 40 || bad.test(t))).map(([k, t]) => `${k}: ${t.slice(0, 60)}`);
+  // the park summary is stored on the place with its source (#1969): {text, from {title, rev, at}}
+  const bad = /may refer to|can refer to|could refer to|share the common name|is a common name that|^this is a list|\blist of\b|:\s*$|\(/i;
+  const over = [];
+  const dir = new URL('../../data/places/', import.meta.url);
+  for (const f of fs.readdirSync(dir).filter((n) => n.endsWith('.json'))) {
+    let j;
+    try { j = JSON.parse(fs.readFileSync(new URL(f, dir), 'utf8')); } catch { continue; }
+    const s = j && typeof j === 'object' && !Array.isArray(j) ? j.summary : null;
+    if (!s) continue;
+    const t = typeof s === 'string' ? s : s.text;
+    if (!s.from || typeof s === 'string') over.push(`${f}: no source (from)`);
+    else if (t && (words(t) > 40 || bad.test(t))) over.push(`${f}: ${t.slice(0, 60)}`);
+  }
   assert.deepEqual(over, []);
 });
