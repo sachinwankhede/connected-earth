@@ -128,7 +128,7 @@ class Scope(unittest.TestCase):
     def test_only_rows_a_node_names_differently_are_in_the_default_scope(self):
         d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'data/places')); os.makedirs(os.path.join(d, 'data/species/rows/a'))
         for sid, name in (('ursus-a', 'Black bear'), ('ursus-b', 'Brown bear')):
-            json.dump({'sid': sid, 'name': name, 'wiki': name, 'latin': 'U x', 'sk': 'taxon', 'tl': 3, 'ic': 'x', 'desc': 'd'}, open(os.path.join(d, 'data/species/rows/a/%s.json' % sid), 'w'))
+            json.dump({'sid': sid, 'name': name, 'wiki': name, 'latin': 'U x', 'sk': 'taxon', 'tl': 3, 'ic': 'x', 'desc': 'd', 'descFrom': {'rule': 'legacy'}}, open(os.path.join(d, 'data/species/rows/a/%s.json' % sid), 'w'))
         json.dump({'id': 'p', 'nodes': [{'id': 'n', 'sp': 'ursus-a', 'name': 'American black bear'}, {'id': 'm', 'sp': 'ursus-b'}]}, open(os.path.join(d, 'data/places/p.json'), 'w'))
         try: got = [r['sid'] for r in rowtitles.scope(d)]
         except Exception as e: self.skipTest('the fixture layout of the species table differs: %s' % e)

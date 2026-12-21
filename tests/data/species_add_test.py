@@ -7,7 +7,7 @@ import species_rows as sr, creation_ledger as cl, contracts
 DAY = datetime.date(2026, 11, 22)
 
 def row(latin, name, wiki, sk='taxon', **kw):
-    r = {'latin': latin, 'name': name, 'tl': 2, 'wiki': wiki, 'desc': 'd', 'ic': 'x', 'sid': kw.pop('sid', None) or sr.species.slug(latin or name), 'sk': sk, 'about': 'About.'}
+    r = {'latin': latin, 'name': name, 'tl': 2, 'wiki': wiki, 'desc': 'd', 'descFrom': {'rule': 'legacy'}, 'ic': 'x', 'sid': kw.pop('sid', None) or sr.species.slug(latin or name), 'sk': sk, 'about': 'About.'}
     r.update(kw); return r
 
 def good(cand, sid):

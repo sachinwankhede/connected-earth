@@ -258,7 +258,7 @@ class RetireConservation(unittest.TestCase):   # #1802 stage 3b
     def _root(self, row_cons, asked=('abc',)):
         import tempfile
         d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'data', 'species', 'rows', 'ab'))
-        json.dump({'sid': 'abc', 'sk': 'taxon', 'latin': 'A b', 'name': 'AB', 'wiki': 'A b', 'tl': 2, 'ic': 'x', 'desc': 'd', 'about': 'x', **({'cons': row_cons} if row_cons else {})}, open(os.path.join(d, 'data', 'species', 'rows', 'ab', 'abc.json'), 'w'))
+        json.dump({'sid': 'abc', 'sk': 'taxon', 'latin': 'A b', 'name': 'AB', 'wiki': 'A b', 'tl': 2, 'ic': 'x', 'desc': 'd', 'descFrom': {'rule': 'legacy'}, 'about': 'x', **({'cons': row_cons} if row_cons else {})}, open(os.path.join(d, 'data', 'species', 'rows', 'ab', 'abc.json'), 'w'))
         json.dump({'abc': {'c': 'LC', 'q': 'Q1', 'at': '2026-12-19'}} if not asked else {}, open(os.path.join(d, 'data', 'species', 'conservation.json'), 'w')); json.dump(list(asked), open(os.path.join(d, 'data', 'species', 'conservation_asked.json'), 'w')); return d
 
     def test_the_files_go_only_when_every_entry_is_in_its_row(self):
