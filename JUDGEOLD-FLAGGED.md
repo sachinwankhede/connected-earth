@@ -1,6 +1,6 @@
 # Older stories flagged by the judge
 
-148 passed, 43 flagged.
+155 passed, 46 flagged.
 
 ## Old Davidsonville State Park (`arolddavidsonville`)
 
@@ -431,4 +431,34 @@ Source page: Zapata Swamp
 Story: The Zapata Swamp is located on the Zapata Peninsula in the southern Matanzas Province of Cuba, less than 150 kilometres southeast of Havana. Spanning over 4,000 km2, it is home to over 900 plant species, 175 bird species, 31 reptile species, and the endemic Cuban crocodile.
 
 Why: It is the best preserved wetland in all of the Antilles and is part of the larger Ciénaga de Zapata Biosphere Reserve, which is the largest protected area in Cuba and the Caribbean.
+
+## Peneda-Gerês National Park (`xportugal`)
+
+Problems: The text claims there are 'around 220 vertebrate species', while the source text states 'Approximately 235 vertebrate species were identified'.
+
+Source page: Peneda-Gerês National Park
+
+Story: Peneda-Geres National Park covers an area of 695.9 km2 in Norte Region, Portugal. Created in May 1971, it is the oldest protected area and the only national park in the country. Precipitous valleys crossed by high flowing streams host lush temperate broadleaf and mixed forests.
+
+Why: The park is home to around 220 vertebrate species, including native and threatened ones such as the Pyrenean desman and Iberian frog. It protects vital soils, water, flora, fauna, and landscapes in the northwest of Portugal.
+
+## El Yunque National Forest (`xpuertorico`)
+
+Problems: The text claims the forest provides a protected habitat for over 1,000 tree and plant species, but the source text states it is home to 164 vertebrate species and more than 1,000 tree and plant species.; The text claims the Iguaca Aviary is dedicated to the preservation of the critically endangered Puerto Rican parrot, but the source text says it is dedicated to the preservation of the Puerto Rican parrot, a critically endangered species, and mentions it is one of the investigation stations.
+
+Source page: El Yunque National Forest
+
+Story: El Yunque National Forest is a tropical rainforest in the northeast of the main island of Puerto Rico. Covering 28,516 acres of the Sierra de Luquillo mountain subrange, it is the only tropical rainforest in the U.S. National Forest System. It features multiple peaks and rivers, and provides a protected habitat for over 1,000 tree and plant species.
+
+Why: It operates as an experimental forest providing scientific research on ecology, and it includes the Iguaca Aviary, which is dedicated to the preservation of the critically endangered Puerto Rican parrot.
+
+## Korean Demilitarized Zone (`xskorea`)
+
+Problems: The SOURCE TEXT does not mention the long-tailed goral or natural monument 217.
+
+Source page: Korean Demilitarized Zone
+
+Story: The Korean Demilitarized Zone is a strip of land running across the Korean Peninsula in South Korea. Established in 1953, it is 250 kilometers long and about 4 kilometers wide, serving as a heavily militarized border barrier.
+
+Why: A population of the long-tailed goral, an endangered species classified as South Korean natural monument 217, exists in the Korean Demilitarized Zone.
 

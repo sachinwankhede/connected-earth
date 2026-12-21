@@ -1,0 +1,29 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the forest provides a protected habitat for over 1,000 tree and plant species, but the source text states it is home to 164 vertebrate species and more than 1,000 tree and plant species.",
+  "The text claims the Iguaca Aviary is dedicated to the preservation of the critically endangered Puerto Rican parrot, but the source text says it is dedicated to the preservation of the Puerto Rican parrot, a critically endangered species, and mentions it is one of the investigation stations."
+ ],
+ "reason": "The texts contain minor inaccuracies regarding the scope of the habitat and the specific description of the aviary's role compared to the source text.",
+ "story": "El Yunque National Forest is a tropical rainforest in the northeast of the main island of Puerto Rico. Covering 28,516 acres of the Sierra de Luquillo mountain subrange, it is the only tropical rainforest in the U.S. National Forest System. It features multiple peaks and rivers, and provides a protected habitat for over 1,000 tree and plant species.",
+ "matters": "It operates as an experimental forest providing scientific research on ecology, and it includes the Iguaca Aviary, which is dedicated to the preservation of the critically endangered Puerto Rican parrot.",
+ "page": "El Yunque National Forest",
+ "id": "xpuertorico",
+ "name": "El Yunque National Forest",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7246,
+  "candidatesTokenCount": 165,
+  "totalTokenCount": 7411,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7246
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T21:11:47+00:00",
+ "rejected": "The text claims the forest provides a protected habitat for over 1,000 tree and plant species, but the source text states it is home to 164 vertebrate species and more than 1,000 tree and plant species.; The text claims the Iguaca Aviary is dedicated to the preservation of the critically endangered Puerto Rican parrot, but the source text says it is dedicated to the preservation of the Puerto Rican parrot, a critically endangered species, and mentions it is one of the investigation stations."
+}

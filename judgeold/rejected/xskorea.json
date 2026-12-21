@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The SOURCE TEXT does not mention the long-tailed goral or natural monument 217."
+ ],
+ "reason": "The WHY IT MATTERS text includes specific information about a species and a monument status that is not supported by the provided source text.",
+ "story": "The Korean Demilitarized Zone is a strip of land running across the Korean Peninsula in South Korea. Established in 1953, it is 250 kilometers long and about 4 kilometers wide, serving as a heavily militarized border barrier.",
+ "matters": "A population of the long-tailed goral, an endangered species classified as South Korean natural monument 217, exists in the Korean Demilitarized Zone.",
+ "page": "Korean Demilitarized Zone",
+ "id": "xskorea",
+ "name": "Korean Demilitarized Zone",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7090,
+  "candidatesTokenCount": 76,
+  "totalTokenCount": 7166,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7090
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T21:12:38+00:00",
+ "rejected": "The SOURCE TEXT does not mention the long-tailed goral or natural monument 217."
+}

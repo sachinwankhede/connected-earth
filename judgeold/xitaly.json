@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, child-friendly, and fully supported by the provided source material.",
+ "story": "Gran Paradiso National Park is an Italian national park in the Graian Alps, between the Aosta Valley and Piedmont regions. Encompassing 703 square kilometres of alpine terrain, it protects animals like the Alpine ibex, which once survived here with only about 60 individuals.",
+ "matters": "It is connected to France's Vanoise National Park, and together they co-operate in managing the Alpine ibex population, which moves across their shared boundary seasonally.",
+ "page": "Gran Paradiso National Park",
+ "id": "xitaly",
+ "name": "Gran Paradiso National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1866,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 1908,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1866
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T21:09:32+00:00"
+}

@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims there are 'around 220 vertebrate species', while the source text states 'Approximately 235 vertebrate species were identified'."
+ ],
+ "reason": "The number of vertebrate species cited in the text contradicts the specific figure provided in the source text.",
+ "story": "Peneda-Geres National Park covers an area of 695.9 km2 in Norte Region, Portugal. Created in May 1971, it is the oldest protected area and the only national park in the country. Precipitous valleys crossed by high flowing streams host lush temperate broadleaf and mixed forests.",
+ "matters": "The park is home to around 220 vertebrate species, including native and threatened ones such as the Pyrenean desman and Iberian frog. It protects vital soils, water, flora, fauna, and landscapes in the northwest of Portugal.",
+ "page": "Peneda-Gerês National Park",
+ "id": "xportugal",
+ "name": "Peneda-Gerês National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6971,
+  "candidatesTokenCount": 79,
+  "totalTokenCount": 7050,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6971
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T21:11:31+00:00",
+ "rejected": "The text claims there are 'around 220 vertebrate species', while the source text states 'Approximately 235 vertebrate species were identified'."
+}

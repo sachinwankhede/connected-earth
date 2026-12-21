@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in an appropriate tone for children.",
+ "story": "Djoudj National Bird Sanctuary lies on the southeast bank of the Senegal River in Senegal. Covering an area of 16,000 hectares, it is the world's 3rd largest ornithological reserve. It provides wetland habitats for large populations of pelicans, flamingos, crocodiles, and manatees.",
+ "matters": "It is a World Heritage Site that serves as a very popular wintering site for migrating birds crossing the Sahara, including aquatic warblers and millions of other birds.",
+ "page": "Djoudj National Bird Sanctuary",
+ "id": "xsenegal",
+ "name": "Djoudj National Bird Sanctuary",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 824,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 861,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 824
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T21:12:06+00:00"
+}
