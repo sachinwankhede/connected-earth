@@ -6,7 +6,7 @@ on:
     inputs:
       changes: { description: "JSON list, one line per place: [{\"id\": \"akdenali\", \"set\": {\"blurb\": \"...\"}}]", required: false }
       max: { description: "pin sources: at most this many places a run (default 300)", default: "300" }
-      what: { description: "with no changes: pins (where old map points came from, default) or sourcedates (the day and revision each old source entry of a place was read, #1662) or textfrom (the rule and day that made the blurb, tip and notes of each auto-built place, #1941)", default: "pins" }
+      what: { description: "with no changes: pins (where old map points came from, default) or sourcedates (the day and revision each old source entry of a place was read, #1662) or textfrom (the rule and day that made the blurb, tip and notes of each auto-built place, #1941) or deadlinks (the real Wikipedia article for places whose source page does not exist, #1947)", default: "pins" }
       dry: { description: "yes = only report, write nothing and open no pull request", default: "yes" }
 permissions:
   contents: write
@@ -36,8 +36,17 @@ jobs:
         run: |
           python3 jobs/textfrom.py --out textfrom.json | tee textfrom.log
           if [ "$(python3 -c "import json;print(len(json.load(open('textfrom.json'))))")" = "0" ]; then echo "no auto-built place without textFrom"; echo "SKIP=yes" >> "$GITHUB_ENV"; else echo "CHANGES=$(cat textfrom.json)" >> "$GITHUB_ENV"; echo "NOTE=Text rule: textFrom {rule, at} on each auto-built place (jobs/textfrom.py, #1941): autogen-v1 where the blurb, tip and notes are exactly what jobs/autogen.py writes, written where they are not. No download, nothing guessed." >> "$GITHUB_ENV"; fi
+      - name: The real Wikipedia article for places whose source page does not exist (no changes given, what = deadlinks)
+        if: env.CHANGES == '' && github.event.inputs.what == 'deadlinks'
+        env:
+          MAX: ${{ github.event.inputs.max }}
+        run: |
+          python3 jobs/deadlinks.py --out dl-main.json --report dl-main.md --max "${MAX:-60}" | tee dead.log
+          python3 jobs/deadlinks.py --out dl-pilot.json --report dl-pilot.md --max "${MAX:-60}" --pilot | tee -a dead.log
+          python3 -c "import json;json.dump(json.load(open('dl-main.json'))+json.load(open('dl-pilot.json')),open('deadlinks.json','w'))"
+          if [ "$(python3 -c "import json;print(len(json.load(open('deadlinks.json'))))")" = "0" ]; then echo "no dead link with a real article"; echo "SKIP=yes" >> "$GITHUB_ENV"; else echo "CHANGES=$(cat deadlinks.json)" >> "$GITHUB_ENV"; echo "NOTE=Dead Wikipedia links: the real article, its day and revision (jobs/deadlinks.py, #1947), found by the name-job rules (park-word title, close name, same state, within 80 km). Places with no close match are unchanged. Read-only Wikipedia lookups through lib/wm.py." >> "$GITHUB_ENV"; fi
       - name: Where the old map points came from (no changes given)
-        if: env.CHANGES == '' && github.event.inputs.what != 'sourcedates' && github.event.inputs.what != 'textfrom'
+        if: env.CHANGES == '' && github.event.inputs.what != 'sourcedates' && github.event.inputs.what != 'textfrom' && github.event.inputs.what != 'deadlinks'
         env:
           MAX: ${{ github.event.inputs.max }}
         run: |
