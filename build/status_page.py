@@ -66,6 +66,22 @@ def identity(root, rows):
     skip = set(accepted(root)['identity']); grp = accepted(root)['groups']; out = [o for o in out if o['view'] not in skip and o['ids'] not in grp]; n = collections.Counter(o['view'] for o in out)
     return {'asOf': d.get('asOf'), 'rowsChecked': len(R), 'views': [{'view': k, 'rows': n[k]} for k in VIEWS if n[k]], 'rows': out}
 
+def source_counts(root):
+    """Main places and what each records about where its facts came from (#1662, #1608): (places, places whose every source entry has a read day, parks without a story, of those with a summary and its source). Read from the place files."""
+    import re, species, placesummary
+    d = os.path.join(root, 'data', 'places'); n = dated = parks = summ = 0
+    for f in sorted(os.listdir(d)):
+        if not f.endswith('.json') or f in data_audit.SKIP: continue
+        try: e = species.load(os.path.join(d, f))
+        except Exception: continue
+        if not isinstance(e, dict) or 'nodes' not in e or e.get('stage') == 'pilot': continue
+        n += 1
+        if e.get('sources') and all(re.match(r'^\d{4}-\d\d-\d\d$', str(x.get('at') or '')) for x in e['sources']): dated += 1
+        if placesummary.wants(e):
+            parks += 1
+            if e.get('summary') and not placesummary.problems(e): summ += 1
+    return n, dated, parks, summ
+
 def fixfirst(root, S, rows, nodes=None):
     """Two lists, kept apart (owner, 24 Nov, #1061): `problems` is data that is wrong or unneeded (fix first: correct or delete) and `missing` is data not there yet (add after). Counts are read from the checkout (place files, data/audit/strictrows.json, the audit rows, build/data_status.py), so they are as fresh as the deploy. Each line names its item."""
     import species, data_status, place_inputs as _pin
@@ -198,6 +214,11 @@ def fixfirst(root, S, rows, nodes=None):
         if k == 'taxon': _lv[r.get('tl')] += 1
     for sub, label, v, of in [('Place nodes by type', l, _nk[k], main_nodes) for k, l in (('taxon', 'Species'), ('resource', 'Soil, sun, water and similar'), ('group', 'Groups'))] + [('Species nodes by food web level', l, _lv[k], _nk['taxon']) for k, l in ((1, 'Level 1: producers'), (2, 'Level 2: plant-eaters and similar'), (3, 'Level 3: predators'), (4, 'Level 4: top predators'))]:
         if of: stats.append({'label': label, 'value': v, 'of': of, 'sub': sub, 'stage': 'main', 'group': 'Places'})
+    _pn, _pd, _pk, _ps = source_counts(root)
+    stats.append({'label': 'Places with a read day on every source', 'value': _pd, 'of': _pn, 'sub': 'Where the facts came from', 'stage': 'main', 'group': 'Places'})
+    stats.append({'label': 'Parks with a summary and its Wikipedia revision', 'value': _ps, 'of': _pk, 'sub': 'Where the facts came from', 'stage': 'main', 'group': 'Places'})
+    _sp_about = [r for r in _tab.values() if r.get('stage') != 'pilot' and r.get('about')]
+    stats.append({'label': 'Species sentences with their Wikipedia revision', 'value': sum(1 for r in _sp_about if (r.get('aboutFrom') or {}).get('rev')), 'of': len(_sp_about), 'sub': 'Where the facts came from', 'stage': 'main', 'group': 'Species and groups'})
     _jr = []
     for f in sorted(os.listdir(os.path.join(root, 'data', 'journeys'))) if os.path.isdir(os.path.join(root, 'data', 'journeys')) else []:
         if f.endswith('.json') and f != 'config.json':
