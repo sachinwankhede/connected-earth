@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""jobs/deadlinks.py: find the real Wikipedia article of a place whose Wikipedia source link points at a page that does not exist (#1947, #1662).
+"""jobs/deadlinks.py: find the real Wikipedia article of a place whose Wikipedia source link points at a page that does not exist (#1947, #1662), and replace a source that is a Wikipedia list page ("List of Missouri state parks") by the place's own article (#1982).
 Those links were built by pasting the park name into an address (the old auto-build path), and the page they name does not exist (jobs/sourcedates.py recorded them as `unknown`). For each such place of main (pilot places are paused, #1443) this searches Wikipedia in the place's state the way jobs/wikinames.py does (a park-word title, a close name, within 80 km: `wikinames.choose`) and, when exactly that finds a page, writes the `updateplaces` line that gives the place the real article: the Wikipedia source entry (title, address, the day and revision read) and `imgwiki`. A place with no close match loses the dead entry when it keeps another source (a link to a page that does not exist is a false citation), else it is left as it is; either way it is listed in the report. The name never changes.
 Needs Wikipedia (read-only, through lib/wm.py): runs in a GitHub job. Usage: deadlinks.py --out lines.json --report report.md [--max 60] [--pilot]"""
 import argparse, datetime, glob, json, os, re, sys
@@ -16,6 +16,25 @@ def dead_sources(place, get, speciessource):
             if speciessource.page_missing(get, title): out.append((i, title))
     return out
 
+LIST_TITLE = re.compile(r'^Wikipedia:\s*(List|Lists|Index|Outline) of\b', re.I)
+
+def list_sources(place):
+    """The indexes of the Wikipedia source entries of `place` whose page is a list ("List of Missouri state parks"), which says nothing about the place itself (#1982)."""
+    return [i for i, s in enumerate(place.get('sources') or []) if LIST_TITLE.match(str(s.get('title') or ''))]
+
+def fix_list(place, get, revision_of, speciessource, wurl, base, today):
+    """-> (changes {'sources': [...]} or None, report text) for a place whose source is a list page: the place's own article (`imgwiki`, when Wikipedia has it and it is not itself a list) takes the entry's place with the revision and day read; with no such article the entry goes when the place keeps another source."""
+    bad = set(list_sources(place)); srcs = place.get('sources') or []; keep = [dict(s) for j, s in enumerate(srcs) if j not in bad]
+    t = str(place.get('imgwiki') or '')
+    rev = revision_of(get, t) if t and not LIST_TITLE.match('Wikipedia: ' + t) else None
+    if rev:
+        own = [s for s in keep if str(s.get('title') or '') == 'Wikipedia: ' + base(t)]
+        if not own: keep.insert(min(bad), {'title': 'Wikipedia: ' + base(t), 'url': wurl(t), 'at': today, 'rev': rev})
+        return {'sources': keep}, 'list page replaced by its own article %r' % t
+    if any(not LIST_TITLE.match(str(s.get('title') or '')) for s in srcs):
+        return {'sources': keep}, 'list page REMOVED (no article of its own found; other sources kept)'
+    return None, 'list page left (no own article and no other source)'
+
 def lines(root, today, get, lookup, choose, revision_of, speciessource, wurl, base, limit=60, pilot=False):
     """-> ([updateplaces lines], [report rows]). A place with no close match is only reported."""
     out, rep = [], []
@@ -23,6 +42,11 @@ def lines(root, today, get, lookup, choose, revision_of, speciessource, wurl, ba
         if os.path.basename(f) in ('links.json', 'order.json', 'species.json', 'bounds.json'): continue
         p = json.load(open(f, encoding='utf-8'))
         if (p.get('stage') == 'pilot') != bool(pilot): continue
+        if list_sources(p):   # #1982: a list page is not the place's source; fixed first, a dead link is looked at on a later run
+            if len(out) + len(rep) >= limit: break
+            ch, note = fix_list(p, get, revision_of, speciessource, wurl, base, today)
+            if ch: out.append({'id': p['id'], 'set': ch})
+            rep.append((p['id'], note)); continue
         if not any(str(s.get('title') or '').startswith('Wikipedia:') and s.get('at') == 'unknown' for s in p.get('sources') or []): continue
         dead = dead_sources(p, get, speciessource)
         if not dead: continue

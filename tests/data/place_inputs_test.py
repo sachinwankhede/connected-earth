@@ -133,6 +133,14 @@ class T(unittest.TestCase):
             x = pi.PlaceInputs(r); x.set_story_from('p', 'Park'); x.commit(); self.assertEqual(pi.PlaceInputs(r).check()[0], [])
         finally: pi.STORY_SOURCE_LIMIT = old
 
+    def test_a_wikipedia_list_page_as_a_place_source_fails_once_over_the_limit(self):   # #1982
+        r = tree({'p': place({'sources': [{'title': 'Wikipedia: List of Missouri state parks', 'url': 'https://en.wikipedia.org/wiki/List_of_Missouri_state_parks', 'at': '2026-12-20'}, {'title': 'Wikipedia: Hawn State Park', 'url': 'https://en.wikipedia.org/wiki/Hawn_State_Park', 'at': '2026-12-20'}]})}); pi.stamp(r)
+        old = pi.PLACE_LIST_SOURCE_LIMIT
+        try:
+            pi.PLACE_LIST_SOURCE_LIMIT = 1; self.assertEqual([e for e in pi.PlaceInputs(r).check()[0] if 'list page' in e], [])
+            pi.PLACE_LIST_SOURCE_LIMIT = 0; errs = [e for e in pi.PlaceInputs(r).check()[0] if 'list page' in e]; self.assertEqual(len(errs), 1); self.assertIn('over the limit of 0', errs[0])
+        finally: pi.PLACE_LIST_SOURCE_LIMIT = old
+
     def test_a_source_entry_with_no_date_fails_once_over_the_limit(self):
         r = tree({'p': place({'sources': [{'title': 'T', 'url': 'https://example.org/'}, {'title': 'U', 'url': 'https://example.org/u', 'at': '2026-12-20'}]})}); pi.stamp(r)
         old = pi.PLACE_SOURCE_UNDATED_LIMIT
