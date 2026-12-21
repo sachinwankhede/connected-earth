@@ -62,10 +62,10 @@ def lines(root, get, today, limit=300, why=None):
         b = pending[i:i + 20]; got = read(get, [t for _, t in b])
         for pid, t in b:
             if t not in got:
-                if why is not None: why.append((pid, t, 'Wikipedia has no page under this title'))
+                if why is not None: why.append((pid, t, 'Wikipedia has no page under this title', ''))
                 continue
             text, rev = got[t]; text, cause = clean_why(text)
-            if not text and why is not None: why.append((pid, t, cause))
+            if not text and why is not None: why.append((pid, t, cause, got[t][0]))
             if text: out.append({'id': pid, 'set': {'summary': {'text': text, 'from': {'title': t, 'rev': rev, 'at': today}}}})
     return out
 
@@ -84,4 +84,4 @@ if __name__ == '__main__':
     print('%d park places have no Wikipedia source page (%d main, %d pilot): they need their own article first' % (len(nopage), sum(1 for x in nopage if x[1] == 'main'), sum(1 for x in nopage if x[1] == 'pilot')))
     for c in sorted({w[2] for w in why}):   # why the others get none (#1969): one line per place, so the cause can be fixed where it arises
         print('%d: %s' % (sum(1 for w in why if w[2] == c), c))
-        for pid, t, _ in [w for w in why if w[2] == c]: print('   %s  "%s"' % (pid, t))
+        for pid, t, _, raw in [w for w in why if w[2] == c]: print('   %s  "%s"%s' % (pid, t, ('  <- ' + repr(raw[:260])) if ('cut' in c) and raw else ''))
