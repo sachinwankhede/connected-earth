@@ -10,6 +10,10 @@ def load_clean():
     return summaries.clean
 
 class T(unittest.TestCase):
+    def test_a_sentence_cut_at_an_abbreviation_is_dropped(self):   # #1969: nine parks were cut at "St."
+        self.assertEqual(load_clean()('Fontainebleau State Park is a state park located in St.'), '')
+        self.assertNotEqual(load_clean()('Fontainebleau State Park is a state park located in St. Tammany Parish, Louisiana.'), '')
+
     def test_a_list_page_is_dropped_and_bracket_leftovers_are_tidied(self):   # #1969: 51 Missouri places pointed at the list of Missouri state parks
         c = load_clean()
         self.assertEqual(c('This is a list of state parks and state historic sites in Missouri.'), '')
