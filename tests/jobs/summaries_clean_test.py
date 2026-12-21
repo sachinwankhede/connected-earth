@@ -10,6 +10,11 @@ def load_clean():
     return summaries.clean
 
 class T(unittest.TestCase):
+    def test_a_list_page_is_dropped_and_bracket_leftovers_are_tidied(self):   # #1969: 51 Missouri places pointed at the list of Missouri state parks
+        c = load_clean()
+        self.assertEqual(c('This is a list of state parks and state historic sites in Missouri.'), '')
+        self.assertEqual(c('Sleeping Giant (x), (y), is a rugged traprock mountain with a high point of 739 feet in Connecticut.'), 'Sleeping Giant is a rugged traprock mountain with a high point of 739 feet in Connecticut.')
+
     def test_cut_extract_dropped(self):
         c = load_clean()
         self.assertEqual(c('Unicoi State Park & Lodge is a 1,050-acre state park (est.'), '')

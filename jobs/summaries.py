@@ -7,10 +7,13 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 for d in ('lib', 'build', 'jobs'): sys.path.insert(0, os.path.join(ROOT, d))
 import placesummary, species, wm
 
+LIST = re.compile(r'^(this is )?(a )?(list|lists|index|outline) of\b|\blist of\b', re.I)
+
 def clean(t):
     t = t or ''
     while re.search(r'\([^()]*\)', t): t = re.sub(r'\s*\([^()]*\)', '', t)     # pronunciations, conversions, dates
-    t = re.sub(r'\s+', ' ', t).strip()
+    t = re.sub(r'\s+', ' ', t).strip(); t = re.sub(r'\s*,(\s*,)+', ',', t); t = re.sub(r'\s+([,.;])', r'\1', t); t = re.sub(r',\s+(is|was|are|lies|has)\b', r' \1', t)   # what is left where a bracket was
+    if LIST.search(t): return ''   # a list page names many places, not this one
     if '(' in t or ')' in t or not re.search(r'[.!?]["\']?$', t): return ''   # an extract cut inside a bracket or an abbreviation is not a sentence
     return '' if (not t or species.NOT_ABOUT.search(t) or len(t.split()) > placesummary.MAXW or len(t) < 30) else t
 
@@ -22,7 +25,7 @@ def todo(root):
         p = json.load(open(f, encoding='utf-8'))
         if not isinstance(p, dict) or not placesummary.wants(p) or p.get('summary'): continue
         t = placesummary.title_of(p)
-        if t: out.append((p['id'], t))
+        if t and not LIST.search(t): out.append((p['id'], t))   # a source page that is itself a list names no one place
     return out
 
 def read(get, titles):
