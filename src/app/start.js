@@ -24,8 +24,9 @@
     if (M.photoGo) return;
     M.photoGo = true;
     if (!manAsked) { manAsked = true; Data.placePhotos().then(function (m) { man = m || {}; var h = HELD; HELD = []; h.forEach(function (f) { f(); }); }); }   /* a failed fetch gives {} (Data.placePhotos) */
-    setTimeout(loadD3, 4500);   /* the diagram library follows the map, so the first food web opens at once */
-    setTimeout(ensureStates, 4000);   /* the US state outlines follow the map too */
+    /* tier 3 (ARCHITECTURE-APP.md "Loading tiers"): the diagram library and the US state outlines follow the map at low priority, not on data-saver or a 2g connection, and not after a first touch or key press (the touch loads what it needs: a food web or a state starts its own load at normal priority) */
+    var quietLoad = function (f) { return function () { var cn = navigator.connection || {}; if (M.touched || cn.saveData || /^(slow-)?2g$/.test(cn.effectiveType)) return; f(true); }; };
+    setTimeout(quietLoad(loadD3), 4500); setTimeout(quietLoad(ensureStates), 4000);
     if (M.heldLoad) { M.heldLoad = false; loadPhotos(); }
   };
   var wp = M.wantPhoto = function (e) {
@@ -39,6 +40,7 @@
   };
   ECOS.forEach(function (e) { if (e.li) M.wantPhoto(e); });
   var goPhotos = function () { M.releasePhotos(); };
+  var touched = function () { M.touched = 1; }; addEventListener("pointerdown", touched, { once: true, capture: true }); addEventListener("keydown", touched, { once: true, capture: true });   /* first: before goPhotos below, so its timers see it */
   addEventListener("pointerdown", loadCounts, { once: true, capture: true });   /* the per-region counts are fetched at the first touch, not at start: the first view makes no request for them (#261) */
   addEventListener("pointerdown", goPhotos, { once: true, capture: true }); addEventListener("keydown", goPhotos, { once: true, capture: true });
   setTimeout(goPhotos, 9000);

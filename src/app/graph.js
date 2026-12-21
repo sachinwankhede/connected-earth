@@ -60,7 +60,7 @@
   var LAYOUT_CACHE = Object.create(null), LAYOUT_CACHE_ORDER = [], activeLayoutKey = null, cacheAfterResize = false;
   /* d3 (about 280 KB) loads on first food web or journey map, or when idle after the map */
   var D3Q = [], D3S = 0;
-  function loadD3() {
+  function loadD3(low) {   /* low: the quiet-time start (tier 3, low priority); opening a food web starts it at normal priority */
     if (window.d3 || D3S) return;
     D3S = 1;
     var early = document.querySelector("script[data-d3]");
@@ -70,7 +70,7 @@
       return;
     }
     var b = location.pathname.replace(/[^\/]*$/, "").replace(/(pilot|preview\/[^\/]+)\/$/, "");
-    var sc = document.createElement("script"); sc.async = true; sc.src = b + "d3-__D3VER__.js";
+    var sc = document.createElement("script"); sc.async = true; if (low) sc.fetchPriority = "low"; sc.src = b + "d3-__D3VER__.js";
     sc.onload = function () { D3S = 2; var q = D3Q; D3Q = []; q.forEach(function (f) { f(); }); };
     sc.onerror = function () { D3S = 0; var q = D3Q; D3Q = []; q.forEach(function (f) { f(false); }); };
     document.head.appendChild(sc);

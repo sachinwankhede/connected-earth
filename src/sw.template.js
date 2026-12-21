@@ -8,7 +8,7 @@ const RT_MAX = 1500;
 self.addEventListener("install", e => { e.waitUntil(caches.open(SHELL).then(c => c.addAll(SHELL_FILES)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith("atlas-shell-") && k !== SHELL).map(k => caches.delete(k)))).then(() => self.clients.claim()));
-  e.waitUntil(caches.open(SHELL).then(async c => { for (const f of LATER_FILES) { try { if (!(await c.match(f))) await c.add(f); } catch (err) { /* offline or blocked: the app fetches it when it needs it */ } } }));
+  e.waitUntil(caches.open(SHELL).then(async c => { const cn = (self.navigator && self.navigator.connection) || {}; if (cn.saveData || /^(slow-)?2g$/.test(cn.effectiveType)) return; for (const f of LATER_FILES) { try { if (!(await c.match(f))) await c.add(new Request(f, { priority: "low" })); } catch (err) { /* offline or blocked: the app fetches it when it needs it */ } } }));
 });
 async function trim(c) { const ks = await c.keys(); if (ks.length > RT_MAX) for (const k of ks.slice(0, ks.length - RT_MAX)) await c.delete(k); }
 async function cacheResponse(c, r, res, limit = false) {
