@@ -18,7 +18,7 @@ class ChangeKinds(unittest.TestCase):
             (['build/ci_changes.py', 'src/app.html'], (True, False, True)),
             (['data/places/yellowstone.json', 'photos/species_hosted.json'], (False, True, False)),
             (['tests/data/about.test.mjs'], (False, True, False)),
-            (['jobs/about.py', 'jobs/syncstep.sh'], (False, False, True)),
+            (["jobs/summaries.py", "jobs/syncstep.sh"], (False, False, True)),
             (['tests/jobs/sync_test.py', 'build/state.py'], (False, False, True)),
             (['lib/photo_registry.py'], (False, True, True)),
             (['lib/place_photos.py'], (False, True, True)),   # any lib writer also runs the data validation and data tests (#887)

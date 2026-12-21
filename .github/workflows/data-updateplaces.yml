@@ -6,7 +6,7 @@ on:
     inputs:
       changes: { description: "JSON list, one line per place: [{\"id\": \"akdenali\", \"set\": {\"blurb\": \"...\"}}]", required: false }
       max: { description: "pin sources: at most this many places a run (default 300)", default: "300" }
-      what: { description: "with no changes: pins (where old map points came from, default) or sourcedates (the day and revision each old source entry of a place was read, #1662) or textfrom (the rule and day that made the blurb, tip and notes of each auto-built place, #1941) or linkcheck (the day each official-site source entry was checked and found to answer, #1958) or deadlinks (the real Wikipedia article for places whose source page does not exist, #1947)", default: "pins" }
+      what: { description: "with no changes: pins (where old map points came from, default) or sourcedates (the day and revision each old source entry of a place was read, #1662) or textfrom (the rule and day that made the blurb, tip and notes of each auto-built place, #1941) or linkcheck (the day each official-site source entry was checked and found to answer, #1958) or deadlinks (the real Wikipedia article for places whose source page does not exist, #1947) or summaries (the one-sentence Wikipedia summary of each park without a story, with its revision and day, #1969)", default: "pins" }
       dry: { description: "yes = only report, write nothing and open no pull request", default: "yes" }
 permissions:
   contents: write
@@ -52,8 +52,15 @@ jobs:
         run: |
           python3 jobs/linkcheck.py --out linkcheck.json --report linkcheck.md --max "${MAX:-60}" | tee link.log
           if [ "$(python3 -c "import json;print(len(json.load(open('linkcheck.json'))))")" = "0" ]; then echo "no official-site entry to date"; echo "SKIP=yes" >> "$GITHUB_ENV"; else echo "CHANGES=$(cat linkcheck.json)" >> "$GITHUB_ENV"; echo "NOTE=Official-site source entries: the day each page was checked and answered (jobs/linkcheck.py, #1958). Only existence is checked, no content is read or stored; robots.txt honoured. A dead page stays unknown and is listed in the log." >> "$GITHUB_ENV"; fi
+      - name: The Wikipedia summary sentence of each park without a story (no changes given, what = summaries)
+        if: env.CHANGES == '' && github.event.inputs.what == 'summaries'
+        env:
+          MAX: ${{ github.event.inputs.max }}
+        run: |
+          python3 jobs/summaries.py --out summaries.json --max "${MAX:-300}" | tee summ.log
+          if [ "$(python3 -c "import json;print(len(json.load(open('summaries.json'))))")" = "0" ]; then echo "no park summary to write"; echo "SKIP=yes" >> "$GITHUB_ENV"; else echo "CHANGES=$(cat summaries.json)" >> "$GITHUB_ENV"; fi
       - name: Where the old map points came from (no changes given)
-        if: env.CHANGES == '' && github.event.inputs.what != 'sourcedates' && github.event.inputs.what != 'textfrom' && github.event.inputs.what != 'deadlinks' && github.event.inputs.what != 'linkcheck'
+        if: env.CHANGES == '' && github.event.inputs.what != 'sourcedates' && github.event.inputs.what != 'textfrom' && github.event.inputs.what != 'deadlinks' && github.event.inputs.what != 'linkcheck' && github.event.inputs.what != 'summaries'
         env:
           MAX: ${{ github.event.inputs.max }}
         run: |

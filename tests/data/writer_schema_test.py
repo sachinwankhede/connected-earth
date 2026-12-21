@@ -27,7 +27,7 @@ WRITERS = {
     'diets': 'jobs/ and build/species.py (data/diets)', 'geo': 'data/geo/geo.json, a source file',
     'journey': 'journey files (jobs/ and the research branch)', 'journey-config': 'data/journeys/config.json, a source file',
     'land': 'data/geo/land.json, a source file', 'names': 'jobs/names.json (jobs/)', 'outline': 'jobs/bounds.py and jobs/bounds_more.py',
-    'species-row': 'build/species.py', 'summaries': 'data/text/summaries.json (jobs/)', 'taxonomy': 'jobs/ (taxonomy)',
+    'species-row': 'build/species.py', 'taxonomy': 'jobs/ (taxonomy)',
     'taxonomy-manual': 'data/species/taxonomy_manual.json, edited with the taxonomy tools', 'taxonomy-review': 'jobs/ (taxonomy review)',
 }
 

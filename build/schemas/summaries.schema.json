@@ -1,8 +1,0 @@
-{
-  "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "data/text/summaries.json: park summary by place id",
-  "type": "object",
-  "additionalProperties": {
-    "type": "string"
-  }
-}

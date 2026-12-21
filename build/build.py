@@ -39,15 +39,11 @@ def load_places(pilot):
     bad = ['%s: %s' % (e['id'], ', '.join(map(repr, geoids.name_form(e)))) for e in ecos if geoids.name_form(e)]
     if bad: sys.exit('country and state must be ids from data/geo/geo.json (run python3 build/places_ids.py to rewrite names; an unknown name is a mistake):\n  ' + '\n  '.join(bad[:20]))
     ecos = [geoids.names(species.join(e, tab)) for e in ecos]
-    sp = D('data', 'text', 'summaries.json'); sums = json.load(open(sp)) if os.path.exists(sp) else {}
-    for e in ecos:
-        if e.get('park') and not e.get('story'):
-            for src in e.get('sources', []):
-                m = re.search(r'wikipedia\.org/wiki/([^#?]+)', src.get('url', '')) if src.get('title', '').startswith('Wikipedia:') else None
-                if m:
-                    t = sums.get(urllib.parse.unquote(m.group(1)).replace('_', ' '))
-                    if t: e['summary'] = t
-                    break
+    for e in ecos:   # the one-sentence park summary is stored on the place with its source (#1969); the page shows its text
+        sm = e.get('summary')
+        if isinstance(sm, dict):
+            if e.get('story') or not sm.get('text'): e.pop('summary')
+            else: e['summary'] = sm['text']
     return links, ecos
 
 

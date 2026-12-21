@@ -334,12 +334,11 @@ class SchemasAndCrossFileRules(unittest.TestCase):
     def test_job_written_lists(self):
         with tempfile.TemporaryDirectory() as r:
             self.tree(r)
-            put(r, 'data/text/summaries.json', {'p': 5})
             put(r, 'jobs/names.json', {'A b': None, 'C d': 'Cee', 'E f': 7})
             put(r, 'photos/species_missing.json', {'a-b': {'status': 'gone', 'checkedAt': '2026-01-01T00:00:00', 'expiresAt': '2026-02-01T00:00:00', 'attempts': 1}})
             put(r, 'photos/places/missing.json', {'Old': 'nophoto', 'New': {'status': 'nophoto', 'checkedAt': '2026-01-02T00:00:00', 'expiresAt': '2026-01-01T00:00:00', 'attempts': 0}})
             errs, warns = check(r); text = ' | '.join(errs); wtext = ' | '.join(warns)
-            for want in ("5 is not of type 'string'", "7 is not of type", "'gone' is not one of", "0 is less than the minimum", 'expiresAt is not after checkedAt'):
+            for want in ("7 is not of type", "'gone' is not one of", "0 is less than the minimum", 'expiresAt is not after checkedAt'):
                 self.assertIn(want, text)
             self.assertIn('1 old-format record', wtext)
     def test_geo_files(self):
