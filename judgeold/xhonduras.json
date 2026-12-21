@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for a children's nature atlas.",
+ "story": "The Río Plátano Biosphere Reserve covers 5,250 square kilometers of the Gracias a Dios department region on the Caribbean coast of Honduras. Most of the reserve runs along the Río Plátano. It encompasses both mountainous and lowland tropical rainforest, full of diverse wildlife and plant life.",
+ "matters": "The reserve is part of the Mesoamerican Biological Corridor that stretches from Mexico southward through Central America. It has some of the largest remnants of tropical forest in Central America and a number of endangered species.",
+ "page": "Río Plátano Biosphere Reserve",
+ "id": "xhonduras",
+ "name": "Río Plátano Biosphere Reserve",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3378,
+  "candidatesTokenCount": 50,
+  "totalTokenCount": 3428,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3378
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T21:02:55+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "The Danube Delta is Europe's second largest river delta and the best preserved on the continent, about 4,152 km². Reeds and floating reed islands fill its marshes. Over 320 bird species visit in summer, including great white pelicans and pygmy cormorants, and its waters hold carp, pike and beluga sturgeon.",
+ "matters": "Plankton, worms, molluscs and fish in the shallow water feed the delta's birds. The delta, together with the Razim–Sinoe lagoons, is listed as a World Heritage Site.",
+ "page": "Danube Delta",
+ "id": "whdanube",
+ "name": "Danube Delta",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4340,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 4385,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4340
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:50:13+00:00"
+}

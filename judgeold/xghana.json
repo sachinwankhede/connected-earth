@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and use language appropriate for a children's nature atlas.",
+ "story": "Mole National Park covers about 4,577 square kilometers of fairly undisturbed Guinea savannah in Ghana. It is the country's largest wildlife refuge and features savanna and riparian ecosystems. The park is home to a resident population of 800 elephants and many other mammals.",
+ "matters": "The park provides a protected habitat for resident antelope species and serves as an important study area for scientists examining relatively undisturbed sites in West Africa.",
+ "page": "Mole National Park",
+ "id": "xghana",
+ "name": "Mole National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1888,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 1936,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1888
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T21:02:40+00:00"
+}

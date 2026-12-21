@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the source material and are written in an appropriate tone for children.",
+ "story": "Hortobágy in eastern Hungary is an 800 km² national park, the country's first, designated in 1973. It is the largest semi-natural grassland in Europe. It joined the World Heritage List in 1999 for its more than four thousand years of pastoral culture.",
+ "matters": "Its alkaline steppe is far older than once believed: alkalinization began around ten thousand years ago, when the Tisza cut through the Great Hungarian Plain. Grazing animals then finished shaping it.",
+ "page": "Hortobágy National Park",
+ "id": "whhortobagy",
+ "name": "Hortobágy National Park - the Puszta",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1104,
+  "candidatesTokenCount": 33,
+  "totalTokenCount": 1137,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1104
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:52:04+00:00"
+}

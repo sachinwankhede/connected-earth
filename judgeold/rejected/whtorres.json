@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text states the granite peaks rise 2,500 metres above sea level, but the source text specifies the highest mountain of the group, Paine Grande, is 2,884 metres."
+ ],
+ "reason": "The text provides an inaccurate height for the mountains by citing the height of the towers as the general height for the mountain group, ignoring the higher peak mentioned in the source.",
+ "story": "Torres del Paine National Park is a national park encompassing mountains, glaciers, lakes, and rivers in southern Chilean Patagonia. Established as a national park in 1959, it features the Cordillera del Paine group of mountains and granite peaks that rise 2,500 metres above sea level.",
+ "matters": "The park lies in a transition area between the Magellanic subpolar forests and the Patagonian Steppes. It is designated as a World Biosphere Reserve by UNESCO.",
+ "page": "Torres del Paine National Park",
+ "id": "whtorres",
+ "name": "Torres del Paine National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3901,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 4007,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3901
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:58:13+00:00",
+ "rejected": "The text states the granite peaks rise 2,500 metres above sea level, but the source text specifies the highest mountain of the group, Paine Grande, is 2,884 metres."
+}

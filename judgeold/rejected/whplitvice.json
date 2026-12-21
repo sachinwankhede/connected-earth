@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The STORY states the park was inscribed on the UNESCO World Heritage list in 1949, but the SOURCE TEXT says it was inscribed in 1979."
+ ],
+ "reason": "The date of the UNESCO inscription is factually incorrect according to the source text.",
+ "story": "Plitvice Lakes National Park is one of the oldest and largest national parks in Croatia. Founded in 1949, it covers 296.85 km2 in the mountainous karst area of central Croatia at the border with Bosnia and Herzegovina. The park is famous for its picturesque series of tufa lakes, caves, and connected waterfalls.",
+ "matters": "The afforested mountain slopes serve as a refuge for many animal species, including the brown bear, grey wolf, and Eurasian lynx. The park is inscribed on the UNESCO World Heritage list for its outstanding natural features.",
+ "page": "Plitvice Lakes National Park",
+ "id": "whplitvice",
+ "name": "Plitvice Lakes National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5897,
+  "candidatesTokenCount": 81,
+  "totalTokenCount": 5978,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5897
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:55:37+00:00",
+ "rejected": "The STORY states the park was inscribed on the UNESCO World Heritage list in 1949, but the SOURCE TEXT says it was inscribed in 1979."
+}

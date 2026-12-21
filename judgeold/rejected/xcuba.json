@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text states the Ciénaga de Zapata Biosphere Reserve is over 4,000 km2, but the source text states it is over 6,000 km2."
+ ],
+ "reason": "The text contains a factual error regarding the size of the Biosphere Reserve compared to the source text.",
+ "story": "The Zapata Swamp is located on the Zapata Peninsula in the southern Matanzas Province of Cuba, less than 150 kilometres southeast of Havana. Spanning over 4,000 km2, it is home to over 900 plant species, 175 bird species, 31 reptile species, and the endemic Cuban crocodile.",
+ "matters": "It is the best preserved wetland in all of the Antilles and is part of the larger Ciénaga de Zapata Biosphere Reserve, which is the largest protected area in Cuba and the Caribbean.",
+ "page": "Zapata Swamp",
+ "id": "xcuba",
+ "name": "Zapata Swamp",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1048,
+  "candidatesTokenCount": 90,
+  "totalTokenCount": 1138,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1048
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T21:01:01+00:00",
+ "rejected": "The text states the Ciénaga de Zapata Biosphere Reserve is over 4,000 km2, but the source text states it is over 6,000 km2."
+}

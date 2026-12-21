@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately summarize the provided source material in a manner appropriate for children.",
+ "story": "Komodo National Park in Indonesia covers 1,733 square kilometres, 603 of them land, across three large islands and 26 smaller ones. It was founded in 1980 to protect the Komodo dragon, the world's largest lizard. The waters around Komodo lie in the Coral Triangle, among the richest marine areas on Earth.",
+ "matters": "It is a UNESCO World Heritage Site and Biosphere Reserve, and one of the world's Endemic Bird Areas. People living nearby face limits on access to resources.",
+ "page": "Komodo National Park",
+ "id": "whkomodo",
+ "name": "Komodo National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5923,
+  "candidatesTokenCount": 39,
+  "totalTokenCount": 5962,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5923
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:53:43+00:00"
+}

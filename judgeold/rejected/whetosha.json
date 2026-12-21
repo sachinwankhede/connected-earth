@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text states '46 of the 61 black rhinos poached in Namibia were killed in Etosha', but the source text says '46 white and black rhinos were poached in the park'."
+ ],
+ "reason": "The text incorrectly specifies that all 46 poached rhinos were black rhinos, whereas the source text indicates the figure includes both white and black rhinos.",
+ "story": "Etosha National Park in northwestern Namibia covers 22,270 km² and is named after the Etosha pan, which covers 23% of it. It was proclaimed a game reserve in 1907 and a national park in 1967.",
+ "matters": "It is home to hundreds of mammal, bird and reptile species, including the black rhinoceros. In 2022, 46 of the 61 black rhinos poached in Namibia were killed in Etosha.",
+ "page": "Etosha National Park",
+ "id": "whetosha",
+ "name": "Etosha National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3179,
+  "candidatesTokenCount": 104,
+  "totalTokenCount": 3283,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3179
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:51:01+00:00",
+ "rejected": "The text states '46 of the 61 black rhinos poached in Namibia were killed in Etosha', but the source text says '46 white and black rhinos were poached in the park'."
+}

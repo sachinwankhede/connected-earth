@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "The Okavango River never reaches the sea. In Botswana it spreads about 11 km³ of floodwater a year over 6,000–15,000 km² of the Kalahari, making islands and floodplains. Nearly 500 bird species live here, with red lechwe, lions, elephants and hippos.",
+ "matters": "It is one of the few interior deltas that don't flow into a sea, and its wetland is largely intact. In 2014 it became the 1000th site on the UNESCO World Heritage List.",
+ "page": "Okavango Delta",
+ "id": "whokavango",
+ "name": "Okavango Delta",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4223,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 4268,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4223
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:55:06+00:00"
+}

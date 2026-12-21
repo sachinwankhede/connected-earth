@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for a children's nature atlas.",
+ "story": "Chobe National Park is Botswana's first national park and its most biologically diverse. It protects wetlands along the Chobe River and is noted for large herds of African bush elephants. It is part of the Kavango–Zambezi Transfrontier Conservation Area.",
+ "matters": "Lions here prey on the elephants, mostly calves or juveniles. San paintings can be found in the park's rocky hills, left by its original inhabitants.",
+ "page": "Chobe National Park",
+ "id": "whchobe",
+ "name": "Chobe National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2054,
+  "candidatesTokenCount": 50,
+  "totalTokenCount": 2104,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2054
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:49:41+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "They have been listed as Endangered since 2021.",
+  "Rangers reported 14,606 illegal killings across 29 countries between 2003 and 2015."
+ ],
+ "reason": "The source text does not contain information about the endangered status of elephants since 2021, nor does it mention the specific statistic regarding 14,606 illegal killings across 29 countries.",
+ "story": "Kruger National Park in South Africa drew close to 2 million visitors in 2024. African bush elephants live in its woodlands and grasslands. They have been listed as Endangered since 2021.",
+ "matters": "Poaching in the 1970s and 1980s caused some of the largest killings of elephants in history. Rangers reported 14,606 illegal killings across 29 countries between 2003 and 2015.",
+ "page": "Kruger National Park",
+ "id": "whkruger",
+ "name": "Kruger National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6501,
+  "candidatesTokenCount": 119,
+  "totalTokenCount": 6620,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6501
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:54:02+00:00",
+ "rejected": "They have been listed as Endangered since 2021.; Rangers reported 14,606 illegal killings across 29 countries between 2003 and 2015."
+}

@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "one of five rhino species left"
+ ],
+ "reason": "The source text does not provide information about the total number of rhino species existing in the world, making this claim unsupported by the provided data.",
+ "story": "Ujung Kulon National Park covers the westernmost tip of Java, 1,056.95 km² of which 443.37 km² is marine. UNESCO cites it for containing the largest remaining area of lowland rainforest in Java.",
+ "matters": "It is also cited for the Javan rhinoceros, the most threatened rhino species. The Javan rhino is critically endangered and one of five rhino species left.",
+ "page": "Ujung Kulon National Park",
+ "id": "whujungkulon",
+ "name": "Ujung Kulon National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1968,
+  "candidatesTokenCount": 65,
+  "totalTokenCount": 2033,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1968
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:58:31+00:00",
+ "rejected": "one of five rhino species left"
+}

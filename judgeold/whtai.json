@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "Taï National Park in Ivory Coast holds one of the last areas of primary rainforest in West Africa. It covers 3,300 km² on the Liberian border. It became a forest reserve in 1926, a national park in 1972 and a World Heritage Site in 1982.",
+ "matters": "Five mammals here are on the Red List of Threatened Species: pygmy hippopotamus, olive colobus, leopard, chimpanzee and Jentink's duiker.",
+ "page": "Taï National Park",
+ "id": "whtai",
+ "name": "Taï National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5476,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 5521,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5476
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:57:15+00:00"
+}

@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the conservation area is part of the Great Migration range of millions of wildebeest, zebras and gazelles, but the source text specifies the migration involves 1.7 million wildebeest, 260,000 zebra, and 470,000 gazelles."
+ ],
+ "reason": "The text uses the vague term 'millions' which is not supported by the specific figures provided in the source text.",
+ "story": "Ngorongoro Crater in Tanzania is 610 metres deep, and its floor covers 260 square kilometres. It formed when a volcano collapsed two to three million years ago. The conservation area is part of the Great Migration range of millions of wildebeest, zebras and gazelles.",
+ "matters": "Fossils at Olduvai Gorge show hominids have lived here for at least 1.75 million years. The Serengeti and Kenya's Maasai Mara share the Great Migration.",
+ "page": "Ngorongoro Conservation Area",
+ "id": "whngorongoro",
+ "name": "Ngorongoro Conservation Area",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4876,
+  "candidatesTokenCount": 117,
+  "totalTokenCount": 4993,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4876
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:54:50+00:00",
+ "rejected": "The text claims the conservation area is part of the Great Migration range of millions of wildebeest, zebras and gazelles, but the source text specifies the migration involves 1.7 million wildebeest, 260,000 zebra, and 470,000 gazelles."
+}

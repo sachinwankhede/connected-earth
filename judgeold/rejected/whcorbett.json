@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The source text states there are more than 586 bird species, not 580."
+ ],
+ "reason": "The number of bird species cited in the text is inaccurate according to the source text.",
+ "story": "Jim Corbett National Park in Uttarakhand, India was established in 1936 as the country's first national park. It covers 520.8 km² and was the first to come under Project Tiger. About 73% is dense moist deciduous forest.",
+ "matters": "It harbours 50 mammal species, 580 bird species and 25 reptile species. Growing tourism continues to challenge its ecological balance.",
+ "page": "Jim Corbett National Park",
+ "id": "whcorbett",
+ "name": "Jim Corbett National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4342,
+  "candidatesTokenCount": 68,
+  "totalTokenCount": 4410,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4342
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:49:57+00:00",
+ "rejected": "The source text states there are more than 586 bird species, not 580."
+}

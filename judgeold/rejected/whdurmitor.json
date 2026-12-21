@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The chamois, a goat-antelope native to Europe's mountains, ranges through the Dinarides."
+ ],
+ "reason": "The provided source text does not contain any information about the chamois or its range.",
+ "story": "Durmitor is a massif in northwestern Montenegro, part of the Dinaric Alps, with 48 peaks above 2,000 metres. Its highest, Bobotov Kuk, reaches 2,523 metres. The national park was founded in 1952 and became a World Heritage Site in 1980.",
+ "matters": "The Tara, Piva and Komarnica river canyons bound the massif. The chamois, a goat-antelope native to Europe's mountains, ranges through the Dinarides.",
+ "page": "Durmitor",
+ "id": "whdurmitor",
+ "name": "Durmitor National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1717,
+  "candidatesTokenCount": 70,
+  "totalTokenCount": 1787,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1717
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:50:44+00:00",
+ "rejected": "The chamois, a goat-antelope native to Europe's mountains, ranges through the Dinarides."
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "Svalbard is an Arctic archipelago whose largest island, Spitsbergen, covers 37,673 km². Many seabirds breed here, and it is home to polar bears, reindeer and the Arctic fox. Polar bears have been reported eating little auk eggs.",
+ "matters": "The Gulf Stream keeps Svalbard much warmer than other places at its latitude. Its reindeer have not interbred with Norwegian reindeer in recent time.",
+ "page": "Svalbard",
+ "id": "whsvalbard",
+ "name": "Svalbard",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7423,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 7468,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7423
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:56:59+00:00"
+}

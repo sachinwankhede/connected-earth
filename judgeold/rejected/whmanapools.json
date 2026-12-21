@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "Mana means four in Shona, for the four large permanent pools."
+ ],
+ "reason": "The source text states the pools were formed by the meanderings of the middle Zambezi, not that the name refers to the pools themselves being the four pools.",
+ "story": "Mana Pools National Park in northern Zimbabwe covers 2,196 km² of the lower Zambezi. After each rainy season the floodplain becomes a broad expanse of lakes. Mana means four in Shona, for the four large permanent pools.",
+ "matters": "As the lakes dry up, large animals gather in search of water, making it one of Africa's most renowned game-viewing regions. More than 350 bird species have been recorded.",
+ "page": "Mana Pools National Park",
+ "id": "whmanapools",
+ "name": "Mana Pools National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1113,
+  "candidatesTokenCount": 63,
+  "totalTokenCount": 1176,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1113
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:54:17+00:00",
+ "rejected": "Mana means four in Shona, for the four large permanent pools."
+}

@@ -1,6 +1,6 @@
 # Older stories flagged by the judge
 
-111 passed, 30 flagged.
+148 passed, 43 flagged.
 
 ## Old Davidsonville State Park (`arolddavidsonville`)
 
@@ -301,4 +301,134 @@ Source page: Golden Mountains of Altai
 Story: The Golden Mountains of Altai cover 16,178 km² of Russia, including the Altai and Katun Reserves, Lake Teletskoye, Mount Belukha and the Ukok Plateau. UNESCO notes the most complete sequence of altitude zones in central Siberia, from steppe to alpine vegetation.
 
 Why: The region protects globally endangered mammals such as the snow leopard, Altai argali and Siberian ibex. Its permafrost has also preserved frozen Scythian burial mounds.
+
+## Jim Corbett National Park (`whcorbett`)
+
+Problems: The source text states there are more than 586 bird species, not 580.
+
+Source page: Jim Corbett National Park
+
+Story: Jim Corbett National Park in Uttarakhand, India was established in 1936 as the country's first national park. It covers 520.8 km² and was the first to come under Project Tiger. About 73% is dense moist deciduous forest.
+
+Why: It harbours 50 mammal species, 580 bird species and 25 reptile species. Growing tourism continues to challenge its ecological balance.
+
+## Durmitor National Park (`whdurmitor`)
+
+Problems: The chamois, a goat-antelope native to Europe's mountains, ranges through the Dinarides.
+
+Source page: Durmitor
+
+Story: Durmitor is a massif in northwestern Montenegro, part of the Dinaric Alps, with 48 peaks above 2,000 metres. Its highest, Bobotov Kuk, reaches 2,523 metres. The national park was founded in 1952 and became a World Heritage Site in 1980.
+
+Why: The Tara, Piva and Komarnica river canyons bound the massif. The chamois, a goat-antelope native to Europe's mountains, ranges through the Dinarides.
+
+## Etosha National Park (`whetosha`)
+
+Problems: The text states '46 of the 61 black rhinos poached in Namibia were killed in Etosha', but the source text says '46 white and black rhinos were poached in the park'.
+
+Source page: Etosha National Park
+
+Story: Etosha National Park in northwestern Namibia covers 22,270 km² and is named after the Etosha pan, which covers 23% of it. It was proclaimed a game reserve in 1907 and a national park in 1967.
+
+Why: It is home to hundreds of mammal, bird and reptile species, including the black rhinoceros. In 2022, 46 of the 61 black rhinos poached in Namibia were killed in Etosha.
+
+## Los Glaciares National Park (`whglaciares`)
+
+Problems: The endangered south Andean deer lives in these mountains.
+
+Source page: Los Glaciares National Park
+
+Story: Los Glaciares National Park in Santa Cruz, Argentina is the country's largest, at 726,927 hectares, and about 30% is covered by ice. The Andean ice cap feeds 47 large glaciers, 13 of which flow toward the Pacific. It became a World Heritage Site in 1981.
+
+Why: Because the ice cap is so large, its glaciers begin at only 1,500 m and slide down to 200 m. The endangered south Andean deer lives in these mountains.
+
+## Volcanoes of Kamchatka (`whkamchatka`)
+
+Problems: Six World Heritage sites make up the group.
+
+Source page: Volcanoes of Kamchatka
+
+Story: The Volcanoes of Kamchatka in eastern Russia hold around 160 volcanoes, 29 of them active. The highest, Klyuchevskaya Sopka at 4,750 m, is the largest active volcano in the Northern Hemisphere. Six World Heritage sites make up the group.
+
+Why: Central Kamchatka holds Eurasia's famous Geyser Valley, partly destroyed by a mudslide in June 2007. The Kamchatka brown bear, the biggest brown bear in Eurasia, lives on the peninsula.
+
+## Kruger National Park (`whkruger`)
+
+Problems: They have been listed as Endangered since 2021.; Rangers reported 14,606 illegal killings across 29 countries between 2003 and 2015.
+
+Source page: Kruger National Park
+
+Story: Kruger National Park in South Africa drew close to 2 million visitors in 2024. African bush elephants live in its woodlands and grasslands. They have been listed as Endangered since 2021.
+
+Why: Poaching in the 1970s and 1980s caused some of the largest killings of elephants in history. Rangers reported 14,606 illegal killings across 29 countries between 2003 and 2015.
+
+## Mana Pools National Park (`whmanapools`)
+
+Problems: Mana means four in Shona, for the four large permanent pools.
+
+Source page: Mana Pools National Park
+
+Story: Mana Pools National Park in northern Zimbabwe covers 2,196 km² of the lower Zambezi. After each rainy season the floodplain becomes a broad expanse of lakes. Mana means four in Shona, for the four large permanent pools.
+
+Why: As the lakes dry up, large animals gather in search of water, making it one of Africa's most renowned game-viewing regions. More than 350 bird species have been recorded.
+
+## Ngorongoro Conservation Area (`whngorongoro`)
+
+Problems: The text claims the conservation area is part of the Great Migration range of millions of wildebeest, zebras and gazelles, but the source text specifies the migration involves 1.7 million wildebeest, 260,000 zebra, and 470,000 gazelles.
+
+Source page: Ngorongoro Conservation Area
+
+Story: Ngorongoro Crater in Tanzania is 610 metres deep, and its floor covers 260 square kilometres. It formed when a volcano collapsed two to three million years ago. The conservation area is part of the Great Migration range of millions of wildebeest, zebras and gazelles.
+
+Why: Fossils at Olduvai Gorge show hominids have lived here for at least 1.75 million years. The Serengeti and Kenya's Maasai Mara share the Great Migration.
+
+## Plitvice Lakes National Park (`whplitvice`)
+
+Problems: The STORY states the park was inscribed on the UNESCO World Heritage list in 1949, but the SOURCE TEXT says it was inscribed in 1979.
+
+Source page: Plitvice Lakes National Park
+
+Story: Plitvice Lakes National Park is one of the oldest and largest national parks in Croatia. Founded in 1949, it covers 296.85 km2 in the mountainous karst area of central Croatia at the border with Bosnia and Herzegovina. The park is famous for its picturesque series of tufa lakes, caves, and connected waterfalls.
+
+Why: The afforested mountain slopes serve as a refuge for many animal species, including the brown bear, grey wolf, and Eurasian lynx. The park is inscribed on the UNESCO World Heritage list for its outstanding natural features.
+
+## Putorana Plateau (`whputorana`)
+
+Problems: The STORY text mentions the plateau is located in Krasnoyarsk Krai, which is not mentioned in the provided SOURCE TEXT.
+
+Source page: Putorana Plateau
+
+Story: The Putorana Plateau is a mountainous area in Russia located in Krasnoyarsk Krai. It is a high-lying plateau crossed by mountain ranges featuring deep lakes and waterfalls. Established in 1988, the Putorana Nature Reserve covers an area of 1,887,251 ha.
+
+Why: The reserve was set up to protect the world's largest herd of wild reindeer as well as snow sheep. It contains complete subarctic and arctic ecosystems in an isolated mountain range.
+
+## Torres del Paine National Park (`whtorres`)
+
+Problems: The text states the granite peaks rise 2,500 metres above sea level, but the source text specifies the highest mountain of the group, Paine Grande, is 2,884 metres.
+
+Source page: Torres del Paine National Park
+
+Story: Torres del Paine National Park is a national park encompassing mountains, glaciers, lakes, and rivers in southern Chilean Patagonia. Established as a national park in 1959, it features the Cordillera del Paine group of mountains and granite peaks that rise 2,500 metres above sea level.
+
+Why: The park lies in a transition area between the Magellanic subpolar forests and the Patagonian Steppes. It is designated as a World Biosphere Reserve by UNESCO.
+
+## Ujung Kulon National Park (`whujungkulon`)
+
+Problems: one of five rhino species left
+
+Source page: Ujung Kulon National Park
+
+Story: Ujung Kulon National Park covers the westernmost tip of Java, 1,056.95 km² of which 443.37 km² is marine. UNESCO cites it for containing the largest remaining area of lowland rainforest in Java.
+
+Why: It is also cited for the Javan rhinoceros, the most threatened rhino species. The Javan rhino is critically endangered and one of five rhino species left.
+
+## Zapata Swamp (`xcuba`)
+
+Problems: The text states the Ciénaga de Zapata Biosphere Reserve is over 4,000 km2, but the source text states it is over 6,000 km2.
+
+Source page: Zapata Swamp
+
+Story: The Zapata Swamp is located on the Zapata Peninsula in the southern Matanzas Province of Cuba, less than 150 kilometres southeast of Havana. Spanning over 4,000 km2, it is home to over 900 plant species, 175 bird species, 31 reptile species, and the endemic Cuban crocodile.
+
+Why: It is the best preserved wetland in all of the Antilles and is part of the larger Ciénaga de Zapata Biosphere Reserve, which is the largest protected area in Cuba and the Caribbean.
 

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in an appropriate tone for children.",
+ "story": "El Pinacate and Gran Desierto de Altar Biosphere Reserve covers an area of 2,695.05 square kilometres in the Sonoran Desert in northwest Mexico. It is a UNESCO World Heritage Site featuring a volcanic shield, active dunes, and the highest concentration of Maar craters. NASA sent astronauts to train there for walking on the Moon.",
+ "matters": "The reserve shelters threatened endemic species including the Sonoran pronghorn, bighorn sheep, gila monster, and desert tortoise. It forms part of a larger desert ecosystem that spans northwest Mexico and the southwestern United States.",
+ "page": "El Pinacate y Gran Desierto de Altar Biosphere Reserve",
+ "id": "whpinacate",
+ "name": "El Pinacate and Gran Desierto de Altar Biosphere Reserve",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1529,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1574,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1529
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:55:21+00:00"
+}

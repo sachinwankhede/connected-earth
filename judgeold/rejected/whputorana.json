@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The STORY text mentions the plateau is located in Krasnoyarsk Krai, which is not mentioned in the provided SOURCE TEXT."
+ ],
+ "reason": "The text includes geographical information about the administrative region that is not supported by the provided source material.",
+ "story": "The Putorana Plateau is a mountainous area in Russia located in Krasnoyarsk Krai. It is a high-lying plateau crossed by mountain ranges featuring deep lakes and waterfalls. Established in 1988, the Putorana Nature Reserve covers an area of 1,887,251 ha.",
+ "matters": "The reserve was set up to protect the world's largest herd of wild reindeer as well as snow sheep. It contains complete subarctic and arctic ecosystems in an isolated mountain range.",
+ "page": "Putorana Plateau",
+ "id": "whputorana",
+ "name": "Putorana Plateau",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1288,
+  "candidatesTokenCount": 60,
+  "totalTokenCount": 1348,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1288
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:55:53+00:00",
+ "rejected": "The STORY text mentions the plateau is located in Krasnoyarsk Krai, which is not mentioned in the provided SOURCE TEXT."
+}

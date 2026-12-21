@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information in the source text and are written in an appropriate tone for children.",
+ "story": "Iguazú National Park is located in Misiones, Argentina, and covers an area of 677 square kilometers. Created in 1934, it protects the Iguazu Falls and the surrounding subtropical jungle. Rare species such as the jaguar, South American tapir, and great dusky swift live here.",
+ "matters": "The park lies within the Alto Paraná Atlantic forests ecoregion, which spans parts of Brazil, Argentina, and Paraguay. Together with its Brazilian counterpart, it forms a UNESCO World Heritage Site.",
+ "page": "Iguazú National Park",
+ "id": "whiguazu",
+ "name": "Iguazú National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1106,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 1143,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1106
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:52:27+00:00"
+}

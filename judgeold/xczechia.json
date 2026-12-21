@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in an appropriate tone for children.",
+ "story": "Sumava National Park is a forest located in Czechia in the South Bohemian regions along the border with Germany and Austria. It protects a little-inhabited mountain range covered by extensive forest and raised peat bogs. Since the 1970s, the park has sheltered a stable population of lynxes.",
+ "matters": "The park preserves the most extensive forest in Central Europe and features a mosaic of habitats like glacial lakes and primeval forest remnants that are little disturbed by human activity.",
+ "page": "Šumava National Park",
+ "id": "xczechia",
+ "name": "Sumava National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 840,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 877,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 840
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T21:01:17+00:00"
+}

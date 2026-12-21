@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The endangered south Andean deer lives in these mountains."
+ ],
+ "reason": "The source text identifies the huemul deer as living in the park's forests, not the 'south Andean deer', and does not label the huemul as endangered.",
+ "story": "Los Glaciares National Park in Santa Cruz, Argentina is the country's largest, at 726,927 hectares, and about 30% is covered by ice. The Andean ice cap feeds 47 large glaciers, 13 of which flow toward the Pacific. It became a World Heritage Site in 1981.",
+ "matters": "Because the ice cap is so large, its glaciers begin at only 1,500 m and slide down to 200 m. The endangered south Andean deer lives in these mountains.",
+ "page": "Los Glaciares National Park",
+ "id": "whglaciares",
+ "name": "Los Glaciares National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1561,
+  "candidatesTokenCount": 76,
+  "totalTokenCount": 1637,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1561
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:51:16+00:00",
+ "rejected": "The endangered south Andean deer lives in these mountains."
+}

@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "Six World Heritage sites make up the group."
+ ],
+ "reason": "The source text states that 29 active volcanoes are included in the six UNESCO World Heritage sites, not that the sites themselves make up the group of volcanoes.",
+ "story": "The Volcanoes of Kamchatka in eastern Russia hold around 160 volcanoes, 29 of them active. The highest, Klyuchevskaya Sopka at 4,750 m, is the largest active volcano in the Northern Hemisphere. Six World Heritage sites make up the group.",
+ "matters": "Central Kamchatka holds Eurasia's famous Geyser Valley, partly destroyed by a mudslide in June 2007. The Kamchatka brown bear, the biggest brown bear in Eurasia, lives on the peninsula.",
+ "page": "Volcanoes of Kamchatka",
+ "id": "whkamchatka",
+ "name": "Volcanoes of Kamchatka",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 767,
+  "candidatesTokenCount": 57,
+  "totalTokenCount": 824,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 767
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:52:51+00:00",
+ "rejected": "Six World Heritage sites make up the group."
+}

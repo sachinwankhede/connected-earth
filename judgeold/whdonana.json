@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, child-friendly, and supported by the source material.",
+ "story": "Doñana National Park in Andalusia, Spain is a landscape of marshes, shallow streams and sand dunes where the Guadalquivir meets the Atlantic. It became a nature reserve in 1969, when WWF joined the Spanish government to buy part of the marshes.",
+ "matters": "Its biodiversity is unique in Europe. The ecosystem is under constant threat from drained marshes, irrigation, pollution from upriver mining and tourist development.",
+ "page": "Doñana National Park",
+ "id": "whdonana",
+ "name": "Doñana National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6893,
+  "candidatesTokenCount": 40,
+  "totalTokenCount": 6933,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6893
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:50:28+00:00"
+}

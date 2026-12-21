@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in an appropriate tone for children.",
+ "story": "Tikal National Park covers 570 square kilometers of tropical forests, savannas, and wetlands in northern Guatemala. Established in 1955 as Guatemala's first protected area, it features ancient Mayan ruins alongside trees like the gigantic kapok tree. Animals such as Geoffroy's spider monkeys, toucans, and ocellated turkeys live there.",
+ "matters": "The park is part of the Maya Biosphere Reserve, which protects the largest area of American tropical forest remaining north of the Amazon. It shelters wildlife populations including jaguars, ocelots, and pumas.",
+ "page": "Tikal National Park",
+ "id": "whtikal",
+ "name": "Tikal National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7243,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 7288,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7243
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T20:57:32+00:00"
+}

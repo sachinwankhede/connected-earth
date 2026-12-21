@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "Oulanka National Park covers 270 square kilometres in the Northern Ostrobothnia and Lapland regions of Finland. Established in 1956, the park is a combination of northern, southern, and eastern nature featuring untouched boreal forest, mires, and a unique river ecosystem with rapids.",
+ "matters": "The park shelters endangered species such as the bear, lynx, and wolverine, alongside a rich variety of animal and plant species that thrive in its nutrient-rich soil.",
+ "page": "Oulanka National Park",
+ "id": "xfinland",
+ "name": "Oulanka National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1343,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1388,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1343
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-21T21:02:08+00:00"
+}
