@@ -16,11 +16,23 @@ PLACE_SOURCE_UNDATED_LIMIT = 5440   # source entries in the places' `sources` li
 STORY_SOURCE_LIMIT = 0   # places with a story and no `story.from` (the Wikipedia article it can be checked against and the day it was recorded; owner 20 Dec, #1898, #1662): a ratchet, lowered to 0 when the old stories have it; a new story gets it when it is written
 STORY_RECORD_LIMIT = 342   # P6: places with a story and no record of the research text it came from. 342 today (1 Dec; the older stories predate the record and the research branch cannot be hashed here); a pull request may lower it (by stamping a place), never raise it. A new place made by jobs/addplace.py always has its record, so a new place without one fails the gate.
 PIN_UNKNOWN_LIMIT = 43   # places whose map point source was recorded as `unknown` (jobs/pinsources.py checked three ways and none confirmed it; owner 17 Dec, #1662): a ratchet, lowered as they get sources
+PIN_INSIDE_FALSE_LIMIT = 0   # places whose map point source says `the point lies inside the ... boundary` while the point is not inside that outline by lib/outline_check.inside (21 Dec, #1928): none today; a source that claims inside must be true
 PIN_REGION_LIMIT = 13   # places whose map point is only where a large region is labelled (`region`; owner 14:49 19 Dec, #1845: a region has no point to source): a ratchet, a new one needs this number raised in a pull request
 PIN_SOURCE_LIMIT = 1538   # places with no record of where their map point came from (owner 15 Dec, #1662): a ratchet, lowered as pins get sources; a new place always has one
 NO_EVIDENCE_LIMIT = 700   # owner 13 Dec ("tighten the validator"): species a place had when its baseline was stamped and that have no area evidence (no GBIF record near the place). 1,817 today across main and pilot (1,393 on main); a ratchet like STORY_RECORD_LIMIT: removals and evidence runs lower it (lower this number in the same pull request), a count above it fails, so no new unrecorded species can enter as "baseline".
 BARE_EVIDENCE_LIMIT = 0   # area entries that are the bare word `search` (no record behind them): none today (#1519), so a data pull request that leaves one fails; a bare `gbif` is refused outright (it names no record), only `gbif:<key>:<shape>:<occurrence id>` or an en.wikipedia.org address counts
 
+
+def false_inside(root, pins):
+    """Place ids whose pin source says the point lies inside a boundary while it is not inside the place's outline (#1928). pins: [(pid, {lat, lon, src})]."""
+    import outline_check
+    out = []
+    for pid, pin in pins:
+        if 'the point lies inside the' not in str(pin.get('src') or ''): continue
+        try: rings = json.load(open(os.path.join(root, 'data', 'outlines', pid + '.json'), encoding='utf-8')).get('r') or []
+        except (OSError, ValueError): continue
+        if rings and not outline_check.inside(pin.get('lon'), pin.get('lat'), rings): out.append(pid)
+    return sorted(out)
 
 def digest(obj):
     """A short stable hash of any JSON value."""
@@ -183,6 +195,8 @@ class PlaceInputs:
         unk = sum(1 for pid, e in places(self.root) if ((self.recs.get(pid) or {}).get('pin') or {}).get('src') == 'unknown')
         reg = sum(1 for pid, e in places(self.root) if ((self.recs.get(pid) or {}).get('pin') or {}).get('src') == 'region')
         notlink = sum(1 for pid, e in places(self.root) if (lambda p: p.get('src') and p['src'] not in ('unknown', 'region') and not str(p['src']).startswith('http'))((self.recs.get(pid) or {}).get('pin') or {}))
+        fi = false_inside(self.root, [(pid, self.recs[pid]['pin']) for pid, e in places(self.root) if (self.recs.get(pid) or {}).get('pin')])
+        if len(fi) > PIN_INSIDE_FALSE_LIMIT: errs.append('%d places have a map point whose source says it lies inside the boundary while it does not (#1928), over the limit of %d: the writer and this check use one test (lib/outline_check.inside); first %s' % (len(fi), PIN_INSIDE_FALSE_LIMIT, ', '.join(fi[:5])))
         if reg > PIN_REGION_LIMIT: errs.append('%d places have a map point recorded as `region`, over the limit of %d (#1845): only a large region, not a place, has no point to source' % (reg, PIN_REGION_LIMIT))
         if notlink: errs.append('%d places have a map point whose source is not a link we can follow (#1793, owner rule 18 Dec: a check is not a source): record the link with pinsrc, or `unknown` (or `region` for a large region)' % notlink)
         if unk > PIN_UNKNOWN_LIMIT: errs.append('%d places have a map point recorded as `unknown`, over the limit of %d (#1662): give them a source (python3 jobs/pinsources.py --retry-unknown, or a moved point with pinsrc)' % (unk, PIN_UNKNOWN_LIMIT))
