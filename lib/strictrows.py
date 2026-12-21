@@ -221,6 +221,12 @@ def remove_place(root, pid):
                 if os.path.exists(f): os.remove(f)
             return o.pop(pid, None) is not None
         edit(p, drop)
+    import place_pics   # the place's own picture record (#2020): its small picture goes with it
+    rp = place_pics.record_path(root, pid)
+    if os.path.exists(rp):
+        small = (json.load(open(rp, encoding='utf-8')).get('pic') or {}).get('f') or pid + '.jpg'; sp_ = os.path.join(root, 'photos', 'places', small)
+        if os.path.exists(sp_): os.remove(sp_)
+        os.remove(rp)
     import place_inputs
     pi = place_inputs.PlaceInputs(root)
     if pid in pi.recs: pi.recs.pop(pid); pi.commit()   # its file keeps its own layout

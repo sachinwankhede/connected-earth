@@ -399,6 +399,8 @@ class Places:
         for f in sorted(os.listdir(od)) if os.path.isdir(od) else []:
             p = os.path.join(od, f); ids = json.load(open(p))
             if pid in ids: json.dump([i for i in ids if i != pid], open(p, 'w'))
+        import place_pics; rp = place_pics.record_path(self.root, pid)   # the place's own picture record (#2020)
+        if os.path.exists(rp): os.remove(rp)
         for rel in LISTS:
             p = os.path.join(self.root, *rel)
             if os.path.exists(p):

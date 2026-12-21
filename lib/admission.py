@@ -42,10 +42,8 @@ def bad(place, tl_of):
 
 def pictured(place, root):
     """True when the place has a stored picture (photos/places/places.json, keyed by place id or, in the old shape, by its Wikipedia title); owner 11 Dec 2026 (#1524): the plain icon no longer counts for main."""
-    import json
-    try: man = json.load(open(os.path.join(root, 'photos', 'places', 'places.json')))
-    except (OSError, ValueError): return False
-    return place.get('id') in man or (place.get('imgwiki') or '\0') in man
+    import place_pics
+    return place_pics.pictured(root, place.get('id') or '', place.get('imgwiki'))
 
 
 def unevidenced(place, root, tab, extra=()):

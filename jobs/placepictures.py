@@ -30,7 +30,7 @@ import collections, datetime, glob, hashlib, io, json, os, re, shutil, sys, temp
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(ROOT, 'lib'))
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'lib'))
-import runbudget, wm, place_photos as pp, photo_registry as pr
+import runbudget, wm, place_photos as pp, place_pics, photo_registry as pr
 import author_lookup as al, author_repair as ar
 from place_sources import Res, Vetted, now_iso, SOURCES, find_wikipedia, find_commons, find_nearby, find_category, find_openverse, find_inaturalist   # noqa: F401 (re-exported: the tests and callers use pj.Res, pj.Vetted, pj.find_*)
 
@@ -205,12 +205,18 @@ def stats_block(w, counters, dry=False):
              '- larger copies made: %d' % large]
     return '\n'.join(lines) + '\n'
 
+def move_records(w, root, dry):
+    """#2020, once: while the place pictures are still in the combined lists, the first live run writes every place's own record file and removes the lists (PlacePhotos.commit does both). Removed with the item."""
+    if dry or place_pics.has_records(root): return False
+    w.commit(); return True
+
 def main(argv=None, root=ROOT, strategies=None, large=make_large):
     """strategies and large are what the tests give in place of the real sources and the Commons download (#1028); None and make_large are the real ones."""
     a = list(sys.argv[1:] if argv is None else argv); opt = lambda k, d: a[a.index(k) + 1] if k in a else d
     only = opt('--strategy', 'all'); limit = int(opt('--limit', 0)); max_mb = float(opt('--max-mb', 25)); minutes = float(opt('--minutes', 120))
     if only not in ['all', 'large'] + [s[0] for s in STRATEGIES]: print('unknown strategy', only); return 1
     w = pp.PlacePhotos(root); units, shared = load_units(os.path.join(root, 'data', 'places'))
+    if move_records(w, root, '--dry' in a): print('the place pictures are now one record per place (#2020)')
     if w.pics and any('wiki' not in r for r in w.pics.values()): print('places.json is keyed by title, not by place id: this job needs the id-keyed files (migration #906)'); return 1
     print('%d places with a title, %d skipped because another place has the same title: %s' % (len(units), len(shared), ', '.join(sorted(u['id'] for u in shared)) or 'none'))
     rl = int(opt('--repair-limit', 40)); dry = '--dry' in a; t0 = time.monotonic()

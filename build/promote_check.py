@@ -3,8 +3,8 @@
 import json,glob,os,sys
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import species
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-man=json.load(open(os.path.join(ROOT,'photos/places/places.json'))) if os.path.exists(os.path.join(ROOT,'photos/places/places.json')) else {}
-sys.path.insert(0,os.path.join(ROOT,'lib')); import admission   # the rules are one function (DATA-RULES P7), shared with the place writer and the validator
+sys.path.insert(0,os.path.join(ROOT,'lib')); import admission, place_pics
+man=place_pics.load(ROOT)['pics']   # the rules are one function (DATA-RULES P7), shared with the place writer and the validator
 _T=[]
 def _tab():   # the species rows by id, read once
     if not _T: import species; _T.append(species.table(ROOT))

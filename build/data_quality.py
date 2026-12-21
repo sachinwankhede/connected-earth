@@ -17,7 +17,8 @@ def read_json(path):
 
 
 def photo_metadata(root):
-    manifest = read_json(os.path.join(root, "photos", "places", "places.json"))
+    import place_pics
+    manifest = place_pics.load(root)["pics"]   # one record file per place (#2020), or the old combined list
     complete = 0
     for row in manifest.values():
         digest = row.get("sha256")
