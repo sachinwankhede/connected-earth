@@ -6,7 +6,7 @@ on:
     inputs:
       changes: { description: "JSON list, one line per place: [{\"id\": \"akdenali\", \"set\": {\"blurb\": \"...\"}}]", required: false }
       max: { description: "pin sources: at most this many places a run (default 300)", default: "300" }
-      what: { description: "with no changes: pins (where old map points came from, default) or sourcedates (the day and revision each old source entry of a place was read, #1662)", default: "pins" }
+      what: { description: "with no changes: pins (where old map points came from, default) or sourcedates (the day and revision each old source entry of a place was read, #1662) or textfrom (the rule and day that made the blurb, tip and notes of each auto-built place, #1941)", default: "pins" }
       dry: { description: "yes = only report, write nothing and open no pull request", default: "yes" }
 permissions:
   contents: write
@@ -31,8 +31,13 @@ jobs:
         run: |
           python3 jobs/sourcedates.py --out sourcedates.json --max "${MAX:-300}" | tee dates.log
           if [ "$(python3 -c "import json;print(len(json.load(open('sourcedates.json'))))")" = "0" ]; then echo "no source entries to date"; echo "SKIP=yes" >> "$GITHUB_ENV"; else echo "CHANGES=$(cat sourcedates.json)" >> "$GITHUB_ENV"; echo "NOTE=Source dates: the English Wikipedia revision read today for each Wikipedia entry (lib/wm.py, read-only, text CC BY-SA); every other old entry is marked unknown, nothing is guessed." >> "$GITHUB_ENV"; fi
+      - name: The rule that made the text of each auto-built place (no changes given, what = textfrom)
+        if: env.CHANGES == '' && github.event.inputs.what == 'textfrom'
+        run: |
+          python3 jobs/textfrom.py --out textfrom.json | tee textfrom.log
+          if [ "$(python3 -c "import json;print(len(json.load(open('textfrom.json'))))")" = "0" ]; then echo "no auto-built place without textFrom"; echo "SKIP=yes" >> "$GITHUB_ENV"; else echo "CHANGES=$(cat textfrom.json)" >> "$GITHUB_ENV"; echo "NOTE=Text rule: textFrom {rule, at} on each auto-built place (jobs/textfrom.py, #1941): autogen-v1 where the blurb, tip and notes are exactly what jobs/autogen.py writes, written where they are not. No download, nothing guessed." >> "$GITHUB_ENV"; fi
       - name: Where the old map points came from (no changes given)
-        if: env.CHANGES == '' && github.event.inputs.what != 'sourcedates'
+        if: env.CHANGES == '' && github.event.inputs.what != 'sourcedates' && github.event.inputs.what != 'textfrom'
         env:
           MAX: ${{ github.event.inputs.max }}
         run: |
