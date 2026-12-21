@@ -29,7 +29,7 @@ ID_RE = re.compile(r'^[a-z0-9]+$')
 STOP = set('national state park forest recreation area historic site natural preserve conservation the of and lake reservoir reservior wildlife management fort reservation'.split())
 LISTS = (('photos', 'places', 'places.json'), ('photos', 'places', 'missing.json'), ('photos', 'places_large.json'), ('photos', 'places_tried.json'),
          ('data', 'outline_records.json'), ('data', 'outline_missing.json'))   # every list that has a line per place (a place's inputs are one file each, lib/place_inputs.py)
-EDITABLE = ('name', 'short', 'place', 'lat', 'lon', 'side', 'country', 'states', 'kind', 'blurb', 'tip', 'sources', 'notes', 'imgwiki', 'icon', 'tier', 'stage', 'park', 'level', 'nodes', 'raw', 'ev')   # not `id`
+EDITABLE = ('name', 'short', 'place', 'lat', 'lon', 'side', 'country', 'states', 'kind', 'blurb', 'tip', 'sources', 'notes', 'imgwiki', 'icon', 'tier', 'stage', 'park', 'level', 'nodes', 'raw', 'ev', 'textFrom')   # not `id`
 
 
 def _norm(t): return re.sub(r'[\s_]+', ' ', str(t or '')).strip().lower()
@@ -121,6 +121,7 @@ class Places:
             if not p.get(k): errs.append('no %s' % k)
         if not isinstance(p.get('lat'), (int, float)) or not isinstance(p.get('lon'), (int, float)) or not (-90 <= p['lat'] <= 90 and -180 <= p['lon'] <= 180): errs.append('the point is not a latitude and longitude')
         if not p.get('imgwiki'): errs.append('no Wikipedia article (imgwiki)')
+        import placetext; errs += placetext.problems(p)   # #1941: where the text of an auto-built place came from
         nodes = p.get('nodes') or []
         pilot = p.get('stage') == 'pilot'; lo_nodes = contracts.PLACE_PILOT_MIN_NODES if pilot else contracts.PLACE_MIN_NODES; lo_sp = contracts.PLACE_PILOT_MIN_SPECIES if pilot else 10
         if len(nodes) < lo_nodes: errs.append('food web too small: %d nodes, at least %d' % (len(nodes), lo_nodes))
@@ -199,6 +200,7 @@ class Places:
             return _res('add', 'refused', None, dry, steps, failed[0])
         place = dict(place or {}); place['id'] = pid
         errs = self.check_place(place)
+        if place.get('auto') and any(place.get(k) for k in ('blurb', 'tip', 'notes')) and not place.get('textFrom'): errs.append('a new auto-built place needs `textFrom` (the rule and day that made its blurb, tip and notes, #1941)')
         if self.undated(place): errs.append('a new place needs the day each source was read (`at` on every entry of sources, #1662): %s' % ', '.join(str(x.get('title')) for x in self.undated(place)[:3]))
         held = sorted(self.by_article.get(_norm(place.get('imgwiki')), []))   # the article is found by the gather, so the duplicate test on it happens here, before anything is written
         if held:
@@ -337,6 +339,8 @@ class Places:
         if storysrc and not new.get('story'): return _res('update', 'refused', pid, dry, reason='story', errors=['the place has no story to give a source'])
         if new == self.places[pid] and not pinsrc and not storysrc: return _res('update', 'unchanged', pid, dry)
         errs = self.check_place(new)
+        old = self.places[pid]
+        if new.get('auto') and 'textFrom' not in changes and any(new.get(k) != old.get(k) for k in ('blurb', 'tip', 'notes')): errs.append('a change to the blurb, tip or notes of an auto-built place needs `textFrom` (rule and day) in the same change (#1941)')
         if len(self.undated(new)) > len(self.undated(self.places[pid])): errs.append('a source entry with no date (`at`, the day the page was read) cannot be added (#1662)')
         art = _norm(new.get('imgwiki'))
         other = sorted(x for x in self.by_article.get(art, []) if x != pid)

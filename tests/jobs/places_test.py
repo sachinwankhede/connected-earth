@@ -215,6 +215,34 @@ class Update(Base):
         self.assertNotIn('pinsrc', json.load(open(self.pl.path('p1'))))
 
 
+class AutoText(Base):   # #1941: where the text of an auto-built place came from
+    def _auto(self, pid='ap', **kw):
+        t = {'blurb': 'Species recorded near the park, linked by recorded feeding.', 'notes': 'Built automatically, not checked by a person. More.', 'auto': True}; t.update(kw)
+        RT.w(self.d, 'data/places/%s.json' % pid, place(pid, imgwiki='Auto Article', **t)); self.pl = P.Places(self.d)
+
+    def test_a_change_to_the_text_of_an_auto_place_needs_textfrom(self):
+        self._auto()
+        r = self.pl.update('ap', {'blurb': 'Written by hand.'}, dry=True); self.assertEqual(r['status'], 'refused'); self.assertIn('textFrom', r['errors'][0])
+        self.assertEqual(self.pl.update('ap', {'blurb': 'Written by hand.', 'textFrom': {'rule': 'written', 'at': '2026-12-21'}}, dry=True)['status'], 'updated')
+
+    def test_an_update_that_leaves_the_text_alone_is_not_held_up_by_the_missing_record(self):
+        self._auto(); self.assertNotEqual(self.pl.update('ap', {'short': 'Auto'}, dry=True)['status'], 'refused')
+
+    def test_textfrom_says_autogen_only_when_the_text_is(self):
+        import placetext
+        ok = place('x', auto=True, blurb='Species recorded near the park, linked by recorded feeding.', notes='Built automatically, not checked by a person. X', textFrom={'rule': 'autogen-v1', 'at': '2026-12-21'})
+        self.assertEqual(placetext.problems(ok), [])
+        self.assertTrue(placetext.problems(dict(ok, blurb='Hand written.')))                       # not the template
+        self.assertTrue(placetext.problems(dict(ok, textFrom={'rule': 'autogen-v1'})))             # no day
+        self.assertTrue(placetext.problems(dict(ok, textFrom={'rule': 'made-up', 'at': '2026-12-21'})))
+        self.assertTrue(placetext.problems(dict(ok, auto=False)))                                    # only an auto place has one
+        self.assertEqual(placetext.problems(dict(ok, blurb='Hand written.', textFrom={'rule': 'written'})), [])
+
+    def test_the_count_skips_places_that_have_a_record_and_places_that_are_not_auto(self):
+        import placetext
+        RT.w(self.d, 'data/places/a1.json', place('a1', auto=True, blurb='b')); RT.w(self.d, 'data/places/a2.json', place('a2', auto=True, blurb='b', textFrom={'rule': 'written'})); RT.w(self.d, 'data/places/a3.json', place('a3', blurb='b'))
+        self.assertEqual(placetext.counts(self.d), (1, 0))
+
 class Delete(Base):
     def test_a_journey_that_ends_in_the_place_keeps_it(self):
         RT.w(self.d, 'data/journeys/j2.json', {'id': 'j2', 'ends': [{'eco': 'p1', 'node': 'n0'}]})
