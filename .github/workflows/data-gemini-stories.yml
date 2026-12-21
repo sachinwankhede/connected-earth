@@ -188,11 +188,6 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with: { ref: main, persist-credentials: false }
-      - name: Gather the older stories and the Wikipedia text of their source pages (read-only, no key)
-        run: |
-          case "$LIMIT" in ''|*[!0-9]*) echo "n must be a number"; exit 2;; esac
-          [ "$LIMIT" -ge 1 ] && [ "$LIMIT" -le 50 ] || { echo "n must be 1 to 50"; exit 2; }
-          python3 jobs/oldstories.py old-in --max "$LIMIT" | tee gather.log
       - name: Open the drafts branch
         env:
           GH_TOKEN: ${{ github.token }}
@@ -205,6 +200,11 @@ jobs:
             git worktree add --detach drafts-out
             (cd drafts-out && git checkout -q --orphan gemini-stories && git rm -rfq . && echo "# Gemini story drafts. REVIEW.md lists every draft." > README.md)
           fi
+      - name: Gather the older stories and the Wikipedia text of their source pages (read-only, no key)
+        run: |
+          case "$LIMIT" in ''|*[!0-9]*) echo "n must be a number"; exit 2;; esac
+          [ "$LIMIT" -ge 1 ] && [ "$LIMIT" -le 50 ] || { echo "n must be 1 to 50"; exit 2; }
+          python3 jobs/oldstories.py old-in --max "$LIMIT" --judged drafts-out/judgeold | tee gather.log
       - name: Judge the older stories (flags or passes, never edits; the key goes only to this step)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

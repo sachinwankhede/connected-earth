@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """jobs/oldstories.py: gather the older main stories for the judge (#1438, #1662).
 A main place with a story and a why-it-matters text but no story record (nobody recorded how it was made or checked) is written to <dir>/stories/<id>.json, and the English Wikipedia text of its own source page (the Wikipedia entry of its `sources`) to <dir>/research/<id>.md, read-only through lib/wm.py. The judge task `judgeold` of jobs/ai_task.py then reads each story against that text. No key is used here; a place whose source page cannot be read is listed and left out, never guessed.
-Usage: oldstories.py <dir> [--max 50]"""
+Usage: oldstories.py <dir> [--max 50] [--judged <dir of verdicts>]"""
 import json, os, sys, urllib.parse
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 for d in ('lib', 'build', 'jobs'): sys.path.insert(0, os.path.join(ROOT, d))
@@ -31,13 +31,14 @@ def page_text(get, title):
         if 'missing' not in p and p.get('extract'): return p['extract']
     return None
 
-def gather(root, out, get, cap=50):
+def gather(root, out, get, cap=50, judged=None):
     """Writes the files; -> (written ids, [(id, why left out)])."""
     os.makedirs(os.path.join(out, 'stories'), exist_ok=True); os.makedirs(os.path.join(out, 'research'), exist_ok=True)
     done, left = [], []
     for pid, e, st in todo(root):
         if len(done) >= cap: break
         if os.path.exists(os.path.join(out, 'stories', pid + '.json')): continue
+        if judged and any(os.path.exists(os.path.join(judged, *x, pid + '.json')) for x in ((), ('rejected',))): continue   # already judged by an earlier run: the next run takes the next ones
         t = wiki_title(e, st)
         if not t: left.append((pid, 'no dated Wikipedia source page')); continue
         txt = page_text(get, t)
@@ -48,7 +49,8 @@ def gather(root, out, get, cap=50):
 
 if __name__ == '__main__':
     import wm
-    a = [x for x in sys.argv[1:] if not x.startswith('--')]; cap = int(sys.argv[sys.argv.index('--max') + 1]) if '--max' in sys.argv else 50
-    if '--max' in sys.argv: a = [x for x in a if x != str(cap)]
-    done, left = gather(ROOT, a[0], wm.get, cap)
+    argv = sys.argv[1:]; opt = {}
+    for k in ('--max', '--judged'):
+        if k in argv: i = argv.index(k); opt[k] = argv[i + 1]; del argv[i:i + 2]
+    done, left = gather(ROOT, argv[0], wm.get, int(opt.get('--max', 50)), opt.get('--judged'))
     print('%d stories gathered, %d left out' % (len(done), len(left))); [print('  left out: %s (%s)' % x) for x in left]
