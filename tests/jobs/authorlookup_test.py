@@ -2,6 +2,7 @@
 import os, sys, unittest
 from unittest import mock
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "..", "jobs"))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')); import species_fixture as SF
 import authorlookup as a
 
 P = 'https://commons.wikimedia.org/wiki/File:'
@@ -47,6 +48,6 @@ class SpeciesShapeTests(unittest.TestCase):
         import json, tempfile
         r = tempfile.mkdtemp(); os.makedirs(os.path.join(r, 'photos')); self.assertEqual(a.species_credits(r), {})
         json.dump({'Old': {'a': 'x'}}, open(os.path.join(r, 'photos/species_metadata.json'), 'w')); self.assertEqual(a.species_credits(r), {'Old': {'a': 'x'}})
-        json.dump({'sid-1': {'a': 'y', 'f': 'f.webp'}}, open(os.path.join(r, 'photos/species_pictures.json'), 'w')); self.assertEqual(list(a.species_credits(r)), ['sid-1'])
+        SF.put_list(r, 'pic', {'sid-1': {'a': 'y', 'f': 'f.webp'}}); self.assertEqual(list(a.species_credits(r)), ['sid-1'])
 
 if __name__ == '__main__': unittest.main()

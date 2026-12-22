@@ -236,18 +236,12 @@ def stats_block(w, counters, dry=False):
              '- pictures with copies made: %d' % (g('copies') + g('made'))]
     return '\n'.join(lines) + '\n'
 
-def move_records(w, root, dry):
-    """#2017, once: while the pictures are still in the combined lists, the first live run writes every species' own record file and removes the lists (SpeciesPhotos.commit does both). Removed with the item."""
-    if dry or species_pics.has_records(root): return False
-    w.commit(); return True
-
 def main(argv=None, root=ROOT):
     a = list(sys.argv[1:] if argv is None else argv); opt = lambda k, d: a[a.index(k) + 1] if k in a else d
     only = opt('--strategy', 'all'); limit = int(opt('--limit', 0)); max_mb = float(opt('--max-mb', 25)); minutes = float(opt('--minutes', 120))
     if only not in ['all', 'medium', 'large'] + [s[0] for s in STRATEGIES]: print('unknown strategy', only); return 1
     if not species_pics.new_shape(root): print('the species pictures are not keyed by species id yet: this job needs the sid-keyed files (migration #934, jobs/rekeyspeciesphotos.py)'); return 1
     w = sp.SpeciesPhotos(root); units = load_units(root)
-    if move_records(w, root, '--dry' in a): print('the species pictures are now one record per species (#2017)')
     shared = collections.Counter(u['title'] for u in units)
     print('%d species rows with a title, %d titles, %d titles shared by %d rows (each fetched once)' % (len(units), len(shared), sum(1 for c in shared.values() if c > 1), sum(c for c in shared.values() if c > 1)))
     rl = int(opt('--repair-limit', 40)); dry = '--dry' in a

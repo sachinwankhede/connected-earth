@@ -3,6 +3,7 @@ import datetime
 from email.message import Message
 import json
 import os
+import shutil
 import struct
 import sys
 import tempfile
@@ -12,6 +13,8 @@ from unittest.mock import patch
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "..", "lib"))
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "..", "jobs"))
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
+import species_fixture as SF
 import photo_registry
 import wm
 
@@ -52,17 +55,14 @@ class PhotoRegistryTests(unittest.TestCase):
                 json.dump({}, f)
             row = {"f": "0123456789ab.webp", "a": "Photographer", "l": "CC BY 4.0", "lu": "https://creativecommons.org/licenses/by/4.0",
                    "p": "https://commons.wikimedia.org/wiki/File:File.jpg", "wiki": "Verified species"}
-            by_id = os.path.join(photos, "species_pictures.json")
+            by_id = os.path.join(photos, "species-records")   # one record per species (#2017)
             with patch.object(photo_registry, "__file__", os.path.join(root, "lib", "photo_registry.py")):
-                with open(by_id, "w", encoding="utf-8") as f:
-                    json.dump({"verified-species": row}, f)
+                SF.put_list(root, 'pic', {"verified-species": row})
                 photo_registry.validate()
-                os.remove(by_id); photo_registry.validate()   # a tree with no species list validates (nothing to check)
-                with open(by_id, "w", encoding="utf-8") as f:
-                    json.dump({"verified-species": row}, f)
+                shutil.rmtree(by_id); photo_registry.validate()   # a tree with no species records validates (nothing to check)
+                SF.put_list(root, 'pic', {"verified-species": row})
                 row["a"] = "Unknown author"
-                with open(by_id, "w", encoding="utf-8") as f:
-                    json.dump({"verified-species": row}, f)
+                SF.put_list(root, 'pic', {"verified-species": row})
                 with self.assertRaisesRegex(ValueError, "verified-species: species photo metadata is missing an explicit author"):
                     photo_registry.validate()
 

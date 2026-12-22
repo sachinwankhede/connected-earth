@@ -15,8 +15,8 @@ for k in ids:
     e = d['ph'][k]
     assert isinstance(e, list) and len(e) == 2 and e[0].endswith('.webp'), (k, e)
 # an id entry carries the credit the same picture has under its own record
-sp = json.load(open(os.path.join(ROOT, 'photos', 'species_pictures.json')))
-pics = sp.get('pics', sp)
+sys.path.insert(0, os.path.join(ROOT, 'lib')); import species_pics
+pics = species_pics.load(ROOT)['pics']   # one record per species (#2017)
 for k in ids:
     assert k in pics, 'id %s is not a species picture record' % k
     assert d['ph'][k][0] == pics[k]['f'], (k, d['ph'][k], pics[k].get('f'))

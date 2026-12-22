@@ -3,6 +3,7 @@
 import datetime, json, os, sys, tempfile, unittest
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..', '..', 'lib'))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')); import species_fixture as SF
 import author_repair as ar, place_photos as pp, species_photos as sp, journey_photos as jp
 
 TODAY = datetime.date(2026, 11, 17)
@@ -28,7 +29,8 @@ def row(page='File:Some_file.jpg', a='Unknown author', l='Public domain'):
 
 def seed(kind, rows):
     d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'photos'))
-    name = {'place': 'places/places.json', 'species': 'species_pictures.json', 'journey': 'journey_pictures.json'}[kind]
+    if kind == 'species': SF.put_list(d, 'pic', rows); return d, sp.SpeciesPhotos   # one record per species (#2017)
+    name = {'place': 'places/places.json', 'journey': 'journey_pictures.json'}[kind]
     os.makedirs(os.path.dirname(os.path.join(d, 'photos', name)), exist_ok=True)
     with open(os.path.join(d, 'photos', name), 'w') as fh: json.dump(rows, fh)
     return d, {'place': pp.PlacePhotos, 'species': sp.SpeciesPhotos, 'journey': jp.JourneyPhotos}[kind]

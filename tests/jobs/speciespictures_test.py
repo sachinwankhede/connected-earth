@@ -4,6 +4,7 @@ import datetime, hashlib, io, json, os, sys, tempfile, unittest
 from PIL import Image
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..', '..', 'jobs')); sys.path.insert(0, os.path.join(HERE, '..', '..', 'lib'))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')); import species_fixture as SF
 import speciespictures as sj, species_photos as sp, species_sources as ss, author_lookup as al
 
 def jpeg(color=(20, 90, 40), size=(300, 200)):
@@ -31,11 +32,11 @@ def fake_copies(entry, need=('medium', 'large'), log=None):
 def legacy(d, sid, entry, size=96):
     """An old-shape picture: the 96 px file photos/species/<f> and its row, no 192 px copy."""
     from PIL import Image
-    p = os.path.join(d, 'photos', 'species_pictures.json'); rows = json.load(open(p)); rows[sid] = entry; json.dump(rows, open(p, 'w'))
+    SF.add(d, 'pic', sid, entry)
     os.makedirs(os.path.join(d, 'photos', 'species'), exist_ok=True); b = io.BytesIO(); Image.new('RGB', (size, size * 2 // 3), (9, 9, 9)).save(b, 'WEBP'); open(os.path.join(d, 'photos', 'species', entry['f']), 'wb').write(b.getvalue())
 
 def new_root():
-    d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'photos')); json.dump({}, open(os.path.join(d, 'photos', 'species_pictures.json'), 'w')); return d
+    d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'photos', 'species-records')); return d   # the records folder marks the species pictures as keyed by id
 
 class AcquireTests(unittest.TestCase):
     def setUp(self): self.d = new_root(); self.w = sp.SpeciesPhotos(self.d); self.log = []; self._lookup = al.lookup
@@ -185,24 +186,9 @@ class SpeciesRecordsTests(unittest.TestCase):   # #2017: one file per species, n
         self.assertEqual(os.stat(os.path.join(d, 'photos', 'species-records', 'bb', 'bb1.json')).st_mtime_ns, before)   # untouched species are not rewritten
         self.assertEqual(sorted(sp.SpeciesPhotos(d).pics), ['aa1', 'bb1', 'cc1']); self.assertEqual(sp.SpeciesPhotos(d).check(), [])
 
-    def test_the_first_live_run_moves_the_old_lists_into_records_and_a_dry_run_does_not(self):
-        d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'photos')); json.dump({'aa1': self.entry('aa1')}, open(os.path.join(d, 'photos', 'species_pictures.json'), 'w'))
-        self.assertFalse(sj.move_records(sp.SpeciesPhotos(d), d, True)); self.assertTrue(os.path.exists(os.path.join(d, 'photos', 'species_pictures.json')))
-        self.assertTrue(sj.move_records(sp.SpeciesPhotos(d), d, False)); self.assertEqual(self.rec(d, 'aa1')['pic'], self.entry('aa1'))
-        self.assertFalse(sj.move_records(sp.SpeciesPhotos(d), d, False))   # already moved
-
     def test_removing_a_picture_removes_its_record(self):
         d = new_root(); w = sp.SpeciesPhotos(d); w.put('aa1', row('aa1'), b'A'); w.commit(); w.remove('aa1', 'nophoto'); w.commit()
         self.assertFalse(os.path.exists(os.path.join(d, 'photos', 'species-records', 'aa', 'aa1.json'))); self.assertTrue(sp.SpeciesPhotos(d).is_missing('aa1'))
-
-    def test_the_old_combined_lists_are_read_and_replaced_by_records_on_the_next_commit(self):   # the move of #2017: any commit does it
-        d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'photos'))
-        json.dump({'aa1': self.entry('aa1'), 'bb1': self.entry('bb1')}, open(os.path.join(d, 'photos', 'species_pictures.json'), 'w')); json.dump({'aa1': 'aa1.webp'}, open(os.path.join(d, 'photos', 'species_medium.json'), 'w')); json.dump({'bb1': 'bb1.webp'}, open(os.path.join(d, 'photos', 'species_large.json'), 'w'))
-        import species_pics as pics
-        old = pics.load(d); w = sp.SpeciesPhotos(d); w.commit()
-        self.assertTrue(os.path.isdir(os.path.join(d, 'photos', 'species-records'))); self.assertFalse(os.path.exists(os.path.join(d, 'photos', 'species_pictures.json')))
-        new = pics.load(d); self.assertEqual((new['pics'], new['medium'], new['large']), (old['pics'], old['medium'], old['large']))   # the readers see the same thing before and after
-        self.assertEqual(self.rec(d, 'aa1'), {'pic': self.entry('aa1'), 'medium': 'aa1.webp'}); self.assertEqual(self.rec(d, 'bb1'), {'pic': self.entry('bb1'), 'large': 'bb1.webp'})
 
 class UnitsAndMainTests(unittest.TestCase):
     def rows(self, d, specs):

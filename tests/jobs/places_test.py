@@ -4,6 +4,7 @@ A deliberately bad candidate for each rule is refused here, so a rule cannot be 
 import json, os, sys, tempfile, unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 for d in ('build', 'jobs', 'lib', 'tests/jobs'): sys.path.insert(0, os.path.join(ROOT, d))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')); import species_fixture as SF
 import places as P, admission, creation_ledger as cl, contracts
 import rows_test as RT
 
@@ -396,7 +397,7 @@ class Admission(Base):
     def _pilot_row(self, **have):   # a pilot row for ss00 with the pieces a main row needs, each one switched on or off
         row = dict(RT.row('ss00-x', 'Species 0', 'Species page 0', latin='Specius n0', tl=1), stage='pilot', about=have.get('about', 'A plant.'))
         RT.w(self.d, 'data/species/rows/ss/ss00-x.json', row, indent=1)
-        RT.w(self.d, 'photos/species_pictures.json', {'ss00-x': {'file': 'x', 'author': 'A'}} if have.get('picture', True) else {})
+        SF.put_list(self.d, 'pic', {'ss00-x': {'file': 'x', 'author': 'A'}} if have.get('picture', True) else {})
         if have.get('taxonomy', True): RT.put_tax(self.d, {'ss00-x': {'key': 1, 'rank': 'SPECIES'}})   # the row's own match (#1802)
         self.pl = P.Places(self.d)
 
