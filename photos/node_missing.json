@@ -1,86 +1,86 @@
 {
 "alkali-soil": {
-"attempts": 2,
-"checkedAt": "2026-12-12T13:01:36.599793+00:00",
-"expiresAt": "2027-01-11T13:01:36.599793+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-22T02:43:57.418350+00:00",
+"expiresAt": "2027-01-21T02:43:57.418350+00:00",
 "status": "notfree"
 },
 "antarctic-convergence": {
-"attempts": 3,
-"checkedAt": "2026-12-12T13:01:36.599863+00:00",
-"expiresAt": "2027-01-11T13:01:36.599863+00:00",
+"attempts": 4,
+"checkedAt": "2026-12-22T02:43:57.418418+00:00",
+"expiresAt": "2027-01-21T02:43:57.418418+00:00",
 "status": "nophoto"
 },
 "aquifer": {
-"attempts": 3,
-"checkedAt": "2026-12-12T13:01:36.599884+00:00",
-"expiresAt": "2027-01-11T13:01:36.599884+00:00",
+"attempts": 4,
+"checkedAt": "2026-12-22T02:43:57.418482+00:00",
+"expiresAt": "2027-01-21T02:43:57.418482+00:00",
 "status": "nophoto"
 },
 "continental-climate": {
-"attempts": 3,
-"checkedAt": "2026-12-12T13:01:36.599897+00:00",
-"expiresAt": "2027-01-11T13:01:36.599897+00:00",
+"attempts": 4,
+"checkedAt": "2026-12-22T02:43:57.418501+00:00",
+"expiresAt": "2027-01-21T02:43:57.418501+00:00",
 "status": "nophoto"
 },
 "falkland-current": {
-"attempts": 2,
-"checkedAt": "2026-12-12T13:01:40.599528+00:00",
-"expiresAt": "2027-01-11T13:01:40.599528+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-22T02:44:01.384485+00:00",
+"expiresAt": "2027-01-21T02:44:01.384485+00:00",
 "status": "notfree"
 },
 "hypolimnion": {
-"attempts": 3,
-"checkedAt": "2026-12-12T13:01:40.599577+00:00",
-"expiresAt": "2027-01-11T13:01:40.599577+00:00",
+"attempts": 4,
+"checkedAt": "2026-12-22T02:44:01.384528+00:00",
+"expiresAt": "2027-01-21T02:44:01.384528+00:00",
 "status": "nophoto"
 },
 "mediterranean-climate": {
-"attempts": 3,
-"checkedAt": "2026-12-12T13:01:40.599592+00:00",
-"expiresAt": "2027-01-11T13:01:40.599592+00:00",
+"attempts": 4,
+"checkedAt": "2026-12-22T02:44:01.384544+00:00",
+"expiresAt": "2027-01-21T02:44:01.384544+00:00",
 "status": "nophoto"
 },
 "nutrient": {
-"attempts": 3,
-"checkedAt": "2026-12-12T13:01:40.599600+00:00",
-"expiresAt": "2027-01-11T13:01:40.599600+00:00",
+"attempts": 4,
+"checkedAt": "2026-12-22T02:44:01.384553+00:00",
+"expiresAt": "2027-01-21T02:44:01.384553+00:00",
 "status": "nophoto"
 },
 "oceanic-climate": {
-"attempts": 3,
-"checkedAt": "2026-12-12T13:01:40.599608+00:00",
-"expiresAt": "2027-01-11T13:01:40.599608+00:00",
+"attempts": 4,
+"checkedAt": "2026-12-22T02:44:01.384562+00:00",
+"expiresAt": "2027-01-21T02:44:01.384562+00:00",
 "status": "nophoto"
 },
 "orographic-lift": {
-"attempts": 2,
-"checkedAt": "2026-12-12T13:01:44.589575+00:00",
-"expiresAt": "2027-01-11T13:01:44.589575+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-22T02:44:05.380490+00:00",
+"expiresAt": "2027-01-21T02:44:05.380490+00:00",
 "status": "notfree"
 },
 "red-sea": {
-"attempts": 2,
-"checkedAt": "2026-12-12T13:01:44.589642+00:00",
-"expiresAt": "2027-01-11T13:01:44.589642+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-22T02:44:05.380533+00:00",
+"expiresAt": "2027-01-21T02:44:05.380533+00:00",
 "status": "nophoto"
 },
 "soil-ph": {
-"attempts": 2,
-"checkedAt": "2026-12-12T13:01:44.589681+00:00",
-"expiresAt": "2027-01-11T13:01:44.589681+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-22T02:44:05.380548+00:00",
+"expiresAt": "2027-01-21T02:44:05.380548+00:00",
 "status": "nophoto"
 },
 "subarctic-climate": {
-"attempts": 3,
-"checkedAt": "2026-12-12T13:01:44.589692+00:00",
-"expiresAt": "2027-01-11T13:01:44.589692+00:00",
+"attempts": 4,
+"checkedAt": "2026-12-22T02:44:05.380559+00:00",
+"expiresAt": "2027-01-21T02:44:05.380559+00:00",
 "status": "nophoto"
 },
 "troodos-ophiolite": {
-"attempts": 3,
-"checkedAt": "2026-12-12T13:01:48.617834+00:00",
-"expiresAt": "2027-01-11T13:01:48.617834+00:00",
+"attempts": 4,
+"checkedAt": "2026-12-22T02:44:05.380567+00:00",
+"expiresAt": "2027-01-21T02:44:05.380567+00:00",
 "status": "nophoto"
 }
 }
