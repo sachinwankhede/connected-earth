@@ -60,6 +60,16 @@ def _improved(w, before):
             if (m.group(3) == '<' and x >= y) or (m.group(3) == '>' and x <= y): return True
     return False
 
+def _source_read(place, title):
+    """(revision, day) that `place`'s source entry for the Wikipedia article `title` records, else (None, None): the story's source is checked against the same page version (#1795)."""
+    import datetime, urllib.parse
+    for x in place.get('sources') or []:
+        m = re.search(r'wikipedia\.org/wiki/([^#?]+)', x.get('url') or '')
+        if m and urllib.parse.unquote(m.group(1)).replace('_', ' ') == (title or '') and isinstance(x.get('rev'), int) and re.match(r'^\d{4}-\d{2}-\d{2}$', str(x.get('at') or '')):
+            return x['rev'], datetime.date.fromisoformat(x['at'])
+    return None, None
+
+
 class Places:
     def __init__(self, root='.'):
         self.root = root; self.dir = os.path.join(root, 'data', 'places'); self.rows = rowwriter.Rows(root); self.tab = self.rows.tab
@@ -374,7 +384,8 @@ class Places:
                 import place_inputs; pi = place_inputs.PlaceInputs(self.root); pi.drop_story(pid); pi.commit()
             if storysrc:
                 import place_inputs; pi = place_inputs.PlaceInputs(self.root)
-                if not pi.set_story_from(pid, new.get('imgwiki')): return _res('update', 'refused', pid, dry, reason='story', errors=['the place has no article to name as the source of its story'])
+                rev, day = _source_read(new, new.get('imgwiki'))   # the version and day the place's own source entry for that article records (#1795): a pointer, no text
+                if not pi.set_story_from(pid, new.get('imgwiki'), now=day, rev=rev): return _res('update', 'refused', pid, dry, reason='story', errors=['the place has no article to name as the source of its story'])
                 pi.commit()
         return _res('update', 'updated', pid, dry)
 
