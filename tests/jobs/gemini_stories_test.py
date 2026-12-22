@@ -36,6 +36,9 @@ class CheckTests(unittest.TestCase):
         self.assertIsNone(g.check({'story': pad('Lake Park is a forest in Utah, USA.'), 'matters': pad('Elk live here.')}, SRC + ' The forest is old.', 'Forest'))
         d = {'story': pad('Lake Park is in Utah, USA.'), 'matters': pad('Elk and the americanbeaver live here.')}   # a node id used as a name (Mount Kineo, 22 Dec)
         self.assertIn('node id', g.check(d, SRC, '', ['americanbeaver', 'elk']))
+        idlist = SRC + ' americanbeaver (castor canadensis), redoak (quercus rubra). canadianbunchb -> americanbeaver (no evidence entry)'   # the research file lists species by id: that is no name (Mount Kineo, 22 Dec)
+        self.assertIn('node id', g.check(d, idlist, '', ['americanbeaver']))
+        self.assertNotIn('node id', g.check(d, SRC + ' The americanbeaver is a rodent.', '', ['americanbeaver']) or '')
         self.assertIsNone(g.check(d, SRC + ' The americanbeaver is not a thing.', '', ['americanbeaver']))   # the research text has the word
         self.assertIsNone(g.check(d, SRC, '', ['elk']))   # a short id is an ordinary word
 
