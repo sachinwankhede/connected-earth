@@ -74,7 +74,7 @@ function cell(sh){if(!sh[1])return el('span','–');const p=sh[0]/sh[1];return e
 function cell(sh){if(!sh[1])return el('span','–');const p=sh[0]/sh[1];return el('span',pct(sh[0],sh[1]),p>=1?'full':p<.9?'low':'')}
 function kind(k){const r=el('div','','krow krs');r.append(el('span',k.kind,'k'),el('span',N(k.count)),cell(k.complete),cell(k.sourced));return r}
 function ttable(rows){const w=el('div','','w');const t=document.createElement('table');t.className='ft';const th=document.createElement('thead'),tr=document.createElement('tr');['Field','Count','Complete','Sourced'].forEach(x=>tr.append(el('th',x)));th.append(tr);t.append(th);const b=document.createElement('tbody');
- const cl=(sh,cnt)=>{const td=document.createElement('td');if(!sh){td.className='na';td.textContent='–';return td}const p=sh[0]/sh[1];td.className=p>=1?'full':p<.9?'low':'';td.append(el('div',pct(sh[0],sh[1])),Object.assign(el('div',N(sh[0])+(sh[1]!==cnt?' of '+N(sh[1]):'')),{className:'lab'}));return td};
+ const cl=(sh,cnt)=>{const td=document.createElement('td');if(!sh){td.className='na';td.textContent='–';return td}const of=cnt||sh[1],p=sh[0]/of;td.className=p>=1?'full':p<.9?'low':'';td.append(el('div',pct(sh[0],of)));return td};
  rows.forEach(r=>{const x=document.createElement('tr');x.append(el('td',r.field),el('td',N(r.count)),cl(r.complete,r.count),cl(r.sourced,r.count));b.append(x)});t.append(b);w.append(t);return w}
 function ftable(name,rows){const c=el('div','','card');c.append(el('h2',name),ttable(rows));return c}
 fetch('audit.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
