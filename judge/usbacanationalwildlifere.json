@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Baca National Wildlife Refuge is a 78,697-acre United States National Wildlife Refuge located in southern Colorado in the San Luis Valley. Authorized in 2000 and established in 2003, it consists of rangeland and riparian wetlands with streams like Crestone Creek inhabited by native fish species.",
+ "matters": "The refuge forms part of a complex of wetlands in the San Luis Valley and is within the Sangre de Cristo National Heritage Area. It provides habitat for native fish, waterfowl, and many bird species.",
+ "id": "usbacanationalwildlifere",
+ "name": "Baca National Wildlife Refuge",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4511,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 4556,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4511
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T15:18:33+00:00"
+}

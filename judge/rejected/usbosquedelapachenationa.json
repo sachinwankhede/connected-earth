@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text mentions 'coyotes that prey on Canada geese, mule deer, and American coots'."
+ ],
+ "reason": "While the source confirms coyotes eat these species, describing predation in detail is often considered too graphic or frightening for a general children's nature atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Bosque Del Apache National Wildlife Refuge is located in New Mexico, USA. It is home to species such as the coyote, mule deer, and Canada goose.",
+ "matters": "The refuge supports various interacting species, including coyotes that prey on Canada geese, mule deer, and American coots.",
+ "id": "usbosquedelapachenationa",
+ "name": "Bosque Del Apache National Wildlife Refuge",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2020,
+  "candidatesTokenCount": 81,
+  "totalTokenCount": 2101,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2020
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T15:27:17+00:00",
+ "rejected": "The text mentions 'coyotes that prey on Canada geese, mule deer, and American coots'."
+}

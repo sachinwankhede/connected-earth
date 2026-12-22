@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate according to the provided source and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Sheldon Lake State Park and Environmental Learning Center covers 2,789 acres in northeast Harris County, Texas, United States. It is a state park and outdoor education facility located along Sheldon Lake reservoir. Animals here include white-tailed deer, American alligator, common raccoon, Virginia opossum, coyote and swamp rabbit.",
+ "matters": "The Texas Parks and Wildlife Department acquired the reservoir in 1952 to provide a refuge for migratory waterfowl, a public fishing lake and a fish hatchery.",
+ "id": "txsheldonlakestate",
+ "name": "Sheldon Lake State Park and Environmental Learning Center",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2227,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 2269,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2227
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T15:12:47+00:00"
+}

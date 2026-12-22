@@ -534,6 +534,18 @@ Story: The Ouachita National Forest is a vast congressionally-designated Nationa
 
 Why: The area shelters rare reserves of moist-hardwood old growth forest and supports high levels of biodiversity. Six locations in the forest have been congressionally-designated as wilderness areas to protect sections with the least amount of human intervention.
 
+## Sonny Bono Salton Sea National Wildlife Refuge (`ussonnybonosaltonseanati`) - story has 63 words (limit 60)
+
+Story: The Sonny Bono Salton Sea National Wildlife Refuge is located in the Imperial Valley of California, 40 miles north of the Mexican border. Established in 1930 as the Salton Sea Refuge, it has expanded to 37,900 acres today. Situated at the southern end of the Salton Sea, the refuge protects one of the most important nesting sites and stopovers along the Pacific Flyway.
+
+Why: It protects one of the most important nesting sites and stopovers along the Pacific Flyway. The refuge contains marine, freshwater, wetland, and agricultural habitats which provide sanctuary for hundreds of birds and wetland species.
+
+## Superior National Forest (`ussuperiornationalforest`) - story has 62 words (limit 60)
+
+Story: The Superior National Forest is located in the Arrowhead Region of the state of Minnesota between the Canada–United States border and the north shore of Lake Superior. Administered by the United States Forest Service, it comprises over 3,900,000 acres of woods and waters. It contains a small slice of true boreal forest and a mixed conifer-hardwood forest known as the North Woods.
+
+Why: Northern Minnesota has the largest population of gray wolves in the lower 48 states, with approximately 300 to 400 wolves within the boundaries of this forest. This forest also has 163 nesting species of birds, the largest number of any national forest.
+
 ## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`) - story has 70 words (limit 60)
 
 Story: Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in southernmost Haida Gwaii, 130 kilometres off the mainland of British Columbia, Canada. It protects an archipelago of 138 islands, with close to 90% of the land being forested. The area ranges from deep fjords to rugged mountains and is cooperatively managed by the Council of the Haida Nation and the Government of Canada.

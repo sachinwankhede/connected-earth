@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Apostle Islands National Lakeshore consists of 21 islands and shoreline encompassing 69,540 acres in northern Wisconsin, on the shore of Lake Superior. Established in 1970, it is known for its historic lighthouses, sandstone sea caves, and old-growth remnant forests.",
+ "matters": "The national lakeshore contains natural animal habitats and supports larger wildlife such as white-tailed deer and black bears, alongside smaller mammals and over 800 plant species.",
+ "id": "usapostleislandsnational",
+ "name": "Apostle Islands National Lakeshore",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4283,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 4328,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4283
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T15:17:24+00:00"
+}

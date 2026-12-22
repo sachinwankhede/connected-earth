@@ -1,0 +1,21 @@
+{
+ "story": "The Talladega National Forest is located in the U.S. state of Alabama and covers 392,567 acres at the southern edge of the Appalachian Mountains. Pine forest regrowth now hosts a diverse ecosystem, and the tiny Cheaha Wilderness preserves a portion of this natural wealth on Talladega Mountain.",
+ "matters": "This forest is home to several threatened, endangered, and sensitive species including the seepage salamander, eastern spotted skunk, and the red-cockaded woodpecker. The critically endangered American Chestnut has also been found here.",
+ "id": "ustalladeganationalfores",
+ "name": "Talladega National Forest",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3868,
+  "candidatesTokenCount": 125,
+  "totalTokenCount": 3993,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3868
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T15:08:03+00:00"
+}

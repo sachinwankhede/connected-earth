@@ -1,0 +1,21 @@
+{
+ "story": "The Seney National Wildlife Refuge is a managed wetland in Schoolcraft County in the U.S. state of Michigan, established in 1935. It covers an area of 95,212 acres and contains the Strangmoor Bog National Natural Landmark. River otters, beavers, moose, black bears, and wolves live in the refuge.",
+ "matters": "The Seney National Wildlife Refuge's Canada goose project is considered to be one of the key programs in re-establishing the Canada goose as a major wetland bird of North America.",
+ "id": "usseneynationalwildlifer",
+ "name": "Seney National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4582,
+  "candidatesTokenCount": 120,
+  "totalTokenCount": 4702,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4582
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T15:03:38+00:00"
+}

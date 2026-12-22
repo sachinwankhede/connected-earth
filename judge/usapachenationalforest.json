@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts are accurate based on the source material and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Apache National Forest was established by the U.S. Forest Service in Arizona and New Mexico on July 1, 1908. It includes four wilderness areas that are part of the National Wilderness Preservation System.",
+ "matters": "In 1974 the entire forest was administratively combined with Sitgreaves National Forest to create Apache-Sitgreaves National Forests.",
+ "id": "usapachenationalforest",
+ "name": "Apache National Forest",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2239,
+  "candidatesTokenCount": 43,
+  "totalTokenCount": 2282,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2239
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T15:14:56+00:00"
+}

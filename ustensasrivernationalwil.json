@@ -1,0 +1,21 @@
+{
+ "story": "The Tensas River National Wildlife Refuge is a protected wildlife area located in northeastern Louisiana, USA, established in 1980 by Congress. It is situated in the upper basin of the Tensas River and features concentrations of ducks, geese, raptors, wading birds, and shorebirds.",
+ "matters": "The refuge is the last documented home of the ivory-billed woodpecker and has one of the last concentrations of the threatened Louisiana black bear.",
+ "id": "ustensasrivernationalwil",
+ "name": "Tensas River National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3437,
+  "candidatesTokenCount": 103,
+  "totalTokenCount": 3540,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3437
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T15:08:35+00:00"
+}

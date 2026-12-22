@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for a children's nature atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Bandelier National Monument covers 33,677 acres in New Mexico, USA, near Los Alamos. The monument preserves the homes and territory of the Ancestral Puebloans and features deep canyons, mesas, and over 70% wilderness area.",
+ "matters": "The monument protects a diverse and scenic landscape with a wide range of life zones and wildlife habitats, including the Jemez Mountains.",
+ "id": "usbandeliernationalmonum",
+ "name": "Bandelier National Monument",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3455,
+  "candidatesTokenCount": 50,
+  "totalTokenCount": 3505,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3455
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T15:24:20+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Shawnee National Forest is a United States National Forest located in the Shawnee Hills of Southern Illinois, United States. It consists of approximately 498,615 acres of federally managed lands and is the single largest publicly owned body of land in Illinois. President Franklin D. Roosevelt declared these purchase units to be the Shawnee National Forest in September 1939.",
+ "matters": "The forest is home to many hardwood trees and other plant and animal species characteristic of the region. Its 2006 Forest Plan is designed to maintain and enhance the forest's unique biodiversity.",
+ "id": "usshawneenationalforest",
+ "name": "Shawnee National Forest",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4485,
+  "candidatesTokenCount": 133,
+  "totalTokenCount": 4618,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4485
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T15:04:23+00:00"
+}

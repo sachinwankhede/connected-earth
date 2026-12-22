@@ -42,51 +42,51 @@
 
 **Why it matters** (19 words): The refuge was established to mitigate wildlife habitat loss resulting from dam construction and shelters birds, mammals, and fish.
 
-## Sleeping Bear Dunes National Lakeshore (`ussleepingbeardunesnatio`)
+## Seney National Wildlife Refuge (`usseneynationalwildlifer`)
 
-**Story** (46 words): Sleeping Bear Dunes National Lakeshore is located in the northwestern Lower Peninsula of Michigan, within Benzie and Leelanau counties. The park preserves 71,199 acres along a 35-mile stretch of Lake Michigan's eastern coastline. It is known for its dune formations, forests, beaches, and ancient glacial phenomena.
+**Story** (48 words): The Seney National Wildlife Refuge is a managed wetland in Schoolcraft County in the U.S. state of Michigan, established in 1935. It covers an area of 95,212 acres and contains the Strangmoor Bog National Natural Landmark. River otters, beavers, moose, black bears, and wolves live in the refuge.
 
-**Why it matters** (31 words): The landscape was formed approximately 10,000 to 14,000 years ago during the Wisconsin glaciation. A section of the park was named the Sleeping Bear Dunes Wilderness by the United States Congress.
+**Why it matters** (30 words): The Seney National Wildlife Refuge's Canada goose project is considered to be one of the key programs in re-establishing the Canada goose as a major wetland bird of North America.
 
-## Tonto National Monument (`ustontonationalmonument`)
+## Sevilleta National Wildlife Refuge (`ussevilletanationalwildl`)
 
-**Story** (43 words): Tonto National Monument is located in the Superstition Mountains, in Gila County of central Arizona. It lies on the northeastern edge of the Sonoran Desert ecoregion, featuring well-preserved cliff dwellings occupied by the Salado culture during the 13th, 14th, and early 15th centuries.
+**Story** (31 words): Sevilleta National Wildlife Refuge covers 230,000 acres in New Mexico, established on December 28, 1973. The Rio Salado and the Rio Grande flow through it, and four major biomes unite here.
 
-**Why it matters** (31 words): The area includes a lush riparian area supported by the Salt River and is surrounded by the Tonto National Forest, serving as a home for native animals and characteristic saguaro cacti.
+**Why it matters** (23 words): The refuge hosts the endangered southwestern willow flycatcher, critical habitat for the threatened southwestern yellow-billed cuckoo, and the endangered Rio Grande silvery minnow.
 
-## Tule Springs Fossil Beds National Monument (`ustulespringsfossilbedsn`)
+## Shawnee National Forest (`usshawneenationalforest`)
 
-**Story** (31 words): Tule Springs Fossil Beds National Monument is a United States National Monument near Las Vegas, Clark County, Nevada. Established in 2014, it covers 22,650 acres and protects Ice Age paleontological discoveries.
+**Story** (58 words): Shawnee National Forest is a United States National Forest located in the Shawnee Hills of Southern Illinois, United States. It consists of approximately 498,615 acres of federally managed lands and is the single largest publicly owned body of land in Illinois. President Franklin D. Roosevelt declared these purchase units to be the Shawnee National Forest in September 1939.
 
-**Why it matters** (27 words): The monument protects part of the Tule Springs in the Upper Las Vegas Wash area, which also includes several patches of the rare Las Vegas bear poppy.
+**Why it matters** (32 words): The forest is home to many hardwood trees and other plant and animal species characteristic of the region. Its 2006 Forest Plan is designed to maintain and enhance the forest's unique biodiversity.
 
-## Whiskeytown-Shasta-Trinity National Recreation Area (`uswhiskeytownshastatrini`)
+## Sheldon National Wildlife Refuge (`ussheldonnationalwildlif`)
 
-**Story** (57 words): The Whiskeytown–Shasta–Trinity National Recreation Area is located in northern California and was authorized in 1965 by the United States Congress. It spans a total of 246,087 acres and is divided into the Shasta, Trinity, and Whiskeytown Units, which encompass large reservoirs and surrounding natural features. Plant communities include riparian areas, chaparral, grasslands, woodlands, and mixed evergreen forests.
+**Story** (44 words): The Sheldon National Wildlife Refuge is a 573,504-acre national wildlife refuge on the northern border of the U.S. state of Nevada, with a very small part extending northward into Oregon. Established in 1931, it features volcanic terrain and hosts free-range fauna including the pronghorn.
 
-**Why it matters** (30 words): The recreation area offers wildlife viewing opportunities that include over sixty pairs of osprey, thirty pairs of nesting bald eagles, resident and migrating birds, and populations of deer and bears.
+**Why it matters** (34 words): The refuge protects a rare intact sagebrush steppe ecosystem in the Great Basin. It was originally set aside to provide a habitat for the pronghorn and to serve as an inviolate migratory bird sanctuary.
 
-## Wupatki National Monument (`uswupatkinationalmonumen`)
+## Sherburne National Wildlife Refuge (`ussherburnenationalwildl`)
 
-**Story** (31 words): Wupatki National Monument is located in north-central Arizona, near Flagstaff. Established in 1924, it spans 35,422 acres and is rich in Native American archaeological sites built by the Ancient Pueblo People.
+**Story** (53 words): Sherburne National Wildlife Refuge is a National Wildlife Refuge of the United States in Sherburne County, Minnesota. The 30,700-acre refuge protects mixed habitat types including oak savanna, Big Woods, and wetlands. Over 230 species of birds, 58 species of mammals, and 25 species of reptiles and amphibians have been recorded in the refuge.
 
-**Why it matters** (20 words): The monument is administered by the National Park Service in close conjunction with the nearby Sunset Crater Volcano National Monument.
+**Why it matters** (29 words): The mixture of habitats and abundance of water bodies produced a large and diverse wildlife population. The area protects mixed habitat types including oak savanna, Big Woods, and wetlands.
 
-## Cocos Island National Park (`whcocos`)
+## Sheyenne National Grassland (`ussheyennenationalgrassl`)
 
-**Story** (51 words): Cocos Island is a volcanic island in the Pacific Ocean administered by Costa Rica. It has an area of approximately 23.85 square kilometers and has been designated a Costa Rican National Park since 1978. Surrounded by deep waters, the island is known for its populations of hammerhead sharks, rays, and dolphins.
+**Story** (42 words): Sheyenne National Grassland is located in southeastern North Dakota in the United States. It comprises 70,446 acres of public land and provides grazing land for approximately 83 cattle ranchers. A 31-mile segment of the North Country National Scenic Trail crosses the grassland.
 
-**Why it matters** (34 words): Cocos Island National Park became a UNESCO World Heritage Site due to the unique ecology of the island and its surrounding waters. Scuba divers admire the area for its populations of large marine species.
+**Why it matters** (28 words): It is the only National Grassland in the tallgrass prairie region of the U.S. and provides habitat for the largest population of greater prairie chickens in North Dakota.
 
-## Corcovado National Park (`whcorcovado`)
+## Shiawassee National Wildlife Refuge (`usshiawasseenationalwild`)
 
-**Story** (55 words): Corcovado National Park is located on the Osa Peninsula in southwestern Costa Rica. Established on October 24, 1975, it covers an area of 424 square kilometres and is the largest park in the country. It features the largest primary forest on the American Pacific coastline and is home to Baird's tapir, jaguars, and scarlet macaws.
+**Story** (55 words): The Shiawassee National Wildlife Refuge is a National Wildlife Refuge in Saginaw County in the central portion of the lower peninsula of Michigan, established in 1953 to provide habitat for migratory waterfowl. It covers 9,870.35 acres and is known locally as the Shiawassee Flats. Over 265 species of birds have been documented on the refuge.
 
-**Why it matters** (34 words): The park is part of the Osa Conservation Area and houses 2.5% of the world's biodiversity. It preserves a vital lowland tropical forest and supports endangered species such as the Central American squirrel monkey.
+**Why it matters** (34 words): It lies in the Saginaw Bay watershed, historically one of the largest and most productive wetland ecosystems in Michigan, and is designated as an Important Bird Area for its global significance to migratory waterfowl.
 
-## Darién National Park (`whdarien`)
+## Silvio O. Conte National Fish And Wildlife Refuge (`ussilvioocontenationalfi`)
 
-**Story** (41 words): Darién National Park is a World Heritage Site in Panama covering 5,790 square kilometers. It acts as a natural bridge spanning North and South America and features rocky coastlines, mangroves, swamps, and tropical forests. Two native tribes dwell inside the park.
+**Story** (32 words): Silvio O. Conte National Fish And Wildlife Refuge is located in Connecticut, Massachusetts, New Hampshire, and Vermont, USA. It is home to animals like the moose, American black bear, and snowshoe hare.
 
-**Why it matters** (30 words): The park is rich in biodiversity and contains numerous threatened species. It is a protected area inhabited by humans and is adjacent to the Los Katíos National Park in Colombia.
+**Why it matters** (15 words): The refuge shelters many wild species such as the North American beaver and white-tailed deer.
 

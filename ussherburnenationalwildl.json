@@ -1,0 +1,21 @@
+{
+ "story": "Sherburne National Wildlife Refuge is a National Wildlife Refuge of the United States in Sherburne County, Minnesota. The 30,700-acre refuge protects mixed habitat types including oak savanna, Big Woods, and wetlands. Over 230 species of birds, 58 species of mammals, and 25 species of reptiles and amphibians have been recorded in the refuge.",
+ "matters": "The mixture of habitats and abundance of water bodies produced a large and diverse wildlife population. The area protects mixed habitat types including oak savanna, Big Woods, and wetlands.",
+ "id": "ussherburnenationalwildl",
+ "name": "Sherburne National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4333,
+  "candidatesTokenCount": 127,
+  "totalTokenCount": 4460,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4333
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T15:05:03+00:00"
+}

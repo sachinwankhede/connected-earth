@@ -1,0 +1,21 @@
+{
+ "story": "Sevilleta National Wildlife Refuge covers 230,000 acres in New Mexico, established on December 28, 1973. The Rio Salado and the Rio Grande flow through it, and four major biomes unite here.",
+ "matters": "The refuge hosts the endangered southwestern willow flycatcher, critical habitat for the threatened southwestern yellow-billed cuckoo, and the endangered Rio Grande silvery minnow.",
+ "id": "ussevilletanationalwildl",
+ "name": "Sevilleta National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3044,
+  "candidatesTokenCount": 100,
+  "totalTokenCount": 3144,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3044
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T15:04:01+00:00"
+}

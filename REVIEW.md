@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-1103 accepted by the checks, 98 rejected. Nothing here is in a place file yet. Read one page at a time:
+1126 accepted by the checks, 100 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to Frank Jackson State Park
 - [REVIEW-02.md](REVIEW-02.md): Gulf State Park to Crater of Diamonds State Park
@@ -65,15 +65,17 @@
 - [REVIEW-61.md](REVIEW-61.md): Lava Beds National Monument to Modoc National Forest
 - [REVIEW-62.md](REVIEW-62.md): Mojave National Preserve to Ottawa National Wildlife Refuge
 - [REVIEW-63.md](REVIEW-63.md): Padre Island National Seashore to Salt Plains National Wildlife Refuge
-- [REVIEW-64.md](REVIEW-64.md): Sam D. Hamilton Noxubee National Wildlife Refuge to Darién National Park
-- [REVIEW-65.md](REVIEW-65.md): Gros Morne National Park to Putorana Plateau
-- [REVIEW-66.md](REVIEW-66.md): Pyrénées - Mont Perdu to Natural System of Wrangel Island Reserve
-- [REVIEW-67.md](REVIEW-67.md): Yakushima to Kibira National Park
-- [REVIEW-68.md](REVIEW-68.md): Tonlé Sap Biosphere Reserve to River Gambia National Park
-- [REVIEW-69.md](REVIEW-69.md): Kolkheti National Park to Blue and John Crow Mountains National Park
-- [REVIEW-70.md](REVIEW-70.md): Dana Biosphere Reserve to Codru Nature Reserve (Codrii)
-- [REVIEW-71.md](REVIEW-71.md): Hukaung Valley Tiger Reserve to Đerdap National Park
-- [REVIEW-72.md](REVIEW-72.md): Gola Rainforest National Park to Kaçkar Mountains National Park
-- [REVIEW-73.md](REVIEW-73.md): Repetek Biosphere Reserve to White Mountain National Forest
-- [REVIEW-74.md](REVIEW-74.md): Adirondack Park to South Luangwa National Park
-- [REVIEW-rejected.md](REVIEW-rejected.md): 98 drafts the checks refused
+- [REVIEW-64.md](REVIEW-64.md): Sam D. Hamilton Noxubee National Wildlife Refuge to Silvio O. Conte National Fish And Wildlife Refuge
+- [REVIEW-65.md](REVIEW-65.md): Sleeping Bear Dunes National Lakeshore to Wenatchee National Forest
+- [REVIEW-66.md](REVIEW-66.md): Wheeler National Wildlife Refuge to Lorentz National Park
+- [REVIEW-67.md](REVIEW-67.md): Manú National Park to Tikal National Park
+- [REVIEW-68.md](REVIEW-68.md): Torres del Paine National Park to Hirkan National Park
+- [REVIEW-69.md](REVIEW-69.md): Exuma Cays Land and Sea Park to El Imposible National Park
+- [REVIEW-70.md](REVIEW-70.md): Monte Alén National Park to Iwokrama Forest
+- [REVIEW-71.md](REVIEW-71.md): Pic Macaya National Park to Nam Et-Phou Louey National Protected Area
+- [REVIEW-72.md](REVIEW-72.md): Gauja National Park to Judean Desert and Wadi Qelt
+- [REVIEW-73.md](REVIEW-73.md): Varirata National Park and the Owen Stanley foothills to The Sudd (Ramsar wetland)
+- [REVIEW-74.md](REVIEW-74.md): Central Suriname Nature Reserve to Rock Creek Park
+- [REVIEW-75.md](REVIEW-75.md): Delaware Bay and Bombay Hook to Espiritu Santo Highland Forest
+- [REVIEW-76.md](REVIEW-76.md): South Luangwa National Park to South Luangwa National Park
+- [REVIEW-rejected.md](REVIEW-rejected.md): 100 drafts the checks refused

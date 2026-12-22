@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, supported by the source, and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "South Llano River State Park is a 2,600 acres state park located along the South Llano River in Kimble County, Texas. Opened in 1990, the park contains a diverse variety of wildlife including white-tailed deer and birdwatchers have recorded more than 250 species over the years.",
+ "matters": "The park provides a nesting area for the endangered golden-cheeked warbler each spring and summer and contains the endangered Tobusch fishhook cactus.",
+ "id": "txsouthllanoriver",
+ "name": "South Llano River State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2318,
+  "candidatesTokenCount": 35,
+  "totalTokenCount": 2353,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2318
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T15:13:03+00:00"
+}

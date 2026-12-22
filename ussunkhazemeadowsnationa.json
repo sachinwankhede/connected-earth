@@ -1,0 +1,21 @@
+{
+ "story": "Sunkhaze Meadows National Wildlife Refuge is located in Maine, USA, covering 11,435 acres. Established in 1988, it protects the second-largest peatland in Maine and is bisected by Sunkhaze Stream.",
+ "matters": "The refuge protects a wetland complex that provides important habitat for many wildlife species, including plants, birds, mollusks, and invertebrates listed as endangered or threatened by the State of Maine.",
+ "id": "ussunkhazemeadowsnationa",
+ "name": "Sunkhaze Meadows National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3869,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 3975,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3869
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T15:07:29+00:00"
+}

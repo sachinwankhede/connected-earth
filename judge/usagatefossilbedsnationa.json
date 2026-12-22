@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text regarding the location, establishment dates, and the significance of the fossil beds.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Agate Fossil Beds National Monument is a U.S. National Monument near Harrison, Nebraska, featuring a valley of the Niobrara River. Authorized on June 5, 1965, and established on June 14, 1997, it preserves grass-covered plains.",
+ "matters": "The site is best known for a large number of well-preserved Miocene fossils found on Carnegie Hill and University Hill.",
+ "id": "usagatefossilbedsnationa",
+ "name": "Agate Fossil Beds National Monument",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2075,
+  "candidatesTokenCount": 51,
+  "totalTokenCount": 2126,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2075
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T15:13:51+00:00"
+}

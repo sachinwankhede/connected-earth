@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-702 passed, 111 flagged. Read only these; the judge flags or passes and never edits.
+725 passed, 113 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -1111,4 +1111,24 @@ Judge: The source text does not support the claim that it is the only state park
 Story: Lake Mineral Wells State Park & Trailway is a state park located in Mineral Wells, Parker County, Texas, United States. It opened in 1981 and covers 3,282.5 acres.
 
 Why: It is the only state park in Texas which protects part of the Western Cross Timbers and Mineral Wells Trailway.
+
+## Beltrami Wildlife Management Area (`usbeltramiwildlifemanage`)
+
+Problems: The source text identifies the Beltrami Wildlife Management Area as a 'Desert', which is factually incorrect for a location in Minnesota.
+
+Judge: The source text contains a major factual error regarding the classification of the environment, which would be confusing and incorrect for a nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Beltrami Wildlife Management Area is located in Minnesota, USA. Recorded species within the park include the American black bear, Groundhog, and Pitcher Plant.
+
+Why: The American black bear lives here and has a recorded feeding link to the groundhog and lowbush blueberry found within the area.
+
+## Bosque Del Apache National Wildlife Refuge (`usbosquedelapachenationa`)
+
+Problems: The text mentions 'coyotes that prey on Canada geese, mule deer, and American coots'.
+
+Judge: While the source confirms coyotes eat these species, describing predation in detail is often considered too graphic or frightening for a general children's nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Bosque Del Apache National Wildlife Refuge is located in New Mexico, USA. It is home to species such as the coyote, mule deer, and Canada goose.
+
+Why: The refuge supports various interacting species, including coyotes that prey on Canada geese, mule deer, and American coots.
 

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate to the source material and appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Ray Roberts Lake State Park covers 3,777 acres in Denton County, Texas, United States near Pilot Point. Humans have inhabited the Isle du Bois region for over 11,000 years. Mammals in the park include white-tailed deer, common raccoon, and eastern cottontail.",
+ "matters": "The park is at the intersection of three ecoregions: Cross Timbers, Texas Blackland Prairies, and Central Great Plains. Each region is unique with its own flora, fauna and soil.",
+ "id": "txrayrobertslake",
+ "name": "Ray Roberts Lake State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2456,
+  "candidatesTokenCount": 29,
+  "totalTokenCount": 2485,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2456
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T15:12:09+00:00"
+}

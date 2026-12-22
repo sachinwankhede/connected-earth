@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The source text identifies the Beltrami Wildlife Management Area as a 'Desert', which is factually incorrect for a location in Minnesota."
+ ],
+ "reason": "The source text contains a major factual error regarding the classification of the environment, which would be confusing and incorrect for a nature atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Beltrami Wildlife Management Area is located in Minnesota, USA. Recorded species within the park include the American black bear, Groundhog, and Pitcher Plant.",
+ "matters": "The American black bear lives here and has a recorded feeding link to the groundhog and lowbush blueberry found within the area.",
+ "id": "usbeltramiwildlifemanage",
+ "name": "Beltrami Wildlife Management Area",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2272,
+  "candidatesTokenCount": 82,
+  "totalTokenCount": 2354,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2272
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T15:25:56+00:00",
+ "rejected": "The source text identifies the Beltrami Wildlife Management Area as a 'Desert', which is factually incorrect for a location in Minnesota."
+}

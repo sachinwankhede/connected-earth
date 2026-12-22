@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate based on the provided source material and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Alligator River National Wildlife Refuge is a 152,000-acre National Wildlife Refuge located in eastern North Carolina along the Atlantic Coast. It was established on March 14, 1984. The refuge attracts visitors worldwide for its red wolf howling programs.",
+ "matters": "Refuge objectives are to protect and preserve unique wetland habitat types and associated wildlife species, including endangered species such as red wolves, red-cockaded woodpeckers and American alligators.",
+ "id": "usalligatorrivernational",
+ "name": "Alligator River National Wildlife Refuge",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3630,
+  "candidatesTokenCount": 44,
+  "totalTokenCount": 3674,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3630
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T15:14:41+00:00"
+}

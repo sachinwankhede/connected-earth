@@ -1,0 +1,21 @@
+{
+ "story": "Uwharrie National Forest sits atop the ancient Uwharrie Mountains in south central North Carolina. Covering an area of 50,645 acres, it is the smallest of the four National Forests in North Carolina. The area includes the 5,025-acre Birkhead Mountains Wilderness.",
+ "matters": "The forest lies within the Southeastern mixed forests ecoregion and supports mixed forests of pine and oak. Land was first purchased by the Federal government in 1931.",
+ "id": "usuwharrienationalforest",
+ "name": "Uwharrie National Forest",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3671,
+  "candidatesTokenCount": 110,
+  "totalTokenCount": 3781,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3671
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T15:09:55+00:00"
+}

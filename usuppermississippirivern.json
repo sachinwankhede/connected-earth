@@ -1,0 +1,21 @@
+{
+ "story": "The Upper Mississippi River National Wildlife And Fish Refuge is located in Iowa, Illinois, Minnesota, and Wisconsin, USA. It is home to wildlife species such as the bald eagle, the monarch butterfly, and the eastern cottontail.",
+ "matters": "The refuge shelters numerous native species like the monarch butterfly and the bald eagle, which interact with local plants and animals within the area.",
+ "id": "usuppermississippirivern",
+ "name": "Upper Mississippi River National Wildlife And Fish Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3422,
+  "candidatesTokenCount": 88,
+  "totalTokenCount": 3510,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3422
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T15:09:22+00:00"
+}

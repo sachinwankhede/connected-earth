@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate based on the provided source material and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Agassiz National Wildlife Refuge is located in northwest Minnesota and covers 249 km2. Established in 1937, it is home to packs of wolves, moose, waterfowl, and many other animals.",
+ "matters": "The refuge was established primarily for waterfowl production and maintenance in the aspen parkland region.",
+ "id": "usagassiznationalwildlif",
+ "name": "Agassiz National Wildlife Refuge",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2937,
+  "candidatesTokenCount": 44,
+  "totalTokenCount": 2981,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2937
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T15:13:35+00:00"
+}

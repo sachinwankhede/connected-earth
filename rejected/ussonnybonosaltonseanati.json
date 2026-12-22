@@ -1,0 +1,22 @@
+{
+ "story": "The Sonny Bono Salton Sea National Wildlife Refuge is located in the Imperial Valley of California, 40 miles north of the Mexican border. Established in 1930 as the Salton Sea Refuge, it has expanded to 37,900 acres today. Situated at the southern end of the Salton Sea, the refuge protects one of the most important nesting sites and stopovers along the Pacific Flyway.",
+ "matters": "It protects one of the most important nesting sites and stopovers along the Pacific Flyway. The refuge contains marine, freshwater, wetland, and agricultural habitats which provide sanctuary for hundreds of birds and wetland species.",
+ "id": "ussonnybonosaltonseanati",
+ "name": "Sonny Bono Salton Sea National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3956,
+  "candidatesTokenCount": 137,
+  "totalTokenCount": 4093,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3956
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T15:06:50+00:00",
+ "rejected": "story has 63 words (limit 60)"
+}

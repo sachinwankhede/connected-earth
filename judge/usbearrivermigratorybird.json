@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate based on the provided source material and use language appropriate for a children's nature atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Bear River Migratory Bird Refuge is a National Wildlife Refuge in Utah established in 1928, covering nearly 100,000 acres on the northeastern portion of the Great Salt Lake. It protects critical wetland and upland areas where the Bear River enters the lake.",
+ "matters": "The refuge preserves a suitable refuge and feeding and breeding grounds for migratory wild fowl, serving as a place to rest and refuel for birds migrating along both the Central and Pacific Flyways.",
+ "id": "usbearrivermigratorybird",
+ "name": "Bear River Migratory Bird Refuge",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5560,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 5606,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5560
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T15:25:40+00:00"
+}

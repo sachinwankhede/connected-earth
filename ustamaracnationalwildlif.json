@@ -1,0 +1,21 @@
+{
+ "story": "Tamarac National Wildlife Refuge is a National Wildlife Refuge of the United States. It lies in the glacial lake country of northwestern Minnesota in Becker County. Established in 1938, it covers 42,724 acres and features rolling forested hills, lakes, rivers, marshes, bogs, and shrub swamps.",
+ "matters": "The refuge lies in the heart of one of the most diverse vegetative transition zones in North America, where northern hardwood forests, coniferous forests and the tallgrass prairie converge. This diversity brings a wealth of both woodland and prairie wildlife.",
+ "id": "ustamaracnationalwildlif",
+ "name": "Tamarac National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3083,
+  "candidatesTokenCount": 122,
+  "totalTokenCount": 3205,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3083
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T15:08:19+00:00"
+}

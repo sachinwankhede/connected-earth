@@ -1,0 +1,21 @@
+{
+ "story": "Upper Souris National Wildlife Refuge is located in North Dakota, USA. Established in 1935, the refuge covers 32,092 acres and straddles 35 miles of the Souris River valley.",
+ "matters": "The American Bird Conservancy has designated the refuge as a Globally Important Bird Area, and Lake Darling is designated as critical habitat for the endangered piping plover.",
+ "id": "usuppersourisnationalwil",
+ "name": "Upper Souris National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3555,
+  "candidatesTokenCount": 88,
+  "totalTokenCount": 3643,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3555
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T15:09:38+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Sheyenne National Grassland is located in southeastern North Dakota in the United States. It comprises 70,446 acres of public land and provides grazing land for approximately 83 cattle ranchers. A 31-mile segment of the North Country National Scenic Trail crosses the grassland.",
+ "matters": "It is the only National Grassland in the tallgrass prairie region of the U.S. and provides habitat for the largest population of greater prairie chickens in North Dakota.",
+ "id": "ussheyennenationalgrassl",
+ "name": "Sheyenne National Grassland",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3029,
+  "candidatesTokenCount": 109,
+  "totalTokenCount": 3138,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3029
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T15:05:26+00:00"
+}

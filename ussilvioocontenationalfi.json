@@ -1,0 +1,21 @@
+{
+ "story": "Silvio O. Conte National Fish And Wildlife Refuge is located in Connecticut, Massachusetts, New Hampshire, and Vermont, USA. It is home to animals like the moose, American black bear, and snowshoe hare.",
+ "matters": "The refuge shelters many wild species such as the North American beaver and white-tailed deer.",
+ "id": "ussilvioocontenationalfi",
+ "name": "Silvio O. Conte National Fish And Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3572,
+  "candidatesTokenCount": 71,
+  "totalTokenCount": 3643,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3572
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T15:06:29+00:00"
+}

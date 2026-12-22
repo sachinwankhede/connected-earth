@@ -1,0 +1,21 @@
+{
+ "story": "Wenatchee National Forest extends about 137 miles along the eastern slopes of the Cascade Range of Washington, USA. It has an area of 1,735,394 acres. The national forest is located in Chelan, Kittitas and Yakima counties.",
+ "matters": "The national forest includes six officially designated wilderness areas that are part of the National Wilderness Preservation System. It also contains Waptus Lake, which is the largest Alpine lake in the national forest.",
+ "id": "uswenatcheenationalfores",
+ "name": "Wenatchee National Forest",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4208,
+  "candidatesTokenCount": 111,
+  "totalTokenCount": 4319,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4208
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T15:10:27+00:00"
+}
