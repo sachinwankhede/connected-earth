@@ -51,6 +51,7 @@ def main(argv=None, root=ROOT):
     print('%d journeys with a title (%d flow journeys), %d without a cover' % (len(units), sum(1 for u in units if u['abiotic']), sum(1 for u in units if not w.has(u['sid']))))
     t0 = time.monotonic(); report = {}
     stats, stopped = sj.acquire(w, units, STRATEGIES, only=only, limit=limit, max_bytes=int(max_mb * 1_000_000), again='--again' in a, dry=dry, copies=copies, minutes=minutes, report=report)
+    if not dry and any(os.path.exists(os.path.join(root, *x)) for x in (jp.PICS, jp.LARGE)): w.commit()   # the move to one record per journey (#2020): the first live run writes the records and removes the old lists, whether or not it found a picture
     return sj.finish(w, stats, stopped, report, 'covers', dry, int(opt('--repair-limit', 40)), t0, minutes, lambda: jp.JourneyPhotos(root).check())
 
 
