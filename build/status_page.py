@@ -449,21 +449,22 @@ def field_tables(stats, missing=None, kinds=None):
     out = {'main': {'Places': [], 'Species': [], 'Journeys': []}, 'pilot': {'Places': [], 'Species': [], 'Other nodes': []}}
     for t, name, c, sr in MAIN_FIELDS:
         cc, ss = get(c) if c else None, get(sr) if sr else None
-        if cc or ss: out['main'][t].append({'field': name, 'count': (cc or ss)[1], 'complete': cc, 'sourced': ss})
+        kd = {'Places': 'Places', 'Journeys': 'Journeys'}.get(t) or ('Groups' if name.startswith('Group') else 'Other nodes (soil, sun, water...)' if name.startswith('Other nodes') else 'Species')
+        if cc or ss: out['main'][t].append({'field': name, 'kind': kd, 'count': (cc or ss)[1], 'complete': cc, 'sourced': ss})
     gb = next((x for x in stats if x.get('stage') != 'pilot' and x['label'] == 'with a GBIF record'), None); el = get('Eating links with their evidence')
-    if gb and gb.get('of'): out['main']['Places'].append({'field': 'Species listed in places (GBIF record)', 'count': gb['of'], 'complete': None, 'sourced': [gb['value'], gb['of']]})
-    if el: out['main']['Places'].append({'field': 'Eating links (with their evidence)', 'count': el[1], 'complete': None, 'sourced': el})
+    if gb and gb.get('of'): out['main']['Places'].append({'field': 'Species listed in places (GBIF record)', 'kind': 'Species in places', 'count': gb['of'], 'complete': None, 'sourced': [gb['value'], gb['of']]})
+    if el: out['main']['Places'].append({'field': 'Eating links (with their evidence)', 'kind': 'Eating links', 'count': el[1], 'complete': None, 'sourced': el})
     pil = {x['label']: x for x in stats if x.get('stage') == 'pilot'}; short = {m['what']: m['count'] for m in (missing or []) if m.get('stage') == 'pilot'}
     npil = pil.get('Places in pilot', {}).get('value', 0)
     def pp(label, key=None, what=None):
-        if key and key in pil and pil[key].get('of'): out['pilot']['Places'].append({'field': label, 'count': pil[key]['of'], 'complete': [pil[key]['value'], pil[key]['of']], 'sourced': None})
-        elif what and what in short and npil: out['pilot']['Places'].append({'field': label, 'count': npil, 'complete': [npil - short[what], npil], 'sourced': None})
+        if key and key in pil and pil[key].get('of'): out['pilot']['Places'].append({'field': label, 'kind': 'Places', 'count': pil[key]['of'], 'complete': [pil[key]['value'], pil[key]['of']], 'sourced': None})
+        elif what and what in short and npil: out['pilot']['Places'].append({'field': label, 'kind': 'Places', 'count': npil, 'complete': [npil - short[what], npil], 'sourced': None})
     pp('Stories', 'Place stories'); pp('Pictures', None, 'Places short of a picture for main'); pp('Outlines', 'Place outlines')
     pp('Enough species for main', None, 'Places short of species for main'); pp('Enough plants for main', None, 'Places short of plants for main'); pp('Enough eating links for main', None, 'Places short of eating links for main'); pp('Ready for main (every rule met)', 'Places ready for main')
     r = pil.get('Pilot rows that already meet every main rule')
-    if r: out['pilot']['Species'].append({'field': 'Rows that already meet every main rule', 'count': r['of'], 'complete': [r['value'], r['of']], 'sourced': None})
+    if r: out['pilot']['Species'].append({'field': 'Rows that already meet every main rule', 'kind': 'Species and groups', 'count': r['of'], 'complete': [r['value'], r['of']], 'sourced': None})
     n = pil.get('Node pictures (soil, sun, water, climate...)')
-    if n and n.get('of'): out['pilot']['Other nodes'].append({'field': 'Node pictures (soil, sun, water, climate...)', 'count': n['of'], 'complete': [n['value'], n['of']], 'sourced': None})
+    if n and n.get('of'): out['pilot']['Other nodes'].append({'field': 'Node pictures (soil, sun, water, climate...)', 'kind': 'Other nodes (soil, sun, water...)', 'count': n['of'], 'complete': [n['value'], n['of']], 'sourced': None})
     return out
 
 def pilot_kinds(stats, missing, problems):
@@ -502,13 +503,15 @@ def payload(root=ROOT):
     import datetime, subprocess
     try: sha = subprocess.run(['git', '-C', root, 'rev-parse', '--short', 'HEAD'], capture_output=True, text=True, timeout=10).stdout.strip()
     except Exception: sha = ''
-    _ff = fixfirst(root, S, rows, nodes); _bk = by_kind(_ff['stats'], _ff['problems'])
+    _ff = fixfirst(root, S, rows, nodes); _bk = by_kind(_ff['stats'], _ff['problems']); _tb = field_tables(_ff['stats'], _ff['missing']); _pk = pilot_kinds(_ff['stats'], _ff['missing'], _ff['problems'])
+    for _rows, _side in ((_bk, 'main'), (_pk, 'pilot')):   # each kind row opens to its field lines, in the same count / complete / sourced format as the field tables (owner, 22 Dec)
+        for _k in _rows: _k['lines'] = [l for t in _tb[_side].values() for l in t if l['kind'] == _k['kind']]
     return {
         'builtAt': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M UTC'), 'commit': sha,
         'fixfirst': _ff,
         'bykind': _bk,
-        'tables': field_tables(_ff['stats'], _ff['missing']),
-        'pilotkinds': pilot_kinds(_ff['stats'], _ff['missing'], _ff['problems']),
+        'tables': _tb,
+        'pilotkinds': _pk,
         'web': web(root, rows),
         'identity': identity(root, rows),
         'totals': [{'metric': 'Main rows', 'value': len(main_rows)}, {'metric': 'Nodes of main places', 'value': len(main_nodes_l)},

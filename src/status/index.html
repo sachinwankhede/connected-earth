@@ -70,12 +70,13 @@ const WHO={me:'Claude fixes it',job:'a data job fixes it',you:'needs your decisi
 function need(r){const c=el('div','','item bad');const b=document.createElement('div');b.append(el('div',r.what,'t'));
  const ch=el('div','','chips');ch.append(el('span',WHO[r.who]||r.who,'chip '+r.who),el('span',(r.stage==='pilot'?'pilot, ':'')+r.item,'chip'));b.append(ch);c.append(el('div',N(r.count),'num'),b);return c}
 function cell(sh){if(!sh[1])return el('span','–');const p=sh[0]/sh[1];return el('span',pct(sh[0],sh[1]),p>=1?'full':p<.9?'low':'')}
+function cell(sh){if(!sh[1])return el('span','–');const p=sh[0]/sh[1];return el('span',pct(sh[0],sh[1]),p>=1?'full':p<.9?'low':'')}
 function kind(k){const d=document.createElement('details'),s=document.createElement('summary');s.append(el('span',k.kind,'k'),el('span',N(k.count)),cell(k.complete),cell(k.sourced));d.append(s);
- const f=el('div','','fl');k.fields.forEach(x=>{const r=el('div','','r');const l=el('span',x.label);l.append(el('span',x.col,'tag'));r.append(l,el('span',N(x.have)+' of '+N(x.of)+' ('+pct(x.have,x.of)+')'));f.append(r)});
- k.problems.forEach(p=>f.append(el('div',N(p.count)+' '+p.what+' (bad data)','pb')));if(!k.fields.length&&!k.problems.length)f.append(el('div','No fields tracked yet.','sub'));d.append(f);return d}
-function ftable(name,rows){const c=el('div','','card');c.append(el('h2',name));const w=el('div','','w');const t=document.createElement('table');t.className='ft';const th=document.createElement('thead'),tr=document.createElement('tr');['Field','Count','Complete','Sourced'].forEach(x=>tr.append(el('th',x)));th.append(tr);t.append(th);const b=document.createElement('tbody');
+ const f=el('div','','fl');if(k.lines&&k.lines.length)f.append(ttable(k.lines));k.problems.forEach(p=>f.append(el('div',N(p.count)+' '+p.what+' (bad data)','pb')));if(!(k.lines&&k.lines.length)&&!k.problems.length)f.append(el('div','No fields tracked yet.','sub'));d.append(f);return d}
+function ttable(rows){const w=el('div','','w');const t=document.createElement('table');t.className='ft';const th=document.createElement('thead'),tr=document.createElement('tr');['Field','Count','Complete','Sourced'].forEach(x=>tr.append(el('th',x)));th.append(tr);t.append(th);const b=document.createElement('tbody');
  const cl=(sh,cnt)=>{const td=document.createElement('td');if(!sh){td.className='na';td.textContent='–';return td}const p=sh[0]/sh[1];td.className=p>=1?'full':p<.9?'low':'';td.append(el('div',pct(sh[0],sh[1])),Object.assign(el('div',N(sh[0])+(sh[1]!==cnt?' of '+N(sh[1]):'')),{className:'lab'}));return td};
- rows.forEach(r=>{const x=document.createElement('tr');x.append(el('td',r.field),Object.assign(el('td',N(r.count)),{}),cl(r.complete,r.count),cl(r.sourced,r.count));b.append(x)});t.append(b);w.append(t);c.append(w);return c}
+ rows.forEach(r=>{const x=document.createElement('tr');x.append(el('td',r.field),el('td',N(r.count)),cl(r.complete,r.count),cl(r.sourced,r.count));b.append(x)});t.append(b);w.append(t);return w}
+function ftable(name,rows){const c=el('div','','card');c.append(el('h2',name),ttable(rows));return c}
 fetch('audit.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
  const f=d.fixfirst,bad=f.problems.filter(r=>r.count>0&&r.stage!=='pilot'),badP=f.problems.filter(r=>r.count>0&&r.stage==='pilot'),L=$('needlist');
  $('needh').textContent=bad.length?'Needs attention on main: '+N(bad.reduce((a,r)=>a+r.count,0))+' items in '+bad.length+(bad.length===1?' kind':' kinds')+' of bad data':'Needs attention on main: nothing';
