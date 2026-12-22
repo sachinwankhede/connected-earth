@@ -1,4 +1,5 @@
 // Test helper: answers Wikipedia photo requests with generated pictures so photo features can be checked offline.
+import { placePictureRows } from '../placepictures.mjs';
 import fs from 'node:fs';
 import zlib from 'node:zlib';
 import crypto from 'node:crypto';
@@ -20,7 +21,7 @@ function source(fixture) {
   // the species picture manifest {title: [path, page]}: the old photos/species.json, or the same from the rows of photos/species_pictures.json after the species pictures moved to species ids (#934)
   const speciesManifest = fs.existsSync(root + '/photos/species.json') ? JSON.parse(fs.readFileSync(root + '/photos/species.json', 'utf8'))
     : Object.fromEntries(speciesPictureRows(root).filter((r) => r.wiki).map((r) => [r.wiki, [r.u || '', r.page || r.wiki]]));
-  let placeManifest = JSON.parse(fs.readFileSync(root + '/photos/places/places.json', 'utf8'));
+  let placeManifest = placePictureRows(root);
   // the fixture holds only a few place pictures; every fixture place with a picture title gets an entry shaped like them, so which places lose theirs under thinPlaces (by the title's hash) does not depend on how many pictures the fixture kept
   if (fixture) { const tpl = Object.values(placeManifest)[0]; placeManifest = Object.fromEntries(places.filter((e) => e.imgwiki).map((e) => [e.id, placeManifest[e.id] || placeManifest[e.imgwiki] || tpl])); }
   const speciesTitles = new Set([...places.flatMap((e) => e.nodes.map((n) => n.wiki).filter(Boolean)), ...journeyLinks.map((c) => c.imgwiki).filter(Boolean)]);
