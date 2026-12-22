@@ -169,6 +169,14 @@ class Update(Base):
         r = self.pl.update('p1', {'storysrc': 'yes'}); self.assertEqual(r['status'], 'updated')
         import place_inputs; f = place_inputs.PlaceInputs(self.d).recs['p1']['story']['from']; self.assertEqual((f['rev'], f['at']), (4242, '2026-12-01'))
 
+    def test_a_story_source_uses_the_one_dated_wikipedia_entry_when_imgwiki_is_not_among_the_sources(self):   # #1795: 'Horshoe Lake' (typo) against the real 'Horseshoe Lake' entry
+        e = json.load(open(self.pl.path('p1'))); e.update(story='A story.', matters='Why.', imgwiki='Horshoe Lake State Park', sources=[{'title': 'Horseshoe Lake', 'url': 'https://en.wikipedia.org/wiki/Horseshoe_Lake_State_Park', 'at': '2026-12-02', 'rev': 77}])
+        json.dump(e, open(self.pl.path('p1'), 'w')); self.pl = P.Places(self.d)
+        r = self.pl.update('p1', {'storysrc': 'yes'}); self.assertEqual(r['status'], 'updated')
+        import place_inputs; f = place_inputs.PlaceInputs(self.d).recs['p1']['story']['from']; self.assertEqual((f['rev'], f['at'], f['src']), (77, '2026-12-02', 'https://en.wikipedia.org/wiki/Horseshoe_Lake_State_Park'))
+        e = json.load(open(self.pl.path('p1'))); e['sources'].append({'title': 'Other', 'url': 'https://en.wikipedia.org/wiki/Other_Page', 'at': '2026-12-03', 'rev': 78}); json.dump(e, open(self.pl.path('p1'), 'w')); self.pl = P.Places(self.d)
+        import places as PL; self.assertEqual(PL._source_read(e, 'Horshoe Lake State Park'), (None, None, None))   # two other entries: nothing is guessed
+
     def test_a_flagged_story_comes_off_with_its_record(self):
         # #1438: `dropstory` removes the story, its "why it matters" and its story record; a place with no story is unchanged
         e = json.load(open(self.pl.path('p1'))); e.update(story='A story.', matters='Why.'); json.dump(e, open(self.pl.path('p1'), 'w')); self.pl = P.Places(self.d)

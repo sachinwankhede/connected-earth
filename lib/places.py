@@ -61,13 +61,14 @@ def _improved(w, before):
     return False
 
 def _source_read(place, title):
-    """(revision, day) that `place`'s source entry for the Wikipedia article `title` records, else (None, None): the story's source is checked against the same page version (#1795)."""
+    """(article title, revision, day) that `place`'s own source entry records for the story's source page, else (None, None, None) (#1795). The entry for `title` (the place's imgwiki) is used when there is one; when the place has no entry for it (imgwiki is a guess or has a typo) but has exactly one dated Wikipedia entry, that entry is the page its research text was read from. With two or more other entries nothing is guessed. The story's source is checked against the same page version."""
     import datetime, urllib.parse
+    got = []
     for x in place.get('sources') or []:
         m = re.search(r'wikipedia\.org/wiki/([^#?]+)', x.get('url') or '')
-        if m and urllib.parse.unquote(m.group(1)).replace('_', ' ') == (title or '') and isinstance(x.get('rev'), int) and re.match(r'^\d{4}-\d{2}-\d{2}$', str(x.get('at') or '')):
-            return x['rev'], datetime.date.fromisoformat(x['at'])
-    return None, None
+        if m and isinstance(x.get('rev'), int) and re.match(r'^\d{4}-\d{2}-\d{2}$', str(x.get('at') or '')): got.append((urllib.parse.unquote(m.group(1)).replace('_', ' '), x['rev'], datetime.date.fromisoformat(x['at'])))
+    own = [g for g in got if g[0] == (title or '')] or (got if len(got) == 1 else [])
+    return own[0] if own else (None, None, None)
 
 
 class Places:
@@ -384,8 +385,8 @@ class Places:
                 import place_inputs; pi = place_inputs.PlaceInputs(self.root); pi.drop_story(pid); pi.commit()
             if storysrc:
                 import place_inputs; pi = place_inputs.PlaceInputs(self.root)
-                rev, day = _source_read(new, new.get('imgwiki'))   # the version and day the place's own source entry for that article records (#1795): a pointer, no text
-                if not pi.set_story_from(pid, new.get('imgwiki'), now=day, rev=rev): return _res('update', 'refused', pid, dry, reason='story', errors=['the place has no article to name as the source of its story'])
+                page, rev, day = _source_read(new, new.get('imgwiki'))   # the page, version and day the place's own source entry records (#1795): a pointer, no text
+                if not pi.set_story_from(pid, page or new.get('imgwiki'), now=day, rev=rev): return _res('update', 'refused', pid, dry, reason='story', errors=['the place has no article to name as the source of its story'])
                 pi.commit()
         return _res('update', 'updated', pid, dry)
 
