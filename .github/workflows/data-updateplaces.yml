@@ -12,7 +12,7 @@ permissions:
   contents: write
   pull-requests: write
   actions: write   # to start the checks on the new branch (a pull request opened with GITHUB_TOKEN does not start them)
-concurrency: data-places
+concurrency: data-places-${{ github.run_id }}   # one group per run: runs on different places go in parallel (#2012, owner 21 Dec); the old shared lane stays on data-addplaces and data-deleteplaces
 jobs:
   run:
     runs-on: ubuntu-latest
