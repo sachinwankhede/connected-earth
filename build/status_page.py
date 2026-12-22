@@ -504,8 +504,6 @@ def payload(root=ROOT):
     try: sha = subprocess.run(['git', '-C', root, 'rev-parse', '--short', 'HEAD'], capture_output=True, text=True, timeout=10).stdout.strip()
     except Exception: sha = ''
     _ff = fixfirst(root, S, rows, nodes); _bk = by_kind(_ff['stats'], _ff['problems']); _tb = field_tables(_ff['stats'], _ff['missing']); _pk = pilot_kinds(_ff['stats'], _ff['missing'], _ff['problems'])
-    for _rows, _side in ((_bk, 'main'), (_pk, 'pilot')):   # each kind row opens to its field lines, in the same count / complete / sourced format as the field tables (owner, 22 Dec)
-        for _k in _rows: _k['lines'] = [l for t in _tb[_side].values() for l in t if l['kind'] == _k['kind']]
     return {
         'builtAt': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M UTC'), 'commit': sha,
         'fixfirst': _ff,
