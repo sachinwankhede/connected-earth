@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in an appropriate tone for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "East Fork State Park is a public recreation area located in Clermont County, Ohio, in the United States. It covers 4,870 acres around the East Fork of the Little Miami River and features William H. Harsha Lake, a 2,107-acre reservoir created in 1978.",
+ "matters": "The park maintains the 33-mile Steve Newman World-Walker perimeter trail and offers camping, hiking, swimming, and boating opportunities. Its lake contains fish such as largemouth bass, smallmouth bass, and bluegill.",
+ "id": "oheastfork",
+ "name": "East Fork State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1656,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 1693,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1656
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T04:33:31+00:00"
+}

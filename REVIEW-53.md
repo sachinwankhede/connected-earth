@@ -1,92 +1,92 @@
 # REVIEW-53.md
 
-## Cape Lookout National Seashore (`uscapelookoutnationalsea`)
+## Nathan Bedford Forrest State Park (`tnnathanbedfordfor`)
 
-**Story** (37 words): Cape Lookout National Seashore preserves a 56-mile long section of the Southern Outer Banks of North Carolina, United States. Three undeveloped barrier islands make up the seashore, which includes Shackleford's wild horses and the Cape Lookout Lighthouse.
+**Story** (52 words): Nathan Bedford Forrest State Park is situated on the western shore of the Kentucky Lake impoundment of the Tennessee River in Benton County, Tennessee, in the southeastern United States. Established in 1929, the park consists of 2,587 acres. It features Pilot Knob, which is one of the highest points in West Tennessee.
 
-**Why it matters** (28 words): The seashore was designated the Carolinian-South Atlantic Biosphere Reserve on June 16, 1986. It is authorized as a national seashore and named a North Carolina Natural Heritage Area.
+**Why it matters** (26 words): The park encompasses part of Forrest's operational area during the 1864 Battle of Johnsonville and protects features like Pilot Knob alongside the Tennessee River Folklife Center.
 
-## Cedar Breaks National Monument (`uscedarbreaksnationalmon`)
+## Norris Dam State Park (`tnnorrisdam`)
 
-**Story** (48 words): Cedar Breaks National Monument is a natural amphitheater located in Utah, USA, near Cedar City. Established in 1933, the monument stretches across 3 miles with a depth of over 2,000 feet. It features high-altitude forests, subalpine meadows, and bristlecone pines that can be more than 1600 years old.
+**Story** (45 words): Norris Dam State Park consists of 4,038 acres in Anderson County and Campbell County, Tennessee, in the southeastern United States. The park is situated along the shores of Norris Lake, an impoundment of the Clinch River created by the completion of Norris Dam in 1936.
 
-**Why it matters** (32 words): The monument area forms the headwaters of Mammoth Creek, a tributary of the Sevier River. It covers the west side of the Markagunt Plateau, sharing geological connections with nearby Zion National Park.
+**Why it matters** (31 words): Most of the park is coated by an Appalachian oak-pine forest within the Appalachian Ridge-and-Valley Range. Other protected areas nearby include Chuck Swan State Forest and Cove Creek Wildlife Management Area.
 
-## Chattahoochee River National Recreation Area (`uschattahoocheerivernati`)
+## Panther Creek State Park (`tnpanthercreek`)
 
-**Story** (47 words): Chattahoochee River National Recreation Area preserves a series of sites between Atlanta and Lake Sidney Lanier along the Chattahoochee River in Georgia, U.S. Established on August 15, 1978, by President Jimmy Carter, the 48-mile stretch of the river affords public recreation opportunities and access to historic sites.
+**Story** (31 words): Panther Creek State Park is a state park in Morristown, Tennessee, United States. It has an area of approximately 1,444 acres and is located prominently on the shore of Cherokee Lake.
 
-**Why it matters** (26 words): The Chattahoochee River is one of Georgia's premier trout streams and was designated as the Chattahoochee River Water Trail to increase access to water-based outdoor recreation.
+**Why it matters** (16 words): The park offers a variety of recreational activities and features over 30 miles of hiking trails.
 
-## Chickasaw National Recreation Area (`uschickasawnationalrecre`)
+## Pickett (`tnpickett`)
 
-**Story** (40 words): Chickasaw National Recreation Area is located in south-central Oklahoma in the foothills of the Arbuckle Mountains near Sulphur in Murray County. It covers 9,888.83 acres, with water covering 2,409 acres. The park preserves partially forested hills, springs, streams, and lakes.
+**Story** (23 words): Pickett is located in Tennessee, USA. Species recorded within about 2.2 km of the park location include black bear, white-tailed deer, and deermouse.
 
-**Why it matters** (22 words): The park preserves natural fresh and mineral springs that were originally protected to prevent developers from turning them into a private resort.
+**Why it matters** (13 words): The location shelters various species recorded in GBIF, contributing to the local ecosystem.
 
-## Chiricahua National Monument (`uschiricahuanationalmonu`)
+## Pickwick Landing State Park (`tnpickwicklanding`)
 
-**Story** (44 words): Chiricahua National Park is located in the Chiricahua Mountains of southeastern Arizona. Originally established as Chiricahua National Monument on April 18, 1924, it preserves extensive hoodoos, balancing rocks, and the Faraway Ranch. Just over 85% of the park is protected as the Chiricahua Wilderness.
+**Story** (41 words): Pickwick Landing State Park is a state park located in Hardin County, Tennessee, in the southeastern United States. It sits around the Pickwick Lake impoundment of the Tennessee River. Created in 1969, the park is named for a nineteenth-century riverboat stop.
 
-**Why it matters** (36 words): The park preserves the remains of an immense volcanic eruption that shook the region about 27 million years ago. It protects towering rock spires and balanced rocks while featuring ecosystems of meadows, forests, and rock formations.
+**Why it matters** (20 words): The park was formed when the State of Tennessee purchased the town of Pickwick Village from the Tennessee Valley Authority.
 
-## Colorado National Monument (`uscoloradonationalmonume`)
+## Pinson Mounds (`tnpinsonmounds`)
 
-**Story** (31 words): Colorado National Monument is a National Park Service unit near Grand Junction, Colorado, covering 20,500 acres. Sheer-walled canyons cut deep into sandstone and granite-gneiss-schist rock formations in this high desert area.
+**Story** (29 words): The Pinson Mounds are located in Tennessee, USA, in Madison County. This prehistoric Native American complex includes mounds and an earthen geometric enclosure built during the Middle Woodland period.
 
-**Why it matters** (24 words): The park sits on a large area of high desert in Western Colorado and hosts a wide range of wildlife, including desert bighorn sheep.
+**Why it matters** (23 words): The complex is part of Pinson Mounds State Archaeological Park and is the largest group of Middle Woodland mounds in the United States.
 
-## Craters of the Moon National Monument (`uscratersofthemoonnation`)
+## Reelfoot National Wildlife Refuge (`tnreelfoot`)
 
-**Story** (41 words): Craters of the Moon National Monument and Preserve is located in central Idaho in the USA. It features three major lava fields and about 400 square miles of sagebrush steppe grasslands. The area includes volcanic cones, lava tubes, and basaltic lava.
+**Story** (34 words): Reelfoot National Wildlife Refuge covers 10,428 acres in Northwest Tennessee and Western Kentucky, consisting primarily of a buffer zone around Reelfoot Lake. Established in 1941, it formed after the New Madrid earthquakes of 1811-1812.
 
-**Why it matters** (32 words): The monument is part of the Snake River Plain volcanic province and the Lava Beds of Idaho. It belongs to a landscape where older lava fields support drought-resistant plants such as sagebrush.
+**Why it matters** (28 words): It is one of the Mississippi River Basin's richest locations for waterfowl, aquatic life, and other wildlife, and uses stricter conservation practices on agricultural land to lessen siltation.
 
-## Cumberland Island National Seashore (`uscumberlandislandnation`)
+## South Cumberland State Park (`tnsouthcumberland`)
 
-**Story** (36 words): Cumberland Island National Seashore preserves most of Cumberland Island in Camden County, Georgia, the largest of Georgia's Golden Isles. The seashore features beaches and dunes, marshes, and freshwater lakes. It includes the 9,886-acre Cumberland Island Wilderness.
+**Story** (34 words): South Cumberland State Park is a state park located in Tennessee, USA, on the Cumberland Plateau. Established in 1978, the park contains 12,166 acres and features over a dozen large waterfalls, including Foster Falls.
 
-**Why it matters** (29 words): The park contains at least 23 distinct ecological communities, making it the largest and most biodiverse of Georgia's barrier islands with a dense diversity of coastal flora and fauna.
+**Why it matters** (20 words): The park protects a series of unique ecosystems on the escarpments and in the ravines of the Southern Cumberland Plateau.
 
-## Delaware Water Gap National Recreation Area (`usdelawarewatergapnation`)
+## Tims Ford State Park (`tntimsford`)
 
-**Story** (49 words): The Delaware Water Gap National Recreation Area is a 70,000-acre national recreation area administered by the National Park Service in northwest New Jersey and northeast Pennsylvania. It features the Delaware Water Gap, a mountain pass where the river cuts between Blue Mountain and Kittatinny Mountain, and includes numerous waterfalls.
+**Story** (39 words): Tims Ford State Park is situated in Tennessee, USA, in Franklin County on the north shore of Tims Ford Lake. Opened in 1978, the state park covers 3,546 acres and features steep terrain located in the Highland Rim province.
 
-**Why it matters** (26 words): The park includes Worthington State Forest and a section of the long-distance Appalachian Trail, and preserves historical sites from early Dutch settlement and the Minisink region.
+**Why it matters** (20 words): The park takes its name from Tims Ford Lake, which was formed by a hydroelectric dam over the Elk River.
 
-## Devils Tower National Monument (`usdevilstowernationalmon`)
+## Bastrop State Park (`txbastrop`)
 
-**Story** (43 words): Devils Tower National Monument is located in northeastern Wyoming, USA, and covers an area of 1,347 acres. Established in 1906, it was the first United States national monument. The massive igneous rock formation rises above the Belle Fourche River in the Black Hills.
+**Story** (33 words): Bastrop State Park is a state park located in Bastrop County, Texas, United States. Established in 1933, it covers 2,054 acres and is notable for its stands of loblolly pines and historic buildings.
 
-**Why it matters** (28 words): The monument protects a unique geological feature surrounded by sedimentary rocks and forests that serve as a habitat for various plants and animals like mule deer and pronghorn.
+**Why it matters** (23 words): The park preserves stands of loblolly pines and is a certified site of the El Camino Real de los Tejas National Historic Trail.
 
-## Dinosaur National Monument (`usdinosaurnationalmonume`)
+## Big Bend Ranch State Park (`txbigbendranch`)
 
-**Story** (42 words): Dinosaur National Monument covers 210,844 acres in Colorado and Utah, encompassing the river canyons of the Green and Yampa. It was proclaimed a national monument in 1915 to protect its famous Dinosaur Quarry and contains over 800 paleontological sites with dinosaur fossils.
+**Story** (58 words): Big Bend Ranch State Park is located on the Rio Grande in Brewster and Presidio counties, Texas, United States. It is a 311,000-acre state park and the largest state park in Texas, offering a rugged, remote, and scenic wilderness. The area contains Native American rock art sites with a history of indigenous presence dating back thousands of years.
 
-**Why it matters** (27 words): The park preserves a wealth of natural history, including rock layers from the Jurassic Period containing ancient animal remains and sites used by the prehistoric Fremont culture.
+**Why it matters** (26 words): The park shares the Chihuahuan Desert ecosystem with adjacent Big Bend National Park and contains most of the existing populations of the federally threatened Hinckley oak.
 
-## Effigy Mounds National Monument (`useffigymoundsnationalmo`)
+## Brazos Bend State Park (`txbrazosbend`)
 
-**Story** (32 words): Effigy Mounds National Monument covers 2,526 acres in northeastern Iowa. It preserves more than 200 prehistoric mounds built by pre-Columbian Mound Builder cultures. Some of these effigy mounds are shaped like animals.
+**Story** (42 words): Brazos Bend State Park is a 4,897-acre state park located along the Brazos River in Texas, United States. Opened in 1984, the park contains coastal prairie, bottomland forest, and wetlands. It is home to wildlife including a large population of American alligator.
 
-**Why it matters** (28 words): The monument is located in the Driftless Area, a region that escaped glaciation during the last ice age. It is adjacent to several wildlife refuges and state forests.
+**Why it matters** (27 words): The park's recreational opportunities revolve around enjoyment of its diverse ecosystems and species. It is located along the northern vanguard areas of the Central Flyway migratory route.
 
-## El Malpais National Monument (`uselmalpaisnationalmonum`)
+## Caprock Canyons State Park and Trailway (`txcaprockcanyons`)
 
-**Story** (42 words): El Malpais National Monument is located in western New Mexico, in the Southwestern United States. It became a National Monument in 1987. The park features an extremely barren and dramatic volcanic field with lava flows, cinder cones, lava tubes, and ice caves.
+**Story** (49 words): Caprock Canyons State Park and Trailway covers 17,500 acres along the eastern edge of the Llano Estacado in Briscoe County, Texas, United States. Opened in 1982, the state park features badlands, a rail trail, and the Clarity Railroad Tunnel, which is occupied by a colony of Mexican free-tailed bats.
 
-**Why it matters** (36 words): The lava flows and associated lava-tubes provide a unique and critical roosting habitat for bats. These underground structures offer stable temperatures, protection, and proximity to limited water resources, making them essential hibernacula for diverse bat species.
+**Why it matters** (31 words): The park shelters the official State Bison Herd of Texas, which was designated by the Texas Legislature and has minimal cattle introgression. Black-tailed prairie dogs were also reintroduced to the area.
 
-## Florissant Fossil Beds National Monument (`usflorissantfossilbedsna`)
+## Choke Canyon State Park (`txchokecanyon`)
 
-**Story** (42 words): Florissant Fossil Beds National Monument is located in Colorado, USA. Established in 1969, the monument preserves a 34 million year old Eocene lake environment. It features an estimated 30 preserved redwood stumps that are among the largest petrified stumps in the world.
+**Story** (44 words): Choke Canyon State Park is a state park near Three Rivers, Texas, United States. It is composed of two units located on Choke Canyon Reservoir. The park features an array of wildlife, including a significant population of American alligator, white-tailed deer, and collared peccary.
 
-**Why it matters** (24 words): The site matters because it protects paper shales holding exceptionally preserved insect and plant fossils, offering a detailed record of ancient geology and history.
+**Why it matters** (20 words): The park is a premier birding destination, often visited for sightings of crested caracara, bald eagle, and various bird species.
 
-## Fort Pulaski National Monument (`usfortpulaskinationalmon`)
+## Colorado Bend State Park (`txcoloradobend`)
 
-**Story** (43 words): Fort Pulaski National Monument is located on Cockspur Island between Savannah and Tybee Island, Georgia. President Calvin Coolidge declared Fort Pulaski a National Monument on October 15, 1924, and the site includes most of Cockspur Island and all of the adjacent McQueens Island.
+**Story** (52 words): Colorado Bend State Park is a state park on the Colorado River mostly in San Saba County, Texas, United States. The land was purchased in 1984 and opened in 1987. It features a travertine creek, a large waterfall with caves, spring-fed swimming holes, and karst features typical of the Texas Hill Country.
 
-**Why it matters** (31 words): The national monument preserves Fort Pulaski, where the Union Army successfully tested rifled cannons in 1862, rendering brick fortifications obsolete. It was also made a final destination on the Underground Railroad.
+**Why it matters** (23 words): The park shelters over 150 species of birds, including the endangered golden-cheeked warbler. The endemic, near-threatened Guadalupe bass also lives in the river.
 

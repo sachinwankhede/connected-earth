@@ -1,0 +1,21 @@
+{
+ "story": "Henry Horton State Park is a state park located near Chapel Hill, Tennessee, on the Duck River. Covering approximately 1000 acres, it was constructed in the 1960s on the estate of the former Governor of Tennessee Henry Horton. The park offers outdoor recreational activities and features four hiking trails.",
+ "matters": "The park includes hiking trails that traverse habitats ranging from oak-hickory forest to cedar glades. It also features trails that follow the Duck River among second growth woods.",
+ "id": "tnhenryhorton",
+ "name": "Henry Horton State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2301,
+  "candidatesTokenCount": 109,
+  "totalTokenCount": 2410,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2301
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T04:21:59+00:00"
+}

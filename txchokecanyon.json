@@ -1,0 +1,21 @@
+{
+ "story": "Choke Canyon State Park is a state park near Three Rivers, Texas, United States. It is composed of two units located on Choke Canyon Reservoir. The park features an array of wildlife, including a significant population of American alligator, white-tailed deer, and collared peccary.",
+ "matters": "The park is a premier birding destination, often visited for sightings of crested caracara, bald eagle, and various bird species.",
+ "id": "txchokecanyon",
+ "name": "Choke Canyon State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2412,
+  "candidatesTokenCount": 94,
+  "totalTokenCount": 2506,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2412
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T04:28:30+00:00"
+}

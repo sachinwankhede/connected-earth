@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-965 accepted by the checks, 86 rejected. Nothing here is in a place file yet. Read one page at a time:
+989 accepted by the checks, 87 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to Frank Jackson State Park
 - [REVIEW-02.md](REVIEW-02.md): Gulf State Park to Crater of Diamonds State Park
@@ -53,18 +53,19 @@
 - [REVIEW-49.md](REVIEW-49.md): Ohiopyle State Park to Fisherman's
 - [REVIEW-50.md](REVIEW-50.md): John L. Curran Fishing Area to Hamilton Branch State Park
 - [REVIEW-51.md](REVIEW-51.md): Hickory Knob State Resort Park to Custer State Park
-- [REVIEW-52.md](REVIEW-52.md): Hartford Beach State Park to Cape Hatteras National Seashore
-- [REVIEW-53.md](REVIEW-53.md): Cape Lookout National Seashore to Fort Pulaski National Monument
-- [REVIEW-54.md](REVIEW-54.md): Fredericksburg and Spot. National Military Park to Pictured Rocks National Lakeshore
-- [REVIEW-55.md](REVIEW-55.md): Point Reyes National Seashore to Iguazú National Park
-- [REVIEW-56.md](REVIEW-56.md): Swiss Alps Jungfrau-Aletsch to Sian Ka'an Biosphere Reserve
-- [REVIEW-57.md](REVIEW-57.md): Central Sikhote-Alin to Band-e Amir National Park
-- [REVIEW-58.md](REVIEW-58.md): Karavasta Lagoon (Divjaka-Karavasta National Park) to Troodos Mountains
-- [REVIEW-59.md](REVIEW-59.md): Sumava National Park to Vikos-Aoös National Park
-- [REVIEW-60.md](REVIEW-60.md): Northeast Greenland National Park to Kerguelen Islands (French Southern Lands reserve)
-- [REVIEW-61.md](REVIEW-61.md): Sharr Mountains National Park to Indio Maiz Biological Reserve
-- [REVIEW-62.md](REVIEW-62.md): Cross River National Park to Triglav National Park
-- [REVIEW-63.md](REVIEW-63.md): Marovo Lagoon to Cairngorms National Park
-- [REVIEW-64.md](REVIEW-64.md): Cabo Polonio National Park to Allegheny National Forest
-- [REVIEW-65.md](REVIEW-65.md): Narragansett Bay and Block Island to South Luangwa National Park
-- [REVIEW-rejected.md](REVIEW-rejected.md): 86 drafts the checks refused
+- [REVIEW-52.md](REVIEW-52.md): Hartford Beach State Park to Natchez Trace State Park
+- [REVIEW-53.md](REVIEW-53.md): Nathan Bedford Forrest State Park to Colorado Bend State Park
+- [REVIEW-54.md](REVIEW-54.md): Cooper Lake State Park - South Sulphur Unit to Colorado National Monument
+- [REVIEW-55.md](REVIEW-55.md): Craters of the Moon National Monument to John Day Fossil Beds National Monument
+- [REVIEW-56.md](REVIEW-56.md): Katahdin Woods and Waters National Monument to Tonto National Monument
+- [REVIEW-57.md](REVIEW-57.md): Tule Springs Fossil Beds National Monument to Monarch Butterfly Biosphere Reserve
+- [REVIEW-58.md](REVIEW-58.md): Nahanni National Park Reserve to Eduardo Avaroa Andean Fauna National Reserve
+- [REVIEW-59.md](REVIEW-59.md): Península Valdés to Hautes Fagnes (High Fens)
+- [REVIEW-60.md](REVIEW-60.md): Pendjari National Park to Dahlak Archipelago
+- [REVIEW-61.md](REVIEW-61.md): Soomaa National Park to Río Plátano Biosphere Reserve
+- [REVIEW-62.md](REVIEW-62.md): Hyrcanian Forests to Al Shouf Cedar Nature Reserve
+- [REVIEW-63.md](REVIEW-63.md): Sehlabathebe National Park to Peneda-Gerês National Park
+- [REVIEW-64.md](REVIEW-64.md): El Yunque National Forest to Syrian Steppe and Palmyra
+- [REVIEW-65.md](REVIEW-65.md): Yushan National Park to Okefenokee National Wildlife Refuge
+- [REVIEW-66.md](REVIEW-66.md): Loess Hills to South Luangwa National Park
+- [REVIEW-rejected.md](REVIEW-rejected.md): 87 drafts the checks refused

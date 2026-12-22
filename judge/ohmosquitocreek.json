@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the location and species data provided in the source text.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Mosquito Creek State Park is located in Ohio, USA. It is home to many recorded species including the Canada goose, Mallard, and White-tailed deer.",
+ "matters": "The park provides a habitat for various wildlife species such as the North American beaver and the Fox squirrel.",
+ "id": "ohmosquitocreek",
+ "name": "Mosquito Creek State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2352,
+  "candidatesTokenCount": 31,
+  "totalTokenCount": 2383,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2352
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T04:35:37+00:00"
+}

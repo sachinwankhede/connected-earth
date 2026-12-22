@@ -1,0 +1,21 @@
+{
+ "story": "Reelfoot National Wildlife Refuge covers 10,428 acres in Northwest Tennessee and Western Kentucky, consisting primarily of a buffer zone around Reelfoot Lake. Established in 1941, it formed after the New Madrid earthquakes of 1811-1812.",
+ "matters": "It is one of the Mississippi River Basin's richest locations for waterfowl, aquatic life, and other wildlife, and uses stricter conservation practices on agricultural land to lessen siltation.",
+ "id": "tnreelfoot",
+ "name": "Reelfoot National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3439,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 3545,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3439
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T04:25:56+00:00"
+}

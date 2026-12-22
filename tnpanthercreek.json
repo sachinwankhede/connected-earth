@@ -1,0 +1,21 @@
+{
+ "story": "Panther Creek State Park is a state park in Morristown, Tennessee, United States. It has an area of approximately 1,444 acres and is located prominently on the shore of Cherokee Lake.",
+ "matters": "The park offers a variety of recreational activities and features over 30 miles of hiking trails.",
+ "id": "tnpanthercreek",
+ "name": "Panther Creek State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2164,
+  "candidatesTokenCount": 71,
+  "totalTokenCount": 2235,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2164
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T04:24:18+00:00"
+}

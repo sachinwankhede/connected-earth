@@ -1,0 +1,21 @@
+{
+ "story": "Cooper Lake State Park - South Sulphur Unit is located in Texas, USA. It is home to animals such as the White-tailed deer, North American beaver, and Eastern gray squirrel.",
+ "matters": "Wildlife at the park interact in food webs, where species like the White-tailed deer eat Water Oak and animals such as the Eastern gray squirrel eat Poison Ivy.",
+ "id": "txcooperlakestatep",
+ "name": "Cooper Lake State Park - South Sulphur Unit",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2700,
+  "candidatesTokenCount": 86,
+  "totalTokenCount": 2786,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2700
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T04:29:08+00:00"
+}

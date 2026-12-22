@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-566 passed, 97 flagged. Read only these; the judge flags or passes and never edits.
+590 passed, 98 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -971,4 +971,14 @@ Judge: The claim about the park's size ranking is not supported by the provided 
 Story: Harriman State Park is a 48,556-acre state park in the U.S. state of New York, located in Rockland and Orange counties 30 miles north of New York City. It is the state's second largest state park and features 31 lakes, multiple streams, a public camping area, and great vistas.
 
 Why: The park lies within the Northeastern coastal forests ecoregion and its over 200 miles of trails are a haven for hikers.
+
+## Robert Moses State Park (`nyrobertmoses`)
+
+Problems: Established in 1908, it is the oldest state park on Long Island
+
+Judge: The source text states the park was established as Fire Island State Park in 1908, but it does not support the claim that it is the oldest state park on Long Island. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Robert Moses State Park is a state park in southern Suffolk County, New York, covering 875 acres on the western end of Fire Island. Established in 1908, it is the oldest state park on Long Island and is known for its five miles of beaches on the Atlantic Ocean.
+
+Why: The park facilitates access to the Fire Island National Seashore immediately to the east and is set among native trees and beach vegetation where animals like the white-tailed deer live.
 

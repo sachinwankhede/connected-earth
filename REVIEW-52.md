@@ -54,39 +54,39 @@
 
 **Why it matters** (17 words): Most of the park is coated in a second-growth hardwood forest typical of the Eastern Highland Rim.
 
-## Agate Fossil Beds National Monument (`usagatefossilbedsnationa`)
+## Fort Pillow State Historic Park (`tnfortpillow`)
 
-**Story** (35 words): Agate Fossil Beds National Monument is a U.S. National Monument near Harrison, Nebraska, featuring a valley of the Niobrara River. Authorized on June 5, 1965, and established on June 14, 1997, it preserves grass-covered plains.
+**Story** (46 words): Fort Pillow State Historic Park is located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre park preserves the American Civil War site of the Battle of Fort Pillow and features historic earthworks, a museum, and interpretive sites.
 
-**Why it matters** (20 words): The site is best known for a large number of well-preserved Miocene fossils found on Carnegie Hill and University Hill.
+**Why it matters** (30 words): The site is rich in historic and archaeological significance, preserving the earthworks of a fort built in 1861 that controlled traffic on the Mississippi River during the American Civil War.
 
-## Assateague Island National Seashore (`usassateagueislandnation`)
+## Frozen Head State Park (`tnfrozenhead`)
 
-**Story** (48 words): Assateague Island National Seashore is located on the East Coast along the Atlantic Ocean in Maryland and Virginia. It encompasses a 37-mile-long barrier island and 41,346 acres of land and water. The island is shaped by stormy seas and gentle winds along the coast of the Delmarva Peninsula.
+**Story** (36 words): Frozen Head State Park and Natural Area is located in Morgan County, Tennessee, in the southeastern United States. The park consists of approximately 24,000 acres, and its namesake mountain is the highest peak at 3,324 feet.
 
-**Why it matters** (37 words): Assateague Island is the largest natural barrier island ecosystem in the Middle Atlantic states region that remains predominantly unaffected by human development. The park aims to preserve and protect unique coastal resources and the natural ecosystem conditions.
+**Why it matters** (28 words): The park allows a mature forest habitat to develop, featuring a mixed mesophytic forest in the lower elevations that gives way to an oak forest along mountain slopes.
 
-## Bandelier National Monument (`usbandeliernationalmonum`)
+## Henry Horton State Park (`tnhenryhorton`)
 
-**Story** (34 words): Bandelier National Monument covers 33,677 acres in New Mexico, USA, near Los Alamos. The monument preserves the homes and territory of the Ancestral Puebloans and features deep canyons, mesas, and over 70% wilderness area.
+**Story** (49 words): Henry Horton State Park is a state park located near Chapel Hill, Tennessee, on the Duck River. Covering approximately 1000 acres, it was constructed in the 1960s on the estate of the former Governor of Tennessee Henry Horton. The park offers outdoor recreational activities and features four hiking trails.
 
-**Why it matters** (22 words): The monument protects a diverse and scenic landscape with a wide range of life zones and wildlife habitats, including the Jemez Mountains.
+**Why it matters** (28 words): The park includes hiking trails that traverse habitats ranging from oak-hickory forest to cedar glades. It also features trails that follow the Duck River among second growth woods.
 
-## Bighorn Canyon National Recreation Area (`usbighorncanyonnationalr`)
+## Long Hunter State Park (`tnlonghunter`)
 
-**Story** (42 words): Bighorn Canyon National Recreation Area spans 120,296.22 acres, straddling the border between Wyoming and Montana. Established on October 15, 1966, the area features Bighorn Lake, which extends 71 miles through Wyoming and Montana, with 55 miles lying within the national recreation area.
+**Story** (45 words): Long Hunter State Park is a state park located in Davidson County and Rutherford County, Tennessee, in the southeastern United States. It consists of approximately 2,600 acres and is mostly situated along the eastern shores of Percy Priest Lake. The park officially opened in 1978.
 
-**Why it matters** (31 words): Nearly one-quarter of the Pryor Mountains Wild Horse Range lies within the Bighorn Canyon National Recreation Area. About one third of the park unit is located on the Crow Indian Reservation.
+**Why it matters** (39 words): Native Americans were hunting in the Stones River Basin as early as 12,000 years ago, as evidenced by flint tools found on the grounds of Long Hunter State Park. The park also manages Sellars Farm, a state archaeological area.
 
-## Canaveral National Seashore (`uscanaveralnationalseash`)
+## Montgomery Bell State Park (`tnmontgomerybell`)
 
-**Story** (41 words): Canaveral National Seashore is located on a barrier island between New Smyrna Beach and Titusville, Florida, in Volusia and Brevard Counties. Created on January 3, 1975, the park occupies 57,662 acres and features 24 miles of beaches, dunes, and mangrove wetlands.
+**Story** (30 words): Montgomery Bell State Park is a Tennessee state park in Burns, Tennessee, United States. The park covers 3,782 acres and is known as the birthplace of the Cumberland Presbyterian Church.
 
-**Why it matters** (29 words): The park is home to more than 1,000 plant species and 310 bird species. It also represents the longest expanse of undeveloped land along the East Coast of Florida.
+**Why it matters** (25 words): The entire course is heavily wooded and features an abundance of wildlife. Common game fish in the lakes include crappie, channel catfish, bluegill and shellcracker.
 
-## Cape Hatteras National Seashore (`uscapehatterasnationalse`)
+## Natchez Trace State Park (`tnnatcheztrace`)
 
-**Story** (42 words): Cape Hatteras National Seashore is the first national seashore, stretching over 70 miles of barrier islands from Bodie Island to Ocracoke Island in North Carolina. Congress authorized the park on August 17, 1937, and it was officially established on January 12, 1953.
+**Story** (44 words): Natchez Trace State Park is a state park located in western Tennessee, in the United States. It covers more than 48,000 acres and was named for the historic Natchez Trace woodland path. The area includes several wilderness trails, camping, horseback riding, and waterfront activities.
 
-**Why it matters** (28 words): The islands provide a variety of habitats and serve as a valuable wintering area for migrating waterfowl. The beaches also provide nesting grounds for shorebirds and sea turtles.
+**Why it matters** (31 words): The park was built during the New Deal on land bought from residents who could no longer farm the land due to erosion. Along with woodlands, the land included four lakes.
 

@@ -1,0 +1,21 @@
+{
+ "story": "Frozen Head State Park and Natural Area is located in Morgan County, Tennessee, in the southeastern United States. The park consists of approximately 24,000 acres, and its namesake mountain is the highest peak at 3,324 feet.",
+ "matters": "The park allows a mature forest habitat to develop, featuring a mixed mesophytic forest in the lower elevations that gives way to an oak forest along mountain slopes.",
+ "id": "tnfrozenhead",
+ "name": "Frozen Head State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3371,
+  "candidatesTokenCount": 93,
+  "totalTokenCount": 3464,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3371
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T04:21:08+00:00"
+}

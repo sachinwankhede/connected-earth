@@ -462,6 +462,12 @@ Story: Cocumcussoc is located in Rhode Island, USA. It is a park location.
 
 Why: It hosts species such as the Northern Cardinal, Song Sparrow, and Eastern gray squirrel.
 
+## Radnor Lake State Natural Area (`tnradnorlake`) - story has 63 words (limit 60)
+
+Story: Radnor Lake State Natural Area is a state natural area and state park in Oak Hill, Tennessee within Nashville. Created in 1914 by the Louisville and Nashville Railroad Company, the 1,368 acres nature preserve features unpaved trails surrounding the lake. Visitors enjoy wildlife native to Middle Tennessee, including river otters, beavers, mink, muskrat, wild turkey, bald eagle, bobcat, coyote, and the white-tailed deer.
+
+Why: The site was declared a wildlife sanctuary in 1923 at the request of the Tennessee Ornithological Society, and it became the state's first natural area in 1973 after the state purchased the property.
+
 ## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`) - story has 70 words (limit 60)
 
 Story: Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in southernmost Haida Gwaii, 130 kilometres off the mainland of British Columbia, Canada. It protects an archipelago of 138 islands, with close to 90% of the land being forested. The area ranges from deep fjords to rugged mountains and is cooperatively managed by the Council of the Haida Nation and the Government of Canada.

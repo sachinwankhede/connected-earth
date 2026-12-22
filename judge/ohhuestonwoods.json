@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in an appropriate tone for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Hueston Woods State Park is a state park located in Ohio, USA, covering nearly 3,000 acres. It features a beech-maple climax forest and a man-made lake called Acton Lake. Mammals such as beaver, white-tail deer, and bobcats call the park home.",
+ "matters": "The park's beech-maple climax forest has been designated a National Natural Landmark. The limestone and shale bedrock provides evidence of an ancient shallow sea that once covered Ohio.",
+ "id": "ohhuestonwoods",
+ "name": "Hueston Woods State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2137,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2183,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2137
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T04:34:34+00:00"
+}

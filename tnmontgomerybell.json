@@ -1,0 +1,21 @@
+{
+ "story": "Montgomery Bell State Park is a Tennessee state park in Burns, Tennessee, United States. The park covers 3,782 acres and is known as the birthplace of the Cumberland Presbyterian Church.",
+ "matters": "The entire course is heavily wooded and features an abundance of wildlife. Common game fish in the lakes include crappie, channel catfish, bluegill and shellcracker.",
+ "id": "tnmontgomerybell",
+ "name": "Montgomery Bell State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 6496,
+  "candidatesTokenCount": 82,
+  "totalTokenCount": 6578,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6496
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T04:22:32+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Pickett is located in Tennessee, USA. Species recorded within about 2.2 km of the park location include black bear, white-tailed deer, and deermouse.",
+ "matters": "The location shelters various species recorded in GBIF, contributing to the local ecosystem.",
+ "id": "tnpickett",
+ "name": "Pickett",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2298,
+  "candidatesTokenCount": 68,
+  "totalTokenCount": 2366,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2298
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T04:24:38+00:00"
+}

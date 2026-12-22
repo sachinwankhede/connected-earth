@@ -1,0 +1,21 @@
+{
+ "story": "Colorado Bend State Park is a state park on the Colorado River mostly in San Saba County, Texas, United States. The land was purchased in 1984 and opened in 1987. It features a travertine creek, a large waterfall with caves, spring-fed swimming holes, and karst features typical of the Texas Hill Country.",
+ "matters": "The park shelters over 150 species of birds, including the endangered golden-cheeked warbler. The endemic, near-threatened Guadalupe bass also lives in the river.",
+ "id": "txcoloradobend",
+ "name": "Colorado Bend State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2794,
+  "candidatesTokenCount": 117,
+  "totalTokenCount": 2911,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2794
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T04:28:47+00:00"
+}

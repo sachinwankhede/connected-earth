@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the Wikipedia source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Salt Fork State Park is the largest state park in Ohio, USA, encompassing 17,229 acres of land and 2,952 acres of water. Located six miles north of Lore City in Guernsey County, the public recreation area features the Kennedy Stone House, which is listed on the National Register of Historic Places.",
+ "matters": "The park is managed by the Ohio Department of Natural Resources Division of Parks and Watercraft. It provides a nature center, trails, fishing, and habitats for local wildlife.",
+ "id": "ohsaltfork",
+ "name": "Salt Fork State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1435,
+  "candidatesTokenCount": 39,
+  "totalTokenCount": 1474,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1435
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T04:36:08+00:00"
+}

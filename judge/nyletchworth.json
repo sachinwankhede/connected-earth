@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Letchworth State Park is a 14,427-acre New York State Park located in Livingston and Wyoming Counties in western Upstate New York. The park is roughly 17 miles long, following the course of the Genesee River as it flows north through a deep gorge and over several large waterfalls.",
+ "matters": "The park features three large waterfalls on the Genesee River and as many as 50 waterfalls found on tributaries that flow into it. The bedrock exposed in the gorge is Devonian in age and holds many marine fossils.",
+ "id": "nyletchworth",
+ "name": "Letchworth State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3903,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3948,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3903
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T04:30:59+00:00"
+}

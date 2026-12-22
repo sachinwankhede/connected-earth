@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Stonelick State Park is located in Wayne Township, Clermont County, Ohio, United States. The state park covers 1,058 acres of land and 200 acres of water. The land for the park was acquired in 1948, and a dam was completed in 1950.",
+ "matters": "The lake was dredged in the 1990s to restore the contamination levels of the lake to those that are safe for wildlife and swimming.",
+ "id": "ohstonelick",
+ "name": "Stonelick State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1724,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1769,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1724
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T04:36:39+00:00"
+}

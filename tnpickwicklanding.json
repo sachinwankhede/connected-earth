@@ -1,0 +1,21 @@
+{
+ "story": "Pickwick Landing State Park is a state park located in Hardin County, Tennessee, in the southeastern United States. It sits around the Pickwick Lake impoundment of the Tennessee River. Created in 1969, the park is named for a nineteenth-century riverboat stop.",
+ "matters": "The park was formed when the State of Tennessee purchased the town of Pickwick Village from the Tennessee Valley Authority.",
+ "id": "tnpickwicklanding",
+ "name": "Pickwick Landing State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1691,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 1788,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1691
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T04:24:59+00:00"
+}

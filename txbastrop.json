@@ -1,0 +1,21 @@
+{
+ "story": "Bastrop State Park is a state park located in Bastrop County, Texas, United States. Established in 1933, it covers 2,054 acres and is notable for its stands of loblolly pines and historic buildings.",
+ "matters": "The park preserves stands of loblolly pines and is a certified site of the El Camino Real de los Tejas National Historic Trail.",
+ "id": "txbastrop",
+ "name": "Bastrop State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3702,
+  "candidatesTokenCount": 94,
+  "totalTokenCount": 3796,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3702
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T04:26:52+00:00"
+}

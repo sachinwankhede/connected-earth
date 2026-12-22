@@ -1,0 +1,21 @@
+{
+ "story": "Tims Ford State Park is situated in Tennessee, USA, in Franklin County on the north shore of Tims Ford Lake. Opened in 1978, the state park covers 3,546 acres and features steep terrain located in the Highland Rim province.",
+ "matters": "The park takes its name from Tims Ford Lake, which was formed by a hydroelectric dam over the Elk River.",
+ "id": "tntimsford",
+ "name": "Tims Ford State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2034,
+  "candidatesTokenCount": 94,
+  "totalTokenCount": 2128,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2034
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T04:26:36+00:00"
+}

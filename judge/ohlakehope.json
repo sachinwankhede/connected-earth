@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lake Hope State Park is a public recreation area located in Vinton County, Ohio, five miles northeast of Zaleski. Established in 1937 as Lake Hope Forest Park, it encompasses 2,983 acres within Zaleski State Forest and is centered on Lake Hope.",
+ "matters": "The park is named after the former mining village of Hope, Ohio, with one original building still standing and the old town located under the waters of the lake.",
+ "id": "ohlakehope",
+ "name": "Lake Hope State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1768,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 1805,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1768
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T04:34:50+00:00"
+}
