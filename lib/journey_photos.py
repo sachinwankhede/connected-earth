@@ -13,6 +13,7 @@ larger copy of a picture that is gone. The same methods and the same author rule
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import photo_registry as pr
+import picture_records as rec
 import author_clean as ac
 from place_photos import CreditRepair, author_missing, shrink, _read, _write_bytes, _write_json   # one author rule and one atomic write for all writers
 
@@ -23,7 +24,11 @@ SMALL_DIR = ('photos', 'journeys'); LARGE_DIR = ('photos', 'journeys-lg')
 class JourneyPhotos(CreditRepair):
     def __init__(self, root='.'):
         self.root = root; p = lambda parts: os.path.join(root, *parts)
-        self.pics = _read(p(PICS)); self.miss_ = _read(p(MISSING)); self.large = _read(p(LARGE)); self.tried = _read(p(TRIED))
+        self.miss_ = _read(p(MISSING)); self.tried = _read(p(TRIED))
+        if rec.has(root, rec.JOURNEYS):   # #2020: one file per journey
+            self._saved = rec.read_all(root, rec.JOURNEYS)
+            self.pics = {k: r['pic'] for k, r in self._saved.items() if 'pic' in r}; self.large = {k: r['large'] for k, r in self._saved.items() if 'large' in r}
+        else: self._saved = {}; self.pics = _read(p(PICS)); self.large = _read(p(LARGE))   # the old combined lists: the next commit writes every journey's own file, then removes them
         self._write = {}; self._delete = []   # path -> bytes to write; paths to delete after the lists are written
 
     def _path(self, parts, name): return os.path.join(self.root, *parts, name)
@@ -80,8 +85,15 @@ class JourneyPhotos(CreditRepair):
     def commit(self):
         """Files first, then the lists, then deletions. Idempotent."""
         for path, data in self._write.items(): _write_bytes(path, data)
-        for parts, obj in ((PICS, self.pics), (MISSING, self.miss_), (LARGE, self.large), (TRIED, self.tried)):
+        cur = {}
+        for jid in set(self.pics) | set(self.large):
+            cur[jid] = {k: v for k, v in (('pic', self.pics.get(jid)), ('large', self.large.get(jid))) if v is not None}
+        rec.write_changed(self.root, rec.JOURNEYS, cur, self._saved, _write_json); self._saved = cur
+        for parts, obj in ((MISSING, self.miss_), (TRIED, self.tried)):
             _write_json(os.path.join(self.root, *parts), obj, indent=0 if parts != TRIED else None)
+        for parts in (PICS, LARGE):   # the old combined lists go once every record is written
+            try: os.remove(os.path.join(self.root, *parts))
+            except OSError: pass
         for path in self._delete:
             if not any(path == w for w in self._write):
                 try: os.remove(path)
@@ -89,7 +101,7 @@ class JourneyPhotos(CreditRepair):
         self._write = {}; self._delete = []
 
     # --- consistency
-    def lists(self): return [('journey_pictures.json', self.pics), ('journey_missing.json', self.miss_), ('journey_large.json', self.large), ('journey_tried.json', self.tried)]
+    def lists(self): return [('journey-records (picture)', self.pics), ('journey_missing.json', self.miss_), ('journey-records (large)', self.large), ('journey_tried.json', self.tried)]
 
     def check(self):
         """Problems between the files and the lists. Empty means consistent."""

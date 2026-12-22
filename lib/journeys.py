@@ -130,7 +130,8 @@ class Journeys:
         return errs
 
     def _has_picture(self, jid):
-        try: return jid in (json.load(open(os.path.join(self.root, 'photos', 'journey_pictures.json'), encoding='utf-8')) or {})
+        import journey_pics
+        try: return jid in journey_pics.load(self.root)['pics']   # the journey's record, or its row in the old list (#2020)
         except (OSError, ValueError): return False
 
     def _level_errors(self, stops):

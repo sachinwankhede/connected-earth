@@ -7,6 +7,7 @@ cover file: 192 px, or 96 px for an older one), `wiki` (the title it was found u
 file/list problems, plus a row for an id that is not a journey. Read only."""
 import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import picture_records as rec
 
 
 def _read(root, *parts):
@@ -15,12 +16,16 @@ def _read(root, *parts):
     with open(p) as f: return json.load(f)
 
 
-def new_shape(root='.'): return os.path.exists(os.path.join(root, 'photos', 'journey_pictures.json'))
+def new_shape(root='.'): return rec.has(root, rec.JOURNEYS) or os.path.exists(os.path.join(root, 'photos', 'journey_pictures.json'))   # the old combined list is read until the records are written (#2020)
 
 
 def load(root='.'):
     if not new_shape(root): return {'pics': {}, 'large': {}, 'missing': {}, 'shape': 'none'}
-    return {'pics': _read(root, 'photos', 'journey_pictures.json') or {}, 'large': _read(root, 'photos', 'journey_large.json') or {},
+    if rec.has(root, rec.JOURNEYS):
+        recs = rec.read_all(root, rec.JOURNEYS)
+        pics = {k: r['pic'] for k, r in recs.items() if 'pic' in r}; large = {k: r['large'] for k, r in recs.items() if 'large' in r}
+    else: pics, large = _read(root, 'photos', 'journey_pictures.json') or {}, _read(root, 'photos', 'journey_large.json') or {}
+    return {'pics': pics, 'large': large,
             'missing': _read(root, 'photos', 'journey_missing.json') or {}, 'shape': 'journey'}
 
 
