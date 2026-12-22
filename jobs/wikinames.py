@@ -14,6 +14,7 @@ here = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(here)
 sys.path.insert(0, os.path.join(ROOT, 'build')); sys.path.insert(0, here)
 wm = None
 MAX_KM = 80; MIN_SIM = 0.88; NEAR_KM = 25
+LINEAR_KM = 200; LINEAR = re.compile(r'\b(trail|greenway|river|byway|canal)\b', re.I)   # a long trail or river has one article coordinate at one end: the Cumberland Trail place is 127 km from its article's point (22 Dec); only when the article's name holds the place's whole name
 # Typos the Wikipedia search cannot find, by place id: the right spelling is searched instead.
 FIXES = {'ilhorshoelake': 'Horseshoe Lake State Park', 'illincolnsnewsalem': "Lincoln's New Salem State Historic Site"}
 TYPE = re.compile(r'\b(park|recreation area|historic site|historical site|natural area|conservation area|preserve|forest|fish and wildlife area|wildlife area|wildlife refuge|grassland)\b', re.I)
@@ -40,7 +41,7 @@ def choose(cur, state, lat, lon, pages, skip=()):
         if pg['title'] in skip: continue   # titles the caller found to be disambiguation pages (Cumberland Trail, 22 Dec)
         t = base(pg['title']); c = pg.get('coords')
         if state.lower() not in (pg['title'] + ' ' + (pg.get('extract') or '')).lower() and not (c and km(lat, lon, c[0], c[1]) <= NEAR_KM): why.append('%s: does not name %s' % (pg['title'], state)); continue   # a long first sentence can name the state after the 400 characters read; a page with coordinates within 25 km needs no state word (Steamboat Rock State Park, 22 Dec)
-        if c and km(lat, lon, c[0], c[1]) > MAX_KM: why.append('%s: %d km away' % (pg['title'], km(lat, lon, c[0], c[1]))); continue
+        if c and km(lat, lon, c[0], c[1]) > (LINEAR_KM if LINEAR.search(cur) and core(cur) and (' ' + core(cur) + ' ') in (' ' + core(t) + ' ') else MAX_KM): why.append('%s: %d km away' % (pg['title'], km(lat, lon, c[0], c[1]))); continue
         a, b = core(cur), core(t)
         if not TYPE.search(t) and not (a and a == b and (PARKTEXT.search(pg.get('extract') or '') or FEATURE.search((pg.get('extract') or '')[:200]))): why.append('%s: no park word and not the place\'s own name with a park in its text' % pg['title']); continue   # #2003: a title with no park word ("Natural Bridge (Virginia)", "East Beach State Beach") is accepted only when its name is the place's own name exactly and its opening text calls it a park or state beach
         sim = difflib.SequenceMatcher(None, a, b).ratio() if a and b else 0
@@ -112,7 +113,7 @@ def selftest():
     pg, _ = choose('Natural Bridge', 'Virginia', 37.63, -79.54, [P('Natural Bridge (Virginia)', 'A small town in Virginia.', [37.63, -79.54])]); t('no park or feature in the text: refused', pg, None)
     pg, _ = choose('Jekyll Island State Park', 'Georgia', 31.07, -81.42, [P('Jekyll Island', 'Jekyll Island is one of the Sea Islands of Georgia, United States.', [31.07, -81.42])]); t('own name, a natural feature (owner 22 Dec)', pg and pg['title'], 'Jekyll Island')
     pg, _ = choose('Jekyll Island State Park', 'Georgia', 31.07, -81.42, [P('Jekyll Island Club', 'A club in Georgia.', [31.07, -81.42])]); t('a longer name with no feature is refused', pg, None)
-    pg, note = choose('Cumberland Trail', 'Tennessee', 35.4, -85.1, [P('Cumberland Trail State Park', 'In Tennessee.', [36.9, -84.0])]); t('a miss says why: too far', 'km away' in note, True)
+    pg, note = choose('Cumberland Trail', 'Tennessee', 35.4, -85.1, [P('Cumberland Trail State Park', 'In Tennessee.', [40.0, -80.0])]); t('a miss says why: too far', 'km away' in note, True)
     pg, _ = choose('Silver Lake', 'Virginia', 37.6, -79.5, [P('Silver Lake Mine (Virginia)', 'A mine in Virginia, near the park.', [37.6, -79.5])]); t('a different name is not accepted', pg, None)
     pg, _ = choose('Illini State Park', 'Illinois', 41.3, -88.9, [P('Illini'), P('Illini State Park')]); t('tribe page skipped', pg and pg['title'], 'Illini State Park')
     pg, _ = choose('Rock Cut State Park', 'Illinois', 42.3, -89.0, [P('Rock Cut State Park, Wisconsin', e='In Wisconsin.')]); t('other state rejected', pg, None)
@@ -120,6 +121,8 @@ def selftest():
     pg, _ = choose('Pool No. 26 - Stump Lake', 'Illinois', 39.0, -90.6, [P('Stump Lake Park')]); t('no close match left alone', pg, None)
     pg, _ = choose('Steamboat Rock', 'Washington', 47.87, -119.09, [P('Steamboat Rock State Park', 'A park near the Grand Coulee.', [47.87, -119.09])]); t('near page needs no state word (22 Dec)', pg and pg['title'], 'Steamboat Rock State Park')
     pg, _ = choose('Steamboat Rock', 'Washington', 47.87, -119.09, [P('Steamboat Rock State Park', 'A park.', [47.0, -119.0])]); t('a page 90 km away still needs the state word', pg, None)
+    pg, _ = choose('Cumberland Trail', 'Tennessee', 35.44, -85.14, [P('Justin P. Wilson Cumberland Trail State Park', 'A Tennessee hiking trail.', [36.5, -84.2])]); t('a long trail: article point up to 200 km away (22 Dec)', pg and pg['title'], 'Justin P. Wilson Cumberland Trail State Park')
+    pg, _ = choose('Pine Lake State Park', 'Tennessee', 35.44, -85.14, [P('Pine Lake State Park', 'A Tennessee park.', [36.5, -84.2])]); t('a park (no linear word) stays within 80 km', pg, None)
     pg, _ = choose('Cumberland Trail', 'Tennessee', 35.4, -85.1, [P('Cumberland Trail', 'In Tennessee.', [35.4, -85.1])], skip=('Cumberland Trail',)); t('a skipped title is not chosen', pg, None)
     pg, _ = choose('Cahokia Mounds State Historical Site', 'Illinois', 38.65, -90.06, [P('Cahokia Mounds State Historic Site')]); t('historical vs historic', pg and pg['title'], 'Cahokia Mounds State Historic Site')
     pg, _ = choose('Cahokia Mounds State Historical Site', 'Illinois', 38.65, -90.06, [P('Cahokia', c=[38.65, -90.06])]); t('a site named in part is not the park', pg, None)
