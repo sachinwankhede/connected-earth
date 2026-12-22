@@ -25,6 +25,11 @@ class DataFormat(unittest.TestCase):
             put(r, 'data/species/species.json', {'a b': dict(SP['a b'], sid='a-b-2'), 'soil': {'name': 'Soil', 'tl': 0, 'ic': 'x', 'sid': 'soil-2', 'sk': 'resource', 'cat': 'rock'}}); put(r, 'data/places/p.json', {})
             errs, _ = check(r); text = '\n'.join(errs)
             self.assertEqual(sum('slug of its name' in e for e in errs), 0)   # neither row is reported for its id
+    def test_former_names_committed_in_the_search_vocabulary_are_an_error(self):   # #2016: they live in each species row
+        with tempfile.TemporaryDirectory() as r:
+            put(r, 'data/species/species.json', SP); put(r, 'data/places/p.json', {})
+            put(r, 'data/species/search_vocabulary.json', {'also_called': {}}); self.assertEqual(sum('former name' in e for e in check(r)[0]), 0)
+            put(r, 'data/species/search_vocabulary.json', {'also_called': {'a-b': ['Old name']}}); self.assertEqual(sum('former name' in e for e in check(r)[0]), 1)
     def test_clean_tree_has_no_problems(self):
         with tempfile.TemporaryDirectory() as r:
             put(r, 'data/species/species.json', SP); put(r, 'data/places/p.json', {})

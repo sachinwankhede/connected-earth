@@ -251,10 +251,6 @@ class Rows:
                 for n in ('taxonomy_review.json',):
                     f = os.path.join(self.root, 'data', 'species', n)
                     if os.path.exists(f): strictrows.edit(f, lambda o: o.pop(sid, None) is not None)
-            if 'alsoCalled' in changes:   # #2016 move: a row that now holds its former names no longer has them in the shared vocabulary file (removed with the last entry, see the item)
-                import strictrows
-                f = os.path.join(self.root, 'data', 'species', 'search_vocabulary.json')
-                if os.path.exists(f): strictrows.edit(f, lambda o, sid=sid: o.get('also_called', {}).pop(sid, None) is not None)
             self.tab[sid] = new; self._places = None
         return self._result('update', 'updated', sid, dry, changed=sorted(k for k in changes if changes[k] != old.get(k)))
 

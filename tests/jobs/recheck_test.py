@@ -163,15 +163,6 @@ class RenameUnsourced(unittest.TestCase):   # #1799
         w = rowlib.Rows(d); w.update('a1', {'name': 'Sinuate oak'}); w.update('a1', {'name': 'Wavy oak'}); w.update('b1', {'name': 'PLAIN NAME'})
         t = species.table(d); self.assertEqual(t['a1']['alsoCalled'], ['Bastard oak', 'Sinuate oak']); self.assertNotIn('alsoCalled', t['b1'])
 
-    def test_moving_former_names_into_the_row_empties_the_shared_file_entry(self):   # #2016 move
-        import tempfile, rows_test as RT, species, rows as rowlib
-        d = tempfile.mkdtemp(); RT.build(d)
-        RT.w(d, 'data/species/rows/a1/a1.json', dict(RT.row('a1', 'Sinuate oak', 'Quercus sinuata', latin='Quercus sinuata', tl=1)), indent=1)
-        RT.w(d, 'data/species/search_vocabulary.json', {'also_called': {'a1': ['Bastard oak'], 'z9': ['Other']}}, indent=0)
-        rowlib.Rows(d).update('a1', {'alsoCalled': ['Bastard oak']})
-        self.assertEqual(species.table(d)['a1']['alsoCalled'], ['Bastard oak'])
-        self.assertEqual(json.load(open(os.path.join(d, 'data/species/search_vocabulary.json')))['also_called'], {'z9': ['Other']})
-
     def test_a_page_titled_by_the_rows_own_common_name_is_its_source(self):
         import tempfile, rows_test as RT, species
         d = tempfile.mkdtemp(); RT.build(d); tx = {'rank': 'SPECIES', 'key': 1, 'at': '2026-12-01', 'src': 'gbif'}
