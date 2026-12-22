@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.819159+00:00",
+ "checkedAt": "2026-11-16T09:42:09.819159+00:00",
+ "inputs": {
+  "lat": 44.4858,
+  "lon": -71.2416,
+  "name": "Jericho Mountain State Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

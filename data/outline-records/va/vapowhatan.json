@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.820261+00:00",
+ "checkedAt": "2026-11-16T09:42:09.820261+00:00",
+ "inputs": {
+  "lat": 37.6745,
+  "lon": -77.9296,
+  "name": "Powhatan State Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

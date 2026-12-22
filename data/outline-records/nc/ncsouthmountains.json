@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.819093+00:00",
+ "checkedAt": "2026-11-16T09:42:09.819093+00:00",
+ "inputs": {
+  "lat": 35.6112,
+  "lon": -81.6944,
+  "name": "South Mountains State Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

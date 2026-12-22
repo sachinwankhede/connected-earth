@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.819725+00:00",
+ "checkedAt": "2026-11-16T09:42:09.819725+00:00",
+ "inputs": {
+  "lat": 36.0906,
+  "lon": -86.5409,
+  "name": "Long Hunter State Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.819373+00:00",
+ "checkedAt": "2026-11-16T09:42:09.819373+00:00",
+ "inputs": {
+  "lat": 35.09,
+  "lon": -109.81,
+  "name": "Petrified Forest National Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

@@ -1,0 +1,13 @@
+{
+ "built": "2026-12-16T20:13:05.712323+00:00",
+ "checkedAt": "2026-12-16T20:13:05.712323+00:00",
+ "inputs": {
+  "lat": 42.7014,
+  "lon": 0.0131,
+  "name": "Pyrénées - Mont Perdu"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=10036292",
+ "source": "osm"
+}

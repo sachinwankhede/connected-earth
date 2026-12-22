@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.820565+00:00",
+ "checkedAt": "2026-11-16T09:42:09.820565+00:00",
+ "inputs": {
+  "lat": 37.5314,
+  "lon": -80.9838,
+  "name": "Pipestem Resort State Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

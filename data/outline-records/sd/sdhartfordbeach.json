@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.819704+00:00",
+ "checkedAt": "2026-11-16T09:42:09.819704+00:00",
+ "inputs": {
+  "lat": 45.4013,
+  "lon": -96.6683,
+  "name": "Hartford Beach State Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.820214+00:00",
+ "checkedAt": "2026-11-16T09:42:09.820214+00:00",
+ "inputs": {
+  "lat": 37.1858,
+  "lon": -113.3892,
+  "name": "Quail Creek State Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.819161+00:00",
+ "checkedAt": "2026-11-16T09:42:09.819161+00:00",
+ "inputs": {
+  "lat": 43.0283,
+  "lon": -71.1001,
+  "name": "Manchester-Portsmouth RR Bed"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

@@ -1,0 +1,12 @@
+{
+ "built": "2026-12-10T13:08:09.783879+00:00",
+ "checkedAt": "2026-12-10T13:08:09.783879+00:00",
+ "inputs": {
+  "lat": 32.3613,
+  "lon": -87.785,
+  "name": "Chickasaw State Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.819912+00:00",
+ "checkedAt": "2026-11-16T09:42:09.819912+00:00",
+ "inputs": {
+  "lat": 41.516,
+  "lon": -96.02,
+  "name": "Desoto National Wildlife Refuge"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

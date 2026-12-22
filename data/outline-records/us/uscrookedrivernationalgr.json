@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.819902+00:00",
+ "checkedAt": "2026-11-16T09:42:09.819902+00:00",
+ "inputs": {
+  "lat": 44.5615,
+  "lon": -121.1165,
+  "name": "Crooked River National Grassland"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

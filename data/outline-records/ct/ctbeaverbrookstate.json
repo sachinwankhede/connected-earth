@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.818059+00:00",
+ "checkedAt": "2026-11-16T09:42:09.818059+00:00",
+ "inputs": {
+  "lat": 41.7412,
+  "lon": -72.1292,
+  "name": "Beaver Brook State Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

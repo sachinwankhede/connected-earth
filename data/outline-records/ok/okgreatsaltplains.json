@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.819527+00:00",
+ "checkedAt": "2026-11-16T09:42:09.819527+00:00",
+ "inputs": {
+  "lat": 36.7461,
+  "lon": -98.1492,
+  "name": "Great Salt Plains State Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

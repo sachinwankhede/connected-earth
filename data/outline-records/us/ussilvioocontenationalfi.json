@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.820126+00:00",
+ "checkedAt": "2026-11-16T09:42:09.820126+00:00",
+ "inputs": {
+  "lat": 44.8415,
+  "lon": -71.745,
+  "name": "Silvio O. Conte National Fish And Wildlife Refuge"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

@@ -1,0 +1,12 @@
+{
+ "built": "2026-12-09T09:32:42.185429+00:00",
+ "checkedAt": "2026-12-09T09:32:42.185429+00:00",
+ "inputs": {
+  "lat": 24.63,
+  "lon": -82.87,
+  "name": "Dry Tortugas National Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

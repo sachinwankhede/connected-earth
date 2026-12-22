@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.818936+00:00",
+ "checkedAt": "2026-11-16T09:42:09.818936+00:00",
+ "inputs": {
+  "lat": 38.4272,
+  "lon": -90.8141,
+  "name": "Robertsville State Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

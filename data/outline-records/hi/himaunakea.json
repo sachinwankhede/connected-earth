@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.818273+00:00",
+ "checkedAt": "2026-11-16T09:42:09.818273+00:00",
+ "inputs": {
+  "lat": 19.7529,
+  "lon": -155.5244,
+  "name": "Mauna Kea State Recreation Area"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

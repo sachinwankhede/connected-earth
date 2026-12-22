@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.819505+00:00",
+ "checkedAt": "2026-11-16T09:42:09.819505+00:00",
+ "inputs": {
+  "lat": 40.1022,
+  "lon": -81.4796,
+  "name": "Salt Fork State Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

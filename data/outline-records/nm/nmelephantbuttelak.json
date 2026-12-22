@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.819261+00:00",
+ "checkedAt": "2026-11-16T09:42:09.819261+00:00",
+ "inputs": {
+  "lat": 33.2317,
+  "lon": -107.1797,
+  "name": "Elephant Butte Lake State Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

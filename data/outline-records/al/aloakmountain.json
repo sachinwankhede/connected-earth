@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.817851+00:00",
+ "checkedAt": "2026-11-16T09:42:09.817851+00:00",
+ "inputs": {
+  "lat": 33.3429,
+  "lon": -86.7301,
+  "name": "Oak Mountain State Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

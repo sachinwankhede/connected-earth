@@ -1,0 +1,13 @@
+{
+ "built": "2026-12-19T04:53:50.662369+00:00",
+ "checkedAt": "2026-12-19T04:53:50.662369+00:00",
+ "inputs": {
+  "lat": 32.2204,
+  "lon": -110.735,
+  "name": "Saguaro National Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "page": "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Fee_Managers_PADUS/FeatureServer/0/query?where=Unit_Nm%3D%27Saguaro+National+Park%27&outFields=%2A&returnGeometry=false&f=html",
+ "source": "padus"
+}

@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.820298+00:00",
+ "checkedAt": "2026-11-16T09:42:09.820298+00:00",
+ "inputs": {
+  "lat": 43.124,
+  "lon": -72.7632,
+  "name": "Jamaica State Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

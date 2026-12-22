@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.820194+00:00",
+ "checkedAt": "2026-11-16T09:42:09.820194+00:00",
+ "inputs": {
+  "lat": 40.9081,
+  "lon": -111.5899,
+  "name": "East Canyon State Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

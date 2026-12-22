@@ -1,0 +1,13 @@
+{
+ "built": "2026-12-14T03:47:43.059846+00:00",
+ "checkedAt": "2026-12-14T03:47:43.059846+00:00",
+ "inputs": {
+  "lat": 24.4,
+  "lon": -76.6,
+  "name": "Exuma Cays Land and Sea Park"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=W&osmid=1039308612",
+ "source": "osm"
+}

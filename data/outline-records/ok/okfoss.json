@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.819523+00:00",
+ "checkedAt": "2026-11-16T09:42:09.819523+00:00",
+ "inputs": {
+  "lat": 35.5534,
+  "lon": -99.217,
+  "name": "Foss State Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

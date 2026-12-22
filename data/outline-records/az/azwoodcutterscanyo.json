@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.817956+00:00",
+ "checkedAt": "2026-11-16T09:42:09.817956+00:00",
+ "inputs": {
+  "lat": 31.5497,
+  "lon": -110.285,
+  "name": "Woodcutter's Canyon Linear Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

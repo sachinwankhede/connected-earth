@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.818427+00:00",
+ "checkedAt": "2026-11-16T09:42:09.818427+00:00",
+ "inputs": {
+  "lat": 38.9709,
+  "lon": -90.4788,
+  "name": "Pere Marquette State Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

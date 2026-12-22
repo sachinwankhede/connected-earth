@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.817867+00:00",
+ "checkedAt": "2026-11-16T09:42:09.817867+00:00",
+ "inputs": {
+  "lat": 34.0339,
+  "lon": -93.6758,
+  "name": "Crater of Diamonds State Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.818703+00:00",
+ "checkedAt": "2026-11-16T09:42:09.818703+00:00",
+ "inputs": {
+  "lat": 39.4125,
+  "lon": -76.8399,
+  "name": "Soldiers Delight Nea"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

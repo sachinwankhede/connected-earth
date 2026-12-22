@@ -1,0 +1,13 @@
+{
+ "built": "2026-11-16T09:42:09.819286+00:00",
+ "checkedAt": "2026-12-19",
+ "inputs": {
+  "lat": -14.25,
+  "lon": -170.68,
+  "name": "National Park of American Samoa"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "oid": "R4767792",
+ "source": "osm"
+}

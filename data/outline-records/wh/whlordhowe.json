@@ -1,0 +1,13 @@
+{
+ "built": "2026-11-16T09:42:09.820421+00:00",
+ "checkedAt": "2026-12-19",
+ "inputs": {
+  "lat": -31.55,
+  "lon": 159.08,
+  "name": "Lord Howe Island Group"
+ },
+ "licence": "CC0 1.0",
+ "licence link": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "oid": "Q104784",
+ "source": "wikidata"
+}

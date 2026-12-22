@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.819577+00:00",
+ "checkedAt": "2026-11-16T09:42:09.819577+00:00",
+ "inputs": {
+  "lat": 44.0785,
+  "lon": -122.999,
+  "name": "Rodakowski Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.818440+00:00",
+ "checkedAt": "2026-11-16T09:42:09.818440+00:00",
+ "inputs": {
+  "lat": 39.1472,
+  "lon": -86.2281,
+  "name": "Brown County State Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

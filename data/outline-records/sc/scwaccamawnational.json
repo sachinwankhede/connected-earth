@@ -1,0 +1,12 @@
+{
+ "built": "2026-12-10T12:54:38.647575+00:00",
+ "checkedAt": "2026-12-10T12:54:38.647575+00:00",
+ "inputs": {
+  "lat": 33.626,
+  "lon": -79.1415,
+  "name": "Waccamaw National Wildlife Refuge"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

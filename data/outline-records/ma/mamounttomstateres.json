@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.818655+00:00",
+ "checkedAt": "2026-11-16T09:42:09.818655+00:00",
+ "inputs": {
+  "lat": 42.2634,
+  "lon": -72.6298,
+  "name": "Mount Tom State Reservation"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

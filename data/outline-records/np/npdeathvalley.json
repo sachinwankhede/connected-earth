@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.819315+00:00",
+ "checkedAt": "2026-11-16T09:42:09.819315+00:00",
+ "inputs": {
+  "lat": 36.45,
+  "lon": -116.85,
+  "name": "Death Valley National Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

@@ -1,0 +1,13 @@
+{
+ "built": "2026-11-16T09:42:09.820653+00:00",
+ "checkedAt": "2026-12-19",
+ "inputs": {
+  "lat": -49.35,
+  "lon": 69.35,
+  "name": "Kerguelen Islands (French Southern Lands reserve)"
+ },
+ "licence": "CC0 1.0",
+ "licence link": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "oid": "Q46772",
+ "source": "wikidata"
+}
