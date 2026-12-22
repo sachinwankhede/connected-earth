@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-07",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC0, DexDroid29)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "The yellow-vented bulbul, or eastern yellow-vented bulbul, is a member of the bu",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Pycnonotus goiavier (Scopoli, 1786)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-08"
+ },
+ "key": "Pycnonotus goiavier"
+}

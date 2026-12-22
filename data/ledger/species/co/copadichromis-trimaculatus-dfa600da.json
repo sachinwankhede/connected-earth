@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-13",
+  "reason": "summary",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: item has no usable P18; gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the summary never names the species (trimaculatus): the page is probably about its genus or a neighbouring species; a person decides",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Copadichromis trimaculatus (Iles, 1960)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-14"
+ },
+ "key": "Copadichromis trimaculatus"
+}

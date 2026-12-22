@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 2,
+  "hold_until": "2027-01-07",
+  "reason": "summary",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "openverse (CC BY 2.0, papilioshih)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Ardisia cornudentata Mez",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-08"
+ },
+ "key": "Ardisia cornudentata"
+}

@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-13",
+  "reason": "summary",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY 2.0, Andrey Zharkikh from Salt Lake City, USA)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "the summary never names the species (wolfii): the page is probably about its genus or a neighbouring species; a person decides",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Salix wolfii Bebb",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (a plant)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-14"
+ },
+ "key": "Salix wolfii"
+}

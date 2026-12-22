@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-13",
+  "reason": "summary",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY 4.0, Tom Ferguson)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "the summary never names the species (exquisita): the page is probably about its genus or a neighbouring species; a person decides",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Melanotaenia exquisita Allen, 1978",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-14"
+ },
+ "key": "Melanotaenia exquisita"
+}

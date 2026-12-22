@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-13",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 3.0, Bcsr4ever)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "Melanotaenia splendida, the Eastern rainbowfish, is a species of rainbowfish fro",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Melanotaenia splendida (Peters, 1866)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-14"
+ },
+ "key": "Melanotaenia splendida"
+}

@@ -1,0 +1,31 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "summary",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "inaturalist (CC BY 4.0, Alex Abair)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Solanum stoloniferum Schltdl. & C.D.Bouché",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "key": "Solanum stoloniferum"
+}

@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-12",
+  "reason": "summary",
+  "steps": {
+   "conservation": {
+    "detail": "NT",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 4.0, Charles J. Sharp)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "the summary never names the species (blicki): the page is probably about its genus or a neighbouring species; a person decides",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Arvicanthis blicki Frick, 1914",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "2 (its order (Rodentia) eats plants as a rule)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-13"
+ },
+ "key": "Arvicanthis blicki"
+}

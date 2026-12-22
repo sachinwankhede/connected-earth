@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-13",
+  "reason": "summary",
+  "steps": {
+   "conservation": {
+    "detail": "CR",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: refused (any licence with no author); commons: file LakeTiticacaOrestia-1835.gif: licence '', type 'image/gif', link https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/LakeTiticacaOrestia-1835.gif/330px-LakeTiticacaOrestia-1835.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail; gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the summary never names the species (cuvieri): the page is probably about its genus or a neighbouring species; a person decides",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Orestias cuvieri Valenciennes, 1846",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-14"
+ },
+ "key": "Orestias cuvieri"
+}

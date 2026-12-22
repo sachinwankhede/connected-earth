@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 2,
+  "hold_until": "2027-01-07",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: refused (any licence with no author); commons: file Jalmenus inous (ento-csiro-au).jpg: licence '', type 'image/jpeg', link https://upload.wikimedia.org/wikipedia/commons/b/b6/Jalmenus_inous_%28ento-csiro-au%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled; gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Jalmenus inous, the Inous blue or varied hairstreak, is a butterfly of the famil",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Jalmenus inous (Hewitson, 1865)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "2 (its order (Lepidoptera) eats plants as a rule)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-08"
+ },
+ "key": "Jalmenus inous"
+}

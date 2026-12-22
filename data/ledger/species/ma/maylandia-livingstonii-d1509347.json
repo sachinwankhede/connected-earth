@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-13",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 3.0, Hw1957)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "Maylandia livingstonii is a species of cichlid native to Lake Malawi and Lake Ma",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Maylandia livingstonii (Boulenger, 1899)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-14"
+ },
+ "key": "Maylandia livingstonii"
+}

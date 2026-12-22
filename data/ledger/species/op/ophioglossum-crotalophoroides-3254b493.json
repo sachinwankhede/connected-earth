@@ -1,0 +1,31 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "summary",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "openverse (CC BY 2.0, sonnia hill)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Ophioglossum crotalophoroides Walter",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "key": "Ophioglossum crotalophoroides"
+}

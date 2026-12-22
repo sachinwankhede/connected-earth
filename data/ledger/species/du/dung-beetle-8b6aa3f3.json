@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-11",
+  "reason": "row",
+  "steps": {
+   "conservation": {
+    "detail": "taxon rows only",
+    "result": "skipped"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 3.0, Axel Strauß)",
+    "result": "found"
+   },
+   "row": {
+    "detail": "no tl",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Dung beetles are beetles that feed on feces. All species of dung beetle belong t",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "taxon rows only",
+    "result": "skipped"
+   }
+  },
+  "tried": "2026-12-12"
+ },
+ "key": "Dung beetle"
+}

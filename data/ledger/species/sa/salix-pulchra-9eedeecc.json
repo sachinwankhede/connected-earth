@@ -1,0 +1,39 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-11",
+  "reason": "row",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY 4.0, Поспелов И. Н.)",
+    "result": "found"
+   },
+   "row": {
+    "detail": "the name 'Tealeaf willow' is already the name of row salix-planifolia (an accent or gray/grey is the same name)",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Salix pulchra is a species of flowering plant in the willow family, known by the",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Salix pulchra Cham.",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-12"
+ },
+ "key": "Salix pulchra"
+}

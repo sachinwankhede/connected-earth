@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 2,
+  "hold_until": "2027-01-07",
+  "reason": "summary",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "openverse (CC BY-SA 2.0, Dr. Alexey Yakovlev)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Maesa perlaria (Lour.) Merr.",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-08"
+ },
+ "key": "Maesa perlaria"
+}

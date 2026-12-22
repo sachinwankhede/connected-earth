@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-13",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY 4.0, Noémy MOLLARET)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "Ocypode rotundata, also known as the rounded ghost crab, is a large-sized specie",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Ocypode rotundata Miers, 1882",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-14"
+ },
+ "key": "Ocypode rotundata"
+}

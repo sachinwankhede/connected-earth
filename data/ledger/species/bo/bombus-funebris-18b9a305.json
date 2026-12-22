@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-07",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 4.0, Peterwchen)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "Bombus funebris, the mourning bee, is a species of bumblebee found in South Amer",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Bombus funebris Smith, 1854",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-08"
+ },
+ "key": "Bombus funebris"
+}

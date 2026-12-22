@@ -1,0 +1,39 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-11",
+  "reason": "row",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 3.0, Mehmet Karatay)",
+    "result": "found"
+   },
+   "row": {
+    "detail": "the name 'Giant lobelia' is already the name of row lobelia-rhynchopetalum (an accent or gray/grey is the same name)",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Lobelia deckenii is a species of flowering plant in the family Campanulaceae. It",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Lobelia deckenii (Asch.) Hemsl.",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-12"
+ },
+ "key": "Lobelia deckenii"
+}

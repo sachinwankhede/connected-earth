@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-13",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "VU",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "inaturalist (CC BY 4.0, Wilderness Safaris Botswana - Conservation Team)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "Oreochromis macrochir is a species of cichlid native to the Zambezi Basin, Lake ",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Oreochromis macrochir (Boulenger, 1912)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-14"
+ },
+ "key": "Oreochromis macrochir"
+}

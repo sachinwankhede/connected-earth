@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-13",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "NT",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY 4.0, Kristof Zyskowski)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "Eleutherodactylus flavescens is a species of frog in the family Eleutherodactyli",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Eleutherodactylus flavescens Noble, 1923",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-14"
+ },
+ "key": "Eleutherodactylus flavescens"
+}

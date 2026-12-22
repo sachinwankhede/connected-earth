@@ -1,0 +1,31 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: item has no usable P18; gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Carex nakaoana is a perennial sedge of the Cyperaceae family that is native to N",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Carex nakaoana T.Koyama",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "key": "Carex nakaoana"
+}

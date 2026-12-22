@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-13",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "EN",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY 4.0, Brian Oakes Haiti Hunter)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "Eleutherodactylus glaphycompus is a species of frog in the family Eleutherodacty",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Eleutherodactylus glaphycompus Schwartz, 1973",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-14"
+ },
+ "key": "Eleutherodactylus glaphycompus"
+}

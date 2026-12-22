@@ -1,0 +1,15 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-11",
+  "reason": "place",
+  "steps": {
+   "identity": {
+    "detail": "conflict: no row (matched by place: the page is the article of xusct)",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-12"
+ },
+ "key": "Connecticut River"
+}

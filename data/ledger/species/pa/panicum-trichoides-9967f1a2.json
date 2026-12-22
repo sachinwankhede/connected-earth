@@ -1,0 +1,31 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-06",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 1 usable photos; 411379352 too small or not an image",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Panicum trichoides Sw.",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-07"
+ },
+ "key": "Panicum trichoides"
+}

@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-13",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (Public domain, Boulenger, George Albert, 1858-1937)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "Copadichromis chrysonotus is a species of fish in the family Cichlidae. It is fo",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Copadichromis chrysonotus (Boulenger, 1908)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-14"
+ },
+ "key": "Copadichromis chrysonotus"
+}

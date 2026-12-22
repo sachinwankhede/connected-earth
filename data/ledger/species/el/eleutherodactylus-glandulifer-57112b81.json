@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-13",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "CR",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 3.0, IUCN. Assessor/s: Blair Hedges, Richard Thomas, Reviewer/s: Global Amphibian Assessment Coordinating Team (Simon Stuart, Janice Chanson, Neil Cox and Bruce Young))",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "Eleutherodactylus glandulifer is a species of frog in the family Eleutherodactyl",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Eleutherodactylus glandulifer Cochran, 1935",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-14"
+ },
+ "key": "Eleutherodactylus glandulifer"
+}

@@ -1,0 +1,39 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-11",
+  "reason": "row",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 3.0, Peter Southwood)",
+    "result": "found"
+   },
+   "row": {
+    "detail": "the name 'Long-spined sea urchin' is already the name of row diadema-antillarum (an accent or gray/grey is the same name)",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Centrostephanus rodgersii, commonly known as the long-spined sea urchin, is a sp",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Centrostephanus rodgersii (A.Agassiz, 1864)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "2 (given)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-12"
+ },
+ "key": "Centrostephanus rodgersii"
+}

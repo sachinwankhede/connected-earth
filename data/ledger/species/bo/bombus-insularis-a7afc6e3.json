@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-12",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (Public domain, FSI)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "Bombus insularis is a species of bumblebee in the subgenus Psithyrus, the cuckoo",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Bombus insularis (Smith, 1861)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-13"
+ },
+ "key": "Bombus insularis"
+}

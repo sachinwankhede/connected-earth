@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-12",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 3.0, Philippe Bourjon)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "Acropora muricata, commonly called staghorn coral, is a species of acroporid cor",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Acropora muricata (Linnaeus, 1758)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-13"
+ },
+ "key": "Acropora muricata"
+}
