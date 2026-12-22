@@ -123,6 +123,14 @@ class T(unittest.TestCase):
         self.assertTrue(any('story source' in e for e in pi.PlaceInputs(r).check()[0]))   # only a Wikipedia link with a day counts
         x = pi.PlaceInputs(r); self.assertFalse(x.set_story_from('p', None))   # no article: no invented source
 
+    def test_a_story_source_keeps_the_revision_read_and_no_text(self):   # #1795: a pointer to the exact page version
+        r = tree({'p': place({'story': 'A story.'})}); pi.stamp(r)
+        x = pi.PlaceInputs(r); x.set_story('p', 'w', 'j', title='Some Park', rev=1234567); x.commit()
+        f = pi.PlaceInputs(r).recs['p']['story']['from']; self.assertEqual(f['rev'], 1234567); self.assertEqual(set(f), {'src', 'at', 'rev'})
+        self.assertEqual(pi.PlaceInputs(r).check()[0], [])
+        x = pi.PlaceInputs(r); x.set_story_from('p', 'Some Park', rev='12'); self.assertNotIn('rev', x.recs['p']['story']['from'])   # not a number: not stored
+        x.recs['p']['story']['from']['rev'] = 'abc'; x.commit(); self.assertTrue(any('story source' in e for e in pi.PlaceInputs(r).check()[0]))
+
     def test_a_story_with_no_source_fails_once_over_the_limit(self):
         r = tree({'p': place({'story': 'A story.'}), 'q': place({'story': 'Another.'})}); pi.stamp(r)
         x = pi.PlaceInputs(r); x.set_story('p', 'w', 'j'); x.set_story('q', 'w', 'j'); x.commit()

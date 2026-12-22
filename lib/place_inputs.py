@@ -120,11 +120,11 @@ class PlaceInputs:
         """Record the evidence that species added to a place occur in its area: {species row: 'gbif' | an en.wikipedia.org address | 'search'} (#1453)."""
         self.recs.setdefault(pid, {}).setdefault('area', {}).update(evidence)
 
-    def set_story(self, pid, writer, judge, now=None, title=None):
+    def set_story(self, pid, writer, judge, now=None, title=None, rev=None):
         """Record that a story was written by `writer` and passed by `judge` (model names). The research text is not kept. `title` is the place's Wikipedia article, the page the story was written from (#1898): it becomes the story's source."""
         day = (now or datetime.date.today()).isoformat()
         self.recs.setdefault(pid, {})['story'] = {'at': day, 'writer': writer, 'judge': judge}
-        if title: self.set_story_from(pid, title, now)
+        if title: self.set_story_from(pid, title, now, rev)
 
     def drop_story(self, pid):
         """The story record of a place whose story was taken off (#1438); the rest of the place's record stays."""
@@ -133,12 +133,13 @@ class PlaceInputs:
             r.pop('story', None)
             if not r: self.recs.pop(pid)
 
-    def set_story_from(self, pid, title, now=None):
+    def set_story_from(self, pid, title, now=None, rev=None):
         """The page a story can be checked against (#1898, #1662): the place's Wikipedia article and the day this was recorded. An older story has only this (no writer or judge was kept)."""
         import sourcelinks
         link = sourcelinks.link('wikipedia-title', title)
         if not link: return False
         self.recs.setdefault(pid, {}).setdefault('story', {})['from'] = {'src': link, 'at': (now or datetime.date.today()).isoformat()}
+        if isinstance(rev, int) and rev > 0: self.recs[pid]['story']['from']['rev'] = rev   # the exact page version read (#1795: a pointer, no Wikipedia text is kept)
         return True
 
     def commit(self):
@@ -186,7 +187,7 @@ class PlaceInputs:
             s = r.get('story')
             if s is not None and not (('at' in s and ({'writer', 'judge'} <= set(s) or 'research' in s)) or (set(s) == {'from'})): errs.append('%s: story record is incomplete (needs at, writer and judge)' % pid)
             f = (s or {}).get('from')
-            if f is not None and not (isinstance(f, dict) and str(f.get('src') or '').startswith('https://en.wikipedia.org/wiki/') and re.match(r'^\d{4}-\d{2}-\d{2}$', str(f.get('at') or ''))): errs.append('%s: the story source is not a Wikipedia link with a date (#1898)' % pid)
+            if f is not None and not (isinstance(f, dict) and str(f.get('src') or '').startswith('https://en.wikipedia.org/wiki/') and re.match(r'^\d{4}-\d{2}-\d{2}$', str(f.get('at') or '')) and (f.get('rev') is None or (isinstance(f['rev'], int) and f['rev'] > 0))): errs.append('%s: the story source is not a Wikipedia link with a date (#1898)' % pid)
         tab = _tab(self.root)
         for pid, e in places(self.root):   # Rule 1 (#1453): a species added since the baseline needs area evidence
             r = self.recs.get(pid) or {}
