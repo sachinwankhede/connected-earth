@@ -426,29 +426,36 @@ def by_kind(stats, problems):
                     'weakest': {'label': weakest['label'], 'have': weakest['have'], 'of': weakest['of']} if weakest else None, 'problems': pr})
     return out
 
-def field_tables(stats, missing, kinds):
-    """{'Places': [...], 'Species': [...], 'Journeys': [...]}: one line per field with main and pilot (owner, 22 Dec). A line is {label, col, main: [have, of] or None, pilot: [have, of] or None}; None means that stage is not measured for the field (pilot is only measured where a count exists)."""
-    pil = {x['label']: x for x in stats if x.get('stage') == 'pilot'}
-    short = {(m['what'], m.get('stage')): m['count'] for m in missing}
-    npil = pil.get('Places in pilot', {}).get('value', 0)
-    def pl(have_label=None, missing_what=None, total=None):
-        if have_label and have_label in pil and pil[have_label].get('of'): return [pil[have_label]['value'], pil[have_label]['of']]
-        if missing_what and npil and ('%s' % missing_what, 'pilot') in short: return [npil - short[(missing_what, 'pilot')], npil]
-        return None
-    pilot_of = {('Place outlines'): pl('Place outlines'), 'Place stories': pl('Place stories'), 'Place pictures': pl(None, 'Places short of a picture for main')}
+def field_tables(kinds):
+    """{'Places': [...], 'Species': [...], 'Journeys': [...]}: one line per field of main (owner, 22 Dec: main and pilot are not mixed; pilot has its own section, `pilot_kinds`). A line is {label, col, main: [have, of]}."""
     out = {'Places': [], 'Species': [], 'Journeys': []}
     for k in kinds:
         t = {'Places': 'Places', 'Species in places': 'Places', 'Eating links': 'Places', 'Species': 'Species', 'Groups': 'Species', 'Other nodes (soil, sun, water...)': 'Species', 'Journeys': 'Journeys'}[k['kind']]
         for f in k['fields']:
-            out[t].append({'label': ('Species listings in places ' + f['label']) if f['label'] == 'with a GBIF record' else f['label'], 'col': f['col'], 'main': [f['have'], f['of']], 'pilot': pilot_of.get(f['label'])})
-    for what, label in (('Places short of species for main', 'Places with enough species for main'), ('Places short of plants for main', 'Places with enough plants for main'), ('Places short of eating links for main', 'Places with enough eating links for main')):
-        p = pl(None, what)
-        if p: out['Places'].append({'label': label, 'col': 'complete', 'main': None, 'pilot': p})
-    if 'Places ready for main' in pil: out['Places'].append({'label': 'Places ready for main (every rule met)', 'col': 'complete', 'main': None, 'pilot': [pil['Places ready for main']['value'], pil['Places ready for main']['of']]})
-    r = pil.get('Pilot rows that already meet every main rule')
-    if r: out['Species'].append({'label': 'Pilot rows that already meet every main rule', 'col': 'complete', 'main': None, 'pilot': [r['value'], r['of']]})
-    for t in out: out[t].sort(key=lambda x: (x['main'] is None, (x['main'] or x['pilot'])[0] / max(1, (x['main'] or x['pilot'])[1])))
+            out[t].append({'label': ('Species listings in places ' + f['label']) if f['label'] == 'with a GBIF record' else f['label'], 'col': f['col'], 'main': [f['have'], f['of']]})
+    for t in out: out[t].sort(key=lambda x: x['main'][0] / max(1, x['main'][1]))
     return out
+
+def pilot_kinds(stats, missing, problems):
+    """The same table as `by_kind`, for pilot (owner, 22 Dec): kind, count, complete, sourced (where measured), fields and problems. For pilot, "complete" is the share that already meets what main needs; a dash means that is not measured for pilot yet."""
+    pil = {x['label']: x for x in stats if x.get('stage') == 'pilot'}
+    short = {m['what']: m['count'] for m in missing if m.get('stage') == 'pilot'}
+    npil = pil.get('Places in pilot', {}).get('value', 0)
+    f = []
+    def add(label, have, of, col='complete'):
+        if of: f.append({'label': label, 'have': have, 'of': of, 'col': col})
+    for lab, key in (('Place outlines', 'Place outlines'), ('Place stories', 'Place stories')):
+        if key in pil and pil[key].get('of'): add(lab, pil[key]['value'], pil[key]['of'])
+    for lab, what in (('Place pictures', 'Places short of a picture for main'), ('Places with enough species for main', 'Places short of species for main'), ('Places with enough plants for main', 'Places short of plants for main'), ('Places with enough eating links for main', 'Places short of eating links for main')):
+        if what in short: add(lab, npil - short[what], npil)
+    if 'Places ready for main' in pil: add('Places ready for main (every rule met)', pil['Places ready for main']['value'], pil['Places ready for main']['of'])
+    sp = pil.get('Pilot rows that already meet every main rule'); spf = [{'label': 'Rows that already meet every main rule', 'have': sp['value'], 'of': sp['of'], 'col': 'complete'}] if sp else []
+    npic = pil.get('Node pictures (soil, sun, water, climate...)'); onf = [{'label': 'Node pictures (soil, sun, water, climate...)', 'have': npic['value'], 'of': npic['of'], 'col': 'complete'}] if npic and npic.get('of') else []
+    def row(kind, count, fields):
+        sh = lambda col: [sum(x['have'] for x in fields if x['col'] == col), sum(x['of'] for x in fields if x['col'] == col)]
+        pr = [{'what': p['what'], 'count': p['count']} for p in problems if p.get('stage') == 'pilot' and p['count'] > 0 and PROBLEM_KIND.get(p['what'], 'Species') == kind]
+        return {'kind': kind, 'count': count, 'complete': sh('complete'), 'sourced': sh('sourced'), 'fields': sorted(fields, key=lambda x: x['have'] / x['of']), 'problems': pr}
+    return [row('Places', npil, f), row('Species and groups', sp['of'] if sp else 0, spf), row('Other nodes (soil, sun, water...)', npic['of'] if npic else 0, onf)]
 
 def payload(root=ROOT):
     _TABLE.clear()
@@ -469,7 +476,8 @@ def payload(root=ROOT):
         'builtAt': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M UTC'), 'commit': sha,
         'fixfirst': _ff,
         'bykind': _bk,
-        'tables': field_tables(_ff['stats'], _ff['missing'], _bk),
+        'tables': field_tables(_bk),
+        'pilotkinds': pilot_kinds(_ff['stats'], _ff['missing'], _ff['problems']),
         'web': web(root, rows),
         'identity': identity(root, rows),
         'totals': [{'metric': 'Main rows', 'value': len(main_rows)}, {'metric': 'Nodes of main places', 'value': len(main_nodes_l)},

@@ -25,8 +25,10 @@ _t = {x['label']: x for x in a['fixfirst']['stats'] if x.get('stage') == 'main'}
 for label in ('Species with a conservation status', 'Conservation statuses with the day they were read', 'Species names with their source and day', 'Trophic levels with their rule and day', 'Species descriptions with their rule',
               'Places with all four base nodes (sunlight, rainfall, soil, decomposers)', 'Place text (blurb, notes, tip) with its rule and day', 'Stories with a record of their source page', 'Food webs with a record of what they were built from', 'Eating links with their evidence'):
     assert label in _t and 0 <= _t[label]['value'] <= _t[label]['of'], label
-tb = a['tables']; assert set(tb) == {'Places', 'Species', 'Journeys'} and all(r['main'] or r['pilot'] for v in tb.values() for r in v)
-assert all(0 <= r[s][0] <= r[s][1] for v in tb.values() for r in v for s in ('main', 'pilot') if r[s])
+tb = a['tables']; assert set(tb) == {'Places', 'Species', 'Journeys'} and all(r['main'] and 'pilot' not in r for v in tb.values() for r in v)
+assert all(0 <= r['main'][0] <= r['main'][1] for v in tb.values() for r in v)
+pk = a['pilotkinds']; assert [k['kind'] for k in pk][0] == 'Places' and all(0 <= k[c][0] <= k[c][1] for k in pk for c in ('complete', 'sourced')) and pk[0]['count'] > 0   # pilot has its own table, same columns (owner, 22 Dec)
+assert "$('pkinds')" in html
 assert "$('tables')" in html and 'd.tables' in html   # the field tables, main and pilot (#2089)
 print('status page ok')
 
