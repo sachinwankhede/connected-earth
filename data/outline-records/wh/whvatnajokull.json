@@ -1,0 +1,13 @@
+{
+ "built": "2026-11-16T09:42:09.820470+00:00",
+ "checkedAt": "2026-12-19",
+ "inputs": {
+  "lat": 64.4,
+  "lon": -16.8,
+  "name": "Vatnajökull National Park"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "oid": "R6149205",
+ "source": "osm"
+}

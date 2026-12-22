@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.819690+00:00",
+ "checkedAt": "2026-11-16T09:42:09.819690+00:00",
+ "inputs": {
+  "lat": 34.3264,
+  "lon": -79.273,
+  "name": "Little Pee Dee State Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

@@ -1,0 +1,13 @@
+{
+ "built": "2026-11-16T09:42:09.820709+00:00",
+ "checkedAt": "2026-12-19",
+ "inputs": {
+  "lat": 57.1,
+  "lon": -3.7,
+  "name": "Cairngorms National Park"
+ },
+ "licence": "CC0 1.0",
+ "licence link": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "oid": "Q1025953",
+ "source": "wikidata"
+}

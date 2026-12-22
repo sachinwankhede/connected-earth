@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.817803+00:00",
+ "checkedAt": "2026-11-16T09:42:09.817803+00:00",
+ "inputs": {
+  "lat": 58.6636,
+  "lon": -134.9676,
+  "name": "Point Bridget State Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

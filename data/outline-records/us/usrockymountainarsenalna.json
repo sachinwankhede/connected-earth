@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.820090+00:00",
+ "checkedAt": "2026-11-16T09:42:09.820090+00:00",
+ "inputs": {
+  "lat": 39.8345,
+  "lon": -104.847,
+  "name": "Rocky Mountain Arsenal National Wildlife Refuge"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

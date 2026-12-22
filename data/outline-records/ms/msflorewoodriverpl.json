@@ -1,0 +1,12 @@
+{
+ "built": "2026-12-10T13:01:56.146024+00:00",
+ "checkedAt": "2026-12-10T13:01:56.146024+00:00",
+ "inputs": {
+  "lat": 33.5257,
+  "lon": -90.2487,
+  "name": "Florewood State Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

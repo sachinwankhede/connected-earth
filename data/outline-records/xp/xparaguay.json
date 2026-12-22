@@ -1,0 +1,13 @@
+{
+ "built": "2026-12-08T03:15:57.943721+00:00",
+ "checkedAt": "2026-12-08T03:15:57.943721+00:00",
+ "inputs": {
+  "lat": -20.0064,
+  "lon": -60.988,
+  "name": "Defensores del Chaco National Park"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=13362178",
+ "source": "osm"
+}

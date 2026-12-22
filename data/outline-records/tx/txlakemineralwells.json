@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.819771+00:00",
+ "checkedAt": "2026-11-16T09:42:09.819771+00:00",
+ "inputs": {
+  "lat": 32.8481,
+  "lon": -98.0289,
+  "name": "Lake Mineral Wells State Park & Trailway"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

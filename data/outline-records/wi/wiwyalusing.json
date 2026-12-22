@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.820521+00:00",
+ "checkedAt": "2026-11-16T09:42:09.820521+00:00",
+ "inputs": {
+  "lat": 42.9784,
+  "lon": -91.1137,
+  "name": "Wyalusing State Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

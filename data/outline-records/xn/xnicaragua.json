@@ -1,0 +1,13 @@
+{
+ "built": "2026-11-16T09:42:09.820669+00:00",
+ "checkedAt": "2026-12-19",
+ "inputs": {
+  "lat": 11.08,
+  "lon": -84.1,
+  "name": "Indio Maiz Biological Reserve"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "oid": "R17245440",
+ "source": "osm"
+}

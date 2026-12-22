@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.819875+00:00",
+ "checkedAt": "2026-11-16T09:42:09.819875+00:00",
+ "inputs": {
+  "lat": 34.458,
+  "lon": -96.9975,
+  "name": "Chickasaw National Recreation Area"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

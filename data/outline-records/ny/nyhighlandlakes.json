@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.819451+00:00",
+ "checkedAt": "2026-11-16T09:42:09.819451+00:00",
+ "inputs": {
+  "lat": 41.4852,
+  "lon": -74.3245,
+  "name": "Highland Lakes State Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

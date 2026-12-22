@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.819118+00:00",
+ "checkedAt": "2026-11-16T09:42:09.819118+00:00",
+ "inputs": {
+  "lat": 47.5391,
+  "lon": -102.6845,
+  "name": "Little Missouri State Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

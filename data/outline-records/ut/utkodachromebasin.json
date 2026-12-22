@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.820212+00:00",
+ "checkedAt": "2026-11-16T09:42:09.820212+00:00",
+ "inputs": {
+  "lat": 37.5168,
+  "lon": -111.9943,
+  "name": "Kodachrome Basin State Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

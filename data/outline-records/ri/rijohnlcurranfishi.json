@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.819648+00:00",
+ "checkedAt": "2026-11-16T09:42:09.819648+00:00",
+ "inputs": {
+  "lat": 41.7523,
+  "lon": -71.5494,
+  "name": "John L. Curran Fishing Area"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

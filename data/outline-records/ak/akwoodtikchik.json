@@ -1,0 +1,12 @@
+{
+ "built": "2026-12-10T12:47:15.449881+00:00",
+ "checkedAt": "2026-12-10T12:47:15.449881+00:00",
+ "inputs": {
+  "lat": 59.9599,
+  "lon": -158.7288,
+  "name": "Wood-Tikchik State Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

@@ -1,0 +1,13 @@
+{
+ "built": "2026-11-16T09:42:09.820382+00:00",
+ "checkedAt": "2026-12-19",
+ "inputs": {
+  "lat": 29.55,
+  "lon": 78.93,
+  "name": "Jim Corbett National Park"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "oid": "R16831555",
+ "source": "osm"
+}

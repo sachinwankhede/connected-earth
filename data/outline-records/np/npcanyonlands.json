@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.819300+00:00",
+ "checkedAt": "2026-11-16T09:42:09.819300+00:00",
+ "inputs": {
+  "lat": 38.17,
+  "lon": -109.76,
+  "name": "Canyonlands National Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

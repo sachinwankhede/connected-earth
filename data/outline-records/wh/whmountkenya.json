@@ -1,0 +1,13 @@
+{
+ "built": "2026-12-14T16:31:01.194105+00:00",
+ "checkedAt": "2026-12-14T16:31:01.194105+00:00",
+ "inputs": {
+  "lat": -0.15,
+  "lon": 37.3,
+  "name": "Mount Kenya National Park/Natural Forest"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=W&osmid=1525780710",
+ "source": "osm"
+}

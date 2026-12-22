@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.820233+00:00",
+ "checkedAt": "2026-11-16T09:42:09.820233+00:00",
+ "inputs": {
+  "lat": 38.3454,
+  "lon": -77.1559,
+  "name": "Caledon State Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

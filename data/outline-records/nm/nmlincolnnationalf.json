@@ -1,0 +1,12 @@
+{
+ "built": "2026-12-10T13:01:32.118907+00:00",
+ "checkedAt": "2026-12-10T13:01:32.118907+00:00",
+ "inputs": {
+  "lat": 32.303,
+  "lon": -104.8815,
+  "name": "Lincoln National Forest"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

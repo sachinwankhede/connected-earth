@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.817944+00:00",
+ "checkedAt": "2026-11-16T09:42:09.817944+00:00",
+ "inputs": {
+  "lat": 31.3454,
+  "lon": -110.5919,
+  "name": "San Rafael Ranch Natural Area"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

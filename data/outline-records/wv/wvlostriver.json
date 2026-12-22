@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.820561+00:00",
+ "checkedAt": "2026-11-16T09:42:09.820561+00:00",
+ "inputs": {
+  "lat": 38.9091,
+  "lon": -78.9067,
+  "name": "Lost River State Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

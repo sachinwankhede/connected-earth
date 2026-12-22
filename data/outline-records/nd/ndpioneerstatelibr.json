@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.819122+00:00",
+ "checkedAt": "2026-11-16T09:42:09.819122+00:00",
+ "inputs": {
+  "lat": 46.818,
+  "lon": -100.783,
+  "name": "Pioneer State Library Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

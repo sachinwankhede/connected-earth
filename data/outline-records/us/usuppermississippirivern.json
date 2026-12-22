@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.820154+00:00",
+ "checkedAt": "2026-11-16T09:42:09.820154+00:00",
+ "inputs": {
+  "lat": 42.2205,
+  "lon": -90.324,
+  "name": "Upper Mississippi River National Wildlife And Fish Refuge"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

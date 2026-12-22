@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.819890+00:00",
+ "checkedAt": "2026-11-16T09:42:09.819890+00:00",
+ "inputs": {
+  "lat": 46.9385,
+  "lon": -119.2385,
+  "name": "Columbia National Wildlife Refuge"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

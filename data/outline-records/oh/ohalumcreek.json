@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.819474+00:00",
+ "checkedAt": "2026-11-16T09:42:09.819474+00:00",
+ "inputs": {
+  "lat": 40.2299,
+  "lon": -82.966,
+  "name": "Alum Creek State Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

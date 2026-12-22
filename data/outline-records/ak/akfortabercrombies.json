@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.817798+00:00",
+ "checkedAt": "2026-11-16T09:42:09.817798+00:00",
+ "inputs": {
+  "lat": 57.8317,
+  "lon": -152.3553,
+  "name": "Fort Abercrombie State Historical Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

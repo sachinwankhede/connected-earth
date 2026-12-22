@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.819849+00:00",
+ "checkedAt": "2026-11-16T09:42:09.819849+00:00",
+ "inputs": {
+  "lat": 34.788,
+  "lon": -76.383,
+  "name": "Cape Lookout National Seashore"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

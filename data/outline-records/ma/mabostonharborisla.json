@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.818626+00:00",
+ "checkedAt": "2026-11-16T09:42:09.818626+00:00",
+ "inputs": {
+  "lat": 42.2993,
+  "lon": -70.9316,
+  "name": "Boston Harbor Islands National and State Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}

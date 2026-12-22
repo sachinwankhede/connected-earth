@@ -1,0 +1,12 @@
+{
+ "built": "2026-11-16T09:42:09.818784+00:00",
+ "checkedAt": "2026-11-16T09:42:09.818784+00:00",
+ "inputs": {
+  "lat": 45.8644,
+  "lon": -84.6275,
+  "name": "Mackinac National Park"
+ },
+ "licence": "Public domain (US Geological Survey)",
+ "licence link": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+ "source": "padus"
+}
