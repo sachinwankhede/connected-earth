@@ -245,7 +245,7 @@ def search_bucket(word):
 _SV = json.load(open(D('data', 'species', 'search_vocabulary.json'), encoding='utf-8'))   # spelling pairs and plurals for the search index (#602): data, see the note in the file
 SPELLING_PAIRS = [tuple(p) for p in _SV['spelling_pairs']]
 IRREGULAR_PLURALS = _SV['irregular_plurals']
-ALSO_CALLED = {k: list(v) for k, v in _SV.get('also_called', {}).items()}   # {species id: [names it had before a rename]}: the row carries them (`alsoCalled`, #2016); the entries still in the vocabulary file are read too until the data move is done
+ALSO_CALLED = {}   # {species id: [names it had before a rename]}: each species row carries its own (`alsoCalled`, #2016)
 for _sid, _r in species.table().items():
     for _n in _r.get('alsoCalled') or []:
         if _n not in ALSO_CALLED.setdefault(_sid, []): ALSO_CALLED[_sid].append(_n)

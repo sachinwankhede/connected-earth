@@ -397,6 +397,8 @@ def check(root):
     import place_photos; pw = place_photos.PlacePhotos(root); errs += pw.check()
     dirty = pw.dirty_authors()   # authors that carry an email, talk stamp, web address or sentence (owner, 15 Nov); an error since jobs/cleanauthors.py cleaned the stored rows (DIRTY_AUTHOR_IS_ERROR)
     if dirty: (errs if DIRTY_AUTHOR_IS_ERROR else warns).append('photos/place-records: %d stored author(s) need cleaning (lib/author_clean.py), first %s' % (len(dirty), ', '.join(dirty[:5])))
+    sv = load(root, 'data', 'species', 'search_vocabulary.json') or {}
+    if sv.get('also_called'): errs.append('data/species/search_vocabulary.json: %d former name(s) are committed there; they belong in each species row (alsoCalled, #2016)' % len(sv['also_called']))
     # taxonomy sidecar (#254): shape per file, and rules across files
     ld = os.path.join(root, 'data', 'ledger')   # docs/ADD-SPECIES.md: the refusal ledger, one file per kind, written only by lib/creation_ledger.py
     for f in sorted(os.listdir(ld)) if os.path.isdir(ld) else []:
