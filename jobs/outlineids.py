@@ -26,7 +26,7 @@ def npoints(rings): return sum(len(r) // 2 for r in rings) if rings else 0
 
 
 def run(root, n_padus, n_other, seed, delay=1.2):
-    recs = json.load(open(os.path.join(root, 'data', 'outline_records.json')))
+    recs = orc.read_all(root)
     pools = {'padus': [], 'other': []}
     for pid, e in sorted(recs.items()):
         if isinstance(e, dict) and e.get('source') and not e.get('page') and e['source'] != 'resolve': pools['padus' if e['source'] == 'padus' else 'other'].append(pid)
