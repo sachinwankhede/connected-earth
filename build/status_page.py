@@ -429,7 +429,7 @@ def by_kind(stats, problems):
 # The field tables (owner, 22 Dec): one line per field with count, complete and sourced, the same columns as the kind table; a data field and its source record share a line. (table, field, complete tile, sourced tile, count tile or None: then the count is the first tile's total)
 MAIN_FIELDS = [
     ('Places', 'Stories', 'Place stories', 'Stories with a record of their source page'), ('Places', 'Pictures', 'Place pictures', None), ('Places', 'Outlines', 'Place outlines', None),
-    ('Places', 'Base nodes (sunlight, rainfall, soil, decomposers)', 'Places with all four base nodes (sunlight, rainfall, soil, decomposers)', None),
+    ('Places', 'Base nodes (sun, rain, soil, decomposers)', 'Places with all four base nodes (sunlight, rainfall, soil, decomposers)', None),
     ('Places', 'Park summaries (with Wikipedia revision)', 'Parks with a summary and its Wikipedia revision', 'Parks with a summary and its Wikipedia revision'),
     ('Places', 'Place text (blurb, notes, tip)', None, 'Place text (blurb, notes, tip) with its rule and day'), ('Places', 'Sources with a read day', None, 'Places with a read day on every source'),
     ('Places', 'Food webs (what they were built from)', None, 'Food webs with a record of what they were built from'),
@@ -484,7 +484,8 @@ def pilot_kinds(stats, missing, problems):
     def row(kind, count, fields):
         sh = lambda col: [sum(x['have'] for x in fields if x['col'] == col), sum(x['of'] for x in fields if x['col'] == col)]
         pr = [{'what': p['what'], 'count': p['count']} for p in problems if p.get('stage') == 'pilot' and p['count'] > 0 and PROBLEM_KIND.get(p['what'], 'Species') == kind]
-        return {'kind': kind, 'count': count, 'complete': sh('complete'), 'sourced': sh('sourced'), 'fields': sorted(fields, key=lambda x: x['have'] / x['of']), 'problems': pr}
+        gaps = [x for x in fields if x['have'] < x['of']]; weakest = min(gaps, key=lambda x: x['have'] / x['of']) if gaps else None
+        return {'kind': kind, 'count': count, 'complete': sh('complete'), 'sourced': sh('sourced'), 'fields': sorted(fields, key=lambda x: x['have'] / x['of']), 'weakest': {'label': weakest['label'], 'have': weakest['have'], 'of': weakest['of']} if weakest else None, 'problems': pr}
     return [row('Places', npil, f), row('Species and groups', sp['of'] if sp else 0, spf), row('Other nodes (soil, sun, water...)', npic['of'] if npic else 0, onf)]
 
 def payload(root=ROOT):
