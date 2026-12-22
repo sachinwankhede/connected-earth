@@ -13,7 +13,7 @@ import difflib, json, math, os, re, sys, urllib.parse
 here = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(here)
 sys.path.insert(0, os.path.join(ROOT, 'build')); sys.path.insert(0, here)
 wm = None
-MAX_KM = 80; MIN_SIM = 0.88
+MAX_KM = 80; MIN_SIM = 0.88; NEAR_KM = 25
 # Typos the Wikipedia search cannot find, by place id: the right spelling is searched instead.
 FIXES = {'ilhorshoelake': 'Horseshoe Lake State Park', 'illincolnsnewsalem': "Lincoln's New Salem State Historic Site"}
 TYPE = re.compile(r'\b(park|recreation area|historic site|historical site|natural area|conservation area|preserve|forest|fish and wildlife area|wildlife area|wildlife refuge|grassland)\b', re.I)
@@ -31,14 +31,15 @@ def km(a, b, c, d):
     p = math.pi / 180; x = math.sin((c - a) * p / 2) ** 2 + math.cos(a * p) * math.cos(c * p) * math.sin((d - b) * p / 2) ** 2
     return 12742 * math.asin(math.sqrt(x))
 
-def choose(cur, state, lat, lon, pages):
+def choose(cur, state, lat, lon, pages, skip=()):
     """pages: [{title, extract, coords:[lat, lon] or None}] in search order. Returns (page, note) or (None, why).
     Only titles with a park word are accepted ("Cahokia", "Chain O'Lakes" alone are a site and a lake, not the park), and the name must be close.
 """
     best = None; near = None; why = []   # why: the pages that were looked at and the rule that dropped each, so a miss can be explained (#2003)
     for pg in pages:
+        if pg['title'] in skip: continue   # titles the caller found to be disambiguation pages (Cumberland Trail, 22 Dec)
         t = base(pg['title']); c = pg.get('coords')
-        if state.lower() not in (pg['title'] + ' ' + (pg.get('extract') or '')).lower(): why.append('%s: does not name %s' % (pg['title'], state)); continue
+        if state.lower() not in (pg['title'] + ' ' + (pg.get('extract') or '')).lower() and not (c and km(lat, lon, c[0], c[1]) <= NEAR_KM): why.append('%s: does not name %s' % (pg['title'], state)); continue   # a long first sentence can name the state after the 400 characters read; a page with coordinates within 25 km needs no state word (Steamboat Rock State Park, 22 Dec)
         if c and km(lat, lon, c[0], c[1]) > MAX_KM: why.append('%s: %d km away' % (pg['title'], km(lat, lon, c[0], c[1]))); continue
         a, b = core(cur), core(t)
         if not TYPE.search(t) and not (a and a == b and (PARKTEXT.search(pg.get('extract') or '') or FEATURE.search((pg.get('extract') or '')[:200]))): why.append('%s: no park word and not the place\'s own name with a park in its text' % pg['title']); continue   # #2003: a title with no park word ("Natural Bridge (Virginia)", "East Beach State Beach") is accepted only when its name is the place's own name exactly and its opening text calls it a park or state beach
@@ -117,6 +118,9 @@ def selftest():
     pg, _ = choose('Rock Cut State Park', 'Illinois', 42.3, -89.0, [P('Rock Cut State Park, Wisconsin', e='In Wisconsin.')]); t('other state rejected', pg, None)
     pg, _ = choose('Silver Springs', 'Illinois', 41.6, -88.4, [P('Silver Springs State Fish and Wildlife Area')]); t('short name', pg and pg['title'], 'Silver Springs State Fish and Wildlife Area')
     pg, _ = choose('Pool No. 26 - Stump Lake', 'Illinois', 39.0, -90.6, [P('Stump Lake Park')]); t('no close match left alone', pg, None)
+    pg, _ = choose('Steamboat Rock', 'Washington', 47.87, -119.09, [P('Steamboat Rock State Park', 'A park near the Grand Coulee.', [47.87, -119.09])]); t('near page needs no state word (22 Dec)', pg and pg['title'], 'Steamboat Rock State Park')
+    pg, _ = choose('Steamboat Rock', 'Washington', 47.87, -119.09, [P('Steamboat Rock State Park', 'A park.', [47.0, -119.0])]); t('a page 90 km away still needs the state word', pg, None)
+    pg, _ = choose('Cumberland Trail', 'Tennessee', 35.4, -85.1, [P('Cumberland Trail', 'In Tennessee.', [35.4, -85.1])], skip=('Cumberland Trail',)); t('a skipped title is not chosen', pg, None)
     pg, _ = choose('Cahokia Mounds State Historical Site', 'Illinois', 38.65, -90.06, [P('Cahokia Mounds State Historic Site')]); t('historical vs historic', pg and pg['title'], 'Cahokia Mounds State Historic Site')
     pg, _ = choose('Cahokia Mounds State Historical Site', 'Illinois', 38.65, -90.06, [P('Cahokia', c=[38.65, -90.06])]); t('a site named in part is not the park', pg, None)
     pg, _ = choose("Chain O'Lakes State Park", 'Illinois', 42.4, -88.2, [P("Chain O'Lakes", c=[42.4, -88.2]), P("Chain O'Lakes State Park (Illinois)", c=[42.4, -88.2])]); t('the lake is not the park', pg and pg['title'], "Chain O'Lakes State Park (Illinois)")
