@@ -191,7 +191,7 @@ def fixfirst(root, S, rows, nodes=None):
         for nd in species.join(eco, _tab)['nodes']:
             if nd.get('cat') and nd.get('wiki'): concept_ids['pilot' if x == 'pilot' else 'main'].add(node_photos.node_id(nd['wiki']))
     for r in _tab.values():
-        if r.get('stage') == 'pilot' and r.get('sk') == 'resource' and r.get('wiki'): concept_ids['pilot'].add(node_photos.node_id(r['wiki']))
+        if r.get('sk') == 'resource' and r.get('wiki'): concept_ids['pilot' if r.get('stage') == 'pilot' else 'main'].add(node_photos.node_id(r['wiki']))   # a main row counts as main whether or not a main place shows it yet (owner, 22 Dec: 101, not 73)
     concept_ids['pilot'] -= concept_ids['main']   # a node concept a main place shows is main's
     have_tiles = {}
     for st in ('main', 'pilot'):
