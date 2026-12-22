@@ -450,6 +450,8 @@ def field_tables(stats, missing=None, kinds=None):
     for t, name, c, sr in MAIN_FIELDS:
         cc, ss = get(c) if c else None, get(sr) if sr else None
         kd = {'Places': 'Places', 'Journeys': 'Journeys'}.get(t) or ('Groups' if name.startswith('Group') else 'Other nodes (soil, sun, water...)' if name.startswith('Other nodes') else 'Species')
+        n = (cc or ss)[1] if (cc or ss) else 0
+        cc, ss = [[min(x[0], n), n] for x in (cc,)][0] if cc else None, [[min(x[0], n), n] for x in (ss,)][0] if ss else None   # every share is out of the Count column (owner, 22 Dec); a source count that also covers the group rows is cut to it
         if cc or ss: out['main'][t].append({'field': name, 'kind': kd, 'count': (cc or ss)[1], 'complete': cc, 'sourced': ss})
     gb = next((x for x in stats if x.get('stage') != 'pilot' and x['label'] == 'with a GBIF record'), None); el = get('Eating links with their evidence')
     if gb and gb.get('of'): out['main']['Places'].append({'field': 'Species listed in places (GBIF record)', 'kind': 'Species in places', 'count': gb['of'], 'complete': None, 'sourced': [gb['value'], gb['of']]})
