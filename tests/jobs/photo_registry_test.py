@@ -66,6 +66,14 @@ class PhotoRegistryTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "verified-species: species photo metadata is missing an explicit author"):
                     photo_registry.validate()
 
+    def test_place_pictures_are_checked_from_their_record_files(self):   # #2020: no combined places.json once the records exist
+        with tempfile.TemporaryDirectory() as tmp:
+            root = os.path.join(tmp, "repo"); os.makedirs(os.path.join(root, "lib")); os.makedirs(os.path.join(root, "photos", "places"))
+            rec = os.path.join(root, "photos", "place-records", "aa"); os.makedirs(rec)
+            with open(os.path.join(rec, "aapark.json"), "w", encoding="utf-8") as f: json.dump({"pic": {"f": "aapark.jpg"}}, f)
+            with patch.object(photo_registry, "__file__", os.path.join(root, "lib", "photo_registry.py")):
+                with self.assertRaises(ValueError): photo_registry.validate()   # the record names a picture that is not there: it is read, and the missing file is found
+
     def test_wikimedia_retry_after_is_bounded(self):
         headers = Message()
         headers["Retry-After"] = "301"
