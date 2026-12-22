@@ -105,7 +105,8 @@ def fixfirst(root, S, rows, nodes=None):
     import identitycheck   # offline: reads data/audit/identity.json, so the count is as old as that file (refresh it with the data-identity job)
     try: wrongrank = identitycheck.mismatches({r['sid']: r for r in _table(root).values() if r.get('sid')}, json.load(open(os.path.join(root, 'data', 'audit', 'identity.json'), encoding='utf-8')))
     except (OSError, ValueError): wrongrank = {}
-    wrongrank = {k: v for k, v in wrongrank.items() if k not in hide}
+    accepted_rows = accepted(root)['names']   # a row the owner accepted by design is not listed here either (a species whose genus is monotypic: Wikipedia has no page for the species)
+    wrongrank = {k: v for k, v in wrongrank.items() if k not in hide and k not in accepted_rows}
     import node_photos
     try: orphans = node_photos.NodePhotos(root).orphans(node_photos.concepts(root))   # same source as the validator's warning, so the two agree
     except SystemExit: orphans = []   # a node names a species row that is not there: the validator reports that first

@@ -39,8 +39,8 @@ def strip_kind(source):
     """The research text without its `Kind: X.` label: the label is for the app, not a fact about the place, and the writer copied it into sentences (#1311)."""
     return re.sub(r' Kind: [^.\n]*\.', '', source)
 
-def check(draft, source, kind=''):
-    """None when the draft is usable, else the reason. `kind` is the place's Kind label: a draft that uses it when the Wikipedia text does not is refused."""
+def check(draft, source, kind='', ids=()):
+    """None when the draft is usable, else the reason. `kind` is the place's Kind label: a draft that uses it when the Wikipedia text does not is refused. `ids` are the place's node ids: a draft that uses one as a name ("americanbeaver") is refused, unless the research text has that word."""
     source = strip_kind(source)
     st, wy = draft.get('story', '').strip(), draft.get('matters', '').strip()
     if not st or not wy: return 'story or matters is empty'
@@ -52,6 +52,8 @@ def check(draft, source, kind=''):
     if bad: return 'numbers not in the research text: ' + ', '.join(bad)
     low = source.lower(); miss = sorted(w for w in capwords(st + ' ' + wy) if w.lower() not in low)
     if miss: return 'names not in the research text: ' + ', '.join(miss[:8])
+    words_in = set(re.findall(r'[a-z0-9]+', (st + ' ' + wy).lower())); leaked = sorted(i for i in ids if len(i) >= 8 and i in words_in and i not in low)
+    if leaked: return 'uses a node id as a name (not in the research text): ' + ', '.join(leaked[:5])
     if kind and kind.lower() in (st + ' ' + wy).lower() and kind.lower() not in low: return 'states the Kind label (%s), which the Wikipedia text does not say' % kind
     return None
 

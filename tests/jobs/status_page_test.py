@@ -88,3 +88,6 @@ for _sub in ('Place nodes by type', 'Species nodes by food web level'):
     assert _g and sum(x['value'] for x in _g) <= _g[0]['of'], _sub
 assert sum(x['value'] for x in _st if x.get('sub') == 'Place nodes by type') == _v['Place nodes']
 print('node split ok')
+_wr = [r for r in P if r['what'].startswith('Rows on a Wikipedia page of the wrong rank')]   # #1142: a species whose genus is monotypic sits on the genus page by design (accepted.json), so it is not listed
+assert _wr and all(r['count'] == 0 for r in _wr), _wr
+print('wrong-rank row ok')
