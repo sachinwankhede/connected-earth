@@ -162,6 +162,16 @@ class Update(Base):
         import place_inputs; st = place_inputs.PlaceInputs(self.d).recs['p1']['story']['from']; self.assertEqual(st['src'], 'https://en.wikipedia.org/wiki/Park_One_Image')
         r = self.pl.update('p1', {'storysrc': 'yes'}, dry=True); self.assertEqual(r['status'], 'updated')
 
+    def test_a_flagged_story_comes_off_with_its_record(self):
+        # #1438: `dropstory` removes the story, its "why it matters" and its story record; a place with no story is unchanged
+        e = json.load(open(self.pl.path('p1'))); e.update(story='A story.', matters='Why.'); json.dump(e, open(self.pl.path('p1'), 'w')); self.pl = P.Places(self.d)
+        self.assertEqual(self.pl.update('p1', {'storysrc': 'yes'})['status'], 'updated')
+        self.assertEqual(self.pl.update('p1', {'dropstory': 'yes'}, dry=True)['status'], 'updated'); self.assertIn('story', json.load(open(self.pl.path('p1'))))
+        self.assertEqual(self.pl.update('p1', {'dropstory': 'yes'})['status'], 'updated')
+        e = json.load(open(self.pl.path('p1'))); self.assertNotIn('story', e); self.assertNotIn('matters', e)
+        import place_inputs; self.assertNotIn('story', place_inputs.PlaceInputs(self.d).recs.get('p1', {}))
+        self.assertEqual(self.pl.update('p1', {'dropstory': 'yes'})['status'], 'unchanged')
+
     def test_a_source_entry_needs_the_day_it_was_read(self):
         # #1662: an entry added to the sources list with no `at` is refused; an old undated one may stay, a dated one may be added
         old = [{'title': 'Old page', 'url': 'https://example.org/old'}]   # an old entry with no date
