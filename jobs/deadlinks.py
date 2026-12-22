@@ -66,9 +66,13 @@ def find_missing(place, get, lookup, choose, revision_of, wurl, base, today):
     """-> (changes {'sources': [...], 'imgwiki': title} or None, report text) for a place that has no Wikipedia source at all (#2003, #1969): its own article is looked up the way a dead link is (the park-word title, a close name, the place's state, within 80 km). Nothing is added unless that finds exactly one article that is not a disambiguation page and Wikipedia gives its revision."""
     place_s = str(place.get('place') or ''); state = place_s[:-5] if place_s.endswith(', USA') else None
     if not state: return None, 'not a US place: left as it is'
-    pg, note = choose(place['name'], state, place['lat'], place['lon'], lookup(place['name'], state))
-    if not pg: return None, note + ' (no Wikipedia source and no close article)'
-    if disambiguation(get, [pg['title']]): return None, 'found %r but it is a disambiguation page' % pg['title']
+    pages = lookup(place['name'], state); skip = set()
+    for _ in range(3):   # a disambiguation page is not an article: look for the next close page ("Cumberland Trail" is one; the park is "Justin P. Wilson Cumberland Trail State Park", 22 Dec)
+        pg, note = choose(place['name'], state, place['lat'], place['lon'], pages, skip)
+        if not pg: return None, note + (' (no Wikipedia source and no close article)' if not skip else ' (the close pages found are disambiguation pages: %s)' % ', '.join(sorted(skip)))
+        if not disambiguation(get, [pg['title']]): break
+        skip.add(pg['title'])
+    else: return None, 'found only disambiguation pages: ' + ', '.join(sorted(skip))
     rev = revision_of(get, pg['title'])
     if not rev: return None, 'found %r but Wikipedia gave no revision' % pg['title']
     srcs = [dict(x) for x in place.get('sources') or []]; srcs.insert(0, {'title': 'Wikipedia: ' + base(pg['title']), 'url': wurl(pg['title']), 'at': today, 'rev': rev})
