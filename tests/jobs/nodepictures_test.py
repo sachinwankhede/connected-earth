@@ -57,7 +57,7 @@ class NodeAcquireTests(unittest.TestCase):
         files = os.listdir(os.path.join(self.d, 'photos', 'nodes')); self.assertEqual(files, [w.pics['sunbeam']['f']])
         from PIL import Image
         self.assertEqual(Image.open(os.path.join(self.d, 'photos', 'nodes', files[0])).size, (192, 128))
-        self.assertEqual(sorted(os.listdir(os.path.join(self.d, 'photos'))), ['node_missing.json', 'node_pictures.json', 'node_tried.json', 'nodes'])
+        self.assertEqual(sorted(os.listdir(os.path.join(self.d, 'photos'))), ['node-records', 'node_missing.json', 'node_tried.json', 'nodes'])
         self.assertEqual(w.pics['sunbeam']['wiki'], 'Sunbeam')
 
     def test_a_wikipedia_miss_is_recorded_and_commons_then_holds_it_for_30_days(self):

@@ -55,8 +55,7 @@ class Jobs(unittest.TestCase):
         self.assertEqual(D.run(self.root, [{'id': 'osprey', 'reason': 'test'}], dry=True)[0]['status'], 'removed'); self.assertTrue(os.path.exists(self.path('osprey')))
         self.assertEqual(D.run(self.root, [{'id': 'osprey', 'reason': 'test'}])[0]['status'], 'removed')
         self.assertFalse(os.path.exists(self.path('osprey'))); self.assertTrue(os.path.exists(self.path('other')))
-        self.assertEqual(json.load(open(os.path.join(self.root, 'photos', 'journey_pictures.json'))), {})
-        self.assertEqual(json.load(open(os.path.join(self.root, 'photos', 'journey_large.json'))), {})
+        import journey_pics; jp = journey_pics.load(self.root); self.assertEqual((jp['pics'], jp['large']), ({}, {}))   # the records, or the old lists (#2020)
         self.assertFalse(os.path.exists(os.path.join(self.root, 'photos', 'journeys', 'osprey.webp')))
         self.assertFalse(os.path.exists(os.path.join(self.root, 'photos', 'journeys-lg', 'osprey.webp')))
 

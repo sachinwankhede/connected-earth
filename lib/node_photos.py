@@ -2,13 +2,14 @@
 """node_photos.py: the one writer for the pictures of non-species food-web nodes (sunlight, rain, soil, decomposers...; #976, docs/DATA-PLAN.md "Credits").
 
 A node is named by its concept: the id is the slug of the node's `wiki` title (`Sunbeam` -> `sunbeam`; owner, 16 Nov), so the 1,519 Sunlight nodes of 1,548 places share one picture.
-A node picture is its row in `photos/node_pictures.json` (the shared credit record: a author, l licence, lu licence link, p source page, f file, page, wiki, built, checkedAt; no `expires`,
+A node picture is its record in `photos/node-records/<xx>/<id>.json` ({pic: the credit row}; before #2020 its row in `photos/node_pictures.json`) (the shared credit record: a author, l licence, lu licence link, p source page, f file, page, wiki, built, checkedAt; no `expires`,
 owner 16 Nov) and the 192 px file `photos/nodes/<f>` the app shows. A concept with no usable picture is in `photos/node_missing.json` (one retry policy, photo_registry.negative_entry);
 a node without a picture keeps its icon. Same method names as lib/species_photos.py. commit() writes files first, lists last, deletions after, so a killed job leaves at worst a file no list
 mentions (check() finds it, repair() removes it)."""
 import hashlib, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import photo_registry as pr
+import picture_records as rec
 import author_clean as ac
 from place_photos import CreditRepair, author_missing, _read, _write_bytes, _write_json
 
@@ -42,11 +43,13 @@ def concepts(root='.'):
 class NodePhotos(CreditRepair):
     """The ledger photos/node_tried.json {node id: {source: date}} is the same as the other kinds' (#1183). When the file does not exist (every checkout before the first commit) it is read as the
     migration: each missing record gives wikipedia and commons its date, because one run tried both. The file is then written by the next commit(); the app and the build never read it."""
-    def lists(self): return [('node_pictures.json', self.pics), ('node_missing.json', self.miss_), ('node_tried.json', self.tried)]
+    def lists(self): return [('node-records', self.pics), ('node_missing.json', self.miss_), ('node_tried.json', self.tried)]
 
     def __init__(self, root='.'):
         self.root = root; p = lambda parts: os.path.join(root, *parts)
-        self.pics = _read(p(PICS)); self.miss_ = _read(p(MISSING)); self.tried = _read(p(TRIED)); self._write = {}; self._delete = []
+        self.miss_ = _read(p(MISSING)); self.tried = _read(p(TRIED)); self._write = {}; self._delete = []
+        if rec.has(root, rec.NODES): self._saved = rec.read_all(root, rec.NODES); self.pics = {k: r['pic'] for k, r in self._saved.items() if 'pic' in r}   # #2020: one file per node
+        else: self._saved = {}; self.pics = _read(p(PICS))   # the old combined list: the next commit writes every node's own file, then removes it
         if not os.path.exists(p(TRIED)):   # the migration: the hold of a source was read from the missing record's date until now
             for nid, e in self.miss_.items():
                 d = str(e.get('checkedAt', ''))[:10]
@@ -87,7 +90,10 @@ class NodePhotos(CreditRepair):
 
     def commit(self):
         for path, data in self._write.items(): _write_bytes(path, data)
-        for parts, obj in ((PICS, self.pics), (MISSING, self.miss_), (TRIED, self.tried)): _write_json(os.path.join(self.root, *parts), obj, indent=0 if parts != TRIED else None)
+        cur = {k: {'pic': e} for k, e in self.pics.items()}; rec.write_changed(self.root, rec.NODES, cur, self._saved, _write_json); self._saved = cur
+        for parts, obj in ((MISSING, self.miss_), (TRIED, self.tried)): _write_json(os.path.join(self.root, *parts), obj, indent=0 if parts != TRIED else None)
+        try: os.remove(os.path.join(self.root, *PICS))   # the old combined list goes once every record is written
+        except OSError: pass
         keep = {self._path(e['f']) for e in self.pics.values()}
         for path in self._delete:
             if path not in keep and path not in self._write:   # a file another concept still shows stays
