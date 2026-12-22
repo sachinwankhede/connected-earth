@@ -1,6 +1,7 @@
 """lib/species_pics.py: the pictures by species id read the same from the old (title-keyed) and the new (sid-keyed) shape (#934, phase 2)."""
 import json, os, sys, tempfile, unittest
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'lib'))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')); import species_fixture as SF
 import species_pics as sp
 
 def w(root, rel, obj):
@@ -32,8 +33,8 @@ class ReaderTests(unittest.TestCase):
         d = sp.load(old_shape()); self.assertEqual(sorted(d['titles']), ['Arctic wolf', 'Gray wolf', 'Rain']); self.assertEqual(sorted(d['title_large']), ['Gray wolf', 'Rain'])
 
     def test_new_shape_is_read_as_it_is(self):
-        r = tempfile.mkdtemp(); w(r, 'photos/species_pictures.json', {'canis-lupus': {'f': 'gw.webp', 'a': 'X', 'l': 'CC BY 4.0', 'wiki': 'Gray wolf', 'page': 'Wolf'}})
-        w(r, 'photos/species_large.json', {'canis-lupus': 'gw.webp'})
+        r = tempfile.mkdtemp(); SF.put_list(r, 'pic', {'canis-lupus': {'f': 'gw.webp', 'a': 'X', 'l': 'CC BY 4.0', 'wiki': 'Gray wolf', 'page': 'Wolf'}})
+        SF.put_list(r, 'large', {'canis-lupus': 'gw.webp'})
         d = sp.load(r); self.assertEqual(d['shape'], 'sid'); self.assertEqual(d['pics']['canis-lupus']['page'], 'Wolf'); self.assertEqual(d['titles']['Gray wolf']['f'], 'gw.webp')
         self.assertEqual(d['title_large'], {'Gray wolf': 'gw.webp'}); self.assertEqual(d['medium'], {}); self.assertEqual(d['missing'], {})
 

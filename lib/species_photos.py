@@ -29,8 +29,7 @@ class SpeciesPhotos(CreditRepair):
     def __init__(self, root='.'):
         self.root = root; p = lambda parts: os.path.join(root, *parts)
         self.miss_ = _read(p(MISSING)); self.tried = _read(p(TRIED))
-        if sp.has_records(root): self._saved = sp.read_records(root); self.pics, self.medium, self.large = sp.split_records(self._saved)   # #2017: one file per species
-        else: self._saved = {}; self.pics = _read(p(PICS)); self.medium = _read(p(MEDIUM)); self.large = _read(p(LARGE))   # the old combined lists: every species is written to its own file by the next commit, then the lists are removed
+        self._saved = sp.read_records(root); self.pics, self.medium, self.large = sp.split_records(self._saved)   # one file per species (#2017); none yet means an empty set
         self._write = {}; self._delete = []   # path -> bytes to write; paths to delete after the lists are written
 
     def _path(self, parts, name): return os.path.join(self.root, *parts, name)
@@ -116,9 +115,6 @@ class SpeciesPhotos(CreditRepair):
             try: os.remove(self._record_path(sid))
             except OSError: pass
         self._saved = cur
-        for parts in (PICS, MEDIUM, LARGE):   # the old combined lists go once every record is written
-            try: os.remove(os.path.join(self.root, *parts))
-            except OSError: pass
         keep = {self._path(SMALL_DIR, e['f']) for e in self.pics.values()} | {self._path(MEDIUM_DIR, n) for n in self.medium.values()} | {self._path(LARGE_DIR, n) for n in self.large.values()}
         for path in self._delete:
             if path not in keep and path not in self._write:   # a file another species still shows stays

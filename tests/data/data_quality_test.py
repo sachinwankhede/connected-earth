@@ -6,6 +6,7 @@ import tempfile
 import unittest
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')); import species_fixture as SF
 from build.data_quality import report
 
 
@@ -28,7 +29,7 @@ class DataQualityReportTest(unittest.TestCase):
                 "Complete": valid_photo,
                 "Incomplete": {"a": "Unknown", "sha256": 5},
             })
-            self.write_json(root, "photos/species_pictures.json", {"a-b": {"f": "x.webp", "a": "Someone", "l": "CC BY 4.0"}, "c-d": {"f": "y.webp", "a": "Unknown author", "l": "CC0"}})
+            SF.put_list(root, 'pic', {"a-b": {"f": "x.webp", "a": "Someone", "l": "CC BY 4.0"}, "c-d": {"f": "y.webp", "a": "Unknown author", "l": "CC0"}})
             self.write_json(root, "data/journeys/links.json", {
                 "order": ["eco1", "eco2"],
                 "cross": [

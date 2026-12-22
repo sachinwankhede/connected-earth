@@ -42,7 +42,7 @@ def split_records(recs):
     return ({s: r['pic'] for s, r in recs.items() if 'pic' in r}, {s: r['medium'] for s, r in recs.items() if 'medium' in r}, {s: r['large'] for s, r in recs.items() if 'large' in r})
 
 
-def new_shape(root='.'): return has_records(root) or os.path.exists(os.path.join(root, 'photos', 'species_pictures.json'))   # the old combined list is read until the records are written (#2017)
+def new_shape(root='.'): return has_records(root)   # the pictures are one record per species since #2017
 
 
 def load(root='.', titles=None):
@@ -52,8 +52,7 @@ def load(root='.', titles=None):
     `f` (the picture file name: the 192 px file in species-md since #1188, the 96 px file in species/ before), `wiki` (the title the picture was found under), `page` (the Wikipedia page the species page links to) and `u` (the source path the larger copies
     are made from; a job that stores a picture in the new shape sets both)."""
     if new_shape(root):
-        if has_records(root): pics, medium, large = split_records(read_records(root))
-        else: pics, medium, large = _read(root, 'photos', 'species_pictures.json'), _read(root, 'photos', 'species_medium.json') or {}, _read(root, 'photos', 'species_large.json') or {}
+        pics, medium, large = split_records(read_records(root))
         d = {'pics': pics, 'medium': medium, 'large': large, 'missing': _read(root, 'photos', 'species_missing.json') or {}, 'shape': 'sid'}
         d['titles'] = by_title(d['pics']); d['title_large'] = {}; d['title_medium'] = {}
         for sid in sorted(d['pics']):

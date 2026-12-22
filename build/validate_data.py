@@ -369,6 +369,8 @@ def check(root):
                     errs.append('outline %s: ring %d has a point outside lon -180..180 / lat -90..90' % (f, n))
     if len(dup_rings) > OUTLINE_DUPLICATE_RING_LIMIT: errs.append('%d outlines store a ring twice, over the limit of %d (#1845): the outline writers drop a repeated ring; clean old ones with data-outlines dedupe, first %s' % (len(dup_rings), OUTLINE_DUPLICATE_RING_LIMIT, ', '.join(dup_rings[:5])))
     sys.path.insert(0, os.path.join(os.path.dirname(HERE), 'lib'))   # species pictures (#934): keyed by species id, checked by their one writer (lib/species_photos.py); a missing list is an empty one
+    for f in ('species_pictures.json', 'species_medium.json', 'species_large.json'):   # the species pictures are one record per species since #2017: a combined list must not come back
+        if os.path.exists(os.path.join(root, 'photos', f)): errs.append('photos/%s: the species pictures are one record per species (photos/species-records); this combined list must not exist' % f)
     import species_photos; spw = species_photos.SpeciesPhotos(root); errs += spw.check(); errs += species_sid_errors(spw, {r.get('sid') for r in sp.values()} - node_sids)
     dirty_sp = spw.dirty_authors()   # an error since the cleanauthors job cleaned the stored rows (15 Nov, #964), as for places
     if dirty_sp: (errs if DIRTY_AUTHOR_IS_ERROR else warns).append('photos/species-records: %d stored author(s) need cleaning (lib/author_clean.py), first %s' % (len(dirty_sp), ', '.join(dirty_sp[:5])))
