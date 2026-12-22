@@ -7,6 +7,8 @@ import os
 import re
 import struct
 import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import place_pics   # the one reader of the place pictures (#2020)
 import urllib.parse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -179,8 +181,7 @@ def validate():
     errors = []
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     place_dir = os.path.join(root, "photos", "places")
-    with open(os.path.join(place_dir, "places.json"), encoding="utf-8") as f:
-        places = json.load(f)
+    places = place_pics.load(root)["pics"]   # one record file per place (#2020), or the old combined list
     for title, row in places.items():
         relative = row.get("f", "")
         if not isinstance(relative, str) or not relative or os.path.isabs(relative) or any(part in (".", "..") for part in relative.split("/")):
