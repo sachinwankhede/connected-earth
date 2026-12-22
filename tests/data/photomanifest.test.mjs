@@ -2,10 +2,11 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import { placePictureRows } from '../placepictures.mjs';
 
 test('every stored place photo is a photo with credit and a file on disk', () => {
   const dir = new URL('../../photos/places/', import.meta.url);
-  const man = JSON.parse(fs.readFileSync(new URL('places.json', dir), 'utf8'));
+  const man = placePictureRows(new URL('../..', import.meta.url).pathname.replace(/\/$/, ''));   // the list or, once it moved, the place records (#2020)
   // no bare "arrowhead" (the National Park Service logo already says logo or is an .svg): Arrowhead State Park has a real photo with that word in its file name (#675)
   const notPhoto = /logo|emblem|coat[_ ]of[_ ]arms|seal[_ ]of|(^|[_ ])flag([_ .]|$)|\.svg/i;
   const bad = [];
