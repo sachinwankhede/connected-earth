@@ -91,6 +91,14 @@ class BaseNodes(unittest.TestCase):   # #1544: regenerate adds the sunlight node
         self.assertEqual(T.base_nodes(have, self.TAB), ([], []))
         self.assertEqual(T.base_nodes(self.place(nodes=[{'id': 'deer', 'sp': 'cervus', 'xh': .6}]), self.TAB), ([], []))   # a node with no link would break N3
 
+    def test_rainfall_and_soil_come_too_and_a_specific_soil_is_kept(self):
+        tab = dict(self.TAB, rainfall={'sk': 'resource'}, **{'soil-and-nutrients': {'sk': 'resource'}, 'thin-alpine-soil': {'sk': 'resource'}})
+        nodes, raw = T.base_nodes(self.place(), tab)
+        self.assertEqual([n['id'] for n in nodes], ['sun', 'rain', 'soil'])
+        self.assertEqual(len(raw), 6)
+        p = self.place(); p['nodes'].append({'id': 'ground', 'sp': 'thin-alpine-soil', 'xh': .8}); p['raw'].append(['ground', 'oak', 'r'])
+        self.assertEqual([n['id'] for n in T.base_nodes(p, tab)[0]], ['sun', 'rain'])
+
     def test_the_id_does_not_clash_with_a_node_of_the_place(self):
         p = self.place(); p['nodes'].append({'id': 'sun', 'sp': 'cervus', 'xh': .9})
         self.assertEqual(T.base_nodes(p, self.TAB)[0][0]['id'], 'sun2')
