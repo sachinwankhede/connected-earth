@@ -2,7 +2,7 @@
 """regenerate.py: look for new data for places that already exist and make them better (#1326; owner 6 Dec: "regenerate .. looks for new data for existing place and makes it better, follows all rules"). One operation of the place writer (lib/places.py): `merge` is the pure step, the web is built by jobs/addplace.py `build_web` with today's rules (species from the outline plus 2 km, GloBI and Wikipedia links).
 For a place that misses a P7 floor, the species recorded in its area (jobs/draft.py: outline plus 2 km, else the circle) and who eats whom (GloBI, Wikipedia `w`) are built in a scratch folder like a new place. `merge` then adds only what the place does not have: a species with a row of the master list and at least one eating link that carries evidence, with that link and its evidence, and for a plant the link from the sun. Nothing without a source, nothing removed, no node left without a link; the writer refuses the result if admission gets worse.
 Shared steps (owner 9 Dec, #1456: regenerate reuses, never copies): the search shape is `search_shape` (over jobs/draft.py), a species in a shape is `gbif_record`, the list of a place's species is `lib/place_inputs.species_of`; a new mode calls these.
-Usage: regenerate.py --ids "madagascar|labigcypress" (`id:km` gives a search radius for a place with no outline; `id:base` adds the sunlight node a place lacks (#1544); `id:check` reports the species of a place with no sighting inside its outline plus 2 km (Rule 1, nothing written); `id:auto` takes it from the place's area on Wikidata, 6 km when none is on record, none when over 50 km) [--dry] [--out result.json]   (run from the repository root)"""
+Usage: regenerate.py --ids "madagascar|labigcypress" (`id:km` gives a search radius for a place with no outline; `id:base` adds the sunlight, rainfall and soil nodes a place lacks (#1544); `id:check` reports the species of a place with no sighting inside its outline plus 2 km (Rule 1, nothing written); `id:auto` takes it from the place's area on Wikidata, 6 km when none is on record, none when over 50 km) [--dry] [--out result.json]   (run from the repository root)"""
 import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
@@ -40,14 +40,21 @@ def merge(place, gen, rows, cap=34):
     return nodes, raw, ev, sorted(cand[g]['id'] for g in cand if g in keep)
 
 
+BASE = (('sunlight', 'sun', 0.12), ('rainfall', 'rain', 0.34), ('soil-and-nutrients', 'soil', 0.58))   # the same ids and positions `jobs/autogen.py` gives a generated place
+
+
 def base_nodes(place, tab):
-    """([nodes], [raw links]) that give `place` the sunlight node it lacks (#1544, owner 12 Dec: regenerate adds nodes too): the energy source of every food web, valid for every place, so it needs no source. It is linked to each plant of the place the way jobs/autogen.py links a new place (`r`, a resource link, no feeding record). Nothing is added when the place has a sunlight node or has no plant to link (a node with no link would break N3). Rainfall and soil are not added here: older places carry specific nodes for them (monsoon rain, acidic forest soil) and a generic one would duplicate those."""
-    if any(n.get('sp') == 'sunlight' for n in place.get('nodes') or []) or 'sunlight' not in tab: return [], []
-    plants = [n['id'] for n in place['nodes'] if (tab.get(n.get('sp')) or {}).get('tl') == 1 and (tab.get(n.get('sp')) or {}).get('sk') in ('taxon', 'group')]   # a producer group (phytoplankton) takes sunlight too
+    """([nodes], [raw links]) that give `place` the base nodes it lacks, sunlight, rainfall, soil and nutrients (#1544, owner 12 Dec: regenerate adds nodes too): the abiotic inputs of every food web, valid for every place, so they need no source. Each is linked to every plant (a producer group such as phytoplankton takes them too) and to nothing else; a place with no plant gets none, since a node with no link breaks N3. A place that has a more specific soil (thin alpine soil) keeps it and gets no second one. The decomposer node is in every place, so it is not handled here."""
+    have = [n.get('sp') or '' for n in place.get('nodes') or []]
+    plants = [n['id'] for n in place['nodes'] if (tab.get(n.get('sp')) or {}).get('tl') == 1 and (tab.get(n.get('sp')) or {}).get('sk') in ('taxon', 'group')]
     if not plants: return [], []
-    ids = {n['id'] for n in place['nodes']}; nid = 'sun'; k = 2
-    while nid in ids: nid = 'sun%d' % k; k += 1
-    return [{'id': nid, 'sp': 'sunlight', 'xh': 0.12}], [[nid, x, 'r'] for x in plants]
+    ids = {n['id'] for n in place['nodes']}; nodes = []; raw = []
+    for sp, base, xh in BASE:
+        if sp not in tab or sp in have or (sp == 'soil-and-nutrients' and any('soil' in h for h in have)): continue
+        nid = base; k = 2
+        while nid in ids: nid = '%s%d' % (base, k); k += 1
+        ids.add(nid); nodes.append({'id': nid, 'sp': sp, 'xh': xh}); raw += [[nid, x, 'r'] for x in plants]
+    return nodes, raw
 
 
 def cd_links(place, tab, pairs):
@@ -341,9 +348,9 @@ def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, 
         want = (radii or {}).get(pid)
         if isinstance(want, tuple) and want[0] == 'wiki':   # `id:wiki=Latin name,Latin name`: what Wikipedia says about those species at this place, nothing is written
             out.append(dict(id=pid, status='checked', stage=p.get('stage', 'main'), wiki=wiki_evidence(p, want[1]))); continue
-        if want == 'base':   # `id:base` (#1544): the sunlight node a place lacks, with its links to the plants; nothing else changes
+        if want == 'base':   # `id:base` (#1544): the base nodes (sunlight, rainfall, soil) a place lacks, with their links to the plants; nothing else changes
             bn, br = base_nodes(p, tab)
-            if not bn: out.append({'id': pid, 'status': 'unchanged', 'reason': 'has a sunlight node or no plant to link'}); continue
+            if not bn: out.append({'id': pid, 'status': 'unchanged', 'reason': 'has every base node or no plant to link'}); continue
             r = w.update(pid, promote(w, p, {'nodes': list(p['nodes']) + bn, 'raw': list(p.get('raw') or []) + br}), dry=dry)
             out.append({'id': pid, 'status': r['status'], 'added': [n['id'] for n in bn], 'links': len(br), 'reason': r.get('reason'), 'errors': r.get('errors')}); continue
         if want == 'genus':   # `id:genus`: the species of each genus row that GBIF records in the place; nothing is written
