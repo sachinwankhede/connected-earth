@@ -296,11 +296,12 @@ def record_counts(root, tab):
     import re
     day = lambda x: bool(re.match(r'^\d{4}-\d\d-\d\d', str((x or {}).get('at') or '')))
     rows = [r for r in tab.values() if r.get('stage') != 'pilot' and (r.get('sk') or 'taxon') == 'taxon']
-    cons = [r for r in rows if r.get('cons')]; desc = [r for r in rows if r.get('desc')]
+    cons = [r for r in rows if r.get('cons')]; desc = [r for r in rows if r.get('desc') or (r.get('descFrom') or {}).get('rule') == 'role-v1']   # role-v1 rows store no sentence: the page builds it (#1921)
     out = [('Species with a conservation status', len(cons), len(rows), 'Species and groups', 'Optional: not every species has one'),
            ('Conservation statuses with the day they were read', sum(1 for r in cons if day(r['cons'])), len(cons), 'Species and groups', 'Where the facts came from'),
            ('Species names with their source and day', sum(1 for r in rows if (r.get('nameFrom') or {}).get('src') and day(r.get('nameFrom'))), len(rows), 'Species and groups', 'Where the facts came from'),
            ('Trophic levels with their rule and day', sum(1 for r in rows if (r.get('tlFrom') or {}).get('rule') and day(r.get('tlFrom'))), len(rows), 'Species and groups', 'Where the facts came from'),
+           ('Species with a description on the page', len(desc), len(rows), 'Species and groups', 'What the page shows (a stored sentence, or the role sentence the build makes)'),
            ('Species descriptions with their rule', sum(1 for r in desc if (r.get('descFrom') or {}).get('rule')), len(desc), 'Species and groups', 'Where the facts came from')]
     import place_inputs; recs = place_inputs.PlaceInputs(root).recs; d = os.path.join(root, 'data', 'places'); n = txt = st = stored = web = webrec = 0
     for f in sorted(os.listdir(d)):
@@ -457,12 +458,12 @@ MAIN_FIELDS = [
     ('Places', 'Stories', 'Place stories', 'Stories with a record of their source page'), ('Places', 'Pictures', 'Place pictures', 'Place pictures with a credit'), ('Places', 'Outlines', 'Place outlines', 'Outlines with a credit'),
     ('Places', 'Base nodes (sun, rain, soil, decomposers)', 'Places with all four base nodes (sunlight, rainfall, soil, decomposers)', None),
     ('Places', 'Park summaries (with Wikipedia revision)', 'Parks with a summary and its Wikipedia revision', 'Parks with a summary and its Wikipedia revision'),
-    ('Places', 'Place text (blurb, notes, tip)', None, 'Place text (blurb, notes, tip) with its rule and day'), ('Places', 'Sources with a read day', None, 'Places with a read day on every source'),
+    ('Places', 'Place text (blurb, notes, tip)', None, 'Place text (blurb, notes, tip) with its rule and day'), ('Places', 'Source pages with their read day', None, 'Places with a read day on every source'),
     ('Places', 'Food webs (what they were built from)', None, 'Food webs with a record of what they were built from'),
     ('Species', 'Taxonomy', 'Species with a taxonomy entry', None), ('Species', 'Trophic level', 'Species with a trophic level', 'Trophic levels with their rule and day'),
     ('Species', 'Summary', 'Species with a summary', 'Species sentences with their Wikipedia revision'), ('Species', 'Picture', 'Species with a picture', 'Species pictures with a credit'),
     ('Species', 'Conservation status', 'Species with a conservation status', 'Conservation statuses with the day they were read'), ('Species', 'Name', None, 'Species names with their source and day'),
-    ('Species', 'Description', None, 'Species descriptions with their rule'), ('Species', 'Group summary', 'Groups with a summary', None), ('Species', 'Group picture', 'Groups with a picture', 'Group pictures with a credit'),
+    ('Species', 'Description', 'Species with a description on the page', 'Species descriptions with their rule'), ('Species', 'Group summary', 'Groups with a summary', None), ('Species', 'Group picture', 'Groups with a picture', 'Group pictures with a credit'),
     ('Species', 'Other nodes: picture (soil, sun, water...)', 'Node pictures (soil, sun, water, climate...)', 'Node pictures with a credit'), ('Species', 'Other nodes: summary', 'Other rows with a summary', None),
     ('Journeys', 'Pictures', 'Journey pictures', 'Journey pictures with a credit'), ('Journeys', 'Source', None, 'Journeys with a source'),
 ]
