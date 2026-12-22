@@ -1,0 +1,19 @@
+{
+ "large": "txbastrop.webp",
+ "pic": {
+  "a": "Larry D. Moore",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "txbastrop.jpg",
+  "fetchedAt": null,
+  "height": 230,
+  "l": "CC BY 4.0",
+  "lu": "https://creativecommons.org/licenses/by/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Bastrop_state_park_lake.jpg",
+  "reviewStatus": "approved",
+  "sha256": "88df6775ceda8d3bfc13dfc7c726ca4ecbcc0643cdfb94d842a96813f6ecf7ca",
+  "w": "https://en.wikipedia.org/wiki/Bastrop_State_Park",
+  "width": 330,
+  "wiki": "Bastrop State Park"
+ }
+}

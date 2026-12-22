@@ -1,0 +1,19 @@
+{
+ "large": "costateforest.webp",
+ "pic": {
+  "a": "Jeffrey Beall",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "costateforest.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY 4.0",
+  "lu": "https://creativecommons.org/licenses/by/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:North_Michigan_Creek_Reservoir.JPG",
+  "reviewStatus": "approved",
+  "sha256": "6526181f87879b0234c6e4c33cdf94cbf0ac73a560af0a8ac306d64990279330",
+  "w": "https://en.wikipedia.org/wiki/State_Forest_State_Park",
+  "width": 330,
+  "wiki": "State Forest State Park"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "ncenoriver.webp",
+ "pic": {
+  "a": "Zanter at English Wikipedia",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "ncenoriver.jpg",
+  "fetchedAt": null,
+  "height": 440,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Eno_Park_Footbridge.jpg",
+  "reviewStatus": "approved",
+  "sha256": "ea3e19a70ae09d625e710c965abb72a26f18d7f44f9d7f922b08efd407c1b17c",
+  "w": "https://en.wikipedia.org/wiki/Eno_River_State_Park",
+  "width": 330,
+  "wiki": "Eno River State Park"
+ }
+}

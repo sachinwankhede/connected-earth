@@ -1,0 +1,19 @@
+{
+ "large": "himalaya.webp",
+ "pic": {
+  "a": "Vyacheslav Argenberg",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "himalaya.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY 4.0",
+  "lu": "https://creativecommons.org/licenses/by/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Valley%2C_Tengboche%2C_Mountains_of_Nepal.jpg",
+  "reviewStatus": "approved",
+  "sha256": "be8c9bab10f6435ecb03024e735f93be7209bf094d1e359941771ad45165ca72",
+  "w": "https://en.wikipedia.org/wiki/Sagarmatha_National_Park",
+  "width": 330,
+  "wiki": "Sagarmatha National Park"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "ardaisy.webp",
+ "pic": {
+  "a": "Tony Webster from Minneapolis, Minnesota, United States",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "ardaisy.jpg",
+  "fetchedAt": null,
+  "height": 200,
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Daisy_State_Park%2C_Arkansas_%2846610185055%29.jpg",
+  "reviewStatus": "approved",
+  "sha256": "3413a058e8a9d94ed0dcfb4e60feb63d50c83718d4a8558f78bfcae732310209",
+  "w": "https://en.wikipedia.org/wiki/Daisy_State_Park",
+  "width": 330,
+  "wiki": "Daisy State Park"
+ }
+}

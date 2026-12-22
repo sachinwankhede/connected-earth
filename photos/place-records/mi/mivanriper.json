@@ -1,0 +1,19 @@
+{
+ "large": "mivanriper.webp",
+ "pic": {
+  "a": "Steven Isaacson",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "mivanriper.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Van_Riper_State_Park.jpg",
+  "reviewStatus": "approved",
+  "sha256": "53632769914699150b78a0699ce3777010d7199c1f6f0a4e29e53bd5fc206c4f",
+  "w": "https://en.wikipedia.org/wiki/Van_Riper_State_Park",
+  "width": 330,
+  "wiki": "Van Riper State Park"
+ }
+}

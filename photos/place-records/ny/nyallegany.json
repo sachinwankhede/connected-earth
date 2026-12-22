@@ -1,0 +1,19 @@
+{
+ "large": "nyallegany.webp",
+ "pic": {
+  "a": "Andre Carrotflower",
+  "checkedAt": "2026-11-25T21:42:20.447000+00:00",
+  "f": "nyallegany.jpg",
+  "fetchedAt": "2026-11-25T21:42:20.447000+00:00",
+  "height": 198,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Administration_Building%2C_Allegany_State_Park%2C_New_York_-_20210316.jpg",
+  "reviewStatus": "approved",
+  "sha256": "c8a15237019b26b3696d19da346e937d5db1bb73669cab8a75b9e1f760087c16",
+  "w": "https://en.wikipedia.org/wiki/Allegany_State_Park",
+  "width": 330,
+  "wiki": "Allegany State Park"
+ }
+}

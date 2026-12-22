@@ -1,0 +1,19 @@
+{
+ "large": "whjungfrau.webp",
+ "pic": {
+  "a": "Carsten Steger",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "whjungfrau.jpg",
+  "fetchedAt": null,
+  "height": 216,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Finsteraarhorn_%28view_from_the_east%29.jpg",
+  "reviewStatus": "approved",
+  "sha256": "02b89c2da6897299df2c5b60bfac58eb0ffeff15ee39f995f831cbde1d4169f7",
+  "w": "https://en.wikipedia.org/wiki/Jungfrau-Aletsch_protected_area",
+  "width": 330,
+  "wiki": "Swiss Alps Jungfrau-Aletsch"
+ }
+}

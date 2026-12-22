@@ -1,0 +1,19 @@
+{
+ "large": "paelk.webp",
+ "pic": {
+  "a": "Tim Engleman",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "paelk.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:East_Branch_Clarion_River_Lake_at_Elk_State_Park.jpg",
+  "reviewStatus": "approved",
+  "sha256": "831bd1664df7d2502603bdb065316c682523e43923a7cdf6d47a309288bfe2bf",
+  "w": "https://en.wikipedia.org/wiki/Elk_State_Park",
+  "width": 330,
+  "wiki": "Elk State Park"
+ }
+}

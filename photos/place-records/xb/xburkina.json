@@ -1,0 +1,19 @@
+{
+ "large": "xburkina.webp",
+ "pic": {
+  "a": "Marco Schmidt",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "xburkina.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Mekrou_river_in_W-National_Park_MS_6380.JPG",
+  "reviewStatus": "approved",
+  "sha256": "b69eda700ebd36950bdecdb3c5642939bca872ce4a85ff984f8ad5b64ca19dc4",
+  "w": "https://en.wikipedia.org/wiki/W_National_Park",
+  "width": 330,
+  "wiki": "W National Park"
+ }
+}

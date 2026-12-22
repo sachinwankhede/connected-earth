@@ -1,0 +1,19 @@
+{
+ "large": "melilybay.webp",
+ "pic": {
+  "a": "Amy from Derby, USA",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "melilybay.jpg",
+  "fetchedAt": null,
+  "height": 219,
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Lily_Bay_State_Park.jpg",
+  "reviewStatus": "approved",
+  "sha256": "2404693663e3674640eeb18fe36410e6d421c287372289864e2058e2e6164d73",
+  "w": "https://en.wikipedia.org/wiki/Lily_Bay_State_Park",
+  "width": 330,
+  "wiki": "Lily Bay State Park"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "stlurban.webp",
+ "pic": {
+  "a": "Kris from Seattle, USA",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "stlurban.jpg",
+  "fetchedAt": null,
+  "height": 440,
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Forest_Park%2C_St_Louis.jpg",
+  "reviewStatus": "approved",
+  "sha256": "992c32105f3aaa920544038b588b1ba0bbd482a7286ff079dd89fafa9ce71719",
+  "w": "https://en.wikipedia.org/wiki/Forest_Park_%28St._Louis%29",
+  "width": 330,
+  "wiki": "Forest Park (St. Louis)"
+ }
+}

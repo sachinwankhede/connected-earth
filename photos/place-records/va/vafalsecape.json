@@ -1,0 +1,19 @@
+{
+ "large": "vafalsecape.webp",
+ "pic": {
+  "a": "Lago Mar",
+  "checkedAt": "2026-11-15T10:23:48.765723+00:00",
+  "f": "vafalsecape.jpg",
+  "fetchedAt": "2026-11-15T10:23:48.765723+00:00",
+  "height": 247,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:False_Cape_State_Park_Visitor_Center.jpg",
+  "reviewStatus": "approved",
+  "sha256": "53939b6f84a6c7ab95a990dd35cd532045d3d567669764ec930661ba646de46e",
+  "w": "https://en.wikipedia.org/wiki/False_Cape_State_Park",
+  "width": 330,
+  "wiki": "False Cape State Park"
+ }
+}

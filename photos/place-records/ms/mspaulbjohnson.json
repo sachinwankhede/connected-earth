@@ -1,0 +1,19 @@
+{
+ "large": "mspaulbjohnson.webp",
+ "pic": {
+  "a": "Woodlot",
+  "checkedAt": "2026-11-12T22:24:59.298763+00:00",
+  "f": "mspaulbjohnson.jpg",
+  "fetchedAt": "2026-11-12T22:24:59.298763+00:00",
+  "height": 247,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:PBJohnson_State_Park_Nature_Trail.jpg",
+  "reviewStatus": "approved",
+  "sha256": "798c3f5bb3bf4ed0164339e8cc4be3f56e8f386e3e3365d2033a5dc5d4c93aed",
+  "w": "https://en.wikipedia.org/wiki/Paul_B._Johnson_State_Park",
+  "width": 330,
+  "wiki": "Paul B. Johnson State Park"
+ }
+}

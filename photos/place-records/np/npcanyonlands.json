@@ -1,0 +1,19 @@
+{
+ "large": "npcanyonlands.webp",
+ "pic": {
+  "a": "au_ears",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "npcanyonlands.jpg",
+  "fetchedAt": null,
+  "height": 205,
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Green_River_Overlook_Ekker_Butte.jpg",
+  "reviewStatus": "approved",
+  "sha256": "e8f13b5dde02cf0107bbe58c6cf6d230ddb955d866b587dd5d38ec3b3be8cce3",
+  "w": "https://en.wikipedia.org/wiki/Canyonlands_National_Park",
+  "width": 330,
+  "wiki": "Canyonlands National Park"
+ }
+}

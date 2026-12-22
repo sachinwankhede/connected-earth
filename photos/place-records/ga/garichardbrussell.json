@@ -1,0 +1,19 @@
+{
+ "large": "garichardbrussell.webp",
+ "pic": {
+  "a": "Shawn Taylor",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "garichardbrussell.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Richard_B._Russell_State_Park.jpg",
+  "reviewStatus": "approved",
+  "sha256": "c6c169539ff76ee1dd85a0f63caa79bdfd4d4721232fa28a8cfd31bbde8f9e7f",
+  "w": "https://en.wikipedia.org/wiki/Richard_B._Russell_State_Park",
+  "width": 330,
+  "wiki": "Richard B. Russell State Park"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "xgreece.webp",
+ "pic": {
+  "a": "Skamnelis",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "xgreece.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Vikos_Gorge_from_Beloe.jpg",
+  "reviewStatus": "approved",
+  "sha256": "04e1c9036a4511092d0ee56b4403d87e095d44762d2e45c17cfca19bbccd7337",
+  "w": "https://en.wikipedia.org/wiki/Vikos_Gorge",
+  "width": 330,
+  "wiki": "Vikos Gorge"
+ }
+}

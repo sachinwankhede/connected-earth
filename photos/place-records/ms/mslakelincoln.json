@@ -1,0 +1,19 @@
+{
+ "large": "mslakelincoln.webp",
+ "pic": {
+  "a": "Brian Norwood",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "mslakelincoln.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Lake_Lincoln_State_Park--Mississippi.jpg",
+  "reviewStatus": "approved",
+  "sha256": "eef4fdac83b599f536fd10f99c8c07618302f384c918199c0ef880d352b4eec9",
+  "w": "https://en.wikipedia.org/wiki/Lake_Lincoln_State_Park",
+  "width": 330,
+  "wiki": "Lake Lincoln State Park"
+ }
+}

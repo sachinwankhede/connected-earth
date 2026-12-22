@@ -1,0 +1,19 @@
+{
+ "large": "whchobe.webp",
+ "pic": {
+  "a": "Gorgo",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "whchobe.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "Public domain",
+  "lu": "",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Gnus_zebras_chobe_national_park.jpg",
+  "reviewStatus": "approved",
+  "sha256": "77e243173dd2ce723bcccda7c39e6446908d7490417c9bb6a48f1173c997307d",
+  "w": "https://en.wikipedia.org/wiki/Chobe_National_Park",
+  "width": 330,
+  "wiki": "Chobe National Park"
+ }
+}

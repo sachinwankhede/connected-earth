@@ -1,0 +1,19 @@
+{
+ "large": "xrwanda.webp",
+ "pic": {
+  "a": "Jonkmania",
+  "checkedAt": "2026-11-12T22:24:57.294963+00:00",
+  "f": "xrwanda.jpg",
+  "fetchedAt": "2026-11-12T22:24:57.294963+00:00",
+  "height": 262,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Sunrisenyungwe.jpg",
+  "reviewStatus": "approved",
+  "sha256": "fac3db1796598b127b3e805a781b296443acdc2318e560dcfb99a85fa6d211ad",
+  "w": "https://en.wikipedia.org/wiki/Nyungwe_Forest",
+  "width": 330,
+  "wiki": "Nyungwe Forest National Park"
+ }
+}

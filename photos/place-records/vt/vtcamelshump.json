@@ -1,0 +1,19 @@
+{
+ "large": "vtcamelshump.webp",
+ "pic": {
+  "a": "ImagePerson",
+  "checkedAt": "2026-11-13T05:11:59.714323+00:00",
+  "f": "vtcamelshump.jpg",
+  "fetchedAt": "2026-11-13T05:11:59.714323+00:00",
+  "height": 232,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Camels_Hump_Trail_Vermont_032e.jpg",
+  "reviewStatus": "approved",
+  "sha256": "9bda396186caa71899b649ea9b361a6a0bfc0555a6e0a0c3317189a74c2f7334",
+  "w": "https://en.wikipedia.org/wiki/Camels_Hump_State_Park",
+  "width": 330,
+  "wiki": "Camels Hump State Park"
+ }
+}

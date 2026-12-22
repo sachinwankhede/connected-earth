@@ -1,0 +1,19 @@
+{
+ "large": "mnsibley.webp",
+ "pic": {
+  "a": "John Mahowald",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "mnsibley.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Sibleystatepark.jpg",
+  "reviewStatus": "approved",
+  "sha256": "f2641cb7cf8918258bf9591714f6cab51fb9d93f607b028627e964cc7a87eaa3",
+  "w": "https://en.wikipedia.org/wiki/Sibley_State_Park",
+  "width": 330,
+  "wiki": "Sibley State Park"
+ }
+}

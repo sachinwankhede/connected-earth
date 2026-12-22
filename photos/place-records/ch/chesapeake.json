@@ -1,0 +1,19 @@
+{
+ "large": "chesapeake.webp",
+ "pic": {
+  "a": "Landsat/NASA",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "chesapeake.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "Public domain",
+  "lu": "",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Chesapeakelandsat.jpeg",
+  "reviewStatus": "approved",
+  "sha256": "57cb8b422336aa844f4ef521f9fb42532a580fbd67381d9b1781c858ba0b6cab",
+  "w": "https://en.wikipedia.org/wiki/Chesapeake_Bay",
+  "width": 330,
+  "wiki": "Chesapeake Bay"
+ }
+}

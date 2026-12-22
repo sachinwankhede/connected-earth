@@ -1,0 +1,19 @@
+{
+ "large": "prairie.webp",
+ "pic": {
+  "a": "NPS",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "prairie.jpg",
+  "fetchedAt": null,
+  "height": 194,
+  "l": "Public domain",
+  "lu": "",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Sunset_falls_across_the_beautiful_Flint_Hills_%28f0f6c731-1dd8-b71b-0b88-d326127c9973%29.jpg",
+  "reviewStatus": "approved",
+  "sha256": "84f738a9ea42f26ea1ebe675c8cc351910205fe1a4daa1176d8822693dce69fe",
+  "w": "https://en.wikipedia.org/wiki/Tallgrass_Prairie_National_Preserve",
+  "width": 330,
+  "wiki": "Tallgrass Prairie National Preserve"
+ }
+}

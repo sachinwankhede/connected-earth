@@ -1,0 +1,19 @@
+{
+ "large": "azredrock.webp",
+ "pic": {
+  "a": "Wendy from Pennsylvania, USA",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "azredrock.jpg",
+  "fetchedAt": null,
+  "height": 219,
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Red_Rock_State_Park%2C_AZ.jpg",
+  "reviewStatus": "approved",
+  "sha256": "16c8399943c6a6499bd5a186ba8b40ba77af2a626c07fac7ee1bb41e258b66dc",
+  "w": "https://en.wikipedia.org/wiki/Red_Rock_State_Park",
+  "width": 330,
+  "wiki": "Red Rock State Park"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "npkingscanyon.webp",
+ "pic": {
+  "a": "Crd637",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "npkingscanyon.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:KingsCanyonNP.JPG",
+  "reviewStatus": "approved",
+  "sha256": "12d131dea8d79a03593f13fdf2184f3ae1997a475a9840e807bfe13339752628",
+  "w": "https://en.wikipedia.org/wiki/Kings_Canyon_National_Park",
+  "width": 330,
+  "wiki": "Kings Canyon National Park"
+ }
+}

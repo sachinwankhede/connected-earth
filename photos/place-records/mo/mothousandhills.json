@@ -1,0 +1,19 @@
+{
+ "large": "mothousandhills.webp",
+ "pic": {
+  "a": "Sector001",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "mothousandhills.jpg",
+  "fetchedAt": null,
+  "height": 158,
+  "l": "Public domain",
+  "lu": "",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:ThousandHills1.jpg",
+  "reviewStatus": "approved",
+  "sha256": "bbfc5d467c1d000facd3ed43ba16fdef1c244ca4e8847f2d325f83c99ba45e85",
+  "w": "https://en.wikipedia.org/wiki/Thousand_Hills_State_Park",
+  "width": 330,
+  "wiki": "Thousand Hills State Park"
+ }
+}

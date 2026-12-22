@@ -1,0 +1,19 @@
+{
+ "large": "wadeceptionpass.webp",
+ "pic": {
+  "a": "J Brew",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "wadeceptionpass.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Deception_Pass_Bridge_03.jpg",
+  "reviewStatus": "approved",
+  "sha256": "f5094feae35734bff8923c4586b7412a37b5fc7c8035663256087fb378840423",
+  "w": "https://en.wikipedia.org/wiki/Deception_Pass",
+  "width": 330,
+  "wiki": "Deception Pass"
+ }
+}

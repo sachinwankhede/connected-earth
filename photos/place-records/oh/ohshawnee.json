@@ -1,0 +1,19 @@
+{
+ "large": "ohshawnee.webp",
+ "pic": {
+  "a": "Aaron Zhu",
+  "checkedAt": "2026-11-15T01:24:00.727861+00:00",
+  "f": "ohshawnee.jpg",
+  "fetchedAt": "2026-11-15T01:24:00.727861+00:00",
+  "height": 220,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Roosevelt_Lake_at_Shawnee_State_Park_-_panoramio.jpg",
+  "reviewStatus": "approved",
+  "sha256": "d160746408bf669587941adc14f48a496d8c42edb029f9e024987107b1616c67",
+  "w": "https://en.wikipedia.org/wiki/Shawnee_State_Park",
+  "width": 330,
+  "wiki": "Shawnee State Park"
+ }
+}

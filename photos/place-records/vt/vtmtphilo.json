@@ -1,0 +1,19 @@
+{
+ "large": "vtmtphilo.webp",
+ "pic": {
+  "a": "LunchboxLarry",
+  "checkedAt": "2026-11-12T22:24:41.341814+00:00",
+  "f": "vtmtphilo.jpg",
+  "fetchedAt": "2026-11-12T22:24:41.341814+00:00",
+  "height": 247,
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Mount_Philo_Park_entrance.jpg",
+  "reviewStatus": "approved",
+  "sha256": "9164f2491a9d5203396ea8d9008993f2417146e65493bf1c90812ad537bb2ac1",
+  "w": "https://en.wikipedia.org/wiki/Mount_Philo_State_Park",
+  "width": 330,
+  "wiki": "Mt. Philo State Park"
+ }
+}

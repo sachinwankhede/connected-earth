@@ -1,0 +1,19 @@
+{
+ "large": "ozarks.webp",
+ "pic": {
+  "a": "Diedrichb",
+  "checkedAt": "2026-11-15T10:23:02.724822+00:00",
+  "f": "ozarks.jpg",
+  "fetchedAt": "2026-11-15T10:23:02.724822+00:00",
+  "height": 219,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Commercial_Street_Historic_District%2C_Springfield%2C_Missouri.jpg",
+  "reviewStatus": "approved",
+  "sha256": "a63ed1142ab1016ffcffd72bc95509811d10fc7527fbd858f4d425e008631ea7",
+  "w": "https://en.wikipedia.org/wiki/Ozarks",
+  "width": 330,
+  "wiki": "Ozarks"
+ }
+}

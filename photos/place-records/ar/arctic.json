@@ -1,0 +1,19 @@
+{
+ "large": "arctic.webp",
+ "pic": {
+  "a": "Hannes Grobe, AWI",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "arctic.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 2.5",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.5",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Greenland_scoresby-sydkapp2_hg.jpg",
+  "reviewStatus": "approved",
+  "sha256": "910debb78d32f8510ac4ca8113d9413369e3a60a7836838d2577469097c56f4a",
+  "w": "https://en.wikipedia.org/wiki/Tundra",
+  "width": 330,
+  "wiki": "Tundra"
+ }
+}

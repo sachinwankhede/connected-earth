@@ -1,0 +1,19 @@
+{
+ "large": "usapachenationalforest.webp",
+ "pic": {
+  "a": "Forest Service from USA",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "usapachenationalforest.jpg",
+  "fetchedAt": null,
+  "height": 474,
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Apache_National_Forest_%285532623292%29.jpg",
+  "reviewStatus": "approved",
+  "sha256": "4eba10062fbc9e403201decd3313ee2ab4c69fc3d3dab56156a5f9a7ddcbe6b0",
+  "w": "https://en.wikipedia.org/wiki/Apache_National_Forest",
+  "width": 330,
+  "wiki": "Apache National Forest"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "inshades.webp",
+ "pic": {
+  "a": "Chris Light",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "inshades.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Deer_Mill_Covered_Bridge_Indiana_4.jpg",
+  "reviewStatus": "approved",
+  "sha256": "ac0f104c788856ec8593d8e455106c346eff92b1e867549765ee93b40409996e",
+  "w": "https://en.wikipedia.org/wiki/Shades_State_Park",
+  "width": 330,
+  "wiki": "Shades State Park"
+ }
+}

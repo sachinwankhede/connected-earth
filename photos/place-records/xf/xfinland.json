@@ -1,0 +1,19 @@
+{
+ "large": "xfinland.webp",
+ "pic": {
+  "a": "Lysy",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "xfinland.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:FI-Oulanka_NP1.jpg",
+  "reviewStatus": "approved",
+  "sha256": "c5ce3b8557d9743180a15966a4af095a3ce7694831b3bd99e969328a3cb8654b",
+  "w": "https://en.wikipedia.org/wiki/Oulanka_National_Park",
+  "width": 330,
+  "wiki": "Oulanka National Park"
+ }
+}

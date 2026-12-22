@@ -1,0 +1,19 @@
+{
+ "large": "xjordan.webp",
+ "pic": {
+  "a": "Bernard Gagnon",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "xjordan.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Dana_Reserve_02.jpg",
+  "reviewStatus": "approved",
+  "sha256": "0ed2eda22063394aca60cdd2a022199c58ad61e8d44b772ffdbace86959c3268",
+  "w": "https://en.wikipedia.org/wiki/Dana_Biosphere_Reserve",
+  "width": 330,
+  "wiki": "Dana Biosphere Reserve"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "nplassen.webp",
+ "pic": {
+  "a": "NPS Photo",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "nplassen.jpg",
+  "fetchedAt": null,
+  "height": 219,
+  "l": "Public domain",
+  "lu": "",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Lassen_Peak_and_Lake_Helen.jpg",
+  "reviewStatus": "approved",
+  "sha256": "283caa78452d3ea892097fae47e9c39b472bc7de571ceecda8b366c8d76f0bab",
+  "w": "https://en.wikipedia.org/wiki/Lassen_Volcanic_National_Park",
+  "width": 330,
+  "wiki": "Lassen Volcanic National Park"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "xireland.webp",
+ "pic": {
+  "a": "Ingo Mehling",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "xireland.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Burren_Landscape_2.jpg",
+  "reviewStatus": "approved",
+  "sha256": "55ac997603f1d23ea5aba1dc7e19c8cee7c53943c1862e29abe98fa03a08222e",
+  "w": "https://en.wikipedia.org/wiki/The_Burren",
+  "width": 330,
+  "wiki": "The Burren"
+ }
+}

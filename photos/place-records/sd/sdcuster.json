@@ -1,0 +1,19 @@
+{
+ "large": "sdcuster.webp",
+ "pic": {
+  "a": "Guimir",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "sdcuster.jpg",
+  "fetchedAt": null,
+  "height": 165,
+  "l": "Public domain",
+  "lu": "",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Adult_bison_and_calf%2C_Custer_State_Park%2C_South_Dakota_%282009-08-25%29.jpg",
+  "reviewStatus": "approved",
+  "sha256": "f4a08cc60c0d02633b6d00613b3b754f8c351259cc5e6bbcfbd8e6be981193f1",
+  "w": "https://en.wikipedia.org/wiki/Custer_State_Park",
+  "width": 330,
+  "wiki": "Custer State Park"
+ }
+}

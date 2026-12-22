@@ -1,0 +1,19 @@
+{
+ "large": "capacheco.webp",
+ "pic": {
+  "a": "Jason Jenkins",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "capacheco.jpg",
+  "fetchedAt": null,
+  "height": 172,
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Dinosaur_point_pacheco_state_park.jpg",
+  "reviewStatus": "approved",
+  "sha256": "9c3eeedbfd4d2cc9d8ffe39dc023298e569e74cc8fb84b0a81096190afb09d10",
+  "w": "https://en.wikipedia.org/wiki/Pacheco_State_Park",
+  "width": 330,
+  "wiki": "Pacheco State Park"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "xitaly.webp",
+ "pic": {
+  "a": "Alberto Peracchio",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "xitaly.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Le_prime_luci_dell%27alba_in_Valle_Orco_-_Ceresole_Reale%2C_Colle_del_Nivolet.jpg",
+  "reviewStatus": "approved",
+  "sha256": "e9ff427233d47741e268fa5f003ce2eec1415076df2f45a5481bf1d9847004ee",
+  "w": "https://en.wikipedia.org/wiki/Gran_Paradiso_National_Park",
+  "width": 330,
+  "wiki": "Gran Paradiso National Park"
+ }
+}

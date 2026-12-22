@@ -1,0 +1,19 @@
+{
+ "large": "whchitwan.webp",
+ "pic": {
+  "a": "Vadim Tolbatov",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "whchitwan.jpg",
+  "fetchedAt": null,
+  "height": 210,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Chitwan_swamp.jpg",
+  "reviewStatus": "approved",
+  "sha256": "5b8baacf330ff9e1b29a22124047473ef09078704adbc827d4fdafde1301d1d9",
+  "w": "https://en.wikipedia.org/wiki/Chitwan_National_Park",
+  "width": 330,
+  "wiki": "Chitwan National Park"
+ }
+}

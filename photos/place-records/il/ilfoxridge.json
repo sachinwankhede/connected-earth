@@ -1,0 +1,19 @@
+{
+ "large": "ilfoxridge.webp",
+ "pic": {
+  "a": "Daniel Schwen",
+  "checkedAt": "2026-11-13T05:14:59.720781+00:00",
+  "f": "ilfoxridge.jpg",
+  "fetchedAt": "2026-11-13T05:14:59.720781+00:00",
+  "height": 495,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Caterpillar_Fox_Ridge_1.jpg",
+  "reviewStatus": "approved",
+  "sha256": "de80c365cedab53aeebfe23fd2af1e2213a26806ee431b66b165fccc88f41bc0",
+  "w": "https://en.wikipedia.org/wiki/Fox_Ridge_State_Park",
+  "width": 330,
+  "wiki": "Fox Ridge State Park"
+ }
+}

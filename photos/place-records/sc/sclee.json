@@ -1,0 +1,19 @@
+{
+ "large": "sclee.webp",
+ "pic": {
+  "a": "Evanoco",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "sclee.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:LeeStatePark.jpg",
+  "reviewStatus": "approved",
+  "sha256": "951529249a35a1f15f39072f2828c6e0c27eaad8b55f57727fdf07ad4166bfb9",
+  "w": "https://en.wikipedia.org/wiki/Lee_State_Park",
+  "width": 330,
+  "wiki": "Lee State Park"
+ }
+}

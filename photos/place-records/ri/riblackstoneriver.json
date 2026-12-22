@@ -1,0 +1,19 @@
+{
+ "large": "riblackstoneriver.webp",
+ "pic": {
+  "a": "Pi.1415926535",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "riblackstoneriver.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Blackstone_River_looking_south_to_Triple_Crossing%2C_October_2020.jpg",
+  "reviewStatus": "approved",
+  "sha256": "53cfd8cdd9c9662d93f84da23a0f3e81af1f3c8c5ef602c452b96f4b9a9e1faa",
+  "w": "https://en.wikipedia.org/wiki/Blackstone_River",
+  "width": 330,
+  "wiki": "Blackstone River"
+ }
+}

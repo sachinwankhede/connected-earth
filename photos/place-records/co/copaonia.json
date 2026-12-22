@@ -1,0 +1,19 @@
+{
+ "large": "copaonia.webp",
+ "pic": {
+  "a": "Jeffrey Beall",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "copaonia.jpg",
+  "fetchedAt": null,
+  "height": 201,
+  "l": "CC BY 4.0",
+  "lu": "https://creativecommons.org/licenses/by/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Anthracite_Campground_in_Paonia_State_Park.JPG",
+  "reviewStatus": "approved",
+  "sha256": "7c50f9bad63d59996c59e2723b64fb3a0a8222ce1c21d712dfb80047177683b0",
+  "w": "https://en.wikipedia.org/wiki/Paonia_State_Park",
+  "width": 330,
+  "wiki": "Paonia State Park"
+ }
+}

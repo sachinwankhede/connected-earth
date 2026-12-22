@@ -1,0 +1,19 @@
+{
+ "large": "xelsalvador.webp",
+ "pic": {
+  "a": "ElmerGuevara",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "xelsalvador.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Mirador_Reserva_Natural_El_Imposible.JPG",
+  "reviewStatus": "approved",
+  "sha256": "1be5e59d8faef30450a414a08e6ee4bf5dbaff43cf3c03c13ea2dc1ee352975a",
+  "w": "https://en.wikipedia.org/wiki/El_Imposible_National_Park",
+  "width": 330,
+  "wiki": "El Imposible National Park"
+ }
+}

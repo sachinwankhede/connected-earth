@@ -1,0 +1,19 @@
+{
+ "large": "pamarshcreek.webp",
+ "pic": {
+  "a": "Choess",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "pamarshcreek.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Marsh_Creek_Lake.jpg",
+  "reviewStatus": "approved",
+  "sha256": "b8449d87887190573a25dcb4244656f551a90078ef92a1dbfa8595585f3c3cf7",
+  "w": "https://en.wikipedia.org/wiki/Marsh_Creek_State_Park",
+  "width": 330,
+  "wiki": "Marsh Creek State Park"
+ }
+}

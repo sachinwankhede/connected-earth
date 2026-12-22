@@ -1,0 +1,19 @@
+{
+ "large": "mnbanning.webp",
+ "pic": {
+  "a": "McGhiever",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "mnbanning.jpg",
+  "fetchedAt": null,
+  "height": 223,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:BanningStateParkWolfCreekFalls.jpg",
+  "reviewStatus": "approved",
+  "sha256": "7a973132a5dcea79a01f9bfffbd302745b135d53c48404fa1ed79feba41952a3",
+  "w": "https://en.wikipedia.org/wiki/Banning_State_Park",
+  "width": 330,
+  "wiki": "Banning State Park"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "sccroft.webp",
+ "pic": {
+  "a": "John Foxe",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "sccroft.jpg",
+  "fetchedAt": null,
+  "height": 440,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:FairforestCreek.jpg",
+  "reviewStatus": "approved",
+  "sha256": "ebbfd599ef63583e6e44f4849e6ff5db5173ec57d29e06901788a44bc0003c2d",
+  "w": "https://en.wikipedia.org/wiki/Croft_State_Park",
+  "width": 330,
+  "wiki": "Croft State Park"
+ }
+}

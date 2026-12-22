@@ -1,0 +1,19 @@
+{
+ "large": "xpuertorico.webp",
+ "pic": {
+  "a": "Harvey Barrison",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "xpuertorico.jpg",
+  "fetchedAt": null,
+  "height": 164,
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Top_of_El_Yunque%2C_from_the_Yokah%C3%BA_Tower%2C_an_observation_tower_built_in_1963_%28cropped%29.jpg",
+  "reviewStatus": "approved",
+  "sha256": "5176717ada97f1ba810ad4e1dd8e1e8f14671b1e8eeb1662b30c456ed040770c",
+  "w": "https://en.wikipedia.org/wiki/El_Yunque_National_Forest",
+  "width": 330,
+  "wiki": "El Yunque National Forest"
+ }
+}

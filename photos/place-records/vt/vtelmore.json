@@ -1,0 +1,19 @@
+{
+ "large": "vtelmore.webp",
+ "pic": {
+  "a": "Connie from Cambridge, MA, USA",
+  "checkedAt": "2026-11-15T10:25:51.539240+00:00",
+  "f": "vtelmore.jpg",
+  "fetchedAt": "2026-11-15T10:25:51.539240+00:00",
+  "height": 440,
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Elmore_State_Park_%284287397771%29.jpg",
+  "reviewStatus": "approved",
+  "sha256": "c6d6feec9d06a45ef7123f7ebf75729d5405083f1fd33529d034a8256c16332b",
+  "w": "https://en.wikipedia.org/wiki/Elmore_State_Park",
+  "width": 330,
+  "wiki": "Elmore State Park"
+ }
+}

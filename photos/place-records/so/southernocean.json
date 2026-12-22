@@ -1,0 +1,19 @@
+{
+ "large": "southernocean.webp",
+ "pic": {
+  "a": "Gi",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "southernocean.jpg",
+  "fetchedAt": null,
+  "height": 510,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/png",
+  "p": "https://commons.wikimedia.org/wiki/File:Antpen-en.png",
+  "reviewStatus": "approved",
+  "sha256": "df12f11c5afcffba471ee9efcb1da4f4873a845a93814b2dd295ac784cb8e7a4",
+  "w": "https://en.wikipedia.org/wiki/Antarctic_Peninsula",
+  "width": 330,
+  "wiki": "Antarctic Peninsula"
+ }
+}

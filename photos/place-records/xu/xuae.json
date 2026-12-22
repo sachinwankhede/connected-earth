@@ -1,0 +1,19 @@
+{
+ "large": "xuae.webp",
+ "pic": {
+  "a": "Gejuni",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "xuae.jpg",
+  "fetchedAt": null,
+  "height": 234,
+  "l": "CC BY-SA 3.0 de",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Dugong.JPG",
+  "reviewStatus": "approved",
+  "sha256": "333d4a43f294cf2cd18446bd9452f990f23171f54fe590ec4fa54a423de127de",
+  "w": "https://en.wikipedia.org/wiki/Dugong",
+  "width": 330,
+  "wiki": "Dugong"
+ }
+}

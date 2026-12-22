@@ -1,0 +1,19 @@
+{
+ "large": "nhmiller.webp",
+ "pic": {
+  "a": "Ken Gallager at en.wikipedia",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "nhmiller.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY 3.0",
+  "lu": "https://creativecommons.org/licenses/by/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Pack_Monadnock.jpg",
+  "reviewStatus": "approved",
+  "sha256": "676b886c60b91c651397a9795cb4bd512460296f5be6eb9084aedc738f26b34d",
+  "w": "https://en.wikipedia.org/wiki/Miller_State_Park",
+  "width": 330,
+  "wiki": "Miller State Park"
+ }
+}

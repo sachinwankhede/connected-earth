@@ -1,0 +1,19 @@
+{
+ "large": "galapagos.webp",
+ "pic": {
+  "a": "Diego Delso",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "galapagos.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Lobo_marino_%28Zalophus_californianus_wollebaeki%29%2C_Punta_Pitt%2C_isla_de_San_Crist%C3%B3bal%2C_islas_Gal%C3%A1pagos%2C_Ecuador%2C_2015-07-24%2C_DD_11.JPG",
+  "reviewStatus": "approved",
+  "sha256": "c99ca87bc362a750305c44dbeab02caf4aed9ddd6506495a94cd935bef3d665e",
+  "w": "https://en.wikipedia.org/wiki/Gal%C3%A1pagos_Islands",
+  "width": 330,
+  "wiki": "Galápagos Islands"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "njrancocas.webp",
+ "pic": {
+  "a": "Mike from United States of America",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "njrancocas.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Rancocas_State_Park.jpg",
+  "reviewStatus": "approved",
+  "sha256": "ccffbf463bcde914be1e4168fb444ba341c6f35f23e7e31b4970e1c46887f854",
+  "w": "https://en.wikipedia.org/wiki/Rancocas_State_Park",
+  "width": 330,
+  "wiki": "Rancocas State Park"
+ }
+}

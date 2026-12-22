@@ -1,0 +1,19 @@
+{
+ "large": "kskanopolis.webp",
+ "pic": {
+  "a": "Nationalparks",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "kskanopolis.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 2.5",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.5",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Kanopolissp.JPG",
+  "reviewStatus": "approved",
+  "sha256": "446d4ed67bc65bf7e76f90defe4df5f124e4dc6938b633f43d6b839d2d297b0e",
+  "w": "https://en.wikipedia.org/wiki/Kanopolis_State_Park",
+  "width": 330,
+  "wiki": "Kanopolis State Park"
+ }
+}

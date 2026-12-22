@@ -1,0 +1,19 @@
+{
+ "large": "winewport.webp",
+ "pic": {
+  "a": "Royalbroil",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "winewport.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:NewportStateParkSign.jpg",
+  "reviewStatus": "approved",
+  "sha256": "f6486b60994ae3745007461009d0c6b3b812ee64f0d0210e9f574847ded9ef78",
+  "w": "https://en.wikipedia.org/wiki/Newport_State_Park",
+  "width": 330,
+  "wiki": "Newport State Park"
+ }
+}

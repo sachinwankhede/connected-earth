@@ -1,0 +1,19 @@
+{
+ "large": "wharguin.webp",
+ "pic": {
+  "a": "Kokopelado",
+  "checkedAt": "2026-11-15T10:26:11.625160+00:00",
+  "f": "wharguin.jpg",
+  "fetchedAt": "2026-11-15T10:26:11.625160+00:00",
+  "height": 47,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Banc_d%27Arguin_National_Park_banner.jpg",
+  "reviewStatus": "approved",
+  "sha256": "6546d33cca8fc5abd3f2b932cc47ac0b7310b58e746626049dbdabca68567f19",
+  "w": "https://en.wikipedia.org/wiki/Banc_d%27Arguin_National_Park",
+  "width": 330,
+  "wiki": "Banc d'Arguin National Park"
+ }
+}

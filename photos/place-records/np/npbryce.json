@@ -1,0 +1,19 @@
+{
+ "large": "npbryce.webp",
+ "pic": {
+  "a": "King of Hearts",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "npbryce.jpg",
+  "fetchedAt": null,
+  "height": 198,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Inspiration_Point_Bryce_Canyon_November_2018_panorama.jpg",
+  "reviewStatus": "approved",
+  "sha256": "6180b9f92def28eaafa7bc64ff570b1955c707761a93a9b1f342607a8c2f6530",
+  "w": "https://en.wikipedia.org/wiki/Bryce_Canyon_National_Park",
+  "width": 330,
+  "wiki": "Bryce Canyon National Park"
+ }
+}

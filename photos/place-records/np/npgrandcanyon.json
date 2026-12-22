@@ -1,0 +1,19 @@
+{
+ "large": "npgrandcanyon.webp",
+ "pic": {
+  "a": "Murray Foubister",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "npgrandcanyon.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Dawn_on_the_S_rim_of_the_Grand_Canyon_%288645178272%29.jpg",
+  "reviewStatus": "approved",
+  "sha256": "b8c1428f9fe1bb585667a527f94bcdce18682bb467336bf753e3f28e9bc52342",
+  "w": "https://en.wikipedia.org/wiki/Grand_Canyon_National_Park",
+  "width": 330,
+  "wiki": "Grand Canyon National Park"
+ }
+}

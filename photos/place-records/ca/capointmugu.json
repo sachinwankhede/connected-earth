@@ -1,0 +1,19 @@
+{
+ "large": "capointmugu.webp",
+ "pic": {
+  "a": "King of Hearts",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "capointmugu.jpg",
+  "fetchedAt": null,
+  "height": 264,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Point_Mugu_September_2013_007.jpg",
+  "reviewStatus": "approved",
+  "sha256": "a6c3ad279b96dcb01900d376e94fbdde211eff5f7287ea5d7b11b36b9eb2ed97",
+  "w": "https://en.wikipedia.org/wiki/Point_Mugu_State_Park",
+  "width": 330,
+  "wiki": "Point Mugu State Park"
+ }
+}

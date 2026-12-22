@@ -1,0 +1,19 @@
+{
+ "large": "whbialowieza.webp",
+ "pic": {
+  "a": "Jacek Karczmarz",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "whbialowieza.jpg",
+  "fetchedAt": null,
+  "height": 219,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Bialowieza_National_Park_in_Poland0029.JPG",
+  "reviewStatus": "approved",
+  "sha256": "6da78962d43173fb268c24e2098839336ec6a5aa60e3ced67ffd5e095da9a90f",
+  "w": "https://en.wikipedia.org/wiki/Bia%C5%82owie%C5%BCa_Forest",
+  "width": 330,
+  "wiki": "Białowieża Forest"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "npsequoia.webp",
+ "pic": {
+  "a": "Marty Aligata",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "npsequoia.jpg",
+  "fetchedAt": null,
+  "height": 440,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:General_Sherman_Tree_in_Sequoia_National_Park_-_June_2022.jpg",
+  "reviewStatus": "approved",
+  "sha256": "6c75dcc4f78a93e5a5f601beb35684153b769035ff6c785e9329bbdbd9fbd274",
+  "w": "https://en.wikipedia.org/wiki/Sequoia_National_Park",
+  "width": 330,
+  "wiki": "Sequoia National Park"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "azlymanlake.webp",
+ "pic": {
+  "a": "Arizona Game and Fish Department",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "azlymanlake.jpg",
+  "fetchedAt": null,
+  "height": 225,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:LymanLake01a.jpg",
+  "reviewStatus": "approved",
+  "sha256": "997b71144503bf7acbae68cb5b70a8920779d0406b831a3086eca0b0abf1bc14",
+  "w": "https://en.wikipedia.org/wiki/Lyman_Reservoir",
+  "width": 330,
+  "wiki": "Lyman Lake State Park"
+ }
+}

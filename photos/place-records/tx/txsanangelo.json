@@ -1,0 +1,19 @@
+{
+ "large": "txsanangelo.webp",
+ "pic": {
+  "a": "Larry D. Moore",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "txsanangelo.jpg",
+  "fetchedAt": null,
+  "height": 186,
+  "l": "CC BY 4.0",
+  "lu": "https://creativecommons.org/licenses/by/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Campground_San_Angelo_State_Park_Texas.jpg",
+  "reviewStatus": "approved",
+  "sha256": "f4496d26e3207e5bc4b4406d56f8322e08a189f4bd82954cee804691c4821775",
+  "w": "https://en.wikipedia.org/wiki/San_Angelo_State_Park",
+  "width": 330,
+  "wiki": "San Angelo State Park"
+ }
+}

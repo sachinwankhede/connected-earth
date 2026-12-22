@@ -1,0 +1,19 @@
+{
+ "large": "yellowstone.webp",
+ "pic": {
+  "a": "Rhododendrites",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "yellowstone.jpg",
+  "fetchedAt": null,
+  "height": 400,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_of_the_Yellowstone_Lower_Falls_%2895819p%29.jpg",
+  "reviewStatus": "approved",
+  "sha256": "09f5491206bdb80c439389a50f59de51703bef056fce826cfe611054f7462e4c",
+  "w": "https://en.wikipedia.org/wiki/Yellowstone_National_Park",
+  "width": 330,
+  "wiki": "Yellowstone National Park"
+ }
+}

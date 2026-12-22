@@ -1,0 +1,19 @@
+{
+ "large": "xbulgaria.webp",
+ "pic": {
+  "a": "Dido3",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "xbulgaria.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Pirin_-_Gergiyski_ezera_-_IMG_4439.jpg",
+  "reviewStatus": "approved",
+  "sha256": "03d59ccc0d683e9439e9f666730b632e914a94983fc117eda69d876447cad7a9",
+  "w": "https://en.wikipedia.org/wiki/Pirin_National_Park",
+  "width": 330,
+  "wiki": "Pirin National Park"
+ }
+}

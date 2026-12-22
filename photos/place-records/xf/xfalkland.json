@@ -1,0 +1,19 @@
+{
+ "large": "xfalkland.webp",
+ "pic": {
+  "a": "NASA",
+  "checkedAt": "2026-11-12T22:23:55.256421+00:00",
+  "f": "xfalkland.jpg",
+  "fetchedAt": "2026-11-12T22:23:55.256421+00:00",
+  "height": 236,
+  "l": "Public domain",
+  "lu": "",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Falkland-Islands-Terra-2011-01-23-250m.jpg",
+  "reviewStatus": "approved",
+  "sha256": "079f9e5309fd34bce7232a735ab812716d53f6c4d65b87840a3a43ba5a5d3a5c",
+  "w": "https://en.wikipedia.org/wiki/Falkland_Islands",
+  "width": 330,
+  "wiki": "Falkland Islands"
+ }
+}

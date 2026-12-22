@@ -1,0 +1,19 @@
+{
+ "large": "sonoran.webp",
+ "pic": {
+  "a": "Joe Parks from Berkeley, CA",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "sonoran.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Saguaro_National_Park_-_Flickr_-_Joe_Parks.jpg",
+  "reviewStatus": "approved",
+  "sha256": "c9ea2e7afa5c16e1a8272cc227c0665c934d05dde8803dc8d49340dcd9fa0934",
+  "w": "https://en.wikipedia.org/wiki/Sonoran_Desert",
+  "width": 330,
+  "wiki": "Sonoran Desert"
+ }
+}

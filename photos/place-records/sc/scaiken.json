@@ -1,0 +1,19 @@
+{
+ "large": "scaiken.webp",
+ "pic": {
+  "a": "((brian))",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "scaiken.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Reflection_over_lake_aiken_sc.jpg",
+  "reviewStatus": "approved",
+  "sha256": "c12873fe8e513136dc3ac087417acbdaa23fcd32158579b030cabd6314d6c526",
+  "w": "https://en.wikipedia.org/wiki/Aiken_State_Park",
+  "width": 330,
+  "wiki": "Aiken State Park"
+ }
+}

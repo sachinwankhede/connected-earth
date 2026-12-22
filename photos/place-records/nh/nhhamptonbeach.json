@@ -1,0 +1,19 @@
+{
+ "large": "nhhamptonbeach.webp",
+ "pic": {
+  "a": "Decumanus",
+  "checkedAt": "2026-11-15T10:23:30.727721+00:00",
+  "f": "nhhamptonbeach.jpg",
+  "fetchedAt": "2026-11-15T10:23:30.727721+00:00",
+  "height": 210,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Hampton_Beach%2C_New_Hampshire_2004.jpg",
+  "reviewStatus": "approved",
+  "sha256": "3a9578619177b2940819a77eafed8fbb0a0ef4d3fd0896afb53f5ac79b3ffc6d",
+  "w": "https://en.wikipedia.org/wiki/Hampton_Beach_State_Park",
+  "width": 330,
+  "wiki": "Hampton Beach State Park"
+ }
+}

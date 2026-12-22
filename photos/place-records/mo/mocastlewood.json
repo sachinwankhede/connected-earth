@@ -1,0 +1,19 @@
+{
+ "large": "mocastlewood.webp",
+ "pic": {
+  "a": "Archbob",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "mocastlewood.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC0",
+  "lu": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Castlewoodscenic.JPG",
+  "reviewStatus": "approved",
+  "sha256": "43b322597448415d60acad8eb444ba6e5cc239c295c8ca6dd4d44478a723e7c5",
+  "w": "https://en.wikipedia.org/wiki/Castlewood_State_Park",
+  "width": 330,
+  "wiki": "Castlewood State Park"
+ }
+}

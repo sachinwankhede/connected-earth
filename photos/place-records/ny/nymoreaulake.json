@@ -1,0 +1,19 @@
+{
+ "large": "nymoreaulake.webp",
+ "pic": {
+  "a": "BowersE",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "nymoreaulake.jpg",
+  "fetchedAt": null,
+  "height": 186,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Moreau_Lake_Birds.jpg",
+  "reviewStatus": "approved",
+  "sha256": "ed5172f999faba2e511a17cd233d0d93e3215de6a323f3243c72a475a65cebb8",
+  "w": "https://en.wikipedia.org/wiki/Moreau_Lake_State_Park",
+  "width": 330,
+  "wiki": "Moreau Lake State Park"
+ }
+}

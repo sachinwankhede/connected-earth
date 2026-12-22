@@ -1,0 +1,19 @@
+{
+ "large": "ctmooween.webp",
+ "pic": {
+  "a": "John Phelan",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "ctmooween.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY 4.0",
+  "lu": "https://creativecommons.org/licenses/by/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Red_Cedar_Lake%2C_Lebanon_CT.jpg",
+  "reviewStatus": "approved",
+  "sha256": "560a1cb392d1db32ceec5c2556947ee2eb7df068e34963fdb519528e64582ad4",
+  "w": "https://en.wikipedia.org/wiki/Mooween_State_Park",
+  "width": 330,
+  "wiki": "Mooween State Park"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "whtikal.webp",
+ "pic": {
+  "a": "Mundo Maya",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "whtikal.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Tikal_3.jpg",
+  "reviewStatus": "approved",
+  "sha256": "ce5a3f7a1955707f548806c0db3086ef9ab838b66d5ce0e4f2a5b0d4ee2148f2",
+  "w": "https://en.wikipedia.org/wiki/Tikal",
+  "width": 330,
+  "wiki": "Tikal National Park"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "mopilotknob.webp",
+ "pic": {
+  "a": "Caulleys at English Wikipedia",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "mopilotknob.jpg",
+  "fetchedAt": null,
+  "height": 270,
+  "l": "CC BY 3.0",
+  "lu": "https://creativecommons.org/licenses/by/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:PilotKnobMountain.JPG",
+  "reviewStatus": "approved",
+  "sha256": "b66841073c20bb2433a2d198d51f67f001d35cc298885f866f2f33dba33b9cf7",
+  "w": "https://en.wikipedia.org/wiki/Pilot_Knob_%28Iron_County%2C_Missouri%29",
+  "width": 330,
+  "wiki": "Pilot Knob National Wildlife Refuge"
+ }
+}

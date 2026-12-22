@@ -1,0 +1,19 @@
+{
+ "large": "valakeanna.webp",
+ "pic": {
+  "a": "Wikipelli",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "valakeanna.jpg",
+  "fetchedAt": null,
+  "height": 127,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/png",
+  "p": "https://commons.wikimedia.org/wiki/File:Swimming_Beach_at_Lake_Anna_State_Park.png",
+  "reviewStatus": "approved",
+  "sha256": "7dbe4a878e9f98dec1e8038b7473eb08c027882be58b4e6233fe124b3d3e439a",
+  "w": "https://en.wikipedia.org/wiki/Lake_Anna_State_Park",
+  "width": 330,
+  "wiki": "Lake Anna State Park"
+ }
+}

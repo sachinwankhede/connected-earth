@@ -1,0 +1,19 @@
+{
+ "large": "iageode.webp",
+ "pic": {
+  "a": "Nyttend",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "iageode.jpg",
+  "fetchedAt": null,
+  "height": 186,
+  "l": "Public domain",
+  "lu": "",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Lake_Geode.jpg",
+  "reviewStatus": "approved",
+  "sha256": "929903a334f973119d41e1e982cd0388aa700e1ec0746610570f813bbe8bc1c9",
+  "w": "https://en.wikipedia.org/wiki/Geode_State_Park",
+  "width": 330,
+  "wiki": "Geode State Park"
+ }
+}

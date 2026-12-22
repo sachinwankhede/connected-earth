@@ -1,0 +1,19 @@
+{
+ "large": "inlincoln.webp",
+ "pic": {
+  "a": "Cool10191",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "inlincoln.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "Public domain",
+  "lu": "",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Lincoln_state_part1.jpg",
+  "reviewStatus": "approved",
+  "sha256": "bf93ec6cebc02518367ac840505448e190a83e144b651b4080c803fa75d324e9",
+  "w": "https://en.wikipedia.org/wiki/Lincoln_State_Park",
+  "width": 330,
+  "wiki": "Lincoln State Park"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "colory.webp",
+ "pic": {
+  "a": "Jeffrey Beall",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "colory.jpg",
+  "fetchedAt": null,
+  "height": 198,
+  "l": "CC BY 4.0",
+  "lu": "https://creativecommons.org/licenses/by/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Lory_State_Park.JPG",
+  "reviewStatus": "approved",
+  "sha256": "ad46ce9e705cc158645a312f42d68ca2b3ad7523d3603fa12e4ac6a09d588119",
+  "w": "https://en.wikipedia.org/wiki/Lory_State_Park",
+  "width": 330,
+  "wiki": "Lory State Park"
+ }
+}

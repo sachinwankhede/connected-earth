@@ -1,0 +1,19 @@
+{
+ "large": "mawells.webp",
+ "pic": {
+  "a": "6SN7",
+  "checkedAt": "2026-11-13T05:25:11.696819+00:00",
+  "f": "mawells.jpg",
+  "fetchedAt": "2026-11-13T05:25:11.696819+00:00",
+  "height": 136,
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Wells_State_Park.jpg",
+  "reviewStatus": "approved",
+  "sha256": "3607ad27d6006358175136ceebdba040300b10fea2b56bdfada4bfe42d1f2802",
+  "w": "https://en.wikipedia.org/wiki/Wells_State_Park",
+  "width": 330,
+  "wiki": "Wells State Park"
+ }
+}

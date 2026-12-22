@@ -1,0 +1,19 @@
+{
+ "large": "ilcaveinrock.webp",
+ "pic": {
+  "a": "Daniel Schwen",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "ilcaveinrock.jpg",
+  "fetchedAt": null,
+  "height": 262,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Cave-in-rock_IL.jpg",
+  "reviewStatus": "approved",
+  "sha256": "e84a9b2ff0857c2dffc4191487598684ef565ba11264d185c3d598179c2d1640",
+  "w": "https://en.wikipedia.org/wiki/Cave-in-Rock_State_Park",
+  "width": 330,
+  "wiki": "Cave-In-Rock State Park"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "madagascar.webp",
+ "pic": {
+  "a": "Bernard Gagnon",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "madagascar.jpg",
+  "fetchedAt": null,
+  "height": 440,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Adansonia_grandidieri04.jpg",
+  "reviewStatus": "approved",
+  "sha256": "9b7404e205dba2e393aebd71b567150410ab80f58cb5a31bdbcdac0c3a0a1c5b",
+  "w": "https://en.wikipedia.org/wiki/Adansonia_grandidieri",
+  "width": 330,
+  "wiki": "Adansonia grandidieri"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "xnkorea.webp",
+ "pic": {
+  "a": "Laika ac from USA",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "xnkorea.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Laika_ac_Mt._Paekdu_%287998657081%29.jpg",
+  "reviewStatus": "approved",
+  "sha256": "0a13f4dcf883b12dc90b34e55943ff591f08518b2055bb8cf8808e2f713a4131",
+  "w": "https://en.wikipedia.org/wiki/Mount_Paektu",
+  "width": 330,
+  "wiki": "Mount Paektu"
+ }
+}

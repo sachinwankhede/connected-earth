@@ -1,0 +1,19 @@
+{
+ "large": "congo.webp",
+ "pic": {
+  "a": "MONUSCO/Myriam Asmani",
+  "checkedAt": "2026-11-25T21:43:52.270654+00:00",
+  "f": "congo.jpg",
+  "fetchedAt": "2026-11-25T21:43:52.270654+00:00",
+  "height": 203,
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Congo_River_near_Kisangani.jpg",
+  "reviewStatus": "approved",
+  "sha256": "cb2190f63d35ecbcc78d5623e37553f9ecd565ad0613b76a839c61874d905cd3",
+  "w": "https://en.wikipedia.org/wiki/Congo_Basin",
+  "width": 330,
+  "wiki": "Congo Basin"
+ }
+}

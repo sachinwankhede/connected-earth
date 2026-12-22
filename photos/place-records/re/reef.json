@@ -1,0 +1,19 @@
+{
+ "large": "reef.webp",
+ "pic": {
+  "a": "NASA/Kjell Lindgren",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "reef.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "Public domain",
+  "lu": "",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:ISS-45_StoryOfWater%2C_Great_Barrier_Reef%2C_Australia.jpg",
+  "reviewStatus": "approved",
+  "sha256": "71ce8ac1e8025e993949cbe9e61b71986490167550998284aaf000824f73918c",
+  "w": "https://en.wikipedia.org/wiki/Great_Barrier_Reef",
+  "width": 330,
+  "wiki": "Great Barrier Reef"
+ }
+}

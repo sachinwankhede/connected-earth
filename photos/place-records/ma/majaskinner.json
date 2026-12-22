@@ -1,0 +1,19 @@
+{
+ "large": "majaskinner.webp",
+ "pic": {
+  "a": "John Phelan",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "majaskinner.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY 3.0",
+  "lu": "https://creativecommons.org/licenses/by/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:The_Summit_House_at_Skinner_State_Park%2C_Hadley_MA.jpg",
+  "reviewStatus": "approved",
+  "sha256": "9203ecc577e4a34b5dd66d1dfa5a0db1c4cc15a421b0919e1dce5a728ec1a71b",
+  "w": "https://en.wikipedia.org/wiki/J._A._Skinner_State_Park",
+  "width": 330,
+  "wiki": "J.A. Skinner State Park"
+ }
+}

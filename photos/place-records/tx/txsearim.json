@@ -1,0 +1,19 @@
+{
+ "large": "txsearim.webp",
+ "pic": {
+  "a": "John Perry from Hattiesburg, MS, USA",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "txsearim.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Sea_Rim_State_Park.jpg",
+  "reviewStatus": "approved",
+  "sha256": "8793f7c4cd5b06e0085600eeb2249590d0d3c694aa6696c2341d0603a9083ecc",
+  "w": "https://en.wikipedia.org/wiki/Sea_Rim_State_Park",
+  "width": 330,
+  "wiki": "Sea Rim State Park"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "azkartchnercaverns.webp",
+ "pic": {
+  "a": "Mike Lewis",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "azkartchnercaverns.jpg",
+  "fetchedAt": null,
+  "height": 192,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Kartchner_Big_Room.jpg",
+  "reviewStatus": "approved",
+  "sha256": "056275e2ca0a81aa77141b16ab4c5421fcde2583eadaa83e545e631594cad195",
+  "w": "https://en.wikipedia.org/wiki/Kartchner_Caverns_State_Park",
+  "width": 330,
+  "wiki": "Kartchner Caverns State Park"
+ }
+}

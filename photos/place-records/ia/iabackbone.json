@@ -1,0 +1,19 @@
+{
+ "large": "iabackbone.webp",
+ "pic": {
+  "a": "Kevin Schuchmann",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "iabackbone.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Richmond_Springs.jpg",
+  "reviewStatus": "approved",
+  "sha256": "31cce09609cd3ba4ee350c602e0f20e4065ac3859100b8a39473423d0d547ea6",
+  "w": "https://en.wikipedia.org/wiki/Backbone_State_Park",
+  "width": 330,
+  "wiki": "Backbone State Park"
+ }
+}

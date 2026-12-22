@@ -1,0 +1,19 @@
+{
+ "large": "okarrowhead.webp",
+ "pic": {
+  "a": "Corey Taratuta",
+  "checkedAt": "2026-11-15T10:23:34.765082+00:00",
+  "f": "okarrowhead.jpg",
+  "fetchedAt": "2026-11-15T10:23:34.765082+00:00",
+  "height": 247,
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Arrowhead_State_Park.jpg",
+  "reviewStatus": "approved",
+  "sha256": "4bd3349a049552b3f8421f94610b082bb8dca2fbea7b2b934d10ce296ce80200",
+  "w": "https://en.wikipedia.org/wiki/Arrowhead_State_Park",
+  "width": 330,
+  "wiki": "Arrowhead State Park"
+ }
+}

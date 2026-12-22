@@ -1,0 +1,19 @@
+{
+ "large": "mncascaderiver.webp",
+ "pic": {
+  "a": "Aaron Fulkerson",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "mncascaderiver.jpg",
+  "fetchedAt": null,
+  "height": 248,
+  "l": "CC BY 2.5",
+  "lu": "https://creativecommons.org/licenses/by/2.5",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:CascadeParkMN_arf_%282%29.JPG",
+  "reviewStatus": "approved",
+  "sha256": "05d696a7f536e43e03ca1ab11191758a3e4b83729fe34c16c502a420b8d1171b",
+  "w": "https://en.wikipedia.org/wiki/Cascade_River_State_Park",
+  "width": 330,
+  "wiki": "Cascade River State Park"
+ }
+}

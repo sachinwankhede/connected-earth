@@ -1,0 +1,19 @@
+{
+ "large": "nechadron.webp",
+ "pic": {
+  "a": "dvs from Vermont, USA",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "nechadron.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Chadron_State_Park.jpg",
+  "reviewStatus": "approved",
+  "sha256": "4d953e44246d4110979eaa7058d19157c30d3def4bc6d6ce6cf8ae363d566762",
+  "w": "https://en.wikipedia.org/wiki/Chadron_State_Park",
+  "width": 330,
+  "wiki": "Chadron State Park"
+ }
+}

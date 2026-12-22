@@ -1,0 +1,19 @@
+{
+ "pic": {
+  "a": "Alex",
+  "checkedAt": "2026-12-02T04:23:22.835308+00:00",
+  "f": "kscrawfordstatepar.jpg",
+  "fetchedAt": "2026-12-02T04:23:22.835308+00:00",
+  "height": 303,
+  "l": "CC0 1.0",
+  "lu": "https://creativecommons.org/publicdomain/zero/1.0",
+  "mt": "image/jpeg",
+  "p": "https://www.inaturalist.org/photos/591798263",
+  "reviewStatus": "approved",
+  "s": "iNaturalist",
+  "sha256": "fe190db0d7e5185b15e7ad428f2229fead9ddc677d1373eca385d06eb723d30e",
+  "w": "https://www.inaturalist.org/observations/326728128",
+  "width": 330,
+  "wiki": "Crawford State Park Lake"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "usgilanationalforest.webp",
+ "pic": {
+  "a": "Zereshk",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "usgilanationalforest.jpg",
+  "fetchedAt": null,
+  "height": 233,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Gila_Natl_Forest_Nima1.JPG",
+  "reviewStatus": "approved",
+  "sha256": "530ad99a73143fb84e66ebc3690f5e6042a460d143c4579b75eb9f43d3eb82ca",
+  "w": "https://en.wikipedia.org/wiki/Gila_National_Forest",
+  "width": 330,
+  "wiki": "Gila National Forest"
+ }
+}

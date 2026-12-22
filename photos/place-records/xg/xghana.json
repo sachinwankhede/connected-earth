@@ -1,0 +1,19 @@
+{
+ "large": "xghana.webp",
+ "pic": {
+  "a": "Stig Nygaard",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "xghana.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Elefant_Ghana.jpg",
+  "reviewStatus": "approved",
+  "sha256": "0f7a13fb5eac173d49a3ea5e9283e1cc023d81e5f93b9ef7261883e5a248012f",
+  "w": "https://en.wikipedia.org/wiki/Mole_National_Park",
+  "width": 330,
+  "wiki": "Mole National Park"
+ }
+}

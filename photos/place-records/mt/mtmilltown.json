@@ -1,0 +1,19 @@
+{
+ "large": "mtmilltown.webp",
+ "pic": {
+  "a": "PinchyCC",
+  "checkedAt": "2026-11-13T00:37:08.283781+00:00",
+  "f": "mtmilltown.jpg",
+  "fetchedAt": "2026-11-13T00:37:08.283781+00:00",
+  "height": 247,
+  "l": "CC BY 4.0",
+  "lu": "https://creativecommons.org/licenses/by/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Railroad_bridge_over_the_Blackfoot_River_near_Milltown%2C_Montana.jpg",
+  "reviewStatus": "approved",
+  "sha256": "9a98c36c65b4442346e310b6919dd1d4ccb4887372057683000d7d3419acc425",
+  "w": "https://en.wikipedia.org/wiki/Milltown_State_Park",
+  "width": 330,
+  "wiki": "Milltown State Park"
+ }
+}

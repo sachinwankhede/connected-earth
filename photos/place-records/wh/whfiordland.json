@@ -1,0 +1,19 @@
+{
+ "large": "whfiordland.webp",
+ "pic": {
+  "a": "Krzysztof Golik",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "whfiordland.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Hollyford_River_NZ_11.jpg",
+  "reviewStatus": "approved",
+  "sha256": "c80776cf954dd6bf739294f3921961abf1ed7928623f7f5ff19193b95dcd724b",
+  "w": "https://en.wikipedia.org/wiki/Fiordland_National_Park",
+  "width": 330,
+  "wiki": "Fiordland National Park"
+ }
+}

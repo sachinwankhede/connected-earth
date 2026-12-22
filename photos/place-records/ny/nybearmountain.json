@@ -1,0 +1,19 @@
+{
+ "large": "nybearmountain.webp",
+ "pic": {
+  "a": "CoffeeSoup",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "nybearmountain.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY 4.0",
+  "lu": "https://creativecommons.org/licenses/by/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Bear_Mountain_State_Park_as_seen_from_Anthony%E2%80%99s_Nose.jpg",
+  "reviewStatus": "approved",
+  "sha256": "28a9d70b3b46c65cd6cf642ddb9ff21a82b3aea6e9db6ce38a587b7018f04926",
+  "w": "https://en.wikipedia.org/wiki/Bear_Mountain_State_Park",
+  "width": 330,
+  "wiki": "Bear Mountain State Park"
+ }
+}

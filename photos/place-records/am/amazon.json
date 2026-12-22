@@ -1,0 +1,19 @@
+{
+ "large": "amazon.webp",
+ "pic": {
+  "a": "CIAT",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "amazon.jpg",
+  "fetchedAt": null,
+  "height": 219,
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Amazon17_%285641020319%29.jpg",
+  "reviewStatus": "approved",
+  "sha256": "306f3e2b29221d2898a7cfbab0c70f085f430c29ff3bc5fb5399d6c6bdc35941",
+  "w": "https://en.wikipedia.org/wiki/Amazon_rainforest",
+  "width": 330,
+  "wiki": "Amazon rainforest"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "nefortrobinson.webp",
+ "pic": {
+  "a": "Ammodramus",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "nefortrobinson.jpg",
+  "fetchedAt": null,
+  "height": 160,
+  "l": "CC0",
+  "lu": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Fort_Robinson_post_HQ_2.jpg",
+  "reviewStatus": "approved",
+  "sha256": "18bfa9c4e00b95fdb1cef7841f7bbaa13b87f799fc026f4b1762538b0bb8b6d0",
+  "w": "https://en.wikipedia.org/wiki/Fort_Robinson",
+  "width": 330,
+  "wiki": "Fort Robinson State Park"
+ }
+}

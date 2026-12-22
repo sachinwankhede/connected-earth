@@ -1,0 +1,19 @@
+{
+ "large": "vadouthat.webp",
+ "pic": {
+  "a": "Virginia State Parks",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "vadouthat.jpg",
+  "fetchedAt": null,
+  "height": 219,
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Dam_and_lake_Douthat_State_Park-3_%2831502268666%29.jpg",
+  "reviewStatus": "approved",
+  "sha256": "1c79d7606f8998c08184c56285e324d058c6570ca0095e836e1a565ca5b4d176",
+  "w": "https://en.wikipedia.org/wiki/Douthat_State_Park",
+  "width": 330,
+  "wiki": "Douthat State Park"
+ }
+}

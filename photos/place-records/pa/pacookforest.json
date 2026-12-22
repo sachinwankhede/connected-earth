@@ -1,0 +1,19 @@
+{
+ "large": "pacookforest.webp",
+ "pic": {
+  "a": "Nicholas",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "pacookforest.jpg",
+  "fetchedAt": null,
+  "height": 440,
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Streamside.jpg",
+  "reviewStatus": "approved",
+  "sha256": "9467170c3f69054a80ef76588deb0f9f4d548f2cde430b53836cd0c2321d17db",
+  "w": "https://en.wikipedia.org/wiki/Cook_Forest_State_Park",
+  "width": 330,
+  "wiki": "Cook Forest State Park"
+ }
+}

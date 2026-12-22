@@ -1,0 +1,19 @@
+{
+ "large": "vtbuttonbay.webp",
+ "pic": {
+  "a": "Adam Riquier",
+  "checkedAt": "2026-11-13T00:29:28.293750+00:00",
+  "f": "vtbuttonbay.jpg",
+  "fetchedAt": "2026-11-13T00:29:28.293750+00:00",
+  "height": 451,
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Button_Bay_%282317760074%29.jpg",
+  "reviewStatus": "approved",
+  "sha256": "e59fc7cdb4cbc2b99b4c90bb5a7b135f160d48a92c2e84caa41d3ff21c5f5546",
+  "w": "https://en.wikipedia.org/wiki/Button_Bay_State_Park",
+  "width": 330,
+  "wiki": "Button Bay State Park"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "sahara.webp",
+ "pic": {
+  "a": "Project Apollo Archive",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "sahara.jpg",
+  "fetchedAt": null,
+  "height": 178,
+  "l": "Public domain",
+  "lu": "",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Sahara_real_color.jpg",
+  "reviewStatus": "approved",
+  "sha256": "655862de39547f50226e8eb4ff851b3f92a639fc695880639ee4bd2b206584c1",
+  "w": "https://en.wikipedia.org/wiki/Sahara",
+  "width": 330,
+  "wiki": "Sahara"
+ }
+}

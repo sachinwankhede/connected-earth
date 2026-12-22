@@ -1,0 +1,19 @@
+{
+ "large": "whwoodbuffalo.webp",
+ "pic": {
+  "a": "Ansgar Walk",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "whwoodbuffalo.jpg",
+  "fetchedAt": null,
+  "height": 217,
+  "l": "CC BY-SA 2.5",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.5",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Wood-Buffalo-NP_Gros_Beak_Lake_2_98-07-02.jpg",
+  "reviewStatus": "approved",
+  "sha256": "8c52d838f90f97ca2fa13854a587f7ede01866c07b128394a107fb3b6c7ba093",
+  "w": "https://en.wikipedia.org/wiki/Wood_Buffalo_National_Park",
+  "width": 330,
+  "wiki": "Wood Buffalo National Park"
+ }
+}

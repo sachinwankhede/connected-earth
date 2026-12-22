@@ -1,0 +1,19 @@
+{
+ "large": "coelkhead.webp",
+ "pic": {
+  "a": "Jeffrey Beall",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "coelkhead.jpg",
+  "fetchedAt": null,
+  "height": 128,
+  "l": "CC BY 3.0",
+  "lu": "https://creativecommons.org/licenses/by/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Elkhead_State_Park.JPG",
+  "reviewStatus": "approved",
+  "sha256": "50833bd768ccc6a91f858feec1ef705575d96b015e3cb1bb91737be23256b466",
+  "w": "https://en.wikipedia.org/wiki/Elkhead_Reservoir_State_Park",
+  "width": 330,
+  "wiki": "Elkhead State Park"
+ }
+}

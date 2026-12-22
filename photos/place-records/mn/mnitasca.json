@@ -1,0 +1,19 @@
+{
+ "large": "mnitasca.webp",
+ "pic": {
+  "a": "Mark Evans from Orange City, USA",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "mnitasca.jpg",
+  "fetchedAt": null,
+  "height": 219,
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Mississippi_River_at_Itasca.jpg",
+  "reviewStatus": "approved",
+  "sha256": "f84d941b7d5cb948b34c535b8bf67ad5edce86b970c8e234758540fb95252a7d",
+  "w": "https://en.wikipedia.org/wiki/Itasca_State_Park",
+  "width": 330,
+  "wiki": "Itasca State Park"
+ }
+}

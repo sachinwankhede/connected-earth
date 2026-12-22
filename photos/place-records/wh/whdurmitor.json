@@ -1,0 +1,19 @@
+{
+ "large": "whdurmitor.webp",
+ "pic": {
+  "a": "Andrea Polereczky",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "whdurmitor.jpg",
+  "fetchedAt": null,
+  "height": 221,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Durmitor.jpg",
+  "reviewStatus": "approved",
+  "sha256": "8826f9017cbd57059269ca111b4884d70c5377ed0d98a3cbea25dc7246f40632",
+  "w": "https://en.wikipedia.org/wiki/Durmitor",
+  "width": 330,
+  "wiki": "Durmitor"
+ }
+}

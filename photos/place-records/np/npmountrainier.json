@@ -1,0 +1,19 @@
+{
+ "large": "npmountrainier.webp",
+ "pic": {
+  "a": "Samuel Kerr",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "npmountrainier.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Mount_Rainier_from_above_Myrtle_Falls_in_August.JPG",
+  "reviewStatus": "approved",
+  "sha256": "35cdfa9e79fbd38e6c910a4a7145a33b9e6f5dbb304809141f06378c5d0f3669",
+  "w": "https://en.wikipedia.org/wiki/Mount_Rainier_National_Park",
+  "width": 330,
+  "wiki": "Mount Rainier National Park"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "nvcavelake.webp",
+ "pic": {
+  "a": "N Walters",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "nvcavelake.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "Public domain",
+  "lu": "",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Cavelakeoverlook.JPG",
+  "reviewStatus": "approved",
+  "sha256": "6d921454800485cc291a0a17482f1a65d27b990e4540c4f696a61ef9efe80751",
+  "w": "https://en.wikipedia.org/wiki/Cave_Lake_State_Park",
+  "width": 330,
+  "wiki": "Cave Lake State Park"
+ }
+}

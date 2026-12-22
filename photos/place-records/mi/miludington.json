@@ -1,0 +1,19 @@
+{
+ "large": "miludington.webp",
+ "pic": {
+  "a": "Doug Coldwell",
+  "checkedAt": "2026-11-12T22:24:35.293253+00:00",
+  "f": "miludington.jpg",
+  "fetchedAt": "2026-11-12T22:24:35.293253+00:00",
+  "height": 247,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Ludington_State_Park_2005_001.jpg",
+  "reviewStatus": "approved",
+  "sha256": "31c365c21f7813787b9beaea72250ef3bf33bc634ab172639f9281aa622386bb",
+  "w": "https://en.wikipedia.org/wiki/Ludington_State_Park",
+  "width": 330,
+  "wiki": "Ludington State Park"
+ }
+}

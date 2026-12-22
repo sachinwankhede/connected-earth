@@ -1,0 +1,19 @@
+{
+ "large": "lacheminahaut.webp",
+ "pic": {
+  "a": "Susan Adams",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "lacheminahaut.jpg",
+  "fetchedAt": null,
+  "height": 152,
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Chemin-A-Haut_State_Park.jpg",
+  "reviewStatus": "approved",
+  "sha256": "d8aac6fadd92c2583c262a34c94960e36e95142ff019ecbf06e0d6be320066a2",
+  "w": "https://en.wikipedia.org/wiki/Chemin-A-Haut_State_Park",
+  "width": 330,
+  "wiki": "Chemin A Haut State Park"
+ }
+}

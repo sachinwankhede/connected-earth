@@ -1,0 +1,19 @@
+{
+ "large": "npbiscayne.webp",
+ "pic": {
+  "a": "Catholic 85 at English Wikipedia",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "npbiscayne.jpg",
+  "fetchedAt": null,
+  "height": 248,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Biscayne.JPG",
+  "reviewStatus": "approved",
+  "sha256": "4f5ecc959132d420852c7930f7be360a6f247b92daa101f8316552e274c46938",
+  "w": "https://en.wikipedia.org/wiki/Biscayne_National_Park",
+  "width": 330,
+  "wiki": "Biscayne National Park"
+ }
+}

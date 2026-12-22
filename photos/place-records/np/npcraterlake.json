@@ -1,0 +1,19 @@
+{
+ "large": "npcraterlake.webp",
+ "pic": {
+  "a": "John Manard",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "npcraterlake.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Crater_Lake_National_Park_%282023%29.jpg",
+  "reviewStatus": "approved",
+  "sha256": "c42183ae18ee00db79a9b58b54218f3536d6c8e29484f97c7a5f6b005b4d1e1d",
+  "w": "https://en.wikipedia.org/wiki/Crater_Lake",
+  "width": 330,
+  "wiki": "Crater Lake"
+ }
+}
