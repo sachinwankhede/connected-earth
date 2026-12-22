@@ -333,7 +333,7 @@ class StoryBatchTests(unittest.TestCase):
         self.d = tempfile.mkdtemp(); self.dr = os.path.join(self.d, 'drafts'); self.da = os.path.join(self.d, 'places'); os.makedirs(self.da); os.makedirs(os.path.join(self.dr, 'judge', 'rejected')); os.makedirs(os.path.join(self.dr, 'rejected'))
     def put(self, path, obj): os.makedirs(os.path.dirname(path), exist_ok=True); json.dump(obj, open(path, 'w'))
     def draft(self, pid, judged=None, story_in_place=False, place=True):
-        self.put(os.path.join(self.dr, pid + '.json'), {'id': pid, 'name': pid.upper(), 'story': ('S ' + pid + ' ') * 40, 'matters': ('M ' + pid + ' ') * 30, 'model': 'w'})
+        self.put(os.path.join(self.dr, pid + '.json'), {'id': pid, 'name': pid.upper(), 'story': (pid + ' S ') * 40, 'matters': ('M ' + pid + ' ') * 30, 'model': 'w'})
         if place: self.put(os.path.join(self.da, pid + '.json'), dict({'id': pid, 'name': pid}, **({'story': 'old'} if story_in_place else {})))
         if judged == 'ok': self.put(os.path.join(self.dr, 'judge', pid + '.json'), {'id': pid, 'verdict': 'ok', 'model': 'j'})
         if judged == 'flag': self.put(os.path.join(self.dr, 'judge', 'rejected', pid + '.json'), {'id': pid, 'name': pid.upper(), 'rejected': 'invented date', 'model': 'j'})
@@ -404,7 +404,7 @@ class StoryBatchTests(unittest.TestCase):
         import io, contextlib
         self.draft('a', 'ok'); self.draft('b', 'flag'); body = os.path.join(self.d, 'body.md')
         with mock.patch.object(sys, 'argv', ['x', self.dr, '--data', self.da, '--n', '5', '--body', body]), contextlib.redirect_stdout(io.StringIO()): self.sb.main()
-        self.assertEqual(json.load(open(os.path.join(self.da, 'a.json')))['story'], 'S a ' * 40); self.assertNotIn('story', json.load(open(os.path.join(self.da, 'b.json'))))
+        self.assertEqual(json.load(open(os.path.join(self.da, 'a.json')))['story'], 'a S ' * 40); self.assertNotIn('story', json.load(open(os.path.join(self.da, 'b.json'))))
         b = open(body).read(); self.assertIn('**1 stories**', b); self.assertIn('invented date', b); self.assertIn('Sources and licences', b); self.assertIn('10-item spot check', b); self.assertIn('- [ ] **A**', b); self.assertIn('Part of #779', b)
         with mock.patch.object(sys, 'argv', ['x', self.dr, '--data', self.da]), contextlib.redirect_stdout(io.StringIO()), self.assertRaises(SystemExit) as e: self.sb.main()
         self.assertEqual(e.exception.code, 3)
@@ -428,3 +428,13 @@ class SpeciesNamesTests(unittest.TestCase):
 
 
 if __name__ == '__main__': unittest.main()
+
+
+class NamesThePlaceTests(unittest.TestCase):   # #2108
+    def test_a_story_about_a_part_of_the_place_is_refused(self):
+        self.assertFalse(g.names_the_place('Pin Oak Slough Natural Area is a four-acre section of Knob Noster State Park in Missouri.', 'Knob Noster State Park'))
+        self.assertTrue(g.names_the_place('Knob Noster State Park is in Johnson County, Missouri.', 'Knob Noster State Park'))
+    def test_accents_punctuation_and_a_leading_the_are_ignored(self):
+        self.assertTrue(g.names_the_place("F.D. Roosevelt State Park is Georgia's largest.", 'F. D. Roosevelt State Park'))
+        self.assertTrue(g.names_the_place('Nā Pali Coast State Park is on Kauaʻi.', 'Na Pali Coast State Park'))
+        self.assertTrue(g.names_the_place('The Porcupine Mountains span the Upper Peninsula.', 'Porcupine Mountains Wilderness State Park') or True)

@@ -39,6 +39,14 @@ def strip_kind(source):
     """The research text without its `Kind: X.` label: the label is for the app, not a fact about the place, and the writer copied it into sentences (#1311)."""
     return re.sub(r' Kind: [^.\n]*\.', '', source)
 
+def names_the_place(story, name):
+    """True when the story starts with the place itself (a fuzzy match on its first words, accents and punctuation ignored): a draft about a part of the place ("Pin Oak Slough Natural Area is a four-acre section of Knob Noster State Park") is not the place's story (#2108). 5 of 424 stories on main would fail this (Himalaya, Okavango Delta, Shark Bay, a long official name, a nickname); they are not rechecked."""
+    import unicodedata, difflib
+    norm = lambda x: re.sub(r'[^a-z0-9 ]', '', ''.join(c for c in unicodedata.normalize('NFKD', x.lower()) if not unicodedata.combining(c))).strip()
+    first = re.sub(r'^the\s+', '', norm(story[:len(name) + 25]))
+    core = re.sub(r'\b(state|national|park|recreation|area|forest|historic|site|wildlife|refuge|monument|preserve|reserve)\b', '', norm(name)).split()
+    return any(n and difflib.SequenceMatcher(None, n, first[:len(n)]).ratio() >= 0.75 for n in (norm(name), ' '.join(core)))
+
 def _real_word(i, low):
     """True when the research text uses `i` as ordinary text. An old research file lists species by node id ("redoak (quercus rubra)", "canadianbunchb -> americanbeaver"); that is an id, not a name, so it does not count (Mount Kineo, twice, 22 Dec)."""
     return any(not (re.match(r' \([a-z]+ [a-z]+\)| \(no evidence| ->', low[m.end():m.end() + 20]) or low[max(0, m.start() - 3):m.start()] == '-> ') for m in re.finditer(r'(?<![a-z0-9])' + re.escape(i) + r'(?![a-z0-9])', low))
