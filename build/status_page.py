@@ -66,7 +66,7 @@ def identity(root, rows):
     skip = set(accepted(root)['identity']); grp = accepted(root)['groups']; out = [o for o in out if o['view'] not in skip and o['ids'] not in grp]; n = collections.Counter(o['view'] for o in out)
     return {'asOf': d.get('asOf'), 'rowsChecked': len(R), 'views': [{'view': k, 'rows': n[k]} for k in VIEWS if n[k]], 'rows': out}
 
-def source_counts(root):
+def source_counts(root, stage='main'):
     """Main places and what each records about where its facts came from (#1662, #1608): (places, places whose every source entry has a read day, parks without a story, of those with a summary and its source). Read from the place files."""
     import re, species, placesummary
     d = os.path.join(root, 'data', 'places'); n = dated = parks = summ = 0
@@ -74,7 +74,7 @@ def source_counts(root):
         if not f.endswith('.json') or f in data_audit.SKIP: continue
         try: e = _load(root, os.path.join(d, f))
         except Exception: continue
-        if not isinstance(e, dict) or 'nodes' not in e or e.get('stage') == 'pilot': continue
+        if not isinstance(e, dict) or 'nodes' not in e or (e.get('stage') == 'pilot') != (stage == 'pilot'): continue
         n += 1
         if e.get('sources') and all(re.match(r'^\d{4}-\d\d-\d\d$', str(x.get('at') or '')) for x in e['sources']): dated += 1
         if placesummary.wants(e):
@@ -82,7 +82,7 @@ def source_counts(root):
             if e.get('summary') and not placesummary.problems(e): summ += 1
     return n, dated, parks, summ
 
-def credited(root, tab):
+def credited(root, tab, stage='main'):
     """How many main pictures carry a credit (owner, 22 Dec): a named author, a licence and the page it came from, counted from the picture records under photos/. {'places', 'taxon', 'group', 'resource', 'journeys'}"""
     out = dict(places=0, taxon=0, group=0, resource=0, journeys=0, outlines=0)
     def ok(f):
@@ -95,15 +95,15 @@ def credited(root, tab):
             if key == 'places':
                 try: pl = json.load(open(os.path.join(root, 'data', 'places', os.path.basename(f)), encoding='utf-8'))
                 except (OSError, ValueError): continue
-                if pl.get('stage') == 'pilot': continue
+                if (pl.get('stage') == 'pilot') != (stage == 'pilot'): continue
             if ok(f): out[key] += 1
     for f in glob.glob(os.path.join(root, 'data', 'outline-records', '**', '*.json'), recursive=True):   # an outline's credit: its source, licence and licence link (a dataset such as PAD-US has no page of its own)
         try: d = json.load(open(f, encoding='utf-8')); pl = json.load(open(os.path.join(root, 'data', 'places', os.path.basename(f)), encoding='utf-8'))
         except (OSError, ValueError): continue
-        if pl.get('stage') != 'pilot' and all(str(d.get(k) or '').strip() for k in ('source', 'licence', 'licence link')): out['outlines'] += 1
+        if (pl.get('stage') == 'pilot') == (stage == 'pilot') and all(str(d.get(k) or '').strip() for k in ('source', 'licence', 'licence link')): out['outlines'] += 1
     for f in glob.glob(os.path.join(root, 'photos', 'species-records', '**', '*.json'), recursive=True):
         r = tab.get(os.path.basename(f)[:-5]) or {}
-        if r.get('stage') != 'pilot' and r.get('sk') in ('taxon', 'group') and ok(f): out[r['sk']] += 1
+        if (r.get('stage') == 'pilot') == (stage == 'pilot') and r.get('sk') in ('taxon', 'group') and ok(f): out[r['sk']] += 1
     return out
 
 def fixfirst(root, S, rows, nodes=None):
@@ -248,6 +248,24 @@ def fixfirst(root, S, rows, nodes=None):
     stats.append({'label': 'Species sentences with their Wikipedia revision', 'value': sum(1 for r in _sp_about if (r.get('aboutFrom') or {}).get('rev')), 'of': len(_sp_about), 'sub': 'Where the facts came from', 'stage': 'main', 'group': 'Species and groups'})
     for label, have, of, grp, sub in record_counts(root, _tab):
         if of: stats.append({'label': label, 'value': have, 'of': of, 'sub': sub, 'stage': 'main', 'group': grp})
+    # The same counts for pilot (owner, 22 Dec): pilot is measured like main, so the pilot table can show the same Count, Complete and Sourced. Eating links and base nodes are not split by stage and are left out.
+    _pn2, _pd2, _pk2, _ps2 = source_counts(root, 'pilot')
+    stats += [{'label': 'Places with a read day on every source', 'value': _pd2, 'of': _pn2, 'stage': 'pilot'}, {'label': 'Parks with a summary and its Wikipedia revision', 'value': _ps2, 'of': _pk2, 'stage': 'pilot'}]
+    _sa = [r for r in _tab.values() if r.get('stage') == 'pilot' and r.get('about')]
+    stats.append({'label': 'Species sentences with their Wikipedia revision', 'value': sum(1 for r in _sa if (r.get('aboutFrom') or {}).get('rev')), 'of': len(_sa), 'stage': 'pilot'})
+    for label, have, of, grp, sub in record_counts(root, _tab, 'pilot'):
+        if of and not label.startswith(('Eating links', 'Places with all four base')): stats.append({'label': label, 'value': have, 'of': of, 'stage': 'pilot'})
+    _crp = credited(root, _tab, 'pilot'); _pr = {'places': 'Place pictures', 'taxon': 'Species pictures', 'group': 'Group pictures', 'resource': 'Node pictures', 'journeys': 'Journey pictures'}
+    stats += [{'label': l + ' with a credit', 'value': _crp[k], 'of': _crp[k], 'stage': 'pilot'} for k, l in list(_pr.items()) + [('outlines', 'Outlines')] if k not in ('journeys', 'resource')]
+    _hp = collections.Counter(); _np = collections.Counter()
+    for sid, r in _tab.items():
+        sk = r.get('sk') or 'taxon'
+        if r.get('stage') != 'pilot' or sk not in _c.SPECIES_REQUIRED: continue
+        bad = _rw.main_problems(sid, cached=True)
+        for step in _c.SPECIES_REQUIRED[sk]: _np[(sk, step)] += 1; _hp[(sk, step)] += _why[step] not in bad
+    for sk, step, label in (('taxon', 'taxonomy', 'Species with a taxonomy entry'), ('taxon', 'trophic', 'Species with a trophic level'), ('taxon', 'summary', 'Species with a summary'), ('taxon', 'picture', 'Species with a picture'), ('group', 'summary', 'Groups with a summary'), ('group', 'picture', 'Groups with a picture'), ('resource', 'summary', 'Other rows with a summary')):
+        if _np[(sk, step)]: stats.append({'label': label, 'value': _hp[(sk, step)], 'of': _np[(sk, step)], 'stage': 'pilot'})
+    if pm['pilot']: stats.append({'label': 'Place pictures', 'value': pm['pilot'] - pm['photo'], 'of': pm['pilot'], 'stage': 'pilot'})
     _jr = []
     for f in sorted(os.listdir(os.path.join(root, 'data', 'journeys'))) if os.path.isdir(os.path.join(root, 'data', 'journeys')) else []:
         if f.endswith('.json') and f != 'config.json':
@@ -291,11 +309,11 @@ def fixfirst(root, S, rows, nodes=None):
     stats.sort(key=_k)
     return {'problems': problems, 'missing': missing, 'stats': stats}
 
-def record_counts(root, tab):
+def record_counts(root, tab, stage='main'):
     """The tiles for "where did this come from" on main (owner, 22 Dec: add every count): [(label, have, of, group, sub)]. A value counts as recorded when it carries its source or rule and its day; conservation is optional, so it is counted against the rows that have a status."""
     import re
     day = lambda x: bool(re.match(r'^\d{4}-\d\d-\d\d', str((x or {}).get('at') or '')))
-    rows = [r for r in tab.values() if r.get('stage') != 'pilot' and (r.get('sk') or 'taxon') == 'taxon']
+    rows = [r for r in tab.values() if (r.get('stage') == 'pilot') == (stage == 'pilot') and (r.get('sk') or 'taxon') == 'taxon']
     cons = [r for r in rows if r.get('cons')]; desc = [r for r in rows if r.get('desc') or (r.get('descFrom') or {}).get('rule') == 'role-v1']   # role-v1 rows store no sentence: the page builds it (#1921)
     out = [('Species with a conservation status', len(cons), len(rows), 'Species and groups', 'Optional: not every species has one'),
            ('Conservation statuses with the day they were read', sum(1 for r in cons if day(r['cons'])), len(cons), 'Species and groups', 'Where the facts came from'),
@@ -308,7 +326,7 @@ def record_counts(root, tab):
         if not f.endswith('.json') or f in data_audit.SKIP: continue
         try: e = _load(root, os.path.join(d, f))
         except Exception: continue
-        if not isinstance(e, dict) or 'nodes' not in e or e.get('stage') == 'pilot': continue
+        if not isinstance(e, dict) or 'nodes' not in e or (e.get('stage') == 'pilot') != (stage == 'pilot'): continue
         n += 1; r = recs.get(e.get('id')) or {}
         if (e.get('textFrom') or {}).get('rule') and day(e.get('textFrom')): txt += 1
         if e.get('story'): st += 1; stored += bool((r.get('story') or {}).get('at'))
@@ -433,9 +451,9 @@ PROBLEM_KIND = {'Place nodes that duplicate an existing row': 'Species in places
                 'Species added with no evidence': 'Species in places', 'Node picture entries no place shows': 'Other nodes (soil, sun, water...)', 'Pictures credited to an unknown author': 'Places',
                 'Wrong rows kept because a journey ends at their node': 'Journeys'}   # every other kind of bad data is about a species row
 
-def by_kind(stats, problems):
+def by_kind(stats, problems, stage='main'):
     """[{kind, count, complete: [have, of], sourced: [have, of], fields: [{label, have, of, col}], weakest, problems: [{what, count}]}] for the main table (#2089). A share adds up its fields (a field is a count of rows or places that have the data, `of` how many could)."""
-    main = [x for x in stats if x.get('stage') != 'pilot']; out = []
+    main = [x for x in stats if (x.get('stage') == 'pilot') == (stage == 'pilot')]; out = []
     def find(label, sub=None):
         for x in main:
             if x['label'] == label and (sub is None or str(x.get('sub') or '').startswith(sub)): return x
@@ -446,9 +464,10 @@ def by_kind(stats, problems):
             if x and x.get('of'): f.append({'label': fl[0], 'have': x['value'], 'of': x['of'], 'col': fl[1]})
         c = find(count_label, count_sub) if count_label else None
         count = c['value'] if c else (f[0]['of'] if f else 0)
+        if stage == 'pilot' and kind == 'Places': count = (find('Places in pilot') or {}).get('value', count)
         share = lambda col: [sum(x['have'] for x in f if x['col'] == col), sum(x['of'] for x in f if x['col'] == col)]
         gaps = [x for x in f if x['have'] < x['of']]; weakest = min(gaps, key=lambda x: x['have'] / x['of']) if gaps else None
-        pr = [{'what': p['what'], 'count': p['count']} for p in problems if p.get('stage') != 'pilot' and p['count'] > 0 and PROBLEM_KIND.get(p['what'], 'Species') == kind]
+        pr = [{'what': p['what'], 'count': p['count']} for p in problems if (p.get('stage') == 'pilot') == (stage == 'pilot') and p['count'] > 0 and PROBLEM_KIND.get(p['what'], 'Species') == kind]
         out.append({'kind': kind, 'count': count, 'complete': share('complete'), 'sourced': share('sourced'), 'fields': sorted(f, key=lambda x: x['have'] / x['of']),
                     'weakest': {'label': weakest['label'], 'have': weakest['have'], 'of': weakest['of']} if weakest else None, 'problems': pr})
     return out
@@ -469,31 +488,28 @@ MAIN_FIELDS = [
 ]
 
 def field_tables(stats, missing=None, kinds=None):
-    """{'main': {'Places': [...], 'Species': [...], 'Journeys': [...]}, 'pilot': {...}}: a line is {field, count, complete: [have, of] or None, sourced: [have, of] or None}; None is a dash (not measured, or no such record). Main and pilot are separate tables (owner, 22 Dec)."""
-    main = {x['label']: x for x in stats if x.get('stage') != 'pilot'}
-    def get(lab):
-        x = main.get(lab); return [x['value'], x['of']] if x and x.get('of') else None
-    out = {'main': {'Places': [], 'Species': [], 'Journeys': []}, 'pilot': {'Places': [], 'Species': [], 'Other nodes': []}}
-    for t, name, c, sr in MAIN_FIELDS:
-        cc, ss = get(c) if c else None, get(sr) if sr else None
-        kd = {'Places': 'Places', 'Journeys': 'Journeys'}.get(t) or ('Groups' if name.startswith('Group') else 'Other nodes (soil, sun, water...)' if name.startswith('Other nodes') else 'Species')
-        n = (cc or ss)[1] if (cc or ss) else 0
-        cc, ss = [[min(x[0], n), n] for x in (cc,)][0] if cc else None, [[min(x[0], n), n] for x in (ss,)][0] if ss else None   # every share is out of the Count column (owner, 22 Dec); a source count that also covers the group rows is cut to it
-        if cc or ss: out['main'][t].append({'field': name, 'kind': kd, 'count': (cc or ss)[1], 'complete': cc, 'sourced': ss})
-    gb = next((x for x in stats if x.get('stage') != 'pilot' and x['label'] == 'with a GBIF record'), None); el = get('Eating links with their evidence')
-    if gb and gb.get('of'): out['main']['Places'].append({'field': 'Species listed in places (GBIF record)', 'kind': 'Species in places', 'count': gb['of'], 'complete': None, 'sourced': [gb['value'], gb['of']]})
-    if el: out['main']['Places'].append({'field': 'Eating links (with their evidence)', 'kind': 'Eating links', 'count': el[1], 'complete': None, 'sourced': el})
-    pil = {x['label']: x for x in stats if x.get('stage') == 'pilot'}; short = {m['what']: m['count'] for m in (missing or []) if m.get('stage') == 'pilot'}
-    npil = pil.get('Places in pilot', {}).get('value', 0)
-    def pp(label, key=None, what=None):
-        if key and key in pil and pil[key].get('of'): out['pilot']['Places'].append({'field': label, 'kind': 'Places', 'count': pil[key]['of'], 'complete': [pil[key]['value'], pil[key]['of']], 'sourced': None})
-        elif what and what in short and npil: out['pilot']['Places'].append({'field': label, 'kind': 'Places', 'count': npil, 'complete': [npil - short[what], npil], 'sourced': None})
-    pp('Stories', 'Place stories'); pp('Pictures', None, 'Places short of a picture for main'); pp('Outlines', 'Place outlines')
-    pp('Enough species for main', None, 'Places short of species for main'); pp('Enough plants for main', None, 'Places short of plants for main'); pp('Enough eating links for main', None, 'Places short of eating links for main'); pp('Ready for main (every rule met)', 'Places ready for main')
-    r = pil.get('Pilot rows that already meet every main rule')
-    if r: out['pilot']['Species'].append({'field': 'Rows that already meet every main rule', 'kind': 'Species and groups', 'count': r['of'], 'complete': [r['value'], r['of']], 'sourced': None})
-    n = pil.get('Node pictures (soil, sun, water, climate...)')
-    if n and n.get('of'): out['pilot']['Other nodes'].append({'field': 'Node pictures (soil, sun, water, climate...)', 'kind': 'Other nodes (soil, sun, water...)', 'count': n['of'], 'complete': [n['value'], n['of']], 'sourced': None})
+    """{'main': {'Places': [...], 'Species': [...], 'Journeys': [...]}, 'pilot': {...}}: a line is {field, count, complete: [have, of] or None, sourced: [have, of] or None}; None is a dash (not measured, or no such record). Main and pilot are separate tables with the same lines (owner, 22 Dec)."""
+    out = {}
+    for st in ('main', 'pilot'):
+        pil = st == 'pilot'; cur = {x['label']: x for x in stats if (x.get('stage') == 'pilot') == pil}
+        def get(lab):
+            x = cur.get(lab); return [x['value'], x['of']] if x and x.get('of') else None
+        tabs = {'Places': [], 'Species': [], 'Journeys': []}
+        for t, name, c, sr in MAIN_FIELDS:
+            cc, ss = get(c) if c else None, get(sr) if sr else None
+            kd = {'Places': 'Places', 'Journeys': 'Journeys'}.get(t) or ('Groups' if name.startswith('Group') else 'Other nodes (soil, sun, water...)' if name.startswith('Other nodes') else 'Species')
+            n = (cc or ss)[1] if (cc or ss) else 0
+            cc, ss = [[min(x[0], n), n] for x in (cc,)][0] if cc else None, [[min(x[0], n), n] for x in (ss,)][0] if ss else None   # every share is out of the Count column (owner, 22 Dec); a source count that also covers the group rows is cut to it
+            if pil and ss and sr and sr.endswith('with a credit') and cc: ss = [min(ss[0], cc[0]), n]   # a credit is counted against the pictures that exist
+            if cc or ss: tabs[t].append({'field': name, 'kind': kd, 'count': (cc or ss)[1], 'complete': cc, 'sourced': ss})
+        if not pil:
+            gb = next((x for x in stats if x.get('stage') != 'pilot' and x['label'] == 'with a GBIF record'), None); el = get('Eating links with their evidence')
+            if gb and gb.get('of'): tabs['Places'].append({'field': 'Species listed in places (GBIF record)', 'kind': 'Species in places', 'count': gb['of'], 'complete': None, 'sourced': [gb['value'], gb['of']]})
+            if el: tabs['Places'].append({'field': 'Eating links (with their evidence)', 'kind': 'Eating links', 'count': el[1], 'complete': None, 'sourced': el})
+        else:
+            rd = cur.get('Places ready for main')
+            if rd and rd.get('of'): tabs['Places'].append({'field': 'Ready for main (every rule met)', 'kind': 'Places', 'count': rd['of'], 'complete': [rd['value'], rd['of']], 'sourced': None})
+        out[st] = tabs
     return out
 
 def pilot_kinds(stats, missing, problems):
@@ -532,7 +548,7 @@ def payload(root=ROOT):
     import datetime, subprocess
     try: sha = subprocess.run(['git', '-C', root, 'rev-parse', '--short', 'HEAD'], capture_output=True, text=True, timeout=10).stdout.strip()
     except Exception: sha = ''
-    _ff = fixfirst(root, S, rows, nodes); _bk = by_kind(_ff['stats'], _ff['problems']); _tb = field_tables(_ff['stats'], _ff['missing']); _pk = pilot_kinds(_ff['stats'], _ff['missing'], _ff['problems'])
+    _ff = fixfirst(root, S, rows, nodes); _bk = by_kind(_ff['stats'], _ff['problems']); _tb = field_tables(_ff['stats'], _ff['missing']); _pk = [k for k in by_kind(_ff['stats'], _ff['problems'], 'pilot') if k['complete'][1] or k['sourced'][1]]
     return {
         'builtAt': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M UTC'), 'commit': sha,
         'fixfirst': _ff,
