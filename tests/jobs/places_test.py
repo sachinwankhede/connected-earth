@@ -163,6 +163,12 @@ class Update(Base):
         import place_inputs; st = place_inputs.PlaceInputs(self.d).recs['p1']['story']['from']; self.assertEqual(st['src'], 'https://en.wikipedia.org/wiki/Park_One_Image')
         r = self.pl.update('p1', {'storysrc': 'yes'}, dry=True); self.assertEqual(r['status'], 'updated')
 
+    def test_a_story_source_takes_the_version_and_day_of_the_places_own_source_entry(self):   # #1795: a pointer to the page version, no text
+        e = json.load(open(self.pl.path('p1'))); e.update(story='A story.', matters='Why.', sources=[{'title': 'Park One Image', 'url': 'https://en.wikipedia.org/wiki/Park_One_Image', 'at': '2026-12-01', 'rev': 4242}] + list(e.get('sources') or []))
+        json.dump(e, open(self.pl.path('p1'), 'w')); self.pl = P.Places(self.d)
+        r = self.pl.update('p1', {'storysrc': 'yes'}); self.assertEqual(r['status'], 'updated')
+        import place_inputs; f = place_inputs.PlaceInputs(self.d).recs['p1']['story']['from']; self.assertEqual((f['rev'], f['at']), (4242, '2026-12-01'))
+
     def test_a_flagged_story_comes_off_with_its_record(self):
         # #1438: `dropstory` removes the story, its "why it matters" and its story record; a place with no story is unchanged
         e = json.load(open(self.pl.path('p1'))); e.update(story='A story.', matters='Why.'); json.dump(e, open(self.pl.path('p1'), 'w')); self.pl = P.Places(self.d)
