@@ -47,6 +47,7 @@ PLACE_DUPLICATE_LIMIT = 0
 # DATA-RULES P7 (docs/PROMOTION.md): every place, pilot included (owner 6 Dec 2026: the place rules are rules of the data, not only of a promotion), meets the floors and has a source behind every link (lib/admission.py). PLACE_ADMISSION_LIMIT holds the places that do not today
 # (306 on 6 Dec morning, 207 after the cleanup and regenerate batches, 176 once the family-level cap was removed (owner 6 Dec), 99 after the four regenerate runs on the 176 places that missed a floor (#1395 to #1398), 97 after #1399, 87 after species were added first and regenerate ran again (#1403 to #1407); lowered by each pull request that fixes places); a pull request may lower it, never raise it. The place writer refuses a new place that falls short and an update that adds a problem.
 PLACE_ADMISSION_LIMIT = 0   # 9 Dec (owner): 58 places that missed a floor are in pilot (#1432, #1435); none on main (#1326)
+BASE_NODE_LIMIT = 0   # N7 (#1544, 22 Dec): no main place lacks sunlight, rainfall, soil or decomposers; the base nodes were added to all 1,180
 PLACE_UNSOURCED_LIMIT = 0   # place rule 2 on its own (owner 6 Dec: no data is better than bad data): no place has a feeding link without a record (code `a` or no entry), measured 0 places on 6 Dec; never raise it. Without it a hand edit could add unsourced links while the combined limit above still held
 NODE_ORPHAN_LIMIT = 1      # N6: an entry in photos/node_*.json for a concept no place shows. 1 today (1 Dec: lake-titicaca); a pull request may lower it, never raise it
 
@@ -290,6 +291,19 @@ def unused_row_errors(root, sp, today=None):
     if len(un) > UNUSED_ROW_LIMIT: return ['rows no place uses: %d, over the limit of %d (R10): a row no place uses is not deleted: it moves to pilot (data-updatespecies, set stage pilot; owner 12 Dec, #1443); only a row with bad data is deleted (data-deletespecies). First: %s' % (len(un), UNUSED_ROW_LIMIT, ', '.join(un[:5]))]
     return []
 
+def base_node_gaps(root):
+    """[(place id, [missing base node])] for main places that have nodes (N7, #1544): sunlight, rainfall, a soil node (the generic soil-and-nutrients or a more specific soil) and the decomposer community. They are structure, not a claim about the place, so every main place has them; a pilot place may still be unfinished."""
+    out = []; full = os.path.join(root, 'data/places')
+    for f in sorted(os.listdir(full)) if os.path.isdir(full) else []:
+        if not f.endswith('.json'): continue
+        try: e = json.load(open(os.path.join(full, f)))
+        except (OSError, ValueError): continue
+        if not isinstance(e, dict) or e.get('stage') == 'pilot' or not e.get('nodes'): continue
+        sps = [str(n.get('sp') or '') for n in e['nodes']]
+        miss = [b for b, ok in (('sunlight', 'sunlight' in sps), ('rainfall', 'rainfall' in sps), ('soil', any('soil' in x for x in sps)), ('decomposers', 'decomposer-community' in sps)) if not ok]
+        if miss: out.append((f[:-5], miss))
+    return out
+
 def check(root):
     errs = []; warns = []
     sys.path.insert(0, HERE); import species
@@ -324,6 +338,8 @@ def check(root):
     errs += main_row_errors(root, sp)
     errs += identity_errors(root, sp)
     errs += place_errors(root)
+    gaps = base_node_gaps(root)
+    if len(gaps) > BASE_NODE_LIMIT: errs.append('%d main places lack a base node, over the limit of %d (N7, #1544): regenerate adds them (`id:base`). First: %s' % (len(gaps), BASE_NODE_LIMIT, '; '.join('%s (%s)' % (i, ', '.join(m)) for i, m in gaps[:5])))
     sids = [v.get('sid') for v in sp.values()]
     if sp and (None in sids or len(set(sids)) != len(sids)): errs.append('species: every row needs its own sid (stable id)')
     ids = place_ids(root)

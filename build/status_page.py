@@ -285,7 +285,9 @@ def record_counts(root, tab):
         if (e.get('textFrom') or {}).get('rule') and day(e.get('textFrom')): txt += 1
         if e.get('story'): st += 1; stored += bool((r.get('story') or {}).get('at'))
         webrec += bool((r.get('web') or {}).get('at'))
-    out += [('Place text (blurb, notes, tip) with its rule and day', txt, n, 'Places', 'Where the facts came from'),
+    import validate_data; gaps = len(validate_data.base_node_gaps(root))
+    out += [('Places with all four base nodes (sunlight, rainfall, soil, decomposers)', n - gaps, n, 'Places', 'Every place has its base nodes'),
+            ('Place text (blurb, notes, tip) with its rule and day', txt, n, 'Places', 'Where the facts came from'),
             ('Stories with a record of their source page', stored, st, 'Places', 'Where the facts came from'),
             ('Food webs with a record of what they were built from', webrec, n, 'Places', 'Where the facts came from')]
     links = have = 0; dd = os.path.join(root, 'data', 'diets')

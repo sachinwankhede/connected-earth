@@ -38,6 +38,7 @@ Part of #1061, #1023 and #1211. Written after the bad-data cleanup of 22 to 26 N
 | N4 | Node ids and names are unique inside a place. | validator | gate | |
 | N5 | Resource nodes: a place has at least one abiotic and one decomposer node. | #1138, owner 24 Nov | gate | |
 | N6 | A node picture entry exists only for a concept some node shows. | #1183 | gate (limit 1, 1 Dec) | An orphan count over the limit fails `gate`; the limit can only go down. 1 today (`lake-titicaca`). |
+| N7 | A main place has the four base nodes: sunlight, rainfall, soil (the generic one or a more specific soil) and the decomposer community. They are structure, not a claim about the place, so they need no source; regenerate adds a missing one (`id:base`). | #1544, owner 12 Dec | gate (limit 0, 22 Dec) | |
 
 ## 3. Places
 
