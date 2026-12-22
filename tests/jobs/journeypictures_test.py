@@ -13,8 +13,8 @@ def put(d, rel, obj):
     p = os.path.join(d, rel); os.makedirs(os.path.dirname(p), exist_ok=True); json.dump(obj, open(p, 'w'))
 
 def tree(journeys):
-    """A root with photos/journey_pictures.json (the migration has run) and one data/journeys file per (id, type, imgwiki)."""
-    d = tempfile.mkdtemp(); put(d, 'photos/journey_pictures.json', {}); put(d, 'data/journeys/config.json', {'couple': 1, 'src': {}})
+    """A root with photos/journey-records and one data/journeys file per (id, type, imgwiki)."""
+    d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'photos', 'journey-records')); put(d, 'data/journeys/config.json', {'couple': 1, 'src': {}})
     for jid, typ, img in journeys: put(d, 'data/journeys/%s.json' % jid, {'pos': 0, 'id': jid, 'type': typ, 'title': 'T', 'text': 't', 'imgwiki': img, 'ends': []})
     return d
 
@@ -121,9 +121,6 @@ class MainTests(unittest.TestCase):
         try: return jj.main(args, root=d), sys.stdout.getvalue()
         finally: sys.stdout = old; jj.STRATEGIES = saved; os.chdir(cwd)
 
-    def test_refused_until_the_migration_has_run(self):
-        d = tempfile.mkdtemp(); code, out = self.call(d, []); self.assertEqual(code, 1); self.assertIn('migration', out)
-
     def test_unknown_strategy_exits_1_and_a_stopped_source_exits_2(self):
         d = tree([('knot', 'species', 'Red knot')]); self.assertEqual(self.call(d, ['--strategy', 'nope'])[0], 1)
         def boom(todo):
@@ -143,13 +140,6 @@ class MainTests(unittest.TestCase):
         try: code = jj.main([], root=d)
         finally: sys.stdout = old; jj.copies = old_c; jj.STRATEGIES = saved
         w = jp.JourneyPhotos(d); self.assertEqual(code, 0); self.assertTrue(w.has('knot') and w.has_large('knot')); self.assertEqual(w.check(), [])
-
-    def test_a_live_run_with_nothing_to_find_still_moves_the_old_lists_into_records_and_a_dry_run_does_not(self):   # #2020
-        d = tree([('knot', 'species', 'Red knot')]); put(d, 'photos/journey_pictures.json', {'knot': row('knot') | {'f': 'knot.webp'}}); put(d, 'photos/journey_large.json', {'knot': 'knot.webp'})
-        for x in ('journeys', 'journeys-lg'): os.makedirs(os.path.join(d, 'photos', x), exist_ok=True); open(os.path.join(d, 'photos', x, 'knot.webp'), 'wb').write(b'x')
-        self.call(d, ['--dry']); self.assertTrue(os.path.exists(os.path.join(d, 'photos', 'journey_pictures.json')))
-        self.call(d, []); self.assertFalse(os.path.exists(os.path.join(d, 'photos', 'journey_pictures.json'))); self.assertFalse(os.path.exists(os.path.join(d, 'photos', 'journey_large.json')))
-        rec = json.load(open(os.path.join(d, 'photos', 'journey-records', 'kn', 'knot.json'))); self.assertEqual(rec['large'], 'knot.webp'); self.assertEqual(rec['pic']['f'], 'knot.webp')
 
 
 if __name__ == '__main__': unittest.main()

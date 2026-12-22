@@ -28,7 +28,7 @@ class JourneyPhotos(CreditRepair):
         if rec.has(root, rec.JOURNEYS):   # #2020: one file per journey
             self._saved = rec.read_all(root, rec.JOURNEYS)
             self.pics = {k: r['pic'] for k, r in self._saved.items() if 'pic' in r}; self.large = {k: r['large'] for k, r in self._saved.items() if 'large' in r}
-        else: self._saved = {}; self.pics = _read(p(PICS)); self.large = _read(p(LARGE))   # the old combined lists: the next commit writes every journey's own file, then removes them
+        else: self._saved = {}; self.pics = {}; self.large = {}
         self._write = {}; self._delete = []   # path -> bytes to write; paths to delete after the lists are written
 
     def _path(self, parts, name): return os.path.join(self.root, *parts, name)
@@ -91,9 +91,6 @@ class JourneyPhotos(CreditRepair):
         rec.write_changed(self.root, rec.JOURNEYS, cur, self._saved, _write_json); self._saved = cur
         for parts, obj in ((MISSING, self.miss_), (TRIED, self.tried)):
             _write_json(os.path.join(self.root, *parts), obj, indent=0 if parts != TRIED else None)
-        for parts in (PICS, LARGE):   # the old combined lists go once every record is written
-            try: os.remove(os.path.join(self.root, *parts))
-            except OSError: pass
         for path in self._delete:
             if not any(path == w for w in self._write):
                 try: os.remove(path)

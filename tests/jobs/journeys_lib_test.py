@@ -6,6 +6,7 @@ import json
 import os
 import shutil
 import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')); import journey_fixture as JF
 import tempfile
 import unittest
 
@@ -251,7 +252,7 @@ class PilotJourneyTests(unittest.TestCase):
     def test_leaving_pilot_needs_a_stored_picture_and_main_places(self):
         w = journeys.Journeys(self.r); w.add(self.draft('aa', 'p1', 'p2', stage='pilot'))
         r = w.update('aa', {'stage': None}); self.assertEqual(r['status'], 'refused'); self.assertTrue(any('cover picture' in e for e in r['errors']))
-        json.dump({'aa': {}}, open(os.path.join(self.r, 'photos/journey_pictures.json'), 'w'))
+        JF.put_journeys(self.r, {'aa': {'f': 'aa.webp'}})
         self.assertEqual(w.update('aa', {'stage': None})['status'], 'updated'); self.assertNotIn('stage', json.load(open(w.path('aa'))))
 
     def test_the_main_reader_leaves_a_pilot_journey_out(self):
