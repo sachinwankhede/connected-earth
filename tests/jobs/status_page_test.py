@@ -25,6 +25,9 @@ _t = {x['label']: x for x in a['fixfirst']['stats'] if x.get('stage') == 'main'}
 for label in ('Species with a conservation status', 'Conservation statuses with the day they were read', 'Species names with their source and day', 'Trophic levels with their rule and day', 'Species descriptions with their rule',
               'Places with all four base nodes (sunlight, rainfall, soil, decomposers)', 'Place text (blurb, notes, tip) with its rule and day', 'Stories with a record of their source page', 'Food webs with a record of what they were built from', 'Eating links with their evidence'):
     assert label in _t and 0 <= _t[label]['value'] <= _t[label]['of'], label
+tb = a['tables']; assert set(tb) == {'Places', 'Species', 'Journeys'} and all(r['main'] or r['pilot'] for v in tb.values() for r in v)
+assert all(0 <= r[s][0] <= r[s][1] for v in tb.values() for r in v for s in ('main', 'pilot') if r[s])
+assert "$('tables')" in html and 'd.tables' in html   # the field tables, main and pilot (#2089)
 print('status page ok')
 
 # the web name check (data/audit/rowtitles.json): absent before the first run, otherwise counts by status and only the rows whose name is not already right
