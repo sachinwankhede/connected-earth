@@ -181,6 +181,12 @@ class PlaceRules(unittest.TestCase):
         import rows_test as RT; RT.put_tax(d, {'rosa': {'kingdom': 'Plantae'}, 'tursiops': {'order': 'Cetacea', 'kingdom': 'Animalia'}, 'clupea': {'kingdom': 'Animalia'}})
         out = v.implausible_links(d); self.assertEqual(len(out), 1); self.assertIn('a: rose -> dolphin', out[0])
 
+    def test_a_main_place_missing_a_base_node_is_counted_and_a_specific_soil_counts(self):   # N7 (#1544)
+        base = [{'id': 'sun', 'sp': 'sunlight'}, {'id': 'rain', 'sp': 'rainfall'}, {'id': 'soil', 'sp': 'soil-and-nutrients'}, {'id': 'decomp', 'sp': 'decomposer-community'}]
+        v, d = self.tree({'a': {'id': 'a', 'nodes': base}, 'b': {'id': 'b', 'nodes': [n for n in base if n['id'] != 'rain']}, 'c': {'id': 'c', 'nodes': [dict(base[2], sp='thin-alpine-soil')] + [n for n in base if n['id'] != 'soil']},
+                          'd': {'id': 'd', 'stage': 'pilot', 'nodes': base[:1]}, 'e': {'id': 'e'}})
+        self.assertEqual(v.base_node_gaps(d), [('b', ['rainfall'])])   # a pilot place and one with no nodes are not counted
+
     def test_a_place_whose_id_is_not_its_file_name_fails(self):
         v, d = self.tree({'a': {'id': 'b', 'name': 'Alpha Park', 'lat': 1, 'lon': 1}})
         self.assertEqual(len(v.place_errors(d)), 1); self.assertIn('id', v.place_errors(d)[0])
