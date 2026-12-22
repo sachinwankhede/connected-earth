@@ -4,12 +4,32 @@
 A candidate that was refused (no licensed picture, no summary, a conflict) is written down here with the result of every step, so the list of refusals is the list of what to fix or which source to add next.
 It is tried again after the hold (contracts.LEDGER_HOLD_DAYS). The file is data/ledger/<kind>.json, {key: {steps: {step: {result: found|missing|skipped, detail}}, reason, tried, hold_until, attempts}}, written through a temporary name and os.replace.
 The key is the candidate's own (a Wikipedia title for a species). Nothing here knows what a species, a place or a journey is."""
-import datetime, os, sys
+import datetime, glob, hashlib, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import contracts
 from place_photos import _read, _write_json
 
 RESULTS = ('found', 'missing', 'skipped')
+
+
+def entry_path(root, kind, key):
+    """#2030: one file per refused candidate, data/ledger/<kind>/<first two letters of the name>/<name>.json; the name is a readable slug of the key plus a short hash, the real key is stored inside."""
+    slug = re.sub(r'[^a-z0-9]+', '-', key.lower()).strip('-')[:60] or 'x'; h = hashlib.sha1(key.encode('utf-8')).hexdigest()[:8]
+    return os.path.join(root, 'data', 'ledger', kind, slug[:2], '%s-%s.json' % (slug, h))
+
+
+def has_entries(root, kind): return os.path.isdir(os.path.join(root, 'data', 'ledger', kind))
+
+
+def read_all(root, kind):
+    """{key: entry}: from the per-candidate files, or from the old combined data/ledger/<kind>.json until the first commit moves it."""
+    if has_entries(root, kind):
+        out = {}
+        for f in glob.glob(os.path.join(root, 'data', 'ledger', kind, '*', '*.json')):
+            with open(f, encoding='utf-8') as h: j = json.load(h)
+            out[j['key']] = j['entry']
+        return out
+    return _read(os.path.join(root, 'data', 'ledger', kind + '.json'))
 
 
 def _day(now):
@@ -19,7 +39,8 @@ def _day(now):
 
 class Ledger:
     def __init__(self, kind, root='.'):
-        self.kind = kind; self.path = os.path.join(root, 'data', 'ledger', kind + '.json'); self.rows = _read(self.path)
+        self.kind = kind; self.root = root; self.path = os.path.join(root, 'data', 'ledger', kind + '.json'); self.rows = read_all(root, kind)
+        self._saved = json.loads(json.dumps(self.rows)) if has_entries(root, kind) else {}
 
     def get(self, key): return self.rows.get(key)
 
@@ -50,4 +71,12 @@ class Ledger:
         return dict(sorted(out.items(), key=lambda kv: (-kv[1], kv[0])))
 
     def commit(self):
-        if self.rows or os.path.exists(self.path): _write_json(self.path, self.rows, indent=1)
+        for key, e in self.rows.items():   # only the candidates whose entry changed are written (#2030)
+            if self._saved.get(key) != e: _write_json(entry_path(self.root, self.kind, key), {'key': key, 'entry': e}, indent=1)
+        for key in set(self._saved) - set(self.rows):
+            try: os.remove(entry_path(self.root, self.kind, key))
+            except OSError: pass
+        if self.rows or os.path.exists(self.path) or self._saved: os.makedirs(os.path.join(self.root, 'data', 'ledger', self.kind), exist_ok=True)
+        try: os.remove(self.path)   # the old combined file goes once every entry is written
+        except OSError: pass
+        self._saved = json.loads(json.dumps(self.rows))
