@@ -11,8 +11,8 @@ C={c['name']:c['cont'] for c in geo['countries']}; S={s['name'] for s in geo['st
 sys.path.insert(0,here)
 sys.path.insert(0,os.path.join(os.path.dirname(here),"lib"))
 import species, geoids, contracts
-def check(path):
-    e=species.load(path); errs=[]; warn=[]
+def check(path, tab=None):
+    e=species.load(path, tab); errs=[]; warn=[]
     for x in geoids.name_form(e):
         errs.append('country and state are ids from data/geo/geo.json, not names: %r (rewrite with python3 build/places_ids.py; if it is not found there, the name is wrong)'%x)
     for k in ('id','name','short','place','lat','lon','side','blurb','sources','notes','nodes','raw','country','imgwiki','icon','tier','kind'):
@@ -79,8 +79,9 @@ if __name__=='__main__':
     import glob
     paths=sys.argv[1:] or sorted(glob.glob(os.path.join(ROOT,'data','places','*.json')))   # Q2: no arguments checks every place file instead of nothing
     if not paths: print('ERROR no place files to check'); sys.exit(1)   # a run that checked nothing is a failure, never a pass
+    tab=species.table()   # one read for every place (#2012)
     for p in paths:
-        errs,warn=check(p)
+        errs,warn=check(p,tab)
         print(p, 'OK' if not errs else 'ERRORS')
         for x in errs: print('  ERROR',x)
         for x in warn: print('  warn ',x)

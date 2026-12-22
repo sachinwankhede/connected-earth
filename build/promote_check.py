@@ -16,8 +16,9 @@ def check(e):
     return dict(id=e['id'],name=e['name'],official=official,species=ns,plants=npl,links=nl,photo=ph,pass_=not why,why=why)
 if __name__=='__main__':
     want=set(sys.argv[1:]); rows=[]
+    tab=species.table()
     for f in sorted(glob.glob(os.path.join(ROOT,'data','places','*.json'))):
-        e=species.load(f)
+        e=species.load(f,tab)
         if e.get('stage')!='pilot': continue
         if want and e['id'] not in want: continue
         rows.append(check(e))
