@@ -157,6 +157,14 @@ class T(unittest.TestCase):
             pi.PLACE_SOURCE_UNDATED_LIMIT = 0; errs = [e for e in pi.PlaceInputs(r).check()[0] if 'no date' in e]; self.assertEqual(len(errs), 1); self.assertIn('over the limit of 0', errs[0])
         finally: pi.PLACE_SOURCE_UNDATED_LIMIT = old
 
+    def test_a_main_park_with_no_story_and_no_summary_warns_once_over_the_limit(self):   # #1969
+        r = tree({'p': place({'park': True})}); pi.stamp(r)
+        old = pi.PARK_SUMMARY_LIMIT
+        try:
+            pi.PARK_SUMMARY_LIMIT = 1; self.assertEqual([w for w in pi.PlaceInputs(r).check()[1] if 'no summary' in w], [])
+            pi.PARK_SUMMARY_LIMIT = 0; self.assertEqual(len([w for w in pi.PlaceInputs(r).check()[1] if 'no summary' in w]), 1)
+        finally: pi.PARK_SUMMARY_LIMIT = old
+
     def test_a_place_that_is_gone_leaves_no_record(self):
         r = tree({'p': place(), 'q': place()}); pi.stamp(r); os.remove(os.path.join(r, 'data', 'places', 'q.json')); pi.stamp(r); self.assertEqual(sorted(pi.PlaceInputs(r).recs), ['p'])
 
