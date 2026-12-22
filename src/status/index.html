@@ -30,75 +30,49 @@
 .ds details.more>summary{cursor:pointer;font-weight:600;padding:12px 16px;background:var(--pn);border:1px solid var(--ln);border-radius:8px}
 .ds details.more[open]>summary{margin-bottom:16px}.ds details.more>.card{margin-bottom:16px}
 @media(max-width:480px){.ds .item{grid-template-columns:56px 1fr}.ds .num{font-size:24px}}
-</style></head><body>
 
+.ds .kinds{display:grid;gap:0;border:1px solid var(--ln);border-radius:8px;overflow:hidden}
+.ds .kinds details{border-bottom:1px solid var(--ln)}.ds .kinds details:last-child{border-bottom:0}
+.ds .kinds summary{display:grid;grid-template-columns:minmax(0,1fr) 64px 64px 64px;gap:8px;align-items:center;padding:12px 16px;cursor:pointer;list-style:none;min-height:24px}
+.ds .kinds summary::-webkit-details-marker{display:none}
+.ds .kinds .hd{display:grid;grid-template-columns:minmax(0,1fr) 64px 64px 64px;gap:8px;padding:8px 16px;background:var(--pn);border-bottom:1px solid var(--ln);color:var(--mut);font-size:12px}
+.ds .kinds .hd span:not(:first-child),.ds .kinds summary span:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}
+.ds .kinds .k{font-weight:600;overflow-wrap:anywhere}.ds .kinds .low{color:var(--warn);font-weight:600}.ds .kinds .full{color:var(--ok)}
+.ds .kinds .fl{padding:4px 16px 12px;background:var(--pn);display:grid;gap:6px}
+.ds .fl .r{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;font-size:13px}.ds .fl .r span:last-child{font-variant-numeric:tabular-nums;color:var(--mut)}
+.ds .fl .tag{font-size:11px;color:var(--mut);border:1px solid var(--ln);border-radius:99px;padding:0 6px;margin-left:6px}
+.ds .fl .pb{color:var(--bad);font-size:13px}
+.ds a.more{display:block;padding:14px 16px;background:var(--pn);border:1px solid var(--ln);border-radius:8px;color:var(--fg);text-decoration:none;font-weight:600}
+.ds .pl{display:grid;gap:6px;font-size:14px}.ds .pl div{display:grid;grid-template-columns:56px 1fr;gap:10px}.ds .pl b{font-variant-numeric:tabular-nums;text-align:right}
+@media(max-width:480px){.ds .kinds summary,.ds .kinds .hd{grid-template-columns:minmax(0,1fr) 54px 54px 54px;padding-left:12px;padding-right:12px}}
+</style></head><body>
 <main class="ds">
 <div><h1>Data status</h1><p class="sub" id="lead"></p></div>
-<section id="fixcard" hidden><h2 class="sec" id="fixh">Bad data</h2><p class="sub">Wrong or not needed. Fixed first, by correcting or deleting.</p><div id="fixlist" style="display:grid;gap:10px"></div><h2 class="sec" id="fixph" hidden></h2><div id="fixplist" style="display:grid;gap:10px"></div><details class="clear" id="fixclear"></details></section>
-<section id="misscard" hidden><h2 class="sec" id="missh">Main: what is live</h2><p class="sub">The places and data the app shows. Missing data is not wrong; it is added after the bad data is fixed, and a place needs all of it to be on main.</p><div class="tiles" id="statlist" style="min-height:70px;margin-bottom:10px"></div><h3 class="sub" style="margin:8px 0" id="missh2">Missing</h3><div id="misslist" style="display:grid;gap:10px"></div></section>
-<section id="pilotcard"><h2 class="sec" id="pilh">Pilot: not yet on main</h2><p class="sub">Places and species that wait here until they have everything main needs. Missing data is allowed here; bad data is not.</p><div class="tiles" id="pilotstats" style="min-height:70px;margin-bottom:10px"></div><h3 class="sub" style="margin:8px 0" id="pilh2">What pilot places still lack for main</h3><div id="pilotlist" style="display:grid;gap:10px"></div></section>
-<details class="more"><summary>Working detail (for whoever is fixing)</summary>
-<div class="tiles" id="tiles" style="min-height:70px;margin-bottom:16px"></div>
-<div class="card"><h2 id="flags">Problems by row</h2><p class="sub">Rows with each problem flag (a row can have several).</p><div id="flagbars" style="min-height:120px"></div></div>
-<div class="card"><h2 id="outcomes">Overrides still to settle</h2><p class="sub">Nodes that keep their own name or page, by what the cleanup must do.</p><div id="outbars" style="min-height:100px"></div></div>
-<div class="card"><h2 id="rulesh">Rules checked when a row is added, changed or removed</h2><p class="sub">The writer refuses a row that breaks a rule, the gate fails a pull request that does, and the weekly audit catches drift (docs/DATA-RULES.md).</p><div class="w"><table><thead><tr><th>rule</th><th>what</th><th>where it is checked</th><th>broken now</th></tr></thead><tbody id="rulebody"></tbody></table></div></div>
-<div class="card"><h2 id="srch">Sources and what each is used for</h2><div class="w"><table><thead><tr><th>source</th><th>used for</th><th>licences</th></tr></thead><tbody id="srcbody"></tbody></table></div></div>
-<div class="card"><h2 id="acch">Accepted by design</h2><p class="sub">Checked and left as they are, with the reason (data/audit/accepted.json). They are not counted as bad data.</p>
-<div class="ctl"><span class="lab" id="acccount"></span></div>
-<div class="w"><table><thead><tr><th>type</th><th>id</th><th>name</th><th>reason</th></tr></thead><tbody id="accbody"></tbody></table></div></div>
-<div class="card" id="webcard" hidden><h2 id="webh">Name check against Wikipedia and Wikidata</h2><p class="sub" id="webnote"></p><div id="webbars"></div>
-<div class="ctl"><select id="websel" aria-label="Web status"></select><span class="lab" id="webcount"></span></div>
-<div class="w"><table><thead><tr><th>id</th><th>name now</th><th>page</th><th>status</th><th>proposed</th><th>why</th></tr></thead><tbody id="webbody"></tbody></table></div></div>
-<div class="card" id="idcard" hidden><h2 id="idh">Identity check: one Wikipedia page, one Wikidata item, one row</h2><p class="sub" id="idnote"></p><div id="idbars"></div>
-<div class="ctl"><select id="idsel" aria-label="Identity view"></select><span class="lab" id="idcount"></span></div>
-<div class="w"><table><thead><tr><th>item</th><th>kinds</th><th>rows</th><th>names</th><th>detail</th></tr></thead><tbody id="idbody"></tbody></table></div></div>
-<div class="card"><h2 id="rowsh">Rows with a problem</h2>
-<div class="ctl"><select id="flagsel" aria-label="Flag"></select><input id="q" placeholder="Search id, name or page" aria-label="Search rows"><span class="lab" id="rowcount"></span></div>
-<div class="w"><table><thead><tr><th>id</th><th>kind</th><th>name</th><th>page</th><th>nodes</th><th>flags</th></tr></thead><tbody id="rowbody"></tbody></table></div></div>
-<div class="card"><h2 id="dupsh">Shared pages and names</h2><div class="w"><table><thead><tr><th>what</th><th>kind</th><th>value</th><th>rows</th><th>nodes</th></tr></thead><tbody id="dupbody"></tbody></table></div></div>
-<div class="card"><h2 id="ovh">Nodes with an override</h2>
-<div class="ctl"><select id="outsel" aria-label="Outcome"></select><span class="lab" id="ovcount"></span></div>
-<div class="w"><table><thead><tr><th>place</th><th>node</th><th>node name</th><th>node page</th><th>row name</th><th>outcome</th><th>target</th></tr></thead><tbody id="ovbody"></tbody></table></div></div>
-</details>
+<section><h2 class="sec" id="needh">Needs attention</h2><div id="needlist" style="display:grid;gap:10px"></div></section>
+<section><h2 class="sec">Main, by kind of data</h2><p class="sub">Complete: the data is there. Sourced: a record says where it came from and when. Tap a kind to see its fields, the weakest first.</p>
+<div class="kinds"><div class="hd"><span>Kind</span><span>Count</span><span>Complete</span><span>Sourced</span></div><div id="kinds"></div></div></section>
+<section><h2 class="sec" id="pilh">Pilot: waiting for main</h2><p class="sub">What pilot places still lack before they can move to main. A place can lack several, so the lines overlap.</p><div class="pl" id="pilotlist"></div></section>
+<a class="more" href="audit.html">Audit detail: name and identity checks, rules, sources, accepted by design</a>
 <p class="sub" id="builtat"></p>
-<p class="sub">Read from the data on main and its pilot places when the site was last deployed (build/data_audit.py). Web checks (page titles, Wikidata) are in the readonly-data-audit run summary, not here.</p>
 </main>
 <script>
-const N=n=>Number(n).toLocaleString('en-US'),CAP=150;let A=null,F='',O='',W='',I='';
-const $=id=>document.getElementById(id),el=(t,x)=>{const e=document.createElement(t);e.textContent=x==null?'':x;return e};
-function bars(h,d,lab,val){const m=Math.max(1,...d.map(x=>+x[val]));h.replaceChildren();d.forEach(r=>{const b=document.createElement('div');b.className='bar';const i=document.createElement('i');i.style.width=(+r[val]/m*100)+'%';const w=document.createElement('span');w.append(i);b.append(el('span',r[lab]),w,el('span',N(r[val])));h.append(b)})}
-function body(h,rows,cols){h.replaceChildren();rows.slice(0,CAP).forEach(r=>{const tr=document.createElement('tr');cols.forEach(c=>tr.append(el('td',r[c])));h.append(tr)})}
-const rowsF=()=>{const q=($('q').value||'').toLowerCase();return A.rows.filter(r=>(!F||r.flags.split(' ').includes(F))&&(!q||(r.id+' '+r.name+' '+r.page).toLowerCase().includes(q)))};
-const ovF=()=>A.overrides.filter(r=>!O||r.outcome===O);
-const idF=()=>A.identity?A.identity.rows.filter(r=>!I||r.view===I):[];
-const webF=()=>A.web?A.web.rows.filter(r=>!W||r.status===W):[];
-function draw(){const a=rowsF(),o=ovF();body($('rowbody'),a,['id','kind','name','page','nodes','flags']);$('rowcount').textContent=N(a.length)+' rows'+(a.length>CAP?', first '+CAP+' shown (narrow with the search)':'');
- if(A.web){const w=webF();body($('webbody'),w,['id','name','page','status','proposed','why']);$('webcount').textContent=N(w.length)+' rows'+(w.length>CAP?', first '+CAP+' shown':'')}
- if(A.identity){const i=idF();body($('idbody'),i,['item','kinds','ids','names','detail']);$('idcount').textContent=N(i.length)+' entries'+(i.length>CAP?', first '+CAP+' shown':'')}
- if(A.rules)body($('rulebody'),A.rules,['rule','what','where','broken']);
- if(A.sources)body($('srcbody'),A.sources,['source','use','licences']);
- if(A.accepted){body($('accbody'),A.accepted,['type','id','name','reason']);$('acccount').textContent=N(A.accepted.length)+' accepted'+(A.accepted.length>CAP?', first '+CAP+' shown':'')}
- body($('ovbody'),o,['place','node','node_name','node_page','row_name','outcome','target_row']);$('ovcount').textContent=N(o.length)+' nodes'+(o.length>CAP?', first '+CAP+' shown':'')}
-function sel(h,all,list,key,set){h.replaceChildren(new Option(all,''),...list.map(r=>new Option(r[key])));h.onchange=()=>{set(h.value);draw()}}
-fetch('audit.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{A=d;
- if(d.web){$('webcard').hidden=false;$('webnote').textContent='Result of the last web run, '+d.web.asOf+' (data/audit/rowtitles.json). It is as fresh as that run, not live.';bars($('webbars'),d.web.status,'status','rows');sel($('websel'),'All statuses',d.web.status,'status',v=>W=v)}else{$('webcard').hidden=true}
- if(d.identity){$('idcard').hidden=false;$('idnote').textContent='Result of the last identity run, '+d.identity.asOf+' (data/audit/identity.json), '+N(d.identity.rowsChecked)+' rows. It is as fresh as that run, not live. The group views come from a text check of each group\'s member list: candidates to read, not decisions.';bars($('idbars'),d.identity.views,'view','rows');sel($('idsel'),'All views',d.identity.views,'view',v=>I=v)}
- if(d.fixfirst){const f=d.fixfirst,WHO={me:'Claude fixes it',job:'a data job fixes it',you:'needs your decision'};
-  const item=(r,cls,miss)=>{const c=document.createElement('div');c.className='item '+cls;const n=el('div',N(r.count));n.className='num';const b=document.createElement('div');const t=el('div',r.what);t.className='t';b.append(t);
-   const x=r.example||r.have;if(x){const e=el('div',(r.example?'Example: ':'')+x);e.className='d';b.append(e)}
-   if(miss&&r.total){const p=document.createElement('div');p.className='prog';const i=document.createElement('i');i.style.width=Math.round(r.done/r.total*100)+'%';p.append(i);b.append(p)}
-   const fx=el('div','Fix: '+r.fix);fx.className='d';b.append(fx);const ch=document.createElement('div');ch.className='chips';const w=el('span',WHO[r.who]||r.who);w.className='chip '+r.who;ch.append(w,Object.assign(el('span',r.item),{className:'chip'}));b.append(ch);c.append(n,b);return c};
-  const bad=f.problems.filter(r=>r.count>0&&r.stage!=='pilot'),badP=f.problems.filter(r=>r.count>0&&r.stage==='pilot'),ok=f.problems.filter(r=>!r.count&&r.stage!=='pilot'),L=$('fixlist'),LP=$('fixplist');$('fixcard').hidden=false;L.replaceChildren();LP.replaceChildren();
-  $('fixh').textContent=bad.length?'Bad data on main: '+N(bad.reduce((a,r)=>a+r.count,0))+' items to fix':'Bad data on main: none';
-  if(!bad.length){const a=el('div','All checks are clear.');a.className='allok';L.append(a)}bad.forEach(r=>L.append(item(r,'bad')));
-  $('fixph').hidden=false;$('fixph').textContent=badP.length?'Bad data in pilot: '+N(badP.reduce((a,r)=>a+r.count,0))+' items to fix':'Bad data in pilot: none';badP.forEach(r=>LP.append(item(r,'bad')));
-  const cl=$('fixclear');cl.hidden=!ok.length;cl.replaceChildren(Object.assign(el('summary','✓ '+ok.length+' kinds of bad data checked, none found (main and pilot)'),{}),el('div',ok.map(r=>r.what).join(' · ')));
-  const MM=d.fixfirst.missing.filter(r=>r.count>0),M=MM.filter(r=>r.stage!=='pilot'),PM=MM.filter(r=>r.stage==='pilot');$('misscard').hidden=false;$('missh2').textContent='Missing: '+M.length+' kinds of data';const ML=$('misslist');ML.replaceChildren();M.forEach(r=>ML.append(item(r,'miss',1)));$('pilh2').textContent='What pilot places still lack for main: '+PM.length+' kinds of data. A place can lack several, so the "short of" lines overlap';const PL=$('pilotlist');PL.replaceChildren();PM.forEach(r=>PL.append(item(r,'miss',1)));
-  const pct=(v,o)=>{if(!o)return'';const p=100*v/o;return p>0&&p<1?'under 1%':p<100&&p>99?'over 99%':Math.round(p)+'%'};const tile=r=>{const c=document.createElement('div');c.className='card';const v=el('div',N(r.value));v.className='big';const l=el('div',r.label);l.className='lab';c.append(v);if(r.of){const o=el('div','of '+N(r.of)+' ('+pct(r.value,r.of)+')');o.className='lab';c.append(o)}c.append(l);if(r.note){const n=el('div',r.note);n.className='lab';n.style.fontStyle='italic';c.append(n)}return c};const S=$('statlist'),PS=$('pilotstats');S.replaceChildren();PS.replaceChildren();[[S,r=>r.stage!=='pilot'],[PS,r=>r.stage==='pilot']].forEach(([T,pick])=>['Places','Species and groups','Other rows (soil, sun, water...)','Journeys'].forEach(g=>{const rs=f.stats.filter(r=>pick(r)&&r.group===g);if(!rs.length)return;const h=el('h3',g);h.className='sub';h.style.cssText='grid-column:1/-1;margin:8px 0 0';T.append(h);let sub='';rs.forEach(r=>{if(r.sub&&r.sub!==sub){sub=r.sub;const h4=el('div',sub);h4.className='lab';h4.style.cssText='grid-column:1/-1;margin-top:6px;font-weight:600';T.append(h4)}T.append(tile(r))})}))}
- const t=$('tiles');t.replaceChildren();d.totals.forEach(r=>{const c=document.createElement('div');c.className='card';const v=el('div',N(r.value));v.className='big';const l=el('div',r.metric);l.className='lab';c.append(v,l);t.append(c)});
- bars($('flagbars'),d.flags,'flag','rows');bars($('outbars'),d.outcomes,'outcome','nodes');
- $('builtat').textContent=d.builtAt?'Counts as of '+d.builtAt+(d.commit?' (commit '+d.commit+'). The web and identity checks below show their own dates.':'.'):'';
- const s=k=>+d.flags.find(x=>x.flag===k).rows;$('lead').textContent=d.fixfirst?(d.fixfirst.problems.reduce((a,r)=>a+r.count,0)?'Bad data is fixed first, then missing data is added. The working detail at the bottom is for whoever is doing the fixing.':'No bad data is known. Missing data is added next.'):'';
- sel($('flagsel'),'All flags',d.flags,'flag',v=>F=v);sel($('outsel'),'All outcomes',d.outcomes,'outcome',v=>O=v);$('q').oninput=draw;
- body($('dupbody'),d.dups,['what','kind','value','rows','nodes']);draw()}).catch(()=>{$('lead').textContent='The audit file did not load.'});
+const N=n=>Number(n).toLocaleString('en-US');
+const $=id=>document.getElementById(id),el=(t,x,c)=>{const e=document.createElement(t);e.textContent=x==null?'':x;if(c)e.className=c;return e};
+const pct=(v,o)=>{if(!o)return'';const p=100*v/o;return p>0&&p<1?'<1%':p<100&&p>99?'>99%':Math.round(p)+'%'};
+const WHO={me:'Claude fixes it',job:'a data job fixes it',you:'needs your decision'};
+function need(r){const c=el('div','','item bad');const b=document.createElement('div');b.append(el('div',r.what,'t'));const x=r.example;if(x)b.append(el('div','Example: '+x,'d'));b.append(el('div','Fix: '+r.fix,'d'));
+ const ch=el('div','','chips');ch.append(el('span',WHO[r.who]||r.who,'chip '+r.who),el('span',(r.stage==='pilot'?'pilot, ':'')+r.item,'chip'));b.append(ch);c.append(el('div',N(r.count),'num'),b);return c}
+function cell(sh){if(!sh[1])return el('span','–');const p=sh[0]/sh[1];return el('span',pct(sh[0],sh[1]),p>=1?'full':p<.9?'low':'')}
+function kind(k){const d=document.createElement('details'),s=document.createElement('summary');s.append(el('span',k.kind,'k'),el('span',N(k.count)),cell(k.complete),cell(k.sourced));d.append(s);
+ const f=el('div','','fl');k.fields.forEach(x=>{const r=el('div','','r');const l=el('span',x.label);l.append(el('span',x.col,'tag'));r.append(l,el('span',N(x.have)+' of '+N(x.of)+' ('+pct(x.have,x.of)+')'));f.append(r)});
+ k.problems.forEach(p=>f.append(el('div',N(p.count)+' '+p.what+' (bad data)','pb')));if(!k.fields.length&&!k.problems.length)f.append(el('div','No fields tracked yet.','sub'));d.append(f);return d}
+fetch('audit.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+ const f=d.fixfirst,bad=f.problems.filter(r=>r.count>0),L=$('needlist');
+ $('needh').textContent=bad.length?'Needs attention: '+N(bad.reduce((a,r)=>a+r.count,0))+' items in '+bad.length+(bad.length===1?' kind':' kinds')+' of bad data':'Needs attention: nothing';
+ if(!bad.length)L.append(el('div','All checks are clear.','allok'));bad.forEach(r=>L.append(need(r)));
+ const K=$('kinds');d.bykind.forEach(k=>K.append(kind(k)));
+ const pm=f.missing.filter(r=>r.count>0&&r.stage==='pilot'),P=$('pilotlist');pm.forEach(r=>{const x=el('div');x.append(el('b',N(r.count)),el('span',r.what));P.append(x)});if(!pm.length)P.append(el('div','Nothing is missing.'));
+ $('lead').textContent=N(d.bykind[0].count)+' places on main'+(bad.length?'. Bad data is fixed first.':'. No bad data is known.');
+ $('builtat').textContent=d.builtAt?'Counts as of '+d.builtAt+(d.commit?' (commit '+d.commit+').':'.'):'';
+}).catch(()=>{$('lead').textContent='The audit file did not load.'});
 </script></body></html>

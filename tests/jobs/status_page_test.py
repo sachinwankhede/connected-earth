@@ -5,19 +5,19 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 sys.path.insert(0, os.path.join(ROOT, 'build'))
 import status_page as SP, data_audit
 with tempfile.TemporaryDirectory() as d:
-    assert SP.write(d) == ['status/index.html', 'status/audit.json']
-    a = json.load(open(os.path.join(d, 'status', 'audit.json'))); html = open(os.path.join(d, 'status', 'index.html')).read()
+    assert SP.write(d) == ['status/index.html', 'status/audit.html', 'status/audit.json']
+    a = json.load(open(os.path.join(d, 'status', 'audit.json'))); html = open(os.path.join(d, 'status', 'index.html')).read(); audit_html = open(os.path.join(d, 'status', 'audit.html'), encoding='utf-8').read()
 nodes, rows, dups, S = data_audit.audit(ROOT)
 import species as _sp0; _pil = {k for k, r in _sp0.table(ROOT).items() if r.get('stage') == 'pilot'}
 assert a['totals'][0]['value'] == sum(1 for r in rows if r['id'] not in _pil) and 0 < a['totals'][1]['value'] <= len(nodes)   # main only (owner, 12 Dec)
 assert len(a['overrides']) <= sum(1 for n in nodes if n['outcome']) and len(a['dups']) == len(dups)
 assert len(a['rows']) == sum(1 for r in rows if r['id'] not in _pil and any(r[f] for f in data_audit.FLAGS))
 assert {f['flag'] for f in a['flags']} == set(data_audit.FLAGS)
-ids = set(re.findall(r"\$\('([a-z]+)'\)", html))
-have = set(re.findall(r'id="([a-z]+)"', html))
-assert ids <= have, 'the page script uses elements it does not have: %r' % sorted(ids - have)
-assert "fetch('audit.json'" in html
-assert 'kinds' not in a and 'no_about' not in a['flags'].__str__()
+for PAGE in (html, audit_html):
+    ids = set(re.findall(r"\$\('([a-z]+)'\)", PAGE)); have = set(re.findall(r'id="([a-z]+)"', PAGE))
+    assert ids <= have, 'the page script uses elements it does not have: %r' % sorted(ids - have)
+    assert "fetch('audit.json'" in PAGE
+assert 'no_about' not in a['flags'].__str__()
 assert len(a['accepted']) == len(SP.accepted(ROOT)['names']) + len(SP.accepted(ROOT)['groups']) + len(SP.accepted(ROOT)['identity']) and all(x['reason'] for x in a['accepted'])
 assert {'Species rows', 'Group rows', 'Accepted by design (checked and left as they are)'} <= {x['label'] for x in a['fixfirst']['stats']}
 assert {x['label']: x['value'] for x in a['fixfirst']['stats']}['Accepted by design (checked and left as they are)'] == len(a['accepted'])
@@ -44,7 +44,7 @@ with tempfile.TemporaryDirectory() as d:
     json.dump({'names': {ids[0]: 'synonym'}, 'identity': []}, open(os.path.join(d, 'data', 'audit', 'accepted.json'), 'w'))
     w = SP.web(d, rows)
     assert [x['id'] for x in w['rows']] == [ids[1]] and {x['status']: x['rows'] for x in w['status']} == {'name already right': 1, 'would be renamed': 1}, w
-assert "$('webcard')" in html and 'd.web' in html
+assert "$('webcard')" in audit_html and 'd.web' in audit_html
 print('web check ok')
 
 # the identity check (data/audit/identity.json): absent before the first run; shared items, groups by view, rows without an item
@@ -55,7 +55,7 @@ assert SP.group_view(r2, ['Q1', 'Q2', 'Abies spectabilis', 'group', ''], {'Q2': 
 assert SP.group_view(r3, ['Q1', 'Q2', 'Festuca', 'group', ''], {'Q2': 'genus'}) == SP.VIEWS[3]
 assert SP.group_view(r1, ['Q1', 'Q2', 'Felidae', 'group', ''], {'Q2': 'family'}) == SP.VIEWS[4]
 assert SP.group_view(r1, ['Q1', '', '', 'group', ''], {}) == SP.VIEWS[1] and SP.group_view(r1, ['', '', '', 'group', 'x'], {}) == SP.VIEWS[5]
-assert "$('idcard')" in html and 'd.identity' in html
+assert "$('idcard')" in audit_html and 'd.identity' in audit_html
 print('identity view ok')
 
 # problems (wrong or unneeded data) are kept apart from missing data (not there yet, pictures included)
@@ -66,7 +66,13 @@ assert any('picture' in x['what'].lower() for x in M)
 assert any(x['what'] == 'Rows on a Wikipedia page of the wrong rank' and isinstance(x['count'], int) and x['who'] == 'you' for x in P)   # #1142
 assert any(x['what'] == 'Node picture entries no place shows' and isinstance(x['count'], int) for x in P)   # orphan node entries are on the Fix first card (#1183)
 assert all(x['who'] in ('me', 'job', 'you') for x in P + M) and a['fixfirst']['stats'] and all(isinstance(x['value'], int) for x in a['fixfirst']['stats'])
-assert "$('fixlist')" in html and "$('misslist')" in html and "$('statlist')" in html and 'd.fixfirst.problems' in html and 'd.fixfirst.missing' in html
+assert "$('needlist')" in html and "$('kinds')" in html and "$('pilotlist')" in html and 'd.bykind' in html and 'd.fixfirst' in html and 'audit.html' in html   # the main page (#2089)
+# the table by kind (#2089): every kind has its count and shares; a share never passes its total; a problem is listed under one kind; the audit page keeps the detail and has no top sections
+bk = a['bykind']; assert [k['kind'] for k in bk][0] == 'Places' and bk[0]['count'] > 0
+assert all(k['kind'] and isinstance(k['count'], int) and all(0 <= k[c][0] <= k[c][1] for c in ('complete', 'sourced')) for k in bk)
+assert sum(len(k['problems']) for k in bk) == sum(1 for x in P if x['count'] > 0 and x.get('stage') != 'pilot')
+assert "$('flagbars')" in audit_html and 'fixfirst' not in audit_html and 'href="./"' in audit_html
+assert set(re.findall(r"\$\('([a-z]+)'\)", audit_html)) <= set(re.findall(r'id="([a-z]+)"', audit_html))
 # a pilot row that no place uses is not bad data (owner, 12 Dec): the "Rows no place uses" count leaves it out
 import species as _sp
 _unused = sum(1 for r in rows if r['no_node'] and (_sp.table(ROOT).get(r['id']) or {}).get('stage') != 'pilot')
