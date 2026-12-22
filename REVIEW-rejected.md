@@ -546,6 +546,24 @@ Story: The Superior National Forest is located in the Arrowhead Region of the st
 
 Why: Northern Minnesota has the largest population of gray wolves in the lower 48 states, with approximately 300 to 400 wolves within the boundaries of this forest. This forest also has 163 nesting species of birds, the largest number of any national forest.
 
+## Quail Creek State Park (`utquailcreek`) - story has 64 words (limit 60)
+
+Story: Quail Creek State Park is a state park of Utah, United States, featuring a reservoir completed in 1985. The maximum depth of Quail Creek reaches up to 120 feet and is cold enough to sustain stocked rainbow trout, bullhead catfish, and crappie. Its name came from the considerable population of quail that lived along its upper drainage in the 19th and early 20th century.
+
+Why: The reservoir was built to provide irrigation and culinary water to the St. George area. Most of the water in the reservoir is diverted from the Virgin River and transported through a buried pipeline.
+
+## Scofield State Park (`utscofield`) - names not in the research text: Manti-La
+
+Story: Scofield State Park is located in Utah, USA, and is part of the Utah State Parks system. It features Scofield Reservoir, which is adjacent to the northernmost boundary of the Manti-La Sal National Forest. The reservoir is home to rainbow trout, cutthroat trout, redside shiner, and mountain sucker.
+
+Why: The reservoir provides flood protection and serves as an important source of water for municipal and industrial sources, while also being one of Utah's top fisheries.
+
+## Wasatch Mountain State Park (`utwasatchmountain`) - story has 62 words (limit 60)
+
+Story: Wasatch Mountain State Park is a state park of Utah, United States, in the northern part of the state within the Wasatch Back area on the north and west edges of the Heber Valley. Established in 1961, the park consists of 21,592 acres and sits at an elevation of 5,900 feet. Wildlife in the park includes deer, elk, wild turkeys, and moose.
+
+Why: Wildlife in the park includes deer, elk, wild turkeys, and moose. Although the southern part of Wasatch Mountain State Park is adjacent to the northeast part of Deer Creek State Park, the two share only a short border.
+
 ## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`) - story has 70 words (limit 60)
 
 Story: Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in southernmost Haida Gwaii, 130 kilometres off the mainland of British Columbia, Canada. It protects an archipelago of 138 islands, with close to 90% of the land being forested. The area ranges from deep fjords to rugged mountains and is cooperatively managed by the Council of the Haida Nation and the Government of Canada.

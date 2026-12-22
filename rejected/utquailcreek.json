@@ -1,0 +1,22 @@
+{
+ "story": "Quail Creek State Park is a state park of Utah, United States, featuring a reservoir completed in 1985. The maximum depth of Quail Creek reaches up to 120 feet and is cold enough to sustain stocked rainbow trout, bullhead catfish, and crappie. Its name came from the considerable population of quail that lived along its upper drainage in the 19th and early 20th century.",
+ "matters": "The reservoir was built to provide irrigation and culinary water to the St. George area. Most of the water in the reservoir is diverted from the Virgin River and transported through a buried pipeline.",
+ "id": "utquailcreek",
+ "name": "Quail Creek State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2547,
+  "candidatesTokenCount": 142,
+  "totalTokenCount": 2689,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2547
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T16:40:00+00:00",
+ "rejected": "story has 64 words (limit 60)"
+}

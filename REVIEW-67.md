@@ -1,92 +1,92 @@
 # REVIEW-67.md
 
-## Manú National Park (`whmanu`)
+## Goblin Valley State Park (`utgoblinvalley`)
 
-**Story** (43 words): Manú National Park is a national park and biosphere reserve located in the regions of Madre de Dios and Cusco in Peru. Established on 29 May 1973, it covers an area of 1,716,295.22 hectares. It protects lowland rainforests, cloud forests and Andean grasslands.
+**Story** (47 words): Goblin Valley State Park is a state park in Emery County, Utah in the United States. The park is known for its thousands of hoodoos, referred to locally as goblins. The distinct shapes of these rocks result from an erosion-resistant layer of rock atop relatively softer sandstone.
 
-**Why it matters** (29 words): It protects a diverse number of ecosystems and provides a home for native communities and native peoples living in voluntary isolation, including the Yora, Mashco-Piro, Matsiguenka, Harakmbut and Yine.
+**Why it matters** (35 words): Goblin Valley State Park and nearby Bryce Canyon National Park contain some of the largest occurrences of hoodoos in the world. The unique stone formations in Goblin Valley result from the weathering of Entrada sandstone.
 
-## Monarch Butterfly Biosphere Reserve (`whmonarch`)
+## Gunlock State Park (`utgunlock`)
 
-**Story** (39 words): The Monarch Butterfly Biosphere Reserve is located in Mexico within the Trans-Mexican Volcanic Belt pine-oak forests ecoregion, on the border of Michoacan and State of Mexico. Millions of butterflies arrive in the reserve annually to inhabit oyamel fir forests.
+**Story** (46 words): Gunlock State Park is a state park of Utah, United States, adjoining the 266-acre Gunlock Reservoir that impounds the Santa Clara River. The park is located approximately 15 miles northwest of St George. The reservoir dam was constructed in 1970 for irrigation water and flood control.
 
-**Why it matters** (30 words): The reserve is a World Heritage Site containing most of the overwintering sites of the eastern population of the monarch butterfly, serving to protect the butterfly species and its habitat.
+**Why it matters** (24 words): The park and reservoir are named after the nearby community of Gunlock. The town was named after William Gunlock Will Hamblin, its first settler.
 
-## Nahanni National Park Reserve (`whnahanni`)
+## Huntington State Park (`uthuntington`)
 
-**Story** (43 words): Nahanni National Park Reserve is located in the Northwest Territories, Canada, protecting a portion of the Mackenzie Mountains Natural Region. The park features the South Nahanni River, which flows through four deep canyons, and includes Virginia Falls, where the river plunges 90 m.
+**Story** (27 words): Huntington State Park is a state park of Utah, United States, featuring a warm-water reservoir completed in 1966. The park is located near the town of Huntington.
 
-**Why it matters** (23 words): The park provides appropriate year-round or seasonal habitat for ten special-concern, threatened, or endangered species, including the grizzly bear, woodland caribou, and wolverine.
+**Why it matters** (17 words): The warm-water reservoir supports largemouth bass, bluegill, and many migratory birds, specifically waterfowl sighted in this area.
 
-## Fernando de Noronha Archipelago (`whnoronha`)
+## Hyrum State Park (`uthyrum`)
 
-**Story** (43 words): Fernando de Noronha is an archipelago of 21 islands and islets extending over 26 square kilometres in the Atlantic Ocean, part of the state of Pernambuco, Brazil. Established in 1988, 70% of its area is a national marine park featuring volcanic rock formations.
+**Story** (32 words): Hyrum State Park is a state park and reservoir in the northeastern part of Utah, United States. It consists of 265 acres surrounding a 450-acre reservoir and was named for Hyrum Smith.
 
-**Why it matters** (27 words): In 2001, UNESCO designated the islands as a World Heritage Site because of their importance as a feeding ground for tuna, sharks, sea turtles, and marine mammals.
+**Why it matters** (15 words): Fish in the reservoir include yellow perch, channel catfish, rainbow trout, largemouth bass, and bluegill.
 
-## Ogasawara Islands (`whogasawara`)
+## Jordanelle State Park (`utjordanelle`)
 
-**Story** (45 words): The Ogasawara Islands are a Japanese archipelago of over 30 subtropical and tropical islands located in Japan. The group as a whole has a total area of 84 square kilometers. Because of their isolation, many of their animals and plants have undergone unique evolutionary processes.
+**Story** (37 words): Jordanelle State Park opened in Utah on June 29, 1995. A large area at the foot of the dam was converted into an artificial wetland because conservationists wanted to maintain the natural state of the Provo River.
 
-**Why it matters** (26 words): They were named a Natural World Heritage Site in 2011 and are home to endemic species like the Bonin flying fox, which lives in subtropical forests.
+**Why it matters** (21 words): The park is fed and drained primarily by the Provo River and features an artificial wetland created to preserve natural conditions.
 
-## El Pinacate and Gran Desierto de Altar Biosphere Reserve (`whpinacate`)
+## Jordan River OHV/ Modelport State Park (`utjordanriverohvmo`)
 
-**Story** (54 words): El Pinacate and Gran Desierto de Altar Biosphere Reserve covers an area of 2,695.05 square kilometres in the Sonoran Desert in northwest Mexico. It is a UNESCO World Heritage Site featuring a volcanic shield, active dunes, and the highest concentration of Maar craters. NASA sent astronauts to train there for walking on the Moon.
+**Story** (27 words): Jordan River OHV/ Modelport State Park is located in Utah, USA. It is home to many species such as the North American beaver, Mallard, and Red fox.
 
-**Why it matters** (34 words): The reserve shelters threatened endemic species including the Sonoran pronghorn, bighorn sheep, gila monster, and desert tortoise. It forms part of a larger desert ecosystem that spans northwest Mexico and the southwestern United States.
+**Why it matters** (26 words): The park shelters various animals and plants that interact within the local ecosystem, including the Red fox which preys on the Mallard and North American beaver.
 
-## Plitvice Lakes National Park (`whplitvice`)
+## Kodachrome Basin State Park (`utkodachromebasin`)
 
-**Story** (52 words): Plitvice Lakes National Park is one of the oldest and largest national parks in Croatia. Founded in 1949, it covers 296.85 km2 in the mountainous karst area of central Croatia at the border with Bosnia and Herzegovina. The park is famous for its picturesque series of tufa lakes, caves, and connected waterfalls.
+**Story** (53 words): Kodachrome Basin is a state park of Utah, United States, situated 5,800 feet above sea level. Designated a state park in 1962, the area features rare sandstone spires and columns called sand pipes. Native Americans were the first to wander through the area, and cattlemen later used the basin as a winter pasture.
 
-**Why it matters** (36 words): The afforested mountain slopes serve as a refuge for many animal species, including the brown bear, grey wolf, and Eurasian lynx. The park is inscribed on the UNESCO World Heritage list for its outstanding natural features.
+**Why it matters** (27 words): The geologic interests of the park include sandstone spires that are rarely found elsewhere. Visitors can enjoy photography, wildlife watching, camping, and hiking the park's several trails.
 
-## Putorana Plateau (`whputorana`)
+## Sand Hollow State Park (`utsandhollow`)
 
-**Story** (40 words): The Putorana Plateau is a mountainous area in Russia located in Krasnoyarsk Krai. It is a high-lying plateau crossed by mountain ranges featuring deep lakes and waterfalls. Established in 1988, the Putorana Nature Reserve covers an area of 1,887,251 ha.
+**Story** (35 words): Sand Hollow State Park is located in Utah, United States, near the town of Hurricane. Dedicated in April 2003, it features a 1,322-acre reservoir and an extensive off highway vehicle recreation area on Sand Mountain.
 
-**Why it matters** (31 words): The reserve was set up to protect the world's largest herd of wild reindeer as well as snow sheep. It contains complete subarctic and arctic ecosystems in an isolated mountain range.
+**Why it matters** (24 words): The park surrounds the Sand Hollow Reservoir and quickly became a popular site for camping, fishing, boating, and ATV riding on nearby sand dunes.
 
-## Pyrénées - Mont Perdu (`whpyrenees`)
+## Snow Canyon State Park (`utsnowcanyon`)
 
-**Story** (43 words): Pyrénées - Mont Perdu is situated in France and Spain. It is a polar and mountain area featuring high mountain topography, limestone formations, and deep canyons carved by repeated glaciations. Animals such as the Pyrenean chamois and alpine marmot live in this region.
+**Story** (50 words): Snow Canyon State Park is a state park in Utah located in the Red Cliffs Desert Reserve near the cities of Ivins and St. George in Washington County. Designated a state park in 1958, it features a canyon carved from red and white Navajo sandstone, lava tubes, and sand dunes.
 
-**Why it matters** (33 words): The park was included in the cross-border Pyrénées - Mont Perdu World Heritage Site because of its spectacular geologic landforms. It protects high mountain topography and shelters various species of raptors and mammals.
+**Why it matters** (33 words): The park provides protection for thirteen sensitive species protected by law, including peregrine falcons, desert tortoises, and gila monsters. It sits at the junction of the Mojave Desert, Great Basin, and Colorado Plateau.
 
-## Shiretoko (`whshiretoko`)
+## Starvation State Park (`utstarvation`)
 
-**Story** (40 words): Shiretoko National Park covers most of the Shiretoko Peninsula on the island of Hokkaido, Japan. The 70 kilometres long peninsula is best known as the home of Japan's largest population of brown bears and features temperate and subalpine mixed forests.
+**Story** (38 words): Fred Hayes State Park at Starvation is a state park located in Duchesne County, Utah, United States. Established in 1972, the park features the 3,495-acre Starvation Reservoir and is known for its scenic high-desert landscape and diverse fishery.
 
-**Why it matters** (28 words): In 2005, UNESCO designated the area a World Heritage Site in recognition of the peninsula being the southernmost point where sea ice usually forms in the Northern Hemisphere.
+**Why it matters** (39 words): The reservoir is fed by the Strawberry River in the Uinta Basin and is part of the Central Utah Project – Bonneville Unit. It is known for its diverse fishery, including walleye, smallmouth bass, rainbow trout, and brown trout.
 
-## Sian Ka'an Biosphere Reserve (`whsiankaan`)
+## Willard Bay State Park (`utwillardbay`)
 
-**Story** (47 words): Sian Ka'an Biosphere Reserve is located in Quintana Roo, Mexico. Established in 1986 and named a UNESCO World Heritage Site in 1987, it covers 5,280 square kilometers. Part of the reserve is on land and part is in the Caribbean Sea, including a section of coral reef.
+**Story** (37 words): Willard Bay State Park is located on the eastern shore of Willard Bay in Utah, USA. The man-made freshwater reservoir was completed in 1964 and covers 9,900 acres. The area features cottonwood and other high desert trees.
 
-**Why it matters** (30 words): It is part of the Mesoamerican Barrier Reef System, which is the second-longest reef system in the world. The reserve also supports threatened, endangered, and migratory species through conservation projects.
+**Why it matters** (30 words): In winter, the area serves as a wildlife area for watching nesting eagles. Fish in Willard Bay include black crappie, walleye, wiper, smallmouth bass, channel catfish, bluegill, and gizzard shad.
 
-## Central Sikhote-Alin (`whsikhote`)
+## Andy Guest/Shenandoah River State Park (`vaandyguestshenand`)
 
-**Story** (32 words): Central Sikhote-Alin is a forest region in Primorsky Krai, Russia. Founded on February 10, 1935, the zapovednik covers 401,428 ha. It protects a population of the sable and the endangered Siberian tiger.
+**Story** (27 words): Andy Guest/Shenandoah River State Park is located in Virginia, USA. Animals such as the American black bear, white-tailed deer, and milk snake live in this state park.
 
-**Why it matters** (23 words): The region is placed on the World Heritage List for its importance to the survival of endangered species such as the Amur tiger.
+**Why it matters** (22 words): The park shelters various recorded species including the American black bear, which preys on white-tailed deer, and birds that eat flowering dogwood.
 
-## Socotra Archipelago (`whsocotra`)
+## Cocos Island National Park (`whcocos`)
 
-**Story** (50 words): Socotra is a Yemeni island in the Indian Ocean situated between the Gulf of Aden, the Guardafui Channel and the Arabian Sea. The island measures 132 km in length and 42 km across at its widest, and it is unusual in hosting a large number of species that are endemic.
+**Story** (51 words): Cocos Island is a volcanic island in the Pacific Ocean administered by Costa Rica. It has an area of approximately 23.85 square kilometers and has been designated a Costa Rican National Park since 1978. Surrounded by deep waters, the island is known for its populations of hammerhead sharks, rays, and dolphins.
 
-**Why it matters** (24 words): About a third of its plant life is found nowhere else on Earth, and the archipelago lies within the Horn of Africa biodiversity hotspot.
+**Why it matters** (34 words): Cocos Island National Park became a UNESCO World Heritage Site due to the unique ecology of the island and its surrounding waters. Scuba divers admire the area for its populations of large marine species.
 
-## Tasmanian Wilderness World Heritage Area (`whtasmania`)
+## Corcovado National Park (`whcorcovado`)
 
-**Story** (36 words): The Tasmanian Wilderness World Heritage Area is located in Tasmania, Australia. Covering 15,800 km2, it is one of the largest conservation areas in Australia and one of the last expanses of temperate wilderness in the world.
+**Story** (55 words): Corcovado National Park is located on the Osa Peninsula in southwestern Costa Rica. Established on October 24, 1975, it covers an area of 424 square kilometres and is the largest park in the country. It features the largest primary forest on the American Pacific coastline and is home to Baird's tapir, jaguars, and scarlet macaws.
 
-**Why it matters** (22 words): It is home to unique fauna like the Tasmanian devil and includes extensive temperate rainforests, supporting high plant diversity and ancient species.
+**Why it matters** (34 words): The park is part of the Osa Conservation Area and houses 2.5% of the world's biodiversity. It preserves a vital lowland tropical forest and supports endangered species such as the Central American squirrel monkey.
 
-## Tikal National Park (`whtikal`)
+## Darién National Park (`whdarien`)
 
-**Story** (48 words): Tikal National Park covers 570 square kilometers of tropical forests, savannas, and wetlands in northern Guatemala. Established in 1955 as Guatemala's first protected area, it features ancient Mayan ruins alongside trees like the gigantic kapok tree. Animals such as Geoffroy's spider monkeys, toucans, and ocellated turkeys live there.
+**Story** (41 words): Darién National Park is a World Heritage Site in Panama covering 5,790 square kilometers. It acts as a natural bridge spanning North and South America and features rocky coastlines, mangroves, swamps, and tropical forests. Two native tribes dwell inside the park.
 
-**Why it matters** (32 words): The park is part of the Maya Biosphere Reserve, which protects the largest area of American tropical forest remaining north of the Amazon. It shelters wildlife populations including jaguars, ocelots, and pumas.
+**Why it matters** (30 words): The park is rich in biodiversity and contains numerous threatened species. It is a protected area inhabited by humans and is adjacent to the Los Katíos National Park in Colombia.
 

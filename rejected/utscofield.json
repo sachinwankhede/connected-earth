@@ -1,0 +1,22 @@
+{
+ "story": "Scofield State Park is located in Utah, USA, and is part of the Utah State Parks system. It features Scofield Reservoir, which is adjacent to the northernmost boundary of the Manti-La Sal National Forest. The reservoir is home to rainbow trout, cutthroat trout, redside shiner, and mountain sucker.",
+ "matters": "The reservoir provides flood protection and serves as an important source of water for municipal and industrial sources, while also being one of Utah's top fisheries.",
+ "id": "utscofield",
+ "name": "Scofield State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3952,
+  "candidatesTokenCount": 112,
+  "totalTokenCount": 4064,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3952
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T16:41:11+00:00",
+ "rejected": "names not in the research text: Manti-La"
+}

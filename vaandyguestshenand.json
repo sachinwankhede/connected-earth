@@ -1,0 +1,21 @@
+{
+ "story": "Andy Guest/Shenandoah River State Park is located in Virginia, USA. Animals such as the American black bear, white-tailed deer, and milk snake live in this state park.",
+ "matters": "The park shelters various recorded species including the American black bear, which preys on white-tailed deer, and birds that eat flowering dogwood.",
+ "id": "vaandyguestshenand",
+ "name": "Andy Guest/Shenandoah River State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2285,
+  "candidatesTokenCount": 82,
+  "totalTokenCount": 2367,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2285
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T16:42:53+00:00"
+}

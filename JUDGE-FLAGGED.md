@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-725 passed, 113 flagged. Read only these; the judge flags or passes and never edits.
+749 passed, 114 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -1131,4 +1131,14 @@ Judge: While the source confirms coyotes eat these species, describing predation
 Story: Bosque Del Apache National Wildlife Refuge is located in New Mexico, USA. It is home to species such as the coyote, mule deer, and Canada goose.
 
 Why: The refuge supports various interacting species, including coyotes that prey on Canada geese, mule deer, and American coots.
+
+## Canaveral National Seashore (`uscanaveralnationalseash`)
+
+Problems: The texts mention nude beaches and hunting.
+
+Judge: The inclusion of information regarding nude beaches and hunting is not suitable for a children-friendly nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Canaveral National Seashore is located on a barrier island between New Smyrna Beach and Titusville, Florida, in Volusia and Brevard Counties. Created on January 3, 1975, the park occupies 57,662 acres and features 24 miles of beaches, dunes, and mangrove wetlands.
+
+Why: The park is home to more than 1,000 plant species and 310 bird species. It also represents the longest expanse of undeveloped land along the East Coast of Florida.
 

@@ -1,0 +1,21 @@
+{
+ "story": "Willapa National Wildlife Refuge is located on the shores of Willapa Bay in Washington, United States. It comprises 11,000 acres of sand dunes, beaches, mudflats, grasslands, marshes, and coniferous forest. The refuge is home to Roosevelt elk, black bear, shorebirds, and spawning salmon.",
+ "matters": "The refuge preserves many unique ecosystems including salt marshes, muddy tideflats, rain drenched old growth forests, and coastal dunes. It is home to several threatened and endangered species including the snowy plover, marbled murrelets, and brown pelican.",
+ "id": "uswillapanationalwildlif",
+ "name": "Willapa National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3348,
+  "candidatesTokenCount": 126,
+  "totalTokenCount": 3474,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3348
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T16:34:18+00:00"
+}

@@ -24,69 +24,69 @@
 
 **Why it matters** (23 words): The refuge was important in saving the American buffalo from extinction. It is also one of the remaining homes of the black-capped vireo.
 
+## Willamette National Forest (`uswillamettenationalfore`)
+
+**Story** (55 words): The Willamette National Forest is located in the central portion of the Cascade Range of the U.S. state of Oregon. It comprises 1,678,031 acres and features seven major mountain peaks and old-growth forests. The forest is home to over 300 species of fish and wildlife, including the northern spotted owl, bald eagle, and black bear.
+
+**Why it matters** (34 words): The forest is central to the famous controversy between the logging industry and the endangered species status of the northern spotted owl. It also provides high-quality drinking water to Eugene, Salem, Corvallis, and Albany.
+
+## Willapa National Wildlife Refuge (`uswillapanationalwildlif`)
+
+**Story** (43 words): Willapa National Wildlife Refuge is located on the shores of Willapa Bay in Washington, United States. It comprises 11,000 acres of sand dunes, beaches, mudflats, grasslands, marshes, and coniferous forest. The refuge is home to Roosevelt elk, black bear, shorebirds, and spawning salmon.
+
+**Why it matters** (37 words): The refuge preserves many unique ecosystems including salt marshes, muddy tideflats, rain drenched old growth forests, and coastal dunes. It is home to several threatened and endangered species including the snowy plover, marbled murrelets, and brown pelican.
+
+## William B. Bankhead National Forest (`uswilliambbankheadnation`)
+
+**Story** (45 words): The William B. Bankhead National Forest is located in northwestern Alabama, around the town of Double Springs, and covers 181,230 acres. Known as the land of a thousand waterfalls, this national forest is home to Alabama's only National Wild and Scenic River, the Sipsey Fork.
+
+**Why it matters** (31 words): Within the forest lies the Sipsey Wilderness, which hosts a host of wildlife, swift streams, limestone bluffs, and waterfalls, and the forest also surrounds the western portion of Lewis Smith Lake.
+
 ## Wupatki National Monument (`uswupatkinationalmonumen`)
 
 **Story** (31 words): Wupatki National Monument is located in north-central Arizona, near Flagstaff. Established in 1924, it spans 35,422 acres and is rich in Native American archaeological sites built by the Ancient Pueblo People.
 
 **Why it matters** (20 words): The monument is administered by the National Park Service in close conjunction with the nearby Sunset Crater Volcano National Monument.
 
-## Cocos Island National Park (`whcocos`)
+## Antelope Island State Park (`utantelopeisland`)
 
-**Story** (51 words): Cocos Island is a volcanic island in the Pacific Ocean administered by Costa Rica. It has an area of approximately 23.85 square kilometers and has been designated a Costa Rican National Park since 1978. Surrounded by deep waters, the island is known for its populations of hammerhead sharks, rays, and dolphins.
+**Story** (43 words): Antelope Island State Park is located in Utah, USA, and is protected as the largest of ten islands within the Great Salt Lake. Covering an area of 42 square miles, it holds populations of pronghorn, bighorn sheep, American bison, and millions of waterfowl.
 
-**Why it matters** (34 words): Cocos Island National Park became a UNESCO World Heritage Site due to the unique ecology of the island and its surrounding waters. Scuba divers admire the area for its populations of large marine species.
+**Why it matters** (23 words): The park houses the Antelope Island bison herd, which has proven to be a valuable genetic pool for bison breeding and conservation purposes.
 
-## Corcovado National Park (`whcorcovado`)
+## Coral Pink Sand Dunes State Park (`utcoralpinksanddun`)
 
-**Story** (55 words): Corcovado National Park is located on the Osa Peninsula in southwestern Costa Rica. Established on October 24, 1975, it covers an area of 424 square kilometres and is the largest park in the country. It features the largest primary forest on the American Pacific coastline and is home to Baird's tapir, jaguars, and scarlet macaws.
+**Story** (47 words): Coral Pink Sand Dunes State Park is a state park in southwestern Utah, United States. Established as a Utah state park in 1963, the dunes are estimated to be between 10,000 and 15,000 years old. The park features uniquely pink-hued sand dunes located beside red sandstone cliffs.
 
-**Why it matters** (34 words): The park is part of the Osa Conservation Area and houses 2.5% of the world's biodiversity. It preserves a vital lowland tropical forest and supports endangered species such as the Central American squirrel monkey.
+**Why it matters** (36 words): The Coral Pink Sand Dunes tiger beetle is endemic to the dunes, being found nowhere else in the world. The park also contains most of the remaining individuals of the rare plant known as Welsh's milkweed.
 
-## Darién National Park (`whdarien`)
+## Dead Horse Point State Park (`utdeadhorsepoint`)
 
-**Story** (41 words): Darién National Park is a World Heritage Site in Panama covering 5,790 square kilometers. It acts as a natural bridge spanning North and South America and features rocky coastlines, mangroves, swamps, and tropical forests. Two native tribes dwell inside the park.
+**Story** (42 words): Dead Horse Point State Park is located in San Juan County, Utah in the United States, featuring a dramatic overlook of the Colorado River and Canyonlands National Park. Opening to the public in 1959, the park covers 5,362 acres of high desert.
 
-**Why it matters** (30 words): The park is rich in biodiversity and contains numerous threatened species. It is a protected area inhabited by humans and is adjacent to the Los Katíos National Park in Colombia.
+**Why it matters** (30 words): The plants and animals of the park have adapted to a land of scarce water and extreme temperatures, growing slowly and featuring small leaves with waxy coatings to reduce evaporation.
 
-## Gros Morne National Park (`whgrosmorne`)
+## Deer Creek State Park (`utdeercreek`)
 
-**Story** (49 words): Gros Morne National Park covers 1,805 km2 on the west coast of Newfoundland, Canada. Named after Newfoundland's second-highest mountain peak, it features coastal, forest, bog, and alpine habitats. The park protects eroded remnants of a mountain range formed 1.2 billion years ago and showcases the process of continental drift.
+**Story** (44 words): Deer Creek State Park features the large Deer Creek Dam and Reservoir in western Wasatch County, Utah, United States. Established as a state park in 1971, the 3,260-acre park is located near the town of Charleston in the southwest corner of the Heber Valley.
 
-**Why it matters** (38 words): The park was designated a UNESCO World Heritage Site in 1987 for its geological history and exceptional scenery, illustrating the concept of plate tectonics. It also supports a wide range of terrestrial and marine wildlife across its habitats.
+**Why it matters** (27 words): Deer Creek Reservoir became a significant part of the Provo River Project after being approved by the United States Congress in 1935 to help alleviate water shortages.
 
-## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`)
+## East Canyon State Park (`uteastcanyon`)
 
-**Story** (51 words): Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in British Columbia, Canada. It protects an archipelago of 138 islands, covering nearly 5,000 square kilometres from mountain top to ocean depth. The landscapes vary from deep fjords to rugged mountains and coastal temperate rainforest.
+**Story** (39 words): East Canyon State Park is a state park of Utah, United States, featuring a 680-acre reservoir. The park is located northeast of Salt Lake City in Morgan County, Utah, in a narrow-walled canyon at an elevation of 5,700 feet.
 
-**Why it matters** (38 words): The marine reserve is a primary feeding habitat of the North Pacific population of the humpback whale. It is also home to the Haida Gwaii black bear, a keystone species that transports salmon remains into the surrounding forests.
+**Why it matters** (23 words): The reservoir is fed by East Canyon Creek and is part of the Weber Basin Project. It was constructed between 1964 and 1966.
 
-## Iguazú National Park (`whiguazu`)
+## Escalante State Park (`utescalante`)
 
-**Story** (44 words): Iguazú National Park is located in Misiones, Argentina, and covers an area of 677 square kilometers. Created in 1934, it protects the Iguazu Falls and the surrounding subtropical jungle. Rare species such as the jaguar, South American tapir, and great dusky swift live here.
+**Story** (24 words): Escalante State Park is located in Utah, USA. Species found in the park include the Utah juniper, Pinyon pine, Mule deer, and Black-tailed jackrabbit.
 
-**Why it matters** (30 words): The park lies within the Alto Paraná Atlantic forests ecoregion, which spans parts of Brazil, Argentina, and Paraguay. Together with its Brazilian counterpart, it forms a UNESCO World Heritage Site.
+**Why it matters** (19 words): The park provides a habitat where species such as the rock squirrel eat the Utah juniper and Pinyon pine.
 
-## Swiss Alps Jungfrau-Aletsch (`whjungfrau`)
+## Fremont Indian State Park and Museum (`utfremontindian`)
 
-**Story** (51 words): Swiss Alps Jungfrau-Aletsch is located in south-western Switzerland between the cantons of Bern and Valais. The protected site covers an area of 82,388 ha and contains the largest glaciated area in western Eurasia, including the Aletsch Glacier. It is home to animals such as the chamois, alpine ibex, and red deer.
+**Story** (41 words): Fremont Indian State Park and Museum is a state park located in Sevier County, Utah in the Clear Creek Canyon. The site was discovered during the construction of Interstate 70, and thousands of artifacts have been excavated from the ancient village.
 
-**Why it matters** (37 words): The area is the first World Natural Heritage site in the Alps and comprises the largest continuous area of ice in the Alps. It shelters numerous plant and vertebrate species adapted to high altitudes and extreme weather.
-
-## Laponian Area (`whlaponia`)
-
-**Story** (54 words): Sarek National Park is located in the Jokkmokk Municipality, Lapland in northern Sweden, and was established in 1909. The park covers an area of 1,977 square kilometres and is among the oldest national parks in Europe. It is the most mountainous region in Sweden, featuring about 100 glaciers and six peaks over 2,000 metres.
-
-**Why it matters** (39 words): The park is adjacent to Padjelanta and Stora Sjöfallet national parks, forming a combined protected area of approximately 5,500 square kilometres. It also provides a remote alpine habitat for various arctic and mountain species such as reindeer and wolverines.
-
-## Lord Howe Island Group (`whlordhowe`)
-
-**Story** (57 words): Lord Howe Island is an irregularly crescent-shaped volcanic remnant in the Tasman Sea, part of New South Wales, Australia. The island is about 10 km long with an area of 14.55 square kilometers and is home to forested hills rising to Mount Gower. The Lord Howe Island Group comprises 28 islands, islets, and rocks, including Ball's Pyramid.
-
-**Why it matters** (40 words): The Lord Howe Island Group is a World Heritage Site with untouched forest and the world's southernmost barrier coral reef. It shelters unique plants and animals found nowhere else in the world, including the endangered and flightless Lord Howe woodhen.
-
-## Lorentz National Park (`whlorentz`)
-
-**Story** (39 words): Lorentz National Park is an Indonesian national park located in the southwest of western New Guinea. Covering 25,056 km2, it is the largest national park in Southeast Asia and was declared a World Heritage Site by UNESCO in 1999.
-
-**Why it matters** (28 words): It is one of the most ecologically diverse national parks in the world, containing a full altitudinal array of ecosystems from marine areas and mangroves to equatorial glaciers.
+**Why it matters** (21 words): The park interprets archaeological remains of the Fremont culture. The Fremont Indians were agriculturalists who lived from about 400 to 1300.
 

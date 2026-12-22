@@ -1,0 +1,21 @@
+{
+ "story": "Hyrum State Park is a state park and reservoir in the northeastern part of Utah, United States. It consists of 265 acres surrounding a 450-acre reservoir and was named for Hyrum Smith.",
+ "matters": "Fish in the reservoir include yellow perch, channel catfish, rainbow trout, largemouth bass, and bluegill.",
+ "id": "uthyrum",
+ "name": "Hyrum State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2797,
+  "candidatesTokenCount": 78,
+  "totalTokenCount": 2875,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2797
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T16:38:51+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Kodachrome Basin is a state park of Utah, United States, situated 5,800 feet above sea level. Designated a state park in 1962, the area features rare sandstone spires and columns called sand pipes. Native Americans were the first to wander through the area, and cattlemen later used the basin as a winter pasture.",
+ "matters": "The geologic interests of the park include sandstone spires that are rarely found elsewhere. Visitors can enjoy photography, wildlife watching, camping, and hiking the park's several trails.",
+ "id": "utkodachromebasin",
+ "name": "Kodachrome Basin State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2798,
+  "candidatesTokenCount": 118,
+  "totalTokenCount": 2916,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2798
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T16:39:44+00:00"
+}

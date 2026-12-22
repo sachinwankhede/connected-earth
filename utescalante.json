@@ -1,0 +1,21 @@
+{
+ "story": "Escalante State Park is located in Utah, USA. Species found in the park include the Utah juniper, Pinyon pine, Mule deer, and Black-tailed jackrabbit.",
+ "matters": "The park provides a habitat where species such as the rock squirrel eat the Utah juniper and Pinyon pine.",
+ "id": "utescalante",
+ "name": "Escalante State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1847,
+  "candidatesTokenCount": 75,
+  "totalTokenCount": 1922,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1847
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T16:36:36+00:00"
+}

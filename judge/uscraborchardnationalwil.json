@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, supported by the source, and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Crab Orchard National Wildlife Refuge covers 43,890 acres in southern Illinois, primarily in Williamson County. It centers on Crab Orchard Lake and includes hardwood forest, wetlands, and lakes. Wintering numbers of Canada geese can peak at 200,000.",
+ "matters": "The refuge provides significant resting areas for migratory birds utilizing the Mississippi Flyway. Its primary wildlife management objective is to satisfy the food and resting needs of wintering Canada geese and other wildlife.",
+ "id": "uscraborchardnationalwil",
+ "name": "Crab Orchard National Wildlife Refuge",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3522,
+  "candidatesTokenCount": 43,
+  "totalTokenCount": 3565,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3522
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T17:10:17+00:00"
+}

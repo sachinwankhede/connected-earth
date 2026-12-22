@@ -1,0 +1,21 @@
+{
+ "story": "Jordan River OHV/ Modelport State Park is located in Utah, USA. It is home to many species such as the North American beaver, Mallard, and Red fox.",
+ "matters": "The park shelters various animals and plants that interact within the local ecosystem, including the Red fox which preys on the Mallard and North American beaver.",
+ "id": "utjordanriverohvmo",
+ "name": "Jordan River OHV/ Modelport State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2639,
+  "candidatesTokenCount": 76,
+  "totalTokenCount": 2715,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2639
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T16:39:23+00:00"
+}

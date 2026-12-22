@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, supported by the source, and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Charles M. Russell National Wildlife Refuge is a National Wildlife Refuge in Montana on the Missouri River. It is 915,814 acres in size and surrounds Fort Peck Reservoir. Created in 1936, the refuge is managed as a single unit with the UL Bend National Wildlife Refuge.",
+ "matters": "The primary purpose of the range was the preservation of wildlife, and the refuge is rich in readily exposed and recovered fossilized plants and animals.",
+ "id": "uscharlesmrussellnationa",
+ "name": "Charles M. Russell National Wildlife Refuge",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4177,
+  "candidatesTokenCount": 43,
+  "totalTokenCount": 4220,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4177
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T16:54:11+00:00"
+}

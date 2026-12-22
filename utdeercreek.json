@@ -1,0 +1,21 @@
+{
+ "story": "Deer Creek State Park features the large Deer Creek Dam and Reservoir in western Wasatch County, Utah, United States. Established as a state park in 1971, the 3,260-acre park is located near the town of Charleston in the southwest corner of the Heber Valley.",
+ "matters": "Deer Creek Reservoir became a significant part of the Provo River Project after being approved by the United States Congress in 1935 to help alleviate water shortages.",
+ "id": "utdeercreek",
+ "name": "Deer Creek State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2815,
+  "candidatesTokenCount": 104,
+  "totalTokenCount": 2919,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2815
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T16:35:57+00:00"
+}

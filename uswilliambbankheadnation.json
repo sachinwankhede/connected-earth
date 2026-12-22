@@ -1,0 +1,21 @@
+{
+ "story": "The William B. Bankhead National Forest is located in northwestern Alabama, around the town of Double Springs, and covers 181,230 acres. Known as the land of a thousand waterfalls, this national forest is home to Alabama's only National Wild and Scenic River, the Sipsey Fork.",
+ "matters": "Within the forest lies the Sipsey Wilderness, which hosts a host of wildlife, swift streams, limestone bluffs, and waterfalls, and the forest also surrounds the western portion of Lewis Smith Lake.",
+ "id": "uswilliambbankheadnation",
+ "name": "William B. Bankhead National Forest",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3744,
+  "candidatesTokenCount": 118,
+  "totalTokenCount": 3862,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3744
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T16:34:36+00:00"
+}

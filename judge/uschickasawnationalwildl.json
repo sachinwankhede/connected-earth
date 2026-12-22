@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate to the source material and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Chickasaw National Wildlife Refuge is a 25,006-acre National Wildlife Refuge located along the Mississippi River in West Tennessee. Established in 1985, the area is noted for a diversity of wildlife, notably white-tailed deer, wild turkey, beaver, and waterfowl.",
+ "matters": "The refuge protects a diverse range of animals and habitats along the Mississippi River in West Tennessee.",
+ "id": "uschickasawnationalwildl",
+ "name": "Chickasaw National Wildlife Refuge",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3386,
+  "candidatesTokenCount": 41,
+  "totalTokenCount": 3427,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3386
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T17:02:34+00:00"
+}

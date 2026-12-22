@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, supported by the source, and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Chickasaw National Recreation Area is located in south-central Oklahoma in the foothills of the Arbuckle Mountains near Sulphur in Murray County. It covers 9,888.83 acres, with water covering 2,409 acres. The park preserves partially forested hills, springs, streams, and lakes.",
+ "matters": "The park preserves natural fresh and mineral springs that were originally protected to prevent developers from turning them into a private resort.",
+ "id": "uschickasawnationalrecre",
+ "name": "Chickasaw National Recreation Area",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3016,
+  "candidatesTokenCount": 43,
+  "totalTokenCount": 3059,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3016
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T17:01:34+00:00"
+}

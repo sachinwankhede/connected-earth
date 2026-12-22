@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text, including the recent redesignation of the site as a national park.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Chiricahua National Park is located in the Chiricahua Mountains of southeastern Arizona. Originally established as Chiricahua National Monument on April 18, 1924, it preserves extensive hoodoos, balancing rocks, and the Faraway Ranch. Just over 85% of the park is protected as the Chiricahua Wilderness.",
+ "matters": "The park preserves the remains of an immense volcanic eruption that shook the region about 27 million years ago. It protects towering rock spires and balanced rocks while featuring ecosystems of meadows, forests, and rock formations.",
+ "id": "uschiricahuanationalmonu",
+ "name": "Chiricahua National Monument",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2407,
+  "candidatesTokenCount": 49,
+  "totalTokenCount": 2456,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2407
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T17:03:40+00:00"
+}

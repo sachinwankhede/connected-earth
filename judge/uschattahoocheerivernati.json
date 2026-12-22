@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Chattahoochee River National Recreation Area preserves a series of sites between Atlanta and Lake Sidney Lanier along the Chattahoochee River in Georgia, U.S. Established on August 15, 1978, by President Jimmy Carter, the 48-mile stretch of the river affords public recreation opportunities and access to historic sites.",
+ "matters": "The Chattahoochee River is one of Georgia's premier trout streams and was designated as the Chattahoochee River Water Trail to increase access to water-based outdoor recreation.",
+ "id": "uschattahoocheerivernati",
+ "name": "Chattahoochee River National Recreation Area",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2178,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2224,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2178
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T16:55:22+00:00"
+}

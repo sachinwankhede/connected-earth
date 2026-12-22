@@ -1,0 +1,21 @@
+{
+ "story": "Dead Horse Point State Park is located in San Juan County, Utah in the United States, featuring a dramatic overlook of the Colorado River and Canyonlands National Park. Opening to the public in 1959, the park covers 5,362 acres of high desert.",
+ "matters": "The plants and animals of the park have adapted to a land of scarce water and extreme temperatures, growing slowly and featuring small leaves with waxy coatings to reduce evaporation.",
+ "id": "utdeadhorsepoint",
+ "name": "Dead Horse Point State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2144,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 2250,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2144
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T16:35:30+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate based on the provided source material and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Chattahoochee National Forest covers 751,069 acres in northern Georgia, stretching across the North Georgia Mountains. It was established after land was purchased in 1911 and is home to the blue glow of the Blue ghost firefly.",
+ "matters": "The area is one of the select wilderness regions chosen for the future reintroduction of the critically endangered red wolf.",
+ "id": "uschattahoocheenationalf",
+ "name": "Chattahoochee National Forest",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5202,
+  "candidatesTokenCount": 44,
+  "totalTokenCount": 5246,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5202
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T16:54:27+00:00"
+}

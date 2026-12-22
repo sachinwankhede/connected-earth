@@ -1,0 +1,22 @@
+{
+ "story": "Wasatch Mountain State Park is a state park of Utah, United States, in the northern part of the state within the Wasatch Back area on the north and west edges of the Heber Valley. Established in 1961, the park consists of 21,592 acres and sits at an elevation of 5,900 feet. Wildlife in the park includes deer, elk, wild turkeys, and moose.",
+ "matters": "Wildlife in the park includes deer, elk, wild turkeys, and moose. Although the southern part of Wasatch Mountain State Park is adjacent to the northeast part of Deer Creek State Park, the two share only a short border.",
+ "id": "utwasatchmountain",
+ "name": "Wasatch Mountain State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2771,
+  "candidatesTokenCount": 150,
+  "totalTokenCount": 2921,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2771
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T16:42:15+00:00",
+ "rejected": "story has 62 words (limit 60)"
+}

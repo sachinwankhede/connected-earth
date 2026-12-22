@@ -1,0 +1,21 @@
+{
+ "story": "Huntington State Park is a state park of Utah, United States, featuring a warm-water reservoir completed in 1966. The park is located near the town of Huntington.",
+ "matters": "The warm-water reservoir supports largemouth bass, bluegill, and many migratory birds, specifically waterfowl sighted in this area.",
+ "id": "uthuntington",
+ "name": "Huntington State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1839,
+  "candidatesTokenCount": 74,
+  "totalTokenCount": 1913,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1839
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T16:38:30+00:00"
+}

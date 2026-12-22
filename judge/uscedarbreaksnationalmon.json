@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Cedar Breaks National Monument is a natural amphitheater located in Utah, USA, near Cedar City. Established in 1933, the monument stretches across 3 miles with a depth of over 2,000 feet. It features high-altitude forests, subalpine meadows, and bristlecone pines that can be more than 1600 years old.",
+ "matters": "The monument area forms the headwaters of Mammoth Creek, a tributary of the Sevier River. It covers the west side of the Markagunt Plateau, sharing geological connections with nearby Zion National Park.",
+ "id": "uscedarbreaksnationalmon",
+ "name": "Cedar Breaks National Monument",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2218,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2263,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2218
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T16:53:54+00:00"
+}

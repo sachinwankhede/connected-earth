@@ -1,0 +1,21 @@
+{
+ "story": "Sand Hollow State Park is located in Utah, United States, near the town of Hurricane. Dedicated in April 2003, it features a 1,322-acre reservoir and an extensive off highway vehicle recreation area on Sand Mountain.",
+ "matters": "The park surrounds the Sand Hollow Reservoir and quickly became a popular site for camping, fishing, boating, and ATV riding on nearby sand dunes.",
+ "id": "utsandhollow",
+ "name": "Sand Hollow State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1997,
+  "candidatesTokenCount": 89,
+  "totalTokenCount": 2086,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1997
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T16:40:19+00:00"
+}
