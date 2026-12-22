@@ -125,4 +125,7 @@ if __name__ == '__main__':
     ls, rep = lines(ROOT, datetime.date.today().isoformat(), wm.get, wikinames.lookup, wikinames.choose, speciessource.revision_of, speciessource, wikinames.wurl, wikinames.base, a.max, a.pilot, disamb)
     json.dump(ls, open(a.out, 'w'))
     open(a.report, 'w').write('# Dead Wikipedia links: %d places given a real article, %d left\n\n| Place | Result |\n|---|---|\n' % (len(ls), len(rep) - len(ls)) + '\n'.join('| %s | %s |' % r for r in rep) + '\n')
+    given = {x['id'] for x in ls}
+    for pid, note in rep:
+        if pid not in given: print('left: %s: %s' % (pid, note))   # why each place was left, in the run log (#2003)
     print('%d places given a real article, %d left as they are' % (len(ls), len(rep) - len(ls)))
