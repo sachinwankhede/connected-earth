@@ -49,6 +49,16 @@ class SyncTests(unittest.TestCase):
         out = self.r.sync(); self.assertEqual(out.returncode, 0, out.stdout + out.stderr)
         e = self.r.get('data/places/p.json'); self.assertEqual(e['story'], 'A story.'); self.assertEqual(e['ev'], {})   # the story is kept, the evidence stays in the table
 
+    def test_both_sides_change_the_source_list_and_both_changes_stay(self):
+        # 22 Dec: a finder run added the place's own Wikipedia article; a date batch on main stamped read days on the other entries: the article must not be lost
+        G = {'title': 'GBIF', 'at': 'unknown'}
+        self.start({'data/places/p.json': place(sources=[G])})
+        self.r.checkout('feature'); self.r.put('data/places/p.json', place(sources=[{'title': 'Wikipedia: P', 'rev': 5}, G], imgwiki='P State Park')); self.r.commit('finder')
+        self.r.checkout('main'); self.r.put('data/places/p.json', place(sources=[{'title': 'GBIF', 'at': '2026-12-22'}], nodes=[{'id': 'a', 'sp': 'x', 'xh': 1}, {'id': 'c', 'sp': 'z'}])); self.r.commit('date batch')
+        self.r.checkout('feature'); self.assertNotEqual(self.r.merge_main().returncode, 0)
+        out = self.r.sync(); self.assertEqual(out.returncode, 0, out.stdout + out.stderr)
+        e = self.r.get('data/places/p.json'); self.assertEqual([x['title'] for x in e['sources']], ['Wikipedia: P', 'GBIF']); self.assertEqual(e['sources'][1]['at'], '2026-12-22'); self.assertEqual(e['imgwiki'], 'P State Park')
+
     def test_two_branches_add_prey_to_the_same_consumer(self):
         f = 'data/diets/wo/wolf.json'
         self.start({f: {'sid': 'wolf', 'prey': {'deer': {'ev': ['g'], 'k': 'e'}}}})

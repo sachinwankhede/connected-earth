@@ -28,6 +28,8 @@ def merge_place(path):
     for k in dict.fromkeys(list(mine) + list(theirs)):
         m, b, t = mine.get(k, GONE), base.get(k, GONE), theirs.get(k, GONE)   # GONE: the key is absent on that side (a promotion drops "stage")
         if k in GRAPH: v = m if rebuilt else t
+        elif k == 'sources' and m != b and t != b and m != t and isinstance(m, list) and isinstance(t, list):   # both sides changed the source list (a finder run adds the place's own article, a date batch stamps read days): main's entries, plus the branch's entries main does not have by title, first (the date batch of 22 Dec lost Steamboat Rock's article this way)
+            have = {x.get('title') for x in t if isinstance(x, dict)}; v = [x for x in m if not isinstance(x, dict) or x.get('title') not in have] + list(t)
         else: v = t if m == b else m if t == b else t
         if v is not GONE: out[k] = v
     json.dump(out, open(path, 'w'), ensure_ascii=False); git('add', path); return True
