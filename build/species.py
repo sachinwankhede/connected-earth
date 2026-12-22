@@ -109,8 +109,9 @@ def join(eco, tab):
     eco['nodes'] = out
     return eco
 
-def load(path):
-    return join(json.load(open(path)), table())
+def load(path, tab=None):
+    """A place file joined with the species table. `tab`: a table the caller already read; a loop over places passes one, because table() reads every species row file (#2012)."""
+    return join(json.load(open(path)), table() if tab is None else tab)
 
 def files():
     d = 'data/places'
