@@ -22,9 +22,13 @@ def pick(spec):
         if not i.startswith(pre) or i in done or not os.path.exists(p) or json.load(open(p)).get('story'): continue
         out.append(i)
     return out
-if __name__ == '__main__':
-    ids = pick(sys.argv[1]); print('places:', ' '.join(ids), flush=True)
-    open(os.path.join(ROOT, 'research.ids'), 'w').write(' '.join(ids))
+def main(spec, root=ROOT, do=None):
+    """Research the places `spec` names. With nothing to research (every place already has its file) it still makes the empty `research/` folder and `research.ids`, so the workflow's save step has something to copy (21 Dec: the hourly run failed there)."""
+    ids = pick(spec) if do is None else do; print('places:', ' '.join(ids), flush=True)
+    os.makedirs(os.path.join(root, 'research'), exist_ok=True); open(os.path.join(root, 'research.ids'), 'w').write(' '.join(ids))
     for i in ids:
         try: research.main(i)
         except SystemExit as e: print('skipped', i, e)
+    return ids
+
+if __name__ == '__main__': main(sys.argv[1])
