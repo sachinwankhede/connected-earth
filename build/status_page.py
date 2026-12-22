@@ -51,7 +51,7 @@ def identity(root, rows):
     if not os.path.exists(path): return None
     d = json.load(open(path, encoding='utf-8')); R = d.get('rows') or {}; ranks = d.get('ranks') or {}; by = {r['id']: r for r in rows}
     import species
-    full = {r['sid']: r for r in species.table(root).values() if r.get('sid')}
+    full = {r['sid']: r for r in _table(root).values() if r.get('sid')}
     cl = collections.defaultdict(list)
     for k, v in R.items():
         if v[0]: cl[v[0]].append(k)
@@ -72,7 +72,7 @@ def source_counts(root):
     d = os.path.join(root, 'data', 'places'); n = dated = parks = summ = 0
     for f in sorted(os.listdir(d)):
         if not f.endswith('.json') or f in data_audit.SKIP: continue
-        try: e = species.load(os.path.join(d, f))
+        try: e = _load(root, os.path.join(d, f))
         except Exception: continue
         if not isinstance(e, dict) or 'nodes' not in e or e.get('stage') == 'pilot': continue
         n += 1
@@ -86,12 +86,12 @@ def fixfirst(root, S, rows, nodes=None):
     """Two lists, kept apart (owner, 24 Nov, #1061): `problems` is data that is wrong or unneeded (fix first: correct or delete) and `missing` is data not there yet (add after). Counts are read from the checkout (place files, data/audit/strictrows.json, the audit rows, build/data_status.py), so they are as fresh as the deploy. Each line names its item."""
     import species, data_status, place_inputs as _pin
     # A pilot row that no place uses is not bad data (owner, 12 Dec): it is left out of every count below and of the flag totals.
-    _pil = {k for k, r in species.table(root).items() if r.get('stage') == 'pilot'}; hide = {r['id'] for r in rows if r['id'] in _pil and not r['nodes']}
+    _pil = {k for k, r in _table(root).items() if r.get('stage') == 'pilot'}; hide = {r['id'] for r in rows if r['id'] in _pil and not r['nodes']}
     rows = [r for r in rows if r['id'] not in hide]
     d = os.path.join(root, 'data', 'places'); no_env = 0; places = 0; stage_of = {}; no_env_s = {'main': 0, 'pilot': 0}; story_of = {}
     for f in sorted(os.listdir(d)):
         if not f.endswith('.json') or f in data_audit.SKIP: continue
-        try: e = species.load(os.path.join(d, f))
+        try: e = _load(root, os.path.join(d, f))
         except Exception: continue
         if not isinstance(e, dict) or 'nodes' not in e: continue
         places += 1; stage_of[f[:-5]] = e.get('stage'); cats = {n.get('cat') for n in e['nodes']}
@@ -103,7 +103,7 @@ def fixfirst(root, S, rows, nodes=None):
     def ex(flag): return ', '.join('%s (%s)' % (r['name'], r['id']) for r in [r for r in rows if r[flag]][:2])
     fl = {k: sum(r[k] for r in rows) for k in S['row_flags']}; ds = {r['dataset']: r for r in data_status.rows(root)}
     import identitycheck   # offline: reads data/audit/identity.json, so the count is as old as that file (refresh it with the data-identity job)
-    try: wrongrank = identitycheck.mismatches({r['sid']: r for r in species.table(root).values() if r.get('sid')}, json.load(open(os.path.join(root, 'data', 'audit', 'identity.json'), encoding='utf-8')))
+    try: wrongrank = identitycheck.mismatches({r['sid']: r for r in _table(root).values() if r.get('sid')}, json.load(open(os.path.join(root, 'data', 'audit', 'identity.json'), encoding='utf-8')))
     except (OSError, ValueError): wrongrank = {}
     wrongrank = {k: v for k, v in wrongrank.items() if k not in hide}
     import node_photos
@@ -159,7 +159,7 @@ def fixfirst(root, S, rows, nodes=None):
     import outline_records, node_photos
     ow = outline_records.OutlineRecords(root); npics = node_photos.NodePhotos(root).pics
     ps = {st: [i for i, x in stage_of.items() if (x == 'pilot') == (st == 'pilot')] for st in ('main', 'pilot')}
-    concept_ids = {'main': set(), 'pilot': set()}; _tab = species.table(root)
+    concept_ids = {'main': set(), 'pilot': set()}; _tab = _table(root)
     for i, x in stage_of.items():
         try: eco = json.load(open(os.path.join(d, i + '.json'), encoding='utf-8'))
         except (OSError, ValueError): continue
@@ -180,8 +180,8 @@ def fixfirst(root, S, rows, nodes=None):
     for k, what in (('species', 'species'), ('plants', 'plants'), ('links', 'eating links'), ('photo', 'a picture')):
         if pm[k]: missing.append({'what': 'Places short of %s for main' % what, 'count': pm[k], 'have': '%d of %d pilot places have enough' % (pm['pilot'] - pm[k], pm['pilot']), 'done': pm['pilot'] - pm[k], 'total': pm['pilot'], 'fix': 'regenerate adds what has a sourced link and moves a place to main when it has everything', 'item': '#1443', 'who': 'job', 'stage': 'pilot'})
     for r in missing: r.setdefault('stage', 'main')   # the dashboard shows main and pilot apart (owner 12 Dec): an item is about one stage
-    import species_photos as _sph; _pics = _sph.SpeciesPhotos(root).pics; _pt = [k for k, r in species.table(root).items() if r.get('stage') == 'pilot' and r.get('sk', 'taxon') in ('taxon', 'group')]; pilot_nopic = sum(1 for k in _pt if k not in _pics)   # pilot rows need no picture (owner, 12 Dec)
-    kinds = collections.Counter(r.get('sk') for r in species.table(root).values() if r.get('stage') != 'pilot')   # main only: the pilot rows are counted in the pilot section (owner, 12 Dec)
+    import species_photos as _sph; _pics = _sph.SpeciesPhotos(root).pics; _pt = [k for k, r in _table(root).items() if r.get('stage') == 'pilot' and r.get('sk', 'taxon') in ('taxon', 'group')]; pilot_nopic = sum(1 for k in _pt if k not in _pics)   # pilot rows need no picture (owner, 12 Dec)
+    kinds = collections.Counter(r.get('sk') for r in _table(root).values() if r.get('stage') != 'pilot')   # main only: the pilot rows are counted in the pilot section (owner, 12 Dec)
     main_nodes = sum(1 for n in (nodes or []) if stage_of.get(n['place']) != 'pilot')
     stats = [{'label': 'Species rows', 'value': kinds.get('taxon', 0)}, {'label': 'Group rows', 'value': kinds.get('group', 0)}, {'label': 'Other rows (soil, sun, water...)', 'value': sum(1 for r in _tab.values() if r.get('sk') == 'resource' and r.get('stage') != 'pilot' and node_photos.node_id(r.get('wiki') or '') in concept_ids['main'])}, {'label': 'Place nodes', 'value': main_nodes}, {'label': 'Places', 'value': pm['main']}, {'label': 'Places in pilot', 'value': pm['pilot']}, {'label': 'Places ready for main', 'value': pm['ready'], 'of': pm['pilot']}, {'label': 'Accepted by design (checked and left as they are)', 'value': len(accepted_list(root, rows)), 'note': 'each has a reason; listed in the working detail'}]
     stats += [{'label': k, 'value': ds[k]['have'], 'of': ds[k]['items']} for k in ('Place pictures', 'Species and group pictures') if k in ds]
@@ -229,7 +229,7 @@ def fixfirst(root, S, rows, nodes=None):
         stats += [{'label': 'Journeys', 'value': len(_jr), 'stage': 'main', 'group': 'Journeys'}, {'label': 'Journey stops', 'value': sum(len(j.get('stops') or []) for j in _jr), 'note': '%.1f per journey' % (sum(len(j.get('stops') or []) for j in _jr) / len(_jr)), 'stage': 'main', 'group': 'Journeys'}, {'label': 'Journeys with a source', 'value': sum(1 for j in _jr if j.get('sources')), 'of': len(_jr), 'stage': 'main', 'group': 'Journeys'}]
     # Progress (owner, 13 Dec): genus-level rows placed in main places (#1599), and the pilot rows that already meet every main rule (rows.main_problems, #1600)
     import json as _j
-    import species as _spc; _tax = _spc.taxonomy(root)
+    import species as _spc; _tax = _spc.taxonomy_of(_table(root))
     _used = set(); _listed = set()
     for pid, e in _pin.places(root):
         if e.get('stage') != 'pilot': _used.update(_pin.species_of(e, _tab)); _listed.update(n.get('sp') for n in e.get('nodes') or [] if isinstance(n, dict))
@@ -265,7 +265,7 @@ def fixfirst(root, S, rows, nodes=None):
 def pilot_missing(root):
     """What the pilot places still lack for main (owner 9 Dec: "we should know what is missing for pilot places"): {'pilot': n, 'main': n, 'species': n, 'plants': n, 'links': n, 'photo': n, 'ready': n}, a place counted once per thing it lacks and in `ready` when it lacks none. The floors are lib/admission.py's `missing`, as the gate and `regenerate` use them; the photo is the list of photos/places/places.json."""
     import admission, species
-    tab = species.table(root); full = os.path.join(root, 'data', 'places'); c = dict(pilot=0, main=0, species=0, plants=0, links=0, photo=0, ready=0)
+    tab = _table(root); full = os.path.join(root, 'data', 'places'); c = dict(pilot=0, main=0, species=0, plants=0, links=0, photo=0, ready=0)
     import place_pics
     man = place_pics.load(root)['pics']   # one record file per place (#2020), or the old combined list
     for f in sorted(os.listdir(full)):
@@ -286,7 +286,7 @@ def pilot_missing(root):
 def place_rule_counts(root):
     """How many places break each place rule of docs/PROMOTION.md (owner 6 Dec 2026: the rules apply to every place, pilot included): {'places': n, 'pilot': n, 'unsourced': n, 'floors': n, 'any': n, 'no_outline': n}, counted with lib/admission.py as the gate does."""
     import admission, species
-    tab = species.table(root); full = os.path.join(root, 'data', 'places'); c = dict(places=0, pilot=0, unsourced=0, floors=0, any=0, no_outline=0)
+    tab = _table(root); full = os.path.join(root, 'data', 'places'); c = dict(places=0, pilot=0, unsourced=0, floors=0, any=0, no_outline=0)
     for f in sorted(os.listdir(full)):
         if not f.endswith('.json'): continue
         try: e = json.load(open(os.path.join(full, f), encoding='utf-8'))
@@ -305,7 +305,7 @@ def place_rule_counts(root):
 def rules(root):
     """Each data rule about a master-list row, where it is checked (the writer behind data-addspecies, data-updatespecies, data-deletespecies; the gate; the weekly audit) and how many rows break it now. Counts are the gate's own (build/validate_data.py)."""
     import validate_data as v, species
-    sp = species.table(root)
+    sp = _table(root)
     def n(errs): return len(errs)
     shared = v.page_errors(root, sp); unused = v.unused_row_errors(root, sp); waiting = v.unused_rows(root, sp)[1]
     W = 'add, update'
@@ -337,9 +337,22 @@ def sources():
     with open(os.path.join(ROOT, 'lib', 'allowed_sources.json'), encoding='utf-8') as h: d = json.load(h)
     return [{'source': k, 'use': v.get('used_for', ''), 'licences': ', '.join(v.get('allowed_licences') or [])} for k, v in d['sources'].items()]
 
+_TABLE = {}
+def _table(root):
+    """The species table, read from disk once per root (#2012): it is 5,600 row files and this page asked for it eleven times. payload() starts afresh."""
+    import species
+    if root not in _TABLE: _TABLE[root] = species.table(root)
+    return _TABLE[root]
+
+def _load(root, path):
+    """A place joined with the species table: species.load reads the whole table for every place (1,549 times, #2012), this uses the one read."""
+    import species
+    with open(path, encoding='utf-8') as h: return species.join(json.load(h), _table(root))
+
 def payload(root=ROOT):
+    _TABLE.clear()
     nodes, rows, dups, S = data_audit.audit(root)
-    import species as _s; _pl = {k for k, r in _s.table(root).items() if r.get('stage') == 'pilot'}
+    import species as _s; _pl = {k for k, r in _table(root).items() if r.get('stage') == 'pilot'}
     main_rows = [r for r in rows if r['id'] not in _pl]   # the audit tables below describe main only; pilot rows are counted in the pilot section (owner, 12 Dec)
     _st = {}
     for f in os.listdir(os.path.join(root, 'data', 'places')):
