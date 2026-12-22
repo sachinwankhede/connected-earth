@@ -1,0 +1,22 @@
+{
+ "story": "Columbia National Wildlife Refuge lies in the middle of the Drumheller Channeled Scablands of central Washington. The refuge features a scenic mixture of rugged cliffs, canyons, lakes, and sagebrush grasslands. Mammals such as raccoons, mink, badger, elk, coyote, skunk, Canadian lynx, deer, bobcat, beaver, porcupine, river otter, muskrat, and cougar inhabit the area.",
+ "matters": "The favorable mixture of lakes and surrounding irrigated croplands, combined with mild winters and refuge protection, attracts large numbers of migrating and wintering mallard ducks, Canada geese, and swans. The wildlife is supported by water routed from the Grand Coulee Dam as part of the Columbia Basin Project.",
+ "id": "uscolumbianationalwildli",
+ "name": "Columbia National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3474,
+  "candidatesTokenCount": 155,
+  "totalTokenCount": 3629,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3474
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T11:37:49+00:00",
+ "rejected": "matters has 48 words (limit 40)"
+}

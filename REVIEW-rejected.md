@@ -474,6 +474,24 @@ Story: San Angelo State Park is a state park in Tom Green County, Texas, United 
 
 Why: The park is managed by the Texas Parks and Wildlife Department and features historical land where Native Americans had lived for 18,000 years starting with Paleo-Indian hunters of giant ice age mammals.
 
+## Bitter Lake National Wildlife Refuge (`usbitterlakenationalwild`) - matters has 41 words (limit 40)
+
+Story: Bitter Lake National Wildlife Refuge is located in central Chaves County, New Mexico, United States, a few miles northeast of the city of Roswell. Established in 1937, it is home to at least 350 species of birds and over 90 species of dragonflies and damselflies.
+
+Why: Where the Chihuahuan Desert meets the Southern Plains, Bitter Lake is one of the most biologically significant wetland areas of the Pecos River basin. The Bitter Lake Group of lake and wetlands was listed as a National Natural Landmark in 1980.
+
+## Black Hills National Forest (`usblackhillsnationalfore`) - story has 73 words (limit 60)
+
+Story: Black Hills National Forest is located in southwestern South Dakota and northeastern Wyoming, United States, covering an area of over 1.25 million acres. Created as a forest reserve in 1897, the forest encompasses three distinct mountain ranges and features Black Elk Peak, the highest peak east of the Rocky Mountains in the United States. It is predominantly ponderosa pine and provides habitat for elk, mule deer, pronghorn, white-tailed deer, and numerous bird species.
+
+Why: The forest includes Black Elk Wilderness and is surrounded by separate areas administered by the National Park Service such as Jewel Cave National Monument, Mount Rushmore National Memorial, and Wind Cave National Park.
+
+## Columbia National Wildlife Refuge (`uscolumbianationalwildli`) - matters has 48 words (limit 40)
+
+Story: Columbia National Wildlife Refuge lies in the middle of the Drumheller Channeled Scablands of central Washington. The refuge features a scenic mixture of rugged cliffs, canyons, lakes, and sagebrush grasslands. Mammals such as raccoons, mink, badger, elk, coyote, skunk, Canadian lynx, deer, bobcat, beaver, porcupine, river otter, muskrat, and cougar inhabit the area.
+
+Why: The favorable mixture of lakes and surrounding irrigated croplands, combined with mild winters and refuge protection, attracts large numbers of migrating and wintering mallard ducks, Canada geese, and swans. The wildlife is supported by water routed from the Grand Coulee Dam as part of the Columbia Basin Project.
+
 ## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`) - story has 70 words (limit 60)
 
 Story: Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in southernmost Haida Gwaii, 130 kilometres off the mainland of British Columbia, Canada. It protects an archipelago of 138 islands, with close to 90% of the land being forested. The area ranges from deep fjords to rugged mountains and is cooperatively managed by the Council of the Haida Nation and the Government of Canada.

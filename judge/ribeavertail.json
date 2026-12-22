@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Beavertail State Park is a public recreation area encompassing 153 acres at the southern end of Conanicut Island in Narragansett Bay, Rhode Island. The state created the state park in 1980 after the site was declared federal surplus land.",
+ "matters": "The state park features a scenic shoreline that offers hiking, picnicking, and saltwater fishing, and seasonal nature programs are offered.",
+ "id": "ribeavertail",
+ "name": "Beavertail State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3377,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3422,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3377
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T11:49:08+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Ohiopyle State Park is a Pennsylvania state park situated on 20,500 acres between Chestnut Ridge and Laurel Hill in Fayette County, United States. The focal point is the more than 14 miles of the Youghiogheny River gorge that passes through the park. Opened to the public in 1965, it features several waterfalls.",
+ "matters": "The park lies in the Appalachian mixed mesophytic forests ecoregion. It contains Ferncliff Peninsula, which is a 100-acre peninsula in the Youghiogheny River.",
+ "id": "paohiopyle",
+ "name": "Ohiopyle State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4273,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 4318,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4273
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T11:43:06+00:00"
+}

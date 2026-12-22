@@ -1,0 +1,21 @@
+{
+ "story": "Bowdoin National Wildlife Refuge covers 15,551 acres in the north-central region of Montana. Seasonal floods from spring snow melt created excellent habitat for migratory and nesting waterfowl as well as raptors such as the bald eagle and peregrine falcon.",
+ "matters": "Lake Bowdoin is on both the Central and Pacific Flyways used by migratory birds and was well known by locals and naturalists as having the largest numbers of migratory birds in Montana.",
+ "id": "usbowdoinnationalwildlif",
+ "name": "Bowdoin National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3228,
+  "candidatesTokenCount": 100,
+  "totalTokenCount": 3328,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3228
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T11:28:06+00:00"
+}

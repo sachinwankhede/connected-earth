@@ -1,0 +1,21 @@
+{
+ "story": "The Chautauqua National Wildlife Refuge is located on the Illinois River in Mason County northeast of Havana, Illinois. It consists of 4,388 acres of Illinois River bottomland, nearly all of it wetland. In the winter of 2005 to 06, a nesting pair of bald eagles was observed in the refuge.",
+ "matters": "The federal government acquired the parcel and began to manage it for wildlife refuge and flood control purposes. Continued agricultural runoff and siltation of the Illinois River have made much of Chautauqua Lake shallower.",
+ "id": "uschautauquanationalwild",
+ "name": "Chautauqua National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4024,
+  "candidatesTokenCount": 127,
+  "totalTokenCount": 4151,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4024
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T11:35:22+00:00"
+}

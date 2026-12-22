@@ -1,0 +1,22 @@
+{
+ "story": "Black Hills National Forest is located in southwestern South Dakota and northeastern Wyoming, United States, covering an area of over 1.25 million acres. Created as a forest reserve in 1897, the forest encompasses three distinct mountain ranges and features Black Elk Peak, the highest peak east of the Rocky Mountains in the United States. It is predominantly ponderosa pine and provides habitat for elk, mule deer, pronghorn, white-tailed deer, and numerous bird species.",
+ "matters": "The forest includes Black Elk Wilderness and is surrounded by separate areas administered by the National Park Service such as Jewel Cave National Monument, Mount Rushmore National Memorial, and Wind Cave National Park.",
+ "id": "usblackhillsnationalfore",
+ "name": "Black Hills National Forest",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4023,
+  "candidatesTokenCount": 149,
+  "totalTokenCount": 4172,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4023
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T11:26:46+00:00",
+ "rejected": "story has 73 words (limit 60)"
+}

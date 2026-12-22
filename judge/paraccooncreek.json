@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Raccoon Creek State Park is a 7,572-acre Pennsylvania state park on Raccoon Creek in Beaver County, Pennsylvania in the United States. Established in the 1930s, it is one of the largest state parks in Pennsylvania and includes large tracts of undeveloped land alongside a 314-acre Wildflower Reserve.",
+ "matters": "The park lies within the Appalachian mixed mesophytic forests ecoregion. Its Wildflower Reserve contains one of the most diverse stands of wildflowers in western Pennsylvania, with over 700 species of plants identified.",
+ "id": "paraccooncreek",
+ "name": "Raccoon Creek State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3758,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3803,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3758
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T11:46:39+00:00"
+}

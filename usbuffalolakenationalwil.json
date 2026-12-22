@@ -1,0 +1,21 @@
+{
+ "story": "Buffalo Lake National Wildlife Refuge is a protected area in Randall County in the Texas Panhandle. It covers 7,664 acres of shortgrass prairies, marshes, woodlands, and canyon walls. The area forms a home for migratory and year-round wildlife.",
+ "matters": "The refuge forms a habitat for black-tailed prairie dogs and burrowing owls. Its shallow lake provides key roosting habitat for migrating birds.",
+ "id": "usbuffalolakenationalwil",
+ "name": "Buffalo Lake National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2759,
+  "candidatesTokenCount": 91,
+  "totalTokenCount": 2850,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2759
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T11:29:14+00:00"
+}

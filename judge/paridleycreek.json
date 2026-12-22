@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Ridley Creek State Park is a 2,606-acre Pennsylvania state park in Delaware County, Pennsylvania in the United States. Ridley Creek passes through the park, which offers hiking, biking, fishing, and picnicking within preserved old-growth forest.",
+ "matters": "In 2024, Ridley Creek State Park was added to the National Old-Growth Forest Network as Pennsylvania's 32nd such woodland added to the registry.",
+ "id": "paridleycreek",
+ "name": "Ridley Creek State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2594,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2639,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2594
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T11:48:21+00:00"
+}

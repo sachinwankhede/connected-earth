@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate to the source material and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Moraine State Park is a Pennsylvania state park located in Butler County, Pennsylvania. Covering 16,725 acres, the park is named for the glacial moraines that cover its land. It includes Lake Arthur, a man-made lake formed by impounding Muddy Creek.",
+ "matters": "Moraine State Park is part of the Appalachian mixed mesophytic forests ecoregion. The park provides protected space for a rich natural history of moraines and supports local wildlife.",
+ "id": "pamoraine",
+ "name": "Moraine State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4371,
+  "candidatesTokenCount": 41,
+  "totalTokenCount": 4412,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4371
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T11:42:14+00:00"
+}

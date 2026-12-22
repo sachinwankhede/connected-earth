@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source document and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Laurel Ridge State Park is a 13,625-acre Pennsylvania state park with parcels in Cambria, Fayette, Somerset, and Westmoreland counties in the United States. Approved on July 10, 1967, the park lies on top of the Laurel Hill geologic formation.",
+ "matters": "The park lies within the Appalachian mixed mesophytic forests ecoregion. Much of the 70-mile Laurel Highlands Hiking Trail travels through it.",
+ "id": "palaurelridge",
+ "name": "Laurel Ridge State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2233,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2279,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2233
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T11:41:34+00:00"
+}

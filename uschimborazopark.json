@@ -1,0 +1,21 @@
+{
+ "story": "Chimborazo Park is a park and historic land site in Richmond, Virginia, United States. Created in 1874, the park was the site of Chimborazo Hospital, one of the world's largest military hospitals. The site is now owned by the National Park Service and is used as a visitor center for Richmond National Battlefield Park.",
+ "matters": "The site is owned by the National Park Service and serves as a visitor center for Richmond National Battlefield Park, helping preserve the history of the area.",
+ "id": "uschimborazopark",
+ "name": "Chimborazo Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 5357,
+  "candidatesTokenCount": 110,
+  "totalTokenCount": 5467,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5357
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T11:36:28+00:00"
+}

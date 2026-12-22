@@ -1,0 +1,21 @@
+{
+ "story": "The Cherokee National Forest is located in the U.S. states of Tennessee and North Carolina. Created on June 14, 1920, it covers an estimated area of 655,598 acres. The forest is home to mammalian species such as black bear, raccoon, coyote, skunk, opossum, beaver, bobcat, chipmunk, river otter, woodchuck, and white-tailed deer.",
+ "matters": "The forest is part of the National Wilderness Preservation System through eleven official wilderness areas. It contains notable sites including the Appalachian Trail and supports diverse recreation and wildlife.",
+ "id": "uscherokeenationalforest",
+ "name": "Cherokee National Forest",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3584,
+  "candidatesTokenCount": 131,
+  "totalTokenCount": 3715,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3584
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T11:35:54+00:00"
+}

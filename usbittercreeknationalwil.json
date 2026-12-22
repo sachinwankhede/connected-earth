@@ -1,0 +1,21 @@
+{
+ "story": "The Bitter Creek National Wildlife Refuge is located in the foothills of the southwestern San Joaquin Valley in Kern County, California, and was established in 1985. It features steep canyons formed by the San Andreas Fault Rift Zone and provides essential habitat for the California condor.",
+ "matters": "The refuge is a major location used by California condors for feeding and roosting, and it plays an integral part in condor monitoring, trapping, health examinations, and release management activities.",
+ "id": "usbittercreeknationalwil",
+ "name": "Bitter Creek National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3573,
+  "candidatesTokenCount": 109,
+  "totalTokenCount": 3682,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3573
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T11:25:42+00:00"
+}

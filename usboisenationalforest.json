@@ -1,0 +1,21 @@
+{
+ "story": "Boise National Forest covers 2,203,703 acres of the U.S. state of Idaho. Created on July 1, 1908, it is managed by the U.S. Forest Service as five units. The forest features mountain ranges, streams, rivers, and lakes.",
+ "matters": "Boise National Forest contains 75 percent of the known populations of Sacajawea's bitterroot, a flowering plant endemic to Idaho.",
+ "id": "usboisenationalforest",
+ "name": "Boise National Forest",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4869,
+  "candidatesTokenCount": 112,
+  "totalTokenCount": 4981,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4869
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T11:27:34+00:00"
+}

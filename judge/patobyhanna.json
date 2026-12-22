@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a neutral, appropriate tone for a general audience.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Tobyhanna State Park is a Pennsylvania state park on 5,440 acres mostly in Coolbaugh Township, Monroe County, with a small portion in Dreher and Lehigh townships in Wayne County. The park includes the 170-acre Tobyhanna Lake and a portion of Tobyhanna Creek.",
+ "matters": "The park lies immediately adjacent to Gouldsboro State Park, Pennsylvania State Game Lands 312, and State Game Land 127.",
+ "id": "patobyhanna",
+ "name": "Tobyhanna State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3826,
+  "candidatesTokenCount": 49,
+  "totalTokenCount": 3875,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3826
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T11:48:37+00:00"
+}

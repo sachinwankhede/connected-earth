@@ -1,0 +1,21 @@
+{
+ "story": "Carlsbad Wildife Refuge is located in New Mexico, USA. It is home to many species including the creosote bush, black-tailed jackrabbit, coyote, and western diamondback rattlesnake.",
+ "matters": "The refuge supports a variety of interacting wildlife species, with recorded feeding links showing predators like coyotes and bobcats preying on animals such as jackrabbits and cottontails.",
+ "id": "uscarlsbadwildiferefuge",
+ "name": "Carlsbad Wildife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2572,
+  "candidatesTokenCount": 89,
+  "totalTokenCount": 2661,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2572
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T11:32:13+00:00"
+}

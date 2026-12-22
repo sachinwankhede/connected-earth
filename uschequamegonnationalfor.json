@@ -1,0 +1,21 @@
+{
+ "story": "Chequamegon National Forest is a U.S. National Forest in northern Wisconsin. Established in 1933, the area comprises three units totaling 865,825 acres. The land, trees and vegetation are part of the North Woods ecoregion.",
+ "matters": "The forest is part of the upper Great Lakes region and includes the Moquah Barrens Research Natural Area, along with officially designated wilderness areas of the National Wilderness Preservation System.",
+ "id": "uschequamegonnationalfor",
+ "name": "Chequamegon National Forest",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 5429,
+  "candidatesTokenCount": 110,
+  "totalTokenCount": 5539,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5429
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T11:35:39+00:00"
+}

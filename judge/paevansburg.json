@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Evansburg State Park covers 3,349 acres in Montgomery County, Pennsylvania in the United States. Established in 1979, the park features a variety of habitats including forests, meadows, old fields, and farmlands.",
+ "matters": "Evansburg State Park was established to protect the rural qualities of the area and to provide outdoor recreational opportunities for the people of southeastern Pennsylvania.",
+ "id": "paevansburg",
+ "name": "Evansburg State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2464,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2510,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2464
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T11:40:46+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Cape Romain National Wildlife Refuge is a National Wildlife Refuge in southeastern South Carolina near Awendaw, covering 66,287 acres. Its lands and waters include water impoundments, creeks and bays, emergent salt marsh, and barrier islands.",
+ "matters": "Established in 1932 as a haven for migratory birds, the refuge is managed for threatened and endangered species such as the loggerhead sea turtle, wood stork, and piping plover.",
+ "id": "uscaperomainnationalwild",
+ "name": "Cape Romain National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3721,
+  "candidatesTokenCount": 100,
+  "totalTokenCount": 3821,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3721
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T11:31:52+00:00"
+}

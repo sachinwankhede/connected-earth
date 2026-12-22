@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, supported by the source, and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lehigh Gorge State Park covers 4,548 acres of Pennsylvania in Luzerne and Carbon Counties. The park encompasses a gorge that stretches along the Lehigh River. The primary recreational activity at the park is white water rafting.",
+ "matters": "The history of Lehigh Gorge State Park is tied into the development of anthracite coal mining and the Canal Era. Some of the land bordering the river is Pennsylvania State Game Lands Number 141.",
+ "id": "palehighgorge",
+ "name": "Lehigh Gorge State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4511,
+  "candidatesTokenCount": 43,
+  "totalTokenCount": 4554,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4511
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T11:41:55+00:00"
+}

@@ -1,92 +1,92 @@
 # REVIEW-57.md
 
-## El Malpais National Monument (`uselmalpaisnationalmonum`)
+## Cedar Breaks National Monument (`uscedarbreaksnationalmon`)
 
-**Story** (42 words): El Malpais National Monument is located in western New Mexico, in the Southwestern United States. It became a National Monument in 1987. The park features an extremely barren and dramatic volcanic field with lava flows, cinder cones, lava tubes, and ice caves.
+**Story** (48 words): Cedar Breaks National Monument is a natural amphitheater located in Utah, USA, near Cedar City. Established in 1933, the monument stretches across 3 miles with a depth of over 2,000 feet. It features high-altitude forests, subalpine meadows, and bristlecone pines that can be more than 1600 years old.
 
-**Why it matters** (36 words): The lava flows and associated lava-tubes provide a unique and critical roosting habitat for bats. These underground structures offer stable temperatures, protection, and proximity to limited water resources, making them essential hibernacula for diverse bat species.
+**Why it matters** (32 words): The monument area forms the headwaters of Mammoth Creek, a tributary of the Sevier River. It covers the west side of the Markagunt Plateau, sharing geological connections with nearby Zion National Park.
 
-## Florissant Fossil Beds National Monument (`usflorissantfossilbedsna`)
+## Charles M. Russell National Wildlife Refuge (`uscharlesmrussellnationa`)
 
-**Story** (42 words): Florissant Fossil Beds National Monument is located in Colorado, USA. Established in 1969, the monument preserves a 34 million year old Eocene lake environment. It features an estimated 30 preserved redwood stumps that are among the largest petrified stumps in the world.
+**Story** (47 words): The Charles M. Russell National Wildlife Refuge is a National Wildlife Refuge in Montana on the Missouri River. It is 915,814 acres in size and surrounds Fort Peck Reservoir. Created in 1936, the refuge is managed as a single unit with the UL Bend National Wildlife Refuge.
 
-**Why it matters** (24 words): The site matters because it protects paper shales holding exceptionally preserved insect and plant fossils, offering a detailed record of ancient geology and history.
+**Why it matters** (25 words): The primary purpose of the range was the preservation of wildlife, and the refuge is rich in readily exposed and recovered fossilized plants and animals.
 
-## Fort Pulaski National Monument (`usfortpulaskinationalmon`)
+## Chattahoochee National Forest (`uschattahoocheenationalf`)
 
-**Story** (43 words): Fort Pulaski National Monument is located on Cockspur Island between Savannah and Tybee Island, Georgia. President Calvin Coolidge declared Fort Pulaski a National Monument on October 15, 1924, and the site includes most of Cockspur Island and all of the adjacent McQueens Island.
+**Story** (37 words): The Chattahoochee National Forest covers 751,069 acres in northern Georgia, stretching across the North Georgia Mountains. It was established after land was purchased in 1911 and is home to the blue glow of the Blue ghost firefly.
 
-**Why it matters** (31 words): The national monument preserves Fort Pulaski, where the Union Army successfully tested rifled cannons in 1862, rendering brick fortifications obsolete. It was also made a final destination on the Underground Railroad.
+**Why it matters** (20 words): The area is one of the select wilderness regions chosen for the future reintroduction of the critically endangered red wolf.
 
-## Fredericksburg and Spot. National Military Park (`usfredericksburgandspotn`)
+## Chattahoochee River National Recreation Area (`uschattahoocheerivernati`)
 
-**Story** (30 words): Fredericksburg and Spot. National Military Park is a forest located in Virginia, USA. It is home to plants and animals such as mountain laurel, white oak, and the northern cardinal.
+**Story** (47 words): Chattahoochee River National Recreation Area preserves a series of sites between Atlanta and Lake Sidney Lanier along the Chattahoochee River in Georgia, U.S. Established on August 15, 1978, by President Jimmy Carter, the 48-mile stretch of the river affords public recreation opportunities and access to historic sites.
 
-**Why it matters** (20 words): The park protects a forest ecosystem that supports various plant and animal species on the official checklist for the park.
+**Why it matters** (26 words): The Chattahoochee River is one of Georgia's premier trout streams and was designated as the Chattahoochee River Water Trail to increase access to water-based outdoor recreation.
 
-## Gateway National Recreation Area (`usgatewaynationalrecreat`)
+## Chautauqua National Wildlife Refuge (`uschautauquanationalwild`)
 
-**Story** (41 words): Gateway National Recreation Area is a 26,607-acre national recreation area located in New York City and Monmouth County, New Jersey. Created in 1972, it provides recreational opportunities like ocean swimming, bird watching, boating, hiking, and camping in a dense urban environment.
+**Story** (50 words): The Chautauqua National Wildlife Refuge is located on the Illinois River in Mason County northeast of Havana, Illinois. It consists of 4,388 acres of Illinois River bottomland, nearly all of it wetland. In the winter of 2005 to 06, a nesting pair of bald eagles was observed in the refuge.
 
-**Why it matters** (34 words): It preserves and protects scarce or unique natural, cultural, and recreational resources, representing some of the last remnants of the original shoreline. It also serves as a nesting area for the threatened piping plover.
+**Why it matters** (34 words): The federal government acquired the parcel and began to manage it for wildlife refuge and flood control purposes. Continued agricultural runoff and siltation of the Illinois River have made much of Chautauqua Lake shallower.
 
-## George Washington Memorial Parkway (`usgeorgewashingtonmemori`)
+## Chequamegon National Forest (`uschequamegonnationalfor`)
 
-**Story** (28 words): The George Washington Memorial Parkway is a forest spanning the District of Columbia, Maryland, and Virginia, United States. It runs along the south bank of the Potomac River.
+**Story** (34 words): Chequamegon National Forest is a U.S. National Forest in northern Wisconsin. Established in 1933, the area comprises three units totaling 865,825 acres. The land, trees and vegetation are part of the North Woods ecoregion.
 
-**Why it matters** (16 words): The parkway provides protection for the Potomac Palisades and connects various historic sites and natural areas.
+**Why it matters** (30 words): The forest is part of the upper Great Lakes region and includes the Moquah Barrens Research Natural Area, along with officially designated wilderness areas of the National Wilderness Preservation System.
 
-## Gulf Islands National Seashore (`usgulfislandsnationalsea`)
+## Cherokee National Forest (`uscherokeenationalforest`)
 
-**Story** (41 words): Gulf Islands National Seashore preserves natural and historic resources along the Gulf of Mexico barrier islands of Florida, Alabama, and Mississippi. Authorized on January 8, 1971, the seashore features sparkling white quartz sand beaches, nature trails, wildlife sanctuaries, and historic fortifications.
+**Story** (52 words): The Cherokee National Forest is located in the U.S. states of Tennessee and North Carolina. Created on June 14, 1920, it covers an estimated area of 655,598 acres. The forest is home to mammalian species such as black bear, raccoon, coyote, skunk, opossum, beaver, bobcat, chipmunk, river otter, woodchuck, and white-tailed deer.
 
-**Why it matters** (28 words): The protected regions include mainland areas and parts of seven islands, offering special protection to parts of Petit Bois Island and Horn Island within the Gulf Islands Wilderness.
+**Why it matters** (29 words): The forest is part of the National Wilderness Preservation System through eleven official wilderness areas. It contains notable sites including the Appalachian Trail and supports diverse recreation and wildlife.
 
-## Hagerman Fossil Beds National Monument (`ushagermanfossilbedsnati`)
+## Chickasaw National Recreation Area (`uschickasawnationalrecre`)
 
-**Story** (47 words): Hagerman Fossil Beds National Monument is a 4,351-acre Pliocene-age site located in Idaho, USA, near Hagerman. It is internationally significant for protecting one of the richest known fossil deposits from the Blancan North American Land Mammal Age, including the largest known concentration of the fossil Hagerman horse.
+**Story** (40 words): Chickasaw National Recreation Area is located in south-central Oklahoma in the foothills of the Arbuckle Mountains near Sulphur in Murray County. It covers 9,888.83 acres, with water covering 2,409 acres. The park preserves partially forested hills, springs, streams, and lakes.
 
-**Why it matters** (27 words): The monument protects fossils dating from 3.07 million to at least 4 million years ago that represent at least 200 species, such as Camelops and Lontra weiri.
+**Why it matters** (22 words): The park preserves natural fresh and mineral springs that were originally protected to prevent developers from turning them into a private resort.
 
-## John Day Fossil Beds National Monument (`usjohndayfossilbedsnatio`)
+## Chickasaw National Wildlife Refuge (`uschickasawnationalwildl`)
 
-**Story** (40 words): John Day Fossil Beds National Monument is located in east-central Oregon. It covers 13,944 acres of semi-desert shrublands, riparian zones, and colorful badlands across three separate units. The park is known for its well-preserved layers of fossil plants and mammals.
+**Story** (38 words): Chickasaw National Wildlife Refuge is a 25,006-acre National Wildlife Refuge located along the Mississippi River in West Tennessee. Established in 1985, the area is noted for a diversity of wildlife, notably white-tailed deer, wild turkey, beaver, and waterfowl.
 
-**Why it matters** (31 words): The monument preserves fossil plants and mammals that lived in the region between the late Eocene and the late Miocene. Paleontologists have been studying these important fossils since the 19th century.
+**Why it matters** (17 words): The refuge protects a diverse range of animals and habitats along the Mississippi River in West Tennessee.
 
-## Katahdin Woods and Waters National Monument (`uskatahdinwoodsandwaters`)
+## Chimborazo Park (`uschimborazopark`)
 
-**Story** (45 words): Katahdin Woods and Waters National Monument spans 87,563 acres of mountains and forestland in northern Penobscot County, Maine. President Barack Obama proclaimed the land as a national monument on August 24, 2016. Native animals found here include moose, bobcats, bald eagles, salmon, and Canada lynx.
+**Story** (54 words): Chimborazo Park is a park and historic land site in Richmond, Virginia, United States. Created in 1874, the park was the site of Chimborazo Hospital, one of the world's largest military hospitals. The site is now owned by the National Park Service and is used as a visitor center for Richmond National Battlefield Park.
 
-**Why it matters** (34 words): The monument is located on the eastern border of Maine's Baxter State Park and includes a section of the East Branch Penobscot River. The Penobscot Nation inhabited the area for more than 11,000 years.
+**Why it matters** (27 words): The site is owned by the National Park Service and serves as a visitor center for Richmond National Battlefield Park, helping preserve the history of the area.
 
-## Lake Meredith National Recreation Area (`uslakemeredithnationalre`)
+## Chiricahua National Monument (`uschiricahuanationalmonu`)
 
-**Story** (37 words): Lake Meredith National Recreation Area is located in Texas, USA, about 30 miles north of Amarillo in the Texas Panhandle. Its main attraction is 10,000-acre Lake Meredith, a reservoir created by Sanford Dam on the Canadian River.
+**Story** (44 words): Chiricahua National Park is located in the Chiricahua Mountains of southeastern Arizona. Originally established as Chiricahua National Monument on April 18, 1924, it preserves extensive hoodoos, balancing rocks, and the Faraway Ranch. Just over 85% of the park is protected as the Chiricahua Wilderness.
 
-**Why it matters** (14 words): Alibates Flint Quarries National Monument is located adjacent to Lake Meredith National Recreation Area.
+**Why it matters** (36 words): The park preserves the remains of an immense volcanic eruption that shook the region about 27 million years ago. It protects towering rock spires and balanced rocks while featuring ecosystems of meadows, forests, and rock formations.
 
-## Lake Roosevelt National Recreation Area (`uslakerooseveltnationalr`)
+## C. J. Strike Wildlife Management Area (`uscjstrikewildlifemanage`)
 
-**Story** (50 words): Lake Roosevelt National Recreation Area is located in eastern Washington state. Established in 1946, it encompasses the 130-mile long Franklin D. Roosevelt Lake between Grand Coulee Dam and Northport. The recreation area provides opportunities for fishing, swimming, canoeing, boating, hunting, camping, and visiting historic Fort Spokane and St. Paul's Mission.
+**Story** (25 words): C. J. Strike Wildlife Management Area is located in Idaho, USA. It provides a home for various animals including the pronghorn, mule deer, and coyote.
 
-**Why it matters** (32 words): The recreation area is a unit of the National Park Service and was created by a memorandum of agreement with the Spokane Tribe, Colville Indian Reservation, and United States Bureau of Reclamation.
+**Why it matters** (21 words): The area supports diverse wildlife species such as the brown-belted bumble bee and mountain cottontail, which interact within the local ecosystem.
 
-## Lava Beds National Monument (`uslavabedsnationalmonume`)
+## Coconino National Forest (`uscoconinonationalforest`)
 
-**Story** (26 words): Lava Beds National Monument is located in northeastern California. It includes more than 46,000 acres and has the largest concentration of lava tubes in North America.
+**Story** (54 words): The Coconino National Forest is a 1.856-million acre United States National Forest located in northern Arizona in the vicinity of Flagstaff. Originally established in 1898, the area was designated a U.S. National Forest on July 2, 1908. It contains diverse landscapes, including deserts, ponderosa pine forests, flatlands, mesas, alpine tundra, and ancient volcanic peaks.
 
-**Why it matters** (21 words): The monument has lava tubes and a semi-arid desert environment that support a wide diversity of plant life and native wildlife.
+**Why it matters** (32 words): The forest contains all or parts of nine designated wilderness areas, including the Kachina Peaks Wilderness, and is located in the midst of the largest contiguous ponderosa pine forest in North America.
 
-## Montezuma Castle National Monument (`usmontezumacastlenationa`)
+## Colorado National Monument (`uscoloradonationalmonume`)
 
-**Story** (37 words): Montezuma Castle National Monument protects a well-preserved cliff dwelling located in Camp Verde, Arizona. Constructed as early as 1125 AD by the Southern Sinagua people, the five-story structure sits up a limestone cliff and features stone-and-mortar masonry.
+**Story** (31 words): Colorado National Monument is a National Park Service unit near Grand Junction, Colorado, covering 20,500 acres. Sheer-walled canyons cut deep into sandstone and granite-gneiss-schist rock formations in this high desert area.
 
-**Why it matters** (32 words): The national monument encloses 860 acres near the geographic center of Arizona. It preserves important archaeological structures and houses a museum about the Native American communities with cultural connections to the site.
+**Why it matters** (24 words): The park sits on a large area of high desert in Western Colorado and hosts a wide range of wildlife, including desert bighorn sheep.
 
-## Natural Bridges National Monument (`usnaturalbridgesnational`)
+## Comanche National Grassland (`uscomanchenationalgrassl`)
 
-**Story** (40 words): Natural Bridges National Monument is located in southeast Utah, at the junction of White Canyon and Armstrong Canyon. It features three natural bridges named Kachina, Owachomo, and Sipapu, which were formed through erosion by water flowing in the stream bed.
+**Story** (25 words): Comanche National Grassland is located in southeastern Colorado, United States, and covers 463,373 acres. Established in 1960, it contains prairie grasslands, canyons, and ancient petroglyphs.
 
-**Why it matters** (38 words): The monument protects a landscape featuring unique geological formations and native plant and animal species. Much of the ground is covered in communities of cryptobiotic soil crusts that prevent soil erosion and promote the retention of soil nutrients.
+**Why it matters** (15 words): The area provides a habitat for wildlife such as pronghorn and the lesser prairie chicken.
 

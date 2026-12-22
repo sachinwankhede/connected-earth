@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-1013 accepted by the checks, 88 rejected. Nothing here is in a place file yet. Read one page at a time:
+1035 accepted by the checks, 91 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to Frank Jackson State Park
 - [REVIEW-02.md](REVIEW-02.md): Gulf State Park to Crater of Diamonds State Park
@@ -57,17 +57,18 @@
 - [REVIEW-53.md](REVIEW-53.md): Nathan Bedford Forrest State Park to Colorado Bend State Park
 - [REVIEW-54.md](REVIEW-54.md): Cooper Lake State Park - South Sulphur Unit to Sheldon Lake State Park and Environmental Learning Center
 - [REVIEW-55.md](REVIEW-55.md): South Llano River State Park to Beltrami Wildlife Management Area
-- [REVIEW-56.md](REVIEW-56.md): Bighorn Canyon National Recreation Area to Effigy Mounds National Monument
-- [REVIEW-57.md](REVIEW-57.md): El Malpais National Monument to Natural Bridges National Monument
-- [REVIEW-58.md](REVIEW-58.md): Organ Pipe Cactus National Monument to Darién National Park
-- [REVIEW-59.md](REVIEW-59.md): Gros Morne National Park to Putorana Plateau
-- [REVIEW-60.md](REVIEW-60.md): Pyrénées - Mont Perdu to Natural System of Wrangel Island Reserve
-- [REVIEW-61.md](REVIEW-61.md): Yakushima to Kibira National Park
-- [REVIEW-62.md](REVIEW-62.md): Tonlé Sap Biosphere Reserve to River Gambia National Park
-- [REVIEW-63.md](REVIEW-63.md): Kolkheti National Park to Blue and John Crow Mountains National Park
-- [REVIEW-64.md](REVIEW-64.md): Dana Biosphere Reserve to Codru Nature Reserve (Codrii)
-- [REVIEW-65.md](REVIEW-65.md): Hukaung Valley Tiger Reserve to Đerdap National Park
-- [REVIEW-66.md](REVIEW-66.md): Gola Rainforest National Park to Kaçkar Mountains National Park
-- [REVIEW-67.md](REVIEW-67.md): Repetek Biosphere Reserve to White Mountain National Forest
-- [REVIEW-68.md](REVIEW-68.md): Adirondack Park to South Luangwa National Park
-- [REVIEW-rejected.md](REVIEW-rejected.md): 88 drafts the checks refused
+- [REVIEW-56.md](REVIEW-56.md): Benton Lake National Wildlife Refuge to Carolina Sandhills National Wildlife Refuge
+- [REVIEW-57.md](REVIEW-57.md): Cedar Breaks National Monument to Comanche National Grassland
+- [REVIEW-58.md](REVIEW-58.md): Crab Orchard National Wildlife Refuge to Hagerman Fossil Beds National Monument
+- [REVIEW-59.md](REVIEW-59.md): John Day Fossil Beds National Monument to Sleeping Bear Dunes National Lakeshore
+- [REVIEW-60.md](REVIEW-60.md): Tonto National Monument to Manú National Park
+- [REVIEW-61.md](REVIEW-61.md): Monarch Butterfly Biosphere Reserve to Torres del Paine National Park
+- [REVIEW-62.md](REVIEW-62.md): Eduardo Avaroa Andean Fauna National Reserve to Exuma Cays Land and Sea Park
+- [REVIEW-63.md](REVIEW-63.md): Hautes Fagnes (High Fens) to Monte Alén National Park
+- [REVIEW-64.md](REVIEW-64.md): Dahlak Archipelago to Pic Macaya National Park
+- [REVIEW-65.md](REVIEW-65.md): Río Plátano Biosphere Reserve to Gauja National Park
+- [REVIEW-66.md](REVIEW-66.md): Al Shouf Cedar Nature Reserve to Varirata National Park and the Owen Stanley foothills
+- [REVIEW-67.md](REVIEW-67.md): Peneda-Gerês National Park to Central Suriname Nature Reserve
+- [REVIEW-68.md](REVIEW-68.md): Syrian Steppe and Palmyra to Delaware Bay and Bombay Hook
+- [REVIEW-69.md](REVIEW-69.md): Okefenokee National Wildlife Refuge to South Luangwa National Park
+- [REVIEW-rejected.md](REVIEW-rejected.md): 91 drafts the checks refused

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the park's size, history, and ecological characteristics.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Bucktail State Park Natural Area is a 16,433-acre Pennsylvania state park in Cameron and Clinton Counties in the United States. Officially designated in 1933, the park runs along Sinnemahoning Creek and the West Branch Susquehanna River and is primarily dedicated to wildlife viewing, especially elk.",
+ "matters": "The river valley serves as a natural passageway for plants and animals, acting as an ideal gathering point because valleys tend to be warmer and wetter than the surrounding mountains.",
+ "id": "pabucktail",
+ "name": "Bucktail State Park Natural Area",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4444,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 4492,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4444
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T11:39:19+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "French Creek State Park is a 7,730-acre Pennsylvania state park located in northern Chester County and southern Berks County along French Creek. It is located in the Hopewell Big Woods and features extensive forests, hiking and equestrian trails, and two lakes named Hopewell Lake and Scotts Run Lake.",
+ "matters": "The park is located in the Hopewell Big Woods and is home to second growth forests made up of a mixture of oak, maple and other mostly hardwood trees.",
+ "id": "pafrenchcreek",
+ "name": "French Creek State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4596,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 4633,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4596
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T11:41:02+00:00"
+}

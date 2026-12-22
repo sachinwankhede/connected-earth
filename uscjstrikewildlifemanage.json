@@ -1,0 +1,21 @@
+{
+ "story": "C. J. Strike Wildlife Management Area is located in Idaho, USA. It provides a home for various animals including the pronghorn, mule deer, and coyote.",
+ "matters": "The area supports diverse wildlife species such as the brown-belted bumble bee and mountain cottontail, which interact within the local ecosystem.",
+ "id": "uscjstrikewildlifemanage",
+ "name": "C. J. Strike Wildlife Management Area",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3528,
+  "candidatesTokenCount": 71,
+  "totalTokenCount": 3599,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3528
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T11:36:44+00:00"
+}

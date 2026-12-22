@@ -1,0 +1,21 @@
+{
+ "story": "The Coconino National Forest is a 1.856-million acre United States National Forest located in northern Arizona in the vicinity of Flagstaff. Originally established in 1898, the area was designated a U.S. National Forest on July 2, 1908. It contains diverse landscapes, including deserts, ponderosa pine forests, flatlands, mesas, alpine tundra, and ancient volcanic peaks.",
+ "matters": "The forest contains all or parts of nine designated wilderness areas, including the Kachina Peaks Wilderness, and is located in the midst of the largest contiguous ponderosa pine forest in North America.",
+ "id": "uscoconinonationalforest",
+ "name": "Coconino National Forest",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 5363,
+  "candidatesTokenCount": 136,
+  "totalTokenCount": 5499,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5363
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T11:37:00+00:00"
+}

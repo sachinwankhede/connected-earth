@@ -1,0 +1,21 @@
+{
+ "story": "The Cape May National Wildlife Refuge is a protected area on the Cape May Peninsula in Cape May County, New Jersey. Established in January 1989, it has grown to more than 11,000 acres in size. Located in the Middle Atlantic coastal forests ecoregion, the cape provides habitat for large numbers of migratory birds.",
+ "matters": "Cape May National Wildlife Refuge provides critical habitat to a wide variety of migratory birds and other wildlife. It is part of the National Wildlife Refuge System and managed by the United States Fish and Wildlife Service.",
+ "id": "uscapemaynationalwildlif",
+ "name": "Cape May National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4539,
+  "candidatesTokenCount": 127,
+  "totalTokenCount": 4666,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4539
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T11:29:30+00:00"
+}

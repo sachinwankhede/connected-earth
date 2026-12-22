@@ -1,0 +1,21 @@
+{
+ "story": "The Carolina Sandhills National Wildlife Refuge is a 45,348-acre national wildlife refuge located in Chesterfield County, South Carolina. Established in 1939, it consists of wind-blown Quaternary sands that are stabilized by vegetation.",
+ "matters": "The refuge is dedicated to the preservation of a portion of the Carolina Sandhills, a distinct ecosystem characterized by inland sand dunes, thin or absent topsoil, and frequent brush fires.",
+ "id": "uscarolinasandhillsnatio",
+ "name": "Carolina Sandhills National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2827,
+  "candidatesTokenCount": 104,
+  "totalTokenCount": 2931,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2827
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T11:32:30+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Buffalo Gap National Grassland is located primarily in southwestern South Dakota, United States, and is the second largest National Grassland. Its characteristics include mixed prairie and chalky badlands, and it surrounds Badlands National Park and Minuteman Missile National Historic Site.",
+ "matters": "In the Conata Basin region of the grassland, a federal reintroduction program has established a small but sustainable population of black-footed ferrets, which were previously extirpated mammals.",
+ "id": "usbuffalogapnationalgras",
+ "name": "Buffalo Gap National Grassland",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2941,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 3047,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2941
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T11:28:22+00:00"
+}

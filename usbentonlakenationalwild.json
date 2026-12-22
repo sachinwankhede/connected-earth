@@ -1,0 +1,21 @@
+{
+ "story": "Benton Lake National Wildlife Refuge is a 12,459-acre National Wildlife Refuge located in the central part of the U.S. state of Montana. It includes Benton Lake, shortgrass prairie, and seasonal wetlands on the western edge of the northern Great Plains.",
+ "matters": "During spring and fall migrations, up to 150,000 ducks, 2,500 Canada geese, 40,000 snow geese, 5,000 tundra swans, and 50,000 shorebirds use the marsh.",
+ "id": "usbentonlakenationalwild",
+ "name": "Benton Lake National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3706,
+  "candidatesTokenCount": 133,
+  "totalTokenCount": 3839,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3706
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T11:25:26+00:00"
+}

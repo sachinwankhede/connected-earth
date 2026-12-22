@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Nescopeck State Park is a Pennsylvania state park on 3,550 acres in Butler and Dennison townships, Luzerne County, Pennsylvania. Nescopeck Creek runs through the valley between Mount Yeager and Nescopeck Mountain. It is one of the newest state parks in Pennsylvania.",
+ "matters": "The park's wetlands, forests, and the banks of Nescopeck Creek provide habitat for over 160 different species of birds, 30 species of reptiles and amphibians and over 600 species of plants.",
+ "id": "panescopeck",
+ "name": "Nescopeck State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2655,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 2692,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2655
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T11:42:30+00:00"
+}
