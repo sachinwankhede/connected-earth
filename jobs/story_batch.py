@@ -6,7 +6,7 @@ What goes in the batch: the first N drafts (id order) that the judge PASSED (jud
 the judge has not read yet, and one the checks rejected stay out and are only counted and listed in the pull request body. The chosen stories are written into the place files with promote_stories.promote (the
 diff is the review: merging is the approval) and the body is written to --body: counts, the table of what is in, what the judge flagged and why, the sources and licences line, and the 10-item spot check
 (`docs/PROMOTION.md`): ten evenly spaced stories to read against their research text. Exit 3 and no change when nothing qualifies. Nothing is fetched and no model is called."""
-import os, sys, json, glob, tempfile, shutil
+import os, re, sys, json, glob, tempfile, shutil
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import promote_stories, gemini_stories
 
@@ -16,6 +16,15 @@ def load(d, sub=''):
         with open(f, encoding='utf-8') as h: x = json.load(h)
         if 'id' in x: out[x['id']] = x
     return out
+
+def research_revision(research_dir, pid):
+    """The revision number of the place's own article, as jobs/research.py wrote it into the research text (#1795), or None."""
+    for f in ((os.path.join(research_dir, 'research', pid + '.md'), os.path.join(research_dir, pid + '.md')) if research_dir else ()):
+        if os.path.exists(f):
+            m = re.search(r'Revision (\d+)\.', open(f, encoding='utf-8').read())
+            return int(m.group(1)) if m else None
+    return None
+
 
 def select(drafts_dir, data_dir, n, research_dir=None):
     """-> (chosen drafts in id order, flagged {id: record}, counts). A draft counts as passed only when the judge's pass file exists and its flag file does not.
@@ -87,7 +96,8 @@ def main():
         for d in chosen:
             try: title = json.load(open(os.path.join(data, d['id'] + '.json'), encoding='utf-8')).get('imgwiki')   # the page the story was written from (#1898)
             except (OSError, ValueError): title = None
-            pi.set_story(d['id'], d.get('model') or 'unknown', (d.get('judge') or {}).get('model') or 'unknown', title=title)
+            rev = research_revision(opt('--research', None), d['id'])
+            pi.set_story(d['id'], d.get('model') or 'unknown', (d.get('judge') or {}).get('model') or 'unknown', title=title, rev=rev)
         pi.commit()
     open(out, 'w', encoding='utf-8').write(body(chosen, flagged, c))
     print('%d stories written into %s; body in %s' % (len(done), data, out))

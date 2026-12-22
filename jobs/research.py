@@ -11,6 +11,7 @@ sys.path.insert(0, os.path.join(ROOT, 'build')); import species   # joins each n
 CAP = 40_000; WIKI_CHARS = 9_000; MAX_LINKS = 60
 OFFLINE = bool(os.environ.get('RESEARCH_OFFLINE'))
 TODAY = datetime.date.today().isoformat()
+REVS = {}   # page title -> the revision number the text was read from (#1795)
 
 def load(pid):
     p = os.path.join(ROOT, 'data', 'places', pid + '.json')
@@ -27,10 +28,10 @@ def wiki_titles(e):
 
 def wiki_text(title):
     if OFFLINE: return None, None
-    d = wm.get('https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=' + urllib.parse.quote(title))
+    d = wm.get('https://en.wikipedia.org/w/api.php?action=query&prop=extracts|revisions&rvprop=ids&explaintext=1&redirects=1&format=json&titles=' + urllib.parse.quote(title))
     pages = list(((d or {}).get('query') or {}).get('pages', {}).values())
     if not pages or not pages[0].get('extract'): return None, None
-    txt = pages[0]['extract']
+    txt = pages[0]['extract']; REVS[pages[0]['title']] = ((pages[0].get('revisions') or [{}])[0]).get('revid')
     txt = re.split(r'\n== (?:See also|References|External links|Further reading|Notes|Bibliography) ==', txt)[0]
     txt = re.sub(r'\n{3,}', '\n\n', txt).strip()
     return pages[0]['title'], txt[:WIKI_CHARS] + ('\n[...trimmed]' if len(txt) > WIKI_CHARS else '')
@@ -58,7 +59,7 @@ def build(e, pid):
     out += ['## 4. Wikipedia text']
     for t in wiki_titles(e)[:3]:
         title, txt = wiki_text(t)
-        out += ['### %s' % (title or t), 'Source: <https://en.wikipedia.org/wiki/%s> (CC BY-SA), retrieved %s.\n' % (urllib.parse.quote((title or t).replace(' ', '_')), TODAY), txt or '(not retrieved)', '']
+        out += ['### %s' % (title or t), 'Source: <https://en.wikipedia.org/wiki/%s> (CC BY-SA), retrieved %s.%s\n' % (urllib.parse.quote((title or t).replace(' ', '_')), TODAY, (' Revision %s.' % REVS[title]) if REVS.get(title) else ''), txt or '(not retrieved)', '']
     out += ['## 5. Feeding links and what GloBI records say']
     rows = []; gaps = []; n = 0
     eats = [(r[0], r[1]) for r in e['raw'] if len(r) == 2 or r[2] == 's']
