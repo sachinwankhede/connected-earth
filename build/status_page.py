@@ -388,6 +388,44 @@ def _load(root, path):
     import species
     with open(path, encoding='utf-8') as h: return species.join(json.load(h), _table(root))
 
+# The main page's table (owner, 22 Dec, #2089): a row per kind of data; each field is "complete" (the data is there) or "sourced" (a record of where it came from, with the day). Fields are the tiles of `fixfirst(...)['stats']`, found by label (and, for the evidence counts, the start of their heading).
+KINDS = [
+    ('Places', 'Places', None, [('Place pictures', 'complete'), ('Place outlines', 'complete'), ('Place stories', 'complete'), ('Places with all four base nodes (sunlight, rainfall, soil, decomposers)', 'complete'),
+                               ('Places with a read day on every source', 'sourced'), ('Parks with a summary and its Wikipedia revision', 'sourced'), ('Place text (blurb, notes, tip) with its rule and day', 'sourced'),
+                               ('Stories with a record of their source page', 'sourced'), ('Food webs with a record of what they were built from', 'sourced')]),
+    ('Species in places', 'Species', 'Place nodes by type', [('with a GBIF record', 'sourced', 'Evidence for')]),
+    ('Eating links', None, None, [('Eating links with their evidence', 'sourced')]),
+    ('Species', 'Species rows', None, [('Species with a taxonomy entry', 'complete'), ('Species with a trophic level', 'complete'), ('Species with a summary', 'complete'), ('Species with a picture', 'complete'),
+                                       ('Species with a conservation status', 'complete'), ('Species sentences with their Wikipedia revision', 'sourced'), ('Conservation statuses with the day they were read', 'sourced'),
+                                       ('Species names with their source and day', 'sourced'), ('Trophic levels with their rule and day', 'sourced'), ('Species descriptions with their rule', 'sourced')]),
+    ('Groups', 'Group rows', None, [('Groups with a summary', 'complete'), ('Groups with a picture', 'complete')]),
+    ('Other nodes (soil, sun, water...)', 'Other rows (soil, sun, water...)', None, [('Node pictures (soil, sun, water, climate...)', 'complete'), ('Other rows with a summary', 'complete')]),
+    ('Journeys', 'Journeys', None, [('Journey pictures', 'complete'), ('Journeys with a source', 'sourced')]),
+]
+PROBLEM_KIND = {'Place nodes that duplicate an existing row': 'Species in places', 'Place nodes whose page may be the wrong kind of thing': 'Species in places', 'Species with no record that they occur in the place': 'Species in places',
+                'Species added with no evidence': 'Species in places', 'Node picture entries no place shows': 'Other nodes (soil, sun, water...)', 'Pictures credited to an unknown author': 'Places',
+                'Wrong rows kept because a journey ends at their node': 'Journeys'}   # every other kind of bad data is about a species row
+
+def by_kind(stats, problems):
+    """[{kind, count, complete: [have, of], sourced: [have, of], fields: [{label, have, of, col}], weakest, problems: [{what, count}]}] for the main table (#2089). A share adds up its fields (a field is a count of rows or places that have the data, `of` how many could)."""
+    main = [x for x in stats if x.get('stage') != 'pilot']; out = []
+    def find(label, sub=None):
+        for x in main:
+            if x['label'] == label and (sub is None or str(x.get('sub') or '').startswith(sub)): return x
+    for kind, count_label, count_sub, fields in KINDS:
+        f = []
+        for fl in fields:
+            x = find(fl[0], fl[2] if len(fl) > 2 else None)
+            if x and x.get('of'): f.append({'label': fl[0], 'have': x['value'], 'of': x['of'], 'col': fl[1]})
+        c = find(count_label, count_sub) if count_label else None
+        count = c['value'] if c else (f[0]['of'] if f else 0)
+        share = lambda col: [sum(x['have'] for x in f if x['col'] == col), sum(x['of'] for x in f if x['col'] == col)]
+        gaps = [x for x in f if x['have'] < x['of']]; weakest = min(gaps, key=lambda x: x['have'] / x['of']) if gaps else None
+        pr = [{'what': p['what'], 'count': p['count']} for p in problems if p.get('stage') != 'pilot' and p['count'] > 0 and PROBLEM_KIND.get(p['what'], 'Species') == kind]
+        out.append({'kind': kind, 'count': count, 'complete': share('complete'), 'sourced': share('sourced'), 'fields': sorted(f, key=lambda x: x['have'] / x['of']),
+                    'weakest': {'label': weakest['label'], 'have': weakest['have'], 'of': weakest['of']} if weakest else None, 'problems': pr})
+    return out
+
 def payload(root=ROOT):
     _TABLE.clear()
     nodes, rows, dups, S = data_audit.audit(root)
@@ -402,9 +440,11 @@ def payload(root=ROOT):
     import datetime, subprocess
     try: sha = subprocess.run(['git', '-C', root, 'rev-parse', '--short', 'HEAD'], capture_output=True, text=True, timeout=10).stdout.strip()
     except Exception: sha = ''
+    _ff = fixfirst(root, S, rows, nodes)
     return {
         'builtAt': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M UTC'), 'commit': sha,
-        'fixfirst': fixfirst(root, S, rows, nodes),
+        'fixfirst': _ff,
+        'bykind': by_kind(_ff['stats'], _ff['problems']),
         'web': web(root, rows),
         'identity': identity(root, rows),
         'totals': [{'metric': 'Main rows', 'value': len(main_rows)}, {'metric': 'Nodes of main places', 'value': len(main_nodes_l)},
@@ -424,8 +464,10 @@ def write(dest, root=ROOT):
     out = os.path.join(dest, 'status'); os.makedirs(out, exist_ok=True)
     with open(os.path.join(root, 'src', 'status', 'index.html'), encoding='utf-8') as h: html = h.read()
     with open(os.path.join(out, 'index.html'), 'w', encoding='utf-8') as h: h.write(html)
+    with open(os.path.join(root, 'src', 'status', 'audit.html'), encoding='utf-8') as h: audit = h.read()
+    with open(os.path.join(out, 'audit.html'), 'w', encoding='utf-8') as h: h.write(audit)
     with open(os.path.join(out, 'audit.json'), 'w', encoding='utf-8') as h: json.dump(payload(root), h, ensure_ascii=False, separators=(',', ':'))
-    return ['status/index.html', 'status/audit.json']
+    return ['status/index.html', 'status/audit.html', 'status/audit.json']
 
 if __name__ == '__main__':
     dest = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'dist', 'status-preview'); print(write(dest), dest)

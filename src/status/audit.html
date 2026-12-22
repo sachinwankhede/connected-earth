@@ -1,0 +1,89 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Data audit detail</title>
+<style>:root{--fg:#1d1d1f;--mut:#6b6b70;--bg:#fff;--pn:#f6f6f7;--ln:#dcdce0;--bad:#b3261e;--badbg:#fdecea;--warn:#8a5a00;--warnbg:#fff4dc;--ok:#1d7a3a;--okbg:#e6f4ea}@media(prefers-color-scheme:dark){:root{--fg:#f1f1f2;--mut:#a0a0a8;--bg:#161618;--pn:#202024;--ln:#38383e;--bad:#ff8a80;--badbg:#3a1e1c;--warn:#f0c060;--warnbg:#33290f;--ok:#7bd68f;--okbg:#17301f}}body{margin:0;background:var(--bg);padding:16px}
+
+.ds{font-family:system-ui,sans-serif;color:var(--fg);display:grid;gap:16px}
+.ds h1{font:400 28px Georgia,serif;margin:0}.ds h2{font-size:18px;margin:0 0 8px}
+.ds .sub{color:var(--mut)}
+.ds .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}
+.ds .card{background:var(--pn);border:1px solid var(--ln);border-radius:8px;padding:16px;min-width:0}
+.ds .big{font:400 30px Georgia,serif;font-variant-numeric:tabular-nums}
+.ds .lab{color:var(--mut);font-size:13px}
+.ds .bar{display:grid;grid-template-columns:minmax(90px,170px) 1fr 56px;gap:8px;align-items:center;margin:4px 0;font-size:13px}
+.ds .bar i{display:block;height:12px;border-radius:3px;background:var(--bc,#3b7dd8)}
+.ds .bar span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.ds .w{overflow-x:auto}.ds table{border-collapse:collapse;width:100%;font-size:13px}
+.ds th,.ds td{text-align:left;padding:4px 8px;border-bottom:1px solid var(--ln);white-space:nowrap}
+.ds .ctl{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px;align-items:center}
+.ds select{max-width:100%}.ds input{font:inherit;padding:4px 8px;background:var(--bg);color:var(--fg);border:1px solid var(--ln);border-radius:8px}
+
+.ds h2.sec{font-size:20px;margin:8px 0 2px}
+.ds .item{background:var(--pn);border:1px solid var(--ln);border-radius:8px;padding:12px 16px;display:grid;grid-template-columns:72px 1fr;gap:4px 14px;align-items:start;min-width:0}
+.ds .item.bad{border-left:4px solid var(--bad)}.ds .item.miss{border-left:4px solid var(--warn)}
+.ds .num{font:400 28px Georgia,serif;font-variant-numeric:tabular-nums;line-height:1.1}.ds .item.bad .num{color:var(--bad)}.ds .item.miss .num{color:var(--warn)}
+.ds .t{font-weight:600}.ds .d{color:var(--mut);font-size:13px;overflow-wrap:anywhere}
+.ds .chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+.ds .chip{font-size:12px;padding:1px 8px;border-radius:99px;border:1px solid var(--ln);color:var(--mut)}
+.ds .chip.you{background:var(--badbg);color:var(--bad);border-color:transparent}.ds .chip.me,.ds .chip.job{background:var(--okbg);color:var(--ok);border-color:transparent}
+.ds .prog{height:8px;border-radius:4px;background:var(--ln);overflow:hidden;margin-top:6px}.ds .prog i{display:block;height:100%;background:var(--warn)}
+.ds .allok{background:var(--okbg);color:var(--ok);border-radius:8px;padding:10px 16px;font-weight:600}
+.ds details.clear{color:var(--mut);font-size:13px}.ds details.clear summary{cursor:pointer}
+.ds details.more>summary{cursor:pointer;font-weight:600;padding:12px 16px;background:var(--pn);border:1px solid var(--ln);border-radius:8px}
+.ds details.more[open]>summary{margin-bottom:16px}.ds details.more>.card{margin-bottom:16px}
+@media(max-width:480px){.ds .item{grid-template-columns:56px 1fr}.ds .num{font-size:24px}}
+</style></head><body>
+
+<main class="ds">
+<div><h1>Audit detail</h1><p class="sub" id="lead"></p><p class="sub"><a href="./">Back to data status</a></p></div>
+<div style="display:grid;gap:16px">
+<div class="tiles" id="tiles" style="min-height:70px;margin-bottom:16px"></div>
+<div class="card"><h2 id="flags">Problems by row</h2><p class="sub">Rows with each problem flag (a row can have several).</p><div id="flagbars" style="min-height:120px"></div></div>
+<div class="card"><h2 id="outcomes">Overrides still to settle</h2><p class="sub">Nodes that keep their own name or page, by what the cleanup must do.</p><div id="outbars" style="min-height:100px"></div></div>
+<div class="card"><h2 id="rulesh">Rules checked when a row is added, changed or removed</h2><p class="sub">The writer refuses a row that breaks a rule, the gate fails a pull request that does, and the weekly audit catches drift (docs/DATA-RULES.md).</p><div class="w"><table><thead><tr><th>rule</th><th>what</th><th>where it is checked</th><th>broken now</th></tr></thead><tbody id="rulebody"></tbody></table></div></div>
+<div class="card"><h2 id="srch">Sources and what each is used for</h2><div class="w"><table><thead><tr><th>source</th><th>used for</th><th>licences</th></tr></thead><tbody id="srcbody"></tbody></table></div></div>
+<div class="card"><h2 id="acch">Accepted by design</h2><p class="sub">Checked and left as they are, with the reason (data/audit/accepted.json). They are not counted as bad data.</p>
+<div class="ctl"><span class="lab" id="acccount"></span></div>
+<div class="w"><table><thead><tr><th>type</th><th>id</th><th>name</th><th>reason</th></tr></thead><tbody id="accbody"></tbody></table></div></div>
+<div class="card" id="webcard" hidden><h2 id="webh">Name check against Wikipedia and Wikidata</h2><p class="sub" id="webnote"></p><div id="webbars"></div>
+<div class="ctl"><select id="websel" aria-label="Web status"></select><span class="lab" id="webcount"></span></div>
+<div class="w"><table><thead><tr><th>id</th><th>name now</th><th>page</th><th>status</th><th>proposed</th><th>why</th></tr></thead><tbody id="webbody"></tbody></table></div></div>
+<div class="card" id="idcard" hidden><h2 id="idh">Identity check: one Wikipedia page, one Wikidata item, one row</h2><p class="sub" id="idnote"></p><div id="idbars"></div>
+<div class="ctl"><select id="idsel" aria-label="Identity view"></select><span class="lab" id="idcount"></span></div>
+<div class="w"><table><thead><tr><th>item</th><th>kinds</th><th>rows</th><th>names</th><th>detail</th></tr></thead><tbody id="idbody"></tbody></table></div></div>
+<div class="card"><h2 id="rowsh">Rows with a problem</h2>
+<div class="ctl"><select id="flagsel" aria-label="Flag"></select><input id="q" placeholder="Search id, name or page" aria-label="Search rows"><span class="lab" id="rowcount"></span></div>
+<div class="w"><table><thead><tr><th>id</th><th>kind</th><th>name</th><th>page</th><th>nodes</th><th>flags</th></tr></thead><tbody id="rowbody"></tbody></table></div></div>
+<div class="card"><h2 id="dupsh">Shared pages and names</h2><div class="w"><table><thead><tr><th>what</th><th>kind</th><th>value</th><th>rows</th><th>nodes</th></tr></thead><tbody id="dupbody"></tbody></table></div></div>
+<div class="card"><h2 id="ovh">Nodes with an override</h2>
+<div class="ctl"><select id="outsel" aria-label="Outcome"></select><span class="lab" id="ovcount"></span></div>
+<div class="w"><table><thead><tr><th>place</th><th>node</th><th>node name</th><th>node page</th><th>row name</th><th>outcome</th><th>target</th></tr></thead><tbody id="ovbody"></tbody></table></div></div>
+</div>
+<p class="sub" id="builtat"></p>
+<p class="sub">Read from the data on main and its pilot places when the site was last deployed (build/data_audit.py). Web checks (page titles, Wikidata) are in the readonly-data-audit run summary, not here.</p>
+</main>
+<script>
+const N=n=>Number(n).toLocaleString('en-US'),CAP=150;let A=null,F='',O='',W='',I='';
+const $=id=>document.getElementById(id),el=(t,x)=>{const e=document.createElement(t);e.textContent=x==null?'':x;return e};
+function bars(h,d,lab,val){const m=Math.max(1,...d.map(x=>+x[val]));h.replaceChildren();d.forEach(r=>{const b=document.createElement('div');b.className='bar';const i=document.createElement('i');i.style.width=(+r[val]/m*100)+'%';const w=document.createElement('span');w.append(i);b.append(el('span',r[lab]),w,el('span',N(r[val])));h.append(b)})}
+function body(h,rows,cols){h.replaceChildren();rows.slice(0,CAP).forEach(r=>{const tr=document.createElement('tr');cols.forEach(c=>tr.append(el('td',r[c])));h.append(tr)})}
+const rowsF=()=>{const q=($('q').value||'').toLowerCase();return A.rows.filter(r=>(!F||r.flags.split(' ').includes(F))&&(!q||(r.id+' '+r.name+' '+r.page).toLowerCase().includes(q)))};
+const ovF=()=>A.overrides.filter(r=>!O||r.outcome===O);
+const idF=()=>A.identity?A.identity.rows.filter(r=>!I||r.view===I):[];
+const webF=()=>A.web?A.web.rows.filter(r=>!W||r.status===W):[];
+function draw(){const a=rowsF(),o=ovF();body($('rowbody'),a,['id','kind','name','page','nodes','flags']);$('rowcount').textContent=N(a.length)+' rows'+(a.length>CAP?', first '+CAP+' shown (narrow with the search)':'');
+ if(A.web){const w=webF();body($('webbody'),w,['id','name','page','status','proposed','why']);$('webcount').textContent=N(w.length)+' rows'+(w.length>CAP?', first '+CAP+' shown':'')}
+ if(A.identity){const i=idF();body($('idbody'),i,['item','kinds','ids','names','detail']);$('idcount').textContent=N(i.length)+' entries'+(i.length>CAP?', first '+CAP+' shown':'')}
+ if(A.rules)body($('rulebody'),A.rules,['rule','what','where','broken']);
+ if(A.sources)body($('srcbody'),A.sources,['source','use','licences']);
+ if(A.accepted){body($('accbody'),A.accepted,['type','id','name','reason']);$('acccount').textContent=N(A.accepted.length)+' accepted'+(A.accepted.length>CAP?', first '+CAP+' shown':'')}
+ body($('ovbody'),o,['place','node','node_name','node_page','row_name','outcome','target_row']);$('ovcount').textContent=N(o.length)+' nodes'+(o.length>CAP?', first '+CAP+' shown':'')}
+function sel(h,all,list,key,set){h.replaceChildren(new Option(all,''),...list.map(r=>new Option(r[key])));h.onchange=()=>{set(h.value);draw()}}
+fetch('audit.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{A=d;
+ if(d.web){$('webcard').hidden=false;$('webnote').textContent='Result of the last web run, '+d.web.asOf+' (data/audit/rowtitles.json). It is as fresh as that run, not live.';bars($('webbars'),d.web.status,'status','rows');sel($('websel'),'All statuses',d.web.status,'status',v=>W=v)}else{$('webcard').hidden=true}
+ if(d.identity){$('idcard').hidden=false;$('idnote').textContent='Result of the last identity run, '+d.identity.asOf+' (data/audit/identity.json), '+N(d.identity.rowsChecked)+' rows. It is as fresh as that run, not live. The group views come from a text check of each group\'s member list: candidates to read, not decisions.';bars($('idbars'),d.identity.views,'view','rows');sel($('idsel'),'All views',d.identity.views,'view',v=>I=v)}
+ const t=$('tiles');t.replaceChildren();d.totals.forEach(r=>{const c=document.createElement('div');c.className='card';const v=el('div',N(r.value));v.className='big';const l=el('div',r.metric);l.className='lab';c.append(v,l);t.append(c)});
+ bars($('flagbars'),d.flags,'flag','rows');bars($('outbars'),d.outcomes,'outcome','nodes');
+ $('builtat').textContent=d.builtAt?'Counts as of '+d.builtAt+(d.commit?' (commit '+d.commit+'). The web and identity checks below show their own dates.':'.'):'';
+ $('lead').textContent='Checks behind the main page: name and identity checks, shared pages, overrides, rules, sources and what is accepted by design.';
+ sel($('flagsel'),'All flags',d.flags,'flag',v=>F=v);sel($('outsel'),'All outcomes',d.outcomes,'outcome',v=>O=v);$('q').oninput=draw;
+ body($('dupbody'),d.dups,['what','kind','value','rows','nodes']);draw()}).catch(()=>{$('lead').textContent='The audit file did not load.'});
+</script></body></html>

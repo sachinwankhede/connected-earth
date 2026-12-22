@@ -96,7 +96,7 @@ def main(mode='all'):
     if MODE != 'species':   # the data status page and its audit file, made from the data in this checkout (build/status_page.py); not part of the app
         import status_page
         status_page.write(str(DEST))
-        expected.update(('status/index.html', 'status/audit.json'))
+        expected.update(('status/index.html', 'status/audit.html', 'status/audit.json'))
 
     for lib in sorted(list(ROOT.glob('maplibre-gl-*.js')) + list(ROOT.glob('d3-*.js')) + list(ROOT.glob('species-tab-*.js')) + list(ROOT.glob('pulse-*.js'))):
         copy_file(lib, lib.name, expected)
