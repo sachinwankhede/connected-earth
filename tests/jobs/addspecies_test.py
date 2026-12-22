@@ -60,7 +60,7 @@ class Job(unittest.TestCase):
         res, _ = A.run([TAXON], f, d, dry=False, now=DAY, log=lambda *a: None)
         self.assertEqual((res[0]['status'], res[0]['reason']), ('refused', 'picture'))
         self.assertEqual([s for s, _ in f.asked], ['picture', 'taxonomy', 'summary', 'conservation'])   # every step ran
-        self.assertEqual(files(d), ['data/ledger/species.json'])
+        self.assertEqual(len(files(d)), 1); self.assertTrue(files(d)[0].startswith('data/ledger/species/'))   # one file for the refused candidate (#2030)
         rec = cl.Ledger('species', d).get('Eastern coyote')
         self.assertEqual({k: v['result'] for k, v in rec['steps'].items()}, {'identity': 'found', 'picture': 'missing', 'taxonomy': 'missing', 'summary': 'found', 'trophic': 'found', 'conservation': 'found'})
         self.assertIn('gbif: refused', rec['steps']['picture']['detail'])   # the ledger says which source refused and why: the priority list for the next source

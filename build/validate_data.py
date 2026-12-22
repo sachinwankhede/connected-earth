@@ -399,8 +399,9 @@ def check(root):
     if dirty: (errs if DIRTY_AUTHOR_IS_ERROR else warns).append('photos/place-records: %d stored author(s) need cleaning (lib/author_clean.py), first %s' % (len(dirty), ', '.join(dirty[:5])))
     # taxonomy sidecar (#254): shape per file, and rules across files
     ld = os.path.join(root, 'data', 'ledger')   # docs/ADD-SPECIES.md: the refusal ledger, one file per kind, written only by lib/creation_ledger.py
-    for f in sorted(os.listdir(ld)) if os.path.isdir(ld) else []:
-        if f.endswith('.json'): shape(json.load(open(os.path.join(ld, f))), 'ledger', 'data/ledger/' + f, errs)
+    import creation_ledger   # one file per candidate since #2030, or the old combined file per kind
+    for kind in sorted({f[:-5] if f.endswith('.json') else f for f in (os.listdir(ld) if os.path.isdir(ld) else [])}):
+        shape(creation_ledger.read_all(root, kind), 'ledger', 'data/ledger/' + kind, errs)
     tx = {sid: r['tax'] for sid, r in sp.items() if r.get('tax')}   # the matches are the rows' own `tax` (#1802), checked here against the same shape as before
     rv = load(root, 'data', 'species', 'taxonomy_review.json')
     man = load(root, 'data', 'species', 'taxonomy_manual.json')
