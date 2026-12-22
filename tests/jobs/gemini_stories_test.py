@@ -34,6 +34,10 @@ class CheckTests(unittest.TestCase):
         self.assertIn('Kind label', g.check({'story': pad('Lake Park is a forest in Utah, USA.'), 'matters': pad('Elk live here.')}, src, 'Forest'))
         self.assertIsNone(g.check({'story': pad('Lake Park is in Utah, USA.'), 'matters': pad('Elk live here.')}, src, 'Forest'))
         self.assertIsNone(g.check({'story': pad('Lake Park is a forest in Utah, USA.'), 'matters': pad('Elk live here.')}, SRC + ' The forest is old.', 'Forest'))
+        d = {'story': pad('Lake Park is in Utah, USA.'), 'matters': pad('Elk and the americanbeaver live here.')}   # a node id used as a name (Mount Kineo, 22 Dec)
+        self.assertIn('node id', g.check(d, SRC, '', ['americanbeaver', 'elk']))
+        self.assertIsNone(g.check(d, SRC + ' The americanbeaver is not a thing.', '', ['americanbeaver']))   # the research text has the word
+        self.assertIsNone(g.check(d, SRC, '', ['elk']))   # a short id is an ordinary word
 
     def test_a_draft_with_only_source_facts_passes(self):
         self.assertIsNone(g.check({'story': pad('Lake Park is in Utah, USA and covers 7,927 km2.'), 'matters': pad('Elk and Moose live here.')}, SRC))
@@ -351,7 +355,7 @@ class StoryBatchTests(unittest.TestCase):
         for pid, kind in (('a', 'Forest'), ('b', 'Forest')):
             self.put(os.path.join(self.da, pid + '.json'), {'id': pid, 'name': pid, 'kind': kind})
         for pid in ('a', 'b'): open(os.path.join(rd, pid + '.md'), 'w').write('Park text. ' * 5)
-        with mock.patch.object(self.sb.gemini_stories, 'check', side_effect=lambda d, src, kind: 'states the Kind label (Forest), which the Wikipedia text does not say' if d['id'] == 'b' else None):
+        with mock.patch.object(self.sb.gemini_stories, 'check', side_effect=lambda d, src, kind, ids=(): 'states the Kind label (Forest), which the Wikipedia text does not say' if d['id'] == 'b' else None):
             chosen, flagged, c = self.sb.select(self.dr, self.da, 5, rd)
         self.assertEqual([x['id'] for x in chosen], ['a'])   # b is refused by the current check, c has no research text
         self.assertEqual((c['stale'], sorted(c['stale_why'])), (2, ['b', 'c']))
