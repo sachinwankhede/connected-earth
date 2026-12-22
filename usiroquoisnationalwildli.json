@@ -1,0 +1,21 @@
+{
+ "story": "The Iroquois National Wildlife Refuge is located in western New York. Created in 1958, it covers 10,828 acres and is a home for white-tailed deer, muskrat, raccoon, beaver, bobcat, and other wildlife.",
+ "matters": "It matters as a key resting spot and important bird area for waterfowl and other migratory birds. Along with two wildlife management areas, it constitutes the Alabama Swamp Complex.",
+ "id": "usiroquoisnationalwildli",
+ "name": "Iroquois National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4424,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 4521,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4424
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T12:28:09+00:00"
+}

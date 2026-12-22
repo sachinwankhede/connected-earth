@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in an appropriate tone for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Jones Gap State Park is a South Carolina state park in northern Greenville County, near Marietta. The 3,964-acre park includes the headwaters of the Middle Saluda River. It is a forested wilderness that ranges in elevation from 1,000 to 3,000 feet and is home to more than 60 varieties of mammals, 600 kinds of wildflowers, and 160 types of songbird.",
+ "matters": "The park is administered with Caesars Head State Park as part of the Mountain Bridge Wilderness. The Middle Saluda River, which runs through the park, is South Carolina's first state-designated scenic river.",
+ "id": "scjonesgap",
+ "name": "Jones Gap State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3276,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3321,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3276
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T12:40:42+00:00"
+}

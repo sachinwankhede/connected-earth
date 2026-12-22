@@ -1,0 +1,21 @@
+{
+ "story": "The Gila National Forest is a United States national forest in New Mexico established in 1905. It covers approximately 2,710,659 acres, making it the sixth largest national forest in the continental United States. The terrain ranges from rugged mountains and deep canyons to mesas and semi-desert.",
+ "matters": "The forest is home to namesake wildlife including the Gila monster, Gila trout, Gila topminnow, and Gila woodpecker. Within its borders, the Gila Wilderness was established in 1924 as the United States first designated wilderness.",
+ "id": "usgilanationalforest",
+ "name": "Gila National Forest",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4028,
+  "candidatesTokenCount": 135,
+  "totalTokenCount": 4163,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4028
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T12:25:40+00:00"
+}

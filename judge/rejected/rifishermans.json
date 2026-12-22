@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The location of Fisherman's is described as Marin County, California, while the source text identifies it as Rhode Island."
+ ],
+ "reason": "The provided texts describe a location in California, but the source text explicitly defines the place as being in Rhode Island.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Marconi, formerly called Fisherman's, is located in Marin County, California, United States, on the northeast shore of Tomales Bay. Inhabitants of an old Native American settlement shipped seafood from here via railroad before the Marconi Wireless Company established a transpacific wireless telegraph station in 1913.",
+ "matters": "The site was taken over by the federal government, later became an addiction-recovery facility, and was taken over by the California State Parks system in the 1980s to be operated as the Marconi Conference Center State Historic Park.",
+ "id": "rifishermans",
+ "name": "Fisherman's",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2118,
+  "candidatesTokenCount": 77,
+  "totalTokenCount": 2195,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2118
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T12:29:18+00:00",
+ "rejected": "The location of Fisherman's is described as Marin County, California, while the source text identifies it as Rhode Island."
+}

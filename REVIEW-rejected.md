@@ -492,6 +492,30 @@ Story: Columbia National Wildlife Refuge lies in the middle of the Drumheller Ch
 
 Why: The favorable mixture of lakes and surrounding irrigated croplands, combined with mild winters and refuge protection, attracts large numbers of migrating and wintering mallard ducks, Canada geese, and swans. The wildlife is supported by water routed from the Grand Coulee Dam as part of the Columbia Basin Project.
 
+## Don Edwards San Francisco Bay National Wildlife Refuge (`usdonedwardssanfrancisco`) - story has 62 words (limit 60)
+
+Story: Don Edwards San Francisco Bay National Wildlife Refuge is a United States National Wildlife Refuge located in the southern part of San Francisco Bay, California. Founded in 1974, it was the first urban National Wildlife Refuge established in the United States. As of 2004, the refuge spanned 30,000 acres of open bay, salt pond, salt marsh, mudflat, upland, and vernal pool habitats.
+
+Why: Located along the Pacific Flyway, the refuge hosts over 280 species of birds each year and provides critical habitat to resident species like the endangered California clapper rail and salt marsh harvest mouse.
+
+## Edwin B. Forsythe National Wildlife Refuge (`usedwinbforsythenational`) - story has 63 words (limit 60)
+
+Story: The Edwin B. Forsythe National Wildlife Refuge is a U.S. National Wildlife Refuge located in southern and south-central New Jersey, along the Atlantic coast, north of Atlantic City. Created in 1984, it protects more than 40,000 acres of southern New Jersey Coastal Habitats and tidal wetlands. Almost 90% of the refuge is tidal salt marsh, providing homes for ducks, geese, and beach-nesting birds.
+
+Why: The refuge is located along most active flight paths of the Atlantic Flyway, making it an important link in the network of national wildlife refuges. It is also a part of the Hudson River/New York Bight Ecosystem and The New Jersey Coastal Heritage Trail Route.
+
+## Fish Springs National Wildlife Refuge (`usfishspringsnationalwil`) - matters has 45 words (limit 40)
+
+Story: Fish Springs National Wildlife Refuge is at the southern end of the Great Salt Lake Desert, part of the Great Basin in Juab County, Utah, United States. It started as a Pony Express and Overland Stage station and got its name from the fish that populated the springs. Several natural springs feed the wetlands.
+
+Why: As an oasis in the Great Basin Desert in western Utah, Fish Springs serves a variety of species including fish, migratory birds, deer, coyotes, pronghorn, cougars and other native species. The fish are left over from ancient Lake Bonneville which receded about 14,000 years ago.
+
+## Hoosier National Forest (`ushoosiernationalforest`) - story has 61 words (limit 60)
+
+Story: The Hoosier National Forest is a property managed by the United States Forest Service in the hills of Southern Indiana. It has a total area of 204,303 acres and features prominent places such as the Lick Creek Settlement Site and the Jacob Rickenbaugh House. Much of the forest is over karst, which is responsible for the many caves in southern Indiana.
+
+Why: The forest includes the Charles C. Deam Wilderness Area, which is the only recognized wilderness area left in Indiana. It also contains the Clover Lick Barrens, where vegetation is more typical of that found on prairies in the Great Plains.
+
 ## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`) - story has 70 words (limit 60)
 
 Story: Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in southernmost Haida Gwaii, 130 kilometres off the mainland of British Columbia, Canada. It protects an archipelago of 138 islands, with close to 90% of the land being forested. The area ranges from deep fjords to rugged mountains and is cooperatively managed by the Council of the Haida Nation and the Government of Canada.

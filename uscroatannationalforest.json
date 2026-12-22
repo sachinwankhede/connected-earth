@@ -1,0 +1,21 @@
+{
+ "story": "The Croatan National Forest is located on the Atlantic coast of North Carolina and was established on July 29, 1936. It covers 159,885 acres of coastal land with pine forests, salt estuaries, bogs, and pocosins. The area is home to wildlife including black bears, bobcats, alligators, and carnivorous plants.",
+ "matters": "The forest lies completely within the Middle Atlantic coastal forests ecoregion and provides vital habitats for the red-cockaded woodpecker. It also contains four officially designated wilderness areas that are part of the National Wilderness Preservation System.",
+ "id": "uscroatannationalforest",
+ "name": "Croatan National Forest",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4283,
+  "candidatesTokenCount": 132,
+  "totalTokenCount": 4415,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4283
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T12:19:57+00:00"
+}

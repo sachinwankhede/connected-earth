@@ -1,0 +1,21 @@
+{
+ "story": "Horicon National Wildlife Refuge is located in Wisconsin, USA, and covers the northern two-thirds of Horicon Marsh. It spans approximately 21,400 acres, or 87 square kilometers, and is managed by the U.S. Fish and Wildlife Service. The refuge provides a habitat for ducks, pelicans, great blue herons, and millions of migrating waterfowl.",
+ "matters": "Millions of waterfowl, including over 200,000 Canada geese, migrate through the marsh. The area serves as a vital resting and nesting location for migratory birds and is a designated Ramsar site.",
+ "id": "ushoriconnationalwildlif",
+ "name": "Horicon National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4823,
+  "candidatesTokenCount": 132,
+  "totalTokenCount": 4955,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4823
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T12:27:48+00:00"
+}

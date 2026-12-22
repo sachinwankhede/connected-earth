@@ -1,0 +1,22 @@
+{
+ "story": "The Hoosier National Forest is a property managed by the United States Forest Service in the hills of Southern Indiana. It has a total area of 204,303 acres and features prominent places such as the Lick Creek Settlement Site and the Jacob Rickenbaugh House. Much of the forest is over karst, which is responsible for the many caves in southern Indiana.",
+ "matters": "The forest includes the Charles C. Deam Wilderness Area, which is the only recognized wilderness area left in Indiana. It also contains the Clover Lick Barrens, where vegetation is more typical of that found on prairies in the Great Plains.",
+ "id": "ushoosiernationalforest",
+ "name": "Hoosier National Forest",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4556,
+  "candidatesTokenCount": 141,
+  "totalTokenCount": 4697,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4556
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T12:27:24+00:00",
+ "rejected": "story has 61 words (limit 60)"
+}

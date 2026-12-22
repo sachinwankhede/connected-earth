@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate to the source material and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Croft State Park is a state park in Spartanburg County, South Carolina, located on land used during World War II as Camp Croft. The land was farmed from the late 18th century before the government sold 7,000 of its 19,000 acres to the state for use as a park that opened in 1949.",
+ "matters": "The park provides a home for various wildlife species including the white-tailed deer, Northern cardinal, and Eastern gray squirrel. Visitors can fish on two lakes, including the 165-acre Lake Craig.",
+ "id": "sccroft",
+ "name": "Croft State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2818,
+  "candidatesTokenCount": 41,
+  "totalTokenCount": 2859,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2818
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T12:38:14+00:00"
+}

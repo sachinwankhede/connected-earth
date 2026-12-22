@@ -1,0 +1,21 @@
+{
+ "story": "George Washington National Forest was established on May 16, 1918, as the Shenandoah National Forest and was renamed on June 28, 1932. It is located in Virginia, West Virginia, USA, in the Appalachian Mountains. The black bear, white-tailed deer, bobcat, bald eagles, weasel, otter, and marten inhabit the forests.",
+ "matters": "The mountainous terrain supports a variety of plant life, including over 50 species of trees and over 2,000 species of shrubs and herbaceous plants. The forests contain old-growth forests representing all of the major forest communities found within them.",
+ "id": "usgeorgewashingtonnation",
+ "name": "George Washington National Forest",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4796,
+  "candidatesTokenCount": 143,
+  "totalTokenCount": 4939,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4796
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T12:25:00+00:00"
+}

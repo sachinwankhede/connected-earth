@@ -1,0 +1,21 @@
+{
+ "story": "Fossil Butte National Monument is located 15 miles west of Kemmerer, Wyoming, United States, and covers 13 square miles. It was established as a national monument on October 23, 1972, and centers on an assemblage of Eocene Epoch animal and plant fossils associated with Fossil Lake.",
+ "matters": "It preserves the best paleontological record of Cenozoic aquatic communities in North America and possibly the world within the Green River Formation, which is the ancient lake bed.",
+ "id": "usfossilbuttenationalmon",
+ "name": "Fossil Butte National Monument",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3027,
+  "candidatesTokenCount": 110,
+  "totalTokenCount": 3137,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3027
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T12:24:10+00:00"
+}

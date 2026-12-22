@@ -1,0 +1,21 @@
+{
+ "story": "The Gila River Waterfowl Management Area is located in Arizona, USA. It is home to many recorded species including the Mourning Dove, Coyote, and Great Egret.",
+ "matters": "This area supports diverse wildlife species such as birds, mammals, reptiles, and insects that interact within the local ecosystem.",
+ "id": "usgilariverwaterfowlmana",
+ "name": "Gila River Waterfowl Management Area",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3121,
+  "candidatesTokenCount": 74,
+  "totalTokenCount": 3195,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3121
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T12:26:00+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Desoto National Wildlife Refuge is located along the banks of the Missouri River in Iowa and Nebraska. Created in 1958, the 8,362-acre refuge preserves an area that would have been otherwise lost to cultivation. Today, the refuge is home to around 30 mammal species and many bird species.",
+ "matters": "The refuge is a major stopover on the Central Flyway bird migration route, where the population of migratory birds increases substantially in the spring and fall months.",
+ "id": "usdesotonationalwildlife",
+ "name": "Desoto National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4652,
+  "candidatesTokenCount": 114,
+  "totalTokenCount": 4766,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4652
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T12:21:05+00:00"
+}

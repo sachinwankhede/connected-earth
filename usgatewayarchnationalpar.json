@@ -1,0 +1,21 @@
+{
+ "story": "Gateway Arch National Park is a national park of the United States located in St. Louis, Missouri. It is the smallest national park in the United States at 91 acres, and it is maintained by the National Park Service. The park features the Gateway Arch, the Old Courthouse, and the museum at the Gateway Arch.",
+ "matters": "The park commemorates the Louisiana Purchase and the subsequent westward movement of American explorers and pioneers, the first civil government west of the Mississippi River, and the debate over slavery raised by the Dred Scott case.",
+ "id": "usgatewayarchnationalpar",
+ "name": "Gateway Arch National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 5519,
+  "candidatesTokenCount": 120,
+  "totalTokenCount": 5639,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5519
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T12:24:43+00:00"
+}

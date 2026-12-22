@@ -1,0 +1,21 @@
+{
+ "story": "Dale Bumpers White River National Wildlife Refuge is a wildlife refuge located in Desha, Monroe, Phillips, and Arkansas counties in the U.S. state of Arkansas. Created in 1935, it encompasses 90 miles of the lower 100 miles of the White River and is home to four active bald eagle nests and a black bear population.",
+ "matters": "The refuge lies within the Mississippi lowland forests ecoregion and has the largest concentration of wintering mallard ducks in the Mississippi Flyway. It is also classified as a Wetland of International Importance.",
+ "id": "usdalebumperswhiterivern",
+ "name": "Dale Bumpers White River National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4204,
+  "candidatesTokenCount": 131,
+  "totalTokenCount": 4335,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4204
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T12:20:48+00:00"
+}

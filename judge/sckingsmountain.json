@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Kings Mountain State Park is a state park located in the Piedmont region of South Carolina in York County. This large hilly park includes the Living History Farm, which is representative of a typical early 19th-century Piedmont farm. The park also surrounds Lake York and Lake Crawford.",
+ "matters": "The park has connecting trails to the adjoining Kings Mountain National Military Park and Crowders Mountain State Park.",
+ "id": "sckingsmountain",
+ "name": "Kings Mountain State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2149,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2195,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2149
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T12:40:57+00:00"
+}

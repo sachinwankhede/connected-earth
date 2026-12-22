@@ -1,0 +1,21 @@
+{
+ "story": "Crooked River National Grassland is located in Jefferson County in the north-central part of the U.S. state of Oregon. It has a land area of 173,629 acres. It contains two National Wild and Scenic Rivers, the Deschutes River and the Crooked River.",
+ "matters": "The grassland is managed together with the Ochoco National Forest from Forest Service offices in Prineville.",
+ "id": "uscrookedrivernationalgr",
+ "name": "Crooked River National Grassland",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3594,
+  "candidatesTokenCount": 92,
+  "totalTokenCount": 3686,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3594
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T12:20:13+00:00"
+}

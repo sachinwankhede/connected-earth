@@ -1,0 +1,21 @@
+{
+ "story": "J. Clark Salyer National Wildlife Refuge is located along the Souris River in north-central North Dakota. Designated in 1935 as the Lower Souris National Wildlife Refuge, it covers 58,693 acres and extends southward for approximately 45 miles.",
+ "matters": "The refuge features an extremely flat topography with a high density of temporary wetlands in an area that was once Glacial Lake Souris.",
+ "id": "usjclarksalyernationalwi",
+ "name": "J. Clark Salyer National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2410,
+  "candidatesTokenCount": 102,
+  "totalTokenCount": 2512,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2410
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T12:28:30+00:00"
+}

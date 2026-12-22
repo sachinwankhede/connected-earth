@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-638 passed, 100 flagged. Read only these; the judge flags or passes and never edits.
+661 passed, 102 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -1001,4 +1001,24 @@ Judge: The source text indicates that the Seven-spot Ladybird eats Trifolium rep
 Story: State Park & Rec Dept 1 is located in Oregon, USA. It is home to species such as White Clover, Curled Dock, Dove's-foot Crane's-bill, Groundsel, Spear Thistle, Fork-tooth ookow, Song Sparrow, Black-capped Chickadee, American Robin, Northern Flicker, California scrub-jay, and Seven-spot Ladybird.
 
 Why: It shelters various recorded species including the American Robin, which eats White Clover, and the Seven-spot Ladybird, which eats White Clover, Curled Dock, and Spear Thistle.
+
+## Fisherman's (`rifishermans`)
+
+Problems: The location of Fisherman's is described as Marin County, California, while the source text identifies it as Rhode Island.
+
+Judge: The provided texts describe a location in California, but the source text explicitly defines the place as being in Rhode Island. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Marconi, formerly called Fisherman's, is located in Marin County, California, United States, on the northeast shore of Tomales Bay. Inhabitants of an old Native American settlement shipped seafood from here via railroad before the Marconi Wireless Company established a transpacific wireless telegraph station in 1913.
+
+Why: The site was taken over by the federal government, later became an addiction-recovery facility, and was taken over by the California State Parks system in the 1980s to be operated as the Marconi Conference Center State Historic Park.
+
+## Raymond (`riraymond`)
+
+Problems: The text claims the Coyote preys on the Raccoon and American Crow, but the source data only lists these as 'eats' or 'preysOn' interactions, which may be misleading or overly graphic for a children's atlas.
+
+Judge: The description of predator-prey relationships is overly graphic for a children's nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Raymond is located in Rhode Island, USA. Species recorded within about 1.5 km of the park location include the Black-capped Chickadee, Tufted Titmouse, Northern Cardinal, Common Eastern Bumble Bee, Eastern gray squirrel, Blue Jay, American Crow, White-breasted Nuthatch, Raccoon, and Coyote.
+
+Why: The area supports various feeding interactions between local species, such as the Coyote preying on the Eastern gray squirrel, Raccoon, and American Crow, and birds like the Black-capped Chickadee eating plants such as Common Greenbrier.
 

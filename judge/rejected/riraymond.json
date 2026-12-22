@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the Coyote preys on the Raccoon and American Crow, but the source data only lists these as 'eats' or 'preysOn' interactions, which may be misleading or overly graphic for a children's atlas."
+ ],
+ "reason": "The description of predator-prey relationships is overly graphic for a children's nature atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Raymond is located in Rhode Island, USA. Species recorded within about 1.5 km of the park location include the Black-capped Chickadee, Tufted Titmouse, Northern Cardinal, Common Eastern Bumble Bee, Eastern gray squirrel, Blue Jay, American Crow, White-breasted Nuthatch, Raccoon, and Coyote.",
+ "matters": "The area supports various feeding interactions between local species, such as the Coyote preying on the Eastern gray squirrel, Raccoon, and American Crow, and birds like the Black-capped Chickadee eating plants such as Common Greenbrier.",
+ "id": "riraymond",
+ "name": "Raymond",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5402,
+  "candidatesTokenCount": 98,
+  "totalTokenCount": 5500,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5402
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T12:32:55+00:00",
+ "rejected": "The text claims the Coyote preys on the Raccoon and American Crow, but the source data only lists these as 'eats' or 'preysOn' interactions, which may be misleading or overly graphic for a children's atlas."
+}

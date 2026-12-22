@@ -1,0 +1,21 @@
+{
+ "story": "Gifford Pinchot National Forest is located in southern Washington, extending 116 km along the western slopes of the Cascade Range. It includes broad old-growth forests, high mountain meadows, several glaciers, and numerous volcanic peaks, with an area of 1.32 million acres.",
+ "matters": "The forest is the native habitat for several threatened species, including the spotted owl, bull trout, chinook salmon, coho salmon, and steelhead. It is also home to large predators such as black bears and mountain lions.",
+ "id": "usgiffordpinchotnational",
+ "name": "Gifford Pinchot National Forest",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4298,
+  "candidatesTokenCount": 120,
+  "totalTokenCount": 4418,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4298
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T12:25:16+00:00"
+}

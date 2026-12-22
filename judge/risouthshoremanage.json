@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the species listed in the source data and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "South Shore Management Area is located in Rhode Island, USA. It is home to many animals and plants such as Bear Oak, Song Sparrow, and the Harp seal.",
+ "matters": "It supports various wildlife species like the Monarch butterfly and the Eastern cottontail, which interact with plants found within the area.",
+ "id": "risouthshoremanage",
+ "name": "South Shore Management Area",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2583,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2628,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2583
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T12:36:54+00:00"
+}

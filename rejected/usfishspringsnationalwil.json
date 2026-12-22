@@ -1,0 +1,22 @@
+{
+ "story": "Fish Springs National Wildlife Refuge is at the southern end of the Great Salt Lake Desert, part of the Great Basin in Juab County, Utah, United States. It started as a Pony Express and Overland Stage station and got its name from the fish that populated the springs. Several natural springs feed the wetlands.",
+ "matters": "As an oasis in the Great Basin Desert in western Utah, Fish Springs serves a variety of species including fish, migratory birds, deer, coyotes, pronghorn, cougars and other native species. The fish are left over from ancient Lake Bonneville which receded about 14,000 years ago.",
+ "id": "usfishspringsnationalwil",
+ "name": "Fish Springs National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2970,
+  "candidatesTokenCount": 141,
+  "totalTokenCount": 3111,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2970
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T12:23:23+00:00",
+ "rejected": "matters has 45 words (limit 40)"
+}

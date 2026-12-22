@@ -1,0 +1,21 @@
+{
+ "story": "Crescent Lake National Wildlife Refuge is located in the U.S. state of Nebraska and includes 45,818 acres. It contains the largest protected continuous sand dunes in the U.S. and a dozen small lakes.",
+ "matters": "The refuge was protected in 1931 to ensure wetlands would continue to be protected, providing migratory bird species and other animals a safe haven.",
+ "id": "uscrescentlakenationalwi",
+ "name": "Crescent Lake National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2012,
+  "candidatesTokenCount": 94,
+  "totalTokenCount": 2106,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2012
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T12:19:38+00:00"
+}

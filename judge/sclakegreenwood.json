@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate based on the source and appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lake Greenwood State Park is a state park located near the town of Ninety Six in Greenwood County, South Carolina. The 914-acre park partially occupies a series of peninsulas bordering Lake Greenwood.",
+ "matters": "The park consists of land donated in 1938 by Greenwood County and was developed by the Civilian Conservation Corps.",
+ "id": "sclakegreenwood",
+ "name": "Lake Greenwood State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2414,
+  "candidatesTokenCount": 29,
+  "totalTokenCount": 2443,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2414
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T12:41:13+00:00"
+}

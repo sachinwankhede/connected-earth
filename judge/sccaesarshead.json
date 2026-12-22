@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, supported by the source, and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Caesars Head State Park is a park in northern Greenville County, South Carolina, that borders Transylvania County, North Carolina. The park features a high granitic gneiss outcrop on the Blue Ridge Escarpment, offering panoramic views of the mountain country.",
+ "matters": "The park is part of the Mountain Bridge Wilderness Area and serves as a seasonal home for thousands of migrating hawks each autumn. It also shelters wildlife including the federally endangered green salamander.",
+ "id": "sccaesarshead",
+ "name": "Caesars Head State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3015,
+  "candidatesTokenCount": 43,
+  "totalTokenCount": 3058,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3015
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T12:37:41+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Dixie National Forest covers almost two million acres and stretches for about 170 miles across southern Utah. Established on September 25, 1905, it is the largest national forest in Utah and features high altitude forests, plateaus, and colorful canyons.",
+ "matters": "It straddles the divide between the Great Basin and the Colorado River, providing habitats that range from sparse desert plants at lower elevations to aspen and conifers at higher elevations.",
+ "id": "usdixienationalforest",
+ "name": "Dixie National Forest",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2958,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 3064,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2958
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T12:21:21+00:00"
+}

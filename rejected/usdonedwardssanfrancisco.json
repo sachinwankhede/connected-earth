@@ -1,0 +1,22 @@
+{
+ "story": "Don Edwards San Francisco Bay National Wildlife Refuge is a United States National Wildlife Refuge located in the southern part of San Francisco Bay, California. Founded in 1974, it was the first urban National Wildlife Refuge established in the United States. As of 2004, the refuge spanned 30,000 acres of open bay, salt pond, salt marsh, mudflat, upland, and vernal pool habitats.",
+ "matters": "Located along the Pacific Flyway, the refuge hosts over 280 species of birds each year and provides critical habitat to resident species like the endangered California clapper rail and salt marsh harvest mouse.",
+ "id": "usdonedwardssanfrancisco",
+ "name": "Don Edwards San Francisco Bay National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 5136,
+  "candidatesTokenCount": 139,
+  "totalTokenCount": 5275,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5136
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T12:21:37+00:00",
+ "rejected": "story has 62 words (limit 60)"
+}
