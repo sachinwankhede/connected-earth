@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """jobs/deadlinks.py (#1947): a place with a dead Wikipedia link gets the real article only when the search finds a close one."""
 import json, os, sys, tempfile, unittest
+from unittest import mock
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 for d in ('jobs', 'lib', 'build'): sys.path.insert(0, os.path.join(ROOT, d))
 import deadlinks, speciessource, wikinames
@@ -20,7 +21,7 @@ class DeadLinks(unittest.TestCase):
         rev = lambda g, t: 55 if 'Sunapee' in t else None
         pm = speciessource.page_missing
         sp = type('S', (), {'page_missing': staticmethod(lambda g, t: True)})
-        out, rep = deadlinks.lines(d, '2026-12-21', get, pages, lambda cur, st, la, lo, pgs: wikinames.choose(cur, st, la, lo, pgs) if pgs else (None, 'no close match'), rev, sp, wikinames.wurl, wikinames.base)
+        out, rep = deadlinks.lines(d, '2026-12-21', get, pages, lambda cur, st, la, lo, pgs, skip=(): wikinames.choose(cur, st, la, lo, pgs, skip) if pgs else (None, 'no close match'), rev, sp, wikinames.wurl, wikinames.base)
         self.assertEqual([x['id'] for x in out], ['a', 'b'])                                   # a gets the article, b loses its dead link; c is not US, p is pilot, d is dated
         s = out[0]['set']; self.assertEqual(s['imgwiki'], 'Sunapee State Park (New Hampshire)')
         self.assertEqual(s['sources'][0], {'title': 'Wikipedia: Sunapee State Park', 'url': 'https://en.wikipedia.org/wiki/Sunapee_State_Park_(New_Hampshire)', 'at': '2026-12-21', 'rev': 55})
@@ -28,6 +29,25 @@ class DeadLinks(unittest.TestCase):
         self.assertEqual([x['title'] for x in out[1]['set']['sources']], ['GBIF'])          # b has no close article: the dead entry is removed, GBIF stays
         self.assertTrue(any(r[0] == 'b' and r[1].startswith('REMOVED') for r in rep))
         self.assertEqual({r[0] for r in rep}, {'a', 'b', 'c'})
+
+class FindMissingLast(unittest.TestCase):   # #2003: Cumberland Trail (a disambiguation page ranks first) and Steamboat Rock (the state is named after the 400 characters read)
+    def run_one(self, name, state, lat, lon, pages, disamb):
+        place = {'name': name, 'place': state + ', USA', 'lat': lat, 'lon': lon, 'sources': [{'title': 'GBIF', 'url': 'https://www.gbif.org', 'at': 'unknown'}]}
+        get = lambda u: {'query': {'pages': {'1': {'title': t, 'pageprops': {'disambiguation': ''}} for t in disamb}}} if False else None
+        dis = lambda g, titles: [x for x in titles if x in disamb]
+        with mock.patch.object(deadlinks, 'disambiguation', dis):
+            return deadlinks.find_missing(place, None, lambda n, s: pages, wikinames.choose, lambda g, t: 9, wikinames.wurl, wikinames.base, '2026-12-22')
+    def test_a_disambiguation_page_is_skipped_for_the_next_close_page(self):
+        pages = [{'title': 'Cumberland Trail', 'extract': 'may refer to: a trail in Tennessee', 'coords': [35.4, -85.1]}, {'title': 'Justin P. Wilson Cumberland Trail State Park', 'extract': 'is a Tennessee hiking trail', 'coords': [35.4, -85.1]}]
+        ch, note = self.run_one('Cumberland Trail', 'Tennessee', 35.4, -85.1, pages, ['Cumberland Trail'])
+        self.assertEqual(ch['imgwiki'], 'Justin P. Wilson Cumberland Trail State Park')
+        ch, note = self.run_one('Cumberland Trail', 'Tennessee', 35.4, -85.1, pages[:1], ['Cumberland Trail'])
+        self.assertIsNone(ch); self.assertIn('disambiguation', note)
+    def test_a_page_with_coordinates_close_by_needs_no_state_word(self):
+        pg = {'title': 'Steamboat Rock State Park', 'extract': 'is a 5,043-acre public recreation area located near the north end of the Grand Coulee', 'coords': [47.87, -119.09]}
+        ch, note = self.run_one('Steamboat Rock', 'Washington', 47.8712, -119.0888, [pg], [])
+        self.assertEqual(ch['imgwiki'], 'Steamboat Rock State Park')
+        far = dict(pg, coords=[40.0, -100.0]); self.assertIsNone(self.run_one('Steamboat Rock', 'Washington', 47.87, -119.09, [far], [])[0])
 
 class ListSources(unittest.TestCase):   # #1982: a place that cites "List of ..." as its Wikipedia source
     LIST = {'title': 'Wikipedia: List of Missouri state parks', 'url': 'https://en.wikipedia.org/wiki/List_of_Missouri_state_parks', 'at': '2026-12-20'}
@@ -87,7 +107,7 @@ class FindMissing(unittest.TestCase):   # #2003, #1969: a place with no Wikipedi
     P = {'id': 'mawells', 'name': 'Wells State Park', 'place': 'Massachusetts, USA', 'lat': 42.1, 'lon': -72.1, 'sources': [{'title': 'GBIF: species occurrence records', 'url': 'https://www.gbif.org', 'at': '2026-12-21'}]}
     def run_it(self, pg, rev=31, dis=False, **k):
         get = lambda u: ({'query': {'pages': {'1': {'title': pg['title'], 'pageprops': {'disambiguation': ''}}}}} if dis else {'query': {'pages': {}}})
-        return deadlinks.find_missing(dict(self.P, **k), get, lambda n, s: [pg], lambda n, s, la, lo, c: (pg, None), lambda g, t: rev, wikinames.wurl, wikinames.base, '2026-12-21')
+        return deadlinks.find_missing(dict(self.P, **k), get, lambda n, s: [pg], lambda n, s, la, lo, c, skip=(): (pg, None), lambda g, t: rev, wikinames.wurl, wikinames.base, '2026-12-21')
 
     def test_a_close_article_is_added_first_and_keeps_the_other_sources(self):
         ch, note = self.run_it({'title': 'Wells State Park'})
@@ -100,7 +120,7 @@ class FindMissing(unittest.TestCase):   # #2003, #1969: a place with no Wikipedi
         ch, note = self.run_it({'title': 'Wells'}, dis=True); self.assertIsNone(ch); self.assertIn('disambiguation', note)
 
     def test_no_close_match_adds_nothing(self):
-        ch, note = deadlinks.find_missing(dict(self.P), lambda u: None, lambda n, s: [], lambda n, s, la, lo, c: (None, 'no close article'), lambda g, t: 1, wikinames.wurl, wikinames.base, '2026-12-21')
+        ch, note = deadlinks.find_missing(dict(self.P), lambda u: None, lambda n, s: [], lambda n, s, la, lo, c, skip=(): (None, 'no close article'), lambda g, t: 1, wikinames.wurl, wikinames.base, '2026-12-21')
         self.assertIsNone(ch); self.assertIn('no close article', note)
 
 
