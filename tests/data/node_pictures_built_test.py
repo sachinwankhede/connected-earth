@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """#976 step B: a built place file lists the picture of each non-species node under node:<id> (the slug of its concept title), the entry matches its record in
-photos/node_pictures.json, its credit has only a, l, lu, p, and the picture file is published with the app. Runs on the built site; skipped when the build or the records are not there."""
+photos/node-records/<xx>/<id>.json, its credit has only a, l, lu, p, and the picture file is published with the app. Runs on the built site; skipped when the build or the records are not there."""
 import glob, json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-rec = os.path.join(ROOT, 'photos', 'node_pictures.json')
-if not os.path.exists(rec) or not glob.glob(os.path.join(ROOT, 'api', '*.json')):
+rec = os.path.join(ROOT, 'photos', 'node-records')
+if not os.path.isdir(rec) or not glob.glob(os.path.join(ROOT, 'api', '*.json')):
     print('skipped: no node records or the build has not run'); sys.exit(0)
-pics = json.load(open(rec)); n = 0; seen = set()
+pics = {os.path.basename(x)[:-5]: json.load(open(x))['pic'] for x in glob.glob(os.path.join(rec, '*', '*.json'))}; n = 0; seen = set()
 for f in glob.glob(os.path.join(ROOT, 'api', '*.json')):
     w = json.load(open(f))
     if 'nodes' not in w: continue

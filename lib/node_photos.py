@@ -49,7 +49,7 @@ class NodePhotos(CreditRepair):
         self.root = root; p = lambda parts: os.path.join(root, *parts)
         self.miss_ = _read(p(MISSING)); self.tried = _read(p(TRIED)); self._write = {}; self._delete = []
         if rec.has(root, rec.NODES): self._saved = rec.read_all(root, rec.NODES); self.pics = {k: r['pic'] for k, r in self._saved.items() if 'pic' in r}   # #2020: one file per node
-        else: self._saved = {}; self.pics = _read(p(PICS))   # the old combined list: the next commit writes every node's own file, then removes it
+        else: self._saved = {}; self.pics = {}
         if not os.path.exists(p(TRIED)):   # the migration: the hold of a source was read from the missing record's date until now
             for nid, e in self.miss_.items():
                 d = str(e.get('checkedAt', ''))[:10]
@@ -92,8 +92,6 @@ class NodePhotos(CreditRepair):
         for path, data in self._write.items(): _write_bytes(path, data)
         cur = {k: {'pic': e} for k, e in self.pics.items()}; rec.write_changed(self.root, rec.NODES, cur, self._saved, _write_json); self._saved = cur
         for parts, obj in ((MISSING, self.miss_), (TRIED, self.tried)): _write_json(os.path.join(self.root, *parts), obj, indent=0 if parts != TRIED else None)
-        try: os.remove(os.path.join(self.root, *PICS))   # the old combined list goes once every record is written
-        except OSError: pass
         keep = {self._path(e['f']) for e in self.pics.values()}
         for path in self._delete:
             if path not in keep and path not in self._write:   # a file another concept still shows stays

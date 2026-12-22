@@ -374,7 +374,9 @@ def check(root):
     import species_photos; spw = species_photos.SpeciesPhotos(root); errs += spw.check(); errs += species_sid_errors(spw, {r.get('sid') for r in sp.values()} - node_sids)
     dirty_sp = spw.dirty_authors()   # an error since the cleanauthors job cleaned the stored rows (15 Nov, #964), as for places
     if dirty_sp: (errs if DIRTY_AUTHOR_IS_ERROR else warns).append('photos/species-records: %d stored author(s) need cleaning (lib/author_clean.py), first %s' % (len(dirty_sp), ', '.join(dirty_sp[:5])))
-    import journey_pics   # journey cover pictures (#945): by journey id, checked by their one writer once photos/journey_pictures.json exists (nothing to check before)
+    for f in ('journey_pictures.json', 'journey_large.json', 'node_pictures.json'):   # one record per journey and per node since #2020: a combined list must not come back
+        if os.path.exists(os.path.join(root, 'photos', f)): errs.append('photos/%s: journey and node pictures are one record per item (photos/journey-records, photos/node-records); this combined list must not exist' % f)
+    import journey_pics   # journey cover pictures (#945): by journey id, checked by their one writer once photos/journey-records exists (nothing to check before)
     errs += journey_pics.check(root)
     if journey_pics.new_shape(root):
         import journey_photos; dirty_jp = journey_photos.JourneyPhotos(root).dirty_authors()

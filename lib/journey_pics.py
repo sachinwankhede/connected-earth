@@ -16,7 +16,7 @@ def _read(root, *parts):
     with open(p) as f: return json.load(f)
 
 
-def new_shape(root='.'): return rec.has(root, rec.JOURNEYS) or os.path.exists(os.path.join(root, 'photos', 'journey_pictures.json'))   # the old combined list is read until the records are written (#2020)
+def new_shape(root='.'): return rec.has(root, rec.JOURNEYS)   # the old combined list is read until the records are written (#2020)
 
 
 def load(root='.'):
@@ -24,7 +24,7 @@ def load(root='.'):
     if rec.has(root, rec.JOURNEYS):
         recs = rec.read_all(root, rec.JOURNEYS)
         pics = {k: r['pic'] for k, r in recs.items() if 'pic' in r}; large = {k: r['large'] for k, r in recs.items() if 'large' in r}
-    else: pics, large = _read(root, 'photos', 'journey_pictures.json') or {}, _read(root, 'photos', 'journey_large.json') or {}
+    else: pics, large = {}, {}
     return {'pics': pics, 'large': large,
             'missing': _read(root, 'photos', 'journey_missing.json') or {}, 'shape': 'journey'}
 
