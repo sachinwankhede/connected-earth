@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-13",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (Public domain, Scott Bauer)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "Hyalella azteca is a widespread and abundant species complex of amphipod crustac",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Hyalella azteca (Saussure, 1858)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-14"
+ },
+ "key": "Hyalella azteca"
+}

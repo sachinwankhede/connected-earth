@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-13",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 4.0, xpda)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "Eleodes obscura, commonly known as the obscure darkling beetle, is a species of ",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Eleodes obscura",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-14"
+ },
+ "key": "Eleodes obscura"
+}

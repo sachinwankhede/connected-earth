@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-13",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: file Sagalgm0.png: licence '', type 'image/png', link https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Sagalgm0.png/330px-Sagalgm0.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail; gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Maylandia xanstomachus is a species of cichlid endemic to Lake Malawi where it i",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Maylandia xanstomachus (Stauffer & Boltz, 1989)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-14"
+ },
+ "key": "Maylandia xanstomachus"
+}

@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-13",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 3.0, Cymothoa exigua)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "Nimbochromis polystigma is a species of cichlid endemic to Lake Malawi, in the G",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Nimbochromis polystigma (Regan, 1922)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-14"
+ },
+ "key": "Nimbochromis polystigma"
+}

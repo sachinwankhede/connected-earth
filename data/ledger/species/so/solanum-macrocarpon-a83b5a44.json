@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 2,
+  "hold_until": "2027-01-07",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: refused (any licence with no author); commons: file Solanum macrocarpon HabitusFruits BotGardBln0906a.JPG: licence '', type 'image/jpeg', link https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Solanum_macrocarpon_HabitusFruits_BotGardBln0906a.JPG/330px-Solanum_macrocarpon_HabitusFruits_BotGardBln0906a.JPG?utm_source=commons.wikimedia.org&utm_campaign=ima; gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Solanum macrocarpon otherwise known as the African eggplant (Yoruba: Igba): añar",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Solanum macrocarpon L.",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-08"
+ },
+ "key": "Solanum macrocarpon"
+}

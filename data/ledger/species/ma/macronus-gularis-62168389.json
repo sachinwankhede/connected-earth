@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-07",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 3.0, JJ Harrison)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "The pin-striped tit-babbler, also known as the yellow-breasted babbler, is a spe",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Macronus gularis (Horsfield, 1822)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-08"
+ },
+ "key": "Macronus gularis"
+}

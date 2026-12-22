@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-13",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY 4.0, stinglessbee Depicted place: CR-G, Del Norte, CO, US (37°49′46″N 106°13′05″W﻿ / ﻿37.829455°N 106.21813333°W﻿ / 37.829455; -106.21813333))",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "Eleodes caudifera is a species of desert stink beetle in the family Tenebrionida",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Eleodes caudifera LeConte, 1858",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-14"
+ },
+ "key": "Eleodes caudifera"
+}

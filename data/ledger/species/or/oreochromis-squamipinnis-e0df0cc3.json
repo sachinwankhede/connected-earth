@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-13",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "CR",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 3.0, User:Haplochromis)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "Oreochromis squamipinnis is a critically endangered species of cichlid fish that",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Oreochromis squamipinnis (Günther, 1864)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-14"
+ },
+ "key": "Oreochromis squamipinnis"
+}

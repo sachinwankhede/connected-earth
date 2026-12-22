@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-13",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY 4.0, Bousquet Y, Thomas DB, Bouchard P, Smith AD, Aalbu RL, Johnston AM, Steiner WE Jr (2018) Catalogue of Tenebrionidae (Coleoptera) of North America. ZooKeys 728: 1-455.)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "Eleodes extricata is a species of desert stink beetle in the family Tenebrionida",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Eleodes extricata (Say, 1824)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-14"
+ },
+ "key": "Eleodes extricata"
+}

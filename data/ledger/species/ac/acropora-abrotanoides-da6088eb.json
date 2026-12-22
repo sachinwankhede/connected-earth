@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-12",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (Public domain, NPS photo - Larry Basch)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "Acropora abrotanoides is a species of acroporid coral found in Indo-Pacific wate",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Acropora abrotanoides (Lamarck, 1816)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-13"
+ },
+ "key": "Acropora abrotanoides"
+}

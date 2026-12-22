@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-13",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 4.0, Marcos J. Rodríguez Bobadilla)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "Eleutherodactylus abbotti, sometimes known as the Abbott's robber frog, is a spe",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Eleutherodactylus abbotti Cochran, 1923",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-14"
+ },
+ "key": "Eleutherodactylus abbotti"
+}

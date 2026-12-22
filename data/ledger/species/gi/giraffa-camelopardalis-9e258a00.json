@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-13",
+  "reason": "summary",
+  "steps": {
+   "conservation": {
+    "detail": "VU",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 4.0, Thomas Fuhrmann)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "the summary never names the species (camelopardalis): the page is probably about its genus or a neighbouring species; a person decides",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Giraffa camelopardalis (Linnaeus, 1758)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "2 (its order (Artiodactyla) eats plants as a rule)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-14"
+ },
+ "key": "Giraffa camelopardalis"
+}

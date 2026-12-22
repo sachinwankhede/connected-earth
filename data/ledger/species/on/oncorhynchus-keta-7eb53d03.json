@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-13",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (Public domain, A. Hoen and Co.)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "The chum salmon, also known as dog salmon or keta salmon, is a species of anadro",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Oncorhynchus keta (Walbaum, 1792)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-14"
+ },
+ "key": "Oncorhynchus keta"
+}

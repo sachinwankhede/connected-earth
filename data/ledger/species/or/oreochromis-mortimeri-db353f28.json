@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-13",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "CR",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY 4.0, South African Institute for Aquatic Biodiversity)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "Oreochromis mortimeri, the Kariba tilapia or kurper bream, is a species of cichl",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Oreochromis mortimeri (Trewavas, 1966)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-14"
+ },
+ "key": "Oreochromis mortimeri"
+}

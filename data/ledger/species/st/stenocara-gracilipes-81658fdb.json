@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-11",
+  "reason": "row",
+  "steps": {
+   "conservation": {
+    "detail": "taxon rows only",
+    "result": "skipped"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 3.0, Hans Hillewaert)",
+    "result": "found"
+   },
+   "row": {
+    "detail": "no tl",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Stenocara gracilipes, the racingstripe darkling beetle, is a species of beetle t",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "taxon rows only",
+    "result": "skipped"
+   }
+  },
+  "tried": "2026-12-12"
+ },
+ "key": "Stenocara gracilipes"
+}

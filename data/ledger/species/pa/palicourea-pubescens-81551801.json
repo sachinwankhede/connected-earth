@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 3,
+  "hold_until": "2027-01-07",
+  "reason": "summary",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "inaturalist (CC BY 4.0, Neptalí Ramírez Marcial)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Palicourea pubescens (Sw.) Borhidi",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-08"
+ },
+ "key": "Palicourea pubescens"
+}

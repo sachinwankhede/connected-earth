@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-11",
+  "reason": "row",
+  "steps": {
+   "conservation": {
+    "detail": "taxon rows only",
+    "result": "skipped"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (Public domain, uploaThis water beetle is liked byded by Azwaldo at en.wikipedia)",
+    "result": "found"
+   },
+   "row": {
+    "detail": "no tl",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Aquatic insects or water insects live some portion of their life cycle in the wa",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "taxon rows only",
+    "result": "skipped"
+   }
+  },
+  "tried": "2026-12-12"
+ },
+ "key": "Aquatic insect"
+}
