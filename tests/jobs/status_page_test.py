@@ -71,7 +71,7 @@ assert any('picture' in x['what'].lower() for x in M)
 assert any(x['what'] == 'Rows on a Wikipedia page of the wrong rank' and isinstance(x['count'], int) and x['who'] == 'you' for x in P)   # #1142
 assert any(x['what'] == 'Node picture entries no place shows' and isinstance(x['count'], int) for x in P)   # orphan node entries are on the Fix first card (#1183)
 assert all(x['who'] in ('me', 'job', 'you') for x in P + M) and a['fixfirst']['stats'] and all(isinstance(x['value'], int) for x in a['fixfirst']['stats'])
-assert "$('needlist')" in html and "$('kinds')" in html and "$('pilotlist')" in html and 'd.bykind' in html and 'd.fixfirst' in html and 'audit.html' in html   # the main page (#2089)
+assert "$('needlist')" in html and "$('kinds')" in html and "$('pkinds')" in html and 'd.bykind' in html and 'd.fixfirst' in html and 'audit.html' in html   # the main page (#2089)
 # the table by kind (#2089): every kind has its count and shares; a share never passes its total; a problem is listed under one kind; the audit page keeps the detail and has no top sections
 bk = a['bykind']; assert [k['kind'] for k in bk][0] == 'Places' and bk[0]['count'] > 0
 assert all(k['kind'] and isinstance(k['count'], int) and all(0 <= k[c][0] <= k[c][1] for c in ('complete', 'sourced')) for k in bk)
