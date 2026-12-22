@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Boiling Springs State Park covers 820 acres northeast of Woodward, Oklahoma, USA. Built in the 1930s by the Civilian Conservation Corps, the park was named for its sandy-bottom springs where subsurface water creates the appearance of boiling water.",
+ "matters": "The park includes a forest that attracts white-tailed deer, wild turkey, raccoon, coyote, bobcat, beaver, badger, skunk, and opossum in a region known for a semi-arid climate and sparse vegetation.",
+ "id": "okboilingstatepark",
+ "name": "Boiling Springs State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3159,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3204,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3159
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T09:50:35+00:00"
+}

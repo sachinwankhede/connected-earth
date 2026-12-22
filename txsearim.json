@@ -1,0 +1,21 @@
+{
+ "story": "Sea Rim State Park is a 4,141-acre state park located in southeast Texas on the Gulf of Mexico. Many species of migratory birds stop in or pass through the park, and many species such as alligators can be found in the marshes.",
+ "matters": "The park is bordered by McFaddin National Wildlife Refuge. Nearby national wildlife refuges on the Texas coast form a vital complex of coastal wetlands harboring more than 300 bird species.",
+ "id": "txsearim",
+ "name": "Sea Rim State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2542,
+  "candidatesTokenCount": 100,
+  "totalTokenCount": 2642,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2542
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T09:42:21+00:00"
+}

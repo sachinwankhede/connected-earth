@@ -1,0 +1,22 @@
+{
+ "story": "San Angelo State Park is a state park in Tom Green County, Texas, United States on the shores of the O.C. Fisher Reservoir near the eastern edge of San Angelo. The park covers 7,677 acres and opened in 1995. American bison that are part of the Texas State Bison Herd and Texas Longhorn that are part of the State of Texas Longhorn Herd are kept at the park.",
+ "matters": "The park is managed by the Texas Parks and Wildlife Department and features historical land where Native Americans had lived for 18,000 years starting with Paleo-Indian hunters of giant ice age mammals.",
+ "id": "txsanangelo",
+ "name": "San Angelo State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2606,
+  "candidatesTokenCount": 144,
+  "totalTokenCount": 2750,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2606
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T09:41:24+00:00",
+ "rejected": "story has 68 words (limit 60)"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The information provided in the texts is supported by the source data and is appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Wister State Park is located in Oklahoma, USA. It is home to species such as the Canada goose, Northern Cardinal, and Eastern cottontail.",
+ "matters": "The area supports various recorded species occurrences within its location, including the Eastern cottontail and Virginia buttonweed.",
+ "id": "okwister",
+ "name": "Wister State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1669,
+  "candidatesTokenCount": 34,
+  "totalTokenCount": 1703,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1669
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T09:55:35+00:00"
+}

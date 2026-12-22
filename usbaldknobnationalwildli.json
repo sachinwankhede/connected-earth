@@ -1,0 +1,21 @@
+{
+ "story": "The Bald Knob National Wildlife Refuge is located in White County, Arkansas about two miles south of the town of Bald Knob, covering 15,022 acres. Established in 1993, the wildlife refuge features large numbers of migratory waterfowl and bald eagles during the winter months.",
+ "matters": "The wildlife refuge provides a protected habitat for migratory waterfowl, other birds, and endangered species, and it is part of the most important wintering area for ducks in North America.",
+ "id": "usbaldknobnationalwildli",
+ "name": "Bald Knob National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3635,
+  "candidatesTokenCount": 110,
+  "totalTokenCount": 3745,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3635
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T09:48:38+00:00"
+}

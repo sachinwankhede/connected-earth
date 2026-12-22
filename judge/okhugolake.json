@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source document and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Hugo Lake State Park is located in Oklahoma, USA, and currently covers 289 acres. The park offers cabins, hiking trails, and a 56-slip marina on Hugo Lake.",
+ "matters": "Areas at the lake administered by the Oklahoma Department of Wildlife Conservation and managed by the US Army Corps of Engineers are home to white tail deer, waterfowl, mink, fox, and beaver.",
+ "id": "okhugolake",
+ "name": "Hugo Lake State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3005,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3050,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3005
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T09:51:41+00:00"
+}

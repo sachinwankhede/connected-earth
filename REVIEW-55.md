@@ -1,92 +1,92 @@
 # REVIEW-55.md
 
-## Craters of the Moon National Monument (`uscratersofthemoonnation`)
+## South Llano River State Park (`txsouthllanoriver`)
 
-**Story** (41 words): Craters of the Moon National Monument and Preserve is located in central Idaho in the USA. It features three major lava fields and about 400 square miles of sagebrush steppe grasslands. The area includes volcanic cones, lava tubes, and basaltic lava.
+**Story** (46 words): South Llano River State Park is a 2,600 acres state park located along the South Llano River in Kimble County, Texas. Opened in 1990, the park contains a diverse variety of wildlife including white-tailed deer and birdwatchers have recorded more than 250 species over the years.
 
-**Why it matters** (32 words): The monument is part of the Snake River Plain volcanic province and the Lava Beds of Idaho. It belongs to a landscape where older lava fields support drought-resistant plants such as sagebrush.
+**Why it matters** (22 words): The park provides a nesting area for the endangered golden-cheeked warbler each spring and summer and contains the endangered Tobusch fishhook cactus.
 
-## Cumberland Island National Seashore (`uscumberlandislandnation`)
+## Village Creek State Park (`txvillagecreek`)
 
-**Story** (36 words): Cumberland Island National Seashore preserves most of Cumberland Island in Camden County, Georgia, the largest of Georgia's Golden Isles. The seashore features beaches and dunes, marshes, and freshwater lakes. It includes the 9,886-acre Cumberland Island Wilderness.
+**Story** (52 words): Village Creek State Park is a 2,466-acre state park in the Piney Woods of eastern Texas in the Hardin County city of Lumberton. The State of Texas acquired the land in 1979 and the park opened in 1994. It is named for Village Creek, a sand-bottomed, free-flowing tributary of the Neches River.
 
-**Why it matters** (29 words): The park contains at least 23 distinct ecological communities, making it the largest and most biodiverse of Georgia's barrier islands with a dense diversity of coastal flora and fauna.
+**Why it matters** (27 words): The park is in a floodplain, covered in bottomland hardwood forest, cypress dome, water tupelo swamps, and bayheads. It has a longleaf pine restoration project in progress.
 
-## Delaware Water Gap National Recreation Area (`usdelawarewatergapnation`)
+## Agassiz National Wildlife Refuge (`usagassiznationalwildlif`)
 
-**Story** (49 words): The Delaware Water Gap National Recreation Area is a 70,000-acre national recreation area administered by the National Park Service in northwest New Jersey and northeast Pennsylvania. It features the Delaware Water Gap, a mountain pass where the river cuts between Blue Mountain and Kittatinny Mountain, and includes numerous waterfalls.
+**Story** (29 words): Agassiz National Wildlife Refuge is located in northwest Minnesota and covers 249 km2. Established in 1937, it is home to packs of wolves, moose, waterfowl, and many other animals.
 
-**Why it matters** (26 words): The park includes Worthington State Forest and a section of the long-distance Appalachian Trail, and preserves historical sites from early Dutch settlement and the Minisink region.
+**Why it matters** (15 words): The refuge was established primarily for waterfowl production and maintenance in the aspen parkland region.
 
-## Devils Tower National Monument (`usdevilstowernationalmon`)
+## Agate Fossil Beds National Monument (`usagatefossilbedsnationa`)
 
-**Story** (43 words): Devils Tower National Monument is located in northeastern Wyoming, USA, and covers an area of 1,347 acres. Established in 1906, it was the first United States national monument. The massive igneous rock formation rises above the Belle Fourche River in the Black Hills.
+**Story** (35 words): Agate Fossil Beds National Monument is a U.S. National Monument near Harrison, Nebraska, featuring a valley of the Niobrara River. Authorized on June 5, 1965, and established on June 14, 1997, it preserves grass-covered plains.
 
-**Why it matters** (28 words): The monument protects a unique geological feature surrounded by sedimentary rocks and forests that serve as a habitat for various plants and animals like mule deer and pronghorn.
+**Why it matters** (20 words): The site is best known for a large number of well-preserved Miocene fossils found on Carnegie Hill and University Hill.
 
-## Dinosaur National Monument (`usdinosaurnationalmonume`)
+## Alligator River National Wildlife Refuge (`usalligatorrivernational`)
 
-**Story** (42 words): Dinosaur National Monument covers 210,844 acres in Colorado and Utah, encompassing the river canyons of the Green and Yampa. It was proclaimed a national monument in 1915 to protect its famous Dinosaur Quarry and contains over 800 paleontological sites with dinosaur fossils.
+**Story** (39 words): The Alligator River National Wildlife Refuge is a 152,000-acre National Wildlife Refuge located in eastern North Carolina along the Atlantic Coast. It was established on March 14, 1984. The refuge attracts visitors worldwide for its red wolf howling programs.
 
-**Why it matters** (27 words): The park preserves a wealth of natural history, including rock layers from the Jurassic Period containing ancient animal remains and sites used by the prehistoric Fremont culture.
+**Why it matters** (27 words): Refuge objectives are to protect and preserve unique wetland habitat types and associated wildlife species, including endangered species such as red wolves, red-cockaded woodpeckers and American alligators.
 
-## Effigy Mounds National Monument (`useffigymoundsnationalmo`)
+## Apache National Forest (`usapachenationalforest`)
 
-**Story** (32 words): Effigy Mounds National Monument covers 2,526 acres in northeastern Iowa. It preserves more than 200 prehistoric mounds built by pre-Columbian Mound Builder cultures. Some of these effigy mounds are shaped like animals.
+**Story** (33 words): Apache National Forest was established by the U.S. Forest Service in Arizona and New Mexico on July 1, 1908. It includes four wilderness areas that are part of the National Wilderness Preservation System.
 
-**Why it matters** (28 words): The monument is located in the Driftless Area, a region that escaped glaciation during the last ice age. It is adjacent to several wildlife refuges and state forests.
+**Why it matters** (17 words): In 1974 the entire forest was administratively combined with Sitgreaves National Forest to create Apache-Sitgreaves National Forests.
 
-## El Malpais National Monument (`uselmalpaisnationalmonum`)
+## Apostle Islands National Lakeshore (`usapostleislandsnational`)
 
-**Story** (42 words): El Malpais National Monument is located in western New Mexico, in the Southwestern United States. It became a National Monument in 1987. The park features an extremely barren and dramatic volcanic field with lava flows, cinder cones, lava tubes, and ice caves.
+**Story** (40 words): The Apostle Islands National Lakeshore consists of 21 islands and shoreline encompassing 69,540 acres in northern Wisconsin, on the shore of Lake Superior. Established in 1970, it is known for its historic lighthouses, sandstone sea caves, and old-growth remnant forests.
 
-**Why it matters** (36 words): The lava flows and associated lava-tubes provide a unique and critical roosting habitat for bats. These underground structures offer stable temperatures, protection, and proximity to limited water resources, making them essential hibernacula for diverse bat species.
+**Why it matters** (26 words): The national lakeshore contains natural animal habitats and supports larger wildlife such as white-tailed deer and black bears, alongside smaller mammals and over 800 plant species.
 
-## Florissant Fossil Beds National Monument (`usflorissantfossilbedsna`)
+## Arapaho National Wildlife Refuge (`usarapahonationalwildlif`)
 
-**Story** (42 words): Florissant Fossil Beds National Monument is located in Colorado, USA. Established in 1969, the monument preserves a 34 million year old Eocene lake environment. It features an estimated 30 preserved redwood stumps that are among the largest petrified stumps in the world.
+**Story** (36 words): Arapaho National Wildlife Refuge is a United States National Wildlife Refuge located in north-central Colorado. Established in 1967, it was created in part to furnish waterfowl with a suitable place to nest and rear their young.
 
-**Why it matters** (24 words): The site matters because it protects paper shales holding exceptionally preserved insect and plant fossils, offering a detailed record of ancient geology and history.
+**Why it matters** (27 words): The refuge manages and protects natural resources for future generations and was established to offset losses of nesting habitat in the prairie wetland region of the Midwest.
 
-## Fort Pulaski National Monument (`usfortpulaskinationalmon`)
+## Aroostook National Wildlife Refuge (`usaroostooknationalwildl`)
 
-**Story** (43 words): Fort Pulaski National Monument is located on Cockspur Island between Savannah and Tybee Island, Georgia. President Calvin Coolidge declared Fort Pulaski a National Monument on October 15, 1924, and the site includes most of Cockspur Island and all of the adjacent McQueens Island.
+**Story** (52 words): Aroostook National Wildlife Refuge is located in Aroostook County, Maine, on part of the former Loring Air Force Base. Established in 1998, it covers 5,252 acres and features forested upland, meadows, and wetlands. The vegetated tops of Cold War era concrete bunkers now serve as habitat for a variety of wildlife species.
 
-**Why it matters** (31 words): The national monument preserves Fort Pulaski, where the Union Army successfully tested rifled cannons in 1862, rendering brick fortifications obsolete. It was also made a final destination on the Underground Railroad.
+**Why it matters** (35 words): In a region where the landscape is dominated by agricultural crops such as potatoes and broccoli, Aroostook National Wildlife Refuge protects valuable wildlife habitat. The variety of habitat types attracts a diversity of wildlife species.
 
-## Fredericksburg and Spot. National Military Park (`usfredericksburgandspotn`)
+## Assateague Island National Seashore (`usassateagueislandnation`)
 
-**Story** (30 words): Fredericksburg and Spot. National Military Park is a forest located in Virginia, USA. It is home to plants and animals such as mountain laurel, white oak, and the northern cardinal.
+**Story** (48 words): Assateague Island National Seashore is located on the East Coast along the Atlantic Ocean in Maryland and Virginia. It encompasses a 37-mile-long barrier island and 41,346 acres of land and water. The island is shaped by stormy seas and gentle winds along the coast of the Delmarva Peninsula.
 
-**Why it matters** (20 words): The park protects a forest ecosystem that supports various plant and animal species on the official checklist for the park.
+**Why it matters** (37 words): Assateague Island is the largest natural barrier island ecosystem in the Middle Atlantic states region that remains predominantly unaffected by human development. The park aims to preserve and protect unique coastal resources and the natural ecosystem conditions.
 
-## Gateway National Recreation Area (`usgatewaynationalrecreat`)
+## Baca National Wildlife Refuge (`usbacanationalwildlifere`)
 
-**Story** (41 words): Gateway National Recreation Area is a 26,607-acre national recreation area located in New York City and Monmouth County, New Jersey. Created in 1972, it provides recreational opportunities like ocean swimming, bird watching, boating, hiking, and camping in a dense urban environment.
+**Story** (46 words): The Baca National Wildlife Refuge is a 78,697-acre United States National Wildlife Refuge located in southern Colorado in the San Luis Valley. Authorized in 2000 and established in 2003, it consists of rangeland and riparian wetlands with streams like Crestone Creek inhabited by native fish species.
 
-**Why it matters** (34 words): It preserves and protects scarce or unique natural, cultural, and recreational resources, representing some of the last remnants of the original shoreline. It also serves as a nesting area for the threatened piping plover.
+**Why it matters** (35 words): The refuge forms part of a complex of wetlands in the San Luis Valley and is within the Sangre de Cristo National Heritage Area. It provides habitat for native fish, waterfowl, and many bird species.
 
-## George Washington Memorial Parkway (`usgeorgewashingtonmemori`)
+## Bald Knob National Wildlife Refuge (`usbaldknobnationalwildli`)
 
-**Story** (28 words): The George Washington Memorial Parkway is a forest spanning the District of Columbia, Maryland, and Virginia, United States. It runs along the south bank of the Potomac River.
+**Story** (44 words): The Bald Knob National Wildlife Refuge is located in White County, Arkansas about two miles south of the town of Bald Knob, covering 15,022 acres. Established in 1993, the wildlife refuge features large numbers of migratory waterfowl and bald eagles during the winter months.
 
-**Why it matters** (16 words): The parkway provides protection for the Potomac Palisades and connects various historic sites and natural areas.
+**Why it matters** (30 words): The wildlife refuge provides a protected habitat for migratory waterfowl, other birds, and endangered species, and it is part of the most important wintering area for ducks in North America.
 
-## Gulf Islands National Seashore (`usgulfislandsnationalsea`)
+## Bandelier National Monument (`usbandeliernationalmonum`)
 
-**Story** (41 words): Gulf Islands National Seashore preserves natural and historic resources along the Gulf of Mexico barrier islands of Florida, Alabama, and Mississippi. Authorized on January 8, 1971, the seashore features sparkling white quartz sand beaches, nature trails, wildlife sanctuaries, and historic fortifications.
+**Story** (34 words): Bandelier National Monument covers 33,677 acres in New Mexico, USA, near Los Alamos. The monument preserves the homes and territory of the Ancestral Puebloans and features deep canyons, mesas, and over 70% wilderness area.
 
-**Why it matters** (28 words): The protected regions include mainland areas and parts of seven islands, offering special protection to parts of Petit Bois Island and Horn Island within the Gulf Islands Wilderness.
+**Why it matters** (22 words): The monument protects a diverse and scenic landscape with a wide range of life zones and wildlife habitats, including the Jemez Mountains.
 
-## Hagerman Fossil Beds National Monument (`ushagermanfossilbedsnati`)
+## Bear River Migratory Bird Refuge (`usbearrivermigratorybird`)
 
-**Story** (47 words): Hagerman Fossil Beds National Monument is a 4,351-acre Pliocene-age site located in Idaho, USA, near Hagerman. It is internationally significant for protecting one of the richest known fossil deposits from the Blancan North American Land Mammal Age, including the largest known concentration of the fossil Hagerman horse.
+**Story** (42 words): Bear River Migratory Bird Refuge is a National Wildlife Refuge in Utah established in 1928, covering nearly 100,000 acres on the northeastern portion of the Great Salt Lake. It protects critical wetland and upland areas where the Bear River enters the lake.
 
-**Why it matters** (27 words): The monument protects fossils dating from 3.07 million to at least 4 million years ago that represent at least 200 species, such as Camelops and Lontra weiri.
+**Why it matters** (33 words): The refuge preserves a suitable refuge and feeding and breeding grounds for migratory wild fowl, serving as a place to rest and refuel for birds migrating along both the Central and Pacific Flyways.
 
-## John Day Fossil Beds National Monument (`usjohndayfossilbedsnatio`)
+## Beltrami Wildlife Management Area (`usbeltramiwildlifemanage`)
 
-**Story** (40 words): John Day Fossil Beds National Monument is located in east-central Oregon. It covers 13,944 acres of semi-desert shrublands, riparian zones, and colorful badlands across three separate units. The park is known for its well-preserved layers of fossil plants and mammals.
+**Story** (23 words): Beltrami Wildlife Management Area is located in Minnesota, USA. Recorded species within the park include the American black bear, Groundhog, and Pitcher Plant.
 
-**Why it matters** (31 words): The monument preserves fossil plants and mammals that lived in the region between the late Eocene and the late Miocene. Paleontologists have been studying these important fossils since the 19th century.
+**Why it matters** (22 words): The American black bear lives here and has a recorded feeding link to the groundhog and lowbush blueberry found within the area.
 

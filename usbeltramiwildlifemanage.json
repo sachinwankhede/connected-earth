@@ -1,0 +1,21 @@
+{
+ "story": "Beltrami Wildlife Management Area is located in Minnesota, USA. Recorded species within the park include the American black bear, Groundhog, and Pitcher Plant.",
+ "matters": "The American black bear lives here and has a recorded feeding link to the groundhog and lowbush blueberry found within the area.",
+ "id": "usbeltramiwildlifemanage",
+ "name": "Beltrami Wildlife Management Area",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2347,
+  "candidatesTokenCount": 72,
+  "totalTokenCount": 2419,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2347
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T09:49:10+00:00"
+}

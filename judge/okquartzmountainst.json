@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the location and species data provided in the source file.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Quartz Mountain State Resort Park is located in Oklahoma, USA. It is home to wildlife and plants such as the white-tailed deer, raccoon, and Texas live oak.",
+ "matters": "The park provides a habitat for various recorded species including the mourning dove and the northern cardinal.",
+ "id": "okquartzmountainst",
+ "name": "Quartz Mountain State Resort Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2070,
+  "candidatesTokenCount": 39,
+  "totalTokenCount": 2109,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2070
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T09:54:48+00:00"
+}

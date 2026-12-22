@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "McGee Creek State Park is a state park in southern Oklahoma on the south side of McGee Creek Reservoir. The park is approximately 2,600 acres and features bear and deer among the animals present.",
+ "matters": "McGee Creek Natural Scenic Recreation Area is connected to McGee Creek State Park, and both are a part of the McGee Creek Wildlife Management Area.",
+ "id": "okmcgeecreek",
+ "name": "McGee Creek State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2331,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2377,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2331
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T09:53:02+00:00"
+}

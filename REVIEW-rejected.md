@@ -468,6 +468,12 @@ Story: Radnor Lake State Natural Area is a state natural area and state park in 
 
 Why: The site was declared a wildlife sanctuary in 1923 at the request of the Tennessee Ornithological Society, and it became the state's first natural area in 1973 after the state purchased the property.
 
+## San Angelo State Park (`txsanangelo`) - story has 68 words (limit 60)
+
+Story: San Angelo State Park is a state park in Tom Green County, Texas, United States on the shores of the O.C. Fisher Reservoir near the eastern edge of San Angelo. The park covers 7,677 acres and opened in 1995. American bison that are part of the Texas State Bison Herd and Texas Longhorn that are part of the State of Texas Longhorn Herd are kept at the park.
+
+Why: The park is managed by the Texas Parks and Wildlife Department and features historical land where Native Americans had lived for 18,000 years starting with Paleo-Indian hunters of giant ice age mammals.
+
 ## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`) - story has 70 words (limit 60)
 
 Story: Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in southernmost Haida Gwaii, 130 kilometres off the mainland of British Columbia, Canada. It protects an archipelago of 138 islands, with close to 90% of the land being forested. The area ranges from deep fjords to rugged mountains and is cooperatively managed by the Council of the Haida Nation and the Government of Canada.

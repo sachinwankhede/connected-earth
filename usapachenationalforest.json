@@ -1,0 +1,21 @@
+{
+ "story": "Apache National Forest was established by the U.S. Forest Service in Arizona and New Mexico on July 1, 1908. It includes four wilderness areas that are part of the National Wilderness Preservation System.",
+ "matters": "In 1974 the entire forest was administratively combined with Sitgreaves National Forest to create Apache-Sitgreaves National Forests.",
+ "id": "usapachenationalforest",
+ "name": "Apache National Forest",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2297,
+  "candidatesTokenCount": 89,
+  "totalTokenCount": 2386,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2297
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T09:46:17+00:00"
+}

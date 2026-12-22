@@ -1,0 +1,21 @@
+{
+ "story": "Palo Duro Canyon State Park is a state park located in Texas, United States. Opened in 1934, the park covers 28,000 acres. Two threatened species live here: the Palo Duro mouse and the Texas horned lizard.",
+ "matters": "Two threatened species, the Palo Duro mouse and the Texas horned lizard, live in Palo Duro Canyon State Park.",
+ "id": "txpalodurocanyon",
+ "name": "Palo Duro Canyon State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4085,
+  "candidatesTokenCount": 85,
+  "totalTokenCount": 4170,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4085
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T09:40:04+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Powderhorn State Park is located in Texas, USA. It is home to species such as the American beauty-berry, Live oak, Northern Cardinal, and Coyote.",
+ "matters": "The area supports various animals and plants including the Eastern cottontail, which is eaten by predators like the Coyote and Turkey vulture.",
+ "id": "txpowderhorn",
+ "name": "Powderhorn State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1851,
+  "candidatesTokenCount": 76,
+  "totalTokenCount": 1927,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1851
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T09:40:53+00:00"
+}

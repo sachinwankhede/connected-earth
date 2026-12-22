@@ -1,0 +1,21 @@
+{
+ "story": "Kickapoo Cavern State Park covers 6,368 acres along the Kinney and Edwards county line in Texas, United States, and opened in 1991. It features 20 known caves, including Kickapoo Cavern which is approximately .25 mile in length.",
+ "matters": "Various uncommon species of reptiles and amphibians live in the park, including the Barking frog, Mottled Rock Rattlesnake, and Texas alligator lizard.",
+ "id": "txkickapoocavern",
+ "name": "Kickapoo Cavern State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2170,
+  "candidatesTokenCount": 102,
+  "totalTokenCount": 2272,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2170
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T09:38:44+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the species listed in the source data and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Gearheart Ocean State Park is located in Oregon, USA. Species found within the park include the Sitka spruce, Lodgepole Pine, Mallard, and Harbour porpoise.",
+ "matters": "The park provides a habitat for various recorded species, including plants and animals such as the Douglas squirrel and Red deer.",
+ "id": "orgearheartocean",
+ "name": "Gearheart Ocean State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1878,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1923,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1878
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T09:57:35+00:00"
+}

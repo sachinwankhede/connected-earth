@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Osage Hills State Park is a 1,100-acre Oklahoma state park located in eastern Osage County, near the cities of Pawhuska and Bartlesville. Built beginning in 1935, it is one of the seven original parks constructed for the State of Oklahoma by members of the Civilian Conservation Corps.",
+ "matters": "Wildlife is abundant in the park and includes whitetail deer, wild turkey, bobcat, raccoon, and more.",
+ "id": "okosagehills",
+ "name": "Osage Hills State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2265,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2311,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2265
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T09:54:33+00:00"
+}

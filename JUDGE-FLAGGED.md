@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-590 passed, 98 flagged. Read only these; the judge flags or passes and never edits.
+613 passed, 100 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -981,4 +981,24 @@ Judge: The source text states the park was established as Fire Island State Park
 Story: Robert Moses State Park is a state park in southern Suffolk County, New York, covering 875 acres on the western end of Fire Island. Established in 1908, it is the oldest state park on Long Island and is known for its five miles of beaches on the Atlantic Ocean.
 
 Why: The park facilitates access to the Fire Island National Seashore immediately to the east and is set among native trees and beach vegetation where animals like the white-tailed deer live.
+
+## Arrowhead State Park (`okarrowhead`)
+
+Problems: The text refers to it as 'Arrowhead State Park' while the source states it is 'now known as the Arrowhead Area at Lake Eufaula State Park'.
+
+Judge: The text uses an outdated name for the park, which is confusing and technically inaccurate according to the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Arrowhead State Park is an Oklahoma state park area located in northern Pittsburg County on a peninsula of Eufaula Lake. The park covers 2,200 acres and offers tent sites, RV sites, and equestrian trails.
+
+Why: The park is located on Eufaula Lake, which is one of the largest man-made lakes in the southwest.
+
+## State Park & Rec Dept 1 (`orstateparkrecdept`)
+
+Problems: The Seven-spot Ladybird eats White Clover, Curled Dock, and Spear Thistle.
+
+Judge: The source text indicates that the Seven-spot Ladybird eats Trifolium repens (White Clover), Rumex crispus (Curled Dock), and Cirsium vulgare (Spear Thistle), but it is biologically incorrect to state that a ladybird eats these plants as its primary diet, as they are primarily predators of aphids. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: State Park & Rec Dept 1 is located in Oregon, USA. It is home to species such as White Clover, Curled Dock, Dove's-foot Crane's-bill, Groundsel, Spear Thistle, Fork-tooth ookow, Song Sparrow, Black-capped Chickadee, American Robin, Northern Flicker, California scrub-jay, and Seven-spot Ladybird.
+
+Why: It shelters various recorded species including the American Robin, which eats White Clover, and the Seven-spot Ladybird, which eats White Clover, Curled Dock, and Spear Thistle.
 

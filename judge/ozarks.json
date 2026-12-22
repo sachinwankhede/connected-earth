@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Ozark National Scenic Riverways covers 80,000 acres in the Ozarks of southern Missouri in the U.S. Created by an Act of Congress in 1964 and formally dedicated in 1971, the park protects the Current and Jacks Fork rivers. It is home to many caves, resident feral horses, and abundant animal and plant species.",
+ "matters": "The park protects the Current and Jacks Fork rivers and contains the United States' largest concentration of first magnitude springs in dolomite rock. It provides a protected habitat for abundant animal and plant species.",
+ "id": "ozarks",
+ "name": "Ozark Forest and Streams",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3050,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3095,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3050
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T09:58:23+00:00"
+}

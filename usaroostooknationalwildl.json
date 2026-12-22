@@ -1,0 +1,21 @@
+{
+ "story": "Aroostook National Wildlife Refuge is located in Aroostook County, Maine, on part of the former Loring Air Force Base. Established in 1998, it covers 5,252 acres and features forested upland, meadows, and wetlands. The vegetated tops of Cold War era concrete bunkers now serve as habitat for a variety of wildlife species.",
+ "matters": "In a region where the landscape is dominated by agricultural crops such as potatoes and broccoli, Aroostook National Wildlife Refuge protects valuable wildlife habitat. The variety of habitat types attracts a diversity of wildlife species.",
+ "id": "usaroostooknationalwildl",
+ "name": "Aroostook National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4308,
+  "candidatesTokenCount": 132,
+  "totalTokenCount": 4440,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4308
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T09:47:35+00:00"
+}

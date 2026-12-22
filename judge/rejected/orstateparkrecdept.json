@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The Seven-spot Ladybird eats White Clover, Curled Dock, and Spear Thistle."
+ ],
+ "reason": "The source text indicates that the Seven-spot Ladybird eats Trifolium repens (White Clover), Rumex crispus (Curled Dock), and Cirsium vulgare (Spear Thistle), but it is biologically incorrect to state that a ladybird eats these plants as its primary diet, as they are primarily predators of aphids.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "State Park & Rec Dept 1 is located in Oregon, USA. It is home to species such as White Clover, Curled Dock, Dove's-foot Crane's-bill, Groundsel, Spear Thistle, Fork-tooth ookow, Song Sparrow, Black-capped Chickadee, American Robin, Northern Flicker, California scrub-jay, and Seven-spot Ladybird.",
+ "matters": "It shelters various recorded species including the American Robin, which eats White Clover, and the Seven-spot Ladybird, which eats White Clover, Curled Dock, and Spear Thistle.",
+ "id": "orstateparkrecdept",
+ "name": "State Park & Rec Dept 1",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1635,
+  "candidatesTokenCount": 117,
+  "totalTokenCount": 1752,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1635
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T09:58:07+00:00",
+ "rejected": "The Seven-spot Ladybird eats White Clover, Curled Dock, and Spear Thistle."
+}

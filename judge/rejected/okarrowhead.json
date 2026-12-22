@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text refers to it as 'Arrowhead State Park' while the source states it is 'now known as the Arrowhead Area at Lake Eufaula State Park'."
+ ],
+ "reason": "The text uses an outdated name for the park, which is confusing and technically inaccurate according to the provided source text.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Arrowhead State Park is an Oklahoma state park area located in northern Pittsburg County on a peninsula of Eufaula Lake. The park covers 2,200 acres and offers tent sites, RV sites, and equestrian trails.",
+ "matters": "The park is located on Eufaula Lake, which is one of the largest man-made lakes in the southwest.",
+ "id": "okarrowhead",
+ "name": "Arrowhead State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2638,
+  "candidatesTokenCount": 87,
+  "totalTokenCount": 2725,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2638
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T09:50:20+00:00",
+ "rejected": "The text refers to it as 'Arrowhead State Park' while the source states it is 'now known as the Arrowhead Area at Lake Eufaula State Park'."
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Arapaho National Wildlife Refuge is a United States National Wildlife Refuge located in north-central Colorado. Established in 1967, it was created in part to furnish waterfowl with a suitable place to nest and rear their young.",
+ "matters": "The refuge manages and protects natural resources for future generations and was established to offset losses of nesting habitat in the prairie wetland region of the Midwest.",
+ "id": "usarapahonationalwildlif",
+ "name": "Arapaho National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3700,
+  "candidatesTokenCount": 85,
+  "totalTokenCount": 3785,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3700
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T09:47:19+00:00"
+}
