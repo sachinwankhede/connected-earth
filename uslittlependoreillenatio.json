@@ -1,0 +1,21 @@
+{
+ "story": "The Little Pend Oreille National Wildlife Refuge is located east of Colville, Washington, along the west slope of the Selkirk Mountain Range. It is the only mountainous, mixed-conifer forest refuge outside Alaska and the largest in Washington state.",
+ "matters": "Wildlife found in the refuge include numerous songbirds, bald eagles, elk, black bears, timber wolves, cougars, moose, beavers, and white-tailed deer.",
+ "id": "uslittlependoreillenatio",
+ "name": "Little Pend Oreille National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3352,
+  "candidatesTokenCount": 94,
+  "totalTokenCount": 3446,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3352
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T13:12:41+00:00"
+}

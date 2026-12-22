@@ -1,0 +1,21 @@
+{
+ "story": "Mark Twain National Forest spans 29 counties in the southern half of Missouri and was established on September 11, 1939. President Franklin D. Roosevelt signed it into existence after extensive logging disappeared by the 1920s. It features Greer Spring, the largest spring on National Forest land.",
+ "matters": "The forest represents 11% of all forested land in Missouri and is mostly within the Ozarks, an ancient landscape featuring large permanent springs, caves, rocky barren glades, and old volcanic mountains.",
+ "id": "usmarktwainnationalfores",
+ "name": "Mark Twain National Forest",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3582,
+  "candidatesTokenCount": 122,
+  "totalTokenCount": 3704,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3582
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T13:15:50+00:00"
+}

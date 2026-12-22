@@ -36,17 +36,47 @@
 
 **Why it matters** (23 words): The refuge features an extremely flat topography with a high density of temporary wetlands in an area that was once Glacial Lake Souris.
 
+## Jefferson National Forest (`usjeffersonnationalfores`)
+
+**Story** (45 words): Jefferson National Forest was formed on April 21, 1936, in Virginia, West Virginia, Kentucky, and Tennessee. It was combined with another forest into an administrative entity covering land in the Appalachian Mountains. Animals such as the black bear, bobcat, and white-tailed deer inhabit the forests.
+
+**Why it matters** (28 words): The forests contain approximately 230,000 acres of old-growth forests representing all of the major forest communities found within them. The mountainous terrain supports over 50 species of trees.
+
 ## John Day Fossil Beds National Monument (`usjohndayfossilbedsnatio`)
 
 **Story** (40 words): John Day Fossil Beds National Monument is located in east-central Oregon. It covers 13,944 acres of semi-desert shrublands, riparian zones, and colorful badlands across three separate units. The park is known for its well-preserved layers of fossil plants and mammals.
 
 **Why it matters** (31 words): The monument preserves fossil plants and mammals that lived in the region between the late Eocene and the late Miocene. Paleontologists have been studying these important fossils since the 19th century.
 
+## Kaibab National Forest (`uskaibabnationalforest`)
+
+**Story** (46 words): Kaibab National Forest borders both the north and south rims of the Grand Canyon in north-central Arizona, United States. Its 1.6 million acres is divided into three sections and features trees like ponderosa pine, aspen, and oak, alongside wildlife such as mule deer and Abert's squirrels.
+
+**Why it matters** (33 words): The forest includes four designated wilderness areas and shelters various native animals and plants. Part of the area is set aside for the protection of game animals and birds as a breeding place.
+
 ## Katahdin Woods and Waters National Monument (`uskatahdinwoodsandwaters`)
 
 **Story** (45 words): Katahdin Woods and Waters National Monument spans 87,563 acres of mountains and forestland in northern Penobscot County, Maine. President Barack Obama proclaimed the land as a national monument on August 24, 2016. Native animals found here include moose, bobcats, bald eagles, salmon, and Canada lynx.
 
 **Why it matters** (34 words): The monument is located on the eastern border of Maine's Baxter State Park and includes a section of the East Branch Penobscot River. The Penobscot Nation inhabited the area for more than 11,000 years.
+
+## Klamath Marsh National Wildlife Refuge (`usklamathmarshnationalwi`)
+
+**Story** (41 words): Klamath Marsh National Wildlife Refuge is located in Oregon, USA, and was established in 1958. Originally designated as Klamath Forest National Wildlife Refuge, it primarily consists of 40,000 acres. During summer months, visitors can canoe in Wocus Bay for wildlife observation.
+
+**Why it matters** (32 words): This large natural marsh provides important nesting, feeding, and resting habitat for waterfowl, while surrounding meadowlands and pine forests support diverse wildlife including sandhill cranes, great gray owls, and Rocky Mountain elk.
+
+## Kofa National Wildlife Refuge (`uskofanationalwildlifere`)
+
+**Story** (46 words): The Kofa National Wildlife Refuge is located in Arizona in the southwestern United States. Established in 1939, it encompasses over 665,400 acres of the Yuma Desert region of the Sonoran Desert. The rugged area features the Kofa Mountains and provides a home for desert bighorn sheep.
+
+**Why it matters** (33 words): The refuge was created to protect desert bighorn sheep, which were in danger of extinction. Today, the bighorn sheep herd has increased substantially and provides animals for transplanting throughout Arizona and neighboring states.
+
+## Lake Chelan National Recreation Area (`uslakechelannationalrecr`)
+
+**Story** (56 words): Lake Chelan National Recreation Area is located in Washington, USA. It encompasses an area of 61,958 acres including the northern end of Lake Chelan and the surrounding area of the Stehekin Valley and the Stehekin River. The area is managed by the U.S. National Park Service as part of the North Cascades National Park Service Complex.
+
+**Why it matters** (30 words): The recreation area acts like a passageway for both humans and animals alike to the northern Cascade Mountains region. Lake Chelan reaches a 1,500-foot depth, and spans over 50 miles.
 
 ## Lake Meredith National Recreation Area (`uslakemeredithnationalre`)
 
@@ -59,34 +89,4 @@
 **Story** (50 words): Lake Roosevelt National Recreation Area is located in eastern Washington state. Established in 1946, it encompasses the 130-mile long Franklin D. Roosevelt Lake between Grand Coulee Dam and Northport. The recreation area provides opportunities for fishing, swimming, canoeing, boating, hunting, camping, and visiting historic Fort Spokane and St. Paul's Mission.
 
 **Why it matters** (32 words): The recreation area is a unit of the National Park Service and was created by a memorandum of agreement with the Spokane Tribe, Colville Indian Reservation, and United States Bureau of Reclamation.
-
-## Lava Beds National Monument (`uslavabedsnationalmonume`)
-
-**Story** (26 words): Lava Beds National Monument is located in northeastern California. It includes more than 46,000 acres and has the largest concentration of lava tubes in North America.
-
-**Why it matters** (21 words): The monument has lava tubes and a semi-arid desert environment that support a wide diversity of plant life and native wildlife.
-
-## Montezuma Castle National Monument (`usmontezumacastlenationa`)
-
-**Story** (37 words): Montezuma Castle National Monument protects a well-preserved cliff dwelling located in Camp Verde, Arizona. Constructed as early as 1125 AD by the Southern Sinagua people, the five-story structure sits up a limestone cliff and features stone-and-mortar masonry.
-
-**Why it matters** (32 words): The national monument encloses 860 acres near the geographic center of Arizona. It preserves important archaeological structures and houses a museum about the Native American communities with cultural connections to the site.
-
-## Natural Bridges National Monument (`usnaturalbridgesnational`)
-
-**Story** (40 words): Natural Bridges National Monument is located in southeast Utah, at the junction of White Canyon and Armstrong Canyon. It features three natural bridges named Kachina, Owachomo, and Sipapu, which were formed through erosion by water flowing in the stream bed.
-
-**Why it matters** (38 words): The monument protects a landscape featuring unique geological formations and native plant and animal species. Much of the ground is covered in communities of cryptobiotic soil crusts that prevent soil erosion and promote the retention of soil nutrients.
-
-## Organ Pipe Cactus National Monument (`usorganpipecactusnationa`)
-
-**Story** (45 words): Organ Pipe Cactus National Monument covers 1,340 km2 in southern Arizona, sharing a border with Mexico. It is one of the few places in the United States where the senita and organ pipe cactus grow wild, alongside many other plants native to the Sonoran Desert.
-
-**Why it matters** (33 words): In 1976 the monument was declared a Biosphere Reserve by UNESCO. It is bordered to the northwest by Cabeza Prieta National Wildlife Refuge and to the east by the Tohono Oʼodham Indian Reservation.
-
-## Padre Island National Seashore (`uspadreislandnationalsea`)
-
-**Story** (47 words): Padre Island National Seashore is the world's longest barrier island, located on Padre Island off the coast of South Texas, USA. Developed 4,500 to 5,000 years ago, it is part of the world's longest natural barrier bar system and hosts pristine beach, dune, and tidal flat environments.
-
-**Why it matters** (28 words): The park provides a nesting beach for endangered Kemp's ridley sea turtles and serves as an important habitat along the Central Flyway, a major migratory route for birds.
 

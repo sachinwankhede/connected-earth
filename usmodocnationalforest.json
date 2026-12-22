@@ -1,0 +1,21 @@
+{
+ "story": "Modoc National Forest is a 1,654,392-acre U.S. national forest located in Northeastern California. Established on November 29, 1904, it protects parts of Modoc, Lassen, and Siskiyou counties, and was named for the Modoc people. Most of the forest was covered by immense lava flows occurring over the last 500,000 years.",
+ "matters": "The eastern part of the forest contains the Warner Mountains, and the South Warner Wilderness lies within the forest. Due to elevation and precipitation differences, the forest hosts a large number of plant species, including old-growth areas.",
+ "id": "usmodocnationalforest",
+ "name": "Modoc National Forest",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3336,
+  "candidatesTokenCount": 150,
+  "totalTokenCount": 3486,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3336
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T13:19:04+00:00"
+}

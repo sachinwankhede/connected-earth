@@ -1,0 +1,21 @@
+{
+ "story": "The Maxwell National Wildlife Refuge is located in the high central plains of northeastern New Mexico and was established in 1965. Over 350 acres of the refuge are planted with wheat, corn, barley, and alfalfa.",
+ "matters": "The refuge was established as a feeding and resting area for migratory birds. It provides food for resident and migratory wildlife.",
+ "id": "usmaxwellnationalwildlif",
+ "name": "Maxwell National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3698,
+  "candidatesTokenCount": 86,
+  "totalTokenCount": 3784,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3698
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T13:18:11+00:00"
+}

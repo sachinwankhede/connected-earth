@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Long Hunter State Park is a state park located in Davidson County and Rutherford County, Tennessee, in the southeastern United States. It consists of approximately 2,600 acres and is mostly situated along the eastern shores of Percy Priest Lake. The park officially opened in 1978.",
+ "matters": "Native Americans were hunting in the Stones River Basin as early as 12,000 years ago, as evidenced by flint tools found on the grounds of Long Hunter State Park. The park also manages Sellars Farm, a state archaeological area.",
+ "id": "tnlonghunter",
+ "name": "Long Hunter State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2784,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2830,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2784
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T13:27:59+00:00"
+}

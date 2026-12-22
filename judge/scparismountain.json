@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Paris Mountain State Park is located in the U.S. state of South Carolina, five miles north of Greenville. The mountain is a monadnock that rises over 2,000 feet in the Piedmont region of the United States. Animal life on the mountain consists mostly of possums, foxes, and snakes.",
+ "matters": "The Piedmont region, which means foot of the mountain, covers a third of South Carolina and contains several other monadnocks in addition to Paris Mountain.",
+ "id": "scparismountain",
+ "name": "Paris Mountain State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4083,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 4128,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4083
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T13:21:51+00:00"
+}

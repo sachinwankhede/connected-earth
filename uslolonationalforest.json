@@ -1,0 +1,21 @@
+{
+ "story": "Lolo National Forest is a national forest located in western Montana, United States, with the western boundary being the state of Idaho. Created in 1906, the forest spans 2 million acres and includes four wilderness areas. It features a transitional forest with a high number of different plant and tree species influenced by continental and maritime weather.",
+ "matters": "The forest shelters 1,500 plant species, 60 species of mammals, 20 varieties of fish, and 300 species of birds, including large mammals like the grizzly, black bear, and cougar.",
+ "id": "uslolonationalforest",
+ "name": "Lolo National Forest",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4229,
+  "candidatesTokenCount": 134,
+  "totalTokenCount": 4363,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4229
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T13:13:18+00:00"
+}

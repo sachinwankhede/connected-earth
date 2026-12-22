@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Oconee State Park is located in the Blue Ridge Mountain region of South Carolina. This 1165-acre park was created by the Civilian Conservation Corps in the 1930s. It features cabins, camping, two small lakes, and eight nature and hiking trails.",
+ "matters": "The southern end of the Foothills Trail and the western end of the Oconee Passage of the Palmetto Trail are located in Oconee State Park.",
+ "id": "scoconee",
+ "name": "Oconee State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2054,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2100,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2054
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T13:21:33+00:00"
+}

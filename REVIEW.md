@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-1056 accepted by the checks, 95 rejected. Nothing here is in a place file yet. Read one page at a time:
+1080 accepted by the checks, 96 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to Frank Jackson State Park
 - [REVIEW-02.md](REVIEW-02.md): Gulf State Park to Crater of Diamonds State Park
@@ -61,16 +61,17 @@
 - [REVIEW-57.md](REVIEW-57.md): Cedar Breaks National Monument to Comanche National Grassland
 - [REVIEW-58.md](REVIEW-58.md): Crab Orchard National Wildlife Refuge to Effigy Mounds National Monument
 - [REVIEW-59.md](REVIEW-59.md): El Malpais National Monument to Gulf Islands National Seashore
-- [REVIEW-60.md](REVIEW-60.md): Hagerman Fossil Beds National Monument to Padre Island National Seashore
-- [REVIEW-61.md](REVIEW-61.md): Pictured Rocks National Lakeshore to Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site
-- [REVIEW-62.md](REVIEW-62.md): Iguazú National Park to Shiretoko
-- [REVIEW-63.md](REVIEW-63.md): Sian Ka'an Biosphere Reserve to Yasuní National Park
-- [REVIEW-64.md](REVIEW-64.md): Band-e Amir National Park to Zapata Swamp
-- [REVIEW-65.md](REVIEW-65.md): Troodos Mountains to Mole National Park
-- [REVIEW-66.md](REVIEW-66.md): Vikos-Aoös National Park to Korgalzhyn State Nature Reserve (Tengiz-Korgalzhyn Lakes)
-- [REVIEW-67.md](REVIEW-67.md): Kerguelen Islands (French Southern Lands reserve) to Lagoons of New Caledonia: Reef Diversity and Associated Ecosystems
-- [REVIEW-68.md](REVIEW-68.md): Indio Maiz Biological Reserve to Korean Demilitarized Zone
-- [REVIEW-69.md](REVIEW-69.md): Triglav National Park to Marawah Marine Biosphere Reserve
-- [REVIEW-70.md](REVIEW-70.md): Cairngorms National Park to Joseph H. Williams Tallgrass Prairie Preserve
-- [REVIEW-71.md](REVIEW-71.md): Allegheny National Forest to South Luangwa National Park
-- [REVIEW-rejected.md](REVIEW-rejected.md): 95 drafts the checks refused
+- [REVIEW-60.md](REVIEW-60.md): Hagerman Fossil Beds National Monument to Lake Roosevelt National Recreation Area
+- [REVIEW-61.md](REVIEW-61.md): Lava Beds National Monument to Modoc National Forest
+- [REVIEW-62.md](REVIEW-62.md): Mojave National Preserve to Sleeping Bear Dunes National Lakeshore
+- [REVIEW-63.md](REVIEW-63.md): Tonto National Monument to Manú National Park
+- [REVIEW-64.md](REVIEW-64.md): Monarch Butterfly Biosphere Reserve to Torres del Paine National Park
+- [REVIEW-65.md](REVIEW-65.md): Eduardo Avaroa Andean Fauna National Reserve to Exuma Cays Land and Sea Park
+- [REVIEW-66.md](REVIEW-66.md): Hautes Fagnes (High Fens) to Monte Alén National Park
+- [REVIEW-67.md](REVIEW-67.md): Dahlak Archipelago to Pic Macaya National Park
+- [REVIEW-68.md](REVIEW-68.md): Río Plátano Biosphere Reserve to Gauja National Park
+- [REVIEW-69.md](REVIEW-69.md): Al Shouf Cedar Nature Reserve to Varirata National Park and the Owen Stanley foothills
+- [REVIEW-70.md](REVIEW-70.md): Peneda-Gerês National Park to Central Suriname Nature Reserve
+- [REVIEW-71.md](REVIEW-71.md): Syrian Steppe and Palmyra to Delaware Bay and Bombay Hook
+- [REVIEW-72.md](REVIEW-72.md): Okefenokee National Wildlife Refuge to South Luangwa National Park
+- [REVIEW-rejected.md](REVIEW-rejected.md): 96 drafts the checks refused

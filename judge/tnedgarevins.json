@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts are accurate based on the source material and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Edgar Evins State Park is a state park in DeKalb County, Tennessee, in the southeastern United States. The park consists of 6,300 acres along the shores of Center Hill Lake.",
+ "matters": "Most of the park is coated in a second-growth hardwood forest typical of the Eastern Highland Rim.",
+ "id": "tnedgarevins",
+ "name": "Edgar Evins State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2289,
+  "candidatesTokenCount": 35,
+  "totalTokenCount": 2324,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2289
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T13:26:56+00:00"
+}

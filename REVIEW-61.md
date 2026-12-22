@@ -1,92 +1,92 @@
 # REVIEW-61.md
 
-## Pictured Rocks National Lakeshore (`uspicturedrocksnationall`)
+## Lava Beds National Monument (`uslavabedsnationalmonume`)
 
-**Story** (36 words): Pictured Rocks National Lakeshore is located in the Upper Peninsula of Michigan, United States, extending along Lake Superior. Designated in 1966, it was America's first national lakeshore and features colorful sandstone cliffs, waterfalls, and sand dunes.
+**Story** (26 words): Lava Beds National Monument is located in northeastern California. It includes more than 46,000 acres and has the largest concentration of lava tubes in North America.
 
-**Why it matters** (27 words): The U.S. Congress authorized the lakeshore to preserve a significant portion of the diminishing United States shoreline and its related geographic and scientific features for the public.
+**Why it matters** (21 words): The monument has lava tubes and a semi-arid desert environment that support a wide diversity of plant life and native wildlife.
 
-## Point Reyes National Seashore (`uspointreyesnationalseas`)
+## Little Pend Oreille National Wildlife Refuge (`uslittlependoreillenatio`)
 
-**Story** (46 words): Point Reyes National Seashore is a park preserve located on the Point Reyes Peninsula in Marin County, California. It covers 71,028 acres and features wild coastal beaches, headlands, estuaries, and uplands. No other U.S. national park south of Alaska hosts breeding hoofed megafauna and marine megafauna.
+**Story** (38 words): The Little Pend Oreille National Wildlife Refuge is located east of Colville, Washington, along the west slope of the Selkirk Mountain Range. It is the only mountainous, mixed-conifer forest refuge outside Alaska and the largest in Washington state.
 
-**Why it matters** (28 words): The park is part of the Golden Gate Biosphere Network and provides rich habitats that support a high diversity of wildlife, including dozens of rare and endangered plants.
+**Why it matters** (21 words): Wildlife found in the refuge include numerous songbirds, bald eagles, elk, black bears, timber wolves, cougars, moose, beavers, and white-tailed deer.
 
-## Saint Croix National Scenic Riverway (`ussaintcroixnationalscen`)
+## Loess Bluffs National Wildlife Refuge (`usloessbluffsnationalwil`)
 
-**Story** (45 words): Saint Croix National Scenic Riverway is a federally protected system of riverways located in eastern Minnesota and northwestern Wisconsin. It protects 252 miles of river, including the St. Croix River and the Namekagon River, and is the largest scenic riverway east of the Mississippi River.
+**Story** (57 words): Loess Bluffs National Wildlife Refuge is located in northwestern Missouri, United States, and covers 7,350 acres along the eastern edge of the Missouri River floodplain. Established in 1935 by President Franklin D. Roosevelt, it features impoundments, dikes, and a trail built by the Civilian Conservation Corps. It serves as a vital refuge and breeding ground for wildlife.
 
-**Why it matters** (21 words): It is one of the original eight National Wild and Scenic Rivers and is managed overall by the National Park Service.
+**Why it matters** (36 words): During spring and fall migrations, the refuge acts as a chokepoint for hundreds of thousands of ducks and geese on the Central Flyway. It also shelters hundreds of wintering bald eagles and thousands of trumpeter swans.
 
-## Santa Monica Mountains National Recreation Area (`ussantamonicamountainsna`)
+## Lolo National Forest (`uslolonationalforest`)
 
-**Story** (33 words): The Santa Monica Mountains National Recreation Area is located primarily in Southern California's Santa Monica Mountains in California, USA. It is the largest urban national park in the world and contains 153,075 acres.
+**Story** (57 words): Lolo National Forest is a national forest located in western Montana, United States, with the western boundary being the state of Idaho. Created in 1906, the forest spans 2 million acres and includes four wilderness areas. It features a transitional forest with a high number of different plant and tree species influenced by continental and maritime weather.
 
-**Why it matters** (29 words): It is one of the best examples of a Mediterranean climate ecosystem and protects one of the highest densities of archaeological resources in any mountain range in the world.
+**Why it matters** (29 words): The forest shelters 1,500 plant species, 60 species of mammals, 20 varieties of fish, and 300 species of birds, including large mammals like the grizzly, black bear, and cougar.
 
-## Scotts Bluff National Monument (`usscottsbluffnationalmon`)
+## Los Padres National Forest (`uslospadresnationalfores`)
 
-**Story** (44 words): Scotts Bluff National Monument is located in western Nebraska, United States. It protects over 3,000 acres of towering bluffs, mixed-grass prairie, rugged badlands, and a riparian area along the North Platte River. The site was designated as a National Monument on December 12, 1919.
+**Story** (49 words): Los Padres National Forest is a United States national forest in southern and central California. The forest is approximately 3,050 square miles in area, and elevations range from sea level to 8,847 feet. Many rivers have their points of origin within the forest, including the Carmel, Salinas, and Cuyama.
 
-**Why it matters** (25 words): The monument preserves historic overland trail remnants that served as an important landmark on the Oregon Trail, California Trail, Pony Express Trail, and Mormon Trail.
+**Why it matters** (36 words): The Los Padres Condor Range and River Protection Act of 1992 designated new wilderness that provides habitat for the endangered California condor. The American peregrine falcon is also entirely dependent on the forest for its survival.
 
-## Sleeping Bear Dunes National Lakeshore (`ussleepingbeardunesnatio`)
+## Lost Trail National Wildlife Refuge (`uslosttrailnationalwildl`)
 
-**Story** (46 words): Sleeping Bear Dunes National Lakeshore is located in the northwestern Lower Peninsula of Michigan, within Benzie and Leelanau counties. The park preserves 71,199 acres along a 35-mile stretch of Lake Michigan's eastern coastline. It is known for its dune formations, forests, beaches, and ancient glacial phenomena.
+**Story** (45 words): Lost Trail National Wildlife Refuge is an 8,834-acre National Wildlife Refuge located in Montana, established in 1999. The refuge consists of prairie and wetlands, and has a wide diversity of plant and animal species. It is part of the Western Montana National Wildlife Refuge Complex.
 
-**Why it matters** (31 words): The landscape was formed approximately 10,000 to 14,000 years ago during the Wisconsin glaciation. A section of the park was named the Sleeping Bear Dunes Wilderness by the United States Congress.
+**Why it matters** (30 words): Both the threatened grizzly bear and the endangered gray wolf live in the region, while the refuge itself provides a home for over 100 species of birds and many mammals.
 
-## Tonto National Monument (`ustontonationalmonument`)
+## Lower Klamath National Wildlife Refuge (`uslowerklamathnationalwi`)
 
-**Story** (43 words): Tonto National Monument is located in the Superstition Mountains, in Gila County of central Arizona. It lies on the northeastern edge of the Sonoran Desert ecoregion, featuring well-preserved cliff dwellings occupied by the Salado culture during the 13th, 14th, and early 15th centuries.
+**Story** (49 words): Lower Klamath National Wildlife Refuge is a National Wildlife Refuge of the United States on the border between California and Oregon. Established by President Theodore Roosevelt in 1908, it was the first waterfowl refuge in the United States. It includes shallow freshwater marshes, open water, grassy uplands, and croplands.
 
-**Why it matters** (31 words): The area includes a lush riparian area supported by the Salt River and is surrounded by the Tonto National Forest, serving as a home for native animals and characteristic saguaro cacti.
+**Why it matters** (30 words): Refuge objectives include the protection of habitat for flora and fauna, including migrating waterfowl, and preserving the biodiversity of the Klamath Basin. It works to integrate wetlands and sustainable agriculture.
 
-## Tule Springs Fossil Beds National Monument (`ustulespringsfossilbedsn`)
+## Lyndon B. Johnson National Grassland (`uslyndonbjohnsonnational`)
 
-**Story** (31 words): Tule Springs Fossil Beds National Monument is a United States National Monument near Las Vegas, Clark County, Nevada. Established in 2014, it covers 22,650 acres and protects Ice Age paleontological discoveries.
+**Story** (48 words): Lyndon B. Johnson National Grassland covers 20,309 acres in the Great Plains of the northern part of Texas near Decatur. Named after former U.S. president Lyndon B. Johnson, it is located primarily in the northern part of Wise County, with a small portion extending into southern Montague County.
 
-**Why it matters** (27 words): The monument protects part of the Tule Springs in the Upper Las Vegas Wash area, which also includes several patches of the rare Las Vegas bear poppy.
+**Why it matters** (31 words): The national grassland is administered together with all four national forests and two national grasslands located entirely in Texas, and serves as recreation and grazing land for cattle and other livestock.
 
-## Whiskeytown-Shasta-Trinity National Recreation Area (`uswhiskeytownshastatrini`)
+## Maggie L. Walker (`usmaggielwalker`)
 
-**Story** (57 words): The Whiskeytown–Shasta–Trinity National Recreation Area is located in northern California and was authorized in 1965 by the United States Congress. It spans a total of 246,087 acres and is divided into the Shasta, Trinity, and Whiskeytown Units, which encompass large reservoirs and surrounding natural features. Plant communities include riparian areas, chaparral, grasslands, woodlands, and mixed evergreen forests.
+**Story** (34 words): Maggie L. Walker is located in Virginia, USA, in the historic Jackson Ward neighborhood of Richmond. Walker's restored and furnished home has been designated a National Historic Site operated by the National Park Service.
 
-**Why it matters** (30 words): The recreation area offers wildlife viewing opportunities that include over sixty pairs of osprey, thirty pairs of nesting bald eagles, resident and migrating birds, and populations of deer and bears.
+**Why it matters** (27 words): The site honors Maggie Lena Walker, an American businessperson and teacher who became the first African-American woman to charter a bank and serve as a bank president.
 
-## Wupatki National Monument (`uswupatkinationalmonumen`)
+## Manistee National Forest (`usmanisteenationalforest`)
 
-**Story** (31 words): Wupatki National Monument is located in north-central Arizona, near Flagstaff. Established in 1924, it spans 35,422 acres and is rich in Native American archaeological sites built by the Ancient Pueblo People.
+**Story** (28 words): The Manistee National Forest is located in northwest lower Michigan and covers 540,187 acres. It features sandy terrain covered with trees, numerous lakes, and frontage on Lake Michigan.
 
-**Why it matters** (20 words): The monument is administered by the National Park Service in close conjunction with the nearby Sunset Crater Volcano National Monument.
+**Why it matters** (20 words): It provides habitat for fish and wildlife while offering resources for local industry such as timber, minerals, and energy production.
 
-## Cocos Island National Park (`whcocos`)
+## Mark Twain National Forest (`usmarktwainnationalfores`)
 
-**Story** (51 words): Cocos Island is a volcanic island in the Pacific Ocean administered by Costa Rica. It has an area of approximately 23.85 square kilometers and has been designated a Costa Rican National Park since 1978. Surrounded by deep waters, the island is known for its populations of hammerhead sharks, rays, and dolphins.
+**Story** (46 words): Mark Twain National Forest spans 29 counties in the southern half of Missouri and was established on September 11, 1939. President Franklin D. Roosevelt signed it into existence after extensive logging disappeared by the 1920s. It features Greer Spring, the largest spring on National Forest land.
 
-**Why it matters** (34 words): Cocos Island National Park became a UNESCO World Heritage Site due to the unique ecology of the island and its surrounding waters. Scuba divers admire the area for its populations of large marine species.
+**Why it matters** (31 words): The forest represents 11% of all forested land in Missouri and is mostly within the Ozarks, an ancient landscape featuring large permanent springs, caves, rocky barren glades, and old volcanic mountains.
 
-## Corcovado National Park (`whcorcovado`)
+## Maxwell National Wildlife Refuge (`usmaxwellnationalwildlif`)
 
-**Story** (55 words): Corcovado National Park is located on the Osa Peninsula in southwestern Costa Rica. Established on October 24, 1975, it covers an area of 424 square kilometres and is the largest park in the country. It features the largest primary forest on the American Pacific coastline and is home to Baird's tapir, jaguars, and scarlet macaws.
+**Story** (35 words): The Maxwell National Wildlife Refuge is located in the high central plains of northeastern New Mexico and was established in 1965. Over 350 acres of the refuge are planted with wheat, corn, barley, and alfalfa.
 
-**Why it matters** (34 words): The park is part of the Osa Conservation Area and houses 2.5% of the world's biodiversity. It preserves a vital lowland tropical forest and supports endangered species such as the Central American squirrel monkey.
+**Why it matters** (21 words): The refuge was established as a feeding and resting area for migratory birds. It provides food for resident and migratory wildlife.
 
-## Darién National Park (`whdarien`)
+## Mendocino National Forest (`usmendocinonationalfores`)
 
-**Story** (41 words): Darién National Park is a World Heritage Site in Panama covering 5,790 square kilometers. It acts as a natural bridge spanning North and South America and features rocky coastlines, mangroves, swamps, and tropical forests. Two native tribes dwell inside the park.
+**Story** (36 words): The Mendocino National Forest is located in the Coastal Mountain Range in northwestern California and comprises 913,306 acres. It is the only national forest in the state of California without a major paved road entering it.
 
-**Why it matters** (30 words): The park is rich in biodiversity and contains numerous threatened species. It is a protected area inhabited by humans and is adjacent to the Los Katíos National Park in Colombia.
+**Why it matters** (32 words): Mendocino National Forest and Los Padres National Forest are the only two national forests in California to have tule elk, which were reintroduced to the Lake Pillsbury Basin in the late 1970s.
 
-## Gros Morne National Park (`whgrosmorne`)
+## Mingo National Wildlife Refuge (`usmingonationalwildlifer`)
 
-**Story** (49 words): Gros Morne National Park covers 1,805 km2 on the west coast of Newfoundland, Canada. Named after Newfoundland's second-highest mountain peak, it features coastal, forest, bog, and alpine habitats. The park protects eroded remnants of a mountain range formed 1.2 billion years ago and showcases the process of continental drift.
+**Story** (44 words): The Mingo National Wildlife Refuge is a National Wildlife Refuge located in northwestern Stoddard and southeastern Wayne counties in Missouri. Established in 1945, it covers 21,676 acres. It is home to a wide variety of lowland swamp species and upland forest and field species.
 
-**Why it matters** (38 words): The park was designated a UNESCO World Heritage Site in 1987 for its geological history and exceptional scenery, illustrating the concept of plate tectonics. It also supports a wide range of terrestrial and marine wildlife across its habitats.
+**Why it matters** (32 words): The refuge provides critical habitat for migratory waterfowl in the Mississippi Flyway and protects the only remaining large tract of bottomland forest from the original native forest of the bootheel of Missouri.
 
-## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`)
+## Modoc National Forest (`usmodocnationalforest`)
 
-**Story** (51 words): Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in British Columbia, Canada. It protects an archipelago of 138 islands, covering nearly 5,000 square kilometres from mountain top to ocean depth. The landscapes vary from deep fjords to rugged mountains and coastal temperate rainforest.
+**Story** (50 words): Modoc National Forest is a 1,654,392-acre U.S. national forest located in Northeastern California. Established on November 29, 1904, it protects parts of Modoc, Lassen, and Siskiyou counties, and was named for the Modoc people. Most of the forest was covered by immense lava flows occurring over the last 500,000 years.
 
-**Why it matters** (38 words): The marine reserve is a primary feeding habitat of the North Pacific population of the humpback whale. It is also home to the Haida Gwaii black bear, a keystone species that transports salmon remains into the surrounding forests.
+**Why it matters** (37 words): The eastern part of the forest contains the Warner Mountains, and the South Warner Wilderness lies within the forest. Due to elevation and precipitation differences, the forest hosts a large number of plant species, including old-growth areas.
 

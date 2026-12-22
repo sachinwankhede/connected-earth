@@ -1,0 +1,21 @@
+{
+ "story": "Moosehorn National Wildlife Refuge is located in Maine, USA. The Baring Division covers 20,016 acres and the Edmunds Division covers 8,735 acres. The refuge provides important feeding and nesting habitat for many bird species, including waterfowl, wading birds, shorebirds, upland game birds, songbirds, and birds of prey.",
+ "matters": "The refuge manages the land to protect trust resources, which include migratory birds, endangered species, and wetlands. It is one of the northernmost National Wildlife Refuges in the Atlantic Flyway.",
+ "id": "usmoosehornnationalwildl",
+ "name": "Moosehorn National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4183,
+  "candidatesTokenCount": 128,
+  "totalTokenCount": 4311,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4183
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T13:21:00+00:00"
+}

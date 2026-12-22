@@ -1,0 +1,22 @@
+{
+ "story": "Little Missouri National Grassland is located in western North Dakota, United States, and covers 1,028,051 acres, making it the largest grassland in the country. A predominant feature of the grassland is colorful and beautiful badlands, a rugged terrain extensively eroded by wind and water.",
+ "matters": "The Little Missouri River meanders through the grassland, and White Butte, North Dakota's highest point, is located in the extreme southeast corner. Oil and gas exploration in the region has the potential for long term negative impacts on the soil, water, vegetation, and wildlife.",
+ "id": "uslittlemissourinational",
+ "name": "Little Missouri National Grassland",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2631,
+  "candidatesTokenCount": 132,
+  "totalTokenCount": 2763,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2631
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T13:12:23+00:00",
+ "rejected": "matters has 44 words (limit 40)"
+}

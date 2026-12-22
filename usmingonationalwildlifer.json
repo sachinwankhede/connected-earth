@@ -1,0 +1,21 @@
+{
+ "story": "The Mingo National Wildlife Refuge is a National Wildlife Refuge located in northwestern Stoddard and southeastern Wayne counties in Missouri. Established in 1945, it covers 21,676 acres. It is home to a wide variety of lowland swamp species and upland forest and field species.",
+ "matters": "The refuge provides critical habitat for migratory waterfowl in the Mississippi Flyway and protects the only remaining large tract of bottomland forest from the original native forest of the bootheel of Missouri.",
+ "id": "usmingonationalwildlifer",
+ "name": "Mingo National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4834,
+  "candidatesTokenCount": 113,
+  "totalTokenCount": 4947,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4834
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T13:18:46+00:00"
+}

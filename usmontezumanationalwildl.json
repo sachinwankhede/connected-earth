@@ -1,0 +1,21 @@
+{
+ "story": "Montezuma National Wildlife Refuge is located in the United States, operated by the United States Fish and Wildlife Service, and encompasses part of the Montezuma Swamp at the north end of Cayuga Lake. Opened in 1938, the 10,004-acre preserve is composed of swamps, pools, and channels and serves as a stopping point for migratory birds.",
+ "matters": "It is the largest contiguous wetland complex in the northeastern United States and comprises a portion of the larger Montezuma Wetlands Complex, playing a crucial role in offering essential migration and nesting grounds for various bird species.",
+ "id": "usmontezumanationalwildl",
+ "name": "Montezuma National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 5860,
+  "candidatesTokenCount": 136,
+  "totalTokenCount": 5996,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5860
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T13:20:43+00:00"
+}

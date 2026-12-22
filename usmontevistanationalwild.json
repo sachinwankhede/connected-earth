@@ -1,0 +1,21 @@
+{
+ "story": "Monte Vista National Wildlife Refuge is located in southern Colorado in the San Luis Valley. Established in 1953, it features diverse wetland habitats ranging from shallow wet meadows to open water. Up to 20,000 greater sandhill cranes pass through in the spring and fall.",
+ "matters": "It provides a habitat for wildlife, particularly waterfowl, and serves as a major stopover for migrating greater sandhill cranes moving between New Mexico and the northern United States and southern Canada.",
+ "id": "usmontevistanationalwild",
+ "name": "Monte Vista National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3492,
+  "candidatesTokenCount": 111,
+  "totalTokenCount": 3603,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3492
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T13:20:26+00:00"
+}

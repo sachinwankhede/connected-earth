@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-661 passed, 102 flagged. Read only these; the judge flags or passes and never edits.
+682 passed, 106 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -1021,4 +1021,44 @@ Judge: The description of predator-prey relationships is overly graphic for a ch
 Story: Raymond is located in Rhode Island, USA. Species recorded within about 1.5 km of the park location include the Black-capped Chickadee, Tufted Titmouse, Northern Cardinal, Common Eastern Bumble Bee, Eastern gray squirrel, Blue Jay, American Crow, White-breasted Nuthatch, Raccoon, and Coyote.
 
 Why: The area supports various feeding interactions between local species, such as the Coyote preying on the Eastern gray squirrel, Raccoon, and American Crow, and birds like the Black-capped Chickadee eating plants such as Common Greenbrier.
+
+## Cumberland Trail (`tncumberlandtrail`)
+
+Problems: Cumberland Road is also called Cumberland Trail
+
+Judge: The source text identifies these as two separate entities that may share a name, but the text incorrectly implies they are the same thing. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Cumberland Trail went through Cumberland Gap and is now part of the Justin P. Wilson Cumberland Trail State Park in Tennessee, USA.
+
+Why: Cumberland Road is also called Cumberland Trail and is now part of the National Road.
+
+## Fort Pillow State Historic Park (`tnfortpillow`)
+
+Problems: The texts omit the massacre of African-American Union troops.
+
+Judge: While the texts are factually accurate regarding the location and purpose, they describe a site of a documented massacre without any mention of the event, which is a significant omission for a historical site description intended for children. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Fort Pillow State Historic Park is located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre park preserves the American Civil War site of the Battle of Fort Pillow and features historic earthworks, a museum, and interpretive sites.
+
+Why: The site is rich in historic and archaeological significance, preserving the earthworks of a fort built in 1861 that controlled traffic on the Mississippi River during the American Civil War.
+
+## Natchez Trace State Park (`tnnatcheztrace`)
+
+Problems: The STORY claims the park covers more than 48,000 acres, but the SOURCE TEXT states the park was 10,154 acres.
+
+Judge: The acreage figure provided in the STORY contradicts the specific historical size mentioned in the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Natchez Trace State Park is a state park located in western Tennessee, in the United States. It covers more than 48,000 acres and was named for the historic Natchez Trace woodland path. The area includes several wilderness trails, camping, horseback riding, and waterfront activities.
+
+Why: The park was built during the New Deal on land bought from residents who could no longer farm the land due to erosion. Along with woodlands, the land included four lakes.
+
+## Nathan Bedford Forrest State Park (`tnnathanbedfordfor`)
+
+Problems: The text refers to the 'Tennessee River Folklife Center', but the source text identifies it as the 'Tennessee River Folklife Museum'.
+
+Judge: The name of the facility is incorrectly stated in the provided text compared to the source material. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Nathan Bedford Forrest State Park is situated on the western shore of the Kentucky Lake impoundment of the Tennessee River in Benton County, Tennessee, in the southeastern United States. Established in 1929, the park consists of 2,587 acres. It features Pilot Knob, which is one of the highest points in West Tennessee.
+
+Why: The park encompasses part of Forrest's operational area during the 1864 Battle of Johnsonville and protects features like Pilot Knob alongside the Tennessee River Folklife Center.
 

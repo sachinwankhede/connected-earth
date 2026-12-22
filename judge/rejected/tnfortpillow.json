@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The texts omit the massacre of African-American Union troops."
+ ],
+ "reason": "While the texts are factually accurate regarding the location and purpose, they describe a site of a documented massacre without any mention of the event, which is a significant omission for a historical site description intended for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Fort Pillow State Historic Park is located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre park preserves the American Civil War site of the Battle of Fort Pillow and features historic earthworks, a museum, and interpretive sites.",
+ "matters": "The site is rich in historic and archaeological significance, preserving the earthworks of a fort built in 1861 that controlled traffic on the Mississippi River during the American Civil War.",
+ "id": "tnfortpillow",
+ "name": "Fort Pillow State Historic Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1903,
+  "candidatesTokenCount": 84,
+  "totalTokenCount": 1987,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1903
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T13:27:11+00:00",
+ "rejected": "The texts omit the massacre of African-American Union troops."
+}

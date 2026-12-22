@@ -1,0 +1,21 @@
+{
+ "story": "The Manistee National Forest is located in northwest lower Michigan and covers 540,187 acres. It features sandy terrain covered with trees, numerous lakes, and frontage on Lake Michigan.",
+ "matters": "It provides habitat for fish and wildlife while offering resources for local industry such as timber, minerals, and energy production.",
+ "id": "usmanisteenationalforest",
+ "name": "Manistee National Forest",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 5085,
+  "candidatesTokenCount": 74,
+  "totalTokenCount": 5159,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5085
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T13:15:34+00:00"
+}

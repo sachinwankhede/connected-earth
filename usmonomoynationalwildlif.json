@@ -1,0 +1,21 @@
+{
+ "story": "Monomoy National Wildlife Refuge is a federal national wildlife refuge in the United States consisting of 3 offshore barrier islands and a parcel of land on the mainland called the Morris Island unit. Established in 1944, it covers 7,604 acres with varied habitats of oceans, salt and freshwater marshes, dunes, and freshwater ponds.",
+ "matters": "The refuge's goal is to provide habitat for migratory birds. The offshore islands contain sensitive ecosystems and provide critically important habitat for threatened shorebirds.",
+ "id": "usmonomoynationalwildlif",
+ "name": "Monomoy National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2572,
+  "candidatesTokenCount": 116,
+  "totalTokenCount": 2688,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2572
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T13:19:37+00:00"
+}

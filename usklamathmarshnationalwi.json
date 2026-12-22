@@ -1,0 +1,21 @@
+{
+ "story": "Klamath Marsh National Wildlife Refuge is located in Oregon, USA, and was established in 1958. Originally designated as Klamath Forest National Wildlife Refuge, it primarily consists of 40,000 acres. During summer months, visitors can canoe in Wocus Bay for wildlife observation.",
+ "matters": "This large natural marsh provides important nesting, feeding, and resting habitat for waterfowl, while surrounding meadowlands and pine forests support diverse wildlife including sandhill cranes, great gray owls, and Rocky Mountain elk.",
+ "id": "usklamathmarshnationalwi",
+ "name": "Klamath Marsh National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2781,
+  "candidatesTokenCount": 118,
+  "totalTokenCount": 2899,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2781
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T13:10:58+00:00"
+}

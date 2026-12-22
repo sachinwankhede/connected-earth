@@ -516,6 +516,12 @@ Story: The Hoosier National Forest is a property managed by the United States Fo
 
 Why: The forest includes the Charles C. Deam Wilderness Area, which is the only recognized wilderness area left in Indiana. It also contains the Clover Lick Barrens, where vegetation is more typical of that found on prairies in the Great Plains.
 
+## Little Missouri National Grassland (`uslittlemissourinational`) - matters has 44 words (limit 40)
+
+Story: Little Missouri National Grassland is located in western North Dakota, United States, and covers 1,028,051 acres, making it the largest grassland in the country. A predominant feature of the grassland is colorful and beautiful badlands, a rugged terrain extensively eroded by wind and water.
+
+Why: The Little Missouri River meanders through the grassland, and White Butte, North Dakota's highest point, is located in the extreme southeast corner. Oil and gas exploration in the region has the potential for long term negative impacts on the soil, water, vegetation, and wildlife.
+
 ## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`) - story has 70 words (limit 60)
 
 Story: Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in southernmost Haida Gwaii, 130 kilometres off the mainland of British Columbia, Canada. It protects an archipelago of 138 islands, with close to 90% of the land being forested. The area ranges from deep fjords to rugged mountains and is cooperatively managed by the Council of the Haida Nation and the Government of Canada.

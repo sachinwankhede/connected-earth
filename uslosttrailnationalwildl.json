@@ -1,0 +1,21 @@
+{
+ "story": "Lost Trail National Wildlife Refuge is an 8,834-acre National Wildlife Refuge located in Montana, established in 1999. The refuge consists of prairie and wetlands, and has a wide diversity of plant and animal species. It is part of the Western Montana National Wildlife Refuge Complex.",
+ "matters": "Both the threatened grizzly bear and the endangered gray wolf live in the region, while the refuge itself provides a home for over 100 species of birds and many mammals.",
+ "id": "uslosttrailnationalwildl",
+ "name": "Lost Trail National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3734,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 3840,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3734
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T13:14:25+00:00"
+}

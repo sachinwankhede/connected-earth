@@ -1,0 +1,21 @@
+{
+ "story": "Loess Bluffs National Wildlife Refuge is located in northwestern Missouri, United States, and covers 7,350 acres along the eastern edge of the Missouri River floodplain. Established in 1935 by President Franklin D. Roosevelt, it features impoundments, dikes, and a trail built by the Civilian Conservation Corps. It serves as a vital refuge and breeding ground for wildlife.",
+ "matters": "During spring and fall migrations, the refuge acts as a chokepoint for hundreds of thousands of ducks and geese on the Central Flyway. It also shelters hundreds of wintering bald eagles and thousands of trumpeter swans.",
+ "id": "usloessbluffsnationalwil",
+ "name": "Loess Bluffs National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 5330,
+  "candidatesTokenCount": 135,
+  "totalTokenCount": 5465,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5330
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T13:13:01+00:00"
+}

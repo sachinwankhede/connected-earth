@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source material and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Urban St. Louis is located in Missouri, USA, with coordinates 38.63, -90.25. It is home to Forest Park, a public park in western St. Louis covering 1,326 acres that opened in 1876. The park features meadows, trees, ponds, lakes, and freshwater streams, and has restored prairie and wetlands areas that attract a greater variety of birds and wildlife.",
+ "matters": "The park's restored natural habitats reduce flooding and attract an increased variety of birds and wildlife. These habitats provide homes for many species, including urban coyotes, peregrine falcons, Cooper's hawks, and raccoons.",
+ "id": "stlurban",
+ "name": "Urban St. Louis",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7475,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 7520,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7475
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T13:24:16+00:00"
+}

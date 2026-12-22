@@ -1,0 +1,21 @@
+{
+ "story": "Lower Klamath National Wildlife Refuge is a National Wildlife Refuge of the United States on the border between California and Oregon. Established by President Theodore Roosevelt in 1908, it was the first waterfowl refuge in the United States. It includes shallow freshwater marshes, open water, grassy uplands, and croplands.",
+ "matters": "Refuge objectives include the protection of habitat for flora and fauna, including migrating waterfowl, and preserving the biodiversity of the Klamath Basin. It works to integrate wetlands and sustainable agriculture.",
+ "id": "uslowerklamathnationalwi",
+ "name": "Lower Klamath National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4473,
+  "candidatesTokenCount": 116,
+  "totalTokenCount": 4589,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4473
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T13:14:42+00:00"
+}

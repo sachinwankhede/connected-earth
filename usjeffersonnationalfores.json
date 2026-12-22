@@ -1,0 +1,21 @@
+{
+ "story": "Jefferson National Forest was formed on April 21, 1936, in Virginia, West Virginia, Kentucky, and Tennessee. It was combined with another forest into an administrative entity covering land in the Appalachian Mountains. Animals such as the black bear, bobcat, and white-tailed deer inhabit the forests.",
+ "matters": "The forests contain approximately 230,000 acres of old-growth forests representing all of the major forest communities found within them. The mountainous terrain supports over 50 species of trees.",
+ "id": "usjeffersonnationalfores",
+ "name": "Jefferson National Forest",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 5037,
+  "candidatesTokenCount": 121,
+  "totalTokenCount": 5158,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5037
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T13:10:26+00:00"
+}

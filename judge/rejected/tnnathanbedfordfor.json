@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text refers to the 'Tennessee River Folklife Center', but the source text identifies it as the 'Tennessee River Folklife Museum'."
+ ],
+ "reason": "The name of the facility is incorrectly stated in the provided text compared to the source material.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Nathan Bedford Forrest State Park is situated on the western shore of the Kentucky Lake impoundment of the Tennessee River in Benton County, Tennessee, in the southeastern United States. Established in 1929, the park consists of 2,587 acres. It features Pilot Knob, which is one of the highest points in West Tennessee.",
+ "matters": "The park encompasses part of Forrest's operational area during the 1864 Battle of Johnsonville and protects features like Pilot Knob alongside the Tennessee River Folklife Center.",
+ "id": "tnnathanbedfordfor",
+ "name": "Nathan Bedford Forrest State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5960,
+  "candidatesTokenCount": 77,
+  "totalTokenCount": 6037,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5960
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T13:28:46+00:00",
+ "rejected": "The text refers to the 'Tennessee River Folklife Center', but the source text identifies it as the 'Tennessee River Folklife Museum'."
+}
