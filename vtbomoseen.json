@@ -1,0 +1,21 @@
+{
+ "story": "Bomoseen State Park is a 3,576-acre state park located in the Taconic Mountains on the western shore of Lake Bomoseen, Vermont, USA. Its boundaries surround nearby Glen Lake and forested land comprising the camping area that is Half Moon Pond State Park.",
+ "matters": "The Glen Lake Trail connects the Bomoseen campground with the Half Moon campground. Park rangers offer interpretive programs including night hikes, campfire programs, amphibian explorations, and nature crafts and games.",
+ "id": "vtbomoseen",
+ "name": "Bomoseen State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2376,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 2482,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2376
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T20:42:18+00:00"
+}

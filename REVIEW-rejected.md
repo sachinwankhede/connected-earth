@@ -570,6 +570,18 @@ Story: Staunton River State Park is a state park in Virginia located along the S
 
 Why: The park is named for the Staunton River, which forms part of its boundary. These rivers form the Roanoke River basin, and the section of land starting at the park and continuing downstream beside the Roanoke River was known as the Roanoke River valley.
 
+## Lake Carmi State Park (`vtlakecarmi`) - matters has 66 characters (the place check needs 80 to 520)
+
+Story: Lake Carmi State Park is a day-use state park near Enosburg Falls, Vermont in the United States. Located on Vermont Route 236, the park includes over two miles of frontage on the south and east shore of Lake Carmi.
+
+Why: The state has designated 140 acres as Lake Carmi Bog Natural Area.
+
+## North Hero State Park (`vtnorthhero`) - matters has 57 characters (the place check needs 80 to 520)
+
+Story: North Hero State Park is a 399-acre day use state park on Lake Champlain in North Hero, Vermont. It features a beach area, concrete boat ramp, and picnic area.
+
+Why: The park is a stop on the Lake Champlain Paddlers' Trail.
+
 ## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`) - story has 70 words (limit 60)
 
 Story: Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in southernmost Haida Gwaii, 130 kilometres off the mainland of British Columbia, Canada. It protects an archipelago of 138 islands, with close to 90% of the land being forested. The area ranges from deep fjords to rugged mountains and is cooperatively managed by the Council of the Haida Nation and the Government of Canada.

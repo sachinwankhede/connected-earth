@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-1172 accepted by the checks, 104 rejected. Nothing here is in a place file yet. Read one page at a time:
+1195 accepted by the checks, 106 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to Frank Jackson State Park
 - [REVIEW-02.md](REVIEW-02.md): Gulf State Park to Crater of Diamonds State Park
@@ -70,15 +70,16 @@
 - [REVIEW-66.md](REVIEW-66.md): Wheeler National Wildlife Refuge to Fremont Indian State Park and Museum
 - [REVIEW-67.md](REVIEW-67.md): Goblin Valley State Park to Chippokes Plantation State Park
 - [REVIEW-68.md](REVIEW-68.md): Douthat State Park to Seven Bends State Park
-- [REVIEW-69.md](REVIEW-69.md): Sky Meadows State Park to Lord Howe Island Group
-- [REVIEW-70.md](REVIEW-70.md): Lorentz National Park to Tasmanian Wilderness World Heritage Area
-- [REVIEW-71.md](REVIEW-71.md): Tikal National Park to Hohe Tauern National Park
-- [REVIEW-72.md](REVIEW-72.md): Hirkan National Park to Los Haitises National Park
-- [REVIEW-73.md](REVIEW-73.md): El Imposible National Park to Bijagós Archipelago Biosphere Reserve
-- [REVIEW-74.md](REVIEW-74.md): Iwokrama Forest to Issyk-Kul Biosphere Reserve
-- [REVIEW-75.md](REVIEW-75.md): Nam Et-Phou Louey National Protected Area to Deosai National Park
-- [REVIEW-76.md](REVIEW-76.md): Judean Desert and Wadi Qelt to Daallo Forest
-- [REVIEW-77.md](REVIEW-77.md): The Sudd (Ramsar wetland) to Connecticut River Estuary
-- [REVIEW-78.md](REVIEW-78.md): Rock Creek Park to Nuratau-Kyzylkum Biosphere Reserve
-- [REVIEW-79.md](REVIEW-79.md): Espiritu Santo Highland Forest to South Luangwa National Park
-- [REVIEW-rejected.md](REVIEW-rejected.md): 104 drafts the checks refused
+- [REVIEW-69.md](REVIEW-69.md): Sky Meadows State Park to Hazen's Notch State Park
+- [REVIEW-70.md](REVIEW-70.md): Jamaica State Park to Cocos Island National Park
+- [REVIEW-71.md](REVIEW-71.md): Corcovado National Park to El Pinacate and Gran Desierto de Altar Biosphere Reserve
+- [REVIEW-72.md](REVIEW-72.md): Plitvice Lakes National Park to Western Caucasus
+- [REVIEW-73.md](REVIEW-73.md): Wood Buffalo National Park to Pirin National Park
+- [REVIEW-74.md](REVIEW-74.md): W National Park and Arly (Burkina Faso) to Colo-i-Suva Forest Reserve
+- [REVIEW-75.md](REVIEW-75.md): Oulanka National Park to Hula Valley (Hula Nature Reserve and Agamon Hula)
+- [REVIEW-76.md](REVIEW-76.md): Gran Paradiso National Park to Müllerthal and Upper Sûre forests
+- [REVIEW-77.md](REVIEW-77.md): Lake Ohrid Region to Farasan Islands Marine Reserve
+- [REVIEW-78.md](REVIEW-78.md): Djoudj National Bird Sanctuary to Fazao-Malfakassa National Park
+- [REVIEW-79.md](REVIEW-79.md): Caroni Swamp to Pascagoula River
+- [REVIEW-80.md](REVIEW-80.md): Platte River sandhill crane migration (central Platte valley) to South Luangwa National Park
+- [REVIEW-rejected.md](REVIEW-rejected.md): 106 drafts the checks refused

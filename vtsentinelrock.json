@@ -1,0 +1,21 @@
+{
+ "story": "Sentinel Rock State Park covers 356 acres in Westmore, Vermont. Named after a huge glacial boulder called Sentinel Rock, the park features a parking area, interpretative signage, and ADA accessible trails.",
+ "matters": "The land was donated to the state in 1997 by owner Windsor Wright, and portions of the park continue to be managed as sustainable agricultural and forest land.",
+ "id": "vtsentinelrock",
+ "name": "Sentinel Rock State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2576,
+  "candidatesTokenCount": 92,
+  "totalTokenCount": 2668,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2576
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T20:47:44+00:00"
+}

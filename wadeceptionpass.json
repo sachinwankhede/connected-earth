@@ -1,0 +1,21 @@
+{
+ "story": "Deception Pass State Park is a 3,854-acre state park located in Washington state on nine islands. Established on April 17, 1922, it is one of Washington's oldest state parks. The park includes diverse landscapes such as rocky beaches, wetlands, and old-growth forests.",
+ "matters": "The park provides a home for a variety of marine life and coastal Pacific Northwest flora. Its undersea natural resources are protected as part of the National System of Marine Protected Areas.",
+ "id": "wadeceptionpass",
+ "name": "Deception Pass State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 5707,
+  "candidatesTokenCount": 117,
+  "totalTokenCount": 5824,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5707
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T20:49:28+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Emerald Lake State Park is a state park in the town of Dorset, Vermont, United States. It is the home of Emerald Lake, which is named for its emerald color. The state park is 430 acres in size.",
+ "matters": "The state has designated 4 acres as the Emerald Lake Natural Area on a steep bank at the south end of the park. The old-growth forest here features hemlock, sugar maples and other hardwood species.",
+ "id": "vtemeraldlake",
+ "name": "Emerald Lake State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3026,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 3132,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3026
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T20:44:35+00:00"
+}

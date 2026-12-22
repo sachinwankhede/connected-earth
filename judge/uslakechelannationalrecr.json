@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lake Chelan National Recreation Area is located in Washington, USA. It encompasses an area of 61,958 acres including the northern end of Lake Chelan and the surrounding area of the Stehekin Valley and the Stehekin River. The area is managed by the U.S. National Park Service as part of the North Cascades National Park Service Complex.",
+ "matters": "The recreation area acts like a passageway for both humans and animals alike to the northern Cascade Mountains region. Lake Chelan reaches a 1,500-foot depth, and spans over 50 miles.",
+ "id": "uslakechelannationalrecr",
+ "name": "Lake Chelan National Recreation Area",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3596,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3641,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3596
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T20:54:04+00:00"
+}

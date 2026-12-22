@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate based on the provided source material and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Katahdin Woods and Waters National Monument spans 87,563 acres of mountains and forestland in northern Penobscot County, Maine. President Barack Obama proclaimed the land as a national monument on August 24, 2016. Native animals found here include moose, bobcats, bald eagles, salmon, and Canada lynx.",
+ "matters": "The monument is located on the eastern border of Maine's Baxter State Park and includes a section of the East Branch Penobscot River. The Penobscot Nation inhabited the area for more than 11,000 years.",
+ "id": "uskatahdinwoodsandwaters",
+ "name": "Katahdin Woods and Waters National Monument",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2821,
+  "candidatesTokenCount": 36,
+  "totalTokenCount": 2857,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2821
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T20:53:17+00:00"
+}

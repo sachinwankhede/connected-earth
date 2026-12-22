@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The American peregrine falcon is also entirely dependent on the forest for its survival."
+ ],
+ "reason": "The source text states the falcon is dependent on the forest, but this is an ecological claim that is not supported by the provided source text, which only mentions it is present.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Los Padres National Forest is a United States national forest in southern and central California. The forest is approximately 3,050 square miles in area, and elevations range from sea level to 8,847 feet. Many rivers have their points of origin within the forest, including the Carmel, Salinas, and Cuyama.",
+ "matters": "The Los Padres Condor Range and River Protection Act of 1992 designated new wilderness that provides habitat for the endangered California condor. The American peregrine falcon is also entirely dependent on the forest for its survival.",
+ "id": "uslospadresnationalfores",
+ "name": "Los Padres National Forest",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6046,
+  "candidatesTokenCount": 81,
+  "totalTokenCount": 6127,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6046
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T20:55:58+00:00",
+ "rejected": "The American peregrine falcon is also entirely dependent on the forest for its survival."
+}

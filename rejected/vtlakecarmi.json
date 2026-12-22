@@ -1,0 +1,22 @@
+{
+ "story": "Lake Carmi State Park is a day-use state park near Enosburg Falls, Vermont in the United States. Located on Vermont Route 236, the park includes over two miles of frontage on the south and east shore of Lake Carmi.",
+ "matters": "The state has designated 140 acres as Lake Carmi Bog Natural Area.",
+ "id": "vtlakecarmi",
+ "name": "Lake Carmi State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2967,
+  "candidatesTokenCount": 79,
+  "totalTokenCount": 3046,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2967
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T20:45:44+00:00",
+ "rejected": "matters has 66 characters (the place check needs 80 to 520)"
+}

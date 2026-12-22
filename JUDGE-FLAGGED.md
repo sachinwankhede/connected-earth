@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-773 passed, 115 flagged. Read only these; the judge flags or passes and never edits.
+797 passed, 116 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -1151,4 +1151,14 @@ Judge: The source text defines the place as a parkway (a road), not a forest, ev
 Story: The George Washington Memorial Parkway is a forest spanning the District of Columbia, Maryland, and Virginia, United States. It runs along the south bank of the Potomac River.
 
 Why: The parkway provides protection for the Potomac Palisades and connects various historic sites and natural areas.
+
+## Los Padres National Forest (`uslospadresnationalfores`)
+
+Problems: The American peregrine falcon is also entirely dependent on the forest for its survival.
+
+Judge: The source text states the falcon is dependent on the forest, but this is an ecological claim that is not supported by the provided source text, which only mentions it is present. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Los Padres National Forest is a United States national forest in southern and central California. The forest is approximately 3,050 square miles in area, and elevations range from sea level to 8,847 feet. Many rivers have their points of origin within the forest, including the Carmel, Salinas, and Cuyama.
+
+Why: The Los Padres Condor Range and River Protection Act of 1992 designated new wilderness that provides habitat for the endangered California condor. The American peregrine falcon is also entirely dependent on the forest for its survival.
 

@@ -1,0 +1,21 @@
+{
+ "story": "Lowell Lake State Park is a day use state park on 102-acre Lowell Lake in Londonderry, Vermont, United States. Activities include non-motorized boating, shoreline fishing, and picnic facilities. The Lowell Lake Trail is a loop approximately 3.5 miles in length, which encircles the lake and features a Revolutionary War-era cemetery along the way.",
+ "matters": "The park provides a natural habitat and ecosystem where species such as the North American beaver, moose, coyote, and eastern white pine interact.",
+ "id": "vtlowelllake",
+ "name": "Lowell Lake State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2368,
+  "candidatesTokenCount": 115,
+  "totalTokenCount": 2483,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2368
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T20:46:01+00:00"
+}

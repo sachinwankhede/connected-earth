@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, child-friendly, and fully supported by the provided source material.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Kofa National Wildlife Refuge is located in Arizona in the southwestern United States. Established in 1939, it encompasses over 665,400 acres of the Yuma Desert region of the Sonoran Desert. The rugged area features the Kofa Mountains and provides a home for desert bighorn sheep.",
+ "matters": "The refuge was created to protect desert bighorn sheep, which were in danger of extinction. Today, the bighorn sheep herd has increased substantially and provides animals for transplanting throughout Arizona and neighboring states.",
+ "id": "uskofanationalwildlifere",
+ "name": "Kofa National Wildlife Refuge",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3102,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 3144,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3102
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T20:53:48+00:00"
+}

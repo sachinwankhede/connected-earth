@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Hagerman Fossil Beds National Monument is a 4,351-acre Pliocene-age site located in Idaho, USA, near Hagerman. It is internationally significant for protecting one of the richest known fossil deposits from the Blancan North American Land Mammal Age, including the largest known concentration of the fossil Hagerman horse.",
+ "matters": "The monument protects fossils dating from 3.07 million to at least 4 million years ago that represent at least 200 species, such as Camelops and Lontra weiri.",
+ "id": "ushagermanfossilbedsnati",
+ "name": "Hagerman Fossil Beds National Monument",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2071,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2116,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2071
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T20:50:50+00:00"
+}

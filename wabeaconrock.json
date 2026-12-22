@@ -1,0 +1,21 @@
+{
+ "story": "Beacon Rock State Park is a geologic preserve and public recreation area in Skamania County, Washington, United States. Established in 1935, the park covers 4,464 acres and features an 848-foot basalt volcanic plug named Beacon Rock on the north shore of the Columbia River.",
+ "matters": "The park includes 9,500 feet of Columbia River shoreline and forested uplands with hiking trails that lead to the summit of Hamilton Mountain and views of Bonneville Dam.",
+ "id": "wabeaconrock",
+ "name": "Beacon Rock State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2601,
+  "candidatesTokenCount": 117,
+  "totalTokenCount": 2718,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2601
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T20:48:19+00:00"
+}

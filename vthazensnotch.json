@@ -1,0 +1,21 @@
+{
+ "story": "Hazen's Notch State Park is a 307-acre state park located in the town of Westfield, Vermont, United States. It features the height of land of Hazen's Notch, a mountain pass in the northern Green Mountains of Vermont.",
+ "matters": "The park includes the 273-acre Hazen's Notch Natural Area, which features cliffs of serpentine rock that support rare alpine and serpentine-adapted plant species, and where peregrine falcons have nested historically.",
+ "id": "vthazensnotch",
+ "name": "Hazen's Notch State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2035,
+  "candidatesTokenCount": 114,
+  "totalTokenCount": 2149,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2035
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T20:45:10+00:00"
+}

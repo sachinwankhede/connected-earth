@@ -1,0 +1,21 @@
+{
+ "story": "Blake Island is a Puget Sound island in Kitsap County, Washington, United States, that is preserved as Blake Island Marine State Park. The park covers 1,127 acres with five miles of shoreline. It is home to a variety of wildlife, including deer that sometimes swim from the mainland.",
+ "matters": "The island is a state park managed by the Washington State Parks and Recreation Commission. It is reachable by tour boat or private watercraft.",
+ "id": "wablakeisland",
+ "name": "Blake Island",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2941,
+  "candidatesTokenCount": 98,
+  "totalTokenCount": 3039,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2941
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T20:48:34+00:00"
+}

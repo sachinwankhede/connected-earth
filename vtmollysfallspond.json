@@ -1,0 +1,21 @@
+{
+ "story": "Molly's Falls Pond State Park is a state park in Cabot and Marshfield, Vermont. It covers 1,064 acres and surrounds Molly's Falls Pond, a reservoir also known as Marshfield Reservoir that was created in the late 1920s.",
+ "matters": "The property was bought from the Vermont Land Trust with funds from the federal Forest Legacy Program to allow the State to acquire the land.",
+ "id": "vtmollysfallspond",
+ "name": "Molly's Falls Pond State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2282,
+  "candidatesTokenCount": 94,
+  "totalTokenCount": 2376,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2282
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T20:46:16+00:00"
+}

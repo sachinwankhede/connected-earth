@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the forest's size, location, wildlife, and geography.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Hiawatha National Forest is a 894,836-acre National Forest in the Upper Peninsula of the state of Michigan in the United States. Many wildlife species roam in this forest including Great Lakes wolves, white-tailed deer, golden eagles, black bears, moose, coyotes, bobcats, bald eagles, beavers, red foxes, river otters, Canadian lynxes, hawks, muskrats, weasels, sandhill cranes, minks, cougars, and wild turkeys.",
+ "matters": "The forest has over 100 miles of shoreline and both units have shoreline on both Lake Superior and Lake Michigan. The east unit also has shoreline on Lake Huron and includes Round Island and its lighthouse.",
+ "id": "ushiawathanationalforest",
+ "name": "Hiawatha National Forest",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4460,
+  "candidatesTokenCount": 49,
+  "totalTokenCount": 4509,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4460
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T20:51:26+00:00"
+}

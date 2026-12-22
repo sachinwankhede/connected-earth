@@ -1,0 +1,21 @@
+{
+ "story": "Darling State Park is located in Vermont, USA. It is home to wildlife species including the American black bear and the American red squirrel.",
+ "matters": "The park supports various living species such as the American black bear, which eats Canadian Bunchberry and Wild Sarsaparilla.",
+ "id": "vtdarling",
+ "name": "Darling State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2148,
+  "candidatesTokenCount": 68,
+  "totalTokenCount": 2216,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2148
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T20:44:00+00:00"
+}

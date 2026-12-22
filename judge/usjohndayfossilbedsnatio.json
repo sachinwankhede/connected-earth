@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, supported by the source, and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "John Day Fossil Beds National Monument is located in east-central Oregon. It covers 13,944 acres of semi-desert shrublands, riparian zones, and colorful badlands across three separate units. The park is known for its well-preserved layers of fossil plants and mammals.",
+ "matters": "The monument preserves fossil plants and mammals that lived in the region between the late Eocene and the late Miocene. Paleontologists have been studying these important fossils since the 19th century.",
+ "id": "usjohndayfossilbedsnatio",
+ "name": "John Day Fossil Beds National Monument",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3552,
+  "candidatesTokenCount": 43,
+  "totalTokenCount": 3595,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3552
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T20:52:45+00:00"
+}

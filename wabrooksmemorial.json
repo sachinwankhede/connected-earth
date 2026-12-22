@@ -1,0 +1,21 @@
+{
+ "story": "Brooks Memorial State Park is located in Washington, USA in the southern Cascade Mountains. Established after the state acquired land between 1944 and 1957, the 682-acre state park features hiking and equestrian trails through ponderosa pine forest.",
+ "matters": "The park features a ponderosa pine forest along a prong of the Little Klickitat River and provides habitat for wildlife viewing.",
+ "id": "wabrooksmemorial",
+ "name": "Brooks Memorial State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2084,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 2181,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2084
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T20:48:53+00:00"
+}

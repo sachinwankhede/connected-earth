@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, age-appropriate, and supported by the provided source material.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lava Beds National Monument is located in northeastern California. It includes more than 46,000 acres and has the largest concentration of lava tubes in North America.",
+ "matters": "The monument has lava tubes and a semi-arid desert environment that support a wide diversity of plant life and native wildlife.",
+ "id": "uslavabedsnationalmonume",
+ "name": "Lava Beds National Monument",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3721,
+  "candidatesTokenCount": 41,
+  "totalTokenCount": 3762,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3721
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T20:54:52+00:00"
+}

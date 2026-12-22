@@ -1,0 +1,22 @@
+{
+ "story": "North Hero State Park is a 399-acre day use state park on Lake Champlain in North Hero, Vermont. It features a beach area, concrete boat ramp, and picnic area.",
+ "matters": "The park is a stop on the Lake Champlain Paddlers' Trail.",
+ "id": "vtnorthhero",
+ "name": "North Hero State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2804,
+  "candidatesTokenCount": 69,
+  "totalTokenCount": 2873,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2804
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T20:47:07+00:00",
+ "rejected": "matters has 57 characters (the place check needs 80 to 520)"
+}

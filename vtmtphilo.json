@@ -1,0 +1,21 @@
+{
+ "story": "Mount Philo State Park is a state park located in Charlotte, Vermont. The 237-acre park protects the area around Mount Philo and was established in 1924 as Vermont's first state park.",
+ "matters": "From September to November, Mount Philo is an excellent viewpoint for migrating raptors, including falcons, accipiters, and buteos.",
+ "id": "vtmtphilo",
+ "name": "Mt. Philo State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2330,
+  "candidatesTokenCount": 92,
+  "totalTokenCount": 2422,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2330
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T20:46:32+00:00"
+}

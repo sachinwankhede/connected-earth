@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Kaibab National Forest borders both the north and south rims of the Grand Canyon in north-central Arizona, United States. Its 1.6 million acres is divided into three sections and features trees like ponderosa pine, aspen, and oak, alongside wildlife such as mule deer and Abert's squirrels.",
+ "matters": "The forest includes four designated wilderness areas and shelters various native animals and plants. Part of the area is set aside for the protection of game animals and birds as a breeding place.",
+ "id": "uskaibabnationalforest",
+ "name": "Kaibab National Forest",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4099,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 4144,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4099
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T20:53:01+00:00"
+}
