@@ -25,7 +25,9 @@ class Backfill(unittest.TestCase):
             json.dump({'n': pid, 'r': [[0, 0, 1, 1, 2, 2]], 's': src}, open(os.path.join(d, 'data/outlines', pid + '.json'), 'w'))
             json.dump({'id': pid, 'name': pid.upper(), 'lat': 1.0, 'lon': 2.0, 'park': True}, open(os.path.join(d, 'data/places', pid + '.json'), 'w'))
             recs[pid] = {'source': src, 'licence': 'x', 'built': '2026-01-01', 'checkedAt': '2026-01-01'}
-        json.dump(recs, open(os.path.join(d, 'data/outline_records.json'), 'w')); return d
+        for pid, r in recs.items():
+            os.makedirs(os.path.join(d, 'data/outline-records', pid[:2]), exist_ok=True); json.dump(r, open(os.path.join(d, 'data/outline-records', pid[:2], pid + '.json'), 'w'))
+        return d
 
     def test_stores_same_and_lists_different(self):
         import json

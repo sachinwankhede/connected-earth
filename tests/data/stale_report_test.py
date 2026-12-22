@@ -16,7 +16,7 @@ class Report(unittest.TestCase):
     def test_counts_and_notes(self):
         with tempfile.TemporaryDirectory() as r:
             put(r, 'data/outlines/a.json', {'n': 1}); put(r, 'data/outlines/b.json', {'n': 1})
-            put(r, 'data/outline_records.json', {'a': {'inputs': {'lat': 1, 'lon': 2, 'name': 'a'}}, 'c': {}})
+            put(r, 'data/outline-records/a/a.json', {'inputs': {'lat': 1, 'lon': 2, 'name': 'a'}}); put(r, 'data/outline-records/c/c.json', {})
             a = {'story': 'x', 'nodes': [{'id': 'g', 'sp': 's'}], 'raw': []}
             put(r, 'data/places/a.json', a); put(r, 'data/places/b.json', {'story': 'y', 'nodes': [{'id': 'g', 'sp': 's'}]})
             sys.path.insert(0, os.path.join(ROOT, 'lib')); import place_inputs
