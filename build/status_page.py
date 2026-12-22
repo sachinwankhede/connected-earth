@@ -219,6 +219,8 @@ def fixfirst(root, S, rows, nodes=None):
     stats.append({'label': 'Parks with a summary and its Wikipedia revision', 'value': _ps, 'of': _pk, 'sub': 'Where the facts came from', 'stage': 'main', 'group': 'Places'})
     _sp_about = [r for r in _tab.values() if r.get('stage') != 'pilot' and r.get('about')]
     stats.append({'label': 'Species sentences with their Wikipedia revision', 'value': sum(1 for r in _sp_about if (r.get('aboutFrom') or {}).get('rev')), 'of': len(_sp_about), 'sub': 'Where the facts came from', 'stage': 'main', 'group': 'Species and groups'})
+    for label, have, of, grp, sub in record_counts(root, _tab):
+        if of: stats.append({'label': label, 'value': have, 'of': of, 'sub': sub, 'stage': 'main', 'group': grp})
     _jr = []
     for f in sorted(os.listdir(os.path.join(root, 'data', 'journeys'))) if os.path.isdir(os.path.join(root, 'data', 'journeys')) else []:
         if f.endswith('.json') and f != 'config.json':
@@ -261,6 +263,40 @@ def fixfirst(root, S, rows, nodes=None):
         o = (PORDER if r.get('stage') == 'pilot' else ORDER).get(r.get('group'), []); return (r.get('stage') != 'pilot', list(ORDER).index(r['group']) if r.get('group') in ORDER else 9, o.index(r['label']) if r['label'] in o else 99)
     stats.sort(key=_k)
     return {'problems': problems, 'missing': missing, 'stats': stats}
+
+def record_counts(root, tab):
+    """The tiles for "where did this come from" on main (owner, 22 Dec: add every count): [(label, have, of, group, sub)]. A value counts as recorded when it carries its source or rule and its day; conservation is optional, so it is counted against the rows that have a status."""
+    import re
+    day = lambda x: bool(re.match(r'^\d{4}-\d\d-\d\d', str((x or {}).get('at') or '')))
+    rows = [r for r in tab.values() if r.get('stage') != 'pilot' and (r.get('sk') or 'taxon') == 'taxon']
+    cons = [r for r in rows if r.get('cons')]; desc = [r for r in rows if r.get('desc')]
+    out = [('Species with a conservation status', len(cons), len(rows), 'Species and groups', 'Optional: not every species has one'),
+           ('Conservation statuses with the day they were read', sum(1 for r in cons if day(r['cons'])), len(cons), 'Species and groups', 'Where the facts came from'),
+           ('Species names with their source and day', sum(1 for r in rows if (r.get('nameFrom') or {}).get('src') and day(r.get('nameFrom'))), len(rows), 'Species and groups', 'Where the facts came from'),
+           ('Trophic levels with their rule and day', sum(1 for r in rows if (r.get('tlFrom') or {}).get('rule') and day(r.get('tlFrom'))), len(rows), 'Species and groups', 'Where the facts came from'),
+           ('Species descriptions with their rule', sum(1 for r in desc if (r.get('descFrom') or {}).get('rule')), len(desc), 'Species and groups', 'Where the facts came from')]
+    import place_inputs; recs = place_inputs.PlaceInputs(root).recs; d = os.path.join(root, 'data', 'places'); n = txt = st = stored = web = webrec = 0
+    for f in sorted(os.listdir(d)):
+        if not f.endswith('.json') or f in data_audit.SKIP: continue
+        try: e = _load(root, os.path.join(d, f))
+        except Exception: continue
+        if not isinstance(e, dict) or 'nodes' not in e or e.get('stage') == 'pilot': continue
+        n += 1; r = recs.get(e.get('id')) or {}
+        if (e.get('textFrom') or {}).get('rule') and day(e.get('textFrom')): txt += 1
+        if e.get('story'): st += 1; stored += bool((r.get('story') or {}).get('at'))
+        webrec += bool((r.get('web') or {}).get('at'))
+    out += [('Place text (blurb, notes, tip) with its rule and day', txt, n, 'Places', 'Where the facts came from'),
+            ('Stories with a record of their source page', stored, st, 'Places', 'Where the facts came from'),
+            ('Food webs with a record of what they were built from', webrec, n, 'Places', 'Where the facts came from')]
+    links = have = 0; dd = os.path.join(root, 'data', 'diets')
+    for sub in sorted(os.listdir(dd)) if os.path.isdir(dd) else []:
+        for f in os.listdir(os.path.join(dd, sub)):
+            try: prey = (json.load(open(os.path.join(dd, sub, f), encoding='utf-8')) or {}).get('prey') or {}
+            except (OSError, ValueError): continue
+            for v in prey.values(): links += 1; have += bool(v.get('src') and v.get('at')) or bool(v.get('ev'))
+    out.append(('Eating links with their evidence', have, links, 'Places', 'Every link carries the records it came from'))
+    return out
+
 
 def pilot_missing(root):
     """What the pilot places still lack for main (owner 9 Dec: "we should know what is missing for pilot places"): {'pilot': n, 'main': n, 'species': n, 'plants': n, 'links': n, 'photo': n, 'ready': n}, a place counted once per thing it lacks and in `ready` when it lacks none. The floors are lib/admission.py's `missing`, as the gate and `regenerate` use them; the photo is the list of photos/places/places.json."""

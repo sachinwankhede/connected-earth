@@ -21,6 +21,10 @@ assert 'kinds' not in a and 'no_about' not in a['flags'].__str__()
 assert len(a['accepted']) == len(SP.accepted(ROOT)['names']) + len(SP.accepted(ROOT)['groups']) + len(SP.accepted(ROOT)['identity']) and all(x['reason'] for x in a['accepted'])
 assert {'Species rows', 'Group rows', 'Accepted by design (checked and left as they are)'} <= {x['label'] for x in a['fixfirst']['stats']}
 assert {x['label']: x['value'] for x in a['fixfirst']['stats']}['Accepted by design (checked and left as they are)'] == len(a['accepted'])
+_t = {x['label']: x for x in a['fixfirst']['stats'] if x.get('stage') == 'main'}   # the "where did this come from" counts (owner, 22 Dec): each present, never above its total
+for label in ('Species with a conservation status', 'Conservation statuses with the day they were read', 'Species names with their source and day', 'Trophic levels with their rule and day', 'Species descriptions with their rule',
+              'Place text (blurb, notes, tip) with its rule and day', 'Stories with a record of their source page', 'Food webs with a record of what they were built from', 'Eating links with their evidence'):
+    assert label in _t and 0 <= _t[label]['value'] <= _t[label]['of'], label
 print('status page ok')
 
 # the web name check (data/audit/rowtitles.json): absent before the first run, otherwise counts by status and only the rows whose name is not already right
