@@ -1,0 +1,21 @@
+{
+ "story": "Rice Lake National Wildlife Refuge is located in Aitkin County in east central Minnesota, five miles south of the community of McGregor. Established in 1935, it includes a shallow, 3,600-acre wild rice-producing lake. The refuge is also known for a population of native bigmouth buffalo that migrate to Rice Lake each spring.",
+ "matters": "It has been designated as a Globally Important Bird Area by the American Bird Conservancy because the lake and its wild rice serve as a food source for migrating waterfowl.",
+ "id": "usricelakenationalwildli",
+ "name": "Rice Lake National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3729,
+  "candidatesTokenCount": 120,
+  "totalTokenCount": 3849,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3729
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T14:15:07+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source document and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Palo Pinto Mountains State Park is a 4,871-acre state park in Palo Pinto and Stephens County, Texas, near the City of Strawn. It surrounds Tucker Lake and is located in the Western Cross Timbers Ecoregion.",
+ "matters": "The park is home to a variety of animals, including the endangered golden-cheeked warbler, and it surrounds Tucker Lake, which provides drinking water for the town of Strawn.",
+ "id": "txpalopintomountai",
+ "name": "Palo Pinto Mountains State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2603,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2649,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2603
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T14:29:38+00:00"
+}

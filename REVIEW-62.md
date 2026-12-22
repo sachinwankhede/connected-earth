@@ -42,51 +42,51 @@
 
 **Why it matters** (38 words): The monument protects a landscape featuring unique geological formations and native plant and animal species. Much of the ground is covered in communities of cryptobiotic soil crusts that prevent soil erosion and promote the retention of soil nutrients.
 
+## Nebraska National Forest (`usnebraskanationalforest`)
+
+**Story** (48 words): The Nebraska National Forest is a United States national forest located in western Nebraska, covering 141,864 acres. It began in 1902 as an experiment by botany professor Charles Edwin Bessey to grow trees on treeless sandhills. At one point it was the largest man-made forest in the world.
+
+**Why it matters** (33 words): The artificial forest allows multiple bird species to colonize the area, including the red-breasted nuthatch and the pine siskin. It also includes the Soldier Creek Wilderness and the Pine Ridge National Recreation Area.
+
+## Oconee National Forest (`usoconeenationalforest`)
+
+**Story** (34 words): The Oconee National Forest is located in central Georgia, USA, spread over eight counties. It is organized into one ranger district and features two major man-made lakes within its boundaries on the Oconee River.
+
+**Why it matters** (27 words): The forest includes the Oconee River Recreation Area, Redlands Recreation area on Lake Oconee, and Lake Sinclair Recreation Area, which offer camping, boating, fishing, swimming, and picnicking.
+
+## Ohio River Islands National Wildlife Refuge (`usohioriverislandsnation`)
+
+**Story** (52 words): The Ohio River Islands National Wildlife Refuge was established in 1990 and consists of non-contiguous sites on twenty-two islands and four mainland properties along 362 miles of the Ohio River. Primarily located in West Virginia, it also includes sites in Pennsylvania and Kentucky. It contains 3,354 acres of land and underwater habitat.
+
+**Why it matters** (24 words): The refuge protects a unique island ecosystem supporting diverse species of plants and animals, such as the Eastern cottontail, white-tailed deer, and yellow ratsnake.
+
+## Olympic National Park (`usolympicnationalpark`)
+
+**Story** (43 words): Olympic National Park is located in Washington, on the Olympic Peninsula. It features the Pacific coastline, west-side temperate rainforest, alpine areas, and drier east-side forests. A Western redcedar here is believed to be the oldest tree in Washington at over 1,000 years old.
+
+**Why it matters** (30 words): The park preserves a large wilderness containing primeval forest and provides permanent protection for native Roosevelt elk and other indigenous wildlife. It also features three distinct ecosystems and numerous glaciers.
+
+## Oregon Caves National Monument and Preserve (`usoregoncavesnationalmon`)
+
+**Story** (44 words): Oregon Caves National Monument and Preserve is located in southwestern Oregon in the United States. Established in 1909 and expanded in 2014, the park features a solutional marble cave with passages totaling about 15,000 feet in length. Elijah Davidson discovered the cave in 1874.
+
+**Why it matters** (38 words): The cavern has scientific value, containing sections with fossils of national importance that are not on tour routes. It also includes the River Styx, which is the only subterranean river in the National Wild and Scenic Rivers System.
+
 ## Organ Pipe Cactus National Monument (`usorganpipecactusnationa`)
 
 **Story** (45 words): Organ Pipe Cactus National Monument covers 1,340 km2 in southern Arizona, sharing a border with Mexico. It is one of the few places in the United States where the senita and organ pipe cactus grow wild, alongside many other plants native to the Sonoran Desert.
 
 **Why it matters** (33 words): In 1976 the monument was declared a Biosphere Reserve by UNESCO. It is bordered to the northwest by Cabeza Prieta National Wildlife Refuge and to the east by the Tohono Oʼodham Indian Reservation.
 
-## Padre Island National Seashore (`uspadreislandnationalsea`)
+## Ottawa National Forest (`usottawanationalforest`)
 
-**Story** (47 words): Padre Island National Seashore is the world's longest barrier island, located on Padre Island off the coast of South Texas, USA. Developed 4,500 to 5,000 years ago, it is part of the world's longest natural barrier bar system and hosts pristine beach, dune, and tidal flat environments.
+**Story** (41 words): The Ottawa National Forest is a national forest that covers 1.0 million acre in the Upper Peninsula of the U.S. state of Michigan. Established in 1931, it is home to several clans of progeny and features numerous rocky wetlands and waterfalls.
 
-**Why it matters** (28 words): The park provides a nesting beach for endangered Kemp's ridley sea turtles and serves as an important habitat along the Central Flyway, a major migratory route for birds.
+**Why it matters** (15 words): The forested area is rich in water and forms a highly characteristic boreal forest ecosystem.
 
-## Pictured Rocks National Lakeshore (`uspicturedrocksnationall`)
+## Ottawa National Wildlife Refuge (`usottawanationalwildlife`)
 
-**Story** (36 words): Pictured Rocks National Lakeshore is located in the Upper Peninsula of Michigan, United States, extending along Lake Superior. Designated in 1966, it was America's first national lakeshore and features colorful sandstone cliffs, waterfalls, and sand dunes.
+**Story** (33 words): Ottawa National Wildlife Refuge is located in Ohio, USA. Established in 1961 and covering about 7,000 acres, this refuge provides an ideal habitat for migratory birds, waterfowl, native wildlife, and several bald eagles.
 
-**Why it matters** (27 words): The U.S. Congress authorized the lakeshore to preserve a significant portion of the diminishing United States shoreline and its related geographic and scientific features for the public.
-
-## Point Reyes National Seashore (`uspointreyesnationalseas`)
-
-**Story** (46 words): Point Reyes National Seashore is a park preserve located on the Point Reyes Peninsula in Marin County, California. It covers 71,028 acres and features wild coastal beaches, headlands, estuaries, and uplands. No other U.S. national park south of Alaska hosts breeding hoofed megafauna and marine megafauna.
-
-**Why it matters** (28 words): The park is part of the Golden Gate Biosphere Network and provides rich habitats that support a high diversity of wildlife, including dozens of rare and endangered plants.
-
-## Saint Croix National Scenic Riverway (`ussaintcroixnationalscen`)
-
-**Story** (45 words): Saint Croix National Scenic Riverway is a federally protected system of riverways located in eastern Minnesota and northwestern Wisconsin. It protects 252 miles of river, including the St. Croix River and the Namekagon River, and is the largest scenic riverway east of the Mississippi River.
-
-**Why it matters** (21 words): It is one of the original eight National Wild and Scenic Rivers and is managed overall by the National Park Service.
-
-## Santa Monica Mountains National Recreation Area (`ussantamonicamountainsna`)
-
-**Story** (33 words): The Santa Monica Mountains National Recreation Area is located primarily in Southern California's Santa Monica Mountains in California, USA. It is the largest urban national park in the world and contains 153,075 acres.
-
-**Why it matters** (29 words): It is one of the best examples of a Mediterranean climate ecosystem and protects one of the highest densities of archaeological resources in any mountain range in the world.
-
-## Scotts Bluff National Monument (`usscottsbluffnationalmon`)
-
-**Story** (44 words): Scotts Bluff National Monument is located in western Nebraska, United States. It protects over 3,000 acres of towering bluffs, mixed-grass prairie, rugged badlands, and a riparian area along the North Platte River. The site was designated as a National Monument on December 12, 1919.
-
-**Why it matters** (25 words): The monument preserves historic overland trail remnants that served as an important landmark on the Oregon Trail, California Trail, Pony Express Trail, and Mormon Trail.
-
-## Sleeping Bear Dunes National Lakeshore (`ussleepingbeardunesnatio`)
-
-**Story** (46 words): Sleeping Bear Dunes National Lakeshore is located in the northwestern Lower Peninsula of Michigan, within Benzie and Leelanau counties. The park preserves 71,199 acres along a 35-mile stretch of Lake Michigan's eastern coastline. It is known for its dune formations, forests, beaches, and ancient glacial phenomena.
-
-**Why it matters** (31 words): The landscape was formed approximately 10,000 to 14,000 years ago during the Wisconsin glaciation. A section of the park was named the Sleeping Bear Dunes Wilderness by the United States Congress.
+**Why it matters** (18 words): The refuge helps protect remnants of the Lake Erie coastal wetlands and parts of the Great Black Swamp.
 

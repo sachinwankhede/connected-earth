@@ -522,6 +522,18 @@ Story: Little Missouri National Grassland is located in western North Dakota, Un
 
 Why: The Little Missouri River meanders through the grassland, and White Butte, North Dakota's highest point, is located in the extreme southeast corner. Oil and gas exploration in the region has the potential for long term negative impacts on the soil, water, vegetation, and wildlife.
 
+## Nezperce National Forest (`usnezpercenationalforest`) - matters has 45 words (limit 40)
+
+Story: The Nez Perce National Forest is a 4,000,000-acre United States National Forest located in west-central Idaho, established on July 1, 1908. Its mountains provide wildlife habitat for timber wolf, raccoon, moose, black bear, coyote, cougar, elk, and other animals.
+
+Why: The mountains in this forest provide wildlife habitat for timber wolf, raccoon, moose, black bear, coyote, cougar, elk, two species of fox, bald eagle, pika, beaver, flammulated owl, pine marten, white-tailed and mule deer, muskrat, river otter, peregrine falcon, mink, marmot, fisher, and mountain goat.
+
+## Ouachita National Forest (`usouachitanationalforest`) - story has 66 words (limit 60)
+
+Story: The Ouachita National Forest is a vast congressionally-designated National Forest in the western portion of Arkansas and portions of extreme-eastern Oklahoma, USA. Established on December 18, 1907, it is the oldest National Forest in the southern United States and encompasses 1,784,457 acres, including most of the scenic Ouachita Mountain Range. The endangered and rare maple-leaf oak occurs in the forest, which also contains extensive old-growth woodlands.
+
+Why: The area shelters rare reserves of moist-hardwood old growth forest and supports high levels of biodiversity. Six locations in the forest have been congressionally-designated as wilderness areas to protect sections with the least amount of human intervention.
+
 ## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`) - story has 70 words (limit 60)
 
 Story: Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in southernmost Haida Gwaii, 130 kilometres off the mainland of British Columbia, Canada. It protects an archipelago of 138 islands, with close to 90% of the land being forested. The area ranges from deep fjords to rugged mountains and is cooperatively managed by the Council of the Haida Nation and the Government of Canada.

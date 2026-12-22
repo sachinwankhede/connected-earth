@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "It is the only state park in Texas which protects part of the Western Cross Timbers and Mineral Wells Trailway."
+ ],
+ "reason": "The source text does not support the claim that it is the only state park in Texas that protects these areas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lake Mineral Wells State Park & Trailway is a state park located in Mineral Wells, Parker County, Texas, United States. It opened in 1981 and covers 3,282.5 acres.",
+ "matters": "It is the only state park in Texas which protects part of the Western Cross Timbers and Mineral Wells Trailway.",
+ "id": "txlakemineralwells",
+ "name": "Lake Mineral Wells State Park & Trailway",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3511,
+  "candidatesTokenCount": 75,
+  "totalTokenCount": 3586,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3511
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T14:28:20+00:00",
+ "rejected": "It is the only state park in Texas which protects part of the Western Cross Timbers and Mineral Wells Trailway."
+}

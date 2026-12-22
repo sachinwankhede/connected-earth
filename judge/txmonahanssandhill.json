@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Monahans Sandhills State Park is a 3,840-acre state park located in the southern Llano Estacado in Ward County and Winkler County, Texas, United States. Opened in 1957, the park features sand dunes up to 70 feet high. Animals such as the American badger and coyote are relatively common here.",
+ "matters": "Although desert-like, the park is part of a semi-arid ecosystem characterized by groundwater and windblown sand. Small groves of Havard oaks help stabilize the sand dunes with their extensive root systems.",
+ "id": "txmonahanssandhill",
+ "name": "Monahans Sandhills State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2292,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2337,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2292
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T14:28:51+00:00"
+}

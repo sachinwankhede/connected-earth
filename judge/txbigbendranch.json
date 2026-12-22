@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in an appropriate tone for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Big Bend Ranch State Park is located on the Rio Grande in Brewster and Presidio counties, Texas, United States. It is a 311,000-acre state park and the largest state park in Texas, offering a rugged, remote, and scenic wilderness. The area contains Native American rock art sites with a history of indigenous presence dating back thousands of years.",
+ "matters": "The park shares the Chihuahuan Desert ecosystem with adjacent Big Bend National Park and contains most of the existing populations of the federally threatened Hinckley oak.",
+ "id": "txbigbendranch",
+ "name": "Big Bend Ranch State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3036,
+  "candidatesTokenCount": 38,
+  "totalTokenCount": 3074,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3036
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T14:24:31+00:00"
+}

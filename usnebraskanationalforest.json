@@ -1,0 +1,21 @@
+{
+ "story": "The Nebraska National Forest is a United States national forest located in western Nebraska, covering 141,864 acres. It began in 1902 as an experiment by botany professor Charles Edwin Bessey to grow trees on treeless sandhills. At one point it was the largest man-made forest in the world.",
+ "matters": "The artificial forest allows multiple bird species to colonize the area, including the red-breasted nuthatch and the pine siskin. It also includes the Soldier Creek Wilderness and the Pine Ridge National Recreation Area.",
+ "id": "usnebraskanationalforest",
+ "name": "Nebraska National Forest",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4289,
+  "candidatesTokenCount": 127,
+  "totalTokenCount": 4416,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4289
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T14:00:57+00:00"
+}

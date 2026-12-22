@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Caprock Canyons State Park and Trailway covers 17,500 acres along the eastern edge of the Llano Estacado in Briscoe County, Texas, United States. Opened in 1982, the state park features badlands, a rail trail, and the Clarity Railroad Tunnel, which is occupied by a colony of Mexican free-tailed bats.",
+ "matters": "The park shelters the official State Bison Herd of Texas, which was designated by the Texas Legislature and has minimal cattle introgression. Black-tailed prairie dogs were also reintroduced to the area.",
+ "id": "txcaprockcanyons",
+ "name": "Caprock Canyons State Park and Trailway",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4795,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 4841,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4795
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T14:25:43+00:00"
+}

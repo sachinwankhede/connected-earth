@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts are accurate based on the source material and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Pedernales Falls State Park is a 5,211.7 acres state park situated along the banks of the Pedernales River in Blanco County, Texas, United States. Opened in 1971, the park occupies an area that was previously a working ranch known as the Circle Bar Ranch. The river limestone at Pedernales Falls is 300 million years old.",
+ "matters": "Wildlife in the park is typical of the Texas Hill Country. Many types of birds, including the endangered golden-cheeked warbler, can be found in the summer.",
+ "id": "txpedernalesfalls",
+ "name": "Pedernales Falls State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3367,
+  "candidatesTokenCount": 43,
+  "totalTokenCount": 3410,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3367
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T14:29:56+00:00"
+}

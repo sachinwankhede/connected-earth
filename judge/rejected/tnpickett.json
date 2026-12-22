@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text identifies Pickett as a park in Tennessee, but the provided source text only identifies Pickett as a surname and does not contain information about a park named Pickett."
+ ],
+ "reason": "The story makes a claim about a place that is not supported by the provided source text, which only contains a list of people with the surname Pickett.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Pickett is located in Tennessee, USA. Species recorded within about 2.2 km of the park location include black bear, white-tailed deer, and deermouse.",
+ "matters": "The location shelters various species recorded in GBIF, contributing to the local ecosystem.",
+ "id": "tnpickett",
+ "name": "Pickett",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2218,
+  "candidatesTokenCount": 92,
+  "totalTokenCount": 2310,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2218
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T14:19:23+00:00",
+ "rejected": "The text identifies Pickett as a park in Tennessee, but the provided source text only identifies Pickett as a surname and does not contain information about a park named Pickett."
+}

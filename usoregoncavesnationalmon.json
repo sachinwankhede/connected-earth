@@ -1,0 +1,21 @@
+{
+ "story": "Oregon Caves National Monument and Preserve is located in southwestern Oregon in the United States. Established in 1909 and expanded in 2014, the park features a solutional marble cave with passages totaling about 15,000 feet in length. Elijah Davidson discovered the cave in 1874.",
+ "matters": "The cavern has scientific value, containing sections with fossils of national importance that are not on tour routes. It also includes the River Styx, which is the only subterranean river in the National Wild and Scenic Rivers System.",
+ "id": "usoregoncavesnationalmon",
+ "name": "Oregon Caves National Monument and Preserve",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3670,
+  "candidatesTokenCount": 126,
+  "totalTokenCount": 3796,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3670
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T14:04:34+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Olympic National Park is located in Washington, on the Olympic Peninsula. It features the Pacific coastline, west-side temperate rainforest, alpine areas, and drier east-side forests. A Western redcedar here is believed to be the oldest tree in Washington at over 1,000 years old.",
+ "matters": "The park preserves a large wilderness containing primeval forest and provides permanent protection for native Roosevelt elk and other indigenous wildlife. It also features three distinct ecosystems and numerous glaciers.",
+ "id": "usolympicnationalpark",
+ "name": "Olympic National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3369,
+  "candidatesTokenCount": 104,
+  "totalTokenCount": 3473,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3369
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T14:04:17+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "The San Luis National Wildlife Refuge is located in the San Joaquin Valley of Central California. It is one of the remnants of wintering grounds for migratory waterfowl on the Pacific Flyway, featuring tree-lined channels, oxbows, wetlands, and native grasslands. Thousands of mallard, pintail, green-winged teal, and ring-necked ducks flock into the refuge.",
+ "matters": "The refuge holds a herd of reintroduced endangered tule elk, which is the smallest subspecies of all American elks. It also contains the most extensive network of native grasslands, shrubs, and vernal pools that still remain within the Central Valley.",
+ "id": "ussanluisnationalwildlif",
+ "name": "San Luis National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4172,
+  "candidatesTokenCount": 138,
+  "totalTokenCount": 4310,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4172
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T14:18:30+00:00"
+}

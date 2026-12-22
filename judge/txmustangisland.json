@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Mustang Island State Park covers 3,954 acres on a coastal barrier island in Nueces County, Texas, United States, and opened to the public in 1979. Believed to have formed around 2,500 years ago, the island features sand dunes and a 5-mile beachfront on the Gulf of Mexico. Animals living there include the coyote, alongside many waterfowl, shorebirds, and migratory songbirds.",
+ "matters": "The coastal barrier island is dependent upon sand dunes for protection from storms and the sea. The sand dunes are held in place by drought-resistant vegetation such as sea oats and beach morning glory.",
+ "id": "txmustangisland",
+ "name": "Mustang Island State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2224,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2270,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2224
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T14:29:07+00:00"
+}

@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-682 passed, 106 flagged. Read only these; the judge flags or passes and never edits.
+702 passed, 111 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -1061,4 +1061,54 @@ Judge: The name of the facility is incorrectly stated in the provided text compa
 Story: Nathan Bedford Forrest State Park is situated on the western shore of the Kentucky Lake impoundment of the Tennessee River in Benton County, Tennessee, in the southeastern United States. Established in 1929, the park consists of 2,587 acres. It features Pilot Knob, which is one of the highest points in West Tennessee.
 
 Why: The park encompasses part of Forrest's operational area during the 1864 Battle of Johnsonville and protects features like Pilot Knob alongside the Tennessee River Folklife Center.
+
+## Pickett (`tnpickett`)
+
+Problems: The text identifies Pickett as a park in Tennessee, but the provided source text only identifies Pickett as a surname and does not contain information about a park named Pickett.
+
+Judge: The story makes a claim about a place that is not supported by the provided source text, which only contains a list of people with the surname Pickett. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Pickett is located in Tennessee, USA. Species recorded within about 2.2 km of the park location include black bear, white-tailed deer, and deermouse.
+
+Why: The location shelters various species recorded in GBIF, contributing to the local ecosystem.
+
+## Pinson Mounds (`tnpinsonmounds`)
+
+Problems: The Eastern Citadel enclosure is described as enclosing 'approximately 06 square kilometres (1,500 acres)' in the source text, but the source text actually states it encloses 'approximately 06 square kilometres (1,500 acres)' which is a mathematical error in the source itself, and the text claims it is a 'geometric enclosure' while the source text notes it is a 'semicircle'.
+
+Judge: The source text contains a significant error regarding the size of the enclosure (0.6 square kilometers is not 1,500 acres) and the description of the enclosure as a 'geometric enclosure' is misleading when the source specifies it is a semicircle. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: The Pinson Mounds are located in Tennessee, USA, in Madison County. This prehistoric Native American complex includes mounds and an earthen geometric enclosure built during the Middle Woodland period.
+
+Why: The complex is part of Pinson Mounds State Archaeological Park and is the largest group of Middle Woodland mounds in the United States.
+
+## Tims Ford State Park (`tntimsford`)
+
+Problems: The text states the park covers 3,546 acres, but the source indicates the park opened with 478 acres and expanded over time to a larger size, making the current total acreage unclear or potentially inaccurate as a static figure.
+
+Judge: The source text describes a history of multiple land acquisitions and expansions, meaning the figure of 3,546 acres is not clearly defined as the current total size or is potentially outdated based on the provided history. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Tims Ford State Park is situated in Tennessee, USA, in Franklin County on the north shore of Tims Ford Lake. Opened in 1978, the state park covers 3,546 acres and features steep terrain located in the Highland Rim province.
+
+Why: The park takes its name from Tims Ford Lake, which was formed by a hydroelectric dam over the Elk River.
+
+## Choke Canyon State Park (`txchokecanyon`)
+
+Problems: The text lists 'bald eagle' as a plant in the source text's plant section.
+
+Judge: The source text incorrectly categorizes 'bald eagle' as a plant, and the WHY IT MATTERS text repeats this error by implying it is a species found in the park, though the source text's plant list is clearly erroneous. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Choke Canyon State Park is a state park near Three Rivers, Texas, United States. It is composed of two units located on Choke Canyon Reservoir. The park features an array of wildlife, including a significant population of American alligator, white-tailed deer, and collared peccary.
+
+Why: The park is a premier birding destination, often visited for sightings of crested caracara, bald eagle, and various bird species.
+
+## Lake Mineral Wells State Park & Trailway (`txlakemineralwells`)
+
+Problems: It is the only state park in Texas which protects part of the Western Cross Timbers and Mineral Wells Trailway.
+
+Judge: The source text does not support the claim that it is the only state park in Texas that protects these areas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Lake Mineral Wells State Park & Trailway is a state park located in Mineral Wells, Parker County, Texas, United States. It opened in 1981 and covers 3,282.5 acres.
+
+Why: It is the only state park in Texas which protects part of the Western Cross Timbers and Mineral Wells Trailway.
 

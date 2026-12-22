@@ -1,0 +1,21 @@
+{
+ "story": "Seedskadee National Wildlife Refuge is located in western Sweetwater County in the state of Wyoming. Established in 1965, it covers 26,400 acres and includes 36 miles of the Green River.",
+ "matters": "The refuge was established to mitigate wildlife habitat loss resulting from dam construction and shelters birds, mammals, and fish.",
+ "id": "usseedskadeenationalwild",
+ "name": "Seedskadee National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2427,
+  "candidatesTokenCount": 80,
+  "totalTokenCount": 2507,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2427
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T14:18:46+00:00"
+}

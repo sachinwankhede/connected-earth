@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, supported by the source, and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Franklin Mountains State Park is a state park in El Paso, Texas, United States. Covering 24,247.56 acres, it is one of the largest urban parks in the U.S. lying completely within city limits. Mammals in the park include desert bighorn sheep, mule deer, and mountain lion.",
+ "matters": "Franklin Mountains State Park is part of the Chihuahuan Desert. The plants and wildlife found in the park are typical of those found throughout the rest of the desert.",
+ "id": "txfranklinmountain",
+ "name": "Franklin Mountains State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3885,
+  "candidatesTokenCount": 43,
+  "totalTokenCount": 3928,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3885
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T14:27:49+00:00"
+}

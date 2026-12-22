@@ -1,0 +1,21 @@
+{
+ "story": "The San Juan National Forest covers over 1,878,846 acres in western Colorado. Theodore Roosevelt created the forest by proclamation on June 3, 1905. It contains two alpine wilderness areas, the Weminuche and South San Juan, as well as the Piedra Area.",
+ "matters": "The forest contains four officially designated wilderness areas that are part of the National Wilderness Preservation System. It also borders the Uncompahgre National Forest to the north and the Rio Grande National Forest to the east.",
+ "id": "ussanjuannationalforest",
+ "name": "San Juan National Forest",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2618,
+  "candidatesTokenCount": 121,
+  "totalTokenCount": 2739,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2618
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T14:18:14+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Ottawa National Wildlife Refuge is located in Ohio, USA. Established in 1961 and covering about 7,000 acres, this refuge provides an ideal habitat for migratory birds, waterfowl, native wildlife, and several bald eagles.",
+ "matters": "The refuge helps protect remnants of the Lake Erie coastal wetlands and parts of the Great Black Swamp.",
+ "id": "usottawanationalwildlife",
+ "name": "Ottawa National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3245,
+  "candidatesTokenCount": 78,
+  "totalTokenCount": 3323,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3245
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T14:10:41+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Quivira National Wildlife Refuge in south central Kansas, United States, includes rare inland marshes and sand dunes covered with prairie grasses. Created in 1955, it reaches a size of 22,135 acres.",
+ "matters": "Its proximity to the Central Flyway migration route and salt marshes provide a home for a large variety of birds, including endangered least terns and whooping cranes.",
+ "id": "usquiviranationalwildlif",
+ "name": "Quivira National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3727,
+  "candidatesTokenCount": 90,
+  "totalTokenCount": 3817,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3727
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T14:13:34+00:00"
+}

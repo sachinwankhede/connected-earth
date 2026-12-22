@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text lists 'bald eagle' as a plant in the source text's plant section."
+ ],
+ "reason": "The source text incorrectly categorizes 'bald eagle' as a plant, and the WHY IT MATTERS text repeats this error by implying it is a species found in the park, though the source text's plant list is clearly erroneous.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Choke Canyon State Park is a state park near Three Rivers, Texas, United States. It is composed of two units located on Choke Canyon Reservoir. The park features an array of wildlife, including a significant population of American alligator, white-tailed deer, and collared peccary.",
+ "matters": "The park is a premier birding destination, often visited for sightings of crested caracara, bald eagle, and various bird species.",
+ "id": "txchokecanyon",
+ "name": "Choke Canyon State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2365,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 2462,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2365
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T14:26:00+00:00",
+ "rejected": "The text lists 'bald eagle' as a plant in the source text's plant section."
+}

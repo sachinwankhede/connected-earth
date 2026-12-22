@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the location, establishment date, acreage, and ecological significance of South Cumberland State Park.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "South Cumberland State Park is a state park located in Tennessee, USA, on the Cumberland Plateau. Established in 1978, the park contains 12,166 acres and features over a dozen large waterfalls, including Foster Falls.",
+ "matters": "The park protects a series of unique ecosystems on the escarpments and in the ravines of the Southern Cumberland Plateau.",
+ "id": "tnsouthcumberland",
+ "name": "South Cumberland State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4120,
+  "candidatesTokenCount": 53,
+  "totalTokenCount": 4173,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4120
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T14:21:29+00:00"
+}

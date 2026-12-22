@@ -1,0 +1,21 @@
+{
+ "story": "Piedmont National Wildlife Refuge is a 35,000-acre National Wildlife Refuge established in 1939 and located in central Georgia, USA. It consists primarily of metamorphic rocks and is an upland forest dominated by loblolly pine on the ridges with hardwoods along the creek bottoms.",
+ "matters": "The Refuge currently has 50 active family groups of the red-cockaded woodpecker, an endangered native bird of the southern US. The diversity of habitats also provides a haven for over 200 species of birds and 50 species of mammals.",
+ "id": "uspiedmontnationalwildli",
+ "name": "Piedmont National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3377,
+  "candidatesTokenCount": 131,
+  "totalTokenCount": 3508,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3377
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T14:12:30+00:00"
+}

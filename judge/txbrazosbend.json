@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, supported by the source, and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Brazos Bend State Park is a 4,897-acre state park located along the Brazos River in Texas, United States. Opened in 1984, the park contains coastal prairie, bottomland forest, and wetlands. It is home to wildlife including a large population of American alligator.",
+ "matters": "The park's recreational opportunities revolve around enjoyment of its diverse ecosystems and species. It is located along the northern vanguard areas of the Central Flyway migratory route.",
+ "id": "txbrazosbend",
+ "name": "Brazos Bend State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3241,
+  "candidatesTokenCount": 43,
+  "totalTokenCount": 3284,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3241
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T14:24:46+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Davis Mountains State Park is a 2,709-acre state park located in the Davis Mountains in Jeff Davis County, Texas, United States. It is a sky island with an elevation between 5,000 and 6,000 ft above sea level, getting more rainfall and cooler temperatures than the surrounding Chihuahuan Desert.",
+ "matters": "The park is next to the Fort Davis National Historic Site and the two are connected by four miles of hiking trails.",
+ "id": "txdavismountains",
+ "name": "Davis Mountains State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3207,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3252,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3207
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T14:27:26+00:00"
+}

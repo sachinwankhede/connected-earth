@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the location and species list provided in the source text, and the language is appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lake Somerville Trailway State Park is located in Texas, USA. It is home to many species such as the American beauty-berry, Yaupon, Purple Passionflower, and White-tailed deer.",
+ "matters": "The park supports various animals and plants that interact within the region, including the Northern Cardinal, Raccoon, and Black Rat Snake.",
+ "id": "txlakesomervilletr",
+ "name": "Lake Somerville Trailway State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2812,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 2860,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2812
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T14:28:35+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Red Rock Lakes National Wildlife Refuge is a remote refuge located in the high elevation of the Centennial Valley in the southwestern region of the U.S. state of Montana. Established in 1935, it covers 65,810.25 acres of high elevation prairie and forested uplands. The refuge is best known as the primary location for saving the trumpeter swan from extinction.",
+ "matters": "Adjacent to Gallatin National Forest and near Yellowstone National Park, the refuge is an integral part of the Greater Yellowstone Ecosystem. It provides an uncommon wetland environment favored by certain waterfowl and predatory birds.",
+ "id": "usredrocklakesnationalwi",
+ "name": "Red Rock Lakes National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2870,
+  "candidatesTokenCount": 129,
+  "totalTokenCount": 2999,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2870
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T14:14:21+00:00"
+}

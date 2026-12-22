@@ -1,0 +1,21 @@
+{
+ "story": "Port Louisa National Wildlife Refuge covers 10,780 acres on the Mississippi River at the border of Illinois and Iowa. It is divided into four divisions: Louisa, Horseshoe Bend, Big Timber, and Keithsburg. It is the northernmost refuge in the Mark Twain National Wildlife Refuge Complex.",
+ "matters": "The refuge was established for the protection of migratory birds and is located along the Mississippi Flyway, a major route for migrating waterfowl. Key goals include conserving wildlife habitats and restoring floodplain functions in the river corridor.",
+ "id": "usportlouisanationalwild",
+ "name": "Port Louisa National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2853,
+  "candidatesTokenCount": 117,
+  "totalTokenCount": 2970,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2853
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T14:13:18+00:00"
+}

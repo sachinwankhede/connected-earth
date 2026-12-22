@@ -1,0 +1,21 @@
+{
+ "story": "The Oconee National Forest is located in central Georgia, USA, spread over eight counties. It is organized into one ranger district and features two major man-made lakes within its boundaries on the Oconee River.",
+ "matters": "The forest includes the Oconee River Recreation Area, Redlands Recreation area on Lake Oconee, and Lake Sinclair Recreation Area, which offer camping, boating, fishing, swimming, and picnicking.",
+ "id": "usoconeenationalforest",
+ "name": "Oconee National Forest",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 5671,
+  "candidatesTokenCount": 102,
+  "totalTokenCount": 5773,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5671
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T14:01:37+00:00"
+}

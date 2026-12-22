@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-1080 accepted by the checks, 96 rejected. Nothing here is in a place file yet. Read one page at a time:
+1103 accepted by the checks, 98 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to Frank Jackson State Park
 - [REVIEW-02.md](REVIEW-02.md): Gulf State Park to Crater of Diamonds State Park
@@ -63,15 +63,17 @@
 - [REVIEW-59.md](REVIEW-59.md): El Malpais National Monument to Gulf Islands National Seashore
 - [REVIEW-60.md](REVIEW-60.md): Hagerman Fossil Beds National Monument to Lake Roosevelt National Recreation Area
 - [REVIEW-61.md](REVIEW-61.md): Lava Beds National Monument to Modoc National Forest
-- [REVIEW-62.md](REVIEW-62.md): Mojave National Preserve to Sleeping Bear Dunes National Lakeshore
-- [REVIEW-63.md](REVIEW-63.md): Tonto National Monument to Manú National Park
-- [REVIEW-64.md](REVIEW-64.md): Monarch Butterfly Biosphere Reserve to Torres del Paine National Park
-- [REVIEW-65.md](REVIEW-65.md): Eduardo Avaroa Andean Fauna National Reserve to Exuma Cays Land and Sea Park
-- [REVIEW-66.md](REVIEW-66.md): Hautes Fagnes (High Fens) to Monte Alén National Park
-- [REVIEW-67.md](REVIEW-67.md): Dahlak Archipelago to Pic Macaya National Park
-- [REVIEW-68.md](REVIEW-68.md): Río Plátano Biosphere Reserve to Gauja National Park
-- [REVIEW-69.md](REVIEW-69.md): Al Shouf Cedar Nature Reserve to Varirata National Park and the Owen Stanley foothills
-- [REVIEW-70.md](REVIEW-70.md): Peneda-Gerês National Park to Central Suriname Nature Reserve
-- [REVIEW-71.md](REVIEW-71.md): Syrian Steppe and Palmyra to Delaware Bay and Bombay Hook
-- [REVIEW-72.md](REVIEW-72.md): Okefenokee National Wildlife Refuge to South Luangwa National Park
-- [REVIEW-rejected.md](REVIEW-rejected.md): 96 drafts the checks refused
+- [REVIEW-62.md](REVIEW-62.md): Mojave National Preserve to Ottawa National Wildlife Refuge
+- [REVIEW-63.md](REVIEW-63.md): Padre Island National Seashore to Salt Plains National Wildlife Refuge
+- [REVIEW-64.md](REVIEW-64.md): Sam D. Hamilton Noxubee National Wildlife Refuge to Darién National Park
+- [REVIEW-65.md](REVIEW-65.md): Gros Morne National Park to Putorana Plateau
+- [REVIEW-66.md](REVIEW-66.md): Pyrénées - Mont Perdu to Natural System of Wrangel Island Reserve
+- [REVIEW-67.md](REVIEW-67.md): Yakushima to Kibira National Park
+- [REVIEW-68.md](REVIEW-68.md): Tonlé Sap Biosphere Reserve to River Gambia National Park
+- [REVIEW-69.md](REVIEW-69.md): Kolkheti National Park to Blue and John Crow Mountains National Park
+- [REVIEW-70.md](REVIEW-70.md): Dana Biosphere Reserve to Codru Nature Reserve (Codrii)
+- [REVIEW-71.md](REVIEW-71.md): Hukaung Valley Tiger Reserve to Đerdap National Park
+- [REVIEW-72.md](REVIEW-72.md): Gola Rainforest National Park to Kaçkar Mountains National Park
+- [REVIEW-73.md](REVIEW-73.md): Repetek Biosphere Reserve to White Mountain National Forest
+- [REVIEW-74.md](REVIEW-74.md): Adirondack Park to South Luangwa National Park
+- [REVIEW-rejected.md](REVIEW-rejected.md): 98 drafts the checks refused

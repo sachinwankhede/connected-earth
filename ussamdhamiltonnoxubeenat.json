@@ -1,0 +1,21 @@
+{
+ "story": "Sam D. Hamilton Noxubee National Wildlife Refuge is a National Wildlife Refuge located in the U.S. state of Mississippi, in Noxubee, Oktibbeha, and Winston Counties. Established in 1940, the refuge covers 48,000 acres, with approximately 44,500 acres consisting of bottomland and upland forest.",
+ "matters": "The refuge serves as a resting and feeding area for migratory birds and as an example of proper land stewardship, providing a safe haven for migratory bird species and other animals.",
+ "id": "ussamdhamiltonnoxubeenat",
+ "name": "Sam D. Hamilton Noxubee National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3990,
+  "candidatesTokenCount": 127,
+  "totalTokenCount": 4117,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3990
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T14:17:43+00:00"
+}
