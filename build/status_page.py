@@ -2,7 +2,7 @@
 """status_page.py: the data status page (#1061, #887). The deploy runs the read-only audit (build/data_audit.py) on the data in the checkout and publishes
 status/index.html (from src/status/index.html) and status/audit.json beside the app, so the page always shows main as deployed. Not part of the app: it is not in the
 first view, not linked from the app and not in the service worker's precache. Changes no data."""
-import collections, json, os, re, sys
+import collections, glob, json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(os.path.dirname(HERE), 'jobs'))
 import data_audit
@@ -81,6 +81,30 @@ def source_counts(root):
             parks += 1
             if e.get('summary') and not placesummary.problems(e): summ += 1
     return n, dated, parks, summ
+
+def credited(root, tab):
+    """How many main pictures carry a credit (owner, 22 Dec): a named author, a licence and the page it came from, counted from the picture records under photos/. {'places', 'taxon', 'group', 'resource', 'journeys'}"""
+    out = dict(places=0, taxon=0, group=0, resource=0, journeys=0, outlines=0)
+    def ok(f):
+        try: d = json.load(open(f, encoding='utf-8'))
+        except (OSError, ValueError): return False
+        x = d.get('pic') if isinstance(d, dict) else None
+        return isinstance(x, dict) and all(str(x.get(k) or '').strip() for k in ('a', 'l', 'p'))
+    for kind, key in (('place', 'places'), ('journey', 'journeys'), ('node', 'resource')):
+        for f in glob.glob(os.path.join(root, 'photos', kind + '-records', '**', '*.json'), recursive=True):
+            if key == 'places':
+                try: pl = json.load(open(os.path.join(root, 'data', 'places', os.path.basename(f)), encoding='utf-8'))
+                except (OSError, ValueError): continue
+                if pl.get('stage') == 'pilot': continue
+            if ok(f): out[key] += 1
+    for f in glob.glob(os.path.join(root, 'data', 'outline-records', '**', '*.json'), recursive=True):   # an outline's credit: its source, licence and licence link (a dataset such as PAD-US has no page of its own)
+        try: d = json.load(open(f, encoding='utf-8')); pl = json.load(open(os.path.join(root, 'data', 'places', os.path.basename(f)), encoding='utf-8'))
+        except (OSError, ValueError): continue
+        if pl.get('stage') != 'pilot' and all(str(d.get(k) or '').strip() for k in ('source', 'licence', 'licence link')): out['outlines'] += 1
+    for f in glob.glob(os.path.join(root, 'photos', 'species-records', '**', '*.json'), recursive=True):
+        r = tab.get(os.path.basename(f)[:-5]) or {}
+        if r.get('stage') != 'pilot' and r.get('sk') in ('taxon', 'group') and ok(f): out[r['sk']] += 1
+    return out
 
 def fixfirst(root, S, rows, nodes=None):
     """Two lists, kept apart (owner, 24 Nov, #1061): `problems` is data that is wrong or unneeded (fix first: correct or delete) and `missing` is data not there yet (add after). Counts are read from the checkout (place files, data/audit/strictrows.json, the audit rows, build/data_status.py), so they are as fresh as the deploy. Each line names its item."""
@@ -187,6 +211,8 @@ def fixfirst(root, S, rows, nodes=None):
     stats = [{'label': 'Species rows', 'value': kinds.get('taxon', 0)}, {'label': 'Group rows', 'value': kinds.get('group', 0)}, {'label': 'Other rows (soil, sun, water...)', 'value': sum(1 for r in _tab.values() if r.get('sk') == 'resource' and r.get('stage') != 'pilot' and node_photos.node_id(r.get('wiki') or '') in concept_ids['main'])}, {'label': 'Place nodes', 'value': main_nodes}, {'label': 'Places', 'value': pm['main']}, {'label': 'Places in pilot', 'value': pm['pilot']}, {'label': 'Places ready for main', 'value': pm['ready'], 'of': pm['pilot']}, {'label': 'Accepted by design (checked and left as they are)', 'value': len(accepted_list(root, rows)), 'note': 'each has a reason; listed in the working detail'}]
     stats += [{'label': k, 'value': ds[k]['have'], 'of': ds[k]['items']} for k in ('Place pictures', 'Species and group pictures') if k in ds]
     for r in stats: r['stage'] = 'pilot' if r['label'] in ('Places in pilot', 'Places ready for main') else 'main'
+    _cr = credited(root, _tab)   # a picture with a named author, a licence and its source page counts as sourced (owner, 22 Dec)
+    stats += [{'label': l, 'value': _cr[k], 'of': _cr[k], 'stage': 'main'} for l, k in (('Place pictures with a credit', 'places'), ('Species pictures with a credit', 'taxon'), ('Group pictures with a credit', 'group'), ('Node pictures with a credit', 'resource'), ('Journey pictures with a credit', 'journeys'), ('Outlines with a credit', 'outlines'))]
     if 'Journey pictures' in ds: stats.append({'label': 'Journey pictures', 'value': ds['Journey pictures']['have'], 'of': ds['Journey pictures']['items'], 'stage': 'main'})
     for st in ('main', 'pilot'): stats += [{'label': l, 'value': h, 'of': t, 'stage': st} for l, h, t in have_tiles.get(st, [])]
     stats += [{'label': 'Species and group rows (a place may not need them)', 'value': len(_pt), 'stage': 'pilot'}, {'label': 'Species and group rows with a stored picture', 'value': len(_pt) - pilot_nopic, 'of': len(_pt), 'stage': 'pilot'}]
@@ -428,17 +454,17 @@ def by_kind(stats, problems):
 
 # The field tables (owner, 22 Dec): one line per field with count, complete and sourced, the same columns as the kind table; a data field and its source record share a line. (table, field, complete tile, sourced tile, count tile or None: then the count is the first tile's total)
 MAIN_FIELDS = [
-    ('Places', 'Stories', 'Place stories', 'Stories with a record of their source page'), ('Places', 'Pictures', 'Place pictures', None), ('Places', 'Outlines', 'Place outlines', None),
+    ('Places', 'Stories', 'Place stories', 'Stories with a record of their source page'), ('Places', 'Pictures', 'Place pictures', 'Place pictures with a credit'), ('Places', 'Outlines', 'Place outlines', 'Outlines with a credit'),
     ('Places', 'Base nodes (sun, rain, soil, decomposers)', 'Places with all four base nodes (sunlight, rainfall, soil, decomposers)', None),
     ('Places', 'Park summaries (with Wikipedia revision)', 'Parks with a summary and its Wikipedia revision', 'Parks with a summary and its Wikipedia revision'),
     ('Places', 'Place text (blurb, notes, tip)', None, 'Place text (blurb, notes, tip) with its rule and day'), ('Places', 'Sources with a read day', None, 'Places with a read day on every source'),
     ('Places', 'Food webs (what they were built from)', None, 'Food webs with a record of what they were built from'),
     ('Species', 'Taxonomy', 'Species with a taxonomy entry', None), ('Species', 'Trophic level', 'Species with a trophic level', 'Trophic levels with their rule and day'),
-    ('Species', 'Summary', 'Species with a summary', 'Species sentences with their Wikipedia revision'), ('Species', 'Picture', 'Species with a picture', None),
+    ('Species', 'Summary', 'Species with a summary', 'Species sentences with their Wikipedia revision'), ('Species', 'Picture', 'Species with a picture', 'Species pictures with a credit'),
     ('Species', 'Conservation status', 'Species with a conservation status', 'Conservation statuses with the day they were read'), ('Species', 'Name', None, 'Species names with their source and day'),
-    ('Species', 'Description', None, 'Species descriptions with their rule'), ('Species', 'Group summary', 'Groups with a summary', None), ('Species', 'Group picture', 'Groups with a picture', None),
-    ('Species', 'Other nodes: picture (soil, sun, water...)', 'Node pictures (soil, sun, water, climate...)', None), ('Species', 'Other nodes: summary', 'Other rows with a summary', None),
-    ('Journeys', 'Pictures', 'Journey pictures', None), ('Journeys', 'Source', None, 'Journeys with a source'),
+    ('Species', 'Description', None, 'Species descriptions with their rule'), ('Species', 'Group summary', 'Groups with a summary', None), ('Species', 'Group picture', 'Groups with a picture', 'Group pictures with a credit'),
+    ('Species', 'Other nodes: picture (soil, sun, water...)', 'Node pictures (soil, sun, water, climate...)', 'Node pictures with a credit'), ('Species', 'Other nodes: summary', 'Other rows with a summary', None),
+    ('Journeys', 'Pictures', 'Journey pictures', 'Journey pictures with a credit'), ('Journeys', 'Source', None, 'Journeys with a source'),
 ]
 
 def field_tables(stats, missing=None, kinds=None):
