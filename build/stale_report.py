@@ -20,7 +20,7 @@ def places():
 
 def report():
     rows = []; notes = []
-    recs = load('data', 'outline_records.json') or {}
+    sys.path.insert(0, os.path.join(ROOT, 'lib')); import outline_records; recs = outline_records.read_all(ROOT)   # one credit file per place (#2026)
     od = os.path.join(ROOT, 'data', 'outlines')
     files = {f[:-5] for f in os.listdir(od) if f.endswith('.json')} if os.path.isdir(od) else set()
     ps = dict(places())

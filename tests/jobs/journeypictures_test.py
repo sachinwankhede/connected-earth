@@ -13,8 +13,8 @@ def put(d, rel, obj):
     p = os.path.join(d, rel); os.makedirs(os.path.dirname(p), exist_ok=True); json.dump(obj, open(p, 'w'))
 
 def tree(journeys):
-    """A root with photos/journey_pictures.json (the migration has run) and one data/journeys file per (id, type, imgwiki)."""
-    d = tempfile.mkdtemp(); put(d, 'photos/journey_pictures.json', {}); put(d, 'data/journeys/config.json', {'couple': 1, 'src': {}})
+    """A root with photos/journey-records and one data/journeys file per (id, type, imgwiki)."""
+    d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'photos', 'journey-records')); put(d, 'data/journeys/config.json', {'couple': 1, 'src': {}})
     for jid, typ, img in journeys: put(d, 'data/journeys/%s.json' % jid, {'pos': 0, 'id': jid, 'type': typ, 'title': 'T', 'text': 't', 'imgwiki': img, 'ends': []})
     return d
 
@@ -120,9 +120,6 @@ class MainTests(unittest.TestCase):
         old = sys.stdout; sys.stdout = io.StringIO(); saved = jj.STRATEGIES; cwd = os.getcwd(); os.chdir(d)
         try: return jj.main(args, root=d), sys.stdout.getvalue()
         finally: sys.stdout = old; jj.STRATEGIES = saved; os.chdir(cwd)
-
-    def test_refused_until_the_migration_has_run(self):
-        d = tempfile.mkdtemp(); code, out = self.call(d, []); self.assertEqual(code, 1); self.assertIn('migration', out)
 
     def test_unknown_strategy_exits_1_and_a_stopped_source_exits_2(self):
         d = tree([('knot', 'species', 'Red knot')]); self.assertEqual(self.call(d, ['--strategy', 'nope'])[0], 1)

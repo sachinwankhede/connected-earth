@@ -28,7 +28,7 @@ KIND = 'place'
 ID_RE = re.compile(r'^[a-z0-9]+$')
 STOP = set('national state park forest recreation area historic site natural preserve conservation the of and lake reservoir reservior wildlife management fort reservation'.split())
 LISTS = (('photos', 'places', 'places.json'), ('photos', 'places', 'missing.json'), ('photos', 'places_large.json'), ('photos', 'places_tried.json'),
-         ('data', 'outline_records.json'), ('data', 'outline_missing.json'))   # the combined outline file is still listed until the move (#2026)   # every list that has a line per place (a place's inputs are one file each, lib/place_inputs.py)
+         ('data', 'outline_missing.json'))   # every list that has a line per place (a place's inputs are one file each, lib/place_inputs.py)
 EDITABLE = ('name', 'short', 'place', 'lat', 'lon', 'side', 'country', 'states', 'kind', 'blurb', 'tip', 'sources', 'notes', 'imgwiki', 'icon', 'tier', 'stage', 'park', 'level', 'nodes', 'raw', 'ev', 'textFrom', 'summary')   # not `id`
 
 

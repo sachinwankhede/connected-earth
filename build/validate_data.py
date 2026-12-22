@@ -374,7 +374,9 @@ def check(root):
     import species_photos; spw = species_photos.SpeciesPhotos(root); errs += spw.check(); errs += species_sid_errors(spw, {r.get('sid') for r in sp.values()} - node_sids)
     dirty_sp = spw.dirty_authors()   # an error since the cleanauthors job cleaned the stored rows (15 Nov, #964), as for places
     if dirty_sp: (errs if DIRTY_AUTHOR_IS_ERROR else warns).append('photos/species-records: %d stored author(s) need cleaning (lib/author_clean.py), first %s' % (len(dirty_sp), ', '.join(dirty_sp[:5])))
-    import journey_pics   # journey cover pictures (#945): by journey id, checked by their one writer once photos/journey_pictures.json exists (nothing to check before)
+    for f in ('journey_pictures.json', 'journey_large.json', 'node_pictures.json'):   # one record per journey and per node since #2020: a combined list must not come back
+        if os.path.exists(os.path.join(root, 'photos', f)): errs.append('photos/%s: journey and node pictures are one record per item (photos/journey-records, photos/node-records); this combined list must not exist' % f)
+    import journey_pics   # journey cover pictures (#945): by journey id, checked by their one writer once photos/journey-records exists (nothing to check before)
     errs += journey_pics.check(root)
     if journey_pics.new_shape(root):
         import journey_photos; dirty_jp = journey_photos.JourneyPhotos(root).dirty_authors()
@@ -388,7 +390,8 @@ def check(root):
     if orphan: warns.append('photos/node_*.json: %d entr(ies) name a concept no place shows (%d pictures, %d missing, %d tried), first %s' % (len(orphan), sum(1 for n, _ in orphan if n == 'node_pictures.json'), sum(1 for n, _ in orphan if n == 'node_missing.json'), sum(1 for n, _ in orphan if n == 'node_tried.json'), ', '.join('%s:%s' % x for x in orphan[:5])))
     import outline_check; far = outline_check.outside(root, 5.0)   # a point far outside its own outline means a wrong point or the wrong outline (#977, docs/DATA-AUDIT.md)
     if far: (errs if OUTSIDE_IS_ERROR else warns).append('%d place point(s) lie more than 5 km outside their own outline, first %s' % (len(far), ', '.join('%s (%s km)' % (pid, d) for d, pid in far[:5])))
-    import outline_records   # credit records of park outlines (#977): files and records agree, once data/outline_records.json exists (nothing to check before)
+    if os.path.exists(os.path.join(root, 'data', 'outline_records.json')): errs.append('data/outline_records.json: the outline credits are one record per place (data/outline-records); this combined file must not exist')   # #2026
+    import outline_records   # credit records of park outlines (#977): files and records agree, once data/outline-records exists (nothing to check before)
     orx = outline_records.OutlineRecords(root); errs += orx.check()
     import speciessource; errs += speciessource.check(root)   # a new sentence or conservation entry without its revision or date fails (#1662, #1791)
     import sourcelinks; errs += sourcelinks.check(root)   # every stored id has a rule that turns it into a link (owner 18 Dec, #1662: a source is a link; an id counts only with its rule)

@@ -52,7 +52,7 @@ if os.path.exists(os.path.join(ROOT, 'index.html')) and os.path.isdir(os.path.jo
     assert all(f.startswith(PP.SPECIES_PREFIXES) for f in species)
     assert not any(f.startswith(PP.SPECIES_PREFIXES) for f in app)
     assert not any(f.startswith(('photos/journeys/', 'photos/journeys-lg/')) for f in species), 'journey covers are in the species payload'
-    if os.path.exists(os.path.join(ROOT, 'photos', 'journey_pictures.json')):
+    if os.path.isdir(os.path.join(ROOT, 'photos', 'journey-records')):
         assert any(f.startswith('photos/journeys/') for f in app), 'the journey covers are not in the app payload'
     assert len(app) < 20000 and len(species) + 1 < 20000, (len(app), len(species))
     assert os.path.exists(os.path.join(ROOT, 'dist', 'pages-species', '_headers'))

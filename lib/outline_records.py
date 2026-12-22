@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """outline_records.py: the one writer for the credit records of park outlines (#977, docs/DATA-PLAN.md "Credits").
 
-An outline is the file `data/outlines/<place id>.json` ({n, r} and `s` for the two open sources); its credit record is a row in `data/outline_records.json`, keyed by place id, in the shared
+An outline is the file `data/outlines/<place id>.json` ({n, r} and `s` for the two open sources); its credit record is the file `data/outline-records/<xx>/<place id>.json`, in the shared
 credit shape: source, licence, licence link, page (where it was found), built (when we stored it), checkedAt (when the source was last confirmed). No author (optional for an outline: the OpenStreetMap
 credit is one shared line in the app) and no `expires`. A place with no outline is in `data/outline_missing.json` (one retry policy, photo_registry.negative_entry).
 commit() writes the outline file first, the lists last. check() finds a file without a record, a record without a file, a source that disagrees with the file's own `s`, and a licence that is not the source's."""
@@ -10,7 +10,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import photo_registry as pr
 from place_photos import _read, _write_json
 
-OLD_RECORDS = ('data', 'outline_records.json'); MISSING = ('data', 'outline_missing.json'); DIR = ('data', 'outlines')
+MISSING = ('data', 'outline_missing.json'); DIR = ('data', 'outlines')
 RECORDS = ('data', 'outline-records')   # #2026: one credit file per place, `data/outline-records/<first two letters of id>/<id>.json`. Not inside data/outlines/: the app fetches those files, so a credit there would be downloaded with every outline.
 ID_RE = re.compile(r'^[a-z0-9]+$')
 # source -> (licence, licence link). The links are the authoritative licence pages (hosts approved by the owner, 16 Nov); they are references on the record, never fetched.
@@ -50,13 +50,11 @@ def has_records(root='.'): return os.path.isdir(os.path.join(root, *RECORDS))
 
 
 def read_all(root='.'):
-    """{place id: credit record}: from the per-place files, or from the old combined file until the first live run moves it (#2026)."""
-    if has_records(root):
-        out = {}
-        for f in glob.glob(os.path.join(root, *RECORDS, '*', '*.json')):
-            with open(f, encoding='utf-8') as h: out[os.path.basename(f)[:-5]] = json.load(h)
-        return out
-    return _read(os.path.join(root, *OLD_RECORDS))
+    """{place id: credit record}, read from the per-place files (#2026)."""
+    out = {}
+    for f in glob.glob(os.path.join(root, *RECORDS, '*', '*.json')):
+        with open(f, encoding='utf-8') as h: out[os.path.basename(f)[:-5]] = json.load(h)
+    return out
 
 
 def source_of(outline):
@@ -118,8 +116,6 @@ class OutlineRecords:
             except OSError: pass
         _write_json(os.path.join(self.root, *MISSING), self.miss_, indent=0)
         os.makedirs(os.path.join(self.root, *RECORDS), exist_ok=True)
-        try: os.remove(os.path.join(self.root, *OLD_RECORDS))   # the old combined file goes once every record is written
-        except OSError: pass
         self._saved = json.loads(json.dumps(self.recs))
 
     def stale(self):
@@ -136,7 +132,7 @@ class OutlineRecords:
     def check(self):
         """Problems between the outline files and the records. Nothing to check until the record file exists."""
         errs = []; d = os.path.join(self.root, *DIR)
-        if not has_records(self.root) and not os.path.exists(os.path.join(self.root, *OLD_RECORDS)): return errs
+        if not has_records(self.root): return errs
         files = {f[:-5] for f in os.listdir(d) if f.endswith('.json')} if os.path.isdir(d) else set()
         for pid, e in sorted(self.recs.items()):
             if pid not in files: errs.append('%s: has an outline record but data/outlines/%s.json is missing' % (pid, pid)); continue

@@ -46,7 +46,6 @@ def main(argv=None, root=ROOT):
     a = list(sys.argv[1:] if argv is None else argv); opt = lambda k, d: a[a.index(k) + 1] if k in a else d
     only = opt('--strategy', 'all'); limit = int(opt('--limit', 0)); max_mb = float(opt('--max-mb', 25)); minutes = float(opt('--minutes', 120)); dry = '--dry' in a
     if only not in ['all', 'large'] + [s[0] for s in STRATEGIES]: print('unknown strategy', only); return 1
-    if not journey_pics.new_shape(root): print('the journey pictures are not keyed by journey id yet: this job needs photos/journey_pictures.json (migration, jobs/rekeyjourneyphotos.py)'); return 1
     w = Photos(root); units = load_units(root)
     print('%d journeys with a title (%d flow journeys), %d without a cover' % (len(units), sum(1 for u in units if u['abiotic']), sum(1 for u in units if not w.has(u['sid']))))
     t0 = time.monotonic(); report = {}

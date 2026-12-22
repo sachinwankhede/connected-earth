@@ -1,7 +1,7 @@
 """The data format check catches the mistakes it exists for, on a tiny throwaway tree."""
 import json, os, sys, tempfile, unittest
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'build'))
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')); import species_fixture as SF
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')); import species_fixture as SF, journey_fixture as JF
 from validate_data import check
 
 def put(root, rel, obj):
@@ -118,13 +118,13 @@ class DataFormat(unittest.TestCase):
         with tempfile.TemporaryDirectory() as r:
             put(r, 'data/species/species.json', SP); put(r, 'data/places/p.json', {})
             put(r, 'data/journeys/links.json', {'order': ['p'], 'cross': [{'id': 'j', 'type': 'species', 'title': 'T', 'text': 'x', 'ends': [{'eco': 'p', 'node': 'n'}]}]})
-            self.assertEqual([e for e in check(r)[0] if 'journey' in e.lower() and 'picture' in e.lower()], [])   # no photos/journey_pictures.json: nothing to check
-            put(r, 'photos/journey_pictures.json', {'j': {'f': 'j.webp', 'a': 'Someone', 'l': 'CC BY 4.0', 'wiki': 'T'}}); put(r, 'photos/journeys/j.webp', b'x')
+            self.assertEqual([e for e in check(r)[0] if 'journey' in e.lower() and 'picture' in e.lower()], [])   # no photos/journey-records: nothing to check
+            JF.put_journeys(r, {'j': {'f': 'j.webp', 'a': 'Someone', 'l': 'CC BY 4.0', 'wiki': 'T'}}); put(r, 'photos/journeys/j.webp', b'x')
             self.assertEqual([e for e in check(r)[0] if 'journey' in e], [])
-            put(r, 'photos/journeys/stray.webp', b'x'); put(r, 'photos/journey_pictures.json', {'j': {'f': 'j.webp', 'a': 'Someone', 'l': 'CC BY 4.0'}, 'zz': {'f': 'zz.webp', 'a': 'S', 'l': 'CC0'}})
+            put(r, 'photos/journeys/stray.webp', b'x'); JF.put_journeys(r, {'j': {'f': 'j.webp', 'a': 'Someone', 'l': 'CC BY 4.0'}, 'zz': {'f': 'zz.webp', 'a': 'S', 'l': 'CC0'}})
             text = ' | '.join(check(r)[0])
             self.assertIn('stray.webp is not listed', text); self.assertIn('zz is not a journey id', text); self.assertIn('zz.webp is missing', text)
-            put(r, 'photos/journey_pictures.json', {'j': {'f': 'j.webp', 'a': '', 'l': 'CC BY 4.0'}}); self.assertIn('no named author', ' | '.join(check(r)[0]))
+            JF.put_journeys(r, {'j': {'f': 'j.webp', 'a': '', 'l': 'CC BY 4.0'}}); self.assertIn('no named author', ' | '.join(check(r)[0]))
     def test_a_food_web_node_naming_a_species_row_that_is_not_there_is_found(self):   # #973 phase 4
         with tempfile.TemporaryDirectory() as r:
             put(r, 'data/species/species.json', SP)

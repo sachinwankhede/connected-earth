@@ -271,11 +271,11 @@ class Delete(Base):
 
     def test_the_place_and_its_records_go_together(self):
         RT.w(self.d, 'data/order/0000-main.json', ['p1', 'p2']); RT.w(self.d, 'data/outlines/p1.json', {'n': 'x', 'r': []})
-        RT.w(self.d, 'data/outline_records.json', {'p1': {'a': 1}, 'p2': {'a': 2}}); RT.w(self.d, 'photos/places/places.json', {'p1': {'f': 'p1.jpg'}})
+        RT.w(self.d, 'data/outline-records/p1/p1.json', {'a': 1}); RT.w(self.d, 'data/outline-records/p2/p2.json', {'a': 2}); RT.w(self.d, 'photos/places/places.json', {'p1': {'f': 'p1.jpg'}})
         r = self.pl.delete('p1', 'duplicate of p2'); self.assertEqual(r['status'], 'removed')
         self.assertFalse(self.exists('data/places/p1.json')); self.assertFalse(self.exists('data/outlines/p1.json'))
         self.assertEqual(json.load(open(os.path.join(self.d, 'data/order/0000-main.json'))), ['p2'])
-        self.assertEqual(json.load(open(os.path.join(self.d, 'data/outline_records.json'))), {'p2': {'a': 2}}); self.assertEqual(json.load(open(os.path.join(self.d, 'photos/places/places.json'))), {})
+        self.assertFalse(self.exists('data/outline-records/p1/p1.json')); self.assertTrue(self.exists('data/outline-records/p2/p2.json')); self.assertEqual(json.load(open(os.path.join(self.d, 'photos/places/places.json'))), {})
 
     def test_1383_the_species_rows_only_the_deleted_place_used_go_with_it(self):
         import deleteplaces as DP

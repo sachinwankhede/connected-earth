@@ -209,7 +209,7 @@ def remove_place(root, pid):
     for rel in (('data', 'places', pid + '.json'), ('data', 'outlines', pid + '.json'), ('data', 'outline-records', pid[:2], pid + '.json')):
         p = os.path.join(root, *rel)
         if os.path.exists(p): os.remove(p)
-    for rel in (('data', 'outline_records.json'), ('data', 'outline_missing.json'), ('photos', 'places', 'places.json'), ('photos', 'places', 'missing.json'),
+    for rel in (('data', 'outline_missing.json'), ('photos', 'places', 'places.json'), ('photos', 'places', 'missing.json'),
                 ('photos', 'places_large.json'), ('photos', 'places_tried.json')):
         p = os.path.join(root, *rel)
         if not os.path.exists(p): continue

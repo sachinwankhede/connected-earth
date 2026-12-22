@@ -1,5 +1,6 @@
 """jobs/addjourney.py, updatejourney.py, deletejourney.py (#1080): thin jobs over lib/journeys.py, checked on a small tree (no network)."""
 import datetime, json, os, shutil, sys, tempfile, unittest
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')); import journey_fixture as JF
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 for d in ('jobs', 'build', 'lib'): sys.path.insert(0, os.path.join(ROOT, d))
 import addjourney as A, updatejourney as U, deletejourney as D
@@ -20,7 +21,7 @@ class Jobs(unittest.TestCase):
         self.root = tempfile.mkdtemp()
         for p in ('data/places', 'data/journeys', 'data/ledger', 'photos/journeys', 'photos/journeys-lg'): os.makedirs(os.path.join(self.root, p))
         for eco, nodes in NODES.items(): json.dump({'id': eco, 'nodes': [{'id': n, 'sp': 'S1'} for n in nodes]}, open(os.path.join(self.root, 'data', 'places', eco + '.json'), 'w'))
-        for f in ('journey_pictures', 'journey_large', 'journey_missing', 'journey_tried'): json.dump({}, open(os.path.join(self.root, 'photos', f + '.json'), 'w'))
+        JF.put_journeys(self.root, {}); [json.dump({}, open(os.path.join(self.root, 'photos', f + '.json'), 'w')) for f in ('journey_missing', 'journey_tried')]
     def tearDown(self): shutil.rmtree(self.root)
     def path(self, jid): return os.path.join(self.root, 'data', 'journeys', jid + '.json')
 
@@ -47,7 +48,7 @@ class Jobs(unittest.TestCase):
 
     def test_delete_is_all_or_nothing_and_removes_the_pictures(self):
         A.run(self.root, [draft(), draft(id='other', stops=[{'eco': 'p2', 'node': 'osprey'}, {'eco': 'p3', 'node': 'osprey'}])], now=DAY)
-        for name, d in (('journey_pictures', {'osprey': {'f': 'osprey.webp'}}), ('journey_large', {'osprey': 'osprey.webp'})): json.dump(d, open(os.path.join(self.root, 'photos', name + '.json'), 'w'))
+        JF.put_journeys(self.root, {'osprey': {'f': 'osprey.webp'}}, {'osprey': 'osprey.webp'})
         open(os.path.join(self.root, 'photos', 'journeys', 'osprey.webp'), 'wb').write(b'x'); open(os.path.join(self.root, 'photos', 'journeys-lg', 'osprey.webp'), 'wb').write(b'x')
         res = D.run(self.root, [{'id': 'osprey', 'reason': 'test'}, {'id': 'nope', 'reason': 'test'}])
         self.assertTrue(any(r['status'] == 'refused' for r in res)); self.assertTrue(os.path.exists(self.path('osprey')))
