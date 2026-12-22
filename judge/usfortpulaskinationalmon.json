@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the historical information provided in the source text and are written in a tone appropriate for a general audience.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Fort Pulaski National Monument is located on Cockspur Island between Savannah and Tybee Island, Georgia. President Calvin Coolidge declared Fort Pulaski a National Monument on October 15, 1924, and the site includes most of Cockspur Island and all of the adjacent McQueens Island.",
+ "matters": "The national monument preserves Fort Pulaski, where the Union Army successfully tested rifled cannons in 1862, rendering brick fortifications obsolete. It was also made a final destination on the Underground Railroad.",
+ "id": "usfortpulaskinationalmon",
+ "name": "Fort Pulaski National Monument",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3080,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 3128,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3080
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T19:35:46+00:00"
+}

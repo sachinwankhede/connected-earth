@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, supported by the source, and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Curlew National Grassland is a National Grassland located in Oneida and Power counties in the state of Idaho, USA. It has a land area of 47,790 acres, and the land used to make it was purchased between 1934 and 1942.",
+ "matters": "The primary goal of the grassland was to improve soil and vegetation in the area. It is administered by the Forest Service together with the Caribou-Targhee National Forest.",
+ "id": "uscurlewnationalgrasslan",
+ "name": "Curlew National Grassland",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3095,
+  "candidatesTokenCount": 35,
+  "totalTokenCount": 3130,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3095
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T19:32:38+00:00"
+}

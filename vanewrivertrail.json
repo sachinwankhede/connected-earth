@@ -1,0 +1,21 @@
+{
+ "story": "New River Trail State Park is located in southwest Virginia and spans 1,217 acres alongside a rail trail. Designated a National Recreation Trail, the linear park follows the New River.",
+ "matters": "The park adjoins Mount Rogers National Recreation Area and features wildlife such as the North American river otter, white-tailed deer, and American black bear.",
+ "id": "vanewrivertrail",
+ "name": "New River Trail State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3918,
+  "candidatesTokenCount": 84,
+  "totalTokenCount": 4002,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3918
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T19:26:35+00:00"
+}

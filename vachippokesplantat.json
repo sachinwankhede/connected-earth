@@ -1,0 +1,21 @@
+{
+ "story": "Chippokes Plantation State Park is a Virginia state park located in rural Surry County on the south side of the James River. Having passed its 400th anniversary, it is one of the oldest continuously farmed properties in North America.",
+ "matters": "This park is part of the Captain John Smith Chesapeake National Historic Trail and includes a riverfront exhibiting a large amount of marine fossil deposits.",
+ "id": "vachippokesplantat",
+ "name": "Chippokes Plantation State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4128,
+  "candidatesTokenCount": 92,
+  "totalTokenCount": 4220,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4128
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T19:23:13+00:00"
+}

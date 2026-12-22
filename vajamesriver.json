@@ -1,0 +1,21 @@
+{
+ "story": "James River State Park is located along the James River in Buckingham County, Virginia. Opened June 20, 1999, it preserves part of the route of the Kanawha Canal and portions of the river. The park features more than 130 acres of native warm season grasses.",
+ "matters": "Very few areas of this size with warm season grasses still exist in the Eastern United States. These fields are maintained by periodic prescribed fire to facilitate growth of the native grasses.",
+ "id": "vajamesriver",
+ "name": "James River State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2743,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 2849,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2743
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T19:25:30+00:00"
+}

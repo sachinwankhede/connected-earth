@@ -1,0 +1,21 @@
+{
+ "story": "Seven Bends State Park is located in the U.S. state of Virginia, near the historic Seven Bends region of the North Fork Shenandoah River. Opening to the public in late 2019, it is Virginia's 41st state park and covers 1,066 acres of land.",
+ "matters": "The park protects the natural resources of the river and surrounding landscape, while its eastern boundary is bounded by Powell Mountain in the Massanutten Mountain range and the George Washington and Jefferson National Forests.",
+ "id": "vasevenbends",
+ "name": "Seven Bends State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2574,
+  "candidatesTokenCount": 121,
+  "totalTokenCount": 2695,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2574
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T19:28:50+00:00"
+}

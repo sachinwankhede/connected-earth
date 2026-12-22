@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Craters of the Moon National Monument and Preserve is located in central Idaho in the USA. It features three major lava fields and about 400 square miles of sagebrush steppe grasslands. The area includes volcanic cones, lava tubes, and basaltic lava.",
+ "matters": "The monument is part of the Snake River Plain volcanic province and the Lava Beds of Idaho. It belongs to a landscape where older lava fields support drought-resistant plants such as sagebrush.",
+ "id": "uscratersofthemoonnation",
+ "name": "Craters of the Moon National Monument",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3566,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3611,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3566
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T19:31:20+00:00"
+}

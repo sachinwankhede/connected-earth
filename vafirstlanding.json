@@ -1,0 +1,21 @@
+{
+ "story": "First Landing State Park is located on the Chesapeake Bay in Virginia, USA, covering 2,888 acres. Built by the Civilian Conservation Corps in the 1930s, it is Virginia's most popular state park and marks the site where members of the Virginia Company first landed in 1607.",
+ "matters": "A portion of the park is listed as a National Natural Landmark as part of the Seashore Natural Area, which recognizes the significance of its forested dunes and semitropical vegetation.",
+ "id": "vafirstlanding",
+ "name": "First Landing State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2750,
+  "candidatesTokenCount": 112,
+  "totalTokenCount": 2862,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2750
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T19:24:20+00:00"
+}

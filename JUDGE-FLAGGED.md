@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-749 passed, 114 flagged. Read only these; the judge flags or passes and never edits.
+773 passed, 115 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -1141,4 +1141,14 @@ Judge: The inclusion of information regarding nude beaches and hunting is not su
 Story: Canaveral National Seashore is located on a barrier island between New Smyrna Beach and Titusville, Florida, in Volusia and Brevard Counties. Created on January 3, 1975, the park occupies 57,662 acres and features 24 miles of beaches, dunes, and mangrove wetlands.
 
 Why: The park is home to more than 1,000 plant species and 310 bird species. It also represents the longest expanse of undeveloped land along the East Coast of Florida.
+
+## George Washington Memorial Parkway (`usgeorgewashingtonmemori`)
+
+Problems: The George Washington Memorial Parkway is a forest
+
+Judge: The source text defines the place as a parkway (a road), not a forest, even though it contains natural areas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: The George Washington Memorial Parkway is a forest spanning the District of Columbia, Maryland, and Virginia, United States. It runs along the south bank of the Potomac River.
+
+Why: The parkway provides protection for the Potomac Palisades and connects various historic sites and natural areas.
 

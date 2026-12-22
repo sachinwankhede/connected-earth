@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for a general audience.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Finger Lakes National Forest is the only National Forest in New York and encompasses 16,259 acres of Seneca and Schuyler counties. It has over 30 miles of interconnecting trails that traverse gorges, ravines, pastures, and woodlands.",
+ "matters": "It is an administrative unit of the Green Mountain National Forest and includes the preservation of historic and archaeological sites.",
+ "id": "usfingerlakesnationalfor",
+ "name": "Finger Lakes National Forest",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4389,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 4437,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4389
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T19:35:15+00:00"
+}

@@ -564,6 +564,12 @@ Story: Wasatch Mountain State Park is a state park of Utah, United States, in th
 
 Why: Wildlife in the park includes deer, elk, wild turkeys, and moose. Although the southern part of Wasatch Mountain State Park is adjacent to the northeast part of Deer Creek State Park, the two share only a short border.
 
+## Staunton River State Park (`vastauntonriver`) - matters has 44 words (limit 40)
+
+Story: Staunton River State Park is a state park in Virginia located along the Staunton River near Scottsburg. Covering 1,776 acres, it opened in 1936 as one of the Commonwealth's original state parks and was built by the Civilian Conservation Corps. It is an International Dark Sky Park.
+
+Why: The park is named for the Staunton River, which forms part of its boundary. These rivers form the Roanoke River basin, and the section of land starting at the park and continuing downstream beside the Roanoke River was known as the Roanoke River valley.
+
 ## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`) - story has 70 words (limit 60)
 
 Story: Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in southernmost Haida Gwaii, 130 kilometres off the mainland of British Columbia, Canada. It protects an archipelago of 138 islands, with close to 90% of the land being forested. The area ranges from deep fjords to rugged mountains and is cooperatively managed by the Council of the Haida Nation and the Government of Canada.

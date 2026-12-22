@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Fossil Butte National Monument is located 15 miles west of Kemmerer, Wyoming, United States, and covers 13 square miles. It was established as a national monument on October 23, 1972, and centers on an assemblage of Eocene Epoch animal and plant fossils associated with Fossil Lake.",
+ "matters": "It preserves the best paleontological record of Cenozoic aquatic communities in North America and possibly the world within the Green River Formation, which is the ancient lake bed.",
+ "id": "usfossilbuttenationalmon",
+ "name": "Fossil Butte National Monument",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2995,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3040,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2995
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T19:36:02+00:00"
+}

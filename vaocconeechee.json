@@ -1,0 +1,21 @@
+{
+ "story": "Occoneechee State Park is a 2,698-acre state park located in Mecklenburg County near Clarksville, Virginia, along Buggs Island Lake. Its name reflects the Occaneechi Indians, who lived on an island in the Roanoke River near its confluence with the Dan River.",
+ "matters": "The island where the Occaneechi Indians lived and traded from was flooded by the creation of the Kerr Lake reservoir in 1952.",
+ "id": "vaocconeechee",
+ "name": "Occoneechee State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3350,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 3456,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3350
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T19:26:55+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Caledon State Park is a 2,587-acre state park located in King George, Virginia, established in 1659 as Caledon Plantation. A portion of the park is known as the Caledon Natural Area.",
+ "matters": "The park provides a habitat for bald eagles along the Potomac River. Its natural area was designated a National Natural Landmark for its old-growth oak-tulip poplar forest.",
+ "id": "vacaledon",
+ "name": "Caledon State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2001,
+  "candidatesTokenCount": 94,
+  "totalTokenCount": 2095,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2001
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T19:22:54+00:00"
+}

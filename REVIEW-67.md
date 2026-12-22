@@ -72,21 +72,21 @@
 
 **Why it matters** (22 words): The park shelters various recorded species including the American black bear, which preys on white-tailed deer, and birds that eat flowering dogwood.
 
-## Cocos Island National Park (`whcocos`)
+## Breaks Interstate Park (`vabreaksinterstate`)
 
-**Story** (51 words): Cocos Island is a volcanic island in the Pacific Ocean administered by Costa Rica. It has an area of approximately 23.85 square kilometers and has been designated a Costa Rican National Park since 1978. Surrounded by deep waters, the island is known for its populations of hammerhead sharks, rays, and dolphins.
+**Story** (37 words): Breaks Interstate Park is called the Grand Canyon of the South and is located partly in southeastern Kentucky and southwestern Virginia. Covering 4,500 acres, it features a five mile long canyon formed by the Russell Fork river.
 
-**Why it matters** (34 words): Cocos Island National Park became a UNESCO World Heritage Site due to the unique ecology of the island and its surrounding waters. Scuba divers admire the area for its populations of large marine species.
+**Why it matters** (24 words): The park provides seasonal guided bus tours of areas where the Rocky Mountain elk was introduced as a replacement for the extinct Eastern elk.
 
-## Corcovado National Park (`whcorcovado`)
+## Caledon State Park (`vacaledon`)
 
-**Story** (55 words): Corcovado National Park is located on the Osa Peninsula in southwestern Costa Rica. Established on October 24, 1975, it covers an area of 424 square kilometres and is the largest park in the country. It features the largest primary forest on the American Pacific coastline and is home to Baird's tapir, jaguars, and scarlet macaws.
+**Story** (31 words): Caledon State Park is a 2,587-acre state park located in King George, Virginia, established in 1659 as Caledon Plantation. A portion of the park is known as the Caledon Natural Area.
 
-**Why it matters** (34 words): The park is part of the Osa Conservation Area and houses 2.5% of the world's biodiversity. It preserves a vital lowland tropical forest and supports endangered species such as the Central American squirrel monkey.
+**Why it matters** (27 words): The park provides a habitat for bald eagles along the Potomac River. Its natural area was designated a National Natural Landmark for its old-growth oak-tulip poplar forest.
 
-## Darién National Park (`whdarien`)
+## Chippokes Plantation State Park (`vachippokesplantat`)
 
-**Story** (41 words): Darién National Park is a World Heritage Site in Panama covering 5,790 square kilometers. It acts as a natural bridge spanning North and South America and features rocky coastlines, mangroves, swamps, and tropical forests. Two native tribes dwell inside the park.
+**Story** (39 words): Chippokes Plantation State Park is a Virginia state park located in rural Surry County on the south side of the James River. Having passed its 400th anniversary, it is one of the oldest continuously farmed properties in North America.
 
-**Why it matters** (30 words): The park is rich in biodiversity and contains numerous threatened species. It is a protected area inhabited by humans and is adjacent to the Los Katíos National Park in Colombia.
+**Why it matters** (25 words): This park is part of the Captain John Smith Chesapeake National Historic Trail and includes a riverfront exhibiting a large amount of marine fossil deposits.
 

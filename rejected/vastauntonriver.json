@@ -1,0 +1,22 @@
+{
+ "story": "Staunton River State Park is a state park in Virginia located along the Staunton River near Scottsburg. Covering 1,776 acres, it opened in 1936 as one of the Commonwealth's original state parks and was built by the Civilian Conservation Corps. It is an International Dark Sky Park.",
+ "matters": "The park is named for the Staunton River, which forms part of its boundary. These rivers form the Roanoke River basin, and the section of land starting at the park and continuing downstream beside the Roanoke River was known as the Roanoke River valley.",
+ "id": "vastauntonriver",
+ "name": "Staunton River State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3335,
+  "candidatesTokenCount": 130,
+  "totalTokenCount": 3465,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3335
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T19:29:39+00:00",
+ "rejected": "matters has 44 words (limit 40)"
+}

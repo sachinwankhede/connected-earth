@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-1148 accepted by the checks, 103 rejected. Nothing here is in a place file yet. Read one page at a time:
+1172 accepted by the checks, 104 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to Frank Jackson State Park
 - [REVIEW-02.md](REVIEW-02.md): Gulf State Park to Crater of Diamonds State Park
@@ -68,15 +68,17 @@
 - [REVIEW-64.md](REVIEW-64.md): Sam D. Hamilton Noxubee National Wildlife Refuge to Silvio O. Conte National Fish And Wildlife Refuge
 - [REVIEW-65.md](REVIEW-65.md): Sleeping Bear Dunes National Lakeshore to Wenatchee National Forest
 - [REVIEW-66.md](REVIEW-66.md): Wheeler National Wildlife Refuge to Fremont Indian State Park and Museum
-- [REVIEW-67.md](REVIEW-67.md): Goblin Valley State Park to Darién National Park
-- [REVIEW-68.md](REVIEW-68.md): Gros Morne National Park to Putorana Plateau
-- [REVIEW-69.md](REVIEW-69.md): Pyrénées - Mont Perdu to Natural System of Wrangel Island Reserve
-- [REVIEW-70.md](REVIEW-70.md): Yakushima to Kibira National Park
-- [REVIEW-71.md](REVIEW-71.md): Tonlé Sap Biosphere Reserve to River Gambia National Park
-- [REVIEW-72.md](REVIEW-72.md): Kolkheti National Park to Blue and John Crow Mountains National Park
-- [REVIEW-73.md](REVIEW-73.md): Dana Biosphere Reserve to Codru Nature Reserve (Codrii)
-- [REVIEW-74.md](REVIEW-74.md): Hukaung Valley Tiger Reserve to Đerdap National Park
-- [REVIEW-75.md](REVIEW-75.md): Gola Rainforest National Park to Kaçkar Mountains National Park
-- [REVIEW-76.md](REVIEW-76.md): Repetek Biosphere Reserve to White Mountain National Forest
-- [REVIEW-77.md](REVIEW-77.md): Adirondack Park to South Luangwa National Park
-- [REVIEW-rejected.md](REVIEW-rejected.md): 103 drafts the checks refused
+- [REVIEW-67.md](REVIEW-67.md): Goblin Valley State Park to Chippokes Plantation State Park
+- [REVIEW-68.md](REVIEW-68.md): Douthat State Park to Seven Bends State Park
+- [REVIEW-69.md](REVIEW-69.md): Sky Meadows State Park to Lord Howe Island Group
+- [REVIEW-70.md](REVIEW-70.md): Lorentz National Park to Tasmanian Wilderness World Heritage Area
+- [REVIEW-71.md](REVIEW-71.md): Tikal National Park to Hohe Tauern National Park
+- [REVIEW-72.md](REVIEW-72.md): Hirkan National Park to Los Haitises National Park
+- [REVIEW-73.md](REVIEW-73.md): El Imposible National Park to Bijagós Archipelago Biosphere Reserve
+- [REVIEW-74.md](REVIEW-74.md): Iwokrama Forest to Issyk-Kul Biosphere Reserve
+- [REVIEW-75.md](REVIEW-75.md): Nam Et-Phou Louey National Protected Area to Deosai National Park
+- [REVIEW-76.md](REVIEW-76.md): Judean Desert and Wadi Qelt to Daallo Forest
+- [REVIEW-77.md](REVIEW-77.md): The Sudd (Ramsar wetland) to Connecticut River Estuary
+- [REVIEW-78.md](REVIEW-78.md): Rock Creek Park to Nuratau-Kyzylkum Biosphere Reserve
+- [REVIEW-79.md](REVIEW-79.md): Espiritu Santo Highland Forest to South Luangwa National Park
+- [REVIEW-rejected.md](REVIEW-rejected.md): 104 drafts the checks refused

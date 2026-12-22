@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The George Washington Memorial Parkway is a forest"
+ ],
+ "reason": "The source text defines the place as a parkway (a road), not a forest, even though it contains natural areas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The George Washington Memorial Parkway is a forest spanning the District of Columbia, Maryland, and Virginia, United States. It runs along the south bank of the Potomac River.",
+ "matters": "The parkway provides protection for the Potomac Palisades and connects various historic sites and natural areas.",
+ "id": "usgeorgewashingtonmemori",
+ "name": "George Washington Memorial Parkway",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3520,
+  "candidatesTokenCount": 50,
+  "totalTokenCount": 3570,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3520
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T19:39:56+00:00",
+ "rejected": "The George Washington Memorial Parkway is a forest"
+}

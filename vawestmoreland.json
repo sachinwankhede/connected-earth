@@ -1,0 +1,21 @@
+{
+ "story": "Westmoreland State Park covers 1,321 acres in Westmoreland County, Virginia, along the Potomac River. Opened in June 1936, the park features the Horsehead Cliffs with embedded fossil remains of porpoises, whales, and sharks from as long as 15 million years ago.",
+ "matters": "The park is listed on the National Register of Historic Places as a national historic district and is close to historical sites featuring earlier eras, including George Washington's birthplace and Stratford Hall.",
+ "id": "vawestmoreland",
+ "name": "Westmoreland State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2389,
+  "candidatesTokenCount": 118,
+  "totalTokenCount": 2507,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2389
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T19:29:55+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "False Cape State Park covers 4,321 acres on the Currituck Banks Peninsula in Virginia, USA. Undeveloped portions of the park were dedicated as the False Cape Natural Area Preserve in 2002. The area features low-lying shrubs and sand.",
+ "matters": "Undeveloped portions of the park were dedicated as the False Cape Natural Area Preserve in 2002.",
+ "id": "vafalsecape",
+ "name": "False Cape State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2569,
+  "candidatesTokenCount": 95,
+  "totalTokenCount": 2664,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2569
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T19:24:03+00:00"
+}
