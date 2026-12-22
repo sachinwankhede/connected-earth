@@ -53,11 +53,11 @@
 <main class="ds">
 <div><h1>Data status</h1><p class="sub" id="lead"></p></div>
 <section><h2 class="sec" id="needh">Needs attention</h2><div id="needlist" style="display:grid;gap:10px"></div></section>
-<section><h2 class="sec">Main, by kind of data</h2><p class="sub">Complete: the data is there. Sourced: a record says where it came from and when. Each kind is summarised by its weakest field; the tables below have every field.</p>
-<div class="kinds"><div id="kinds"></div></div></section>
+<section><h2 class="sec">Main, by kind of data</h2><p class="sub">Complete: the data is there. Sourced: a record says where it came from and when. Tap a kind to see its fields, the weakest first.</p>
+<div class="kinds"><div class="hd"><span>Kind</span><span>Count</span><span>Complete</span><span>Sourced</span></div><div id="kinds"></div></div></section>
 <section id="tabsec"><h2 class="sec">Main: fields</h2><p class="sub">One table each for places, species and journeys.</p><div id="tables" style="display:grid;gap:16px"></div></section>
-<section><h2 class="sec" id="pilh">Pilot: not yet on main</h2><p class="sub">Pilot may be incomplete. Complete here means the share that already meets what main needs; a dash means not measured for pilot yet.</p><div id="pilotbad" style="display:grid;gap:10px;margin-bottom:12px"></div>
-<div class="kinds"><div id="pkinds"></div></div>
+<section><h2 class="sec" id="pilh">Pilot: not yet on main</h2><p class="sub">Pilot may be incomplete. Complete here means the share that already meets what main needs; a dash means not measured for pilot yet. Tap a kind for its fields.</p><div id="pilotbad" style="display:grid;gap:10px;margin-bottom:12px"></div>
+<div class="kinds"><div class="hd"><span>Kind</span><span>Count</span><span>Complete</span><span>Sourced</span></div><div id="pkinds"></div></div>
 <h2 class="sec">Pilot: fields</h2><div id="ptables" style="display:grid;gap:16px"></div></section>
 <a class="more" href="audit.html">Audit detail: name and identity checks, rules, sources, accepted by design</a>
 <p class="sub" id="builtat"></p>
@@ -69,8 +69,10 @@ const pct=(v,o)=>{if(!o)return'';const p=100*v/o;return p>0&&p<1?'<1%':p<100&&p>
 const WHO={me:'Claude fixes it',job:'a data job fixes it',you:'needs your decision'};
 function need(r){const c=el('div','','item bad');const b=document.createElement('div');b.append(el('div',r.what,'t'));
  const ch=el('div','','chips');ch.append(el('span',WHO[r.who]||r.who,'chip '+r.who),el('span',(r.stage==='pilot'?'pilot, ':'')+r.item,'chip'));b.append(ch);c.append(el('div',N(r.count),'num'),b);return c}
-function kind(k){const r=el('div','','krow');const top=el('div','','kt');top.append(el('span',k.kind,'k'),el('span',N(k.count)));r.append(top);
- const w=k.weakest;r.append(el('div',w?'Weakest: '+w.label+', '+pct(w.have,w.of)+' ('+N(w.have)+' of '+N(w.of)+')':'Nothing missing in the fields measured','lab'));return r}
+function cell(sh){if(!sh[1])return el('span','–');const p=sh[0]/sh[1];return el('span',pct(sh[0],sh[1]),p>=1?'full':p<.9?'low':'')}
+function kind(k){const d=document.createElement('details'),s=document.createElement('summary');s.append(el('span',k.kind,'k'),el('span',N(k.count)),cell(k.complete),cell(k.sourced));d.append(s);
+ const f=el('div','','fl');k.fields.forEach(x=>{const r=el('div','','r');const l=el('span',x.label);l.append(el('span',x.col,'tag'));r.append(l,el('span',N(x.have)+' of '+N(x.of)+' ('+pct(x.have,x.of)+')'));f.append(r)});
+ k.problems.forEach(p=>f.append(el('div',N(p.count)+' '+p.what+' (bad data)','pb')));if(!k.fields.length&&!k.problems.length)f.append(el('div','No fields tracked yet.','sub'));d.append(f);return d}
 function ftable(name,rows){const c=el('div','','card');c.append(el('h2',name));const w=el('div','','w');const t=document.createElement('table');t.className='ft';const th=document.createElement('thead'),tr=document.createElement('tr');['Field','Count','Complete','Sourced'].forEach(x=>tr.append(el('th',x)));th.append(tr);t.append(th);const b=document.createElement('tbody');
  const cl=(sh,cnt)=>{const td=document.createElement('td');if(!sh){td.className='na';td.textContent='–';return td}const p=sh[0]/sh[1];td.className=p>=1?'full':p<.9?'low':'';td.append(el('div',pct(sh[0],sh[1])),Object.assign(el('div',N(sh[0])+(sh[1]!==cnt?' of '+N(sh[1]):'')),{className:'lab'}));return td};
  rows.forEach(r=>{const x=document.createElement('tr');x.append(el('td',r.field),Object.assign(el('td',N(r.count)),{}),cl(r.complete,r.count),cl(r.sourced,r.count));b.append(x)});t.append(b);w.append(t);c.append(w);return c}
