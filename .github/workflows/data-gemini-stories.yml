@@ -74,7 +74,7 @@ jobs:
           else
             git checkout -f -B research
           fi
-          mkdir -p research && cp /tmp/research_new/* research/
+          mkdir -p research && { [ -z "$(ls -A /tmp/research_new 2>/dev/null)" ] || cp /tmp/research_new/* research/; }
           git add research
           if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
           git commit -m "Research files: $(cat /tmp/research_ids 2>/dev/null | cut -c1-120)"
