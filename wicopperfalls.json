@@ -1,0 +1,21 @@
+{
+ "story": "Copper Falls State Park is a state park in Ashland County, Wisconsin, United States. Created in 1929, it contains a section of the Bad River and its tributary the Tylers Forks, which flow through a gorge and drop over several waterfalls.",
+ "matters": "The park includes a portion of the North Country National Scenic Trail and offers trout fishing on the Bad River and Tylers Forks.",
+ "id": "wicopperfalls",
+ "name": "Copper Falls State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2647,
+  "candidatesTokenCount": 93,
+  "totalTokenCount": 2740,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2647
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T21:11:59+00:00"
+}

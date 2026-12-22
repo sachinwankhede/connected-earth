@@ -1,0 +1,21 @@
+{
+ "story": "Durmitor National Park is located in northwestern Montenegro and covers an area of 390 square kilometers. Founded in 1952, it includes the massif of Durmitor and features 18 glacial lakes nicknamed mountain eyes.",
+ "matters": "Durmitor National Park is the largest protected area in Montenegro and was inscribed on the list of UNESCO World Heritage Sites in 1980.",
+ "id": "whdurmitor",
+ "name": "Durmitor National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 6584,
+  "candidatesTokenCount": 89,
+  "totalTokenCount": 6673,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6584
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T21:08:21+00:00"
+}

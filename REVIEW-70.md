@@ -84,9 +84,9 @@
 
 **Why it matters** (28 words): The park provides routes to the top of Puffer Butte, offering scenic views of the Wallowa Mountains as well as the Grande Ronde River and Snake River basins.
 
-## Cocos Island National Park (`whcocos`)
+## Fort Flagler State Park (`wafortflagler`)
 
-**Story** (51 words): Cocos Island is a volcanic island in the Pacific Ocean administered by Costa Rica. It has an area of approximately 23.85 square kilometers and has been designated a Costa Rican National Park since 1978. Surrounded by deep waters, the island is known for its populations of hammerhead sharks, rays, and dolphins.
+**Story** (49 words): Fort Flagler State Park occupies 1,451 acres at the northern end of Marrowstone Island in Washington. Established in 1897 as a Coast Artillery fort, it once guarded Admiralty Inlet alongside Fort Worden and Fort Casey. Today, the public recreation area features hiking and biking trails, campsites, and historical buildings.
 
-**Why it matters** (34 words): Cocos Island National Park became a UNESCO World Heritage Site due to the unique ecology of the island and its surrounding waters. Scuba divers admire the area for its populations of large marine species.
+**Why it matters** (29 words): The fort was part of a military strategy where three fortresses created a triangle of fire with huge guns to guard Admiralty Inlet, the nautical entrance to Puget Sound.
 

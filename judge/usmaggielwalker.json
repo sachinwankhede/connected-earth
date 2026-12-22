@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, child-friendly, and supported by the provided source material.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Maggie L. Walker is located in Virginia, USA, in the historic Jackson Ward neighborhood of Richmond. Walker's restored and furnished home has been designated a National Historic Site operated by the National Park Service.",
+ "matters": "The site honors Maggie Lena Walker, an American businessperson and teacher who became the first African-American woman to charter a bank and serve as a bank president.",
+ "id": "usmaggielwalker",
+ "name": "Maggie L. Walker",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5275,
+  "candidatesTokenCount": 33,
+  "totalTokenCount": 5308,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5275
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T21:12:32+00:00"
+}

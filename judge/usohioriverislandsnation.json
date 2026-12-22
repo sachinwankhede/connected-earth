@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Ohio River Islands National Wildlife Refuge was established in 1990 and consists of non-contiguous sites on twenty-two islands and four mainland properties along 362 miles of the Ohio River. Primarily located in West Virginia, it also includes sites in Pennsylvania and Kentucky. It contains 3,354 acres of land and underwater habitat.",
+ "matters": "The refuge protects a unique island ecosystem supporting diverse species of plants and animals, such as the Eastern cottontail, white-tailed deer, and yellow ratsnake.",
+ "id": "usohioriverislandsnation",
+ "name": "Ohio River Islands National Wildlife Refuge",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3782,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3827,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3782
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T21:16:45+00:00"
+}

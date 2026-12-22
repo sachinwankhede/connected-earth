@@ -1,0 +1,21 @@
+{
+ "story": "Wallace Falls State Park is located in Washington, USA, along the Wallace River in Snohomish County. It encompasses 1,380 acres and features three waterfalls, three backcountry lakes, and old-growth coniferous forests.",
+ "matters": "The public recreation area protects old-growth coniferous forests and river habitats on the west side of the Cascade Mountains.",
+ "id": "wawallacefalls",
+ "name": "Wallace Falls State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2429,
+  "candidatesTokenCount": 79,
+  "totalTokenCount": 2508,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2429
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T21:07:41+00:00"
+}

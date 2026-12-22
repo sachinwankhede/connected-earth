@@ -1,0 +1,21 @@
+{
+ "story": "Kruger National Park is a national park located in South Africa, covering an area of 19,623 km2 in the provinces of Limpopo and Mpumalanga in the country's northeast. Areas of the park were first protected in 1898, and it became South Africa's first national park in 1926.",
+ "matters": "It is part of Kruger to Canyons Biosphere, an area designated as a biosphere reserve, and is home to growing populations of the endangered African bush elephant.",
+ "id": "whkruger",
+ "name": "Kruger National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 7990,
+  "candidatesTokenCount": 118,
+  "totalTokenCount": 8108,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7990
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T21:09:58+00:00"
+}

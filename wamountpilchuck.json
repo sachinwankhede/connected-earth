@@ -1,0 +1,21 @@
+{
+ "story": "Mount Pilchuck State Park is located in Washington, USA, covering 1,903 acres of alpine scenery on the western edges of the Cascade Mountains. It features Mount Pilchuck itself, an old fire lookout on the summit, and a three-mile trail.",
+ "matters": "The surrounding area includes the Mount Baker-Snoqualmie National Forest and provides a home for wildlife such as the American black bear and the American pika.",
+ "id": "wamountpilchuck",
+ "name": "Mount Pilchuck State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2440,
+  "candidatesTokenCount": 102,
+  "totalTokenCount": 2542,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2440
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T21:05:53+00:00"
+}

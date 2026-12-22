@@ -582,6 +582,12 @@ Story: North Hero State Park is a 399-acre day use state park on Lake Champlain 
 
 Why: The park is a stop on the Lake Champlain Paddlers' Trail.
 
+## Millersylvania Memorial (`wamillersylvaniame`) - names not in the research text: Sparrows
+
+Story: Millersylvania Memorial is located in Washington, USA. It is home to species such as the Song Sparrow, North American beaver, and Douglas squirrel.
+
+Why: It supports various wildlife interactions, including records of Song Sparrows eating Red-berried Elder and North American beavers eating Salmonberry.
+
 ## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`) - story has 70 words (limit 60)
 
 Story: Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in southernmost Haida Gwaii, 130 kilometres off the mainland of British Columbia, Canada. It protects an archipelago of 138 islands, with close to 90% of the land being forested. The area ranges from deep fjords to rugged mountains and is cooperatively managed by the Council of the Haida Nation and the Government of Canada.
@@ -593,6 +599,12 @@ Why: Gwaii Haanas National Marine Conservation Area Reserve covers 3,400 square 
 Story: Esteros del Iberá is a mix of swamps, bogs, stagnant lakes, lagoons, natural slough, and courses of water in the province of Corrientes, Argentina. It is one of the most important freshwater reservoirs in South America and the second-largest wetland in the world after Pantanal in Brazil. It is home to a wide variety of fauna, including capybara, caimans, snakes, frogs, anteaters, otters, deer, and many species of birds.
 
 Why: The park is a stronghold of the vulnerable species marsh deer and strange-tailed tyrant and contains large populations of capybara, yacare caiman and broad-snouted caiman. It protects a portion of the Iberá Wetlands, one of the largest wetlands in the world.
+
+## Ngorongoro Conservation Area (`whngorongoro`) - states the Kind label (Grassland), which the Wikipedia text does not say
+
+Story: Ngorongoro Conservation Area is a protected area and UNESCO World Heritage Site in northeastern Tanzania. Named after Ngorongoro Crater, it is home to volcanic highlands and the Olduvai Gorge. The area features grasslands and is part of the Serengeti ecosystem.
+
+Why: The region abuts Serengeti National Park and participates in the Great Migration of millions of wildebeest, zebras, and gazelles.
 
 ## Lake Titicaca (`whtiticaca`) - matters has 42 words (limit 40)
 

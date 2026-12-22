@@ -1,0 +1,21 @@
+{
+ "story": "Squak Mountain is a mountain in Washington, USA, forming part of the Issaquah Alps mountain chain. Formed in 1972, Squak Mountain State Park covers 1,545 acres of the mountain. Much of its watershed drains into Lake Sammamish.",
+ "matters": "The mountain has been preserved from development due to the dangers posed by abandoned coal mines. Its major attraction is its urban wilderness.",
+ "id": "wasquakmountain",
+ "name": "Squak Mountain",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2849,
+  "candidatesTokenCount": 99,
+  "totalTokenCount": 2948,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2849
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T21:06:50+00:00"
+}

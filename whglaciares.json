@@ -1,0 +1,21 @@
+{
+ "story": "Los Glaciares National Park is a federal protected area in Santa Cruz Province, Argentina. Established on 11 May 1937, it covers an area of 726,927 ha and borders Torres del Paine National Park to the south in Chilean territory. The park hosts a representative sample of Magellanic subpolar forest and west Patagonian steppe biodiversity.",
+ "matters": "In 1981, the area was declared a World Heritage Site by UNESCO. It features the largest ice cap outside of Antarctica, Greenland, and Iceland, feeding 47 large glaciers such as the Perito Moreno Glacier.",
+ "id": "whglaciares",
+ "name": "Los Glaciares National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 7299,
+  "candidatesTokenCount": 141,
+  "totalTokenCount": 7440,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7299
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T21:09:24+00:00"
+}

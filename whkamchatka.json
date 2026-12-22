@@ -1,0 +1,21 @@
+{
+ "story": "The Volcanoes of Kamchatka are a large group of volcanoes situated on the Kamchatka Peninsula in eastern Russia. Around 160 volcanoes flank the Kamchatka River and central side valley, with 29 of them still active. Twenty-nine active volcanoes are included in the six UNESCO World Heritage List sites in the Volcanoes of Kamchatka group.",
+ "matters": "The peninsula is home to a relatively large population of Steller's sea eagles, where about 4,000 of these vulnerable birds live. It also hosts the Kamchatka brown bear, which is the biggest brown bear in Eurasia.",
+ "id": "whkamchatka",
+ "name": "Volcanoes of Kamchatka",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 5769,
+  "candidatesTokenCount": 141,
+  "totalTokenCount": 5910,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5769
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T21:09:41+00:00"
+}

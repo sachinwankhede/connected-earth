@@ -1,0 +1,21 @@
+{
+ "story": "Mana Pools National Park is a 2,196-square-kilometre wildlife conservation area and national park in northern Zimbabwe. It is a region of the lower Zambezi where the floodplain turns into a broad expanse of lakes after each rainy season. As the lakes dry up, the region attracts many large animals in search of water.",
+ "matters": "It has the country's biggest concentration of hippopotami and crocodiles and large dry season mammal populations of the zebra, elephant and Cape buffalo. The area is also home to threatened species including the lion, cheetah, and Cape wild dog.",
+ "id": "whmanapools",
+ "name": "Mana Pools National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 7406,
+  "candidatesTokenCount": 126,
+  "totalTokenCount": 7532,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7406
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T21:10:13+00:00"
+}

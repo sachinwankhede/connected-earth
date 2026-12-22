@@ -1,0 +1,21 @@
+{
+ "story": "Sucia Island is located in the San Juan Islands, San Juan County, Washington, United States, and is the largest of an archipelago of ten islands. The main island measures 2.259 square kilometers. In 2012, paleontologists discovered a fossilized femur bone from a theropod dinosaur on the shore.",
+ "matters": "The island is part of Washington State Parks as Sucia Island Marine State Park and contains marine fossils brought to the surface by geologic folding of the Earth's crust.",
+ "id": "wasuciaisland",
+ "name": "Sucia Island",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3067,
+  "candidatesTokenCount": 117,
+  "totalTokenCount": 3184,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3067
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T21:07:23+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Steamboat Rock State Park is located in Grant County, Washington, in the United States. Species found here include the Bull Pine, Squaw currant, and Coyote.",
+ "matters": "The park provides a habitat for various recorded species, such as the American Goldfinch, House Finch, and Gopher snake.",
+ "id": "wasteamboatrock",
+ "name": "Steamboat Rock",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2303,
+  "candidatesTokenCount": 69,
+  "totalTokenCount": 2372,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2303
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T21:07:06+00:00"
+}

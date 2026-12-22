@@ -1,0 +1,22 @@
+{
+ "story": "Millersylvania Memorial is located in Washington, USA. It is home to species such as the Song Sparrow, North American beaver, and Douglas squirrel.",
+ "matters": "It supports various wildlife interactions, including records of Song Sparrows eating Red-berried Elder and North American beavers eating Salmonberry.",
+ "id": "wamillersylvaniame",
+ "name": "Millersylvania Memorial",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2118,
+  "candidatesTokenCount": 67,
+  "totalTokenCount": 2185,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2118
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T21:05:36+00:00",
+ "rejected": "names not in the research text: Sparrows"
+}

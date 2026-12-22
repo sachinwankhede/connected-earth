@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate based on the provided source material and are written in a tone appropriate for a general audience.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Mendocino National Forest is located in the Coastal Mountain Range in northwestern California and comprises 913,306 acres. It is the only national forest in the state of California without a major paved road entering it.",
+ "matters": "Mendocino National Forest and Los Padres National Forest are the only two national forests in California to have tule elk, which were reintroduced to the Lake Pillsbury Basin in the late 1970s.",
+ "id": "usmendocinonationalfores",
+ "name": "Mendocino National Forest",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4300,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 4346,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4300
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T21:13:35+00:00"
+}

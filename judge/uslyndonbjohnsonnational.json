@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lyndon B. Johnson National Grassland covers 20,309 acres in the Great Plains of the northern part of Texas near Decatur. Named after former U.S. president Lyndon B. Johnson, it is located primarily in the northern part of Wise County, with a small portion extending into southern Montague County.",
+ "matters": "The national grassland is administered together with all four national forests and two national grasslands located entirely in Texas, and serves as recreation and grazing land for cattle and other livestock.",
+ "id": "uslyndonbjohnsonnational",
+ "name": "Lyndon B. Johnson National Grassland",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3554,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 3591,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3554
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T21:12:16+00:00"
+}

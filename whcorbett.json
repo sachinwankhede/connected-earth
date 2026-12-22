@@ -1,0 +1,21 @@
+{
+ "story": "Jim Corbett National Park is a national park located in the Nainital district of the state of Uttarakhand, India. Established in 1936, it is the country's first national park and encompasses hills, riverine belts, marshy depressions, and grasslands. It is home to many wildlife species, including the Indian elephant, Bengal tiger, and gharial.",
+ "matters": "The reserve is one of the thirteen protected areas covered under the Terai Arc Landscape Program, which aims to protect flagship species by restoring wildlife corridors.",
+ "id": "whcorbett",
+ "name": "Jim Corbett National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 7913,
+  "candidatesTokenCount": 113,
+  "totalTokenCount": 8026,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7913
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T21:07:59+00:00"
+}

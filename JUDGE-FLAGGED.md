@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-797 passed, 116 flagged. Read only these; the judge flags or passes and never edits.
+820 passed, 118 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -1161,4 +1161,24 @@ Judge: The source text states the falcon is dependent on the forest, but this is
 Story: Los Padres National Forest is a United States national forest in southern and central California. The forest is approximately 3,050 square miles in area, and elevations range from sea level to 8,847 feet. Many rivers have their points of origin within the forest, including the Carmel, Salinas, and Cuyama.
 
 Why: The Los Padres Condor Range and River Protection Act of 1992 designated new wilderness that provides habitat for the endangered California condor. The American peregrine falcon is also entirely dependent on the forest for its survival.
+
+## Mojave National Preserve (`usmojavenationalpreserve`)
+
+Problems: The text claims the preserve is located in 'California, Nevada, USA', but the source states it is in 'California'.
+
+Judge: The location information provided in the STORY text is inaccurate according to the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Mojave National Preserve is a US National Preserve located in the Mojave Desert of California, Nevada, USA. Established in 1994, it spans 1,542,776 acres and features the Kelso Dunes, volcanic formations, and the largest and densest Joshua tree forest in the world.
+
+Why: The preserve shelters the endangered desert tortoise population, as well as the prairie falcon and the bighorn sheep, which are both at a risk within the preserve.
+
+## Ottawa National Forest (`usottawanationalforest`)
+
+Problems: The text claims the forest is home to "several clans of progeny" which is not supported by the source text.; The source text refers to "clans of the Ojibwa people" while the story uses the confusing and inaccurate term "clans of progeny".
+
+Judge: The story misrepresents the historical information provided in the source text by using the term 'progeny' instead of referring to the Ojibwa people. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: The Ottawa National Forest is a national forest that covers 1.0 million acre in the Upper Peninsula of the U.S. state of Michigan. Established in 1931, it is home to several clans of progeny and features numerous rocky wetlands and waterfalls.
+
+Why: The forested area is rich in water and forms a highly characteristic boreal forest ecosystem.
 

@@ -1,0 +1,22 @@
+{
+ "story": "Ngorongoro Conservation Area is a protected area and UNESCO World Heritage Site in northeastern Tanzania. Named after Ngorongoro Crater, it is home to volcanic highlands and the Olduvai Gorge. The area features grasslands and is part of the Serengeti ecosystem.",
+ "matters": "The region abuts Serengeti National Park and participates in the Great Migration of millions of wildebeest, zebras, and gazelles.",
+ "id": "whngorongoro",
+ "name": "Ngorongoro Conservation Area",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 7224,
+  "candidatesTokenCount": 86,
+  "totalTokenCount": 7310,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7224
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T21:10:31+00:00",
+ "rejected": "states the Kind label (Grassland), which the Wikipedia text does not say"
+}

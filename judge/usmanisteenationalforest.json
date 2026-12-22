@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the location, size, and general characteristics of the Manistee National Forest, and the language is appropriate for a children's nature atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Manistee National Forest is located in northwest lower Michigan and covers 540,187 acres. It features sandy terrain covered with trees, numerous lakes, and frontage on Lake Michigan.",
+ "matters": "It provides habitat for fish and wildlife while offering resources for local industry such as timber, minerals, and energy production.",
+ "id": "usmanisteenationalforest",
+ "name": "Manistee National Forest",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5018,
+  "candidatesTokenCount": 65,
+  "totalTokenCount": 5083,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5018
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T21:12:47+00:00"
+}

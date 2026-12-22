@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Montezuma Castle National Monument protects a well-preserved cliff dwelling located in Camp Verde, Arizona. Constructed as early as 1125 AD by the Southern Sinagua people, the five-story structure sits up a limestone cliff and features stone-and-mortar masonry.",
+ "matters": "The national monument encloses 860 acres near the geographic center of Arizona. It preserves important archaeological structures and houses a museum about the Native American communities with cultural connections to the site.",
+ "id": "usmontezumacastlenationa",
+ "name": "Montezuma Castle National Monument",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3062,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3107,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3062
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T21:15:11+00:00"
+}

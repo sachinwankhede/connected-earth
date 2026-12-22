@@ -1,0 +1,21 @@
+{
+ "story": "Olallie State Park is a public recreation area featuring multiple waterfalls located in Washington, USA. The state park spans a 3.5-mile stretch along the South Fork of the Snoqualmie River. The most prominent feature of the park is 135-foot-high Twin Falls.",
+ "matters": "The park features old-growth forests and five notable waterfalls. Park activities include fishing, hiking, mountain biking, bird watching, and rock climbing.",
+ "id": "waolallie",
+ "name": "Olallie State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3129,
+  "candidatesTokenCount": 100,
+  "totalTokenCount": 3229,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3129
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T21:06:33+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Ujung Kulon National Park covers an area of 1,056.95 square kilometers at the westernmost tip of Java, Indonesia. It encompasses the Ujung Kulon peninsula, surrounding islands, and the Gunung Honje mountain range. The park houses a lowland rainforest ecosystem and provides a home for the Javan rhinoceros.",
+ "matters": "It is the last known refuge for the critically endangered Javan rhinoceros and has been declared a UNESCO World Heritage Site for containing the largest remaining area of lowland rainforests in Java.",
+ "id": "whujungkulon",
+ "name": "Ujung Kulon National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 7644,
+  "candidatesTokenCount": 113,
+  "totalTokenCount": 7757,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7644
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T21:10:53+00:00"
+}
