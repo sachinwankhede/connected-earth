@@ -84,7 +84,7 @@ def source_counts(root):
 
 def credited(root, tab):
     """How many main pictures carry a credit (owner, 22 Dec): a named author, a licence and the page it came from, counted from the picture records under photos/. {'places', 'taxon', 'group', 'resource', 'journeys'}"""
-    out = dict(places=0, taxon=0, group=0, resource=0, journeys=0)
+    out = dict(places=0, taxon=0, group=0, resource=0, journeys=0, outlines=0)
     def ok(f):
         try: d = json.load(open(f, encoding='utf-8'))
         except (OSError, ValueError): return False
@@ -97,6 +97,10 @@ def credited(root, tab):
                 except (OSError, ValueError): continue
                 if pl.get('stage') == 'pilot': continue
             if ok(f): out[key] += 1
+    for f in glob.glob(os.path.join(root, 'data', 'outline-records', '**', '*.json'), recursive=True):   # an outline's credit: its source, licence and licence link (a dataset such as PAD-US has no page of its own)
+        try: d = json.load(open(f, encoding='utf-8')); pl = json.load(open(os.path.join(root, 'data', 'places', os.path.basename(f)), encoding='utf-8'))
+        except (OSError, ValueError): continue
+        if pl.get('stage') != 'pilot' and all(str(d.get(k) or '').strip() for k in ('source', 'licence', 'licence link')): out['outlines'] += 1
     for f in glob.glob(os.path.join(root, 'photos', 'species-records', '**', '*.json'), recursive=True):
         r = tab.get(os.path.basename(f)[:-5]) or {}
         if r.get('stage') != 'pilot' and r.get('sk') in ('taxon', 'group') and ok(f): out[r['sk']] += 1
@@ -208,7 +212,7 @@ def fixfirst(root, S, rows, nodes=None):
     stats += [{'label': k, 'value': ds[k]['have'], 'of': ds[k]['items']} for k in ('Place pictures', 'Species and group pictures') if k in ds]
     for r in stats: r['stage'] = 'pilot' if r['label'] in ('Places in pilot', 'Places ready for main') else 'main'
     _cr = credited(root, _tab)   # a picture with a named author, a licence and its source page counts as sourced (owner, 22 Dec)
-    stats += [{'label': l, 'value': _cr[k], 'of': _cr[k], 'stage': 'main'} for l, k in (('Place pictures with a credit', 'places'), ('Species pictures with a credit', 'taxon'), ('Group pictures with a credit', 'group'), ('Node pictures with a credit', 'resource'), ('Journey pictures with a credit', 'journeys'))]
+    stats += [{'label': l, 'value': _cr[k], 'of': _cr[k], 'stage': 'main'} for l, k in (('Place pictures with a credit', 'places'), ('Species pictures with a credit', 'taxon'), ('Group pictures with a credit', 'group'), ('Node pictures with a credit', 'resource'), ('Journey pictures with a credit', 'journeys'), ('Outlines with a credit', 'outlines'))]
     if 'Journey pictures' in ds: stats.append({'label': 'Journey pictures', 'value': ds['Journey pictures']['have'], 'of': ds['Journey pictures']['items'], 'stage': 'main'})
     for st in ('main', 'pilot'): stats += [{'label': l, 'value': h, 'of': t, 'stage': st} for l, h, t in have_tiles.get(st, [])]
     stats += [{'label': 'Species and group rows (a place may not need them)', 'value': len(_pt), 'stage': 'pilot'}, {'label': 'Species and group rows with a stored picture', 'value': len(_pt) - pilot_nopic, 'of': len(_pt), 'stage': 'pilot'}]
@@ -450,7 +454,7 @@ def by_kind(stats, problems):
 
 # The field tables (owner, 22 Dec): one line per field with count, complete and sourced, the same columns as the kind table; a data field and its source record share a line. (table, field, complete tile, sourced tile, count tile or None: then the count is the first tile's total)
 MAIN_FIELDS = [
-    ('Places', 'Stories', 'Place stories', 'Stories with a record of their source page'), ('Places', 'Pictures', 'Place pictures', 'Place pictures with a credit'), ('Places', 'Outlines', 'Place outlines', None),
+    ('Places', 'Stories', 'Place stories', 'Stories with a record of their source page'), ('Places', 'Pictures', 'Place pictures', 'Place pictures with a credit'), ('Places', 'Outlines', 'Place outlines', 'Outlines with a credit'),
     ('Places', 'Base nodes (sun, rain, soil, decomposers)', 'Places with all four base nodes (sunlight, rainfall, soil, decomposers)', None),
     ('Places', 'Park summaries (with Wikipedia revision)', 'Parks with a summary and its Wikipedia revision', 'Parks with a summary and its Wikipedia revision'),
     ('Places', 'Place text (blurb, notes, tip)', None, 'Place text (blurb, notes, tip) with its rule and day'), ('Places', 'Sources with a read day', None, 'Places with a read day on every source'),
