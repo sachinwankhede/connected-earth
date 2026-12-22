@@ -40,6 +40,7 @@ def choose(cur, state, lat, lon, pages):
         if not TYPE.search(t): continue
         a, b = core(cur), core(t)
         sim = difflib.SequenceMatcher(None, a, b).ratio() if a and b else 0
+        if a and b and sim < MIN_SIM and (' ' + a + ' ') in (' ' + b + ' ') and len(a.split()) >= 2: sim = MIN_SIM   # #2003: the place's whole name is inside the article's longer official name ("Cumberland Trail" in "Justin P. Wilson Cumberland Trail State Park")
         if near is None or sim > near[0]: near = (sim, pg['title'])
         if sim >= MIN_SIM and (best is None or sim > best[0]): best = (sim, pg)
     if not best: return None, 'no close match in %s%s' % (state, (' (closest: %s, %.2f)' % (near[1], near[0])) if near else ' (no park pages found; search %s, list %s titles, list pages %s)' % (LAST.get('search'), LAST.get('listed'), LAST.get('listpages')))
@@ -66,13 +67,20 @@ def state_list(state):
     _list[state] = list(dict.fromkeys(out)); return _list[state]
 
 LAST = {}
+def guess_titles(name, state):
+    """The titles Wikipedia would give the park by its own conventions (#2003): the bare name with a park word, with the state in brackets, and a name that already has a park word with the state in brackets. A search by words misses these when many pages share the name."""
+    n = base(name); out = []
+    for t in ([n] if TYPE.search(n) else [n + ' State Park', n + ' State Beach', n + ' State Recreation Area']):
+        out += [t, '%s (%s)' % (t, state)]
+    return out
+
 def lookup(name, state):
     pages = _pages('generator=search&gsrlimit=6&gsrsearch=%s' % urllib.parse.quote(name + ' ' + state))
     lst = state_list(state)
     near = sorted(lst, key=lambda t: -difflib.SequenceMatcher(None, core(name), core(t)).ratio())[:4]
     extra = _pages('titles=' + urllib.parse.quote('|'.join(near)), True) if near else []
     LAST.update(search=len(pages), listed=len(lst), listpages=len(extra))
-    return pages + extra
+    return pages + extra + _pages('titles=' + urllib.parse.quote('|'.join(guess_titles(name, state))), True)
 
 def explicit(title, full, lat, lon, max_km=500):
     """A page named by the candidate itself (`wiki`, #1380): it must exist, name the state or country in its title or opening, and (when it has coordinates) lie within `max_km` of the point. The park-word and name-similarity rules are for pages found by search; a title given by hand skips them, because a lake, a reserve or a World Heritage site has no park word. Returns (page, note) or (None, why)."""
@@ -94,6 +102,8 @@ def selftest():
     pg, _ = choose('Horshoe Lake State Park', 'Illinois', 38.7, -90.0, [P('Horseshoe Lake State Park (Madison County, Illinois)', c=[38.7, -90.0])]); t('typo fixed', pg and base(pg['title']), 'Horseshoe Lake State Park')
     pg, _ = choose('Horshoe Lake State Park', 'Illinois', 37.1, -89.3, [P('Horseshoe Lake State Park (Madison County, Illinois)', c=[38.7, -90.0])]); t('wrong county rejected by distance', pg, None)
     pg, _ = choose('Morraine Hills State Park', 'Illinois', 42.3, -88.2, [P('Moraine Hills State Park')]); t('Morraine', pg and pg['title'], 'Moraine Hills State Park')
+    pg, _ = choose('Cumberland Trail', 'Tennessee', 35.4, -85.1, [P('Justin P. Wilson Cumberland Trail State Park', 'In Tennessee.', [35.4, -85.1])]); t('whole name inside the official name (#2003)', pg and pg['title'], 'Justin P. Wilson Cumberland Trail State Park')
+    t('guessed titles (#2003)', guess_titles('Riverside', 'Washington')[:2], ['Riverside State Park', 'Riverside State Park (Washington)'])
     pg, _ = choose('Illini State Park', 'Illinois', 41.3, -88.9, [P('Illini'), P('Illini State Park')]); t('tribe page skipped', pg and pg['title'], 'Illini State Park')
     pg, _ = choose('Rock Cut State Park', 'Illinois', 42.3, -89.0, [P('Rock Cut State Park, Wisconsin', e='In Wisconsin.')]); t('other state rejected', pg, None)
     pg, _ = choose('Silver Springs', 'Illinois', 41.6, -88.4, [P('Silver Springs State Fish and Wildlife Area')]); t('short name', pg and pg['title'], 'Silver Springs State Fish and Wildlife Area')
