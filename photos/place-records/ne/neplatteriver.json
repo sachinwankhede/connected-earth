@@ -1,0 +1,19 @@
+{
+ "large": "neplatteriver.webp",
+ "pic": {
+  "a": "MONGO",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "neplatteriver.jpg",
+  "fetchedAt": null,
+  "height": 243,
+  "l": "Public domain",
+  "lu": "",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Tower_Platte_River.jpg",
+  "reviewStatus": "approved",
+  "sha256": "5cb54eac1e664b829dc206f0b217dd118ff0a8a7fef2860b3434ff7ccd482277",
+  "w": "https://en.wikipedia.org/wiki/Platte_River_State_Park",
+  "width": 330,
+  "wiki": "Platte River State Park"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "utscofield.webp",
+ "pic": {
+  "a": "US Bureau of Reclamation",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "utscofield.jpg",
+  "fetchedAt": null,
+  "height": 223,
+  "l": "Public domain",
+  "lu": "",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Scofield.jpg",
+  "reviewStatus": "approved",
+  "sha256": "af2b242e9ac1f2a8240b86afff477bf3497463b0a3103b17a391849990daa8e5",
+  "w": "https://en.wikipedia.org/wiki/Scofield_Reservoir",
+  "width": 330,
+  "wiki": "Scofield State Park"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "mobiglake.webp",
+ "pic": {
+  "a": "Ichabod",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "mobiglake.jpg",
+  "fetchedAt": null,
+  "height": 219,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Big_Lake%2C_Missouri_9-2-2013.JPG",
+  "reviewStatus": "approved",
+  "sha256": "76f44958da9f1d9fef1980bea1a316726a8c18e837a295f930d998f0ea612938",
+  "w": "https://en.wikipedia.org/wiki/Big_Lake_State_Park",
+  "width": 330,
+  "wiki": "Big Lake State Park"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "gawatsonmillbridge.webp",
+ "pic": {
+  "a": "Diliff",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "gawatsonmillbridge.jpg",
+  "fetchedAt": null,
+  "height": 189,
+  "l": "CC BY 2.5",
+  "lu": "https://creativecommons.org/licenses/by/2.5",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Watson_mill_state_park.jpg",
+  "reviewStatus": "approved",
+  "sha256": "b9ac1997c5eddc4c939003bb496979a4f467f44eb00ab9d7a5463cbe7444b8ed",
+  "w": "https://en.wikipedia.org/wiki/Watson_Mill_Bridge_State_Park",
+  "width": 330,
+  "wiki": "Watson Mill Bridge State Park"
+ }
+}

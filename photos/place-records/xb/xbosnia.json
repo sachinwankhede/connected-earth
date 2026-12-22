@@ -1,0 +1,19 @@
+{
+ "large": "xbosnia.webp",
+ "pic": {
+  "a": "Budzak2",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "xbosnia.jpg",
+  "fetchedAt": null,
+  "height": 219,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:NP001_nacionalni_park_sutjeska_perucica.jpg",
+  "reviewStatus": "approved",
+  "sha256": "0553df8863f4c1674f448924b9a4d3177f5fe6cfe2742a1ff60bc69c493af657",
+  "w": "https://en.wikipedia.org/wiki/Sutjeska_National_Park",
+  "width": 330,
+  "wiki": "Sutjeska National Park"
+ }
+}

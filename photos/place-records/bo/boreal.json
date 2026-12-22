@@ -1,0 +1,19 @@
+{
+ "large": "boreal.webp",
+ "pic": {
+  "a": "Mark Baldwin-Smith",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "boreal.jpg",
+  "fetchedAt": null,
+  "height": 171,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/png",
+  "p": "https://commons.wikimedia.org/wiki/File:Taiga_ecoregion.png",
+  "reviewStatus": "approved",
+  "sha256": "115c1abf543baeaafb9c70989ef6752c30d716261b3a8e1ca286e16f2fae7e4d",
+  "w": "https://en.wikipedia.org/wiki/Boreal_forest_of_Canada",
+  "width": 330,
+  "wiki": "Boreal forest of Canada"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "ncravenrock.webp",
+ "pic": {
+  "a": "Sarah and Jason",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "ncravenrock.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Raven_Rock_State_Park_Cape_Fear_River.jpg",
+  "reviewStatus": "approved",
+  "sha256": "7277383c70de086528a876de6c3abaa7770ac4e07669e03b606dd664a3c0a2b7",
+  "w": "https://en.wikipedia.org/wiki/Raven_Rock_State_Park",
+  "width": 330,
+  "wiki": "Raven Rock State Park"
+ }
+}

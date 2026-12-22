@@ -1,0 +1,19 @@
+{
+ "large": "mtbannack.webp",
+ "pic": {
+  "a": "Mark Holloway from Anaconda, Montana",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "mtbannack.jpg",
+  "fetchedAt": null,
+  "height": 147,
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Bannack%2C_Montana_%2825064171061%29.jpg",
+  "reviewStatus": "approved",
+  "sha256": "997c5b04e5498e94680715b308b65a06c4d21aa1b06cfd764632e480237302e0",
+  "w": "https://en.wikipedia.org/wiki/Bannack%2C_Montana",
+  "width": 330,
+  "wiki": "Bannack State Park"
+ }
+}

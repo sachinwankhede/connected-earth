@@ -1,0 +1,19 @@
+{
+ "large": "msholmescounty.webp",
+ "pic": {
+  "a": "Amiratp1",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "msholmescounty.jpg",
+  "fetchedAt": null,
+  "height": 186,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Holmes_County_State_Park_%281%29.jpg",
+  "reviewStatus": "approved",
+  "sha256": "0ebec9b84005b2b404737b2ca2f4e83ca382fb66185539efd5e8cd61f1525d65",
+  "w": "https://en.wikipedia.org/wiki/Holmes_County_State_Park",
+  "width": 330,
+  "wiki": "Holmes County State Park"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "camalibucreek.webp",
+ "pic": {
+  "a": "Geographer",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "camalibucreek.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY 2.5",
+  "lu": "https://creativecommons.org/licenses/by/2.5",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Malibu_creek1.jpg",
+  "reviewStatus": "approved",
+  "sha256": "05092c3144310c746c0817bdebb2bc4ff04a914a43a93ccf46bc6cdb8156fbaa",
+  "w": "https://en.wikipedia.org/wiki/Malibu_Creek_State_Park",
+  "width": 330,
+  "wiki": "Malibu Creek State Park"
+ }
+}

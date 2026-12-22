@@ -1,0 +1,19 @@
+{
+ "large": "scparismountain.webp",
+ "pic": {
+  "a": "Bill Fitzpatrick",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "scparismountain.jpg",
+  "fetchedAt": null,
+  "height": 185,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Paris_Mountain_10_%282%29.jpg",
+  "reviewStatus": "approved",
+  "sha256": "6e340912ac1dca63feffe4844f883c11b0ac73ca134d2ec419129a94bff2fcb7",
+  "w": "https://en.wikipedia.org/wiki/Paris_Mountain_State_Park",
+  "width": 330,
+  "wiki": "Paris Mountain State Park"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "incharlestown.webp",
+ "pic": {
+  "a": "Bedford at English Wikipedia",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "incharlestown.jpg",
+  "fetchedAt": null,
+  "height": 264,
+  "l": "Public domain",
+  "lu": "",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Charlestown_State_Park_Entrance.jpg",
+  "reviewStatus": "approved",
+  "sha256": "2e870f35de2e7b2d28486305add5d111f00057d98a3444c1001e3807682dc38f",
+  "w": "https://en.wikipedia.org/wiki/Charlestown_State_Park",
+  "width": 330,
+  "wiki": "Charlestown State Park"
+ }
+}

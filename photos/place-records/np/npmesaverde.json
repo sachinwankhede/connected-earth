@@ -1,0 +1,19 @@
+{
+ "large": "npmesaverde.webp",
+ "pic": {
+  "a": "Tobi 87",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "npmesaverde.jpg",
+  "fetchedAt": null,
+  "height": 188,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Cliff_Palace-Colorado-Mesa_Verde_NP.jpg",
+  "reviewStatus": "approved",
+  "sha256": "3198b6046b69828e8ca19e11aa9e78097924cf621f6d367638f417623ad5f687",
+  "w": "https://en.wikipedia.org/wiki/Mesa_Verde_National_Park",
+  "width": 330,
+  "wiki": "Mesa Verde National Park"
+ }
+}

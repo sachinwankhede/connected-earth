@@ -1,0 +1,19 @@
+{
+ "large": "namib.webp",
+ "pic": {
+  "a": "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "namib.jpg",
+  "fetchedAt": null,
+  "height": 462,
+  "l": "Public domain",
+  "lu": "",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Namib_desert_MODIS.jpg",
+  "reviewStatus": "approved",
+  "sha256": "c7465e6569b46af4114c7d37c4ce8ce1ff3e68981ca89bfbbc49c237c14b3558",
+  "w": "https://en.wikipedia.org/wiki/Namib",
+  "width": 330,
+  "wiki": "Namib"
+ }
+}

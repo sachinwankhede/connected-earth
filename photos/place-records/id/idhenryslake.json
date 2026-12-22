@@ -1,0 +1,19 @@
+{
+ "large": "idhenryslake.webp",
+ "pic": {
+  "a": "Idaho Parks",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "idhenryslake.jpg",
+  "fetchedAt": null,
+  "height": 212,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Us-id-fremont-henrys-lake-aerial.jpg",
+  "reviewStatus": "approved",
+  "sha256": "843594f75a019858d1f1091f79383e6b1f58b2f3b6b5a753bf84ed2e01e740e3",
+  "w": "https://en.wikipedia.org/wiki/Henrys_Lake_State_Park",
+  "width": 330,
+  "wiki": "Henrys Lake State Park"
+ }
+}

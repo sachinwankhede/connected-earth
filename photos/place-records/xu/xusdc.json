@@ -1,0 +1,19 @@
+{
+ "large": "xusdc.webp",
+ "pic": {
+  "a": "TrailVoice",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "xusdc.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Rock_Creek_Park_NPS_sign.jpg",
+  "reviewStatus": "approved",
+  "sha256": "d63b73ae97bb30402fae19e340bad63d7895818f346a8ed24aabc333bf54640f",
+  "w": "https://en.wikipedia.org/wiki/Rock_Creek_Park",
+  "width": 330,
+  "wiki": "Rock Creek Park"
+ }
+}

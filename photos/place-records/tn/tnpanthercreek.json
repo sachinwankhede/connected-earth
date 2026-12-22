@@ -1,0 +1,19 @@
+{
+ "large": "tnpanthercreek.webp",
+ "pic": {
+  "a": "AppalachianCentrist",
+  "checkedAt": "2026-11-13T00:38:34.265690+00:00",
+  "f": "tnpanthercreek.jpg",
+  "fetchedAt": "2026-11-13T00:38:34.265690+00:00",
+  "height": 248,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Panther_Creek_State_Park_trail.jpg",
+  "reviewStatus": "approved",
+  "sha256": "16d6cbe7ebb8c5530cac1c244a58bd3a2f457151e34c9df9275b34429df14387",
+  "w": "https://en.wikipedia.org/wiki/Panther_Creek",
+  "width": 330,
+  "wiki": "Panther Creek"
+ }
+}

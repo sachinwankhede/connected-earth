@@ -1,0 +1,19 @@
+{
+ "large": "mstishomingo.webp",
+ "pic": {
+  "a": "Waynersnitzel",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "mstishomingo.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:TishomingoSPbridge.jpg",
+  "reviewStatus": "approved",
+  "sha256": "c409147820002eb50f2590aab66bdb551a867c074d35a15d5d689c5bce9d9271",
+  "w": "https://en.wikipedia.org/wiki/Tishomingo_State_Park",
+  "width": 330,
+  "wiki": "Tishomingo State Park"
+ }
+}

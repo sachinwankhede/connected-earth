@@ -1,0 +1,19 @@
+{
+ "large": "macallahan.webp",
+ "pic": {
+  "a": "John Phelan",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "macallahan.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Eagle_Pond%2C_Callahan_State_Park%2C_Framingham_MA.jpg",
+  "reviewStatus": "approved",
+  "sha256": "683c2a93487c2f42fdd348531cb388f383d9d2200a0cd4599631b73f1f6b7ec4",
+  "w": "https://en.wikipedia.org/wiki/Callahan_State_Park",
+  "width": 330,
+  "wiki": "Callahan State Park"
+ }
+}

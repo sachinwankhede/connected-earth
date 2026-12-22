@@ -1,0 +1,19 @@
+{
+ "large": "nhforestlake.webp",
+ "pic": {
+  "a": "Adamfinkel",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "nhforestlake.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Forest_Lake_NH_Sept_2020.jpg",
+  "reviewStatus": "approved",
+  "sha256": "f7fd63753677aae29af0bb038b9470a74584b9a5829bd2f63221eea2074368b4",
+  "w": "https://en.wikipedia.org/wiki/Forest_Lake_State_Park",
+  "width": 330,
+  "wiki": "Forest Lake State Park"
+ }
+}

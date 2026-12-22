@@ -1,0 +1,19 @@
+{
+ "large": "vafirstlanding.webp",
+ "pic": {
+  "a": "Virginia State Parks staff",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "vafirstlanding.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:First-landing-swamp-medabpan.com_%287352136860%29.jpg",
+  "reviewStatus": "approved",
+  "sha256": "54b53ae38742a63404612f1473787f8597d397426897374b0ca9c324a674203b",
+  "w": "https://en.wikipedia.org/wiki/First_Landing_State_Park",
+  "width": 330,
+  "wiki": "First Landing State Park"
+ }
+}

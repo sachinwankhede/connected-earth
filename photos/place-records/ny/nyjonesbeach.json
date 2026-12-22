@@ -1,0 +1,19 @@
+{
+ "large": "nyjonesbeach.webp",
+ "pic": {
+  "a": "Bjoertvedt",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "nyjonesbeach.jpg",
+  "fetchedAt": null,
+  "height": 468,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:NY_Long_Island_with_East_Bay_and_Jones_Beach_State_Park_IMG_1956.JPG",
+  "reviewStatus": "approved",
+  "sha256": "378bf24f186eb7058fa8defd9b3bdf80b6b6ffae5e124b78e3cc32303734f52a",
+  "w": "https://en.wikipedia.org/wiki/Jones_Beach_State_Park",
+  "width": 330,
+  "wiki": "Jones Beach State Park"
+ }
+}

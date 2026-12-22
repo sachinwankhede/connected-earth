@@ -1,0 +1,19 @@
+{
+ "large": "gaunicoi.webp",
+ "pic": {
+  "a": "Thomson200",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "gaunicoi.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC0",
+  "lu": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Unicoi_State_Park_lake%2C_October_2014_2.JPG",
+  "reviewStatus": "approved",
+  "sha256": "f3a82c31844393dad99c5f915f9cdfcbacd3a9ddad392fc1bf9fb050776d0552",
+  "w": "https://en.wikipedia.org/wiki/Unicoi_State_Park",
+  "width": 330,
+  "wiki": "Unicoi State Park"
+ }
+}

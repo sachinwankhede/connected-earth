@@ -1,0 +1,19 @@
+{
+ "large": "mimackinac.webp",
+ "pic": {
+  "a": "Lynnanderson",
+  "checkedAt": "2026-11-13T00:36:12.306795+00:00",
+  "f": "mimackinac.jpg",
+  "fetchedAt": "2026-11-13T00:36:12.306795+00:00",
+  "height": 247,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Mackinac_Island_Overlook.JPG",
+  "reviewStatus": "approved",
+  "sha256": "d94cd86aa390f0156e7bdc958bd0cb46bcce197f301eea3b8ff210746939fc4d",
+  "w": "https://en.wikipedia.org/wiki/Mackinac_State_Park",
+  "width": 330,
+  "wiki": "Mackinac State Park"
+ }
+}

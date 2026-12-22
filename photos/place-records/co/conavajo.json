@@ -1,0 +1,19 @@
+{
+ "large": "conavajo.webp",
+ "pic": {
+  "a": "Zenhaus",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "conavajo.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Dh110911-192255.jpg",
+  "reviewStatus": "approved",
+  "sha256": "316af2a5ef8de6d5f274f2df168736e598565dfd0d3b696a75ad9c45e5b4461b",
+  "w": "https://en.wikipedia.org/wiki/Navajo_State_Park",
+  "width": 330,
+  "wiki": "Navajo State Park"
+ }
+}

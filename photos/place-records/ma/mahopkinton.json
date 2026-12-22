@@ -1,0 +1,19 @@
+{
+ "large": "mahopkinton.webp",
+ "pic": {
+  "a": "NewtonCourt",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "mahopkinton.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Hopkinton_State_Park_beach_P1090915.jpg",
+  "reviewStatus": "approved",
+  "sha256": "e943eacb54120a357180fc7350b12f029934dc3b9549961ed29919f21b990e30",
+  "w": "https://en.wikipedia.org/wiki/Hopkinton_State_Park",
+  "width": 330,
+  "wiki": "Hopkinton State Park"
+ }
+}

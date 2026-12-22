@@ -1,0 +1,19 @@
+{
+ "large": "armillwood.webp",
+ "pic": {
+  "a": "Brandonrush",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "armillwood.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC0",
+  "lu": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Millwood_Dam.jpg",
+  "reviewStatus": "approved",
+  "sha256": "b5f2049ace16d4f7540791ffff01ca3ec0477d2f2d3ad5fa1a8234e2e5c76d7f",
+  "w": "https://en.wikipedia.org/wiki/Millwood_State_Park",
+  "width": 330,
+  "wiki": "Millwood State Park"
+ }
+}

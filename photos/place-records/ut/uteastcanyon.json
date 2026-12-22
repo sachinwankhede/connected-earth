@@ -1,0 +1,19 @@
+{
+ "large": "uteastcanyon.webp",
+ "pic": {
+  "a": "Bureau of Reclamation",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "uteastcanyon.jpg",
+  "fetchedAt": null,
+  "height": 280,
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:East_Canyon_Dam_%282017%29.jpg",
+  "reviewStatus": "approved",
+  "sha256": "a612e7ae2aa212896cb0b74357eddd5af728a685dfb847c5d069e8ad4048a0c8",
+  "w": "https://en.wikipedia.org/wiki/East_Canyon_State_Park",
+  "width": 330,
+  "wiki": "East Canyon State Park"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "nmcimarroncanyon.webp",
+ "pic": {
+  "a": "US Forest Service",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "nmcimarroncanyon.jpg",
+  "fetchedAt": null,
+  "height": 248,
+  "l": "Public domain",
+  "lu": "",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Palisades_sill%2C_NM.jpg",
+  "reviewStatus": "approved",
+  "sha256": "af0d20cdb8bd0461f65e532d54cf9964d44add98306c5f2b7ac25544ab35af01",
+  "w": "https://en.wikipedia.org/wiki/Cimarron_Canyon_State_Park",
+  "width": 330,
+  "wiki": "Cimarron Canyon State Park"
+ }
+}

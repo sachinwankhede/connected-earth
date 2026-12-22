@@ -1,0 +1,19 @@
+{
+ "large": "panescopeck.webp",
+ "pic": {
+  "a": "Nicholas",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "panescopeck.jpg",
+  "fetchedAt": null,
+  "height": 222,
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:NSP_Weather-Beaten.jpg",
+  "reviewStatus": "approved",
+  "sha256": "6569b3e9d6b2071d7218fe4e4a022c8a90bd2daeb85b0699d027c67754525e9b",
+  "w": "https://en.wikipedia.org/wiki/Nescopeck_State_Park",
+  "width": 330,
+  "wiki": "Nescopeck State Park"
+ }
+}

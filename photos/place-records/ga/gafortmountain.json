@@ -1,0 +1,19 @@
+{
+ "large": "gafortmountain.webp",
+ "pic": {
+  "a": "Thomson200",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "gafortmountain.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC0",
+  "lu": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Fort_mountain%2C_Georgia_wall_2016.JPG",
+  "reviewStatus": "approved",
+  "sha256": "a9eaf15ac60549a3018d3eed325a0791e1b69a15d30558b30ae359b8d69cadff",
+  "w": "https://en.wikipedia.org/wiki/Fort_Mountain_State_Park",
+  "width": 330,
+  "wiki": "Fort Mountain State Park"
+ }
+}

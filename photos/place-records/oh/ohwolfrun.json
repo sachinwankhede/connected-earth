@@ -1,0 +1,19 @@
+{
+ "large": "ohwolfrun.webp",
+ "pic": {
+  "a": "Jonathan A Brier",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "ohwolfrun.jpg",
+  "fetchedAt": null,
+  "height": 186,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Wolf_Run_State_Park_reservoir_from_campground.jpg",
+  "reviewStatus": "approved",
+  "sha256": "1db96ac38ceb957639bc66a6b8f3ab72522c95f0cd71d28c3a96cb6d43a88788",
+  "w": "https://en.wikipedia.org/wiki/Wolf_Run_State_Park",
+  "width": 330,
+  "wiki": "Wolf Run State Park"
+ }
+}

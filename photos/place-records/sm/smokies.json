@@ -1,0 +1,19 @@
+{
+ "large": "smokies.webp",
+ "pic": {
+  "a": "AppalachianCentrist",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "smokies.jpg",
+  "fetchedAt": null,
+  "height": 186,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:View_atop_Cliff_Tops_on_Mount_LeConte%2C_GSMNP%2C_TN.jpg",
+  "reviewStatus": "approved",
+  "sha256": "e562c8889432f7bb357b4caba15be0d340ec4fde234b125f429986a1ee892bd2",
+  "w": "https://en.wikipedia.org/wiki/Great_Smoky_Mountains_National_Park",
+  "width": 330,
+  "wiki": "Great Smoky Mountains National Park"
+ }
+}

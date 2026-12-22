@@ -1,0 +1,19 @@
+{
+ "large": "scpoinsett.webp",
+ "pic": {
+  "a": "mogollon_1",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "scpoinsett.jpg",
+  "fetchedAt": null,
+  "height": 219,
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Shanks_Creek_Poinsett_State_Park.jpg",
+  "reviewStatus": "approved",
+  "sha256": "311446f51936a0b3e14adb3e7e29ae59b8a051fadd76d057e931f57c264fac6b",
+  "w": "https://en.wikipedia.org/wiki/Poinsett_State_Park",
+  "width": 330,
+  "wiki": "Poinsett State Park"
+ }
+}

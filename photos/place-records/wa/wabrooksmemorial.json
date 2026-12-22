@@ -1,0 +1,19 @@
+{
+ "large": "wabrooksmemorial.webp",
+ "pic": {
+  "a": "ECTran71",
+  "checkedAt": "2026-11-13T00:29:10.288337+00:00",
+  "f": "wabrooksmemorial.jpg",
+  "fetchedAt": "2026-11-13T00:29:10.288337+00:00",
+  "height": 247,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Nelson_Brooks_Memorial_State_Park.jpg",
+  "reviewStatus": "approved",
+  "sha256": "c0de06fded978feb5246a5da3767e8add00b2fcfbc63daa0f338fbe63db7ed36",
+  "w": "https://en.wikipedia.org/wiki/Brooks_Memorial",
+  "width": 330,
+  "wiki": "Brooks Memorial"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "xturkey.webp",
+ "pic": {
+  "a": "Wikimol",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "xturkey.jpg",
+  "fetchedAt": null,
+  "height": 440,
+  "l": "CC BY-SA 2.5",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.5",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:KackarDagi_fromNorth_hory.jpg",
+  "reviewStatus": "approved",
+  "sha256": "0df14742a5dd552c8606df0c7bbf8884079682d4f7d2482bb5d7ea587cc9f712",
+  "w": "https://en.wikipedia.org/wiki/Ka%C3%A7kar_Mountains",
+  "width": 330,
+  "wiki": "Kaçkar Mountains"
+ }
+}

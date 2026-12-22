@@ -1,0 +1,19 @@
+{
+ "large": "xarmenia.webp",
+ "pic": {
+  "a": "Ogannes",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "xarmenia.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Khosrov_forest%2C_Armenia.jpg",
+  "reviewStatus": "approved",
+  "sha256": "20109b2b499f0d7f6a0f76cde62696bc665f994c159d0474c1a2cf57e89d06b5",
+  "w": "https://en.wikipedia.org/wiki/Khosrov_Forest_State_Reserve",
+  "width": 330,
+  "wiki": "Khosrov Forest State Reserve"
+ }
+}

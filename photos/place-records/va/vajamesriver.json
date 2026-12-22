@@ -1,0 +1,19 @@
+{
+ "large": "vajamesriver.webp",
+ "pic": {
+  "a": "Wikipelli",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "vajamesriver.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/png",
+  "p": "https://commons.wikimedia.org/wiki/File:JamesRiverStateParkRiverfront.png",
+  "reviewStatus": "approved",
+  "sha256": "b89b16468565cc99b49c4e19d08ff5cb7ba43a175c9a2401127ac93632e302fa",
+  "w": "https://en.wikipedia.org/wiki/James_River_State_Park",
+  "width": 330,
+  "wiki": "James River State Park"
+ }
+}

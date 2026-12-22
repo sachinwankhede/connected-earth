@@ -1,0 +1,19 @@
+{
+ "large": "akchugach.webp",
+ "pic": {
+  "a": "Paxson Woelber",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "akchugach.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Bashful_Peak.jpg",
+  "reviewStatus": "approved",
+  "sha256": "7b9218966c461aca30cf67f7ce1831d4e3af50607c71979da6471f31f0d99ac2",
+  "w": "https://en.wikipedia.org/wiki/Chugach_State_Park",
+  "width": 330,
+  "wiki": "Chugach State Park"
+ }
+}

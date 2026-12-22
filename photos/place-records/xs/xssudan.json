@@ -1,0 +1,19 @@
+{
+ "large": "xssudan.webp",
+ "pic": {
+  "a": "NASA",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "xssudan.jpg",
+  "fetchedAt": null,
+  "height": 330,
+  "l": "Public domain",
+  "lu": "",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Sudd_swamp.jpg",
+  "reviewStatus": "approved",
+  "sha256": "6f8b52b887e4894e69c529653899535d336dd53c8738b9535495a63feed1ad4e",
+  "w": "https://en.wikipedia.org/wiki/Sudd",
+  "width": 330,
+  "wiki": "Sudd"
+ }
+}

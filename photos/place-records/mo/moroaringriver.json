@@ -1,0 +1,19 @@
+{
+ "large": "moroaringriver.webp",
+ "pic": {
+  "a": "Hog Farm",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "moroaringriver.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Roaring_River_Hatchery.jpg",
+  "reviewStatus": "approved",
+  "sha256": "7a0fc830cd651f342081ecd923aaa4ba10122fdb2e80bd7b800ecb358ee67d42",
+  "w": "https://en.wikipedia.org/wiki/Roaring_River_State_Park",
+  "width": 330,
+  "wiki": "Roaring River State Park"
+ }
+}

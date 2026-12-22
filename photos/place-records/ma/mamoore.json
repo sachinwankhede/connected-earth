@@ -1,0 +1,19 @@
+{
+ "large": "mamoore.webp",
+ "pic": {
+  "a": "M2smith",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "mamoore.jpg",
+  "fetchedAt": null,
+  "height": 513,
+  "l": "CC BY-SA 1.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/1.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Moore_State_Park_Sawmill.jpg",
+  "reviewStatus": "approved",
+  "sha256": "8645012bee7dd9d7345fffa78a85ee6377c7723797f3ea2d5c93c0d8600ca5bf",
+  "w": "https://en.wikipedia.org/wiki/Moore_State_Park",
+  "width": 330,
+  "wiki": "Moore State Park"
+ }
+}

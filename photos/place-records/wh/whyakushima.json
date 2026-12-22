@@ -1,0 +1,19 @@
+{
+ "large": "whyakushima.webp",
+ "pic": {
+  "a": "NASA",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "whyakushima.jpg",
+  "fetchedAt": null,
+  "height": 345,
+  "l": "Public domain",
+  "lu": "",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Yakushima.jpg",
+  "reviewStatus": "approved",
+  "sha256": "2b880568ecf5fec40073db0f058dbe8c62e5fec7cb6595529a41e0cae38065c6",
+  "w": "https://en.wikipedia.org/wiki/Yakushima",
+  "width": 330,
+  "wiki": "Yakushima"
+ }
+}

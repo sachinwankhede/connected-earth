@@ -1,0 +1,19 @@
+{
+ "large": "vayorkriver.webp",
+ "pic": {
+  "a": "Virginia State Parks staff",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "vayorkriver.jpg",
+  "fetchedAt": null,
+  "height": 176,
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:A_Cloudy_Croaker_Landing_Panorama_%286350783158%29.jpg",
+  "reviewStatus": "approved",
+  "sha256": "ef4a1b63266f95e2c7850af8b763ae7c6fa5ccf1876b4b6dacd0bde475162973",
+  "w": "https://en.wikipedia.org/wiki/York_River_State_Park",
+  "width": 330,
+  "wiki": "York River State Park"
+ }
+}

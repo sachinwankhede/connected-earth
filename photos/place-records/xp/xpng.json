@@ -1,0 +1,19 @@
+{
+ "large": "xpng.webp",
+ "pic": {
+  "a": "JJ Harrison",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "xpng.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Raggiana_Bird-of-paradise_0A2A5379.jpg",
+  "reviewStatus": "approved",
+  "sha256": "e6ea17954b300368f52f73cd3bbc3495cb7dc794740ffde50ddd94def90ca465",
+  "w": "https://en.wikipedia.org/wiki/Raggiana_bird-of-paradise",
+  "width": 330,
+  "wiki": "Raggiana bird-of-paradise"
+ }
+}

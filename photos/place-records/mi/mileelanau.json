@@ -1,0 +1,19 @@
+{
+ "large": "mileelanau.webp",
+ "pic": {
+  "a": "Chris Light",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "mileelanau.jpg",
+  "fetchedAt": null,
+  "height": 227,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Sunset_frm_Grand_Traverse_Lighthouse.jpg",
+  "reviewStatus": "approved",
+  "sha256": "e1154184ffccff34a770905a486c301c9124afbf01e0fb488f08626ec7f657c1",
+  "w": "https://en.wikipedia.org/wiki/Leelanau_State_Park",
+  "width": 330,
+  "wiki": "Leelanau State Park"
+ }
+}

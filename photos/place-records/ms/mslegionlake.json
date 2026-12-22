@@ -1,0 +1,19 @@
+{
+ "large": "mslegionlake.webp",
+ "pic": {
+  "a": "Mark Hilton",
+  "checkedAt": "2026-11-13T00:35:38.300794+00:00",
+  "f": "mslegionlake.jpg",
+  "fetchedAt": "2026-11-13T00:35:38.300794+00:00",
+  "height": 247,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Entrance_to_Legion_State_Park.jpg",
+  "reviewStatus": "approved",
+  "sha256": "4c76f85171737970b83d92c8936e8478cff0b4dde8952d552d37813ce9a2ad1d",
+  "w": "https://en.wikipedia.org/wiki/Legion_Lake_State_Park",
+  "width": 330,
+  "wiki": "Legion Lake State Park"
+ }
+}

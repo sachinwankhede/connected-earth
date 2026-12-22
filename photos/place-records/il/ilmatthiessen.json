@@ -1,0 +1,19 @@
+{
+ "large": "ilmatthiessen.webp",
+ "pic": {
+  "a": "Joseph Gage from USA",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "ilmatthiessen.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Matthiessen_State_Park_lower_dells_waterfall_%2851274124131%29.jpg",
+  "reviewStatus": "approved",
+  "sha256": "42c15642b21019dde08aa6a516f125817767ddb079a614a7eeb8d3cf719215da",
+  "w": "https://en.wikipedia.org/wiki/Matthiessen_State_Park",
+  "width": 330,
+  "wiki": "Matthiessen State Park"
+ }
+}

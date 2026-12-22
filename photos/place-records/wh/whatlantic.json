@@ -1,0 +1,19 @@
+{
+ "large": "whatlantic.webp",
+ "pic": {
+  "a": "Maury Santos",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "whatlantic.jpg",
+  "fetchedAt": null,
+  "height": 236,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Vista_%C3%81rea_do_Parque_Nacional_Do_Igua%C3%A7u_-_Brasil.jpg",
+  "reviewStatus": "approved",
+  "sha256": "bab047f1edef857a66942a45b8782f3ea270879df993b01c8dbd6ade96adbef8",
+  "w": "https://en.wikipedia.org/wiki/Atlantic_Forest",
+  "width": 330,
+  "wiki": "Atlantic Forest"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "ilrockcut.webp",
+ "pic": {
+  "a": "Lectrician2",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "ilrockcut.jpg",
+  "fetchedAt": null,
+  "height": 186,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Pierce_Lake_-_Rock_Cut_State_Park.jpg",
+  "reviewStatus": "approved",
+  "sha256": "1611f86bebeb73b72fa0b44f58a233d820c282d291b902c3529887a792790974",
+  "w": "https://en.wikipedia.org/wiki/Rock_Cut_State_Park",
+  "width": 330,
+  "wiki": "Rock Cut State Park"
+ }
+}

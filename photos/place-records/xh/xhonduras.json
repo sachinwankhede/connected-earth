@@ -1,0 +1,19 @@
+{
+ "large": "xhonduras.webp",
+ "pic": {
+  "a": "Marcio Martínez",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "xhonduras.jpg",
+  "fetchedAt": null,
+  "height": 175,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Cerro_Chachahuate.jpg",
+  "reviewStatus": "approved",
+  "sha256": "03f510251a78e50fbbe4b748ebfb22227d608b442c47019abd4e643f062903fc",
+  "w": "https://en.wikipedia.org/wiki/R%C3%ADo_Pl%C3%A1tano_Biosphere_Reserve",
+  "width": 330,
+  "wiki": "Río Plátano Biosphere Reserve"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "vastauntonriver.webp",
+ "pic": {
+  "a": "Wikipelli",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "vastauntonriver.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:StauntonRiverStateParkWW.JPG",
+  "reviewStatus": "approved",
+  "sha256": "e5425389627b0ced83a57fc070566e63149f1e2df1031061126729eeed720bc1",
+  "w": "https://en.wikipedia.org/wiki/Staunton_River_State_Park",
+  "width": 330,
+  "wiki": "Staunton River State Park"
+ }
+}

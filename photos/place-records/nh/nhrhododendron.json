@@ -1,0 +1,19 @@
+{
+ "large": "nhrhododendron.webp",
+ "pic": {
+  "a": "Arx Fortis",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "nhrhododendron.jpg",
+  "fetchedAt": null,
+  "height": 264,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Rhododendron_maximum.jpg",
+  "reviewStatus": "approved",
+  "sha256": "a7d219f863c72613b14e50ad370a2d115ddc875730fec8940571f8665405534a",
+  "w": "https://en.wikipedia.org/wiki/Rhododendron_State_Park",
+  "width": 330,
+  "wiki": "Rhododendron State Park"
+ }
+}

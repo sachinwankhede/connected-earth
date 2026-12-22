@@ -1,0 +1,19 @@
+{
+ "large": "wamountpilchuck.webp",
+ "pic": {
+  "a": "Josh Lewis",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "wamountpilchuck.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Mount_Pilchuck_in_winter.jpg",
+  "reviewStatus": "approved",
+  "sha256": "73548e728e04f7c294d2ac9487f54784620fa571736267430430054f3108d889",
+  "w": "https://en.wikipedia.org/wiki/Mount_Pilchuck",
+  "width": 330,
+  "wiki": "Mount Pilchuck"
+ }
+}

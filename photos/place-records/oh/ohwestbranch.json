@@ -1,0 +1,19 @@
+{
+ "large": "ohwestbranch.webp",
+ "pic": {
+  "a": "Mike Steele",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "ohwestbranch.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:West_Branch_State_Park.jpg",
+  "reviewStatus": "approved",
+  "sha256": "a42ab3276503c60ff3abf7b88a98a4894c9de818642b8feacbf4def113b3365e",
+  "w": "https://en.wikipedia.org/wiki/West_Branch_State_Park",
+  "width": 330,
+  "wiki": "West Branch State Park"
+ }
+}

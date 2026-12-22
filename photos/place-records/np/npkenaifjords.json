@@ -1,0 +1,19 @@
+{
+ "large": "npkenaifjords.webp",
+ "pic": {
+  "a": "NPS",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "npkenaifjords.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "Public domain",
+  "lu": "",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Kenai_Fjords_coast.jpg",
+  "reviewStatus": "approved",
+  "sha256": "84af782f99f36a5399da0ce5a512f819895d939e83a09ff5b45f671de07b9be0",
+  "w": "https://en.wikipedia.org/wiki/Kenai_Fjords_National_Park",
+  "width": 330,
+  "wiki": "Kenai Fjords National Park"
+ }
+}

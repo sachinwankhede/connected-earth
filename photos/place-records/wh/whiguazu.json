@@ -1,0 +1,19 @@
+{
+ "large": "whiguazu.webp",
+ "pic": {
+  "a": "Administración de Parques Nacionales",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "whiguazu.jpg",
+  "fetchedAt": null,
+  "height": 330,
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Parque_Nacional_Iguaz%C3%BA.jpg",
+  "reviewStatus": "approved",
+  "sha256": "5e38f2f859f3d05c7b071af680e4e4b267ec156b81c26d833f9f833f1478fb3f",
+  "w": "https://en.wikipedia.org/wiki/Iguaz%C3%BA_National_Park",
+  "width": 330,
+  "wiki": "Iguazú National Park"
+ }
+}

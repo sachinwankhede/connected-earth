@@ -1,0 +1,19 @@
+{
+ "large": "xcuba.webp",
+ "pic": {
+  "a": "NASA",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "xcuba.jpg",
+  "fetchedAt": null,
+  "height": 219,
+  "l": "Public domain",
+  "lu": "",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Zapata_swamp.JPG",
+  "reviewStatus": "approved",
+  "sha256": "05f6428345aba6a251c6e6e2fe54dce88a0290e37577813772ca62fc1148c61a",
+  "w": "https://en.wikipedia.org/wiki/Zapata_Swamp",
+  "width": 330,
+  "wiki": "Zapata Swamp"
+ }
+}

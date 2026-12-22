@@ -1,0 +1,19 @@
+{
+ "large": "npsaguaro.webp",
+ "pic": {
+  "a": "Luke Jones from Yucca Valley",
+  "checkedAt": "2026-11-12T22:25:15.299059+00:00",
+  "f": "npsaguaro.jpg",
+  "fetchedAt": "2026-11-12T22:25:15.299059+00:00",
+  "height": 247,
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Saguaronationalparl17102008.jpg",
+  "reviewStatus": "approved",
+  "sha256": "4670e4c425b7fd323aad57f6206db7169a9d62ed71437fc6f1327c3d941e300b",
+  "w": "https://en.wikipedia.org/wiki/Saguaro_National_Park",
+  "width": 330,
+  "wiki": "Saguaro National Park"
+ }
+}

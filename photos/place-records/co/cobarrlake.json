@@ -1,0 +1,19 @@
+{
+ "large": "cobarrlake.webp",
+ "pic": {
+  "a": "Louis",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "cobarrlake.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Barr_Lake_%28146440918%29.jpg",
+  "reviewStatus": "approved",
+  "sha256": "3feda70dc79eda09a6fa881580bdd1147be913919387f019bd06c8025a65ad65",
+  "w": "https://en.wikipedia.org/wiki/Barr_Lake_State_Park",
+  "width": 330,
+  "wiki": "Barr Lake"
+ }
+}

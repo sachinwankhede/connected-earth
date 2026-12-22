@@ -1,0 +1,19 @@
+{
+ "large": "mowashington.webp",
+ "pic": {
+  "a": "Fredlyfish4",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "mowashington.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Washington_State_Park_CCC_pavilion.JPG",
+  "reviewStatus": "approved",
+  "sha256": "81ff8118ee9f30297da9b4e672ff79791961fdb6484196b91eea57c4ecce5c50",
+  "w": "https://en.wikipedia.org/wiki/Washington_State_Park",
+  "width": 330,
+  "wiki": "Washington State Park"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "inmounds.webp",
+ "pic": {
+  "a": "Lgideon",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "inmounds.jpg",
+  "fetchedAt": null,
+  "height": 219,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:MoundsSign.jpg",
+  "reviewStatus": "approved",
+  "sha256": "a3af60686996d72fceb63733ca4b890a8c7cae7d314e5c08bc455f1e533bc971",
+  "w": "https://en.wikipedia.org/wiki/Mounds_State_Park",
+  "width": 330,
+  "wiki": "Mounds State Park"
+ }
+}

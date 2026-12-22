@@ -1,0 +1,19 @@
+{
+ "large": "himaunakea.webp",
+ "pic": {
+  "a": "Thomas Tunsch",
+  "checkedAt": "2026-11-13T00:36:26.269118+00:00",
+  "f": "himaunakea.jpg",
+  "fetchedAt": "2026-11-13T00:36:26.269118+00:00",
+  "height": 219,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Mauna_Kea_State_Park_-_panoramio.jpg",
+  "reviewStatus": "approved",
+  "sha256": "a8ff58645df7f47886c63c67be444643f6366b407e2add559f6087a9fb0b5d6d",
+  "w": "https://en.wikipedia.org/wiki/Mauna_Kea_State_Park",
+  "width": 330,
+  "wiki": "Mauna Kea State Park"
+ }
+}

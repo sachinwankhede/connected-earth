@@ -1,0 +1,19 @@
+{
+ "large": "ksprairiedog.webp",
+ "pic": {
+  "a": "Steve from washington, dc, usa",
+  "checkedAt": "2026-11-12T22:25:05.296627+00:00",
+  "f": "ksprairiedog.jpg",
+  "fetchedAt": "2026-11-12T22:25:05.296627+00:00",
+  "height": 317,
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Prairie_Dog_closeup.jpg",
+  "reviewStatus": "approved",
+  "sha256": "5991a24dc925897853a8e7cd45c708e4be58b0450f481d3187c3f013d13996cb",
+  "w": "https://en.wikipedia.org/wiki/Prairie_Dog_State_Park",
+  "width": 330,
+  "wiki": "Prairie Dog State Park"
+ }
+}

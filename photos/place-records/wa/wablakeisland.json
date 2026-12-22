@@ -1,0 +1,19 @@
+{
+ "large": "wablakeisland.webp",
+ "pic": {
+  "a": "Joe Mabel",
+  "checkedAt": "2026-11-15T10:25:59.634403+00:00",
+  "f": "wablakeisland.jpg",
+  "fetchedAt": "2026-11-15T10:25:59.634403+00:00",
+  "height": 220,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Seattle_from_the_First_Ave_S_Bridge_toward_Blake_Island.jpg",
+  "reviewStatus": "approved",
+  "sha256": "c381cf8e883e495408c48dfd883c3615b6d4ab2d86e2de137511ee1bf947e214",
+  "w": "https://en.wikipedia.org/wiki/Blake_Island",
+  "width": 330,
+  "wiki": "Blake Island"
+ }
+}

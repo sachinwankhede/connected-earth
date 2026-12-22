@@ -1,0 +1,19 @@
+{
+ "large": "nesmithfalls.webp",
+ "pic": {
+  "a": "Blaze Wolf",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "nesmithfalls.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Smith_Falls%2C_Nebraska.jpg",
+  "reviewStatus": "approved",
+  "sha256": "585b50a1d43205ec6502a2372c9452203eaf49dd9f190432e8f2906c75efb1d5",
+  "w": "https://en.wikipedia.org/wiki/Smith_Falls",
+  "width": 330,
+  "wiki": "Smith Falls State Park"
+ }
+}

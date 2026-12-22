@@ -1,0 +1,19 @@
+{
+ "large": "cochatfield.webp",
+ "pic": {
+  "a": "Jeffrey Beall",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "cochatfield.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Chatfield_State_Park.JPG",
+  "reviewStatus": "approved",
+  "sha256": "72fb2268dff6930ebb86db64e13cba27544893d8e38415b5f091a02c27556abc",
+  "w": "https://en.wikipedia.org/wiki/Chatfield_State_Park",
+  "width": 330,
+  "wiki": "Chatfield State Park"
+ }
+}

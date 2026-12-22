@@ -1,0 +1,19 @@
+{
+ "large": "mocrowder.webp",
+ "pic": {
+  "a": "mostateparks",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "mocrowder.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "Public domain",
+  "lu": "",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Crowder-2.jpg",
+  "reviewStatus": "approved",
+  "sha256": "d79832f167e3a8fc75bc3bda6d9d92d77249b565b74358c1fdf4ca5994fb48cc",
+  "w": "https://en.wikipedia.org/wiki/Crowder_State_Park",
+  "width": 330,
+  "wiki": "Crowder State Park"
+ }
+}

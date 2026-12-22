@@ -1,0 +1,19 @@
+{
+ "large": "arcanecreek.webp",
+ "pic": {
+  "a": "Kevin Wood",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "arcanecreek.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Cane_Creek_Lake_in_Cane_Creek_SP%2C_Arkansas.jpg",
+  "reviewStatus": "approved",
+  "sha256": "4cff4c3af69b50da406a63307f96329a739db01aa888a168ebfd5cb9e7c2ca3b",
+  "w": "https://en.wikipedia.org/wiki/Cane_Creek_State_Park",
+  "width": 330,
+  "wiki": "Cane Creek State Park"
+ }
+}

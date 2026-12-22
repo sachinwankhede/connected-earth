@@ -1,0 +1,19 @@
+{
+ "large": "npyosemite.webp",
+ "pic": {
+  "a": "Thomas Wolf",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "npyosemite.jpg",
+  "fetchedAt": null,
+  "height": 209,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Half_Dome_with_Eastern_Yosemite_Valley_%2850MP%29.jpg",
+  "reviewStatus": "approved",
+  "sha256": "3422c6cae38503fa5a9e477e3ddcc8ad799fb6b57ebdfdeb6e8c6c67ff377f8c",
+  "w": "https://en.wikipedia.org/wiki/Yosemite_National_Park",
+  "width": 330,
+  "wiki": "Yosemite National Park"
+ }
+}

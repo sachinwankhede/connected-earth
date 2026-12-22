@@ -1,0 +1,19 @@
+{
+ "large": "nyheckscher.webp",
+ "pic": {
+  "a": "Harvey Barrison",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "nyheckscher.jpg",
+  "fetchedAt": null,
+  "height": 221,
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Dunes_of_Heckscher_Beach.jpg",
+  "reviewStatus": "approved",
+  "sha256": "0268db16a59791ae33963ad428b865b33d98944772a3074e343e67fc5eb49dea",
+  "w": "https://en.wikipedia.org/wiki/Heckscher_State_Park",
+  "width": 330,
+  "wiki": "Heckscher State Park"
+ }
+}

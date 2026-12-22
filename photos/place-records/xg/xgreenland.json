@@ -1,0 +1,19 @@
+{
+ "large": "xgreenland.webp",
+ "pic": {
+  "a": "Jerzy Strzelecki",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "xgreenland.jpg",
+  "fetchedAt": null,
+  "height": 212,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Franz_Josef_Fjord%2C_glacier.jpg",
+  "reviewStatus": "approved",
+  "sha256": "e90f239632b746301c005fd7dd84b4803b66b3d9b0b64b792ae35fbf5d3e40eb",
+  "w": "https://en.wikipedia.org/wiki/Northeast_Greenland_National_Park",
+  "width": 330,
+  "wiki": "Northeast Greenland National Park"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "xmalawi.webp",
+ "pic": {
+  "a": "Kevin Walsh from Oxford, England",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "xmalawi.jpg",
+  "fetchedAt": null,
+  "height": 196,
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Lake_malawi_national_park.jpg",
+  "reviewStatus": "approved",
+  "sha256": "88f1da83884ac8d2ea71bb944fd4ff04ca437e32b3a4cd99a6f71f4c14ac6de0",
+  "w": "https://en.wikipedia.org/wiki/Lake_Malawi_National_Park",
+  "width": 330,
+  "wiki": "Lake Malawi National Park"
+ }
+}

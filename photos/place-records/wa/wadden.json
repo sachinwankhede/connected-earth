@@ -1,0 +1,19 @@
+{
+ "large": "wadden.webp",
+ "pic": {
+  "a": "Ralf Roletschek",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "wadden.jpg",
+  "fetchedAt": null,
+  "height": 212,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:13-09-29-nordfriesisches-wattenmeer-RalfR-19.jpg",
+  "reviewStatus": "approved",
+  "sha256": "eeb65bcd300678c90f60761682d808154d6811c6fb67b62d955bb52ce7185785",
+  "w": "https://en.wikipedia.org/wiki/Wadden_Sea",
+  "width": 330,
+  "wiki": "Wadden Sea"
+ }
+}

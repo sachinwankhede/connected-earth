@@ -1,0 +1,19 @@
+{
+ "large": "wihartmancreek.webp",
+ "pic": {
+  "a": "self",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "wihartmancreek.jpg",
+  "fetchedAt": null,
+  "height": 244,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:HartmanCreekStateParkHartmanLake.jpg",
+  "reviewStatus": "approved",
+  "sha256": "9e0090e5ec7ce37c25c44a4a555c8d6d66681c711230b37ed0af95bcb5eac33d",
+  "w": "https://en.wikipedia.org/wiki/Hartman_Creek_State_Park",
+  "width": 330,
+  "wiki": "Hartman Creek State Park"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "misevenlakes.webp",
+ "pic": {
+  "a": "Kris Runstrom",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "misevenlakes.jpg",
+  "fetchedAt": null,
+  "height": 112,
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Seven_Lakes_State_Park.jpg",
+  "reviewStatus": "approved",
+  "sha256": "ea5d1250ed7653c045ddd1295954ca8fc604d34ed47c110a2049f0c61ea31def",
+  "w": "https://en.wikipedia.org/wiki/Seven_Lakes_State_Park",
+  "width": 330,
+  "wiki": "Seven Lakes State Park"
+ }
+}

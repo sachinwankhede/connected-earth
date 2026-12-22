@@ -1,0 +1,19 @@
+{
+ "large": "whokavango.webp",
+ "pic": {
+  "a": "Joachim Huber",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "whokavango.jpg",
+  "fetchedAt": null,
+  "height": 219,
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Okavango_Delta%2C_Botswana1.jpg",
+  "reviewStatus": "approved",
+  "sha256": "e8f0ce5db9e6c81baabefa0d7c126255e6fa1c8f49237e381053d1229eca16b5",
+  "w": "https://en.wikipedia.org/wiki/Okavango_Delta",
+  "width": 330,
+  "wiki": "Okavango Delta"
+ }
+}

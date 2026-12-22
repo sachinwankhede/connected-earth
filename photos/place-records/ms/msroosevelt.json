@@ -1,0 +1,19 @@
+{
+ "large": "msroosevelt.webp",
+ "pic": {
+  "a": "Mike Kachline",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "msroosevelt.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Roosevelt_State_Park_-_panoramio_%287%29.jpg",
+  "reviewStatus": "approved",
+  "sha256": "89452362c7cd311413ffd14345e8543fd4d38da5552b8a8744b4c39d0e49be34",
+  "w": "https://en.wikipedia.org/wiki/Roosevelt_State_Park",
+  "width": 330,
+  "wiki": "Roosevelt State Park"
+ }
+}

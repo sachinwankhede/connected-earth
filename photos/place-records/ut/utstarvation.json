@@ -1,0 +1,19 @@
+{
+ "large": "utstarvation.webp",
+ "pic": {
+  "a": "Staplegunther",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "utstarvation.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Starvation_reservoir%2C_Utah.jpg",
+  "reviewStatus": "approved",
+  "sha256": "7e812acd096d07dbe3485be2d127341a45f5ab3dda1b346bc443238534655db1",
+  "w": "https://en.wikipedia.org/wiki/Fred_Hayes_State_Park_at_Starvation",
+  "width": 330,
+  "wiki": "Starvation State Park"
+ }
+}

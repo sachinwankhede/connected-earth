@@ -1,0 +1,19 @@
+{
+ "large": "whmanu.webp",
+ "pic": {
+  "a": "As578",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "whmanu.jpg",
+  "fetchedAt": null,
+  "height": 225,
+  "l": "CC BY-SA 2.5",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.5",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Manu_riverbank.jpg",
+  "reviewStatus": "approved",
+  "sha256": "941ce1db9b954ac34fa23ece1a91a8b7e8a50d103d6d1a7a85a0bb073bf866fd",
+  "w": "https://en.wikipedia.org/wiki/Manu_National_Park",
+  "width": 330,
+  "wiki": "Manú National Park"
+ }
+}

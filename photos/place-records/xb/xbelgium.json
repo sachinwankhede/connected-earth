@@ -1,0 +1,19 @@
+{
+ "large": "xbelgium.webp",
+ "pic": {
+  "a": "Trougnouf",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "xbelgium.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY 4.0",
+  "lu": "https://creativecommons.org/licenses/by/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Fagne_Tirifaye_with_the_Hill_river_in_Waimes%2C_Belgium_%28DSCF3682%29.jpg",
+  "reviewStatus": "approved",
+  "sha256": "6ff195284a700cef6ffe40301201183ca32281b7a925d0008ef18a8c2241fae4",
+  "w": "https://en.wikipedia.org/wiki/High_Fens",
+  "width": 330,
+  "wiki": "Hautes Fagnes"
+ }
+}

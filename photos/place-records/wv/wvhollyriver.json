@@ -1,0 +1,19 @@
+{
+ "large": "wvhollyriver.webp",
+ "pic": {
+  "a": "ForestWander",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "wvhollyriver.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY-SA 3.0 us",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Holly_river_run_3_ForestWander.jpg",
+  "reviewStatus": "approved",
+  "sha256": "21b19816b733bc40d4058971460bacef35e4a06172c32f0f19af72c26c52d410",
+  "w": "https://en.wikipedia.org/wiki/Holly_River_State_Park",
+  "width": 330,
+  "wiki": "Holly River State Park"
+ }
+}

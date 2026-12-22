@@ -1,0 +1,19 @@
+{
+ "large": "whaldabra.webp",
+ "pic": {
+  "a": "NASA Earth Observatory image by Wanmei Liang, using Landsat data from the U.S. Geological Survey",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "whaldabra.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "Public domain",
+  "lu": "",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:An_Outpost_for_Evolution_at_Aldabra_Atoll.jpg",
+  "reviewStatus": "approved",
+  "sha256": "ca3ff6f0bb48053919ab8d7ada2e1c5f7263c70745ec87215761caf98ca1e59d",
+  "w": "https://en.wikipedia.org/wiki/Aldabra",
+  "width": 330,
+  "wiki": "Aldabra"
+ }
+}

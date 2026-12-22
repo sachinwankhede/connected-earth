@@ -1,0 +1,19 @@
+{
+ "large": "xkuwait.webp",
+ "pic": {
+  "a": "Envisat satellite",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "xkuwait.jpg",
+  "fetchedAt": null,
+  "height": 297,
+  "l": "CC BY-SA 3.0 igo",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Kuwaiti_islands.jpg",
+  "reviewStatus": "approved",
+  "sha256": "70e9b6cc426ff4b5dc069098b9dcf40add92c828e962d6466efaa0bb6cc7cce0",
+  "w": "https://en.wikipedia.org/wiki/Bubiyan_Island",
+  "width": 330,
+  "wiki": "Bubiyan Island"
+ }
+}

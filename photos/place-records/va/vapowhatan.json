@@ -1,0 +1,19 @@
+{
+ "large": "vapowhatan.webp",
+ "pic": {
+  "a": "Wikipelli",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "vapowhatan.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:JamesRiveratPowhatanStatePark.JPG",
+  "reviewStatus": "approved",
+  "sha256": "d2456cfd861c88fcd5bfbe170407356b28377ee73cdd0c044c800166133da931",
+  "w": "https://en.wikipedia.org/wiki/Powhatan_State_Park",
+  "width": 330,
+  "wiki": "Powhatan State Park"
+ }
+}

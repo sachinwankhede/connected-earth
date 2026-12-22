@@ -1,0 +1,19 @@
+{
+ "large": "mnwhitewater.webp",
+ "pic": {
+  "a": "McGhiever",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "mnwhitewater.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Whitewater_State_Park.jpg",
+  "reviewStatus": "approved",
+  "sha256": "97e92152aa7ffc3e4a288e932c13e69adb21ab7f714e10511add07337edcaf05",
+  "w": "https://en.wikipedia.org/wiki/Whitewater_State_Park",
+  "width": 330,
+  "wiki": "Whitewater State Park"
+ }
+}

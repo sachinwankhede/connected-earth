@@ -1,0 +1,19 @@
+{
+ "large": "xbenin.webp",
+ "pic": {
+  "a": "Fawaz.tairou",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "xbenin.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Parc_national_de_la_Pendjari.JPG",
+  "reviewStatus": "approved",
+  "sha256": "63bc2bb4a610a7f02610af730f533ab4d549ca1559538048f082825df5c1963b",
+  "w": "https://en.wikipedia.org/wiki/Pendjari_National_Park",
+  "width": 330,
+  "wiki": "Pendjari National Park"
+ }
+}

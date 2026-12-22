@@ -1,0 +1,19 @@
+{
+ "large": "whsharkbay.webp",
+ "pic": {
+  "a": "NASA",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "whsharkbay.jpg",
+  "fetchedAt": null,
+  "height": 440,
+  "l": "Public domain",
+  "lu": "",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Shark_Bay_Phytoplankton_in_Bloom.jpg",
+  "reviewStatus": "approved",
+  "sha256": "22c9a1ab4c40b946b6ab262a57aab2a00f42d8a80f64acf3e61563e9833c9a7d",
+  "w": "https://en.wikipedia.org/wiki/Shark_Bay",
+  "width": 330,
+  "wiki": "Shark Bay"
+ }
+}

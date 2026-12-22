@@ -1,0 +1,19 @@
+{
+ "large": "cogoldengatecanyon.webp",
+ "pic": {
+  "a": "Footwarrior",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "cogoldengatecanyon.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Tremont_Mtn_Golden_Gate_State_Park.jpg",
+  "reviewStatus": "approved",
+  "sha256": "46170bb3076c981fcf8d8aea0ca534a61c28dd6ab27d09d79b85f9753f066d5f",
+  "w": "https://en.wikipedia.org/wiki/Golden_Gate_Canyon_State_Park",
+  "width": 330,
+  "wiki": "Golden Gate Canyon State Park"
+ }
+}

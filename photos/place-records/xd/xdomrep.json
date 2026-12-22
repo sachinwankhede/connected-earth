@@ -1,0 +1,19 @@
+{
+ "large": "xdomrep.webp",
+ "pic": {
+  "a": "Anton Bielousov",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "xdomrep.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Los_Haitises_Park.jpeg",
+  "reviewStatus": "approved",
+  "sha256": "9e5d43cbbeb9437fa347c4bc75e2e8e77648bb40b979286e8f908e4cb080303c",
+  "w": "https://en.wikipedia.org/wiki/Los_Haitises_National_Park",
+  "width": 330,
+  "wiki": "Los Haitises National Park"
+ }
+}

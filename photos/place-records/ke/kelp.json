@@ -1,0 +1,19 @@
+{
+ "large": "kelp.webp",
+ "pic": {
+  "a": "Kip Evans",
+  "checkedAt": "2026-11-15T10:23:20.712028+00:00",
+  "f": "kelp.jpg",
+  "fetchedAt": "2026-11-15T10:23:20.712028+00:00",
+  "height": 313,
+  "l": "Public domain",
+  "lu": "",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Kelp_forest.jpg",
+  "reviewStatus": "approved",
+  "sha256": "d4baadb9968be5b9e4b1e6861e0e01bdabc2198c99246c335f77285fed221dc1",
+  "w": "https://en.wikipedia.org/wiki/Kelp_forest",
+  "width": 240,
+  "wiki": "Kelp forest"
+ }
+}

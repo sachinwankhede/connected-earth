@@ -1,0 +1,19 @@
+{
+ "large": "akchilkat.webp",
+ "pic": {
+  "a": "Diego Delso",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "akchilkat.jpg",
+  "fetchedAt": null,
+  "height": 150,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Parque_Estatal_de_Chilkat%2C_Haines%2C_Alaska%2C_Estados_Unidos%2C_2017-08-18%2C_DD_50.jpg",
+  "reviewStatus": "approved",
+  "sha256": "de223c2c1860eca0be89478962dc62f5c18dc505a3087a5bad7e8e98204b5834",
+  "w": "https://en.wikipedia.org/wiki/Chilkat_State_Park",
+  "width": 330,
+  "wiki": "Chilkat State Park"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "covega.webp",
+ "pic": {
+  "a": "Jeffrey Beall",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "covega.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY 4.0",
+  "lu": "https://creativecommons.org/licenses/by/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Vega_State_Park.JPG",
+  "reviewStatus": "approved",
+  "sha256": "b65412c4e3740973f37e79bfb72607415847cbc7c903822c35d67ef9e402ff08",
+  "w": "https://en.wikipedia.org/wiki/Vega_State_Park",
+  "width": 330,
+  "wiki": "Vega State Park"
+ }
+}

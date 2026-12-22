@@ -1,0 +1,19 @@
+{
+ "large": "npcongaree.webp",
+ "pic": {
+  "a": "cappellacci",
+  "checkedAt": "2026-11-25T21:43:12.397838+00:00",
+  "f": "npcongaree.jpg",
+  "fetchedAt": "2026-11-25T21:43:12.397838+00:00",
+  "height": 186,
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Congaree_Forestscape.jpg",
+  "reviewStatus": "approved",
+  "sha256": "caa8114d271b719b6e8268d8061893e23523779693e28ebc85712008eb8f5681",
+  "w": "https://en.wikipedia.org/wiki/Congaree_National_Park",
+  "width": 330,
+  "wiki": "Congaree National Park"
+ }
+}

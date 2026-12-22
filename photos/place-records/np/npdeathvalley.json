@@ -1,0 +1,19 @@
+{
+ "large": "npdeathvalley.webp",
+ "pic": {
+  "a": "Brocken Inaglory",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "npdeathvalley.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Mesquite_Sand_Dunes_in_Death_Valley.jpg",
+  "reviewStatus": "approved",
+  "sha256": "696c43e5da10438d9107c6141931cd88df5e9c9583469ea4b163a7bc143f03bf",
+  "w": "https://en.wikipedia.org/wiki/Death_Valley_National_Park",
+  "width": 330,
+  "wiki": "Death Valley National Park"
+ }
+}

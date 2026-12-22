@@ -1,0 +1,19 @@
+{
+ "large": "whcorcovado.webp",
+ "pic": {
+  "a": "Julio-César Chávez",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "whcorcovado.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY 4.0",
+  "lu": "https://creativecommons.org/licenses/by/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Sirena_Station_at_Corcovado_National_Park_Costa_Rica.jpg",
+  "reviewStatus": "approved",
+  "sha256": "7c75a6baf84234ab1c233914f093492d938e63f1b2d1b40b2788971d049db614",
+  "w": "https://en.wikipedia.org/wiki/Corcovado_National_Park",
+  "width": 330,
+  "wiki": "Corcovado National Park"
+ }
+}

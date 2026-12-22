@@ -1,0 +1,19 @@
+{
+ "large": "whpanda.webp",
+ "pic": {
+  "a": "Colegota",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "whpanda.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 2.5 es",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.5/es/deed.en",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Chengdu-pandas-d10.jpg",
+  "reviewStatus": "approved",
+  "sha256": "c5adf29648b18e969225c1ad3fd989e9f892147106ac6c1f1cdbdc7b02a0b63d",
+  "w": "https://en.wikipedia.org/wiki/Sichuan_Giant_Panda_Sanctuaries",
+  "width": 330,
+  "wiki": "Sichuan Giant Panda Sanctuaries"
+ }
+}

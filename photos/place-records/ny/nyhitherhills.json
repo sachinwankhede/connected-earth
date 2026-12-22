@@ -1,0 +1,19 @@
+{
+ "large": "nyhitherhills.webp",
+ "pic": {
+  "a": "Hayden Soloviev",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "nyhitherhills.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY 4.0",
+  "lu": "https://creativecommons.org/licenses/by/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Walking_Dunes_at_Hither_Hills_State_Park.jpg",
+  "reviewStatus": "approved",
+  "sha256": "f802100e60fbd4e731c78771608e2e0077551830530c166b50971a5941bb601d",
+  "w": "https://en.wikipedia.org/wiki/Hither_Hills_State_Park",
+  "width": 330,
+  "wiki": "Hither Hills State Park"
+ }
+}

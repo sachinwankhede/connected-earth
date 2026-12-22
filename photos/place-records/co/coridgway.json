@@ -1,0 +1,19 @@
+{
+ "large": "coridgway.webp",
+ "pic": {
+  "a": "jimmy thomas",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "coridgway.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Ridgway_State_Park.jpg",
+  "reviewStatus": "approved",
+  "sha256": "0e38c28818b4181b38bfc412967fb5dff6982b960923cd7acd2934131644ae3b",
+  "w": "https://en.wikipedia.org/wiki/Ridgway_State_Park",
+  "width": 330,
+  "wiki": "Ridgway State Park"
+ }
+}

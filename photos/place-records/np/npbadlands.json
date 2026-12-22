@@ -1,0 +1,19 @@
+{
+ "large": "npbadlands.webp",
+ "pic": {
+  "a": "Martin Kraft",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "npbadlands.jpg",
+  "fetchedAt": null,
+  "height": 220,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:MK00609_Badlands.jpg",
+  "reviewStatus": "approved",
+  "sha256": "70c189946af7130ffbea5749427320f8f3a6686fd7127d31bc8a24d5edd557c1",
+  "w": "https://en.wikipedia.org/wiki/Badlands_National_Park",
+  "width": 330,
+  "wiki": "Badlands National Park"
+ }
+}

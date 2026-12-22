@@ -1,0 +1,19 @@
+{
+ "large": "deholtslanding.webp",
+ "pic": {
+  "a": "SheepNotGoats",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "deholtslanding.jpg",
+  "fetchedAt": null,
+  "height": 244,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Holts_Landing_Pier.jpg",
+  "reviewStatus": "approved",
+  "sha256": "cf9869a14271c7ff456b791d5f81ef27717f7143d79a20128a0cad67a8f56105",
+  "w": "https://en.wikipedia.org/wiki/Holts_Landing_State_Park",
+  "width": 330,
+  "wiki": "Holts Landing State Park"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "mabluehillsreserva.webp",
+ "pic": {
+  "a": "NewtonCourt",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "mabluehillsreserva.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Blue_Hills_P1140207.jpg",
+  "reviewStatus": "approved",
+  "sha256": "13466f03e4bca31973beed527c799dadb19d279f99cda3f608c10b189ae73b64",
+  "w": "https://en.wikipedia.org/wiki/Blue_Hills_Reservation",
+  "width": 330,
+  "wiki": "Blue Hills Reservation"
+ }
+}

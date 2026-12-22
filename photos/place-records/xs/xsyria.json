@@ -1,0 +1,19 @@
+{
+ "large": "xsyria.webp",
+ "pic": {
+  "a": "Bernard Gagnon",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "xsyria.jpg",
+  "fetchedAt": null,
+  "height": 223,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Palmyra_03.jpg",
+  "reviewStatus": "approved",
+  "sha256": "fcd7ad2c1aaffb779c05aa98974e7485d2cd4007518f68ba5638233ef53f3ecf",
+  "w": "https://en.wikipedia.org/wiki/Palmyra",
+  "width": 330,
+  "wiki": "Palmyra"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "large": "mawompatuck.webp",
+ "pic": {
+  "a": "Peter Wilton",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "mawompatuck.jpg",
+  "fetchedAt": null,
+  "height": 219,
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Black-and-white_Warbler_%287235499038%29.jpg",
+  "reviewStatus": "approved",
+  "sha256": "06728a3d8a4f43745821e402518471313118044dd61f615b93483f7d62b2c845",
+  "w": "https://en.wikipedia.org/wiki/Wompatuck_State_Park",
+  "width": 330,
+  "wiki": "Wompatuck State Park"
+ }
+}

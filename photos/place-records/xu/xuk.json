@@ -1,0 +1,19 @@
+{
+ "large": "xuk.webp",
+ "pic": {
+  "a": "Thomas Andy Branson",
+  "checkedAt": "2026-11-01T00:35:53.296847+00:00",
+  "f": "xuk.jpg",
+  "fetchedAt": null,
+  "height": 247,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Cairngorms_National_Park%2C_Scotland.jpg",
+  "reviewStatus": "approved",
+  "sha256": "1c9ce9f66b2a38edf711bc495670134c93be4765a3eb05bb2e4538f737357d49",
+  "w": "https://en.wikipedia.org/wiki/Cairngorms_National_Park",
+  "width": 330,
+  "wiki": "Cairngorms National Park"
+ }
+}
