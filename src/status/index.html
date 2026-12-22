@@ -54,8 +54,9 @@
 <section><h2 class="sec" id="needh">Needs attention</h2><div id="needlist" style="display:grid;gap:10px"></div></section>
 <section><h2 class="sec">Main, by kind of data</h2><p class="sub">Complete: the data is there. Sourced: a record says where it came from and when. Tap a kind to see its fields, the weakest first.</p>
 <div class="kinds"><div class="hd"><span>Kind</span><span>Count</span><span>Complete</span><span>Sourced</span></div><div id="kinds"></div></div></section>
-<section id="tabsec"><h2 class="sec">Fields, main and pilot</h2><p class="sub">One table each for places, species and journeys. A dash means pilot is not measured for that field yet.</p><div id="tables" style="display:grid;gap:16px"></div></section>
-<section><h2 class="sec" id="pilh">Pilot: waiting for main</h2><p class="sub">What pilot places still lack before they can move to main. A place can lack several, so the lines overlap.</p><div id="pilotbad" style="display:grid;gap:10px;margin-bottom:12px"></div><div class="pl" id="pilotlist"></div></section>
+<section id="tabsec"><h2 class="sec">Main: fields</h2><p class="sub">One table each for places, species and journeys.</p><div id="tables" style="display:grid;gap:16px"></div></section>
+<section><h2 class="sec" id="pilh">Pilot: not yet on main</h2><p class="sub">Pilot may be incomplete. Complete here means the share that already meets what main needs; a dash means not measured for pilot yet. Tap a kind for its fields.</p><div id="pilotbad" style="display:grid;gap:10px;margin-bottom:12px"></div>
+<div class="kinds"><div class="hd"><span>Kind</span><span>Count</span><span>Complete</span><span>Sourced</span></div><div id="pkinds"></div></div></section>
 <a class="more" href="audit.html">Audit detail: name and identity checks, rules, sources, accepted by design</a>
 <p class="sub" id="builtat"></p>
 </main>
@@ -70,16 +71,16 @@ function cell(sh){if(!sh[1])return el('span','–');const p=sh[0]/sh[1];return e
 function kind(k){const d=document.createElement('details'),s=document.createElement('summary');s.append(el('span',k.kind,'k'),el('span',N(k.count)),cell(k.complete),cell(k.sourced));d.append(s);
  const f=el('div','','fl');k.fields.forEach(x=>{const r=el('div','','r');const l=el('span',x.label);l.append(el('span',x.col,'tag'));r.append(l,el('span',N(x.have)+' of '+N(x.of)+' ('+pct(x.have,x.of)+')'));f.append(r)});
  k.problems.forEach(p=>f.append(el('div',N(p.count)+' '+p.what+' (bad data)','pb')));if(!k.fields.length&&!k.problems.length)f.append(el('div','No fields tracked yet.','sub'));d.append(f);return d}
-function ftable(name,rows){const c=el('div','','card');c.append(el('h2',name));const w=el('div','','w');const t=document.createElement('table');t.className='ft';const th=document.createElement('thead'),tr=document.createElement('tr');['Field','Main','Pilot'].forEach(x=>tr.append(el('th',x)));th.append(tr);t.append(th);const b=document.createElement('tbody');
+function ftable(name,rows){const c=el('div','','card');c.append(el('h2',name));const w=el('div','','w');const t=document.createElement('table');t.className='ft';const th=document.createElement('thead'),tr=document.createElement('tr');['Field','Main'].forEach(x=>tr.append(el('th',x)));th.append(tr);t.append(th);const b=document.createElement('tbody');
  const cl=sh=>{const td=document.createElement('td');if(!sh){td.className='na';td.textContent='–';return td}const p=sh[0]/sh[1];td.className=p>=1?'full':p<.9?'low':'';td.append(el('div',pct(sh[0],sh[1])),Object.assign(el('div',N(sh[0])+' of '+N(sh[1])),{className:'lab'}));return td};
- rows.forEach(r=>{const x=document.createElement('tr'),l=el('td',r.label);l.append(el('span',r.col,'tag'));x.append(l,cl(r.main),cl(r.pilot));b.append(x)});t.append(b);w.append(t);c.append(w);return c}
+ rows.forEach(r=>{const x=document.createElement('tr'),l=el('td',r.label);l.append(el('span',r.col,'tag'));x.append(l,cl(r.main));b.append(x)});t.append(b);w.append(t);c.append(w);return c}
 fetch('audit.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
  const f=d.fixfirst,bad=f.problems.filter(r=>r.count>0&&r.stage!=='pilot'),badP=f.problems.filter(r=>r.count>0&&r.stage==='pilot'),L=$('needlist');
  $('needh').textContent=bad.length?'Needs attention on main: '+N(bad.reduce((a,r)=>a+r.count,0))+' items in '+bad.length+(bad.length===1?' kind':' kinds')+' of bad data':'Needs attention on main: nothing';
  if(!bad.length)L.append(el('div','All checks are clear.','allok'));bad.forEach(r=>L.append(need(r)));
  const TB=$('tables');Object.keys(d.tables).forEach(k=>{if(d.tables[k].length)TB.append(ftable(k,d.tables[k]))});const K=$('kinds');d.bykind.forEach(k=>K.append(kind(k)));
- if(badP.length){const bh=el('div','Bad data in pilot: '+N(badP.reduce((a,r)=>a+r.count,0))+' items (fixed when pilot places are promoted or cleaned)','sub');$('pilotbad').append(bh);badP.forEach(r=>$('pilotbad').append(need(r)))}
- const pm=f.missing.filter(r=>r.count>0&&r.stage==='pilot'),P=$('pilotlist');pm.forEach(r=>{const x=el('div');x.append(el('b',N(r.count)),el('span',r.what));P.append(x)});if(!pm.length)P.append(el('div','Nothing is missing.'));
+ if(badP.length){$('pilotbad').append(el('div','Bad data in pilot: '+N(badP.reduce((a,r)=>a+r.count,0))+' items','sub'));badP.forEach(r=>$('pilotbad').append(need(r)))}
+ const PK=$('pkinds');d.pilotkinds.forEach(k=>PK.append(kind(k)));
  $('lead').textContent=N(d.bykind[0].count)+' places on main'+(bad.length?'. Bad data is fixed first.':'. No bad data is known.');
  $('builtat').textContent=d.builtAt?'Counts as of '+d.builtAt+(d.commit?' (commit '+d.commit+').':'.'):'';
 }).catch(()=>{$('lead').textContent='The audit file did not load.'});
