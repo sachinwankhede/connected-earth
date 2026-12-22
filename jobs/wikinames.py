@@ -34,18 +34,18 @@ def choose(cur, state, lat, lon, pages):
     """pages: [{title, extract, coords:[lat, lon] or None}] in search order. Returns (page, note) or (None, why).
     Only titles with a park word are accepted ("Cahokia", "Chain O'Lakes" alone are a site and a lake, not the park), and the name must be close.
 """
-    best = None; near = None
+    best = None; near = None; why = []   # why: the pages that were looked at and the rule that dropped each, so a miss can be explained (#2003)
     for pg in pages:
         t = base(pg['title']); c = pg.get('coords')
-        if state.lower() not in (pg['title'] + ' ' + (pg.get('extract') or '')).lower(): continue
-        if c and km(lat, lon, c[0], c[1]) > MAX_KM: continue
+        if state.lower() not in (pg['title'] + ' ' + (pg.get('extract') or '')).lower(): why.append('%s: does not name %s' % (pg['title'], state)); continue
+        if c and km(lat, lon, c[0], c[1]) > MAX_KM: why.append('%s: %d km away' % (pg['title'], km(lat, lon, c[0], c[1]))); continue
         a, b = core(cur), core(t)
-        if not TYPE.search(t) and not (a and a == b and PARKTEXT.search(pg.get('extract') or '')): continue   # #2003: a title with no park word ("Natural Bridge (Virginia)", "East Beach State Beach") is accepted only when its name is the place's own name exactly and its opening text calls it a park or state beach
+        if not TYPE.search(t) and not (a and a == b and PARKTEXT.search(pg.get('extract') or '')): why.append('%s: no park word and not the place\'s own name with a park in its text' % pg['title']); continue   # #2003: a title with no park word ("Natural Bridge (Virginia)", "East Beach State Beach") is accepted only when its name is the place's own name exactly and its opening text calls it a park or state beach
         sim = difflib.SequenceMatcher(None, a, b).ratio() if a and b else 0
         if a and b and sim < MIN_SIM and (' ' + a + ' ') in (' ' + b + ' ') and len(a.split()) >= 2: sim = MIN_SIM   # #2003: the place's whole name is inside the article's longer official name ("Cumberland Trail" in "Justin P. Wilson Cumberland Trail State Park")
         if near is None or sim > near[0]: near = (sim, pg['title'])
         if sim >= MIN_SIM and (best is None or sim > best[0]): best = (sim, pg)
-    if not best: return None, 'no close match in %s%s' % (state, (' (closest: %s, %.2f)' % (near[1], near[0])) if near else ' (no park pages found; search %s, list %s titles, list pages %s)' % (LAST.get('search'), LAST.get('listed'), LAST.get('listpages')))
+    if not best: return None, 'no close match in %s%s%s' % (state, (' [dropped: ' + '; '.join(why[:4]) + ']') if why else '', (' (closest: %s, %.2f)' % (near[1], near[0])) if near else ' (no park pages found; search %s, list %s titles, list pages %s)' % (LAST.get('search'), LAST.get('listed'), LAST.get('listpages')))
     return best[1], ('title has a qualifier: ' + best[1]['title']) if base(best[1]['title']) != best[1]['title'] else ''
 
 def _pages(q, redirects=False):
@@ -108,6 +108,7 @@ def selftest():
     t('guessed titles (#2003)', guess_titles('Riverside', 'Washington')[:2], ['Riverside State Park', 'Riverside State Park (Washington)'])
     pg, _ = choose('Natural Bridge State Park', 'Virginia', 37.63, -79.54, [P('Natural Bridge (Virginia)', 'Natural Bridge is a natural arch in Rockbridge County, Virginia, and the centre of Natural Bridge State Park.', [37.63, -79.54])]); t('own name, no park word, text says park', pg and pg['title'], 'Natural Bridge (Virginia)')
     pg, _ = choose('Natural Bridge', 'Virginia', 37.63, -79.54, [P('Natural Bridge (Virginia)', 'A natural arch in Virginia.', [37.63, -79.54])]); t('no park in the text: refused', pg, None)
+    pg, note = choose('Cumberland Trail', 'Tennessee', 35.4, -85.1, [P('Cumberland Trail State Park', 'In Tennessee.', [36.9, -84.0])]); t('a miss says why: too far', 'km away' in note, True)
     pg, _ = choose('Silver Lake', 'Virginia', 37.6, -79.5, [P('Silver Lake Mine (Virginia)', 'A mine in Virginia, near the park.', [37.6, -79.5])]); t('a different name is not accepted', pg, None)
     pg, _ = choose('Illini State Park', 'Illinois', 41.3, -88.9, [P('Illini'), P('Illini State Park')]); t('tribe page skipped', pg and pg['title'], 'Illini State Park')
     pg, _ = choose('Rock Cut State Park', 'Illinois', 42.3, -89.0, [P('Rock Cut State Park, Wisconsin', e='In Wisconsin.')]); t('other state rejected', pg, None)
