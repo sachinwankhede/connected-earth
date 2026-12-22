@@ -1,0 +1,21 @@
+{
+ "story": "Grand Canyon National Park is located in northwestern Arizona, USA, and covers 4,926.08 square kilometers. The park's central feature is the Grand Canyon, a gorge of the Colorado River, and it is home to animals like the Kaibab squirrel and the California condor.",
+ "matters": "The park was an early success of the conservation movement and is designated as a UNESCO World Heritage Site.",
+ "id": "npgrandcanyon",
+ "name": "Grand Canyon National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 7614,
+  "candidatesTokenCount": 92,
+  "totalTokenCount": 7706,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7614
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T02:26:56+00:00"
+}

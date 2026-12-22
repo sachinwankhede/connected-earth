@@ -1,5 +1,11 @@
 # REVIEW-11.md
 
+## Lums Pond State Park (`delumspond`)
+
+**Story** (42 words): Lums Pond State Park is a forest located near Bear, New Castle County, Delaware in the United States. It surrounds Lums Pond, which is the largest freshwater pond in Delaware. The park covers 1,790 acres and opened to the public in 1963.
+
+**Why it matters** (28 words): The park surrounds Lums Pond, an impoundment built by the Chesapeake and Delaware Canal on St. Georges Creek. The pond supplies water and serves as a freshwater fishery.
+
 ## Thompson Island Nature Preserve (`dethompsonislandna`)
 
 **Story** (24 words): Thompson Island Nature Preserve is in Delaware, USA, and features lakes and wetlands. Species found in the area include the whitetaileddee, redfox, and lunamoth.
@@ -11,6 +17,12 @@
 **Story** (42 words): White Clay Creek State Park covers over 3,000 acres in Delaware along White Clay Creek in New Castle County. Established in 1968, the park offers 40 miles of trails for hiking and mountain biking and preserves historic structures and a nature center.
 
 **Why it matters** (29 words): The park is part of the Northeastern coastal forests ecoregion. White Clay Creek is federally protected as part of the National Park Service's National Wild and Scenic Rivers System.
+
+## Everglades (`everglades`)
+
+**Story** (52 words): Everglades National Park is a United States national park that protects the southern 20% of the original Everglades ecosystem in Florida. Spanning over 1.5 million acres, it was declared a national park in 1947. The park contains a network of wetlands and forests fed by a river flowing out of Lake Okeechobee.
+
+**Why it matters** (32 words): It is the most significant breeding ground for tropical wading birds in North America and contains the largest mangrove ecosystem in the Western Hemisphere. Thirty-six threatened or protected species inhabit the park.
 
 ## Alafia River State Park (`flalafiariver`)
 
@@ -77,16 +89,4 @@
 **Story** (49 words): Ichetucknee Springs State Park is a 2,241-acre Florida State Park and National Natural Landmark located in Florida, USA, near Fort White. It centers around the Ichetucknee River, which flows through shaded hammocks and wetlands into the Santa Fe River. The river is fed by natural springs from the aquifer.
 
 **Why it matters** (37 words): The park protects a spring-run ecosystem where the state of Florida purchased the property in 1970 out of concern for its protection. Park wildlife includes white-tailed deer, American alligators, and West Indian manatees in the winter months.
-
-## John Pennekamp Coral Reef State Park (`fljohnpennekampcor`)
-
-**Story** (50 words): John Pennekamp Coral Reef State Park is located on Key Largo in Florida and was the first underwater park in the United States. It opened in 1963 and includes around 70 square nautical miles of adjacent Atlantic Ocean waters. The primary attractions are the coral reefs and associated marine life.
-
-**Why it matters** (29 words): The Florida Keys are among the only living coral reef formations in the continental United States. The park helps protect these reefs from damage and preserves their marine life.
-
-## Jonathan Dickinson State Park (`fljonathandickinso`)
-
-**Story** (39 words): Jonathan Dickinson State Park is located in Martin County, Florida, between Hobe Sound and Tequesta. The park opened as a state park in 1950 and includes natural habitats such as sand pine scrub, pine flatwoods, mangroves, and river swamps.
-
-**Why it matters** (33 words): The park is home to many significant and endangered species, including barking tree frogs, pine woods tree frogs, and Florida scrub jays. Its wetlands have more species of amphibians than the Everglades do.
 

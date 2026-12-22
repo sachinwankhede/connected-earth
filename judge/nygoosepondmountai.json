@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Goosepond Mountain State Park is an undeveloped state park covering 1,706-acre in Orange County, New York, within the Town of Chester. It is administered by the Palisades Interstate Park Commission and is available for passive recreation such as hiking, horseback riding, and bird watching.",
+ "matters": "Part of the area is a wetland used as a bird sanctuary. A small section is accessible to casual hikers via a boardwalk, and there are additional extensive trails for hikers and horseback riders.",
+ "id": "nygoosepondmountai",
+ "name": "Goosepond Mountain State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2304,
+  "candidatesTokenCount": 38,
+  "totalTokenCount": 2342,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2304
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T02:41:44+00:00"
+}

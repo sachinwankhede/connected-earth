@@ -1,5 +1,11 @@
 # REVIEW-10.md
 
+## Sleeping Giant State Park (`ctsleepinggiant`)
+
+**Story** (38 words): Sleeping Giant State Park is a forest located in Connecticut, USA. It is named for its resemblance to a slumbering human figure and features a rugged traprock mountain. The park spans 1,500 acres and offers expansive clifftop vistas.
+
+**Why it matters** (27 words): The park is part of the narrow, linear Metacomet Ridge. It hosts unusual microclimates that support several plant and animal species that are state-listed or globally rare.
+
 ## Wooster Mountain State Park (`ctwoostermountains`)
 
 **Story** (40 words): Wooster Mountain State Park covers 444 acres within the city limits of Danbury, Connecticut, USA. Established in 1920 as Connecticut's 23rd state park, it is an undeveloped public recreation area managed by the Connecticut Department of Energy and Environmental Protection.
@@ -83,10 +89,4 @@
 **Story** (33 words): Killens Pond State Park is a forest in Delaware, USA, located in Kent County. It surrounds a pond known as Killens Pond along the Murderkill River and opened to the public in 1965.
 
 **Why it matters** (18 words): The park surrounds a 75-acre pond and the Murderkill River, offering trails and habitat for common game fish.
-
-## Lums Pond State Park (`delumspond`)
-
-**Story** (42 words): Lums Pond State Park is a forest located near Bear, New Castle County, Delaware in the United States. It surrounds Lums Pond, which is the largest freshwater pond in Delaware. The park covers 1,790 acres and opened to the public in 1963.
-
-**Why it matters** (28 words): The park surrounds Lums Pond, an impoundment built by the Chesapeake and Delaware Canal on St. Georges Creek. The pond supplies water and serves as a freshwater fishery.
 

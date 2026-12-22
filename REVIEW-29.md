@@ -1,5 +1,17 @@
 # REVIEW-29.md
 
+## White Pine Trail State Park (`miwhitepinetrail`)
+
+**Story** (43 words): Fred Meijer White Pine Trail State Park is a 92-mile long linear state park located in the U.S. state of Michigan, extending from northern Grand Rapids to Cadillac. The park lies on a path graded for the former Grand Rapids and Indiana Railroad.
+
+**Why it matters** (28 words): The trail is connected to other trail systems in the state, including the Kent Trails system, the Musketawa Trail, and the Pere Marquette State Trail in Reed City.
+
+## Wilderness State Park (`miwilderness`)
+
+**Story** (30 words): Wilderness State Park covers 12,800 acres in Northern Michigan, bordering Lake Michigan. It features 26 miles of shoreline, diverse forested dune and swale complexes, wetlands, camping areas, and hiking trails.
+
+**Why it matters** (29 words): The state park's cobble beach areas provide an excellent habitat for the federally endangered piping plover, and it supports animals that are part of the northern Great Lakes ecosystem.
+
 ## Banning State Park (`mnbanning`)
 
 **Story** (43 words): Banning State Park is a state park in Pine County, Minnesota, United States, stretched along 10 miles of the Kettle River. The park features 1.5 miles of churning rapids, dramatic sandstone rock formations, large potholes carved by the river, and Robinson Ice Cave.
@@ -77,16 +89,4 @@
 **Story** (31 words): Lake Bronson State Park is a state park located in the northwestern corner of Minnesota. The park features a reservoir created in 1937 and represents a transition between prairie and forest.
 
 **Why it matters** (15 words): The park supports a variety of wildlife within its transition area between prairie and forest.
-
-## Lake Vermilion-Soudan Underground Mine State Park (`mnlakevermilionsou`)
-
-**Story** (45 words): Lake Vermilion-Soudan Underground Mine State Park is located in Minnesota, USA, on the south shore of Lake Vermilion in the Vermilion Range. It sits at the site of Minnesota's oldest, deepest, and richest iron mine, which was donated to the State of Minnesota in 1965.
-
-**Why it matters** (18 words): The site has been designated a U.S. National Historic Landmark and includes the Stuntz Bay Boathouse Historic District.
-
-## Maplewood State Park (`mnmaplewood`)
-
-**Story** (41 words): Maplewood State Park is a state park in Minnesota, United States, located in Otter Tail County in the Leaf Mountains. Established in 1965, the park encompasses 9,250 acres and is known for its hardwood trees providing a display of fall colors.
-
-**Why it matters** (20 words): The state park preserves a pre-contact habitation site occupied in two different periods within a forest and prairie transition zone.
 

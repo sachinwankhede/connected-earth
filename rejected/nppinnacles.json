@@ -1,0 +1,22 @@
+{
+ "story": "Pinnacles National Park is a national park of the United States protecting a mountainous area located east of the Salinas Valley in Central California. Originally established as a national monument in 1908 by President Theodore Roosevelt, it was redesignated as a national park in 2013 by Congress. The park features unusual talus caves that house at least 13 species of bats.",
+ "matters": "Park lands are prime habitat for prairie falcons and are a release site for California condors that have been hatched in captivity.",
+ "id": "nppinnacles",
+ "name": "Pinnacles National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 7100,
+  "candidatesTokenCount": 113,
+  "totalTokenCount": 7213,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7100
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T02:28:01+00:00",
+ "rejected": "story has 61 words (limit 60)"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Shenandoah National Park encompasses part of the Blue Ridge Mountains in Virginia. Nearly 40 percent of the park's land is protected as part of the National Wilderness Preservation System. It is home to nationally significant natural and cultural resources, scenic beauty, and wildlife.",
+ "matters": "The park preserves and protects natural resources, scenic beauty, and congressionally designated wilderness within Virginia's northern Blue Ridge Mountains. It also provides opportunities for public enjoyment, recreation, inspiration, and stewardship.",
+ "id": "npshenandoah",
+ "name": "Shenandoah National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 6916,
+  "candidatesTokenCount": 110,
+  "totalTokenCount": 7026,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6916
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T02:29:09+00:00"
+}

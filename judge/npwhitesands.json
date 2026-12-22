@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate based on the provided source material and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "White Sands National Park is located in New Mexico, USA, within the Tularosa Basin. It covers 145,762 acres and contains the largest gypsum dunefield on Earth. Thousands of species of animals inhabit the park, including at least 45 endemic species.",
+ "matters": "The park preserves a vast and unique gypsum dunefield ecosystem in the Tularosa Basin that supports numerous endemic species, including 40 moth species found nowhere else.",
+ "id": "npwhitesands",
+ "name": "White Sands National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7106,
+  "candidatesTokenCount": 43,
+  "totalTokenCount": 7149,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7106
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T02:36:52+00:00"
+}

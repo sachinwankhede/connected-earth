@@ -1,0 +1,21 @@
+{
+ "story": "Saguaro National Park is a national park in southeastern Arizona consisting of two separate areas. The park covers 92,000 acres and preserves Sonoran Desert landscapes, fauna, and flora. It is home to the giant saguaro cactus, which is native to the Sonoran Desert and does not grow naturally elsewhere.",
+ "matters": "The park was designated in 1933 to help protect the saguaro cactus and its habitat. The saguaro is a keystone species that provides food and habitat to a large number of species.",
+ "id": "npsaguaro",
+ "name": "Saguaro National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 7544,
+  "candidatesTokenCount": 120,
+  "totalTokenCount": 7664,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7544
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T02:28:46+00:00"
+}

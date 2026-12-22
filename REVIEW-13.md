@@ -1,5 +1,17 @@
 # REVIEW-13.md
 
+## Fort Mountain State Park (`gafortmountain`)
+
+**Story** (47 words): Fort Mountain State Park is a forest in Georgia, USA, that covers 3,712 acres and was founded in 1938. It is named for an ancient 885-foot-long rock wall located on the peak. The park features a mixture of hardwood and pine forests, waterfalls, and a mountain lake.
+
+**Why it matters** (36 words): Situated in the Chattahoochee National Forest, the park provides a protected habitat for diverse wildlife such as black bears and white-tailed deer. Its forests and trails support a local decomposer community, plants, and various animal species.
+
+## Fort Yargo State Park (`gafortyargo`)
+
+**Story** (36 words): Fort Yargo State Park is an 1,816-acre U.S. state park located in Winder, Georgia, situated between Athens and Atlanta. The park features a 260-acre lake with a public beach and a log fort built in 1793.
+
+**Why it matters** (20 words): The park hosts Camp Will-A-Way, an accessible camp designed for individuals with developmental disabilities, in partnership with Camp Twin Lakes.
+
 ## General Coffee State Park (`gageneralcoffee`)
 
 **Story** (33 words): General Coffee State Park is a 1,511-acre Georgia state park located near Douglas. The park is named after General John E. Coffee and features cypress swamps through which the Seventeen Mile River winds.
@@ -77,16 +89,4 @@
 **Story** (39 words): Sweetwater Creek State Park is a state park in Georgia, USA, located in east Douglas County. Named after Sweetwater Creek which runs through it, the park features wooded walking and hiking trails, the George Sparks Reservoir, and mill ruins.
 
 **Why it matters** (37 words): The park protects the pristine area around the mill ruins and its mission is to conserve natural, historic, and cultural resources. It provides critical protection during fast urban growth and helps reduce the urban heat island effect.
-
-## Tallulah Gorge State Park (`gatallulahgorge`)
-
-**Story** (44 words): Tallulah Gorge State Park is a 2,689-acre state park located in Georgia, USA, along the county line between Rabun and Habersham Counties. The park surrounds Tallulah Gorge, a 1,000-foot deep gorge formed by the Tallulah River, featuring six waterfalls known as the Tallulah Falls.
-
-**Why it matters** (22 words): The park surrounds Tallulah Gorge, which is formed by the action of the Tallulah River running along the floor of the gorge.
-
-## Unicoi State Park (`gaunicoi`)
-
-**Story** (43 words): Unicoi State Park is a 1,050-acre forest established in 1954 in Georgia, USA, located in the northeastern portion of the state. Its centerpiece is Unicoi Lake on Smith Creek, and the park is especially popular in October when the autumn leaves change colors.
-
-**Why it matters** (25 words): The park provides a habitat for various animals such as the black bear, white-tailed deer, and gray fox, while offering access to Anna Ruby Falls.
 

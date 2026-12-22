@@ -1,5 +1,17 @@
 # REVIEW-16.md
 
+## Lake Darling State Park (`ialakedarling`)
+
+**Story** (40 words): Lake Darling State Park is located in Washington County, Iowa, United States. The park covers 1,417 acres, and the lake is 302 acres in size. It was dedicated on September 17, 1950, and is named after Jay Norwood Ding Darling.
+
+**Why it matters** (30 words): The park is located on Honey Creek, which is a minor tributary of the Skunk River. It is home to a variety of fish and several plant and animal species.
+
+## Lake Macbride State Park (`ialakemacbride`)
+
+**Story** (40 words): Lake Macbride State Park covers 2,180 acres in Johnson County, Iowa, USA, near the city of Solon. The park is centered on Lake Macbride and features 7 miles of hiking and multi-use trails that travel through forests and restored prairie.
+
+**Why it matters** (24 words): The park is a popular fishing site where the rare spotted bass can be found in the lake, alongside muskellunge, walleye, and channel catfish.
+
 ## Lake Manawa State Park (`ialakemanawa`)
 
 **Story** (31 words): Lake Manawa State Park is located in Council Bluffs, Iowa. It is based around Lake Manawa, which was created by Missouri River flooding during the late 1800s in southwest Council Bluffs.
@@ -77,16 +89,4 @@
 **Story** (42 words): Bruneau Dunes State Park is located in Owyhee County in southwestern Idaho. It encompasses 4,800 acres and features North America's tallest single-structured sand dune, which stands approximately 470 feet high. The basin has acted as a natural trap for over 12,000 years.
 
 **Why it matters** (24 words): The state park includes desert, dune, prairie, lake, and marsh habitat. Desert wildlife, including coyotes, is prominent along with birds of prey and waterfowl.
-
-## Castle Rocks State Park (`idcastlerocks`)
-
-**Story** (51 words): Castle Rocks State Park is a public recreation area encompassing 1,692 acres in Cassia County, Idaho, United States. It is located in Big Cove at the base of Cache Peak in the Albion Mountains. The park is home to moose, cougar, coyote, mule deer, sage grouse, pinyon jay, and Virginia's warbler.
-
-**Why it matters** (24 words): It is next to the Albion Division of Sawtooth National Forest and about 1.5 miles from the border of City of Rocks National Reserve.
-
-## Dworshak State Park (`iddworshak`)
-
-**Story** (38 words): Dworshak State Park is a public recreation area covering 850 acres along the western shore of Dworshak Reservoir in Idaho, United States. The park comprises three units and provides opportunities for boating, fishing, camping, swimming, water-skiing, and hiking.
-
-**Why it matters** (17 words): Animals that inhabit this state park include deer, kokanee, osprey, black crappie, bass, trout, and bald eagles.
 

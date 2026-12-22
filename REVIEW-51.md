@@ -1,92 +1,92 @@
 # REVIEW-51.md
 
-## Urban St. Louis (`stlurban`)
+## Hickory Knob State Resort Park (`schickoryknobstate`)
 
-**Story** (58 words): Urban St. Louis is located in Missouri, USA, with coordinates 38.63, -90.25. It is home to Forest Park, a public park in western St. Louis covering 1,326 acres that opened in 1876. The park features meadows, trees, ponds, lakes, and freshwater streams, and has restored prairie and wetlands areas that attract a greater variety of birds and wildlife.
+**Story** (40 words): Hickory Knob State Resort Park is a state park located on the shores of Lake Strom Thurmond near the town of McCormick in McCormick County, South Carolina. It is the only resort park in the South Carolina State Park system.
 
-**Why it matters** (32 words): The park's restored natural habitats reduce flooding and attract an increased variety of birds and wildlife. These habitats provide homes for many species, including urban coyotes, peregrine falcons, Cooper's hawks, and raccoons.
+**Why it matters** (25 words): The park features the Guillebeau House, which was listed on the National Register of Historic Places in 1973 and moved to the park about 1983.
 
-## Agate Fossil Beds National Monument (`usagatefossilbedsnationa`)
+## Hunting Island State Park (`schuntingisland`)
 
-**Story** (35 words): Agate Fossil Beds National Monument is a U.S. National Monument near Harrison, Nebraska, featuring a valley of the Niobrara River. Authorized on June 5, 1965, and established on June 14, 1997, it preserves grass-covered plains.
+**Story** (56 words): Hunting Island State Park is a 5,000-acre secluded semitropical barrier island located in South Carolina, United States, and has been classified as a state park since 1935. It is known for its natural environment, a dense maritime forest, and a 19th-century lighthouse. The island is home to wildlife including loggerhead turtles, deer, alligators, raccoons, and herons.
 
-**Why it matters** (20 words): The site is best known for a large number of well-preserved Miocene fossils found on Carnegie Hill and University Hill.
+**Why it matters** (34 words): The island remains a preserve for abundant wildlife and is a part of the ACE Basin estuarine reserve area. Each summer, loggerhead turtle hatchlings emerge from the sand and walk out to the ocean.
 
-## Assateague Island National Seashore (`usassateagueislandnation`)
+## Huntington Beach State Park (`schuntingtonbeach`)
 
-**Story** (48 words): Assateague Island National Seashore is located on the East Coast along the Atlantic Ocean in Maryland and Virginia. It encompasses a 37-mile-long barrier island and 41,346 acres of land and water. The island is shaped by stormy seas and gentle winds along the coast of the Delmarva Peninsula.
+**Story** (55 words): Huntington Beach State Park is a 2500 acre coastal preserve and state park near Murrells Inlet in Georgetown County, South Carolina. It features a large sandy beach, a jetty, and numerous wild birds to watch over the seasons. The park also hosts Atalaya Castle, the winter home of Anna Hyatt Huntington and Archer M. Huntington.
 
-**Why it matters** (37 words): Assateague Island is the largest natural barrier island ecosystem in the Middle Atlantic states region that remains predominantly unaffected by human development. The park aims to preserve and protect unique coastal resources and the natural ecosystem conditions.
+**Why it matters** (38 words): The park hosts many types of ducks and waders like roseate spoonbills in winter in both fresh and saltwater marshes. It provides habitat and viewing for various species of birds of the Southeast coast of the United States.
 
-## Bandelier National Monument (`usbandeliernationalmonum`)
+## Jones Gap State Park (`scjonesgap`)
 
-**Story** (34 words): Bandelier National Monument covers 33,677 acres in New Mexico, USA, near Los Alamos. The monument preserves the homes and territory of the Ancestral Puebloans and features deep canyons, mesas, and over 70% wilderness area.
+**Story** (60 words): Jones Gap State Park is a South Carolina state park in northern Greenville County, near Marietta. The 3,964-acre park includes the headwaters of the Middle Saluda River. It is a forested wilderness that ranges in elevation from 1,000 to 3,000 feet and is home to more than 60 varieties of mammals, 600 kinds of wildflowers, and 160 types of songbird.
 
-**Why it matters** (22 words): The monument protects a diverse and scenic landscape with a wide range of life zones and wildlife habitats, including the Jemez Mountains.
+**Why it matters** (32 words): The park is administered with Caesars Head State Park as part of the Mountain Bridge Wilderness. The Middle Saluda River, which runs through the park, is South Carolina's first state-designated scenic river.
 
-## Bighorn Canyon National Recreation Area (`usbighorncanyonnationalr`)
+## Kings Mountain State Park (`sckingsmountain`)
 
-**Story** (42 words): Bighorn Canyon National Recreation Area spans 120,296.22 acres, straddling the border between Wyoming and Montana. Established on October 15, 1966, the area features Bighorn Lake, which extends 71 miles through Wyoming and Montana, with 55 miles lying within the national recreation area.
+**Story** (47 words): Kings Mountain State Park is a state park located in the Piedmont region of South Carolina in York County. This large hilly park includes the Living History Farm, which is representative of a typical early 19th-century Piedmont farm. The park also surrounds Lake York and Lake Crawford.
 
-**Why it matters** (31 words): Nearly one-quarter of the Pryor Mountains Wild Horse Range lies within the Bighorn Canyon National Recreation Area. About one third of the park unit is located on the Crow Indian Reservation.
+**Why it matters** (18 words): The park has connecting trails to the adjoining Kings Mountain National Military Park and Crowders Mountain State Park.
 
-## Canaveral National Seashore (`uscanaveralnationalseash`)
+## Lake Greenwood State Park (`sclakegreenwood`)
 
-**Story** (41 words): Canaveral National Seashore is located on a barrier island between New Smyrna Beach and Titusville, Florida, in Volusia and Brevard Counties. Created on January 3, 1975, the park occupies 57,662 acres and features 24 miles of beaches, dunes, and mangrove wetlands.
+**Story** (32 words): Lake Greenwood State Park is a state park located near the town of Ninety Six in Greenwood County, South Carolina. The 914-acre park partially occupies a series of peninsulas bordering Lake Greenwood.
 
-**Why it matters** (29 words): The park is home to more than 1,000 plant species and 310 bird species. It also represents the longest expanse of undeveloped land along the East Coast of Florida.
+**Why it matters** (19 words): The park consists of land donated in 1938 by Greenwood County and was developed by the Civilian Conservation Corps.
 
-## Cape Hatteras National Seashore (`uscapehatterasnationalse`)
+## Lee Park (`sclee`)
 
-**Story** (42 words): Cape Hatteras National Seashore is the first national seashore, stretching over 70 miles of barrier islands from Bodie Island to Ocracoke Island in North Carolina. Congress authorized the park on August 17, 1937, and it was officially established on January 12, 1953.
+**Story** (49 words): Lee State Park is located in Lee County, South Carolina along the Lynches River. The park was developed by the Civilian Conservation Corps during the Great Depression of the 1930s. Archaeology studies show American Indians occupied the park at least five distinct times between 6000 BC and 1000 AD.
 
-**Why it matters** (28 words): The islands provide a variety of habitats and serve as a valuable wintering area for migrating waterfowl. The beaches also provide nesting grounds for shorebirds and sea turtles.
+**Why it matters** (24 words): The park features the Lee Environmental Education Center, which includes a wetland ecology lab and exhibits about the habitats and wildlife of the park.
 
-## Cape Lookout National Seashore (`uscapelookoutnationalsea`)
+## Little Pee Dee State Park (`sclittlepeedee`)
 
-**Story** (37 words): Cape Lookout National Seashore preserves a 56-mile long section of the Southern Outer Banks of North Carolina, United States. Three undeveloped barrier islands make up the seashore, which includes Shackleford's wild horses and the Cape Lookout Lighthouse.
+**Story** (34 words): Little Pee Dee State Park is a state park located near the town of Dillon in Dillon County, South Carolina. The park land includes a part of a Carolina Bay and adjacent sand rim.
 
-**Why it matters** (28 words): The seashore was designated the Carolinian-South Atlantic Biosphere Reserve on June 16, 1986. It is authorized as a national seashore and named a North Carolina Natural Heritage Area.
+**Why it matters** (18 words): The park land includes relict thermokarst lakes that formed several thousands of years ago during past ice ages.
 
-## Cedar Breaks National Monument (`uscedarbreaksnationalmon`)
+## Oconee State Park (`scoconee`)
 
-**Story** (48 words): Cedar Breaks National Monument is a natural amphitheater located in Utah, USA, near Cedar City. Established in 1933, the monument stretches across 3 miles with a depth of over 2,000 feet. It features high-altitude forests, subalpine meadows, and bristlecone pines that can be more than 1600 years old.
+**Story** (40 words): Oconee State Park is located in the Blue Ridge Mountain region of South Carolina. This 1165-acre park was created by the Civilian Conservation Corps in the 1930s. It features cabins, camping, two small lakes, and eight nature and hiking trails.
 
-**Why it matters** (32 words): The monument area forms the headwaters of Mammoth Creek, a tributary of the Sevier River. It covers the west side of the Markagunt Plateau, sharing geological connections with nearby Zion National Park.
+**Why it matters** (25 words): The southern end of the Foothills Trail and the western end of the Oconee Passage of the Palmetto Trail are located in Oconee State Park.
 
-## Chattahoochee River National Recreation Area (`uschattahoocheerivernati`)
+## Paris Mountain State Park (`scparismountain`)
 
-**Story** (47 words): Chattahoochee River National Recreation Area preserves a series of sites between Atlanta and Lake Sidney Lanier along the Chattahoochee River in Georgia, U.S. Established on August 15, 1978, by President Jimmy Carter, the 48-mile stretch of the river affords public recreation opportunities and access to historic sites.
+**Story** (48 words): Paris Mountain State Park is located in the U.S. state of South Carolina, five miles north of Greenville. The mountain is a monadnock that rises over 2,000 feet in the Piedmont region of the United States. Animal life on the mountain consists mostly of possums, foxes, and snakes.
 
-**Why it matters** (26 words): The Chattahoochee River is one of Georgia's premier trout streams and was designated as the Chattahoochee River Water Trail to increase access to water-based outdoor recreation.
+**Why it matters** (25 words): The Piedmont region, which means foot of the mountain, covers a third of South Carolina and contains several other monadnocks in addition to Paris Mountain.
 
-## Chickasaw National Recreation Area (`uschickasawnationalrecre`)
+## Poinsett State Park (`scpoinsett`)
 
-**Story** (40 words): Chickasaw National Recreation Area is located in south-central Oklahoma in the foothills of the Arbuckle Mountains near Sulphur in Murray County. It covers 9,888.83 acres, with water covering 2,409 acres. The park preserves partially forested hills, springs, streams, and lakes.
+**Story** (50 words): Poinsett State Park is located in Sumter County, South Carolina. Sumter County bought 1,000 acres of this land in the early 1930s and donated it to the South Carolina Forestry Commission to create the second state park established in South Carolina. The park contains mountain laurels draped with Spanish moss.
 
-**Why it matters** (22 words): The park preserves natural fresh and mineral springs that were originally protected to prevent developers from turning them into a private resort.
+**Why it matters** (34 words): The park is best known for its botanical oddities, combining flora from the foothills of the Blue Ridge Mountains, the Piedmont region of Upstate South Carolina, the xeric Sandhills, and the Atlantic coastal plain.
 
-## Chiricahua National Monument (`uschiricahuanationalmonu`)
+## Sesquicentennial State Park (`scsesquicentennial`)
 
-**Story** (44 words): Chiricahua National Park is located in the Chiricahua Mountains of southeastern Arizona. Originally established as Chiricahua National Monument on April 18, 1924, it preserves extensive hoodoos, balancing rocks, and the Faraway Ranch. Just over 85% of the park is protected as the Chiricahua Wilderness.
+**Story** (43 words): Sesquicentennial State Park is located in the Sandhills region of South Carolina. The state park covers 1,419 acres and was established due to Columbia's Sesquicentennial Celebration in 1936. It includes a 30-acre lake and 12 miles of trails for hiking and mountain biking.
 
-**Why it matters** (36 words): The park preserves the remains of an immense volcanic eruption that shook the region about 27 million years ago. It protects towering rock spires and balanced rocks while featuring ecosystems of meadows, forests, and rock formations.
+**Why it matters** (26 words): The park provides a natural habitat for various wildlife species including white-tailed deer, eastern gray squirrels, and North American beavers. It also features a 30-acre lake.
 
-## Colorado National Monument (`uscoloradonationalmonume`)
+## Waccamaw National Wildlife Refuge (`scwaccamawnational`)
 
-**Story** (31 words): Colorado National Monument is a National Park Service unit near Grand Junction, Colorado, covering 20,500 acres. Sheer-walled canyons cut deep into sandstone and granite-gneiss-schist rock formations in this high desert area.
+**Story** (38 words): Waccamaw National Wildlife Refuge is located in South Carolina, USA, and contains lands adjacent to the Pee Dee River, the Little Pee Dee River, and the Waccamaw River near their confluence. Established in 1997, it covers 22,931 acres.
 
-**Why it matters** (24 words): The park sits on a large area of high desert in Western Colorado and hosts a wide range of wildlife, including desert bighorn sheep.
+**Why it matters** (24 words): It preserves valuable undeveloped coastal wetland and adjacent uplands that provide habitats for wildlife. Among the species protected there is the endangered red-cockaded woodpecker.
 
-## Craters of the Moon National Monument (`uscratersofthemoonnation`)
+## Woods Bay State Park (`scwoodsbay`)
 
-**Story** (41 words): Craters of the Moon National Monument and Preserve is located in central Idaho in the USA. It features three major lava fields and about 400 square miles of sagebrush steppe grasslands. The area includes volcanic cones, lava tubes, and basaltic lava.
+**Story** (40 words): Woods Bay State Park is located near the town of Olanta in Florence County, South Carolina. The state park contains some of the last remaining large Carolina Bays, which are relict thermokarst lakes that formed several thousands of years ago.
 
-**Why it matters** (32 words): The monument is part of the Snake River Plain volcanic province and the Lava Beds of Idaho. It belongs to a landscape where older lava fields support drought-resistant plants such as sagebrush.
+**Why it matters** (23 words): The park contains a boardwalk through a cypress-tupelo swamp. Activities available at the park include picnicking, fishing, hiking, bird watching, geocaching, and canoeing.
 
-## Cumberland Island National Seashore (`uscumberlandislandnation`)
+## Custer State Park (`sdcuster`)
 
-**Story** (36 words): Cumberland Island National Seashore preserves most of Cumberland Island in Camden County, Georgia, the largest of Georgia's Golden Isles. The seashore features beaches and dunes, marshes, and freshwater lakes. It includes the 9,886-acre Cumberland Island Wilderness.
+**Story** (51 words): Custer State Park is a South Dakota State Park and wildlife reserve in the Black Hills of the United States. Located in Custer County, the park is South Dakota's first and largest state park, covering an area of over 71,000 acres of varied terrain including rolling prairie grasslands and rugged mountains.
 
-**Why it matters** (29 words): The park contains at least 23 distinct ecological communities, making it the largest and most biodiverse of Georgia's barrier islands with a dense diversity of coastal flora and fauna.
+**Why it matters** (34 words): Thirty-six bison were bought in 1914 to begin a herd, creating one of the earliest public efforts to preserve the species. Those animals became the foundation for many modern bison herds across the USA.
 

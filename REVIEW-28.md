@@ -1,5 +1,17 @@
 # REVIEW-28.md
 
+## Ludington State Park (`miludington`)
+
+**Story** (40 words): Ludington State Park occupies 4,800 acres in Michigan, USA, between Lake Michigan and Hamlin Lake. Established in 1927, the state park features the 112-foot-high Big Sable Point Lighthouse, which dates from 1876. It is crossed by the Big Sable River.
+
+**Why it matters** (34 words): The state park encompasses multiple ecosystems including sand dune, forest, wetlands, and marshlands. It contains the southern 2,820 acres of the Big Sable Dunes complex, while the Nordhouse Dunes Wilderness preserves the northern half.
+
+## Mackinac National Park (`mimackinac`)
+
+**Story** (41 words): Mackinac National Park was a United States national park that existed from 1875 to 1895 on Mackinac Island in northern Michigan. It covered 1,044 acres and was created in response to the growing popularity of the island as a summer resort.
+
+**Why it matters** (28 words): It was the second U.S. national park after Yellowstone National Park. In 1895, it was turned over to the state of Michigan and became Mackinac Island State Park.
+
 ## Negwegon State Park (`minegwegon`)
 
 **Story** (37 words): Negwegon State Park is an undeveloped public recreation area covering 4,118 acres of Lake Huron in Michigan, USA. The state park includes lowland areas with small ridges, mature pine forest, open meadows, and a long sand beach.
@@ -77,16 +89,4 @@
 **Story** (40 words): Warren Dunes State Park is a public recreation area located along the eastern shore of Lake Michigan in Berrien County, Michigan. It covers 1,500 acres and features large sand dunes including Tower Hill, which stands 240 feet above Lake Michigan.
 
 **Why it matters** (27 words): The dunes and beach area were preserved by a local businessman, Edward K. Warren, as a conservation measure. In 1930, the area became a Michigan state park.
-
-## White Pine Trail State Park (`miwhitepinetrail`)
-
-**Story** (43 words): Fred Meijer White Pine Trail State Park is a 92-mile long linear state park located in the U.S. state of Michigan, extending from northern Grand Rapids to Cadillac. The park lies on a path graded for the former Grand Rapids and Indiana Railroad.
-
-**Why it matters** (28 words): The trail is connected to other trail systems in the state, including the Kent Trails system, the Musketawa Trail, and the Pere Marquette State Trail in Reed City.
-
-## Wilderness State Park (`miwilderness`)
-
-**Story** (30 words): Wilderness State Park covers 12,800 acres in Northern Michigan, bordering Lake Michigan. It features 26 miles of shoreline, diverse forested dune and swale complexes, wetlands, camping areas, and hiking trails.
-
-**Why it matters** (29 words): The state park's cobble beach areas provide an excellent habitat for the federally endangered piping plover, and it supports animals that are part of the northern Great Lakes ecosystem.
 

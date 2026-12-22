@@ -1,0 +1,21 @@
+{
+ "story": "Great Smoky Mountains National Park is a national park of the United States in the southeast, with parts in North Carolina and Tennessee. The park encompasses 522,419 acres and is internationally recognized for its mountains, waterfalls, biodiversity, and forests. The park was chartered by the United States Congress in 1934.",
+ "matters": "The park is internationally recognized for its mountains, waterfalls, biodiversity, and forests, and was designated as a UNESCO World Heritage Site in 1983 and an International Biosphere Reserve in 1988.",
+ "id": "smokies",
+ "name": "Great Smoky Mountains",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 7000,
+  "candidatesTokenCount": 128,
+  "totalTokenCount": 7128,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7000
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T02:31:22+00:00"
+}

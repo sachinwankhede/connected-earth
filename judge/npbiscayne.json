@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, child-friendly, and fully supported by the provided source material.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Biscayne National Park is located south of Miami, Florida, in Miami-Dade County. The national park covers 172,971 acres, of which 9,075 acres are on land. It preserves Biscayne Bay and its offshore barrier reefs, including Elliott Key.",
+ "matters": "As an extension of the Everglades ecosystem, the park protects four distinct ecosystems, including mangrove forests, shallow bay waters, coral limestone keys, and offshore reefs.",
+ "id": "npbiscayne",
+ "name": "Biscayne National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6699,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 6741,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6699
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T02:34:09+00:00"
+}

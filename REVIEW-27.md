@@ -1,5 +1,17 @@
 # REVIEW-27.md
 
+## Mount Blue State Park (`memountblue`)
+
+**Story** (48 words): Mount Blue State Park covers 7,489 acres in Maine, USA. The public recreation area includes acreage on the west shore of Webb Lake as well as Mount Blue and other peaks. The park is home to mammalian species including moose, squirrels, white-tailed deer, foxes, black bears and coyotes.
+
+**Why it matters** (25 words): The park is connected by road with the 10,555-acre Tumbledown Public Lands, and both are managed by the Maine Department of Agriculture, Conservation and Forestry.
+
+## Mount Kineo State Park (`memountkineo`)
+
+**Story** (22 words): Mount Kineo State Park is located in Maine, USA. Animals such as the americanbeaver, Moose, and Peregrine Falcon live within the park.
+
+**Why it matters** (16 words): The park provides a habitat for various recorded species including the americanbeaver, Moose, and Peregrine Falcon.
+
 ## Peaks-Kenny State Park (`mepeakskenny`)
 
 **Story** (32 words): Peaks-Kenny State Park is a seasonal public recreation area in Maine, USA, covering 813 acres on the south shore of Sebec Lake. The land was donated in 1964 by Francis J. Peaks.
@@ -77,16 +89,4 @@
 **Story** (37 words): Leelanau State Park is a public recreation area covering 1,550 acres on the Leelanau Peninsula in Leelanau County, Michigan. The state park encompasses the tip of the peninsula and is the home of the Grand Traverse Lighthouse.
 
 **Why it matters** (19 words): The park offers 8.5 miles of hiking and skiing trails, picnicking, playground, cabins, and rustic camping in Michigan, USA.
-
-## Ludington State Park (`miludington`)
-
-**Story** (40 words): Ludington State Park occupies 4,800 acres in Michigan, USA, between Lake Michigan and Hamlin Lake. Established in 1927, the state park features the 112-foot-high Big Sable Point Lighthouse, which dates from 1876. It is crossed by the Big Sable River.
-
-**Why it matters** (34 words): The state park encompasses multiple ecosystems including sand dune, forest, wetlands, and marshlands. It contains the southern 2,820 acres of the Big Sable Dunes complex, while the Nordhouse Dunes Wilderness preserves the northern half.
-
-## Mackinac National Park (`mimackinac`)
-
-**Story** (41 words): Mackinac National Park was a United States national park that existed from 1875 to 1895 on Mackinac Island in northern Michigan. It covered 1,044 acres and was created in response to the growing popularity of the island as a summer resort.
-
-**Why it matters** (28 words): It was the second U.S. national park after Yellowstone National Park. In 1895, it was turned over to the state of Michigan and became Mackinac Island State Park.
 

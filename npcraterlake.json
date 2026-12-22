@@ -1,0 +1,21 @@
+{
+ "story": "Crater Lake National Park is located in southern Oregon. Established in 1902, it is the fifth-oldest national park in the United States and the only national park in Oregon. The park protects the caldera of Crater Lake, which was formed around 7,700 years ago.",
+ "matters": "The park forever preserves Crater Lake, scenic landscapes, volcanic features, and a unique ecological and cultural heritage. It shelters native species and habitats characteristic of the high-elevation Cascade Range.",
+ "id": "npcraterlake",
+ "name": "Crater Lake National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 7642,
+  "candidatesTokenCount": 114,
+  "totalTokenCount": 7756,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7642
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T02:26:17+00:00"
+}

@@ -1,0 +1,22 @@
+{
+ "story": "The Pacific Northwest Rainforest is located on the Olympic Peninsula, Washington, USA. The forest is protected from commercial exploitation within Olympic National Park. It is home to native wildlife such as the Roosevelt elk and the northern spotted owl.",
+ "matters": "The park provides permanent protection and suitable winter range for native Roosevelt elk and other wildlife indigenous to the area. It contains the finest sample of primeval forest of Sitka spruce, western hemlock, Douglas fir, and western red cedar in the entire United States.",
+ "id": "pnwrainforest",
+ "name": "Pacific Northwest Rainforest",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 6843,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 6949,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6843
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T02:30:26+00:00",
+ "rejected": "matters has 44 words (limit 40)"
+}

@@ -1,5 +1,17 @@
 # REVIEW-40.md
 
+## Allaire State Park (`njallaire`)
+
+**Story** (54 words): Allaire State Park is located in Monmouth County, New Jersey, United States, and is part of the New Jersey Coastal Heritage Trail Route. The park is known for its restored 19th century ironworks, Allaire Village, on the park premises, and also hosts the Pine Creek Railroad. The Manasquan River flows eastward through the park.
+
+**Why it matters** (31 words): The park is located in the coastal plain geographic region of New Jersey and is an example of podzolic soils, which are high in iron particle content and are fairly acidic.
+
+## Allamuchy Mountain State Park (`njallamuchymountai`)
+
+**Story** (48 words): Allamuchy Mountain State Park is located in Allamuchy Township and Byram Township in the Allamuchy Mountain region of New Jersey. The 2,440 acres of mixed oak and hardwood forests and maintained fields of this natural area display various stages of succession and are situated on the Musconetcong River.
+
+**Why it matters** (33 words): The park is in the Northeastern coastal forests ecoregion. It contains parts of the Rutherfurd-Stuyvesant Estate and Waterloo Village, which has exhibits from a 400-year-old Lenape Native American village to the Morris Canal.
+
 ## Buck Mountain (`njbuckmountain`)
 
 **Story** (26 words): Buck Mountain is located in New Jersey, USA. It is home to species such as the Northern Cardinal, Tufted Titmouse, Baltimore Oriole, Groundhog, and Yellow ratsnake.
@@ -77,16 +89,4 @@
 **Story** (38 words): Rancocas State Park covers 1,252 acres in Burlington County, New Jersey, United States. Established in 1965, it is located near the confluence of the South and North branches of the Rancocas Creek and an extensive freshwater tidal marsh.
 
 **Why it matters** (16 words): The protected area is overseen and operated by the New Jersey Division of Parks and Forestry.
-
-## Ringwood State Park (`njringwood`)
-
-**Story** (46 words): Ringwood State Park is a 4,444 acres state park in Passaic County in northeastern New Jersey, USA. Located in the heart of the Ramapo Mountains in Ringwood, it contains the historic Ringwood Manor, the Shepherd Lake Recreation Area, and the New Jersey Botanical Garden at Skylands.
-
-**Why it matters** (20 words): Its forests are part of the Northeastern coastal forests ecoregion and provide habitats for various trees, evergreens, shrubs, and wildlife.
-
-## Six Mile Run Reservoir Site (`njsixmilerunreserv`)
-
-**Story** (41 words): The Six Mile Run Reservoir Site is located in Franklin Township, Somerset County, New Jersey, United States, and is part of the Delaware and Raritan Canal State Park. It covers 3,037 acres and is adjacent to the Delaware and Raritan Canal.
-
-**Why it matters** (25 words): Because part of the land was taken out of cultivation, old field succession has yielded trees and foliage that are unique among state park lands.
 

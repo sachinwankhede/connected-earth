@@ -366,6 +366,12 @@ Story: Hyde Memorial State Park is a state park of New Mexico, United States, lo
 
 Why: The park was listed on the National Register of Historic Places in 2021.
 
+## Pinnacles National Park (`nppinnacles`) - story has 61 words (limit 60)
+
+Story: Pinnacles National Park is a national park of the United States protecting a mountainous area located east of the Salinas Valley in Central California. Originally established as a national monument in 1908 by President Theodore Roosevelt, it was redesignated as a national park in 2013 by Congress. The park features unusual talus caves that house at least 13 species of bats.
+
+Why: Park lands are prime habitat for prairie falcons and are a release site for California condors that have been hatched in captivity.
+
 ## Kershaw–Ryan State Park (`nvkershawryan`) - story has 67 words (limit 60)
 
 Story: Kershaw–Ryan State Park is a public recreation area covering 265 acres (107 ha) at the northern end of Rainbow Canyon in Nevada, USA. It sits two miles (3.2 km) south of the town of Caliente, in an area homesteaded in 1873. The Civilian Conservation Corps developed visitor amenities there in 1934, and it was officially established as one of Nevada's first four state parks the following year.
@@ -431,6 +437,12 @@ Why: The lake is a stop for migrating waterfowl and serves as a warm water fishe
 Story: Maurice K. Goddard State Park is a 2,856-acre Pennsylvania state park located in Mercer County, Pennsylvania. Opened in 1972, it features wildlife, waterways, and public recreational facilities. The park was built around Lake Wilhelm, a reservoir created by a dam completed in 1971.
 
 Why: The park provides a resource for people and wildlife, with Lake Wilhelm serving as a warm water fishery that is home to many species of fish and amphibians. Hunters may gain access to nearby state game lands by entering through the park.
+
+## Pacific Northwest Rainforest (`pnwrainforest`) - matters has 44 words (limit 40)
+
+Story: The Pacific Northwest Rainforest is located on the Olympic Peninsula, Washington, USA. The forest is protected from commercial exploitation within Olympic National Park. It is home to native wildlife such as the Roosevelt elk and the northern spotted owl.
+
+Why: The park provides permanent protection and suitable winter range for native Roosevelt elk and other wildlife indigenous to the area. It contains the finest sample of primeval forest of Sitka spruce, western hemlock, Douglas fir, and western red cedar in the entire United States.
 
 ## Blackstone River (`riblackstoneriver`) - names not in the research text: Seeknok
 

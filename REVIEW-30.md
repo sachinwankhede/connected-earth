@@ -1,5 +1,17 @@
 # REVIEW-30.md
 
+## Lake Vermilion-Soudan Underground Mine State Park (`mnlakevermilionsou`)
+
+**Story** (45 words): Lake Vermilion-Soudan Underground Mine State Park is located in Minnesota, USA, on the south shore of Lake Vermilion in the Vermilion Range. It sits at the site of Minnesota's oldest, deepest, and richest iron mine, which was donated to the State of Minnesota in 1965.
+
+**Why it matters** (18 words): The site has been designated a U.S. National Historic Landmark and includes the Stuntz Bay Boathouse Historic District.
+
+## Maplewood State Park (`mnmaplewood`)
+
+**Story** (41 words): Maplewood State Park is a state park in Minnesota, United States, located in Otter Tail County in the Leaf Mountains. Established in 1965, the park encompasses 9,250 acres and is known for its hardwood trees providing a display of fall colors.
+
+**Why it matters** (20 words): The state park preserves a pre-contact habitation site occupied in two different periods within a forest and prairie transition zone.
+
 ## Mille Lacs Kathio State Park (`mnmillelacskathio`)
 
 **Story** (30 words): Mille Lacs Kathio State Park is a Minnesota state park on Mille Lacs Lake. The park preserves habitation sites and mound groups that document Dakota Indian culture and Ojibwe-Dakota relationships.
@@ -77,16 +89,4 @@
 **Story** (47 words): Castlewood State Park is a public recreation area and Missouri state park occupying 1,818 acres that straddles the Meramec River in St. Louis County, Missouri. Established in 1974, the park offers fishing, boating, and more than 26 miles of trails for hiking, mountain biking, and equestrian use.
 
 **Why it matters** (23 words): The park acreage on the south side of the river is accessed from Lone Elk County Park and includes the World Bird Sanctuary.
-
-## Clarence Cannon National Wildlife Refuge (`moclarencecannon`)
-
-**Story** (28 words): Clarence Cannon National Wildlife Refuge is located in the floodplain of the Mississippi River, adjacent to Pool No. 25 in Pike County, Missouri. The area covers 3,750 acres.
-
-**Why it matters** (29 words): The refuge's diversity of habitats supports waterfowl, wading birds, shorebirds, and songbirds. Although it is protected by a levee, the refuge provides flood storage in periods of high water.
-
-## Crowder State Park (`mocrowder`)
-
-**Story** (34 words): Crowder State Park is a public recreation area of 1,912 acres located in Missouri, USA, near Trenton in Grundy County. It surrounds 18-acre Crowder Lake and is named after Maj. General Enoch H. Crowder.
-
-**Why it matters** (29 words): The area is administered by the Division of State Parks of the Missouri Department of Natural Resources as part of a system managing parks and historic sites across Missouri.
 

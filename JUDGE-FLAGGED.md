@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-545 passed, 93 flagged. Read only these; the judge flags or passes and never edits.
+566 passed, 97 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -131,6 +131,16 @@ Judge: The source text identifies the park as a forest, but Red Rock Canyon Stat
 Story: Red Rock Canyon State Park is a forest located in California, USA, specifically in Kern County, California. It shelters species such as the oneseedjuniper and elk.
 
 Why: The park provides a habitat for recorded species within the USA and belongs to a wider region with various canyons and parks.
+
+## Chesapeake Bay (`chesapeake`)
+
+Problems: The text claims the bay is a nursery for "sharks" without specifying that these are specific species, and the source text notes that while some sharks visit, the bay is primarily a nursery for juvenile menhaden.
+
+Judge: The claim about the bay being a nursery for sharks is misleading as it implies a general nursery function for sharks, whereas the source text highlights the bay specifically as a nursery for juvenile menhaden and only mentions that some shark species visit or are residents. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: The Chesapeake Bay is the largest estuary in the United States, located in the Mid-Atlantic region. It is approximately 200 miles long and is home to over 300 species of fish, as well as numerous shellfish and crab species like the blue crab and Atlantic menhaden.
+
+Why: The Chesapeake Bay is a very important feature for the ecology and economy of Maryland and Virginia, and it serves as a popular nursery for juvenile menhaden and sharks along the east coast.
 
 ## Golden Gate Canyon State Park (`cogoldengatecanyon`)
 
@@ -922,6 +932,16 @@ Story: Buck Mountain is located in New Jersey, USA. It is home to species such a
 
 Why: The area supports various interacting species, including the Yellow ratsnake which preys on the Northern Cardinal.
 
+## Great Basin National Park (`npgreatbasin`)
+
+Problems: Established 40 years ago in 1986
+
+Judge: The text claims the park was established 40 years ago, but 1986 to 2026 is 40 years, however, the source text retrieved in 2026 states it was established in 1986, making the math correct but the phrasing '40 years ago' is a relative time claim that will quickly become inaccurate and is not a fixed fact. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Great Basin National Park is located in White Pine County in east-central Nevada, near the Utah border, protecting 77,180 acres. Established 40 years ago in 1986, the park is notable for its groves of ancient bristlecone pines, Lehman Caves, and Wheeler Peak Glacier.
+
+Why: The park and the adjacent Highland Ridge Wilderness provide contiguous wildlife habitat and protection to 227.8 square miles of eastern Nevada's basin lands.
+
 ## Big Bend of the Colorado State Recreation Area (`nvbigbendofthecolo`)
 
 Problems: Established in 1991
@@ -931,4 +951,24 @@ Judge: The source text states the land was transferred in 1991, but the park did
 Story: Big Bend of the Colorado State Recreation Area is a 2,100-acre public recreation area located in Laughlin, an unincorporated township in Clark County, Nevada. Established in 1991, the park sits on the west bank of the Colorado River and features two miles of shoreline and riparian areas, with the majority of its land consisting of canyons and washes.
 
 Why: The public recreation area provides habitat along the Lower Colorado River Valley, supporting two miles of shoreline and riparian areas alongside its canyons and washes.
+
+## Whitewater Park At Rock (`nvwhitewaterparkat`)
+
+Problems: preyed upon by both bobcats and coyotes
+
+Judge: The text includes graphic descriptions of predation which are generally considered unsuitable for a children-friendly nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Whitewater Park At Rock is located in Nevada, USA. Animals such as the bobcat and coyote live there, alongside mule deer, Canada geese, and house sparrows.
+
+Why: The park provides a habitat for various species, including the mule deer, which is preyed upon by both bobcats and coyotes.
+
+## Harriman State Park (`nyharriman`)
+
+Problems: The text claims the park is the state's second largest state park, but the source text does not provide this information.
+
+Judge: The claim about the park's size ranking is not supported by the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Harriman State Park is a 48,556-acre state park in the U.S. state of New York, located in Rockland and Orange counties 30 miles north of New York City. It is the state's second largest state park and features 31 lakes, multiple streams, a public camping area, and great vistas.
+
+Why: The park lies within the Northeastern coastal forests ecoregion and its over 200 miles of trails are a haven for hikers.
 

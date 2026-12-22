@@ -1,0 +1,21 @@
+{
+ "story": "Channel Islands National Park consists of five of the eight Channel Islands off the coast of California. Five of the islands were made into the national park on March 5, 1980. The park covers 249,561 acres, of which 79,019 acres are federal land.",
+ "matters": "The purpose of Channel Islands National Park is to protect and connect the public to the nationally significant natural, scenic, wildlife, marine, ecological, historical, archeological, cultural, and scientific values of the Channel Islands in the state of California.",
+ "id": "npchannelislands",
+ "name": "Channel Islands National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 7182,
+  "candidatesTokenCount": 130,
+  "totalTokenCount": 7312,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7182
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T02:26:01+00:00"
+}

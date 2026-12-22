@@ -1,0 +1,21 @@
+{
+ "story": "Big Ridge State Park is a state park in Union County, Tennessee, in the southeastern United States, covering 3,687 acres on the southern shore of the Norris Reservoir. Most of the park is coated in a second-growth southern hardwood forest. Wildlife species include white-tail deer, beaver, heron, and wood duck.",
+ "matters": "Migrating bald eagles and golden eagles are occasionally spotted in winter. The park is located in the Appalachian Ridge-and-Valley range.",
+ "id": "tnbigridge",
+ "name": "Big Ridge State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3294,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 3400,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3294
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T02:32:35+00:00"
+}

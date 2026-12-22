@@ -1,5 +1,17 @@
 # REVIEW-12.md
 
+## John Pennekamp Coral Reef State Park (`fljohnpennekampcor`)
+
+**Story** (50 words): John Pennekamp Coral Reef State Park is located on Key Largo in Florida and was the first underwater park in the United States. It opened in 1963 and includes around 70 square nautical miles of adjacent Atlantic Ocean waters. The primary attractions are the coral reefs and associated marine life.
+
+**Why it matters** (29 words): The Florida Keys are among the only living coral reef formations in the continental United States. The park helps protect these reefs from damage and preserves their marine life.
+
+## Jonathan Dickinson State Park (`fljonathandickinso`)
+
+**Story** (39 words): Jonathan Dickinson State Park is located in Martin County, Florida, between Hobe Sound and Tequesta. The park opened as a state park in 1950 and includes natural habitats such as sand pine scrub, pine flatwoods, mangroves, and river swamps.
+
+**Why it matters** (33 words): The park is home to many significant and endangered species, including barking tree frogs, pine woods tree frogs, and Florida scrub jays. Its wetlands have more species of amphibians than the Everglades do.
+
 ## Lake Kissimmee State Park (`fllakekissimmee`)
 
 **Story** (60 words): Lake Kissimmee State Park covers a 5,930-acre Florida State Park located north of State Road 60, fifteen miles east of Lake Wales. It contains floodplain, forest, prairie, hammock, flatwoods and Lakes Kissimmee, Tiger, and Rosalie. The park is home to two hundred species of birds and fifty species of plants and animals that are threatened, of special concern, or endangered.
@@ -77,16 +89,4 @@
 **Story** (44 words): F.D. Roosevelt State Park is Georgia's largest state park, covering 9,049 acres along the Pine Mountain Range near Warm Springs. Named after former U.S. President Franklin Delano Roosevelt, the park features the Pine Mountain Trail and historic structures built by the Civilian Conservation Corps.
 
 **Why it matters** (27 words): The park protects the Pine Mountain Ridge, which is Georgia's southernmost mountainous area and a feature of the Piedmont Plateau, providing habitats for hardwood and pine forests.
-
-## Fort Mountain State Park (`gafortmountain`)
-
-**Story** (47 words): Fort Mountain State Park is a forest in Georgia, USA, that covers 3,712 acres and was founded in 1938. It is named for an ancient 885-foot-long rock wall located on the peak. The park features a mixture of hardwood and pine forests, waterfalls, and a mountain lake.
-
-**Why it matters** (36 words): Situated in the Chattahoochee National Forest, the park provides a protected habitat for diverse wildlife such as black bears and white-tailed deer. Its forests and trails support a local decomposer community, plants, and various animal species.
-
-## Fort Yargo State Park (`gafortyargo`)
-
-**Story** (36 words): Fort Yargo State Park is an 1,816-acre U.S. state park located in Winder, Georgia, situated between Athens and Atlanta. The park features a 260-acre lake with a public beach and a log fort built in 1793.
-
-**Why it matters** (20 words): The park hosts Camp Will-A-Way, an accessible camp designed for individuals with developmental disabilities, in partnership with Camp Twin Lakes.
 

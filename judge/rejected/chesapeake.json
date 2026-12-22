@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the bay is a nursery for \"sharks\" without specifying that these are specific species, and the source text notes that while some sharks visit, the bay is primarily a nursery for juvenile menhaden."
+ ],
+ "reason": "The claim about the bay being a nursery for sharks is misleading as it implies a general nursery function for sharks, whereas the source text highlights the bay specifically as a nursery for juvenile menhaden and only mentions that some shark species visit or are residents.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Chesapeake Bay is the largest estuary in the United States, located in the Mid-Atlantic region. It is approximately 200 miles long and is home to over 300 species of fish, as well as numerous shellfish and crab species like the blue crab and Atlantic menhaden.",
+ "matters": "The Chesapeake Bay is a very important feature for the ecology and economy of Maryland and Virginia, and it serves as a popular nursery for juvenile menhaden and sharks along the east coast.",
+ "id": "chesapeake",
+ "name": "Chesapeake Bay",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7240,
+  "candidatesTokenCount": 124,
+  "totalTokenCount": 7364,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7240
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T02:33:37+00:00",
+ "rejected": "The text claims the bay is a nursery for \"sharks\" without specifying that these are specific species, and the source text notes that while some sharks visit, the bay is primarily a nursery for juvenile menhaden."
+}

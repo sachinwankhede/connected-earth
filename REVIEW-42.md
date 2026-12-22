@@ -1,5 +1,17 @@
 # REVIEW-42.md
 
+## Heron Lake State Park (`nmheronlake`)
+
+**Story** (41 words): Heron Lake State Park is located on the southern shore of Heron Lake in New Mexico, USA. A hiking trail crosses the Rio Chama Gorge via a pedestrian suspension bridge and runs to the grounds of El Vado Lake State Park.
+
+**Why it matters** (31 words): The park is located near a reservoir that is part of the San Juan–Chama Project, connecting the San Juan River in Colorado to the Rio Chama and the Rio Grande watershed.
+
+## Leasburg Dam State Park (`nmleasburgdam`)
+
+**Story** (51 words): Leasburg Dam State Park is a state park of New Mexico, United States, located on the Rio Grande north of Las Cruces. The dam was completed in 1908 to divert water into canals for nearby farms in the Mesilla Valley. It provides opportunities for camping, hiking, picnicking, swimming, and wildlife viewing.
+
+**Why it matters** (25 words): Early settlers used the area as a passage to El Camino Real and the Jornada del Muerto. Nearby is the historic Fort Selden State Monument.
+
 ## Lincoln National Forest (`nmlincolnnationalf`)
 
 **Story** (45 words): Lincoln National Forest is located in southern New Mexico, covering 1.1 million acres. Established in 1902 as the Lincoln Forest Reserve, it contains three major mountain ranges: Sacramento, Guadalupe, and Capitan. The area includes environments ranging from desert to heavily forested mountains and sub-alpine grasslands.
@@ -48,45 +60,33 @@
 
 **Why it matters** (27 words): The park offers hiking trails with historical markers and camping and picnicking sites. Visitors on the lookout trails of Villanueva State Park can view the Pecos River.
 
-## Big Bend of the Colorado State Recreation Area (`nvbigbendofthecolo`)
+## Biscayne National Park (`npbiscayne`)
 
-**Story** (58 words): Big Bend of the Colorado State Recreation Area is a 2,100-acre public recreation area located in Laughlin, an unincorporated township in Clark County, Nevada. Established in 1991, the park sits on the west bank of the Colorado River and features two miles of shoreline and riparian areas, with the majority of its land consisting of canyons and washes.
+**Story** (37 words): Biscayne National Park is located south of Miami, Florida, in Miami-Dade County. The national park covers 172,971 acres, of which 9,075 acres are on land. It preserves Biscayne Bay and its offshore barrier reefs, including Elliott Key.
 
-**Why it matters** (25 words): The public recreation area provides habitat along the Lower Colorado River Valley, supporting two miles of shoreline and riparian areas alongside its canyons and washes.
+**Why it matters** (25 words): As an extension of the Everglades ecosystem, the park protects four distinct ecosystems, including mangrove forests, shallow bay waters, coral limestone keys, and offshore reefs.
 
-## Cathedral Gorge State Park (`nvcathedralgorge`)
+## Channel Islands National Park (`npchannelislands`)
 
-**Story** (33 words): Cathedral Gorge State Park is located in Lincoln County, Nevada, covering almost 1,800 acres. It features a dramatic landscape of eroded soft bentonite clay and narrow slot canyons formed from an ancient lakebed.
+**Story** (43 words): Channel Islands National Park consists of five of the eight Channel Islands off the coast of California. Five of the islands were made into the national park on March 5, 1980. The park covers 249,561 acres, of which 79,019 acres are federal land.
 
-**Why it matters** (26 words): The site includes diverse soil types away from the clay that allow various plant associations to grow, holding fragile sand dunes firm with wildflowers and grasses.
+**Why it matters** (38 words): The purpose of Channel Islands National Park is to protect and connect the public to the nationally significant natural, scenic, wildlife, marine, ecological, historical, archeological, cultural, and scientific values of the Channel Islands in the state of California.
 
-## Cave Lake State Park (`nvcavelake`)
+## Crater Lake National Park (`npcraterlake`)
 
-**Story** (33 words): Cave Lake State Park is a public recreation area occupying more than 4,000 acres in White Pine County, Nevada. It features a 32-acre reservoir created by the Cave Creek Dam constructed in 1932.
+**Story** (44 words): Crater Lake National Park is located in southern Oregon. Established in 1902, it is the fifth-oldest national park in the United States and the only national park in Oregon. The park protects the caldera of Crater Lake, which was formed around 7,700 years ago.
 
-**Why it matters** (17 words): The state park is located in the Schell Creek Range and is adjacent to Humboldt National Forest.
+**Why it matters** (29 words): The park forever preserves Crater Lake, scenic landscapes, volcanic features, and a unique ecological and cultural heritage. It shelters native species and habitats characteristic of the high-elevation Cascade Range.
 
-## Echo Canyon State Park (`nvechocanyon`)
+## Denali National Park and Preserve (`npdenali`)
 
-**Story** (31 words): Echo Canyon State Park is located in Nevada, United States, and surrounds the seventy-acre Echo Canyon Reservoir. The park was established after the building in 1969-1970 of the Echo Canyon Dam.
+**Story** (44 words): Denali National Park and Preserve is a United States national park and preserve located in Interior Alaska, centered on Denali, the highest mountain in North America. The park and contiguous preserve encompass 6,045,153 acres. Its landscape features forest, tundra, glaciers, snow, and bare rock.
 
-**Why it matters** (20 words): It is a historical site along the Mormon trail and surrounds the Echo Canyon Reservoir in the Meadow Valley Wash.
+**Why it matters** (24 words): The park provides a natural home and habitat for diverse wildlife including caribou, moose, Dall sheep, Arctic ground squirrels, snowshoe hares, and Canada lynx.
 
-## Spring Mountain Ranch State Park (`nvspringmountainra`)
+## Grand Canyon National Park (`npgrandcanyon`)
 
-**Story** (47 words): Spring Mountain Ranch State Park is a public recreation area located within the Red Rock Canyon National Conservation Area in Nevada's Cottonwood Valley. The state park preserves the historic Sandstone Ranch, which was entered into the National Register of Historic Places as a historic district in 1976.
+**Story** (43 words): Grand Canyon National Park is located in northwestern Arizona, USA, and covers 4,926.08 square kilometers. The park's central feature is the Grand Canyon, a gorge of the Colorado River, and it is home to animals like the Kaibab squirrel and the California condor.
 
-**Why it matters** (25 words): Because of the higher elevation, the ranch offers a diverse opportunity for plant study, representing four plant communities: Desert Scrub, Black brush, Pinon-Juniper, and Riparian.
-
-## Spring Valley State Park (`nvspringvalley`)
-
-**Story** (33 words): Spring Valley State Park is a public recreation area in eastern Nevada near the border with the state of Utah. Designated a state park in 1969, it adjoins the 65-acre Eagle Valley Reservoir.
-
-**Why it matters** (22 words): The Eagle Valley Reservoir was created for agricultural usage after the Eagle Valley Dam was built on Meadow Valley Wash in 1965.
-
-## Walker Lake State Recreation Area (`nvwalkerlake`)
-
-**Story** (58 words): Walker Lake State Recreation Area was a recreation area of Nevada, United States, located on the south west shore of Walker Lake. The area was previously protected as a Nevada State Park featuring a boat launch and picnic tables. Currently, the Bureau of Land Management manages three campgrounds along the western shore as the Walker Lake Recreation Area.
-
-**Why it matters** (21 words): It is situated within the Great Basin, and located north of the town of Hawthorne, on U.S. Route 95 in Nevada.
+**Why it matters** (19 words): The park was an early success of the conservation movement and is designated as a UNESCO World Heritage Site.
 

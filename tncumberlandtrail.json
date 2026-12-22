@@ -1,0 +1,21 @@
+{
+ "story": "Cumberland Trail went through Cumberland Gap and is now part of the Justin P. Wilson Cumberland Trail State Park in Tennessee, USA.",
+ "matters": "Cumberland Road is also called Cumberland Trail and is now part of the National Road.",
+ "id": "tncumberlandtrail",
+ "name": "Cumberland Trail",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1523,
+  "candidatesTokenCount": 59,
+  "totalTokenCount": 1582,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1523
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T02:33:21+00:00"
+}

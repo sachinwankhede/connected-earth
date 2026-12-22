@@ -1,5 +1,17 @@
 # REVIEW-21.md
 
+## Meade State Park (`ksmeade`)
+
+**Story** (44 words): Meade State Park is a state park located southwest of the city of Meade in Meade County, Kansas, United States. The park features an 80-acre lake that contains bluegill, channel cat, and largemouth bass, alongside a 440-acre campsite and wildlife area with hiking trails.
+
+**Why it matters** (24 words): The lake allows year-round fishing, and the wildlife area provides a habitat for various recorded species including the mourning dove, deermouse, and American robin.
+
+## Perry State Park (`ksperry`)
+
+**Story** (35 words): Perry State Park is a state park located in Jefferson County, near Ozawkie, Kansas, United States. Authorized by the state legislature in 1967, it features camping, a beach, hiking, and a fishing and boating area.
+
+**Why it matters** (32 words): The park is located 20 miles northeast of Topeka and was brought to fruition in 1968 through an agreement between the Kansas Parks and Resources and the U.S. Army Corps of Engineers.
+
 ## Pomona State Park (`kspomona`)
 
 **Story** (36 words): Pomona State Park is located on the south shore of Pomona Lake in Osage County, Kansas, United States. Previously called Vassar State Park, it offers facilities for swimming, hiking, and picnicking across a dozen different campgrounds.
@@ -77,16 +89,4 @@
 **Story** (41 words): Kentucky Dam Village State Resort Park is a public recreation area located on the northern shore of Kentucky Lake in Marshall County, Kentucky, United States. The state park features a convention center, 18-hole golf course, and lighted runway for light aircraft.
 
 **Why it matters** (22 words): The park provides a public recreation area featuring a convention center, an 18-hole golf course, and a lighted runway for light aircraft.
-
-## Lake Barkley State Resort Park (`kylakebarkleystate`)
-
-**Story** (30 words): Lake Barkley State Resort Park is a public recreation area on the eastern shore of Lake Barkley in Trigg County, Kentucky, United States. It sits five miles west of Cadiz.
-
-**Why it matters** (24 words): The state park is one of three Kentucky parks near Land Between the Lakes, which is an isthmus between Kentucky Lake and Lake Barkley.
-
-## Natural Bridge State Resort Park (`kynaturalbridgesta`)
-
-**Story** (40 words): Natural Bridge State Resort Park is a public recreation area located in Kentucky, USA, featuring a natural sandstone arch spanning 78 feet. Founded in 1895, the approximately 2,300-acre state park includes unique rock formations and over 20 miles of trails.
-
-**Why it matters** (38 words): In 1981, land within the state park was dedicated into the nature preserves system to protect ecological communities and rare species habitat, including providing a home where the first federally endangered Virginia big-eared bats in Kentucky were recorded.
 

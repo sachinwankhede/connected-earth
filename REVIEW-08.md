@@ -1,5 +1,11 @@
 # REVIEW-08.md
 
+## Mueller State Park (`comueller`)
+
+**Story** (28 words): Mueller State Park is a forest located in Colorado, USA, encompassing 5,112 acres of land outside Divide, west of Colorado Springs. The park offers 55 miles of trails.
+
+**Why it matters** (19 words): Mueller is a diverse home to a variety of animals including elk, black bear, eagles, hawks, and bighorn sheep.
+
 ## Navajo State Park (`conavajo`)
 
 **Story** (44 words): Navajo State Park is a state park of Colorado, USA, on the north shore of Navajo Lake. Its area is 15,000 acres, and it has 150 miles of shoreline in two states. The park features pinyon-juniper woodland, sagebrush shrubland and western slope grassland communities.
@@ -83,10 +89,4 @@
 **Story** (33 words): Burr Pond State Park is a forest and public recreation area covering 438 acres in the town of Torrington, Connecticut. It surrounds Burr Pond, an 85-acre man-made body of water created in 1851.
 
 **Why it matters** (21 words): The park is adjacent to Paugnut State Forest. A trail across Paugnut State Forest connects the park with Sunnybrook State Park.
-
-## Devil's Hopyard State Park (`ctdevilshopyard`)
-
-**Story** (51 words): Devil's Hopyard State Park is a 1,000-acre public recreation area located in the town of East Haddam, Connecticut, at the Eightmile River's Chapman Falls. The park features Chapman Falls dropping more than 60 feet over a series of steps in a Scotland schist stone formation, and includes the Vista Point cliff.
-
-**Why it matters** (29 words): The park is located at the Eightmile River's Chapman Falls and includes a forest habitat. It was acquired by the state for use as a state park in 1919.
 

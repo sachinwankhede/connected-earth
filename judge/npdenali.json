@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, supported by the source material, and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Denali National Park and Preserve is a United States national park and preserve located in Interior Alaska, centered on Denali, the highest mountain in North America. The park and contiguous preserve encompass 6,045,153 acres. Its landscape features forest, tundra, glaciers, snow, and bare rock.",
+ "matters": "The park provides a natural home and habitat for diverse wildlife including caribou, moose, Dall sheep, Arctic ground squirrels, snowshoe hares, and Canada lynx.",
+ "id": "npdenali",
+ "name": "Denali National Park and Preserve",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7654,
+  "candidatesTokenCount": 44,
+  "totalTokenCount": 7698,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7654
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T02:35:00+00:00"
+}

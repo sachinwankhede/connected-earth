@@ -1,5 +1,17 @@
 # REVIEW-23.md
 
+## Lake Fausse Pointe State Park (`lalakefaussepointe`)
+
+**Story** (53 words): Lake Fausse Pointe State Park is located in Iberia Parish, Louisiana and St. Martin Parish, Louisiana, USA. The park is 6,000 acres in size and was once the home of the Chitimacha Indians. It is home to a number of wild animal species, including whitetail deer, raccoons, black bears, armadillos, alligators, and bobcats.
+
+**Why it matters** (26 words): The park is located adjacent to the Atchafalaya Basin and features an interpretive center providing information specific to the plants and animals found in the park.
+
+## New Lake D'arbonne State Park (`lanewlakedarbonne`)
+
+**Story** (32 words): New Lake D'arbonne State Park is located in Louisiana, USA. Species recorded near the location include americanholly, whiteoak, fragrantsumac, poisonivy, americanbeauty, yellowpassionf, tuftedtitmouse, carolinachicka, northerncardin, coypu, easterngraysqu, americancrow, pinewarbler, carolinawren, and raccoon.
+
+**Why it matters** (16 words): The location supports a variety of species along with sunlight, rainfall, soil, and a decomposer community.
+
 ## North Toledo Bend State Park (`lanorthtoledobend`)
 
 **Story** (38 words): North Toledo Bend State Park is over 900 acres in size and located in Louisiana, USA, west of the town of Zwolle. It is one of two Louisiana State Parks located on the shores of Toledo Bend Reservoir.
@@ -77,16 +89,4 @@
 **Story** (33 words): Callahan State Park is a public recreation area covering 958 acres mostly in Framingham and Marlborough, Massachusetts. The park opened in 1970 and is home to a wide variety of trees and wildlife.
 
 **Why it matters** (23 words): The Bay Circuit Trail crosses through the park, which has 7 miles of trails for hiking, mountain biking, cross-country skiing, and horseback riding.
-
-## Charles River Reservation (`macharlesriverrese`)
-
-**Story** (43 words): Charles River Reservation is a 17-mile-long urban preserve and public recreation area located along the banks of the Charles River in Boston, Cambridge, Watertown, and Newton, Massachusetts. The reservation features the Charles River Dam, the Charles River Basin, and John F. Kennedy Park.
-
-**Why it matters** (35 words): The Charles River Basin is a wildlife habitat for hundreds of animal and plant species that play a role in the ecology of the region. The middle basin forms a critical oasis for migrating birds.
-
-## Cochituate State Park (`macochituate`)
-
-**Story** (33 words): Cochituate State Park is a Massachusetts day-use state park located on Lake Cochituate in the town of Natick. The park encompasses three sections of Lake Cochituate called the North, Middle and South lakes.
-
-**Why it matters** (18 words): The park offers activities and amenities such as motor boating, sailing, canoeing, kayaking, windsurfing, fishing, picnicking, and swimming.
 

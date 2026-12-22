@@ -1,5 +1,17 @@
 # REVIEW-15.md
 
+## Polihale State Park (`hipolihale`)
+
+**Story** (39 words): Polihale State Park is a remote wild beach on the western side of the Hawaiian island of Kauaʻi. It is the most western publicly accessible area in Hawaii. A sea lettuce called pahapaha grows in the waters near Polihale.
+
+**Why it matters** (24 words): A wreath made from pahapaha from Polihale can fade and dry out, but when soaked in water, it will revive to its original freshness.
+
+## Sacred Falls State Park (`hisacredfalls`)
+
+**Story** (34 words): Sacred Falls State Park is located in Hauʻula on the North Shore of the Hawaiian island of Oʻahu. Traditionally named Kaliuwaʻa, the closed state park encompasses Kaluanui gulch and the waterfalls at its end.
+
+**Why it matters** (29 words): The park is associated with much Hawaiian lore, including the story of the demigod Kamapuaʻa. The steep and narrow canyon environment and weathered volcanic rock create long-term landslide hazards.
+
 ## Sand Island State Recreation Area (`hisandisland`)
 
 **Story** (30 words): Sand Island State Recreation Area is a small island located in Honolulu, Hawaii, USA. The land area of the island is 203.78 ha, lying at the entrance to Honolulu Harbor.
@@ -77,16 +89,4 @@
 **Story** (40 words): Lake Ahquabi State Park is located in Warren County, Iowa, United States, and features a 115-acre reservoir. Ahquabi means resting place in the Fox language. The park is six miles south of Indianola and 22 miles south of Des Moines.
 
 **Why it matters** (22 words): The park includes a surrounding watershed and buffer wetlands that help improve water quality by reducing sediments and nutrients reaching the lake.
-
-## Lake Darling State Park (`ialakedarling`)
-
-**Story** (40 words): Lake Darling State Park is located in Washington County, Iowa, United States. The park covers 1,417 acres, and the lake is 302 acres in size. It was dedicated on September 17, 1950, and is named after Jay Norwood Ding Darling.
-
-**Why it matters** (30 words): The park is located on Honey Creek, which is a minor tributary of the Skunk River. It is home to a variety of fish and several plant and animal species.
-
-## Lake Macbride State Park (`ialakemacbride`)
-
-**Story** (40 words): Lake Macbride State Park covers 2,180 acres in Johnson County, Iowa, USA, near the city of Solon. The park is centered on Lake Macbride and features 7 miles of hiking and multi-use trails that travel through forests and restored prairie.
-
-**Why it matters** (24 words): The park is a popular fishing site where the rare spotted bass can be found in the lake, alongside muskellunge, walleye, and channel catfish.
 

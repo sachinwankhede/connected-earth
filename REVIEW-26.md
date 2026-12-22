@@ -1,5 +1,17 @@
 # REVIEW-26.md
 
+## South Mountain State Park (`mdsouthmountain`)
+
+**Story** (39 words): South Mountain State Park is a Maryland state park that runs for nearly the entire length of South Mountain through Washington and Frederick counties in Maryland. Maryland's 40-mile section of the Appalachian Trail traverses the length of the park.
+
+**Why it matters** (39 words): The park is contiguous with several other national, state and local parks on the mountain, including the Chesapeake and Ohio Canal National Historical Park, Gathland State Park, Washington Monument State Park, Greenbrier State Park and Pen Mar County Park.
+
+## South Mountain State Park (`mdsouthmountainsb`)
+
+**Story** (34 words): South Mountain State Park runs for nearly the entire length of South Mountain through Washington and Frederick counties in Maryland, USA. A forty-mile section of the Appalachian Trail traverses the length of the park.
+
+**Why it matters** (39 words): The park is contiguous with several other national, state and local parks on the mountain, including the Chesapeake and Ohio Canal National Historical Park, Gathland State Park, Washington Monument State Park, Greenbrier State Park and Pen Mar County Park.
+
 ## St. Mary's River State Park (`mdstmarysriversp`)
 
 **Story** (37 words): St. Mary's River State Park is a Maryland state park located in St. Mary's County, Maryland. The park consists of two sites, including a 250-acre St. Mary's Lake and a second 2,200-acre site that is largely undeveloped.
@@ -77,16 +89,4 @@
 **Story** (31 words): Lily Bay State Park occupies 924 acres in Maine, USA, on the shores of Moosehead Lake. Established in 1961, the state park was named for the wild lilies near its shores.
 
 **Why it matters** (15 words): The park is located on Moosehead Lake, which is the largest lake in New England.
-
-## Mount Blue State Park (`memountblue`)
-
-**Story** (48 words): Mount Blue State Park covers 7,489 acres in Maine, USA. The public recreation area includes acreage on the west shore of Webb Lake as well as Mount Blue and other peaks. The park is home to mammalian species including moose, squirrels, white-tailed deer, foxes, black bears and coyotes.
-
-**Why it matters** (25 words): The park is connected by road with the 10,555-acre Tumbledown Public Lands, and both are managed by the Maine Department of Agriculture, Conservation and Forestry.
-
-## Mount Kineo State Park (`memountkineo`)
-
-**Story** (22 words): Mount Kineo State Park is located in Maine, USA. Animals such as the americanbeaver, Moose, and Peregrine Falcon live within the park.
-
-**Why it matters** (16 words): The park provides a habitat for various recorded species including the americanbeaver, Moose, and Peregrine Falcon.
 

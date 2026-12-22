@@ -1,5 +1,17 @@
 # REVIEW-17.md
 
+## Castle Rocks State Park (`idcastlerocks`)
+
+**Story** (51 words): Castle Rocks State Park is a public recreation area encompassing 1,692 acres in Cassia County, Idaho, United States. It is located in Big Cove at the base of Cache Peak in the Albion Mountains. The park is home to moose, cougar, coyote, mule deer, sage grouse, pinyon jay, and Virginia's warbler.
+
+**Why it matters** (24 words): It is next to the Albion Division of Sawtooth National Forest and about 1.5 miles from the border of City of Rocks National Reserve.
+
+## Dworshak State Park (`iddworshak`)
+
+**Story** (38 words): Dworshak State Park is a public recreation area covering 850 acres along the western shore of Dworshak Reservoir in Idaho, United States. The park comprises three units and provides opportunities for boating, fishing, camping, swimming, water-skiing, and hiking.
+
+**Why it matters** (17 words): Animals that inhabit this state park include deer, kokanee, osprey, black crappie, bass, trout, and bald eagles.
+
 ## Eagle Island State Park (`ideagleisland`)
 
 **Story** (30 words): Eagle Island State Park is a public recreation area located in Idaho, USA. It covers 545 acres and is bordered by the north and south channels of the Boise River.
@@ -77,16 +89,4 @@
 **Story** (31 words): Ponderosa State Park is a public recreation area occupying a peninsula in Payette Lake in Idaho, United States. The park covers 1,515 acres and includes a second unit called North Beach.
 
 **Why it matters** (20 words): The park provides a home for wildlife watching and is also the location of the University of Idaho Field Campus.
-
-## Priest Lake State Park (`idpriestlake`)
-
-**Story** (48 words): Priest Lake State Park is a public recreation area in Bonner County, Idaho, United States. It covers 755 acres in the Selkirk Mountains about 30 miles from the Canada–United States border. The state park consists of three units near the southern, eastern and northern shores of Priest Lake.
-
-**Why it matters** (21 words): The park provides a public recreation area consisting of three units near the southern, eastern and northern shores of Priest Lake.
-
-## Round Lake State Park (`idroundlake`)
-
-**Story** (37 words): Round Lake State Park covers 142 acres in Idaho, USA, surrounding a 55-acre lake formed from glacial activity in the Pleistocene. The park is home to black bear, moose, grizzly bear, waterfowl, beaver, various songbirds, and deer.
-
-**Why it matters** (20 words): This state park provides a home for wildlife such as black bear, moose, grizzly bear, waterfowl, beaver, songbirds, and deer.
 

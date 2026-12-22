@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source file and use language appropriate for a general audience.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Zion National Park is a national park of the United States located in southwestern Utah near the town of Springdale. A prominent feature of the 229-square-mile park is Zion Canyon, which is 15 miles long and up to 2,640 ft deep. The canyon walls are reddish and tan-colored Navajo Sandstone eroded by the North Fork of the Virgin River.",
+ "matters": "The purpose of Zion National Park is to preserve the dramatic geology including Zion Canyon and a labyrinth of deep and brilliantly colored Navajo sandstone canyons formed by extraordinary processes of erosion at the margin of the Colorado Plateau.",
+ "id": "npzion",
+ "name": "Zion National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7369,
+  "candidatesTokenCount": 44,
+  "totalTokenCount": 7413,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7369
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T02:37:23+00:00"
+}

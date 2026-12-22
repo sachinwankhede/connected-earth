@@ -1,5 +1,17 @@
 # REVIEW-25.md
 
+## Stony Brook Reservation (`mastonybrookreserv`)
+
+**Story** (41 words): Stony Brook Reservation is a woodland park in Boston and Dedham, Massachusetts. Established in 1894, it is part of the state park system of Massachusetts and contains the headwaters of Stony Brook. Park elevations range from Mother Brook to Bellevue Hill.
+
+**Why it matters** (27 words): The park is a unit of the Metropolitan Park System of Greater Boston and was one of the five original reservations created by the Metropolitan Park Commission.
+
+## Taconic Trail State Park (`mataconictrail`)
+
+**Story** (26 words): Taconic Trail State Park is located in Massachusetts, USA. It is home to many species such as the American black bear, Red Spruce, and Eastern hemlock.
+
+**Why it matters** (22 words): The park provides a natural habitat recorded in the region for wildlife like the white-footed mouse, Eastern chipmunk, and various bird species.
+
 ## Wachusett Mountain State Reservation (`mawachusettmountai`)
 
 **Story** (28 words): Wachusett Mountain State Reservation is a protected area encompassing 3,000 acres around the summit of Mount Wachusett in Massachusetts. Views from the top include Mount Monadnock and Boston.
@@ -77,16 +89,4 @@
 **Story** (35 words): Rosaryville State Park is a Maryland state park with historical features located in Rosaryville, Prince George's County, Maryland. The park includes the restored Mount Airy Mansion and offers hiking, biking, and equestrian trails for day-use.
 
 **Why it matters** (24 words): The State of Maryland purchased Mt. Airy in 1973 to add it to Rosaryville State Park, which was established on the site in 1976.
-
-## South Mountain State Park (`mdsouthmountain`)
-
-**Story** (39 words): South Mountain State Park is a Maryland state park that runs for nearly the entire length of South Mountain through Washington and Frederick counties in Maryland. Maryland's 40-mile section of the Appalachian Trail traverses the length of the park.
-
-**Why it matters** (39 words): The park is contiguous with several other national, state and local parks on the mountain, including the Chesapeake and Ohio Canal National Historical Park, Gathland State Park, Washington Monument State Park, Greenbrier State Park and Pen Mar County Park.
-
-## South Mountain State Park (`mdsouthmountainsb`)
-
-**Story** (34 words): South Mountain State Park runs for nearly the entire length of South Mountain through Washington and Frederick counties in Maryland, USA. A forty-mile section of the Appalachian Trail traverses the length of the park.
-
-**Why it matters** (39 words): The park is contiguous with several other national, state and local parks on the mountain, including the Chesapeake and Ohio Canal National Historical Park, Gathland State Park, Washington Monument State Park, Greenbrier State Park and Pen Mar County Park.
 

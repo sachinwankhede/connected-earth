@@ -1,5 +1,17 @@
 # REVIEW-14.md
 
+## Tallulah Gorge State Park (`gatallulahgorge`)
+
+**Story** (44 words): Tallulah Gorge State Park is a 2,689-acre state park located in Georgia, USA, along the county line between Rabun and Habersham Counties. The park surrounds Tallulah Gorge, a 1,000-foot deep gorge formed by the Tallulah River, featuring six waterfalls known as the Tallulah Falls.
+
+**Why it matters** (22 words): The park surrounds Tallulah Gorge, which is formed by the action of the Tallulah River running along the floor of the gorge.
+
+## Unicoi State Park (`gaunicoi`)
+
+**Story** (43 words): Unicoi State Park is a 1,050-acre forest established in 1954 in Georgia, USA, located in the northeastern portion of the state. Its centerpiece is Unicoi Lake on Smith Creek, and the park is especially popular in October when the autumn leaves change colors.
+
+**Why it matters** (25 words): The park provides a habitat for various animals such as the black bear, white-tailed deer, and gray fox, while offering access to Anna Ruby Falls.
+
 ## Watson Mill Bridge State Park (`gawatsonmillbridge`)
 
 **Story** (41 words): Watson Mill Bridge State Park is a forest park located in Georgia, USA, near Comer and Carlton on the South Fork of the Broad River. It covers 1,018 acres and features the longest original-site covered bridge in Georgia, built in 1885.
@@ -77,16 +89,4 @@
 **Story** (49 words): Palaau State Park is the sole state park on the Hawaiian island of Molokai, located in Hawaii, USA. It offers a panoramic view of the Kalaupapa settlement and its historical leper colony. Amenities include campsites, a picnic shelter, and a hiking trail leading to a distinctive phallic rock formation.
 
 **Why it matters** (25 words): The forest park is a habitat for various recorded species, including the Koa tree and native Ohelo, as well as several bird and insect species.
-
-## Polihale State Park (`hipolihale`)
-
-**Story** (39 words): Polihale State Park is a remote wild beach on the western side of the Hawaiian island of Kauaʻi. It is the most western publicly accessible area in Hawaii. A sea lettuce called pahapaha grows in the waters near Polihale.
-
-**Why it matters** (24 words): A wreath made from pahapaha from Polihale can fade and dry out, but when soaked in water, it will revive to its original freshness.
-
-## Sacred Falls State Park (`hisacredfalls`)
-
-**Story** (34 words): Sacred Falls State Park is located in Hauʻula on the North Shore of the Hawaiian island of Oʻahu. Traditionally named Kaliuwaʻa, the closed state park encompasses Kaluanui gulch and the waterfalls at its end.
-
-**Why it matters** (29 words): The park is associated with much Hawaiian lore, including the story of the demigod Kamapuaʻa. The steep and narrow canyon environment and weathered volcanic rock create long-term landslide hazards.
 

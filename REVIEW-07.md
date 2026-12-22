@@ -24,6 +24,12 @@
 
 **Why it matters** (25 words): Natural Bridges State Marine Reserve is a marine protected area along the coast of the park that helps conserve ocean tidal-zone wildlife and marine ecosystems.
 
+## Chesapeake Bay (`chesapeake`)
+
+**Story** (46 words): The Chesapeake Bay is the largest estuary in the United States, located in the Mid-Atlantic region. It is approximately 200 miles long and is home to over 300 species of fish, as well as numerous shellfish and crab species like the blue crab and Atlantic menhaden.
+
+**Why it matters** (33 words): The Chesapeake Bay is a very important feature for the ecology and economy of Maryland and Virginia, and it serves as a popular nursery for juvenile menhaden and sharks along the east coast.
+
 ## Barr Lake State Park (`cobarrlake`)
 
 **Story** (30 words): Barr Lake State Park covers 2,715 acres in Colorado, USA, and was established in 1977. Numerous bald eagles spend the winter at the park and one pair nests every year.
@@ -83,10 +89,4 @@
 **Story** (30 words): Lory State Park is a forest located west of the city of Fort Collins, Colorado, and west of Horsetooth Reservoir. It features mountain biking, hiking, horseback riding, and rock climbing.
 
 **Why it matters** (18 words): The park provides a natural habitat for species such as the mule deer, black bear, and abert's squirrel.
-
-## Mueller State Park (`comueller`)
-
-**Story** (28 words): Mueller State Park is a forest located in Colorado, USA, encompassing 5,112 acres of land outside Divide, west of Colorado Springs. The park offers 55 miles of trails.
-
-**Why it matters** (19 words): Mueller is a diverse home to a variety of animals including elk, black bear, eagles, hawks, and bighorn sheep.
 

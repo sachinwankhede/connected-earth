@@ -1,0 +1,21 @@
+{
+ "story": "Chickasaw State Park is a state park located in Chester County, Tennessee, in the Southeastern United States. The park consists of 1,280 acres amidst a 14,384 acres state forest and includes Lake Placid, Lake Lajoie, and some of West Tennessee's highest areas.",
+ "matters": "The park was named for the Chickasaw Indians who once inhabited West Tennessee and Northern Mississippi.",
+ "id": "tnchickasaw",
+ "name": "Chickasaw State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 5381,
+  "candidatesTokenCount": 95,
+  "totalTokenCount": 5476,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5381
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T02:32:56+00:00"
+}

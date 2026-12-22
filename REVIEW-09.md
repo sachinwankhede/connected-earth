@@ -1,5 +1,11 @@
 # REVIEW-09.md
 
+## Devil's Hopyard State Park (`ctdevilshopyard`)
+
+**Story** (51 words): Devil's Hopyard State Park is a 1,000-acre public recreation area located in the town of East Haddam, Connecticut, at the Eightmile River's Chapman Falls. The park features Chapman Falls dropping more than 60 feet over a series of steps in a Scotland schist stone formation, and includes the Vista Point cliff.
+
+**Why it matters** (29 words): The park is located at the Eightmile River's Chapman Falls and includes a forest habitat. It was acquired by the state for use as a state park in 1919.
+
 ## George D. Seymour State Park Scenic Reserve (`ctgeorgedseymourst`)
 
 **Story** (14 words): George D. Seymour State Park Scenic Reserve is a forest located in Connecticut, USA.
@@ -83,10 +89,4 @@
 **Story** (42 words): Scantic River State Park in Connecticut, USA, features lakes and wetlands along the Scantic River. It consists of several separated parcels totaling 784 acres across the towns of Enfield, East Windsor, and Somers. The public recreation area was first planned in 1967.
 
 **Why it matters** (34 words): Managed by the Connecticut Department of Energy and Environmental Protection, the park is suitable for hiking, fishing, and hunting. Selected parcels are open to hunting, including the Powder Hollow area and the Harrington Lot.
-
-## Sleeping Giant State Park (`ctsleepinggiant`)
-
-**Story** (38 words): Sleeping Giant State Park is a forest located in Connecticut, USA. It is named for its resemblance to a slumbering human figure and features a rugged traprock mountain. The park spans 1,500 acres and offers expansive clifftop vistas.
-
-**Why it matters** (27 words): The park is part of the narrow, linear Metacomet Ridge. It hosts unusual microclimates that support several plant and animal species that are state-listed or globally rare.
 

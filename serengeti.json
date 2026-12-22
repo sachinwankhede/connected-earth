@@ -1,0 +1,21 @@
+{
+ "story": "The Serengeti spans the Mara and Arusha Regions of Tanzania and extends to southwestern Kenya. Over 1.5 million wildebeest, along with zebras and gazelles, make the largest annual animal migration in the world across the region. Lions, hyenas, leopards and crocodiles live off those herds.",
+ "matters": "The Serengeti National Park has the largest lion population in Africa, and the wider Serengeti is counted among the Seven Natural Wonders of Africa.",
+ "id": "serengeti",
+ "name": "Serengeti",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 7158,
+  "candidatesTokenCount": 102,
+  "totalTokenCount": 7260,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7158
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T02:30:58+00:00"
+}

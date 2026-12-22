@@ -1,0 +1,21 @@
+{
+ "story": "Everglades National Park is a United States national park that protects the southern 20% of the original Everglades ecosystem in Florida. Spanning over 1.5 million acres, it was declared a national park in 1947. The park contains a network of wetlands and forests fed by a river flowing out of Lake Okeechobee.",
+ "matters": "It is the most significant breeding ground for tropical wading birds in North America and contains the largest mangrove ecosystem in the Western Hemisphere. Thirty-six threatened or protected species inhabit the park.",
+ "id": "everglades",
+ "name": "Everglades",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 7107,
+  "candidatesTokenCount": 117,
+  "totalTokenCount": 7224,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7107
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T02:25:24+00:00"
+}

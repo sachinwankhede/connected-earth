@@ -1,0 +1,21 @@
+{
+ "story": "Hartford Beach State Park is a South Dakota state park located on Big Stone Lake in Roberts County, South Dakota in the United States. Established in 1945, the state park was originally purchased in March of 1944 and described as being for a game refuge.",
+ "matters": "Before the park was created, Big Stone Lake had been a popular recreational area where people could catch boats to other locations on the lake.",
+ "id": "sdhartfordbeach",
+ "name": "Hartford Beach State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2517,
+  "candidatesTokenCount": 102,
+  "totalTokenCount": 2619,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2517
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T02:30:42+00:00"
+}

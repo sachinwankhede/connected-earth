@@ -1,5 +1,17 @@
 # REVIEW-22.md
 
+## Lake Barkley State Resort Park (`kylakebarkleystate`)
+
+**Story** (30 words): Lake Barkley State Resort Park is a public recreation area on the eastern shore of Lake Barkley in Trigg County, Kentucky, United States. It sits five miles west of Cadiz.
+
+**Why it matters** (24 words): The state park is one of three Kentucky parks near Land Between the Lakes, which is an isthmus between Kentucky Lake and Lake Barkley.
+
+## Natural Bridge State Resort Park (`kynaturalbridgesta`)
+
+**Story** (40 words): Natural Bridge State Resort Park is a public recreation area located in Kentucky, USA, featuring a natural sandstone arch spanning 78 feet. Founded in 1895, the approximately 2,300-acre state park includes unique rock formations and over 20 miles of trails.
+
+**Why it matters** (38 words): In 1981, land within the state park was dedicated into the nature preserves system to protect ecological communities and rare species habitat, including providing a home where the first federally endangered Virginia big-eared bats in Kentucky were recorded.
+
 ## Perryville Battlefield State Historic Site (`kyperryvillebattle`)
 
 **Story** (43 words): Perryville Battlefield State Historic Site is a park near Perryville, Kentucky. The site became part of the Kentucky State Park System in 1936. An interpretive museum is located near the site where many Confederate soldiers killed in the Battle of Perryville were buried.
@@ -77,16 +89,4 @@
 **Story** (30 words): Lake Claiborne State Park is a recreation site located in northwestern Louisiana, USA. Opened in 1974, the site is 643 acres in size and provides access to scenic Lake Claiborne.
 
 **Why it matters** (20 words): The park provides access to scenic Lake Claiborne, which is a 6,400-acre man-made water body formed by damming Bayou D'Arbonne.
-
-## Lake Fausse Pointe State Park (`lalakefaussepointe`)
-
-**Story** (53 words): Lake Fausse Pointe State Park is located in Iberia Parish, Louisiana and St. Martin Parish, Louisiana, USA. The park is 6,000 acres in size and was once the home of the Chitimacha Indians. It is home to a number of wild animal species, including whitetail deer, raccoons, black bears, armadillos, alligators, and bobcats.
-
-**Why it matters** (26 words): The park is located adjacent to the Atchafalaya Basin and features an interpretive center providing information specific to the plants and animals found in the park.
-
-## New Lake D'arbonne State Park (`lanewlakedarbonne`)
-
-**Story** (32 words): New Lake D'arbonne State Park is located in Louisiana, USA. Species recorded near the location include americanholly, whiteoak, fragrantsumac, poisonivy, americanbeauty, yellowpassionf, tuftedtitmouse, carolinachicka, northerncardin, coypu, easterngraysqu, americancrow, pinewarbler, carolinawren, and raccoon.
-
-**Why it matters** (16 words): The location supports a variety of species along with sunlight, rainfall, soil, and a decomposer community.
 

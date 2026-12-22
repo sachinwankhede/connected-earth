@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, child-friendly, and supported by the provided source material.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Rocky Mountain National Park is located in north-central Colorado, within the Front Range of the Rocky Mountains. Established on January 26, 1915, the park encompasses 265,461 acres of federal land. It features mountains, alpine lakes, and wildlife ranging from wooded forests to mountain tundra.",
+ "matters": "The Continental Divide runs directly through the center of the park, and national forest lands surround it on all sides to help protect the region for future generations.",
+ "id": "nprockymountain",
+ "name": "Rocky Mountain National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7422,
+  "candidatesTokenCount": 41,
+  "totalTokenCount": 7463,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7422
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T02:36:05+00:00"
+}

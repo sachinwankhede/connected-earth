@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the park is the state's second largest state park, but the source text does not provide this information."
+ ],
+ "reason": "The claim about the park's size ranking is not supported by the provided source text.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Harriman State Park is a 48,556-acre state park in the U.S. state of New York, located in Rockland and Orange counties 30 miles north of New York City. It is the state's second largest state park and features 31 lakes, multiple streams, a public camping area, and great vistas.",
+ "matters": "The park lies within the Northeastern coastal forests ecoregion and its over 200 miles of trails are a haven for hikers.",
+ "id": "nyharriman",
+ "name": "Harriman State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4246,
+  "candidatesTokenCount": 73,
+  "totalTokenCount": 4319,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4246
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T02:42:15+00:00",
+ "rejected": "The text claims the park is the state's second largest state park, but the source text does not provide this information."
+}

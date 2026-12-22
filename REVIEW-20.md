@@ -1,5 +1,17 @@
 # REVIEW-20.md
 
+## Potato Creek State Park (`inpotatocreek`)
+
+**Story** (37 words): Potato Creek State Park is located in the north-central part of Indiana, USA. The park includes Worster Lake, old fields, mature woodlands, restored prairies, and diverse restored wetlands. Native resident birds and migratory birds visit the area.
+
+**Why it matters** (22 words): In 2006, the area was internationally designated as an important bird area because of the migratory and native resident birds it supports.
+
+## Prophetstown State Park (`inprophetstown`)
+
+**Story** (38 words): Prophetstown State Park is located in Indiana, USA. Established in 2004, the park commemorates a Native American village founded in 1808 by Shawnee leaders Tecumseh and his brother Tenskwatawa. It features an open-air museum and a 1920s-era farmstead.
+
+**Why it matters** (26 words): The park provides a living history of a Native American village and a 1920s farmstead, offering insight into the historical and cultural significance of the region.
+
 ## Shades State Park (`inshades`)
 
 **Story** (44 words): Shades State Park is located in Indiana, United States, and features steep sandstone cliffs formed when Indiana was covered by ocean hundreds of millions of years ago. Sugar Creek runs through the park. Visitors can canoe and view the small, convex Silver Cascade waterfall.
@@ -77,16 +89,4 @@
 **Story** (31 words): Kaw River State Park is a state park in Topeka, Kansas, USA, covering 76 acres. The property was donated to the state in 2005 and officially opened on September 4, 2010.
 
 **Why it matters** (21 words): The park is the only urban type state park in Kansas and lies adjacent to the Kansas River and MacLennan Park.
-
-## Meade State Park (`ksmeade`)
-
-**Story** (44 words): Meade State Park is a state park located southwest of the city of Meade in Meade County, Kansas, United States. The park features an 80-acre lake that contains bluegill, channel cat, and largemouth bass, alongside a 440-acre campsite and wildlife area with hiking trails.
-
-**Why it matters** (24 words): The lake allows year-round fishing, and the wildlife area provides a habitat for various recorded species including the mourning dove, deermouse, and American robin.
-
-## Perry State Park (`ksperry`)
-
-**Story** (35 words): Perry State Park is a state park located in Jefferson County, near Ozawkie, Kansas, United States. Authorized by the state legislature in 1967, it features camping, a beach, hiking, and a fishing and boating area.
-
-**Why it matters** (32 words): The park is located 20 miles northeast of Topeka and was brought to fruition in 1968 through an agreement between the Kansas Parks and Resources and the U.S. Army Corps of Engineers.
 

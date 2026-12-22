@@ -1,0 +1,21 @@
+{
+ "story": "Yosemite National Park is a national park of the United States in California. It covers 1,187 mi2 across four counties and is internationally recognized for its granite cliffs, waterfalls, clear streams, groves of giant sequoia, lakes, mountains, meadows, glaciers, and biological diversity.",
+ "matters": "Almost 95 percent of the park is designated wilderness, and Yosemite is one of the largest and least fragmented habitat blocks in the Sierra Nevada mountain range.",
+ "id": "npyosemite",
+ "name": "Yosemite National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 7191,
+  "candidatesTokenCount": 109,
+  "totalTokenCount": 7300,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7191
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T02:29:48+00:00"
+}
