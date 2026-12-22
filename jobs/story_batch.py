@@ -45,7 +45,7 @@ def select(drafts_dir, data_dir, n, research_dir=None):
             rf = os.path.join(research_dir, 'research', pid + '.md')   # the research branch keeps its texts in research/ (jobs/ai_task.py reads the same path); #1340 looked one folder up and left every draft out
             if not os.path.exists(rf): rf = os.path.join(research_dir, pid + '.md')
             if not os.path.exists(rf): stale += 1; stale_why[pid] = 'no research text to check against'; continue
-            with open(rf, encoding='utf-8') as h: why = gemini_stories.check(drafts[pid], h.read(), p.get('kind', ''))
+            with open(rf, encoding='utf-8') as h: why = gemini_stories.check(drafts[pid], h.read(), p.get('kind', ''), [n.get('id', '') for n in p.get('nodes') or []])
             if why: stale += 1; stale_why[pid] = why; continue
         chosen.append(dict(drafts[pid], judge=passed[pid]))
     unjudged = sorted(i for i in drafts if i not in passed and i not in flagged)
