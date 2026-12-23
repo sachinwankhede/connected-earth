@@ -16,7 +16,7 @@ wm = None
 MAX_KM = 80; MIN_SIM = 0.88; NEAR_KM = 25
 LINEAR_KM = 200; LINEAR = re.compile(r'\b(trail|greenway|river|byway|canal)\b', re.I)   # a long trail or river has one article coordinate at one end: the Cumberland Trail place is 127 km from its article's point (22 Dec); only when the article's name holds the place's whole name
 # Typos the Wikipedia search cannot find, by place id: the right spelling is searched instead.
-FIXES = {'ilhorshoelake': 'Horseshoe Lake State Park', 'illincolnsnewsalem': "Lincoln's New Salem State Historic Site"}
+FIXES = {'tnpickett': 'Pickett CCC Memorial State Park', 'ilhorshoelake': 'Horseshoe Lake State Park', 'illincolnsnewsalem': "Lincoln's New Salem State Historic Site"}
 TYPE = re.compile(r'\b(park|recreation area|historic site|historical site|natural area|conservation area|preserve|forest|fish and wildlife area|wildlife area|wildlife refuge|grassland)\b', re.I)
 
 PARKTEXT = re.compile(r'\b(state park|state beach|state recreation area|state forest|park)\b', re.I)
@@ -28,6 +28,17 @@ def core(s):
     s = re.split(r'\b(?:state|national)\b', s)[0]
     s = re.sub(r'\b(park|recreation area|historic site|historical site|natural area)\b\s*$', '', s)
     return re.sub(r'[^a-z0-9]+', ' ', s).strip()
+ABBR = (('nrma', 'Natural Resources Management Area'), ('wma', 'Wildlife Management Area'), ('sra', 'State Recreation Area'), ('sp', 'State Park'))   # PAD-US writes the type short ("Rocky Gap Sp", "Merkle Nrma"), so no article matched (#1969)
+def variants(name):
+    """The spellings of a park's name to look for: the type written out, quote marks dropped, and each side of a "/" ("Andy Guest/Shenandoah River State Park")."""
+    n = re.sub(r'["“”]', '', name).strip()
+    for a, full in ABBR: n = re.sub(r'\b%s$' % a, full, n, flags=re.I)
+    out = [n]
+    if '/' in n: out += [x.strip() for x in n.split('/') if len(x.split()) >= 2]
+    return out
+def inside(a, b):
+    """The article's whole name, three words or more, is inside the place's longer one ("Jones-Confluence Point" in "Edward ted and Pat Jones-Confluence Point")."""
+    return len(b.split()) >= 3 and (' ' + b + ' ') in (' ' + a + ' ')
 def km(a, b, c, d):
     p = math.pi / 180; x = math.sin((c - a) * p / 2) ** 2 + math.cos(a * p) * math.cos(c * p) * math.sin((d - b) * p / 2) ** 2
     return 12742 * math.asin(math.sqrt(x))
@@ -42,10 +53,11 @@ def choose(cur, state, lat, lon, pages, skip=()):
         t = base(pg['title']); c = pg.get('coords')
         if state.lower() not in (pg['title'] + ' ' + (pg.get('extract') or '')).lower() and not (c and km(lat, lon, c[0], c[1]) <= NEAR_KM): why.append('%s: does not name %s' % (pg['title'], state)); continue   # a long first sentence can name the state after the 400 characters read; a page with coordinates within 25 km needs no state word (Steamboat Rock State Park, 22 Dec)
         if c and km(lat, lon, c[0], c[1]) > (LINEAR_KM if LINEAR.search(cur) and core(cur) and (' ' + core(cur) + ' ') in (' ' + core(t) + ' ') else MAX_KM): why.append('%s: %d km away' % (pg['title'], km(lat, lon, c[0], c[1]))); continue
-        a, b = core(cur), core(t)
+        b = core(t); a = max((core(v) for v in variants(cur)), key=lambda x: difflib.SequenceMatcher(None, x, b).ratio())
         if not TYPE.search(t) and not (a and a == b and (PARKTEXT.search(pg.get('extract') or '') or FEATURE.search((pg.get('extract') or '')[:200]))): why.append('%s: no park word and not the place\'s own name with a park in its text' % pg['title']); continue   # #2003: a title with no park word ("Natural Bridge (Virginia)", "East Beach State Beach") is accepted only when its name is the place's own name exactly and its opening text calls it a park or state beach
         sim = difflib.SequenceMatcher(None, a, b).ratio() if a and b else 0
         if a and b and sim < MIN_SIM and (' ' + a + ' ') in (' ' + b + ' ') and len(a.split()) >= 2: sim = MIN_SIM   # #2003: the place's whole name is inside the article's longer official name ("Cumberland Trail" in "Justin P. Wilson Cumberland Trail State Park")
+        if a and b and sim < MIN_SIM and c and km(lat, lon, c[0], c[1]) <= NEAR_KM and inside(a, b): sim = MIN_SIM
         if near is None or sim > near[0]: near = (sim, pg['title'])
         if sim >= MIN_SIM and (best is None or sim > best[0]): best = (sim, pg)
     if not best: return None, 'no close match in %s%s%s' % (state, (' [dropped: ' + '; '.join(why[:4]) + ']') if why else '', (' (closest: %s, %.2f)' % (near[1], near[0])) if near else ' (no park pages found; search %s, list %s titles, list pages %s)' % (LAST.get('search'), LAST.get('listed'), LAST.get('listpages')))
@@ -80,12 +92,13 @@ def guess_titles(name, state):
     return out
 
 def lookup(name, state):
+    vs = variants(name); name = vs[0]
     pages = _pages('generator=search&gsrlimit=6&gsrsearch=%s' % urllib.parse.quote(name + ' ' + state))
     lst = state_list(state)
     near = sorted(lst, key=lambda t: -difflib.SequenceMatcher(None, core(name), core(t)).ratio())[:4]
     extra = _pages('titles=' + urllib.parse.quote('|'.join(near)), True) if near else []
     LAST.update(search=len(pages), listed=len(lst), listpages=len(extra))
-    return pages + extra + _pages('titles=' + urllib.parse.quote('|'.join(guess_titles(name, state))), True)
+    return pages + extra + _pages('titles=' + urllib.parse.quote('|'.join(t for v in vs for t in guess_titles(v, state))), True)
 
 def explicit(title, full, lat, lon, max_km=500):
     """A page named by the candidate itself (`wiki`, #1380): it must exist, name the state or country in its title or opening, and (when it has coordinates) lie within `max_km` of the point. The park-word and name-similarity rules are for pages found by search; a title given by hand skips them, because a lake, a reserve or a World Heritage site has no park word. Returns (page, note) or (None, why)."""
