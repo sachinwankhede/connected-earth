@@ -324,6 +324,8 @@ class Places:
         area = (place_inputs.PlaceInputs(self.root).recs.get(pid) or {}).get('area') or {}
         sids = [x for x in place_inputs.species_of(e, self.tab) if area.get(x) is None]
         if not sids: return _res('hold', 'unchanged', pid, dry)
+        if len(sids) >= 5 and len(sids) == len(set(place_inputs.species_of(e, self.tab))):   # not one species found in the whole area is a search that failed (the Amazon, 23 Dec), not a place with no species
+            return _res('hold', 'refused', pid, dry, reason='search', errors=['no species of %s has a record: the search is suspect, nothing is held' % pid])
         ch, err = self.without(pid, sids)
         if err: return _res('hold', 'refused', pid, dry, reason='drop', errors=[err])
         old = json.loads(json.dumps(e)); r = self.update(pid, ch, dry=dry)
