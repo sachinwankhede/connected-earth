@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """jobs/oldstories.py: gather the older main stories for the judge (#1438, #1662).
-A main place with a story and a why-it-matters text but no story record (nobody recorded how it was made or checked) is written to <dir>/stories/<id>.json, and the English Wikipedia text of its own source page (the Wikipedia entry of its `sources`) to <dir>/research/<id>.md, read-only through lib/wm.py. The judge task `judgeold` of jobs/ai_task.py then reads each story against that text. No key is used here; a place whose source page cannot be read is listed and left out, never guessed.
+A place with a story and a why-it-matters text but no story record (nobody recorded how it was made or checked) is written to <dir>/stories/<id>.json, and the English Wikipedia text of its own source page (the Wikipedia entry of its `sources`) to <dir>/research/<id>.md, read-only through lib/wm.py. The judge task `judgeold` of jobs/ai_task.py then reads each story against that text. No key is used here; a place whose source page cannot be read is listed and left out, never guessed.
 Usage: oldstories.py <dir> [--max 50] [--judged <dir of verdicts>]"""
 import json, os, sys, urllib.parse
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
@@ -15,15 +15,29 @@ def wiki_title(place, st=None):
         if u.startswith('https://en.wikipedia.org/wiki/') and s.get('at') != 'unknown': return urllib.parse.unquote(u.split('/wiki/', 1)[1].split('#')[0]).replace('_', ' ')
     return None
 
+def record(root, judged):
+    """Write the story record of every older story the judge passed (#1438, #1662): {at: the verdict's day, writer: 'unknown', judge, and the `from` it already had}. Only when the story and why text are still exactly the ones judged; a flagged or unjudged story gets nothing. -> the ids recorded."""
+    import place_inputs
+    pi = place_inputs.PlaceInputs(root); done = []
+    for pid, e, st in todo(root):
+        try: v = json.load(open(os.path.join(judged, pid + '.json'), encoding='utf-8'))
+        except (OSError, ValueError): continue
+        if v.get('verdict') != 'ok' or v.get('story') != e.get('story') or v.get('matters') != e.get('matters') or not v.get('model') or not v.get('at'): continue
+        rec = {'at': str(v['at'])[:10], 'writer': 'unknown', 'judge': v['model']}
+        if (st or {}).get('from'): rec['from'] = st['from']
+        pi.recs.setdefault(pid, {})['story'] = rec; done.append(pid)
+    if done: pi.commit()
+    return done
+
 def todo(root):
-    """-> [(id, place, story record)] main places with a story and matters and no story record, in file order."""
+    """-> [(id, place, story record)] places with a story and matters and no record of how it was made: main first, then pilot (#2122: a pilot story is checked before the place can be promoted)."""
     import place_inputs
     recs = place_inputs.PlaceInputs(root).recs
     out = []
     for pid, e in place_inputs.places(root):
         st = (recs.get(pid) or {}).get('story')
-        if e.get('stage') != 'pilot' and e.get('story') and e.get('matters') and (not st or set(st) == {'from'}): out.append((pid, e, st))   # a record with only the source page still has no record of how it was made (the P6 rule of lib/place_inputs.py)
-    return out
+        if e.get('story') and e.get('matters') and (not st or set(st) == {'from'}): out.append((pid, e, st))   # a record with only the source page still has no record of how it was made (the P6 rule of lib/place_inputs.py)
+    return sorted(out, key=lambda x: x[1].get('stage') == 'pilot')
 
 def page_text(get, title):
     d = get('https://en.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=extracts&explaintext=1&titles=' + urllib.parse.quote(title))
