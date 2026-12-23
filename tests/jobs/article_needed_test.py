@@ -17,5 +17,14 @@ class Test(unittest.TestCase):
     def test_the_first_page_with_text_is_named(self):
         self.assertEqual(g.article_read(HEAD + block('Gone', '(not retrieved)') + block('Real', 'A park.\n== History ==\nOld.', ' Revision 7.') + '## 5. x'), ('Real', 7))
 
+    def test_a_dropped_page_marks_the_story(self):
+        import place_inputs
+        pi = place_inputs.PlaceInputs.__new__(place_inputs.PlaceInputs)
+        pi.recs = {'p': {'story': {'at': '2026-12-01', 'writer': 'w', 'judge': 'j', 'from': {'src': 'x', 'at': '2026-12-01'}}}}
+        pi.drop_story_from('p')
+        self.assertEqual(pi.recs['p']['story'], {'at': '2026-12-01', 'writer': 'w', 'judge': 'j', 'noArticle': True})
+        self.assertTrue(pi.set_story_from('p', 'Real Park'))
+        self.assertNotIn('noArticle', pi.recs['p']['story'])
+
 
 if __name__ == '__main__': unittest.main()
