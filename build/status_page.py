@@ -94,6 +94,10 @@ def credited(root, tab, stage='main'):
                 try: pl = json.load(open(os.path.join(root, 'data', 'places', os.path.basename(f)), encoding='utf-8'))
                 except (OSError, ValueError): continue
                 if (pl.get('stage') == 'pilot') != (stage == 'pilot'): continue
+            if key == 'journeys':
+                try: jr = json.load(open(os.path.join(root, 'data', 'journeys', os.path.basename(f)), encoding='utf-8'))
+                except (OSError, ValueError): continue
+                if (jr.get('stage') == 'pilot') != (stage == 'pilot'): continue
             if ok(f): out[key] += 1
     for f in glob.glob(os.path.join(root, 'data', 'outline-records', '**', '*.json'), recursive=True):   # an outline's credit: its source, licence and licence link (a dataset such as PAD-US has no page of its own)
         try: d = json.load(open(f, encoding='utf-8')); pl = json.load(open(os.path.join(root, 'data', 'places', os.path.basename(f)), encoding='utf-8'))
@@ -211,7 +215,6 @@ def fixfirst(root, S, rows, nodes=None):
     for r in stats: r['stage'] = 'pilot' if r['label'] in ('Places in pilot', 'Places ready for main') else 'main'
     _cr = credited(root, _tab)   # a picture with a named author, a licence and its source page counts as sourced (owner, 22 Dec)
     stats += [{'label': l, 'value': _cr[k], 'of': _cr[k], 'stage': 'main'} for l, k in (('Place pictures with a credit', 'places'), ('Species pictures with a credit', 'taxon'), ('Group pictures with a credit', 'group'), ('Node pictures with a credit', 'resource'), ('Journey pictures with a credit', 'journeys'), ('Outlines with a credit', 'outlines'))]
-    if 'Journey pictures' in ds: stats.append({'label': 'Journey pictures', 'value': ds['Journey pictures']['have'], 'of': ds['Journey pictures']['items'], 'stage': 'main'})
     for st in ('main', 'pilot'): stats += [{'label': l, 'value': h, 'of': t, 'stage': st} for l, h, t in have_tiles.get(st, [])]
     stats += [{'label': 'Species and group rows (a place may not need them)', 'value': len(_pt), 'stage': 'pilot'}, {'label': 'Species and group rows with a stored picture', 'value': len(_pt) - pilot_nopic, 'of': len(_pt), 'stage': 'pilot'}]
     import rows as _rows, contracts as _c; _rw = _rows.Rows(root); _have = collections.Counter(); _n = collections.Counter()   # what main rows have, from the one definition (rows.main_problems): a step is "had" when it is not in the row's problems
@@ -268,14 +271,20 @@ def fixfirst(root, S, rows, nodes=None):
     for sk, step, label in (('taxon', 'taxonomy', 'Species with a taxonomy entry'), ('taxon', 'trophic', 'Species with a trophic level'), ('taxon', 'summary', 'Species with a summary'), ('taxon', 'picture', 'Species with a picture'), ('group', 'summary', 'Groups with a summary'), ('group', 'picture', 'Groups with a picture'), ('resource', 'summary', 'Other rows with a summary')):
         if _np[(sk, step)]: stats.append({'label': label, 'value': _hp[(sk, step)], 'of': _np[(sk, step)], 'stage': 'pilot'})
     if pm['pilot']: stats.append({'label': 'Place pictures', 'value': pm['pilot'] - pm['photo'], 'of': pm['pilot'], 'stage': 'pilot'})
+    _crp_j = credited(root, _tab, 'pilot')['journeys']
     _jr = []
     for f in sorted(os.listdir(os.path.join(root, 'data', 'journeys'))) if os.path.isdir(os.path.join(root, 'data', 'journeys')) else []:
         if f.endswith('.json') and f != 'config.json':
             try: j = json.load(open(os.path.join(root, 'data', 'journeys', f), encoding='utf-8'))
             except (OSError, ValueError): continue
             if isinstance(j, dict): _jr.append(j)
-    if _jr:
-        stats += [{'label': 'Journeys', 'value': len(_jr), 'stage': 'main', 'group': 'Journeys'}, {'label': 'Journey stops', 'value': sum(len(j.get('stops') or []) for j in _jr), 'note': '%.1f per journey' % (sum(len(j.get('stops') or []) for j in _jr) / len(_jr)), 'stage': 'main', 'group': 'Journeys'}, {'label': 'Journeys with a source', 'value': sum(1 for j in _jr if j.get('sources')), 'of': len(_jr), 'stage': 'main', 'group': 'Journeys'}]
+    import journey_photos; _jp = journey_photos.JourneyPhotos(root).pics
+    for st in ('main', 'pilot'):   # journeys have a stage of their own (#1443): each is counted in its own section (owner, 23 Dec)
+        js = [j for j in _jr if (j.get('stage') == 'pilot') == (st == 'pilot')]
+        if not js: continue
+        stops = sum(len(j.get('stops') or []) for j in js)
+        stats += [dict({'label': l, 'value': v, 'stage': st, 'group': 'Journeys'}, **{k: x for k, x in (('of', of), ('note', note)) if x}) for l, v, of, note in (('Journeys', len(js), None, ''), ('Journey stops', stops, None, '%.1f per journey' % (stops / len(js))), ('Journeys with a source', sum(1 for j in js if j.get('sources')), len(js), ''), ('Journey pictures', sum(1 for j in js if j.get('id') in _jp), len(js), ''))]
+        if st == 'pilot': stats.append({'label': 'Journey pictures with a credit', 'value': _crp_j, 'of': _crp_j, 'stage': 'pilot', 'group': 'Journeys'})
     # Progress (owner, 13 Dec): genus-level rows placed in main places (#1599), and the pilot rows that already meet every main rule (rows.main_problems, #1600)
     import json as _j
     import species as _spc; _tax = _spc.taxonomy_of(_table(root))
@@ -554,7 +563,10 @@ def pilot_kinds(stats, missing, problems):
         pr = [{'what': p['what'], 'count': p['count']} for p in problems if p.get('stage') == 'pilot' and p['count'] > 0 and PROBLEM_KIND.get(p['what'], 'Species') == kind]
         gaps = [x for x in fields if x['have'] < x['of']]; weakest = min(gaps, key=lambda x: x['have'] / x['of']) if gaps else None
         return {'kind': kind, 'count': count, 'complete': sh('complete'), 'sourced': sh('sourced'), 'fields': sorted(fields, key=lambda x: x['have'] / x['of']), 'weakest': {'label': weakest['label'], 'have': weakest['have'], 'of': weakest['of']} if weakest else None, 'problems': pr}
-    return [row('Places', npil, f), row('Species and groups', sp['of'] if sp else 0, spf), row('Other nodes (soil, sun, water...)', npic['of'] if npic else 0, onf)]
+    jf = [{'label': lab, 'have': pil[lab]['value'], 'of': pil[lab]['of'], 'col': col} for lab, col in (('Journey pictures', 'complete'), ('Journeys with a source', 'sourced')) if pil.get(lab, {}).get('of')]
+    out = [row('Places', npil, f), row('Species and groups', sp['of'] if sp else 0, spf), row('Other nodes (soil, sun, water...)', npic['of'] if npic else 0, onf)]
+    if 'Journeys' in pil: out.append(row('Journeys', pil['Journeys']['value'], jf))
+    return out
 
 def payload(root=ROOT):
     _TABLE.clear()
