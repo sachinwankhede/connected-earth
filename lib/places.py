@@ -329,15 +329,19 @@ class Places:
         old = json.loads(json.dumps(e)); r = self.update(pid, ch, dry=dry)
         if r['status'] != 'updated': return dict(r, op='hold')
         kept = {n['id'] for n in ch['nodes']}; gone = [n for n in old['nodes'] if n['id'] not in kept]
-        if not dry:
-            f = os.path.join(self.root, 'data', 'held', pid + '.json'); os.makedirs(os.path.dirname(f), exist_ok=True)
-            was = json.load(open(f, encoding='utf-8')) if os.path.exists(f) else {'nodes': [], 'raw': [], 'ev': {}}
-            out = {n['id'] for n in gone}
-            was['nodes'] = [n for n in was['nodes'] if n['id'] not in out] + gone
-            was['raw'] += [x for x in old.get('raw') or [] if (x[0] in out or x[1] in out) and x not in was['raw']]
-            was['ev'].update({k: v for k, v in (old.get('ev') or {}).items() if k.split('>')[0] in out or k.split('>')[-1] in out})
-            _write_json(f, was)
+        if not dry: self.keep(pid, gone, old.get('raw') or [], old.get('ev') or {})
         return dict(r, op='hold', held=len(gone))
+
+    def keep(self, pid, gone, raw, ev):
+        """Record the nodes `gone` from one place, with their links and evidence, in data/held/<id>.json, so they can come back (#1601, #1544). `raw` and `ev` are the place's before the removal; only what touches a gone node is kept."""
+        if not gone: return
+        f = os.path.join(self.root, 'data', 'held', pid + '.json'); os.makedirs(os.path.dirname(f), exist_ok=True)
+        was = json.load(open(f, encoding='utf-8')) if os.path.exists(f) else {'nodes': [], 'raw': [], 'ev': {}}
+        out = {n['id'] for n in gone}
+        was['nodes'] = [n for n in was['nodes'] if n['id'] not in out] + gone
+        was['raw'] += [x for x in raw if (x[0] in out or x[1] in out) and x not in was['raw']]
+        was['ev'].update({k: v for k, v in ev.items() if k.split('>')[0] in out or k.split('>')[-1] in out})
+        _write_json(f, was)
 
     def update(self, pid, changes, dry=False, area=None):
         if pid not in self.places: return _res('update', 'refused', pid, dry, reason='no such place', errors=['no place %r' % pid])

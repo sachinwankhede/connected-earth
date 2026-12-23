@@ -14,6 +14,7 @@ def parse(text):
     if not isinstance(items, list) or not items: raise ValueError('give a non-empty JSON list of {"id", "set"}')
     for i in items:
         if isinstance(i, dict) and i.get('id') and i.get('hold') == 'unsupported' and 'set' not in i: continue   # {"id", "hold": "unsupported"}: species with no evidence go to data/held/ (#1601)
+        if isinstance(i, dict) and i.get('id') and isinstance(i.get('keep'), dict) and 'set' not in i: continue   # {"id", "keep": {"nodes", "raw"}}: one-off, records what left a place before removals were recorded (#1544)
         if isinstance(i, dict) and i.get('id') and isinstance(i.get('drop_species'), list) and i['drop_species'] and 'set' not in i: continue   # {"id", "drop_species": [row ids]}: those rows leave this one place
         if not isinstance(i, dict) or not i.get('id') or not isinstance(i.get('set'), dict) or not i['set']: raise ValueError('each line needs "id" and a non-empty "set" object (or "drop_species": [row ids]): %r' % (i,))
     return items
@@ -22,9 +23,18 @@ def parse(text):
 def run(root, items, dry=False):
     w = PL.Places(root)
     before = _used(root) if not dry else set()
-    out = [w.hold_unsupported(i['id'], dry=dry) if i.get('hold') else w.drop_species(i['id'], i['drop_species'], dry=dry) if 'set' not in i else w.update(i['id'], i['set'], dry=dry, area=i.get('area')) for i in items]
+    out = [_keep(w, i['id'], i['keep'], dry) if 'keep' in i else w.hold_unsupported(i['id'], dry=dry) if i.get('hold') else w.drop_species(i['id'], i['drop_species'], dry=dry) if 'set' not in i else w.update(i['id'], i['set'], dry=dry, area=i.get('area')) for i in items]
     if not dry and any(r.get('held') or r.get('status') == 'updated' for r in out): _unused_to_pilot(root, before)
     return out
+
+
+def _keep(w, pid, rec, dry):
+    """One-off (#1544): write removed resource nodes and their links to data/held/. Only resource rows the place does not have."""
+    p = w.places.get(pid); nodes = rec.get('nodes') or []
+    bad = [n.get('sp') for n in nodes if (w.tab.get(n.get('sp')) or {}).get('sk') != 'resource' or any(x.get('sp') == n.get('sp') for x in (p or {}).get('nodes') or [])]
+    if p is None or not nodes or bad: return {'kind': 'place', 'op': 'keep', 'status': 'refused', 'id': pid, 'dry': dry, 'errors': ['not a place, or not a removed resource row: %s' % bad]}
+    if not dry: w.keep(pid, nodes, rec.get('raw') or [], {})
+    return {'kind': 'place', 'op': 'keep', 'status': 'updated', 'id': pid, 'dry': dry, 'kept': len(nodes)}
 
 
 def _used(root):
