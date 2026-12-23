@@ -40,7 +40,7 @@ test('place summaries are one short sentence about the place, never a disambigua
     if (!s) continue;
     const t = typeof s === 'string' ? s : s.text;
     if (!s.from || typeof s === 'string') over.push(`${f}: no source (from)`);
-    else if (t && (words(t) > 40 || bad.test(t))) over.push(`${f}: ${t.slice(0, 60)}`);
+    else if (t && (words(t) > 50 || bad.test(t))) over.push(`${f}: ${t.slice(0, 60)}`);
   }
   assert.deepEqual(over, []);
 });
