@@ -28,6 +28,7 @@ for label in ('Species with a conservation status', 'Conservation statuses with 
 tb = a['tables']; assert set(tb) == {'main', 'pilot'} and set(tb['main']) == {'Places', 'Species', 'Journeys'} and all(r['complete'] or r['sourced'] for st in tb.values() for v in st.values() for r in v)
 assert all(0 <= x[0] <= x[1] for st in tb.values() for v in st.values() for r in v for x in (r['complete'], r['sourced']) if x) and all(r['count'] > 0 for st in tb.values() for v in st.values() for r in v)   # one line per field: count, complete, sourced; main and pilot apart (owner, 22 Dec)
 pk = a['pilotkinds']; assert [k['kind'] for k in pk][0] == 'Places' and all(0 <= k[c][0] <= k[c][1] for k in pk for c in ('complete', 'sourced')) and pk[0]['count'] > 0   # pilot has its own table, same columns (owner, 22 Dec)
+assert {'Species in places', 'Eating links'} <= {k['kind'] for k in pk} and {'Species in places', 'Eating links'} <= {r['kind'] for r in tb['pilot']['Places']}   # the pilot tables have them too (owner, 23 Dec)
 assert "$('pkinds')" in html and "$('ptables')" in html
 assert "$('tables')" in html and 'd.tables' in html   # the field tables, main and pilot (#2089)
 print('status page ok')

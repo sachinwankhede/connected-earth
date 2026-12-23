@@ -248,9 +248,12 @@ def fixfirst(root, S, rows, nodes=None):
     stats.append({'label': 'Species sentences with their Wikipedia revision', 'value': sum(1 for r in _sp_about if (r.get('aboutFrom') or {}).get('rev')), 'of': len(_sp_about), 'sub': 'Where the facts came from', 'stage': 'main', 'group': 'Species and groups'})
     for label, have, of, grp, sub in record_counts(root, _tab):
         if of: stats.append({'label': label, 'value': have, 'of': of, 'sub': sub, 'stage': 'main', 'group': grp})
-    # The same counts for pilot (owner, 22 Dec): pilot is measured like main, so the pilot table can show the same Count, Complete and Sourced. Eating links and base nodes are not split by stage and are left out.
+    # The same counts for pilot (owner, 22 Dec): pilot is measured like main, so the pilot table can show the same Count, Complete and Sourced. Base nodes are not split by stage and are left out.
     _pn2, _pd2, _pk2, _ps2 = source_counts(root, 'pilot')
     stats += [{'label': 'Places with a read day on every source', 'value': _pd2, 'of': _pn2, 'stage': 'pilot'}, {'label': 'Parks with a summary and its Wikipedia revision', 'value': _ps2, 'of': _pk2, 'stage': 'pilot'}]
+    # Species in places and eating links, for the pilot places (owner, 23 Dec)
+    _ev = _pin.evidence_counts(root, {i for i, x in stage_of.items() if x == 'pilot'}); _have_l, _all_l = place_links(root, _tab, 'pilot')
+    stats += [{'label': l, 'value': v, 'of': of, 'stage': 'pilot', 'group': 'Places', 'sub': sub} for l, v, of, sub in (('with a GBIF record', _ev['gbif'], _ev['pairs'], 'Evidence for %s species listings' % format(_ev['pairs'], ',')), ('Eating links with their evidence', _have_l, _all_l, 'Every link carries the records it came from')) if of]
     _sa = [r for r in _tab.values() if r.get('stage') == 'pilot' and r.get('about')]
     stats.append({'label': 'Species sentences with their Wikipedia revision', 'value': sum(1 for r in _sa if (r.get('aboutFrom') or {}).get('rev')), 'of': len(_sa), 'stage': 'pilot'})
     for label, have, of, grp, sub in record_counts(root, _tab, 'pilot'):
@@ -344,6 +347,26 @@ def record_counts(root, tab, stage='main'):
             for v in prey.values(): links += 1; have += bool(v.get('src') and v.get('at')) or bool(v.get('ev'))
     out.append(('Eating links with their evidence', have, links, 'Places', 'Every link carries the records it came from'))
     return out
+
+
+def place_links(root, tab, stage):
+    """(with evidence, all): the different eating links (food species, eater species) the places of one stage show, and how many carry their evidence, in the eating-link table (data/diets/) or in the place itself."""
+    import diets, species
+    t = diets.table(root); d = os.path.join(root, 'data', 'places'); seen = {}
+    for f in sorted(os.listdir(d)):
+        if not f.endswith('.json') or f in data_audit.SKIP: continue
+        try: e = json.load(open(os.path.join(d, f), encoding='utf-8'))   # as stored: the node names its species row (`sp`)
+        except (OSError, ValueError): continue
+        if not isinstance(e, dict) or 'nodes' not in e or (e.get('stage') == 'pilot') != (stage == 'pilot'): continue
+        try: nodes = species.join(dict(e, nodes=[dict(n) for n in e['nodes']], raw=[]), tab)['nodes']   # a node's id can come from its species row
+        except (KeyError, TypeError, ValueError, SystemExit): continue
+        sid = {j.get('id'): n.get('sp') for n, j in zip(e['nodes'], nodes)}; own = e.get('ev') or {}
+        for r in e.get('raw') or []:
+            if diets.kind_of(r) not in diets.EATS: continue
+            pair = (sid.get(r[0]), sid.get(r[1])); k = r[0] + '>' + r[1]; x = t.get(pair) or {}
+            ok = bool(own[k]) if k in own else bool(x.get('src') and x.get('at')) or bool(x.get('ev'))
+            seen[pair] = seen.get(pair, False) or ok
+    return sum(seen.values()), len(seen)
 
 
 def pilot_missing(root):
@@ -503,11 +526,10 @@ def field_tables(stats, missing=None, kinds=None):
             cc, ss = [[min(x[0], n), n] for x in (cc,)][0] if cc else None, [[min(x[0], n), n] for x in (ss,)][0] if ss else None   # every share is out of the Count column (owner, 22 Dec); a source count that also covers the group rows is cut to it
             if pil and ss and sr and sr.endswith('with a credit') and cc: ss = [min(ss[0], cc[0]), n]   # a credit is counted against the pictures that exist
             if cc or ss: tabs[t].append({'field': name, 'kind': kd, 'count': (cc or ss)[1], 'complete': cc, 'sourced': ss})
-        if not pil:
-            gb = next((x for x in stats if x.get('stage') != 'pilot' and x['label'] == 'with a GBIF record'), None); el = get('Eating links with their evidence')
-            if gb and gb.get('of'): tabs['Places'].append({'field': 'Species listed in places (GBIF record)', 'kind': 'Species in places', 'count': gb['of'], 'complete': None, 'sourced': [gb['value'], gb['of']]})
-            if el: tabs['Places'].append({'field': 'Eating links (with their evidence)', 'kind': 'Eating links', 'count': el[1], 'complete': None, 'sourced': el})
-        else:
+        gb, el = get('with a GBIF record'), get('Eating links with their evidence')
+        if gb: tabs['Places'].append({'field': 'Species listed in places (GBIF record)', 'kind': 'Species in places', 'count': gb[1], 'complete': None, 'sourced': gb})
+        if el: tabs['Places'].append({'field': 'Eating links (with their evidence)', 'kind': 'Eating links', 'count': el[1], 'complete': None, 'sourced': el})
+        if pil:
             rd = cur.get('Places ready for main')
             if rd and rd.get('of'): tabs['Places'].append({'field': 'Ready for main (every rule met)', 'kind': 'Places', 'count': rd['of'], 'complete': [rd['value'], rd['of']], 'sourced': None})
         out[st] = tabs
