@@ -118,10 +118,14 @@ def find_missing(place, get, lookup, choose, revision_of, wurl, base, today):
     srcs = [dict(x) for x in place.get('sources') or []]; srcs.insert(0, {'title': 'Wikipedia: ' + base(pg['title']), 'url': wurl(pg['title']), 'at': today, 'rev': rev})
     return {'sources': srcs, 'imgwiki': pg['title']}, 'no Wikipedia source: now %r (%s)' % (pg['title'], note or 'close name, same state, within 80 km')
 
-def lines(root, today, get, lookup, choose, revision_of, speciessource, wurl, base, limit=60, pilot=False, disamb=(), pages=None):
+def lines(root, today, get, lookup, choose, revision_of, speciessource, wurl, base, limit=60, pilot=False, disamb=(), pages=None, stop=None, order=None):
     """-> ([updateplaces lines], [report rows]). A place with no close match is only reported."""
     out, rep = [], []
-    for f in sorted(glob.glob(os.path.join(root, 'data', 'places', '*.json'))):
+    files = sorted(glob.glob(os.path.join(root, 'data', 'places', '*.json')))
+    if order: order(files)   # a run that stops on time must not look at the same first places every time
+    for f in files:
+        if stop and stop():
+            rep.append(('-', 'time is up: the rest is left for the next run')); break
         if os.path.basename(f) in ('links.json', 'order.json', 'species.json', 'bounds.json'): continue
         p = json.load(open(f, encoding='utf-8'))
         if (p.get('stage') == 'pilot') != bool(pilot): continue
@@ -162,8 +166,8 @@ def lines(root, today, get, lookup, choose, revision_of, speciessource, wurl, ba
     return out, rep
 
 if __name__ == '__main__':
-    a = argparse.ArgumentParser(); a.add_argument('--out', required=True); a.add_argument('--report', required=True); a.add_argument('--max', type=int, default=60); a.add_argument('--pilot', action='store_true'); a = a.parse_args()
-    import wm, speciessource, wikinames
+    a = argparse.ArgumentParser(); a.add_argument('--out', required=True); a.add_argument('--report', required=True); a.add_argument('--max', type=int, default=60); a.add_argument('--pilot', action='store_true'); a.add_argument('--minutes', type=float, default=9, help='stop looking after this long, so both stages end inside the job\'s 30 minutes'); a = a.parse_args()
+    import random, time, wm, speciessource, wikinames
     wikinames.wm = wm
     ts = set()   # every Wikipedia source title and picture article of this stage, asked once for disambiguation pages (#2003)
     for f in glob.glob(os.path.join(ROOT, 'data', 'places', '*.json')):
@@ -174,7 +178,7 @@ if __name__ == '__main__':
     disamb = disambiguation(wm.get, ts); print('%d Wikipedia titles are disambiguation pages' % len(disamb))
     want = sorted({wiki_title(x) for f in glob.glob(os.path.join(ROOT, 'data', 'places', '*.json')) if os.path.basename(f) not in ('links.json', 'order.json', 'species.json', 'bounds.json') for p in [json.load(open(f, encoding='utf-8'))] if isinstance(p, dict) and p.get('park') and (p.get('stage') == 'pilot') == bool(a.pilot) for x in p.get('sources') or [] if wiki_title(x) and not wikinames.TYPE.search(wiki_title(x))})
     texts = opening_texts(wm.get, want)
-    ls, rep = lines(ROOT, datetime.date.today().isoformat(), wm.get, wikinames.lookup, wikinames.choose, speciessource.revision_of, speciessource, wikinames.wurl, wikinames.base, a.max, a.pilot, disamb, texts.get)
+    ls, rep = lines(ROOT, datetime.date.today().isoformat(), wm.get, wikinames.lookup, wikinames.choose, speciessource.revision_of, speciessource, wikinames.wurl, wikinames.base, a.max, a.pilot, disamb, texts.get, lambda: time.monotonic() > end, random.shuffle)
     json.dump(ls, open(a.out, 'w'))
     open(a.report, 'w').write('# Dead Wikipedia links: %d places given a real article, %d left\n\n| Place | Result |\n|---|---|\n' % (len(ls), len(rep) - len(ls)) + '\n'.join('| %s | %s |' % r for r in rep) + '\n')
     given = {x['id'] for x in ls}
