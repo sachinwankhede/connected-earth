@@ -1,6 +1,6 @@
 {
  "latin": "Festuca rubra",
- "name": "Festuca rubra",
+ "name": "Red fescue",
  "tl": 1,
  "wiki": "Festuca rubra",
  "desc": "Grasses and flowers of glades and mountain meadows, grazed by deer and bison.",
@@ -34,8 +34,9 @@
   "at": "2026-12-19"
  },
  "nameFrom": {
-  "src": "wikipedia-title",
-  "at": "2026-12-19"
+  "src": "wikidata",
+  "id": "Q159702",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "plant",
@@ -45,6 +46,7 @@
   "rule": "legacy"
  },
  "alsoCalled": [
-  "Meadow grasses and herbs"
+  "Meadow grasses and herbs",
+  "Festuca rubra"
  ]
 }

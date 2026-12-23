@@ -1,5 +1,5 @@
 {
- "latin": "Otaria flavescens",
+ "latin": "Otaria byronia",
  "name": "South American sea lion",
  "tl": 4,
  "wiki": "South American sea lion",
@@ -15,24 +15,6 @@
   "rev": 1391892102,
   "at": "2026-12-18"
  },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Mammalia",
-  "conf": 100,
-  "family": "Otariidae",
-  "gname": "Otaria flavescens (Shaw, 1800)",
-  "key": 5218773,
-  "kingdom": "Animalia",
-  "match": "exact",
-  "order": "Carnivora",
-  "phylum": "Chordata",
-  "rank": "SPECIES",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
- },
  "nameFrom": {
   "src": "wikipedia-title",
   "at": "2026-12-19"
@@ -43,5 +25,19 @@
  },
  "descFrom": {
   "rule": "legacy"
+ },
+ "tax": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "order": "Carnivora",
+  "family": "Otariidae",
+  "rank": "SPECIES",
+  "key": 5218774,
+  "match": "exact",
+  "conf": 100,
+  "gname": "Otaria byronia (de Blainville, 1820)",
+  "src": "gbif",
+  "at": "2026-12-23"
  }
 }

@@ -1,6 +1,6 @@
 {
  "latin": "Schoenoplectus californicus",
- "name": "Schoenoplectus californicus",
+ "name": "California bulrush",
  "tl": 1,
  "wiki": "Schoenoplectus californicus",
  "desc": "A tall sedge growing in shallow water, mainly less than 3 m deep. Its reed belt is breeding habitat for the Titicaca grebe, and the Uru people build their floating islands from it.",
@@ -35,8 +35,9 @@
   "at": "2026-12-19"
  },
  "nameFrom": {
-  "src": "wikipedia-title",
-  "at": "2026-12-19"
+  "src": "wikidata",
+  "id": "Q1759331",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "plant",
@@ -46,6 +47,7 @@
   "rule": "legacy"
  },
  "alsoCalled": [
-  "Totora reed"
+  "Totora reed",
+  "Schoenoplectus californicus"
  ]
 }

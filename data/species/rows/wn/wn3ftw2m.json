@@ -1,6 +1,6 @@
 {
  "latin": "Inga vera",
- "name": "Inga vera",
+ "name": "River koko",
  "tl": 1,
  "wiki": "Inga vera",
  "desc": "A leguminous tree whose fruit pulp is eaten by many bats, birds and monkeys, per GloBI feeding records.",
@@ -35,8 +35,9 @@
   "at": "2026-12-18"
  },
  "nameFrom": {
-  "src": "wikipedia-title",
-  "at": "2026-12-19"
+  "src": "wikidata",
+  "id": "Q15525860",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "plant",
@@ -46,6 +47,7 @@
   "rule": "legacy"
  },
  "alsoCalled": [
-  "Ice-cream bean"
+  "Ice-cream bean",
+  "Inga vera"
  ]
 }

@@ -1,6 +1,6 @@
 {
  "latin": "Lymantria dispar",
- "name": "Lymantria dispar",
+ "name": "Spongy moth",
  "tl": 2,
  "wiki": "Spongy moth",
  "desc": "An introduced moth whose caterpillars strip oak and other leaves. Infestations from the early 1990s weakened the park's oak forests.",
@@ -35,7 +35,7 @@
  },
  "nameFrom": {
   "src": "wikipedia-title",
-  "at": "2026-12-19"
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "order-default",
@@ -45,6 +45,7 @@
   "rule": "legacy"
  },
  "alsoCalled": [
-  "Spongy (gypsy) moth"
+  "Spongy (gypsy) moth",
+  "Lymantria dispar"
  ]
 }

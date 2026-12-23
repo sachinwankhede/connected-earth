@@ -1,0 +1,15 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-22",
+  "reason": "R5a",
+  "steps": {
+   "check": {
+    "detail": "the name 'Leaf-cutter ant' is already the name of row pjt8xvnp (an accent or gray/grey is the same name)",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-23"
+ },
+ "key": "update:mfdq7qr7"
+}

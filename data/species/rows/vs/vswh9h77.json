@@ -4,7 +4,7 @@
  "desc": "",
  "ic": "grass",
  "latin": "Pyrus communis",
- "name": "European Pear",
+ "name": "Common pear",
  "sid": "vswh9h77",
  "sk": "taxon",
  "src": "addspecies",
@@ -36,8 +36,9 @@
   "at": "2026-12-18"
  },
  "nameFrom": {
-  "src": "wikipedia-redirect",
-  "at": "2026-12-19"
+  "src": "wikidata",
+  "id": "Q146281",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "plant",
@@ -46,5 +47,8 @@
  "descFrom": {
   "rule": "role-v1",
   "at": "2026-12-23"
- }
+ },
+ "alsoCalled": [
+  "European Pear"
+ ]
 }

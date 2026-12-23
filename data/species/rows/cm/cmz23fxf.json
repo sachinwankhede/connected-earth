@@ -4,7 +4,7 @@
  "desc": "",
  "ic": "sage",
  "latin": "Cylindropuntia echinocarpa",
- "name": "Cylindropuntia echinocarpa",
+ "name": "Wiggins' cholla",
  "sid": "cmz23fxf",
  "sk": "taxon",
  "src": "addspecies",
@@ -36,15 +36,17 @@
   "at": "2026-12-18"
  },
  "nameFrom": {
-  "src": "wikipedia-title",
-  "at": "2026-12-19"
+  "src": "wikidata",
+  "id": "Q149437",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "plant",
   "at": "2026-12-20"
  },
  "alsoCalled": [
-  "Cholla cactus"
+  "Cholla cactus",
+  "Cylindropuntia echinocarpa"
  ],
  "descFrom": {
   "rule": "role-v1",

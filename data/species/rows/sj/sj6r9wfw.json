@@ -1,6 +1,6 @@
 {
  "latin": "Oryza barthii",
- "name": "Oryza barthii",
+ "name": "Barth's rice",
  "tl": 1,
  "wiki": "Oryza barthii",
  "desc": "Wild rice and other grasses growing on wet, flooded ground. Hippos graze on grasses.",
@@ -36,8 +36,9 @@
   "at": "2026-12-18"
  },
  "nameFrom": {
-  "src": "wikipedia-title",
-  "at": "2026-12-19"
+  "src": "wikidata",
+  "id": "Q15296109",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "plant",
@@ -47,6 +48,7 @@
   "rule": "legacy"
  },
  "alsoCalled": [
-  "Wild rice & riverbank grasses"
+  "Wild rice & riverbank grasses",
+  "Oryza barthii"
  ]
 }

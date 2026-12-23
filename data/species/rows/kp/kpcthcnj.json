@@ -1,6 +1,6 @@
 {
  "latin": "Euterpe edulis",
- "name": "Euterpe edulis",
+ "name": "Assai palm",
  "tl": 1,
  "wiki": "Euterpe edulis",
  "desc": "An Atlantic Forest palm harvested for heart of palm until it became uncommon. Its fruits are a food for forest birds and mammals.",
@@ -35,8 +35,9 @@
   "at": "2026-12-19"
  },
  "nameFrom": {
-  "src": "wikipedia-title",
-  "at": "2026-12-19"
+  "src": "wikidata",
+  "id": "Q311356",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "plant",
@@ -46,6 +47,7 @@
   "rule": "legacy"
  },
  "alsoCalled": [
-  "Juçara palm"
+  "Juçara palm",
+  "Euterpe edulis"
  ]
 }

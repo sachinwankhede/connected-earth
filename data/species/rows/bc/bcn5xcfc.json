@@ -1,5 +1,5 @@
 {
- "latin": "Farfantepenaeus duorarum",
+ "latin": "Penaeus duorarum",
  "name": "Pink shrimp",
  "tl": 2,
  "wiki": "Farfantepenaeus duorarum",
@@ -16,24 +16,6 @@
   "rev": 1380140838,
   "at": "2026-12-18"
  },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Malacostraca",
-  "conf": 100,
-  "family": "Penaeidae",
-  "gname": "Farfantepenaeus duorarum (Burkenroad, 1939)",
-  "key": 2223845,
-  "kingdom": "Animalia",
-  "match": "exact",
-  "order": "Decapoda",
-  "phylum": "Arthropoda",
-  "rank": "SPECIES",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
- },
  "nameFrom": {
   "src": "gbif",
   "at": "2026-12-19",
@@ -45,5 +27,19 @@
  },
  "descFrom": {
   "rule": "legacy"
+ },
+ "tax": {
+  "kingdom": "Animalia",
+  "phylum": "Arthropoda",
+  "class": "Malacostraca",
+  "order": "Decapoda",
+  "family": "Penaeidae",
+  "rank": "SPECIES",
+  "key": 2223847,
+  "match": "exact",
+  "conf": 100,
+  "gname": "Penaeus duorarum Burkenroad, 1939",
+  "src": "gbif",
+  "at": "2026-12-23"
  }
 }

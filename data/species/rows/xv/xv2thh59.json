@@ -1,6 +1,6 @@
 {
  "latin": "Barringtonia acutangula",
- "name": "Barringtonia acutangula",
+ "name": "Freshwater mangrove",
  "tl": 1,
  "wiki": "Barringtonia acutangula",
  "desc": "A tree of the seasonally flooded forest that rings the lake and shelters young fish when the water rises.",
@@ -36,8 +36,9 @@
   "at": "2026-12-18"
  },
  "nameFrom": {
-  "src": "wikipedia-title",
-  "at": "2026-12-19"
+  "src": "wikidata",
+  "id": "Q2248481",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "plant",
@@ -47,6 +48,7 @@
   "rule": "legacy"
  },
  "alsoCalled": [
-  "Flooded-forest tree"
+  "Flooded-forest tree",
+  "Barringtonia acutangula"
  ]
 }

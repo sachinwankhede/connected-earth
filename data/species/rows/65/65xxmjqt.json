@@ -1,6 +1,6 @@
 {
  "latin": "Hyphaene petersiana",
- "name": "Hyphaene petersiana",
+ "name": "Makalani",
  "tl": 1,
  "wiki": "Hyphaene petersiana",
  "desc": "A palm of island and floodplain fringes whose fruit is eaten by elephants.",
@@ -35,8 +35,9 @@
   "at": "2026-12-18"
  },
  "nameFrom": {
-  "src": "wikipedia-title",
-  "at": "2026-12-19"
+  "src": "wikidata",
+  "id": "Q2704920",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "plant",
@@ -46,6 +47,7 @@
   "rule": "legacy"
  },
  "alsoCalled": [
-  "Makalani"
+  "Makalani",
+  "Hyphaene petersiana"
  ]
 }

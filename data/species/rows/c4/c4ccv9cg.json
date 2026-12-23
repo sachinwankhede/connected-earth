@@ -1,5 +1,5 @@
 {
- "latin": "Parahyaena brunnea",
+ "latin": "Hyaena brunnea",
  "name": "Brown hyena",
  "tl": 3,
  "wiki": "Brown hyena",
@@ -15,25 +15,6 @@
   "rev": 1390942593,
   "at": "2026-12-18"
  },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Mammalia",
-  "conf": 100,
-  "family": "Hyaenidae",
-  "gname": "Parahyaena brunnea (Thunberg, 1820)",
-  "key": 2433500,
-  "kingdom": "Animalia",
-  "match": "exact",
-  "order": "Carnivora",
-  "phylum": "Chordata",
-  "rank": "SPECIES",
-  "src": "gbif"
- },
- "cons": {
-  "c": "NT",
-  "q": "Q28157482",
-  "at": "2026-12-18"
- },
  "nameFrom": {
   "src": "wikipedia-title",
   "at": "2026-12-19"
@@ -44,5 +25,19 @@
  },
  "descFrom": {
   "rule": "legacy"
+ },
+ "tax": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "order": "Carnivora",
+  "family": "Hyaenidae",
+  "rank": "SPECIES",
+  "key": 5218780,
+  "match": "exact",
+  "conf": 100,
+  "gname": "Hyaena brunnea Thunberg, 1820",
+  "src": "gbif",
+  "at": "2026-12-23"
  }
 }

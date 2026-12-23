@@ -1,6 +1,6 @@
 {
  "latin": "Berberis microphylla",
- "name": "Berberis microphylla",
+ "name": "Box-leaved barberry",
  "tl": 1,
  "wiki": "Berberis microphylla",
  "desc": "A spiny shrub of the steppe and forest edge that bears dark berries in summer.",
@@ -34,8 +34,9 @@
   "at": "2026-12-19"
  },
  "nameFrom": {
-  "src": "wikipedia-title",
-  "at": "2026-12-19"
+  "src": "wikidata",
+  "id": "Q998775",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "plant",
@@ -45,6 +46,7 @@
   "rule": "legacy"
  },
  "alsoCalled": [
-  "Calafate"
+  "Calafate",
+  "Berberis microphylla"
  ]
 }

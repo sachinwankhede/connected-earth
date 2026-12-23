@@ -1,6 +1,6 @@
 {
  "latin": "Mauritia flexuosa",
- "name": "Mauritia flexuosa",
+ "name": "Muriti",
  "tl": 1,
  "wiki": "Mauritia flexuosa",
  "desc": "A palm of wet ground that Wikipedia says tapirs, peccaries, fish and monkeys depend on for its fruit. It marks the vereda wetlands.",
@@ -36,8 +36,9 @@
   "at": "2026-12-18"
  },
  "nameFrom": {
-  "src": "wikipedia-title",
-  "at": "2026-12-19"
+  "src": "wikidata",
+  "id": "Q1016320",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "plant",
@@ -47,6 +48,7 @@
   "rule": "legacy"
  },
  "alsoCalled": [
-  "Buriti palm"
+  "Buriti palm",
+  "Mauritia flexuosa"
  ]
 }
