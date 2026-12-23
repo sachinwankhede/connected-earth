@@ -1,11 +1,5 @@
 # REVIEW-53.md
 
-## Kings Mountain State Park (`sckingsmountain`)
-
-**Story** (47 words): Kings Mountain State Park is a state park located in the Piedmont region of South Carolina in York County. This large hilly park includes the Living History Farm, which is representative of a typical early 19th-century Piedmont farm. The park also surrounds Lake York and Lake Crawford.
-
-**Why it matters** (18 words): The park has connecting trails to the adjoining Kings Mountain National Military Park and Crowders Mountain State Park.
-
 ## Lake Greenwood State Park (`sclakegreenwood`)
 
 **Story** (32 words): Lake Greenwood State Park is a state park located near the town of Ninety Six in Greenwood County, South Carolina. The 914-acre park partially occupies a series of peninsulas bordering Lake Greenwood.
@@ -89,4 +83,10 @@
 **Story** (58 words): Urban St. Louis is located in Missouri, USA, with coordinates 38.63, -90.25. It is home to Forest Park, a public park in western St. Louis covering 1,326 acres that opened in 1876. The park features meadows, trees, ponds, lakes, and freshwater streams, and has restored prairie and wetlands areas that attract a greater variety of birds and wildlife.
 
 **Why it matters** (32 words): The park's restored natural habitats reduce flooding and attract an increased variety of birds and wildlife. These habitats provide homes for many species, including urban coyotes, peregrine falcons, Cooper's hawks, and raccoons.
+
+## Big Hill Pond State Park (`tnbighillpond`)
+
+**Story** (30 words): Big Hill Pond State Park is located in the southwestern part of McNairy County in southwestern Tennessee. The park covers an area of 4,138 acres and features Travis McNatt Lake.
+
+**Why it matters** (25 words): The floodplains of the Tuscumbia River and Cypress Creek contain small oxbow lakes and sloughs that provide desirable habitat for waterfowl, other wildlife, and fish.
 

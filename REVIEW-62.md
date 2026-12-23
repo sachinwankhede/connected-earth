@@ -1,11 +1,5 @@
 # REVIEW-62.md
 
-## Jefferson National Forest (`usjeffersonnationalfores`)
-
-**Story** (45 words): Jefferson National Forest was formed on April 21, 1936, in Virginia, West Virginia, Kentucky, and Tennessee. It was combined with another forest into an administrative entity covering land in the Appalachian Mountains. Animals such as the black bear, bobcat, and white-tailed deer inhabit the forests.
-
-**Why it matters** (28 words): The forests contain approximately 230,000 acres of old-growth forests representing all of the major forest communities found within them. The mountainous terrain supports over 50 species of trees.
-
 ## John Day Fossil Beds National Monument (`usjohndayfossilbedsnatio`)
 
 **Story** (40 words): John Day Fossil Beds National Monument is located in east-central Oregon. It covers 13,944 acres of semi-desert shrublands, riparian zones, and colorful badlands across three separate units. The park is known for its well-preserved layers of fossil plants and mammals.
@@ -89,4 +83,10 @@
 **Story** (45 words): Lost Trail National Wildlife Refuge is an 8,834-acre National Wildlife Refuge located in Montana, established in 1999. The refuge consists of prairie and wetlands, and has a wide diversity of plant and animal species. It is part of the Western Montana National Wildlife Refuge Complex.
 
 **Why it matters** (30 words): Both the threatened grizzly bear and the endangered gray wolf live in the region, while the refuge itself provides a home for over 100 species of birds and many mammals.
+
+## Lower Klamath National Wildlife Refuge (`uslowerklamathnationalwi`)
+
+**Story** (49 words): Lower Klamath National Wildlife Refuge is a National Wildlife Refuge of the United States on the border between California and Oregon. Established by President Theodore Roosevelt in 1908, it was the first waterfowl refuge in the United States. It includes shallow freshwater marshes, open water, grassy uplands, and croplands.
+
+**Why it matters** (30 words): Refuge objectives include the protection of habitat for flora and fauna, including migrating waterfowl, and preserving the biodiversity of the Klamath Basin. It works to integrate wetlands and sustainable agriculture.
 

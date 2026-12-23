@@ -1,11 +1,5 @@
 # REVIEW-63.md
 
-## Lower Klamath National Wildlife Refuge (`uslowerklamathnationalwi`)
-
-**Story** (49 words): Lower Klamath National Wildlife Refuge is a National Wildlife Refuge of the United States on the border between California and Oregon. Established by President Theodore Roosevelt in 1908, it was the first waterfowl refuge in the United States. It includes shallow freshwater marshes, open water, grassy uplands, and croplands.
-
-**Why it matters** (30 words): Refuge objectives include the protection of habitat for flora and fauna, including migrating waterfowl, and preserving the biodiversity of the Klamath Basin. It works to integrate wetlands and sustainable agriculture.
-
 ## Lyndon B. Johnson National Grassland (`uslyndonbjohnsonnational`)
 
 **Story** (48 words): Lyndon B. Johnson National Grassland covers 20,309 acres in the Great Plains of the northern part of Texas near Decatur. Named after former U.S. president Lyndon B. Johnson, it is located primarily in the northern part of Wise County, with a small portion extending into southern Montague County.
@@ -89,4 +83,10 @@
 **Story** (47 words): Moosehorn National Wildlife Refuge is located in Maine, USA. The Baring Division covers 20,016 acres and the Edmunds Division covers 8,735 acres. The refuge provides important feeding and nesting habitat for many bird species, including waterfowl, wading birds, shorebirds, upland game birds, songbirds, and birds of prey.
 
 **Why it matters** (30 words): The refuge manages the land to protect trust resources, which include migratory birds, endangered species, and wetlands. It is one of the northernmost National Wildlife Refuges in the Atlantic Flyway.
+
+## Natural Bridges National Monument (`usnaturalbridgesnational`)
+
+**Story** (40 words): Natural Bridges National Monument is located in southeast Utah, at the junction of White Canyon and Armstrong Canyon. It features three natural bridges named Kachina, Owachomo, and Sipapu, which were formed through erosion by water flowing in the stream bed.
+
+**Why it matters** (38 words): The monument protects a landscape featuring unique geological formations and native plant and animal species. Much of the ground is covered in communities of cryptobiotic soil crusts that prevent soil erosion and promote the retention of soil nutrients.
 

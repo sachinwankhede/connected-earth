@@ -1,11 +1,5 @@
 # REVIEW-46.md
 
-## Allegany State Park (`nyallegany`)
-
-**Story** (42 words): Allegany State Park covers 64,800 acres in western New York State, located in Cattaraugus County just north of the Allegheny National Forest in Pennsylvania. Referred to as the wilderness playground of Western New York, it features lakes, fire towers, and extensive forests.
-
-**Why it matters** (26 words): The park lies within the Allegheny Highlands forests ecoregion and provides a protected home for local wildlife such as the white-tailed deer and American black bear.
-
 ## Bear Mountain State Park (`nybearmountain`)
 
 **Story** (41 words): Bear Mountain State Park is a state park located on the west bank of the Hudson River in Rockland and Orange counties, New York. It lies within the Northeastern coastal forests ecoregion and includes Bear Mountain, Dunderberg Mountain, and West Mountain.
@@ -38,7 +32,7 @@
 
 ## Harriman State Park (`nyharriman`)
 
-**Story** (58 words): Harriman State Park is a state park in the U.S. state of New York, located in Rockland and Orange counties 30 miles north of New York City. Covering 48,556 acres, it is the state's second largest and features 31 lakes, multiple streams, and over 200 miles of trails. Mary Harriman proposed the creation of the park in 1909.
+**Story** (55 words): Harriman State Park is a 48,556-acre state park located in Rockland and Orange counties in the U.S. state of New York. It features over 200 miles of trails, 31 lakes, and multiple streams. Mary Harriman proposed the creation of the park in 1909, and a deed for the land was presented on October 29, 1910.
 
 **Why it matters** (33 words): The park lies within the Northeastern coastal forests ecoregion. On its northeastern edge, it borders Bear Mountain State Park and a forest reserve, while partly bordering the Sterling Forest reserve to the southwest.
 
@@ -89,4 +83,10 @@
 **Story** (41 words): Sampson State Park is a state park located in Seneca County, New York, on the east shore of Seneca Lake. The 2,070-acre state park is situated on the site of the former Sampson Naval Training Station and Sampson Air Force Base.
 
 **Why it matters** (30 words): The park provides a home for wildlife and plant species such as the Virginian Juniper, American beech, and Bur oak, while preserving the history of a former military training site.
+
+## Sterling Forest State Park (`nysterlingforest`)
+
+**Story** (31 words): Sterling Forest State Park covers 22,180 acres in the Ramapo Mountains in Orange County, New York. Established in 1998, the state park features lakes, reservoirs, and an eastern hardwood forest habitat.
+
+**Why it matters** (25 words): The park's forest habitat is important for the survival of several species, including timber rattlesnakes, black bear, fox, raptors, songbirds, and rare invertebrates and plants.
 

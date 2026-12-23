@@ -1,21 +1,22 @@
 {
- "story": "The Upper Mississippi River National Wildlife And Fish Refuge is located in Iowa, Illinois, Minnesota, and Wisconsin, USA. It is home to wildlife species such as the bald eagle, the monarch butterfly, and the eastern cottontail.",
- "matters": "The refuge shelters numerous native species like the monarch butterfly and the bald eagle, which interact with local plants and animals within the area.",
+ "story": "The Upper Mississippi River National Wildlife and Fish Refuge is a 240,000-acre, 261-mile-long National Wildlife Refuge located in and along the Upper Mississippi River, running from Wabasha, Minnesota, to Rock Island, Illinois. It features many wooded islands, sloughs, and hardwood forests where wildlife such as the canvasback duck, tundra swan, white-tailed deer, and muskrat live.",
+ "matters": "The refuge is an important element of the Mississippi Flyway. In its northern portion, it is located in the Driftless Area, a region of North America that remained free from ice during the last ice age.",
+ "article": "Upper Mississippi River National Wildlife and Fish Refuge",
  "id": "usuppermississippirivern",
  "name": "Upper Mississippi River National Wildlife And Fish Refuge",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 3422,
-  "candidatesTokenCount": 88,
-  "totalTokenCount": 3510,
+  "promptTokenCount": 4233,
+  "candidatesTokenCount": 141,
+  "totalTokenCount": 4374,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 3422
+    "tokenCount": 4233
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-22T15:09:22+00:00"
+ "at": "2026-12-23T22:31:31+00:00"
 }

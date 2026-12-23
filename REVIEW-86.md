@@ -1,11 +1,5 @@
 # REVIEW-86.md
 
-## Connecticut River Estuary (`xusct`)
-
-**Story** (42 words): The Connecticut River Estuary is located in the United States in Connecticut, where the Connecticut River discharges into Long Island Sound between Old Saybrook and Old Lyme. It is home to diverse species such as the American shad, osprey, and smooth cordgrass.
-
-**Why it matters** (25 words): The estuary features smooth cordgrass, which acts as an environmental engineer by accumulating sediment and building up land at the seaward edge of salt marshes.
-
 ## Rock Creek Park (`xusdc`)
 
 **Story** (52 words): Rock Creek Park is the oldest natural urban park in the National Park System, located in Washington, D.C., USA. Created by an act of Congress in 1890, the park covers 1,754 acres along the Rock Creek Valley. It is home to wildlife and plants including the white-tailed deer and the American beech.
@@ -89,4 +83,10 @@
 **Story** (36 words): Green Mountain National Forest is a national forest located in Vermont, situated in the Green Mountains. Established in 1932, the forest supports wildlife including beaver, moose, coyote, black bear, white-tailed deer, wild turkey, and ruffed grouse.
 
 **Why it matters** (27 words): It is a temperate broadleaf and mixed forest typical of the New England/Acadian forests ecoregion, and is one of only two national forest areas in New England.
+
+## Nuratau-Kyzylkum Biosphere Reserve (`xuzb`)
+
+**Story** (25 words): The Nuratau-Kyzylkum Biosphere Reserve is located in Uzbekistan. It conserves the landscapes and cultural assets of the Nuratau Mountain Range and the adjacent Kyzylkum Desert.
+
+**Why it matters** (28 words): The reserve is the only place in the world where the endangered Severtsov wild sheep still roam in the wild. It also protects unique flora and fruit trees.
 

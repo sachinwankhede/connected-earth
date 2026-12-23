@@ -1,25 +1,25 @@
 {
  "verdict": "ok",
  "problems": [],
- "reason": "The information provided in the texts is supported by the source data and is written in a tone appropriate for children.",
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Keyhole Reservoir State Park is located in Wyoming, USA. It is home to wildlife species including the pronghorn, mule deer, and Canada goose.",
- "matters": "The park provides a natural habitat where animals such as the mallard feed on alfalfa and black medick.",
+ "story": "Keyhole State Park is a public recreation area surrounding Keyhole Reservoir, located ten miles northeast of Moorcroft in Crook County, Wyoming. Completed in 1952, the reservoir was formed by the Keyhole Dam project of the United States Bureau of Reclamation.",
+ "matters": "The reservoir provides storage for fish and wildlife conservation, irrigation, flood control, and recreation. Its waters are allocated by compact to go ninety percent to South Dakota and ten percent to Wyoming.",
  "id": "wykeyholereservoir",
  "name": "Keyhole Reservoir State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 2082,
-  "candidatesTokenCount": 46,
-  "totalTokenCount": 2128,
+  "promptTokenCount": 3323,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 3360,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2082
+    "tokenCount": 3323
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T10:26:10+00:00"
+ "at": "2026-12-23T22:45:26+00:00"
 }

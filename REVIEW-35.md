@@ -1,11 +1,5 @@
 # REVIEW-35.md
 
-## Rock Bridge Memorial State Park (`morockbridgememori`)
-
-**Story** (44 words): Rock Bridge Memorial State Park is a geological preserve and public recreation area located in Boone County, Missouri. Opened in 1967, the 2,273-acre state park is home to 12 caves and features karst landforms including sinkholes, an underground stream, and a natural rock bridge.
-
-**Why it matters** (18 words): The park is the only known home of Kenkia glandulosa, a flatworm commonly known as the pink planarian.
-
 ## Route 66 State Park (`moroute66`)
 
 **Story** (48 words): Route 66 State Park is a public recreation area encompassing 424 acres on the Meramec River at the site of the former town of Times Beach, Missouri. Fields of wild grass and brush now grow where homes of evacuated residents formerly stood, and deserted streets line the park.
@@ -14,9 +8,9 @@
 
 ## Saint Francois State Park (`mosaintfrancois`)
 
-**Story** (54 words): Saint Francois State Park is located in Missouri, USA. In Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources. As of 2026 the division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
+**Story** (35 words): Saint Francois State Park is located in Missouri, USA. In the state of Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
-**Why it matters** (23 words): The parks system includes approximately 3,500 campsites, 194 cabins, and 1,000 miles of trails, including the longest developed rails-to-trail project in the nation.
+**Why it matters** (29 words): As of 2026 the division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry, which together total more than 160,000 acres.
 
 ## Sam A. Baker State Park (`mosamabaker`)
 
@@ -89,4 +83,10 @@
 **Story** (37 words): Holmes County State Park is a public recreation area in Mississippi, USA, located six miles southwest of Durant. Development was begun in 1935 by the CCC. The state park features two lakes, English Lake and Odum Lake.
 
 **Why it matters** (19 words): The park is significant for its 1930s rustic style architecture, with buildings designed to integrate with the natural landscape.
+
+## Hugh White State Park (`mshughwhite`)
+
+**Story** (34 words): Hugh White State Park is a public recreation area located off Mississippi Highway 8, five miles east of Grenada in Mississippi, USA. It is named after Hugh L. White, a former governor of Mississippi.
+
+**Why it matters** (11 words): The park features boating, waterskiing, and fishing on 64,000-acre Grenada Lake.
 

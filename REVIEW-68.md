@@ -1,11 +1,5 @@
 # REVIEW-68.md
 
-## William B. Bankhead National Forest (`uswilliambbankheadnation`)
-
-**Story** (45 words): The William B. Bankhead National Forest is located in northwestern Alabama, around the town of Double Springs, and covers 181,230 acres. Known as the land of a thousand waterfalls, this national forest is home to Alabama's only National Wild and Scenic River, the Sipsey Fork.
-
-**Why it matters** (31 words): Within the forest lies the Sipsey Wilderness, which hosts a host of wildlife, swift streams, limestone bluffs, and waterfalls, and the forest also surrounds the western portion of Lewis Smith Lake.
-
 ## Wupatki National Monument (`uswupatkinationalmonumen`)
 
 **Story** (31 words): Wupatki National Monument is located in north-central Arizona, near Flagstaff. Established in 1924, it spans 35,422 acres and is rich in Native American archaeological sites built by the Ancient Pueblo People.
@@ -14,9 +8,9 @@
 
 ## Antelope Island State Park (`utantelopeisland`)
 
-**Story** (43 words): Antelope Island State Park is located in Utah, USA, and is protected as the largest of ten islands within the Great Salt Lake. Covering an area of 42 square miles, it holds populations of pronghorn, bighorn sheep, American bison, and millions of waterfowl.
+**Story** (38 words): Antelope Island State Park is the largest of ten islands located within the Great Salt Lake in Utah, covering an area of 42 square miles. It holds populations of pronghorn, bighorn sheep, American bison, and millions of waterfowl.
 
-**Why it matters** (23 words): The park houses the Antelope Island bison herd, which has proven to be a valuable genetic pool for bison breeding and conservation purposes.
+**Why it matters** (19 words): The Antelope Island bison herd has proven to be a valuable genetic pool for bison breeding and conservation purposes.
 
 ## Coral Pink Sand Dunes State Park (`utcoralpinksanddun`)
 
@@ -44,9 +38,9 @@
 
 ## Escalante State Park (`utescalante`)
 
-**Story** (24 words): Escalante State Park is located in Utah, USA. Species found in the park include the Utah juniper, Pinyon pine, Mule deer, and Black-tailed jackrabbit.
+**Story** (46 words): Escalante State Park is a state park in Utah, United States, located 0.8 km north of Escalante. Officially opened to the public as a state park in 1976, it features a high mesa with petrified logs preserved as fossils from 135 to 155 million years ago.
 
-**Why it matters** (19 words): The park provides a habitat where species such as the rock squirrel eat the Utah juniper and Pinyon pine.
+**Why it matters** (38 words): The park environment is dominated by pinyon pine and Utah juniper, hosting wildlife such as pronghorn antelope, coyote, and mule deer. Wide Hollow Reservoir provides a wetland habitat supporting over 100 bird species, including bald eagles and osprey.
 
 ## Fremont Indian State Park and Museum (`utfremontindian`)
 
@@ -89,4 +83,10 @@
 **Story** (27 words): Jordan River OHV/ Modelport State Park is located in Utah, USA. It is home to many species such as the North American beaver, Mallard, and Red fox.
 
 **Why it matters** (26 words): The park shelters various animals and plants that interact within the local ecosystem, including the Red fox which preys on the Mallard and North American beaver.
+
+## Kodachrome Basin State Park (`utkodachromebasin`)
+
+**Story** (53 words): Kodachrome Basin is a state park of Utah, United States, situated 5,800 feet above sea level. Designated a state park in 1962, the area features rare sandstone spires and columns called sand pipes. Native Americans were the first to wander through the area, and cattlemen later used the basin as a winter pasture.
+
+**Why it matters** (27 words): The geologic interests of the park include sandstone spires that are rarely found elsewhere. Visitors can enjoy photography, wildlife watching, camping, and hiking the park's several trails.
 

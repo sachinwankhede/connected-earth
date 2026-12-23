@@ -1,11 +1,5 @@
 # REVIEW-77.md
 
-## Pine-Popple Wild Rivers (`wipinepopplewildri`)
-
-**Story** (21 words): Pine-Popple Wild Rivers is located in Wisconsin, USA. Animals such as the black bear, American beaver, and white-tailed deer live there.
-
-**Why it matters** (17 words): The location is recorded in GBIF with species occurrences within about 3.4 km of the park location.
-
 ## Rib Mountain State Park (`wiribmountain`)
 
 **Story** (50 words): Rib Mountain State Park is a state park located in central Marathon County, Wisconsin, United States. The 1,528-acre park sits on Rib Mountain, a 1,942 feet monadnock located southwest of downtown Wausau. The ridge served as a lookout and navigational landmark for both the local Ojibwe and early European explorers.
@@ -68,9 +62,9 @@
 
 ## Bluestone Lake State Park (`wvbluestonelake`)
 
-**Story** (26 words): Bluestone Lake State Park is located in West Virginia, USA. Animals living near this location include the American black bear, white-tailed deer, and eastern gray squirrel.
+**Story** (46 words): Bluestone Lake State Park encompasses portions of Bluestone Lake, located on the New River near Hinton in West Virginia. At normal pool level, the lake impounds a 10.7-mile stretch of the New River and the Bluestone River, and it is normally approximately 2,040 acres in size.
 
-**Why it matters** (15 words): Wildlife interactions recorded here include the American black bear eating red oak and white-tailed deer.
+**Why it matters** (29 words): The West Virginia Division of Natural Resources operates Bluestone State Park and Bluestone Wildlife Management Area, which encompass portions of the lake where camping and other activities are available.
 
 ## Cacapon Resort State Park (`wvcacaponresort`)
 
@@ -89,4 +83,10 @@
 **Story** (44 words): Cass Scenic Railroad State Park is located in Cass, Pocahontas County, West Virginia, USA. It includes the historic company town of Cass and a heritage railway founded in 1901. Visitors ride historic converted log cars pushed by geared logging locomotives up Back Allegheny Mountain.
 
 **Why it matters** (29 words): The park preserves a piece of the history of the timber industry in West Virginia, featuring the former company town and rare locomotives maintained by a dedicated shop crew.
+
+## Cedar Creek State Park (`wvcedarcreek`)
+
+**Story** (30 words): Cedar Creek State Park is sited on 2,588 acres along Cedar Creek in Gilmer County, West Virginia. Two of the buildings at the park are historical restorations of pioneer days.
+
+**Why it matters** (16 words): The park features historical buildings including a log cabin and the Pine Run One Room School.
 

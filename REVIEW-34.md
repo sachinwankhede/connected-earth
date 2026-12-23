@@ -6,12 +6,6 @@
 
 **Why it matters** (25 words): The rare pale green orchid can be found in the natural area, which also features pin oak, swamp white oak, bur oak, and silver maple.
 
-## Lake Wappappello State Park (`molakewappappello`)
-
-**Story** (21 words): Lake Wappappello State Park is located in Missouri, USA. Species found in the park include the whitetaileddee and the Turkey Vulture.
-
-**Why it matters** (18 words): The park is part of the state parks system of Missouri, administered by the Division of State Parks.
-
 ## Lewis and Clark State Park (`molewisandclark`)
 
 **Story** (23 words): Lewis and Clark State Park is located in Missouri, USA. It is part of the state parks and state historic sites in Missouri.
@@ -89,4 +83,10 @@
 **Story** (37 words): Robertsville State Park is a public recreation area bordering the Meramec River in unincorporated Robertsville in Franklin County, Missouri. The state park covers 1,225 acres and includes a boat launch, campground, playground, picnic shelters, and hiking trails.
 
 **Why it matters** (19 words): The land was once owned by Edward James Roberts, who moved to the area at age 14 in 1831.
+
+## Rock Bridge Memorial State Park (`morockbridgememori`)
+
+**Story** (44 words): Rock Bridge Memorial State Park is a geological preserve and public recreation area located in Boone County, Missouri. Opened in 1967, the 2,273-acre state park is home to 12 caves and features karst landforms including sinkholes, an underground stream, and a natural rock bridge.
+
+**Why it matters** (18 words): The park is the only known home of Kenkia glandulosa, a flatworm commonly known as the pink planarian.
 

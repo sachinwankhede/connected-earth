@@ -336,6 +336,12 @@ Story: Lake of The Ozarks State Park is located in Missouri, USA.
 
 Why: In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
+## Lake Wappappello State Park (`molakewappappello`) - story has 106 characters (the place check needs 120 to 620)
+
+Story: Lake Wappappello State Park is located in Missouri, USA. It is part of the state parks system of Missouri.
+
+Why: The parks system in Missouri is administered by the Division of State Parks of the Missouri Department of Natural Resources.
+
 ## Saint Joe State Park (`mosaintjoe`) - story has 107 characters (the place check needs 120 to 620)
 
 Story: Saint Joe State Park is located in Missouri, USA. Species such as the Elk and White-tailed deer live there.

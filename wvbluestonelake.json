@@ -1,21 +1,22 @@
 {
- "story": "Bluestone Lake State Park is located in West Virginia, USA. Animals living near this location include the American black bear, white-tailed deer, and eastern gray squirrel.",
- "matters": "Wildlife interactions recorded here include the American black bear eating red oak and white-tailed deer.",
+ "story": "Bluestone Lake State Park encompasses portions of Bluestone Lake, located on the New River near Hinton in West Virginia. At normal pool level, the lake impounds a 10.7-mile stretch of the New River and the Bluestone River, and it is normally approximately 2,040 acres in size.",
+ "matters": "The West Virginia Division of Natural Resources operates Bluestone State Park and Bluestone Wildlife Management Area, which encompass portions of the lake where camping and other activities are available.",
+ "article": "Bluestone Lake",
  "id": "wvbluestonelake",
  "name": "Bluestone Lake State Park",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 2450,
-  "candidatesTokenCount": 69,
-  "totalTokenCount": 2519,
+  "promptTokenCount": 3058,
+  "candidatesTokenCount": 116,
+  "totalTokenCount": 3174,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2450
+    "tokenCount": 3058
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T00:12:59+00:00"
+ "at": "2026-12-23T22:36:16+00:00"
 }

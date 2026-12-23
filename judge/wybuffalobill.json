@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the park's location, history, and wildlife.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Buffalo Bill State Park is a public recreation area in Wyoming, USA, surrounding the reservoir formed by the Buffalo Bill Dam on the Shoshone River. Established in 1957 and rebuilt in 1993, the park occupies the Shoshone Canyon portion of the Shoshone River in the Rocky Mountains of northwestern Wyoming.",
+ "matters": "The park area is part of the Absaroka Range and supports various animal species including the bald eagle, Canada goose, and great blue heron.",
+ "id": "wybuffalobill",
+ "name": "Buffalo Bill State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2267,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 2315,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2267
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T22:44:55+00:00"
+}

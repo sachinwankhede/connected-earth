@@ -1,11 +1,5 @@
 # REVIEW-39.md
 
-## Morrow Mountain State Park (`ncmorrowmountain`)
-
-**Story** (49 words): Morrow Mountain State Park is a state park in Stanly County, North Carolina, U.S., located within the Uwharrie Mountains. Development began in the 1930s, and the park opened to the public in the summer of 1939. It is named for James McKnight Morrow, who donated land to the State.
-
-**Why it matters** (24 words): The park contains the Yadkin-Pee Dee River, one of central North Carolina's largest river systems. It also preserves ancient volcanic rocks and regional history.
-
 ## Mount Mitchell State Park (`ncmountmitchell`)
 
 **Story** (51 words): Mount Mitchell State Park is a 4,789-acre North Carolina state park established in 1915 in the United States. It includes the peak of Mount Mitchell, which is the highest peak east of the Mississippi River. The park also encompasses several other peaks that top out at over 6,000 feet in elevation.
@@ -89,4 +83,10 @@
 **Story** (25 words): Pioneer State Library Park is located in North Dakota, USA. It is home to various species including the American Robin, House Sparrow, and Fox squirrel.
 
 **Why it matters** (22 words): The park supports local wildlife interactions, such as the Black-capped Chickadee eating Common sunflower and the Hunt Bumble Bee eating Spear Thistle.
+
+## Turtle River State Park (`ndturtleriver`)
+
+**Story** (43 words): Turtle River State Park is a public recreation area occupying 775 acres on the Turtle River, two miles north of the community of Arvilla in Grand Forks County, North Dakota. Established in 1934, the state park saw development by the Civilian Conservation Corps.
+
+**Why it matters** (18 words): The park provides a public recreation area where activities include camping, cross-country skiing, fishing, hiking, and mountain biking.
 

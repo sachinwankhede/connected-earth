@@ -1,11 +1,5 @@
 # REVIEW-44.md
 
-## Lincoln National Forest (`nmlincolnnationalf`)
-
-**Story** (45 words): Lincoln National Forest is located in southern New Mexico, covering 1.1 million acres. Established in 1902 as the Lincoln Forest Reserve, it contains three major mountain ranges: Sacramento, Guadalupe, and Capitan. The area includes environments ranging from desert to heavily forested mountains and sub-alpine grasslands.
-
-**Why it matters** (32 words): The lands of the Lincoln National Forest contribute clean air, water, and soil to the environment. They include important local timber resources, protected wilderness areas, and popular recreation and winter sports areas.
-
 ## Living Desert State Park (`nmlivingdesert`)
 
 **Story** (25 words): Living Desert State Park is located in New Mexico, USA. It is home to various species such as the vine-cactus, cowtongue cactus, and white-tailed deer.
@@ -89,4 +83,10 @@
 **Story** (43 words): Mesa Verde National Park occupies 52,485 acres in Montezuma County, Colorado, near the Four Corners region of the American Southwest. Established in 1906, it is the largest archaeological preserve in the United States and protects more than 5,000 sites, including 600 cliff dwellings.
 
 **Why it matters** (32 words): The national park protects some of the best-preserved Ancestral Puebloan ancestral sites in the United States. It includes structures such as Cliff Palace, one of the largest cliff dwellings in North America.
+
+## Rocky Mountain National Park (`nprockymountain`)
+
+**Story** (44 words): Rocky Mountain National Park is located in north-central Colorado, within the Front Range of the Rocky Mountains. Established on January 26, 1915, the park encompasses 265,461 acres of federal land. It features mountains, alpine lakes, and wildlife ranging from wooded forests to mountain tundra.
+
+**Why it matters** (28 words): The Continental Divide runs directly through the center of the park, and national forest lands surround it on all sides to help protect the region for future generations.
 

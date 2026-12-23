@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1194 passed, 99 flagged. Read only these; the judge flags or passes and never edits.
+1198 passed, 94 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -458,19 +458,19 @@ Problems: near-duplicate of the draft for mobabler
 
 Judge: The texts accurately reflect the information provided in the source text regarding the park's location and the administrative details of the Missouri state park system. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Edward "ted" and Pat Jones-confluence Point State Park is located in Missouri, USA. In Missouri state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+Story: Edward "ted" and Pat Jones-confluence Point State Park is located in Missouri, USA. In the U.S. state of Missouri state parks are administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
-Why: As of 2026 the division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry, which together total more than 160,000 acres.
+Why: As of 2026 the division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
 
 ## Saint Francois State Park (`mosaintfrancois`)
 
-Problems: near-duplicate of the draft for moedwardtedandp
+Problems: near-duplicate of the draft for mobabler
 
-Judge: The provided texts accurately reflect the information found in the source material regarding the administration and statistics of the Missouri state park system. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The texts are accurate based on the provided source material and are written in a tone appropriate for children. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Saint Francois State Park is located in Missouri, USA. In Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources. As of 2026 the division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
+Story: Saint Francois State Park is located in Missouri, USA. In the state of Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
-Why: The parks system includes approximately 3,500 campsites, 194 cabins, and 1,000 miles of trails, including the longest developed rails-to-trail project in the nation.
+Why: As of 2026 the division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry, which together total more than 160,000 acres.
 
 ## Legion Lake State Park (`mslegionlake`)
 
@@ -542,6 +542,16 @@ Story: State Park & Rec Dept 1 is located in Oregon, USA. It is home to species 
 
 Why: It shelters various recorded species including the American Robin, which eats White Clover, and the Seven-spot Ladybird, which eats White Clover, Curled Dock, and Spear Thistle.
 
+## Fisherman's (`rifishermans`)
+
+Problems: The texts describe a location in California, while the source file identifies Fisherman's as a forest in Rhode Island.
+
+Judge: The provided texts describe a completely different location than the one specified in the source file's primary data section. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Marconi, formerly called Fisherman's, is located in Marin County, California, United States on the northeast shore of Tomales Bay. Inhabitants of an old Native American settlement shipped seafood from here, and the Marconi Wireless Company later established a transpacific wireless telegraph station at the site.
+
+Why: The California State Parks system took over the site in the 1980s and now operates it as the Marconi Conference Center State Historic Park.
+
 ## Raymond (`riraymond`)
 
 Problems: the place article "Raymond" is about the given name, so the story was written from the wrong page (spot check, PR 2243)
@@ -552,25 +562,25 @@ Story: Raymond is located in Rhode Island, USA. Species such as the Common Green
 
 Why: It supports various species that interact through feeding links, such as the Black-capped Chickadee, Tufted Titmouse, and Northern Cardinal eating Common Greenbrier and Asian Bittersweet.
 
-## Fort Pillow State Historic Park (`tnfortpillow`)
-
-Problems: The texts describe a site of a massacre involving the killing of soldiers who were attempting to surrender.
-
-Judge: The source text contains graphic descriptions of a massacre and the killing of prisoners, which is not suitable for a children-friendly nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Fort Pillow State Historic Park is a state park located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre area preserves the American Civil War site of the Battle of Fort Pillow and has a museum and interpretive sites.
-
-Why: The park preserves historic earthworks that were added to the National Register of Historic Places in 1973 and designated as a National Historic Landmark in 1974.
-
 ## Natchez Trace State Park (`tnnatcheztrace`)
 
-Problems: The text claims the park covers more than 48,000 acres, but the source states the park is 10,154 acres.
+Problems: The text states the park covers more than 48,000 acres, while the source text specifies the park was 10,154 acres.
 
-Judge: The acreage stated in the story contradicts the specific park size provided in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The acreage figure provided in the story contradicts the specific historical size mentioned in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Natchez Trace State Park is a state park located in western Tennessee, in the United States. It covers more than 48,000 acres and was named for the historic Natchez Trace woodland path. The area includes four lakes, campgrounds, and hiking trails.
+Story: Natchez Trace State Park is located in western Tennessee, in the United States, across Carroll, Henderson, and Benton counties. Built during the New Deal on land bought from residents who could no longer farm due to erosion, the park covers more than 48,000 acres. It features several wilderness trails, camping, horseback riding, and waterfront activities.
 
-Why: The park was built during the New Deal on land bought from residents who could no longer farm due to erosion.
+Why: The park was named for the historic Natchez Trace woodland path, an important wilderness trail during the late 18th and early 19th centuries. A western spur of the trace ran through part of the modern-day park.
+
+## Nathan Bedford Forrest State Park (`tnnathanbedfordfor`)
+
+Problems: The text mentions the park was established in 1929, but the source text states it was established as a memorial park in 1929.
+
+Judge: The texts omit the context that the park is named after a controversial historical figure, which is essential for a balanced and accurate description of a place named after a KKK leader. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Nathan Bedford Forrest State Park is situated on the western shore of the Kentucky Lake impoundment of the Tennessee River in Benton County, Tennessee. Established in 1929, the park consists of 2,587 acres. It features Pilot Knob, which is one of the highest points in West Tennessee.
+
+Why: The park encompasses part of the operational area of the 1864 Battle of Johnsonville and features Pilot Knob, which offers a direct line of fire into the historical Federal fortifications.
 
 ## Pickett (`tnpickett`)
 
@@ -602,6 +612,26 @@ Story: Beltrami Wildlife Management Area is located in Minnesota, USA. Recorded 
 
 Why: The American black bear lives here and has a recorded feeding link to the groundhog and lowbush blueberry found within the area.
 
+## George Washington Memorial Parkway (`usgeorgewashingtonmemori`)
+
+Problems: says the parkway connects to the Palisades and is an extension of the DC park system; the article only mentions views and a historical plan (spot check, PR 2247)
+
+Judge: The texts accurately reflect the information provided in the source text regarding the location, length, and purpose of the George Washington Memorial Parkway. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: The George Washington Memorial Parkway is a 25-mile-long limited-access parkway located in the District of Columbia, Maryland, and Virginia, United States. Maintained by the National Park Service, it runs along the south bank of the Potomac River from Mount Vernon to McLean, Virginia.
+
+Why: The parkway connects to the Potomac Palisades and serves as an extension of the District of Columbia park system, protecting natural and historic areas along the river.
+
+## Mojave National Preserve (`usmojavenationalpreserve`)
+
+Problems: says the preserve is in California and Nevada; the article says San Bernardino County, California (spot check, PR 2247)
+
+Judge: The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Mojave National Preserve is a US National Preserve located in the Mojave Desert of California, Nevada, USA. Established in 1994, it spans 1,542,776 acres and features the Kelso Dunes, volcanic formations, and the largest and densest Joshua tree forest in the world.
+
+Why: The endangered desert tortoise population faces a significant threat within the preserve. Additionally, the prairie falcon and the bighorn sheep are both at a risk within the preserve.
+
 ## Point Reyes National Seashore (`uspointreyesnationalseas`)
 
 Problems: The claim 'No other U.S. national park south of Alaska hosts breeding hoofed megafauna and marine megafauna' is inaccurate because the source text specifies 'breeding ungulate and pinniped megafauna' and defines megafauna as > 500 pounds, whereas the text uses broader, less precise terms.
@@ -622,16 +652,6 @@ Story: San Bernardino National Forest is a United States national forest in Sout
 
 Why: The reserve was created for the protection of watersheds and water resources. It contains an estimated 87,400 acres of old growth.
 
-## Antelope Island State Park (`utantelopeisland`)
-
-Problems: The text claims the island is the largest of ten islands within the Great Salt Lake, but the source text does not provide a count of the islands.
-
-Judge: The claim about the number of islands is not supported by the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Antelope Island State Park is located in Utah, USA, and is protected as the largest of ten islands within the Great Salt Lake. Covering an area of 42 square miles, it holds populations of pronghorn, bighorn sheep, American bison, and millions of waterfowl.
-
-Why: The park houses the Antelope Island bison herd, which has proven to be a valuable genetic pool for bison breeding and conservation purposes.
-
 ## Jordan River OHV/ Modelport State Park (`utjordanriverohvmo`)
 
 Problems: The Red fox preys on the North American beaver.
@@ -644,33 +664,23 @@ Why: The park shelters various animals and plants that interact within the local
 
 ## Starvation State Park (`utstarvation`)
 
-Problems: The text refers to the park as 'Starvation State Park' instead of its current official name, 'Fred Hayes State Park at Starvation'.
+Problems: The text refers to the park as 'Starvation State Park' while the source states it was renamed 'Fred Hayes State Park at Starvation' in 2019.
 
-Judge: The text uses an outdated name for the park, which is confusing and inaccurate according to the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The name used in the text is outdated according to the provided source material. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Fred Hayes State Park at Starvation is a state park located in Duchesne County, Utah, United States. Established in 1972, the park features the 3,495-acre Starvation Reservoir and is known for its scenic high-desert landscape and diverse fishery.
+Story: Fred Hayes State Park at Starvation is a state park in Duchesne County, Utah, United States, featuring the Starvation Reservoir. Established in 1972, the park features a marina and a 54-unit RV campground.
 
-Why: The reservoir is fed by the Strawberry River in the Uinta Basin and is part of the Central Utah Project – Bonneville Unit. It is known for its diverse fishery, including walleye, smallmouth bass, rainbow trout, and brown trout.
-
-## Andy Guest/Shenandoah River State Park (`vaandyguestshenand`)
-
-Problems: The claim that the American black bear 'preys on white-tailed deer' is technically supported by the data, but presenting this predatory behavior in a nature atlas for children is unsuited to the target audience.
-
-Judge: While the feeding relationship is documented in the source, describing predation is generally considered unsuited for a children-friendly nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Andy Guest/Shenandoah River State Park is located in Virginia, USA. Animals such as the American black bear, white-tailed deer, and milk snake live in this state park.
-
-Why: The park shelters various recorded species including the American black bear, which preys on white-tailed deer, and birds that eat flowering dogwood.
+Why: The reservoir is fed by the Strawberry River in the Uinta Basin and is part of the Central Utah Project.
 
 ## Button Bay State Park (`vtbuttonbay`)
 
-Problems: The text states the Button Point Natural Area is a "14-acre site" in the source, but the STORY text omits the 4 acres of land not accounted for by the island and peninsula.
+Problems: The text states the Button Point Natural Area is a 14-acre site, but the story claims it is an 8-acre peninsula.
 
-Judge: The STORY text provides an incomplete description of the Button Point Natural Area size compared to the source text, leading to a mathematical inconsistency. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The story incorrectly describes the size of the Button Point Natural Area by conflating the total area with the size of the peninsula. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Button Bay State Park is a 253-acre state park located on the shore of Button Bay on Lake Champlain in Ferrisburgh, Vermont, United States. The park includes the Button Point Natural Area, featuring a 2-acre Button Island and an 8-acre peninsula with a mature forest stand.
+Story: Button Bay State Park is a 253-acre state park located in Ferrisburgh, Vermont, United States, on the shore of Button Bay on Lake Champlain. It includes the Button Point Natural Area, which features an 8-acre peninsula with a mature forest stand and Button Island.
 
-Why: The park provides a home for wildlife watching and includes the Button Point Natural Area, which features a mature forest stand on an 8-acre peninsula.
+Why: The park includes the Button Point Natural Area and provides habitat for wildlife watching, with species such as the Black-capped Chickadee, Mallard, and White Oak recorded nearby.
 
 ## Columbia Hills State Park (`wacolumbiahills`)
 
@@ -678,29 +688,9 @@ Problems: The text refers to the park as 'Columbia Hills State Park' while the s
 
 Judge: The name of the park is incomplete according to the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Columbia Hills State Park is a Washington state park located in Klickitat County. Created in 2003, the park occupies 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. It features petroglyph panels saved from inundation by the nearby Dalles Dam.
+Story: Columbia Hills State Park is a Washington public recreation area located in Klickitat County. Occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River, the state park was created in 2003 with the merger of Horsethief Lake State Park and Dalles Mountain Ranch.
 
-Why: The park provides a public recreation area featuring camping, boating, picnicking, fishing, swimming, windsurfing, rock climbing, and hiking on twelve miles of trails.
-
-## Miller Peninsula (`wamillerpeninsula`)
-
-Problems: The phrase 'preys on the glaucous-winged gull' is unsuited to children.
-
-Judge: While the biological claim is supported by the source, the description of predation is too graphic for a children-friendly nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Miller Peninsula State Park is located on the north side of the Miller Peninsula in Washington, USA. The park contains 2,884 acres of public land that is mostly undeveloped.
-
-Why: The park is home to species such as the bald eagle, which preys on the glaucous-winged gull.
-
-## Squak Mountain (`wasquakmountain`)
-
-Problems: The text includes graphic descriptions of a plane crash and murders.
-
-Judge: The source text contains detailed accounts of violent deaths and crimes that are inappropriate for a children-friendly nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Squak Mountain is a mountain in Washington, USA, forming part of the Issaquah Alps mountain chain. Formed in 1972, Squak Mountain State Park covers 1,545 acres of the mountain. Much of its watershed drains into Lake Sammamish.
-
-Why: The mountain has been preserved from development due to the dangers posed by abandoned coal mines. Its major attraction is its urban wilderness.
+Why: Several petroglyph panels that were saved from inundation by the nearby Dalles Dam have been installed in the park.
 
 ## Laponian Area (`whlaponia`)
 
@@ -732,16 +722,6 @@ Story: The Whale Sanctuary of El Vizcaíno is located in Baja California Sur, Me
 
 Why: It is an important habitat for reproducing and wintering gray whales, harbor seals, California sea lions, northern elephant seals, blue whales, and four species of endangered marine turtles. It also serves as an important refuge for waterfowl in the winter.
 
-## Devil's Lake State Park (`widevilslakestatep`)
-
-Problems: The text states the park contains approximately eleven miles of the Ice Age Trail, while the source text specifies the park contains approximately eleven miles of the 1,200-mile Ice Age Trail, but also lists the Ice Age National Scenic Trail as 13.7 miles within the park.
-
-Judge: The information regarding the length of the Ice Age Trail within the park is inconsistent with the source text provided. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Devil's Lake State Park is located in the Baraboo Range in eastern Sauk County, Wisconsin, United States. It encompasses 9,217 acres and is the largest state park in Wisconsin. The park is known for its quartzite bluffs along Devil's Lake.
-
-Why: The Southern portion of the Baraboo Hills is a National Natural Landmark and one of the Last Great Places. The park contains approximately eleven miles of the Ice Age Trail.
-
 ## Sauk Prairie State Recreation Area (`wisaukprairie`)
 
 Problems: The species names are truncated or incomplete, such as 'downyrattlesna', 'americangoldfi', 'northernamberb', 'commoneasternb', 'asiangypsymoth', 'westernharvest', 'whitetaileddee', 'virginiaopossu', and 'timberrattlesn'.
@@ -752,26 +732,6 @@ Story: Sauk Prairie State Recreation Area is in Wisconsin, USA. Species found he
 
 Why: This location features recorded species occurrences and biotic interaction data within the park location from PAD-US boundary.
 
-## Bluestone Lake State Park (`wvbluestonelake`)
-
-Problems: The text claims the American black bear eats white-tailed deer.
-
-Judge: While the source data contains a record of this interaction, presenting it as a primary 'wildlife interaction' for a children's atlas is inappropriate due to the graphic nature of predation. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Bluestone Lake State Park is located in West Virginia, USA. Animals living near this location include the American black bear, white-tailed deer, and eastern gray squirrel.
-
-Why: Wildlife interactions recorded here include the American black bear eating red oak and white-tailed deer.
-
-## Buffalo Bill State Park (`wybuffalobill`)
-
-Problems: The text claims the park was established in 1957, but the source text does not provide an establishment date.
-
-Judge: The establishment date of 1957 is not supported by the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Buffalo Bill State Park surrounds a reservoir formed by the Buffalo Bill Dam in Park County, Wyoming. Established in 1957, the public recreation area occupies the Shoshone Canyon portion of the Shoshone River in the Absaroka Range of the Rocky Mountains.
-
-Why: The park provides water for irrigation and downstream flood control, and its reservoir ecosystem supports various bird and plant species recorded in the area.
-
 ## Guernsey Reservoir State Park (`wyguernseyreservoi`)
 
 Problems: coyotes prey on gopher snakes
@@ -781,16 +741,6 @@ Judge: The source text indicates that coyotes eat gopher snakes, but the phrasin
 Story: Guernsey Reservoir State Park is located in Wyoming, USA. It is home to various species such as the common sunflower, American goldfinch, and coyote.
 
 Why: The park provides a habitat for recorded species where animals like the American goldfinch eat common sunflowers and coyotes prey on gopher snakes.
-
-## Zapata Swamp (`xcuba`)
-
-Problems: The text claims the Zapata Swamp is 'the largest protected area in Cuba and the Caribbean', but the source text states the Ciénaga de Zapata Biosphere Reserve is the largest.
-
-Judge: The text incorrectly equates the swamp itself with the larger Biosphere Reserve when describing the size of the protected area. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: The Zapata Swamp is located on the Zapata Peninsula in the southern Matanzas Province of Cuba, less than 150 kilometres southeast of Havana. Spanning over 4,000 km2, it is home to over 900 plant species, 175 bird species, 31 reptile species, and the endemic Cuban crocodile.
-
-Why: It is the best preserved wetland in all of the Antilles and is part of the larger Ciénaga de Zapata Biosphere Reserve, which is the largest protected area in Cuba and the Caribbean.
 
 ## Lake Abbe (`xdjibouti`)
 
@@ -918,9 +868,9 @@ Problems: The text states the Korean Demilitarized Zone is 'in South Korea'.
 
 Judge: The source text clarifies that the Korean Demilitarized Zone is a border barrier between North and South Korea, not located solely within South Korea. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: The Korean Demilitarized Zone is a strip of land running across the Korean Peninsula in South Korea. Established in 1953, it is 250 kilometers long and about 4 kilometers wide, serving as a heavily militarized border barrier.
+Story: The Korean Demilitarized Zone is a strip of land running across the Korean Peninsula in South Korea. It is 250 kilometers long and about 4 kilometers wide. It serves as a border barrier that divides the peninsula roughly in half.
 
-Why: A population of the long-tailed goral, an endangered species classified as South Korean natural monument 217, exists in the Korean Demilitarized Zone.
+Why: A population of the long-tailed goral exists in the Korean Demilitarized Zone. The long-tailed goral is classified as endangered in South Korea.
 
 ## Lag Badana National Park (Bush-Bush) (`xsomalia`)
 

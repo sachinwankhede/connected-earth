@@ -1,11 +1,5 @@
 # REVIEW-66.md
 
-## Seedskadee National Wildlife Refuge (`usseedskadeenationalwild`)
-
-**Story** (30 words): Seedskadee National Wildlife Refuge is located in western Sweetwater County in the state of Wyoming. Established in 1965, it covers 26,400 acres and includes 36 miles of the Green River.
-
-**Why it matters** (19 words): The refuge was established to mitigate wildlife habitat loss resulting from dam construction and shelters birds, mammals, and fish.
-
 ## Seney National Wildlife Refuge (`usseneynationalwildlifer`)
 
 **Story** (48 words): The Seney National Wildlife Refuge is a managed wetland in Schoolcraft County in the U.S. state of Michigan, established in 1935. It covers an area of 95,212 acres and contains the Strangmoor Bog National Natural Landmark. River otters, beavers, moose, black bears, and wolves live in the refuge.
@@ -50,9 +44,9 @@
 
 ## Silvio O. Conte National Fish And Wildlife Refuge (`ussilvioocontenationalfi`)
 
-**Story** (32 words): Silvio O. Conte National Fish And Wildlife Refuge is located in Connecticut, Massachusetts, New Hampshire, and Vermont, USA. It is home to animals like the moose, American black bear, and snowshoe hare.
+**Story** (43 words): Silvio O. Conte National Fish And Wildlife Refuge was established in 1997. The refuge covers large areas of Vermont, New Hampshire, Massachusetts and Connecticut. It contains a great diversity of habitats including northern forest, rivers, streams and tidal fresh, brackish and salt marshes.
 
-**Why it matters** (15 words): The refuge shelters many wild species such as the North American beaver and white-tailed deer.
+**Why it matters** (32 words): The refuge was established to conserve, protect and enhance the abundance and diversity of native plant, fish and wildlife species and the ecosystems on which they depend throughout the Connecticut River watershed.
 
 ## Sleeping Bear Dunes National Lakeshore (`ussleepingbeardunesnatio`)
 
@@ -89,4 +83,10 @@
 **Story** (43 words): The Tensas River National Wildlife Refuge is a protected wildlife area located in northeastern Louisiana, USA, established in 1980 by Congress. It is situated in the upper basin of the Tensas River and features concentrations of ducks, geese, raptors, wading birds, and shorebirds.
 
 **Why it matters** (24 words): The refuge is the last documented home of the ivory-billed woodpecker and has one of the last concentrations of the threatened Louisiana black bear.
+
+## Thunder Basin National Grassland (`usthunderbasinnationalgr`)
+
+**Story** (53 words): Thunder Basin National Grassland is located in northeastern Wyoming in the Powder River Basin between the Big Horn Mountains and the Black Hills. The Grassland ranges in elevation from 3,600 to 5,200 feet and features a semi-arid climate. It is home to over 100 species of birds, large herbivores, small mammals, and predators.
+
+**Why it matters** (37 words): Thunder Basin National Grassland is found along the transition zone between the Great Plains to the east and the sagebrush steppe to the west. Active black-tailed prairie dog colonies support breeding habitat for the imperiled mountain plover.
 

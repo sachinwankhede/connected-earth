@@ -1,11 +1,5 @@
 # REVIEW-49.md
 
-## Little Sahara State Park (`oklittlesahara`)
-
-**Story** (47 words): Little Sahara State Park is located in northwest Oklahoma, south of Waynoka. Also called Waynoka Dunes, it was founded in the early 1950s and offers over 1,600 acres of rideable sand dunes. The vast dunes formed over time from terrace deposits, which are remnants of prehistoric times.
-
-**Why it matters** (15 words): The dunes formed from terrace deposits when the Cimarron River flowed over the entire area.
-
 ## McGee Creek State Park (`okmcgeecreek`)
 
 **Story** (34 words): McGee Creek State Park is a state park in southern Oklahoma on the south side of McGee Creek Reservoir. The park is approximately 2,600 acres and features bear and deer among the animals present.
@@ -89,4 +83,10 @@
 **Story** (40 words): Beltzville State Park is a Pennsylvania state park in Carbon County, Pennsylvania in the United States. Opened in 1972, the 3,002-acre park was developed around Beltzville Dam on Pohopoco Creek. It features Beltzville Lake and 15 miles of hiking trails.
 
 **Why it matters** (31 words): Beltzville Lake is a popular fishing destination where anglers can catch striped bass, trout, and other fish. The park also permits hunting for common game species like white-tailed deer and rabbits.
+
+## Blue Knob State Park (`pablueknob`)
+
+**Story** (44 words): Blue Knob State Park is a 6,128-acre Pennsylvania state park in Bedford County, Pennsylvania. It is named for Blue Knob, the second highest mountain in Pennsylvania. The park features hiking trails, wildlife, and the Mountain View Trail where scrub oak and striped maple grow.
+
+**Why it matters** (32 words): Hunting is permitted on about 5,000 acres of the park, and the park is next to Pennsylvania State Game Land 26. The most common game species are turkey, squirrels and white-tailed deer.
 

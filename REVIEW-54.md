@@ -1,11 +1,5 @@
 # REVIEW-54.md
 
-## Big Hill Pond State Park (`tnbighillpond`)
-
-**Story** (30 words): Big Hill Pond State Park is located in the southwestern part of McNairy County in southwestern Tennessee. The park covers an area of 4,138 acres and features Travis McNatt Lake.
-
-**Why it matters** (25 words): The floodplains of the Tuscumbia River and Cypress Creek contain small oxbow lakes and sloughs that provide desirable habitat for waterfowl, other wildlife, and fish.
-
 ## Big Ridge State Park (`tnbigridge`)
 
 **Story** (50 words): Big Ridge State Park is a state park in Union County, Tennessee, in the southeastern United States, covering 3,687 acres on the southern shore of the Norris Reservoir. Most of the park is coated in a second-growth southern hardwood forest. Wildlife species include white-tail deer, beaver, heron, and wood duck.
@@ -26,9 +20,9 @@
 
 ## Fort Pillow State Historic Park (`tnfortpillow`)
 
-**Story** (47 words): Fort Pillow State Historic Park is a state park located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre area preserves the American Civil War site of the Battle of Fort Pillow and has a museum and interpretive sites.
+**Story** (46 words): Fort Pillow State Historic Park is located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre park preserves the American Civil War site of the Battle of Fort Pillow and features historic earthworks, a museum, and interpretive sites.
 
-**Why it matters** (26 words): The park preserves historic earthworks that were added to the National Register of Historic Places in 1973 and designated as a National Historic Landmark in 1974.
+**Why it matters** (32 words): The site is rich in historic and archaeological significance, preserving earthworks that were added to the National Register of Historic Places in 1973 and designated as a National Historic Landmark in 1974.
 
 ## Frozen Head State Park (`tnfrozenhead`)
 
@@ -56,15 +50,15 @@
 
 ## Natchez Trace State Park (`tnnatcheztrace`)
 
-**Story** (41 words): Natchez Trace State Park is a state park located in western Tennessee, in the United States. It covers more than 48,000 acres and was named for the historic Natchez Trace woodland path. The area includes four lakes, campgrounds, and hiking trails.
+**Story** (55 words): Natchez Trace State Park is located in western Tennessee, in the United States, across Carroll, Henderson, and Benton counties. Built during the New Deal on land bought from residents who could no longer farm due to erosion, the park covers more than 48,000 acres. It features several wilderness trails, camping, horseback riding, and waterfront activities.
 
-**Why it matters** (21 words): The park was built during the New Deal on land bought from residents who could no longer farm due to erosion.
+**Why it matters** (36 words): The park was named for the historic Natchez Trace woodland path, an important wilderness trail during the late 18th and early 19th centuries. A western spur of the trace ran through part of the modern-day park.
 
 ## Nathan Bedford Forrest State Park (`tnnathanbedfordfor`)
 
-**Story** (51 words): Nathan Bedford Forrest State Park covers 2,587 acres of Benton County, Tennessee, in the southeastern United States. Established in 1929, the park is situated on the western shore of the Kentucky Lake impoundment of the Tennessee River. It features Pilot Knob, which is one of the highest points in West Tennessee.
+**Story** (47 words): Nathan Bedford Forrest State Park is situated on the western shore of the Kentucky Lake impoundment of the Tennessee River in Benton County, Tennessee. Established in 1929, the park consists of 2,587 acres. It features Pilot Knob, which is one of the highest points in West Tennessee.
 
-**Why it matters** (29 words): The park encompasses part of the operational area of the 1864 Battle of Johnsonville and features the Tennessee River Folklife Center, which interprets life in the lower Tennessee Valley.
+**Why it matters** (30 words): The park encompasses part of the operational area of the 1864 Battle of Johnsonville and features Pilot Knob, which offers a direct line of fire into the historical Federal fortifications.
 
 ## Norris Dam State Park (`tnnorrisdam`)
 
@@ -89,4 +83,10 @@
 **Story** (41 words): Pickwick Landing State Park is a state park located in Hardin County, Tennessee, in the southeastern United States. It sits around the Pickwick Lake impoundment of the Tennessee River. Created in 1969, the park is named for a nineteenth-century riverboat stop.
 
 **Why it matters** (20 words): The park was formed when the State of Tennessee purchased the town of Pickwick Village from the Tennessee Valley Authority.
+
+## Pinson Mounds (`tnpinsonmounds`)
+
+**Story** (44 words): Pinson Mounds is located in Tennessee, USA, within the region known as the Eastern Woodlands. The prehistoric complex covers approximately 400 acres and includes 17 mounds built during the Middle Woodland period. It features Sauls' Mound, the second-highest surviving mound in the United States.
+
+**Why it matters** (27 words): The Pinson Mounds are part of Pinson Mounds State Archaeological Park and are situated amidst three distinctive biotic zones including oak forests, cypress forests, and beech forests.
 

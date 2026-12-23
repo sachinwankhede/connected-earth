@@ -1,25 +1,25 @@
 {
  "verdict": "ok",
  "problems": [],
- "reason": "The information provided in the texts is supported by the species list in the source document.",
+ "reason": "The texts are accurate based on the provided source material and use language appropriate for a general audience.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Glendo Reservoir State Park is located in Wyoming, USA. Animals such as the mule deer, pronghorn, and Canada goose live there.",
- "matters": "The park provides a home for various species like the American goldfinch and the raccoon.",
+ "story": "Glendo State Park is a public recreation area surrounding Glendo Reservoir on the North Platte River in Platte and Converse counties in Wyoming in the United States. The Glendo dam, power plant and reservoir were constructed between 1954 and 1958.",
+ "matters": "The state park offers 45 miles of mountain bike trails, multiple camping areas, and fishing and water activities with the reservoir producing several state record-size fish.",
  "id": "wyglendoreservoir",
  "name": "Glendo Reservoir State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 1444,
-  "candidatesTokenCount": 33,
-  "totalTokenCount": 1477,
+  "promptTokenCount": 2580,
+  "candidatesTokenCount": 43,
+  "totalTokenCount": 2623,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1444
+    "tokenCount": 2580
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T10:24:51+00:00"
+ "at": "2026-12-23T22:45:11+00:00"
 }

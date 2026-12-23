@@ -1,25 +1,25 @@
 {
  "verdict": "ok",
  "problems": [],
- "reason": "The information provided in the texts is supported by the source data and is appropriate for a children's nature atlas.",
+ "reason": "The provided texts accurately reflect the information found in the source document and are written in a tone appropriate for children.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Escalante State Park is located in Utah, USA. Species found in the park include the Utah juniper, Pinyon pine, Mule deer, and Black-tailed jackrabbit.",
- "matters": "The park provides a habitat where species such as the rock squirrel eat the Utah juniper and Pinyon pine.",
+ "story": "Escalante State Park is a state park in Utah, United States, located 0.8 km north of Escalante. Officially opened to the public as a state park in 1976, it features a high mesa with petrified logs preserved as fossils from 135 to 155 million years ago.",
+ "matters": "The park environment is dominated by pinyon pine and Utah juniper, hosting wildlife such as pronghorn antelope, coyote, and mule deer. Wide Hollow Reservoir provides a wetland habitat supporting over 100 bird species, including bald eagles and osprey.",
  "id": "utescalante",
  "name": "Escalante State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 1774,
-  "candidatesTokenCount": 48,
-  "totalTokenCount": 1822,
+  "promptTokenCount": 2967,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 3013,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1774
+    "tokenCount": 2967
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T00:51:55+00:00"
+ "at": "2026-12-23T22:40:56+00:00"
 }

@@ -1,11 +1,5 @@
 # REVIEW-79.md
 
-## Fort Fred Steele State Historic Site (`wyfortfredsteele`)
-
-**Story** (53 words): Fort Fred Steele State Historic Site is located in Wyoming, USA, where the railroad crossed the North Platte River in Carbon County, Wyoming. Built in 1868, the fort was established to protect the newly built Union Pacific Railroad from attacks by Native Americans during construction of the transcontinental railroad in the United States.
-
-**Why it matters** (29 words): The fort was one of three forts built on the line, alongside Fort Sanders and Fort D.A. Russell. It provided both military protection and law enforcement for the region.
-
 ## Fort Phil Kearny (`wyfortphilkearny`)
 
 **Story** (37 words): Fort Phil Kearny was an outpost of the United States Army that existed in the late 1860s in present-day northeastern Wyoming along the Bozeman Trail. Construction began in 1866 under the direction of Colonel Henry B. Carrington.
@@ -14,9 +8,9 @@
 
 ## Glendo Reservoir State Park (`wyglendoreservoir`)
 
-**Story** (21 words): Glendo Reservoir State Park is located in Wyoming, USA. Animals such as the mule deer, pronghorn, and Canada goose live there.
+**Story** (40 words): Glendo State Park is a public recreation area surrounding Glendo Reservoir on the North Platte River in Platte and Converse counties in Wyoming in the United States. The Glendo dam, power plant and reservoir were constructed between 1954 and 1958.
 
-**Why it matters** (15 words): The park provides a home for various species like the American goldfinch and the raccoon.
+**Why it matters** (26 words): The state park offers 45 miles of mountain bike trails, multiple camping areas, and fishing and water activities with the reservoir producing several state record-size fish.
 
 ## Guernsey Reservoir State Park (`wyguernseyreservoi`)
 
@@ -44,9 +38,9 @@
 
 ## Keyhole Reservoir State Park (`wykeyholereservoir`)
 
-**Story** (23 words): Keyhole Reservoir State Park is located in Wyoming, USA. It is home to wildlife species including the pronghorn, mule deer, and Canada goose.
+**Story** (40 words): Keyhole State Park is a public recreation area surrounding Keyhole Reservoir, located ten miles northeast of Moorcroft in Crook County, Wyoming. Completed in 1952, the reservoir was formed by the Keyhole Dam project of the United States Bureau of Reclamation.
 
-**Why it matters** (18 words): The park provides a natural habitat where animals such as the mallard feed on alfalfa and black medick.
+**Why it matters** (32 words): The reservoir provides storage for fish and wildlife conservation, irrigation, flood control, and recreation. Its waters are allocated by compact to go ninety percent to South Dakota and ten percent to Wyoming.
 
 ## Names Hill (`wynameshill`)
 
@@ -89,4 +83,10 @@
 **Story** (46 words): Khosrov Forest State Reserve is located in Ararat Province of Armenia. It has a history of about 1,700 years, having been founded in the 4th century by King Khosrov Kotak. The reserve covers around 23,213.5 hectares and protects juniper and oak forests from the Tertiary Period.
 
 **Why it matters** (29 words): The reserve is unique in the Caucasus ecoregion and protects biological diversity, rare and endangered plants and animals, and their habitats, including being a hotspot for the Persian leopard.
+
+## Hohe Tauern National Park (`xaustria`)
+
+**Story** (43 words): Hohe Tauern National Park stretches for 100 kilometres along the Hohe Tauern mountain range in Austria and covers an area of about 1,834 square kilometres. It is the largest nature reserve in the Alps and features glaciers, waterfalls, extended tundra areas, and forests.
+
+**Why it matters** (29 words): The park shelters diverse alpine flora and fauna, including chamois, Alpine ibex, red deer, griffon vultures, golden eagles, and successfully reintroduced populations of the bearded vulture and Alpine marmot.
 

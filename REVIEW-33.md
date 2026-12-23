@@ -38,9 +38,9 @@
 
 ## Edward "ted" and Pat Jones-confluence Point State Park (`moedwardtedandp`)
 
-**Story** (36 words): Edward "ted" and Pat Jones-confluence Point State Park is located in Missouri, USA. In Missouri state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+**Story** (36 words): Edward "ted" and Pat Jones-confluence Point State Park is located in Missouri, USA. In the U.S. state of Missouri state parks are administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
-**Why it matters** (29 words): As of 2026 the division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry, which together total more than 160,000 acres.
+**Why it matters** (22 words): As of 2026 the division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
 
 ## Elephant Rocks State Park (`moelephantrocks`)
 

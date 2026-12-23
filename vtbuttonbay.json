@@ -1,14 +1,15 @@
 {
- "story": "Button Bay State Park is a 253-acre state park located on the shore of Button Bay on Lake Champlain in Ferrisburgh, Vermont, United States. The park includes the Button Point Natural Area, featuring a 2-acre Button Island and an 8-acre peninsula with a mature forest stand.",
- "matters": "The park provides a home for wildlife watching and includes the Button Point Natural Area, which features a mature forest stand on an 8-acre peninsula.",
+ "story": "Button Bay State Park is a 253-acre state park located in Ferrisburgh, Vermont, United States, on the shore of Button Bay on Lake Champlain. It includes the Button Point Natural Area, which features an 8-acre peninsula with a mature forest stand and Button Island.",
+ "matters": "The park includes the Button Point Natural Area and provides habitat for wildlife watching, with species such as the Black-capped Chickadee, Mallard, and White Oak recorded nearby.",
+ "article": "Button Bay State Park",
  "id": "vtbuttonbay",
  "name": "Button Bay State Park",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 1987,
-  "candidatesTokenCount": 109,
-  "totalTokenCount": 2096,
+  "candidatesTokenCount": 110,
+  "totalTokenCount": 2097,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -17,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-22T20:43:26+00:00"
+ "at": "2026-12-23T22:34:55+00:00"
 }

@@ -1,28 +1,28 @@
 {
  "verdict": "flag",
  "problems": [
-  "The text states the Button Point Natural Area is a \"14-acre site\" in the source, but the STORY text omits the 4 acres of land not accounted for by the island and peninsula."
+  "The text states the Button Point Natural Area is a 14-acre site, but the story claims it is an 8-acre peninsula."
  ],
- "reason": "The STORY text provides an incomplete description of the Button Point Natural Area size compared to the source text, leading to a mathematical inconsistency.",
+ "reason": "The story incorrectly describes the size of the Button Point Natural Area by conflating the total area with the size of the peninsula.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Button Bay State Park is a 253-acre state park located on the shore of Button Bay on Lake Champlain in Ferrisburgh, Vermont, United States. The park includes the Button Point Natural Area, featuring a 2-acre Button Island and an 8-acre peninsula with a mature forest stand.",
- "matters": "The park provides a home for wildlife watching and includes the Button Point Natural Area, which features a mature forest stand on an 8-acre peninsula.",
+ "story": "Button Bay State Park is a 253-acre state park located in Ferrisburgh, Vermont, United States, on the shore of Button Bay on Lake Champlain. It includes the Button Point Natural Area, which features an 8-acre peninsula with a mature forest stand and Button Island.",
+ "matters": "The park includes the Button Point Natural Area and provides habitat for wildlife watching, with species such as the Black-capped Chickadee, Mallard, and White Oak recorded nearby.",
  "id": "vtbuttonbay",
  "name": "Button Bay State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 1951,
-  "candidatesTokenCount": 98,
-  "totalTokenCount": 2049,
+  "promptTokenCount": 1952,
+  "candidatesTokenCount": 85,
+  "totalTokenCount": 2037,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1951
+    "tokenCount": 1952
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T01:16:34+00:00",
- "rejected": "The text states the Button Point Natural Area is a \"14-acre site\" in the source, but the STORY text omits the 4 acres of land not accounted for by the island and peninsula."
+ "at": "2026-12-23T22:41:45+00:00",
+ "rejected": "The text states the Button Point Natural Area is a 14-acre site, but the story claims it is an 8-acre peninsula."
 }

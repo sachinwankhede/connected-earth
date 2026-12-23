@@ -1,11 +1,5 @@
 # REVIEW-72.md
 
-## Sentinel Rock State Park (`vtsentinelrock`)
-
-**Story** (31 words): Sentinel Rock State Park covers 356 acres in Westmore, Vermont. Named after a huge glacial boulder called Sentinel Rock, the park features a parking area, interpretative signage, and ADA accessible trails.
-
-**Why it matters** (28 words): The land was donated to the state in 1997 by owner Windsor Wright, and portions of the park continue to be managed as sustainable agricultural and forest land.
-
 ## Woodford State Park (`vtwoodford`)
 
 **Story** (40 words): Woodford State Park is a 398-acre state park surrounding Adams Reservoir in Woodford, Vermont. Designated a state park in 1963, it is located at an elevation of 2400 feet in the Green Mountain National Forest along the Molly Stark Byway.
@@ -32,9 +26,9 @@
 
 ## Columbia Hills State Park (`wacolumbiahills`)
 
-**Story** (42 words): Columbia Hills State Park is a Washington state park located in Klickitat County. Created in 2003, the park occupies 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. It features petroglyph panels saved from inundation by the nearby Dalles Dam.
+**Story** (45 words): Columbia Hills State Park is a Washington public recreation area located in Klickitat County. Occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River, the state park was created in 2003 with the merger of Horsethief Lake State Park and Dalles Mountain Ranch.
 
-**Why it matters** (23 words): The park provides a public recreation area featuring camping, boating, picnicking, fishing, swimming, windsurfing, rock climbing, and hiking on twelve miles of trails.
+**Why it matters** (19 words): Several petroglyph panels that were saved from inundation by the nearby Dalles Dam have been installed in the park.
 
 ## Deception Pass State Park (`wadeceptionpass`)
 
@@ -68,9 +62,9 @@
 
 ## Miller Peninsula (`wamillerpeninsula`)
 
-**Story** (29 words): Miller Peninsula State Park is located on the north side of the Miller Peninsula in Washington, USA. The park contains 2,884 acres of public land that is mostly undeveloped.
+**Story** (44 words): Miller Peninsula State Park is located on the north side of the Miller Peninsula in Washington, USA. It features 2,884 acres of public land that is mostly undeveloped. The peninsula is surrounded by Discovery Bay, the Strait of Juan de Fuca, and Sequim Bay.
 
-**Why it matters** (17 words): The park is home to species such as the bald eagle, which preys on the glaucous-winged gull.
+**Why it matters** (19 words): The park provides a home for various recorded species including the bald eagle and the yellow head bumble bee.
 
 ## Mount Pilchuck State Park (`wamountpilchuck`)
 
@@ -89,4 +83,10 @@
 **Story** (41 words): Olallie State Park is a public recreation area featuring multiple waterfalls located in Washington, USA. The state park spans a 3.5-mile stretch along the South Fork of the Snoqualmie River. The most prominent feature of the park is 135-foot-high Twin Falls.
 
 **Why it matters** (21 words): The park features old-growth forests and five notable waterfalls. Park activities include fishing, hiking, mountain biking, bird watching, and rock climbing.
+
+## Squak Mountain (`wasquakmountain`)
+
+**Story** (48 words): Squak Mountain is the second most westerly mountain of the Issaquah Alps mountain chain in Washington state. Squak Mountain State Park was formed in 1972 from an initial land grant of 590 acres, and has since expanded to 1,545 acres. Much of the watershed drains into Lake Sammamish.
+
+**Why it matters** (32 words): The mountain has been preserved from development due to the dangers posed by abandoned mines from historical coal mining. Much of it is protected by Squak Mountain State Park and regional corridors.
 

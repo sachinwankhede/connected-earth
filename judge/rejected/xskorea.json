@@ -5,24 +5,24 @@
  ],
  "reason": "The source text clarifies that the Korean Demilitarized Zone is a border barrier between North and South Korea, not located solely within South Korea.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "The Korean Demilitarized Zone is a strip of land running across the Korean Peninsula in South Korea. Established in 1953, it is 250 kilometers long and about 4 kilometers wide, serving as a heavily militarized border barrier.",
- "matters": "A population of the long-tailed goral, an endangered species classified as South Korean natural monument 217, exists in the Korean Demilitarized Zone.",
+ "story": "The Korean Demilitarized Zone is a strip of land running across the Korean Peninsula in South Korea. It is 250 kilometers long and about 4 kilometers wide. It serves as a border barrier that divides the peninsula roughly in half.",
+ "matters": "A population of the long-tailed goral exists in the Korean Demilitarized Zone. The long-tailed goral is classified as endangered in South Korea.",
  "id": "xskorea",
  "name": "Korean Demilitarized Zone",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 7437,
+  "promptTokenCount": 7433,
   "candidatesTokenCount": 73,
-  "totalTokenCount": 7510,
+  "totalTokenCount": 7506,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 7437
+    "tokenCount": 7433
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T15:48:20+00:00",
+ "at": "2026-12-23T22:45:58+00:00",
  "rejected": "The text states the Korean Demilitarized Zone is 'in South Korea'."
 }
