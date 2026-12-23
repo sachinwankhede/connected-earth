@@ -23,11 +23,6 @@
   "rank": "SPECIES",
   "src": "gbif"
  },
- "cons": {
-  "c": "VU",
-  "q": "Q549418",
-  "at": "2026-12-18"
- },
  "nameFrom": {
   "src": "wikidata",
   "at": "2026-12-19",

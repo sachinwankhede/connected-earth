@@ -30,11 +30,6 @@
   "rank": "SUBSPECIES",
   "src": "gbif"
  },
- "cons": {
-  "c": "EN",
-  "q": "Q3296642",
-  "at": "2026-12-18"
- },
  "nameFrom": {
   "src": "wikipedia-title",
   "at": "2026-12-19"

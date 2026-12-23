@@ -39,5 +39,10 @@
   "gname": "Otaria byronia (de Blainville, 1820)",
   "src": "gbif",
   "at": "2026-12-23"
+ },
+ "cons": {
+  "c": "LC",
+  "q": "Q28174380",
+  "at": "2026-12-23"
  }
 }

@@ -38,5 +38,10 @@
   "gname": "Chilabothrus inornatus (Reinhardt, 1843)",
   "src": "gbif",
   "at": "2026-12-23"
+ },
+ "cons": {
+  "c": "LC",
+  "q": "Q43618560",
+  "at": "2026-12-23"
  }
 }
