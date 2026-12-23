@@ -1,21 +1,22 @@
 {
+ "story": "Espiritu Santo Highland Forest is in Vanuatu. The island belongs to the archipelago of Vanuatu in the Pacific region of Melanesia. Vanuatu's highest peak is Mount Tabwemasana in west-central Espiritu Santo.",
+ "matters": "The island provides habitat for various species including the Pacific imperial pigeon, swamp harrier, and the fawn leaf-nosed bat.",
+ "article": "Espiritu Santo",
  "id": "xvanuatu",
  "name": "Espiritu Santo Highland Forest",
- "story": "Espiritu Santo Highland Forest is located in Vanuatu. The island of Espiritu Santo has an area of 3,955.5 square kilometres and is part of the nation and archipelago of Vanuatu. Animals found here include the Pacific imperial pigeon and the swamp harrier.",
- "matters": "The forest provides a home for various native birds and species found across the Pacific region, contributing to the rich biodiversity of the island.",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 5209,
-  "candidatesTokenCount": 99,
-  "totalTokenCount": 5308,
+  "promptTokenCount": 5247,
+  "candidatesTokenCount": 81,
+  "totalTokenCount": 5328,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 5209
+    "tokenCount": 5247
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-13T12:00:53+00:00"
+ "at": "2026-12-23T23:51:17+00:00"
 }

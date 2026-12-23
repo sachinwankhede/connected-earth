@@ -1,5 +1,11 @@
 # REVIEW-59.md
 
+## Cherokee National Forest (`uscherokeenationalforest`)
+
+**Story** (52 words): The Cherokee National Forest is located in the U.S. states of Tennessee and North Carolina. Created on June 14, 1920, it covers an estimated area of 655,598 acres. The forest is home to mammalian species such as black bear, raccoon, coyote, skunk, opossum, beaver, bobcat, chipmunk, river otter, woodchuck, and white-tailed deer.
+
+**Why it matters** (29 words): The forest is part of the National Wilderness Preservation System through eleven official wilderness areas. It contains notable sites including the Appalachian Trail and supports diverse recreation and wildlife.
+
 ## Chickasaw National Recreation Area (`uschickasawnationalrecre`)
 
 **Story** (40 words): Chickasaw National Recreation Area is located in south-central Oklahoma in the foothills of the Arbuckle Mountains near Sulphur in Murray County. It covers 9,888.83 acres, with water covering 2,409 acres. The park preserves partially forested hills, springs, streams, and lakes.
@@ -83,10 +89,4 @@
 **Story** (36 words): Cumberland Island National Seashore preserves most of Cumberland Island in Camden County, Georgia, the largest of Georgia's Golden Isles. The seashore features beaches and dunes, marshes, and freshwater lakes. It includes the 9,886-acre Cumberland Island Wilderness.
 
 **Why it matters** (29 words): The park contains at least 23 distinct ecological communities, making it the largest and most biodiverse of Georgia's barrier islands with a dense diversity of coastal flora and fauna.
-
-## Curlew National Grassland (`uscurlewnationalgrasslan`)
-
-**Story** (40 words): Curlew National Grassland is a National Grassland located in Oneida and Power counties in the state of Idaho, USA. It has a land area of 47,790 acres, and the land used to make it was purchased between 1934 and 1942.
-
-**Why it matters** (28 words): The primary goal of the grassland was to improve soil and vegetation in the area. It is administered by the Forest Service together with the Caribou-Targhee National Forest.
 

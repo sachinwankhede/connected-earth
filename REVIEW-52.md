@@ -1,5 +1,11 @@
 # REVIEW-52.md
 
+## Sayles Finishing (`risaylesfinishing`)
+
+**Story** (26 words): Sayles Finishing is located in Rhode Island, USA. Species found in the park include the American Robin, Song Sparrow, Black-capped Chickadee, Canada goose, and Blue Jay.
+
+**Why it matters** (20 words): The park supports various species such as the Black-capped Chickadee eating Asian Bittersweet, and the Canada goose eating White Clover.
+
 ## Scarborough Beach (`riscarboroughbeach`)
 
 **Story** (26 words): Scarborough Beach is located in Rhode Island, United States. It is a place that includes species such as the Rugosa Rose, Song Sparrow, and Harp seal.
@@ -83,10 +89,4 @@
 **Story** (60 words): Jones Gap State Park is a South Carolina state park in northern Greenville County, near Marietta. The 3,964-acre park includes the headwaters of the Middle Saluda River. It is a forested wilderness that ranges in elevation from 1,000 to 3,000 feet and is home to more than 60 varieties of mammals, 600 kinds of wildflowers, and 160 types of songbird.
 
 **Why it matters** (32 words): The park is administered with Caesars Head State Park as part of the Mountain Bridge Wilderness. The Middle Saluda River, which runs through the park, is South Carolina's first state-designated scenic river.
-
-## Kings Mountain State Park (`sckingsmountain`)
-
-**Story** (47 words): Kings Mountain State Park is a state park located in the Piedmont region of South Carolina in York County. This large hilly park includes the Living History Farm, which is representative of a typical early 19th-century Piedmont farm. The park also surrounds Lake York and Lake Crawford.
-
-**Why it matters** (18 words): The park has connecting trails to the adjoining Kings Mountain National Military Park and Crowders Mountain State Park.
 

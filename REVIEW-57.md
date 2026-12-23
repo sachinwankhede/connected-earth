@@ -1,5 +1,11 @@
 # REVIEW-57.md
 
+## Apache National Forest (`usapachenationalforest`)
+
+**Story** (33 words): Apache National Forest was established by the U.S. Forest Service in Arizona and New Mexico on July 1, 1908. It includes four wilderness areas that are part of the National Wilderness Preservation System.
+
+**Why it matters** (17 words): In 1974 the entire forest was administratively combined with Sitgreaves National Forest to create Apache-Sitgreaves National Forests.
+
 ## Apostle Islands National Lakeshore (`usapostleislandsnational`)
 
 **Story** (40 words): The Apostle Islands National Lakeshore consists of 21 islands and shoreline encompassing 69,540 acres in northern Wisconsin, on the shore of Lake Superior. Established in 1970, it is known for its historic lighthouses, sandstone sea caves, and old-growth remnant forests.
@@ -83,10 +89,4 @@
 **Story** (39 words): Bowdoin National Wildlife Refuge covers 15,551 acres in the north-central region of Montana. Seasonal floods from spring snow melt created excellent habitat for migratory and nesting waterfowl as well as raptors such as the bald eagle and peregrine falcon.
 
 **Why it matters** (32 words): Lake Bowdoin is on both the Central and Pacific Flyways used by migratory birds and was well known by locals and naturalists as having the largest numbers of migratory birds in Montana.
-
-## Buffalo Gap National Grassland (`usbuffalogapnationalgras`)
-
-**Story** (40 words): Buffalo Gap National Grassland is located primarily in southwestern South Dakota, United States, and is the second largest National Grassland. Its characteristics include mixed prairie and chalky badlands, and it surrounds Badlands National Park and Minuteman Missile National Historic Site.
-
-**Why it matters** (27 words): In the Conata Basin region of the grassland, a federal reintroduction program has established a small but sustainable population of black-footed ferrets, which were previously extirpated mammals.
 

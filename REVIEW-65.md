@@ -1,5 +1,11 @@
 # REVIEW-65.md
 
+## Point Reyes National Seashore (`uspointreyesnationalseas`)
+
+**Story** (46 words): Point Reyes National Seashore is a park preserve located on the Point Reyes Peninsula in Marin County, California. It covers 71,028 acres and is maintained by the US National Park Service as an important nature preserve. The peninsula includes wild coastal beaches, headlands, estuaries, and uplands.
+
+**Why it matters** (32 words): It is part of the Golden Gate Biosphere Network, recognized in the World Network of Biosphere Reserves. No other U.S. national park south of Alaska hosts breeding hoofed megafauna and marine megafauna.
+
 ## Port Louisa National Wildlife Refuge (`usportlouisanationalwild`)
 
 **Story** (45 words): Port Louisa National Wildlife Refuge covers 10,780 acres on the Mississippi River at the border of Illinois and Iowa. It is divided into four divisions: Louisa, Horseshoe Bend, Big Timber, and Keithsburg. It is the northernmost refuge in the Mark Twain National Wildlife Refuge Complex.
@@ -83,10 +89,4 @@
 **Story** (44 words): Scotts Bluff National Monument is located in western Nebraska, United States. It protects over 3,000 acres of towering bluffs, mixed-grass prairie, rugged badlands, and a riparian area along the North Platte River. The site was designated as a National Monument on December 12, 1919.
 
 **Why it matters** (25 words): The monument preserves historic overland trail remnants that served as an important landmark on the Oregon Trail, California Trail, Pony Express Trail, and Mormon Trail.
-
-## Seedskadee National Wildlife Refuge (`usseedskadeenationalwild`)
-
-**Story** (30 words): Seedskadee National Wildlife Refuge is located in western Sweetwater County in the state of Wyoming. Established in 1965, it covers 26,400 acres and includes 36 miles of the Green River.
-
-**Why it matters** (19 words): The refuge was established to mitigate wildlife habitat loss resulting from dam construction and shelters birds, mammals, and fish.
 

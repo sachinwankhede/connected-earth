@@ -1,5 +1,17 @@
 # REVIEW-08.md
 
+## Elkhead State Park (`coelkhead`)
+
+**Story** (40 words): Elkhead State Park is located in Moffat and Routt counties in northwest Colorado, near Craig. Constructed in 1974, the park surrounds and includes the 900 surface acre Elkhead Reservoir, which dams Elkhead Creek draining the Elkhead Mountains to the north.
+
+**Why it matters** (30 words): The park is managed as a complex out of the Yampa River State Park office and is stocked with primarily warmwater fish species, including largemouth bass, black crappie, and bluegill.
+
+## Golden Gate Canyon State Park (`cogoldengatecanyon`)
+
+**Story** (39 words): Golden Gate Canyon State Park is a Colorado State Park established in 1960. Located in Colorado, USA, the 12,119-acre park features 42 miles of hiking trails. Visitors can see wildlife including mule deer, elk, black bear, and mountain lion.
+
+**Why it matters** (29 words): The park provides a home for wildlife such as mule deer, elk, black bear, and mountain lion, alongside wetland and riparian plant communities found along creeks and small ponds.
+
 ## Lake Pueblo State Park (`colakepueblo`)
 
 **Story** (39 words): Lake Pueblo State Park is a state park located in Pueblo County, Colorado. It includes 60 miles of shoreline and 10,000 acres of land. The land surrounding the reservoir is very diverse and home to many different animal species.
@@ -77,16 +89,4 @@
 **Story** (44 words): Vega State Park is an 1,823-acre Colorado state park located in Mesa County. Established in 1967, it features Vega Reservoir and is situated at the northeast edge of Grand Mesa National Forest in Western Colorado. The park supports mule deer, elk, marmots, and trout.
 
 **Why it matters** (34 words): The park sits on the northeastern edge of Grand Mesa and provides a wetland and lake habitat that supports numerous species of trout, birds, and mammals. Uphill areas include aspen forests and mountain shrublands.
-
-## Air Line State Park Trail (`ctairlinestatepark`)
-
-**Story** (45 words): Air Line State Park Trail is a linear state park and rail trail located in Connecticut. The trail includes sections designated South, North, and Thompson, along with an addition in Thompson reaching the Massachusetts state line. Features include the Rapallo Viaduct and the Lyman Viaduct.
-
-**Why it matters** (36 words): The United States Department of the Interior recognized the southern section of the Air Line State Park Trail as a national recreation trail in 2002. Additionally, the North section forms part of the East Coast Greenway.
-
-## Beaver Brook State Park (`ctbeaverbrookstate`)
-
-**Story** (42 words): Beaver Brook State Park is an undeveloped public recreation area covering 401 acres in Connecticut. The state park encompasses Bibbins Pond and features Beaver Brook running through the area. It was acquired in the 1950s using funds bequeathed by George Dudley Seymour.
-
-**Why it matters** (27 words): The park provides a habitat for various species such as trout, bobcats, and white-footed mice. It includes Bibbins Pond, which offers fishing and a seasonal boat launch.
 

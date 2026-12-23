@@ -1,5 +1,11 @@
 # REVIEW-07.md
 
+## Pacheco State Park (`capacheco`)
+
+**Story** (40 words): Pacheco State Park is a California State Park located in California, USA, containing 6,890 acres. Created in 1997, the park is known for its vistas of the Central Valley and the Santa Clara Valley, and displays colorful wildflowers in spring.
+
+**Why it matters** (31 words): Wildlife in the park includes tule elk, deer, bobcat, coyote, fox, several varieties of hawks, and golden eagles. Park land is still used for cattle grazing during the winter and spring.
+
 ## Point Mugu State Park (`capointmugu`)
 
 **Story** (46 words): Point Mugu State Park is located in the Santa Monica Mountains National Recreation Area in Southern California. It features oceanfront beaches, chaparral-covered mountains, and two major canyons with seasonal rivers. The park adjoins Mugu Lagoon, which is a protected area within Naval Air Station Point Mugu.
@@ -11,6 +17,12 @@
 **Story** (35 words): Prairie Creek Redwoods State Park is a coastal sanctuary in California for old-growth Coast Redwood trees. Created in 1923, the 57-square-kilometre park is home to Roosevelt elk, the tailed frog, and several species of salmon.
 
 **Why it matters** (36 words): The park is jointly managed as part of the Redwood National and State Parks, which has been collectively designated as a World Heritage Site and forms a part of the California Coast Ranges International Biosphere Reserve.
+
+## Red Rock Canyon State Park (`caredrockcanyon`)
+
+**Story** (23 words): Red Rock Canyon State Park is located in Kern County, California, USA. It is one of the places known as Red Rock Canyon.
+
+**Why it matters** (17 words): The park is associated with California, USA, and features species such as elk and the Common Raven.
 
 ## Silver Strand State Beach (`casilverstrandstat`)
 
@@ -77,16 +89,4 @@
 **Story** (44 words): Eleven Mile State Park is located in Park County, Colorado, USA, and was established in 1970. The 7,662-acre park surrounds the Eleven Mile Canyon Reservoir and features trails for hikers and bicyclists. Animals such as coyotes and pronghorn can be seen in the park.
 
 **Why it matters** (29 words): The park and reservoir are located within the South Park National Heritage Area and impound the South Platte River. The reservoir is famous for its thriving Kokanee salmon population.
-
-## Elkhead State Park (`coelkhead`)
-
-**Story** (40 words): Elkhead State Park is located in Moffat and Routt counties in northwest Colorado, near Craig. Constructed in 1974, the park surrounds and includes the 900 surface acre Elkhead Reservoir, which dams Elkhead Creek draining the Elkhead Mountains to the north.
-
-**Why it matters** (30 words): The park is managed as a complex out of the Yampa River State Park office and is stocked with primarily warmwater fish species, including largemouth bass, black crappie, and bluegill.
-
-## Golden Gate Canyon State Park (`cogoldengatecanyon`)
-
-**Story** (39 words): Golden Gate Canyon State Park is a Colorado State Park established in 1960. Located in Colorado, USA, the 12,119-acre park features 42 miles of hiking trails. Visitors can see wildlife including mule deer, elk, black bear, and mountain lion.
-
-**Why it matters** (29 words): The park provides a home for wildlife such as mule deer, elk, black bear, and mountain lion, alongside wetland and riparian plant communities found along creeks and small ponds.
 

@@ -1,21 +1,22 @@
 {
+ "story": "The Adirondack Park is a large area of northeastern New York centered on the Adirondack Mountains. Established in 1892, it is the largest park in the contiguous United States at 6.1 million acres and contains the 46 High Peaks, thousands of lakes and ponds, and old-growth forests.",
+ "matters": "The park's legal protections and decades of defense laid the foundation for the U.S. National Wilderness Act of 1964, and its inclusion of human communities is considered a successful experiment in conserving developed lands.",
+ "article": "Adirondack Park",
  "id": "xusny",
  "name": "Adirondack Park",
- "story": "Adirondack Park is located in northeastern New York. Established in 1892, it is the largest park in the contiguous United States at 6.1 million acres and contains old-growth forests, lakes, and the Adirondack Mountains.",
- "matters": "The park provides watershed protection and shelters old-growth forests and native wildlife. Its legal protections and management have helped conserve developed and wild lands.",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 7363,
-  "candidatesTokenCount": 95,
-  "totalTokenCount": 7458,
+  "promptTokenCount": 7405,
+  "candidatesTokenCount": 120,
+  "totalTokenCount": 7525,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 7363
+    "tokenCount": 7405
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-13T11:59:06+00:00"
+ "at": "2026-12-23T23:49:13+00:00"
 }

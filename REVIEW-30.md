@@ -1,5 +1,17 @@
 # REVIEW-30.md
 
+## Leelanau State Park (`mileelanau`)
+
+**Story** (37 words): Leelanau State Park is a public recreation area covering 1,550 acres on the Leelanau Peninsula in Leelanau County, Michigan. The state park encompasses the tip of the peninsula and is the home of the Grand Traverse Lighthouse.
+
+**Why it matters** (19 words): The park offers 8.5 miles of hiking and skiing trails, picnicking, playground, cabins, and rustic camping in Michigan, USA.
+
+## Ludington State Park (`miludington`)
+
+**Story** (40 words): Ludington State Park occupies 4,800 acres in Michigan, USA, between Lake Michigan and Hamlin Lake. Established in 1927, the state park features the 112-foot-high Big Sable Point Lighthouse, which dates from 1876. It is crossed by the Big Sable River.
+
+**Why it matters** (34 words): The state park encompasses multiple ecosystems including sand dune, forest, wetlands, and marshlands. It contains the southern 2,820 acres of the Big Sable Dunes complex, while the Nordhouse Dunes Wilderness preserves the northern half.
+
 ## Mackinac National Park (`mimackinac`)
 
 **Story** (37 words): Mackinac National Park was a United States national park located on Mackinac Island in northern Michigan that existed from 1875 to 1895. It was the second U.S. national park after Yellowstone National Park and covered 1,044 acres.
@@ -77,16 +89,4 @@
 **Story** (43 words): Van Riper State Park is a public recreation area located in the Upper Peninsula of the U.S. state of Michigan, covering 1,100 acres. The state park features frontage along Lake Michigamme and the Peshekee River, and is named after Dr. Paul Van Riper.
 
 **Why it matters** (25 words): The state park provides habitat for numerous species such as the Moose, American black bear, and North American beaver, supporting a local network of wildlife.
-
-## Warren Dunes State Park (`miwarrendunes`)
-
-**Story** (40 words): Warren Dunes State Park is a public recreation area located along the eastern shore of Lake Michigan in Berrien County, Michigan. It covers 1,500 acres and features large sand dunes including Tower Hill, which stands 240 feet above Lake Michigan.
-
-**Why it matters** (27 words): The dunes and beach area were preserved by a local businessman, Edward K. Warren, as a conservation measure. In 1930, the area became a Michigan state park.
-
-## White Pine Trail State Park (`miwhitepinetrail`)
-
-**Story** (43 words): Fred Meijer White Pine Trail State Park is a 92-mile long linear state park located in the U.S. state of Michigan, extending from northern Grand Rapids to Cadillac. The park lies on a path graded for the former Grand Rapids and Indiana Railroad.
-
-**Why it matters** (28 words): The trail is connected to other trail systems in the state, including the Kent Trails system, the Musketawa Trail, and the Pere Marquette State Trail in Reed City.
 

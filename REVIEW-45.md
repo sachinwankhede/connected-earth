@@ -1,5 +1,17 @@
 # REVIEW-45.md
 
+## Mesa Verde National Park (`npmesaverde`)
+
+**Story** (43 words): Mesa Verde National Park occupies 52,485 acres in Montezuma County, Colorado, near the Four Corners region of the American Southwest. Established in 1906, it is the largest archaeological preserve in the United States and protects more than 5,000 sites, including 600 cliff dwellings.
+
+**Why it matters** (32 words): The national park protects some of the best-preserved Ancestral Puebloan ancestral sites in the United States. It includes structures such as Cliff Palace, one of the largest cliff dwellings in North America.
+
+## Rocky Mountain National Park (`nprockymountain`)
+
+**Story** (44 words): Rocky Mountain National Park is located in north-central Colorado, within the Front Range of the Rocky Mountains. Established on January 26, 1915, the park encompasses 265,461 acres of federal land. It features mountains, alpine lakes, and wildlife ranging from wooded forests to mountain tundra.
+
+**Why it matters** (28 words): The Continental Divide runs directly through the center of the park, and national forest lands surround it on all sides to help protect the region for future generations.
+
 ## Saguaro National Park (`npsaguaro`)
 
 **Story** (49 words): Saguaro National Park is a national park in southeastern Arizona consisting of two separate areas. The park covers 92,000 acres and preserves Sonoran Desert landscapes, fauna, and flora. It is home to the giant saguaro cactus, which is native to the Sonoran Desert and does not grow naturally elsewhere.
@@ -77,16 +89,4 @@
 **Story** (42 words): Washoe Lake State Park occupies over 3,700 acres on the southeast shore of Washoe Lake in Washoe County, Nevada. Opened in 1977, the state park preserves the scenic beauty of the area. Commonly seen wildlife include mule deer, hawk, coyotes, and eagles.
 
 **Why it matters** (26 words): Its protected status ensures that the park will remain in its natural state for years to come despite the encroaching cities of Reno and Carson City.
-
-## Whitewater Park At Rock (`nvwhitewaterparkat`)
-
-**Story** (26 words): Whitewater Park At Rock is located in Nevada, USA. Animals such as the bobcat and coyote live there, alongside mule deer, Canada geese, and house sparrows.
-
-**Why it matters** (21 words): The park provides a habitat for various species, including the mule deer, which is preyed upon by both bobcats and coyotes.
-
-## Allegany State Park (`nyallegany`)
-
-**Story** (42 words): Allegany State Park covers 64,800 acres in western New York State, located in Cattaraugus County just north of the Allegheny National Forest in Pennsylvania. Referred to as the wilderness playground of Western New York, it features lakes, fire towers, and extensive forests.
-
-**Why it matters** (26 words): The park lies within the Allegheny Highlands forests ecoregion and provides a protected home for local wildlife such as the white-tailed deer and American black bear.
 

@@ -1,5 +1,17 @@
 # REVIEW-27.md
 
+## Elk Neck Sp (`mdelknecksp`)
+
+**Story** (26 words): Elk Neck Sp is located in Maryland, USA. It is a place where species such as the bald eagle, white-tailed deer, and American beaver are found.
+
+**Why it matters** (14 words): It supports a variety of wildlife recorded within the park location in Maryland, USA.
+
+## Gunpowder Falls State Park (`mdgunpowderfalls`)
+
+**Story** (43 words): Gunpowder Falls State Park is a Maryland state park established in 1959, covering 15,088 acres in northeastern Baltimore County and western Harford County. Its natural features range from tidal marshes to rugged interior slopes, and it is made up of six non-contiguous areas.
+
+**Why it matters** (24 words): The park was established to protect the Gunpowder River and the Big and Little Gunpowder Falls, whose stream valleys primarily make up the park.
+
 ## Gunpowder Falls State Park (`mdgunpowderfallssp`)
 
 **Story** (35 words): Gunpowder Falls State Park is a Maryland state park established in 1959. It covers 15,088 acres in northeastern Baltimore County and western Harford County, Maryland, featuring natural landscapes from tidal marshes to rugged interior slopes.
@@ -77,16 +89,4 @@
 **Story** (27 words): Tuckahoe Sp is located in Maryland, USA. Species found in the park include poisonivy, americanholly, asianbitterswe, americanbeech, sweetgum, pacificmistlet, northerncardin, carolinachicka, redwingedblack, americanbeaver, carolinawren, redbelliedwood, and easternratsnak.
 
 **Why it matters** (17 words): The species are the most often recorded in GBIF within about 2.0 km of the park location.
-
-## Wolf Den Run Sp (`mdwolfdenrunsp`)
-
-**Story** (21 words): Wolf Den Run Sp is located in Maryland, USA. It is home to species such as the blackraspberry, whitetaileddee, and scarlettanager.
-
-**Why it matters** (19 words): The park supports a local community of plants and animals that interact with soil and sunlight in Maryland, USA.
-
-## Woodmont Nrma (`mdwoodmontnrma`)
-
-**Story** (36 words): Woodmont Nrma is located in Maryland, USA. Species recorded within about 1.8 km of the park location include the birdfootviolet, redmaple, fragrantsumac, arrowwood, americanaspen, falsesolomonss, northerncardin, tuftedtitmouse, easterntowhee, indigobunting, spurredceratin, whitetaileddee, foxsquirrel, redeyedvireo, carolinawren, and easternratsnak.
-
-**Why it matters** (14 words): The park supports a recorded variety of species and living organisms within Maryland, USA.
 

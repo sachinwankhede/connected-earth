@@ -1,5 +1,17 @@
 # REVIEW-32.md
 
+## Judge C. R. Magney State Park (`mnjudgecrmagney`)
+
+**Story** (49 words): Judge C. R. Magney State Park is a state park in the U.S. state of Minnesota, on Lake Superior's North Shore. It is best known for the Devil's Kettle, an unusual waterfall and rock formation where half of the Brule River disappears into a pothole and reemerges underground downstream.
+
+**Why it matters** (32 words): With an elevation change of 1,000 feet, the park supports a wide variety of flora and fauna, including Laurentian Mixed Forest and large mammals such as moose, black bears, and timber wolves.
+
+## Lake Bronson State Park (`mnlakebronson`)
+
+**Story** (31 words): Lake Bronson State Park is a state park located in the northwestern corner of Minnesota. The park features a reservoir created in 1937 and represents a transition between prairie and forest.
+
+**Why it matters** (15 words): The park supports a variety of wildlife within its transition area between prairie and forest.
+
 ## Lake Vermilion-Soudan Underground Mine State Park (`mnlakevermilionsou`)
 
 **Story** (45 words): Lake Vermilion-Soudan Underground Mine State Park is located in Minnesota, USA, on the south shore of Lake Vermilion in the Vermilion Range. It sits at the site of Minnesota's oldest, deepest, and richest iron mine, which was donated to the State of Minnesota in 1965.
@@ -77,16 +89,4 @@
 **Story** (41 words): Bennett Spring State Park is a public recreation area in Missouri, USA, located in Bennett Springs. Centered on a spring that flows into the Niangua River, the park offers trout fishing for rainbow and brown trout, camping, hiking trails, and canoeing.
 
 **Why it matters** (23 words): The park is centered on a natural spring that averages 100 million gallons of daily flow and supplies water to a fish hatchery.
-
-## Big Lake State Park (`mobiglake`)
-
-**Story** (33 words): Big Lake State Park is located in northwest Missouri, United States. Established in 1932, the 407-acre state park sits at the northern end of Big Lake, which is the state's largest oxbow lake.
-
-**Why it matters** (16 words): The public recreation area provides space for activities such as boating, camping, picnicking, fishing, and swimming.
-
-## Big Muddy National Fish and Wildlife Refuge (`mobigmuddynational`)
-
-**Story** (48 words): The Big Muddy National Fish and Wildlife Refuge is located in Missouri, USA. Established in 1994, it has grown to over 16,700 acres spread out as individual units along the Missouri River between Kansas City and St. Louis. These acres allow the Missouri River to enter its floodplain.
-
-**Why it matters** (24 words): The acres of habitat benefit floodplain-dependent fish and wildlife species. Management has created side channels, cut down levees, and allowed floodplain vegetation to return.
 

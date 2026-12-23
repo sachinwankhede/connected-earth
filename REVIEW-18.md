@@ -1,5 +1,17 @@
 # REVIEW-18.md
 
+## Glade Creek State Park (`idgladecreek`)
+
+**Story** (29 words): Glade Creek State Park is located in Idaho, USA. The species recorded here include dwarf red whortleberry, bearberry honeysuckle, bog bilberry, scrub pine, Engelmann spruce, and Cascade mountain ash.
+
+**Why it matters** (28 words): The park provides a habitat for various animals such as the pinesiskin, American red squirrel, Common Raven, American robin, red-breasted nuthatch, ruby-crowned kinglet, yellow-rumped warbler, and red fox.
+
+## Harriman State Park (`idharriman`)
+
+**Story** (49 words): Harriman State Park is a public recreation area situated on the 11,000-acre Harriman Wildlife Refuge in Fremont County, located in eastern Idaho, United States. It features Henrys Fork, a fly-fishing stream of note, and serves as a habitat for wildlife including elk, moose, sandhill cranes, trumpeter swans, and bears.
+
+**Why it matters** (34 words): The state park is located within the Henrys Fork Caldera, which is part of the Greater Yellowstone Ecosystem. Two-thirds of the trumpeter swans that winter in the contiguous United States spend the season here.
+
 ## Hells Gate State Park (`idhellsgate`)
 
 **Story** (44 words): Hells Gate State Park is located in Idaho, USA, on the southern edge of Lewiston at the Snake River's downstream entrance to Hells Canyon. Covering 960 acres, it sits at the lowest elevation of any Idaho state park at 733 feet above sea level.
@@ -77,16 +89,4 @@
 **Story** (37 words): Round Lake State Park covers 142 acres in Idaho, USA, surrounding a 55-acre lake formed from glacial activity in the Pleistocene. The park is home to black bear, moose, grizzly bear, waterfowl, beaver, various songbirds, and deer.
 
 **Why it matters** (20 words): This state park provides a home for wildlife such as black bear, moose, grizzly bear, waterfowl, beaver, songbirds, and deer.
-
-## Thousand Springs State Park (`idthousandsprings`)
-
-**Story** (47 words): Thousand Springs State Park is in Idaho, USA, and consists of multiple units created in 2005. It features lakes and wetlands, including Billingsley Creek, Malad Gorge, Niagara Springs, and Ritter Island. The Earl M. Hardy Box Canyon Springs Nature Preserve contains the eleventh-largest spring in North America.
-
-**Why it matters** (32 words): The park includes a nature preservation area and units that protect local habitats. Rock pigeons, red-tailed hawks, and golden eagles nest in Malad Gorge, while yellow-bellied marmots live on the canyon floor.
-
-## Three Island Crossing State Park (`idthreeislandcross`)
-
-**Story** (43 words): Three Island Crossing State Park is located in Glenns Ferry, Idaho, United States, and interprets a ford of the Snake River on the Oregon Trail. Opened as a state park in 1971, the area features camping, cabins, disk golf, and a visitors center.
-
-**Why it matters** (15 words): Residential animals of this state park feature deer, waterfowl, fox, swans, songbirds, pelicans, and eagles.
 

@@ -1,5 +1,11 @@
 # REVIEW-86.md
 
+## Rock Creek Park (`xusdc`)
+
+**Story** (50 words): Rock Creek Park is a large urban park that bisects the Northwest quadrant of Washington, D.C. Created by Act of Congress in 1890, the park comprises 1,754 acres generally along Rock Creek, a tributary of the Potomac River. It is the oldest natural urban park in the National Park System.
+
+**Why it matters** (28 words): The parklands follow the course of Rock Creek across the D.C.-Maryland border to connect with Rock Creek Stream Valley Park and Rock Creek Regional Park in Montgomery County.
+
 ## Delaware Bay and Bombay Hook (`xusde`)
 
 **Story** (40 words): The Bombay Hook National Wildlife Refuge is a 15,978-acre National Wildlife Refuge located in Delaware, USA, along Delaware Bay. Established on March 16, 1937, it protects wildlife and serves as a refuge and breeding ground for migratory and wintering waterfowl.
@@ -24,41 +30,35 @@
 
 **Why it matters** (30 words): It encompasses habitats like shifting sand dunes and shores that support wildlife such as piping plovers and grey seals. Conservation efforts here include the restoration of the Herring River estuary.
 
-## Pascagoula River (`xusms`)
-
-**Story** (35 words): The Pascagoula River is about 80 miles long in southeastern Mississippi, United States. It flows generally southward through swampy bottomlands in George and Jackson Counties and into the Mississippi Sound of the Gulf of Mexico.
-
-**Why it matters** (28 words): It is significant as the only unaffected river with a discharge of over 10 cubic kilometres per year flowing from the United States into the Gulf of Mexico.
-
 ## Platte River sandhill crane migration (central Platte valley) (`xusne`)
 
-**Story** (35 words): The Platte River sandhill crane migration takes place in the central Platte valley in Nebraska, United States. Fossil evidence indicates this crane stopover in the river valley has been active for over 10 million years.
+**Story** (45 words): The Platte River sandhill crane migration takes place in the central Platte valley in Nebraska, USA. Fossil evidence in the river valley indicates this crane stopover has been active for over 10 million years. Up to 450,000 lesser sandhill cranes migrate through the area annually.
 
 **Why it matters** (29 words): The central Platte River valley is an important stopover for migratory water birds, such as the whooping crane and sandhill crane, in their yearly traversal of the Central Flyway.
 
 ## White Mountain National Forest (`xusnh`)
 
-**Story** (42 words): The White Mountain National Forest is located in New Hampshire, USA, with a small part in Maine. Established in 1918, it has a total area of 750,852 acres. It is home to wildlife species including the moose, bald eagle, and black bear.
+**Story** (48 words): The White Mountain National Forest covers 750,852 acres in the northeastern United States, mostly in New Hampshire with a small part in Maine. Established in 1918, it features over 1,200 miles of hiking trails and is home to wildlife species such as the moose, black bear, and beaver.
 
-**Why it matters** (35 words): It contains six designated Federal Wilderness Areas that are protected from logging and commercial industries and are used solely for recreational and scientific purposes. Over 100 miles of the Appalachian Trail traverses the national forest.
+**Why it matters** (22 words): It is protected from logging and commercial industries within six designated Federal Wilderness Areas and provides crucial habitats for numerous forest animals.
 
 ## Adirondack Park (`xusny`)
 
-**Story** (34 words): Adirondack Park is located in northeastern New York. Established in 1892, it is the largest park in the contiguous United States at 6.1 million acres and contains old-growth forests, lakes, and the Adirondack Mountains.
+**Story** (47 words): The Adirondack Park is a large area of northeastern New York centered on the Adirondack Mountains. Established in 1892, it is the largest park in the contiguous United States at 6.1 million acres and contains the 46 High Peaks, thousands of lakes and ponds, and old-growth forests.
 
-**Why it matters** (24 words): The park provides watershed protection and shelters old-growth forests and native wildlife. Its legal protections and management have helped conserve developed and wild lands.
+**Why it matters** (34 words): The park's legal protections and decades of defense laid the foundation for the U.S. National Wilderness Act of 1964, and its inclusion of human communities is considered a successful experiment in conserving developed lands.
 
 ## Joseph H. Williams Tallgrass Prairie Preserve (`xusok`)
 
-**Story** (55 words): The Joseph H. Williams Tallgrass Prairie Preserve is located in Oklahoma, USA, and is the largest protected tract of tallgrass prairie in the world. Managed by The Nature Conservancy, it covers 39,650 acres owned by the Conservancy and another 6,000 acres leased. The preserve is home to prominent bison and numerous plant and bird species.
+**Story** (56 words): The Joseph H. Williams Tallgrass Prairie Preserve is located in Osage County, Oklahoma near Pawhuska, Oklahoma. It is the largest protected tract of tallgrass prairie in the world, covering 39,650 acres owned by The Nature Conservancy and 6,000 acres leased. The preserve is home to prominent bison herds and grasses that can grow 10 feet tall.
 
-**Why it matters** (28 words): It protects a rare remnant of the original tallgrass region of the Great Plains and provides a vital habitat for threatened greater prairie-chickens and endangered American burying beetles.
+**Why it matters** (32 words): The preserve protects part of the original tallgrass region of the Great Plains that stretched from Texas to Manitoba. It provides vital habitat for threatened greater prairie-chickens and endangered American burying beetles.
 
 ## Allegheny National Forest (`xuspa`)
 
-**Story** (39 words): The Allegheny National Forest is a National Forest in Northwestern Pennsylvania, about 100 miles northeast of Pittsburgh. The forest covers 513,175 acres of land. Within the forest is Kinzua Dam, which impounds the Allegheny River to form Allegheny Reservoir.
+**Story** (37 words): The Allegheny National Forest is a National Forest in Northwestern Pennsylvania, about 100 miles northeast of Pittsburgh. The forest covers 513,175 acres of land. Today the Allegheny Plateau is known for black cherry, maple and other hardwoods.
 
-**Why it matters** (33 words): The Allegheny National Forest lies in the heart of Pennsylvania's oil and gas region, only 40 miles from the site of the first commercial oil well in the United States at Titusville, Pennsylvania.
+**Why it matters** (37 words): The National Forest set a goal using the motto Land of Many Uses to have a healthy, vigorous forest that provides wood products, watershed protection, a variety of wildlife habitats and recreational opportunities in a sustainable manner.
 
 ## Narragansett Bay and Block Island (`xusri`)
 
@@ -68,25 +68,25 @@
 
 ## Green Mountain National Forest (`xusvt`)
 
-**Story** (36 words): Green Mountain National Forest is a national forest located in Vermont, situated in the Green Mountains. Established in 1932, the forest supports wildlife including beaver, moose, coyote, black bear, white-tailed deer, wild turkey, and ruffed grouse.
+**Story** (34 words): Green Mountain National Forest is a national forest located in Vermont. Established in 1932, the forest supports a variety of wildlife, including beaver, moose, coyote, black bear, white-tailed deer, wild turkey, and ruffed grouse.
 
-**Why it matters** (27 words): It is a temperate broadleaf and mixed forest typical of the New England/Acadian forests ecoregion, and is one of only two national forest areas in New England.
+**Why it matters** (28 words): The forest is a temperate broadleaf and mixed forest typical of the New England/Acadian forests ecoregion and is one of only two national forest areas in New England.
 
 ## Nuratau-Kyzylkum Biosphere Reserve (`xuzb`)
 
-**Story** (25 words): The Nuratau-Kyzylkum Biosphere Reserve is located in Uzbekistan. It conserves the landscapes and cultural assets of the Nuratau Mountain Range and the adjacent Kyzylkum Desert.
+**Story** (51 words): The Nuratau-Kyzylkum Biosphere Reserve is located in Uzbekistan. It was established to conserve the biodiversity, landscapes, and cultural assets of the Nuratau Mountain Range and the adjacent Kyzylkum Desert. It is said to be the only place in the world where the endangered Severtsov wild sheep still roam in the wild.
 
-**Why it matters** (28 words): The reserve is the only place in the world where the endangered Severtsov wild sheep still roam in the wild. It also protects unique flora and fruit trees.
+**Why it matters** (36 words): The reserve protects the globally important biodiversity of the Nuratau Mountain Range and the adjacent Kyzylkum Desert. It shelters the endangered Severtsov wild sheep and a diverse spread of nut and fruit trees, including rare walnut.
 
 ## Espiritu Santo Highland Forest (`xvanuatu`)
 
-**Story** (42 words): Espiritu Santo Highland Forest is located in Vanuatu. The island of Espiritu Santo has an area of 3,955.5 square kilometres and is part of the nation and archipelago of Vanuatu. Animals found here include the Pacific imperial pigeon and the swamp harrier.
+**Story** (31 words): Espiritu Santo Highland Forest is in Vanuatu. The island belongs to the archipelago of Vanuatu in the Pacific region of Melanesia. Vanuatu's highest peak is Mount Tabwemasana in west-central Espiritu Santo.
 
-**Why it matters** (24 words): The forest provides a home for various native birds and species found across the Pacific region, contributing to the rich biodiversity of the island.
+**Why it matters** (19 words): The island provides habitat for various species including the Pacific imperial pigeon, swamp harrier, and the fawn leaf-nosed bat.
 
 ## South Luangwa National Park (`xzambia`)
 
-**Story** (47 words): South Luangwa National Park covers 9,050 km2 in eastern Zambia. Founded as a game reserve in 1938 and becoming a national park in 1972, it sits in the valley of the meandering Luangwa River. The park supports over 400 bird species and more than 60 mammal species.
+**Story** (52 words): South Luangwa National Park covers 9,050 square kilometres in eastern Zambia in the valley of the Luangwa River. It was founded as a game reserve in 1938 and became a national park in 1972. The meandering Luangwa River and its lagoons support over 400 bird species and more than 60 mammal species.
 
-**Why it matters** (26 words): The park spans woodland savannah eco-regions and includes the Nsefu Sector, supporting stable populations of lions, spotted hyenas, African wild dogs, and high densities of leopards.
+**Why it matters** (37 words): The park spans two woodland savannah eco-regions and shares a lion conservation unit status with North Luangwa National Park. Its river and lagoons support abundant wildlife, including hippopotamuses whose dung fertilises the waters to sustain fish populations.
 

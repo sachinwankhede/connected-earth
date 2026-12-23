@@ -1,5 +1,11 @@
 # REVIEW-48.md
 
+## Salt Fork State Park (`ohsaltfork`)
+
+**Story** (51 words): Salt Fork State Park is the largest state park in Ohio, USA, encompassing 17,229 acres of land and 2,952 acres of water. Located six miles north of Lore City in Guernsey County, the public recreation area features the Kennedy Stone House, which is listed on the National Register of Historic Places.
+
+**Why it matters** (28 words): The park is managed by the Ohio Department of Natural Resources Division of Parks and Watercraft. It provides a nature center, trails, fishing, and habitats for local wildlife.
+
 ## Shawnee State Park (`ohshawnee`)
 
 **Story** (27 words): Shawnee State Park is a state park located in Ohio, USA. It is home to many species including the white-tailed deer, eastern gray squirrel, and American robin.
@@ -83,10 +89,4 @@
 **Story** (35 words): Lake Thunderbird State Park is an Oklahoma state park located in Cleveland County, Oklahoma. It is a 1,874-acre park providing recreational access to Lake Thunderbird. The area offers a variety of water-based and land-based activities.
 
 **Why it matters** (20 words): The park falls within the bald eagle winter migration corridor, where bald eagles are present roughly from December through February.
-
-## Little Sahara State Park (`oklittlesahara`)
-
-**Story** (47 words): Little Sahara State Park is located in northwest Oklahoma, south of Waynoka. Also called Waynoka Dunes, it was founded in the early 1950s and offers over 1,600 acres of rideable sand dunes. The vast dunes formed over time from terrace deposits, which are remnants of prehistoric times.
-
-**Why it matters** (15 words): The dunes formed from terrace deposits when the Cimarron River flowed over the entire area.
 

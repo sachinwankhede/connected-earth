@@ -1,5 +1,17 @@
 # REVIEW-36.md
 
+## Holmes County State Park (`msholmescounty`)
+
+**Story** (37 words): Holmes County State Park is a public recreation area in Mississippi, USA, located six miles southwest of Durant. Development was begun in 1935 by the CCC. The state park features two lakes, English Lake and Odum Lake.
+
+**Why it matters** (19 words): The park is significant for its 1930s rustic style architecture, with buildings designed to integrate with the natural landscape.
+
+## Hugh White State Park (`mshughwhite`)
+
+**Story** (34 words): Hugh White State Park is a public recreation area located off Mississippi Highway 8, five miles east of Grenada in Mississippi, USA. It is named after Hugh L. White, a former governor of Mississippi.
+
+**Why it matters** (11 words): The park features boating, waterskiing, and fishing on 64,000-acre Grenada Lake.
+
 ## John W. Kyle State Park (`msjohnwkyle`)
 
 **Story** (29 words): John W. Kyle State Park is a public recreation area in Mississippi, USA. It is located on Sardis Reservoir, east of Sardis, and is named after John W. Kyle.
@@ -77,16 +89,4 @@
 **Story** (33 words): Trace State Park is located in Mississippi, USA. It surrounds 565-acre Trace Lake and is named for the nearby Natchez Trace trail. Davy Crockett once lived within the area bounded by the park.
 
 **Why it matters** (21 words): The public recreation area features a nature trail and wildlife such as the tufted titmouse, white-tailed deer, and eastern gray squirrel.
-
-## Wall Doxey State Park (`mswalldoxey`)
-
-**Story** (43 words): Wall Doxey State Park is a public recreation area located in Mississippi, USA. Built in the 1930s by the Civilian Conservation Corps, the state park is centered on Spring Lake. It features cypresses and dense vegetation in the shallows of the spring-fed lake.
-
-**Why it matters** (25 words): The park is one of the original state parks built in Mississippi and provides a public recreation area featuring a nature trail and lake fishing.
-
-## Bannack State Park (`mtbannack`)
-
-**Story** (34 words): Bannack State Park is located in Beaverhead County, Montana, United States, on Grasshopper Creek. Founded in 1862, the site is a ghost town and a National Historic Landmark managed by the state of Montana.
-
-**Why it matters** (26 words): Sixty historic log, brick, and frame structures remain standing at the site, where volunteers work in conjunction with the state to preserve the fabled ghost town.
 

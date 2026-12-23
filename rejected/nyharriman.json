@@ -1,0 +1,23 @@
+{
+ "story": "Harriman State Park is a state park in the U.S. state of New York, located in Rockland and Orange counties 30 miles north of New York City. Covering 48,556 acres, it is the state's second largest and features 31 lakes, multiple streams, public camping areas, great vistas, and over 200 miles of trails. Mary Harriman proposed the creation of the park in 1909.",
+ "matters": "The park lies within the Northeastern coastal forests ecoregion. On its northeastern edge, it borders Bear Mountain State Park and a forest reserve, and it partly borders the Sterling Forest reserve to the southwest.",
+ "article": "Harriman State Park (New York)",
+ "id": "nyharriman",
+ "name": "Harriman State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4276,
+  "candidatesTokenCount": 154,
+  "totalTokenCount": 4430,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4276
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T23:45:11+00:00",
+ "rejected": "story has 63 words (limit 60)"
+}

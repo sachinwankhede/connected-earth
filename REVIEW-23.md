@@ -1,5 +1,17 @@
 # REVIEW-23.md
 
+## Dale Hollow Lake State Park (`kydalehollowlakest`)
+
+**Story** (38 words): Dale Hollow Lake State Park is located in Kentucky, USA, on the Frogue Peninsula on the northern shore of Dale Hollow Reservoir in Clinton and Cumberland counties. The park comprises 3,400 acres, and the lake comprises 27,600 acres.
+
+**Why it matters** (22 words): The park is located in Kentucky, USA, and features a lake comprising 27,600 acres on the northern shore of Dale Hollow Reservoir.
+
+## Greenbo Lake State Resort Park (`kygreenbolakestate`)
+
+**Story** (41 words): Greenbo Lake State Resort Park is located in Kentucky, USA, in the northeastern part of the commonwealth. It is centered on the 300-acre Greenbo Lake and features a lodge, a campground, and over 25 miles of hiking, biking and horseback trails.
+
+**Why it matters** (21 words): The park provides a natural habitat for species such as the white-tailed deer, raccoon, and American beaver found within the region.
+
 ## Green River Lake State Park (`kygreenriverlake`)
 
 **Story** (29 words): Green River Lake State Park is located in Taylor County, Kentucky, four miles south of Campbellsville. Opened in 1969, the park encompasses 1,331 acres and features Green River Lake.
@@ -77,16 +89,4 @@
 **Story** (22 words): Big Cypress State Park is located in Louisiana, USA. It features species such as the northern cardinal, Carolina chickadee, and American crow.
 
 **Why it matters** (14 words): It shelters a variety of local plant and animal species recorded within its area.
-
-## Bogue Chitto State Park (`laboguechitto`)
-
-**Story** (41 words): Bogue Chitto State Park is a Louisiana state park in Washington Parish. It is 1,786 acres in size and opened to the public on August 28, 2010. The site features a gorge known as Fricke's Cave, which contains delicate sandstone formations.
-
-**Why it matters** (15 words): The state park contains small streams, cypress-tupelo swamps, and both upland and bottomland hardwood forests.
-
-## C. Bickham Dickson Park - In Bossier Ph. (`lacbickhamdicksonp`)
-
-**Story** (20 words): C. Bickham Dickson Park is located in Louisiana, USA. Species recorded near the location include the bobcat, raccoon, and whitetaileddee.
-
-**Why it matters** (18 words): The area supports species occurrence records and biotic interactions tracked within about 1.5 km of the park location.
 

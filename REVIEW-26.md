@@ -1,5 +1,17 @@
 # REVIEW-26.md
 
+## J. A. Skinner State Park (`majaskinner`)
+
+**Story** (46 words): Joseph Allen Skinner State Park is a public recreation area located in the Connecticut River Valley of western Massachusetts. The state park surrounds Mount Holyoke, the westernmost peak of the Mount Holyoke Range. At the summit stands the historic Prospect House hotel, which opened in 1851.
+
+**Why it matters** (27 words): The park offers over 40 miles of trails, including an 11-mile stretch of the Metacomet-Monadnock Trail. It is managed by the Massachusetts Department of Conservation and Recreation.
+
+## Medfield Charles River State Reservation (`mamedfieldcharlesr`)
+
+**Story** (23 words): Medfield Charles River State Reservation is located in Massachusetts, USA. It is a place where species like the americanbeaver and coyote are found.
+
+**Why it matters** (18 words): It is home to recorded species within about 1.5 km of the park location, including plants and animals.
+
 ## Middlesex Fells Reservation (`mamiddlesexfellsre`)
 
 **Story** (33 words): Middlesex Fells Reservation is a state park covering more than 2,200 acres in Massachusetts, United States. Initiated in 1891, the public recreation area surrounds multiple reservoirs and features over 100 miles of trails.
@@ -77,16 +89,4 @@
 **Story** (21 words): Deep Creek Lake Nrma is located in Maryland, USA. Animals such as the black bear, timber rattlesnake, and mallard live here.
 
 **Why it matters** (14 words): The park supports a local species community including the black bear and whitetailed deer.
-
-## Elk Neck Sp (`mdelknecksp`)
-
-**Story** (26 words): Elk Neck Sp is located in Maryland, USA. It is a place where species such as the bald eagle, white-tailed deer, and American beaver are found.
-
-**Why it matters** (14 words): It supports a variety of wildlife recorded within the park location in Maryland, USA.
-
-## Gunpowder Falls State Park (`mdgunpowderfalls`)
-
-**Story** (43 words): Gunpowder Falls State Park is a Maryland state park established in 1959, covering 15,088 acres in northeastern Baltimore County and western Harford County. Its natural features range from tidal marshes to rugged interior slopes, and it is made up of six non-contiguous areas.
-
-**Why it matters** (24 words): The park was established to protect the Gunpowder River and the Big and Little Gunpowder Falls, whose stream valleys primarily make up the park.
 

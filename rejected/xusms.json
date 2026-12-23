@@ -1,0 +1,23 @@
+{
+ "story": "The Pascagoula River is about 80 miles long and is located in southeastern Mississippi in the United States. The river flows through swampy bottomlands in George and Jackson counties and drains into the Mississippi Sound of the Gulf of Mexico. It is famously known by the local Euro-American legend as the Singing River because of a death song.",
+ "matters": "The river is significant as the only unaffected river with a discharge of over 10 cubic kilometres per year flowing from the United States into the Gulf of Mexico. Its lower course features channels and bayous, including the West Pascagoula River.",
+ "article": "Pascagoula River",
+ "id": "xusms",
+ "name": "Pascagoula River",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 6617,
+  "candidatesTokenCount": 128,
+  "totalTokenCount": 6745,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6617
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T23:48:25+00:00",
+ "rejected": "matters has 41 words (limit 40)"
+}

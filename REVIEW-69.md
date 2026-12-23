@@ -1,5 +1,11 @@
 # REVIEW-69.md
 
+## Kodachrome Basin State Park (`utkodachromebasin`)
+
+**Story** (53 words): Kodachrome Basin is a state park of Utah, United States, situated 5,800 feet above sea level. Designated a state park in 1962, the area features rare sandstone spires and columns called sand pipes. Native Americans were the first to wander through the area, and cattlemen later used the basin as a winter pasture.
+
+**Why it matters** (27 words): The geologic interests of the park include sandstone spires that are rarely found elsewhere. Visitors can enjoy photography, wildlife watching, camping, and hiking the park's several trails.
+
 ## Sand Hollow State Park (`utsandhollow`)
 
 **Story** (35 words): Sand Hollow State Park is located in Utah, United States, near the town of Hurricane. Dedicated in April 2003, it features a 1,322-acre reservoir and an extensive off highway vehicle recreation area on Sand Mountain.
@@ -14,9 +20,9 @@
 
 ## Starvation State Park (`utstarvation`)
 
-**Story** (46 words): Fred Hayes State Park at Starvation is a state park in Duchesne County, Utah, United States, featuring the Starvation Reservoir. Established in 1972, the park features a scenic high-desert landscape and is known for its diverse fishery, including walleye, smallmouth bass, rainbow trout, and brown trout.
+**Story** (39 words): Fred Hayes State Park at Starvation is a state park in Duchesne County, Utah, United States, featuring the 3,495-acre Starvation Reservoir. Established in 1972, the park is known for its scenic high-desert landscape and diverse fishery, including trophy walleye.
 
-**Why it matters** (29 words): The reservoir is fed by the Strawberry River in the Uinta Basin and is part of walnut and other waters connected to the Central Utah Project – Bonneville Unit.
+**Why it matters** (23 words): The reservoir is fed by the Strawberry River in the Uinta Basin and is part of the Central Utah Project - Bonneville Unit.
 
 ## Willard Bay State Park (`utwillardbay`)
 
@@ -83,10 +89,4 @@
 **Story** (45 words): High Bridge Trail State Park is a rail trail more than thirty miles long located in Southside Virginia. Converted from a rail line, the park includes a restored crossing at the Appomattox River over the historic High Bridge. Large oak trees grow along the corridor.
 
 **Why it matters** (18 words): The shared-use path preserves and protects trail resources while creating an educational resource for local and national history.
-
-## Hungry Mother State Park (`vahungrymother`)
-
-**Story** (40 words): Hungry Mother State Park is a state park located in southwestern Virginia in Smyth County on Hungry Mother Creek. Opened in June 1936, it features a 108-acre lake with a sandy beach and was built by the Civilian Conservation Corps.
-
-**Why it matters** (28 words): The park was added to the National Register of Historic Places in 2007. It is one of the six original Virginia state parks built in the early-mid 1930s.
 

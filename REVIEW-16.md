@@ -1,5 +1,17 @@
 # REVIEW-16.md
 
+## Wailoa River State Recreation Area (`hiwailoariver`)
+
+**Story** (43 words): Wailoa River State Recreation Area is a 131.9-acre park in Hilo on Hawaiȩi Island in Hawaii. It was developed as a buffer zone following the devastating 1960 tsunami. The park features the Wailoa River, which flows from Waiākea Pond to the Pacific Ocean.
+
+**Why it matters** (27 words): The 131.9-acre park is administered by the Hawaiȩi Department of Land and Natural Resources and acts as a green belt and buffer zone to absorb future tsunamis.
+
+## Wailua River State Park (`hiwailuariver`)
+
+**Story** (46 words): Wailua River State Park is located on the eastern side of the Hawaiian island of Kauai. The park consists primarily of the Wailua River valley, which is the only navigable river in Hawaii. Visitors to this park can kayak, take riverboat cruises, and explore the rainforest.
+
+**Why it matters** (32 words): The park includes the Wailua Complex of Heiaus, a National Historic Landmark that was once the center of chiefly power on the island. Its historical sites are irreplaceable to the Hawaiian culture.
+
 ## Waimea Canyon State Park (`hiwaimeacanyon`)
 
 **Story** (47 words): Waimea Canyon State Park encompasses 1,866 acres on the island of Kauaɢi in the United States. Also known as the Grand Canyon of the Pacific, the canyon is approximately ten miles long and up to 3,000 feet deep. It provides a wilderness area with numerous hiking trails.
@@ -77,16 +89,4 @@
 **Story** (41 words): Lake of Three Fires State Park is a state park in Taylor County, Iowa, United States, covering 1,155 acres. Established in 1935, it is centered on an 85-acre lake and features camping facilities, six cabins, and ten miles of multi-use trails.
 
 **Why it matters** (22 words): The park is named for a Potawatomi group that once lived there. Fish species in the lake include bluegill, bullhead, and crappie.
-
-## Lake Wapello State Park (`ialakewapello`)
-
-**Story** (34 words): Lake Wapello State Park is a state park located in Davis County in the U.S. state of Iowa, west of the town of Drakesville. It contains Lake Wapello, which is a 289-acre natural lake.
-
-**Why it matters** (17 words): The park focuses on recreational use of Lake Wapello and supports swimming, boating, fishing, camping, and hiking.
-
-## Ledges State Park (`ialedges`)
-
-**Story** (44 words): Ledges State Park is located in Boone County, Iowa, United States, designated in 1924 as one of the first state parks. It features a sandstone gorge carved by Pea's Creek, a tributary of the Des Moines River, with bluffs up to 100 feet high.
-
-**Why it matters** (31 words): The park played an important role in the reintroduction of white-tailed deer across Iowa following the species's decline and extirpation from most parts of the state by the early 20th century.
 

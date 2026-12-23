@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1192 passed, 84 flagged. Read only these; the judge flags or passes and never edits.
+1180 passed, 82 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -51,6 +51,16 @@ Judge: The texts use an outdated name for the park, which is confusing and inacc
 Story: Yuma Quartermaster Depot State Historic Park is an Arizona state park in the city of Yuma, Arizona, US. The depot was established by the U.S. Army in 1864 to store and distribute supplies to frontier army posts.
 
 Why: The site was an important quartermaster depot during the 1870s, where goods were shipped up the Colorado River for distribution to the desert frontier forts in the Southwestern United States territories.
+
+## Red Rock Canyon State Park (`caredrockcanyon`)
+
+Problems: The text claims the park features elk.
+
+Judge: While elk are listed in the provided species data, they are not native to the desert environment of Red Rock Canyon State Park in Kern County, California, making the inclusion of this species misleading for a nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Red Rock Canyon State Park is located in Kern County, California, USA. It is one of the places known as Red Rock Canyon.
+
+Why: The park is associated with California, USA, and features species such as elk and the Common Raven.
 
 ## Mueller State Park (`comueller`)
 
@@ -522,16 +532,6 @@ Story: State Park & Rec Dept 1 is located in Oregon, USA. It is home to species 
 
 Why: It shelters various recorded species including the American Robin, which eats White Clover, and the Seven-spot Ladybird, which eats White Clover, Curled Dock, and Spear Thistle.
 
-## Fisherman's (`rifishermans`)
-
-Problems: The location of Fisherman's is described as being in Marin County, California, while the source file identifies it as being in Rhode Island.
-
-Judge: The texts provide geographical information that contradicts the provided source file, which is the primary data reference. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Marconi, formerly called Fisherman's, is an unincorporated community located in Marin County, California, United States, on the northeast shore of Tomales Bay. In 1913, the Marconi Wireless Company bought this site to establish a transpacific wireless telegraph station. The California State Parks system took over the site in the 1980s.
-
-Why: The California State Parks system now operates the site as the Marconi Conference Center State Historic Park. The inhabitants of an old Native American settlement called Fisherman's once shipped seafood from here via railroad.
-
 ## Raymond (`riraymond`)
 
 Problems: the place article "Raymond" is about the given name, so the story was written from the wrong page (spot check, PR 2243)
@@ -541,26 +541,6 @@ Judge: The texts accurately reflect the species and feeding interactions recorde
 Story: Raymond is located in Rhode Island, USA. Species such as the Common Greenbrier, Stag's-horn Sumach, Asian Bittersweet, Red maple, Black-capped Chickadee, Tufted Titmouse, Northern Cardinal, Common Eastern Bumble Bee, Eastern gray squirrel, Blue Jay, American Crow, White-breasted Nuthatch, Raccoon, and Coyote are recorded near the park location.
 
 Why: It supports various species that interact through feeding links, such as the Black-capped Chickadee, Tufted Titmouse, and Northern Cardinal eating Common Greenbrier and Asian Bittersweet.
-
-## Fort Pillow State Historic Park (`tnfortpillow`)
-
-Problems: The texts omit the massacre of African-American troops mentioned in the source text.
-
-Judge: The source text explicitly describes the site as the location of a massacre of African-American Union troops, which is a critical historical fact; omitting this while discussing the site's history is misleading and inappropriate for an educational atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Fort Pillow State Historic Park is located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre park preserves the American Civil War site of the Battle of Fort Pillow and features earthworks, a museum, and interpretive sites.
-
-Why: The earthworks are rich in historic and archaeological significance. In 1973, they were added to the National Register of Historic Places, and the site was designated as a National Historic Landmark in 1974.
-
-## Natchez Trace State Park (`tnnatcheztrace`)
-
-Problems: The text states the park covers more than 48,000 acres, while the source text specifies the park was 10,154 acres.
-
-Judge: The text contains a factual error regarding the size of the park compared to the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Natchez Trace State Park is a state park located in western Tennessee, in the United States, in Carroll, Henderson, and Benton counties. It covers more than 48,000 acres and was built during the New Deal on land bought from residents who could no longer farm due to erosion. The park gets its name from the historic Natchez Trace woodland path.
-
-Why: The park was named for the historic Natchez Trace woodland path, an important wilderness trail during the late 18th and early 19th centuries. A western spur of the trace ran through part of the modern-day park.
 
 ## Pickett (`tnpickett`)
 

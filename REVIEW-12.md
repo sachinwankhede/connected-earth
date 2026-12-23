@@ -1,5 +1,17 @@
 # REVIEW-12.md
 
+## Econfina River State Park (`fleconfinariver`)
+
+**Story** (45 words): Econfina River State Park is a Florida State Park, covering 3,377 acres located on the Gulf of Mexico at the mouth of the Econfina River in Florida, USA. The park contains pine flatwoods, oak/palm forests, and broad expanses of salt marsh dotted with pine islands.
+
+**Why it matters** (25 words): The park provides habitats for species such as the cabbagepalm, yaupon, coralbean, and various birds and animals, while offering recreational activities like birding and hiking.
+
+## Edward Ball Wakulla Springs State Park (`fledwardballwakull`)
+
+**Story** (36 words): Edward Ball Wakulla Springs State Park is a 6,000 acre wildlife sanctuary located in Wakulla County, Florida, south of Tallahassee. It contains Wakulla Springs, which is one of the world's largest and deepest first-order freshwater springs.
+
+**Why it matters** (32 words): The park is an exit point of the Floridan Aquifer and gives rise to the Wakulla River, which flows several miles to the south where it empties into the Gulf of Mexico.
+
 ## Faver-Dykes State Park (`flfaverdykes`)
 
 **Story** (23 words): Faver-Dykes State Park is a Florida State Park located in Florida, USA. It borders Pellicer Creek, which is a designated state canoe trail.
@@ -77,16 +89,4 @@
 **Story** (30 words): Wekiwa Springs State Park is a 7,000-acre Florida State Park located in Apopka, Florida. Visitors have come since 1970 for the natural spring, crystal clear water, and the area's wildlife.
 
 **Why it matters** (28 words): The area around the spring is largely undeveloped and has acres of untouched Florida ecology. It shelters rare snails, including two species that are endemic to Wekiwa Springs.
-
-## Werner-Boyce Salt Springs State Park (`flwernerboycesalts`)
-
-**Story** (54 words): Werner-Boyce Salt Springs State Park is located in Florida, USA, in Pasco County near Port Richey, along the Gulf of Mexico on the Atlantic coastal plain. It is named for a 98 meters deep saltwater spring and includes four miles of coastal waters. The park features wildlife such as gray foxes, alligators, and manatees.
-
-**Why it matters** (28 words): The park provides a home for about 150 species of bird, including raptors, wading birds, shore birds, and migratory song birds, as well as animals like gopher tortoises.
-
-## A. H. Stephens State Park (`gaahstephens`)
-
-**Story** (38 words): A. H. Stephens State Park is a 1,177 acres Georgia state park located in Crawfordville. It is named for Alexander H. Stephens and contains his home, Liberty Hall, along with a museum that houses American Civil War artifacts.
-
-**Why it matters** (25 words): The park is listed on the National Register of Historic Places as A. H. Stephens State Park and includes Colonial Revival and Rustic Style architecture.
 

@@ -1,21 +1,22 @@
 {
+ "story": "The Allegheny National Forest is a National Forest in Northwestern Pennsylvania, about 100 miles northeast of Pittsburgh. The forest covers 513,175 acres of land. Today the Allegheny Plateau is known for black cherry, maple and other hardwoods.",
+ "matters": "The National Forest set a goal using the motto Land of Many Uses to have a healthy, vigorous forest that provides wood products, watershed protection, a variety of wildlife habitats and recreational opportunities in a sustainable manner.",
+ "article": "Allegheny National Forest",
  "id": "xuspa",
  "name": "Allegheny National Forest",
- "story": "The Allegheny National Forest is a National Forest in Northwestern Pennsylvania, about 100 miles northeast of Pittsburgh. The forest covers 513,175 acres of land. Within the forest is Kinzua Dam, which impounds the Allegheny River to form Allegheny Reservoir.",
- "matters": "The Allegheny National Forest lies in the heart of Pennsylvania's oil and gas region, only 40 miles from the site of the first commercial oil well in the United States at Titusville, Pennsylvania.",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 7192,
-  "candidatesTokenCount": 114,
-  "totalTokenCount": 7306,
+  "promptTokenCount": 7234,
+  "candidatesTokenCount": 109,
+  "totalTokenCount": 7343,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 7192
+    "tokenCount": 7234
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-13T11:59:39+00:00"
+ "at": "2026-12-23T23:49:52+00:00"
 }

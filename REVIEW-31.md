@@ -1,5 +1,17 @@
 # REVIEW-31.md
 
+## Warren Dunes State Park (`miwarrendunes`)
+
+**Story** (40 words): Warren Dunes State Park is a public recreation area located along the eastern shore of Lake Michigan in Berrien County, Michigan. It covers 1,500 acres and features large sand dunes including Tower Hill, which stands 240 feet above Lake Michigan.
+
+**Why it matters** (27 words): The dunes and beach area were preserved by a local businessman, Edward K. Warren, as a conservation measure. In 1930, the area became a Michigan state park.
+
+## White Pine Trail State Park (`miwhitepinetrail`)
+
+**Story** (43 words): Fred Meijer White Pine Trail State Park is a 92-mile long linear state park located in the U.S. state of Michigan, extending from northern Grand Rapids to Cadillac. The park lies on a path graded for the former Grand Rapids and Indiana Railroad.
+
+**Why it matters** (28 words): The trail is connected to other trail systems in the state, including the Kent Trails system, the Musketawa Trail, and the Pere Marquette State Trail in Reed City.
+
 ## Wilderness State Park (`miwilderness`)
 
 **Story** (30 words): Wilderness State Park covers 12,800 acres in Northern Michigan, bordering Lake Michigan. It features 26 miles of shoreline, diverse forested dune and swale complexes, wetlands, camping areas, and hiking trails.
@@ -77,16 +89,4 @@
 **Story** (45 words): Jay Cooke State Park is a state park of Minnesota, United States, protecting the lower reaches of the Saint Louis River. The park reaches a size of 8,818 acres and celebrates its 100-year anniversary. It features a rocky gorge and historic Civilian Conservation Corps structures.
 
 **Why it matters** (30 words): The park protects the lower reaches of the Saint Louis River, which was a vital link connecting the Mississippi waterways to the west with the Great Lakes to the east.
-
-## Judge C. R. Magney State Park (`mnjudgecrmagney`)
-
-**Story** (49 words): Judge C. R. Magney State Park is a state park in the U.S. state of Minnesota, on Lake Superior's North Shore. It is best known for the Devil's Kettle, an unusual waterfall and rock formation where half of the Brule River disappears into a pothole and reemerges underground downstream.
-
-**Why it matters** (32 words): With an elevation change of 1,000 feet, the park supports a wide variety of flora and fauna, including Laurentian Mixed Forest and large mammals such as moose, black bears, and timber wolves.
-
-## Lake Bronson State Park (`mnlakebronson`)
-
-**Story** (31 words): Lake Bronson State Park is a state park located in the northwestern corner of Minnesota. The park features a reservoir created in 1937 and represents a transition between prairie and forest.
-
-**Why it matters** (15 words): The park supports a variety of wildlife within its transition area between prairie and forest.
 

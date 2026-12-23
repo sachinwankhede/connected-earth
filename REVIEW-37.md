@@ -1,5 +1,17 @@
 # REVIEW-37.md
 
+## Wall Doxey State Park (`mswalldoxey`)
+
+**Story** (43 words): Wall Doxey State Park is a public recreation area located in Mississippi, USA. Built in the 1930s by the Civilian Conservation Corps, the state park is centered on Spring Lake. It features cypresses and dense vegetation in the shallows of the spring-fed lake.
+
+**Why it matters** (25 words): The park is one of the original state parks built in Mississippi and provides a public recreation area featuring a nature trail and lake fishing.
+
+## Bannack State Park (`mtbannack`)
+
+**Story** (34 words): Bannack State Park is located in Beaverhead County, Montana, United States, on Grasshopper Creek. Founded in 1862, the site is a ghost town and a National Historic Landmark managed by the state of Montana.
+
+**Why it matters** (26 words): Sixty historic log, brick, and frame structures remain standing at the site, where volunteers work in conjunction with the state to preserve the fabled ghost town.
+
 ## Cooney State Park (`mtcooney`)
 
 **Story** (29 words): Cooney State Park is a public recreation area located in Carbon County, Montana, USA. It occupies 309 acres on three sides of Cooney Reservoir, which was completed in 1937.
@@ -77,16 +89,4 @@
 **Story** (44 words): Missouri Headwaters State Park is located in Montana, USA, at the site of the official start of the Missouri River. Occupying 535 acres, the park includes the Three Forks of the Missouri National Historic Landmark, where the Lewis and Clark Expedition camped in 1805.
 
 **Why it matters** (29 words): The park marks the convergence of the Jefferson, Madison, and Gallatin rivers to form the Missouri River. It is associated with the historic exploration route of Lewis and Clark.
-
-## Pirogue Island State Park (`mtpirogueisland`)
-
-**Story** (35 words): Pirogue Island State Park is a public recreation area on an island in the Yellowstone River, two miles north of Miles City, Montana, USA. The 269-acre state park features 2.8 miles of designated hiking trails.
-
-**Why it matters** (15 words): Wildlife viewing, fishing for sauger, river floating, and Montana moss agate hunting are popular activities.
-
-## Rosebud Battlefield State Park (`mtrosebudbattlefie`)
-
-**Story** (47 words): Rosebud Battlefield State Park is located in Big Horn County, Montana, preserving a large portion of the battlefield of the Battle of the Rosebud fought on June 17, 1876. The National Historic Landmark sits in a rural setting of rolling prairie and ridges where Rosebud Creek meanders.
-
-**Why it matters** (30 words): The site preserves a turning point in the Great Sioux War of 1876 and is also known by the Northern Cheyenne name The Battle Where the Girl Saved Her Brother.
 

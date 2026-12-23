@@ -80,9 +80,9 @@ Why: Honeymoon Island supports a healthy gopher tortoise population, one of Flor
 
 ## Little Ocmulgee State Park (`galittleocmulgee`) - names not in the research text: States, United
 
-Story: Little Ocmulgee State Park is a 1,360-acre Georgia state park located in the United States. Part of it was initially built by the Civilian Conservation Corps during the Great Depression around a lake formed by the natural diversion of the Little Ocmulgee River.
+Story: Little Ocmulgee State Park is a 1,360-acre Georgia state park located in the United States. Part of the park was initially built by the Civilian Conservation Corps during the Great Depression. It includes a 256-acre lake with a beach and a nature trail.
 
-Why: The park includes the Oak Ridge Trail, which allows visitors to see native wildlife and plants.
+Why: The Oak Ridge Trail allows visitors to see native wildlife and plants. The soil around the Little Ocmulgee is a fine white sand.
 
 ## Panola Mountain State Park (`gapanolamountain`) - names not in the research text: States, United
 
@@ -480,6 +480,12 @@ Story: Captree State Park is a 340-acre state park located in the towns of Babyl
 
 Why: The park primarily provides boating and fishing access to the Atlantic Ocean and Long Island's Great South Bay, where anglers typically target flounder, fluke, and sea bass.
 
+## Harriman State Park (`nyharriman`) - story has 63 words (limit 60)
+
+Story: Harriman State Park is a state park in the U.S. state of New York, located in Rockland and Orange counties 30 miles north of New York City. Covering 48,556 acres, it is the state's second largest and features 31 lakes, multiple streams, public camping areas, great vistas, and over 200 miles of trails. Mary Harriman proposed the creation of the park in 1909.
+
+Why: The park lies within the Northeastern coastal forests ecoregion. On its northeastern edge, it borders Bear Mountain State Park and a forest reserve, and it partly borders the Sterling Forest reserve to the southwest.
+
 ## Moreau Lake State Park (`nymoreaulake`) - matters has 48 characters (the place check needs 80 to 520)
 
 Story: Moreau Lake State Park is a 6,250-acre state park located in Saratoga County, New York, United States. The state park is situated in the southwest part of the town of Moreau on US 9 off Interstate 87 and features over 20 mi of hiking trails.
@@ -785,6 +791,12 @@ Why: Cabo Polonio and the surrounding area of land and sea are protected due to 
 Story: The Loess Hills are a formation of wind-deposited loess soil in the westernmost parts of Iowa and Missouri, and the easternmost parts of Nebraska and Kansas, along the Missouri River. These hills rise 200 feet above the flat plains forming a narrow band running north-south 200 miles along the Missouri River. They feature oak-hickory hardwood forests and stands of prairie grass, providing a home for wildlife such as white-tail deer, coyote, wild turkey, badger, and bobcat.
 
 Why: The Loess Hills boast one of the best areas to view raptor migrations on the continent, as prevailing winds across the floodplain hit the sharp rise of the hills and create thermal updrafts.
+
+## Pascagoula River (`xusms`) - matters has 41 words (limit 40)
+
+Story: The Pascagoula River is about 80 miles long and is located in southeastern Mississippi in the United States. The river flows through swampy bottomlands in George and Jackson counties and drains into the Mississippi Sound of the Gulf of Mexico. It is famously known by the local Euro-American legend as the Singing River because of a death song.
+
+Why: The river is significant as the only unaffected river with a discharge of over 10 cubic kilometres per year flowing from the United States into the Gulf of Mexico. Its lower course features channels and bayous, including the West Pascagoula River.
 
 ## New Jersey Pine Barrens (Pinelands National Reserve) (`xusnj`) - matters has 41 words (limit 40)
 

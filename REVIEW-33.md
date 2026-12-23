@@ -1,5 +1,17 @@
 # REVIEW-33.md
 
+## Big Lake State Park (`mobiglake`)
+
+**Story** (33 words): Big Lake State Park is located in northwest Missouri, United States. Established in 1932, the 407-acre state park sits at the northern end of Big Lake, which is the state's largest oxbow lake.
+
+**Why it matters** (16 words): The public recreation area provides space for activities such as boating, camping, picnicking, fishing, and swimming.
+
+## Big Muddy National Fish and Wildlife Refuge (`mobigmuddynational`)
+
+**Story** (48 words): The Big Muddy National Fish and Wildlife Refuge is located in Missouri, USA. Established in 1994, it has grown to over 16,700 acres spread out as individual units along the Missouri River between Kansas City and St. Louis. These acres allow the Missouri River to enter its floodplain.
+
+**Why it matters** (24 words): The acres of habitat benefit floodplain-dependent fish and wildlife species. Management has created side channels, cut down levees, and allowed floodplain vegetation to return.
+
 ## Big Sugar Creek State Park (`mobigsugarcreek`)
 
 **Story** (39 words): Big Sugar Creek State Park is a public recreation area encompassing more than 2,000 acres in southwest Missouri, United States. Established in 1992, the park features a three-mile-long trail for hiking and includes the Elk River Breaks Natural Area.
@@ -38,9 +50,9 @@
 
 ## Edward "ted" and Pat Jones-confluence Point State Park (`moedwardtedandp`)
 
-**Story** (37 words): Edward "ted" and Pat Jones-confluence Point State Park is located in the U.S. state of Missouri. Animals that live in this place include the white-tailed deer, groundhog, raccoon, striped skunk, black rat snake, red-tailed hawk, and coyote.
+**Story** (43 words): Edward "ted" and Pat Jones-confluence Point State Park is located in the U.S. state of Missouri. It is one of the state parks and state historic sites in Missouri administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
-**Why it matters** (30 words): The Division of State Parks of the Missouri Department of Natural Resources administers state parks and state historic sites in Missouri, managing a total of 93 parks and historic sites.
+**Why it matters** (26 words): In the state of Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
 ## Elephant Rocks State Park (`moelephantrocks`)
 
@@ -77,16 +89,4 @@
 **Story** (28 words): Ha Ha Tonka State Park is located in Missouri, USA. It features the ruins of an early 20th-century stone mansion modeled after European castles of the 16th century.
 
 **Why it matters** (25 words): The park features caves, sinkholes, and bluffs overlooking the lake, serving as a prominent example of karst topography shaped by the dissolution of soluble bedrock.
-
-## Hawn State Park (`mohawn`)
-
-**Story** (47 words): Hawn State Park is a public recreation area located in Missouri, USA, covering nearly 5,000 acres. The park's first 1500 acres were willed to the state in 1952 by Helen Coffer Hawn. It includes three state-designated natural areas: Pickle Creek, LaMotte Sandstone Barrens, and Botkins Pine Woods.
-
-**Why it matters** (35 words): The nearly 5,000 acres of the state park include three state-designated natural areas: Pickle Creek, LaMotte Sandstone Barrens, and Botkins Pine Woods. Its trail system intersects the River aux Vases and its tributary Pickle Creek.
-
-## Johnson's Shut-Ins State Park (`mojohnsonsshutins`)
-
-**Story** (35 words): Johnson's Shut-Ins State Park covers 9,432 acres on the East Fork Black River in Reynolds County, Missouri. The state park features shut-ins where the river cascades over smooth-worn igneous rock, creating a natural water park.
-
-**Why it matters** (32 words): The park is jointly administered with adjoining Taum Sauk Mountain State Park. Together, the two parks cover more than sixteen thousand acres in the St. Francois Mountains region of the Missouri Ozarks.
 

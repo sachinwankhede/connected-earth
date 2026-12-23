@@ -1,5 +1,11 @@
 # REVIEW-05.md
 
+## Oracle State Park (`azoracle`)
+
+**Story** (45 words): Oracle State Park preserves 3,948 acres in Arizona, United States, in the northeastern foothills of the Santa Catalina Mountains. It serves as a wildlife refuge and features more than 15 miles of hiking trails. Animals such as ringtails, cougars, and mule deer inhabit the park.
+
+**Why it matters** (34 words): The park protects a designated wildlife refuge and acts as an environmental learning center offering natural history and environmental education programs. In 2014, the International Dark-Sky Association designated it as a Dark Sky Park.
+
 ## Patagonia Lake State Park (`azpatagonialake`)
 
 **Story** (40 words): Patagonia Lake State Park is a state park of Arizona, United States, containing Patagonia Lake. The 250-acre lake is habitat for reproducing largemouth bass, black crappie, bluegill, green sunfish, flathead catfish, threadfin shad, redear sunfish, channel catfish, and American bullfrogs.
@@ -83,10 +89,4 @@
 **Story** (36 words): Ahjumawi Lava Springs State Park preserves a wilderness of freshwater springs and recent lava flows in northeastern Shasta County, California. It is only accessible to the public by boat and features blue bays and tree-studded islets.
 
 **Why it matters** (24 words): The park sits on one of the nation's largest systems of underwater springs, producing billions of gallons of fresh water daily into aboveground waterways.
-
-## Anza-Borrego Desert State Park (`caanzaborregodeser`)
-
-**Story** (33 words): Anza-Borrego Desert State Park is located within the Colorado Desert of Southern California, United States. Created in 1932, it is the largest state park in California and features badlands, springs, and seasonal wildflowers.
-
-**Why it matters** (24 words): The park is an anchor in the Mojave and Colorado Deserts Biosphere Reserve and provides a protected habitat for the endangered peninsula bighorn sheep.
 

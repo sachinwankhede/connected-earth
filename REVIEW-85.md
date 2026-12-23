@@ -1,5 +1,11 @@
 # REVIEW-85.md
 
+## Daallo Forest (`xsomaliland`)
+
+**Story** (44 words): Daallo Forest is a national park located in the eastern Sanaag region of Somaliland, forming part of the Ogo Mountains. The reserve features an unspoiled wilderness with dense evergreen forest on a limestone and gypsum escarpment, where some trees are over 1000 years old.
+
+**Why it matters** (29 words): The site is designated an Important Bird Area by BirdLife International and supports high-elevation species and characteristic fauna of the North Somali mountains such as the endemic Warsangli linnet.
+
 ## The Sudd (Ramsar wetland) (`xssudan`)
 
 **Story** (35 words): The Sudd is a vast swamp in South Sudan, formed by the White Nile's Baḥr al-Jabal section. Designated as a Ramsar Wetland of International Importance in 2006, it covers an area of 57,000 square kilometres.
@@ -14,9 +20,9 @@
 
 ## Syrian Steppe and Palmyra (`xsyria`)
 
-**Story** (59 words): The Syrian Steppe and Palmyra is a region of desert, semi-desert, and steppe located in Syria. It features the ancient city of Palmyra, which lies in an oasis surrounded by palms and is overlooked by mountain ranges. The northern bald ibis, a glossy black bird with an unfeathered red face, is one of the animals found in the area.
+**Story** (50 words): The Syrian Steppe and Palmyra is a region in Syria. Parts of it are known as the Palmyrene Desert for the area around Palmyra, an ancient city in central Syria located in an oasis surrounded by palms. The desert is open, rocky or gravelly desert pavement cut with occasional wadis.
 
-**Why it matters** (30 words): The Syrian Steppe and Palmyra ecosystem is under threat from drought, over-grazing, hunting, and other human activities. Parts of it are used as rangeland for livestock grazed by Bedouin herdsmen.
+**Why it matters** (29 words): This desert ecosystem is under threat from drought, over-grazing, hunting, and other human activities. Some native animals no longer inhabit this area, and many plant species have died out.
 
 ## Yushan National Park (`xtaiwan`)
 
@@ -83,10 +89,4 @@
 **Story** (42 words): The Connecticut River Estuary is located in the United States in Connecticut, where the Connecticut River discharges into Long Island Sound between Old Saybrook and Old Lyme. It is home to diverse species such as the American shad, osprey, and smooth cordgrass.
 
 **Why it matters** (25 words): The estuary features smooth cordgrass, which acts as an environmental engineer by accumulating sediment and building up land at the seaward edge of salt marshes.
-
-## Rock Creek Park (`xusdc`)
-
-**Story** (50 words): Rock Creek Park is a large urban park that bisects the Northwest quadrant of Washington, D.C. Created by Act of Congress in 1890, the park comprises 1,754 acres generally along Rock Creek, a tributary of the Potomac River. It is the oldest natural urban park in the National Park System.
-
-**Why it matters** (28 words): The parklands follow the course of Rock Creek across the D.C.-Maryland border to connect with Rock Creek Stream Valley Park and Rock Creek Regional Park in Montgomery County.
 

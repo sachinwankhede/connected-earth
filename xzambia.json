@@ -1,21 +1,22 @@
 {
+ "story": "South Luangwa National Park covers 9,050 square kilometres in eastern Zambia in the valley of the Luangwa River. It was founded as a game reserve in 1938 and became a national park in 1972. The meandering Luangwa River and its lagoons support over 400 bird species and more than 60 mammal species.",
+ "matters": "The park spans two woodland savannah eco-regions and shares a lion conservation unit status with North Luangwa National Park. Its river and lagoons support abundant wildlife, including hippopotamuses whose dung fertilises the waters to sustain fish populations.",
+ "article": "South Luangwa National Park",
  "id": "xzambia",
  "name": "South Luangwa National Park",
- "story": "South Luangwa National Park covers 9,050 km2 in eastern Zambia. Founded as a game reserve in 1938 and becoming a national park in 1972, it sits in the valley of the meandering Luangwa River. The park supports over 400 bird species and more than 60 mammal species.",
- "matters": "The park spans woodland savannah eco-regions and includes the Nsefu Sector, supporting stable populations of lions, spotted hyenas, African wild dogs, and high densities of leopards.",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 5638,
-  "candidatesTokenCount": 118,
-  "totalTokenCount": 5756,
+  "promptTokenCount": 5674,
+  "candidatesTokenCount": 139,
+  "totalTokenCount": 5813,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 5638
+    "tokenCount": 5674
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-13T12:01:10+00:00"
+ "at": "2026-12-23T23:51:33+00:00"
 }

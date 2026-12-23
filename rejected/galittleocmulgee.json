@@ -1,14 +1,15 @@
 {
- "story": "Little Ocmulgee State Park is a 1,360-acre Georgia state park located in the United States. Part of it was initially built by the Civilian Conservation Corps during the Great Depression around a lake formed by the natural diversion of the Little Ocmulgee River.",
- "matters": "The park includes the Oak Ridge Trail, which allows visitors to see native wildlife and plants.",
+ "story": "Little Ocmulgee State Park is a 1,360-acre Georgia state park located in the United States. Part of the park was initially built by the Civilian Conservation Corps during the Great Depression. It includes a 256-acre lake with a beach and a nature trail.",
+ "matters": "The Oak Ridge Trail allows visitors to see native wildlife and plants. The soil around the Little Ocmulgee is a fine white sand.",
+ "article": "Little Ocmulgee State Park",
  "id": "galittleocmulgee",
  "name": "Little Ocmulgee State Park",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 1717,
-  "candidatesTokenCount": 92,
-  "totalTokenCount": 1809,
+  "candidatesTokenCount": 99,
+  "totalTokenCount": 1816,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -17,6 +18,6 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T20:57:56+00:00",
+ "at": "2026-12-23T23:52:23+00:00",
  "rejected": "names not in the research text: States, United"
 }

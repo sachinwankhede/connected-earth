@@ -1,5 +1,11 @@
 # REVIEW-06.md
 
+## Anza-Borrego Desert State Park (`caanzaborregodeser`)
+
+**Story** (33 words): Anza-Borrego Desert State Park is located within the Colorado Desert of Southern California, United States. Created in 1932, it is the largest state park in California and features badlands, springs, and seasonal wildflowers.
+
+**Why it matters** (24 words): The park is an anchor in the Mojave and Colorado Deserts Biosphere Reserve and provides a protected habitat for the endangered peninsula bighorn sheep.
+
 ## Big Basin Redwoods State Park (`cabigbasinredwoods`)
 
 **Story** (39 words): Big Basin Redwoods State Park is located in California, USA, in Santa Cruz County. Established in 1902, it is California's oldest state park. It is home to the largest continuous stand of ancient coast redwoods south of San Francisco.
@@ -83,10 +89,4 @@
 **Story** (29 words): Mount Tamalpais State Park is located in Marin County, California, and features the 2,571 feet Mount Tamalpais. The mountain covers around 25,000 acres of mostly redwood and oak forests.
 
 **Why it matters** (31 words): The park has about 60 miles of hiking trails connected to a larger, 200-mile network of trails in neighboring public lands. Muir Woods National Monument is surrounded by the state park.
-
-## Pacheco State Park (`capacheco`)
-
-**Story** (40 words): Pacheco State Park is a California State Park located in California, USA, containing 6,890 acres. Created in 1997, the park is known for its vistas of the Central Valley and the Santa Clara Valley, and displays colorful wildflowers in spring.
-
-**Why it matters** (31 words): Wildlife in the park includes tule elk, deer, bobcat, coyote, fox, several varieties of hawks, and golden eagles. Park land is still used for cattle grazing during the winter and spring.
 

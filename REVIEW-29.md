@@ -1,5 +1,17 @@
 # REVIEW-29.md
 
+## Mount Kineo State Park (`memountkineo`)
+
+**Story** (47 words): Mount Kineo State Park is a protected area of 800 acres located in Maine, USA. It features 700-foot cliffs rising straight up from the water on a peninsula that extends from Moosehead Lake. Native Americans once traveled great distances to the mountain to acquire its rhyolite rock.
+
+**Why it matters** (35 words): The mountain is the country's largest known mass of this rhyolite rock, which was used extensively by Indigenous peoples to make arrowheads and implements. Various tribes visited the area for centuries to obtain this material.
+
+## Peaks-Kenny State Park (`mepeakskenny`)
+
+**Story** (32 words): Peaks-Kenny State Park is a seasonal public recreation area in Maine, USA, covering 813 acres on the south shore of Sebec Lake. The land was donated in 1964 by Francis J. Peaks.
+
+**Why it matters** (24 words): The state park grounds include a white sand beach at South Cove, 56 campsites, a picnic area, hiking trails, and canoe and kayak rentals.
+
 ## Rangeley Lake State Park (`merangeleylake`)
 
 **Story** (35 words): Rangeley Lake State Park is located in Maine, USA, occupying 870 acres on the southern shore of Rangeley Lake in Franklin County. Created in 1960, the park features a campground, swimming beach, and hiking trails.
@@ -77,16 +89,4 @@
 **Story** (27 words): Kal-Haven Trail Sesq. State Park is located in Michigan, USA. It features species such as swamp milkweed, poison sumac, American hemp, spotted cranesbill, buttonwillow, and pale bridewort.
 
 **Why it matters** (14 words): The park provides habitat recorded in GBIF for various species including birds and plants.
-
-## Leelanau State Park (`mileelanau`)
-
-**Story** (37 words): Leelanau State Park is a public recreation area covering 1,550 acres on the Leelanau Peninsula in Leelanau County, Michigan. The state park encompasses the tip of the peninsula and is the home of the Grand Traverse Lighthouse.
-
-**Why it matters** (19 words): The park offers 8.5 miles of hiking and skiing trails, picnicking, playground, cabins, and rustic camping in Michigan, USA.
-
-## Ludington State Park (`miludington`)
-
-**Story** (40 words): Ludington State Park occupies 4,800 acres in Michigan, USA, between Lake Michigan and Hamlin Lake. Established in 1927, the state park features the 112-foot-high Big Sable Point Lighthouse, which dates from 1876. It is crossed by the Big Sable River.
-
-**Why it matters** (34 words): The state park encompasses multiple ecosystems including sand dune, forest, wetlands, and marshlands. It contains the southern 2,820 acres of the Big Sable Dunes complex, while the Nordhouse Dunes Wilderness preserves the northern half.
 

@@ -1,21 +1,22 @@
 {
+ "story": "Green Mountain National Forest is a national forest located in Vermont. Established in 1932, the forest supports a variety of wildlife, including beaver, moose, coyote, black bear, white-tailed deer, wild turkey, and ruffed grouse.",
+ "matters": "The forest is a temperate broadleaf and mixed forest typical of the New England/Acadian forests ecoregion and is one of only two national forest areas in New England.",
+ "article": "Green Mountain National Forest",
  "id": "xusvt",
  "name": "Green Mountain National Forest",
- "story": "Green Mountain National Forest is a national forest located in Vermont, situated in the Green Mountains. Established in 1932, the forest supports wildlife including beaver, moose, coyote, black bear, white-tailed deer, wild turkey, and ruffed grouse.",
- "matters": "It is a temperate broadleaf and mixed forest typical of the New England/Acadian forests ecoregion, and is one of only two national forest areas in New England.",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 6417,
-  "candidatesTokenCount": 99,
-  "totalTokenCount": 6516,
+  "promptTokenCount": 6455,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 6552,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 6417
+    "tokenCount": 6455
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-13T12:00:14+00:00"
+ "at": "2026-12-23T23:50:42+00:00"
 }

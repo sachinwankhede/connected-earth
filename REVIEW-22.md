@@ -1,5 +1,17 @@
 # REVIEW-22.md
 
+## Fall River State Park (`ksfallriver`)
+
+**Story** (39 words): Fall River State Park is an 1,107-acre public recreation area located in Greenwood County, Kansas, United States, southwest of the city of Toronto. Near the Flint Hills, the park features six hiking trails and the 2,450-acre Fall River Lake.
+
+**Why it matters** (16 words): The park provides a public area for activities such as camping, picnicking, swimming, boating, and waterskiing.
+
+## Glen Elder State Park (`ksglenelder`)
+
+**Story** (55 words): Glen Elder State Park is located on the north shore of Waconda Lake in north-central Kansas in the Smoky Hills region of the Great Plains. The park sits on the reservoir, which was formed after the construction of Glen Elder Dam. It features a visitor center, hiking trails, swimming beaches, and the Waconda Heritage Village.
+
+**Why it matters** (29 words): The reservoir and surrounding land provide habitats for fish species like walleye and channel catfish, game animals such as deer and turkeys, and visiting bald eagles and golden eagles.
+
 ## Kanopolis State Park (`kskanopolis`)
 
 **Story** (36 words): Kanopolis State Park is located in the Smoky Hills region of the U.S. state of Kansas. Established in 1958, the park contains a reservoir, desert plants such as yucca, a prairie dog town, and sandstone canyons.
@@ -77,16 +89,4 @@
 **Story** (48 words): Cumberland Falls State Resort Park is located in Kentucky, USA, just southwest of Corbin, and is contained entirely within the Daniel Boone National Forest. The park encompasses 1,657 acres and features the 68-foot-tall Cumberland Falls, where a moonbow can frequently be seen on nights with a full moon.
 
 **Why it matters** (39 words): The park is contained entirely within the Daniel Boone National Forest, and the forest in the park is a dedicated State Nature Preserve. The section of the Cumberland River that includes the falls was designated a Kentucky Wild River.
-
-## Dale Hollow Lake State Park (`kydalehollowlakest`)
-
-**Story** (38 words): Dale Hollow Lake State Park is located in Kentucky, USA, on the Frogue Peninsula on the northern shore of Dale Hollow Reservoir in Clinton and Cumberland counties. The park comprises 3,400 acres, and the lake comprises 27,600 acres.
-
-**Why it matters** (22 words): The park is located in Kentucky, USA, and features a lake comprising 27,600 acres on the northern shore of Dale Hollow Reservoir.
-
-## Greenbo Lake State Resort Park (`kygreenbolakestate`)
-
-**Story** (41 words): Greenbo Lake State Resort Park is located in Kentucky, USA, in the northeastern part of the commonwealth. It is centered on the 300-acre Greenbo Lake and features a lodge, a campground, and over 25 miles of hiking, biking and horseback trails.
-
-**Why it matters** (21 words): The park provides a natural habitat for species such as the white-tailed deer, raccoon, and American beaver found within the region.
 

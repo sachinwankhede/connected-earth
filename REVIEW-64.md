@@ -1,5 +1,11 @@
 # REVIEW-64.md
 
+## Natural Bridges National Monument (`usnaturalbridgesnational`)
+
+**Story** (40 words): Natural Bridges National Monument is located in southeast Utah, at the junction of White Canyon and Armstrong Canyon. It features three natural bridges named Kachina, Owachomo, and Sipapu, which were formed through erosion by water flowing in the stream bed.
+
+**Why it matters** (38 words): The monument protects a landscape featuring unique geological formations and native plant and animal species. Much of the ground is covered in communities of cryptobiotic soil crusts that prevent soil erosion and promote the retention of soil nutrients.
+
 ## Nebraska National Forest (`usnebraskanationalforest`)
 
 **Story** (48 words): The Nebraska National Forest is a United States national forest located in western Nebraska, covering 141,864 acres. It began in 1902 as an experiment by botany professor Charles Edwin Bessey to grow trees on treeless sandhills. At one point it was the largest man-made forest in the world.
@@ -83,10 +89,4 @@
 **Story** (48 words): Pocosin Lakes National Wildlife Refuge is located in North Carolina, USA, and covers 110,106 acres. Established in 1990, it is named for the pocosin peat wetlands that make up the majority of the protected habitat. It is home to more than 200 species of birds and indigenous animals.
 
 **Why it matters** (36 words): The refuge is located along the Atlantic Flyway and was the site chosen for the reintroduction of the endangered red wolf in 1987. Research here has also found that restoring water levels helps peatlands store carbon.
-
-## Point Reyes National Seashore (`uspointreyesnationalseas`)
-
-**Story** (46 words): Point Reyes National Seashore is a park preserve located on the Point Reyes Peninsula in Marin County, California. It covers 71,028 acres and is maintained by the US National Park Service as an important nature preserve. The peninsula includes wild coastal beaches, headlands, estuaries, and uplands.
-
-**Why it matters** (32 words): It is part of the Golden Gate Biosphere Network, recognized in the World Network of Biosphere Reserves. No other U.S. national park south of Alaska hosts breeding hoofed megafauna and marine megafauna.
 

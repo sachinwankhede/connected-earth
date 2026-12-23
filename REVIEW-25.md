@@ -1,5 +1,17 @@
 # REVIEW-25.md
 
+## Sam Houston Jones State Park (`lasamhoustonjoness`)
+
+**Story** (27 words): Sam Houston Jones State Park is in southwestern Louisiana near Lake Charles. It covers 1,087 acres of woodlands, lakes, and rivers where many bald cypress trees grow.
+
+**Why it matters** (25 words): The site is located in the Central Migratory Flyway and hosts an abundance of wildlife, including deer, squirrels, bobcats, alligators, otters, and diverse bird life.
+
+## South Toledo Bend State Park (`lasouthtoledobend`)
+
+**Story** (45 words): South Toledo Bend State Park is a state park located in Louisiana, USA. The land was acquired in 1979 and spans 1,000 acres on the shores of Toledo Bend Reservoir. Visitors can hike the 1.5-mile Hippie Point Hiking Trail or watch wildlife in the area.
+
+**Why it matters** (19 words): The park is a nesting ground for the bald eagle, which feeds on freshwater fish found in the reservoir.
+
 ## State Capitol Park (`lastatecapitol`)
 
 **Story** (22 words): State Capitol Park is located in Louisiana, USA. It is home to species such as white clover, virginian juniper, and southern dewberry.
@@ -77,16 +89,4 @@
 **Story** (28 words): Horseneck Beach State Reservation covers more than 800 acres on the Atlantic Ocean in Massachusetts. It features a peninsula with barrier beach, marshland, and a protected estuary habitat.
 
 **Why it matters** (14 words): The reservation includes Gooseberry Neck, which is a barrier island connected by a causeway.
-
-## J. A. Skinner State Park (`majaskinner`)
-
-**Story** (46 words): Joseph Allen Skinner State Park is a public recreation area located in the Connecticut River Valley of western Massachusetts. The state park surrounds Mount Holyoke, the westernmost peak of the Mount Holyoke Range. At the summit stands the historic Prospect House hotel, which opened in 1851.
-
-**Why it matters** (27 words): The park offers over 40 miles of trails, including an 11-mile stretch of the Metacomet-Monadnock Trail. It is managed by the Massachusetts Department of Conservation and Recreation.
-
-## Medfield Charles River State Reservation (`mamedfieldcharlesr`)
-
-**Story** (23 words): Medfield Charles River State Reservation is located in Massachusetts, USA. It is a place where species like the americanbeaver and coyote are found.
-
-**Why it matters** (18 words): It is home to recorded species within about 1.5 km of the park location, including plants and animals.
 

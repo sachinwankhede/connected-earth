@@ -1,5 +1,17 @@
 # REVIEW-14.md
 
+## Mistletoe State Park (`gamistletoe`)
+
+**Story** (31 words): Mistletoe State Park is a 1,972 acre Georgia state park located northwest of Augusta, Georgia on the southern shore of Lake Strom Thurmond. The park gets its name from Mistletoe Corners.
+
+**Why it matters** (18 words): Its strategic location on the lake makes it one of the finest bass fishing spots in the nation.
+
+## Panola Mountain State Park (`gapanolamountain`)
+
+**Story** (27 words): Panola Mountain is a 100-acre granite monadnock located in Rockdale County, Georgia. Its peak reaches 946 feet above sea level, rising 260 feet above the South River.
+
+**Why it matters** (18 words): Due to its delicate ecological features, Panola Mountain was designated a National Natural Landmark on December 16, 1980.
+
 ## Providence Canyon Outdoor Recreation Area (`gaprovidencecanyon`)
 
 **Story** (36 words): Providence Canyon Outdoor Recreation Area is located in Georgia, USA. It is a place where bayberry, floweringdogwo, blackjackoak, sarsaparillavi, arrowwood, whiteoak, northerncardin, tuftedtitmouse, carolinachicka, easterntigersw, gulffritillary, whitetaileddee, americancrow, carolinawren, whiteeyedvireo, raccoon, and greenanole can be found.
@@ -77,16 +89,4 @@
 **Story** (21 words): Kaena Point State Park is a forest located in Hawaii, USA. It is home to plants such as yellowilima and bayhops.
 
 **Why it matters** (14 words): It supports a variety of species including birds and insects found within the region.
-
-## Keaīwa Heiau State Recreation Area (`hikeaiwaheiau`)
-
-**Story** (53 words): Keaīwa Heiau State Recreation Area is located on Oʻahu, Hawaiʻi, at the summit of a hill and neighborhood called ʻAiea Heights. It contains the ruins of a temple erected in the 16th century by Kakuhihewa, the 15th Aliʻi ʻAimoku of Oahu. Visitors can view native ohia lehua and koa trees along the trail.
-
-**Why it matters** (30 words): The site features abundant medicinal herbs that were used by kahuna as an ancient herbal clinic for medicinal healing. Its reputed healing powers still draw visitors who leave temple offerings.
-
-## Koke'e State Park (`hikokee`)
-
-**Story** (28 words): Koke'e State Park includes 4,345 acres of mountainous terrain in Hawaii, United States. The park features native vegetation, native forest birds, and scenic cliffside views on a plateau.
-
-**Why it matters** (18 words): The park provides a home for native forest birds and native vegetation within its mesic and wet forests.
 

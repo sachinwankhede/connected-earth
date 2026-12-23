@@ -1,5 +1,17 @@
 # REVIEW-34.md
 
+## Hawn State Park (`mohawn`)
+
+**Story** (47 words): Hawn State Park is a public recreation area located in Missouri, USA, covering nearly 5,000 acres. The park's first 1500 acres were willed to the state in 1952 by Helen Coffer Hawn. It includes three state-designated natural areas: Pickle Creek, LaMotte Sandstone Barrens, and Botkins Pine Woods.
+
+**Why it matters** (35 words): The nearly 5,000 acres of the state park include three state-designated natural areas: Pickle Creek, LaMotte Sandstone Barrens, and Botkins Pine Woods. Its trail system intersects the River aux Vases and its tributary Pickle Creek.
+
+## Johnson's Shut-Ins State Park (`mojohnsonsshutins`)
+
+**Story** (35 words): Johnson's Shut-Ins State Park covers 9,432 acres on the East Fork Black River in Reynolds County, Missouri. The state park features shut-ins where the river cascades over smooth-worn igneous rock, creating a natural water park.
+
+**Why it matters** (32 words): The park is jointly administered with adjoining Taum Sauk Mountain State Park. Together, the two parks cover more than sixteen thousand acres in the St. Francois Mountains region of the Missouri Ozarks.
+
 ## Knob Noster State Park (`moknobnoster`)
 
 **Story** (35 words): Pin Oak Slough Natural Area is a 4-acre section in Knob Noster State Park in the United States. It is a wet-mesic forest and shrub swamp located in a former oxbow slough of Clearfork Creek.
@@ -77,16 +89,4 @@
 **Story** (36 words): Roaring River State Park is a public recreation area covering 4,294 acres in Barry County, Missouri. The original park was acquired in 1923 after Thomas Mark "Doc" Sayman purchased and turned over land to the state.
 
 **Why it matters** (23 words): The state park offers trout fishing on the Roaring River, hiking on seven different trails, and the seasonally open Ozark Chinquapin Nature Center.
-
-## Robertsville State Park (`morobertsville`)
-
-**Story** (37 words): Robertsville State Park is a public recreation area bordering the Meramec River in unincorporated Robertsville in Franklin County, Missouri. The state park covers 1,225 acres and includes a boat launch, campground, playground, picnic shelters, and hiking trails.
-
-**Why it matters** (19 words): The land was once owned by Edward James Roberts, who moved to the area at age 14 in 1831.
-
-## Rock Bridge Memorial State Park (`morockbridgememori`)
-
-**Story** (44 words): Rock Bridge Memorial State Park is a geological preserve and public recreation area located in Boone County, Missouri. Opened in 1967, the 2,273-acre state park is home to 12 caves and features karst landforms including sinkholes, an underground stream, and a natural rock bridge.
-
-**Why it matters** (18 words): The park is the only known home of Kenkia glandulosa, a flatworm commonly known as the pink planarian.
 

@@ -1,5 +1,17 @@
 # REVIEW-24.md
 
+## Bogue Chitto State Park (`laboguechitto`)
+
+**Story** (41 words): Bogue Chitto State Park is a Louisiana state park in Washington Parish. It is 1,786 acres in size and opened to the public on August 28, 2010. The site features a gorge known as Fricke's Cave, which contains delicate sandstone formations.
+
+**Why it matters** (15 words): The state park contains small streams, cypress-tupelo swamps, and both upland and bottomland hardwood forests.
+
+## C. Bickham Dickson Park - In Bossier Ph. (`lacbickhamdicksonp`)
+
+**Story** (20 words): C. Bickham Dickson Park is located in Louisiana, USA. Species recorded near the location include the bobcat, raccoon, and whitetaileddee.
+
+**Why it matters** (18 words): The area supports species occurrence records and biotic interactions tracked within about 1.5 km of the park location.
+
 ## Chemin-A-Haut State Park (`lacheminahaut`)
 
 **Story** (39 words): Chemin-A-Haut State Park is a 503-acre site located in northern Morehouse Parish, Louisiana. Much of the park is on a high bluff overlooking winding Bayou Bartholomew. Chemin-A-Haut was one of the earliest additions to the Louisiana State Park system.
@@ -77,16 +89,4 @@
 **Story** (22 words): Saint Bernrd State Park District 1 is located in Louisiana, USA. It features species such as poisonivy, perennialragwe, ashleafmaple, americanpokewe, and wateroak.
 
 **Why it matters** (14 words): It supports a local network of plants and animals including the northerncardin and carolinachicka.
-
-## Sam Houston Jones State Park (`lasamhoustonjoness`)
-
-**Story** (27 words): Sam Houston Jones State Park is in southwestern Louisiana near Lake Charles. It covers 1,087 acres of woodlands, lakes, and rivers where many bald cypress trees grow.
-
-**Why it matters** (25 words): The site is located in the Central Migratory Flyway and hosts an abundance of wildlife, including deer, squirrels, bobcats, alligators, otters, and diverse bird life.
-
-## South Toledo Bend State Park (`lasouthtoledobend`)
-
-**Story** (45 words): South Toledo Bend State Park is a state park located in Louisiana, USA. The land was acquired in 1979 and spans 1,000 acres on the shores of Toledo Bend Reservoir. Visitors can hike the 1.5-mile Hippie Point Hiking Trail or watch wildlife in the area.
-
-**Why it matters** (19 words): The park is a nesting ground for the bald eagle, which feeds on freshwater fish found in the reservoir.
 

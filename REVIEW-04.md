@@ -78,15 +78,15 @@
 
 **Why it matters** (16 words): The Arroyo-Camino Interpretive Garden displays local desert flora, while Windsor Beach includes picnic tables and grills.
 
+## Lyman Lake State Park (`azlymanlake`)
+
+**Story** (33 words): Lyman Lake State Park is located in Arizona, USA. Dedicated on July 1, 1961, it became Arizona's first recreational State Park and features Lyman Reservoir, which is the largest lake in the region.
+
+**Why it matters** (28 words): The park is fed by run-offs from Mount Baldy and Escudilla Mountain, and the warm water reservoir contains largemouth bass, channel catfish, crappie, carp and a few walleye.
+
 ## McFarland State Historic Park (`azmcfarlandstatehi`)
 
 **Story** (33 words): McFarland State Historic Park is located in downtown Florence, Arizona. The park consists of a preserved courthouse and other buildings dating to the Arizona Territory period, with the original structure built in 1878.
 
 **Why it matters** (21 words): It commemorates Ernest McFarland, who was successively a US Senator, Governor of Arizona, and Chief Justice of the Arizona Supreme Court.
-
-## Oracle State Park (`azoracle`)
-
-**Story** (45 words): Oracle State Park preserves 3,948 acres in Arizona, United States, in the northeastern foothills of the Santa Catalina Mountains. It serves as a wildlife refuge and features more than 15 miles of hiking trails. Animals such as ringtails, cougars, and mule deer inhabit the park.
-
-**Why it matters** (34 words): The park protects a designated wildlife refuge and acts as an environmental learning center offering natural history and environmental education programs. In 2014, the International Dark-Sky Association designated it as a Dark Sky Park.
 

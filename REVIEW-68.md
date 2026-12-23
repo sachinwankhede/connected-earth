@@ -1,5 +1,11 @@
 # REVIEW-68.md
 
+## William B. Bankhead National Forest (`uswilliambbankheadnation`)
+
+**Story** (45 words): The William B. Bankhead National Forest is located in northwestern Alabama, around the town of Double Springs, and covers 181,230 acres. Known as the land of a thousand waterfalls, this national forest is home to Alabama's only National Wild and Scenic River, the Sipsey Fork.
+
+**Why it matters** (31 words): Within the forest lies the Sipsey Wilderness, which hosts a host of wildlife, swift streams, limestone bluffs, and waterfalls, and the forest also surrounds the western portion of Lewis Smith Lake.
+
 ## Wupatki National Monument (`uswupatkinationalmonumen`)
 
 **Story** (31 words): Wupatki National Monument is located in north-central Arizona, near Flagstaff. Established in 1924, it spans 35,422 acres and is rich in Native American archaeological sites built by the Ancient Pueblo People.
@@ -8,9 +14,9 @@
 
 ## Antelope Island State Park (`utantelopeisland`)
 
-**Story** (42 words): Antelope Island State Park is located in Utah, USA, and protects the largest of ten islands within the Great Salt Lake. It covers an area of 42 square miles and holds populations of pronghorn, bighorn sheep, American bison, and millions of waterfowl.
+**Story** (54 words): Antelope Island State Park is located in Utah, USA, and protects the largest of ten islands within the Great Salt Lake. Covering an area of 42 square miles, the place features dry native grassland, alluvial plains, and a mountainous central area. It is home to millions of waterfowl, pronghorn, mule deer, and American bison.
 
-**Why it matters** (32 words): The Antelope Island bison herd is a valuable genetic pool for bison breeding and conservation purposes, being one of the largest and oldest publicly owned American bison herds in the United States.
+**Why it matters** (23 words): The park holds the Antelope Island bison herd, which has proven to be a valuable genetic pool for bison breeding and conservation purposes.
 
 ## Coral Pink Sand Dunes State Park (`utcoralpinksanddun`)
 
@@ -83,10 +89,4 @@
 **Story** (27 words): Jordan River OHV/ Modelport State Park is located in Utah, USA. It is home to many species such as the North American beaver, Mallard, and Red fox.
 
 **Why it matters** (26 words): The park shelters various animals and plants that interact within the local ecosystem, including the Red fox which preys on the Mallard and North American beaver.
-
-## Kodachrome Basin State Park (`utkodachromebasin`)
-
-**Story** (53 words): Kodachrome Basin is a state park of Utah, United States, situated 5,800 feet above sea level. Designated a state park in 1962, the area features rare sandstone spires and columns called sand pipes. Native Americans were the first to wander through the area, and cattlemen later used the basin as a winter pasture.
-
-**Why it matters** (27 words): The geologic interests of the park include sandstone spires that are rarely found elsewhere. Visitors can enjoy photography, wildlife watching, camping, and hiking the park's several trails.
 

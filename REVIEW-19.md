@@ -1,5 +1,17 @@
 # REVIEW-19.md
 
+## Thousand Springs State Park (`idthousandsprings`)
+
+**Story** (47 words): Thousand Springs State Park is in Idaho, USA, and consists of multiple units created in 2005. It features lakes and wetlands, including Billingsley Creek, Malad Gorge, Niagara Springs, and Ritter Island. The Earl M. Hardy Box Canyon Springs Nature Preserve contains the eleventh-largest spring in North America.
+
+**Why it matters** (32 words): The park includes a nature preservation area and units that protect local habitats. Rock pigeons, red-tailed hawks, and golden eagles nest in Malad Gorge, while yellow-bellied marmots live on the canyon floor.
+
+## Three Island Crossing State Park (`idthreeislandcross`)
+
+**Story** (43 words): Three Island Crossing State Park is located in Glenns Ferry, Idaho, United States, and interprets a ford of the Snake River on the Oregon Trail. Opened as a state park in 1971, the area features camping, cabins, disk golf, and a visitors center.
+
+**Why it matters** (15 words): Residential animals of this state park feature deer, waterfowl, fox, swans, songbirds, pelicans, and eagles.
+
 ## Winchester Lake State Park (`idwinchesterlake`)
 
 **Story** (48 words): Winchester Lake State Park covers 418 acres on the southern edge of Winchester in Lewis County, Idaho, United States. The state park surrounds 104-acre Winchester Lake at the base of the Craig Mountains. Common wildlife includes white-tailed deer, Canada geese, muskrats, bald eagles, Columbian ground squirrels, and raccoons.
@@ -77,16 +89,4 @@
 **Story** (34 words): Lincoln's New Salem State Historic Site covers 700 acres in Illinois and includes extensive woodlands. It is a reconstruction of the former village of New Salem, where Abraham Lincoln lived from 1831 to 1837.
 
 **Why it matters** (26 words): The site commemorates Illinois' frontier history and Lincoln's residency, and was added to the National Register of Historic Places under the name Lincoln's New Salem Village.
-
-## Lowden State Park (`illowden`)
-
-**Story** (42 words): Lowden State Park is an Illinois state park on 207 acres in Ogle County, Illinois, United States. It is founded on the former site of the Eagle's Nest Art Colony and is home to The Eternal Indian, a statue by Lorado Taft.
-
-**Why it matters** (20 words): The park features scenic views and bluffs overlooking the Rock River, offering four miles of trails through its natural features.
-
-## Matthiessen State Park (`ilmatthiessen`)
-
-**Story** (38 words): Matthiessen State Park is located in Illinois, United States, near Oglesby in LaSalle County. Growing to 1,938 acres, the state park features a stream flowing from Matthiessen Lake to the Vermilion River, creating canyons, waterfalls, and rock formations.
-
-**Why it matters** (33 words): Mineral springs throughout the park provide salt lick spots for the large white-tail deer population. Frogs, toads, and salamanders live on the canyon floors, and cliff swallows nest in the eroded canyon walls.
 

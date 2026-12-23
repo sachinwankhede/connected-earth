@@ -1,5 +1,11 @@
 # REVIEW-76.md
 
+## Yakushima (`whyakushima`)
+
+**Story** (52 words): Yakushima is a forest in Kagoshima, Japan, where 42 percent of the island is within the borders of the Yakushima National Park. Established in 1964, the national park covers 325.53 square kilometres and includes mountains and marine areas. It features ancient cedar trees called Yakusugi and is home to the Yakushima macaque.
+
+**Why it matters** (29 words): Yakushima is the largest nesting ground for the endangered loggerhead sea turtle in the North Pacific, and its ancient forest has been a natural World Heritage Site since 1993.
+
 ## Yasuní National Park (`whyasuni`)
 
 **Story** (33 words): Yasuní National Park covers roughly 10,000 km2 within Amazonian Ecuador, between the Napo and Curaray Rivers. It is primarily rain forest and home to many animal species, including monkeys, jaguars, and harpy eagles.
@@ -34,7 +40,7 @@
 
 **Story** (42 words): Devil's Lake State Park is a state park located in the Baraboo Range in eastern Sauk County, Wisconsin, United States. Encompassing 9,217 acres, it is the largest state park in Wisconsin. The area is known for its quartzite bluffs along Devil's Lake.
 
-**Why it matters** (35 words): The Southern portion of the Baraboo Hills is a National Natural Landmark and designated as one of the Last Great Places. Parfrey's Glen, Wisconsin's first state natural area, is managed by Devil's Lake State Park.
+**Why it matters** (25 words): The Southern portion of the Baraboo Hills is a National Natural Landmark, and The Nature Conservancy designated it as one of the Last Great Places.
 
 ## Governor Dodge State Park (`wigovernordodge`)
 
@@ -83,10 +89,4 @@
 **Story** (42 words): Peninsula State Park is a 3,776-acre Wisconsin state park with eight miles of Green Bay shoreline in Door County. Established in 1909, it is the third largest state park in Wisconsin and features 150-foot bluffs, a lighthouse, and an 18-hole golf course.
 
 **Why it matters** (27 words): The park provides a natural monument and an outdoor playground that affords a resting place where visitors can share in the pleasure and benefits of outdoor life.
-
-## Pine-Popple Wild Rivers (`wipinepopplewildri`)
-
-**Story** (21 words): Pine-Popple Wild Rivers is located in Wisconsin, USA. Animals such as the black bear, American beaver, and white-tailed deer live there.
-
-**Why it matters** (17 words): The location is recorded in GBIF with species occurrences within about 3.4 km of the park location.
 

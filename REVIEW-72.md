@@ -1,5 +1,11 @@
 # REVIEW-72.md
 
+## Sentinel Rock State Park (`vtsentinelrock`)
+
+**Story** (31 words): Sentinel Rock State Park covers 356 acres in Westmore, Vermont. Named after a huge glacial boulder called Sentinel Rock, the park features a parking area, interpretative signage, and ADA accessible trails.
+
+**Why it matters** (28 words): The land was donated to the state in 1997 by owner Windsor Wright, and portions of the park continue to be managed as sustainable agricultural and forest land.
+
 ## Woodford State Park (`vtwoodford`)
 
 **Story** (40 words): Woodford State Park is a 398-acre state park surrounding Adams Reservoir in Woodford, Vermont. Designated a state park in 1963, it is located at an elevation of 2400 feet in the Green Mountain National Forest along the Molly Stark Byway.
@@ -26,9 +32,9 @@
 
 ## Columbia Hills State Park (`wacolumbiahills`)
 
-**Story** (31 words): Columbia Hills State Park is located in Klickitat County, Washington, USA. Created in 2003, the state park occupies 3,338 acres on Horsethief Lake, which is an impoundment of the Columbia River.
+**Story** (30 words): Columbia Hills State Park is a Washington state park located in Klickitat County. Created in 2003, the park occupies 3,338 acres on Horsethief Lake, an impoundment of the Columbia River.
 
-**Why it matters** (16 words): The park includes several petroglyph panels that were saved from inundation by the nearby Dalles Dam.
+**Why it matters** (16 words): The park features several petroglyph panels that were saved from inundation by the nearby Dalles Dam.
 
 ## Deception Pass State Park (`wadeceptionpass`)
 
@@ -83,10 +89,4 @@
 **Story** (41 words): Olallie State Park is a public recreation area featuring multiple waterfalls located in Washington, USA. The state park spans a 3.5-mile stretch along the South Fork of the Snoqualmie River. The most prominent feature of the park is 135-foot-high Twin Falls.
 
 **Why it matters** (21 words): The park features old-growth forests and five notable waterfalls. Park activities include fishing, hiking, mountain biking, bird watching, and rock climbing.
-
-## Squak Mountain (`wasquakmountain`)
-
-**Story** (48 words): Squak Mountain is the second most westerly mountain of the Issaquah Alps mountain chain in Washington state. Squak Mountain State Park was formed in 1972 from an initial land grant of 590 acres, and has since expanded to 1,545 acres. Much of the watershed drains into Lake Sammamish.
-
-**Why it matters** (32 words): The mountain has been preserved from development due to the dangers posed by abandoned mines from historical coal mining. Much of it is protected by Squak Mountain State Park and regional corridors.
 
