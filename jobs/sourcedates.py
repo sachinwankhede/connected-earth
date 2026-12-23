@@ -47,7 +47,7 @@ def fetch_page(url):
     """True when lib/fetch.py gets the page (it refuses a host that is not in lib/allowed_sources.json)."""
     import fetch
     try: return len(fetch.fetch_bytes(url, timeout=30)) > 0
-    except Exception: return False
+    except Exception as e: print('no answer from %s: %s' % (url, e)); return False   # say why, so a blocked site can be told from a dead link (#2146)
 
 MAX_BYTES = 100000   # the lines travel to the next workflow step in one environment variable, which Linux limits to 128 KB (batch 3 of 20 Dec failed with 'Argument list too long')
 
