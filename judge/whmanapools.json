@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source material and are written in an appropriate tone for a children's nature atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Mana Pools National Park is a 2,196-square-kilometre wildlife conservation area and national park in northern Zimbabwe. It is a region of the lower Zambezi where the floodplain turns into a broad expanse of lakes after each rainy season. As the lakes dry up, the region attracts many large animals in search of water.",
+ "matters": "It has the country's biggest concentration of hippopotami and crocodiles and large dry season mammal populations of the zebra, elephant and Cape buffalo. The area is also home to threatened species including the lion, cheetah, and Cape wild dog.",
+ "id": "whmanapools",
+ "name": "Mana Pools National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7392,
+  "candidatesTokenCount": 50,
+  "totalTokenCount": 7442,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7392
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T01:59:16+00:00"
+}

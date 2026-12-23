@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, supported by the source material, and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in British Columbia, Canada. It protects an archipelago of 138 islands, covering nearly 5,000 square kilometres from mountain top to ocean depth. The landscapes vary from deep fjords to rugged mountains and coastal temperate rainforest.",
+ "matters": "The marine reserve is a primary feeding habitat of the North Pacific population of the humpback whale. It is also home to the Haida Gwaii black bear, a keystone species that transports salmon remains into the surrounding forests.",
+ "id": "whgwaiihaanas",
+ "name": "Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7399,
+  "candidatesTokenCount": 44,
+  "totalTokenCount": 7443,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7399
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T01:57:10+00:00"
+}

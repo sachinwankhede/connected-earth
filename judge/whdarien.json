@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source document and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Darién National Park is a World Heritage Site in Panama covering 5,790 square kilometers. It acts as a natural bridge spanning North and South America and features rocky coastlines, mangroves, swamps, and tropical forests. Two native tribes dwell inside the park.",
+ "matters": "The park is rich in biodiversity and contains numerous threatened species. It is a protected area inhabited by humans and is adjacent to the Los Katíos National Park in Colombia.",
+ "id": "whdarien",
+ "name": "Darién National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7253,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 7298,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7253
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T01:55:47+00:00"
+}

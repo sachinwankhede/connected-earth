@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source material and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Gros Morne National Park covers 1,805 km2 on the west coast of Newfoundland, Canada. Named after Newfoundland's second-highest mountain peak, it features coastal, forest, bog, and alpine habitats. The park protects eroded remnants of a mountain range formed 1.2 billion years ago and showcases the process of continental drift.",
+ "matters": "The park was designated a UNESCO World Heritage Site in 1987 for its geological history and exceptional scenery, illustrating the concept of plate tectonics. It also supports a wide range of terrestrial and marine wildlife across its habitats.",
+ "id": "whgrosmorne",
+ "name": "Gros Morne National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7322,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 7359,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7322
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T01:56:50+00:00"
+}

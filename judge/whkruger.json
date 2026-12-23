@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the location, history, and status of the African bush elephant in Kruger National Park.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Kruger National Park is a national park located in South Africa, covering an area of 19,623 km2 in the provinces of Limpopo and Mpumalanga in the country's northeast. Areas of the park were first protected in 1898, and it became South Africa's first national park in 1926.",
+ "matters": "It is part of Kruger to Canyons Biosphere, an area designated as a biosphere reserve, and is home to growing populations of the endangered African bush elephant.",
+ "id": "whkruger",
+ "name": "Kruger National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7962,
+  "candidatesTokenCount": 53,
+  "totalTokenCount": 8015,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7962
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T01:58:12+00:00"
+}

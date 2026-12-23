@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source material and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Manú National Park is a national park and biosphere reserve located in the regions of Madre de Dios and Cusco in Peru. Established on 29 May 1973, it covers an area of 1,716,295.22 hectares. It protects lowland rainforests, cloud forests and Andean grasslands.",
+ "matters": "It protects a diverse number of ecosystems and provides a home for native communities and native peoples living in voluntary isolation, including the Yora, Mashco-Piro, Matsiguenka, Harakmbut and Yine.",
+ "id": "whmanu",
+ "name": "Manú National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7376,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 7421,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7376
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T01:59:32+00:00"
+}

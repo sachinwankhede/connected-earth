@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source material and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Nahanni National Park Reserve is located in the Northwest Territories, Canada, protecting a portion of the Mackenzie Mountains Natural Region. The park features the South Nahanni River, which flows through four deep canyons, and includes Virginia Falls, where the river plunges 90 m.",
+ "matters": "The park provides appropriate year-round or seasonal habitat for ten special-concern, threatened, or endangered species, including the grizzly bear, woodland caribou, and wolverine.",
+ "id": "whnahanni",
+ "name": "Nahanni National Park Reserve",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7129,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 7174,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7129
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T02:00:04+00:00"
+}

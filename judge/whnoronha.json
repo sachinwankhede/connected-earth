@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the archipelago's geography, history, and status as a UNESCO World Heritage site.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Fernando de Noronha is an archipelago of 21 islands and islets extending over 26 square kilometres in the Atlantic Ocean, part of the state of Pernambuco, Brazil. Established in 1988, 70% of its area is a national marine park featuring volcanic rock formations.",
+ "matters": "In 2001, UNESCO designated the islands as a World Heritage Site because of their importance as a feeding ground for tuna, sharks, sea turtles, and marine mammals.",
+ "id": "whnoronha",
+ "name": "Fernando de Noronha Archipelago",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7018,
+  "candidatesTokenCount": 53,
+  "totalTokenCount": 7071,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7018
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T02:00:20+00:00"
+}

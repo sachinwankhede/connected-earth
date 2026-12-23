@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-935 passed, 128 flagged. Read only these; the judge flags or passes and never edits.
+958 passed, 130 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -1281,4 +1281,24 @@ Judge: While the biological claim is supported by the source, the description of
 Story: Miller Peninsula State Park is located on the north side of the Miller Peninsula in Washington, USA. The park contains 2,884 acres of public land that is mostly undeveloped.
 
 Why: The park is home to species such as the bald eagle, which preys on the glaucous-winged gull.
+
+## Squak Mountain (`wasquakmountain`)
+
+Problems: The text includes graphic descriptions of a plane crash and murders.
+
+Judge: The source text contains detailed accounts of violent deaths and crimes that are inappropriate for a children-friendly nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Squak Mountain is a mountain in Washington, USA, forming part of the Issaquah Alps mountain chain. Formed in 1972, Squak Mountain State Park covers 1,545 acres of the mountain. Much of its watershed drains into Lake Sammamish.
+
+Why: The mountain has been preserved from development due to the dangers posed by abandoned coal mines. Its major attraction is its urban wilderness.
+
+## Laponian Area (`whlaponia`)
+
+Problems: The text claims Sarek National Park is the Laponian Area.; The text claims Sarek National Park is 1,977 square kilometres.; The text claims Sarek National Park was established in 1909.
+
+Judge: The Laponian Area is a larger UNESCO World Heritage site that includes Sarek National Park, but they are not the same place; the provided texts incorrectly equate the two and attribute the specific statistics of Sarek to the entire Laponian Area. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Sarek National Park is located in the Jokkmokk Municipality, Lapland in northern Sweden, and was established in 1909. The park covers an area of 1,977 square kilometres and is among the oldest national parks in Europe. It is the most mountainous region in Sweden, featuring about 100 glaciers and six peaks over 2,000 metres.
+
+Why: The park is adjacent to Padjelanta and Stora Sjöfallet national parks, forming a combined protected area of approximately 5,500 square kilometres. It also provides a remote alpine habitat for various arctic and mountain species such as reindeer and wolverines.
 

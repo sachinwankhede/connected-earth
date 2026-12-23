@@ -1,0 +1,30 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims Sarek National Park is the Laponian Area.",
+  "The text claims Sarek National Park is 1,977 square kilometres.",
+  "The text claims Sarek National Park was established in 1909."
+ ],
+ "reason": "The Laponian Area is a larger UNESCO World Heritage site that includes Sarek National Park, but they are not the same place; the provided texts incorrectly equate the two and attribute the specific statistics of Sarek to the entire Laponian Area.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Sarek National Park is located in the Jokkmokk Municipality, Lapland in northern Sweden, and was established in 1909. The park covers an area of 1,977 square kilometres and is among the oldest national parks in Europe. It is the most mountainous region in Sweden, featuring about 100 glaciers and six peaks over 2,000 metres.",
+ "matters": "The park is adjacent to Padjelanta and Stora Sjöfallet national parks, forming a combined protected area of approximately 5,500 square kilometres. It also provides a remote alpine habitat for various arctic and mountain species such as reindeer and wolverines.",
+ "id": "whlaponia",
+ "name": "Laponian Area",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7905,
+  "candidatesTokenCount": 133,
+  "totalTokenCount": 8038,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7905
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T01:58:28+00:00",
+ "rejected": "The text claims Sarek National Park is the Laponian Area.; The text claims Sarek National Park is 1,977 square kilometres.; The text claims Sarek National Park was established in 1909."
+}

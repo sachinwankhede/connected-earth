@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, child-friendly, and fully supported by the provided source material.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Etosha National Park is a national park in northwestern Namibia. It spans an area of 22,270 km2 and was named after the large Etosha pan. The area is home to hundreds of species of mammals, birds and reptiles.",
+ "matters": "The park shelters several threatened and endangered species such as the black rhinoceros.",
+ "id": "whetosha",
+ "name": "Etosha National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7410,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 7452,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7410
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T01:56:19+00:00"
+}
