@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1016 passed, 136 flagged. Read only these; the judge flags or passes and never edits.
+1040 passed, 137 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -1361,4 +1361,14 @@ Judge: The establishment date of 1957 is not supported by the provided source te
 Story: Buffalo Bill State Park surrounds a reservoir formed by the Buffalo Bill Dam in Park County, Wyoming. Established in 1957, the public recreation area occupies the Shoshone Canyon portion of the Shoshone River in the Absaroka Range of the Rocky Mountains.
 
 Why: The park provides water for irrigation and downstream flood control, and its reservoir ecosystem supports various bird and plant species recorded in the area.
+
+## Guernsey Reservoir State Park (`wyguernseyreservoi`)
+
+Problems: coyotes prey on gopher snakes
+
+Judge: The source text indicates that coyotes eat gopher snakes, but the phrasing 'prey on' is potentially frightening for a children's atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Guernsey Reservoir State Park is located in Wyoming, USA. It is home to various species such as the common sunflower, American goldfinch, and coyote.
+
+Why: The park provides a habitat for recorded species where animals like the American goldfinch eat common sunflowers and coyotes prey on gopher snakes.
 

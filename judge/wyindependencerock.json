@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts are accurate, child-friendly, and fully supported by the source text.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Independence Rock is a large granite rock approximately 130 feet high, 1,900 feet long, and 850 feet wide, located in southwestern Natrona County, Wyoming, United States. It is an isolated peak at the southeast end of the Granite Mountains in the high plateau region of central Wyoming, adjacent to the Sweetwater River.",
+ "matters": "During the middle of the 19th century, it formed a prominent and well-known landmark on the Oregon, Mormon, and California emigrant trails where travelers carved their names.",
+ "id": "wyindependencerock",
+ "name": "Independence Rock",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2670,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 2712,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2670
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T10:25:54+00:00"
+}

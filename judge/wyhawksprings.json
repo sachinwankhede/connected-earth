@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the Wikipedia source section of the research file.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Hawk Springs State Recreation Area is a public recreation area on Hawk Springs Reservoir in Goshen County, Wyoming. The state park occupies fifty-nine acres of land on the reservoir's western shore.",
+ "matters": "The reservoir is home to a great blue heron rookery, accessible by boat. Other area waterfowl include blue-winged and green-winged teals, gadwalls, wood ducks, and pintails.",
+ "id": "wyhawksprings",
+ "name": "Hawk Springs State Recreation Area",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2136,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 2178,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2136
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T10:25:23+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in an appropriate tone for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Hohe Tauern National Park stretches for 100 kilometres along the Hohe Tauern mountain range in Austria and covers an area of about 1,834 square kilometres. It is the largest nature reserve in the Alps and features glaciers, waterfalls, extended tundra areas, and forests.",
+ "matters": "The park shelters diverse alpine flora and fauna, including chamois, Alpine ibex, red deer, griffon vultures, golden eagles, and successfully reintroduced populations of the bearded vulture and Alpine marmot.",
+ "id": "xaustria",
+ "name": "Hohe Tauern National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7546,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 7583,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7546
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T10:28:21+00:00"
+}

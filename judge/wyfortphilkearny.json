@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the historical information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Fort Phil Kearny was an outpost of the United States Army that existed in the late 1860s in present-day northeastern Wyoming along the Bozeman Trail. Construction began in 1866 under the direction of Colonel Henry B. Carrington.",
+ "matters": "Today, the fort and the nearby Fetterman and Wagon Box battle sites are maintained by the State of Wyoming as the Fort Phil Kearny State Historic Site, and the location was designated a National Historic Landmark in 1960.",
+ "id": "wyfortphilkearny",
+ "name": "Fort Phil Kearny",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3013,
+  "candidatesTokenCount": 39,
+  "totalTokenCount": 3052,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3013
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T10:24:35+00:00"
+}

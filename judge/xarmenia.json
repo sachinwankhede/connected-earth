@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Khosrov Forest State Reserve is located in Ararat Province of Armenia. It has a history of about 1,700 years, having been founded in the 4th century by King Khosrov Kotak. The reserve covers around 23,213.5 hectares and protects juniper and oak forests from the Tertiary Period.",
+ "matters": "The reserve is unique in the Caucasus ecoregion and protects biological diversity, rare and endangered plants and animals, and their habitats, including being a hotspot for the Persian leopard.",
+ "id": "xarmenia",
+ "name": "Khosrov Forest State Reserve",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7599,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 7644,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7599
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T10:28:04+00:00"
+}

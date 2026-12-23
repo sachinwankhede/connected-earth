@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, supported by the source material, and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Pendjari National Park covers an area of 2,755 km2 in north-western Benin and is known for its wildlife. Named for the Pendjari River, the park is home to elephants, lions, hippos, and various antelopes. Hills and cliffs in the Atakora range are visible from the park.",
+ "matters": "The park is part of the WAP Complex, a large protected area in Benin, Burkina Faso and Niger. Since 2005, the protected area is considered a Lion Conservation Unit and a potential lion stronghold.",
+ "id": "xbenin",
+ "name": "Pendjari National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4593,
+  "candidatesTokenCount": 44,
+  "totalTokenCount": 4637,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4593
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T10:29:40+00:00"
+}

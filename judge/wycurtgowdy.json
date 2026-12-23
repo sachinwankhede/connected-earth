@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text regarding the park's history, geography, and wildlife.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Curt Gowdy State Park is a public recreation area covering 3,395 acres in Wyoming, United States, established in 1971. The terrain consists of rolling hills and sharp granite outcroppings in the foothills of the Laramie Mountains.",
+ "matters": "Wildlife that can be found in the park include white-tailed deer, mule deer, moose, and American black bears.",
+ "id": "wycurtgowdy",
+ "name": "Curt Gowdy State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2597,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 2645,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2597
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T10:21:33+00:00"
+}

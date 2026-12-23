@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, supported by the source, and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Names Hill is a bluff located on the bank of the Green River in the U.S. state of Wyoming. Travelers on the Oregon and California trails carved their names into the rock. The site was listed on the National Register of Historic Places on April 16, 1969.",
+ "matters": "It is one of three notable recording areas along the emigrant trails in Wyoming along with Register Cliff and Independence Rock.",
+ "id": "wynameshill",
+ "name": "Names Hill",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1893,
+  "candidatesTokenCount": 43,
+  "totalTokenCount": 1936,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1893
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T10:26:28+00:00"
+}

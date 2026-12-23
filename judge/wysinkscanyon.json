@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Sinks Canyon State Park is located in Wyoming, USA, in the Wind River Range. It features a river flowing into an underground limestone cavern called the Sinks and emerging at the Rise. Wildlife in the area includes mule deer and prairie rattlesnakes.",
+ "matters": "Large portions of the canyon were purchased by the state to be set aside as a wildlife habitat and to protect the fishery. Above the canyon there are several lakes and other recreational areas offering access to trails.",
+ "id": "wysinkscanyon",
+ "name": "Sinks Canyon State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3890,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3935,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3890
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T10:26:43+00:00"
+}

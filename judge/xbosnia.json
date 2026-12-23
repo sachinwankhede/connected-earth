@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Sutjeska National Park is located in Bosnia and Herzegovina and was established in 1962 as the country's oldest national park. It covers an area of about 17,500 hectares and includes the high peak of Maglić as well as Perućica, which is one of the last two remaining primeval forests in Europe.",
+ "matters": "The park shelters diverse wildlife including the brown bear, wolf, and Balkan chamois. It forms a transboundary protected area connection with the adjoining Durmitor National Park in northwestern Montenegro.",
+ "id": "xbosnia",
+ "name": "Sutjeska National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7871,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 7916,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7871
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T10:29:59+00:00"
+}

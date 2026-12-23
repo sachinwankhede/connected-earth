@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the species and regional context provided in the source data.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "South Pass City / Edness K Wilkins is located in Wyoming, USA. It is home to many species such as the pronghorn, mule deer, white-tailed deer, and the black-capped chickadee.",
+ "matters": "The area supports various animals and plants like fringed-sage and fragrant sumac, which form part of local feeding links recorded in the region.",
+ "id": "wysouthpasscityedn",
+ "name": "South Pass City / Edness K Wilkins",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2755,
+  "candidatesTokenCount": 39,
+  "totalTokenCount": 2794,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2755
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T10:26:59+00:00"
+}
