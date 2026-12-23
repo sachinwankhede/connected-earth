@@ -472,6 +472,14 @@ class MainNeedsAreaEvidence(Base):   # owner 17 Dec (#1599): a place enters main
         RT.w(self.d, 'data/place_inputs/p1.json', {'area': {'ss%02d-x' % i: 'gbif:%d:outline:%d' % (i + 1, i + 7) for i in range(10)}}, indent=1)
         r = pl.update('p1', {'stage': 'main'}); self.assertNotIn('10 species without area evidence', r.get('errors') or [])   # (it may still miss a floor or a picture: those are other rules)
 
+    def test_evidence_that_comes_with_the_change_counts_for_a_species_it_adds(self):
+        RT.w(self.d, 'data/species/rows/sn/sn01-x.json', RT.row('sn01-x', 'Newcomer', 'Newcomer page', latin='Specius newcomer', tl=1), indent=1); self.pl = P.Places(self.d)
+        self.assertEqual(self.pl.update('p1', {'stage': 'pilot'})['status'], 'updated')
+        RT.w(self.d, 'data/place_inputs/p1.json', {'area': {'ss%02d-x' % i: 'gbif:%d:outline:%d' % (i + 1, i + 7) for i in range(10)}}, indent=1)
+        ns = [dict(n) for n in self.pl.places['p1']['nodes']]; ns[9]['sp'] = 'sn01-x'
+        r = self.pl.update('p1', {'nodes': ns, 'stage': 'main'}, dry=True, area={'sn01-x': 'gbif:1:outline:1'})
+        self.assertNotIn('area evidence', ' '.join(r.get('errors') or []))
+
     def test_a_place_that_is_already_main_is_not_stopped_by_this_rule(self):
         r = self.pl.update('p1', {'name': 'Park One Renamed'}); self.assertNotIn('area evidence', ' '.join(r.get('errors') or []))
 

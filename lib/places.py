@@ -369,7 +369,8 @@ class Places:
         if errs: return _res('update', 'refused', pid, dry, reason='area', errors=errs)
         un = 0
         if self.places[pid].get('stage') == 'pilot' and new.get('stage') != 'pilot':   # a place enters main only when every one of its species has a record that it occurs in the area (owner 17 Dec, #1599; a genus row with none is one of them)
-            un = admission.unevidenced(new, self.root, self.tab)
+            brought = {x for x, v in area.items() if place_inputs._evidence_ok(v)} if isinstance(area, dict) else set()   # evidence that comes with this very change counts
+            un = admission.unevidenced(new, self.root, self.tab, extra=brought)
         before = set(self.admission(self.places[pid])); worse = [w for w in self.admission(new) if w not in before and not _improved(w, before)]
         if worse and self._only_drops_unsourced_links(self.places[pid], new):   # removing links that had no source is never "making it worse" (#1326): the floor it then misses is the place's own gap to repair, and fewer unsourced links is not a new problem
             kind = lambda w: 'unsourced' if w.endswith('without evidence') else w.split(' ')[0]
