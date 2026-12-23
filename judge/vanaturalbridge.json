@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The information provided in the texts is supported by the source data and is appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Natural Bridge State Park is located in Virginia, USA. It is home to various species such as the white-tailed deer and the American black bear.",
+ "matters": "White-tailed deer eat plants like large white trillium and northern white-cedar in this region.",
+ "id": "vanaturalbridge",
+ "name": "Natural Bridge State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2164,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 2206,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2164
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T01:12:53+00:00"
+}

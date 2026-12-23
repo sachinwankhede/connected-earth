@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the park's size, location, and the purpose of its protected area.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Camel's Hump State Park is a state park in the U.S. state of Vermont, covering 21,224 acres as of 2017. The park straddles the northern Green Mountains and features Camel's Hump, the third highest mountain in Vermont.",
+ "matters": "The park includes a 7,850-acre protected area in its heart that was established to protect scarce and rare plants, preserve natural habitat, and maintain a wilderness aspect.",
+ "id": "vtcamelshump",
+ "name": "Camel's Hump State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3950,
+  "candidatesTokenCount": 52,
+  "totalTokenCount": 4002,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3950
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T01:16:49+00:00"
+}

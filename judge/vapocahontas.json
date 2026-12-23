@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate to the source material and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Pocahontas State Park is located in Chesterfield County, Virginia, United States, not far from the state capital of Richmond. At 7,919 acres, it is Virginia's largest state park and was laid out by the Civilian Conservation Corps along the Swift Creek.",
+ "matters": "The park is the site of the Civilian Conservation Corps Museum with exhibits about the work of the Civilian Conservation Corps in Virginia. Visitors can also enjoy mountain biking and fishing in the streams and lakes.",
+ "id": "vapocahontas",
+ "name": "Pocahontas State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2946,
+  "candidatesTokenCount": 41,
+  "totalTokenCount": 2987,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2946
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T01:13:40+00:00"
+}

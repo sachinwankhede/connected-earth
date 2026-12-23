@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, child-friendly, and fully supported by the provided source text.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Burton Island State Park is a state park in northwest Vermont, United States. It comprises Burton Island, an island of 253 acres located off St. Albans Point in Lake Champlain.",
+ "matters": "The park is near other islands of Lake Champlain that are state parks, including Woods Island State Park and Knight Island State Park.",
+ "id": "vtburtonisland",
+ "name": "Burton Island State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2840,
+  "candidatesTokenCount": 34,
+  "totalTokenCount": 2874,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2840
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T01:16:18+00:00"
+}

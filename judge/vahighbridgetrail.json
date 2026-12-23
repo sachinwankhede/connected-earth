@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, child-friendly, and supported by the provided source material.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "High Bridge Trail State Park is a rail trail more than thirty miles long located in Southside Virginia. Converted from a rail line, the park includes a restored crossing at the Appomattox River over the historic High Bridge. Large oak trees grow along the corridor.",
+ "matters": "The shared-use path preserves and protects trail resources while creating an educational resource for local and national history.",
+ "id": "vahighbridgetrail",
+ "name": "High Bridge Trail State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2772,
+  "candidatesTokenCount": 41,
+  "totalTokenCount": 2813,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2772
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T01:11:50+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, supported by the source, and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Fairy Stone State Park is located in Patrick County, Virginia. It is 4,741 acres and is named for the cross-shaped fairy stones commonly found in the vicinity. Some of its features were built by the Civilian Conservation Corps.",
+ "matters": "It is the largest of the original Virginia six state parks that opened on June 15, 1936.",
+ "id": "vafairystone",
+ "name": "Fairy Stone State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2526,
+  "candidatesTokenCount": 43,
+  "totalTokenCount": 2569,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2526
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T01:10:47+00:00"
+}

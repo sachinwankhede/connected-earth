@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Grayson Highlands State Park is located in Grayson County, Virginia, United States. Established in 1965, the state park contains a total of 4,502 acres and is home to a herd of ponies introduced in the 1970s.",
+ "matters": "The state park is adjacent to the Mount Rogers National Recreation Area and lies within the Jefferson National Forest.",
+ "id": "vagraysonhighlands",
+ "name": "Grayson Highlands State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2612,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2658,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2612
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T01:11:34+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The claims regarding the American black bear's diet are supported by the GloBI records provided in the source text.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Darling State Park is located in Vermont, USA. It is home to wildlife species including the American black bear and the American red squirrel.",
+ "matters": "The park supports various living species such as the American black bear, which eats Canadian Bunchberry and Wild Sarsaparilla.",
+ "id": "vtdarling",
+ "name": "Darling State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2068,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 2116,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2068
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T01:17:05+00:00"
+}

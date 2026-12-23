@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-888 passed, 125 flagged. Read only these; the judge flags or passes and never edits.
+912 passed, 126 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -1251,4 +1251,14 @@ Judge: While the feeding relationship is documented in the source, describing pr
 Story: Andy Guest/Shenandoah River State Park is located in Virginia, USA. Animals such as the American black bear, white-tailed deer, and milk snake live in this state park.
 
 Why: The park shelters various recorded species including the American black bear, which preys on white-tailed deer, and birds that eat flowering dogwood.
+
+## Button Bay State Park (`vtbuttonbay`)
+
+Problems: The text states the Button Point Natural Area is a "14-acre site" in the source, but the STORY text omits the 4 acres of land not accounted for by the island and peninsula.
+
+Judge: The STORY text provides an incomplete description of the Button Point Natural Area size compared to the source text, leading to a mathematical inconsistency. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Button Bay State Park is a 253-acre state park located on the shore of Button Bay on Lake Champlain in Ferrisburgh, Vermont, United States. The park includes the Button Point Natural Area, featuring a 2-acre Button Island and an 8-acre peninsula with a mature forest stand.
+
+Why: The park provides a home for wildlife watching and includes the Button Point Natural Area, which features a mature forest stand on an 8-acre peninsula.
 

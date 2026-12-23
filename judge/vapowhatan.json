@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Powhatan State Park is a state park located along the James River in Virginia, in Powhatan County. The park is 1,565 acres total with two miles of riverfront and opened in 2013.",
+ "matters": "The park has five trails open that go through a number of diverse habitats including field edge, upland pine and mature hardwoods, providing opportunities for viewing wildlife.",
+ "id": "vapowhatan",
+ "name": "Powhatan State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3314,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3359,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3314
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T01:13:56+00:00"
+}

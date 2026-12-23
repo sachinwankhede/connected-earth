@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Smith Mountain Lake State Park is a state park along the shores of Smith Mountain Lake in Bedford County, Virginia near Huddleston. It covers 1,148 acres and opened to the public in 1983.",
+ "matters": "Primarily a recreational area, it offers water-related activities, camping, picnicking, and hiking facilities, along with interpretive ecological activities at its Visitor Center and Discovery Center.",
+ "id": "vasmithmountainlak",
+ "name": "Smith Mountain Lake State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2540,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 2577,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2540
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T01:14:43+00:00"
+}
