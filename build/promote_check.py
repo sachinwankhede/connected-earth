@@ -9,10 +9,15 @@ _T=[]
 def _tab():   # the species rows by id, read once
     if not _T: import species; _T.append(species.table(ROOT))
     return _T[0]
+def _recs():
+    if not _T[1:]:
+        import place_inputs; _T.append(place_inputs.PlaceInputs(ROOT).recs)
+    return _T[1]
 def check(e):
     ns,npl,nl,_,_=admission.counts(e,lambda n:n['tl']); why=admission.problems(e,lambda n:n['tl'],has_picture=admission.pictured(e,ROOT),unevidenced=admission.unevidenced(e,ROOT,_tab())); official=admission.official_list(e)
     sp,pl,links=range(ns),range(npl),range(nl)
     ph='stored' if (e.get('id') in man or e.get('imgwiki') in man) else ('icon/live' )   # the picture list is keyed by place id (new shape, #887) or by Wikipedia title (old shape)
+    why = list(why) + admission.unsourced(e, ROOT, _recs())   # owner 22 Dec (#2122): sourced before it moves, no backfilling
     return dict(id=e['id'],name=e['name'],official=official,species=ns,plants=npl,links=nl,photo=ph,pass_=not why,why=why)
 if __name__=='__main__':
     want=set(sys.argv[1:]); rows=[]

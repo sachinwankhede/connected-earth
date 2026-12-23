@@ -71,3 +71,37 @@ def missing(place, tl_of, has_picture=None, unevidenced=None):
 def problems(place, tl_of, pilot=False, has_picture=None, unevidenced=None):
     """What is wrong with a place: a pilot place only has to be free of bad data; a main place also has to have no missing data."""
     return missing(place, tl_of, has_picture, unevidenced) + bad(place, tl_of) if not pilot else bad(place, tl_of)
+
+
+def _day(x):
+    import re
+    return bool(re.match(r'^\d{4}-\d\d-\d\d$', str((x or {}).get('at') or '')))
+
+
+def _record(root, folder, pid):
+    import glob, json
+    for f in glob.glob(os.path.join(root, folder, '**', pid + '.json'), recursive=True):
+        try: return json.load(open(f, encoding='utf-8'))
+        except (OSError, ValueError): return None
+    return None
+
+
+def unsourced(place, root, recs=None):
+    """What a place does not yet record about where its data came from (owner 22 Dec 2026, #2122: no backfilling; a place reaches main with its sources already recorded). Checked only when a pilot place is promoted, because main places that predate the rule still have gaps that a data job is closing.
+    The same tests the dashboard's Sourced column counts: a read day on every source entry, the rule and day behind the place text, a credit (author, licence, page) on the picture, source, licence and licence link on the outline, and for a park a story with its source page record or a valid summary with its Wikipedia revision. `recs` is `place_inputs.PlaceInputs(root).recs`."""
+    import placesummary
+    pid = place.get('id') or ''; why = []
+    src = place.get('sources')
+    if not src or not all(_day(x) for x in src): why.append('a source without its read day')
+    tf = place.get('textFrom')
+    if not ((tf or {}).get('rule') and _day(tf)): why.append('place text without its rule and day')
+    pic = ((_record(root, os.path.join('photos', 'place-records'), pid) or {}).get('pic'))
+    if not (isinstance(pic, dict) and all(str(pic.get(k) or '').strip() for k in ('a', 'l', 'p'))): why.append('picture without its credit')
+    out = _record(root, os.path.join('data', 'outline-records'), pid) or {}
+    if not all(str(out.get(k) or '').strip() for k in ('source', 'licence', 'licence link')): why.append('outline without its credit')
+    if place.get('story'):
+        if recs is None:
+            import place_inputs; recs = place_inputs.PlaceInputs(root).recs
+        if not (((recs.get(pid) or {}).get('story') or {}).get('at')): why.append('story without its source page record')
+    elif place.get('park') and (not place.get('summary') or placesummary.problems(place)): why.append('park without a story or a valid summary')
+    return why

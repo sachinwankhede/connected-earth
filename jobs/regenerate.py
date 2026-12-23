@@ -134,10 +134,18 @@ def wikidata_area(p):
     return None
 
 
+def _recs(w):   # the place input records, read once per writer
+    if not hasattr(w, '_srecs'):
+        import place_inputs; w._srecs = place_inputs.PlaceInputs(w.root).recs
+    return w._srecs
+
+
 def promote(w, place, changes):
     """`changes` plus `stage: main` when the place is pilot and, with the changes, has no missing data (the floors) and no bad data: the missing part is gathered, so it moves to main (owner 8 Dec 2026). The place writer checks it again."""
     if place.get('stage') != 'pilot': return changes
     full = dict(place, **changes)
+    import admission
+    if admission.unsourced(full, w.root, _recs(w)): return changes   # owner 22 Dec (#2122): no backfilling; a place stays in pilot until everything it shows is recorded with its source
     pil = {n['id'] for n in full.get('nodes') or [] if isinstance(n, dict) and (getattr(w, 'tab', {}).get(n.get('sp')) or {}).get('stage') == 'pilot'}
     if pil and (full.get('tip') or {}).get('id') not in pil:   # owner 12 Dec (#1443): a pilot place may move to main by skipping its pilot species (a row without its picture), with their links; the floors are then checked without them
         keep = {'nodes': [n for n in full['nodes'] if n['id'] not in pil], 'raw': [r for r in full.get('raw') or [] if r[0] not in pil and r[1] not in pil]}
