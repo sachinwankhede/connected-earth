@@ -1,5 +1,11 @@
 # REVIEW-16.md
 
+## Backbone State Park (`iabackbone`)
+
+**Story** (40 words): Backbone State Park is Iowa's oldest state park, dedicated in 1920 in the USA. It measures 2,001 acres and is heavily forested, mainly in species of oak and maple, featuring a steep ridge of bedrock carved by the Maquoketa River.
+
+**Why it matters** (26 words): The park is part of the Driftless Area, remaining unglaciated during the last Ice Age with ancient dolomite formations and active springs, caves, sinkholes, and karsts.
+
 ## Elk Rock State Park (`iaelkrock`)
 
 **Story** (45 words): Elk Rock State Park is a public recreation area in Marion County, Iowa, United States, situated on both upstream banks of Red Rock Reservoir. Native American inhabitation dates back five thousand years. The park comprises its main area and the smaller Mile Long Bridge area.
@@ -8,9 +14,9 @@
 
 ## Geode State Park (`iageode`)
 
-**Story** (33 words): Geode State Park is a forest located in Iowa, USA. It covers 1,640 acres and features Lake Geode, which was built in 1950. The park is named for Iowa's state rock, the geode.
+**Story** (47 words): Geode State Park is located in Iowa, USA, in Henry County bordering Des Moines County. Joining the Iowa park system in 1937, the 1,640-acre park features Lake Geode, which was built in 1950. A display of geodes with crystal formations can be seen at the park office.
 
-**Why it matters** (21 words): The park provides a natural area along the Skunk River where animals like white-tailed deer and northern cardinals can be found.
+**Why it matters** (33 words): The park is managed by the Iowa Department of Natural Resources. Its prime attraction, Lake Geode, is well known for excellent fishing for largemouth bass, bluegill, crappie, channel catfish, bullhead, and red-eared sunfish.
 
 ## Green Valley State Park (`iagreenvalley`)
 
@@ -83,10 +89,4 @@
 **Story** (46 words): Pikes Peak State Park is a state park in Clayton County, Iowa, United States. It is nearly a thousand acres in extent and features a 500-foot bluff overlooking the Upper Mississippi River. The land was never cleared and largely remains as it was before the settlers.
 
 **Why it matters** (40 words): It is part of a larger complex of parks, reserves, and refuges which include Effigy Mounds National Monument and the Upper Mississippi River National Wildlife and Fish Refuge. The Northeast Iowa Legacy Trail System will connect elements of these sites.
-
-## Prairie Rose State Park (`iaprairierose`)
-
-**Story** (39 words): Prairie Rose State Park is a state park in Shelby County, Iowa, United States, located near the city of Harlan. Established in 1962, the 422-acre park surrounds the 218-acre Prairie Rose Lake, a manmade reservoir created in the 1950s.
-
-**Why it matters** (24 words): Fish living in the lake include bass, bluegill, channel catfish, and crappie, while a spillway holds other kinds of fish like carp and gar.
 

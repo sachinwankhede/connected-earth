@@ -1,5 +1,23 @@
 # REVIEW-35.md
 
+## Saint Francois State Park (`mosaintfrancois`)
+
+**Story** (24 words): Saint Francois State Park is located in Missouri, USA. It is part of the Missouri state parks system in the U.S. state of Missouri.
+
+**Why it matters** (16 words): It is administered by the Division of State Parks of the Missouri Department of Natural Resources.
+
+## Sam A. Baker State Park (`mosamabaker`)
+
+**Story** (50 words): Sam A. Baker State Park is a public recreation area encompassing 5,323 acres in the Saint Francois Mountains region of the Missouri Ozarks. Acquired in 1926, the state park is named for Missouri governor Sam Aaron Baker. It offers fishing, canoeing, swimming, camping, and trails for hiking and horseback riding.
+
+**Why it matters** (29 words): The park provides views of the 4,420-acre Mudlick Mountain Wild Area and the 1,370-acre Mudlick Natural Area. It also offers access to the St. Francis River and Big Creek.
+
+## Stockton State Park (`mostockton`)
+
+**Story** (42 words): Stockton State Park is a public recreation area covering 2,176 acres in Missouri, USA. It occupies a peninsula on the shore of Stockton Lake, which was created in 1969. Species living in the area include the bald eagle and eastern gray squirrel.
+
+**Why it matters** (30 words): The park provides recreation on a peninsula situated between the Big Sac and Little Sac arms of Stockton Lake. The lake itself was formed when the Sac River was dammed.
+
 ## Swan Lake National Wildlife Refuge (`moswanlake`)
 
 **Story** (30 words): Swan Lake National Wildlife Refuge is a 10,795-acre National Wildlife Refuge established in 1937 in Chariton County, Missouri. It is located near the confluence of the Grand and Missouri Rivers.
@@ -71,22 +89,4 @@
 **Story** (29 words): John W. Kyle State Park is a public recreation area in Mississippi, USA. It is located on Sardis Reservoir, east of Sardis, and is named after John W. Kyle.
 
 **Why it matters** (25 words): The park features boating and fishing on 98,000-acre Sardis Reservoir, alongside 200 campsites, 20 cabins, a visitors center, a picnic area, and a golf course.
-
-## Lake Lincoln State Park (`mslakelincoln`)
-
-**Story** (31 words): Lake Lincoln State Park is a state park in the U.S. state of Mississippi, located southeast of Wesson. It features 550-acre Lake Lincoln where visitors can boat, swim, waterski, and fish.
-
-**Why it matters** (16 words): The park provides a nature trail, picnic areas, and overnight camping facilities for visitors in Mississippi.
-
-## Lake Lowndes State Park (`mslakelowndes`)
-
-**Story** (26 words): Lake Lowndes State Park is a public recreation area located in Mississippi, USA. It features 150-acre Lowndes Lake and seven miles of hiking and equestrian trails.
-
-**Why it matters** (15 words): The state park provides a public recreation area with boating, waterskiing, fishing, campsites, and cabins.
-
-## LeFleur's Bluff State Park (`mslefleursbluff`)
-
-**Story** (44 words): LeFleur's Bluff State Park is a public recreation area located on the banks of the Pearl River within the city limits of Jackson, Mississippi. The state park is home to a 50-acre lake, the Mississippi Museum of Natural Science, and the Mississippi Children's Museum.
-
-**Why it matters** (32 words): The Mississippi Museum of Natural Science features aquariums, habitat exhibits, and nature trails featuring the flora and fauna of Mississippi, including twenty-one outdoor nature exhibits managed by the museum within the park.
 

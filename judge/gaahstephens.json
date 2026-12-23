@@ -1,25 +1,25 @@
 {
  "verdict": "ok",
  "problems": [],
- "reason": "The texts accurately reflect the information provided in the source text regarding the park's location, size, features, and common species, and the language is appropriate for children.",
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for a general audience.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "A. H. Stephens State Park is a forest located in Crawfordville, Georgia, USA. The park covers 1,177 acres and contains mill ponds for fishing and nature trails.",
- "matters": "The park provides a natural habitat for various plants and animals, including sweetgum, red maple, and white-tailed deer.",
+ "story": "A. H. Stephens State Park is a 1,177 acres Georgia state park located in Crawfordville. It is named for Alexander H. Stephens and contains his home, Liberty Hall, along with a museum that houses American Civil War artifacts.",
+ "matters": "The park is listed on the National Register of Historic Places as A. H. Stephens State Park and includes Colonial Revival and Rustic Style architecture.",
  "id": "gaahstephens",
  "name": "A. H. Stephens State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 1831,
-  "candidatesTokenCount": 58,
-  "totalTokenCount": 1889,
+  "promptTokenCount": 1846,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 1894,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1831
+    "tokenCount": 1846
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-04T14:26:04+00:00"
+ "at": "2026-12-23T20:12:44+00:00"
 }

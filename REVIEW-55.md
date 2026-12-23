@@ -1,5 +1,23 @@
 # REVIEW-55.md
 
+## Pickett (`tnpickett`)
+
+**Story** (23 words): Pickett is located in Tennessee, USA. Species recorded within about 2.2 km of the park location include black bear, white-tailed deer, and deermouse.
+
+**Why it matters** (13 words): The location shelters various species recorded in GBIF, contributing to the local ecosystem.
+
+## Pickwick Landing State Park (`tnpickwicklanding`)
+
+**Story** (41 words): Pickwick Landing State Park is a state park located in Hardin County, Tennessee, in the southeastern United States. It sits around the Pickwick Lake impoundment of the Tennessee River. Created in 1969, the park is named for a nineteenth-century riverboat stop.
+
+**Why it matters** (20 words): The park was formed when the State of Tennessee purchased the town of Pickwick Village from the Tennessee Valley Authority.
+
+## Pinson Mounds (`tnpinsonmounds`)
+
+**Story** (29 words): The Pinson Mounds are located in Tennessee, USA, in Madison County. This prehistoric Native American complex includes mounds and an earthen geometric enclosure built during the Middle Woodland period.
+
+**Why it matters** (23 words): The complex is part of Pinson Mounds State Archaeological Park and is the largest group of Middle Woodland mounds in the United States.
+
 ## Reelfoot National Wildlife Refuge (`tnreelfoot`)
 
 **Story** (34 words): Reelfoot National Wildlife Refuge covers 10,428 acres in Northwest Tennessee and Western Kentucky, consisting primarily of a buffer zone around Reelfoot Lake. Established in 1941, it formed after the New Madrid earthquakes of 1811-1812.
@@ -71,22 +89,4 @@
 **Story** (46 words): Franklin Mountains State Park is a state park in El Paso, Texas, United States. Covering 24,247.56 acres, it is one of the largest urban parks in the U.S. lying completely within city limits. Mammals in the park include desert bighorn sheep, mule deer, and mountain lion.
 
 **Why it matters** (29 words): Franklin Mountains State Park is part of the Chihuahuan Desert. The plants and wildlife found in the park are typical of those found throughout the rest of the desert.
-
-## Kickapoo Cavern State Park (`txkickapoocavern`)
-
-**Story** (37 words): Kickapoo Cavern State Park covers 6,368 acres along the Kinney and Edwards county line in Texas, United States, and opened in 1991. It features 20 known caves, including Kickapoo Cavern which is approximately .25 mile in length.
-
-**Why it matters** (22 words): Various uncommon species of reptiles and amphibians live in the park, including the Barking frog, Mottled Rock Rattlesnake, and Texas alligator lizard.
-
-## Lake Mineral Wells State Park & Trailway (`txlakemineralwells`)
-
-**Story** (28 words): Lake Mineral Wells State Park & Trailway is a state park located in Mineral Wells, Parker County, Texas, United States. It opened in 1981 and covers 3,282.5 acres.
-
-**Why it matters** (20 words): It is the only state park in Texas which protects part of the Western Cross Timbers and Mineral Wells Trailway.
-
-## Lake Somerville Trailway State Park (`txlakesomervilletr`)
-
-**Story** (27 words): Lake Somerville Trailway State Park is located in Texas, USA. It is home to many species such as the American beauty-berry, Yaupon, Purple Passionflower, and White-tailed deer.
-
-**Why it matters** (21 words): The park supports various animals and plants that interact within the region, including the Northern Cardinal, Raccoon, and Black Rat Snake.
 

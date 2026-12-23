@@ -1,5 +1,11 @@
 # REVIEW-11.md
 
+## Fort DuPont State Park (`defortdupont`)
+
+**Story** (39 words): Fort DuPont State Park is located in Delaware, USA. It became Delaware's 13th state park in 1992 after a portion of Fort DuPont was redesignated. The fort was originally named in honor of Rear Admiral Samuel Francis Du Pont.
+
+**Why it matters** (33 words): The site includes the Fort DuPont Historic District and was listed in the National Register of Historic Places. It connects to the history of the Delaware River and the water approach to Philadelphia.
+
 ## Holts Landing State Park (`deholtslanding`)
 
 **Story** (48 words): Holts Landing State Park is located in Sussex County, Delaware, United States, covering an area of 205 acres on the southern shore of Indian River Bay. The forest features hiking trails, wilderness campsites, and fresh water ponds, and is home to diverse wildlife including white-tailed deer and ospreys.
@@ -83,10 +89,4 @@
 **Story** (36 words): Edward Ball Wakulla Springs State Park is a 6,000 acre wildlife sanctuary located in Wakulla County, Florida, south of Tallahassee. It contains Wakulla Springs, which is one of the world's largest and deepest first-order freshwater springs.
 
 **Why it matters** (32 words): The park is an exit point of the Floridan Aquifer and gives rise to the Wakulla River, which flows several miles to the south where it empties into the Gulf of Mexico.
-
-## Faver-Dykes State Park (`flfaverdykes`)
-
-**Story** (23 words): Faver-Dykes State Park is a Florida State Park located in Florida, USA. It borders Pellicer Creek, which is a designated state canoe trail.
-
-**Why it matters** (23 words): Wildlife of the park includes white-tailed deer, bobcats, and river otters, as well as many birds such as bald eagles, falcons, and hawks.
 

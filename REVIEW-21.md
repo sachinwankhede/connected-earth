@@ -1,5 +1,17 @@
 # REVIEW-21.md
 
+## Pokagon State Park (`inpokagon`)
+
+**Story** (36 words): Pokagon State Park is an Indiana state park located in the northeastern part of the state. Created in 1925, the 1,260-acre park features rolling terrain created by the Wisconsin Glacier, wetlands, and the Potawatomi Nature Preserve.
+
+**Why it matters** (24 words): The park shelters various wildlife including beavers, coyotes, foxes, amphibians, reptiles, and numerous bird species. It is bordered by Lake James and Snow Lake.
+
+## Potato Creek State Park (`inpotatocreek`)
+
+**Story** (37 words): Potato Creek State Park is located in the north-central part of Indiana, USA. The park includes Worster Lake, old fields, mature woodlands, restored prairies, and diverse restored wetlands. Native resident birds and migratory birds visit the area.
+
+**Why it matters** (22 words): In 2006, the area was internationally designated as an important bird area because of the migratory and native resident birds it supports.
+
 ## Prophetstown State Park (`inprophetstown`)
 
 **Story** (38 words): Prophetstown State Park is located in Indiana, USA. Established in 2004, the park commemorates a Native American village founded in 1808 by Shawnee leaders Tecumseh and his brother Tenskwatawa. It features an open-air museum and a 1920s-era farmstead.
@@ -77,16 +89,4 @@
 **Story** (36 words): Kanopolis State Park is located in the Smoky Hills region of the U.S. state of Kansas. Established in 1958, the park contains a reservoir, desert plants such as yucca, a prairie dog town, and sandstone canyons.
 
 **Why it matters** (27 words): The park includes a wildlife area of rolling hills, bluffs and woods. Game includes pheasant, quail, prairie chickens, deer, beaver, wild turkey, squirrels, rabbits, coyotes and waterfowl.
-
-## Kaw River State Park (`kskawriver`)
-
-**Story** (31 words): Kaw River State Park is a state park in Topeka, Kansas, USA, covering 76 acres. The property was donated to the state in 2005 and officially opened on September 4, 2010.
-
-**Why it matters** (21 words): The park is the only urban type state park in Kansas and lies adjacent to the Kansas River and MacLennan Park.
-
-## Meade State Park (`ksmeade`)
-
-**Story** (44 words): Meade State Park is a state park located southwest of the city of Meade in Meade County, Kansas, United States. The park features an 80-acre lake that contains bluegill, channel cat, and largemouth bass, alongside a 440-acre campsite and wildlife area with hiking trails.
-
-**Why it matters** (24 words): The lake allows year-round fishing, and the wildlife area provides a habitat for various recorded species including the mourning dove, deermouse, and American robin.
 

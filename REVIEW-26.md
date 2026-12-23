@@ -1,5 +1,23 @@
 # REVIEW-26.md
 
+## Moore State Park (`mamoore`)
+
+**Story** (36 words): Moore State Park is a 737-acre public recreation area located in the town of Paxton, Massachusetts, United States. Features of the state park include historical building foundations, a restored sawmill, Eames Pond, waterfalls and mill chutes.
+
+**Why it matters** (33 words): In 2003, park staff working with the American Chestnut Foundation created a large plantation of experimentally bred chestnut trees as part of efforts to return blight-resistant American chestnut trees to the United States.
+
+## Mount Greylock State Reservation (`mamountgreylocksta`)
+
+**Story** (42 words): Mount Greylock State Reservation is located in Massachusetts, USA. Created in 1898, it covers some 12,000 acres and includes Mount Greylock, the highest point in the state. Black bears and many other animals live in this public recreation and nature preservation area.
+
+**Why it matters** (22 words): The park is Massachusetts' first public land created for forest preservation. It includes an 11.5-mile section of the Appalachian National Scenic Trail.
+
+## Mount Holyoke Range State Park (`mamountholyokerang`)
+
+**Story** (40 words): Mount Holyoke Range State Park is a state-owned, public recreation area in the Pioneer Valley region of Massachusetts. The state park encompasses the eastern half of the Holyoke Range. The state had been acquiring land in the area since 1940.
+
+**Why it matters** (37 words): The state park grew out of a long-standing desire by the public and the Commonwealth to protect the range, and the state made focused efforts starting in 1975 to acquire land or easements to create the park.
+
 ## Mount Tom State Reservation (`mamounttomstateres`)
 
 **Story** (40 words): Mount Tom State Reservation is located in the Connecticut River Valley region of Massachusetts, just north of the city of Springfield. It encompasses the Mount Tom Range. The reservation is noted for its high cliffs, rugged scenery, and biological diversity.
@@ -8,9 +26,9 @@
 
 ## Nickerson State Park (`manickerson`)
 
-**Story** (48 words): Nickerson State Park is a public recreation area of more than 1,900 acres located on Cape Cod in Brewster, Massachusetts, United States. The park was donated in 1934 by Addie Nickerson and became the Commonwealth's first state park. Its sandy soil and scrub pines surround many kettle ponds.
+**Story** (38 words): Nickerson State Park is a public recreation area of more than 1,900 acres located on Cape Cod in Massachusetts, United States. Its sandy soil and scrub pines surround many kettle ponds. It became the Commonwealth's first state park.
 
-**Why it matters** (30 words): The bicycle trails bring riders to white pine stands, spruce stands, a cedar swamp, pond views, and woodlands. Trout are stocked yearly in Cliff, Flax, Little Cliff, and Higgins ponds.
+**Why it matters** (18 words): The bicycle trails bring riders to white pine stands, spruce stands, a cedar swamp, pond views, and woodlands.
 
 ## Salisbury Beach State Reservation (`masalisburybeachst`)
 
@@ -44,9 +62,9 @@
 
 ## Calvert Cliffs State Park (`mdcalvertcliffssp`)
 
-**Story** (60 words): Calvert Cliffs State Park is a Maryland state park in Lusby, Calvert County, Maryland. It protects a portion of the cliffs that extend for 24 miles along the eastern flank of the Calvert Peninsula on the west side of the Chesapeake Bay. The state park is known for the abundance of mainly Middle Miocene sub-epoch fossils found on the shoreline.
+**Story** (48 words): Calvert Cliffs State Park is a Maryland state park in Lusby, Calvert County, Maryland, known for the abundance of mainly Middle Miocene fossils found on the shoreline. It protects a portion of cliffs extending along the Chesapeake Bay. The park features marked hiking trails and a sandy beach.
 
-**Why it matters** (39 words): The park provides a good record of the Middle Miocene Climate Transition and documents a minor mass extinction event known as the Middle Miocene disruption. It contains the type locality site of the Early to Middle Miocene Calvert Formation.
+**Why it matters** (33 words): The park provides accessible strata that document a minor mass extinction event known as the Middle Miocene disruption. It is rich in biodiversity and is home to numerous species of plants and animals.
 
 ## Deep Creek Lake Nrma (`mddeepcreeklakenrm`)
 
@@ -62,31 +80,13 @@
 
 ## Gunpowder Falls State Park (`mdgunpowderfalls`)
 
-**Story** (38 words): Gunpowder Falls State Park is a Maryland state park established in 1959, covering 15,088 acres across northeastern Baltimore County and western Harford County, Maryland. Its natural features range from tidal marshes to rugged interior slopes along stream valleys.
+**Story** (43 words): Gunpowder Falls State Park is a Maryland state park established in 1959, covering 15,088 acres in northeastern Baltimore County and western Harford County. Its natural features range from tidal marshes to rugged interior slopes, and it is made up of six non-contiguous areas.
 
-**Why it matters** (27 words): The park was established to protect the Gunpowder River and the Big and Little Gunpowder Falls, sheltering natural features that span tidal marshes to rugged interior slopes.
+**Why it matters** (24 words): The park was established to protect the Gunpowder River and the Big and Little Gunpowder Falls, whose stream valleys primarily make up the park.
 
 ## Gunpowder Falls State Park (`mdgunpowderfallssp`)
 
-**Story** (41 words): Gunpowder Falls State Park is a Maryland state park established in 1959 covering 15,088 acres in northeastern Baltimore County and western Harford County, Maryland. Its natural features range from tidal marshes to rugged interior slopes, and it comprises six non-contiguous areas.
+**Story** (35 words): Gunpowder Falls State Park is a Maryland state park established in 1959. It covers 15,088 acres in northeastern Baltimore County and western Harford County, Maryland, featuring natural landscapes from tidal marshes to rugged interior slopes.
 
-**Why it matters** (26 words): The park was established to protect the Gunpowder River and the Big and Little Gunpowder Falls, and is managed by the Maryland Department of Natural Resources.
-
-## Hart-Miller Island State Park (`mdhartmillerisland`)
-
-**Story** (47 words): Hart-Miller Island State Park covers a 244-acre public recreation area located at the mouth of Back River in Essex, Maryland. The state park consists of Hart-Miller Island, a man-made landfill linking two natural Chesapeake Bay islands, Hart and Miller, and also includes Hawk Cove and Pleasure Island.
-
-**Why it matters** (30 words): The state park includes a total land surface of 1,100 acres acquired by the state in the late 1970s, featuring a dike built joining Hart and Miller islands in 1983.
-
-## Kings Landing Nrma (`mdkingslandingnrma`)
-
-**Story** (20 words): Kings Landing Nrma is located in Maryland, USA. It features recorded species such as american holly, sweetgum, and flowering dogwood.
-
-**Why it matters** (13 words): Species recorded in the area include northern cardinal, tufted titmouse, and whitetailed deer.
-
-## North Point State Park (`mdnorthpoint`)
-
-**Story** (48 words): North Point State Park is a Maryland state park located on the Chesapeake Bay in Edgemere, Baltimore County, Maryland. The area was first occupied by humans 9000 years ago, and members of the Susquehannock inhabited the area. The park includes the site of the former Bay Shore Park.
-
-**Why it matters** (27 words): Black Marsh, a 667-acre state wildlands area, makes up half the park's area. The park provides beach access and features restored remnants of the old amusement park.
+**Why it matters** (24 words): The park was established to protect the Gunpowder River and the Big and Little Gunpowder Falls, whose stream valleys primarily make up the park.
 

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source material and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Sleeping Giant State Park is located in Connecticut, USA, eight miles north of New Haven. The park encompasses 1,500 acres and features a rugged traprock mountain that resembles a slumbering human figure. It was created in 1924 when local residents donated land to protect it from quarrying.",
+ "matters": "The park hosts unusual microclimates that support state-listed or globally rare plant and animal species. It is also an important seasonal raptor migration path and part of the linear Metacomet Ridge.",
+ "id": "ctsleepinggiant",
+ "name": "Sleeping Giant State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3732,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3777,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3732
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T20:12:29+00:00"
+}

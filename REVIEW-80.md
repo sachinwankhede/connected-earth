@@ -1,5 +1,23 @@
 # REVIEW-80.md
 
+## Band-e Amir National Park (`xafghan`)
+
+**Story** (37 words): Band-e Amir National Park is located in the central Bamyan Province of Afghanistan. Established on 22 May 2009, it protects a chain of six intensely blue lakes created by natural travertine dams high in the Hindu Kush.
+
+**Why it matters** (24 words): The park provides a pristine landscape and habitat for over 170 bird species, including populations of Himalayan snowcocks within its designated Important Bird Area.
+
+## Karavasta Lagoon (Divjaka-Karavasta National Park) (`xalbania`)
+
+**Story** (48 words): Karavasta Lagoon is the largest lagoon in Albania, spanning an area of 42 square kilometres. It is part of Divjaka-Karavasta National Park and is separated from the Adriatic Sea by a large strip of sand. The area hosts many pine trees, small sandy islands, and the Dalmatian pelican.
+
+**Why it matters** (39 words): The lagoon is recognized as a wetland of international importance under the Ramsar Convention. It is home to 6.4% of Europe's population of the Dalmatian pelican, serving as its only coastal breeding site along the Adriatic and Ionian Sea.
+
+## Khosrov Forest State Reserve (`xarmenia`)
+
+**Story** (46 words): Khosrov Forest State Reserve is located in Ararat Province of Armenia. It has a history of about 1,700 years, having been founded in the 4th century by King Khosrov Kotak. The reserve covers around 23,213.5 hectares and protects juniper and oak forests from the Tertiary Period.
+
+**Why it matters** (29 words): The reserve is unique in the Caucasus ecoregion and protects biological diversity, rare and endangered plants and animals, and their habitats, including being a hotspot for the Persian leopard.
+
 ## Hohe Tauern National Park (`xaustria`)
 
 **Story** (43 words): Hohe Tauern National Park stretches for 100 kilometres along the Hohe Tauern mountain range in Austria and covers an area of about 1,834 square kilometres. It is the largest nature reserve in the Alps and features glaciers, waterfalls, extended tundra areas, and forests.
@@ -71,22 +89,4 @@
 **Story** (46 words): The Zapata Swamp is located on the Zapata Peninsula in the southern Matanzas Province of Cuba, less than 150 kilometres southeast of Havana. Spanning over 4,000 km2, it is home to over 900 plant species, 175 bird species, 31 reptile species, and the endemic Cuban crocodile.
 
 **Why it matters** (33 words): It is the best preserved wetland in all of the Antilles and is part of the larger Ciénaga de Zapata Biosphere Reserve, which is the largest protected area in Cuba and the Caribbean.
-
-## Troodos Mountains (`xcyprus`)
-
-**Story** (39 words): The Troodos Mountains are the largest mountain range in Cyprus, located roughly in the centre of the island with Mount Olympus as the highest peak. The range covers a third of Cyprus and features many endemic plants and animals.
-
-**Why it matters** (26 words): The mountains are home to the endangered Cyprus mouflon, which is the national animal of Cyprus. They also shelter a rich bird population including Bonelli's eagle.
-
-## Sumava National Park (`xczechia`)
-
-**Story** (47 words): Sumava National Park is a forest located in Czechia in the South Bohemian regions along the border with Germany and Austria. It protects a little-inhabited mountain range covered by extensive forest and raised peat bogs. Since the 1970s, the park has sheltered a stable population of lynxes.
-
-**Why it matters** (30 words): The park preserves the most extensive forest in Central Europe and features a mosaic of habitats like glacial lakes and primeval forest remnants that are little disturbed by human activity.
-
-## Lake Abbe (`xdjibouti`)
-
-**Story** (37 words): Lake Abbe is a salt lake lying on the Ethiopia-Djibouti border. It is the ultimate destination of the Awash River, at the center of the Afar Depression, and is known for its flamingos and steam-spewing limestone chimneys.
-
-**Why it matters** (26 words): The lake is part of a chain of six connected lakes and belongs to the wetland ecosystem of Djibouti, which includes large lakes and salt pans.
 

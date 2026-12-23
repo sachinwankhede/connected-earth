@@ -1,5 +1,23 @@
 # REVIEW-87.md
 
+## Allegheny National Forest (`xuspa`)
+
+**Story** (39 words): The Allegheny National Forest is a National Forest in Northwestern Pennsylvania, about 100 miles northeast of Pittsburgh. The forest covers 513,175 acres of land. Within the forest is Kinzua Dam, which impounds the Allegheny River to form Allegheny Reservoir.
+
+**Why it matters** (33 words): The Allegheny National Forest lies in the heart of Pennsylvania's oil and gas region, only 40 miles from the site of the first commercial oil well in the United States at Titusville, Pennsylvania.
+
+## Narragansett Bay and Block Island (`xusri`)
+
+**Story** (44 words): Narragansett Bay and Block Island are located in Rhode Island, USA. Narragansett Bay covers 147 square miles and forms New England's largest estuary. Block Island lies less than 20 miles southwest of its opening and is an island of the Outer Lands coastal archipelago.
+
+**Why it matters** (31 words): About 40 percent of Block Island is set aside for conservation, and much of its northwestern tip is an undeveloped natural area and resting stop for birds along the Atlantic flyway.
+
+## Green Mountain National Forest (`xusvt`)
+
+**Story** (36 words): Green Mountain National Forest is a national forest located in Vermont, situated in the Green Mountains. Established in 1932, the forest supports wildlife including beaver, moose, coyote, black bear, white-tailed deer, wild turkey, and ruffed grouse.
+
+**Why it matters** (27 words): It is a temperate broadleaf and mixed forest typical of the New England/Acadian forests ecoregion, and is one of only two national forest areas in New England.
+
 ## Nuratau-Kyzylkum Biosphere Reserve (`xuzb`)
 
 **Story** (25 words): The Nuratau-Kyzylkum Biosphere Reserve is located in Uzbekistan. It conserves the landscapes and cultural assets of the Nuratau Mountain Range and the adjacent Kyzylkum Desert.

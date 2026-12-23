@@ -1,5 +1,23 @@
 # REVIEW-54.md
 
+## Urban St. Louis (`stlurban`)
+
+**Story** (58 words): Urban St. Louis is located in Missouri, USA, with coordinates 38.63, -90.25. It is home to Forest Park, a public park in western St. Louis covering 1,326 acres that opened in 1876. The park features meadows, trees, ponds, lakes, and freshwater streams, and has restored prairie and wetlands areas that attract a greater variety of birds and wildlife.
+
+**Why it matters** (32 words): The park's restored natural habitats reduce flooding and attract an increased variety of birds and wildlife. These habitats provide homes for many species, including urban coyotes, peregrine falcons, Cooper's hawks, and raccoons.
+
+## Big Hill Pond State Park (`tnbighillpond`)
+
+**Story** (30 words): Big Hill Pond State Park is located in the southwestern part of McNairy County in southwestern Tennessee. The park covers an area of 4,138 acres and features Travis McNatt Lake.
+
+**Why it matters** (25 words): The floodplains of the Tuscumbia River and Cypress Creek contain small oxbow lakes and sloughs that provide desirable habitat for waterfowl, other wildlife, and fish.
+
+## Big Ridge State Park (`tnbigridge`)
+
+**Story** (50 words): Big Ridge State Park is a state park in Union County, Tennessee, in the southeastern United States, covering 3,687 acres on the southern shore of the Norris Reservoir. Most of the park is coated in a second-growth southern hardwood forest. Wildlife species include white-tail deer, beaver, heron, and wood duck.
+
+**Why it matters** (20 words): Migrating bald eagles and golden eagles are occasionally spotted in winter. The park is located in the Appalachian Ridge-and-Valley range.
+
 ## Chickasaw State Park (`tnchickasaw`)
 
 **Story** (42 words): Chickasaw State Park is a state park located in Chester County, Tennessee, in the Southeastern United States. The park consists of 1,280 acres amidst a 14,384 acres state forest and includes Lake Placid, Lake Lajoie, and some of West Tennessee's highest areas.
@@ -71,22 +89,4 @@
 **Story** (31 words): Panther Creek State Park is a state park in Morristown, Tennessee, United States. It has an area of approximately 1,444 acres and is located prominently on the shore of Cherokee Lake.
 
 **Why it matters** (16 words): The park offers a variety of recreational activities and features over 30 miles of hiking trails.
-
-## Pickett (`tnpickett`)
-
-**Story** (23 words): Pickett is located in Tennessee, USA. Species recorded within about 2.2 km of the park location include black bear, white-tailed deer, and deermouse.
-
-**Why it matters** (13 words): The location shelters various species recorded in GBIF, contributing to the local ecosystem.
-
-## Pickwick Landing State Park (`tnpickwicklanding`)
-
-**Story** (41 words): Pickwick Landing State Park is a state park located in Hardin County, Tennessee, in the southeastern United States. It sits around the Pickwick Lake impoundment of the Tennessee River. Created in 1969, the park is named for a nineteenth-century riverboat stop.
-
-**Why it matters** (20 words): The park was formed when the State of Tennessee purchased the town of Pickwick Village from the Tennessee Valley Authority.
-
-## Pinson Mounds (`tnpinsonmounds`)
-
-**Story** (29 words): The Pinson Mounds are located in Tennessee, USA, in Madison County. This prehistoric Native American complex includes mounds and an earthen geometric enclosure built during the Middle Woodland period.
-
-**Why it matters** (23 words): The complex is part of Pinson Mounds State Archaeological Park and is the largest group of Middle Woodland mounds in the United States.
 

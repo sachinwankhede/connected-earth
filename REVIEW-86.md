@@ -1,5 +1,23 @@
 # REVIEW-86.md
 
+## Cairngorms National Park (`xuk`)
+
+**Story** (50 words): Cairngorms National Park covers 4,528 square kilometres in northeast Scotland. Established in 2003, it is the largest national park in the United Kingdom. It features an arctic-alpine mountain environment with tundra-like characteristics, ancient woodland known as the Caledonian Forest, and the only herd of semi-domesticated reindeer in the British Isles.
+
+**Why it matters** (33 words): The park provides a unique alpine semi-tundra moorland habitat that is home to rare plants, birds, and animals, including breeding rock ptarmigan, Eurasian dotterel, snow bunting, golden eagle, ring ouzel, and red grouse.
+
+## Cabo Polonio National Park (`xuruguay`)
+
+**Story** (50 words): Cabo Polonio National Park is situated on the coast and ocean of Rocha, Uruguay. It sits on a peninsula extending into the Atlantic Ocean and features an extensive field of mobile sand dunes reaching 30 metres in height. The area supports herbaceous and shrub ecosystems alongside 155 species of plants.
+
+**Why it matters** (27 words): The park shelters the largest sea lion population in Uruguay. It is part of the ecoregion of the sedimentary basin of Laguna Merín and the Atlantic coast.
+
+## Mobile-Tensaw River Delta (`xusal`)
+
+**Story** (37 words): The Mobile-Tensaw River Delta is the largest river delta and wetland in Alabama, covering roughly 300 sq mi. It is home to American alligators, alligator gars, great blue herons, and ospreys across swamps, marshes, and bottomland forests.
+
+**Why it matters** (27 words): This delta and the adjacent Mobile estuary make up one of the largest wetland ecosystems in the United States, supporting immense biodiversity that conservators prioritize for protection.
+
 ## Connecticut River Estuary (`xusct`)
 
 **Story** (42 words): The Connecticut River Estuary is located in the United States in Connecticut, where the Connecticut River discharges into Long Island Sound between Old Saybrook and Old Lyme. It is home to diverse species such as the American shad, osprey, and smooth cordgrass.
@@ -71,22 +89,4 @@
 **Story** (55 words): The Joseph H. Williams Tallgrass Prairie Preserve is located in Oklahoma, USA, and is the largest protected tract of tallgrass prairie in the world. Managed by The Nature Conservancy, it covers 39,650 acres owned by the Conservancy and another 6,000 acres leased. The preserve is home to prominent bison and numerous plant and bird species.
 
 **Why it matters** (28 words): It protects a rare remnant of the original tallgrass region of the Great Plains and provides a vital habitat for threatened greater prairie-chickens and endangered American burying beetles.
-
-## Allegheny National Forest (`xuspa`)
-
-**Story** (39 words): The Allegheny National Forest is a National Forest in Northwestern Pennsylvania, about 100 miles northeast of Pittsburgh. The forest covers 513,175 acres of land. Within the forest is Kinzua Dam, which impounds the Allegheny River to form Allegheny Reservoir.
-
-**Why it matters** (33 words): The Allegheny National Forest lies in the heart of Pennsylvania's oil and gas region, only 40 miles from the site of the first commercial oil well in the United States at Titusville, Pennsylvania.
-
-## Narragansett Bay and Block Island (`xusri`)
-
-**Story** (44 words): Narragansett Bay and Block Island are located in Rhode Island, USA. Narragansett Bay covers 147 square miles and forms New England's largest estuary. Block Island lies less than 20 miles southwest of its opening and is an island of the Outer Lands coastal archipelago.
-
-**Why it matters** (31 words): About 40 percent of Block Island is set aside for conservation, and much of its northwestern tip is an undeveloped natural area and resting stop for birds along the Atlantic flyway.
-
-## Green Mountain National Forest (`xusvt`)
-
-**Story** (36 words): Green Mountain National Forest is a national forest located in Vermont, situated in the Green Mountains. Established in 1932, the forest supports wildlife including beaver, moose, coyote, black bear, white-tailed deer, wild turkey, and ruffed grouse.
-
-**Why it matters** (27 words): It is a temperate broadleaf and mixed forest typical of the New England/Acadian forests ecoregion, and is one of only two national forest areas in New England.
 

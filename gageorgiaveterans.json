@@ -1,21 +1,21 @@
 {
- "story": "Georgia Veterans State Park covers 1,308 acres on Lake Blackshear in Crisp County, west of Cordele, Georgia, and was established on December 4, 1946. It is a memorial to U.S. Veterans that features a museum with aircraft, vehicles, weapons, uniforms and other memorabilia.",
- "matters": "The park provides a forest habitat in Georgia, USA, where species like the whitetailed deer and northern cardinal live near Lake Blackshear.",
+ "story": "Georgia Veterans State Park is located in Georgia, USA, on Lake Blackshear in Crisp County, west of Cordele. Established on December 4, 1946, as a memorial to U.S. Veterans, the 1,308-acre park features a museum with aircraft, vehicles, weapons, uniforms, and other memorabilia.",
+ "matters": "The park provides a campground and nature trail, and the fish in Lake Blackshear include bass, crappie, catfish, and bream.",
  "id": "gageorgiaveterans",
  "name": "Georgia Veterans State Park",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 1638,
-  "candidatesTokenCount": 110,
-  "totalTokenCount": 1748,
+  "promptTokenCount": 1676,
+  "candidatesTokenCount": 111,
+  "totalTokenCount": 1787,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1638
+    "tokenCount": 1676
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-14T12:21:09+00:00"
+ "at": "2026-12-23T20:04:56+00:00"
 }

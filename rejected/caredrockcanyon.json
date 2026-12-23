@@ -1,14 +1,14 @@
 {
- "story": "Red Rock Canyon State Park is located in Kern County, California, USA. It is one of the places known as Red Rock Canyon.",
- "matters": "The park is listed among parks named Red Rock Canyon in the United States.",
+ "story": "Red Rock Canyon State Park is located in California, United States, in Kern County, California. It features Red Rock Canyon State Park (California).",
+ "matters": "The park is listed among various locations sharing the name Red Rock Canyon across multiple regions.",
  "id": "caredrockcanyon",
  "name": "Red Rock Canyon State Park",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 1667,
-  "candidatesTokenCount": 58,
-  "totalTokenCount": 1725,
+  "candidatesTokenCount": 57,
+  "totalTokenCount": 1724,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -17,6 +17,6 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T18:37:58+00:00",
- "rejected": "matters has 74 characters (the place check needs 80 to 520)"
+ "at": "2026-12-23T20:03:30+00:00",
+ "rejected": "names not in the research text: States, United"
 }

@@ -1,5 +1,23 @@
 # REVIEW-27.md
 
+## Hart-Miller Island State Park (`mdhartmillerisland`)
+
+**Story** (47 words): Hart-Miller Island State Park covers a 244-acre public recreation area located at the mouth of Back River in Essex, Maryland. The state park consists of Hart-Miller Island, a man-made landfill linking two natural Chesapeake Bay islands, Hart and Miller, and also includes Hawk Cove and Pleasure Island.
+
+**Why it matters** (30 words): The state park includes a total land surface of 1,100 acres acquired by the state in the late 1970s, featuring a dike built joining Hart and Miller islands in 1983.
+
+## Kings Landing Nrma (`mdkingslandingnrma`)
+
+**Story** (20 words): Kings Landing Nrma is located in Maryland, USA. It features recorded species such as american holly, sweetgum, and flowering dogwood.
+
+**Why it matters** (13 words): Species recorded in the area include northern cardinal, tufted titmouse, and whitetailed deer.
+
+## North Point State Park (`mdnorthpoint`)
+
+**Story** (48 words): North Point State Park is a Maryland state park located on the Chesapeake Bay in Edgemere, Baltimore County, Maryland. The area was first occupied by humans 9000 years ago, and members of the Susquehannock inhabited the area. The park includes the site of the former Bay Shore Park.
+
+**Why it matters** (27 words): Black Marsh, a 667-acre state wildlands area, makes up half the park's area. The park provides beach access and features restored remnants of the old amusement park.
+
 ## Patapsco Valley State Park (`mdpatapscovalleysp`)
 
 **Story** (42 words): Patapsco Valley State Park is a Maryland state park extending along 32 miles of the Patapsco River south and west of the city of Baltimore, Maryland. Established in 1907, it encompasses over 14,000 acres of land, making it Maryland's largest state park.
@@ -71,22 +89,4 @@
 **Story** (25 words): Youghiogheny Wild River Nea is located in Maryland, USA. It is a place where species such as the black bear and timber rattlesnake are recorded.
 
 **Why it matters** (19 words): It supports a local wildlife and plant community including white-tailed deer, monarch butterflies, and song sparrows within the region.
-
-## Allagash Wilderness Waterway State Park (`meallagashwilderne`)
-
-**Story** (40 words): The Allagash Wilderness Waterway is a 92.5-mile-long protected area extending from Aroostook County, Maine into Piscataquis County, Maine. It is a ribbon of lakes, ponds, rivers, and streams of the Maine North Woods that includes much of the Allagash River.
-
-**Why it matters** (29 words): The waterway was traveled by the Wolastoqiyik first nation and was a source of furs as trade with European fish-drying outports became important through the 16th and 17th centuries.
-
-## Androscoggin Riverlands State Park (`meandroscogginrive`)
-
-**Story** (24 words): Androscoggin Riverlands State Park is located in Maine, USA. It is a state park where species such as the eastern chipmunks and raccoons live.
-
-**Why it matters** (15 words): The park provides a natural habitat where various species including birds and plants are recorded.
-
-## Appalachian Trail Corridor (`meappalachiantrail`)
-
-**Story** (30 words): The Appalachian Trail Corridor is located in Maine, USA. Animals that live in this place include the American red squirrel, Moose, Snowshoe hare, North American beaver, and American black bear.
-
-**Why it matters** (26 words): This place matters because it supports a network of interacting wildlife species, such as the American black bear which preys on the Moose and Snowshoe hare.
 

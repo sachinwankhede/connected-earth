@@ -44,9 +44,9 @@
 
 ## Sonoita Creek Natural Area (`azsonoitacreek`)
 
-**Story** (16 words): Sonoita Creek Natural Area is located in Arizona, USA. It is classified as lakes and wetlands.
+**Story** (57 words): Sonoita Creek is a tributary stream of the Santa Cruz River located in Santa Cruz County, Arizona. It originates near the abandoned Pima mission in the high valley near Sonoita and flows westward. The waterway contains black bullhead, red shiner, mosquitofish, crayfish, American bullfrogs, largemouth bass, Gila topminnows, speckled dace, longfin dace, Sonora suckers, and desert suckers.
 
-**Why it matters** (7 words): The area supports species recorded in GBIF.
+**Why it matters** (23 words): The stream provides water for Tumacácori and Tubac and collects in the marsh lands around San Xavier del Bac downstream, to the north.
 
 ## Tombstone Courthouse State Historic Park (`aztombstonecourtho`)
 

@@ -1,5 +1,23 @@
 # REVIEW-69.md
 
+## Hyrum State Park (`uthyrum`)
+
+**Story** (32 words): Hyrum State Park is a state park and reservoir in the northeastern part of Utah, United States. It consists of 265 acres surrounding a 450-acre reservoir and was named for Hyrum Smith.
+
+**Why it matters** (15 words): Fish in the reservoir include yellow perch, channel catfish, rainbow trout, largemouth bass, and bluegill.
+
+## Jordanelle State Park (`utjordanelle`)
+
+**Story** (37 words): Jordanelle State Park opened in Utah on June 29, 1995. A large area at the foot of the dam was converted into an artificial wetland because conservationists wanted to maintain the natural state of the Provo River.
+
+**Why it matters** (21 words): The park is fed and drained primarily by the Provo River and features an artificial wetland created to preserve natural conditions.
+
+## Jordan River OHV/ Modelport State Park (`utjordanriverohvmo`)
+
+**Story** (27 words): Jordan River OHV/ Modelport State Park is located in Utah, USA. It is home to many species such as the North American beaver, Mallard, and Red fox.
+
+**Why it matters** (26 words): The park shelters various animals and plants that interact within the local ecosystem, including the Red fox which preys on the Mallard and North American beaver.
+
 ## Kodachrome Basin State Park (`utkodachromebasin`)
 
 **Story** (53 words): Kodachrome Basin is a state park of Utah, United States, situated 5,800 feet above sea level. Designated a state park in 1962, the area features rare sandstone spires and columns called sand pipes. Native Americans were the first to wander through the area, and cattlemen later used the basin as a winter pasture.
@@ -71,22 +89,4 @@
 **Story** (38 words): False Cape State Park covers 4,321 acres on the Currituck Banks Peninsula in Virginia, USA. Undeveloped portions of the park were dedicated as the False Cape Natural Area Preserve in 2002. The area features low-lying shrubs and sand.
 
 **Why it matters** (16 words): Undeveloped portions of the park were dedicated as the False Cape Natural Area Preserve in 2002.
-
-## First Landing State Park (`vafirstlanding`)
-
-**Story** (46 words): First Landing State Park is located on the Chesapeake Bay in Virginia, USA, covering 2,888 acres. Built by the Civilian Conservation Corps in the 1930s, it is Virginia's most popular state park and marks the site where members of the Virginia Company first landed in 1607.
-
-**Why it matters** (30 words): A portion of the park is listed as a National Natural Landmark as part of the Seashore Natural Area, which recognizes the significance of its forested dunes and semitropical vegetation.
-
-## Grayson Highlands State Park (`vagraysonhighlands`)
-
-**Story** (36 words): Grayson Highlands State Park is located in Grayson County, Virginia, United States. Established in 1965, the state park contains a total of 4,502 acres and is home to a herd of ponies introduced in the 1970s.
-
-**Why it matters** (19 words): The state park is adjacent to the Mount Rogers National Recreation Area and lies within the Jefferson National Forest.
-
-## High Bridge Trail State Park (`vahighbridgetrail`)
-
-**Story** (45 words): High Bridge Trail State Park is a rail trail more than thirty miles long located in Southside Virginia. Converted from a rail line, the park includes a restored crossing at the Appomattox River over the historic High Bridge. Large oak trees grow along the corridor.
-
-**Why it matters** (18 words): The shared-use path preserves and protects trail resources while creating an educational resource for local and national history.
 

@@ -1,5 +1,23 @@
 # REVIEW-32.md
 
+## Savanna Portage State Park (`mnsavannaportage`)
+
+**Story** (38 words): Savanna Portage State Park is located in Minnesota, USA, and was established in 1961. The park spans 14,000 acres or 15,818 acres and preserves the historic Savanna Portage trail. It features peat bogs, marshes, lakes, and rolling hills.
+
+**Why it matters** (36 words): The park preserves a historic 6-mile canoe portage used for centuries by Native Americans, explorers, and fur traders to connect the Mississippi River and Lake Superior watersheds. Its wetlands and forests shelter land animals and birds.
+
+## Scenic State Park (`mnscenic`)
+
+**Story** (41 words): Scenic State Park is a Minnesota state park near Bigfork in Itasca County. Established in 1921, it encompasses 3,936 acres of virgin pine forests that surround Sandwick Lake and Coon Lake. The Ojibwe tribe had previously used the area for hunting.
+
+**Why it matters** (29 words): The park includes virgin pine forests that surround Sandwick Lake and Coon Lake, and also encompasses portions of Lake of the Isles, Tell Lake, Cedar Lake, and Pine Lake.
+
+## Sibley State Park (`mnsibley`)
+
+**Story** (33 words): Sibley State Park is a Minnesota state park near New London on the shores of Andrew Lake. Stone structures in the park were constructed between 1935 and 1938 by the Civilian Conservation Corps.
+
+**Why it matters** (27 words): The park is home to mammalian species including white-tailed deer, red and gray foxes, coyote, raccoon, chipmunk, red and gray squirrels, mink, striped skunk, badger, and woodchuck.
+
 ## Split Rock Lighthouse State Park (`mnsplitrocklightho`)
 
 **Story** (33 words): Split Rock Lighthouse State Park is a state park of Minnesota on the North Shore of Lake Superior. It is 2,200-acre and best known for the picturesque Split Rock Lighthouse built in 1910.
@@ -71,22 +89,4 @@
 **Story** (52 words): Cuivre River State Park covers more than 6,400 acres northeast of the city of Troy in the Lincoln Hills region of northeastern Missouri, United States. Its rugged landscapes range from native grasslands and savannas to limestone bluffs overlooking forested hills. The park began as a federal recreation demonstration area in the 1930s.
 
 **Why it matters** (32 words): It encompasses the Lincoln Hills Natural Area and two designated wild areas named Big Sugar Creek and Northwoods. The park offers an extensive system of hiking trails plus swimming and camping facilities.
-
-## Current River State Park (`mocurrentriver`)
-
-**Story** (38 words): Current River State Park is a public recreation area occupying 839 acres along the Current River in Shannon County, Missouri. The park consists of land and buildings originally developed as the Alton Club in the 1930s and 1940s.
-
-**Why it matters** (18 words): Rustic buildings associated with the Alton Club were added to the National Register of Historic Places in 2005.
-
-## Edward "ted" and Pat Jones-confluence Point State Park (`moedwardtedandp`)
-
-**Story** (15 words): Edward "ted" and Pat Jones-confluence Point State Park is a forest located in Missouri, USA.
-
-**Why it matters** (28 words): The park is in Missouri, USA, where state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
-
-## Elephant Rocks State Park (`moelephantrocks`)
-
-**Story** (46 words): Elephant Rocks State Park is a geologic reserve in the Saint Francois Mountains in the U.S. state of Missouri. It features large granite boulders formed 1.4 billion years ago that resemble a train of pink circus elephants. The land was donated to the state in 1967.
-
-**Why it matters** (24 words): The park preserves a unique outcropping of Precambrian granite and includes an abandoned quarry. It is managed by the Missouri Department of Natural Resources.
 

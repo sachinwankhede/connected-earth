@@ -1,5 +1,11 @@
 # REVIEW-19.md
 
+## Buffalo Rock State Park (`ilbuffalorock`)
+
+**Story** (42 words): Buffalo Rock State Park is an Illinois state park on 298 acres in LaSalle County, Illinois, United States. Its sandstone bluffs were carved by the Illinois River, and the park features the Effigy Tumuli art exhibit with five earth art animal sculptures.
+
+**Why it matters** (35 words): The park provides a home and viewing opportunities for many animals, including three American bison, bald eagles, and white-tailed deer. Its trails and sandstone bluffs connect visitors to the natural landscape of the Illinois River.
+
 ## Cahokia Mounds State Historical Site (`ilcahokiamoundssta`)
 
 **Story** (24 words): Cahokia Mounds State Historical Site is a forest located in Illinois, USA. It is home to animals such as the whitetaileddee and the groundhog.
@@ -54,6 +60,12 @@
 
 **Why it matters** (22 words): The Department of Natural Resources closed the park from November 2008 to February 2009 due to budget cuts before it was reopened.
 
+## Lake Murphysboro State Park (`illakemurphysboro`)
+
+**Story** (40 words): Lake Murphysboro State Park is an Illinois state park in Jackson County, United States, covering 1,022 acres. The famous 2015 it do go down video was filmed in the lake, right before the dam drop to the Big Muddy River.
+
+**Why it matters** (22 words): The park is located in the United States and features a lake connected to the Big Muddy River via a dam drop.
+
 ## Lincoln's New Salem State Historic Site (`illincolnsnewsalem`)
 
 **Story** (34 words): Lincoln's New Salem State Historic Site covers 700 acres in Illinois and includes extensive woodlands. It is a reconstruction of the former village of New Salem, where Abraham Lincoln lived from 1831 to 1837.
@@ -62,31 +74,19 @@
 
 ## Lowden State Park (`illowden`)
 
-**Story** (39 words): Lowden State Park covers 207 acres in Ogle County, Illinois, United States. Founded in 1945, the park features scenic views of the Rock River beneath the bluffs and is home to The Eternal Indian, a statue by Lorado Taft.
+**Story** (42 words): Lowden State Park is an Illinois state park on 207 acres in Ogle County, Illinois, United States. It is founded on the former site of the Eagle's Nest Art Colony and is home to The Eternal Indian, a statue by Lorado Taft.
 
-**Why it matters** (26 words): The park provides a natural forest habitat featuring trees in the hollows, ravines, and lowlands near the river, along with trails winding through the natural features.
+**Why it matters** (20 words): The park features scenic views and bluffs overlooking the Rock River, offering four miles of trails through its natural features.
 
 ## Matthiessen State Park (`ilmatthiessen`)
 
-**Story** (34 words): Matthiessen State Park is a forest located in Illinois, United States. Originally an estate that hosted a private park known as Deer Park, it covers 1,938 acres and features canyons eroded by a stream.
+**Story** (38 words): Matthiessen State Park is located in Illinois, United States, near Oglesby in LaSalle County. Growing to 1,938 acres, the state park features a stream flowing from Matthiessen Lake to the Vermilion River, creating canyons, waterfalls, and rock formations.
 
-**Why it matters** (17 words): The cool and damp canyons provide an ideal habitat for many species of mosses, liverworts, and ferns.
+**Why it matters** (33 words): Mineral springs throughout the park provide salt lick spots for the large white-tail deer population. Frogs, toads, and salamanders live on the canyon floors, and cliff swallows nest in the eroded canyon walls.
 
 ## Moraine Hills State Park (`ilmorrainehills`)
 
 **Story** (35 words): Moraine Hills State Park is an Illinois state park covering 2,200 acres in McHenry County, United States. Opened to the public in October 1976, it surrounds Lake Defiance and includes land near the Fox River.
 
 **Why it matters** (18 words): The park provides a natural area in Illinois where various local species and the decomposer community are recorded.
-
-## Nauvoo State Park (`ilnauvoo`)
-
-**Story** (41 words): Nauvoo State Park is an Illinois state park on 148 acres in Hancock County, Illinois, United States near the banks of the Mississippi River. It contains a 13-acre manmade lake named Lake Horton, the Rheinberger House Museum, and Illinois’ oldest vineyard.
-
-**Why it matters** (22 words): Lake Horton is stocked with largemouth bass, channel catfish, and bluegill, while deer, skunks, opossum, and raccoon are among the native animals.
-
-## Pyramid State Recreation Area (`ilpyramid`)
-
-**Story** (48 words): Pyramid State Recreation Area is the largest state recreation area in Illinois, containing 19,701 acres in Perry County. It is almost entirely made up of land that was strip mined for coal. The park features 24 separate lakes and bodies of water, along with 16.5 miles of trails.
-
-**Why it matters** (31 words): The Audubon Society has listed the recreation area as an Important Bird Area of Illinois because of its extensive grasslands and its service as a territory for wetland birds and owls.
 

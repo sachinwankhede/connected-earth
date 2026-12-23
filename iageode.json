@@ -1,21 +1,21 @@
 {
- "story": "Geode State Park is a forest located in Iowa, USA. It covers 1,640 acres and features Lake Geode, which was built in 1950. The park is named for Iowa's state rock, the geode.",
- "matters": "The park provides a natural area along the Skunk River where animals like white-tailed deer and northern cardinals can be found.",
+ "story": "Geode State Park is located in Iowa, USA, in Henry County bordering Des Moines County. Joining the Iowa park system in 1937, the 1,640-acre park features Lake Geode, which was built in 1950. A display of geodes with crystal formations can be seen at the park office.",
+ "matters": "The park is managed by the Iowa Department of Natural Resources. Its prime attraction, Lake Geode, is well known for excellent fishing for largemouth bass, bluegill, crappie, channel catfish, bullhead, and red-eared sunfish.",
  "id": "iageode",
  "name": "Geode State Park",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 2048,
-  "candidatesTokenCount": 94,
-  "totalTokenCount": 2142,
+  "promptTokenCount": 2086,
+  "candidatesTokenCount": 133,
+  "totalTokenCount": 2219,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2048
+    "tokenCount": 2086
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-14T19:19:55+00:00"
+ "at": "2026-12-23T20:06:43+00:00"
 }

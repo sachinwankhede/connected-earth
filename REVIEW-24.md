@@ -1,5 +1,23 @@
 # REVIEW-24.md
 
+## Chicot State Park (`lachicotstateparkd`)
+
+**Story** (44 words): Chicot State Park is located near Ville Platte in South Central Louisiana. Added to the Louisiana State Park system in 1939, this wildlife reserve features rolling hills surrounding Lake Chicot. It is home to wild animals such as whitetail deer, raccoons, coyotes, and bobcats.
+
+**Why it matters** (24 words): The park includes the Louisiana State Arboretum State Preservation Area and its waters provide a habitat for largemouth bass, crappie, bluegill, and red-ear sunfish.
+
+## Fairview-Riverside State Park (`lafairviewriversid`)
+
+**Story** (37 words): Fairview-Riverside State Park is located in Louisiana, United States, 2 miles east of Madisonville. Its 99 acres are set along the banks of the Tchefuncte River. Within the park is the Otis House Museum, built in 1885.
+
+**Why it matters** (32 words): The park provides 100 campsites, a short nature trail, and a boardwalk that reveals forested wetlands along the Tchefuncte River. Visitors go to Fairview-Riverside to camp and for water sports and fishing.
+
+## Fontainebleau State Park (`lafontainebleausta`)
+
+**Story** (52 words): Fontainebleau State Park is located in St. Tammany Parish, Louisiana, on the north shore of Lake Pontchartrain. The park is 2,800 acres in size and was once the site of a sugar cane plantation and brickyard. It has a multitude of habitats for birds and is surrounded on three sides by water.
+
+**Why it matters** (27 words): The park was added to the National Register of Historic Places in 1999. The visitor center highlights the history of the land owned by Bernard de Marigny.
+
 ## Lake Bistineau State Park (`lalakebistineau`)
 
 **Story** (38 words): Lake Bistineau State Park is located in Doyline in Webster Parish, in the U.S. state of Louisiana. Opened in 1938, it is one of twenty-two state parks in Louisiana. The park offers over 10 miles of hiking trails.
@@ -71,22 +89,4 @@
 **Story** (22 words): State Capitol Park is located in Louisiana, USA. It is home to species such as white clover, virginian juniper, and southern dewberry.
 
 **Why it matters** (15 words): The park supports various living species recorded within about 1.5 km of the park location.
-
-## Tickfaw State Park (`latickfaw`)
-
-**Story** (27 words): Tickfaw State Park is located in Louisiana, United States, and opened in May 1999. It covers 1,200 acres and features four different ecosystems with trails and boardwalks.
-
-**Why it matters** (35 words): Tickfaw State Park is recognized as one of 110 sites on the Louisiana Natural Areas Registry for its outstanding natural characteristics. Its rich natural habitat provides a home for various birds, fish, reptiles and mammals.
-
-## Acushnet Cedar Swamp State Reservation (`maacushnetcedarswa`)
-
-**Story** (24 words): Acushnet Cedar Swamp State Reservation is located in Massachusetts, USA. It features species such as pitch pine, white oak, american holly, and orange balsam.
-
-**Why it matters** (18 words): Recorded species within the area include pitch pine, white oak, bittersweet, american holly, orange balsam, and cape gooseberry.
-
-## Blackstone River and Canal Heritage State Park (`mablackstonerivera`)
-
-**Story** (39 words): The Blackstone River and Canal Heritage State Park is located in Massachusetts, USA, and covers 1,000 acres. The state park recalls the role of canals in transporting goods and features trails used by the Nipmuc people of central Massachusetts.
-
-**Why it matters** (29 words): The park is the midpoint of the Blackstone River Valley National Heritage Corridor of the National Park System, in the region where the industrial revolution was born in America.
 

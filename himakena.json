@@ -1,0 +1,21 @@
+{
+ "story": "Makena State Park is a 165-acre beachside park in Makena on the island of Maui, Hawaii. Located just south of Wailea, it contains three separate beaches and a dormant volcanic cinder cone named Puʻu Ōlaʻi.",
+ "matters": "Just to the south of Makena State Park is the ʻAhihi Kinaʻu Natural Area Reserve.",
+ "id": "himakena",
+ "name": "Makena State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3017,
+  "candidatesTokenCount": 92,
+  "totalTokenCount": 3109,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3017
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T20:06:07+00:00"
+}

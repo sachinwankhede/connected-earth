@@ -1,5 +1,23 @@
 # REVIEW-58.md
 
+## Boise National Forest (`usboisenationalforest`)
+
+**Story** (37 words): Boise National Forest covers 2,203,703 acres of the U.S. state of Idaho. Created on July 1, 1908, it is managed by the U.S. Forest Service as five units. The forest features mountain ranges, streams, rivers, and lakes.
+
+**Why it matters** (19 words): Boise National Forest contains 75 percent of the known populations of Sacajawea's bitterroot, a flowering plant endemic to Idaho.
+
+## Bosque Del Apache National Wildlife Refuge (`usbosquedelapachenationa`)
+
+**Story** (26 words): Bosque Del Apache National Wildlife Refuge is located in New Mexico, USA. It is home to species such as the coyote, mule deer, and Canada goose.
+
+**Why it matters** (18 words): The refuge supports various interacting species, including coyotes that prey on Canada geese, mule deer, and American coots.
+
+## Bowdoin National Wildlife Refuge (`usbowdoinnationalwildlif`)
+
+**Story** (39 words): Bowdoin National Wildlife Refuge covers 15,551 acres in the north-central region of Montana. Seasonal floods from spring snow melt created excellent habitat for migratory and nesting waterfowl as well as raptors such as the bald eagle and peregrine falcon.
+
+**Why it matters** (32 words): Lake Bowdoin is on both the Central and Pacific Flyways used by migratory birds and was well known by locals and naturalists as having the largest numbers of migratory birds in Montana.
+
 ## Buffalo Gap National Grassland (`usbuffalogapnationalgras`)
 
 **Story** (40 words): Buffalo Gap National Grassland is located primarily in southwestern South Dakota, United States, and is the second largest National Grassland. Its characteristics include mixed prairie and chalky badlands, and it surrounds Badlands National Park and Minuteman Missile National Historic Site.
@@ -71,22 +89,4 @@
 **Story** (37 words): The Chattahoochee National Forest covers 751,069 acres in northern Georgia, stretching across the North Georgia Mountains. It was established after land was purchased in 1911 and is home to the blue glow of the Blue ghost firefly.
 
 **Why it matters** (20 words): The area is one of the select wilderness regions chosen for the future reintroduction of the critically endangered red wolf.
-
-## Chattahoochee River National Recreation Area (`uschattahoocheerivernati`)
-
-**Story** (47 words): Chattahoochee River National Recreation Area preserves a series of sites between Atlanta and Lake Sidney Lanier along the Chattahoochee River in Georgia, U.S. Established on August 15, 1978, by President Jimmy Carter, the 48-mile stretch of the river affords public recreation opportunities and access to historic sites.
-
-**Why it matters** (26 words): The Chattahoochee River is one of Georgia's premier trout streams and was designated as the Chattahoochee River Water Trail to increase access to water-based outdoor recreation.
-
-## Chautauqua National Wildlife Refuge (`uschautauquanationalwild`)
-
-**Story** (50 words): The Chautauqua National Wildlife Refuge is located on the Illinois River in Mason County northeast of Havana, Illinois. It consists of 4,388 acres of Illinois River bottomland, nearly all of it wetland. In the winter of 2005 to 06, a nesting pair of bald eagles was observed in the refuge.
-
-**Why it matters** (34 words): The federal government acquired the parcel and began to manage it for wildlife refuge and flood control purposes. Continued agricultural runoff and siltation of the Illinois River have made much of Chautauqua Lake shallower.
-
-## Chequamegon National Forest (`uschequamegonnationalfor`)
-
-**Story** (34 words): Chequamegon National Forest is a U.S. National Forest in northern Wisconsin. Established in 1933, the area comprises three units totaling 865,825 acres. The land, trees and vegetation are part of the North Woods ecoregion.
-
-**Why it matters** (30 words): The forest is part of the upper Great Lakes region and includes the Moquah Barrens Research Natural Area, along with officially designated wilderness areas of the National Wilderness Preservation System.
 

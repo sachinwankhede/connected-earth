@@ -1,14 +1,14 @@
 {
- "story": "Wells State Park is located in Massachusetts, USA, and refers to Wells State Park in Massachusetts and Michigan.",
- "matters": "The park includes records for species such as the canadagoose, whitetaileddee, and coyote.",
+ "story": "Wells State Park is located in Massachusetts, USA. It is also found in Michigan.",
+ "matters": "The park includes species occurrence records for plants and animals.",
  "id": "mawells",
  "name": "Wells State Park",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 1591,
-  "candidatesTokenCount": 57,
-  "totalTokenCount": 1648,
+  "candidatesTokenCount": 44,
+  "totalTokenCount": 1635,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -17,6 +17,6 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T17:07:17+00:00",
- "rejected": "story has 112 characters (the place check needs 120 to 620)"
+ "at": "2026-12-23T20:11:17+00:00",
+ "rejected": "story has 80 characters (the place check needs 120 to 620)"
 }

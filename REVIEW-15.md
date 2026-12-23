@@ -1,5 +1,11 @@
 # REVIEW-15.md
 
+## Makena State Park (`himakena`)
+
+**Story** (35 words): Makena State Park is a 165-acre beachside park in Makena on the island of Maui, Hawaii. Located just south of Wailea, it contains three separate beaches and a dormant volcanic cinder cone named Puʻu Ōlaʻi.
+
+**Why it matters** (15 words): Just to the south of Makena State Park is the ʻAhihi Kinaʻu Natural Area Reserve.
+
 ## Malaekahana State Recreation Area (`himalaekahana`)
 
 **Story** (25 words): Malaekahana State Recreation Area is a forest located in Hawaii, USA. It is home to species such as the Zebra Dove and the Yellow `Ilima.
@@ -8,9 +14,9 @@
 
 ## Mauna Kea State Recreation Area (`himaunakea`)
 
-**Story** (31 words): Mauna Kea State Recreation Area covers 20.5 acres at the southern base of Mauna Kea in Hawaii. The park features dry shrublands that get cold at night due to the elevation.
+**Story** (47 words): Mauna Kea State Recreation Area is a protected area located at the southern base of Mauna Kea in Hawaii, USA. Covering 20.5 acres, the park features dry shrublands that get cold at night due to the elevation. Wild pigs and sheep can be hunted in the area.
 
-**Why it matters** (10 words): Wild pigs and sheep can be hunted in the area.
+**Why it matters** (21 words): Wild pigs and sheep can be hunted in the area. The dry shrublands get cold at night due to the elevation.
 
 ## Nā Pali Coast State Park (`hinapalicoast`)
 
@@ -83,10 +89,4 @@
 **Story** (47 words): Waimea Canyon State Park encompasses 1,866 acres on the island of Kauaɢi in the United States. Also known as the Grand Canyon of the Pacific, the canyon is approximately ten miles long and up to 3,000 feet deep. It provides a wilderness area with numerous hiking trails.
 
 **Why it matters** (32 words): The canyon was formed by a deep incision of the Waimea River arising from the extreme rainfall on the island's central peak, Mount Waiɢaleɢale, which is among the wettest places on earth.
-
-## Backbone State Park (`iabackbone`)
-
-**Story** (40 words): Backbone State Park is Iowa's oldest state park, dedicated in 1920 in the USA. It measures 2,001 acres and is heavily forested, mainly in species of oak and maple, featuring a steep ridge of bedrock carved by the Maquoketa River.
-
-**Why it matters** (26 words): The park is part of the Driftless Area, remaining unglaciated during the last Ice Age with ancient dolomite formations and active springs, caves, sinkholes, and karsts.
 

@@ -1,26 +1,28 @@
 {
- "verdict": "ok",
- "problems": [],
- "reason": "The texts accurately reflect the information provided in the source text regarding the park's establishment date, size, location, and purpose.",
+ "verdict": "flag",
+ "problems": [
+  "The text states the park was established in 1959, but the source says the first property purchases occurred in 1960."
+ ],
+ "reason": "The establishment date provided in the text contradicts the specific timeline of property acquisition mentioned in the source text.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Gunpowder Falls State Park is a Maryland state park established in 1959 covering 15,088 acres in northeastern Baltimore County and western Harford County, Maryland. Its natural features range from tidal marshes to rugged interior slopes, and it comprises six non-contiguous areas.",
- "matters": "The park was established to protect the Gunpowder River and the Big and Little Gunpowder Falls, and is managed by the Maryland Department of Natural Resources.",
+ "story": "Gunpowder Falls State Park is a Maryland state park established in 1959. It covers 15,088 acres in northeastern Baltimore County and western Harford County, Maryland, featuring natural landscapes from tidal marshes to rugged interior slopes.",
+ "matters": "The park was established to protect the Gunpowder River and the Big and Little Gunpowder Falls, whose stream valleys primarily make up the park.",
  "id": "mdgunpowderfallssp",
  "name": "Gunpowder Falls State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 2337,
-  "candidatesTokenCount": 50,
-  "totalTokenCount": 2387,
+  "promptTokenCount": 2327,
+  "candidatesTokenCount": 80,
+  "totalTokenCount": 2407,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2337
+    "tokenCount": 2327
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-06T21:27:28+00:00",
- "rejected": "near-duplicate of the draft for mdgunpowderfalls"
+ "at": "2026-12-23T20:17:03+00:00",
+ "rejected": "The text states the park was established in 1959, but the source says the first property purchases occurred in 1960.; near-duplicate of the draft for mdgunpowderfalls"
 }

@@ -1,21 +1,21 @@
 {
- "story": "Sonoita Creek Natural Area is located in Arizona, USA. It is classified as lakes and wetlands.",
- "matters": "The area supports species recorded in GBIF.",
+ "story": "Sonoita Creek is a tributary stream of the Santa Cruz River located in Santa Cruz County, Arizona. It originates near the abandoned Pima mission in the high valley near Sonoita and flows westward. The waterway contains black bullhead, red shiner, mosquitofish, crayfish, American bullfrogs, largemouth bass, Gila topminnows, speckled dace, longfin dace, Sonora suckers, and desert suckers.",
+ "matters": "The stream provides water for Tumacácori and Tubac and collects in the marsh lands around San Xavier del Bac downstream, to the north.",
  "id": "azsonoitacreek",
  "name": "Sonoita Creek Natural Area",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 1393,
-  "candidatesTokenCount": 39,
-  "totalTokenCount": 1432,
+  "promptTokenCount": 2537,
+  "candidatesTokenCount": 136,
+  "totalTokenCount": 2673,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1393
+    "tokenCount": 2537
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-14T11:45:16+00:00"
+ "at": "2026-12-23T20:03:13+00:00"
 }

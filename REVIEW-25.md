@@ -1,5 +1,23 @@
 # REVIEW-25.md
 
+## Tickfaw State Park (`latickfaw`)
+
+**Story** (27 words): Tickfaw State Park is located in Louisiana, United States, and opened in May 1999. It covers 1,200 acres and features four different ecosystems with trails and boardwalks.
+
+**Why it matters** (35 words): Tickfaw State Park is recognized as one of 110 sites on the Louisiana Natural Areas Registry for its outstanding natural characteristics. Its rich natural habitat provides a home for various birds, fish, reptiles and mammals.
+
+## Acushnet Cedar Swamp State Reservation (`maacushnetcedarswa`)
+
+**Story** (24 words): Acushnet Cedar Swamp State Reservation is located in Massachusetts, USA. It features species such as pitch pine, white oak, american holly, and orange balsam.
+
+**Why it matters** (18 words): Recorded species within the area include pitch pine, white oak, bittersweet, american holly, orange balsam, and cape gooseberry.
+
+## Blackstone River and Canal Heritage State Park (`mablackstonerivera`)
+
+**Story** (39 words): The Blackstone River and Canal Heritage State Park is located in Massachusetts, USA, and covers 1,000 acres. The state park recalls the role of canals in transporting goods and features trails used by the Nipmuc people of central Massachusetts.
+
+**Why it matters** (29 words): The park is the midpoint of the Blackstone River Valley National Heritage Corridor of the National Park System, in the region where the industrial revolution was born in America.
+
 ## Blue Hills Reservation (`mabluehillsreserva`)
 
 **Story** (48 words): Blue Hills Reservation is a 7,000-acre state park located in Norfolk County, Massachusetts, United States. It sits approximately ten miles south of downtown Boston and features diverse ecology including marshes, swamps, and an Atlantic white cedar bog. Sailors named the area for the bluish hue of its mountains.
@@ -71,22 +89,4 @@
 **Story** (33 words): Middlesex Fells Reservation is a state park covering more than 2,200 acres in Massachusetts, United States. Initiated in 1891, the public recreation area surrounds multiple reservoirs and features over 100 miles of trails.
 
 **Why it matters** (32 words): The park surrounds reservoirs that are part of the water supply system for the town of Winchester and metropolitan Boston's waterworks. Fells Connector Parkways connect the park to the Mystic River Reservation.
-
-## Moore State Park (`mamoore`)
-
-**Story** (36 words): Moore State Park is a 737-acre public recreation area located in the town of Paxton, Massachusetts, United States. Features of the state park include historical building foundations, a restored sawmill, Eames Pond, waterfalls and mill chutes.
-
-**Why it matters** (33 words): In 2003, park staff working with the American Chestnut Foundation created a large plantation of experimentally bred chestnut trees as part of efforts to return blight-resistant American chestnut trees to the United States.
-
-## Mount Greylock State Reservation (`mamountgreylocksta`)
-
-**Story** (42 words): Mount Greylock State Reservation is located in Massachusetts, USA. Created in 1898, it covers some 12,000 acres and includes Mount Greylock, the highest point in the state. Black bears and many other animals live in this public recreation and nature preservation area.
-
-**Why it matters** (22 words): The park is Massachusetts' first public land created for forest preservation. It includes an 11.5-mile section of the Appalachian National Scenic Trail.
-
-## Mount Holyoke Range State Park (`mamountholyokerang`)
-
-**Story** (40 words): Mount Holyoke Range State Park is a state-owned, public recreation area in the Pioneer Valley region of Massachusetts. The state park encompasses the eastern half of the Holyoke Range. The state had been acquiring land in the area since 1940.
-
-**Why it matters** (37 words): The state park grew out of a long-standing desire by the public and the Commonwealth to protect the range, and the state made focused efforts starting in 1975 to acquire land or easements to create the park.
 

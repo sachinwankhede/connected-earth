@@ -1,5 +1,23 @@
 # REVIEW-56.md
 
+## Kickapoo Cavern State Park (`txkickapoocavern`)
+
+**Story** (37 words): Kickapoo Cavern State Park covers 6,368 acres along the Kinney and Edwards county line in Texas, United States, and opened in 1991. It features 20 known caves, including Kickapoo Cavern which is approximately .25 mile in length.
+
+**Why it matters** (22 words): Various uncommon species of reptiles and amphibians live in the park, including the Barking frog, Mottled Rock Rattlesnake, and Texas alligator lizard.
+
+## Lake Mineral Wells State Park & Trailway (`txlakemineralwells`)
+
+**Story** (28 words): Lake Mineral Wells State Park & Trailway is a state park located in Mineral Wells, Parker County, Texas, United States. It opened in 1981 and covers 3,282.5 acres.
+
+**Why it matters** (20 words): It is the only state park in Texas which protects part of the Western Cross Timbers and Mineral Wells Trailway.
+
+## Lake Somerville Trailway State Park (`txlakesomervilletr`)
+
+**Story** (27 words): Lake Somerville Trailway State Park is located in Texas, USA. It is home to many species such as the American beauty-berry, Yaupon, Purple Passionflower, and White-tailed deer.
+
+**Why it matters** (21 words): The park supports various animals and plants that interact within the region, including the Northern Cardinal, Raccoon, and Black Rat Snake.
+
 ## Monahans Sandhills State Park (`txmonahanssandhill`)
 
 **Story** (49 words): Monahans Sandhills State Park is a 3,840-acre state park located in the southern Llano Estacado in Ward County and Winkler County, Texas, United States. Opened in 1957, the park features sand dunes up to 70 feet high. Animals such as the American badger and coyote are relatively common here.
@@ -71,22 +89,4 @@
 **Story** (29 words): Agassiz National Wildlife Refuge is located in northwest Minnesota and covers 249 km2. Established in 1937, it is home to packs of wolves, moose, waterfowl, and many other animals.
 
 **Why it matters** (15 words): The refuge was established primarily for waterfowl production and maintenance in the aspen parkland region.
-
-## Agate Fossil Beds National Monument (`usagatefossilbedsnationa`)
-
-**Story** (35 words): Agate Fossil Beds National Monument is a U.S. National Monument near Harrison, Nebraska, featuring a valley of the Niobrara River. Authorized on June 5, 1965, and established on June 14, 1997, it preserves grass-covered plains.
-
-**Why it matters** (20 words): The site is best known for a large number of well-preserved Miocene fossils found on Carnegie Hill and University Hill.
-
-## Alligator River National Wildlife Refuge (`usalligatorrivernational`)
-
-**Story** (39 words): The Alligator River National Wildlife Refuge is a 152,000-acre National Wildlife Refuge located in eastern North Carolina along the Atlantic Coast. It was established on March 14, 1984. The refuge attracts visitors worldwide for its red wolf howling programs.
-
-**Why it matters** (27 words): Refuge objectives are to protect and preserve unique wetland habitat types and associated wildlife species, including endangered species such as red wolves, red-cockaded woodpeckers and American alligators.
-
-## Apache National Forest (`usapachenationalforest`)
-
-**Story** (33 words): Apache National Forest was established by the U.S. Forest Service in Arizona and New Mexico on July 1, 1908. It includes four wilderness areas that are part of the National Wilderness Preservation System.
-
-**Why it matters** (17 words): In 1974 the entire forest was administratively combined with Sitgreaves National Forest to create Apache-Sitgreaves National Forests.
 

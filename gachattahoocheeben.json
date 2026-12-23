@@ -1,21 +1,21 @@
 {
- "story": "Chattahoochee Bend State Park is located in Coweta County, Georgia, and covers 2,910 acres of forest along a bend in the Chattahoochee River. It is one of the state's largest state parks and opened to the public on July 1, 2011.",
- "matters": "The park provides a natural habitat for wildlife including black bears, white-tailed deer, and various bird species across its forest ecosystem in Georgia, USA.",
+ "story": "Chattahoochee Bend State Park is located in Coweta County, Georgia. Covering 2,910 acres, it is one of the state's largest state parks and was named for its location along a bend in the Chattahoochee River.",
+ "matters": "The park includes seven miles of property along the Chattahoochee River and offers facilities and activities such as hiking trails, biking trails, and paddling.",
  "id": "gachattahoocheeben",
  "name": "Chattahoochee Bend State Park",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 1886,
-  "candidatesTokenCount": 106,
-  "totalTokenCount": 1992,
+  "promptTokenCount": 1924,
+  "candidatesTokenCount": 100,
+  "totalTokenCount": 2024,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1886
+    "tokenCount": 1924
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-14T12:18:28+00:00"
+ "at": "2026-12-23T20:04:24+00:00"
 }

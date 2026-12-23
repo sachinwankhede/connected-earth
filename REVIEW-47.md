@@ -1,5 +1,23 @@
 # REVIEW-47.md
 
+## Sterling Forest State Park (`nysterlingforest`)
+
+**Story** (31 words): Sterling Forest State Park covers 22,180 acres in the Ramapo Mountains in Orange County, New York. Established in 1998, the state park features lakes, reservoirs, and an eastern hardwood forest habitat.
+
+**Why it matters** (25 words): The park's forest habitat is important for the survival of several species, including timber rattlesnakes, black bear, fox, raptors, songbirds, and rare invertebrates and plants.
+
+## Wellesley Island State Park (`nywellesleyisland`)
+
+**Story** (36 words): Wellesley Island State Park is a state park located on Wellesley Island in the St. Lawrence River in New York, USA. It covers 2,636 acres and has the largest camping complex in the Thousand Islands region.
+
+**Why it matters** (25 words): The park includes the Minna Anthony Common Nature Center and features hiking trails that overlook Eel Bay, providing a home for diverse plants and animals.
+
+## Alum Creek State Park (`ohalumcreek`)
+
+**Story** (44 words): Alum Creek State Park is an Ohio state park in Delaware County, Ohio, in the United States. Alum Creek Lake was constructed from 1970 to 1974. The park is home to many species of plants and animals that cannot live on the surrounding farmland.
+
+**Why it matters** (22 words): The park provides a habitat for white-tail deer, groundhogs, fox squirrels, and rabbits. It is surrounded by farmlands and new housing developments.
+
 ## Burr Oak State Park (`ohburroak`)
 
 **Story** (42 words): Burr Oak State Park is a public recreation area in Ohio, USA, dedicated in 1952. The park covers 2,593 acres and is centered at Burr Oak Lake, which has an area of 664 acres. It is named for the burr oak tree.
@@ -71,22 +89,4 @@
 **Story** (41 words): Rocky Fork State Park is a public recreation area located in Highland County, Ohio, United States. Its central feature is 2,080-acre Rocky Fork Lake and its 31 miles of shoreline. The lake was added to the state park system in 1950.
 
 **Why it matters** (25 words): Two significant archaeological sites dating from the Hopewellian period are located in the park, the Rocky Fork Park Group and the Rocky Fork Park Site.
-
-## Salt Fork State Park (`ohsaltfork`)
-
-**Story** (51 words): Salt Fork State Park is the largest state park in Ohio, USA, encompassing 17,229 acres of land and 2,952 acres of water. Located six miles north of Lore City in Guernsey County, the public recreation area features the Kennedy Stone House, which is listed on the National Register of Historic Places.
-
-**Why it matters** (28 words): The park is managed by the Ohio Department of Natural Resources Division of Parks and Watercraft. It provides a nature center, trails, fishing, and habitats for local wildlife.
-
-## Shawnee State Park (`ohshawnee`)
-
-**Story** (27 words): Shawnee State Park is a state park located in Ohio, USA. It is home to many species including the white-tailed deer, eastern gray squirrel, and American robin.
-
-**Why it matters** (23 words): The park provides habitat for numerous recorded species that interact within the ecosystem, such as white-tailed deer eating red maple and eastern hemlock.
-
-## Stonelick State Park (`ohstonelick`)
-
-**Story** (42 words): Stonelick State Park is located in Wayne Township, Clermont County, Ohio, United States. The state park covers 1,058 acres of land and 200 acres of water. The land for the park was acquired in 1948, and a dam was completed in 1950.
-
-**Why it matters** (24 words): The lake was dredged in the 1990s to restore the contamination levels of the lake to those that are safe for wildlife and swimming.
 

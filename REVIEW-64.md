@@ -1,5 +1,23 @@
 # REVIEW-64.md
 
+## Montezuma Castle National Monument (`usmontezumacastlenationa`)
+
+**Story** (37 words): Montezuma Castle National Monument protects a well-preserved cliff dwelling located in Camp Verde, Arizona. Constructed as early as 1125 AD by the Southern Sinagua people, the five-story structure sits up a limestone cliff and features stone-and-mortar masonry.
+
+**Why it matters** (32 words): The national monument encloses 860 acres near the geographic center of Arizona. It preserves important archaeological structures and houses a museum about the Native American communities with cultural connections to the site.
+
+## Montezuma National Wildlife Refuge (`usmontezumanationalwildl`)
+
+**Story** (55 words): Montezuma National Wildlife Refuge is located in the United States, operated by the United States Fish and Wildlife Service, and encompasses part of the Montezuma Swamp at the north end of Cayuga Lake. Opened in 1938, the 10,004-acre preserve is composed of swamps, pools, and channels and serves as a stopping point for migratory birds.
+
+**Why it matters** (37 words): It is the largest contiguous wetland complex in the northeastern United States and comprises a portion of the larger Montezuma Wetlands Complex, playing a crucial role in offering essential migration and nesting grounds for various bird species.
+
+## Moosehorn National Wildlife Refuge (`usmoosehornnationalwildl`)
+
+**Story** (47 words): Moosehorn National Wildlife Refuge is located in Maine, USA. The Baring Division covers 20,016 acres and the Edmunds Division covers 8,735 acres. The refuge provides important feeding and nesting habitat for many bird species, including waterfowl, wading birds, shorebirds, upland game birds, songbirds, and birds of prey.
+
+**Why it matters** (30 words): The refuge manages the land to protect trust resources, which include migratory birds, endangered species, and wetlands. It is one of the northernmost National Wildlife Refuges in the Atlantic Flyway.
+
 ## Natural Bridges National Monument (`usnaturalbridgesnational`)
 
 **Story** (40 words): Natural Bridges National Monument is located in southeast Utah, at the junction of White Canyon and Armstrong Canyon. It features three natural bridges named Kachina, Owachomo, and Sipapu, which were formed through erosion by water flowing in the stream bed.
@@ -71,22 +89,4 @@
 **Story** (36 words): Pictured Rocks National Lakeshore is located in the Upper Peninsula of Michigan, United States, extending along Lake Superior. Designated in 1966, it was America's first national lakeshore and features colorful sandstone cliffs, waterfalls, and sand dunes.
 
 **Why it matters** (27 words): The U.S. Congress authorized the lakeshore to preserve a significant portion of the diminishing United States shoreline and its related geographic and scientific features for the public.
-
-## Piedmont National Wildlife Refuge (`uspiedmontnationalwildli`)
-
-**Story** (43 words): Piedmont National Wildlife Refuge is a 35,000-acre National Wildlife Refuge established in 1939 and located in central Georgia, USA. It consists primarily of metamorphic rocks and is an upland forest dominated by loblolly pine on the ridges with hardwoods along the creek bottoms.
-
-**Why it matters** (39 words): The Refuge currently has 50 active family groups of the red-cockaded woodpecker, an endangered native bird of the southern US. The diversity of habitats also provides a haven for over 200 species of birds and 50 species of mammals.
-
-## Plumas National Forest (`usplumasnationalforest`)
-
-**Story** (53 words): Plumas National Forest is a United States national forest located in northern California at the northern terminus of the Sierra Nevada mountain range. It was named after its primary watershed, the Rio de las Plumas, or Feather River, and was established on March 4, 1907. Part of the natural area is old-growth forest.
-
-**Why it matters** (25 words): Part of the natural area is recognized by the Old-Growth Forest Network, containing mixed conifer forests of various pine, fir, cedar, and other tree types.
-
-## Pocosin Lakes National Wildlife Refuge (`uspocosinlakesnationalwi`)
-
-**Story** (48 words): Pocosin Lakes National Wildlife Refuge is located in North Carolina, USA, and covers 110,106 acres. Established in 1990, it is named for the pocosin peat wetlands that make up the majority of the protected habitat. It is home to more than 200 species of birds and indigenous animals.
-
-**Why it matters** (36 words): The refuge is located along the Atlantic Flyway and was the site chosen for the reintroduction of the endangered red wolf in 1987. Research here has also found that restoring water levels helps peatlands store carbon.
 

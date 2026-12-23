@@ -1,5 +1,5 @@
 {
- "story": "Pine Mountain State Resort Park is located in southeastern Kentucky, United States, on part of the Pine Mountain ridge in the Appalachians. Opened in 1924, it is Kentucky's first state park.",
+ "story": "Pine Mountain State Resort Park is located in Bell County, southeastern Kentucky, United States, on the Pine Mountain ridge in the Appalachians. Opened in 1924, it is Kentucky's first state park.",
  "matters": "A portion of the park is legally dedicated as a nature preserve by the Office of Kentucky Nature Preserves.",
  "id": "kypinemountainstat",
  "name": "Pine Mountain State Resort Park",
@@ -7,8 +7,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 1678,
-  "candidatesTokenCount": 74,
-  "totalTokenCount": 1752,
+  "candidatesTokenCount": 75,
+  "totalTokenCount": 1753,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -17,5 +17,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-04T14:17:34+00:00"
+ "at": "2026-12-23T20:08:41+00:00"
 }

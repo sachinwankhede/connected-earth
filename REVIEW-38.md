@@ -1,5 +1,23 @@
 # REVIEW-38.md
 
+## Carvers Creek State Park (`nccarverscreek`)
+
+**Story** (45 words): Carvers Creek State Park is a North Carolina state park covering 4,530 acres in the Sandhills region of the United States. Located north of Fayetteville in Cumberland County, it covers lands around Carvers Creek and is divided into Long Valley Farm and the Sandhills Property.
+
+**Why it matters** (21 words): The park covers lands around Carvers Creek, which is a tributary of the Cape Fear River, and it borders Fort Bragg.
+
+## Chimney Rock State Park (`ncchimneyrock`)
+
+**Story** (42 words): Chimney Rock State Park is a North Carolina state park located in Chimney Rock, Rutherford County, North Carolina in the United States. The park covers 8,014 acres and features a 315-foot gneiss monolith named Chimney Rock, a 404-foot waterfall, and hiking trails.
+
+**Why it matters** (27 words): The area provides habitat for rare flowers, diverse forest communities, endangered bats and salamanders, unique cave-dwelling invertebrates, and birds such as peregrine falcons and migratory neotropical species.
+
+## Crowders Mountain State Park (`nccrowdersmountain`)
+
+**Story** (41 words): Crowders Mountain State Park is a 5,217-acre North Carolina state park in Gaston County. It includes the peaks of Crowder's Mountain and The Pinnacle, which are protected due to significant natural communities, plants and animals, intrinsic beauty, and unique recreational opportunities.
+
+**Why it matters** (24 words): In the year 2000, additional land officially connected the park with Kings Mountain State Park and Kings Mountain National Military Park in South Carolina.
+
 ## Dismal Swamp State Park (`ncdismalswamp`)
 
 **Story** (46 words): Dismal Swamp State Park is a North Carolina state park located in Camden County, North Carolina, on the North Carolina/Virginia border. Created in 1974 and opened in 2008, it covers 14,432 acres of protected land. Blackberry and blueberry patches line the trails, attracting American black bears.
@@ -71,22 +89,4 @@
 **Story** (51 words): Mount Mitchell State Park is a 4,789-acre North Carolina state park established in 1915 in the United States. It includes the peak of Mount Mitchell, which is the highest peak east of the Mississippi River. The park also encompasses several other peaks that top out at over 6,000 feet in elevation.
 
 **Why it matters** (38 words): Lower Creek flows across the main trail and is one of the highest elevation perennial streams in the Appalachians. The park is home to various animal and plant species such as the American red squirrel and Red Spruce.
-
-## Pettigrew State Park (`ncpettigrew`)
-
-**Story** (44 words): Pettigrew State Park is a North Carolina State Park in Tyrrell and Washington counties, United States. Covering 5,951 acres around Lake Phelps and the Scuppernong River, it surrounds one of the oldest lakes in the eastern United States and features an abundance of wildlife.
-
-**Why it matters** (34 words): Lake Phelps is a primary wintering location for several types of waterfowl, including Canada geese and Tundra swans. The park also shelters woodland creatures commonly found along the east coast of the United States.
-
-## Raven Rock State Park (`ncravenrock`)
-
-**Story** (44 words): Raven Rock State Park is a North Carolina state park located in the United States along the banks of the Cape Fear River. It features an immense crystalline structure called Raven Rock that rises to 150 feet and stretches for more than a mile.
-
-**Why it matters** (35 words): The underlying rocks of the area were formed more than 400 million years ago by intense heat and pressure, and the park sits along the fall line where foothills give way to the coastal plain.
-
-## South Mountains State Park (`ncsouthmountains`)
-
-**Story** (35 words): South Mountains State Park covers 20,949 acres in North Carolina, United States, near Connellys Springs. It includes part of the South Mountains, which are the highest peaks in the foothills of the Blue Ridge Mountains.
-
-**Why it matters** (27 words): The steep, rugged mountains encompass 100,000 acres in Burke, Cleveland and Rutherford counties. Water winding through the park to the Catawba River cuts deep into the terrain.
 

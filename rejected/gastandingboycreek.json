@@ -1,22 +1,22 @@
 {
- "story": "Standing Boy Creek State Park is located in Georgia, USA.",
- "matters": "It is home to species such as slendervervain, catbrier, and northerncardin.",
+ "story": "Standing Boy Creek State Park is located in the U.S. state of Georgia. Standing Boy Creek is a stream that serves as a tributary to the Chattahoochee River. The name is the English translation of an old Native American name.",
+ "matters": "The area supports various recorded species including the Northern Cardinal, White-tailed deer, and Raccoon. These species interact within the local ecosystem, such as Raccoons preying on or eating Northern Cardinals and White-tailed deer.",
  "id": "gastandingboycreek",
  "name": "Standing Boy Creek State Park",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 1274,
-  "candidatesTokenCount": 42,
-  "totalTokenCount": 1316,
+  "promptTokenCount": 3177,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 3283,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1274
+    "tokenCount": 3177
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T18:20:23+00:00",
- "rejected": "story has 57 characters (the place check needs 120 to 620)"
+ "at": "2026-12-23T20:05:29+00:00",
+ "rejected": "names not in the research text: Cardinals, Raccoons"
 }

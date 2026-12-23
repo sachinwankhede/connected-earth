@@ -1,0 +1,26 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the park's establishment date, size, location, and natural features.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Gunpowder Falls State Park is a Maryland state park established in 1959, covering 15,088 acres across northeastern Baltimore County and western Harford County, Maryland. Its natural features range from tidal marshes to rugged interior slopes along stream valleys.",
+ "matters": "The park was established to protect the Gunpowder River and the Big and Little Gunpowder Falls, sheltering natural features that span tidal marshes to rugged interior slopes.",
+ "id": "mdgunpowderfalls",
+ "name": "Gunpowder Falls State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2119,
+  "candidatesTokenCount": 51,
+  "totalTokenCount": 2170,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2119
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T21:27:12+00:00",
+ "rejected": "near-duplicate of the draft for mdgunpowderfallssp"
+}

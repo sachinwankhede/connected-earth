@@ -1,5 +1,23 @@
 # REVIEW-43.md
 
+## Voorhees State Park (`njvoorhees`)
+
+**Story** (43 words): Voorhees State Park is located in Lebanon Township in the U.S. state of New Jersey and covers 1,400 acres. It began in 1929 when a former governor donated his farm, and it later served as a Civilian Conservation Corps camp in the 1930s.
+
+**Why it matters** (24 words): The state park offers views of Spruce Run Reservoir and Round Valley Reservoir and features the Paul Robinson Observatory, which provides public sky-watch programs.
+
+## Washington Crossing State Park (`njwashingtoncrossi`)
+
+**Story** (35 words): Washington Crossing State Park covers 3,575 acres in New Jersey, USA. Its natural area consists of 140 acres of mixed hardwood forests and fields that offer locations for hiking, picnics, nature walks and cross-country skiing.
+
+**Why it matters** (20 words): The park area, together with Washington Crossing Historic Park on the Pennsylvania side, comprise the Washington's Crossing National Historic Landmark.
+
+## Wawayanda State Park (`njwawayanda`)
+
+**Story** (36 words): Wawayanda State Park is a 34,350-acre state park located in northern New Jersey. It features 60 miles of hiking trails, including a 20 miles stretch of the Appalachian Trail, and includes Wawayanda Mountain and Wawayanda Lake.
+
+**Why it matters** (25 words): The park is part of the Northeastern coastal forests ecoregion and is home to the red-shouldered hawk, the barred owl and the great blue heron.
+
 ## Bluewater Lake State Park (`nmbluewaterlake`)
 
 **Story** (42 words): Bluewater Lake State Park is located in Prewitt, New Mexico, United States, in the Zuni Mountains. The state park encompasses approximately 3,000 acres, and the lake has a surface area of approximately 1,200 acres. It is popular for fishing and bird watching.
@@ -71,22 +89,4 @@
 **Story** (45 words): Lincoln National Forest is located in southern New Mexico, covering 1.1 million acres. Established in 1902 as the Lincoln Forest Reserve, it contains three major mountain ranges: Sacramento, Guadalupe, and Capitan. The area includes environments ranging from desert to heavily forested mountains and sub-alpine grasslands.
 
 **Why it matters** (32 words): The lands of the Lincoln National Forest contribute clean air, water, and soil to the environment. They include important local timber resources, protected wilderness areas, and popular recreation and winter sports areas.
-
-## Living Desert State Park (`nmlivingdesert`)
-
-**Story** (25 words): Living Desert State Park is located in New Mexico, USA. It is home to various species such as the vine-cactus, cowtongue cactus, and white-tailed deer.
-
-**Why it matters** (18 words): The park shelters diverse species including the turkey vulture and bobcat, forming a local ecosystem within New Mexico.
-
-## Navajo Lake State Park (`nmnavajolake`)
-
-**Story** (45 words): Navajo Lake State Park is located in northwestern New Mexico, USA, in San Juan County and Rio Arriba County. The park includes portions of a 15,600-acre reservoir that is over 25 miles long and was formed by the completion of the Navajo Dam in 1962.
-
-**Why it matters** (29 words): The park is part of the Colorado River Storage Project, which manages the upper reaches of the San Juan River and stores and releases water used locally for irrigation.
-
-## Percha Dam State Park (`nmperchadam`)
-
-**Story** (44 words): Percha Dam State Park is a state park of New Mexico, United States, encompassing 80 acres on the Rio Grande south of Truth or Consequences. The dam raises the elevation of the Rio Grande slightly to allow irrigation of the chile pepper crop downstream.
-
-**Why it matters** (19 words): The park is popular for fishing, rafting, kayaking, and bird watching, especially during the spring and autumn migration seasons.
 

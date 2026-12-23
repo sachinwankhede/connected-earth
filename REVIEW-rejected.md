@@ -30,11 +30,11 @@ Story: Chino Hills State Park spans 14,102 acres in California, in the United St
 
 Why: The park is a critical link in the Chino-Puente Hills wildlife corridor. It serves as a major botanical habitat reserve and a vital refuge for resident and migrating wildlife.
 
-## Red Rock Canyon State Park (`caredrockcanyon`) - matters has 74 characters (the place check needs 80 to 520)
+## Red Rock Canyon State Park (`caredrockcanyon`) - names not in the research text: States, United
 
-Story: Red Rock Canyon State Park is located in Kern County, California, USA. It is one of the places known as Red Rock Canyon.
+Story: Red Rock Canyon State Park is located in California, United States, in Kern County, California. It features Red Rock Canyon State Park (California).
 
-Why: The park is listed among parks named Red Rock Canyon in the United States.
+Why: The park is listed among various locations sharing the name Red Rock Canyon across multiple regions.
 
 ## Sleeping Giant State Park (`ctsleepinggiant`) - names not in the research text: States, United
 
@@ -78,17 +78,23 @@ Story: Honeymoon Island State Park is a Florida state park protecting most of Ho
 
 Why: Honeymoon Island supports a healthy gopher tortoise population, one of Florida's most concentrated osprey nesting colonies, and nesting loggerhead sea turtles. It is a wintering and stopover site of state and federal importance for migratory shorebirds.
 
+## Little Ocmulgee State Park (`galittleocmulgee`) - numbers not in the research text: 1360
+
+Story: Little Ocmulgee State Park is a Georgia state park located in USA, north of McRae-Helena on the Little Ocmulgee River. It is a 1360-acre state park built around the natural diversion of the river into a lake.
+
+Why: The park includes the Oak Ridge Trail, allowing visitors to see native wildlife and plants.
+
 ## Panola Mountain State Park (`gapanolamountain`) - names not in the research text: States, United
 
 Story: Panola Mountain is a 100-acre granite monadnock located in Rockdale County, Georgia, in the United States. Its peak rises 260 feet above the South River and reaches 946 feet above sea level.
 
 Why: Due to its delicate ecological features, Panola Mountain was designated a National Natural Landmark on December 16, 1980.
 
-## Standing Boy Creek State Park (`gastandingboycreek`) - story has 57 characters (the place check needs 120 to 620)
+## Standing Boy Creek State Park (`gastandingboycreek`) - names not in the research text: Cardinals, Raccoons
 
-Story: Standing Boy Creek State Park is located in Georgia, USA.
+Story: Standing Boy Creek State Park is located in the U.S. state of Georgia. Standing Boy Creek is a stream that serves as a tributary to the Chattahoochee River. The name is the English translation of an old Native American name.
 
-Why: It is home to species such as slendervervain, catbrier, and northerncardin.
+Why: The area supports various recorded species including the Northern Cardinal, White-tailed deer, and Raccoon. These species interact within the local ecosystem, such as Raccoons preying on or eating Northern Cardinals and White-tailed deer.
 
 ## Watson Mill Bridge State Park (`gawatsonmillbridge`) - matters has 44 words (limit 40)
 
@@ -102,11 +108,11 @@ Story: Akaka Falls State Park is on Hawai'i Island in the U.S. state of Hawaii. 
 
 Why: The park is home to the oopu alamo o, an endemic Hawaiian species of goby fish that climbs the wet rocks near the waterfall to spawn in the stream.
 
-## Ha'ena State Park (`hihaena`) - names not in the research text: Kaua'i
+## Ha'ena State Park (`hihaena`) - matters has 42 words (limit 40)
 
-Story: Ha'ena State Park is a state park on the north shore of the Hawaiian island of Kaua'i. Covering 230 acres, it is often called the end of the road and provides access to beaches, trails, and ancient Hawaiian sites including sea caves estimated to be more than 4,000 years old.
+Story: Ha'ena State Park is a state park on the north shore of the Hawaiian island of Kaua'i. Covering 230 acres, it is often called the end of the road and marks the endpoint of the Kuhio Highway. The area provides access to beaches, trails, and ancient Hawaiian sites including sea caves estimated to be more than 4,000 years old.
 
-Why: The park provides the Kalalau Trail trailhead, which is the only land access to Nā Pali Coast State Park. It also features archaeological sites associated with the hula, including a heiau dedicated to Laka.
+Why: The park provides the Kalalau Trail trailhead, which is an 11-mile footpath that serves as the only land access to Nā Pali Coast State Park. It is also a destination management example for state parks that are environmentally, culturally, or historically unique.
 
 ## Makena State Park (`himakena`) - matters has 58 characters (the place check needs 80 to 520)
 
@@ -144,11 +150,11 @@ Story: Edward R. Madigan State Fish and Wildlife Area is a 974-acre conservation
 
 Why: The conservation area contains groves of white oak and hickory typical of central Illinois, and its bottomlands hold one of the state's largest American sycamore trees.
 
-## Fox Ridge State Park (`ilfoxridge`) - matters has 49 characters (the place check needs 80 to 520)
+## Fox Ridge State Park (`ilfoxridge`) - matters has 37 characters (the place check needs 80 to 520)
 
 Story: Fox Ridge State Park is an Illinois state park on 2,064 acres in Coles County, Illinois, United States. The State of Illinois took over ownership of the park sometime in the 1930s.
 
-Why: Fox Ridge State Park is located in Illinois, USA.
+Why: The park is located in Illinois, USA.
 
 ## Illini State Park (`ilillini`) - matters has 37 characters (the place check needs 80 to 520)
 
@@ -216,11 +222,11 @@ Story: Fontainebleau State Park is located in St. Tammany Parish, Louisiana, on 
 
 Why: The park has a multitude of habitats for birds.
 
-## Wells State Park (`mawells`) - story has 112 characters (the place check needs 120 to 620)
+## Wells State Park (`mawells`) - story has 80 characters (the place check needs 120 to 620)
 
-Story: Wells State Park is located in Massachusetts, USA, and refers to Wells State Park in Massachusetts and Michigan.
+Story: Wells State Park is located in Massachusetts, USA. It is also found in Michigan.
 
-Why: The park includes records for species such as the canadagoose, whitetaileddee, and coyote.
+Why: The park includes species occurrence records for plants and animals.
 
 ## Greenbrier Sp (`mdgreenbriersp`) - story has 108 characters (the place check needs 120 to 620)
 

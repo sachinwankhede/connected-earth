@@ -1,5 +1,17 @@
 # REVIEW-22.md
 
+## Kaw River State Park (`kskawriver`)
+
+**Story** (31 words): Kaw River State Park is a state park in Topeka, Kansas, USA, covering 76 acres. The property was donated to the state in 2005 and officially opened on September 4, 2010.
+
+**Why it matters** (21 words): The park is the only urban type state park in Kansas and lies adjacent to the Kansas River and MacLennan Park.
+
+## Meade State Park (`ksmeade`)
+
+**Story** (44 words): Meade State Park is a state park located southwest of the city of Meade in Meade County, Kansas, United States. The park features an 80-acre lake that contains bluegill, channel cat, and largemouth bass, alongside a 440-acre campsite and wildlife area with hiking trails.
+
+**Why it matters** (24 words): The lake allows year-round fishing, and the wildlife area provides a habitat for various recorded species including the mourning dove, deermouse, and American robin.
+
 ## Perry State Park (`ksperry`)
 
 **Story** (35 words): Perry State Park is a state park located in Jefferson County, near Ozawkie, Kansas, United States. Authorized by the state legislature in 1967, it features camping, a beach, hiking, and a fishing and boating area.
@@ -60,6 +72,12 @@
 
 **Why it matters** (39 words): The park is contained entirely within the Daniel Boone National Forest, and the forest in the park is a dedicated State Nature Preserve. The section of the Cumberland River that includes the falls was designated a Kentucky Wild River.
 
+## Dale Hollow Lake State Park (`kydalehollowlakest`)
+
+**Story** (38 words): Dale Hollow Lake State Park is located in Kentucky, USA, on the Frogue Peninsula on the northern shore of Dale Hollow Reservoir in Clinton and Cumberland counties. The park comprises 3,400 acres, and the lake comprises 27,600 acres.
+
+**Why it matters** (22 words): The park is located in Kentucky, USA, and features a lake comprising 27,600 acres on the northern shore of Dale Hollow Reservoir.
+
 ## Greenbo Lake State Resort Park (`kygreenbolakestate`)
 
 **Story** (41 words): Greenbo Lake State Resort Park is located in Kentucky, USA, in the northeastern part of the commonwealth. It is centered on the 300-acre Greenbo Lake and features a lodge, a campground, and over 25 miles of hiking, biking and horseback trails.
@@ -71,22 +89,4 @@
 **Story** (29 words): Green River Lake State Park is located in Taylor County, Kentucky, four miles south of Campbellsville. Opened in 1969, the park encompasses 1,331 acres and features Green River Lake.
 
 **Why it matters** (23 words): The park provides a public recreation area with a major lake feature that is populated with bass, bluegill, catfish, crappie, walleye, and muskie.
-
-## Jenny Wiley State Resort Park (`kyjennywileystater`)
-
-**Story** (42 words): Jenny Wiley State Resort Park covers 2,871 acres in Kentucky, USA, with Dewey Lake as its centerpiece. Founded on January 1, 1954, it was named for Virginia Jenny Wiley, a pioneer woman and captivity survivor. The area features a moist Appalachian environment.
-
-**Why it matters** (30 words): The park lies in the Levisa Fork river area and the Big Sandy Valley. Fishing is very popular at Dewey Lake, which held the Kentucky record for largest tiger muskie.
-
-## John James Audubon State Park (`kyjohnjamesaudubon`)
-
-**Story** (36 words): John James Audubon State Park is located in Henderson, Kentucky, just south of the Ohio River. Spanning approximately 700 acres, it consists primarily of hilly forests with old-growth trees and a museum displaying original Audubon art.
-
-**Why it matters** (31 words): Most of the park has been dedicated as a state nature preserve by the Office of Kentucky Nature Preserves. It shelters native plants and animals and provides programs focused on conservation.
-
-## Kentucky Dam Village State Resort Park (`kykentuckydamvilla`)
-
-**Story** (41 words): Kentucky Dam Village State Resort Park is a public recreation area located on the northern shore of Kentucky Lake in Marshall County, Kentucky, United States. The state park features a convention center, 18-hole golf course, and lighted runway for light aircraft.
-
-**Why it matters** (22 words): The park provides a public recreation area featuring a convention center, an 18-hole golf course, and a lighted runway for light aircraft.
 

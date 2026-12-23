@@ -1,5 +1,17 @@
 # REVIEW-20.md
 
+## Nauvoo State Park (`ilnauvoo`)
+
+**Story** (41 words): Nauvoo State Park is an Illinois state park on 148 acres in Hancock County, Illinois, United States near the banks of the Mississippi River. It contains a 13-acre manmade lake named Lake Horton, the Rheinberger House Museum, and Illinois’ oldest vineyard.
+
+**Why it matters** (22 words): Lake Horton is stocked with largemouth bass, channel catfish, and bluegill, while deer, skunks, opossum, and raccoon are among the native animals.
+
+## Pyramid State Recreation Area (`ilpyramid`)
+
+**Story** (48 words): Pyramid State Recreation Area is the largest state recreation area in Illinois, containing 19,701 acres in Perry County. It is almost entirely made up of land that was strip mined for coal. The park features 24 separate lakes and bodies of water, along with 16.5 miles of trails.
+
+**Why it matters** (31 words): The Audubon Society has listed the recreation area as an Important Bird Area of Illinois because of its extensive grasslands and its service as a territory for wetland birds and owls.
+
 ## Rock Cut State Park (`ilrockcut`)
 
 **Story** (46 words): Rock Cut State Park is a state park of the U.S. state of Illinois located in Winnebago County. It covers 3,254 acres and envelops Pierce Lake and Olson Lake. Wildlife and plants grow abundantly due to the plentiful supply of water and moisture throughout the park.
@@ -77,16 +89,4 @@
 **Story** (41 words): Ouabache State Park is located in Indiana, USA, near Bluffton, Indiana. The Wabash River runs through the park. It was originally the Wells County State Forest and Game Preserve formed in the early 1930s before becoming a state park in 1983.
 
 **Why it matters** (29 words): The park was known as the Greatest Wildlife Laboratory in the U.S. because it was once the greatest producer of chicks of pheasants and quails in the United States.
-
-## Pokagon State Park (`inpokagon`)
-
-**Story** (36 words): Pokagon State Park is an Indiana state park located in the northeastern part of the state. Created in 1925, the 1,260-acre park features rolling terrain created by the Wisconsin Glacier, wetlands, and the Potawatomi Nature Preserve.
-
-**Why it matters** (24 words): The park shelters various wildlife including beavers, coyotes, foxes, amphibians, reptiles, and numerous bird species. It is bordered by Lake James and Snow Lake.
-
-## Potato Creek State Park (`inpotatocreek`)
-
-**Story** (37 words): Potato Creek State Park is located in the north-central part of Indiana, USA. The park includes Worster Lake, old fields, mature woodlands, restored prairies, and diverse restored wetlands. Native resident birds and migratory birds visit the area.
-
-**Why it matters** (22 words): In 2006, the area was internationally designated as an important bird area because of the migratory and native resident birds it supports.
 

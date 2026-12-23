@@ -1,5 +1,23 @@
 # REVIEW-57.md
 
+## Agate Fossil Beds National Monument (`usagatefossilbedsnationa`)
+
+**Story** (35 words): Agate Fossil Beds National Monument is a U.S. National Monument near Harrison, Nebraska, featuring a valley of the Niobrara River. Authorized on June 5, 1965, and established on June 14, 1997, it preserves grass-covered plains.
+
+**Why it matters** (20 words): The site is best known for a large number of well-preserved Miocene fossils found on Carnegie Hill and University Hill.
+
+## Alligator River National Wildlife Refuge (`usalligatorrivernational`)
+
+**Story** (39 words): The Alligator River National Wildlife Refuge is a 152,000-acre National Wildlife Refuge located in eastern North Carolina along the Atlantic Coast. It was established on March 14, 1984. The refuge attracts visitors worldwide for its red wolf howling programs.
+
+**Why it matters** (27 words): Refuge objectives are to protect and preserve unique wetland habitat types and associated wildlife species, including endangered species such as red wolves, red-cockaded woodpeckers and American alligators.
+
+## Apache National Forest (`usapachenationalforest`)
+
+**Story** (33 words): Apache National Forest was established by the U.S. Forest Service in Arizona and New Mexico on July 1, 1908. It includes four wilderness areas that are part of the National Wilderness Preservation System.
+
+**Why it matters** (17 words): In 1974 the entire forest was administratively combined with Sitgreaves National Forest to create Apache-Sitgreaves National Forests.
+
 ## Apostle Islands National Lakeshore (`usapostleislandsnational`)
 
 **Story** (40 words): The Apostle Islands National Lakeshore consists of 21 islands and shoreline encompassing 69,540 acres in northern Wisconsin, on the shore of Lake Superior. Established in 1970, it is known for its historic lighthouses, sandstone sea caves, and old-growth remnant forests.
@@ -71,22 +89,4 @@
 **Story** (46 words): The Bitter Creek National Wildlife Refuge is located in the foothills of the southwestern San Joaquin Valley in Kern County, California, and was established in 1985. It features steep canyons formed by the San Andreas Fault Rift Zone and provides essential habitat for the California condor.
 
 **Why it matters** (30 words): The refuge is a major location used by California condors for feeding and roosting, and it plays an integral part in condor monitoring, trapping, health examinations, and release management activities.
-
-## Boise National Forest (`usboisenationalforest`)
-
-**Story** (37 words): Boise National Forest covers 2,203,703 acres of the U.S. state of Idaho. Created on July 1, 1908, it is managed by the U.S. Forest Service as five units. The forest features mountain ranges, streams, rivers, and lakes.
-
-**Why it matters** (19 words): Boise National Forest contains 75 percent of the known populations of Sacajawea's bitterroot, a flowering plant endemic to Idaho.
-
-## Bosque Del Apache National Wildlife Refuge (`usbosquedelapachenationa`)
-
-**Story** (26 words): Bosque Del Apache National Wildlife Refuge is located in New Mexico, USA. It is home to species such as the coyote, mule deer, and Canada goose.
-
-**Why it matters** (18 words): The refuge supports various interacting species, including coyotes that prey on Canada geese, mule deer, and American coots.
-
-## Bowdoin National Wildlife Refuge (`usbowdoinnationalwildlif`)
-
-**Story** (39 words): Bowdoin National Wildlife Refuge covers 15,551 acres in the north-central region of Montana. Seasonal floods from spring snow melt created excellent habitat for migratory and nesting waterfowl as well as raptors such as the bald eagle and peregrine falcon.
-
-**Why it matters** (32 words): Lake Bowdoin is on both the Central and Pacific Flyways used by migratory birds and was well known by locals and naturalists as having the largest numbers of migratory birds in Montana.
 

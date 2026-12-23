@@ -1,5 +1,23 @@
 # REVIEW-51.md
 
+## Pymatuning State Park (`papymatuning`)
+
+**Story** (41 words): Pymatuning State Park is a Pennsylvania state park covering 21,122 acres in Crawford County, Pennsylvania, in the United States. It contains the 17,088-acre Pymatuning Lake and is home to a wide variety of wildlife including bald eagles, white-tailed deer, and waterfowl.
+
+**Why it matters** (33 words): The park provides a protected gameland area where colonies of 20,000 Canada geese and many more ducks winter each year. It is also home to the University of Pittsburgh's Pymatuning Laboratory of Ecology.
+
+## Raccoon Creek State Park (`paraccooncreek`)
+
+**Story** (47 words): Raccoon Creek State Park is a 7,572-acre Pennsylvania state park on Raccoon Creek in Beaver County, Pennsylvania in the United States. Established in the 1930s, it is one of the largest state parks in Pennsylvania and includes large tracts of undeveloped land alongside a 314-acre Wildflower Reserve.
+
+**Why it matters** (32 words): The park lies within the Appalachian mixed mesophytic forests ecoregion. Its Wildflower Reserve contains one of the most diverse stands of wildflowers in western Pennsylvania, with over 700 species of plants identified.
+
+## Ricketts Glen State Park (`parickettsglenn`)
+
+**Story** (35 words): Ricketts Glen State Park covers 13,193 acres in Pennsylvania, USA, extending across Luzerne, Columbia, and Sullivan counties. It is a National Natural Landmark known for its old-growth forest and 24 named waterfalls along Kitchen Creek.
+
+**Why it matters** (29 words): The park is home to a wide variety of plants and animals, and was named an Important Bird Area by the Pennsylvania Audubon Society and an Important Mammal Area.
+
 ## Ridley Creek State Park (`paridleycreek`)
 
 **Story** (35 words): Ridley Creek State Park is a 2,606-acre Pennsylvania state park in Delaware County, Pennsylvania in the United States. Ridley Creek passes through the park, which offers hiking, biking, fishing, and picnicking within preserved old-growth forest.
@@ -71,22 +89,4 @@
 **Story** (22 words): Queens Forth Historic Site is located in Rhode Island, USA. Species found here include the Tufted Titmouse, Northern Cardinal, and Black-capped Chickadee.
 
 **Why it matters** (22 words): The site provides habitat where species such as the Tufted Titmouse and Northern Cardinal interact with plants like Asian Bittersweet and Sassafras.
-
-## Raymond (`riraymond`)
-
-**Story** (41 words): Raymond is located in Rhode Island, USA. Species recorded within about 1.5 km of the park location include the Black-capped Chickadee, Tufted Titmouse, Northern Cardinal, Common Eastern Bumble Bee, Eastern gray squirrel, Blue Jay, American Crow, White-breasted Nuthatch, Raccoon, and Coyote.
-
-**Why it matters** (35 words): The area supports various feeding interactions between local species, such as the Coyote preying on the Eastern gray squirrel, Raccoon, and American Crow, and birds like the Black-capped Chickadee eating plants such as Common Greenbrier.
-
-## Sayles Finishing (`risaylesfinishing`)
-
-**Story** (26 words): Sayles Finishing is located in Rhode Island, USA. Species found in the park include the American Robin, Song Sparrow, Black-capped Chickadee, Canada goose, and Blue Jay.
-
-**Why it matters** (20 words): The park supports various species such as the Black-capped Chickadee eating Asian Bittersweet, and the Canada goose eating White Clover.
-
-## Scarborough Beach (`riscarboroughbeach`)
-
-**Story** (27 words): Scarborough Beach is located in Rhode Island, United States. It is a place where species such as the Rugosa Rose, Song Sparrow, and Harp seal are found.
-
-**Why it matters** (15 words): The location supports various animals and plants, including the Eastern cottontail, Groundhog, and White-tailed deer.
 

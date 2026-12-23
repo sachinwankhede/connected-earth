@@ -1,5 +1,23 @@
 # REVIEW-29.md
 
+## Range Ponds State Park (`merangeponds`)
+
+**Story** (50 words): Range Ponds State Park is a public recreation area wrapping around the eastern end of Lower Range Pond in the town of Poland in Androscoggin County, Maine. Created in 1965 after the State Park and Recreation Commission acquired over 500 acres of land, it features mature pine and hardwood forests.
+
+**Why it matters** (33 words): The three Range Ponds are connected by narrow necks and flow into Range Brook, eventually reaching the Little Androscoggin River. The ponds support native populations of chain pickerel, white perch, and smallmouth bass.
+
+## Reid State Park (`mereid`)
+
+**Story** (41 words): Reid State Park is a public recreation area located on Georgetown Island in Sagadahoc County, Maine, United States. The park covers 770 acres overlooking the Atlantic Ocean and features sandy beaches, sand dunes, rocky tidepools, salt marshes, and a tidal lagoon.
+
+**Why it matters** (13 words): The beaches provide essential nesting areas for endangered least terns and piping plovers.
+
+## Sebago Lake State Park (`mesebagolake`)
+
+**Story** (39 words): Sebago Lake State Park covers 1,342 acres on the north shore of Sebago Lake in Cumberland County, Maine, USA. It opened in 1938 as one of Maine's original five state parks. The park is divided by the Songo River.
+
+**Why it matters** (16 words): It is a public recreation area managed by the Maine Department of Agriculture, Conservation and Forestry.
+
 ## Trout Pond (`metroutpond`)
 
 **Story** (36 words): Trout Pond is located near Wardensville in Hardy County, West Virginia, USA, and is the state's only natural lake. It was created by a sinkhole that filled with water from mountain streams running off Long Mountain.
@@ -71,22 +89,4 @@
 **Story** (37 words): Negwegon State Park is an undeveloped public recreation area covering 4,118 acres of Lake Huron in Michigan, USA. The state park includes lowland areas with small ridges, mature pine forest, open meadows, and a long sand beach.
 
 **Why it matters** (20 words): In 2016, Negwegon State Park, Thompson's Harbor State Park, and Rockport State Park were designated as Michigan dark sky preserves.
-
-## Porcupine Mountains Wilderness State Park (`miporcupinemountai`)
-
-**Story** (44 words): The Porcupine Mountains span the northwestern Upper Peninsula of Michigan, near Lake Superior. At two billion years old, they are part of one of the oldest mountain chains in the world. The area is home to white-tailed deer, black bears, moose, and gray wolves.
-
-**Why it matters** (38 words): Porcupine Mountains Wilderness State Park was established in 1945 to protect the area's large stand of old-growth forest. It contains the most extensive stand of old growth northern hardwood forest in North America west of the Adirondack Mountains.
-
-## River Bend Township Park (`miriverbendtownshi`)
-
-**Story** (22 words): River Bend Township Park is located in Michigan, USA. Species such as the whitetaileddee and americanbeaver are recorded near the park location.
-
-**Why it matters** (17 words): The species are the most often recorded in GBIF within about 1.5 km of the park location.
-
-## Saugatuck Dunes State Park (`misaugatuckdunes`)
-
-**Story** (36 words): Saugatuck Dunes State Park covers 1,000 acres in Michigan, USA, on the shore of Lake Michigan between Saugatuck and Holland. It features 200-foot-high sand dunes covered with trees and grass, and 14 miles of hiking trails.
-
-**Why it matters** (27 words): The site was once part of the estate of inventor Dorr E. Felt and includes the Felt Mansion, which was built in 1928 and is undergoing restoration.
 

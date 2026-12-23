@@ -1,5 +1,11 @@
 # REVIEW-12.md
 
+## Faver-Dykes State Park (`flfaverdykes`)
+
+**Story** (23 words): Faver-Dykes State Park is a Florida State Park located in Florida, USA. It borders Pellicer Creek, which is a designated state canoe trail.
+
+**Why it matters** (23 words): Wildlife of the park includes white-tailed deer, bobcats, and river otters, as well as many birds such as bald eagles, falcons, and hawks.
+
 ## Highlands Hammock State Park (`flhighlandshammock`)
 
 **Story** (37 words): Highlands Hammock State Park covers 9,000 acres in Highlands County, Florida, west of Sebring. Opened in 1931, it features old-growth forest with an old-growth bald cypress swamp and trees believed to be over a thousand years old.
@@ -80,13 +86,7 @@
 
 ## A. H. Stephens State Park (`gaahstephens`)
 
-**Story** (27 words): A. H. Stephens State Park is a forest located in Crawfordville, Georgia, USA. The park covers 1,177 acres and contains mill ponds for fishing and nature trails.
+**Story** (38 words): A. H. Stephens State Park is a 1,177 acres Georgia state park located in Crawfordville. It is named for Alexander H. Stephens and contains his home, Liberty Hall, along with a museum that houses American Civil War artifacts.
 
-**Why it matters** (18 words): The park provides a natural habitat for various plants and animals, including sweetgum, red maple, and white-tailed deer.
-
-## Black Rock Mountain State Park (`gablackrockmountai`)
-
-**Story** (44 words): Black Rock Mountain State Park covers 1,743 acres in Rabun County, Georgia, in the Blue Ridge Mountains. Established in 1952, it is the state's highest state park and features sheer cliffs of dark-colored biotite gneiss, four peaks over 3,000 feet, and Black Rock Lake.
-
-**Why it matters** (39 words): The park provides hiking trails through forests and mountain streams that connect to the Eastern Continental Divide and flow into the Chattooga River. It shelters diverse plant-filled coves and offers vistas extending into the Great Smoky Mountains National Park.
+**Why it matters** (25 words): The park is listed on the National Register of Historic Places as A. H. Stephens State Park and includes Colonial Revival and Rustic Style architecture.
 

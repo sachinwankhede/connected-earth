@@ -1,5 +1,23 @@
 # REVIEW-41.md
 
+## Jericho Mountain State Park (`nhjerichomountain`)
+
+**Story** (54 words): Jericho Mountain State Park is located in the White Mountains in Berlin, New Hampshire, United States. Created in 2005, the park was formed with the acquisition of two properties including a city park centered on Jericho Lake and a private property to the south. It offers trail riding, camping, swimming, fishing, canoeing, and picnicking.
+
+**Why it matters** (22 words): The park contains fifty to sixty miles of ATV trails and is the only major state-owned ATV riding area in New Hampshire.
+
+## Manchester-Portsmouth RR Bed (`nhmanchesterportsm`)
+
+**Story** (25 words): Manchester-Portsmouth RR Bed is located in New Hampshire, USA. It is a place where species like the Cardinalflower, Common Milkweed, and Black-capped Chickadee are found.
+
+**Why it matters** (19 words): It matters because it hosts recorded species interactions, such as the Common Eastern Bumble Bee eating the Narrow-leaf Mountain-mint.
+
+## Miller State Park (`nhmiller`)
+
+**Story** (26 words): Miller State Park is the oldest state-run park in New Hampshire, USA. Established in 1891, the 533-acre park is centered on Pack Monadnock, a 2,290-foot mountain.
+
+**Why it matters** (20 words): The mountain is home to the Pack Monadnock Raptor Observatory, which draws regional birdwatchers who observe the autumn hawk migration.
+
 ## Northwood Meadows State Park (`nhnorthwoodmeadows`)
 
 **Story** (33 words): Northwood Meadows State Park covers 674.5 acres in the town of Northwood, New Hampshire. The state purchased the land in 1990. The wooded park features a vast wetlands area containing Burtt Wildlife Pond.
@@ -71,22 +89,4 @@
 **Story** (26 words): Buck Mountain is located in New Jersey, USA. It is home to species such as the Northern Cardinal, Tufted Titmouse, Baltimore Oriole, Groundhog, and Yellow ratsnake.
 
 **Why it matters** (16 words): The area supports various interacting species, including the Yellow ratsnake which preys on the Northern Cardinal.
-
-## Cheesequake State Park (`njcheesequake`)
-
-**Story** (57 words): Cheesequake State Park is a 1,610-acre state park located in Old Bridge, Middlesex County, New Jersey, in the United States. Opened in June 1940, the park features lowlands of freshwater and saltwater marsh, a tidal estuary, hills of Northeastern hardwood forest, open fields, a white cedar swamp, and an isolated section of the New Jersey Pine Barrens.
-
-**Why it matters** (29 words): The park is part of the New Jersey Coastal Heritage Trail Route. It includes a small parcel of Atlantic coastal pine barrens consisting of pine forest in sandy soil.
-
-## Delaware and Raritan Canal State Park (`njdelawareandrarit`)
-
-**Story** (44 words): Delaware and Raritan Canal State Park is a New Jersey state park along the Delaware and Raritan Canal. In 1974, most of the canal system was declared a New Jersey state park. It features a graded natural-surface trail along the side of the canal.
-
-**Why it matters** (35 words): It is a greenway through one of the most heavily populated parts of the world, connecting with the trails in Pennsylvania's Delaware Canal State Park by way of five bridges that cross the Delaware River.
-
-## Double Trouble State Park, New Jersey (`njdoubletrouble`)
-
-**Story** (47 words): Double Trouble State Park is located in Berkeley and Lacey Townships in Ocean County, in the U.S. state of New Jersey. The park was once a company town that grew around a cranberry farm and packing plant. It features fourteen restored historic structures and a wilderness area.
-
-**Why it matters** (32 words): The park's wilderness is part of the Pine Barrens ecosystem. Cedar Creek runs through the area, providing the water needed for cranberry culture and serving as a source of water for wildlife.
 

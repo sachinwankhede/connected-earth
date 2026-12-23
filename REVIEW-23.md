@@ -1,5 +1,23 @@
 # REVIEW-23.md
 
+## Jenny Wiley State Resort Park (`kyjennywileystater`)
+
+**Story** (42 words): Jenny Wiley State Resort Park covers 2,871 acres in Kentucky, USA, with Dewey Lake as its centerpiece. Founded on January 1, 1954, it was named for Virginia Jenny Wiley, a pioneer woman and captivity survivor. The area features a moist Appalachian environment.
+
+**Why it matters** (30 words): The park lies in the Levisa Fork river area and the Big Sandy Valley. Fishing is very popular at Dewey Lake, which held the Kentucky record for largest tiger muskie.
+
+## John James Audubon State Park (`kyjohnjamesaudubon`)
+
+**Story** (36 words): John James Audubon State Park is located in Henderson, Kentucky, just south of the Ohio River. Spanning approximately 700 acres, it consists primarily of hilly forests with old-growth trees and a museum displaying original Audubon art.
+
+**Why it matters** (31 words): Most of the park has been dedicated as a state nature preserve by the Office of Kentucky Nature Preserves. It shelters native plants and animals and provides programs focused on conservation.
+
+## Kentucky Dam Village State Resort Park (`kykentuckydamvilla`)
+
+**Story** (41 words): Kentucky Dam Village State Resort Park is a public recreation area located on the northern shore of Kentucky Lake in Marshall County, Kentucky, United States. The state park features a convention center, 18-hole golf course, and lighted runway for light aircraft.
+
+**Why it matters** (22 words): The park provides a public recreation area featuring a convention center, an 18-hole golf course, and a lighted runway for light aircraft.
+
 ## Lake Barkley State Resort Park (`kylakebarkleystate`)
 
 **Story** (30 words): Lake Barkley State Resort Park is a public recreation area on the eastern shore of Lake Barkley in Trigg County, Kentucky, United States. It sits five miles west of Cadiz.
@@ -20,13 +38,13 @@
 
 ## Perryville Battlefield State Historic Site (`kyperryvillebattle`)
 
-**Story** (43 words): Perryville Battlefield State Historic Site is a park near Perryville, Kentucky. The site became part of the Kentucky State Park System in 1936. An interpretive museum is located near the site where many Confederate soldiers killed in the Battle of Perryville were buried.
+**Story** (23 words): Perryville Battlefield State Historic Site is a park near Perryville, Kentucky. The site became part of the Kentucky State Park System in 1936.
 
-**Why it matters** (40 words): About 2,500 acres at Perryville were recognized as a National Historic Landmark in 1960. The park continues to expand with purchases of parcels by the Office of Kentucky Nature Preserves Kentucky Heritage Land Conservation Fund and the American Battlefield Trust.
+**Why it matters** (31 words): About 2,500 acres at Perryville were recognized as a National Historic Landmark in 1960. The American Battlefield Trust and its partners have acquired and preserved 1,202 acres at the Perryville battlefield.
 
 ## Pine Mountain State Resort Park (`kypinemountainstat`)
 
-**Story** (31 words): Pine Mountain State Resort Park is located in southeastern Kentucky, United States, on part of the Pine Mountain ridge in the Appalachians. Opened in 1924, it is Kentucky's first state park.
+**Story** (31 words): Pine Mountain State Resort Park is located in Bell County, southeastern Kentucky, United States, on the Pine Mountain ridge in the Appalachians. Opened in 1924, it is Kentucky's first state park.
 
 **Why it matters** (19 words): A portion of the park is legally dedicated as a nature preserve by the Office of Kentucky Nature Preserves.
 
@@ -71,22 +89,4 @@
 **Story** (39 words): Chemin-A-Haut State Park is a 503-acre site located in northern Morehouse Parish, Louisiana. Much of the park is on a high bluff overlooking winding Bayou Bartholomew. Chemin-A-Haut was one of the earliest additions to the Louisiana State Park system.
 
 **Why it matters** (33 words): Bayou Bartholomew contains over 115 fish species, one of the highest counts of any stream in North America. The Nature Conservancy in Louisiana acquired the 247-acre DeBlieux tract to add to the park.
-
-## Chicot State Park (`lachicotstateparkd`)
-
-**Story** (44 words): Chicot State Park is located near Ville Platte in South Central Louisiana. Added to the Louisiana State Park system in 1939, this wildlife reserve features rolling hills surrounding Lake Chicot. It is home to wild animals such as whitetail deer, raccoons, coyotes, and bobcats.
-
-**Why it matters** (24 words): The park includes the Louisiana State Arboretum State Preservation Area and its waters provide a habitat for largemouth bass, crappie, bluegill, and red-ear sunfish.
-
-## Fairview-Riverside State Park (`lafairviewriversid`)
-
-**Story** (37 words): Fairview-Riverside State Park is located in Louisiana, United States, 2 miles east of Madisonville. Its 99 acres are set along the banks of the Tchefuncte River. Within the park is the Otis House Museum, built in 1885.
-
-**Why it matters** (32 words): The park provides 100 campsites, a short nature trail, and a boardwalk that reveals forested wetlands along the Tchefuncte River. Visitors go to Fairview-Riverside to camp and for water sports and fishing.
-
-## Fontainebleau State Park (`lafontainebleausta`)
-
-**Story** (52 words): Fontainebleau State Park is located in St. Tammany Parish, Louisiana, on the north shore of Lake Pontchartrain. The park is 2,800 acres in size and was once the site of a sugar cane plantation and brickyard. It has a multitude of habitats for birds and is surrounded on three sides by water.
-
-**Why it matters** (27 words): The park was added to the National Register of Historic Places in 1999. The visitor center highlights the history of the land owned by Bernard de Marigny.
 

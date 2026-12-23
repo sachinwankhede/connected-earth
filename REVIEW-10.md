@@ -18,6 +18,12 @@
 
 **Why it matters** (34 words): Managed by the Connecticut Department of Energy and Environmental Protection, the park is suitable for hiking, fishing, and hunting. Selected parcels are open to hunting, including the Powder Hollow area and the Harrington Lot.
 
+## Sleeping Giant State Park (`ctsleepinggiant`)
+
+**Story** (47 words): Sleeping Giant State Park is located in Connecticut, USA, eight miles north of New Haven. The park encompasses 1,500 acres and features a rugged traprock mountain that resembles a slumbering human figure. It was created in 1924 when local residents donated land to protect it from quarrying.
+
+**Why it matters** (31 words): The park hosts unusual microclimates that support state-listed or globally rare plant and animal species. It is also an important seasonal raptor migration path and part of the linear Metacomet Ridge.
+
 ## Sunnybrook State Park (`ctsunnybrook`)
 
 **Story** (30 words): Sunnybrook State Park is a public recreation area encompassing 464 acres in Torrington, Connecticut. Opened in 1970, it offers hiking, picnicking, hunting, and fishing along the East Branch Naugatuck River.
@@ -83,10 +89,4 @@
 **Story** (33 words): Fort Delaware State Park is a 248-acre Delaware state park on Pea Patch Island in the Delaware River. Established in 1951, it features a historic Civil War fort and a migratory bird rookery.
 
 **Why it matters** (19 words): The island provides a significant wetlands stop for migratory birds along the Atlantic Flyway, including herons, egrets, and ibises.
-
-## Fort DuPont State Park (`defortdupont`)
-
-**Story** (39 words): Fort DuPont State Park is located in Delaware, USA. It became Delaware's 13th state park in 1992 after a portion of Fort DuPont was redesignated. The fort was originally named in honor of Rear Admiral Samuel Francis Du Pont.
-
-**Why it matters** (33 words): The site includes the Fort DuPont Historic District and was listed in the National Register of Historic Places. It connects to the history of the Delaware River and the water approach to Philadelphia.
 

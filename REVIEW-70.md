@@ -1,5 +1,23 @@
 # REVIEW-70.md
 
+## First Landing State Park (`vafirstlanding`)
+
+**Story** (46 words): First Landing State Park is located on the Chesapeake Bay in Virginia, USA, covering 2,888 acres. Built by the Civilian Conservation Corps in the 1930s, it is Virginia's most popular state park and marks the site where members of the Virginia Company first landed in 1607.
+
+**Why it matters** (30 words): A portion of the park is listed as a National Natural Landmark as part of the Seashore Natural Area, which recognizes the significance of its forested dunes and semitropical vegetation.
+
+## Grayson Highlands State Park (`vagraysonhighlands`)
+
+**Story** (36 words): Grayson Highlands State Park is located in Grayson County, Virginia, United States. Established in 1965, the state park contains a total of 4,502 acres and is home to a herd of ponies introduced in the 1970s.
+
+**Why it matters** (19 words): The state park is adjacent to the Mount Rogers National Recreation Area and lies within the Jefferson National Forest.
+
+## High Bridge Trail State Park (`vahighbridgetrail`)
+
+**Story** (45 words): High Bridge Trail State Park is a rail trail more than thirty miles long located in Southside Virginia. Converted from a rail line, the park includes a restored crossing at the Appomattox River over the historic High Bridge. Large oak trees grow along the corridor.
+
+**Why it matters** (18 words): The shared-use path preserves and protects trail resources while creating an educational resource for local and national history.
+
 ## Hungry Mother State Park (`vahungrymother`)
 
 **Story** (40 words): Hungry Mother State Park is a state park located in southwestern Virginia in Smyth County on Hungry Mother Creek. Opened in June 1936, it features a 108-acre lake with a sandy beach and was built by the Civilian Conservation Corps.
@@ -71,22 +89,4 @@
 **Story** (41 words): Westmoreland State Park covers 1,321 acres in Westmoreland County, Virginia, along the Potomac River. Opened in June 1936, the park features the Horsehead Cliffs with embedded fossil remains of porpoises, whales, and sharks from as long as 15 million years ago.
 
 **Why it matters** (32 words): The park is listed on the National Register of Historic Places as a national historic district and is close to historical sites featuring earlier eras, including George Washington's birthplace and Stratford Hall.
-
-## York River State Park (`vayorkriver`)
-
-**Story** (37 words): York River State Park is located near the unincorporated town of Croaker in James City County, Virginia on the south bank of the York River. It opened in 1980 and contains the historical Croaker Landing archaeological site.
-
-**Why it matters** (22 words): The site contains evidence of Native American habitation throughout the Woodland period and is listed in the National Register of Historic Places.
-
-## Allis State Park (`vtallis`)
-
-**Story** (36 words): Allis State Park is located in Brookfield, Vermont, and was established in 1928. Covering 625 acres of uplands, the park is built on land willed from Bear Mountain Farm and features the summit of Bear Hill.
-
-**Why it matters** (34 words): The park occupies part of a ridge in the watershed of Vermont's White River. It provides a natural habitat where species like the snowshoe hare and white-tailed deer live and feed on local trees.
-
-## Ascutney State Park (`vtascutney`)
-
-**Story** (37 words): Mount Ascutney State Park is a state park in the U.S. state of Vermont, founded in the 1930s. Its most significant feature is Mount Ascutney, which visitors can reach via hiking trails or a paved toll road.
-
-**Why it matters** (25 words): A significant portion of the park is listed on the National Register of Historic Places in recognition of its New Deal-era Civilian Conservation Corps legacy.
 

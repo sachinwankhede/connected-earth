@@ -1,5 +1,23 @@
 # REVIEW-28.md
 
+## Allagash Wilderness Waterway State Park (`meallagashwilderne`)
+
+**Story** (40 words): The Allagash Wilderness Waterway is a 92.5-mile-long protected area extending from Aroostook County, Maine into Piscataquis County, Maine. It is a ribbon of lakes, ponds, rivers, and streams of the Maine North Woods that includes much of the Allagash River.
+
+**Why it matters** (29 words): The waterway was traveled by the Wolastoqiyik first nation and was a source of furs as trade with European fish-drying outports became important through the 16th and 17th centuries.
+
+## Androscoggin Riverlands State Park (`meandroscogginrive`)
+
+**Story** (24 words): Androscoggin Riverlands State Park is located in Maine, USA. It is a state park where species such as the eastern chipmunks and raccoons live.
+
+**Why it matters** (15 words): The park provides a natural habitat where various species including birds and plants are recorded.
+
+## Appalachian Trail Corridor (`meappalachiantrail`)
+
+**Story** (30 words): The Appalachian Trail Corridor is located in Maine, USA. Animals that live in this place include the American red squirrel, Moose, Snowshoe hare, North American beaver, and American black bear.
+
+**Why it matters** (26 words): This place matters because it supports a network of interacting wildlife species, such as the American black bear which preys on the Moose and Snowshoe hare.
+
 ## Aroostook State Park (`mearoostook`)
 
 **Story** (33 words): Aroostook State Park is located in Maine, USA, and was formed in 1938 as the first of Maine's state parks. The 898 acres encompass Quaggy Jo Mountain and sit adjacent to Echo Lake.
@@ -71,22 +89,4 @@
 **Story** (35 words): Rangeley Lake State Park is located in Maine, USA, occupying 870 acres on the southern shore of Rangeley Lake in Franklin County. Created in 1960, the park features a campground, swimming beach, and hiking trails.
 
 **Why it matters** (22 words): The park's lake houses landlocked salmon and brook trout. The park is managed by the Maine Department of Agriculture, Conservation and Forestry.
-
-## Range Ponds State Park (`merangeponds`)
-
-**Story** (50 words): Range Ponds State Park is a public recreation area wrapping around the eastern end of Lower Range Pond in the town of Poland in Androscoggin County, Maine. Created in 1965 after the State Park and Recreation Commission acquired over 500 acres of land, it features mature pine and hardwood forests.
-
-**Why it matters** (33 words): The three Range Ponds are connected by narrow necks and flow into Range Brook, eventually reaching the Little Androscoggin River. The ponds support native populations of chain pickerel, white perch, and smallmouth bass.
-
-## Reid State Park (`mereid`)
-
-**Story** (41 words): Reid State Park is a public recreation area located on Georgetown Island in Sagadahoc County, Maine, United States. The park covers 770 acres overlooking the Atlantic Ocean and features sandy beaches, sand dunes, rocky tidepools, salt marshes, and a tidal lagoon.
-
-**Why it matters** (13 words): The beaches provide essential nesting areas for endangered least terns and piping plovers.
-
-## Sebago Lake State Park (`mesebagolake`)
-
-**Story** (39 words): Sebago Lake State Park covers 1,342 acres on the north shore of Sebago Lake in Cumberland County, Maine, USA. It opened in 1938 as one of Maine's original five state parks. The park is divided by the Songo River.
-
-**Why it matters** (16 words): It is a public recreation area managed by the Maine Department of Agriculture, Conservation and Forestry.
 

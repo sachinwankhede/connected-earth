@@ -1,10 +1,16 @@
 # REVIEW-13.md
 
+## Black Rock Mountain State Park (`gablackrockmountai`)
+
+**Story** (44 words): Black Rock Mountain State Park covers 1,743 acres in Rabun County, Georgia, in the Blue Ridge Mountains. Established in 1952, it is the state's highest state park and features sheer cliffs of dark-colored biotite gneiss, four peaks over 3,000 feet, and Black Rock Lake.
+
+**Why it matters** (39 words): The park provides hiking trails through forests and mountain streams that connect to the Eastern Continental Divide and flow into the Chattooga River. It shelters diverse plant-filled coves and offers vistas extending into the Great Smoky Mountains National Park.
+
 ## Chattahoochee Bend State Park (`gachattahoocheeben`)
 
-**Story** (41 words): Chattahoochee Bend State Park is located in Coweta County, Georgia, and covers 2,910 acres of forest along a bend in the Chattahoochee River. It is one of the state's largest state parks and opened to the public on July 1, 2011.
+**Story** (35 words): Chattahoochee Bend State Park is located in Coweta County, Georgia. Covering 2,910 acres, it is one of the state's largest state parks and was named for its location along a bend in the Chattahoochee River.
 
-**Why it matters** (24 words): The park provides a natural habitat for wildlife including black bears, white-tailed deer, and various bird species across its forest ecosystem in Georgia, USA.
+**Why it matters** (24 words): The park includes seven miles of property along the Chattahoochee River and offers facilities and activities such as hiking trails, biking trails, and paddling.
 
 ## Cloudland Canyon State Park (`gacloudlandcanyon`)
 
@@ -14,9 +20,9 @@
 
 ## Don Carter State Park (`gadoncarter`)
 
-**Story** (33 words): Don Carter State Park is a forest located in Hall County, Georgia, along the shores of Lake Lanier. Opened to the public in 2013, it is Georgia's newest state park as of 2022.
+**Story** (28 words): Don Carter State Park is located in Hall County, Georgia, along the shores of Lake Lanier. Opened in 2013, it is Georgia's newest state park as of 2022.
 
-**Why it matters** (20 words): It is the only state park along the shores of Lake Lanier, situated on the north side of the reservoir.
+**Why it matters** (20 words): It is the only state park along the shores of Lake Lanier, located on the north side of the reservoir.
 
 ## F. D. Roosevelt State Park (`gafdroosevelt`)
 
@@ -50,9 +56,9 @@
 
 ## Georgia Veterans State Park (`gageorgiaveterans`)
 
-**Story** (43 words): Georgia Veterans State Park covers 1,308 acres on Lake Blackshear in Crisp County, west of Cordele, Georgia, and was established on December 4, 1946. It is a memorial to U.S. Veterans that features a museum with aircraft, vehicles, weapons, uniforms and other memorabilia.
+**Story** (43 words): Georgia Veterans State Park is located in Georgia, USA, on Lake Blackshear in Crisp County, west of Cordele. Established on December 4, 1946, as a memorial to U.S. Veterans, the 1,308-acre park features a museum with aircraft, vehicles, weapons, uniforms, and other memorabilia.
 
-**Why it matters** (22 words): The park provides a forest habitat in Georgia, USA, where species like the whitetailed deer and northern cardinal live near Lake Blackshear.
+**Why it matters** (20 words): The park provides a campground and nature trail, and the fish in Lake Blackshear include bass, crappie, catfish, and bream.
 
 ## Hard Labor Creek State Park (`gahardlaborcreek`)
 
@@ -71,12 +77,6 @@
 **Story** (47 words): Kolomoki Mounds State Park is located in southwest Georgia, near the Chattahoochee River. Covering approximately three hundred acres, it contains one of the largest and earliest Woodland period earthwork mound complexes in the Southeastern United States. The eight visible mounds were built between 350 and 950 CE.
 
 **Why it matters** (38 words): The park is an important archaeological site preserving ancient Native American burial mounds, a ceremonial plaza, and Georgia's oldest great temple mound. Designated as a National Historic Landmark in 1964, it protects significant pieces of North American history.
-
-## Little Ocmulgee State Park (`galittleocmulgee`)
-
-**Story** (34 words): Little Ocmulgee State Park is a forest covering 1,360 acres in Georgia, USA, located north of McRae-Helena on the Little Ocmulgee River. It features a 256-acre lake and a 2.6-mile long Oak Ridge Trail.
-
-**Why it matters** (15 words): The park allows visitors to see native wildlife and plants along the Oak Ridge Trail.
 
 ## Mistletoe State Park (`gamistletoe`)
 

@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1171 passed, 122 flagged. Read only these; the judge flags or passes and never edits.
+1175 passed, 121 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -132,6 +132,16 @@ Story: Lydgate State Park is a forest located in Hawaii, USA. It is home to spec
 
 Why: It supports various wildlife species within its ecosystem, including the feral cat that preys on the House mouse and the Wild boar.
 
+## Mauna Kea State Recreation Area (`himaunakea`)
+
+Problems: Wild pigs and sheep can be hunted in the area.
+
+Judge: Mentioning hunting is not suitable for a children-friendly nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Mauna Kea State Recreation Area is a protected area located at the southern base of Mauna Kea in Hawaii, USA. Covering 20.5 acres, the park features dry shrublands that get cold at night due to the elevation. Wild pigs and sheep can be hunted in the area.
+
+Why: Wild pigs and sheep can be hunted in the area. The dry shrublands get cold at night due to the elevation.
+
 ## Palaʻau State Park (`hipalaau`)
 
 Problems: The phrase 'distinctive phallic rock formation' is unsuited to children.
@@ -202,6 +212,16 @@ Story: Cahokia Mounds State Historical Site is a forest located in Illinois, USA
 
 Why: The site records species in the area and forms part of the region's environment.
 
+## Lake Murphysboro State Park (`illakemurphysboro`)
+
+Problems: The famous 2015 it do go down video was filmed in the lake
+
+Judge: The inclusion of internet meme culture is not appropriate for a children-friendly nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Lake Murphysboro State Park is an Illinois state park in Jackson County, United States, covering 1,022 acres. The famous 2015 it do go down video was filmed in the lake, right before the dam drop to the Big Muddy River.
+
+Why: The park is located in the United States and features a lake connected to the Big Muddy River via a dam drop.
+
 ## Brown County State Park (`inbrowncounty`)
 
 Problems: The text claims the park occupies 15,776 acres, while the source text states it occupies 15,543 acres.
@@ -252,23 +272,13 @@ Story: Natural Bridge State Resort Park is a public recreation area located in K
 
 Why: In 1981, around 1,200 acres of the land was dedicated as a nature preserve to protect ecological communities and rare species habitat, having previously recorded the first federally endangered Virginia big-eared bats in Kentucky.
 
-## Perryville Battlefield State Historic Site (`kyperryvillebattle`)
-
-Problems: The text mentions that many Confederate soldiers were buried at the site, but the source text states that all identified U.S. casualties were transferred to Camp Nelson National Cemetery and the Confederate cemetery remnants are minimal.
-
-Judge: The text implies a large, active burial site for soldiers which is misleading given the historical context provided in the source text regarding the removal and current state of the graves. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Perryville Battlefield State Historic Site is a park near Perryville, Kentucky. The site became part of the Kentucky State Park System in 1936. An interpretive museum is located near the site where many Confederate soldiers killed in the Battle of Perryville were buried.
-
-Why: About 2,500 acres at Perryville were recognized as a National Historic Landmark in 1960. The park continues to expand with purchases of parcels by the Office of Kentucky Nature Preserves Kentucky Heritage Land Conservation Fund and the American Battlefield Trust.
-
 ## Pine Mountain State Resort Park (`kypinemountainstat`)
 
 Problems: Opened in 1924
 
 Judge: The source text states the park was established in 1926, contradicting the 1924 date provided in the story. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Pine Mountain State Resort Park is located in southeastern Kentucky, United States, on part of the Pine Mountain ridge in the Appalachians. Opened in 1924, it is Kentucky's first state park.
+Story: Pine Mountain State Resort Park is located in Bell County, southeastern Kentucky, United States, on the Pine Mountain ridge in the Appalachians. Opened in 1924, it is Kentucky's first state park.
 
 Why: A portion of the park is legally dedicated as a nature preserve by the Office of Kentucky Nature Preserves.
 
@@ -302,45 +312,25 @@ Story: Old Lake D'arbonne State Park is located in Louisiana, USA. Species found
 
 Why: The park supports a variety of recorded species and interacts with the surrounding environment through soil, sunlight, rainfall, and decomposer communities.
 
-## Nickerson State Park (`manickerson`)
-
-Problems: The park was donated in 1934 by Addie Nickerson
-
-Judge: The source text states Addie Nickerson donated the land, but it does not support the claim that she was the sole donor or that the park was the Commonwealth's first state park. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Nickerson State Park is a public recreation area of more than 1,900 acres located on Cape Cod in Brewster, Massachusetts, United States. The park was donated in 1934 by Addie Nickerson and became the Commonwealth's first state park. Its sandy soil and scrub pines surround many kettle ponds.
-
-Why: The bicycle trails bring riders to white pine stands, spruce stands, a cedar swamp, pond views, and woodlands. Trout are stocked yearly in Cliff, Flax, Little Cliff, and Higgins ponds.
-
-## Calvert Cliffs State Park (`mdcalvertcliffssp`)
-
-Problems: The text claims the cliffs extend for 24 miles, while the source text states they extend for 25 miles.
-
-Judge: The distance mentioned in the text contradicts the specific measurement provided in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Calvert Cliffs State Park is a Maryland state park in Lusby, Calvert County, Maryland. It protects a portion of the cliffs that extend for 24 miles along the eastern flank of the Calvert Peninsula on the west side of the Chesapeake Bay. The state park is known for the abundance of mainly Middle Miocene sub-epoch fossils found on the shoreline.
-
-Why: The park provides a good record of the Middle Miocene Climate Transition and documents a minor mass extinction event known as the Middle Miocene disruption. It contains the type locality site of the Early to Middle Miocene Calvert Formation.
-
 ## Gunpowder Falls State Park (`mdgunpowderfalls`)
 
 Problems: near-duplicate of the draft for mdgunpowderfallssp
 
-Judge: The texts accurately reflect the information provided in the source text regarding the park's establishment date, size, location, and natural features. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Gunpowder Falls State Park is a Maryland state park established in 1959, covering 15,088 acres across northeastern Baltimore County and western Harford County, Maryland. Its natural features range from tidal marshes to rugged interior slopes along stream valleys.
+Story: Gunpowder Falls State Park is a Maryland state park established in 1959, covering 15,088 acres in northeastern Baltimore County and western Harford County. Its natural features range from tidal marshes to rugged interior slopes, and it is made up of six non-contiguous areas.
 
-Why: The park was established to protect the Gunpowder River and the Big and Little Gunpowder Falls, sheltering natural features that span tidal marshes to rugged interior slopes.
+Why: The park was established to protect the Gunpowder River and the Big and Little Gunpowder Falls, whose stream valleys primarily make up the park.
 
 ## Gunpowder Falls State Park (`mdgunpowderfallssp`)
 
-Problems: near-duplicate of the draft for mdgunpowderfalls
+Problems: The text states the park was established in 1959, but the source says the first property purchases occurred in 1960.; near-duplicate of the draft for mdgunpowderfalls
 
-Judge: The texts accurately reflect the information provided in the source text regarding the park's establishment date, size, location, and purpose. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The establishment date provided in the text contradicts the specific timeline of property acquisition mentioned in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Gunpowder Falls State Park is a Maryland state park established in 1959 covering 15,088 acres in northeastern Baltimore County and western Harford County, Maryland. Its natural features range from tidal marshes to rugged interior slopes, and it comprises six non-contiguous areas.
+Story: Gunpowder Falls State Park is a Maryland state park established in 1959. It covers 15,088 acres in northeastern Baltimore County and western Harford County, Maryland, featuring natural landscapes from tidal marshes to rugged interior slopes.
 
-Why: The park was established to protect the Gunpowder River and the Big and Little Gunpowder Falls, and is managed by the Maryland Department of Natural Resources.
+Why: The park was established to protect the Gunpowder River and the Big and Little Gunpowder Falls, whose stream valleys primarily make up the park.
 
 ## Rocky Gap Sp (`mdrockygapsp`)
 

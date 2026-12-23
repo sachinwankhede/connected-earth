@@ -1,21 +1,21 @@
 {
- "story": "A. H. Stephens State Park is a forest located in Crawfordville, Georgia, USA. The park covers 1,177 acres and contains mill ponds for fishing and nature trails.",
- "matters": "The park provides a natural habitat for various plants and animals, including sweetgum, red maple, and white-tailed deer.",
+ "story": "A. H. Stephens State Park is a 1,177 acres Georgia state park located in Crawfordville. It is named for Alexander H. Stephens and contains his home, Liberty Hall, along with a museum that houses American Civil War artifacts.",
+ "matters": "The park is listed on the National Register of Historic Places as A. H. Stephens State Park and includes Colonial Revival and Rustic Style architecture.",
  "id": "gaahstephens",
  "name": "A. H. Stephens State Park",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 1860,
-  "candidatesTokenCount": 74,
-  "totalTokenCount": 1934,
+  "promptTokenCount": 1898,
+  "candidatesTokenCount": 95,
+  "totalTokenCount": 1993,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1860
+    "tokenCount": 1898
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-14T12:17:56+00:00"
+ "at": "2026-12-23T20:04:05+00:00"
 }
