@@ -1,6 +1,6 @@
 {
  "latin": "Canis lupaster",
- "name": "African golden wolf",
+ "name": "African wolf",
  "tl": 3,
  "wiki": "African golden wolf",
  "desc": "A generalist canid that eats rodents, hares and carrion. Ethiopian wolves usually win encounters with it, though it is not a rodent specialist.",
@@ -29,9 +29,15 @@
   "rank": "SPECIES",
   "src": "gbif"
  },
+ "cons": {
+  "c": "LC",
+  "q": "Q105272263",
+  "at": "2026-12-18"
+ },
  "nameFrom": {
-  "src": "wikipedia-title",
-  "at": "2026-12-23"
+  "src": "gbif",
+  "at": "2026-12-19",
+  "id": "8702600"
  },
  "tlFrom": {
   "rule": "legacy",
@@ -39,8 +45,5 @@
  },
  "descFrom": {
   "rule": "legacy"
- },
- "alsoCalled": [
-  "African wolf"
- ]
+ }
 }

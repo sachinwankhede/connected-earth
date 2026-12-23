@@ -28,6 +28,11 @@
   "rank": "SPECIES",
   "src": "gbif"
  },
+ "cons": {
+  "c": "VU",
+  "q": "Q2013403",
+  "at": "2026-12-18"
+ },
  "nameFrom": {
   "src": "wikipedia-redirect",
   "at": "2026-12-19"
