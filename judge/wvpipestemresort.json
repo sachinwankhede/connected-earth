@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate to the source material and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Pipestem Resort State Park is a 4,050-acre state park located in southern West Virginia, on the border between Mercer and Summers counties. It sits in the gorge of the Bluestone River and officially opened on Memorial Day 1970.",
+ "matters": "The park features a nature center with displays of native plants and animals that offers nature programs.",
+ "id": "wvpipestemresort",
+ "name": "Pipestem Resort State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3091,
+  "candidatesTokenCount": 41,
+  "totalTokenCount": 3132,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3091
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T04:23:10+00:00"
+}

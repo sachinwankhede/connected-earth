@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and use appropriate language for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "North Bend State Park sits on 2,459 acres along the North Fork of the Hughes River in Ritchie County near Harrisville, West Virginia. The park is named after the sharp bend in the river that formed three sides of the original park boundary, and it includes a 72-mile hiking and biking corridor called the North Bend Rail Trail.",
+ "matters": "A new 305 acre lake was recently added to the park, which also features a handicapped fishing pier and an Extra Mile Trail suitable for wheelchairs.",
+ "id": "wvnorthbend",
+ "name": "North Bend State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2227,
+  "candidatesTokenCount": 34,
+  "totalTokenCount": 2261,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2227
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T04:22:55+00:00"
+}
