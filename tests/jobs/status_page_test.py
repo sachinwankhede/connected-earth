@@ -23,7 +23,7 @@ assert {'Species rows', 'Group rows', 'Accepted by design (checked and left as t
 assert {x['label']: x['value'] for x in a['fixfirst']['stats']}['Accepted by design (checked and left as they are)'] == len(a['accepted'])
 _t = {x['label']: x for x in a['fixfirst']['stats'] if x.get('stage') == 'main'}   # the "where did this come from" counts (owner, 22 Dec): each present, never above its total
 for label in ('Species with a conservation status', 'Conservation statuses with the day they were read', 'Species names with their source and day', 'Trophic levels with their rule and day', 'Species descriptions with their rule',
-              'Places with all four base nodes (sunlight, rainfall, soil, decomposers)', 'Place text (blurb, notes, tip) with its rule and day', 'Stories with a record of their source page', 'Food webs with a record of what they were built from', 'Eating links with their evidence'):
+              'Places with all four base nodes (sunlight, rainfall, soil, decomposers)', 'Card lines (blurb, notes, tip) with their rule and day', 'Stories with a record of their source page', 'Food webs with a record of what they were built from', 'Eating links with their evidence'):
     assert label in _t and 0 <= _t[label]['value'] <= _t[label]['of'], label
 tb = a['tables']; assert set(tb) == {'main', 'pilot'} and set(tb['main']) == {'Places', 'Species', 'Journeys'} and all(r['complete'] or r['sourced'] for st in tb.values() for v in st.values() for r in v)
 assert all(0 <= x[0] <= x[1] for st in tb.values() for v in st.values() for r in v for x in (r['complete'], r['sourced']) if x) and all(r['count'] > 0 for st in tb.values() for v in st.values() for r in v)   # one line per field: count, complete, sourced; main and pilot apart (owner, 22 Dec)
