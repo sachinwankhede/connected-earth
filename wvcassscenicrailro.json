@@ -1,0 +1,21 @@
+{
+ "story": "Cass Scenic Railroad State Park is located in Cass, Pocahontas County, West Virginia, USA. It includes the historic company town of Cass and a heritage railway founded in 1901. Visitors ride historic converted log cars pushed by geared logging locomotives up Back Allegheny Mountain.",
+ "matters": "The park preserves a piece of the history of the timber industry in West Virginia, featuring the former company town and rare locomotives maintained by a dedicated shop crew.",
+ "id": "wvcassscenicrailro",
+ "name": "Cass Scenic Railroad State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3125,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 3222,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3125
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:28:01+00:00"
+}

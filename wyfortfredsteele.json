@@ -1,0 +1,21 @@
+{
+ "story": "Fort Fred Steele State Historic Site is located in Wyoming, USA, where the railroad crossed the North Platte River in Carbon County, Wyoming. Built in 1868, the fort was established to protect the newly built Union Pacific Railroad from attacks by Native Americans during construction of the transcontinental railroad in the United States.",
+ "matters": "The fort was one of three forts built on the line, alongside Fort Sanders and Fort D.A. Russell. It provided both military protection and law enforcement for the region.",
+ "id": "wyfortfredsteele",
+ "name": "Fort Fred Steele State Historic Site",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2340,
+  "candidatesTokenCount": 115,
+  "totalTokenCount": 2455,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2340
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:32:58+00:00"
+}

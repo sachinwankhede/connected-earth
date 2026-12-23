@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Thunder Basin National Grassland is located in northeastern Wyoming in the Powder River Basin between the Big Horn Mountains and the Black Hills. The Grassland ranges in elevation from 3,600 to 5,200 feet and features a semi-arid climate. It is home to over 100 species of birds, large herbivores, small mammals, and predators.",
+ "matters": "Thunder Basin National Grassland is found along the transition zone between the Great Plains to the east and the sagebrush steppe to the west. Active black-tailed prairie dog colonies support breeding habitat for the imperiled mountain plover.",
+ "id": "usthunderbasinnationalgr",
+ "name": "Thunder Basin National Grassland",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3552,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3597,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3552
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:37:15+00:00"
+}

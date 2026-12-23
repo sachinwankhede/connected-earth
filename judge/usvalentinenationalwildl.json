@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate to the source material and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Valentine National Wildlife Refuge is located in the U.S. state of Nebraska and includes 19,131 acres. Numerous lakes and ponds are located on the refuge, fed by underground seeps and springs. Coyote, blanding's turtle, prairie grouse, white-tailed and Mule deer are commonly found by visitors in this refuge.",
+ "matters": "The refuge protects a portion of the largest remaining area of tall and mid grass prairie in the United States.",
+ "id": "usvalentinenationalwildl",
+ "name": "Valentine National Wildlife Refuge",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3737,
+  "candidatesTokenCount": 41,
+  "totalTokenCount": 3778,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3737
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:39:07+00:00"
+}

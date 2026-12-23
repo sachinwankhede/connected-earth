@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-842 passed, 121 flagged. Read only these; the judge flags or passes and never edits.
+867 passed, 121 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 

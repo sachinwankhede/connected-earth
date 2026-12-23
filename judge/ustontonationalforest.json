@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Tonto National Forest is located in Arizona, USA, and encompasses 2,873,200 acres. It is the largest of the six national forests in Arizona and the ninth largest in the United States. Its scenery ranges from the Sonoran Desert to the ponderosa pine forests.",
+ "matters": "The Tonto National Forest provides a home for many wildlife species, including bald eagles, New Mexico black bears, and American peregrine falcons.",
+ "id": "ustontonationalforest",
+ "name": "Tonto National Forest",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3578,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3623,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3578
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:37:31+00:00"
+}

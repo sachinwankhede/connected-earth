@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Stillwater National Wildlife Refuge is a National Wildlife Refuge of the United States in Nevada. Established in 1949, it encompasses 79,570 acres in the Lahontan Valley. The area is well known for its rich and diverse wetlands.",
+ "matters": "The Stillwater wetlands are designated a site of international importance because hundreds of thousands of shorebirds pass through during migration. More than 280 species have been sighted in the area.",
+ "id": "usstillwaternationalwild",
+ "name": "Stillwater National Wildlife Refuge",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2464,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2510,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2464
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:35:57+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, supported by the source, and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Shiawassee National Wildlife Refuge is a National Wildlife Refuge in Saginaw County in the central portion of the lower peninsula of Michigan, established in 1953 to provide habitat for migratory waterfowl. It covers 9,870.35 acres and is known locally as the Shiawassee Flats. Over 265 species of birds have been documented on the refuge.",
+ "matters": "It lies in the Saginaw Bay watershed, historically one of the largest and most productive wetland ecosystems in Michigan, and is designated as an Important Bird Area for its global significance to migratory waterfowl.",
+ "id": "usshiawasseenationalwild",
+ "name": "Shiawassee National Wildlife Refuge",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4464,
+  "candidatesTokenCount": 35,
+  "totalTokenCount": 4499,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4464
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:35:10+00:00"
+}

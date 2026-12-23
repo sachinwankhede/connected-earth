@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-1241 accepted by the checks, 110 rejected. Nothing here is in a place file yet. Read one page at a time:
+1264 accepted by the checks, 112 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to Frank Jackson State Park
 - [REVIEW-02.md](REVIEW-02.md): Gulf State Park to Crater of Diamonds State Park
@@ -77,12 +77,14 @@
 - [REVIEW-73.md](REVIEW-73.md): Fernando de Noronha Archipelago to Eduardo Avaroa Andean Fauna National Reserve
 - [REVIEW-74.md](REVIEW-74.md): Península Valdés to Kinnickinnic State Park
 - [REVIEW-75.md](REVIEW-75.md): Menominee River State Park and Recreation Area to Babcock State Park
-- [REVIEW-76.md](REVIEW-76.md): Blackwater Falls State Park to Ulu Temburong National Park
-- [REVIEW-77.md](REVIEW-77.md): Pirin National Park to Falkland Islands: Saunders Island and surrounding sea
-- [REVIEW-78.md](REVIEW-78.md): Colo-i-Suva Forest Reserve to The Burren
-- [REVIEW-79.md](REVIEW-79.md): Hula Valley (Hula Nature Reserve and Agamon Hula) to Curonian Spit
-- [REVIEW-80.md](REVIEW-80.md): Müllerthal and Upper Sûre forests to Nyungwe Forest National Park
-- [REVIEW-81.md](REVIEW-81.md): Farasan Islands Marine Reserve to Nino Konis Santana National Park
-- [REVIEW-82.md](REVIEW-82.md): Fazao-Malfakassa National Park to Cape Cod National Seashore
-- [REVIEW-83.md](REVIEW-83.md): Pascagoula River to South Luangwa National Park
-- [REVIEW-rejected.md](REVIEW-rejected.md): 110 drafts the checks refused
+- [REVIEW-76.md](REVIEW-76.md): Blackwater Falls State Park to Tygart Lake State Park
+- [REVIEW-77.md](REVIEW-77.md): Watoga State Park to Karavasta Lagoon (Divjaka-Karavasta National Park)
+- [REVIEW-78.md](REVIEW-78.md): Khosrov Forest State Reserve to Sumava National Park
+- [REVIEW-79.md](REVIEW-79.md): Lake Abbe to Northeast Greenland National Park
+- [REVIEW-80.md](REVIEW-80.md): Mount Nimba Strict Nature Reserve to Sharr Mountains National Park
+- [REVIEW-81.md](REVIEW-81.md): Bubiyan Island and Kuwait Bay to Cross River National Park
+- [REVIEW-82.md](REVIEW-82.md): Ras al Jinz Turtle Reserve and Arabian Sea coast to Marovo Lagoon
+- [REVIEW-83.md](REVIEW-83.md): Lag Badana National Park (Bush-Bush) to Cabo Polonio National Park
+- [REVIEW-84.md](REVIEW-84.md): Mobile-Tensaw River Delta to Narragansett Bay and Block Island
+- [REVIEW-85.md](REVIEW-85.md): Green Mountain National Forest to South Luangwa National Park
+- [REVIEW-rejected.md](REVIEW-rejected.md): 112 drafts the checks refused

@@ -1,0 +1,21 @@
+{
+ "story": "Cedar Creek State Park is sited on 2,588 acres along Cedar Creek in Gilmer County, West Virginia. Two of the buildings at the park are historical restorations of pioneer days.",
+ "matters": "The park features historical buildings including a log cabin and the Pine Run One Room School.",
+ "id": "wvcedarcreek",
+ "name": "Cedar Creek State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1803,
+  "candidatesTokenCount": 72,
+  "totalTokenCount": 1875,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1803
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:28:19+00:00"
+}

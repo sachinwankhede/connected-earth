@@ -1,0 +1,21 @@
+{
+ "story": "Glendo Reservoir State Park is located in Wyoming, USA. Animals such as the mule deer, pronghorn, and Canada goose live there.",
+ "matters": "The park provides a home for various species like the American goldfinch and the raccoon.",
+ "id": "wyglendoreservoir",
+ "name": "Glendo Reservoir State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1527,
+  "candidatesTokenCount": 62,
+  "totalTokenCount": 1589,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1527
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:33:32+00:00"
+}

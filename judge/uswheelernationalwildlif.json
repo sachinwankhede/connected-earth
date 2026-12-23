@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source file and are written in a tone appropriate for a general audience.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Wheeler National Wildlife Refuge is a 35,000-acre national wildlife refuge located along the Tennessee River near Decatur, Alabama. Established in 1938 by executive order of President Franklin D. Roosevelt, it was the first national wildlife refuge to be overlain on a multipurpose reservoir.",
+ "matters": "The area was established to provide a habitat for wintering and migrating birds in the Eastern United States. It provides a home for Alabama's largest duck population and its only significant concentration of wintering Canada geese.",
+ "id": "uswheelernationalwildlif",
+ "name": "Wheeler National Wildlife Refuge",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4775,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 4823,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4775
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:39:39+00:00"
+}

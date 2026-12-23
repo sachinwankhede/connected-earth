@@ -1,0 +1,21 @@
+{
+ "story": "Holly River State Park is a state park located in Webster County, West Virginia. Situated on the Left Fork of the Holly River near the town of Hacker Valley, it is the second largest park in the West Virginia state park system with a total of 8,294 acres.",
+ "matters": "The park provides a natural habitat for species such as the white-tailed deer and large white trillium, and it connects with other local streams and forest areas in West Virginia.",
+ "id": "wvhollyriver",
+ "name": "Holly River State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2645,
+  "candidatesTokenCount": 109,
+  "totalTokenCount": 2754,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2645
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:29:13+00:00"
+}

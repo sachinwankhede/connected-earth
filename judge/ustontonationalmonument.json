@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Tonto National Monument is located in the Superstition Mountains, in Gila County of central Arizona. It lies on the northeastern edge of the Sonoran Desert ecoregion, featuring well-preserved cliff dwellings occupied by the Salado culture during the 13th, 14th, and early 15th centuries.",
+ "matters": "The area includes a lush riparian area supported by the Salt River and is surrounded by the Tonto National Forest, serving as a home for native animals and characteristic saguaro cacti.",
+ "id": "ustontonationalmonument",
+ "name": "Tonto National Monument",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1662,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1707,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1662
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:37:47+00:00"
+}

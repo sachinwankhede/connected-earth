@@ -1,0 +1,21 @@
+{
+ "story": "Hot Springs State Park is a public recreation area in Thermopolis, Wyoming, known for its hot springs. A small herd of bison was established in 1916 and maintained at 15 animals. The park features a suspension foot bridge across the Big Horn River and terraces made of naturally forming travertine.",
+ "matters": "Designated as the State Bison Herd, the bison are maintained according to the carrying capacity of the pasture. The petroglyph site at Legend Rock is also part of the park.",
+ "id": "wyhotsprings",
+ "name": "Hot Springs State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3431,
+  "candidatesTokenCount": 109,
+  "totalTokenCount": 3540,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3431
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:34:21+00:00"
+}

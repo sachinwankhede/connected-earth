@@ -1,0 +1,21 @@
+{
+ "story": "Droop Mountain Battlefield State Park in Pocahontas County, West Virginia, was dedicated on July 4, 1928, as the first state park in West Virginia. It was the site of the Battle of Droop Mountain, the last major battle of the American Civil War in the state.",
+ "matters": "The park is near Beartown State Park and Watoga State Park and was placed on the National Register of Historic Places in 1970.",
+ "id": "wvdroopmountainbat",
+ "name": "Droop Mountain Battlefield State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2052,
+  "candidatesTokenCount": 103,
+  "totalTokenCount": 2155,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2052
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:28:55+00:00"
+}

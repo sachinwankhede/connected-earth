@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate based on the provided source material and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Wichita Mountains Wildlife Refuge is located in southwestern Oklahoma near Lawton. Measuring about 59,020 acres, it has protected unique wildlife habitats since 1901 and is the oldest managed wildlife facility in the United States Fish and Wildlife Service system. The refuge hosts a great diversity of species.",
+ "matters": "The refuge was important in saving the American buffalo from extinction. It is also one of the remaining homes of the black-capped vireo.",
+ "id": "uswichitamountainswildli",
+ "name": "Wichita Mountains Wildlife Refuge",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3724,
+  "candidatesTokenCount": 44,
+  "totalTokenCount": 3768,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3724
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:40:26+00:00"
+}

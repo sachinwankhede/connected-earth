@@ -630,6 +630,18 @@ Story: Hartman Creek State Park is a 1,417-acre Wisconsin state park near Waupac
 
 Why: The hiking trails include a section of the Ice Age National Scenic Trail.
 
+## Canaan Valley Resort State Park (`wvcanaanvalleyreso`) - matters has 78 characters (the place check needs 80 to 520)
+
+Story: Canaan Valley Resort State Park is a state park located in the eastern United States, within Canaan Valley in Tucker County, West Virginia. Established in 1971, it sits in the highest valley east of the Mississippi River.
+
+Why: The park contains the second-largest inland wetland area in the United States.
+
+## Chief Logan State Park (`wvchieflogan`) - matters has 62 characters (the place check needs 80 to 520)
+
+Story: Chief Logan State Park is located on 3,988 acres about 4 miles north of Logan in Logan County, West Virginia, United States. It features a wildlife exhibit with animals native to West Virginia, including black bears, bobcats, barred owls, red-shouldered hawks, wild boar and native reptiles.
+
+Why: The wildlife exhibit features animals native to West Virginia.
+
 ## Kolkheti National Park (`xgeorgia`) - matters has 45 words (limit 40)
 
 Story: Kolkheti National Park is located in western Georgia on a coastal plain on the Black Sea. Established between 1998 and 1999, it covers an area of 28,940 hectares. It protects unique forests, wetlands, and a high number of threatened species.

@@ -1,0 +1,21 @@
+{
+ "story": "Guernsey Reservoir State Park is located in Wyoming, USA. It is home to various species such as the common sunflower, American goldfinch, and coyote.",
+ "matters": "The park provides a habitat for recorded species where animals like the American goldfinch eat common sunflowers and coyotes prey on gopher snakes.",
+ "id": "wyguernseyreservoi",
+ "name": "Guernsey Reservoir State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2012,
+  "candidatesTokenCount": 76,
+  "totalTokenCount": 2088,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2012
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:33:50+00:00"
+}

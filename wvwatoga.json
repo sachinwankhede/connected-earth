@@ -1,0 +1,21 @@
+{
+ "story": "Watoga State Park is the largest of West Virginia's state parks, covering slightly over 10,100 acres near Seebert in Pocahontas County. Its name comes from the Cherokee word for starry waters, and it first opened on July 1, 1937.",
+ "matters": "The park is home to one of the darkest night skies of all of West Virginia State Parks and contains the 400-acre Fred E. Brooks Memorial Arboretum.",
+ "id": "wvwatoga",
+ "name": "Watoga State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2936,
+  "candidatesTokenCount": 111,
+  "totalTokenCount": 3047,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2936
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:31:10+00:00"
+}

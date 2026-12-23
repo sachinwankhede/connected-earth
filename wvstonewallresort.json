@@ -1,0 +1,21 @@
+{
+ "story": "Stonewall Jackson Lake State Park is a state park along the shores of Stonewall Jackson Lake in the U.S. state of West Virginia. The original park was completed in 1990 and consisted of a campground, marina, multi-purpose building, and park offices. For marketing purposes, the resort is referred to as Stonewall Resort and Stonewall Resort State Park.",
+ "matters": "The park provides fishing and boating in Stonewall Jackson Lake, which is an impoundment on the West Fork River.",
+ "id": "wvstonewallresort",
+ "name": "Stonewall Resort State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3164,
+  "candidatesTokenCount": 118,
+  "totalTokenCount": 3282,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3164
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:30:38+00:00"
+}

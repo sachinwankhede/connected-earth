@@ -1,0 +1,21 @@
+{
+ "story": "Tygart Lake State Park sits on 391 acres along the shores of Tygart Lake in Taylor County near Grafton, West Virginia, United States. Visitors can enjoy hiking trails, boating, fishing, swimming, and camping.",
+ "matters": "The park provides a natural habitat for various recorded local species including white-tailed deer, sugar maple, and white oak.",
+ "id": "wvtygartlake",
+ "name": "Tygart Lake State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2797,
+  "candidatesTokenCount": 88,
+  "totalTokenCount": 2885,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2797
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:30:54+00:00"
+}

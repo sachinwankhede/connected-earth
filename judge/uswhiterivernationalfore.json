@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate to the source material and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "White River National Forest is a National Forest in northwest Colorado. It contains 2,285,970 acres and is named after the White River that passes through its northern section. It is the most visited National Forest in the United States.",
+ "matters": "The forest provides significant habitat for deer, elk, mountain sheep, mountain goat, bear, mountain lion, bobcat, lynx, moose, raptors, waterfowl, trout and many other species of wildlife.",
+ "id": "uswhiterivernationalfore",
+ "name": "White River National Forest",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3656,
+  "candidatesTokenCount": 33,
+  "totalTokenCount": 3689,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3656
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:40:10+00:00"
+}
