@@ -844,17 +844,5 @@
 "title": "Nuratau Mountains"
 },
 "status": "none"
-},
-"yellowstone": {
-"attempts": 3,
-"checkedAt": "2026-12-23T12:06:30.294170+00:00",
-"expiresAt": "2026-12-23T20:06:30.294170+00:00",
-"inputs": {
-"lat": 44.6,
-"lon": -110.5,
-"name": "Greater Yellowstone",
-"title": "Yellowstone National Park"
-},
-"status": "none"
 }
 }
