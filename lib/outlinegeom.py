@@ -44,7 +44,11 @@ def search_wkt(rings, margin_km=2.0, max_chars=3200):
     if not polys: return None
     g = unary_union(polys).buffer(max(margin_km, 0.0))
     if g.is_empty or not g.is_valid: return None
-    for tol in (0.05, 0.1, 0.2, 0.4, 0.8, 1.6, 3.2, 6.4):
+    widest = 0.025 * math.sqrt(g.area)   # km: a very large region (the Amazon) may be drawn more roughly, by up to 2.5% of its width, rather than fall back to a small circle
+    tols = [0.05, 0.1, 0.2, 0.4, 0.8, 1.6, 3.2, 6.4] + [t for t in (12.8, 25.6, 51.2) if t <= widest]
+    if widest > 12.8:   # and its slivers and gaps are not worth their length
+        g = unary_union([Polygon(p.exterior.coords) for p in getattr(g, 'geoms', [g]) if p.area >= 0.001 * g.area])
+    for tol in tols:
         s = g.simplify(tol)
         if s.is_empty or not s.is_valid: continue
         s = _scale(s, xfact=1 / kx, yfact=1 / KM_LAT, origin=(0, 0))   # km back to degrees
