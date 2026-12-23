@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-912 passed, 126 flagged. Read only these; the judge flags or passes and never edits.
+935 passed, 128 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -1261,4 +1261,24 @@ Judge: The STORY text provides an incomplete description of the Button Point Nat
 Story: Button Bay State Park is a 253-acre state park located on the shore of Button Bay on Lake Champlain in Ferrisburgh, Vermont, United States. The park includes the Button Point Natural Area, featuring a 2-acre Button Island and an 8-acre peninsula with a mature forest stand.
 
 Why: The park provides a home for wildlife watching and includes the Button Point Natural Area, which features a mature forest stand on an 8-acre peninsula.
+
+## Columbia Hills State Park (`wacolumbiahills`)
+
+Problems: The text refers to the park as 'Columbia Hills State Park' while the source identifies it as 'Columbia Hills Historical State Park'.
+
+Judge: The name of the park is incomplete according to the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Columbia Hills State Park is a Washington state park located in Klickitat County. Created in 2003, the park occupies 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. It features petroglyph panels saved from inundation by the nearby Dalles Dam.
+
+Why: The park provides a public recreation area featuring camping, boating, picnicking, fishing, swimming, windsurfing, rock climbing, and hiking on twelve miles of trails.
+
+## Miller Peninsula (`wamillerpeninsula`)
+
+Problems: The phrase 'preys on the glaucous-winged gull' is unsuited to children.
+
+Judge: While the biological claim is supported by the source, the description of predation is too graphic for a children-friendly nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Miller Peninsula State Park is located on the north side of the Miller Peninsula in Washington, USA. The park contains 2,884 acres of public land that is mostly undeveloped.
+
+Why: The park is home to species such as the bald eagle, which preys on the glaucous-winged gull.
 

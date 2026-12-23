@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Green River Reservoir State Park is an undeveloped 5,500-acre state park located in the towns of Hyde Park and Eden, Vermont. It features 27 remote campsites around the reservoir that can be reached only by boat.",
+ "matters": "The park allows only low-impact recreational use on and around the reservoir. Activities include wildlife watching, camping, swimming, boating, fishing, and picnicking.",
+ "id": "vtgreenriverreserv",
+ "name": "Green River Reservoir State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2711,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 2748,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2711
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T01:32:36+00:00"
+}

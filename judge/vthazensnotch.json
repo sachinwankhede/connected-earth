@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Hazen's Notch State Park is a 307-acre state park located in the town of Westfield, Vermont, United States. It features the height of land of Hazen's Notch, a mountain pass in the northern Green Mountains of Vermont.",
+ "matters": "The park includes the 273-acre Hazen's Notch Natural Area, which features cliffs of serpentine rock that support rare alpine and serpentine-adapted plant species, and where peregrine falcons have nested historically.",
+ "id": "vthazensnotch",
+ "name": "Hazen's Notch State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2002,
+  "candidatesTokenCount": 38,
+  "totalTokenCount": 2040,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2002
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T01:32:52+00:00"
+}

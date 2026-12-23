@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Leadbetter Point State Park is a nature preserve and public recreation area located sixteen miles north of Long Beach, Washington. It is bounded by the Pacific Ocean to the west and Willapa Bay to the east.",
+ "matters": "The state park shares a border with the Willapa National Wildlife Refuge. Hines Marsh holds wintering grounds for trumpeter swans.",
+ "id": "waleadbetterpoint",
+ "name": "Leadbetter Point State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2062,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2108,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2062
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T01:37:23+00:00"
+}

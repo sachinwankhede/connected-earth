@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Jamaica State Park is a 772-acre state park located on the shore of the West River in Vermont, United States. It features a nature center, the 211-acre Hamilton Falls Natural Area, and a section of the West River Trail leading up to Ball Mountain Dam.",
+ "matters": "The park includes the 211-acre Hamilton Falls Natural Area where Cobb Brook has several waterfalls, including Hamilton Falls which drops 40 to 50 feet into a large pool.",
+ "id": "vtjamaica",
+ "name": "Jamaica State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2670,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2716,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2670
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T01:33:08+00:00"
+}

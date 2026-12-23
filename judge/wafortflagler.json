@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Fort Flagler State Park occupies 1,451 acres at the northern end of Marrowstone Island in Washington. Established in 1897 as a Coast Artillery fort, it once guarded Admiralty Inlet alongside Fort Worden and Fort Casey. Today, the public recreation area features hiking and biking trails, campsites, and historical buildings.",
+ "matters": "The fort was part of a military strategy where three fortresses created a triangle of fire with huge guns to guard Admiralty Inlet, the nautical entrance to Puget Sound.",
+ "id": "wafortflagler",
+ "name": "Fort Flagler State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2835,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2880,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2835
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T01:36:51+00:00"
+}

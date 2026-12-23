@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the park's location, size, and features.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Fields Spring State Park is a public recreation area in southeastern Washington. It covers 828 acres and offers routes to the top of Puffer Butte with scenic views of the Wallowa Mountains and surrounding river basins.",
+ "matters": "The park provides routes to the top of Puffer Butte, offering scenic views of the Wallowa Mountains as well as the Grande Ronde River and Snake River basins.",
+ "id": "wafieldsspring",
+ "name": "Fields Spring State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1942,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 1990,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1942
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T01:36:36+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, child-friendly, and fully supported by the provided source text.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Elmore State Park is a state park located in Elmore, Vermont, United States. The park covers 755 acres, set between Lake Elmore and the summit of 2,608-foot Elmore Mountain. Some of its facilities were developed in the 1930s by the Civilian Conservation Corps.",
+ "matters": "The park includes Lake Elmore and Elmore Mountain, and features an observation tower at its summit. It has hiking trails, a sandy beach, and a campground.",
+ "id": "vtelmore",
+ "name": "Elmore State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3077,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 3119,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3077
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T01:32:05+00:00"
+}

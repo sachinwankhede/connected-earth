@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Nisqually State Park covers 1,300 acres of Washington, USA, near Eatonville. It opened in January 2016 and is jointly managed by the Washington State Parks and Recreation Commission and the Nisqually Indian Tribe.",
+ "matters": "The forested site features rivers that are known to be an important habitat for salmon. As of 2022, the park is surrounded by other protected lands including the UW Pack Experimental Forest and Nisqually Land Trust holdings.",
+ "id": "wanisqually",
+ "name": "Nisqually State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4847,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 4892,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4847
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T01:38:11+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The information provided in the texts is supported by the source data and is appropriate for a children's nature atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Perry Holbrook Memorial State Park is located in Vermont, USA. It is home to species such as the Moose, Snowshoe hare, and Black-capped Chickadee.",
+ "matters": "Wildlife interactions recorded here include the Moose eating Striped maple and the Snowshoe hare eating Canada Yew and Canadian Bunchberry.",
+ "id": "vtperryholbrookmem",
+ "name": "Perry Holbrook Memorial State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1525,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 1573,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1525
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T01:34:30+00:00"
+}
