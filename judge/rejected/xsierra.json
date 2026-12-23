@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the park is designated as a World Heritage Site as part of the Gola-Tiwai complex."
+ ],
+ "reason": "The source text states the park was designated as a World Heritage Site in 2025, but it does not support the claim that it is part of a 'Gola-Tiwai complex' in that specific context, and the phrasing implies a formal designation that is not clearly verified as a single entity in the provided source.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Gola Rainforest National Park protects Sierra Leone's largest tract of rainforest, covering 71,070 ha in the east of the country. It is home to western chimpanzees, pygmy hippopotamuses, and forest elephants.",
+ "matters": "The park forms part of the Upper Guinea Forest, a biodiversity hotspot that stretches from Guinea to Togo. It is designated as a World Heritage Site as part of the Gola-Tiwai complex.",
+ "id": "xsierra",
+ "name": "Gola Rainforest National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6306,
+  "candidatesTokenCount": 122,
+  "totalTokenCount": 6428,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6306
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T15:48:04+00:00",
+ "rejected": "The text claims the park is designated as a World Heritage Site as part of the Gola-Tiwai complex."
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the park's size, establishment date, and ecological significance, and the language is appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Nino Konis Santana National Park covers 1,236 square kilometres in Timor-Leste. Established on 15 August 2007, it is Timor-Leste's first national park and includes lowland, tropical, and monsoon forest as well as marine areas. The park is home to rare birds such as the critically endangered yellow-crested cockatoo.",
+ "matters": "It links important bird areas and includes part of the Coral Triangle, an underwater area containing great diversity of coral and coral reef fish. The park protects both nature and culture as a single unit for conservation.",
+ "id": "xtimor",
+ "name": "Nino Konis Santana National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6357,
+  "candidatesTokenCount": 57,
+  "totalTokenCount": 6414,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6357
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T15:52:23+00:00"
+}

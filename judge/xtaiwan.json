@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate based on the provided source material and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Yushan National Park covers a total area of 103,121 hectares in Taiwan. It contains more than thirty peaks over 3,000 metres in elevation, featuring many canyons, cliffs, and valleys. The park is home to a large variety of animals and plants.",
+ "matters": "The national park is an important nesting ground for the Taiwanese population of the mountain hawk-eagle. It also shelters the Formosan black bear, which is an endangered species endemic to Taiwan.",
+ "id": "xtaiwan",
+ "name": "Yushan National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6909,
+  "candidatesTokenCount": 44,
+  "totalTokenCount": 6953,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6909
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T15:51:46+00:00"
+}

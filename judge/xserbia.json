@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source material and are written in a tone appropriate for a children's nature atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Đerdap National Park stretches along the right bank of the Danube River in Serbia. Established in 1974, the forest park spans 63,786.5 hectares and features the long Đerdap gorge, mountainous terrain, caves, and springs.",
+ "matters": "The heavily forested area is rich in animal life and provides a protected habitat for diverse plant species and rare wildlife such as the Eurasian lynx.",
+ "id": "xserbia",
+ "name": "Đerdap National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 8003,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 8045,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 8003
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T15:47:48+00:00"
+}

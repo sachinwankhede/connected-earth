@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1100 passed, 152 flagged. Read only these; the judge flags or passes and never edits.
+1117 passed, 160 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -1521,4 +1521,84 @@ Judge: The source text explicitly states that vegetation in the reserve's landsc
 Story: Al Reem Biosphere Reserve covers 120,000 hectares of northwest Qatar. Established in 2005, this inhabited area includes semi-arid desert landscapes and is home to gazelles and Arabian oryx. Due to its dense vegetation, the reserve is of great importance for the people of Qatar.
 
 Why: The reserve is part of the World Network of Biosphere Reserves in the Arab States and helps protect native desert wildlife such as the Arabian oryx and Arabian gazelle.
+
+## Djoudj National Bird Sanctuary (`xsenegal`)
+
+Problems: The text claims the sanctuary contains manatees, but the source text does not mention manatees.
+
+Judge: The claim about manatees is not supported by the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Djoudj National Bird Sanctuary lies on the southeast bank of the Senegal River in Senegal. Covering an area of 16,000 hectares, it is the world's 3rd largest ornithological reserve. It provides wetland habitats for large populations of pelicans, flamingos, crocodiles, and manatees.
+
+Why: It is a World Heritage Site that serves as a very popular wintering site for migrating birds crossing the Sahara, including aquatic warblers and millions of other birds.
+
+## Gola Rainforest National Park (`xsierra`)
+
+Problems: The text claims the park is designated as a World Heritage Site as part of the Gola-Tiwai complex.
+
+Judge: The source text states the park was designated as a World Heritage Site in 2025, but it does not support the claim that it is part of a 'Gola-Tiwai complex' in that specific context, and the phrasing implies a formal designation that is not clearly verified as a single entity in the provided source. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Gola Rainforest National Park protects Sierra Leone's largest tract of rainforest, covering 71,070 ha in the east of the country. It is home to western chimpanzees, pygmy hippopotamuses, and forest elephants.
+
+Why: The park forms part of the Upper Guinea Forest, a biodiversity hotspot that stretches from Guinea to Togo. It is designated as a World Heritage Site as part of the Gola-Tiwai complex.
+
+## Korean Demilitarized Zone (`xskorea`)
+
+Problems: The text states the Korean Demilitarized Zone is 'in South Korea'.
+
+Judge: The source text clarifies that the Korean Demilitarized Zone is a border barrier between North and South Korea, not located solely within South Korea. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: The Korean Demilitarized Zone is a strip of land running across the Korean Peninsula in South Korea. Established in 1953, it is 250 kilometers long and about 4 kilometers wide, serving as a heavily militarized border barrier.
+
+Why: A population of the long-tailed goral, an endangered species classified as South Korean natural monument 217, exists in the Korean Demilitarized Zone.
+
+## Lag Badana National Park (Bush-Bush) (`xsomalia`)
+
+Problems: The text claims the park is a 'Lion Conservation Unit' and an 'Important Bird Area' without providing the source for these specific designations in the provided text.; The text mentions 'tiger' as a species in the park, but tigers are not native to Somalia or Africa.
+
+Judge: The text includes unsupported claims about conservation status and incorrectly lists a non-native species (tiger) as being present in the park. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Lag Badana National Park is a national park of Somalia located on the far southern coast, next to the border with Kenya. It was the first national park to be established in the country.
+
+Why: The protected area is considered a Lion Conservation Unit and has been designated an Important Bird Area by BirdLife International.
+
+## Syrian Steppe and Palmyra (`xsyria`)
+
+Problems: The texts claim the northern bald ibis and Egyptian vulture are visitors to the Syrian Steppe and Palmyra.; The source text does not list the northern bald ibis or Egyptian vulture as current inhabitants or visitors of the Syrian Steppe and Palmyra.
+
+Judge: The texts include species that are not supported by the provided source text as being present in the Syrian Steppe and Palmyra. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: The Syrian Steppe and Palmyra covers a desert region in Syria. It features open, rocky or gravelly desert pavement cut with occasional dry river valleys and oases. The ancient settlement of Palmyra is located here in an oasis surrounded by palms.
+
+Why: The Syrian Desert ecosystem includes plants like artemisia herba-alba and provides habitat for visitors such as the northern bald ibis and the Egyptian vulture.
+
+## Fazao-Malfakassa National Park (`xtogo`)
+
+Problems: The text claims the park is situated in 'semi-mountainous wetland'.
+
+Judge: The source text describes the park as 'semi-mountainous' but does not classify it as a 'wetland', which is a specific ecological term not supported by the provided research file. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Fazao-Malfakassa National Park is the largest of three national parks in Togo, situated in semi-mountainous wetland between the Kara Region and Centrale Region. Established in 1975, the park features rocky hills, savanna woodland, gallery forest, submontane forest, and grass-covered hilltops. It provides a home to various antelopes and elephants.
+
+Why: The park supports significant populations of many bird species, making it an Important Bird Area. It is also one of two sites in Togo included in the CITES Monitoring of Illegal Killing of Elephants Program.
+
+## Kaçkar Mountains National Park (`xturkey`)
+
+Problems: The text lists "wild chickens" as a species living in the park.
+
+Judge: The source text mentions "wild chickens" in a quote from Wikipedia, but this is not a recognized wild species in the park's ecology and is likely a colloquial or erroneous term included in the source, making it confusing or misleading for a nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Kaçkar Mountains National Park rises above the Black Sea coast in northeastern Turkey. Declared a national park in 1994, it features glaciated, alpine mountains with steep rocky peaks and mountain lakes. Wolves, bears, boars, feral goats, deer, jackals, and wild chickens live here.
+
+Why: The park provides a breeding habitat for the Caucasian grouse, a bird that breeds in the Caucasus and Pontic Mountains of northeast Turkey. It is a Near Threatened species with a declining population.
+
+## Cabo Polonio National Park (`xuruguay`)
+
+Problems: The claim that the park shelters the largest sea lion population in Uruguay is not supported by the provided source text.
+
+Judge: The source text mentions that the sea lion population in Cabo Polonio is the largest in Uruguay, but it does not state that the park itself shelters the largest population in the country, as the source text also identifies Lobos Island as a notable breeding colony. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Cabo Polonio National Park is situated on the coast and ocean of Rocha, Uruguay. It sits on a peninsula extending into the Atlantic Ocean and features an extensive field of mobile sand dunes reaching 30 metres in height. The area supports herbaceous and shrub ecosystems alongside 155 species of plants.
+
+Why: The park shelters the largest sea lion population in Uruguay. It is part of the ecoregion of the sedimentary basin of Laguna Merín and the Atlantic coast.
 

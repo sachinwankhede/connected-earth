@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the park is situated in 'semi-mountainous wetland'."
+ ],
+ "reason": "The source text describes the park as 'semi-mountainous' but does not classify it as a 'wetland', which is a specific ecological term not supported by the provided research file.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Fazao-Malfakassa National Park is the largest of three national parks in Togo, situated in semi-mountainous wetland between the Kara Region and Centrale Region. Established in 1975, the park features rocky hills, savanna woodland, gallery forest, submontane forest, and grass-covered hilltops. It provides a home to various antelopes and elephants.",
+ "matters": "The park supports significant populations of many bird species, making it an Important Bird Area. It is also one of two sites in Togo included in the CITES Monitoring of Illegal Killing of Elephants Program.",
+ "id": "xtogo",
+ "name": "Fazao-Malfakassa National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5294,
+  "candidatesTokenCount": 83,
+  "totalTokenCount": 5377,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5294
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T15:52:39+00:00",
+ "rejected": "The text claims the park is situated in 'semi-mountainous wetland'."
+}

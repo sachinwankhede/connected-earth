@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The claim that the park shelters the largest sea lion population in Uruguay is not supported by the provided source text."
+ ],
+ "reason": "The source text mentions that the sea lion population in Cabo Polonio is the largest in Uruguay, but it does not state that the park itself shelters the largest population in the country, as the source text also identifies Lobos Island as a notable breeding colony.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Cabo Polonio National Park is situated on the coast and ocean of Rocha, Uruguay. It sits on a peninsula extending into the Atlantic Ocean and features an extensive field of mobile sand dunes reaching 30 metres in height. The area supports herbaceous and shrub ecosystems alongside 155 species of plants.",
+ "matters": "The park shelters the largest sea lion population in Uruguay. It is part of the ecoregion of the sedimentary basin of Laguna Merín and the Atlantic coast.",
+ "id": "xuruguay",
+ "name": "Cabo Polonio National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7232,
+  "candidatesTokenCount": 103,
+  "totalTokenCount": 7335,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7232
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T15:54:49+00:00",
+ "rejected": "The claim that the park shelters the largest sea lion population in Uruguay is not supported by the provided source text."
+}

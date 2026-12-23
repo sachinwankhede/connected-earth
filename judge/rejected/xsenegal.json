@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the sanctuary contains manatees, but the source text does not mention manatees."
+ ],
+ "reason": "The claim about manatees is not supported by the provided source text.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Djoudj National Bird Sanctuary lies on the southeast bank of the Senegal River in Senegal. Covering an area of 16,000 hectares, it is the world's 3rd largest ornithological reserve. It provides wetland habitats for large populations of pelicans, flamingos, crocodiles, and manatees.",
+ "matters": "It is a World Heritage Site that serves as a very popular wintering site for migrating birds crossing the Sahara, including aquatic warblers and millions of other birds.",
+ "id": "xsenegal",
+ "name": "Djoudj National Bird Sanctuary",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6022,
+  "candidatesTokenCount": 66,
+  "totalTokenCount": 6088,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6022
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T15:47:32+00:00",
+ "rejected": "The text claims the sanctuary contains manatees, but the source text does not mention manatees."
+}

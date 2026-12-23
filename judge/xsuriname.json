@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Central Suriname Nature Reserve is a conservation unit in Suriname that preserves an area of pristine tropical rainforest. Created in 1998, it covers 16,000 square kilometres of montane and lowland primary forest, including granite domes and sections of the Guyana Highlands. It is known for large mammals like the jaguar and eight species of primates.",
+ "matters": "It is in the Guianan moist forests ecoregion and protects a pristine tropical rainforest ecosystem with over 5,000 different plants and endemic plant species. The reserve is supported for protected-area planning and management by Conservation International Suriname.",
+ "id": "xsuriname",
+ "name": "Central Suriname Nature Reserve",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6236,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 6281,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6236
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T15:51:15+00:00"
+}

@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text lists \"wild chickens\" as a species living in the park."
+ ],
+ "reason": "The source text mentions \"wild chickens\" in a quote from Wikipedia, but this is not a recognized wild species in the park's ecology and is likely a colloquial or erroneous term included in the source, making it confusing or misleading for a nature atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Kaçkar Mountains National Park rises above the Black Sea coast in northeastern Turkey. Declared a national park in 1994, it features glaciated, alpine mountains with steep rocky peaks and mountain lakes. Wolves, bears, boars, feral goats, deer, jackals, and wild chickens live here.",
+ "matters": "The park provides a breeding habitat for the Caucasian grouse, a bird that breeds in the Caucasus and Pontic Mountains of northeast Turkey. It is a Near Threatened species with a declining population.",
+ "id": "xturkey",
+ "name": "Kaçkar Mountains National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3999,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 4096,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3999
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T15:53:42+00:00",
+ "rejected": "The text lists \"wild chickens\" as a species living in the park."
+}

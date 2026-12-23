@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Tajik National Park is a national park and nature reserve in eastern Tajikistan that covers parts of the Pamir Mountains, the third-highest mountain system in the world. Established in 1992, it spans 26,116.74 square kilometres.",
+ "matters": "The park provides a habitat for wild animals including the snow leopard and Marco Polo sheep. It also includes the Fedchenko Glacier and Karakul Lake.",
+ "id": "xtajik",
+ "name": "Tajik National Park (Mountains of the Pamirs)",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6136,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 6181,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6136
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T15:52:07+00:00"
+}

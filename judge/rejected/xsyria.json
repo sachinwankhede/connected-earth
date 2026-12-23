@@ -1,0 +1,29 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The texts claim the northern bald ibis and Egyptian vulture are visitors to the Syrian Steppe and Palmyra.",
+  "The source text does not list the northern bald ibis or Egyptian vulture as current inhabitants or visitors of the Syrian Steppe and Palmyra."
+ ],
+ "reason": "The texts include species that are not supported by the provided source text as being present in the Syrian Steppe and Palmyra.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Syrian Steppe and Palmyra covers a desert region in Syria. It features open, rocky or gravelly desert pavement cut with occasional dry river valleys and oases. The ancient settlement of Palmyra is located here in an oasis surrounded by palms.",
+ "matters": "The Syrian Desert ecosystem includes plants like artemisia herba-alba and provides habitat for visitors such as the northern bald ibis and the Egyptian vulture.",
+ "id": "xsyria",
+ "name": "Syrian Steppe and Palmyra",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7087,
+  "candidatesTokenCount": 103,
+  "totalTokenCount": 7190,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7087
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T15:51:31+00:00",
+ "rejected": "The texts claim the northern bald ibis and Egyptian vulture are visitors to the Syrian Steppe and Palmyra.; The source text does not list the northern bald ibis or Egyptian vulture as current inhabitants or visitors of the Syrian Steppe and Palmyra."
+}

@@ -1,0 +1,29 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the park is a 'Lion Conservation Unit' and an 'Important Bird Area' without providing the source for these specific designations in the provided text.",
+  "The text mentions 'tiger' as a species in the park, but tigers are not native to Somalia or Africa."
+ ],
+ "reason": "The text includes unsupported claims about conservation status and incorrectly lists a non-native species (tiger) as being present in the park.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lag Badana National Park is a national park of Somalia located on the far southern coast, next to the border with Kenya. It was the first national park to be established in the country.",
+ "matters": "The protected area is considered a Lion Conservation Unit and has been designated an Important Bird Area by BirdLife International.",
+ "id": "xsomalia",
+ "name": "Lag Badana National Park (Bush-Bush)",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5510,
+  "candidatesTokenCount": 114,
+  "totalTokenCount": 5624,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5510
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T15:49:52+00:00",
+ "rejected": "The text claims the park is a 'Lion Conservation Unit' and an 'Important Bird Area' without providing the source for these specific designations in the provided text.; The text mentions 'tiger' as a species in the park, but tigers are not native to Somalia or Africa."
+}
