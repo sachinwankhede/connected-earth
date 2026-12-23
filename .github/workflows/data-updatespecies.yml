@@ -4,6 +4,9 @@ name: data-updatespecies
 on:
   schedule:
     - cron: '47 11 * * 3'   # Wednesday, after the identity run (04:23) and its pull request have been merged; nothing to apply means no pull request
+  push:   # right after the weekly audit's data is merged, so its names are applied the same day (owner, 23 Dec)
+    branches: [main]
+    paths: [data/audit/rowtitles.json]
   workflow_dispatch:
     inputs:
       changes: { description: "JSON list, one line per row: [{\"sid\": \"canis-lupus\", \"set\": {\"name\": \"Gray wolf\"}}]", required: false }
