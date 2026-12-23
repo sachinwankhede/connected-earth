@@ -32,4 +32,15 @@ assert S.decide(d, get, '2026-12-20', 0)[0] == []   # the cap
 for pid in ('c', 'd', 'e'): json.dump({'id': pid, 'name': pid, 'nodes': [], 'sources': src[:2]}, open(os.path.join(d, 'data', 'places', pid + '.json'), 'w'))
 lines, cnt = S.decide(d, get, '2026-12-20', 10, max_bytes=1)   # the size cap stops the batch after the first place that passes it
 assert len(lines) == 1, lines
+# #2146: an `unknown` official page is read again; it gets today only when the page answers; Wikipedia and the GBIF/GloBI pages are not touched
+off = [{'title': 'UNESCO World Heritage', 'url': 'https://whc.unesco.org/en/list/159/', 'at': 'unknown'},
+       {'title': 'Down', 'url': 'https://down.example/', 'at': 'unknown'},
+       {'title': 'GBIF: species occurrence records', 'url': 'https://www.gbif.org/', 'at': 'unknown'},
+       {'title': 'Wikipedia: Gone', 'url': 'https://en.wikipedia.org/wiki/Gone_Page', 'at': 'unknown'},
+       {'title': 'Old', 'url': 'https://whc.unesco.org/en/list/1/', 'at': '2026-01-02'}]
+new3, n3 = S.reread(off, lambda u: 'down' not in u, '2026-12-23')
+assert n3 == 1 and new3[0]['at'] == '2026-12-23' and new3[1]['at'] == 'unknown' and new3[2]['at'] == 'unknown' and new3[3]['at'] == 'unknown' and new3[4]['at'] == '2026-01-02'
+json.dump({'id': 'u', 'name': 'u', 'nodes': [], 'sources': off}, open(os.path.join(d, 'data', 'places', 'u.json'), 'w'))
+lines, cnt = S.decide(d, get, '2026-12-23', 10, page=lambda u: 'down' not in u)
+assert [x for x in lines if x['id'] == 'u'] and cnt['reread'] == 1, cnt
 print('OK')
