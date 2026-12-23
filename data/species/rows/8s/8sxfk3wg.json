@@ -1,5 +1,5 @@
 {
- "latin": "Bubalus arnee",
+ "latin": "Bubalus bubalis arnee",
  "name": "Wild water buffalo",
  "tl": 2,
  "wiki": "Wild water buffalo",
@@ -15,25 +15,6 @@
   "rev": 1387155092,
   "at": "2026-12-18"
  },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Mammalia",
-  "conf": 100,
-  "family": "Bovidae",
-  "gname": "Bubalus arnee (Kerr, 1792)",
-  "key": 9227500,
-  "kingdom": "Animalia",
-  "match": "exact",
-  "order": "Artiodactyla",
-  "phylum": "Chordata",
-  "rank": "SPECIES",
-  "src": "gbif"
- },
- "cons": {
-  "c": "EN",
-  "q": "Q1914208",
-  "at": "2026-12-18"
- },
  "nameFrom": {
   "src": "wikipedia-title",
   "at": "2026-12-19"
@@ -44,5 +25,19 @@
  },
  "descFrom": {
   "rule": "legacy"
+ },
+ "tax": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "order": "Artiodactyla",
+  "family": "Bovidae",
+  "rank": "SUBSPECIES",
+  "key": 7559792,
+  "match": "exact",
+  "conf": 100,
+  "gname": "Bubalus bubalis arnee (Kerr, 1792)",
+  "src": "gbif",
+  "at": "2026-12-23"
  }
 }

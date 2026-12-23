@@ -3,7 +3,7 @@
  "at": "2026-12-12",
  "desc": "",
  "ic": "quad",
- "latin": "Porcula salvania",
+ "latin": "Sus salvanius",
  "name": "Pygmy hog",
  "sid": "9twbg47p",
  "sk": "taxon",
@@ -17,25 +17,6 @@
   "rev": 1391759343,
   "at": "2026-12-18"
  },
- "tax": {
-  "at": "2026-12-12",
-  "class": "Mammalia",
-  "conf": 100,
-  "family": "Suidae",
-  "gname": "Porcula salvania Hodgson, 1847",
-  "key": 4971476,
-  "kingdom": "Animalia",
-  "match": "exact",
-  "order": "Artiodactyla",
-  "phylum": "Chordata",
-  "rank": "SPECIES",
-  "src": "gbif"
- },
- "cons": {
-  "c": "EN",
-  "q": "Q244447",
-  "at": "2026-12-18"
- },
  "nameFrom": {
   "src": "wikipedia-title",
   "at": "2026-12-19"
@@ -46,6 +27,20 @@
  },
  "descFrom": {
   "rule": "role-v1",
+  "at": "2026-12-23"
+ },
+ "tax": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "order": "Artiodactyla",
+  "family": "Suidae",
+  "rank": "SPECIES",
+  "key": 2441220,
+  "match": "exact",
+  "conf": 100,
+  "gname": "Sus salvanius (Hodgson, 1847)",
+  "src": "gbif",
   "at": "2026-12-23"
  }
 }

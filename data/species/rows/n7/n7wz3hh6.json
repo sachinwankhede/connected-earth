@@ -1,6 +1,6 @@
 {
  "latin": "Quercus rubra",
- "name": "Red Oak",
+ "name": "Common red oak",
  "tl": 1,
  "wiki": "Quercus rubra",
  "ic": "aspen",
@@ -35,8 +35,8 @@
  },
  "nameFrom": {
   "src": "wikidata",
-  "at": "2026-12-19",
-  "id": "Q147525"
+  "id": "Q147525",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "plant",
@@ -45,5 +45,8 @@
  "descFrom": {
   "rule": "role-v1",
   "at": "2026-12-20"
- }
+ },
+ "alsoCalled": [
+  "Red Oak"
+ ]
 }

@@ -1,6 +1,6 @@
 {
  "latin": "Amphibolis antarctica",
- "name": "Amphibolis antarctica",
+ "name": "Sea Nymph",
  "tl": 1,
  "wiki": "Amphibolis antarctica",
  "desc": "A seagrass of southern and western Australian coasts that forms extensive meadows in shallow water on sand, gravel and rock.",
@@ -35,9 +35,9 @@
   "at": "2026-12-18"
  },
  "nameFrom": {
-  "src": "gbif",
-  "id": "2864119",
-  "at": "2026-12-20"
+  "src": "wikidata",
+  "id": "Q4748211",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "plant",
@@ -47,6 +47,7 @@
   "rule": "legacy"
  },
  "alsoCalled": [
-  "Wire weed"
+  "Wire weed",
+  "Amphibolis antarctica"
  ]
 }

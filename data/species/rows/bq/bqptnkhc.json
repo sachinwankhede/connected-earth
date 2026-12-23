@@ -1,5 +1,5 @@
 {
- "latin": "Berberis harrisoniana",
+ "latin": "Mahonia harrisoniana",
  "name": "Harrison's barberry",
  "tl": 1,
  "wiki": "Berberis harrisoniana",
@@ -14,24 +14,6 @@
   "rev": 1383196813,
   "at": "2026-12-18"
  },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Magnoliopsida",
-  "conf": 99,
-  "family": "Berberidaceae",
-  "gname": "Mahonia harrisoniana (Kearney & Peebles) H.L.Li",
-  "key": 3981949,
-  "kingdom": "Plantae",
-  "match": "exact",
-  "order": "Ranunculales",
-  "phylum": "Tracheophyta",
-  "rank": "SPECIES",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
- },
  "nameFrom": {
   "src": "wikipedia-redirect",
   "at": "2026-12-19"
@@ -43,5 +25,19 @@
  "descFrom": {
   "rule": "role-v1",
   "at": "2026-12-20"
+ },
+ "tax": {
+  "kingdom": "Plantae",
+  "phylum": "Tracheophyta",
+  "class": "Magnoliopsida",
+  "order": "Ranunculales",
+  "family": "Berberidaceae",
+  "rank": "SPECIES",
+  "key": 3981949,
+  "match": "exact",
+  "conf": 99,
+  "gname": "Mahonia harrisoniana (Kearney & Peebles) H.L.Li",
+  "src": "gbif",
+  "at": "2026-12-23"
  }
 }

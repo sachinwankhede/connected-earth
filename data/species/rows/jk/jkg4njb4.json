@@ -1,6 +1,6 @@
 {
  "latin": "Festuca campestris",
- "name": "Festuca campestris",
+ "name": "Rough fescue",
  "tl": 1,
  "wiki": "Festuca campestris",
  "desc": "Bunchgrass of montane and foothill grassland that feeds elk, bighorn sheep and ground squirrels.",
@@ -34,8 +34,9 @@
   "at": "2026-12-19"
  },
  "nameFrom": {
-  "src": "wikipedia-title",
-  "at": "2026-12-19"
+  "src": "wikidata",
+  "id": "Q15477546",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "plant",
@@ -45,6 +46,7 @@
   "rule": "legacy"
  },
  "alsoCalled": [
-  "Rough fescue & montane grasses"
+  "Rough fescue & montane grasses",
+  "Festuca campestris"
  ]
 }

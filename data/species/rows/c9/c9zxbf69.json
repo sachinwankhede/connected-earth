@@ -1,6 +1,6 @@
 {
  "latin": "Chromolaena odorata",
- "name": "Chromolaena odorata",
+ "name": "Bitter bush",
  "tl": 1,
  "wiki": "Chromolaena odorata",
  "desc": "A fast-spreading invasive shrub of disturbed ground. GloBI has records of elephants eating it.",
@@ -34,8 +34,9 @@
   "at": "2026-12-19"
  },
  "nameFrom": {
-  "src": "wikipedia-title",
-  "at": "2026-12-19"
+  "src": "wikidata",
+  "id": "Q2583146",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "plant",
@@ -46,6 +47,7 @@
  },
  "alsoCalled": [
   "Siam weed",
-  "Bitter bush"
+  "Bitter bush",
+  "Chromolaena odorata"
  ]
 }

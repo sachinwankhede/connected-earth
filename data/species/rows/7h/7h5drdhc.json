@@ -1,6 +1,6 @@
 {
  "latin": "Rhododendron ferrugineum",
- "name": "Rhododendron ferrugineum",
+ "name": "Alpenrose",
  "tl": 1,
  "wiki": "Rhododendron ferrugineum",
  "desc": "Low evergreen shrubs on acidic alpine slopes. Dwarf shrubs are part of the autumn and winter diet of Alpine ibex.",
@@ -35,8 +35,9 @@
   "at": "2026-12-18"
  },
  "nameFrom": {
-  "src": "wikipedia-title",
-  "at": "2026-12-19"
+  "src": "wikidata",
+  "id": "Q1341190",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "plant",
@@ -46,6 +47,7 @@
   "rule": "legacy"
  },
  "alsoCalled": [
-  "Alpine rose and dwarf shrubs"
+  "Alpine rose and dwarf shrubs",
+  "Rhododendron ferrugineum"
  ]
 }

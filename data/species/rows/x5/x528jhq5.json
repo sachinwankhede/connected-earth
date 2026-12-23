@@ -1,6 +1,6 @@
 {
  "latin": "Pinus cembra",
- "name": "Swiss stone pine",
+ "name": "Swiss pine",
  "tl": 1,
  "wiki": "Swiss pine",
  "desc": "A conifer of the uppermost forest belt in the Alps. On the Aletsch side it forms forest on moraine laid down after the glacier maximum around 1850.",
@@ -36,9 +36,8 @@
   "at": "2026-12-18"
  },
  "nameFrom": {
-  "src": "wikidata",
-  "at": "2026-12-19",
-  "id": "Q147278"
+  "src": "wikipedia-title",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "plant",
@@ -46,5 +45,8 @@
  },
  "descFrom": {
   "rule": "legacy"
- }
+ },
+ "alsoCalled": [
+  "Swiss stone pine"
+ ]
 }

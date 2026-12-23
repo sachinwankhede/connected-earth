@@ -1,6 +1,6 @@
 {
  "latin": "Galium palustre",
- "name": "Galium palustre",
+ "name": "Common Marsh-bedstraw",
  "tl": 1,
  "wiki": "Galium palustre",
  "desc": "Plants of damp meadows and forest edges, grazed by bison, red deer and wild boar in GloBI records.",
@@ -35,8 +35,9 @@
   "at": "2026-12-18"
  },
  "nameFrom": {
-  "src": "wikipedia-title",
-  "at": "2026-12-19"
+  "src": "wikidata",
+  "id": "Q159757",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "plant",
@@ -46,6 +47,7 @@
   "rule": "legacy"
  },
  "alsoCalled": [
-  "Marsh bedstraw and meadow plants"
+  "Marsh bedstraw and meadow plants",
+  "Galium palustre"
  ]
 }

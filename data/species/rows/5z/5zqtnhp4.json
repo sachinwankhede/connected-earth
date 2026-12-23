@@ -1,6 +1,6 @@
 {
  "latin": "Carex atrata",
- "name": "Carex atrata",
+ "name": "Black-spike sedge",
  "tl": 1,
  "wiki": "Carex atrata",
  "desc": "Sedges and flowering herbs grow in the high meadows and tundra above the trees and feed grazers and seed eaters.",
@@ -34,8 +34,9 @@
   "at": "2026-12-19"
  },
  "nameFrom": {
-  "src": "wikipedia-title",
-  "at": "2026-12-19"
+  "src": "wikidata",
+  "id": "Q158901",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "plant",
@@ -45,6 +46,7 @@
   "rule": "legacy"
  },
  "alsoCalled": [
-  "Alpine sedges and herbs"
+  "Alpine sedges and herbs",
+  "Carex atrata"
  ]
 }

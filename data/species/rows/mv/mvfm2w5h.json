@@ -1,6 +1,6 @@
 {
  "latin": "Aglais io",
- "name": "Peacock butterfly",
+ "name": "European peacock",
  "tl": 2,
  "wiki": "European peacock",
  "desc": "A butterfly well recorded near the mountain. Its caterpillars feed on nettles.",
@@ -34,9 +34,8 @@
   "at": "2026-12-19"
  },
  "nameFrom": {
-  "src": "wikidata",
-  "at": "2026-12-19",
-  "id": "Q158699"
+  "src": "wikipedia-title",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "order-default",
@@ -44,5 +43,8 @@
  },
  "descFrom": {
   "rule": "legacy"
- }
+ },
+ "alsoCalled": [
+  "Peacock butterfly"
+ ]
 }

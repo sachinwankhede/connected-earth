@@ -1,6 +1,6 @@
 {
  "latin": "Calocedrus macrolepis",
- "name": "Calocedrus macrolepis",
+ "name": "Chinese incense-cedar",
  "tl": 1,
  "wiki": "Calocedrus macrolepis",
  "desc": "A stand of these conifers covers about 50 km2 of the park on limestone, and Wikipedia says most of the trees are thought to be 500 to 600 years old.",
@@ -35,8 +35,9 @@
   "at": "2026-12-18"
  },
  "nameFrom": {
-  "src": "wikipedia-title",
-  "at": "2026-12-19"
+  "src": "wikidata",
+  "id": "Q141100",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "plant",
@@ -46,6 +47,7 @@
   "rule": "legacy"
  },
  "alsoCalled": [
-  "Calocedrus (cypress) forest"
+  "Calocedrus (cypress) forest",
+  "Calocedrus macrolepis"
  ]
 }
