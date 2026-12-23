@@ -43,5 +43,10 @@
  },
  "alsoCalled": [
   "Cottontop barrel cactus"
- ]
+ ],
+ "cons": {
+  "c": "LC",
+  "q": "Q310105",
+  "at": "2026-12-23"
+ }
 }

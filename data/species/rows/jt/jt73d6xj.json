@@ -44,5 +44,10 @@
  "alsoCalled": [
   "Marsh bedstraw and meadow plants",
   "Galium palustre"
- ]
+ ],
+ "cons": {
+  "c": "LC",
+  "q": "Q159757",
+  "at": "2026-12-23"
+ }
 }

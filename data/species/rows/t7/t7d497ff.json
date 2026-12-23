@@ -43,5 +43,10 @@
  "alsoCalled": [
   "Western Earless Lizard",
   "Holbrookia maculata"
- ]
+ ],
+ "cons": {
+  "c": "LC",
+  "q": "Q3022372",
+  "at": "2026-12-23"
+ }
 }

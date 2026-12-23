@@ -44,5 +44,10 @@
  "alsoCalled": [
   "Ice-cream bean",
   "Inga vera"
- ]
+ ],
+ "cons": {
+  "c": "LC",
+  "q": "Q15525860",
+  "at": "2026-12-23"
+ }
 }

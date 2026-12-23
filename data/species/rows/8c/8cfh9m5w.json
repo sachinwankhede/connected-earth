@@ -43,5 +43,10 @@
  },
  "alsoCalled": [
   "Lowland tapir"
- ]
+ ],
+ "cons": {
+  "c": "VU",
+  "q": "Q220271",
+  "at": "2026-12-23"
+ }
 }

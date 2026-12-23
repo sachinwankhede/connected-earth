@@ -42,5 +42,10 @@
  },
  "alsoCalled": [
   "Spathodea campanulata"
- ]
+ ],
+ "cons": {
+  "c": "LC",
+  "q": "Q387442",
+  "at": "2026-12-23"
+ }
 }

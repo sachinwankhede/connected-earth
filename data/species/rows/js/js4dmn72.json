@@ -1,5 +1,5 @@
 {
- "latin": "Nilgiritragus hylocrius",
+ "latin": "Hemitragus hylocrius",
  "name": "Nilgiri tahr",
  "tl": 2,
  "wiki": "Nilgiri tahr",
@@ -10,20 +10,6 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "nilgiritragus-hylocrius",
- "tax": {
-  "at": "2026-11-04",
-  "class": "Mammalia",
-  "conf": 100,
-  "family": "Bovidae",
-  "gname": "Nilgiritragus hylocrius (Ogilby, 1838)",
-  "key": 5787005,
-  "kingdom": "Animalia",
-  "match": "exact",
-  "order": "Artiodactyla",
-  "phylum": "Chordata",
-  "rank": "SPECIES",
-  "src": "gbif"
- },
  "nameFrom": {
   "src": "wikipedia-title",
   "at": "2026-12-19"
@@ -39,5 +25,23 @@
  },
  "descFrom": {
   "rule": "legacy"
+ },
+ "tax": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "order": "Artiodactyla",
+  "family": "Bovidae",
+  "rank": "SPECIES",
+  "key": 5220175,
+  "match": "exact",
+  "conf": 100,
+  "gname": "Hemitragus hylocrius (Ogilby, 1838)",
+  "src": "gbif",
+  "at": "2026-12-23"
+ },
+ "cons": {
+  "none": true,
+  "at": "2026-12-23"
  }
 }

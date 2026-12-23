@@ -44,5 +44,10 @@
  "alsoCalled": [
   "Wire weed",
   "Amphibolis antarctica"
- ]
+ ],
+ "cons": {
+  "c": "LC",
+  "q": "Q4748211",
+  "at": "2026-12-23"
+ }
 }

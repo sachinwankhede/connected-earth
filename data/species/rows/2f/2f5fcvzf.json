@@ -44,5 +44,10 @@
  "alsoCalled": [
   "Screw pine",
   "Pandanus tectorius"
- ]
+ ],
+ "cons": {
+  "c": "LC",
+  "q": "Q312736",
+  "at": "2026-12-23"
+ }
 }

@@ -44,5 +44,10 @@
  "alsoCalled": [
   "Prickly-pear cactus",
   "Opuntia humifusa"
- ]
+ ],
+ "cons": {
+  "c": "LC",
+  "q": "Q134419",
+  "at": "2026-12-23"
+ }
 }

@@ -43,5 +43,10 @@
  "alsoCalled": [
   "Horned viper",
   "Cerastes cerastes"
- ]
+ ],
+ "cons": {
+  "c": "LC",
+  "q": "Q1476343",
+  "at": "2026-12-23"
+ }
 }

@@ -44,5 +44,10 @@
  "alsoCalled": [
   "Wild walnut",
   "Juglans regia"
- ]
+ ],
+ "cons": {
+  "c": "LC",
+  "q": "Q46871",
+  "at": "2026-12-23"
+ }
 }

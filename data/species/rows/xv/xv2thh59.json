@@ -45,5 +45,10 @@
  "alsoCalled": [
   "Flooded-forest tree",
   "Barringtonia acutangula"
- ]
+ ],
+ "cons": {
+  "c": "LC",
+  "q": "Q2248481",
+  "at": "2026-12-23"
+ }
 }

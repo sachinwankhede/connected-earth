@@ -44,5 +44,10 @@
  "alsoCalled": [
   "Rock fig",
   "Ficus abutilifolia"
- ]
+ ],
+ "cons": {
+  "c": "LC",
+  "q": "Q15261084",
+  "at": "2026-12-23"
+ }
 }

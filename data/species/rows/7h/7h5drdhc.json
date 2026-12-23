@@ -44,5 +44,10 @@
  "alsoCalled": [
   "Alpine rose and dwarf shrubs",
   "Rhododendron ferrugineum"
- ]
+ ],
+ "cons": {
+  "c": "LC",
+  "q": "Q1341190",
+  "at": "2026-12-23"
+ }
 }

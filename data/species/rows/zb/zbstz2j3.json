@@ -43,5 +43,10 @@
  "alsoCalled": [
   "Mudskipper",
   "Boleophthalmus boddarti"
- ]
+ ],
+ "cons": {
+  "c": "LC",
+  "q": "Q2732656",
+  "at": "2026-12-23"
+ }
 }

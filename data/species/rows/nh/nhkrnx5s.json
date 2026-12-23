@@ -44,5 +44,10 @@
  "alsoCalled": [
   "Paperbark",
   "Melaleuca viridiflora"
- ]
+ ],
+ "cons": {
+  "c": "LC",
+  "q": "Q3854088",
+  "at": "2026-12-23"
+ }
 }

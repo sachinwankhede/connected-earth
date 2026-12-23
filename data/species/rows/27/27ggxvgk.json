@@ -44,5 +44,10 @@
  "alsoCalled": [
   "Haleakalā silversword",
   "Argyroxiphium sandwicense"
- ]
+ ],
+ "cons": {
+  "c": "EN",
+  "q": "Q1517264",
+  "at": "2026-12-23"
+ }
 }

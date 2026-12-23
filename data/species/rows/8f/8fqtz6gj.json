@@ -44,5 +44,10 @@
  "alsoCalled": [
   "Hour-glass tree frog",
   "Polypedates cruciger"
- ]
+ ],
+ "cons": {
+  "c": "LC",
+  "q": "Q2377997",
+  "at": "2026-12-23"
+ }
 }

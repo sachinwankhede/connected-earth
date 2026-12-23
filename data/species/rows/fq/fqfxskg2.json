@@ -44,5 +44,10 @@
  "alsoCalled": [
   "Saltmarsh morningglory",
   "Ipomoea sagittata"
- ]
+ ],
+ "cons": {
+  "c": "LC",
+  "q": "Q1518403",
+  "at": "2026-12-23"
+ }
 }

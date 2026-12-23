@@ -42,5 +42,10 @@
  },
  "alsoCalled": [
   "Water monitor"
- ]
+ ],
+ "cons": {
+  "c": "LC",
+  "q": "Q655616",
+  "at": "2026-12-23"
+ }
 }

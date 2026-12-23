@@ -44,5 +44,10 @@
  "alsoCalled": [
   "Perilla (beefsteak mint)",
   "Perilla frutescens"
- ]
+ ],
+ "cons": {
+  "c": "LC",
+  "q": "Q1076038",
+  "at": "2026-12-23"
+ }
 }

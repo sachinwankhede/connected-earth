@@ -45,5 +45,10 @@
  "alsoCalled": [
   "Buriti palm",
   "Mauritia flexuosa"
- ]
+ ],
+ "cons": {
+  "c": "LC",
+  "q": "Q1016320",
+  "at": "2026-12-23"
+ }
 }

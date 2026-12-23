@@ -43,5 +43,10 @@
  "alsoCalled": [
   "Grape vine",
   "Vitis vinifera"
- ]
+ ],
+ "cons": {
+  "c": "LC",
+  "q": "Q30046",
+  "at": "2026-12-23"
+ }
 }

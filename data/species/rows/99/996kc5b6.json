@@ -44,5 +44,10 @@
  "alsoCalled": [
   "Forkedfern",
   "Dicranopteris linearis"
- ]
+ ],
+ "cons": {
+  "c": "LC",
+  "q": "Q3010111",
+  "at": "2026-12-23"
+ }
 }

@@ -45,5 +45,10 @@
  "alsoCalled": [
   "Wild rice & riverbank grasses",
   "Oryza barthii"
- ]
+ ],
+ "cons": {
+  "c": "LC",
+  "q": "Q15296109",
+  "at": "2026-12-23"
+ }
 }

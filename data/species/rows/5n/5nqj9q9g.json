@@ -44,5 +44,10 @@
  "alsoCalled": [
   "Calocedrus (cypress) forest",
   "Calocedrus macrolepis"
- ]
+ ],
+ "cons": {
+  "c": "NT",
+  "q": "Q141100",
+  "at": "2026-12-23"
+ }
 }

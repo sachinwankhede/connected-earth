@@ -44,5 +44,10 @@
  "alsoCalled": [
   "Slough crayfish",
   "Procambarus alleni"
- ]
+ ],
+ "cons": {
+  "c": "LC",
+  "q": "Q882633",
+  "at": "2026-12-23"
+ }
 }

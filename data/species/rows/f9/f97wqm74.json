@@ -45,5 +45,10 @@
  "alsoCalled": [
   "Spike-rush & sedges",
   "Eleocharis dulcis"
- ]
+ ],
+ "cons": {
+  "c": "LC",
+  "q": "Q932664",
+  "at": "2026-12-23"
+ }
 }

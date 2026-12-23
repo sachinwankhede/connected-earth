@@ -42,5 +42,9 @@
  "descFrom": {
   "rule": "role-v1",
   "at": "2026-12-23"
+ },
+ "cons": {
+  "none": true,
+  "at": "2026-12-23"
  }
 }

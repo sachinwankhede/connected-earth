@@ -45,5 +45,10 @@
  "alsoCalled": [
   "Sapodilla (chicozapote)",
   "Manilkara zapota"
- ]
+ ],
+ "cons": {
+  "c": "LC",
+  "q": "Q14959",
+  "at": "2026-12-23"
+ }
 }
