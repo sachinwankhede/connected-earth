@@ -77,9 +77,9 @@ def source_counts(root, stage='main'):
         if not isinstance(e, dict) or 'nodes' not in e or (e.get('stage') == 'pilot') != (stage == 'pilot'): continue
         n += 1
         if e.get('sources') and all(re.match(r'^\d{4}-\d\d-\d\d$', str(x.get('at') or '')) for x in e['sources']): dated += 1
-        if placesummary.wants(e):
+        if e.get('park'):   # every park shows a story or, without one, a one-sentence summary (owner, 22 Dec: count all parks, so the count does not fall as stories are added)
             parks += 1
-            if e.get('summary') and not placesummary.problems(e): summ += 1
+            if e.get('story') or (e.get('summary') and not placesummary.problems(e)): summ += 1
     return n, dated, parks, summ
 
 def credited(root, tab, stage='main'):
@@ -476,7 +476,7 @@ def by_kind(stats, problems, stage='main'):
 MAIN_FIELDS = [
     ('Places', 'Stories', 'Place stories', 'Stories with a record of their source page'), ('Places', 'Pictures', 'Place pictures', 'Place pictures with a credit'), ('Places', 'Outlines', 'Place outlines', 'Outlines with a credit'),
     ('Places', 'Base nodes (sun, rain, soil, decomposers)', 'Places with all four base nodes (sunlight, rainfall, soil, decomposers)', None),
-    ('Places', 'Park summaries (with Wikipedia revision)', 'Parks with a summary and its Wikipedia revision', 'Parks with a summary and its Wikipedia revision'),
+    ('Places', 'Park text (story or summary)', 'Parks with a summary and its Wikipedia revision', 'Parks with a summary and its Wikipedia revision'),
     ('Places', 'Place text (blurb, notes, tip)', None, 'Place text (blurb, notes, tip) with its rule and day'), ('Places', 'Source pages with their read day', None, 'Places with a read day on every source'),
     ('Places', 'Food webs (what they were built from)', None, 'Food webs with a record of what they were built from'),
     ('Species', 'Taxonomy', 'Species with a taxonomy entry', None), ('Species', 'Trophic level', 'Species with a trophic level', 'Trophic levels with their rule and day'),
