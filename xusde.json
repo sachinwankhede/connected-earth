@@ -1,21 +1,22 @@
 {
+ "story": "The Bombay Hook National Wildlife Refuge is a 15,978-acre National Wildlife Refuge located in Delaware, USA, along Delaware Bay. Established on March 16, 1937, it protects wildlife and serves as a refuge and breeding ground for migratory and wintering waterfowl.",
+ "matters": "The refuge is a focal point for waterfowl migrating along the Atlantic Flyway and for shorebirds visiting Delaware Bay, which is the second largest staging area for spring migratory shorebirds in North America.",
+ "article": "Bombay Hook National Wildlife Refuge",
  "id": "xusde",
  "name": "Delaware Bay and Bombay Hook",
- "story": "Delaware Bay is the estuary outlet of the Delaware River on the northeast seaboard of the United States, lying between Delaware and New Jersey. The bay is approximately 782 square miles in area and its shores are largely composed of salt marshes and mudflats.",
- "matters": "Delaware Bay is a key stopover site for over 30 species of migrating shorebirds that migrate north come May and hosts the largest population of horseshoe crabs in the world.",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 7300,
-  "candidatesTokenCount": 100,
-  "totalTokenCount": 7400,
+  "promptTokenCount": 7334,
+  "candidatesTokenCount": 109,
+  "totalTokenCount": 7443,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 7300
+    "tokenCount": 7334
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-13T11:56:39+00:00"
+ "at": "2026-12-23T23:05:56+00:00"
 }

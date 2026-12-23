@@ -1,0 +1,23 @@
+{
+ "story": "The Loess Hills are a formation of wind-deposited loess soil in the westernmost parts of Iowa and Missouri, and the easternmost parts of Nebraska and Kansas, along the Missouri River. These hills rise 200 feet above the flat plains forming a narrow band running north-south 200 miles along the Missouri River. They feature oak-hickory hardwood forests and stands of prairie grass, providing a home for wildlife such as white-tail deer, coyote, wild turkey, badger, and bobcat.",
+ "matters": "The Loess Hills boast one of the best areas to view raptor migrations on the continent, as prevailing winds across the floodplain hit the sharp rise of the hills and create thermal updrafts.",
+ "article": "Loess Hills",
+ "id": "xusia",
+ "name": "Loess Hills",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 7320,
+  "candidatesTokenCount": 161,
+  "totalTokenCount": 7481,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7320
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T23:06:28+00:00",
+ "rejected": "story has 76 words (limit 60)"
+}

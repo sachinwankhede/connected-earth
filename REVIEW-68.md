@@ -8,9 +8,9 @@
 
 ## Antelope Island State Park (`utantelopeisland`)
 
-**Story** (38 words): Antelope Island State Park is the largest of ten islands located within the Great Salt Lake in Utah, covering an area of 42 square miles. It holds populations of pronghorn, bighorn sheep, American bison, and millions of waterfowl.
+**Story** (42 words): Antelope Island State Park is located in Utah, USA, and protects the largest of ten islands within the Great Salt Lake. It covers an area of 42 square miles and holds populations of pronghorn, bighorn sheep, American bison, and millions of waterfowl.
 
-**Why it matters** (19 words): The Antelope Island bison herd has proven to be a valuable genetic pool for bison breeding and conservation purposes.
+**Why it matters** (32 words): The Antelope Island bison herd is a valuable genetic pool for bison breeding and conservation purposes, being one of the largest and oldest publicly owned American bison herds in the United States.
 
 ## Coral Pink Sand Dunes State Park (`utcoralpinksanddun`)
 

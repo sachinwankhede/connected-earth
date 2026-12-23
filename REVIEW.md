@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-1292 accepted by the checks, 130 rejected. Nothing here is in a place file yet. Read one page at a time:
+1290 accepted by the checks, 132 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to DeSoto State Park
 - [REVIEW-02.md](REVIEW-02.md): Frank Jackson State Park to Cane Creek State Park
@@ -86,7 +86,6 @@
 - [REVIEW-82.md](REVIEW-82.md): Iwokrama Forest to Issyk-Kul Biosphere Reserve
 - [REVIEW-83.md](REVIEW-83.md): Nam Et-Phou Louey National Protected Area to Deosai National Park
 - [REVIEW-84.md](REVIEW-84.md): Judean Desert and Wadi Qelt to Daallo Forest
-- [REVIEW-85.md](REVIEW-85.md): The Sudd (Ramsar wetland) to Connecticut River Estuary
-- [REVIEW-86.md](REVIEW-86.md): Rock Creek Park to Nuratau-Kyzylkum Biosphere Reserve
-- [REVIEW-87.md](REVIEW-87.md): Espiritu Santo Highland Forest to South Luangwa National Park
-- [REVIEW-rejected.md](REVIEW-rejected.md): 130 drafts the checks refused
+- [REVIEW-85.md](REVIEW-85.md): The Sudd (Ramsar wetland) to Rock Creek Park
+- [REVIEW-86.md](REVIEW-86.md): Delaware Bay and Bombay Hook to South Luangwa National Park
+- [REVIEW-rejected.md](REVIEW-rejected.md): 132 drafts the checks refused

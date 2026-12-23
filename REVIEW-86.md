@@ -1,40 +1,28 @@
 # REVIEW-86.md
 
-## Rock Creek Park (`xusdc`)
-
-**Story** (52 words): Rock Creek Park is the oldest natural urban park in the National Park System, located in Washington, D.C., USA. Created by an act of Congress in 1890, the park covers 1,754 acres along the Rock Creek Valley. It is home to wildlife and plants including the white-tailed deer and the American beech.
-
-**Why it matters** (27 words): The park preserves timber, animals, and natural curiosities in their natural condition. The American beech trees in its forests produce nuts that provide food for various animals.
-
 ## Delaware Bay and Bombay Hook (`xusde`)
 
-**Story** (44 words): Delaware Bay is the estuary outlet of the Delaware River on the northeast seaboard of the United States, lying between Delaware and New Jersey. The bay is approximately 782 square miles in area and its shores are largely composed of salt marshes and mudflats.
+**Story** (40 words): The Bombay Hook National Wildlife Refuge is a 15,978-acre National Wildlife Refuge located in Delaware, USA, along Delaware Bay. Established on March 16, 1937, it protects wildlife and serves as a refuge and breeding ground for migratory and wintering waterfowl.
 
-**Why it matters** (30 words): Delaware Bay is a key stopover site for over 30 species of migrating shorebirds that migrate north come May and hosts the largest population of horseshoe crabs in the world.
+**Why it matters** (33 words): The refuge is a focal point for waterfowl migrating along the Atlantic Flyway and for shorebirds visiting Delaware Bay, which is the second largest staging area for spring migratory shorebirds in North America.
 
 ## Okefenokee National Wildlife Refuge (`xusga`)
 
-**Story** (41 words): The Okefenokee National Wildlife Refuge covers 402,000 acres in Georgia and Florida, United States. It protects the Okefenokee Swamp, a shallow, peat-filled wetland formed over the past 6,500 years. The vast bog features open wet prairies, cypress forests, and numerous lakes.
+**Story** (39 words): The Okefenokee National Wildlife Refuge is a 402,000-acre National Wildlife Refuge located in Georgia and Florida, United States. Established in 1937, it protects a majority of the Okefenokee Swamp and is home to an abundance of plants and animals.
 
-**Why it matters** (26 words): The swamp is one of the world's largest intact freshwater wetland ecosystems and is world-renowned for its amphibian populations that serve as bio-indicators of global health.
-
-## Loess Hills (`xusia`)
-
-**Story** (49 words): The Loess Hills are a grassland formation of wind-deposited loess soil in Iowa, USA. These hills rise 200 feet above the flat plains in a narrow band along the Missouri River. They feature unique peak and saddle topography and are home to species like big bluestem and little bluestem.
-
-**Why it matters** (27 words): The Loess Hills protect some of the last remaining stands of prairie grass in the region and provide essential thermal updrafts that raptors use during their migrations.
+**Why it matters** (27 words): The Okefenokee Swamp is one of the world's largest intact freshwater ecosystems and is world renowned for its amphibian populations that serve as bio-indicators of global health.
 
 ## Konza Prairie and the Flint Hills (`xusks`)
 
-**Story** (44 words): Konza Prairie is an 8,616-acre protected area of native tallgrass prairie located in the Flint Hills of northeastern Kansas. It features a topographically complex landscape with tallgrass, forest, and limestone outcrops. A herd of approximately 2,400 bison graze on the hills of the preserve.
+**Story** (53 words): The Konza Prairie Biological Station is an 8,616-acre protected area of native tallgrass prairie in the Flint Hills of northeastern Kansas. Owned by The Nature Conservancy and Kansas State University, it is located approximately 10 kilometres south of Manhattan, Kansas. A herd of approximately 200 bison graze on 2,400 acres of its hills.
 
-**Why it matters** (40 words): The site is part of the largest remaining area of unplowed tallgrass prairie in North America, serving as a natural laboratory for studying ecological patterns. Key natural processes such as periodic fire and grazing help sustain this unique grassland ecosystem.
+**Why it matters** (32 words): It serves as a natural laboratory for the study of ecological patterns and processes in native tallgrass prairie ecosystems, and is one of 26 sites within the Long Term Ecological Research Network.
 
 ## Cape Cod National Seashore (`xusma`)
 
-**Story** (38 words): Cape Cod National Seashore covers ponds, woods, and beachfront in Massachusetts, USA. Created on August 7, 1961, by President John F. Kennedy, it spans 43,607 acres and includes nearly 40 miles of seashore along the Atlantic-facing eastern shore.
+**Story** (41 words): Cape Cod National Seashore is a US national seashore on Cape Cod in Massachusetts. Created on August 7, 1961, by President John F. Kennedy, it spans 43,607 acres. It includes ponds, woods, and beachfront of the Atlantic coastal pine barrens ecoregion.
 
-**Why it matters** (23 words): It shelters the Atlantic coastal pine barrens ecoregion and provides vital habitats for species such as the piping plover and the gray seal.
+**Why it matters** (30 words): It encompasses habitats like shifting sand dunes and shores that support wildlife such as piping plovers and grey seals. Conservation efforts here include the restoration of the Herring River estuary.
 
 ## Pascagoula River (`xusms`)
 
@@ -89,4 +77,16 @@
 **Story** (25 words): The Nuratau-Kyzylkum Biosphere Reserve is located in Uzbekistan. It conserves the landscapes and cultural assets of the Nuratau Mountain Range and the adjacent Kyzylkum Desert.
 
 **Why it matters** (28 words): The reserve is the only place in the world where the endangered Severtsov wild sheep still roam in the wild. It also protects unique flora and fruit trees.
+
+## Espiritu Santo Highland Forest (`xvanuatu`)
+
+**Story** (42 words): Espiritu Santo Highland Forest is located in Vanuatu. The island of Espiritu Santo has an area of 3,955.5 square kilometres and is part of the nation and archipelago of Vanuatu. Animals found here include the Pacific imperial pigeon and the swamp harrier.
+
+**Why it matters** (24 words): The forest provides a home for various native birds and species found across the Pacific region, contributing to the rich biodiversity of the island.
+
+## South Luangwa National Park (`xzambia`)
+
+**Story** (47 words): South Luangwa National Park covers 9,050 km2 in eastern Zambia. Founded as a game reserve in 1938 and becoming a national park in 1972, it sits in the valley of the meandering Luangwa River. The park supports over 400 bird species and more than 60 mammal species.
+
+**Why it matters** (26 words): The park spans woodland savannah eco-regions and includes the Nsefu Sector, supporting stable populations of lions, spotted hyenas, African wild dogs, and high densities of leopards.
 

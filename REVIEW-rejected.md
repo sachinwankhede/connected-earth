@@ -774,6 +774,18 @@ Story: Defensores del Chaco National Park is the largest protected area in Parag
 
 Why: The park covers a unique geological formation in the Chaco called Cerro León, which is about 40 km in diameter and made of a succession of hills. It provides an excellent area for large mammals such as the jaguar, puma, and Chacoan peccary.
 
+## Cabo Polonio National Park (`xuruguay`) - matters has 42 words (limit 40)
+
+Story: Cabo Polonio is a hamlet located in the eastern coast of Uruguay in the Rocha Department. It sits on the tip of a peninsula that extends into the Atlantic Ocean and has a population of 128 according to the 2023 census. It is notable for its natural features, including extensive sand dunes.
+
+Why: Cabo Polonio and the surrounding area of land and sea are protected due to their natural value, supporting the largest sea lion population in Uruguay. It is part of the ecoregion of the sedimentary basin of Laguna Merin and the Atlantic coast.
+
+## Loess Hills (`xusia`) - story has 76 words (limit 60)
+
+Story: The Loess Hills are a formation of wind-deposited loess soil in the westernmost parts of Iowa and Missouri, and the easternmost parts of Nebraska and Kansas, along the Missouri River. These hills rise 200 feet above the flat plains forming a narrow band running north-south 200 miles along the Missouri River. They feature oak-hickory hardwood forests and stands of prairie grass, providing a home for wildlife such as white-tail deer, coyote, wild turkey, badger, and bobcat.
+
+Why: The Loess Hills boast one of the best areas to view raptor migrations on the continent, as prevailing winds across the floodplain hit the sharp rise of the hills and create thermal updrafts.
+
 ## New Jersey Pine Barrens (Pinelands National Reserve) (`xusnj`) - matters has 41 words (limit 40)
 
 Story: The New Jersey Pine Barrens forest is located in New Jersey, USA. Spanning over seven counties, it forms the largest remaining example of the Atlantic coastal pine barrens ecosystem. This mostly rural area features sandy, acidic soil and supports rare pygmy pitch pines, orchids, and carnivorous plants.

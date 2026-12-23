@@ -1,26 +1,25 @@
 {
  "verdict": "ok",
  "problems": [],
- "reason": "The texts are accurate based on the provided source material and are written in a tone appropriate for children.",
+ "reason": "The texts accurately reflect the information provided in the source text regarding the location and administration of the park and the general statistics of the Missouri state park system.",
  "writer_model": "gemini-3.5-flash-lite",
  "story": "Saint Francois State Park is located in Missouri, USA. In the state of Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.",
- "matters": "As of 2026 the division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry, which together total more than 160,000 acres.",
+ "matters": "The parks system in Missouri includes thousands of campsites, cabins, and trails, managed by the state.",
  "id": "mosaintfrancois",
  "name": "Saint Francois State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 2093,
-  "candidatesTokenCount": 44,
-  "totalTokenCount": 2137,
+  "promptTokenCount": 2068,
+  "candidatesTokenCount": 54,
+  "totalTokenCount": 2122,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2093
+    "tokenCount": 2068
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T22:38:32+00:00",
- "rejected": "near-duplicate of the draft for mobabler"
+ "at": "2026-12-23T23:07:16+00:00"
 }

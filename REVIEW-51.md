@@ -56,9 +56,9 @@
 
 ## Fisherman's (`rifishermans`)
 
-**Story** (45 words): Marconi, formerly called Fisherman's, is located in Marin County, California, United States on the northeast shore of Tomales Bay. Inhabitants of an old Native American settlement shipped seafood from here, and the Marconi Wireless Company later established a transpacific wireless telegraph station at the site.
+**Story** (50 words): Marconi, formerly called Fisherman's, is an unincorporated community located in Marin County, California, United States, on the northeast shore of Tomales Bay. In 1913, the Marconi Wireless Company bought this site to establish a transpacific wireless telegraph station. The California State Parks system took over the site in the 1980s.
 
-**Why it matters** (24 words): The California State Parks system took over the site in the 1980s and now operates it as the Marconi Conference Center State Historic Park.
+**Why it matters** (34 words): The California State Parks system now operates the site as the Marconi Conference Center State Historic Park. The inhabitants of an old Native American settlement called Fisherman's once shipped seafood from here via railroad.
 
 ## John L. Curran Fishing Area (`rijohnlcurranfishi`)
 

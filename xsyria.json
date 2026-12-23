@@ -1,21 +1,22 @@
 {
+ "story": "The Syrian Steppe and Palmyra is a region of desert, semi-desert, and steppe located in Syria. It features the ancient city of Palmyra, which lies in an oasis surrounded by palms and is overlooked by mountain ranges. The northern bald ibis, a glossy black bird with an unfeathered red face, is one of the animals found in the area.",
+ "matters": "The Syrian Steppe and Palmyra ecosystem is under threat from drought, over-grazing, hunting, and other human activities. Parts of it are used as rangeland for livestock grazed by Bedouin herdsmen.",
+ "article": "Palmyra",
  "id": "xsyria",
  "name": "Syrian Steppe and Palmyra",
- "story": "The Syrian Steppe and Palmyra covers a desert region in Syria. It features open, rocky or gravelly desert pavement cut with occasional dry river valleys and oases. The ancient settlement of Palmyra is located here in an oasis surrounded by palms.",
- "matters": "The Syrian Desert ecosystem includes plants like artemisia herba-alba and provides habitat for visitors such as the northern bald ibis and the Egyptian vulture.",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 7102,
-  "candidatesTokenCount": 94,
-  "totalTokenCount": 7196,
+  "promptTokenCount": 7140,
+  "candidatesTokenCount": 131,
+  "totalTokenCount": 7271,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 7102
+    "tokenCount": 7140
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-13T11:52:10+00:00"
+ "at": "2026-12-23T23:04:19+00:00"
 }

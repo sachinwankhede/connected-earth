@@ -1,6 +1,6 @@
 {
- "story": "Edward \"ted\" and Pat Jones-confluence Point State Park is located in Missouri, USA. In the U.S. state of Missouri state parks are administered by the Division of State Parks of the Missouri Department of Natural Resources.",
- "matters": "As of 2026 the division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.",
+ "story": "Edward \"ted\" and Pat Jones-confluence Point State Park is located in the U.S. state of Missouri. Animals that live in this place include the white-tailed deer, groundhog, raccoon, striped skunk, black rat snake, red-tailed hawk, and coyote.",
+ "matters": "The Division of State Parks of the Missouri Department of Natural Resources administers state parks and state historic sites in Missouri, managing a total of 93 parks and historic sites.",
  "article": "List of Missouri state parks",
  "id": "moedwardtedandp",
  "name": "Edward \"ted\" and Pat Jones-confluence Point State Park",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 1868,
-  "candidatesTokenCount": 93,
-  "totalTokenCount": 1961,
+  "candidatesTokenCount": 103,
+  "totalTokenCount": 1971,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T22:26:58+00:00"
+ "at": "2026-12-23T22:59:59+00:00"
 }

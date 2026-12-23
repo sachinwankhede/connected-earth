@@ -1,21 +1,22 @@
 {
+ "story": "Cape Cod National Seashore is a US national seashore on Cape Cod in Massachusetts. Created on August 7, 1961, by President John F. Kennedy, it spans 43,607 acres. It includes ponds, woods, and beachfront of the Atlantic coastal pine barrens ecoregion.",
+ "matters": "It encompasses habitats like shifting sand dunes and shores that support wildlife such as piping plovers and grey seals. Conservation efforts here include the restoration of the Herring River estuary.",
+ "article": "Cape Cod National Seashore",
  "id": "xusma",
  "name": "Cape Cod National Seashore",
- "story": "Cape Cod National Seashore covers ponds, woods, and beachfront in Massachusetts, USA. Created on August 7, 1961, by President John F. Kennedy, it spans 43,607 acres and includes nearly 40 miles of seashore along the Atlantic-facing eastern shore.",
- "matters": "It shelters the Atlantic coastal pine barrens ecoregion and provides vital habitats for species such as the piping plover and the gray seal.",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 6240,
-  "candidatesTokenCount": 108,
-  "totalTokenCount": 6348,
+  "promptTokenCount": 6274,
+  "candidatesTokenCount": 115,
+  "totalTokenCount": 6389,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 6240
+    "tokenCount": 6274
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-13T11:57:45+00:00"
+ "at": "2026-12-23T23:07:00+00:00"
 }

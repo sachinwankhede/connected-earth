@@ -2,9 +2,9 @@
 
 ## The Sudd (Ramsar wetland) (`xssudan`)
 
-**Story** (41 words): The Sudd is a vast swamp in South Sudan formed by the White Nile's Bahr al-Jabal section. Designated as a Ramsar Wetland in 2006, it covers an area of 57,000 square kilometres and features meandering channels, lagoons, and floating papyrus fields.
+**Story** (35 words): The Sudd is a vast swamp in South Sudan, formed by the White Nile's Baḥr al-Jabal section. Designated as a Ramsar Wetland of International Importance in 2006, it covers an area of 57,000 square kilometres.
 
-**Why it matters** (27 words): The Sudd is one of the world's largest wetlands and the largest freshwater wetland in the Nile Basin, storing floodwaters and trapping sediments from the Bahr al-Jabal.
+**Why it matters** (27 words): It is one of the world's largest wetlands and the largest freshwater wetland in the Nile Basin, playing an important role in storing floodwaters and trapping sediments.
 
 ## Central Suriname Nature Reserve (`xsuriname`)
 
@@ -14,9 +14,9 @@
 
 ## Syrian Steppe and Palmyra (`xsyria`)
 
-**Story** (41 words): The Syrian Steppe and Palmyra covers a desert region in Syria. It features open, rocky or gravelly desert pavement cut with occasional dry river valleys and oases. The ancient settlement of Palmyra is located here in an oasis surrounded by palms.
+**Story** (59 words): The Syrian Steppe and Palmyra is a region of desert, semi-desert, and steppe located in Syria. It features the ancient city of Palmyra, which lies in an oasis surrounded by palms and is overlooked by mountain ranges. The northern bald ibis, a glossy black bird with an unfeathered red face, is one of the animals found in the area.
 
-**Why it matters** (24 words): The Syrian Desert ecosystem includes plants like artemisia herba-alba and provides habitat for visitors such as the northern bald ibis and the Egyptian vulture.
+**Why it matters** (30 words): The Syrian Steppe and Palmyra ecosystem is under threat from drought, over-grazing, hunting, and other human activities. Parts of it are used as rangeland for livestock grazed by Bedouin herdsmen.
 
 ## Yushan National Park (`xtaiwan`)
 
@@ -26,9 +26,9 @@
 
 ## Tajik National Park (Mountains of the Pamirs) (`xtajik`)
 
-**Story** (35 words): Tajik National Park is a national park and nature reserve in eastern Tajikistan that covers parts of the Pamir Mountains, the third-highest mountain system in the world. Established in 1992, it spans 26,116.74 square kilometres.
+**Story** (43 words): Tajik National Park is a national park and nature reserve in eastern Tajikistan. Established in 1992 and expanded in 2001, it covers 26,116.74 square kilometres, including parts of the Pamir Mountains. The area features a mix of steppe, desert, grassland, and alpine regions.
 
-**Why it matters** (25 words): The park provides a habitat for wild animals including the snow leopard and Marco Polo sheep. It also includes the Fedchenko Glacier and Karakul Lake.
+**Why it matters** (28 words): The park shelters species such as the snow leopard, Marco Polo sheep, and markhor. It is also part of the Fedchenko Glacier, the largest valley glacier in Eurasia.
 
 ## Nino Konis Santana National Park (`xtimor`)
 
@@ -38,9 +38,9 @@
 
 ## Fazao-Malfakassa National Park (`xtogo`)
 
-**Story** (49 words): Fazao-Malfakassa National Park is the largest of three national parks in Togo, situated in semi-mountainous wetland between the Kara Region and Centrale Region. Established in 1975, the park features rocky hills, savanna woodland, gallery forest, submontane forest, and grass-covered hilltops. It provides a home to various antelopes and elephants.
+**Story** (51 words): Fazao-Malfakassa National Park is the largest of three national parks in Togo, situated between the Kara Region and Centrale Region. Established in 1975, the park was formed by the merger of two reserve forests created in 1951, namely Fazao and Malfakassa. The park features rocky hills, savanna woodland, and gallery forest.
 
-**Why it matters** (35 words): The park supports significant populations of many bird species, making it an Important Bird Area. It is also one of two sites in Togo included in the CITES Monitoring of Illegal Killing of Elephants Program.
+**Why it matters** (38 words): The park forms part of the border with Ghana and supports significant bird populations, earning designation as an Important Bird Area. It also serves as one of two sites in Togo for monitoring the illegal killing of elephants.
 
 ## Caroni Swamp (`xtrinidad`)
 
@@ -50,9 +50,9 @@
 
 ## Kaçkar Mountains National Park (`xturkey`)
 
-**Story** (43 words): Kaçkar Mountains National Park rises above the Black Sea coast in northeastern Turkey. Declared a national park in 1994, it features glaciated, alpine mountains with steep rocky peaks and mountain lakes. Wolves, bears, boars, feral goats, deer, jackals, and wild chickens live here.
+**Story** (28 words): Kaçkar Mountains National Park is located in Turkey. The area was declared a national park in 1994 and features steep rocky peaks, mountain plateaus, and numerous mountain lakes.
 
-**Why it matters** (33 words): The park provides a breeding habitat for the Caucasian grouse, a bird that breeds in the Caucasus and Pontic Mountains of northeast Turkey. It is a Near Threatened species with a declining population.
+**Why it matters** (22 words): The park boasts a wide variety of plants and wildlife such as wolves, bears, boars, feral goats, deer, jackals, and wild chickens.
 
 ## Repetek Biosphere Reserve (`xturkmen`)
 
@@ -72,12 +72,6 @@
 
 **Why it matters** (33 words): The park provides a unique alpine semi-tundra moorland habitat that is home to rare plants, birds, and animals, including breeding rock ptarmigan, Eurasian dotterel, snow bunting, golden eagle, ring ouzel, and red grouse.
 
-## Cabo Polonio National Park (`xuruguay`)
-
-**Story** (50 words): Cabo Polonio National Park is situated on the coast and ocean of Rocha, Uruguay. It sits on a peninsula extending into the Atlantic Ocean and features an extensive field of mobile sand dunes reaching 30 metres in height. The area supports herbaceous and shrub ecosystems alongside 155 species of plants.
-
-**Why it matters** (27 words): The park shelters the largest sea lion population in Uruguay. It is part of the ecoregion of the sedimentary basin of Laguna Merín and the Atlantic coast.
-
 ## Mobile-Tensaw River Delta (`xusal`)
 
 **Story** (37 words): The Mobile-Tensaw River Delta is the largest river delta and wetland in Alabama, covering roughly 300 sq mi. It is home to American alligators, alligator gars, great blue herons, and ospreys across swamps, marshes, and bottomland forests.
@@ -89,4 +83,10 @@
 **Story** (42 words): The Connecticut River Estuary is located in the United States in Connecticut, where the Connecticut River discharges into Long Island Sound between Old Saybrook and Old Lyme. It is home to diverse species such as the American shad, osprey, and smooth cordgrass.
 
 **Why it matters** (25 words): The estuary features smooth cordgrass, which acts as an environmental engineer by accumulating sediment and building up land at the seaward edge of salt marshes.
+
+## Rock Creek Park (`xusdc`)
+
+**Story** (50 words): Rock Creek Park is a large urban park that bisects the Northwest quadrant of Washington, D.C. Created by Act of Congress in 1890, the park comprises 1,754 acres generally along Rock Creek, a tributary of the Potomac River. It is the oldest natural urban park in the National Park System.
+
+**Why it matters** (28 words): The parklands follow the course of Rock Creek across the D.C.-Maryland border to connect with Rock Creek Stream Valley Park and Rock Creek Regional Park in Montgomery County.
 

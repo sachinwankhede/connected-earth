@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1198 passed, 94 flagged. Read only these; the judge flags or passes and never edits.
+1192 passed, 84 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -452,26 +452,6 @@ Story: Scenic State Park is a Minnesota state park near Bigfork in Itasca County
 
 Why: The park surrounds Sandwick Lake and Coon Lake, and also includes portions of Lake of the Isles, Tell Lake, Cedar Lake, and Pine Lake.
 
-## Edward "ted" and Pat Jones-confluence Point State Park (`moedwardtedandp`)
-
-Problems: near-duplicate of the draft for mobabler
-
-Judge: The texts accurately reflect the information provided in the source text regarding the park's location and the administrative details of the Missouri state park system. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Edward "ted" and Pat Jones-confluence Point State Park is located in Missouri, USA. In the U.S. state of Missouri state parks are administered by the Division of State Parks of the Missouri Department of Natural Resources.
-
-Why: As of 2026 the division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
-
-## Saint Francois State Park (`mosaintfrancois`)
-
-Problems: near-duplicate of the draft for mobabler
-
-Judge: The texts are accurate based on the provided source material and are written in a tone appropriate for children. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Saint Francois State Park is located in Missouri, USA. In the state of Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
-
-Why: As of 2026 the division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry, which together total more than 160,000 acres.
-
 ## Legion Lake State Park (`mslegionlake`)
 
 Problems: The text refers to the place as 'Legion Lake State Park' while the source text and the Wikipedia entry refer to it as 'Legion State Park'.
@@ -544,13 +524,13 @@ Why: It shelters various recorded species including the American Robin, which ea
 
 ## Fisherman's (`rifishermans`)
 
-Problems: The texts describe a location in California, while the source file identifies Fisherman's as a forest in Rhode Island.
+Problems: The location of Fisherman's is described as being in Marin County, California, while the source file identifies it as being in Rhode Island.
 
-Judge: The provided texts describe a completely different location than the one specified in the source file's primary data section. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The texts provide geographical information that contradicts the provided source file, which is the primary data reference. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Marconi, formerly called Fisherman's, is located in Marin County, California, United States on the northeast shore of Tomales Bay. Inhabitants of an old Native American settlement shipped seafood from here, and the Marconi Wireless Company later established a transpacific wireless telegraph station at the site.
+Story: Marconi, formerly called Fisherman's, is an unincorporated community located in Marin County, California, United States, on the northeast shore of Tomales Bay. In 1913, the Marconi Wireless Company bought this site to establish a transpacific wireless telegraph station. The California State Parks system took over the site in the 1980s.
 
-Why: The California State Parks system took over the site in the 1980s and now operates it as the Marconi Conference Center State Historic Park.
+Why: The California State Parks system now operates the site as the Marconi Conference Center State Historic Park. The inhabitants of an old Native American settlement called Fisherman's once shipped seafood from here via railroad.
 
 ## Raymond (`riraymond`)
 
@@ -562,25 +542,25 @@ Story: Raymond is located in Rhode Island, USA. Species such as the Common Green
 
 Why: It supports various species that interact through feeding links, such as the Black-capped Chickadee, Tufted Titmouse, and Northern Cardinal eating Common Greenbrier and Asian Bittersweet.
 
+## Fort Pillow State Historic Park (`tnfortpillow`)
+
+Problems: The texts omit the massacre of African-American troops mentioned in the source text.
+
+Judge: The source text explicitly describes the site as the location of a massacre of African-American Union troops, which is a critical historical fact; omitting this while discussing the site's history is misleading and inappropriate for an educational atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Fort Pillow State Historic Park is located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre park preserves the American Civil War site of the Battle of Fort Pillow and features earthworks, a museum, and interpretive sites.
+
+Why: The earthworks are rich in historic and archaeological significance. In 1973, they were added to the National Register of Historic Places, and the site was designated as a National Historic Landmark in 1974.
+
 ## Natchez Trace State Park (`tnnatcheztrace`)
 
 Problems: The text states the park covers more than 48,000 acres, while the source text specifies the park was 10,154 acres.
 
-Judge: The acreage figure provided in the story contradicts the specific historical size mentioned in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The text contains a factual error regarding the size of the park compared to the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Natchez Trace State Park is located in western Tennessee, in the United States, across Carroll, Henderson, and Benton counties. Built during the New Deal on land bought from residents who could no longer farm due to erosion, the park covers more than 48,000 acres. It features several wilderness trails, camping, horseback riding, and waterfront activities.
+Story: Natchez Trace State Park is a state park located in western Tennessee, in the United States, in Carroll, Henderson, and Benton counties. It covers more than 48,000 acres and was built during the New Deal on land bought from residents who could no longer farm due to erosion. The park gets its name from the historic Natchez Trace woodland path.
 
 Why: The park was named for the historic Natchez Trace woodland path, an important wilderness trail during the late 18th and early 19th centuries. A western spur of the trace ran through part of the modern-day park.
-
-## Nathan Bedford Forrest State Park (`tnnathanbedfordfor`)
-
-Problems: The text mentions the park was established in 1929, but the source text states it was established as a memorial park in 1929.
-
-Judge: The texts omit the context that the park is named after a controversial historical figure, which is essential for a balanced and accurate description of a place named after a KKK leader. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Nathan Bedford Forrest State Park is situated on the western shore of the Kentucky Lake impoundment of the Tennessee River in Benton County, Tennessee. Established in 1929, the park consists of 2,587 acres. It features Pilot Knob, which is one of the highest points in West Tennessee.
-
-Why: The park encompasses part of the operational area of the 1864 Battle of Johnsonville and features Pilot Knob, which offers a direct line of fire into the historical Federal fortifications.
 
 ## Pickett (`tnpickett`)
 
@@ -662,16 +642,6 @@ Story: Jordan River OHV/ Modelport State Park is located in Utah, USA. It is hom
 
 Why: The park shelters various animals and plants that interact within the local ecosystem, including the Red fox which preys on the Mallard and North American beaver.
 
-## Starvation State Park (`utstarvation`)
-
-Problems: The text refers to the park as 'Starvation State Park' while the source states it was renamed 'Fred Hayes State Park at Starvation' in 2019.
-
-Judge: The name used in the text is outdated according to the provided source material. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Fred Hayes State Park at Starvation is a state park in Duchesne County, Utah, United States, featuring the Starvation Reservoir. Established in 1972, the park features a marina and a 54-unit RV campground.
-
-Why: The reservoir is fed by the Strawberry River in the Uinta Basin and is part of the Central Utah Project.
-
 ## Button Bay State Park (`vtbuttonbay`)
 
 Problems: The text states the Button Point Natural Area is a 14-acre site, but the story claims it is an 8-acre peninsula.
@@ -681,16 +651,6 @@ Judge: The story incorrectly describes the size of the Button Point Natural Area
 Story: Button Bay State Park is a 253-acre state park located in Ferrisburgh, Vermont, United States, on the shore of Button Bay on Lake Champlain. It includes the Button Point Natural Area, which features an 8-acre peninsula with a mature forest stand and Button Island.
 
 Why: The park includes the Button Point Natural Area and provides habitat for wildlife watching, with species such as the Black-capped Chickadee, Mallard, and White Oak recorded nearby.
-
-## Columbia Hills State Park (`wacolumbiahills`)
-
-Problems: The text refers to the park as 'Columbia Hills State Park' while the source identifies it as 'Columbia Hills Historical State Park'.
-
-Judge: The name of the park is incomplete according to the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Columbia Hills State Park is a Washington public recreation area located in Klickitat County. Occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River, the state park was created in 2003 with the merger of Horsethief Lake State Park and Dalles Mountain Ranch.
-
-Why: Several petroglyph panels that were saved from inundation by the nearby Dalles Dam have been installed in the park.
 
 ## Laponian Area (`whlaponia`)
 
@@ -731,6 +691,16 @@ Judge: The text uses truncated, non-standard species names that are confusing an
 Story: Sauk Prairie State Recreation Area is in Wisconsin, USA. Species found here include squawroot, downyrattlesna, marginalfern, weymouthpine, commonshooting, checkerberry, americangoldfi, songsparrow, northernamberb, commoneasternb, asiangypsymoth, westernharvest, whitetaileddee, americancrow, americanrobin, bluejay, virginiaopossu, redfox, and timberrattlesn.
 
 Why: This location features recorded species occurrences and biotic interaction data within the park location from PAD-US boundary.
+
+## Bluestone Lake State Park (`wvbluestonelake`)
+
+Problems: calls the reservoir article a state park: the article never names Bluestone Lake State Park (spot check, PR 2254)
+
+Judge: The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Bluestone Lake State Park encompasses portions of Bluestone Lake, located on the New River near Hinton in West Virginia. At normal pool level, the lake impounds a 10.7-mile stretch of the New River and the Bluestone River, and it is normally approximately 2,040 acres in size.
+
+Why: The West Virginia Division of Natural Resources operates Bluestone State Park and Bluestone Wildlife Management Area, which encompass portions of the lake where camping and other activities are available.
 
 ## Guernsey Reservoir State Park (`wyguernseyreservoi`)
 
@@ -871,74 +841,4 @@ Judge: The source text clarifies that the Korean Demilitarized Zone is a border 
 Story: The Korean Demilitarized Zone is a strip of land running across the Korean Peninsula in South Korea. It is 250 kilometers long and about 4 kilometers wide. It serves as a border barrier that divides the peninsula roughly in half.
 
 Why: A population of the long-tailed goral exists in the Korean Demilitarized Zone. The long-tailed goral is classified as endangered in South Korea.
-
-## Lag Badana National Park (Bush-Bush) (`xsomalia`)
-
-Problems: The text claims the park is a 'Lion Conservation Unit' and an 'Important Bird Area' without providing the source for these specific designations in the provided text.; The text mentions 'tiger' as a species in the park, but tigers are not native to Somalia or Africa.
-
-Judge: The text includes unsupported claims about conservation status and incorrectly lists a non-native species (tiger) as being present in the park. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Lag Badana National Park is a national park of Somalia located on the far southern coast, next to the border with Kenya. It was the first national park to be established in the country.
-
-Why: The protected area is considered a Lion Conservation Unit and has been designated an Important Bird Area by BirdLife International.
-
-## Syrian Steppe and Palmyra (`xsyria`)
-
-Problems: The texts claim the northern bald ibis and Egyptian vulture are visitors to the Syrian Steppe and Palmyra.; The source text does not list the northern bald ibis or Egyptian vulture as current inhabitants or visitors of the Syrian Steppe and Palmyra.
-
-Judge: The texts include species that are not supported by the provided source text as being present in the Syrian Steppe and Palmyra. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: The Syrian Steppe and Palmyra covers a desert region in Syria. It features open, rocky or gravelly desert pavement cut with occasional dry river valleys and oases. The ancient settlement of Palmyra is located here in an oasis surrounded by palms.
-
-Why: The Syrian Desert ecosystem includes plants like artemisia herba-alba and provides habitat for visitors such as the northern bald ibis and the Egyptian vulture.
-
-## Fazao-Malfakassa National Park (`xtogo`)
-
-Problems: The text claims the park is situated in 'semi-mountainous wetland'.
-
-Judge: The source text describes the park as 'semi-mountainous' but does not classify it as a 'wetland', which is a specific ecological term not supported by the provided research file. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Fazao-Malfakassa National Park is the largest of three national parks in Togo, situated in semi-mountainous wetland between the Kara Region and Centrale Region. Established in 1975, the park features rocky hills, savanna woodland, gallery forest, submontane forest, and grass-covered hilltops. It provides a home to various antelopes and elephants.
-
-Why: The park supports significant populations of many bird species, making it an Important Bird Area. It is also one of two sites in Togo included in the CITES Monitoring of Illegal Killing of Elephants Program.
-
-## Kaçkar Mountains National Park (`xturkey`)
-
-Problems: The text lists "wild chickens" as a species living in the park.
-
-Judge: The source text mentions "wild chickens" in a quote from Wikipedia, but this is not a recognized wild species in the park's ecology and is likely a colloquial or erroneous term included in the source, making it confusing or misleading for a nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Kaçkar Mountains National Park rises above the Black Sea coast in northeastern Turkey. Declared a national park in 1994, it features glaciated, alpine mountains with steep rocky peaks and mountain lakes. Wolves, bears, boars, feral goats, deer, jackals, and wild chickens live here.
-
-Why: The park provides a breeding habitat for the Caucasian grouse, a bird that breeds in the Caucasus and Pontic Mountains of northeast Turkey. It is a Near Threatened species with a declining population.
-
-## Cabo Polonio National Park (`xuruguay`)
-
-Problems: The claim that the park shelters the largest sea lion population in Uruguay is not supported by the provided source text.
-
-Judge: The source text mentions that the sea lion population in Cabo Polonio is the largest in Uruguay, but it does not state that the park itself shelters the largest population in the country, as the source text also identifies Lobos Island as a notable breeding colony. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Cabo Polonio National Park is situated on the coast and ocean of Rocha, Uruguay. It sits on a peninsula extending into the Atlantic Ocean and features an extensive field of mobile sand dunes reaching 30 metres in height. The area supports herbaceous and shrub ecosystems alongside 155 species of plants.
-
-Why: The park shelters the largest sea lion population in Uruguay. It is part of the ecoregion of the sedimentary basin of Laguna Merín and the Atlantic coast.
-
-## Okefenokee National Wildlife Refuge (`xusga`)
-
-Problems: The text claims the swamp was formed over the past 6,500 years, but the source text states it was formed over the past 6,500 years by the accumulation of peat in a basin that was a geological relic of a Pleistocene estuary, implying a much older geological origin.
-
-Judge: The text simplifies the geological history in a way that is factually misleading regarding the age of the basin itself versus the accumulation of peat. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: The Okefenokee National Wildlife Refuge covers 402,000 acres in Georgia and Florida, United States. It protects the Okefenokee Swamp, a shallow, peat-filled wetland formed over the past 6,500 years. The vast bog features open wet prairies, cypress forests, and numerous lakes.
-
-Why: The swamp is one of the world's largest intact freshwater wetland ecosystems and is world-renowned for its amphibian populations that serve as bio-indicators of global health.
-
-## Konza Prairie and the Flint Hills (`xusks`)
-
-Problems: A herd of approximately 2,400 bison graze on the hills of the preserve.
-
-Judge: The source text states that a herd of approximately 200 bison graze on 2,400 acres of the hills, not that there are 2,400 bison. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Konza Prairie is an 8,616-acre protected area of native tallgrass prairie located in the Flint Hills of northeastern Kansas. It features a topographically complex landscape with tallgrass, forest, and limestone outcrops. A herd of approximately 2,400 bison graze on the hills of the preserve.
-
-Why: The site is part of the largest remaining area of unplowed tallgrass prairie in North America, serving as a natural laboratory for studying ecological patterns. Key natural processes such as periodic fire and grazing help sustain this unique grassland ecosystem.
 

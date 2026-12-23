@@ -1,21 +1,22 @@
 {
+ "story": "The Konza Prairie Biological Station is an 8,616-acre protected area of native tallgrass prairie in the Flint Hills of northeastern Kansas. Owned by The Nature Conservancy and Kansas State University, it is located approximately 10 kilometres south of Manhattan, Kansas. A herd of approximately 200 bison graze on 2,400 acres of its hills.",
+ "matters": "It serves as a natural laboratory for the study of ecological patterns and processes in native tallgrass prairie ecosystems, and is one of 26 sites within the Long Term Ecological Research Network.",
+ "article": "Konza Prairie Biological Station",
  "id": "xusks",
  "name": "Konza Prairie and the Flint Hills",
- "story": "Konza Prairie is an 8,616-acre protected area of native tallgrass prairie located in the Flint Hills of northeastern Kansas. It features a topographically complex landscape with tallgrass, forest, and limestone outcrops. A herd of approximately 2,400 bison graze on the hills of the preserve.",
- "matters": "The site is part of the largest remaining area of unplowed tallgrass prairie in North America, serving as a natural laboratory for studying ecological patterns. Key natural processes such as periodic fire and grazing help sustain this unique grassland ecosystem.",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 5782,
-  "candidatesTokenCount": 127,
-  "totalTokenCount": 5909,
+  "promptTokenCount": 5818,
+  "candidatesTokenCount": 130,
+  "totalTokenCount": 5948,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 5782
+    "tokenCount": 5818
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-13T11:57:28+00:00"
+ "at": "2026-12-23T23:06:43+00:00"
 }

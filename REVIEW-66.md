@@ -44,9 +44,9 @@
 
 ## Silvio O. Conte National Fish And Wildlife Refuge (`ussilvioocontenationalfi`)
 
-**Story** (43 words): Silvio O. Conte National Fish And Wildlife Refuge was established in 1997. The refuge covers large areas of Vermont, New Hampshire, Massachusetts and Connecticut. It contains a great diversity of habitats including northern forest, rivers, streams and tidal fresh, brackish and salt marshes.
+**Story** (43 words): Silvio O. Conte National Fish and Wildlife Refuge was established in 1997. The watershed covers large areas of Vermont, New Hampshire, Massachusetts and Connecticut. It contains a great diversity of habitats, including a northern forest and rivers and streams used by migratory fishes.
 
-**Why it matters** (32 words): The refuge was established to conserve, protect and enhance the abundance and diversity of native plant, fish and wildlife species and the ecosystems on which they depend throughout the Connecticut River watershed.
+**Why it matters** (33 words): The refuge was established to conserve, protect and enhance the abundance and diversity of native plant, fish and wildlife species and the ecosystems on which they depend throughout the 7,200,000-acre Connecticut River watershed.
 
 ## Sleeping Bear Dunes National Lakeshore (`ussleepingbeardunesnatio`)
 

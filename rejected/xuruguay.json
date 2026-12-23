@@ -1,0 +1,23 @@
+{
+ "story": "Cabo Polonio is a hamlet located in the eastern coast of Uruguay in the Rocha Department. It sits on the tip of a peninsula that extends into the Atlantic Ocean and has a population of 128 according to the 2023 census. It is notable for its natural features, including extensive sand dunes.",
+ "matters": "Cabo Polonio and the surrounding area of land and sea are protected due to their natural value, supporting the largest sea lion population in Uruguay. It is part of the ecoregion of the sedimentary basin of Laguna Merin and the Atlantic coast.",
+ "article": "Cabo Polonio",
+ "id": "xuruguay",
+ "name": "Cabo Polonio National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 7268,
+  "candidatesTokenCount": 132,
+  "totalTokenCount": 7400,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7268
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T23:05:24+00:00",
+ "rejected": "matters has 42 words (limit 40)"
+}

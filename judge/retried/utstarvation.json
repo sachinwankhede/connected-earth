@@ -1,28 +1,28 @@
 {
  "verdict": "flag",
  "problems": [
-  "The text refers to the park as 'Starvation State Park' instead of its current official name, 'Fred Hayes State Park at Starvation'."
+  "The text refers to the park as 'Starvation State Park' while the source states it was renamed 'Fred Hayes State Park at Starvation' in 2019."
  ],
- "reason": "The text uses an outdated name for the park, which is confusing and inaccurate according to the source text.",
+ "reason": "The name used in the text is outdated according to the provided source material.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Fred Hayes State Park at Starvation is a state park located in Duchesne County, Utah, United States. Established in 1972, the park features the 3,495-acre Starvation Reservoir and is known for its scenic high-desert landscape and diverse fishery.",
- "matters": "The reservoir is fed by the Strawberry River in the Uinta Basin and is part of the Central Utah Project – Bonneville Unit. It is known for its diverse fishery, including walleye, smallmouth bass, rainbow trout, and brown trout.",
+ "story": "Fred Hayes State Park at Starvation is a state park in Duchesne County, Utah, United States, featuring the Starvation Reservoir. Established in 1972, the park features a marina and a 54-unit RV campground.",
+ "matters": "The reservoir is fed by the Strawberry River in the Uinta Basin and is part of the Central Utah Project.",
  "id": "utstarvation",
  "name": "Starvation State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 2516,
-  "candidatesTokenCount": 80,
-  "totalTokenCount": 2596,
+  "promptTokenCount": 2480,
+  "candidatesTokenCount": 81,
+  "totalTokenCount": 2561,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2516
+    "tokenCount": 2480
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T00:54:47+00:00",
- "rejected": "The text refers to the park as 'Starvation State Park' instead of its current official name, 'Fred Hayes State Park at Starvation'."
+ "at": "2026-12-23T22:41:14+00:00",
+ "rejected": "The text refers to the park as 'Starvation State Park' while the source states it was renamed 'Fred Hayes State Park at Starvation' in 2019."
 }

@@ -1,21 +1,22 @@
 {
+ "story": "Lag Badana National Park is a national park of Somalia located on the far southern coast, next to the border with Kenya. It was the first national park to be established in the country. The Lag Badana area contains over 200 vascular plant species and is home to rare small animals in the forests like the lesser kudu.",
+ "matters": "Since 2005, the protected area is considered a Lion Conservation Unit, and the park has been designated an Important Bird Area by BirdLife International.",
+ "article": "Lag Badana National Park",
  "id": "xsomalia",
  "name": "Lag Badana National Park (Bush-Bush)",
- "story": "Lag Badana National Park is a national park of Somalia located on the far southern coast, next to the border with Kenya. It was the first national park to be established in the country.",
- "matters": "The protected area is considered a Lion Conservation Unit and has been designated an Important Bird Area by BirdLife International.",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 5545,
-  "candidatesTokenCount": 70,
-  "totalTokenCount": 5615,
+  "promptTokenCount": 5579,
+  "candidatesTokenCount": 115,
+  "totalTokenCount": 5694,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 5545
+    "tokenCount": 5579
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-13T11:50:01+00:00"
+ "at": "2026-12-23T23:03:47+00:00"
 }

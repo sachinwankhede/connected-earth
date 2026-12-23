@@ -1,25 +1,26 @@
 {
  "verdict": "ok",
  "problems": [],
- "reason": "The texts are accurate, supported by the source, and written in a tone appropriate for children.",
+ "reason": "The text accurately reflects the source information, contains no unsupported claims, and is written in clear, child-friendly language.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "The Sudd is a vast swamp in South Sudan formed by the White Nile's Bahr al-Jabal section. Designated as a Ramsar Wetland in 2006, it covers an area of 57,000 square kilometres and features meandering channels, lagoons, and floating papyrus fields.",
- "matters": "The Sudd is one of the world's largest wetlands and the largest freshwater wetland in the Nile Basin, storing floodwaters and trapping sediments from the Bahr al-Jabal.",
+ "story": "The Sudd is a vast swamp in South Sudan, formed by the White Nile's Baḥr al-Jabal section. Designated as a Ramsar Wetland of International Importance in 2006, it covers an area of 57,000 square kilometres.",
+ "matters": "It is one of the world's largest wetlands and the largest freshwater wetland in the Nile Basin, playing an important role in storing floodwaters and trapping sediments.",
  "id": "xssudan",
  "name": "The Sudd (Ramsar wetland)",
- "model": "gemini-3.1-flash-lite",
+ "model": "gemini-3.8-flash",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 3318,
-  "candidatesTokenCount": 43,
-  "totalTokenCount": 3361,
+  "promptTokenCount": 3306,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 3678,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 3318
+    "tokenCount": 3306
    }
   ],
+  "thoughtsTokenCount": 324,
   "serviceTier": "standard"
  },
- "at": "2026-12-23T15:50:26+00:00"
+ "at": "2026-12-23T23:27:31+00:00"
 }
