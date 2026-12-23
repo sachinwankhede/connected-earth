@@ -87,9 +87,9 @@ def _record(root, folder, pid):
 
 
 def story_sourced(s):
-    """A story's source is recorded: the page and the day it was read (`from`), or the record of a story a job wrote (`at`). An older story has only `from`; the day it was written is not a source (owner 23 Dec)."""
+    """A story's source is recorded: the page and the day it was read (`from`). The day a story was written is not a source, so a story written with no article has none (owner 23 Dec)."""
     s = s or {}; f = s.get('from') or {}
-    return bool(s.get('at') or (f.get('src') and f.get('at')))
+    return bool(f.get('src') and f.get('at'))
 
 def unsourced(place, root, recs=None):
     """What a place does not yet record about where its data came from (owner 22 Dec 2026, #2122: no backfilling; a place reaches main with its sources already recorded). Checked only when a pilot place is promoted, because main places that predate the rule still have gaps that a data job is closing.

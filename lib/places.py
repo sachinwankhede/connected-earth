@@ -348,6 +348,7 @@ class Places:
         changes = dict(changes); pinsrc = str(changes.pop('pinsrc', '') or '').strip()   # recorded in data/place_inputs/, not in the place file
         dropstory = bool(changes.pop('dropstory', None))   # 'yes': the story and its "why it matters" come off the place (a flagged story, #1438); the story job writes a new one from the page
         storysrc = bool(changes.pop('storysrc', None))   # 'yes': record the place's own Wikipedia article as the source of its story (#1898); recorded in data/place_inputs/ too
+        nosrc = bool(changes.pop('dropstorysrc', None))   # 'yes': take off a story's source page that was never read (no article existed); the story stays
         bad = [k for k in changes if k not in EDITABLE]
         if bad: return _res('update', 'refused', pid, dry, reason='field', errors=['%s cannot be changed (the id never changes)' % ', '.join(bad)])
         new = dict(self.places[pid]); new.update(changes)
@@ -355,7 +356,7 @@ class Places:
         moved = (new.get('lat'), new.get('lon')) != (self.places[pid].get('lat'), self.places[pid].get('lon'))
         if moved and not pinsrc: return _res('update', 'refused', pid, dry, reason='pin', errors=['a moved map point needs its source (pinsrc)'])
         if storysrc and not new.get('story'): return _res('update', 'refused', pid, dry, reason='story', errors=['the place has no story to give a source'])
-        if new == self.places[pid] and not pinsrc and not storysrc: return _res('update', 'unchanged', pid, dry)
+        if new == self.places[pid] and not pinsrc and not storysrc and not nosrc: return _res('update', 'unchanged', pid, dry)
         errs = self.check_place(new)
         old = self.places[pid]
         if new.get('auto') and 'textFrom' not in changes and any(new.get(k) != old.get(k) for k in ('blurb', 'tip', 'notes')): errs.append('a change to the blurb, tip or notes of an auto-built place needs `textFrom` (rule and day) in the same change (#1941)')
@@ -388,6 +389,8 @@ class Places:
                 import place_inputs; pi = place_inputs.PlaceInputs(self.root); pi.set_pin(pid, pinsrc, new.get('lat'), new.get('lon')); pi.commit()
             if dropstory and 'story' not in new:
                 import place_inputs; pi = place_inputs.PlaceInputs(self.root); pi.drop_story(pid); pi.commit()
+            if nosrc:
+                import place_inputs; pi = place_inputs.PlaceInputs(self.root); pi.drop_story_from(pid); pi.commit()
             if storysrc:
                 import place_inputs; pi = place_inputs.PlaceInputs(self.root)
                 page, rev, day = _source_read(new, new.get('imgwiki'))   # the page, version and day the place's own source entry records (#1795): a pointer, no text

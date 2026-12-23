@@ -7,6 +7,8 @@ for d in ('build', 'jobs', 'lib', 'tests/jobs'): sys.path.insert(0, os.path.join
 import addplace as A, places_test as PT, rows_test as RT, contracts, species
 
 
+RT = '## 4. Wikipedia text\n### Park\nIt is a park.\n'
+
 class Input(unittest.TestCase):
     def test_a_candidate_needs_a_name_a_state_and_a_point(self):
         for bad in ('{}', '[]', '[{"name": "x", "state": "IL"}]', '[{"name": "x", "lat": 1, "lon": 1}]', '[{"state": "IL", "lat": 1, "lon": 1}]'):
@@ -92,7 +94,7 @@ class Story(PT.Base):
         import llm, gemini_stories as g
         from unittest import mock
         seq = list(answers)
-        with mock.patch.object(llm, 'complete', side_effect=lambda *a, **k: seq.pop(0)), mock.patch.object(g, 'check', return_value=check), mock.patch('research.build', return_value='research text'):
+        with mock.patch.object(llm, 'complete', side_effect=lambda *a, **k: seq.pop(0)), mock.patch.object(g, 'check', return_value=check), mock.patch('research.build', return_value=RT):
             return A.story_step(self.place(), species.table(self.d), key, dry, 'ilbrandnew')
 
     def test_a_dry_run_makes_no_call_and_is_not_a_failure(self):
@@ -120,13 +122,13 @@ class Story(PT.Base):
         import copy, llm, gemini_stories as g
         from unittest import mock
         place = self.place(); before = copy.deepcopy(place)
-        with mock.patch.object(llm, 'complete', return_value={'error': 'busy'}), mock.patch.object(g, 'check', return_value=None), mock.patch('research.build', side_effect=lambda e, pid: 'text'):
+        with mock.patch.object(llm, 'complete', return_value={'error': 'busy'}), mock.patch.object(g, 'check', return_value=None), mock.patch('research.build', side_effect=lambda e, pid: RT):
             A.story_step(place, species.table(self.d), 'k', False, 'ilbrandnew')
         self.assertEqual(place, before)   # the live run of 1 Dec refused Kankakee because the joined nodes (names, no sp) were left on the place
 
     def test_a_draft_the_judge_passes_is_found(self):
         entry, text, step = self.run_step([{'answer': {'story': 'The story.', 'matters': 'Why.'}, 'model': 'w'}, {'answer': {'verdict': 'ok', 'problems': []}, 'model': 'j'}])
-        self.assertEqual((step['result'], entry['story'], entry['matters'], text), ('found', 'The story.', 'Why.', 'research text'))
+        self.assertEqual((step['result'], entry['story'], entry['matters'], text), ('found', 'The story.', 'Why.', RT))
 
     def test_a_live_run_is_capped(self):
         import io, contextlib

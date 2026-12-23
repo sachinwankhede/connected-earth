@@ -134,6 +134,10 @@ class PlaceInputs:
             r.pop('story', None)
             if not r: self.recs.pop(pid)
 
+    def drop_story_from(self, pid):
+        """A source page that was never read comes off the story record; who wrote and judged the story stays."""
+        ((self.recs.get(pid) or {}).get('story') or {}).pop('from', None)
+
     def set_story_from(self, pid, title, now=None, rev=None):
         """The page a story can be checked against (#1898, #1662): the place's Wikipedia article and the day this was recorded. An older story has only this (no writer or judge was kept)."""
         import sourcelinks
