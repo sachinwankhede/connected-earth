@@ -1,0 +1,51 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "elephant",
+"sp": "fkbbwnmx",
+"xh": 0.68
+},
+{
+"id": "jackal",
+"sp": "dtcsx2z3",
+"xh": 0.5
+}
+],
+"raw": [
+[
+"seal",
+"jackal"
+],
+[
+"jackal",
+"brownhyena"
+],
+[
+"springbok",
+"jackal"
+],
+[
+"seal",
+"jackal",
+"s"
+],
+[
+"elephant",
+"jackal"
+],
+[
+"elephant",
+"lion"
+],
+[
+"jackal",
+"lion"
+],
+[
+"elephant",
+"decomp",
+"d"
+]
+]
+}
