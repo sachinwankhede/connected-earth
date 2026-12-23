@@ -44,7 +44,7 @@ jobs:
           python3 - > problems.txt <<'PY'
           import sys; sys.path[:0] = ['build', 'lib']
           import status_page as sp
-          ps = sp.payload('.')['fixfirst']['problems']
+          ps = [p for p in sp.payload('.')['fixfirst']['problems'] if p.get('stage') != 'pilot']   # main only: pilot is unfinished by design (owner, 23 Dec)
           print(sum(p['count'] for p in ps))
           for p in ps:
               if p['count']: print('- %s: %d (for example %s). Fix: %s (%s)' % (p['what'], p['count'], p['example'], p['fix'], p['item']))
