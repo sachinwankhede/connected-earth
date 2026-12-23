@@ -15,7 +15,10 @@ def names(dbf, field='ECO_NAME'):
         if name == field: where = (at, length)
         at += length
     if where is None: raise ValueError('no field %s' % field)
-    return [dbf[head + k * size + where[0]: head + k * size + sum(where)].decode('utf-8', 'replace').strip() for k in range(n)]
+    def text(b):   # the RESOLVE file writes its accented names in Latin-1, not UTF-8
+        try: return b.decode('utf-8').strip()
+        except UnicodeDecodeError: return b.decode('latin-1').strip()
+    return [text(dbf[head + k * size + where[0]: head + k * size + sum(where)]) for k in range(n)]
 
 
 def shapes(shp):

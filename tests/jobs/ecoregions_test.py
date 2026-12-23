@@ -31,5 +31,11 @@ class T(unittest.TestCase):
         held = ecoregions.union([[sq(0, 0, 4)], [sq(1, 1)]])   # a region filling a hole of its neighbour: outer rings only
         self.assertEqual(len(held), 1); self.assertTrue(ecoregions.inside(1.5, 1.5, held))
 
+    def test_accented_names_in_latin1_or_utf8(self):
+        for enc in ('latin-1', 'utf-8'):
+            field = b'ECO_NAME'.ljust(11, b'\0') + b'C' + b'\0' * 4 + bytes([10]) + b'\0' * 15
+            dbf = struct.pack('<B3BIHH', 3, 0, 0, 0, 1, 65, 11).ljust(32, b'\0') + field + b'\r' + b' ' + 'várzea'.encode(enc).ljust(10)
+            self.assertEqual(ecoregions.names(dbf), ['várzea'], enc)
+
 
 if __name__ == '__main__': unittest.main()
