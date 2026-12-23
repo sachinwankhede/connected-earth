@@ -260,8 +260,9 @@ class AutoText(Base):   # #1941: where the text of an auto-built place came from
         self.assertTrue(placetext.problems(dict(ok, blurb='Hand written.')))                       # not the template
         self.assertTrue(placetext.problems(dict(ok, textFrom={'rule': 'autogen-v1'})))             # no day
         self.assertTrue(placetext.problems(dict(ok, textFrom={'rule': 'made-up', 'at': '2026-12-21'})))
-        self.assertTrue(placetext.problems(dict(ok, auto=False)))                                    # only an auto place has one
+        self.assertTrue(placetext.problems(dict(ok, auto=False)))                                    # autogen-v1 is only for an auto place
         self.assertEqual(placetext.problems(dict(ok, blurb='Hand written.', textFrom={'rule': 'written'})), [])
+        self.assertEqual(placetext.problems(dict(ok, auto=False, blurb='By hand.', textFrom={'rule': 'written', 'at': '2026-12-22'})), [])   # a hand-written place records `written` too (#2117)
 
     def test_the_count_skips_places_that_have_a_record_and_places_that_are_not_auto(self):
         import placetext

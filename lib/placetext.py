@@ -21,12 +21,12 @@ def matches_template(place):
 
 
 def problems(place):
-    """What is wrong with the `textFrom` of one place (empty = ok). Only an auto-built place has one."""
+    """What is wrong with the `textFrom` of one place (empty = ok). An auto-built place says `autogen-v1` or `written`; a hand-written place says `written` (with the day it was recorded)."""
     f = place.get('textFrom')
     if f is None: return []
-    if not place.get('auto'): return ['textFrom is only for an auto-built place']
     if not isinstance(f, dict) or set(f) - {'rule', 'at'} or f.get('rule') not in RULES: return ['textFrom must be {rule: %s [, at]}' % ' | '.join(RULES)]
     if 'at' in f and not re.match(r'^\d{4}-\d\d-\d\d$', str(f['at'])): return ['textFrom.at is not a day (YYYY-MM-DD)']
+    if f['rule'] == 'autogen-v1' and not place.get('auto'): return ['textFrom autogen-v1 is only for an auto-built place']   # a hand-written place records `written` (owner 22 Dec, #2117, #2122)
     if f['rule'] == 'autogen-v1' and 'at' not in f: return ['textFrom autogen-v1 needs its day (at)']
     if f['rule'] == 'autogen-v1' and not matches_template(place): return ['textFrom says autogen-v1 but the text is not what autogen.py writes']
     return []
