@@ -105,6 +105,12 @@ def restore_held(w, pid, tab, dry=False, has_picture=None):
     return [nid for _, nid in back]
 
 
+def usable(place, rows, tab, writer):
+    """`rows` (name to sid) that may join this place. A main place cannot take a pilot row that is not ready for main: adding one made the writer refuse the whole place, with its new species and source days (#1662). The row is skipped instead; a pilot place takes any row."""
+    if place.get('stage') == 'pilot' or writer is None: return rows
+    return {k: sid for k, sid in rows.items() if (tab.get(sid) or {}).get('stage') != 'pilot' or not writer.main_problems(sid)}
+
+
 def cd_links(place, tab, pairs):
     """([new raw links], {link key: evidence}) between nodes `place` already has that CarniDIET 1.0 backs (code `cd`, #1439; `merge` skips a link whose two ends are both the place's own nodes, so these are found here). `tab` is the species table {sid: row}, `pairs` {consumer Latin name: {prey Latin names}} (lib/carnidiet.py, lower case). A link is [eaten id, eater id]; the evidence is [cd, eater Latin name, eaten Latin name] like GloBI's `g`: [cd, consumer, prey]. Only an animal eating something of a lower trophic level; the place writer still refuses an implausible link."""
     by = {}
@@ -439,7 +445,7 @@ def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, 
         finally: shutil.rmtree(work, ignore_errors=True)
         import datetime; dated = stamp_read(p, datetime.date.today().isoformat()) if gen and clean else None   # GBIF and GloBI were just read without a failed request: their entries get the day (#1544)
         if not gen: out.append({'id': pid, 'status': 'refused', 'reason': 'web: %s' % why}); continue
-        nodes, raw, ev, added = merge(p, gen, rows); miss = missing(p, gen, rows)
+        nodes, raw, ev, added = merge(p, gen, usable(p, rows, tab, getattr(w, 'rows', None))); miss = missing(p, gen, rows)
         if cd_pairs is None:
             import carnidiet; cd_pairs = carnidiet.load()
         cd_raw, cd_ev = cd_links(dict(p, nodes=nodes, raw=raw), tab, cd_pairs)   # CarniDIET links between nodes the place has (#1439)
