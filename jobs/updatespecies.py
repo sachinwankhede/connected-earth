@@ -94,7 +94,11 @@ def run(root, items, dry=False, src=None):
             moved, err = leave_main_places(root, i['sid'], dry)
             if err: out.append({'kind': 'species', 'op': 'update', 'status': 'refused', 'id': i['sid'], 'dry': dry, 'errors': [err], 'places': moved}); continue
             if not dry: w = R.Rows(root, creation_ledger.Ledger('rows', root))   # the place writer rewrote the places: read the rows again
-        r = w.update(i['sid'], i['set'], dry=dry)
+        ch = dict(i['set']); row = w.tab.get(i['sid']) or {}
+        page = ch.get('wiki') or row.get('wiki') or ''
+        if ch.get('name') and ch['name'] == page and 'nameFrom' not in ch:   # a name that is the page's own title is shown by that page (#1799): the data check fails a name with no record
+            import datetime; ch['nameFrom'] = {'src': 'wikipedia-title', 'at': datetime.date.today().isoformat()}
+        r = w.update(i['sid'], ch, dry=dry)
         if moved: r = dict(r, places=moved)
         out.append(r)
     return out

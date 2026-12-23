@@ -168,6 +168,7 @@ def lines(root, today, get, lookup, choose, revision_of, speciessource, wurl, ba
 if __name__ == '__main__':
     a = argparse.ArgumentParser(); a.add_argument('--out', required=True); a.add_argument('--report', required=True); a.add_argument('--max', type=int, default=60); a.add_argument('--pilot', action='store_true'); a.add_argument('--minutes', type=float, default=9, help='stop looking after this long, so both stages end inside the job\'s 30 minutes'); a = a.parse_args()
     import random, time, wm, speciessource, wikinames
+    end = time.monotonic() + a.minutes * 60   # both stages must end inside the job's 30 minutes
     wikinames.wm = wm
     ts = set()   # every Wikipedia source title and picture article of this stage, asked once for disambiguation pages (#2003)
     for f in glob.glob(os.path.join(ROOT, 'data', 'places', '*.json')):
