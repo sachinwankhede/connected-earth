@@ -67,9 +67,9 @@ def identity(root, rows):
     return {'asOf': d.get('asOf'), 'rowsChecked': len(R), 'views': [{'view': k, 'rows': n[k]} for k in VIEWS if n[k]], 'rows': out}
 
 def source_counts(root, stage='main'):
-    """Main places and what each records about where its facts came from (#1662, #1608): (places, places whose every source entry has a read day, parks without a story, of those with a summary and its source). Read from the place files."""
+    """Main places and what each records about where its facts came from (#1662, #1608): (places, places whose every source entry has a read day, places with a story or, for a park, a summary). Read from the place files."""
     import re, species, placesummary
-    d = os.path.join(root, 'data', 'places'); n = dated = parks = summ = 0
+    d = os.path.join(root, 'data', 'places'); n = dated = summ = 0
     for f in sorted(os.listdir(d)):
         if not f.endswith('.json') or f in data_audit.SKIP: continue
         try: e = _load(root, os.path.join(d, f))
@@ -77,10 +77,8 @@ def source_counts(root, stage='main'):
         if not isinstance(e, dict) or 'nodes' not in e or (e.get('stage') == 'pilot') != (stage == 'pilot'): continue
         n += 1
         if e.get('sources') and all(re.match(r'^\d{4}-\d\d-\d\d$', str(x.get('at') or '')) for x in e['sources']): dated += 1
-        if e.get('park'):   # every park shows a story or, without one, a one-sentence summary (owner, 22 Dec: count all parks, so the count does not fall as stories are added)
-            parks += 1
-            if e.get('story') or (e.get('summary') and not placesummary.problems(e)): summ += 1
-    return n, dated, parks, summ
+        if e.get('story') or (e.get('park') and e.get('summary') and not placesummary.problems(e)): summ += 1   # every place needs a story; a park may show a summary meanwhile (owner, 23 Dec)
+    return n, dated, summ
 
 def credited(root, tab, stage='main'):
     """How many main pictures carry a credit (owner, 22 Dec): a named author, a licence and the page it came from, counted from the picture records under photos/. {'places', 'taxon', 'group', 'resource', 'journeys'}"""
@@ -242,16 +240,16 @@ def fixfirst(root, S, rows, nodes=None):
         if k == 'taxon': _lv[r.get('tl')] += 1
     for sub, label, v, of in [('Place nodes by type', l, _nk[k], main_nodes) for k, l in (('taxon', 'Species'), ('resource', 'Soil, sun, water and similar'), ('group', 'Groups'))] + [('Species nodes by food web level', l, _lv[k], _nk['taxon']) for k, l in ((1, 'Level 1: producers'), (2, 'Level 2: plant-eaters and similar'), (3, 'Level 3: predators'), (4, 'Level 4: top predators'))]:
         if of: stats.append({'label': label, 'value': v, 'of': of, 'sub': sub, 'stage': 'main', 'group': 'Places'})
-    _pn, _pd, _pk, _ps = source_counts(root)
+    _pn, _pd, _ps = source_counts(root)
     stats.append({'label': 'Places with a read day on every source', 'value': _pd, 'of': _pn, 'sub': 'Where the facts came from', 'stage': 'main', 'group': 'Places'})
-    stats.append({'label': 'Parks with a summary and its Wikipedia revision', 'value': _ps, 'of': _pk, 'sub': 'Where the facts came from', 'stage': 'main', 'group': 'Places'})
+    stats.append({'label': 'Places with a story or a summary', 'value': _ps, 'of': _pn, 'sub': 'Where the facts came from', 'stage': 'main', 'group': 'Places'})
     _sp_about = [r for r in _tab.values() if r.get('stage') != 'pilot' and r.get('about')]
     stats.append({'label': 'Species sentences with their Wikipedia revision', 'value': sum(1 for r in _sp_about if (r.get('aboutFrom') or {}).get('rev')), 'of': len(_sp_about), 'sub': 'Where the facts came from', 'stage': 'main', 'group': 'Species and groups'})
     for label, have, of, grp, sub in record_counts(root, _tab):
         if of: stats.append({'label': label, 'value': have, 'of': of, 'sub': sub, 'stage': 'main', 'group': grp})
     # The same counts for pilot (owner, 22 Dec): pilot is measured like main, so the pilot table can show the same Count, Complete and Sourced. Base nodes are not split by stage and are left out.
-    _pn2, _pd2, _pk2, _ps2 = source_counts(root, 'pilot')
-    stats += [{'label': 'Places with a read day on every source', 'value': _pd2, 'of': _pn2, 'stage': 'pilot'}, {'label': 'Parks with a summary and its Wikipedia revision', 'value': _ps2, 'of': _pk2, 'stage': 'pilot'}]
+    _pn2, _pd2, _ps2 = source_counts(root, 'pilot')
+    stats += [{'label': 'Places with a read day on every source', 'value': _pd2, 'of': _pn2, 'stage': 'pilot'}, {'label': 'Places with a story or a summary', 'value': _ps2, 'of': _pn2, 'stage': 'pilot'}]
     # Species in places and eating links, for the pilot places (owner, 23 Dec)
     _ev = _pin.evidence_counts(root, {i for i, x in stage_of.items() if x == 'pilot'}); _have_l, _all_l = place_links(root, _tab, 'pilot')
     stats += [{'label': l, 'value': v, 'of': of, 'stage': 'pilot', 'group': 'Places', 'sub': sub} for l, v, of, sub in (('with a record', _ev['gbif'] + _ev['wikipedia'], _ev['pairs'], 'Evidence for %s species listings' % format(_ev['pairs'], ',')), ('with a GBIF record', _ev['gbif'], _ev['pairs'], 'Evidence for %s species listings' % format(_ev['pairs'], ',')), ('Eating links with their evidence', _have_l, _all_l, 'Every link carries the records it came from')) if of]
@@ -337,7 +335,7 @@ def record_counts(root, tab, stage='main'):
         webrec += bool((r.get('web') or {}).get('at'))
     import validate_data; gaps = len(validate_data.base_node_gaps(root))
     out += [('Places with all four base nodes (sunlight, rainfall, soil, decomposers)', n - gaps, n, 'Places', 'Every place has its base nodes'),
-            ('Place text (blurb, notes, tip) with its rule and day', txt, n, 'Places', 'Where the facts came from'),
+            ('Card lines (blurb, notes, tip) with their rule and day', txt, n, 'Places', 'Where the facts came from'),
             ('Stories with a record of their source page', stored, st, 'Places', 'Where the facts came from'),
             ('Food webs with a record of what they were built from', webrec, n, 'Places', 'Where the facts came from')]
     links = have = 0; dd = os.path.join(root, 'data', 'diets')
@@ -461,7 +459,7 @@ def _load(root, path):
 # The main page's table (owner, 22 Dec, #2089): a row per kind of data; each field is "complete" (the data is there) or "sourced" (a record of where it came from, with the day). Fields are the tiles of `fixfirst(...)['stats']`, found by label (and, for the evidence counts, the start of their heading).
 KINDS = [
     ('Places', 'Places', None, [('Place pictures', 'complete'), ('Place outlines', 'complete'), ('Place stories', 'complete'), ('Places with all four base nodes (sunlight, rainfall, soil, decomposers)', 'complete'),
-                               ('Places with a read day on every source', 'sourced'), ('Parks with a summary and its Wikipedia revision', 'sourced'), ('Place text (blurb, notes, tip) with its rule and day', 'sourced'),
+                               ('Places with a read day on every source', 'sourced'), ('Places with a story or a summary', 'sourced'), ('Card lines (blurb, notes, tip) with their rule and day', 'sourced'),
                                ('Stories with a record of their source page', 'sourced'), ('Food webs with a record of what they were built from', 'sourced')]),
     ('Species in places', 'Species', 'Place nodes by type', [('with a record', 'sourced', 'Evidence for')]),
     ('Eating links', None, None, [('Eating links with their evidence', 'sourced')]),
@@ -501,8 +499,8 @@ def by_kind(stats, problems, stage='main'):
 MAIN_FIELDS = [
     ('Places', 'Stories', 'Place stories', 'Stories with a record of their source page'), ('Places', 'Pictures', 'Place pictures', 'Place pictures with a credit'), ('Places', 'Outlines', 'Place outlines', 'Outlines with a credit'),
     ('Places', 'Base nodes (sun, rain, soil, decomposers)', 'Places with all four base nodes (sunlight, rainfall, soil, decomposers)', None),
-    ('Places', 'Park text (story or summary)', 'Parks with a summary and its Wikipedia revision', 'Parks with a summary and its Wikipedia revision'),
-    ('Places', 'Place text (blurb, notes, tip)', None, 'Place text (blurb, notes, tip) with its rule and day'), ('Places', 'Source pages with their read day', None, 'Places with a read day on every source'),
+    ('Places', 'Place text (story or summary)', 'Places with a story or a summary', 'Places with a story or a summary'),
+    ('Places', 'Card lines (blurb, notes, tip)', None, 'Card lines (blurb, notes, tip) with their rule and day'), ('Places', 'Source pages with their read day', None, 'Places with a read day on every source'),
     ('Places', 'Food webs (what they were built from)', None, 'Food webs with a record of what they were built from'),
     ('Species', 'Taxonomy', 'Species with a taxonomy entry', None), ('Species', 'Trophic level', 'Species with a trophic level', 'Trophic levels with their rule and day'),
     ('Species', 'Summary', 'Species with a summary', 'Species sentences with their Wikipedia revision'), ('Species', 'Picture', 'Species with a picture', 'Species pictures with a credit'),
