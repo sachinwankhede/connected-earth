@@ -42,26 +42,33 @@ def sparql(q):
             print('retry', t, ex, file=sys.stderr); time.sleep(10 * (t + 1))
     return None
 
-if __name__ == '__main__':
-    args = [a for a in sys.argv[1:] if not a.startswith('--')]; again = '--again' in sys.argv
-    size = int(args[0]) if args else 150; limit = int(args[1]) if len(args) > 1 else 0
+def fill(root, ask, size=150, limit=0, again=False, pause=2):
+    """Ask the status of every taxon row under `root` that has none recorded (`again`: every taxon row) and write it, or `none`, on the row. `ask(latin names)` -> SPARQL bindings, or None on failure (the run stops there).
+    Returns (rows given a status, rows asked with no status, {name: status} found, unmapped status items)."""
     from collections import Counter; unknown = Counter()
-    tab = species.table(); sid_of = {species.name_key(r): k for k, r in tab.items()}   # Wikidata is asked by Latin name; everything stored is by species id
-    asked = {k for k, r in tab.items() if r.get('cons')} if not again else set()   # a row's own `cons` (a status, or `none`) means it was asked
-    todo = [k for k in tab if k not in asked and tab[k].get('sk') == 'taxon']
-    have = {}; nones = {}
+    sys.path.insert(0, os.path.join(ROOT, 'jobs')); import recheck, rows as rowlib
+    tab = species.table(root); sid_of = {species.name_key(r): k for k, r in tab.items()}   # Wikidata is asked by Latin name; everything stored is by species id
+    todo = [k for k in tab if tab[k].get('sk') == 'taxon' and (again or not tab[k].get('cons'))]   # a row's own `cons` (a status, or `none`) means it was asked
     if limit: todo = todo[:limit]
+    have = {}; nones = {}
     for i in range(0, len(todo), size):
-        batch = todo[i:i + size]; rows = sparql(query([tab[k].get('latin') or tab[k]['name'] for k in batch]))
-        if rows is None: print('batch failed, stopping', file=sys.stderr); break
+        batch = todo[i:i + size]; got = ask([tab[k].get('latin') or tab[k]['name'] for k in batch])
+        if got is None: print('batch failed, stopping', file=sys.stderr); break
         today = time.strftime('%Y-%m-%d', time.gmtime())   # the day Wikidata was read (#1662)
-        found = {k: dict(v, at=today) for k, v in by_id(parse(rows, unknown), sid_of).items()}; have.update(found); asked.update(batch)
+        found = {k: dict(v, at=today) for k, v in by_id(parse(got, unknown), sid_of).items() if k in batch}; have.update(found)
         nones.update({k: {'none': True, 'at': today} for k in batch if k not in found})   # asked, and Wikidata has no status
-        time.sleep(2)
-    sys.path.insert(0, os.path.join(ROOT, 'jobs')); import recheck; c, m = recheck.fill_cons(ROOT, dry=False, cons=have)   # each species' status goes in its own row
-    import rows as rowlib; w = rowlib.Rows(ROOT)
+        if pause: time.sleep(pause)
+    c, _ = recheck.fill_cons(root, dry=False, cons=have)   # each species' status goes in its own row
+    w = rowlib.Rows(root)
     for k, n in nones.items(): w.update(k, {'cons': n})
-    print('rows updated: %d; %d asked with no status' % (c, len(nones)))
-    print('asked %d names, %d have a status (%.0f%%)' % (len(have) + len(nones), len(have), 100.0 * len(have) / max(1, len(have) + len(nones))))
+    return c, len(nones), have, unknown
+
+if __name__ == '__main__':
+    args = [a for a in sys.argv[1:] if not a.startswith('--')]
+    size = int(args[0]) if args else 150; limit = int(args[1]) if len(args) > 1 else 0
+    c, n, have, unknown = fill(ROOT, lambda names: sparql(query(names)), size, limit, '--again' in sys.argv)
+    from collections import Counter
+    print('rows updated: %d; %d asked with no status' % (c, n))
+    print('asked %d names, %d have a status (%.0f%%)' % (len(have) + n, len(have), 100.0 * len(have) / max(1, len(have) + n)))
     print(dict(Counter(v['c'] for v in have.values())))
     print('unmapped status items (Wikidata id: count):', dict(unknown.most_common(15)))

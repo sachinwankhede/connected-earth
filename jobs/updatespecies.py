@@ -100,17 +100,23 @@ def run(root, items, dry=False, src=None):
     return out
 
 
-def main(argv=None):
+def main(argv=None, ask=None):
     ap = argparse.ArgumentParser(); ap.add_argument('--changes'); ap.add_argument('--file'); ap.add_argument('--dry', action='store_true'); ap.add_argument('--out')
     a = ap.parse_args(argv)
     try: items = parse(open(a.file).read() if a.file else a.changes or '')
     except ValueError as ex: print('input error: %s' % ex); return 1
     res = run('.', items, a.dry)
     for r in res: print(json.dumps(r, ensure_ascii=False))
+    if ask and not a.dry and any(r['status'] == 'updated' for r in res):   # a new Latin name drops the row's status (lib/rows.py): it is asked again in the same run, so the data is never left without it
+        import conservation
+        c, none, _, _ = conservation.fill('.', ask)
+        print('conservation asked again: %d with a status, %d with none' % (c, none))
     n = {}; [n.__setitem__(r['status'], n.get(r['status'], 0) + 1) for r in res]
     print('summary: %s' % ', '.join('%d %s' % (v, k) for k, v in sorted(n.items())))
     if a.out: json.dump(res, open(a.out, 'w'), ensure_ascii=False)
     return 1 if n.get('refused', 0) == len(res) else 0
 
 
-if __name__ == '__main__': sys.exit(main())
+if __name__ == '__main__':
+    import conservation
+    sys.exit(main(ask=lambda names: conservation.sparql(conservation.query(names))))
