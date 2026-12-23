@@ -16,5 +16,13 @@ class Test(unittest.TestCase):
         self.assertEqual([x['id'] for x in ls], ['mdrockssp'])
         self.assertEqual((ls[0]['set']['imgwiki'], ls[0]['set']['dropstory'], ls[0]['set']['sources'][0]['rev']), ('Rocks State Park', 'yes', 7))
 
+    def test_a_draft_older_than_the_article_read_is_drafted_again(self):
+        import gemini_stories as g
+        f = os.path.join(tempfile.mkdtemp(), 'x.json'); json.dump({'at': '2026-12-11T13:05:13+00:00'}, open(f, 'w'))
+        src = lambda at: {'sources': [{'url': 'https://en.wikipedia.org/wiki/X', 'at': at, 'rev': 7}]}
+        self.assertTrue(g.old_draft(f, src('2026-12-23')))
+        self.assertFalse(g.old_draft(f, src('2026-12-11')))
+        self.assertFalse(g.old_draft(f, {'sources': []}))
+
 
 if __name__ == '__main__': unittest.main()

@@ -80,6 +80,13 @@ def article_read(text):
     return None
 
 
+def old_draft(draft_file, place):
+    """True when the draft was written before the place's Wikipedia article was read (its source entry, with a revision, is dated later): it cannot have been written from the page, so it is drafted again (23 Dec)."""
+    try:
+        with open(draft_file, encoding='utf-8') as h: at = str(json.load(h).get('at') or '')[:10]
+    except (OSError, ValueError): return False
+    return bool(at) and any('wikipedia.org/wiki/' in str(s.get('url')) and s.get('rev') and str(s.get('at') or '')[:10] > at for s in place.get('sources') or [])
+
 def todo(research_dir, out_dir, again, data_dir=None):
     """Place ids to draft, in id order."""
     data_dir = data_dir or os.path.join(ROOT, 'data', 'places'); ids = []
@@ -89,7 +96,7 @@ def todo(research_dir, out_dir, again, data_dir=None):
         if e.get('story') or e.get('matters'): continue
         rf = os.path.join(research_dir, 'research', pid + '.md')
         if not os.path.exists(rf) or not article_read(open(rf, encoding='utf-8').read()): continue   # no article, no story (owner 23 Dec)
-        done = os.path.exists(os.path.join(out_dir, pid + '.json'))
+        done = os.path.exists(os.path.join(out_dir, pid + '.json')) and not old_draft(os.path.join(out_dir, pid + '.json'), e)
         rej = os.path.exists(os.path.join(out_dir, 'rejected', pid + '.json'))
         flagged = os.path.exists(os.path.join(out_dir, 'judge', 'rejected', pid + '.json')) and not os.path.exists(os.path.join(out_dir, 'judge', 'retried', pid + '.json'))
         if not flagged and (done or (rej and not again)): continue   # a draft the judge flagged is drafted once more (ai_task.Stories.replace)

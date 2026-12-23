@@ -56,6 +56,7 @@ def select(drafts_dir, data_dir, n, research_dir=None):
         if not os.path.exists(f): missing += 1; continue
         with open(f, encoding='utf-8') as h: p = json.load(h)
         if p.get('story') or p.get('matters'): has_story += 1; continue
+        if gemini_stories.old_draft(os.path.join(drafts_dir, pid + '.json'), p): stale += 1; stale_why[pid] = 'written before the article was read'; continue
         sc, wc = gemini_stories.STORY_CHARS, gemini_stories.WHY_CHARS
         if not (sc[0] <= len(drafts[pid]['story']) <= sc[1] and wc[0] <= len(drafts[pid]['matters']) <= wc[1]): short += 1; continue   # the place check would refuse it and fail the whole batch (14 Nov: two thin drafts did)
         if research_dir is not None:
