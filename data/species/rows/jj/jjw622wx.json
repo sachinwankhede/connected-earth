@@ -1,5 +1,5 @@
 {
- "latin": "Puma concolor coryi",
+ "latin": "Puma concolor couguar",
  "name": "Florida panther",
  "tl": 4,
  "wiki": "Florida panther",
@@ -10,24 +10,6 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "puma-concolor-coryi",
- "tax": {
-  "at": "2026-11-04",
-  "class": "Mammalia",
-  "conf": 99,
-  "family": "Felidae",
-  "gname": "Puma concolor coryi (Bangs, 1899)",
-  "key": 6164600,
-  "kingdom": "Animalia",
-  "match": "exact",
-  "order": "Carnivora",
-  "phylum": "Chordata",
-  "rank": "SUBSPECIES",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
- },
  "nameFrom": {
   "src": "wikipedia-title",
   "at": "2026-12-19"
@@ -43,5 +25,23 @@
  },
  "descFrom": {
   "rule": "legacy"
+ },
+ "tax": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "order": "Carnivora",
+  "family": "Felidae",
+  "rank": "SUBSPECIES",
+  "key": 6164590,
+  "match": "exact",
+  "conf": 100,
+  "gname": "Puma concolor couguar (Kerr, 1792)",
+  "src": "gbif",
+  "at": "2026-12-23"
+ },
+ "cons": {
+  "none": true,
+  "at": "2026-12-23"
  }
 }
