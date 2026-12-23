@@ -143,7 +143,7 @@ class RenameLines(unittest.TestCase):   # #1471: the names the weekly web check 
         self.assertEqual(rowtitles.rename_lines(self.ROWS, dict(self.WEB, a=['change', 'New name', 'no item named']), today='2026-12-21'), [])   # no source, no rename
 
     def test_the_cap_and_a_missing_web_check(self):
-        rows = [{'id': str(i), 'name': 'n%d' % i, 'name_unchecked': 1} for i in range(40)]; web = {str(i): ['change', 'm%d' % i, 'label of Q%d' % (i + 1)] for i in range(40)}
+        rows = [{'id': str(i), 'name': 'n%d' % i, 'name_unchecked': 1} for i in range(140)]; web = {str(i): ['change', 'm%d' % i, 'label of Q%d' % (i + 1)] for i in range(140)}
         self.assertEqual(len(rowtitles.rename_lines(rows, web, today='2026-12-21')), rowtitles.RENAME_CAP)
         self.assertEqual(rowtitles.rename_lines(rows, None), [])
 

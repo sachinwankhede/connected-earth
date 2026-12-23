@@ -30,6 +30,13 @@ def is_scientific(title, row):
 
 def cap(name): return (name or '')[:1].upper() + (name or '')[1:]
 
+def usable(name): return ':' not in name   # "Species code: Aa" is a database entry, not a name
+
+def intro(title, get):
+    """The first section of an article as plain text, '' when there is none."""
+    d = get('https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&redirects=1&format=json&titles=' + urllib.parse.quote(title)) or {}
+    return ' '.join((p.get('extract') or '') for p in ((d.get('query') or {}).get('pages') or {}).values())
+
 def scope(root, everything=False):
     """[row] to look at: the rows a place node names differently (default), or every taxon and group row."""
     tab = species.table(root); by = {r['sid']: r for r in tab.values() if r.get('sid')}
@@ -131,11 +138,14 @@ def decide(rows, get):
         if not f: out.append((r, 'unresolved', None, 'the page is missing, a disambiguation page or a section')); continue
         title, qid = f
         if wrong_page(r, taxa.get(qid)): out.append((r, 'wrongpage', None, "the page %r is the taxon %r, not %r" % (title, taxa[qid], r.get('latin')))); continue
-        if is_scientific(title, r):
+        asked = re.sub(r'\s*\([^)]*\)$', '', r['wiki'])
+        if is_scientific(title, r) and r['wiki'] != title and not is_scientific(asked, r) and asked.lower() in intro(title, get).lower():
+            name, src = asked, 'article redirect %s' % r['wiki']   # "Spongy moth" leads to the article "Lymantria dispar", which uses that name
+        elif is_scientific(title, r):
             name = cap(lab.get(qid))
             if name and not is_scientific(name, r): src = 'Wikidata label of %s' % qid
             else:
-                names = [n for n in (com.get(qid) or []) if not is_scientific(n, r)]; cur = r.get('name')
+                names = [n for n in (com.get(qid) or []) if usable(n) and not is_scientific(n, r)]; cur = r.get('name')
                 keep = next((n for n in names if n == cur or species.same_name(n, cur)), None)
                 if keep: name, src = cur, 'listed as a common name on %s' % qid
                 elif cur and not is_scientific(cur, r) and len((r.get('latin') or '').split()) == 1 and r['sid'] in converted_genera(): name, src = cap(r['latin']), 'LATIN: no common name for the genus on Wikipedia or Wikidata (%s): the Latin genus name (owner, 26 Nov)' % qid   # a genus row never takes one species' name
@@ -180,14 +190,18 @@ def to_json(res, today):
     """{asOf, rows: {row id: [status, proposed name or '', why]}}: what the web decided for each row, for the data status page (build/status_page.py). The reason is kept only when the name is not already right."""
     return {'asOf': today, 'rows': {r['sid']: [st, n or '', '' if st == 'same' else s] for r, st, n, s in res}}
 
-RENAME_CAP = 25
+RENAME_CAP = 100   # all of a week's names in one run (owner, 23 Dec)
 
 def rename_lines(rows, web, cap=RENAME_CAP, today=None):
     """updatespecies lines {"sid", "set": {"name": new}} for the rows the audit lists as `name_unchecked` (build/data_audit.py: the page title is only a Latin name, the web check found a better name, no other row has or wants it) whose web answer is a change, at most `cap` a run (#1471). `rows` are the audit's rows, `web` the saved web check {sid: [status, proposed name, why]}."""
     out = []
     for r in rows:
         v = (web or {}).get(r['id'])
-        if r.get('name_unchecked') and v and v[0] == 'change' and v[1] and v[1] != r.get('name'):
+        redirect = v[2][len('article redirect '):] if v and (v[2] or '').startswith('article redirect ') else ''
+        if v and v[0] == 'change' and v[1] and v[1] != r.get('name') and usable(v[1]) and (r.get('name_unchecked') or (redirect and r.get('name_breaks_rule'))):
+            if redirect:
+                if today: out.append({'sid': r['id'], 'set': {'name': v[1], 'nameFrom': {'src': 'wikipedia-title', 'link': 'https://en.wikipedia.org/wiki/' + urllib.parse.quote(redirect.replace(' ', '_')), 'at': today}}})
+                continue
             q = re.search(r'\bQ\d+\b', v[2] or '')   # the web check says which Wikidata item gave the name ("Wikidata label of Q468659"); a rename without its source is refused (#1662)
             if not q or not today: continue
             out.append({'sid': r['id'], 'set': {'name': v[1], 'nameFrom': {'src': 'wikidata', 'id': q.group(0), 'at': today}}})

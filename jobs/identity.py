@@ -4,7 +4,7 @@
 item's taxon rank (P105, as an item id) and taxon name (P225) when it is a taxon. Writes data/audit/identity.json = {asOf, ranks:{id:label}, rows:{sid:[qid, rank id, taxon name, kind, why]}}.
 It changes no row. Needs the web (en.wikipedia.org, www.wikidata.org, through lib/wm.py), so it runs in a GitHub job.
   python3 jobs/identity.py --json data/audit/identity.json [--max N]"""
-import json, os, sys, urllib.parse
+import json, os, re, sys, urllib.parse
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'build')); sys.path.insert(0, os.path.join(ROOT, 'lib')); sys.path.insert(0, os.path.join(ROOT, 'jobs'))
 import species
@@ -42,6 +42,17 @@ def decide(rows, get):
         rk, tx = info.get(q, ('', '')) if q else ('', '')
         out[r['sid']] = [q, rk, tx, r.get('sk') or '', why]
     return out
+
+ONLY_SPECIES = r'mono(?:typic|specific) (?:[\w-]+ ){0,4}genus|(?:sole|only|single) (?:known |living |extant )?species'
+
+def single_species(rows, res, labels, get):
+    """[sid]: species rows whose page is their own genus and says the genus has no other species (Wikipedia writes one article for both), so the page is right (owner, 23 Dec)."""
+    out = []
+    for r in rows:
+        v = res.get(r['sid']); words = (r.get('latin') or '').split()
+        if not v or v[3] != 'taxon' or len(words) < 2 or labels.get(v[1]) != 'genus' or v[2] != words[0]: continue
+        if re.search(ONLY_SPECIES, RT.intro(r['wiki'], get), re.I): out.append(r['sid'])
+    return sorted(out)
 
 GBIF = 'https://api.gbif.org/v1/species/'
 GBIF_SECONDS = 1500   # the job stops asking GBIF after this long and keeps last run's answers for the rest; a weekly run does the whole list over a few runs at worst
@@ -105,8 +116,9 @@ def shared_items(res):
         if v[0]: by.setdefault(v[0], []).append(sid)
     return {q: sorted(s) for q, s in by.items() if len(s) > 1}
 
-def to_json(res, labels, today, gbif=None):
+def to_json(res, labels, today, gbif=None, single=None):
     d = {'asOf': today, 'ranks': labels, 'rows': res}
+    if single: d['single'] = single
     if gbif: d['gbif'] = gbif   # {sid: [accepted name, status, accepted key]}, from GBIF today (#1760)
     return d
 
@@ -151,6 +163,6 @@ def main(argv):
         sh = shared_items(res)
         print('%d Wikidata items held by more than one row%s' % (len(sh), ''.join('\n  %s: %s' % (q, ' '.join(v)) for q, v in sorted(sh.items())[:30])))
         os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
-        with open(out, 'w', encoding='utf-8') as h: json.dump(to_json(res, labels, datetime.date.today().isoformat(), gb), h, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
+        with open(out, 'w', encoding='utf-8') as h: json.dump(to_json(res, labels, datetime.date.today().isoformat(), gb, single_species(rows, res, labels, wm.get)), h, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
 
 if __name__ == '__main__': main(sys.argv[1:])

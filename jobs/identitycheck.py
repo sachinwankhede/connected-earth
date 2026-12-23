@@ -12,10 +12,10 @@ SPECIES = {'species', 'subspecies', 'variety', 'nothospecies'}
 
 def mismatches(rows, ident):
     """{sid: [reason, latin, page taxon, page rank]} for rows {sid: row with 'latin'}; ident = identity.json content."""
-    lab = ident.get('ranks') or {}; out = {}
+    lab = ident.get('ranks') or {}; out = {}; alone = set(ident.get('single') or [])   # the only species of its genus: the genus page is its page
     for sid, v in (ident.get('rows') or {}).items():
         r = rows.get(sid)
-        if not r or v[3] != 'taxon' or not v[0]: continue
+        if not r or v[3] != 'taxon' or not v[0] or sid in alone: continue
         words = len((r.get('latin') or '').split()); rank = lab.get(v[1], '')
         if words >= 2 and rank in ABOVE: out[sid] = ['species row on a %s page' % rank, r.get('latin'), v[2], rank]
         elif words == 1 and rank in SPECIES: out[sid] = ['genus row on a %s page' % rank, r.get('latin'), v[2], rank]
