@@ -61,4 +61,17 @@ class Fallback(unittest.TestCase):
         self.assertEqual(how, 'outline'); self.assertTrue(w.startswith('POLYGON'))
 
 
+class LargeRegion(unittest.TestCase):
+    def test_a_very_large_region_still_gets_an_outline_search(self):   # the Amazon (23 Dec) fell back to a 6 km circle
+        import math, outlinegeom
+        if outlinegeom.Polygon is None: self.skipTest('no shapely')
+        ring = []
+        for k in range(1500):
+            a = 2 * math.pi * k / 1500; r = 10 + 0.4 * math.sin(a * 60)   # a ragged edge about 2,000 km across
+            ring += [-60 + r * math.cos(a), -5 + r * math.sin(a)]
+        ring += ring[:2]
+        w = outlinegeom.search_wkt([ring])
+        self.assertIsNotNone(w); self.assertLessEqual(len(outlinegeom._quote(w)), 3200)
+
+
 if __name__ == '__main__': unittest.main()
