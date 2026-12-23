@@ -118,6 +118,28 @@ def find_missing(place, get, lookup, choose, revision_of, wurl, base, today):
     srcs = [dict(x) for x in place.get('sources') or []]; srcs.insert(0, {'title': 'Wikipedia: ' + base(pg['title']), 'url': wurl(pg['title']), 'at': today, 'rev': rev})
     return {'sources': srcs, 'imgwiki': pg['title']}, 'no Wikipedia source: now %r (%s)' % (pg['title'], note or 'close name, same state, within 80 km')
 
+# Articles found and read by hand for places whose story was written with no article (owner 23 Dec: fix these right away); the search misses them because the park list shortens or changes the name ("Rocks Sp").
+KNOWN = {'mdrockssp': 'Rocks State Park', 'rieastbaybikepath': 'East Bay Bike Path', 'mslegionlake': 'Legion State Park', 'nhsunapee': 'Mount Sunapee State Park', 'ohmosquitocreek': 'Mosquito Lake State Park',
+         'utescalante': 'Escalante Petrified Forest State Park', 'nycaptreerobertmos': 'Captree State Park', 'ussilvioocontenationalfi': 'Silvio O. Conte National Fish and Wildlife Refuge',
+         'usuppermississippirivern': 'Upper Mississippi River National Wildlife and Fish Refuge', 'wyglendoreservoir': 'Glendo State Park', 'wykeyholereservoir': 'Keyhole State Park', 'okokmulgeedripping': 'Dripping Springs Park'}
+
+def known_lines(root, today, get, revision_of, wurl, base, stage):
+    """-> ([updateplaces lines], [report rows]) for the KNOWN places of `stage`: the article becomes the place's source (day and revision read) and the story written with no article comes off, so the story job writes one from the page."""
+    import place_inputs
+    recs = place_inputs.PlaceInputs(root).recs; out, rep = [], []
+    for pid, title in sorted(KNOWN.items()):
+        f = os.path.join(root, 'data', 'places', pid + '.json')
+        if not os.path.exists(f): continue
+        with open(f, encoding='utf-8') as h: p = json.load(h)
+        if (p.get('stage') == 'pilot') != (stage == 'pilot'): continue
+        if not ((recs.get(pid) or {}).get('story') or {}).get('noArticle'): continue   # done already
+        rev = revision_of(get, title)
+        if not rev: rep.append((pid, 'known page %r gave no revision' % title)); continue
+        srcs = [dict(x) for x in p.get('sources') or [] if not str(x.get('title') or '').startswith('Wikipedia:')]
+        srcs.insert(0, {'title': 'Wikipedia: ' + base(title), 'url': wurl(title), 'at': today, 'rev': rev})
+        out.append({'id': pid, 'set': {'sources': srcs, 'imgwiki': title, 'dropstory': 'yes'}}); rep.append((pid, 'known page %r; its story is written again' % title))
+    return out, rep
+
 def lines(root, today, get, lookup, choose, revision_of, speciessource, wurl, base, limit=60, pilot=False, disamb=(), pages=None, stop=None, order=None):
     """-> ([updateplaces lines], [report rows]). A place with no close match is only reported."""
     out, rep = [], []
@@ -180,6 +202,8 @@ if __name__ == '__main__':
     want = sorted({wiki_title(x) for f in glob.glob(os.path.join(ROOT, 'data', 'places', '*.json')) if os.path.basename(f) not in ('links.json', 'order.json', 'species.json', 'bounds.json') for p in [json.load(open(f, encoding='utf-8'))] if isinstance(p, dict) and p.get('park') and (p.get('stage') == 'pilot') == bool(a.pilot) for x in p.get('sources') or [] if wiki_title(x) and not wikinames.TYPE.search(wiki_title(x))})
     texts = opening_texts(wm.get, want)
     ls, rep = lines(ROOT, datetime.date.today().isoformat(), wm.get, wikinames.lookup, wikinames.choose, speciessource.revision_of, speciessource, wikinames.wurl, wikinames.base, a.max, a.pilot, disamb, texts.get, lambda: time.monotonic() > end, random.shuffle)
+    kl, kr = known_lines(ROOT, datetime.date.today().isoformat(), wm.get, speciessource.revision_of, wikinames.wurl, wikinames.base, 'pilot' if a.pilot else 'main')
+    ls = kl + [x for x in ls if x['id'] not in KNOWN]; rep = kr + [r for r in rep if r[0] not in KNOWN]
     json.dump(ls, open(a.out, 'w'))
     open(a.report, 'w').write('# Dead Wikipedia links: %d places given a real article, %d left\n\n| Place | Result |\n|---|---|\n' % (len(ls), len(rep) - len(ls)) + '\n'.join('| %s | %s |' % r for r in rep) + '\n')
     given = {x['id'] for x in ls}

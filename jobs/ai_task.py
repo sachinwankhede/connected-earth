@@ -74,8 +74,8 @@ class Stories(Task):
     def replace(self, pid, out_dir):
         """A draft the judge flagged gets one fresh attempt (owner 23 Dec): the flag moves to judge/retried/ (so there is no second one) and the old draft goes, so the judge reads the new one."""
         flag = os.path.join(out_dir, 'judge', 'rejected', pid + '.json')
-        if not os.path.exists(flag): return
-        os.makedirs(os.path.join(out_dir, 'judge', 'retried'), exist_ok=True); os.replace(flag, os.path.join(out_dir, 'judge', 'retried', pid + '.json'))
+        if os.path.exists(flag):
+            os.makedirs(os.path.join(out_dir, 'judge', 'retried'), exist_ok=True); os.replace(flag, os.path.join(out_dir, 'judge', 'retried', pid + '.json'))
         for f in (os.path.join(out_dir, pid + '.json'), os.path.join(out_dir, 'judge', pid + '.json')):
             if os.path.exists(f): os.remove(f)
 
