@@ -45,6 +45,24 @@ def disambiguation(get, titles):
             if y in dis: out.add(x)
     return out
 
+def opening_texts(get, titles):
+    """{title as asked: the first 400 characters of the page's intro}, 20 titles a request (one request a title ran past the workflow's 30 minutes). Redirects are followed; a page that does not exist is left out."""
+    import urllib.parse
+    out = {}
+    for i in range(0, len(titles), 20):
+        b = titles[i:i + 20]
+        d = get('https://en.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=extracts&exintro=1&explaintext=1&exlimit=20&titles=' + urllib.parse.quote('|'.join(b)))
+        q = (d or {}).get('query') or {}; redir = {}
+        for k in ('normalized', 'redirects'):
+            for r in q.get(k, []): redir[r['from']] = r['to']
+        got = {p.get('title'): p.get('extract', '')[:400] for p in (q.get('pages') or {}).values() if 'missing' not in p}
+        for x in b:
+            y = x
+            for _ in range(5):
+                if y in redir: y = redir[y]
+            if y in got: out[x] = got[y]
+    return out
+
 def list_sources(place, disamb=()):
     """The indexes of the Wikipedia source entries of `place` whose page is a list ("List of Missouri state parks", #1982) or a disambiguation page ("Harriman State Park may refer to", #2003), which say nothing about the place itself."""
     return [i for i, s in enumerate(place.get('sources') or []) if LIST_TITLE.match(str(s.get('title') or '')) or (wiki_title(s) and wiki_title(s) in disamb)]
@@ -155,11 +173,7 @@ if __name__ == '__main__':
             ts.update(wiki_title(x) for x in p.get('sources') or []); ts.add(str(p.get('imgwiki') or ''))
     disamb = disambiguation(wm.get, ts); print('%d Wikipedia titles are disambiguation pages' % len(disamb))
     want = sorted({wiki_title(x) for f in glob.glob(os.path.join(ROOT, 'data', 'places', '*.json')) if os.path.basename(f) not in ('links.json', 'order.json', 'species.json', 'bounds.json') for p in [json.load(open(f, encoding='utf-8'))] if isinstance(p, dict) and p.get('park') and (p.get('stage') == 'pilot') == bool(a.pilot) for x in p.get('sources') or [] if wiki_title(x) and not wikinames.TYPE.search(wiki_title(x))})
-    texts = {}
-    for i in range(0, len(want), 20):
-        for t in want[i:i + 20]:
-            got = wikinames._pages('titles=' + __import__('urllib.parse').parse.quote(t), True)
-            if got: texts[t] = got[0]['extract']
+    texts = opening_texts(wm.get, want)
     ls, rep = lines(ROOT, datetime.date.today().isoformat(), wm.get, wikinames.lookup, wikinames.choose, speciessource.revision_of, speciessource, wikinames.wurl, wikinames.base, a.max, a.pilot, disamb, texts.get)
     json.dump(ls, open(a.out, 'w'))
     open(a.report, 'w').write('# Dead Wikipedia links: %d places given a real article, %d left\n\n| Place | Result |\n|---|---|\n' % (len(ls), len(rep) - len(ls)) + '\n'.join('| %s | %s |' % r for r in rep) + '\n')
