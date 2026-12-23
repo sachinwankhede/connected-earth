@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1117 passed, 160 flagged. Read only these; the judge flags or passes and never edits.
+1130 passed, 162 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -1601,4 +1601,24 @@ Judge: The source text mentions that the sea lion population in Cabo Polonio is 
 Story: Cabo Polonio National Park is situated on the coast and ocean of Rocha, Uruguay. It sits on a peninsula extending into the Atlantic Ocean and features an extensive field of mobile sand dunes reaching 30 metres in height. The area supports herbaceous and shrub ecosystems alongside 155 species of plants.
 
 Why: The park shelters the largest sea lion population in Uruguay. It is part of the ecoregion of the sedimentary basin of Laguna Merín and the Atlantic coast.
+
+## Okefenokee National Wildlife Refuge (`xusga`)
+
+Problems: The text claims the swamp was formed over the past 6,500 years, but the source text states it was formed over the past 6,500 years by the accumulation of peat in a basin that was a geological relic of a Pleistocene estuary, implying a much older geological origin.
+
+Judge: The text simplifies the geological history in a way that is factually misleading regarding the age of the basin itself versus the accumulation of peat. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: The Okefenokee National Wildlife Refuge covers 402,000 acres in Georgia and Florida, United States. It protects the Okefenokee Swamp, a shallow, peat-filled wetland formed over the past 6,500 years. The vast bog features open wet prairies, cypress forests, and numerous lakes.
+
+Why: The swamp is one of the world's largest intact freshwater wetland ecosystems and is world-renowned for its amphibian populations that serve as bio-indicators of global health.
+
+## Konza Prairie and the Flint Hills (`xusks`)
+
+Problems: A herd of approximately 2,400 bison graze on the hills of the preserve.
+
+Judge: The source text states that a herd of approximately 200 bison graze on 2,400 acres of the hills, not that there are 2,400 bison. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Konza Prairie is an 8,616-acre protected area of native tallgrass prairie located in the Flint Hills of northeastern Kansas. It features a topographically complex landscape with tallgrass, forest, and limestone outcrops. A herd of approximately 2,400 bison graze on the hills of the preserve.
+
+Why: The site is part of the largest remaining area of unplowed tallgrass prairie in North America, serving as a natural laboratory for studying ecological patterns. Key natural processes such as periodic fire and grazing help sustain this unique grassland ecosystem.
 

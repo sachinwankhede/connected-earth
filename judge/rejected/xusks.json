@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "A herd of approximately 2,400 bison graze on the hills of the preserve."
+ ],
+ "reason": "The source text states that a herd of approximately 200 bison graze on 2,400 acres of the hills, not that there are 2,400 bison.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Konza Prairie is an 8,616-acre protected area of native tallgrass prairie located in the Flint Hills of northeastern Kansas. It features a topographically complex landscape with tallgrass, forest, and limestone outcrops. A herd of approximately 2,400 bison graze on the hills of the preserve.",
+ "matters": "The site is part of the largest remaining area of unplowed tallgrass prairie in North America, serving as a natural laboratory for studying ecological patterns. Key natural processes such as periodic fire and grazing help sustain this unique grassland ecosystem.",
+ "id": "xusks",
+ "name": "Konza Prairie and the Flint Hills",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5799,
+  "candidatesTokenCount": 88,
+  "totalTokenCount": 5887,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5799
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T16:09:27+00:00",
+ "rejected": "A herd of approximately 2,400 bison graze on the hills of the preserve."
+}

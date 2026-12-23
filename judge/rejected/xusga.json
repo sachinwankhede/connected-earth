@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the swamp was formed over the past 6,500 years, but the source text states it was formed over the past 6,500 years by the accumulation of peat in a basin that was a geological relic of a Pleistocene estuary, implying a much older geological origin."
+ ],
+ "reason": "The text simplifies the geological history in a way that is factually misleading regarding the age of the basin itself versus the accumulation of peat.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Okefenokee National Wildlife Refuge covers 402,000 acres in Georgia and Florida, United States. It protects the Okefenokee Swamp, a shallow, peat-filled wetland formed over the past 6,500 years. The vast bog features open wet prairies, cypress forests, and numerous lakes.",
+ "matters": "The swamp is one of the world's largest intact freshwater wetland ecosystems and is world-renowned for its amphibian populations that serve as bio-indicators of global health.",
+ "id": "xusga",
+ "name": "Okefenokee National Wildlife Refuge",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7685,
+  "candidatesTokenCount": 118,
+  "totalTokenCount": 7803,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7685
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T16:08:55+00:00",
+ "rejected": "The text claims the swamp was formed over the past 6,500 years, but the source text states it was formed over the past 6,500 years by the accumulation of peat in a basin that was a geological relic of a Pleistocene estuary, implying a much older geological origin."
+}

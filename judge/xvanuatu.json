@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source regarding the location, geography, and species presence.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Espiritu Santo Highland Forest is located in Vanuatu. The island of Espiritu Santo has an area of 3,955.5 square kilometres and is part of the nation and archipelago of Vanuatu. Animals found here include the Pacific imperial pigeon and the swamp harrier.",
+ "matters": "The forest provides a home for various native birds and species found across the Pacific region, contributing to the rich biodiversity of the island.",
+ "id": "xvanuatu",
+ "name": "Espiritu Santo Highland Forest",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5199,
+  "candidatesTokenCount": 44,
+  "totalTokenCount": 5243,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5199
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T16:14:17+00:00"
+}
