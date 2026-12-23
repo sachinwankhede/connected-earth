@@ -7,7 +7,7 @@ data/outline_records.json and, for a place where nothing was found, an entry in 
 its delay, the weekly workflow data-outlines-acquire runs this job; #977). Also jobs/reports/outlines_missing.md listing the places that still have none. Resumable: places with a file are skipped,
 and so are places whose miss has not yet expired.
 OpenStreetMap data is (c) OpenStreetMap contributors, ODbL: the app's credits say so."""
-import json, math, os, re, sys, time, unicodedata, urllib.parse, urllib.request
+import difflib, json, math, os, re, sys, time, unicodedata, urllib.parse, urllib.request
 import os as _os, sys as _sys; _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), 'lib')); import fetch   # every download goes through the allowed-sources guard (lib/fetch.py)
 here = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(here)
 sys.path.insert(0, os.path.join(ROOT, 'build')); import species, geoids
@@ -110,9 +110,13 @@ def from_whc(ids, cap=6):
             if r: rings += r; page = page or pg
     return (rings, page) if rings else (None, None)
 def from_eco(e, name):
-    """A large natural region takes the RESOLVE ecoregion a person named for it, only when the place's point lies inside it."""
-    rings = ecoregions.regions().get(name)
-    if not rings: WHY.append('ecoregion %r not found' % name); return None
+    """A large natural region takes the RESOLVE ecoregion a person named for it, or several ("A|B|C") joined into one shape, only when the place's point lies inside."""
+    every = ecoregions.regions(); want = name.split('|')
+    lost = [n for n in want if not every.get(n)]
+    if lost:   # all or nothing: a region short of one part is the wrong shape
+        for n in lost: WHY.append('ecoregion %r not found (close: %s)' % (n, ', '.join(difflib.get_close_matches(n, list(every), 3, 0.6)) or 'none'))
+        return None
+    rings = every[want[0]] if len(want) == 1 else ecoregions.union([every[n] for n in want])
     if not ecoregions.inside(e['lon'], e['lat'], rings): WHY.append('ecoregion %r does not hold the point' % name); return None
     return rings
 TYPE_WORDS = {'national', 'state', 'park', 'parks', 'forest', 'reserve', 'biosphere', 'marine', 'wildlife', 'nature', 'sanctuary', 'archipelago', 'atoll', 'island', 'islands', 'the', 'of', 'and', 'del', 'de', 'la'}
