@@ -15,5 +15,12 @@ class Revision(unittest.TestCase):   # #1795: the story record keeps the page ve
         open(os.path.join(d, 'research', 'q.md'), 'w').write('### Park\nSource: <x> retrieved 2026-12-22.\n')
         self.assertIsNone(S.research_revision(d, 'q')); self.assertIsNone(S.research_revision(d, 'nope')); self.assertIsNone(S.research_revision(None, 'p'))
 
+    def test_the_source_entry_gives_the_revision_when_the_research_text_has_none(self):
+        import json
+        f = os.path.join(tempfile.mkdtemp(), 'p.json')
+        json.dump({'sources': [{'url': 'https://en.wikipedia.org/wiki/Park_A', 'rev': 77, 'at': '2026-12-22'}]}, open(f, 'w'))
+        self.assertEqual(S.source_revision(f, 'Park A'), 77)
+        self.assertIsNone(S.source_revision(f, 'Other Page')); self.assertIsNone(S.source_revision(f + '.no', 'Park A'))
+
 
 if __name__ == '__main__': unittest.main()
