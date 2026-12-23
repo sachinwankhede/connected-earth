@@ -1,6 +1,6 @@
 # Regenerate adds nodes too: design draft (#1544, owner 12 Dec 2026)
 
-Part of #1443 and #1544. Owner, 12 Dec: "Irrespective of if we move nodes, regenerate should include nodes." Status: **draft for the owner**; nothing is built. Read with `docs/NODE-IDENTITY.md` (what a node is), `docs/DATA-RULES.md` (N1 to N6, R3a, D2) and `jobs/regenerate.py`.
+Part of #1443 and #1544. Owner, 12 Dec: "Irrespective of if we move nodes, regenerate should include nodes." Status (23 Dec): owner answered section 4 on 12 Dec (a node concept needs a stored picture for main; Wikidata then the place text as source; regenerate never removes a node). Class A is built and run; B and C are not (section 6). Read with `docs/NODE-IDENTITY.md` (what a node is), `docs/DATA-RULES.md` (N1 to N6, R3a, D2) and `jobs/regenerate.py`.
 
 ## 1. What is true today (12 Dec, measured on main)
 - 1,539 places, 139 resource rows in use. Four base rows are in nearly every place: decomposer-community (1,539), sunlight (1,495), rainfall (1,306), soil-and-nutrients (1,293). So 44 places lack sunlight, 233 lack rainfall and 246 lack soil. N5 (an abiotic and a decomposer node) holds everywhere because one abiotic node of any kind satisfies it.
@@ -34,3 +34,9 @@ Every class goes through `lib/places.py` (`Places.update`) from `data-regenerate
 4. Class B with the source rule, behind `id:nodes` as a token, dry first.
 5. Class C once something is held out.
 6. Rules table entries (N7 for the source, N8 for the restore) and the dashboard line "places missing a base node".
+
+## 6. Class B against the data (23 Dec, measured on main)
+- 140 resource rows; 113 specific ones are used (excluding sunlight, rain, soil, decomposers), 87 by one place.
+- Of 1,180 main places, only 83 show a specific node, all hand-written. None of the 1,037 auto-built places has one. So class B applies to about 1,097 places.
+- Sample of 30 auto-built places (saved Wikipedia text, keyword search; Wikidata not checked): 13 matched, only about 2 or 3 named something the place's life depends on, and the sentences rarely say which species depend on it.
+- **Owner decision 23 Dec: class B is dropped** (no automatic place-specific nodes). A place that deserves one gets it by hand, with a source. Left in #1544: class C (restore), the rules entries and the dashboard line.
