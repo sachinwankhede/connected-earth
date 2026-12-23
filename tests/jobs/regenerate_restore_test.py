@@ -39,4 +39,15 @@ class Restore(unittest.TestCase):
         self.assertFalse(os.path.exists(f))
 
 
+
+
+class Usable(unittest.TestCase):
+    def test_a_main_place_skips_a_pilot_row_that_is_not_ready(self):
+        class W:
+            def main_problems(self, sid): return ['no picture'] if sid == 'bare' else []
+        rows = {'a': 'bare', 'b': 'ready', 'c': 'oak'}; tab = {'bare': {'stage': 'pilot'}, 'ready': {'stage': 'pilot'}, 'oak': {}}
+        self.assertEqual(sorted(T.usable({}, rows, tab, W()).values()), ['oak', 'ready'])
+        self.assertEqual(T.usable({'stage': 'pilot'}, rows, tab, W()), rows)
+
+
 if __name__ == '__main__': unittest.main()
