@@ -1,16 +1,4 @@
 {
-"amazon": {
-"attempts": 4,
-"checkedAt": "2026-12-23T12:06:30.294170+00:00",
-"expiresAt": "2026-12-24T04:06:30.294170+00:00",
-"inputs": {
-"lat": -3.5,
-"lon": -62.0,
-"name": "Amazon Rainforest",
-"title": "Amazon rainforest"
-},
-"status": "none"
-},
 "arctic": {
 "attempts": 2,
 "checkedAt": "2026-12-23T12:06:30.294170+00:00",

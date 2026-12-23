@@ -1,0 +1,14 @@
+{
+ "built": "2026-12-23T22:53:06.144464+00:00",
+ "checkedAt": "2026-12-23T22:53:06.144464+00:00",
+ "inputs": {
+  "lat": -3.5,
+  "lon": -62.0,
+  "name": "Amazon Rainforest"
+ },
+ "licence": "CC BY 4.0",
+ "licence link": "https://creativecommons.org/licenses/by/4.0/",
+ "page": "https://storage.googleapis.com/teow2016/Ecoregions2017.zip",
+ "ref": "Caqueta moist forests|Iquitos várzea|Japurá-Solimões-Negro moist forests|Juruá-Purus moist forests|Madeira-Tapajós moist forests|Napo moist forests|Negro-Branco moist forests|Purus várzea|Purus-Madeira moist forests|Rio Negro campinarana|Solimões-Japurá moist forests|Southwest Amazon moist forests|Tapajós-Xingu moist forests|Uatumã-Trombetas moist forests|Ucayali moist forests|Xingu-Tocantins-Araguaia moist forests|Tocantins/Pindare moist forests|Marajó várzea|Gurupa várzea|Monte Alegre várzea",
+ "source": "resolve"
+}
