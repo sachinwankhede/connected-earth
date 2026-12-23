@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Little Beaver State Park is a state park in Raleigh County, West Virginia, located near Beckley and sitting on the shores of 18-acre Little Beaver Lake. The park includes a historic dam built between 1938 and 1942 that is listed on the National Register of Historic Places.",
+ "matters": "The park features a historic dam that was built as a federally supported project of the Works Progress Administration and Civilian Conservation Corps.",
+ "id": "wvlittlebeaver",
+ "name": "Little Beaver State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2261,
+  "candidatesTokenCount": 38,
+  "totalTokenCount": 2299,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2261
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T03:45:37+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lost River State Park is a state park located in Hardy County, West Virginia near the community of Mathias. The park encompasses 3,712 acres and features a selection of twenty-six vacation cabins, hiking trails, horses, and a swimming pool.",
+ "matters": "The park includes the historic Lighthorse Harry Lee Cabin built around 1800, which is listed on the National Register of Historic Places.",
+ "id": "wvlostriver",
+ "name": "Lost River State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2245,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2291,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2245
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T03:45:54+00:00"
+}

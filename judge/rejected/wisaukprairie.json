@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The species names are truncated or incomplete, such as 'downyrattlesna', 'americangoldfi', 'northernamberb', 'commoneasternb', 'asiangypsymoth', 'westernharvest', 'whitetaileddee', 'virginiaopossu', and 'timberrattlesn'."
+ ],
+ "reason": "The text uses truncated, non-standard species names that are confusing and unsuited for a children's atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Sauk Prairie State Recreation Area is in Wisconsin, USA. Species found here include squawroot, downyrattlesna, marginalfern, weymouthpine, commonshooting, checkerberry, americangoldfi, songsparrow, northernamberb, commoneasternb, asiangypsymoth, westernharvest, whitetaileddee, americancrow, americanrobin, bluejay, virginiaopossu, redfox, and timberrattlesn.",
+ "matters": "This location features recorded species occurrences and biotic interaction data within the park location from PAD-US boundary.",
+ "id": "wisaukprairie",
+ "name": "Sauk Prairie State Recreation Area",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1373,
+  "candidatesTokenCount": 107,
+  "totalTokenCount": 1480,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1373
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T03:41:25+00:00",
+ "rejected": "The species names are truncated or incomplete, such as 'downyrattlesna', 'americangoldfi', 'northernamberb', 'commoneasternb', 'asiangypsymoth', 'westernharvest', 'whitetaileddee', 'virginiaopossu', and 'timberrattlesn'."
+}

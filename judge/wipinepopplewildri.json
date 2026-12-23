@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the location and species data provided in the source text.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Pine-Popple Wild Rivers is located in Wisconsin, USA. Animals such as the black bear, American beaver, and white-tailed deer live there.",
+ "matters": "The location is recorded in GBIF with species occurrences within about 3.4 km of the park location.",
+ "id": "wipinepopplewildri",
+ "name": "Pine-Popple Wild Rivers",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1478,
+  "candidatesTokenCount": 39,
+  "totalTokenCount": 1517,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1478
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T03:40:35+00:00"
+}

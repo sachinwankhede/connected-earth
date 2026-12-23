@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate based on the provided source material and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Babcock State Park is a state park located along the New River Gorge on 4,127 acres wooded in Fayette County, West Virginia. It is located approximately 20 miles away from the New River Gorge Bridge. Located near the park headquarters, the Glade Creek Grist Mill is commonly photographed.",
+ "matters": "The park provides a home for various species including the American black bear, white-tailed deer, and North American beaver. Animals in the park interact with local plants and each other as part of the natural ecosystem.",
+ "id": "wvbabcock",
+ "name": "Babcock State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2445,
+  "candidatesTokenCount": 44,
+  "totalTokenCount": 2489,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2445
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T03:42:44+00:00"
+}

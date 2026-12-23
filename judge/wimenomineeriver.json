@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text regarding the location, history, and characteristics of the Menominee River State Park and Recreation Area.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Menominee River State Park and Recreation Area is located in northeast Wisconsin, United States, in the towns of Niagara, Pembine, and Beecher in Marinette County. Created in 2010, the 7,652-acre park comprises an undeveloped northern unit and a southern portion with primitive hiking trails and canoe and walk-in campsites.",
+ "matters": "The park is part of a two-state protected area along the Menominee River that began with donations in 1997 by the Richard King Mellon Foundation and The Conservation Fund.",
+ "id": "wimenomineeriver",
+ "name": "Menominee River State Park and Recreation Area",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2380,
+  "candidatesTokenCount": 56,
+  "totalTokenCount": 2436,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2380
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T03:39:13+00:00"
+}

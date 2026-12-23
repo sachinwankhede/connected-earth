@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Peninsula State Park is a 3,776-acre Wisconsin state park with eight miles of Green Bay shoreline in Door County. Established in 1909, it is the third largest state park in Wisconsin and features 150-foot bluffs, a lighthouse, and an 18-hole golf course.",
+ "matters": "The park provides a natural monument and an outdoor playground that affords a resting place where visitors can share in the pleasure and benefits of outdoor life.",
+ "id": "wipeninsula",
+ "name": "Peninsula State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3420,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 3457,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3420
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T03:40:19+00:00"
+}

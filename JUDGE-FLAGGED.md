@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-985 passed, 133 flagged. Read only these; the judge flags or passes and never edits.
+1008 passed, 135 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -1331,4 +1331,24 @@ Judge: The information regarding the length of the Ice Age Trail within the park
 Story: Devil's Lake State Park is located in the Baraboo Range in eastern Sauk County, Wisconsin, United States. It encompasses 9,217 acres and is the largest state park in Wisconsin. The park is known for its quartzite bluffs along Devil's Lake.
 
 Why: The Southern portion of the Baraboo Hills is a National Natural Landmark and one of the Last Great Places. The park contains approximately eleven miles of the Ice Age Trail.
+
+## Sauk Prairie State Recreation Area (`wisaukprairie`)
+
+Problems: The species names are truncated or incomplete, such as 'downyrattlesna', 'americangoldfi', 'northernamberb', 'commoneasternb', 'asiangypsymoth', 'westernharvest', 'whitetaileddee', 'virginiaopossu', and 'timberrattlesn'.
+
+Judge: The text uses truncated, non-standard species names that are confusing and unsuited for a children's atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Sauk Prairie State Recreation Area is in Wisconsin, USA. Species found here include squawroot, downyrattlesna, marginalfern, weymouthpine, commonshooting, checkerberry, americangoldfi, songsparrow, northernamberb, commoneasternb, asiangypsymoth, westernharvest, whitetaileddee, americancrow, americanrobin, bluejay, virginiaopossu, redfox, and timberrattlesn.
+
+Why: This location features recorded species occurrences and biotic interaction data within the park location from PAD-US boundary.
+
+## Bluestone Lake State Park (`wvbluestonelake`)
+
+Problems: The text claims the American black bear eats white-tailed deer.
+
+Judge: While the source data contains a record of this interaction, presenting it as a primary 'wildlife interaction' for a children's atlas is inappropriate due to the graphic nature of predation. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Bluestone Lake State Park is located in West Virginia, USA. Animals living near this location include the American black bear, white-tailed deer, and eastern gray squirrel.
+
+Why: Wildlife interactions recorded here include the American black bear eating red oak and white-tailed deer.
 

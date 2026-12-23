@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for a children's nature atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Newport State Park is a 2,373-acre Wisconsin state park at the tip of Door Peninsula near Europe Lake. Protecting 11 miles of shoreline on Lake Michigan, Newport is Wisconsin's only wilderness-designated state park. In 2017, the International Dark-Sky Association named Newport a Dark Sky Park.",
+ "matters": "The climate of the park is modified considerably by its close proximity to Lake Michigan and Green Bay. The park also hosts the only public air pollution monitor in the county.",
+ "id": "winewport",
+ "name": "Newport State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2178,
+  "candidatesTokenCount": 51,
+  "totalTokenCount": 2229,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2178
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T03:39:47+00:00"
+}

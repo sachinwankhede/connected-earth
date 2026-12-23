@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate to the source material and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Blennerhassett Island Historical State Park is located on Blennerhassett Island, a small island in the Ohio River in Wood County, West Virginia, USA. The property was the site of a Palladian mansion owned by Harman Blennerhassett and his wife Margaret Agnew, and a detailed replica can now be toured.",
+ "matters": "The state park operates in conjunction with the Blennerhassett Museum of Regional History, which features exhibits focusing on the regional history of west and central West Virginia.",
+ "id": "wvblennerhassettis",
+ "name": "Blennerhassett Island Historical State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3737,
+  "candidatesTokenCount": 41,
+  "totalTokenCount": 3778,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3737
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T03:43:20+00:00"
+}

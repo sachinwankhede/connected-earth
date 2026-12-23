@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Mill Bluff State Park is a state park in west-central Wisconsin, United States, located near the village of Camp Douglas. It protects several prominent sandstone bluffs 80 feet to 200 feet high that formed as sea stacks 12,000 years ago in Glacial Lake Wisconsin. Several of the bluffs bear 400-year-old petroglyphs shaped like bird tracks.",
+ "matters": "The park is a unit of the Ice Age National Scientific Reserve and lies in the Driftless Area, a part of the American Midwest that was never glaciated.",
+ "id": "wimillbluffstatepa",
+ "name": "Mill Bluff State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3426,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3471,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3426
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T03:39:31+00:00"
+}

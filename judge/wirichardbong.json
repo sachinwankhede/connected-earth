@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Richard Bong State Recreation Area is a 4,515-acre unit of the state park system located in the town of Brighton, in Kenosha County, Wisconsin, USA. This managed prairie contains a wildlife preserve where great egrets, sandhill cranes, and great blue herons are known to nest.",
+ "matters": "The Richard Bong State Recreation Area is one of the centerpieces of the proposed Hackmatack National Wildlife Refuge.",
+ "id": "wirichardbong",
+ "name": "Richard Bong State Recreation Area",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1835,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 1881,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1835
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T03:41:07+00:00"
+}

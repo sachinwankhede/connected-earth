@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source document and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Willow River State Park is a 2,891-acre Wisconsin state park located five miles north of Hudson. Its centerpiece is Willow Falls, a powerful cascade in a 200-foot deep gorge. Trilobite fossils found in the lower layers of the gorge indicate the rock is around 600 million years old.",
+ "matters": "The land is still being restored from damming and farming, and some of the dams were removed to improve the scenery and trout fishery.",
+ "id": "wiwillowriver",
+ "name": "Willow River State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2765,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2811,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2765
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T03:41:57+00:00"
+}
