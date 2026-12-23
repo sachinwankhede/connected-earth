@@ -16,6 +16,7 @@ def parse(text):
         if isinstance(i, dict) and i.get('id') and i.get('hold') == 'unsupported' and 'set' not in i: continue   # {"id", "hold": "unsupported"}: species with no evidence go to data/held/ (#1601)
         if isinstance(i, dict) and i.get('id') and isinstance(i.get('drop_species'), list) and i['drop_species'] and 'set' not in i: continue   # {"id", "drop_species": [row ids]}: those rows leave this one place
         if isinstance(i, dict) and i.get('id') and i.get('drop_picture') == 'wrong' and 'set' not in i: continue   # {"id", "drop_picture": "wrong"}: the picture shows another place; it goes, and the place moves to pilot
+        if isinstance(i, dict) and i.get('id') and isinstance(i.get('evidence'), dict) and i['evidence'] and 'set' not in i: continue   # {"id", "evidence": {row id: address}}: proof that a species already in the place occurs there
         if not isinstance(i, dict) or not i.get('id') or not isinstance(i.get('set'), dict) or not i['set']: raise ValueError('each line needs "id" and a non-empty "set" object (or "drop_species": [row ids]): %r' % (i,))
     return items
 
@@ -23,9 +24,20 @@ def parse(text):
 def run(root, items, dry=False):
     w = PL.Places(root)
     before = _used(root) if not dry else set()
-    out = [drop_picture(root, w, i['id'], dry) if i.get('drop_picture') else w.hold_unsupported(i['id'], dry=dry) if i.get('hold') else w.drop_species(i['id'], i['drop_species'], dry=dry) if 'set' not in i else w.update(i['id'], i['set'], dry=dry, area=i.get('area')) for i in items]
+    out = [add_evidence(root, w, i['id'], i['evidence'], dry) if i.get('evidence') else drop_picture(root, w, i['id'], dry) if i.get('drop_picture') else w.hold_unsupported(i['id'], dry=dry) if i.get('hold') else w.drop_species(i['id'], i['drop_species'], dry=dry) if 'set' not in i else w.update(i['id'], i['set'], dry=dry, area=i.get('area')) for i in items]
     if not dry and any(r.get('held') or r.get('status') == 'updated' for r in out): _unused_to_pilot(root, before)
     return out
+
+
+def add_evidence(root, w, pid, ev, dry=False):
+    """Record an en.wikipedia.org page as proof that a species already in the place occurs in its area, for one GBIF cannot show under the row's own name (a subspecies GBIF files as a synonym). The agent reads the page first; GBIF records stay the sighting job's to write."""
+    import place_inputs
+    if pid not in w.places: return PL._res('evidence', 'refused', pid, dry, reason='no such place', errors=['no place %r' % pid])
+    have = place_inputs.species_of(w.places[pid], w.tab)
+    bad = ['%s: %s' % (s, 'not in this place' if s not in have else 'give an https://en.wikipedia.org/wiki/ address') for s, u in ev.items() if s not in have or not str(u).startswith('https://en.wikipedia.org/wiki/')]
+    if bad: return PL._res('evidence', 'refused', pid, dry, reason='evidence', errors=bad)
+    if not dry: pi = place_inputs.PlaceInputs(root); pi.add_area(pid, ev); pi.commit()
+    return PL._res('evidence', 'updated', pid, dry)
 
 
 def drop_picture(root, w, pid, dry=False):
