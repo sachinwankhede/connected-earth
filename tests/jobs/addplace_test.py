@@ -9,6 +9,17 @@ import addplace as A, places_test as PT, rows_test as RT, contracts, species
 
 RT = '## 4. Wikipedia text\n### Park\nIt is a park.\n'
 
+class Level(unittest.TestCase):
+    def test_level_follows_what_is_on_file(self):
+        self.assertIsNone(A.level_for('Dry Tortugas National Park', True))
+        self.assertIsNone(A.level_for('Wrangell-St. Elias National Park and Preserve', True))
+        self.assertIsNone(A.level_for('Lag Badana National Park', False))
+        self.assertIsNone(A.level_for('Some Forest Reserve', False))
+        self.assertEqual(A.level_for('Shawnee National Forest', True), 'national')
+        self.assertEqual(A.level_for('Okefenokee National Wildlife Refuge', True), 'national')
+        self.assertEqual(A.level_for('Moraine Hills State Park', True), 'local')
+
+
 class Input(unittest.TestCase):
     def test_a_candidate_needs_a_name_a_state_and_a_point(self):
         for bad in ('{}', '[]', '[{"name": "x", "state": "IL"}]', '[{"name": "x", "lat": 1, "lon": 1}]', '[{"state": "IL", "lat": 1, "lon": 1}]'):

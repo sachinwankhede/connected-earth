@@ -14,7 +14,7 @@ A candidate is a place and nothing about its species. Identity runs first (a dup
 The writer refuses the candidate unless every required step was found, and writes nothing then (the refusal and every step go to data/ledger/place.json). When all passed, commit() writes the picture, the
 outline and its record and the order entry, and the writer writes the place file last. Nothing is written in a dry run. After a live run the workflow runs `pack` (food-web records) and the validator.
 Exit 0 when at least one place was added (or a dry run found nothing wrong), 1 when every candidate was refused or the input is wrong."""
-import argparse, datetime, json, os, shutil, subprocess, sys, tempfile
+import argparse, datetime, json, os, re, shutil, subprocess, sys, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 for d in ('lib', 'build', 'jobs'): sys.path.insert(0, os.path.join(ROOT, d))
 import contracts, places as PL, creation_ledger, species
@@ -49,10 +49,21 @@ def run(cmd, env, cwd=ROOT):
     return r.returncode, (r.stdout + r.stderr)[-400:]
 
 
+FEDERAL = re.compile(r'\bNational (Forest|Grassland|Monument|Wildlife Refuge|Seashore|Lakeshore|Recreation Area|Preserve|Historic\w*)')
+
+
+def level_for(name, us):
+    """The place's `level`, as the places on file have it: a national park and any place outside the US has none (None), another US federal site is 'national', the rest of the US
+    (state and smaller places) is 'local', which the app loads on demand and no journey stops at (#406)."""
+    if not us or re.search(r'\bNational Park', name or ''): return None
+    return 'national' if FEDERAL.search(name or '') else 'local'
+
+
 def early_outline(cand, us):
     """The park outline looked up from the candidate's own name and point, before the species are drawn (rule 1, #1326: sightings inside the outline and up to 2 km around it), or None
     (the web then uses the circle and its notes say so). The same lookups as the outline step below; a failure is not an error here."""
-    stub = dict(name=cand['name'], short=cand['name'][:20], lat=cand['lat'], lon=cand['lon'], level='local')
+    stub = dict(name=cand['name'], short=cand['name'][:20], lat=cand['lat'], lon=cand['lon'])
+    if level_for(cand['name'], us): stub['level'] = level_for(cand['name'], us)
     try:
         if us:
             import bounds
@@ -159,7 +170,8 @@ def gather_for(root, key='', dry=False):
             steps['web'] = {'result': 'found', 'detail': '%d nodes built' % len(place['nodes'])}
             nodes, raw, ev, out = resolve_nodes(place, tab)
             steps['species'] = {'result': 'found' if len(nodes) >= contracts.PLACE_PILOT_MIN_NODES else 'missing', 'detail': '%d nodes have a row; left out (no row, add with data-addspecies): %s' % (len(nodes), ', '.join(out) or 'none')}
-            place.update(nodes=nodes, raw=raw, ev=ev, park=True, level='local', stage='pilot')
+            place.update(nodes=nodes, raw=raw, ev=ev, park=True, stage='pilot'); place.pop('level', None)
+            if level_for(cand['name'], us): place['level'] = level_for(cand['name'], us)
             for x in place.get('sources', []): x.setdefault('at', datetime.date.today().isoformat())   # the day the page was read (#1662)
             if (place.get('tip') or {}).get('id') not in {n.get('id') for n in nodes}: place.pop('tip', None)   # the opening tip names a node; one left out for want of a row takes the tip with it (the tip is optional, build/validate.py)
             pg, note = article_step(place, full, cand.get('wiki'))
