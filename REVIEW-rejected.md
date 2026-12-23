@@ -648,6 +648,12 @@ Story: Kolkheti National Park is located in western Georgia on a coastal plain o
 
 Why: The wetlands of Central Kolkheti are a Wetland of International Importance and a Ramsar Site. Because of its unique forests, wetlands, and threatened species, the park was inscribed on the UNESCO World Heritage List as part of the Colchic Rainforests and Wetlands site in 2021.
 
+## Lake Baikal (`xlakebaikal`) - story has 61 words (limit 60)
+
+Story: Lake Baikal is situated in southern Siberia, Russia, between Irkutsk Oblast and the Republic of Buryatia. At 25 to 30 million years old, it is the world's oldest lake and the deepest lake in the world, with a maximum depth of 1,642 metres. It is home to thousands of species of plants and animals, many of them endemic to the region.
+
+Why: Lake Baikal contains 22 to 23 percent of the world's fresh surface water, making it the world's largest freshwater lake by volume. UNESCO declared Baikal a World Heritage Site in 1996.
+
 ## Lake Malawi National Park (`xmalawi`) - matters has 41 words (limit 40)
 
 Story: Lake Malawi National Park is situated at the southern end of Lake Malawi in Malawi, Southeast Africa. Covering approximately 95 square kilometers, the park includes a headland, the foreshore, and several small rocky islands. It is home to diverse wildlife such as chacma baboons, leopards, hippopotamuses, and crocodiles.

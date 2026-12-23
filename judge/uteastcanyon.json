@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "East Canyon State Park is a state park of Utah, United States, featuring a 680-acre reservoir. The park is located northeast of Salt Lake City in Morgan County, Utah, in a narrow-walled canyon at an elevation of 5,700 feet.",
+ "matters": "The reservoir is fed by East Canyon Creek and is part of the Weber Basin Project. It was constructed between 1964 and 1966.",
+ "id": "uteastcanyon",
+ "name": "East Canyon State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2427,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2473,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2427
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:51:39+00:00"
+}

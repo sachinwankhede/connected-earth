@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-1264 accepted by the checks, 112 rejected. Nothing here is in a place file yet. Read one page at a time:
+1269 accepted by the checks, 113 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to Frank Jackson State Park
 - [REVIEW-02.md](REVIEW-02.md): Gulf State Park to Crater of Diamonds State Park
@@ -78,13 +78,13 @@
 - [REVIEW-74.md](REVIEW-74.md): Península Valdés to Kinnickinnic State Park
 - [REVIEW-75.md](REVIEW-75.md): Menominee River State Park and Recreation Area to Babcock State Park
 - [REVIEW-76.md](REVIEW-76.md): Blackwater Falls State Park to Tygart Lake State Park
-- [REVIEW-77.md](REVIEW-77.md): Watoga State Park to Karavasta Lagoon (Divjaka-Karavasta National Park)
-- [REVIEW-78.md](REVIEW-78.md): Khosrov Forest State Reserve to Sumava National Park
-- [REVIEW-79.md](REVIEW-79.md): Lake Abbe to Northeast Greenland National Park
-- [REVIEW-80.md](REVIEW-80.md): Mount Nimba Strict Nature Reserve to Sharr Mountains National Park
-- [REVIEW-81.md](REVIEW-81.md): Bubiyan Island and Kuwait Bay to Cross River National Park
-- [REVIEW-82.md](REVIEW-82.md): Ras al Jinz Turtle Reserve and Arabian Sea coast to Marovo Lagoon
-- [REVIEW-83.md](REVIEW-83.md): Lag Badana National Park (Bush-Bush) to Cabo Polonio National Park
-- [REVIEW-84.md](REVIEW-84.md): Mobile-Tensaw River Delta to Narragansett Bay and Block Island
-- [REVIEW-85.md](REVIEW-85.md): Green Mountain National Forest to South Luangwa National Park
-- [REVIEW-rejected.md](REVIEW-rejected.md): 112 drafts the checks refused
+- [REVIEW-77.md](REVIEW-77.md): Watoga State Park to Names Hill
+- [REVIEW-78.md](REVIEW-78.md): Sinks Canyon State Park to W National Park and Arly (Burkina Faso)
+- [REVIEW-79.md](REVIEW-79.md): Kibira National Park to Oulanka National Park
+- [REVIEW-80.md](REVIEW-80.md): River Gambia National Park to Gran Paradiso National Park
+- [REVIEW-81.md](REVIEW-81.md): Blue and John Crow Mountains National Park to Lake Ohrid Region
+- [REVIEW-82.md](REVIEW-82.md): Codru Nature Reserve (Codrii) to Djoudj National Bird Sanctuary
+- [REVIEW-83.md](REVIEW-83.md): Đerdap National Park to Caroni Swamp
+- [REVIEW-84.md](REVIEW-84.md): Kaçkar Mountains National Park to Platte River sandhill crane migration (central Platte valley)
+- [REVIEW-85.md](REVIEW-85.md): White Mountain National Forest to South Luangwa National Park
+- [REVIEW-rejected.md](REVIEW-rejected.md): 113 drafts the checks refused

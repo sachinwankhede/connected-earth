@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Coral Pink Sand Dunes State Park is a state park in southwestern Utah, United States. Established as a Utah state park in 1963, the dunes are estimated to be between 10,000 and 15,000 years old. The park features uniquely pink-hued sand dunes located beside red sandstone cliffs.",
+ "matters": "The Coral Pink Sand Dunes tiger beetle is endemic to the dunes, being found nowhere else in the world. The park also contains most of the remaining individuals of the rare plant known as Welsh's milkweed.",
+ "id": "utcoralpinksanddun",
+ "name": "Coral Pink Sand Dunes State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2112,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2158,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2112
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:50:52+00:00"
+}

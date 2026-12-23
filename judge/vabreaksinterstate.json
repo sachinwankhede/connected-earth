@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate based on the provided source and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Breaks Interstate Park is called the Grand Canyon of the South and is located partly in southeastern Kentucky and southwestern Virginia. Covering 4,500 acres, it features a five mile long canyon formed by the Russell Fork river.",
+ "matters": "The park provides seasonal guided bus tours of areas where the Rocky Mountain elk was introduced as a replacement for the extinct Eastern elk.",
+ "id": "vabreaksinterstate",
+ "name": "Breaks Interstate Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2906,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 2948,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2906
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:55:34+00:00"
+}

@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The Red fox preys on the North American beaver."
+ ],
+ "reason": "While the source data shows a record of a Red fox eating a North American beaver, describing this predation in a children's nature atlas is unsuited for the target audience.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Jordan River OHV/ Modelport State Park is located in Utah, USA. It is home to many species such as the North American beaver, Mallard, and Red fox.",
+ "matters": "The park shelters various animals and plants that interact within the local ecosystem, including the Red fox which preys on the Mallard and North American beaver.",
+ "id": "utjordanriverohvmo",
+ "name": "Jordan River OHV/ Modelport State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2576,
+  "candidatesTokenCount": 76,
+  "totalTokenCount": 2652,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2576
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:53:44+00:00",
+ "rejected": "The Red fox preys on the North American beaver."
+}

@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-867 passed, 121 flagged. Read only these; the judge flags or passes and never edits.
+888 passed, 125 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -1211,4 +1211,44 @@ Judge: The source text mentions a 2026 executive order renaming the forest, whic
 Story: San Bernardino National Forest is a United States national forest in Southern California. It encompasses 823,816 acres and includes seven wilderness areas. The forest features residential communities, resorts, and the two tallest waterfalls in Southern California.
 
 Why: The reserve was created for the protection of watersheds and water resources. It contains an estimated 87,400 acres of old growth.
+
+## Antelope Island State Park (`utantelopeisland`)
+
+Problems: The text claims the island is the largest of ten islands within the Great Salt Lake, but the source text does not provide a count of the islands.
+
+Judge: The claim about the number of islands is not supported by the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Antelope Island State Park is located in Utah, USA, and is protected as the largest of ten islands within the Great Salt Lake. Covering an area of 42 square miles, it holds populations of pronghorn, bighorn sheep, American bison, and millions of waterfowl.
+
+Why: The park houses the Antelope Island bison herd, which has proven to be a valuable genetic pool for bison breeding and conservation purposes.
+
+## Jordan River OHV/ Modelport State Park (`utjordanriverohvmo`)
+
+Problems: The Red fox preys on the North American beaver.
+
+Judge: While the source data shows a record of a Red fox eating a North American beaver, describing this predation in a children's nature atlas is unsuited for the target audience. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Jordan River OHV/ Modelport State Park is located in Utah, USA. It is home to many species such as the North American beaver, Mallard, and Red fox.
+
+Why: The park shelters various animals and plants that interact within the local ecosystem, including the Red fox which preys on the Mallard and North American beaver.
+
+## Starvation State Park (`utstarvation`)
+
+Problems: The text refers to the park as 'Starvation State Park' instead of its current official name, 'Fred Hayes State Park at Starvation'.
+
+Judge: The text uses an outdated name for the park, which is confusing and inaccurate according to the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Fred Hayes State Park at Starvation is a state park located in Duchesne County, Utah, United States. Established in 1972, the park features the 3,495-acre Starvation Reservoir and is known for its scenic high-desert landscape and diverse fishery.
+
+Why: The reservoir is fed by the Strawberry River in the Uinta Basin and is part of the Central Utah Project – Bonneville Unit. It is known for its diverse fishery, including walleye, smallmouth bass, rainbow trout, and brown trout.
+
+## Andy Guest/Shenandoah River State Park (`vaandyguestshenand`)
+
+Problems: The claim that the American black bear 'preys on white-tailed deer' is technically supported by the data, but presenting this predatory behavior in a nature atlas for children is unsuited to the target audience.
+
+Judge: While the feeding relationship is documented in the source, describing predation is generally considered unsuited for a children-friendly nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Andy Guest/Shenandoah River State Park is located in Virginia, USA. Animals such as the American black bear, white-tailed deer, and milk snake live in this state park.
+
+Why: The park shelters various recorded species including the American black bear, which preys on white-tailed deer, and birds that eat flowering dogwood.
 

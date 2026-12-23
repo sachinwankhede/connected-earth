@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Fremont Indian State Park and Museum is a state park located in Sevier County, Utah in the Clear Creek Canyon. The site was discovered during the construction of Interstate 70, and thousands of artifacts have been excavated from the ancient village.",
+ "matters": "The park interprets archaeological remains of the Fremont culture. The Fremont Indians were agriculturalists who lived from about 400 to 1300.",
+ "id": "utfremontindian",
+ "name": "Fremont Indian State Park and Museum",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2119,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2165,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2119
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:52:10+00:00"
+}

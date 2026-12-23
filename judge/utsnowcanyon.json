@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Snow Canyon State Park is a state park in Utah located in the Red Cliffs Desert Reserve near the cities of Ivins and St. George in Washington County. Designated a state park in 1958, it features a canyon carved from red and white Navajo sandstone, lava tubes, and sand dunes.",
+ "matters": "The park provides protection for thirteen sensitive species protected by law, including peregrine falcons, desert tortoises, and gila monsters. It sits at the junction of the Mojave Desert, Great Basin, and Colorado Plateau.",
+ "id": "utsnowcanyon",
+ "name": "Snow Canyon State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3457,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 3503,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3457
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:54:31+00:00"
+}

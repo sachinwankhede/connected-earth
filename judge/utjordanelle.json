@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Jordanelle State Park opened in Utah on June 29, 1995. A large area at the foot of the dam was converted into an artificial wetland because conservationists wanted to maintain the natural state of the Provo River.",
+ "matters": "The park is fed and drained primarily by the Provo River and features an artificial wetland created to preserve natural conditions.",
+ "id": "utjordanelle",
+ "name": "Jordanelle State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2462,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2507,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2462
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:53:28+00:00"
+}

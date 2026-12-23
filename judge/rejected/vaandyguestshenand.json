@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The claim that the American black bear 'preys on white-tailed deer' is technically supported by the data, but presenting this predatory behavior in a nature atlas for children is unsuited to the target audience."
+ ],
+ "reason": "While the feeding relationship is documented in the source, describing predation is generally considered unsuited for a children-friendly nature atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Andy Guest/Shenandoah River State Park is located in Virginia, USA. Animals such as the American black bear, white-tailed deer, and milk snake live in this state park.",
+ "matters": "The park shelters various recorded species including the American black bear, which preys on white-tailed deer, and birds that eat flowering dogwood.",
+ "id": "vaandyguestshenand",
+ "name": "Andy Guest/Shenandoah River State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2222,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 2319,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2222
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:55:18+00:00",
+ "rejected": "The claim that the American black bear 'preys on white-tailed deer' is technically supported by the data, but presenting this predatory behavior in a nature atlas for children is unsuited to the target audience."
+}

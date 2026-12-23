@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Huntington State Park is a state park of Utah, United States, featuring a warm-water reservoir completed in 1966. The park is located near the town of Huntington.",
+ "matters": "The warm-water reservoir supports largemouth bass, bluegill, and many migratory birds, specifically waterfowl sighted in this area.",
+ "id": "uthuntington",
+ "name": "Huntington State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1771,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1816,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1771
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:52:57+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate based on the provided source and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Wupatki National Monument is located in north-central Arizona, near Flagstaff. Established in 1924, it spans 35,422 acres and is rich in Native American archaeological sites built by the Ancient Pueblo People.",
+ "matters": "The monument is administered by the National Park Service in close conjunction with the nearby Sunset Crater Volcano National Monument.",
+ "id": "uswupatkinationalmonumen",
+ "name": "Wupatki National Monument",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2696,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 2738,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2696
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:50:21+00:00"
+}

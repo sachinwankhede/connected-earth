@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Willard Bay State Park is located on the eastern shore of Willard Bay in Utah, USA. The man-made freshwater reservoir was completed in 1964 and covers 9,900 acres. The area features cottonwood and other high desert trees.",
+ "matters": "In winter, the area serves as a wildlife area for watching nesting eagles. Fish in Willard Bay include black crappie, walleye, wiper, smallmouth bass, channel catfish, bluegill, and gizzard shad.",
+ "id": "utwillardbay",
+ "name": "Willard Bay State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3226,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3271,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3226
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:55:03+00:00"
+}

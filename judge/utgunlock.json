@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Gunlock State Park is a state park of Utah, United States, adjoining the 266-acre Gunlock Reservoir that impounds the Santa Clara River. The park is located approximately 15 miles northwest of St George. The reservoir dam was constructed in 1970 for irrigation water and flood control.",
+ "matters": "The park and reservoir are named after the nearby community of Gunlock. The town was named after William Gunlock Will Hamblin, its first settler.",
+ "id": "utgunlock",
+ "name": "Gunlock State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1937,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 1983,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1937
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:52:42+00:00"
+}

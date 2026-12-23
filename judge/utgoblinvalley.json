@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, supported by the source material, and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Goblin Valley State Park is a state park in Emery County, Utah in the United States. The park is known for its thousands of hoodoos, referred to locally as goblins. The distinct shapes of these rocks result from an erosion-resistant layer of rock atop relatively softer sandstone.",
+ "matters": "Goblin Valley State Park and nearby Bryce Canyon National Park contain some of the largest occurrences of hoodoos in the world. The unique stone formations in Goblin Valley result from the weathering of Entrada sandstone.",
+ "id": "utgoblinvalley",
+ "name": "Goblin Valley State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2856,
+  "candidatesTokenCount": 44,
+  "totalTokenCount": 2900,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2856
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:52:26+00:00"
+}

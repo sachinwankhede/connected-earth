@@ -1,0 +1,21 @@
+{
+ "story": "Trail End is a historic home located in Sheridan, Wyoming. Built from 1908 to 1913, the 13,748 square foot house is one of the few examples of Flemish Revival architecture in Wyoming. It was built and inhabited by Wyoming governor and U.S. Senator John B. Kendrick.",
+ "matters": "The Sheridan County Historical Society purchased Trail End in 1969, saving it from threatened destruction and opening it to the public as a community museum.",
+ "id": "wytrailend",
+ "name": "Trail End",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2965,
+  "candidatesTokenCount": 110,
+  "totalTokenCount": 3075,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2965
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:49:46+00:00"
+}
