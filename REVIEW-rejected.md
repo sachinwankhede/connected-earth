@@ -1,5 +1,11 @@
 # Rejected by the checks
 
+## Chilkat State Park (`akchilkat`) - story has 67 words (limit 60)
+
+Story: Chilkat State Park is an Alaska state park on a peninsula south of the town of Haines between the Chilkat and Chilkoot inlets. Established in 1970, the park covers 9,837 acres and features steep rising mountains, deep channels, and two major glaciers named Rainbow Glacier and Davidson Glacier. Remote and remote-reaching visitors can spot wildlife such as black and brown bears, mountain goats, moose, and bald eagles.
+
+Why: The park and surrounding areas provide frequent habitats for black and brown bears, mountain goats, and moose, while the nearby Chilkat River is considered the most productive coho spawning and rearing area in southeast Alaska.
+
 ## Buck's Pocket State Park (`albuckspocket`) - numbers not in the research text: 2000
 
 Story: Bucks Pocket State Park is a public recreation area occupying 2000 acres in Alabama, USA, surrounding a natural pocket of the Appalachian Mountain chain. Opened in 1971, the park is known for sweeping views of its rugged landscape from Point Rock.
@@ -23,6 +29,12 @@ Why: The area supports a natural ecosystem including plants, animals, soil, and 
 Story: Chino Hills State Park spans 14,102 acres in California, in the United States. It features rolling hills, woodlands, sage scrub, and grasslands. Visitors can explore valleys and ridge tops where native trees like coast live oaks and California sycamores grow.
 
 Why: The park is a critical link in the Chino-Puente Hills wildlife corridor. It serves as a major botanical habitat reserve and a vital refuge for resident and migrating wildlife.
+
+## Red Rock Canyon State Park (`caredrockcanyon`) - story has 108 characters (the place check needs 120 to 620)
+
+Story: Red Rock Canyon State Park is located in California, United States, specifically in Kern County, California.
+
+Why: The park is associated with species occurrence records in GBIF and Wikipedia.
 
 ## Sunnybrook State Park (`ctsunnybrook`) - names not in the research text: States, United
 

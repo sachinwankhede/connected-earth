@@ -1,17 +1,5 @@
 # REVIEW-85.md
 
-## Korean Demilitarized Zone (`xskorea`)
-
-**Story** (37 words): The Korean Demilitarized Zone is a strip of land running across the Korean Peninsula in South Korea. Established in 1953, it is 250 kilometers long and about 4 kilometers wide, serving as a heavily militarized border barrier.
-
-**Why it matters** (22 words): A population of the long-tailed goral, an endangered species classified as South Korean natural monument 217, exists in the Korean Demilitarized Zone.
-
-## Triglav National Park (`xslovenia`)
-
-**Story** (53 words): Triglav National Park is the only national park in Slovenia, located in the northwestern part of the country. Established in its modern form in 1981, it covers an area of 880 km². Mount Triglav stands almost in the middle of the park, and the area is home to over 700 species of animals.
-
-**Why it matters** (26 words): The park spans two major watersheds, the Sava River watershed and the Soča River watershed. It also protects diverse wildlife, including Alpine chamois and Alpine ibex.
-
 ## Marovo Lagoon (`xsolomon`)
 
 **Story** (50 words): Marovo Lagoon is the largest double-barrier enclosed lagoon in the world, covering 700 square kilometres in the Western Province of the Solomon Islands between Vangunu and Nggatokae islands. It is protected by a double barrier reef system and includes many islands where some people live and speak the Marovo language.
@@ -89,4 +77,16 @@
 **Story** (42 words): Repetek Biosphere State Reserve is a desert nature reserve in Turkmenistan, located in Lebap Province, East Karakum Desert. Established in 1928, it covers 346 km2 and features extensive ridged sand dunes. It is known for its desert monitor and black saxaul trees.
 
 **Why it matters** (28 words): The reserve supports the most complete assemblage of bird species typical of the sand desert of the Karakum. It also has an important population of the goitered gazelle.
+
+## Marawah Marine Biosphere Reserve (`xuae`)
+
+**Story** (31 words): Marawah Marine Biosphere Reserve is located in Abu Dhabi, United Arab Emirates. It is the United Arab Emirates first biosphere reserve. The area features coast and ocean habitats supporting marine life.
+
+**Why it matters** (23 words): The reserve is part of the Zayed Network of Protected Areas and includes Marawah Island, which supports populations of waders and other wildlife.
+
+## Cairngorms National Park (`xuk`)
+
+**Story** (50 words): Cairngorms National Park covers 4,528 square kilometres in northeast Scotland. Established in 2003, it is the largest national park in the United Kingdom. It features an arctic-alpine mountain environment with tundra-like characteristics, ancient woodland known as the Caledonian Forest, and the only herd of semi-domesticated reindeer in the British Isles.
+
+**Why it matters** (33 words): The park provides a unique alpine semi-tundra moorland habitat that is home to rare plants, birds, and animals, including breeding rock ptarmigan, Eurasian dotterel, snow bunting, golden eagle, ring ouzel, and red grouse.
 

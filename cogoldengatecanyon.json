@@ -1,21 +1,21 @@
 {
- "story": "Golden Gate Canyon State Park is a forest in Colorado established in 1960. It covers 12,119 acres in Gilpin and Jefferson counties northwest of Golden and features 42 miles of hiking trails.",
- "matters": "The park shelters wetland and riparian plant communities along Ralston, Nott and Deer creeks. Forested areas contain ponderosa pine, Rocky Mountain juniper, Douglas fir and aspen, alongside wildlife such as mule deer and black bear.",
+ "story": "Golden Gate Canyon State Park is a Colorado State Park established in 1960. Located in Colorado, USA, the 12,119-acre park features 42 miles of hiking trails. Visitors can see wildlife including mule deer, elk, black bear, and mountain lion.",
+ "matters": "The park provides a home for wildlife such as mule deer, elk, black bear, and mountain lion, alongside wetland and riparian plant communities found along creeks and small ponds.",
  "id": "cogoldengatecanyon",
  "name": "Golden Gate Canyon State Park",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 1496,
-  "candidatesTokenCount": 102,
-  "totalTokenCount": 1598,
+  "promptTokenCount": 1534,
+  "candidatesTokenCount": 111,
+  "totalTokenCount": 1645,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1496
+    "tokenCount": 1534
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-14T11:56:08+00:00"
+ "at": "2026-12-23T17:42:58+00:00"
 }

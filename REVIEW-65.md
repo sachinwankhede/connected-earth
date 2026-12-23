@@ -1,17 +1,5 @@
 # REVIEW-65.md
 
-## Pictured Rocks National Lakeshore (`uspicturedrocksnationall`)
-
-**Story** (36 words): Pictured Rocks National Lakeshore is located in the Upper Peninsula of Michigan, United States, extending along Lake Superior. Designated in 1966, it was America's first national lakeshore and features colorful sandstone cliffs, waterfalls, and sand dunes.
-
-**Why it matters** (27 words): The U.S. Congress authorized the lakeshore to preserve a significant portion of the diminishing United States shoreline and its related geographic and scientific features for the public.
-
-## Piedmont National Wildlife Refuge (`uspiedmontnationalwildli`)
-
-**Story** (43 words): Piedmont National Wildlife Refuge is a 35,000-acre National Wildlife Refuge established in 1939 and located in central Georgia, USA. It consists primarily of metamorphic rocks and is an upland forest dominated by loblolly pine on the ridges with hardwoods along the creek bottoms.
-
-**Why it matters** (39 words): The Refuge currently has 50 active family groups of the red-cockaded woodpecker, an endangered native bird of the southern US. The diversity of habitats also provides a haven for over 200 species of birds and 50 species of mammals.
-
 ## Plumas National Forest (`usplumasnationalforest`)
 
 **Story** (53 words): Plumas National Forest is a United States national forest located in northern California at the northern terminus of the Sierra Nevada mountain range. It was named after its primary watershed, the Rio de las Plumas, or Feather River, and was established on March 4, 1907. Part of the natural area is old-growth forest.
@@ -89,4 +77,16 @@
 **Story** (36 words): San Bernardino National Forest is a United States national forest in Southern California. It encompasses 823,816 acres and includes seven wilderness areas. The forest features residential communities, resorts, and the two tallest waterfalls in Southern California.
 
 **Why it matters** (21 words): The reserve was created for the protection of watersheds and water resources. It contains an estimated 87,400 acres of old growth.
+
+## San Juan National Forest (`ussanjuannationalforest`)
+
+**Story** (41 words): The San Juan National Forest covers over 1,878,846 acres in western Colorado. Theodore Roosevelt created the forest by proclamation on June 3, 1905. It contains two alpine wilderness areas, the Weminuche and South San Juan, as well as the Piedra Area.
+
+**Why it matters** (36 words): The forest contains four officially designated wilderness areas that are part of the National Wilderness Preservation System. It also borders the Uncompahgre National Forest to the north and the Rio Grande National Forest to the east.
+
+## San Luis National Wildlife Refuge (`ussanluisnationalwildlif`)
+
+**Story** (53 words): The San Luis National Wildlife Refuge is located in the San Joaquin Valley of Central California. It is one of the remnants of wintering grounds for migratory waterfowl on the Pacific Flyway, featuring tree-lined channels, oxbows, wetlands, and native grasslands. Thousands of mallard, pintail, green-winged teal, and ring-necked ducks flock into the refuge.
+
+**Why it matters** (40 words): The refuge holds a herd of reintroduced endangered tule elk, which is the smallest subspecies of all American elks. It also contains the most extensive network of native grasslands, shrubs, and vernal pools that still remain within the Central Valley.
 

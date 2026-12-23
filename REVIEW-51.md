@@ -1,17 +1,5 @@
 # REVIEW-51.md
 
-## Prince Gallitzin State Park (`paprincegallitzin`)
-
-**Story** (41 words): Prince Gallitzin State Park is a 6,467-acre Pennsylvania state park located in Cambria County of West Central Pennsylvania in the United States. The park is home to Glendale Lake, a 1,635-acre man-made lake. Visitors can enjoy camping, hiking, swimming, and boating.
-
-**Why it matters** (29 words): The park provides a home for various wildlife and bird species, including white-tailed deer, wild turkeys, and red squirrels that live in habitats of beech, hemlock, and maple trees.
-
-## Pymatuning State Park (`papymatuning`)
-
-**Story** (41 words): Pymatuning State Park is a Pennsylvania state park covering 21,122 acres in Crawford County, Pennsylvania, in the United States. It contains the 17,088-acre Pymatuning Lake and is home to a wide variety of wildlife including bald eagles, white-tailed deer, and waterfowl.
-
-**Why it matters** (33 words): The park provides a protected gameland area where colonies of 20,000 Canada geese and many more ducks winter each year. It is also home to the University of Pittsburgh's Pymatuning Laboratory of Ecology.
-
 ## Raccoon Creek State Park (`paraccooncreek`)
 
 **Story** (47 words): Raccoon Creek State Park is a 7,572-acre Pennsylvania state park on Raccoon Creek in Beaver County, Pennsylvania in the United States. Established in the 1930s, it is one of the largest state parks in Pennsylvania and includes large tracts of undeveloped land alongside a 314-acre Wildflower Reserve.
@@ -89,4 +77,16 @@
 **Story** (56 words): Misquamicut State Beach is a seaside public recreation area in the town of Westerly, Rhode Island. The state beach covers 51 acres and is 2 miles long, occupying a portion of a barrier island that separates Winnapaug Pond from the Atlantic Ocean. Following hurricane damage, condemnation proceedings culminated in the creation of the beach in 1959.
 
 **Why it matters** (22 words): It is one of the most popular beaches along the Rhode Island coast and is used extensively by people in the region.
+
+## Queens Forth Historic Site (`riqueensforth`)
+
+**Story** (22 words): Queens Forth Historic Site is located in Rhode Island, USA. Species found here include the Tufted Titmouse, Northern Cardinal, and Black-capped Chickadee.
+
+**Why it matters** (22 words): The site provides habitat where species such as the Tufted Titmouse and Northern Cardinal interact with plants like Asian Bittersweet and Sassafras.
+
+## Raymond (`riraymond`)
+
+**Story** (41 words): Raymond is located in Rhode Island, USA. Species recorded within about 1.5 km of the park location include the Black-capped Chickadee, Tufted Titmouse, Northern Cardinal, Common Eastern Bumble Bee, Eastern gray squirrel, Blue Jay, American Crow, White-breasted Nuthatch, Raccoon, and Coyote.
+
+**Why it matters** (35 words): The area supports various feeding interactions between local species, such as the Coyote preying on the Eastern gray squirrel, Raccoon, and American Crow, and birds like the Black-capped Chickadee eating plants such as Common Greenbrier.
 

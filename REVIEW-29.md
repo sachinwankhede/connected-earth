@@ -1,17 +1,5 @@
 # REVIEW-29.md
 
-## Rangeley Lake State Park (`merangeleylake`)
-
-**Story** (35 words): Rangeley Lake State Park is located in Maine, USA, occupying 870 acres on the southern shore of Rangeley Lake in Franklin County. Created in 1960, the park features a campground, swimming beach, and hiking trails.
-
-**Why it matters** (22 words): The park's lake houses landlocked salmon and brook trout. The park is managed by the Maine Department of Agriculture, Conservation and Forestry.
-
-## Range Ponds State Park (`merangeponds`)
-
-**Story** (50 words): Range Ponds State Park is a public recreation area wrapping around the eastern end of Lower Range Pond in the town of Poland in Androscoggin County, Maine. Created in 1965 after the State Park and Recreation Commission acquired over 500 acres of land, it features mature pine and hardwood forests.
-
-**Why it matters** (33 words): The three Range Ponds are connected by narrow necks and flow into Range Brook, eventually reaching the Little Androscoggin River. The ponds support native populations of chain pickerel, white perch, and smallmouth bass.
-
 ## Reid State Park (`mereid`)
 
 **Story** (41 words): Reid State Park is a public recreation area located on Georgetown Island in Sagadahoc County, Maine, United States. The park covers 770 acres overlooking the Atlantic Ocean and features sandy beaches, sand dunes, rocky tidepools, salt marshes, and a tidal lagoon.
@@ -89,4 +77,16 @@
 **Story** (41 words): Mackinac National Park was a United States national park that existed from 1875 to 1895 on Mackinac Island in northern Michigan. It covered 1,044 acres and was created in response to the growing popularity of the island as a summer resort.
 
 **Why it matters** (28 words): It was the second U.S. national park after Yellowstone National Park. In 1895, it was turned over to the state of Michigan and became Mackinac Island State Park.
+
+## Negwegon State Park (`minegwegon`)
+
+**Story** (37 words): Negwegon State Park is an undeveloped public recreation area covering 4,118 acres of Lake Huron in Michigan, USA. The state park includes lowland areas with small ridges, mature pine forest, open meadows, and a long sand beach.
+
+**Why it matters** (20 words): In 2016, Negwegon State Park, Thompson's Harbor State Park, and Rockport State Park were designated as Michigan dark sky preserves.
+
+## Porcupine Mountains Wilderness State Park (`miporcupinemountai`)
+
+**Story** (44 words): The Porcupine Mountains span the northwestern Upper Peninsula of Michigan, near Lake Superior. At two billion years old, they are part of one of the oldest mountain chains in the world. The area is home to white-tailed deer, black bears, moose, and gray wolves.
+
+**Why it matters** (38 words): Porcupine Mountains Wilderness State Park was established in 1945 to protect the area's large stand of old-growth forest. It contains the most extensive stand of old growth northern hardwood forest in North America west of the Adirondack Mountains.
 

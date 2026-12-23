@@ -1,21 +1,21 @@
 {
- "story": "Pacheco State Park is a forest located in California, USA, containing 6,890 acres in the Diablo Range. It is known for its vistas of the Central Valley and the Santa Clara Valley, and features impressive displays of colorful wildflowers in spring.",
- "matters": "Wildlife in the park includes tule elk, deer, bobcat, coyote, fox, golden eagles, and several varieties of hawks. Park land is also used for cattle grazing during the winter and spring.",
+ "story": "Pacheco State Park is a California State Park located in California, USA, containing 6,890 acres. Created in 1997, the park is known for its vistas of the Central Valley and the Santa Clara Valley, and displays colorful wildflowers in spring.",
+ "matters": "Wildlife in the park includes tule elk, deer, bobcat, coyote, fox, several varieties of hawks, and golden eagles. Park land is still used for cattle grazing during the winter and spring.",
  "id": "capacheco",
  "name": "Pacheco State Park",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 2011,
-  "candidatesTokenCount": 103,
-  "totalTokenCount": 2114,
+  "promptTokenCount": 2049,
+  "candidatesTokenCount": 113,
+  "totalTokenCount": 2162,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2011
+    "tokenCount": 2049
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-14T11:51:39+00:00"
+ "at": "2026-12-23T17:41:53+00:00"
 }

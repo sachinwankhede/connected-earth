@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate based on the provided source material and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Devil's Den State Park is a 2,200-acre Arkansas state park in Washington County, near West Fork in the United States. Located in the Lee Creek Valley in the Boston Mountains, it protects the largest sandstone crevice area in the United States.",
+ "matters": "The Boston Mountains are part of The Ozarks, and two of the park trails cross into neighboring Ozark National Forest.",
+ "id": "ardevilsden",
+ "name": "Devil's Den State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3298,
+  "candidatesTokenCount": 44,
+  "totalTokenCount": 3342,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3298
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T17:50:14+00:00"
+}

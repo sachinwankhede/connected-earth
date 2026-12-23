@@ -1,17 +1,5 @@
 # REVIEW-82.md
 
-## Mole National Park (`xghana`)
-
-**Story** (43 words): Mole National Park covers about 4,577 square kilometers of fairly undisturbed Guinea savannah in Ghana. It is the country's largest wildlife refuge and features savanna and riparian ecosystems. The park is home to a resident population of 800 elephants and many other mammals.
-
-**Why it matters** (26 words): The park provides a protected habitat for resident antelope species and serves as an important study area for scientists examining relatively undisturbed sites in West Africa.
-
-## Vikos-Aoös National Park (`xgreece`)
-
-**Story** (42 words): Vikos-Aos National Park spans 12,600 hectares of mountainous terrain in the region of Epirus in northwestern Greece, featuring deep canyons and dense forests. Founded in 1973, it is home to a rich variety of flora and large mammals like the brown bear.
-
-**Why it matters** (36 words): The park is part of the Natura 2000 ecological network and a UNESCO Geopark, serving as one of the last European strongholds for the brown bear and providing a valuable habitat for nature conservation in Greece.
-
 ## Northeast Greenland National Park (`xgreenland`)
 
 **Story** (39 words): Northeast Greenland National Park is the world's largest national park, protecting 972,000 km2 of the interior and northeastern coast of Greenland. Established in 1974, it is the northernmost national park in the world and has no permanent human population.
@@ -89,4 +77,16 @@
 **Story** (36 words): Dana Biosphere Reserve is Jordan's largest nature reserve, located in south-central Jordan. Founded in 1989, it covers 308 square kilometres. The reserve crosses four bio-geographical zones and is home to hundreds of plant and animal species.
 
 **Why it matters** (25 words): It shelters threatened species like the Nubian ibex and caracal. The diverse environment is the southernmost area in the world to host the Mediterranean cypress.
+
+## Korgalzhyn State Nature Reserve (Tengiz-Korgalzhyn Lakes) (`xkaz`)
+
+**Story** (56 words): Korgalzhyn State Nature Reserve covers an area of 543,171 hectares in the Aqmola and Karaganda regions of Kazakhstan, located west of the city of Astana. It includes numerous salt and fresh water bodies, such as Lake Tengiz. The protected reserve territory is home to wolves, saiga antelopes, bobak marmots, and the northernmost population of greater flamingos.
+
+**Why it matters** (37 words): The reserve is part of the Saryarka – Steppe and Lakes of Northern Kazakhstan UNESCO heritage site and a wetland of international importance. Extensive reserve waters provide living space for the largest Asian population of wetland birds.
+
+## Kerguelen Islands (French Southern Lands reserve) (`xkerguelen`)
+
+**Story** (41 words): The Kerguelen Islands are a group of islands in the subantarctic region within the French Southern and Antarctic Lands. The main island, Grande Terre, is 6,675 square kilometres in area. The islands are home to the Kerguelen cabbage and king penguins.
+
+**Why it matters** (34 words): The Kerguelen Islands shelter the king penguin, which breeds on subantarctic islands. Since the end of the whaling and sealing era, most of the islands' species have been able to increase their population again.
 

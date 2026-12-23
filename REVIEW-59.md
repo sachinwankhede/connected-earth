@@ -1,17 +1,5 @@
 # REVIEW-59.md
 
-## Chattahoochee National Forest (`uschattahoocheenationalf`)
-
-**Story** (37 words): The Chattahoochee National Forest covers 751,069 acres in northern Georgia, stretching across the North Georgia Mountains. It was established after land was purchased in 1911 and is home to the blue glow of the Blue ghost firefly.
-
-**Why it matters** (20 words): The area is one of the select wilderness regions chosen for the future reintroduction of the critically endangered red wolf.
-
-## Chattahoochee River National Recreation Area (`uschattahoocheerivernati`)
-
-**Story** (47 words): Chattahoochee River National Recreation Area preserves a series of sites between Atlanta and Lake Sidney Lanier along the Chattahoochee River in Georgia, U.S. Established on August 15, 1978, by President Jimmy Carter, the 48-mile stretch of the river affords public recreation opportunities and access to historic sites.
-
-**Why it matters** (26 words): The Chattahoochee River is one of Georgia's premier trout streams and was designated as the Chattahoochee River Water Trail to increase access to water-based outdoor recreation.
-
 ## Chautauqua National Wildlife Refuge (`uschautauquanationalwild`)
 
 **Story** (50 words): The Chautauqua National Wildlife Refuge is located on the Illinois River in Mason County northeast of Havana, Illinois. It consists of 4,388 acres of Illinois River bottomland, nearly all of it wetland. In the winter of 2005 to 06, a nesting pair of bald eagles was observed in the refuge.
@@ -89,4 +77,16 @@
 **Story** (41 words): Craters of the Moon National Monument and Preserve is located in central Idaho in the USA. It features three major lava fields and about 400 square miles of sagebrush steppe grasslands. The area includes volcanic cones, lava tubes, and basaltic lava.
 
 **Why it matters** (32 words): The monument is part of the Snake River Plain volcanic province and the Lava Beds of Idaho. It belongs to a landscape where older lava fields support drought-resistant plants such as sagebrush.
+
+## Crescent Lake National Wildlife Refuge (`uscrescentlakenationalwi`)
+
+**Story** (33 words): Crescent Lake National Wildlife Refuge is located in the U.S. state of Nebraska and includes 45,818 acres. It contains the largest protected continuous sand dunes in the U.S. and a dozen small lakes.
+
+**Why it matters** (24 words): The refuge was protected in 1931 to ensure wetlands would continue to be protected, providing migratory bird species and other animals a safe haven.
+
+## Croatan National Forest (`uscroatannationalforest`)
+
+**Story** (49 words): The Croatan National Forest is located on the Atlantic coast of North Carolina and was established on July 29, 1936. It covers 159,885 acres of coastal land with pine forests, salt estuaries, bogs, and pocosins. The area is home to wildlife including black bears, bobcats, alligators, and carnivorous plants.
+
+**Why it matters** (36 words): The forest lies completely within the Middle Atlantic coastal forests ecoregion and provides vital habitats for the red-cockaded woodpecker. It also contains four officially designated wilderness areas that are part of the National Wilderness Preservation System.
 

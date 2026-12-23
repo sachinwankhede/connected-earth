@@ -1,17 +1,5 @@
 # REVIEW-34.md
 
-## Lake Wappappello State Park (`molakewappappello`)
-
-**Story** (22 words): Lake Wappappello State Park is located in Missouri, USA. It is part of the state parks and state historic sites in Missouri.
-
-**Why it matters** (27 words): In the U.S. state of Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
-
-## Lewis and Clark State Park (`molewisandclark`)
-
-**Story** (12 words): Lewis and Clark State Park is a forest located in Missouri, USA.
-
-**Why it matters** (27 words): In the U.S. state of Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
-
 ## Long Branch State Park (`molongbranch`)
 
 **Story** (53 words): Long Branch State Park occupies 1,828 acres adjacent to the Long Branch Reservoir in Macon County, Missouri. Created in 1983, the public recreation area consists of three units located some two miles west of Macon. The large public acreage surrounding the lake provides opportunities for viewing white-tailed deer, wild turkey, and migratory waterfowl.
@@ -89,4 +77,16 @@
 **Story** (44 words): Rock Bridge Memorial State Park is a geological preserve and public recreation area located in Boone County, Missouri. Opened in 1967, the 2,273-acre state park is home to 12 caves and features karst landforms including sinkholes, an underground stream, and a natural rock bridge.
 
 **Why it matters** (18 words): The park is the only known home of Kenkia glandulosa, a flatworm commonly known as the pink planarian.
+
+## Route 66 State Park (`moroute66`)
+
+**Story** (48 words): Route 66 State Park is a public recreation area encompassing 424 acres on the Meramec River at the site of the former town of Times Beach, Missouri. Fields of wild grass and brush now grow where homes of evacuated residents formerly stood, and deserted streets line the park.
+
+**Why it matters** (33 words): In the U.S. state of Missouri, state parks are administered by the Division of State Parks of the Missouri Department of Natural Resources, which manages a total of 93 parks and historic sites.
+
+## Saint Francois State Park (`mosaintfrancois`)
+
+**Story** (24 words): Saint Francois State Park is located in Missouri, USA. It is part of the Missouri state parks system in the U.S. state of Missouri.
+
+**Why it matters** (16 words): It is administered by the Division of State Parks of the Missouri Department of Natural Resources.
 

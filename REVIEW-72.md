@@ -1,17 +1,5 @@
 # REVIEW-72.md
 
-## Molly's Falls Pond State Park (`vtmollysfallspond`)
-
-**Story** (37 words): Molly's Falls Pond State Park is a state park in Cabot and Marshfield, Vermont. It covers 1,064 acres and surrounds Molly's Falls Pond, a reservoir also known as Marshfield Reservoir that was created in the late 1920s.
-
-**Why it matters** (25 words): The property was bought from the Vermont Land Trust with funds from the federal Forest Legacy Program to allow the State to acquire the land.
-
-## Mt. Philo State Park (`vtmtphilo`)
-
-**Story** (31 words): Mount Philo State Park is a state park located in Charlotte, Vermont. The 237-acre park protects the area around Mount Philo and was established in 1924 as Vermont's first state park.
-
-**Why it matters** (18 words): From September to November, Mount Philo is an excellent viewpoint for migrating raptors, including falcons, accipiters, and buteos.
-
 ## Niquette Bay State Park (`vtniquettebay`)
 
 **Story** (36 words): Niquette Bay State Park is a 584 acres state park in Colchester, Vermont, on the shore of Lake Champlain. It features a swimming beach and hiking trails through the forested area leading down to the beach.
@@ -89,4 +77,16 @@
 **Story** (36 words): Leadbetter Point State Park is a nature preserve and public recreation area located sixteen miles north of Long Beach, Washington. It is bounded by the Pacific Ocean to the west and Willapa Bay to the east.
 
 **Why it matters** (20 words): The state park shares a border with the Willapa National Wildlife Refuge. Hines Marsh holds wintering grounds for trumpeter swans.
+
+## Miller Peninsula (`wamillerpeninsula`)
+
+**Story** (29 words): Miller Peninsula State Park is located on the north side of the Miller Peninsula in Washington, USA. The park contains 2,884 acres of public land that is mostly undeveloped.
+
+**Why it matters** (17 words): The park is home to species such as the bald eagle, which preys on the glaucous-winged gull.
+
+## Mount Pilchuck State Park (`wamountpilchuck`)
+
+**Story** (39 words): Mount Pilchuck State Park is located in Washington, USA, covering 1,903 acres of alpine scenery on the western edges of the Cascade Mountains. It features Mount Pilchuck itself, an old fire lookout on the summit, and a three-mile trail.
+
+**Why it matters** (25 words): The surrounding area includes the Mount Baker-Snoqualmie National Forest and provides a home for wildlife such as the American black bear and the American pika.
 

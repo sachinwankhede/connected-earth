@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Burr Pond State Park is located in Connecticut, USA, and covers 438 acres in the town of Torrington. It surrounds Burr Pond, an 85-acre man-made body of water created in 1851.",
+ "matters": "The 2-mile-long John Muir Trail across Paugnut State Forest connects the park with Sunnybrook State Park.",
+ "id": "ctburrpond",
+ "name": "Burr Pond State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1899,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 1945,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1899
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T17:59:28+00:00"
+}

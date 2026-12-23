@@ -1,17 +1,5 @@
 # REVIEW-46.md
 
-## Allegany State Park (`nyallegany`)
-
-**Story** (42 words): Allegany State Park covers 64,800 acres in western New York State, located in Cattaraugus County just north of the Allegheny National Forest in Pennsylvania. Referred to as the wilderness playground of Western New York, it features lakes, fire towers, and extensive forests.
-
-**Why it matters** (26 words): The park lies within the Allegheny Highlands forests ecoregion and provides a protected home for local wildlife such as the white-tailed deer and American black bear.
-
-## Bear Mountain State Park (`nybearmountain`)
-
-**Story** (41 words): Bear Mountain State Park is a state park located on the west bank of the Hudson River in Rockland and Orange counties, New York. It lies within the Northeastern coastal forests ecoregion and includes Bear Mountain, Dunderberg Mountain, and West Mountain.
-
-**Why it matters** (29 words): The park lies within the Northeastern coastal forests ecoregion and features the Trailside Museums and Zoo, which is home to a wide variety of local injured or rehabilitating animals.
-
 ## Captree/Robert Moses State Park (`nycaptreerobertmos`)
 
 **Story** (25 words): Captree/Robert Moses State Park is located in New York, USA. It is home to wildlife such as the humpback whale, gray seal, and white-tailed deer.
@@ -89,4 +77,16 @@
 **Story** (49 words): Robert Moses State Park is a state park in southern Suffolk County, New York, covering 875 acres on the western end of Fire Island. Established in 1908, it is the oldest state park on Long Island and is known for its five miles of beaches on the Atlantic Ocean.
 
 **Why it matters** (30 words): The park facilitates access to the Fire Island National Seashore immediately to the east and is set among native trees and beach vegetation where animals like the white-tailed deer live.
+
+## Sampson State Park (`nysampson`)
+
+**Story** (41 words): Sampson State Park is a state park located in Seneca County, New York, on the east shore of Seneca Lake. The 2,070-acre state park is situated on the site of the former Sampson Naval Training Station and Sampson Air Force Base.
+
+**Why it matters** (30 words): The park provides a home for wildlife and plant species such as the Virginian Juniper, American beech, and Bur oak, while preserving the history of a former military training site.
+
+## Sterling Forest State Park (`nysterlingforest`)
+
+**Story** (31 words): Sterling Forest State Park covers 22,180 acres in the Ramapo Mountains in Orange County, New York. Established in 1998, the state park features lakes, reservoirs, and an eastern hardwood forest habitat.
+
+**Why it matters** (25 words): The park's forest habitat is important for the survival of several species, including timber rattlesnakes, black bear, fox, raptors, songbirds, and rare invertebrates and plants.
 

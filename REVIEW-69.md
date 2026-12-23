@@ -1,17 +1,5 @@
 # REVIEW-69.md
 
-## Huntington State Park (`uthuntington`)
-
-**Story** (27 words): Huntington State Park is a state park of Utah, United States, featuring a warm-water reservoir completed in 1966. The park is located near the town of Huntington.
-
-**Why it matters** (17 words): The warm-water reservoir supports largemouth bass, bluegill, and many migratory birds, specifically waterfowl sighted in this area.
-
-## Hyrum State Park (`uthyrum`)
-
-**Story** (32 words): Hyrum State Park is a state park and reservoir in the northeastern part of Utah, United States. It consists of 265 acres surrounding a 450-acre reservoir and was named for Hyrum Smith.
-
-**Why it matters** (15 words): Fish in the reservoir include yellow perch, channel catfish, rainbow trout, largemouth bass, and bluegill.
-
 ## Jordanelle State Park (`utjordanelle`)
 
 **Story** (37 words): Jordanelle State Park opened in Utah on June 29, 1995. A large area at the foot of the dam was converted into an artificial wetland because conservationists wanted to maintain the natural state of the Provo River.
@@ -89,4 +77,16 @@
 **Story** (38 words): Fairy Stone State Park is located in Patrick County, Virginia. It is 4,741 acres and is named for the cross-shaped fairy stones commonly found in the vicinity. Some of its features were built by the Civilian Conservation Corps.
 
 **Why it matters** (17 words): It is the largest of the original Virginia six state parks that opened on June 15, 1936.
+
+## False Cape State Park (`vafalsecape`)
+
+**Story** (38 words): False Cape State Park covers 4,321 acres on the Currituck Banks Peninsula in Virginia, USA. Undeveloped portions of the park were dedicated as the False Cape Natural Area Preserve in 2002. The area features low-lying shrubs and sand.
+
+**Why it matters** (16 words): Undeveloped portions of the park were dedicated as the False Cape Natural Area Preserve in 2002.
+
+## First Landing State Park (`vafirstlanding`)
+
+**Story** (46 words): First Landing State Park is located on the Chesapeake Bay in Virginia, USA, covering 2,888 acres. Built by the Civilian Conservation Corps in the 1930s, it is Virginia's most popular state park and marks the site where members of the Virginia Company first landed in 1607.
+
+**Why it matters** (30 words): A portion of the park is listed as a National Natural Landmark as part of the Seashore Natural Area, which recognizes the significance of its forested dunes and semitropical vegetation.
 

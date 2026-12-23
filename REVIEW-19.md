@@ -1,17 +1,5 @@
 # REVIEW-19.md
 
-## Three Island Crossing State Park (`idthreeislandcross`)
-
-**Story** (43 words): Three Island Crossing State Park is located in Glenns Ferry, Idaho, United States, and interprets a ford of the Snake River on the Oregon Trail. Opened as a state park in 1971, the area features camping, cabins, disk golf, and a visitors center.
-
-**Why it matters** (15 words): Residential animals of this state park feature deer, waterfowl, fox, swans, songbirds, pelicans, and eagles.
-
-## Winchester Lake State Park (`idwinchesterlake`)
-
-**Story** (48 words): Winchester Lake State Park covers 418 acres on the southern edge of Winchester in Lewis County, Idaho, United States. The state park surrounds 104-acre Winchester Lake at the base of the Craig Mountains. Common wildlife includes white-tailed deer, Canada geese, muskrats, bald eagles, Columbian ground squirrels, and raccoons.
-
-**Why it matters** (26 words): The park provides a natural habitat where animals such as white-tailed deer, Canada geese, muskrats, bald eagles, Columbian ground squirrels, and raccoons live near Winchester Lake.
-
 ## Adeline Jay Geo-Karis Illinois Beach State Park (`iladelinejaygeokar`)
 
 **Story** (41 words): Adeline Jay Geo-Karis Illinois Beach State Park spans 4,160 acres along Lake Michigan in northeast Illinois. It includes six miles of shoreline, dune areas, wetlands, prairie, and black oak savanna. The park was created starting in 1948 and renamed in 2010.
@@ -89,4 +77,16 @@
 **Story** (39 words): Lowden State Park covers 207 acres in Ogle County, Illinois, United States. Founded in 1945, the park features scenic views of the Rock River beneath the bluffs and is home to The Eternal Indian, a statue by Lorado Taft.
 
 **Why it matters** (26 words): The park provides a natural forest habitat featuring trees in the hollows, ravines, and lowlands near the river, along with trails winding through the natural features.
+
+## Matthiessen State Park (`ilmatthiessen`)
+
+**Story** (34 words): Matthiessen State Park is a forest located in Illinois, United States. Originally an estate that hosted a private park known as Deer Park, it covers 1,938 acres and features canyons eroded by a stream.
+
+**Why it matters** (17 words): The cool and damp canyons provide an ideal habitat for many species of mosses, liverworts, and ferns.
+
+## Moraine Hills State Park (`ilmorrainehills`)
+
+**Story** (35 words): Moraine Hills State Park is an Illinois state park covering 2,200 acres in McHenry County, United States. Opened to the public in October 1976, it surrounds Lake Defiance and includes land near the Fox River.
+
+**Why it matters** (18 words): The park provides a natural area in Illinois where various local species and the decomposer community are recorded.
 

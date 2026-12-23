@@ -1,17 +1,5 @@
 # REVIEW-56.md
 
-## Franklin Mountains State Park (`txfranklinmountain`)
-
-**Story** (46 words): Franklin Mountains State Park is a state park in El Paso, Texas, United States. Covering 24,247.56 acres, it is one of the largest urban parks in the U.S. lying completely within city limits. Mammals in the park include desert bighorn sheep, mule deer, and mountain lion.
-
-**Why it matters** (29 words): Franklin Mountains State Park is part of the Chihuahuan Desert. The plants and wildlife found in the park are typical of those found throughout the rest of the desert.
-
-## Kickapoo Cavern State Park (`txkickapoocavern`)
-
-**Story** (37 words): Kickapoo Cavern State Park covers 6,368 acres along the Kinney and Edwards county line in Texas, United States, and opened in 1991. It features 20 known caves, including Kickapoo Cavern which is approximately .25 mile in length.
-
-**Why it matters** (22 words): Various uncommon species of reptiles and amphibians live in the park, including the Barking frog, Mottled Rock Rattlesnake, and Texas alligator lizard.
-
 ## Lake Mineral Wells State Park & Trailway (`txlakemineralwells`)
 
 **Story** (28 words): Lake Mineral Wells State Park & Trailway is a state park located in Mineral Wells, Parker County, Texas, United States. It opened in 1981 and covers 3,282.5 acres.
@@ -89,4 +77,16 @@
 **Story** (52 words): Village Creek State Park is a 2,466-acre state park in the Piney Woods of eastern Texas in the Hardin County city of Lumberton. The State of Texas acquired the land in 1979 and the park opened in 1994. It is named for Village Creek, a sand-bottomed, free-flowing tributary of the Neches River.
 
 **Why it matters** (27 words): The park is in a floodplain, covered in bottomland hardwood forest, cypress dome, water tupelo swamps, and bayheads. It has a longleaf pine restoration project in progress.
+
+## Agassiz National Wildlife Refuge (`usagassiznationalwildlif`)
+
+**Story** (29 words): Agassiz National Wildlife Refuge is located in northwest Minnesota and covers 249 km2. Established in 1937, it is home to packs of wolves, moose, waterfowl, and many other animals.
+
+**Why it matters** (15 words): The refuge was established primarily for waterfowl production and maintenance in the aspen parkland region.
+
+## Agate Fossil Beds National Monument (`usagatefossilbedsnationa`)
+
+**Story** (35 words): Agate Fossil Beds National Monument is a U.S. National Monument near Harrison, Nebraska, featuring a valley of the Niobrara River. Authorized on June 5, 1965, and established on June 14, 1997, it preserves grass-covered plains.
+
+**Why it matters** (20 words): The site is best known for a large number of well-preserved Miocene fossils found on Carnegie Hill and University Hill.
 

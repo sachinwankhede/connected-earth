@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the park's location, size, and geological features.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Rickwood Caverns State Park is a public recreation area and natural history preserve located 7 miles north of Warrior, Alabama. The 380-acre state park features caverns with illuminated limestone formations estimated to be 260 million years old, blind cave fish, and an underground pool.",
+ "matters": "The park surrounds caverns containing 300 million year old fossils that are clearly visible in the soft limestone walls, along with active living formations and spring-fed pools.",
+ "id": "alrickwoodcaverns",
+ "name": "Rickwood Caverns State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2070,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 2118,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2070
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T17:46:57+00:00"
+}

@@ -1,17 +1,5 @@
 # REVIEW-57.md
 
-## Agassiz National Wildlife Refuge (`usagassiznationalwildlif`)
-
-**Story** (29 words): Agassiz National Wildlife Refuge is located in northwest Minnesota and covers 249 km2. Established in 1937, it is home to packs of wolves, moose, waterfowl, and many other animals.
-
-**Why it matters** (15 words): The refuge was established primarily for waterfowl production and maintenance in the aspen parkland region.
-
-## Agate Fossil Beds National Monument (`usagatefossilbedsnationa`)
-
-**Story** (35 words): Agate Fossil Beds National Monument is a U.S. National Monument near Harrison, Nebraska, featuring a valley of the Niobrara River. Authorized on June 5, 1965, and established on June 14, 1997, it preserves grass-covered plains.
-
-**Why it matters** (20 words): The site is best known for a large number of well-preserved Miocene fossils found on Carnegie Hill and University Hill.
-
 ## Alligator River National Wildlife Refuge (`usalligatorrivernational`)
 
 **Story** (39 words): The Alligator River National Wildlife Refuge is a 152,000-acre National Wildlife Refuge located in eastern North Carolina along the Atlantic Coast. It was established on March 14, 1984. The refuge attracts visitors worldwide for its red wolf howling programs.
@@ -89,4 +77,16 @@
 **Story** (42 words): Bighorn Canyon National Recreation Area spans 120,296.22 acres, straddling the border between Wyoming and Montana. Established on October 15, 1966, the area features Bighorn Lake, which extends 71 miles through Wyoming and Montana, with 55 miles lying within the national recreation area.
 
 **Why it matters** (31 words): Nearly one-quarter of the Pryor Mountains Wild Horse Range lies within the Bighorn Canyon National Recreation Area. About one third of the park unit is located on the Crow Indian Reservation.
+
+## Bitter Creek National Wildlife Refuge (`usbittercreeknationalwil`)
+
+**Story** (46 words): The Bitter Creek National Wildlife Refuge is located in the foothills of the southwestern San Joaquin Valley in Kern County, California, and was established in 1985. It features steep canyons formed by the San Andreas Fault Rift Zone and provides essential habitat for the California condor.
+
+**Why it matters** (30 words): The refuge is a major location used by California condors for feeding and roosting, and it plays an integral part in condor monitoring, trapping, health examinations, and release management activities.
+
+## Boise National Forest (`usboisenationalforest`)
+
+**Story** (37 words): Boise National Forest covers 2,203,703 acres of the U.S. state of Idaho. Created on July 1, 1908, it is managed by the U.S. Forest Service as five units. The forest features mountain ranges, streams, rivers, and lakes.
+
+**Why it matters** (19 words): Boise National Forest contains 75 percent of the known populations of Sacajawea's bitterroot, a flowering plant endemic to Idaho.
 

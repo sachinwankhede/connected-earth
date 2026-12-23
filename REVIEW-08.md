@@ -1,17 +1,5 @@
 # REVIEW-08.md
 
-## Golden Gate Canyon State Park (`cogoldengatecanyon`)
-
-**Story** (32 words): Golden Gate Canyon State Park is a forest in Colorado established in 1960. It covers 12,119 acres in Gilpin and Jefferson counties northwest of Golden and features 42 miles of hiking trails.
-
-**Why it matters** (35 words): The park shelters wetland and riparian plant communities along Ralston, Nott and Deer creeks. Forested areas contain ponderosa pine, Rocky Mountain juniper, Douglas fir and aspen, alongside wildlife such as mule deer and black bear.
-
-## Lake Pueblo State Park (`colakepueblo`)
-
-**Story** (39 words): Lake Pueblo State Park is a state park located in Pueblo County, Colorado. It includes 60 miles of shoreline and 10,000 acres of land. The land surrounding the reservoir is very diverse and home to many different animal species.
-
-**Why it matters** (28 words): Water from Pueblo helps enhance recreation, fish, and wildlife. It is also notable in that it is home to a rare species of serpent, the blackneck garter snake.
-
 ## Lone Mesa State Park (`colonemesa`)
 
 **Story** (33 words): Lone Mesa State Park is a closed-access forest park in Colorado located 23 miles north of Dolores. It is currently undergoing development and planning and is restricted to hunting, volunteer and educational programs.
@@ -20,15 +8,15 @@
 
 ## Lory State Park (`colory`)
 
-**Story** (30 words): Lory State Park is a forest located west of the city of Fort Collins, Colorado, and west of Horsetooth Reservoir. It features mountain biking, hiking, horseback riding, and rock climbing.
+**Story** (32 words): Lory State Park is a state park located in Colorado, USA, west of the city of Fort Collins. Popular attractions at the park include mountain biking, hiking, horseback riding, and rock climbing.
 
-**Why it matters** (18 words): The park provides a natural habitat for species such as the mule deer, black bear, and abert's squirrel.
+**Why it matters** (18 words): The park contains its own bike park, which features a skills area, dirt jumping, and a pump track.
 
 ## Mueller State Park (`comueller`)
 
-**Story** (28 words): Mueller State Park is a forest located in Colorado, USA, encompassing 5,112 acres of land outside Divide, west of Colorado Springs. The park offers 55 miles of trails.
+**Story** (38 words): Mueller State Park is a Colorado state park encompassing 5,112 acres of land outside Divide, Colorado, west of Colorado Springs, Colorado. The park offers many outdoor activities, including 55 miles of trails. It has 55 miles of trails.
 
-**Why it matters** (19 words): Mueller is a diverse home to a variety of animals including elk, black bear, eagles, hawks, and bighorn sheep.
+**Why it matters** (19 words): Mueller is a diverse home to a variety of animals including elk, black bear, eagles, hawks and bighorn sheep.
 
 ## Navajo State Park (`conavajo`)
 
@@ -62,7 +50,7 @@
 
 ## State Forest State Park (`costateforest`)
 
-**Story** (39 words): State Forest State Park is a forest located in Colorado, United States, established in 1970 in the Medicine Bow Range of the Rocky Mountains. The 70,838-acre park features wildlife including moose, bighorn sheep, black bear, mule deer, and elk.
+**Story** (34 words): State Forest State Park is located in Jackson and Larimer counties in Colorado, USA. Established in 1970 in the Medicine Bow Range, the 70,838-acre park features wildlife such as moose, elk, and bighorn sheep.
 
 **Why it matters** (18 words): North Park is considered the moose viewing capital of Colorado, with over 600 moose to be observed year-round.
 
@@ -86,7 +74,19 @@
 
 ## Air Line State Park Trail (`ctairlinestatepark`)
 
-**Story** (38 words): Air Line State Park Trail is a linear state park and rail trail located in Connecticut. It is divided into sections designated South, North, and the Thompson addition. The trail features the Rapallo Viaduct and the Lyman Viaduct.
+**Story** (45 words): Air Line State Park Trail is a linear state park and rail trail located in Connecticut. The trail includes sections designated South, North, and Thompson, along with an addition in Thompson reaching the Massachusetts state line. Features include the Rapallo Viaduct and the Lyman Viaduct.
 
-**Why it matters** (30 words): The North section of the trail is part of the East Coast Greenway, which will stretch from Florida to Maine. The southern section is recognized as a national recreation trail.
+**Why it matters** (36 words): The United States Department of the Interior recognized the southern section of the Air Line State Park Trail as a national recreation trail in 2002. Additionally, the North section forms part of the East Coast Greenway.
+
+## Beaver Brook State Park (`ctbeaverbrookstate`)
+
+**Story** (42 words): Beaver Brook State Park is an undeveloped public recreation area covering 401 acres in Connecticut. The state park encompasses Bibbins Pond and features Beaver Brook running through the area. It was acquired in the 1950s using funds bequeathed by George Dudley Seymour.
+
+**Why it matters** (27 words): The park provides a habitat for various species such as trout, bobcats, and white-footed mice. It includes Bibbins Pond, which offers fishing and a seasonal boat launch.
+
+## Black Rock State Park (`ctblackrock`)
+
+**Story** (33 words): Black Rock State Park is located in Connecticut, USA, and covers 444 acres. It is known for its large rock face, Black Rock, which offers views of Thomaston, Watertown, and portions of Waterbury.
+
+**Why it matters** (18 words): The park adjoins Mattatuck State Forest in the town of Watertown and is crossed by the Mattatuck Trail.
 

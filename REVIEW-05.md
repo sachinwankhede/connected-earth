@@ -1,11 +1,5 @@
 # REVIEW-05.md
 
-## Patagonia Lake State Park (`azpatagonialake`)
-
-**Story** (40 words): Patagonia Lake State Park is a state park of Arizona, United States, containing Patagonia Lake. The 250-acre lake is habitat for reproducing largemouth bass, black crappie, bluegill, green sunfish, flathead catfish, threadfin shad, redear sunfish, channel catfish, and American bullfrogs.
-
-**Why it matters** (27 words): The 873-acre preserve protects a magnificent example of the rare Fremont cottonwood-Goodding willow riparian forest, with some trees more than 100 feet tall and 130 years old.
-
 ## Picacho Peak State Park (`azpicachopeak`)
 
 **Story** (42 words): Picacho Peak State Park is located in Arizona, USA. Its summit rises to 3,374 feet above mean sea level. The park features an unspoiled Sonoran Desert setting and is celebrated for wildflowers that appear mid-February to early April following good winter rain.
@@ -32,9 +26,9 @@
 
 ## San Rafael Ranch Natural Area (`azsanrafaelranch`)
 
-**Story** (30 words): San Rafael Ranch Natural Area is located in Arizona, USA. Species recorded here include the Mourning Dove, Savannah Sparrow, Western harvest mouse, American Kestrel, Raccoon, Red-tailed Hawk, Bobcat, and Coyote.
+**Story** (43 words): San Rafael Ranch Natural Area is located in Arizona, USA. Species found in the area include Sun spurge, Candelabrum cactus, Clustered field sedge, Sacred datura, Watercress, Silverleaf nightshade, Mourning Dove, Savannah Sparrow, Western harvest mouse, American Kestrel, Raccoon, Red-tailed Hawk, Bobcat, and Coyote.
 
-**Why it matters** (26 words): The area supports various species whose interactions are recorded, such as the Red-tailed Hawk preying on the Mourning Dove, Western harvest mouse, American Kestrel, and Raccoon.
+**Why it matters** (28 words): The location supports various species such as the Mourning Dove, Savannah Sparrow, Western harvest mouse, American Kestrel, Raccoon, Red-tailed Hawk, Bobcat, and Coyote that interact within the ecosystem.
 
 ## Slide Rock State Park (`azsliderock`)
 
@@ -74,9 +68,9 @@
 
 ## Yuma Quartermaster Depot State Historic Park (`azyumaquartermaste`)
 
-**Story** (42 words): Yuma Quartermaster Depot State Historic Park is an Arizona state park in the city of Yuma, Arizona, US. The park includes five buildings left over from the quartermaster depot days. The Yuma Quartermaster Depot was an important quartermaster depot during the 1870s.
+**Story** (37 words): Yuma Quartermaster Depot State Historic Park is an Arizona state park in the city of Yuma, Arizona, US. The depot was established by the U.S. Army in 1864 to store and distribute supplies to frontier army posts.
 
-**Why it matters** (29 words): Goods were shipped up the Colorado River from the Gulf of California and stored at Yuma for distribution to the desert frontier forts in the Southwestern United States territories.
+**Why it matters** (31 words): The site was an important quartermaster depot during the 1870s, where goods were shipped up the Colorado River for distribution to the desert frontier forts in the Southwestern United States territories.
 
 ## Ahjumawi Lava Springs State Park (`caahjumawilavaspri`)
 
@@ -89,4 +83,10 @@
 **Story** (33 words): Anza-Borrego Desert State Park is located within the Colorado Desert of Southern California, United States. Created in 1932, it is the largest state park in California and features badlands, springs, and seasonal wildflowers.
 
 **Why it matters** (24 words): The park is an anchor in the Mojave and Colorado Deserts Biosphere Reserve and provides a protected habitat for the endangered peninsula bighorn sheep.
+
+## Big Basin Redwoods State Park (`cabigbasinredwoods`)
+
+**Story** (39 words): Big Basin Redwoods State Park is located in California, USA, in Santa Cruz County. Established in 1902, it is California's oldest state park. It is home to the largest continuous stand of ancient coast redwoods south of San Francisco.
+
+**Why it matters** (21 words): The park is part of the Northern California coastal forests ecoregion and contains old-growth forest recognized by the Old-Growth Forest Network.
 

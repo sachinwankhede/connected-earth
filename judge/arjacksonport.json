@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Jacksonport State Park is a 164.7-acre Arkansas state park in Jackson County, Arkansas in the United States. It contains the 1872 Jacksonport courthouse and sits at the confluence of the White River and Black River. The area became a state park on June 5, 1965.",
+ "matters": "The park contains the 1872 Jacksonport courthouse which served as the home of county government from 1872-1892. Jacksonport also served as an important steamboat stop and trading center at the confluence of the White River and Black River.",
+ "id": "arjacksonport",
+ "name": "Jacksonport State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2069,
+  "candidatesTokenCount": 38,
+  "totalTokenCount": 2107,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2069
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T17:50:30+00:00"
+}

@@ -1,17 +1,5 @@
 # REVIEW-68.md
 
-## White River National Forest (`uswhiterivernationalfore`)
-
-**Story** (39 words): White River National Forest is a National Forest in northwest Colorado. It contains 2,285,970 acres and is named after the White River that passes through its northern section. It is the most visited National Forest in the United States.
-
-**Why it matters** (27 words): The forest provides significant habitat for deer, elk, mountain sheep, mountain goat, bear, mountain lion, bobcat, lynx, moose, raptors, waterfowl, trout and many other species of wildlife.
-
-## Wichita Mountains Wildlife Refuge (`uswichitamountainswildli`)
-
-**Story** (47 words): Wichita Mountains Wildlife Refuge is located in southwestern Oklahoma near Lawton. Measuring about 59,020 acres, it has protected unique wildlife habitats since 1901 and is the oldest managed wildlife facility in the United States Fish and Wildlife Service system. The refuge hosts a great diversity of species.
-
-**Why it matters** (23 words): The refuge was important in saving the American buffalo from extinction. It is also one of the remaining homes of the black-capped vireo.
-
 ## Willamette National Forest (`uswillamettenationalfore`)
 
 **Story** (55 words): The Willamette National Forest is located in the central portion of the Cascade Range of the U.S. state of Oregon. It comprises 1,678,031 acres and features seven major mountain peaks and old-growth forests. The forest is home to over 300 species of fish and wildlife, including the northern spotted owl, bald eagle, and black bear.
@@ -89,4 +77,16 @@
 **Story** (46 words): Gunlock State Park is a state park of Utah, United States, adjoining the 266-acre Gunlock Reservoir that impounds the Santa Clara River. The park is located approximately 15 miles northwest of St George. The reservoir dam was constructed in 1970 for irrigation water and flood control.
 
 **Why it matters** (24 words): The park and reservoir are named after the nearby community of Gunlock. The town was named after William Gunlock Will Hamblin, its first settler.
+
+## Huntington State Park (`uthuntington`)
+
+**Story** (27 words): Huntington State Park is a state park of Utah, United States, featuring a warm-water reservoir completed in 1966. The park is located near the town of Huntington.
+
+**Why it matters** (17 words): The warm-water reservoir supports largemouth bass, bluegill, and many migratory birds, specifically waterfowl sighted in this area.
+
+## Hyrum State Park (`uthyrum`)
+
+**Story** (32 words): Hyrum State Park is a state park and reservoir in the northeastern part of Utah, United States. It consists of 265 acres surrounding a 450-acre reservoir and was named for Hyrum Smith.
+
+**Why it matters** (15 words): Fish in the reservoir include yellow perch, channel catfish, rainbow trout, largemouth bass, and bluegill.
 

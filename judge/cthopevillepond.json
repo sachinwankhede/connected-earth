@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Hopeville Pond State Park is located in Griswold, Connecticut, on Hopeville Pond, which is an impoundment of the Pachaug River. A portion of the 554-acre state park occupies the site of the lost village of Hopeville. The Civilian Conservation Corps developed the state park in the 1930s.",
+ "matters": "The park manager's house is the Avery House, dating to around 1770 and listed on the National Register of Historic Places. The Mohegan people historically constructed stone weirs to harvest fish from the Pachaug River.",
+ "id": "cthopevillepond",
+ "name": "Hopeville Pond State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2395,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2441,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2395
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T18:00:00+00:00"
+}

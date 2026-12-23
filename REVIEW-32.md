@@ -1,17 +1,5 @@
 # REVIEW-32.md
 
-## Mille Lacs Kathio State Park (`mnmillelacskathio`)
-
-**Story** (30 words): Mille Lacs Kathio State Park is a Minnesota state park on Mille Lacs Lake. The park preserves habitation sites and mound groups that document Dakota Indian culture and Ojibwe-Dakota relationships.
-
-**Why it matters** (18 words): The park contains 19 identified archaeological sites, making it one of the most significant archaeological collections in Minnesota.
-
-## Savanna Portage State Park (`mnsavannaportage`)
-
-**Story** (38 words): Savanna Portage State Park is located in Minnesota, USA, and was established in 1961. The park spans 14,000 acres or 15,818 acres and preserves the historic Savanna Portage trail. It features peat bogs, marshes, lakes, and rolling hills.
-
-**Why it matters** (36 words): The park preserves a historic 6-mile canoe portage used for centuries by Native Americans, explorers, and fur traders to connect the Mississippi River and Lake Superior watersheds. Its wetlands and forests shelter land animals and birds.
-
 ## Scenic State Park (`mnscenic`)
 
 **Story** (41 words): Scenic State Park is a Minnesota state park near Bigfork in Itasca County. Established in 1921, it encompasses 3,936 acres of virgin pine forests that surround Sandwick Lake and Coon Lake. The Ojibwe tribe had previously used the area for hunting.
@@ -89,4 +77,16 @@
 **Story** (34 words): Crowder State Park is a public recreation area of 1,912 acres located in Missouri, USA, near Trenton in Grundy County. It surrounds 18-acre Crowder Lake and is named after Maj. General Enoch H. Crowder.
 
 **Why it matters** (29 words): The area is administered by the Division of State Parks of the Missouri Department of Natural Resources as part of a system managing parks and historic sites across Missouri.
+
+## Cuivre River State Park (`mocuivreriver`)
+
+**Story** (52 words): Cuivre River State Park covers more than 6,400 acres northeast of the city of Troy in the Lincoln Hills region of northeastern Missouri, United States. Its rugged landscapes range from native grasslands and savannas to limestone bluffs overlooking forested hills. The park began as a federal recreation demonstration area in the 1930s.
+
+**Why it matters** (32 words): It encompasses the Lincoln Hills Natural Area and two designated wild areas named Big Sugar Creek and Northwoods. The park offers an extensive system of hiking trails plus swimming and camping facilities.
+
+## Current River State Park (`mocurrentriver`)
+
+**Story** (38 words): Current River State Park is a public recreation area occupying 839 acres along the Current River in Shannon County, Missouri. The park consists of land and buildings originally developed as the Alton Club in the 1930s and 1940s.
+
+**Why it matters** (18 words): Rustic buildings associated with the Alton Club were added to the National Register of Historic Places in 2005.
 

@@ -1,14 +1,14 @@
 {
- "story": "San Rafael Ranch Natural Area is located in Arizona, USA. Species recorded here include the Mourning Dove, Savannah Sparrow, Western harvest mouse, American Kestrel, Raccoon, Red-tailed Hawk, Bobcat, and Coyote.",
- "matters": "The area supports various species whose interactions are recorded, such as the Red-tailed Hawk preying on the Mourning Dove, Western harvest mouse, American Kestrel, and Raccoon.",
+ "story": "San Rafael Ranch Natural Area is located in Arizona, USA. Species found in the area include Sun spurge, Candelabrum cactus, Clustered field sedge, Sacred datura, Watercress, Silverleaf nightshade, Mourning Dove, Savannah Sparrow, Western harvest mouse, American Kestrel, Raccoon, Red-tailed Hawk, Bobcat, and Coyote.",
+ "matters": "The location supports various species such as the Mourning Dove, Savannah Sparrow, Western harvest mouse, American Kestrel, Raccoon, Red-tailed Hawk, Bobcat, and Coyote that interact within the ecosystem.",
  "id": "azsanrafaelranch",
  "name": "San Rafael Ranch Natural Area",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 2245,
-  "candidatesTokenCount": 99,
-  "totalTokenCount": 2344,
+  "candidatesTokenCount": 135,
+  "totalTokenCount": 2380,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -17,5 +17,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T12:24:01+00:00"
+ "at": "2026-12-23T17:41:05+00:00"
 }

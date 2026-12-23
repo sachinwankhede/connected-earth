@@ -1,256 +1,66 @@
 # Flagged by the judge
 
-1140 passed, 164 flagged. Read only these; the judge flags or passes and never edits.
-
-## Chilkat State Park (`akchilkat`)
-
-Problems: spot check (Claude, 14 Nov): "Established in 1970 and enacted in 1975" is Kachemak Bay State Park's history, which the Chilkat research text also carries; wrong for Chilkat
-
-Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Chilkat State Park is a 9,837-acre Alaska state park on a peninsula south of the town of Haines between the Chilkat and Chilkoot inlets. Established in 1970 and enacted in 1975, the remote park features forest trails, beaches, and views of Rainbow Glacier and Davidson Glacier.
-
-Why: The park provides a habitat and viewing opportunities for a variety of wildlife, including black and brown bears, mountain goats, moose, humpback and orca whales, harbor seals, and bald eagles.
-
-## Rickwood Caverns State Park (`alrickwoodcaverns`)
-
-Problems: The text states the fossils are "300 million year old" while the source text says "300 million year old fossils" but the caverns themselves are estimated to be "260 million years old".
-
-Judge: The text contains a factual inconsistency regarding the age of the fossils versus the age of the caverns as provided in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Rickwood Caverns State Park is a public recreation area and natural history preserve located in Alabama, USA, north of Warrior. The 380-acre state park features caverns with illuminated limestone formations estimated to be 260 million years old, blind cave fish, and an underground pool.
-
-Why: The park surrounds caverns containing active living formations, spring-fed pools, and visible fossils in the soft limestone walls.
-
-## Shell Mound Park (`alshellmound`)
-
-Problems: ['spot check (Claude, 14 Nov): species names are glued slugs from the research text ("americanbeaver"); the story is also thin']
-
-Judge: spot check (Claude, 14 Nov): species names are glued slugs from the research text ("americanbeaver"); the story is also thin (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Shell Mound Park is a forest located in Alabama, USA. Animals such as the raccoon, coyote, and americanbeaver live there.
-
-Why: The park provides a habitat for various species recorded in GBIF, including the americanbeaver and coyote.
+1153 passed, 145 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
-Problems: The name of the park is referred to as 'De Gray State Park' instead of the correct 'DeGray Lake Resort State Park'.
+Problems: The name 'De Gray State Park' is incorrect; the source text identifies it as 'DeGray Lake Resort State Park'.
 
-Judge: The name of the park is incomplete and inconsistent with the official name provided in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The name of the park is missing the word 'Lake Resort' and is inconsistent with the official name provided in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: De Gray State Park is situated in the Ouachita Mountains in Arkansas, in the United States. The 984-acre state park was created in 1974 and features DeGray Lake.
+Story: De Gray State Park is an Arkansas state park covering 984 acres in Clark and Hot Spring counties, United States. Situated in the Ouachita Mountains, the park features the 13,800-acre DeGray Lake. The park was created in 1974.
 
-Why: The park features the 13,800-acre DeGray Lake, situated in Clark and Hot Spring counties.
-
-## Devil's Den State Park (`ardevilsden`)
-
-Problems: The claim that the park protects the largest sandstone crevice area in the country is not supported by the provided source text.
-
-Judge: The source text states the park protects the largest sandstone crevice area in the United States, but the provided text claims it is the largest in the country, which is a redundant but potentially inaccurate generalization if interpreted as a global claim, and the source text does not explicitly confirm this status as a fact. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Devil's Den State Park covers 2,200 acres in the United States, located in the Lee Creek Valley of the Boston Mountains in Arkansas. It protects the largest sandstone crevice area in the country, featuring caves, bluffs, and a CCC-built lake.
-
-Why: The park provides habitats for a variety of plant and animal life while connecting to the neighboring Ozark National Forest through its extensive trail system.
-
-## Jacksonport State Park (`arjacksonport`)
-
-Problems: The text mentions a 'swimming beach along the White River' while the source text states the town was at the confluence of the 'White River and Black River' but does not explicitly confirm the beach is on the White River specifically.
-
-Judge: The text makes a geographical claim about the location of the swimming beach that is not explicitly supported by the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Jacksonport State Park is a 164.7-acre Arkansas state park in Jackson County, Arkansas in the United States. It contains the 1872 Jacksonport courthouse and offers 20 campsites, a playground, a pavilion, a swimming beach along the White River and the Tunstall Riverwalk Trail.
-
-Why: The park preserves historical sites including the 1872 Jacksonport courthouse which served as the home of county government from 1872-1892, and features connections to the American Civil War.
+Why: The United States Army Corps of Engineers began constructing DeGray Dam on the Caddo River in 1963, and support for a state park began growing shortly after.
 
 ## Millwood State Park (`armillwood`)
 
-Problems: The text claims the site was chosen because of the Little Red River basin, but the source text states the lake was built on the Little River and mentions the Little River basin.
+Problems: The site was chosen because of the important role the various lakes in the Little Red River basin play in controlling flooding on the Red River below Lake Texoma.
 
-Judge: The text contains a factual error regarding the geographical basin associated with the park's location compared to the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The source text states the lake is on the Little River, not the Little Red River, and the explanation provided in the source text for the site's selection is factually incorrect regarding the river basin. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Millwood State Park is a public recreation area located in Arkansas, USA. It is known for fishing and wildlife habitats along Millwood Lake. The park was established on April 1, 1976.
+Story: Millwood State Park is located in Arkansas, USA. It is a public recreation area known for its fishing and wildlife habitats. The site became a state park on April 1, 1976.
 
-Why: The site was chosen because of the important role the lakes in the Little Red River basin play in controlling flooding on the Red River.
-
-## Toltec Mounds Archeological State Park (`artoltecmoundsarch`)
-
-Problems: The name 'Toltec Mounds Archeological State Park' is outdated as the site was officially renamed to 'Plum Bayou Mounds Archeological State Park' in November 2022.
-
-Judge: The text uses an obsolete name for the park, which is misleading given the official renaming documented in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Toltec Mounds Archeological State Park is an archaeological site located in Arkansas, USA. It protects an 18-mound complex with the tallest surviving prehistoric mounds in Arkansas, situated on the banks of Mound Lake.
-
-Why: The site is designated as a National Historic Landmark and was occupied from the 7th to the 11th century by indigenous ancestors of regional Native Americans.
+Why: The site was chosen because of the important role the various lakes in the Little Red River basin play in controlling flooding on the Red River below Lake Texoma.
 
 ## Village Creek State Park (`arvillagecreek`)
 
-Problems: ['spot check (Claude, 14 Nov): species names are glued or cut slugs from the research text ("cardinalflower", "tuftedtitmouse", "northerncardin")']
+Problems: The text states 'The park can refer to either of two state parks in the United States' which is confusing and contradicts the specific focus on the Arkansas location.
 
-Judge: spot check (Claude, 14 Nov): species names are glued or cut slugs from the research text ("cardinalflower", "tuftedtitmouse", "northerncardin") (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The story text includes ambiguous information about the park's identity that is not helpful for a children's atlas and contradicts the specific research file provided. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Village Creek State Park includes lakes and wetlands in Arkansas, USA. It is one of two state parks in the United States with this name.
+Story: Village Creek State Park is located in the United States, specifically in Arkansas. The park can refer to either of two state parks in the United States.
 
-Why: The park provides a habitat for various species including the cardinalflower, tuftedtitmouse, and northerncardin.
+Why: The park includes species occurrence records and records of feeding links from Global Biotic Interactions.
 
 ## Homolovi Ruins State Park (`azhomoloviruins`)
 
-Problems: The text refers to the park as 'Homolovi Ruins State Park', but the source states the name was changed to 'Homolovi State Park' in 2011.
+Problems: The name 'Homolovi Ruins State Park' is outdated.
 
-Judge: The name used in the text is outdated according to the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The source text explicitly states that the park was renamed 'Homolovi State Park' in 2011 because the Hopi tribe considers the sites spiritually alive and requested the removal of the word 'Ruins'. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Homolovi Ruins State Park is located in Arizona, United States, preserving over 300 Ancestral Puebloan archaeological sites. The park is situated on a floodplain of the Little Colorado River and features seven separate pueblo ruins built between approximately 1260 and 1400.
+Story: Homolovi Ruins State Park is a state park of Arizona, United States, located just over a mile north of Winslow, Arizona. The park preserves over 300 Ancestral Puebloan archaeological sites, including seven separate pueblo ruins built between approximately 1260 and 1400.
 
-Why: This fertile area preserves ancestral Hopi villages that are considered spiritually alive. The park also provides habitat for a bird checklist of over 100 species, including hawks and golden eagles.
-
-## San Rafael Ranch Natural Area (`azsanrafaelranch`)
-
-Problems: The text claims the Red-tailed Hawk preys on the American Kestrel and Raccoon, which is technically supported by the data, but the phrasing is unsuited to children.
-
-Judge: While the feeding links are supported by the source, describing a Red-tailed Hawk preying on a Raccoon is too graphic for a children-friendly nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: San Rafael Ranch Natural Area is located in Arizona, USA. Species recorded here include the Mourning Dove, Savannah Sparrow, Western harvest mouse, American Kestrel, Raccoon, Red-tailed Hawk, Bobcat, and Coyote.
-
-Why: The area supports various species whose interactions are recorded, such as the Red-tailed Hawk preying on the Mourning Dove, Western harvest mouse, American Kestrel, and Raccoon.
+Why: The park is on a floodplain of the Little Colorado River where ancestral Hopi people once grew crops like cotton, corn, beans, and squash. Today, the park preserves these important ancestral Hopi villages and features historical exhibits and wildlife.
 
 ## Yuma Quartermaster Depot State Historic Park (`azyumaquartermaste`)
 
-Problems: The text refers to the site as Yuma Quartermaster Depot State Historic Park, but the source states it was renamed to Colorado River State Historic Park in 2017.
+Problems: The texts refer to the site as 'Yuma Quartermaster Depot State Historic Park' as if it is the current name, but the source text states it was renamed to 'Colorado River State Historic Park' in 2017.
 
-Judge: The name used in the text is outdated according to the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The texts use an outdated name for the park, which is confusing and inaccurate according to the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Yuma Quartermaster Depot State Historic Park is an Arizona state park in the city of Yuma, Arizona, US. The park includes five buildings left over from the quartermaster depot days. The Yuma Quartermaster Depot was an important quartermaster depot during the 1870s.
+Story: Yuma Quartermaster Depot State Historic Park is an Arizona state park in the city of Yuma, Arizona, US. The depot was established by the U.S. Army in 1864 to store and distribute supplies to frontier army posts.
 
-Why: Goods were shipped up the Colorado River from the Gulf of California and stored at Yuma for distribution to the desert frontier forts in the Southwestern United States territories.
-
-## Pacheco State Park (`capacheco`)
-
-Problems: Pacheco State Park is a forest
-
-Judge: The source text identifies the park as a California State Park located in the Diablo Range, but it does not classify the park itself as a forest. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Pacheco State Park is a forest located in California, USA, containing 6,890 acres in the Diablo Range. It is known for its vistas of the Central Valley and the Santa Clara Valley, and features impressive displays of colorful wildflowers in spring.
-
-Why: Wildlife in the park includes tule elk, deer, bobcat, coyote, fox, golden eagles, and several varieties of hawks. Park land is also used for cattle grazing during the winter and spring.
-
-## Red Rock Canyon State Park (`caredrockcanyon`)
-
-Problems: Red Rock Canyon State Park is a forest
-
-Judge: The source text identifies the park as a forest, but Red Rock Canyon State Park in California is a desert park, making the description factually misleading for a nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Red Rock Canyon State Park is a forest located in California, USA, specifically in Kern County, California. It shelters species such as the oneseedjuniper and elk.
-
-Why: The park provides a habitat for recorded species within the USA and belongs to a wider region with various canyons and parks.
-
-## Chesapeake Bay (`chesapeake`)
-
-Problems: The text claims the bay is a nursery for "sharks" without specifying that these are specific species, and the source text notes that while some sharks visit, the bay is primarily a nursery for juvenile menhaden.
-
-Judge: The claim about the bay being a nursery for sharks is misleading as it implies a general nursery function for sharks, whereas the source text highlights the bay specifically as a nursery for juvenile menhaden and only mentions that some shark species visit or are residents. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: The Chesapeake Bay is the largest estuary in the United States, located in the Mid-Atlantic region. It is approximately 200 miles long and is home to over 300 species of fish, as well as numerous shellfish and crab species like the blue crab and Atlantic menhaden.
-
-Why: The Chesapeake Bay is a very important feature for the ecology and economy of Maryland and Virginia, and it serves as a popular nursery for juvenile menhaden and sharks along the east coast.
-
-## Golden Gate Canyon State Park (`cogoldengatecanyon`)
-
-Problems: spot check (Claude, 1 Dec): the story calls a state park "a forest" (the place's Kind label leaked into the sentence); the judge flagged the same wording on capacheco and caredrockcanyon
-
-Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Golden Gate Canyon State Park is a forest in Colorado established in 1960. It covers 12,119 acres in Gilpin and Jefferson counties northwest of Golden and features 42 miles of hiking trails.
-
-Why: The park shelters wetland and riparian plant communities along Ralston, Nott and Deer creeks. Forested areas contain ponderosa pine, Rocky Mountain juniper, Douglas fir and aspen, alongside wildlife such as mule deer and black bear.
-
-## Lory State Park (`colory`)
-
-Problems: spot check (Claude, 1 Dec): the story calls a state park "a forest" (the place's Kind label leaked into the sentence); the judge flagged the same wording on capacheco and caredrockcanyon
-
-Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Lory State Park is a forest located west of the city of Fort Collins, Colorado, and west of Horsetooth Reservoir. It features mountain biking, hiking, horseback riding, and rock climbing.
-
-Why: The park provides a natural habitat for species such as the mule deer, black bear, and abert's squirrel.
+Why: The site was an important quartermaster depot during the 1870s, where goods were shipped up the Colorado River for distribution to the desert frontier forts in the Southwestern United States territories.
 
 ## Mueller State Park (`comueller`)
 
-Problems: spot check (Claude, 1 Dec): the story calls a state park "a forest" (the place's Kind label leaked into the sentence); the judge flagged the same wording on capacheco and caredrockcanyon
+Problems: The text repeats 'It has 55 miles of trails' immediately after stating 'The park offers many outdoor activities, including 55 miles of trails'.
 
-Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The text contains redundant information that makes it poorly written for a children's atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Mueller State Park is a forest located in Colorado, USA, encompassing 5,112 acres of land outside Divide, west of Colorado Springs. The park offers 55 miles of trails.
+Story: Mueller State Park is a Colorado state park encompassing 5,112 acres of land outside Divide, Colorado, west of Colorado Springs, Colorado. The park offers many outdoor activities, including 55 miles of trails. It has 55 miles of trails.
 
-Why: Mueller is a diverse home to a variety of animals including elk, black bear, eagles, hawks, and bighorn sheep.
-
-## State Forest State Park (`costateforest`)
-
-Problems: spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest)
-
-Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: State Forest State Park is a forest located in Colorado, United States, established in 1970 in the Medicine Bow Range of the Rocky Mountains. The 70,838-acre park features wildlife including moose, bighorn sheep, black bear, mule deer, and elk.
-
-Why: North Park is considered the moose viewing capital of Colorado, with over 600 moose to be observed year-round.
-
-## Air Line State Park Trail (`ctairlinestatepark`)
-
-Problems: The southern section is recognized as a national recreation trail.
-
-Judge: The source text states that the United States Department of the Interior recognized the southern section of the trail as a national recreation trail in 2002, but the text implies it is currently recognized as such without mentioning the specific designation date or context, and the claim is slightly inaccurate as the source specifies the southern section was recognized in 2002. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Air Line State Park Trail is a linear state park and rail trail located in Connecticut. It is divided into sections designated South, North, and the Thompson addition. The trail features the Rapallo Viaduct and the Lyman Viaduct.
-
-Why: The North section of the trail is part of the East Coast Greenway, which will stretch from Florida to Maine. The southern section is recognized as a national recreation trail.
-
-## Black Rock State Park (`ctblackrock`)
-
-Problems: spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest)
-
-Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Black Rock State Park is a forest covering 444 acres in the town of Watertown, Connecticut, originating in 1926. It is known for its large rock face called Black Rock, which offers views of Thomaston, Watertown, and portions of Waterbury.
-
-Why: The park adjoins Mattatuck State Forest and is crossed by the Mattatuck Trail, offering scenic views of the Naugatuck Valley.
-
-## Burr Pond State Park (`ctburrpond`)
-
-Problems: spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest)
-
-Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Burr Pond State Park is a forest and public recreation area covering 438 acres in the town of Torrington, Connecticut. It surrounds Burr Pond, an 85-acre man-made body of water created in 1851.
-
-Why: The park is adjacent to Paugnut State Forest. A trail across Paugnut State Forest connects the park with Sunnybrook State Park.
-
-## Haystack Mountain State Park (`cthaystackmountain`)
-
-Problems: spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest)
-
-Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Haystack Mountain State Park is a forest located in Connecticut, USA, featuring a stone observation tower built in 1929 at the summit of 1,680-foot Haystack Mountain. The park is a public recreation area in Norfolk, Connecticut, offering hiking, picnicking, and cross-country skiing.
-
-Why: The park provides views of three states and Long Island Sound from its observation tower. The land and tower were donated by Ellen Battell Stoeckel.
-
-## Hopeville Pond State Park (`cthopevillepond`)
-
-Problems: spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest)
-
-Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Hopeville Pond State Park is located in Connecticut, USA, on Hopeville Pond in Griswold. A portion of the state park occupies the site of the lost village of Hopeville. The park features a forest and offers trails for hiking and biking, plus camping, fishing, swimming, and boating.
-
-Why: The park includes Hopeville Pond, an impoundment of the Pachaug River. The Mohegan people historically constructed stone weirs to harvest fish from the river.
-
-## Hurd State Park (`cthurd`)
-
-Problems: spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest)
-
-Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Hurd State Park is a forest located on the east bank of the Connecticut River in the town of East Hampton, Connecticut. Named for the Hurd family who arrived in 1710, the state purchased the first 150 acres in 1914. It is a public recreation area offering hiking, picnicking, and mountain biking.
-
-Why: The park lies adjacent to George Dudley Seymour State Park and is one of four Connecticut state parks that offer primitive camping for boaters on the Connecticut River.
+Why: Mueller is a diverse home to a variety of animals including elk, black bear, eagles, hawks and bighorn sheep.
 
 ## Kettletown State Park (`ctkettletown`)
 

@@ -1,17 +1,5 @@
 # REVIEW-23.md
 
-## Green River Lake State Park (`kygreenriverlake`)
-
-**Story** (29 words): Green River Lake State Park is located in Taylor County, Kentucky, four miles south of Campbellsville. Opened in 1969, the park encompasses 1,331 acres and features Green River Lake.
-
-**Why it matters** (23 words): The park provides a public recreation area with a major lake feature that is populated with bass, bluegill, catfish, crappie, walleye, and muskie.
-
-## Jenny Wiley State Resort Park (`kyjennywileystater`)
-
-**Story** (39 words): Jenny Wiley State Resort Park covers 2,871 acres in Kentucky, USA, featuring Dewey Lake as its centerpiece. Founded on January 1, 1954, it was named for pioneer woman Virginia Jenny Wiley. The area lies in a moist Appalachian environment.
-
-**Why it matters** (21 words): The park preserves a moist Appalachian environment that includes Dewey Lake and a trail marking the path Wiley took to escape.
-
 ## John James Audubon State Park (`kyjohnjamesaudubon`)
 
 **Story** (36 words): John James Audubon State Park is located in Henderson, Kentucky, just south of the Ohio River. Spanning approximately 700 acres, it consists primarily of hilly forests with old-growth trees and a museum displaying original Audubon art.
@@ -89,4 +77,16 @@
 **Story** (20 words): C. Bickham Dickson Park is located in Louisiana, USA. Species recorded near the location include the bobcat, raccoon, and whitetaileddee.
 
 **Why it matters** (18 words): The area supports species occurrence records and biotic interactions tracked within about 1.5 km of the park location.
+
+## Chemin-A-Haut State Park (`lacheminahaut`)
+
+**Story** (39 words): Chemin-A-Haut State Park is a 503-acre site located in northern Morehouse Parish, Louisiana. Much of the park is on a high bluff overlooking winding Bayou Bartholomew. Chemin-A-Haut was one of the earliest additions to the Louisiana State Park system.
+
+**Why it matters** (33 words): Bayou Bartholomew contains over 115 fish species, one of the highest counts of any stream in North America. The Nature Conservancy in Louisiana acquired the 247-acre DeBlieux tract to add to the park.
+
+## Chicot State Park (`lachicotstateparkd`)
+
+**Story** (44 words): Chicot State Park is located near Ville Platte in South Central Louisiana. Added to the Louisiana State Park system in 1939, this wildlife reserve features rolling hills surrounding Lake Chicot. It is home to wild animals such as whitetail deer, raccoons, coyotes, and bobcats.
+
+**Why it matters** (24 words): The park includes the Louisiana State Arboretum State Preservation Area and its waters provide a habitat for largemouth bass, crappie, bluegill, and red-ear sunfish.
 

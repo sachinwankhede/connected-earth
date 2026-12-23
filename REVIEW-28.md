@@ -1,17 +1,5 @@
 # REVIEW-28.md
 
-## Youghiogheny Wild River Nea (`mdyoughioghenywild`)
-
-**Story** (25 words): Youghiogheny Wild River Nea is located in Maryland, USA. It is a place where species such as the black bear and timber rattlesnake are recorded.
-
-**Why it matters** (19 words): It supports a local wildlife and plant community including white-tailed deer, monarch butterflies, and song sparrows within the region.
-
-## Allagash Wilderness Waterway State Park (`meallagashwilderne`)
-
-**Story** (40 words): The Allagash Wilderness Waterway is a 92.5-mile-long protected area extending from Aroostook County, Maine into Piscataquis County, Maine. It is a ribbon of lakes, ponds, rivers, and streams of the Maine North Woods that includes much of the Allagash River.
-
-**Why it matters** (29 words): The waterway was traveled by the Wolastoqiyik first nation and was a source of furs as trade with European fish-drying outports became important through the 16th and 17th centuries.
-
 ## Androscoggin Riverlands State Park (`meandroscogginrive`)
 
 **Story** (24 words): Androscoggin Riverlands State Park is located in Maine, USA. It is a state park where species such as the eastern chipmunks and raccoons live.
@@ -89,4 +77,16 @@
 **Story** (32 words): Peaks-Kenny State Park is a seasonal public recreation area in Maine, USA, covering 813 acres on the south shore of Sebec Lake. The land was donated in 1964 by Francis J. Peaks.
 
 **Why it matters** (24 words): The state park grounds include a white sand beach at South Cove, 56 campsites, a picnic area, hiking trails, and canoe and kayak rentals.
+
+## Rangeley Lake State Park (`merangeleylake`)
+
+**Story** (35 words): Rangeley Lake State Park is located in Maine, USA, occupying 870 acres on the southern shore of Rangeley Lake in Franklin County. Created in 1960, the park features a campground, swimming beach, and hiking trails.
+
+**Why it matters** (22 words): The park's lake houses landlocked salmon and brook trout. The park is managed by the Maine Department of Agriculture, Conservation and Forestry.
+
+## Range Ponds State Park (`merangeponds`)
+
+**Story** (50 words): Range Ponds State Park is a public recreation area wrapping around the eastern end of Lower Range Pond in the town of Poland in Androscoggin County, Maine. Created in 1965 after the State Park and Recreation Commission acquired over 500 acres of land, it features mature pine and hardwood forests.
+
+**Why it matters** (33 words): The three Range Ponds are connected by narrow necks and flow into Range Brook, eventually reaching the Little Androscoggin River. The ponds support native populations of chain pickerel, white perch, and smallmouth bass.
 

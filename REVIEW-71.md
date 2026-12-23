@@ -1,17 +1,5 @@
 # REVIEW-71.md
 
-## Westmoreland State Park (`vawestmoreland`)
-
-**Story** (41 words): Westmoreland State Park covers 1,321 acres in Westmoreland County, Virginia, along the Potomac River. Opened in June 1936, the park features the Horsehead Cliffs with embedded fossil remains of porpoises, whales, and sharks from as long as 15 million years ago.
-
-**Why it matters** (32 words): The park is listed on the National Register of Historic Places as a national historic district and is close to historical sites featuring earlier eras, including George Washington's birthplace and Stratford Hall.
-
-## York River State Park (`vayorkriver`)
-
-**Story** (37 words): York River State Park is located near the unincorporated town of Croaker in James City County, Virginia on the south bank of the York River. It opened in 1980 and contains the historical Croaker Landing archaeological site.
-
-**Why it matters** (22 words): The site contains evidence of Native American habitation throughout the Woodland period and is listed in the National Register of Historic Places.
-
 ## Allis State Park (`vtallis`)
 
 **Story** (36 words): Allis State Park is located in Brookfield, Vermont, and was established in 1928. Covering 625 acres of uplands, the park is built on land willed from Bear Mountain Farm and features the summit of Bear Hill.
@@ -89,4 +77,16 @@
 **Story** (53 words): Lowell Lake State Park is a day use state park on 102-acre Lowell Lake in Londonderry, Vermont, United States. Activities include non-motorized boating, shoreline fishing, and picnic facilities. The Lowell Lake Trail is a loop approximately 3.5 miles in length, which encircles the lake and features a Revolutionary War-era cemetery along the way.
 
 **Why it matters** (23 words): The park provides a natural habitat and ecosystem where species such as the North American beaver, moose, coyote, and eastern white pine interact.
+
+## Molly's Falls Pond State Park (`vtmollysfallspond`)
+
+**Story** (37 words): Molly's Falls Pond State Park is a state park in Cabot and Marshfield, Vermont. It covers 1,064 acres and surrounds Molly's Falls Pond, a reservoir also known as Marshfield Reservoir that was created in the late 1920s.
+
+**Why it matters** (25 words): The property was bought from the Vermont Land Trust with funds from the federal Forest Legacy Program to allow the State to acquire the land.
+
+## Mt. Philo State Park (`vtmtphilo`)
+
+**Story** (31 words): Mount Philo State Park is a state park located in Charlotte, Vermont. The 237-acre park protects the area around Mount Philo and was established in 1924 as Vermont's first state park.
+
+**Why it matters** (18 words): From September to November, Mount Philo is an excellent viewpoint for migrating raptors, including falcons, accipiters, and buteos.
 

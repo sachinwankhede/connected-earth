@@ -1,17 +1,5 @@
 # REVIEW-52.md
 
-## Queens Forth Historic Site (`riqueensforth`)
-
-**Story** (22 words): Queens Forth Historic Site is located in Rhode Island, USA. Species found here include the Tufted Titmouse, Northern Cardinal, and Black-capped Chickadee.
-
-**Why it matters** (22 words): The site provides habitat where species such as the Tufted Titmouse and Northern Cardinal interact with plants like Asian Bittersweet and Sassafras.
-
-## Raymond (`riraymond`)
-
-**Story** (41 words): Raymond is located in Rhode Island, USA. Species recorded within about 1.5 km of the park location include the Black-capped Chickadee, Tufted Titmouse, Northern Cardinal, Common Eastern Bumble Bee, Eastern gray squirrel, Blue Jay, American Crow, White-breasted Nuthatch, Raccoon, and Coyote.
-
-**Why it matters** (35 words): The area supports various feeding interactions between local species, such as the Coyote preying on the Eastern gray squirrel, Raccoon, and American Crow, and birds like the Black-capped Chickadee eating plants such as Common Greenbrier.
-
 ## Sayles Finishing (`risaylesfinishing`)
 
 **Story** (26 words): Sayles Finishing is located in Rhode Island, USA. Species found in the park include the American Robin, Song Sparrow, Black-capped Chickadee, Canada goose, and Blue Jay.
@@ -89,4 +77,16 @@
 **Story** (56 words): Hunting Island State Park is a 5,000-acre secluded semitropical barrier island located in South Carolina, United States, and has been classified as a state park since 1935. It is known for its natural environment, a dense maritime forest, and a 19th-century lighthouse. The island is home to wildlife including loggerhead turtles, deer, alligators, raccoons, and herons.
 
 **Why it matters** (34 words): The island remains a preserve for abundant wildlife and is a part of the ACE Basin estuarine reserve area. Each summer, loggerhead turtle hatchlings emerge from the sand and walk out to the ocean.
+
+## Huntington Beach State Park (`schuntingtonbeach`)
+
+**Story** (55 words): Huntington Beach State Park is a 2500 acre coastal preserve and state park near Murrells Inlet in Georgetown County, South Carolina. It features a large sandy beach, a jetty, and numerous wild birds to watch over the seasons. The park also hosts Atalaya Castle, the winter home of Anna Hyatt Huntington and Archer M. Huntington.
+
+**Why it matters** (38 words): The park hosts many types of ducks and waders like roseate spoonbills in winter in both fresh and saltwater marshes. It provides habitat and viewing for various species of birds of the Southeast coast of the United States.
+
+## Jones Gap State Park (`scjonesgap`)
+
+**Story** (60 words): Jones Gap State Park is a South Carolina state park in northern Greenville County, near Marietta. The 3,964-acre park includes the headwaters of the Middle Saluda River. It is a forested wilderness that ranges in elevation from 1,000 to 3,000 feet and is home to more than 60 varieties of mammals, 600 kinds of wildflowers, and 160 types of songbird.
+
+**Why it matters** (32 words): The park is administered with Caesars Head State Park as part of the Mountain Bridge Wilderness. The Middle Saluda River, which runs through the park, is South Carolina's first state-designated scenic river.
 

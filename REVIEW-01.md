@@ -1,11 +1,5 @@
 # REVIEW-01.md
 
-## Chilkat State Park (`akchilkat`)
-
-**Story** (46 words): Chilkat State Park is a 9,837-acre Alaska state park on a peninsula south of the town of Haines between the Chilkat and Chilkoot inlets. Established in 1970 and enacted in 1975, the remote park features forest trails, beaches, and views of Rainbow Glacier and Davidson Glacier.
-
-**Why it matters** (30 words): The park provides a habitat and viewing opportunities for a variety of wildlife, including black and brown bears, mountain goats, moose, humpback and orca whales, harbor seals, and bald eagles.
-
 ## Chugach State Park (`akchugach`)
 
 **Story** (41 words): Chugach State Park is a hilly forest covering 495,204 acres in south-central Alaska, east of Anchorage. Established on August 6, 1970, it is the third-largest state park in the United States and features glaciers, lakes, and towering peaks like Bashful Peak.
@@ -89,4 +83,10 @@
 **Story** (38 words): DeSoto State Park is a forest area located in Alabama, USA, covering 3,502 acres of forest, rivers, waterfalls, and mountain terrain on Lookout Mountain. Established in 1935, it features the 104-foot-tall DeSoto Falls and borders the Little River.
 
 **Why it matters** (16 words): The park borders the Little River, which flows into the nearby Little River Canyon National Preserve.
+
+## Frank Jackson State Park (`alfrankjackson`)
+
+**Story** (30 words): Frank Jackson State Park is a forest area in Alabama, USA, that covers 2,050 acres. It wraps around Lake Frank Jackson in the city of Opp and opened in 1970.
+
+**Why it matters** (14 words): The park features Lake Frank Jackson, which is an impoundment of Lightwood Knot Creek.
 

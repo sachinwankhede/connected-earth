@@ -1,11 +1,5 @@
 # REVIEW-03.md
 
-## Crater of Diamonds State Park (`arcraterofdiamonds`)
-
-**Story** (45 words): Crater of Diamonds State Park is a 911-acre Arkansas state park in Pike County, Arkansas, in the United States. It features a 37.5-acre plowed field which is one of the few diamond-bearing sites accessible to the public. Diamonds have been discovered here continuously since 1906.
-
-**Why it matters** (29 words): The park is situated over an eroded lamproite volcanic pipe where visitors can hunt for diamonds and other semi-precious gems. Over 75,000 diamonds have been found in the crater.
-
 ## Crowley's Ridge State Park (`arcrowleysridge`)
 
 **Story** (38 words): Crowley's Ridge State Park is a forest park covering 291 acres in Greene County, Arkansas in the United States atop Crowley's Ridge. Located on the former homesite of pioneer Benjamin Crowley, it became a state park in 1933.
@@ -20,15 +14,15 @@
 
 ## De Gray State Park (`ardegray`)
 
-**Story** (28 words): De Gray State Park is situated in the Ouachita Mountains in Arkansas, in the United States. The 984-acre state park was created in 1974 and features DeGray Lake.
+**Story** (38 words): De Gray State Park is an Arkansas state park covering 984 acres in Clark and Hot Spring counties, United States. Situated in the Ouachita Mountains, the park features the 13,800-acre DeGray Lake. The park was created in 1974.
 
-**Why it matters** (14 words): The park features the 13,800-acre DeGray Lake, situated in Clark and Hot Spring counties.
+**Why it matters** (27 words): The United States Army Corps of Engineers began constructing DeGray Dam on the Caddo River in 1963, and support for a state park began growing shortly after.
 
 ## Devil's Den State Park (`ardevilsden`)
 
-**Story** (40 words): Devil's Den State Park covers 2,200 acres in the United States, located in the Lee Creek Valley of the Boston Mountains in Arkansas. It protects the largest sandstone crevice area in the country, featuring caves, bluffs, and a CCC-built lake.
+**Story** (41 words): Devil's Den State Park is a 2,200-acre Arkansas state park in Washington County, near West Fork in the United States. Located in the Lee Creek Valley in the Boston Mountains, it protects the largest sandstone crevice area in the United States.
 
-**Why it matters** (25 words): The park provides habitats for a variety of plant and animal life while connecting to the neighboring Ozark National Forest through its extensive trail system.
+**Why it matters** (20 words): The Boston Mountains are part of The Ozarks, and two of the park trails cross into neighboring Ozark National Forest.
 
 ## Hobbs State Park – Conservation Area (`arhobbsstateparkco`)
 
@@ -38,9 +32,9 @@
 
 ## Jacksonport State Park (`arjacksonport`)
 
-**Story** (43 words): Jacksonport State Park is a 164.7-acre Arkansas state park in Jackson County, Arkansas in the United States. It contains the 1872 Jacksonport courthouse and offers 20 campsites, a playground, a pavilion, a swimming beach along the White River and the Tunstall Riverwalk Trail.
+**Story** (45 words): Jacksonport State Park is a 164.7-acre Arkansas state park in Jackson County, Arkansas in the United States. It contains the 1872 Jacksonport courthouse and sits at the confluence of the White River and Black River. The area became a state park on June 5, 1965.
 
-**Why it matters** (28 words): The park preserves historical sites including the 1872 Jacksonport courthouse which served as the home of county government from 1872-1892, and features connections to the American Civil War.
+**Why it matters** (38 words): The park contains the 1872 Jacksonport courthouse which served as the home of county government from 1872-1892. Jacksonport also served as an important steamboat stop and trading center at the confluence of the White River and Black River.
 
 ## Lake Catherine State Park (`arlakecatherine`)
 
@@ -74,9 +68,9 @@
 
 ## Millwood State Park (`armillwood`)
 
-**Story** (31 words): Millwood State Park is a public recreation area located in Arkansas, USA. It is known for fishing and wildlife habitats along Millwood Lake. The park was established on April 1, 1976.
+**Story** (31 words): Millwood State Park is located in Arkansas, USA. It is a public recreation area known for its fishing and wildlife habitats. The site became a state park on April 1, 1976.
 
-**Why it matters** (25 words): The site was chosen because of the important role the lakes in the Little Red River basin play in controlling flooding on the Red River.
+**Why it matters** (29 words): The site was chosen because of the important role the various lakes in the Little Red River basin play in controlling flooding on the Red River below Lake Texoma.
 
 ## Mount Nebo State Park (`armountnebo`)
 
@@ -89,4 +83,10 @@
 **Story** (43 words): Old Davidsonville State Park covers 163 acres in Randolph County, Arkansas, in the United States. Situated on a border between The Ozarks and the Arkansas Delta, the park preserves the remains of the abandoned frontier town of Davidsonville, which was founded in 1815.
 
 **Why it matters** (35 words): The park is situated near the confluence of the Spring River and Eleven Point River with the Black River. It preserves an important river port town site that was one of Arkansas Territory's first settlements.
+
+## Petit Jean State Park (`arpetitjean`)
+
+**Story** (49 words): Petit Jean State Park is a 3,471-acre park located in Conway County, Arkansas, on top of Petit Jean Mountain next to the Arkansas River. The park features a deep forested canyon with a 95-foot waterfall created by Cedar Creek, alongside historic log and stone structures built during the 1930s.
+
+**Why it matters** (27 words): The park is situated in the area between the Ouachita Mountains and the Ozark Plateaus, featuring geological and archaeological resources and providing habitat for native wildlife species.
 

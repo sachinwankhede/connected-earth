@@ -1,17 +1,5 @@
 # REVIEW-31.md
 
-## Banning State Park (`mnbanning`)
-
-**Story** (43 words): Banning State Park is a state park in Pine County, Minnesota, United States, stretched along 10 miles of the Kettle River. The park features 1.5 miles of churning rapids, dramatic sandstone rock formations, large potholes carved by the river, and Robinson Ice Cave.
-
-**Why it matters** (22 words): Robinson Ice Cave is gated to protect the little brown bats, big brown bats, and Keen's myotis bats that hibernate in it.
-
-## Bear Head Lake State Park (`mnbearheadlake`)
-
-**Story** (47 words): Bear Head Lake State Park is a state park of Minnesota, United States, established in 1961 in Saint Louis County. It covers about 5,540 acres and entirely surrounds Bear Head Lake and three other fishing lakes, providing ready access to outdoor recreation in the Boundary Waters region.
-
-**Why it matters** (31 words): Surrounded by lightly populated forestland, the park supports a fuller range of species than many parks ringed by human development, including large mammals such as moose, black bears, and timber wolves.
-
 ## Cascade River State Park (`mncascaderiver`)
 
 **Story** (46 words): Cascade River State Park is a state park located near the northeastern tip of Minnesota, US. It sits in a rocky and rugged location where the Cascade River descends to meet Lake Superior, and it features many different types of wildlife including various birds and mammals.
@@ -89,4 +77,16 @@
 **Story** (41 words): Maplewood State Park is a state park in Minnesota, United States, located in Otter Tail County in the Leaf Mountains. Established in 1965, the park encompasses 9,250 acres and is known for its hardwood trees providing a display of fall colors.
 
 **Why it matters** (20 words): The state park preserves a pre-contact habitation site occupied in two different periods within a forest and prairie transition zone.
+
+## Mille Lacs Kathio State Park (`mnmillelacskathio`)
+
+**Story** (30 words): Mille Lacs Kathio State Park is a Minnesota state park on Mille Lacs Lake. The park preserves habitation sites and mound groups that document Dakota Indian culture and Ojibwe-Dakota relationships.
+
+**Why it matters** (18 words): The park contains 19 identified archaeological sites, making it one of the most significant archaeological collections in Minnesota.
+
+## Savanna Portage State Park (`mnsavannaportage`)
+
+**Story** (38 words): Savanna Portage State Park is located in Minnesota, USA, and was established in 1961. The park spans 14,000 acres or 15,818 acres and preserves the historic Savanna Portage trail. It features peat bogs, marshes, lakes, and rolling hills.
+
+**Why it matters** (36 words): The park preserves a historic 6-mile canoe portage used for centuries by Native Americans, explorers, and fur traders to connect the Mississippi River and Lake Superior watersheds. Its wetlands and forests shelter land animals and birds.
 

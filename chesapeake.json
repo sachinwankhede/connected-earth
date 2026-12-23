@@ -1,14 +1,14 @@
 {
- "story": "The Chesapeake Bay is the largest estuary in the United States, located in the Mid-Atlantic region. It is approximately 200 miles long and is home to over 300 species of fish, as well as numerous shellfish and crab species like the blue crab and Atlantic menhaden.",
- "matters": "The Chesapeake Bay is a very important feature for the ecology and economy of Maryland and Virginia, and it serves as a popular nursery for juvenile menhaden and sharks along the east coast.",
+ "story": "The Chesapeake Bay is the largest estuary in the United States, located in the Mid-Atlantic region. It is approximately 200 miles long and spans across Maryland and Virginia. More than 150 major rivers and streams flow through its drainage basin.",
+ "matters": "The bay is home to over 300 species of fish and numerous shellfish and crab species, serving as a very important feature for ecology and economy.",
  "id": "chesapeake",
  "name": "Chesapeake Bay",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 7280,
-  "candidatesTokenCount": 107,
-  "totalTokenCount": 7387,
+  "candidatesTokenCount": 99,
+  "totalTokenCount": 7379,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -17,5 +17,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-22T02:25:02+00:00"
+ "at": "2026-12-23T17:42:34+00:00"
 }

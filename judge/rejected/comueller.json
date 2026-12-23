@@ -1,26 +1,28 @@
 {
- "verdict": "ok",
- "problems": [],
- "reason": "flagged by a person after the judge passed it",
+ "verdict": "flag",
+ "problems": [
+  "The text repeats 'It has 55 miles of trails' immediately after stating 'The park offers many outdoor activities, including 55 miles of trails'."
+ ],
+ "reason": "The text contains redundant information that makes it poorly written for a children's atlas.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Mueller State Park is a forest located in Colorado, USA, encompassing 5,112 acres of land outside Divide, west of Colorado Springs. The park offers 55 miles of trails.",
- "matters": "Mueller is a diverse home to a variety of animals including elk, black bear, eagles, hawks, and bighorn sheep.",
+ "story": "Mueller State Park is a Colorado state park encompassing 5,112 acres of land outside Divide, Colorado, west of Colorado Springs, Colorado. The park offers many outdoor activities, including 55 miles of trails. It has 55 miles of trails.",
+ "matters": "Mueller is a diverse home to a variety of animals including elk, black bear, eagles, hawks and bighorn sheep.",
  "id": "comueller",
  "name": "Mueller State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 1407,
-  "candidatesTokenCount": 46,
-  "totalTokenCount": 1453,
+  "promptTokenCount": 1420,
+  "candidatesTokenCount": 79,
+  "totalTokenCount": 1499,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1407
+    "tokenCount": 1420
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-01T18:18:27+00:00",
- "rejected": "spot check (Claude, 1 Dec): the story calls a state park \"a forest\" (the place's Kind label leaked into the sentence); the judge flagged the same wording on capacheco and caredrockcanyon"
+ "at": "2026-12-23T17:55:56+00:00",
+ "rejected": "The text repeats 'It has 55 miles of trails' immediately after stating 'The park offers many outdoor activities, including 55 miles of trails'."
 }

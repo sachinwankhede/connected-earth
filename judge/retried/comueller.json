@@ -1,7 +1,7 @@
 {
  "verdict": "ok",
  "problems": [],
- "reason": "The texts accurately reflect the information provided in the Wikipedia source text and are written in a tone appropriate for children.",
+ "reason": "flagged by a person after the judge passed it",
  "writer_model": "gemini-3.5-flash-lite",
  "story": "Mueller State Park is a forest located in Colorado, USA, encompassing 5,112 acres of land outside Divide, west of Colorado Springs. The park offers 55 miles of trails.",
  "matters": "Mueller is a diverse home to a variety of animals including elk, black bear, eagles, hawks, and bighorn sheep.",
@@ -21,5 +21,6 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-01T18:18:27+00:00"
+ "at": "2026-12-01T18:18:27+00:00",
+ "rejected": "spot check (Claude, 1 Dec): the story calls a state park \"a forest\" (the place's Kind label leaked into the sentence); the judge flagged the same wording on capacheco and caredrockcanyon"
 }

@@ -1,17 +1,5 @@
 # REVIEW-26.md
 
-## Middlesex Fells Reservation (`mamiddlesexfellsre`)
-
-**Story** (33 words): Middlesex Fells Reservation is a state park covering more than 2,200 acres in Massachusetts, United States. Initiated in 1891, the public recreation area surrounds multiple reservoirs and features over 100 miles of trails.
-
-**Why it matters** (32 words): The park surrounds reservoirs that are part of the water supply system for the town of Winchester and metropolitan Boston's waterworks. Fells Connector Parkways connect the park to the Mystic River Reservation.
-
-## Moore State Park (`mamoore`)
-
-**Story** (36 words): Moore State Park is a 737-acre public recreation area located in the town of Paxton, Massachusetts, United States. Features of the state park include historical building foundations, a restored sawmill, Eames Pond, waterfalls and mill chutes.
-
-**Why it matters** (33 words): In 2003, park staff working with the American Chestnut Foundation created a large plantation of experimentally bred chestnut trees as part of efforts to return blight-resistant American chestnut trees to the United States.
-
 ## Mount Greylock State Reservation (`mamountgreylocksta`)
 
 **Story** (42 words): Mount Greylock State Reservation is located in Massachusetts, USA. Created in 1898, it covers some 12,000 acres and includes Mount Greylock, the highest point in the state. Black bears and many other animals live in this public recreation and nature preservation area.
@@ -89,4 +77,16 @@
 **Story** (38 words): Gunpowder Falls State Park is a Maryland state park established in 1959, covering 15,088 acres across northeastern Baltimore County and western Harford County, Maryland. Its natural features range from tidal marshes to rugged interior slopes along stream valleys.
 
 **Why it matters** (27 words): The park was established to protect the Gunpowder River and the Big and Little Gunpowder Falls, sheltering natural features that span tidal marshes to rugged interior slopes.
+
+## Gunpowder Falls State Park (`mdgunpowderfallssp`)
+
+**Story** (41 words): Gunpowder Falls State Park is a Maryland state park established in 1959 covering 15,088 acres in northeastern Baltimore County and western Harford County, Maryland. Its natural features range from tidal marshes to rugged interior slopes, and it comprises six non-contiguous areas.
+
+**Why it matters** (26 words): The park was established to protect the Gunpowder River and the Big and Little Gunpowder Falls, and is managed by the Maryland Department of Natural Resources.
+
+## Hart-Miller Island State Park (`mdhartmillerisland`)
+
+**Story** (47 words): Hart-Miller Island State Park covers a 244-acre public recreation area located at the mouth of Back River in Essex, Maryland. The state park consists of Hart-Miller Island, a man-made landfill linking two natural Chesapeake Bay islands, Hart and Miller, and also includes Hawk Cove and Pleasure Island.
+
+**Why it matters** (30 words): The state park includes a total land surface of 1,100 acres acquired by the state in the late 1970s, featuring a dike built joining Hart and Miller islands in 1983.
 

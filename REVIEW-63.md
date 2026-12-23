@@ -1,17 +1,5 @@
 # REVIEW-63.md
 
-## Loess Bluffs National Wildlife Refuge (`usloessbluffsnationalwil`)
-
-**Story** (57 words): Loess Bluffs National Wildlife Refuge is located in northwestern Missouri, United States, and covers 7,350 acres along the eastern edge of the Missouri River floodplain. Established in 1935 by President Franklin D. Roosevelt, it features impoundments, dikes, and a trail built by the Civilian Conservation Corps. It serves as a vital refuge and breeding ground for wildlife.
-
-**Why it matters** (36 words): During spring and fall migrations, the refuge acts as a chokepoint for hundreds of thousands of ducks and geese on the Central Flyway. It also shelters hundreds of wintering bald eagles and thousands of trumpeter swans.
-
-## Lolo National Forest (`uslolonationalforest`)
-
-**Story** (57 words): Lolo National Forest is a national forest located in western Montana, United States, with the western boundary being the state of Idaho. Created in 1906, the forest spans 2 million acres and includes four wilderness areas. It features a transitional forest with a high number of different plant and tree species influenced by continental and maritime weather.
-
-**Why it matters** (29 words): The forest shelters 1,500 plant species, 60 species of mammals, 20 varieties of fish, and 300 species of birds, including large mammals like the grizzly, black bear, and cougar.
-
 ## Los Padres National Forest (`uslospadresnationalfores`)
 
 **Story** (49 words): Los Padres National Forest is a United States national forest in southern and central California. The forest is approximately 3,050 square miles in area, and elevations range from sea level to 8,847 feet. Many rivers have their points of origin within the forest, including the Carmel, Salinas, and Cuyama.
@@ -89,4 +77,16 @@
 **Story** (53 words): Monomoy National Wildlife Refuge is a federal national wildlife refuge in the United States consisting of 3 offshore barrier islands and a parcel of land on the mainland called the Morris Island unit. Established in 1944, it covers 7,604 acres with varied habitats of oceans, salt and freshwater marshes, dunes, and freshwater ponds.
 
 **Why it matters** (24 words): The refuge's goal is to provide habitat for migratory birds. The offshore islands contain sensitive ecosystems and provide critically important habitat for threatened shorebirds.
+
+## Monte Vista National Wildlife Refuge (`usmontevistanationalwild`)
+
+**Story** (44 words): Monte Vista National Wildlife Refuge is located in southern Colorado in the San Luis Valley. Established in 1953, it features diverse wetland habitats ranging from shallow wet meadows to open water. Up to 20,000 greater sandhill cranes pass through in the spring and fall.
+
+**Why it matters** (31 words): It provides a habitat for wildlife, particularly waterfowl, and serves as a major stopover for migrating greater sandhill cranes moving between New Mexico and the northern United States and southern Canada.
+
+## Montezuma Castle National Monument (`usmontezumacastlenationa`)
+
+**Story** (37 words): Montezuma Castle National Monument protects a well-preserved cliff dwelling located in Camp Verde, Arizona. Constructed as early as 1125 AD by the Southern Sinagua people, the five-story structure sits up a limestone cliff and features stone-and-mortar masonry.
+
+**Why it matters** (32 words): The national monument encloses 860 acres near the geographic center of Arizona. It preserves important archaeological structures and houses a museum about the Native American communities with cultural connections to the site.
 

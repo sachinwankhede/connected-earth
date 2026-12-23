@@ -1,21 +1,21 @@
 {
- "story": "Air Line State Park Trail is a linear state park and rail trail located in Connecticut. It is divided into sections designated South, North, and the Thompson addition. The trail features the Rapallo Viaduct and the Lyman Viaduct.",
- "matters": "The North section of the trail is part of the East Coast Greenway, which will stretch from Florida to Maine. The southern section is recognized as a national recreation trail.",
+ "story": "Air Line State Park Trail is a linear state park and rail trail located in Connecticut. The trail includes sections designated South, North, and Thompson, along with an addition in Thompson reaching the Massachusetts state line. Features include the Rapallo Viaduct and the Lyman Viaduct.",
+ "matters": "The United States Department of the Interior recognized the southern section of the Air Line State Park Trail as a national recreation trail in 2002. Additionally, the North section forms part of the East Coast Greenway.",
  "id": "ctairlinestatepark",
  "name": "Air Line State Park Trail",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 3514,
-  "candidatesTokenCount": 95,
-  "totalTokenCount": 3609,
+  "promptTokenCount": 3552,
+  "candidatesTokenCount": 113,
+  "totalTokenCount": 3665,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 3514
+    "tokenCount": 3552
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-14T11:59:35+00:00"
+ "at": "2026-12-23T17:44:34+00:00"
 }

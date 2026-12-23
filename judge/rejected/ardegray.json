@@ -1,28 +1,28 @@
 {
  "verdict": "flag",
  "problems": [
-  "The name of the park is referred to as 'De Gray State Park' instead of the correct 'DeGray Lake Resort State Park'."
+  "The name 'De Gray State Park' is incorrect; the source text identifies it as 'DeGray Lake Resort State Park'."
  ],
- "reason": "The name of the park is incomplete and inconsistent with the official name provided in the source text.",
+ "reason": "The name of the park is missing the word 'Lake Resort' and is inconsistent with the official name provided in the source text.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "De Gray State Park is situated in the Ouachita Mountains in Arkansas, in the United States. The 984-acre state park was created in 1974 and features DeGray Lake.",
- "matters": "The park features the 13,800-acre DeGray Lake, situated in Clark and Hot Spring counties.",
+ "story": "De Gray State Park is an Arkansas state park covering 984 acres in Clark and Hot Spring counties, United States. Situated in the Ouachita Mountains, the park features the 13,800-acre DeGray Lake. The park was created in 1974.",
+ "matters": "The United States Army Corps of Engineers began constructing DeGray Dam on the Caddo River in 1963, and support for a state park began growing shortly after.",
  "id": "ardegray",
  "name": "De Gray State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 1909,
-  "candidatesTokenCount": 76,
-  "totalTokenCount": 1985,
+  "promptTokenCount": 1937,
+  "candidatesTokenCount": 81,
+  "totalTokenCount": 2018,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1909
+    "tokenCount": 1937
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-14T12:28:29+00:00",
- "rejected": "The name of the park is referred to as 'De Gray State Park' instead of the correct 'DeGray Lake Resort State Park'."
+ "at": "2026-12-23T17:47:29+00:00",
+ "rejected": "The name 'De Gray State Park' is incorrect; the source text identifies it as 'DeGray Lake Resort State Park'."
 }

@@ -1,17 +1,5 @@
 # REVIEW-10.md
 
-## Mount Riga State Park (`ctmountrigastatepa`)
-
-**Story** (28 words): Mount Riga State Park is an undeveloped public recreation area located in the town of Salisbury, Connecticut, USA. The state park offers opportunities for hiking and bow hunting.
-
-**Why it matters** (29 words): The Undermountain Trail connects to the northernmost section of the Appalachian Trail in Connecticut from the trail head at Mount Riga State Park's parking lot on Connecticut Route 41.
-
-## Old Furnace State Park (`ctoldfurnace`)
-
-**Story** (55 words): Old Furnace State Park is a forest located in the town of Killingly, Connecticut, USA. Established in 1909 and transferred to the state in 1918, it covers 367 acres at an elevation of 390 feet. The park is adjacent to Ross Pond State Park and features man-made ponds, streams, wetlands, and a second growth forest.
-
-**Why it matters** (30 words): Since the end of the industrial era, the trees have come back to form a second growth forest of deciduous and coniferous trees, providing habitats for a variety of wildlife.
-
 ## Rocky Neck State Park (`ctrockyneck`)
 
 **Story** (42 words): Rocky Neck State Park is a public recreation area encompassing 710 acres on Long Island Sound in the town of East Lyme, Connecticut, United States. The park features a white sand beach and small boardwalk, tidal river, and a broad salt marsh.
@@ -89,4 +77,16 @@
 **Story** (42 words): Fenwick Island State Park covers 375 acres in Sussex County, Delaware, United States. Established in 1966, it is located on a narrow strip of land between the Atlantic Ocean and Little Assawoman Bay and remains largely undeveloped due to constantly shifting dunes.
 
 **Why it matters** (23 words): The park borders both the Atlantic Ocean and Little Assawoman Bay, offering habitats associated with lakes and wetlands and supporting local wildlife species.
+
+## Fork Branch Nature Preserve (`deforkbranchnature`)
+
+**Story** (30 words): Fork Branch Nature Preserve is a forest located in Delaware, USA. It is home to plants and animals such as the american beech, willow oak, american beaver, and white-tailed deer.
+
+**Why it matters** (11 words): The preserve shelters various species that interact within its forest ecosystem.
+
+## Fort Delaware State Park (`defortdelaware`)
+
+**Story** (33 words): Fort Delaware State Park is a 248-acre Delaware state park on Pea Patch Island in the Delaware River. Established in 1951, it features a historic Civil War fort and a migratory bird rookery.
+
+**Why it matters** (19 words): The island provides a significant wetlands stop for migratory birds along the Atlantic Flyway, including herons, egrets, and ibises.
 

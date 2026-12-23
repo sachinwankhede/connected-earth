@@ -1,21 +1,21 @@
 {
- "story": "Millwood State Park is a public recreation area located in Arkansas, USA. It is known for fishing and wildlife habitats along Millwood Lake. The park was established on April 1, 1976.",
- "matters": "The site was chosen because of the important role the lakes in the Little Red River basin play in controlling flooding on the Red River.",
+ "story": "Millwood State Park is located in Arkansas, USA. It is a public recreation area known for its fishing and wildlife habitats. The site became a state park on April 1, 1976.",
+ "matters": "The site was chosen because of the important role the various lakes in the Little Red River basin play in controlling flooding on the Red River below Lake Texoma.",
  "id": "armillwood",
  "name": "Millwood State Park",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 1726,
-  "candidatesTokenCount": 79,
-  "totalTokenCount": 1805,
+  "promptTokenCount": 1764,
+  "candidatesTokenCount": 89,
+  "totalTokenCount": 1853,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1726
+    "tokenCount": 1764
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-14T11:39:39+00:00"
+ "at": "2026-12-23T17:39:47+00:00"
 }

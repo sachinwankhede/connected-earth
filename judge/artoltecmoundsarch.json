@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the park's name, location, history, and significance.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Plum Bayou Mounds Archeological State Park, formerly known as Toltec Mounds Archeological State Park, is located in Arkansas, USA. It protects an 18-mound complex on the banks of Mound Lake, an oxbow lake of the Arkansas River. The site was occupied from the 7th to the 11th century.",
+ "matters": "The site is a National Historic Landmark that preserves the tallest surviving prehistoric mounds in Arkansas built by indigenous ancestors for religious, political, and ceremonial purposes.",
+ "id": "artoltecmoundsarch",
+ "name": "Toltec Mounds Archeological State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2286,
+  "candidatesTokenCount": 49,
+  "totalTokenCount": 2335,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2286
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T17:51:03+00:00"
+}

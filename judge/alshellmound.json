@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The information provided in the texts is supported by the source data and is appropriate for a children's nature atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Shell Mound Park is located in Alabama, USA. It is home to species such as the yaupon, live oak, northern cardinal, and American beaver.",
+ "matters": "The park provides a habitat for various animals and plants recorded within the location boundary.",
+ "id": "alshellmound",
+ "name": "Shell Mound Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1555,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 1603,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1555
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T17:47:13+00:00"
+}

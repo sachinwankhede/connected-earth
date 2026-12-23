@@ -1,0 +1,22 @@
+{
+ "story": "Chilkat State Park is an Alaska state park on a peninsula south of the town of Haines between the Chilkat and Chilkoot inlets. Established in 1970, the park covers 9,837 acres and features steep rising mountains, deep channels, and two major glaciers named Rainbow Glacier and Davidson Glacier. Remote and remote-reaching visitors can spot wildlife such as black and brown bears, mountain goats, moose, and bald eagles.",
+ "matters": "The park and surrounding areas provide frequent habitats for black and brown bears, mountain goats, and moose, while the nearby Chilkat River is considered the most productive coho spawning and rearing area in southeast Alaska.",
+ "id": "akchilkat",
+ "name": "Chilkat State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2753,
+  "candidatesTokenCount": 149,
+  "totalTokenCount": 2902,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2753
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T17:37:52+00:00",
+ "rejected": "story has 67 words (limit 60)"
+}

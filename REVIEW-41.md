@@ -1,17 +1,5 @@
 # REVIEW-41.md
 
-## Hampton Beach State Park (`nhhamptonbeach`)
-
-**Story** (40 words): Hampton Beach State Park is a 50-acre state park in the community of Hampton Beach, New Hampshire, United States. It is located on the southeastern edge of New Hampshire on a peninsula where the Hampton River meets the Atlantic Ocean.
-
-**Why it matters** (25 words): The park features a large beach and provides a setting where species such as the Monarch butterfly eat plants like Groundsel tree and White Clover.
-
-## Jericho Mountain State Park (`nhjerichomountain`)
-
-**Story** (54 words): Jericho Mountain State Park is located in the White Mountains in Berlin, New Hampshire, United States. Created in 2005, the park was formed with the acquisition of two properties including a city park centered on Jericho Lake and a private property to the south. It offers trail riding, camping, swimming, fishing, canoeing, and picnicking.
-
-**Why it matters** (22 words): The park contains fifty to sixty miles of ATV trails and is the only major state-owned ATV riding area in New Hampshire.
-
 ## Manchester-Portsmouth RR Bed (`nhmanchesterportsm`)
 
 **Story** (25 words): Manchester-Portsmouth RR Bed is located in New Hampshire, USA. It is a place where species like the Cardinalflower, Common Milkweed, and Black-capped Chickadee are found.
@@ -89,4 +77,16 @@
 **Story** (48 words): Allamuchy Mountain State Park is located in Allamuchy Township and Byram Township in the Allamuchy Mountain region of New Jersey. The 2,440 acres of mixed oak and hardwood forests and maintained fields of this natural area display various stages of succession and are situated on the Musconetcong River.
 
 **Why it matters** (33 words): The park is in the Northeastern coastal forests ecoregion. It contains parts of the Rutherfurd-Stuyvesant Estate and Waterloo Village, which has exhibits from a 400-year-old Lenape Native American village to the Morris Canal.
+
+## Buck Mountain (`njbuckmountain`)
+
+**Story** (26 words): Buck Mountain is located in New Jersey, USA. It is home to species such as the Northern Cardinal, Tufted Titmouse, Baltimore Oriole, Groundhog, and Yellow ratsnake.
+
+**Why it matters** (16 words): The area supports various interacting species, including the Yellow ratsnake which preys on the Northern Cardinal.
+
+## Cheesequake State Park (`njcheesequake`)
+
+**Story** (57 words): Cheesequake State Park is a 1,610-acre state park located in Old Bridge, Middlesex County, New Jersey, in the United States. Opened in June 1940, the park features lowlands of freshwater and saltwater marsh, a tidal estuary, hills of Northeastern hardwood forest, open fields, a white cedar swamp, and an isolated section of the New Jersey Pine Barrens.
+
+**Why it matters** (29 words): The park is part of the New Jersey Coastal Heritage Trail Route. It includes a small parcel of Atlantic coastal pine barrens consisting of pine forest in sandy soil.
 

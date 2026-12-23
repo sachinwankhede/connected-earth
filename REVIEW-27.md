@@ -1,17 +1,5 @@
 # REVIEW-27.md
 
-## Gunpowder Falls State Park (`mdgunpowderfallssp`)
-
-**Story** (41 words): Gunpowder Falls State Park is a Maryland state park established in 1959 covering 15,088 acres in northeastern Baltimore County and western Harford County, Maryland. Its natural features range from tidal marshes to rugged interior slopes, and it comprises six non-contiguous areas.
-
-**Why it matters** (26 words): The park was established to protect the Gunpowder River and the Big and Little Gunpowder Falls, and is managed by the Maryland Department of Natural Resources.
-
-## Hart-Miller Island State Park (`mdhartmillerisland`)
-
-**Story** (47 words): Hart-Miller Island State Park covers a 244-acre public recreation area located at the mouth of Back River in Essex, Maryland. The state park consists of Hart-Miller Island, a man-made landfill linking two natural Chesapeake Bay islands, Hart and Miller, and also includes Hawk Cove and Pleasure Island.
-
-**Why it matters** (30 words): The state park includes a total land surface of 1,100 acres acquired by the state in the late 1970s, featuring a dike built joining Hart and Miller islands in 1983.
-
 ## Kings Landing Nrma (`mdkingslandingnrma`)
 
 **Story** (20 words): Kings Landing Nrma is located in Maryland, USA. It features recorded species such as american holly, sweetgum, and flowering dogwood.
@@ -89,4 +77,16 @@
 **Story** (36 words): Woodmont Nrma is located in Maryland, USA. Species recorded within about 1.8 km of the park location include the birdfootviolet, redmaple, fragrantsumac, arrowwood, americanaspen, falsesolomonss, northerncardin, tuftedtitmouse, easterntowhee, indigobunting, spurredceratin, whitetaileddee, foxsquirrel, redeyedvireo, carolinawren, and easternratsnak.
 
 **Why it matters** (14 words): The park supports a recorded variety of species and living organisms within Maryland, USA.
+
+## Youghiogheny Wild River Nea (`mdyoughioghenywild`)
+
+**Story** (25 words): Youghiogheny Wild River Nea is located in Maryland, USA. It is a place where species such as the black bear and timber rattlesnake are recorded.
+
+**Why it matters** (19 words): It supports a local wildlife and plant community including white-tailed deer, monarch butterflies, and song sparrows within the region.
+
+## Allagash Wilderness Waterway State Park (`meallagashwilderne`)
+
+**Story** (40 words): The Allagash Wilderness Waterway is a 92.5-mile-long protected area extending from Aroostook County, Maine into Piscataquis County, Maine. It is a ribbon of lakes, ponds, rivers, and streams of the Maine North Woods that includes much of the Allagash River.
+
+**Why it matters** (29 words): The waterway was traveled by the Wolastoqiyik first nation and was a source of furs as trade with European fish-drying outports became important through the 16th and 17th centuries.
 

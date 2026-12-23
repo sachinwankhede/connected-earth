@@ -1,17 +1,5 @@
 # REVIEW-60.md
 
-## Crescent Lake National Wildlife Refuge (`uscrescentlakenationalwi`)
-
-**Story** (33 words): Crescent Lake National Wildlife Refuge is located in the U.S. state of Nebraska and includes 45,818 acres. It contains the largest protected continuous sand dunes in the U.S. and a dozen small lakes.
-
-**Why it matters** (24 words): The refuge was protected in 1931 to ensure wetlands would continue to be protected, providing migratory bird species and other animals a safe haven.
-
-## Croatan National Forest (`uscroatannationalforest`)
-
-**Story** (49 words): The Croatan National Forest is located on the Atlantic coast of North Carolina and was established on July 29, 1936. It covers 159,885 acres of coastal land with pine forests, salt estuaries, bogs, and pocosins. The area is home to wildlife including black bears, bobcats, alligators, and carnivorous plants.
-
-**Why it matters** (36 words): The forest lies completely within the Middle Atlantic coastal forests ecoregion and provides vital habitats for the red-cockaded woodpecker. It also contains four officially designated wilderness areas that are part of the National Wilderness Preservation System.
-
 ## Crooked River National Grassland (`uscrookedrivernationalgr`)
 
 **Story** (42 words): Crooked River National Grassland is located in Jefferson County in the north-central part of the U.S. state of Oregon. It has a land area of 173,629 acres. It contains two National Wild and Scenic Rivers, the Deschutes River and the Crooked River.
@@ -89,4 +77,16 @@
 **Story** (37 words): The Finger Lakes National Forest is the only National Forest in New York and encompasses 16,259 acres of Seneca and Schuyler counties. It has over 30 miles of interconnecting trails that traverse gorges, ravines, pastures, and woodlands.
 
 **Why it matters** (20 words): It is an administrative unit of the Green Mountain National Forest and includes the preservation of historic and archaeological sites.
+
+## Florissant Fossil Beds National Monument (`usflorissantfossilbedsna`)
+
+**Story** (42 words): Florissant Fossil Beds National Monument is located in Colorado, USA. Established in 1969, the monument preserves a 34 million year old Eocene lake environment. It features an estimated 30 preserved redwood stumps that are among the largest petrified stumps in the world.
+
+**Why it matters** (24 words): The site matters because it protects paper shales holding exceptionally preserved insect and plant fossils, offering a detailed record of ancient geology and history.
+
+## Fort Pulaski National Monument (`usfortpulaskinationalmon`)
+
+**Story** (43 words): Fort Pulaski National Monument is located on Cockspur Island between Savannah and Tybee Island, Georgia. President Calvin Coolidge declared Fort Pulaski a National Monument on October 15, 1924, and the site includes most of Cockspur Island and all of the adjacent McQueens Island.
+
+**Why it matters** (31 words): The national monument preserves Fort Pulaski, where the Union Army successfully tested rifled cannons in 1862, rendering brick fortifications obsolete. It was also made a final destination on the Underground Railroad.
 

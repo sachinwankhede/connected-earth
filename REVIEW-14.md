@@ -1,17 +1,5 @@
 # REVIEW-14.md
 
-## Kolomoki Mounds State Park (`gakolomokimounds`)
-
-**Story** (47 words): Kolomoki Mounds State Park is located in southwest Georgia, near the Chattahoochee River. Covering approximately three hundred acres, it contains one of the largest and earliest Woodland period earthwork mound complexes in the Southeastern United States. The eight visible mounds were built between 350 and 950 CE.
-
-**Why it matters** (38 words): The park is an important archaeological site preserving ancient Native American burial mounds, a ceremonial plaza, and Georgia's oldest great temple mound. Designated as a National Historic Landmark in 1964, it protects significant pieces of North American history.
-
-## Little Ocmulgee State Park (`galittleocmulgee`)
-
-**Story** (34 words): Little Ocmulgee State Park is a forest covering 1,360 acres in Georgia, USA, located north of McRae-Helena on the Little Ocmulgee River. It features a 256-acre lake and a 2.6-mile long Oak Ridge Trail.
-
-**Why it matters** (15 words): The park allows visitors to see native wildlife and plants along the Oak Ridge Trail.
-
 ## Mistletoe State Park (`gamistletoe`)
 
 **Story** (31 words): Mistletoe State Park is a 1,972 acre Georgia state park located northwest of Augusta, Georgia on the southern shore of Lake Strom Thurmond. The park gets its name from Mistletoe Corners.
@@ -89,4 +77,16 @@
 **Story** (39 words): Akaka Falls State Park is a state park on Hawaiʻi Island, in the U.S. state of Hawaii, located about 11 miles north of Hilo. It includes its namesake Akaka Falls, which is a 442-foot tall waterfall on Kolekole Stream.
 
 **Why it matters** (30 words): The park is home to the ʻoʻopu ʻalamoʻo, which is an endemic Hawaiian species of goby fish that spawns in the stream above the waterfall, but matures in the sea.
+
+## Heeia Kea Valley Nature Park (undevel) (`hiheeiakeavalleyna`)
+
+**Story** (12 words): Heeia Kea Valley Nature Park is a forest located in Hawaii, USA.
+
+**Why it matters** (8 words): The park provides a home for various species.
+
+## Kaena Point State Park (`hikaenapoint`)
+
+**Story** (21 words): Kaena Point State Park is a forest located in Hawaii, USA. It is home to plants such as yellowilima and bayhops.
+
+**Why it matters** (14 words): It supports a variety of species including birds and insects found within the region.
 

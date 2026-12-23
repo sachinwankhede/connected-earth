@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, supported by the source material, and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Chesapeake Bay is the largest estuary in the United States, located in the Mid-Atlantic region. It is approximately 200 miles long and spans across Maryland and Virginia. More than 150 major rivers and streams flow through its drainage basin.",
+ "matters": "The bay is home to over 300 species of fish and numerous shellfish and crab species, serving as a very important feature for ecology and economy.",
+ "id": "chesapeake",
+ "name": "Chesapeake Bay",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7226,
+  "candidatesTokenCount": 44,
+  "totalTokenCount": 7270,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7226
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T17:55:09+00:00"
+}

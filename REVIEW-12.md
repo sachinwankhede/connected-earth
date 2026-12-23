@@ -1,17 +1,5 @@
 # REVIEW-12.md
 
-## Dunns Creek State Park (`fldunnscreek`)
-
-**Story** (36 words): Dunns Creek State Park is a Florida State Park in Florida, USA, covering a 6,302-acre property. It provides outflow from Crescent Lake to the St Johns River and features a history of Native American burial mounds.
-
-**Why it matters** (22 words): Together with the Dunns Creek Conservation Area, it provides large floodplain areas and water storage to protect the shoreline on Dunns Creek.
-
-## Econfina River State Park (`fleconfinariver`)
-
-**Story** (29 words): Econfina River State Park is a Florida State Park covering 3,377 acres located on the Gulf of Mexico at the mouth of the Econfina River in the United States.
-
-**Why it matters** (19 words): The park contains pine flatwoods, oak and palm forests, and broad expanses of salt marsh dotted with pine islands.
-
 ## Edward Ball Wakulla Springs State Park (`fledwardballwakull`)
 
 **Story** (36 words): Edward Ball Wakulla Springs State Park is a 6,000 acre wildlife sanctuary located in Wakulla County, Florida, south of Tallahassee. It contains Wakulla Springs, which is one of the world's largest and deepest first-order freshwater springs.
@@ -89,4 +77,16 @@
 **Story** (47 words): Torreya State Park is a 13,735 acres Florida State Park located north of S.R 12 on the Apalachicola River, in northwestern Florida. It has one of the most variable terrains of any in Florida, featuring river swamps, high pinelands, extensive ravines, and high bluffs along the river.
 
 **Why it matters** (38 words): It is named for the Florida Nutmeg trees, a rare species of Torreya tree endemic to the local east bank of the Apalachicola River's limestone bluffs, and serves as a home for endangered species like the few-flowered croomia.
+
+## Wekiwa Springs State Park (`flwekiwasprings`)
+
+**Story** (40 words): Wekiwa Springs State Park is a 7,000-acre park in Apopka, Florida, located north of Orlando. It contains the head water of the Wekiva River and features a natural spring with crystal clear water and a year-round temperature of 72 °F.
+
+**Why it matters** (24 words): The park shelters rare wildlife, including the Wekiwa hydrobe and the Wekiwa siltsnail, which are endemic to Wekiwa Springs and described as critically imperiled.
+
+## Werner-Boyce Salt Springs State Park (`flwernerboycesalts`)
+
+**Story** (45 words): Werner-Boyce Salt Springs State Park is a Florida state park located in Pasco County, Florida near Port Richey, Florida, along the Gulf of Mexico on the Atlantic coastal plain. The park is named, in part, for a 98 meters deep saltwater spring in the park.
+
+**Why it matters** (21 words): The park's wildlife include gray foxes, gopher tortoises, alligators, and West Indian manatees, as well as about 150 species of bird.
 

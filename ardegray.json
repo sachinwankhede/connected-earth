@@ -1,21 +1,21 @@
 {
- "story": "De Gray State Park is situated in the Ouachita Mountains in Arkansas, in the United States. The 984-acre state park was created in 1974 and features DeGray Lake.",
- "matters": "The park features the 13,800-acre DeGray Lake, situated in Clark and Hot Spring counties.",
+ "story": "De Gray State Park is an Arkansas state park covering 984 acres in Clark and Hot Spring counties, United States. Situated in the Ouachita Mountains, the park features the 13,800-acre DeGray Lake. The park was created in 1974.",
+ "matters": "The United States Army Corps of Engineers began constructing DeGray Dam on the Caddo River in 1963, and support for a state park began growing shortly after.",
  "id": "ardegray",
  "name": "De Gray State Park",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 1934,
-  "candidatesTokenCount": 78,
-  "totalTokenCount": 2012,
+  "promptTokenCount": 1972,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 2078,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1934
+    "tokenCount": 1972
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-14T11:36:41+00:00"
+ "at": "2026-12-23T17:38:53+00:00"
 }

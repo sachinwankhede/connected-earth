@@ -1,17 +1,5 @@
 # REVIEW-15.md
 
-## Heeia Kea Valley Nature Park (undevel) (`hiheeiakeavalleyna`)
-
-**Story** (12 words): Heeia Kea Valley Nature Park is a forest located in Hawaii, USA.
-
-**Why it matters** (8 words): The park provides a home for various species.
-
-## Kaena Point State Park (`hikaenapoint`)
-
-**Story** (21 words): Kaena Point State Park is a forest located in Hawaii, USA. It is home to plants such as yellowilima and bayhops.
-
-**Why it matters** (14 words): It supports a variety of species including birds and insects found within the region.
-
 ## Keaīwa Heiau State Recreation Area (`hikeaiwaheiau`)
 
 **Story** (39 words): Keaīwa Heiau State Recreation Area is a forest located on Oʻahu, Hawaiʻi, featuring the ruins of a 16th-century stone temple. The recreation area includes camping facilities and a trail where native ohia lehua and koa trees may be viewed.
@@ -89,4 +77,16 @@
 **Story** (27 words): Wahiawa Freshwater State Recreation Area is a forest located in Hawaii, USA. It is home to many species such as the wild boar and the Japanese white-eye.
 
 **Why it matters** (24 words): The park supports various interactions between species, such as the Gulf Fritillary eating wild passion fruit and being preyed on by the green anole.
+
+## Waiʻanapanapa State Park (`hiwaianapanapa`)
+
+**Story** (31 words): Waiʻanapanapa State Park is a 122-acre state park in Hana, on the island of Maui, in Hawaii. Its natural features include coastal mesic forests, seabird colonies, lava tubes, and anchialine pools.
+
+**Why it matters** (26 words): The anchialine tide pools at the park turn red several times a year due to the arrival of shrimp species like Halocaridina rubra and Metabetaeus lohena.
+
+## Wailoa River State Recreation Area (`hiwailoariver`)
+
+**Story** (43 words): Wailoa River State Recreation Area is a 131.9-acre park in Hilo on Hawaiȩi Island in Hawaii. It was developed as a buffer zone following the devastating 1960 tsunami. The park features the Wailoa River, which flows from Waiākea Pond to the Pacific Ocean.
+
+**Why it matters** (27 words): The 131.9-acre park is administered by the Hawaiȩi Department of Land and Natural Resources and acts as a green belt and buffer zone to absorb future tsunamis.
 

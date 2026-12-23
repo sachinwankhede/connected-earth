@@ -1,22 +1,10 @@
 # REVIEW-07.md
 
-## Point Mugu State Park (`capointmugu`)
-
-**Story** (46 words): Point Mugu State Park is located in the Santa Monica Mountains National Recreation Area in Southern California. It features oceanfront beaches, chaparral-covered mountains, and two major canyons with seasonal rivers. The park adjoins Mugu Lagoon, which is a protected area within Naval Air Station Point Mugu.
-
-**Why it matters** (25 words): The western terminus of the Backbone Trail, a multi-use long-distance trail extending nearly 70 miles across the Santa Monica Mountains, is located in the park.
-
 ## Prairie Creek Redwoods State Park (`caprairiecreekredw`)
 
 **Story** (35 words): Prairie Creek Redwoods State Park is a coastal sanctuary in California for old-growth Coast Redwood trees. Created in 1923, the 57-square-kilometre park is home to Roosevelt elk, the tailed frog, and several species of salmon.
 
 **Why it matters** (36 words): The park is jointly managed as part of the Redwood National and State Parks, which has been collectively designated as a World Heritage Site and forms a part of the California Coast Ranges International Biosphere Reserve.
-
-## Red Rock Canyon State Park (`caredrockcanyon`)
-
-**Story** (26 words): Red Rock Canyon State Park is a forest located in California, USA, specifically in Kern County, California. It shelters species such as the oneseedjuniper and elk.
-
-**Why it matters** (22 words): The park provides a habitat for recorded species within the USA and belongs to a wider region with various canyons and parks.
 
 ## Silver Strand State Beach (`casilverstrandstat`)
 
@@ -50,9 +38,9 @@
 
 ## Chesapeake Bay (`chesapeake`)
 
-**Story** (46 words): The Chesapeake Bay is the largest estuary in the United States, located in the Mid-Atlantic region. It is approximately 200 miles long and is home to over 300 species of fish, as well as numerous shellfish and crab species like the blue crab and Atlantic menhaden.
+**Story** (40 words): The Chesapeake Bay is the largest estuary in the United States, located in the Mid-Atlantic region. It is approximately 200 miles long and spans across Maryland and Virginia. More than 150 major rivers and streams flow through its drainage basin.
 
-**Why it matters** (33 words): The Chesapeake Bay is a very important feature for the ecology and economy of Maryland and Virginia, and it serves as a popular nursery for juvenile menhaden and sharks along the east coast.
+**Why it matters** (26 words): The bay is home to over 300 species of fish and numerous shellfish and crab species, serving as a very important feature for ecology and economy.
 
 ## Barr Lake State Park (`cobarrlake`)
 
@@ -89,4 +77,16 @@
 **Story** (40 words): Elkhead State Park is located in Moffat and Routt counties in northwest Colorado, near Craig. Constructed in 1974, the park surrounds and includes the 900 surface acre Elkhead Reservoir, which dams Elkhead Creek draining the Elkhead Mountains to the north.
 
 **Why it matters** (30 words): The park is managed as a complex out of the Yampa River State Park office and is stocked with primarily warmwater fish species, including largemouth bass, black crappie, and bluegill.
+
+## Golden Gate Canyon State Park (`cogoldengatecanyon`)
+
+**Story** (39 words): Golden Gate Canyon State Park is a Colorado State Park established in 1960. Located in Colorado, USA, the 12,119-acre park features 42 miles of hiking trails. Visitors can see wildlife including mule deer, elk, black bear, and mountain lion.
+
+**Why it matters** (29 words): The park provides a home for wildlife such as mule deer, elk, black bear, and mountain lion, alongside wetland and riparian plant communities found along creeks and small ponds.
+
+## Lake Pueblo State Park (`colakepueblo`)
+
+**Story** (39 words): Lake Pueblo State Park is a state park located in Pueblo County, Colorado. It includes 60 miles of shoreline and 10,000 acres of land. The land surrounding the reservoir is very diverse and home to many different animal species.
+
+**Why it matters** (28 words): Water from Pueblo helps enhance recreation, fish, and wildlife. It is also notable in that it is home to a rare species of serpent, the blackneck garter snake.
 

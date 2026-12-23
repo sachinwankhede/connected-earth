@@ -1,11 +1,5 @@
 # REVIEW-04.md
 
-## Petit Jean State Park (`arpetitjean`)
-
-**Story** (49 words): Petit Jean State Park is a 3,471-acre park located in Conway County, Arkansas, on top of Petit Jean Mountain next to the Arkansas River. The park features a deep forested canyon with a 95-foot waterfall created by Cedar Creek, alongside historic log and stone structures built during the 1930s.
-
-**Why it matters** (27 words): The park is situated in the area between the Ouachita Mountains and the Ozark Plateaus, featuring geological and archaeological resources and providing habitat for native wildlife species.
-
 ## Pinnacle Mountain State Park (`arpinnaclemountain`)
 
 **Story** (40 words): Pinnacle Mountain State Park is a 2,356-acre state park located in Pulaski County, Arkansas just outside of Little Rock. The main attraction is Pinnacle Mountain, an iconic landmark surrounded by the bottomlands of the Big Maumelle and Little Maumelle rivers.
@@ -20,15 +14,15 @@
 
 ## Toltec Mounds Archeological State Park (`artoltecmoundsarch`)
 
-**Story** (33 words): Toltec Mounds Archeological State Park is an archaeological site located in Arkansas, USA. It protects an 18-mound complex with the tallest surviving prehistoric mounds in Arkansas, situated on the banks of Mound Lake.
+**Story** (48 words): Plum Bayou Mounds Archeological State Park, formerly known as Toltec Mounds Archeological State Park, is located in Arkansas, USA. It protects an 18-mound complex on the banks of Mound Lake, an oxbow lake of the Arkansas River. The site was occupied from the 7th to the 11th century.
 
-**Why it matters** (26 words): The site is designated as a National Historic Landmark and was occupied from the 7th to the 11th century by indigenous ancestors of regional Native Americans.
+**Why it matters** (26 words): The site is a National Historic Landmark that preserves the tallest surviving prehistoric mounds in Arkansas built by indigenous ancestors for religious, political, and ceremonial purposes.
 
 ## Village Creek State Park (`arvillagecreek`)
 
-**Story** (25 words): Village Creek State Park includes lakes and wetlands in Arkansas, USA. It is one of two state parks in the United States with this name.
+**Story** (27 words): Village Creek State Park is located in the United States, specifically in Arkansas. The park can refer to either of two state parks in the United States.
 
-**Why it matters** (14 words): The park provides a habitat for various species including the cardinalflower, tuftedtitmouse, and northerncardin.
+**Why it matters** (15 words): The park includes species occurrence records and records of feeding links from Global Biotic Interactions.
 
 ## Withrow Springs State Park (`arwithrowsprings`)
 
@@ -56,9 +50,9 @@
 
 ## Homolovi Ruins State Park (`azhomoloviruins`)
 
-**Story** (41 words): Homolovi Ruins State Park is located in Arizona, United States, preserving over 300 Ancestral Puebloan archaeological sites. The park is situated on a floodplain of the Little Colorado River and features seven separate pueblo ruins built between approximately 1260 and 1400.
+**Story** (41 words): Homolovi Ruins State Park is a state park of Arizona, United States, located just over a mile north of Winslow, Arizona. The park preserves over 300 Ancestral Puebloan archaeological sites, including seven separate pueblo ruins built between approximately 1260 and 1400.
 
-**Why it matters** (30 words): This fertile area preserves ancestral Hopi villages that are considered spiritually alive. The park also provides habitat for a bird checklist of over 100 species, including hawks and golden eagles.
+**Why it matters** (39 words): The park is on a floodplain of the Little Colorado River where ancestral Hopi people once grew crops like cotton, corn, beans, and squash. Today, the park preserves these important ancestral Hopi villages and features historical exhibits and wildlife.
 
 ## Jerome State Historic Park (`azjeromestatehisto`)
 
@@ -89,4 +83,10 @@
 **Story** (45 words): Oracle State Park preserves 3,948 acres in Arizona, United States, in the northeastern foothills of the Santa Catalina Mountains. It serves as a wildlife refuge and features more than 15 miles of hiking trails. Animals such as ringtails, cougars, and mule deer inhabit the park.
 
 **Why it matters** (34 words): The park protects a designated wildlife refuge and acts as an environmental learning center offering natural history and environmental education programs. In 2014, the International Dark-Sky Association designated it as a Dark Sky Park.
+
+## Patagonia Lake State Park (`azpatagonialake`)
+
+**Story** (40 words): Patagonia Lake State Park is a state park of Arizona, United States, containing Patagonia Lake. The 250-acre lake is habitat for reproducing largemouth bass, black crappie, bluegill, green sunfish, flathead catfish, threadfin shad, redear sunfish, channel catfish, and American bullfrogs.
+
+**Why it matters** (27 words): The 873-acre preserve protects a magnificent example of the rare Fremont cottonwood-Goodding willow riparian forest, with some trees more than 100 feet tall and 130 years old.
 

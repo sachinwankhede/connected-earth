@@ -1,17 +1,5 @@
 # REVIEW-17.md
 
-## Lake Wapello State Park (`ialakewapello`)
-
-**Story** (36 words): Lake Wapello State Park is located in Davis County in the U.S. state of Iowa, west of the town of Drakesville. The park focuses on recreational use of Lake Wapello, which is a 289-acre natural lake.
-
-**Why it matters** (17 words): The park contains Lake Wapello and features several hiking trails, including a 6.6-mile trail circumnavigating the lake.
-
-## Ledges State Park (`ialedges`)
-
-**Story** (44 words): Ledges State Park is located in Boone County, Iowa, United States, designated in 1924 as one of the first state parks. It features a sandstone gorge carved by Pea's Creek, a tributary of the Des Moines River, with bluffs up to 100 feet high.
-
-**Why it matters** (31 words): The park played an important role in the reintroduction of white-tailed deer across Iowa following the species's decline and extirpation from most parts of the state by the early 20th century.
-
 ## Nine Eagles State Park (`ianineeagles`)
 
 **Story** (37 words): Nine Eagles State Park covers 1,100 acres in Decatur County, Iowa, United States, near Davis City. Located within a hilly area, it includes a 64-acre lake and 9 miles of hiking trails through forest and prairie landscapes.
@@ -89,4 +77,16 @@
 **Story** (39 words): Farragut State Park is a public recreation area in northern Idaho at the southern tip of Lake Pend Oreille in the Coeur d'Alene Mountains. The 4,000-acre state park was formerly the Farragut Naval Training Station during World War II.
 
 **Why it matters** (20 words): The residential animals of this state park include bass, trout, white-tailed deer, moose, elk, mountain goat, cougar, and black bear.
+
+## Glade Creek State Park (`idgladecreek`)
+
+**Story** (29 words): Glade Creek State Park is located in Idaho, USA. The species recorded here include dwarf red whortleberry, bearberry honeysuckle, bog bilberry, scrub pine, Engelmann spruce, and Cascade mountain ash.
+
+**Why it matters** (28 words): The park provides a habitat for various animals such as the pinesiskin, American red squirrel, Common Raven, American robin, red-breasted nuthatch, ruby-crowned kinglet, yellow-rumped warbler, and red fox.
+
+## Harriman State Park (`idharriman`)
+
+**Story** (56 words): Harriman State Park is a public recreation area situated on the 11,000-acre Harriman Wildlife Refuge in eastern Idaho, United States. It serves as a habitat for various wildlife, including elk, moose, sandhill cranes, trumpeter swans, and the occasional black or grizzly bear. Henrys Fork, a fly-fishing stream of note, winds through park meadows for eight miles.
+
+**Why it matters** (37 words): Two-thirds of the trumpeter swans that winter in the contiguous United States spend the season in Harriman State Park. The state park is located within the Henry's Fork Caldera, which is part of the Greater Yellowstone Ecosystem.
 

@@ -1,28 +1,28 @@
 {
  "verdict": "flag",
  "problems": [
-  "The text claims the site was chosen because of the Little Red River basin, but the source text states the lake was built on the Little River and mentions the Little River basin."
+  "The site was chosen because of the important role the various lakes in the Little Red River basin play in controlling flooding on the Red River below Lake Texoma."
  ],
- "reason": "The text contains a factual error regarding the geographical basin associated with the park's location compared to the source text.",
+ "reason": "The source text states the lake is on the Little River, not the Little Red River, and the explanation provided in the source text for the site's selection is factually incorrect regarding the river basin.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Millwood State Park is a public recreation area located in Arkansas, USA. It is known for fishing and wildlife habitats along Millwood Lake. The park was established on April 1, 1976.",
- "matters": "The site was chosen because of the important role the lakes in the Little Red River basin play in controlling flooding on the Red River.",
+ "story": "Millwood State Park is located in Arkansas, USA. It is a public recreation area known for its fishing and wildlife habitats. The site became a state park on April 1, 1976.",
+ "matters": "The site was chosen because of the important role the various lakes in the Little Red River basin play in controlling flooding on the Red River below Lake Texoma.",
  "id": "armillwood",
  "name": "Millwood State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 1702,
-  "candidatesTokenCount": 88,
-  "totalTokenCount": 1790,
+  "promptTokenCount": 1706,
+  "candidatesTokenCount": 102,
+  "totalTokenCount": 1808,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1702
+    "tokenCount": 1706
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-14T12:31:21+00:00",
- "rejected": "The text claims the site was chosen because of the Little Red River basin, but the source text states the lake was built on the Little River and mentions the Little River basin."
+ "at": "2026-12-23T17:50:47+00:00",
+ "rejected": "The site was chosen because of the important role the various lakes in the Little Red River basin play in controlling flooding on the Red River below Lake Texoma."
 }

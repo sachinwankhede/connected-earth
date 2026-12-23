@@ -1,17 +1,5 @@
 # REVIEW-09.md
 
-## Beaver Brook State Park (`ctbeaverbrookstate`)
-
-**Story** (42 words): Beaver Brook State Park is an undeveloped public recreation area covering 401 acres in Connecticut. The state park encompasses Bibbins Pond and features Beaver Brook running through the area. It was acquired in the 1950s using funds bequeathed by George Dudley Seymour.
-
-**Why it matters** (27 words): The park provides a habitat for various species such as trout, bobcats, and white-footed mice. It includes Bibbins Pond, which offers fishing and a seasonal boat launch.
-
-## Black Rock State Park (`ctblackrock`)
-
-**Story** (40 words): Black Rock State Park is a forest covering 444 acres in the town of Watertown, Connecticut, originating in 1926. It is known for its large rock face called Black Rock, which offers views of Thomaston, Watertown, and portions of Waterbury.
-
-**Why it matters** (20 words): The park adjoins Mattatuck State Forest and is crossed by the Mattatuck Trail, offering scenic views of the Naugatuck Valley.
-
 ## Bluff Point State Park (`ctbluffpoint`)
 
 **Story** (40 words): Bluff Point State Park is an undeveloped peninsula located between the Poquonnock River and Mumford Cove on Long Island Sound in the town of Groton, Connecticut. The 806 acres encompass a barrier beach, steep cliffs, forested sections, and tidal wetlands.
@@ -20,9 +8,9 @@
 
 ## Burr Pond State Park (`ctburrpond`)
 
-**Story** (33 words): Burr Pond State Park is a forest and public recreation area covering 438 acres in the town of Torrington, Connecticut. It surrounds Burr Pond, an 85-acre man-made body of water created in 1851.
+**Story** (31 words): Burr Pond State Park is located in Connecticut, USA, and covers 438 acres in the town of Torrington. It surrounds Burr Pond, an 85-acre man-made body of water created in 1851.
 
-**Why it matters** (21 words): The park is adjacent to Paugnut State Forest. A trail across Paugnut State Forest connects the park with Sunnybrook State Park.
+**Why it matters** (16 words): The 2-mile-long John Muir Trail across Paugnut State Forest connects the park with Sunnybrook State Park.
 
 ## Devil's Hopyard State Park (`ctdevilshopyard`)
 
@@ -38,19 +26,19 @@
 
 ## Haystack Mountain State Park (`cthaystackmountain`)
 
-**Story** (42 words): Haystack Mountain State Park is a forest located in Connecticut, USA, featuring a stone observation tower built in 1929 at the summit of 1,680-foot Haystack Mountain. The park is a public recreation area in Norfolk, Connecticut, offering hiking, picnicking, and cross-country skiing.
+**Story** (43 words): Haystack Mountain State Park is a public recreation area located in Norfolk, Connecticut, on 1,680-foot Haystack Mountain. Built in 1929, the park features a stone observation tower donated by Ellen Battell Stoeckel. The tower provides views of three states and Long Island Sound.
 
-**Why it matters** (25 words): The park provides views of three states and Long Island Sound from its observation tower. The land and tower were donated by Ellen Battell Stoeckel.
+**Why it matters** (25 words): The state park offers opportunities for hiking, picnicking, and cross-country skiing, and features a stone observation tower listed on the National Register of Historic Places.
 
 ## Hopeville Pond State Park (`cthopevillepond`)
 
-**Story** (47 words): Hopeville Pond State Park is located in Connecticut, USA, on Hopeville Pond in Griswold. A portion of the state park occupies the site of the lost village of Hopeville. The park features a forest and offers trails for hiking and biking, plus camping, fishing, swimming, and boating.
+**Story** (47 words): Hopeville Pond State Park is located in Griswold, Connecticut, on Hopeville Pond, which is an impoundment of the Pachaug River. A portion of the 554-acre state park occupies the site of the lost village of Hopeville. The Civilian Conservation Corps developed the state park in the 1930s.
 
-**Why it matters** (24 words): The park includes Hopeville Pond, an impoundment of the Pachaug River. The Mohegan people historically constructed stone weirs to harvest fish from the river.
+**Why it matters** (35 words): The park manager's house is the Avery House, dating to around 1770 and listed on the National Register of Historic Places. The Mohegan people historically constructed stone weirs to harvest fish from the Pachaug River.
 
 ## Hurd State Park (`cthurd`)
 
-**Story** (52 words): Hurd State Park is a forest located on the east bank of the Connecticut River in the town of East Hampton, Connecticut. Named for the Hurd family who arrived in 1710, the state purchased the first 150 acres in 1914. It is a public recreation area offering hiking, picnicking, and mountain biking.
+**Story** (44 words): Hurd State Park is a public recreation area located on the east bank of the Connecticut River in the town of East Hampton, Connecticut. The state purchased the first 150 acres of the park in 1914, and it is named for the Hurd family.
 
 **Why it matters** (28 words): The park lies adjacent to George Dudley Seymour State Park and is one of four Connecticut state parks that offer primitive camping for boaters on the Connecticut River.
 
@@ -89,4 +77,16 @@
 **Story** (56 words): Mooween State Park is a public recreation area covering 577 acres in the town of Lebanon, Connecticut. The park offers hiking and mountain biking plus fishing and boating on 127-acre Red Cedar Lake. The grounds were the home of a summer camp for boys from 1921 through 1960 before the state purchased the site in 1989.
 
 **Why it matters** (18 words): The park provides a natural habitat for wildlife species in Connecticut, including the black bear, bobcat, and coyote.
+
+## Mount Riga State Park (`ctmountrigastatepa`)
+
+**Story** (28 words): Mount Riga State Park is an undeveloped public recreation area located in the town of Salisbury, Connecticut, USA. The state park offers opportunities for hiking and bow hunting.
+
+**Why it matters** (29 words): The Undermountain Trail connects to the northernmost section of the Appalachian Trail in Connecticut from the trail head at Mount Riga State Park's parking lot on Connecticut Route 41.
+
+## Old Furnace State Park (`ctoldfurnace`)
+
+**Story** (55 words): Old Furnace State Park is a forest located in the town of Killingly, Connecticut, USA. Established in 1909 and transferred to the state in 1918, it covers 367 acres at an elevation of 390 feet. The park is adjacent to Ross Pond State Park and features man-made ponds, streams, wetlands, and a second growth forest.
+
+**Why it matters** (30 words): Since the end of the industrial era, the trees have come back to form a second growth forest of deciduous and coniferous trees, providing habitats for a variety of wildlife.
 

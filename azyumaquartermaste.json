@@ -1,21 +1,21 @@
 {
- "story": "Yuma Quartermaster Depot State Historic Park is an Arizona state park in the city of Yuma, Arizona, US. The park includes five buildings left over from the quartermaster depot days. The Yuma Quartermaster Depot was an important quartermaster depot during the 1870s.",
- "matters": "Goods were shipped up the Colorado River from the Gulf of California and stored at Yuma for distribution to the desert frontier forts in the Southwestern United States territories.",
+ "story": "Yuma Quartermaster Depot State Historic Park is an Arizona state park in the city of Yuma, Arizona, US. The depot was established by the U.S. Army in 1864 to store and distribute supplies to frontier army posts.",
+ "matters": "The site was an important quartermaster depot during the 1870s, where goods were shipped up the Colorado River for distribution to the desert frontier forts in the Southwestern United States territories.",
  "id": "azyumaquartermaste",
  "name": "Yuma Quartermaster Depot State Historic Park",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 2422,
+  "promptTokenCount": 2460,
   "candidatesTokenCount": 106,
-  "totalTokenCount": 2528,
+  "totalTokenCount": 2566,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2422
+    "tokenCount": 2460
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-14T11:46:36+00:00"
+ "at": "2026-12-23T17:41:30+00:00"
 }
