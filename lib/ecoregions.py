@@ -49,6 +49,36 @@ def read(data):
     return out
 
 
+def union(groups):
+    """One outline from several neighbouring ecoregions (the Amazon is many): an edge two of them share is a border inside the region and is dropped, the edges left are joined back into rings, and a ring
+    inside another is dropped (a region that fills a hole of its neighbour; outlines keep outer rings only)."""
+    edges = {}
+    for rings in groups:
+        for r in rings:
+            pts = [(round(x, 6), round(y, 6)) for x, y in r]
+            for a, b in zip(pts, pts[1:]):
+                if a == b: continue
+                k = (a, b) if a < b else (b, a)
+                edges[k] = edges.get(k, 0) + 1
+    near = {}
+    for (a, b), n in edges.items():
+        if n % 2: near.setdefault(a, []).append(b); near.setdefault(b, []).append(a)
+    out = []
+    for start in list(near):
+        while near[start]:
+            ring = [start]; at = start
+            while near[at]:
+                nxt = near[at].pop(); near[nxt].remove(at); ring.append(nxt); at = nxt
+                if at == start: break
+            if len(ring) >= 4 and ring[0] == ring[-1]: out.append(ring)
+    def box(r): xs, ys = zip(*r); return min(xs), min(ys), max(xs), max(ys)
+    boxes = [box(r) for r in out]
+    def held(i):
+        (x1, y1), (x2, y2) = out[i][0], out[i][1]; x, y = (x1 + x2) / 2, (y1 + y2) / 2
+        return any(j != i and boxes[j][0] <= x <= boxes[j][2] and boxes[j][1] <= y <= boxes[j][3] and inside(x, y, [out[j]]) for j in range(len(out)))
+    return [r for i, r in enumerate(out) if not held(i)]
+
+
 _cache = {}
 
 

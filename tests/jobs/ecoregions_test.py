@@ -23,5 +23,13 @@ class T(unittest.TestCase):
         self.assertEqual(list(r), ['Desert']); self.assertEqual(len(r['Desert']), 1)
         self.assertTrue(ecoregions.inside(0.5, 0.5, r['Desert'])); self.assertFalse(ecoregions.inside(2, 0.5, r['Desert']))
 
+    def test_union_drops_shared_borders_and_nested_rings(self):
+        sq = lambda x, y, n=1.0: [(x, y), (x, y + n), (x + n, y + n), (x + n, y), (x, y)]
+        two = ecoregions.union([[sq(0, 0)], [sq(1, 0)]])
+        self.assertEqual(len(two), 1); self.assertTrue(ecoregions.inside(0.5, 0.5, two)); self.assertTrue(ecoregions.inside(1.5, 0.5, two))
+        self.assertNotIn(((1.0, 0.0), (1.0, 1.0)), [tuple(p) for p in zip(two[0], two[0][1:])])
+        held = ecoregions.union([[sq(0, 0, 4)], [sq(1, 1)]])   # a region filling a hole of its neighbour: outer rings only
+        self.assertEqual(len(held), 1); self.assertTrue(ecoregions.inside(1.5, 1.5, held))
+
 
 if __name__ == '__main__': unittest.main()
