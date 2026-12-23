@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The text accurately reflects the species listed in the source data and is written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Jekyll Island State Park is located in Georgia, USA. It is home to wildlife including the whitetaileddee, bobcat, and raccoon.",
+ "matters": "The park provides a habitat for various recorded species and supports a local community of animals and plants.",
+ "id": "gajekyllisland",
+ "name": "Jekyll Island State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1560,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1605,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1560
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T18:30:45+00:00"
+}

@@ -1,35 +1,5 @@
 # REVIEW-82.md
 
-## Northeast Greenland National Park (`xgreenland`)
-
-**Story** (39 words): Northeast Greenland National Park is the world's largest national park, protecting 972,000 km2 of the interior and northeastern coast of Greenland. Established in 1974, it is the northernmost national park in the world and has no permanent human population.
-
-**Why it matters** (31 words): The park provides a crucial home for coastal populations of musk oxen, polar bears, walrus, and Arctic wolves, as well as a large portion of the world population of musk oxen.
-
-## Mount Nimba Strict Nature Reserve (`xguinea`)
-
-**Story** (33 words): Mount Nimba Strict Nature Reserve covers 175.4 km2 in Guinea and Côte d'Ivoire. Established in 1943 and 1944, it is a protected area and UNESCO World Heritage Site featuring exceptional flora and fauna.
-
-**Why it matters** (26 words): The reserve lies within the Guinean Forests of West Africa Biodiversity Hotspot and shelters rare animals such as the western chimpanzee and the Nimba otter shrew.
-
-## Bijagós Archipelago Biosphere Reserve (`xguineabissau`)
-
-**Story** (60 words): The Bijag3s Archipelago Biosphere Reserve is located in the Atlantic Ocean off the coast of Guinea-Bissau and consists of about 88 islands and islets spanning an area of 12,958 square kilometres. Declared a UNESCO Biosphere Reserve in 1996 and a World Heritage Site in 2025, the area features mangroves, palm forests, and coastal savanna supporting various waterbirds, flamingos, and pelicans.
-
-**Why it matters** (35 words): The mangroves play a crucial role for the reproduction of molluscs, fish, and sea turtles. The region is also the main habitat of the African gray parrot, which is an endangered species in the subregion.
-
-## Iwokrama Forest (`xguyana`)
-
-**Story** (34 words): Iwokrama Forest is a 3,716 square kilometres nature reserve located in central Guyana in the Guiana Shield. The area is covered with lowland tropical forest and is bordered by rivers, mountains, highlands, and savannahs.
-
-**Why it matters** (24 words): The reserve is part of the Guiana Shield and provides a natural habitat for various animals such as the jaguar and the black caiman.
-
-## Pic Macaya National Park (`xhaiti`)
-
-**Story** (47 words): Pic Macaya National Park is located in Haiti within the southern peninsula and the Massif de la Hotte. Founded in 1984, it encompasses more than 8,000 hectares and reaches a height of 2,347 meters at Pic Macaya. It features the country's last stand of virgin cloud forest.
-
-**Why it matters** (26 words): The park belongs to the Massif de la Hotte mountain range and supports endangered plant and animal life, including species endemic to the island of Hispaniola.
-
 ## Río Plátano Biosphere Reserve (`xhonduras`)
 
 **Story** (46 words): The Río Plátano Biosphere Reserve covers 5,250 square kilometers of the Gracias a Dios department region on the Caribbean coast of Honduras. Most of the reserve runs along the Río Plátano. It encompasses both mountainous and lowland tropical rainforest, full of diverse wildlife and plant life.
@@ -89,4 +59,34 @@
 **Story** (41 words): The Kerguelen Islands are a group of islands in the subantarctic region within the French Southern and Antarctic Lands. The main island, Grande Terre, is 6,675 square kilometres in area. The islands are home to the Kerguelen cabbage and king penguins.
 
 **Why it matters** (34 words): The Kerguelen Islands shelter the king penguin, which breeds on subantarctic islands. Since the end of the whaling and sealing era, most of the islands' species have been able to increase their population again.
+
+## Sharr Mountains National Park (`xkosovo`)
+
+**Story** (42 words): Sharr Mountains National Park covers 532.72 km2 of southern Kosovo on the northern Sharr Mountains. Declared in 1986 and re-established in 2012, it contains glacial lakes, alpine and periglacial landscapes, and numerous species of plants, mammals, birds, reptiles, amphibia, fish, and butterflies.
+
+**Why it matters** (32 words): The park falls entirely within the Balkan mixed forests terrestrial ecoregion of the Palearctic temperate broadleaf and mixed forests biome. It provides a home and habitat for diverse native wildlife and vegetation.
+
+## Bubiyan Island and Kuwait Bay (`xkuwait`)
+
+**Story** (38 words): Bubiyan Island and Kuwait Bay are located in Kuwait. Bubiyan Island is the largest island in the Kuwaiti coastal island chain with an area of 863 square kilometers and is mainly flat, with salt marshes covering some coasts.
+
+**Why it matters** (30 words): The Mubarak al-Kabeer reserve on Bubiyan Island is a Wetland of International Importance that serves as a stop-over for migrating birds and supports the world's largest breeding colony of crab-plover.
+
+## Issyk-Kul Biosphere Reserve (`xkyrgyz`)
+
+**Story** (43 words): Issyk-Kul Biosphere Reserve is located in eastern Kyrgyzstan and features Issyk-Kul Lake, an endorheic saline lake in the western Tian Shan mountains. Established in 1948 and covering the Issyk-Kul Region, the lake is fed by about 118 rivers, hot springs, and snow melt.
+
+**Why it matters** (33 words): The lake is a Ramsar site of globally significant biodiversity that supports large numbers of wintering waterfowl and endemic fish species, while forming part of the biosphere reserve established in the year 2000.
+
+## Nam Et-Phou Louey National Protected Area (`xlaos`)
+
+**Story** (34 words): Nam Et-Phou Louey National Park is a protected area in northern Laos, covering 4,107.1 km2 across Houaphan, Luang Prabang, and Xieng Khouang. It consists mainly of mountains and hills with a tropical monsoon climate.
+
+**Why it matters** (25 words): The area has a high level of biodiversity, sheltering endangered species such as the dhole and the sambar deer within its forests and river habitats.
+
+## Gauja National Park (`xlatvia`)
+
+**Story** (42 words): Gauja National Park in Latvia is the largest national park in the country, covering 917.86 km2 along the valley of the Gauja River. Forests cover about 47 percent of the territory, which features high biological diversity, rock outcrops, springs, and varied terrain.
+
+**Why it matters** (25 words): Since 2004, Gauja National Park has been part of the Natura 2000 network as a territory designated for the conservation of protected species and biotopes.
 

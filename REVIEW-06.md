@@ -1,5 +1,11 @@
 # REVIEW-06.md
 
+## Big Basin Redwoods State Park (`cabigbasinredwoods`)
+
+**Story** (39 words): Big Basin Redwoods State Park is located in California, USA, in Santa Cruz County. Established in 1902, it is California's oldest state park. It is home to the largest continuous stand of ancient coast redwoods south of San Francisco.
+
+**Why it matters** (21 words): The park is part of the Northern California coastal forests ecoregion and contains old-growth forest recognized by the Old-Growth Forest Network.
+
 ## Calaveras Big Trees State Park (`cacalaverasbigtree`)
 
 **Story** (42 words): Calaveras Big Trees State Park encompasses 6,498 acres in California, United States, located in Calaveras and Tuolumne counties. Preserving two groves of giant sequoia trees, it features the North Grove and the South Grove. Part of the natural area is old-growth forest.
@@ -83,10 +89,4 @@
 **Story** (40 words): Pacheco State Park is a California State Park located in California, USA, containing 6,890 acres. Created in 1997, the park is known for its vistas of the Central Valley and the Santa Clara Valley, and displays colorful wildflowers in spring.
 
 **Why it matters** (31 words): Wildlife in the park includes tule elk, deer, bobcat, coyote, fox, several varieties of hawks, and golden eagles. Park land is still used for cattle grazing during the winter and spring.
-
-## Point Mugu State Park (`capointmugu`)
-
-**Story** (46 words): Point Mugu State Park is located in the Santa Monica Mountains National Recreation Area in Southern California. It features oceanfront beaches, chaparral-covered mountains, and two major canyons with seasonal rivers. The park adjoins Mugu Lagoon, which is a protected area within Naval Air Station Point Mugu.
-
-**Why it matters** (25 words): The western terminus of the Backbone Trail, a multi-use long-distance trail extending nearly 70 miles across the Santa Monica Mountains, is located in the park.
 

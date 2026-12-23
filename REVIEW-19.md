@@ -1,35 +1,5 @@
 # REVIEW-19.md
 
-## Adeline Jay Geo-Karis Illinois Beach State Park (`iladelinejaygeokar`)
-
-**Story** (41 words): Adeline Jay Geo-Karis Illinois Beach State Park spans 4,160 acres along Lake Michigan in northeast Illinois. It includes six miles of shoreline, dune areas, wetlands, prairie, and black oak savanna. The park was created starting in 1948 and renamed in 2010.
-
-**Why it matters** (27 words): Together with lands to the north, it forms the Chiwaukee Prairie Illinois Beach Lake Plain, which is an internationally recognized wetland of importance under the Ramsar Convention.
-
-## Buffalo Rock State Park (`ilbuffalorock`)
-
-**Story** (42 words): Buffalo Rock State Park is an Illinois state park on 298 acres in LaSalle County, Illinois, United States. Its sandstone bluffs were carved by the Illinois River, and the park features the Effigy Tumuli art exhibit with five earth art animal sculptures.
-
-**Why it matters** (35 words): The park provides a home and viewing opportunities for many animals, including three American bison, bald eagles, and white-tailed deer. Its trails and sandstone bluffs connect visitors to the natural landscape of the Illinois River.
-
-## Cahokia Mounds State Historical Site (`ilcahokiamoundssta`)
-
-**Story** (24 words): Cahokia Mounds State Historical Site is a forest located in Illinois, USA. It is home to animals such as the whitetaileddee and the groundhog.
-
-**Why it matters** (14 words): The site records species in the area and forms part of the region's environment.
-
-## Castle Rock State Park (`ilcastlerock`)
-
-**Story** (40 words): Castle Rock State Park is a state park in Illinois, United States. One of two parks by this name in the United States, it is home to various plants and animals such as the Eastern white pine and white-tailed deer.
-
-**Why it matters** (25 words): It supports many recorded species like the Black-capped Chickadee and white-tailed deer, which interact with plants like the Eastern white pine within the United States.
-
-## Cave-in-Rock State Park (`ilcaveinrock`)
-
-**Story** (50 words): Cave-in-Rock State Park covers 204 acres in Hardin County, Illinois, in the United States. The main feature is a historic riverside cave worn into the limestone bluffs of the Ohio River by wind, water, and earthquakes. Native Americans used the cave for thousands of years, and outlaws later hid there.
-
-**Why it matters** (31 words): The park provides public access to the Ohio River for camping and hiking, including hikes to the historic cave. It has been a recognized landmark of river tourism since the 1810s.
-
 ## Chain O'Lakes State Park (`ilchainolakes`)
 
 **Story** (40 words): Chain O'Lakes State Park is a 2,793-acre Illinois state park located in the United States. It sits at the inlet of the Fox River into the Chain O'Lakes in Lake and McHenry counties, within the suburban wildlife of Chicago, Illinois.
@@ -89,4 +59,34 @@
 **Story** (35 words): Moraine Hills State Park is an Illinois state park covering 2,200 acres in McHenry County, United States. Opened to the public in October 1976, it surrounds Lake Defiance and includes land near the Fox River.
 
 **Why it matters** (18 words): The park provides a natural area in Illinois where various local species and the decomposer community are recorded.
+
+## Nauvoo State Park (`ilnauvoo`)
+
+**Story** (41 words): Nauvoo State Park is an Illinois state park on 148 acres in Hancock County, Illinois, United States near the banks of the Mississippi River. It contains a 13-acre manmade lake named Lake Horton, the Rheinberger House Museum, and Illinois’ oldest vineyard.
+
+**Why it matters** (22 words): Lake Horton is stocked with largemouth bass, channel catfish, and bluegill, while deer, skunks, opossum, and raccoon are among the native animals.
+
+## Pyramid State Recreation Area (`ilpyramid`)
+
+**Story** (48 words): Pyramid State Recreation Area is the largest state recreation area in Illinois, containing 19,701 acres in Perry County. It is almost entirely made up of land that was strip mined for coal. The park features 24 separate lakes and bodies of water, along with 16.5 miles of trails.
+
+**Why it matters** (31 words): The Audubon Society has listed the recreation area as an Important Bird Area of Illinois because of its extensive grasslands and its service as a territory for wetland birds and owls.
+
+## Rock Cut State Park (`ilrockcut`)
+
+**Story** (46 words): Rock Cut State Park is a state park of the U.S. state of Illinois located in Winnebago County. It covers 3,254 acres and envelops Pierce Lake and Olson Lake. Wildlife and plants grow abundantly due to the plentiful supply of water and moisture throughout the park.
+
+**Why it matters** (26 words): Rock Cut State Park has one of the largest and few remaining grassland and wildflower prairies left. Waterfowl, hawks, and other birds can be frequently spotted.
+
+## Siloam Springs State Park (`ilsiloamsprings`)
+
+**Story** (44 words): Siloam Springs State Park is an Illinois state park on 3,323 acres in Adams and Brown counties, Illinois, United States. It features flatlands, forested gullies, steep wooded valleys, ridge tops, and scenic crests, and is home to deer, wild turkeys, squirrels, rabbits, and raccoons.
+
+**Why it matters** (26 words): The park provides a natural home for several species native to Illinois and contains deciduous woodlands consisting of white oak, red oak, and shagbark hickory timber.
+
+## Silver Springs State Fish and Wildlife Area (`ilsilversprings`)
+
+**Story** (48 words): Silver Springs State Fish and Wildlife Area is an Illinois state park on 1,350 acres in Kendall County, Illinois, United States. Established in the late 1960s, the park is named for the natural spring within its boundaries and features four distinct bodies of water including the Fox River.
+
+**Why it matters** (23 words): The park includes areas of native prairie restoration and deciduous forests and wetlands that are populated with species of mammals, birds, and insects.
 

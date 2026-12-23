@@ -1,22 +1,22 @@
 {
- "story": "Colt Creek State Park is a 5,067-acre park located in Central Florida within the Green Swamp Wilderness Area. Opened on January 20, 2007, this pristine wilderness features pine flatwoods, cypress domes, open pastures, and three lakes. It is home to animals like the American bald eagle, Southern fox squirrel, gopher tortoise, white-tailed deer, wild turkey, and bobcat.",
- "matters": "The park is part of the Green Swamp Wilderness Area, serving as a major recharge area for the Floridan Aquifer and helping supply drinking water to millions of Florida residents. Water flowing from the property eventually makes its way into four of Florida's major rivers.",
+ "story": "Colt Creek State Park is a Florida State Park in Central Florida, 16 miles north of Lakeland. The 5,067-acre park is nestled within the Green Swamp Wilderness Area and opened to the public on January 20, 2007. It is home to many animal species including the American bald eagle, Southern fox squirrel, gopher tortoise, white-tailed deer, wild turkey and bobcat.",
+ "matters": "The land plays an important role within the floodplain of the Green Swamp region since the water that flows off the property eventually makes its way to four of Florida's major rivers. It is part of the Green Swamp Wilderness Area, which is a major recharge area for the Floridan Aquifer.",
  "id": "flcoltcreek",
  "name": "Colt Creek State Park",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 3262,
-  "candidatesTokenCount": 151,
-  "totalTokenCount": 3413,
+  "promptTokenCount": 4079,
+  "candidatesTokenCount": 163,
+  "totalTokenCount": 4242,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 3262
+    "tokenCount": 4079
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-14T12:12:35+00:00",
- "rejected": "matters has 45 words (limit 40)"
+ "at": "2026-12-23T18:17:43+00:00",
+ "rejected": "matters has 51 words (limit 40)"
 }

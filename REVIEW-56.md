@@ -1,35 +1,5 @@
 # REVIEW-56.md
 
-## Lake Mineral Wells State Park & Trailway (`txlakemineralwells`)
-
-**Story** (28 words): Lake Mineral Wells State Park & Trailway is a state park located in Mineral Wells, Parker County, Texas, United States. It opened in 1981 and covers 3,282.5 acres.
-
-**Why it matters** (20 words): It is the only state park in Texas which protects part of the Western Cross Timbers and Mineral Wells Trailway.
-
-## Lake Somerville Trailway State Park (`txlakesomervilletr`)
-
-**Story** (27 words): Lake Somerville Trailway State Park is located in Texas, USA. It is home to many species such as the American beauty-berry, Yaupon, Purple Passionflower, and White-tailed deer.
-
-**Why it matters** (21 words): The park supports various animals and plants that interact within the region, including the Northern Cardinal, Raccoon, and Black Rat Snake.
-
-## Monahans Sandhills State Park (`txmonahanssandhill`)
-
-**Story** (49 words): Monahans Sandhills State Park is a 3,840-acre state park located in the southern Llano Estacado in Ward County and Winkler County, Texas, United States. Opened in 1957, the park features sand dunes up to 70 feet high. Animals such as the American badger and coyote are relatively common here.
-
-**Why it matters** (31 words): Although desert-like, the park is part of a semi-arid ecosystem characterized by groundwater and windblown sand. Small groves of Havard oaks help stabilize the sand dunes with their extensive root systems.
-
-## Mustang Island State Park (`txmustangisland`)
-
-**Story** (60 words): Mustang Island State Park covers 3,954 acres on a coastal barrier island in Nueces County, Texas, United States, and opened to the public in 1979. Believed to have formed around 2,500 years ago, the island features sand dunes and a 5-mile beachfront on the Gulf of Mexico. Animals living there include the coyote, alongside many waterfowl, shorebirds, and migratory songbirds.
-
-**Why it matters** (34 words): The coastal barrier island is dependent upon sand dunes for protection from storms and the sea. The sand dunes are held in place by drought-resistant vegetation such as sea oats and beach morning glory.
-
-## Palo Duro Canyon State Park (`txpalodurocanyon`)
-
-**Story** (36 words): Palo Duro Canyon State Park is a state park located in Texas, United States. Opened in 1934, the park covers 28,000 acres. Two threatened species live here: the Palo Duro mouse and the Texas horned lizard.
-
-**Why it matters** (19 words): Two threatened species, the Palo Duro mouse and the Texas horned lizard, live in Palo Duro Canyon State Park.
-
 ## Palo Pinto Mountains State Park (`txpalopintomountai`)
 
 **Story** (35 words): Palo Pinto Mountains State Park is a 4,871-acre state park in Palo Pinto and Stephens County, Texas, near the City of Strawn. It surrounds Tucker Lake and is located in the Western Cross Timbers Ecoregion.
@@ -89,4 +59,34 @@
 **Story** (35 words): Agate Fossil Beds National Monument is a U.S. National Monument near Harrison, Nebraska, featuring a valley of the Niobrara River. Authorized on June 5, 1965, and established on June 14, 1997, it preserves grass-covered plains.
 
 **Why it matters** (20 words): The site is best known for a large number of well-preserved Miocene fossils found on Carnegie Hill and University Hill.
+
+## Alligator River National Wildlife Refuge (`usalligatorrivernational`)
+
+**Story** (39 words): The Alligator River National Wildlife Refuge is a 152,000-acre National Wildlife Refuge located in eastern North Carolina along the Atlantic Coast. It was established on March 14, 1984. The refuge attracts visitors worldwide for its red wolf howling programs.
+
+**Why it matters** (27 words): Refuge objectives are to protect and preserve unique wetland habitat types and associated wildlife species, including endangered species such as red wolves, red-cockaded woodpeckers and American alligators.
+
+## Apache National Forest (`usapachenationalforest`)
+
+**Story** (33 words): Apache National Forest was established by the U.S. Forest Service in Arizona and New Mexico on July 1, 1908. It includes four wilderness areas that are part of the National Wilderness Preservation System.
+
+**Why it matters** (17 words): In 1974 the entire forest was administratively combined with Sitgreaves National Forest to create Apache-Sitgreaves National Forests.
+
+## Apostle Islands National Lakeshore (`usapostleislandsnational`)
+
+**Story** (40 words): The Apostle Islands National Lakeshore consists of 21 islands and shoreline encompassing 69,540 acres in northern Wisconsin, on the shore of Lake Superior. Established in 1970, it is known for its historic lighthouses, sandstone sea caves, and old-growth remnant forests.
+
+**Why it matters** (26 words): The national lakeshore contains natural animal habitats and supports larger wildlife such as white-tailed deer and black bears, alongside smaller mammals and over 800 plant species.
+
+## Arapaho National Wildlife Refuge (`usarapahonationalwildlif`)
+
+**Story** (36 words): Arapaho National Wildlife Refuge is a United States National Wildlife Refuge located in north-central Colorado. Established in 1967, it was created in part to furnish waterfowl with a suitable place to nest and rear their young.
+
+**Why it matters** (27 words): The refuge manages and protects natural resources for future generations and was established to offset losses of nesting habitat in the prairie wetland region of the Midwest.
+
+## Aroostook National Wildlife Refuge (`usaroostooknationalwildl`)
+
+**Story** (52 words): Aroostook National Wildlife Refuge is located in Aroostook County, Maine, on part of the former Loring Air Force Base. Established in 1998, it covers 5,252 acres and features forested upland, meadows, and wetlands. The vegetated tops of Cold War era concrete bunkers now serve as habitat for a variety of wildlife species.
+
+**Why it matters** (35 words): In a region where the landscape is dominated by agricultural crops such as potatoes and broccoli, Aroostook National Wildlife Refuge protects valuable wildlife habitat. The variety of habitat types attracts a diversity of wildlife species.
 

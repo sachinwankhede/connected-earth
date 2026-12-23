@@ -1,21 +1,21 @@
 {
- "story": "Jekyll Island State Park is located in Georgia, USA, featuring lakes and wetlands. It is home to many recorded species including the bobcat, raccoon, whitetaileddee, and liveoak.",
- "matters": "It supports a diverse community of animals and plants like the northerncardin, carolinachicka, and greenanole within the Georgia ecosystem.",
+ "story": "Jekyll Island State Park is located in Georgia, USA. It is home to wildlife including the whitetaileddee, bobcat, and raccoon.",
+ "matters": "The park provides a habitat for various recorded species and supports a local community of animals and plants.",
  "id": "gajekyllisland",
  "name": "Jekyll Island State Park",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 1608,
-  "candidatesTokenCount": 84,
-  "totalTokenCount": 1692,
+  "promptTokenCount": 1642,
+  "candidatesTokenCount": 64,
+  "totalTokenCount": 1706,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1608
+    "tokenCount": 1642
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-14T12:21:41+00:00"
+ "at": "2026-12-23T18:19:44+00:00"
 }

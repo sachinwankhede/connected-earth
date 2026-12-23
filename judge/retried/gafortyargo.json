@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text states the fort was built in 1793, while the source text states it was built in 1792."
+ ],
+ "reason": "The date provided in the STORY text contradicts the date explicitly mentioned in the SOURCE TEXT.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Fort Yargo State Park is an 1,816-acre U.S. state park located in Winder, Georgia, situated between Athens and Atlanta. The park features a 260-acre lake with a public beach and a log fort built in 1793.",
+ "matters": "The park hosts Camp Will-A-Way, an accessible camp designed for individuals with developmental disabilities, in partnership with Camp Twin Lakes.",
+ "id": "gafortyargo",
+ "name": "Fort Yargo State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2422,
+  "candidatesTokenCount": 76,
+  "totalTokenCount": 2498,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2422
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-04T14:30:24+00:00",
+ "rejected": "The text states the fort was built in 1793, while the source text states it was built in 1792."
+}

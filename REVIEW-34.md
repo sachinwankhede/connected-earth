@@ -1,35 +1,5 @@
 # REVIEW-34.md
 
-## Long Branch State Park (`molongbranch`)
-
-**Story** (53 words): Long Branch State Park occupies 1,828 acres adjacent to the Long Branch Reservoir in Macon County, Missouri. Created in 1983, the public recreation area consists of three units located some two miles west of Macon. The large public acreage surrounding the lake provides opportunities for viewing white-tailed deer, wild turkey, and migratory waterfowl.
-
-**Why it matters** (19 words): The park provides opportunities for viewing white-tailed deer, wild turkey, and migratory waterfowl in the U.S. state of Missouri.
-
-## Meramec State Park (`momeramec`)
-
-**Story** (37 words): Meramec State Park is a public recreation area located near Sullivan, Missouri, along the Meramec River. Acquired by the state in 1927, the park features diverse ecosystems such as hardwood forests and glades, alongside over 40 caves.
-
-**Why it matters** (33 words): The park borders the Meramec Conservation Area. It was once threatened by a dam project that would have permanently flooded much of the area and imperiled many species, including the endangered Indiana bat.
-
-## Middle Mississippi River National Wildlife Refuge (`momiddlemississippi`)
-
-**Story** (38 words): The Middle Mississippi River National Wildlife Refuge is located on the Mississippi River downstream from St. Louis, Missouri, and was established in May 2000. It consists of three parcels of Mississippi River bottomland, nearly all of it wetland.
-
-**Why it matters** (30 words): This refuge was created in response to the Great Flood of 1993, and the Fish and Wildlife Service plans to slowly return the parcels to the status of semi-natural bottomlands.
-
-## Morris State Park (`momorris`)
-
-**Story** (29 words): Morris State Park is a public recreation area consisting of 161 acres in Dunklin County, Missouri. It was donated to the state in 1999 by businessman Jim D. Morris.
-
-**Why it matters** (19 words): The state park preserves a section of Crowley's Ridge, a unique geologic feature of southeast Missouri and northeast Arkansas.
-
-## Onondaga Cave State Park (`moonondagacave`)
-
-**Story** (40 words): Onondaga Cave State Park is a Missouri state park located on the Meramec River approximately 5 miles southeast of the village of Leasburg. The park was established in 1982. Park activities include cave tours, camping, fishing, hiking, picnicking, and swimming.
-
-**Why it matters** (28 words): The park features a cave system whose name was chosen in 1904 and named for an Iroquois tribe, with the translation of Onondaga meaning People of the Mountain.
-
 ## Ozark Cavefish National Wildlife Refuge (`moozarkcavefish`)
 
 **Story** (38 words): The Ozark Cavefish National Wildlife Refuge is a 40-acre National Wildlife Refuge located in Lawrence County, Missouri, west of Springfield. The United States Fish and Wildlife Service acquired the land in 1991 to protect the endangered Ozark cavefish.
@@ -89,4 +59,34 @@
 **Story** (24 words): Saint Francois State Park is located in Missouri, USA. It is part of the Missouri state parks system in the U.S. state of Missouri.
 
 **Why it matters** (16 words): It is administered by the Division of State Parks of the Missouri Department of Natural Resources.
+
+## Sam A. Baker State Park (`mosamabaker`)
+
+**Story** (50 words): Sam A. Baker State Park is a public recreation area encompassing 5,323 acres in the Saint Francois Mountains region of the Missouri Ozarks. Acquired in 1926, the state park is named for Missouri governor Sam Aaron Baker. It offers fishing, canoeing, swimming, camping, and trails for hiking and horseback riding.
+
+**Why it matters** (29 words): The park provides views of the 4,420-acre Mudlick Mountain Wild Area and the 1,370-acre Mudlick Natural Area. It also offers access to the St. Francis River and Big Creek.
+
+## Stockton State Park (`mostockton`)
+
+**Story** (42 words): Stockton State Park is a public recreation area covering 2,176 acres in Missouri, USA. It occupies a peninsula on the shore of Stockton Lake, which was created in 1969. Species living in the area include the bald eagle and eastern gray squirrel.
+
+**Why it matters** (30 words): The park provides recreation on a peninsula situated between the Big Sac and Little Sac arms of Stockton Lake. The lake itself was formed when the Sac River was dammed.
+
+## Swan Lake National Wildlife Refuge (`moswanlake`)
+
+**Story** (30 words): Swan Lake National Wildlife Refuge is a 10,795-acre National Wildlife Refuge established in 1937 in Chariton County, Missouri. It is located near the confluence of the Grand and Missouri Rivers.
+
+**Why it matters** (30 words): The primary purpose of the refuge is to provide nesting, resting, and feeding areas for waterfowl, primarily ducks, and it is still considered a primary wintering area for Canada geese.
+
+## Table Rock State Park (`motablerock`)
+
+**Story** (32 words): Table Rock State Park is located in Missouri, USA. In the U.S. state of Missouri, state parks are administered by the Division of State Parks ofلاع the Missouri Department of Natural Resources.
+
+**Why it matters** (16 words): The parks system in Missouri includes approximately 3,500 campsites, 194 cabins, and 1,000 miles of trails.
+
+## Thousand Hills State Park (`mothousandhills`)
+
+**Story** (31 words): Thousand Hills State Park is a public recreation area covering over 3,000 acres in Missouri, USA. The state park features Native American petroglyphs and a lake with fishing, swimming and boating.
+
+**Why it matters** (29 words): The park protects a series of Native American rock carvings that are listed on the National Register of Historic Places and estimated to date back at least 1,500 years.
 

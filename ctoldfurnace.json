@@ -1,21 +1,21 @@
 {
- "story": "Old Furnace State Park is a forest located in the town of Killingly, Connecticut, USA. Established in 1909 and transferred to the state in 1918, it covers 367 acres at an elevation of 390 feet. The park is adjacent to Ross Pond State Park and features man-made ponds, streams, wetlands, and a second growth forest.",
- "matters": "Since the end of the industrial era, the trees have come back to form a second growth forest of deciduous and coniferous trees, providing habitats for a variety of wildlife.",
+ "story": "Old Furnace State Park is located in the town of Killingly, Connecticut, and covers 367 acres at an elevation of 390 feet. Established as a town park in 1909 and transferred to the state in 1918, it is the site of a former iron furnace that operated from prior to the American Revolutionary War until the mid-19th century.",
+ "matters": "The park features man-made ponds, streams, and wetlands that provide habitats for a variety of wildlife, while its foundations and stone walls are surrounded by a second growth forest of deciduous and coniferous trees.",
  "id": "ctoldfurnace",
  "name": "Old Furnace State Park",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 2122,
-  "candidatesTokenCount": 124,
-  "totalTokenCount": 2246,
+  "promptTokenCount": 2160,
+  "candidatesTokenCount": 132,
+  "totalTokenCount": 2292,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2122
+    "tokenCount": 2160
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-14T12:04:22+00:00"
+ "at": "2026-12-23T18:13:09+00:00"
 }

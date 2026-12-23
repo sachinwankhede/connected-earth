@@ -1,35 +1,5 @@
 # REVIEW-22.md
 
-## Kaw River State Park (`kskawriver`)
-
-**Story** (31 words): Kaw River State Park is a state park in Topeka, Kansas, USA, covering 76 acres. The property was donated to the state in 2005 and officially opened on September 4, 2010.
-
-**Why it matters** (21 words): The park is the only urban type state park in Kansas and lies adjacent to the Kansas River and MacLennan Park.
-
-## Meade State Park (`ksmeade`)
-
-**Story** (44 words): Meade State Park is a state park located southwest of the city of Meade in Meade County, Kansas, United States. The park features an 80-acre lake that contains bluegill, channel cat, and largemouth bass, alongside a 440-acre campsite and wildlife area with hiking trails.
-
-**Why it matters** (24 words): The lake allows year-round fishing, and the wildlife area provides a habitat for various recorded species including the mourning dove, deermouse, and American robin.
-
-## Perry State Park (`ksperry`)
-
-**Story** (35 words): Perry State Park is a state park located in Jefferson County, near Ozawkie, Kansas, United States. Authorized by the state legislature in 1967, it features camping, a beach, hiking, and a fishing and boating area.
-
-**Why it matters** (32 words): The park is located 20 miles northeast of Topeka and was brought to fruition in 1968 through an agreement between the Kansas Parks and Resources and the U.S. Army Corps of Engineers.
-
-## Pomona State Park (`kspomona`)
-
-**Story** (36 words): Pomona State Park is located on the south shore of Pomona Lake in Osage County, Kansas, United States. Previously called Vassar State Park, it offers facilities for swimming, hiking, and picnicking across a dozen different campgrounds.
-
-**Why it matters** (14 words): The Flint Hills Trail, a 91-mile-long hiking and bicycling trail, passes near the park.
-
-## Prairie Dog State Park (`ksprairiedog`)
-
-**Story** (31 words): Prairie Dog State Park is located in Kansas, United States. Established in 1967, the 1,100-acre park holds a thriving colony of about 300 prairie dogs that were introduced in the 1980s.
-
-**Why it matters** (28 words): The park is named after the creek that feeds into the Keith Sebelius Reservoir and features historical structures including an 1890s adobe house and an 1886 school house.
-
 ## Scott State Park (`ksscott`)
 
 **Story** (37 words): Lake Scott State Park is a 1,020-acre Kansas state park in Scott County, United States, established in 1928. It surrounds a spring-fed freshwater lake and is home to El Cuartelejo, the only known Indian pueblo in Kansas.
@@ -89,4 +59,34 @@
 **Story** (39 words): Jenny Wiley State Resort Park covers 2,871 acres in Kentucky, USA, featuring Dewey Lake as its centerpiece. Founded on January 1, 1954, it was named for pioneer woman Virginia Jenny Wiley. The area lies in a moist Appalachian environment.
 
 **Why it matters** (21 words): The park preserves a moist Appalachian environment that includes Dewey Lake and a trail marking the path Wiley took to escape.
+
+## John James Audubon State Park (`kyjohnjamesaudubon`)
+
+**Story** (36 words): John James Audubon State Park is located in Henderson, Kentucky, just south of the Ohio River. Spanning approximately 700 acres, it consists primarily of hilly forests with old-growth trees and a museum displaying original Audubon art.
+
+**Why it matters** (31 words): Most of the park has been dedicated as a state nature preserve by the Office of Kentucky Nature Preserves. It shelters native plants and animals and provides programs focused on conservation.
+
+## Kentucky Dam Village State Resort Park (`kykentuckydamvilla`)
+
+**Story** (41 words): Kentucky Dam Village State Resort Park is a public recreation area located on the northern shore of Kentucky Lake in Marshall County, Kentucky, United States. The state park features a convention center, 18-hole golf course, and lighted runway for light aircraft.
+
+**Why it matters** (22 words): The park provides a public recreation area featuring a convention center, an 18-hole golf course, and a lighted runway for light aircraft.
+
+## Lake Barkley State Resort Park (`kylakebarkleystate`)
+
+**Story** (30 words): Lake Barkley State Resort Park is a public recreation area on the eastern shore of Lake Barkley in Trigg County, Kentucky, United States. It sits five miles west of Cadiz.
+
+**Why it matters** (24 words): The state park is one of three Kentucky parks near Land Between the Lakes, which is an isthmus between Kentucky Lake and Lake Barkley.
+
+## Lake Cumberland State Resort Park (`kylakecumberlandst`)
+
+**Story** (23 words): Lake Cumberland State Resort Park is a public recreation area located in Russell County, Kentucky, United States. The state park encompasses 3,117 acres.
+
+**Why it matters** (14 words): The major feature of the park is Lake Cumberland, which covers approximately 50,250 acres.
+
+## Natural Bridge State Resort Park (`kynaturalbridgesta`)
+
+**Story** (40 words): Natural Bridge State Resort Park is a public recreation area located in Kentucky, USA, featuring a natural sandstone arch spanning 78 feet. Founded in 1895, the approximately 2,300-acre state park includes unique rock formations and over 20 miles of trails.
+
+**Why it matters** (38 words): In 1981, land within the state park was dedicated into the nature preserves system to protect ecological communities and rare species habitat, including providing a home where the first federally endangered Virginia big-eared bats in Kentucky were recorded.
 

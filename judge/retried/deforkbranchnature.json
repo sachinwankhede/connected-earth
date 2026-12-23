@@ -1,7 +1,7 @@
 {
  "verdict": "ok",
  "problems": [],
- "reason": "The text accurately reflects the location and species data provided in the source text and is written in an appropriate tone for children.",
+ "reason": "flagged by a person after the judge passed it",
  "writer_model": "gemini-3.5-flash-lite",
  "story": "Fork Branch Nature Preserve is a forest located in Delaware, USA. It is home to plants and animals such as the american beech, willow oak, american beaver, and white-tailed deer.",
  "matters": "The preserve shelters various species that interact within its forest ecosystem.",
@@ -21,5 +21,6 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-04T02:17:27+00:00"
+ "at": "2026-12-04T02:17:27+00:00",
+ "rejected": "spot check (Claude, 4 Dec): the place's Kind label leaked into the story (\"is a forest\" for a state park or a place that is not a forest); the current check refuses it, so the draft predates the fix"
 }

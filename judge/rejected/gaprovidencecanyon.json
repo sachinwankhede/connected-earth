@@ -1,28 +1,28 @@
 {
  "verdict": "flag",
  "problems": [
-  "The species names 'whitetaileddee', 'northerncardin', and 'carolinachicka' are truncated or misspelled versions of the actual species names listed in the source text."
+  "The species names 'floweringdogwo', 'sarsaparillavi', 'northerncardin', 'carolinachicka', 'easterntigersw', 'gulffritillary', 'whitetaileddee', 'americancrow', 'carolinawren', 'whiteeyedvireo', and 'greenanole' are truncated or incomplete versions of the actual species names."
  ],
- "reason": "The texts contain truncated and misspelled species names that do not match the scientific or common names provided in the source text.",
+ "reason": "The text uses truncated and non-standard names for species that are confusing and do not accurately represent the common names of the animals and plants listed in the source.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Providence Canyon Outdoor Recreation Area is a forest located in Georgia, USA. It is home to many plants and animals, including the whiteoak, whitetaileddee, and raccoon.",
- "matters": "This forest shelters various species like the northerncardin and carolinachicka, contributing to the local ecosystem in Georgia, USA.",
+ "story": "Providence Canyon Outdoor Recreation Area is located in Georgia, USA. It is a place where bayberry, floweringdogwo, blackjackoak, sarsaparillavi, arrowwood, whiteoak, northerncardin, tuftedtitmouse, carolinachicka, easterntigersw, gulffritillary, whitetaileddee, americancrow, carolinawren, whiteeyedvireo, raccoon, and greenanole can be found.",
+ "matters": "The park provides a habitat for various species recorded in GBIF within about 1.5 km of the park location.",
  "id": "gaprovidencecanyon",
  "name": "Providence Canyon Outdoor Recreation Area",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 1357,
-  "candidatesTokenCount": 89,
-  "totalTokenCount": 1446,
+  "promptTokenCount": 1412,
+  "candidatesTokenCount": 142,
+  "totalTokenCount": 1554,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1357
+    "tokenCount": 1412
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-04T22:52:53+00:00",
- "rejected": "The species names 'whitetaileddee', 'northerncardin', and 'carolinachicka' are truncated or misspelled versions of the actual species names listed in the source text."
+ "at": "2026-12-23T18:31:01+00:00",
+ "rejected": "The species names 'floweringdogwo', 'sarsaparillavi', 'northerncardin', 'carolinachicka', 'easterntigersw', 'gulffritillary', 'whitetaileddee', 'americancrow', 'carolinawren', 'whiteeyedvireo', and 'greenanole' are truncated or incomplete versions of the actual species names."
 }

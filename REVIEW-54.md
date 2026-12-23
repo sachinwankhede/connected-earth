@@ -1,35 +1,5 @@
 # REVIEW-54.md
 
-## Big Hill Pond State Park (`tnbighillpond`)
-
-**Story** (30 words): Big Hill Pond State Park is located in the southwestern part of McNairy County in southwestern Tennessee. The park covers an area of 4,138 acres and features Travis McNatt Lake.
-
-**Why it matters** (25 words): The floodplains of the Tuscumbia River and Cypress Creek contain small oxbow lakes and sloughs that provide desirable habitat for waterfowl, other wildlife, and fish.
-
-## Big Ridge State Park (`tnbigridge`)
-
-**Story** (50 words): Big Ridge State Park is a state park in Union County, Tennessee, in the southeastern United States, covering 3,687 acres on the southern shore of the Norris Reservoir. Most of the park is coated in a second-growth southern hardwood forest. Wildlife species include white-tail deer, beaver, heron, and wood duck.
-
-**Why it matters** (20 words): Migrating bald eagles and golden eagles are occasionally spotted in winter. The park is located in the Appalachian Ridge-and-Valley range.
-
-## Chickasaw State Park (`tnchickasaw`)
-
-**Story** (42 words): Chickasaw State Park is a state park located in Chester County, Tennessee, in the Southeastern United States. The park consists of 1,280 acres amidst a 14,384 acres state forest and includes Lake Placid, Lake Lajoie, and some of West Tennessee's highest areas.
-
-**Why it matters** (16 words): The park was named for the Chickasaw Indians who once inhabited West Tennessee and Northern Mississippi.
-
-## Cumberland Trail (`tncumberlandtrail`)
-
-**Story** (22 words): Cumberland Trail went through Cumberland Gap and is now part of the Justin P. Wilson Cumberland Trail State Park in Tennessee, USA.
-
-**Why it matters** (15 words): Cumberland Road is also called Cumberland Trail and is now part of the National Road.
-
-## Edgar Evins State Park (`tnedgarevins`)
-
-**Story** (30 words): Edgar Evins State Park is a state park in DeKalb County, Tennessee, in the southeastern United States. The park consists of 6,300 acres along the shores of Center Hill Lake.
-
-**Why it matters** (17 words): Most of the park is coated in a second-growth hardwood forest typical of the Eastern Highland Rim.
-
 ## Fort Pillow State Historic Park (`tnfortpillow`)
 
 **Story** (46 words): Fort Pillow State Historic Park is located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre park preserves the American Civil War site of the Battle of Fort Pillow and features historic earthworks, a museum, and interpretive sites.
@@ -89,4 +59,34 @@
 **Story** (23 words): Pickett is located in Tennessee, USA. Species recorded within about 2.2 km of the park location include black bear, white-tailed deer, and deermouse.
 
 **Why it matters** (13 words): The location shelters various species recorded in GBIF, contributing to the local ecosystem.
+
+## Pickwick Landing State Park (`tnpickwicklanding`)
+
+**Story** (41 words): Pickwick Landing State Park is a state park located in Hardin County, Tennessee, in the southeastern United States. It sits around the Pickwick Lake impoundment of the Tennessee River. Created in 1969, the park is named for a nineteenth-century riverboat stop.
+
+**Why it matters** (20 words): The park was formed when the State of Tennessee purchased the town of Pickwick Village from the Tennessee Valley Authority.
+
+## Pinson Mounds (`tnpinsonmounds`)
+
+**Story** (29 words): The Pinson Mounds are located in Tennessee, USA, in Madison County. This prehistoric Native American complex includes mounds and an earthen geometric enclosure built during the Middle Woodland period.
+
+**Why it matters** (23 words): The complex is part of Pinson Mounds State Archaeological Park and is the largest group of Middle Woodland mounds in the United States.
+
+## Reelfoot National Wildlife Refuge (`tnreelfoot`)
+
+**Story** (34 words): Reelfoot National Wildlife Refuge covers 10,428 acres in Northwest Tennessee and Western Kentucky, consisting primarily of a buffer zone around Reelfoot Lake. Established in 1941, it formed after the New Madrid earthquakes of 1811-1812.
+
+**Why it matters** (28 words): It is one of the Mississippi River Basin's richest locations for waterfowl, aquatic life, and other wildlife, and uses stricter conservation practices on agricultural land to lessen siltation.
+
+## South Cumberland State Park (`tnsouthcumberland`)
+
+**Story** (34 words): South Cumberland State Park is a state park located in Tennessee, USA, on the Cumberland Plateau. Established in 1978, the park contains 12,166 acres and features over a dozen large waterfalls, including Foster Falls.
+
+**Why it matters** (20 words): The park protects a series of unique ecosystems on the escarpments and in the ravines of the Southern Cumberland Plateau.
+
+## Tims Ford State Park (`tntimsford`)
+
+**Story** (39 words): Tims Ford State Park is situated in Tennessee, USA, in Franklin County on the north shore of Tims Ford Lake. Opened in 1978, the state park covers 3,546 acres and features steep terrain located in the Highland Rim province.
+
+**Why it matters** (20 words): The park takes its name from Tims Ford Lake, which was formed by a hydroelectric dam over the Elk River.
 

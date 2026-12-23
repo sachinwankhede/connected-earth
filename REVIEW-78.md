@@ -1,35 +1,5 @@
 # REVIEW-78.md
 
-## Camp Creek State Park (`wvcampcreek`)
-
-**Story** (41 words): Camp Creek State Park is located in Mercer County, West Virginia, USA, and was created in 1987 by dividing a 550-acre area from Camp Creek State Forest. It features three campgrounds, picnic areas, and opportunities for fishing, hunting, and horseback riding.
-
-**Why it matters** (21 words): The park shelters various species recorded nearby, including the white-tailed deer, Eastern Tiger Swallowtail, and plants such as coneflower and partridgeberry.
-
-## Cass Scenic Railroad State Park (`wvcassscenicrailro`)
-
-**Story** (44 words): Cass Scenic Railroad State Park is located in Cass, Pocahontas County, West Virginia, USA. It includes the historic company town of Cass and a heritage railway founded in 1901. Visitors ride historic converted log cars pushed by geared logging locomotives up Back Allegheny Mountain.
-
-**Why it matters** (29 words): The park preserves a piece of the history of the timber industry in West Virginia, featuring the former company town and rare locomotives maintained by a dedicated shop crew.
-
-## Cedar Creek State Park (`wvcedarcreek`)
-
-**Story** (30 words): Cedar Creek State Park is sited on 2,588 acres along Cedar Creek in Gilmer County, West Virginia. Two of the buildings at the park are historical restorations of pioneer days.
-
-**Why it matters** (16 words): The park features historical buildings including a log cabin and the Pine Run One Room School.
-
-## Droop Mountain Battlefield State Park (`wvdroopmountainbat`)
-
-**Story** (46 words): Droop Mountain Battlefield State Park in Pocahontas County, West Virginia, was dedicated on July 4, 1928, as the first state park in West Virginia. It was the site of the Battle of Droop Mountain, the last major battle of the American Civil War in the state.
-
-**Why it matters** (23 words): The park is near Beartown State Park and Watoga State Park and was placed on the National Register of Historic Places in 1970.
-
-## Holly River State Park (`wvhollyriver`)
-
-**Story** (48 words): Holly River State Park is a state park located in Webster County, West Virginia. Situated on the Left Fork of the Holly River near the town of Hacker Valley, it is the second largest park in the West Virginia state park system with a total of 8,294 acres.
-
-**Why it matters** (30 words): The park provides a natural habitat for species such as the white-tailed deer and large white trillium, and it connects with other local streams and forest areas in West Virginia.
-
 ## Little Beaver State Park (`wvlittlebeaver`)
 
 **Story** (47 words): Little Beaver State Park is a state park in Raleigh County, West Virginia, located near Beckley and sitting on the shores of 18-acre Little Beaver Lake. The park includes a historic dam built between 1938 and 1942 that is listed on the National Register of Historic Places.
@@ -89,4 +59,34 @@
 **Story** (41 words): Buffalo Bill State Park surrounds a reservoir formed by the Buffalo Bill Dam in Park County, Wyoming. Established in 1957, the public recreation area occupies the Shoshone Canyon portion of the Shoshone River in the Absaroka Range of the Rocky Mountains.
 
 **Why it matters** (24 words): The park provides water for irrigation and downstream flood control, and its reservoir ecosystem supports various bird and plant species recorded in the area.
+
+## Curt Gowdy State Park (`wycurtgowdy`)
+
+**Story** (36 words): Curt Gowdy State Park is a public recreation area covering 3,395 acres in Wyoming, United States, established in 1971. The terrain consists of rolling hills and sharp granite outcroppings in the foothills of the Laramie Mountains.
+
+**Why it matters** (18 words): Wildlife that can be found in the park include white-tailed deer, mule deer, moose, and American black bears.
+
+## Fort Bridger (`wyfortbridger`)
+
+**Story** (48 words): Fort Bridger was established in 1842 as a 19th-century fur trading outpost in Wyoming, USA. It later became a vital resupply point for wagon trains on the Oregon, California, and Mormon Trails. The site features old standing buildings including the Pony Express barn and the Mormon protective wall.
+
+**Why it matters** (25 words): The site was established as a Wyoming Historical Landmark and Museum, and it hosts the Annual Fort Bridger Muzzle Loading Rendezvous every Labor Day weekend.
+
+## Fort Fred Steele State Historic Site (`wyfortfredsteele`)
+
+**Story** (53 words): Fort Fred Steele State Historic Site is located in Wyoming, USA, where the railroad crossed the North Platte River in Carbon County, Wyoming. Built in 1868, the fort was established to protect the newly built Union Pacific Railroad from attacks by Native Americans during construction of the transcontinental railroad in the United States.
+
+**Why it matters** (29 words): The fort was one of three forts built on the line, alongside Fort Sanders and Fort D.A. Russell. It provided both military protection and law enforcement for the region.
+
+## Fort Phil Kearny (`wyfortphilkearny`)
+
+**Story** (37 words): Fort Phil Kearny was an outpost of the United States Army that existed in the late 1860s in present-day northeastern Wyoming along the Bozeman Trail. Construction began in 1866 under the direction of Colonel Henry B. Carrington.
+
+**Why it matters** (38 words): Today, the fort and the nearby Fetterman and Wagon Box battle sites are maintained by the State of Wyoming as the Fort Phil Kearny State Historic Site, and the location was designated a National Historic Landmark in 1960.
+
+## Glendo Reservoir State Park (`wyglendoreservoir`)
+
+**Story** (21 words): Glendo Reservoir State Park is located in Wyoming, USA. Animals such as the mule deer, pronghorn, and Canada goose live there.
+
+**Why it matters** (15 words): The park provides a home for various species like the American goldfinch and the raccoon.
 

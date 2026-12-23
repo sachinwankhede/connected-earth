@@ -1,0 +1,22 @@
+{
+ "story": "Sleeping Giant State Park is a rugged mountain located in Connecticut, United States, that looks like a slumbering human figure. The state park covers 1,500 acres and was created in 1924. It features a historic stone observation tower built by the Works Progress Administration in the 1930s.",
+ "matters": "The park is part of the Metacomet Ridge and generates varied terrain that is home to several plant and animal species that are state-listed or globally rare. It also serves as an important seasonal raptor migration path.",
+ "id": "ctsleepinggiant",
+ "name": "Sleeping Giant State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3758,
+  "candidatesTokenCount": 121,
+  "totalTokenCount": 3879,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3758
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T18:13:56+00:00",
+ "rejected": "names not in the research text: States, United"
+}

@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1153 passed, 145 flagged. Read only these; the judge flags or passes and never edits.
+1162 passed, 128 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -62,225 +62,55 @@ Story: Mueller State Park is a Colorado state park encompassing 5,112 acres of l
 
 Why: Mueller is a diverse home to a variety of animals including elk, black bear, eagles, hawks and bighorn sheep.
 
-## Kettletown State Park (`ctkettletown`)
-
-Problems: spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest)
-
-Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Kettletown State Park is a forest and public recreation area in Connecticut, USA, located on the eastern shore of the Housatonic River's Lake Zoar in the towns of Oxford and Southbury.
-
-Why: The state park is managed by the Connecticut Department of Energy and Environmental Protection and provides a space for activities like camping, hiking, picnicking, and fishing.
-
-## Mashamoquet Brook State Park (`ctmashamoquetbrook`)
-
-Problems: The phrase 'wolf slaying' is potentially frightening for a children's nature atlas.
-
-Judge: While the historical fact is supported by the source, the description of a 'wolf slaying' is graphic and unsuitable for a children's audience. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Mashamoquet Brook State Park is a forest located in Connecticut, USA, in the town of Pomfret. It covers a size of over 900 acres. Notable features include the Wolf Den national historic site, the Brayton Grist Mill, and the Table Rock and Indian Chair natural stone formations.
-
-Why: The park includes a hemlock-lined gorge of Mashamoquet Brook and the Wolf Den, which is the site of Israel Putnam's legendary wolf slaying.
-
-## Old Furnace State Park (`ctoldfurnace`)
-
-Problems: spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest)
-
-Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Old Furnace State Park is a forest located in the town of Killingly, Connecticut, USA. Established in 1909 and transferred to the state in 1918, it covers 367 acres at an elevation of 390 feet. The park is adjacent to Ross Pond State Park and features man-made ponds, streams, wetlands, and a second growth forest.
-
-Why: Since the end of the industrial era, the trees have come back to form a second growth forest of deciduous and coniferous trees, providing habitats for a variety of wildlife.
-
-## Sleeping Giant State Park (`ctsleepinggiant`)
-
-Problems: spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest)
-
-Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Sleeping Giant State Park is a forest located in Connecticut, USA. It is named for its resemblance to a slumbering human figure and features a rugged traprock mountain. The park spans 1,500 acres and offers expansive clifftop vistas.
-
-Why: The park is part of the narrow, linear Metacomet Ridge. It hosts unusual microclimates that support several plant and animal species that are state-listed or globally rare.
-
-## Angola Neck Nature Preserve (`deangolanecknature`)
-
-Problems: spot check (Claude, 2 Dec): the place's Kind label leaked into the story ("is a forest located in..." for a state park or a place that is not a forest)
-
-Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Angola Neck Nature Preserve is a forest located in Delaware, USA. It is home to animals such as the red fox and the white-tailed deer.
-
-Why: The preserve shelters various species like the northern cardinal and the eastern gray squirrel within its forest ecosystem.
-
-## Auburn Heights (`deauburnheights`)
-
-Problems: The species names 'whitetaileddee' and 'redfox' are misspelled and do not match the standard English names provided in the source list.
-
-Judge: The text contains typos in the species names that make them look unprofessional and incorrect for a nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Auburn Heights is a forest located in Delaware, USA. It is home to various species such as the whitetaileddee and the redfox.
-
-Why: The park hosts a variety of plants and animals, supporting a local community of species.
-
-## Fenwick Island State Park (`defenwickisland`)
-
-Problems: The text claims the park offers habitats associated with lakes.
-
-Judge: The source text identifies the park's environment as coastal/marine (Atlantic Ocean and Little Assawoman Bay) and does not support the claim that it contains lake habitats. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Fenwick Island State Park covers 375 acres in Sussex County, Delaware, United States. Established in 1966, it is located on a narrow strip of land between the Atlantic Ocean and Little Assawoman Bay and remains largely undeveloped due to constantly shifting dunes.
-
-Why: The park borders both the Atlantic Ocean and Little Assawoman Bay, offering habitats associated with lakes and wetlands and supporting local wildlife species.
-
 ## Fork Branch Nature Preserve (`deforkbranchnature`)
 
-Problems: spot check (Claude, 4 Dec): the place's Kind label leaked into the story ("is a forest" for a state park or a place that is not a forest); the current check refuses it, so the draft predates the fix
+Problems: The text lists sunlight, rainfall, soil and nutrients, and a decomposer community as plants and animals.
 
-Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The text incorrectly classifies non-living environmental factors and a community of organisms as plants and animals. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Fork Branch Nature Preserve is a forest located in Delaware, USA. It is home to plants and animals such as the american beech, willow oak, american beaver, and white-tailed deer.
+Story: Fork Branch Nature Preserve is located in Delaware, USA. It is home to living species such as the americanbeaver and whitetaileddee.
 
-Why: The preserve shelters various species that interact within its forest ecosystem.
-
-## Killens Pond State Park (`dekillenspond`)
-
-Problems: The name 'Murderkill River' is potentially frightening or unsuited for a children's nature atlas.
-
-Judge: While the name is historically accurate, it is inappropriate for a children's publication due to the inclusion of the word 'murder'. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Killens Pond State Park is a forest in Delaware, USA, located in Kent County. It surrounds a pond known as Killens Pond along the Murderkill River and opened to the public in 1965.
-
-Why: The park surrounds a 75-acre pond and the Murderkill River, offering trails and habitat for common game fish.
-
-## Lums Pond State Park (`delumspond`)
-
-Problems: spot check (Claude, 4 Dec): the place's Kind label leaked into the story ("is a forest" for a state park or a place that is not a forest); the current check refuses it, so the draft predates the fix
-
-Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Lums Pond State Park is a forest located near Bear, New Castle County, Delaware in the United States. It surrounds Lums Pond, which is the largest freshwater pond in Delaware. The park covers 1,790 acres and opened to the public in 1963.
-
-Why: The park surrounds Lums Pond, an impoundment built by the Chesapeake and Delaware Canal on St. Georges Creek. The pond supplies water and serves as a freshwater fishery.
-
-## Thompson Island Nature Preserve (`dethompsonislandna`)
-
-Problems: whitetaileddee; redfox; lunamoth
-
-Judge: The species names are written as single words without spaces, which is incorrect and confusing for children. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Thompson Island Nature Preserve is in Delaware, USA, and features lakes and wetlands. Species found in the area include the whitetaileddee, redfox, and lunamoth.
-
-Why: The park hosts recorded species such as birds, mammals, and plants within about 1.5 km of the location.
+Why: The area supports various plants and animals including sunlight, rainfall, soil and nutrients, and a decomposer community.
 
 ## Bald Point State Park (`flbaldpoint`)
 
-Problems: The text describes the park as a 'forest', but the source text identifies it as a 'Florida State Park' and does not classify it as a forest.
+Problems: The text mentions 'seventy human burials' at the Tucker site.
 
-Judge: The description of the park as a forest is not supported by the source text, which defines it as a state park with various habitats. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The inclusion of specific details about human burials is inappropriate for a children-friendly nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Bald Point State Park is a forest located in Florida, USA. As of 2006, the park included approximately 4,860 acres. It features beaches and wildlife viewing.
+Story: Bald Point State Park is a Florida State Park in northwestern Florida, covering approximately 4,860 acres. As of 1999, the state purchased the first land primarily along the shore of Apalachee Bay, and a major expansion occurred in 2002.
 
-Why: Human activity in the Big Bend coastal region stretches back over 12,000 years, and thirty-one archaeological sites are recorded within or partially within the Bald Point Tract.
-
-## Colt Creek State Park (`flcoltcreek`)
-
-Problems: The text claims the park's water flows to four of Florida's major rivers, but the source text only mentions four rivers in the context of the Green Swamp region, not specifically the park's property.
-
-Judge: The claim in 'WHY IT MATTERS' misattributes the drainage of the entire Green Swamp region to the specific property of Colt Creek State Park. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Colt Creek State Park is a 5,067-acre Florida State Park in Central Florida that opened to the public on January 20, 2007. It is home to many animal species including the American bald eagle, Southern fox squirrel, gopher tortoise, white-tailed deer, wild turkey and bobcat.
-
-Why: The park plays an important role within the floodplain of the Green Swamp region since the water that flows off the property eventually makes its way to four of Florida's major rivers.
+Why: The park supports a closed maritime hammock and contains thirty-one archaeological sites within the Bald Point Tract, including the Tucker site, which is a shell midden.
 
 ## Econfina River State Park (`fleconfinariver`)
 
-Problems: The text states the park contains 2,000 ha (5,000 acres) of pine flatwoods, but the source text says the park covers 3,377 acres in total.
+Problems: The text states the park covers 3,377 acres, while the ecology section of the source text mentions 5,000 acres.
 
-Judge: The acreage mentioned in the 'Why it matters' section contradicts the total park size provided in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The acreage provided in the story contradicts the acreage mentioned in the ecology section of the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Econfina River State Park is a Florida State Park covering 3,377 acres located on the Gulf of Mexico at the mouth of the Econfina River in the United States.
+Story: Econfina River State Park is a Florida State Park, covering 3,377 acres located on the Gulf of Mexico at the mouth of the Econfina River in Florida, USA. The park contains pine flatwoods, oak/palm forests, and broad expanses of salt marsh dotted with pine islands.
 
-Why: The park contains pine flatwoods, oak and palm forests, and broad expanses of salt marsh dotted with pine islands.
-
-## Faver-Dykes State Park (`flfaverdykes`)
-
-Problems: spot check (Claude, 4 Dec): the place's Kind label leaked into the story ("is a forest" for a state park or a place that is not a forest); the current check refuses it, so the draft predates the fix
-
-Judge: flagged by a person after the judge passed it (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Faver-Dykes State Park is a Florida State Park located in Florida, USA, bordering Pellicer Creek. The park is a forest where activities include fishing, picnicking, boating, canoeing, camping, and wildlife viewing.
-
-Why: The park provides a home for various wildlife, including white-tailed deer, bobcats, river otters, and many birds such as bald eagles, falcons, hawks, egrets, wood storks, white ibis, wild turkeys, and herons.
-
-## Wekiwa Springs State Park (`flwekiwasprings`)
-
-Problems: The source text does not mention the Wekiwa hydrobe or the Wekiwa siltsnail.
-
-Judge: The WHY IT MATTERS text includes information about specific snail species that is not present in the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Wekiwa Springs State Park is a 7,000-acre park in Apopka, Florida, located north of Orlando. It contains the head water of the Wekiva River and features a natural spring with crystal clear water and a year-round temperature of 72 °F.
-
-Why: The park shelters rare wildlife, including the Wekiwa hydrobe and the Wekiwa siltsnail, which are endemic to Wekiwa Springs and described as critically imperiled.
-
-## Werner-Boyce Salt Springs State Park (`flwernerboycesalts`)
-
-Problems: The text states the park is on the Atlantic coastal plain.
-
-Judge: The park is located on the Gulf of Mexico, which is part of the Gulf Coastal Plain, not the Atlantic coastal plain. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Werner-Boyce Salt Springs State Park is a Florida state park located in Pasco County, Florida near Port Richey, Florida, along the Gulf of Mexico on the Atlantic coastal plain. The park is named, in part, for a 98 meters deep saltwater spring in the park.
-
-Why: The park's wildlife include gray foxes, gopher tortoises, alligators, and West Indian manatees, as well as about 150 species of bird.
+Why: The park provides habitats for species such as the cabbagepalm, yaupon, coralbean, and various birds and animals, while offering recreational activities like birding and hiking.
 
 ## Fort Yargo State Park (`gafortyargo`)
 
-Problems: The text states the fort was built in 1793, while the source text states it was built in 1792.
+Problems: The text states the fort was built in 1792, but the source text states it was constructed in 1793.
 
-Judge: The date provided in the STORY text contradicts the date explicitly mentioned in the SOURCE TEXT. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The date provided in the story contradicts the date explicitly mentioned in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Fort Yargo State Park is an 1,816-acre U.S. state park located in Winder, Georgia, situated between Athens and Atlanta. The park features a 260-acre lake with a public beach and a log fort built in 1793.
+Story: Fort Yargo State Park is a U.S. state park located in Winder, Georgia, situated between Athens and Atlanta. The park features a log fort built in 1792 by settlers, for protection against the Creek and Cherokee.
 
 Why: The park hosts Camp Will-A-Way, an accessible camp designed for individuals with developmental disabilities, in partnership with Camp Twin Lakes.
 
-## Jekyll Island State Park (`gajekyllisland`)
-
-Problems: spot check (Claude, 12 Dec): run-together species names copied from the source (whitetaileddee, liveoak, northerncardin, carolinachicka, greenanole)
-
-Judge: spot check (Claude, 12 Dec): run-together species names copied from the source (whitetaileddee, liveoak, northerncardin, carolinachicka, greenanole) (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Jekyll Island State Park is located in Georgia, USA, featuring lakes and wetlands. It is home to many recorded species including the bobcat, raccoon, whitetaileddee, and liveoak.
-
-Why: It supports a diverse community of animals and plants like the northerncardin, carolinachicka, and greenanole within the Georgia ecosystem.
-
 ## Providence Canyon Outdoor Recreation Area (`gaprovidencecanyon`)
 
-Problems: The species names 'whitetaileddee', 'northerncardin', and 'carolinachicka' are truncated or misspelled versions of the actual species names listed in the source text.
+Problems: The species names 'floweringdogwo', 'sarsaparillavi', 'northerncardin', 'carolinachicka', 'easterntigersw', 'gulffritillary', 'whitetaileddee', 'americancrow', 'carolinawren', 'whiteeyedvireo', and 'greenanole' are truncated or incomplete versions of the actual species names.
 
-Judge: The texts contain truncated and misspelled species names that do not match the scientific or common names provided in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The text uses truncated and non-standard names for species that are confusing and do not accurately represent the common names of the animals and plants listed in the source. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Providence Canyon Outdoor Recreation Area is a forest located in Georgia, USA. It is home to many plants and animals, including the whiteoak, whitetaileddee, and raccoon.
+Story: Providence Canyon Outdoor Recreation Area is located in Georgia, USA. It is a place where bayberry, floweringdogwo, blackjackoak, sarsaparillavi, arrowwood, whiteoak, northerncardin, tuftedtitmouse, carolinachicka, easterntigersw, gulffritillary, whitetaileddee, americancrow, carolinawren, whiteeyedvireo, raccoon, and greenanole can be found.
 
-Why: This forest shelters various species like the northerncardin and carolinachicka, contributing to the local ecosystem in Georgia, USA.
-
-## Standing Boy Creek State Park (`gastandingboycreek`)
-
-Problems: The source text lists the species as 'northerncardin', but the story uses 'northern cardinal'.
-
-Judge: The text contains a minor naming discrepancy compared to the provided source data. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Standing Boy Creek State Park is located in Georgia, USA, and features lakes and wetlands. It is home to various species including slendervervain, catbrier, and northern cardinal.
-
-Why: The park provides a habitat for multiple recorded species, contributing to the local ecosystem and biodiversity in Georgia.
-
-## Watson Mill Bridge State Park (`gawatsonmillbridge`)
-
-Problems: spot check (Claude, 12 Dec): the Kind label (Forest) leaks into the story ("is a forest")
-
-Judge: spot check (Claude, 12 Dec): the Kind label (Forest) leaks into the story ("is a forest") (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Watson Mill Bridge State Park is a forest park located in Georgia, USA, near Comer and Carlton on the South Fork of the Broad River. It covers 1,018 acres and features the longest original-site covered bridge in Georgia, built in 1885.
-
-Why: The park includes a scenic nature trail and a hiking and riding trail that winds through thick forests and along the river edge.
+Why: The park provides a habitat for various species recorded in GBIF within about 1.5 km of the park location.
 
 ## Kaena Point State Park (`hikaenapoint`)
 

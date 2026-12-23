@@ -1,35 +1,5 @@
 # REVIEW-68.md
 
-## Willamette National Forest (`uswillamettenationalfore`)
-
-**Story** (55 words): The Willamette National Forest is located in the central portion of the Cascade Range of the U.S. state of Oregon. It comprises 1,678,031 acres and features seven major mountain peaks and old-growth forests. The forest is home to over 300 species of fish and wildlife, including the northern spotted owl, bald eagle, and black bear.
-
-**Why it matters** (34 words): The forest is central to the famous controversy between the logging industry and the endangered species status of the northern spotted owl. It also provides high-quality drinking water to Eugene, Salem, Corvallis, and Albany.
-
-## Willapa National Wildlife Refuge (`uswillapanationalwildlif`)
-
-**Story** (43 words): Willapa National Wildlife Refuge is located on the shores of Willapa Bay in Washington, United States. It comprises 11,000 acres of sand dunes, beaches, mudflats, grasslands, marshes, and coniferous forest. The refuge is home to Roosevelt elk, black bear, shorebirds, and spawning salmon.
-
-**Why it matters** (37 words): The refuge preserves many unique ecosystems including salt marshes, muddy tideflats, rain drenched old growth forests, and coastal dunes. It is home to several threatened and endangered species including the snowy plover, marbled murrelets, and brown pelican.
-
-## William B. Bankhead National Forest (`uswilliambbankheadnation`)
-
-**Story** (45 words): The William B. Bankhead National Forest is located in northwestern Alabama, around the town of Double Springs, and covers 181,230 acres. Known as the land of a thousand waterfalls, this national forest is home to Alabama's only National Wild and Scenic River, the Sipsey Fork.
-
-**Why it matters** (31 words): Within the forest lies the Sipsey Wilderness, which hosts a host of wildlife, swift streams, limestone bluffs, and waterfalls, and the forest also surrounds the western portion of Lewis Smith Lake.
-
-## Wupatki National Monument (`uswupatkinationalmonumen`)
-
-**Story** (31 words): Wupatki National Monument is located in north-central Arizona, near Flagstaff. Established in 1924, it spans 35,422 acres and is rich in Native American archaeological sites built by the Ancient Pueblo People.
-
-**Why it matters** (20 words): The monument is administered by the National Park Service in close conjunction with the nearby Sunset Crater Volcano National Monument.
-
-## Antelope Island State Park (`utantelopeisland`)
-
-**Story** (43 words): Antelope Island State Park is located in Utah, USA, and is protected as the largest of ten islands within the Great Salt Lake. Covering an area of 42 square miles, it holds populations of pronghorn, bighorn sheep, American bison, and millions of waterfowl.
-
-**Why it matters** (23 words): The park houses the Antelope Island bison herd, which has proven to be a valuable genetic pool for bison breeding and conservation purposes.
-
 ## Coral Pink Sand Dunes State Park (`utcoralpinksanddun`)
 
 **Story** (47 words): Coral Pink Sand Dunes State Park is a state park in southwestern Utah, United States. Established as a Utah state park in 1963, the dunes are estimated to be between 10,000 and 15,000 years old. The park features uniquely pink-hued sand dunes located beside red sandstone cliffs.
@@ -89,4 +59,34 @@
 **Story** (32 words): Hyrum State Park is a state park and reservoir in the northeastern part of Utah, United States. It consists of 265 acres surrounding a 450-acre reservoir and was named for Hyrum Smith.
 
 **Why it matters** (15 words): Fish in the reservoir include yellow perch, channel catfish, rainbow trout, largemouth bass, and bluegill.
+
+## Jordanelle State Park (`utjordanelle`)
+
+**Story** (37 words): Jordanelle State Park opened in Utah on June 29, 1995. A large area at the foot of the dam was converted into an artificial wetland because conservationists wanted to maintain the natural state of the Provo River.
+
+**Why it matters** (21 words): The park is fed and drained primarily by the Provo River and features an artificial wetland created to preserve natural conditions.
+
+## Jordan River OHV/ Modelport State Park (`utjordanriverohvmo`)
+
+**Story** (27 words): Jordan River OHV/ Modelport State Park is located in Utah, USA. It is home to many species such as the North American beaver, Mallard, and Red fox.
+
+**Why it matters** (26 words): The park shelters various animals and plants that interact within the local ecosystem, including the Red fox which preys on the Mallard and North American beaver.
+
+## Kodachrome Basin State Park (`utkodachromebasin`)
+
+**Story** (53 words): Kodachrome Basin is a state park of Utah, United States, situated 5,800 feet above sea level. Designated a state park in 1962, the area features rare sandstone spires and columns called sand pipes. Native Americans were the first to wander through the area, and cattlemen later used the basin as a winter pasture.
+
+**Why it matters** (27 words): The geologic interests of the park include sandstone spires that are rarely found elsewhere. Visitors can enjoy photography, wildlife watching, camping, and hiking the park's several trails.
+
+## Sand Hollow State Park (`utsandhollow`)
+
+**Story** (35 words): Sand Hollow State Park is located in Utah, United States, near the town of Hurricane. Dedicated in April 2003, it features a 1,322-acre reservoir and an extensive off highway vehicle recreation area on Sand Mountain.
+
+**Why it matters** (24 words): The park surrounds the Sand Hollow Reservoir and quickly became a popular site for camping, fishing, boating, and ATV riding on nearby sand dunes.
+
+## Snow Canyon State Park (`utsnowcanyon`)
+
+**Story** (50 words): Snow Canyon State Park is a state park in Utah located in the Red Cliffs Desert Reserve near the cities of Ivins and St. George in Washington County. Designated a state park in 1958, it features a canyon carved from red and white Navajo sandstone, lava tubes, and sand dunes.
+
+**Why it matters** (33 words): The park provides protection for thirteen sensitive species protected by law, including peregrine falcons, desert tortoises, and gila monsters. It sits at the junction of the Mojave Desert, Great Basin, and Colorado Plateau.
 

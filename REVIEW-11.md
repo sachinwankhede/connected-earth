@@ -1,11 +1,5 @@
 # REVIEW-11.md
 
-## Fort DuPont State Park (`defortdupont`)
-
-**Story** (39 words): Fort DuPont State Park is located in Delaware, USA. It became Delaware's 13th state park in 1992 after a portion of Fort DuPont was redesignated. The fort was originally named in honor of Rear Admiral Samuel Francis Du Pont.
-
-**Why it matters** (33 words): The site includes the Fort DuPont Historic District and was listed in the National Register of Historic Places. It connects to the history of the Delaware River and the water approach to Philadelphia.
-
 ## Holts Landing State Park (`deholtslanding`)
 
 **Story** (48 words): Holts Landing State Park is located in Sussex County, Delaware, United States, covering an area of 205 acres on the southern shore of Indian River Bay. The forest features hiking trails, wilderness campsites, and fresh water ponds, and is home to diverse wildlife including white-tailed deer and ospreys.
@@ -14,21 +8,15 @@
 
 ## Killens Pond State Park (`dekillenspond`)
 
-**Story** (33 words): Killens Pond State Park is a forest in Delaware, USA, located in Kent County. It surrounds a pond known as Killens Pond along the Murderkill River and opened to the public in 1965.
+**Story** (43 words): Killens Pond State Park is a Delaware state park located south of the town of Felton in Kent County, Delaware in the United States. The state park was opened to the public in 1965 and surrounds a 75-acre pond known as Killens Pond.
 
-**Why it matters** (18 words): The park surrounds a 75-acre pond and the Murderkill River, offering trails and habitat for common game fish.
+**Why it matters** (33 words): The park surrounds Killens Pond located along the Murderkill River. The site was previously the location of several Native American hunting camps and homes and a millpond built in the late 18th century.
 
 ## Lums Pond State Park (`delumspond`)
 
-**Story** (42 words): Lums Pond State Park is a forest located near Bear, New Castle County, Delaware in the United States. It surrounds Lums Pond, which is the largest freshwater pond in Delaware. The park covers 1,790 acres and opened to the public in 1963.
+**Story** (44 words): Lums Pond State Park is a 1,790-acre Delaware state park in the United States. It surrounds Lums Pond, which is the largest freshwater pond in Delaware. The pond was built in the early 19th century as an impoundment for the Chesapeake and Delaware Canal.
 
-**Why it matters** (28 words): The park surrounds Lums Pond, an impoundment built by the Chesapeake and Delaware Canal on St. Georges Creek. The pond supplies water and serves as a freshwater fishery.
-
-## Thompson Island Nature Preserve (`dethompsonislandna`)
-
-**Story** (24 words): Thompson Island Nature Preserve is in Delaware, USA, and features lakes and wetlands. Species found in the area include the whitetaileddee, redfox, and lunamoth.
-
-**Why it matters** (18 words): The park hosts recorded species such as birds, mammals, and plants within about 1.5 km of the location.
+**Why it matters** (29 words): The park surrounds Lums Pond, which was built as a source of water to fill the locks of the canal that connected the Chesapeake Bay with the Delaware River.
 
 ## Trap Pond State Park (`detrappond`)
 
@@ -56,9 +44,9 @@
 
 ## Bald Point State Park (`flbaldpoint`)
 
-**Story** (26 words): Bald Point State Park is a forest located in Florida, USA. As of 2006, the park included approximately 4,860 acres. It features beaches and wildlife viewing.
+**Story** (39 words): Bald Point State Park is a Florida State Park in northwestern Florida, covering approximately 4,860 acres. As of 1999, the state purchased the first land primarily along the shore of Apalachee Bay, and a major expansion occurred in 2002.
 
-**Why it matters** (27 words): Human activity in the Big Bend coastal region stretches back over 12,000 years, and thirty-one archaeological sites are recorded within or partially within the Bald Point Tract.
+**Why it matters** (26 words): The park supports a closed maritime hammock and contains thirty-one archaeological sites within the Bald Point Tract, including the Tucker site, which is a shell midden.
 
 ## Blue Spring State Park (`flbluespring`)
 
@@ -72,12 +60,6 @@
 
 **Why it matters** (28 words): The park contains one of the largest stands of southern live oak remaining on the east coast of Florida. Its wildlife includes white-tailed deer, barred owls, and raccoons.
 
-## Colt Creek State Park (`flcoltcreek`)
-
-**Story** (45 words): Colt Creek State Park is a 5,067-acre Florida State Park in Central Florida that opened to the public on January 20, 2007. It is home to many animal species including the American bald eagle, Southern fox squirrel, gopher tortoise, white-tailed deer, wild turkey and bobcat.
-
-**Why it matters** (32 words): The park plays an important role within the floodplain of the Green Swamp region since the water that flows off the property eventually makes its way to four of Florida's major rivers.
-
 ## Dunns Creek State Park (`fldunnscreek`)
 
 **Story** (36 words): Dunns Creek State Park is a Florida State Park in Florida, USA, covering a 6,302-acre property. It provides outflow from Crescent Lake to the St Johns River and features a history of Native American burial mounds.
@@ -86,7 +68,25 @@
 
 ## Econfina River State Park (`fleconfinariver`)
 
-**Story** (29 words): Econfina River State Park is a Florida State Park covering 3,377 acres located on the Gulf of Mexico at the mouth of the Econfina River in the United States.
+**Story** (45 words): Econfina River State Park is a Florida State Park, covering 3,377 acres located on the Gulf of Mexico at the mouth of the Econfina River in Florida, USA. The park contains pine flatwoods, oak/palm forests, and broad expanses of salt marsh dotted with pine islands.
 
-**Why it matters** (19 words): The park contains pine flatwoods, oak and palm forests, and broad expanses of salt marsh dotted with pine islands.
+**Why it matters** (25 words): The park provides habitats for species such as the cabbagepalm, yaupon, coralbean, and various birds and animals, while offering recreational activities like birding and hiking.
+
+## Edward Ball Wakulla Springs State Park (`fledwardballwakull`)
+
+**Story** (36 words): Edward Ball Wakulla Springs State Park is a 6,000 acre wildlife sanctuary located in Wakulla County, Florida, south of Tallahassee. It contains Wakulla Springs, which is one of the world's largest and deepest first-order freshwater springs.
+
+**Why it matters** (32 words): The park is an exit point of the Floridan Aquifer and gives rise to the Wakulla River, which flows several miles to the south where it empties into the Gulf of Mexico.
+
+## Faver-Dykes State Park (`flfaverdykes`)
+
+**Story** (23 words): Faver-Dykes State Park is a Florida State Park located in Florida, USA. It borders Pellicer Creek, which is a designated state canoe trail.
+
+**Why it matters** (23 words): Wildlife of the park includes white-tailed deer, bobcats, and river otters, as well as many birds such as bald eagles, falcons, and hawks.
+
+## Highlands Hammock State Park (`flhighlandshammock`)
+
+**Story** (37 words): Highlands Hammock State Park covers 9,000 acres in Highlands County, Florida, west of Sebring. Opened in 1931, it features old-growth forest with an old-growth bald cypress swamp and trees believed to be over a thousand years old.
+
+**Why it matters** (26 words): Part of the natural area is recognized by the Old-Growth Forest Network. The park shelters wildlife including white-tailed deer, American alligators, and the rare Florida panther.
 

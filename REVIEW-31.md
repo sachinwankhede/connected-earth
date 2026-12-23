@@ -1,35 +1,5 @@
 # REVIEW-31.md
 
-## Cascade River State Park (`mncascaderiver`)
-
-**Story** (46 words): Cascade River State Park is a state park located near the northeastern tip of Minnesota, US. It sits in a rocky and rugged location where the Cascade River descends to meet Lake Superior, and it features many different types of wildlife including various birds and mammals.
-
-**Why it matters** (27 words): The site is connected to the Superior Hiking Trail and was originally named Cascade River State Wayside before being listed on the National Register of Historic Places.
-
-## Crow Wing State Park (`mncrowwing`)
-
-**Story** (47 words): Crow Wing State Park is a state park of Minnesota, United States, located at the confluence of the Mississippi and Crow Wing Rivers. Authorized in 1959, the area lies on an outwash plain and features oak forest, red, white, and jack pine, aspen, prairie, and wetland openings.
-
-**Why it matters** (30 words): The park is home to wildlife species such as coyote, white-tailed deer, eagle, beaver, hawk, muskrat, waterfowl, fox, and various songbirds. It also interprets the site of Old Crow Wing.
-
-## Fort Snelling State Park (`mnfortsnelling`)
-
-**Story** (53 words): Fort Snelling State Park is a state park in Minnesota, USA, located at the confluence of the Mississippi and Minnesota rivers. Opened in 1962, the bulk of the park preserves the bottomland forest, rivers, and backwater lakes below the river bluffs. Abundant wildlife includes white-tailed deer, fox, woodchuck, badger, skunk, turkey, and coyote.
-
-**Why it matters** (40 words): Both the state park and historic fort structure are part of the Mississippi National River and Recreation Area, a National Park Service site. Trails connect the park to the Minnesota Valley National Wildlife Refuge, Minnehaha Park, and regional trail systems.
-
-## Frontenac State Park (`mnfrontenac`)
-
-**Story** (41 words): Frontenac State Park is a state park of Minnesota, United States, on the Mississippi River. The centerpiece of the park is a steep limestone bluff overlooking Lake Pepin. The park is notable both for its history and for its birdwatching opportunities.
-
-**Why it matters** (21 words): The park is located on the Mississippi Flyway and has been known for birdwatching since 1900, with 260 bird species sighted.
-
-## George H. Crosby Manitou State Park (`mngeorgehcrosbyman`)
-
-**Story** (38 words): George H. Crosby Manitou State Park is located in Minnesota, US. It covers 3,320 acres of land donated by George H. Crosby in 1955. The park is situated on the Manitou River and was intentionally left largely undeveloped.
-
-**Why it matters** (24 words): The park contains many undisturbed miles of fir, cedar, spruce, and northern hardwoods. It was the first backpacking campground in the state of Minnesota.
-
 ## Glacial Lakes State Park (`mnglaciallakes`)
 
 **Story** (38 words): Glacial Lakes State Park is located in Minnesota, USA, and was founded in 1963. It features many glacial landforms and covers rolling prairie in the Leaf Mountains. Signalness Lake is the largest body of water in the park.
@@ -89,4 +59,34 @@
 **Story** (38 words): Savanna Portage State Park is located in Minnesota, USA, and was established in 1961. The park spans 14,000 acres or 15,818 acres and preserves the historic Savanna Portage trail. It features peat bogs, marshes, lakes, and rolling hills.
 
 **Why it matters** (36 words): The park preserves a historic 6-mile canoe portage used for centuries by Native Americans, explorers, and fur traders to connect the Mississippi River and Lake Superior watersheds. Its wetlands and forests shelter land animals and birds.
+
+## Scenic State Park (`mnscenic`)
+
+**Story** (41 words): Scenic State Park is a Minnesota state park near Bigfork in Itasca County. Established in 1921, it encompasses 3,936 acres of virgin pine forests that surround Sandwick Lake and Coon Lake. The Ojibwe tribe had previously used the area for hunting.
+
+**Why it matters** (29 words): The park includes virgin pine forests that surround Sandwick Lake and Coon Lake, and also encompasses portions of Lake of the Isles, Tell Lake, Cedar Lake, and Pine Lake.
+
+## Sibley State Park (`mnsibley`)
+
+**Story** (33 words): Sibley State Park is a Minnesota state park near New London on the shores of Andrew Lake. Stone structures in the park were constructed between 1935 and 1938 by the Civilian Conservation Corps.
+
+**Why it matters** (27 words): The park is home to mammalian species including white-tailed deer, red and gray foxes, coyote, raccoon, chipmunk, red and gray squirrels, mink, striped skunk, badger, and woodchuck.
+
+## Split Rock Lighthouse State Park (`mnsplitrocklightho`)
+
+**Story** (33 words): Split Rock Lighthouse State Park is a state park of Minnesota on the North Shore of Lake Superior. It is 2,200-acre and best known for the picturesque Split Rock Lighthouse built in 1910.
+
+**Why it matters** (22 words): The park provides a home for wildlife including white-tailed deer, moose, black bears, and peregrine falcons that nest on the lakeside cliffs.
+
+## Whitewater State Park (`mnwhitewater`)
+
+**Story** (41 words): Whitewater State Park is located in Minnesota, United States, in Winona County in the southeastern blufflands area of the state. The 2,700-acre park preserves a stretch of the Whitewater River surrounded by rocky bluffs. It features scenic overlooks and trout fishing.
+
+**Why it matters** (30 words): The park is located where the Rochester Plateau Subsection and the Blufflands Subsection meet, both of which are part of the Paleozoic Plateau section of the Eastern Broadleaf Forest Province.
+
+## Wild River State Park (`mnwildriver`)
+
+**Story** (50 words): Wild River State Park is a state park of Minnesota, United States, curving along 18 miles of the St. Croix River. Authorized in 1973, it is a mix of second-growth forest and meadow with scattered wetlands. Prevalent mammals include beaver, raccoon, river otter, fox, coyote, squirrel, mink, and white-tailed deer.
+
+**Why it matters** (34 words): The park serves as a north-south continuous corridor along the St. Croix River, which is used as a migration route for many birds. It also contains habitats such as oak savanna and prairie areas.
 

@@ -1,35 +1,5 @@
 # REVIEW-17.md
 
-## Nine Eagles State Park (`ianineeagles`)
-
-**Story** (37 words): Nine Eagles State Park covers 1,100 acres in Decatur County, Iowa, United States, near Davis City. Located within a hilly area, it includes a 64-acre lake and 9 miles of hiking trails through forest and prairie landscapes.
-
-**Why it matters** (22 words): The park offers a 3-mile trail around the lake and features forest and prairie landscapes with amenities for fishing, boating, and camping.
-
-## Pikes Peak State Park (`iapikespeak`)
-
-**Story** (36 words): Pikes Peak State Park is a forest in Iowa, United States, covering nearly a thousand acres in Clayton County. It features a 500-foot bluff overlooking the Upper Mississippi River opposite the confluence of the Wisconsin River.
-
-**Why it matters** (23 words): It is part of a larger complex of parks, reserves, and refuges which will be connected by the Northeast Iowa Legacy Trail System.
-
-## Prairie Rose State Park (`iaprairierose`)
-
-**Story** (39 words): Prairie Rose State Park is a state park in Shelby County, Iowa, United States, located near the city of Harlan. Established in 1962, the 422-acre park surrounds the 218-acre Prairie Rose Lake, a manmade reservoir created in the 1950s.
-
-**Why it matters** (24 words): Fish living in the lake include bass, bluegill, channel catfish, and crappie, while a spillway holds other kinds of fish like carp and gar.
-
-## Rock Creek State Park (`iarockcreek`)
-
-**Story** (41 words): Rock Creek State Park is a state park in Jasper County, Iowa, United States, located near the city of Kellogg. Dedicated in 1952, the 1,697-acre park includes a 602-acre lake, picnic grounds, camping grounds, and trails for horseback riding and hiking.
-
-**Why it matters** (23 words): The park's proximity to Grinnell as well as a connecting bike path make the park a popular destination for students at Grinnell College.
-
-## Springbrook State Park (`iaspringbrook`)
-
-**Story** (44 words): Springbrook State Park is a state park in Guthrie County, Iowa, United States, designated in 1926. It features a 17-acre spring-fed lake and timber-covered rolling hills along the Middle Raccoon River. Wildlife such as deer, red-tailed hawks, and bald eagles are often found here.
-
-**Why it matters** (31 words): Located between the Des Moines River Valley and the Raccoon River Valley, the park connects to Big Creek State Park and Ledges State Park via the 160-mile Central Iowa Bike Route.
-
 ## Stone State Park (`iastone`)
 
 **Story** (48 words): Stone State Park is a forest located in Iowa, United States, in the bluffs and ravines adjacent to the Big Sioux River. It consists of almost 1,600 acres in Woodbury and Plymouth Counties, overlooking the South Dakota-Iowa border. Wild turkey and white-tailed deer are found in the park.
@@ -89,4 +59,34 @@
 **Story** (56 words): Harriman State Park is a public recreation area situated on the 11,000-acre Harriman Wildlife Refuge in eastern Idaho, United States. It serves as a habitat for various wildlife, including elk, moose, sandhill cranes, trumpeter swans, and the occasional black or grizzly bear. Henrys Fork, a fly-fishing stream of note, winds through park meadows for eight miles.
 
 **Why it matters** (37 words): Two-thirds of the trumpeter swans that winter in the contiguous United States spend the season in Harriman State Park. The state park is located within the Henry's Fork Caldera, which is part of the Greater Yellowstone Ecosystem.
+
+## Hells Gate State Park (`idhellsgate`)
+
+**Story** (44 words): Hells Gate State Park is located in Idaho, USA, on the southern edge of Lewiston at the Snake River's downstream entrance to Hells Canyon. Covering 960 acres, it sits at the lowest elevation of any Idaho state park at 733 feet above sea level.
+
+**Why it matters** (36 words): The public recreation area was created by the U.S. Army Corps of Engineers to mitigate the construction of the Lower Granite Dam, and the Idaho Department of Parks and Recreation began leasing the site in 1973.
+
+## Henrys Lake State Park (`idhenryslake`)
+
+**Story** (36 words): Henrys Lake State Park is a public recreation area located on the south shore of Henrys Lake in Fremont County, Idaho, U.S. Occupying 585 acres, the park is home to moose, swans, pelicans, and cutthroat trout.
+
+**Why it matters** (21 words): The park provides a natural habitat for various wildlife including moose, pronghorn, swans, pelicans, waterfowl, sandhill cranes, cutthroat trout, and cutbow.
+
+## Heyburn State Park (`idheyburn`)
+
+**Story** (54 words): Heyburn State Park in Idaho, USA, was founded in 1908 and is the oldest state or provincial park in the Pacific Northwest. It covers 5,744 acres of land and 2,332 acres of water on three lakes: Benewah, Chatcolet, and Hidden. Ponderosa pines, some over 400 years old, grow on mountain sides overlooking grassy hills.
+
+**Why it matters** (29 words): The park is home to a variety of habitats, including marshy lake margins and wooded mountains. It connects to the larger Lake Coeur d'Alene and the Saint Joe River.
+
+## Lake Cascade State Park (`idlakecascade`)
+
+**Story** (58 words): Lake Cascade State Park is a public recreation area in Valley County, Idaho, United States. It consists of multiple units totaling 500 acres around Lake Cascade, which covers 27,000 acres. The state park is home to waterfowl, deer, rainbow trout, raccoon, eagles, black bear, owls, fox, songbirds, badger, coho salmon, elk, cougar, hawks, smallmouth bass, perch, and skunk.
+
+**Why it matters** (18 words): The state park surrounds Lake Cascade, which is an impoundment of the North Fork of the Payette River.
+
+## Land of the Yankee Fork State Park (`idlandoftheyankeef`)
+
+**Story** (41 words): Land of the Yankee Fork State Park is a history-oriented public recreation area covering 521 acres in Custer County, Idaho, United States. Created in 1990, the park interprets Idaho's frontier mining history and includes the ghost towns Bayhorse, Bonanza, and Custer.
+
+**Why it matters** (20 words): The park is operated by the Idaho Department of Parks and Recreation in cooperation with the United States Forest Service.
 

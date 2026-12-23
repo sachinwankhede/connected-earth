@@ -1,35 +1,5 @@
 # REVIEW-70.md
 
-## Grayson Highlands State Park (`vagraysonhighlands`)
-
-**Story** (36 words): Grayson Highlands State Park is located in Grayson County, Virginia, United States. Established in 1965, the state park contains a total of 4,502 acres and is home to a herd of ponies introduced in the 1970s.
-
-**Why it matters** (19 words): The state park is adjacent to the Mount Rogers National Recreation Area and lies within the Jefferson National Forest.
-
-## High Bridge Trail State Park (`vahighbridgetrail`)
-
-**Story** (45 words): High Bridge Trail State Park is a rail trail more than thirty miles long located in Southside Virginia. Converted from a rail line, the park includes a restored crossing at the Appomattox River over the historic High Bridge. Large oak trees grow along the corridor.
-
-**Why it matters** (18 words): The shared-use path preserves and protects trail resources while creating an educational resource for local and national history.
-
-## Hungry Mother State Park (`vahungrymother`)
-
-**Story** (40 words): Hungry Mother State Park is a state park located in southwestern Virginia in Smyth County on Hungry Mother Creek. Opened in June 1936, it features a 108-acre lake with a sandy beach and was built by the Civilian Conservation Corps.
-
-**Why it matters** (28 words): The park was added to the National Register of Historic Places in 2007. It is one of the six original Virginia state parks built in the early-mid 1930s.
-
-## James River State Park (`vajamesriver`)
-
-**Story** (45 words): James River State Park is located along the James River in Buckingham County, Virginia. Opened June 20, 1999, it preserves part of the route of the Kanawha Canal and portions of the river. The park features more than 130 acres of native warm season grasses.
-
-**Why it matters** (32 words): Very few areas of this size with warm season grasses still exist in the Eastern United States. These fields are maintained by periodic prescribed fire to facilitate growth of the native grasses.
-
-## Lake Anna State Park (`valakeanna`)
-
-**Story** (46 words): Lake Anna State Park is a state park located in Spotsylvania County in Virginia. Work to create the park began in 1972 and it opened formally in 1983. The land was initially the site of the Goodwin Gold Mine and later played host to Lake Anna.
-
-**Why it matters** (28 words): Lake Anna is a reservoir created to serve as a coolant for Dominion Power's nearby nuclear power plant. It was created by damming up the North Anna River.
-
 ## Natural Bridge State Park (`vanaturalbridge`)
 
 **Story** (25 words): Natural Bridge State Park is located in Virginia, USA. It is home to various species such as the white-tailed deer and the American black bear.
@@ -89,4 +59,34 @@
 **Story** (37 words): York River State Park is located near the unincorporated town of Croaker in James City County, Virginia on the south bank of the York River. It opened in 1980 and contains the historical Croaker Landing archaeological site.
 
 **Why it matters** (22 words): The site contains evidence of Native American habitation throughout the Woodland period and is listed in the National Register of Historic Places.
+
+## Allis State Park (`vtallis`)
+
+**Story** (36 words): Allis State Park is located in Brookfield, Vermont, and was established in 1928. Covering 625 acres of uplands, the park is built on land willed from Bear Mountain Farm and features the summit of Bear Hill.
+
+**Why it matters** (34 words): The park occupies part of a ridge in the watershed of Vermont's White River. It provides a natural habitat where species like the snowshoe hare and white-tailed deer live and feed on local trees.
+
+## Ascutney State Park (`vtascutney`)
+
+**Story** (37 words): Mount Ascutney State Park is a state park in the U.S. state of Vermont, founded in the 1930s. Its most significant feature is Mount Ascutney, which visitors can reach via hiking trails or a paved toll road.
+
+**Why it matters** (25 words): A significant portion of the park is listed on the National Register of Historic Places in recognition of its New Deal-era Civilian Conservation Corps legacy.
+
+## Bomoseen State Park (`vtbomoseen`)
+
+**Story** (42 words): Bomoseen State Park is a 3,576-acre state park located in the Taconic Mountains on the western shore of Lake Bomoseen, Vermont, USA. Its boundaries surround nearby Glen Lake and forested land comprising the camping area that is Half Moon Pond State Park.
+
+**Why it matters** (30 words): The Glen Lake Trail connects the Bomoseen campground with the Half Moon campground. Park rangers offer interpretive programs including night hikes, campfire programs, amphibian explorations, and nature crafts and games.
+
+## Burton Island State Park (`vtburtonisland`)
+
+**Story** (30 words): Burton Island State Park is a state park in northwest Vermont, United States. It comprises Burton Island, an island of 253 acres located off St. Albans Point in Lake Champlain.
+
+**Why it matters** (23 words): The park is near other islands of Lake Champlain that are state parks, including Woods Island State Park and Knight Island State Park.
+
+## Button Bay State Park (`vtbuttonbay`)
+
+**Story** (46 words): Button Bay State Park is a 253-acre state park located on the shore of Button Bay on Lake Champlain in Ferrisburgh, Vermont, United States. The park includes the Button Point Natural Area, featuring a 2-acre Button Island and an 8-acre peninsula with a mature forest stand.
+
+**Why it matters** (25 words): The park provides a home for wildlife watching and includes the Button Point Natural Area, which features a mature forest stand on an 8-acre peninsula.
 

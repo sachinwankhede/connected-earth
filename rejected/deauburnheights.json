@@ -1,0 +1,22 @@
+{
+ "story": "Auburn Heights is located in Delaware, USA. The park location has species such as the whitetaileddee and redfox recorded within about 1.5 km of it.",
+ "matters": "The park boundary is used for species occurrence records in GBIF.",
+ "id": "deauburnheights",
+ "name": "Auburn Heights",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1705,
+  "candidatesTokenCount": 64,
+  "totalTokenCount": 1769,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1705
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T18:14:33+00:00",
+ "rejected": "matters has 65 characters (the place check needs 80 to 520)"
+}

@@ -1,35 +1,5 @@
 # REVIEW-67.md
 
-## Tamarac National Wildlife Refuge (`ustamaracnationalwildlif`)
-
-**Story** (45 words): Tamarac National Wildlife Refuge is a National Wildlife Refuge of the United States. It lies in the glacial lake country of northwestern Minnesota in Becker County. Established in 1938, it covers 42,724 acres and features rolling forested hills, lakes, rivers, marshes, bogs, and shrub swamps.
-
-**Why it matters** (40 words): The refuge lies in the heart of one of the most diverse vegetative transition zones in North America, where northern hardwood forests, coniferous forests and the tallgrass prairie converge. This diversity brings a wealth of both woodland and prairie wildlife.
-
-## Tensas River National Wildlife Refuge (`ustensasrivernationalwil`)
-
-**Story** (43 words): The Tensas River National Wildlife Refuge is a protected wildlife area located in northeastern Louisiana, USA, established in 1980 by Congress. It is situated in the upper basin of the Tensas River and features concentrations of ducks, geese, raptors, wading birds, and shorebirds.
-
-**Why it matters** (24 words): The refuge is the last documented home of the ivory-billed woodpecker and has one of the last concentrations of the threatened Louisiana black bear.
-
-## Thunder Basin National Grassland (`usthunderbasinnationalgr`)
-
-**Story** (53 words): Thunder Basin National Grassland is located in northeastern Wyoming in the Powder River Basin between the Big Horn Mountains and the Black Hills. The Grassland ranges in elevation from 3,600 to 5,200 feet and features a semi-arid climate. It is home to over 100 species of birds, large herbivores, small mammals, and predators.
-
-**Why it matters** (37 words): Thunder Basin National Grassland is found along the transition zone between the Great Plains to the east and the sagebrush steppe to the west. Active black-tailed prairie dog colonies support breeding habitat for the imperiled mountain plover.
-
-## Tonto National Forest (`ustontonationalforest`)
-
-**Story** (44 words): The Tonto National Forest is located in Arizona, USA, and encompasses 2,873,200 acres. It is the largest of the six national forests in Arizona and the ninth largest in the United States. Its scenery ranges from the Sonoran Desert to the ponderosa pine forests.
-
-**Why it matters** (22 words): The Tonto National Forest provides a home for many wildlife species, including bald eagles, New Mexico black bears, and American peregrine falcons.
-
-## Tonto National Monument (`ustontonationalmonument`)
-
-**Story** (43 words): Tonto National Monument is located in the Superstition Mountains, in Gila County of central Arizona. It lies on the northeastern edge of the Sonoran Desert ecoregion, featuring well-preserved cliff dwellings occupied by the Salado culture during the 13th, 14th, and early 15th centuries.
-
-**Why it matters** (31 words): The area includes a lush riparian area supported by the Salt River and is surrounded by the Tonto National Forest, serving as a home for native animals and characteristic saguaro cacti.
-
 ## Tule Springs Fossil Beds National Monument (`ustulespringsfossilbedsn`)
 
 **Story** (31 words): Tule Springs Fossil Beds National Monument is a United States National Monument near Las Vegas, Clark County, Nevada. Established in 2014, it covers 22,650 acres and protects Ice Age paleontological discoveries.
@@ -89,4 +59,34 @@
 **Story** (47 words): Wichita Mountains Wildlife Refuge is located in southwestern Oklahoma near Lawton. Measuring about 59,020 acres, it has protected unique wildlife habitats since 1901 and is the oldest managed wildlife facility in the United States Fish and Wildlife Service system. The refuge hosts a great diversity of species.
 
 **Why it matters** (23 words): The refuge was important in saving the American buffalo from extinction. It is also one of the remaining homes of the black-capped vireo.
+
+## Willamette National Forest (`uswillamettenationalfore`)
+
+**Story** (55 words): The Willamette National Forest is located in the central portion of the Cascade Range of the U.S. state of Oregon. It comprises 1,678,031 acres and features seven major mountain peaks and old-growth forests. The forest is home to over 300 species of fish and wildlife, including the northern spotted owl, bald eagle, and black bear.
+
+**Why it matters** (34 words): The forest is central to the famous controversy between the logging industry and the endangered species status of the northern spotted owl. It also provides high-quality drinking water to Eugene, Salem, Corvallis, and Albany.
+
+## Willapa National Wildlife Refuge (`uswillapanationalwildlif`)
+
+**Story** (43 words): Willapa National Wildlife Refuge is located on the shores of Willapa Bay in Washington, United States. It comprises 11,000 acres of sand dunes, beaches, mudflats, grasslands, marshes, and coniferous forest. The refuge is home to Roosevelt elk, black bear, shorebirds, and spawning salmon.
+
+**Why it matters** (37 words): The refuge preserves many unique ecosystems including salt marshes, muddy tideflats, rain drenched old growth forests, and coastal dunes. It is home to several threatened and endangered species including the snowy plover, marbled murrelets, and brown pelican.
+
+## William B. Bankhead National Forest (`uswilliambbankheadnation`)
+
+**Story** (45 words): The William B. Bankhead National Forest is located in northwestern Alabama, around the town of Double Springs, and covers 181,230 acres. Known as the land of a thousand waterfalls, this national forest is home to Alabama's only National Wild and Scenic River, the Sipsey Fork.
+
+**Why it matters** (31 words): Within the forest lies the Sipsey Wilderness, which hosts a host of wildlife, swift streams, limestone bluffs, and waterfalls, and the forest also surrounds the western portion of Lewis Smith Lake.
+
+## Wupatki National Monument (`uswupatkinationalmonumen`)
+
+**Story** (31 words): Wupatki National Monument is located in north-central Arizona, near Flagstaff. Established in 1924, it spans 35,422 acres and is rich in Native American archaeological sites built by the Ancient Pueblo People.
+
+**Why it matters** (20 words): The monument is administered by the National Park Service in close conjunction with the nearby Sunset Crater Volcano National Monument.
+
+## Antelope Island State Park (`utantelopeisland`)
+
+**Story** (43 words): Antelope Island State Park is located in Utah, USA, and is protected as the largest of ten islands within the Great Salt Lake. Covering an area of 42 square miles, it holds populations of pronghorn, bighorn sheep, American bison, and millions of waterfowl.
+
+**Why it matters** (23 words): The park houses the Antelope Island bison herd, which has proven to be a valuable genetic pool for bison breeding and conservation purposes.
 

@@ -1,21 +1,21 @@
 {
- "story": "Fort Yargo State Park is an 1,816-acre U.S. state park located in Winder, Georgia, situated between Athens and Atlanta. The park features a 260-acre lake with a public beach and a log fort built in 1793.",
+ "story": "Fort Yargo State Park is a U.S. state park located in Winder, Georgia, situated between Athens and Atlanta. The park features a log fort built in 1792 by settlers, for protection against the Creek and Cherokee.",
  "matters": "The park hosts Camp Will-A-Way, an accessible camp designed for individuals with developmental disabilities, in partnership with Camp Twin Lakes.",
  "id": "gafortyargo",
  "name": "Fort Yargo State Park",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 2427,
-  "candidatesTokenCount": 98,
-  "totalTokenCount": 2525,
+  "promptTokenCount": 2465,
+  "candidatesTokenCount": 87,
+  "totalTokenCount": 2552,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2427
+    "tokenCount": 2465
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-14T12:20:20+00:00"
+ "at": "2026-12-23T18:19:28+00:00"
 }

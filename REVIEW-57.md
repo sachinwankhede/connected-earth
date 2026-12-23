@@ -1,35 +1,5 @@
 # REVIEW-57.md
 
-## Alligator River National Wildlife Refuge (`usalligatorrivernational`)
-
-**Story** (39 words): The Alligator River National Wildlife Refuge is a 152,000-acre National Wildlife Refuge located in eastern North Carolina along the Atlantic Coast. It was established on March 14, 1984. The refuge attracts visitors worldwide for its red wolf howling programs.
-
-**Why it matters** (27 words): Refuge objectives are to protect and preserve unique wetland habitat types and associated wildlife species, including endangered species such as red wolves, red-cockaded woodpeckers and American alligators.
-
-## Apache National Forest (`usapachenationalforest`)
-
-**Story** (33 words): Apache National Forest was established by the U.S. Forest Service in Arizona and New Mexico on July 1, 1908. It includes four wilderness areas that are part of the National Wilderness Preservation System.
-
-**Why it matters** (17 words): In 1974 the entire forest was administratively combined with Sitgreaves National Forest to create Apache-Sitgreaves National Forests.
-
-## Apostle Islands National Lakeshore (`usapostleislandsnational`)
-
-**Story** (40 words): The Apostle Islands National Lakeshore consists of 21 islands and shoreline encompassing 69,540 acres in northern Wisconsin, on the shore of Lake Superior. Established in 1970, it is known for its historic lighthouses, sandstone sea caves, and old-growth remnant forests.
-
-**Why it matters** (26 words): The national lakeshore contains natural animal habitats and supports larger wildlife such as white-tailed deer and black bears, alongside smaller mammals and over 800 plant species.
-
-## Arapaho National Wildlife Refuge (`usarapahonationalwildlif`)
-
-**Story** (36 words): Arapaho National Wildlife Refuge is a United States National Wildlife Refuge located in north-central Colorado. Established in 1967, it was created in part to furnish waterfowl with a suitable place to nest and rear their young.
-
-**Why it matters** (27 words): The refuge manages and protects natural resources for future generations and was established to offset losses of nesting habitat in the prairie wetland region of the Midwest.
-
-## Aroostook National Wildlife Refuge (`usaroostooknationalwildl`)
-
-**Story** (52 words): Aroostook National Wildlife Refuge is located in Aroostook County, Maine, on part of the former Loring Air Force Base. Established in 1998, it covers 5,252 acres and features forested upland, meadows, and wetlands. The vegetated tops of Cold War era concrete bunkers now serve as habitat for a variety of wildlife species.
-
-**Why it matters** (35 words): In a region where the landscape is dominated by agricultural crops such as potatoes and broccoli, Aroostook National Wildlife Refuge protects valuable wildlife habitat. The variety of habitat types attracts a diversity of wildlife species.
-
 ## Assateague Island National Seashore (`usassateagueislandnation`)
 
 **Story** (48 words): Assateague Island National Seashore is located on the East Coast along the Atlantic Ocean in Maryland and Virginia. It encompasses a 37-mile-long barrier island and 41,346 acres of land and water. The island is shaped by stormy seas and gentle winds along the coast of the Delmarva Peninsula.
@@ -89,4 +59,34 @@
 **Story** (37 words): Boise National Forest covers 2,203,703 acres of the U.S. state of Idaho. Created on July 1, 1908, it is managed by the U.S. Forest Service as five units. The forest features mountain ranges, streams, rivers, and lakes.
 
 **Why it matters** (19 words): Boise National Forest contains 75 percent of the known populations of Sacajawea's bitterroot, a flowering plant endemic to Idaho.
+
+## Bosque Del Apache National Wildlife Refuge (`usbosquedelapachenationa`)
+
+**Story** (26 words): Bosque Del Apache National Wildlife Refuge is located in New Mexico, USA. It is home to species such as the coyote, mule deer, and Canada goose.
+
+**Why it matters** (18 words): The refuge supports various interacting species, including coyotes that prey on Canada geese, mule deer, and American coots.
+
+## Bowdoin National Wildlife Refuge (`usbowdoinnationalwildlif`)
+
+**Story** (39 words): Bowdoin National Wildlife Refuge covers 15,551 acres in the north-central region of Montana. Seasonal floods from spring snow melt created excellent habitat for migratory and nesting waterfowl as well as raptors such as the bald eagle and peregrine falcon.
+
+**Why it matters** (32 words): Lake Bowdoin is on both the Central and Pacific Flyways used by migratory birds and was well known by locals and naturalists as having the largest numbers of migratory birds in Montana.
+
+## Buffalo Gap National Grassland (`usbuffalogapnationalgras`)
+
+**Story** (40 words): Buffalo Gap National Grassland is located primarily in southwestern South Dakota, United States, and is the second largest National Grassland. Its characteristics include mixed prairie and chalky badlands, and it surrounds Badlands National Park and Minuteman Missile National Historic Site.
+
+**Why it matters** (27 words): In the Conata Basin region of the grassland, a federal reintroduction program has established a small but sustainable population of black-footed ferrets, which were previously extirpated mammals.
+
+## Buffalo Lake National Wildlife Refuge (`usbuffalolakenationalwil`)
+
+**Story** (38 words): Buffalo Lake National Wildlife Refuge is a protected area in Randall County in the Texas Panhandle. It covers 7,664 acres of shortgrass prairies, marshes, woodlands, and canyon walls. The area forms a home for migratory and year-round wildlife.
+
+**Why it matters** (22 words): The refuge forms a habitat for black-tailed prairie dogs and burrowing owls. Its shallow lake provides key roosting habitat for migrating birds.
+
+## Canaveral National Seashore (`uscanaveralnationalseash`)
+
+**Story** (41 words): Canaveral National Seashore is located on a barrier island between New Smyrna Beach and Titusville, Florida, in Volusia and Brevard Counties. Created on January 3, 1975, the park occupies 57,662 acres and features 24 miles of beaches, dunes, and mangrove wetlands.
+
+**Why it matters** (29 words): The park is home to more than 1,000 plant species and 310 bird species. It also represents the longest expanse of undeveloped land along the East Coast of Florida.
 

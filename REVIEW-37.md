@@ -1,35 +1,5 @@
 # REVIEW-37.md
 
-## Fish Creek State Park (`mtfishcreek`)
-
-**Story** (35 words): Fish Creek State Park is a public recreation area covering 5,603 acres twelve miles west of Alberton, Montana. It is the second largest state park in Montana and is home to Montana's largest ponderosa pine.
-
-**Why it matters** (28 words): The state acquired the park site from The Nature Conservancy in 2010. The property had been part of a large purchase for conservation and use by the public.
-
-## Flathead Lake/Big Arm State Park (`mtflatheadlakebiga`)
-
-**Story** (25 words): Flathead Lake/Big Arm State Park is located in Montana, USA. It is a place where black bear, American red squirrel, and bullpine can be found.
-
-**Why it matters** (16 words): The park provides a habitat for various species, including the black bear and American red squirrel.
-
-## Giant Springs State Park (`mtgiantsprings`)
-
-**Story** (41 words): Giant Springs State Park is located in Montana, USA, near Great Falls. It features Giant Springs, a large first-magnitude spring that serves as the headwaters of the Roe River. The park was established in the mid-1970s as a Montana State Park.
-
-**Why it matters** (36 words): The spring is formed by an opening in a part of the vast Madison aquifer, which underlies five United States states and three Canadian provinces. Some of the spring discharge is used for a trout hatchery.
-
-## Hell Creek Recreation Area (`mthellcreek`)
-
-**Story** (36 words): Hell Creek Recreation Area has Bortle scale class 1 skies with low light pollution. Occupying 337 acres on the south side of Fort Peck Lake in Montana, USA, it sits twenty miles due north of Jordan.
-
-**Why it matters** (21 words): The public recreation area provides a habitat where species such as the mule deer, Canada goose, and American Robin are recorded.
-
-## Lewis and Clark Caverns State Park (`mtlewisandclarkcav`)
-
-**Story** (41 words): Lewis and Clark Caverns State Park covers 3,000 acres in Jefferson County, Montana. The public recreation and nature preservation area features limestone caverns that were dissolved by slightly acidic groundwater. These caves are home to roosting females of western big-eared bats.
-
-**Why it matters** (26 words): About 50 to 150 female western big-eared bats roost inside the caverns each year to have their pups. These bats eat thousands of insects every day.
-
 ## Lone Pine State Park (`mtlonepine`)
 
 **Story** (48 words): Lone Pine State Park is a day-use state park covering 270 acres on the southwest side of Kalispell, Montana, United States. The original 162 acres were donated in 1941 by Ernest and Hazel White. It includes 7.5 miles of trails for hiking, mountain biking, snowshoeing, and horseback riding.
@@ -89,4 +59,34 @@
 **Story** (45 words): Carvers Creek State Park is a North Carolina state park covering 4,530 acres in the Sandhills region of the United States. Located north of Fayetteville in Cumberland County, it covers lands around Carvers Creek and is divided into Long Valley Farm and the Sandhills Property.
 
 **Why it matters** (21 words): The park covers lands around Carvers Creek, which is a tributary of the Cape Fear River, and it borders Fort Bragg.
+
+## Chimney Rock State Park (`ncchimneyrock`)
+
+**Story** (42 words): Chimney Rock State Park is a North Carolina state park located in Chimney Rock, Rutherford County, North Carolina in the United States. The park covers 8,014 acres and features a 315-foot gneiss monolith named Chimney Rock, a 404-foot waterfall, and hiking trails.
+
+**Why it matters** (27 words): The area provides habitat for rare flowers, diverse forest communities, endangered bats and salamanders, unique cave-dwelling invertebrates, and birds such as peregrine falcons and migratory neotropical species.
+
+## Crowders Mountain State Park (`nccrowdersmountain`)
+
+**Story** (41 words): Crowders Mountain State Park is a 5,217-acre North Carolina state park in Gaston County. It includes the peaks of Crowder's Mountain and The Pinnacle, which are protected due to significant natural communities, plants and animals, intrinsic beauty, and unique recreational opportunities.
+
+**Why it matters** (24 words): In the year 2000, additional land officially connected the park with Kings Mountain State Park and Kings Mountain National Military Park in South Carolina.
+
+## Dismal Swamp State Park (`ncdismalswamp`)
+
+**Story** (46 words): Dismal Swamp State Park is a North Carolina state park located in Camden County, North Carolina, on the North Carolina/Virginia border. Created in 1974 and opened in 2008, it covers 14,432 acres of protected land. Blackberry and blueberry patches line the trails, attracting American black bears.
+
+**Why it matters** (22 words): The park provides a habitat for several rare species, including white cedars that support nesting black-throated green warblers and Hessel's hairstreak butterflies.
+
+## Elk Knob State Park (`ncelkknob`)
+
+**Story** (46 words): Elk Knob State Park covers 4,423 acres in Watauga County, North Carolina, in the United States. Opened in 2003, it protects Elk Knob, the third highest peak in Watauga County. The park provides a habitat for the American black bear, bobcat, white-tailed deer, and wild turkeys.
+
+**Why it matters** (38 words): It is home to the headwaters of the North Fork New River, a tributary of the New River, one of the oldest rivers in the world. The location atop an amphibolite peak supports rare plants and diverse species.
+
+## Eno River State Park (`ncenoriver`)
+
+**Story** (40 words): Eno River State Park covers 4,319 acres of Durham and Orange Counties in North Carolina, USA. Together with an adjoining city park, it preserves over 14 miles of the Eno River. It features hiking trails, canoe launches, and historic structures.
+
+**Why it matters** (29 words): Efforts to protect the area started after a reservoir was proposed in the river valley. The state approved the park in 1973 to preserve the river and surrounding lands.
 

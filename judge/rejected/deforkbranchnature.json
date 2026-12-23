@@ -1,18 +1,20 @@
 {
- "verdict": "ok",
- "problems": [],
- "reason": "flagged by a person after the judge passed it",
+ "verdict": "flag",
+ "problems": [
+  "The text lists sunlight, rainfall, soil and nutrients, and a decomposer community as plants and animals."
+ ],
+ "reason": "The text incorrectly classifies non-living environmental factors and a community of organisms as plants and animals.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Fork Branch Nature Preserve is a forest located in Delaware, USA. It is home to plants and animals such as the american beech, willow oak, american beaver, and white-tailed deer.",
- "matters": "The preserve shelters various species that interact within its forest ecosystem.",
+ "story": "Fork Branch Nature Preserve is located in Delaware, USA. It is home to living species such as the americanbeaver and whitetaileddee.",
+ "matters": "The area supports various plants and animals including sunlight, rainfall, soil and nutrients, and a decomposer community.",
  "id": "deforkbranchnature",
  "name": "Fork Branch Nature Preserve",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
   "promptTokenCount": 1365,
-  "candidatesTokenCount": 48,
-  "totalTokenCount": 1413,
+  "candidatesTokenCount": 70,
+  "totalTokenCount": 1435,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -21,6 +23,6 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-04T02:17:27+00:00",
- "rejected": "spot check (Claude, 4 Dec): the place's Kind label leaked into the story (\"is a forest\" for a state park or a place that is not a forest); the current check refuses it, so the draft predates the fix"
+ "at": "2026-12-23T18:28:06+00:00",
+ "rejected": "The text lists sunlight, rainfall, soil and nutrients, and a decomposer community as plants and animals."
 }

@@ -1,23 +1,5 @@
 # REVIEW-13.md
 
-## A. H. Stephens State Park (`gaahstephens`)
-
-**Story** (27 words): A. H. Stephens State Park is a forest located in Crawfordville, Georgia, USA. The park covers 1,177 acres and contains mill ponds for fishing and nature trails.
-
-**Why it matters** (18 words): The park provides a natural habitat for various plants and animals, including sweetgum, red maple, and white-tailed deer.
-
-## Black Rock Mountain State Park (`gablackrockmountai`)
-
-**Story** (44 words): Black Rock Mountain State Park covers 1,743 acres in Rabun County, Georgia, in the Blue Ridge Mountains. Established in 1952, it is the state's highest state park and features sheer cliffs of dark-colored biotite gneiss, four peaks over 3,000 feet, and Black Rock Lake.
-
-**Why it matters** (39 words): The park provides hiking trails through forests and mountain streams that connect to the Eastern Continental Divide and flow into the Chattooga River. It shelters diverse plant-filled coves and offers vistas extending into the Great Smoky Mountains National Park.
-
-## Chattahoochee Bend State Park (`gachattahoocheeben`)
-
-**Story** (41 words): Chattahoochee Bend State Park is located in Coweta County, Georgia, and covers 2,910 acres of forest along a bend in the Chattahoochee River. It is one of the state's largest state parks and opened to the public on July 1, 2011.
-
-**Why it matters** (24 words): The park provides a natural habitat for wildlife including black bears, white-tailed deer, and various bird species across its forest ecosystem in Georgia, USA.
-
 ## Cloudland Canyon State Park (`gacloudlandcanyon`)
 
 **Story** (34 words): Cloudland Canyon State Park covers 3,485 acres on the western edge of Lookout Mountain in Georgia, USA. The canyon is more than 1,000 feet deep and features rugged geology, waterfalls, and steep sandstone bluffs.
@@ -44,7 +26,7 @@
 
 ## Fort Yargo State Park (`gafortyargo`)
 
-**Story** (36 words): Fort Yargo State Park is an 1,816-acre U.S. state park located in Winder, Georgia, situated between Athens and Atlanta. The park features a 260-acre lake with a public beach and a log fort built in 1793.
+**Story** (36 words): Fort Yargo State Park is a U.S. state park located in Winder, Georgia, situated between Athens and Atlanta. The park features a log fort built in 1792 by settlers, for protection against the Creek and Cherokee.
 
 **Why it matters** (20 words): The park hosts Camp Will-A-Way, an accessible camp designed for individuals with developmental disabilities, in partnership with Camp Twin Lakes.
 
@@ -74,9 +56,9 @@
 
 ## Jekyll Island State Park (`gajekyllisland`)
 
-**Story** (27 words): Jekyll Island State Park is located in Georgia, USA, featuring lakes and wetlands. It is home to many recorded species including the bobcat, raccoon, whitetaileddee, and liveoak.
+**Story** (20 words): Jekyll Island State Park is located in Georgia, USA. It is home to wildlife including the whitetaileddee, bobcat, and raccoon.
 
-**Why it matters** (19 words): It supports a diverse community of animals and plants like the northerncardin, carolinachicka, and greenanole within the Georgia ecosystem.
+**Why it matters** (18 words): The park provides a habitat for various recorded species and supports a local community of animals and plants.
 
 ## Kolomoki Mounds State Park (`gakolomokimounds`)
 
@@ -89,4 +71,22 @@
 **Story** (34 words): Little Ocmulgee State Park is a forest covering 1,360 acres in Georgia, USA, located north of McRae-Helena on the Little Ocmulgee River. It features a 256-acre lake and a 2.6-mile long Oak Ridge Trail.
 
 **Why it matters** (15 words): The park allows visitors to see native wildlife and plants along the Oak Ridge Trail.
+
+## Mistletoe State Park (`gamistletoe`)
+
+**Story** (31 words): Mistletoe State Park is a 1,972 acre Georgia state park located northwest of Augusta, Georgia on the southern shore of Lake Strom Thurmond. The park gets its name from Mistletoe Corners.
+
+**Why it matters** (18 words): Its strategic location on the lake makes it one of the finest bass fishing spots in the nation.
+
+## Panola Mountain State Park (`gapanolamountain`)
+
+**Story** (27 words): Panola Mountain is a 100-acre granite monadnock located in Rockdale County, Georgia. Its peak reaches 946 feet above sea level, rising 260 feet above the South River.
+
+**Why it matters** (18 words): Due to its delicate ecological features, Panola Mountain was designated a National Natural Landmark on December 16, 1980.
+
+## Providence Canyon Outdoor Recreation Area (`gaprovidencecanyon`)
+
+**Story** (36 words): Providence Canyon Outdoor Recreation Area is located in Georgia, USA. It is a place where bayberry, floweringdogwo, blackjackoak, sarsaparillavi, arrowwood, whiteoak, northerncardin, tuftedtitmouse, carolinachicka, easterntigersw, gulffritillary, whitetaileddee, americancrow, carolinawren, whiteeyedvireo, raccoon, and greenanole can be found.
+
+**Why it matters** (19 words): The park provides a habitat for various species recorded in GBIF within about 1.5 km of the park location.
 

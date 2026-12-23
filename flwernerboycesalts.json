@@ -1,21 +1,21 @@
 {
- "story": "Werner-Boyce Salt Springs State Park is a Florida state park located in Pasco County, Florida near Port Richey, Florida, along the Gulf of Mexico on the Atlantic coastal plain. The park is named, in part, for a 98 meters deep saltwater spring in the park.",
- "matters": "The park's wildlife include gray foxes, gopher tortoises, alligators, and West Indian manatees, as well as about 150 species of bird.",
+ "story": "Werner-Boyce Salt Springs State Park is located in Florida, USA, in Pasco County near Port Richey, along the Gulf of Mexico on the Atlantic coastal plain. It is named for a 98 meters deep saltwater spring and includes four miles of coastal waters. The park features wildlife such as gray foxes, alligators, and manatees.",
+ "matters": "The park provides a home for about 150 species of bird, including raptors, wading birds, shore birds, and migratory song birds, as well as animals like gopher tortoises.",
  "id": "flwernerboycesalts",
  "name": "Werner-Boyce Salt Springs State Park",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 1657,
-  "candidatesTokenCount": 106,
-  "totalTokenCount": 1763,
+  "promptTokenCount": 1691,
+  "candidatesTokenCount": 128,
+  "totalTokenCount": 1819,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1657
+    "tokenCount": 1691
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-14T12:17:40+00:00"
+ "at": "2026-12-23T18:19:06+00:00"
 }

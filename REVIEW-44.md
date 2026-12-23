@@ -1,35 +1,5 @@
 # REVIEW-44.md
 
-## Navajo Lake State Park (`nmnavajolake`)
-
-**Story** (45 words): Navajo Lake State Park is located in northwestern New Mexico, USA, in San Juan County and Rio Arriba County. The park includes portions of a 15,600-acre reservoir that is over 25 miles long and was formed by the completion of the Navajo Dam in 1962.
-
-**Why it matters** (29 words): The park is part of the Colorado River Storage Project, which manages the upper reaches of the San Juan River and stores and releases water used locally for irrigation.
-
-## Percha Dam State Park (`nmperchadam`)
-
-**Story** (44 words): Percha Dam State Park is a state park of New Mexico, United States, encompassing 80 acres on the Rio Grande south of Truth or Consequences. The dam raises the elevation of the Rio Grande slightly to allow irrigation of the chile pepper crop downstream.
-
-**Why it matters** (19 words): The park is popular for fishing, rafting, kayaking, and bird watching, especially during the spring and autumn migration seasons.
-
-## Santa Rosa Lake State Park (`nmsantarosalake`)
-
-**Story** (32 words): Santa Rosa Lake State Park opened in 1981 in Guadalupe County, New Mexico. It features the large 3,800-acre Santa Rosa Reservoir. Juniper and pinyon are the dominant trees species in the park.
-
-**Why it matters** (21 words): The park features the large Santa Rosa Reservoir that is home to various fish species including largemouth bass, catfish and walleye.
-
-## Sugarite Canyon State Park (`nmsugaritecanyon`)
-
-**Story** (60 words): Sugarite Canyon State Park is a state park of New Mexico, United States, covering 3,600 acres at the border of the Rocky Mountains and the Great Plains. Established in 1985, it features a historic early-20th century coal-mining camp, steep-sided mesas, and two artificial lakes. Wildlife species living in the park include mule deer, black bear, mountain lion, turkeys, and elk.
-
-**Why it matters** (35 words): Adjoining Sugarite Canyon State Park on the north in Colorado are two State Wildlife Areas, Lake Dorothey and James M. John, which provide protected habitats for wildlife and offer opportunities for hunting and butterfly counts.
-
-## Sumner Lake State Park (`nmsumnerlake`)
-
-**Story** (47 words): Sumner Lake State Park is located in De Baca County, New Mexico, United States, on the eastern plains near Fort Sumner. It features a large reservoir on the Pecos River created in 1939 by the Sumner Dam. One-seed juniper, honey mesquite, and spiny cholla dominate the landscape.
-
-**Why it matters** (35 words): The park is home to the Sandia hairstreak, which is New Mexico's state butterfly. About 50 other species of butterflies have been identified in the park, and the reservoir is home to various fish species.
-
 ## Villanueva State Park (`nmvillanueva`)
 
 **Story** (51 words): Villanueva State Park is a state park of New Mexico, United States, located on the banks of the Pecos River. Established in 1967, the park features red and yellow sandstone cliffs, cottonwood trees, and other native plants. The park sits in the shift from The Rocky Mountains and The Great Plains.
@@ -89,4 +59,34 @@
 **Story** (49 words): Saguaro National Park is a national park in southeastern Arizona consisting of two separate areas. The park covers 92,000 acres and preserves Sonoran Desert landscapes, fauna, and flora. It is home to the giant saguaro cactus, which is native to the Sonoran Desert and does not grow naturally elsewhere.
 
 **Why it matters** (32 words): The park was designated in 1933 to help protect the saguaro cactus and its habitat. The saguaro is a keystone species that provides food and habitat to a large number of species.
+
+## Shenandoah National Park (`npshenandoah`)
+
+**Story** (43 words): Shenandoah National Park encompasses part of the Blue Ridge Mountains in Virginia. Nearly 40 percent of the park's land is protected as part of the National Wilderness Preservation System. It is home to nationally significant natural and cultural resources, scenic beauty, and wildlife.
+
+**Why it matters** (30 words): The park preserves and protects natural resources, scenic beauty, and congressionally designated wilderness within Virginia's northern Blue Ridge Mountains. It also provides opportunities for public enjoyment, recreation, inspiration, and stewardship.
+
+## White Sands National Park (`npwhitesands`)
+
+**Story** (40 words): White Sands National Park is located in New Mexico, USA, within the Tularosa Basin. It covers 145,762 acres and contains the largest gypsum dunefield on Earth. Thousands of species of animals inhabit the park, including at least 45 endemic species.
+
+**Why it matters** (26 words): The park preserves a vast and unique gypsum dunefield ecosystem in the Tularosa Basin that supports numerous endemic species, including 40 moth species found nowhere else.
+
+## Yosemite National Park (`npyosemite`)
+
+**Story** (42 words): Yosemite National Park is a national park of the United States in California. It covers 1,187 mi2 across four counties and is internationally recognized for its granite cliffs, waterfalls, clear streams, groves of giant sequoia, lakes, mountains, meadows, glaciers, and biological diversity.
+
+**Why it matters** (27 words): Almost 95 percent of the park is designated wilderness, and Yosemite is one of the largest and least fragmented habitat blocks in the Sierra Nevada mountain range.
+
+## Zion National Park (`npzion`)
+
+**Story** (59 words): Zion National Park is a national park of the United States located in southwestern Utah near the town of Springdale. A prominent feature of the 229-square-mile park is Zion Canyon, which is 15 miles long and up to 2,640 ft deep. The canyon walls are reddish and tan-colored Navajo Sandstone eroded by the North Fork of the Virgin River.
+
+**Why it matters** (39 words): The purpose of Zion National Park is to preserve the dramatic geology including Zion Canyon and a labyrinth of deep and brilliantly colored Navajo sandstone canyons formed by extraordinary processes of erosion at the margin of the Colorado Plateau.
+
+## Big Bend of the Colorado State Recreation Area (`nvbigbendofthecolo`)
+
+**Story** (58 words): Big Bend of the Colorado State Recreation Area is a 2,100-acre public recreation area located in Laughlin, an unincorporated township in Clark County, Nevada. Established in 1991, the park sits on the west bank of the Colorado River and features two miles of shoreline and riparian areas, with the majority of its land consisting of canyons and washes.
+
+**Why it matters** (25 words): The public recreation area provides habitat along the Lower Colorado River Valley, supporting two miles of shoreline and riparian areas alongside its canyons and washes.
 

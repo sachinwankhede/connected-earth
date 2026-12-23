@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for a children's nature atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Old Furnace State Park is located in the town of Killingly, Connecticut, and covers 367 acres at an elevation of 390 feet. Established as a town park in 1909 and transferred to the state in 1918, it is the site of a former iron furnace that operated from prior to the American Revolutionary War until the mid-19th century.",
+ "matters": "The park features man-made ponds, streams, and wetlands that provide habitats for a variety of wildlife, while its foundations and stone walls are surrounded by a second growth forest of deciduous and coniferous trees.",
+ "id": "ctoldfurnace",
+ "name": "Old Furnace State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2151,
+  "candidatesTokenCount": 50,
+  "totalTokenCount": 2201,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2151
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T18:27:17+00:00"
+}

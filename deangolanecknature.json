@@ -1,21 +1,21 @@
 {
- "story": "Angola Neck Nature Preserve is a forest located in Delaware, USA. It is home to animals such as the red fox and the white-tailed deer.",
- "matters": "The preserve shelters various species like the northern cardinal and the eastern gray squirrel within its forest ecosystem.",
+ "story": "Angola Neck Nature Preserve is located in Delaware, USA. It is a place where wildlife such as the red fox, whitetailed deer, and eastern gray squirrel can be found.",
+ "matters": "The preserve supports various species including birds and plants recorded within the location.",
  "id": "deangolanecknature",
  "name": "Angola Neck Nature Preserve",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 1569,
+  "promptTokenCount": 1607,
   "candidatesTokenCount": 66,
-  "totalTokenCount": 1635,
+  "totalTokenCount": 1673,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1569
+    "tokenCount": 1607
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-14T12:06:45+00:00"
+ "at": "2026-12-23T18:14:12+00:00"
 }

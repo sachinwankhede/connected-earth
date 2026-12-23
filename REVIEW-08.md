@@ -1,5 +1,11 @@
 # REVIEW-08.md
 
+## Lake Pueblo State Park (`colakepueblo`)
+
+**Story** (39 words): Lake Pueblo State Park is a state park located in Pueblo County, Colorado. It includes 60 miles of shoreline and 10,000 acres of land. The land surrounding the reservoir is very diverse and home to many different animal species.
+
+**Why it matters** (28 words): Water from Pueblo helps enhance recreation, fish, and wildlife. It is also notable in that it is home to a rare species of serpent, the blackneck garter snake.
+
 ## Lone Mesa State Park (`colonemesa`)
 
 **Story** (33 words): Lone Mesa State Park is a closed-access forest park in Colorado located 23 miles north of Dolores. It is currently undergoing development and planning and is restricted to hunting, volunteer and educational programs.
@@ -83,10 +89,4 @@
 **Story** (42 words): Beaver Brook State Park is an undeveloped public recreation area covering 401 acres in Connecticut. The state park encompasses Bibbins Pond and features Beaver Brook running through the area. It was acquired in the 1950s using funds bequeathed by George Dudley Seymour.
 
 **Why it matters** (27 words): The park provides a habitat for various species such as trout, bobcats, and white-footed mice. It includes Bibbins Pond, which offers fishing and a seasonal boat launch.
-
-## Black Rock State Park (`ctblackrock`)
-
-**Story** (33 words): Black Rock State Park is located in Connecticut, USA, and covers 444 acres. It is known for its large rock face, Black Rock, which offers views of Thomaston, Watertown, and portions of Waterbury.
-
-**Why it matters** (18 words): The park adjoins Mattatuck State Forest in the town of Watertown and is crossed by the Mattatuck Trail.
 

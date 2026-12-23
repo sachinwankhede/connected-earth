@@ -1,5 +1,11 @@
 # REVIEW-09.md
 
+## Black Rock State Park (`ctblackrock`)
+
+**Story** (33 words): Black Rock State Park is located in Connecticut, USA, and covers 444 acres. It is known for its large rock face, Black Rock, which offers views of Thomaston, Watertown, and portions of Waterbury.
+
+**Why it matters** (18 words): The park adjoins Mattatuck State Forest in the town of Watertown and is crossed by the Mattatuck Trail.
+
 ## Bluff Point State Park (`ctbluffpoint`)
 
 **Story** (40 words): Bluff Point State Park is an undeveloped peninsula located between the Poquonnock River and Mumford Cove on Long Island Sound in the town of Groton, Connecticut. The 806 acres encompass a barrier beach, steep cliffs, forested sections, and tidal wetlands.
@@ -56,9 +62,9 @@
 
 ## Kettletown State Park (`ctkettletown`)
 
-**Story** (31 words): Kettletown State Park is a forest and public recreation area in Connecticut, USA, located on the eastern shore of the Housatonic River's Lake Zoar in the towns of Oxford and Southbury.
+**Story** (34 words): Kettletown State Park is a public recreation area on the eastern shore of the Housatonic River's Lake Zoar in the towns of Oxford and Southbury, Connecticut. Park activities include camping, hiking, picnicking, and fishing.
 
-**Why it matters** (26 words): The state park is managed by the Connecticut Department of Energy and Environmental Protection and provides a space for activities like camping, hiking, picnicking, and fishing.
+**Why it matters** (14 words): The state park is managed by the Connecticut Department of Energy and Environmental Protection.
 
 ## Macedonia Brook State Park (`ctmacedoniabrook`)
 
@@ -68,9 +74,9 @@
 
 ## Mashamoquet Brook State Park (`ctmashamoquetbrook`)
 
-**Story** (47 words): Mashamoquet Brook State Park is a forest located in Connecticut, USA, in the town of Pomfret. It covers a size of over 900 acres. Notable features include the Wolf Den national historic site, the Brayton Grist Mill, and the Table Rock and Indian Chair natural stone formations.
+**Story** (42 words): Mashamoquet Brook State Park is a public recreation area in the town of Pomfret, Connecticut. It covers over 900 acres and includes the Wolf Den national historic site, the Brayton Grist Mill, and the Table Rock and Indian Chair natural stone formations.
 
-**Why it matters** (23 words): The park includes a hemlock-lined gorge of Mashamoquet Brook and the Wolf Den, which is the site of Israel Putnam's legendary wolf slaying.
+**Why it matters** (35 words): The park grew from an 1918 donation of eleven and a half acres of a stream's hemlock-lined gorge and now preserves historic and natural features managed by the Connecticut Department of Energy and Environmental Protection.
 
 ## Mooween State Park (`ctmooween`)
 
@@ -83,10 +89,4 @@
 **Story** (28 words): Mount Riga State Park is an undeveloped public recreation area located in the town of Salisbury, Connecticut, USA. The state park offers opportunities for hiking and bow hunting.
 
 **Why it matters** (29 words): The Undermountain Trail connects to the northernmost section of the Appalachian Trail in Connecticut from the trail head at Mount Riga State Park's parking lot on Connecticut Route 41.
-
-## Old Furnace State Park (`ctoldfurnace`)
-
-**Story** (55 words): Old Furnace State Park is a forest located in the town of Killingly, Connecticut, USA. Established in 1909 and transferred to the state in 1918, it covers 367 acres at an elevation of 390 feet. The park is adjacent to Ross Pond State Park and features man-made ponds, streams, wetlands, and a second growth forest.
-
-**Why it matters** (30 words): Since the end of the industrial era, the trees have come back to form a second growth forest of deciduous and coniferous trees, providing habitats for a variety of wildlife.
 

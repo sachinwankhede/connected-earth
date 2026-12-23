@@ -30,11 +30,17 @@ Story: Chino Hills State Park spans 14,102 acres in California, in the United St
 
 Why: The park is a critical link in the Chino-Puente Hills wildlife corridor. It serves as a major botanical habitat reserve and a vital refuge for resident and migrating wildlife.
 
-## Red Rock Canyon State Park (`caredrockcanyon`) - story has 108 characters (the place check needs 120 to 620)
+## Red Rock Canyon State Park (`caredrockcanyon`) - matters has 74 characters (the place check needs 80 to 520)
 
-Story: Red Rock Canyon State Park is located in California, United States, specifically in Kern County, California.
+Story: Red Rock Canyon State Park is located in Kern County, California, in the United States. It is a state park listed among various places called Red Rock Canyon.
 
-Why: The park is associated with species occurrence records in GBIF and Wikipedia.
+Why: The park is associated with species occurrence records in California, USA.
+
+## Sleeping Giant State Park (`ctsleepinggiant`) - names not in the research text: States, United
+
+Story: Sleeping Giant State Park is a rugged mountain located in Connecticut, United States, that looks like a slumbering human figure. The state park covers 1,500 acres and was created in 1924. It features a historic stone observation tower built by the Works Progress Administration in the 1930s.
+
+Why: The park is part of the Metacomet Ridge and generates varied terrain that is home to several plant and animal species that are state-listed or globally rare. It also serves as an important seasonal raptor migration path.
 
 ## Sunnybrook State Park (`ctsunnybrook`) - names not in the research text: States, United
 
@@ -42,17 +48,29 @@ Story: Sunnybrook State Park is a public recreation area encompassing 464 acres 
 
 Why: The park is the southwestern terminus for the blue-blazed John Muir Trail, which crosses Paugnut State Forest to the loop trail at Burr Pond State Park.
 
+## Auburn Heights (`deauburnheights`) - matters has 65 characters (the place check needs 80 to 520)
+
+Story: Auburn Heights is located in Delaware, USA. The park location has species such as the whitetaileddee and redfox recorded within about 1.5 km of it.
+
+Why: The park boundary is used for species occurrence records in GBIF.
+
+## Thompson Island Nature Preserve (`dethompsonislandna`) - matters has 61 characters (the place check needs 80 to 520)
+
+Story: Thompson Island Nature Preserve is located in Delaware, USA. Species such as the whitetaileddee and redfox are found here.
+
+Why: This location supports a variety of species recorded in GBIF.
+
 ## Trap Pond State Park (`detrappond`) - matters has 44 words (limit 40)
 
 Story: Trap Pond State Park is a 3,993.28 acres Delaware state park located near Laurel, United States. It preserves one of the largest surviving fragments of an extensive wetland in southwestern Sussex County. The state park features an extensive patch of bald cypress trees and the northernmost park in North America that includes cypress and bald cypress.
 
 Why: It preserves an extensive patch of bald cypress trees and one of the largest surviving fragments of what was once an extensive wetland in southwestern Sussex County. Many birds flock to stands of bald cypress, including great blue herons, owls, warblers, and pileated woodpeckers.
 
-## Colt Creek State Park (`flcoltcreek`) - matters has 45 words (limit 40)
+## Colt Creek State Park (`flcoltcreek`) - matters has 51 words (limit 40)
 
-Story: Colt Creek State Park is a 5,067-acre park located in Central Florida within the Green Swamp Wilderness Area. Opened on January 20, 2007, this pristine wilderness features pine flatwoods, cypress domes, open pastures, and three lakes. It is home to animals like the American bald eagle, Southern fox squirrel, gopher tortoise, white-tailed deer, wild turkey, and bobcat.
+Story: Colt Creek State Park is a Florida State Park in Central Florida, 16 miles north of Lakeland. The 5,067-acre park is nestled within the Green Swamp Wilderness Area and opened to the public on January 20, 2007. It is home to many animal species including the American bald eagle, Southern fox squirrel, gopher tortoise, white-tailed deer, wild turkey and bobcat.
 
-Why: The park is part of the Green Swamp Wilderness Area, serving as a major recharge area for the Floridan Aquifer and helping supply drinking water to millions of Florida residents. Water flowing from the property eventually makes its way into four of Florida's major rivers.
+Why: The land plays an important role within the floodplain of the Green Swamp region since the water that flows off the property eventually makes its way to four of Florida's major rivers. It is part of the Green Swamp Wilderness Area, which is a major recharge area for the Floridan Aquifer.
 
 ## Honeymoon Island State Park (`flhoneymoonisland`) - story has 65 words (limit 60)
 
@@ -66,6 +84,18 @@ Story: Panola Mountain is a 100-acre granite monadnock located in Rockdale Count
 
 Why: Due to its delicate ecological features, Panola Mountain was designated a National Natural Landmark on December 16, 1980.
 
+## Standing Boy Creek State Park (`gastandingboycreek`) - story has 57 characters (the place check needs 120 to 620)
+
+Story: Standing Boy Creek State Park is located in Georgia, USA.
+
+Why: It is home to species such as slendervervain, catbrier, and northerncardin.
+
+## Watson Mill Bridge State Park (`gawatsonmillbridge`) - matters has 44 words (limit 40)
+
+Story: Watson Mill Bridge State Park is a 1,018-acre Georgia state park located in Georgia, USA, near Comer and Carlton on the South Fork of the Broad River. It features the Watson Mill Bridge, which was built in 1885 and is the longest original-site covered bridge in Georgia.
+
+Why: The site is listed on the National Register of Historic Places as the Watson Mill Covered Bridge and Mill Historic District. The park offers a scenic nature trail and a new hiking/riding trail that winds through the thick forests and along the rivers edge.
+
 ## ʻAkaka Falls State Park (`hiakakafalls`) - names not in the research text: Hawai'i, Kahuna
 
 Story: Akaka Falls State Park is on Hawai'i Island in the U.S. state of Hawaii. It includes the 442-foot-tall Akaka Falls and the 300-foot-tall Kahuna Falls on Kolekole Stream.
@@ -74,9 +104,9 @@ Why: The park is home to the oopu alamo o, an endemic Hawaiian species of goby f
 
 ## Ha'ena State Park (`hihaena`) - names not in the research text: Kaua'i
 
-Story: Ha'ena State Park is a state park on the north shore of the Hawaiian island of Kaua'i. Covering 230 acres, the park provides access to beaches, trails, and ancient Hawaiian sites including sea caves estimated to be more than 4,000 years old.
+Story: Ha'ena State Park is a state park on the north shore of the Hawaiian island of Kaua'i. The 230-acre park covers an area where the Kuhio Highway ends, often called the end of the road. It provides access to beaches, trails, and ancient Hawaiian sites including sea caves estimated to be more than 4,000 years old.
 
-Why: The park provides the Kalalau Trail trailhead, which is the only land access to Na Pali Coast State Park. It is an environmentally, culturally, and historically unique destination management example for state parks.
+Why: The park provides access to the Kalalau Trail trailhead, an 11-mile footpath that is the only land access to Nā Pali Coast State Park. It is also an environmental, cultural, and historically unique destination management example.
 
 ## Makena State Park (`himakena`) - matters has 70 characters (the place check needs 80 to 520)
 

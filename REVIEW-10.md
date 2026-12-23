@@ -1,5 +1,11 @@
 # REVIEW-10.md
 
+## Old Furnace State Park (`ctoldfurnace`)
+
+**Story** (58 words): Old Furnace State Park is located in the town of Killingly, Connecticut, and covers 367 acres at an elevation of 390 feet. Established as a town park in 1909 and transferred to the state in 1918, it is the site of a former iron furnace that operated from prior to the American Revolutionary War until the mid-19th century.
+
+**Why it matters** (34 words): The park features man-made ponds, streams, and wetlands that provide habitats for a variety of wildlife, while its foundations and stone walls are surrounded by a second growth forest of deciduous and coniferous trees.
+
 ## Rocky Neck State Park (`ctrockyneck`)
 
 **Story** (42 words): Rocky Neck State Park is a public recreation area encompassing 710 acres on Long Island Sound in the town of East Lyme, Connecticut, United States. The park features a white sand beach and small boardwalk, tidal river, and a broad salt marsh.
@@ -11,12 +17,6 @@
 **Story** (42 words): Scantic River State Park in Connecticut, USA, features lakes and wetlands along the Scantic River. It consists of several separated parcels totaling 784 acres across the towns of Enfield, East Windsor, and Somers. The public recreation area was first planned in 1967.
 
 **Why it matters** (34 words): Managed by the Connecticut Department of Energy and Environmental Protection, the park is suitable for hiking, fishing, and hunting. Selected parcels are open to hunting, including the Powder Hollow area and the Harrington Lot.
-
-## Sleeping Giant State Park (`ctsleepinggiant`)
-
-**Story** (38 words): Sleeping Giant State Park is a forest located in Connecticut, USA. It is named for its resemblance to a slumbering human figure and features a rugged traprock mountain. The park spans 1,500 acres and offers expansive clifftop vistas.
-
-**Why it matters** (27 words): The park is part of the narrow, linear Metacomet Ridge. It hosts unusual microclimates that support several plant and animal species that are state-listed or globally rare.
 
 ## Sunnybrook State Park (`ctsunnybrook`)
 
@@ -38,15 +38,9 @@
 
 ## Angola Neck Nature Preserve (`deangolanecknature`)
 
-**Story** (25 words): Angola Neck Nature Preserve is a forest located in Delaware, USA. It is home to animals such as the red fox and the white-tailed deer.
+**Story** (29 words): Angola Neck Nature Preserve is located in Delaware, USA. It is a place where wildlife such as the red fox, whitetailed deer, and eastern gray squirrel can be found.
 
-**Why it matters** (18 words): The preserve shelters various species like the northern cardinal and the eastern gray squirrel within its forest ecosystem.
-
-## Auburn Heights (`deauburnheights`)
-
-**Story** (22 words): Auburn Heights is a forest located in Delaware, USA. It is home to various species such as the whitetaileddee and the redfox.
-
-**Why it matters** (15 words): The park hosts a variety of plants and animals, supporting a local community of species.
+**Why it matters** (13 words): The preserve supports various species including birds and plants recorded within the location.
 
 ## Brandywine Creek State Park (`debrandywinecreek`)
 
@@ -74,19 +68,25 @@
 
 ## Fenwick Island State Park (`defenwickisland`)
 
-**Story** (42 words): Fenwick Island State Park covers 375 acres in Sussex County, Delaware, United States. Established in 1966, it is located on a narrow strip of land between the Atlantic Ocean and Little Assawoman Bay and remains largely undeveloped due to constantly shifting dunes.
+**Story** (43 words): Fenwick Island State Park is a 375-acre Delaware state park in the United States, established in 1966 and renamed in 1981. It is located on a narrow strip of land between the Atlantic Ocean and Little Assawoman Bay, and it remains largely undeveloped.
 
-**Why it matters** (23 words): The park borders both the Atlantic Ocean and Little Assawoman Bay, offering habitats associated with lakes and wetlands and supporting local wildlife species.
+**Why it matters** (23 words): The park borders the Atlantic Ocean and Little Assawoman Bay, featuring shifting dunes and a beach open to swimming, surfing, and surf fishing.
 
 ## Fork Branch Nature Preserve (`deforkbranchnature`)
 
-**Story** (30 words): Fork Branch Nature Preserve is a forest located in Delaware, USA. It is home to plants and animals such as the american beech, willow oak, american beaver, and white-tailed deer.
+**Story** (21 words): Fork Branch Nature Preserve is located in Delaware, USA. It is home to living species such as the americanbeaver and whitetaileddee.
 
-**Why it matters** (11 words): The preserve shelters various species that interact within its forest ecosystem.
+**Why it matters** (17 words): The area supports various plants and animals including sunlight, rainfall, soil and nutrients, and a decomposer community.
 
 ## Fort Delaware State Park (`defortdelaware`)
 
 **Story** (33 words): Fort Delaware State Park is a 248-acre Delaware state park on Pea Patch Island in the Delaware River. Established in 1951, it features a historic Civil War fort and a migratory bird rookery.
 
 **Why it matters** (19 words): The island provides a significant wetlands stop for migratory birds along the Atlantic Flyway, including herons, egrets, and ibises.
+
+## Fort DuPont State Park (`defortdupont`)
+
+**Story** (39 words): Fort DuPont State Park is located in Delaware, USA. It became Delaware's 13th state park in 1992 after a portion of Fort DuPont was redesignated. The fort was originally named in honor of Rear Admiral Samuel Francis Du Pont.
+
+**Why it matters** (33 words): The site includes the Fort DuPont Historic District and was listed in the National Register of Historic Places. It connects to the history of the Delaware River and the water approach to Philadelphia.
 

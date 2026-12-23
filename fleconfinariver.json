@@ -1,21 +1,21 @@
 {
- "story": "Econfina River State Park is a Florida State Park covering 3,377 acres located on the Gulf of Mexico at the mouth of the Econfina River in the United States.",
- "matters": "The park contains pine flatwoods, oak and palm forests, and broad expanses of salt marsh dotted with pine islands.",
+ "story": "Econfina River State Park is a Florida State Park, covering 3,377 acres located on the Gulf of Mexico at the mouth of the Econfina River in Florida, USA. The park contains pine flatwoods, oak/palm forests, and broad expanses of salt marsh dotted with pine islands.",
+ "matters": "The park provides habitats for species such as the cabbagepalm, yaupon, coralbean, and various birds and animals, while offering recreational activities like birding and hiking.",
  "id": "fleconfinariver",
  "name": "Econfina River State Park",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 1466,
-  "candidatesTokenCount": 79,
-  "totalTokenCount": 1545,
+  "promptTokenCount": 1500,
+  "candidatesTokenCount": 109,
+  "totalTokenCount": 1609,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1466
+    "tokenCount": 1500
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-14T12:13:38+00:00"
+ "at": "2026-12-23T18:18:06+00:00"
 }

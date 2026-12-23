@@ -1,35 +1,5 @@
 # REVIEW-50.md
 
-## Bucktail State Park Natural Area (`pabucktail`)
-
-**Story** (45 words): Bucktail State Park Natural Area is a 16,433-acre Pennsylvania state park in Cameron and Clinton Counties in the United States. Officially designated in 1933, the park runs along Sinnemahoning Creek and the West Branch Susquehanna River and is primarily dedicated to wildlife viewing, especially elk.
-
-**Why it matters** (30 words): The river valley serves as a natural passageway for plants and animals, acting as an ideal gathering point because valleys tend to be warmer and wetter than the surrounding mountains.
-
-## Codorus State Park (`pacodorus`)
-
-**Story** (34 words): Codorus State Park covers 3,500 acres in southwestern York County, Pennsylvania. The park was created around Lake Marburg, an artificial lake covering 1,275 acres, and is named for Codorus Creek, which forms the lake.
-
-**Why it matters** (30 words): The park provides a home for wildlife such as white-tailed deer, eastern gray squirrels, and northern cardinals, and offers a public space for fishing, boating, and hiking along the lakeshore.
-
-## Elk State Park (`paelk`)
-
-**Story** (36 words): Elk State Park is a Pennsylvania state park in Jones Township, Elk County and Sergeant Township, McKean County, covering 3,192 acres. Inside the park sits East Branch Clarion River Lake, a man-made lake covering 1,160 acres.
-
-**Why it matters** (23 words): The park provides woods open to hunting, and hunters use it to gain access to nearby State Game Lands and Elk State Forest.
-
-## Evansburg State Park (`paevansburg`)
-
-**Story** (31 words): Evansburg State Park covers 3,349 acres in Montgomery County, Pennsylvania in the United States. Established in 1979, the park features a variety of habitats including forests, meadows, old fields, and farmlands.
-
-**Why it matters** (25 words): Evansburg State Park was established to protect the rural qualities of the area and to provide outdoor recreational opportunities for the people of southeastern Pennsylvania.
-
-## French Creek State Park (`pafrenchcreek`)
-
-**Story** (48 words): French Creek State Park is a 7,730-acre Pennsylvania state park located in northern Chester County and southern Berks County along French Creek. It is located in the Hopewell Big Woods and features extensive forests, hiking and equestrian trails, and two lakes named Hopewell Lake and Scotts Run Lake.
-
-**Why it matters** (29 words): The park is located in the Hopewell Big Woods and is home to second growth forests made up of a mixture of oak, maple and other mostly hardwood trees.
-
 ## Hickory Run State Park (`pahickoryrun`)
 
 **Story** (47 words): Hickory Run State Park is a 15,990-acre Pennsylvania state park spread across the Pocono Mountains. Its most notable feature is the huge boulder field located in the northeast corner of the park. The park also contains 44 miles of trails that offer a variety of hiking experiences.
@@ -89,4 +59,34 @@
 **Story** (41 words): Pymatuning State Park is a Pennsylvania state park covering 21,122 acres in Crawford County, Pennsylvania, in the United States. It contains the 17,088-acre Pymatuning Lake and is home to a wide variety of wildlife including bald eagles, white-tailed deer, and waterfowl.
 
 **Why it matters** (33 words): The park provides a protected gameland area where colonies of 20,000 Canada geese and many more ducks winter each year. It is also home to the University of Pittsburgh's Pymatuning Laboratory of Ecology.
+
+## Raccoon Creek State Park (`paraccooncreek`)
+
+**Story** (47 words): Raccoon Creek State Park is a 7,572-acre Pennsylvania state park on Raccoon Creek in Beaver County, Pennsylvania in the United States. Established in the 1930s, it is one of the largest state parks in Pennsylvania and includes large tracts of undeveloped land alongside a 314-acre Wildflower Reserve.
+
+**Why it matters** (32 words): The park lies within the Appalachian mixed mesophytic forests ecoregion. Its Wildflower Reserve contains one of the most diverse stands of wildflowers in western Pennsylvania, with over 700 species of plants identified.
+
+## Ricketts Glen State Park (`parickettsglenn`)
+
+**Story** (35 words): Ricketts Glen State Park covers 13,193 acres in Pennsylvania, USA, extending across Luzerne, Columbia, and Sullivan counties. It is a National Natural Landmark known for its old-growth forest and 24 named waterfalls along Kitchen Creek.
+
+**Why it matters** (29 words): The park is home to a wide variety of plants and animals, and was named an Important Bird Area by the Pennsylvania Audubon Society and an Important Mammal Area.
+
+## Ridley Creek State Park (`paridleycreek`)
+
+**Story** (35 words): Ridley Creek State Park is a 2,606-acre Pennsylvania state park in Delaware County, Pennsylvania in the United States. Ridley Creek passes through the park, which offers hiking, biking, fishing, and picnicking within preserved old-growth forest.
+
+**Why it matters** (23 words): In 2024, Ridley Creek State Park was added to the National Old-Growth Forest Network as Pennsylvania's 32nd such woodland added to the registry.
+
+## Tobyhanna State Park (`patobyhanna`)
+
+**Story** (42 words): Tobyhanna State Park is a Pennsylvania state park on 5,440 acres mostly in Coolbaugh Township, Monroe County, with a small portion in Dreher and Lehigh townships in Wayne County. The park includes the 170-acre Tobyhanna Lake and a portion of Tobyhanna Creek.
+
+**Why it matters** (19 words): The park lies immediately adjacent to Gouldsboro State Park, Pennsylvania State Game Lands 312, and State Game Land 127.
+
+## Missouri Tallgrass Prairie (`prairie`)
+
+**Story** (25 words): Missouri Tallgrass Prairie is located in Missouri, USA, at coordinates 37.5, -94.6. This grassland supports species such as bluestem, bison, deer, and the greater prairie-chicken.
+
+**Why it matters** (25 words): The tallgrass prairie ecosystem is home to diverse species like milkweed, voles, and badgers. Very little of the original tallgrass prairie remains across North America.
 

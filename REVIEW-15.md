@@ -1,35 +1,5 @@
 # REVIEW-15.md
 
-## Keaīwa Heiau State Recreation Area (`hikeaiwaheiau`)
-
-**Story** (39 words): Keaīwa Heiau State Recreation Area is a forest located on Oʻahu, Hawaiʻi, featuring the ruins of a 16th-century stone temple. The recreation area includes camping facilities and a trail where native ohia lehua and koa trees may be viewed.
-
-**Why it matters** (30 words): The site contains abundant medicinal herbs that were used as an ancient herbal clinic by kahuna for healing medicine. Visitors still leave temple offerings here hoping to experience medicinal benefits.
-
-## Koke'e State Park (`hikokee`)
-
-**Story** (28 words): Koke'e State Park includes 4,345 acres of mountainous terrain in Hawaii, United States. The park features native vegetation, native forest birds, and scenic cliffside views on a plateau.
-
-**Why it matters** (18 words): The park provides a home for native forest birds and native vegetation within its mesic and wet forests.
-
-## Lydgate State Park (`hilydgate`)
-
-**Story** (29 words): Lydgate State Park is a forest located in Hawaii, USA. It is home to species such as the Zebra Dove, the Gold dust day gecko, and the House mouse.
-
-**Why it matters** (22 words): It supports various wildlife species within its ecosystem, including the feral cat that preys on the House mouse and the Wild boar.
-
-## Malaekahana State Recreation Area (`himalaekahana`)
-
-**Story** (25 words): Malaekahana State Recreation Area is a forest located in Hawaii, USA. It is home to species such as the Zebra Dove and the Yellow `Ilima.
-
-**Why it matters** (14 words): It supports various species including birds and insects that interact within the forest environment.
-
-## Mauna Kea State Recreation Area (`himaunakea`)
-
-**Story** (31 words): Mauna Kea State Recreation Area covers 20.5 acres at the southern base of Mauna Kea in Hawaii. The park features dry shrublands that get cold at night due to the elevation.
-
-**Why it matters** (10 words): Wild pigs and sheep can be hunted in the area.
-
 ## Nā Pali Coast State Park (`hinapalicoast`)
 
 **Story** (36 words): Nā Pali Coast State Park is a 6,175-acre state park located in Hawaii on the northwest side of Kauaɵi. Formed five million years ago, it features cliffs rising up to 4,000 feet above the Pacific Ocean.
@@ -89,4 +59,34 @@
 **Story** (43 words): Wailoa River State Recreation Area is a 131.9-acre park in Hilo on Hawaiȩi Island in Hawaii. It was developed as a buffer zone following the devastating 1960 tsunami. The park features the Wailoa River, which flows from Waiākea Pond to the Pacific Ocean.
 
 **Why it matters** (27 words): The 131.9-acre park is administered by the Hawaiȩi Department of Land and Natural Resources and acts as a green belt and buffer zone to absorb future tsunamis.
+
+## Wailua River State Park (`hiwailuariver`)
+
+**Story** (46 words): Wailua River State Park is located on the eastern side of the Hawaiian island of Kauai. The park consists primarily of the Wailua River valley, which is the only navigable river in Hawaii. Visitors to this park can kayak, take riverboat cruises, and explore the rainforest.
+
+**Why it matters** (32 words): The park includes the Wailua Complex of Heiaus, a National Historic Landmark that was once the center of chiefly power on the island. Its historical sites are irreplaceable to the Hawaiian culture.
+
+## Waimea Canyon State Park (`hiwaimeacanyon`)
+
+**Story** (47 words): Waimea Canyon State Park encompasses 1,866 acres on the island of Kauaɢi in the United States. Also known as the Grand Canyon of the Pacific, the canyon is approximately ten miles long and up to 3,000 feet deep. It provides a wilderness area with numerous hiking trails.
+
+**Why it matters** (32 words): The canyon was formed by a deep incision of the Waimea River arising from the extreme rainfall on the island's central peak, Mount Waiɢaleɢale, which is among the wettest places on earth.
+
+## Backbone State Park (`iabackbone`)
+
+**Story** (40 words): Backbone State Park is Iowa's oldest state park, dedicated in 1920 in the USA. It measures 2,001 acres and is heavily forested, mainly in species of oak and maple, featuring a steep ridge of bedrock carved by the Maquoketa River.
+
+**Why it matters** (26 words): The park is part of the Driftless Area, remaining unglaciated during the last Ice Age with ancient dolomite formations and active springs, caves, sinkholes, and karsts.
+
+## Elk Rock State Park (`iaelkrock`)
+
+**Story** (45 words): Elk Rock State Park is a public recreation area in Marion County, Iowa, United States, situated on both upstream banks of Red Rock Reservoir. Native American inhabitation dates back five thousand years. The park comprises its main area and the smaller Mile Long Bridge area.
+
+**Why it matters** (22 words): Red Rock serves as a stopping point for migratory birds and other waterfowl. Two hundred species of birds have been seen here.
+
+## Geode State Park (`iageode`)
+
+**Story** (33 words): Geode State Park is a forest located in Iowa, USA. It covers 1,640 acres and features Lake Geode, which was built in 1950. The park is named for Iowa's state rock, the geode.
+
+**Why it matters** (21 words): The park provides a natural area along the Skunk River where animals like white-tailed deer and northern cardinals can be found.
 

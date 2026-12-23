@@ -1,23 +1,5 @@
 # REVIEW-14.md
 
-## Mistletoe State Park (`gamistletoe`)
-
-**Story** (31 words): Mistletoe State Park is a 1,972 acre Georgia state park located northwest of Augusta, Georgia on the southern shore of Lake Strom Thurmond. The park gets its name from Mistletoe Corners.
-
-**Why it matters** (18 words): Its strategic location on the lake makes it one of the finest bass fishing spots in the nation.
-
-## Panola Mountain State Park (`gapanolamountain`)
-
-**Story** (27 words): Panola Mountain is a 100-acre granite monadnock located in Rockdale County, Georgia. Its peak reaches 946 feet above sea level, rising 260 feet above the South River.
-
-**Why it matters** (18 words): Due to its delicate ecological features, Panola Mountain was designated a National Natural Landmark on December 16, 1980.
-
-## Providence Canyon Outdoor Recreation Area (`gaprovidencecanyon`)
-
-**Story** (26 words): Providence Canyon Outdoor Recreation Area is a forest located in Georgia, USA. It is home to many plants and animals, including the whiteoak, whitetaileddee, and raccoon.
-
-**Why it matters** (18 words): This forest shelters various species like the northerncardin and carolinachicka, contributing to the local ecosystem in Georgia, USA.
-
 ## Reed Bingham State Park (`gareedbingham`)
 
 **Story** (46 words): Reed Bingham State Park is a 1,613 acre Georgia state park located in Colquitt County and Cook County. The park surrounds a 375-acre lake and features a 3.5 mile long Coastal Plains Nature Trail going through a baldcypress swamp, a pitcher plant bog, and sandhill area.
@@ -29,12 +11,6 @@
 **Story** (40 words): Richard B. Russell State Park is a state park covering 2,508 acres in Elbert County, Georgia, located on the shore of Richard B. Russell Lake. The state park features the Arrowhead Golf Course, picnic shelters, cottages, and a swimming beach.
 
 **Why it matters** (21 words): The park contributed to the 1996 Summer Olympics by developing a training facility at Lake Russell for athletes from several countries.
-
-## Standing Boy Creek State Park (`gastandingboycreek`)
-
-**Story** (27 words): Standing Boy Creek State Park is located in Georgia, USA, and features lakes and wetlands. It is home to various species including slendervervain, catbrier, and northern cardinal.
-
-**Why it matters** (18 words): The park provides a habitat for multiple recorded species, contributing to the local ecosystem and biodiversity in Georgia.
 
 ## Sweetwater Creek State Park (`gasweetwatercreek`)
 
@@ -53,12 +29,6 @@
 **Story** (43 words): Unicoi State Park is a 1,050-acre forest established in 1954 in Georgia, USA, located in the northeastern portion of the state. Its centerpiece is Unicoi Lake on Smith Creek, and the park is especially popular in October when the autumn leaves change colors.
 
 **Why it matters** (25 words): The park provides a habitat for various animals such as the black bear, white-tailed deer, and gray fox, while offering access to Anna Ruby Falls.
-
-## Watson Mill Bridge State Park (`gawatsonmillbridge`)
-
-**Story** (41 words): Watson Mill Bridge State Park is a forest park located in Georgia, USA, near Comer and Carlton on the South Fork of the Broad River. It covers 1,018 acres and features the longest original-site covered bridge in Georgia, built in 1885.
-
-**Why it matters** (23 words): The park includes a scenic nature trail and a hiking and riding trail that winds through thick forests and along the river edge.
 
 ## Northern Gulf of Mexico (`gulf`)
 
@@ -89,4 +59,34 @@
 **Story** (21 words): Kaena Point State Park is a forest located in Hawaii, USA. It is home to plants such as yellowilima and bayhops.
 
 **Why it matters** (14 words): It supports a variety of species including birds and insects found within the region.
+
+## Keaīwa Heiau State Recreation Area (`hikeaiwaheiau`)
+
+**Story** (39 words): Keaīwa Heiau State Recreation Area is a forest located on Oʻahu, Hawaiʻi, featuring the ruins of a 16th-century stone temple. The recreation area includes camping facilities and a trail where native ohia lehua and koa trees may be viewed.
+
+**Why it matters** (30 words): The site contains abundant medicinal herbs that were used as an ancient herbal clinic by kahuna for healing medicine. Visitors still leave temple offerings here hoping to experience medicinal benefits.
+
+## Koke'e State Park (`hikokee`)
+
+**Story** (28 words): Koke'e State Park includes 4,345 acres of mountainous terrain in Hawaii, United States. The park features native vegetation, native forest birds, and scenic cliffside views on a plateau.
+
+**Why it matters** (18 words): The park provides a home for native forest birds and native vegetation within its mesic and wet forests.
+
+## Lydgate State Park (`hilydgate`)
+
+**Story** (29 words): Lydgate State Park is a forest located in Hawaii, USA. It is home to species such as the Zebra Dove, the Gold dust day gecko, and the House mouse.
+
+**Why it matters** (22 words): It supports various wildlife species within its ecosystem, including the feral cat that preys on the House mouse and the Wild boar.
+
+## Malaekahana State Recreation Area (`himalaekahana`)
+
+**Story** (25 words): Malaekahana State Recreation Area is a forest located in Hawaii, USA. It is home to species such as the Zebra Dove and the Yellow `Ilima.
+
+**Why it matters** (14 words): It supports various species including birds and insects that interact within the forest environment.
+
+## Mauna Kea State Recreation Area (`himaunakea`)
+
+**Story** (31 words): Mauna Kea State Recreation Area covers 20.5 acres at the southern base of Mauna Kea in Hawaii. The park features dry shrublands that get cold at night due to the elevation.
+
+**Why it matters** (10 words): Wild pigs and sheep can be hunted in the area.
 

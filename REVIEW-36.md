@@ -1,35 +1,5 @@
 # REVIEW-36.md
 
-## Lake Lowndes State Park (`mslakelowndes`)
-
-**Story** (26 words): Lake Lowndes State Park is a public recreation area located in Mississippi, USA. It features 150-acre Lowndes Lake and seven miles of hiking and equestrian trails.
-
-**Why it matters** (15 words): The state park provides a public recreation area with boating, waterskiing, fishing, campsites, and cabins.
-
-## LeFleur's Bluff State Park (`mslefleursbluff`)
-
-**Story** (44 words): LeFleur's Bluff State Park is a public recreation area located on the banks of the Pearl River within the city limits of Jackson, Mississippi. The state park is home to a 50-acre lake, the Mississippi Museum of Natural Science, and the Mississippi Children's Museum.
-
-**Why it matters** (32 words): The Mississippi Museum of Natural Science features aquariums, habitat exhibits, and nature trails featuring the flora and fauna of Mississippi, including twenty-one outdoor nature exhibits managed by the museum within the park.
-
-## Legion Lake State Park (`mslegionlake`)
-
-**Story** (23 words): Legion Lake State Park is located in Mississippi, USA. It is home to species such as the coyote, eastern redbud, and tufted titmouse.
-
-**Why it matters** (17 words): The park provides a habitat for various recorded species including plants, birds, and insects in Mississippi, USA.
-
-## Leroy Percy State Park (`msleroypercy`)
-
-**Story** (35 words): Leroy Percy State Park is located in Mississippi, USA, west of Hollandale. It is the state's oldest state park, and construction began in 1934. Its natural beauty includes cypress trees, ancient oaks, and artesian springs.
-
-**Why it matters** (17 words): Alligators can be viewed in Alligator Lake. Visitors can enjoy boating, fishing, hunting, and a nature trail.
-
-## Paul B. Johnson State Park (`mspaulbjohnson`)
-
-**Story** (30 words): Paul B. Johnson State Park is a public recreation area located in Mississippi, USA. Situated on rolling hills with southern yellow pines, oaks, and flowering dogwoods, it features Geiger Lake.
-
-**Why it matters** (24 words): The park provides a 225-acre lake stocked with largemouth bass, bluegill, shellcracker, crappie, and channel catfish, and offers various recreational activities and camping facilities.
-
 ## Percy Quin State Park (`mspercyquinn`)
 
 **Story** (38 words): Percy Quin State Park is located in Mississippi, USA. Work on the state park began in 1935 as one of the nine original state parks built in Mississippi by the Civilian Conservation Corps, and it surrounds Lake Tangipahoa.
@@ -89,4 +59,34 @@
 **Story** (55 words): First Peoples Buffalo Jump State Park covers 1,481 acres in Cascade County, Montana, in the United States. It contains the Ulm Pishkun, a historic buffalo jump utilized by the Native American tribes of North America. The site features a cliff face that is approximately 1 mile long and was used to drive American bison over.
 
 **Why it matters** (30 words): The park is one of only three protected buffalo jumps in Montana and is a National Historic Landmark that preserves the history of communal bison hunting by Native American tribes.
+
+## Fish Creek State Park (`mtfishcreek`)
+
+**Story** (35 words): Fish Creek State Park is a public recreation area covering 5,603 acres twelve miles west of Alberton, Montana. It is the second largest state park in Montana and is home to Montana's largest ponderosa pine.
+
+**Why it matters** (28 words): The state acquired the park site from The Nature Conservancy in 2010. The property had been part of a large purchase for conservation and use by the public.
+
+## Flathead Lake/Big Arm State Park (`mtflatheadlakebiga`)
+
+**Story** (25 words): Flathead Lake/Big Arm State Park is located in Montana, USA. It is a place where black bear, American red squirrel, and bullpine can be found.
+
+**Why it matters** (16 words): The park provides a habitat for various species, including the black bear and American red squirrel.
+
+## Giant Springs State Park (`mtgiantsprings`)
+
+**Story** (41 words): Giant Springs State Park is located in Montana, USA, near Great Falls. It features Giant Springs, a large first-magnitude spring that serves as the headwaters of the Roe River. The park was established in the mid-1970s as a Montana State Park.
+
+**Why it matters** (36 words): The spring is formed by an opening in a part of the vast Madison aquifer, which underlies five United States states and three Canadian provinces. Some of the spring discharge is used for a trout hatchery.
+
+## Hell Creek Recreation Area (`mthellcreek`)
+
+**Story** (36 words): Hell Creek Recreation Area has Bortle scale class 1 skies with low light pollution. Occupying 337 acres on the south side of Fort Peck Lake in Montana, USA, it sits twenty miles due north of Jordan.
+
+**Why it matters** (21 words): The public recreation area provides a habitat where species such as the mule deer, Canada goose, and American Robin are recorded.
+
+## Lewis and Clark Caverns State Park (`mtlewisandclarkcav`)
+
+**Story** (41 words): Lewis and Clark Caverns State Park covers 3,000 acres in Jefferson County, Montana. The public recreation and nature preservation area features limestone caverns that were dissolved by slightly acidic groundwater. These caves are home to roosting females of western big-eared bats.
+
+**Why it matters** (26 words): About 50 to 150 female western big-eared bats roost inside the caverns each year to have their pups. These bats eat thousands of insects every day.
 

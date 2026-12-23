@@ -1,35 +1,5 @@
 # REVIEW-51.md
 
-## Raccoon Creek State Park (`paraccooncreek`)
-
-**Story** (47 words): Raccoon Creek State Park is a 7,572-acre Pennsylvania state park on Raccoon Creek in Beaver County, Pennsylvania in the United States. Established in the 1930s, it is one of the largest state parks in Pennsylvania and includes large tracts of undeveloped land alongside a 314-acre Wildflower Reserve.
-
-**Why it matters** (32 words): The park lies within the Appalachian mixed mesophytic forests ecoregion. Its Wildflower Reserve contains one of the most diverse stands of wildflowers in western Pennsylvania, with over 700 species of plants identified.
-
-## Ricketts Glen State Park (`parickettsglenn`)
-
-**Story** (35 words): Ricketts Glen State Park covers 13,193 acres in Pennsylvania, USA, extending across Luzerne, Columbia, and Sullivan counties. It is a National Natural Landmark known for its old-growth forest and 24 named waterfalls along Kitchen Creek.
-
-**Why it matters** (29 words): The park is home to a wide variety of plants and animals, and was named an Important Bird Area by the Pennsylvania Audubon Society and an Important Mammal Area.
-
-## Ridley Creek State Park (`paridleycreek`)
-
-**Story** (35 words): Ridley Creek State Park is a 2,606-acre Pennsylvania state park in Delaware County, Pennsylvania in the United States. Ridley Creek passes through the park, which offers hiking, biking, fishing, and picnicking within preserved old-growth forest.
-
-**Why it matters** (23 words): In 2024, Ridley Creek State Park was added to the National Old-Growth Forest Network as Pennsylvania's 32nd such woodland added to the registry.
-
-## Tobyhanna State Park (`patobyhanna`)
-
-**Story** (42 words): Tobyhanna State Park is a Pennsylvania state park on 5,440 acres mostly in Coolbaugh Township, Monroe County, with a small portion in Dreher and Lehigh townships in Wayne County. The park includes the 170-acre Tobyhanna Lake and a portion of Tobyhanna Creek.
-
-**Why it matters** (19 words): The park lies immediately adjacent to Gouldsboro State Park, Pennsylvania State Game Lands 312, and State Game Land 127.
-
-## Missouri Tallgrass Prairie (`prairie`)
-
-**Story** (25 words): Missouri Tallgrass Prairie is located in Missouri, USA, at coordinates 37.5, -94.6. This grassland supports species such as bluestem, bison, deer, and the greater prairie-chicken.
-
-**Why it matters** (25 words): The tallgrass prairie ecosystem is home to diverse species like milkweed, voles, and badgers. Very little of the original tallgrass prairie remains across North America.
-
 ## Beavertail State Park (`ribeavertail`)
 
 **Story** (39 words): Beavertail State Park is a public recreation area encompassing 153 acres at the southern end of Conanicut Island in Narragansett Bay, Rhode Island. The state created the state park in 1980 after the site was declared federal surplus land.
@@ -89,4 +59,34 @@
 **Story** (41 words): Raymond is located in Rhode Island, USA. Species recorded within about 1.5 km of the park location include the Black-capped Chickadee, Tufted Titmouse, Northern Cardinal, Common Eastern Bumble Bee, Eastern gray squirrel, Blue Jay, American Crow, White-breasted Nuthatch, Raccoon, and Coyote.
 
 **Why it matters** (35 words): The area supports various feeding interactions between local species, such as the Coyote preying on the Eastern gray squirrel, Raccoon, and American Crow, and birds like the Black-capped Chickadee eating plants such as Common Greenbrier.
+
+## Sayles Finishing (`risaylesfinishing`)
+
+**Story** (26 words): Sayles Finishing is located in Rhode Island, USA. Species found in the park include the American Robin, Song Sparrow, Black-capped Chickadee, Canada goose, and Blue Jay.
+
+**Why it matters** (20 words): The park supports various species such as the Black-capped Chickadee eating Asian Bittersweet, and the Canada goose eating White Clover.
+
+## Scarborough Beach (`riscarboroughbeach`)
+
+**Story** (27 words): Scarborough Beach is located in Rhode Island, United States. It is a place where species such as the Rugosa Rose, Song Sparrow, and Harp seal are found.
+
+**Why it matters** (15 words): The location supports various animals and plants, including the Eastern cottontail, Groundhog, and White-tailed deer.
+
+## Snake Den State Park (`risnakeden`)
+
+**Story** (37 words): Snake Den State Park is a public recreation area occupying 1,000 acres in the town of Johnston, Rhode Island. It includes a working farm, Dame Farm, and features walking trails for visitors to view foliage and wildlife.
+
+**Why it matters** (24 words): The state established the park to rescue open space in the greater Providence metropolitan area and to preserve part of the state's farming history.
+
+## South Shore Management Area (`risouthshoremanage`)
+
+**Story** (28 words): South Shore Management Area is located in Rhode Island, USA. It is home to many animals and plants such as Bear Oak, Song Sparrow, and the Harp seal.
+
+**Why it matters** (21 words): It supports various wildlife species like the Monarch butterfly and the Eastern cottontail, which interact with plants found within the area.
+
+## Aiken State Park (`scaiken`)
+
+**Story** (41 words): Aiken State Park is a state park located near the town of Windsor in Aiken County, South Carolina. Built in 1934, it is one of the 16 original parks in South Carolina and features a boat ramp on the Edisto River.
+
+**Why it matters** (19 words): The park provides amenities like a boat ramp on the Edisto River and includes a 1.7 mile canoe trail.
 

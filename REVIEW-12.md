@@ -1,23 +1,5 @@
 # REVIEW-12.md
 
-## Edward Ball Wakulla Springs State Park (`fledwardballwakull`)
-
-**Story** (36 words): Edward Ball Wakulla Springs State Park is a 6,000 acre wildlife sanctuary located in Wakulla County, Florida, south of Tallahassee. It contains Wakulla Springs, which is one of the world's largest and deepest first-order freshwater springs.
-
-**Why it matters** (32 words): The park is an exit point of the Floridan Aquifer and gives rise to the Wakulla River, which flows several miles to the south where it empties into the Gulf of Mexico.
-
-## Faver-Dykes State Park (`flfaverdykes`)
-
-**Story** (31 words): Faver-Dykes State Park is a Florida State Park located in Florida, USA, bordering Pellicer Creek. The park is a forest where activities include fishing, picnicking, boating, canoeing, camping, and wildlife viewing.
-
-**Why it matters** (32 words): The park provides a home for various wildlife, including white-tailed deer, bobcats, river otters, and many birds such as bald eagles, falcons, hawks, egrets, wood storks, white ibis, wild turkeys, and herons.
-
-## Highlands Hammock State Park (`flhighlandshammock`)
-
-**Story** (37 words): Highlands Hammock State Park covers 9,000 acres in Highlands County, Florida, west of Sebring. Opened in 1931, it features old-growth forest with an old-growth bald cypress swamp and trees believed to be over a thousand years old.
-
-**Why it matters** (26 words): Part of the natural area is recognized by the Old-Growth Forest Network. The park shelters wildlife including white-tailed deer, American alligators, and the rare Florida panther.
-
 ## Hillsborough River State Park (`flhillsboroughrive`)
 
 **Story** (42 words): Hillsborough River State Park is located in Florida, USA, covering over 1,369 hectares or 3,383 acres. Created in 1938, it is one of the eight original Florida State Parks and features a swiftly flowing section of the Hillsborough River with small rapids.
@@ -80,13 +62,31 @@
 
 ## Wekiwa Springs State Park (`flwekiwasprings`)
 
-**Story** (40 words): Wekiwa Springs State Park is a 7,000-acre park in Apopka, Florida, located north of Orlando. It contains the head water of the Wekiva River and features a natural spring with crystal clear water and a year-round temperature of 72 °F.
+**Story** (30 words): Wekiwa Springs State Park is a 7,000-acre Florida State Park located in Apopka, Florida. Visitors have come since 1970 for the natural spring, crystal clear water, and the area's wildlife.
 
-**Why it matters** (24 words): The park shelters rare wildlife, including the Wekiwa hydrobe and the Wekiwa siltsnail, which are endemic to Wekiwa Springs and described as critically imperiled.
+**Why it matters** (28 words): The area around the spring is largely undeveloped and has acres of untouched Florida ecology. It shelters rare snails, including two species that are endemic to Wekiwa Springs.
 
 ## Werner-Boyce Salt Springs State Park (`flwernerboycesalts`)
 
-**Story** (45 words): Werner-Boyce Salt Springs State Park is a Florida state park located in Pasco County, Florida near Port Richey, Florida, along the Gulf of Mexico on the Atlantic coastal plain. The park is named, in part, for a 98 meters deep saltwater spring in the park.
+**Story** (54 words): Werner-Boyce Salt Springs State Park is located in Florida, USA, in Pasco County near Port Richey, along the Gulf of Mexico on the Atlantic coastal plain. It is named for a 98 meters deep saltwater spring and includes four miles of coastal waters. The park features wildlife such as gray foxes, alligators, and manatees.
 
-**Why it matters** (21 words): The park's wildlife include gray foxes, gopher tortoises, alligators, and West Indian manatees, as well as about 150 species of bird.
+**Why it matters** (28 words): The park provides a home for about 150 species of bird, including raptors, wading birds, shore birds, and migratory song birds, as well as animals like gopher tortoises.
+
+## A. H. Stephens State Park (`gaahstephens`)
+
+**Story** (27 words): A. H. Stephens State Park is a forest located in Crawfordville, Georgia, USA. The park covers 1,177 acres and contains mill ponds for fishing and nature trails.
+
+**Why it matters** (18 words): The park provides a natural habitat for various plants and animals, including sweetgum, red maple, and white-tailed deer.
+
+## Black Rock Mountain State Park (`gablackrockmountai`)
+
+**Story** (44 words): Black Rock Mountain State Park covers 1,743 acres in Rabun County, Georgia, in the Blue Ridge Mountains. Established in 1952, it is the state's highest state park and features sheer cliffs of dark-colored biotite gneiss, four peaks over 3,000 feet, and Black Rock Lake.
+
+**Why it matters** (39 words): The park provides hiking trails through forests and mountain streams that connect to the Eastern Continental Divide and flow into the Chattooga River. It shelters diverse plant-filled coves and offers vistas extending into the Great Smoky Mountains National Park.
+
+## Chattahoochee Bend State Park (`gachattahoocheeben`)
+
+**Story** (41 words): Chattahoochee Bend State Park is located in Coweta County, Georgia, and covers 2,910 acres of forest along a bend in the Chattahoochee River. It is one of the state's largest state parks and opened to the public on July 1, 2011.
+
+**Why it matters** (24 words): The park provides a natural habitat for wildlife including black bears, white-tailed deer, and various bird species across its forest ecosystem in Georgia, USA.
 

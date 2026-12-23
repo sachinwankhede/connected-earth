@@ -1,0 +1,21 @@
+{
+ "story": "Chilkat State Park is an Alaska state park on a peninsula south of the town of Haines between the Chilkat and Chilkoot inlets. The park features steep rising mountains and views of major glaciers including Rainbow Glacier and Davidson Glacier. Black and brown bears, mountain goats, and moose frequent the park and surrounding areas.",
+ "matters": "The park is situated at the convergence of North America's interior and the waters of the Inside Passage, surrounded by deep channels and meeting mountain ranges.",
+ "id": "akchilkat",
+ "name": "Chilkat State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2753,
+  "candidatesTokenCount": 110,
+  "totalTokenCount": 2863,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2753
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T18:11:57+00:00"
+}

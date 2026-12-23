@@ -1,35 +1,5 @@
 # REVIEW-27.md
 
-## Kings Landing Nrma (`mdkingslandingnrma`)
-
-**Story** (20 words): Kings Landing Nrma is located in Maryland, USA. It features recorded species such as american holly, sweetgum, and flowering dogwood.
-
-**Why it matters** (13 words): Species recorded in the area include northern cardinal, tufted titmouse, and whitetailed deer.
-
-## North Point State Park (`mdnorthpoint`)
-
-**Story** (48 words): North Point State Park is a Maryland state park located on the Chesapeake Bay in Edgemere, Baltimore County, Maryland. The area was first occupied by humans 9000 years ago, and members of the Susquehannock inhabited the area. The park includes the site of the former Bay Shore Park.
-
-**Why it matters** (27 words): Black Marsh, a 667-acre state wildlands area, makes up half the park's area. The park provides beach access and features restored remnants of the old amusement park.
-
-## Patapsco Valley State Park (`mdpatapscovalleysp`)
-
-**Story** (42 words): Patapsco Valley State Park is a Maryland state park extending along 32 miles of the Patapsco River south and west of the city of Baltimore, Maryland. Established in 1907, it encompasses over 14,000 acres of land, making it Maryland's largest state park.
-
-**Why it matters** (28 words): The park was established to protect the valley's forest and water resources. Civilian Conservation Corps workers performed tree plantings for erosion control and silt management around the dam.
-
-## Point Lookout State Park (`mdpointlookoutsp`)
-
-**Story** (57 words): Point Lookout State Park is a Maryland state park occupying the southernmost tip of a peninsula formed by the confluence of the Chesapeake Bay and the Potomac River in St. Mary's County, Maryland. The park preserves the Point Lookout Light, which was built in 1830, and the site of an American Civil War prisoner of war camp.
-
-**Why it matters** (24 words): The park preserves historical remains from the American Civil War, including a mass grave of Confederate prisoners of war and the Point Lookout Light.
-
-## Rocks Sp (`mdrockssp`)
-
-**Story** (21 words): Rocks Sp is located in Maryland, USA. Species found in this park include the tufted titmouse, northern cardinal, and american beaver.
-
-**Why it matters** (18 words): The park provides a habitat for various animals and plants recorded within about 1.5 km of the location.
-
 ## Rocky Gap Sp (`mdrockygapsp`)
 
 **Story** (30 words): Rocky Gap Sp is located in Maryland, USA. Species recorded within about 1.7 km of the park location include the chestnutoak, hickorypine, floweringdogwo, weymouthpine, whiteoak, canadagoose, mallard, songsparrow, and americanbeaver.
@@ -89,4 +59,34 @@
 **Story** (40 words): The Allagash Wilderness Waterway is a 92.5-mile-long protected area extending from Aroostook County, Maine into Piscataquis County, Maine. It is a ribbon of lakes, ponds, rivers, and streams of the Maine North Woods that includes much of the Allagash River.
 
 **Why it matters** (29 words): The waterway was traveled by the Wolastoqiyik first nation and was a source of furs as trade with European fish-drying outports became important through the 16th and 17th centuries.
+
+## Androscoggin Riverlands State Park (`meandroscogginrive`)
+
+**Story** (24 words): Androscoggin Riverlands State Park is located in Maine, USA. It is a state park where species such as the eastern chipmunks and raccoons live.
+
+**Why it matters** (15 words): The park provides a natural habitat where various species including birds and plants are recorded.
+
+## Appalachian Trail Corridor (`meappalachiantrail`)
+
+**Story** (30 words): The Appalachian Trail Corridor is located in Maine, USA. Animals that live in this place include the American red squirrel, Moose, Snowshoe hare, North American beaver, and American black bear.
+
+**Why it matters** (26 words): This place matters because it supports a network of interacting wildlife species, such as the American black bear which preys on the Moose and Snowshoe hare.
+
+## Aroostook State Park (`mearoostook`)
+
+**Story** (33 words): Aroostook State Park is located in Maine, USA, and was formed in 1938 as the first of Maine's state parks. The 898 acres encompass Quaggy Jo Mountain and sit adjacent to Echo Lake.
+
+**Why it matters** (26 words): The park provides a home for black bear and moose, while its forest contains a mix of hardwood trees and cold-tolerant softwoods typical of northern Maine.
+
+## Baxter State Park (`mebaxter`)
+
+**Story** (52 words): Baxter State Park is a large wilderness area permanently preserved as a state park in north-central Maine, United States. Accumulated by park donor Percival P. Baxter through land purchases between 1931 and 1962, the park now spans over 200,000 acres in size. It is home to the state's highest peak, Mount Katahdin.
+
+**Why it matters** (30 words): The park features a diverse population of wildlife, including the moose, the black bear, and the white-tailed deer. Its climate lies within the Northern Forest Region of the American continent.
+
+## Baxter State Park (`mebaxterstateparks`)
+
+**Story** (46 words): Baxter State Park is a large wilderness area in the North Maine Woods region of north-central Maine, United States, covering over 200,000 acres. It was established through donations by Percival P. Baxter between 1931 and 1962 and is home to Mount Katahdin, the state's highest peak.
+
+**Why it matters** (36 words): The many marshes and bogs of the park serve as habitats for animals such as beaver, muskrats, river otters, and raccoons, while wooded areas support a diverse wildlife population including moose, black bears, and white-tailed deer.
 

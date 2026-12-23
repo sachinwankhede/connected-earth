@@ -1,5 +1,11 @@
 # REVIEW-07.md
 
+## Point Mugu State Park (`capointmugu`)
+
+**Story** (46 words): Point Mugu State Park is located in the Santa Monica Mountains National Recreation Area in Southern California. It features oceanfront beaches, chaparral-covered mountains, and two major canyons with seasonal rivers. The park adjoins Mugu Lagoon, which is a protected area within Naval Air Station Point Mugu.
+
+**Why it matters** (25 words): The western terminus of the Backbone Trail, a multi-use long-distance trail extending nearly 70 miles across the Santa Monica Mountains, is located in the park.
+
 ## Prairie Creek Redwoods State Park (`caprairiecreekredw`)
 
 **Story** (35 words): Prairie Creek Redwoods State Park is a coastal sanctuary in California for old-growth Coast Redwood trees. Created in 1923, the 57-square-kilometre park is home to Roosevelt elk, the tailed frog, and several species of salmon.
@@ -83,10 +89,4 @@
 **Story** (39 words): Golden Gate Canyon State Park is a Colorado State Park established in 1960. Located in Colorado, USA, the 12,119-acre park features 42 miles of hiking trails. Visitors can see wildlife including mule deer, elk, black bear, and mountain lion.
 
 **Why it matters** (29 words): The park provides a home for wildlife such as mule deer, elk, black bear, and mountain lion, alongside wetland and riparian plant communities found along creeks and small ponds.
-
-## Lake Pueblo State Park (`colakepueblo`)
-
-**Story** (39 words): Lake Pueblo State Park is a state park located in Pueblo County, Colorado. It includes 60 miles of shoreline and 10,000 acres of land. The land surrounding the reservoir is very diverse and home to many different animal species.
-
-**Why it matters** (28 words): Water from Pueblo helps enhance recreation, fish, and wildlife. It is also notable in that it is home to a rare species of serpent, the blackneck garter snake.
 

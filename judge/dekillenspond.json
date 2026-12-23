@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Killens Pond State Park is a Delaware state park located south of the town of Felton in Kent County, Delaware in the United States. The state park was opened to the public in 1965 and surrounds a 75-acre pond known as Killens Pond.",
+ "matters": "The park surrounds Killens Pond located along the Murderkill River. The site was previously the location of several Native American hunting camps and homes and a millpond built in the late 18th century.",
+ "id": "dekillenspond",
+ "name": "Killens Pond State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1951,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 1997,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1951
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T18:28:34+00:00"
+}

@@ -1,35 +1,5 @@
 # REVIEW-61.md
 
-## Fossil Butte National Monument (`usfossilbuttenationalmon`)
-
-**Story** (46 words): Fossil Butte National Monument is located 15 miles west of Kemmerer, Wyoming, United States, and covers 13 square miles. It was established as a national monument on October 23, 1972, and centers on an assemblage of Eocene Epoch animal and plant fossils associated with Fossil Lake.
-
-**Why it matters** (28 words): It preserves the best paleontological record of Cenozoic aquatic communities in North America and possibly the world within the Green River Formation, which is the ancient lake bed.
-
-## Francis Marion National Forest (`usfrancismarionnationalf`)
-
-**Story** (31 words): The Francis Marion National Forest is located north of Charleston, South Carolina, and covers 263,904 acres. It lies entirely within the Middle Atlantic coastal forests ecoregion and the Subtropical coniferous forest.
-
-**Why it matters** (19 words): The Forest Service administers wilderness areas, experimental forests, timber production, and protection and management of wildlife and the watershed.
-
-## Fredericksburg and Spot. National Military Park (`usfredericksburgandspotn`)
-
-**Story** (30 words): Fredericksburg and Spot. National Military Park is a forest located in Virginia, USA. It is home to plants and animals such as mountain laurel, white oak, and the northern cardinal.
-
-**Why it matters** (20 words): The park protects a forest ecosystem that supports various plant and animal species on the official checklist for the park.
-
-## Gateway Arch National Park (`usgatewayarchnationalpar`)
-
-**Story** (55 words): Gateway Arch National Park is a national park of the United States located in St. Louis, Missouri. It is the smallest national park in the United States at 91 acres, and it is maintained by the National Park Service. The park features the Gateway Arch, the Old Courthouse, and the museum at the Gateway Arch.
-
-**Why it matters** (36 words): The park commemorates the Louisiana Purchase and the subsequent westward movement of American explorers and pioneers, the first civil government west of the Mississippi River, and the debate over slavery raised by the Dred Scott case.
-
-## Gateway National Recreation Area (`usgatewaynationalrecreat`)
-
-**Story** (41 words): Gateway National Recreation Area is a 26,607-acre national recreation area located in New York City and Monmouth County, New Jersey. Created in 1972, it provides recreational opportunities like ocean swimming, bird watching, boating, hiking, and camping in a dense urban environment.
-
-**Why it matters** (34 words): It preserves and protects scarce or unique natural, cultural, and recreational resources, representing some of the last remnants of the original shoreline. It also serves as a nesting area for the threatened piping plover.
-
 ## George Washington Memorial Parkway (`usgeorgewashingtonmemori`)
 
 **Story** (28 words): The George Washington Memorial Parkway is a forest spanning the District of Columbia, Maryland, and Virginia, United States. It runs along the south bank of the Potomac River.
@@ -89,4 +59,34 @@
 **Story** (52 words): Horicon National Wildlife Refuge is located in Wisconsin, USA, and covers the northern two-thirds of Horicon Marsh. It spans approximately 21,400 acres, or 87 square kilometers, and is managed by the U.S. Fish and Wildlife Service. The refuge provides a habitat for ducks, pelicans, great blue herons, and millions of migrating waterfowl.
 
 **Why it matters** (31 words): Millions of waterfowl, including over 200,000 Canada geese, migrate through the marsh. The area serves as a vital resting and nesting location for migratory birds and is a designated Ramsar site.
+
+## Iroquois National Wildlife Refuge (`usiroquoisnationalwildli`)
+
+**Story** (32 words): The Iroquois National Wildlife Refuge is located in western New York. Created in 1958, it covers 10,828 acres and is a home for white-tailed deer, muskrat, raccoon, beaver, bobcat, and other wildlife.
+
+**Why it matters** (29 words): It matters as a key resting spot and important bird area for waterfowl and other migratory birds. Along with two wildlife management areas, it constitutes the Alabama Swamp Complex.
+
+## J. Clark Salyer National Wildlife Refuge (`usjclarksalyernationalwi`)
+
+**Story** (37 words): J. Clark Salyer National Wildlife Refuge is located along the Souris River in north-central North Dakota. Designated in 1935 as the Lower Souris National Wildlife Refuge, it covers 58,693 acres and extends southward for approximately 45 miles.
+
+**Why it matters** (23 words): The refuge features an extremely flat topography with a high density of temporary wetlands in an area that was once Glacial Lake Souris.
+
+## Jefferson National Forest (`usjeffersonnationalfores`)
+
+**Story** (45 words): Jefferson National Forest was formed on April 21, 1936, in Virginia, West Virginia, Kentucky, and Tennessee. It was combined with another forest into an administrative entity covering land in the Appalachian Mountains. Animals such as the black bear, bobcat, and white-tailed deer inhabit the forests.
+
+**Why it matters** (28 words): The forests contain approximately 230,000 acres of old-growth forests representing all of the major forest communities found within them. The mountainous terrain supports over 50 species of trees.
+
+## John Day Fossil Beds National Monument (`usjohndayfossilbedsnatio`)
+
+**Story** (40 words): John Day Fossil Beds National Monument is located in east-central Oregon. It covers 13,944 acres of semi-desert shrublands, riparian zones, and colorful badlands across three separate units. The park is known for its well-preserved layers of fossil plants and mammals.
+
+**Why it matters** (31 words): The monument preserves fossil plants and mammals that lived in the region between the late Eocene and the late Miocene. Paleontologists have been studying these important fossils since the 19th century.
+
+## Kaibab National Forest (`uskaibabnationalforest`)
+
+**Story** (46 words): Kaibab National Forest borders both the north and south rims of the Grand Canyon in north-central Arizona, United States. Its 1.6 million acres is divided into three sections and features trees like ponderosa pine, aspen, and oak, alongside wildlife such as mule deer and Abert's squirrels.
+
+**Why it matters** (33 words): The forest includes four designated wilderness areas and shelters various native animals and plants. Part of the area is set aside for the protection of game animals and birds as a breeding place.
 

@@ -1,21 +1,21 @@
 {
- "story": "Providence Canyon Outdoor Recreation Area is a forest located in Georgia, USA. It is home to many plants and animals, including the whiteoak, whitetaileddee, and raccoon.",
- "matters": "This forest shelters various species like the northerncardin and carolinachicka, contributing to the local ecosystem in Georgia, USA.",
+ "story": "Providence Canyon Outdoor Recreation Area is located in Georgia, USA. It is a place where bayberry, floweringdogwo, blackjackoak, sarsaparillavi, arrowwood, whiteoak, northerncardin, tuftedtitmouse, carolinachicka, easterntigersw, gulffritillary, whitetaileddee, americancrow, carolinawren, whiteeyedvireo, raccoon, and greenanole can be found.",
+ "matters": "The park provides a habitat for various species recorded in GBIF within about 1.5 km of the park location.",
  "id": "gaprovidencecanyon",
  "name": "Providence Canyon Outdoor Recreation Area",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 1389,
-  "candidatesTokenCount": 78,
-  "totalTokenCount": 1467,
+  "promptTokenCount": 1427,
+  "candidatesTokenCount": 133,
+  "totalTokenCount": 1560,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1389
+    "tokenCount": 1427
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-14T12:23:02+00:00"
+ "at": "2026-12-23T18:20:08+00:00"
 }

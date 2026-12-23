@@ -1,0 +1,22 @@
+{
+ "story": "Standing Boy Creek State Park is located in Georgia, USA.",
+ "matters": "It is home to species such as slendervervain, catbrier, and northerncardin.",
+ "id": "gastandingboycreek",
+ "name": "Standing Boy Creek State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1274,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 1316,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1274
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T18:20:23+00:00",
+ "rejected": "story has 57 characters (the place check needs 120 to 620)"
+}

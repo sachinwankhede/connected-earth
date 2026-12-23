@@ -1,0 +1,22 @@
+{
+ "story": "Thompson Island Nature Preserve is located in Delaware, USA. Species such as the whitetaileddee and redfox are found here.",
+ "matters": "This location supports a variety of species recorded in GBIF.",
+ "id": "dethompsonislandna",
+ "name": "Thompson Island Nature Preserve",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1382,
+  "candidatesTokenCount": 53,
+  "totalTokenCount": 1435,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1382
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T18:16:41+00:00",
+ "rejected": "matters has 61 characters (the place check needs 80 to 520)"
+}
