@@ -30,6 +30,11 @@
   "rank": "SPECIES",
   "src": "gbif"
  },
+ "cons": {
+  "c": "LC",
+  "q": "Q159727",
+  "at": "2026-12-19"
+ },
  "nameFrom": {
   "src": "wikipedia-redirect",
   "at": "2026-12-19"

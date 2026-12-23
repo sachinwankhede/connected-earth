@@ -25,6 +25,11 @@
   "rank": "SPECIES",
   "src": "gbif"
  },
+ "cons": {
+  "c": "LC",
+  "q": "Q551995",
+  "at": "2026-12-18"
+ },
  "aboutFrom": {
   "title": "Azorella compacta",
   "rev": 1391889581,

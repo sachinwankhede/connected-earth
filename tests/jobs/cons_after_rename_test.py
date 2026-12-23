@@ -14,10 +14,14 @@ class Test(unittest.TestCase):
         import rows
         rows.Rows(t).update(sid, {'cons': None})
         self.assertFalse(species.table(t)[sid].get('cons'))
+        kept = {k: r['cons'] for k, r in species.table(t).items() if (r.get('cons') or {}).get('c')}
+        self.assertTrue(kept)
         asked = []
         conservation.fill(t, lambda names: asked.extend(names) or [], pause=0)
         self.assertIn(species.table(t)[sid]['latin'], asked)
         self.assertTrue(species.table(t)[sid]['cons']['none'])
+        now = species.table(t)
+        self.assertEqual({k: now[k].get('cons') for k in kept}, kept)   # the other rows keep theirs
 
 
 if __name__ == '__main__': unittest.main()

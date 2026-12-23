@@ -30,6 +30,11 @@
   "rank": "SPECIES",
   "src": "gbif"
  },
+ "cons": {
+  "c": "NT",
+  "q": "Q232867",
+  "at": "2026-12-18"
+ },
  "nameFrom": {
   "src": "wikidata",
   "id": "Q232867",
