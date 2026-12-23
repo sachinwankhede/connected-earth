@@ -231,7 +231,8 @@ def fixfirst(root, S, rows, nodes=None):
     for r in stats:
         if r['stage'] == 'main': r.setdefault('group', _grp.get(r['label'], 'Places'))   # the main tiles are shown in four sections (owner, 13 Dec)
     _main_ids = {i for i, x in stage_of.items() if x != 'pilot'}; ev = _pin.evidence_counts(root, _main_ids)
-    for label, key, note in (('with a GBIF record', 'gbif', ''), ('with a Wikipedia page that names the species', 'wikipedia', 'none recorded yet' if not ev['wikipedia'] else ''), ('with only a bare "search" (no record)', 'search', ''), ('with no evidence yet', 'none', 'the validator limits this one'), ('not yet checked', 'no_outline', 'part of "no evidence yet": the place has no outline')):
+    ev['record'] = ev['gbif'] + ev['wikipedia']   # either one proves the species is in the place (owner, 23 Dec); a subspecies may only have the page
+    for label, key, note in (('with a record', 'record', ''), ('with a GBIF record', 'gbif', ''), ('with a Wikipedia page that names the species', 'wikipedia', 'none recorded yet' if not ev['wikipedia'] else ''), ('with only a bare "search" (no record)', 'search', ''), ('with no evidence yet', 'none', 'the validator limits this one'), ('not yet checked', 'no_outline', 'part of "no evidence yet": the place has no outline')):
         stats.append({'label': label, 'value': ev[key], 'of': ev['pairs'], 'note': note, 'sub': 'Evidence for %s species listings (groups, soil, sun and water are not checked)' % format(ev['pairs'], ','), 'stage': 'main', 'group': 'Places'})   # evidence per (place, species) pair, lib/place_inputs.py evidence_counts: the same count the validator limits
     # What the place nodes are made of (owner, 13 Dec): by kind of row, and the species ones by food web level
     _nk = collections.Counter(); _lv = collections.Counter()
@@ -253,7 +254,7 @@ def fixfirst(root, S, rows, nodes=None):
     stats += [{'label': 'Places with a read day on every source', 'value': _pd2, 'of': _pn2, 'stage': 'pilot'}, {'label': 'Parks with a summary and its Wikipedia revision', 'value': _ps2, 'of': _pk2, 'stage': 'pilot'}]
     # Species in places and eating links, for the pilot places (owner, 23 Dec)
     _ev = _pin.evidence_counts(root, {i for i, x in stage_of.items() if x == 'pilot'}); _have_l, _all_l = place_links(root, _tab, 'pilot')
-    stats += [{'label': l, 'value': v, 'of': of, 'stage': 'pilot', 'group': 'Places', 'sub': sub} for l, v, of, sub in (('with a GBIF record', _ev['gbif'], _ev['pairs'], 'Evidence for %s species listings' % format(_ev['pairs'], ',')), ('Eating links with their evidence', _have_l, _all_l, 'Every link carries the records it came from')) if of]
+    stats += [{'label': l, 'value': v, 'of': of, 'stage': 'pilot', 'group': 'Places', 'sub': sub} for l, v, of, sub in (('with a record', _ev['gbif'] + _ev['wikipedia'], _ev['pairs'], 'Evidence for %s species listings' % format(_ev['pairs'], ',')), ('with a GBIF record', _ev['gbif'], _ev['pairs'], 'Evidence for %s species listings' % format(_ev['pairs'], ',')), ('Eating links with their evidence', _have_l, _all_l, 'Every link carries the records it came from')) if of]
     _sa = [r for r in _tab.values() if r.get('stage') == 'pilot' and r.get('about')]
     stats.append({'label': 'Species sentences with their Wikipedia revision', 'value': sum(1 for r in _sa if (r.get('aboutFrom') or {}).get('rev')), 'of': len(_sa), 'stage': 'pilot'})
     for label, have, of, grp, sub in record_counts(root, _tab, 'pilot'):
@@ -462,7 +463,7 @@ KINDS = [
     ('Places', 'Places', None, [('Place pictures', 'complete'), ('Place outlines', 'complete'), ('Place stories', 'complete'), ('Places with all four base nodes (sunlight, rainfall, soil, decomposers)', 'complete'),
                                ('Places with a read day on every source', 'sourced'), ('Parks with a summary and its Wikipedia revision', 'sourced'), ('Place text (blurb, notes, tip) with its rule and day', 'sourced'),
                                ('Stories with a record of their source page', 'sourced'), ('Food webs with a record of what they were built from', 'sourced')]),
-    ('Species in places', 'Species', 'Place nodes by type', [('with a GBIF record', 'sourced', 'Evidence for')]),
+    ('Species in places', 'Species', 'Place nodes by type', [('with a record', 'sourced', 'Evidence for')]),
     ('Eating links', None, None, [('Eating links with their evidence', 'sourced')]),
     ('Species', 'Species rows', None, [('Species with a taxonomy entry', 'complete'), ('Species with a trophic level', 'complete'), ('Species with a summary', 'complete'), ('Species with a picture', 'complete'),
                                        ('Species with a conservation status', 'complete'), ('Species sentences with their Wikipedia revision', 'sourced'), ('Conservation statuses with the day they were read', 'sourced'),
@@ -526,8 +527,8 @@ def field_tables(stats, missing=None, kinds=None):
             cc, ss = [[min(x[0], n), n] for x in (cc,)][0] if cc else None, [[min(x[0], n), n] for x in (ss,)][0] if ss else None   # every share is out of the Count column (owner, 22 Dec); a source count that also covers the group rows is cut to it
             if pil and ss and sr and sr.endswith('with a credit') and cc: ss = [min(ss[0], cc[0]), n]   # a credit is counted against the pictures that exist
             if cc or ss: tabs[t].append({'field': name, 'kind': kd, 'count': (cc or ss)[1], 'complete': cc, 'sourced': ss})
-        gb, el = get('with a GBIF record'), get('Eating links with their evidence')
-        if gb: tabs['Places'].append({'field': 'Species listed in places (GBIF record)', 'kind': 'Species in places', 'count': gb[1], 'complete': None, 'sourced': gb})
+        gb, el = get('with a record'), get('Eating links with their evidence')
+        if gb: tabs['Places'].append({'field': 'Species listed in places (with a record)', 'kind': 'Species in places', 'count': gb[1], 'complete': None, 'sourced': gb})
         if el: tabs['Places'].append({'field': 'Eating links (with their evidence)', 'kind': 'Eating links', 'count': el[1], 'complete': None, 'sourced': el})
         if pil:
             rd = cur.get('Places ready for main')
