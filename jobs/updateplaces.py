@@ -15,6 +15,7 @@ def parse(text):
     for i in items:
         if isinstance(i, dict) and i.get('id') and i.get('hold') == 'unsupported' and 'set' not in i: continue   # {"id", "hold": "unsupported"}: species with no evidence go to data/held/ (#1601)
         if isinstance(i, dict) and i.get('id') and isinstance(i.get('drop_species'), list) and i['drop_species'] and 'set' not in i: continue   # {"id", "drop_species": [row ids]}: those rows leave this one place
+        if isinstance(i, dict) and i.get('id') and i.get('drop_picture') == 'wrong' and 'set' not in i: continue   # {"id", "drop_picture": "wrong"}: the picture shows another place; it goes, and the place moves to pilot
         if not isinstance(i, dict) or not i.get('id') or not isinstance(i.get('set'), dict) or not i['set']: raise ValueError('each line needs "id" and a non-empty "set" object (or "drop_species": [row ids]): %r' % (i,))
     return items
 
@@ -22,9 +23,21 @@ def parse(text):
 def run(root, items, dry=False):
     w = PL.Places(root)
     before = _used(root) if not dry else set()
-    out = [w.hold_unsupported(i['id'], dry=dry) if i.get('hold') else w.drop_species(i['id'], i['drop_species'], dry=dry) if 'set' not in i else w.update(i['id'], i['set'], dry=dry, area=i.get('area')) for i in items]
+    out = [drop_picture(root, w, i['id'], dry) if i.get('drop_picture') else w.hold_unsupported(i['id'], dry=dry) if i.get('hold') else w.drop_species(i['id'], i['drop_species'], dry=dry) if 'set' not in i else w.update(i['id'], i['set'], dry=dry, area=i.get('area')) for i in items]
     if not dry and any(r.get('held') or r.get('status') == 'updated' for r in out): _unused_to_pilot(root, before)
     return out
+
+
+def drop_picture(root, w, pid, dry=False):
+    """A wrong picture comes off a place, and a place without a picture is not main (owner 23 Dec): it moves to pilot first, so a refused move (a journey stops there) removes nothing. The miss is recorded as `wrongpage`, which holds the picture job off that page."""
+    import place_photos
+    pics = place_photos.PlacePhotos(root)
+    if pid not in pics.pics: return PL._res('drop_picture', 'refused', pid, dry, reason='no picture', errors=['%r has no picture' % pid])
+    if w.places.get(pid, {}).get('stage') != 'pilot':
+        r = w.update(pid, {'stage': 'pilot'}, dry=dry)
+        if r['status'] != 'updated': return r
+    if not dry: pics.remove(pid, 'wrongpage', 'wikipedia'); pics.commit()
+    return PL._res('drop_picture', 'updated', pid, dry)
 
 
 def _used(root):
