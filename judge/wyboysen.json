@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Boysen State Park covers more than 35,000 acres in Wyoming, USA, surrounding the Boysen Reservoir in Fremont County. Established in 1956, the public recreation area sits at the south end of the Owl Creek Mountains.",
+ "matters": "The park surrounds the Boysen Reservoir, which is an impoundment of the north-flowing Wind River at the mouth of the Wind River Canyon.",
+ "id": "wyboysen",
+ "name": "Boysen State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1687,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 1733,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1687
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T04:54:28+00:00"
+}

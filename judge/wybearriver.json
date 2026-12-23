@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the Wikipedia source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Bear River State Park is a public recreation area straddling the Bear River on the east side of the city of Evanston, Wyoming. Established in 1991, the 324-acre state park offers wildlife viewing that includes a small herd of captive bison and elk.",
+ "matters": "The state park is at the eastern terminus of the Bear River Greenway, a trail system developed by the city that connects the park with downtown Evanston.",
+ "id": "wybearriver",
+ "name": "Bear River State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2612,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 2660,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2612
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T04:54:12+00:00"
+}

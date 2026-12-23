@@ -1,0 +1,26 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "All facts and historical details in the text are fully supported by the source document and appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Fort Bridger was established in 1842 as a 19th-century fur trading outpost in Wyoming, USA. It later became a vital resupply point for wagon trains on the Oregon, California, and Mormon Trails. The site features old standing buildings including the Pony Express barn and the Mormon protective wall.",
+ "matters": "The site was established as a Wyoming Historical Landmark and Museum, and it hosts the Annual Fort Bridger Muzzle Loading Rendezvous every Labor Day weekend.",
+ "id": "wyfortbridger",
+ "name": "Fort Bridger",
+ "model": "gemini-3.8-flash",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3713,
+  "candidatesTokenCount": 44,
+  "totalTokenCount": 4080,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3713
+   }
+  ],
+  "thoughtsTokenCount": 323,
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T05:02:03+00:00"
+}

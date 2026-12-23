@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1012 passed, 135 flagged. Read only these; the judge flags or passes and never edits.
+1016 passed, 136 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -1351,4 +1351,14 @@ Judge: While the source data contains a record of this interaction, presenting i
 Story: Bluestone Lake State Park is located in West Virginia, USA. Animals living near this location include the American black bear, white-tailed deer, and eastern gray squirrel.
 
 Why: Wildlife interactions recorded here include the American black bear eating red oak and white-tailed deer.
+
+## Buffalo Bill State Park (`wybuffalobill`)
+
+Problems: The text claims the park was established in 1957, but the source text does not provide an establishment date.
+
+Judge: The establishment date of 1957 is not supported by the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Buffalo Bill State Park surrounds a reservoir formed by the Buffalo Bill Dam in Park County, Wyoming. Established in 1957, the public recreation area occupies the Shoshone Canyon portion of the Shoshone River in the Absaroka Range of the Rocky Mountains.
+
+Why: The park provides water for irrigation and downstream flood control, and its reservoir ecosystem supports various bird and plant species recorded in the area.
 

@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the park was established in 1957, but the source text does not provide an establishment date."
+ ],
+ "reason": "The establishment date of 1957 is not supported by the provided source text.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Buffalo Bill State Park surrounds a reservoir formed by the Buffalo Bill Dam in Park County, Wyoming. Established in 1957, the public recreation area occupies the Shoshone Canyon portion of the Shoshone River in the Absaroka Range of the Rocky Mountains.",
+ "matters": "The park provides water for irrigation and downstream flood control, and its reservoir ecosystem supports various bird and plant species recorded in the area.",
+ "id": "wybuffalobill",
+ "name": "Buffalo Bill State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2250,
+  "candidatesTokenCount": 73,
+  "totalTokenCount": 2323,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2250
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T04:54:43+00:00",
+ "rejected": "The text claims the park was established in 1957, but the source text does not provide an establishment date."
+}
