@@ -30,11 +30,6 @@
   "rank": "SPECIES",
   "src": "gbif"
  },
- "cons": {
-  "c": "NT",
-  "q": "Q147388",
-  "at": "2026-12-18"
- },
  "nameFrom": {
   "src": "gbif",
   "id": "5284237",

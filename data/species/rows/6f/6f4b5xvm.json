@@ -27,11 +27,6 @@
   "rank": "SPECIES",
   "src": "gbif"
  },
- "cons": {
-  "c": "LC",
-  "q": "Q2699564",
-  "at": "2026-12-18"
- },
  "nameFrom": {
   "src": "wikidata",
   "at": "2026-12-19",

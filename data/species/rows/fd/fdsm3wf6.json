@@ -30,11 +30,6 @@
   "rank": "SUBSPECIES",
   "src": "gbif"
  },
- "cons": {
-  "c": "LC",
-  "q": "Q5419779",
-  "at": "2026-12-18"
- },
  "nameFrom": {
   "src": "wikidata",
   "at": "2026-12-19",
