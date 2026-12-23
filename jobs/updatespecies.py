@@ -86,8 +86,10 @@ def run(root, items, dry=False, src=None):
     w = R.Rows(root, creation_ledger.Ledger('rows', root)); out = []
     for i in items:
         moved = []
-        if i.get('retaxonomy') is True and 'set' not in i: out.append(retaxonomy(root, i['sid'], dry, src)); continue
-        if isinstance(i.get('page'), str) and 'set' not in i: out.append(repage(root, i['sid'], i['page'].strip(), dry, src)); continue
+        if 'set' not in i and (i.get('retaxonomy') is True or isinstance(i.get('page'), str)):
+            out.append(retaxonomy(root, i['sid'], dry, src) if i.get('retaxonomy') is True else repage(root, i['sid'], i['page'].strip(), dry, src))
+            if not dry: w = R.Rows(root, creation_ledger.Ledger('rows', root))   # both write the row themselves: a later line must start from what they wrote, or it takes the taxonomy away again
+            continue
         if i['set'].get('stage') == 'pilot' and i.get('remove_nodes'):
             moved, err = leave_main_places(root, i['sid'], dry)
             if err: out.append({'kind': 'species', 'op': 'update', 'status': 'refused', 'id': i['sid'], 'dry': dry, 'errors': [err], 'places': moved}); continue
