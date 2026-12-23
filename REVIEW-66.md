@@ -1,35 +1,5 @@
 # REVIEW-66.md
 
-## Salt Plains National Wildlife Refuge (`ussaltplainsnationalwild`)
-
-**Story** (41 words): Salt Plains National Wildlife Refuge is located in northern Oklahoma along Great Salt Plains Lake. Established in March 1930, it contains 32,080 acres of protected land. The area is home to about 312 species of birds and 30 species of mammals.
-
-**Why it matters** (21 words): The refuge serves as a resting and breeding ground for migratory waterfowl and provides critical habitat for the endangered whooping crane.
-
-## Sam D. Hamilton Noxubee National Wildlife Refuge (`ussamdhamiltonnoxubeenat`)
-
-**Story** (43 words): Sam D. Hamilton Noxubee National Wildlife Refuge is a National Wildlife Refuge located in the U.S. state of Mississippi, in Noxubee, Oktibbeha, and Winston Counties. Established in 1940, the refuge covers 48,000 acres, with approximately 44,500 acres consisting of bottomland and upland forest.
-
-**Why it matters** (31 words): The refuge serves as a resting and feeding area for migratory birds and as an example of proper land stewardship, providing a safe haven for migratory bird species and other animals.
-
-## San Bernardino National Forest (`ussanbernardinonationalf`)
-
-**Story** (36 words): San Bernardino National Forest is a United States national forest in Southern California. It encompasses 823,816 acres and includes seven wilderness areas. The forest features residential communities, resorts, and the two tallest waterfalls in Southern California.
-
-**Why it matters** (21 words): The reserve was created for the protection of watersheds and water resources. It contains an estimated 87,400 acres of old growth.
-
-## San Juan National Forest (`ussanjuannationalforest`)
-
-**Story** (41 words): The San Juan National Forest covers over 1,878,846 acres in western Colorado. Theodore Roosevelt created the forest by proclamation on June 3, 1905. It contains two alpine wilderness areas, the Weminuche and South San Juan, as well as the Piedra Area.
-
-**Why it matters** (36 words): The forest contains four officially designated wilderness areas that are part of the National Wilderness Preservation System. It also borders the Uncompahgre National Forest to the north and the Rio Grande National Forest to the east.
-
-## San Luis National Wildlife Refuge (`ussanluisnationalwildlif`)
-
-**Story** (53 words): The San Luis National Wildlife Refuge is located in the San Joaquin Valley of Central California. It is one of the remnants of wintering grounds for migratory waterfowl on the Pacific Flyway, featuring tree-lined channels, oxbows, wetlands, and native grasslands. Thousands of mallard, pintail, green-winged teal, and ring-necked ducks flock into the refuge.
-
-**Why it matters** (40 words): The refuge holds a herd of reintroduced endangered tule elk, which is the smallest subspecies of all American elks. It also contains the most extensive network of native grasslands, shrubs, and vernal pools that still remain within the Central Valley.
-
 ## Santa Monica Mountains National Recreation Area (`ussantamonicamountainsna`)
 
 **Story** (33 words): The Santa Monica Mountains National Recreation Area is located primarily in Southern California's Santa Monica Mountains in California, USA. It is the largest urban national park in the world and contains 153,075 acres.
@@ -89,4 +59,34 @@
 **Story** (55 words): The Shiawassee National Wildlife Refuge is a National Wildlife Refuge in Saginaw County in the central portion of the lower peninsula of Michigan, established in 1953 to provide habitat for migratory waterfowl. It covers 9,870.35 acres and is known locally as the Shiawassee Flats. Over 265 species of birds have been documented on the refuge.
 
 **Why it matters** (34 words): It lies in the Saginaw Bay watershed, historically one of the largest and most productive wetland ecosystems in Michigan, and is designated as an Important Bird Area for its global significance to migratory waterfowl.
+
+## Silvio O. Conte National Fish And Wildlife Refuge (`ussilvioocontenationalfi`)
+
+**Story** (32 words): Silvio O. Conte National Fish And Wildlife Refuge is located in Connecticut, Massachusetts, New Hampshire, and Vermont, USA. It is home to animals like the moose, American black bear, and snowshoe hare.
+
+**Why it matters** (15 words): The refuge shelters many wild species such as the North American beaver and white-tailed deer.
+
+## Sleeping Bear Dunes National Lakeshore (`ussleepingbeardunesnatio`)
+
+**Story** (46 words): Sleeping Bear Dunes National Lakeshore is located in the northwestern Lower Peninsula of Michigan, within Benzie and Leelanau counties. The park preserves 71,199 acres along a 35-mile stretch of Lake Michigan's eastern coastline. It is known for its dune formations, forests, beaches, and ancient glacial phenomena.
+
+**Why it matters** (31 words): The landscape was formed approximately 10,000 to 14,000 years ago during the Wisconsin glaciation. A section of the park was named the Sleeping Bear Dunes Wilderness by the United States Congress.
+
+## Stillwater National Wildlife Refuge (`usstillwaternationalwild`)
+
+**Story** (37 words): Stillwater National Wildlife Refuge is a National Wildlife Refuge of the United States in Nevada. Established in 1949, it encompasses 79,570 acres in the Lahontan Valley. The area is well known for its rich and diverse wetlands.
+
+**Why it matters** (30 words): The Stillwater wetlands are designated a site of international importance because hundreds of thousands of shorebirds pass through during migration. More than 280 species have been sighted in the area.
+
+## Sunkhaze Meadows National Wildlife Refuge (`ussunkhazemeadowsnationa`)
+
+**Story** (29 words): Sunkhaze Meadows National Wildlife Refuge is located in Maine, USA, covering 11,435 acres. Established in 1988, it protects the second-largest peatland in Maine and is bisected by Sunkhaze Stream.
+
+**Why it matters** (30 words): The refuge protects a wetland complex that provides important habitat for many wildlife species, including plants, birds, mollusks, and invertebrates listed as endangered or threatened by the State of Maine.
+
+## Talladega National Forest (`ustalladeganationalfores`)
+
+**Story** (47 words): The Talladega National Forest is located in the U.S. state of Alabama and covers 392,567 acres at the southern edge of the Appalachian Mountains. Pine forest regrowth now hosts a diverse ecosystem, and the tiny Cheaha Wilderness preserves a portion of this natural wealth on Talladega Mountain.
+
+**Why it matters** (32 words): This forest is home to several threatened, endangered, and sensitive species including the seepage salamander, eastern spotted skunk, and the red-cockaded woodpecker. The critically endangered American Chestnut has also been found here.
 

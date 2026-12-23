@@ -1,35 +1,5 @@
 # REVIEW-68.md
 
-## Wenatchee National Forest (`uswenatcheenationalfores`)
-
-**Story** (36 words): Wenatchee National Forest extends about 137 miles along the eastern slopes of the Cascade Range of Washington, USA. It has an area of 1,735,394 acres. The national forest is located in Chelan, Kittitas and Yakima counties.
-
-**Why it matters** (33 words): The national forest includes six officially designated wilderness areas that are part of the National Wilderness Preservation System. It also contains Waptus Lake, which is the largest Alpine lake in the national forest.
-
-## Wheeler National Wildlife Refuge (`uswheelernationalwildlif`)
-
-**Story** (43 words): Wheeler National Wildlife Refuge is a 35,000-acre national wildlife refuge located along the Tennessee River near Decatur, Alabama. Established in 1938 by executive order of President Franklin D. Roosevelt, it was the first national wildlife refuge to be overlain on a multipurpose reservoir.
-
-**Why it matters** (36 words): The area was established to provide a habitat for wintering and migrating birds in the Eastern United States. It provides a home for Alabama's largest duck population and its only significant concentration of wintering Canada geese.
-
-## Whiskeytown-Shasta-Trinity National Recreation Area (`uswhiskeytownshastatrini`)
-
-**Story** (57 words): The Whiskeytown–Shasta–Trinity National Recreation Area is located in northern California and was authorized in 1965 by the United States Congress. It spans a total of 246,087 acres and is divided into the Shasta, Trinity, and Whiskeytown Units, which encompass large reservoirs and surrounding natural features. Plant communities include riparian areas, chaparral, grasslands, woodlands, and mixed evergreen forests.
-
-**Why it matters** (30 words): The recreation area offers wildlife viewing opportunities that include over sixty pairs of osprey, thirty pairs of nesting bald eagles, resident and migrating birds, and populations of deer and bears.
-
-## White River National Forest (`uswhiterivernationalfore`)
-
-**Story** (39 words): White River National Forest is a National Forest in northwest Colorado. It contains 2,285,970 acres and is named after the White River that passes through its northern section. It is the most visited National Forest in the United States.
-
-**Why it matters** (27 words): The forest provides significant habitat for deer, elk, mountain sheep, mountain goat, bear, mountain lion, bobcat, lynx, moose, raptors, waterfowl, trout and many other species of wildlife.
-
-## Wichita Mountains Wildlife Refuge (`uswichitamountainswildli`)
-
-**Story** (47 words): Wichita Mountains Wildlife Refuge is located in southwestern Oklahoma near Lawton. Measuring about 59,020 acres, it has protected unique wildlife habitats since 1901 and is the oldest managed wildlife facility in the United States Fish and Wildlife Service system. The refuge hosts a great diversity of species.
-
-**Why it matters** (23 words): The refuge was important in saving the American buffalo from extinction. It is also one of the remaining homes of the black-capped vireo.
-
 ## Willamette National Forest (`uswillamettenationalfore`)
 
 **Story** (55 words): The Willamette National Forest is located in the central portion of the Cascade Range of the U.S. state of Oregon. It comprises 1,678,031 acres and features seven major mountain peaks and old-growth forests. The forest is home to over 300 species of fish and wildlife, including the northern spotted owl, bald eagle, and black bear.
@@ -89,4 +59,34 @@
 **Story** (24 words): Escalante State Park is located in Utah, USA. Species found in the park include the Utah juniper, Pinyon pine, Mule deer, and Black-tailed jackrabbit.
 
 **Why it matters** (19 words): The park provides a habitat where species such as the rock squirrel eat the Utah juniper and Pinyon pine.
+
+## Fremont Indian State Park and Museum (`utfremontindian`)
+
+**Story** (41 words): Fremont Indian State Park and Museum is a state park located in Sevier County, Utah in the Clear Creek Canyon. The site was discovered during the construction of Interstate 70, and thousands of artifacts have been excavated from the ancient village.
+
+**Why it matters** (21 words): The park interprets archaeological remains of the Fremont culture. The Fremont Indians were agriculturalists who lived from about 400 to 1300.
+
+## Goblin Valley State Park (`utgoblinvalley`)
+
+**Story** (47 words): Goblin Valley State Park is a state park in Emery County, Utah in the United States. The park is known for its thousands of hoodoos, referred to locally as goblins. The distinct shapes of these rocks result from an erosion-resistant layer of rock atop relatively softer sandstone.
+
+**Why it matters** (35 words): Goblin Valley State Park and nearby Bryce Canyon National Park contain some of the largest occurrences of hoodoos in the world. The unique stone formations in Goblin Valley result from the weathering of Entrada sandstone.
+
+## Gunlock State Park (`utgunlock`)
+
+**Story** (46 words): Gunlock State Park is a state park of Utah, United States, adjoining the 266-acre Gunlock Reservoir that impounds the Santa Clara River. The park is located approximately 15 miles northwest of St George. The reservoir dam was constructed in 1970 for irrigation water and flood control.
+
+**Why it matters** (24 words): The park and reservoir are named after the nearby community of Gunlock. The town was named after William Gunlock Will Hamblin, its first settler.
+
+## Huntington State Park (`uthuntington`)
+
+**Story** (27 words): Huntington State Park is a state park of Utah, United States, featuring a warm-water reservoir completed in 1966. The park is located near the town of Huntington.
+
+**Why it matters** (17 words): The warm-water reservoir supports largemouth bass, bluegill, and many migratory birds, specifically waterfowl sighted in this area.
+
+## Hyrum State Park (`uthyrum`)
+
+**Story** (32 words): Hyrum State Park is a state park and reservoir in the northeastern part of Utah, United States. It consists of 265 acres surrounding a 450-acre reservoir and was named for Hyrum Smith.
+
+**Why it matters** (15 words): Fish in the reservoir include yellow perch, channel catfish, rainbow trout, largemouth bass, and bluegill.
 

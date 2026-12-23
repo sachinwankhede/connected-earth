@@ -1,25 +1,25 @@
 {
  "verdict": "ok",
  "problems": [],
- "reason": "The provided texts accurately reflect the information found in the source text regarding the park's location, size, natural areas, and history.",
+ "reason": "The provided texts accurately reflect the information found in the source document and are written in a tone appropriate for children.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Hawn State Park is a forest located in Missouri, USA. The nearly 5,000 acres include three state-designated natural areas: Pickle Creek, LaMotte Sandstone Barrens, and Botkins Pine Woods. The first 1500 acres were willed to the state in 1952 by Helen Coffer Hawn.",
- "matters": "The park includes three state-designated natural areas: Pickle Creek, LaMotte Sandstone Barrens, and Botkins Pine Woods. Orchid Valley is also considered part of the park.",
+ "story": "Hawn State Park is a public recreation area located in Missouri, USA, covering nearly 5,000 acres. The park's first 1500 acres were willed to the state in 1952 by Helen Coffer Hawn. It includes three state-designated natural areas: Pickle Creek, LaMotte Sandstone Barrens, and Botkins Pine Woods.",
+ "matters": "The nearly 5,000 acres of the state park include three state-designated natural areas: Pickle Creek, LaMotte Sandstone Barrens, and Botkins Pine Woods. Its trail system intersects the River aux Vases and its tributary Pickle Creek.",
  "id": "mohawn",
  "name": "Hawn State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 1674,
-  "candidatesTokenCount": 51,
-  "totalTokenCount": 1725,
+  "promptTokenCount": 1697,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 1743,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1674
+    "tokenCount": 1697
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-11T21:36:01+00:00"
+ "at": "2026-12-23T21:35:42+00:00"
 }

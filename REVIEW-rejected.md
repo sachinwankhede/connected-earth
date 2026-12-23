@@ -324,6 +324,18 @@ Story: Grand Gulf State Park is located in Missouri, USA. It is administered by 
 
 Why: It is part of the Missouri state parks system.
 
+## Harry S Truman State Park (`moharrystruman`) - matters has 60 characters (the place check needs 80 to 520)
+
+Story: Harry S Truman State Park occupies 1,440 acres on a peninsula on Truman Lake in Missouri, USA. The public recreation area is near Warsaw and offers boating, fishing, swimming, hiking trails, and campgrounds.
+
+Why: Truman Lake is a 55,600-acre impoundment of the Osage River.
+
+## Lake of The Ozarks State Park (`molakeoftheozarks`) - story has 58 characters (the place check needs 120 to 620)
+
+Story: Lake of The Ozarks State Park is located in Missouri, USA.
+
+Why: In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+
 ## Saint Joe State Park (`mosaintjoe`) - story has 107 characters (the place check needs 120 to 620)
 
 Story: Saint Joe State Park is located in Missouri, USA. Species such as the Elk and White-tailed deer live there.
@@ -383,6 +395,12 @@ Why: The park's location contains recorded species occurrences in GBIF.
 Story: Beaver Lake State Park is a public recreation area in Logan County, North Dakota, occupying 273 acres of land on the western shore of Beaver Lake. It was dedicated in July 1932 to honor early settlers.
 
 Why: The park honors the early settlers who lived on the shores of Beaver Lake and features a stone monument memorializing work done by laborers in the 1930s.
+
+## Fort Abraham Lincoln State Park (`ndfortabrahamlinco`) - matters has 41 words (limit 40)
+
+Story: Fort Abraham Lincoln State Park is a North Dakota state park located 7 miles south of Mandan. The park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House. President Theodore Roosevelt signed the deed to the original fort's land over to the state in 1907.
+
+Why: The Mandan tribe established a village at the confluence of the Missouri and Heart Rivers in about 1575. The park also hosts the Five Nations Art Gallery, showcasing regional Native American art from the five federally recognized tribes in North Dakota.
 
 ## Fort Robinson State Park (`nefortrobinson`) - numbers not in the research text: 19
 
@@ -450,6 +468,12 @@ Story: Alfred E. Smith/Sunken Meadow State Park is located in New York, USA.
 
 Why: The park is associated with species occurrence records in the region.
 
+## Captree/Robert Moses State Park (`nycaptreerobertmos`) - story has 64 words (limit 60)
+
+Story: Captree State Park is a 340-acre state park located in the towns of Babylon and Islip in Suffolk County, New York, United States. The park is situated south of Captree Island on the easternmost end of Jones Beach Island, overlooking the Fire Island Inlet and Fire Island. It is home to the Captree Fleet, which is the largest public fishing fleet on Long Island.
+
+Why: The park primarily provides boating and fishing access to the Atlantic Ocean and Long Island's Great South Bay, where anglers typically target flounder, fluke, and sea bass.
+
 ## Moreau Lake State Park (`nymoreaulake`) - matters has 48 characters (the place check needs 80 to 520)
 
 Story: Moreau Lake State Park is a 6,250-acre state park located in Saratoga County, New York, United States. The state park is situated in the southwest part of the town of Moreau on US 9 off Interstate 87 and features over 20 mi of hiking trails.
@@ -515,6 +539,12 @@ Why: The northwestern tip of the island serves as a resting stop for birds along
 Story: Cocumcussoc is located in Rhode Island, USA. It is a park location.
 
 Why: It hosts species such as the Northern Cardinal, Song Sparrow, and Eastern gray squirrel.
+
+## East Bay Bikepath (`rieastbaybikepath`) - names not in the research text: Canada-US
+
+Story: The East Bay Bikepath is a 14.5-mile paved rail trail located in Rhode Island, USA. Originally opening in 1855 between Providence and Bristol as a railroad, it was later converted into a shared-use path constructed between 1987 and 1992.
+
+Why: The path is part of the East Coast Greenway, which is a 3,000-mile system of trails connecting the Canada-US border in Maine to Key West.
 
 ## Radnor Lake State Natural Area (`tnradnorlake`) - story has 63 words (limit 60)
 

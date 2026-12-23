@@ -1,35 +1,5 @@
 # REVIEW-52.md
 
-## Fisherman's (`rifishermans`)
-
-**Story** (45 words): Marconi, formerly called Fisherman's, is located in Marin County, California, United States, on the northeast shore of Tomales Bay. Inhabitants of an old Native American settlement shipped seafood from here via railroad before the Marconi Wireless Company established a transpacific wireless telegraph station in 1913.
-
-**Why it matters** (38 words): The site was taken over by the federal government, later became an addiction-recovery facility, and was taken over by the California State Parks system in the 1980s to be operated as the Marconi Conference Center State Historic Park.
-
-## John L. Curran Fishing Area (`rijohnlcurranfishi`)
-
-**Story** (27 words): John L. Curran Fishing Area is located in Rhode Island, USA. Species such as the Monarch butterfly, Song Sparrow, and American Robin are recorded near the location.
-
-**Why it matters** (19 words): The area supports various species occurrences including the Monarch butterfly, which eats plants like Common Milkweed and White Clover.
-
-## Misquamicut State Beach (`rimisquamicutstate`)
-
-**Story** (56 words): Misquamicut State Beach is a seaside public recreation area in the town of Westerly, Rhode Island. The state beach covers 51 acres and is 2 miles long, occupying a portion of a barrier island that separates Winnapaug Pond from the Atlantic Ocean. Following hurricane damage, condemnation proceedings culminated in the creation of the beach in 1959.
-
-**Why it matters** (22 words): It is one of the most popular beaches along the Rhode Island coast and is used extensively by people in the region.
-
-## Queens Forth Historic Site (`riqueensforth`)
-
-**Story** (22 words): Queens Forth Historic Site is located in Rhode Island, USA. Species found here include the Tufted Titmouse, Northern Cardinal, and Black-capped Chickadee.
-
-**Why it matters** (22 words): The site provides habitat where species such as the Tufted Titmouse and Northern Cardinal interact with plants like Asian Bittersweet and Sassafras.
-
-## Raymond (`riraymond`)
-
-**Story** (41 words): Raymond is located in Rhode Island, USA. Species recorded within about 1.5 km of the park location include the Black-capped Chickadee, Tufted Titmouse, Northern Cardinal, Common Eastern Bumble Bee, Eastern gray squirrel, Blue Jay, American Crow, White-breasted Nuthatch, Raccoon, and Coyote.
-
-**Why it matters** (35 words): The area supports various feeding interactions between local species, such as the Coyote preying on the Eastern gray squirrel, Raccoon, and American Crow, and birds like the Black-capped Chickadee eating plants such as Common Greenbrier.
-
 ## Sayles Finishing (`risaylesfinishing`)
 
 **Story** (26 words): Sayles Finishing is located in Rhode Island, USA. Species found in the park include the American Robin, Song Sparrow, Black-capped Chickadee, Canada goose, and Blue Jay.
@@ -89,4 +59,34 @@
 **Story** (52 words): Edisto Beach State Park is located on the coast of South Carolina, on Edisto Island. It was created in 1935 on land donated by the Edisto Company and developed by the Civilian Conservation Corps. The park features South Carolina's longest system of handicapped-accessible hiking and biking trails winding through a maritime forest.
 
 **Why it matters** (35 words): The park includes an exhibit teaching visitors about the ACE Basin estuarine reserve through interactive displays. Its trails also lead to important historical sites such as a Native American shell midden dated to 2000 BC.
+
+## Hamilton Branch State Park (`schamiltonbranch`)
+
+**Story** (41 words): Hamilton Branch State Park is located near the town of Plum Branch in McCormick County, South Carolina, USA. It sits on a 731-acre peninsula in Lake Strom Thurmond. The park became part of the South Carolina State Park Service in 1972.
+
+**Why it matters** (24 words): A short bike trail provides access to the Steven's Creek Bike Trail. The park is a popular spot for geocaching, fishing and bird watching.
+
+## Hickory Knob State Resort Park (`schickoryknobstate`)
+
+**Story** (40 words): Hickory Knob State Resort Park is a state park located on the shores of Lake Strom Thurmond near the town of McCormick in McCormick County, South Carolina. It is the only resort park in the South Carolina State Park system.
+
+**Why it matters** (25 words): The park features the Guillebeau House, which was listed on the National Register of Historic Places in 1973 and moved to the park about 1983.
+
+## Hunting Island State Park (`schuntingisland`)
+
+**Story** (56 words): Hunting Island State Park is a 5,000-acre secluded semitropical barrier island located in South Carolina, United States, and has been classified as a state park since 1935. It is known for its natural environment, a dense maritime forest, and a 19th-century lighthouse. The island is home to wildlife including loggerhead turtles, deer, alligators, raccoons, and herons.
+
+**Why it matters** (34 words): The island remains a preserve for abundant wildlife and is a part of the ACE Basin estuarine reserve area. Each summer, loggerhead turtle hatchlings emerge from the sand and walk out to the ocean.
+
+## Huntington Beach State Park (`schuntingtonbeach`)
+
+**Story** (55 words): Huntington Beach State Park is a 2500 acre coastal preserve and state park near Murrells Inlet in Georgetown County, South Carolina. It features a large sandy beach, a jetty, and numerous wild birds to watch over the seasons. The park also hosts Atalaya Castle, the winter home of Anna Hyatt Huntington and Archer M. Huntington.
+
+**Why it matters** (38 words): The park hosts many types of ducks and waders like roseate spoonbills in winter in both fresh and saltwater marshes. It provides habitat and viewing for various species of birds of the Southeast coast of the United States.
+
+## Jones Gap State Park (`scjonesgap`)
+
+**Story** (60 words): Jones Gap State Park is a South Carolina state park in northern Greenville County, near Marietta. The 3,964-acre park includes the headwaters of the Middle Saluda River. It is a forested wilderness that ranges in elevation from 1,000 to 3,000 feet and is home to more than 60 varieties of mammals, 600 kinds of wildflowers, and 160 types of songbird.
+
+**Why it matters** (32 words): The park is administered with Caesars Head State Park as part of the Mountain Bridge Wilderness. The Middle Saluda River, which runs through the park, is South Carolina's first state-designated scenic river.
 

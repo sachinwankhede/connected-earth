@@ -1,35 +1,5 @@
 # REVIEW-79.md
 
-## Tygart Lake State Park (`wvtygartlake`)
-
-**Story** (33 words): Tygart Lake State Park sits on 391 acres along the shores of Tygart Lake in Taylor County near Grafton, West Virginia, United States. Visitors can enjoy hiking trails, boating, fishing, swimming, and camping.
-
-**Why it matters** (19 words): The park provides a natural habitat for various recorded local species including white-tailed deer, sugar maple, and white oak.
-
-## Watoga State Park (`wvwatoga`)
-
-**Story** (39 words): Watoga State Park is the largest of West Virginia's state parks, covering slightly over 10,100 acres near Seebert in Pocahontas County. Its name comes from the Cherokee word for starry waters, and it first opened on July 1, 1937.
-
-**Why it matters** (27 words): The park is home to one of the darkest night skies of all of West Virginia State Parks and contains the 400-acre Fred E. Brooks Memorial Arboretum.
-
-## Bear River State Park (`wybearriver`)
-
-**Story** (43 words): Bear River State Park is a public recreation area straddling the Bear River on the east side of the city of Evanston, Wyoming. Established in 1991, the 324-acre state park offers wildlife viewing that includes a small herd of captive bison and elk.
-
-**Why it matters** (27 words): The state park is at the eastern terminus of the Bear River Greenway, a trail system developed by the city that connects the park with downtown Evanston.
-
-## Boysen State Park (`wyboysen`)
-
-**Story** (35 words): Boysen State Park covers more than 35,000 acres in Wyoming, USA, surrounding the Boysen Reservoir in Fremont County. Established in 1956, the public recreation area sits at the south end of the Owl Creek Mountains.
-
-**Why it matters** (23 words): The park surrounds the Boysen Reservoir, which is an impoundment of the north-flowing Wind River at the mouth of the Wind River Canyon.
-
-## Buffalo Bill State Park (`wybuffalobill`)
-
-**Story** (41 words): Buffalo Bill State Park surrounds a reservoir formed by the Buffalo Bill Dam in Park County, Wyoming. Established in 1957, the public recreation area occupies the Shoshone Canyon portion of the Shoshone River in the Absaroka Range of the Rocky Mountains.
-
-**Why it matters** (24 words): The park provides water for irrigation and downstream flood control, and its reservoir ecosystem supports various bird and plant species recorded in the area.
-
 ## Curt Gowdy State Park (`wycurtgowdy`)
 
 **Story** (36 words): Curt Gowdy State Park is a public recreation area covering 3,395 acres in Wyoming, United States, established in 1971. The terrain consists of rolling hills and sharp granite outcroppings in the foothills of the Laramie Mountains.
@@ -89,4 +59,34 @@
 **Story** (23 words): Keyhole Reservoir State Park is located in Wyoming, USA. It is home to wildlife species including the pronghorn, mule deer, and Canada goose.
 
 **Why it matters** (18 words): The park provides a natural habitat where animals such as the mallard feed on alfalfa and black medick.
+
+## Names Hill (`wynameshill`)
+
+**Story** (47 words): Names Hill is a bluff located on the bank of the Green River in the U.S. state of Wyoming. Travelers on the Oregon and California trails carved their names into the rock. The site was listed on the National Register of Historic Places on April 16, 1969.
+
+**Why it matters** (21 words): It is one of three notable recording areas along the emigrant trails in Wyoming along with Register Cliff and Independence Rock.
+
+## Sinks Canyon State Park (`wysinkscanyon`)
+
+**Story** (42 words): Sinks Canyon State Park is located in Wyoming, USA, in the Wind River Range. It features a river flowing into an underground limestone cavern called the Sinks and emerging at the Rise. Wildlife in the area includes mule deer and prairie rattlesnakes.
+
+**Why it matters** (38 words): Large portions of the canyon were purchased by the state to be set aside as a wildlife habitat and to protect the fishery. Above the canyon there are several lakes and other recreational areas offering access to trails.
+
+## South Pass City / Edness K Wilkins (`wysouthpasscityedn`)
+
+**Story** (30 words): South Pass City / Edness K Wilkins is located in Wyoming, USA. It is home to many species such as the pronghorn, mule deer, white-tailed deer, and the black-capped chickadee.
+
+**Why it matters** (23 words): The area supports various animals and plants like fringed-sage and fragrant sumac, which form part of local feeding links recorded in the region.
+
+## Trail End (`wytrailend`)
+
+**Story** (46 words): Trail End is a historic home located in Sheridan, Wyoming. Built from 1908 to 1913, the 13,748 square foot house is one of the few examples of Flemish Revival architecture in Wyoming. It was built and inhabited by Wyoming governor and U.S. Senator John B. Kendrick.
+
+**Why it matters** (25 words): The Sheridan County Historical Society purchased Trail End in 1969, saving it from threatened destruction and opening it to the public as a community museum.
+
+## Band-e Amir National Park (`xafghan`)
+
+**Story** (37 words): Band-e Amir National Park is located in the central Bamyan Province of Afghanistan. Established on 22 May 2009, it protects a chain of six intensely blue lakes created by natural travertine dams high in the Hindu Kush.
+
+**Why it matters** (24 words): The park provides a pristine landscape and habitat for over 170 bird species, including populations of Himalayan snowcocks within its designated Important Bird Area.
 

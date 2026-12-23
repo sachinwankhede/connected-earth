@@ -1,35 +1,5 @@
 # REVIEW-67.md
 
-## Silvio O. Conte National Fish And Wildlife Refuge (`ussilvioocontenationalfi`)
-
-**Story** (32 words): Silvio O. Conte National Fish And Wildlife Refuge is located in Connecticut, Massachusetts, New Hampshire, and Vermont, USA. It is home to animals like the moose, American black bear, and snowshoe hare.
-
-**Why it matters** (15 words): The refuge shelters many wild species such as the North American beaver and white-tailed deer.
-
-## Sleeping Bear Dunes National Lakeshore (`ussleepingbeardunesnatio`)
-
-**Story** (46 words): Sleeping Bear Dunes National Lakeshore is located in the northwestern Lower Peninsula of Michigan, within Benzie and Leelanau counties. The park preserves 71,199 acres along a 35-mile stretch of Lake Michigan's eastern coastline. It is known for its dune formations, forests, beaches, and ancient glacial phenomena.
-
-**Why it matters** (31 words): The landscape was formed approximately 10,000 to 14,000 years ago during the Wisconsin glaciation. A section of the park was named the Sleeping Bear Dunes Wilderness by the United States Congress.
-
-## Stillwater National Wildlife Refuge (`usstillwaternationalwild`)
-
-**Story** (37 words): Stillwater National Wildlife Refuge is a National Wildlife Refuge of the United States in Nevada. Established in 1949, it encompasses 79,570 acres in the Lahontan Valley. The area is well known for its rich and diverse wetlands.
-
-**Why it matters** (30 words): The Stillwater wetlands are designated a site of international importance because hundreds of thousands of shorebirds pass through during migration. More than 280 species have been sighted in the area.
-
-## Sunkhaze Meadows National Wildlife Refuge (`ussunkhazemeadowsnationa`)
-
-**Story** (29 words): Sunkhaze Meadows National Wildlife Refuge is located in Maine, USA, covering 11,435 acres. Established in 1988, it protects the second-largest peatland in Maine and is bisected by Sunkhaze Stream.
-
-**Why it matters** (30 words): The refuge protects a wetland complex that provides important habitat for many wildlife species, including plants, birds, mollusks, and invertebrates listed as endangered or threatened by the State of Maine.
-
-## Talladega National Forest (`ustalladeganationalfores`)
-
-**Story** (47 words): The Talladega National Forest is located in the U.S. state of Alabama and covers 392,567 acres at the southern edge of the Appalachian Mountains. Pine forest regrowth now hosts a diverse ecosystem, and the tiny Cheaha Wilderness preserves a portion of this natural wealth on Talladega Mountain.
-
-**Why it matters** (32 words): This forest is home to several threatened, endangered, and sensitive species including the seepage salamander, eastern spotted skunk, and the red-cockaded woodpecker. The critically endangered American Chestnut has also been found here.
-
 ## Tamarac National Wildlife Refuge (`ustamaracnationalwildlif`)
 
 **Story** (45 words): Tamarac National Wildlife Refuge is a National Wildlife Refuge of the United States. It lies in the glacial lake country of northwestern Minnesota in Becker County. Established in 1938, it covers 42,724 acres and features rolling forested hills, lakes, rivers, marshes, bogs, and shrub swamps.
@@ -89,4 +59,34 @@
 **Story** (48 words): Valentine National Wildlife Refuge is located in the U.S. state of Nebraska and includes 19,131 acres. Numerous lakes and ponds are located on the refuge, fed by underground seeps and springs. Coyote, blanding's turtle, prairie grouse, white-tailed and Mule deer are commonly found by visitors in this refuge.
 
 **Why it matters** (20 words): The refuge protects a portion of the largest remaining area of tall and mid grass prairie in the United States.
+
+## Wenatchee National Forest (`uswenatcheenationalfores`)
+
+**Story** (36 words): Wenatchee National Forest extends about 137 miles along the eastern slopes of the Cascade Range of Washington, USA. It has an area of 1,735,394 acres. The national forest is located in Chelan, Kittitas and Yakima counties.
+
+**Why it matters** (33 words): The national forest includes six officially designated wilderness areas that are part of the National Wilderness Preservation System. It also contains Waptus Lake, which is the largest Alpine lake in the national forest.
+
+## Wheeler National Wildlife Refuge (`uswheelernationalwildlif`)
+
+**Story** (43 words): Wheeler National Wildlife Refuge is a 35,000-acre national wildlife refuge located along the Tennessee River near Decatur, Alabama. Established in 1938 by executive order of President Franklin D. Roosevelt, it was the first national wildlife refuge to be overlain on a multipurpose reservoir.
+
+**Why it matters** (36 words): The area was established to provide a habitat for wintering and migrating birds in the Eastern United States. It provides a home for Alabama's largest duck population and its only significant concentration of wintering Canada geese.
+
+## Whiskeytown-Shasta-Trinity National Recreation Area (`uswhiskeytownshastatrini`)
+
+**Story** (57 words): The Whiskeytown–Shasta–Trinity National Recreation Area is located in northern California and was authorized in 1965 by the United States Congress. It spans a total of 246,087 acres and is divided into the Shasta, Trinity, and Whiskeytown Units, which encompass large reservoirs and surrounding natural features. Plant communities include riparian areas, chaparral, grasslands, woodlands, and mixed evergreen forests.
+
+**Why it matters** (30 words): The recreation area offers wildlife viewing opportunities that include over sixty pairs of osprey, thirty pairs of nesting bald eagles, resident and migrating birds, and populations of deer and bears.
+
+## White River National Forest (`uswhiterivernationalfore`)
+
+**Story** (39 words): White River National Forest is a National Forest in northwest Colorado. It contains 2,285,970 acres and is named after the White River that passes through its northern section. It is the most visited National Forest in the United States.
+
+**Why it matters** (27 words): The forest provides significant habitat for deer, elk, mountain sheep, mountain goat, bear, mountain lion, bobcat, lynx, moose, raptors, waterfowl, trout and many other species of wildlife.
+
+## Wichita Mountains Wildlife Refuge (`uswichitamountainswildli`)
+
+**Story** (47 words): Wichita Mountains Wildlife Refuge is located in southwestern Oklahoma near Lawton. Measuring about 59,020 acres, it has protected unique wildlife habitats since 1901 and is the oldest managed wildlife facility in the United States Fish and Wildlife Service system. The refuge hosts a great diversity of species.
+
+**Why it matters** (23 words): The refuge was important in saving the American buffalo from extinction. It is also one of the remaining homes of the black-capped vireo.
 

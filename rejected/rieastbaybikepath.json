@@ -1,0 +1,23 @@
+{
+ "story": "The East Bay Bikepath is a 14.5-mile paved rail trail located in Rhode Island, USA. Originally opening in 1855 between Providence and Bristol as a railroad, it was later converted into a shared-use path constructed between 1987 and 1992.",
+ "matters": "The path is part of the East Coast Greenway, which is a 3,000-mile system of trails connecting the Canada-US border in Maine to Key West.",
+ "article": "East Bay Bike Path",
+ "id": "rieastbaybikepath",
+ "name": "East Bay Bikepath",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 5074,
+  "candidatesTokenCount": 111,
+  "totalTokenCount": 5185,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5074
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T21:34:34+00:00",
+ "rejected": "names not in the research text: Canada-US"
+}

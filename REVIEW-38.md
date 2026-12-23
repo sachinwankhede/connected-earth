@@ -1,17 +1,5 @@
 # REVIEW-38.md
 
-## Missouri Headwaters State Park (`mtmissouriheadwate`)
-
-**Story** (45 words): Missouri Headwaters State Park is located in Montana, USA, at the site of the official start of the Missouri River. Occupying 535 acres, the state park includes the Three Forks of the Missouri National Historic Landmark where the Lewis and Clark Expedition camped in 1805.
-
-**Why it matters** (28 words): The site is significant as the location where the Lewis and Clark Expedition encamped and named the streams after the President and cabinet members, sparking long-standing geographical debate.
-
-## Pirogue Island State Park (`mtpirogueisland`)
-
-**Story** (35 words): Pirogue Island State Park is a public recreation area on an island in the Yellowstone River, two miles north of Miles City, Montana, USA. The 269-acre state park features 2.8 miles of designated hiking trails.
-
-**Why it matters** (15 words): Wildlife viewing, fishing for sauger, river floating, and Montana moss agate hunting are popular activities.
-
 ## Rosebud Battlefield State Park (`mtrosebudbattlefie`)
 
 **Story** (47 words): Rosebud Battlefield State Park is located in Big Horn County, Montana, preserving a large portion of the battlefield of the Battle of the Rosebud fought on June 17, 1876. The National Historic Landmark sits in a rural setting of rolling prairie and ridges where Rosebud Creek meanders.
@@ -89,4 +77,16 @@
 **Story** (34 words): Lake Waccamaw State Park is a North Carolina state park located in Columbus County, United States, near the town of Lake Waccamaw. It covers 2,398-acre along the shores of Lake Waccamaw, a Carolina bay.
 
 **Why it matters** (28 words): The U.S. Geological Survey has interpreted the Carolina Bays as relict thermokarst lakes that formed several thousands of years ago when the climate was colder, drier, and windier.
+
+## Lumber River State Park (`nclumberriver`)
+
+**Story** (50 words): Lumber River State Park is located in North Carolina's Coastal Plain. Established in 1989, it covers 13,659 acres along a 115-mile stretch of the Lumber River. The area provides a habitat for plants and animals such as the American alligator, white-tailed deer, American black bear, beavers, and northern river otters.
+
+**Why it matters** (34 words): The park is along the Lumber River, which is the only blackwater river in North Carolina to be designated as a National Wild and Scenic River by the United States Department of the Interior.
+
+## Medoc Mountain State Park (`ncmedocmountain`)
+
+**Story** (43 words): Medoc Mountain State Park is a 3,893-acre North Carolina state park in Halifax County. It includes the 325-foot peak Medoc Mountain, which is the core of what was once a mighty range of mountains formed by volcanic action about 350 million years ago.
+
+**Why it matters** (39 words): The park sits near the fall line where the hard rocks of the foothills give way to the softer rocks of the coastal plain, and its high ridge and creek slopes are the only local areas not extensively cultivated.
 

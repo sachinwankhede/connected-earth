@@ -1,35 +1,5 @@
 # REVIEW-53.md
 
-## Hamilton Branch State Park (`schamiltonbranch`)
-
-**Story** (41 words): Hamilton Branch State Park is located near the town of Plum Branch in McCormick County, South Carolina, USA. It sits on a 731-acre peninsula in Lake Strom Thurmond. The park became part of the South Carolina State Park Service in 1972.
-
-**Why it matters** (24 words): A short bike trail provides access to the Steven's Creek Bike Trail. The park is a popular spot for geocaching, fishing and bird watching.
-
-## Hickory Knob State Resort Park (`schickoryknobstate`)
-
-**Story** (40 words): Hickory Knob State Resort Park is a state park located on the shores of Lake Strom Thurmond near the town of McCormick in McCormick County, South Carolina. It is the only resort park in the South Carolina State Park system.
-
-**Why it matters** (25 words): The park features the Guillebeau House, which was listed on the National Register of Historic Places in 1973 and moved to the park about 1983.
-
-## Hunting Island State Park (`schuntingisland`)
-
-**Story** (56 words): Hunting Island State Park is a 5,000-acre secluded semitropical barrier island located in South Carolina, United States, and has been classified as a state park since 1935. It is known for its natural environment, a dense maritime forest, and a 19th-century lighthouse. The island is home to wildlife including loggerhead turtles, deer, alligators, raccoons, and herons.
-
-**Why it matters** (34 words): The island remains a preserve for abundant wildlife and is a part of the ACE Basin estuarine reserve area. Each summer, loggerhead turtle hatchlings emerge from the sand and walk out to the ocean.
-
-## Huntington Beach State Park (`schuntingtonbeach`)
-
-**Story** (55 words): Huntington Beach State Park is a 2500 acre coastal preserve and state park near Murrells Inlet in Georgetown County, South Carolina. It features a large sandy beach, a jetty, and numerous wild birds to watch over the seasons. The park also hosts Atalaya Castle, the winter home of Anna Hyatt Huntington and Archer M. Huntington.
-
-**Why it matters** (38 words): The park hosts many types of ducks and waders like roseate spoonbills in winter in both fresh and saltwater marshes. It provides habitat and viewing for various species of birds of the Southeast coast of the United States.
-
-## Jones Gap State Park (`scjonesgap`)
-
-**Story** (60 words): Jones Gap State Park is a South Carolina state park in northern Greenville County, near Marietta. The 3,964-acre park includes the headwaters of the Middle Saluda River. It is a forested wilderness that ranges in elevation from 1,000 to 3,000 feet and is home to more than 60 varieties of mammals, 600 kinds of wildflowers, and 160 types of songbird.
-
-**Why it matters** (32 words): The park is administered with Caesars Head State Park as part of the Mountain Bridge Wilderness. The Middle Saluda River, which runs through the park, is South Carolina's first state-designated scenic river.
-
 ## Kings Mountain State Park (`sckingsmountain`)
 
 **Story** (47 words): Kings Mountain State Park is a state park located in the Piedmont region of South Carolina in York County. This large hilly park includes the Living History Farm, which is representative of a typical early 19th-century Piedmont farm. The park also surrounds Lake York and Lake Crawford.
@@ -89,4 +59,34 @@
 **Story** (40 words): Woods Bay State Park is located near the town of Olanta in Florence County, South Carolina. The state park contains some of the last remaining large Carolina Bays, which are relict thermokarst lakes that formed several thousands of years ago.
 
 **Why it matters** (23 words): The park contains a boardwalk through a cypress-tupelo swamp. Activities available at the park include picnicking, fishing, hiking, bird watching, geocaching, and canoeing.
+
+## Custer State Park (`sdcuster`)
+
+**Story** (51 words): Custer State Park is a South Dakota State Park and wildlife reserve in the Black Hills of the United States. Located in Custer County, the park is South Dakota's first and largest state park, covering an area of over 71,000 acres of varied terrain including rolling prairie grasslands and rugged mountains.
+
+**Why it matters** (34 words): Thirty-six bison were bought in 1914 to begin a herd, creating one of the earliest public efforts to preserve the species. Those animals became the foundation for many modern bison herds across the USA.
+
+## Hartford Beach State Park (`sdhartfordbeach`)
+
+**Story** (45 words): Hartford Beach State Park is a South Dakota state park located on Big Stone Lake in Roberts County, South Dakota in the United States. Established in 1945, the state park was originally purchased in March of 1944 and described as being for a game refuge.
+
+**Why it matters** (25 words): Before the park was created, Big Stone Lake had been a popular recreational area where people could catch boats to other locations on the lake.
+
+## Serengeti (`serengeti`)
+
+**Story** (45 words): The Serengeti spans the Mara and Arusha Regions of Tanzania and extends to southwestern Kenya. Over 1.5 million wildebeest, along with zebras and gazelles, make the largest annual animal migration in the world across the region. Lions, hyenas, leopards and crocodiles live off those herds.
+
+**Why it matters** (24 words): The Serengeti National Park has the largest lion population in Africa, and the wider Serengeti is counted among the Seven Natural Wonders of Africa.
+
+## Great Smoky Mountains (`smokies`)
+
+**Story** (50 words): Great Smoky Mountains National Park is a national park of the United States in the southeast, with parts in North Carolina and Tennessee. The park encompasses 522,419 acres and is internationally recognized for its mountains, waterfalls, biodiversity, and forests. The park was chartered by the United States Congress in 1934.
+
+**Why it matters** (30 words): The park is internationally recognized for its mountains, waterfalls, biodiversity, and forests, and was designated as a UNESCO World Heritage Site in 1983 and an International Biosphere Reserve in 1988.
+
+## Urban St. Louis (`stlurban`)
+
+**Story** (58 words): Urban St. Louis is located in Missouri, USA, with coordinates 38.63, -90.25. It is home to Forest Park, a public park in western St. Louis covering 1,326 acres that opened in 1876. The park features meadows, trees, ponds, lakes, and freshwater streams, and has restored prairie and wetlands areas that attract a greater variety of birds and wildlife.
+
+**Why it matters** (32 words): The park's restored natural habitats reduce flooding and attract an increased variety of birds and wildlife. These habitats provide homes for many species, including urban coyotes, peregrine falcons, Cooper's hawks, and raccoons.
 

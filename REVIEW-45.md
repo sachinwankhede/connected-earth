@@ -1,23 +1,5 @@
 # REVIEW-45.md
 
-## Grand Canyon National Park (`npgrandcanyon`)
-
-**Story** (43 words): Grand Canyon National Park is located in northwestern Arizona, USA, and covers 4,926.08 square kilometers. The park's central feature is the Grand Canyon, a gorge of the Colorado River, and it is home to animals like the Kaibab squirrel and the California condor.
-
-**Why it matters** (19 words): The park was an early success of the conservation movement and is designated as a UNESCO World Heritage Site.
-
-## Great Basin National Park (`npgreatbasin`)
-
-**Story** (43 words): Great Basin National Park is located in White Pine County in east-central Nevada, near the Utah border, protecting 77,180 acres. Established 40 years ago in 1986, the park is notable for its groves of ancient bristlecone pines, Lehman Caves, and Wheeler Peak Glacier.
-
-**Why it matters** (23 words): The park and the adjacent Highland Ridge Wilderness provide contiguous wildlife habitat and protection to 227.8 square miles of eastern Nevada's basin lands.
-
-## Mesa Verde National Park (`npmesaverde`)
-
-**Story** (43 words): Mesa Verde National Park occupies 52,485 acres in Montezuma County, Colorado, near the Four Corners region of the American Southwest. Established in 1906, it is the largest archaeological preserve in the United States and protects more than 5,000 sites, including 600 cliff dwellings.
-
-**Why it matters** (32 words): The national park protects some of the best-preserved Ancestral Puebloan ancestral sites in the United States. It includes structures such as Cliff Palace, one of the largest cliff dwellings in North America.
-
 ## Rocky Mountain National Park (`nprockymountain`)
 
 **Story** (44 words): Rocky Mountain National Park is located in north-central Colorado, within the Front Range of the Rocky Mountains. Established on January 26, 1915, the park encompasses 265,461 acres of federal land. It features mountains, alpine lakes, and wildlife ranging from wooded forests to mountain tundra.
@@ -56,9 +38,9 @@
 
 ## Big Bend of the Colorado State Recreation Area (`nvbigbendofthecolo`)
 
-**Story** (58 words): Big Bend of the Colorado State Recreation Area is a 2,100-acre public recreation area located in Laughlin, an unincorporated township in Clark County, Nevada. Established in 1991, the park sits on the west bank of the Colorado River and features two miles of shoreline and riparian areas, with the majority of its land consisting of canyons and washes.
+**Story** (40 words): Big Bend of the Colorado State Recreation Area is a 2,100-acre public recreation area on the west bank of the Colorado River in Nevada. It opened to the public in 1996 and has two miles of shoreline and riparian areas.
 
-**Why it matters** (25 words): The public recreation area provides habitat along the Lower Colorado River Valley, supporting two miles of shoreline and riparian areas alongside its canyons and washes.
+**Why it matters** (17 words): The majority of its 2,100 acres consists of canyons and washes in the Lower Colorado River Valley.
 
 ## Cathedral Gorge State Park (`nvcathedralgorge`)
 
@@ -89,4 +71,22 @@
 **Story** (33 words): Spring Valley State Park is a public recreation area in eastern Nevada near the border with the state of Utah. Designated a state park in 1969, it adjoins the 65-acre Eagle Valley Reservoir.
 
 **Why it matters** (22 words): The Eagle Valley Reservoir was created for agricultural usage after the Eagle Valley Dam was built on Meadow Valley Wash in 1965.
+
+## Walker Lake State Recreation Area (`nvwalkerlake`)
+
+**Story** (58 words): Walker Lake State Recreation Area was a recreation area of Nevada, United States, located on the south west shore of Walker Lake. The area was previously protected as a Nevada State Park featuring a boat launch and picnic tables. Currently, the Bureau of Land Management manages three campgrounds along the western shore as the Walker Lake Recreation Area.
+
+**Why it matters** (21 words): It is situated within the Great Basin, and located north of the town of Hawthorne, on U.S. Route 95 in Nevada.
+
+## Washoe Lake State Park (`nvwashoelake`)
+
+**Story** (42 words): Washoe Lake State Park occupies over 3,700 acres on the southeast shore of Washoe Lake in Washoe County, Nevada. Opened in 1977, the state park preserves the scenic beauty of the area. Commonly seen wildlife include mule deer, hawk, coyotes, and eagles.
+
+**Why it matters** (26 words): Its protected status ensures that the park will remain in its natural state for years to come despite the encroaching cities of Reno and Carson City.
+
+## Whitewater Park At Rock (`nvwhitewaterparkat`)
+
+**Story** (26 words): Whitewater Park At Rock is located in Nevada, USA. Animals such as the bobcat and coyote live there, alongside mule deer, Canada geese, and house sparrows.
+
+**Why it matters** (21 words): The park provides a habitat for various species, including the mule deer, which is preyed upon by both bobcats and coyotes.
 

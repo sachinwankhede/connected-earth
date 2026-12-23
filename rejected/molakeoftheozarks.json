@@ -1,0 +1,23 @@
+{
+ "story": "Lake of The Ozarks State Park is located in Missouri, USA.",
+ "matters": "In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.",
+ "article": "List of Missouri state parks",
+ "id": "molakeoftheozarks",
+ "name": "Lake of The Ozarks State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1901,
+  "candidatesTokenCount": 62,
+  "totalTokenCount": 1963,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1901
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T21:28:37+00:00",
+ "rejected": "story has 58 characters (the place check needs 120 to 620)"
+}

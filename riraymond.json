@@ -1,14 +1,15 @@
 {
- "story": "Raymond is located in Rhode Island, USA. Species recorded within about 1.5 km of the park location include the Black-capped Chickadee, Tufted Titmouse, Northern Cardinal, Common Eastern Bumble Bee, Eastern gray squirrel, Blue Jay, American Crow, White-breasted Nuthatch, Raccoon, and Coyote.",
- "matters": "The area supports various feeding interactions between local species, such as the Coyote preying on the Eastern gray squirrel, Raccoon, and American Crow, and birds like the Black-capped Chickadee eating plants such as Common Greenbrier.",
+ "story": "Raymond is located in Rhode Island, USA. Species such as the Common Greenbrier, Stag's-horn Sumach, Asian Bittersweet, Red maple, Black-capped Chickadee, Tufted Titmouse, Northern Cardinal, Common Eastern Bumble Bee, Eastern gray squirrel, Blue Jay, American Crow, White-breasted Nuthatch, Raccoon, and Coyote are recorded near the park location.",
+ "matters": "It supports various species that interact through feeding links, such as the Black-capped Chickadee, Tufted Titmouse, and Northern Cardinal eating Common Greenbrier and Asian Bittersweet.",
+ "article": "Raymond",
  "id": "riraymond",
  "name": "Raymond",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 5419,
-  "candidatesTokenCount": 130,
-  "totalTokenCount": 5549,
+  "candidatesTokenCount": 131,
+  "totalTokenCount": 5550,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -17,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-12T18:25:59+00:00"
+ "at": "2026-12-23T21:35:09+00:00"
 }

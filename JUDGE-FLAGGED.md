@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1183 passed, 117 flagged. Read only these; the judge flags or passes and never edits.
+1184 passed, 111 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -452,55 +452,35 @@ Story: Scenic State Park is a Minnesota state park near Bigfork in Itasca County
 
 Why: The park surrounds Sandwick Lake and Coon Lake, and also includes portions of Lake of the Isles, Tell Lake, Cedar Lake, and Pine Lake.
 
-## Lake Wappappello State Park (`molakewappappello`)
+## Edward "ted" and Pat Jones-confluence Point State Park (`moedwardtedandp`)
 
-Problems: near-duplicate of the draft for molewisandclark
+Problems: near-duplicate of the draft for mosaintfrancois
 
-Judge: The texts accurately reflect the information provided in the source text regarding the location and administration of the park. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The texts accurately reflect the information provided in the source text regarding the park's administration and the scope of the Missouri state park system. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Lake Wappappello State Park is located in Missouri, USA. It is part of the state parks and state historic sites in Missouri.
+Story: Edward "ted" and Pat Jones-confluence Point State Park is located in Missouri, USA. It is part of the state parks and state historic sites in Missouri administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
-Why: In the U.S. state of Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
-
-## Lewis and Clark State Park (`molewisandclark`)
-
-Problems: near-duplicate of the draft for molakewappappello
-
-Judge: The texts accurately reflect the location and administrative context provided in the source material. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Lewis and Clark State Park is a forest located in Missouri, USA.
-
-Why: In the U.S. state of Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+Why: The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry, which together total more than 160,000 acres.
 
 ## Saint Francois State Park (`mosaintfrancois`)
 
-Problems: near-duplicate of the draft for molakewappappello
+Problems: near-duplicate of the draft for mobabler
 
-Judge: The provided texts accurately reflect the location and administrative information found in the source material. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The texts are accurate based on the provided source material and are written in a tone appropriate for children. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Saint Francois State Park is located in Missouri, USA. It is part of the Missouri state parks system in the U.S. state of Missouri.
+Story: Saint Francois State Park is located in Missouri, USA. In the state of Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
-Why: It is administered by the Division of State Parks of the Missouri Department of Natural Resources.
+Why: As of 2026 the division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry, which together total more than 160,000 acres.
 
-## Missouri Headwaters State Park (`mtmissouriheadwate`)
+## Legion Lake State Park (`mslegionlake`)
 
-Problems: The text states the park occupies 535 acres, while the source text specifies the park size is 532 acres.
+Problems: Legion Lake State Park
 
-Judge: The acreage provided in the text contradicts the specific measurement given in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The source text refers to the location as Legion State Park, but the story incorrectly names it Legion Lake State Park. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Missouri Headwaters State Park is located in Montana, USA, at the site of the official start of the Missouri River. Occupying 535 acres, the state park includes the Three Forks of the Missouri National Historic Landmark where the Lewis and Clark Expedition camped in 1805.
+Story: Legion State Park is located in Mississippi, USA. Developed by the Civilian Conservation Corps in the 1930s, it opened to the public in July 1937 and features the oldest structure within a Mississippi state park.
 
-Why: The site is significant as the location where the Lewis and Clark Expedition encamped and named the streams after the President and cabinet members, sparking long-standing geographical debate.
-
-## Fort Abraham Lincoln State Park (`ndfortabrahamlinco`)
-
-Problems: President Theodore Roosevelt signed the deed to the original fort's land over to the state as Fort Abraham Lincoln State Park in 1907.
-
-Judge: The source text states the fort was abandoned in 1891 and disassembled by 1892, meaning the 'original fort' did not exist in 1907 when the land was transferred. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Fort Abraham Lincoln State Park is a North Dakota state park located 7 miles south of Mandan, United States. The park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House.
-
-Why: President Theodore Roosevelt signed the deed to the original fort's land over to the state as Fort Abraham Lincoln State Park in 1907.
+Why: The park is adjacent to Tombigbee National Forest and is managed by the Mississippi Department of Wildlife, Fisheries and Parks.
 
 ## Manchester-Portsmouth RR Bed (`nhmanchesterportsm`)
 
@@ -514,33 +494,23 @@ Why: It matters because it hosts recorded species interactions, such as the Comm
 
 ## Buck Mountain (`njbuckmountain`)
 
-Problems: The text claims Buck Mountain is in New Jersey, but the provided Wikipedia source lists many locations for Buck Mountain and none of them are in New Jersey.
+Problems: The source text does not confirm that Buck Mountain is in New Jersey, USA; the Wikipedia entry lists many locations for Buck Mountain, none of which are in New Jersey.
 
-Judge: The location of the place is not supported by the provided source text, which lists several Buck Mountains but none in New Jersey. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The location claim is not supported by the provided source text, which lists various Buck Mountains across the US but excludes New Jersey. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
 Story: Buck Mountain is located in New Jersey, USA. It is home to species such as the Northern Cardinal, Tufted Titmouse, Baltimore Oriole, Groundhog, and Yellow ratsnake.
 
-Why: The area supports various interacting species, including the Yellow ratsnake which preys on the Northern Cardinal.
+Why: The park hosts recorded interactions between species, such as the Northern Cardinal eating Tulip-tree and the Yellow ratsnake preying on the Northern Cardinal.
 
 ## Great Basin National Park (`npgreatbasin`)
 
-Problems: Established 40 years ago in 1986
+Problems: The text claims the park was established in 1986, which is 40 years ago, but the current year is 2026, making it 40 years ago, however, the text says 'Established 40 years ago in 1986' which is redundant and potentially confusing.
 
-Judge: The text claims the park was established 40 years ago, but 1986 to 2026 is 40 years, however, the source text retrieved in 2026 states it was established in 1986, making the math correct but the phrasing '40 years ago' is a relative time claim that will quickly become inaccurate and is not a fixed fact. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The text contains a redundant and potentially confusing statement regarding the establishment date and the duration of time passed. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Great Basin National Park is located in White Pine County in east-central Nevada, near the Utah border, protecting 77,180 acres. Established 40 years ago in 1986, the park is notable for its groves of ancient bristlecone pines, Lehman Caves, and Wheeler Peak Glacier.
+Story: Great Basin National Park is a national park located in east-central Nevada, near the Utah border. Established 40 years ago in 1986, the park protects 77,180 acres. It is notable for its groves of ancient bristlecone pines, Lehman Caves, and Wheeler Peak Glacier.
 
-Why: The park and the adjacent Highland Ridge Wilderness provide contiguous wildlife habitat and protection to 227.8 square miles of eastern Nevada's basin lands.
-
-## Big Bend of the Colorado State Recreation Area (`nvbigbendofthecolo`)
-
-Problems: Established in 1991
-
-Judge: The source text states the land was transferred in 1991, but the park did not open to the public until 1996, making the claim of establishment in 1991 potentially misleading regarding the park's operational history. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Big Bend of the Colorado State Recreation Area is a 2,100-acre public recreation area located in Laughlin, an unincorporated township in Clark County, Nevada. Established in 1991, the park sits on the west bank of the Colorado River and features two miles of shoreline and riparian areas, with the majority of its land consisting of canyons and washes.
-
-Why: The public recreation area provides habitat along the Lower Colorado River Valley, supporting two miles of shoreline and riparian areas alongside its canyons and washes.
+Why: The park lies adjacent to the Highland Ridge Wilderness, and together these two protected areas provide contiguous wildlife habitat and protection to 227.8 square miles of eastern Nevada's basin lands.
 
 ## Whitewater Park At Rock (`nvwhitewaterparkat`)
 
@@ -552,35 +522,15 @@ Story: Whitewater Park At Rock is located in Nevada, USA. Animals such as the bo
 
 Why: The park provides a habitat for various species, including the mule deer, which is preyed upon by both bobcats and coyotes.
 
-## Harriman State Park (`nyharriman`)
-
-Problems: The text claims the park is the state's second largest state park, but the source text does not provide this information.
-
-Judge: The claim about the park's size ranking is not supported by the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Harriman State Park is a 48,556-acre state park in the U.S. state of New York, located in Rockland and Orange counties 30 miles north of New York City. It is the state's second largest state park and features 31 lakes, multiple streams, a public camping area, and great vistas.
-
-Why: The park lies within the Northeastern coastal forests ecoregion and its over 200 miles of trails are a haven for hikers.
-
 ## Robert Moses State Park (`nyrobertmoses`)
 
 Problems: Established in 1908, it is the oldest state park on Long Island
 
-Judge: The source text states the park was established as Fire Island State Park in 1908, but it does not support the claim that it is the oldest state park on Long Island. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The source text states the park was established in 1908 as Fire Island State Park, but it does not confirm that it is the oldest state park on Long Island. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Robert Moses State Park is a state park in southern Suffolk County, New York, covering 875 acres on the western end of Fire Island. Established in 1908, it is the oldest state park on Long Island and is known for its five miles of beaches on the Atlantic Ocean.
+Story: Robert Moses State Park is a state park in southern Suffolk County, New York, on the western end of Fire Island. Established in 1908, it is the oldest state park on Long Island and is known for its five-mile stretch of beaches.
 
-Why: The park facilitates access to the Fire Island National Seashore immediately to the east and is set among native trees and beach vegetation where animals like the white-tailed deer live.
-
-## Arrowhead State Park (`okarrowhead`)
-
-Problems: The text refers to it as 'Arrowhead State Park' while the source states it is 'now known as the Arrowhead Area at Lake Eufaula State Park'.
-
-Judge: The text uses an outdated name for the park, which is confusing and technically inaccurate according to the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Arrowhead State Park is an Oklahoma state park area located in northern Pittsburg County on a peninsula of Eufaula Lake. The park covers 2,200 acres and offers tent sites, RV sites, and equestrian trails.
-
-Why: The park is located on Eufaula Lake, which is one of the largest man-made lakes in the southwest.
+Why: The park facilitates access to the Fire Island National Seashore immediately to the east and is set among native trees and beach vegetation.
 
 ## State Park & Rec Dept 1 (`orstateparkrecdept`)
 
@@ -594,23 +544,13 @@ Why: It shelters various recorded species including the American Robin, which ea
 
 ## Fisherman's (`rifishermans`)
 
-Problems: The location of Fisherman's is described as Marin County, California, while the source text identifies it as Rhode Island.
+Problems: The STORY and WHY IT MATTERS describe a location in California, while the SOURCE TEXT identifies the place as being in Rhode Island.
 
-Judge: The provided texts describe a location in California, but the source text explicitly defines the place as being in Rhode Island. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The texts provide information about a completely different geographical location than the one specified in the source file. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Marconi, formerly called Fisherman's, is located in Marin County, California, United States, on the northeast shore of Tomales Bay. Inhabitants of an old Native American settlement shipped seafood from here via railroad before the Marconi Wireless Company established a transpacific wireless telegraph station in 1913.
+Story: Marconi, formerly called Fisherman's, is an unincorporated community in Marin County, California, United States, located on the northeast shore of Tomales Bay. Inhabitants of an old Native American settlement called Fisherman's once shipped seafood from here via railroad.
 
-Why: The site was taken over by the federal government, later became an addiction-recovery facility, and was taken over by the California State Parks system in the 1980s to be operated as the Marconi Conference Center State Historic Park.
-
-## Raymond (`riraymond`)
-
-Problems: The text claims the Coyote preys on the Raccoon and American Crow, but the source data only lists these as 'eats' or 'preysOn' interactions, which may be misleading or overly graphic for a children's atlas.
-
-Judge: The description of predator-prey relationships is overly graphic for a children's nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Raymond is located in Rhode Island, USA. Species recorded within about 1.5 km of the park location include the Black-capped Chickadee, Tufted Titmouse, Northern Cardinal, Common Eastern Bumble Bee, Eastern gray squirrel, Blue Jay, American Crow, White-breasted Nuthatch, Raccoon, and Coyote.
-
-Why: The area supports various feeding interactions between local species, such as the Coyote preying on the Eastern gray squirrel, Raccoon, and American Crow, and birds like the Black-capped Chickadee eating plants such as Common Greenbrier.
+Why: The site was bought by the Marconi Wireless Company in 1913 to establish a transpacific wireless telegraph station before later being taken over by the federal government and the California State Parks system.
 
 ## Cumberland Trail (`tncumberlandtrail`)
 

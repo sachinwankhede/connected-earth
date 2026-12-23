@@ -1,35 +1,5 @@
 # REVIEW-72.md
 
-## Hazen's Notch State Park (`vthazensnotch`)
-
-**Story** (37 words): Hazen's Notch State Park is a 307-acre state park located in the town of Westfield, Vermont, United States. It features the height of land of Hazen's Notch, a mountain pass in the northern Green Mountains of Vermont.
-
-**Why it matters** (30 words): The park includes the 273-acre Hazen's Notch Natural Area, which features cliffs of serpentine rock that support rare alpine and serpentine-adapted plant species, and where peregrine falcons have nested historically.
-
-## Jamaica State Park (`vtjamaica`)
-
-**Story** (45 words): Jamaica State Park is a 772-acre state park located on the shore of the West River in Vermont, United States. It features a nature center, the 211-acre Hamilton Falls Natural Area, and a section of the West River Trail leading up to Ball Mountain Dam.
-
-**Why it matters** (28 words): The park includes the 211-acre Hamilton Falls Natural Area where Cobb Brook has several waterfalls, including Hamilton Falls which drops 40 to 50 feet into a large pool.
-
-## Lowell Lake State Park (`vtlowelllake`)
-
-**Story** (53 words): Lowell Lake State Park is a day use state park on 102-acre Lowell Lake in Londonderry, Vermont, United States. Activities include non-motorized boating, shoreline fishing, and picnic facilities. The Lowell Lake Trail is a loop approximately 3.5 miles in length, which encircles the lake and features a Revolutionary War-era cemetery along the way.
-
-**Why it matters** (23 words): The park provides a natural habitat and ecosystem where species such as the North American beaver, moose, coyote, and eastern white pine interact.
-
-## Molly's Falls Pond State Park (`vtmollysfallspond`)
-
-**Story** (37 words): Molly's Falls Pond State Park is a state park in Cabot and Marshfield, Vermont. It covers 1,064 acres and surrounds Molly's Falls Pond, a reservoir also known as Marshfield Reservoir that was created in the late 1920s.
-
-**Why it matters** (25 words): The property was bought from the Vermont Land Trust with funds from the federal Forest Legacy Program to allow the State to acquire the land.
-
-## Mt. Philo State Park (`vtmtphilo`)
-
-**Story** (31 words): Mount Philo State Park is a state park located in Charlotte, Vermont. The 237-acre park protects the area around Mount Philo and was established in 1924 as Vermont's first state park.
-
-**Why it matters** (18 words): From September to November, Mount Philo is an excellent viewpoint for migrating raptors, including falcons, accipiters, and buteos.
-
 ## Niquette Bay State Park (`vtniquettebay`)
 
 **Story** (36 words): Niquette Bay State Park is a 584 acres state park in Colchester, Vermont, on the shore of Lake Champlain. It features a swimming beach and hiking trails through the forested area leading down to the beach.
@@ -89,4 +59,34 @@
 **Story** (36 words): Fields Spring State Park is a public recreation area in southeastern Washington. It covers 828 acres and offers routes to the top of Puffer Butte with scenic views of the Wallowa Mountains and surrounding river basins.
 
 **Why it matters** (28 words): The park provides routes to the top of Puffer Butte, offering scenic views of the Wallowa Mountains as well as the Grande Ronde River and Snake River basins.
+
+## Fort Flagler State Park (`wafortflagler`)
+
+**Story** (49 words): Fort Flagler State Park occupies 1,451 acres at the northern end of Marrowstone Island in Washington. Established in 1897 as a Coast Artillery fort, it once guarded Admiralty Inlet alongside Fort Worden and Fort Casey. Today, the public recreation area features hiking and biking trails, campsites, and historical buildings.
+
+**Why it matters** (29 words): The fort was part of a military strategy where three fortresses created a triangle of fire with huge guns to guard Admiralty Inlet, the nautical entrance to Puget Sound.
+
+## Lake Easton State Park (`walakeeaston`)
+
+**Story** (32 words): Lake Easton State Park is a 697-acre Washington public recreation area in Kittitas County. The state park sits in the eastern foothills of the Cascade Range and has shoreline on Lake Easton.
+
+**Why it matters** (22 words): The park provides habitat for wildlife viewing, featuring species such as the American black bear, Snowshoe hare, and various birds and plants.
+
+## Leadbetter Point State Park (`waleadbetterpoint`)
+
+**Story** (36 words): Leadbetter Point State Park is a nature preserve and public recreation area located sixteen miles north of Long Beach, Washington. It is bounded by the Pacific Ocean to the west and Willapa Bay to the east.
+
+**Why it matters** (20 words): The state park shares a border with the Willapa National Wildlife Refuge. Hines Marsh holds wintering grounds for trumpeter swans.
+
+## Miller Peninsula (`wamillerpeninsula`)
+
+**Story** (29 words): Miller Peninsula State Park is located on the north side of the Miller Peninsula in Washington, USA. The park contains 2,884 acres of public land that is mostly undeveloped.
+
+**Why it matters** (17 words): The park is home to species such as the bald eagle, which preys on the glaucous-winged gull.
+
+## Mount Pilchuck State Park (`wamountpilchuck`)
+
+**Story** (39 words): Mount Pilchuck State Park is located in Washington, USA, covering 1,903 acres of alpine scenery on the western edges of the Cascade Mountains. It features Mount Pilchuck itself, an old fire lookout on the summit, and a three-mile trail.
+
+**Why it matters** (25 words): The surrounding area includes the Mount Baker-Snoqualmie National Forest and provides a home for wildlife such as the American black bear and the American pika.
 

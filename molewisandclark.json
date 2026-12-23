@@ -1,21 +1,22 @@
 {
+ "story": "Lewis and Clark State Park is located in Missouri, USA. It is part of the state parks and state historic sites in Missouri.",
+ "matters": "The parks system in Missouri is administered by the Division of State Parks of the Missouri Department of Natural Resources.",
+ "article": "Lewis and Clark State Park",
  "id": "molewisandclark",
  "name": "Lewis and Clark State Park",
- "story": "Lewis and Clark State Park is a forest located in Missouri, USA.",
- "matters": "In the U.S. state of Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 1699,
-  "candidatesTokenCount": 56,
-  "totalTokenCount": 1755,
+  "promptTokenCount": 1737,
+  "candidatesTokenCount": 57,
+  "totalTokenCount": 1794,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1699
+    "tokenCount": 1737
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-13T11:33:02+00:00"
+ "at": "2026-12-23T21:29:11+00:00"
 }

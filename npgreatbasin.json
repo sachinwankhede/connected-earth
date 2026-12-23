@@ -1,14 +1,15 @@
 {
- "story": "Great Basin National Park is located in White Pine County in east-central Nevada, near the Utah border, protecting 77,180 acres. Established 40 years ago in 1986, the park is notable for its groves of ancient bristlecone pines, Lehman Caves, and Wheeler Peak Glacier.",
- "matters": "The park and the adjacent Highland Ridge Wilderness provide contiguous wildlife habitat and protection to 227.8 square miles of eastern Nevada's basin lands.",
+ "story": "Great Basin National Park is a national park located in east-central Nevada, near the Utah border. Established 40 years ago in 1986, the park protects 77,180 acres. It is notable for its groves of ancient bristlecone pines, Lehman Caves, and Wheeler Peak Glacier.",
+ "matters": "The park lies adjacent to the Highland Ridge Wilderness, and together these two protected areas provide contiguous wildlife habitat and protection to 227.8 square miles of eastern Nevada's basin lands.",
+ "article": "Great Basin National Park",
  "id": "npgreatbasin",
  "name": "Great Basin National Park",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 7792,
-  "candidatesTokenCount": 113,
-  "totalTokenCount": 7905,
+  "candidatesTokenCount": 121,
+  "totalTokenCount": 7913,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -17,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-22T02:27:15+00:00"
+ "at": "2026-12-23T21:31:13+00:00"
 }

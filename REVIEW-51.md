@@ -1,29 +1,5 @@
 # REVIEW-51.md
 
-## Nockamixon State Park (`panockamixon`)
-
-**Story** (30 words): Nockamixon State Park covers 5,286 acres in northern Bucks County, Pennsylvania. Opened in December 1973, its centerpiece is Lake Nockamixon, an artificial reservoir formed by a dam on Tohickon Creek.
-
-**Why it matters** (20 words): The park's name means place of soft soil in the Lenape language and it contains several historic Native American sites.
-
-## Ohiopyle State Park (`paohiopyle`)
-
-**Story** (52 words): Ohiopyle State Park is a Pennsylvania state park situated on 20,500 acres between Chestnut Ridge and Laurel Hill in Fayette County, United States. The focal point is the more than 14 miles of the Youghiogheny River gorge that passes through the park. Opened to the public in 1965, it features several waterfalls.
-
-**Why it matters** (23 words): The park lies in the Appalachian mixed mesophytic forests ecoregion. It contains Ferncliff Peninsula, which is a 100-acre peninsula in the Youghiogheny River.
-
-## Oil Creek State Park (`paoilcreek`)
-
-**Story** (41 words): Oil Creek State Park is a Pennsylvania state park on 6,250 acres in Venango County, Pennsylvania in the United States. It follows Oil Creek between Titusville and Oil City, and contains cold water fishery creeks and a diverse second growth forest.
-
-**Why it matters** (35 words): The park is a wild area with a thriving wildlife population and crystal clean streams. It is adjacent to Drake Well Museum, the site of the first successful commercial oil well in the United States.
-
-## Prince Gallitzin State Park (`paprincegallitzin`)
-
-**Story** (41 words): Prince Gallitzin State Park is a 6,467-acre Pennsylvania state park located in Cambria County of West Central Pennsylvania in the United States. The park is home to Glendale Lake, a 1,635-acre man-made lake. Visitors can enjoy camping, hiking, swimming, and boating.
-
-**Why it matters** (29 words): The park provides a home for various wildlife and bird species, including white-tailed deer, wild turkeys, and red squirrels that live in habitats of beech, hemlock, and maple trees.
-
 ## Pymatuning State Park (`papymatuning`)
 
 **Story** (41 words): Pymatuning State Park is a Pennsylvania state park covering 21,122 acres in Crawford County, Pennsylvania, in the United States. It contains the 17,088-acre Pymatuning Lake and is home to a wide variety of wildlife including bald eagles, white-tailed deer, and waterfowl.
@@ -78,15 +54,39 @@
 
 **Why it matters** (29 words): Up to 80 bird species nest in the park, and many more pass through during migration season. The campground's area abuts the Burlingame Management Area and Kimball Wildlife Sanctuary.
 
-## East Bay Bikepath (`rieastbaybikepath`)
-
-**Story** (29 words): The East Bay Bikepath is located in Rhode Island, USA. Species found within about 1.5 km of the location include the Song Sparrow, Northern Cardinal, White-tailed deer, and Raccoon.
-
-**Why it matters** (22 words): It supports various species recorded in GBIF within about 1.5 km of the location, with feeding interactions documented in Global Biotic Interactions.
-
 ## East Beach (`rieastbeach`)
 
 **Story** (28 words): East Beach State Beach is a recreation area located in Rhode Island, United States. It features coastal areas with species such as the Rugosa Rose and Virginian Juniper.
 
 **Why it matters** (19 words): The park provides habitat and feeding interactions for species like the Common Eastern Bumble Bee and the Black-capped Chickadee.
+
+## Fisherman's (`rifishermans`)
+
+**Story** (38 words): Marconi, formerly called Fisherman's, is an unincorporated community in Marin County, California, United States, located on the northeast shore of Tomales Bay. Inhabitants of an old Native American settlement called Fisherman's once shipped seafood from here via railroad.
+
+**Why it matters** (33 words): The site was bought by the Marconi Wireless Company in 1913 to establish a transpacific wireless telegraph station before later being taken over by the federal government and the California State Parks system.
+
+## John L. Curran Fishing Area (`rijohnlcurranfishi`)
+
+**Story** (27 words): John L. Curran Fishing Area is located in Rhode Island, USA. Species such as the Monarch butterfly, Song Sparrow, and American Robin are recorded near the location.
+
+**Why it matters** (19 words): The area supports various species occurrences including the Monarch butterfly, which eats plants like Common Milkweed and White Clover.
+
+## Misquamicut State Beach (`rimisquamicutstate`)
+
+**Story** (56 words): Misquamicut State Beach is a seaside public recreation area in the town of Westerly, Rhode Island. The state beach covers 51 acres and is 2 miles long, occupying a portion of a barrier island that separates Winnapaug Pond from the Atlantic Ocean. Following hurricane damage, condemnation proceedings culminated in the creation of the beach in 1959.
+
+**Why it matters** (22 words): It is one of the most popular beaches along the Rhode Island coast and is used extensively by people in the region.
+
+## Queens Forth Historic Site (`riqueensforth`)
+
+**Story** (22 words): Queens Forth Historic Site is located in Rhode Island, USA. Species found here include the Tufted Titmouse, Northern Cardinal, and Black-capped Chickadee.
+
+**Why it matters** (22 words): The site provides habitat where species such as the Tufted Titmouse and Northern Cardinal interact with plants like Asian Bittersweet and Sassafras.
+
+## Raymond (`riraymond`)
+
+**Story** (47 words): Raymond is located in Rhode Island, USA. Species such as the Common Greenbrier, Stag's-horn Sumach, Asian Bittersweet, Red maple, Black-capped Chickadee, Tufted Titmouse, Northern Cardinal, Common Eastern Bumble Bee, Eastern gray squirrel, Blue Jay, American Crow, White-breasted Nuthatch, Raccoon, and Coyote are recorded near the park location.
+
+**Why it matters** (25 words): It supports various species that interact through feeding links, such as the Black-capped Chickadee, Tufted Titmouse, and Northern Cardinal eating Common Greenbrier and Asian Bittersweet.
 

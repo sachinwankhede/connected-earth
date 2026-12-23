@@ -1,17 +1,5 @@
 # REVIEW-37.md
 
-## Trace State Park (`mstrace`)
-
-**Story** (33 words): Trace State Park is located in Mississippi, USA. It surrounds 565-acre Trace Lake and is named for the nearby Natchez Trace trail. Davy Crockett once lived within the area bounded by the park.
-
-**Why it matters** (21 words): The public recreation area features a nature trail and wildlife such as the tufted titmouse, white-tailed deer, and eastern gray squirrel.
-
-## Wall Doxey State Park (`mswalldoxey`)
-
-**Story** (43 words): Wall Doxey State Park is a public recreation area located in Mississippi, USA. Built in the 1930s by the Civilian Conservation Corps, the state park is centered on Spring Lake. It features cypresses and dense vegetation in the shallows of the spring-fed lake.
-
-**Why it matters** (25 words): The park is one of the original state parks built in Mississippi and provides a public recreation area featuring a nature trail and lake fishing.
-
 ## Bannack State Park (`mtbannack`)
 
 **Story** (34 words): Bannack State Park is located in Beaverhead County, Montana, United States, on Grasshopper Creek. Founded in 1862, the site is a ghost town and a National Historic Landmark managed by the state of Montana.
@@ -89,4 +77,16 @@
 **Story** (29 words): Milltown State Park is located in Montana, USA, at the confluence of the Clark Fork River and the Blackfoot River. Opened in 2018, the state park encompasses 635 acres.
 
 **Why it matters** (19 words): The park opened after the removal of the Milltown Dam and the remediation of the Milltown Reservoir Superfund Site.
+
+## Missouri Headwaters State Park (`mtmissouriheadwate`)
+
+**Story** (44 words): Missouri Headwaters State Park is located in Montana, USA, at the site of the official start of the Missouri River. Occupying 535 acres, the park includes the Three Forks of the Missouri National Historic Landmark, where the Lewis and Clark Expedition camped in 1805.
+
+**Why it matters** (29 words): The park marks the convergence of the Jefferson, Madison, and Gallatin rivers to form the Missouri River. It is associated with the historic exploration route of Lewis and Clark.
+
+## Pirogue Island State Park (`mtpirogueisland`)
+
+**Story** (35 words): Pirogue Island State Park is a public recreation area on an island in the Yellowstone River, two miles north of Miles City, Montana, USA. The 269-acre state park features 2.8 miles of designated hiking trails.
+
+**Why it matters** (15 words): Wildlife viewing, fishing for sauger, river floating, and Montana moss agate hunting are popular activities.
 

@@ -1,17 +1,5 @@
 # REVIEW-36.md
 
-## Great River Road State Park (`msgreatriverroad`)
-
-**Story** (48 words): Great River Road State Park is a public recreation area located in Mississippi, USA. It is situated off Mississippi Highway 1 in the southwest corner of the city of Rosedale. The day-use state park features boating and fishing on 25-acre Perry Martin Lake, picnicking facilities, and a playground.
-
-**Why it matters** (25 words): The park is a public recreation area managed by the city of Rosedale. It features 25-acre Perry Martin Lake, which provides boating and fishing activities.
-
-## Holmes County State Park (`msholmescounty`)
-
-**Story** (37 words): Holmes County State Park is a public recreation area in Mississippi, USA, located six miles southwest of Durant. Development was begun in 1935 by the CCC. The state park features two lakes, English Lake and Odum Lake.
-
-**Why it matters** (19 words): The park is significant for its 1930s rustic style architecture, with buildings designed to integrate with the natural landscape.
-
 ## Hugh White State Park (`mshughwhite`)
 
 **Story** (34 words): Hugh White State Park is a public recreation area located off Mississippi Highway 8, five miles east of Grenada in Mississippi, USA. It is named after Hugh L. White, a former governor of Mississippi.
@@ -44,9 +32,9 @@
 
 ## Legion Lake State Park (`mslegionlake`)
 
-**Story** (23 words): Legion Lake State Park is located in Mississippi, USA. It is home to species such as the coyote, eastern redbud, and tufted titmouse.
+**Story** (35 words): Legion State Park is located in Mississippi, USA. Developed by the Civilian Conservation Corps in the 1930s, it opened to the public in July 1937 and features the oldest structure within a Mississippi state park.
 
-**Why it matters** (17 words): The park provides a habitat for various recorded species including plants, birds, and insects in Mississippi, USA.
+**Why it matters** (20 words): The park is adjacent to Tombigbee National Forest and is managed by the Mississippi Department of Wildlife, Fisheries and Parks.
 
 ## Leroy Percy State Park (`msleroypercy`)
 
@@ -89,4 +77,16 @@
 **Story** (41 words): Tombigbee State Park is located in Mississippi, USA. Built in the 1930s by the Civilian Conservation Corps, it was among the first state parks built in Mississippi. The state park surrounds Lake Lee and is named for the nearby Tombigbee River.
 
 **Why it matters** (33 words): The state park features lake fishing, campsites, cabins, a cottage, a picnicking area, and two disc golf courses. The Tombigbee State Park Historic District was named to the National Register of Historic Places.
+
+## Trace State Park (`mstrace`)
+
+**Story** (33 words): Trace State Park is located in Mississippi, USA. It surrounds 565-acre Trace Lake and is named for the nearby Natchez Trace trail. Davy Crockett once lived within the area bounded by the park.
+
+**Why it matters** (21 words): The public recreation area features a nature trail and wildlife such as the tufted titmouse, white-tailed deer, and eastern gray squirrel.
+
+## Wall Doxey State Park (`mswalldoxey`)
+
+**Story** (43 words): Wall Doxey State Park is a public recreation area located in Mississippi, USA. Built in the 1930s by the Civilian Conservation Corps, the state park is centered on Spring Lake. It features cypresses and dense vegetation in the shallows of the spring-fed lake.
+
+**Why it matters** (25 words): The park is one of the original state parks built in Mississippi and provides a public recreation area featuring a nature trail and lake fishing.
 

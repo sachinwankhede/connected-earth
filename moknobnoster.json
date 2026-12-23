@@ -1,21 +1,22 @@
 {
+ "story": "Pin Oak Slough Natural Area is a 4-acre section in Knob Noster State Park in the United States. It is a wet-mesic forest and shrub swamp located in a former oxbow slough of Clearfork Creek.",
+ "matters": "The rare pale green orchid can be found in the natural area, which also features pin oak, swamp white oak, bur oak, and silver maple.",
+ "article": "Knob Noster State Park",
  "id": "moknobnoster",
  "name": "Knob Noster State Park",
- "story": "Pin Oak Slough Natural Area is a four-acre section of Knob Noster State Park in Missouri, United States. It is a wet-mesic forest and shrub swamp located in a former oxbow slough of Clearfork Creek. Water pools there during spring to form vernal pools.",
- "matters": "The area shelters the rare pale green orchid. Trees growing in the natural area include pin oak, swamp white oak, bur oak, and silver maple.",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 2711,
-  "candidatesTokenCount": 106,
-  "totalTokenCount": 2817,
+  "promptTokenCount": 2749,
+  "candidatesTokenCount": 88,
+  "totalTokenCount": 2837,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2711
+    "tokenCount": 2749
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-13T11:32:29+00:00"
+ "at": "2026-12-23T21:28:21+00:00"
 }

@@ -38,9 +38,9 @@
 
 ## Edward "ted" and Pat Jones-confluence Point State Park (`moedwardtedandp`)
 
-**Story** (24 words): Edward "ted" and Pat Jones-confluence Point State Park is located in Missouri, USA. The division manages a total of 93 parks and historic sites.
+**Story** (40 words): Edward "ted" and Pat Jones-confluence Point State Park is located in Missouri, USA. It is part of the state parks and state historic sites in Missouri administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
-**Why it matters** (28 words): In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+**Why it matters** (26 words): The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry, which together total more than 160,000 acres.
 
 ## Elephant Rocks State Park (`moelephantrocks`)
 
@@ -78,15 +78,15 @@
 
 **Why it matters** (25 words): The park features caves, sinkholes, and bluffs overlooking the lake, serving as a prominent example of karst topography shaped by the dissolution of soluble bedrock.
 
-## Harry S Truman State Park (`moharrystruman`)
-
-**Story** (26 words): Harry S Truman State Park occupies 1,440 acres on a peninsula on Truman Lake in Missouri, USA. The park is a public recreation area near Warsaw.
-
-**Why it matters** (9 words): Truman Lake is an impoundment of the Osage River.
-
 ## Hawn State Park (`mohawn`)
 
-**Story** (43 words): Hawn State Park is a forest located in Missouri, USA. The nearly 5,000 acres include three state-designated natural areas: Pickle Creek, LaMotte Sandstone Barrens, and Botkins Pine Woods. The first 1500 acres were willed to the state in 1952 by Helen Coffer Hawn.
+**Story** (47 words): Hawn State Park is a public recreation area located in Missouri, USA, covering nearly 5,000 acres. The park's first 1500 acres were willed to the state in 1952 by Helen Coffer Hawn. It includes three state-designated natural areas: Pickle Creek, LaMotte Sandstone Barrens, and Botkins Pine Woods.
 
-**Why it matters** (25 words): The park includes three state-designated natural areas: Pickle Creek, LaMotte Sandstone Barrens, and Botkins Pine Woods. Orchid Valley is also considered part of the park.
+**Why it matters** (35 words): The nearly 5,000 acres of the state park include three state-designated natural areas: Pickle Creek, LaMotte Sandstone Barrens, and Botkins Pine Woods. Its trail system intersects the River aux Vases and its tributary Pickle Creek.
+
+## Johnson's Shut-Ins State Park (`mojohnsonsshutins`)
+
+**Story** (35 words): Johnson's Shut-Ins State Park covers 9,432 acres on the East Fork Black River in Reynolds County, Missouri. The state park features shut-ins where the river cascades over smooth-worn igneous rock, creating a natural water park.
+
+**Why it matters** (32 words): The park is jointly administered with adjoining Taum Sauk Mountain State Park. Together, the two parks cover more than sixteen thousand acres in the St. Francois Mountains region of the Missouri Ozarks.
 

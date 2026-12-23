@@ -1,21 +1,22 @@
 {
- "story": "Sunapee State Park is located in New Hampshire, USA. It is home to species such as the eastern white pine, Canadian Bunchberry, Hobblebush, American beech, Striped maple, and Red maple.",
- "matters": "The park hosts recorded occurrences of wildlife including the Black-capped Chickadee, Song Sparrow, Mallard, Wood Duck, American Crow, Blue Jay, Gray fox, and Red fox.",
+ "story": "Mount Sunapee State Park is a public recreation area in Newbury, New Hampshire. The nearly 3,000 acres include most of Mount Sunapee and a beach area on Lake Sunapee.",
+ "matters": "The park is linked to southern New Hampshire by the Monadnock-Sunapee Greenway and connects to several other state parks and forests via the Sunapee-Ragged-Kearsarge Greenway.",
+ "article": "Mount Sunapee State Park",
  "id": "nhsunapee",
  "name": "Sunapee State Park",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 1862,
-  "candidatesTokenCount": 97,
-  "totalTokenCount": 1959,
+  "promptTokenCount": 3727,
+  "candidatesTokenCount": 100,
+  "totalTokenCount": 3827,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1862
+    "tokenCount": 3727
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-11T13:05:13+00:00"
+ "at": "2026-12-23T21:30:40+00:00"
 }

@@ -38,9 +38,9 @@
 
 ## Rocks Sp (`mdrockssp`)
 
-**Story** (21 words): Rocks Sp is located in Maryland, USA. Species found in this park include the tufted titmouse, northern cardinal, and american beaver.
+**Story** (38 words): Rocks State Park is a Maryland state park located in and around Deer Creek Valley near Pylesville, Harford County, Maryland. The park covers 1,060 acres and preserves the King and Queen's Seat rock formation along with other features.
 
-**Why it matters** (18 words): The park provides a habitat for various animals and plants recorded within about 1.5 km of the location.
+**Why it matters** (17 words): The Falling Branch area is home to Kilgore Falls, which is the second highest waterfall in Maryland.
 
 ## Rocky Gap Sp (`mdrockygapsp`)
 

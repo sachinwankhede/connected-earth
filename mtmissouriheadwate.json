@@ -1,14 +1,15 @@
 {
- "story": "Missouri Headwaters State Park is located in Montana, USA, at the site of the official start of the Missouri River. Occupying 535 acres, the state park includes the Three Forks of the Missouri National Historic Landmark where the Lewis and Clark Expedition camped in 1805.",
- "matters": "The site is significant as the location where the Lewis and Clark Expedition encamped and named the streams after the President and cabinet members, sparking long-standing geographical debate.",
+ "story": "Missouri Headwaters State Park is located in Montana, USA, at the site of the official start of the Missouri River. Occupying 535 acres, the park includes the Three Forks of the Missouri National Historic Landmark, where the Lewis and Clark Expedition camped in 1805.",
+ "matters": "The park marks the convergence of the Jefferson, Madison, and Gallatin rivers to form the Missouri River. It is associated with the historic exploration route of Lewis and Clark.",
+ "article": "Missouri Headwaters State Park",
  "id": "mtmissouriheadwate",
  "name": "Missouri Headwaters State Park",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 2411,
-  "candidatesTokenCount": 102,
-  "totalTokenCount": 2513,
+  "candidatesTokenCount": 103,
+  "totalTokenCount": 2514,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -17,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-06T21:24:17+00:00"
+ "at": "2026-12-23T21:30:06+00:00"
 }

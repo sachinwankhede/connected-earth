@@ -1,29 +1,5 @@
 # REVIEW-48.md
 
-## Lake Milton State Park (`ohlakemilton`)
-
-**Story** (36 words): Lake Milton State Park is in Lake Milton, Ohio, and covers 1,700 acres. The state park features a lake formed by a dam and offers boating, swimming, fishing, and a storybook trail that opened in 2022.
-
-**Why it matters** (18 words): The park provides a natural area in Ohio, USA, where visitors can enjoy bird watching and outdoor activities.
-
-## Maumee Bay State Park (`ohmaumeebay`)
-
-**Story** (40 words): Maumee Bay State Park is a public recreation area located in Ohio, United States. It covers 1,336 acres on the shores of Lake Erie. The site was acquired by the state in 1974 and became a state park in 1975.
-
-**Why it matters** (15 words): Major features of the state park include a nature center and a two-mile-long interpretive boardwalk.
-
-## Mosquito Creek State Park (`ohmosquitocreek`)
-
-**Story** (24 words): Mosquito Creek State Park is located in Ohio, USA. It is home to many recorded species including the Canada goose, Mallard, and White-tailed deer.
-
-**Why it matters** (19 words): The park provides a habitat for various wildlife species such as the North American beaver and the Fox squirrel.
-
-## Rocky Fork State Park (`ohrockyfork`)
-
-**Story** (41 words): Rocky Fork State Park is a public recreation area located in Highland County, Ohio, United States. Its central feature is 2,080-acre Rocky Fork Lake and its 31 miles of shoreline. The lake was added to the state park system in 1950.
-
-**Why it matters** (25 words): Two significant archaeological sites dating from the Hopewellian period are located in the park, the Rocky Fork Park Group and the Rocky Fork Park Site.
-
 ## Salt Fork State Park (`ohsaltfork`)
 
 **Story** (51 words): Salt Fork State Park is the largest state park in Ohio, USA, encompassing 17,229 acres of land and 2,952 acres of water. Located six miles north of Lore City in Guernsey County, the public recreation area features the Kennedy Stone House, which is listed on the National Register of Historic Places.
@@ -62,9 +38,9 @@
 
 ## Arrowhead State Park (`okarrowhead`)
 
-**Story** (34 words): Arrowhead State Park is an Oklahoma state park area located in northern Pittsburg County on a peninsula of Eufaula Lake. The park covers 2,200 acres and offers tent sites, RV sites, and equestrian trails.
+**Story** (43 words): Arrowhead State Park is a 2,200-acre Oklahoma state park area located in northern Pittsburg County on a peninsula of Eufaula Lake. Eufaula is one of the largest man-made lakes in the southwest. The park features tent and RV sites, trails, and a marina.
 
-**Why it matters** (18 words): The park is located on Eufaula Lake, which is one of the largest man-made lakes in the southwest.
+**Why it matters** (21 words): The park is adjacent to Eufaula Lake and shares its region with animal species like the white-tailed deer and Northern cardinal.
 
 ## Boiling Springs State Park (`okboilingstatepark`)
 
@@ -89,4 +65,28 @@
 **Story** (55 words): Hochatown State Park is located in far-southeastern Oklahoma, north of the city of Broken Bow. It was originally part of Beavers Bend State Park, became its own park in 1966, and was combined back into Beavers Bend State Park in 2017. The area is a popular destination for camping and boating on Broken Bow Lake.
 
 **Why it matters** (21 words): The park provides accommodations, recreation amenities, and facilities focused on meeting the needs of visitors wishing to enjoy Broken Bow Lake.
+
+## Hugo Lake State Park (`okhugolake`)
+
+**Story** (27 words): Hugo Lake State Park is located in Oklahoma, USA, and currently covers 289 acres. The park offers cabins, hiking trails, and a 56-slip marina on Hugo Lake.
+
+**Why it matters** (32 words): Areas at the lake administered by the Oklahoma Department of Wildlife Conservation and managed by the US Army Corps of Engineers are home to white tail deer, waterfowl, mink, fox, and beaver.
+
+## Lake Eufaula State Park (`oklakeeufula`)
+
+**Story** (52 words): Lake Eufaula State Park is a 2,853-acre Oklahoma state park located in McIntosh County, Oklahoma on Lake Eufaula. Created in 1965, the park was formerly known as Fountainhead State Park before changing its name in 2002. It features a swimming area with a beach, boat ramps, and the Deep Fork Nature Center.
+
+**Why it matters** (23 words): The park provides a home for various local wildlife species recorded within the area, such as the Northern Cardinal and the Tufted Titmouse.
+
+## Lake Murray State Resort Park (`oklakemurraystater`)
+
+**Story** (38 words): Lake Murray State Resort Park is located in Oklahoma, USA. It is home to various plants and animals such as the Virginian Juniper, Blackjack oak, Post Oak, Eastern Persimmon, White-tailed deer, Fox squirrel, North American beaver, and Raccoon.
+
+**Why it matters** (25 words): The area supports diverse species including the Carolina Chickadee, Northern Cardinal, Tufted Titmouse, American Crow, Turkey vulture, Striped skunk, Nine-banded armadillo, and Convergent lady beetle.
+
+## Lake Thunderbird State Park (`oklakethunderbird`)
+
+**Story** (35 words): Lake Thunderbird State Park is an Oklahoma state park located in Cleveland County, Oklahoma. It is a 1,874-acre park providing recreational access to Lake Thunderbird. The area offers a variety of water-based and land-based activities.
+
+**Why it matters** (20 words): The park falls within the bald eagle winter migration corridor, where bald eagles are present roughly from December through February.
 

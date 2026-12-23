@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims Buck Mountain is in New Jersey, but the provided Wikipedia source lists many locations for Buck Mountain and none of them are in New Jersey."
+ ],
+ "reason": "The location of the place is not supported by the provided source text, which lists several Buck Mountains but none in New Jersey.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Buck Mountain is located in New Jersey, USA. It is home to species such as the Northern Cardinal, Tufted Titmouse, Baltimore Oriole, Groundhog, and Yellow ratsnake.",
+ "matters": "The area supports various interacting species, including the Yellow ratsnake which preys on the Northern Cardinal.",
+ "id": "njbuckmountain",
+ "name": "Buck Mountain",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2380,
+  "candidatesTokenCount": 85,
+  "totalTokenCount": 2465,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2380
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T18:27:37+00:00",
+ "rejected": "The text claims Buck Mountain is in New Jersey, but the provided Wikipedia source lists many locations for Buck Mountain and none of them are in New Jersey."
+}

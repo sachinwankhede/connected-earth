@@ -1,21 +1,22 @@
 {
- "story": "Rocks Sp is located in Maryland, USA. Species found in this park include the tufted titmouse, northern cardinal, and american beaver.",
- "matters": "The park provides a habitat for various animals and plants recorded within about 1.5 km of the location.",
+ "story": "Rocks State Park is a Maryland state park located in and around Deer Creek Valley near Pylesville, Harford County, Maryland. The park covers 1,060 acres and preserves the King and Queen's Seat rock formation along with other features.",
+ "matters": "The Falling Branch area is home to Kilgore Falls, which is the second highest waterfall in Maryland.",
+ "article": "Rocks State Park",
  "id": "mdrockssp",
  "name": "Rocks Sp",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 1699,
-  "candidatesTokenCount": 66,
-  "totalTokenCount": 1765,
+  "promptTokenCount": 4364,
+  "candidatesTokenCount": 88,
+  "totalTokenCount": 4452,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1699
+    "tokenCount": 4364
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T17:08:40+00:00"
+ "at": "2026-12-23T21:27:16+00:00"
 }

@@ -1,35 +1,5 @@
 # REVIEW-58.md
 
-## Beltrami Wildlife Management Area (`usbeltramiwildlifemanage`)
-
-**Story** (23 words): Beltrami Wildlife Management Area is located in Minnesota, USA. Recorded species within the park include the American black bear, Groundhog, and Pitcher Plant.
-
-**Why it matters** (22 words): The American black bear lives here and has a recorded feeding link to the groundhog and lowbush blueberry found within the area.
-
-## Benton Lake National Wildlife Refuge (`usbentonlakenationalwild`)
-
-**Story** (40 words): Benton Lake National Wildlife Refuge is a 12,459-acre National Wildlife Refuge located in the central part of the U.S. state of Montana. It includes Benton Lake, shortgrass prairie, and seasonal wetlands on the western edge of the northern Great Plains.
-
-**Why it matters** (24 words): During spring and fall migrations, up to 150,000 ducks, 2,500 Canada geese, 40,000 snow geese, 5,000 tundra swans, and 50,000 shorebirds use the marsh.
-
-## Bighorn Canyon National Recreation Area (`usbighorncanyonnationalr`)
-
-**Story** (42 words): Bighorn Canyon National Recreation Area spans 120,296.22 acres, straddling the border between Wyoming and Montana. Established on October 15, 1966, the area features Bighorn Lake, which extends 71 miles through Wyoming and Montana, with 55 miles lying within the national recreation area.
-
-**Why it matters** (31 words): Nearly one-quarter of the Pryor Mountains Wild Horse Range lies within the Bighorn Canyon National Recreation Area. About one third of the park unit is located on the Crow Indian Reservation.
-
-## Bitter Creek National Wildlife Refuge (`usbittercreeknationalwil`)
-
-**Story** (46 words): The Bitter Creek National Wildlife Refuge is located in the foothills of the southwestern San Joaquin Valley in Kern County, California, and was established in 1985. It features steep canyons formed by the San Andreas Fault Rift Zone and provides essential habitat for the California condor.
-
-**Why it matters** (30 words): The refuge is a major location used by California condors for feeding and roosting, and it plays an integral part in condor monitoring, trapping, health examinations, and release management activities.
-
-## Boise National Forest (`usboisenationalforest`)
-
-**Story** (37 words): Boise National Forest covers 2,203,703 acres of the U.S. state of Idaho. Created on July 1, 1908, it is managed by the U.S. Forest Service as five units. The forest features mountain ranges, streams, rivers, and lakes.
-
-**Why it matters** (19 words): Boise National Forest contains 75 percent of the known populations of Sacajawea's bitterroot, a flowering plant endemic to Idaho.
-
 ## Bosque Del Apache National Wildlife Refuge (`usbosquedelapachenationa`)
 
 **Story** (26 words): Bosque Del Apache National Wildlife Refuge is located in New Mexico, USA. It is home to species such as the coyote, mule deer, and Canada goose.
@@ -89,4 +59,34 @@
 **Story** (26 words): Carlsbad Wildife Refuge is located in New Mexico, USA. It is home to many species including the creosote bush, black-tailed jackrabbit, coyote, and western diamondback rattlesnake.
 
 **Why it matters** (27 words): The refuge supports a variety of interacting wildlife species, with recorded feeding links showing predators like coyotes and bobcats preying on animals such as jackrabbits and cottontails.
+
+## Carolina Sandhills National Wildlife Refuge (`uscarolinasandhillsnatio`)
+
+**Story** (32 words): The Carolina Sandhills National Wildlife Refuge is a 45,348-acre national wildlife refuge located in Chesterfield County, South Carolina. Established in 1939, it consists of wind-blown Quaternary sands that are stabilized by vegetation.
+
+**Why it matters** (30 words): The refuge is dedicated to the preservation of a portion of the Carolina Sandhills, a distinct ecosystem characterized by inland sand dunes, thin or absent topsoil, and frequent brush fires.
+
+## Cedar Breaks National Monument (`uscedarbreaksnationalmon`)
+
+**Story** (48 words): Cedar Breaks National Monument is a natural amphitheater located in Utah, USA, near Cedar City. Established in 1933, the monument stretches across 3 miles with a depth of over 2,000 feet. It features high-altitude forests, subalpine meadows, and bristlecone pines that can be more than 1600 years old.
+
+**Why it matters** (32 words): The monument area forms the headwaters of Mammoth Creek, a tributary of the Sevier River. It covers the west side of the Markagunt Plateau, sharing geological connections with nearby Zion National Park.
+
+## Charles M. Russell National Wildlife Refuge (`uscharlesmrussellnationa`)
+
+**Story** (47 words): The Charles M. Russell National Wildlife Refuge is a National Wildlife Refuge in Montana on the Missouri River. It is 915,814 acres in size and surrounds Fort Peck Reservoir. Created in 1936, the refuge is managed as a single unit with the UL Bend National Wildlife Refuge.
+
+**Why it matters** (25 words): The primary purpose of the range was the preservation of wildlife, and the refuge is rich in readily exposed and recovered fossilized plants and animals.
+
+## Chattahoochee National Forest (`uschattahoocheenationalf`)
+
+**Story** (37 words): The Chattahoochee National Forest covers 751,069 acres in northern Georgia, stretching across the North Georgia Mountains. It was established after land was purchased in 1911 and is home to the blue glow of the Blue ghost firefly.
+
+**Why it matters** (20 words): The area is one of the select wilderness regions chosen for the future reintroduction of the critically endangered red wolf.
+
+## Chattahoochee River National Recreation Area (`uschattahoocheerivernati`)
+
+**Story** (47 words): Chattahoochee River National Recreation Area preserves a series of sites between Atlanta and Lake Sidney Lanier along the Chattahoochee River in Georgia, U.S. Established on August 15, 1978, by President Jimmy Carter, the 48-mile stretch of the river affords public recreation opportunities and access to historic sites.
+
+**Why it matters** (26 words): The Chattahoochee River is one of Georgia's premier trout streams and was designated as the Chattahoochee River Water Trail to increase access to water-based outdoor recreation.
 

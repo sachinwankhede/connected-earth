@@ -1,0 +1,26 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the location and administrative information found in the source material.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Saint Francois State Park is located in Missouri, USA. It is part of the Missouri state parks system in the U.S. state of Missouri.",
+ "matters": "It is administered by the Division of State Parks of the Missouri Department of Natural Resources.",
+ "id": "mosaintfrancois",
+ "name": "Saint Francois State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2056,
+  "candidatesTokenCount": 40,
+  "totalTokenCount": 2096,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2056
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-12T06:59:39+00:00",
+ "rejected": "near-duplicate of the draft for molakewappappello"
+}

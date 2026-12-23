@@ -1,25 +1,25 @@
 {
  "verdict": "ok",
  "problems": [],
- "reason": "The information provided in the story and the explanation of why it matters is supported by the source text and is appropriate for children.",
+ "reason": "The provided texts accurately reflect the information in the source text and are written in a tone appropriate for children.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Okmulgee/dripping State Park is located in Oklahoma, USA. It is home to species such as the Fragrant sumac, Eastern Persimmon, White-tailed deer, and Raccoon.",
- "matters": "Species at Okmulgee/dripping State Park interact within local food webs, with records showing animals like the Carolina Chickadee eating Eastern Persimmon and the White-tailed deer eating Virginia-creeper.",
+ "story": "Dripping Springs Park is located in Okmulgee County, Oklahoma, near the city of Okmulgee. The park features Dripping Springs Lake, which has a surface area of 1,100 acres and a shoreline of 18 miles. Construction of the lake began in 1976.",
+ "matters": "Dripping Springs Lake was designated as Oklahoma's first trophy bass lake. The park is adjacent to Okmulgee Park and Okmulgee Lake.",
  "id": "okokmulgeedripping",
  "name": "Okmulgee/dripping State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 2456,
-  "candidatesTokenCount": 49,
-  "totalTokenCount": 2505,
+  "promptTokenCount": 3221,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3266,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2456
+    "tokenCount": 3221
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-22T09:53:18+00:00"
+ "at": "2026-12-23T21:39:40+00:00"
 }

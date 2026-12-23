@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Arrowhead State Park is a 2,200-acre Oklahoma state park area located in northern Pittsburg County on a peninsula of Eufaula Lake. Eufaula is one of the largest man-made lakes in the southwest. The park features tent and RV sites, trails, and a marina.",
+ "matters": "The park is adjacent to Eufaula Lake and shares its region with animal species like the white-tailed deer and Northern cardinal.",
+ "id": "okarrowhead",
+ "name": "Arrowhead State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2656,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2701,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2656
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T21:39:24+00:00"
+}

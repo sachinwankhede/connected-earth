@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the species and feeding interactions recorded in the provided source data.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Raymond is located in Rhode Island, USA. Species such as the Common Greenbrier, Stag's-horn Sumach, Asian Bittersweet, Red maple, Black-capped Chickadee, Tufted Titmouse, Northern Cardinal, Common Eastern Bumble Bee, Eastern gray squirrel, Blue Jay, American Crow, White-breasted Nuthatch, Raccoon, and Coyote are recorded near the park location.",
+ "matters": "It supports various species that interact through feeding links, such as the Black-capped Chickadee, Tufted Titmouse, and Northern Cardinal eating Common Greenbrier and Asian Bittersweet.",
+ "id": "riraymond",
+ "name": "Raymond",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5409,
+  "candidatesTokenCount": 40,
+  "totalTokenCount": 5449,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5409
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T21:40:11+00:00"
+}
