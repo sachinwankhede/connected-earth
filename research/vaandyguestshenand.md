@@ -1,6 +1,6 @@
 # Research file: Andy Guest/Shenandoah River State Park (vaandyguestshenand)
 
-Retrieved 2026-12-05. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-23. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Virginia, USA. Coordinates 38.8506, -78.3046. Kind: Lakes & wetlands.
@@ -12,19 +12,19 @@ Virginia, USA. Coordinates 38.8506, -78.3046. Kind: Lakes & wetlands.
 
 **Current notes on sources:** Built automatically, not checked by a person. The species are the most often recorded in GBIF within about 1.8 km of the park location (location from PAD-US boundary). Feeding links are only those with a GloBI record: for the species itself, its genus or, for plants and insects, its family. Library: automatic.
 
-**Current sources:** Wikipedia: Andy Guest/Shenandoah River State Park <https://en.wikipedia.org/wiki/Andy_Guest/Shenandoah_River_State_Park>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
+**Current sources:** Wikipedia: Shenandoah River Raymond R. "Andy" Guest Jr. State Park <https://en.wikipedia.org/wiki/Shenandoah_River_Raymond_R._%22Andy%22_Guest_Jr._State_Park>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (17)
-Pawpaw (Asimina triloba), Rattlesnake Hawkweed (Hieracium venosum), Star chickweed (Stellaria pubera), Japanese Wineberry (Rubus phoenicolasius), Flowering Dogwood (Cornus florida), Eastern Redbud (Cercis canadensis), Northern Cardinal (Cardinalis cardinalis), Carolina Chickadee (Poecile carolinensis), Tufted Titmouse (Baeolophus bicolor), Eastern gray squirrel (Sciurus carolinensis), Eastern cottontail (Sylvilagus floridanus), White-tailed deer (Odocoileus virginianus), Eastern chipmunk (Tamias striatus), American Robin (Turdus migratorius), American Crow (Corvus brachyrhynchos), Milk snake (Lampropeltis triangulum), American black bear (Ursus americanus)
+## 3. Species in the app (18)
+Pawpaw (Asimina triloba), Rattlesnake Hawkweed (Hieracium venosum), Star chickweed (Stellaria pubera), Japanese Wineberry (Rubus phoenicolasius), Flowering Dogwood (Cornus florida), Eastern Redbud (Cercis canadensis), Northern Cardinal (Cardinalis cardinalis), Carolina Chickadee (Poecile carolinensis), Tufted Titmouse (Baeolophus bicolor), Eastern gray squirrel (Sciurus carolinensis), Eastern cottontail (Sylvilagus floridanus), White-tailed deer (Odocoileus virginianus), Eastern chipmunk (Tamias striatus), American Robin (Turdus migratorius), American Crow (Corvus brachyrhynchos), Milk snake (Lampropeltis triangulum), American black bear (Ursus americanus), Red-bellied Woodpecker (Melanerpes carolinus)
 
 ## 4. Wikipedia text
-### Andy Guest/Shenandoah River State Park
-Source: <https://en.wikipedia.org/wiki/Andy_Guest/Shenandoah_River_State_Park> (CC BY-SA), retrieved 2026-12-05.
+### Shenandoah River Raymond R. "Andy" Guest Jr. State Park
+Source: <https://en.wikipedia.org/wiki/Shenandoah_River_Raymond_R._%22Andy%22_Guest_Jr._State_Park> (CC BY-SA), retrieved 2026-12-23. Revision 1362906759.
 
-(not retrieved)
+Shenandoah River Raymond R. "Andy" Guest Jr. State Park, known generally as Shenandoah River State Park, is a state park near the town of Bentonville, Virginia, United States. The park was established in 1994, and covers 1,619 acres (6.55 km2) along the South Fork Shenandoah River. It was named for Virginia Delegate Andy Guest, long a resident of the area.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-05. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-23. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
@@ -65,6 +65,9 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-05. 
 | Rattlesnake Hawkweed -> American black bear | gg | Ursus americanus -> Hieracium venosum | 0 record(s):  |
 | Eastern Redbud -> American black bear | gf | Ursus americanus -> Cercis canadensis | 0 record(s):  |
 | White-tailed deer -> American black bear | g | Ursus americanus -> Odocoileus virginianus | 2 record(s): Ursus americanus eats Odocoileus virginianus; Ursus americanus preysOn Odocoileus virginianus |
+| Flowering Dogwood -> Red-bellied Woodpecker | g | Melanerpes carolinus -> Cornus florida | 1 record(s): Melanerpes carolinus eats Cornus florida |
+| Japanese Wineberry -> Red-bellied Woodpecker | gf | Melanerpes carolinus -> Rubus phoenicolasius | 0 record(s):  |
+| Rattlesnake Hawkweed -> Red-bellied Woodpecker | gf | Melanerpes carolinus -> Hieracium venosum | 0 record(s):  |
 
 ### Links with no GloBI record (be careful with these)
 (none)
