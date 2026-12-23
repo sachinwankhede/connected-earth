@@ -1,5 +1,77 @@
 # REVIEW-73.md
 
+## Miller Peninsula (`wamillerpeninsula`)
+
+**Story** (29 words): Miller Peninsula State Park is located on the north side of the Miller Peninsula in Washington, USA. The park contains 2,884 acres of public land that is mostly undeveloped.
+
+**Why it matters** (17 words): The park is home to species such as the bald eagle, which preys on the glaucous-winged gull.
+
+## Mount Pilchuck State Park (`wamountpilchuck`)
+
+**Story** (39 words): Mount Pilchuck State Park is located in Washington, USA, covering 1,903 acres of alpine scenery on the western edges of the Cascade Mountains. It features Mount Pilchuck itself, an old fire lookout on the summit, and a three-mile trail.
+
+**Why it matters** (25 words): The surrounding area includes the Mount Baker-Snoqualmie National Forest and provides a home for wildlife such as the American black bear and the American pika.
+
+## Nisqually State Park (`wanisqually`)
+
+**Story** (33 words): Nisqually State Park covers 1,300 acres of Washington, USA, near Eatonville. It opened in January 2016 and is jointly managed by the Washington State Parks and Recreation Commission and the Nisqually Indian Tribe.
+
+**Why it matters** (37 words): The forested site features rivers that are known to be an important habitat for salmon. As of 2022, the park is surrounded by other protected lands including the UW Pack Experimental Forest and Nisqually Land Trust holdings.
+
+## Olallie State Park (`waolallie`)
+
+**Story** (41 words): Olallie State Park is a public recreation area featuring multiple waterfalls located in Washington, USA. The state park spans a 3.5-mile stretch along the South Fork of the Snoqualmie River. The most prominent feature of the park is 135-foot-high Twin Falls.
+
+**Why it matters** (21 words): The park features old-growth forests and five notable waterfalls. Park activities include fishing, hiking, mountain biking, bird watching, and rock climbing.
+
+## Squak Mountain (`wasquakmountain`)
+
+**Story** (37 words): Squak Mountain is a mountain in Washington, USA, forming part of the Issaquah Alps mountain chain. Formed in 1972, Squak Mountain State Park covers 1,545 acres of the mountain. Much of its watershed drains into Lake Sammamish.
+
+**Why it matters** (23 words): The mountain has been preserved from development due to the dangers posed by abandoned coal mines. Its major attraction is its urban wilderness.
+
+## Steamboat Rock (`wasteamboatrock`)
+
+**Story** (25 words): Steamboat Rock State Park is located in Grant County, Washington, in the United States. Species found here include the Bull Pine, Squaw currant, and Coyote.
+
+**Why it matters** (19 words): The park provides a habitat for various recorded species, such as the American Goldfinch, House Finch, and Gopher snake.
+
+## Sucia Island (`wasuciaisland`)
+
+**Story** (47 words): Sucia Island is located in the San Juan Islands, San Juan County, Washington, United States, and is the largest of an archipelago of ten islands. The main island measures 2.259 square kilometers. In 2012, paleontologists discovered a fossilized femur bone from a theropod dinosaur on the shore.
+
+**Why it matters** (29 words): The island is part of Washington State Parks as Sucia Island Marine State Park and contains marine fossils brought to the surface by geologic folding of the Earth's crust.
+
+## Wallace Falls State Park (`wawallacefalls`)
+
+**Story** (31 words): Wallace Falls State Park is located in Washington, USA, along the Wallace River in Snohomish County. It encompasses 1,380 acres and features three waterfalls, three backcountry lakes, and old-growth coniferous forests.
+
+**Why it matters** (19 words): The public recreation area protects old-growth coniferous forests and river habitats on the west side of the Cascade Mountains.
+
+## Cocos Island National Park (`whcocos`)
+
+**Story** (51 words): Cocos Island is a volcanic island in the Pacific Ocean administered by Costa Rica. It has an area of approximately 23.85 square kilometers and has been designated a Costa Rican National Park since 1978. Surrounded by deep waters, the island is known for its populations of hammerhead sharks, rays, and dolphins.
+
+**Why it matters** (34 words): Cocos Island National Park became a UNESCO World Heritage Site due to the unique ecology of the island and its surrounding waters. Scuba divers admire the area for its populations of large marine species.
+
+## Jim Corbett National Park (`whcorbett`)
+
+**Story** (53 words): Jim Corbett National Park is a national park located in the Nainital district of the state of Uttarakhand, India. Established in 1936, it is the country's first national park and encompasses hills, riverine belts, marshy depressions, and grasslands. It is home to many wildlife species, including the Indian elephant, Bengal tiger, and gharial.
+
+**Why it matters** (26 words): The reserve is one of the thirteen protected areas covered under the Terai Arc Landscape Program, which aims to protect flagship species by restoring wildlife corridors.
+
+## Corcovado National Park (`whcorcovado`)
+
+**Story** (55 words): Corcovado National Park is located on the Osa Peninsula in southwestern Costa Rica. Established on October 24, 1975, it covers an area of 424 square kilometres and is the largest park in the country. It features the largest primary forest on the American Pacific coastline and is home to Baird's tapir, jaguars, and scarlet macaws.
+
+**Why it matters** (34 words): The park is part of the Osa Conservation Area and houses 2.5% of the world's biodiversity. It preserves a vital lowland tropical forest and supports endangered species such as the Central American squirrel monkey.
+
+## Darién National Park (`whdarien`)
+
+**Story** (41 words): Darién National Park is a World Heritage Site in Panama covering 5,790 square kilometers. It acts as a natural bridge spanning North and South America and features rocky coastlines, mangroves, swamps, and tropical forests. Two native tribes dwell inside the park.
+
+**Why it matters** (30 words): The park is rich in biodiversity and contains numerous threatened species. It is a protected area inhabited by humans and is adjacent to the Los Katíos National Park in Colombia.
+
 ## Durmitor National Park (`whdurmitor`)
 
 **Story** (33 words): Durmitor National Park is located in northwestern Montenegro and covers an area of 390 square kilometers. Founded in 1952, it includes the massif of Durmitor and features 18 glacial lakes nicknamed mountain eyes.
@@ -17,76 +89,4 @@
 **Story** (54 words): Los Glaciares National Park is a federal protected area in Santa Cruz Province, Argentina. Established on 11 May 1937, it covers an area of 726,927 ha and borders Torres del Paine National Park to the south in Chilean territory. The park hosts a representative sample of Magellanic subpolar forest and west Patagonian steppe biodiversity.
 
 **Why it matters** (34 words): In 1981, the area was declared a World Heritage Site by UNESCO. It features the largest ice cap outside of Antarctica, Greenland, and Iceland, feeding 47 large glaciers such as the Perito Moreno Glacier.
-
-## Gros Morne National Park (`whgrosmorne`)
-
-**Story** (49 words): Gros Morne National Park covers 1,805 km2 on the west coast of Newfoundland, Canada. Named after Newfoundland's second-highest mountain peak, it features coastal, forest, bog, and alpine habitats. The park protects eroded remnants of a mountain range formed 1.2 billion years ago and showcases the process of continental drift.
-
-**Why it matters** (38 words): The park was designated a UNESCO World Heritage Site in 1987 for its geological history and exceptional scenery, illustrating the concept of plate tectonics. It also supports a wide range of terrestrial and marine wildlife across its habitats.
-
-## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`)
-
-**Story** (51 words): Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in British Columbia, Canada. It protects an archipelago of 138 islands, covering nearly 5,000 square kilometres from mountain top to ocean depth. The landscapes vary from deep fjords to rugged mountains and coastal temperate rainforest.
-
-**Why it matters** (38 words): The marine reserve is a primary feeding habitat of the North Pacific population of the humpback whale. It is also home to the Haida Gwaii black bear, a keystone species that transports salmon remains into the surrounding forests.
-
-## Iguazú National Park (`whiguazu`)
-
-**Story** (44 words): Iguazú National Park is located in Misiones, Argentina, and covers an area of 677 square kilometers. Created in 1934, it protects the Iguazu Falls and the surrounding subtropical jungle. Rare species such as the jaguar, South American tapir, and great dusky swift live here.
-
-**Why it matters** (30 words): The park lies within the Alto Paraná Atlantic forests ecoregion, which spans parts of Brazil, Argentina, and Paraguay. Together with its Brazilian counterpart, it forms a UNESCO World Heritage Site.
-
-## Swiss Alps Jungfrau-Aletsch (`whjungfrau`)
-
-**Story** (51 words): Swiss Alps Jungfrau-Aletsch is located in south-western Switzerland between the cantons of Bern and Valais. The protected site covers an area of 82,388 ha and contains the largest glaciated area in western Eurasia, including the Aletsch Glacier. It is home to animals such as the chamois, alpine ibex, and red deer.
-
-**Why it matters** (37 words): The area is the first World Natural Heritage site in the Alps and comprises the largest continuous area of ice in the Alps. It shelters numerous plant and vertebrate species adapted to high altitudes and extreme weather.
-
-## Volcanoes of Kamchatka (`whkamchatka`)
-
-**Story** (54 words): The Volcanoes of Kamchatka are a large group of volcanoes situated on the Kamchatka Peninsula in eastern Russia. Around 160 volcanoes flank the Kamchatka River and central side valley, with 29 of them still active. Twenty-nine active volcanoes are included in the six UNESCO World Heritage List sites in the Volcanoes of Kamchatka group.
-
-**Why it matters** (36 words): The peninsula is home to a relatively large population of Steller's sea eagles, where about 4,000 of these vulnerable birds live. It also hosts the Kamchatka brown bear, which is the biggest brown bear in Eurasia.
-
-## Kruger National Park (`whkruger`)
-
-**Story** (47 words): Kruger National Park is a national park located in South Africa, covering an area of 19,623 km2 in the provinces of Limpopo and Mpumalanga in the country's northeast. Areas of the park were first protected in 1898, and it became South Africa's first national park in 1926.
-
-**Why it matters** (27 words): It is part of Kruger to Canyons Biosphere, an area designated as a biosphere reserve, and is home to growing populations of the endangered African bush elephant.
-
-## Laponian Area (`whlaponia`)
-
-**Story** (54 words): Sarek National Park is located in the Jokkmokk Municipality, Lapland in northern Sweden, and was established in 1909. The park covers an area of 1,977 square kilometres and is among the oldest national parks in Europe. It is the most mountainous region in Sweden, featuring about 100 glaciers and six peaks over 2,000 metres.
-
-**Why it matters** (39 words): The park is adjacent to Padjelanta and Stora Sjöfallet national parks, forming a combined protected area of approximately 5,500 square kilometres. It also provides a remote alpine habitat for various arctic and mountain species such as reindeer and wolverines.
-
-## Lord Howe Island Group (`whlordhowe`)
-
-**Story** (57 words): Lord Howe Island is an irregularly crescent-shaped volcanic remnant in the Tasman Sea, part of New South Wales, Australia. The island is about 10 km long with an area of 14.55 square kilometers and is home to forested hills rising to Mount Gower. The Lord Howe Island Group comprises 28 islands, islets, and rocks, including Ball's Pyramid.
-
-**Why it matters** (40 words): The Lord Howe Island Group is a World Heritage Site with untouched forest and the world's southernmost barrier coral reef. It shelters unique plants and animals found nowhere else in the world, including the endangered and flightless Lord Howe woodhen.
-
-## Lorentz National Park (`whlorentz`)
-
-**Story** (39 words): Lorentz National Park is an Indonesian national park located in the southwest of western New Guinea. Covering 25,056 km2, it is the largest national park in Southeast Asia and was declared a World Heritage Site by UNESCO in 1999.
-
-**Why it matters** (28 words): It is one of the most ecologically diverse national parks in the world, containing a full altitudinal array of ecosystems from marine areas and mangroves to equatorial glaciers.
-
-## Mana Pools National Park (`whmanapools`)
-
-**Story** (53 words): Mana Pools National Park is a 2,196-square-kilometre wildlife conservation area and national park in northern Zimbabwe. It is a region of the lower Zambezi where the floodplain turns into a broad expanse of lakes after each rainy season. As the lakes dry up, the region attracts many large animals in search of water.
-
-**Why it matters** (39 words): It has the country's biggest concentration of hippopotami and crocodiles and large dry season mammal populations of the zebra, elephant and Cape buffalo. The area is also home to threatened species including the lion, cheetah, and Cape wild dog.
-
-## Manú National Park (`whmanu`)
-
-**Story** (43 words): Manú National Park is a national park and biosphere reserve located in the regions of Madre de Dios and Cusco in Peru. Established on 29 May 1973, it covers an area of 1,716,295.22 hectares. It protects lowland rainforests, cloud forests and Andean grasslands.
-
-**Why it matters** (29 words): It protects a diverse number of ecosystems and provides a home for native communities and native peoples living in voluntary isolation, including the Yora, Mashco-Piro, Matsiguenka, Harakmbut and Yine.
-
-## Monarch Butterfly Biosphere Reserve (`whmonarch`)
-
-**Story** (39 words): The Monarch Butterfly Biosphere Reserve is located in Mexico within the Trans-Mexican Volcanic Belt pine-oak forests ecoregion, on the border of Michoacan and State of Mexico. Millions of butterflies arrive in the reserve annually to inhabit oyamel fir forests.
-
-**Why it matters** (30 words): The reserve is a World Heritage Site containing most of the overwintering sites of the eastern population of the monarch butterfly, serving to protect the butterfly species and its habitat.
 

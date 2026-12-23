@@ -1,5 +1,77 @@
 # REVIEW-46.md
 
+## Allegany State Park (`nyallegany`)
+
+**Story** (42 words): Allegany State Park covers 64,800 acres in western New York State, located in Cattaraugus County just north of the Allegheny National Forest in Pennsylvania. Referred to as the wilderness playground of Western New York, it features lakes, fire towers, and extensive forests.
+
+**Why it matters** (26 words): The park lies within the Allegheny Highlands forests ecoregion and provides a protected home for local wildlife such as the white-tailed deer and American black bear.
+
+## Bear Mountain State Park (`nybearmountain`)
+
+**Story** (41 words): Bear Mountain State Park is a state park located on the west bank of the Hudson River in Rockland and Orange counties, New York. It lies within the Northeastern coastal forests ecoregion and includes Bear Mountain, Dunderberg Mountain, and West Mountain.
+
+**Why it matters** (29 words): The park lies within the Northeastern coastal forests ecoregion and features the Trailside Museums and Zoo, which is home to a wide variety of local injured or rehabilitating animals.
+
+## Captree/Robert Moses State Park (`nycaptreerobertmos`)
+
+**Story** (25 words): Captree/Robert Moses State Park is located in New York, USA. It is home to wildlife such as the humpback whale, gray seal, and white-tailed deer.
+
+**Why it matters** (17 words): The area supports various species like the red fox, which preys on eastern cottontails and white-tailed deer.
+
+## Clarence Fahnestock Memorial State Park (`nyclarencefahnesto`)
+
+**Story** (44 words): Clarence Fahnestock Memorial State Park is a state park located in Putnam and Dutchess counties, New York. Created in 1929 through a donation by Dr. Ernest Fahnestock, the park covers 15,638 acres. It features hiking trails, a beach on Canopus Lake, and fishing ponds.
+
+**Why it matters** (25 words): The park's forests form part of the Northeastern coastal forests ecoregion. During the winter season, part of the area functions as the Fahnestock Winter Park.
+
+## Gilgo State Park (`nygilgo`)
+
+**Story** (35 words): Gilgo State Park is a 1,223-acre undeveloped state park located on Jones Beach Island, a barrier island off the southern shore of Long Island, New York. It features waterfront access, tranquility, shore scenery, and surfing.
+
+**Why it matters** (20 words): The park serves as a wildlife reserve, aiming to preserve habitat for the piping plover and the sea beach amaranth.
+
+## Goosepond Mountain State Park (`nygoosepondmountai`)
+
+**Story** (44 words): Goosepond Mountain State Park is an undeveloped state park covering 1,706-acre in Orange County, New York, within the Town of Chester. It is administered by the Palisades Interstate Park Commission and is available for passive recreation such as hiking, horseback riding, and bird watching.
+
+**Why it matters** (34 words): Part of the area is a wetland used as a bird sanctuary. A small section is accessible to casual hikers via a boardwalk, and there are additional extensive trails for hikers and horseback riders.
+
+## Green Lakes State Park (`nygreenlakes`)
+
+**Story** (52 words): Green Lakes State Park is a New York State Park located east of Syracuse in the town of Manlius. The park is centered on two small meromictic lakes, Green Lake and Round Lake, which have an unusual blue-green color. It preserves the largest stand of old growth forest in Central New York.
+
+**Why it matters** (24 words): The park preserves the largest stand of old growth forest in Central New York and includes an old-growth area within a National Natural Landmark.
+
+## Harriman State Park (`nyharriman`)
+
+**Story** (49 words): Harriman State Park is a 48,556-acre state park in the U.S. state of New York, located in Rockland and Orange counties 30 miles north of New York City. It is the state's second largest state park and features 31 lakes, multiple streams, a public camping area, and great vistas.
+
+**Why it matters** (21 words): The park lies within the Northeastern coastal forests ecoregion and its over 200 miles of trails are a haven for hikers.
+
+## Heckscher State Park (`nyheckscher`)
+
+**Story** (37 words): Heckscher State Park is a state park on the shore of the Great South Bay at East Islip in New York, USA. The park covers 1,600 acres and is known as the Home of the White-tailed Deer.
+
+**Why it matters** (31 words): About 280 bird species can be observed in the park. Additionally, the Long Island Greenbelt Trail starts its 31-mile route in Heckscher State Park and ends in Sunken Meadow State Park.
+
+## Highland Lakes State Park (`nyhighlandlakes`)
+
+**Story** (38 words): Highland Lakes State Park is an undeveloped state park covering 3,115 acres in Orange County, New York, United States. It is the largest undeveloped park managed by the Palisades Interstate Park Commission and offers opportunities for passive recreation.
+
+**Why it matters** (24 words): The park provides a natural area in the towns of Wallkill and Crawford where visitors can hike, fish, ride horses, and fly model airplanes.
+
+## Hither Hills State Park (`nyhitherhills`)
+
+**Story** (51 words): Hither Hills State Park is a 7.1-square-kilometre state park located on the eastern end of the South Fork of Long Island near Montauk, New York, opened in August 1924. It includes Walking Dunes Trail, featuring a view of the parabolic, migrating sand dunes, which are rare in the Eastern United States.
+
+**Why it matters** (31 words): The park provides a habitat for various recorded species including the Common Eastern Bumble Bee and the Eastern meadow vole. Three additional state parks are located a few miles farther east.
+
+## Jones Beach State Park (`nyjonesbeach`)
+
+**Story** (42 words): Jones Beach State Park is a state park in the U.S. state of New York, located in southern Nassau County on Jones Beach Island. The park is 6.5 miles in length and is renowned for its beaches facing the open Atlantic Ocean.
+
+**Why it matters** (30 words): The park provides one of the most popular summer recreational locations for the New York metropolitan area and is the most popular and heavily visited beach on the East Coast.
+
 ## Letchworth State Park (`nyletchworth`)
 
 **Story** (48 words): Letchworth State Park is a 14,427-acre New York State Park located in Livingston and Wyoming Counties in western Upstate New York. The park is roughly 17 miles long, following the course of the Genesee River as it flows north through a deep gorge and over several large waterfalls.
@@ -17,76 +89,4 @@
 **Story** (49 words): Robert Moses State Park is a state park in southern Suffolk County, New York, covering 875 acres on the western end of Fire Island. Established in 1908, it is the oldest state park on Long Island and is known for its five miles of beaches on the Atlantic Ocean.
 
 **Why it matters** (30 words): The park facilitates access to the Fire Island National Seashore immediately to the east and is set among native trees and beach vegetation where animals like the white-tailed deer live.
-
-## Sampson State Park (`nysampson`)
-
-**Story** (41 words): Sampson State Park is a state park located in Seneca County, New York, on the east shore of Seneca Lake. The 2,070-acre state park is situated on the site of the former Sampson Naval Training Station and Sampson Air Force Base.
-
-**Why it matters** (30 words): The park provides a home for wildlife and plant species such as the Virginian Juniper, American beech, and Bur oak, while preserving the history of a former military training site.
-
-## Sterling Forest State Park (`nysterlingforest`)
-
-**Story** (31 words): Sterling Forest State Park covers 22,180 acres in the Ramapo Mountains in Orange County, New York. Established in 1998, the state park features lakes, reservoirs, and an eastern hardwood forest habitat.
-
-**Why it matters** (25 words): The park's forest habitat is important for the survival of several species, including timber rattlesnakes, black bear, fox, raptors, songbirds, and rare invertebrates and plants.
-
-## Wellesley Island State Park (`nywellesleyisland`)
-
-**Story** (36 words): Wellesley Island State Park is a state park located on Wellesley Island in the St. Lawrence River in New York, USA. It covers 2,636 acres and has the largest camping complex in the Thousand Islands region.
-
-**Why it matters** (25 words): The park includes the Minna Anthony Common Nature Center and features hiking trails that overlook Eel Bay, providing a home for diverse plants and animals.
-
-## Alum Creek State Park (`ohalumcreek`)
-
-**Story** (44 words): Alum Creek State Park is an Ohio state park in Delaware County, Ohio, in the United States. Alum Creek Lake was constructed from 1970 to 1974. The park is home to many species of plants and animals that cannot live on the surrounding farmland.
-
-**Why it matters** (22 words): The park provides a habitat for white-tail deer, groundhogs, fox squirrels, and rabbits. It is surrounded by farmlands and new housing developments.
-
-## Burr Oak State Park (`ohburroak`)
-
-**Story** (42 words): Burr Oak State Park is a public recreation area in Ohio, USA, dedicated in 1952. The park covers 2,593 acres and is centered at Burr Oak Lake, which has an area of 664 acres. It is named for the burr oak tree.
-
-**Why it matters** (14 words): The park borders the Wayne National Forest and the Sunday Creek State Wildlife Area.
-
-## Cowan Lake State Park (`ohcowanlake`)
-
-**Story** (36 words): Cowan Lake State Park is a public recreation area in southwestern Ohio. Established in 1968, the park has a surface area of 695 acres. It is known for a variety of birds that attract birdwatching enthusiasts.
-
-**Why it matters** (23 words): The park lies atop limestone that is laden with fossils. Cowan Lake is surrounded by a deciduous forest of beech and maple trees.
-
-## East Fork State Park (`oheastfork`)
-
-**Story** (43 words): East Fork State Park is a public recreation area located in Clermont County, Ohio, in the United States. It covers 4,870 acres around the East Fork of the Little Miami River and features William H. Harsha Lake, a 2,107-acre reservoir created in 1978.
-
-**Why it matters** (30 words): The park maintains the 33-mile Steve Newman World-Walker perimeter trail and offers camping, hiking, swimming, and boating opportunities. Its lake contains fish such as largemouth bass, smallmouth bass, and bluegill.
-
-## East Harbor State Park (`oheastharbor`)
-
-**Story** (28 words): East Harbor State Park is located in Ohio, USA, on the shores of Lake Erie. The public recreation area includes beach, campground, marina, and wetland wildlife preserve areas.
-
-**Why it matters** (23 words): The state park features a thin stretch of sand beach separating Middle Harbor from the lake and offers ten miles of multi-use trails.
-
-## Great Seal State Park (`ohgreatseal`)
-
-**Story** (42 words): Great Seal State Park is a state park located north of Chillicothe in Ross County, Ohio, covering 1,682 acres of hilly, forested terrain in the Scioto River valley. Its landscape inspired the design of the Great Seal of the State of Ohio.
-
-**Why it matters** (30 words): The park includes the COVID-19 Pandemic Memorial Grove, which opened in 2021 as a memorial to both the victims and survivors of the COVID-19 pandemic and features 15 native trees.
-
-## Hocking Hills State Park (`ohhockinghills`)
-
-**Story** (37 words): Hocking Hills State Park is located in Hocking County, Ohio, United States, and adjoins the Hocking State Forest. The park features over 25 miles of hiking trails, rock formations, waterfalls, and recess caves across six main areas.
-
-**Why it matters** (36 words): The park includes areas like Ash Cave, Cantwell Cliffs, Cedar Falls, Old Man's Cave, Rock House, and Whispering Cave. It provides protected habitats for native plants and animals while preserving significant geological formations eroded from sandstone.
-
-## Hueston Woods State Park (`ohhuestonwoods`)
-
-**Story** (41 words): Hueston Woods State Park is a state park located in Ohio, USA, covering nearly 3,000 acres. It features a beech-maple climax forest and a man-made lake called Acton Lake. Mammals such as beaver, white-tail deer, and bobcats call the park home.
-
-**Why it matters** (28 words): The park's beech-maple climax forest has been designated a National Natural Landmark. The limestone and shale bedrock provides evidence of an ancient shallow sea that once covered Ohio.
-
-## Lake Hope State Park (`ohlakehope`)
-
-**Story** (41 words): Lake Hope State Park is a public recreation area located in Vinton County, Ohio, five miles northeast of Zaleski. Established in 1937 as Lake Hope Forest Park, it encompasses 2,983 acres within Zaleski State Forest and is centered on Lake Hope.
-
-**Why it matters** (29 words): The park is named after the former mining village of Hope, Ohio, with one original building still standing and the old town located under the waters of the lake.
 

@@ -1,0 +1,21 @@
+{
+ "story": "Greenbo Lake State Resort Park is located in Kentucky, USA, in the northeastern part of the commonwealth. It is centered on the 300-acre Greenbo Lake and features a lodge, a campground, and over 25 miles of hiking, biking and horseback trails.",
+ "matters": "The park provides a natural habitat for species such as the white-tailed deer, raccoon, and American beaver found within the region.",
+ "id": "kygreenbolakestate",
+ "name": "Greenbo Lake State Resort Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1577,
+  "candidatesTokenCount": 99,
+  "totalTokenCount": 1676,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1577
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T17:06:11+00:00"
+}

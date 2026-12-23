@@ -1,5 +1,53 @@
 # REVIEW-27.md
 
+## Gunpowder Falls State Park (`mdgunpowderfallssp`)
+
+**Story** (41 words): Gunpowder Falls State Park is a Maryland state park established in 1959 covering 15,088 acres in northeastern Baltimore County and western Harford County, Maryland. Its natural features range from tidal marshes to rugged interior slopes, and it comprises six non-contiguous areas.
+
+**Why it matters** (26 words): The park was established to protect the Gunpowder River and the Big and Little Gunpowder Falls, and is managed by the Maryland Department of Natural Resources.
+
+## Hart-Miller Island State Park (`mdhartmillerisland`)
+
+**Story** (47 words): Hart-Miller Island State Park covers a 244-acre public recreation area located at the mouth of Back River in Essex, Maryland. The state park consists of Hart-Miller Island, a man-made landfill linking two natural Chesapeake Bay islands, Hart and Miller, and also includes Hawk Cove and Pleasure Island.
+
+**Why it matters** (30 words): The state park includes a total land surface of 1,100 acres acquired by the state in the late 1970s, featuring a dike built joining Hart and Miller islands in 1983.
+
+## Kings Landing Nrma (`mdkingslandingnrma`)
+
+**Story** (20 words): Kings Landing Nrma is located in Maryland, USA. It features recorded species such as american holly, sweetgum, and flowering dogwood.
+
+**Why it matters** (13 words): Species recorded in the area include northern cardinal, tufted titmouse, and whitetailed deer.
+
+## North Point State Park (`mdnorthpoint`)
+
+**Story** (48 words): North Point State Park is a Maryland state park located on the Chesapeake Bay in Edgemere, Baltimore County, Maryland. The area was first occupied by humans 9000 years ago, and members of the Susquehannock inhabited the area. The park includes the site of the former Bay Shore Park.
+
+**Why it matters** (27 words): Black Marsh, a 667-acre state wildlands area, makes up half the park's area. The park provides beach access and features restored remnants of the old amusement park.
+
+## Patapsco Valley State Park (`mdpatapscovalleysp`)
+
+**Story** (42 words): Patapsco Valley State Park is a Maryland state park extending along 32 miles of the Patapsco River south and west of the city of Baltimore, Maryland. Established in 1907, it encompasses over 14,000 acres of land, making it Maryland's largest state park.
+
+**Why it matters** (28 words): The park was established to protect the valley's forest and water resources. Civilian Conservation Corps workers performed tree plantings for erosion control and silt management around the dam.
+
+## Point Lookout State Park (`mdpointlookoutsp`)
+
+**Story** (57 words): Point Lookout State Park is a Maryland state park occupying the southernmost tip of a peninsula formed by the confluence of the Chesapeake Bay and the Potomac River in St. Mary's County, Maryland. The park preserves the Point Lookout Light, which was built in 1830, and the site of an American Civil War prisoner of war camp.
+
+**Why it matters** (24 words): The park preserves historical remains from the American Civil War, including a mass grave of Confederate prisoners of war and the Point Lookout Light.
+
+## Rocks Sp (`mdrockssp`)
+
+**Story** (21 words): Rocks Sp is located in Maryland, USA. Species found in this park include the tufted titmouse, northern cardinal, and american beaver.
+
+**Why it matters** (18 words): The park provides a habitat for various animals and plants recorded within about 1.5 km of the location.
+
+## Rocky Gap Sp (`mdrockygapsp`)
+
+**Story** (30 words): Rocky Gap Sp is located in Maryland, USA. Species recorded within about 1.7 km of the park location include the chestnutoak, hickorypine, floweringdogwo, weymouthpine, whiteoak, canadagoose, mallard, songsparrow, and americanbeaver.
+
+**Why it matters** (17 words): The species are the most often recorded in GBIF within about 1.7 km of the park location.
+
 ## Rosaryville State Park (`mdrosaryvillesp`)
 
 **Story** (35 words): Rosaryville State Park is a Maryland state park with historical features located in Rosaryville, Prince George's County, Maryland. The park includes the restored Mount Airy Mansion and offers hiking, biking, and equestrian trails for day-use.
@@ -24,69 +72,21 @@
 
 **Why it matters** (26 words): Managed by the Maryland Department of Natural Resources, the park features a trail around St. Mary's Lake and provides a protected habitat for various wildlife species.
 
+## Tuckahoe Sp (`mdtuckahoesp`)
+
+**Story** (27 words): Tuckahoe Sp is located in Maryland, USA. Species found in the park include poisonivy, americanholly, asianbitterswe, americanbeech, sweetgum, pacificmistlet, northerncardin, carolinachicka, redwingedblack, americanbeaver, carolinawren, redbelliedwood, and easternratsnak.
+
+**Why it matters** (17 words): The species are the most often recorded in GBIF within about 2.0 km of the park location.
+
+## Wolf Den Run Sp (`mdwolfdenrunsp`)
+
+**Story** (21 words): Wolf Den Run Sp is located in Maryland, USA. It is home to species such as the blackraspberry, whitetaileddee, and scarlettanager.
+
+**Why it matters** (19 words): The park supports a local community of plants and animals that interact with soil and sunlight in Maryland, USA.
+
 ## Woodmont Nrma (`mdwoodmontnrma`)
 
 **Story** (36 words): Woodmont Nrma is located in Maryland, USA. Species recorded within about 1.8 km of the park location include the birdfootviolet, redmaple, fragrantsumac, arrowwood, americanaspen, falsesolomonss, northerncardin, tuftedtitmouse, easterntowhee, indigobunting, spurredceratin, whitetaileddee, foxsquirrel, redeyedvireo, carolinawren, and easternratsnak.
 
 **Why it matters** (14 words): The park supports a recorded variety of species and living organisms within Maryland, USA.
-
-## Youghiogheny Wild River Nea (`mdyoughioghenywild`)
-
-**Story** (25 words): Youghiogheny Wild River Nea is located in Maryland, USA. It is a place where species such as the black bear and timber rattlesnake are recorded.
-
-**Why it matters** (19 words): It supports a local wildlife and plant community including white-tailed deer, monarch butterflies, and song sparrows within the region.
-
-## Androscoggin Riverlands State Park (`meandroscogginrive`)
-
-**Story** (24 words): Androscoggin Riverlands State Park is located in Maine, USA. It is a state park where species such as the eastern chipmunks and raccoons live.
-
-**Why it matters** (15 words): The park provides a natural habitat where various species including birds and plants are recorded.
-
-## Appalachian Trail Corridor (`meappalachiantrail`)
-
-**Story** (30 words): The Appalachian Trail Corridor is located in Maine, USA. Animals that live in this place include the American red squirrel, Moose, Snowshoe hare, North American beaver, and American black bear.
-
-**Why it matters** (26 words): This place matters because it supports a network of interacting wildlife species, such as the American black bear which preys on the Moose and Snowshoe hare.
-
-## Aroostook State Park (`mearoostook`)
-
-**Story** (33 words): Aroostook State Park is located in Maine, USA, and was formed in 1938 as the first of Maine's state parks. The 898 acres encompass Quaggy Jo Mountain and sit adjacent to Echo Lake.
-
-**Why it matters** (26 words): The park provides a home for black bear and moose, while its forest contains a mix of hardwood trees and cold-tolerant softwoods typical of northern Maine.
-
-## Baxter State Park (`mebaxter`)
-
-**Story** (52 words): Baxter State Park is a large wilderness area permanently preserved as a state park in north-central Maine, United States. Accumulated by park donor Percival P. Baxter through land purchases between 1931 and 1962, the park now spans over 200,000 acres in size. It is home to the state's highest peak, Mount Katahdin.
-
-**Why it matters** (30 words): The park features a diverse population of wildlife, including the moose, the black bear, and the white-tailed deer. Its climate lies within the Northern Forest Region of the American continent.
-
-## Baxter State Park (`mebaxterstateparks`)
-
-**Story** (46 words): Baxter State Park is a large wilderness area in the North Maine Woods region of north-central Maine, United States, covering over 200,000 acres. It was established through donations by Percival P. Baxter between 1931 and 1962 and is home to Mount Katahdin, the state's highest peak.
-
-**Why it matters** (36 words): The many marshes and bogs of the park serve as habitats for animals such as beaver, muskrats, river otters, and raccoons, while wooded areas support a diverse wildlife population including moose, black bears, and white-tailed deer.
-
-## Bradbury Mountain State Park (`mebradburymountain`)
-
-**Story** (37 words): Bradbury Mountain State Park is located in Maine, USA, in the town of Pownal, Cumberland County. Created in the 1940s, the park covers 730 acres and features a small hill that offers panoramic views from its summit.
-
-**Why it matters** (28 words): The park provides a public recreation area managed by the Department of Agriculture, Conservation and Forestry, with multi-use trails used for hiking, snowmobiling, horseback riding, and mountain biking.
-
-## Camden Hills State Park (`mecamdenhills`)
-
-**Story** (42 words): Camden Hills State Park is a 5,710-acre public recreation area overlooking Penobscot Bay in the town of Camden, Maine. Developed during the 1930s by the Civilian Conservation Corps, the park features multi-use trails to Mount Battie and the tallest peak, Mount Megunticook.
-
-**Why it matters** (22 words): The park provides trails for hiking, horseback riding, mountain biking, cross-country skiing, snowmobiling, and snowshoeing, and includes ocean access and scenic locales.
-
-## Grafton Notch State Park (`megraftonnotch`)
-
-**Story** (45 words): Grafton Notch State Park is located in Maine, USA, and occupies 3,129 acres surrounding Grafton Notch, the mountain pass between Old Speck Mountain and Baldpate Mountain. Mammalian species such as black bear, moose, fox, bobcat, coyote, fisher, and white-tailed deer roam on the hiking trails.
-
-**Why it matters** (30 words): The park is abutted by the eastern and western sections of the Mahoosuc Public Reserved Land and features mountain scenery including waterfalls and a rugged stretch of the Appalachian Trail.
-
-## Holbrook Island Sanctuary State Park (`meholbrookislandsa`)
-
-**Story** (46 words): Holbrook Island Sanctuary State Park is located in Maine, USA. Established in 1971, it occupies 1,345 acres on Penobscot Bay in the town of Brooksville. The site includes upland forest and meadows, wetland marshes and ponds, and rocky mainland shores in addition to off-shore Holbrook Island.
-
-**Why it matters** (29 words): The park has been maintained in its original state with minimal modern improvements. It features a variety of coastal habitats traversed by old trails for hiking and cross-country skiing.
 

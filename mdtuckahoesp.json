@@ -1,0 +1,21 @@
+{
+ "story": "Tuckahoe Sp is located in Maryland, USA. Species found in the park include poisonivy, americanholly, asianbitterswe, americanbeech, sweetgum, pacificmistlet, northerncardin, carolinachicka, redwingedblack, americanbeaver, carolinawren, redbelliedwood, and easternratsnak.",
+ "matters": "The species are the most often recorded in GBIF within about 2.0 km of the park location.",
+ "id": "mdtuckahoesp",
+ "name": "Tuckahoe Sp",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1235,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 1341,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1235
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T17:09:14+00:00"
+}

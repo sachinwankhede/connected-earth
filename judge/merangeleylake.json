@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Rangeley Lake State Park is located in Maine, USA, occupying 870 acres on the southern shore of Rangeley Lake in Franklin County. Created in 1960, the park features a campground, swimming beach, and hiking trails.",
+ "matters": "The park's lake houses landlocked salmon and brook trout. The park is managed by the Maine Department of Agriculture, Conservation and Forestry.",
+ "id": "merangeleylake",
+ "name": "Rangeley Lake State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1642,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 1688,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1642
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T17:19:31+00:00"
+}

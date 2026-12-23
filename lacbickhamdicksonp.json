@@ -1,0 +1,21 @@
+{
+ "story": "C. Bickham Dickson Park is located in Louisiana, USA. Species recorded near the location include the bobcat, raccoon, and whitetaileddee.",
+ "matters": "The area supports species occurrence records and biotic interactions tracked within about 1.5 km of the park location.",
+ "id": "lacbickhamdicksonp",
+ "name": "C. Bickham Dickson Park - In Bossier Ph.",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1920,
+  "candidatesTokenCount": 68,
+  "totalTokenCount": 1988,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1920
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T17:06:45+00:00"
+}

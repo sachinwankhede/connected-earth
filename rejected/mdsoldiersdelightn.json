@@ -1,14 +1,14 @@
 {
  "story": "Soldiers Delight Nea is located in Maryland, USA.",
- "matters": "The park location is associated with GBIF species occurrence records.",
+ "matters": "It contains species records within about 1.5 km of the park location.",
  "id": "mdsoldiersdelightn",
  "name": "Soldiers Delight Nea",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 1761,
-  "candidatesTokenCount": 34,
-  "totalTokenCount": 1795,
+  "candidatesTokenCount": 38,
+  "totalTokenCount": 1799,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -17,6 +17,6 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-05T04:29:39+00:00",
+ "at": "2026-12-23T17:08:58+00:00",
  "rejected": "story has 49 characters (the place check needs 120 to 620)"
 }

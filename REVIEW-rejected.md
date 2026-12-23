@@ -62,15 +62,15 @@ Why: The park is home to the oopu alamo o, an endemic Hawaiian species of goby f
 
 ## Ha'ena State Park (`hihaena`) - names not in the research text: Kaua'i
 
-Story: Ha'ena State Park is a state park on the north shore of the Hawaiian island of Kaua'i. Covering 230 acres, it is often called the end of the road and provides access to beaches, trails, and ancient Hawaiian sites including sea caves estimated to be more than 4,000 years old.
+Story: Ha'ena State Park is a state park on the north shore of the Hawaiian island of Kaua'i. Covering 230 acres, the park provides access to beaches, trails, and ancient Hawaiian sites including sea caves estimated to be more than 4,000 years old.
 
-Why: The park is a destination management example for state parks that are environmentally, culturally, or historically unique. It features archaeological sites associated with the hula and marks the terminus of the Kuhio Highway.
+Why: The park provides the Kalalau Trail trailhead, which is the only land access to Na Pali Coast State Park. It is an environmentally, culturally, and historically unique destination management example for state parks.
 
-## Makena State Park (`himakena`) - matters has 58 characters (the place check needs 80 to 520)
+## Makena State Park (`himakena`) - matters has 70 characters (the place check needs 80 to 520)
 
 Story: Makena State Park is a 165-acre beachside park in Makena on the island of Maui, Hawaii. Located just south of Wailea, it contains three separate beaches and a dormant volcanic cinder cone.
 
-Why: Just to the south is the Ahihi Kinau Natural Area Reserve.
+Why: Just to the south of the park is the Ahihi Kinau Natural Area Reserve.
 
 ## Waimea Canyon State Park (`hiwaimeacanyon`) - names not in the research text: Kauai
 
@@ -84,11 +84,11 @@ Story: Glade Creek State Park is a lakes and wetlands area located in Idaho, USA
 
 Why: The park provides a habitat for various recorded species including the red fox, American robin, and scrub pine.
 
-## Lake Walcott State Park (`idlakewalcott`) - matters has 68 characters (the place check needs 80 to 520)
+## Lake Walcott State Park (`idlakewalcott`) - matters has 74 characters (the place check needs 80 to 520)
 
-Story: Lake Walcott State Park spans 65 acres in Idaho, United States, located near the Minidoka Dam. It sits on the western shore of Lake Walcott, which is an 8,000-acre impoundment of the Snake River.
+Story: Lake Walcott State Park spans 65 acres in Idaho, United States, located near the Minidoka Dam. It sits on the western shore of Lake Walcott, which is an impoundment of the Snake River.
 
-Why: The Minidoka National Wildlife Refuge adjoins the park and the lake.
+Why: The Minidoka National Wildlife Refuge adjoins the state park and the lake.
 
 ## Delabar State Park (`ildelabar`) - matters has 46 characters (the place check needs 80 to 520)
 
@@ -102,11 +102,11 @@ Story: Edward R. Madigan State Fish and Wildlife Area is a 974-acre conservation
 
 Why: The conservation area contains groves of white oak and hickory typical of central Illinois, and its bottomlands hold one of the state's largest American sycamore trees.
 
-## Fox Ridge State Park (`ilfoxridge`) - matters has 37 characters (the place check needs 80 to 520)
+## Fox Ridge State Park (`ilfoxridge`) - matters has 49 characters (the place check needs 80 to 520)
 
 Story: Fox Ridge State Park is an Illinois state park on 2,064 acres in Coles County, Illinois, United States. The State of Illinois took over ownership of the park sometime in the 1930s.
 
-Why: The park is located in Illinois, USA.
+Why: Fox Ridge State Park is located in Illinois, USA.
 
 ## Illini State Park (`ilillini`) - matters has 37 characters (the place check needs 80 to 520)
 
@@ -114,11 +114,11 @@ Story: Illini State Park is a forest covering 510 acres in LaSalle County, Illin
 
 Why: The park is located in Illinois, USA.
 
-## Lake Murphysboro State Park (`illakemurphysboro`) - matters has 77 characters (the place check needs 80 to 520)
+## Lake Murphysboro State Park (`illakemurphysboro`) - matters has 69 characters (the place check needs 80 to 520)
 
-Story: Lake Murphysboro State Park is an Illinois state park covering 1,022 acres in Jackson County, Illinois, United States. The famous 2015 it do go down video was filmed in the lake right before the dam drop to the Big Muddy River.
+Story: Lake Murphysboro State Park is an Illinois state park in Jackson County, United States, covering 1,022 acres. The famous 2015 it do go down video was filmed in the lake.
 
-Why: The park features a lake that connects via a dam drop to the Big Muddy River.
+Why: The lake is located right before the dam drop to the Big Muddy River.
 
 ## Nauvoo State Park (`ilnauvoo`) - names not in the research text: Illinois'
 
@@ -142,13 +142,13 @@ Why: The region is home to various species such as chinkapinoak, tuliptree, and 
 
 Story: Shakamak Prairie Nature Preserve is located in Indiana, USA.
 
-Why: It is home to recorded species such as poison ivy, sassafras, shingle oak, and the white-tailed deer.
+Why: It is a nature preserve that provides a habitat for various recorded species.
 
-## Dale Hollow Lake State Park (`kydalehollowlakest`) - matters has 72 characters (the place check needs 80 to 520)
+## Dale Hollow Lake State Park (`kydalehollowlakest`) - matters has 64 characters (the place check needs 80 to 520)
 
-Story: Dale Hollow Lake State Park is located on the Frogue Peninsula on the northern shore of Dale Hollow Reservoir in Clinton and Cumberland counties in Kentucky, USA. The park comprises 3,400 acres, and the lake comprises 27,600 acres.
+Story: Dale Hollow Lake State Park is located on the Frogue Peninsula on the northern shore of Dale Hollow Reservoir in Clinton and Cumberland counties in Kentucky, USA. The park comprises 3,400 acres while the lake comprises 27,600 acres.
 
-Why: The park is a Kentucky state park associated with Dale Hollow Reservoir.
+Why: The source text does not state why the place matters for nature.
 
 ## Greenbo Lake State Resort Park (`kygreenbolakestate`) - matters has 64 characters (the place check needs 80 to 520)
 
@@ -174,29 +174,29 @@ Story: Fontainebleau State Park is located in St. Tammany Parish, Louisiana, on 
 
 Why: The park has a multitude of habitats for birds.
 
-## Wells State Park (`mawells`) - story has 110 characters (the place check needs 120 to 620)
+## Wells State Park (`mawells`) - story has 112 characters (the place check needs 120 to 620)
 
-Story: Wells State Park is located in Massachusetts, USA. It is listed as a state park in Massachusetts and Michigan.
+Story: Wells State Park is located in Massachusetts, USA, and refers to Wells State Park in Massachusetts and Michigan.
 
-Why: The park includes records for species such as the coyote, whitetaileddee, and canadagoose.
+Why: The park includes records for species such as the canadagoose, whitetaileddee, and coyote.
 
-## Greenbrier Sp (`mdgreenbriersp`) - story has 91 characters (the place check needs 120 to 620)
+## Greenbrier Sp (`mdgreenbriersp`) - story has 108 characters (the place check needs 120 to 620)
 
-Story: Greenbrier Sp is located in Maryland, USA. It is home to whitetaileddee and easternchipmun.
+Story: Greenbrier Sp is located in Maryland, USA. It is home to whitetaileddee, easterngraysqu, and easternchipmun.
 
-Why: The park hosts the whitetaileddee and easternchipmun.
+Why: The species are the most often recorded in GBIF within about 1.5 km of the park location.
 
-## Merkle Nrma (`mdmerklenrma`) - story has 113 characters (the place check needs 120 to 620)
+## Merkle Nrma (`mdmerklenrma`) - story has 104 characters (the place check needs 120 to 620)
 
-Story: Merkle Nrma is located in Maryland, USA. It is home to species such as the whitetaileddee, groundhog, and redfox.
+Story: Merkle Nrma is located in Maryland, USA. It is home to species such as the whitetaileddee and groundhog.
 
-Why: It supports a variety of wildlife recorded in GBIF within about 1.5 km of the park location.
+Why: The park provides a location where species like the whitetaileddee, groundhog, and easternbluebir are recorded.
 
-## Morgan Run Nea (`mdmorganrunnea`) - story has 115 characters (the place check needs 120 to 620)
+## Morgan Run Nea (`mdmorganrunnea`) - story has 43 characters (the place check needs 120 to 620)
 
-Story: Morgan Run Nea is located in Maryland, USA. Animals such as the whitetaileddee and easterncottont live in the park.
+Story: Morgan Run Nea is located in Maryland, USA.
 
-Why: The park provides a location where species like the whitetaileddee and easterncottont are recorded within about 1.5 km of the park location.
+Why: This park is home to species such as the whitetaileddee and northerncardin.
 
 ## North Point State Park (`mdnorthpoint`) - matters has 67 characters (the place check needs 80 to 520)
 
@@ -214,7 +214,7 @@ Why: It hosts species occurrence records within about 1.5 km of the park locatio
 
 Story: Soldiers Delight Nea is located in Maryland, USA.
 
-Why: The park location is associated with GBIF species occurrence records.
+Why: It contains species records within about 1.5 km of the park location.
 
 ## Tuckahoe Sp (`mdtuckahoesp`) - story has 40 characters (the place check needs 120 to 620)
 
@@ -228,11 +228,11 @@ Story: Wolf Den Run Sp is located in Maryland, USA. It is a place where species 
 
 Why: It records species occurrence records within about 1.5 km of the park location.
 
-## Wye Island Nrma (`mdwyeislandnrma`) - story has 107 characters (the place check needs 120 to 620)
+## Wye Island Nrma (`mdwyeislandnrma`) - story has 109 characters (the place check needs 120 to 620)
 
-Story: Wye Island Nrma is located in Maryland, USA. It is home to species such as the whitetaileddee and whiteoak.
+Story: Wye Island Nrma is located in Maryland, USA. It is home to species such as whitetaileddee and easterncottont.
 
-Why: It supports a local ecosystem that includes the whitetaileddee and other recorded species in the area.
+Why: It shelters various animals and plants recorded within the park.
 
 ## Allagash Wilderness Waterway State Park (`meallagashwilderne`) - matters has 71 characters (the place check needs 80 to 520)
 

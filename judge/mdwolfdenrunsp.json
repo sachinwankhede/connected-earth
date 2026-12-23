@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the location and species list provided in the source data, and the language is appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Wolf Den Run Sp is located in Maryland, USA. It is home to species such as the blackraspberry, whitetaileddee, and scarlettanager.",
+ "matters": "The park supports a local community of plants and animals that interact with soil and sunlight in Maryland, USA.",
+ "id": "mdwolfdenrunsp",
+ "name": "Wolf Den Run Sp",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1288,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 1336,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1288
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T17:12:58+00:00"
+}

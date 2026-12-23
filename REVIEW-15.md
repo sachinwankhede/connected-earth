@@ -1,5 +1,11 @@
 # REVIEW-15.md
 
+## Heeia Kea Valley Nature Park (undevel) (`hiheeiakeavalleyna`)
+
+**Story** (12 words): Heeia Kea Valley Nature Park is a forest located in Hawaii, USA.
+
+**Why it matters** (8 words): The park provides a home for various species.
+
 ## Kaena Point State Park (`hikaenapoint`)
 
 **Story** (21 words): Kaena Point State Park is a forest located in Hawaii, USA. It is home to plants such as yellowilima and bayhops.
@@ -83,10 +89,4 @@
 **Story** (27 words): Wahiawa Freshwater State Recreation Area is a forest located in Hawaii, USA. It is home to many species such as the wild boar and the Japanese white-eye.
 
 **Why it matters** (24 words): The park supports various interactions between species, such as the Gulf Fritillary eating wild passion fruit and being preyed on by the green anole.
-
-## Waiʻanapanapa State Park (`hiwaianapanapa`)
-
-**Story** (31 words): Waiʻanapanapa State Park is a 122-acre state park in Hana, on the island of Maui, in Hawaii. Its natural features include coastal mesic forests, seabird colonies, lava tubes, and anchialine pools.
-
-**Why it matters** (26 words): The anchialine tide pools at the park turn red several times a year due to the arrival of shrimp species like Halocaridina rubra and Metabetaeus lohena.
 

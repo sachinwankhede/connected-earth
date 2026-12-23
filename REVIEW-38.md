@@ -1,5 +1,77 @@
 # REVIEW-38.md
 
+## Bushy Lake State Natural Area (`ncbushylake`)
+
+**Story** (22 words): Bushy Lake State Natural Area is located in North Carolina, USA. Animals that live there include the black bear and the cottonmouth.
+
+**Why it matters** (17 words): It is home to recorded species such as the black bear and cottonmouth within the park location.
+
+## Carvers Creek State Park (`nccarverscreek`)
+
+**Story** (45 words): Carvers Creek State Park is a North Carolina state park covering 4,530 acres in the Sandhills region of the United States. Located north of Fayetteville in Cumberland County, it covers lands around Carvers Creek and is divided into Long Valley Farm and the Sandhills Property.
+
+**Why it matters** (21 words): The park covers lands around Carvers Creek, which is a tributary of the Cape Fear River, and it borders Fort Bragg.
+
+## Chimney Rock State Park (`ncchimneyrock`)
+
+**Story** (42 words): Chimney Rock State Park is a North Carolina state park located in Chimney Rock, Rutherford County, North Carolina in the United States. The park covers 8,014 acres and features a 315-foot gneiss monolith named Chimney Rock, a 404-foot waterfall, and hiking trails.
+
+**Why it matters** (27 words): The area provides habitat for rare flowers, diverse forest communities, endangered bats and salamanders, unique cave-dwelling invertebrates, and birds such as peregrine falcons and migratory neotropical species.
+
+## Crowders Mountain State Park (`nccrowdersmountain`)
+
+**Story** (41 words): Crowders Mountain State Park is a 5,217-acre North Carolina state park in Gaston County. It includes the peaks of Crowder's Mountain and The Pinnacle, which are protected due to significant natural communities, plants and animals, intrinsic beauty, and unique recreational opportunities.
+
+**Why it matters** (24 words): In the year 2000, additional land officially connected the park with Kings Mountain State Park and Kings Mountain National Military Park in South Carolina.
+
+## Dismal Swamp State Park (`ncdismalswamp`)
+
+**Story** (46 words): Dismal Swamp State Park is a North Carolina state park located in Camden County, North Carolina, on the North Carolina/Virginia border. Created in 1974 and opened in 2008, it covers 14,432 acres of protected land. Blackberry and blueberry patches line the trails, attracting American black bears.
+
+**Why it matters** (22 words): The park provides a habitat for several rare species, including white cedars that support nesting black-throated green warblers and Hessel's hairstreak butterflies.
+
+## Elk Knob State Park (`ncelkknob`)
+
+**Story** (46 words): Elk Knob State Park covers 4,423 acres in Watauga County, North Carolina, in the United States. Opened in 2003, it protects Elk Knob, the third highest peak in Watauga County. The park provides a habitat for the American black bear, bobcat, white-tailed deer, and wild turkeys.
+
+**Why it matters** (38 words): It is home to the headwaters of the North Fork New River, a tributary of the New River, one of the oldest rivers in the world. The location atop an amphibolite peak supports rare plants and diverse species.
+
+## Eno River State Park (`ncenoriver`)
+
+**Story** (40 words): Eno River State Park covers 4,319 acres of Durham and Orange Counties in North Carolina, USA. Together with an adjoining city park, it preserves over 14 miles of the Eno River. It features hiking trails, canoe launches, and historic structures.
+
+**Why it matters** (29 words): Efforts to protect the area started after a reservoir was proposed in the river valley. The state approved the park in 1973 to preserve the river and surrounding lands.
+
+## Gorges State Park (`ncgorges`)
+
+**Story** (40 words): Gorges State Park is a North Carolina state park in Transylvania County, North Carolina in the United States. It is a 7,709-acre state park that stands as a second growth forest and is home to black bear and white-tailed deer.
+
+**Why it matters** (31 words): Along with other conservation lands, it is part of a conservation corridor stretching along the NC/SC state line and provides the principal access to the Horsepasture River on adjoining public lands.
+
+## Hanging Rock State Park (`nchangingrock`)
+
+**Story** (41 words): Hanging Rock State Park is a 9,011-acre North Carolina state park located in Stokes County in the United States. Established in 1936, the park features scenic ridges, waterfalls, and Moore's Knob, which is the highest point in the Sauratown Mountain Range.
+
+**Why it matters** (32 words): Due to its unique location, the park is home to flora more commonly found in the westernmost part of the state, as well as the rare Wehrle's salamander and nesting peregrine falcons.
+
+## Lake James State Park (`nclakejames`)
+
+**Story** (38 words): Lake James State Park is a North Carolina state park located in Burke and McDowell counties, North Carolina in the United States near Nebo, North Carolina. Started in 1987, it covers 3,743 acres and borders 6,510-acre Lake James.
+
+**Why it matters** (20 words): The further conservation, preservation, and protection of the park is formally supported by the Friends of Lake James State Park.
+
+## Lake Phelps State Lake (`nclakephelpsstatel`)
+
+**Story** (24 words): Lake Phelps State Lake is located in North Carolina, USA. Animals recorded near the park location include the black bear and the timber rattlesnake.
+
+**Why it matters** (17 words): The park provides a habitat for various species recorded within about 4.0 km of the park location.
+
+## Lake Waccamaw State Park (`nclakewaccamaw`)
+
+**Story** (34 words): Lake Waccamaw State Park is a North Carolina state park located in Columbus County, United States, near the town of Lake Waccamaw. It covers 2,398-acre along the shores of Lake Waccamaw, a Carolina bay.
+
+**Why it matters** (28 words): The U.S. Geological Survey has interpreted the Carolina Bays as relict thermokarst lakes that formed several thousands of years ago when the climate was colder, drier, and windier.
+
 ## Lumber River State Park (`nclumberriver`)
 
 **Story** (50 words): Lumber River State Park is located in North Carolina's Coastal Plain. Established in 1989, it covers 13,659 acres along a 115-mile stretch of the Lumber River. The area provides a habitat for plants and animals such as the American alligator, white-tailed deer, American black bear, beavers, and northern river otters.
@@ -17,76 +89,4 @@
 **Story** (49 words): Morrow Mountain State Park is a state park in Stanly County, North Carolina, U.S., located within the Uwharrie Mountains. Development began in the 1930s, and the park opened to the public in the summer of 1939. It is named for James McKnight Morrow, who donated land to the State.
 
 **Why it matters** (24 words): The park contains the Yadkin-Pee Dee River, one of central North Carolina's largest river systems. It also preserves ancient volcanic rocks and regional history.
-
-## Mount Mitchell State Park (`ncmountmitchell`)
-
-**Story** (51 words): Mount Mitchell State Park is a 4,789-acre North Carolina state park established in 1915 in the United States. It includes the peak of Mount Mitchell, which is the highest peak east of the Mississippi River. The park also encompasses several other peaks that top out at over 6,000 feet in elevation.
-
-**Why it matters** (38 words): Lower Creek flows across the main trail and is one of the highest elevation perennial streams in the Appalachians. The park is home to various animal and plant species such as the American red squirrel and Red Spruce.
-
-## Pettigrew State Park (`ncpettigrew`)
-
-**Story** (44 words): Pettigrew State Park is a North Carolina State Park in Tyrrell and Washington counties, United States. Covering 5,951 acres around Lake Phelps and the Scuppernong River, it surrounds one of the oldest lakes in the eastern United States and features an abundance of wildlife.
-
-**Why it matters** (34 words): Lake Phelps is a primary wintering location for several types of waterfowl, including Canada geese and Tundra swans. The park also shelters woodland creatures commonly found along the east coast of the United States.
-
-## Raven Rock State Park (`ncravenrock`)
-
-**Story** (44 words): Raven Rock State Park is a North Carolina state park located in the United States along the banks of the Cape Fear River. It features an immense crystalline structure called Raven Rock that rises to 150 feet and stretches for more than a mile.
-
-**Why it matters** (35 words): The underlying rocks of the area were formed more than 400 million years ago by intense heat and pressure, and the park sits along the fall line where foothills give way to the coastal plain.
-
-## South Mountains State Park (`ncsouthmountains`)
-
-**Story** (35 words): South Mountains State Park covers 20,949 acres in North Carolina, United States, near Connellys Springs. It includes part of the South Mountains, which are the highest peaks in the foothills of the Blue Ridge Mountains.
-
-**Why it matters** (27 words): The steep, rugged mountains encompass 100,000 acres in Burke, Cleveland and Rutherford counties. Water winding through the park to the Catawba River cuts deep into the terrain.
-
-## Stone Mountain State Park (`ncstonemountain`)
-
-**Story** (46 words): Stone Mountain State Park is a 14,353-acre North Carolina state park in North Carolina, USA. Its centerpiece is Stone Mountain, a dome of exposed granite rising sharply over 600 feet above the surrounding terrain. The mountain is known for its barren sides and distinctive brown-gray color.
-
-**Why it matters** (26 words): Because the mountain is the best example of a monadnock in massive granite in North Carolina, it was designated a National Natural Landmark in May 1974.
-
-## William B. Umstead State Park (`ncwilliambumstead`)
-
-**Story** (39 words): William B. Umstead State Park is a North Carolina state park in the United States. It covers 5,442 acres nestled between the expanding cities of Raleigh, Cary, and Durham. Part of the East Coast Greenway runs through the park.
-
-**Why it matters** (35 words): The park is part of the Southeastern mixed forests ecoregion. It contains the Piedmont Beech Natural Area, which is a National Natural Landmark that protects a mixed mesophytic forest and maturing stands of beech trees.
-
-## Cross Ranch State Park (`ndcrossranch`)
-
-**Story** (49 words): Cross Ranch State Park is a public recreation area covering 569 acres on the west bank of the Missouri River in Oliver County, North Dakota. The state park and nature preserve provide 16 miles of trails for hiking and cross-country skiing, and offer kayaking, canoeing, cabins, yurts, and campsites.
-
-**Why it matters** (40 words): The Nature Conservancy's Cross Ranch Nature Preserve lies adjacent to the state park and features a roaming herd of more than 200 adult bison. The land was part of an 11,000-acre ranch owned in the late 1800s by A.G. Gaines.
-
-## Fort Abraham Lincoln State Park (`ndfortabrahamlinco`)
-
-**Story** (38 words): Fort Abraham Lincoln State Park is a North Dakota state park located 7 miles south of Mandan, United States. The park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House.
-
-**Why it matters** (23 words): President Theodore Roosevelt signed the deed to the original fort's land over to the state as Fort Abraham Lincoln State Park in 1907.
-
-## Fort Ransom State Park (`ndfortransom`)
-
-**Story** (35 words): Fort Ransom State Park is a public recreation area located in North Dakota, USA, within the Sheyenne River Valley. The state park preserves two homesteader farms called the Bjone House and the Andrew Sunne farm.
-
-**Why it matters** (28 words): The park features a visitors center that interprets the lives of the area's nineteenth-century sodbusters and the Mound Builders who lived here from 5000 to 8000 years ago.
-
-## Icelandic State Park (`ndicelandic`)
-
-**Story** (37 words): Icelandic State Park is a public recreation area encompassing more than 900 acres in North Dakota, USA. Established in 1964, the park sits on the north shore of Lake Renwick and features the Gunlogson State Nature Preserve.
-
-**Why it matters** (24 words): The Gunlogson State Nature Preserve is an arboretum and nature preserve dominated by mature elm and basswood along both banks of the Tongue River.
-
-## Lake Metigoshe State Park (`ndlakemetigoshe`)
-
-**Story** (52 words): Lake Metigoshe State Park covers some 1,500 acres on the shores of Lake Metigoshe in the Turtle Mountains, North Dakota. Formally established on February 17, 1937, the park was developed by workers with the WPA beginning in 1934. The name Lake Metigoshe derives from an Ojibwe phrase meaning clearwater lake of scrub-oaks.
-
-**Why it matters** (36 words): The state park lies adjacent to the southwest corner of the much larger Turtle Mountain Provincial Park in Manitoba. It also features the Turtle Mountain Outdoor Learning Center, which offers ecology, conservation, and outdoor recreation programs.
-
-## Lake Sakakawea State Park (`ndlakesakakawea`)
-
-**Story** (48 words): Lake Sakakawea State Park is a public recreation area occupying 739 acres on the southern shore of Lake Sakakawea in Mercer County, North Dakota, United States. The park was originally developed by the U.S. Army Corps of Engineers as Garrison Lake State Park before being renamed in 1973.
-
-**Why it matters** (17 words): The park offers hiking trails that include the western terminus of the North Country National Scenic Trail.
 

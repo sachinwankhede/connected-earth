@@ -1,5 +1,77 @@
 # REVIEW-33.md
 
+## Cuivre River State Park (`mocuivreriver`)
+
+**Story** (52 words): Cuivre River State Park covers more than 6,400 acres northeast of the city of Troy in the Lincoln Hills region of northeastern Missouri, United States. Its rugged landscapes range from native grasslands and savannas to limestone bluffs overlooking forested hills. The park began as a federal recreation demonstration area in the 1930s.
+
+**Why it matters** (32 words): It encompasses the Lincoln Hills Natural Area and two designated wild areas named Big Sugar Creek and Northwoods. The park offers an extensive system of hiking trails plus swimming and camping facilities.
+
+## Current River State Park (`mocurrentriver`)
+
+**Story** (38 words): Current River State Park is a public recreation area occupying 839 acres along the Current River in Shannon County, Missouri. The park consists of land and buildings originally developed as the Alton Club in the 1930s and 1940s.
+
+**Why it matters** (18 words): Rustic buildings associated with the Alton Club were added to the National Register of Historic Places in 2005.
+
+## Edward "ted" and Pat Jones-confluence Point State Park (`moedwardtedandp`)
+
+**Story** (15 words): Edward "ted" and Pat Jones-confluence Point State Park is a forest located in Missouri, USA.
+
+**Why it matters** (28 words): The park is in Missouri, USA, where state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+
+## Elephant Rocks State Park (`moelephantrocks`)
+
+**Story** (46 words): Elephant Rocks State Park is a geologic reserve in the Saint Francois Mountains in the U.S. state of Missouri. It features large granite boulders formed 1.4 billion years ago that resemble a train of pink circus elephants. The land was donated to the state in 1967.
+
+**Why it matters** (24 words): The park preserves a unique outcropping of Precambrian granite and includes an abandoned quarry. It is managed by the Missouri Department of Natural Resources.
+
+## Finger Lakes State Park (`mofingerlakes`)
+
+**Story** (59 words): Finger Lakes State Park is an unusual public recreation area in Boone County near the city of Columbia, Missouri, because the site was reclaimed after having been strip mined for coal. It consists of 1,138 acres and is adjacent to the Rocky Fork Lakes Conservation Area. The park features many hills and gullies crossed by trails for off-road vehicles.
+
+**Why it matters** (31 words): The park is one of two state parks in Missouri used for off-road vehicles. Its history is connected to mining, and it demonstrates the conversion of strip-mined land to recreational use.
+
+## George Washington Carver National Monument (`mogeorgewashington`)
+
+**Story** (43 words): George Washington Carver National Monument is located in Newton County, Missouri, United States. Founded on July 14, 1943, by Franklin Delano Roosevelt, the 240-acre park preserves the boyhood home of George Washington Carver. His boyhood home consists of rolling hills, woodlands, and prairies.
+
+**Why it matters** (39 words): The site is dedicated to George Washington Carver and includes his preserved childhood home, the 1881 Moses Carver house, and the Carver cemetery. It was the first national monument dedicated to an African American and first to a non-president.
+
+## Graham Cave State Park (`mograhamcave`)
+
+**Story** (52 words): Graham Cave State Park is a public recreation area consisting of 386 acres located in the U.S. state of Missouri in Montgomery County. The park includes the 82-acre Graham Cave Glades Natural Area which protects sandstone and dolomite glades. Its namesake cave has an entrance 120 feet wide and 60 feet high.
+
+**Why it matters** (35 words): The park protects an historically important Pre-Columbian archaeological site dating back to as early as 10,000 years ago. It was the first archaeological site in the United States to be designated a National Historical Landmark.
+
+## Grand Gulf State Park (`mograndgulf`)
+
+**Story** (11 words): Grand Gulf State Park is a forest located in Missouri, USA.
+
+**Why it matters** (12 words): The park is part of the state parks system of Missouri, USA.
+
+## Great River National Wildlife Refuge (`mogreatriver`)
+
+**Story** (41 words): The Great River National Wildlife Refuge protects approximately 11,600 acres along 120 miles of the Mississippi River, stretching north of St. Louis, Missouri. Three separate units are located in the floodplain, on both the Illinois and Missouri sides of the river.
+
+**Why it matters** (34 words): In 1998, the refuge was designated as a globally Important Bird Area, due to its value to shorebirds, songbirds, and waterfowl. Its proximity to St. Louis provides excellent educational opportunities to a large population.
+
+## Ha Ha Tonka State Park (`mohahatonka`)
+
+**Story** (28 words): Ha Ha Tonka State Park is located in Missouri, USA. It features the ruins of an early 20th-century stone mansion modeled after European castles of the 16th century.
+
+**Why it matters** (25 words): The park features caves, sinkholes, and bluffs overlooking the lake, serving as a prominent example of karst topography shaped by the dissolution of soluble bedrock.
+
+## Harry S Truman State Park (`moharrystruman`)
+
+**Story** (26 words): Harry S Truman State Park occupies 1,440 acres on a peninsula on Truman Lake in Missouri, USA. The park is a public recreation area near Warsaw.
+
+**Why it matters** (9 words): Truman Lake is an impoundment of the Osage River.
+
+## Hawn State Park (`mohawn`)
+
+**Story** (43 words): Hawn State Park is a forest located in Missouri, USA. The nearly 5,000 acres include three state-designated natural areas: Pickle Creek, LaMotte Sandstone Barrens, and Botkins Pine Woods. The first 1500 acres were willed to the state in 1952 by Helen Coffer Hawn.
+
+**Why it matters** (25 words): The park includes three state-designated natural areas: Pickle Creek, LaMotte Sandstone Barrens, and Botkins Pine Woods. Orchid Valley is also considered part of the park.
+
 ## Johnson's Shut-Ins State Park (`mojohnsonsshutins`)
 
 **Story** (35 words): Johnson's Shut-Ins State Park covers 9,432 acres on the East Fork Black River in Reynolds County, Missouri. The state park features shut-ins where the river cascades over smooth-worn igneous rock, creating a natural water park.
@@ -17,76 +89,4 @@
 **Story** (33 words): Lake of The Ozarks State Park is a forest located in Missouri, USA. It is part of the system administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
 **Why it matters** (20 words): The park belongs to the state parks system of Missouri, which includes a total of 93 parks and historic sites.
-
-## Lake Wappappello State Park (`molakewappappello`)
-
-**Story** (22 words): Lake Wappappello State Park is located in Missouri, USA. It is part of the state parks and state historic sites in Missouri.
-
-**Why it matters** (27 words): In the U.S. state of Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
-
-## Lewis and Clark State Park (`molewisandclark`)
-
-**Story** (12 words): Lewis and Clark State Park is a forest located in Missouri, USA.
-
-**Why it matters** (27 words): In the U.S. state of Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
-
-## Long Branch State Park (`molongbranch`)
-
-**Story** (53 words): Long Branch State Park occupies 1,828 acres adjacent to the Long Branch Reservoir in Macon County, Missouri. Created in 1983, the public recreation area consists of three units located some two miles west of Macon. The large public acreage surrounding the lake provides opportunities for viewing white-tailed deer, wild turkey, and migratory waterfowl.
-
-**Why it matters** (19 words): The park provides opportunities for viewing white-tailed deer, wild turkey, and migratory waterfowl in the U.S. state of Missouri.
-
-## Meramec State Park (`momeramec`)
-
-**Story** (37 words): Meramec State Park is a public recreation area located near Sullivan, Missouri, along the Meramec River. Acquired by the state in 1927, the park features diverse ecosystems such as hardwood forests and glades, alongside over 40 caves.
-
-**Why it matters** (33 words): The park borders the Meramec Conservation Area. It was once threatened by a dam project that would have permanently flooded much of the area and imperiled many species, including the endangered Indiana bat.
-
-## Middle Mississippi River National Wildlife Refuge (`momiddlemississippi`)
-
-**Story** (38 words): The Middle Mississippi River National Wildlife Refuge is located on the Mississippi River downstream from St. Louis, Missouri, and was established in May 2000. It consists of three parcels of Mississippi River bottomland, nearly all of it wetland.
-
-**Why it matters** (30 words): This refuge was created in response to the Great Flood of 1993, and the Fish and Wildlife Service plans to slowly return the parcels to the status of semi-natural bottomlands.
-
-## Morris State Park (`momorris`)
-
-**Story** (29 words): Morris State Park is a public recreation area consisting of 161 acres in Dunklin County, Missouri. It was donated to the state in 1999 by businessman Jim D. Morris.
-
-**Why it matters** (19 words): The state park preserves a section of Crowley's Ridge, a unique geologic feature of southeast Missouri and northeast Arkansas.
-
-## Onondaga Cave State Park (`moonondagacave`)
-
-**Story** (40 words): Onondaga Cave State Park is a Missouri state park located on the Meramec River approximately 5 miles southeast of the village of Leasburg. The park was established in 1982. Park activities include cave tours, camping, fishing, hiking, picnicking, and swimming.
-
-**Why it matters** (28 words): The park features a cave system whose name was chosen in 1904 and named for an Iroquois tribe, with the translation of Onondaga meaning People of the Mountain.
-
-## Ozark Cavefish National Wildlife Refuge (`moozarkcavefish`)
-
-**Story** (38 words): The Ozark Cavefish National Wildlife Refuge is a 40-acre National Wildlife Refuge located in Lawrence County, Missouri, west of Springfield. The United States Fish and Wildlife Service acquired the land in 1991 to protect the endangered Ozark cavefish.
-
-**Why it matters** (19 words): The refuge is home to the endangered Ozark cavefish, and Turnback Cave provides habitat for the endangered gray bat.
-
-## Pershing State Park (`mopershing`)
-
-**Story** (48 words): Pershing State Park is a public recreation area covering more than 5,000 acres in Linn County, Missouri, USA. The state park features meandering Locust Creek with its wet prairie, marshes, and bottomland forests, and it includes two burial mounds estimated to be between 1,000 and 2,000 years old.
-
-**Why it matters** (30 words): The trail area has been designated an Important Bird Area by the National Audubon Society, and the Locust Creek Riparian Trail links the park to the Fountain Grove Conservation Area.
-
-## Pilot Knob National Wildlife Refuge (`mopilotknob`)
-
-**Story** (42 words): Pilot Knob National Wildlife Refuge covers the 90-acre summit of Pilot Knob in Missouri, USA. The mountain features a large deposit of iron ore in its upper regions. The summit is home for nearly one-third of the world population of Indiana bats.
-
-**Why it matters** (32 words): The refuge matters because the bats hibernate in the abandoned mine workings left from 19th-century mining. The land is closed to the public to protect the habitat for the endangered Indiana bat.
-
-## Pomme de Terre State Park (`mopommedeterre`)
-
-**Story** (37 words): Pomme de Terre State Park is a public recreation area located on Pomme de Terre Lake in Hickory County in Missouri, USA. It consists of 734.44 acres and features a marina, campgrounds, swimming beaches, and hiking trails.
-
-**Why it matters** (25 words): The park is located in Missouri, USA and is part of a state parks system that includes thousands of campsites, cabins, and miles of trails.
-
-## Prairie State Park (`moprairie`)
-
-**Story** (37 words): Prairie State Park is located in Barton County, Missouri, encompassing nearly 4,000 acres of grasslands and woodlands. Captive wild bison and elk roam the park, with the bison herd containing about 100 individuals as of spring 2021.
-
-**Why it matters** (32 words): The state park preserves much of the few remaining acres of tallgrass prairie in the state. It is in the central forest-grasslands transition ecoregion of the temperate grasslands, savannas and shrublands biome.
 

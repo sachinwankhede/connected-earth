@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "whitetaileddee"
+ ],
+ "reason": "The text uses a truncated or misspelled name for the white-tailed deer that is not standard for a children's atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "C. Bickham Dickson Park is located in Louisiana, USA. Species recorded near the location include the bobcat, raccoon, and whitetaileddee.",
+ "matters": "The area supports species occurrence records and biotic interactions tracked within about 1.5 km of the park location.",
+ "id": "lacbickhamdicksonp",
+ "name": "C. Bickham Dickson Park - In Bossier Ph.",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1841,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1886,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1841
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T17:11:40+00:00",
+ "rejected": "whitetaileddee"
+}

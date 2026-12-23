@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The information provided in the texts is accurate and supported by the source text, and the language is appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lake Cumberland State Resort Park is a public recreation area located in Russell County, Kentucky, United States. The state park encompasses 3,117 acres.",
+ "matters": "The major feature of the park is Lake Cumberland, which covers approximately 50,250 acres.",
+ "id": "kylakecumberlandst",
+ "name": "Lake Cumberland State Resort Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1394,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 1442,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1394
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T17:11:24+00:00"
+}

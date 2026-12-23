@@ -1,14 +1,14 @@
 {
- "story": "Ha'ena State Park is a state park on the north shore of the Hawaiian island of Kaua'i. Covering 230 acres, it is often called the end of the road and provides access to beaches, trails, and ancient Hawaiian sites including sea caves estimated to be more than 4,000 years old.",
- "matters": "The park is a destination management example for state parks that are environmentally, culturally, or historically unique. It features archaeological sites associated with the hula and marks the terminus of the Kuhio Highway.",
+ "story": "Ha'ena State Park is a state park on the north shore of the Hawaiian island of Kaua'i. Covering 230 acres, the park provides access to beaches, trails, and ancient Hawaiian sites including sea caves estimated to be more than 4,000 years old.",
+ "matters": "The park provides the Kalalau Trail trailhead, which is the only land access to Na Pali Coast State Park. It is an environmentally, culturally, and historically unique destination management example for state parks.",
  "id": "hihaena",
  "name": "Ha'ena State Park",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 3170,
-  "candidatesTokenCount": 117,
-  "totalTokenCount": 3287,
+  "candidatesTokenCount": 110,
+  "totalTokenCount": 3280,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -17,6 +17,6 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T12:27:13+00:00",
+ "at": "2026-12-23T17:00:44+00:00",
  "rejected": "names not in the research text: Kaua'i"
 }

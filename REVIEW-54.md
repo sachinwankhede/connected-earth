@@ -1,5 +1,77 @@
 # REVIEW-54.md
 
+## Great Smoky Mountains (`smokies`)
+
+**Story** (50 words): Great Smoky Mountains National Park is a national park of the United States in the southeast, with parts in North Carolina and Tennessee. The park encompasses 522,419 acres and is internationally recognized for its mountains, waterfalls, biodiversity, and forests. The park was chartered by the United States Congress in 1934.
+
+**Why it matters** (30 words): The park is internationally recognized for its mountains, waterfalls, biodiversity, and forests, and was designated as a UNESCO World Heritage Site in 1983 and an International Biosphere Reserve in 1988.
+
+## Urban St. Louis (`stlurban`)
+
+**Story** (58 words): Urban St. Louis is located in Missouri, USA, with coordinates 38.63, -90.25. It is home to Forest Park, a public park in western St. Louis covering 1,326 acres that opened in 1876. The park features meadows, trees, ponds, lakes, and freshwater streams, and has restored prairie and wetlands areas that attract a greater variety of birds and wildlife.
+
+**Why it matters** (32 words): The park's restored natural habitats reduce flooding and attract an increased variety of birds and wildlife. These habitats provide homes for many species, including urban coyotes, peregrine falcons, Cooper's hawks, and raccoons.
+
+## Big Hill Pond State Park (`tnbighillpond`)
+
+**Story** (30 words): Big Hill Pond State Park is located in the southwestern part of McNairy County in southwestern Tennessee. The park covers an area of 4,138 acres and features Travis McNatt Lake.
+
+**Why it matters** (25 words): The floodplains of the Tuscumbia River and Cypress Creek contain small oxbow lakes and sloughs that provide desirable habitat for waterfowl, other wildlife, and fish.
+
+## Big Ridge State Park (`tnbigridge`)
+
+**Story** (50 words): Big Ridge State Park is a state park in Union County, Tennessee, in the southeastern United States, covering 3,687 acres on the southern shore of the Norris Reservoir. Most of the park is coated in a second-growth southern hardwood forest. Wildlife species include white-tail deer, beaver, heron, and wood duck.
+
+**Why it matters** (20 words): Migrating bald eagles and golden eagles are occasionally spotted in winter. The park is located in the Appalachian Ridge-and-Valley range.
+
+## Chickasaw State Park (`tnchickasaw`)
+
+**Story** (42 words): Chickasaw State Park is a state park located in Chester County, Tennessee, in the Southeastern United States. The park consists of 1,280 acres amidst a 14,384 acres state forest and includes Lake Placid, Lake Lajoie, and some of West Tennessee's highest areas.
+
+**Why it matters** (16 words): The park was named for the Chickasaw Indians who once inhabited West Tennessee and Northern Mississippi.
+
+## Cumberland Trail (`tncumberlandtrail`)
+
+**Story** (22 words): Cumberland Trail went through Cumberland Gap and is now part of the Justin P. Wilson Cumberland Trail State Park in Tennessee, USA.
+
+**Why it matters** (15 words): Cumberland Road is also called Cumberland Trail and is now part of the National Road.
+
+## Edgar Evins State Park (`tnedgarevins`)
+
+**Story** (30 words): Edgar Evins State Park is a state park in DeKalb County, Tennessee, in the southeastern United States. The park consists of 6,300 acres along the shores of Center Hill Lake.
+
+**Why it matters** (17 words): Most of the park is coated in a second-growth hardwood forest typical of the Eastern Highland Rim.
+
+## Fort Pillow State Historic Park (`tnfortpillow`)
+
+**Story** (46 words): Fort Pillow State Historic Park is located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre park preserves the American Civil War site of the Battle of Fort Pillow and features historic earthworks, a museum, and interpretive sites.
+
+**Why it matters** (30 words): The site is rich in historic and archaeological significance, preserving the earthworks of a fort built in 1861 that controlled traffic on the Mississippi River during the American Civil War.
+
+## Frozen Head State Park (`tnfrozenhead`)
+
+**Story** (36 words): Frozen Head State Park and Natural Area is located in Morgan County, Tennessee, in the southeastern United States. The park consists of approximately 24,000 acres, and its namesake mountain is the highest peak at 3,324 feet.
+
+**Why it matters** (28 words): The park allows a mature forest habitat to develop, featuring a mixed mesophytic forest in the lower elevations that gives way to an oak forest along mountain slopes.
+
+## Henry Horton State Park (`tnhenryhorton`)
+
+**Story** (49 words): Henry Horton State Park is a state park located near Chapel Hill, Tennessee, on the Duck River. Covering approximately 1000 acres, it was constructed in the 1960s on the estate of the former Governor of Tennessee Henry Horton. The park offers outdoor recreational activities and features four hiking trails.
+
+**Why it matters** (28 words): The park includes hiking trails that traverse habitats ranging from oak-hickory forest to cedar glades. It also features trails that follow the Duck River among second growth woods.
+
+## Long Hunter State Park (`tnlonghunter`)
+
+**Story** (45 words): Long Hunter State Park is a state park located in Davidson County and Rutherford County, Tennessee, in the southeastern United States. It consists of approximately 2,600 acres and is mostly situated along the eastern shores of Percy Priest Lake. The park officially opened in 1978.
+
+**Why it matters** (39 words): Native Americans were hunting in the Stones River Basin as early as 12,000 years ago, as evidenced by flint tools found on the grounds of Long Hunter State Park. The park also manages Sellars Farm, a state archaeological area.
+
+## Montgomery Bell State Park (`tnmontgomerybell`)
+
+**Story** (30 words): Montgomery Bell State Park is a Tennessee state park in Burns, Tennessee, United States. The park covers 3,782 acres and is known as the birthplace of the Cumberland Presbyterian Church.
+
+**Why it matters** (25 words): The entire course is heavily wooded and features an abundance of wildlife. Common game fish in the lakes include crappie, channel catfish, bluegill and shellcracker.
+
 ## Natchez Trace State Park (`tnnatcheztrace`)
 
 **Story** (44 words): Natchez Trace State Park is a state park located in western Tennessee, in the United States. It covers more than 48,000 acres and was named for the historic Natchez Trace woodland path. The area includes several wilderness trails, camping, horseback riding, and waterfront activities.
@@ -17,76 +89,4 @@
 **Story** (45 words): Norris Dam State Park consists of 4,038 acres in Anderson County and Campbell County, Tennessee, in the southeastern United States. The park is situated along the shores of Norris Lake, an impoundment of the Clinch River created by the completion of Norris Dam in 1936.
 
 **Why it matters** (31 words): Most of the park is coated by an Appalachian oak-pine forest within the Appalachian Ridge-and-Valley Range. Other protected areas nearby include Chuck Swan State Forest and Cove Creek Wildlife Management Area.
-
-## Panther Creek State Park (`tnpanthercreek`)
-
-**Story** (31 words): Panther Creek State Park is a state park in Morristown, Tennessee, United States. It has an area of approximately 1,444 acres and is located prominently on the shore of Cherokee Lake.
-
-**Why it matters** (16 words): The park offers a variety of recreational activities and features over 30 miles of hiking trails.
-
-## Pickett (`tnpickett`)
-
-**Story** (23 words): Pickett is located in Tennessee, USA. Species recorded within about 2.2 km of the park location include black bear, white-tailed deer, and deermouse.
-
-**Why it matters** (13 words): The location shelters various species recorded in GBIF, contributing to the local ecosystem.
-
-## Pickwick Landing State Park (`tnpickwicklanding`)
-
-**Story** (41 words): Pickwick Landing State Park is a state park located in Hardin County, Tennessee, in the southeastern United States. It sits around the Pickwick Lake impoundment of the Tennessee River. Created in 1969, the park is named for a nineteenth-century riverboat stop.
-
-**Why it matters** (20 words): The park was formed when the State of Tennessee purchased the town of Pickwick Village from the Tennessee Valley Authority.
-
-## Pinson Mounds (`tnpinsonmounds`)
-
-**Story** (29 words): The Pinson Mounds are located in Tennessee, USA, in Madison County. This prehistoric Native American complex includes mounds and an earthen geometric enclosure built during the Middle Woodland period.
-
-**Why it matters** (23 words): The complex is part of Pinson Mounds State Archaeological Park and is the largest group of Middle Woodland mounds in the United States.
-
-## Reelfoot National Wildlife Refuge (`tnreelfoot`)
-
-**Story** (34 words): Reelfoot National Wildlife Refuge covers 10,428 acres in Northwest Tennessee and Western Kentucky, consisting primarily of a buffer zone around Reelfoot Lake. Established in 1941, it formed after the New Madrid earthquakes of 1811-1812.
-
-**Why it matters** (28 words): It is one of the Mississippi River Basin's richest locations for waterfowl, aquatic life, and other wildlife, and uses stricter conservation practices on agricultural land to lessen siltation.
-
-## South Cumberland State Park (`tnsouthcumberland`)
-
-**Story** (34 words): South Cumberland State Park is a state park located in Tennessee, USA, on the Cumberland Plateau. Established in 1978, the park contains 12,166 acres and features over a dozen large waterfalls, including Foster Falls.
-
-**Why it matters** (20 words): The park protects a series of unique ecosystems on the escarpments and in the ravines of the Southern Cumberland Plateau.
-
-## Tims Ford State Park (`tntimsford`)
-
-**Story** (39 words): Tims Ford State Park is situated in Tennessee, USA, in Franklin County on the north shore of Tims Ford Lake. Opened in 1978, the state park covers 3,546 acres and features steep terrain located in the Highland Rim province.
-
-**Why it matters** (20 words): The park takes its name from Tims Ford Lake, which was formed by a hydroelectric dam over the Elk River.
-
-## Bastrop State Park (`txbastrop`)
-
-**Story** (33 words): Bastrop State Park is a state park located in Bastrop County, Texas, United States. Established in 1933, it covers 2,054 acres and is notable for its stands of loblolly pines and historic buildings.
-
-**Why it matters** (23 words): The park preserves stands of loblolly pines and is a certified site of the El Camino Real de los Tejas National Historic Trail.
-
-## Big Bend Ranch State Park (`txbigbendranch`)
-
-**Story** (58 words): Big Bend Ranch State Park is located on the Rio Grande in Brewster and Presidio counties, Texas, United States. It is a 311,000-acre state park and the largest state park in Texas, offering a rugged, remote, and scenic wilderness. The area contains Native American rock art sites with a history of indigenous presence dating back thousands of years.
-
-**Why it matters** (26 words): The park shares the Chihuahuan Desert ecosystem with adjacent Big Bend National Park and contains most of the existing populations of the federally threatened Hinckley oak.
-
-## Brazos Bend State Park (`txbrazosbend`)
-
-**Story** (42 words): Brazos Bend State Park is a 4,897-acre state park located along the Brazos River in Texas, United States. Opened in 1984, the park contains coastal prairie, bottomland forest, and wetlands. It is home to wildlife including a large population of American alligator.
-
-**Why it matters** (27 words): The park's recreational opportunities revolve around enjoyment of its diverse ecosystems and species. It is located along the northern vanguard areas of the Central Flyway migratory route.
-
-## Caprock Canyons State Park and Trailway (`txcaprockcanyons`)
-
-**Story** (49 words): Caprock Canyons State Park and Trailway covers 17,500 acres along the eastern edge of the Llano Estacado in Briscoe County, Texas, United States. Opened in 1982, the state park features badlands, a rail trail, and the Clarity Railroad Tunnel, which is occupied by a colony of Mexican free-tailed bats.
-
-**Why it matters** (31 words): The park shelters the official State Bison Herd of Texas, which was designated by the Texas Legislature and has minimal cattle introgression. Black-tailed prairie dogs were also reintroduced to the area.
-
-## Choke Canyon State Park (`txchokecanyon`)
-
-**Story** (44 words): Choke Canyon State Park is a state park near Three Rivers, Texas, United States. It is composed of two units located on Choke Canyon Reservoir. The park features an array of wildlife, including a significant population of American alligator, white-tailed deer, and collared peccary.
-
-**Why it matters** (20 words): The park is a premier birding destination, often visited for sightings of crested caracara, bald eagle, and various bird species.
 

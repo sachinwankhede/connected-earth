@@ -1,5 +1,23 @@
 # REVIEW-23.md
 
+## Green River Lake State Park (`kygreenriverlake`)
+
+**Story** (29 words): Green River Lake State Park is located in Taylor County, Kentucky, four miles south of Campbellsville. Opened in 1969, the park encompasses 1,331 acres and features Green River Lake.
+
+**Why it matters** (23 words): The park provides a public recreation area with a major lake feature that is populated with bass, bluegill, catfish, crappie, walleye, and muskie.
+
+## Jenny Wiley State Resort Park (`kyjennywileystater`)
+
+**Story** (39 words): Jenny Wiley State Resort Park covers 2,871 acres in Kentucky, USA, featuring Dewey Lake as its centerpiece. Founded on January 1, 1954, it was named for pioneer woman Virginia Jenny Wiley. The area lies in a moist Appalachian environment.
+
+**Why it matters** (21 words): The park preserves a moist Appalachian environment that includes Dewey Lake and a trail marking the path Wiley took to escape.
+
+## John James Audubon State Park (`kyjohnjamesaudubon`)
+
+**Story** (36 words): John James Audubon State Park is located in Henderson, Kentucky, just south of the Ohio River. Spanning approximately 700 acres, it consists primarily of hilly forests with old-growth trees and a museum displaying original Audubon art.
+
+**Why it matters** (31 words): Most of the park has been dedicated as a state nature preserve by the Office of Kentucky Nature Preserves. It shelters native plants and animals and provides programs focused on conservation.
+
 ## Kentucky Dam Village State Resort Park (`kykentuckydamvilla`)
 
 **Story** (41 words): Kentucky Dam Village State Resort Park is a public recreation area located on the northern shore of Kentucky Lake in Marshall County, Kentucky, United States. The state park features a convention center, 18-hole golf course, and lighted runway for light aircraft.
@@ -11,6 +29,12 @@
 **Story** (30 words): Lake Barkley State Resort Park is a public recreation area on the eastern shore of Lake Barkley in Trigg County, Kentucky, United States. It sits five miles west of Cadiz.
 
 **Why it matters** (24 words): The state park is one of three Kentucky parks near Land Between the Lakes, which is an isthmus between Kentucky Lake and Lake Barkley.
+
+## Lake Cumberland State Resort Park (`kylakecumberlandst`)
+
+**Story** (23 words): Lake Cumberland State Resort Park is a public recreation area located in Russell County, Kentucky, United States. The state park encompasses 3,117 acres.
+
+**Why it matters** (14 words): The major feature of the park is Lake Cumberland, which covers approximately 50,250 acres.
 
 ## Natural Bridge State Resort Park (`kynaturalbridgesta`)
 
@@ -60,33 +84,9 @@
 
 **Why it matters** (15 words): The state park contains small streams, cypress-tupelo swamps, and both upland and bottomland hardwood forests.
 
-## Chemin-A-Haut State Park (`lacheminahaut`)
+## C. Bickham Dickson Park - In Bossier Ph. (`lacbickhamdicksonp`)
 
-**Story** (39 words): Chemin-A-Haut State Park is a 503-acre site located in northern Morehouse Parish, Louisiana. Much of the park is on a high bluff overlooking winding Bayou Bartholomew. Chemin-A-Haut was one of the earliest additions to the Louisiana State Park system.
+**Story** (20 words): C. Bickham Dickson Park is located in Louisiana, USA. Species recorded near the location include the bobcat, raccoon, and whitetaileddee.
 
-**Why it matters** (33 words): Bayou Bartholomew contains over 115 fish species, one of the highest counts of any stream in North America. The Nature Conservancy in Louisiana acquired the 247-acre DeBlieux tract to add to the park.
-
-## Chicot State Park (`lachicotstateparkd`)
-
-**Story** (44 words): Chicot State Park is located near Ville Platte in South Central Louisiana. Added to the Louisiana State Park system in 1939, this wildlife reserve features rolling hills surrounding Lake Chicot. It is home to wild animals such as whitetail deer, raccoons, coyotes, and bobcats.
-
-**Why it matters** (24 words): The park includes the Louisiana State Arboretum State Preservation Area and its waters provide a habitat for largemouth bass, crappie, bluegill, and red-ear sunfish.
-
-## Fairview-Riverside State Park (`lafairviewriversid`)
-
-**Story** (37 words): Fairview-Riverside State Park is located in Louisiana, United States, 2 miles east of Madisonville. Its 99 acres are set along the banks of the Tchefuncte River. Within the park is the Otis House Museum, built in 1885.
-
-**Why it matters** (32 words): The park provides 100 campsites, a short nature trail, and a boardwalk that reveals forested wetlands along the Tchefuncte River. Visitors go to Fairview-Riverside to camp and for water sports and fishing.
-
-## Lake Bistineau State Park (`lalakebistineau`)
-
-**Story** (38 words): Lake Bistineau State Park is located in Doyline in Webster Parish, in the U.S. state of Louisiana. Opened in 1938, it is one of twenty-two state parks in Louisiana. The park offers over 10 miles of hiking trails.
-
-**Why it matters** (21 words): Lake Bistineau was created by a flood after a log jam in 1800, and construction on a dam began in 1935.
-
-## Lake Bruin State Park (`lalakebruin`)
-
-**Story** (53 words): Lake Bruin State Park is a state park located in Louisiana on the shore of Lake Bruin. The park was initially a fish hatchery operated from 1928 until 1956 before joining the State Parks System. Baldcypress is the major tree in the park, which is home to many species of birds and fish.
-
-**Why it matters** (27 words): Lake Bruin was originally part of the Mississippi River before it changed its course, and the park now provides habitats for local birds, fish, and baldcypress trees.
+**Why it matters** (18 words): The area supports species occurrence records and biotic interactions tracked within about 1.5 km of the park location.
 

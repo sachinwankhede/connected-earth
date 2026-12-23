@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Allagash Wilderness Waterway is a 92.5-mile-long protected area extending from Aroostook County, Maine into Piscataquis County, Maine. It is a ribbon of lakes, ponds, rivers, and streams of the Maine North Woods that includes much of the Allagash River.",
+ "matters": "The waterway was traveled by the Wolastoqiyik first nation and was a source of furs as trade with European fish-drying outports became important through the 16th and 17th centuries.",
+ "id": "meallagashwilderne",
+ "name": "Allagash Wilderness Waterway State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1907,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1952,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1907
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T17:13:15+00:00"
+}

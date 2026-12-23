@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1130 passed, 162 flagged. Read only these; the judge flags or passes and never edits.
+1140 passed, 164 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -692,6 +692,16 @@ Story: Pine Mountain State Resort Park is located in southeastern Kentucky, Unit
 
 Why: A portion of the park is legally dedicated as a nature preserve by the Office of Kentucky Nature Preserves.
 
+## C. Bickham Dickson Park - In Bossier Ph. (`lacbickhamdicksonp`)
+
+Problems: whitetaileddee
+
+Judge: The text uses a truncated or misspelled name for the white-tailed deer that is not standard for a children's atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: C. Bickham Dickson Park is located in Louisiana, USA. Species recorded near the location include the bobcat, raccoon, and whitetaileddee.
+
+Why: The area supports species occurrence records and biotic interactions tracked within about 1.5 km of the park location.
+
 ## New Lake D'arbonne State Park (`lanewlakedarbonne`)
 
 Problems: The list of species includes non-biological items like sunlight, rainfall, soil, and a decomposer community.
@@ -791,6 +801,16 @@ Judge: The source text states that Maryland's 40-mile section of the Appalachian
 Story: South Mountain State Park runs for nearly the entire length of South Mountain through Washington and Frederick counties in Maryland, USA. A forty-mile section of the Appalachian Trail traverses the length of the park.
 
 Why: The park is contiguous with several other national, state and local parks on the mountain, including the Chesapeake and Ohio Canal National Historical Park, Gathland State Park, Washington Monument State Park, Greenbrier State Park and Pen Mar County Park.
+
+## Tuckahoe Sp (`mdtuckahoesp`)
+
+Problems: The species names are truncated or incomplete, such as 'asianbitterswe', 'pacificmistlet', 'northerncardin', 'carolinachicka', 'redwingedblack', 'carolinawren', 'redbelliedwood', and 'easternratsnak'.
+
+Judge: The species names are cut off, making them confusing and unsuited for a children's atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Tuckahoe Sp is located in Maryland, USA. Species found in the park include poisonivy, americanholly, asianbitterswe, americanbeech, sweetgum, pacificmistlet, northerncardin, carolinachicka, redwingedblack, americanbeaver, carolinawren, redbelliedwood, and easternratsnak.
+
+Why: The species are the most often recorded in GBIF within about 2.0 km of the park location.
 
 ## Woodmont Nrma (`mdwoodmontnrma`)
 

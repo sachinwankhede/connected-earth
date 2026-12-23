@@ -84,9 +84,9 @@
 
 **Why it matters** (31 words): The park supports a wide variety of birds and fish, including endangered species such as the Hawaiian coot and Hawaiian gallinule. Its main purpose is to embrace and teach Hawaiian culture.
 
-## Heeia Kea Valley Nature Park (undevel) (`hiheeiakeavalleyna`)
+## ʻAkaka Falls State Park (`hiakakafalls`)
 
-**Story** (12 words): Heeia Kea Valley Nature Park is a forest located in Hawaii, USA.
+**Story** (39 words): Akaka Falls State Park is a state park on Hawaiʻi Island, in the U.S. state of Hawaii, located about 11 miles north of Hilo. It includes its namesake Akaka Falls, which is a 442-foot tall waterfall on Kolekole Stream.
 
-**Why it matters** (8 words): The park provides a home for various species.
+**Why it matters** (30 words): The park is home to the ʻoʻopu ʻalamoʻo, which is an endemic Hawaiian species of goby fish that spawns in the stream above the waterfall, but matures in the sea.
 

@@ -1,5 +1,11 @@
 # REVIEW-18.md
 
+## Glade Creek State Park (`idgladecreek`)
+
+**Story** (29 words): Glade Creek State Park is located in Idaho, USA. The species recorded here include dwarf red whortleberry, bearberry honeysuckle, bog bilberry, scrub pine, Engelmann spruce, and Cascade mountain ash.
+
+**Why it matters** (28 words): The park provides a habitat for various animals such as the pinesiskin, American red squirrel, Common Raven, American robin, red-breasted nuthatch, ruby-crowned kinglet, yellow-rumped warbler, and red fox.
+
 ## Harriman State Park (`idharriman`)
 
 **Story** (56 words): Harriman State Park is a public recreation area situated on the 11,000-acre Harriman Wildlife Refuge in eastern Idaho, United States. It serves as a habitat for various wildlife, including elk, moose, sandhill cranes, trumpeter swans, and the occasional black or grizzly bear. Henrys Fork, a fly-fishing stream of note, winds through park meadows for eight miles.
@@ -83,10 +89,4 @@
 **Story** (47 words): Thousand Springs State Park is in Idaho, USA, and consists of multiple units created in 2005. It features lakes and wetlands, including Billingsley Creek, Malad Gorge, Niagara Springs, and Ritter Island. The Earl M. Hardy Box Canyon Springs Nature Preserve contains the eleventh-largest spring in North America.
 
 **Why it matters** (32 words): The park includes a nature preservation area and units that protect local habitats. Rock pigeons, red-tailed hawks, and golden eagles nest in Malad Gorge, while yellow-bellied marmots live on the canyon floor.
-
-## Three Island Crossing State Park (`idthreeislandcross`)
-
-**Story** (43 words): Three Island Crossing State Park is located in Glenns Ferry, Idaho, United States, and interprets a ford of the Snake River on the Oregon Trail. Opened as a state park in 1971, the area features camping, cabins, disk golf, and a visitors center.
-
-**Why it matters** (15 words): Residential animals of this state park feature deer, waterfowl, fox, swans, songbirds, pelicans, and eagles.
 

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Akaka Falls State Park is a state park on Hawaiʻi Island, in the U.S. state of Hawaii, located about 11 miles north of Hilo. It includes its namesake Akaka Falls, which is a 442-foot tall waterfall on Kolekole Stream.",
+ "matters": "The park is home to the ʻoʻopu ʻalamoʻo, which is an endemic Hawaiian species of goby fish that spawns in the stream above the waterfall, but matures in the sea.",
+ "id": "hiakakafalls",
+ "name": "ʻAkaka Falls State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2785,
+  "candidatesTokenCount": 38,
+  "totalTokenCount": 2823,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2785
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T17:10:37+00:00"
+}
