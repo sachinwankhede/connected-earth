@@ -81,11 +81,15 @@ def article_read(text):
 
 
 def old_draft(draft_file, place):
-    """True when the draft was written before the place's Wikipedia article was read (its source entry, with a revision, is dated later): it cannot have been written from the page, so it is drafted again (23 Dec)."""
+    """True when the draft cannot have been written from the place's Wikipedia article, so it is drafted again. A draft that records the article it was written from (`article`) is old when the place now names another page.
+    One that records none is old when the article was read on or after the day it was written (23 Dec: drafts written that morning from species lists shipped again after the page was found)."""
     try:
-        with open(draft_file, encoding='utf-8') as h: at = str(json.load(h).get('at') or '')[:10]
+        with open(draft_file, encoding='utf-8') as h: d = json.load(h)
     except (OSError, ValueError): return False
-    return bool(at) and any('wikipedia.org/wiki/' in str(s.get('url')) and s.get('rev') and str(s.get('at') or '')[:10] > at for s in place.get('sources') or [])
+    src = [s for s in place.get('sources') or [] if 'wikipedia.org/wiki/' in str(s.get('url')) and s.get('rev')]
+    if d.get('article'): return bool(src) and not any(str(s.get('title')).endswith(': ' + d['article']) for s in src)
+    at = str(d.get('at') or '')[:10]
+    return bool(at) and any(str(s.get('at') or '')[:10] >= at for s in src)
 
 def todo(research_dir, out_dir, again, data_dir=None):
     """Place ids to draft, in id order."""
@@ -101,7 +105,8 @@ def todo(research_dir, out_dir, again, data_dir=None):
         flagged = os.path.exists(os.path.join(out_dir, 'judge', 'rejected', pid + '.json')) and not os.path.exists(os.path.join(out_dir, 'judge', 'retried', pid + '.json'))
         if not flagged and (done or (rej and not again)): continue   # a draft the judge flagged is drafted once more (ai_task.Stories.replace)
         ids.append((pid, e.get('name', pid), e.get('country') or e.get('place') or '', e.get('kind', '')))
-    return ids
+    again_first = {i for i, *_ in ids if os.path.exists(os.path.join(out_dir, i + '.json'))}   # a place whose draft is written again comes first: its story was taken off
+    return sorted(ids, key=lambda x: x[0] not in again_first)
 
 def review(out_dir):
     """REVIEW.md (the index) and REVIEW-01.md, REVIEW-02.md ... with PAGE drafts each, so the owner reads one sitting at a time; REVIEW-rejected.md lists the drafts the checks refused with the reason."""
