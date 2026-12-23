@@ -6,6 +6,11 @@
 "id": "sedge",
 "sp": "csgm2433",
 "xh": 0.06
+},
+{
+"id": "cold",
+"sp": "cold-short-growing-season",
+"xh": 0.5
 }
 ],
 "raw": [
@@ -24,6 +29,16 @@
 [
 "sun",
 "sedge",
+"r"
+],
+[
+"cold",
+"crow",
+"r"
+],
+[
+"cold",
+"bilb",
 "r"
 ]
 ]

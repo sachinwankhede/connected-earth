@@ -1,0 +1,22 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "climate",
+"sp": "cold-dry-continental-climate",
+"xh": 0.6
+}
+],
+"raw": [
+[
+"climate",
+"juniper",
+"r"
+],
+[
+"climate",
+"spruce",
+"r"
+]
+]
+}

@@ -1,0 +1,52 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "rain",
+"sp": "winter-rain-and-snow",
+"xh": 0.4
+},
+{
+"id": "rock",
+"sp": "troodos-rock-and-thin-soil",
+"xh": 0.7
+}
+],
+"raw": [
+[
+"rain",
+"brutia",
+"r"
+],
+[
+"rain",
+"nigra",
+"r"
+],
+[
+"rain",
+"oak",
+"r"
+],
+[
+"rain",
+"herbs",
+"r"
+],
+[
+"rock",
+"oak",
+"r"
+],
+[
+"rock",
+"nigra",
+"r"
+],
+[
+"decomp",
+"rock",
+"r"
+]
+]
+}
