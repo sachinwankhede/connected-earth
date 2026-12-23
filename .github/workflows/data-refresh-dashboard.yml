@@ -47,9 +47,9 @@ jobs:
           ps = [p for p in sp.payload('.')['fixfirst']['problems'] if p.get('stage') != 'pilot']   # main only: pilot is unfinished by design (owner, 23 Dec)
           import data_audit; sys.path.insert(0, 'jobs'); import rowtitles   # names the apply job takes right after are not problems to list
           web = json.load(open('data/audit/rowtitles.json'))
-          queued = len(rowtitles.rename_lines(data_audit.audit('.')[1], web['rows'], today=web['asOf']))
-          for p in ps:
-              if p['what'] == 'Row name not yet checked on the web': p['count'] = max(0, p['count'] - queued)
+          src = [l['set']['nameFrom']['src'] for l in rowtitles.rename_lines(data_audit.audit('.')[1], web['rows'], today=web['asOf'])]
+          queued = {'Row name not yet checked on the web': src.count('wikidata'), 'Row name does not match its own Wikipedia page': src.count('wikipedia-title')}
+          for p in ps: p['count'] = max(0, p['count'] - queued.get(p['what'], 0))
           print(sum(p['count'] for p in ps))
           for p in ps:
               if p['count']: print('- %s: %d (for example %s). Fix: %s (%s)' % (p['what'], p['count'], p['example'], p['fix'], p['item']))
