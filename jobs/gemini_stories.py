@@ -79,7 +79,8 @@ def todo(research_dir, out_dir, again, data_dir=None):
         if not os.path.exists(os.path.join(research_dir, 'research', pid + '.md')): continue
         done = os.path.exists(os.path.join(out_dir, pid + '.json'))
         rej = os.path.exists(os.path.join(out_dir, 'rejected', pid + '.json'))
-        if done or (rej and not again): continue
+        flagged = os.path.exists(os.path.join(out_dir, 'judge', 'rejected', pid + '.json')) and not os.path.exists(os.path.join(out_dir, 'judge', 'retried', pid + '.json'))
+        if not flagged and (done or (rej and not again)): continue   # a draft the judge flagged is drafted once more (ai_task.Stories.replace)
         ids.append((pid, e.get('name', pid), e.get('country') or e.get('place') or '', e.get('kind', '')))
     return ids
 
