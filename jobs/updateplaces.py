@@ -83,7 +83,7 @@ def main(argv=None):
     n = {}; [n.__setitem__(r['status'], n.get(r['status'], 0) + 1) for r in res]
     print('summary: %s' % ', '.join('%d %s' % (v, k) for k, v in sorted(n.items())))
     if a.out: json.dump(res, open(a.out, 'w'), ensure_ascii=False)
-    return 1 if n.get('refused', 0) == len(res) else 0
+    return 1 if res and all(r['status'] == 'refused' and r.get('op') != 'hold' for r in res) else 0   # a refused hold changes nothing and must not throw away the outlines found in the same run
 
 
 if __name__ == '__main__': sys.exit(main())
