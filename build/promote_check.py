@@ -13,8 +13,13 @@ def _recs():
     if not _T[1:]:
         import place_inputs; _T.append(place_inputs.PlaceInputs(ROOT).recs)
     return _T[1]
+def _raw(e):
+    """The place as stored: species.load() drops each node's species row id, so the area-record count on a loaded place is always 0 (23 Dec: 13 places read as ready that the writer refused)."""
+    f=os.path.join(ROOT,'data','places',e['id']+'.json')
+    if not os.path.exists(f): return e
+    with open(f,encoding='utf-8') as h: return json.load(h)
 def check(e):
-    ns,npl,nl,_,_=admission.counts(e,lambda n:n['tl']); why=admission.problems(e,lambda n:n['tl'],has_picture=admission.pictured(e,ROOT),unevidenced=admission.unevidenced(e,ROOT,_tab())); official=admission.official_list(e)
+    ns,npl,nl,_,_=admission.counts(e,lambda n:n['tl']); why=admission.problems(e,lambda n:n['tl'],has_picture=admission.pictured(e,ROOT),unevidenced=admission.unevidenced(_raw(e),ROOT,_tab())); official=admission.official_list(e)
     sp,pl,links=range(ns),range(npl),range(nl)
     ph='stored' if (e.get('id') in man or e.get('imgwiki') in man) else ('icon/live' )   # the picture list is keyed by place id (new shape, #887) or by Wikipedia title (old shape)
     why = list(why) + admission.unsourced(e, ROOT, _recs())   # owner 22 Dec (#2122): sourced before it moves, no backfilling
