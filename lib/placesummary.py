@@ -2,7 +2,7 @@
 
 It is stored on the place as `summary` {text, from {title, rev, at}}: the sentence, the Wikipedia page it was read from, the revision, and the day. The build shows `summary.text`; jobs/summaries.py writes it through data-updateplaces."""
 import re, urllib.parse
-MAXW = 40
+MAXW = 50
 
 def title_of(place):
     """The Wikipedia article a park's first Wikipedia source names, or None (the rule the build used for the old combined file)."""
