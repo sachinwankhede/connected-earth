@@ -13,7 +13,7 @@ class T(unittest.TestCase):
     def test_a_flagged_draft_gets_exactly_one_fresh_attempt(self):
         with tempfile.TemporaryDirectory() as d:
             data, research, out = (os.path.join(d, n) for n in ('data', 'research', 'out'))
-            put(data, 'p.json', json.dumps({'id': 'p', 'name': 'P'})); put(research, 'research/p.md', 'text')
+            put(data, 'p.json', json.dumps({'id': 'p', 'name': 'P'})); put(research, 'research/p.md', '## 4. Wikipedia text\n### P\ntext')
             todo = lambda: [t[0] for t in gemini_stories.todo(research, out, False, data_dir=data)]
             put(out, 'p.json'); self.assertEqual(todo(), [])   # drafted and not flagged: left alone
             put(out, 'judge/rejected/p.json'); self.assertEqual(todo(), ['p'])

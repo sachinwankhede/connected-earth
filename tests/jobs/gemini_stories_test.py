@@ -13,13 +13,14 @@ def pad(x, n=130):
 
 
 SRC = 'Lake Park is in Utah, USA. It covers 7,927 km2 and is 1,500 m high. Elk and Moose live here. Established in 1962.'
+ART = '\n## 4. Wikipedia text\n### Place\nSource: <x>\n'
 
 
 class CheckTests(unittest.TestCase):
     def test_the_stories_task_hides_and_checks_the_kind_label(self):
         import ai_task
         d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'research')); os.makedirs(os.path.join(d, 'places'))
-        open(os.path.join(d, 'research', 'x.md'), 'w').write(SRC + ' Kind: Forest.')
+        open(os.path.join(d, 'research', 'x.md'), 'w').write(ART + SRC + ' Kind: Forest.')
         json.dump({'id': 'x', 'name': 'Lake Park', 'country': 'USA', 'kind': 'Forest'}, open(os.path.join(d, 'places', 'x.json'), 'w'))
         t = ai_task.Stories(); orig = g.todo
         g.todo = lambda i, o, a, data_dir=None: orig(i, o, a, os.path.join(d, 'places'))
@@ -84,7 +85,7 @@ class RunTests(unittest.TestCase):
         os.makedirs(os.path.join(self.res, 'research')); os.makedirs(self.data); os.makedirs(self.out)
         for pid, story in (('aa', ''), ('bb', ''), ('cc', ''), ('dd', 'has a story'), ('ee', '')):
             json.dump({'id': pid, 'name': 'Place ' + pid, 'country': 'X', 'kind': 'Forest', 'story': story}, open(os.path.join(self.data, pid + '.json'), 'w'))
-            if pid != 'ee': open(os.path.join(self.res, 'research', pid + '.md'), 'w').write(SRC)   # ee has no research file
+            if pid != 'ee': open(os.path.join(self.res, 'research', pid + '.md'), 'w').write(ART + SRC)   # ee has no research file
 
     def test_only_places_with_research_and_no_story_are_chosen_in_id_order(self):
         self.assertEqual([t[0] for t in g.todo(self.res, self.out, False, self.data)], ['aa', 'bb', 'cc'])
@@ -277,12 +278,12 @@ class AiTaskRunnerTests(unittest.TestCase):
 
     def test_the_stories_task_lists_places_like_the_job_and_builds_its_prompt_from_the_research(self):
         d = tempfile.mkdtemp(); res = os.path.join(d, 'research'); os.makedirs(res); pl = os.path.join(d, 'places'); os.makedirs(pl)
-        json.dump({'id': 'p1', 'name': 'Lake Park', 'country': 'Utah', 'kind': 'park'}, open(os.path.join(pl, 'p1.json'), 'w')); open(os.path.join(res, 'p1.md'), 'w').write(SRC)
+        json.dump({'id': 'p1', 'name': 'Lake Park', 'country': 'Utah', 'kind': 'park'}, open(os.path.join(pl, 'p1.json'), 'w')); open(os.path.join(res, 'p1.md'), 'w').write(SRC + ART + 'Text.')
         task = self.t.Stories()
         with mock.patch.object(g, 'todo', lambda r, o, a: g.todo.__wrapped__(r, o, a, pl) if hasattr(g.todo, '__wrapped__') else [('p1', 'Lake Park', 'Utah', 'park')]):
             its = task.items(d, self.out, False)
-        self.assertEqual([i.id for i in its], ['p1']); self.assertIn('SOURCE TEXT:\n' + SRC, its[0].text); self.assertEqual(its[0].source, SRC)
-        self.assertEqual((task.system, task.prompt_version), (g.SYSTEM, g.PROMPT_VERSION)); self.assertIsNone(task.check({'story': pad('Lake Park is in Utah, USA.'), 'matters': pad('Elk live here.')}, SRC))
+        self.assertEqual([i.id for i in its], ['p1']); self.assertIn('SOURCE TEXT:\n' + SRC, its[0].text); self.assertEqual(its[0].source, SRC + ART + 'Text.')
+        self.assertEqual((task.system, task.prompt_version), (g.SYSTEM, g.PROMPT_VERSION)); self.assertIsNone(task.check({'story': pad('Lake Park is in Utah, USA.'), 'matters': pad('Elk live here.')}, SRC + ART + 'Text.'))
 
 
 class JudgeTaskTests(unittest.TestCase):
@@ -293,7 +294,7 @@ class JudgeTaskTests(unittest.TestCase):
         self.t, self.llm = ai_task, llm; self.d = tempfile.mkdtemp(); self.res = os.path.join(self.d, 'research'); os.makedirs(self.res)
         self.out = os.path.join(self.d, 'out'); os.makedirs(self.out)
     def draft(self, pid, story, matters='Elk live here.', model='gemini-3.5-flash-lite'):
-        json.dump({'id': pid, 'name': pid.upper(), 'story': story, 'matters': matters, 'model': model}, open(os.path.join(self.out, pid + '.json'), 'w')); open(os.path.join(self.res, pid + '.md'), 'w').write(SRC)
+        json.dump({'id': pid, 'name': pid.upper(), 'story': story, 'matters': matters, 'model': model}, open(os.path.join(self.out, pid + '.json'), 'w')); open(os.path.join(self.res, pid + '.md'), 'w').write(SRC + ART + 'Text.')
     def run_judge(self, script, again=False):
         f = LlmInterfaceTests.Fake(script); f.models = ('gemini-3.1-flash-lite', 'gemini-3.8-flash'); lines = []
         n = self.t.run(self.t.Judge(), self.d, self.out, 0, again, self.llm.Chain(','.join(f.models), f.models), 'k', provider=f, gap=0, log=lines.append, sleep=lambda s: None)
@@ -357,7 +358,7 @@ class StoryBatchTests(unittest.TestCase):
         rd = os.path.join(self.d, 'research'); os.makedirs(rd)
         for pid, kind in (('a', 'Forest'), ('b', 'Forest')):
             self.put(os.path.join(self.da, pid + '.json'), {'id': pid, 'name': pid, 'kind': kind})
-        for pid in ('a', 'b'): open(os.path.join(rd, pid + '.md'), 'w').write('Park text. ' * 5)
+        for pid in ('a', 'b'): open(os.path.join(rd, pid + '.md'), 'w').write(ART + 'Park text. ' * 5)
         with mock.patch.object(self.sb.gemini_stories, 'check', side_effect=lambda d, src, kind, ids=(): 'states the Kind label (Forest), which the Wikipedia text does not say' if d['id'] == 'b' else None):
             chosen, flagged, c = self.sb.select(self.dr, self.da, 5, rd)
         self.assertEqual([x['id'] for x in chosen], ['a'])   # b is refused by the current check, c has no research text
@@ -368,7 +369,7 @@ class StoryBatchTests(unittest.TestCase):
     def test_the_research_branch_layout_is_read_as_the_drafts_step_reads_it(self):
         # the workflow checks the research branch out as a folder whose texts are in research/<id>.md (jobs/ai_task.py reads that path); the batch step looked one folder up and left every draft out
         self.draft('a', 'ok'); self.put(os.path.join(self.da, 'a.json'), {'id': 'a', 'name': 'a', 'kind': 'Forest'})
-        co = os.path.join(self.d, 'research-src'); os.makedirs(os.path.join(co, 'research')); open(os.path.join(co, 'research', 'a.md'), 'w').write('Park text. ' * 5)
+        co = os.path.join(self.d, 'research-src'); os.makedirs(os.path.join(co, 'research')); open(os.path.join(co, 'research', 'a.md'), 'w').write(ART + 'Park text. ' * 5)
         with mock.patch.object(self.sb.gemini_stories, 'check', return_value=None):
             chosen, flagged, c = self.sb.select(self.dr, self.da, 5, co)
         self.assertEqual(([x['id'] for x in chosen], c['stale']), (['a'], 0))
