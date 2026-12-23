@@ -45,5 +45,9 @@
   "gname": "Kuloa usambarensis (Engl.) Trofimov & Rohwer",
   "src": "gbif",
   "at": "2026-12-23"
+ },
+ "cons": {
+  "none": true,
+  "at": "2026-12-23"
  }
 }

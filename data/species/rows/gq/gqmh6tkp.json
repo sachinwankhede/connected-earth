@@ -1,5 +1,5 @@
 {
- "latin": "Circus hudsonius",
+ "latin": "Circus cyaneus hudsonius",
  "name": "Northern harrier",
  "tl": 3,
  "wiki": "Northern harrier",
@@ -15,25 +15,6 @@
   "rev": 1387263507,
   "at": "2026-12-18"
  },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Aves",
-  "conf": 100,
-  "family": "Accipitridae",
-  "gname": "Circus hudsonius (Linnaeus, 1766)",
-  "key": 6101217,
-  "kingdom": "Animalia",
-  "match": "exact",
-  "order": "Accipitriformes",
-  "phylum": "Chordata",
-  "rank": "SPECIES",
-  "src": "gbif"
- },
- "cons": {
-  "c": "LC",
-  "q": "Q2603050",
-  "at": "2026-12-18"
- },
  "nameFrom": {
   "src": "wikipedia-title",
   "at": "2026-12-19"
@@ -44,5 +25,23 @@
  },
  "descFrom": {
   "rule": "legacy"
+ },
+ "tax": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Accipitriformes",
+  "family": "Accipitridae",
+  "rank": "SUBSPECIES",
+  "key": 5229175,
+  "match": "exact",
+  "conf": 100,
+  "gname": "Circus cyaneus hudsonius (Linnaeus, 1766)",
+  "src": "gbif",
+  "at": "2026-12-23"
+ },
+ "cons": {
+  "none": true,
+  "at": "2026-12-23"
  }
 }

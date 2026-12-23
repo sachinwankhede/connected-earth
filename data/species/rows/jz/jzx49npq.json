@@ -1,5 +1,5 @@
 {
- "latin": "Ammophila breviligulata",
+ "latin": "Calamagrostis breviligulata",
  "name": "American beachgrass",
  "tl": 1,
  "wiki": "Ammophila breviligulata",
@@ -16,24 +16,6 @@
   "rev": 1323299615,
   "at": "2026-12-18"
  },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Liliopsida",
-  "conf": 98,
-  "family": "Poaceae",
-  "gname": "Ammophila breviligulata Fernald",
-  "key": 5289843,
-  "kingdom": "Plantae",
-  "match": "exact",
-  "order": "Poales",
-  "phylum": "Tracheophyta",
-  "rank": "SPECIES",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
- },
  "nameFrom": {
   "src": "wikipedia-redirect",
   "at": "2026-12-19"
@@ -44,5 +26,23 @@
  },
  "descFrom": {
   "rule": "legacy"
+ },
+ "tax": {
+  "kingdom": "Plantae",
+  "phylum": "Tracheophyta",
+  "class": "Liliopsida",
+  "order": "Poales",
+  "family": "Poaceae",
+  "rank": "SPECIES",
+  "key": 9432066,
+  "match": "exact",
+  "conf": 99,
+  "gname": "Calamagrostis breviligulata (Fernald) Saarela",
+  "src": "gbif",
+  "at": "2026-12-23"
+ },
+ "cons": {
+  "none": true,
+  "at": "2026-12-23"
  }
 }
