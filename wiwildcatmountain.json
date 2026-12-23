@@ -1,0 +1,21 @@
+{
+ "story": "Wildcat Mountain State Park covers 3,643 acres of Vernon County in Wisconsin, United States. It sits on the Kickapoo River in the Driftless Area. Sandstone bluffs topped with limestone provide views over the river valley.",
+ "matters": "The park forms a continuous protected area with the immediately adjacent Kickapoo Valley Reserve. Mount Pisgah is preserved with old-growth white pine and hemlock trees.",
+ "id": "wiwildcatmountain",
+ "name": "Wildcat Mountain State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2913,
+  "candidatesTokenCount": 93,
+  "totalTokenCount": 3006,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2913
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:10:51+00:00"
+}

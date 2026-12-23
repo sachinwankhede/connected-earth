@@ -1,0 +1,21 @@
+{
+ "story": "Governor Dodge State Park covers 5,270 acres in Wisconsin, USA, outside Dodgeville in Iowa County. Named after Henry Dodge, the park contains geologic features indicative of the Driftless Area. It features oak and hickory forest, sandstone bluff outcroppings, and Stephen's Falls.",
+ "matters": "The park contains geologic features indicative of the Driftless Area and provides habitat for a large variety of fauna, such as white-tailed deer, beaver, and more than 150 species of birds.",
+ "id": "wigovernordodge",
+ "name": "Governor Dodge State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1987,
+  "candidatesTokenCount": 117,
+  "totalTokenCount": 2104,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1987
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:06:34+00:00"
+}

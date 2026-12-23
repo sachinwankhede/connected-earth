@@ -1,0 +1,21 @@
+{
+ "story": "Wyalusing State Park is a 2,628-acre Wisconsin state park established in 1917 at the confluence of the Mississippi and Wisconsin rivers in the village Bagley. High bluffs dotted with prehistoric Native American mounds look out over the river valleys in the Driftless Area of Wisconsin.",
+ "matters": "The park includes the Wyalusing Hardwood Forest, which is a National Natural Landmark. Over 100 bird species have been observed here, and the area is listed as an Important Bird Area.",
+ "id": "wiwyalusing",
+ "name": "Wyalusing State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2798,
+  "candidatesTokenCount": 113,
+  "totalTokenCount": 2911,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2798
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:11:27+00:00"
+}

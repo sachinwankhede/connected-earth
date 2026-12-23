@@ -1,0 +1,21 @@
+{
+ "story": "Blackwater Falls State Park is located in the Allegheny Mountains of Tucker County, West Virginia, US. The centerpiece of the park is Blackwater Falls, a 62-foot cascade where the Blackwater River leaves Canaan Valley and enters Blackwater Canyon. It protects upland forest featuring red spruce and eastern hemlock.",
+ "matters": "The park protects upland forest and provides habitat for various species including white-tailed deer and American black bears. Visitors can access the area through hiking trails and view the falls from scenic overlooks.",
+ "id": "wvblackwaterfalls",
+ "name": "Blackwater Falls State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3454,
+  "candidatesTokenCount": 110,
+  "totalTokenCount": 3564,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3454
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:12:24+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Mirror Lake State Park is a Wisconsin state park in the Wisconsin Dells region. It contains Mirror Lake, which is a narrow reservoir with steep sandstone sides. The lakeshore is covered in a pine-oak forest.",
+ "matters": "The northwest corner of the park was added to the Wisconsin State Natural Areas Program because of its botanical quality and is listed as the Mirror Lake Pine Oak Forest State Natural Area.",
+ "id": "wimirrorlake",
+ "name": "Mirror Lake State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2623,
+  "candidatesTokenCount": 93,
+  "totalTokenCount": 2716,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2623
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:08:31+00:00"
+}

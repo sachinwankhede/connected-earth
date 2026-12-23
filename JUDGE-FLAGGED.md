@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-820 passed, 118 flagged. Read only these; the judge flags or passes and never edits.
+842 passed, 121 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -1181,4 +1181,34 @@ Judge: The story misrepresents the historical information provided in the source
 Story: The Ottawa National Forest is a national forest that covers 1.0 million acre in the Upper Peninsula of the U.S. state of Michigan. Established in 1931, it is home to several clans of progeny and features numerous rocky wetlands and waterfalls.
 
 Why: The forested area is rich in water and forms a highly characteristic boreal forest ecosystem.
+
+## Plumas National Forest (`usplumasnationalforest`)
+
+Problems: The claim that the area is recognized by the Old-Growth Forest Network is not supported by the provided source text.
+
+Judge: The source text mentions the forest contains old-growth, but it does not state that the area is recognized by the Old-Growth Forest Network. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Plumas National Forest is a United States national forest located in northern California at the northern terminus of the Sierra Nevada mountain range. It was named after its primary watershed, the Rio de las Plumas, or Feather River, and was established on March 4, 1907. Part of the natural area is old-growth forest.
+
+Why: Part of the natural area is recognized by the Old-Growth Forest Network, containing mixed conifer forests of various pine, fir, cedar, and other tree types.
+
+## Point Reyes National Seashore (`uspointreyesnationalseas`)
+
+Problems: The claim 'No other U.S. national park south of Alaska hosts breeding hoofed megafauna and marine megafauna' is inaccurate because the source text specifies 'breeding ungulate and pinniped megafauna' and defines megafauna as > 500 pounds, whereas the text uses broader, potentially confusing terms.
+
+Judge: The text uses terminology that deviates from the source's specific definitions and scientific context, which could lead to misunderstandings about the park's unique status. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Point Reyes National Seashore is a park preserve located on the Point Reyes Peninsula in Marin County, California. It covers 71,028 acres and features wild coastal beaches, headlands, estuaries, and uplands. No other U.S. national park south of Alaska hosts breeding hoofed megafauna and marine megafauna.
+
+Why: The park is part of the Golden Gate Biosphere Network and provides rich habitats that support a high diversity of wildlife, including dozens of rare and endangered plants.
+
+## San Bernardino National Forest (`ussanbernardinonationalf`)
+
+Problems: The text claims the forest was officially designated as John Wayne National Forest.
+
+Judge: The source text mentions a 2026 executive order renaming the forest, which is a fictional or future-dated claim not suitable for a factual nature atlas for children. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: San Bernardino National Forest is a United States national forest in Southern California. It encompasses 823,816 acres and includes seven wilderness areas. The forest features residential communities, resorts, and the two tallest waterfalls in Southern California.
+
+Why: The reserve was created for the protection of watersheds and water resources. It contains an estimated 87,400 acres of old growth.
 

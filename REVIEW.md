@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-1218 accepted by the checks, 108 rejected. Nothing here is in a place file yet. Read one page at a time:
+1241 accepted by the checks, 110 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to Frank Jackson State Park
 - [REVIEW-02.md](REVIEW-02.md): Gulf State Park to Crater of Diamonds State Park
@@ -75,13 +75,14 @@
 - [REVIEW-71.md](REVIEW-71.md): Lake Easton State Park to Durmitor National Park
 - [REVIEW-72.md](REVIEW-72.md): Etosha National Park to Nahanni National Park Reserve
 - [REVIEW-73.md](REVIEW-73.md): Fernando de Noronha Archipelago to Eduardo Avaroa Andean Fauna National Reserve
-- [REVIEW-74.md](REVIEW-74.md): Península Valdés to Khosrov Forest State Reserve
-- [REVIEW-75.md](REVIEW-75.md): Hohe Tauern National Park to Lake Abbe
-- [REVIEW-76.md](REVIEW-76.md): Los Haitises National Park to Mount Nimba Strict Nature Reserve
-- [REVIEW-77.md](REVIEW-77.md): Bijagós Archipelago Biosphere Reserve to Bubiyan Island and Kuwait Bay
-- [REVIEW-78.md](REVIEW-78.md): Issyk-Kul Biosphere Reserve to Ras al Jinz Turtle Reserve and Arabian Sea coast
-- [REVIEW-79.md](REVIEW-79.md): Deosai National Park to Lag Badana National Park (Bush-Bush)
-- [REVIEW-80.md](REVIEW-80.md): Daallo Forest to Mobile-Tensaw River Delta
-- [REVIEW-81.md](REVIEW-81.md): Connecticut River Estuary to Green Mountain National Forest
-- [REVIEW-82.md](REVIEW-82.md): Nuratau-Kyzylkum Biosphere Reserve to South Luangwa National Park
-- [REVIEW-rejected.md](REVIEW-rejected.md): 108 drafts the checks refused
+- [REVIEW-74.md](REVIEW-74.md): Península Valdés to Kinnickinnic State Park
+- [REVIEW-75.md](REVIEW-75.md): Menominee River State Park and Recreation Area to Babcock State Park
+- [REVIEW-76.md](REVIEW-76.md): Blackwater Falls State Park to Ulu Temburong National Park
+- [REVIEW-77.md](REVIEW-77.md): Pirin National Park to Falkland Islands: Saunders Island and surrounding sea
+- [REVIEW-78.md](REVIEW-78.md): Colo-i-Suva Forest Reserve to The Burren
+- [REVIEW-79.md](REVIEW-79.md): Hula Valley (Hula Nature Reserve and Agamon Hula) to Curonian Spit
+- [REVIEW-80.md](REVIEW-80.md): Müllerthal and Upper Sûre forests to Nyungwe Forest National Park
+- [REVIEW-81.md](REVIEW-81.md): Farasan Islands Marine Reserve to Nino Konis Santana National Park
+- [REVIEW-82.md](REVIEW-82.md): Fazao-Malfakassa National Park to Cape Cod National Seashore
+- [REVIEW-83.md](REVIEW-83.md): Pascagoula River to South Luangwa National Park
+- [REVIEW-rejected.md](REVIEW-rejected.md): 110 drafts the checks refused

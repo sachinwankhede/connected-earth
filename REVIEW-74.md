@@ -72,21 +72,21 @@
 
 **Why it matters** (23 words): The park includes a portion of the North Country National Scenic Trail and offers trout fishing on the Bad River and Tylers Forks.
 
-## Band-e Amir National Park (`xafghan`)
+## Devil's Lake State Park (`widevilslakestatep`)
 
-**Story** (37 words): Band-e Amir National Park is located in the central Bamyan Province of Afghanistan. Established on 22 May 2009, it protects a chain of six intensely blue lakes created by natural travertine dams high in the Hindu Kush.
+**Story** (40 words): Devil's Lake State Park is located in the Baraboo Range in eastern Sauk County, Wisconsin, United States. It encompasses 9,217 acres and is the largest state park in Wisconsin. The park is known for its quartzite bluffs along Devil's Lake.
 
-**Why it matters** (24 words): The park provides a pristine landscape and habitat for over 170 bird species, including populations of Himalayan snowcocks within its designated Important Bird Area.
+**Why it matters** (30 words): The Southern portion of the Baraboo Hills is a National Natural Landmark and one of the Last Great Places. The park contains approximately eleven miles of the Ice Age Trail.
 
-## Karavasta Lagoon (Divjaka-Karavasta National Park) (`xalbania`)
+## Governor Dodge State Park (`wigovernordodge`)
 
-**Story** (48 words): Karavasta Lagoon is the largest lagoon in Albania, spanning an area of 42 square kilometres. It is part of Divjaka-Karavasta National Park and is separated from the Adriatic Sea by a large strip of sand. The area hosts many pine trees, small sandy islands, and the Dalmatian pelican.
+**Story** (41 words): Governor Dodge State Park covers 5,270 acres in Wisconsin, USA, outside Dodgeville in Iowa County. Named after Henry Dodge, the park contains geologic features indicative of the Driftless Area. It features oak and hickory forest, sandstone bluff outcroppings, and Stephen's Falls.
 
-**Why it matters** (39 words): The lagoon is recognized as a wetland of international importance under the Ramsar Convention. It is home to 6.4% of Europe's population of the Dalmatian pelican, serving as its only coastal breeding site along the Adriatic and Ionian Sea.
+**Why it matters** (31 words): The park contains geologic features indicative of the Driftless Area and provides habitat for a large variety of fauna, such as white-tailed deer, beaver, and more than 150 species of birds.
 
-## Khosrov Forest State Reserve (`xarmenia`)
+## Kinnickinnic State Park (`wikinnickinnic`)
 
-**Story** (46 words): Khosrov Forest State Reserve is located in Ararat Province of Armenia. It has a history of about 1,700 years, having been founded in the 4th century by King Khosrov Kotak. The reserve covers around 23,213.5 hectares and protects juniper and oak forests from the Tertiary Period.
+**Story** (33 words): Kinnickinnic State Park covers 1,242 acres in Wisconsin, USA, where the Kinnickinnic River joins the St. Croix River. The mouth of the river forms a sandy delta where boaters can picnic and camp.
 
-**Why it matters** (29 words): The reserve is unique in the Caucasus ecoregion and protects biological diversity, rare and endangered plants and animals, and their habitats, including being a hotspot for the Persian leopard.
+**Why it matters** (29 words): The park provides a home for various animals including white-tailed deer and bald eagles, and the Kinnickinnic Valley is visited by more than 140 species of birds during migration.
 

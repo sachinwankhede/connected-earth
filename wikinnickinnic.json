@@ -1,0 +1,21 @@
+{
+ "story": "Kinnickinnic State Park covers 1,242 acres in Wisconsin, USA, where the Kinnickinnic River joins the St. Croix River. The mouth of the river forms a sandy delta where boaters can picnic and camp.",
+ "matters": "The park provides a home for various animals including white-tailed deer and bald eagles, and the Kinnickinnic Valley is visited by more than 140 species of birds during migration.",
+ "id": "wikinnickinnic",
+ "name": "Kinnickinnic State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1652,
+  "candidatesTokenCount": 100,
+  "totalTokenCount": 1752,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1652
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:07:29+00:00"
+}

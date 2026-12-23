@@ -1,0 +1,21 @@
+{
+ "story": "Sauk Prairie State Recreation Area is in Wisconsin, USA. Species found here include squawroot, downyrattlesna, marginalfern, weymouthpine, commonshooting, checkerberry, americangoldfi, songsparrow, northernamberb, commoneasternb, asiangypsymoth, westernharvest, whitetaileddee, americancrow, americanrobin, bluejay, virginiaopossu, redfox, and timberrattlesn.",
+ "matters": "This location features recorded species occurrences and biotic interaction data within the park location from PAD-US boundary.",
+ "id": "wisaukprairie",
+ "name": "Sauk Prairie State Recreation Area",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1386,
+  "candidatesTokenCount": 127,
+  "totalTokenCount": 1513,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1386
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:10:35+00:00"
+}

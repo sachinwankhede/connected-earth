@@ -1,0 +1,21 @@
+{
+ "story": "Rib Mountain State Park is a state park located in central Marathon County, Wisconsin, United States. The 1,528-acre park sits on Rib Mountain, a 1,942 feet monadnock located southwest of downtown Wausau. The ridge served as a lookout and navigational landmark for both the local Ojibwe and early European explorers.",
+ "matters": "The park sits on top of a long tall and narrow ridge of quartzite that rises from the relatively flat central Wisconsin plain and dates back to the Penokean orogeny.",
+ "id": "wiribmountain",
+ "name": "Rib Mountain State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2028,
+  "candidatesTokenCount": 118,
+  "totalTokenCount": 2146,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2028
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:09:56+00:00"
+}

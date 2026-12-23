@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Rocky Mountain Arsenal National Wildlife Refuge is located in Colorado, United States. More than 330 species of wildlife inhabit the refuge, including raptors, deer, raccoons, coyotes, white pelicans, black-footed ferrets, black-tailed prairie dogs, and bison.",
+ "matters": "The refuge is home to more than 330 species of wildlife, and supports conservation efforts for bison and endangered species like the bald eagle.",
+ "id": "usrockymountainarsenalna",
+ "name": "Rocky Mountain Arsenal National Wildlife Refuge",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4575,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 4620,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4575
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:16:15+00:00"
+}

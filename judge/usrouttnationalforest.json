@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts are accurate, supported by the source material, and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Routt National Forest is located in northwestern Colorado and was established in 1905 by President Theodore Roosevelt. The forest is named after John Routt, the first Governor of Colorado, and contains seven wilderness areas entirely or partially within it.",
+ "matters": "The Continental Divide divides the forest in half, with the eastern part drained by the North Platte River and the west drained by the Yampa River.",
+ "id": "usrouttnationalforest",
+ "name": "Routt National Forest",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3417,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3462,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3417
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:16:31+00:00"
+}

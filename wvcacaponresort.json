@@ -1,0 +1,21 @@
+{
+ "story": "Opened in 1933, the 6,115-acre Cacapon Resort State Park is located on the eastern slopes of Cacapon Mountain in Morgan County, West Virginia, USA. Panorama Overlook is the highest point in the park.",
+ "matters": "The park features New Deal Resources added to the National Register of Historic Places as the New Deal Resources in Cacapon State Park Historic District.",
+ "id": "wvcacaponresort",
+ "name": "Cacapon Resort State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2754,
+  "candidatesTokenCount": 89,
+  "totalTokenCount": 2843,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2754
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:13:18+00:00"
+}

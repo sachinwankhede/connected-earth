@@ -1,0 +1,21 @@
+{
+ "story": "Bluestone Lake State Park is located in West Virginia, USA. Animals living near this location include the American black bear, white-tailed deer, and eastern gray squirrel.",
+ "matters": "Wildlife interactions recorded here include the American black bear eating red oak and white-tailed deer.",
+ "id": "wvbluestonelake",
+ "name": "Bluestone Lake State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2450,
+  "candidatesTokenCount": 69,
+  "totalTokenCount": 2519,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2450
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:12:59+00:00"
+}

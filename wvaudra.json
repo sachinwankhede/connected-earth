@@ -1,0 +1,21 @@
+{
+ "story": "Audra State Park is a West Virginia state park located on 355 acres in southwestern Barbour County. It is a hilly, secondary forest area bisected by the Middle Fork River and established around the remnants of an early 19th-century gristmill and the community of Audra.",
+ "matters": "The park serves as the put-in point for a 6.6 mile kayak run along the Middle Fork River and the Tygart Valley River to its confluence with the Buckhannon River, and it is the site of Alum Cave.",
+ "id": "wvaudra",
+ "name": "Audra State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2578,
+  "candidatesTokenCount": 128,
+  "totalTokenCount": 2706,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2578
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:11:46+00:00"
+}

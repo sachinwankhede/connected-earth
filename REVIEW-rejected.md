@@ -618,6 +618,18 @@ Story: Yasuní National Park is a protected rainforest in Amazonian Ecuador cove
 
 Why: The park lies within the Napo moist forests ecoregion and holds approximately one-third of the total native bird and amphibian species of the Amazon. It serves as an important ecological convergence point for the Equator, Andes Mountains, and the Amazon rainforest.
 
+## Governor Thompson State Park (`wigovernorthompson`) - matters has 59 characters (the place check needs 80 to 520)
+
+Story: Governor Thompson State Park is a 2,800-acre state park in Wisconsin, United States, created in 2000. It contains shoreline on the Caldron Falls Reservoir, Woods Lake, and Huber Lake.
+
+Why: Adjacent lands are part of the Peshtigo River State Forest.
+
+## Hartman Creek State Park (`wihartmancreek`) - matters has 73 characters (the place check needs 80 to 520)
+
+Story: Hartman Creek State Park is a 1,417-acre Wisconsin state park near Waupaca, United States. The park contains several small lakes and features off-road biking trails, hiking trails, bridal trails, a sand beach, and campsites.
+
+Why: The hiking trails include a section of the Ice Age National Scenic Trail.
+
 ## Kolkheti National Park (`xgeorgia`) - matters has 45 words (limit 40)
 
 Story: Kolkheti National Park is located in western Georgia on a coastal plain on the Black Sea. Established between 1998 and 1999, it covers an area of 28,940 hectares. It protects unique forests, wetlands, and a high number of threatened species.

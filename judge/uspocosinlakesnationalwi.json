@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Pocosin Lakes National Wildlife Refuge is located in North Carolina, USA, and covers 110,106 acres. Established in 1990, it is named for the pocosin peat wetlands that make up the majority of the protected habitat. It is home to more than 200 species of birds and indigenous animals.",
+ "matters": "The refuge is located along the Atlantic Flyway and was the site chosen for the reintroduction of the endangered red wolf in 1987. Research here has also found that restoring water levels helps peatlands store carbon.",
+ "id": "uspocosinlakesnationalwi",
+ "name": "Pocosin Lakes National Wildlife Refuge",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4677,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 4722,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4677
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:14:38+00:00"
+}

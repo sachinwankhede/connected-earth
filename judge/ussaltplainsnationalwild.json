@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate based on the provided source material and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Salt Plains National Wildlife Refuge is located in northern Oklahoma along Great Salt Plains Lake. Established in March 1930, it contains 32,080 acres of protected land. The area is home to about 312 species of birds and 30 species of mammals.",
+ "matters": "The refuge serves as a resting and breeding ground for migratory waterfowl and provides critical habitat for the endangered whooping crane.",
+ "id": "ussaltplainsnationalwild",
+ "name": "Salt Plains National Wildlife Refuge",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3807,
+  "candidatesTokenCount": 44,
+  "totalTokenCount": 3851,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3807
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:17:02+00:00"
+}

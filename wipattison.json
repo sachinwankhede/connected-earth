@@ -1,0 +1,21 @@
+{
+ "story": "Pattison State Park is a state park in northwestern Douglas County, Wisconsin, United States. Established in 1920, the 1,436-acre park is located on the Black River and contains Big Manitou Falls and Little Manitou Falls.",
+ "matters": "The park was created after Martin Pattison purchased land along the Black River and donated it to the state to save Big Manitou Falls from being destroyed by a power dam.",
+ "id": "wipattison",
+ "name": "Pattison State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1798,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 1904,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1798
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T00:09:03+00:00"
+}
