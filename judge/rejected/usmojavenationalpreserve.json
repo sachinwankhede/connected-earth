@@ -1,5 +1,5 @@
 {
- "verdict": "ok",
+ "verdict": "wrong",
  "problems": [],
  "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
  "writer_model": "gemini-3.5-flash-lite",
@@ -21,5 +21,6 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T22:10:19+00:00"
+ "at": "2026-12-23T22:10:19+00:00",
+ "rejected": "says the preserve is in California and Nevada; the article says San Bernardino County, California (spot check, PR 2247)"
 }
