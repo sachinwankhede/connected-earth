@@ -101,5 +101,7 @@ for _sub in ('Place nodes by type', 'Species nodes by food web level'):
 assert sum(x['value'] for x in _st if x.get('sub') == 'Place nodes by type') == _v['Place nodes']
 print('node split ok')
 _wr = [r for r in P if r['what'].startswith('Rows on a Wikipedia page of the wrong rank')]   # #1142: a species whose genus is monotypic sits on the genus page by design (accepted.json), so it is not listed
-assert _wr and all(r['count'] == 0 for r in _wr), _wr
+import identitycheck
+_mm = set(identitycheck.mismatches({r['sid']: r for r in _sp.table(ROOT).values() if r.get('sid')}, json.load(open(os.path.join(ROOT, 'data', 'audit', 'identity.json'))))) - set(SP.accepted(ROOT)['names'])
+assert _wr and sum(r['count'] for r in _wr) <= len(_mm), (_wr, len(_mm))   # accepted rows are never counted; how many others there are is the data's business (a data pull request must not turn main red, #787)
 print('wrong-rank row ok')
