@@ -19,6 +19,7 @@ def first_sentence(t):
         return c
     return t
 
+NEARBY = re.compile(r'\b(?:near|of|from|outside|in|to)\s+(?:the\s+)?(?:unincorporated community|census-designated place)\b', re.I)   # a park near such a place is still a park; "X is an unincorporated community" is not (#1969)
 LIST = re.compile(r'^(this is )?(a )?(list|lists|index|outline) of\b|\blist of\b', re.I)
 
 def clean_why(t):
@@ -32,7 +33,7 @@ def clean_why(t):
     if LIST.search(t): return '', 'the sentence is about a list'
     if ABBREV.search(t): return '', 'the sentence is cut at an abbreviation'
     if '(' in t or ')' in t or not re.search(r'[.!?]["\']?$', t): return '', 'the extract is cut inside a bracket or is not a whole sentence'
-    if species.NOT_ABOUT.search(t): return '', 'the sentence is not about the place'
+    if species.NOT_ABOUT.search(NEARBY.sub('', t)): return '', 'the sentence is not about the place'
     if len(t.split()) > placesummary.MAXW: return '', 'the sentence is over %d words' % placesummary.MAXW
     if len(t) < 30: return '', 'the sentence is too short'
     return t, ''

@@ -59,4 +59,12 @@ class T(unittest.TestCase):
     def test_clean_gives_the_same_sentence_as_before(self):
         self.assertEqual(S.clean(SENT), SENT); self.assertEqual(S.clean('x'), '')
 
+
+class Nearby(unittest.TestCase):
+    def test_a_park_near_an_unincorporated_community_is_still_about_the_park(self):
+        t = 'Negwegon State Park is a public recreation area southeast of the unincorporated community of Ossineke, Michigan.'
+        self.assertEqual(S.clean(t), t)
+        self.assertEqual(S.clean('Raymond is an unincorporated community in Smith County, United States.'), '')
+
+
 if __name__ == '__main__': unittest.main()
