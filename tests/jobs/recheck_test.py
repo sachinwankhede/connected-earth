@@ -230,6 +230,15 @@ class DescFrom(unittest.TestCase):   # #1921: how a description was made
         for k in ('a1', 'b1'): self.assertIsNone(next((e for e in jsonschema.Draft7Validator(sch).iter_errors(t[k]) if 'descFrom' in str(e.path) or 'descFrom' in e.message), None))   # the row schema allows the record (the first run failed the gate without it)
         self.assertEqual(t['a1']['descFrom'], {'rule': 'role-v1', 'at': '2026-12-20'}); self.assertEqual(t['b1']['descFrom'], {'rule': 'legacy'})
         self.assertEqual(ss.desc_counts(d), (0, 2 + other, 0)); self.assertEqual(rc.record_desc_from(d, '2026-12-21', 0, False), {})
+    def test_a_row_with_no_sentence_and_a_level_records_role_v1(self):   # #2120
+        import tempfile, rows_test as RT, species
+        d = tempfile.mkdtemp(); RT.build(d)
+        RT.w(d, 'data/species/rows/n1/n1.json', {k: v for k, v in dict(RT.row('n1', 'Sage', 'Sage', latin='Salvia x'), desc='').items() if k != 'descFrom'}, indent=1)
+        before = {k: dict(v) for k, v in species.table(d).items()}
+        self.assertEqual(rc.record_desc_from(d, '2026-12-22', 0, True).get('role-v1'), 1)   # dry run writes nothing
+        rc.record_desc_from(d, '2026-12-22', 0, False)
+        self.assertEqual(species.table(d)['n1']['descFrom'], {'rule': 'role-v1', 'at': '2026-12-22'})
+        self.assertEqual(rc.record_desc_from(d, '2026-12-23', 0, False), {})
     def test_a_false_role_v1_is_an_error(self):
         import tempfile, rows_test as RT, speciessource as ss
         d = tempfile.mkdtemp(); RT.build(d)
