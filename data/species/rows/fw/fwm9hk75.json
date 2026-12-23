@@ -1,5 +1,5 @@
 {
- "latin": "Ammophila arenaria",
+ "latin": "Calamagrostis arenaria",
  "name": "European marram grass",
  "tl": 1,
  "wiki": "Ammophila arenaria",
@@ -11,24 +11,6 @@
  "sk": "taxon",
  "src": "legacy",
  "was": "ammophila-arenaria",
- "tax": {
-  "at": "2026-11-04",
-  "class": "Liliopsida",
-  "conf": 100,
-  "family": "Poaceae",
-  "gname": "Ammophila arenaria (L.) Link",
-  "key": 5289845,
-  "kingdom": "Plantae",
-  "match": "exact",
-  "order": "Poales",
-  "phylum": "Tracheophyta",
-  "rank": "SPECIES",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
- },
  "nameFrom": {
   "src": "wikipedia-redirect",
   "at": "2026-12-19"
@@ -44,5 +26,19 @@
  },
  "descFrom": {
   "rule": "legacy"
+ },
+ "tax": {
+  "kingdom": "Plantae",
+  "phylum": "Tracheophyta",
+  "class": "Liliopsida",
+  "order": "Poales",
+  "family": "Poaceae",
+  "rank": "SPECIES",
+  "key": 4126489,
+  "match": "exact",
+  "conf": 99,
+  "gname": "Calamagrostis arenaria (L.) Roth",
+  "src": "gbif",
+  "at": "2026-12-23"
  }
 }

@@ -1,6 +1,6 @@
 {
  "latin": "Eleocharis dulcis",
- "name": "Eleocharis dulcis",
+ "name": "Chinese water chestnut",
  "tl": 1,
  "wiki": "Eleocharis dulcis",
  "desc": "Wetland sedge whose bulbs (corms) are eaten by magpie geese in the dry season. It grows in shallow water and mud on the floodplains.",
@@ -36,8 +36,9 @@
   "at": "2026-12-18"
  },
  "nameFrom": {
-  "src": "wikipedia-title",
-  "at": "2026-12-19"
+  "src": "wikidata",
+  "id": "Q932664",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "plant",
@@ -47,6 +48,7 @@
   "rule": "legacy"
  },
  "alsoCalled": [
-  "Spike-rush & sedges"
+  "Spike-rush & sedges",
+  "Eleocharis dulcis"
  ]
 }

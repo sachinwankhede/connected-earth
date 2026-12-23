@@ -4,7 +4,7 @@
  "desc": "",
  "ic": "aspen",
  "latin": "Quercus pubescens",
- "name": "Italian oak",
+ "name": "Downy oak",
  "sid": "p9q25mk9",
  "sk": "taxon",
  "src": "addspecies",
@@ -36,8 +36,9 @@
   "at": "2026-12-18"
  },
  "nameFrom": {
-  "src": "wikipedia-redirect",
-  "at": "2026-12-19"
+  "src": "wikidata",
+  "id": "Q161415",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "plant",
@@ -46,5 +47,8 @@
  "descFrom": {
   "rule": "role-v1",
   "at": "2026-12-23"
- }
+ },
+ "alsoCalled": [
+  "Italian oak"
+ ]
 }

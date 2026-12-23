@@ -1,6 +1,6 @@
 {
  "latin": "Silene acaulis",
- "name": "Silene acaulis",
+ "name": "Moss campion",
  "tl": 1,
  "wiki": "Silene acaulis",
  "desc": "Low cushion plants, such as moss campion, make up the tundra vegetation, which covers over a third of the park. Recovery from trampling takes centuries.",
@@ -34,8 +34,9 @@
   "at": "2026-12-19"
  },
  "nameFrom": {
-  "src": "wikipedia-title",
-  "at": "2026-12-19"
+  "src": "wikidata",
+  "id": "Q1339103",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "plant",
@@ -45,6 +46,7 @@
   "rule": "legacy"
  },
  "alsoCalled": [
-  "Alpine tundra plants"
+  "Alpine tundra plants",
+  "Silene acaulis"
  ]
 }

@@ -1,6 +1,6 @@
 {
  "latin": "Ipomoea sagittata",
- "name": "Ipomoea sagittata",
+ "name": "Saltmarsh morning-glory",
  "tl": 1,
  "wiki": "Ipomoea sagittata",
  "ic": "aspen",
@@ -34,8 +34,9 @@
   "at": "2026-12-18"
  },
  "nameFrom": {
-  "src": "wikipedia-title",
-  "at": "2026-12-19"
+  "src": "wikidata",
+  "id": "Q1518403",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "plant",
@@ -46,6 +47,7 @@
   "at": "2026-12-20"
  },
  "alsoCalled": [
-  "Saltmarsh morningglory"
+  "Saltmarsh morningglory",
+  "Ipomoea sagittata"
  ]
 }

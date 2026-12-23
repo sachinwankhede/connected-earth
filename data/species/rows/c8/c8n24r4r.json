@@ -1,5 +1,5 @@
 {
- "latin": "Choeropsis liberiensis",
+ "latin": "Hexaprotodon liberiensis",
  "name": "Pygmy hippopotamus",
  "tl": 2,
  "wiki": "Pygmy hippopotamus",
@@ -15,25 +15,6 @@
   "rev": 1390006667,
   "at": "2026-12-18"
  },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Mammalia",
-  "conf": 100,
-  "family": "Hippopotamidae",
-  "gname": "Choeropsis liberiensis (Morton, 1849)",
-  "key": 5787064,
-  "kingdom": "Animalia",
-  "match": "exact",
-  "order": "Artiodactyla",
-  "phylum": "Chordata",
-  "rank": "SPECIES",
-  "src": "gbif"
- },
- "cons": {
-  "c": "EN",
-  "q": "Q22110899",
-  "at": "2026-12-18"
- },
  "nameFrom": {
   "src": "wikipedia-title",
   "at": "2026-12-19"
@@ -44,5 +25,19 @@
  },
  "descFrom": {
   "rule": "legacy"
+ },
+ "tax": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "order": "Artiodactyla",
+  "family": "Hippopotamidae",
+  "rank": "SPECIES",
+  "key": 2441249,
+  "match": "exact",
+  "conf": 100,
+  "gname": "Hexaprotodon liberiensis (Morton, 1849)",
+  "src": "gbif",
+  "at": "2026-12-23"
  }
 }

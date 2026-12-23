@@ -1,6 +1,6 @@
 {
  "latin": "Brosimum alicastrum",
- "name": "Brosimum alicastrum",
+ "name": "Breadnut",
  "tl": 1,
  "wiki": "Brosimum alicastrum",
  "desc": "One of the dominant trees of the Maya forest. Its fruits and seeds feed many animals, and birds and bats help spread the seeds.",
@@ -36,8 +36,9 @@
   "at": "2026-12-18"
  },
  "nameFrom": {
-  "src": "wikipedia-title",
-  "at": "2026-12-19"
+  "src": "wikidata",
+  "id": "Q990886",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "plant",
@@ -47,6 +48,7 @@
   "rule": "legacy"
  },
  "alsoCalled": [
-  "Ramon (breadnut)"
+  "Ramon (breadnut)",
+  "Brosimum alicastrum"
  ]
 }

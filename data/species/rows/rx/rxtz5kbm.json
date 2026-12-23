@@ -1,6 +1,6 @@
 {
  "latin": "Perilla frutescens",
- "name": "Perilla frutescens",
+ "name": "Korean perilla",
  "tl": 1,
  "wiki": "Perilla frutescens",
  "ic": "aspen",
@@ -34,8 +34,9 @@
   "at": "2026-12-18"
  },
  "nameFrom": {
-  "src": "wikipedia-title",
-  "at": "2026-12-19"
+  "src": "wikidata",
+  "id": "Q1076038",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "plant",
@@ -46,6 +47,7 @@
   "at": "2026-12-20"
  },
  "alsoCalled": [
-  "Perilla (beefsteak mint)"
+  "Perilla (beefsteak mint)",
+  "Perilla frutescens"
  ]
 }

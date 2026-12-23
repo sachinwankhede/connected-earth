@@ -1,6 +1,6 @@
 {
  "latin": "Opuntia humifusa",
- "name": "Opuntia humifusa",
+ "name": "Devil's-tongue",
  "tl": 1,
  "wiki": "Opuntia humifusa",
  "ic": "aspen",
@@ -34,8 +34,9 @@
   "at": "2026-12-18"
  },
  "nameFrom": {
-  "src": "wikipedia-title",
-  "at": "2026-12-19"
+  "src": "wikidata",
+  "id": "Q134419",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "plant",
@@ -46,6 +47,7 @@
   "at": "2026-12-20"
  },
  "alsoCalled": [
-  "Prickly-pear cactus"
+  "Prickly-pear cactus",
+  "Opuntia humifusa"
  ]
 }

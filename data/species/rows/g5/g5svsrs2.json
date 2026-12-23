@@ -1,5 +1,5 @@
 {
- "latin": "Ocotea usambarensis",
+ "latin": "Kuloa usambarensis",
  "name": "Ocotea usambarensis",
  "tl": 1,
  "wiki": "Ocotea usambarensis",
@@ -17,24 +17,6 @@
   "rev": 1258931052,
   "at": "2026-12-18"
  },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Magnoliopsida",
-  "conf": 98,
-  "family": "Lauraceae",
-  "gname": "Ocotea usambarensis Engl.",
-  "key": 4181253,
-  "kingdom": "Plantae",
-  "match": "exact",
-  "order": "Laurales",
-  "phylum": "Tracheophyta",
-  "rank": "SPECIES",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
- },
  "nameFrom": {
   "src": "gbif",
   "id": "4181253",
@@ -49,5 +31,19 @@
  },
  "alsoCalled": [
   "Camphor wood"
- ]
+ ],
+ "tax": {
+  "kingdom": "Plantae",
+  "phylum": "Tracheophyta",
+  "class": "Magnoliopsida",
+  "order": "Laurales",
+  "family": "Lauraceae",
+  "rank": "SPECIES",
+  "key": 10804941,
+  "match": "exact",
+  "conf": 99,
+  "gname": "Kuloa usambarensis (Engl.) Trofimov & Rohwer",
+  "src": "gbif",
+  "at": "2026-12-23"
+ }
 }

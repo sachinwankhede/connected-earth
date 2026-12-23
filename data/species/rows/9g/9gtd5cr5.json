@@ -1,6 +1,6 @@
 {
- "latin": "Juniperus polycarpos",
- "name": "Juniperus polycarpos",
+ "latin": "Juniperus excelsa polycarpos",
+ "name": "Eastern juniper",
  "tl": 1,
  "wiki": "Juniperus polycarpos",
  "desc": "The dominant tree of the reserve in sparse stands at mid altitude. Cinereous vultures nest on the old trees.",
@@ -16,27 +16,10 @@
   "rev": 1084052689,
   "at": "2026-12-18"
  },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Pinopsida",
-  "conf": 98,
-  "family": "Cupressaceae",
-  "gname": "Juniperus polycarpos K.Koch",
-  "key": 2684791,
-  "kingdom": "Plantae",
-  "match": "exact",
-  "order": "Pinales",
-  "phylum": "Tracheophyta",
-  "rank": "SPECIES",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
- },
  "nameFrom": {
-  "src": "wikipedia-title",
-  "at": "2026-12-19"
+  "src": "wikidata",
+  "id": "Q2072030",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "plant",
@@ -46,6 +29,21 @@
   "rule": "legacy"
  },
  "alsoCalled": [
-  "Juniper"
- ]
+  "Juniper",
+  "Juniperus polycarpos"
+ ],
+ "tax": {
+  "kingdom": "Plantae",
+  "phylum": "Tracheophyta",
+  "class": "Pinopsida",
+  "order": "Pinales",
+  "family": "Cupressaceae",
+  "rank": "SUBSPECIES",
+  "key": 2684788,
+  "match": "exact",
+  "conf": 97,
+  "gname": "Juniperus excelsa subsp. polycarpos (K.Koch) Takht.",
+  "src": "gbif",
+  "at": "2026-12-23"
+ }
 }

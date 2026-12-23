@@ -1,6 +1,6 @@
 {
  "latin": "Castilleja integra",
- "name": "Castilleja integra",
+ "name": "Wholeleaf Indian paintbrush",
  "tl": 1,
  "wiki": "Castilleja integra",
  "ic": "aspen",
@@ -33,8 +33,9 @@
   "at": "2026-12-19"
  },
  "nameFrom": {
-  "src": "wikipedia-title",
-  "at": "2026-12-19"
+  "src": "wikidata",
+  "id": "Q15349634",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "plant",
@@ -45,6 +46,7 @@
   "at": "2026-12-20"
  },
  "alsoCalled": [
-  "Squawfeather"
+  "Squawfeather",
+  "Castilleja integra"
  ]
 }

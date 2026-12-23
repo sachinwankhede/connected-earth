@@ -1,6 +1,6 @@
 {
  "latin": "Juncus maritimus",
- "name": "Juncus maritimus",
+ "name": "Sea rush",
  "tl": 1,
  "wiki": "Juncus maritimus",
  "desc": "Rushes and salt-tolerant grasses of the brackish meadows where semi-wild horses and cattle graze.",
@@ -34,8 +34,9 @@
   "at": "2026-12-19"
  },
  "nameFrom": {
-  "src": "wikipedia-title",
-  "at": "2026-12-19"
+  "src": "wikidata",
+  "id": "Q28245",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "plant",
@@ -45,6 +46,7 @@
   "rule": "legacy"
  },
  "alsoCalled": [
-  "Sea rush and salt meadow"
+  "Sea rush and salt meadow",
+  "Juncus maritimus"
  ]
 }

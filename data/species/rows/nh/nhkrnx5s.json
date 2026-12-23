@@ -1,6 +1,6 @@
 {
  "latin": "Melaleuca viridiflora",
- "name": "Melaleuca viridiflora",
+ "name": "Niaouli-tree",
  "tl": 1,
  "wiki": "Melaleuca viridiflora",
  "desc": "A paperbark tree of wet lowlands and floodplain edges. Its flowers are visited by honeyeaters.",
@@ -35,8 +35,9 @@
   "at": "2026-12-18"
  },
  "nameFrom": {
-  "src": "wikipedia-title",
-  "at": "2026-12-19"
+  "src": "wikidata",
+  "id": "Q3854088",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "plant",
@@ -46,6 +47,7 @@
   "rule": "legacy"
  },
  "alsoCalled": [
-  "Paperbark"
+  "Paperbark",
+  "Melaleuca viridiflora"
  ]
 }

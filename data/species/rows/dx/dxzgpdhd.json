@@ -1,6 +1,6 @@
 {
  "latin": "Loudetia simplex",
- "name": "Loudetia simplex",
+ "name": "Common russet grass",
  "tl": 1,
  "wiki": "Loudetia simplex",
  "desc": "A perennial bunch grass of African grasslands. Montane grassland like this caps the Nimba ridge above the forest and is home to the endemic Nimba toad.",
@@ -34,8 +34,9 @@
   "at": "2026-12-19"
  },
  "nameFrom": {
-  "src": "wikipedia-title",
-  "at": "2026-12-19"
+  "src": "wikidata",
+  "id": "Q15511040",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "plant",
@@ -45,6 +46,7 @@
   "rule": "legacy"
  },
  "alsoCalled": [
-  "Mountain grassland grass"
+  "Mountain grassland grass",
+  "Loudetia simplex"
  ]
 }

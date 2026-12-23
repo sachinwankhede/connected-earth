@@ -1,5 +1,5 @@
 {
- "latin": "Coccyzus longirostris",
+ "latin": "Saurothera longirostris",
  "name": "Hispaniolan lizard-cuckoo",
  "tl": 3,
  "wiki": "Hispaniolan lizard cuckoo",
@@ -15,25 +15,6 @@
   "rev": 1314716288,
   "at": "2026-12-18"
  },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Aves",
-  "conf": 100,
-  "family": "Cuculidae",
-  "gname": "Coccyzus longirostris (Hermann, 1783)",
-  "key": 7340216,
-  "kingdom": "Animalia",
-  "match": "exact",
-  "order": "Cuculiformes",
-  "phylum": "Chordata",
-  "rank": "SPECIES",
-  "src": "gbif"
- },
- "cons": {
-  "c": "LC",
-  "q": "Q1274623",
-  "at": "2026-12-18"
- },
  "nameFrom": {
   "src": "wikipedia-redirect",
   "at": "2026-12-19"
@@ -44,5 +25,19 @@
  },
  "descFrom": {
   "rule": "legacy"
+ },
+ "tax": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Cuculiformes",
+  "family": "Cuculidae",
+  "rank": "SPECIES",
+  "key": 2496302,
+  "match": "exact",
+  "conf": 100,
+  "gname": "Saurothera longirostris (Hermann, 1783)",
+  "src": "gbif",
+  "at": "2026-12-23"
  }
 }

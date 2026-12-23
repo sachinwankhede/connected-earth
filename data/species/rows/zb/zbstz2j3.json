@@ -1,6 +1,6 @@
 {
  "latin": "Boleophthalmus boddarti",
- "name": "Boleophthalmus boddarti",
+ "name": "Blue-spotted Mudskipper",
  "tl": 2,
  "wiki": "Boleophthalmus boddarti",
  "desc": "Fish that crawls over mudflats at low tide scraping green algae, and is also found in Kuwait Sulaibikhat Bay.",
@@ -34,8 +34,9 @@
   "at": "2026-12-18"
  },
  "nameFrom": {
-  "src": "wikipedia-title",
-  "at": "2026-12-19"
+  "src": "wikidata",
+  "id": "Q2732656",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "legacy",
@@ -45,6 +46,7 @@
   "rule": "legacy"
  },
  "alsoCalled": [
-  "Mudskipper"
+  "Mudskipper",
+  "Boleophthalmus boddarti"
  ]
 }

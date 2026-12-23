@@ -1,6 +1,6 @@
 {
  "latin": "Holbrookia maculata",
- "name": "Holbrookia maculata",
+ "name": "Western Earless Lizard",
  "tl": 3,
  "wiki": "Holbrookia maculata",
  "desc": "A pale lizard of the White Sands dunes that eats insects and spiders. Its pale colour matches the sand.",
@@ -34,8 +34,9 @@
   "at": "2026-12-18"
  },
  "nameFrom": {
-  "src": "wikipedia-title",
-  "at": "2026-12-19"
+  "src": "wikidata",
+  "id": "Q3022372",
+  "at": "2026-12-23"
  },
  "tlFrom": {
   "rule": "legacy",
@@ -45,6 +46,7 @@
   "rule": "legacy"
  },
  "alsoCalled": [
-  "Western Earless Lizard"
+  "Western Earless Lizard",
+  "Holbrookia maculata"
  ]
 }
