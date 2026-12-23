@@ -30,11 +30,6 @@
   "rank": "SPECIES",
   "src": "gbif"
  },
- "cons": {
-  "c": "LC",
-  "q": "Q149437",
-  "at": "2026-12-18"
- },
  "nameFrom": {
   "src": "wikidata",
   "id": "Q149437",

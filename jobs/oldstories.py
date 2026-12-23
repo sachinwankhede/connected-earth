@@ -36,7 +36,7 @@ def todo(root):
     out = []
     for pid, e in place_inputs.places(root):
         st = (recs.get(pid) or {}).get('story')
-        if e.get('story') and e.get('matters') and (not st or set(st) == {'from'}): out.append((pid, e, st))   # a record with only the source page still has no record of how it was made (the P6 rule of lib/place_inputs.py)
+        if e.get('story') and e.get('matters') and (not st or set(st) <= {'from', 'noArticle'}): out.append((pid, e, st))   # a record with only the source page still has no record of how it was made (the P6 rule of lib/place_inputs.py)
     return sorted(out, key=lambda x: x[1].get('stage') == 'pilot')
 
 def page_text(get, title):

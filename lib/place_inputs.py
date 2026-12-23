@@ -18,6 +18,7 @@ LIST_TITLE = re.compile(r'^Wikipedia:\s*(List|Lists|Index|Outline) of\b', re.I)
 PLACE_SOURCE_UNDATED_LIMIT = 619   # source entries in the places' `sources` lists with no `at` (the day the page was read; 20 Dec, #1662): a ratchet, lowered as the re-check job dates the old ones (`unknown` counts as undated); a new entry needs its date
 PARK_SUMMARY_LIMIT = 43   # main parks with no story and no `summary` (#1969; 61 on 22 Dec, 43 on 23 Dec): falls as parks get a story, a summary or a Wikipedia page; a warning (not an error)
 STORY_SOURCE_LIMIT = 0   # places with a story and no `story.from` (the Wikipedia article it can be checked against and the day it was recorded; owner 20 Dec, #1898, #1662): a ratchet, lowered to 0 when the old stories have it; a new story gets it when it is written
+NO_ARTICLE_LIMIT = 54   # stories written from a place's records with no Wikipedia article (`noArticle`; owner 23 Dec: keep them, fix them right away): only falls, no writer sets it, a new story needs its page
 STORY_RECORD_LIMIT = 142   # P6: places with a story and no record of how it was made. 342 on 1 Dec, 142 on 23 Dec after the older-story judge (#1438); only falls
 PIN_UNKNOWN_LIMIT = 43   # places whose map point source was recorded as `unknown` (jobs/pinsources.py checked three ways and none confirmed it; owner 17 Dec, #1662): a ratchet, lowered as they get sources
 PIN_INSIDE_FALSE_LIMIT = 0   # places whose map point source says `the point lies inside the ... boundary` while the point is not inside that outline by lib/outline_check.inside (21 Dec, #1928): none today; a source that claims inside must be true
@@ -134,12 +135,18 @@ class PlaceInputs:
             r.pop('story', None)
             if not r: self.recs.pop(pid)
 
+    def drop_story_from(self, pid):
+        """A source page that was never read comes off the story record and the story is marked `noArticle`; who wrote and judged it stays."""
+        s = (self.recs.get(pid) or {}).get('story')
+        if s is not None: s.pop('from', None); s['noArticle'] = True
+
     def set_story_from(self, pid, title, now=None, rev=None):
         """The page a story can be checked against (#1898, #1662): the place's Wikipedia article and the day this was recorded. An older story has only this (no writer or judge was kept)."""
         import sourcelinks
         link = sourcelinks.link('wikipedia-title', title)
         if not link: return False
         self.recs.setdefault(pid, {}).setdefault('story', {})['from'] = {'src': link, 'at': (now or datetime.date.today()).isoformat()}
+        self.recs[pid]['story'].pop('noArticle', None)
         if isinstance(rev, int) and rev > 0: self.recs[pid]['story']['from']['rev'] = rev   # the exact page version read (#1795: a pointer, no Wikipedia text is kept)
         return True
 
@@ -186,7 +193,7 @@ class PlaceInputs:
             for x, v in sorted((a or {}).items()) if isinstance(a, dict) else []:   # a stored GBIF record names the species' own taxon key (#1456)
                 if isinstance(v, str) and v.startswith('gbif:') and _gbif_ok(v) and v.split(':')[1] not in {str((tax.get(x) or {}).get('key'))} | {str(k) for k in renamed.get(x, [])}: errs.append('%s: GBIF evidence for %s names taxon %s, not the species\' own key' % (pid, x, v.split(':')[1]))
             s = r.get('story')
-            if s is not None and not (('at' in s and ({'writer', 'judge'} <= set(s) or 'research' in s)) or (set(s) == {'from'})): errs.append('%s: story record is incomplete (needs at, writer and judge)' % pid)
+            if s is not None and not (('at' in s and ({'writer', 'judge'} <= set(s) or 'research' in s)) or (s and set(s) <= {'from', 'noArticle'})): errs.append('%s: story record is incomplete (needs at, writer and judge)' % pid)
             f = (s or {}).get('from')
             if f is not None and not (isinstance(f, dict) and str(f.get('src') or '').startswith('https://en.wikipedia.org/wiki/') and re.match(r'^\d{4}-\d{2}-\d{2}$', str(f.get('at') or '')) and (f.get('rev') is None or (isinstance(f['rev'], int) and f['rev'] > 0))): errs.append('%s: the story source is not a Wikipedia link with a date (#1898)' % pid)
         tab = _tab(self.root)
@@ -213,11 +220,13 @@ class PlaceInputs:
         if notlink: errs.append('%d places have a map point whose source is not a link we can follow (#1793, owner rule 18 Dec: a check is not a source): record the link with pinsrc, or `unknown` (or `region` for a large region)' % notlink)
         if unk > PIN_UNKNOWN_LIMIT: errs.append('%d places have a map point recorded as `unknown`, over the limit of %d (#1662): give them a source (python3 jobs/pinsources.py --retry-unknown, or a moved point with pinsrc)' % (unk, PIN_UNKNOWN_LIMIT))
         if len(nopin) > PIN_SOURCE_LIMIT: errs.append('%d places have no record of where their map point came from, over the limit of %d (#1662): add places through jobs/addplace.py with pinsrc, move a point with pinsrc' % (len(nopin), PIN_SOURCE_LIMIT))
-        nostory = []; nosrc = []
+        nostory = []; nosrc = []; noart = []
         for pid, e in places(self.root):
             st = (self.recs.get(pid) or {}).get('story')
-            if e.get('story') and (not st or set(st) == {'from'}): nostory.append(pid)   # a record with only the source page still has no record of how it was made (P6)
-            if e.get('story') and not (st or {}).get('from'): nosrc.append(pid)
+            if e.get('story') and (not st or set(st) <= {'from', 'noArticle'}): nostory.append(pid)   # a record with only the source page still has no record of how it was made (P6)
+            if e.get('story') and not (st or {}).get('from'): (noart if (st or {}).get('noArticle') else nosrc).append(pid)
+        if len(noart) > NO_ARTICLE_LIMIT: errs.append('%d place(s) have a story written with no article, over the limit of %d: find the article and write the story from it, first %s' % (len(noart), NO_ARTICLE_LIMIT, ', '.join(noart[:5])))
+        elif noart: warns.append('%d place(s) have a story written with no article (limit %d), first %s' % (len(noart), NO_ARTICLE_LIMIT, ', '.join(noart[:5])))
         if len(nostory) > STORY_RECORD_LIMIT: errs.append('%d place(s) have a story and no record of how it was made, over the limit of %d (P6): stories enter only through jobs/addplace.py or jobs/story_batch.py, which record it. First: %s' % (len(nostory), STORY_RECORD_LIMIT, ', '.join(nostory[:5])))
         elif nostory: warns.append('%d place(s) have a story and no record of how it was made (limit %d, P6), first %s' % (len(nostory), STORY_RECORD_LIMIT, ', '.join(nostory[:5])))
         if len(nosrc) > STORY_SOURCE_LIMIT: errs.append('%d place(s) have a story and no source page, over the limit of %d (#1898): new stories get it from jobs/addplace.py and jobs/story_batch.py; older ones from data-updateplaces (storysrc), first %s' % (len(nosrc), STORY_SOURCE_LIMIT, ', '.join(nosrc[:5])))

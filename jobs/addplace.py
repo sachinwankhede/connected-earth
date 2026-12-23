@@ -127,6 +127,8 @@ def story_step(place, tab, key, dry, pid, log=lambda *a: None):
     import research, llm, ai_task, gemini_stories as g
     import copy
     text = research.build(species.join(copy.deepcopy(place), tab), pid)   # join assigns the joined nodes back onto the dict it is given; the place being added must keep its slim nodes
+    art = g.article_read(text)
+    if not art: return None, text, {'result': 'missing', 'detail': 'no Wikipedia article was read for this place: no story is written'}
     where = place.get('place') or ', '.join(place.get('states') or []) or ''
     prov = llm.get('gemini')
     r = llm.complete(prov, llm.chain_for(prov, ','.join(g.MODELS)), g.SYSTEM, 'PLACE: %s (%s; %s)\n\nSOURCE TEXT:\n%s' % (place['name'], where, place.get('kind') or '', text[:g.RESEARCH_CHARS]), g.SCHEMA, key, 0.2, g.MAX_OUT, log=log)
@@ -139,7 +141,7 @@ def story_step(place, tab, key, dry, pid, log=lambda *a: None):
     if 'error' in jr: return None, text, {'result': 'missing', 'detail': 'the judge model gave no verdict: %s' % jr['error']}
     flag = j.check(jr['answer'], text, None)
     if flag: return None, text, {'result': 'missing', 'detail': 'the judge flagged the draft: %s | story: %s | why: %s' % (flag, story, matters)}
-    return {'story': story, 'matters': matters, 'writer': r['model'], 'judge': jr['model']}, text, {'result': 'found', 'detail': 'story by %s, passed by %s | story: %s | why: %s' % (r['model'], jr['model'], story, matters)}   # the text goes into the pull request body for the spot check
+    return {'story': story, 'matters': matters, 'writer': r['model'], 'judge': jr['model'], 'title': art[0]}, text, {'result': 'found', 'detail': 'story by %s, passed by %s | story: %s | why: %s' % (r['model'], jr['model'], story, matters)}   # the text goes into the pull request body for the spot check
 
 
 def gather_for(root, key='', dry=False):
@@ -186,7 +188,7 @@ def gather_for(root, key='', dry=False):
             if all(steps[k]['result'] == 'found' for k in ('species', 'article', 'outline', 'picture')): sty, rtext, steps['story'] = story_step(place, tab, key, dry, pid)
             else: sty, rtext = None, None; steps['story'] = {'result': 'skipped', 'detail': 'an earlier step failed (no paid call is made for a place that is refused anyway)'}
             if sty: place.update(story=sty['story'], matters=sty['matters'])
-            held = {'entry': entry, 'jpg': jpg, 'outline': o, 'story_by': (sty['writer'], sty['judge']) if sty else None, 'osrc': osrc, 'opage': opage}
+            held = {'entry': entry, 'jpg': jpg, 'outline': o, 'story_by': (sty['writer'], sty['judge']) if sty else None, 'story_title': sty.get('title') if sty else None, 'osrc': osrc, 'opage': opage}
 
             def commit():
                 import place_photos as pp, outline_records as orc, journeydata
@@ -197,7 +199,7 @@ def gather_for(root, key='', dry=False):
                     json.dump(dict({'n': held['outline'][0], 'r': held['outline'][1]}, **({} if held['osrc'] == 'padus' else {'s': held['osrc']})), open(f, 'w'), separators=(',', ':'), ensure_ascii=False)
                     rec = orc.OutlineRecords(root); rec.record(pid, held['osrc'], page=orc.padus_page(held['outline'][0]) if held['osrc'] == 'padus' else held['opage'], inputs=orc.outline_inputs(place)); rec.commit()
                 if held['story_by']:
-                    import place_inputs; pi = place_inputs.PlaceInputs(root); pi.set_story(pid, *held['story_by'], title=place.get('imgwiki')); pi.commit()   # which models wrote and passed the story; the research text is not kept (#1301)
+                    import place_inputs; pi = place_inputs.PlaceInputs(root); pi.set_story(pid, *held['story_by'], title=held.get('story_title') or place.get('imgwiki')); pi.commit()   # which models wrote and passed the story; the research text is not kept (#1301)
                 journeydata.add_segment(root, [pid], 'addplace')
             return steps, place, commit
         finally:

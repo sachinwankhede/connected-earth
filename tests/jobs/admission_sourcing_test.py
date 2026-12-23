@@ -12,7 +12,7 @@ def good(root, pid='ab1'):
     put(root, 'photos/place-records/ab/%s.json' % pid, {'pic': {'a': 'A', 'l': 'CC0', 'p': 'https://x'}})
     put(root, 'data/outline-records/ab/%s.json' % pid, {'source': 's', 'licence': 'l', 'licence link': 'https://l'})
     return {'id': pid, 'stage': 'pilot', 'sources': [{'at': '2026-12-01'}], 'textFrom': {'rule': 'written', 'at': '2026-12-01'},
-            'story': 'It is a place.'}, {pid: {'story': {'at': '2026-12-01'}}}
+            'story': 'It is a place.'}, {pid: {'story': {'at': '2026-12-01', 'from': {'src': 'https://en.wikipedia.org/wiki/P', 'at': '2026-12-01'}}}}
 
 
 class Unsourced(unittest.TestCase):

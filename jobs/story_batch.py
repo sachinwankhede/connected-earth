@@ -18,11 +18,19 @@ def load(d, sub=''):
     return out
 
 def research_revision(research_dir, pid):
-    """The revision number of the place's own article, as jobs/research.py wrote it into the research text (#1795), or None."""
+    """The revision number of the article read for the place (#1795), or None."""
     for f in ((os.path.join(research_dir, 'research', pid + '.md'), os.path.join(research_dir, pid + '.md')) if research_dir else ()):
         if os.path.exists(f):
-            m = re.search(r'Revision (\d+)\.', open(f, encoding='utf-8').read())
+            with open(f, encoding='utf-8') as h: m = re.search(r'Revision (\d+)\.', h.read())
             return int(m.group(1)) if m else None
+    return None
+
+
+def article_of(research_dir, pid):
+    """(title, revision or None) of the article jobs/research.py read for the place (#1795), or None."""
+    for f in ((os.path.join(research_dir, 'research', pid + '.md'), os.path.join(research_dir, pid + '.md')) if research_dir else ()):
+        if os.path.exists(f):
+            with open(f, encoding='utf-8') as h: return gemini_stories.article_read(h.read())
     return None
 
 
@@ -48,13 +56,16 @@ def select(drafts_dir, data_dir, n, research_dir=None):
         if not os.path.exists(f): missing += 1; continue
         with open(f, encoding='utf-8') as h: p = json.load(h)
         if p.get('story') or p.get('matters'): has_story += 1; continue
+        if gemini_stories.old_draft(os.path.join(drafts_dir, pid + '.json'), p): stale += 1; stale_why[pid] = 'written before the article was read'; continue
         sc, wc = gemini_stories.STORY_CHARS, gemini_stories.WHY_CHARS
         if not (sc[0] <= len(drafts[pid]['story']) <= sc[1] and wc[0] <= len(drafts[pid]['matters']) <= wc[1]): short += 1; continue   # the place check would refuse it and fail the whole batch (14 Nov: two thin drafts did)
         if research_dir is not None:
             rf = os.path.join(research_dir, 'research', pid + '.md')   # the research branch keeps its texts in research/ (jobs/ai_task.py reads the same path); #1340 looked one folder up and left every draft out
             if not os.path.exists(rf): rf = os.path.join(research_dir, pid + '.md')
             if not os.path.exists(rf): stale += 1; stale_why[pid] = 'no research text to check against'; continue
-            with open(rf, encoding='utf-8') as h: why = gemini_stories.check(drafts[pid], h.read(), p.get('kind', ''), [n.get('id', '') for n in p.get('nodes') or []])
+            with open(rf, encoding='utf-8') as h: text = h.read()
+            if not gemini_stories.article_read(text): stale += 1; stale_why[pid] = 'no Wikipedia article was read for this place'; continue
+            why = gemini_stories.check(drafts[pid], text, p.get('kind', ''), [n.get('id', '') for n in p.get('nodes') or []])
             if not why and p.get('name') and not gemini_stories.names_the_place(drafts[pid].get('story') or '', p['name']): why = 'the story does not start with the place itself (%s)' % p['name']   # #2108
             if why: stale += 1; stale_why[pid] = why; continue
         chosen.append(dict(drafts[pid], judge=passed[pid]))
@@ -110,7 +121,9 @@ def main():
         for d in chosen:
             try: title = json.load(open(os.path.join(data, d['id'] + '.json'), encoding='utf-8')).get('imgwiki')   # the page the story was written from (#1898)
             except (OSError, ValueError): title = None
-            rev = research_revision(opt('--research', None), d['id']) or source_revision(os.path.join(data, d['id'] + '.json'), title)
+            rev = None; art = article_of(opt('--research', None), d['id'])
+            if art: title, rev = art   # the page whose text was read, not the one the place names
+            rev = rev or source_revision(os.path.join(data, d['id'] + '.json'), title)
             pi.set_story(d['id'], d.get('model') or 'unknown', (d.get('judge') or {}).get('model') or 'unknown', title=title, rev=rev)
         pi.commit()
     open(out, 'w', encoding='utf-8').write(body(chosen, flagged, c))
