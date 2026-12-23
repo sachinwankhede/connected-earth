@@ -1,0 +1,19 @@
+{
+ "large": "wariverside.webp",
+ "pic": {
+  "a": "Benjamin Cody",
+  "checkedAt": "2026-12-23T11:34:21.185026+00:00",
+  "f": "wariverside.jpg",
+  "fetchedAt": "2026-12-23T11:34:21.185026+00:00",
+  "height": 247,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Bowl_and_Pitcher.jpg",
+  "reviewStatus": "approved",
+  "sha256": "a2a83eb12dffde8cb3a7c50069b86feab3b9a5edd19a2ac3c8007ffd455d6469",
+  "w": "https://en.wikipedia.org/wiki/Riverside_State_Park",
+  "width": 330,
+  "wiki": "Riverside State Park"
+ }
+}

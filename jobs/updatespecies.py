@@ -30,10 +30,13 @@ def leave_main_places(root, sid, dry):
         ch, err = pl.without(pid, [sid])
         if err: return out, err
         if not ch: continue
-        r = pl.update(pid, ch, dry=dry); pilot = False
+        old = dict(e); r = pl.update(pid, ch, dry=dry); pilot = False
         if r['status'] == 'refused' and r.get('reason') in ('admission', 'place'):   # it would fall below a floor on main: it goes back to pilot
             r = pl.update(pid, dict(ch, stage='pilot'), dry=dry); pilot = True
         if r['status'] == 'refused': return out, 'place %s refused: %s' % (pid, '; '.join(r.get('errors') or [r.get('reason') or '']))
+        if r['status'] == 'updated' and not dry:   # what left the place is kept, so regenerate can put it back (#1544)
+            left = {n['id'] for n in ch['nodes']}
+            pl.keep(pid, [n for n in old['nodes'] if n['id'] not in left], old.get('raw') or [], old.get('ev') or {})
         out.append({'place': pid, 'status': r['status'], 'pilot': pilot})
     return out, None
 

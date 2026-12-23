@@ -83,18 +83,6 @@
 },
 "status": "nophoto"
 },
-"azsonoitacreek": {
-"attempts": 2,
-"checkedAt": "2026-11-17T16:06:43.707650+00:00",
-"expiresAt": "2027-05-16T16:06:43.707650+00:00",
-"inputs": {
-"lat": 31.4965,
-"lon": -110.948,
-"name": "Sonoita Creek Natural Area",
-"title": "Sonoita Creek Natural Area"
-},
-"status": "nophoto"
-},
 "azwoodcutterscanyo": {
 "attempts": 2,
 "checkedAt": "2026-11-17T16:06:45.834560+00:00",
@@ -300,14 +288,14 @@
 "status": "nophoto"
 },
 "gastandingboycreek": {
-"attempts": 2,
-"checkedAt": "2026-11-17T16:07:27.580006+00:00",
-"expiresAt": "2027-05-16T16:07:27.580006+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-23T11:33:15.165307+00:00",
+"expiresAt": "2027-01-22T11:33:15.165307+00:00",
 "inputs": {
 "lat": 32.5743,
 "lon": -85.0376,
 "name": "Standing Boy Creek State Park",
-"title": "Standing Boy Creek State Park"
+"title": "Standing Boy Creek"
 },
 "status": "nophoto"
 },
@@ -356,18 +344,6 @@
 "lon": -157.0069,
 "name": "Palaʻau State Park",
 "title": "Pala'au State Park"
-},
-"status": "nophoto"
-},
-"iageorgewyth": {
-"attempts": 2,
-"checkedAt": "2026-11-17T16:07:41.593497+00:00",
-"expiresAt": "2027-05-16T16:07:41.593497+00:00",
-"inputs": {
-"lat": 42.5284,
-"lon": -92.4037,
-"name": "George Wyth State Park",
-"title": "George Wyth State Park"
 },
 "status": "nophoto"
 },
@@ -804,12 +780,12 @@
 "status": "nophoto"
 },
 "mdtuckahoesp": {
-"attempts": 2,
-"checkedAt": "2026-11-17T16:09:11.780579+00:00",
-"expiresAt": "2027-05-16T16:09:11.780579+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-23T11:33:25.756248+00:00",
+"expiresAt": "2027-01-22T11:33:25.756248+00:00",
 "inputs": {
-"lat": 38.9844,
-"lon": -75.9105,
+"lat": 38.9897,
+"lon": -75.921,
 "name": "Tuckahoe Sp",
 "title": "Tuckahoe Sp"
 },
@@ -924,12 +900,12 @@
 "status": "nophoto"
 },
 "mespednicsaintcroi": {
-"attempts": 2,
-"checkedAt": "2026-11-17T16:09:35.939018+00:00",
-"expiresAt": "2027-05-16T16:09:35.939018+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-23T11:33:27.790135+00:00",
+"expiresAt": "2027-01-22T11:33:27.790135+00:00",
 "inputs": {
-"lat": 45.4364,
-"lon": -67.4652,
+"lat": 45.4342,
+"lon": -67.479,
 "name": "Spednic Saint Croix International Waterway",
 "title": "Spednic Saint Croix International Waterway"
 },
@@ -968,18 +944,6 @@
 "lon": -83.069,
 "name": "River Bend Township Park",
 "title": "River Bend Township Park"
-},
-"status": "nophoto"
-},
-"molakewappappello": {
-"attempts": 2,
-"checkedAt": "2026-11-17T16:09:48.203457+00:00",
-"expiresAt": "2027-05-16T16:09:48.203457+00:00",
-"inputs": {
-"lat": 36.9476,
-"lon": -90.3324,
-"name": "Lake Wappappello State Park",
-"title": "Lake Wappappello State Park"
 },
 "status": "nophoto"
 },
@@ -1128,16 +1092,16 @@
 "status": "nophoto"
 },
 "nclakephelpsstatel": {
-"attempts": 2,
-"checkedAt": "2026-11-17T16:10:23.935284+00:00",
-"expiresAt": "2027-05-16T16:10:23.935284+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-23T11:33:43.238924+00:00",
+"expiresAt": "2027-01-22T11:33:43.238924+00:00",
 "inputs": {
 "lat": 35.7579,
 "lon": -76.4671,
 "name": "Lake Phelps State Lake",
-"title": "Lake Phelps State Lake"
+"title": "Lake Phelps"
 },
-"status": "nophoto"
+"status": "notfree"
 },
 "ndgrahamsisland": {
 "attempts": 2,
@@ -1188,12 +1152,12 @@
 "status": "nophoto"
 },
 "nhmanchesterportsm": {
-"attempts": 2,
-"checkedAt": "2026-11-17T16:10:47.692140+00:00",
-"expiresAt": "2027-05-16T16:10:47.692140+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-23T11:33:45.514875+00:00",
+"expiresAt": "2027-01-22T11:33:45.514875+00:00",
 "inputs": {
-"lat": 43.0402,
-"lon": -71.1044,
+"lat": 43.0283,
+"lon": -71.1001,
 "name": "Manchester-Portsmouth RR Bed",
 "title": "Manchester-Portsmouth RR Bed"
 },
@@ -1235,18 +1199,6 @@
 },
 "status": "nophoto"
 },
-"njtroymeadows": {
-"attempts": 2,
-"checkedAt": "2026-11-17T16:11:01.783504+00:00",
-"expiresAt": "2027-05-16T16:11:01.783504+00:00",
-"inputs": {
-"lat": 40.8365,
-"lon": -74.3618,
-"name": "Troy Meadows State Park",
-"title": "Troy Meadows State Park"
-},
-"status": "nophoto"
-},
 "nmhydememorial": {
 "attempts": 2,
 "checkedAt": "2026-11-17T16:11:03.445177+00:00",
@@ -1256,18 +1208,6 @@
 "lon": -105.8363,
 "name": "Hyde Memorial State Park",
 "title": "Hyde Memorial State Park"
-},
-"status": "nophoto"
-},
-"nmlivingdesert": {
-"attempts": 2,
-"checkedAt": "2026-11-17T16:11:05.719301+00:00",
-"expiresAt": "2027-05-16T16:11:05.719301+00:00",
-"inputs": {
-"lat": 32.4411,
-"lon": -104.2806,
-"name": "Living Desert State Park",
-"title": "Living Desert State Park"
 },
 "status": "nophoto"
 },
@@ -1416,16 +1356,16 @@
 "status": "nophoto"
 },
 "oklakemurraystater": {
-"attempts": 2,
-"checkedAt": "2026-11-17T16:11:29.642136+00:00",
-"expiresAt": "2027-05-16T16:11:29.642136+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-23T11:34:03.151219+00:00",
+"expiresAt": "2027-01-22T11:34:03.151219+00:00",
 "inputs": {
 "lat": 34.0895,
 "lon": -97.077,
 "name": "Lake Murray State Resort Park",
-"title": "Lake Murray State Resort Park"
+"title": "Lake Murray (Oklahoma)"
 },
-"status": "nophoto"
+"status": "notphoto"
 },
 "okmcgeecreek": {
 "attempts": 2,
@@ -1436,18 +1376,6 @@
 "lon": -95.8835,
 "name": "McGee Creek State Park",
 "title": "Mcgee Creek State Park"
-},
-"status": "nophoto"
-},
-"okquartzmountainst": {
-"attempts": 2,
-"checkedAt": "2026-11-17T16:11:33.555188+00:00",
-"expiresAt": "2027-05-16T16:11:33.555188+00:00",
-"inputs": {
-"lat": 34.9043,
-"lon": -99.288,
-"name": "Quartz Mountain State Resort Park",
-"title": "Quartz Mountain State Resort Park"
 },
 "status": "nophoto"
 },
@@ -1572,14 +1500,14 @@
 "status": "nophoto"
 },
 "rieastbeach": {
-"attempts": 2,
-"checkedAt": "2026-11-17T16:11:59.472367+00:00",
-"expiresAt": "2027-05-16T16:11:59.472367+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-23T11:34:13.155789+00:00",
+"expiresAt": "2027-01-22T11:34:13.155789+00:00",
 "inputs": {
 "lat": 41.348,
 "lon": -71.6775,
 "name": "East Beach",
-"title": "East Beach"
+"title": "East Beach State Beach"
 },
 "status": "nophoto"
 },
@@ -1752,14 +1680,14 @@
 "status": "nophoto"
 },
 "uscjstrikewildlifemanage": {
-"attempts": 2,
-"checkedAt": "2026-11-17T16:12:39.645419+00:00",
-"expiresAt": "2027-05-16T16:12:39.645419+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-23T11:34:15.164020+00:00",
+"expiresAt": "2027-01-22T11:34:15.164020+00:00",
 "inputs": {
 "lat": 42.9315,
 "lon": -115.7395,
 "name": "C. J. Strike Wildlife Management Area",
-"title": "C. J. Strike Wildlife Management Area"
+"title": "C.J. Strike Wildlife Management Area"
 },
 "status": "nophoto"
 },
@@ -1955,25 +1883,13 @@
 },
 "status": "nophoto"
 },
-"wariverside": {
-"attempts": 2,
-"checkedAt": "2026-11-17T16:13:23.454088+00:00",
-"expiresAt": "2027-05-16T16:13:23.454088+00:00",
-"inputs": {
-"lat": 47.7095,
-"lon": -117.4945,
-"name": "Riverside",
-"title": "Riverside"
-},
-"status": "nophoto"
-},
 "whpyrenees": {
-"attempts": 2,
-"checkedAt": "2026-11-17T16:13:41.810523+00:00",
-"expiresAt": "2027-05-16T16:13:41.810523+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-23T11:34:25.354908+00:00",
+"expiresAt": "2027-01-22T11:34:25.354908+00:00",
 "inputs": {
-"lat": 42.7,
-"lon": 0.0,
+"lat": 42.7014,
+"lon": 0.0131,
 "name": "Pyrénées - Mont Perdu",
 "title": "Pyrénées – Mont Perdu"
 },
@@ -1992,38 +1908,26 @@
 "status": "notfree"
 },
 "wimenomineeriver": {
-"attempts": 2,
-"checkedAt": "2026-11-17T16:13:45.452361+00:00",
-"expiresAt": "2027-05-16T16:13:45.452361+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-23T11:34:27.177566+00:00",
+"expiresAt": "2027-01-22T11:34:27.177566+00:00",
 "inputs": {
-"lat": 45.7099,
-"lon": -87.8847,
+"lat": 45.7183,
+"lon": -87.8648,
 "name": "Menominee River State Park and Recreation Area",
 "title": "Menominee River State Recreation Area"
 },
 "status": "nophoto"
 },
 "wipinepopplewildri": {
-"attempts": 2,
-"checkedAt": "2026-11-17T16:13:47.597500+00:00",
-"expiresAt": "2027-05-16T16:13:47.597500+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-23T11:34:29.576627+00:00",
+"expiresAt": "2027-01-22T11:34:29.576627+00:00",
 "inputs": {
-"lat": 45.8115,
-"lon": -88.3523,
+"lat": 45.8084,
+"lon": -88.371,
 "name": "Pine-Popple Wild Rivers",
 "title": "Pine-Popple Wild Rivers"
-},
-"status": "nophoto"
-},
-"wvbluestonelake": {
-"attempts": 2,
-"checkedAt": "2026-11-17T16:13:51.619349+00:00",
-"expiresAt": "2027-05-16T16:13:51.619349+00:00",
-"inputs": {
-"lat": 37.6158,
-"lon": -80.9358,
-"name": "Bluestone Lake State Park",
-"title": "Bluestone Lake State Park"
 },
 "status": "nophoto"
 },
@@ -2100,12 +2004,12 @@
 "status": "nophoto"
 },
 "xparaguay": {
-"attempts": 2,
-"checkedAt": "2026-11-17T16:14:13.511960+00:00",
-"expiresAt": "2027-05-16T16:14:13.511960+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-23T11:34:45.264476+00:00",
+"expiresAt": "2027-01-22T11:34:45.264476+00:00",
 "inputs": {
-"lat": -20.0,
-"lon": -61.0,
+"lat": -20.0064,
+"lon": -60.988,
 "name": "Defensores del Chaco National Park",
 "title": "Gran Chaco"
 },
