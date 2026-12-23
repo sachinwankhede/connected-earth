@@ -359,11 +359,11 @@ def record_desc_from(root, today, limit=0, dry=True, rows=None):
     """Records how each species description was made (`descFrom` {rule, at}; #1921, #1662). No network: a description that is exactly the autogen template is `role-v1`; any other is `legacy` (written before records were kept, day not known, so no day is stored)."""
     import species, rows as rowlib, speciessource as ss
     rows = species.table(root) if rows is None else rows
-    todo = [s for s in sorted(rows) if rows[s].get('desc') and not rows[s].get('descFrom')]
+    todo = [s for s in sorted(rows) if not rows[s].get('descFrom') and (rows[s].get('desc') or ((rows[s].get('sk') or 'taxon') == 'taxon' and rows[s].get('tl') in (1, 2, 3, 4)))]   # no stored sentence and a level 1 to 4: the page builds the role sentence, so it is role-v1 (#2120)
     if limit: todo = todo[:limit]
     counts = {}; w = None if dry else rowlib.Rows(root)
     for sid in todo:
-        rule = ss.desc_rule(rows[sid]['desc']); counts[rule] = counts.get(rule, 0) + 1
+        rule = ss.desc_rule(rows[sid]['desc']) if rows[sid].get('desc') else 'role-v1'; counts[rule] = counts.get(rule, 0) + 1
         if w: w.update(sid, {'descFrom': {'rule': rule} if rule == 'legacy' else {'rule': rule, 'at': today}})
     return counts
 

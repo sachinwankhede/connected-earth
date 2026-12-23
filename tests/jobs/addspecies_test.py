@@ -55,6 +55,13 @@ class Job(unittest.TestCase):
         except ImportError: pass
         self.assertEqual(sr.SpeciesRows(d).identify('Eastern coyote', 'taxon', 'Canis latrans var')['status'], 'exists')   # a second run finds it
 
+    def test_a_row_with_no_stored_sentence_records_the_role_rule(self):   # #2120
+        cand = {'kind': 'taxon', 'latin': 'Quercus alba', 'name': 'White oak', 'wiki': 'Quercus alba', 'tl': 1}
+        r = A.build_row(cand, 'x1', {'text': 'A tree.'}, now=datetime.datetime(2026, 12, 22))
+        self.assertEqual((r['descFrom'] or {}).get('rule'), 'role-v1')
+        self.assertEqual(A.build_row(dict(cand, desc='A tree.'), 'x1', {'text': 'A tree.'})['descFrom']['rule'], 'addspecies')
+        self.assertNotIn('descFrom', A.build_row({'kind': 'group', 'latin': '', 'name': 'Oaks', 'wiki': 'Oaks', 'tl': 1}, 'g1', {'text': 'Oaks.'}))
+
     def test_a_missing_picture_refuses_runs_every_step_and_writes_only_the_ledger(self):
         d = tree(); f = Fake(picture=1, taxonomy=1)
         res, _ = A.run([TAXON], f, d, dry=False, now=DAY, log=lambda *a: None)
