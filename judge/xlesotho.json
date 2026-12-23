@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate based on the provided source material and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Sehlabathebe National Park is located in the Maloti Mountains in Qacha's Nek District, Lesotho, at an average elevation of some 2,400 metres above sea level. Established on 8 May 1969, the park features grasslands, cliffs, waterfalls, and rock dwellings.",
+ "matters": "The park is part of the Maloti-Drakensberg World Heritage Site and its larger ecosystem functions provide freshwater to Lesotho, South Africa, and Namibia. Endangered species such as the Cape vulture and bearded vulture find a home here.",
+ "id": "xlesotho",
+ "name": "Sehlabathebe National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4747,
+  "candidatesTokenCount": 44,
+  "totalTokenCount": 4791,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4747
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:01:02+00:00"
+}

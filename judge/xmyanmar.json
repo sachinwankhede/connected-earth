@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source material and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Hukaung Valley Tiger Reserve is a protected area in northern Myanmar, covering 17,373.57 square kilometers in the Hukawng Valley. Established in 2004 and extended in 2010, it harbours evergreen and mixed deciduous forests.",
+ "matters": "The valley is known as a habitat of tigers and the extremely rare leaf muntjac, also called the phet-gyi, dwarf deer or leaf deer.",
+ "id": "xmyanmar",
+ "name": "Hukaung Valley Tiger Reserve",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5593,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 5638,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5593
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:03:24+00:00"
+}

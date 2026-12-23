@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source file and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Hyrcanian forests cover about 55,000 square kilometres near the shores of the Caspian Sea in Iran and Azerbaijan. Designated a UNESCO World Heritage Site in 2019, these lush lowland and montane forests are home to animals like the Persian leopard and brown bear.",
+ "matters": "The ecoregion serves as a key green resting area for birds migrating between central-northern Russia and Africa, and functions as a vital refuge for unique endemic species.",
+ "id": "xiran",
+ "name": "Hyrcanian Forests",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7841,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 7886,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7841
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T10:53:30+00:00"
+}

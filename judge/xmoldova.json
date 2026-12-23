@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Codru Nature Reserve is a scientific reserve located in Străşeni District, Moldova. Established in 1971, it encompasses 5,177 hectares of protected forest ecosystem. The reserve is situated in the central part of Moldova and includes the Condriȓa forest reserve area.",
+ "matters": "The Codru Reserve is the single known Moldovan location for the gastropod species Bulgarica cana and protects part of the forest ecosystem of the Codri area.",
+ "id": "xmoldova",
+ "name": "Codru Nature Reserve (Codrii)",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5861,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 5906,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5861
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:03:08+00:00"
+}

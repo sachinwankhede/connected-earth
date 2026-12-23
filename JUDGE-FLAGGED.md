@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1058 passed, 144 flagged. Read only these; the judge flags or passes and never edits.
+1080 passed, 147 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -1441,4 +1441,34 @@ Judge: The source text mentions the African gray parrot in the context of Orango
 Story: The Bijag3s Archipelago Biosphere Reserve is located in the Atlantic Ocean off the coast of Guinea-Bissau and consists of about 88 islands and islets spanning an area of 12,958 square kilometres. Declared a UNESCO Biosphere Reserve in 1996 and a World Heritage Site in 2025, the area features mangroves, palm forests, and coastal savanna supporting various waterbirds, flamingos, and pelicans.
 
 Why: The mangroves play a crucial role for the reproduction of molluscs, fish, and sea turtles. The region is also the main habitat of the African gray parrot, which is an endangered species in the subregion.
+
+## Ahwar of Southern Iraq (Mesopotamian Marshes) (`xiraq`)
+
+Problems: The text claims the marshes are partially in northern Kuwait, but the source text states they are bound by cities in Iraq and Iran, and only mentions Kuwait in the context of Bubiyan Island as a location for the marshes, not as a territory containing them.
+
+Judge: The geographical claim regarding Kuwait is not supported by the source text, which describes the marshes as being located on the floodplains of the Euphrates and Tigris rivers in Iraq and Iran, with only a mention of Bubiyan Island in Kuwait as a boundary reference. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: The Mesopotamian Marshes are a wetland area located in southern Iraq and southwestern Iran as well as partially in northern Kuwait. Originally covering an area of 20,000 km2, the marshes form a unique landscape home to the Marsh people, who harvest reeds and rice, fish, and herd water buffalo. The marshes were listed as an UNESCO Heritage Site in 2016.
+
+Why: The marshes constitute a flooded grasslands and savannas ecoregion and are integral to coastal health by filtering out pollutants and waste before they reach the Gulf. They also serve as spawning and nursery sites for coastal fish and shrimp species.
+
+## The Burren (`xireland`)
+
+Problems: The text claims the pine marten helps native red squirrels by preying on invasive grey squirrels, but the source text states the pine marten's presence is beneficial because grey squirrels retreat when they encounter the predator, not because the marten specifically hunts them to help the red squirrels.
+
+Judge: The text misrepresents the ecological relationship between the pine marten and the squirrels as direct predation for the purpose of helping the red squirrel, whereas the source text describes a behavioral avoidance by the grey squirrel. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: The Burren is a rocky landscape centered in County Clare on the west coast of Ireland, covering around 530 square kilometres. It features exposed limestone pavement and supports diverse plant growth due to a long growing season. Traditional strongholds for the European pine marten include the Burren.
+
+Why: The region supports rich plant growth such as the mountain avens. It serves as a traditional stronghold for the European pine marten, whose recovering population helps native red squirrels by preying on invasive grey squirrels.
+
+## Blue and John Crow Mountains National Park (`xjamaica`)
+
+Problems: The text states the park is the last of two known habitats of the giant swallowtail butterfly, but the source text indicates there are three populations (central, eastern, and western) and that the central one has likely disappeared, leaving two or three.
+
+Judge: The claim about the number of remaining habitats is inaccurate based on the provided source text, which discusses the existence of three populations and the uncertainty regarding their current status. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Blue and John Crow Mountains National Park covers 495.2 square kilometers of Jamaica. It accounts for 4.5% of Jamaica's land surface and was inscribed as a UNESCO World Heritage Site on 3 July 2015. The park is recognized for its biodiversity and derives its name from the Blue Mountains and the turkey vulture.
+
+Why: The park is the last of two known habitats of the giant swallowtail butterfly, the largest butterfly in the Western Hemisphere. It also serves as a refuge for the endangered Jamaican blackbird, the Jamaican boa, and the Jamaican hutia.
 
