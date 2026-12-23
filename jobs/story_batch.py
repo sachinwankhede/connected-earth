@@ -79,6 +79,7 @@ def main():
     if not a or a[0].startswith('--'): print(__doc__); sys.exit(2)
     opt = lambda k, d: a[a.index(k) + 1] if k in a else d
     data, n, out = opt('--data', 'data/places'), int(opt('--n', '25')), opt('--body', 'batch-body.md')
+    a_dir = a[0]
     chosen, flagged, c = select(a[0], data, n, opt('--research', None)); print(json.dumps({k: v for k, v in c.items() if k != 'stale_why'}))
     for k, v in sorted(c['stale_why'].items()): print('left out (current checks):', k, '-', v)
     minimum = int(opt('--min', '1'))
@@ -91,6 +92,9 @@ def main():
     if skipped: print('skipped by promote:', skipped)
     chosen = [d for d in chosen if d['id'] in done]
     root = os.path.dirname(os.path.dirname(os.path.abspath(data)))
+    import oldstories
+    old = oldstories.record(root, os.path.join(a_dir, 'judgeold')) if os.path.isdir(os.path.join(a_dir, 'judgeold')) else []   # older stories the judge passed get their record in the same pull request (#1438)
+    print('older stories recorded:', len(old))
     if os.path.isdir(os.path.join(root, 'data', 'place_inputs')):   # #1301: a story enters with its provenance record (writer, judge, date); the gate fails a new story without one
         sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'lib')); import place_inputs
         pi = place_inputs.PlaceInputs(root)
